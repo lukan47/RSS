@@ -1,8 +1,8 @@
 {
   "vendor": "Bitdefender",
-  "generated": "2026-11-28 23:24 PHT",
-  "timestamp": "2026-11-28T15:27:55.212980+00:00",
-  "article_count": 24,
+  "generated": "2026-11-29 05:40 PHT",
+  "timestamp": "2026-11-28T21:44:28.351389+00:00",
+  "article_count": 25,
   "articles": [
     {
       "id": "36228bee7dba",
@@ -117,6 +117,22 @@
       "modules": [
         "AI Security",
         "File Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "915d60499b47",
+      "story": "9be641c75810",
+      "podcast": false,
+      "date": "2026-11-23T17:19:09+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Bitdefender",
+      "source": "Google News: Accenture",
+      "title": "Factbox-From Symantec to Zscaler, the biggest cybersecurity acquisitions",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EN3pleXladzdDbzhQQWEtWTRiNl9YLVVYa3cyZEdxYVphQ2l1VW5ZcExLWkh6RXZ1YjlfS2hCZTVZUnhwYm0xNllsR0NSWTJwb0VQbXJRU09tRGsycEJ2cG9FSzg3Q2x1V0E?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
       ],
       "full_text": ""
     },

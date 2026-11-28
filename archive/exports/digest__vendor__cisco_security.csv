@@ -3860,7 +3860,6 @@ In response to these vulnerability disclosures, Talos is releasing a new Snort r
 Snort 2 rule coverage: 1:67457, 1:67456, 1:67459, 1:67458, 1:67463, 1:67462, 1:67461, 1:67460, 1:67455, 1:67454, 116:96, 116:97, 1:67445, 1:67444, 1:67451, 1:67450, 1:67447, 1:67446, 1:67449, 1:67448, 1:67469, 1:67468, 1:67465, 1:67464, 1:67471, 1:67470, 1:67475, 1:67474, 1:67473, 1:67472, 1:67484, 1:67483, 1:67254, 1:67255
 
 Snort 3 rule coverage: 1:301740, 1:301741, 1:301743, 1:301742, 1:301739, 116:96, 116:97, 1:301734, 1:301737, 1:301735, 1:301736, 1:301746, 1:301744, 1:301747, 1:301749, 1:301748, 1:301751, 1:301685"
-4dec75c5c633,4dec75c5c633,2026-11-10 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,TiffInTech explains the server room problem,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/tiffintech-explains-the-server-room-problem.html?source=rss,,
 096bc783d5e0,096bc783d5e0,2026-11-10 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,The Ripple Effect: How Mentorship Transforms Lives,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/the-ripple-effect-how-mentorship-transforms-lives.html?source=rss,"I was the youngest of four kids, and suddenly my mom — with only a high school diploma, no job, and no child support — was faced with raising four children alone","When I was six years old, my father left our family. I was the youngest of four kids, and suddenly my mom — with only a high school diploma, no job, and no child support — was faced with raising four children alone.
 
 A year later, Coach Weir recognized I was a kid who needed direction and introduced me to wrestling. He drove me to tournaments up and down the East Coast, pushed me academically, and encouraged me to make good choices. Wrestling eventually took me to Rutgers University, where I competed at the Division I level and became team captain.
@@ -3928,6 +3927,7 @@ CX2 Academy
 Employee Giving and Volunteering
 
 Cisco Corporate Social Responsibility"
+4dec75c5c633,4dec75c5c633,2026-11-10 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,TiffInTech explains the server room problem,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/tiffintech-explains-the-server-room-problem.html?source=rss,,
 7b7b3a2f1175,7b7b3a2f1175,2026-11-09 20:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Unveils Frontier AI Red Teaming and Agent Observability to Secure the Agentic Enterprise,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-unveils-frontier-ai-red-teaming-and-agent-observability-to-secure-the-agentic-enterprise.html?source=rss,"<img src=""https://newsroom.cisco.com/c/dam/r/newsroom/en/us/assets/a/y2026/m11/cisco_anthropic_1200x675.jpg"" width=""450px""><br>Cisco innovations offer enterprises an always-on trust loop to secure, govern, and observe increasingly capable AI agents and complex enterprise AI deployments.<br><b>More R","News Summary:
 
 Cisco AI Defense's adaptive AI red teaming framework is adding Anthropic's Claude Mythos, harnessing advanced adversarial reasoning to simulate real-world attacks on AI agents.
@@ -4330,74 +4330,3 @@ SHA256
 Filename
 
 9BY0tjwOc3ut.exe / yLP9m5J3i2Aw.exe"
-58aceea53f9f,58aceea53f9f,2026-10-29 18:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence; Vulnerability Management,Article,A quiet week in infosec <.<,https://blog.talosintelligence.com/a-quiet-week-in-infosec/,"Le Guin The one big thing Cisco Talos has recently discovered ""NIK C2,"" a new command-and-control framework that integrates AI directly into its attack chain","Welcome to this week’s edition of the Threat Source newsletter.
-
-“The darkest period of my life, so far, arrived the summer I was pregnant with my eldest son. The future was growing in me with all of its terrifying unpredictability, and I found myself anxious, unable to work and woefully at sea.” — Lauren Groff
-
-I doubt Lauren had this maniacal infosec news cycle in mind when she wrote about the terrifyingly unpredictable future, but honestly, she’s got our current careers down cold. Let he who is not woefully at sea cast the first water balloon? I’ll work on it. Here we are with PHP taking up every available ounce of oxygen, Node.js adding its own spice to the sauce... and here’s me, staring my screen blankly, waiting for an original thought to leak out and onto this page. Not to worry, none have. There is simply nothing novel to say because the entire internet has it covered. In triplicate. With graphs and compelling statistics and AI-generated evil bad guy images galore.
-
-These vulnerabilities are serious, and the remediations matter. Teams need to know what they run, find the affected systems, and get them patched and determine ways to secure systems that can’t be patched. I’m simply not going to add another dramatic headline to the stack or pretend there’s a clever new angle hiding in the margins. The thing I keep looping on is that the work underneath the headlines is familiar and it’s the real story. To defend your environment, you need a team that knows that environment, has enough time and expertise to investigate the telemetry, that can tell an anomaly from the usual benign noise, and take action. Yes, the right tools help, and without them you can’t do it — but the people doing the work are still what make those tools useful.
-
-Give smart people enough room to do smart people stuff. This is the entire ballgame. Read it again: Give smart people enough room to do smart people stuff. Because a good response starts way before the headline. Know what you own, who owns it, what version is running, whether it can be reached from the internet, what identities can do what task on the device, etc. When a fix is available, make sure it actually reaches the system you meant to fix. If a system cannot be updated yet, give that exception an owner and a deadline. Reduce its exposure, add monitoring, and keep checking until the fix is in place. “We’ll get to it” is not a plan.
-
-So, there may be nothing new to say about PHP this week, but the work is still worth talking about: Know your environment, take care of your team members, and keep paying attention when the weird thing stops being weird and starts becoming evidence. When the next headline arrives, help your teammate do the same.
-
-“The only thing that makes life possible is permanent, intolerable uncertainty: not knowing what comes next.” — Ursula K. Le Guin
-
-The one big thing
-
-Cisco Talos has recently discovered ""NIK C2,"" a new command-and-control framework that integrates AI directly into its attack chain. This Go-based Windows implant allows adversaries to dump credentials, stream keystrokes, and deploy screen-locking ransomware. It also uses an integrated OpenAI model to analyze harvested data on the fly. By hijacking the victim's own API keys to fund these requests, NIK C2 collapses data collection and exploitation into a single, continuous session.
-
-Why do I care?
-
-By embedding a live AI pipeline directly into the C2 loop, NIK C2 turns a compromised host into an active operational asset rather than a passive foothold. Because it processes data and generates context-aware payloads locally, it erases the offline processing delays that historically gave defenders a critical detection window. Furthermore, by piggybacking on the victim's OpenAI account, threat actors completely mask their infrastructure, leaving no attributable trace and complicating incident response.
-
-So now what?
-
-Defenders must embrace continuous behavioral vigilance. Ensure endpoint solutions monitor for unusual local proxy routing, unexpected PowerShell executions, and unauthorized access to browser databases or crypto wallets. Update your defenses using the ClamAV signature and indicators of compromise (IOCs) provided in the full blog.
-
-Top security headlines of the week
-
-CISA gives agencies days to patch critical PHP bugs CISA added the two vulnerabilities in the PHP open-source scripting software to the Known Exploited Vulnerabilities (KEV) catalog Monday. (Federal News Network)
-
-Node2Shell: Brotli flaw triggers patching across Microsoft, Node.js, Python packagesAn out-of-bounds write in Google’s Brotli decoder affects Node.js, .NET, PowerShell, and Python packages, and can lead to code execution. (SecurityWeek)
-
-Gheist uses stolen GitHub tokens to steal private repository secrets via Actions logs Each workflow sits on a new branch named ci-sync- followed by six random characters. Deleting a branch, or the run it started, does not undo the exposure. (The Hacker News)
-
-Japan internet giant GMO says hackers posted stolen customer data GMO Internet is investigating a data leak after suspected unauthorized access to its Onamae cloud desktop service, which provides virtualized desktops to financial traders. (TechCrunch)
-
-Third Serengeti sweep tops 1,400 arrests as investigations mature Interpol's annual Operation Serengeti, now on its third iteration, led to 1,462 arrests across 20 African countries and the U.S., recovering $105 million in stolen funds. (Dark Reading)
-
-Can’t get enough Talos?
-
-Stealing AI secrets and breaking EDRs Phishing may have dropped from last quarter's highs, but ransomware engagements climbed as attackers shifted their focus toward disabling EDR systems and scraping AI credentials. The financial sector also returned as a top target.
-
-From federal SOCs to Talos: Ryan Fetterman on practical security research What does it mean to be ""blue collar"" for the blue team? Amy sat down with security researcher Ryan Fetterman to discuss his journey from federal agency work to his new role at Talos.
-
-The Guy Who Invented Pain (plus first reactions to PHP2Shell) David Bianco built the Pyramid of Pain, so we offered him some more. David joins the Beers with Talos crew for a conversation how AI changes about his famous model, how EvidenceForge creates simulated incidents for research and training, and why his red-team entrance exam didn’t go to plan.
-
-Compromised eMudhra intermediate certificates Cisco Talos is aware of eight compromised intermediate certificates belonging to the intermediate certificate authority. eMudhra has revoked the certificates and stopped issuing new certificates under its G3 root.
-
-Two critical RCEs in PHP core Two critical remote code execution vulnerabilities in PHP core could have implications across its wider ecosystem. This blog explains what we know so far, and details the Snort coverage available.
-
-Upcoming events where you can find Talos
-
-SAINTCON (Oct. 26 – 30) Provo, UT
-
-CYBERWARCON (Nov. 20) Arlington, VA
-
-AVAR 2026 (Dec. 2 – 4) Hyderabad, India
-
-Black Hat Europe (Dec. 7 – 10) London, U.K.
-
-Most prevalent malware files from Talos telemetry over the past week
-
-SHA256: 73a25ff8893260418c2271b863c567e40e842adbab3c57023cb72de590ea377d MD5: 0cf0271c3564881fce95f44c649bd745 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=73a25ff8893260418c2271b863c567e40e842adbab3c57023cb72de590ea377d Example Filename: KMSAuto++.exe Detection Name: HackTool:WZTeam-tpd
-
-SHA256: 9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 MD5: 2915b3f8b703eb744fc54c81f4a9c67f Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 Example Filename: sample.exe Detection Name: W32.9F1F11A708-100.SBX.TG**
-
-SHA256: 7fc50b69b56bfdfa9fc0a3e088ff13904587d6336a51e9edcc7919cba83d4e3f MD5: cca616647db9370c88998ae25da6997f Talos Rep: https://talosintelligence.com/talos_file_reputation?s=7fc50b69b56bfdfa9fc0a3e088ff13904587d6336a51e9edcc7919cba83d4e3f Example Filename: cca616647db9370c88998ae25da6997f.exe Detection Name: Win.Tool.Kmsauto::1201
-
-SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: KMSAuto Net.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG
-
-SHA256: fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f MD5: 207d9d891ac756b2bfad88aba5682c65 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f Example Filename: sample.exe Detection Name: W32.FED979F93B-95.SBX.TG"

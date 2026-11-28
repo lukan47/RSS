@@ -1,9 +1,25 @@
 {
   "category": "Business & Industry News",
-  "generated": "2026-11-28 23:24 PHT",
-  "timestamp": "2026-11-28T15:27:53.949826+00:00",
-  "article_count": 63,
+  "generated": "2026-11-29 05:40 PHT",
+  "timestamp": "2026-11-28T21:44:27.077715+00:00",
+  "article_count": 68,
   "articles": [
+    {
+      "id": "75a338b35036",
+      "story": "75a338b35036",
+      "podcast": false,
+      "date": "2026-11-28T19:32:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "World Wide Technology expands Mizzou partnership",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHZRWmUzUjJvTm1xZktZRmpwN3IwSUU4d2ZISWQ2TWxEMnJXZVByVzFVMnRQLWk0QzNCSm50elJScE5UTGY2RFZSeTZ1d3RYdFQ3ek8yQ2JRRzN3M2VDbkxEak42RGZuTjZVeXAwMnNER1NNRklnM20wdTRhekZBSjhQem55ZlMwTzRHc001cw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "4074d2868155",
       "story": "4074d2868155",
@@ -19,22 +35,6 @@
         "Data Security Posture Management"
       ],
       "full_text": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments."
-    },
-    {
-      "id": "a641890f73a7",
-      "story": "a641890f73a7",
-      "podcast": false,
-      "date": "2026-11-26T22:24:07+00:00",
-      "category": "Business & Industry News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Women in Tech Excellence Awards 2026: All the winners",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2ZTWmNTZ2JjdU1PZm04eEs5SEtMcXlZeWFUdTkwNFlHLWZ5OXpGLTNYeTdUT3JjUEJSdnNxTU9KUlcyNDYyZ2hnVkExSWJKRnpSN3JDQm91bTFsQTJ3SzVaZ3JfbVpRQjZPeTAwQm81dkcxRlV1U3VpMmdCNHhQQUZqRTZOckUyaUVr?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
     },
     {
       "id": "b9cb1ce9f484",
@@ -168,6 +168,22 @@
       "full_text": ""
     },
     {
+      "id": "e91991c04979",
+      "story": "e91991c04979",
+      "podcast": false,
+      "date": "2026-11-25T03:33:17+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Optiv",
+      "source": "Google News: Optiv",
+      "title": "Vinay Bhat Appointed Vice President Finance at Optiv Consulting",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2VDU1JXcWpDdDZZYmRVTy0wWWRtX2I5MmljSEJhaDhwMkJLdGlzOGxaUzV5eXk0ZjJ4NGFLN3lPbi13OEJOdVZaY25zRHRpQWUxYXdwUkZUd2F3eXBsNExJWl9Ea0J3c0ROckJRZVVxNkJySXZnMHhGUHFjV3llZG1mMmI1SWI3VU9V?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "7712ff8e3e97",
       "story": "292764c48b45",
       "podcast": false,
@@ -183,6 +199,22 @@
         "Phishing Simulations"
       ],
       "full_text": "We are excited to share that KnowBe4 has been recognized as a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Email Security. Check back for a complimentary copy of the full report soon!\n\nWe believe this recognition reflects our ongoing commitment to protecting organizations from modern email threats, and validates our continued investment in both innovation and our customers\n\nGartner delivers actionable, objective insight to executives and their teams. Its expert guidance and tools enable faster, smarter decisions and stronger performance on an organization\u2019s mission-critical priorities.\n\nThe Gartner Magic Quadrant evaluates vendors based on their Ability to Execute and Completeness of Vision. We are honored to be included among the recognized vendors in this important report. Learn more about the Magic Quadrant\n\nReport citation\n\nGartner, Magic Quadrant for Email Security, Max Taggett, Franz Hinner, Deepak Mishra, November 23, 2026\n\nDisclaimer\n\nGartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner\u2019s research organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this research, including any warranties of merchantability or fitness for a particular purpose. GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally. MAGIC QUADRANT is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved."
+    },
+    {
+      "id": "417c25e32b3d",
+      "story": "417c25e32b3d",
+      "podcast": false,
+      "date": "2026-11-24T12:54:24+00:00",
+      "category": "Business & Industry News",
+      "vendor": "CyberArk",
+      "source": "Google News: Optiv",
+      "title": "2026 Cybersecurity M&A Recap: Wiz, CyberArk and Zscaler",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQW44UmZUX3dSbXllYlhIb0V4b1FJQkxUZkVURE1vTVduWHZRbXR3Z1VqTzFBZkhZblk3U1dmUDhZTnBOWXRJYkZWdmJOcHIyQWVLd3l1MDhvam5jcVU5Unc2YXVIUmNGM2VnMXh3T2hJS0J2X241SmdHWFROSGVraW5KUUhvZ2pqWE1IREJWbnZvQUpNRXQwZ3NHM1Y5dUZxZzUtbnUtWGJjUFNtOVRwUGtSSXRHVFk?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
     },
     {
       "id": "96f5f13aaaed",
@@ -226,6 +258,22 @@
       "source": "Google News: WWT",
       "title": "SFCTECH: Revenue and profit increased year over year as WWT led segment results and the IPO closed",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPazhKejJBMXdEbTNXSGx6V1pmR2Z2eThmQnBNLXlMcWpyR3ZPMjl2c2tSOV9xOHIxY2xQbzFGUnJjTHBmUzh2c2hRS0tzTG1BWmxFZWc5ak9QOTR2WXYxWTVKd0RPTTdwa3ZSRFBvT0oyMkkzNXFXa2lJMWFobTVnMF9Ga2lMbl91QzV3RFhQQVMxWDZpRGtXMWVEd2dST1daTXotcGRXeVI3dC1BenlCUWFGd3F4Y1hLWXdwNko3RjUyN1pQemxiUHN4Zld5MlBPYURWT1JKSnBlNVVIWE9SUjFnQXZ0Vlp3a2VqdFV1YWpmYmxOdXdOQkotYUxqNTBMZDFPRFduc18xLXU4?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "915d60499b47",
+      "story": "9be641c75810",
+      "podcast": false,
+      "date": "2026-11-23T17:19:09+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Bitdefender",
+      "source": "Google News: Accenture",
+      "title": "Factbox-From Symantec to Zscaler, the biggest cybersecurity acquisitions",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EN3pleXladzdDbzhQQWEtWTRiNl9YLVVYa3cyZEdxYVphQ2l1VW5ZcExLWkh6RXZ1YjlfS2hCZTVZUnhwYm0xNllsR0NSWTJwb0VQbXJRU09tRGsycEJ2cG9FSzg3Q2x1V0E?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -352,6 +400,22 @@
       "full_text": "We\u2019re honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Security Information and Event Management (SIEM).\n\nAs security environments grow more complex and attackers move faster, organizations need more than the ability to collect and analyze data. They need comprehensive visibility, context to understand what is happening, and the ability to act before an attack causes further damage.\n\nExplore Microsoft Sentinel SIEM capabilities\n\nComprehensive SIEM across the digital estate\n\nMicrosoft Sentinel is our cloud-native SIEM, bringing together security data, advanced analytics, automation, and threat intelligence to help organizations protect their digital estate.\n\nWith more than 500 connectors across Microsoft and third-party solutions, Microsoft Sentinel brings together signals from across complex, multicloud environments. Its rich library of out-of-the-box detections, informed by Microsoft\u2019s threat intelligence and organizational context, helps defenders identify sophisticated threats without building every detection from scratch.\n\nMicrosoft Sentinel supports the core capabilities security teams depend on, from scalable security data management and advanced detection to threat hunting, investigation, and response. The Microsoft Sentinel data lake centralizes historical and real-time security data across platforms and clouds for cost-effective retention and advanced analytics at scale. Security operations center (SOC) optimization and cost management help teams improve coverage, identify detection gaps, and make informed decisions about the data they collect and retain.\n\nReimagining security operations for the agentic era\n\nOn September 23, 2026, Microsoft introduced the Integrated Security Operations Center (ISOC) in Microsoft Defender, reimagining security operations for the agentic era. As threats grow more sophisticated and security environments more complex, traditional approaches built on disconnected tools and workflows can no longer keep pace. ISOC brings security operations and threat protection together, creating a unified foundation where people and AI agents can see, understand, and act across the environment.\n\nThrough deep integration with Microsoft Sentinel, ISOC combines the full breadth of SIEM capabilities with extended detection and response (XDR), threat intelligence, posture management, and response. By connecting signals from Microsoft and third-party environments with rich security context and coordinated action, ISOC enables security teams to move beyond fragmented investigations toward faster, more proactive protection. Rather than operating as separate tools, the security stack works as one system, providing the foundation for agentic security.\n\nAttack disruption demonstrates what this integrated approach makes possible. Microsoft Defender correlates signals across Microsoft and third-party environments with threat intelligence to identify high-confidence attacks in progress and automatically contain compromised users and devices before threats spread. This includes ransomware, business email compromise, and adversary-in-the-middle attacks. Across customers, ransomware attacks are disrupted in just 30 seconds on average.\n\nTogether, these capabilities demonstrate how Microsoft is moving security operations beyond detection and response toward an integrated, agentic approach that helps organizations anticipate, investigate, and stop threats faster.\n\nA shared foundation for people and agents\n\nAI is becoming part of how security teams work every day. Microsoft Sentinel combines advanced analytics, machine learning, and automation to help analysts use natural language to hunt for threats, generate response playbooks, support alert triage, analyze complex signals, and accelerate investigations. These capabilities reduce manual work and give defenders more time to focus on the threats and decisions that matter most.\n\nBy enabling SIEM and native protection to operate as one system, ISOC gives people and AI agents a shared foundation to see, understand, and act across the environment. Agents bring speed and scale to continuous security operations, while people provide expertise, judgment, and accountability.\n\nTogether, they can move beyond traditional, linear workflows toward continuous detection, investigation, and attack disruption. As agents take on more security operations workflows, comprehensive data, and rich context, the ability to act becomes even more important to helping organizations stop threats faster and deliver better security outcomes.\n\nLooking ahead\n\nThe future of SIEM is about more than managing security data. It\u2019s about ensuring your SIEM is a core building block of the agentic SOC, bringing together security data, intelligence, AI, and native protection so people and agents can understand threats sooner, act faster, and stop attacks before they spread.\n\nWe\u2019ll continue investing in the comprehensive SIEM capabilities customers rely on while advancing integrated, agentic security operations in Microsoft Defender. We\u2019re grateful for the Gartner recognition and for the customers, partners, and security community whose feedback continues to shape Microsoft Sentinel.\n\nLearn more\n\nExplore Microsoft Sentinel.\n\nLearn about the Integrated Security Operations Center in Microsoft Defender.\n\nTo learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.\n\nThe post Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for SIEM appeared first on Microsoft Security Blog."
     },
     {
+      "id": "826efed73862",
+      "story": "826efed73862",
+      "podcast": false,
+      "date": "2026-11-20T04:42:48+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture secures $10M IRS CADE2 Data & Platform Engineering (DPE) Database Support task",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVk2bUtIXzJrQVNLc3h5MkNuWURrOEZ6S2p4a0VNUnNXUllIemQ1cEQzNHhqR29FTWpTU3VCRy1HVDZJei1zMEFRN1JvSkVYTmxpaUNQelZ4WHh4bDl6cjlGUVV0U1dYWTNwOUtCRktGZmlxV0tzYzBFcW1RVUhxVWs3ZFJpdU41bGlPeS1YREFJY2laanZJUHNkQ1hkTExCTG1QcWpsSnNhSXRx?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "97fac7e0cfb7",
       "story": "97fac7e0cfb7",
       "podcast": false,
@@ -377,22 +441,6 @@
       "source": "Google News: Deloitte",
       "title": "Versa Named to 2026 Deloitte Technology Fast 500 for Revenue Growth",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3MyUWZudk5nMnFYQnZ5Y2RtdXpWTTNXWWJpNnc3LVpTcW1vYXlrQW1CVHZfamxGbWJIZDVuR1A2VXp5bm9TcFpFeHA4dXplVFVuWk5ZV2NPbFdIXzBEbmkybVpYeXJsdjZnQmtqVmVlSS1IdjJLYk1jZk9PbUJLaDF3REJyaV9BWHdfaFBBVzhhdjJ2dGZPc2NFcTRic25iZ1NNWWMtSHBkZw?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "35b1ccdd0410",
-      "story": "35b1ccdd0410",
-      "podcast": false,
-      "date": "2026-11-19T16:05:51+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture Plans 950 Meta-Linked Job Cuts in Portugal",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDFzVk5vbXdKaW1QSGVpRjhWeVdoazl1Q3M2TnJVSnQ0V2VuVXFXelJJUVlHaENucTB4X2w2VFRTMGh5ellkcHZoR0hhT2FnamJld19oOUhHWmI2ZVZLUjZFdkY3aHFSdWNSSkpxZkpRODN0VFVLNEdnQm0tREFrUkZnVm40UzhxOHQ0?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -550,7 +598,7 @@
       "date": "2026-11-13T00:00:00+00:00",
       "category": "Business & Industry News",
       "vendor": "",
-      "source": "Anthropic Engineering",
+      "source": "Anthropic Research",
       "title": "Building strong safety evaluations",
       "link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "context": "Much of biology and cybersecurity is dual use: the same question might help a user develop a vaccine or enhance a pathogen, discover a vulnerability in their own software or...",
@@ -635,6 +683,38 @@
       "source": "OpenAI Blog",
       "title": "Gondola doubles revenue as its team builds more with Codex",
       "link": "https://openai.com/business/customer-stories/gondola",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "979f94ac7fdc",
+      "story": "979f94ac7fdc",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "Space Force Picks Three Companies for SEWOL C2 Prototyping",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGxRaXpOVWdPMEFqdExudGNmTi1maGU4VXVMUVllNm5BcUU1MGh4ZmVNMklnQkVvWHhrd2VhVHBwRGZMUVpHeWpWQ2RPc3c0SWtLVXlva2FsMnZfeF80N0w0VXBfUHNUM1NGbklZczU1Yy1MVVBPUk1FdjZCX2xmeTRoaDBlaGljckljSUtSOGo?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "b160d8edc2d4",
+      "story": "b160d8edc2d4",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "Booz Allen Hamilton beats out three to win $23M DTRA Research, Development, Test and Evaluation of Test Articles task",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXZWUEFyLUFUaGo4YV9wWU5vQmtrNmNPdGdycUJtNzlwenJTS1VHLTMtMFRkMzFOb0FRdEtjRlpleTNpN3N0TjZOTEZBVDRGcW1JMl9VNnVjTnRVbVZIUmRaTHgzWGtkanNLbzBOaExtbzBNaUJQclZHaXd3NGxlSk1BeldZSUNhZE9UMUxuLXczX2pJbWdZM0N6R2hoV1lXUjd6c0J5NWNnM1RaNUVWc0JwNmpObWo1MkRBbHNpcVQ4LVo0UXRwbml6ZnkySXJja0taYTlB?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -905,6 +985,22 @@
       "full_text": ""
     },
     {
+      "id": "5d626790395a",
+      "story": "5d626790395a",
+      "podcast": false,
+      "date": "2026-11-02T10:42:44+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "Booz Allen Hamilton secures $50M DLA Military Unique Sustainment Technology (MUST III) IDIQ",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUi1xOURjZnhEdDc1aGhIcXVHZU9SNjF3VGxsZzdJVnJPRmhHTTVsMWlxOEd0RE94aGhPZ1RiemZLQ2N3MWFESWVWUnBjaGJBdFJSWTJBWUMxRnROanRUSzFzZVpPVlRMaVp4WkxHdXUzanVNZkstX2pTYlNXSjVkTjlTbXZ2WUlmYTZVczVpd3lKcWhBN3h2aTFkdm95eG56ZHZqS1M2STlCMnNQQXVub2pfRQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "95b09f02e8f4",
       "story": "199d8d4d39d0",
       "podcast": false,
@@ -962,22 +1058,6 @@
       "source": "Proofpoint Blog",
       "title": "Proofpoint CEO Sumit Dhawan Speaks to $6.3 Billion Varonis Systems Acquisition",
       "link": "https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-sumit-dhawan-speaks-63-billion-varonis-systems-acquisition",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "9644aa0cbce1",
-      "story": "9644aa0cbce1",
-      "podcast": false,
-      "date": "2026-11-01T07:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "[Japan M&A] Accenture Splashes Out To Buy GSX (4417 JP) At \u00a58500/Share (42x EBITDA)",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3p4R2NIQTJ3MHh3bWxWSXhVU2tHdDNiYXRYOFh5WWtmQXliYngzbngxX3c3SmpUQ2ZSMXN0MTltUk5ZMlJsN0ZzaDAwNXBEcHZUWngzV1F3aWRyTE5IRjNDVmVyTDAwaG0tcjFNYkttNEp2SVBmaWFWVUdULTNmeXpWNVZiSmI4ZXVwaEtxZlhJSGdxYjBVNU8xc051LW9fSm1tQzBucGVIaXMwMG5Va2FB?oc=5",
       "context": "",
       "modules": [
         "N/A"

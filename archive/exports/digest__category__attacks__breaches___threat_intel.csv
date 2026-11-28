@@ -1,4 +1,142 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+01404623734e,01404623734e,2026-11-28 12:45 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Identity Security Posture Management; Data Security Posture Management; Threat Intelligence,Article,College Board confirms data breach after unauthorized password changes,https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/,""" College Board told BleepingComputer that the threat actors used AI-powered tools to discover a vulnerability in the signup page for professional accounts, which they exploited...","College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems.
+
+College Board is a nonprofit organization that provides college admissions and financial aid services to millions of students.
+
+The organization creates and administers the SAT and Advanced Placement (AP) exams, provides students with access to their exam scores, and operates the CSS Profile and Institutional Documentation Service (IDOC), which colleges and universities use to evaluate students' eligibility for financial aid.
+
+In a security incident update published Friday, College Board confirmed that threat actors gained access to systems used to create new accounts and submit CSS Profile applications for financial aid.
+
+""Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide,"" reads College Board's security update.
+
+""While our investigation is ongoing, we have determined that the activity involved access to the systems students and professionals use to create new College Board accounts and to submit CSS Profile applications for financial aid.""
+
+College Board told BleepingComputer that the threat actors used AI-powered tools to discover a vulnerability in the signup page for professional accounts, which they exploited to gain access to its systems.
+
+The intrusion allowed the threat actors to initiate password resets for some users and access basic account information submitted during account registration, such as names and email addresses.
+
+While the investigation is still in its early stages, College Board told BleepingComputer the breach affects only a small portion of its total user base and is working with third-party cybersecurity experts to determine the full scope of the attack.
+
+College Board also told BleepingComputer that a third-party vendor that stores submitted financial aid information suffered a separate security breach at the same time, believed to be linked to the attack on College Board. An investigation is underway to determine what information was accessed during this breach.
+
+The organization says it took action to protect users after detecting the security incident and implemented additional security protections.
+
+While existing users can still access their accounts, College Board has temporarily turned off new account registrations and access to its CSS Profile service.
+
+The organization confirmed to BleepingComputer that its repository of test scores and exam questions remains secure and was not accessed during the attack.
+
+College Board also said it has not been contacted by any threat actors regarding the attack, and BleepingComputer has not seen any threat groups claim responsibility for the breach.
+
+If you have any information regarding this incident or other undisclosed attacks, you can contact us confidentially via Signal at 646-961-3731 or at tips@bleepingcomputer.com.
+
+Students report unauthorized password changes
+
+The unauthorized password changes were first reported on Thanksgiving, with a parent contacting BleepingComputer on Friday to report that their son had received an email from College Board the previous day notifying him that his account password had been changed from a device in North Bergen, New Jersey.
+
+The student had not initiated the password change but was able to regain access to his account and reset his password.
+
+Multiple students also reported similar unauthorized password changes on Reddit, with the password change notifications shown as being done from the same location in New Jersey.
+
+Some students reported that they could no longer log in using their original passwords or perform a manual password reset to regain access.
+
+The breach comes during college application season, when many high school seniors and their families are submitting sensitive personal and financial information through College Board's website.
+
+The parent who contacted BleepingComputer said their son had already submitted his CSS Profile and uploaded the family's tax returns through College Board's Institutional Documentation Service (IDOC).
+
+These services collect documents and information that colleges and universities use to determine eligibility for financial aid, including Social Security numbers, household income, assets, and tax documents.
+
+""We have no way of knowing how long an unauthorized individual had access to his account or whether any of this information was accessed or downloaded,"" the parent told BleepingComputer.
+
+The parent also shared concerns that the incident occurred on Thanksgiving, when College Board's customer support was closed, limiting affected students' and families' ability to regain access to accounts.
+
+With some financial aid application deadlines approaching as early as December 1, College Board told BleepingComputer it is aware of the difficulties the disruption may cause families and is working on solutions to help them complete their applications or extend their deadlines.
+
+The breach also comes just ahead of the December 5 SAT exam, with College Board planning to communicate information about the incident to professionals responsible for administering the upcoming tests.
+
+As part of its response to the breach, College Board will soon issue password resets for affected students, as well as proctors and other professionals using the platform to administer upcoming SAT exams.
+
+College Board says users should be prepared to receive these password reset notifications, with additional resets potentially being issued as the investigation continues.
+
+The organization has not yet disclosed how many accounts are affected or when its account registration and CSS Profile services will be fully restored.
+
+Uncover email threats your existing defenses may miss.
+
+Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud.
+
+See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes.
+
+Start your free email security scan.
+
+Related Articles:
+
+New Boston Scientific data breach exposes personal, medical info
+
+1Password customer data stolen after employee GitHub account breach
+
+Rackspace shuts down Spot cloud platform after security breach
+
+European Commission confirms data theft in EU Academy breach
+
+McDonald's Japan data breach exposes customer location information"
+2450e160ae64,9508ee247d90,2026-11-28 10:32 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Endpoint Security; Email and Collaboration Security; File Security,Article,Q-Dir and DesktopOK Windows utilities compromised to push Python RAT,https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/,Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware,"Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.
+
+According to researchers at cybersecurity company AhnLab, the trojanized versions of the two software products are digitally signed using a certificate issued to their legitimate developer.
+
+Q-Dir is a file manager promoted as a free, more powerful alternative to Windows File Explorer, while DesktopOK is a desktop icon-saving tool useful for when switching monitors or changing screen resolution.
+
+Nenad Hrg developed both tools and distributes them through the SoftwareOK website. While neither is a mainstream tool, they are used by IT professionals, power users, and system administrators.
+
+Following user complaints dating back two weeks, AhnLab’s Security Intelligence Center (ASEC) confirmed that the installers for the two tools were compromised, affecting both new downloads and the updates for existing installations.
+
+“Some Q-Dir and DesktopOK installation files distributed on the official SoftwareOK website had been tampered with to contain malicious files,” ASEC notes in their report.
+
+“Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed legitimate programs.”
+
+ASEC lists the following release versions as impacted:
+
+Q-Dir versions 12.83.0.0, 12.84.0.0, and 12.85.0.0
+
+DesktopOK version 12.82.0.0 and 12.85.0.0
+
+The security researchers said that not all listed versions were infected and shared SHA-256 hashes to help users distinguish legitimate from malicious installers.
+
+However, ASEC warned that users who recently installed or updated one of the two trojanized tools should treat their system as potentially compromised, regardless of the version they use.
+
+The researchers found that the Python RAT fetched by the malicious installers registers a scheduled task to help it persist on infected devices.
+
+It supports shell command and Python code execution, file transfer, and can take screenshots. It also collects system information, including a list of security products active on the device.
+
+ASEC says the malware contains a list of 1,206 processes matching various antivirus and endpoint detection and response (EDR) tools, both Korean and international, including AhnLab V3, CrowdStrike Falcon, SentinelOne, rend Micro, Avast, McAfee, ESET, Symantec, Kaspersky, Bitdefender, Sophos, Fortinet, Elastic Security, Malwarebytes, and FireEye.
+
+This information is relayed to the command and control (C2) server to help malware operators plan their next actions without getting detected.
+
+ASEC could not determine how the installers were replaced or establish the timeframe during which the malicious versions were distributed.
+
+Users are advised to check their downloads against the SHA-256 published on the official download page.
+
+The researchers also say that removing a trojanized version of Q-Dir and DesktopOK does not ensure the elimination of the Python RAT, and users should check for suspicious Python execution environments and scheduled tasks along with traces of external network communication.
+
+BleepingComputer has contacted Nenad Hrg to ask about the incident, but we have not received a response as of publication.
+
+Uncover email threats your existing defenses may miss.
+
+Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud.
+
+See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes.
+
+Start your free email security scan.
+
+Related Articles:
+
+NIKKE PC game launcher hacked to spread remote access, data-stealing malware
+
+Hackers hijack cPGuard autoupdate to deploy backdoor, steal data
+
+LiteLLM release pipeline hacked to distribute info-stealer malware
+
+Hackers hijack Convertr analytics script to steal payment card data
+
+WordPress SEO plugin Rank Math compromised to backdoor websites"
 546523162737,ed1e34107d6f,2026-11-28 13:34 UTC,"Attacks, Breaches & Threat Intel",,Databreaches.net,Endpoint Security,Article,Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot,https://databreaches.net/2026/11/28/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot/,"ThreatDown, which reported the incident, found no evidence that it disrupted water operations","Pierluigi Paganini reports: Booba ransomware hit an East Coast water treatment plant in November, then reached the network of the local government overseeing it. ThreatDown, which reported the incident, found no evidence that it disrupted water operations. The Industrial Cyber report describes a network divided between two providers. ThreatDown’s managed detection and response team monitored..."
 da43e298cab3,da43e298cab3,2026-11-28 13:28 UTC,"Attacks, Breaches & Threat Intel",Anthropic,Databreaches.net,Other/General,Article,Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants,https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/,"Octopus said it detected a cyberattack on its systems on the morning of November 27,","Paul Parashchak reports: Hong Kong’s Octopus smart payment system suffered a cyberattack potentially affecting nearly 30,000 customers and merchants, following separate cybersecurity incidents involving consumer finance company Aeon Credit Service (Asia) and the Leisure and Cultural Services Department’s SmartPLAY app. Octopus said it detected a cyberattack on its systems on the morning of November 27,..."
 58e11187ba66,58e11187ba66,2026-11-28 13:24 UTC,"Attacks, Breaches & Threat Intel",,Databreaches.net,Data Security Posture Management,Article,Hong Kong’s SmartPLAY data breach potentially exposes 90K users,https://databreaches.net/2026/11/28/hong-kongs-smartplay-data-breach-potentially-exposes-90k-users/,"Paul Parashchak reports: Hong Kong’s Office of the Privacy Commissioner for Personal Data (PCPD) has launched an investigation into a suspected data breach involving SmartPLAY,...","Paul Parashchak reports: Hong Kong’s Office of the Privacy Commissioner for Personal Data (PCPD) has launched an investigation into a suspected data breach involving SmartPLAY, the government’s online booking system for public sports and recreational facilities, potentially affecting 90,000 users. The incident emerged after several users reported receiving emails containing SmartPLAY verification codes despite not..."
@@ -136,7 +274,6 @@ Dave Bittner: What’s the take-home for you? For folks who read this research, 
 Ismael Valenzuela: The takeaway would be, you know, stop treating these intrusions like something you can fix with one single -- with a silver bullet. Stop looking for one single bad indicator to just, like, start the response. You have to focus on, first, building a defensible, secure architecture and a defensible security monitoring program, and at the same time, focusing on knowing what normal looks like in your environment. It’s the boring stuff. This is, to be honest, this is the boring thing about security. It’s the day-to-day operations. It’s the limiting of the privileges, the continuous daily monitoring of things that can help you to pull that thread and find out something early in the attack chain. And remember, it’s not just about preventing all bad things from happening; it’s detecting this, like a type of malicious activity, early in the attack chain so you can save yourself from having, you know, to deal with this type of incident response. [ Music ]
 
 Dave Bittner: Our thanks to Ismael Valenzuela from Arctic Wolf for joining us. We’ll have a link to their research in our show notes. And that’s Research Saturday, brought to you by N2K CyberWire. We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing world of cybersecurity. If you like our show, please share a rating and review in your favorite podcast app. Please also fill out the survey in the show notes or send an email to cyberwire@n2k.com. This episode was produced by Liz Stokes. We’re mixed by Elliot Peltzman and Trey Hester. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening. We’ll see you back here next time. [ Music ]"
-21cedc8cfcb5,b6d896cfef92,2026-11-28 07:24 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,N/A,Article,"A data centre cyberattack could disrupt an economy, warns Accenture’s Harpreet Sidhu",https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV2U0T2RZYWtjekJLRTlxNnlNUmdZZ1BPX3RObEZWM09uLTlpNEdMUl9TT25zNTQ2ZVJIb2pTVk0tVE5kTEtMTXltUksxRUtObk52MXd1bVJHQnZ0SDdoTW1RTDBIa05OelZzejhZMGdmRm1pbU9NUGEzR09YeE1pcTRBbWZfdEt0T3hTS0FfMWFmaHJJdDVrQWFPS1VqMzVtbHhTcE9WR3JaQmlBWWc1Qkk2N1ViSVdFODRwSTFWelI1RHVQdXFaSlZ5bkVKUlBMR2EtdVZOdERhZVdsX2J2Z1BMZWNod9IB6wFBVV95cUxOR0JGazdKb1NfTmJmV3NTbE9Rdmw0cnowMEljZ1V1UG9FWFliWGtRZFNDSk8tLUl4X240ZHR1UXVOdXBJNW1zODFmNVVpbF9leGVyeHpNYWRfQmNXN2FTNEN5dDJGYmNUTGEteEozYkd6U0w4NjFZVm9JYjc0dTVHWVJlLTB5emprY09Peml0QXd0Uk82MU00RURkZGl1OFYwWVZBRURNYVk2eC1Ia01yakduUUpjU1dNaVExdVVVLUdZSTJ6VXdfNW14bXdncUFaaTBpNTB4cXpiR1c1QUtSVDNNVnR3ZEtLalBV?oc=5,,
 55eeffbf0c00,da8d3d785683,2026-11-28 03:44 UTC,"Attacks, Breaches & Threat Intel",1Password,CSO Online,Code Security; Data Security Posture Management; Identity Security Posture Management; Email and Collaboration Security,Article,"1Password data breach included some customer info, internal source code",https://www.csoonline.com/article/4254142/1password-data-breach-included-some-customer-info-internal-source-code.html,The attacker also copied source code from private repositories and accessed the continuous integration/continuous delivery (CI/CD) system; while 1Password said that the source...,"1Password is reassuring customers that their password vaults are safe after the theft of both account records for a subset of its users and source code from its private repositories.
 
 The company said it began investigating the incident on November 19, after it detected indications that an employee’s corporate GitHub account had been breached.
@@ -1411,73 +1548,6 @@ analyze reviews and identify recurring product issues;
 tailor your search to stores in your country.
 
 * Discounts of up to 45% until December 6, 2026, then up to 40% until December 31, 2026."
-36b969f67ce3,36b969f67ce3,2026-11-26 12:15 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Email and Collaboration Security; Identity Security Posture Management; Threat Intelligence,Article,Fake paid expert interviews impersonate brands to steal Google logins,https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/,"The campaign was discovered by cybersecurity firm Push Security, which has tracked it since October 13 and found that they impersonate eight companies: Accenture, American...","An ongoing phishing campaign dubbed ""GoodGuys"" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars.
-
-The attacks offer recipients up to $600 for a 45-minute interview in an attempt to get them to sign in with their work accounts to participate.
-
-The campaign was discovered by cybersecurity firm Push Security, which has tracked it since October 13 and found that they impersonate eight companies: Accenture, American Express, Coca-Cola, Culver's, Google Cloud, Nvidia, SpaceX, and Spotify.
-
-The threat actors abuse legitimate email and event platforms, including HireVue, SendGrid, Mandrill, and Cvent, to distribute phishing links.
-
-In one attack, a phishing email sent through HireVue invited recipients to attend a Google Cloud webinar about deploying AI applications into production.
-
-The threat actors use domains themed around interviews, webinars, and research studies, creating brand-specific subdomains to host the phishing pages, such as:
-
-accenture[.]international-interviews[.]com
-
-nvidia[.]feedback-study[.]com
-
-google[.]webinar-cloud[.]com
-
-spotify[.]interview-experts[.]com
-
-Clicking the phishing links typically takes recipients to a CAPTCHA challenge before displaying a website impersonating the company that supposedly sent the invitation.
-
-Each website features customized branding and lures, with the Nvidia phishing site offering $500 to participate in an AI feedback study and the Accenture site offering $600 for an expert interview.
-
-The sites ultimately prompt visitors to sign in with their Google accounts to validate their invitations, allowing the attackers to steal their credentials. The phishing kit specifically targets corporate accounts and rejects email addresses associated with Gmail, Yahoo, and Outlook.
-
-Unlike adversary-in-the-middle (AiTM) phishing kits that use reverse proxies to relay legitimate login pages, GoodGuys uses fake authentication forms controlled by an attacker-controlled server.
-
-After victims enter their Google credentials, the phishing page can display various multifactor authentication (MFA) challenges, including requests for SMS codes, authenticator codes, and Google sign-in prompts requiring users to select a matching number on their phones.
-
-The kit also includes fake Okta authentication forms and support for Okta Verify push notifications.
-
-Push Security believes the threat actors manually attempt to log in using the stolen credentials, instructing the phishing page to display whatever MFA or security challenges Google or Okta show during authentication.
-
-Similar techniques were used in vishing-based data theft attacks linked to the ShinyHunters extortion gang earlier this year to steal corporate single sign-on (SSO) credentials.
-
-Once the process is completed, the phishing kit redirects victims to another website or displays a message thanking them for their application.
-
-The researchers believe the phishing kit may have been developed using an AI coding assistant, based on hidden accessibility labels found in every analyzed version of the kit.
-
-""The sign-in card in every build carries two hidden labels: ""Sign-in simulation"" and ""GoodGuys sign-in simulation."" They sit in accessibility text that only screen readers announce, so a visitor never sees them. We think the label is a leftover from how the kit was first built,"" explained Push Security.
-
-""Calling the page a sign-in ""simulation"" for a made-up company is the kind of framing someone would use to get an AI coding assistant past its guardrails when asking it to build a phishing page. The label then stayed in every build we've collected.""
-
-The researchers also discovered a potentially related phishing campaign that uses fake Coca-Cola interview invitations and the Evilginx phishing kit to target Google Ads accounts.
-
-While both campaigns used the same abused SendGrid click tracker and identical Coca-Cola branding assets, differences in their code and infrastructure prevented researchers from conclusively linking the attacks to the same threat actor.
-
-Uncover email threats your existing defenses may miss.
-
-Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud.
-
-See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes.
-
-Start your free email security scan.
-
-Related Articles:
-
-New Inception extortion gang launches large-scale vishing campaign
-
-Fake OpenAI, SpaceX events used to steal Microsoft, Google accounts
-
-SYS010 malware abuses browser management to spy on Gmail, Outlook
-
-Radware discloses breach exposing customer cloud access keys
-
-Microsoft Azure flaw exploited to steal customers' API credentials"
 a6311f55a33a,2e72feb42fad,2026-11-26 17:06 UTC,"Attacks, Breaches & Threat Intel",,SecurityWeek,Other/General,Article,FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’,https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/,"FIFA was the victim of a cyberattack that saw hackers gain access to what soccer’s world governing body describes as a “limited set of personal and business information,” it...","FIFA was the victim of a cyberattack that saw hackers gain access to what soccer’s world governing body describes as a “limited set of personal and business information,” it said Thursday.
 
 “FIFA is working closely with the relevant authorities, including law enforcement,” the organization said in a statement sent to The Associated Press.
@@ -1494,59 +1564,6 @@ Advertisement. Scroll to continue reading.
 
 Infantino is also trying to extend his 11-year presidency of FIFA to 2031. He is the favorite when the election is held on March 18, with Kohzo Tashima of Japan and Philippe Diallo of France the other candidates."
 b8eebf36b620,225461276b16,2026-11-26 16:29 UTC,"Attacks, Breaches & Threat Intel",,The Register Security,Data Security Posture Management,Article,'Significant number of customer records' pwned in Flight Centre Travel Group breach,https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360,"Travel giant Flight Centre Travel Group (FLT) says ""a significant number of customer records"" may have been accessed by ""unknown persons"" following a cyberattack","Travel giant Flight Centre Travel Group (FLT) says ""a significant number of customer records"" may have been accessed by ""unknown persons"" following a cyberattack. The Brisbane-headquartered company said the incident affected a third-party accommodation booking system used by Flight Centre, Travel Associates, Cruiseabout, and some independent travel agents. Its disclosure [PDF], filed with the Australian Securities Exchange today, added that it was aware that records were accessed, but cannot definitively say how many were exfiltrated. Flight Centre is working with the supplier and incident response specialist Mandiant to establish the scope of the incident. An initial review suggests most accessed records contained only customer names, some with basic travel information. A ""very small percentage"" may also include birth dates, email addresses, limited passport details, phone numbers, or, in rare cases, health or mobility information. Flight bookings and corporate travel use separate systems and are unaffected, the company said. ""FLT values customer privacy and data security,"" the company said in its disclosure. ""The company understands that an incident like this can be unsettling for customers who may be affected, and we apologize for any concern this causes."" Investigations remain ongoing, but FLT has already contained the attack, rotated keys and credentials, and increased system monitoring, it said. The company said it would contact affected customers directly. Its brands continue to operate normally, and travelers should proceed with their plans. Customers should independently verify unexpected messages about their bookings before clicking links, opening attachments, or sharing personal information. The attack on FLT follows others that have hit booking systems in the past year, including those on Booking.com and BWH Hotels. More recently, another Australian business, RMS Cloud, which provides booking software to travel and leisure companies, also acknowledged a breach that led to WhatsApp scams in late October. Numerous reports of travelers being targeted with messages that contained their names and booking details hit local news outlets at the time. Customers were sent convincing messages seemingly from the hotels they had booked, and according to Australia's National Anti-Scam Centre, the scams appeared to be financially motivated. Muhammad Yahya Patel, vCISO and cybersecurity advisor for EMEA at Huntress, said attackers targeting booking systems is a ""familiar supply chain story"" that has a greater impact than simple data theft. Speaking generally about the risks of exposed travel records, Patel said: ""Unlike a compromised email address or phone number, a passport can't be changed easily or quickly. For affected customers, the practical risk extends well beyond the immediate breach. ""Passport details combined with names, addresses, and travel history create a comprehensive identity profile that enables document fraud, identity theft, and targeted social engineering that could persist for years."" ®"
-8e36c123a3c5,8e36c123a3c5,2026-11-26 10:23 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Endpoint Security; Code Security; Email and Collaboration Security; Identity Security Posture Management,Article,Remus malware steals Gmail messages via fake Google Sheets extension,https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/,"The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's...","The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service.
-
-On November 8, the Remus infostealer developer started advertising the alleged Gmail zero-day flaw that allowed the malware to collect emails even if victims changed their passwords and revoked all sessions.
-
-Threat intelligence company Hudson Rock investigated the claims but came to inconclusive results. The researchers noted that evidence from the malware customers matched the seller's pitch, although there was no technical proof that a zero-day vulnerability was being exploited.
-
-GenDigital and Invoke RE researchers published their independent findings yesterday, explaining that the advertised “zero-day” was just a malicious Chrome extension installed on the victims' browsers.
-
-The extension is designed to steal unread emails from signed-in Gmail accounts. It can also survive password changes and session revocations because it remains installed in the victim's Chrome browser.
-
-Its access to Gmail stops when the active session ends, and resumes again when the victim signs back in.
-
-GenDigital discovered the extension after reverse-engineering the Remus infostealer. The researchers found no trace of an email-stealing module, suggesting that the functionality is implemented via an add-on.
-
-“In a nutshell, the loaded module is a native DLL whose sole purpose is to install a malicious extension into Google Chrome, which, notably, is the only browser it targets,” GenDigital explains.
-
-“The extension itself is bundled directly inside the DLL, stored as an unencrypted ZIP archive in its .rdata section.”
-
-GenDigital explains that Chrome versions 137 and later removed a command-line option that allowed malware to load extensions.
-
-Remus takes a complex route to overcome this restriction, editing the victim’s Chrome profile to register the malicious extension and then enabling ‘Developer Mode’ in the browser, which is required to run unpacked extensions.
-
-The extension uses the name “Google Sheets,” copies the description of Google Docs Offline, and requests access to all websites.
-
-Once active in the browser, it checks for unread emails every minute across up to 10 account slots and retrieves them in full, in raw format.
-
-The extension sends the email subject, message body, sender, and victim’s email address to its command-and-control server, along with a campaign identifier.
-
-Failed uploads are queued and retried, while a local record helps the extension keep track of what has succeeded so it doesn’t send duplicates.
-
-Although the extension also parses attachment filenames, it does not send those to its operators, so this feature may not be fully implemented yet.
-
-To defend against this threat, users are advised to download software only from trusted sources and scrutinize “chrome://extensions” for rogue installations or unexpected activation of Developer Mode.
-
-Uncover email threats your existing defenses may miss.
-
-Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud.
-
-See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes.
-
-Start your free email security scan.
-
-Related Articles:
-
-SYS010 malware abuses browser management to spy on Gmail, Outlook
-
-Fake security tools on GitHub push backdoors and infostealers
-
-Vercel rolls out new protection against stolen session cookie attacks
-
-LiteLLM release pipeline hacked to distribute info-stealer malware
-
-Microsoft’s Agent Framework PyPI package compromised to steal credentials"
 e34a680d9bf3,e34a680d9bf3,2026-11-26 20:43 UTC,"Attacks, Breaches & Threat Intel",,The Hacker News,Endpoint Security; Code Security; Threat Intelligence,Article,"North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html,""" PolinRider attack from May 2025 The development comes as OpenSourceMalware said it discovered a PolinRider attack from May 2025, predating the earliest documented victims by...","The threat actors behind the PolinRider campaign have been observed planting a Python loader in GitHub repositories, as evidence emerges that the activity may have started as far back as February 2025.
 
 ""The loader hides in a small utils package or in conftest.py,"" SafeDep said in a report published this week. ""When Python imports the file, the loader reads the newest transaction that an Ethereum wallet sent to itself. It decodes the input data of that transaction as JavaScript and runs it with Node.js.""
@@ -2272,7 +2289,6 @@ In response to the intrusion, 1Password disabled the compromised GitHub account,
 
 The company said its investigation, conducted with independent cybersecurity experts, is still ongoing. Customers do not need to take any action, but have been advised to watch for phishing attacks that could exploit news of the incident."
 38f6f966ec7e,38f6f966ec7e,2026-11-26 08:00 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,N/A,Article,Cyprus Becomes Espionage Target for Iranian Hackers,https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers,,
-b6d896cfef92,b6d896cfef92,2026-11-26 06:05 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,N/A,Article,"Accenture’s Harpreet Sidhu says hackers have the AI edge, but…",https://news.google.com/rss/articles/CBMixwFBVV95cUxOVk9ZUEw2NEtsRk5ab0RXdk5vMS13aHRUY0ZCTnIzTGJUcXlxV1F3eDhqYS1VS0lZbWJSZDBjWDQxVktvRFBKcTNZNmdYS1Vkd2NMdGtFNWJObHp2RjJBUDhJMjFWTDdncGkzZ1JhaEI2OFktVWxsaVF5LUlucGl0eFFuOEMza1R2Zjd0N2FUNDd4VmVLM25xR2NPOEtKTHYzQi0yVmhPOXFsd2FKaXUzMTBIcFhGN2JZekVjaWpwWFFZWGJGdWJR0gHMAUFVX3lxTE1DXzRJQm9PbGc3QUh0NGJ4UExSc3kxNnRGZmpXVF96UUlHa0VIVjFfRVQ1U29QdUQzdjNuN2dzNDB6N2lwc09sLVBJT1ljdWQ1TDQ2MGdhSU5US1FkOVpJQlR4WVFQTXdVRXpzaWRqaE05UVluQ24wODJ0NXg1WmpfaV82T1cxTjJlVmpKRGxJV29zSWFkaGd3eXctRDhQcmwyNkhlaXZJY0RvUlo1Ym1PX1A3c0ZuTnJ5NlhsWHZUbTI2ZVd5OFVkU2Nneg?oc=5,,
 bcb3bf1bd462,bcb3bf1bd462,2026-11-26 05:33 UTC,"Attacks, Breaches & Threat Intel",Qualys,Qualys Blog,AI Security; Network Security; Code Security; Endpoint Security,Article,What Two Million Canary Prompts Reveal About AI Supply Chain Security,https://blog.qualys.com/product-tech/2026/11/25/ai-prompt-leaks-dragos-canary-study-ai-supply-chain,"Qualys detects known vulnerabilities and default credentials in servers such as Ollama, vLLM and LiteLLM, and AI detection and response (AI-DR)¹, an extension of Qualys EDR to...","Executive Summary
 
 To evaluate the security of the AI supply chain, Dragos seeded approximately two million AI prompts with canary URLs and credentials. The investigation revealed that prompt data was stolen from at least three AI hosting providers and from the system of a Chinese AI lab, which accessed secret URLs from prompts marked for zero data retention. No security team can audit the providers its prompts pass through, whether they are foreign or domestic. Every team can test its own side: the models it calls and what goes into each prompt. Qualys TotalAI maps the models and AI services in use, red-teams any model with a chat completion endpoint (including foreign models), and detects secrets before they reach a prompt.
@@ -4099,7 +4115,6 @@ And, in some ways, the much-lauded defensive AI capabilities can make things wor
 The tools are improving all the time, Powers says, but she recommends security leaders not to wait for better technology to come along.
 
 “If you’re sitting and waiting, you become more of a target because you’re falling behind,” she says."
-2ba22e948203,2ba22e948203,2026-11-25 07:46 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,Beyond hacked fridges:,https://news.google.com/rss/articles/CBMisgFBVV95cUxQcXVhZkJsMlM5anh1N25QQ1JxUERvdWZ4LVFaSTdTUTBIY0dGMVJyYmctV3dqTzJqSlRmTUdtbmtnQzB1a2x0ZVd6dE40ZEhGVE91d2hKVmp1bnptZ2ZsaGdRQ2tCUEZHTG5pdDJDREhaT0NOYTRPS3hvRmtIMmtYMzVDYnp5akFqZ2s2V1pqaTlWQjh3aVFqUDFFd0NueHhIc0dfMGNKUE1vbUl6eU9yRFZ3?oc=5,,
 53a8a165ab30,1b2ec6a0d346,2026-11-25 12:20 UTC,"Attacks, Breaches & Threat Intel",Check Point,The Hacker News,AI Security; Server & Workload Protection; Threat Intelligence; Vulnerability Management,Article,Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign,https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html,"In one case, the attackers have been found using an automated scanning and exploitation pipeline to compromise an HFS server using CVE-2026-61500, a critical flaw in Rejetto...","An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world.
 
 The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13 (GT13), is assessed to have targeted organizations in the financial services, energy, government, transportation, mining, engineering, and manufacturing sectors across the U.K., Ireland, France, Netherlands, Greece, Germany, Austria, Bulgaria, Poland, India, Thailand, Vietnam, South Korea, Hong Kong, China, Australia, and the U.S.
@@ -4355,6 +4370,7 @@ The bottom line
 Convenience features become an attack surface the moment they persist. This is a good reminder that security fundamentals still haven’t changed: least privilege, short-lived credentials, and runtime visibility. For AI agents these fundamentals just need to be applied to a new kind of user that works faster than you and never gets tired of clicking yes.
 
 Want the full data behind the numbers above? Read A First Look: Under the Hood of AI Agents."
+a4847d0ca29e,a4847d0ca29e,2026-11-24 23:30 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,AI Security,Article,What Chasing the Holy Grail of Hacking Was Like,https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking,"io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised...","Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research."
 f38eb5709c25,f38eb5709c25,2026-11-24 14:35 UTC,"Attacks, Breaches & Threat Intel",,Security Now,AI Security,Podcast,SN 1106: ARTEX - Agentic AI-Driven Cyberattacks Are Happening at Scale,https://twit.tv/shows/security-now/episodes/1106,"AI-powered pen testing frameworks like ARTEX are now fueling real-world cyberattacks at unprecedented speed and scale, making the internet actively hostile for organizations of...","AI-powered pen testing frameworks like ARTEX are now fueling real-world cyberattacks at unprecedented speed and scale, making the internet actively hostile for organizations of every size. Steve and Leo both examine the chilling reality of automated, always-on adversaries and the constant scramble to keep up.
 
 An overview of the past several weeks of widespread outages
@@ -10580,7 +10596,6 @@ We infiltrated a criminal phishing panel: here’s what we found - Push Security
 Extortion in the Enterprise: Defending Against BlackFile Attacks - RH-ISAC
 
 Vishing for Access: Tracking the Expansion of ShinyHunters-Branded SaaS Data Theft - Google"
-823f215c771e,823f215c771e,2026-11-20 22:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: EY,N/A,Article,Friday Footnotes: PSA for the 'Accountants Are Cooked' People; KPMG Canada Hit By 'Cyber Incident' | 11.20.26,https://news.google.com/rss/articles/CBMiywFBVV95cUxONE9lTDNITEdGS0t1WmRTOFpwWXdMRVNuSlB3dExmNjJ5LTczMl9tZFZxVVBrWkFLU1JwMXJibDN5eFAxMnp0STU0d0V0c1hucVdvVEtsTU1YSmExMnhaOXByOVpZS0g1aVI0cUVIOHN1R0VvSzJ4UTNWbVFKM001X0txbU92UkNDTFFYSnNNOUNHV2JwZ0lGQ3JvRXpERXBReWZKLU11SnZHSi1OaHVYZlMtNzE5TUVsaUhzd09uOTV0ci1XQzJGaXRuaw?oc=5,,
 31eaade94ee5,31eaade94ee5,2026-11-20 22:27 UTC,"Attacks, Breaches & Threat Intel",,The Register Security,Identity Security Posture Management; Data Security Posture Management; Email and Collaboration Security,Article,"Visa, Mastercard theft included info useful for phishing, but not draining bank accounts, say researchers",https://www.theregister.com/cyber-crime/2026/11/20/visa-mastercard-theft-included-info-useful-for-phishing-but-not-draining-bank-accounts-say-researchers/5311478,"In that attack, which the threat hunters said began on October 14, cybercrims used compromised identity and access management (IAM) credentials associated with Qubole's AWS...","Visa and Mastercard customer info leaked by the data thieves and extortionists who claim to have stolen it from the financial giants doesn’t include card numbers, passwords, or home addresses. On Thursday, Visa, Mastercard, and JPMorgan Chase confirmed to The Register that they are investigating third-party breaches that may involve customer information. Ransomware and extortion crew n0n claimed to be responsible for all three, and on Thursday published samples of the stolen files – data-theft groups typically leak some of the compromised data ahead of the official extortion deadline in an effort to put more pressure on victim companies to pay the ransom demand. Researchers at SOCRadar, a threat-intelligence firm that has been tracking n0n since it emerged in September, have parsed all 14 files in the n0n’s published Visa and Mastercard archives, and told us that the files don’t contain any financial details belonging to banking customers. “We found no card numbers, expiry dates, CVVs, passwords, dates of birth, or home addresses in any file,” Ensar Seker, SOCRadar chief information security officer, told The Register. “Visa's statement that no card numbers were affected matches our scan.” Mastercard previously said that stolen data included a “limited amount of email addresses – non-payments information” from a subset of cardholders in a benefits program. According to SOCRadar’s analysis, the leaked files do contain mobile numbers, Bank Identification Number (BIN) prefixes, and dated airline, hotel, and restaurant bookings. So while the data doesn’t include card or account numbers that crooks could use to drain customers' bank accounts or rack up massive credit card bills, “that detail is what a fraudster needs to pose as a concierge desk or a bank,” in an email or voice-phishing social engineering attack, Seker said. It’s also worth noting that the published files only represent about 0.4 percent of the data n0n claims to have hoovered up in the breach: about 4.3 GB and 1.9 million marketing events. “So a further release is possible,” according to Seker. Plus, both datasets come from the same upstream provider, we’re told. They use the same 27-column booking layout, placeholder text, and CRM ID format, Seker said, noting that the most recent record in each stops 69 seconds apart on Oct 26. “This looks like two card programs run on one provider's platform,” he said. “The pattern looks like a batch copy from a marketing and reporting store.” Customer data has left the building The security shop hasn’t analyzed the Chase customer data that n0n also claimed to have published. All three financial firms attributed the compromises to a third-party provider, and while nothing in the stolen files name the vendor, the timing matches up with a Qubole supply-chain campaign disclosed earlier this month by Wiz, working with Google's Mandiant incident responders and AI data security company Sentra. In that attack, which the threat hunters said began on October 14, cybercrims used compromised identity and access management (IAM) credentials associated with Qubole's AWS account to access dozens of downstream-customers’ environments, stealing secrets and other sensitive data from S3 buckets. N0n also claimed to have carried out this attack. “The timing fits the Qubole supply-chain campaign,” Seker said, adding that this is his company’s assessment, not a confirmed finding. ""If it's right, Qubole would be the access path rather than the holder of the data, and the files point to a concierge-services operator behind the brands.” Qubole’s parent company Idera did not respond to The Register’s inquiries. The financial institutions declined to answer our questions about which provider(s) was compromised in the breach, and whether Qubole was the access path by which their customers’ data was exposed.®"
 0380dea2adeb,0380dea2adeb,2026-11-20 19:07 UTC,"Attacks, Breaches & Threat Intel",Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; AI Security; Email and Collaboration Security; Vulnerability Management,Article,Incident Response at Machine Speed: What Black October’s Record Case Volume Reveals About Today’s Threat Landscape,https://arcticwolf.com/resources/blog/incident-response-at-machine-speed-what-black-octobers-record-case-volume-reveals-about-todays-threat-landscape/,"Organizations are also rapidly adopting AI tools, integrations, and services of their own, expanding the attack surface that their adversaries could exploit","The scale and severity of cybersecurity activity in October 2026 was unprecedented. Arctic Wolf Aurora Incident Response handled 78% more non-Arctic Wolf customer cases than the average month, and sophisticated network intrusion incidents, including ransomware, for non-Arctic Wolf customers rose by 96%, accounting for nearly all of the growth. Attackers aren’t just more active. They’re more dangerous.
 
@@ -11038,7 +11053,6 @@ According to the report, the ransomware landscape continues to be fairly concent
 While the researchers identified 100 active ransomware groups, eight groups accounted for approximately half of attributed incidents. Among those eight groups, the top three (Qilin, INC Ransom and The Gentlemen) together accounted for 30%.
 
 The leading group itself, Qilin, is reportedly responsible for 15% of observed incidents."
-933f99122504,933f99122504,2026-11-20 14:14 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Confirms Security Breach as Third Party Accesses Confidential Client Files,https://news.google.com/rss/articles/CBMia0FVX3lxTE5mRjh3S1hCazdQN0NQTmt0THg2VGUwMUN1Q0RBVW1BNEctM2hQZjdUY2gzTDgycXZNSS1vMEtsai1JYjFRYk03TU1FNHpTSEwzWW03U0YtUWZKX0VaUERZMXg0ZVlwT2wxalFV0gFwQVVfeXFMTVhVU3J1cHVTemtzZDFkdXlUU3JNb09NclNNT21zWjctUEFOZE4zZmdRZ3JNZDZhUERpcWo2X05CQU9aTExidUVabXJ5bjBBN3diS3Nia2tqWkhRbVdib2hCNmtOVkRhUmtnSi01a0k4VA?oc=5,,
 6699bd2bfb1d,6699bd2bfb1d,2026-11-20 13:49 UTC,"Attacks, Breaches & Threat Intel",,Malwarebytes Labs,Endpoint Security,Article,US launches center to disrupt scams and warn victims sooner,https://www.malwarebytes.com/blog/news/2026/11/us-launches-center-to-disrupt-scams-and-warn-victims-sooner,"Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android",".kadence-column491337_ded6e7-0b > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column491337_ded6e7-0b > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column491337_ded6e7-0b > .kt-inside-inner-col{flex-direction:column;}.kadence-column491337_ded6e7-0b > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column491337_ded6e7-0b > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column491337_ded6e7-0b > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column491337_ded6e7-0b{position:relative;}@media all and (max-width: 1024px){.kadence-column491337_ded6e7-0b > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column491337_ded6e7-0b > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -11563,7 +11577,8 @@ The actor also used Good Game, a publicly available Python infostealer that coll
 The toolset also included a clipboard hijacker that swapped copied cryptocurrency wallet addresses for ones the attackers controlled. Talos did not see how the malicious files reached victims and gave no victim count.
 
 An operational security mistake also left the actor's file server publicly reachable, Talos said, giving researchers a view of its toolset and C2 settings."
-3d7412579f0f,aa954e3f985a,2026-11-20 06:51 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5,,
+933f99122504,933f99122504,2026-11-20 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Confirms Security Breach as Third Party Accesses Confidential Client Files,https://news.google.com/rss/articles/CBMia0FVX3lxTE5mRjh3S1hCazdQN0NQTmt0THg2VGUwMUN1Q0RBVW1BNEctM2hQZjdUY2gzTDgycXZNSS1vMEtsai1JYjFRYk03TU1FNHpTSEwzWW03U0YtUWZKX0VaUERZMXg0ZVlwT2wxalFV0gFwQVVfeXFMTVhVU3J1cHVTemtzZDFkdXlUU3JNb09NclNNT21zWjctUEFOZE4zZmdRZ3JNZDZhUERpcWo2X05CQU9aTExidUVabXJ5bjBBN3diS3Nia2tqWkhRbVdib2hCNmtOVkRhUmtnSi01a0k4VA?oc=5,,
+becdcde94737,aa954e3f985a,2026-11-20 06:51 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFRSUFlia0g2RkJnQ0hIRFdSUmN1eWZ2LUloaGUzSFlZbWsycGhNUFVwX2RZVnBYSFBnRFk0Njk3STJGTlNuMHVqbkN1aEFDaFE1RjFxQ2dCNnNQRFliTmVFb3k0V2J3QVJJRXV1UlUyYzNwcTEyTkR1V3MxSWNUcWRlUUV0UkU?oc=5,,
 0d4c51d7d5c7,0d4c51d7d5c7,2026-11-20 03:10 UTC,"Attacks, Breaches & Threat Intel",,CSO Online,Code Security; Endpoint Security; Vulnerability Management,Article,A single pull request could have handed attackers the keys to Microsoft’s software supply chain,https://www.csoonline.com/article/4251117/a-single-pull-request-could-have-handed-attackers-the-keys-to-microsofts-software-supply-chain.html,"Researchers from pen-testing company Cycode have discovered a now patched critical zero-click supply chain vulnerability in the open-source Windows Package Manager (WinGet),...","The most dangerous actor in a software supply chain may now be an automated script with powerful credentials and no idea where it’s sending them.
 
 Researchers from pen-testing company Cycode have discovered a now patched critical zero-click supply chain vulnerability in the open-source Windows Package Manager (WinGet), which sits on billions of devices worldwide.
@@ -13425,6 +13440,7 @@ Many aren’t. They’re more likely to contain insecure services/apps, pre-inst
 4cca3049d084,4cca3049d084,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Endpoint Security; Threat Intelligence,Article,Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline,https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5,,
 371871fa52df,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada confirms cyber incident, unauthorized access to some clients' tax documents",https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHBJTlVPV2tPVy1SX1piYW9ISU0zYk42NU9LWE14QmtRWXhScUxMWU9yc3Z2ZTMtWkl6eVZvejdoRklHdmY3MFFZNkFZWjFSaXRuWmdTMmQtZDVEblVaVzlhem1ES3E2Wm9FUno2OTRVQ1VHdDlYeGVWb2RkWnFoUlVaOFU4NkYzcjJZSUY5NHloX3dVVmNzT2h6QWtyWkxxS1laTXdBSDlybHlmVjBfaDh5YkpqNnhRbWc?oc=5,,
 bd0472713bf4,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada client documents accessed in cybersecurity breach, accounting firm says",https://news.google.com/rss/articles/CBMid0FVX3lxTE95SU9EbUdib1FPZDF0bDRyY1lBbXU4VmJ0eEgzaEk2Y25maTNQVG0yeVQydmlmcGNPREpCY1pLTWhndXRnbnQ5T2k1YnNkUWg3bjMwX25rSkRkc1NvZW9meC1Ra002ZFpPbDJqTDdhV2J4QUlCMzlv?oc=5,,
+049503c0966b,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5,,
 609e62675b98,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Says Client Tax Records Accessed in Cybersecurity Breach,https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlN3eGJPeVg4N3MwN0k0QTkzNmd1TDd2R2xneERvU0w4YTlXQWxZaUVFVmhCMnNHZGE5YnBuTU41a0VfZ3dOYmxMV2hYdXNFakFJZXR3Vl9yOE5VR0FGTTRIdTNSTEdkdm9oWnloYjJTTlRodmIzdFROYnJUbEx0NjlzekdENmw5cDgtc3k5cVdTQQ?oc=5,,
 d364d752172b,d364d752172b,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Endpoint Security,Article,RMM Alerts at 2 AM: An MSP and SOC Incident Response Story,https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response,"Once Huntress confirmed the attacker still had access, TruePath locked down the client's environment again and finished the cleanup it had started after the first incident","Cybercriminals don't check the clock before they go hunting for gaps. In early September, a 2am alert in the Huntress Security Operations Center (SOC) flagged suspicious remote monitoring and management (RMM) activity. It was in the client network of a managed service provider (MSP), TruePath IT, and close to 1,000 endpoints were at risk. Twelve days later, the alert queue lit up again, indicating that the attacker still had access to the environment. These two incidents cost the client an estimated $3 million in downtime and a lot of stress.
 
@@ -13504,7 +13520,6 @@ Alternate link.
 Tags: France, infrastructure, Internet of Things, Iran
 
 Posted on November 18, 2026 at 7:05 AM • 3 Comments"
-a95b0a615c1a,aa954e3f985a,2026-11-19 00:53 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVm5Mc0ZpeXNTOFVPTXdIUFhQcUs0R2E5VkJNbkR0eXN6dDlJNFBkcWowX2JhRnh6Q3NFdTEyMnFsYXdaak8xMHZ5RUUwX2lGMV9uLVF5amctdlNDRjZqWjBKT3dnU25WbzJqeUtWVko0ODBvVnVmVjRIX3BRZ1hOaXY5NGFORERSWkZ3RUpKcl9LMXhRUVgxcE9ReF92NjF4aDBOQjh4TjZpNmIxcG81TWtReFRfVVJGdUdLR3dzLU5FOVUzSVVtTjRKaVlFbTNqckk2SEJmNEJFOW4zWXJDZm4zVQ?oc=5,,
 b1865264dac3,b1865264dac3,2026-11-19 00:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Datadog Security Labs,Identity Security Posture Management; Code Security,Article,Age of Entitlement: Privileges in Entra's access packages,https://securitylabs.datadoghq.com/articles/entra-access-packages-part-1-privileges/,Attackers may target access packages with these resources to elevate their privileges,"This research was presented at Hybrid Identity Protection Conference (HIPConf) on September 10, 2026.
 
 Key points
@@ -14577,6 +14592,25 @@ That makes relying on static protections alone increasingly difficult. Defenders
 The tools may keep changing, but the goal for defenders remains the same: detect the attack as it develops, understand how the different stages connect, and stop it before the attacker reaches the objective.
 
 The post Same Attacks, New Speed: The Rise of Agentic Offensive Frameworks appeared first on Cato Networks."
+502240caa702,502240caa702,2026-11-18 14:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelLabs,AI Security,Article,"LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails",https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/,"For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to...","In his LABScon 26 talk, Mauro Vignati, Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC), argues that guardrails cannot address the deeper problem with frontier AI. Advanced cognitive capabilities are now distributed through the same on-demand, as-a-service model that has shaped industry, and later cybercrime, for seventy years. That model was designed for industrial efficiency, not for technology this powerful.
+
+Vignati traces the model back to Toyota’s post-war just-in-time production system, built on the principle that customers get only what they need and pay only for what they get. The IT needed to coordinate that system helped give rise to application service providers and eventually to software-as-a-service. Cybercriminals later adopted the same logic for crimeware and ransomware, and hacktivists for DDoS campaigns. In each case the people taking part needed no technical skill of their own.
+
+Model-as-a-service differs from its predecessors because the capability is dual-use at the source, supplied by private technology firms largely independent of who the end users are or what they intend. Vignati explains why criminals who tried to build their own AI systems have largely turned to wrapping commercial ones instead, leaving the legitimate economy to carry the cost of training and infrastructure. He then draws on cybernetics’ law of requisite variety, the principle that any system regulating another must match its complexity, to argue that AI governance has no simple fix. In its place he proposes a layered framework for deciding what a model can do, for whom and under what conditions.
+
+His warning is that as long as the industry keeps offering powerful general-purpose models, criminals and activists will continue to parasitise commercial services.
+
+For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to govern it.
+
+About the Author
+
+Mauro Vignati is Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC). His work focuses on the militarisation of digital space and AI, the exploitation of the cognitive domain as a means of confrontation, and the impact of digital technologies in armed conflict on civilians, critical infrastructure and society. He has more than 20 years of experience in cybersecurity and previously spoke at LABScon 2022.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here."
 47a276032a0c,ce4423c7ffcd,2026-11-18 14:00 UTC,"Attacks, Breaches & Threat Intel",,Infosecurity Magazine,Endpoint Security; Threat Intelligence,Article,Suspected Chinese APT Rebuilds EggStreme Malware After Exposure,https://www.infosecurity-magazine.com/news/eggstreme-malware-rebuilt-after/,A suspected Chinese advanced persistent threat (APT) group rebuilt parts of the EggStreme malware framework after it was exposed by Bitdefender,"A suspected Chinese advanced persistent threat (APT) group rebuilt parts of the EggStreme malware framework after it was exposed by Bitdefender. The company said the timing suggested its report was a likely trigger.
 
 Bitdefender detailed the changes in an update to its cyberespionage research, first published in September 2025. It made no new attribution claim. It assessed with high confidence that the operation targeted multiple Philippine government organizations and with low to medium confidence that it targeted Taiwan, calling the latter a lead, not an established fact.
@@ -14606,25 +14640,6 @@ Despite the rebuild, four behaviors stayed constant: DLL sideloading (getting a 
 Bitdefender's recommendations included restricting built-in Windows tools an environment did not need, detecting DLL sideloading by library name and location, finding unmanaged machines that could still reach workstations and watching for new inbound listeners on workstations.
 
 The company argued that exposure could cost operators more than one campaign, since tooling is often shared. It said that raised a question about handing such operations to autonomous AI tools, where the chance of discovery was high, though its data did not test it."
-502240caa702,502240caa702,2026-11-18 14:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelLabs,AI Security,Article,"LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails",https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/,"For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to...","In his LABScon 26 talk, Mauro Vignati, Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC), argues that guardrails cannot address the deeper problem with frontier AI. Advanced cognitive capabilities are now distributed through the same on-demand, as-a-service model that has shaped industry, and later cybercrime, for seventy years. That model was designed for industrial efficiency, not for technology this powerful.
-
-Vignati traces the model back to Toyota’s post-war just-in-time production system, built on the principle that customers get only what they need and pay only for what they get. The IT needed to coordinate that system helped give rise to application service providers and eventually to software-as-a-service. Cybercriminals later adopted the same logic for crimeware and ransomware, and hacktivists for DDoS campaigns. In each case the people taking part needed no technical skill of their own.
-
-Model-as-a-service differs from its predecessors because the capability is dual-use at the source, supplied by private technology firms largely independent of who the end users are or what they intend. Vignati explains why criminals who tried to build their own AI systems have largely turned to wrapping commercial ones instead, leaving the legitimate economy to carry the cost of training and infrastructure. He then draws on cybernetics’ law of requisite variety, the principle that any system regulating another must match its complexity, to argue that AI governance has no simple fix. In its place he proposes a layered framework for deciding what a model can do, for whom and under what conditions.
-
-His warning is that as long as the industry keeps offering powerful general-purpose models, criminals and activists will continue to parasitise commercial services.
-
-For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to govern it.
-
-About the Author
-
-Mauro Vignati is Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC). His work focuses on the militarisation of digital space and AI, the exploitation of the cognitive domain as a means of confrontation, and the impact of digital technologies in armed conflict on civilians, critical infrastructure and society. He has more than 20 years of experience in cybersecurity and previously spoke at LABScon 2022.
-
-About LABScon
-
-This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
-
-Keep up with all the latest on LABScon here."
 ce4423c7ffcd,ce4423c7ffcd,2026-11-18 13:55 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Bitdefender Business Insights,Endpoint Security; Threat Intelligence,Article,EggStreme Malware: Rebuilt Under Scrutiny,https://businessinsights.bitdefender.com/eggstreme-malware-revises-architecture-infrastructure,"TL;DR: After we published our first EggStreme research in September 2025, we kept monitoring this malware family, and the development we have seen since justifies an update","TL;DR: After we published our first EggStreme research in September 2025, we kept monitoring this malware family, and the development we have seen since justifies an update. Documenting advanced persistent threat (APT, a state-aligned intrusion team) operations matters because these operators depend on staying unseen: once their tooling is public, defenders can hunt for it and find intrusions before they reach their objective. After we published our research, the operators revised their malware architecture and infrastructure, and the timing suggests our report was a likely trigger.
 
 Twelve days after our report, they changed how EggStremeFuel protects its configuration. The loader’s cryptography and payload format followed 14 days later, and they appear to have moved away from the single certificate authority that once linked their servers. Based on our analysis, we assess with high confidence that the operation continues to target Philippine government organizations, with multiple victims. Based on our analysis of the samples, Taiwan is targeted as well, at low to medium confidence. The attribution is unchanged from our first report: a suspected Chinese APT group. This is a technical assessment based on the evidence available to us, not a statement about the involvement of any government.
@@ -16168,7 +16183,6 @@ a874ad4b21c6,a874ad4b21c6,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel
 a050ade7dd8a,aa954e3f985a,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMiigFBVV95cUxQbG9FZC1PTG9sWmJGazRBRVV5UE1JWk1QZHlMVVdMaHNuVXhXZGdTNkFxUVVFQm9jRVdSMzlNb0NoMlJlZkZvdlRDY04tX0RWVVA1UVRZUldEQUNuMUpkaU9XeE1XMlliR2YyUDdyYjlsdDVXNkJrWG40MDZiWEs0UncxcTB3QkwyX1E?oc=5,,
 68210927b49f,aa954e3f985a,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach - National,https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWHhqQVdLOFVWMlg1eEJwOE5PVFd0SDFnQUQtX1drdm9scG9wZF9lQVRBcUdjRmNfbVlfT19CYUY3cVMwcXlmZlgtTzBuOGJHb09oOTViTkt6NllxWXFkaENCUFktUQ?oc=5,,
 ce027339b653,aa954e3f985a,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,Data Security Posture Management,Article,"KPMG Canada client files compromised in data breach, accounting giant confirms",https://news.google.com/rss/articles/CBMivwFBVV95cUxPdnFLZGJaSnhIR25fUExJMDI4R216TFFkNjRidEhYOE1nV1R4a3lzZ2VtZ1RIS21Ga2xxQ2R3dVRsSjNOaGhDMTVIR1FENmtJUFlCNHhTZXhMT1Fza1BncHdaLUtwWWlmNVFrMkp0WmF2TVRka0NEcl95YkJQUlI0S2wwMTZwOE9TUlBjNGYyc1QyeWhuWW9KVFZXdTJGczZMaE52MW0xX09WUHIxT0RxYlVqRzlfdkh3ZU5SSXU0VQ?oc=5,,
-4bcc7c2342b7,4bcc7c2342b7,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Network Security,Article,Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5,,
 714f06e2952b,714f06e2952b,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Email and Collaboration Security; Identity Security Posture Management,Article,What Business Email Compromise (BEC) Looks Like & How to Catch It,https://www.huntress.com/blog/what-bec-looks-like,"6% of Identity Threat Detection and Response (ITDR) signals so far in 2026, according to the Huntress Tragic Quadrant, our ranking of the top attacker techniques by impact","If you're looking for a history lesson on your company's finances, start in your inbox, where you might find invoices and vendor details, along with the renewal haggling that shows exactly what you pay and to whom.
 
 Cybercriminals can be history buffs too. Digging through old email threads shows them exactly who to impersonate and how money actually moves. In 2025 alone, the FBI logged more than $20.8 billion in cybercrime losses, with roughly $3 billion tied to business email compromise (BEC), second only to investment fraud.
@@ -27539,7 +27553,6 @@ send,
 sc-observation-lab
 
 Machine names excluded as a target when the worm pushes its payload to every session on a panel, likely to prevent the attacker from infecting their own devices"
-54da4f317a9c,54da4f317a9c,2026-11-12 01:00 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,N/A,Article,Chinese AI Project Scouts Spies in Taiwan Chip Industry,https://www.darkreading.com/threat-intelligence/chinese-ai-project-scouts-spies-taiwan-chip-industry,,
 e74f704e9abc,e74f704e9abc,2026-11-12 00:32 UTC,"Attacks, Breaches & Threat Intel",,Graham Cluley,Mobile Security; AI Security; Data Security Posture Management; Identity Security Posture Management,Podcast,Smashing Security podcast #492: How hackers turned Russian cars into pumpkins,https://grahamcluley.com/smashing-security-podcast-492/,"So back in 2025, when these particular attacks first started against the Li Auto cars, the criminals were asking for about 250,000 rubles to get a car back. The founder of the Owners Club thinks the attackers are looking up the VIN, the vehicle identification numbers, in leaked insurance documents and databases to...","You’re driving your new Chinese SUV when the dashboard goes dark. Ten minutes later, your phone rings. A stranger says they’ve got the digital key to your car, and would you like it back? Of course you would. That’ll be $550.
 
 Meanwhile, three men have been charged over a scheme that used deepfakes of company bosses to steal around $130 million. Hear more about what happened, and the simple human trick that can foil the fakes.
@@ -28262,7 +28275,6 @@ That's the opportunity I see in Netskope and Vectra AI together: less blind trus
 Because getting through the door shouldn't give an attacker the benefit of the doubt for the rest of the day.
 
 ‍Secure access. Continuous attack defense. That's how Zero Trust becomes more than an access decision."
-d32d17be83fb,d32d17be83fb,2026-11-12 00:00 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,N/A,Article,Japan Pushes Emergency Funding for Cybersecurity as AI-Assisted Breaches Rise,https://www.darkreading.com/cybersecurity-operations/japan-emergency-funding-cybersecurity-ai-assisted-breaches,,
 98a3ee932e41,98a3ee932e41,2026-11-12 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,Five Findings From the 2027 State of Threat Intelligence,https://www.recordedfuture.com/blog/state-of-threat-intelligence-2027,"When I first saw the results of this year’s survey, a few findings stood out to me as especially relevant for anyone who runs, funds, or relies on a threat intelligence program...","The much anticipated State of Threat Intelligence report has just been published. The State of Threat Intelligence report is based on a survey Recorded Future conducted with UserEvidence of 768 cybersecurity professionals at enterprises with at least 1,000 employees. It’s the latest edition in our annual report series, where we gauge how threat intelligence is currently being used, funded, and measured. When I first saw the results of this year’s survey, a few findings stood out to me as especially relevant for anyone who runs, funds, or relies on a threat intelligence program and is planning for the year ahead. Here are my top five findings and why.
 
 1. Cost is the least common reason to consolidate
@@ -30099,7 +30111,6 @@ Jason Christopher, SANS Principal Instructor and author of the report, argued th
 “Industrial security has come a long way over the past decade, and the data this year shows how much is still left to do,” he added.
 
 “What happens after the alarm comes down to rehearsal: who runs the plant by hand, who holds the knowledge that is not written down, and what the fallback is if a vendor is unavailable. Most of the industry has not answered those questions yet.”"
-da3190ddabaa,e8728b7865d7,2026-11-11 08:00 UTC,"Attacks, Breaches & Threat Intel",NCC Group,Google News: NCC Group,Threat Intelligence; Endpoint Security,Article,Who Runs the Ransomware Group Qilin?,https://news.google.com/rss/articles/CBMifEFVX3lxTE4xWGtiSm1lTklJMXNFdXl1ZGFnQjZfdTNPZ2FvU2M0NGprNkdtc01udmhlUDctTThCUkt2QkRCdjF1cWlBTWRXZDRlM0dDb3RqRndOZ21PQzRnblN2eEFqU1h1WHBiVllTVmtRampMNHJzMXdFbC15YnJISW8?oc=5,,
 d7e4213b4a93,d7e4213b4a93,2026-11-11 12:59 UTC,"Attacks, Breaches & Threat Intel",,Risky Business News,Other/General,Podcast,Risky Bulletin: France blames Iran for supermarket freezer hacks,https://risky.biz/RBNEWS632/,"Risky Bulletin Podcast November 11, 2026 Risky Bulletin: France blames Iran for supermarket freezer hacks Presented by Catalin Cimpanu News Editor Claire Aird Newsreader France...","Risky Bulletin Podcast
 
 November 11, 2026
@@ -38963,7 +38974,6 @@ The firm said it has been working “around the clock” to investigate the unau
 “We have engaged world-class third-party cybersecurity experts and are using sophisticated large language models to support a broader review of our platform’s security and strengthen our defenses,” it added.
 
 “This work extends beyond the exploited vulnerabilities to enhance our security posture across the platform.”"
-1ad966ba4452,1ad966ba4452,2026-11-02 08:00 UTC,"Attacks, Breaches & Threat Intel",NCC Group,Google News: NCC Group,Endpoint Security,Article,Global Ransomware Attacks Rise 23% in Q3,https://news.google.com/rss/articles/CBMimAFBVV95cUxOR25rNHVLU0wyTlF4aW5YQTh3T0ZfNm9FQ0czUEZiVEVSWWtvdTFiS29rLVZENFhVQlM4VWZBZjctODRBVjZvTnc4ZTVLNWRzbDdQLWM4OVlvWXNNaE5LRkEwenl5QzVad1RPazdCMVhZUGY5VVJzY0M1Qjl1emJkb00wa3NJMFNqSkU4WTJuQzVEMXJjRzBXaA?oc=5,,
 304da4608ede,304da4608ede,2026-11-02 06:27 UTC,"Attacks, Breaches & Threat Intel",,Risky Business News,Email and Collaboration Security,Podcast,Sponsored: Sublime Security on the rise of ISC calendar phishing,https://risky.biz/RBNEWSSI149/,"Risky Bulletin Podcast November 02, 2026 Sponsored: Sublime Security on the rise of ISC calendar phishing Presented by Catalin Cimpanu News Editor In this Risky Business News...","Risky Bulletin Podcast
 
 November 02, 2026
@@ -39699,206 +39709,3 @@ Hunt-first security operations
 Show notes
 
 Risky Bulletin: Belarusian state hackers get on the data-wiping train"
-5c8fdba38edd,5c8fdba38edd,2026-10-29 20:30 UTC,"Attacks, Breaches & Threat Intel",,CyberWire Daily,Code Security; Data Security Posture Management; Endpoint Security; Identity Security Posture Management,Podcast,A leak in the chain of command.,https://www.thecyberwire.com/podcasts/daily-podcast/2667/notes,Cisco has patched an actively exploited zero-day vulnerability affecting its ASA and Firepower Threat Defense firewall software. CISA warns that attackers are exploiting a VMware ESXi vulnerability that allows administrators to perform certain operations without generating audit logs.,"DHS suffers a massive data leak. Researchers reveal Volt Typhoon’s sophisticated methods. Cisco patches a firewall zero-day. A suspected coordinated supply chain attack targets public GitHub repositories. Online scams overtake phishing. NIST shares post-quantum cryptography guidance. CISA warns a VMware ESXi vulnerability is under active exploitation. The Federal Election Commission takes systems offline. A Ukrainian national gets prison time for ransomware operations. Our guest is Yonald Chery, CTO from Technology Advancement Center (TAC), discussing securing operational technology in our critical infrastructure. Bitcoin mining gets you in hot water.
-
-Today is Thursday October 29th 2026. I’m Dave Bittner. And this is your CyberWire Intel Briefing.
-
-DHS suffers a massive data leak.
-
-A massive leak of Department of Homeland Security records has exposed information on more than 41,000 employees and contractors, potentially providing adversaries with a detailed roadmap of the department’s operations.
-
-The archive, dubbed “Icepick,” was published by transparency nonprofit Distributed Denial of Secrets. It reportedly contains data from DHS’s Okta identity management system, including employee contact information, reporting relationships, and access permissions for sensitive systems.
-
-WIRED’s analysis identified references to undercover operations, surveillance programs, facial recognition tools, and investigative platforms. The records cover roughly one-seventh of DHS’s workforce, including thousands of ICE and Customs and Border Protection personnel.
-
-Security experts warn the information could facilitate targeted phishing, impersonation, and intelligence gathering, particularly when combined with other leaked datasets.
-
-DHS says it’s investigating a potential breach. Okta maintains its systems were not compromised.
-
-The hackers, calling themselves the Department of Peace, framed the release as an act of government accountability.
-
-Researchers reveal Volt Typhoon’s sophisticated methods.
-
-For years, U.S. officials have warned that China’s Volt Typhoon hacking group poses an extraordinary threat to American critical infrastructure. Now, researchers are revealing the sophisticated methods behind those warnings.
-
-As Kim Zetter writes in her Zero Day newsletter, Lumen Technologies’ Black Lotus Labs has uncovered what it calls Silent Train, a covert network of compromised routers, servers, and internet-connected devices that Volt Typhoon uses to infiltrate sensitive American networks.
-
-The attackers construct elaborate chains of compromised devices, sometimes in less than two minutes, routing their activity through multiple countries before reaching their targets. Each chain is typically used for a single intrusion, then dismantled. The hackers erase logs, remove evidence, and disappear, sometimes after spending just minutes inside a network.
-
-Researchers tracked more than 27 classes of compromised devices and identified at least four exploited zero-day vulnerabilities.
-
-The targets include government agencies, defense contractors, telecommunications providers, military research institutions, and operators of energy, water, and transportation infrastructure.
-
-Many victims are concentrated in Hawaii, California, and Texas, locations strategically important to U.S. military operations in the Indo-Pacific.
-
-Researchers believe the campaign combines espionage with preparations for potential disruption during a conflict involving Taiwan. They’ve observed attackers stealing military-related documents, mapping networks, and collecting credentials that could provide future access.
-
-And that access can persist long after the initial intrusion. Volt Typhoon sometimes returns weeks later using stolen credentials and entirely new routes.
-
-The result is a carefully maintained network of potential access points into critical American systems, built to remain largely invisible until the attackers decide they need it.
-
-Cisco patches a firewall zero-day.
-
-Cisco has patched an actively exploited zero-day vulnerability affecting its ASA and Firepower Threat Defense firewall software. The high-severity flaw, tracked as CVE-2026-76418, allows unauthenticated attackers to remotely crash vulnerable devices with SSL VPN enabled, causing unexpected reboots and service disruptions. Cisco confirmed exploitation earlier this month but hasn’t identified the attackers or their targets. The company urges customers to install security updates immediately. Administrators unable to patch can mitigate the vulnerability by disabling secondary authentication on affected VPN tunnel groups.
-
-A suspected coordinated supply chain attack targets public GitHub repositories.
-
-Radware researchers have uncovered a suspected coordinated supply chain attack targeting 61 public GitHub repositories, including projects from Google, Brave, and Trivy. They identified 83 malicious submissions, most posted within just 43 minutes, using 74 GitHub accounts, many potentially compromised.
-
-The attacker concealed malicious commands inside HTML comments in issues and pull requests. When vulnerable CI/CD workflows processed that content, the commands could execute automatically, attempting to steal environment variables, credentials, and access tokens.
-
-Researchers confirmed malicious command execution in two cases but found no definitive evidence of stolen repository permissions or compromised downstream software.
-
-The suspected objective was to gain access to repositories and potentially distribute malicious code through trusted open source projects.
-
-Researchers recommend restricting workflow permissions and treating externally submitted content as untrusted.
-
-Online scams overtake phishing.
-
-Online scam detections doubled over the past year, overtaking phishing for the first time, according to Akamai’s latest State of the Internet report. Researchers recorded 6.4 million scams during the second quarter of 2026, including fraudulent stores, investment schemes, and payment scams.
-
-Phishing also increased 61%, with AI helping criminals create convincing lures and launch shorter, more agile campaigns.
-
-Meanwhile, a separate report from the Identity Theft Resource Center highlights the devastating human consequences. More than 80% of surveyed U.S. scam victims reported suicidal thoughts, while nearly nine in ten who sought institutional assistance received no response.
-
-Many victims subsequently paid supposed recovery services, potentially exposing themselves to further fraud.
-
-The findings illustrate both the growing industrialization of online scams and the troubling lack of support for their victims.
-
-NIST shares post-quantum cryptography guidance.
-
-NIST has released guidance to help federal agencies meet deadlines for transitioning sensitive systems to post-quantum cryptography. Under a June executive order, agencies must adopt quantum-resistant key establishment by the end of 2030 and digital signatures by the end of 2031. The guidance recommends prioritizing sensitive, long-lived data vulnerable to future quantum decryption, while allowing hybrid encryption approaches for particularly critical systems. NIST also urges agencies to assess their cryptographic supply chains, warning that meeting the deadlines will require immediate, coordinated action.
-
-CISA warns a VMware ESXi vulnerability is under active exploitation.
-
-CISA warns that attackers are exploiting a VMware ESXi vulnerability that allows administrators to perform certain operations without generating audit logs. The flaw, tracked as CVE-2026-41709, has been added to CISA’s Known Exploited Vulnerabilities catalog. CrowdStrike attributes earlier exploitation to the China-linked group Warp Panda, which reportedly used the zero-day to conceal activity during intrusions targeting U.S. organizations, including law firms. Despite its low severity rating, the vulnerability can significantly hamper forensic investigations. Federal agencies have two weeks to apply patches.
-
-The Federal Election Commission takes systems offline.
-
-The Federal Election Commission has taken several systems offline following reports of an attempted cyberattack, just days before the U.S. midterm elections.
-
-The disruption affects electronic filing, campaign finance searches, and reporting tools, preventing organizations from submitting required disclosures detailing political spending. The FEC says it has identified an issue and is implementing a fix, but several services remain unavailable.
-
-The timing is particularly sensitive, with record amounts of money flowing into congressional campaigns. Security experts warn that interruptions to financial disclosures could undermine transparency and public confidence.
-
-Importantly, the FEC regulates campaign finance but does not administer elections. The incident has no direct impact on voting systems or how ballots are cast.
-
-The agency says it’s working to restore services.
-
-A Ukrainian national gets prison time for ransomware operations.
-
-A Ukrainian national has been sentenced to nearly six years in a U.S. prison for his role in the Nefilim and Hive ransomware operations. Thirty-six-year-old Artem Stryzhak pleaded guilty to participating in attacks that encrypted victims’ systems and demanded ransom payments, including attacks against healthcare organizations during the COVID-19 pandemic.
-
-Stryzhak joined Nefilim in 2021, agreeing to surrender 20% of his ransom proceeds in exchange for access to its malware. He later became an early Hive affiliate, participating in attacks against seven organizations, including healthcare providers and law firms.
-
-The FBI helped one victim recover its files without paying.
-
-Authorities are still searching for alleged Nefilim administrator Volodymyr Tymoshchuk. The State Department is offering up to $11 million for information leading to his arrest, conviction, or location.
-
-Stay with us, after the break we have Yonald Chery, CTO from Technology Advancement Center (TAC), discussing securing operational technology in our critical infrastructure takes more than traditional I.T. cybersecurity skills.
-
-On our Industry Voices segment, we are joined by Yonald Chery, CTO from Technology Advancement Center (TAC), discussing securing operational technology in our critical infrastructure takes more than traditional I.T. cybersecurity skills. Here’s our conversation.
-
-That was Yonald Chery, CTO from Technology Advancement Center, if you enjoyed this conversation and want to learn more, check out the show notes for the full interview.
-
-Bitcoin mining gets you in hot water.
-
-A company that previously turned space heaters into bitcoin miners now wants to bring cryptocurrency into your shower.
-
-Heatbit has introduced Bitwater, an $899 replacement heating element that uses twenty bitcoin-mining chips to heat household water while generating cryptocurrency.
-
-The idea is straightforward: Bitcoin mining produces heat, so why not put that heat to work? The company says Bitwater fits many conventional electric water heaters, operates without noisy fans, and sends mining proceeds directly to the homeowner.
-
-The economics, however, are a little less refreshing.
-
-A conventional heating element costs less than $30. Heatbit has shared estimates suggesting mining could generate roughly a dollar a day, potentially recovering the premium in about three years. But those returns depend on volatile cryptocurrency economics, hardware longevity, and household hot-water demand.
-
-Shipments are planned for early 2027.
-
-Our return on investment desk reports it would take over three hundred years of bitcoin mining to break even.
-
-Whether Bitwater ultimately saves money remains uncertain. But at least your morning shower might finally contribute to your retirement portfolio.
-
-And that’s the CyberWire.
-
-For links to all of today’s stories, check out our Daily Briefing at the cyberwire dot com.
-
-We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing world of cybersecurity. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes or send an email to cyberwire@n2k.com
-
-We’re proud that N2K CyberWire is part of the daily routine of the most influential leaders and operators in the public and private sector, from the Fortune 500 to many of the world’s preeminent intelligence and law enforcement agencies.
-
-N2K helps cybersecurity professionals and organizations grow, learn, and stay ahead. We’re the nexus for discovering the people, tech, and ideas shaping the industry. Learn how at n2k.com.
-
-N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original music by and sound design Elliott Peltzman. Our contributing host is Maria Varmazis. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening."
-58aceea53f9f,58aceea53f9f,2026-10-29 18:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence; Vulnerability Management,Article,A quiet week in infosec <.<,https://blog.talosintelligence.com/a-quiet-week-in-infosec/,"Le Guin The one big thing Cisco Talos has recently discovered ""NIK C2,"" a new command-and-control framework that integrates AI directly into its attack chain","Welcome to this week’s edition of the Threat Source newsletter.
-
-“The darkest period of my life, so far, arrived the summer I was pregnant with my eldest son. The future was growing in me with all of its terrifying unpredictability, and I found myself anxious, unable to work and woefully at sea.” — Lauren Groff
-
-I doubt Lauren had this maniacal infosec news cycle in mind when she wrote about the terrifyingly unpredictable future, but honestly, she’s got our current careers down cold. Let he who is not woefully at sea cast the first water balloon? I’ll work on it. Here we are with PHP taking up every available ounce of oxygen, Node.js adding its own spice to the sauce... and here’s me, staring my screen blankly, waiting for an original thought to leak out and onto this page. Not to worry, none have. There is simply nothing novel to say because the entire internet has it covered. In triplicate. With graphs and compelling statistics and AI-generated evil bad guy images galore.
-
-These vulnerabilities are serious, and the remediations matter. Teams need to know what they run, find the affected systems, and get them patched and determine ways to secure systems that can’t be patched. I’m simply not going to add another dramatic headline to the stack or pretend there’s a clever new angle hiding in the margins. The thing I keep looping on is that the work underneath the headlines is familiar and it’s the real story. To defend your environment, you need a team that knows that environment, has enough time and expertise to investigate the telemetry, that can tell an anomaly from the usual benign noise, and take action. Yes, the right tools help, and without them you can’t do it — but the people doing the work are still what make those tools useful.
-
-Give smart people enough room to do smart people stuff. This is the entire ballgame. Read it again: Give smart people enough room to do smart people stuff. Because a good response starts way before the headline. Know what you own, who owns it, what version is running, whether it can be reached from the internet, what identities can do what task on the device, etc. When a fix is available, make sure it actually reaches the system you meant to fix. If a system cannot be updated yet, give that exception an owner and a deadline. Reduce its exposure, add monitoring, and keep checking until the fix is in place. “We’ll get to it” is not a plan.
-
-So, there may be nothing new to say about PHP this week, but the work is still worth talking about: Know your environment, take care of your team members, and keep paying attention when the weird thing stops being weird and starts becoming evidence. When the next headline arrives, help your teammate do the same.
-
-“The only thing that makes life possible is permanent, intolerable uncertainty: not knowing what comes next.” — Ursula K. Le Guin
-
-The one big thing
-
-Cisco Talos has recently discovered ""NIK C2,"" a new command-and-control framework that integrates AI directly into its attack chain. This Go-based Windows implant allows adversaries to dump credentials, stream keystrokes, and deploy screen-locking ransomware. It also uses an integrated OpenAI model to analyze harvested data on the fly. By hijacking the victim's own API keys to fund these requests, NIK C2 collapses data collection and exploitation into a single, continuous session.
-
-Why do I care?
-
-By embedding a live AI pipeline directly into the C2 loop, NIK C2 turns a compromised host into an active operational asset rather than a passive foothold. Because it processes data and generates context-aware payloads locally, it erases the offline processing delays that historically gave defenders a critical detection window. Furthermore, by piggybacking on the victim's OpenAI account, threat actors completely mask their infrastructure, leaving no attributable trace and complicating incident response.
-
-So now what?
-
-Defenders must embrace continuous behavioral vigilance. Ensure endpoint solutions monitor for unusual local proxy routing, unexpected PowerShell executions, and unauthorized access to browser databases or crypto wallets. Update your defenses using the ClamAV signature and indicators of compromise (IOCs) provided in the full blog.
-
-Top security headlines of the week
-
-CISA gives agencies days to patch critical PHP bugs CISA added the two vulnerabilities in the PHP open-source scripting software to the Known Exploited Vulnerabilities (KEV) catalog Monday. (Federal News Network)
-
-Node2Shell: Brotli flaw triggers patching across Microsoft, Node.js, Python packagesAn out-of-bounds write in Google’s Brotli decoder affects Node.js, .NET, PowerShell, and Python packages, and can lead to code execution. (SecurityWeek)
-
-Gheist uses stolen GitHub tokens to steal private repository secrets via Actions logs Each workflow sits on a new branch named ci-sync- followed by six random characters. Deleting a branch, or the run it started, does not undo the exposure. (The Hacker News)
-
-Japan internet giant GMO says hackers posted stolen customer data GMO Internet is investigating a data leak after suspected unauthorized access to its Onamae cloud desktop service, which provides virtualized desktops to financial traders. (TechCrunch)
-
-Third Serengeti sweep tops 1,400 arrests as investigations mature Interpol's annual Operation Serengeti, now on its third iteration, led to 1,462 arrests across 20 African countries and the U.S., recovering $105 million in stolen funds. (Dark Reading)
-
-Can’t get enough Talos?
-
-Stealing AI secrets and breaking EDRs Phishing may have dropped from last quarter's highs, but ransomware engagements climbed as attackers shifted their focus toward disabling EDR systems and scraping AI credentials. The financial sector also returned as a top target.
-
-From federal SOCs to Talos: Ryan Fetterman on practical security research What does it mean to be ""blue collar"" for the blue team? Amy sat down with security researcher Ryan Fetterman to discuss his journey from federal agency work to his new role at Talos.
-
-The Guy Who Invented Pain (plus first reactions to PHP2Shell) David Bianco built the Pyramid of Pain, so we offered him some more. David joins the Beers with Talos crew for a conversation how AI changes about his famous model, how EvidenceForge creates simulated incidents for research and training, and why his red-team entrance exam didn’t go to plan.
-
-Compromised eMudhra intermediate certificates Cisco Talos is aware of eight compromised intermediate certificates belonging to the intermediate certificate authority. eMudhra has revoked the certificates and stopped issuing new certificates under its G3 root.
-
-Two critical RCEs in PHP core Two critical remote code execution vulnerabilities in PHP core could have implications across its wider ecosystem. This blog explains what we know so far, and details the Snort coverage available.
-
-Upcoming events where you can find Talos
-
-SAINTCON (Oct. 26 – 30) Provo, UT
-
-CYBERWARCON (Nov. 20) Arlington, VA
-
-AVAR 2026 (Dec. 2 – 4) Hyderabad, India
-
-Black Hat Europe (Dec. 7 – 10) London, U.K.
-
-Most prevalent malware files from Talos telemetry over the past week
-
-SHA256: 73a25ff8893260418c2271b863c567e40e842adbab3c57023cb72de590ea377d MD5: 0cf0271c3564881fce95f44c649bd745 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=73a25ff8893260418c2271b863c567e40e842adbab3c57023cb72de590ea377d Example Filename: KMSAuto++.exe Detection Name: HackTool:WZTeam-tpd
-
-SHA256: 9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 MD5: 2915b3f8b703eb744fc54c81f4a9c67f Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 Example Filename: sample.exe Detection Name: W32.9F1F11A708-100.SBX.TG**
-
-SHA256: 7fc50b69b56bfdfa9fc0a3e088ff13904587d6336a51e9edcc7919cba83d4e3f MD5: cca616647db9370c88998ae25da6997f Talos Rep: https://talosintelligence.com/talos_file_reputation?s=7fc50b69b56bfdfa9fc0a3e088ff13904587d6336a51e9edcc7919cba83d4e3f Example Filename: cca616647db9370c88998ae25da6997f.exe Detection Name: Win.Tool.Kmsauto::1201
-
-SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: KMSAuto Net.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG
-
-SHA256: fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f MD5: 207d9d891ac756b2bfad88aba5682c65 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f Example Filename: sample.exe Detection Name: W32.FED979F93B-95.SBX.TG"
-da03da57d012,da03da57d012,2026-10-29 17:01 UTC,"Attacks, Breaches & Threat Intel",,Graham Cluley,Threat Intelligence,Article,BYOD cyberattack diverts ambulances and cancels classes at University of New Mexico health center,https://www.fortra.com/blog/byod-cyberattack-diverts-ambulances-and-cancels-classes-university-new-mexico-health-center,"Ambulances were diverted, surgeries cancelled, and medical students sent home from classes after a ransomware group attacked the University of New Mexico's Health Sciences...","Ambulances were diverted, surgeries cancelled, and medical students sent home from classes after a ransomware group attacked the University of New Mexico's Health Sciences Center (HSC) this week. Read more in my article on the Fortra blog."

@@ -1,41 +1,9 @@
 {
   "vendor": "Accenture",
-  "generated": "2026-11-28 23:24 PHT",
-  "timestamp": "2026-11-28T15:27:55.189082+00:00",
-  "article_count": 21,
+  "generated": "2026-11-29 05:40 PHT",
+  "timestamp": "2026-11-28T21:44:28.328039+00:00",
+  "article_count": 17,
   "articles": [
-    {
-      "id": "21cedc8cfcb5",
-      "story": "b6d896cfef92",
-      "podcast": false,
-      "date": "2026-11-28T07:24:59+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "A data centre cyberattack could disrupt an economy, warns Accenture\u2019s Harpreet Sidhu",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV2U0T2RZYWtjekJLRTlxNnlNUmdZZ1BPX3RObEZWM09uLTlpNEdMUl9TT25zNTQ2ZVJIb2pTVk0tVE5kTEtMTXltUksxRUtObk52MXd1bVJHQnZ0SDdoTW1RTDBIa05OelZzejhZMGdmRm1pbU9NUGEzR09YeE1pcTRBbWZfdEt0T3hTS0FfMWFmaHJJdDVrQWFPS1VqMzVtbHhTcE9WR3JaQmlBWWc1Qkk2N1ViSVdFODRwSTFWelI1RHVQdXFaSlZ5bkVKUlBMR2EtdVZOdERhZVdsX2J2Z1BMZWNod9IB6wFBVV95cUxOR0JGazdKb1NfTmJmV3NTbE9Rdmw0cnowMEljZ1V1UG9FWFliWGtRZFNDSk8tLUl4X240ZHR1UXVOdXBJNW1zODFmNVVpbF9leGVyeHpNYWRfQmNXN2FTNEN5dDJGYmNUTGEteEozYkd6U0w4NjFZVm9JYjc0dTVHWVJlLTB5emprY09Peml0QXd0Uk82MU00RURkZGl1OFYwWVZBRURNYVk2eC1Ia01yakduUUpjU1dNaVExdVVVLUdZSTJ6VXdfNW14bXdncUFaaTBpNTB4cXpiR1c1QUtSVDNNVnR3ZEtLalBV?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "b6d896cfef92",
-      "story": "b6d896cfef92",
-      "podcast": false,
-      "date": "2026-11-26T06:05:59+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture\u2019s Harpreet Sidhu says hackers have the AI edge, but\u2026",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVk9ZUEw2NEtsRk5ab0RXdk5vMS13aHRUY0ZCTnIzTGJUcXlxV1F3eDhqYS1VS0lZbWJSZDBjWDQxVktvRFBKcTNZNmdYS1Vkd2NMdGtFNWJObHp2RjJBUDhJMjFWTDdncGkzZ1JhaEI2OFktVWxsaVF5LUlucGl0eFFuOEMza1R2Zjd0N2FUNDd4VmVLM25xR2NPOEtKTHYzQi0yVmhPOXFsd2FKaXUzMTBIcFhGN2JZekVjaWpwWFFZWGJGdWJR0gHMAUFVX3lxTE1DXzRJQm9PbGc3QUh0NGJ4UExSc3kxNnRGZmpXVF96UUlHa0VIVjFfRVQ1U29QdUQzdjNuN2dzNDB6N2lwc09sLVBJT1ljdWQ1TDQ2MGdhSU5US1FkOVpJQlR4WVFQTXdVRXpzaWRqaE05UVluQ24wODJ0NXg1WmpfaV82T1cxTjJlVmpKRGxJV29zSWFkaGd3eXctRDhQcmwyNkhlaXZJY0RvUlo1Ym1PX1A3c0ZuTnJ5NlhsWHZUbTI2ZVd5OFVkU2Nneg?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
     {
       "id": "ec3c1023a19e",
       "story": "ec3c1023a19e",
@@ -49,22 +17,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "6bc6abdef8ea",
-      "story": "6bc6abdef8ea",
-      "podcast": false,
-      "date": "2026-11-25T18:11:21+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture (ACN) Gets A Fresh Industry Nod In Cyber Risk And Compliance",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0R0ZHotTVVhOGZESFlhVm1IVThhUXJJYks1TFF3ZmhUc2U2cWlLdzJEVlJWSmRIRUJERGY4M3l2Vm8zNzRfajU4UHBGUFJwVl9vUjg0cGhzUEEzRENiWGVHV3hzNjQ3bmF4SzN1WGdhVlMyNFpvdnF0WGRpeVEwc2J2SFcwcXBxSV8xaUhqVTRwX2dTNzFLdk5PdGJtN1JJSFNtTHFjQ01WMkd6WGlYMU9ZYmJBYlROTTFQU3N6ZEEtM2vSAcgBQVVfeXFMTXdpRm50OWd3OFpLejZURkJIM3c5d3dlazlzQlc3Z2pPR1lpc19oUEREaDFiQm1sUGZMbVJEMjd0UGtKcXVOZlQ3T0ROTHZ4TkUzTm55b1hkWlI0cWNOYUZYXzRQbllRODJrX19HRmljUjZhcElyTEdqRlY3bEZDOFVZNEF2LWg0Tm1zMDNHSDNtcWFjYV9iTzNYeFpXNC1GcFc4Wlp3bS04eF9lV09EZFBwWmc4QVpJNGJheUVIU3lUeTlmT0RKeG0?oc=5",
-      "context": "",
-      "modules": [
-        "Compliance Management"
       ],
       "full_text": ""
     },
@@ -85,34 +37,18 @@
       "full_text": ""
     },
     {
-      "id": "db3cf2f5f12c",
-      "story": "db3cf2f5f12c",
+      "id": "16da14e971be",
+      "story": "16da14e971be",
       "podcast": false,
-      "date": "2026-11-24T08:00:00+00:00",
+      "date": "2026-11-25T11:38:54+00:00",
       "category": "General Security News",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
-      "title": "Accenture (NYSE:ACN) Aktienprognose & Analystensch\u00e4tzungen",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOSkFwMHZvdXVWUnE0NUN3ZlNaUEI3eFFpVWFDTWwzSnZPa1BzSEZONWxOSkt6QjNEbjJhemFlMFd3RGJMUmxjbEduMmNaeG9RdzQza3BWZzJjd2xscFB6ZlVtV0V5UGZBVnExQ1ZuWHVQa3ptbmZqeA?oc=5",
+      "title": "Accenture-Google Gemini Agents Target 1,000 FDEs [2026]",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWHNFWkJfamNFcWJzVnJkVGlOSFVXb2IyNE1pRnFOSlVIVmlrVWJYdWdPc0tKbDJ3UllUQ3NzVTVpVEJDZ3dsb0VzSjRkVkhzM0RKV3BNbFVYVllxaDdxWFp0NFNQLU5kMjZaTVRjd2JVVXF0VVdrU3NJWUxveUVMUWp3?oc=5",
       "context": "",
       "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "1615755e6522",
-      "story": "1615755e6522",
-      "podcast": false,
-      "date": "2026-11-24T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture (DB:CSA) Stock Forecast & Analyst Predictions",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJdlpRbG9IcTVDSFNsWWRBY1JlVGZtN1drbEpwTVhCc1puYlBvSlNTeGoyRzdsNE8tOW1QVjRZZU5Rc0EyUDRjX0FpM3MzcXBhb2d3NGlLZ014QWduaTRGbDRjdXRyODZGNTlyUEkycW03SUc1UklJQ211Zjg?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
+        "AI Security"
       ],
       "full_text": ""
     },
@@ -165,6 +101,22 @@
       "full_text": ""
     },
     {
+      "id": "826efed73862",
+      "story": "826efed73862",
+      "podcast": false,
+      "date": "2026-11-20T04:42:48+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture secures $10M IRS CADE2 Data & Platform Engineering (DPE) Database Support task",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVk2bUtIXzJrQVNLc3h5MkNuWURrOEZ6S2p4a0VNUnNXUllIemQ1cEQzNHhqR29FTWpTU3VCRy1HVDZJei1zMEFRN1JvSkVYTmxpaUNQelZ4WHh4bDl6cjlGUVV0U1dYWTNwOUtCRktGZmlxV0tzYzBFcW1RVUhxVWs3ZFJpdU41bGlPeS1YREFJY2laanZJUHNkQ1hkTExCTG1QcWpsSnNhSXRx?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "b216aeda967b",
       "story": "b216aeda967b",
       "podcast": false,
@@ -181,26 +133,10 @@
       "full_text": ""
     },
     {
-      "id": "35b1ccdd0410",
-      "story": "35b1ccdd0410",
-      "podcast": false,
-      "date": "2026-11-19T16:05:51+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture Plans 950 Meta-Linked Job Cuts in Portugal",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDFzVk5vbXdKaW1QSGVpRjhWeVdoazl1Q3M2TnJVSnQ0V2VuVXFXelJJUVlHaENucTB4X2w2VFRTMGh5ellkcHZoR0hhT2FnamJld19oOUhHWmI2ZVZLUjZFdkY3aHFSdWNSSkpxZkpRODN0VFVLNEdnQm0tREFrUkZnVm40UzhxOHQ0?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "0e535b42a5b1",
       "story": "0e535b42a5b1",
       "podcast": false,
-      "date": "2026-11-19T10:04:19+00:00",
+      "date": "2026-11-19T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
@@ -222,6 +158,38 @@
       "source": "Google News: Accenture",
       "title": "Accenture Federal Services\u2019 Ron Ash Wins 2026 Wash100 Award",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Namc0WnFZam4xVTIxSTVNWF8wM1lOcm5uQWpiN1dqeGplbEExRGpXcERvR3l1dy1NYjBUUXhYOVVNUWxyLWZCQXIteWRZUEx2STNNSDJXNjI?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "d2a6fb3e5d24",
+      "story": "d2a6fb3e5d24",
+      "podcast": false,
+      "date": "2026-11-17T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPNm14ZjRrTW93dFpEX3FpMzhVcGNZQ0dGMm0tc2dxcGhxQ1Y0WjN6T0YtbkxlYjh1YTFHVHJ3R3NrbG56anItWjh2bTRpcktQYTdmLWdTUUI3aGRBVzZ5UDlEWGJXMlhLTDYyeDdiWFZUbDVMOHAtMUZzbm5zTzEzcUpERTlLbG5CNmlTbnNZcTNPTXE5Zk9Mc1I0QjF5bjJDcWdvUVNzQjRZRmtqX2Z6NW4teE11dGZGN2ZCd2JaUXR3X00tQlZvaVhLSG45QzlwZ2JLeXRMTlgtSFRNdnRieXd1Sklwc0U3dk5fc0pxQTlmTWlnTUlSUDVhWlF6WkxLVDhqMmVVa1dnY21t?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "f00ba02a175b",
+      "story": "f00ba02a175b",
+      "podcast": false,
+      "date": "2026-11-13T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture Awarded Department of State Spend Category Analysis Contract",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR0ZMU01FZzJRWmFfYVdiemc1QzZBZzEzOUw3ZTRjdTZhUkVVa0pvZ0FtalFPd29vbEk4MUhHRWNUcDY1RDJRbjBUN1VFdzNmRzdKVTIycjBBODdaTUlNQmJPNmVLRU5oMkMzZ3gxMWdsUUs0V2tmSHZVVXNPSExaRE1VMDNZLV9ZMEE4aER5QzFSWHREclFfUFcwUXNBR3E3emNFZTVQeGNFS1luZV9VSU85eVRVTlZM?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -261,31 +229,15 @@
       "full_text": ""
     },
     {
-      "id": "a697bbc85815",
-      "story": "a697bbc85815",
-      "podcast": false,
-      "date": "2026-11-11T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Minister \u2018concerned\u2019 about Qantas cyber security in Accenture move",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdkR2SXV0WTFwbU43WkI4dDFqWHVqRUlkY3ZlYmlWRHhyTTh2Y3lhLUhoS09yRmp5U2xaMVRoeGt2bTdUT3ZJY0VwcmgwLUdDenUtOWxoTzVvQm5CTXJTNlZQVEhPQ09vM1ZXX0ZBalo2VG5DOGgxZ3BBMFJSLXdIa25qVFMxTG1kSTRsM2tuVUZSTnFZc1ZkYTYyWjBwNG9Id2wycEY1M1Vpdw?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "bfa9f895f619",
-      "story": "bfa9f895f619",
+      "id": "e93e826b084c",
+      "story": "e93e826b084c",
       "podcast": false,
       "date": "2026-11-02T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
-      "title": "AI is raising South Africa\u2019s cybersecurity stakes",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQXFvNkNHbjdMMTFpcS16NGpnb25Nb0wwWnMyX3RtdHYxY0x4cVl2OEk3OEllQzBaa0NzWVFMTkpBUUFQVkZBS201OC12cFNBSjhzWDdEYW51bHF1TEx2cVM1LXRPQl9taG9DS3BwclpMNUVrckxmQklNLTk3WDR1S1JKZzZ3aGtCLTFSbHZVdVlEQdIBlwFBVV95cUxNNjkwclJQSUhTTTl3RGtiVHVnS203YlJLNTVZV21QU0RoakZBcExJTTU3dWlIaVh6aTlnbmZraXlOSlM3QlFteERZbmU2eWhXckZDTFBPaWhnanExTENwRWh4UG5QQ0R1cGhVX0JDR0VuNE5TckxhZU9iVjVvR2t1QWV4T3NLZHcxdVpVWE05RUExZkpwdURJ?oc=5",
+      "title": "Accenture beats out 8 to win $75M SSA Ticket to Work Program Manager contract",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHVIZkdvRFJBcURMMTExUVgzb2hhdGREbjJvRXYyMmtPQWhOZGhiQTRGQzdUWU5DX09mNU1xX05lNUI2TkFJN2ZxdkJPWGZjVTZhWEtUajZqcldRUkFPdXdaRlZIRDI4N0tpRDAxQlhQZUlYUjBHWElFS2VpUXRyYnlySTJmVG9GMmhuR2wzNDZhczdTY3hKWWZ6dVJOdw?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -293,47 +245,31 @@
       "full_text": ""
     },
     {
-      "id": "957e274d11a9",
-      "story": "957e274d11a9",
+      "id": "9487b70171f6",
+      "story": "9487b70171f6",
       "podcast": false,
-      "date": "2026-11-01T07:00:00+00:00",
-      "category": "Policy, Legal & Compliance",
+      "date": "2026-10-30T07:00:00+00:00",
+      "category": "General Security News",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
-      "title": "Claude Code agent sat inside a Pentagon network for two months, Accenture rejects the claims",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeTRtcXdoZEJucTJjRnZEd3RqakZldXdkRjFzejl6dXRRdkt0Q1NmRm9aQ2xkd3VRc2VjOUlzVjhyWVZ5N055eUlNNGZyZTV4a2g3eWgyQjVDVTViMGxwbGkwMmtPR0FzSzQ0QWF1dVV5NktXYnpQNmR1UDYwNnpmNXFydTJESHBfVnhDOHNsdk5KUQ?oc=5",
+      "title": "Army CIO, ARCYBER host 2026 Cybersecurity Awareness Forum",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNzFBWE40S1FSb1VqelM1UzgyaFUtelc1U2JQcnBUb19lYVd1YTRMMk9yR194X0JtZTZROHEtSnVjOUxMUk83cUNPMVZ6cFBGcmFLXzRGRmdkbXdKemUtdkVJVUFTZVNmaC00Z0ZFTEEtVHZNRmZHbHk0a1hGWnB0OVY5R2YzZEdQQmJPWTduckRBQUVqa3hr0gGcAUFVX3lxTE5SZUctcnctLUtEM1k0TGdmN1htUk12UjU2bVFSSkFrVVRraDhhZS1rVkJnZVQydU13Q1lPRFh6cGdPa3ZfRXNSWTEtVTJWSjVQYkpGb18yaXZKRV9aQUpFSXFRdGRkdTBtQk9VcTEtY2ZjcGVIX0VPZ0NkaFllbmk4Q0c3bDFVcmEwajMwTW5rOGJTVGVzSUg5bUt6TA?oc=5",
       "context": "",
       "modules": [
-        "AI Security"
+        "Phishing Simulations"
       ],
       "full_text": ""
     },
     {
-      "id": "9644aa0cbce1",
-      "story": "9644aa0cbce1",
-      "podcast": false,
-      "date": "2026-11-01T07:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "[Japan M&A] Accenture Splashes Out To Buy GSX (4417 JP) At \u00a58500/Share (42x EBITDA)",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3p4R2NIQTJ3MHh3bWxWSXhVU2tHdDNiYXRYOFh5WWtmQXliYngzbngxX3c3SmpUQ2ZSMXN0MTltUk5ZMlJsN0ZzaDAwNXBEcHZUWngzV1F3aWRyTE5IRjNDVmVyTDAwaG0tcjFNYkttNEp2SVBmaWFWVUdULTNmeXpWNVZiSmI4ZXVwaEtxZlhJSGdxYjBVNU8xc051LW9fSm1tQzBucGVIaXMwMG5Va2FB?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "4082f45d291b",
-      "story": "69d0748456e4",
+      "id": "322e07860426",
+      "story": "322e07860426",
       "podcast": false,
       "date": "2026-10-30T07:00:00+00:00",
       "category": "Policy, Legal & Compliance",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
-      "title": "Accenture Contractor Allegedly Gave Claude AI Agent Access to Secure Pentagon Network",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY3lFdkF1LW9iWHFYdElfVEFNMXRsTnhJS1VMWExuZzB4ckpZMDdjWFczYzBwX28tejBCenVyVmpMU29lV1A0UU5GNExKV09xbUFFZUhvOHU4OVRpVTRqSGNWdnU1MHhiRUhuSF9pLVpEd0thVE5WUXBfUVZhQmR6N2tGTkU3TlHSAYwBQVVfeXFMTVcwVm1CY29wRkRLYnF3VFVCaHYydl9qRTJTTWRtTnB4Y0JsMEhtdlF5NzN2a0kxajlsM2RsYldEQUs2VzFuMUtybHRBLW9pVG9ESDN0X2V3cjktbElEcnNaeVFEb1BjUThtOVpUSzBvSzFYSXg1TWJfS005YVVPd3ZlYlBOZjVOZFdWd1E?oc=5",
+      "title": "'It\u2019s 100 percent a national security threat': Accenture contractor connected an AI agent to the Pentagon\u2019s secure network, and then sent data to a high-risk website",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRlhhQnh1eXMyeUNpZ3VEZ3NqMTFyaWJZaWx3a1BPM1hRUWdUNk1WQ01JTmxVc3NLUjZBcTJfVUFYZVFUZENiRlhpUzZXZy1zSDVILWV5enVwVDBLbWpZU3BSMjBaZzc1SnhEWGcwWGs5Zl9zWnhTaWMxSk9PaFMzeTZGSXFEcjEtLVVfV3I5UXpudS1VNU1Da0ppcEw5VnVsTkdGSFBKNkZJV1FTVVhhc2wtQkJaYnd0ZjhaOE1pUFR4YVN6ZTZNOFBSbmNZWl83Y2JpeGNJMXRUZjVfc0FLMFNNaFZ3VEs3TTF3QWJVTVBqVGUtQS1wam13YV9jTGgxb2ltRGVqMWNwaEE5X2Vtam5SdTRXdXVj?oc=5",
       "context": "",
       "modules": [
         "AI Security"

@@ -1,14 +1,30 @@
 {
   "vendor": "PwC",
-  "generated": "2026-11-28 23:24 PHT",
-  "timestamp": "2026-11-28T15:27:55.515771+00:00",
+  "generated": "2026-11-29 05:40 PHT",
+  "timestamp": "2026-11-28T21:44:28.657936+00:00",
   "article_count": 23,
   "articles": [
+    {
+      "id": "1bbeed3349f1",
+      "story": "1bbeed3349f1",
+      "podcast": false,
+      "date": "2026-11-28T18:21:56+00:00",
+      "category": "Product & Roadmap",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "UK Cyber Insurance Market Expands as Competition and Systemic Risks Grow",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3ZhWVhCSzZUUktfTkxobkpFSGdjX0poUHRrbHNUbWcxNWp6MU1oakJjQVdMZ2oxeVlaU3hneWs4OUZ6Mk00c0N0LWtKQWF6NmpHbEpGdy1UeVlpVnV3UzFfdndBdWk2R1p6U3NFeVI2aFJoZllLNFNEbVpnVlc3bjU3azA?oc=5",
+      "context": "",
+      "modules": [
+        "Cyber Risk Quantification"
+      ],
+      "full_text": ""
+    },
     {
       "id": "85d9d8327177",
       "story": "85d9d8327177",
       "podcast": false,
-      "date": "2026-11-27T23:22:25+00:00",
+      "date": "2026-11-28T17:06:42+00:00",
       "category": "General Security News",
       "vendor": "PwC",
       "source": "Google News: PwC",
@@ -53,38 +69,6 @@
       "full_text": ""
     },
     {
-      "id": "a641890f73a7",
-      "story": "a641890f73a7",
-      "podcast": false,
-      "date": "2026-11-26T22:24:07+00:00",
-      "category": "Business & Industry News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Women in Tech Excellence Awards 2026: All the winners",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2ZTWmNTZ2JjdU1PZm04eEs5SEtMcXlZeWFUdTkwNFlHLWZ5OXpGLTNYeTdUT3JjUEJSdnNxTU9KUlcyNDYyZ2hnVkExSWJKRnpSN3JDQm91bTFsQTJ3SzVaZ3JfbVpRQjZPeTAwQm81dkcxRlV1U3VpMmdCNHhQQUZqRTZOckUyaUVr?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "81491d19c30d",
-      "story": "81491d19c30d",
-      "podcast": false,
-      "date": "2026-11-26T01:44:00+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Tanium, PwC Malaysia team up on cyber risk visibility",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS0ViTGtXbkhFTElYdmVYN2IwMWltcldwTzNmNGE5T0hVTm40S3NfWnhYM2RqaGVEdEQwM1ZlX0RKQ1RvWWMwUnhWSzdENFl0cHpsNjZRd0M3V1dsM1NiOHRFRDJNdkxUSnZvNVpSU2VjRG9DRUQ1R3NMZkxrTHJpUThVRE8wRDJ4dXBLakZ3?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "3d5fe0061e76",
       "story": "f22572d1945b",
       "podcast": false,
@@ -110,6 +94,22 @@
       "source": "Google News: PwC",
       "title": "Rethinking resilience in a dynamic digital world",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaG1tSlA4MU0tbmE4MXBQVDh5Y3hKWXlFSVhlZmpOcVhPQ0pfM05sNlNpM2hTWGMxZmo0Tk1wQzRFX25iVEtYbS1QcGZWdXVTOGtoSEY2RnlqZ0V5RjlWU2dkbmdUVmNfMUNxUmdFSmU0QkVrY19TMmtMcGd6dWp1RUNZSnA1VlJ1NkxyWksyajNaUW8?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "0aa87645d664",
+      "story": "0aa87645d664",
+      "podcast": false,
+      "date": "2026-11-20T18:32:44+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Sixty percent Romanian organizations to increase their cybersecurity budget",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUDdkbFVENXdxSkROYkYwTS1Bek1rTWRPTFZHdEFsZGh2WVgwZzA2MWYyUEZjc3RUNGxYZWVSZ0RMZEd3YVNvaEI5dXB3VW9XVUhuSkRncVlMT2ttRmhYZHV1OG8yaG5tX2VDN3EzdGh5b1A1MGlkRXRSZUlzZXNOb1NubW9ObzBSdlZURktrUTNoOWFEVS1DRS1jZXTSAaIBQVVfeXFMTnVqWlEyWFNPYkFtODhMd1JDdFAxWUUxMkFpUkNIMkVvMmk5Y21LX21WS0lnS1BrSXFFeXAwOXJsS3V2UGxmY0pOcTh2dFNwc0NBajVKRzRydGNHdHMwNU5TSHp3Y2wtSnpoREEyQW5SbDhIMWtzam1LdGIxSk1nUUQtd2xyTi0wcW5SYTYyeTU2dmI5VjZuQi1Cbzd2Y21EMEVB?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -283,7 +283,7 @@
       "date": "2026-11-05T08:00:00+00:00",
       "category": "Product & Roadmap",
       "vendor": "PwC",
-      "source": "Google News: Accenture",
+      "source": "Google News: PwC",
       "title": "PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5",
       "context": "",

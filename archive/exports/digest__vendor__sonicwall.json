@@ -1,8 +1,8 @@
 {
   "vendor": "SonicWall",
-  "generated": "2026-11-28 23:24 PHT",
-  "timestamp": "2026-11-28T15:27:55.591303+00:00",
-  "article_count": 24,
+  "generated": "2026-11-29 05:40 PHT",
+  "timestamp": "2026-11-28T21:44:28.733257+00:00",
+  "article_count": 25,
   "articles": [
     {
       "id": "7f0c97d6e73a",
@@ -153,22 +153,6 @@
       "full_text": ""
     },
     {
-      "id": "810ec88838f9",
-      "story": "810ec88838f9",
-      "podcast": false,
-      "date": "2026-11-09T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "SonicWall",
-      "source": "Google News: SonicWall",
-      "title": "Cybersecurity News: New SonicWall flaw, WorkOS accidental AI breach, Bogota bomb hoax email",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmx4MnQwNHA5U0RuQmRac1FiZ1QzaHAzUFN6VnZqbFlJcmMwbmNCakNNMnVTVFhKQ0p1OEs3NzNFbno1RXFPdExXZDVWWk84NmR1cm43aVYxckgyaE5jUnJNY0ZEV0JqN3ZBYlh3bGJxNkphRTZLby01OFA1TjFEZFpDWVFkMTZtR0VxWTBGYVAwaTVJMXFUNGFid2c5WXAydzRacm1XN1J1QllnSldQZWVn?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "4adb5333a608",
       "story": "cc151ef5bac0",
       "podcast": false,
@@ -182,6 +166,22 @@
       "modules": [
         "Vulnerability Management",
         "Identity Security Posture Management"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "810ec88838f9",
+      "story": "810ec88838f9",
+      "podcast": false,
+      "date": "2026-11-09T08:00:00+00:00",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "SonicWall",
+      "source": "Google News: SonicWall",
+      "title": "Cybersecurity News: New SonicWall flaw, WorkOS accidental AI breach, Bogota bomb hoax email",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmx4MnQwNHA5U0RuQmRac1FiZ1QzaHAzUFN6VnZqbFlJcmMwbmNCakNNMnVTVFhKQ0p1OEs3NzNFbno1RXFPdExXZDVWWk84NmR1cm43aVYxckgyaE5jUnJNY0ZEV0JqN3ZBYlh3bGJxNkphRTZLby01OFA1TjFEZFpDWVFkMTZtR0VxWTBGYVAwaTVJMXFUNGFid2c5WXAydzRacm1XN1J1QllnSldQZWVn?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
       ],
       "full_text": ""
     },
@@ -217,6 +217,23 @@
       "modules": [
         "Vulnerability Management",
         "Identity Security Posture Management"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "7161c815bf69",
+      "story": "7161c815bf69",
+      "podcast": false,
+      "date": "2026-11-09T08:00:00+00:00",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "SonicWall",
+      "source": "Google News: SonicWall",
+      "title": "CISA Adds Exploited SonicWall SSLVPN Authentication Bypass to KEV: What Admins Must Fix",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdi10cXYtUXlybERhbmxSNEppQUZvalowZnExR3ZfdHdaTlBkRE1GUTY2d2JfeW5JdzFRT3J3RFlGOUY1aE03alRlSWVEa2daZUYxNzdxek9raGh1cmtKQ3RGZC1mekVEWFlWZEd0bEJDZm9CcFlZcDVEUURjVV9oLUljLS1IVUNxeWpYWkhwSlh4c3JyNGhBME5MVi1CSll4QU9qUFdWSTd5Vzg?oc=5",
+      "context": "",
+      "modules": [
+        "Identity Security Posture Management",
+        "Vulnerability Management"
       ],
       "full_text": ""
     },
@@ -272,6 +289,22 @@
       "full_text": ""
     },
     {
+      "id": "97f64d858ae4",
+      "story": "cc151ef5bac0",
+      "podcast": false,
+      "date": "2026-11-07T08:00:00+00:00",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "SonicWall",
+      "source": "Google News: SonicWall",
+      "title": "U.S. CISA adds SonicWall SonicOS SSLVPN flaw to its Known Exploited Vulnerabilities catalog",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUTdFX3F1STJZTC1SaU5TQzkxSHZBSHdNcy1zcUgxSTM4T3ZCT0RnQ181NzBWQ3VDWmMxeU5NZVZZa0EyYUotYlcySm5FNDlOUDhaRHhFYVNBeWhGVmFSTXNycWY2VHo3ZjBmbDJXdWJNTGlMYWxPLUdtNVFJcVhqTFNmbTFDUUN5bXZ2Z093a01vSUY4NWlfWmx2eHlNVWRrWG9FelRLY2phUE9acExMUFZET28zTnNZTTdyQjA2X2pfdi1rYXdmdEdLMU5tdlpfRG9rVU130gHbAUFVX3lxTFBQRGZBVkFVQXU5aHltV2V6NzdMN0hsZzdUN211aE5OMy1PcXMwbHJoQkxpek5KcFV1UG16MHpNU0xzX2pvYVJzVUxUTXJXWm84QXZUcHZsX1hBYVZSS1NOTDNmU3hteGhsZnRPaGh2VDBRLUxxNy1fVzhMbHU3c0xyeXQ1aHc5TUhyYTJhZzZGYU93eEs5Z2ZzaG9XakhfTzhVb2FndENXZjhpc3Z6TjU1a1ZCam1oY2ZZT3ZKNlN0SVdiZjY3cUQ4VTZ6YTFVd2hzd09TUHpwV3Jxdw?oc=5",
+      "context": "",
+      "modules": [
+        "Vulnerability Management"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "eb03aba7215c",
       "story": "a8e55f8a9713",
       "podcast": false,
@@ -285,22 +318,6 @@
       "modules": [
         "Identity Security Posture Management",
         "Network Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "97f64d858ae4",
-      "story": "cc151ef5bac0",
-      "podcast": false,
-      "date": "2026-11-07T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "SonicWall",
-      "source": "Google News: SonicWall",
-      "title": "U.S. CISA adds SonicWall SonicOS SSLVPN flaw to its Known Exploited Vulnerabilities catalog",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUTdFX3F1STJZTC1SaU5TQzkxSHZBSHdNcy1zcUgxSTM4T3ZCT0RnQ181NzBWQ3VDWmMxeU5NZVZZa0EyYUotYlcySm5FNDlOUDhaRHhFYVNBeWhGVmFSTXNycWY2VHo3ZjBmbDJXdWJNTGlMYWxPLUdtNVFJcVhqTFNmbTFDUUN5bXZ2Z093a01vSUY4NWlfWmx2eHlNVWRrWG9FelRLY2phUE9acExMUFZET28zTnNZTTdyQjA2X2pfdi1rYXdmdEdLMU5tdlpfRG9rVU130gHbAUFVX3lxTFBQRGZBVkFVQXU5aHltV2V6NzdMN0hsZzdUN211aE5OMy1PcXMwbHJoQkxpek5KcFV1UG16MHpNU0xzX2pvYVJzVUxUTXJXWm84QXZUcHZsX1hBYVZSS1NOTDNmU3hteGhsZnRPaGh2VDBRLUxxNy1fVzhMbHU3c0xyeXQ1aHc5TUhyYTJhZzZGYU93eEs5Z2ZzaG9XakhfTzhVb2FndENXZjhpc3Z6TjU1a1ZCam1oY2ZZT3ZKNlN0SVdiZjY3cUQ4VTZ6YTFVd2hzd09TUHpwV3Jxdw?oc=5",
-      "context": "",
-      "modules": [
-        "Vulnerability Management"
       ],
       "full_text": ""
     },
