@@ -1,25 +1,9 @@
 {
   "vendor": "Deloitte",
-  "generated": "2026-11-29 10:59 PHT",
-  "timestamp": "2026-11-29T03:03:26.062298+00:00",
-  "article_count": 16,
+  "generated": "2026-11-29 23:25 PHT",
+  "timestamp": "2026-11-29T15:30:35.070521+00:00",
+  "article_count": 17,
   "articles": [
-    {
-      "id": "10e34c9fcb40",
-      "story": "10e34c9fcb40",
-      "podcast": false,
-      "date": "2026-11-27T18:51:18+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "CASS Security Failure May Have Enabled Major Data Theft",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZlMxM2FBOGNGamM4SzlpeWpkTy1CMmxKbHBXc2VjNHpTOTlySnNKSGtPalBrV0VFWUhYZG50b2RwMGRCRU1ITmpZZTM4ajhUTEJHYnVHdkhaV3JOYjBPby1mWHZKd3daMi1ibkhYWkt2YjJONjhXYVRHVzR1REptUXE0ZnZRd0NnOHZuVWd6STg?oc=5",
-      "context": "",
-      "modules": [
-        "Data Security Posture Management"
-      ],
-      "full_text": ""
-    },
     {
       "id": "721906b70399",
       "story": "721906b70399",
@@ -46,6 +30,22 @@
       "source": "Google News: Deloitte",
       "title": "Cyber insurers need AI-led underwriting to tackle rising attacks: Deloitte",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcEkwb0F3MHk1Z0lSQ25lNzZ3TVVSczREaHJNQkdjclBDcDFMcVg3SDQ3aGs1WGwyeDREaktGMC1nVElCa3k1STBvOHVULUJJS0dyajRsSlQ0VlkwdGtkY1NWRXg3WVZNcnFRLUQ5OEtjWVlMNk9td2tHMFUxb2Vtb0kzazZ0S0ZrbTRFTDJlSG5Jb2FSUUZYY1JMMndheHp4V3R0UWVZWDNtdjBadFMxTUFFV3VkSXhXX0VoOUlTWUpZWHRJODk1RlpKVlM4U2Q4NkRfNnlSQmrSAd4BQVVfeXFMTXRWSlM4UXRNVGp2U3hyOHBJNkFvY2ZRTXVRaTlBTWRpQ3RURDhEbmQ2RVg5cU5QaDVZcjdTdTJsVC0wZ21BbDVWMzhUdnAxQkwxOFN0RWFKTmdmamVVdmFoN0hTZjgyZk5GQUlzcWVGcFBKRkNzbmRxd2ZIdS1yQ29WTXBfM2x5SVVQeTZhWVVyX0hILXpBd1lCZ0VvS05zVFpDYzl1cVRvcEI2bXp0UFlCbUtuMXVkMWRwN3BzZnR1eVdIVUtCREw2NnFBTUUwaUpmTGRlUTFBYzYwbWt3?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "48ea1d374e14",
+      "story": "115123dcdae4",
+      "podcast": false,
+      "date": "2026-11-20T14:18:57+00:00",
+      "category": "General Security News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "RegScale Ranks No. 80 on the 2026 Deloitte Technology Fast 500\u2122",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMU8yNDFhSEZLUU5MMkNxOE9ySHowY0h2VXdyaTdUaDZrcURkY0hieHllenFPMWstTDRZNU82TlAzeGxNamUwcGxfajZjU0RESnpzUnZTSm05QXZrYWpKcncweEVoSEhManFDRFpnN0lRblNHdVByVHFqME1TLXhyRllMZks4dWo1dHdpeGRIQTh1a1k5Qi1LY2lOTEo5QnZUQmJic3FCNVRacjZTV1BvdkN2LXZvblpsTTdocVgydHNvMlg0OUZxaERKWGhfMHQw0gHWAUFVX3lxTE52b3RfamVMU1NqWmdUc0hFOHdEMlpBNG40QjhaN1dvbzhfVWlocENSMzZteTFoM0p2M2tjNVVKZFlhTkNKYndxMlloRGZpS3BFaGpKX2RRdEk4c0hRbzVmY0I1czFCaTAxd3R4aHRTZHEyRHE5aVVobWp5clJscWlpQnNBWHJucXh5RHZLY2YwcXkyWUdDeF8weVhmSlJkY1V3V3lsbWEwb0tBWnNDMWFCbkdhUXhQX1o5eVVCY184emJCeGRnZWNmZUpsOGozZm85QVhzNmc?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -177,6 +177,22 @@
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "243262593461",
+      "story": "243262593461",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Deloitte named a Leader in the inaugural IDC MarketScape: Worldwide Digital Identity Services 2026 Vendor Assessment",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalg3SW5SSTJua1RaZ2VqVHRJUVl6dWJjekxXYVBTZUs3N05VT2NMQkhfU0ZRNjI3Z1doSGNuVUM2dlg4QUFhVTZNaEFnZ1JPVTdPeXhzSEtqa20zd0tIYURQT1ptRndRby1QRnpULXdwWkFPMlRENTZxallNWmthWmc0WmJ0MVhNbVhOWnNzZU5fSThyZ05xS3NjNFBEbHRzSTczY2pvRDNydzdIZEVQWDl4MTBVclMyX2VDVW9wMVhwTkVYbkxqS3Z6V3lydW1JcHVWTkdnNEo1VC1tWTM3M2pPUmNSMlRNOWd5UjQ1SQ?oc=5",
+      "context": "",
+      "modules": [
+        "Identity Security Posture Management"
       ],
       "full_text": ""
     },

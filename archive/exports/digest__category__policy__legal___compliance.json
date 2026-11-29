@@ -1,8 +1,8 @@
 {
   "category": "Policy, Legal & Compliance",
-  "generated": "2026-11-29 10:59 PHT",
-  "timestamp": "2026-11-29T03:03:24.742392+00:00",
-  "article_count": 58,
+  "generated": "2026-11-29 23:25 PHT",
+  "timestamp": "2026-11-29T15:30:33.320068+00:00",
+  "article_count": 53,
   "articles": [
     {
       "id": "b320faea5dee",
@@ -71,54 +71,6 @@
         "Data Security Posture Management"
       ],
       "full_text": "A major data integrity failure in a new UK border control system led to people being wrongly detained, the country\u2019s data protection regulator has revealed in a reprimand for the government.\n\nThe Information Commissioner\u2019s Office (ICO) reprimanded the Home Office after finding infringements of Articles 5(1)(d) and 25(1) of the UK GDPR and sections 38(1) and 56(1) of Part 3 of the Data Protection Act 2018.\n\nThey boil down to a failure to ensure the personal information (PII) it processed remained accurate and up to date.\n\n\u201cOur investigation found the Home Office introduced a new system without ensuring staff had a clear, effective process for reporting and correcting inaccurate personal information,\u201d said ICO investigations manager, Joanne Stones.\n\n\u201cThat failure could potentially have resulted in serious consequences, including people being wrongly detained for additional checks or refused entry to the UK.\u201d\n\nRead more on Home Office GDPR failures: UK Home Office Breached Data Protection Law with Migrant Tracking Program, ICO Finds\n\nThe issue stemmed from the new Helios border control information platform, introduced on October 2 2024. The Home Office failed to put in place a dedicated mechanism for reporting inaccurate personal information, according to the reprimand.\n\nUnder the previous system a dedicated team corrected any issues in real time, but the new regime required inaccuracies to be reported to and corrected by the owner of the source data, the ICO said.\n\nWithout a system to do so, many of these inaccuracies were left unchecked. Additionally, staff were told not to include PII when filing reports, which the ICO said made it \u201cvirtually impossible\u201d to provide the information needed to correct a record.\n\nOver a year later, on October 25 2025, the Home Office introduced a temporary reporting system for inaccuracies in PII. By March the following year, border force officers had raised 6500 incidents through this system, with around 5000 incorrect records removed, the ICO confirmed.\n\nPsychological Distress for Data Subjects\n\nThe ICO claimed that these uncorrected inaccuracies in Home Office records led to individuals being wrongly stopped at the border for additional checks.\n\nIt said this was likely to cause the \u201caffected individuals psychological distress and potentially result in them experiencing other adverse impacts.\u201d\n\nNone have complained to the Home Office since their ordeal, but this may be because the government department never told them about the real cause of their detention at the border, the ICO said.\n\n\u201cData protection by design is not just about the technology. It\u2019s about making sure the processes, responsibilities, training and safeguards needed to protect people's information are correct from the start,\u201d continued Stones.\n\n\u201cWe recognize that federated systems like Helios present unique challenges and welcome the steps the Home Office has taken since this issue was identified. However, the Home Office must ensure that its permanent solution provides a robust and effective way to identify and correct inaccurate information without delay.\u201d\n\nArticle 25(1) of the UK GDPR states that organizations must \u201cimplement appropriate technical and organizational measures to effectively implement the data protection principles, specifically the accuracy principle.\u201d"
-    },
-    {
-      "id": "7bdd1ce1fec3",
-      "story": "7bdd1ce1fec3",
-      "podcast": false,
-      "date": "2026-11-26T05:54:30+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "KPMG",
-      "source": "Google News: KPMG",
-      "title": "The Cyber Resilience Act: What product responsibility really means",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQeTZtdFJHX2RRY3YtRDJTcVRiWkV5bExNaF9DdkIzX21NRF8yZ2VnWWZKMVdmYlFjbFlvcFhqZldjVjdXcjNTVE5BOEhVdzlzVmFpLVo3Wk1oY25UZm1BTDdaMkV1OF9CQVp3OVNpTTdUa19xWWtKT3VIWDd1dmJ3VlFGR0ZvVmswNGl0R21ncVVoYmItdTZzLUtHOG1lZGlsQ1NmMFJQcS1IN1YzQXdETGZGRlpFcTlzSGxHSkFtVWI3czhKT1BiSml0dWoxWHhRODJfNGR0U09HSzJ4RnRfRTFYcUg1Z1VRVGkxeDdaQkpHUktSZldqaVJIOTJ5TXdaX1phekVkVFRTNW9p?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "6ea5f97c388f",
-      "story": "6ea5f97c388f",
-      "podcast": false,
-      "date": "2026-11-25T20:36:00+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "NCC Group",
-      "source": "Google News: NCC Group",
-      "title": "NCC Group wins NCSC assurance for red team services",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTBHTUNKekVObXYtc1R3dTl5TXNUd2VyNzM2T09YUHhZM1ZiZGdmYVRqWjdIY3dmVXhDNDY3Tl92Y1VsTXRHMDRpNnoyUkRXNXJXcnlVN3c2blZQZ1lfWXNhVVRpdXlYOUdFRVE4YjZjaTJNcEtTeURQRUJONXFQamFIU0VuUjY4Umd4VjFkMA?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "6bc6abdef8ea",
-      "story": "6bc6abdef8ea",
-      "podcast": false,
-      "date": "2026-11-25T18:11:21+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture (ACN) Gets A Fresh Industry Nod In Cyber Risk And Compliance",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0R0ZHotTVVhOGZESFlhVm1IVThhUXJJYks1TFF3ZmhUc2U2cWlLdzJEVlJWSmRIRUJERGY4M3l2Vm8zNzRfajU4UHBGUFJwVl9vUjg0cGhzUEEzRENiWGVHV3hzNjQ3bmF4SzN1WGdhVlMyNFpvdnF0WGRpeVEwc2J2SFcwcXBxSV8xaUhqVTRwX2dTNzFLdk5PdGJtN1JJSFNtTHFjQ01WMkd6WGlYMU9ZYmJBYlROTTFQU3N6ZEEtM2vSAcgBQVVfeXFMTXdpRm50OWd3OFpLejZURkJIM3c5d3dlazlzQlc3Z2pPR1lpc19oUEREaDFiQm1sUGZMbVJEMjd0UGtKcXVOZlQ3T0ROTHZ4TkUzTm55b1hkWlI0cWNOYUZYXzRQbllRODJrX19HRmljUjZhcElyTEdqRlY3bEZDOFVZNEF2LWg0Tm1zMDNHSDNtcWFjYV9iTzNYeFpXNC1GcFc4Wlp3bS04eF9lV09EZFBwWmc4QVpJNGJheUVIU3lUeTlmT0RKeG0?oc=5",
-      "context": "",
-      "modules": [
-        "Compliance Management"
-      ],
-      "full_text": ""
     },
     {
       "id": "713fa19a67d3",
@@ -473,6 +425,22 @@
       "full_text": "The UK\u2019s data protection regulator has warned gamers to be on the lookout for phishing and other cyber-attacks designed to exploit excitement around the imminent release of Grand Theft Auto VI (GTA 6).\n\nThe much-anticipated title is set to launch worldwide on November 19, but the Information Commissioner\u2019s Office (ICO) urged caution when opening messages with GTA 6 themes.\n\nThese could be crafted to steal passwords that are used to log into victims\u2019 gaming accounts and other online accounts that share the same credentials.\n\nThe ICO said that email inboxes, financial information and other personal details could be at risk.\n\nRead more on ICO advice: ICO Publishes Five-Step Plan to Counter Emerging AI-Powered Attacks.\n\n\u201cPhishing emails and other cyber vulnerabilities can be used to access people's personal information. And if you\u2019re using the same password across multiple accounts, one mistake could give criminals the keys to much more than your gaming profile,\u201d said ICO group director \u2013 regulatory assurance and cyber, Ian Hulme.\n\n\u201cOur message is simple: enjoy the game, but protect your data. Use unique passwords, switch on two-step verification for your accounts and think carefully before clicking links or sharing personal information.\u201d\n\nFive Steps to Protect Personal Information\n\nThe ICO\u2019s advice for GTA 6 fans is useful best practice for any computer user. It urges individuals to:\n\nUse different passwords across multiple accounts to reduce the blast radius of an attack if a scammer gets hold of one\n\nChoose passwords carefully, avoiding those based on personal information such as a pet\u2019s name or date of birth. Consider using a password manager to create and store strong, long and unique passwords\n\nBe wary of suspicious links in unsolicited messages or emails \u2013 especially those promising free downloads, exclusive content or early access\n\nThink before sharing personal information online, including full name, date of birth, address and account details\n\nCheck you\u2019re using a legitimate website and understand who is collecting your data before entering personal information\n\nGrand Theft Auto and its developer Rockstar Games have been popular targets for attack over recent years.\n\nIn 2022, Rockstar Games was hacked by an alleged member of the infamous Lapsus$ collective, with the perpetrator posting around 50 minutes of in-development footage online.\n\nThe teen responsible was also linked to a series of extortion attacks on Nvidia, Uber, BT and EE.\n\nIn June this year, it was revealed that scammers had registered a number of fake sites falsely claiming to offer early access to GTA 6 in return for crypto payments."
     },
     {
+      "id": "7aacaae0ac04",
+      "story": "7aacaae0ac04",
+      "podcast": false,
+      "date": "2026-11-17T08:00:00+00:00",
+      "category": "Policy, Legal & Compliance",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "Pentagon elevates AI as a \u2018fundamental requirement\u2019 for cybersecurity staff training",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc3pJdmFiSi1ib0tuclBfdGNwdjE2TGI2TkZmUFczV1FDLXNMYkV3eS1icE80UjBoVzVPMmNDVVN3SEp6R01iUHBOd2dkWC1HbTNpenA4NjRUNFFGNVJMSl83NnlnTTl4bjF0emM3TG9oSi1PR25GTFptZHI4RHdTbEVQdkQwckFMTGg0?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "83a656bfb196",
       "story": "83a656bfb196",
       "podcast": false,
@@ -807,22 +775,6 @@
       "full_text": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder\u2019s web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.\n\nThe security firm Layer3 Intel said it detected multiple residential proxy nodes beaconing out from the internet address network reserved for the Executive Office of the President (AS2650). Layer3 said the proxy activity was relatively persistent between October 5 to November 3, and that a review of the proxies available from AS2650 showed they exited from the White House network 236 times during that period.\n\nThe proxy tracking company Synthient said on Twitter/X that the activity it saw coming from AS2650 was related to multiple Windows 11 installations of a service called Infatica, a proxy program that is often integrated into \u201cfree\u201d mobile and desktop applications. Infatica\u2019s founder Vladimir Fomenko is a Russian man whose hosting firm King Servers was home to six of the eight internet addresses used by Russia\u2019s state security services to compromise databases for election systems in Arizona and Illinois in 2016.\n\nSynthient\u2019s depiction of the frequency of outgoing proxy traffic from the dedicated White House network (AS2650). Click to enlarge.\n\nThere are dozens of residential proxy providers with varying degrees of legitimacy, many of them based in China or Russia. But at a minimum, they all make it simple for customers to rent someone else\u2019s internet address as a way to anonymize their web traffic or spoof their true location. From a website\u2019s perspective, the traffic from a proxy network user appears to originate from the rented IP address, not from the proxy service customer.\n\nLayer3 Intel said the proxy exit nodes at the White House came from six internet addresses, on 26 of the 30 days, and that most of the activity happens in the evening, between 5 p.m. and midnight.\n\nIncredibly, Infatica was not the only proxy service that reportedly has been reselling access to White House internet addresses: Layer3 Intel said it found 28 separate residential proxy services were able to exit through this network.\n\n\u201cThis is public access,\u201d the Layer3 Intel team wrote. \u201cAnybody can obtain it by signing up to a public residential proxy service, paying a few dollars and sending requests through it. We did not selectively target this network or try to make our probes exit from it. We caught this by chance, simply by requesting global rotating access through these services.\u201d\n\nThe White House did not immediately respond to a request for comment.\n\nAs detailed in several stories here over the past year, residential proxy services are a major source of unwanted and often malicious traffic, including account takeover and other cybercrime activity, advertising fraud, and mass content scraping for AI projects.\n\nThey can also introduce serious security risks. In late 2025, it was discovered that cybercriminals were mass exploiting a widespread vulnerability in these services that allowed them to probe each proxy endpoint\u2019s local network for vulnerable systems to infect with malware. In January 2026, dozens of proxy services were forced to patch their networks after Synthient Founder Ben Brundage showed how cybercriminals were abusing a vulnerability in these residential proxy services to seize control over devices inside the local networks of unsuspecting users.\n\n\u201cSome of these resellers sell bandwidth for as low as 60 cents a Gigabyte, that means for less than a dollar you can gain access into some of the most confidential and trusted networks,\u201d Brundage told KrebsOnSecurity. \u201cThe reseller ecosystem further enables this with any criminal able to buy access while skipping KYC [Know Your Customer] processes.\u201d\n\nAll too often, these proxy services are beaconing out from employee devices brought into the workplace. App developers can embed software development kits (SDKs) provided by the residential proxy networks to monetize their software, allowing them to receive a small amount of money on each installation.\n\nAs risky as residential proxies can be for unsuspecting end users, they are all too commonly found on government and corporate networks. In a webinar in January 2026, the proxy tracking service Spur found residential proxies in nearly 300 government owned and operated networks, 318 utility companies, 166 healthcare companies or hospitals, and 141 companies in banking and finance. In a blog post earlier this year, the security firm Infoblox said it discovered that fully 65% of its customer base was querying one or more residential proxy related domains."
     },
     {
-      "id": "adbb97f8c5d5",
-      "story": "adbb97f8c5d5",
-      "podcast": false,
-      "date": "2026-11-05T00:52:04+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "KPMG",
-      "source": "Google News: KPMG",
-      "title": "Why NIS 2 is the backbone of European cyber resilience",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdTFKb3JFS3dLTUdPQ1Jwd3FSb3hhU0VCRlRTSUtjMzVQTDNFR193OUJCdnhiT1d0Skk5Sjlna3JFdlhzbkZLYkpxSHpwcTBpV1I0aE1XbUk0WXhNMEJFNzFCSWVsYzNlbWM1M2lyQXdCQXh6UUd2RG9IMlRCYkhSS05DYi1uY2xvek15SXZFSXhxTWZVSDQ4TXg2YW96TnhMWWJMTzE0bkZUQQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "e7d2e221d248",
       "story": "e7d2e221d248",
       "podcast": false,
@@ -940,38 +892,6 @@
         "AI Security"
       ],
       "full_text": "Risky Bulletin Podcast\n\nNovember 02, 2026\n\nFBI confirms North Korea behind Binance hack\n\nPresented by\n\nCatalin Cimpanu\n\nNews Editor\n\nClaire Aird\n\nNewsreader\n\nThe FBI links the Binance hack to North Korea, game developers are being extorted with game-cloning threats, the Belarusian CyberPartisans hack Russia\u2019s statistics service and Apple sends new mercenary spyware notifications.\n\nYour browser does not support the audio element.\n\nFBI confirms North Korea behind Binance hack\n\n0:00 / 10:09\n\nSubscribe\n\nBrought to you by Sublime Security\n\nAgentic AI that stops email attacks at adversary speed\n\nShow notes\n\nRisky Bulletin: Game devs are being extorted with AI game-cloning threats"
-    },
-    {
-      "id": "957e274d11a9",
-      "story": "957e274d11a9",
-      "podcast": false,
-      "date": "2026-11-01T07:00:00+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Claude Code agent sat inside a Pentagon network for two months, Accenture rejects the claims",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeTRtcXdoZEJucTJjRnZEd3RqakZldXdkRjFzejl6dXRRdkt0Q1NmRm9aQ2xkd3VRc2VjOUlzVjhyWVZ5N055eUlNNGZyZTV4a2g3eWgyQjVDVTViMGxwbGkwMmtPR0FzSzQ0QWF1dVV5NktXYnpQNmR1UDYwNnpmNXFydTJESHBfVnhDOHNsdk5KUQ?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "4082f45d291b",
-      "story": "69d0748456e4",
-      "podcast": false,
-      "date": "2026-10-30T07:00:00+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture Contractor Allegedly Gave Claude AI Agent Access to Secure Pentagon Network",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY3lFdkF1LW9iWHFYdElfVEFNMXRsTnhJS1VMWExuZzB4ckpZMDdjWFczYzBwX28tejBCenVyVmpMU29lV1A0UU5GNExKV09xbUFFZUhvOHU4OVRpVTRqSGNWdnU1MHhiRUhuSF9pLVpEd0thVE5WUXBfUVZhQmR6N2tGTkU3TlHSAYwBQVVfeXFMTVcwVm1CY29wRkRLYnF3VFVCaHYydl9qRTJTTWRtTnB4Y0JsMEhtdlF5NzN2a0kxajlsM2RsYldEQUs2VzFuMUtybHRBLW9pVG9ESDN0X2V3cjktbElEcnNaeVFEb1BjUThtOVpUSzBvSzFYSXg1TWJfS005YVVPd3ZlYlBOZjVOZFdWd1E?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
     }
   ]
 }

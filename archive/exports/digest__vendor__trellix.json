@@ -1,9 +1,25 @@
 {
   "vendor": "Trellix",
-  "generated": "2026-11-29 10:59 PHT",
-  "timestamp": "2026-11-29T03:03:26.350582+00:00",
-  "article_count": 16,
+  "generated": "2026-11-29 23:25 PHT",
+  "timestamp": "2026-11-29T15:30:35.448616+00:00",
+  "article_count": 17,
   "articles": [
+    {
+      "id": "95bdaa8308d6",
+      "story": "95bdaa8308d6",
+      "podcast": false,
+      "date": "2026-11-29T02:02:22+00:00",
+      "category": "General Security News",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "Ariel Maislos - Co-founder and Former CEO, Pudding Media",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yT2xSTmI2WGFZaVo1NTM4NW16MGJCWDFfbmpuQ1J0VDl5a2EwMWZKMFBfLUhYZlBaVEcwWFRUZWV3T0ZjYVNuSw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "b76a45c6a381",
       "story": "b76a45c6a381",

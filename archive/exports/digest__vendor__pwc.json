@@ -1,9 +1,25 @@
 {
   "vendor": "PwC",
-  "generated": "2026-11-29 10:59 PHT",
-  "timestamp": "2026-11-29T03:03:26.258325+00:00",
+  "generated": "2026-11-29 23:25 PHT",
+  "timestamp": "2026-11-29T15:30:35.328752+00:00",
   "article_count": 23,
   "articles": [
+    {
+      "id": "85d9d8327177",
+      "story": "85d9d8327177",
+      "podcast": false,
+      "date": "2026-11-29T10:11:26+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "AI is accelerating arrival of Q-Day",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXp0dEZlLUdjb0oxZjFsbGd4VmdOYWlIVkQ5R1dCR1hvNklQTUxJZ0FvT2NYV3AzZ1g3QzhVZ2VINTREd1ZiZURqSkJMQU9GTGd0MHRJd1JUZWMzb2ZWUTY5bW9CalF5cEFfbkZyVVpTa0ZaQzdJSGRPZnNZMlh2WGNxbEMtSjJXaVd6dVRTZ2xQNDc3SFFRVkN4WVBJZnd0cnRzNktpNDZpM3lwc0E?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "1bbeed3349f1",
       "story": "1bbeed3349f1",
@@ -17,22 +33,6 @@
       "context": "",
       "modules": [
         "Cyber Risk Quantification"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "85d9d8327177",
-      "story": "85d9d8327177",
-      "podcast": false,
-      "date": "2026-11-28T17:06:42+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "AI is accelerating arrival of Q-Day",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXp0dEZlLUdjb0oxZjFsbGd4VmdOYWlIVkQ5R1dCR1hvNklQTUxJZ0FvT2NYV3AzZ1g3QzhVZ2VINTREd1ZiZURqSkJMQU9GTGd0MHRJd1JUZWMzb2ZWUTY5bW9CalF5cEFfbkZyVVpTa0ZaQzdJSGRPZnNZMlh2WGNxbEMtSjJXaVd6dVRTZ2xQNDc3SFFRVkN4WVBJZnd0cnRzNktpNDZpM3lwc0E?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
       ],
       "full_text": ""
     },
@@ -69,15 +69,15 @@
       "full_text": ""
     },
     {
-      "id": "3d5fe0061e76",
+      "id": "d9d61e38107d",
       "story": "f22572d1945b",
       "podcast": false,
-      "date": "2026-11-25T14:33:59+00:00",
+      "date": "2026-11-25T13:09:51+00:00",
       "category": "General Security News",
       "vendor": "PwC",
       "source": "Google News: PwC",
       "title": "2027 Africa Digital Trust Insights Survey",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTYkNXd3VDMGxXaE0wa3VHQzNlV05qZWp2UTFWZ1NRS1FYV0VvLU5oZUJRN3VYVDYzQVlIUW53b0FiZkNBZGRjYW1WS29kcWZPNk10Z1lhZl9laThRMlNSR3pSX0VfcndYMjJuMkgwdFF6QTY5?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kU2pjR1VWekxjUms0Y3FCRmlKQ2ZueW5VWG4zcnFhQWMzM1haVVoxZXlEYWkxYmI2MF9mUmR5aUk4d182ZlZtWFlTWm5Ub3Z4cUpRNzQzYzNZa1F3aC1UYWI0cFd6bjZMeWtJN29zcWhqbmhn?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -283,9 +283,25 @@
       "date": "2026-11-05T08:00:00+00:00",
       "category": "Product & Roadmap",
       "vendor": "PwC",
-      "source": "Google News: Accenture",
+      "source": "Google News: PwC",
       "title": "PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "83acf76afde4",
+      "story": "83acf76afde4",
+      "podcast": false,
+      "date": "2026-11-04T23:13:08+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Wet weerbaarheid kritieke entiteiten (Wwke)",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWFxM29UTjlYcHltUVdqLU1DNVhEbmozaFFTbzdlcXFReHdtNzBsN2ttbXpCVHNZeWh2WDBWajVJWGJiRUxoTTUyV0R4emdrMU1FMUh5NmVhUEFXZ1FOMVJJNjRkWUdLNWJDNkp5WW1PRlMxOFlQdmlpdGY1WTV6Znd4aVNuZFpiLVlqUjlHMnc1VEpTd3c?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -350,22 +366,6 @@
       "source": "Google News: PwC",
       "title": "PwC launches new AI cybersecurity managed service for the mid-market",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaEJXTE9xek9NVENTNkVHX3hTd2ZBTFFsSHg4YmNONlpOZTRNSEl2a1FhS3N3ejZhTDJXREZaTHFsSEJ1YjhaaXZBSGtvNUJPVW5FVEVIb1Brd21PMFpGTTVWSncxM1lMUHMyeDhmVDItQjZYTjV1TGxoemNjSEtSeHJlMGZvVkZKQWEtMV9URVJUNWJBZ1RxXzBmWVQ2SU94NkpjcWJ0ZVh5NHVBVmtv0gG0AUFVX3lxTE0wTWZpMHVhTnFZcmV1cWxJdktVV3lxaTNHek5mZVlJRGZWQU5ieVRlcGlBaHFLLUhiMm1BUzdtYi02REZEUFhXTDNhZHR1WDNHeGdwYmtKQUhKX29acm1pNEhWbGpTQS1OM3dPeklSTW4xdUttWnNLNzVJUXdWbV9vRHp2Wk1GdXA4c0FobmdtMUVhdk1Mb1p6cDFlM3NWblptZmdoNUZUalVUWWxNQWlfdFhnOA?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "724e6b045d1e",
-      "story": "724e6b045d1e",
-      "podcast": false,
-      "date": "2026-10-30T07:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "The next generation of non-financial risk management",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNEpjWWVGc0NzZTJrZ0JjWWtoaWl1VlplNjN2WkVoMWZ6a3R5Q0czSDdmcHZUX0tGb3JjemppWTkxYkttZDlWSDdxamZOclUtaTRCU0VFekVmcHhONTV1YUpmc0Z4QTdkVHZmdExvbWVxZzRtUUFfdFNmd2VBVXRXYUpNSFp1d05EZlYxbTBVR0FqN2I1Ykp4b3hnakpWd3FhcVRneDN5enFVcDVELVhua0o0blg4VGFsY1kyMVVNaXNHZmY0ZXIwWTNQWlFKYVJSSG0yUEY2UHpRc2duczFjY1h6VTRXcmFN?oc=5",
       "context": "",
       "modules": [
         "N/A"

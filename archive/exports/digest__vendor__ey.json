@@ -1,9 +1,25 @@
 {
   "vendor": "EY",
-  "generated": "2026-11-29 10:59 PHT",
-  "timestamp": "2026-11-29T03:03:26.096164+00:00",
-  "article_count": 25,
+  "generated": "2026-11-29 23:25 PHT",
+  "timestamp": "2026-11-29T15:30:35.114396+00:00",
+  "article_count": 24,
   "articles": [
+    {
+      "id": "e16ed5e64a9c",
+      "story": "e16ed5e64a9c",
+      "podcast": false,
+      "date": "2026-11-29T04:55:01+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "How can European boards help their organizations to thrive in a sustainable future",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVjFFa2VRVFp2U1JXaFFORm1fczN2QlJhRWU0VDJFREZGZnczbU9oRnprMU14YktjUE1PVFRPbTloUlNjLUJkblRidWo5cmhTZ2w0Tnp3TDhIb1lDdlBKaUJmZGs4QTB2d2QyZUI1TEhDVnY2TnNzWFpRU0JTMzZMc3JNcnNvd3JHT0hucGxQVi1EZjVfNXJHWnduMldOR0NiVm56Tg?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "14e5894f7b2f",
       "story": "14e5894f7b2f",
@@ -78,22 +94,6 @@
       "source": "Google News: EY",
       "title": "Tax and technology, in sync: connected ecosystems",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DSXpGY2tnRzZPREMzNklFWnlBdE4xbVVQM01SdDlFejZ5SHMtZjVyS0VaS3dTcldWQmg1M1pKd2ZqRFByaEhwSm5UNElXM1c1T0Y2eElocUdvNnhtb2xxcQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "8926bd78c804",
-      "story": "8926bd78c804",
-      "podcast": false,
-      "date": "2026-11-24T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "Outcome budgeting: turning the first budget into governing strategy",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFMta2dTR0ZmZUFXY1g5Tl9ibnZKTlcxaXZTWXMteXl6TUhuVTYzS1JLRDRXNnVDRmFqRFFMUzZvZmNzNVZZbUdXM0ZwNzhpSFM0MzB0b043NTNoekJhVjk2cTRuekNDLTJWT2lONUEyR3VsQUZhX3UtSG5uOTVmYUwxcng3NU94VFV0ejk1QW44VGEtbWZlX3Fad1ZrM0ZNVVoxeHAzSUtzQTQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -229,6 +229,22 @@
       "full_text": ""
     },
     {
+      "id": "94370e533e43",
+      "story": "94370e533e43",
+      "podcast": false,
+      "date": "2026-11-16T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "How CIOs strive to balance AI transformation, trust and risk",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXZlcU5qbVlyb0xVelR4RENyZExTVm9hc09kNzF3amJrQkRtLTBnbkNWQ0VUY1lxUmNsR0NyQnU2d21yanQxNlNyR2ZJSW92alRuSG84NkFIbGQ1ZGpOSUplX0V0VTFfQU03cUh4QzY3Z1pDT2ZXbUhiLUhwQ3c1emVWODNHWnI5Z1BfRXg1RDJXb1RmazNZekM1RHdjNUlpT0hOcjhnRQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "bc383acd4d03",
       "story": "bc383acd4d03",
       "podcast": false,
@@ -252,7 +268,7 @@
       "category": "General Security News",
       "vendor": "EY",
       "source": "Google News: EY",
-      "title": "SI Value Management: A new operating model for government",
+      "title": "SI Value Management: An operating model for government",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2hQVHY5eVBUcHQxb2xqbmRndWZZcUxheEdrZmpfZ09zdjg4T0VlRDFjVDdVSzFZWFpaSFg1RmFzOTVLazlmZkJfM2d2Wm5TcEd3YTJnNHA3Mndib3FnWTlDMTVjOUY4VHlpdTJtR2RWZWlEX0Z6RUZlc01VWjNXbHBHTm50UXNmM0U2eFFoa3N1eDJuc2ZGd2Rwc0tXOVl6dW9uNlp3RWkwV01KSklpVm1R?oc=5",
       "context": "",
       "modules": [
@@ -366,38 +382,6 @@
       "source": "Google News: EY",
       "title": "Streamlined internal controls boost risk transformation",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdmI4VnhlZFB4Vjh5NGZxZXcwQXZKUHg0clppb3lVMENKZERkaEZZQXBNZFVFQ3lyTm9hR0prSUlQdW1oQ2xvY21tdzlJN2ppNnJ3bU51ZXhTNVJ1VEUzeUJDdmFXTWs1YXBXZDhJV0hhcm84SG1LLUNXNlI4eEhLcEM0eHVPaE5yOF93c2tOUnZNZzVad3JZYmllOTRBSGJ4VjF4TGRuQQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "77a9fb178573",
-      "story": "77a9fb178573",
-      "podcast": false,
-      "date": "2026-10-30T07:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "Operational complexity remains top mining risk as sector adapts to prolonged uncertainty",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQVVRdDUtcnBIU1podHFHR2prVGZzQ3RlOEp1NTdmWTZ2dmxqNUxuSTFFNEpqYmw4N01RLXVWSXRON01tSkpTY2ltLVFFMUs2b2gzMGtsb0ZrN3I4b0VpX0VCcmF4bWRxLW1VSUw0OFVwbXVweUt0bGxQd3VyWS1PMFpXZjRCazFPbDV5QTVQQzhKWEM2bllRRHlyM3BXb3ZsV1VvcFJKLVhxOWtLN2tDU0VhSTlfQU9PX1ZoT0xIYVg3UWpxcTFuTkxB?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "2b6b08d95a8e",
-      "story": "2b6b08d95a8e",
-      "podcast": false,
-      "date": "2026-10-30T07:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "Hospital CEOs May Still Not Be Prioritizing Cybersecurity Enough",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUQ2dm9WN0ZjRF9naDV4VDhpYlg3YTk1Z1dQWnVBbHB3MEw2d1A2VWlDVnQ2d2xUYzRMdUFpcmdURGQzdjlHLWQxX013V29Wa3BSWWktOGF2WF9iZXNDQl9JVk9ydDhpZlFtVlRYYkNpM2JjczNKR0luVXN2T3hzNHc2amlHVkJQbkVBR09YdmRYUGZOTFhLM2pfNm9sVDhnX2t6SDZ3?oc=5",
       "context": "",
       "modules": [
         "N/A"

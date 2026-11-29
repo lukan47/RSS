@@ -1,8 +1,8 @@
 {
   "vendor": "NCC Group",
-  "generated": "2026-11-29 10:59 PHT",
-  "timestamp": "2026-11-29T03:03:26.220315+00:00",
-  "article_count": 13,
+  "generated": "2026-11-29 23:25 PHT",
+  "timestamp": "2026-11-29T15:30:35.275304+00:00",
+  "article_count": 12,
   "articles": [
     {
       "id": "469e99f37eb7",
@@ -37,22 +37,6 @@
       "full_text": ""
     },
     {
-      "id": "6ea5f97c388f",
-      "story": "6ea5f97c388f",
-      "podcast": false,
-      "date": "2026-11-25T20:36:00+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "NCC Group",
-      "source": "Google News: NCC Group",
-      "title": "NCC Group wins NCSC assurance for red team services",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTBHTUNKekVObXYtc1R3dTl5TXNUd2VyNzM2T09YUHhZM1ZiZGdmYVRqWjdIY3dmVXhDNDY3Tl92Y1VsTXRHMDRpNnoyUkRXNXJXcnlVN3c2blZQZ1lfWXNhVVRpdXlYOUdFRVE4YjZjaTJNcEtTeURQRUJONXFQamFIU0VuUjY4Umd4VjFkMA?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "915ed77aeec4",
       "story": "915ed77aeec4",
       "podcast": false,
@@ -72,7 +56,7 @@
       "id": "0efd57967557",
       "story": "0efd57967557",
       "podcast": false,
-      "date": "2026-11-20T06:41:42+00:00",
+      "date": "2026-11-20T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "NCC Group",
       "source": "Google News: NCC Group",

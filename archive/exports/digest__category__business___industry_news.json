@@ -1,8 +1,8 @@
 {
   "category": "Business & Industry News",
-  "generated": "2026-11-29 10:59 PHT",
-  "timestamp": "2026-11-29T03:03:24.713609+00:00",
-  "article_count": 61,
+  "generated": "2026-11-29 23:25 PHT",
+  "timestamp": "2026-11-29T15:30:33.282707+00:00",
+  "article_count": 67,
   "articles": [
     {
       "id": "75a338b35036",
@@ -136,6 +136,22 @@
       "full_text": "To learn more about the event, its interactive experiences, and what\u2019s coming next in the fast-changing technology space, we spoke with Nairi Adamian, Cisco\u2019s director of solutions engineering for APJC. Drawing on her 25 years of engineering and leadership experience at Cisco, she also shared her perspective on network transformation and empowering engineers in the agentic AI era.\n\nThank you, Nairi, and congratulations on a successful Cisco Live Melbourne. What stood out as a key highlight this year?\n\nThank you, Kevin! Last year, on the same stage, we talked about our vision around platform convergence and unifying network operations. This year, we brought that vision completely to life. In the World of Solutions, customers didn\u2019t just look at slides \u2014 they had real, conversational interactions with autonomous AI agents managing the Cisco Live network. Customers could actually have a conversation with the NOC AI agent. They could ask it just about any question about how the Cisco Live network was running in that moment. Experiencing that level of interactive autonomy firsthand generated tremendous excitement.\n\nThose customers, or potential customers, got a deep look into the Network Operations Center (NOC).\n\nThe NOC is truly the heartbeat of Cisco Live, and hosting it right inside the Cisco Stand was a major focal point. Attendees got to see live network dashboards powered by Splunk and talk directly with our engineering experts about what it takes to deploy, manage, and secure a network. New this year, visitors could engage directly with our NOC AI Agent to query real-time performance stats and explore the exact equipment powering their event experience. Furthermore, on our daily behind-the-scenes tours in collaboration with Endace, customers experienced a live Agentic SOC powered by Splunk Enterprise Security and Cisco Cloud Control \u2014 watching us detect, correlate, and autonomously respond to active threats across live conference traffic in real time. It was a powerful, real-world demonstration of AgenticOps in action.\n\nSounds like all that resonated with the customers.\n\nYes, while Cisco Cloud Control is currently available in the U.S., it\u2019s coming to APJC in 2027. So, the APJC customers are looking forward to having it here\u2014and they were especially excited to see it in action.\n\nWhat are some advantages customers say they are looking forward to from Cloud Control?\n\nIn talking with customers, a number of key advantages from Cloud Control came up. The first is around operational simplicity. Our customers want to move beyond science-project AI experimentation to trusted, policy-governed outcomes that eliminate operational silos. With Cisco Cloud Control, customers gain a unified platform powering AgenticOps. That enables intelligent automation and simplified network operations across their entire infrastructure.\n\nSecurity and resilience are major concerns for them.\n\nYes, teams today are managing highly complex, multi-vendor hybrid and IT/OT environments. In fact, a recent Cisco study revealed that while 83% of organizations plan to deploy AI agents within the next 12 months, only 13% consider their infrastructure truly AI-ready. That readiness gap is where our engineers focus. We help customers architect, identify, and secure autonomous agents within their environments.\n\nSplunk Enterprise Security was well represented in the World of Solutions.\n\nYes, that was showcased inside our agentic Security Operations Center (SOC). Attendees saw real-time threat detection and autonomous response operating across the Cisco Live network. Through Splunk\u2019s industry-leading telemetry, security teams could watch malicious traffic get identified, isolated, and neutralized as it happened.\n\nAt Cisco Live Melbourne, APJC customers saw just how comprehensive Cisco solutions are.\n\nOur customers are looking for a trusted partner who can deliver networks that are both AI-ready and inherently cyber-resilient. Our approach comes down to three core commitments:\n\nFirst, operational simplicity. With Cisco Cloud Control and AgenticOps, we eliminate operational silos so teams can move from AI experimentation to trusted, closed-loop outcomes.\n\nSecond, security fused into the network. Security can\u2019t be an afterthought; it\u2019s built directly into the fabric with Cisco Live Protect and quantum-safe encryption.\n\nAnd third, AI-ready infrastructure, built on Cisco Silicon One and next-gen Catalyst hardware to handle massive AI data concurrency. Layer Splunk across that entire footprint, and customers get end-to-end visibility they simply can\u2019t get anywhere else. That is why Cisco stands alone in this transformation.\"\n\nYou\u2019ve been an engineer with Cisco for more than 25 years. You\u2019ve seen a lot of change in that time. What else excites you about the future?\n\nWhat excites me most over the next 12 months is that engineers are going to have an unprecedented level of technical capability, right at their fingertips \u2014 and what they will be able to deliver, at a speed that is simply unimaginable today, is going to redefine our entire industry.\n\nThink about the traditional engineering lifecycle. I started my career as a TAC engineer, so I know this firsthand. We spent hours manually configuring equipment, troubleshooting issues, and working through complex problems. Sometimes we'd make a configuration mistake, and when a customer's network was down, we'd be waiting hours for them to email us the logs so we could even start troubleshooting. Researching complex interoperability across multi-vendor environments, digging through thousands of log lines, and validating compliance architectures could take days or even weeks of manual effort. I've lived that reality, and that's what makes the change we're seeing today so significant.\n\nOver the next 12 months, as Agentic Operations move from sandbox pilots into live production, engineers will spend far less time on that manual effort. Autonomous agents will handle telemetry aggregation, diagnostics, and baseline verification in seconds, freeing engineers to focus on what really matters: solving complex problems, applying engineering judgment and delivering better outcomes for customers."
     },
     {
+      "id": "e91991c04979",
+      "story": "e91991c04979",
+      "podcast": false,
+      "date": "2026-11-25T03:33:17+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Optiv",
+      "source": "Google News: Optiv",
+      "title": "Vinay Bhat Appointed Vice President Finance at Optiv Consulting",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2VDU1JXcWpDdDZZYmRVTy0wWWRtX2I5MmljSEJhaDhwMkJLdGlzOGxaUzV5eXk0ZjJ4NGFLN3lPbi13OEJOdVZaY25zRHRpQWUxYXdwUkZUd2F3eXBsNExJWl9Ea0J3c0ROckJRZVVxNkJySXZnMHhGUHFjV3llZG1mMmI1SWI3VU9V?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "7712ff8e3e97",
       "story": "292764c48b45",
       "podcast": false,
@@ -169,15 +185,15 @@
       "full_text": ""
     },
     {
-      "id": "5fc9eb1002b1",
-      "story": "5fc9eb1002b1",
+      "id": "295174db1bb9",
+      "story": "295174db1bb9",
       "podcast": false,
-      "date": "2026-11-24T08:00:00+00:00",
+      "date": "2026-11-24T12:20:21+00:00",
       "category": "Business & Industry News",
-      "vendor": "Palo Alto Networks",
+      "vendor": "CrowdStrike",
       "source": "Google News: Accenture",
-      "title": "Palo Alto Networks outpaces Accenture with 30% revenue growth, favored for 2027 cybersecurity demand.",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZDY1dV9zNXZLa1dVdmZRTGdOUU5MWDJ5SzZwenBhUUFfZmRvNjdDSFNMUHVkVVBibHlUZ0lzbHpqY2gzZDBhMW1qQTlXQTdQYlp4WXhlX2ZPMjRPVVBYb3dXbFpKXzdDYy0yM1djX3BqTTE2TmsxQmFaT09vczhXNHlPN2RxMkJId1cxajE5SUdSYWJXS1dCZ1U3T2EyUQ?oc=5",
+      "title": "What is Behind CrowdStrike and Zscaler\u2019s US$43.9bn Merger?",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaWM5TTM2X296OHVEZUVxSFVFMU9iQi1BWll3aWtua0xHbEljRTRYb0h0QXhsWi1rSjlWclRpWEh6Tk9SYUJUU0JVUFFXWWg4elFpbFFzS1E5Z3RmYk1lSXBVdXRjX2taeXZBMGdoQmhSVDFDOURfWEd4SER4TW5YQ25TTC1BSWZQdjk1OGVCX1otUEFQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -217,6 +233,38 @@
       "full_text": ""
     },
     {
+      "id": "cf52bfaed3f9",
+      "story": "cf52bfaed3f9",
+      "podcast": false,
+      "date": "2026-11-23T18:16:42+00:00",
+      "category": "Business & Industry News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "SFCTECH: Revenue and profit increased year over year as WWT led segment results and the IPO closed",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPazhKejJBMXdEbTNXSGx6V1pmR2Z2eThmQnBNLXlMcWpyR3ZPMjl2c2tSOV9xOHIxY2xQbzFGUnJjTHBmUzh2c2hRS0tzTG1BWmxFZWc5ak9QOTR2WXYxWTVKd0RPTTdwa3ZSRFBvT0oyMkkzNXFXa2lJMWFobTVnMF9Ga2lMbl91QzV3RFhQQVMxWDZpRGtXMWVEd2dST1daTXotcGRXeVI3dC1BenlCUWFGd3F4Y1hLWXdwNko3RjUyN1pQemxiUHN4Zld5MlBPYURWT1JKSnBlNVVIWE9SUjFnQXZ0Vlp3a2VqdFV1YWpmYmxOdXdOQkotYUxqNTBMZDFPRFduc18xLXU4?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "915d60499b47",
+      "story": "9be641c75810",
+      "podcast": false,
+      "date": "2026-11-23T17:19:09+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Bitdefender",
+      "source": "Google News: Accenture",
+      "title": "Factbox-From Symantec to Zscaler, the biggest cybersecurity acquisitions",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EN3pleXladzdDbzhQQWEtWTRiNl9YLVVYa3cyZEdxYVphQ2l1VW5ZcExLWkh6RXZ1YjlfS2hCZTVZUnhwYm0xNllsR0NSWTJwb0VQbXJRU09tRGsycEJ2cG9FSzg3Q2x1V0E?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "02cd13785b14",
       "story": "292764c48b45",
       "podcast": false,
@@ -245,6 +293,22 @@
       "source": "Google News: Accenture",
       "title": "4 companies outside security bought cybersecurity firms in 2026, ranked by deal size",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYldVWTdpWC1xWlc5MFJETUJpVFhtRnBKdHNOa1pnWF96aEw5d1VGUDBpLXNEUy1iN0hPczZhaU81YnVCUElfTDJyeUFQNFZWbXZkbS1DcmI5bko1SjNvYU5zb25fTGRYb2VabHhHTmx0bS10U0Y1N3ZjR1RYQWc?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "330e076ed675",
+      "story": "330e076ed675",
+      "podcast": false,
+      "date": "2026-11-23T13:45:35+00:00",
+      "category": "Business & Industry News",
+      "vendor": "CrowdStrike",
+      "source": "Google News: Accenture",
+      "title": "CrowdStrike Buys Zscaler for US$43.9bn in Largest Cyber Deal",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnE3RHJNOTRkbkFuWUJ1M3F2ME9jOEVYRnI1Rmk5cXBKRllqR2w0WnJnVVFmQ1hBVzZvOVN1aDNKcXduQ0lJRVFRcFF5QVZjMDk1cFI4MTZwWWh4VVlrMEpTYVBDaVVCbzRNdkhONmpNOXBhQmdkM0Rhbnc5cE9OaVdsa0ptdDQwMlZFNFMzQmFGUQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -320,6 +384,22 @@
       "full_text": "We\u2019re honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Security Information and Event Management (SIEM).\n\nAs security environments grow more complex and attackers move faster, organizations need more than the ability to collect and analyze data. They need comprehensive visibility, context to understand what is happening, and the ability to act before an attack causes further damage.\n\nExplore Microsoft Sentinel SIEM capabilities\n\nComprehensive SIEM across the digital estate\n\nMicrosoft Sentinel is our cloud-native SIEM, bringing together security data, advanced analytics, automation, and threat intelligence to help organizations protect their digital estate.\n\nWith more than 500 connectors across Microsoft and third-party solutions, Microsoft Sentinel brings together signals from across complex, multicloud environments. Its rich library of out-of-the-box detections, informed by Microsoft\u2019s threat intelligence and organizational context, helps defenders identify sophisticated threats without building every detection from scratch.\n\nMicrosoft Sentinel supports the core capabilities security teams depend on, from scalable security data management and advanced detection to threat hunting, investigation, and response. The Microsoft Sentinel data lake centralizes historical and real-time security data across platforms and clouds for cost-effective retention and advanced analytics at scale. Security operations center (SOC) optimization and cost management help teams improve coverage, identify detection gaps, and make informed decisions about the data they collect and retain.\n\nReimagining security operations for the agentic era\n\nOn September 23, 2026, Microsoft introduced the Integrated Security Operations Center (ISOC) in Microsoft Defender, reimagining security operations for the agentic era. As threats grow more sophisticated and security environments more complex, traditional approaches built on disconnected tools and workflows can no longer keep pace. ISOC brings security operations and threat protection together, creating a unified foundation where people and AI agents can see, understand, and act across the environment.\n\nThrough deep integration with Microsoft Sentinel, ISOC combines the full breadth of SIEM capabilities with extended detection and response (XDR), threat intelligence, posture management, and response. By connecting signals from Microsoft and third-party environments with rich security context and coordinated action, ISOC enables security teams to move beyond fragmented investigations toward faster, more proactive protection. Rather than operating as separate tools, the security stack works as one system, providing the foundation for agentic security.\n\nAttack disruption demonstrates what this integrated approach makes possible. Microsoft Defender correlates signals across Microsoft and third-party environments with threat intelligence to identify high-confidence attacks in progress and automatically contain compromised users and devices before threats spread. This includes ransomware, business email compromise, and adversary-in-the-middle attacks. Across customers, ransomware attacks are disrupted in just 30 seconds on average.\n\nTogether, these capabilities demonstrate how Microsoft is moving security operations beyond detection and response toward an integrated, agentic approach that helps organizations anticipate, investigate, and stop threats faster.\n\nA shared foundation for people and agents\n\nAI is becoming part of how security teams work every day. Microsoft Sentinel combines advanced analytics, machine learning, and automation to help analysts use natural language to hunt for threats, generate response playbooks, support alert triage, analyze complex signals, and accelerate investigations. These capabilities reduce manual work and give defenders more time to focus on the threats and decisions that matter most.\n\nBy enabling SIEM and native protection to operate as one system, ISOC gives people and AI agents a shared foundation to see, understand, and act across the environment. Agents bring speed and scale to continuous security operations, while people provide expertise, judgment, and accountability.\n\nTogether, they can move beyond traditional, linear workflows toward continuous detection, investigation, and attack disruption. As agents take on more security operations workflows, comprehensive data, and rich context, the ability to act becomes even more important to helping organizations stop threats faster and deliver better security outcomes.\n\nLooking ahead\n\nThe future of SIEM is about more than managing security data. It\u2019s about ensuring your SIEM is a core building block of the agentic SOC, bringing together security data, intelligence, AI, and native protection so people and agents can understand threats sooner, act faster, and stop attacks before they spread.\n\nWe\u2019ll continue investing in the comprehensive SIEM capabilities customers rely on while advancing integrated, agentic security operations in Microsoft Defender. We\u2019re grateful for the Gartner recognition and for the customers, partners, and security community whose feedback continues to shape Microsoft Sentinel.\n\nLearn more\n\nExplore Microsoft Sentinel.\n\nLearn about the Integrated Security Operations Center in Microsoft Defender.\n\nTo learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.\n\nThe post Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for SIEM appeared first on Microsoft Security Blog."
     },
     {
+      "id": "826efed73862",
+      "story": "826efed73862",
+      "podcast": false,
+      "date": "2026-11-20T04:42:48+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture secures $10M IRS CADE2 Data & Platform Engineering (DPE) Database Support task",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVk2bUtIXzJrQVNLc3h5MkNuWURrOEZ6S2p4a0VNUnNXUllIemQ1cEQzNHhqR29FTWpTU3VCRy1HVDZJei1zMEFRN1JvSkVYTmxpaUNQelZ4WHh4bDl6cjlGUVV0U1dYWTNwOUtCRktGZmlxV0tzYzBFcW1RVUhxVWs3ZFJpdU41bGlPeS1YREFJY2laanZJUHNkQ1hkTExCTG1QcWpsSnNhSXRx?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "97fac7e0cfb7",
       "story": "97fac7e0cfb7",
       "podcast": false,
@@ -345,22 +425,6 @@
       "source": "Google News: Deloitte",
       "title": "Versa Named to 2026 Deloitte Technology Fast 500 for Revenue Growth",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3MyUWZudk5nMnFYQnZ5Y2RtdXpWTTNXWWJpNnc3LVpTcW1vYXlrQW1CVHZfamxGbWJIZDVuR1A2VXp5bm9TcFpFeHA4dXplVFVuWk5ZV2NPbFdIXzBEbmkybVpYeXJsdjZnQmtqVmVlSS1IdjJLYk1jZk9PbUJLaDF3REJyaV9BWHdfaFBBVzhhdjJ2dGZPc2NFcTRic25iZ1NNWWMtSHBkZw?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "35b1ccdd0410",
-      "story": "35b1ccdd0410",
-      "podcast": false,
-      "date": "2026-11-19T16:05:51+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture Plans 950 Meta-Linked Job Cuts in Portugal",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDFzVk5vbXdKaW1QSGVpRjhWeVdoazl1Q3M2TnJVSnQ0V2VuVXFXelJJUVlHaENucTB4X2w2VFRTMGh5ellkcHZoR0hhT2FnamJld19oOUhHWmI2ZVZLUjZFdkY3aHFSdWNSSkpxZkpRODN0VFVLNEdnQm0tREFrUkZnVm40UzhxOHQ0?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -610,6 +674,54 @@
       "full_text": ""
     },
     {
+      "id": "979f94ac7fdc",
+      "story": "979f94ac7fdc",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "Space Force Picks Three Companies for SEWOL C2 Prototyping",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGxRaXpOVWdPMEFqdExudGNmTi1maGU4VXVMUVllNm5BcUU1MGh4ZmVNMklnQkVvWHhrd2VhVHBwRGZMUVpHeWpWQ2RPc3c0SWtLVXlva2FsMnZfeF80N0w0VXBfUHNUM1NGbklZczU1Yy1MVVBPUk1FdjZCX2xmeTRoaDBlaGljckljSUtSOGo?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "b160d8edc2d4",
+      "story": "b160d8edc2d4",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "Booz Allen Hamilton beats out three to win $23M DTRA Research, Development, Test and Evaluation of Test Articles task",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXZWUEFyLUFUaGo4YV9wWU5vQmtrNmNPdGdycUJtNzlwenJTS1VHLTMtMFRkMzFOb0FRdEtjRlpleTNpN3N0TjZOTEZBVDRGcW1JMl9VNnVjTnRVbVZIUmRaTHgzWGtkanNLbzBOaExtbzBNaUJQclZHaXd3NGxlSk1BeldZSUNhZE9UMUxuLXczX2pJbWdZM0N6R2hoV1lXUjd6c0J5NWNnM1RaNUVWc0JwNmpObWo1MkRBbHNpcVQ4LVo0UXRwbml6ZnkySXJja0taYTlB?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "243262593461",
+      "story": "243262593461",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Deloitte named a Leader in the inaugural IDC MarketScape: Worldwide Digital Identity Services 2026 Vendor Assessment",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalg3SW5SSTJua1RaZ2VqVHRJUVl6dWJjekxXYVBTZUs3N05VT2NMQkhfU0ZRNjI3Z1doSGNuVUM2dlg4QUFhVTZNaEFnZ1JPVTdPeXhzSEtqa20zd0tIYURQT1ptRndRby1QRnpULXdwWkFPMlRENTZxallNWmthWmc0WmJ0MVhNbVhOWnNzZU5fSThyZ05xS3NjNFBEbHRzSTczY2pvRDNydzdIZEVQWDl4MTBVclMyX2VDVW9wMVhwTkVYbkxqS3Z6V3lydW1JcHVWTkdnNEo1VC1tWTM3M2pPUmNSMlRNOWd5UjQ1SQ?oc=5",
+      "context": "",
+      "modules": [
+        "Identity Security Posture Management"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "4a95a94653eb",
       "story": "4a95a94653eb",
       "podcast": false,
@@ -643,6 +755,22 @@
         "Threat and Exposure Management"
       ],
       "full_text": "Security leaders across Asia/Pacific are being asked to do more than watch alerts. Boards and regulators want proof that the organization can withstand an attack, contain it fast and recover with minimal disruption. That shift, from managed security to cyber resilience, is reshaping what organizations need from a security partner.\n\nIt's also the backdrop for the newly published IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment, in which LevelBlue is named a Major Player. Here's what the research tells us about the market, and why we think it matters for your security strategy.\n\nThe market: hybrid, regulated and short on talent\n\nIDC's research paints a clear picture of how organizations across the region run security today. According to IDC's 2025 Asia/Pacific Security Survey, cited in the report:\n\n69.9% of organizations in Asia/Pacific (excluding Japan and China) describe their security operating model as a hybrid of internal teams and external partners. Only 11.3% are fully in-house.\n\nMSS/MDR is the second most frequently cited top-three security spending priority, at 33.3%.\n\nWhen deciding whether to build, partner or outsource, buyers rank the availability of skilled talent (64.1%) and alignment with regulatory or compliance requirements (61.2%) as the two most important factors.\n\nIn other words, most organizations aren't choosing between doing it themselves and handing everything off. They want a partner that extends their team, fills skills gaps, and helps them meet a growing list of local regulatory obligations.\n\nAccelerate your resilience to cyber threats with LevelBlue MSS.\n\nLearn More\n\nWhat IDC MarketScape said about LevelBlue\n\nIDC MarketScape evaluated 23 providers on their current capabilities and future strategy. The report noted, \u201cManaged security specialists (i.e., LevelBlue, Orange Cyberdefense, SISA Information Security [SISA], and Inspira Enterprise) start from threat intelligence, incident response, and detection engineering, with proprietary platforms and deep security tradecraft, although their portfolio breadth beyond managed detection and response (MDR) and regional scale vary.\u201d\n\nAccording to the report, \u201cClients value LevelBlue for its tailored delivery at scale, Microsoft expertise, and support for existing multivendor environments.\u201d The IDC MarketScape also noted that \u201cSovereign delivery remains a key regional strength of LevelBlue.\u201d\n\nFour things that matter for cyber resilience\n\nWe see four themes in IDC MarketScape's assessment that we believe line up with what our clients are asking for.\n\nResilience across the full lifecycle. Cyber resilience means being able to prevent, detect, respond to, and recover from threats. LevelBlue brings together MXDR, co-managed SOC, exposure management, cloud and network security, identity protection, and incident readiness and response, so customers can manage cyber risk end to end rather than stitching together point services.\n\nIntelligence that focuses effort where it counts. The IDC MarketScape notes that \u201cThreat intelligence and exploitability-based exposure prioritization are additional strengths.\u201d Our SpiderLabs team of more than 1,000 security professionals turns frontline incident response and research into detections and guidance that help customers act on the threats most likely to affect their business.\n\nSovereign-by-design delivery. In many markets, data residency and local control are no longer nice-to-haves. The IDC MarketScape describes \u201cIts vertical fit is weighted toward regulated industries, led by BFSI, followed by critical infrastructure, government, and technology, with a substantial share of the base in regulated verticals overall. This makes LevelBlue a natural short list in which Security of Critical Infrastructure (SOCI) Act, Essential Eight, Monetary Authority of Singapore (MAS) Technology Risk Management (TRM), or data residency obligations are in play and \u00a92026 IDC #AP54132726e 14 sovereignty has become a procurement gate rather than a preference, supported by a live Australian platform instance, an Australia- and U.S.-only analyst option, and a comanaged model keeping data in the client's own tenant.\u201d Our \u201cFive Eyes\u201d delivery model and the local SOC in Sydney, live since August 2026, are built for exactly those requirements.\n\nSimplification without lock-in. Most organizations have already invested heavily in security tools. LevelBlue's vendor-agnostic approach, anchored on the Indigo Security Operations Platform, helps customers consolidate operations and get more from what they already own. The report noted, \u201cFlexible retainers allow unused DFIR hours to support other initiatives, whereas the Response Authorization Protocol enables pre-authorized containment by asset without removing client control. Sovereign delivery remains a key regional strength of LevelBlue.\u201d Choosing a partner, not a tool operator\n\nThe right partner for your organization depends on your size, your industry, the countries you operate in and the regulations you answer to.\n\nIf you're looking for measurable risk reduction, simpler operations and a security partner that adapts to your environment rather than the other way around, we'd welcome the conversation.\n\nDownload a complimentary excerpt of the IDC MarketScape report.\n\nSource: \u201cIDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment,\u201d October 2026, doc #AP54132726.\n\nIDC MarketScape vendor analysis model is designed to provide an overview of the competitive fitness of technology and service suppliers in a given market. The research methodology utilizes a rigorous scoring methodology based on both qualitative and quantitative criteria that results in a single graphical illustration of each vendor's position within a given market. The Capabilities score measures vendor product, go-to-market and business execution in the short-term. The Strategy score measures alignment of vendor strategies with customer requirements in a 3-5-year timeframe. Vendor market share is represented by the size of the circles. Vendor year-over-year growth rate relative to the given market is indicated by a plus, neutral or minus next to the vendor name."
+    },
+    {
+      "id": "93665472388a",
+      "story": "93665472388a",
+      "podcast": false,
+      "date": "2026-11-11T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Microsoft Security",
+      "source": "Google News: EY",
+      "title": "Global Private Equity Operating Partner and Value Creation Study",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
     },
     {
       "id": "320b59ced941",
@@ -825,22 +953,6 @@
       "full_text": "LevelBlue has been named Editor's Choice for Managed Detection and Response (MDR) in Cyber Defense Magazine's Top InfoSec Innovators awards for 2026. The award was announced on October 20, 2026, during CyberDefenseCon 2026 in Orlando, Florida.\n\nIt's a recognition we're especially proud of. MDR sits at the heart of what LevelBlue does every day: helping organizations detect threats faster, respond with confidence, and stay one step ahead of attackers.\n\nAbout the Top InfoSec Innovators Awards\n\nNow in its 14th year, Cyber Defense Magazine's awards program honors the cybersecurity companies doing the most to get ahead of tomorrow's threats. Winners are chosen by a panel of industry veterans and investors, including Ron Gula of Gula Tech Adventures, Gary Miliefsky of Cyber Defense Media Group, Katie Gray of In-Q-Tel, and Robert R. Ackerman Jr. of DataTribe.\n\nThe Top InfoSec Innovators are announced each fall at CyberDefenseCon, an invitation-only gathering of top global CISOs. This year's list recognizes 147 companies, and you can see the full list of 2026 winners on the Cyber Defense Awards site.\n\n\"LevelBlue embodies three major features we judges look for with the potential to become winners: understanding tomorrow's threats, today, providing a cost-effective solution and innovating in unexpected ways that can help mitigate cyber risk and get one step ahead of the next breach,\" said Gary S. Miliefsky, Publisher of Cyber Defense Magazine.\n\nEliminate threats quickly and precisely with proven MDR.\n\nLearn More\n\nWhat sets LevelBlue MDR apart\n\nAs the world's largest pure-play managed security service provider, LevelBlue brings together intelligence-led security, AI-powered managed services, and deep cyber expertise to stop threats faster. Our MDR offering draws on the combined strengths of Trustwave, Cybereason and Alert Logic, each a long-standing name in detection and response, now united under one roof.\n\nThat combination gives customers:\n\nRound-the-clock detection and response from experienced security operations teams\n\nThreat intelligence that turns visibility across thousands of organizations into faster, better-informed action\n\nIncident response readiness, so organizations know exactly what to do when an alert becomes an incident\n\nFlexibility to protect cloud, hybrid and on-premises environments, including regulated and high-risk industries\n\nA track record of recognition\n\nThis is the third year in a row that LevelBlue has been named a Top InfoSec Innovator, and the latest in a long run of Cyber Defense Magazine honors for the teams that now make up LevelBlue.\n\nIn 2025, LevelBlue was named Market Leader for Managed Security Service Provider (MSSP), Most Innovative for Threat Exposure Management and Publisher's Choice for Unified Threat Management. In 2024, we won Best Solution for MDR Provider, plus Publisher's Choice honors in Security Consulting and Threat Intelligence, and in 2023, AT&T Cybersecurity (now LevelBlue) was named Most Innovative in Threat Intelligence. Trustwave, now part of LevelBlue, built its own MDR track record in Cyber Defense Magazine's sister program, the Global InfoSec Awards, announced each spring at RSAC. It was named Market Leader for Global Managed Threat Detection and Response in 2021, Best Solution for both Cloud MDR Provider and Global MDR Service Provider in 2022, and Editor's Choice for MDR Service Providers in 2023. Across the two programs, LevelBlue and Trustwave have now been recognized for MDR in five of the last six years.\n\nThank you to our teams and customers\n\nThis recognition belongs to our security operations teams, who work around the clock to detect and stop threats, and to the customers who trust us to protect what matters most.\n\nWe're grateful to Cyber Defense Magazine and its judges for this recognition. To learn how LevelBlue MDR can help your organization detect and respond to threats faster, explore our MDR services or talk to an expert."
     },
     {
-      "id": "8e9e869d6402",
-      "story": "8e9e869d6402",
-      "podcast": false,
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "WWT opens new Singapore office, expands Singapore Technology Centre and ramps up digital hires",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObGw1QU0yT3JfSXc3bEQ1T1E0c1ZQWnVlaVdRWG9Ddk9oc2JjYkxWYTlDekY0SU43SlJJRGhGNmxzc2I4RmFJRUtiZTlwellrYS1pM3RRUUlyRmpVbnJnX2pUR0J5cDR3YXBhbk9zLW8zc3lsR01xa0ZYY3lWNmZKNkxqb2lWZ05fcUQ4YkQ3UGZvdTdtdjhIYjA1QjlNcnBwZE8tRHdBTkNrY0tsbWc5NmVPZThzQXJBeGpQeEZ1NndiX0xQZ2paNU5tMlBtczQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "38b3d00b57b6",
       "story": "38b3d00b57b6",
       "podcast": false,
@@ -889,15 +1001,15 @@
       "full_text": ""
     },
     {
-      "id": "81a784471225",
+      "id": "95b09f02e8f4",
       "story": "199d8d4d39d0",
       "podcast": false,
       "date": "2026-11-02T08:00:00+00:00",
       "category": "Business & Industry News",
       "vendor": "WWT",
       "source": "Google News: WWT",
-      "title": "Mizzou Athletics Announces Technology and Athletics Partnership with World Wide Technology",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSDVqSlBGZnZCcVhhdk54MGJDT3pOWkh1ZW5XbmpRNHFxdnl6Z0hyOTVSZjZtcmlTcF9TekZLMEZ1NjB1dnBHSHJkUmNEb1p0aDIzd3JUVmdtX29mRGNmUEJYakRnNDF5LXlUNnZESU1pZjRvWkI2WGRqMTYwYXBac2JMT3RIREQzamdEbGVPVTNRaXZZT01xVk1YWVQwdmk2UjFIUDBQYkIwdlZhSV9xYkhudXZrR2J0aXdjSmdGdV9DMlU?oc=5",
+      "title": "Athletics Announces Technology and Athletics Partnership with World Wide Technology",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTNpZDFWcnI4dnQ5a2Y3SkJYSTNZREloWTdibDRCM3VTY05WQzhmSEkwbElUVE5XSEpZQ3lfVWU5S0dFaEJnR0I0YV91SWRkRmYwX0lncXdPNzJCOFA3b3FvNzV1M1lWZDlzWkEzRDd1bHlOb3hCWDRLbUdNNUc1Q1p0Z0VGQnRiMzZuZllGOUQwM2dNMGF1ME1mQkZMZjBEWWhKcTFYRGZYY0prX212OXJKVlNIT3Q5dmtmQQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -930,22 +1042,6 @@
       "source": "Proofpoint Blog",
       "title": "Proofpoint CEO Sumit Dhawan Speaks to $6.3 Billion Varonis Systems Acquisition",
       "link": "https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-sumit-dhawan-speaks-63-billion-varonis-systems-acquisition",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "9644aa0cbce1",
-      "story": "9644aa0cbce1",
-      "podcast": false,
-      "date": "2026-11-01T07:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "[Japan M&A] Accenture Splashes Out To Buy GSX (4417 JP) At \u00a58500/Share (42x EBITDA)",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3p4R2NIQTJ3MHh3bWxWSXhVU2tHdDNiYXRYOFh5WWtmQXliYngzbngxX3c3SmpUQ2ZSMXN0MTltUk5ZMlJsN0ZzaDAwNXBEcHZUWngzV1F3aWRyTE5IRjNDVmVyTDAwaG0tcjFNYkttNEp2SVBmaWFWVUdULTNmeXpWNVZiSmI4ZXVwaEtxZlhJSGdxYjBVNU8xc051LW9fSm1tQzBucGVIaXMwMG5Va2FB?oc=5",
       "context": "",
       "modules": [
         "N/A"
