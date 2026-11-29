@@ -1,9 +1,25 @@
 {
   "vendor": "Deloitte",
-  "generated": "2026-11-29 23:25 PHT",
-  "timestamp": "2026-11-29T15:30:35.070521+00:00",
+  "generated": "2026-11-30 05:40 PHT",
+  "timestamp": "2026-11-29T21:45:27.490246+00:00",
   "article_count": 17,
   "articles": [
+    {
+      "id": "d971fa65f3be",
+      "story": "d971fa65f3be",
+      "podcast": false,
+      "date": "2026-11-24T04:59:25+00:00",
+      "category": "General Security News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Deloitte awarded NTSB Technology Modernization Fund Integrations and Enhancements Support task",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZlNGeDlDZW5IYkZ4VjlxU3dHV0xlTVZSMlQwUVhIM002djFhVUF0TXVCNkNFMXNMRlBKYUdWTlE1WVY0a0hKN3FiWnZWX2lQZmk1SVE0LUZFN0xDUjN1Y25Db3pDZVVlcm4zUk1tSktESVpjYjNvX25kTndCdjhKQmFpTWc3TjZOaG9tMjBMSjNsNUgzVzh4SkdTOHJza3k4MnlQOHlYdVQxN2UycjZGdzlSd295ZUVYMk1v?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "721906b70399",
       "story": "721906b70399",
@@ -254,22 +270,6 @@
       "source": "Google News: Deloitte",
       "title": "Deloitte Unifies Oracle (NYSE: ORCL) Capabilities Under Single Business Group As AI Adoption Accelerates",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0w5Zkh5cEx6T3p2M09FVkRRQmFGVWpXUHpROGc0N2s1dWFWbHNHaVh5ZmNnYXZueEVqc1hRZ0RZckczZ3BLSmotNlZqam1uSEhSV0U4SFh6eExrSm1UcUFVZjFoNVVxZmd6VUtQbm1FT1ZpbXBjYnRzZTFONXRpbnpVZDRFSU9aaXBNSkM2NlFDenhHVFFIYmFJcnVwREttWE1UQXp0OGZrOGFZa2pwQ3dBNjJxY1hLOUVUY3lTaUxNTFExRUZKeDF1MFZwV2FIalF1aHdrd0ZvaDQ5eEt3MmdHNUo?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "cd94b06da9db",
-      "story": "cd94b06da9db",
-      "podcast": false,
-      "date": "2026-10-30T20:32:34+00:00",
-      "category": "General Security News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "Closing the Whole-of-State Cybersecurity Gap",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVk42cEZYWXdIcFowYUpEaEpPbGhhRTFUVVp0QlhwZGZwaVdybTF6MERoQllzdm80ZUQ4YWJWUWZkNzZjYjUwRzFmVk9oVk5iN29tSWVfb1poRkZkdUZSZE1xbFllYTR3cGVaVDZRV3YtUnZaY2JKX0Y0WUo5NUdnRXN2WGVVaHRWS0ZZ?oc=5",
       "context": "",
       "modules": [
         "N/A"

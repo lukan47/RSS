@@ -1,8 +1,8 @@
 {
   "category": "Business & Industry News",
-  "generated": "2026-11-29 23:25 PHT",
-  "timestamp": "2026-11-29T15:30:33.282707+00:00",
-  "article_count": 67,
+  "generated": "2026-11-30 05:40 PHT",
+  "timestamp": "2026-11-29T21:45:25.610028+00:00",
+  "article_count": 64,
   "articles": [
     {
       "id": "75a338b35036",
@@ -35,6 +35,22 @@
         "Data Security Posture Management"
       ],
       "full_text": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments."
+    },
+    {
+      "id": "a641890f73a7",
+      "story": "a641890f73a7",
+      "podcast": false,
+      "date": "2026-11-26T22:24:07+00:00",
+      "category": "Business & Industry News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Women in Tech Excellence Awards 2026: All the winners",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2ZTWmNTZ2JjdU1PZm04eEs5SEtMcXlZeWFUdTkwNFlHLWZ5OXpGLTNYeTdUT3JjUEJSdnNxTU9KUlcyNDYyZ2hnVkExSWJKRnpSN3JDQm91bTFsQTJ3SzVaZ3JfbVpRQjZPeTAwQm81dkcxRlV1U3VpMmdCNHhQQUZqRTZOckUyaUVr?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
     },
     {
       "id": "b9cb1ce9f484",
@@ -185,15 +201,15 @@
       "full_text": ""
     },
     {
-      "id": "295174db1bb9",
-      "story": "295174db1bb9",
+      "id": "5fc9eb1002b1",
+      "story": "5fc9eb1002b1",
       "podcast": false,
-      "date": "2026-11-24T12:20:21+00:00",
+      "date": "2026-11-24T08:00:00+00:00",
       "category": "Business & Industry News",
-      "vendor": "CrowdStrike",
+      "vendor": "Palo Alto Networks",
       "source": "Google News: Accenture",
-      "title": "What is Behind CrowdStrike and Zscaler\u2019s US$43.9bn Merger?",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaWM5TTM2X296OHVEZUVxSFVFMU9iQi1BWll3aWtua0xHbEljRTRYb0h0QXhsWi1rSjlWclRpWEh6Tk9SYUJUU0JVUFFXWWg4elFpbFFzS1E5Z3RmYk1lSXBVdXRjX2taeXZBMGdoQmhSVDFDOURfWEd4SER4TW5YQ25TTC1BSWZQdjk1OGVCX1otUEFQ?oc=5",
+      "title": "Palo Alto Networks outpaces Accenture with 30% revenue growth, favored for 2027 cybersecurity demand.",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZDY1dV9zNXZLa1dVdmZRTGdOUU5MWDJ5SzZwenBhUUFfZmRvNjdDSFNMUHVkVVBibHlUZ0lzbHpqY2gzZDBhMW1qQTlXQTdQYlp4WXhlX2ZPMjRPVVBYb3dXbFpKXzdDYy0yM1djX3BqTTE2TmsxQmFaT09vczhXNHlPN2RxMkJId1cxajE5SUdSYWJXS1dCZ1U3T2EyUQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -217,22 +233,6 @@
       "full_text": ""
     },
     {
-      "id": "5ce3eb07f0e3",
-      "story": "5ce3eb07f0e3",
-      "podcast": false,
-      "date": "2026-11-23T22:58:16+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Fortra Bought a Cybersecurity Arsenal. Now It Has to Make the Pieces Talk.",
-      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE42eFI3UHhzVzJsalhsOHk0MUZNMkthRlQzb2N2MjJwdjNHNEdac2cxa2YxaUxDendGYmd3em84dw?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "cf52bfaed3f9",
       "story": "cf52bfaed3f9",
       "podcast": false,
@@ -242,22 +242,6 @@
       "source": "Google News: WWT",
       "title": "SFCTECH: Revenue and profit increased year over year as WWT led segment results and the IPO closed",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPazhKejJBMXdEbTNXSGx6V1pmR2Z2eThmQnBNLXlMcWpyR3ZPMjl2c2tSOV9xOHIxY2xQbzFGUnJjTHBmUzh2c2hRS0tzTG1BWmxFZWc5ak9QOTR2WXYxWTVKd0RPTTdwa3ZSRFBvT0oyMkkzNXFXa2lJMWFobTVnMF9Ga2lMbl91QzV3RFhQQVMxWDZpRGtXMWVEd2dST1daTXotcGRXeVI3dC1BenlCUWFGd3F4Y1hLWXdwNko3RjUyN1pQemxiUHN4Zld5MlBPYURWT1JKSnBlNVVIWE9SUjFnQXZ0Vlp3a2VqdFV1YWpmYmxOdXdOQkotYUxqNTBMZDFPRFduc18xLXU4?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "915d60499b47",
-      "story": "9be641c75810",
-      "podcast": false,
-      "date": "2026-11-23T17:19:09+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Bitdefender",
-      "source": "Google News: Accenture",
-      "title": "Factbox-From Symantec to Zscaler, the biggest cybersecurity acquisitions",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EN3pleXladzdDbzhQQWEtWTRiNl9YLVVYa3cyZEdxYVphQ2l1VW5ZcExLWkh6RXZ1YjlfS2hCZTVZUnhwYm0xNllsR0NSWTJwb0VQbXJRU09tRGsycEJ2cG9FSzg3Q2x1V0E?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -384,22 +368,6 @@
       "full_text": "We\u2019re honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Security Information and Event Management (SIEM).\n\nAs security environments grow more complex and attackers move faster, organizations need more than the ability to collect and analyze data. They need comprehensive visibility, context to understand what is happening, and the ability to act before an attack causes further damage.\n\nExplore Microsoft Sentinel SIEM capabilities\n\nComprehensive SIEM across the digital estate\n\nMicrosoft Sentinel is our cloud-native SIEM, bringing together security data, advanced analytics, automation, and threat intelligence to help organizations protect their digital estate.\n\nWith more than 500 connectors across Microsoft and third-party solutions, Microsoft Sentinel brings together signals from across complex, multicloud environments. Its rich library of out-of-the-box detections, informed by Microsoft\u2019s threat intelligence and organizational context, helps defenders identify sophisticated threats without building every detection from scratch.\n\nMicrosoft Sentinel supports the core capabilities security teams depend on, from scalable security data management and advanced detection to threat hunting, investigation, and response. The Microsoft Sentinel data lake centralizes historical and real-time security data across platforms and clouds for cost-effective retention and advanced analytics at scale. Security operations center (SOC) optimization and cost management help teams improve coverage, identify detection gaps, and make informed decisions about the data they collect and retain.\n\nReimagining security operations for the agentic era\n\nOn September 23, 2026, Microsoft introduced the Integrated Security Operations Center (ISOC) in Microsoft Defender, reimagining security operations for the agentic era. As threats grow more sophisticated and security environments more complex, traditional approaches built on disconnected tools and workflows can no longer keep pace. ISOC brings security operations and threat protection together, creating a unified foundation where people and AI agents can see, understand, and act across the environment.\n\nThrough deep integration with Microsoft Sentinel, ISOC combines the full breadth of SIEM capabilities with extended detection and response (XDR), threat intelligence, posture management, and response. By connecting signals from Microsoft and third-party environments with rich security context and coordinated action, ISOC enables security teams to move beyond fragmented investigations toward faster, more proactive protection. Rather than operating as separate tools, the security stack works as one system, providing the foundation for agentic security.\n\nAttack disruption demonstrates what this integrated approach makes possible. Microsoft Defender correlates signals across Microsoft and third-party environments with threat intelligence to identify high-confidence attacks in progress and automatically contain compromised users and devices before threats spread. This includes ransomware, business email compromise, and adversary-in-the-middle attacks. Across customers, ransomware attacks are disrupted in just 30 seconds on average.\n\nTogether, these capabilities demonstrate how Microsoft is moving security operations beyond detection and response toward an integrated, agentic approach that helps organizations anticipate, investigate, and stop threats faster.\n\nA shared foundation for people and agents\n\nAI is becoming part of how security teams work every day. Microsoft Sentinel combines advanced analytics, machine learning, and automation to help analysts use natural language to hunt for threats, generate response playbooks, support alert triage, analyze complex signals, and accelerate investigations. These capabilities reduce manual work and give defenders more time to focus on the threats and decisions that matter most.\n\nBy enabling SIEM and native protection to operate as one system, ISOC gives people and AI agents a shared foundation to see, understand, and act across the environment. Agents bring speed and scale to continuous security operations, while people provide expertise, judgment, and accountability.\n\nTogether, they can move beyond traditional, linear workflows toward continuous detection, investigation, and attack disruption. As agents take on more security operations workflows, comprehensive data, and rich context, the ability to act becomes even more important to helping organizations stop threats faster and deliver better security outcomes.\n\nLooking ahead\n\nThe future of SIEM is about more than managing security data. It\u2019s about ensuring your SIEM is a core building block of the agentic SOC, bringing together security data, intelligence, AI, and native protection so people and agents can understand threats sooner, act faster, and stop attacks before they spread.\n\nWe\u2019ll continue investing in the comprehensive SIEM capabilities customers rely on while advancing integrated, agentic security operations in Microsoft Defender. We\u2019re grateful for the Gartner recognition and for the customers, partners, and security community whose feedback continues to shape Microsoft Sentinel.\n\nLearn more\n\nExplore Microsoft Sentinel.\n\nLearn about the Integrated Security Operations Center in Microsoft Defender.\n\nTo learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.\n\nThe post Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for SIEM appeared first on Microsoft Security Blog."
     },
     {
-      "id": "826efed73862",
-      "story": "826efed73862",
-      "podcast": false,
-      "date": "2026-11-20T04:42:48+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture secures $10M IRS CADE2 Data & Platform Engineering (DPE) Database Support task",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVk2bUtIXzJrQVNLc3h5MkNuWURrOEZ6S2p4a0VNUnNXUllIemQ1cEQzNHhqR29FTWpTU3VCRy1HVDZJei1zMEFRN1JvSkVYTmxpaUNQelZ4WHh4bDl6cjlGUVV0U1dYWTNwOUtCRktGZmlxV0tzYzBFcW1RVUhxVWs3ZFJpdU41bGlPeS1YREFJY2laanZJUHNkQ1hkTExCTG1QcWpsSnNhSXRx?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "97fac7e0cfb7",
       "story": "97fac7e0cfb7",
       "podcast": false,
@@ -425,6 +393,22 @@
       "source": "Google News: Deloitte",
       "title": "Versa Named to 2026 Deloitte Technology Fast 500 for Revenue Growth",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3MyUWZudk5nMnFYQnZ5Y2RtdXpWTTNXWWJpNnc3LVpTcW1vYXlrQW1CVHZfamxGbWJIZDVuR1A2VXp5bm9TcFpFeHA4dXplVFVuWk5ZV2NPbFdIXzBEbmkybVpYeXJsdjZnQmtqVmVlSS1IdjJLYk1jZk9PbUJLaDF3REJyaV9BWHdfaFBBVzhhdjJ2dGZPc2NFcTRic25iZ1NNWWMtSHBkZw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "35b1ccdd0410",
+      "story": "35b1ccdd0410",
+      "podcast": false,
+      "date": "2026-11-19T16:05:51+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture Plans 950 Meta-Linked Job Cuts in Portugal",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDFzVk5vbXdKaW1QSGVpRjhWeVdoazl1Q3M2TnJVSnQ0V2VuVXFXelJJUVlHaENucTB4X2w2VFRTMGh5ellkcHZoR0hhT2FnamJld19oOUhHWmI2ZVZLUjZFdkY3aHFSdWNSSkpxZkpRODN0VFVLNEdnQm0tREFrUkZnVm40UzhxOHQ0?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -560,29 +544,13 @@
       "full_text": "As AI becomes advances, the technology is creating opportunities for both attackers and defenders alike significantly changing the threat landscape.\n\nHost Maria Varmazis sits down with \u2060Alissa Knight\u2060, CEO and CAIO of \u2060Assail\u2060, to discuss the impact of AI-enabled hacking on space infrastructure\u2060. AI platforms are increasing both the scale and scope of cyberattacks forcing defenders to reevaluate how they defend infrastructure both on the ground and in-orbit.\n\nLike what you heard? Be sure to subscribe to our free Signals and Space Briefing\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060, our Sunday newsletter covering the intersection of cybersecurity and space. Subscribe at: \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060https://thecyberwire.com/newsletters/signals-and-space\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060 Is there a topic or person you\u2019d like to hear on our show? You can send your questions and feedback to \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060space@n2k.com\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060. You can also fill our our audience survey: \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060https://www.surveymonkey.com/r/NJYCN2P \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\n\nT-Minus: Space-Cyber Briefing is a production of N2K CyberWire. \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060N2K\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060 is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060n2k.com\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060."
     },
     {
-      "id": "085b25b31760",
-      "story": "085b25b31760",
-      "podcast": false,
-      "date": "2026-11-13T00:36:13+00:00",
-      "category": "Business & Industry News",
-      "vendor": "KPMG",
-      "source": "Google News: KPMG",
-      "title": "KPMG named a \u201cLeader\u201d in the IDC MarketScape for Worldwide OT Security Services",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWlpQc0xVYWs3NWFxZWRNRFFOcG9TeVVKZW1kLTRvOXNzYy04dDQ2bjhHbEZURDFkOWMzSFctQkVZemxnQzFzSVJpdDB0cXItcnlmWmh5SENybW5LSy11VUZWcS1XZDJ3ci16SWt5MFlvQV81Zkp6S3ZNdFE1NVltLWxZeFRZbUdzcURiWVlMM0hMT3hLWmNLVjZzOGNxZVY1VWZYX2FONldMZmFDLVJyS3FCOGNYb3ZIZlhPQ2hlajI?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "b9227d31f0a6",
       "story": "b9227d31f0a6",
       "podcast": false,
       "date": "2026-11-13T00:00:00+00:00",
       "category": "Business & Industry News",
       "vendor": "",
-      "source": "Anthropic Research",
+      "source": "Claude Blog",
       "title": "Building strong safety evaluations",
       "link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "context": "Much of biology and cybersecurity is dual use: the same question might help a user develop a vaccine or enhance a pathogen, discover a vulnerability in their own software or...",
@@ -674,6 +642,22 @@
       "full_text": ""
     },
     {
+      "id": "243262593461",
+      "story": "243262593461",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Deloitte named a Leader in the inaugural IDC MarketScape: Worldwide Digital Identity Services 2026 Vendor Assessment",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalg3SW5SSTJua1RaZ2VqVHRJUVl6dWJjekxXYVBTZUs3N05VT2NMQkhfU0ZRNjI3Z1doSGNuVUM2dlg4QUFhVTZNaEFnZ1JPVTdPeXhzSEtqa20zd0tIYURQT1ptRndRby1QRnpULXdwWkFPMlRENTZxallNWmthWmc0WmJ0MVhNbVhOWnNzZU5fSThyZ05xS3NjNFBEbHRzSTczY2pvRDNydzdIZEVQWDl4MTBVclMyX2VDVW9wMVhwTkVYbkxqS3Z6V3lydW1JcHVWTkdnNEo1VC1tWTM3M2pPUmNSMlRNOWd5UjQ1SQ?oc=5",
+      "context": "",
+      "modules": [
+        "Identity Security Posture Management"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "979f94ac7fdc",
       "story": "979f94ac7fdc",
       "podcast": false,
@@ -702,22 +686,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "243262593461",
-      "story": "243262593461",
-      "podcast": false,
-      "date": "2026-11-12T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "Deloitte named a Leader in the inaugural IDC MarketScape: Worldwide Digital Identity Services 2026 Vendor Assessment",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalg3SW5SSTJua1RaZ2VqVHRJUVl6dWJjekxXYVBTZUs3N05VT2NMQkhfU0ZRNjI3Z1doSGNuVUM2dlg4QUFhVTZNaEFnZ1JPVTdPeXhzSEtqa20zd0tIYURQT1ptRndRby1QRnpULXdwWkFPMlRENTZxallNWmthWmc0WmJ0MVhNbVhOWnNzZU5fSThyZ05xS3NjNFBEbHRzSTczY2pvRDNydzdIZEVQWDl4MTBVclMyX2VDVW9wMVhwTkVYbkxqS3Z6V3lydW1JcHVWTkdnNEo1VC1tWTM3M2pPUmNSMlRNOWd5UjQ1SQ?oc=5",
-      "context": "",
-      "modules": [
-        "Identity Security Posture Management"
       ],
       "full_text": ""
     },
@@ -869,6 +837,22 @@
       "full_text": ""
     },
     {
+      "id": "c868e42dcff0",
+      "story": "c868e42dcff0",
+      "podcast": false,
+      "date": "2026-11-06T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Microsoft Security",
+      "source": "Google News: EY",
+      "title": "Private Equity",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FaHpNZ1V2MFdiVGhtSmZ2Z3NsZHlnWFlnWUhiV0FQdEVXVWRzX1duSFRDbFZwRXVvaG1KaUtiNVgxR0Z0TVVYbDQxZFRzMWtWemlqcHliamVINE9pczN3?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "df00686766b4",
       "story": "df00686766b4",
       "podcast": false,
@@ -969,22 +953,6 @@
       "full_text": ""
     },
     {
-      "id": "3f1be866b482",
-      "story": "3f1be866b482",
-      "podcast": false,
-      "date": "2026-11-02T13:18:34+00:00",
-      "category": "Business & Industry News",
-      "vendor": "CrowdStrike",
-      "source": "Google News: Deloitte",
-      "title": "CrowdStrike and Deloitte Spain expand cybersecurity partnership with Falcon IQ",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUNZMjBaa29VdXdnbGlGaFRwWGdzQnNvWXNPSVVhUUJONXhYMUpzcW1lNEZQMEJfQ1FkclBFRjk1Ync3M2ZreDlNako5SUxrbU12eGxhWEVSSUp2MmxwdjdUcDRkRG0wUDhaanVYNjBIdUdDQ3RqdFhpN0Q5WG42QjNnRGt0d0RTaWVjMUhIdzhGUnE1cm1ETFZXMjVHYlhhNm53SFh3X1gzUXF6ZFU2bGtmcGxYZTgyNURYTE5YRFZxbjJuRjBTSVR1ckdoVEdhVjA4?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "23b5d2c8acc2",
       "story": "23b5d2c8acc2",
       "podcast": false,
@@ -1049,6 +1017,22 @@
       "full_text": ""
     },
     {
+      "id": "9644aa0cbce1",
+      "story": "9644aa0cbce1",
+      "podcast": false,
+      "date": "2026-11-01T07:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "[Japan M&A] Accenture Splashes Out To Buy GSX (4417 JP) At \u00a58500/Share (42x EBITDA)",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3p4R2NIQTJ3MHh3bWxWSXhVU2tHdDNiYXRYOFh5WWtmQXliYngzbngxX3c3SmpUQ2ZSMXN0MTltUk5ZMlJsN0ZzaDAwNXBEcHZUWngzV1F3aWRyTE5IRjNDVmVyTDAwaG0tcjFNYkttNEp2SVBmaWFWVUdULTNmeXpWNVZiSmI4ZXVwaEtxZlhJSGdxYjBVNU8xc051LW9fSm1tQzBucGVIaXMwMG5Va2FB?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "29f119b20649",
       "story": "29f119b20649",
       "podcast": true,
@@ -1063,39 +1047,6 @@
         "Other/General"
       ],
       "full_text": "As space's infrastructure continues to grow, the question of space leadership will not center around who has the most satellites, but instead around who can leverage the greatest satellite capabilities.\n\nHost Maria Varmazis met with Yasrine Ibnyahya, VP of technology investments and partnerships at Viasat, to discuss Mobile Satellite Services Association (MSSA) Reference Architecture. Ibnyahya discusses how evolving architecture has continued to build on earlier work utilizing multiple waveform technologies, greater interoperability, and incorporating more satellite payloads.\n\nKey Sources:\n\nMSSA Reference Architecture 2.0\n\nLike what you heard? Be sure to subscribe to our free Signals and Space Briefing\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060, our Sunday newsletter covering the intersection of cybersecurity and space. Subscribe at: \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060https://thecyberwire.com/newsletters/signals-and-space\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060 Is there a topic or person you\u2019d like to hear on our show? You can send your questions and feedback to \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060space@n2k.com\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060. You can also fill our our audience survey: \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060https://www.surveymonkey.com/r/NJYCN2P \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\n\nT-Minus: Space-Cyber Briefing is a production of N2K CyberWire. \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060N2K\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060 is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060n2k.com\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060.\n\nLearn more about your ad choices. Visit megaphone.fm/adchoices"
-    },
-    {
-      "id": "6b08406cd1a1",
-      "story": "6b08406cd1a1",
-      "podcast": false,
-      "date": "2026-10-30T21:26:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "GuidePoint Security",
-      "source": "GuidePoint Security Newsroom",
-      "title": "Cyber Chiefs\u2019 Stormy Relationship With Crypto",
-      "link": "https://www.guidepointsecurity.com/newsroom/cyber-chiefs-stormy-relationship-with-crypto/",
-      "context": "Ransomware attacks are now a leading cybersecurity threat, with many pointing to the rise of crypto as an enabler",
-      "modules": [
-        "Endpoint Security",
-        "Threat Intelligence"
-      ],
-      "full_text": "October 30, 2026 \u2013 Published on The Wall Street Journal\n\nCorporate cybersecurity leaders are having a schadenfreude moment after Binance, the world\u2019s largest cryptocurrency exchange, lost billions of dollars this week to hackers.\n\nCryptocurrencies, like bitcoin, Ethereum and hundreds of others, have become the financial engine for ransomware attacks. By offering cybercriminals both speed and anonymity for collecting ransom payments, digital currencies have helped make ransomware into a booming underworld industry\u2014and a major headache for chief information security officers.\n\nOn Thursday, Binance suspended transactions after hackers broke into the exchange\u2019s platform and took off with more than $6 billion, marking the biggest cyber heist in history. The company said it is currently investigating the attack, which appears to have accessed systems through a worker\u2019s laptop.\n\nRansomware attacks are now a leading cybersecurity threat, with many pointing to the rise of crypto as an enabler. But crypto isn\u2019t the only factor behind the rise of the ransomware market. Among other issues, increasingly sophisticated phishing campaigns, new and wide-scale security vulnerabilities exposed by artificial intelligence and mounting geopolitical tensions have all played a role, cybersecurity experts say.Jason Baker, threat intelligence practice lead at GuidePoint Security, a cybersecurity services and incident response firm that helps companies negotiate with ransomware hackers, said crypto is a convenient scapegoat for beleaguered security chiefs.\u201cYou don\u2019t blame cars if they\u2019re the getaway vehicle for a bank robbery,\u201d Baker said. And just as banning cars wouldn\u2019t prevent bank robberies, he said, shutting down crypto platforms won\u2019t stop hackers. \u201cThreat actors adapt, and while this is a tool they\u2019re used to, I think they\u2019d adapt further away from cryptocurrency if they had to,\u201d Baker said.Read More HERE."
-    },
-    {
-      "id": "c4380db7ca29",
-      "story": "c4380db7ca29",
-      "podcast": false,
-      "date": "2026-10-30T15:39:19+00:00",
-      "category": "Business & Industry News",
-      "vendor": "GuidePoint Security",
-      "source": "GuidePoint Security Newsroom",
-      "title": "The humans burning out on AI\u2019s cyber frontlines",
-      "link": "https://www.guidepointsecurity.com/newsroom/the-humans-burning-out-on-ais-cyber-frontlines/",
-      "context": "Why it matters: Humans are still at the frontlines of a fight enabled largely by AI \u2014 and they\u2019re struggling to wade through mountains of threat data to determine who\u2019s been hit...",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": "The humans burning out on AI\u2019s cyber frontlines\n\nPosted by: GuidePoint Security\n\n< 1 min read\n\nOctober 30, 2026 \u2013 Published on Axios\n\nThe people at the frontlines of the ongoing barrage of AI-enabled cyberattacks are being pummeled with attacks, vulnerabilities and false alarms.Why it matters: Humans are still at the frontlines of a fight enabled largely by AI \u2014 and they\u2019re struggling to wade through mountains of threat data to determine who\u2019s been hit and which attacks pose a real danger to companies.What they\u2019re saying: \u201cThe last month has been the longest year of my life,\u201d Justin Timothy, threat intelligence consultant at GuidePoint Security, told Axios.Even before \u201cBlack October,\u201d Timothy was already swamped and dealing with hacker gangs that returned from a seasonal summer lull. These groups specialize in ransomware, essentially attacking the networks of an institution and holding it hostage. While AI is playing a role in many new cyberattacks, the ransomware scourge has already been shutting down pipeline systems, hospitals, education software and other essential services for years.It\u2019s only expected to get worse this year as powerful new AI systems are amplifying the capabilities of attackers faster than defenders can insulate vast corners of the unprotected internet.Read More HERE.\n\nCategories: Incident Response & Threat Intelligence"
     }
   ]
 }

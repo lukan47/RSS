@@ -1,8 +1,8 @@
 {
   "vendor": "NCC Group",
-  "generated": "2026-11-29 23:25 PHT",
-  "timestamp": "2026-11-29T15:30:35.275304+00:00",
-  "article_count": 12,
+  "generated": "2026-11-30 05:40 PHT",
+  "timestamp": "2026-11-29T21:45:27.702167+00:00",
+  "article_count": 9,
   "articles": [
     {
       "id": "469e99f37eb7",
@@ -14,6 +14,22 @@
       "source": "Google News: NCC Group",
       "title": "NCC Group\u2019s AI Assurance Mandate: A Channel Growth Signal",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2VBNzBYUmpGZlB0V3dLZUprRVY1T3R3bGo4NEFmd2ppTkgweDE2T2FsVmt5OTBfT3BEcGlyRGQ3UkF2X2lIOTBYa2hFYU1nM1FsckhjclZ0bXk4eEFoNmJLSkV4cHlKR3FTbHVhY181MzBLbUgwY0NyQnEyZkh4dHljUE5qQ3FhbVlXUC15R0k4RUVC?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "5c4ce5b42699",
+      "story": "915ed77aeec4",
+      "podcast": false,
+      "date": "2026-11-26T07:35:19+00:00",
+      "category": "General Security News",
+      "vendor": "NCC Group",
+      "source": "Google News: NCC Group",
+      "title": "Top 10 Best Penetration Testing Companies in 2026 [Ranked & Scored]",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OU2pyTEN0V25jbWRkYWp0Q0FzWV9fYkI0RFlTZnF0THBkN2t3Szlma1VkXzB3SU9OcV8xay0xcTljakdCcmFSbDNfLUxYOW16V1hxOGpXdThLR243Tlc5Z1JTQXhxVlczN2ZzM0FGZnZlVUFPeU85TNIBeEFVX3lxTE1OU2pyTEN0V25jbWRkYWp0Q0FzWV9fYkI0RFlTZnF0THBkN2t3Szlma1VkXzB3SU9OcV8xay0xcTljakdCcmFSbDNfLUxYOW16V1hxOGpXdThLR243Tlc5Z1JTQXhxVlczN2ZzM0FGZnZlVUFPeU85TA?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -46,22 +62,6 @@
       "source": "Google News: NCC Group",
       "title": "Top 10 Best Red Team & Adversary Emulation Services in 2026 [Ranked & Scored]",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FSjNFYUhpalZMZVBGaHQ0OHQzYmlGa0NTdmFTM0pUS1M0cGJWRk96VmxmV2ZrQzIwcWdFRk9taHA5N1hQV2lxdUtib2phQVVMdWdoVXNSNXVMRE4wSDVVU2V6ONIBaEFVX3lxTE9jQzNGbFdhaDN3S2dzMnA4T2ptQk1MODRiMGhmb0g5aXJ1NjJ2MFZ3cUVac09STjhEdTZMRUF2YlExQkx4dGpzSkplN194QnVHY3FYSDk3dEtBY3JQanM5ck9ORDJjSDhi?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "0efd57967557",
-      "story": "0efd57967557",
-      "podcast": false,
-      "date": "2026-11-20T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "NCC Group",
-      "source": "Google News: NCC Group",
-      "title": "UK MPs Warn Country Lags Behind Cyber Threats",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rc2tMcU5jcHkxTVl1cW1JSUpFTkxQekJnSVR3VTdCclItYVJjZTFudUJGSFhRb2hIMmM5STMza0w0ZUpoRzB5cGRSdGhDMTQwZ0FMSE1XalRUenRrWWlOWHlscw?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -117,22 +117,6 @@
       "full_text": ""
     },
     {
-      "id": "b4792970c9f0",
-      "story": "b4792970c9f0",
-      "podcast": false,
-      "date": "2026-11-16T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "NCC Group",
-      "source": "Google News: NCC Group",
-      "title": "From cybersecurity to governance, enterprises aren\u2019t dealing with AI risk",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjBCR1Z3d3hXMENlY19JNFlMYTNhQ2x4WjdSQ0UxWUNGdVpoRVdxOVUzU0t5ZlpfcGt5U2plNTA1bEI2MHJadzZsRGM0Qmo2ZE15TnJXbjZyQTA5MGVOeFpvQkZFZjZHT1dRaFFMRUlvRzZwTkFhNHNxWTZFcjVJSURhUEJsZWxvbjhnTVoyOWE5Y2VMaUl4NU5oMHI1a29rZkE?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "d9175c5c948a",
       "story": "91bdae3e8d68",
       "podcast": false,
@@ -149,23 +133,6 @@
       "full_text": ""
     },
     {
-      "id": "da3190ddabaa",
-      "story": "e8728b7865d7",
-      "podcast": false,
-      "date": "2026-11-11T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "NCC Group",
-      "source": "Google News: NCC Group",
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xWGtiSm1lTklJMXNFdXl1ZGFnQjZfdTNPZ2FvU2M0NGprNkdtc01udmhlUDctTThCUkt2QkRCdjF1cWlBTWRXZDRlM0dDb3RqRndOZ21PQzRnblN2eEFqU1h1WHBiVllTVmtRampMNHJzMXdFbC15YnJISW8?oc=5",
-      "context": "",
-      "modules": [
-        "Threat Intelligence",
-        "Endpoint Security"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "60ab8387c4b3",
       "story": "60ab8387c4b3",
       "podcast": false,
@@ -178,22 +145,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "1ad966ba4452",
-      "story": "1ad966ba4452",
-      "podcast": false,
-      "date": "2026-11-02T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "NCC Group",
-      "source": "Google News: NCC Group",
-      "title": "Global Ransomware Attacks Rise 23% in Q3",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR25rNHVLU0wyTlF4aW5YQTh3T0ZfNm9FQ0czUEZiVEVSWWtvdTFiS29rLVZENFhVQlM4VWZBZjctODRBVjZvTnc4ZTVLNWRzbDdQLWM4OVlvWXNNaE5LRkEwenl5QzVad1RPazdCMVhZUGY5VVJzY0M1Qjl1emJkb00wa3NJMFNqSkU4WTJuQzVEMXJjRzBXaA?oc=5",
-      "context": "",
-      "modules": [
-        "Endpoint Security"
       ],
       "full_text": ""
     }

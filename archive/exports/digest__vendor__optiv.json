@@ -1,8 +1,8 @@
 {
   "vendor": "Optiv",
-  "generated": "2026-11-29 23:25 PHT",
-  "timestamp": "2026-11-29T15:30:35.289295+00:00",
-  "article_count": 11,
+  "generated": "2026-11-30 05:40 PHT",
+  "timestamp": "2026-11-29T21:45:27.714927+00:00",
+  "article_count": 10,
   "articles": [
     {
       "id": "92aa0a474736",
@@ -17,22 +17,6 @@
       "context": "",
       "modules": [
         "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "5c4ce5b42699",
-      "story": "915ed77aeec4",
-      "podcast": false,
-      "date": "2026-11-26T07:35:19+00:00",
-      "category": "General Security News",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Top 10 Best Penetration Testing Companies in 2026 [Ranked & Scored]",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OU2pyTEN0V25jbWRkYWp0Q0FzWV9fYkI0RFlTZnF0THBkN2t3Szlma1VkXzB3SU9OcV8xay0xcTljakdCcmFSbDNfLUxYOW16V1hxOGpXdThLR243Tlc5Z1JTQXhxVlczN2ZzM0FGZnZlVUFPeU85TNIBeEFVX3lxTE1OU2pyTEN0V25jbWRkYWp0Q0FzWV9fYkI0RFlTZnF0THBkN2t3Szlma1VkXzB3SU9OcV8xay0xcTljakdCcmFSbDNfLUxYOW16V1hxOGpXdThLR243Tlc5Z1JTQXhxVlczN2ZzM0FGZnZlVUFPeU85TA?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
       ],
       "full_text": ""
     },

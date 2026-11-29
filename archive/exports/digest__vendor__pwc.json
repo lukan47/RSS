@@ -1,7 +1,7 @@
 {
   "vendor": "PwC",
-  "generated": "2026-11-29 23:25 PHT",
-  "timestamp": "2026-11-29T15:30:35.328752+00:00",
+  "generated": "2026-11-30 05:40 PHT",
+  "timestamp": "2026-11-29T21:45:27.755506+00:00",
   "article_count": 23,
   "articles": [
     {
@@ -14,6 +14,22 @@
       "source": "Google News: PwC",
       "title": "AI is accelerating arrival of Q-Day",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXp0dEZlLUdjb0oxZjFsbGd4VmdOYWlIVkQ5R1dCR1hvNklQTUxJZ0FvT2NYV3AzZ1g3QzhVZ2VINTREd1ZiZURqSkJMQU9GTGd0MHRJd1JUZWMzb2ZWUTY5bW9CalF5cEFfbkZyVVpTa0ZaQzdJSGRPZnNZMlh2WGNxbEMtSjJXaVd6dVRTZ2xQNDc3SFFRVkN4WVBJZnd0cnRzNktpNDZpM3lwc0E?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "98253836d026",
+      "story": "f22572d1945b",
+      "podcast": false,
+      "date": "2026-11-29T07:51:06+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "2027 Africa Digital Trust Insights",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHl4RjRvZ1RIa3BFLWlHZkFYNFhoVUNtSEo2Slp4ZGtfUXN1SUdQRzVVNEZLY21aYXlCR2I1TldPdFNQUUp0NGZsV2Jnc0NSRG52b2dvTEo5cGk2am0waGNzcWhPUEJCcHZwNVJZTUNoVXhXMDRDVnB2N0tJMjJoeEt4VQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -69,15 +85,15 @@
       "full_text": ""
     },
     {
-      "id": "d9d61e38107d",
-      "story": "f22572d1945b",
+      "id": "a641890f73a7",
+      "story": "a641890f73a7",
       "podcast": false,
-      "date": "2026-11-25T13:09:51+00:00",
-      "category": "General Security News",
+      "date": "2026-11-26T22:24:07+00:00",
+      "category": "Business & Industry News",
       "vendor": "PwC",
       "source": "Google News: PwC",
-      "title": "2027 Africa Digital Trust Insights Survey",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kU2pjR1VWekxjUms0Y3FCRmlKQ2ZueW5VWG4zcnFhQWMzM1haVVoxZXlEYWkxYmI2MF9mUmR5aUk4d182ZlZtWFlTWm5Ub3Z4cUpRNzQzYzNZa1F3aC1UYWI0cFd6bjZMeWtJN29zcWhqbmhn?oc=5",
+      "title": "Women in Tech Excellence Awards 2026: All the winners",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2ZTWmNTZ2JjdU1PZm04eEs5SEtMcXlZeWFUdTkwNFlHLWZ5OXpGLTNYeTdUT3JjUEJSdnNxTU9KUlcyNDYyZ2hnVkExSWJKRnpSN3JDQm91bTFsQTJ3SzVaZ3JfbVpRQjZPeTAwQm81dkcxRlV1U3VpMmdCNHhQQUZqRTZOckUyaUVr?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -286,22 +302,6 @@
       "source": "Google News: PwC",
       "title": "PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "83acf76afde4",
-      "story": "83acf76afde4",
-      "podcast": false,
-      "date": "2026-11-04T23:13:08+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Wet weerbaarheid kritieke entiteiten (Wwke)",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWFxM29UTjlYcHltUVdqLU1DNVhEbmozaFFTbzdlcXFReHdtNzBsN2ttbXpCVHNZeWh2WDBWajVJWGJiRUxoTTUyV0R4emdrMU1FMUh5NmVhUEFXZ1FOMVJJNjRkWUdLNWJDNkp5WW1PRlMxOFlQdmlpdGY1WTV6Znd4aVNuZFpiLVlqUjlHMnc1VEpTd3c?oc=5",
       "context": "",
       "modules": [
         "N/A"

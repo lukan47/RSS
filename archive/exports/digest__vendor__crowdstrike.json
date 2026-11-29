@@ -1,7 +1,7 @@
 {
   "vendor": "CrowdStrike",
-  "generated": "2026-11-29 23:25 PHT",
-  "timestamp": "2026-11-29T15:30:35.044384+00:00",
+  "generated": "2026-11-30 05:40 PHT",
+  "timestamp": "2026-11-29T21:45:27.461713+00:00",
   "article_count": 25,
   "articles": [
     {
@@ -69,22 +69,6 @@
       "full_text": "CrowdStrike has agreed to buy Zscaler for $43.9 billion in what would be the biggest cybersecurity acquisition on record, and customers are already bracing for pricier renewals. The all-stock deal, announced on Monday, will see Zscaler shareholders receive 1.135 CrowdStrike shares for every share they own, representing a 34 percent premium on Friday's closing price. The transaction dwarfs even Google's $32 billion acquisition of cloud security upstart Wiz. Buying Zscaler gives CrowdStrike a sizeable foothold in the network security market, where it will be going up against the likes of Palo Alto Networks and Fortinet. The plan is to combine Falcon's endpoint protection capabilities with Zscaler's zero-trust network security technology, giving customers a single platform for securing devices and the connections between them. Naturally, there's an AI angle to the biggest cyber deal in history. CrowdStrike reckons owning both technologies will allow it to keep tabs on what AI agents are doing on corporate devices, where they're connecting, and what data they're getting their hands on. CrowdStrike CEO George Kurtz described the proposed combination as \"cybersecurity\u2019s operating system.\" The acquisition also gives CrowdStrike's salespeople plenty to get excited about. Around 8,000 Zscaler customers don't currently buy CrowdStrike's wares, and the companies already have more than 2,000 customers in common. CrowdStrike reckons it can boost its annualized revenue by around $1 billion within 30 months of closing the deal by selling more products to the two companies' existing customers. Some of those customers, however, don't sound particularly keen on being cross-sold to. Over on Reddit's r/sysadmin subreddit, news of the purchase was met with a familiar set of concerns from IT professionals who've lived through big-ticket enterprise software acquisitions before. \"As a zscaler customer, this does worry me. Cost increase, forced move to Falcon, integration issues, etc,\" wrote one sysadmin. Another, whose organization already uses both vendors' products, added: \"I think they're both great products but I imagine they'll jack up the price for our next renewal. Fun.\" CrowdStrike intends to make Zscaler's products available through its Falcon Flex licensing scheme, which allows customers to commit to a certain level of spending and pick and choose the products they deploy. Monday's acquisition announcement didn't spell out what the deal would mean for customers who want to continue using Zscaler alongside a rival endpoint security product. Others raised concerns about the fate of Red Canary, the managed detection and response specialist snapped up by Zscaler in August 2025. CrowdStrike already operates a competing service in Falcon Complete. There may also be some nervous employees at both companies. CrowdStrike is targeting $500 million in annual cost savings within two years of completing the acquisition, identifying datacenter infrastructure, supplier spending, and wider operations as areas where it can trim the fat. Neither company disclosed whether that would involve job cuts. Then there's the matter of putting more of the world's corporate security infrastructure in the hands of CrowdStrike, whose botched July 2024 software update took down an estimated 8.5 million Windows machines, grounding flights and disrupting hospitals, banks, and businesses worldwide. The incident gave IT departments a rather painful lesson in the risks of relying heavily on a single technology supplier. The deal is expected to close in the second half of CrowdStrike's fiscal 2028, assuming regulators and Zscaler shareholders give it the green light. Zscaler founder and CEO Jay Chaudhry will remain in charge of the business and take a seat on CrowdStrike's board. CrowdStrike reckons the combined business will have more than $10 billion in annual recurring revenue when the deal closes. Judging by the reaction from some customers, they'll be keeping a particularly close eye on how much of that revenue comes from them. \u00ae"
     },
     {
-      "id": "295174db1bb9",
-      "story": "295174db1bb9",
-      "podcast": false,
-      "date": "2026-11-24T12:20:21+00:00",
-      "category": "Business & Industry News",
-      "vendor": "CrowdStrike",
-      "source": "Google News: Accenture",
-      "title": "What is Behind CrowdStrike and Zscaler\u2019s US$43.9bn Merger?",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaWM5TTM2X296OHVEZUVxSFVFMU9iQi1BWll3aWtua0xHbEljRTRYb0h0QXhsWi1rSjlWclRpWEh6Tk9SYUJUU0JVUFFXWWg4elFpbFFzS1E5Z3RmYk1lSXBVdXRjX2taeXZBMGdoQmhSVDFDOURfWEd4SER4TW5YQ25TTC1BSWZQdjk1OGVCX1otUEFQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "8de525b7f5e2",
       "story": "8de525b7f5e2",
       "podcast": false,
@@ -100,6 +84,22 @@
         "Endpoint Security"
       ],
       "full_text": "In May, we pulled back the curtain on the self-learning AI models behind Automated Leads, an approach to threat detection designed to surface the subtle signs of an attack. It\u2019s powered by CrowdStrike\u00ae Signal and delivered from the CrowdStrike Falcon\u00ae platform.\n\nSignal (distinct from SGNL) scores every indicator by how unusual it is for that specific host. Most of these indicators are faint on their own; for example, a PowerShell download or routine administrative command. They fire too often to warrant analyst concern every time. CrowdStrike Signal looks for what genuinely stands out on a given host, whether that\u2019s a single highly unusual indicator or a handful of weaker ones that cluster in time. It correlates them, together with any related detections, into a single lead. A lead can come together from one short burst of activity or build quietly over several days.\n\nIn September, we introduced the next step: a new prioritization layer that sits on top of CrowdStrike Signal and changes how those leads are scored and ordered. Generally available since September 9, 2026, it significantly reduces false positives while detecting more malicious activity.\n\nThe Challenge: Most Unusual Activity Is Benign\n\nUnusual activity is everywhere, and most of it is benign: a software rollout, an administrator trying a new tool, a one-off maintenance script. Some of it is detected correctly without being an attack, such as adware or sanctioned red-team exercises. Real intrusions are rare by comparison, and they range from commodity malware to adversaries who make efforts to look like a system administrator.\n\nFor a security team with finite time, this creates a ranking problem. When unusual activity never stops, the order in which leads appear determines what gets investigated and what waits.\n\nWhat\u2019s New in CrowdStrike Signal\n\nCrowdStrike Signal still decides what becomes a lead. The new prioritization layer decides where that lead belongs in the queue.\n\nPreviously, a lead's confidence reflected how unusual its activity was, taken as a whole. It now also reflects how closely that activity resembles what real intrusions look like. A noisy software deployment and a quiet intrusion can be equally unusual; the prioritization layer tells them apart, so the intrusion climbs the queue while the deployment drops down or out of it entirely.\n\nWhat this means for your queue:\n\nReductions of up to 70% in lead volume, with fewer leads to review at every sensitivity setting. Some leads fall off the queue altogether; some are still available at lower thresholds, which you can choose to view with the confidence threshold control.\n\nBetter coverage of real threats: Activity that CrowdStrike threat hunters confirm as malicious still reaches the queue, and more of it does at the Moderate and Cautious settings.\n\nHow It Works: AI Agents on the Endpoint\n\nAI agents are an emerging attack surface, and adversaries are already moving on it: The CrowdStrike 2026 Threat Hunting Report documents STARDUST CHOLLIMA poisoning AI framework packages. Agents running on tools such as Claude Code and ChatGPT Codex now run shell commands on endpoints across the business, frequently with broad permissions and without a person approving each step. While most of their actions are routine, an agent that is misused, prompt-injected, or hijacked runs the same ordinary commands an attacker would, with the full access of the user behind it. This activity can be difficult to identify as malicious.\n\nWith Automated Leads, CrowdStrike Signal can identify malicious activity without knowing whether an agent was involved. It watches what happens on the host and raises a lead when activity stands out, whether the commands came from a person, a piece of malware, or an AI agent. Recently detected Automated Leads, as detailed below, show what this looks like in practice. The intent behind the activity varied from case to case, but the path to the analyst was the same each time: The agent's actions reached the host as ordinary commands, CrowdStrike Signal correlated the activity that was out of character for that host into a lead, and the prioritization layer moved the lead to the top of the queue because the pattern matched what past intrusions also showed.\n\nThis capability complements CrowdStrike\u00ae Falcon Guardian\u2122, which secures agents directly by discovering them, controlling which ones may run, and tracing each prompt to what happened on the system. Security teams using both can view malicious activity within agents or on the endpoint."
+    },
+    {
+      "id": "4b6a937aaa5f",
+      "story": "4b6a937aaa5f",
+      "podcast": false,
+      "date": "2026-11-24T05:01:00+00:00",
+      "category": "General Security News",
+      "vendor": "CrowdStrike",
+      "source": "Google News: Accenture",
+      "title": "In Zscaler, CrowdStrike Finds Its Perfect Cybersecurity Partner",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTl9fT2RnT1NTblphYzQyTTc2R2M0LTBfcTZieXZMMFhzQzRpVjhaSHJkX3o1WF81ZGtnbUhGR2pUaUtpcWRoOUhfRzFXaFpHaEJRTll2b3JfeW01cXBnSWF5UVJlUlNrQ1BTUi0za3NwRDRlQlJDSUNuM1NpbnFFSmU3QUhPUlhQQVdUNVlJZl9XRXdQZFJpYTFQcUphSUdOLUVHaWI2ZHFXM0hqUUZuVDZ4RlBsVmtzejAycjBDT2s4NWNZT3p6dA?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
     },
     {
       "id": "5ff2b294cd84",
@@ -343,15 +343,15 @@
       "full_text": ""
     },
     {
-      "id": "3f1be866b482",
-      "story": "3f1be866b482",
+      "id": "5a37a3521a62",
+      "story": "15d6dcd332da",
       "podcast": false,
-      "date": "2026-11-02T13:18:34+00:00",
-      "category": "Business & Industry News",
+      "date": "2026-11-03T08:00:00+00:00",
+      "category": "General Security News",
       "vendor": "CrowdStrike",
-      "source": "Google News: Deloitte",
-      "title": "CrowdStrike and Deloitte Spain expand cybersecurity partnership with Falcon IQ",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUNZMjBaa29VdXdnbGlGaFRwWGdzQnNvWXNPSVVhUUJONXhYMUpzcW1lNEZQMEJfQ1FkclBFRjk1Ync3M2ZreDlNako5SUxrbU12eGxhWEVSSUp2MmxwdjdUcDRkRG0wUDhaanVYNjBIdUdDQ3RqdFhpN0Q5WG42QjNnRGt0d0RTaWVjMUhIdzhGUnE1cm1ETFZXMjVHYlhhNm53SFh3X1gzUXF6ZFU2bGtmcGxYZTgyNURYTE5YRFZxbjJuRjBTSVR1ckdoVEdhVjA4?oc=5",
+      "source": "Google News: EY",
+      "title": "EY Builds Its Frontier AI and Cyber Resilience Business on CrowdStrike, Commits to Training Cyber Workforce on the Falcon Platform",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNS2g0Njdja25JUnFyLVpBZkc4SXpIUE5lZlNsd3BRNWFmeFd0WldPLXlUYXpwbVd2dUlBXzAyaW9oQjE4MEpXV05Nb0xiTndWOEtCbWt0ZXZrVHlWS2VScnF4SlNFRjRoak4zcEl4NnVfamNoMFdVQnlmYXBsOXNqRUd4ME5BTHhhRV9SRTF0M2t1Q3piMWV6cXNBU1NLSjl2THFmaWJONXktamM3ZHVPS1BSU2JqMmx6a3BFRjlBeG5Mek9uV0xnb3B3VEN6dnZUM244RjFCZGhEWVNCNnRYdWU5djNaNm1XWWpibFNkd0d4RkQxQlZuUE1TcklsdTNGMFM4bl8zUTFGU0kzeW0zSmF6ckM?oc=5",
       "context": "",
       "modules": [
         "N/A"

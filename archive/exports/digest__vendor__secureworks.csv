@@ -1,4 +1,33 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+277833ee8ca6,277833ee8ca6,2026-11-30 06:23 UTC,General Security News,Secureworks,Risky Business News,Other/General,Podcast,Sponsored: Using ARTEX to pentest your own infrastructure,https://risky.biz/RBNEWSSI153/,"In the end, he says it found real issues and was a worthwhile exercise","Risky Bulletin Podcast
+
+November 30, 2026
+
+Sponsored: Using ARTEX to pentest your own infrastructure
+
+Presented by
+
+Patrick Gray
+
+CEO and Publisher
+
+In this Risky Business sponsored interview Patrick Gray chats with Knocknoc CEO Adam Pointon about how he used the ARTEX hacking framework to conduct an automated penetration test of Knocknoc’s infrastructure.
+
+Worried that if he didn’t do it someone else would, Adam fired up ARTEX and gave it some instructions, then strapped himself in and watched it like a hawk to make sure it didn’t go on a spontaneous crime spree.
+
+In the end, he says it found real issues and was a worthwhile exercise!
+
+Your browser does not support the audio element.
+
+Sponsored: Using ARTEX to pentest your own infrastructure
+
+0:00 / 15:22
+
+Subscribe
+
+Brought to you by Knocknoc
+
+Knocknoc removes the attack surface of your assets."
 665473a245ed,665473a245ed,2026-11-27 16:02 UTC,"Attacks, Breaches & Threat Intel",Secureworks,The Hacker News,Other/General,Article,How to Keep Your Security Picture Current When Attackers Move at AI Speed,https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html,) Attackers Are Not Working on a Quarterly Cadence,"Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is, as of that one morning, fine.
 
 This is not a failure of effort. Security teams are doing the work, often times more of it than anyone outside the team realizes. The problem is that the reporting cycle rewards the snapshot, and a snapshot is a memory, not a measurement. It tells you how things looked on the day you looked. It says very little about the weeks in between, and risk does not keep to a reporting schedule.
@@ -1229,7 +1258,6 @@ Cisco raised its expectation for AI infrastructure revenue from hyperscalers to 
 ""Organizations are turning to Cisco for our trusted, market-defining technology and our expertise to help them scale, secure and optimize their environments for the agentic AI era,"" CEO Chuck Robbins said in the statement.
 
 For the fiscal second quarter, Cisco said it expects revenue of between $18 billion and $18.2 billion, topping the average analyst estimate of $17.88 billion, according to LSEG. The company is projecting adjusted earnings per share of $1.34 to $1.36, beating the $1.23 average estimate."
-a34467ad4bf0,a34467ad4bf0,2026-11-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Google News: Trellix,Endpoint Security,Article,Top 13 Ransomware Protection Companies: Who Actually Wins After the $43.9B Mega-Deal?,https://news.google.com/rss/articles/CBMid0FVX3lxTE1GeGs5YURfQkpvdVkzUjBsU19HUjRfLU83WHRabW93eHpBUXdqZjZ4MWo3VlRydldFNGNldUNQRXRaQlFhZ1dhVmw4NTNjQUVxaUdYTkJ1Sld1U0hfVnZ3eDlmWDFQYU1TNmRqMVpVWEgwOXEwZFhj?oc=5,,
 d34223f34926,d34223f34926,2026-11-12 00:00 UTC,Product & Roadmap,Secureworks,Claude Blog,AI Security; Email and Collaboration Security,Article,Introducing Claude for Manufacturing,https://claude.com/resources/articles/claude-for-manufacturing,"Today we’re launching Claude for Manufacturing (opens in new tab), a plugin that includes skills for work from pricing a new job to diagnosing a stopped machine","Today we’re launching Claude for Manufacturing (opens in new tab), a plugin that includes skills for work from pricing a new job to diagnosing a stopped machine. An estimator can now have Claude read a customer’s request, compare costs on similar jobs, and draft the quote. The plugin works from a manufacturer’s own records through connectors to Autodesk Fusion, Infor, Microsoft 365, and Oracle NetSuite. Claude for Manufacturing is built so the person responsible can review and approve the work before it reaches a customer or supplier.
 
 Manufacturing teams can spend much of the day gathering information. In a 2025 Manufacturing Leadership Council survey, 79% of manufacturers said they enter data (opens in new tab)manually. With Claude carrying each process to the point of review, an estimator can focus on the price, a quality engineer on the fix, and a technician on what to check first.

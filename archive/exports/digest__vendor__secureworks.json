@@ -1,9 +1,25 @@
 {
   "vendor": "Secureworks",
-  "generated": "2026-11-29 23:25 PHT",
-  "timestamp": "2026-11-29T15:30:35.382856+00:00",
+  "generated": "2026-11-30 05:40 PHT",
+  "timestamp": "2026-11-29T21:45:27.811866+00:00",
   "article_count": 24,
   "articles": [
+    {
+      "id": "277833ee8ca6",
+      "story": "277833ee8ca6",
+      "podcast": true,
+      "date": "2026-11-30T06:23:48+11:00",
+      "category": "General Security News",
+      "vendor": "Secureworks",
+      "source": "Risky Business News",
+      "title": "Sponsored: Using ARTEX to pentest your own infrastructure",
+      "link": "https://risky.biz/RBNEWSSI153/",
+      "context": "In the end, he says it found real issues and was a worthwhile exercise",
+      "modules": [
+        "Other/General"
+      ],
+      "full_text": "Risky Bulletin Podcast\n\nNovember 30, 2026\n\nSponsored: Using ARTEX to pentest your own infrastructure\n\nPresented by\n\nPatrick Gray\n\nCEO and Publisher\n\nIn this Risky Business sponsored interview Patrick Gray chats with Knocknoc CEO Adam Pointon about how he used the ARTEX hacking framework to conduct an automated penetration test of Knocknoc\u2019s infrastructure.\n\nWorried that if he didn\u2019t do it someone else would, Adam fired up ARTEX and gave it some instructions, then strapped himself in and watched it like a hawk to make sure it didn\u2019t go on a spontaneous crime spree.\n\nIn the end, he says it found real issues and was a worthwhile exercise!\n\nYour browser does not support the audio element.\n\nSponsored: Using ARTEX to pentest your own infrastructure\n\n0:00 / 15:22\n\nSubscribe\n\nBrought to you by Knocknoc\n\nKnocknoc removes the attack surface of your assets."
+    },
     {
       "id": "665473a245ed",
       "story": "665473a245ed",
@@ -233,22 +249,6 @@
         "AI Security"
       ],
       "full_text": "EPS: $1.40 adjusted vs. $1.33 expected\n\nRevenue: $18.5 billion vs. $18.1 billion expected.\n\nRevenue increased 24% from $14.88 billion a year earlier, Cisco said in a statement. Net income rose to $4.6 billion, or $1.14 per share, from $2.9 billion, or 72 center per share, a year ago.\n\nCisco is trying to gain a foothold in the artificial intelligence buildout after missing out on the early years of the generative AI boom. The company's stock price is up about 35% this year as of Thursday's close, trouncing the Nasdaq, which has gained 9% over that stretch.\n\nCisco raised its expectation for AI infrastructure revenue from hyperscalers to $9 billion this fiscal year, more than double the figure in fiscal 2026.\n\n\"Organizations are turning to Cisco for our trusted, market-defining technology and our expertise to help them scale, secure and optimize their environments for the agentic AI era,\" CEO Chuck Robbins said in the statement.\n\nFor the fiscal second quarter, Cisco said it expects revenue of between $18 billion and $18.2 billion, topping the average analyst estimate of $17.88 billion, according to LSEG. The company is projecting adjusted earnings per share of $1.34 to $1.36, beating the $1.23 average estimate."
-    },
-    {
-      "id": "a34467ad4bf0",
-      "story": "a34467ad4bf0",
-      "podcast": false,
-      "date": "2026-11-12T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Secureworks",
-      "source": "Google News: Trellix",
-      "title": "Top 13 Ransomware Protection Companies: Who Actually Wins After the $43.9B Mega-Deal?",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GeGs5YURfQkpvdVkzUjBsU19HUjRfLU83WHRabW93eHpBUXdqZjZ4MWo3VlRydldFNGNldUNQRXRaQlFhZ1dhVmw4NTNjQUVxaUdYTkJ1Sld1U0hfVnZ3eDlmWDFQYU1TNmRqMVpVWEgwOXEwZFhj?oc=5",
-      "context": "",
-      "modules": [
-        "Endpoint Security"
-      ],
-      "full_text": ""
     },
     {
       "id": "d34223f34926",

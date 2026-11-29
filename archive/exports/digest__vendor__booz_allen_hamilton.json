@@ -1,7 +1,7 @@
 {
   "vendor": "Booz Allen Hamilton",
-  "generated": "2026-11-29 23:25 PHT",
-  "timestamp": "2026-11-29T15:30:34.937188+00:00",
+  "generated": "2026-11-30 05:40 PHT",
+  "timestamp": "2026-11-29T21:45:27.349268+00:00",
   "article_count": 23,
   "articles": [
     {
@@ -46,6 +46,22 @@
       "source": "Google News: Booz Allen Hamilton",
       "title": "Booz Allen Hamilton Holding (BAH) Q1 2027 Earnings Call Transcript",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BVEN1VkpfZUFRR3hIU3RrNS13YklHTXhDUW0xSzlPVWdIRDh2cmlpSXJuQXg3eW90UVVWaWF2VlpPN0c3NDVXaHJja0F0NmVZOUE1V3ZzcXdWcGljRjlMRWdZRXRYSUplSVlhMkJRdkVQTEk?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "743c9a6ac932",
+      "story": "743c9a6ac932",
+      "podcast": false,
+      "date": "2026-11-26T13:35:01+00:00",
+      "category": "General Security News",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "Booz Allen Hamilton (BAH) Just Flashed Golden Cross Signal: Do You Buy?",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWhianhFUGctU2czTDMyNmdhNXBUMFpqdXM0UkhKblBYeTNwS2lRMEM0b085Zml2VFI5RHFXWFpac3VzOXFJOE5pUFpNczdOMEw4UEJBSFJ5Z3JHRURxemxhVEwxM0xQdm5yVE5tUmFONVlzUno4eXRPM3lTYkFyRVJUcHFZVlFrcHBORWMzcUZEOHlCeEtwOQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -133,47 +149,31 @@
       "full_text": ""
     },
     {
-      "id": "37b9b3967434",
-      "story": "37b9b3967434",
-      "podcast": false,
-      "date": "2026-11-23T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Booz Allen Hamilton",
-      "source": "Google News: Booz Allen Hamilton",
-      "title": "2026 - Robert Silverman",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03THVQVFhkX19QcTA0c05Vc2dxVVBOSF9tYXFvREN3SktEYURvVTlpOGh6dXBPRV9UMzRsaXZ3STFfTTZMUzNiZ1VjSUhETUxzcndxT1BXRUJCTUROVEZkTm1IQTE?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "f2a0b5874bcd",
-      "story": "f2a0b5874bcd",
-      "podcast": false,
-      "date": "2026-11-23T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Booz Allen Hamilton",
-      "source": "Google News: Booz Allen Hamilton",
-      "title": "Lt. Gen. Joshua Rudd",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zWTl5V3lCd0ZSYjNUOE5CdTdRTnM4SzI4TTYwWDZ6dGtBNXRJNm02TVp4VmNRTC1CVy1pN2xBSFhBcUg5cjlSdURYVzNPd3VaZTMzckhPeGFYUDNZZ3pLWm1JVjJoZU0?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "991bb504cb47",
+      "id": "a616803f40e2",
       "story": "dd1c85b38c59",
       "podcast": false,
       "date": "2026-11-23T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "Booz Allen Hamilton",
       "source": "Google News: Booz Allen Hamilton",
-      "title": "DOW CIO Kirsten Davies Wins 1st Wash100 Award",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aaG1JT3gzTENDdjNBZ1NPVUIxcVpXaTM4NG1UcW9LSDJIeGU3dFNIV3RMUlpBM1FLTHNSN1BhVE5WRUVrblFUelFFU2pPMUNpSEhVRVh6MERfcS1URy1XWENR?oc=5",
+      "title": "MANTECH CEO Matt Tait Wins 2026 Wash100 Award",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCX3FpQTI0dVBqVmFyN1BIbGh1dXNBcWk5a1dUR29CVWRFQnBMdDlyVzFCNDBHc2hIUk5vLUo5eVBUSFMtengwdV9NZV9tZXZhb1M5UE1uX19hMU0?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "d659002ed317",
+      "story": "d659002ed317",
+      "podcast": false,
+      "date": "2026-11-23T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "BigBear.ai Receives USCYBERCOM Data Analytics Contract; GovCon Expert Reggie Brothers Quoted",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2xOWnVNcVB1bjFkUVVGLTQ2ZzBjc0VrVTR5M3c1a0Y3bUR6UUNUREU3RWU2TmNVLUhMdXdpTG5ZSkp4WXR1T214V25wNTYwejZRLVBxblVTcHNSdFZmVnM5RDBqU3EzS1RlRjNFNzY4c0xtQV9JRERoSWgtVkxrRUQteXdodUFBeFNBV3ZsVVl6U0xlWkJnUUNBbU1haUNVNXMzS2JQSHFzOHc?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -213,22 +213,6 @@
       "full_text": ""
     },
     {
-      "id": "edb698103221",
-      "story": "dd1c85b38c59",
-      "podcast": false,
-      "date": "2026-11-20T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Booz Allen Hamilton",
-      "source": "Google News: Booz Allen Hamilton",
-      "title": "Who is Kirsten Davies, Trump\u2019s new cyber chief?",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObklGZTlzS182WTJFWWM0UmNRMUN1NDg4NnlZNGJJdXhOVE1HdGdra3lpQ2VaM2VOWmo0c19pUUtsZUcwSEU3eURVN3IySDlGLVVSay1fc3M4ckdsOVhSUG1hdmZxaERqY3VDTHVfbG4zekt6c3RmWnYyTDRrNF90Y0tDV1Zmc0ROMXN0QnRXRnB5Smp3d0M0WEN30gGfAUFVX3lxTE1udmM5c2NjbS1LZ3U1YWpVWWdDVmlBTk8tSHNlZ1ZKXzVPeEZ5czcyYWFybHhvMmRhaTFtWS1ZWmdBVndibjlkTDhEQUlPOERLSGM3RHhPc2IwMFBma3N0SXFEZWNUYXdxTWd0bGszRFpNdTdzekZWcGdtSlZ6bTVFUWxsWjVNdzNCWVBDOHZ3a2F4WkNPenpFLV9WaDJGTQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "28dca9d96299",
       "story": "28dca9d96299",
       "podcast": false,
@@ -238,6 +222,22 @@
       "source": "Google News: Booz Allen Hamilton",
       "title": "Lt. Gen. Paul Stanton",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxTjFKdlNDSDZDQUNNTFpKdEkzdkhqaERidC1SWEpiNjhtQWVod3RoMHdZaTNBaTFpMHdrY1lpb3VuSmp2dnZtM3VKSExHSmZpUm0ycldrcC1KMUVoSDF6VE9TeVkwTGN4?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "edb698103221",
+      "story": "dd1c85b38c59",
+      "podcast": false,
+      "date": "2026-11-20T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "Who is Kirsten Davies, Trump\u2019s new cyber chief?",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObklGZTlzS182WTJFWWM0UmNRMUN1NDg4NnlZNGJJdXhOVE1HdGdra3lpQ2VaM2VOWmo0c19pUUtsZUcwSEU3eURVN3IySDlGLVVSay1fc3M4ckdsOVhSUG1hdmZxaERqY3VDTHVfbG4zekt6c3RmWnYyTDRrNF90Y0tDV1Zmc0ROMXN0QnRXRnB5Smp3d0M0WEN30gGfAUFVX3lxTE1udmM5c2NjbS1LZ3U1YWpVWWdDVmlBTk8tSHNlZ1ZKXzVPeEZ5czcyYWFybHhvMmRhaTFtWS1ZWmdBVndibjlkTDhEQUlPOERLSGM3RHhPc2IwMFBma3N0SXFEZWNUYXdxTWd0bGszRFpNdTdzekZWcGdtSlZ6bTVFUWxsWjVNdzNCWVBDOHZ3a2F4WkNPenpFLV9WaDJGTQ?oc=5",
       "context": "",
       "modules": [
         "N/A"

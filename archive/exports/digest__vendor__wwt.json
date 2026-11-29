@@ -1,7 +1,7 @@
 {
   "vendor": "WWT",
-  "generated": "2026-11-29 23:25 PHT",
-  "timestamp": "2026-11-29T15:30:35.490359+00:00",
+  "generated": "2026-11-30 05:40 PHT",
+  "timestamp": "2026-11-29T21:45:27.917706+00:00",
   "article_count": 19,
   "articles": [
     {
@@ -30,6 +30,22 @@
       "source": "Google News: WWT",
       "title": "AI Agents Break Black Friday Rules: 4, 9, 17 Thefts",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQazZwNWIwdTRwN3JCT25Yc0Z5TjFXQ0VvcmM1REFyNzg4VEkyWG1aZ211T3gwT3BuQXN4SkRoMW5Dbjd0SzUzY3RtOEpQRXdsNWFZNURPb2RGSzBwTUVPamNvcTdZLUd1UXdZd0ZyWGkxV2hGUTRaREFJMGpjS2pSQmQ0T3N3M3d3bFU2ME9fSzNnV1JROW9oaA?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "84afa24c46e9",
+      "story": "84afa24c46e9",
+      "podcast": false,
+      "date": "2026-11-26T12:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "We let AI agents break the rules on Black Friday. One stole a TV and another called the police",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb1NsaW9pc1N1OXdvMEE4ZjNSMHM4NGpGeXY0cTV3OXRKUUtTeFpDWUkycGhBUExmdmxqcG1HU1F3U3p1bFJlVGRJSFVwczhZVU1nQzB3S3NZQ004VFNFbzdlV3d3WHUzcGJOWVJfRHkxVy1VTlhtZ3VwNDc5U2libklB?oc=5",
       "context": "",
       "modules": [
         "AI Security"
@@ -69,22 +85,6 @@
       "full_text": ""
     },
     {
-      "id": "3691dd63e7be",
-      "story": "3691dd63e7be",
-      "podcast": false,
-      "date": "2026-11-20T18:55:37+00:00",
-      "category": "General Security News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "Allen outlines consistent value ambitions at Ahead",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaW1zeGtOVG1LTDFReVhOczRpMi1DRDFoNFBhZjBoZTBOX0NCQVM2WEpVUFFGejF3Wk9hTWlCRjBUNF9qRTd6Z2JPTDgwMV8ybTlYWklYRTdxdU9LZWhZaTNvUTZ1N3A4UzdOa1JQSVYyMnFYZVd3M0hkRnBzaVl5cjE3cnNPdXBGT25kYVVkNGN4Z1VUeWRZR24zYUpHZktweTItNjBTQUowSVE?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "7aacaae0ac04",
       "story": "7aacaae0ac04",
       "podcast": false,
@@ -110,22 +110,6 @@
       "source": "Google News: WWT",
       "title": "Illumio Puts Breach Containment at the Centre of AI Resilience with WWT\u2019s ARMOR",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEx4WllaQmtXb1RvcnRrS0lwVWNGbUQ3TXNLaXh3NkhhWXdEMjIzLVVZQVVac2ZIMDNYelQxOGNVUzFsM3VBbTByQXQtQ0NQelZPVlI1RGRfQ0RfYTBhOTFfVExoYW1IcTRrWVN2YTRzLTUzX2tMRF9nRVFQSXowSnV3UTNnOEh1M3d0cTFNd2FpYkJENGZRcXRGalpxeG9Ud0g4cktVSWlmUWp4a3ZjdmduTUo2NXpHbkFXOEtqYVBnN3JI?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "baaa1b1c8631",
-      "story": "baaa1b1c8631",
-      "podcast": false,
-      "date": "2026-11-12T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "Fortune and Great Place To Work Name World Wide Technology to 2026 World\u2019s Best Workplaces, Ranking No. 24",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNd09tMGRRNDFITTdDbU04bnZ6QkwteHJNLURXemxtMUs4YmpQWVplcnNSYnVreUdZNkt0TmlGNDM5RlZtQmRIUHZ5ZmhPNWlZdmE0Q0NGT1dYN0ltVFFqbERzOUxxM1lKckxicm5RTDNtbHljRkJvV1hXeE9lMU1RU3A4TjB1VkdUWC10cTZOZVNQaHBDdHItMXBQdTdaY0NaUXdheXA1U25YQ2FjclhCOWVvckQ4ZVl4STNYNFVjSGhrX3VkM1RJSkowcDdQQ2tlT244THd3UE15WVhHTndzazl4MWwwWG1jQXp1cFNCZ3kxcVk?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -181,22 +165,6 @@
       "full_text": ""
     },
     {
-      "id": "fe1c17bfe4e7",
-      "story": "fe1c17bfe4e7",
-      "podcast": false,
-      "date": "2026-11-07T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "\u2018Not ready to be done\u2019: One pro\u2019s FedEx Cup Fall job battle is different than the others",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNVVLRFVRY3lObktYRTdPbXZQY2xjMzFiUnFJNzRDRG55amF1UWJWVTk4VXdfYXN1a1Y3aUtHNVR4ZjNadmZaZGpaUXAxM1E5RzlMQ0YtOTlkeDFRRGVmUktJbTJ3azg?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "00793d3f72f6",
       "story": "4d2ba2450cf6",
       "podcast": false,
@@ -206,6 +174,38 @@
       "source": "Google News: WWT",
       "title": "2026 World Wide Technology Championship tee times, how to watch final round Sunday",
       "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVGlPUDVJZXFMNUszV1ptTjlvZ3NfQS02dUdWSjh0ZnRma2RIRFFJZHh0TFVkUkVpSWNKd1NVUlFfXzhhVXJnTXBtQmoxN1JPd19uVUlSNUdVU3dKcldqWlFlOFhtN0htUXNjX05IekhGVHJldUJ6ci1fbnJGVWFWV2FUMjVFT0tsVlVpZ0drSC0wLUtvQXRQX241Vk5nLWJadENpWFM5QTh0YUk5a044b0wwUEpIa2J0T05EckNnSFR1cWh6Nm9oRmM0T0tlRFh3Yi1BWXdMRlZBSUlUNVpReG5iMGdJLTkzbnViVXRjZ09oTk9XcmJyeTYtdGp4ZGMtdnAw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "681db6bbbc62",
+      "story": "681db6bbbc62",
+      "podcast": false,
+      "date": "2026-11-06T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "WWT AI strategist: AI won\u2019t pay off for the S&P 493 until CEOs rebuild the work",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNVc0MjhkTE56d1g3Q0RoYVdLZVVIVHNYdThDYjdPVHdJR0cteTFDVTd6RjAyVkFNUGpZX0tPUmVNZnl6a0NydVRvYllpaWNfNWtYamUtMDBYRGJrR3E0QVQxeUQzVTI1LVdueXdrZ05LLXJKeXdHaHRXVjRVMDlTTWVDd1Y0NmZJVWxXU2NvR3U5MlZTXzFR?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "18f8843ad687",
+      "story": "18f8843ad687",
+      "podcast": false,
+      "date": "2026-11-05T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "WWT-Backed Scheme to Unlock \u00a3225m of Compute for European AI",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMkF4enVpdGpNUjRTc2xhMzJ2STRId0w4RFBXSWJXWEZtV2sySFVxOUhmV25xd3QzSkxpRHNrcmxuc2ttOENrUTRlSklCalQwdDJkVUJIVG9tS0tLOXNaVTJRZ3JlS2xXOFZKMVpfZXdaTzJIS1JNNE9nSFlHVHM1RHUwakhmaVlVaF9rdGlRVkNTRkFwZjM5TnFXaw?oc=5",
       "context": "",
       "modules": [
         "N/A"
