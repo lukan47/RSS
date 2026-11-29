@@ -1,7 +1,7 @@
 {
   "vendor": "SonicWall",
-  "generated": "2026-11-29 05:40 PHT",
-  "timestamp": "2026-11-28T21:44:28.733257+00:00",
+  "generated": "2026-11-29 10:59 PHT",
+  "timestamp": "2026-11-29T03:03:26.332557+00:00",
   "article_count": 25,
   "articles": [
     {
@@ -256,22 +256,6 @@
       "full_text": ""
     },
     {
-      "id": "f8eca8fd7be6",
-      "story": "f8eca8fd7be6",
-      "podcast": false,
-      "date": "2026-11-09T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "SonicWall",
-      "source": "Google News: SonicWall",
-      "title": "SonicWall discloses pair of vulnerabilities in end-of-life Global Management System",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUW5QRWJ1SENvdU5VWFRqd1Z0SklXejhVWnBuM2NXNDVrX1g5Yk1YcG9WbjdSSzcwRlpWeW85TlZDRVI3b05rNzRzeUFrU0pNLW1CR1hmZDRsdFpONWVpM3JPRFNmN2RldW5SeUhaeEpBX1lrVkZWYS1rYUVldkJDSGZ2eTNDWHR1eGdYcmlGQUJXNGtELWx6ZFRobERaUXJURmZJdlE0SFlHb2o3M3hjRWRVOER5TUNyck5jTzdPb3RXdw?oc=5",
-      "context": "",
-      "modules": [
-        "Vulnerability Management"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "11aadddb5a8b",
       "story": "cc151ef5bac0",
       "podcast": false,
@@ -366,6 +350,22 @@
       "source": "Google News: SonicWall",
       "title": "Cisco, WatchGuard Release Patches; SonicWall Won\u2019t Fix GMS Flaws",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVEllT2o4bnFvQmY2Q280UHJZZmVlWXZCR3R2algwdWRzZ2kxVlhZd1lnMGFYVldPQWdrcWNNbTlTWnBKOGdkc0lEZUIyMFRFYll3d3Ixb3JPMW1TU3lIVU1rLTljS0xCQllTS3ByYzhwLWhqRzlfQjYteGlIWWVHbWp1Y3B2SEdsaHBVUlFNSldMallJZ3c?oc=5",
+      "context": "",
+      "modules": [
+        "Vulnerability Management"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "d8a72e537c33",
+      "story": "d8a72e537c33",
+      "podcast": false,
+      "date": "2026-11-05T08:00:00+00:00",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "SonicWall",
+      "source": "Google News: SonicWall",
+      "title": "SonicWall GMS Flaws Unpatched After End of Life",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BRjBTYVBBQjlPREZXN0pkY0JsUERhZ01NTXhxNlVGMUlCSFlPcGpoSlBjOVVqMnpseUxwMU5xQVhVTG0yUXI0RjFKeUpTck10a0RYbzRDTmRlX1cxcEhLb3VCR1NlRENvTUJPaHV1MWg2bjNFcVpTSjJucjlRQQ?oc=5",
       "context": "",
       "modules": [
         "Vulnerability Management"

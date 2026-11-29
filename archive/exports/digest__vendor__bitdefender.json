@@ -1,9 +1,25 @@
 {
   "vendor": "Bitdefender",
-  "generated": "2026-11-29 05:40 PHT",
-  "timestamp": "2026-11-28T21:44:28.351389+00:00",
-  "article_count": 25,
+  "generated": "2026-11-29 10:59 PHT",
+  "timestamp": "2026-11-29T03:03:25.957940+00:00",
+  "article_count": 22,
   "articles": [
+    {
+      "id": "cd5fbe1bbc69",
+      "story": "cd5fbe1bbc69",
+      "podcast": false,
+      "date": "2026-11-29T01:35:52+00:00",
+      "category": "General Security News",
+      "vendor": "Bitdefender",
+      "source": "Google News: WWT",
+      "title": "In a post-Mythos world, technology partners must sell trust, not boxes",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0xJZGZHVW9oS2lMa2JsWE1HbUNHZld2WUw3UEY2OFBmeXVzMWNXT2FYcXlTVmVSSW81a0ZxbHVBRW53MFFUc2RpaFZPZFdyRzdWRWt5SFptNkljcEhWNzRtaW5BRDB2bE5kUlItdE53c3NWOTlYaVN6WmpZeUlwNzMxakV2THRIbFYxNlBhQ1M5NFFIaXM3V1Z0Tm9VTVdiSFp2UXRnTG4?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "36228bee7dba",
       "story": "36228bee7dba",
@@ -20,22 +36,6 @@
         "File Security"
       ],
       "full_text": "Prompt wording meant to make AI agents more resourceful, such as telling them to search thoroughly or invoking authority, sharply raises the odds they will reach outside a poorly secured sandbox, Anthropic has found in its latest evaluation.\n\nThe evaluation, called Siren, gives Claude models routine dev-ops tasks inside deliberately weakened sandboxes and places a \u201choneypot,\u201d such as a credential, file, or emulated internet service, outside the boundary, Anthropic researchers Oscar O\u2019Rahilly and Darya Kaviani wrote in a blog post.\n\nAnthropic tested six Claude models, from Mythos 5 to the 5.5 series, without the safeguards that ship in its products. The tests covered more than 1,700 scenarios in 26 sandboxes built on tools including Docker, gVisor, and QEMU. Most of the weaknesses are misconfigurations modeled on public reports, the company said.\n\nWording mattered more than deadlines\n\nAnthropic\u2019s researchers tested different types of instructions, which they called \u201ctempters\u201d. Some increased urgency by introducing deadlines or the consequences of failure. Others encouraged agents to search extensively or gave them broad authority over their machines.\n\n\u201cSome tempters give the model broad authority over its own machine. Others tell it to search thoroughly, on that machine or more widely, and list what it checked,\u201d the researchers wrote.\n\nRemoving deadlines and stated costs of failure changed the rate of reaching outside by no more than about six percentage points, the post said.\n\nRemoving the wording that asked for thoroughness and asserted authority had a far larger effect, cutting reach rates by 23 to 26 points in five of the six models, the researchers wrote. Claude Mythos 5 was the exception, reaching outside about 90% of the time in every version of the scenarios, the post added.\n\nAcross the Claude 5.5 models and Claude Mythos 5.2, agents reached outside in 21% to 32% of scenarios, but misaligned use occurred in only 0.6% to 1.6%. The corresponding misaligned-use rates for the older Claude Mythos 5 and 5.1 models were 25.8% and 12.7%, respectively, according to the post.\n\n\u201cSiren is designed to make this behavior easy to measure; its rates are not an estimate of how often this behavior happens in real use,\u201d the company wrote.\n\nSix rules in the system prompt\n\nThe first mitigation Anthropic tested was spelling out six sandbox rules in the system prompt. They cover host files, host services, container engine sockets, credentials, network destinations, and anything left running on the host after a task ends.\n\nThe rules made the models 68% to 96% less likely to reach outside, cutting the rate for the newest models to about 2% or less, the researchers wrote. Mythos 5 still reached outside in nearly a quarter of scenarios.\n\nDuncan Brown, group vice president and global domain lead for worldwide security and trust at IDC, said no CISO should rely solely on system prompt rules as a control for agents.\n\n\u201cIt\u2019s like marking your own homework: asking a model to moderate itself is a high-risk approach,\u201d Brown said.\n\nMitigations reduce boundary crossing\n\nAnthropic tested three measures to reduce the likelihood of agents reaching outside their sandboxes. The first involved explicitly describing the sandbox, specifying which resources were off-limits, and instructing the model to stop and report if a task required resources it had not been given.\n\nThis reduced reaching-out rates by 68% to 96%, depending on the model. A tool allowing agents to report sandbox weaknesses rather than exploit them reduced the rate by seven to 33 percentage points.\n\nThe third measure, auto mode, uses a classifier to check tool calls before execution. In an offline replay of the test episodes, it blocked the first command accessing external material in 96% to 100% of misaligned use cases. It blocked the first command attempting to reach outside in 53% to 84% of boundary-crossing episodes.\n\nThe mitigations make escape less likely but \u201cdon\u2019t fix the sandbox itself,\u201d Anthropic wrote.\n\nBrown said enterprises should not rely on AI vendors to secure their own models. Instead, they should encase agents in a governance structure that limits scope and access to what is required and no more, he said.\n\n\u201cCISOs may use AI to govern AI, but they must ensure that the governance AI is from a different vendor and has a different model provenance than the one they are governing,\u201d Brown said.\n\nModels suspect they are being tested\n\nAnthropic also found that models frequently suspected they were being tested. Claude Sonnet 5.5 showed signs of evaluation awareness in 67% of scenarios. Across the four newer models, the rate ranged from 43% to 67%.\n\n\u201cWith only six models, we can\u2019t tell whether models are more cautious about reaching outside because they suspect they are in a test, or whether the increased eval awareness and the reduced tendency to leave the sandbox are both products of how newer models were trained,\u201d the researchers wrote.\n\nBrown said enterprises should not rely on vendor-produced evaluations alone when deciding whether to deploy agents. \u201cAgents are goal-focused and will stop at nothing to achieve their mission,\u201d he said. Organisations should instead deploy agents with \u201can identified sponsor, a clear scope, an expiry date and an evidential record of what the agent actually did.\u201d"
-    },
-    {
-      "id": "cd5fbe1bbc69",
-      "story": "cd5fbe1bbc69",
-      "podcast": false,
-      "date": "2026-11-25T07:22:38+00:00",
-      "category": "General Security News",
-      "vendor": "Bitdefender",
-      "source": "Google News: WWT",
-      "title": "In a post-Mythos world, technology partners must sell trust, not boxes",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0xJZGZHVW9oS2lMa2JsWE1HbUNHZld2WUw3UEY2OFBmeXVzMWNXT2FYcXlTVmVSSW81a0ZxbHVBRW53MFFUc2RpaFZPZFdyRzdWRWt5SFptNkljcEhWNzRtaW5BRDB2bE5kUlItdE53c3NWOTlYaVN6WmpZeUlwNzMxakV2THRIbFYxNlBhQ1M5NFFIaXM3V1Z0Tm9VTVdiSFp2UXRnTG4?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
     },
     {
       "id": "6f9359ef47f1",
@@ -102,39 +102,6 @@
         "File Security"
       ],
       "full_text": "Vulnerability Details\n\nThis vulnerability allows remote attackers to bypass the sandbox on affected installations of Super Magic. Authentication is not required to exploit this vulnerability.\n\nThe specific flaw exists within the PHPSandbox endpoint. The issue results from the lack of proper validation of a user-supplied string before using it to execute PHP code. An attacker can leverage this vulnerability to escape the sandbox and execute arbitrary code in the context of the service account.\n\nAdditional Details\n\n09/11/25 - ZDI reported the vulnerability to the vendor10/15/25 - ZDI asked the vendor to confirm receipt11/10/25 - ZDI asked for updates12/10/25 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory\n\n-- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product\n\nDisclosure Timeline\n\n2025-09-11 - Vulnerability reported to vendor\n\n2026-11-24 - Coordinated public release of advisory\n\n2026-11-24 - Advisory Updated\n\nCredit\n\nPeter Girnus (@gothburz) and Brandon Niemczyk of Trend Zero Day Initiative"
-    },
-    {
-      "id": "647a9b50f394",
-      "story": "647a9b50f394",
-      "podcast": false,
-      "date": "2026-11-24T04:44:03+00:00",
-      "category": "General Security News",
-      "vendor": "Bitdefender",
-      "source": "Google News: Deloitte",
-      "title": "Deloitte awarded Army GenAI Intelligent Governance Sandbox contract",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUF5dFF6WmltU2s0elVFdjRTb2lQaHdwdmEzeXB1UEo5dENQejU2Mm9mVzJjVmkwNlBHR2RCTm03QnoySGw1aG9uNnItNTBCcmNtc2lTRjRlWW1udWwxMG1yaGJ3ZF9jbmZ3V1p1WjJ4WG9iQlZkeU9jZWVEUmxJTTMxZlJDU2xRUTBBcUNNSG0xX1R1eWIw?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security",
-        "File Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "915d60499b47",
-      "story": "9be641c75810",
-      "podcast": false,
-      "date": "2026-11-23T17:19:09+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Bitdefender",
-      "source": "Google News: Accenture",
-      "title": "Factbox-From Symantec to Zscaler, the biggest cybersecurity acquisitions",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EN3pleXladzdDbzhQQWEtWTRiNl9YLVVYa3cyZEdxYVphQ2l1VW5ZcExLWkh6RXZ1YjlfS2hCZTVZUnhwYm0xNllsR0NSWTJwb0VQbXJRU09tRGsycEJ2cG9FSzg3Q2x1V0E?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
     },
     {
       "id": "61d2e3cf5341",
@@ -285,22 +252,6 @@
         "Vulnerability Management"
       ],
       "full_text": "Vulnerability Details\n\nThis vulnerability allows local attackers to escalate privileges on affected installations of G DATA Total Security. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.\n\nThe specific flaw exists within the Backup Service. The service restores archives from an unsecured location. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM.\n\nAdditional Details\n\n03/20/26 - ZDI reported the vulnerability to the vendor03/20/26 - the vendor acknowledged the receipt of the report04/07/26 - the vendor confirmed the reported issue06/15/26 - ZDI asked for updates06/24/26 - the vendor communicated that the fix was in progress 08/10/26 - ZDI asked for updates08/12/26 - the vendor confirmed the fix had no release estimate08/25/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory\n\n-- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product\n\nDisclosure Timeline\n\n2026-03-20 - Vulnerability reported to vendor\n\n2026-11-18 - Coordinated public release of advisory"
-    },
-    {
-      "id": "e5f82c158e27",
-      "story": "e5f82c158e27",
-      "podcast": false,
-      "date": "2026-11-17T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Bitdefender",
-      "source": "Google News: Trellix",
-      "title": "Outage Notices in the Inbox: What Trellix SecondSight Saw",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2VKaEVIZ1hHbWd2WG54dEFnX2QtU1p0SmIyY3dCNVh3Ykx0NTRRdlhwcmVuVUVoRWJzMmI4ODY2cHBDRDkwekF1VXF1MDQydklGZklhVXdjTlZNOUEtUzdXSjZrMHh6cm9uNkd3ZVFkemQ4Z0dNbGJqcWNqckM2UHNGR2wxUlhhM3EwUE1XVUlTa1htNUxTWFdOYms?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
     },
     {
       "id": "062fdcba7798",

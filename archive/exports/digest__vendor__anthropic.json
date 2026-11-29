@@ -1,8 +1,8 @@
 {
   "vendor": "Anthropic",
-  "generated": "2026-11-29 05:40 PHT",
-  "timestamp": "2026-11-28T21:44:28.807233+00:00",
-  "article_count": 40,
+  "generated": "2026-11-29 10:59 PHT",
+  "timestamp": "2026-11-29T03:03:26.400280+00:00",
+  "article_count": 39,
   "articles": [
     {
       "id": "da43e298cab3",
@@ -500,22 +500,6 @@
         "AI Security"
       ],
       "full_text": "JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers. In the Commercial and Investment Bank, work moves into production faster, and the firm redeploys that capacity against its business priorities.\n\nTeams are modernizing other legacy systems, and engineers are building their own agents, including pull request review and self-healing agents, and sharing what works.\n\nInfrastructure and operations teams use Claude Code (opens in new tab) for monitoring, alerting and root cause analysis. The firm's security team uses our frontier models to find and fix vulnerabilities faster, work we first described in Project Glasswing (opens in new tab).\n\nReaching product teams and advisors\n\nThe people closest to the business are building with Claude too. Product teams turn requirements directly into engineering backlogs, and other teams use Claude Code for risk and controls assessments and program planning.\n\nKnowledge work is already underway. Much of the product development lifecycle happens outside the code: research, requirements, design and planning.\n\nIn their Asset & Wealth Management business, JPMorganChase is putting the people with the deepest business insight and the boldest ideas alongside their technology and product experts into small, empowered teams. This is helping them to more easily build and deliver customized client investment solutions at scale. Claude Code is now part of their engineering workflow, and teams are moving faster while putting every change through more rigorous testing before it reaches clients.\n\nLast month, J.P. Morgan Asset Management announced a connector that brings 55ip's ActiveTax Technology\u00ae into Claude for Financial Advisors (opens in new tab), putting tax-aware portfolio transition analysis into advisors' daily work.\n\nBuilt for a regulated firm\n\nClaude Code runs in controlled environments, including Devspace, the firm\u2019s containerized development platform, on its own infrastructure. The intent is to prevent agents from getting direct access to employee credentials or internal systems. Access widens in stages, and new Claude models go through the firm\u2019s own approval process before anyone there can use them.\n\nCode ships under the same discipline. Thousands of automated tests and approval gates check every change, and an automated gate returns a hard pass or halt that the pipeline enforces, so Claude can't sign off on its own work. People stay accountable for every production change.\n\nOver the past year, JPMorganChase\u2019s use of Claude has grown from software engineering to cyber defense to tools for financial advisors, and what JPMorganChase asks of us is shaping what we build for other regulated institutions. Claude working inside the controls of one of the world\u2019s largest financial institutions is what we are building toward."
-    },
-    {
-      "id": "42c9c4966cc8",
-      "story": "42c9c4966cc8",
-      "podcast": false,
-      "date": "2026-11-06T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Anthropic",
-      "source": "Google News: Booz Allen Hamilton",
-      "title": "Can Anthropic's Cyber Supergroup Protect Critical Utilities?",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeDFNQkw2bTBnb3lNZmlLR2UzQTBJSFdNVzhNZFlhMWZqSDcwVkFqdTNZQzhKUVNmQXlZM05Qd05zaC1sdkhzSFFYVW10aFdLaXlsTzJNLTdPOXlyVnBVMmdRZE4yejhlYk5ZYXlla2NackNvNzEtU29XOUQ3YW1xbWUxUWtPT3hNc093dEZxam5IMEU?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
     },
     {
       "id": "ea2cca0738e3",
