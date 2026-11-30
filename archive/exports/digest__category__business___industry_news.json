@@ -1,8 +1,8 @@
 {
   "category": "Business & Industry News",
-  "generated": "2026-11-30 05:40 PHT",
-  "timestamp": "2026-11-29T21:45:25.610028+00:00",
-  "article_count": 64,
+  "generated": "2026-11-30 11:21 PHT",
+  "timestamp": "2026-11-30T03:25:14.194315+00:00",
+  "article_count": 60,
   "articles": [
     {
       "id": "75a338b35036",
@@ -35,22 +35,6 @@
         "Data Security Posture Management"
       ],
       "full_text": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments."
-    },
-    {
-      "id": "a641890f73a7",
-      "story": "a641890f73a7",
-      "podcast": false,
-      "date": "2026-11-26T22:24:07+00:00",
-      "category": "Business & Industry News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Women in Tech Excellence Awards 2026: All the winners",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2ZTWmNTZ2JjdU1PZm04eEs5SEtMcXlZeWFUdTkwNFlHLWZ5OXpGLTNYeTdUT3JjUEJSdnNxTU9KUlcyNDYyZ2hnVkExSWJKRnpSN3JDQm91bTFsQTJ3SzVaZ3JfbVpRQjZPeTAwQm81dkcxRlV1U3VpMmdCNHhQQUZqRTZOckUyaUVr?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
     },
     {
       "id": "b9cb1ce9f484",
@@ -277,22 +261,6 @@
       "source": "Google News: Accenture",
       "title": "4 companies outside security bought cybersecurity firms in 2026, ranked by deal size",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYldVWTdpWC1xWlc5MFJETUJpVFhtRnBKdHNOa1pnWF96aEw5d1VGUDBpLXNEUy1iN0hPczZhaU81YnVCUElfTDJyeUFQNFZWbXZkbS1DcmI5bko1SjNvYU5zb25fTGRYb2VabHhHTmx0bS10U0Y1N3ZjR1RYQWc?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "330e076ed675",
-      "story": "330e076ed675",
-      "podcast": false,
-      "date": "2026-11-23T13:45:35+00:00",
-      "category": "Business & Industry News",
-      "vendor": "CrowdStrike",
-      "source": "Google News: Accenture",
-      "title": "CrowdStrike Buys Zscaler for US$43.9bn in Largest Cyber Deal",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnE3RHJNOTRkbkFuWUJ1M3F2ME9jOEVYRnI1Rmk5cXBKRllqR2w0WnJnVVFmQ1hBVzZvOVN1aDNKcXduQ0lJRVFRcFF5QVZjMDk1cFI4MTZwWWh4VVlrMEpTYVBDaVVCbzRNdkhONmpNOXBhQmdkM0Rhbnc5cE9OaVdsa0ptdDQwMlZFNFMzQmFGUQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -544,13 +512,29 @@
       "full_text": "As AI becomes advances, the technology is creating opportunities for both attackers and defenders alike significantly changing the threat landscape.\n\nHost Maria Varmazis sits down with \u2060Alissa Knight\u2060, CEO and CAIO of \u2060Assail\u2060, to discuss the impact of AI-enabled hacking on space infrastructure\u2060. AI platforms are increasing both the scale and scope of cyberattacks forcing defenders to reevaluate how they defend infrastructure both on the ground and in-orbit.\n\nLike what you heard? Be sure to subscribe to our free Signals and Space Briefing\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060, our Sunday newsletter covering the intersection of cybersecurity and space. Subscribe at: \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060https://thecyberwire.com/newsletters/signals-and-space\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060 Is there a topic or person you\u2019d like to hear on our show? You can send your questions and feedback to \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060space@n2k.com\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060. You can also fill our our audience survey: \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060https://www.surveymonkey.com/r/NJYCN2P \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\n\nT-Minus: Space-Cyber Briefing is a production of N2K CyberWire. \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060N2K\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060 is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060n2k.com\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060."
     },
     {
+      "id": "085b25b31760",
+      "story": "085b25b31760",
+      "podcast": false,
+      "date": "2026-11-13T00:36:13+00:00",
+      "category": "Business & Industry News",
+      "vendor": "KPMG",
+      "source": "Google News: KPMG",
+      "title": "KPMG named a \u201cLeader\u201d in the IDC MarketScape for Worldwide OT Security Services",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWlpQc0xVYWs3NWFxZWRNRFFOcG9TeVVKZW1kLTRvOXNzYy04dDQ2bjhHbEZURDFkOWMzSFctQkVZemxnQzFzSVJpdDB0cXItcnlmWmh5SENybW5LSy11VUZWcS1XZDJ3ci16SWt5MFlvQV81Zkp6S3ZNdFE1NVltLWxZeFRZbUdzcURiWVlMM0hMT3hLWmNLVjZzOGNxZVY1VWZYX2FONldMZmFDLVJyS3FCOGNYb3ZIZlhPQ2hlajI?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "b9227d31f0a6",
       "story": "b9227d31f0a6",
       "podcast": false,
       "date": "2026-11-13T00:00:00+00:00",
       "category": "Business & Industry News",
       "vendor": "",
-      "source": "Claude Blog",
+      "source": "Anthropic Research",
       "title": "Building strong safety evaluations",
       "link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "context": "Much of biology and cybersecurity is dual use: the same question might help a user develop a vaccine or enhance a pathogen, discover a vulnerability in their own software or...",
@@ -658,38 +642,6 @@
       "full_text": ""
     },
     {
-      "id": "979f94ac7fdc",
-      "story": "979f94ac7fdc",
-      "podcast": false,
-      "date": "2026-11-12T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Booz Allen Hamilton",
-      "source": "Google News: Booz Allen Hamilton",
-      "title": "Space Force Picks Three Companies for SEWOL C2 Prototyping",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGxRaXpOVWdPMEFqdExudGNmTi1maGU4VXVMUVllNm5BcUU1MGh4ZmVNMklnQkVvWHhrd2VhVHBwRGZMUVpHeWpWQ2RPc3c0SWtLVXlva2FsMnZfeF80N0w0VXBfUHNUM1NGbklZczU1Yy1MVVBPUk1FdjZCX2xmeTRoaDBlaGljckljSUtSOGo?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "b160d8edc2d4",
-      "story": "b160d8edc2d4",
-      "podcast": false,
-      "date": "2026-11-12T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Booz Allen Hamilton",
-      "source": "Google News: Booz Allen Hamilton",
-      "title": "Booz Allen Hamilton beats out three to win $23M DTRA Research, Development, Test and Evaluation of Test Articles task",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXZWUEFyLUFUaGo4YV9wWU5vQmtrNmNPdGdycUJtNzlwenJTS1VHLTMtMFRkMzFOb0FRdEtjRlpleTNpN3N0TjZOTEZBVDRGcW1JMl9VNnVjTnRVbVZIUmRaTHgzWGtkanNLbzBOaExtbzBNaUJQclZHaXd3NGxlSk1BeldZSUNhZE9UMUxuLXczX2pJbWdZM0N6R2hoV1lXUjd6c0J5NWNnM1RaNUVWc0JwNmpObWo1MkRBbHNpcVQ4LVo0UXRwbml6ZnkySXJja0taYTlB?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "4a95a94653eb",
       "story": "4a95a94653eb",
       "podcast": false,
@@ -723,22 +675,6 @@
         "Threat and Exposure Management"
       ],
       "full_text": "Security leaders across Asia/Pacific are being asked to do more than watch alerts. Boards and regulators want proof that the organization can withstand an attack, contain it fast and recover with minimal disruption. That shift, from managed security to cyber resilience, is reshaping what organizations need from a security partner.\n\nIt's also the backdrop for the newly published IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment, in which LevelBlue is named a Major Player. Here's what the research tells us about the market, and why we think it matters for your security strategy.\n\nThe market: hybrid, regulated and short on talent\n\nIDC's research paints a clear picture of how organizations across the region run security today. According to IDC's 2025 Asia/Pacific Security Survey, cited in the report:\n\n69.9% of organizations in Asia/Pacific (excluding Japan and China) describe their security operating model as a hybrid of internal teams and external partners. Only 11.3% are fully in-house.\n\nMSS/MDR is the second most frequently cited top-three security spending priority, at 33.3%.\n\nWhen deciding whether to build, partner or outsource, buyers rank the availability of skilled talent (64.1%) and alignment with regulatory or compliance requirements (61.2%) as the two most important factors.\n\nIn other words, most organizations aren't choosing between doing it themselves and handing everything off. They want a partner that extends their team, fills skills gaps, and helps them meet a growing list of local regulatory obligations.\n\nAccelerate your resilience to cyber threats with LevelBlue MSS.\n\nLearn More\n\nWhat IDC MarketScape said about LevelBlue\n\nIDC MarketScape evaluated 23 providers on their current capabilities and future strategy. The report noted, \u201cManaged security specialists (i.e., LevelBlue, Orange Cyberdefense, SISA Information Security [SISA], and Inspira Enterprise) start from threat intelligence, incident response, and detection engineering, with proprietary platforms and deep security tradecraft, although their portfolio breadth beyond managed detection and response (MDR) and regional scale vary.\u201d\n\nAccording to the report, \u201cClients value LevelBlue for its tailored delivery at scale, Microsoft expertise, and support for existing multivendor environments.\u201d The IDC MarketScape also noted that \u201cSovereign delivery remains a key regional strength of LevelBlue.\u201d\n\nFour things that matter for cyber resilience\n\nWe see four themes in IDC MarketScape's assessment that we believe line up with what our clients are asking for.\n\nResilience across the full lifecycle. Cyber resilience means being able to prevent, detect, respond to, and recover from threats. LevelBlue brings together MXDR, co-managed SOC, exposure management, cloud and network security, identity protection, and incident readiness and response, so customers can manage cyber risk end to end rather than stitching together point services.\n\nIntelligence that focuses effort where it counts. The IDC MarketScape notes that \u201cThreat intelligence and exploitability-based exposure prioritization are additional strengths.\u201d Our SpiderLabs team of more than 1,000 security professionals turns frontline incident response and research into detections and guidance that help customers act on the threats most likely to affect their business.\n\nSovereign-by-design delivery. In many markets, data residency and local control are no longer nice-to-haves. The IDC MarketScape describes \u201cIts vertical fit is weighted toward regulated industries, led by BFSI, followed by critical infrastructure, government, and technology, with a substantial share of the base in regulated verticals overall. This makes LevelBlue a natural short list in which Security of Critical Infrastructure (SOCI) Act, Essential Eight, Monetary Authority of Singapore (MAS) Technology Risk Management (TRM), or data residency obligations are in play and \u00a92026 IDC #AP54132726e 14 sovereignty has become a procurement gate rather than a preference, supported by a live Australian platform instance, an Australia- and U.S.-only analyst option, and a comanaged model keeping data in the client's own tenant.\u201d Our \u201cFive Eyes\u201d delivery model and the local SOC in Sydney, live since August 2026, are built for exactly those requirements.\n\nSimplification without lock-in. Most organizations have already invested heavily in security tools. LevelBlue's vendor-agnostic approach, anchored on the Indigo Security Operations Platform, helps customers consolidate operations and get more from what they already own. The report noted, \u201cFlexible retainers allow unused DFIR hours to support other initiatives, whereas the Response Authorization Protocol enables pre-authorized containment by asset without removing client control. Sovereign delivery remains a key regional strength of LevelBlue.\u201d Choosing a partner, not a tool operator\n\nThe right partner for your organization depends on your size, your industry, the countries you operate in and the regulations you answer to.\n\nIf you're looking for measurable risk reduction, simpler operations and a security partner that adapts to your environment rather than the other way around, we'd welcome the conversation.\n\nDownload a complimentary excerpt of the IDC MarketScape report.\n\nSource: \u201cIDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment,\u201d October 2026, doc #AP54132726.\n\nIDC MarketScape vendor analysis model is designed to provide an overview of the competitive fitness of technology and service suppliers in a given market. The research methodology utilizes a rigorous scoring methodology based on both qualitative and quantitative criteria that results in a single graphical illustration of each vendor's position within a given market. The Capabilities score measures vendor product, go-to-market and business execution in the short-term. The Strategy score measures alignment of vendor strategies with customer requirements in a 3-5-year timeframe. Vendor market share is represented by the size of the circles. Vendor year-over-year growth rate relative to the given market is indicated by a plus, neutral or minus next to the vendor name."
-    },
-    {
-      "id": "93665472388a",
-      "story": "93665472388a",
-      "podcast": false,
-      "date": "2026-11-11T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Microsoft Security",
-      "source": "Google News: EY",
-      "title": "Global Private Equity Operating Partner and Value Creation Study",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
     },
     {
       "id": "320b59ced941",
@@ -821,22 +757,6 @@
       "full_text": "What does it mean to have good cyber hygiene?\n\nPosted by: GuidePoint Security\n\n< 1 min read\n\nNovember 6, 2026 \u2013 Published on IT Brew\n\nAsk a cybersecurity expert for advice on how to secure the tech stack, and chances are good they\u2019ll say something about minding the basics. But what does it really mean to invest heavily in security fundamentals?\n\nAccording to Gary Brickhouse, CISO at GuidePoint Security, the best basic practices for cybersecurity hygiene start with visibility and inventorying an organization\u2019s environment.\n\nIf a security team or IT department doesn\u2019t have the full breadth of knowledge of every component, Brickhouse said, there are blind spots and potential vulnerabilities. However, the shifting landscape of new tools and capabilities means enterprises must have continuous monitoring to defend against shadow IT and other issues\u2014which can lead to its own challenges.\n\n\u201cThat really is such a critical piece to provide, the visibility that we need to make sure that we are appropriately patched, that we do have this continuous vulnerability management program, that we are getting the right logs from the right systems,\u201d Brickhouse said. \u201cIf we don\u2019t have visibility into it, we don\u2019t know that it exists, it has to start there.\u201d\n\nRead More HERE."
     },
     {
-      "id": "f8b53d9fd60f",
-      "story": "f8b53d9fd60f",
-      "podcast": false,
-      "date": "2026-11-06T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "FAA awards $488M ATLAS ChBA legacy application modernization IDIQ to Deloitte",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQazlVUDM5UzY2R29WUmJkVXdkbkQxYWN6OXRQS2ViNDZqNmJCaE5EYXRabHBCaDItSDNPNkI0dHZJeXpKSmFoSzBqV1dpaFJEMXkxS0VhR1RXMTZPejFQNmZUcEQ2a1ZURlIwMV83Nkk5ZzY1cklLSHlON0xselBRcmoxVlFoSk9BeVZ2WDR4OFJZY0dWSDVCcUxldkEyVGYwb0w0?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "c868e42dcff0",
       "story": "c868e42dcff0",
       "podcast": false,
@@ -846,6 +766,22 @@
       "source": "Google News: EY",
       "title": "Private Equity",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FaHpNZ1V2MFdiVGhtSmZ2Z3NsZHlnWFlnWUhiV0FQdEVXVWRzX1duSFRDbFZwRXVvaG1KaUtiNVgxR0Z0TVVYbDQxZFRzMWtWemlqcHliamVINE9pczN3?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "f8b53d9fd60f",
+      "story": "f8b53d9fd60f",
+      "podcast": false,
+      "date": "2026-11-06T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "FAA awards $488M ATLAS ChBA legacy application modernization IDIQ to Deloitte",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQazlVUDM5UzY2R29WUmJkVXdkbkQxYWN6OXRQS2ViNDZqNmJCaE5EYXRabHBCaDItSDNPNkI0dHZJeXpKSmFoSzBqV1dpaFJEMXkxS0VhR1RXMTZPejFQNmZUcEQ2a1ZURlIwMV83Nkk5ZzY1cklLSHlON0xselBRcmoxVlFoSk9BeVZ2WDR4OFJZY0dWSDVCcUxldkEyVGYwb0w0?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -953,22 +889,6 @@
       "full_text": ""
     },
     {
-      "id": "23b5d2c8acc2",
-      "story": "23b5d2c8acc2",
-      "podcast": false,
-      "date": "2026-11-02T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "CrowdStrike",
-      "source": "Google News: Deloitte",
-      "title": "CrowdStrike Expands Partnerships to Strengthen AI Security",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOVNNU1pLMmVDanVNT1M4N1hyak9tZ3Y4WmtFbUVIN3pWNFJCNmhxUmlNazBxajF3SnVRQ2JCSEhBUnpZWEdXMXUyYjBNYTJRLWQ0Mmd6cDVYZThRVXVCdVl2RFRINmlkbVBiblF0Sm1FQzRoblFldmVSYW40VUFudWs3NGZLV2lVbHNQTzJGdkZyUGFEazRUckZfRnIxY2hQYUxQZg?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "95b09f02e8f4",
       "story": "199d8d4d39d0",
       "podcast": false,
@@ -981,6 +901,22 @@
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "23b5d2c8acc2",
+      "story": "23b5d2c8acc2",
+      "podcast": false,
+      "date": "2026-11-02T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "CrowdStrike",
+      "source": "Google News: Deloitte",
+      "title": "CrowdStrike Expands Partnerships to Strengthen AI Security",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOVNNU1pLMmVDanVNT1M4N1hyak9tZ3Y4WmtFbUVIN3pWNFJCNmhxUmlNazBxajF3SnVRQ2JCSEhBUnpZWEdXMXUyYjBNYTJRLWQ0Mmd6cDVYZThRVXVCdVl2RFRINmlkbVBiblF0Sm1FQzRoblFldmVSYW40VUFudWs3NGZLV2lVbHNQTzJGdkZyUGFEazRUckZfRnIxY2hQYUxQZg?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
       ],
       "full_text": ""
     },

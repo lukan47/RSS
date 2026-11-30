@@ -1,7 +1,7 @@
 {
   "vendor": "WWT",
-  "generated": "2026-11-30 05:40 PHT",
-  "timestamp": "2026-11-29T21:45:27.917706+00:00",
+  "generated": "2026-11-30 11:21 PHT",
+  "timestamp": "2026-11-30T03:25:15.893123+00:00",
   "article_count": 19,
   "articles": [
     {
@@ -72,7 +72,7 @@
       "id": "92b1e6dc2d5e",
       "story": "92b1e6dc2d5e",
       "podcast": false,
-      "date": "2026-11-20T23:10:39+00:00",
+      "date": "2026-11-20T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "WWT",
       "source": "Google News: WWT",
@@ -181,6 +181,22 @@
       "full_text": ""
     },
     {
+      "id": "fe1c17bfe4e7",
+      "story": "fe1c17bfe4e7",
+      "podcast": false,
+      "date": "2026-11-07T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "\u2018Not ready to be done\u2019: One pro\u2019s FedEx Cup Fall job battle is different than the others",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNVVLRFVRY3lObktYRTdPbXZQY2xjMzFiUnFJNzRDRG55amF1UWJWVTk4VXdfYXN1a1Y3aUtHNVR4ZjNadmZaZGpaUXAxM1E5RzlMQ0YtOTlkeDFRRGVmUktJbTJ3azg?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "681db6bbbc62",
       "story": "681db6bbbc62",
       "podcast": false,
@@ -222,22 +238,6 @@
       "source": "Google News: WWT",
       "title": "WWT\u2019s Trojecki: No One \u2018Was Prepared\u2019 For Channel\u2019s Big Physical AI Moment",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLXhYQVZ3S0JwSGl1NlNaQmxmZlRXdVFSaFZlcU44dUltZDRjNjE1NkE4MmpJR25oWTBPb3ExNjZHVWFXaFdMRVJWaWJ2VzZuejNDWE1WeEJNZmxnWGl6dGh4RnllWXpFTVYzZDNoMVJKSDdvTlVXNUNVY2lRU2pMR3hBLWFDT1IxcDFHWUlkOWpxMklFT0RsSTFHNW5nSXNHNWxNTTE0TTh4NEZ5cC14TTR3Wjl3X3lsUHNWRQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "3404ec1591b7",
-      "story": "4d2ba2450cf6",
-      "podcast": false,
-      "date": "2026-11-04T16:37:30+00:00",
-      "category": "General Security News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "Experts reveal picks for the World Wide Technology Championship",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV1VSenVDeWFjem95bmtMUldERElDRjgwZDd4N2tkTEF6UTZGbUN1aHU3OWpVdk4zYVFzTGNjWXdPTk5pLTlOSHZVa3NDS0dRbTM1OXRMUkIyVFpncGtoXy1nczRhTDBVeUVFeklsanNqZmdKMFo5X0RNVXJwVGkza2hfS0hrX1RFSDJObjRGclNXQTJiamRzOTlCeng5VDdzM0JGclJxbnBMcmU2OWtaektmeEFNQ3N3Vko1QmcwcUpUT3dkV1IzdXJwUXhNM0E2RXRkVmhKSkNDUXlKamtqYkdqWU5vNG5IcXI4?oc=5",
       "context": "",
       "modules": [
         "N/A"

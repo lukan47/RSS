@@ -1,7 +1,7 @@
 {
   "vendor": "CrowdStrike",
-  "generated": "2026-11-30 05:40 PHT",
-  "timestamp": "2026-11-29T21:45:27.461713+00:00",
+  "generated": "2026-11-30 11:21 PHT",
+  "timestamp": "2026-11-30T03:25:15.558884+00:00",
   "article_count": 25,
   "articles": [
     {
@@ -152,22 +152,6 @@
       "full_text": "Cybersecurity giant CrowdStrike has announced its intention to acquire cloud-based security firm Zscaler for approximately $43.9bn. If concluded, the transaction will represent the biggest ever acquisition in the cybersecurity market.\n\nThe deal expected to expand CrowdStrike's total addressable market by more than $185bn, while creating opportunities for the company to cross-sell its Falcon platform to approximately 8000 Zscaler customers.\n\nUnder the terms of the agreement, Zscaler shareholders will receive 1.135 shares of CrowdStrike common stock for each share of Zscaler common stock they own.\n\nThe transaction is expected to close in the second half of CrowdStrike\u2019s fiscal year 2028, subject to the relevant approvals.\n\nThe proposed deal would beat Google\u2019s acquisition of Wiz for $32bn, which was concluded in March 2026, as the most valuable cybersecurity M&A transaction of all time.\n\nZscaler Deal Brings Network Security into CrowdStrike Fold\n\nWith the acquisition of Zscaler, CrowdStrike will enter network security, complementing its endpoint security offerings.\n\n\u201cSecurity used to be about keeping the adversary out. Today, safety is required to let AI in,\u201d said George Kurtz, CEO and founder of CrowdStrike. \u201cThe network used to connect people to places. Now it connects agents to data.\u201d\n\nHe added that with the acquisition of Zscaler, CrowdStrike will be building \u201ccybersecurity\u2019s operating system,\u201d which includes a single control plane to deploy AI, control AI and enable agentic applications to run safely.\n\n\u201cWe see a path to become the largest AI safety and security company the world has ever seen,\u201d Kurtz said.\n\nJay Chaudhry, CEO, chairman, and founder of Zscaler, added that the agreement will also accelerate Zscaler\u2019s ability to bring its \u201cZero Trust Everywhere\u201d to a larger customer base.\n\nOnce the deal is closed, CrowdStrike will offer Zscaler\u2019s Zero Trust SASE, security for AI, and data protection as part of the Falcon platform.\n\nAdditionally, the data from CrowdStrike\u2019s Falcon and Zscaler\u2019s Zero Trust Exchange will converge into a single dataset. This will allow CrowdStrike\u2019s SafeMind frontier security models to train on the adversary\u2019s full attack path.\n\nThe news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike\u2019s Project QuiltWorks, an industry-wide initiative which aims to improve information sharing and coordinated defense against AI-powered cyber threats.\n\nIn 2026, CrowdStrike has expanded its portfolio through several acquisitions, including identity management startup SGNL, acquired early in the year for approximately $740m, and AI security specialist Pangea, which it acquired on September 16 for a reported $260m."
     },
     {
-      "id": "330e076ed675",
-      "story": "330e076ed675",
-      "podcast": false,
-      "date": "2026-11-23T13:45:35+00:00",
-      "category": "Business & Industry News",
-      "vendor": "CrowdStrike",
-      "source": "Google News: Accenture",
-      "title": "CrowdStrike Buys Zscaler for US$43.9bn in Largest Cyber Deal",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnE3RHJNOTRkbkFuWUJ1M3F2ME9jOEVYRnI1Rmk5cXBKRllqR2w0WnJnVVFmQ1hBVzZvOVN1aDNKcXduQ0lJRVFRcFF5QVZjMDk1cFI4MTZwWWh4VVlrMEpTYVBDaVVCbzRNdkhONmpNOXBhQmdkM0Rhbnc5cE9OaVdsa0ptdDQwMlZFNFMzQmFGUQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "859499a829a5",
       "story": "859499a829a5",
       "podcast": false,
@@ -292,6 +276,22 @@
       "full_text": "As AI agents move from answering questions to executing actions, seeing AI activity isn't enough. Security teams need to control it.\n\nAI requests now come from employee assistants, coding agents, SaaS copilots, and custom applications and cloud workloads that call models directly through SDKs. Each of these requesters connects to model providers on its own, with its own credentials, models, and settings.\n\nFalcon AI Gateway, now generally available and included with CrowdStrike Falcon\u00ae Guardian\u2122, extends AI visibility and enforcement beyond the CrowdStrike Falcon\u00ae sensor. It routes AI traffic through a centralized gateway to inspect prompts and responses, monitor usage, and enforce policy across managed and unmanaged devices.\n\nOne Control Point for Model Access, Usage, and Security\n\nDiscovery shows where unsanctioned AI is in use. Falcon AI Gateway adds a complementary approach: Make the approved path the only path.\n\nFalcon AI Gateway authenticates each request, routes it to the right provider and model, applies usage limits, and applies Falcon Guardian policy both before the request reaches the provider and again when the response comes back.\n\nTeams block direct connections to model providers using the network controls they already run, and route approved applications and workloads through Falcon AI Gateway. As a result, the AI traffic reaching providers from those workloads has passed through Falcon Guardian policy on the way. This doesn't discover or redirect AI traffic automatically; it gives teams a deliberate control point for the workloads they choose to route through it.\n\nThis allows teams to:\n\nSee: Traffic, models, tokens, and estimated spend in one place, with dashboards, request logs, and event data.\n\nAdapt: Applications send requests to one gateway endpoint with one gateway key, using the API formats they already speak. Provider credentials stay in the gateway, and administrators can switch between connected model providers, such as Anthropic, Amazon Bedrock, Microsoft Foundry, and Google Vertex AI, without reconfiguring every workload.\n\nControl: Rate limits and budgets on requests, tokens, or estimated spend, scoped by application, user, team, model, or provider. Application keys suit services and shared workloads; personal keys attribute usage to an individual.\n\nSecure: Falcon Guardian policy inspects prompts and responses routed through the gateway for risks such as prompt injection and sensitive data leakage.\n\nFalcon AI Gateway and the Falcon sensor share one Falcon Guardian policy model, and each enforces where the policy sits. The sensor acts on the endpoint, including the local processes, files, and commands an agent runs. Falcon AI Gateway acts on traffic routed through it and can't stop local processes.\n\nBecause traffic flows through one point, AI Kill Switch in Falcon Guardian can cut off agents\u2019 access to the model via the traffic routed through Falcon AI Gateway.\n\nFalcon Guardian customers can find Falcon AI Gateway in the Falcon console under Falcon Experiences > AI Gateway. Developers connect an existing SDK or coding tool by changing the base URL to point at the gateway and using a gateway key."
     },
     {
+      "id": "d6e3fcfecb5e",
+      "story": "401f11109efe",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "CrowdStrike",
+      "source": "Google News: Kudelski Security",
+      "title": "Kudelski Security joins CrowdStrike\u2019s Project QuiltWorks initiative",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb0kwTTVsOFJuSE5sOERnNVVaZmFoWlpDczdDT1J4NnFiNl9XY2FRdzVWVTJhcVQtNWI5OG9iVEcwUjBJbTlXenpKMi1SVy1OQlRKMi14YUJWWTBoc1hqMjFZbWJKS0FGRV9CdmcxVlVlanJFbEFUQTkzY3RHdzJOVHNjUWVuNjdJYVlnVkp4YVV0cW9RaktZRlNOaUNnUnZWUnpKUFIwRUNCSGdy?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "4a95a94653eb",
       "story": "4a95a94653eb",
       "podcast": false,
@@ -359,22 +359,6 @@
       "full_text": ""
     },
     {
-      "id": "2b0019a631a1",
-      "story": "2b0019a631a1",
-      "podcast": false,
-      "date": "2026-11-02T08:00:00+00:00",
-      "category": "Product & Roadmap",
-      "vendor": "CrowdStrike",
-      "source": "Google News: Kudelski Security",
-      "title": "CrowdStrike expands Project QuiltWorks to Europe with new partners",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbnVlcDFGTWZEQ0dSbHh0dXZYZmRuZm1wVFp3aktNX2d2S2RaZlZvZERSam5rT0NXR3RlNWFtZktzaVhiMnA5Z2Vzbk04VTBwMDN5YU9fd2dYNnRNamdMbmxobm1UQzJzNHJaeUROaFZ2UkxKd0Q2MWNhSWE4UUVQai1wVGFYUGdxY2FFNXA0Y0JmTVcwN2lYVjZBLTV2d2tiRVFNOEduMGpfeC02Vk16cm1TaGlQUQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "23b5d2c8acc2",
       "story": "23b5d2c8acc2",
       "podcast": false,
@@ -384,6 +368,22 @@
       "source": "Google News: Deloitte",
       "title": "CrowdStrike Expands Partnerships to Strengthen AI Security",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOVNNU1pLMmVDanVNT1M4N1hyak9tZ3Y4WmtFbUVIN3pWNFJCNmhxUmlNazBxajF3SnVRQ2JCSEhBUnpZWEdXMXUyYjBNYTJRLWQ0Mmd6cDVYZThRVXVCdVl2RFRINmlkbVBiblF0Sm1FQzRoblFldmVSYW40VUFudWs3NGZLV2lVbHNQTzJGdkZyUGFEazRUckZfRnIxY2hQYUxQZg?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "ed092e663512",
+      "story": "ed092e663512",
+      "podcast": false,
+      "date": "2026-11-02T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "CrowdStrike",
+      "source": "Google News: Deloitte",
+      "title": "CrowdStrike Makes Three Major AI Security Moves",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT1dYRnY2anh2bmpXMWlsU1Q5Q295WlRmOTNiU3Vpb3VIRXd2c0RaSXJrM0cxdnRBdGJJS3RZbk9vQzBBSVBob2tGdjJneW94TE1UNXlDNlZtejgyUWkySGp1UExCSVNpbTR2NU5CWUtvODM3TUh4Rk5McndEWTRGNG94a1F4RDUtRkhPOEtQMmZjWVRMMU05YVdfMHp6dzFQYUFxc0Itak5oMUU?oc=5",
       "context": "",
       "modules": [
         "AI Security"

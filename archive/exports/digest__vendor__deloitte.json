@@ -1,25 +1,9 @@
 {
   "vendor": "Deloitte",
-  "generated": "2026-11-30 05:40 PHT",
-  "timestamp": "2026-11-29T21:45:27.490246+00:00",
-  "article_count": 17,
+  "generated": "2026-11-30 11:21 PHT",
+  "timestamp": "2026-11-30T03:25:15.578662+00:00",
+  "article_count": 15,
   "articles": [
-    {
-      "id": "d971fa65f3be",
-      "story": "d971fa65f3be",
-      "podcast": false,
-      "date": "2026-11-24T04:59:25+00:00",
-      "category": "General Security News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "Deloitte awarded NTSB Technology Modernization Fund Integrations and Enhancements Support task",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZlNGeDlDZW5IYkZ4VjlxU3dHV0xlTVZSMlQwUVhIM002djFhVUF0TXVCNkNFMXNMRlBKYUdWTlE1WVY0a0hKN3FiWnZWX2lQZmk1SVE0LUZFN0xDUjN1Y25Db3pDZVVlcm4zUk1tSktESVpjYjNvX25kTndCdjhKQmFpTWc3TjZOaG9tMjBMSjNsNUgzVzh4SkdTOHJza3k4MnlQOHlYdVQxN2UycjZGdzlSd295ZUVYMk1v?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
     {
       "id": "721906b70399",
       "story": "721906b70399",
@@ -37,31 +21,15 @@
       "full_text": ""
     },
     {
-      "id": "9cd0b45313c2",
-      "story": "9cd0b45313c2",
+      "id": "2cf07a1070f6",
+      "story": "2cf07a1070f6",
       "podcast": false,
-      "date": "2026-11-23T06:43:33+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "Cyber insurers need AI-led underwriting to tackle rising attacks: Deloitte",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcEkwb0F3MHk1Z0lSQ25lNzZ3TVVSczREaHJNQkdjclBDcDFMcVg3SDQ3aGs1WGwyeDREaktGMC1nVElCa3k1STBvOHVULUJJS0dyajRsSlQ0VlkwdGtkY1NWRXg3WVZNcnFRLUQ5OEtjWVlMNk9td2tHMFUxb2Vtb0kzazZ0S0ZrbTRFTDJlSG5Jb2FSUUZYY1JMMndheHp4V3R0UWVZWDNtdjBadFMxTUFFV3VkSXhXX0VoOUlTWUpZWHRJODk1RlpKVlM4U2Q4NkRfNnlSQmrSAd4BQVVfeXFMTXRWSlM4UXRNVGp2U3hyOHBJNkFvY2ZRTXVRaTlBTWRpQ3RURDhEbmQ2RVg5cU5QaDVZcjdTdTJsVC0wZ21BbDVWMzhUdnAxQkwxOFN0RWFKTmdmamVVdmFoN0hTZjgyZk5GQUlzcWVGcFBKRkNzbmRxd2ZIdS1yQ29WTXBfM2x5SVVQeTZhWVVyX0hILXpBd1lCZ0VvS05zVFpDYzl1cVRvcEI2bXp0UFlCbUtuMXVkMWRwN3BzZnR1eVdIVUtCREw2NnFBTUUwaUpmTGRlUTFBYzYwbWt3?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "48ea1d374e14",
-      "story": "115123dcdae4",
-      "podcast": false,
-      "date": "2026-11-20T14:18:57+00:00",
+      "date": "2026-11-23T15:37:40+00:00",
       "category": "General Security News",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
-      "title": "RegScale Ranks No. 80 on the 2026 Deloitte Technology Fast 500\u2122",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMU8yNDFhSEZLUU5MMkNxOE9ySHowY0h2VXdyaTdUaDZrcURkY0hieHllenFPMWstTDRZNU82TlAzeGxNamUwcGxfajZjU0RESnpzUnZTSm05QXZrYWpKcncweEVoSEhManFDRFpnN0lRblNHdVByVHFqME1TLXhyRllMZks4dWo1dHdpeGRIQTh1a1k5Qi1LY2lOTEo5QnZUQmJic3FCNVRacjZTV1BvdkN2LXZvblpsTTdocVgydHNvMlg0OUZxaERKWGhfMHQw0gHWAUFVX3lxTE52b3RfamVMU1NqWmdUc0hFOHdEMlpBNG40QjhaN1dvbzhfVWlocENSMzZteTFoM0p2M2tjNVVKZFlhTkNKYndxMlloRGZpS3BFaGpKX2RRdEk4c0hRbzVmY0I1czFCaTAxd3R4aHRTZHEyRHE5aVVobWp5clJscWlpQnNBWHJucXh5RHZLY2YwcXkyWUdDeF8weVhmSlJkY1V3V3lsbWEwb0tBWnNDMWFCbkdhUXhQX1o5eVVCY184emJCeGRnZWNmZUpsOGozZm85QVhzNmc?oc=5",
+      "title": "JobTread No. 6 on Deloitte Fast 500: 11,944% Growth",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNekpzMlhPd2Y0ZEtLeXRUREkxQ05OMmVyZW16Y05VMkZBY1Z4NEdFdnVTVWxBWmpxcEQ0MHVPelI0aXBfTDRrSUYxT3gyUXFfTEw1OTZSTlRtb1c5a0c2NzUtOW5NY0Zab2lBaFlvejNHS012VHhPckFzcFEzVzZIODZlamt6WEdNaURndVBnWGktM3RN?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -117,15 +85,15 @@
       "full_text": ""
     },
     {
-      "id": "9c2ff165c165",
-      "story": "9f423584aa23",
+      "id": "5e65c0f26c02",
+      "story": "5e65c0f26c02",
       "podcast": false,
-      "date": "2026-11-18T14:02:51+00:00",
+      "date": "2026-11-18T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
-      "title": "Thoropass Ranked 283rd Fastest-Growing Company in North America on the 2026 Deloitte Technology Fast 500\u2122",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLVVPejRfb2lqQUFReHRNOE80VVNYWUEtd0U0YTkteGVETDZSTWV6cnlUa3NTZy1DelFiQ2ZkMi1WeS1KaDFreGlXUkJrd29GQ2xlWnBaUXIxa3k1ZFhqazdXOWo2SWhtR2lFNWoxUVpPTWl1Y2FaSFV1WFhjQ3NFYl9hMW8tUWZwYmVHc3RUX0g2U1huNDQ3LVBmZUZXOVJ2YmJHYXpZQ0hNd0lhWERPY2ZWVWJvbVJmN2U0Y1AtTkU1Sm5xRDNNWlROTkxVRjdoMHpGb29waUNsQUNTQkdUOFVyZjNKaE4wSnNkR0QwZklXVzg?oc=5",
+      "title": "Action1 repeats as top Houston firm on Deloitte's 2026 Technology Fast 500 as enterprise IT deals grow",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObC1JYjhKaVc4MUtsdG9lTHFpV2t5WXNTd19WM04xeUNqaEhabVdMRS1pLVJGaWduLUtjaWk0U2VnWWREcVJvZ092SjNyV0JWRmcyV05ha0gyNm04WTZaejR5TTNEUnlYcV84TnBGMkpiN1EtZnBrdDk1TUR4UGFjWXUzZkJweW5FbjJ2X3Y3T2RBd3E1MFc1cFkxRDM0bWU1bDExTEFya0dzREU?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -133,15 +101,15 @@
       "full_text": ""
     },
     {
-      "id": "efb083e5db06",
-      "story": "efb083e5db06",
+      "id": "1e1614b3331f",
+      "story": "1e1614b3331f",
       "podcast": false,
-      "date": "2026-11-18T08:00:00+00:00",
+      "date": "2026-11-17T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
-      "title": "The Best Cybersecurity Stocks to Buy for Sustainable Growth",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRExGMXZlRTI4TmEtbkR5N0c5WG53SDN2WkF5YjkyZ0tyeEVqbUJkUHFJQWxmTE5fa25wbzVnMmlRTTBqb0xqZ0FwYmRRWEV3Q1VmZjMxc3RoUXdtY2FKQ1dvQkktaEIxZmMwV1hDZVJDZDNkdFRnWEZ4N0ltQV90OHpTdlJuWkRtdGdKODhVMHB5SEF0WlpxX3FxSlhrbmFTS2c?oc=5",
+      "title": "Dutch Digital Consumer Trends",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc0ktbFA1SHF1NlpWUDk5YWxaUUFhN05ucXM3U1lCaGsyb2pJNWltQm5EckdReEtKdVlQcmlLYUo1azRZOGVOcFRPSGNzUUJUZWVXa0tyVEt3ZkZaMXNMbWFTRm9sNWJXSkpoWHFrTXdRU3hlel9Ed05tVmxTRURuUmpwbV9NTktSdFA4?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -158,22 +126,6 @@
       "source": "Google News: Deloitte",
       "title": "Region needs common AI rules to power trade, Deloitte says ahead of Apec",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajd0QWtZbGRBbjZ1UjI4QlN0VUFkQjB5V2lMUnptazRpZ2VPbkFWcE5CY2FnUEhCM1hsVXh6TE4tQW9aZ0J3RkJjbjRES2ZVeGJ5MnlENFFTbzc1dUxlaGhMN2VablRuemZRWnhnSFRhOHVEMVpycU9FMWliVlZidV9RNXhGUUNRNkY3TGE1c2QxMDN2U3pxcXRjeWtacVF1N3ZCbHVVaWZWSFlCSmZaRjBUbk03QVU?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "7de196ad286c",
-      "story": "7de196ad286c",
-      "podcast": false,
-      "date": "2026-11-14T06:50:54+00:00",
-      "category": "General Security News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "AI use cases by industry, function and type",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Md1NXWENicW9pNWx3a0g3WEVfb0pYSUptT0J6QTV3ZElBMlVYcThvakt6YlV5NFRUaFRQNUNEeDlMM0Z4cml5X2E3VWlCVkRxREZ6QjhPMWU3b0ZhQzM0SmdzNVZzZWZKc2x2eTl1dG9TX1VUUmJWMQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -213,6 +165,22 @@
       "full_text": ""
     },
     {
+      "id": "424a8a882df4",
+      "story": "424a8a882df4",
+      "podcast": false,
+      "date": "2026-11-10T17:11:22+00:00",
+      "category": "Policy, Legal & Compliance",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "10 Companies Hiring Risk and Compliance Professionals",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2drX1RZVDlHMWtUeDA5ZjJtQmhqcHlPRDZzYUZta1JrZC1DdFZGN0hRekQyMDc0N0k3Xzk5VmxNLXYwM1FvUUpPMjYzU2lDZmlscS1hbHNmdmRhcFpWdDBCUmJac1Z4U09LdlRVeHR5M3lsSDdVeGwycFB3U3k5ZG41bw?oc=5",
+      "context": "",
+      "modules": [
+        "Compliance Management"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "f8b53d9fd60f",
       "story": "f8b53d9fd60f",
       "podcast": false,
@@ -222,22 +190,6 @@
       "source": "Google News: Deloitte",
       "title": "FAA awards $488M ATLAS ChBA legacy application modernization IDIQ to Deloitte",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQazlVUDM5UzY2R29WUmJkVXdkbkQxYWN6OXRQS2ViNDZqNmJCaE5EYXRabHBCaDItSDNPNkI0dHZJeXpKSmFoSzBqV1dpaFJEMXkxS0VhR1RXMTZPejFQNmZUcEQ2a1ZURlIwMV83Nkk5ZzY1cklLSHlON0xselBRcmoxVlFoSk9BeVZ2WDR4OFJZY0dWSDVCcUxldkEyVGYwb0w0?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "82f731b6f581",
-      "story": "82f731b6f581",
-      "podcast": false,
-      "date": "2026-11-04T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "Blood banks among victims of European cyber attacks",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWkNKX1lGNE9nRk1DeU54dkRmQVNoMUFRekp4Y1BlRWV0WnJWNGRmTW5jOXFnSXRUa1JobkpQcDltWTN2ZDVwX2E0QVNuclVncTA0d2ZUa3BmU1RXVUlYVnRLZ3ZrbTViNnZvUl9jOUZMaGtGSllkd3ZheG85OGRMOEtxNldxZ1o5M2F5ZXBpZ1pjTDZJVGJ0dXVIQkh3SnAyZnc0MVcyV3JPLTQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -273,6 +225,22 @@
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "b9681ba7fa21",
+      "story": "3cc11d21e7c3",
+      "podcast": false,
+      "date": "2026-11-03T08:00:00+00:00",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "European supermarkets rush to patch vulnerabilities after region-wide fridge hack",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVkQ0YkpOVC13OThlbVFndzBBbUF0S2xvYmdSbzQ0VWY4Q21nRUlFQkh6YTdqNnVEbmNoVEJoQmdIS3ZjM0RMRHVZZzN1SWdUekROY2RqaUdScDlkSHd5dXZGeWFnV19RV0hZb1pZVFROQW1meDBqZXdMZUc5UzJYQjd1VEgwd2dCWTNMVlVIYW94NHRhZXdwWmh1RDhJVkNTLS1RREJHMjZUbWpGNDMyX2UwWmRPdUhHQ0V3dXY0akxpTDVzMVE?oc=5",
+      "context": "",
+      "modules": [
+        "Vulnerability Management"
       ],
       "full_text": ""
     }

@@ -1,8 +1,8 @@
 {
   "vendor": "Accenture",
-  "generated": "2026-11-30 05:40 PHT",
-  "timestamp": "2026-11-29T21:45:27.302347+00:00",
-  "article_count": 16,
+  "generated": "2026-11-30 11:21 PHT",
+  "timestamp": "2026-11-30T03:25:15.447083+00:00",
+  "article_count": 19,
   "articles": [
     {
       "id": "ec3c1023a19e",
@@ -21,18 +21,34 @@
       "full_text": ""
     },
     {
-      "id": "6bc6abdef8ea",
-      "story": "6bc6abdef8ea",
+      "id": "9aa34ca8f9b5",
+      "story": "9aa34ca8f9b5",
       "podcast": false,
-      "date": "2026-11-25T18:11:21+00:00",
-      "category": "Policy, Legal & Compliance",
+      "date": "2026-11-25T14:26:00+00:00",
+      "category": "General Security News",
       "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture (ACN) Gets A Fresh Industry Nod In Cyber Risk And Compliance",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0R0ZHotTVVhOGZESFlhVm1IVThhUXJJYks1TFF3ZmhUc2U2cWlLdzJEVlJWSmRIRUJERGY4M3l2Vm8zNzRfajU4UHBGUFJwVl9vUjg0cGhzUEEzRENiWGVHV3hzNjQ3bmF4SzN1WGdhVlMyNFpvdnF0WGRpeVEwc2J2SFcwcXBxSV8xaUhqVTRwX2dTNzFLdk5PdGJtN1JJSFNtTHFjQ01WMkd6WGlYMU9ZYmJBYlROTTFQU3N6ZEEtM2vSAcgBQVVfeXFMTXdpRm50OWd3OFpLejZURkJIM3c5d3dlazlzQlc3Z2pPR1lpc19oUEREaDFiQm1sUGZMbVJEMjd0UGtKcXVOZlQ3T0ROTHZ4TkUzTm55b1hkWlI0cWNOYUZYXzRQbllRODJrX19HRmljUjZhcElyTEdqRlY3bEZDOFVZNEF2LWg0Tm1zMDNHSDNtcWFjYV9iTzNYeFpXNC1GcFc4Wlp3bS04eF9lV09EZFBwWmc4QVpJNGJheUVIU3lUeTlmT0RKeG0?oc=5",
+      "source": "Google News: Deloitte",
+      "title": "Global Risk Advisory Services Market Report 2026 | Capitalize on 11.2% CAGR to $151.31 Billion by 2030 as Accenture, Deloitte, KPMG and Aon Accelerate Cyber Risk Innovation",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZFFnZXhnMF91LTVXcVd1MksxTkVBaU5sWmdmeURPRFFsMGVfTk5OeWpTZlBRemF3Sl9IRVZwbEN4TUFwS2gxVzJSeU14bm50WV9qSUNDSkRNNWJibUVpbFRheWFrUVZIcFpVb2RpSl9YZ2swUnlGUXFCdl81c2ZqMTAxcFhMRDFtTWtOaDJB?oc=5",
       "context": "",
       "modules": [
-        "Compliance Management"
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "16da14e971be",
+      "story": "16da14e971be",
+      "podcast": false,
+      "date": "2026-11-25T11:38:54+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture-Google Gemini Agents Target 1,000 FDEs [2026]",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWHNFWkJfamNFcWJzVnJkVGlOSFVXb2IyNE1pRnFOSlVIVmlrVWJYdWdPc0tKbDJ3UllUQ3NzVTVpVEJDZ3dsb0VzSjRkVkhzM0RKV3BNbFVYVllxaDdxWFp0NFNQLU5kMjZaTVRjd2JVVXF0VVdrU3NJWUxveUVMUWp3?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
       ],
       "full_text": ""
     },
@@ -213,6 +229,22 @@
       "full_text": ""
     },
     {
+      "id": "8ee7084e288e",
+      "story": "8ee7084e288e",
+      "podcast": false,
+      "date": "2026-11-03T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture beats out 4 to win $988M ONEFM Core Financial Management Solution and Services BPA",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeDRYcWU2eHpwVUhBanU3M2lzVG0tRTNZUXNDSTVya08tdVg5cTBhSG5sakdGRnZwRTBHU3RWZFp2TU02RE91UFlIZmpCd0dRTjBaT1kzVDh0ZmhIRTNzV3U5NjlMaDl1WHduNzFrOTJqaXI2V1VfNnNRdmdKNDJfME9OSF90XzBURkV5a0wtdnlXWmtVYW5kYXJDVTFHMmJBS1Rmb1RXUjl0QjAtM2ZxczZzcC1JaWM?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "bfa9f895f619",
       "story": "bfa9f895f619",
       "podcast": false,
@@ -257,6 +289,22 @@
       "context": "",
       "modules": [
         "AI Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "e4a6415cca63",
+      "story": "e4a6415cca63",
+      "podcast": false,
+      "date": "2026-11-01T07:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Post-quantum cybersecurity: Quantropi experts suggest new directions for enterprises and organizations in Vietnam",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV0Y3eTQzOEtCVEVPUl8xOEZ3ZjJ1ME9ZdmU5TkVUMFpybTJBbGZIRzZheE9zRURSZ1Q4SjFPWDhOZWp2clBUSTA3SmhiRnhqbUlUeHpMUWl3NGc0VFVyQ0t6V0NNNHZ3X1dSczdYdzVEMG5TSDdOdm5wVEhmSnNYVkZaVUYzSHphMEUwRU1JS0xSLXFJZW1WUzdodjVvNkd0QUc4LXpwZ2JHUjdudW1lWGp1NWNhZnpTNlRUd292ZWE0LUd3cXV1bkZISHVsZmJJSVZmQ1NaMA?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
       ],
       "full_text": ""
     }

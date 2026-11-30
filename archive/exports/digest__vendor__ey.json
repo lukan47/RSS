@@ -1,8 +1,8 @@
 {
   "vendor": "EY",
-  "generated": "2026-11-30 05:40 PHT",
-  "timestamp": "2026-11-29T21:45:27.535751+00:00",
-  "article_count": 22,
+  "generated": "2026-11-30 11:21 PHT",
+  "timestamp": "2026-11-30T03:25:15.611225+00:00",
+  "article_count": 20,
   "articles": [
     {
       "id": "e16ed5e64a9c",
@@ -21,54 +21,6 @@
       "full_text": ""
     },
     {
-      "id": "f65eae7b9196",
-      "story": "f65eae7b9196",
-      "podcast": false,
-      "date": "2026-11-29T03:06:19+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "AASB S2 benchmarking December 2025 \u2013 June 2026 year end reporters",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMkxsazY3ajJvbWlMWnN0RVRpT1hJSUw5aTV6SmVLTW9RUFhGVW1MUERFS08zRHBDQVpsVHhua3ZhNG9odVl1OThBbktXUjg5aWpDOW5kcHpwMXU5MjhMZWF0VlpMV1hoX2NBdmNpTjdVbEFiZVdKQTAzc2t1WXROREY1VlJFc1Fkd0dmX1hiTzNMa2FIQUFjUlFKTDdqR1BiaUpQbzVZcU5rYWxuUHNjSUctWUx2T1RTRVJjdFRNZXB5MmtsNExvUHZmbjFjckFnaXFRZllMaTE?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "14e5894f7b2f",
-      "story": "14e5894f7b2f",
-      "podcast": false,
-      "date": "2026-11-29T01:05:54+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "How retail will need to adapt for different agentic futures",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcDVTLVNRX1FoSkhBbi1OQ21SYnJycnBqT2ExSmRLdXhyRk9rdi1ZOUpQR3RhcTlPUDVNM19qZkthUC04N0tnRTZhdHJVNjdCdlFtTk5CZHp4THBpZEhkNVBPQTRQSThKMTR5eXhtSmI5VVhSTF9odUlDNVZEQzREM3JyUWtOcms3UFFBR3ctam5lLTVLUFlYWlB3MThtV25HeGc?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "9bd1c503bc50",
-      "story": "8f9a55d92343",
-      "podcast": false,
-      "date": "2026-11-28T20:27:01+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "EY at RiskMinds 2026 | EY - Global",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmdWxSY3RrLUxOYkZhc0Vrd0NkSWZ1dlRpbnpJNW9sQklWMWxVTnBKWk5zRDY1Wl91eG0xRy1QNEtwQ0wycV81TkhB?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "db7461c70759",
       "story": "db7461c70759",
       "podcast": false,
@@ -78,22 +30,6 @@
       "source": "Google News: EY",
       "title": "Case study: Talcott retail annuity transformation",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDhkZTRwOVE3NXNhd3YwYzJyN0hLalM5clF2bVpnbUdyeXFRWFQwMEplUTMtVWtPeE1ZTXJSYnJhNzBjRXhvSDAtYml2U09FOXhNTnJOMkVuRnBuNzYzM0lZMzlDLUdJX0hGU3BzLTlRaEplai1Ra1g0YjVrX0RCMHdEV1dNMXJ6cGNrTTNLOXh2Ql9zOWJsODh0WElTV0VRb0V0MlplSVBDNm84eFE?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "de7a27a390bd",
-      "story": "de7a27a390bd",
-      "podcast": false,
-      "date": "2026-11-27T22:07:48+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "Why sustained momentum drives PE value creation",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU3J3V3lDVGlPZnNTVHB0ckx0UHlQcWVwYVFzZXRveDVWdUVBenllZ3RiQ3ZVTTFCS09RRS11c2Q0eDZLVnVhMFJFUlMzeUJDMHREbVJ3ZjFSbmRUVExFWmpoQXpkQXBOcUV4THRGbHlGcHBvalZHbkxWbW9fRTVGWDZhY0V0d2dxam56N3paa2lqa3MxdmlobDlCZDM?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -133,22 +69,6 @@
       "full_text": ""
     },
     {
-      "id": "5a8264d2def3",
-      "story": "5a8264d2def3",
-      "podcast": false,
-      "date": "2026-11-25T23:28:06+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "Beyond vendor due diligence: building operational resilience across supply chains | EY - US",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHVTd0lnQlJpRHhjd29WZGVod2gycVV0dEg0Q19HeGZ5aFFaVTdGUkJzbkRRRktLYWdDOHc2X0Z3V0k3RWg2MDNxSDVhYml2aDVHSXFvM3pKeDRzQUN5b3kxenFKLXFKeXdETU42ZGZQUWluc0NINHRPV3Y3VDhlR01rQUFiYkV1XzlKcDFZcHRDQVQ5Ylh4UkRkYnAyV2xIT2t1MllRWmQ0clFjb1E?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "015bab70a03c",
       "story": "015bab70a03c",
       "podcast": false,
@@ -158,6 +78,22 @@
       "source": "Google News: EY",
       "title": "Tax and technology, in sync: connected ecosystems",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DSXpGY2tnRzZPREMzNklFWnlBdE4xbVVQM01SdDlFejZ5SHMtZjVyS0VaS3dTcldWQmg1M1pKd2ZqRFByaEhwSm5UNElXM1c1T0Y2eElocUdvNnhtb2xxcQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "ce458fd79bd7",
+      "story": "ce458fd79bd7",
+      "podcast": false,
+      "date": "2026-11-25T15:29:18+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "Building supply chain resilience ahead of the BMA deadline",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY203d3MwVkFTQnR3aUc1TUtidml1N2ZTQlJCNHh5V1o2R1FRQndCN2ktQVF5WDR0bkRxSE9tVzdQSkkxR1MxVmg4M2FscEwxak9zemVwZ0xuX2RXWDBLM2FaREJRRXV6SXRPSmFhVFhpVmpXaS1mOUtCanZDOFpnWFVoemxuQ1BGWUxLYjZn?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -181,6 +117,22 @@
       "full_text": ""
     },
     {
+      "id": "9207e990ff89",
+      "story": "9207e990ff89",
+      "podcast": false,
+      "date": "2026-11-24T18:27:59+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "CSA calls for real-time communication platform to strengthen Ghana\u2019s digital finance security",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUXZac2h4cGUwb0VrZXVJeVM1U0hMQzFRakxLWncyOTJaMHI3SVBHZGxmdGlwMnJKNnZDMzBRbkMwXzU1RnE5cVk0Z1VzaGpBdHc1LUhtTlJQSDBhUi1LTDhxNTNIa2Ntb0NGamY1aHpDdHpHSGtGcURaUTFGcXVvX0pOSzF4LWIxeE9nRnByQnBIdE9ZRkVsc1NoT2ZBc1NhaU4ySXdlS2hyTmtPWElYOFItdGJGRURjejVpOEJn?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "34987a5e0c41",
       "story": "34987a5e0c41",
       "podcast": false,
@@ -193,6 +145,22 @@
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "142898ffe3f9",
+      "story": "142898ffe3f9",
+      "podcast": false,
+      "date": "2026-11-21T06:29:33+00:00",
+      "category": "Product & Roadmap",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "EY India Unveils AI Agents For Finance, Cybersecurity And Autonomous Supply Chain Solutions",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZjByeDE1eG1JMUZiVlR5emhJQjhPRV9zQTFHWUxxc0tKakdENFBmT0h3QjV0RVAzeXhNQ2VLQmc4VTBfY2xfSmZDZmNVTmZnRU9qQmk2cGoxMEFoNjNvRUc3NktNdE5OTXNjXzVvbTNyTGhJTURveHVVZWpqZjNmbXFNVmtmV0RKNjI1dk5FWUtBYjhqeTNqOWJNNktDQXFCdUlKRUY0NWFBOXRHbFBMVlRMMjJJVFZfMUFXdHZBVzUtcWsyMDkxeUNMYll3ZUk?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
       ],
       "full_text": ""
     },

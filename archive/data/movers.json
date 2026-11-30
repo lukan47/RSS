@@ -40,10 +40,10 @@
  },
  {
   "group": "File Security",
-  "current": 40,
+  "current": 41,
   "expected": 19.67,
-  "delta": 1.0338983050847461,
-  "z": 2.35,
+  "delta": 1.0847457627118646,
+  "z": 2.46,
   "status": "Spike",
   "by": "module",
   "from": "2026-11-24",

@@ -1,8 +1,8 @@
 {
   "vendor": "Microsoft Security",
-  "generated": "2026-11-30 05:40 PHT",
-  "timestamp": "2026-11-29T21:45:27.687032+00:00",
-  "article_count": 33,
+  "generated": "2026-11-30 11:21 PHT",
+  "timestamp": "2026-11-30T03:25:15.724018+00:00",
+  "article_count": 31,
   "articles": [
     {
       "id": "d4d26b381923",
@@ -191,22 +191,6 @@
         "Threat Intelligence"
       ],
       "full_text": "We\u2019re honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Security Information and Event Management (SIEM).\n\nAs security environments grow more complex and attackers move faster, organizations need more than the ability to collect and analyze data. They need comprehensive visibility, context to understand what is happening, and the ability to act before an attack causes further damage.\n\nExplore Microsoft Sentinel SIEM capabilities\n\nComprehensive SIEM across the digital estate\n\nMicrosoft Sentinel is our cloud-native SIEM, bringing together security data, advanced analytics, automation, and threat intelligence to help organizations protect their digital estate.\n\nWith more than 500 connectors across Microsoft and third-party solutions, Microsoft Sentinel brings together signals from across complex, multicloud environments. Its rich library of out-of-the-box detections, informed by Microsoft\u2019s threat intelligence and organizational context, helps defenders identify sophisticated threats without building every detection from scratch.\n\nMicrosoft Sentinel supports the core capabilities security teams depend on, from scalable security data management and advanced detection to threat hunting, investigation, and response. The Microsoft Sentinel data lake centralizes historical and real-time security data across platforms and clouds for cost-effective retention and advanced analytics at scale. Security operations center (SOC) optimization and cost management help teams improve coverage, identify detection gaps, and make informed decisions about the data they collect and retain.\n\nReimagining security operations for the agentic era\n\nOn September 23, 2026, Microsoft introduced the Integrated Security Operations Center (ISOC) in Microsoft Defender, reimagining security operations for the agentic era. As threats grow more sophisticated and security environments more complex, traditional approaches built on disconnected tools and workflows can no longer keep pace. ISOC brings security operations and threat protection together, creating a unified foundation where people and AI agents can see, understand, and act across the environment.\n\nThrough deep integration with Microsoft Sentinel, ISOC combines the full breadth of SIEM capabilities with extended detection and response (XDR), threat intelligence, posture management, and response. By connecting signals from Microsoft and third-party environments with rich security context and coordinated action, ISOC enables security teams to move beyond fragmented investigations toward faster, more proactive protection. Rather than operating as separate tools, the security stack works as one system, providing the foundation for agentic security.\n\nAttack disruption demonstrates what this integrated approach makes possible. Microsoft Defender correlates signals across Microsoft and third-party environments with threat intelligence to identify high-confidence attacks in progress and automatically contain compromised users and devices before threats spread. This includes ransomware, business email compromise, and adversary-in-the-middle attacks. Across customers, ransomware attacks are disrupted in just 30 seconds on average.\n\nTogether, these capabilities demonstrate how Microsoft is moving security operations beyond detection and response toward an integrated, agentic approach that helps organizations anticipate, investigate, and stop threats faster.\n\nA shared foundation for people and agents\n\nAI is becoming part of how security teams work every day. Microsoft Sentinel combines advanced analytics, machine learning, and automation to help analysts use natural language to hunt for threats, generate response playbooks, support alert triage, analyze complex signals, and accelerate investigations. These capabilities reduce manual work and give defenders more time to focus on the threats and decisions that matter most.\n\nBy enabling SIEM and native protection to operate as one system, ISOC gives people and AI agents a shared foundation to see, understand, and act across the environment. Agents bring speed and scale to continuous security operations, while people provide expertise, judgment, and accountability.\n\nTogether, they can move beyond traditional, linear workflows toward continuous detection, investigation, and attack disruption. As agents take on more security operations workflows, comprehensive data, and rich context, the ability to act becomes even more important to helping organizations stop threats faster and deliver better security outcomes.\n\nLooking ahead\n\nThe future of SIEM is about more than managing security data. It\u2019s about ensuring your SIEM is a core building block of the agentic SOC, bringing together security data, intelligence, AI, and native protection so people and agents can understand threats sooner, act faster, and stop attacks before they spread.\n\nWe\u2019ll continue investing in the comprehensive SIEM capabilities customers rely on while advancing integrated, agentic security operations in Microsoft Defender. We\u2019re grateful for the Gartner recognition and for the customers, partners, and security community whose feedback continues to shape Microsoft Sentinel.\n\nLearn more\n\nExplore Microsoft Sentinel.\n\nLearn about the Integrated Security Operations Center in Microsoft Defender.\n\nTo learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.\n\nThe post Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for SIEM appeared first on Microsoft Security Blog."
-    },
-    {
-      "id": "9aeb88c5d87a",
-      "story": "addcb70f131f",
-      "podcast": false,
-      "date": "2026-11-20T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Microsoft Security",
-      "source": "Google News: Deloitte",
-      "title": "Six Romanian companies included in Deloitte Technology Fast 50 Central Europe list",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVVVZQUxPTzJhSF9FX3FYQTJ6ZjZxOV9nUUVZalpjWXdEMUVGc1h1Q3dmb0k3QS1FY25fUGF6ckZqNWw2S3cwdzY3dnBxaW9qRWF5eVo4dENyNGY0UFV1MlhfaFV5TUxTSTRSeFh3bUZYUVpVZTBKSHBQZklMcUtKb0l5dm85N2Z6QWR1Z21wWkVpN2V0emFsYW9NU194ODZjNmc?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
     },
     {
       "id": "97fac7e0cfb7",
@@ -417,22 +401,6 @@
         "Vulnerability Management"
       ],
       "full_text": "N-able has released a critical N-central hotfix that temporarily disables the platform's built-in remote control, after researcher Sean Bales published 33 alleged zero-days with proof-of-concept (PoC) code.\n\nN-able detailed N-central 2026.4 Hotfix 2, build 2026.4.1.26, in its November 10 release notes, describing the update as a critical security release for its remote monitoring and management (RMM) platform.\n\nThe Able2Shell disclosure, published November 9, described four exploit chains that Bales said ended in code execution on an N-central server, two of them with root privileges and one he called credential-free. He said he tested the flaws on a pre-release build and that most if not all should work on earlier versions, including the current release.\n\nHotfix Covers Seven CVEs and Disables Remote Control\n\nN-able took hosted N-central offline on November 9 as a precaution and told on-premises customers to keep their servers offline until they were updated.\n\nHotfix 2 addresses seven CVEs covering XML external entity (XXE) flaws, Object-Graph Navigation Language (OGNL) injection, privilege escalation, stored cross-site scripting, server-side request forgery and remote code execution through path traversal.\n\nThe seven records are CVE-2026-125883, CVE-2026-125878, CVE-2026-125879, CVE-2026-125880, CVE-2026-125881, CVE-2026-125882 and CVE-2026-91000. CVE-2026-125882 credits Nate Fair of Sprocket Security.\n\nRemote control will be re-enabled in a future fix, according to the release notes, which also tell customers to update agents and probes after upgrading. N-able told Infosecurity that hosted environments have been upgraded and are back online.\n\nN-able said the release addresses \"the most critical November 9 vulnerabilities\" and that a follow-up hotfix will bring further security updates.\n\nRead more on N-central: N-able Releases Hotfix for Critical Remote Code Execution Vulnerability\n\nN-able Disputes Disclosure as Exploitation Attempts Emerge\n\nN-able said it was seeing scanning activity linked to the published PoC code.\n\nSecurity firm WatchTowr saw exploitation attempts against its N-central honeypots overnight after the disclosure, according to an advisory updated November 10 by Beazley Security, the cybersecurity arm of insurer Beazley. The systems were decoys, not customer environments.\n\nN-able said claims that it had ignored responsible disclosure from Bales were inaccurate, and that the vulnerabilities published on November 9 had not been disclosed through its established reporting channels.\n\nSpeaking to Infosecurity, Bales confirmed that N-able's account was accurate and that he had not disclosed any of the vulnerabilities to the company, adding that he believed the claim N-able had ignored him came from an outdated README he has since changed. He argued that publishing \"makes vendors safer by forcing them to fix problems as fast as possible.\"\n\nN-able president and CEO John Pagliuca took the opposite view, arguing that \"publishing exploit code before customers have had the chance to act doesn't make anyone safer. It hands attackers a head start,\" he told Infosecurity.\n\nNeither the release notes nor N-able's statement say how the seven CVEs map to the 33 Able2Shell issues, and PoC code for all 33 remains public."
-    },
-    {
-      "id": "93665472388a",
-      "story": "93665472388a",
-      "podcast": false,
-      "date": "2026-11-11T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Microsoft Security",
-      "source": "Google News: EY",
-      "title": "Global Private Equity Operating Partner and Value Creation Study",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
     },
     {
       "id": "c2144bee8896",

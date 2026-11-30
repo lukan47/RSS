@@ -1,8 +1,8 @@
 {
   "vendor": "PwC",
-  "generated": "2026-11-30 05:40 PHT",
-  "timestamp": "2026-11-29T21:45:27.755506+00:00",
-  "article_count": 23,
+  "generated": "2026-11-30 11:21 PHT",
+  "timestamp": "2026-11-30T03:25:15.774638+00:00",
+  "article_count": 24,
   "articles": [
     {
       "id": "85d9d8327177",
@@ -17,38 +17,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "98253836d026",
-      "story": "f22572d1945b",
-      "podcast": false,
-      "date": "2026-11-29T07:51:06+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "2027 Africa Digital Trust Insights",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHl4RjRvZ1RIa3BFLWlHZkFYNFhoVUNtSEo2Slp4ZGtfUXN1SUdQRzVVNEZLY21aYXlCR2I1TldPdFNQUUp0NGZsV2Jnc0NSRG52b2dvTEo5cGk2am0waGNzcWhPUEJCcHZwNVJZTUNoVXhXMDRDVnB2N0tJMjJoeEt4VQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "1bbeed3349f1",
-      "story": "1bbeed3349f1",
-      "podcast": false,
-      "date": "2026-11-28T18:21:56+00:00",
-      "category": "Product & Roadmap",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "UK Cyber Insurance Market Expands as Competition and Systemic Risks Grow",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3ZhWVhCSzZUUktfTkxobkpFSGdjX0poUHRrbHNUbWcxNWp6MU1oakJjQVdMZ2oxeVlaU3hneWs4OUZ6Mk00c0N0LWtKQWF6NmpHbEpGdy1UeVlpVnV3UzFfdndBdWk2R1p6U3NFeVI2aFJoZllLNFNEbVpnVlc3bjU3azA?oc=5",
-      "context": "",
-      "modules": [
-        "Cyber Risk Quantification"
       ],
       "full_text": ""
     },
@@ -85,15 +53,15 @@
       "full_text": ""
     },
     {
-      "id": "a641890f73a7",
-      "story": "a641890f73a7",
+      "id": "d9d61e38107d",
+      "story": "f22572d1945b",
       "podcast": false,
-      "date": "2026-11-26T22:24:07+00:00",
-      "category": "Business & Industry News",
+      "date": "2026-11-25T13:09:51+00:00",
+      "category": "General Security News",
       "vendor": "PwC",
       "source": "Google News: PwC",
-      "title": "Women in Tech Excellence Awards 2026: All the winners",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2ZTWmNTZ2JjdU1PZm04eEs5SEtMcXlZeWFUdTkwNFlHLWZ5OXpGLTNYeTdUT3JjUEJSdnNxTU9KUlcyNDYyZ2hnVkExSWJKRnpSN3JDQm91bTFsQTJ3SzVaZ3JfbVpRQjZPeTAwQm81dkcxRlV1U3VpMmdCNHhQQUZqRTZOckUyaUVr?oc=5",
+      "title": "2027 Africa Digital Trust Insights Survey",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kU2pjR1VWekxjUms0Y3FCRmlKQ2ZueW5VWG4zcnFhQWMzM1haVVoxZXlEYWkxYmI2MF9mUmR5aUk4d182ZlZtWFlTWm5Ub3Z4cUpRNzQzYzNZa1F3aC1UYWI0cFd6bjZMeWtJN29zcWhqbmhn?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -126,6 +94,22 @@
       "source": "Google News: PwC",
       "title": "Sixty percent Romanian organizations to increase their cybersecurity budget",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUDdkbFVENXdxSkROYkYwTS1Bek1rTWRPTFZHdEFsZGh2WVgwZzA2MWYyUEZjc3RUNGxYZWVSZ0RMZEd3YVNvaEI5dXB3VW9XVUhuSkRncVlMT2ttRmhYZHV1OG8yaG5tX2VDN3EzdGh5b1A1MGlkRXRSZUlzZXNOb1NubW9ObzBSdlZURktrUTNoOWFEVS1DRS1jZXTSAaIBQVVfeXFMTnVqWlEyWFNPYkFtODhMd1JDdFAxWUUxMkFpUkNIMkVvMmk5Y21LX21WS0lnS1BrSXFFeXAwOXJsS3V2UGxmY0pOcTh2dFNwc0NBajVKRzRydGNHdHMwNU5TSHp3Y2wtSnpoREEyQW5SbDhIMWtzam1LdGIxSk1nUUQtd2xyTi0wcW5SYTYyeTU2dmI5VjZuQi1Cbzd2Y21EMEVB?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "4633565b9819",
+      "story": "4633565b9819",
+      "podcast": false,
+      "date": "2026-11-20T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "AI could open wallets where ERP upgrade pitches can't, says PwC",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYTA3c2dkbWw2bXZVZnZibE52TU5hTnZZekp6U0FBUkduZHctWVVPLW9yWWxjajJrc0ZrSUVDbkZBYlZVMm9LNnhFd1B1dXU3UGlnbjFlMnE3UkFfYVNUMk82dTJINGlPRVBUT1NDcWR6MDZsdW90WUZfcExWUUdNdERudnFWTUdtdVp2b1kxZkNYLVlkbkxYX3ltdEl4b19oNUtnOWR1LWgyYW5Rc3pQSjJ5Y0d5TWtQUkE?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -277,6 +261,22 @@
       "full_text": ""
     },
     {
+      "id": "0694e8b8e33c",
+      "story": "0694e8b8e33c",
+      "podcast": false,
+      "date": "2026-11-09T08:00:00+00:00",
+      "category": "Policy, Legal & Compliance",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Dems point to CISA staffing, AI security and other cyber priorities",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDFkYlA4eFcxR1V3SnNXWEY3YnNEMDlRb0NZWGdTVENVYnNIcExzYTNFSmlkcnBxeUJQb3RObnVBcTJacEpMSVY3dmp4OHhlSGVCOVktcmF1ckNCUGFqNmQ5SWJXeDJxUm0zLU92TEhvU3J2azdXdzN5bGFWYlVHelFWemdPaE1xQkN2c0NoMjZwU1JmbG9hZ3d1Rm14bUk2ZHllQkVGcjRpTHQ4d0x6U3A4U0lfaHVrdHRiUQ?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "39fa55c6152c",
       "story": "39fa55c6152c",
       "podcast": false,
@@ -299,7 +299,7 @@
       "date": "2026-11-05T08:00:00+00:00",
       "category": "Product & Roadmap",
       "vendor": "PwC",
-      "source": "Google News: PwC",
+      "source": "Google News: Accenture",
       "title": "PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5",
       "context": "",
@@ -366,6 +366,22 @@
       "source": "Google News: PwC",
       "title": "PwC launches new AI cybersecurity managed service for the mid-market",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaEJXTE9xek9NVENTNkVHX3hTd2ZBTFFsSHg4YmNONlpOZTRNSEl2a1FhS3N3ejZhTDJXREZaTHFsSEJ1YjhaaXZBSGtvNUJPVW5FVEVIb1Brd21PMFpGTTVWSncxM1lMUHMyeDhmVDItQjZYTjV1TGxoemNjSEtSeHJlMGZvVkZKQWEtMV9URVJUNWJBZ1RxXzBmWVQ2SU94NkpjcWJ0ZVh5NHVBVmtv0gG0AUFVX3lxTE0wTWZpMHVhTnFZcmV1cWxJdktVV3lxaTNHek5mZVlJRGZWQU5ieVRlcGlBaHFLLUhiMm1BUzdtYi02REZEUFhXTDNhZHR1WDNHeGdwYmtKQUhKX29acm1pNEhWbGpTQS1OM3dPeklSTW4xdUttWnNLNzVJUXdWbV9vRHp2Wk1GdXA4c0FobmdtMUVhdk1Mb1p6cDFlM3NWblptZmdoNUZUalVUWWxNQWlfdFhnOA?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "e1f7c973de6c",
+      "story": "e1f7c973de6c",
+      "podcast": false,
+      "date": "2026-11-03T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "PwC Thailand: Data centre set to power Thailand\u2019s digital economy, balanced resource management key to growth",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWmNHNDQ1VzdfY3FGQ2pIRG9pM2RDcF9raFZMQ2xEOGU1c2pWajlIdjU5OTlHWkpCR3JCdkxVMGhPT013VXZXY3lRc2VLNGloNHNfalJ1ZDNiYWtCWkVUT1R4Nm9SbTRMS2Z3SndkQldVSU1JNkVtdWNsczVfb3NtTmxtbE8zTXFoc2Q0elAtVQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
