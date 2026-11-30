@@ -1,150 +1,22 @@
 {
   "vendor": "Optiv",
-  "generated": "2026-11-30 11:21 PHT",
-  "timestamp": "2026-11-30T03:25:15.743913+00:00",
-  "article_count": 11,
+  "generated": "2026-12-01 02:58 PHT",
+  "timestamp": "2026-11-30T19:01:58.308804+00:00",
+  "article_count": 2,
   "articles": [
     {
-      "id": "92aa0a474736",
-      "story": "92aa0a474736",
+      "id": "7cb311700ded",
+      "story": "7cb311700ded",
       "podcast": false,
-      "date": "2026-11-26T12:40:26+00:00",
+      "date": "2026-11-30T13:36:00+00:00",
       "category": "General Security News",
       "vendor": "Optiv",
       "source": "Google News: Optiv",
-      "title": "Cisco, OpenAI Launch Shirudo for AI-Driven Cyber Defense",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kYXVCZ2lZUnlJS19tZWFfbVA1dld4czZMVVl2Xy0xVUlKaW1uQkNIWUt3ejJtMFVGV1puM3FHM2R4dmhfVFl4UFR4VXdZTjFjMHdlZG41SVZDZm9DZ3hQZ1lLOUhxWktEci1GaU5zMXNaT0VRTGFJX01pWXo?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "5c4ce5b42699",
-      "story": "915ed77aeec4",
-      "podcast": false,
-      "date": "2026-11-26T07:35:19+00:00",
-      "category": "General Security News",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Top 10 Best Penetration Testing Companies in 2026 [Ranked & Scored]",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OU2pyTEN0V25jbWRkYWp0Q0FzWV9fYkI0RFlTZnF0THBkN2t3Szlma1VkXzB3SU9OcV8xay0xcTljakdCcmFSbDNfLUxYOW16V1hxOGpXdThLR243Tlc5Z1JTQXhxVlczN2ZzM0FGZnZlVUFPeU85TNIBeEFVX3lxTE1OU2pyTEN0V25jbWRkYWp0Q0FzWV9fYkI0RFlTZnF0THBkN2t3Szlma1VkXzB3SU9OcV8xay0xcTljakdCcmFSbDNfLUxYOW16V1hxOGpXdThLR243Tlc5Z1JTQXhxVlczN2ZzM0FGZnZlVUFPeU85TA?oc=5",
+      "title": "Optiv Consulting [Formerly Part of Optiv Security] Is Now Vobis ARC - A Business Focused On the Intersection of AI Advisory, Risk & Governance, and Cybersecurity",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQVFJrdnZjR0JhaEpkNTMzV0k2aGExaF9FVU5TaGdzM2ZYbUQ5SUstdjcyb0JXdVViMXJkYnRNM0N1SFZSSWd3UVFwV1haSWNMbDZXeXNzSFZUbmtmZkVYX3VuTmc2OFpmak44T2xZN1hScjhiNFBXUFFTU0pHcVhSMFNNRENkMTZYWUg2cklpckNBdnBnYU9wblFqcWlnZE1qenpGSV8xRXJVbW5hYXdneWNiYkpocGJ4dE1yT2x3OU1JOW1SMV9lNnR4dWhxTUFySWtFNHB4Qk5ISmEtcWV4U25TT1JZRGVIOXIydzBZOTFQZmxJS0xqRmxtMHJnNmlnRVZEaEVHdjZsQ0J0alZkODh0NE53UlhNNG8zT2Rhb1JiU0ItNWdPRkpKcEd2TWxnUGxyUUhR?oc=5",
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "5751a2cd737e",
-      "story": "5751a2cd737e",
-      "podcast": false,
-      "date": "2026-11-25T16:24:56+00:00",
-      "category": "General Security News",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "SVCI - Cybersecurity\u2019s Practitioner Angel Syndicate",
-      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBRZUFHeVJSQTQzc2o1MDFoOTVudnZRb1o2eEx2MWxmS3hlXzJKQ1JuUXpvTlQxODNqRlhJMA?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "e91991c04979",
-      "story": "e91991c04979",
-      "podcast": false,
-      "date": "2026-11-25T03:33:17+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Vinay Bhat Appointed Vice President Finance at Optiv Consulting",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2VDU1JXcWpDdDZZYmRVTy0wWWRtX2I5MmljSEJhaDhwMkJLdGlzOGxaUzV5eXk0ZjJ4NGFLN3lPbi13OEJOdVZaY25zRHRpQWUxYXdwUkZUd2F3eXBsNExJWl9Ea0J3c0ROckJRZVVxNkJySXZnMHhGUHFjV3llZG1mMmI1SWI3VU9V?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "a48007c2b6d7",
-      "story": "a48007c2b6d7",
-      "podcast": false,
-      "date": "2026-11-24T12:59:30+00:00",
-      "category": "General Security News",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Live Webinar | Mission-Ready Cyber Resilience: Modernizing Public Sector Security Operations with Optiv and Google Cloud",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaTVKaksxNl8xT3FwOVdDSTdDMG12b3pQNzBXQm5tZ19SUGpFMVRzSm9fOFFHUWo1NmZ6TTdONkVOaWlReTBsZ2RoRmZjVms4dld3bHpMaWNUQW1pYjdoNF9CcTZldkRBZkNwcnA5Q3NhTXI1MHpqN3NSc2ROOFFBRUxldGo2VFQ0SEJwTGpoTEZuenB5ZnhNTU1YeVlzNS1MM2J1b2tTUkZZcy1lTTUxLXRFdjkzMFQxZWc?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "560139758271",
-      "story": "560139758271",
-      "podcast": false,
-      "date": "2026-11-23T16:54:41+00:00",
-      "category": "General Security News",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "What leaders can learn from recent tech meltdowns",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQakF1ckRlVGtwV2tzcnVNaWpiSU9fV05tQWpPS215X0o3eDFjc25nUnJqR1lld0hfRGF3NWhOcy1WaFdfRU1wX2E3Z0N6bjVSZEhVMHNnU3lNNkpqOVNPa0x3c1d3UW1WNDUwRkcydXNtVHJiTkE3Q3ZBUGU2QmRudFlXSlFCeDZXb3lFdDdB?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "c4dbcb0ec90b",
-      "story": "c4dbcb0ec90b",
-      "podcast": false,
-      "date": "2026-11-19T09:43:11+00:00",
-      "category": "General Security News",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Acronis, Entanet Partner to Expand UK MSP Services",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU1VONUhjZWhrVXdKZnhrTm40RTg0cVd0N3JoLVRiRkJBQ2RfUXF3VzhCd19VM2YwQ2cwZEFjM3Y0WjduYnhzUWNQVHctMFB0NGp1MTBCTE5PRXdObXNoNUk2UjVvSXhobW5WSy0zczRQT3RJYnNPZ194UXltbmdwVmJ2UjJtVnZmSjg4ZW43Rnl4Znc?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "6bc86a7cc5a0",
-      "story": "6bc86a7cc5a0",
-      "podcast": false,
-      "date": "2026-11-19T08:00:00+00:00",
-      "category": "Product & Roadmap",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Aureon Launches Unified IT and Cybersecurity Portfolio",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUltNnhnWnJManAxRkpwcy1SLXBXMks4cGxnZFBWVk1iR0pobjNUUy12S0JXQUt2NlNHZ1d3QllDcmFRVFFkWlh0c1IyS1Bscjlna3J2WnNZVGQzVnEyVHUxVE5rY3ZLS3dfZ3BaWUJpN2pCZWxHRUZaeXJfMlFvVWpUR25yQzhtbUFVcDdncm5PamJkQ0NnQmtteHYtWjA?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "e7fca461da57",
-      "story": "e7fca461da57",
-      "podcast": false,
-      "date": "2026-11-18T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "How NWN Is Becoming \u2018The Place To Go For Cybersecurity\u2019 In The AI Threat Landscape: Execs",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5",
-      "context": "",
-      "modules": [
-        "Threat Intelligence"
       ],
       "full_text": ""
     },
@@ -161,23 +33,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "9fcc4b1a2ceb",
-      "story": "9fcc4b1a2ceb",
-      "podcast": false,
-      "date": "2026-11-12T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Optiv Unveils Expanded Exposure Management Program As Vulnerabilities Surge: Exclusive",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeDQ3TGxiWjhBU0FxYUFMRXN2Y3lnVFNMZ1Q1UmpUZC14YkljeU1YdEtlbk5lb04waWZCR0tvLThoNHpSSEs2MjRCeFByaFVFWjNsX2toWUlSU3AyVlhmNUFsdFdnZXprc1ViYUQySnpaaEtsZ2lhMkhRTHNqcklnSVZ3V0lmN29lQWNWWXVZV2x5T0xTTW55RlZtbGVLQUMwb3ExaGJsRlJ3TnhyY3VDV2VJdllMRVRRYzIyR3d4YldGdw?oc=5",
-      "context": "",
-      "modules": [
-        "Threat and Exposure Management",
-        "Vulnerability Management"
       ],
       "full_text": ""
     }

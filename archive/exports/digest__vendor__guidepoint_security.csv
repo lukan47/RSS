@@ -1,4 +1,73 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+14cebf2693d6,14cebf2693d6,2026-11-30 17:56 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,Vulnerability Management; AI Security,Article,Is Speed a Virtue?,https://www.guidepointsecurity.com/blog/is-speed-a-virtue/,"), it’s safe to say we’d rather have them discovered and disclosed by researchers as opposed to being revealed through adversary exploitation","Is Speed a Virtue?
+
+November 30, 2026
+
+Dropzone
+
+BLOG
+
+5 min.
+
+What PHP2Shell Taught Us About AI in the SOC
+
+It’s been widely discussed how AI-driven speed can impact security operations and the recent PHP2Shell disclosure shows it working in both directions at once. From discovery through validation, communication and defensive operations, AI accelerated nearly every step of the response. It also created a new set of problems for the teams doing the work. It’s helpful to take a retrospective view of events like this to inform what security leaders should expect moving forward. That sets up the question this post aims to answer: how do we embrace speed without crashing into a wall?
+
+Where AI Helped
+
+Until we can manifest a perfect world with no software vulnerabilities (a defender can dream, right?), it’s safe to say we’d rather have them discovered and disclosed by researchers as opposed to being revealed through adversary exploitation. So in this case, we’ll put the PHP vulnerability discovery in the win column for AI. It is also almost certain that AI models were leveraged in the relatively quick independent validation and confirmation of the vulnerability. Communications were prepared and information was disseminated to the community at a rapid pace – again enabled by content creation and distribution pipelines that didn’t exist before.
+
+On the defensive side, teams were able to ingest this reporting and intelligence, build detections and hunting queries and run large-scale analysis of the results far faster than the same work would have taken a year ago. In many cases, the 10+ hour lifecycle of consuming intelligence and turning and turning that into actionable hunts and detections was compressed into 1–2 hours. Even teams who don’t have dedicated threat intelligence, detection engineering and threat hunting resources were able to move faster and respond accordingly. Those are real gains being realized with the help of AI and not unique to the PHP vulnerability case study.
+
+Where AI Hurt
+
+The same speed, however, created its own challenges. As individual researchers and corporations alike began their analysis, AI-generated exploit proofs of concept flooded in. Most of them were incomplete, non-functional or limited to extremely narrow success criteria. Unverified claims of in-the-wild exploitation spread quickly, amplified by AI ingestion and dissemination loops that repeated each other’s output. The sheer volume of published information likely skewed validation efforts and the confidence weighting of the models involved. Many of the sources repeated one another, becoming an echo chamber in which a single unverified claim appeared to be confirmed many times over.
+
+Ultimately, teams spent hours separating signal from noise, burning valuable cycles on validation and communication rather than actual analysis and response. While AI for the SOC has proven impactful in tackling volume and raising fidelity, we need to apply the same principles to the lifecycle of intelligence consumption and analysis surrounding emerging threats
+
+to better enable the human teams doing the response. Speed can be a virtue, but validation, judgment and human accountability are necessary safeguards.
+
+What This Means for the SOC
+
+That principle shapes how AI should be built into daily security operations. Take alert investigation as an example, where summarization is only a surface-level approach and actual in-depth investigation is the real enabler of decisions. To conduct a full investigation, the AI SOC must draw on every source available such as SIEM, EDR, identity, cloud, email, network, CMDB and user data. It must also show its work by documenting the questions and queries, the answers and results, the actions taken and the evidence gathered before reaching a verdict.
+
+That transparency is critical to building trust in the speed. Presenting a complete and thorough investigation which can be digested in minutes frees up analysts to use their judgement more often than their query writing skills. A trustworthy AI SOC agent will also clearly surface the questions that could not be answered and ensure they don’t get swept under the rug while driving towards a verdict. In practice that might be a data source that was not accessible, a query that did not complete or a third-party enrichment that was stale. This allows analysts to decide where to spend their time and provides confidence that the conclusions they act on have been reached with clarity and reasoning.
+
+Building Trust: Speed With Discipline
+
+As usual in security, there is no easy button. The fundamentals can’t be ignored and the process matters. We recommend adopting AI within your security operations in stages. Start with preparation: know your enterprise, measure today’s performance and set realistic objectives. Move to an assistive phase where humans review investigations and you align the agents with your organizational context. From there, start implementing noise reduction and drive toward autonomous handling of benign findings and use the time saved to improve detection fidelity. Teams that reach the final phase can explore low-impact and high-confidence AI-driven response actions while humans focus on long-term posture improvement.
+
+The PHP2Shell response showed how quickly information moves in both directions and that pace will only increase. Security teams that embrace AI as an answer to the speed and volume challenges, but also build in stops for human validation, judgment and oversight, can best capture the benefits while maintaining trust in the outcome.
+
+Linkedin X-twitter Facebook
+
+Categories:
+
+Partner Perspective
+
+Related Resources
+
+View All >
+
+GRIT® Blog
+
+Keep Calm and Patch PHP2Shell
+
+October 21, 2026
+
+Read More
+
+Datasheet
+
+SOC Advisory Services
+
+December 20, 2023
+
+Download
+
+Partner Perspective
+
+Building Resilience Against the AI Security Triple Threat"
 f5369ead6ff6,f5369ead6ff6,2026-11-23 11:28 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,AI Security; Vulnerability Management,Article,Building Resilience Against the AI Security Triple Threat,https://www.guidepointsecurity.com/blog/building-resilience-against-the-ai-security-triple-threat/,"It often helps to view AI as a security triple threat, acting concurrently as an expanding attack surface, a highly scalable attack vector and a vital tool for defenders","Building Resilience Against the AI Security Triple Threat
 
 November 23, 2026

@@ -1,27 +1,9 @@
 {
   "vendor": "Juniper Networks",
-  "generated": "2026-11-30 11:21 PHT",
-  "timestamp": "2026-11-30T03:25:15.661974+00:00",
-  "article_count": 2,
+  "generated": "2026-12-01 02:58 PHT",
+  "timestamp": "2026-11-30T19:01:58.238395+00:00",
+  "article_count": 1,
   "articles": [
-    {
-      "id": "0d062563aea6",
-      "story": "0d062563aea6",
-      "podcast": false,
-      "date": "2026-11-26T13:04:06+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "Juniper Networks",
-      "source": "SecurityWeek",
-      "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-      "link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-      "context": "Juniper Networks and the US cybersecurity agency CISA this week warned that threat actors have been exploiting a critical vulnerability in Session Smart Conductor",
-      "modules": [
-        "Vulnerability Management",
-        "Network Security",
-        "Threat Intelligence"
-      ],
-      "full_text": "Juniper Networks and the US cybersecurity agency CISA this week warned that threat actors have been exploiting a critical vulnerability in Session Smart Conductor.\n\nTracked as CVE-2026-103406 (CVSS score of 9.8), the security defect is described as a remotely exploitable OS command injection bug.\n\nIt affects the Session Smart Conductor\u2019s AutomatedProvisioner service and could allow attackers to execute arbitrary commands with root privileges via a specially crafted Salt minion ID.\n\nA centralized management and policy solution, Session Smart Conductor is used for the orchestration and management of Session Smart Routers across networks. The Salt minion ID is a router\u2019s unique ID when registering with the Salt master (Session Smart Conductor).\n\nCVE-2026-103406 was patched on October 28 along with 17 other flaws in Session Smart Router and Session Smart Conductor. On Tuesday, Juniper updated its advisory to flag the security defect as exploited.\n\n\u201cAt least one instance of malicious exploitation of CVE-2026-103406 has been reported to the Juniper SIRT. Customers are encouraged to upgrade to a fixed release as soon as possible and in the meantime take steps to mitigate this vulnerability,\u201d reads Juniper\u2019s update.\n\nAdvertisement. Scroll to continue reading.\n\nOn Wednesday, CISA added the bug to its Known Exploited Vulnerabilities (KEV) catalog, urging federal agencies to patch it within three days, as mandated by BOD 26-04.\n\nAlthough BOD 26-04 only applies to federal civilian executive branch agencies, all organizations are advised to review CISA\u2019s KEV list and address the relevant security weaknesses as soon as possible.\n\nJuniper patched CVE-2026-103406 in Session Smart Router and Session Smart Conductor versions 7.2.3, 7.1.7, and 7.0.5.\n\nCISA also added five Mitel MiCollab flaws, a Vates Xen Orchestra issue, and three Danfoss AK-SM 800A series vulnerabilities to the KEV list."
-    },
     {
       "id": "19325c55bf06",
       "story": "8479958c6f98",

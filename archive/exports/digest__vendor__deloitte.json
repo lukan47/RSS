@@ -1,9 +1,25 @@
 {
   "vendor": "Deloitte",
-  "generated": "2026-11-30 11:21 PHT",
-  "timestamp": "2026-11-30T03:25:15.578662+00:00",
+  "generated": "2026-12-01 02:58 PHT",
+  "timestamp": "2026-11-30T19:01:58.160869+00:00",
   "article_count": 15,
   "articles": [
+    {
+      "id": "2a1644cadbc5",
+      "story": "2a1644cadbc5",
+      "podcast": false,
+      "date": "2026-11-30T08:38:39+00:00",
+      "category": "General Security News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Rethinking state IT: How enterprise capabilities can help agencies deliver on mission",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDRZbGlWbVFlZVdBMUhPNzU2NWxpYXMwdWpRWXZIcW9jckVTT1dBd19GSmxGLUdoRy1PaDl5V2pqRXR6NEh4ZjFTbnJldTJoX2NyUFJXVkQ3WHVPQUpJeG5oTkdhOXM3Q1c4QnFuNkR3Ny1sMjNVdTFidXI5RWhMeU53Sk10emdFNmo1bmJDcHgyN0lvMWQwN19LSGRobWlVQ3dEX09jaVZkZ2M2TWc0TU1Rc2FHWVNGc2VXdQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "721906b70399",
       "story": "721906b70399",
@@ -101,31 +117,15 @@
       "full_text": ""
     },
     {
-      "id": "1e1614b3331f",
-      "story": "1e1614b3331f",
-      "podcast": false,
-      "date": "2026-11-17T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "Dutch Digital Consumer Trends",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc0ktbFA1SHF1NlpWUDk5YWxaUUFhN05ucXM3U1lCaGsyb2pJNWltQm5EckdReEtKdVlQcmlLYUo1azRZOGVOcFRPSGNzUUJUZWVXa0tyVEt3ZkZaMXNMbWFTRm9sNWJXSkpoWHFrTXdRU3hlel9Ed05tVmxTRURuUmpwbV9NTktSdFA4?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "6903319e56b1",
-      "story": "6903319e56b1",
+      "id": "ab00771edd3c",
+      "story": "ab00771edd3c",
       "podcast": false,
       "date": "2026-11-16T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
       "title": "Region needs common AI rules to power trade, Deloitte says ahead of Apec",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajd0QWtZbGRBbjZ1UjI4QlN0VUFkQjB5V2lMUnptazRpZ2VPbkFWcE5CY2FnUEhCM1hsVXh6TE4tQW9aZ0J3RkJjbjRES2ZVeGJ5MnlENFFTbzc1dUxlaGhMN2VablRuemZRWnhnSFRhOHVEMVpycU9FMWliVlZidV9RNXhGUUNRNkY3TGE1c2QxMDN2U3pxcXRjeWtacVF1N3ZCbHVVaWZWSFlCSmZaRjBUbk03QVU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajd0QWtZbGRBbjZ1UjI4QlN0VUFkQjB5V2lMUnptazRpZ2VPbkFWcE5CY2FnUEhCM1hsVXh6TE4tQW9aZ0J3RkJjbjRES2ZVeGJ5MnlENFFTbzc1dUxlaGhMN2VablRuemZRWnhnSFRhOHVEMVpycU9FMWliVlZidV9RNXhGUUNRNkY3TGE1c2QxMDN2U3pxcXRjeWtacVF1N3ZCbHVVaWZWSFlCSmZaRjBUbk03QVXSAbcBQVVfeXFMUENoTjl4aGkzTWJQTUlMeFFfTWJPaDE0cEsyR2JsZF93VTBVT3pQajNZazFwOFE0QkxrX2JTdlh5M2Z2NENYMXBDQk5uWHFHZ2ZCUFNZTktvd3ZpeWc5WVZ4U1N0WGF6cGhlQnp1dzhVU1FjTnFHNXk1Yk5KQzc2dGdfUm9XRlpwX3Y1LV9tZ3dxTW02TUI0NXpJdk5sZ0J0aUZlaVNUY0gyeE5SR2Y3SHUyZWdvRE04?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -168,7 +168,7 @@
       "id": "424a8a882df4",
       "story": "424a8a882df4",
       "podcast": false,
-      "date": "2026-11-10T17:11:22+00:00",
+      "date": "2026-11-10T08:00:00+00:00",
       "category": "Policy, Legal & Compliance",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
@@ -213,22 +213,6 @@
       "full_text": ""
     },
     {
-      "id": "3990952feccd",
-      "story": "3990952feccd",
-      "podcast": false,
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "Product & Roadmap",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "Deloitte Unifies Oracle (NYSE: ORCL) Capabilities Under Single Business Group As AI Adoption Accelerates",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0w5Zkh5cEx6T3p2M09FVkRRQmFGVWpXUHpROGc0N2s1dWFWbHNHaVh5ZmNnYXZueEVqc1hRZ0RZckczZ3BLSmotNlZqam1uSEhSV0U4SFh6eExrSm1UcUFVZjFoNVVxZmd6VUtQbm1FT1ZpbXBjYnRzZTFONXRpbnpVZDRFSU9aaXBNSkM2NlFDenhHVFFIYmFJcnVwREttWE1UQXp0OGZrOGFZa2pwQ3dBNjJxY1hLOUVUY3lTaUxNTFExRUZKeDF1MFZwV2FIalF1aHdrd0ZvaDQ5eEt3MmdHNUo?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "b9681ba7fa21",
       "story": "3cc11d21e7c3",
       "podcast": false,
@@ -241,6 +225,22 @@
       "context": "",
       "modules": [
         "Vulnerability Management"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "3990952feccd",
+      "story": "3990952feccd",
+      "podcast": false,
+      "date": "2026-11-03T08:00:00+00:00",
+      "category": "Product & Roadmap",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Deloitte Unifies Oracle (NYSE: ORCL) Capabilities Under Single Business Group As AI Adoption Accelerates",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0w5Zkh5cEx6T3p2M09FVkRRQmFGVWpXUHpROGc0N2s1dWFWbHNHaVh5ZmNnYXZueEVqc1hRZ0RZckczZ3BLSmotNlZqam1uSEhSV0U4SFh6eExrSm1UcUFVZjFoNVVxZmd6VUtQbm1FT1ZpbXBjYnRzZTFONXRpbnpVZDRFSU9aaXBNSkM2NlFDenhHVFFIYmFJcnVwREttWE1UQXp0OGZrOGFZa2pwQ3dBNjJxY1hLOUVUY3lTaUxNTFExRUZKeDF1MFZwV2FIalF1aHdrd0ZvaDQ5eEt3MmdHNUo?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
       ],
       "full_text": ""
     }

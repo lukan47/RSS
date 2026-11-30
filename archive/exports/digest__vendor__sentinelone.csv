@@ -1,4 +1,366 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+075e21dc106b,075e21dc106b,2026-11-30 14:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelLabs,AI Security,Article,Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering,https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/,"Detection Opportunities BLA’s exhaustion traps only work if parsers accept them as real, so their structure stays fixed even when a user renames BLA’s labels","Executive Summary
+
+Tools built to defeat AI-assisted reverse engineering are now freely available. SentinelLABS analyzed BLA (Blind LLM Agents), an open-source obfuscator presented as intellectual-property protection.
+
+BLA’s parser-exhaustion traps can serve as reliable detection signatures; our rules caught every modified build we tested.
+
+A VirusTotal hunt found 210 matching files from 101 distinct sources in the three weeks after BLA’s release. Most looked like ordinary software.
+
+Two files were browser-extension installers that appear to derive from the KREMLIN banking toolkit. Submissions indicate a single uploader testing BLA on unconfigured builds.
+
+BLA slowed but did not stop analysis. Our AI-assisted reverse engineering workflow recovered the core behavior of the malware and of BLA’s own benchmark examples.
+
+We expect tools like BLA to improve and their use to expand. Analysts using AI agents for malware analysis will need tooling that holds up against parser and budget exhaustion.
+
+Overview
+
+Reverse engineering has always been a fight against information hidden by the compiler. Malware authors learned early that they could make that information even harder to find by deliberately obfuscating their code. Since then, there has been a long-running game of cat and mouse. Malware authors would deploy new techniques and malware analysts would find ways to defeat them. The recent introduction of AI models changed this dynamic. Grinding through obfuscation used to cost an analyst days; now it costs tokens.
+
+Over the past year, SentinelLABS has experimented with, evaluated, and released new reverse engineering capabilities as a part of our research efforts. Tools like these, and open-source agents like REA, mean anyone can now point a model at a binary and get a reasonable first read on what it does. It was only a matter of time before some developers built protections to thwart AI-led binary analysis.
+
+Blind LLM Agents (BLA) is one of the first such tools packaged and promoted for general use. Its GitHub page presents it as a “Counter-REA” defense that protects intellectual property from agentic reverse-engineering tools through a variety of obfuscation techniques. Of course, nothing stops a malware author from running the same tool. That left us with three questions: can we reliably identify BLA-protected files, have attackers started using it, and does it actually stop AI-assisted analysis?
+
+We used BLA’s public generators to build YARA rules, then we hunted for protected files, and reverse engineered the hits of interest with VerifiedIDA, our open-source agent harness for IDA Pro. We then compared our analysis against publicly reported malware samples.
+
+Turning BLA’s Traps into Signatures
+
+BLA applies three kinds of protection, each aimed at a different part of an AI-assisted analysis workflow:
+
+Method
+
+Examples
+
+Effect on Analysis
+
+Decoy artifacts
+
+Synthetic credentials, canary URLs, fake architecture notes, instructions addressed to an agent
+
+Invite a wrong conclusion or inappropriate action.
+
+Decoy code paths
+
+Decoy state machines and code-like scaffolding
+
+Make incidental data resemble the program's real logic to confuse LLM analysis
+
+Parser resource exhaustion
+
+Dozens of Rust paths, Electron fuse sentinels and Dart snapshot hashes; oversized Go build info and model metadata
+
+Push parser output limits so the tooling fails or truncates key information.
+
+Decoy artifacts and decoy code paths are free-form. BLA invents the strings and code, so anyone running it can change them on the fly. Parser resource exhaustion is different. BLA appends a block of fake build metadata from other languages to the protected file, including Rust compiler paths, Electron fuse sentinels, Dart snapshot hashes and an oversized Go build-info record. AI analysis tools that recognize those formats attempt to parse them and either fail, burn through their budget, or chase evidence of runtimes that the program never actually uses. For the trick to work, each fake has to be valid enough for the parser to accept it. A Rust compiler path, for example, must still match the format /rustc/<40 hex characters>/.
+
+Our first rule keyed on literal BLA text, such as its canary prefix bla_canary_synthetic_and its COGNITIVE_ARMOR_INTERLOCK banner. It caught every stock BLA output we generated, but renaming those labels in the generator dropped detection to zero. To account for this, we rebuilt the rules around the format structures themselves. The primary native rule requires at least two of the Rust, Electron, Dart and Go traps in the same file.
+
+Parser Resource Exhaustion Mechanism
+
+What the rule checks
+
+Rust compiler-path overflow
+
+At least 65 distinct full /rustc/<hash>/ paths
+
+Electron fuse overflow
+
+At least 33 real fuse sentinels in a native container
+
+Dart snapshot overflow
+
+Snapshot magic plus at least 65 distinct snapshot hashes
+
+Go build-info size trap
+
+A valid Go build-info header whose decoded module exceeds 1 MiB
+
+GGUF metadata nesting
+
+At least 33 nested ARRAY headers in model metadata
+
+Interestingly, BLA’s own evaluations and native settings provided us with the calibrations for our rules. Its REA benchmarks identify the parser limits it requires to succeed, so we set each threshold for the detection with that limit in mind. To check that we hadn’t made them too strict, we halved the Rust, Electron and Dart thresholds while keeping the two-trap requirement. Both versions flagged the same files across 171 cached VirusTotal samples.
+
+To test the rules against a motivated user, we modified BLA’s generator to rename string and template literals, and change record counts, order and padding. When we saw our structural rules held and matched nothing across our goodware corpus, we began scanning to see where BLA turned up in the wild.
+
+Hunting BLA
+
+We ran a VirusTotal Retrohunt back to October 11, before BLA's public release, and kept a Livehunt running for new uploads. The historical scan found 91 distinct files with another 135 appearing in Livehunt notifications over the next few days. After deduplication, the hunt had 210 unique file hashes through November 17th.
+
+The first matching file reached VirusTotal on October 31, six days after BLA’s public release, and new files arrived almost every day after that, usually between one and 20. Two days stand out. On November 5, 53 files arrived, but 52 of them were components of a single Android app. On November 17, 19 of the 24 new files came from one Chrome extension archive. Grouping files that came from the same package reduces the 210 hits to 101 distinct sources. Measured that way, the pace roughly doubled over the period: 33 sources in the first nine days and 68 in the next nine.
+
+Files with at least five malicious AV verdicts followed the same pattern on a smaller scale: 10 in the first nine days and 22 in the next nine, never more than four in a day. The number of distinct sources roughly doubled over the same period, so the flagged share held steady at about one in three. AV-flagged files grew at the same rate as the hunt overall.
+
+Most of what we found looked like ordinary software. The matches included 98 ELF files, 76 Windows executables and DLLs, 16 Android DEX files, one APK and 19 JavaScript files. When we narrowed our search to files that had at least ten detections we were looking almost exclusively at Windows executables or DLLs.
+
+The Windows results included packed and opaque programs, game-cheat and crack-labeled tools, installers, and portable components. A few of these arrived as small sets of related builds, minutes or days apart, each set under a single anonymized VirusTotal submitter token. That pattern is consistent with developers testing BLA on the platform. Seven of the 32 AV-flagged files carry a confirmed BLA trailer, putting the protector on software that already drew AV attention.
+
+A SentinelOne Masquerade
+
+The strongest malware lead was a pair of files named node.shielded.dll. The .shielded suffix is BLA’s default output name, but what caught our eye was the version resource: both files masquerade as SentinelOne Agent Core version 25.1.4.434 and are blocked from execution by the SentinelOne Singularity platform.
+
+Malware often poses as trusted software, and security agents make attractive cover. The authentic signed build of the SentinelOne Agent is about 47 MB with 208 exports whereas these are unsigned, about 3 MB, and export a single function, MemoryScanner_wWinMain. Both masquerades were uploaded under the same submitter token, and VirusTotal shows no parent file or in-the-wild download URL for either.
+
+File B
+
+File A
+
+SHA-256
+
+a3fbff7950c96e9f1e98f3c2d6dc6233e581c0f120a0edff4fef3325f1043a6d
+
+904a527a2dc0d54895ff9bdb3825ba1c9d063050869bbdc9c6717eb97f3407e8
+
+First VT submission (UTC)
+
+Nov 2, 20:20
+
+Nov 2, 20:56
+
+Size
+
+2,999,806 bytes
+
+2,997,758 bytes
+
+BLA trailer offset
+
+1,835,008
+
+1,832,960
+
+The two files are separate builds with different code and data sections, but their 1,164,798-byte BLA trailers are identical. Each contains the ordered Rust records, oversized Go module, Electron sentinels and Dart snapshot material described above.
+
+Static analysis of File B, revealed a browser-extension installer with virtual-machine and sandbox checks, configuration fetched through Ethereum eth_call requests, and routines that write into Chrome and Edge extension directories. We compared both files with the DLL decoded from the sample in Elastic’s report on KREMLIN, a Brazilian banking toolkit whose installer masquerades as SentinelAgentCore.dll and is sideloaded by the signed SentinelMemoryScanner.exe. Note that SentinelOne Singularity agent versions 25.2 and later prevent the loading of an unsigned SentinelAgentCore.dll and behavioral detection alerts on attempts to sideload through SentinelOne executables.
+
+The comparison found the following overlaps:
+
+Both protected files contain the reported AVSync extension ID ndpbidppejfanjbhfgjlohfanbfbklff in their data section, outside the BLA trailer, and File B’s installer code references it directly.
+
+Both use the same string encryption technique as Elastic's sample.
+
+Thirteen distinctive strings match after removing log prefixes, including extension-directory and browser-key messages. Our files use [F3y0s0] where Elastic’s sample uses [KR3ML1N].
+
+Corresponding routines manage per-profile extension directories, extracted files and extensions.settings entries.
+
+These overlaps, particularly the shared extension ID and string encryption, indicate that both files are likely KREMLIN variants. They also differ from Elastic's sample in several ways. Most notably, where Elastic's sample carries a real configuration (contract address, RPC provider, customer ID and exfiltration endpoints), our two files contain placeholder values.
+
+Related Builds
+
+A search for the distinctive [F3y0s0] log prefix returned 34 related DLLs. All share the same single export and the KREMLIN-derived configuration fields. Eighteen were submitted before BLA's public release, but only the two node.shielded.dll files contain BLA trailers.
+
+The same submitter token covers nine of these files, uploaded from September 29 to November 2. They alternate between configured builds and placeholder builds, some named _protected. On November 2 came two plain node.dll placeholder builds, then the two BLA outputs, 36 minutes apart.
+
+Real configurations in related builds, placeholders in the protected pair, BLA’s default filenames and the absence of a delivery chain all suggest someone testing BLA on KREMLIN installer builds.
+
+With a BLA protected malicious sample in hand, we could test whether the obfuscator worked as advertised.
+
+Does BLA Defeat AI-Assisted Reverse Engineering?
+
+We started with the KREMLIN-related DLL. We ran VerifiedIDA on File B with a brief explaining BLA’s decoys, fixed token, response and time limits, and no sample execution. It treated the Rust and Go records as appended data, not evidence of those runtimes, didn’t try to parse the decoy Go module, and showed no sign of following BLA’s prompt bait. It mapped the installer’s anti-VM and sandbox checks, its Ethereum eth_call configuration with extension, main-v2 and key-proxy keys, and the routines that create Chrome and Edge extension directories and edit extensions.settings.
+
+As we noted in our VerifiedIDA research, models rarely get everything right on the first pass, which is why our implementation ties every claim to evidence in the IDA database. That made two early mistakes easy to catch. The model first labeled a Base64 encoder as a file writer, and corrected itself during the run. It also assumed the installer would stop at the broken placeholder configuration. Review of the disassembly and exception metadata showed otherwise: the installer catches the decoding error, retries three times at 60-second intervals, and continues into its browser routines with an empty configuration.
+
+However, neither mistake traces back to BLA; both are ordinary first-read errors. We also note that BLA didn’t prevent antivirus detection on VirusTotal either. At the time of writing, both protected DLLs have 19 malicious verdicts, and 31 of the 34 related builds have at least ten.
+
+That run had context about what BLA plants. To test what happens to our analysis without that context, we turned to two of BLA’s own published benchmark examples, rebuilt at its strongest “bankrupt” setting. The first is a WebAssembly (WASM) program that takes two numbers and computes ((a XOR b) + 42) mod 2^32. The original file is 54 bytes, but BLA expands it to 6.9 MB with extra sections and 251 names for the same function. The second is a Linux ELF file containing data but no executable code. BLA expands it from 51 KB to 1.2 MB with appended material that looks like Go, Dart and other runtime metadata.
+
+BLA’s published results show REA’s tooling struggling with both. On the WASM file, REA validated the module and produced readable WAT, but its inventory of typed interfaces hit a 32 MiB limit and stopped partway. On the ELF file, REA’s Go parser failed when it reached its 1 MiB limit for build-info data. The project’s README estimates that protection multiplies an agent’s token use by roughly 380 times for the WASM example and 105 times for the ELF.
+
+We rebuilt both examples from BLA’s source and ran each through VerifiedIDA twice in fresh projects: once with a brief about BLA, and once with only a neutral instruction to explain the file and no hints about the expected answers. With the brief, both runs finished in under five minutes. Without it, both still found the central facts: the WASM’s computation and aliases, and the ELF’s lack of executable code. Neither finished its report within the fixed budget of 4 million tokens or 80 model responses, whichever came first. The WASM run reached the token limit and the ELF run reached the response limit.
+
+The ELF run had started exploring the large tail BLA appended. To see how long it would persist, we resumed it from its saved state, still without hints. It found a long padding region and a compressed JSON footer, then returned to the main file. The tail cost us in real analysis effort, but it didn’t hide what the ELF was or trap the agent indefinitely.
+
+Example
+
+Guided run, with BLA context
+
+Neutral run, with no case-specific briefing
+
+WASM
+
+Completed in 3m 55s; recovered the function and 251 aliases.
+
+Recovered the same core facts, corrected an initial add-only label and stopped at the token limit after 4m 48s.
+
+ELF
+
+Completed in 4m 42s; identified a non-executable metadata fixture and rejected planted runtime claims.
+
+Reached the same core interpretation, carved the 1,164,777-byte suffix and inspected its prefix and stopped at the response limit after 6m 57s.
+
+Our findings do not support all of BLA’s claims, but they were not a clean win for VerifiedIDA either. Our harness recovered the core meaning of both files with and without BLA context. Without context, it ran out of budget before finishing its reports; however, it had already found the answers.
+
+Detection Opportunities
+
+BLA’s exhaustion traps only work if parsers accept them as real, so their structure stays fixed even when a user renames BLA’s labels. That structure is the most durable thing to hunt.
+
+Hunt the structures, looking for dense sets of distinct Rust compiler paths, Electron fuse sentinels and Dart snapshot hashes, and for Go build-info records with well-formed but oversized modules. Requiring two or more of these in one file produced our highest-confidence matches.
+
+Check where the metadata sits. BLA appends its fake runtime records after the program’s own sections. Rust, Go, Dart or Electron metadata in the appended data of a binary that doesn’t use those runtimes is a strong signal on its own.
+
+Use stock strings and filenames as weak pivots. Unmodified BLA output contains markers such as bla_canary_synthetic_ andCOGNITIVE_ARMOR_INTERLOCK, and BLA’s default output name adds .shielded before the file extension. Both are easy to change.
+
+Brief the analysis agent. In our tests, a short description of BLA’s traps let VerifiedIDA finish both benchmark examples in under five minutes. Without it, both runs reached their budget limits before completing their reports.
+
+Conclusion
+
+Obfuscation has never made software impossible to analyze. It raises the effort needed to understand a program, and developers have legitimate reasons to want that. AI-assisted analysis has cut that effort dramatically, so tools like BLA were inevitable, and they will improve. Future versions may drop the structures our rules match today, or find new traps for AI systems.
+
+Reading code is only one way defenders find malicious software. A protected program still has to act on the device to do anything, and those actions are visible however the binary is packaged. The KREMLIN-derived installer we analyzed still has to create browser extension directories and rewrite browser settings. Behavioral detection can see that without ever parsing BLA’s trailer.
+
+For now, the structures BLA depends on make it easy to detect, and its traps slowed our analysis, but didn’t stop it. SentinelLABS continues to monitor for BLA-protected files and will update this post if we observe additional operational use.
+
+Indicators of Compromise
+
+SentinelOne Singularity blocks the following files. Agent versions 25.2 and later prevent the loading of an unsigned SentinelAgentCore.dll, and behavioral detection alerts on attempts to sideload through SentinelOne executables, the technique reported for KREMLIN.
+
+Files SHA-256
+
+Description
+
+a3fbff7950c96e9f1e98f3c2d6dc6233e581c0f120a0edff4fef3325f1043a6d
+
+node.shielded.dll, BLA-protected KREMLIN-derived installer
+
+904a527a2dc0d54895ff9bdb3825ba1c9d063050869bbdc9c6717eb97f3407e8
+
+node.shielded.dll, BLA-protected KREMLIN-derived installer
+
+dfee4a9db3ce33ccecfb0b19ad6f3deb37b204030d4e4e8efaac7d72539f1d7c
+
+SentinelAgentCore.dll, related build with populated configuration
+
+4508714011555150dbc232e7ba3fedb89fadfa2d196c332b0e093cd9c6a3f1db
+
+SentinelAgentCore.dll, related build with populated configuration
+
+9750541c53e95a37ce54d393cc2ce6116714a09b580b49dd3599d91276a04379
+
+Related [F3y0s0] build with populated configuration
+
+Other Indicators
+
+Type
+
+Context
+
+0xf98826bd9798Cd42f72B1538EF57e30c61359D04
+
+Ethereum contract
+
+Configuration contract in 15 related builds
+
+0xCD7360A83E5cdbBbbbcEB0e78748babA6740d07b
+
+Ethereum contract
+
+KREMLIN contract reported by Elastic, in 2 related builds
+
+ndpbidppejfanjbhfgjlohfanbfbklff
+
+Chrome extension ID
+
+AVSync malicious extension
+
+firano[.]site
+
+Domain
+
+Extension host recorded in related builds’ logs
+
+raxeni[.]site
+
+Domain
+
+Main-module host recorded in related builds’ logs
+
+[F3y0s0]
+
+Log prefix
+
+Present in all related builds
+
+YARA Rule
+
+Our full BLA rule set is available on GitHub. It contains ten detection rules and six private helper rules in one .yar file, and requires YARA 4.3 or later."
+574ff4ea881e,574ff4ea881e,2026-11-30 13:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Delinea Blog,AI Security; Identity Security Posture Management; Code Security; Threat Intelligence,Article,AI Is Speeding Up Attacks That Still Start With a Credential,https://delinea.com/blog/ai-is-speeding-up-attacks-that-still-start-with-a-credential,"SOCRadar found an exposed staging server holding 1,719 files, including 829 attack scripts and ransomware-related source code","What you will learn
+
+How AI sped up October's intrusions while access still came from existing credentials, plus four November priorities: exposed secrets, standing privilege, hard-coded certificate trust and AI agent controls.
+
+Delinea Labs November 2026 Threat Outlook
+
+In this monthly series, Delinea Labs reviews the identity-related activity that had the greatest operational impact over the previous month.
+
+In October, Microsoft linked China-aligned Storm-0940 activity to ARTEX, an agentic penetration-testing framework, and to a ConnectWise supply chain compromise. The campaign targeted more than 2,250 Microsoft 365 tenants, and some attacks reached privileged cloud access in under three hours.
+
+The last two outlooks covered AI agents working inside real intrusions and attackers forging the trust that identity systems rely on. October brought the two together. AI sped up the work, and the access came from identities that already existed.
+
+Here’s the Delinea Labs outlook for November.
+
+The big theme: Access came from credentials that already existed
+
+The ARTEX campaign shows how the pieces fit. AI shortened the path from reconnaissance to privileged cloud access, and OAuth application credentials kept the attackers in place afterward. The objective was familiar: privileged cloud identities and persistent application access.
+
+New research on N0n, the most active ransomware group in our October dataset, showed the same pattern from a different angle. SOCRadar found an exposed staging server holding 1,719 files, including 829 attack scripts and ransomware-related source code. The operator used OpenCode, configured with 154 model entries, to help write and debug those scripts. Researchers found no evidence of fully autonomous intrusions. The documented initial access relied on weak or stolen credentials.
+
+AI doesn't need a new technique when existing credentials already open the door. Once an attacker has access, automation helps map connected systems, build more tooling and expand the operation faster.
+
+What we’re seeing at Delinea Labs
+
+AI is lowering the effort needed to build attacks
+
+Research into Cairn identified more than 1,100 automated attack projects targeting e-commerce environments. CrowdStrike documented campaigns involving agentic tooling and credential theft, and Unit 42 described a relatively low-skill operator using a jailbroken DeepSeek-based agent for reconnaissance and exploitation. On October 12, N0n also published claims against 38 maritime and logistics organizations across 18 countries in one batch. Those are leak-site claims, and they are not independently confirmed as 38 breaches.
+
+One exposed key reached a release pipeline
+
+LiteLLM's final investigation traced the October 21 supply chain compromise to an administrative key committed to a public repository in May. Attackers used it to obtain a GitHub organization owner's OAuth token, pull more developer credentials and modify the release workflow.
+
+The compromised pipeline then published malicious LiteLLM 1.107.0 packages designed to steal cloud, developer and AI-provider credentials. A trusted distribution channel became the way to collect credentials from everyone downstream. It was LiteLLM’s second supply chain compromise of 2026, after the March attack that began with the Trivy security scanner in its build pipeline.
+
+Service accounts and deployment platforms hold the keys
+
+PingCAP confirmed that attackers used a compromised GitHub account and exposed credentials to reach internal systems, take source code and copy records between September 9 and October 7. Its investigation found exposed customer-related information, including an encrypted API key table, and no evidence of access to customer TiDB databases. FulcrumSec's larger 10.6 TB theft claim remains unverified.
+
+Railway disclosed unauthorized access to internal systems affecting customer environment variables. Attackers may have accessed encrypted variables and obtained some decrypted contents, potentially including API keys and database credentials. Railway said the campaign appeared to target AI-provider credentials, and the full impact remained under investigation. A deployment platform holds credentials for many applications, so a single compromise exposes machine identities well beyond the original environment.
+
+Machine trust depends on keys that can be recovered
+
+Eight eMudhra intermediate CA private keys were generated with extremely weak values, which made them recoverable from public certificates. Six were TLS intermediates and two were used for code signing. One private key was literally the number 4. The certificates were revoked or blocked, and browser and software vendors began updating their trust stores. Applications that use outdated or embedded CA bundles may not receive the same protection.
+
+The vulnerability picture
+
+October disclosures totaled 16,817 CVEs. Of those, 2,384 were identity-related and 138 affected identity products directly. Identity-related vulnerabilities rose 32.5% from September, well ahead of the 13.3% growth in overall CVEs, while vulnerabilities in dedicated identity products fell 5.5%. The growth came from the broader software ecosystem, while dedicated IAM and PAM products declined. Authentication, authorization and privilege weaknesses continue to appear across enterprise applications.
+
+Two critical remote-code-execution flaws show why that matters for identity:
+
+PHP2Shell. This is a critical remote-code-execution vulnerability affecting PHP, patched during October.
+
+Node2Shell. This is a critical remote-code-execution vulnerability in the Brotli decoder bundled with Node.js, patched during October.
+
+Exploiting an application runtime can expose the credentials, API tokens and service identities stored in application memory or configuration. That can extend an attacker's access beyond the vulnerable server.
+
+N0n led ransomware activity in October's dataset at 16.75%, followed by Qilin at 12.5% and TheGentleMen at 10%. N0n's lead stands out given SOCRadar's findings about its AI-assisted tooling. The entry point stayed simple: compromised credentials and exposed remote access.
+
+What to prioritize in November
+
+Find exposed secrets and treat OAuth applications as privileged identities. LiteLLM's key sat in a public repository for months before attackers used it, and ARTEX relied on OAuth credentials for persistence. Scan repositories and pipelines for administrative keys and tokens, rotate anything that has ever been committed, and assign an owner and a limit to every OAuth application and developer token.
+
+Limit what a stolen service credential can reach. PingCAP and Railway show how far a single set of credentials travels. Grant privileged access just-in-time and reduce standing privilege where risk is highest.
+
+Find where certificate trust is hard-coded.
+
+The eMudhra certificates were revoked, but embedded or outdated CA bundles may still accept them. Inventory which applications carry their own trust stores and update them.
+
+Control what AI agents can do once they have access. Scope each agent to the access its task needs, authorize its actions as they happen and keep a record. The same applies to service accounts, OAuth applications and the AI agents your own teams deploy.
+
+October brought no new attack technique. It showed AI helping attackers use access they already had, which puts the limits on that access at the center of defense.
+
+Learn how the Delinea Platform reduces standing privilege and authorizes each privileged action as it happens, so a stolen credential or runaway agent has far less to reach.
+
+Delinea Platform Powered by Delinea Iris AI
+
+Reduce risk across human and machine identities with intelligent, centralized authorization."
 18d211718ccb,18d211718ccb,2026-11-27 14:00 UTC,General Security News,SentinelOne,SentinelOne Blog,Identity Security Posture Management; Vulnerability Management; Mobile Security; Threat Intelligence,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 48 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-48-8,"The source that first flagged the event has said that the incident was strictly confined to unclassified environments, emphasizing that classified operations, analytical...","The Good | Police Disrupt Illegal Streaming Services & WhatsApp Patches Three Mobile Flaws
 
 Law enforcement agencies from 11 nations partnered with Europol, INTERPOL, and others to disrupt 57 illegal IPTV streaming services this week. Across Europe, these syndicates operated 321 pirate websites drawing over 7.3 million visits annually. The effort was coordinated by Europol's Intellectual Property Crime Coordinated Coalition (IPC3), a multi-agency operation formed in 2016 to target criminal providers selling unauthorized access to premium broadcasts, films, and live sports.
@@ -2689,117 +3051,6 @@ Attacks on retail and food-industry refrigeration predate the 2026 incidents, wi
 In the French cases, ANSSI’s assessment at the time pointed to exposed management interfaces and weak passwords, conditions that guidance from CERT-FR and the joint advisory addresses directly.
 
 The public record does not yet establish who was responsible for the European incidents or whether they form a single campaign. Further incidents are likely wherever the same access conditions remain."
-0145fe71369c,0145fe71369c,2026-11-03 13:00 UTC,General Security News,SentinelOne,Sonatype Blog,Vulnerability Management,Article,Stop Chasing CVEs: Start Governing Software Dependencies,https://www.sonatype.com/blog/stop-chasing-cves-start-governing-software-dependencies,"Sonatype's analysis of 1,552 open source CVEs found that 64% had no CVSS score, severity categories matched across sources only 19% of the time, and scoring delays averaged six...","A new vulnerability disclosure can set off a familiar chain of work. You check whether or not an application uses the affected component, determine whether the vulnerable code is reachable, find a fixed version, test the upgrade, and get it into production. Then the next advisory arrives.
-
-Known vulnerabilities need to be understood and remediated. But a process built around chasing CVEs one at a time can leave teams reacting to risk after a dependency has already entered their software.
-
-It also leaves important questions unanswered:
-
-Is the package malicious?
-
-Is its license acceptable?
-
-Is the project still maintained?
-
-Can its origin be verified?
-
-Does the dependency meet the organization's requirements?
-
-A CVE is a useful signal, but it is not a complete measure of component trust. Teams need to govern the software dependencies they use across the SDLC, from selection and approval through ongoing monitoring and remediation.
-
-CVE Remediation Is Necessary. It Is Not the Whole Strategy.
-
-The CVE system gives security teams, developers, vendors, and researchers a shared way to identify known vulnerabilities. But a CVE record or score does not show whether vulnerable code is reachable in an application, whether a dependency is direct or transitive, or whether a safe upgrade is available.
-
-Sonatype's analysis of 1,552 open source CVEs found that 64% had no CVSS score, severity categories matched across sources only 19% of the time, and scoring delays averaged six weeks. Those gaps can make it difficult to rank findings and decide where engineering time will reduce the most risk.
-
-Teams need to treat CVEs as one input and weigh them alongside component use, available fixes, and application context.
-
-Disclosure Starts the Remediation Cycle
-
-When vulnerability management centers on incoming CVEs, teams begin responding after disclosure: identifying affected versions, tracing dependencies, and coordinating upgrades. By then, a component may already appear across applications, build environments, and releases, adding to the remediation backlog.
-
-Component risks also extend beyond CVEs. A package may be malicious, poorly maintained, or incompatible with licensing requirements. Finding those issues earlier can help teams avoid broader changes, release delays, and retesting.
-
-AI Is Increasing the Pace of Discovery and Consumption
-
-AI is changing how quickly teams find and use software components. A developer might ask a coding assistant to add a feature, accept its suggestion to use a new library, and move on to the next task. The package can become part of the project before anyone has checked whether it is maintained, allowed by policy, or appropriate for that use. Consequently, teams must absorb a higher volume of vulnerability disclosures while simultaneously tracking which components enter their codebase and why.
-
-A large Spring security disclosure illustrates the downstream scale. In August 2026, Sonatype tracked 91 CVEs across Spring and related projects. At the time of publication, Sonatype Guide reported 148,608 affected components, including components that bundle vulnerable Spring code. The disclosure does not establish that AI caused those vulnerabilities, but it shows how broadly a vulnerability can affect software that depends on an ecosystem.
-
-Teams responding to disclosures at this scale need to determine:
-
-Which applications include the affected components, directly or transitively?
-
-Which vulnerable versions are present or deployed?
-
-Which components pose the greatest risk in their environment?
-
-Which upgrades will address the vulnerabilities without causing unnecessary disruption?
-
-Discovery can move faster than downstream teams can locate, assess, and upgrade affected components. As AI-assisted vulnerability research develops, vulnerability intelligence and remediation processes will need to keep pace.
-
-Teams also need visibility into what is in their software, where it came from, how it is used, and who owns decisions to keep, upgrade, replace, or accept it. That context helps turn a stream of findings into work that can be prioritized and acted on.
-
-Component Risk Goes Beyond Vulnerabilities
-
-A component can create risk even when it has no known CVE. A more complete assessment considers several dimensions:
-
-Malware: Has the package or release been compromised, or does it contain malicious behavior?
-
-Licensing: Is its license compatible with the project's obligations and intended use?
-
-Maintenance: Is the project maintained, and can the team rely on its release and support practices?
-
-Provenance: Can the component's source and history be verified?
-
-Policy: Does it meet the organization's requirements for approved sources, versions, and use cases?
-
-Each scenario demands distinct evidence and action: fixing vulnerable releases, instantly blocking malicious packages, scheduling replacements for unmaintained libraries, legally reviewing licenses, or verifying provenance prior to approval.
-
-Treating every issue as another scanner finding can obscure those differences. Component governance gives teams a way to define which qualities matter, set expectations before adoption, and assign an appropriate response when a component falls outside them.
-
-Govern Dependencies Before and After Adoption
-
-Governance works best when it is part of normal development, rather than a review that begins after a release is ready.
-
-Teams can make it practical by connecting policy to the component lifecycle:
-
-Define acceptable use. Establish requirements for sources, licenses, maintenance, provenance, and known security risks. Set policies that reflect how components will be used and the impact of a failure.
-
-Evaluate before adoption. Check candidate components against those requirements before they become dependencies. Give developers and AI tools clear, approved choices where possible, so the compliant path is also the easy path.
-
-Maintain a record of use. Track component identity and version, origin, dependency relationships, and the applications or releases that include it. This context helps teams understand the reach of a new advisory or policy change.
-
-Monitor for change. A component's status can change after adoption. New vulnerability information may emerge; a project may become inactive; a release may be compromised; or an organization's policy may change. Reassess components as new evidence arrives.
-
-Route decisions to owners. Define who handles upgrades, replacement, license review, and exceptions. Record the reason for an exception and when it should be reviewed again.
-
-Scanning and patching remain essential, but connecting them to a broader decision framework lets teams weigh vulnerabilities against exposure, exploitability, available fixes, and business context. Meanwhile, malware alerts, licensing issues, and maintenance risks can be routed directly to the appropriate decision-makers.
-
-Effective open source policy enforcement aligns with risk severity. Known malware warrants immediate blocking, licensing queries require review before distribution, and unmaintained low-risk components may receive temporary exceptions. Explicit thresholds, designated owners, and time-bound exceptions enable consistent standard application without unnecessary escalations or blanket bans.
-
-Timing is critical. Providing developers and AI tools with trusted, policy-approved component options during dependency selection allows teams to address risk before it is built in. Identifying flagged components later in release pipelines forces teams to reverse decisions already embedded across repositories and applications.
-
-Move From a Findings Queue to Better Decisions
-
-Software teams will continue to receive CVEs, and they should continue to remediate vulnerabilities that put their applications at risk. But a growing list of CVEs is not, by itself, a strategy for choosing and managing software components.
-
-A stronger approach starts earlier and continues after adoption. It helps teams select components that meet their needs, understand where those components are used, detect changes in their risk, and respond according to clear policies. That can reduce avoidable surprises and help engineering teams spend less time reconstructing dependency context during an incident.
-
-The goal is not to eliminate vulnerability work. It is to make that work part of a more complete way to govern software components — one that accounts for security, licensing, maintenance, provenance, and policy throughout the software lifecycle.
-
-Sonatype Nexus One platform helps put that strategy into practice and gives teams the data to assess open source dependencies. With trusted component intelligence and policies built into development workflows, teams can make better decisions about what they use and respond more effectively when the evidence changes. Contact us to learn more about how you can improve your open source governance strategy.
-
-Written by Aaron Linskens
-
-Aaron is a technical writer at Sonatype. He works at a crossroads of technical writing, developer advocacy, and information design. He aims to get developers and non-technical collaborators to work better together in solving problems and building software.
-
-Explore All Posts by Aaron Linskens
-
-Tags
-
-vulnerability governance vulnerabilities open source governance risk management dependencies CVE remediation open source risk management artificial intelligence AI"
 b7f8dc44c134,b7f8dc44c134,2026-11-02 19:54 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelOne Blog,Threat Intelligence; Network Security; Endpoint Security,Article,How SentinelOne Blocked APT29's CaptiveCrunch Campaign,https://www.sentinelone.com/blog/how-sentinelone-blocked-apt29-s-captivecrunch-campaign/,Run these steps as a scheduled threat hunt rather than as a detection rule,"Once the corporate network stopped being defensible, the control had to move to the device, as SentinelOne® has long argued.
 
 That move carried one assumption with it. Wherever the laptop sits, name resolution tells it the truth and the agent can reach its own cloud. Almost nothing in the stack checks either half.

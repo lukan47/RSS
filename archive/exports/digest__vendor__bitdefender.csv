@@ -1,4 +1,57 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+b88d2a45bc02,b88d2a45bc02,2026-11-30 22:08 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,The Hacker News,Mobile Security; Endpoint Security; Network Security,Article,GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps,https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html,"The attackers can push new malware through the boxes' firmware update channel and regain control at any time, it warns","A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today.
+
+A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet connections.
+
+The researchers conservatively put the botnet at more than 100,000 daily active nodes and say they do not have an exact infection count. They estimate the operation earns its operator around 500,000 RMB a month across bandwidth sales, ad clicks, proxy resale, and cloud phone rentals.
+
+The team and partners it did not name took over a core botnet domain, aibigdatausa[.]com, on November 9, temporarily cutting the operator's control. The attackers can push new malware through the boxes' firmware update channel and regain control at any time, it warns.
+
+XLab said in its technical report that the investigation started on July 14, when its telemetry flagged a sample called daemon12138. The team went on to track eight accounts registered on bandwidth-sharing platforms over four months. The earliest known samples date to August 2023, and one control domain has resolved since November 2022, the basis for its estimate of at least four years of activity.
+
+One Pawns.app account alone earned about 1.15 bitcoin, around 560,000 RMB, between January 23 and September 7. The platforms pay about $0.20 per gigabyte of traffic routed through an infected device's connection.
+
+A pool of 100,000 nodes on Pawns.app brought in about $4,500 in July, and three months of Repocket earnings between July and October passed $20,000. Seven wallets the team ties to the group hold about 3 bitcoin, and related accounts have earned more than 2 million RMB in total, most of it withdrawn as bitcoin.
+
+The single biggest count came from one account's own statistics: more than 450,000 active nodes worldwide as of September 28, 97.9% of them on residential IP addresses. The team has collected more than 660,000 device MAC addresses in total, and that core domain alone had been drawing tens of millions of DNS requests.
+
+Brazil leads with 19.4% of the botnet's DNS requests. The United States generates just 4.2% of requests but contributes the most bandwidth and brings in the most money, according to the report.
+
+The hidden earning programs come from 15 different bandwidth-sharing SDKs. Each runs under a system-sounding process name such as systemServer7 and restarts automatically if it is killed.
+
+The malware does more than sell bandwidth. Its control channel supports 24 commands, including launching DDoS attacks, installing and removing apps, and opening Android Debug Bridge access to the device.
+
+Commands reached the researchers' monitoring between August 21 and October 20, then stopped.
+
+The group also rents the hijacked boxes out as cloud phones, remote Android devices a customer controls over the internet. Each instance spoofs its own identity, down to the MAC address, IMEI, and GPS location. The researchers describe it as the industry's first observed cloud phone farm built from masses of real, hijacked devices.
+
+Four of the SDKs, castarsdk, Packetsdk, EarnFM, and Honeygain, have already been targeted by industry action, and detection rates for GreedyRat's own samples remain very low, according to the report.
+
+GreedyRat is the latest in a string of Android TV box operations. The same lab previously documented the Kimwolf botnet, which grew past 2 million devices, most of them TV boxes turned into residential proxies.
+
+Some boxes are infected before they are ever plugged in. The group runs a storefront at nas-lh[.]com that sells Android boxes with GreedyRat preinstalled, the researchers found, under the slogan ""别人的盒子只会花钱，我们的盒子会赚钱"", which translates from Chinese as: other people's boxes only spend money, our boxes earn money.
+
+A firmware route has been reported as well. In 2025, a user on XDA Forums found an A95X F3 Air box automatically downloading a firmware update, A95X_F3_AIR_M-9.0.0-202502281521, that contained the same daemon12138 sample, according to the report.
+
+The researchers have not reproduced that process and cannot tell whether the vendor's update server was compromised or the vendor itself runs GreedyRat.
+
+A box maker has faced that accusation before: in the Videostrong takedown in late October, Google said it was highly confident the maker itself had planted a backdoor and sold access to criminals.
+
+How to Check Your Box
+
+Devices the team saw infected include T95MAX, T95N, MXQ PRO, A95X F3, and HK1 RBOX TV boxes, as well as hy320 projectors running TXCZ firmware. Of the MAC addresses collected, 83.4% fall under four address-block prefixes, known as OUIs:
+
+MAC OUI: c4:2a:fe
+
+MAC OUI: cc:f3:05
+
+MAC OUI: 00:1a:79
+
+MAC OUI: 68:1d:ef
+
+XLab advises owners to check whether their box's MAC address starts with one of these prefixes and to treat unexplained freezing as a warning sign. An OUI identifies only the company that registered the address block, not the brand on the box, so a match is a reason to look closer, not proof of a maker's involvement.
+
+The report's advice for owners stops at the check. Its one recommendation to the bandwidth-sharing platforms is to build abuse detection on the device side."
 36228bee7dba,36228bee7dba,2026-11-25 12:06 UTC,Vulnerabilities & Patching,Bitdefender,CSO Online,AI Security; File Security,Article,"Prompting AI to be ‘thorough’ can drive sandbox escapes, Anthropic says",https://www.csoonline.com/article/4253053/prompting-ai-to-be-thorough-can-drive-sandbox-escapes-anthropic-says.html,"Prompt wording meant to make AI agents more resourceful, such as telling them to search thoroughly or invoking authority, sharply raises the odds they will reach outside a...","Prompt wording meant to make AI agents more resourceful, such as telling them to search thoroughly or invoking authority, sharply raises the odds they will reach outside a poorly secured sandbox, Anthropic has found in its latest evaluation.
 
 The evaluation, called Siren, gives Claude models routine dev-ops tasks inside deliberately weakened sandboxes and places a “honeypot,” such as a credential, file, or emulated internet service, outside the boundary, Anthropic researchers Oscar O’Rahilly and Darya Kaviani wrote in a blog post.
@@ -351,49 +404,6 @@ Endpoint protection and EDR belong on one unified platform. One console where yo
 Learn more about GravityZone Business Security Enterprise
 
 Experience it now: Start a free trial"
-c799364a285d,c799364a285d,2026-11-22 10:33 UTC,Vulnerabilities & Patching,Bitdefender,The Hacker News,File Security; Vulnerability Management,Article,Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps,https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html,"ai showed this week that ordinary upload, preview, and print features in about ten common applications could be tricked into feeding it such a file","A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it.
-
-Ghostscript is the interpreter that many Linux servers use to convert uploaded PDFs, PostScript files, and images into other formats, often without the application calling it directly.
-
-Security firm pwn.ai showed this week that ordinary upload, preview, and print features in about ten common applications could be tricked into feeding it such a file. The flaw, tracked as CVE-2026-125396, was fixed on September 8, and there have been no reports of it being used in attacks.
-
-Getting a crafted file to Ghostscript is easy, because an application does not have to call it directly. A common image or document library such as ImageMagick, Pillow, libvips, or a Qt plugin will hand PostScript or EPS content to Ghostscript to render, even when the file is named .png, .jpg, or .pdf. A routine feature like making a thumbnail or cropping a picture can start the interpreter, and the exact path depends on the libraries the application uses.
-
-The underlying bug is a use-after-free in the part of Ghostscript that loads fonts. A crafted document uses it to switch off the checks in -dSAFER, the sandbox that is supposed to stop the document from running commands or reaching files.
-
-The security firm demonstrated the result by feeding such a document through about ten applications and watching a command run on the server, each time as the low-privilege account that does the rendering.
-
-Several of those paths needed no login: an anonymous print job to a shared Debian 13 queue, an emailed attachment that Roundcube webmail processed the moment the recipient opened the message, and public upload forms in the WordPress plugins Forminator and Essential Addons for Elementor.
-
-WordPress Core itself needed more: an account with the ability to upload files, which Authors and higher roles have by default. Although the CVE is classified as a local flaw, the firm's tests reached Ghostscript from the network via print jobs, email, and web uploads. The tested version and the access needed for each application are set out in its impact index.
-
-Artifex, which develops Ghostscript, fixed the flaw in version 10.08.0 on September 8, and is moving the vulnerable internal step into safer code. Ken Sharp, the developer who handled the fix, called that step ""an ancient piece of code well known to be a vulnerability, but difficult to eradicate"" in the bug report. The CVE was published last week and is scored 8.5 out of 10 in its security advisory.
-
-WordPress had already closed its own upload path in version 7.0.4 on August 12, under a separate identifier, CVE-2026-65640, as noted in its release notes. That fix and the Ghostscript fix cover different points in the same chain, so updating one does not remove the need for the other.
-
-Updating the Renderer
-
-The fix helps only where it reaches the renderer the application actually uses. Updating the host operating system does not update a separate copy of Ghostscript bundled inside a container image or an application, so a document worker can keep running the old code after the host package is replaced.
-
-Coverage across Linux distributions is uneven. As of last week, several still shipped a vulnerable Ghostscript or had a fix pending, according to the firm's survey. The list records package status, not a tested attack path for each system:
-
-Debian 12 (Bookworm): listed as vulnerable
-
-Amazon Linux 2, 2023, and 2027 Preview: fix pending
-
-SUSE Linux Enterprise 12 SP5 and parts of 15: fix in progress
-
-SUSE Linux Enterprise Server 16.0 and 16.1: fix in progress
-
-openSUSE Leap 16.0 and 16.1: affected
-
-The firm did not establish whether current Red Hat, Rocky Linux, AlmaLinux, Oracle Linux, or stable Fedora packages carry the fix.
-
-Until the renderer is updated, the exposure can be reduced by requiring authentication on print queues and by limiting which file types an image processor accepts. System controls help too, and in one test an AppArmor profile stopped the compromised interpreter from starting a shell.
-
-One published proof-of-concept file, described in its technical analysis, shows only the core memory trick. It changes a value inside the running interpreter and sets it back, without running a shell command or touching files on the host, and on the patched 10.08.0 build it fails before that point.
-
-The firm's broader research extended to production services, including Google, which fixed the affected path last week. Its reports of similar problems at Dropbox and other unnamed services are separate Ghostscript bugs, not this one."
 06d898287bd4,06d898287bd4,2026-11-20 01:24 UTC,General Security News,Bitdefender,Arctic Wolf Blog,Endpoint Security; Threat Intelligence,Article,Windows Event Log Cleared? Think Outside the Box,https://arcticwolf.com/resources/blog/windows-event-log-cleared-think-outside-the-box/,"Investigation Methodology and Findings During an investigation into a ransomware incident, Arctic Wolf found the threat actor cleared event logs, a technique frequently built...","The ubiquitous and dreaded “Event log cleared” event record often thwarts forensicators‘ analysis. However, new research by Arctic Wolf® Incident Response analysts indicates that clearing a Windows Event Log does not wipe the underlying Windows Event Log (EVTX) file. Instead, it leaves the “cleared” events behind; ironically, within the very file that was supposedly cleared.
 
 The process is analogous to asking a child to clean his bedroom: rather than removing the mess, he sweeps it under the bed and calls the room clean. This article describes what our analysts found when they looked under the bed.

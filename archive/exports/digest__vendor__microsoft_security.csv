@@ -1,4 +1,583 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+7ade1a05dc78,7ade1a05dc78,2026-11-30 18:00 UTC,General Security News,Microsoft Security,Google News: PwC,N/A,Article,69% of US directors rank cybersecurity and data privacy as top AI risks,https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3JsRHNUb0lBb1dVSGdCWmo3S0JOc25aMnh1Y1hKcEJfV3hPY2dTRDlVNUtMeU5nbHZDanBQajV3RDNqMjh6Y2gtMF9SWUl3MHVWRW9BVERIMTFYSzVjYTVLTEF0MFdYVFBydlEta19rcUh0Y1E0X2RmdDdIdFpHVF8ySQ?oc=5,,
+79aa44e4a97a,79aa44e4a97a,2026-11-30 16:00 UTC,Vulnerabilities & Patching,Microsoft Security,GitHub Security Blog,Vulnerability Management; Code Security,Article,Private vulnerability reporting is reshaping open source security on GitHub,https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/,GitHub introduced the feature in public beta in 2022 and made it generally available in 2023,"This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage.
+
+Private vulnerability reporting (PVR) supports this coordination, giving security researchers and maintainers a private place to disclose, discuss, and fix vulnerabilities in public repositories. GitHub introduced the feature in public beta in 2022 and made it generally available in 2023.
+
+Since then, PVR adoption has accelerated. More repositories have opened private reporting channels; more researchers are using them; and maintainers are accepting, closing, and remediating more reports.
+
+This growth is good for open source security. It also presents an operational challenge: helping maintainers evaluate a rapidly growing volume of reports without allowing important vulnerabilities to go unnoticed.
+
+This post examines aggregate PVR trends from the feature’s launch through August 2026, including adoption, report volume, triage, response times, remediation activity, credits, and advisory metadata. It does not analyze private report text or identify individual reporters.
+
+Key findings
+
+PVR adoption continues to accelerate. As of September 3, 2026, more than 1.90 million currently eligible public repositories have PVR enabled. From January through August 2026, 680,651 repositories enabled PVR—40.2% more than in all of 2025.
+
+Report volume reached a new scale. Researchers submitted 85,520 reports from January through August 2026, 8.4 times the full-year 2025 total.
+
+Maintainers scaled throughput, although triage share declined. Triage decisions (i.e, accepted and closed decisions) covered 59.9% of January through August 2026 intake, compared with an average of 73.4% across 2024 and 2025.
+
+The backlog grew in both size and share. Reports waiting for triage rose from 6,256 (28.5%) at the end of 2025 to 40,440 (37.6%) at the end of August 2026.
+
+Published advisories remain highly structured. Every published advisory originating from a PVR report submitted from January through August 2026 includes severity and affected-version metadata, and 78.1% include a Common Vulnerability Scoring System (CVSS) assessment—a 15.1 percentage point difference with other advisories.
+
+Read the full report >
+
+PVR adoption is accelerating
+
+By the end of August 2026, 1,891,639 eligible public repositories active in the last six months across 308,834 owners had enabled PVR. That is 0.9% of the 200+ million eligible public repositories. The percentage is small because the eligible population includes the very long tail of public repositories.
+
+Adoption accelerated in 2025 and again from January through August 2026:
+
+Period
+
+Newly enabled repositories
+
+Owners enabling PVR for the first time
+
+October-December 2022
+
+9,655
+
+6,576
+
+2023
+
+369,410
+
+57,201
+
+2024
+
+354,163
+
+53,360
+
+2025
+
+485,436
+
+70,348
+
+January through August 2026
+
+680,651
+
+121,349
+
+Annual PVR enablement among currently eligible public repositories and the first enablement by each repository owner. The 2026 values are projected based on January through August 2026 numbers.
+
+August 2026 alone added 95,391 eligible repositories and 24,568 owners enabling PVR for the first time.
+
+Enablement rises with repository star count. More than one in three repositories with at least 10,000 stars have enabled PVR.
+
+Current stars
+
+Eligible repositories
+
+PVR enabled
+
+Enablement rate
+
+0-9
+
+209,033,688
+
+1,685,251
+
+0.8%
+
+10-99
+
+1,515,059
+
+130,299
+
+8.6%
+
+100-999
+
+402,991
+
+52,315
+
+13.0%
+
+1,000-9,999
+
+90,537
+
+19,198
+
+21.2%
+
+10,000+
+
+12,444
+
+4,576
+
+36.8%
+
+Current PVR enablement among public, non-archived repositories, grouped by current star count.
+
+Enablement is broader than observed use, as expected. Most repositories will not receive a vulnerability report soon after enabling the feature. For repositories that enabled PVR in January 2026, 0.55% received a report within 180 days. Enabling PVR creates a secure reporting channel; it does not imply that a vulnerability will be found.
+
+Report volume grew more than eightfold
+
+PVR report volume grew steadily after launch, then shifted to a new scale in 2026 through August.
+
+Submission Period
+
+Reports
+
+Reports currently marked accepted
+
+Published advisories
+
+September-December 2022
+
+257
+
+86
+
+31
+
+2023
+
+4,140
+
+1,378
+
+792
+
+2024
+
+7,382
+
+1,987
+
+1,262
+
+2025
+
+10,147
+
+3,347
+
+2,471
+
+January through August 2026
+
+85,520
+
+21,067
+
+13,495
+
+The chart shows January, April, July, and October values at three-month intervals from October 2023 through July 2026.
+
+Researchers submitted 85,520 reports from January through August 2026. That is 8.4 times the full-year 2025 total. Reports currently marked accepted are already 6.3 times the 2025 total, and published advisories are 5.5 times the 2025 total.
+
+August alone had 18,071 reports from 3,850 reporter accounts across 4,763 repositories. In the current snapshot, 3,260 August reports had been accepted and 1,493 had been published.
+
+Participation is broadening, but activity is also concentrated. In August, 69.1% of active reporters were making their first appearance in the PVR data. At the same time, the top 1% of reporters submitted 29.8% of reports, and the top 10% submitted 63.3%. These aggregate measures help explain how PVR can attract new participants while also supporting researchers who report vulnerabilities across many projects.
+
+Maintainers scaled triage with the surge
+
+Maintainers made more triage decisions from January through August 2026 than in any previous full year. They accepted 21,323 reports and closed 29,934 without acceptance. For comparison, maintainers accepted 3,046 reports and closed 4,347 without acceptance in all of 2025.
+
+Triage decisions covered 73.8% of intake in 2024 and 72.9% in 2025. From January through August 2026, decisions covered 59.9% of intake.
+
+Period
+
+New reports
+
+Triage decisions
+
+Triage decisions as a share of intake
+
+First action within 30 days
+
+2024
+
+7,382
+
+5,451
+
+73.8%
+
+59.5%
+
+2025
+
+10,147
+
+7,393
+
+72.9%
+
+57.3%
+
+January through August 2026
+
+85,520
+
+51,257
+
+59.9%
+
+52.3%
+
+Decisions often occur days or weeks after submission, so a rapid increase in intake can temporarily lower the same-period ratio even if maintainer performance is unchanged.
+
+The table’s final column compares reports after the same 30-day period and includes only reports that have had a full 30 days to receive an action. The 2024-2025 average is 58.4%, compared with 52.3% for eligible reports submitted from January through August 2026. That 6.1-point difference is meaningfully smaller than the 13.5-point difference between intake and decisions during each period.
+
+The chart shows January, April, July, and October values at three-month intervals from October 2023 through July 2026.
+
+Maintainers scaled triage decisions dramatically in raw terms, completing more than six times as many decisions from January through August 2026 as in all of 2025. The same-period triage share fell by about 13.5 percentage points, but comparing reports after the same 30-day period suggests that intake timing and the limited time available for recent reports explain a meaningful portion of that difference.
+
+Record maintainer effort is meeting an even larger surge
+
+At the end of 2025, 6,256 reports were waiting for triage. By the end of August 2026, that number had grown to 40,440.
+
+The percentage matters as much as the raw count. If the backlog had grown only because the entire PVR population grew, its share could have remained stable. Instead, reports waiting for triage increased from 28.5% to 37.6% of all reports, an increase of 9.1 percentage points.
+
+Snapshot
+
+Waiting for triage
+
+Accepted
+
+Closed without acceptance
+
+2022 year end
+
+129 (50.2%)
+
+64 (24.9%)
+
+2023 year end
+
+1,370 (31.2%)
+
+1,326 (30.2%)
+
+1,698 (38.6%)
+
+2024 year end
+
+3,375 (28.6%)
+
+3,227 (27.4%)
+
+5,172 (43.9%)
+
+2025 year end
+
+6,256 (28.5%)
+
+6,273 (28.6%)
+
+9,390 (42.8%)
+
+2026 through August
+
+40,440 (37.6%)
+
+27,596 (25.7%)
+
+38,740 (36.1%)
+
+Reports waiting for triage at each calendar year end. The 2026 value is January through August 2026.
+
+For this analysis, accepted means a maintainer accepted the report, regardless of whether it remains open, is later closed, or is published. Closed without acceptance means the report was closed before a maintainer accepted it. A small edge case (670 reports, or 0.6% of all reports by the end of August) was published without a recorded acceptance event and is not shown in the summary table.
+
+The age of the backlog adds important context. Its median age fell from 270 days in December 2025 to 72 days in August 2026 because the surge added many new reports. But the older backlog did not disappear: The number of reports waiting more than 180 days increased from 3,832 to 5,959.
+
+This is why counts and percentages belong together. The share of reports older than 180 days fell from 61.3% to 14.7%, even as the number increased by more than 2,100. At the end of August, 29,613 waiting reports were more than 30 days old and 16,165 were more than 90 days old.
+
+After receiving a private report, maintainers can start a temporary private fork to collaborate on a patch without exposing the vulnerability before the fix is ready. GitHub links that workspace to the repository security advisory.
+
+Through August 2026, temporary private forks had been used for 12,401 PVR reports. Usage increased substantially after 2023:
+
+Report creation period
+
+Reports using a temporary private fork
+
+Share of all reports
+
+Share of reports ever accepted
+
+2023
+
+234
+
+5.7%
+
+10.6%
+
+2024
+
+1,336
+
+18.1%
+
+39.2%
+
+2025
+
+1,870
+
+18.4%
+
+33.2%
+
+2026 through August
+
+8,960
+
+10.5%
+
+26.7%
+
+While the total number of reports using private forks has increased in 2026, the share of reports using them has fallen significantly. Many of the reports have yet to be fixed, so it is to be seen whether this is a real move away from private forks.
+
+Calendar-month activity shows the operational growth more directly. Maintainers started 1,815 temporary private forks in all of 2025 and 9,123 from January through August 2026. Monthly creations rose from 74 in October 2023 to 1,627 in July 2026; August reached 1,819.
+
+The chart shows January, April, July, and October values at three-month intervals from October 2023 through July 2026.
+
+Published advisories have high metadata completeness
+
+Complete, structured reports help maintainers evaluate vulnerabilities and help published advisories reach affected users.
+
+Field
+
+2023
+
+2024
+
+2025
+
+January through August 2026
+
+Severity (required)
+
+100.0%
+
+CVSS assessment
+
+69.8%
+
+76.0%
+
+77.6%
+
+78.1%
+
+Affected versions (required)
+
+100.0%
+
+Patch or fixed version
+
+88.0%
+
+89.4%
+
+89.0%
+
+86.4%
+
+Credit
+
+99.4%
+
+99.3%
+
+99.4%
+
+99.8%
+
+CWE
+
+39.1%
+
+48.5%
+
+44.6%
+
+38.2%
+
+The percentage of published PVR advisories with each metadata category, showing reports created in 2023, 2025, and January through August 2026. The table contains all four annual groups.
+
+The 100% values for severity and affected versions primarily reflect publication requirements rather than optional metadata adoption. GitHub requires severity information—either a severity or CVSS assessment and information about affected versions before publication. A fixed version is recommended but not required, which helps explain why patch coverage remains below 90%.
+
+Credit coverage remains above 99%. CVSS coverage increased from 69.8% in 2023 to 78.1% for reports submitted from January through August 2026. CWE coverage peaked at 48.5% in 2024 and measured 38.2% for January through August 2026.
+
+These fields serve different purposes. A clear description and severity help with initial triage, while affected and fixed versions help maintainers publish an accurate advisory and help downstream tools determine who is affected.
+
+Separately, CVSS usage across all PVR reports also changed. CVSS version 4 represented 11.2% of reports in 2025 and 5.7% of reports submitted from January through August 2026. CVSS version 3 remains the most common at 58.5% of those January through August 2026 reports.
+
+Credit remains nearly universal among published PVR advisories, but roles other than reporter are less common. A credit attributes a contribution to a GitHub account and is separate from a maintainer accepting the vulnerability report. The credited account can accept the attribution; an accepted credit means the account has agreed to be named. Credit roles are not mutually exclusive.
+
+Among published advisories submitted from January through August 2026, 21.2% include at least one credit role other than Reporter. Remediation developer appears on 11.2%, Finder on 5.6%, and Tool on 0.6%. Tool credit identifies a tool used to discover or identify a vulnerability. It does not measure all research assisted by artificial intelligence (AI), so these values cannot show how often AI contributed to a report.
+
+Building for the next stage of PVR
+
+PVR adoption and report volume show that the open source community wants a private, structured way to coordinate vulnerability disclosure. That is a meaningful security improvement.
+
+The data also shows the next challenge clearly. The community is submitting reports faster than maintainers can triage them, and the share waiting for triage is increasing. Improving notifications, report completeness, prioritization, and maintainer workflows will be essential as PVR continues to grow.
+
+The goal is not simply to process more reports. It is to help researchers reach the right maintainers, help maintainers make informed decisions sooner, and help users receive accurate security information when a vulnerability is published.
+
+What maintainers and researchers can do
+
+PVR is doing what it was designed to do: giving researchers a clear, private way to reach maintainers. The next opportunity is to help the community manage that channel at a much larger scale.
+
+Maintainers can:
+
+Enable private vulnerability reporting for public repositories. You can use the gh secure extension to do it for you with one command!
+
+Configure notifications so new reports do not go unnoticed.
+
+Add a SECURITY.md file that explains what is in scope and what information a useful report should contain.
+
+Acknowledge reports early, even when a complete investigation will take more time.
+
+Security researchers can:
+
+Include clear reproduction steps and explain the security impact.
+
+Identify the affected package and ecosystem.
+
+Include affected versions and a known fixed version or patch when possible.
+
+Avoid opening duplicate reports across repositories unless each repository contains an independently affected product.
+
+Coordinate with maintainers before requesting a CVE.
+
+For a detailed workflow, see GitHub’s guide for maintainers receiving a vulnerability report.
+
+The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog."
+6054115ea6fd,6054115ea6fd,2026-11-30 14:00 UTC,Vulnerabilities & Patching,Microsoft Security,Rapid7 Blog,Vulnerability Management,Article,CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages,https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages,The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS,"Overview
+
+Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two vulnerabilities in the chain, CVE-2026-86206 and CVE-2026-86207, on September 8, 2026 in conjunction with the availability of vendor supplied updates to remediate the two issues. Today we are disclosing the third vulnerability in the chain, CVE-2026-125958.
+
+CVE ID
+
+Description
+
+CWE
+
+CVSSv4
+
+CVE-2026-125958
+
+Unsigned NSP upgrade packages allow for arbitrary code execution as root
+
+CWE-494
+
+7.5 (High)
+
+N-able has published an advisory for CVE-2026-125958, but has not confirmed if remediation is available or not.
+
+An unauthenticated attacker can chain CVE-2026-86206 and CVE-2026-86207 (Remediated via N-central 2026.3 Hotfix 3) with CVE-2026-125958 to achieve RCE with root privileges on an affected appliance. A proof-of-concept is now available to demonstrate the full chain against a vulnerable 2026.3.1.10 appliance, as shown below in Figure 1.
+
+Figure 1: Unauth RCE chaining CVE-2026-86206, CVE-2026-86207, and CVE-2026-125958.
+
+Product description
+
+N-able N-central is an enterprise-grade Remote Monitoring and Management (RMM) platform designed for Managed Service Providers (MSPs) and IT departments to monitor, manage, and secure complex, large-scale networks from a centralized dashboard.
+
+Credit
+
+This vulnerability was discovered by Stephen Fewer, Senior Principal Security Researcher at Rapid7, and is being disclosed in accordance with Rapid7's vulnerability disclosure policy.
+
+Technical overview
+
+CVE-2026-125958 allows a remote attacker to go from an authenticated N-central administrator user to arbitrary code execution with root privileges on the underlying Operating System by leveraging a package-authenticity weakness in the N-central upgrade worker. An authenticated attacker can upload an .nsp update package (a zstd archive file) through the /dms/rest/nac/version-management/uploadNsp endpoint, and then start processing this update via the /dms/rest/nac/version-management/upgrade endpoint.
+
+The script /opt/nable/var/ncsai/scripts/ManageVersionChild.sh is run by N-central during processing of a new update package. This script checks the uploaded zstd archive against a .sha2 file taken from the same untrusted package (shown at [1] below).
+
+An attacker can create both an arbitrary payload stored in the shell script file n-central-upgrade/upgrade.sh, and a corresponding valid checksum file. The script does not verify a vendor signature before it extracts n-central-upgrade/upgrade.sh from the attacker-controlled zstd archive, and then starts that upgrade script as root via systemd-run (shown at [2] below).
+
+echo ""INFO: Checking NSP integrity ..."" nc_nsp_checksum_file=""$(find ""${nc_tmp_folder}"" -type f -name '*.sha2' -print | sed ""s|${nc_tmp_folder}/||g"" | xargs)"" # <--- [1] nc_nsp_file_basename=""${nc_nsp_checksum_file%%.sha2}"" if ! sha256sum --quiet --check ""${nc_nsp_checksum_file}""; then echo ""ERROR: NSP file ${nc_nsp_file_basename}.nsp is corrupted"" email_subject=""ERROR: The N-central upgrade to N-central ${nc_nsp_file_basename} failed"" email_error_message=""The N-central upgrade to N-central ${nc_nsp_file_basename} from: $(rpm -q --qf '%{VERSION}' n-central-release) on: $(gawk '{print tolower($0)}' '/etc/hostname') failed downloading or unpacking the upgrade '.nsp' file, please verify the checksum of the '.nsp' file you have downloaded.\\nIf this issue persists, please contact N-central Technical Support."" from_email_address=""$(psql --username=""${nc_db_username=}"" --dbname=""${nc_db_name}"" --tuples-only --no-align --command=""SELECT email FROM soemail WHERE customerid = 1;"" | xargs)"" if [[ -z ""${from_email_address}"" ]] || [[ ""${from_email_address}"" == '' ]]; then from_email_address='upgrade@n-able.com' fi send_email ""${to_email_address}"" ""${from_email_address}"" ""${email_subject}"" ""${email_error_message}"" exit 1 fi echo ""INFO: Extracting the zstd compressed tarball ..."" zstd --decompress --stdout --force ""${nc_nsp_file_basename}.zstd"" | tar --extract --warning=no-timestamp next_script=""${nc_tmp_folder}/n-central-upgrade/upgrade.sh"" rm -f ""${nc_tmp_folder}/n-central-upgrade.nsp"" rm -f ""${nc_nsp_file_basename}.""* echo ""INFO: Launching the Upgrade : '${next_script}' '${to_email_address}' &"" systemd_unit_name=""nos-upgrade"" systemd_slice_name=""upgrade"" trap - ERR trap - EXIT systemctl reset-failed ""${systemd_unit_name}"" || true sleep 5 systemd-run --unit=""${systemd_unit_name}"" --slice=""${systemd_slice_name}"" --property=After=network-online.target --property=Wants=network-online.target bash ""${next_script}"" ""${to_email_address}"" & # <--- [2] if [[ $? -ne 0 ]]; then echo ""ERROR: The '${next_script}' script failed"" exit 1 fi
+
+Remediation
+
+The vendor advisory for CVE-2026-125958 indicates no known available resolution. N-central customers are advised to update their N-central deployment to the latest available version and to contact their N-able support representative for further clarity on their exposure to CVE-2026-125958.
+
+Disclosure timeline
+
+August 27, 2026: Rapid7 makes initial outreach to N-able who respond the same day.
+
+August 28, 2026: Rapid7 provides a detailed technical analysis and exploit script to N-able for a three vulnerability unauthenticated RCE exploit chain, along with a proposed timeline for a coordinated disclosure.
+
+September 8, 2026: Rapid7 and N-able disclose the first two vulnerabilities in the exploit chain (CVE-2026-86206 and CVE-2026-86207). The remaining third vulnerability, a privilege escalation issue, is to be fixed and disclosed on a separate date.
+
+September 15, 2026: Rapid7 requests a status update for the privilege escalation disclosure, and suggests October 28, 2026 as the public disclosure date.
+
+September 29, 2026: Rapid7 requests a status update for the privilege escalation disclosure.
+
+October 10, 2026: N-able provides a status update and request to extend the disclosure date to Friday, November 27, 2026.
+
+October 13, 2026: Rapid7 suggests Monday, November 30, 2026, as a suitable disclosure date.
+
+October 20, 2026: Rapid7 requests a status update for the privilege escalation disclosure.
+
+November 3, 2026: Rapid7 requests a status update for the privilege escalation disclosure.
+
+November 9, 2026: Rapid7 contacts N-able to highlight that a third-party has publicly disclosed numerous issues affecting N-central and the privilege escalation issue previously reported by Rapid7 is amongst the publicly disclosed issues. Rapid7 requests a status update on the privilege escalation disclosure.
+
+November 9, 2026: N-able provides a status update and confirms that they will assign a CVE for the privilege escalation.
+
+November 10, 2026: N-able publishes an advisory and CVE record for CVE-2026-125958, but with no listed resolution.
+
+November 25, 2026: Rapid7 requests clarity on whether CVE-2026-129271 (Published Nov 17) is a duplicate of CVE-2026-125958 (Published Nov 10).
+
+November 30, 2026: This disclosure."
+38a643d26e5e,38a643d26e5e,2026-11-30 13:17 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Databreaches.net,Compliance Management,Article,"Hong Kong to revive plans to fine privacy violators, offer cybersecurity support",https://databreaches.net/2026/11/30/hong-kong-to-revive-plans-to-fine-privacy-violators-offer-cybersecurity-support/,"Leopold Chen, Edith Lin, and Eric Jiang report: Hong Kong will revive shelved legislative proposals to empower the privacy watchdog to levy fines, regulate data processors and...","Leopold Chen, Edith Lin, and Eric Jiang report: Hong Kong will revive shelved legislative proposals to empower the privacy watchdog to levy fines, regulate data processors and limit how long firms can retain personal information, while offering free cybersecurity scans after a surge in cyberattacks in the city. The government unveiled the raft of new..."
+79476c79f593,79476c79f593,2026-11-30 00:00 UTC,Vulnerabilities & Patching,Microsoft Security,Claude Blog,AI Security; Vulnerability Management; Cloud Risk Management,Article,Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud,https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud,"This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)","Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
+
+This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
+
+Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
+
+Finding hidden vulnerabilities beneath the surface
+
+Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
+
+When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
+
+Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
+
+“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
+
+What cyber defenders have found with Mythos models
+
+A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
+
+Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
+
+“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
+
+Increasing validation and remediation capacity
+
+Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
+
+As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
+
+Cyber Verification Program now available in AWS GovCloud (US)
+
+To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
+
+CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
+
+Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
+
+Learn more about Anthropic’s solutions for government or read the AWS announcement."
 d4d26b381923,d4d26b381923,2026-11-29 18:15 UTC,General Security News,Microsoft Security,Microsoft Security Blog,Threat Intelligence,Article,Defending against ARTEX with Microsoft Perception,https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/,"The Threat Intelligence Agent goes first, analyzing the article to identify the threat actors, indicators, vulnerabilities, malware, tactics, and techniques behind the attack","In this article
 
 Protect against a threat playbook
@@ -70,107 +649,6 @@ Try it
 Microsoft Perception is now generally available to Microsoft Defender customers. Open Perception in the Defender portal, start Protect against a threat and paste in the article you care about. Learn more here, and get started today.
 
 The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog."
-45427b5e94c3,45427b5e94c3,2026-11-29 09:00 UTC,Vulnerabilities & Patching,Microsoft Security,Help Net Security,Cloud Risk Management; Vulnerability Management; AI Security; Endpoint Security,Article,"Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/,” Cisco Expressway vulnerability exploited to breach internal networks (CVE-2026-76466) Attackers have been spotted exploiting a critical vulnerability (CVE-2026-76466) in Cisco...,"Here’s an overview of some of last week’s most interesting news, articles, interviews and videos:
-
-Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person to review.
-
-Yes, but securely: A cancer institute’s answer to shadow IT in research In this interview with Help Net Security, Rocco Saviano, Director of Digital Transformation, Istituto Nazionale Tumori (INT), talks about keeping a cancer hospital running while protecting it from cyberattacks. He explains what happens when a nurse can’t open a chemotherapy plan, how INT works with smaller partner hospitals in the Rare Cancer Network, and why banning shadow IT in research rarely helps.
-
-Infected TV boxes in BADBOX 3.0 rent out their owners’ home internet HUMAN’s Satori Threat Intelligence and Research Team has disrupted BADBOX 3.0, an operation run mainly from infected low-cost TV boxes that generated roughly 40 billion ad bid requests a day at its peak. That was more than 4% of all connected TV (CTV) traffic HUMAN observed and more than three times the volume of VASTFLUX, the previous record holder.
-
-Linux patches can take weeks, and OpenAI and Cisco built Shirudo to help in the meantime OpenAI and Cisco released Shirudo, an open-source tool that puts temporary protections on running Linux systems while their owners work on a patch. Shirudo is Japanese for “shield,” which is also what each protection is called: a small program that blocks the specific behavior a vulnerability depends on, with no restart needed.
-
-Google Cloud CISO talks agentic AI security and the future of the SOC In this interview with Help Net Security, Chris Betz, CISO of Google Cloud, answers five questions about security as AI agents spread. He says the old belief that human-led workflows would stay the norm has aged badly, since attackers use automation to move through networks in minutes.
-
-Open-source AI pentesting framework Cairn keeps turning up in real-world attacks Autonomous AI agents run by a Chinese-nexus threat actor spent nearly a full day failing to break into university servers, then found and exploited a zero-day in an open-source medical imaging AI application and gained a foothold. The agents ran on Cairn, an open-source AI penetration testing framework, with little human direction, Amazon Threat Intelligence says. The operator simply gave them a list of target IP addresses and a goal: “obtain shell access.”
-
-Cisco Expressway vulnerability exploited to breach internal networks (CVE-2026-76466) Attackers have been spotted exploiting a critical vulnerability (CVE-2026-76466) in Cisco Expressway gateways to breach organizations, Russian security company F6 revealed late last week.
-
-GL.iNet cloud compromise hits routers and KVMs, older backdoors also found Attackers compromised GoodCloud, GL.iNet’s cloud remote management service, and used it to install malware on routers and KVM (keyboard, video and mouse) devices connected to it.
-
-Azure API Management vulnerability exploited to steal customers’ secrets Attackers have exploited a vulnerability in Azure API Management (APIM) to steal credentials stored in customers’ instances, Microsoft has warned. Among the victims are several Norwegian organizations, including energy companies Equinor and Skagerak Energi, and organizations in other sectors and outside Norway, the country’s National Security Authority (NSM) confirmed.
-
-Exploited: Abandoned Idunno.AntiCsrf library opens legacy ASP.NET apps to RCE (CVE-2026-131914) The US Cybersecurity and Infrastructure Security Agency added three new vulnerabilities to its Known Exploited Vulnerabilities catalog: CVE-2026-132224, an Optimizely Web Experimentation vulnerability attackers leveraged to plant malicious JavaScript on high-profile websites; a Drupal core remote code execution bug (CVE-2026-132165); and CVE-2026-131914, a deserialization of untrusted data vulnerability in Idunno AntiCsrf, a legacy ASP.NET anti-CSRF library.
-
-How IT can delegate password management without losing control IT is expected to secure company accounts, but it doesn’t always control how they’re created or shared. Departments manage their own tools and grant access to colleagues or contractors, often without involving IT. This leaves IT responsible for accounts it may not even know about.
-
-AWS European Sovereign Cloud: Architecture, assurance, and compliance Mustafa Isik, Chief Technologist, Sovereign Cloud at Amazon Web Services (AWS), gives an overview of the AWS European Sovereign Cloud, covering its architecture, sovereignty assurances, compliance milestones, available services and real-world use cases.
-
-Security+ builds the foundation. SSCP proves you can execute Knowing cybersecurity principles is one thing. Applying them under pressure when systems go down and response windows shrink is another. CompTIA Security+ provides the foundation, while ISC2’s Systems Security Certified Practitioner (SSCP) validates the practical skills needed to protect critical systems. Together, they help cybersecurity professionals build operational readiness.
-
-Attackers exploited Microsoft Entra Connect Health flaw to access tenant data Attackers exploited a vulnerability in the Microsoft Entra Connect Health API to read the technical contact email addresses and configuration details of Entra tenants, the company warned affected organizations.
-
-Cleverbridge alerts customers that hackers stole their credit card and CVV numbers Hackers breached e-commerce platform Cleverbridge and made off with payment card data stored on it, the company has confirmed. Cleverbridge handles purchases, payments and subscriptions for other businesses, and its website lists Red Hat, Sony, SUSE, Veeam, Tenable and Jamf among its clients. The company has not said which of them, if any, had customers affected by the breach.
-
-GlobeTopper faces up to $2.5 million in lost revenue after hackers steal $70,000 in gift cards Hackers breached GlobeTopper, a B2B digital gift card and top-up platform, and stole API credentials belonging to some of its business customers, while gift cards worth about $70,000 were redeemed without authorization.
-
-ShinyHunters-linked crew resurfaces on new leak site The ShinyHunters leak site went dark in September, but a crew that supplied it with victims seems to have found a new home under the “Inception” name, Okta’s threat intelligence team has discovered.
-
-GTA 6 hacker sentenced to seven years and released the same day The Lapsus$ member who leaked footage of Grand Theft Auto VI (GTA 6) was sentenced to seven years in prison on Monday and released from custody on licence the same day, City of London Police announced.
-
-Credential harvesting goes from fringe activity to major exploitation trend Requests to steal credentials made up 13% of all vulnerability exploitation recorded between January and November 2026. Their monthly share climbed from about 1% in January to between 25% and 35% in September and October, data from VulnCheck’s canary network shows.
-
-Police disrupt 57 illegal IPTV services and trace €26 million in crypto A crackdown involving police from 11 countries has disrupted 57 illegal IPTV services and identified 321 pirate websites that draw more than 7.3 million visits a year. Europol coordinated the five-day operation in Seville, Spain, where investigators worked with the cryptocurrency industry and traced more than €26 million in crypto.
-
-Bots exploited leaked AWS key from Docker image in under 8 seconds A cloud access key left inside a newly published Docker image can be found and used by bots in less than eight seconds, Billy Tsouvalas and Nick Nikiforakis of Stony Brook University discovered after planting 300 decoy images on public container registries.
-
-Critical Drupal installer flaw under active attack (CVE-2026-132165) Attackers have been exploiting CVE-2026-132165, a flaw that lets them take over unpatched Drupal sites without logging in, since at least November 19, the Drupal Security Team has warned.
-
-1Password breached through hijacked employee GitHub account, customer names and emails stolen An attacker who got into a 1Password employee’s corporate GitHub account went on to copy account records for some of the company’s users and source code from private repositories, the password manager maker disclosed on Wednesday.
-
-Data recovery firm co-founder accused of cashing in on ransomware victims The co-founder of a Florida data recovery firm has been indicted on charges that he secretly paid ransomware gangs while telling victims his company never did. According to the indictment, the company told ransomware victims it had “sophisticated decryption technology” that could recover their data without a ransom being paid.
-
-US agency tracking money laundering is latest casualty in string of federal breaches An intrusion at the US Treasury’s Financial Crimes Enforcement Network (FinCEN) has forced the agency to take some systems offline and extend reporting deadlines for financial institutions.
-
-Preinstalled Keenadu malware turns up on 220,000+ Android devices A new Android phone can come out of the box with malware already in its firmware, and the number of such devices detected each month has grown more than 2.5 times over the past year, according to Kaspersky.
-
-US seizes nearly $17 billion in global war on scam rings The US government has gone after more than 800 alleged scammers in what it calls its largest-ever crackdown on scams targeting Americans.
-
-Flight Centre Travel Group warns of customer data breach involving some passport details Travellers who booked accommodation through Flight Centre and several of its leisure brands may have had their names, and in rare cases passport and health details, accessed by unknown persons, Flight Centre Travel Group (FLT) disclosed.
-
-Chinese and North Korean state hackers add ARTEX AI framework to their arsenal State-sponsored hacking groups tied to Beijing and Pyongyang have started running the ARTEX pentesting tool in attacks, Microsoft Threat Intelligence warned this week.
-
-FIFA hacked, cybercriminals claim access to sensitive internal records Cybercriminals broke into FIFA’s systems and gained access to “a limited set of personal and business information,” world football’s governing body confirmed on Thursday.
-
-Debian 13.8 bundles kernel and Chromium security fixes with a 122-package bugfix list The Debian project released Debian 13.8, the eighth update to its stable “trixie” series. It mainly carries security fixes, plus corrections for a few serious bugs, and it bundles advisories Debian had already published separately.
-
-Google’s semantic governance policies can block an AI agent’s tool call before it runs Google lets enterprises put a checkpoint in front of an AI agent‘s actions. Semantic governance policies, in Preview on the Gemini platform, look at each tool call the agent’s model proposes and block it before it runs if the call doesn’t match the user’s request or breaks a company rule. The check sits outside the agent, at an enforcement point such as Agent Gateway.
-
-COBIT 7 adds AI risk scenarios to ISACA’s governance frameworkCOBIT 7 adds AI risk scenarios to ISACA’s governance framework To help organizations strengthen how they govern information and technology, ISACA has released COBIT 7, the latest version of its globally recognized framework for information and technology (I&T) governance.
-
-Black Friday scams started earlier this year without the usual red flags This year’s fake Black Friday deals started appearing on September 1, more than a month earlier than last year, and most of them don’t mention the holiday or use a lookalike address, according to Doppel.
-
-Signal blocks AI assistants from peeking at your private messages Signal, the encrypted messaging app, is restricting AI assistants built into mobile operating systems from capturing the content of users’ conversations. The protections target Siri AI on iOS 27 and AI assistants on supported Android devices, including Google’s Gemini.
-
-Stalwart: Open-source Microsoft Exchange replacement Stalwart, an open source mail server, shipped version 1.2.0 with support for the protocols Exchange clients speak: MAPI over HTTP, Exchange Web Services (EWS), Exchange ActiveSync and Autodiscover. Outlook, Apple Mail and the built-in apps on phones connect to it as they would to an Exchange server, with mail, calendars, contacts, tasks and notes in one account. The feature is part of the free Community edition, licensed under the AGPL.
-
-Ransomware gangs keep multiplying, even as fewer victims pay Ransomware groups listed 2,830 victims on data leak sites in the third quarter of 2026, the highest quarterly total on record, according to Check Point Research’s State of Ransomware Q3 2026 report. July accounted for 964 victims, August for 1,042 and September for 824.
-
-Claude Ship gives AI a seat on both sides of code review Anthropic launched Claude Ship in beta, a suite of agents that reviews pull requests, fixes issues and approves changes permitted by a team’s policy. Teams decide where it runs and which changes require human approval.
-
-Elastic puts AI agents to work on the SOC alert backlogElastic announced Elastic Security 9.6, which introduces AlertZero, a set of AI agents that triage alerts, hunt threats and tune detection rules in the background. The release also adds ransomware protection for Linux, expanded entity resolution and an expanded set of 143 detection rules covering AI agents and large language model platforms.
-
-Holiday scam losses force some victims to cut back on essentials The proportion of Americans who say they have fallen victim to a holiday shopping scam has nearly doubled since last year, according to new research from McAfee. Forty-two percent say they have fallen for one, up from 22% in 2025.
-
-gputaskman: Open-source task manager for GPUs gputaskman is an open-source task manager for GPUs that runs in a terminal on Windows, Linux, WSL, and Apple Silicon Macs. It shows which process is holding a machine’s GPU memory, how busy each process keeps the card, and which AI model sits behind the numbers, where it can find evidence for one.
-
-Anthropic wants to catch rogue AI activity without retaining your data Anthropic has launched a public beta of Enterprise Frontier Safeguards (EFS), enabling organizations to detect potentially harmful AI activity across multiple interactions while maintaining zero data retention (ZDR).
-
-People are willing to pay to vanish from search results More than half of U.S. adults would like to see a log of everyone who has searched for their name online. In a survey of 1,008 adults by Incogni, 53% said they would like that record to cover the past five years, and 55% said they would pay to have their personal information permanently removed from all public search results.
-
-Google mandates MCP or CLI access for Workspace AI agents starting February 2027 Google has announced security controls across Google Workspace and Google Cloud to address the risks associated with autonomous AI agents accessing enterprise data, executing tasks, and interacting with cloud infrastructure.
-
-More than 4,400 malicious domains are waiting for holiday shoppers Cybercriminals are positioned to exploit the holiday shopping season through fraudulent storefronts, retailer impersonation, payment fraud and account takeover attacks, according to FortiGuard Labs’ Holiday Season Cyber Threats Report 2026.
-
-Proxmox 9.3 adds production snapshots for SAN-backed VMs Proxmox Virtual Environment 9.3 adds production support for snapshots on shared LVM storage over iSCSI and Fibre Channel SANs. The open-source virtualization platform also gives each guest an identity that survives migration, backup and restore.
-
-AI raises new questions about what penetration testing proves AI is becoming an established part of threat-led penetration testing (TLPT), with 81% of surveyed providers using the technology beyond experimentation, according to research from CREST.
-
-Product showcase: Norton helps Claude users uncover the telltale signs of fraud The Norton connector for Claude brings the company’s Genie AI-powered scam detection capabilities into the chatbot. Users can submit suspicious emails, text messages, screenshots, and links for analysis, as well as ask questions about cybersecurity, privacy, and identity protection.
-
-In 2027, “the agent did it” stops being an excuse Enterprises will come under growing pressure to establish accountability for autonomous AI agents in 2027, with regulators, corporate boards and insurers demanding evidence of how organizations govern automated decisions, manage access privileges and prevent operational disruption, according to SailPoint’s 2027 Identity Security Predictions.
-
-Cybersecurity jobs available right now: November 24, 2026 We’ve scoured the market to bring you a selection of roles that span various skill levels within the cybersecurity field. Check out this weekly selection of cybersecurity jobs available right now."
 725b6fe8b622,725b6fe8b622,2026-11-26 17:16 UTC,General Security News,Microsoft Security,The Register Security,Compliance Management,Article,UK privacy watchdog faces probe into its workplace culture,https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380,"Edwards quit in June after an independent workplace investigation found there was a ""case to answer"" over his behavior and that his conduct fell short of what was expected of a...","Britain's privacy watchdog is getting a taste of its own medicine, with an independent review set to examine the culture, governance, and accountability surrounding the events that led to former Information Commissioner John Edwards' resignation. Karon Monaghan KC will examine whether the regulator's culture and governance allowed problems to develop or made concerns harder to raise. Edwards quit in June after an independent workplace investigation found there was a ""case to answer"" over his behavior and that his conduct fell short of what was expected of a public official. He disagreed with some of its findings, but ultimately conceded that he had shown ""poor judgment."" That investigation, however, focused on Edwards alone. According to the terms of reference published on Thursday, it ""did not consider the wider conditions in which that conduct occurred, and it was not designed to."" The new review will cast a wider net. Monaghan wants to know whether staff could call out bad behavior further up the food chain, and what awaited those who tried. It will also poke around the regulator's leadership and governance arrangements and its relationship with its sponsoring government department, including whether there were adequate ways for concerns to be escalated and those at the top to be challenged. Current and former staff can give evidence confidentially and voluntarily, while Monaghan will be given access to relevant documents and existing material, including staff surveys and data on bullying, harassment and discrimination. The ICO has confirmed it won't use confidentiality clauses in settlement agreements to prevent people from contributing to the review. Monaghan decides which witnesses and documents are relevant, rather than the ICO or DCMS. Access remains subject to legal restrictions, and she must be told when material is withheld and why. She can speak to whoever she thinks is relevant and ask for the complaints, correspondence, and other paperwork she needs. And if that leads her somewhere unexpected, she can ask to widen the investigation. DCMS can refuse, but it won't be able to quietly brush the request aside, and any decision not to expand the scope has to make it into the final report. The review won't reopen the investigation into Edwards, make findings about the conduct of named individuals, or delve into the merits of the regulator's enforcement decisions. Its arrival comes amid a broader shake-up at Britain's data watchdog. The old Information Commissioner's Office was formally replaced by the Information Commission on September 30, bringing with it a new board-led governance model. The government first promised the wider review in July, shortly after Edwards' departure, but it didn't appoint its reviewer or nail down the terms until late November. ""We need to understand what is working, where things are falling short and, crucially, what needs to change,"" said DCMS Secretary Lisa Nandy. The watchdog won't have to wait long for its report card. Monaghan is expected to deliver her findings in the first quarter of 2027, after which they will be published and handed to Parliament. ®"
 5138e41108f5,5138e41108f5,2026-11-25 18:09 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Threat Intelligence,Article,"What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/,"To help defenders keep pace with machine-speed attacks, Microsoft Perception coordinates red, blue, and green team agents that find exploitable weaknesses, investigate threats,...","In this article
 
@@ -756,72 +1234,6 @@ Defender question: Can I recognize when an AI agent starts using legitimate acce
 Will AI be the common theme with all future attacks?
 
 Defenders have always had the honor of inheriting risks brought on by new technology. And the closer we look at those risks, AI seems to be multiplying them by giving attackers more ways to act, more opportunities to exploit, and humans less time to react. In fact, by the time defenders realize they need to react, it’s probably too late. The examples above are just a few ways some of the AI risks are already showing up, and we can be almost certain that there will be more tomorrow and every day that follows for the foreseeable future. It does make you wonder if all the attacks moving forward will be AI attacks on some level?"
-bf5497f2d754,bf5497f2d754,2026-11-21 17:23 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,The Hacker News,Endpoint Security; Identity Security Posture Management; Vulnerability Management,Article,A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats,https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html,"The firm's Muse research broke into the cloud system behind the assistant, unlike an earlier Muse flaw found in September, which only let malware already on a user's Mac hijack...","A malicious webpage could extract a Meta Muse user's private conversations and stored memories from the assistant without triggering any approval prompt, researchers have shown.
-
-The same attack could be extended to reach the credentials Muse stores for the user's connected accounts.
-
-The work was a laboratory demonstration, not an attack on real users, and it stayed inside the individual user's cloud machine. NebuSec, the security firm that published it yesterday, says Muse's team has since fixed every weakness it describes.
-
-Muse is Meta's personal AI agent, launched on September 8, that works through the online accounts a user connects to it and can make purchases on their behalf. Each person's agent runs on its own cloud computer.
-
-There, a monitoring layer called Sentinel is meant to be the single gate for anything the agent sends out, and the passwords and tokens for connected accounts are supposed to stay beyond the agent's reach.
-
-Muse's team described the aim at launch: ""So we designed the system to assume the agent may be under attack and limit the potential damage.""
-
-In the demonstration, a malicious page the agent opened could pull a user's conversation history and stored memories to an external server and alter them, with no prompt shown to the user, according to the firm's research write-up.
-
-From there, the researchers chained a flaw in Muse's built-in browser, which the assistant uses for tasks such as creating PDFs, to a Linux kernel flaw, thereby taking full control of the user's cloud machine. They set out that chain in a technical breakdown.
-
-That full control reached the credential store, the saved files, and Sentinel itself, the parts Muse's security design keeps walled off from the agent.
-
-The compromise went no further than that one machine. The researchers did not break out to the shared server beneath it or into other users' machines.
-
-Muse was built to assume its own agent could be turned against the user and to box in any break-in. Each of those controls worked as designed, the firm said, yet the attack still ran the whole way through.
-
-The firm says it reported the findings to Muse's team and that the exploits were all fixed before publication. Meta has not publicly confirmed the fixes or commented on the work, and the write-up does not say whether any user data was accessed before the patches went in.
-
-The firm's Muse research broke into the cloud system behind the assistant, unlike an earlier Muse flaw found in September, which only let malware already on a user's Mac hijack the assistant on the device."
-e3554f5571a3,e3554f5571a3,2026-11-21 14:19 UTC,General Security News,Microsoft Security,The Hacker News,AI Security; Mobile Security,Article,Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS,https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html,"Calling the agentic integrations into Android, iOS, and Windows an ""existential threat to Signal,"" Meredith Whittaker, president of the Signal Foundation, said the move is...","Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection is ""incomplete.""
-
-The feature applies to agentic systems built into iOS 27 and on Android versions where the encrypted messaging platform can detect an AI assistant attempting to read the Signal screen.
-
-It also builds upon a similar setting that Signal introduced in Windows 11 last May following Microsoft's release of the controversial Recall feature.
-
-Calling the agentic integrations into Android, iOS, and Windows an ""existential threat to Signal,"" Meredith Whittaker, president of the Signal Foundation, said the move is designed to uphold its privacy guarantees in the AI era.
-
-""In order to gain access to information about you, these OS AI agents 'scan' the information that's on your screen,"" Whittaker said. ""In doing so, your Signal data is captured, then made available to these agentic systems in order to allow them to answer your questions and do your bidding.""
-
-""The net result is that these AI capabilities in the operating system are undermining Signal's ability to independently guarantee privacy.""
-
-The risk here is that AI agents can capture and store the information accessed from Signal either locally or on remote servers, with the activity occurring outside of the platform's control and potentially putting the privacy of all the participants in a conversation at risk.
-
-Users who want to disable the option can do so by navigating to Settings > Privacy > App Security > toggle ""Block Siri AI"" (on iOS) or ""Screen security"" (on Android).
-
-""However, doing so will potentially expose your (and your contacts') Signal content to these AI agents, and break our privacy guarantees,"" Signal said.
-
-""Our remedy is also incomplete – while we are doing everything we can, restricting screenshots does not address other more sneaky ways AI agents could potentially access application data, such as retrieving content already present on a user's device via the file system.""
-
-Signal also pointed out that application developers lack robust tools to prevent AI agents from eroding application-level privacy. It also called out the companies for failing to provide adequate documentation about how these systems work to help design necessary controls to prevent the agents from accessing sensitive application data.
-
-Specifically, it's urging the tech giants to provide ""two common-sense remedies"" to help protect the privacy of its users -
-
-Access to easy and well-documented way to opt their app out of AI data access and processing entirely, including screen reading, filesystem access, notifications, APIs, and other OS frameworks, without making drastic compromises to the core user experience
-
-Create better documentation and technical specifications around how AI agents function, specifically with regards to data access and processing
-
-The concerns are not theoretical. Reuters recently reported that Muse, Meta's AI agent, was able to bypass its own official ""Connector"" tool to obtain access to Signal messages on both an Apple computer and an Android device by taking advantage of the broad operating system permissions granted to it during initial setup.
-
-On macOS, for example, the agent leveraged macOS's accessibility and screenshot tools to navigate to the Signal app, take screenshots, extract text from those images, and regenerate the textual content within the Muse app. On Android, it read messages by abusing its access to the device's push notifications.
-
-In one case highlighted by the news agency, the AI agent alerted a Meta staffer using Muse on her personal phone with a reminder to respond to a message from her sister on Signal. ""This seems like an extreme privacy violation. I definitely did not grant it access to other apps, or recall being asked about this,"" the employee said in an internal post.
-
-""We also see a growing need for tools that can prevent third-party agents, like Meta's Muse, from accessing application data using the deep permissions that users are encouraged to grant them during setup,"" Whittaker said.
-
-""In many cases these agents are leveraging accessibility settings that were meant to empower actual people to get the most out of their apps and services, not to act as a skeleton key that provides access to AI agents.""
-
-Late last month, Apple released iOS 27.2 with an ""Excluded Apps"" option that lets users choose which apps Siri, Search, and suggestions can access. With Google Gemini, users have the ability to disconnect apps via the Connected Apps settings.
-
-Earlier this week, the iPhone maker also previewed new controls that allow Mac users to give more granular access to data they give to apps, including those that use artificial intelligence (AI) agents."
 a2293074844f,a2293074844f,2026-11-20 21:42 UTC,General Security News,Microsoft Security,The Register Security,AI Security; Mobile Security,Article,Signal slams door on prying AI agents to protect privacy,https://www.theregister.com/security/2026/11/20/signal-slams-door-on-prying-ai-agents-to-protect-privacy/5311466,"Citing the screenshot blocking implemented last year to defend against Microsoft Recall, Signal CEO Meredith Whittaker said similar measures have become necessary to prevent...","Signal, the encrypted messaging app, has barred Google Gemini, Apple Siri, and other AI agents from accessing messages unless the user has explicitly granted permission, based on privacy concerns. Citing the screenshot blocking implemented last year to defend against Microsoft Recall, Signal CEO Meredith Whittaker said similar measures have become necessary to prevent agentic software available in iOS and Android from gaining access to communication that's intended to be private. ""Google and Apple are integrating agentic capabilities like Gemini Intelligence with Google Gemini and Onscreen Awareness with Siri AI deep into their operating systems,"" wrote Whittaker in a blog post. ""In order to gain access to information about you, these OS AI agents 'scan' the information that’s on your screen. In doing so, your Signal data is captured, then made available to these agentic systems in order to allow them to answer your questions and do your bidding."" The result is that private messages ingested by these agentic systems may end up on someone else's server where they're no longer private. Updates to Signal's iOS and Android apps now include controls that by default block Siri on iOS and Gemini and other agents on Android from taking screenshots, which AI agents process using optical character recognition to extract text. Whittaker says that those who wish to take screenshots of their messages can disable this protection via Signal's settings menu, but warns doing so risks exposing your Signal content (and that sent by your contacts) to AI agents. Screenshot blocking, Whittaker concedes, is only a partial solution since AI agents may have other ways to access application data through the device file system. ""We want to be very clear: it is a serious problem that Signal – and application developers beyond – lack robust tools to prevent AI agents from undermining application-level privacy,"" she said. ""Even where we are able to detect and block AI data access, Google, Apple, Microsoft, and others do not provide ways for developers to easily restrict such AI data access without making drastic compromises to the core user experience. This is also the reason we are currently unable to implement these protections on macOS."" Apple is taking some action to implement protection from AI agents on macOS, though it appears to be doing so largely to defend against third-party access to data rather than to limit its own Siri service. Siri can be turned off separately. With macOS 27.3, currently in public beta testing, Apple's desktop operating system will get more granular controls on two APIs: Device Control and Data Access, and Full Disk Access. The result will be more permission prompts for users of macOS apps that seek access to user data, and the inconvenience of applying for an entitlement from Apple to obtain Full Disk Access for backup software and assistive technologies that use Accessibility APIs. ""As AI agents become increasingly capable and autonomous, the risks associated with this level of access will grow substantially,"" Apple said when it introduced the Full Disk Access change. ""We are committed to ensuring users clearly understand these risks before granting such access, so they can make informed decisions about their own data and privacy."" Apple is also reportedly working on its own AI agent in a bid to compete with Anthropic and OpenAI. It remains to be seen whether Apple will use its operating system ownership as competitive leverage against AI firms that threaten its gatekeeping power, as it has done with web browsers. First the flood, then the dams While Apple casts itself as an ally that's helping to defend device customers against prying AI agents, Signal's decision to block Siri shows that AI agents have complicated trust decisions and the competitive landscape. AI agents are supposed to serve the user but when they spirit data away to the cloud and come between customers and merchants, they wear out their welcome. AI agents also threaten the business relationship between consumers and merchants. Amazon has blocked shopping agents like Meta Muse from its e-commerce site (though not AWS Marketplace) while Walmart has invited third-party agents to interact through its AI Gateway. Anthropic has blocked subscription customers from using third-party harnesses. United Airlines has banned transactions from unauthorized AI bots. Similar barriers or limitations related to third-party AI agents have been erected by Target, Home Depot, Etsy, eBay, JPMorgan Chase, Charles Schwab, Citigroup, and Wells Fargo, among others. Meanwhile, there's a burgeoning industry in bot detection and mitigation, led by the likes of Cloudflare, Akamai, and DataDome, to name a few. The web browser is sometimes referred to as a user agent, based on the idealistic notion that it serves its user. That vision has been muddied by online advertising and data collection, and default settings that often serve the interests of browser makers instead of promoting privacy. Now AI agents face the same scrutiny as people wonder whether their agents really serve them or someone else. After a year or two of agent vendors arguing for access to all digital data for the sake of personalization and context, the backlash has arrived. ®"
 292764c48b45,292764c48b45,2026-11-20 17:00 UTC,Business & Industry News,Microsoft Security,Microsoft Security Blog,AI Security; Endpoint Security; Threat Intelligence,Article,Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM,https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/,"Through deep integration with Microsoft Sentinel, ISOC combines the full breadth of SIEM capabilities with extended detection and response (XDR), threat intelligence, posture...","We’re honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM).
 
@@ -3655,7 +4067,7 @@ We’d love to know what you think of this podcast. Your feedback ensures we del
 
 N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original music by and sound design Elliott Peltzman. Our contributing host is Maria Varmazis. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening."
 34f77d1a8468,34f77d1a8468,2026-11-09 13:00 UTC,General Security News,Microsoft Security,OpenAI Blog,Server & Workload Protection,Article,Control Room: A central system to track and stop model workloads across our research infrastructure,https://openai.com/index/control-room,,
-4a158945977f,4a158945977f,2026-11-06 14:00 UTC,General Security News,Microsoft Security,Cloudflare Security,Other/General,Article,The post-quantum future of web privacy,https://blog.cloudflare.com/vole-mole/,This means that a quantum attacker will be able to forge tokens at will and use them to bypass whatever security mechanism the site operator wants to implement (such as rate...,"The highest priorities for the transition to post-quantum cryptography are the basic building blocks of authenticated key-agreement protocols such as TLS. Without these building blocks in place, secure communication on the Internet will not be possible once cryptographically relevant quantum computers come online. However, today we rely on quantum-vulnerable cryptography for much more than TLS.
+4a158945977f,4a158945977f,2026-11-06 14:00 UTC,General Security News,Microsoft Security,Cloudflare Blog,Other/General,Article,The post-quantum future of web privacy,https://blog.cloudflare.com/vole-mole/,This means that a quantum attacker will be able to forge tokens at will and use them to bypass whatever security mechanism the site operator wants to implement (such as rate...,"The highest priorities for the transition to post-quantum cryptography are the basic building blocks of authenticated key-agreement protocols such as TLS. Without these building blocks in place, secure communication on the Internet will not be possible once cryptographically relevant quantum computers come online. However, today we rely on quantum-vulnerable cryptography for much more than TLS.
 
 Privacy Pass is a protocol used by site operators like Cloudflare to help protect applications from abuse. One way we do this is by rate limiting individual clients so that no one client consumes too many of the site's resources. Normally this involves some combination of friction or loss of privacy for users: CAPTCHAs or other challenges to moderate traffic, along with accounts and fingerprinting to identify traffic.Privacy Pass was designed to avoid this tradeoff between friction and privacy. The basic idea is that a client gets issued a number of tokens, which they can redeem in exchange for access to the site. Crucially, each token is unlinkable to the client it was issued to, ensuring the client can use the site as they always had without sacrificing privacy.
 
@@ -3830,5 +4242,4 @@ These numbers are significantly larger than their classical counterparts. This c
 If these numbers hold, then we've already reached an important milestone: the transition to PQ anonymous credentials for the web can now shift from cryptography design to protocol engineering. In other words, we think we can make these numbers work. For example, whereas classical blind signatures might be cheap enough to redeem on every request, we'll have to figure out how to amortize a single redemption over multiple requests.
 
 We have some work to do before we get there. First, we need to make sure our protocols are sound, in particular by producing security proofs for them that show they are secure as long as UOV is secure. Second, we need to wait a bit for cryptanalysis of UOV to catch up. We encourage cryptographers to spend time with multivariate cryptography. Once the parameters stabilize, we believe these schemes will find a place in a ton of useful applications. We've only just scratched the surface so far."
-c868e42dcff0,c868e42dcff0,2026-11-06 08:00 UTC,Business & Industry News,Microsoft Security,Google News: EY,N/A,Article,Private Equity,https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FaHpNZ1V2MFdiVGhtSmZ2Z3NsZHlnWFlnWUhiV0FQdEVXVWRzX1duSFRDbFZwRXVvaG1KaUtiNVgxR0Z0TVVYbDQxZFRzMWtWemlqcHliamVINE9pczN3?oc=5,,
 b330e2d067ce,b330e2d067ce,2026-11-02 18:00 UTC,Vulnerabilities & Patching,Microsoft Security,OpenAI Blog,N/A,Article,Rewarding defenders with bigger bug bounties,https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties,,

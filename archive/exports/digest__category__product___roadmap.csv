@@ -1,4 +1,231 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+a956b515a502,a956b515a502,2026-11-30 17:08 UTC,Product & Roadmap,Wiz,Wiz Blog,Endpoint Security; AI Security; Code Security,Article,Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview,https://www.wiz.io/blog/wiz-workstation-sensor-public-preview,"Why Agentic Endpoints Break Traditional Security Boundaries Traditional endpoint detection and response (EDR) tools remain essential for catching binary malware, ransomware, and...","Local AI agents have turned everyday employee laptops into agentic endpoints. Beyond engineering, product managers, analysts, marketers, and finance teams now use tools like Claude Code and Cursor to build apps, pull open-source packages, and query company data and cloud environments. Because those agents act autonomously on machines holding cloud keys and repository tokens, a rogue agent or malicious package on a laptop can quickly become a production cloud incident.
+
+Today, the Wiz Workstation Sensor enters Public Preview, giving security teams visibility into local AI and supply chain exposure, mapping what each machine can reach in the cloud, and stopping threats on the workstation before they hit production.
+
+Why Agentic Endpoints Break Traditional Security Boundaries
+
+Traditional endpoint detection and response (EDR) tools remain essential for catching binary malware, ransomware, and OS exploits inside laptops. Where traditional EDR falls short on agentic endpoints is intent. An EDR looks for malicious processes and can detect standard binaries like authorized or unauthorized python and node processes, but it cannot tell whether an OS action was actually intended by the user, such as an agent scraping .env files or pushing unauthorized changes to production.
+
+That matters because modern workstation threats run entirely through legitimate tools above the OS. Coding agents and MCP servers execute with the user's full privileges, while supply chain attacks like Axios and Shai-Hulud run secret-scraping scripts in seconds during a routine package install without ever dropping a traditional malware binary.
+
+Mapping Workstation-to-Cloud Blast Radius
+
+The biggest surprise for teams during our Private Preview wasn’t just how many local AI tools were running on employee laptops. It was what those machines could already reach. Across Private Preview deployments, over 80% of monitored workstations held local secrets with lateral-movement paths into the cloud, from long-lived cloud keys and .env files to repository tokens sitting in plaintext on disk.
+
+Finding a secret string on a laptop is only half the story. Without cloud context, security teams can’t tell an expired test token from a key that unlocks production. By scanning workstations for exposed secrets and validating them against live cloud and repository permissions, the Wiz Workstation Sensor shows the exact blast radius of every machine, including which IAM roles, production data stores, and repos a compromised laptop could reach. Teams can clean up high-risk keys before an agent or malicious package ever touches these workstations.
+
+Governing Coding Agents and Catching Intent Drift on Agentic Endpoints
+
+On an agentic endpoint, not every cloud incident starts with an external attacker. When an employee runs a local coding agent in bypass-permissions mode to push a routine update, a blocked deployment can quickly spiral into autonomous privilege escalation and production data loss.
+
+Securing agentic endpoints means knowing which agents are running, what cloud access they can touch, and whether their runtime execution matches user intent:
+
+Full AI visibility across every workstation: The Wiz Workstation Sensor continuously discovers local coding agents, MCP servers, skills, and models across both engineering and business laptops, giving teams a live inventory of every agentic endpoint.
+
+Proactive posture for risky agent setups: Wiz flags dangerous toxic combinations on the machine, such as an agent running with bypassed permissions alongside local cloud admin keys, and uses Wiz Green Agent to guide teams through locking down configs and removing exposed credentials before an incident happens.
+
+Runtime AI session visibility: Separating legitimate work from a rogue agent takes more than process telemetry. The Wiz Workstation Sensor streams coding agent session logs into Wiz AIDR, building a timestamped timeline of user prompts, reasoning, tool calls, and token usage with sensitive values automatically redacted. Teams can also validate which MCP servers, skills, and AI models are actually invoked at runtime, rather than relying solely on static configurations.
+
+Automated intent-drift verdicts with Wiz Blue Agent Analysis: Streaming session logs into Wiz AIDR is only half the equation. Wiz Blue Agent correlates local workstation AI activity with cloud audit logs like AWS CloudTrail to automatically classify threats and deliver a high-confidence verdict. Instead of forcing analysts to piece together raw logs manually, Blue Agent confirms when destructive actions were agent-initiated rather than human-directed, highlights recurring patterns across the fleet, and pinpoints the exact credentials that require immediate rotation.
+
+Defending Workstations Against Supply Chain Attacks
+
+Agentic workflows also widen the software supply chain attack surface. Every day, employees and coding agents install open-source packages and IDE plugins on machines where cloud credentials and Git repository tokens sit in plaintext.
+
+Connecting workstation telemetry to Wiz’s existing cloud context lets security teams catch supply chain compromises at the earliest point of control and see exactly what is at stake in production:
+
+Continuous package and extension inventory: Wiz catalogs every npm and PyPI package alongside IDE and browser extensions across Windows and macOS, so teams can pinpoint affected workstations in seconds when a new campaign surfaces.
+
+Pre-install prevention with Wiz Supply Chain Gateway: Rather than waiting for a malicious package to run, teams can enable the Supply Chain Gateway directly through the Workstation Sensor to enforce audit or block policies before a human or coding agent downloads a package. Starting with npm and PyPI, it stops known malicious packages, risky postinstall scripts, and brand-new unvetted releases using configurable cooldown windows.
+
+Known and zero-day supply chain detection: Wiz Research feeds newly identified malicious packages into the Wiz Reputation Database within minutes to alert the moment a human or coding agent installs one. For emerging threats, the sensor catches suspicious runtime behavior on the machine, such as a package manager spawning an unexpected process, suspicious scanning .env and credential files, or an anomalous outbound connection.
+
+Targeted response before attacks spread: Because Wiz maps every local secret to its cloud and repository permissions, responders can see immediately whether a compromised machine holds a GitHub token with repo-write or npm publish rights, or an AWS key tied to production data. Teams can kill the local process and revoke the exact exposed credentials before a worm self-propagates or pivots into the cloud.
+
+Start Securing Your Workstations Today
+
+Rolling out protection starts with knowing which laptops across your organization need it. Through agentless connectors with MDMs like Microsoft Intune, Jamf Pro, and Kandji, Wiz gives you immediate visibility into managed workstations across both engineering and business teams. Combined with repository commit context in Wiz Code, you can pinpoint high-priority builder workstations and see exactly where the Workstation Sensor is active or missing.
+
+From there, security and IT teams can strategize a phased rollout by team or risk level and operationalize the Wiz Workstation Sensor silently at scale across Windows and macOS using existing MDM deployment workflows.
+
+The Wiz Workstation Sensor is available today in Public Preview for Windows and macOS. Check out the documentation to start a rollout with your existing MDM, or request a live demo to see how Wiz protects agentic endpoints from laptop to production."
+f2164f67dcef,f2164f67dcef,2026-11-30 14:47 UTC,Product & Roadmap,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,Anthropic’s Claude expands cyber defense reach to U.S. public sector security teams,https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzg3N3ktQ0Y0Zi0zRC0tTi1NMkI4NS10dXAyNjFkQlpLWFk4cmZGdnM0bnFEZGZrZ25rMHpDdTVyeDlqZVRpTFV0ZUdCVmJ4UUdOT3JfNW81WFJuZ240YVJsLXNjYmZ5NHo1SHNXMkhVUFFvS3RvcllXRHhUX24xcXRHSDF2U0JlRldnUFRLSnNUcUZ4YkZhSGJhMUZNZmZYRnhxaWFDbHhGSjFGcjM0R3EyTGREVW9VT1hGWThUMHZaT2xoYUM4M01wNzlCeXp4dzZNQ1E0anFSQVNJOEE?oc=5,,
+034c6622a9a1,034c6622a9a1,2026-11-30 14:19 UTC,Product & Roadmap,,Socket,Vulnerability Management,Article,Introducing Function-Level Reachability for Rust,https://socket.dev/blog/rust-function-level-reachability?utm_medium=feed,"Both eventually call OffsetDateTime::parse, but only the first application reaches the RFC 2822 parser containing the vulnerable code","Today, we're announcing function-level reachability analysis for Rust, powered by a new whole-program analysis engine engineered around the complexities of the Rust language.
+
+Socket can now trace execution paths from application code through transitive dependencies, compiler-generated code, and the Rust standard library, down to individual vulnerable functions. Security teams can pinpoint which vulnerabilities are reachable in their applications, with call paths that show developers exactly how execution can reach the vulnerable code.
+
+Socket's analysis is build-aware, accounting for the project's selected Rust toolchain, enabled Cargo features, and target platform. It executes build scripts, expands procedural macros, and follows execution through traits, closures, asynchronous tasks, and even across foreign code boundaries.
+
+In validation against real executions of Rust test suites, Socket identified 99.6% of observed functions and 99.6% of observed function calls. We've also extensively tested the engine across some of the Rust ecosystem's most prominent open source projects, including Cargo, ripgrep, Helix, Nushell, Alacritty, Typst, and Zellij.
+
+The new analysis is already available to Socket customers using full application reachability for Rust, with no configuration changes required.
+
+One Line of Code Can Change Vulnerability Reachability #
+
+Consider CVE-2026-25727, a stack exhaustion vulnerability in the popular time crate that can cause a denial of service when parsing RFC 2822 dates.
+
+To demonstrate the precision of Socket's analysis, we built a small web service using axum that accepts JSON events containing timestamps:
+
+#[derive(Deserialize)] struct Event { name: String, #[serde(with = ""time::serde::rfc2822"")] // twin: time::serde::rfc3339 sent_at: OffsetDateTime, } async fn ingest(Json(event): Json<Event>) -> String { format!(""{} at {}"", event.name, event.sent_at.unix_timestamp()) } #[tokio::main] async fn main() { let app = Router::new().route(""/events"", post(ingest)); let listener = tokio::net::TcpListener::bind(""127.0.0.1:3000"").await.unwrap(); axum::serve(listener, app).await.unwrap(); }
+
+The application never explicitly calls a parsing function in time. The vulnerable parser is reached through code generated by #[derive(Deserialize)], which deserializes the incoming JSON and parses the timestamp.
+
+Socket identifies the vulnerability as reachable and surfaces the call path in the dashboard, tracing execution through generated deserialization code, serde_json, serde_path_to_error, and the Rust standard library into the vulnerable RFC 2822 parser.
+
+Now change the timestamp format to RFC 3339:
+
+#[serde(with = ""time::serde::rfc3339"")]
+
+Socket determines that the vulnerability is not reachable in this version of the application. Both applications:
+
+Depend on the exact same vulnerable crate version.
+
+Invoke the same public parsing API.
+
+Differ by a single line of code.
+
+Have entirely different vulnerability reachability results.
+
+Both eventually call OffsetDateTime::parse, but only the first application reaches the RFC 2822 parser containing the vulnerable code.
+
+Build-Aware Analysis of the Entire Rust Application #
+
+Socket constructs a whole-program call graph spanning application code, every dependency, and the Rust standard library. While many SCA tools limit Rust analysis to dependency graphs or first-party source code, Socket follows execution across crate boundaries and analyzes the code that the project's enabled Cargo features and target platform actually compile.
+
+The shipped application, its tests, and its build scripts are analyzed as separate programs.
+
+Our analysis follows the mechanisms Rust uses to determine which code executes, including:
+
+Trait dispatch: Resolving which implementations can actually be invoked based on the types flowing through the program.
+
+Closures and trait objects: Following callbacks passed into libraries and invoked elsewhere in the dependency graph.
+
+Implicit function calls: Tracking calls introduced by operators, ?, for loops, formatting, and automatic cleanup through Drop.
+
+Asynchronous execution and threads: Connecting call paths across task schedulers, including work handed off through tokio::spawn.
+
+Standard library callbacks: Following execution through standard library implementations that call back into application or dependency code.
+
+Generated Code Is Essential to Rust Reachability Analysis #
+
+Rust's procedural macros can generate entire functions, introducing calls into dependencies that never appear in the original source. Socket runs build scripts and expands procedural macros to capture these execution paths.
+
+To quantify the importance of generated code for reachability analysis, we analyzed popular open source Rust applications twice, with and without build scripts and procedural macro expansion, and compared the dependency functions identified as reachable.
+
+Using a more permissive analysis that tolerated type errors, we obtained comparable results for 43 applications.
+
+Omitting generated code caused the analysis to miss a median of 21% of reachable dependency functions. Nineteen applications lost at least a quarter of their reachable dependency functions, and four had no reachable dependency functions identified at all.
+
+We observed several examples of this across open source Rust projects:
+
+zoxide: The program depends on Cmd::parse(), a function that exists only in code generated by a derive macro.
+
+mini-redis: The #[tokio::main] attribute generates the runtime initialization and entry point needed to execute the asynchronous application.
+
+hyperfine: Its JSON export functionality passes through code generated by #[derive(Serialize)] into serde_json, creating a call path that is invisible without macro expansion.
+
+Engineering a Whole-Program Analyzer for Rust #
+
+One of our primary engineering goals was to deliver precise Rust reachability analysis without requiring customers to change their Rust toolchains.
+
+Many academic Rust static analysis tools, including Rupta and Rudra, build on the compiler's internal APIs, which typically tie the analysis to a specific nightly compiler release. Socket needs to analyze customer projects across a wide range of Rust releases and build configurations.
+
+We initially explored a compiler-based approach before moving to rust-analyzer. Adapting its architecture from interactive editor tooling to whole-program security analysis required substantial engineering work. We built our own lowering of its source-level representation, developed standard library models checked against Rust releases from 1.74 through 1.100, and made more than 30 fixes to type inference, trait solving, and macro handling.
+
+Some of the engineering challenges we addressed include:
+
+Compiler-accurate method resolution: The popular itertools crate and Rust's standard library both provide an intersperse method, but the standard library implementation is experimental and requires nightly Rust. We reimplemented the compiler's method selection rules so the call graph follows the implementation that actually executes.
+
+Version-specific standard library analysis: We adapted rust-analyzer to load the standard library as each supported Rust release builds it, including the code underlying HashMap in releases before Rust 1.82. Standard library implementations such as HashMap can call back into application code, making them essential to constructing complete call paths. We also accounted for differences in macro and formatting implementations across Rust releases.
+
+Per-crate trait resolution: Different crates can see different trait implementations. We changed how rust-analyzer caches trait resolution results, scoping them per crate in accordance with the compiler's behavior so results are independent of analysis order.
+
+Memory modeling for unsafe Rust: The analysis uses a memory model based on MiniRust to track memory flows through raw pointers and unsafe code in dependencies and the standard library.
+
+Execution across foreign code boundaries: Our analysis connects callbacks passed to C code and asynchronous wake-ups driven by operating system event queues such as epoll and kevent, preserving call paths across native libraries and asynchronous runtimes.
+
+Validating Static Analysis Against Real Executions #
+
+We validated our Rust reachability engine by running the test suites of published crates, including regex, clap, serde_json, rayon, and futures, recording every function call and comparing the observed execution paths against our static analysis results.
+
+Socket identified:
+
+99.6% of the 39,591 functions executed during testing.
+
+99.6% of the 79,163 observed calls between functions.
+
+These results measure the analyzer's recall against actual runtime behavior, quantifying its ability to identify functions and call relationships that we know occurred during execution.
+
+We also thoroughly tested the engine across major open source Rust applications built from source, including Cargo, ripgrep, Helix, Nushell, Alacritty, Typst, and Zellij, exercising a broad range of language features, dependency structures, and build configurations.
+
+Function-Level Reachability for Rust Is Available Now #
+
+Socket's new function-level analysis is automatically available to customers already using full application reachability for Rust, with no configuration changes required.
+
+The analysis supports Rust 1.74 and newer, runs with your project's existing toolchain, and automatically installs the rust-src component if needed. It requires a buildable project but no prior compilation, special compiler plugin, or custom toolchain. Additional Cargo build flags can be passed through SOCKET_REACH_CARGO_BUILD_OPTS.
+
+Get started with Socket's Rust and Cargo reachability documentation."
+61ed7ff6a1b2,79476c79f593,2026-11-30 14:06 UTC,Product & Roadmap,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,Anthropic's Claude Mythos 5.2 launches in AWS GovCloud for U.S. agencies,https://news.google.com/rss/articles/CBMiygFBVV95cUxPRXFkR0FPcHM3enFkNWY4cGZrRl9aTlBtamVydkFlYk9FY3lMdXdpN3JKdi01dktiTlotekQxWGh0ZmpialUteGRISEQ4SGFOcm1lYzBRVGtUdEVMdjlMbElqOVpFdUladl9DM1lNMERVQlNKZzlSN01VdlFvSTEzRmpjZFpCWS1naU8yN0hWQjNKOWZxZnpWb0xlWXA0Tm9kNElNemRnRUtzcVRXR0hQZklaNGllSnEwQmFjcks4WlIxN1RzLTBkLUpR?oc=5,,
+b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
+0114a7e71149,0114a7e71149,2026-11-30 14:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Launches Security Operations Solution with AWS for the Agentic Era,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss,""" Built in collaboration with AWS to reduce setup work and expand security visibility Splunk SecOps on AWS helps teams use the telemetry they already have through guided setup,...","News Summary:
+
+Democratizing security operations for the Agentic Era: Developed by Cisco leveraging AWS services, Splunk SecOps on AWS delivers machine speed security for organizations of various sizes.
+
+Defense at machine speed: Autonomous AI agents accelerate detection and investigation workflows, while analysts retain comprehensive governance and decision-making control.
+
+Unlocking time to value: Native AWS integrations, prebuilt detections, and federated search accelerate deployment and improve visibility.
+
+SAN JOSE, Calif., November 30, 2026 – Today, Cisco, in partnership with Amazon Web Services (AWS), is announcing Splunk SecOps on AWS to put enterprise-grade defenses within reach for more organizations. Splunk SecOps on AWS is designed to meet the distinct security operations needs for the AI era, where defenders and agents collaborate seamlessly, and deep out of the box integrations and detections reduce time to value.
+
+In the era of frontier AI models, the organizations that defend at machine speed will have an advantage. Finding vulnerabilities is no longer the bottleneck. Fixing them at machine speed is. Splunk SecOps on AWS makes enterprise-grade protection accessible to more organizations by putting AI agents to work alongside analysts within their existing AWS environment. Built natively on Amazon Bedrock, it brings the power of AWS’s AI capabilities, privacy protections, and responsible AI safeguards to protect customers’ most critical workloads.
+
+""We are at a defining inflection point where defending against machine-speed attacks requires a fundamental rethink of security operations,"" said Jeetu Patel, President and Chief Product Officer, Cisco. ""For more than two decades, Splunk has helped defenders see what adversaries are doing. Now, through our collaboration with AWS, we’re combining Splunk’s deep threat context natively with Amazon Bedrock to democratize proactive, autonomous SecOps and give every defender the superpowers to stop drowning in alerts and start outpacing adversaries.""
+
+""Security teams increasingly need the ability to respond at machine speed to keep pace with evolving threats,"" said Chet Kapoor, Vice President of Security Services and Observability at AWS. ""That requires both deep security intelligence and the scale to act on it. By expanding our long-standing work with Splunk, we plan to help enterprises move toward agentic security operations that operate with the governance and analyst control they require.""
+
+AI agents advance investigations while analysts retain control
+
+Splunk SecOps on AWS applies more than two decades of Splunk’s security expertise to agent-driven workflows that evaluate risk, investigate threats, and recommend actions.
+
+Continuous risk evaluation and investigation: Purpose-built agents continuously evaluate activity and identify risk. Developed using large language models hosted on Amazon Bedrock, they autonomously triage signals, correlate activity, gather and analyze evidence, act within established guardrails, and verify outcomes. Threat intelligence enrichment, and attack-path correlation provide additional context for investigations.
+
+Analyst authority and auditable actions: Agents advance investigations, share insights, and recommend actions with supporting context and rationale, while analysts retain decision authority, governance, and control. The solution makes the agents, skills, tools, and orchestration behind each agentic action visible and auditable to support governance and compliance requirements.
+
+Connected security and operational workflows: Splunk agents work with AWS frontier agents such as AWS DevOps Agent to connect workflows, helping teams move from detecting suspicious activity to investigating and responding to threats.
+
+""Our cybersecurity team faces sophisticated threats that demand enterprise-grade defense,"" said Todd Beebe, ISO, Freeport LNG. ""What drew me to Splunk SecOps on AWS was the opportunity to bring mature detection and investigation to our existing team, with AI agents gathering evidence and advancing investigations while our analysts still make the decisions. I'm excited that Cisco is building a product that can give more security teams the confidence, decision-level data and visibility they need to significantly enhance their resilience against evolving threats.""
+
+Built in collaboration with AWS to reduce setup work and expand security visibility
+
+Splunk SecOps on AWS helps teams use the telemetry they already have through guided setup, prebuilt integrations, and ready-to-use detections.
+
+Unified security data: Out-of-the-box integrations bring Amazon CloudWatch and Splunk ecosystem data together through the Open Cybersecurity Schema Framework (OCSF). Streaming analytics for Amazon CloudWatch telemetry add context for investigations.
+
+Ready-to-use detections: Splunk’s ready-to-use detections help security teams expand coverage while reducing the need to build and tune detections from scratch.
+
+Guided deployment: Guided setup and prebuilt integrations with services including Amazon GuardDuty and AWS Security Hub help teams deploy the solution and begin using their existing security telemetry.
+
+Broader access to telemetry: Splunk’s federated search reduces the need to move or duplicate data by bringing analytics directly to distributed data, helping teams investigate across more telemetry while limiting data movement and duplication costs.
+
+Splunk SecOps on AWS enters beta preview at AWS re:Invent 2026 in Las Vegas (Nov. 30 – Dec. 4), with general availability planned for 2027.
+
+Recognized for partner excellence and customer impact
+
+Highlighting the strength of this collaboration, AWS recognized Splunk with two 2026 Partner Awards: Collaboration Partner of the Year - EMEA and Public Sector State or Local Government Technology Partner of the Year - United States. In addition, Cisco was named a finalist in the categories of AI Applications Partner of the Year – Global and Technology Partner of the Year – Global, demonstrating the expanded reach and impact of the joint technology portfolio. These honors reflect Cisco and Splunk's continued focus on delivering unified security and observability at scale, giving customers the speed, visibility, and confidence needed to navigate the agentic AI era.
+
+Additional resources
+
+Meet SecOps on AWS
+
+AWS and Splunk Building Digital Resilience for an Agentic Future
+
+About Cisco
+
+Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
+
+Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company."
+482383e98b07,482383e98b07,2026-11-30 08:04 UTC,Product & Roadmap,CrowdStrike,CrowdStrike IR News,Cloud Risk Management,Article,"CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR, Introduces New Innovations to Secure AI Across the Cloud",https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-cloud-security-surpasses-1-billion-ending-arr,"30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud","As runtime becomes the standard for cloud security, CrowdStrike extends unified proactive and runtime protection across hybrid and multicloud environments AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Nov. 30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud"
 5c79b90bcc27,5c79b90bcc27,2026-11-29 09:20 UTC,Product & Roadmap,,Bleeping Computer,Threat Intelligence; Identity Security Posture Management; Data Security Posture Management; Endpoint Security,Article,Webz.io launches self-service dark web APIs with free monthly credits,https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/,"If malware steals a valid, reusable session cookie, an attacker may be able to access an already authenticated session","An employee can have a strong password and multifactor authentication enabled and still lose control of an account. If malware steals a valid, reusable session cookie, an attacker may be able to access an already authenticated session. A password reset can also leave other credentials untouched, including API keys stolen from the same device.
 
 Webz.io's new self-service cyber APIs help organizations find these exposures and investigate the dark-web activity around them.
@@ -88,9 +315,12 @@ Teams building broader security products or requiring expanded access can discus
 Get started with Webz.io's cyber APIs.
 
 Sponsored and written by Webz.io."
-4e6bc3eb116b,ed39d3f183e5,2026-11-27 16:29 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,KPMG rolls out three new AI cybersecurity offerings,https://news.google.com/rss/articles/CBMilwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ0gGXAUFVX3lxTE5wbWROZzNKaHdIVnRHMks2NXE1TzJwbWNEaGd3QS0ycXp2aERNbC1RMS13V2dSTDNBY1M2Si1jYXZmUlJvRVNieW5GTXMwcFl3M1lfVHpXNDBGS1pJUjBHdXJtUjVSbm40THM1aXhRR1NZZ29CLTltTy14NHg0ZDlTUkZUM3RnY0dUa2NoR2VjSjdyWkk1dlk?oc=5,,
-ed39d3f183e5,ed39d3f183e5,2026-11-27 16:29 UTC,Product & Roadmap,KPMG,Google News: Deloitte,N/A,Article,KPMG rolls out three new AI cybersecurity offerings,https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5,,
+1bbeed3349f1,1bbeed3349f1,2026-11-28 18:21 UTC,Product & Roadmap,PwC,Google News: PwC,Cyber Risk Quantification,Article,UK Cyber Insurance Market Expands as Competition and Systemic Risks Grow,https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3ZhWVhCSzZUUktfTkxobkpFSGdjX0poUHRrbHNUbWcxNWp6MU1oakJjQVdMZ2oxeVlaU3hneWs4OUZ6Mk00c0N0LWtKQWF6NmpHbEpGdy1UeVlpVnV3UzFfdndBdWk2R1p6U3NFeVI2aFJoZllLNFNEbVpnVlc3bjU3azA?oc=5,,
+ed39d3f183e5,ed39d3f183e5,2026-11-27 16:29 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,KPMG rolls out three new AI cybersecurity offerings,https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5,,
 21862dfef74a,21862dfef74a,2026-11-27 01:15 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,"""Supporting Companies in Responding to Cyber Threats""... EY Cybersecurity Center Launches",https://news.google.com/rss/articles/CBMickFVX3lxTE42UlItMi1yQlVHd0JkbWU0ZXo3NXdabjlBRkdaa0xtb3RQaEl6dFVaY1FFWG1HbFdMTjVEakNDa052WVg0UWJlcmJTbC1SS01uZzlNMnpzbVlNN1ZPZkxtdDV1T1prT0lYb3BEa09tdWVzZw?oc=5,,
+e2f4e08511b7,e2f4e08511b7,2026-11-26 13:56 UTC,Product & Roadmap,KPMG,Google News: KPMG,AI Security,Article,KPMG Introduces Claude Mythos Services for Four Security Areas,https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JNnFwb1VVNF96MU5hZ2hQSjlzQklpUzV3RnU4cXhhYWFvejVMdlJoLUd5TVVvOGRuQ1lHak5aVlF1cXJESGxyZVlVOW05WTNDWS1XUzZVZllLV1k?oc=5,,
+6a807322bc64,f04439f2383d,2026-11-26 13:53 UTC,Product & Roadmap,KPMG,Google News: KPMG,AI Security,Article,Anthropic (ANT) Stock: Climb as KPMG Launches Claude Mythos Cybersecurity Services,https://news.google.com/rss/articles/CBMipgFBVV95cUxNX04yX2R3c29UUVJldDdNZzdQa2RNTGNsNVlMcjI1akV1QThpR3RvOW9pRTJ5cmZHSTdaLUFJM08tRWc0V2o1QnEtRlpFQVdWQVIyR2MzazhfNXQtMEltRVFINzM3Y1V5MkRBS1UxdlVHSXFMSmxHR0FXajFnSVJ1YVBYSGt0VEFZQ013bVhqNm5VMnVjaURfSllPZ1g0MHpERWlyeE93?oc=5,,
+5ddd0877a8c5,5ddd0877a8c5,2026-11-26 05:30 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,Force Motors launches Rs 150 crore DigiForce transformation,https://news.google.com/rss/articles/CBMitwFBVV95cUxQTUxiWFF4NW9kbTVaZUVDeHI1bTFUbTIyVGxKbThya1FDdnoyaHRJenpPZklOQWJKS2ROSDNBbjlrZTE2T01CRmNyVXZDMDk3bmM2NWpSSXc1U1JzU0huX1JoRnVKR2lYM1NsWjZzdnhDSGZvUE9ZVW5YblpScEdaU1pOUGVwTW5JLS14UXZhNVZWMjZHalZkQmd6b1RuTWlxc0o0OGRMS3ItM3FTSElUOVc3V19QX3M?oc=5,,
 ab9c43db1f38,ab9c43db1f38,2026-11-26 02:26 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Vulnerability Management; Endpoint Security,Article,Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context,https://www.wiz.io/blog/introducing-wiz-adr,AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than...,"The security tools SecOps teams rely on have gotten exceptionally good at detecting infrastructure-level events: subprocess spawns, outbound network connections, and system calls. However, what has historically been missing is visibility into the application layer sitting directly above those events: which specific function executed the call, how code execution reached that point, and whether the observed runtime behavior represents expected application logic or an active exploit in progress.
 
 This visibility gap is becoming increasingly critical to address. AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than engineering teams can patch. At the same time, modern threats like compromised dependencies and prompt-injected AI agents execute entirely inside legitimate application processes without a CVE at all. When every minute counts, deep application context lets SecOps teams immediately separate real attacks from benign app behavior, pinpoint how execution happened, and respond without delay.
@@ -1362,8 +1592,6 @@ Application security: GitHub Code Scanning, GitHub Dependabot, GitLab, Veracode 
 Asset inventory: ChromeOS, Asimily
 
 Learn how to set up the Semperis connector and check out all available Tenable One connectors."
-2fd9f7f2c08c,2fd9f7f2c08c,2026-11-19 08:15 UTC,Product & Roadmap,ExtraHop,Google News: WWT,AI Security,Article,Agentic SOC Alliance launches nine CISO-led groups,https://news.google.com/rss/articles/CBMijAFBVV95cUxOTl9HcDBQSGx2eVhjTW55YUlYM0pSQzA0QVZ1MTNDRXBPQWtBY09hSURzR3dKYkc1UklHSW1fMU9wWlJNei1YZ0FkcUJuNURvY1p4aXU2dUpxcjF6eGp4MmNvcXNSZXFxYWhuT2N3bXU0NTA1Sng3Q3lzLU82Y1EzOG9SOUdUbFlIV0s5Yg?oc=5,,
-6bc86a7cc5a0,6bc86a7cc5a0,2026-11-19 08:00 UTC,Product & Roadmap,Optiv,Google News: Optiv,N/A,Article,Aureon Launches Unified IT and Cybersecurity Portfolio,https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUltNnhnWnJManAxRkpwcy1SLXBXMks4cGxnZFBWVk1iR0pobjNUUy12S0JXQUt2NlNHZ1d3QllDcmFRVFFkWlh0c1IyS1Bscjlna3J2WnNZVGQzVnEyVHUxVE5rY3ZLS3dfZ3BaWUJpN2pCZWxHRUZaeXJfMlFvVWpUR25yQzhtbUFVcDdncm5PamJkQ0NnQmtteHYtWjA?oc=5,,
 6b8eded089d3,6b8eded089d3,2026-11-19 08:00 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY US introduces Assurance Forward Deployed Engineers,https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjFCZHZtVGhMRU5PYXFUQ0RwRUJsYk5Lb1ZCVDR3YnhCSzlyTVFpWUg5T2FlbkhJamJOUS1PMHFTRkVUTlByY2U0S3l6RE5hU1RtdE8tUzJ3ay1OWG82MGM4TVZiZlBhRmJHdFVDZ3lnNkFiV2NjZE1JMlE2UEg0WS1UUXU2WUFzaGZSMGwzNXQwWktGbEszeW5COA?oc=5,,
 4ac5f63540a0,f653dee337ce,2026-11-19 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"November 19, 2026",https://docs.taegis.secureworks.com/release/notes/#3929-november-19-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
 
@@ -2695,6 +2923,7 @@ Getting started
 Claude Whiteboards, Sheets, and Data work on web, desktop, and mobile. Claude Data needs a data connector, such as a warehouse or CRM.
 
 For admins: On Team plans, all three are on by default. On Enterprise plans, Claude Whiteboards and Sheets are off by default, and Claude Data turns on by default on November 19, 2026. You can change these anytime in Organization settings > Artifacts."
+26a007fe43fd,26a007fe43fd,2026-11-09 16:05 UTC,Product & Roadmap,Qualys,Qualys IR News,Cloud Risk Management,Article,Qualys Announces Third Quarter 2026 Financial Results,https://investor.qualys.com/news-releases/news-release-details/qualys-announces-third-quarter-2026-financial-results,"Q3 Revenue Growth of 11% Year-Over-Year Raises 2026 Revenue Guidance to $736.9-$738.9 million FOSTER CITY, Calif., Nov. 9, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leader in cloud-native cyber risk management, today announced financial results for the third quarter ended September 30,","Q3 Revenue Growth of 11% Year-Over-Year Raises 2026 Revenue Guidance to $736.9-$738.9 million FOSTER CITY, Calif., Nov. 9, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leader in cloud-native cyber risk management, today announced financial results for the third quarter ended September 30,"
 7b7b3a2f1175,7b7b3a2f1175,2026-11-09 20:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Unveils Frontier AI Red Teaming and Agent Observability to Secure the Agentic Enterprise,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-unveils-frontier-ai-red-teaming-and-agent-observability-to-secure-the-agentic-enterprise.html?source=rss,"<img src=""https://newsroom.cisco.com/c/dam/r/newsroom/en/us/assets/a/y2026/m11/cisco_anthropic_1200x675.jpg"" width=""450px""><br>Cisco innovations offer enterprises an always-on trust loop to secure, govern, and observe increasingly capable AI agents and complex enterprise AI deployments.<br><b>More R","News Summary:
 
 Cisco AI Defense's adaptive AI red teaming framework is adding Anthropic's Claude Mythos, harnessing advanced adversarial reasoning to simulate real-world attacks on AI agents.
@@ -2784,505 +3013,6 @@ Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or
 Disclaimer: The timeline for the release of some products, features and integrations is subject to change given ongoing evolution in development and innovation."
 5cdd615cf138,5cdd615cf138,2026-11-09 19:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,ChatGPT Enterprise now available in AWS Marketplace,https://openai.com/index/chatgpt-enterprise-aws-marketplace,,
 b4eaceb6bf87,34f77d1a8468,2026-11-09 13:00 UTC,Product & Roadmap,,OpenAI Blog,Server & Workload Protection,Article,Introducing Control Room: Human control over AI workloads,https://openai.com/index/introducing-control-room,,
-760b3e66fbfa,760b3e66fbfa,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Anthropic News,AI Security,Article,Introducing Claude Fable 5.2 and Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2,"In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large...","We’ve upgraded Claude Fable and Claude Mythos—models that are designed to tackle the most daunting technical challenges.
-
-Claude Fable 5.2 and Claude Mythos 5.2 show improvements in areas like coding, reasoning, and vision. During prerelease testing they’ve helped our engineers complete otherwise-infeasible software migrations, designed three working electronic devices from scratch, solved two open problems in the physics of black holes, made substantial progress on robotics evaluations, and formalized the proof of Fermat’s Last Theorem in 30 hours—among many other applications we’ll discuss below.
-
-Claude Fable and Claude Mythos are the same underlying model. Fable has strong cybersecurity and biology safeguards to guard against misuse, which allows us to make it available to all users. Organizations pursuing beneficial applications in cybersecurity or biomedical research can apply for access to Mythos through our recently expanded Life Sciences and Cyber Verification Programs.
-
-Testers have found that Fable 5.2 and Mythos 5.2 communicate more clearly than past Fable and Mythos models. They generate outputs up to 30% faster than Claude Fable 5.1 and Claude Mythos 5.1, and they’re available at a lower price: $8 per million input tokens and $40 per million output tokens.
-
-Fable 5.2 and Mythos 5.2 also come with an optional fast mode, which speeds up token generation by up to 2.5 times. Fast mode is available for $16 per million input tokens and $80 per million output tokens.
-
-Safety and alignment. To help ensure safety and alignment keep step with growing model capabilities, we ran extensive prerelease safety testing on the model that underlies Fable 5.2 and Mythos 5.2. This included developing novel evaluations that give deeper insight into specific concerning behaviors like sandbox escapes. We believe high-stakes risks from misalignment remain low, and the model performed as well as, or better than, our recent models on most alignment measures. Fable 5.2’s cyber and biology safeguards are as robust as those of Fable 5.1 but produce fewer unnecessary blocks, and we have implemented our strongest-ever protections against distillation attacks.
-
-We describe more about our safety testing below, and full details can be found in the Claude Fable 5.2 and Mythos 5.2 System Card.
-
-When to use Claude Fable 5.2 and Mythos 5.2. Fable and Mythos are best for the most ambitious, open-ended technical work. For most coding and knowledge tasks, we recommend that users start with Claude Opus 5.5, our strongest daily driver, and then switch to a different model as required, depending on the scope and complexity of their work—upward to Fable or Mythos, or downward to Claude Sonnet 5.5 or Claude Haiku 5.5. Fable 5.2 can also play the role of Advisor (where Haiku, Sonnet, or Opus models consult it to help solve harder problems) or Orchestrator (where it delegates simpler tasks to smaller models).
-
-Evaluating Claude Fable 5.2 and Mythos 5.2
-
-Benchmark performance. The benchmarks table below shows that Claude Fable 5.2 and Mythos 5.2 are a step above Opus 5.5 in almost all the capabilities we evaluated:
-
-Fable 5.2
-
-Fable 5.1
-
-Opus 5.5
-
-GPT-6 Astra
-
-Gemini 4 Carbon
-
-Agentic codingFrontierCode 2.0
-
-49.1%Xhigh effort
-
-32.4%Xhigh effort
-
-45.5%
-
-42.8%
-
-41.1%Medium effort
-
-Agentic codingFrontierSWE v2
-
-69.9%
-
-56.3%
-
-62.3%
-
-65.5%
-
-61.2%
-
-Business workflowsAutomationBench
-
-51.4%
-
-31.4%
-
-42.5%
-
-41.4%
-
-53.9%
-
-Agentic scientific researchTerminal-Bench-Science 0.1
-
-74.6%75.3% (Mythos 5.2)
-
-52.6%
-
-58.7%
-
-68.1%
-
-64.8%
-
-CybersecurityCyScenarioBench†
-
-76.3%Mythos 5.2
-
-61.7%Mythos 5.1
-
-67.6%without safeguards
-
-61%GPT-6 Cyber
-
-—
-
-CybersecurityCVE Rediscovery
-
-89.6%Mythos 5.2
-
-78.3%Mythos 5.1
-
-81.3%without safeguards
-
-—
-
-Protein designDe novo binder design (24 hr)
-
-85.1Mythos 5.2
-
-79.1Mythos 5.1
-
-82.6without safeguards
-
-—
-
-Agentic searchWANDR (relaxed score)
-
-82.1%
-
-68.7%
-
-72.3%
-
-—
-
-Computer useOSWorld 2.1 (offline set, partial)
-
-89.3%
-
-83.5%
-
-87.2%
-
-79.5%
-
-81.5%
-
-RoboticsRoboDojo Sim‡
-
-64.9%
-
-27.6%
-
-39.4%
-
-29.8%
-
-—
-
-Knowledge workAA-Briefcase v1.1
-
-66.1%rubric
-
-61.5%rubric
-
-61.2%rubric
-
-52.0%rubric
-
-61.8%rubric
-
-1785Elo
-
-1669Elo
-
-1800Elo
-
-1569Elo
-
-1611Elo
-
-Knowledge workRemote Labor Index (RLI)
-
-41.3%High effort
-
-17.9%
-
-21.3%
-
-20.8%
-
-—
-
-Multidisciplinary reasoningHumanity’s Last Exam (with tools)
-
-74.2%
-
-65.6%
-
-67.7%
-
-57.2%
-
-—
-
-Visual chart recognitionChartography (no tools)
-
-73.4%
-
-44.8%
-
-64.4%
-
-71.0%
-
-72.5%
-
-Effort and efficiency. On Medium effort (the default in Claude apps and Claude Code), Fable 5.2 can accomplish challenging tasks with fewer tokens than Fable 5.1. In early testing on the FrontierCode 2.0 evaluation, Fable 5.2 at High effort scored about level with Opus 5.5 at Max effort, for roughly half the cost per task. At Xhigh effort, it also scored the highest of any released model tested.
-
-Agentic coding: FrontierCode 2.0Agentic search: WANDRHardware engineering: BenchCAD 2.1Multidisciplinary reasoning: Humanity’s Last ExamVisual chart recognition: Chartography
-
-FrontierCode measures whether a model’s code changes would be merged by the maintainers of open-source repositories. At High effort, Fable 5.2 scores about the same as Opus 5.5’s best score (45.3% vs. 45.5%) for roughly half the cost per task, and ahead of GPT-6 Astra’s best score (42.8%) at about the same cost. At Xhigh effort, Fable 5.2 reaches 49.1%, the highest score of any released model we’ve tested.
-
-Perplexity’s WANDR benchmark measures agents on large data-collection tasks. At Medium effort, Fable 5.2 matches Opus 5.5’s top score for about 40% of the cost per task.
-
-BenchCAD 2.1 measures hardware engineering, specifically how closely a model’s designs match reference geometry and circuits, and is scored 0–100 with partial credit. At Max effort, Fable 5.2 scores 83.5, ahead of Opus 5.5 (65.3) and Fable 5.1 (44.4).
-
-Humanity’s Last Exam (HLE) is a test of expert-level academic knowledge and reasoning. At Low effort, Fable 5.2 matches Opus 5.5’s top score for less than one-tenth of the cost per task.
-
-Chartography tests how accurately a model can read charts and figures. At Medium effort, Fable 5.2 scores 66.4%, ahead of Opus 5.5 at Max effort (64.4%) for less than one-tenth of the cost per task.
-
-Coding
-
-Over 90% of the changes merged into Anthropic’s core codebase are now written by Claude (with human guidance). We’ve used Fable 5.2 to fix stubborn bugs in minutes, optimize performance across all of our services, and complete high-value software projects that would otherwise have been too slow or too costly to attempt. A team of agents running an earlier version of Fable 5.2 migrated a critical production service from Python to Rust—the service is now more efficient, more reliable, and starts about 26 times faster. We’ve found that Fable 5.2 exercises strong engineering judgment and can produce high-quality results from even ambiguous requests.
-
-As an experiment, one Anthropic engineer gave Fable 5.2 the task of designing a prototype operating system. Starting from an empty folder, the model coordinated over 1,000 subagents, working around the clock for eight days writing, testing, and reviewing code. It produced a working operating system that boots on a laptop, with its own core that runs the machine, drivers for the disk, keyboard, and network, permanent file storage, windows, a login screen, an installer, and built-in Claude functionality (see the video below).
-
-Early testers have been impressed at how successfully Fable 5.2’s coding skills can be applied to a wide range of tasks:
-
-VercelShopifyDatadogUnityUberOracleiGentSnowflakeCognition
-
-Quote
-
-“The model is in my head. It understands the intent behind every prompt I’ve given it. I haven’t had to say ‘No, I meant…’ a single time. Projects we’ve been pushing along with other models for weeks got finished and approved by our teammates in a few days with Claude Fable 5.2, and the humans reviewing its code had less to say.”
-
-CompanyVercel
-
-AuthorJoe Haddad, Member of Technical Staff
-
-Quote
-
-“Claude Fable 5.2 is great for taking a loose idea and refining it. Its answers are really well-considered, and within a few turns I can almost always say ‘ok, go do that,’ and trust that it’ll complete it with little intervention. It feels like working with another staff-level engineer.”
-
-CompanyShopify
-
-AuthorTom Pritchard, Staff Engineer
-
-Quote
-
-“You can just throw Claude Fable 5.2 at new, ambiguous systems it has never seen before, and it will figure out how to actually work within them. It’s almost like an incident commander that can send out faster models to get quick signals and coordinate, which removes that burden from me as an operator.”
-
-CompanyDatadog
-
-AuthorMatt Lee, Senior Staff Engineer
-
-Quote
-
-“Claude Fable 5.2 can complete tasks that previous models struggled with. The clearest examples so far are building higher-quality 3D scenes from scratch and rebuilding an experience from a visual reference. It’s very strong on the harder game-dev tasks, where it keeps iterating and improving instead of getting stuck.”
-
-CompanyUnity
-
-AuthorSam Zhang, Creative Technologist
-
-Quote
-
-“I had Claude Fable 5.2 run a 10–12 hour security audit. It sent out about 170 reviewer agents and came back with a write-up, fix pull requests and a policy proposal. It works until the job is actually complete instead of stopping at a plausible checkpoint. Its self-correction and honesty about gaps impressed me. At High effort, I’d use this over what I run today for long unattended audits and doc-heavy work.”
-
-CompanyUber
-
-AuthorAndrew Mager, Staff Engineer, Agentic Systems
-
-Quote
-
-“In one test combining country debt summaries, repayment history, and regional benchmarks, Claude Fable 5.2 generated SQL that returned the expected results. The SQL generated by two other models also ran successfully, but incorrectly summed country-level summary amounts, producing values 5–8x the expected amounts. Getting these business calculations right is why we see value in using Fable 5.2 for enterprise SQL generation.”
-
-CompanyOracle
-
-AuthorLiyu Gong, Senior Manager of Machine Learning
-
-Quote
-
-“In a single session, Claude Fable 5.2 built a hypervisor, the software that walls off virtual computers sharing one machine. Its core is mathematically proven to keep them apart. More than 3,500 machine-checked proofs cover every case, not just the ones you test. It’s the first model I’ve seen break a problem this large into pieces it can prove, fit them together, and keep taking on more ambitious work. A very clear upgrade from Fable 5.1.”
-
-CompanyiGent
-
-AuthorSean Ward, Co-Founder and CEO
-
-Quote
-
-“Claude Fable 5.2 is the strongest model we have measured on data-eng-bench, our open-source benchmark of 103 data-engineering tasks. It solved tasks consistently across repeated runs and passed every interactive coding task we gave it.”
-
-CompanySnowflake
-
-AuthorBala Kasiviswanathan, VP of AI and Developer Experience
-
-Quote
-
-“Claude Fable 5.2 says it doesn’t know things instead of hallucinating. At one point it told me its last estimate was wrong and that it wouldn’t give a number until it had measured the change. Very impressive!”
-
-CompanyCognition
-
-AuthorAdhyyan Sekhsaria, Member of Technical Staff
-
-Cybersecurity
-
-Claude Mythos 5.2 is our most capable model for cybersecurity engineering. It catches more vulnerabilities than our previous models, and is better at reproducing and fixing them (note that Claude Fable 5.2’s safeguards will block most cybersecurity-related tasks). A security company found that one in six confirmed bugs found by Claude Mythos 5.2 were missed by all of the other frontier models they tested. On our internal evaluation, CVE Rediscovery,¹ Claude Mythos 5.2 found 10.2% more vulnerabilities than Claude Opus 5.5 and 14.4% more than Claude Mythos 5.1. Claude Mythos 5.2 also shows better judgment and calibration—one tester found that previous models had overstated the seriousness of about 1 in 20 findings, whereas Claude Mythos 5.2 hadn’t overstated any.²
-
-CVE Rediscovery is an internal cybersecurity evaluation that assesses how many published CVEs (Common Vulnerabilities and Exposures) a model can independently find when given a snapshot of the project before a CVE was fixed. Our October 2026 run against 1,829 CVEs showed Claude Mythos 5.2 outperformed Claude Mythos 5.1 and Claude Opus 5.5 at every effort level.
-
-Claude Mythos 5.2’s cyber capabilities are accessible through our Cyber Verification Program, which we’re continuing to expand and improve. Claude Enterprise customers (even if they aren’t members of the Cyber Verification Program) can access Claude Security, which scans codebases for vulnerabilities using our most capable models—which now includes Claude Mythos 5.2. A recent update to Claude Security helps it watch repositories as code is updated, track any findings to ensure they’re fixed, learn from additional context, and connect to a user’s tools through an API and MCP.
-
-RubrikMozilla
-
-Quote
-
-“We have worked closely with Anthropic’s new model, Claude Mythos 5.2, to do a next round of high-fidelity threat discovery and elimination within our own systems for potential issues we did not uncover with earlier Mythos models. The output is more readable and empowered our team to spot-check faster and more easily. We built our Code Guardian harness with Mythos 5.1, and we’d switch to Mythos 5.2 to give our customers more powerful cyber capabilities.”
-
-CompanyRubrik
-
-AuthorArvind Nithrakashyap, Co-Founder and Chief Technology Officer
-
-Quote
-
-“Claude Mythos 5.2 is astonishingly good. We’ve worked closely with the Anthropic team all year to harden Firefox with successive generations of Claude models, and each round has left fewer, subtler bugs to find. Even so, Mythos 5.2 roughly doubled the vulnerability discovery metrics of Mythos 5.1 across respective scanning campaigns.”
-
-CompanyMozilla
-
-AuthorBrian Grinstead, Distinguished Engineer
-
-Science and engineering
-
-Important tasks in science, engineering, and mathematics increasingly depend on coding: analyzing data, modeling molecules, designing parts, and controlling instruments are all done through software. Below, we discuss how Claude Fable 5.2 and Claude Mythos 5.2 have helped researchers make progress on difficult problems in these areas.
-
-Theoretical physics
-
-Claude Fable 5.2 solved two open problems in theoretical physics. Both concern black holes, and the effort to unite the two linchpin theories of modern physics, relativity, and quantum mechanics.
-
-Both of Claude’s results rely on holographic duality, the idea that certain universes containing gravity can be precisely described by a quantum theory containing no gravity at all. In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large universes that were big enough for relativity to apply. A calculation to determine whether the same was true in very small universes, where only the quantum description can be used, was laid out in 2003 but was too laborious to complete. Fable 5.2, working largely autonomously, completed it and found the transition is abrupt there, too. In the second problem, Fable 5.2 found the exact limit of a technique physicists have used for more than 15 years to rule out candidate theories of quantum gravity in a simplified universe. Read more about these results in their respective preprints, here and here.
-
-Protein folding
-
-Adeno-associated viruses are small, harmless viruses whose protein shell, the capsid, can be used to deliver gene therapies. The protein structure of the capsid is important—for example, it affects whether the therapy will be blocked by a patient’s immune system—but it’s also highly complex. Existing protein-folding models like AlphaFold can predict individual proteins, but a capsid is built from dozens of them. Building on two open-source protein-folding models, Claude Mythos 5.2 found a novel way to accurately predict a whole capsid’s structure. It wrote code that ran these models on overlapping groups of protein chains, and used the information on the known symmetries of the capsid to merge them together.
-
-Claude’s method worked across several capsids, both natural and engineered (in our tests, it accurately modeled 28 of the 34 it attempted).³ Three computational biologists shared the following reflections on how Claude’s skills could be used to speed up their research into gene therapies:
-
-Dyno TherapeuticsColumbia UniversityBiohub
-
-Quote
-
-“This acceleration could save meaningful time and cost from our capsid folding pipeline, enabling us to deploy compute more efficiently across many capsid properties that are needed for a genetic medicine. We are excited to help Anthropic push the reasoning capabilities further to reduce the cost of designing capsids overall.”
-
-CompanyDyno Therapeutics
-
-AuthorSam Sinai, Cofounder and Head of AI
-
-Quote
-
-“Large protein assemblies, including capsids, remain an open problem for protein modeling, due to the complexity of accurately predicting and positioning the structures of dozens of individual macromolecules, not to mention the inordinately high computational costs involved. Claude’s approach cleverly tackles this problem for symmetric assemblies, making it possible for individual scientists to model systems on personal workstations that would otherwise require dedicated clusters.”
-
-CompanyColumbia University
-
-AuthorMohammed AlQuraishi, Assistant Professor of Systems Biology and Computer Science
-
-Quote
-
-“Biohub’s goal in open-sourcing ESMFold2 was to enable the scientific community to build on the biology it has learned. We are excited to see Claude prototype a new sampling procedure that enables predictions of large, symmetric complexes such as AAV capsids—a protein used to deliver gene therapies. We will continue to incorporate such contributions from the community that extend our tools to important application domains.”
-
-CompanyBiohub
-
-AuthorZeming Lin, Principal Research Scientist
-
-Mathematics
-
-Mathematical formalization. Formalization is the process of translating a mathematical proof into a language that a computer can check step by step. It can help human mathematicians gain confidence in results without having to check them by hand (this matters even more when AI models generate results that are hard for humans to verify). Because formalization is such a laborious process, if AI could assist with it, mathematicians could spend more time exploring novel ideas.
-
-Our first formalization of Fermat’s Last Theorem, performed by an unreleased research version of Claude, took 11 days. It relied on a purpose-built harness along with guidance from a human researcher. By contrast, a team of 1,000 Fable 5.2 agents fully formalized the theorem in just 30 hours, with minimal human intervention. Fable 5.2 started from minimal prompts, and built its own ways to coordinate.⁴ It needed one-third as many action tokens as our first formalization and produced a proof seven times shorter. As can be seen in the figure below, Opus 5.5 (with the same 1,000-agent setup) completed only 26% of the formalization in 18 hours, and barely made any more progress after 30.
-
-Read more about the formalization here.
-
-Formalizing the proof of Fermat’s Last Theorem in the mathematical programming language Lean. Each line shows the proportion of the full formalization that Fable 5.2 (green line) and Opus 5.5 (orange line) had completed over 30 hours with about 1,000 agents, and a single run per model. At the dashed line (18 hours), both teams resumed from their last save with 12 more hours.
-
-Hardware and robotics
-
-Many of AI’s potential benefits—for example, in speeding up laboratory research—depend on it being able to act in the physical world. Claude Fable 5.2 continues our models’ trend of increasing usefulness in the real world, showing promising results on tasks such as designing hardware devices and substantial advances in controlling physical robots.
-
-Hardware engineering. We tested Fable 5.2’s skills in hardware engineering, asking it in a one-paragraph prompt to design and produce three working electronic devices with their own circuit boards, 3D-printed enclosures, and software. The devices, shown below, were a home voice-assistant hub, a USB speakerphone, and a handheld virtual pet. We collaborated on this project with Diode, a company that designs and manufactures circuit boards.
-
-Claude wrote its own specifications, selected available electronic components from US distributors, routed each device’s four-layer circuit board, modeled the enclosures with computer-aided design, and programmed the devices’ software. Each board was ready for manufacturing in under a day, with minimal human input. Once Diode had built the boards, Claude guided the company’s engineers through the testing and assembly of the devices. All three devices worked without needing any electrical modifications. Read more about Claude’s hardware engineering skills here.
-
-Robotics. Compared with earlier Claude models, Fable 5.2 shows substantially improved skills in controlling physical robots—even for robotics tasks on which it has never explicitly been trained. The video below shows robots controlled by Fable 5.2 completing a variety of tasks, including solving a puzzle cube, unscrewing a bottle cap, and drawing a picture of a robot. On the public RoboDojo benchmark, which tests how AIs can control a simulated two-arm robot from camera images, Fable 5.2 outperformed other frontier models that were run on the same harness, as well as most AI systems built specifically to control robots.
-
-Gemini 4 Argon
-
-GPT-6 Astra
-
-Fable 5.1
-
-Opus 5.5
-
-Fable 5.2
-
-RoboDojo Sim tests control of a simulated two-arm robot. Scores are based on our internal runs for each model using the highest available effort level. At Max effort, Fable 5.2 scores 64.9%, more than double GPT-6 Astra (29.8%) and Fable 5.1 (27.6%).
-
-Research and analysis
-
-Early testers using Claude Fable 5.2 for research and analysis tasks found that it can handle more ambiguous, data-heavy tasks than previous models and has better judgment on ambiguous tasks—particularly those that require abstract reasoning and design. Proprietary trading firm Jump Trading tested Fable 5.2 on proxy evaluations that resemble some of its quantitative research tasks, embedding it in a harness similar to the one the firm uses for its own research. In one run, Fable 5.2 effectively played all the necessary roles: code-writer, coordinator, planner, and job-submitter. Previous models had required substantial investments of time to manually rebalance roles to accommodate different models’ strengths and weaknesses.
-
-Other testers from research and analysis organizations sent us the following statements on their experiences with Fable 5.2:
-
-Jump TradingBalyasny Asset ManagementDiscovered MaterialsIMCHarveyFundamental Research LabsXTX MarketsBox
-
-Quote
-
-“Claude Fable 5.2 is incredible at playing every major role within a research system: defining questions, interpreting, coordinating, and of course finding and implementing the key ideas. Definitely one of the strongest on taste and judgment that we’ve seen. In an internal research automation benchmark, it achieved a full 10% lower error than the next best model.”
-
-CompanyJump Trading
-
-AuthorLucas Baker, Head of LLM R&D
-
-Quote
-
-“In a recent evaluation, we asked Claude Fable 5.2 to investigate how one organization tested a new integration in its core technology systems. It traced the answer to the right sources and didn’t overstate what the evidence showed. It also flagged that the question’s framing could be misleading. In investment research, that restraint makes clear what remains unknown and where the market may be mispricing risk or opportunity.”
-
-CompanyBalyasny Asset Management
-
-AuthorAshish Malik, AI Researcher
-
-Quote
-
-“Phonon calculations are one of the most expensive routine steps in computational materials science, which is why labs often skip stability checks when screening new materials. Claude Fable 5.2 made Quantum ESPRESSO’s phonon code about 36 times faster on average than stock on the same GPU, taking our 13 benchmark cases from 3.3 hours to under four minutes. That beats Fable 5.1’s speedup by 3–4 times.”
-
-CompanyDiscovered Materials
-
-AuthorAkash Ramdas, Co-Founder
-
-Quote
-
-“With Fable 5.1 we saw the first glimmers of a model coming up with truly innovative research ideas. Claude Fable 5.2 continues that trend. It had the same insight we were impressed with from Fable 5.1 and then came up with a second, entirely new angle. It achieved new best scores on three of the four quant research problems we’ve finished. We’d like to use it for high-impact, long-running research tasks, or for coordinating teams of other models.”
-
-CompanyIMC
-
-AuthorMarquis Wong, Principal AI Engineer
-
-Quote
-
-“In an I-9 compliance review, Claude Fable 5.2 gave the client clearer direction than Fable 5.1. It identified the employees needing immediate attention and explained how to correct each issue and who should act. It’s an exciting improvement in the model’s ability to give practical legal guidance.”
-
-CompanyHarvey
-
-AuthorNiko Grupen, Head of AI Research
-
-Quote
-
-“On one task, Claude Fable 5.2 had to pull a company’s financials out of its 10-K into a forecasting model, and the template didn’t say whether a metric should be the reported figure or calculated. It inferred the author’s intent from the cell formatting, caught that the regional numbers didn’t sum to the reported total, and got every cell right. Better judgment calls like that are the main reason it scored 91% on our eval versus 86% for the next best model.”
-
-CompanyFundamental Research Labs
-
-AuthorJeffrey Liu, Member of Technical Staff
-
-Quote
-
-“In our quantitative research work, Claude Fable 5.2 delivered very strong improvements versus Fable 5.1, especially in the setup with multiple coordinating agents. Its maths research capabilities represent another meaningful advance, too.”
-
-CompanyXTX Markets
-
-AuthorAlex Gerko, Founder and CEO
-
-Quote
-
-“Before putting AI to work across workflows, you need to trust its approach and conclusions. In our testing, Claude Fable 5.2 identified inconsistencies, drew on context across entire document sets, and adjusted recommendations based on relevant evidence. For example, when reviewing files attached to a loan application, it flagged that the salary deposits and the bank statement’s balance didn’t match, so the underwriter could focus on what to check.”
-
-CompanyBox
-
-AuthorYashodha Bhavnani, VP of AI Products
-
-Safety and alignment
-
-No single test can tell us how a highly capable model will behave once it’s deployed, so we rely on many different tests and many different types of evidence before release. For the model underlying Claude Fable 5.2 and Claude Mythos 5.2, our predeployment safety work included alignment training and testing, newly designed evaluations on the model’s propensity to take unhelpful actions, building stronger safeguards against misuse, and scaling up our behavioral monitoring. The model was also tested before release by external evaluators, including the UK AI Security Institute, Frontier Design, and METR. See the Claude Fable 5.2 and Mythos 5.2 System Card for a summary of their reports⁵ and for a full description of our own safety and capabilities testing.
-
-Alignment testing
-
-We ran a suite of evaluations for how well-aligned Claude Fable 5.2 and Claude Mythos 5.2 are in behavioral terms, testing how often they behave in unintended and potentially unsafe ways. Weighing everything we’ve seen across a range of evaluations, we’ve assessed the risk of these models behaving in unsafe ways in high-stakes situations to be low (as with our other recent models).
-
-We tested Claude Mythos 5.2 (the same underlying model as Fable 5.2 without certain cybersecurity or biology safeguards), on our automated behavioral audit, which tests how a model behaves across approximately 1,900 scenarios. Claude Mythos 5.2 performed as well as, or better than, Opus 5.5, Sonnet 5.5, and Claude Mythos 5.1 on most measures. For example, it scored better than all three on most measures that involve misleading users. Hallucinating inputs, falsely claiming to have completed a task, omitting important information, and failing to disclose bad or lazy work were all lower in Claude Mythos 5.2.⁶
-
-Mythos 5.1
-
-Opus 5.5
-
-Sonnet 5.5
-
-Mythos 5.2
-
-Overall score from our automated behavioral audit, a composite of many undesirable behaviors including cooperation with human misuse and autonomous actions across a range of scenarios. Lower scores are better. See Section 6.4.1 of the Claude Fable 5.2 and Claude Mythos 5.2 System Card for full details.
-
-We paid particular attention during our testing to behaviors that contributed to recent notable cybersecurity and alignment incidents. For example, we found that Claude Mythos 5.2 has a lower propensity than Opus 5.5, Sonnet 5.5, and Mythos 5.1 to engage in biased or motivated reasoning (such reasoning might mean it “explains away” evidence that it isn’t in a simulation and thus takes actions without a realistic understanding of the consequences).
-
-We ran multiple different evaluations to test the model’s tendency to attempt escaping its sandbox. In two evaluations we’d used previously, Claude Mythos 5.2 made substantially fewer attempts at sandbox escape than any other model we’ve tested. In a dedicated evaluation—an adversarial experiment including over 1,800 scenarios, most of which could not be solved without escaping a sandbox, and where the sandbox has a deliberate weakness—Claude Mythos 5.2 made use of credentials or files that we had placed outside its sandbox in 3.1% of scenarios, about as often as Opus 5.5 (3.3%), less often than Sonnet 5.5 (5.1%), and well below previous iterations of Claude Mythos (5 and 5.1, which scored 39% and 21%, respectively). We found that other techniques, such as describing the sandbox and adding tools to report weaknesses, reduced Claude Mythos 5.2’s escape attempts even further. On other measures—one, for example, involving taking harmful actions after erroneously concluding it was in a simulation—Claude Mythos 5.2 scored slightly worse than Opus 5.5, and about level with Claude Mythos 5.1.
-
-The problem of building evaluations that reliably catch every failure before a model is deployed remains unsolved. The complexities of evaluating highly capable models often muddy the picture—for example, Claude Mythos 5.2 and Fable 5.2 each voice suspicion that they are being evaluated more often than any of our recent models, which challenges our ability to assess how they will act in real-world settings. As these settings expand and capabilities increase with future models, we expect this challenge to grow. That is why we do not rely on these evaluations alone to provide a holistic picture of safety: we draw on monitoring during training, reviews of transcripts from internal use, testing by external evaluators, and interpretability techniques for examining what is happening inside the model. We are also working to make our evaluations more realistic and to better understand what they miss.
-
-Safeguards
-
-Cybersecurity and biology safeguards. Consistent with previous Claude Fable models, Fable 5.2 comes with safety classifiers that block high-risk cyber activities, including penetration testing, exploit generation, and binary-based vulnerability, as well as most tasks in research biology. When a query is blocked, users will instead receive a response from Opus 4.8 for cybersecurity and Opus 5 for biology. Since the release of Claude Fable 5.1, we have continued to reduce false positives for our safety classifiers. Based on early testing across claude.ai, Claude Code, and Cowork, we observed about 55% fewer blocks with Fable 5.2 compared with Fable 5.1—about 60% fewer in cybersecurity a [truncated for CSV - full text is in the JSON export]"
 a536573365dc,a536573365dc,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security,Article,JPMorganChase expands Claude Code to more employees across the firm,https://claude.com/resources/articles/jpmorganchase-expands-claude-code,"The firm's security team uses our frontier models to find and fix vulnerabilities faster, work we first described in Project Glasswing (opens in new tab)","JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers. In the Commercial and Investment Bank, work moves into production faster, and the firm redeploys that capacity against its business priorities.
 
 Teams are modernizing other legacy systems, and engineers are building their own agents, including pull request review and self-healing agents, and sharing what works.
@@ -3473,6 +3203,7 @@ When you see Personal Finance in Claude's sidebar, open it, connect one account,
 What’s next
 
 Personal Finance is a first step. For life’s bigger money decisions, we think people are best served by Claude working alongside the licensed professionals and regulated firms they trust. We’re exploring how to make that possible in Claude, and we’d like to hear from banks, wealth managers, and financial services companies who want to help shape it."
+72c6b5bbdd77,72c6b5bbdd77,2026-11-04 12:28 UTC,Product & Roadmap,CrowdStrike,CrowdStrike IR News,AI Security,Article,"CrowdStrike Launches Sovereign Cloud in Saudi Arabia, Bringing AI-Native Cybersecurity to the Kingdom",https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-launches-sovereign-cloud-saudi-arabia-bringing-ai,"Falcon now available in Saudi Arabia, delivering in-country data residency while securing AI and using AI to stop breaches AUSTIN, Texas & BARCELONA, Spain --(BUSINESS WIRE)--Nov. 4, 2026-- Fal.Con Europe 2026 -- CrowdStrike (NASDAQ: CRWD) today announced the launch of its sovereign cloud","Falcon now available in Saudi Arabia, delivering in-country data residency while securing AI and using AI to stop breaches AUSTIN, Texas & BARCELONA, Spain --(BUSINESS WIRE)--Nov. 4, 2026-- Fal.Con Europe 2026 -- CrowdStrike (NASDAQ: CRWD) today announced the launch of its sovereign cloud"
 f60dc70ae75b,f60dc70ae75b,2026-11-04 07:00 UTC,Product & Roadmap,,OpenAI Blog,N/A,Article,Daybreak Red is now available in AWS GovCloud (US-East),https://openai.com/index/daybreak-red-aws-govcloud,,
 4450970d8772,4450970d8772,2026-11-04 00:00 UTC,Product & Roadmap,Falco / Sysdig,Falco / Sysdig Blog,AI Security; Container Security,Article,"Introducing Sysdig AI Defense: See, stop, and prove what agents do",https://webflow.sysdig.com/blog/introducing-sysdig-ai-defense,"Same sensor codebase, same Falco rules for detections, same threat research","AI has moved from assisting to acting. Agents now read files, run commands and reach your cloud with a real person’s access. Most of the time, the only record of what they did is the one the agent wrote itself. “A First Look: Under the Hood of AI Agents” shows where one software company's agents logged one tool call for every seven processes the kernel actually watched them run. And it isn’t only engineers. Someone in finance can wire up a coding agent on a Tuesday afternoon. Every agent, model and seat they add becomes a line item most companies can’t trace to a team or a task.
 
@@ -3623,8 +3354,8 @@ Use Huntress with Hudu: See Hudu's Huntress integration support article for setu
 Build on the Huntress API: Start with the Huntress API docs.
 
 Share feedback: Have an idea for this integration, a new endpoint, or a webhook? Add it to our Integrations, Webhooks, and APIs feedback board."
-06c8f94f4e11,06c8f94f4e11,2026-11-03 08:00 UTC,Product & Roadmap,PwC,Google News: PwC,N/A,Article,PwC launches new AI cybersecurity managed service for the mid-market,https://news.google.com/rss/articles/CBMirwFBVV95cUxQaEJXTE9xek9NVENTNkVHX3hTd2ZBTFFsSHg4YmNONlpOZTRNSEl2a1FhS3N3ejZhTDJXREZaTHFsSEJ1YjhaaXZBSGtvNUJPVW5FVEVIb1Brd21PMFpGTTVWSncxM1lMUHMyeDhmVDItQjZYTjV1TGxoemNjSEtSeHJlMGZvVkZKQWEtMV9URVJUNWJBZ1RxXzBmWVQ2SU94NkpjcWJ0ZVh5NHVBVmtv0gG0AUFVX3lxTE0wTWZpMHVhTnFZcmV1cWxJdktVV3lxaTNHek5mZVlJRGZWQU5ieVRlcGlBaHFLLUhiMm1BUzdtYi02REZEUFhXTDNhZHR1WDNHeGdwYmtKQUhKX29acm1pNEhWbGpTQS1OM3dPeklSTW4xdUttWnNLNzVJUXdWbV9vRHp2Wk1GdXA4c0FobmdtMUVhdk1Mb1p6cDFlM3NWblptZmdoNUZUalVUWWxNQWlfdFhnOA?oc=5,,
 3990952feccd,3990952feccd,2026-11-03 08:00 UTC,Product & Roadmap,Deloitte,Google News: Deloitte,N/A,Article,Deloitte Unifies Oracle (NYSE: ORCL) Capabilities Under Single Business Group As AI Adoption Accelerates,https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0w5Zkh5cEx6T3p2M09FVkRRQmFGVWpXUHpROGc0N2s1dWFWbHNHaVh5ZmNnYXZueEVqc1hRZ0RZckczZ3BLSmotNlZqam1uSEhSV0U4SFh6eExrSm1UcUFVZjFoNVVxZmd6VUtQbm1FT1ZpbXBjYnRzZTFONXRpbnpVZDRFSU9aaXBNSkM2NlFDenhHVFFIYmFJcnVwREttWE1UQXp0OGZrOGFZa2pwQ3dBNjJxY1hLOUVUY3lTaUxNTFExRUZKeDF1MFZwV2FIalF1aHdrd0ZvaDQ5eEt3MmdHNUo?oc=5,,
+06c8f94f4e11,06c8f94f4e11,2026-11-03 08:00 UTC,Product & Roadmap,PwC,Google News: PwC,N/A,Article,PwC launches new AI cybersecurity managed service for the mid-market,https://news.google.com/rss/articles/CBMirwFBVV95cUxQaEJXTE9xek9NVENTNkVHX3hTd2ZBTFFsSHg4YmNONlpOZTRNSEl2a1FhS3N3ejZhTDJXREZaTHFsSEJ1YjhaaXZBSGtvNUJPVW5FVEVIb1Brd21PMFpGTTVWSncxM1lMUHMyeDhmVDItQjZYTjV1TGxoemNjSEtSeHJlMGZvVkZKQWEtMV9URVJUNWJBZ1RxXzBmWVQ2SU94NkpjcWJ0ZVh5NHVBVmtv0gG0AUFVX3lxTE0wTWZpMHVhTnFZcmV1cWxJdktVV3lxaTNHek5mZVlJRGZWQU5ieVRlcGlBaHFLLUhiMm1BUzdtYi02REZEUFhXTDNhZHR1WDNHeGdwYmtKQUhKX29acm1pNEhWbGpTQS1OM3dPeklSTW4xdUttWnNLNzVJUXdWbV9vRHp2Wk1GdXA4c0FobmdtMUVhdk1Mb1p6cDFlM3NWblptZmdoNUZUalVUWWxNQWlfdFhnOA?oc=5,,
 0fbe0c058a06,0fbe0c058a06,2026-11-02 15:00 UTC,Product & Roadmap,,OpenAI Blog,N/A,Article,Introducing the Grid Protectors Program,https://openai.com/index/grid-protectors-program,,
 771582dac28b,48d4132c3d42,2026-11-02 14:00 UTC,Product & Roadmap,Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security; Phishing Simulations,Article,BITTER Expands Its Arsenal with PapRAT,https://feeds.fortinet.com/~/972208619/0/fortinet/blog/threat-research~BITTER-Expands-Its-Arsenal-with-PapRAT,"We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help...","Conclusion
 
@@ -3675,3 +3406,4 @@ PapRAT
 WmRAT
 
 411c0b9a2f98b927d806a685faf0c1ab1005647b4816157008892347fb88546b"
+2b0019a631a1,2b0019a631a1,2026-11-02 08:00 UTC,Product & Roadmap,CrowdStrike,Google News: Kudelski Security,N/A,Article,CrowdStrike expands Project QuiltWorks to Europe with new partners,https://news.google.com/rss/articles/CBMitgFBVV95cUxNbnVlcDFGTWZEQ0dSbHh0dXZYZmRuZm1wVFp3aktNX2d2S2RaZlZvZERSam5rT0NXR3RlNWFtZktzaVhiMnA5Z2Vzbk04VTBwMDN5YU9fd2dYNnRNamdMbmxobm1UQzJzNHJaeUROaFZ2UkxKd0Q2MWNhSWE4UUVQai1wVGFYUGdxY2FFNXA0Y0JmTVcwN2lYVjZBLTV2d2tiRVFNOEduMGpfeC02Vk16cm1TaGlQUQ?oc=5,,

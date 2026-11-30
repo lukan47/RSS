@@ -1,9 +1,25 @@
 {
   "vendor": "Accenture",
-  "generated": "2026-11-30 11:21 PHT",
-  "timestamp": "2026-11-30T03:25:15.447083+00:00",
-  "article_count": 19,
+  "generated": "2026-12-01 02:58 PHT",
+  "timestamp": "2026-11-30T19:01:58.042177+00:00",
+  "article_count": 21,
   "articles": [
+    {
+      "id": "21cedc8cfcb5",
+      "story": "b6d896cfef92",
+      "podcast": false,
+      "date": "2026-11-28T07:24:59+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "A data centre cyberattack could disrupt an economy, warns Accenture\u2019s Harpreet Sidhu",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV2U0T2RZYWtjekJLRTlxNnlNUmdZZ1BPX3RObEZWM09uLTlpNEdMUl9TT25zNTQ2ZVJIb2pTVk0tVE5kTEtMTXltUksxRUtObk52MXd1bVJHQnZ0SDdoTW1RTDBIa05OelZzejhZMGdmRm1pbU9NUGEzR09YeE1pcTRBbWZfdEt0T3hTS0FfMWFmaHJJdDVrQWFPS1VqMzVtbHhTcE9WR3JaQmlBWWc1Qkk2N1ViSVdFODRwSTFWelI1RHVQdXFaSlZ5bkVKUlBMR2EtdVZOdERhZVdsX2J2Z1BMZWNod9IB6wFBVV95cUxOR0JGazdKb1NfTmJmV3NTbE9Rdmw0cnowMEljZ1V1UG9FWFliWGtRZFNDSk8tLUl4X240ZHR1UXVOdXBJNW1zODFmNVVpbF9leGVyeHpNYWRfQmNXN2FTNEN5dDJGYmNUTGEteEozYkd6U0w4NjFZVm9JYjc0dTVHWVJlLTB5emprY09Peml0QXd0Uk82MU00RURkZGl1OFYwWVZBRURNYVk2eC1Ia01yakduUUpjU1dNaVExdVVVLUdZSTJ6VXdfNW14bXdncUFaaTBpNTB4cXpiR1c1QUtSVDNNVnR3ZEtLalBV?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "ec3c1023a19e",
       "story": "ec3c1023a19e",
@@ -53,22 +69,6 @@
       "full_text": ""
     },
     {
-      "id": "db3cf2f5f12c",
-      "story": "db3cf2f5f12c",
-      "podcast": false,
-      "date": "2026-11-24T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture (NYSE:ACN) Aktienprognose & Analystensch\u00e4tzungen",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOSkFwMHZvdXVWUnE0NUN3ZlNaUEI3eFFpVWFDTWwzSnZPa1BzSEZONWxOSkt6QjNEbjJhemFlMFd3RGJMUmxjbEduMmNaeG9RdzQza3BWZzJjd2xscFB6ZlVtV0V5UGZBVnExQ1ZuWHVQa3ptbmZqeA?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "1615755e6522",
       "story": "1615755e6522",
       "podcast": false,
@@ -78,6 +78,22 @@
       "source": "Google News: Accenture",
       "title": "Accenture (DB:CSA) Stock Forecast & Analyst Predictions",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJdlpRbG9IcTVDSFNsWWRBY1JlVGZtN1drbEpwTVhCc1puYlBvSlNTeGoyRzdsNE8tOW1QVjRZZU5Rc0EyUDRjX0FpM3MzcXBhb2d3NGlLZ014QWduaTRGbDRjdXRyODZGNTlyUEkycW03SUc1UklJQ211Zjg?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "5d7361237476",
+      "story": "9106d17cf1c9",
+      "podcast": false,
+      "date": "2026-11-24T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture (NYSE:ACN) Stock Forecast & Analyst Predictions",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jd2RMN1VrOVZ0ekpjbk1BMi1DMWF6OE9sU3NPdFVrQThyZDBfR01zamdZVDJwRUFyWUFCQnNGLV9JWTZGdzJDbjhDa3Y4M1dYY1k4b2UxeVMzbGNxUkFpNUsxV2hVb3ljSjhPc0xrdW53dnIt?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -120,12 +136,28 @@
       "id": "35b1ccdd0410",
       "story": "35b1ccdd0410",
       "podcast": false,
-      "date": "2026-11-19T16:05:51+00:00",
+      "date": "2026-11-21T08:00:00+00:00",
       "category": "Business & Industry News",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
       "title": "Accenture Plans 950 Meta-Linked Job Cuts in Portugal",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDFzVk5vbXdKaW1QSGVpRjhWeVdoazl1Q3M2TnJVSnQ0V2VuVXFXelJJUVlHaENucTB4X2w2VFRTMGh5ellkcHZoR0hhT2FnamJld19oOUhHWmI2ZVZLUjZFdkY3aHFSdWNSSkpxZkpRODN0VFVLNEdnQm0tREFrUkZnVm40UzhxOHQ0?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "1215669f6ac4",
+      "story": "0e535b42a5b1",
+      "podcast": false,
+      "date": "2026-11-20T08:15:01+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture Federal Names Josh Salmanson Cyber Practice Lead",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbk9GbXBhYmdiSWl4Q2NLOVNSc215YWtHa0FwM2otREM5LURNYnhRTE1icGx2d3daU2hHLUNiTU5OT0c5cDg5NjhuTWNOMjlvenl4ZlRtcktBbE5ldHA0S3FSMFhQaWdDRmtJUEpBOWZPbnBta1RTZlhIbXhZSy1vczgyUms3ZXRhVXNlMlFZT2FXRFBjekE?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -229,22 +261,6 @@
       "full_text": ""
     },
     {
-      "id": "8ee7084e288e",
-      "story": "8ee7084e288e",
-      "podcast": false,
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture beats out 4 to win $988M ONEFM Core Financial Management Solution and Services BPA",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeDRYcWU2eHpwVUhBanU3M2lzVG0tRTNZUXNDSTVya08tdVg5cTBhSG5sakdGRnZwRTBHU3RWZFp2TU02RE91UFlIZmpCd0dRTjBaT1kzVDh0ZmhIRTNzV3U5NjlMaDl1WHduNzFrOTJqaXI2V1VfNnNRdmdKNDJfME9OSF90XzBURkV5a0wtdnlXWmtVYW5kYXJDVTFHMmJBS1Rmb1RXUjl0QjAtM2ZxczZzcC1JaWM?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "bfa9f895f619",
       "story": "bfa9f895f619",
       "podcast": false,
@@ -305,6 +321,22 @@
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "e2932583a21e",
+      "story": "69d0748456e4",
+      "podcast": false,
+      "date": "2026-11-01T07:00:00+00:00",
+      "category": "Policy, Legal & Compliance",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture Contractor Allegedly Linked Personal Claude AI Agent to Pentagon System Used by Intel Agencies",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzhpazVHSjRDTVJQZ0wtcjFkZnd5U2dVUER3M2dTRkl1YVl5UXhHZlplZTBuTFZ6UVgtZzU1aVFqNGtPV29PM0dod2V6X2p5WVczeFNFVmFnUldzUS1XYXU4Qk1KeGxVM19NbWJZampsSTRoWnlLbWRrQVJOMmdvNm1hOFc5WDdreTI5MV9LdFY?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
       ],
       "full_text": ""
     }

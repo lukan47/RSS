@@ -1,9 +1,25 @@
 {
   "vendor": "Aqua Security",
-  "generated": "2026-11-30 11:21 PHT",
-  "timestamp": "2026-11-30T03:25:15.455538+00:00",
-  "article_count": 6,
+  "generated": "2026-12-01 02:58 PHT",
+  "timestamp": "2026-11-30T19:01:58.050450+00:00",
+  "article_count": 7,
   "articles": [
+    {
+      "id": "d21a489cfa0a",
+      "story": "d21a489cfa0a",
+      "podcast": false,
+      "date": "2026-11-30T16:00:41+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Aqua Security",
+      "source": "Aqua Security Blog",
+      "title": "What Do ARTEX Attacks Reveal About the Need for Runtime Security?",
+      "link": "https://www.aquasec.com/blog/artex-runtime-security-ai-attacks/",
+      "context": "Vulnerability scanning, identity controls and threat detection remain essential to reducing exposure",
+      "modules": [
+        "Vulnerability Management"
+      ],
+      "full_text": "Why are traditional security approaches insufficient against ARTEX?\n\nVulnerability scanning, identity controls and threat detection remain essential to reducing exposure. However, organizations are already struggling to keep pace with the volume of vulnerabilities that need to be addressed.\n\nAs one senior security executive in the banking industry described the challenge:\n\n\u201cVulnerabilities are coming faster than my team can address them, and we\u2019re already operating at full capacity. Every vulnerability we can\u2019t fix leaves us exposed, and now AI is giving attackers the ability to exploit those weaknesses faster than ever. We simply can\u2019t patch our way out of this problem.\u201d Senior Security Executive, Banking Industry\n\nThis reflects the reality facing many security teams. Scanning and application security testing have improved visibility into vulnerabilities, but remediation still requires time and resources. Developers must evaluate fixes, production changes need testing and security teams must prioritize an expanding backlog of findings.\n\nARTEX makes this problem more difficult by accelerating the attacker\u2019s ability to find and exploit weaknesses before organizations can remediate them.\n\nThe FBI documented attackers exploiting public facing applications, deploying web shells and executing commands to establish persistence. These activities can occur while security teams are still investigating the initial compromise or working to address the underlying vulnerability.\n\nOrganizations cannot assume that every vulnerability will be identified and fixed before exploitation. Prevention and remediation remain essential, but they must be complemented by controls capable of stopping attacks against vulnerabilities that have not yet been addressed."
+    },
     {
       "id": "04ff3fdbbd86",
       "story": "04ff3fdbbd86",

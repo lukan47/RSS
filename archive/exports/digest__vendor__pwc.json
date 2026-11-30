@@ -1,22 +1,54 @@
 {
   "vendor": "PwC",
-  "generated": "2026-11-30 11:21 PHT",
-  "timestamp": "2026-11-30T03:25:15.774638+00:00",
-  "article_count": 24,
+  "generated": "2026-12-01 02:58 PHT",
+  "timestamp": "2026-11-30T19:01:58.327305+00:00",
+  "article_count": 23,
   "articles": [
     {
-      "id": "85d9d8327177",
-      "story": "85d9d8327177",
+      "id": "5b37d8c5a8a7",
+      "story": "5b37d8c5a8a7",
       "podcast": false,
-      "date": "2026-11-29T10:11:26+00:00",
+      "date": "2026-11-30T08:35:17+00:00",
       "category": "General Security News",
       "vendor": "PwC",
       "source": "Google News: PwC",
-      "title": "AI is accelerating arrival of Q-Day",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXp0dEZlLUdjb0oxZjFsbGd4VmdOYWlIVkQ5R1dCR1hvNklQTUxJZ0FvT2NYV3AzZ1g3QzhVZ2VINTREd1ZiZURqSkJMQU9GTGd0MHRJd1JUZWMzb2ZWUTY5bW9CalF5cEFfbkZyVVpTa0ZaQzdJSGRPZnNZMlh2WGNxbEMtSjJXaVd6dVRTZ2xQNDc3SFFRVkN4WVBJZnd0cnRzNktpNDZpM3lwc0E?oc=5",
+      "title": "In order to ensure that corporate money is properly managed, a fund check that was only conducted at..",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfc05rbnRHdXkwWTJROURZU0p5b0pBRDRDOUxkLU9rV19Fa1JSX0RkNzE5V19IMmtEbWhiaExZMGIteTJnbzJGN28tLXRWRjg?oc=5",
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "98253836d026",
+      "story": "f22572d1945b",
+      "podcast": false,
+      "date": "2026-11-29T07:51:06+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "2027 Africa Digital Trust Insights",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHl4RjRvZ1RIa3BFLWlHZkFYNFhoVUNtSEo2Slp4ZGtfUXN1SUdQRzVVNEZLY21aYXlCR2I1TldPdFNQUUp0NGZsV2Jnc0NSRG52b2dvTEo5cGk2am0waGNzcWhPUEJCcHZwNVJZTUNoVXhXMDRDVnB2N0tJMjJoeEt4VQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "1bbeed3349f1",
+      "story": "1bbeed3349f1",
+      "podcast": false,
+      "date": "2026-11-28T18:21:56+00:00",
+      "category": "Product & Roadmap",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "UK Cyber Insurance Market Expands as Competition and Systemic Risks Grow",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3ZhWVhCSzZUUktfTkxobkpFSGdjX0poUHRrbHNUbWcxNWp6MU1oakJjQVdMZ2oxeVlaU3hneWs4OUZ6Mk00c0N0LWtKQWF6NmpHbEpGdy1UeVlpVnV3UzFfdndBdWk2R1p6U3NFeVI2aFJoZllLNFNEbVpnVlc3bjU3azA?oc=5",
+      "context": "",
+      "modules": [
+        "Cyber Risk Quantification"
       ],
       "full_text": ""
     },
@@ -46,22 +78,6 @@
       "source": "Google News: PwC",
       "title": "2027 Africa Digital Insights Survey",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3YwTjIxUjZtcDV6dzE2T0wtcVlaMU43bEF1d0cwSzZjRUg5Zi13dzRPeFFiSEpHWW1mUzc4VWwwZF9BemdTT1NkWEgwcXBKa3dsczFpUU5Xdng3aXoxUEtiUmRhdnl0M2gzanJSZmJIaV8xclgxSTNyWW9XZUZXMmhNMXU3V2Fx?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "d9d61e38107d",
-      "story": "f22572d1945b",
-      "podcast": false,
-      "date": "2026-11-25T13:09:51+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "2027 Africa Digital Trust Insights Survey",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kU2pjR1VWekxjUms0Y3FCRmlKQ2ZueW5VWG4zcnFhQWMzM1haVVoxZXlEYWkxYmI2MF9mUmR5aUk4d182ZlZtWFlTWm5Ub3Z4cUpRNzQzYzNZa1F3aC1UYWI0cFd6bjZMeWtJN29zcWhqbmhn?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -101,22 +117,6 @@
       "full_text": ""
     },
     {
-      "id": "4633565b9819",
-      "story": "4633565b9819",
-      "podcast": false,
-      "date": "2026-11-20T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "AI could open wallets where ERP upgrade pitches can't, says PwC",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYTA3c2dkbWw2bXZVZnZibE52TU5hTnZZekp6U0FBUkduZHctWVVPLW9yWWxjajJrc0ZrSUVDbkZBYlZVMm9LNnhFd1B1dXU3UGlnbjFlMnE3UkFfYVNUMk82dTJINGlPRVBUT1NDcWR6MDZsdW90WUZfcExWUUdNdERudnFWTUdtdVp2b1kxZkNYLVlkbkxYX3ltdEl4b19oNUtnOWR1LWgyYW5Rc3pQSjJ5Y0d5TWtQUkE?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "8778e047911d",
       "story": "8778e047911d",
       "podcast": false,
@@ -126,6 +126,22 @@
       "source": "Google News: PwC",
       "title": "The Cyber Resilience Act explained: requirements and timeline",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNXYwZlBNUUpwWlRJRmtaeWl4YTBrVDNCcThieWJJUWFHNkdLamIxOS1DMWdONWplTkt4YkdsT3dtNzEzRlhqZE9nSkFKYVJIQ2ktVUNwX0hpUEo2dDR1MWZ3RHFfSnAyS0FXa0E3MU5vUFNsV0Uxd3lrbWVsTUc3STNqOGlZZmtDcnoyR0E4VWN0enBweTZYQ1NWQU13LXNEOVBjelh2Q0t2N0FxNWszZUhjVEk2cnNIeU9fNF9ZdVZ6ckM5b3A0a2VhbGEtMWVj?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "85d9d8327177",
+      "story": "85d9d8327177",
+      "podcast": false,
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "AI is accelerating arrival of Q-Day",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXp0dEZlLUdjb0oxZjFsbGd4VmdOYWlIVkQ5R1dCR1hvNklQTUxJZ0FvT2NYV3AzZ1g3QzhVZ2VINTREd1ZiZURqSkJMQU9GTGd0MHRJd1JUZWMzb2ZWUTY5bW9CalF5cEFfbkZyVVpTa0ZaQzdJSGRPZnNZMlh2WGNxbEMtSjJXaVd6dVRTZ2xQNDc3SFFRVkN4WVBJZnd0cnRzNktpNDZpM3lwc0E?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -325,22 +341,6 @@
       "full_text": ""
     },
     {
-      "id": "87210cd95823",
-      "story": "87210cd95823",
-      "podcast": false,
-      "date": "2026-11-04T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Techie Tonic: What is Shadow AI and why should IT worry?",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSFJNSV9OYXIwZjVrOXh3Nko4SzRlbjhkX2RfaTN5MDktellwcWY5QXRKWjkwdU5BbmhGdHNLZkxNT3JpVFBtdjkxTGYxdE54VlQ5VE1MdVFYaC10dEVGVG5aTkloQ1RIS19va3JqS19Bem0tWGxOcEJqM3RhMWJ2aTZHVUs2dEo5NXhkTnB4VFpFWXllRWZVR1gyYjlESVXSAa8BQVVfeXFMTTFiSkNxYk9kM0xVbGt5U29ESk1nVk5MUGFyVHlzd0UtYlBLb3J6SVNDRnd4NkNJYXIxYkY1NzItUzI3RVpncHlmcUxVdHFNVG05amJfZmdRUXJlX2E4TE84OWFucEhubmMyTDRGekx0cFJxY21XVUNrdGdQRDFzNVhqQjBNTEY0REZSV3UtUnFQVVJ2TzRuUUlNLW5VeldFaFFNeHRMVGg1OEdia25YMA?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "e1d00ba6a717",
       "story": "e1d00ba6a717",
       "podcast": false,
@@ -366,22 +366,6 @@
       "source": "Google News: PwC",
       "title": "PwC launches new AI cybersecurity managed service for the mid-market",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaEJXTE9xek9NVENTNkVHX3hTd2ZBTFFsSHg4YmNONlpOZTRNSEl2a1FhS3N3ejZhTDJXREZaTHFsSEJ1YjhaaXZBSGtvNUJPVW5FVEVIb1Brd21PMFpGTTVWSncxM1lMUHMyeDhmVDItQjZYTjV1TGxoemNjSEtSeHJlMGZvVkZKQWEtMV9URVJUNWJBZ1RxXzBmWVQ2SU94NkpjcWJ0ZVh5NHVBVmtv0gG0AUFVX3lxTE0wTWZpMHVhTnFZcmV1cWxJdktVV3lxaTNHek5mZVlJRGZWQU5ieVRlcGlBaHFLLUhiMm1BUzdtYi02REZEUFhXTDNhZHR1WDNHeGdwYmtKQUhKX29acm1pNEhWbGpTQS1OM3dPeklSTW4xdUttWnNLNzVJUXdWbV9vRHp2Wk1GdXA4c0FobmdtMUVhdk1Mb1p6cDFlM3NWblptZmdoNUZUalVUWWxNQWlfdFhnOA?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "e1f7c973de6c",
-      "story": "e1f7c973de6c",
-      "podcast": false,
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "PwC Thailand: Data centre set to power Thailand\u2019s digital economy, balanced resource management key to growth",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWmNHNDQ1VzdfY3FGQ2pIRG9pM2RDcF9raFZMQ2xEOGU1c2pWajlIdjU5OTlHWkpCR3JCdkxVMGhPT013VXZXY3lRc2VLNGloNHNfalJ1ZDNiYWtCWkVUT1R4Nm9SbTRMS2Z3SndkQldVSU1JNkVtdWNsczVfb3NtTmxtbE8zTXFoc2Q0elAtVQ?oc=5",
       "context": "",
       "modules": [
         "N/A"

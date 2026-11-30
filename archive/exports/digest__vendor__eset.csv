@@ -1,4 +1,98 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+c641a249c098,c641a249c098,2026-11-30 12:16 UTC,"Attacks, Breaches & Threat Intel",ESET,Malwarebytes Labs,Identity Security Posture Management; Data Security Posture Management,Article,Hackers trigger password resets in College Board breach,https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach,No evidence of access: College Board says it has found “no evidence” that attackers accessed its test scores or exam content,".kadence-column493563_4378fc-bb > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column493563_4378fc-bb > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column493563_4378fc-bb > .kt-inside-inner-col{flex-direction:column;}.kadence-column493563_4378fc-bb > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column493563_4378fc-bb > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column493563_4378fc-bb > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column493563_4378fc-bb{position:relative;}@media all and (max-width: 1024px){.kadence-column493563_4378fc-bb > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column493563_4378fc-bb > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
+
+In this article
+
+Hackers accessed names and emails and triggered password resets
+
+College Board’s CSS Profile is temporarily offline
+
+Students should be wary of phishing attempts
+
+On Thanksgiving, US students began receiving emails from College Board saying their passwords had changed, even though they hadn’t asked for a reset. College Board, the nonprofit behind the SAT, AP exams, and the CSS Profile financial aid form, has since confirmed the breach.
+
+College Board states:
+
+“Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide.”
+
+Some students could no longer log in or reset their passwords. BleepingComputer reported that the unexpected password changes were how the incident first came to light.
+
+On November 27, College Board published a security update saying the unauthorized activity involved access to the systems students and professionals use to create new College Board accounts and submit CSS Profile applications for financial aid. The CSS Profile is an online application used by colleges and scholarship programs to award non-federal institutional aid.
+
+College Board has temporarily disabled the CSS Profile system in response to unauthorized activity.
+
+What data was exposed?
+
+Here’s what we know so far:
+
+Confirmed exposed: Basic account information from registration, including names and email addresses.
+
+Confirmed abused: Attackers were able to start password resets for some users.
+
+Still unknown: Whether attackers accessed financial aid data. The CSS Profile and College Board’s document submission service handle Social Security numbers, household income, assets, and tax documents.
+
+No evidence of access: College Board says it has found “no evidence” that attackers accessed its test scores or exam content.
+
+College Board hasn’t said how many accounts are affected. It told BleepingComputer that the breach affects “only a small portion of its total user base.” College Board has around 7 million total users.
+
+How to stay safe
+
+As with any data breach it’s important to follow the advice provided by the breached entity, so if you’re affected or you’re afraid you might be, follow the security incident updates. Since financial data may have been involved, the next guidelines might come in handy:
+
+Verify messages independently. Go directly to CollegeBoard.org to check your account. If a message claims to be from your bank, open the bank’s official app or call the number on your card or statement. Don’t use a link or phone number supplied by someone claiming to be investigating the breach.
+
+Expect a new one-time code when you sign in. College Board now sends a code by email or text every time your sign in. Only enter it on the official site and don’t share it with anyone, including someone claiming to be support.
+
+Never read out a login or payment-verification code to an unexpected caller. A scammer can use it to access your account or approve a payment. Enter it only when completing an action you started through the official site or app.
+
+Do not transfer money to “protect” it. If a caller tells you to move your savings into a “safe account,” hang up and contact your bank independently.
+
+Verify any offer of breach support before enrolling. College Board says it will email affected users directly about any steps they need to take and what support is available, including free credit monitoring. If you receive an offer, confirm it through CollegeBoard.org before sharing personal information.
+
+Consider a credit freeze if you’re concerned about identity theft. It’s free and helps prevent someone from opening new credit accounts in your name.
+
+If you’re unsure whether a message is a scam, the free web version of Malwarebytes Scam Guard can help you assess it and decide what to do next.
+
+Sign up for free protection. US college and university students aged 18 and older can get two years of free Malwarebytes Premium Security. It helps block phishing attempts that can follow data breaches like this one.
+
+If your data was involved in a breach, read our guide for more advice: Involved in a data breach? Here’s what you need to know.
+
+Let’s face it, an incognito window can only do so much. Breaches, dark web trading, credit fraud. Malwarebytes Identity Theft Protection monitors for all of it, alerts you fast, and comes with identity theft insurance."
+c79e53f66abd,b3962daec0d3,2026-11-30 10:58 UTC,"Attacks, Breaches & Threat Intel",ESET,Help Net Security,Identity Security Posture Management; Data Security Posture Management; Email and Collaboration Security,Article,"RuneScape maker Jagex confirms breach, resets authentication tokens",https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/,"Jagex, the studio behind the popular fantasy multiplayer game RuneScape and the Old School RuneScape version, confirmed that users’ account information may have been accessed by...","Jagex, the studio behind the popular fantasy multiplayer game RuneScape and the Old School RuneScape version, confirmed that users’ account information may have been accessed by attackers.
+
+More specifically, the potentially accessed information includes email addresses, hashed passwords, and authenticator token information (for those who use it for multi-factor authentication).
+
+“Our initial investigations indicate that no game information, payment details or other sensitive data has been exposed,” the company said on Saturday, but did not say how many accounts may have been affected.
+
+What should players do?
+
+Late last week, RuneScape players reported having trouble logging into their Jagex Account, to which users with legacy RuneScape and Old School RuneScape accounts were recently required to upgrade.
+
+Jagex started an investigation and very quickly confirmed that it detected unauthorized access to some of its systems.
+
+It then took login servers temporarily offline as a precaution, reset all authentication tokens, and launched a full investigation while strengthening security controls.
+
+“Next time you log in, your verification code will be in your email for your associated Jagex Account email address,” the company informed users, and told them to expect delays in receiving verification codes.
+
+“We are aware there are issues with how long it is taking for emails to be sent out with verification codes. This will improve over time, and whilst we’re investigating, we have increased the time allowed before the code expires. You may still find the code has expired by the time it reaches you – for this, at the moment we can only apologise,” the company added.
+
+Players have been advised to:
+
+Change their password on their Jagex Account (and on other accounts, if they used the same password)
+
+Log in and enable/set up multi-factor authentication again
+
+Be on the lookout for phishing attempts
+
+Jagex promised to make amends for the disruption and said more information would follow later this week.
+
+The company did not say whether it will be sharing more information about how the attacker gained access to its systems. We’ve reached out to Jagex with questions about the incident and will update this article when we hear back from them.
+
+UPDATE (November 30, 2026, 09:20 a.m. ET):
+
+“Having prioritised the protection of player accounts over the weekend, the incident has been contained, we have identified and secured the route through which unauthorised access was gained, and we’ve implemented additional security measures to guard against further unauthorised access,” a Jagex spokesperson told Help Net Security.
+
+“Our initial investigations indicate that no game information, payment details or other sensitive data has been exposed. We are undertaking a forensic review to ensure we are confident in the full extent of the incident and meet our regulatory reporting obligations. Our priority remains the protection of our players and their data,” they added. “We will share further information when appropriate.”"
 d85b6e6a801a,d85b6e6a801a,2026-11-24 17:31 UTC,General Security News,ESET,The Hacker News,File Security; Server & Workload Protection; Threat Intelligence,Article,2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk,https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html,"RUN's Threat Intelligence Feeds deliver malicious IPs, domains, and URLs through STIX/TAXII, APIs, and supported SIEM/SOAR integrations","What if your biggest SOC budget problem isn't how much you spend, but how much analyst time you lose?
 
 According to ANY.RUN's estimates, SOC teams could recover 450 analyst hours per 1,000 investigated alerts through faster threat analysis and IOC research. That's a significant opportunity as manual investigations, repeated checks, and unnecessary escalations continue to drain resources.

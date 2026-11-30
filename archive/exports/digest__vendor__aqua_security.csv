@@ -1,4 +1,19 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+d21a489cfa0a,d21a489cfa0a,2026-11-30 16:00 UTC,"Attacks, Breaches & Threat Intel",Aqua Security,Aqua Security Blog,Vulnerability Management,Article,What Do ARTEX Attacks Reveal About the Need for Runtime Security?,https://www.aquasec.com/blog/artex-runtime-security-ai-attacks/,"Vulnerability scanning, identity controls and threat detection remain essential to reducing exposure","Why are traditional security approaches insufficient against ARTEX?
+
+Vulnerability scanning, identity controls and threat detection remain essential to reducing exposure. However, organizations are already struggling to keep pace with the volume of vulnerabilities that need to be addressed.
+
+As one senior security executive in the banking industry described the challenge:
+
+“Vulnerabilities are coming faster than my team can address them, and we’re already operating at full capacity. Every vulnerability we can’t fix leaves us exposed, and now AI is giving attackers the ability to exploit those weaknesses faster than ever. We simply can’t patch our way out of this problem.” Senior Security Executive, Banking Industry
+
+This reflects the reality facing many security teams. Scanning and application security testing have improved visibility into vulnerabilities, but remediation still requires time and resources. Developers must evaluate fixes, production changes need testing and security teams must prioritize an expanding backlog of findings.
+
+ARTEX makes this problem more difficult by accelerating the attacker’s ability to find and exploit weaknesses before organizations can remediate them.
+
+The FBI documented attackers exploiting public facing applications, deploying web shells and executing commands to establish persistence. These activities can occur while security teams are still investigating the initial compromise or working to address the underlying vulnerability.
+
+Organizations cannot assume that every vulnerability will be identified and fixed before exploitation. Prevention and remediation remain essential, but they must be complemented by controls capable of stopping attacks against vulnerabilities that have not yet been addressed."
 04ff3fdbbd86,04ff3fdbbd86,2026-11-23 15:06 UTC,General Security News,Aqua Security,Aqua Security Blog,Container Security; Server & Workload Protection,Article,AI Runtime Security in Kubernetes: How Do You Prove Enforcement Works?,https://www.aquasec.com/blog/ai-runtime-security-in-kubernetes-how-do-you-prove-enforcement-works/,How should the first 90 days establish AI runtime enforcement,"How should the first 90 days establish AI runtime enforcement?
 
 Use three signed approval gates to turn a limited pilot into a tested enforcement scope. The calendar organizes the work; reviewed evidence determines whether each stage is complete.

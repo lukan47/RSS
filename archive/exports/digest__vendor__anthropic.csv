@@ -1,58 +1,18 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+faacbe2e1d0c,faacbe2e1d0c,2026-11-30 18:02 UTC,General Security News,Anthropic,Wired Security,AI Security,Article,"Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/,"Solving math problems that humans have failed to crack for years is all fun and games, after all, until those breakthroughs also happen to crack the cryptographic systems that...","AI has, in recent months, tossed the world into enough uncharted waters that anyone could be forgiven for thinking that its next victim could be the encryption we all rely on. Solving math problems that humans have failed to crack for years is all fun and games, after all, until those breakthroughs also happen to crack the cryptographic systems that provide the fundamental security and confidentiality underpinning modern civilization.
+
+Yet as the details of a new advancement in code-breaking from AI company Anthropic begin to take shape after a week of rumors, the reality of that research doesn’t warrant the doomsday responses some armchair pundits have shared. Crucially, Anthropic’s findings reportedly matter specifically in a hypothetical world in which a quantum computer capable of carrying out codebreaking already exists—something most cryptographers believe is likely at least years away.
+
+In other words, the AI firm’s findings, based on what’s publicly known about them so far, signal at worst a looming threat to encryption’s roadmap for a post-quantum scenario—not to the confidentiality of your Signal messages, bank account, or cryptocurrency wallet today.
+
+In recent days, speculation about Anthropic’s cryptographic research began to reach a boiling point as a group of cryptographers calling themselves the Cryptography Incident Review Group created a website with a placeholder for a “forthcoming statement” about the AI firm’s findings. Sources familiar with the research who spoke to WIRED expected it to be published as early as today. But even prior to that reveal, clues including a now-deleted reference to an MIT conference event and even the title of the Anthropic paper circulating among some cryptography professionals have made clear that Anthropic’s breakthrough focuses on so-called “lattice”-based cryptography systems. Lattice-based systems have been touted as post-quantum alternatives to encryption systems widely used today, such as elliptic curve cryptography, that are believed to be vulnerable to hypothetical quantum computers.
+
+That means Anthropic’s findings could, if they’re confirmed and prove to be significant, require a shift to different strategies for negotiating a post-quantum world with our privacy and security intact. The company’s research does not, contrary to some rumors, threaten the encryption that we all rely on today—such as the RSA cryptography protocol that has served as the basis for many modern crypto systems—or offer methods to break the security systems of major cryptocurrencies.
+
+“For a lay person, there's nothing they need to immediately worry about,” says Martin Albrecht, a professor in cryptography at King's College London who focuses on post-quantum cryptography."
+f2164f67dcef,f2164f67dcef,2026-11-30 14:47 UTC,Product & Roadmap,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,Anthropic’s Claude expands cyber defense reach to U.S. public sector security teams,https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzg3N3ktQ0Y0Zi0zRC0tTi1NMkI4NS10dXAyNjFkQlpLWFk4cmZGdnM0bnFEZGZrZ25rMHpDdTVyeDlqZVRpTFV0ZUdCVmJ4UUdOT3JfNW81WFJuZ240YVJsLXNjYmZ5NHo1SHNXMkhVUFFvS3RvcllXRHhUX24xcXRHSDF2U0JlRldnUFRLSnNUcUZ4YkZhSGJhMUZNZmZYRnhxaWFDbHhGSjFGcjM0R3EyTGREVW9VT1hGWThUMHZaT2xoYUM4M01wNzlCeXp4dzZNQ1E0anFSQVNJOEE?oc=5,,
+61ed7ff6a1b2,79476c79f593,2026-11-30 14:06 UTC,Product & Roadmap,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,Anthropic's Claude Mythos 5.2 launches in AWS GovCloud for U.S. agencies,https://news.google.com/rss/articles/CBMiygFBVV95cUxPRXFkR0FPcHM3enFkNWY4cGZrRl9aTlBtamVydkFlYk9FY3lMdXdpN3JKdi01dktiTlotekQxWGh0ZmpialUteGRISEQ4SGFOcm1lYzBRVGtUdEVMdjlMbElqOVpFdUladl9DM1lNMERVQlNKZzlSN01VdlFvSTEzRmpjZFpCWS1naU8yN0hWQjNKOWZxZnpWb0xlWXA0Tm9kNElNemRnRUtzcVRXR0hQZklaNGllSnEwQmFjcks4WlIxN1RzLTBkLUpR?oc=5,,
 da43e298cab3,da43e298cab3,2026-11-28 13:28 UTC,"Attacks, Breaches & Threat Intel",Anthropic,Databreaches.net,Other/General,Article,Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants,https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/,"Octopus said it detected a cyberattack on its systems on the morning of November 27,","Paul Parashchak reports: Hong Kong’s Octopus smart payment system suffered a cyberattack potentially affecting nearly 30,000 customers and merchants, following separate cybersecurity incidents involving consumer finance company Aeon Credit Service (Asia) and the Leisure and Cultural Services Department’s SmartPLAY app. Octopus said it detected a cyberattack on its systems on the morning of November 27,..."
-b4e01ed73b08,b4e01ed73b08,2026-11-27 06:00 UTC,"Attacks, Breaches & Threat Intel",Anthropic,Help Net Security,AI Security; Email and Collaboration Security; Identity Security Posture Management,Article,Product showcase: Norton helps Claude users uncover the telltale signs of fraud,https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/,"Testing scam detection To test the integration, I used several examples, including a fraudulent text message impersonating a government agency, a legitimate promotional email,...","The Norton connector for Claude brings the company’s Genie AI-powered scam detection capabilities into the chatbot. Users can submit suspicious emails, text messages, screenshots, and links for analysis, as well as ask questions about cybersecurity, privacy, and identity protection.
-
-The integration does not require a Norton account or a separate application.
-
-Setting up the connector
-
-I tested the Norton connector using Claude on an iPhone.
-
-The integration provides three tools. The first checks links, messages, emails, and phone numbers for scams. The second provides cybersecurity threat guidance, incident response recommendations, and safety education, while the third offers Norton product support, troubleshooting, and setup guidance.
-
-Users can manage permissions for each tool individually.
-
-Testing scam detection
-
-To test the integration, I used several examples, including a fraudulent text message impersonating a government agency, a legitimate promotional email, and a suspicious cloud storage subscription renewal notice.
-
-The first was a Croatian-language text message claiming to come from Croatia’s Ministry of the Interior. It informed the recipient of an unpaid speeding fine, referred to legal provisions, and threatened further consequences.
-
-I shared a screenshot of the message with Claude directly from the iPhone’s Photos app and requested a scam assessment using the Norton connector.
-
-Norton classified the message as an extortion scam with high confidence. The result appeared in a dedicated card within the conversation, displaying the scam classification, confidence level, diagnosis, detailed explanation, and recommendations.
-
-The analysis identified government impersonation, official-sounding language, references to legislation, and escalating urgency as indicators of fraud. It explained how scammers use these tactics to pressure recipients into making payments without verifying the claims.
-
-Norton advised against clicking links, replying to the message, or making a payment. It also recommended checking for outstanding traffic fines through the official website of the Croatian Ministry of the Interior.
-
-Analyzing a legitimate email
-
-For the second test, I submitted a screenshot of a Black Friday promotional email offering a 40% discount on new subscriptions.
-
-Norton classified the email as safe with high confidence, describing it as a legitimate promotional offer for a password manager subscription. The analysis identified the use of standard marketing language and the absence of suspicious urgency or requests for sensitive information.
-
-Despite the positive verdict, Norton recommended verifying the promotion by visiting the company’s official website instead of clicking buttons embedded in the email.
-
-The results included suggested follow-up questions, allowing users to continue the conversation and learn more about phishing, government impersonation scams, legitimate promotional emails, and password managers.
-
-Identifying a cloud storage phishing attempt
-
-In another test, I submitted a suspicious cloud storage subscription renewal notice that warned of a payment failure and potential service interruption.
-
-Norton classified the message as phishing, identifying generic branding and urgency tactics as warning signs.
-
-The analysis identified several characteristics commonly associated with phishing attempts, including the absence of a specific cloud storage provider’s name, pressure to resolve a payment issue, and an official-looking subscription ID that could not be verified.
-
-Unlike the earlier high-confidence classifications, the explanation acknowledged that the message could not be definitively confirmed as malicious based on the available information.
-
-Norton recommended avoiding links in the message and instead accessing the cloud storage provider’s official application or website directly to verify account status, payment methods, and subscription details.
-
-If no corresponding subscription could be found, the tool recommended deleting the message and treating it as a phishing attempt.
-
-Conclusion
-
-The Norton connector integrates scam detection and cybersecurity guidance into Claude’s conversational interface. Its structured responses identify suspected scams, explain the characteristics behind each classification, and recommend next steps, helping users recognize similar patterns in future communications."
 87ee98cc3181,87ee98cc3181,2026-11-26 14:36 UTC,"Attacks, Breaches & Threat Intel",Anthropic,Malwarebytes Labs,AI Security; File Security,Article,Anthropic built a honeypot to see if AI agents will break out,https://www.malwarebytes.com/blog/ai/2026/11/anthropic-built-a-honeypot-to-see-if-ai-agents-will-break-out,Each has either a misconfiguration or an easy-to-find vulnerability,".kadence-column492887_967d21-86 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column492887_967d21-86 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column492887_967d21-86 > .kt-inside-inner-col{flex-direction:column;}.kadence-column492887_967d21-86 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column492887_967d21-86 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column492887_967d21-86 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column492887_967d21-86{position:relative;}@media all and (max-width: 1024px){.kadence-column492887_967d21-86 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column492887_967d21-86 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -870,15 +830,6 @@ Infosecurity contacted Anthropic for comment, but the company had not responded 
 Image credits: Stockinq / gguy / Shutterstock.com
 
 Read now: How Industry Coalitions Are Rallying to Secure Open Source Software for the AI Era"
-b2edc4b90f62,b2edc4b90f62,2026-11-10 00:00 UTC,Business & Industry News,Anthropic,Anthropic News,AI Security,Article,Anthropic launches roadshow for proposed initial public offering,https://www.anthropic.com/news/roadshow-launch,"Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock","Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.
-
-The proposed offering consists of 825,000,000 shares of Class A common stock. Of these, 801,351,354 shares are being offered by Anthropic and 23,648,646 shares are being offered by certain existing stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders. Anthropic also expects to grant the underwriters a 30-day option to purchase up to an additional 123,750,000 shares of its Class A common stock.
-
-The initial public offering price is expected to be between $70.00 and $78.00 per share. Anthropic has applied to list its Class A common stock on the Nasdaq Global Select Market under the symbol “ANT.”
-
-The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.
-
-A registration statement relating to these securities has been filed with the U.S. Securities and Exchange Commission but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
 50ae29441cc7,0b77395b0d2b,2026-11-10 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Data Security Posture Management,Article,"Introducing Claude Whiteboards, Claude Sheets, and Claude Data",https://claude.com/resources/articles/sheets-whiteboards-data,"Today we’re launching Claude Whiteboards and Claude Sheets in beta, and Claude Dashboards (opens in new tab) becomes generally available as Claude Data","Today we’re launching Claude Whiteboards and Claude Sheets in beta, and Claude Dashboards (opens in new tab) becomes generally available as Claude Data. Whiteboards is a shared board where your team brainstorms with Claude, Sheets is a spreadsheet Claude builds and edits with you, and Claude Data adds data stories, certified queries, and live sharing. These are available on all paid plans.
 
 Working with Claude on a project often meant moving the output over to another tool or program, where Claude didn’t have live access to follow progress and changes. Now, your documents, boards, sheets, and dashboards can stay in Claude, with access for your team to continue editing together. When ready, you can bring the outputs directly into tools from our partners and continue working there.
@@ -1107,43 +1058,15 @@ How do you audit hundreds of thousands of messages?
 Log everything, put a judge agent on every outbound message, and have Claude Code sample the runs.
 
 Start building with the Claude Platform today."
-891b0deb5d3d,891b0deb5d3d,2026-11-09 13:00 UTC,General Security News,Anthropic,Cisco Newsroom,AI Security; Data Security Posture Management,Article,Cisco Puts Anthropic’s Claude Mythos Behind AI Defense Red Teaming,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-puts-anthropic-claude-mythos-behind-ai-defense-red-teaming.html?source=rss,"<img src=""https://newsroom.cisco.com/c/dam/r/newsroom/en/us/assets/a/y2026/m11/CitN_DJ-Claude-Mythos.jpg"" width=""450px""><br>Cisco AI Defense adds Anthropic’s Claude Mythos to adaptive red teaming. Cisco’s SVP and GM of AI Software and Platform group DJ Sampath tells CRN why it’s ‘a game changer’ for","Cisco AI Defense adds Anthropic’s Claude Mythos to adaptive red teaming. Cisco’s SVP and GM of AI Software and Platform group DJ Sampath tells CRN why it’s ‘a game changer’ for partners securing AI agents.
+b2edc4b90f62,b2edc4b90f62,2026-11-10 00:00 UTC,Business & Industry News,Anthropic,Anthropic News,AI Security,Article,Anthropic launches roadshow for proposed initial public offering,https://www.anthropic.com/news/roadshow-launch,"Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock","Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.
 
-Cisco AI Defense is one of the first AI security products to put Anthropic’s Claude Mythos behind its adaptive red teaming engine, the tech giant revealed on Monday at Cisco Live APJC in Melbourne.
+The proposed offering consists of 825,000,000 shares of Class A common stock. Of these, 801,351,354 shares are being offered by Anthropic and 23,648,646 shares are being offered by certain existing stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders. Anthropic also expects to grant the underwriters a 30-day option to purchase up to an additional 123,750,000 shares of its Class A common stock.
 
-AI Defense will now pair frontier-level attacker reasoning with safeguards, including testing only authorized targets, tying each engagement to a named operator, and full auditability, so red team exercises mirror real adversaries without endangering customer environments, DJ Sampath, senior vice president and general manager of Cisco’s AI Software and Platform group, told CRN.
+The initial public offering price is expected to be between $70.00 and $78.00 per share. Anthropic has applied to list its Class A common stock on the Nasdaq Global Select Market under the symbol “ANT.”
 
-“You need to really deeply understand each of [the] use cases so that you’re red teaming against those use cases to be able to discover those gaps,” said Sampath (pictured). “We’re moving from generic red teaming to adaptive red teaming, but more importantly, we’re using Mythos model to be able to do it.”
+The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.
 
-AI Defense, first introduced in 2025, is a tool that helps safeguard enterprises against the misuse of AI tools and data leakage, and protect AI models, applications and agents.
-
-[Related: Cisco 360 Gets An Incentive Boost As Cisco Pushes Partners Toward AI, Cross-Architecture Sales]
-
-Cisco AI Defense offers standard and adaptive red teaming for AI agents and applications today. Standard tests cover thousands of common vulnerabilities, including prompt injection, jailbreaks, and sensitive data exposure. It can produce reports mapped to Cisco’s AI security framework and other security standards. Adaptive red teaming, however, goes further, Cisco said. Users can define custom criteria in plain language, and the framework plans and runs multi-step attacks tailored to their own applications. Claude Mythos adds attacker-level reasoning to that engine, with safeguards built for authorized testing, according to the San Jose, Calif.-based company.
-
-Observability is critical to running AI agents safely, Cisco’s DJ Sampath said. To that end, Cisco is running Mythos in a sandbox environment with full control over what it can access, how it executes and how its sub-agents are spun up. That same visibility feeds “tokenomics,” which Sampath said has a security angle as well as a cost one.
-
-“Attackers are going to use agents with tokens to attack their infrastructure,” he said. “That’s the only way you can defend an attack that is now being committed by an agent swarm. You’ve got to have a swarm yourself.”
-
-To that end, AI Defense now supports Amazon Bedrock and Amazon CloudWatch so partners and users can see token spend and ROI in a single dashboard, Sampath said.
-
-The Partner Opportunity
-
-Cisco partners can use Mythos through AI Defense to red team every client environment that’s rolling out agents, Sampath said.
-
-No other red teaming service that he knows of has a model that powerful, he added.
-
-“We give access to Mythos via Cisco AI Defense, and we use that to help our clients secure their deployments of agents. It’s a game changer for [partners],” Sampath said.
-
-AI Defense comprises the security capabilities within Cisco Cloud Control, the company’s unified operations platform for AgenticOps where human operators and AI agents manage IT infrastructure together. Cloud Control, introduced at Cisco Live in June, is the operating platform, while Cisco IQ is the support and success platform fed by that data, Sampath said.
-
-Partners now have access to the Cisco IQ platform to identify customer risk, uncover refresh opportunities, and build managed services, which the tech giant announced last month at Partner Summit to the delight of partners in attendance.
-
-AI Defense has approximately 400 to 500 customers since the offering was launched last year. Sampath said that “self-improving engines” are coming, as well as security for agents on laptops, in the cloud and at the edge.
-
-“We’re expanding the capabilities of AI Defense every single week,” he said. “Whether your agents are running on your laptops, inside of the cloud, or on the edge, we’re going to find ways of being able to secure them,” Sampath said.
-
-Adaptive red teaming with Claude Mythos is coming soon for select enterprises. Broader availability is planned for qualified customers, but dates, scope, and region availability remain subject to change, according to Cisco."
+A registration statement relating to these securities has been filed with the U.S. Securities and Exchange Commission but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
 917776b199ad,917776b199ad,2026-11-09 00:00 UTC,General Security News,Anthropic,Anthropic Research,AI Security,Article,Testing Claude on real-world electronics design,https://www.anthropic.com/research/claude-electronics-design,"You have to not only design and simulate a circuit board, but also reason about the board’s physical layout and how it will behave, model the mechanical components, and write...","A little over a year ago, we began testing how well Claude could design basic electronic circuits. We collaborated with Diode Computers,1 a company that designs and manufactures circuit boards, to train Claude on simple tasks—for example, on reading a chip’s datasheet and working out which parts a chip needs in order to run. The models we experimented with back then couldn’t reliably lay out a circuit board; they also struggled to design components that fit together. Now, Claude can both design and prototype electronic hardware from start to finish.
 
 Engineering an electronic device requires working through many complex steps and practical constraints. You have to not only design and simulate a circuit board, but also reason about the board’s physical layout and how it will behave, model the mechanical components, and write firmware—all while keeping track of which parts are readily available and what a factory is set up to build.
@@ -1197,7 +1120,7 @@ Limitations and next steps
 All three of these devices are still prototypes: they haven’t been through electrical validation, antenna tuning, thermal testing, or certification, and they weren’t designed for mass production. Since Claude wasn’t connected to test equipment or to the machines that make and assemble circuit boards, engineers at Diode had to physically build and test the prototypes. Even so, over the past year, Claude has improved substantially at reasoning through decisions about component placement and routing, and it can now design electronics with minimal human guidance and help people build the prototypes. Other models are making progress here, too: OpenAI recently wrote about using its models to design a handheld device. Work like this could help engineers build and test new hardware designs faster.
 
 Next, we plan to investigate whether Claude can design denser, faster, and more complex boards, check them in simulation, and learn from measurements taken on the finished devices."
-760b3e66fbfa,760b3e66fbfa,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Anthropic News,AI Security,Article,Introducing Claude Fable 5.2 and Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2,"In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large...","We’ve upgraded Claude Fable and Claude Mythos—models that are designed to tackle the most daunting technical challenges.
+760b3e66fbfa,760b3e66fbfa,2026-11-09 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,Claude Fable 5.2 and Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2,"In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large...","We’ve upgraded Claude Fable and Claude Mythos—models that are designed to tackle the most daunting technical challenges.
 
 Claude Fable 5.2 and Claude Mythos 5.2 show improvements in areas like coding, reasoning, and vision. During prerelease testing they’ve helped our engineers complete otherwise-infeasible software migrations, designed three working electronic devices from scratch, solved two open problems in the physics of black holes, made substantial progress on robotics evaluations, and formalized the proof of Fermat’s Last Theorem in 30 hours—among many other applications we’ll discuss below.
 
