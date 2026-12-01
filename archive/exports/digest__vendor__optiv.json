@@ -1,8 +1,8 @@
 {
   "vendor": "Optiv",
-  "generated": "2026-12-01 12:38 PHT",
-  "timestamp": "2026-12-01T04:43:16.583661+00:00",
-  "article_count": 9,
+  "generated": "2026-12-01 18:47 PHT",
+  "timestamp": "2026-12-01T10:51:12.127700+00:00",
+  "article_count": 3,
   "articles": [
     {
       "id": "7cb311700ded",
@@ -14,54 +14,6 @@
       "source": "Google News: Optiv",
       "title": "Optiv Consulting [Formerly Part of Optiv Security] Is Now Vobis ARC - A Business Focused On the Intersection of AI Advisory, Risk & Governance, and Cybersecurity",
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQVFJrdnZjR0JhaEpkNTMzV0k2aGExaF9FVU5TaGdzM2ZYbUQ5SUstdjcyb0JXdVViMXJkYnRNM0N1SFZSSWd3UVFwV1haSWNMbDZXeXNzSFZUbmtmZkVYX3VuTmc2OFpmak44T2xZN1hScjhiNFBXUFFTU0pHcVhSMFNNRENkMTZYWUg2cklpckNBdnBnYU9wblFqcWlnZE1qenpGSV8xRXJVbW5hYXdneWNiYkpocGJ4dE1yT2x3OU1JOW1SMV9lNnR4dWhxTUFySWtFNHB4Qk5ISmEtcWV4U25TT1JZRGVIOXIydzBZOTFQZmxJS0xqRmxtMHJnNmlnRVZEaEVHdjZsQ0J0alZkODh0NE53UlhNNG8zT2Rhb1JiU0ItNWdPRkpKcEd2TWxnUGxyUUhR?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "92aa0a474736",
-      "story": "92aa0a474736",
-      "podcast": false,
-      "date": "2026-11-26T12:40:26+00:00",
-      "category": "General Security News",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Cisco, OpenAI Launch Shirudo for AI-Driven Cyber Defense",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kYXVCZ2lZUnlJS19tZWFfbVA1dld4czZMVVl2Xy0xVUlKaW1uQkNIWUt3ejJtMFVGV1puM3FHM2R4dmhfVFl4UFR4VXdZTjFjMHdlZG41SVZDZm9DZ3hQZ1lLOUhxWktEci1GaU5zMXNaT0VRTGFJX01pWXo?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "5751a2cd737e",
-      "story": "5751a2cd737e",
-      "podcast": false,
-      "date": "2026-11-25T16:24:56+00:00",
-      "category": "General Security News",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "SVCI - Cybersecurity\u2019s Practitioner Angel Syndicate",
-      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBRZUFHeVJSQTQzc2o1MDFoOTVudnZRb1o2eEx2MWxmS3hlXzJKQ1JuUXpvTlQxODNqRlhJMA?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "e91991c04979",
-      "story": "e91991c04979",
-      "podcast": false,
-      "date": "2026-11-25T03:33:17+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Vinay Bhat Appointed Vice President Finance at Optiv Consulting",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2VDU1JXcWpDdDZZYmRVTy0wWWRtX2I5MmljSEJhaDhwMkJLdGlzOGxaUzV5eXk0ZjJ4NGFLN3lPbi13OEJOdVZaY25zRHRpQWUxYXdwUkZUd2F3eXBsNExJWl9Ea0J3c0ROckJRZVVxNkJySXZnMHhGUHFjV3llZG1mMmI1SWI3VU9V?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -85,38 +37,6 @@
       "full_text": ""
     },
     {
-      "id": "6bc86a7cc5a0",
-      "story": "6bc86a7cc5a0",
-      "podcast": false,
-      "date": "2026-11-19T08:00:00+00:00",
-      "category": "Product & Roadmap",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Aureon Launches Unified IT and Cybersecurity Portfolio",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUltNnhnWnJManAxRkpwcy1SLXBXMks4cGxnZFBWVk1iR0pobjNUUy12S0JXQUt2NlNHZ1d3QllDcmFRVFFkWlh0c1IyS1Bscjlna3J2WnNZVGQzVnEyVHUxVE5rY3ZLS3dfZ3BaWUJpN2pCZWxHRUZaeXJfMlFvVWpUR25yQzhtbUFVcDdncm5PamJkQ0NnQmtteHYtWjA?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "e7fca461da57",
-      "story": "e7fca461da57",
-      "podcast": false,
-      "date": "2026-11-18T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "How NWN Is Becoming \u2018The Place To Go For Cybersecurity\u2019 In The AI Threat Landscape: Execs",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5",
-      "context": "",
-      "modules": [
-        "Threat Intelligence"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "b852da00c950",
       "story": "b852da00c950",
       "podcast": false,
@@ -129,23 +49,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "9fcc4b1a2ceb",
-      "story": "9fcc4b1a2ceb",
-      "podcast": false,
-      "date": "2026-11-12T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Optiv Unveils Expanded Exposure Management Program As Vulnerabilities Surge: Exclusive",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeDQ3TGxiWjhBU0FxYUFMRXN2Y3lnVFNMZ1Q1UmpUZC14YkljeU1YdEtlbk5lb04waWZCR0tvLThoNHpSSEs2MjRCeFByaFVFWjNsX2toWUlSU3AyVlhmNUFsdFdnZXprc1ViYUQySnpaaEtsZ2lhMkhRTHNqcklnSVZ3V0lmN29lQWNWWXVZV2x5T0xTTW55RlZtbGVLQUMwb3ExaGJsRlJ3TnhyY3VDV2VJdllMRVRRYzIyR3d4YldGdw?oc=5",
-      "context": "",
-      "modules": [
-        "Threat and Exposure Management",
-        "Vulnerability Management"
       ],
       "full_text": ""
     }

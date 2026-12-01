@@ -1,7 +1,7 @@
 {
   "vendor": "PwC",
-  "generated": "2026-12-01 12:38 PHT",
-  "timestamp": "2026-12-01T04:43:16.621486+00:00",
+  "generated": "2026-12-01 18:47 PHT",
+  "timestamp": "2026-12-01T10:51:12.156163+00:00",
   "article_count": 24,
   "articles": [
     {
@@ -85,38 +85,6 @@
       "full_text": ""
     },
     {
-      "id": "4633565b9819",
-      "story": "4633565b9819",
-      "podcast": false,
-      "date": "2026-11-20T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "AI could open wallets where ERP upgrade pitches can't, says PwC",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYTA3c2dkbWw2bXZVZnZibE52TU5hTnZZekp6U0FBUkduZHctWVVPLW9yWWxjajJrc0ZrSUVDbkZBYlZVMm9LNnhFd1B1dXU3UGlnbjFlMnE3UkFfYVNUMk82dTJINGlPRVBUT1NDcWR6MDZsdW90WUZfcExWUUdNdERudnFWTUdtdVp2b1kxZkNYLVlkbkxYX3ltdEl4b19oNUtnOWR1LWgyYW5Rc3pQSjJ5Y0d5TWtQUkE?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "8778e047911d",
-      "story": "8778e047911d",
-      "podcast": false,
-      "date": "2026-11-19T15:53:06+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "The Cyber Resilience Act explained: requirements and timeline",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNXYwZlBNUUpwWlRJRmtaeWl4YTBrVDNCcThieWJJUWFHNkdLamIxOS1DMWdONWplTkt4YkdsT3dtNzEzRlhqZE9nSkFKYVJIQ2ktVUNwX0hpUEo2dDR1MWZ3RHFfSnAyS0FXa0E3MU5vUFNsV0Uxd3lrbWVsTUc3STNqOGlZZmtDcnoyR0E4VWN0enBweTZYQ1NWQU13LXNEOVBjelh2Q0t2N0FxNWszZUhjVEk2cnNIeU9fNF9ZdVZ6ckM5b3A0a2VhbGEtMWVj?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "e9bd4f0eb3a2",
       "story": "e9bd4f0eb3a2",
       "podcast": false,
@@ -142,6 +110,38 @@
       "source": "Google News: PwC",
       "title": "AI is accelerating arrival of Q-Day",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXp0dEZlLUdjb0oxZjFsbGd4VmdOYWlIVkQ5R1dCR1hvNklQTUxJZ0FvT2NYV3AzZ1g3QzhVZ2VINTREd1ZiZURqSkJMQU9GTGd0MHRJd1JUZWMzb2ZWUTY5bW9CalF5cEFfbkZyVVpTa0ZaQzdJSGRPZnNZMlh2WGNxbEMtSjJXaVd6dVRTZ2xQNDc3SFFRVkN4WVBJZnd0cnRzNktpNDZpM3lwc0E?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "8778e047911d",
+      "story": "8778e047911d",
+      "podcast": false,
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "Policy, Legal & Compliance",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "The Cyber Resilience Act explained: requirements and timeline",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNXYwZlBNUUpwWlRJRmtaeWl4YTBrVDNCcThieWJJUWFHNkdLamIxOS1DMWdONWplTkt4YkdsT3dtNzEzRlhqZE9nSkFKYVJIQ2ktVUNwX0hpUEo2dDR1MWZ3RHFfSnAyS0FXa0E3MU5vUFNsV0Uxd3lrbWVsTUc3STNqOGlZZmtDcnoyR0E4VWN0enBweTZYQ1NWQU13LXNEOVBjelh2Q0t2N0FxNWszZUhjVEk2cnNIeU9fNF9ZdVZ6ckM5b3A0a2VhbGEtMWVj?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "713ae81f9602",
+      "story": "713ae81f9602",
+      "podcast": false,
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Middle East organisations ramp up cyber investment, but resilience gap persists, finds PwC Middle East",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRjlFSkEtTnFpV2hkNFFiaFlqSE84cHNkNWVDejRqQVpVdWhEWGZmemxnT0pBZlhKZkZNbkZ2UW5WWlkyOTdHZ3ZObjhwM0NIVEJ5UVhTR2I4Wk9Qb3owRDNSNlN5YkdVVXJLeVNYd0pRUFBLdlN4S2R6cENBWE4xek9RODd4b1pmRzh3LVNtZHhNMFBKVzFCTGgxUXc0VVNqUXlQeHlzanlBOGdZZjk4eU55RXdqanVYMUhHZUNYU1pfMUtvVzJ6ZmFFSjhkYmVvR0tDaTRwRWlTWWI2ci1iN3ZMNWhpcVdsN0owT1NGSllmLU5MT0hR?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -315,7 +315,7 @@
       "date": "2026-11-05T08:00:00+00:00",
       "category": "Product & Roadmap",
       "vendor": "PwC",
-      "source": "Google News: Accenture",
+      "source": "Google News: PwC",
       "title": "PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5",
       "context": "",

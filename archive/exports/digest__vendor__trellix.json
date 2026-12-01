@@ -1,7 +1,7 @@
 {
   "vendor": "Trellix",
-  "generated": "2026-12-01 12:38 PHT",
-  "timestamp": "2026-12-01T04:43:16.738928+00:00",
+  "generated": "2026-12-01 18:47 PHT",
+  "timestamp": "2026-12-01T10:51:12.250215+00:00",
   "article_count": 8,
   "articles": [
     {
@@ -17,6 +17,22 @@
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "6fdbbde7182f",
+      "story": "6fdbbde7182f",
+      "podcast": false,
+      "date": "2026-11-18T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5",
+      "context": "",
+      "modules": [
+        "Email and Collaboration Security"
       ],
       "full_text": ""
     },
@@ -81,22 +97,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "f0d6ea99130f",
-      "story": "606d5bee62d3",
-      "podcast": false,
-      "date": "2026-11-05T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Chinese Nation-State Threat Activity Falls Sharply in Q2 and Q3 2026",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OMHJjZmRwTHItSHo2clpQaDFuT3ViS1FlOUNTVVpUakxYaklMNnNhbnB0Z2RSWDZISFVaeEMwT3RwdkJYOGRJc29tU2gteVhnQ0hhNmIzazVONnptaWxzS3gxRmR4RFBTMVg5SGdwWkZZSjZRQzRHd1E1cmYwdw?oc=5",
-      "context": "",
-      "modules": [
-        "Threat Intelligence"
       ],
       "full_text": ""
     },

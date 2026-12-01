@@ -1,7 +1,7 @@
 {
   "vendor": "EY",
-  "generated": "2026-12-01 12:38 PHT",
-  "timestamp": "2026-12-01T04:43:16.412003+00:00",
+  "generated": "2026-12-01 18:47 PHT",
+  "timestamp": "2026-12-01T10:51:11.998113+00:00",
   "article_count": 25,
   "articles": [
     {
@@ -37,6 +37,22 @@
       "full_text": ""
     },
     {
+      "id": "07b450d34a4a",
+      "story": "db7461c70759",
+      "podcast": false,
+      "date": "2026-11-30T22:27:49+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "Case study: Talcott retail annuity transformation",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "e16ed5e64a9c",
       "story": "e16ed5e64a9c",
       "podcast": false,
@@ -46,38 +62,6 @@
       "source": "Google News: EY",
       "title": "How can European boards help their organizations to thrive in a sustainable future",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVjFFa2VRVFp2U1JXaFFORm1fczN2QlJhRWU0VDJFREZGZnczbU9oRnprMU14YktjUE1PVFRPbTloUlNjLUJkblRidWo5cmhTZ2w0Tnp3TDhIb1lDdlBKaUJmZGs4QTB2d2QyZUI1TEhDVnY2TnNzWFpRU0JTMzZMc3JNcnNvd3JHT0hucGxQVi1EZjVfNXJHWnduMldOR0NiVm56Tg?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "db7461c70759",
-      "story": "db7461c70759",
-      "podcast": false,
-      "date": "2026-11-28T16:42:17+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "Case study: Talcott retail annuity transformation",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDhkZTRwOVE3NXNhd3YwYzJyN0hLalM5clF2bVpnbUdyeXFRWFQwMEplUTMtVWtPeE1ZTXJSYnJhNzBjRXhvSDAtYml2U09FOXhNTnJOMkVuRnBuNzYzM0lZMzlDLUdJX0hGU3BzLTlRaEplai1Ra1g0YjVrX0RCMHdEV1dNMXJ6cGNrTTNLOXh2Ql9zOWJsODh0WElTV0VRb0V0MlplSVBDNm84eFE?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "ce458fd79bd7",
-      "story": "ce458fd79bd7",
-      "podcast": false,
-      "date": "2026-11-25T15:29:18+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "Building supply chain resilience ahead of the BMA deadline",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY203d3MwVkFTQnR3aUc1TUtidml1N2ZTQlJCNHh5V1o2R1FRQndCN2ktQVF5WDR0bkRxSE9tVzdQSkkxR1MxVmg4M2FscEwxak9zemVwZ0xuX2RXWDBLM2FaREJRRXV6SXRPSmFhVFhpVmpXaS1mOUtCanZDOFpnWFVoemxuQ1BGWUxLYjZn?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -277,6 +261,22 @@
       "full_text": ""
     },
     {
+      "id": "81a5753a4caa",
+      "story": "81a5753a4caa",
+      "podcast": false,
+      "date": "2026-11-13T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "Why first-gen talent helps build the employee experience",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNWNIVUYwQm5aYlE0YTdfN3M4VkRveHpjc19naXRQUVFQeUhIYjBYWlVLRExZeUgtbWc3VG1GN05MdG9MTXlfNGExN19iUVlhdE1IVXNBLURBMDE0cEdrbUtzRjJkZTN3ZGVqcGExaG1tcDhfSVRGNERoWXNSTlVsWXdxa3hjVWdlaGVLYkpiNm9FbF9ZQ2kzU25lUkt0UjR0Y0p2RkhSMA?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "bb86f55e2b10",
       "story": "bb86f55e2b10",
       "podcast": false,
@@ -284,7 +284,7 @@
       "category": "General Security News",
       "vendor": "EY",
       "source": "Google News: EY",
-      "title": "SI Value Management: An operating model for government",
+      "title": "SI Value Management: A new operating model for government",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2hQVHY5eVBUcHQxb2xqbmRndWZZcUxheEdrZmpfZ09zdjg4T0VlRDFjVDdVSzFZWFpaSFg1RmFzOTVLazlmZkJfM2d2Wm5TcEd3YTJnNHA3Mndib3FnWTlDMTVjOUY4VHlpdTJtR2RWZWlEX0Z6RUZlc01VWjNXbHBHTm50UXNmM0U2eFFoa3N1eDJuc2ZGd2Rwc0tXOVl6dW9uNlp3RWkwV01KSklpVm1R?oc=5",
       "context": "",
       "modules": [
@@ -341,15 +341,15 @@
       "full_text": ""
     },
     {
-      "id": "23ea8cd5d9d1",
-      "story": "23ea8cd5d9d1",
+      "id": "d966bdaf1f83",
+      "story": "d966bdaf1f83",
       "podcast": false,
       "date": "2026-11-11T08:00:00+00:00",
-      "category": "General Security News",
+      "category": "Business & Industry News",
       "vendor": "EY",
       "source": "Google News: EY",
-      "title": "What 2026 midterm results mean for trade policy",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVM4OUJPSjlyWXp5Y2JLNkRqRGFJSEI5UHRPeVR4RkJxT3pMc0E3WTJjQ0xwY3NscDhyM1o5WUROX1EwLXVldnlRZEpZVXFNWFNvdTZ3eWJTVmF4d3ptUmNyWkdKYXRydXJYTGNkQmJwcWZNM0ZzWDQwdFQ5NW5RZEdKbzZleUlfZEczN2J3?oc=5",
+      "title": "Four hard truths reshaping aerospace and defense supply chains",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaU1oUkgtTng5MU83UEdRLWZRNV9uM1VZNnFYWFhCVkZZWU9TM1lQUExuTHdMUkhUVERKWEhJNWpaNE12NXJsdExVdGxCamJkd3NoM2FsNnFBX2NxVzgyNGJWa2ZpZFcwTUJINXZQNUtmcHE5RGxPZFhLTWNLc1pBdmUzTWJ4ZVNwWFZvekNSUzJ4dGhnMjVPYndQOERhbUtOT0YySzV2dw?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -389,15 +389,15 @@
       "full_text": ""
     },
     {
-      "id": "2ef25cdb8e30",
-      "story": "2ef25cdb8e30",
+      "id": "01df7d3b832d",
+      "story": "01df7d3b832d",
       "podcast": false,
-      "date": "2026-11-02T08:00:00+00:00",
+      "date": "2026-11-04T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "EY",
       "source": "Google News: EY",
-      "title": "Streamlined internal controls boost risk transformation",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdmI4VnhlZFB4Vjh5NGZxZXcwQXZKUHg0clppb3lVMENKZERkaEZZQXBNZFVFQ3lyTm9hR0prSUlQdW1oQ2xvY21tdzlJN2ppNnJ3bU51ZXhTNVJ1VEUzeUJDdmFXTWs1YXBXZDhJV0hhcm84SG1LLUNXNlI4eEhLcEM0eHVPaE5yOF93c2tOUnZNZzVad3JZYmllOTRBSGJ4VjF4TGRuQQ?oc=5",
+      "title": "EY survey finds business change is outpacing transfer pricing readiness | EY - Global",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWJwZW05ZjVKMDExWmFSZlJDSmpFZFlZUjRRa2xiZ1FxRUJKajdEem1hNzJiTllPYTEwaE4zNEJxRVNCeEJuWVE5dFQ0RnNON0FuLTVDQ2ZUMXhjaFJpSHpIMjNXT3Q5dmFKYnh4aF8zV3BYSTVrY191R1Z6RGhwRlN0TWdHeS1aRUNxN21XY2RwV0QyWFNJTWRWZWxUSWVELXM4b2JfUzBuZzFCcTB4RWtCaw?oc=5",
       "context": "",
       "modules": [
         "N/A"

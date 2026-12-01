@@ -1,9 +1,27 @@
 {
   "vendor": "Check Point",
-  "generated": "2026-12-01 12:38 PHT",
-  "timestamp": "2026-12-01T04:43:16.272846+00:00",
-  "article_count": 27,
+  "generated": "2026-12-01 18:47 PHT",
+  "timestamp": "2026-12-01T10:51:11.890913+00:00",
+  "article_count": 28,
   "articles": [
+    {
+      "id": "91af59d30bf4",
+      "story": "91af59d30bf4",
+      "podcast": false,
+      "date": "2026-12-01T10:40:24+05:30",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "Check Point",
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "context": "As for CVE-2026-125160, TYPO3 acknowledged in an advisory released November 17, 2026, that the vulnerability \"is known to be actively exploited\" but did not reveal any...",
+      "modules": [
+        "Server & Workload Protection",
+        "Vulnerability Management",
+        "Threat Intelligence"
+      ],
+      "full_text": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\nCVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator vulnerability in Rejetto HFS that could allow an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature. (Fixed in July 2026)\n\nCVE-2026-125160 (CVSS v4 score: 6.3) - A generation of error messages containing sensitive information vulnerability in TYPO3 CMS that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations. (Fixed in November 2026)\n\nThe addition of CVE-2026-61500 to the KEV catalog comes nearly two months after VulnCheck revealed that the vulnerability was witnessing active exploitation efforts with an aim to conduct small-scale reconnaissance.\n\nHowever, that changed last week when threat intelligence firm GreyNoise disclosed details of an attack campaign in which a threat actor it tracks as GreyNoise Threat 13 (GT13) was observed using artificial intelligence (AI)-driven offensive tooling to target Check Point Security Management servers after compromising a Rejetto HFS server using CVE-2026-61500 and turning it into an operational relay.\n\nAs for CVE-2026-125160, TYPO3 acknowledged in an advisory released November 17, 2026, that the vulnerability \"is known to be actively exploited\" but did not reveal any additional specifics about the nature of the attacks or if it was weaponized as a zero-day.\n\nThe medium-severity issue has been patched in versions 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS, and 14.3.12 LTS.\n\n\"Installations are advised to ensure that files in the form upload target folder are delivered with a restrictive Content-Security-Policy,\" TYPO3 said. \"The fileadmin/.htaccess file shipped with TYPO3 applies such a policy on Apache web servers for the default storage. Other web servers, such as nginx, need to be configured manually.\"\n\nIn light of active exploitation, Federal Civilian Executive Branch (FCEB) agencies are recommended to apply the fixes for CVE-2026-61500 by December 3, 2026, and for CVE-2026-125160 by December 14, 2026."
+    },
     {
       "id": "c4083e264024",
       "story": "c4083e264024",
@@ -425,7 +443,7 @@
     },
     {
       "id": "d4fc0f3f15b8",
-      "story": "dabcdcf064fe",
+      "story": "d4fc0f3f15b8",
       "podcast": false,
       "date": "2026-11-05T14:00:11+00:00",
       "category": "Vulnerabilities & Patching",

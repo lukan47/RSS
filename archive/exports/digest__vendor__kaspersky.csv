@@ -1,4 +1,223 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+4ddeebdfa2af,4ddeebdfa2af,2026-12-01 10:00 UTC,Vulnerabilities & Patching,Kaspersky,Securelist (Kaspersky),Vulnerability Management,Article,Exploits and vulnerabilities in Q3 2026,https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/,"Kaspersky promptly released a security fix, noting that exploiting the vulnerability could only partially disrupt the product","It is no exaggeration to say that in Q3 2026 AI tools became a routine way to find and track vulnerabilities. The vulnerability landscape is badly out of balance: software vendors cannot keep up with the volume of security issues being found, mainly due to the widespread use of AI to hunt for them. As a result, attackers can learn about vulnerabilities well before patches are released.
+
+Statistics on registered vulnerabilities
+
+This section provides statistical data on registered vulnerabilities. The data comes from the Kaspersky vulnerability knowledge base. It contains data not only from the CVE database, but also from the Russian BDU database and the GitHub Advisory Database (GHSA), so figures for previous reporting periods may differ from those published in earlier reports.
+
+In Q3 2026, we continued to see a rapid increase in the number of registered vulnerabilities worldwide. Some vendors have even paused or changed the format of their vulnerability submission programs. The reasons are obvious: reports are increasingly being generated with AI tools, and vulnerabilities are now discovered many times faster than they can be verified and fixed. The rapid growth is also still fueled by the problem we described in the previous report: AI-generated code can reach production unreviewed because there is not enough time to review it.
+
+Total published vulnerabilities per month from 2022 through 2026 (download)
+
+The trend in vulnerability registration is becoming exponential. It will likely stop once validators appear that automatically check what new vulnerability reports actually contain.
+
+Next, let us look at the number of new critical vulnerabilities (CVSS > 9.0) for each month from Q1 2022 through the end of Q3 2026.
+
+Total critical vulnerabilities published per month from 2022 through 2026 (download)
+
+In Q3, the number of published critical vulnerabilities almost doubled compared with the previous reporting period. This correlates with the growth in the total number of vulnerabilities registered during the quarter. However, after peaking in August, the number of critical vulnerabilities dropped in September. We expect the number to continue decreasing next quarter. Such fluctuations are typical of the vulnerability landscape. They occur because some vulnerabilities have not yet been assigned a severity rating, or because the responsible disclosure window has not closed and details cannot yet be made public.
+
+Exploitation statistics
+
+This section presents statistics on exploit use in Q3 2026. The data comes from open sources and our telemetry.
+
+Windows and Linux vulnerability exploitation
+
+In Q3 2026, the researcher known as Nightmare Eclipse (or Chaotic Eclipse) continued to publish named vulnerabilities. The security issues they found earlier affected only Windows subsystems. Now, however, they have also started describing vulnerabilities in third-party products that rely on operating system features. So far, they have published a number of vulnerabilities in various security solutions for Windows. None of these were security issues that allow arbitrary code execution. At the time the technical details were published, none of them had been assigned a CVE ID.
+
+LegacyHive: a race condition in the User Profile Service (ProfSvc). Winning the race lets an attacker control what data the service loads into the Windows registry. No full exploitation of this vulnerability has been demonstrated publicly.
+
+HardBreacher: a vulnerability that allowed writing to the System32 directory through interaction with the Kaspersky Endpoint Security user interface process. Kaspersky promptly released a security fix, noting that exploiting the vulnerability could only partially disrupt the product. Indeed, the code published by the researcher was unstable: the exploit did not always work and did not lead to privilege escalation, as Nightmare Eclipse themselves stated. The same applies to many other vulnerabilities published by the researcher. Such “demos” can serve as a primitive for interacting with highly privileged Windows processes, but they cannot be considered full-fledged exploits.
+
+PrettyPrague: a sandbox escape vulnerability in Avast Antivirus. The code provided by the researcher made it possible to dump the SAM database and run commands as the SYSTEM user.
+
+FalconFlank: a vulnerability that allows running commands as the SYSTEM user on systems with CrowdStrike Falcon, via its automatic removal of malicious Microsoft Office macros.
+
+GreenSection: a memory corruption vulnerability in NVIDIA drivers. Successful exploitation may allow attacks on applications that use the graphics subsystem, but the researcher provided no examples of exploiting the vulnerability for privilege escalation. Nightmare Eclipse links this vulnerability to the dwm.exe process, which has previously been found to contain a number of privilege escalation vulnerabilities. However, no exploitation examples are publicly available, and the main GreenSection project has been deleted. As in other cases, there is no working exploit. According to the researcher, though, the data provided is enough to write a complete attack kill chain.
+
+ShieldBreak (CVE-2026-69414): a privilege escalation vulnerability in the Microsoft Defender engine. It bypasses the fix for another vulnerability also published by Nightmare Eclipse: RoguePlanet (CVE-2026-50656).
+
+ShieldCrash: a vulnerability in the Microsoft Defender engine that bypasses the patch for ShieldBreak.
+
+BigDiskBuster: a denial-of-service vulnerability that blocks Microsoft Defender from updating its antivirus databases, while the product appears fully functional.
+
+Judging by the content of the posts, the researcher was not describing how the vulnerabilities could be exploited in practice. Instead, they were sharing parts of their research, which they called “drafts.” However, given the advances in AI tooling, the disclosed data may be enough to create a complete, working exploit, because the Nightmare Eclipse publications are effectively a comprehensive set of instructions. It is worth noting that, as of the report’s publication, the disclosure of these vulnerabilities has not led to widespread exploitation.
+
+The largest share of detections still comes from the same long-standing “veteran” vulnerabilities in Windows software:
+
+CVE-2018-0802: a remote code execution (RCE) vulnerability in the Equation Editor component.
+
+CVE-2017-11882: another RCE vulnerability also affecting Equation Editor.
+
+CVE-2017-0199: a vulnerability in Microsoft Office and WordPad that allows an attacker to gain control over the system.
+
+CVE-2023-38831: a vulnerability in WinRAR that involves improper handling of objects within an archive.
+
+CVE-2025-6218: another WinRAR vulnerability that allows specifying a relative path to extract files into an arbitrary directory, potentially leading to malicious command execution.
+
+CVE-2025-8088: a vulnerability exploited in much the same way as CVE-2025-6218. To bypass the check on the extraction directory, attackers abuse NTFS alternate data streams.
+
+The sheer frequency with which these vulnerabilities are exploited underscores the need to install security fixes promptly on vulnerable systems.
+
+In Q3 2026, the number of Windows users who encountered exploits grew by about 24 p. p. compared with the previous reporting period. After a prolonged decline, this metric returned to the 2025 average.
+
+Dynamics of the number of Windows users encountering exploits, Q1 2025 — Q3 2026. The number of users who encountered exploits in Q1 2025 is taken as 100% (download)
+
+The number of registered vulnerabilities in the Linux operating system also grew steadily. With the advent of AI technologies, some labs started finding vulnerabilities in large numbers. In Q3 2026, researchers began disclosing information about them, often together with working exploits. However, we have not observed mass exploitation of these vulnerabilities, as such exploits typically target specific Linux kernel versions and distributions. This is largely because most of these exploits are also AI-generated. Below are some of the named vulnerabilities published in Q3 2026:
+
+CVE-2026-64600 (RefluXFS): a vulnerability in XFS copy-on-write. Exploiting it gives an attacker read and write access in the kernel, with the same impact as vulnerabilities in the Dirty Frag family.
+
+CVE-2026-64531 (OVSwrap): a vulnerability in the Open vSwitch module, which is used for virtualization, containerization, and cloud infrastructure. Under certain conditions, nested operations in the kernel module can cause memory corruption, leading to privilege escalation.
+
+CVE-2026-64561 (Zapscape): a vulnerability from a series of isolation-bypass issues (ITScape, Januscape) that allow an attacker to escape a KVM virtual machine. The issue was found in the shadow memory management unit (shadow MMU) implementation in KVM/x86.
+
+CVE-2026-64564 (SCTPhantom): a use-after-free vulnerability that arises in the SCTP subsystem. The vulnerable code mishandles the address configuration the protocol uses.
+
+CVE-2026-43502 (ZcopyReaper): another issue related to zero-copy operations when copying data to a buffer and to the synchronization of actions on a shared buffer. The vulnerability can be exploited to read and overwrite immutable data in the kernel.
+
+At the moment, the vulnerabilities described above are of only theoretical interest, because in most cases they target a specific kernel version and distribution. They may become popular with attackers over time if it turns out they can be ported.
+
+The list of the most frequently exploited Linux vulnerabilities has not changed. It still consists of well-known, relatively old issues:
+
+CVE-2022-0847: a vulnerability known as Dirty Pipe, which enables privilege escalation and the hijacking of running applications.
+
+CVE-2019-13272: a vulnerability caused by improper handling of privilege inheritance, which can be exploited to achieve privilege escalation.
+
+CVE-2021-22555: a heap overflow vulnerability in the Netfilter kernel subsystem.
+
+CVE-2023-32233: another vulnerability in the Netfilter subsystem that allows an attacker to trigger a use-after-free condition and escalate privileges through improper handling of network requests.
+
+Dynamics of the number of Linux users encountering exploits, Q1 2025 — Q3 2026. The number of users who encountered exploits in Q1 2025 is taken as 100% (download)
+
+In Q3 2026, we observed a further increase in the number of Linux users who encountered exploits. Given the upward trend in the total number of vulnerabilities for this operating system described above, users will encounter exploits increasingly often. The problem of delayed patching is getting worse, as the maintainers of some distributions have stated.
+
+It is worth noting that a growing number of supposedly working exploits have recently been generated with AI. This happens especially often when published critical vulnerabilities are widely covered in the media, attracting the community’s attention. These “exploits” are hard to tell apart from real ones. Checking them also takes researchers’ time and resources, which ultimately complicates vulnerability validation and the release of security patches.
+
+Most common published exploits
+
+In Q3 2026, Exchange and browser exploits reappeared in the breakdown of published exploits by software type. As in the previous reporting period, no exploits for Microsoft Office were published. However, the share of SharePoint, which returned to our statistics in the second quarter, nearly doubled.
+
+Distribution of published exploits by platform, Q1 2026 (download)
+
+Distribution of published exploits by platform, Q2 2026 (download)
+
+Distribution of published exploits by platform, Q3 2026 (download)
+
+Vulnerability exploitation in APT attacks
+
+We analyzed which vulnerabilities were exploited in APT attacks during Q3 2026. The ranking below draws on our telemetry, our research, and open sources.
+
+TOP 10 vulnerabilities exploited in APT attacks, Q3 2026 (download)
+
+APT groups continue to exploit recently published vulnerabilities. For example, CVE-2026-0257 was published in May this year and CVE-2026-15409 in July, and both were seen in real-world attacks almost immediately after publication. However, all of these security issues affect the same types of software: remote access and infrastructure management systems once again appeared in the TOP 10. The widespread integration of AI agents has left its mark on the ranking of the most frequently exploited vulnerabilities: a vulnerability in Langflow made the list again.
+
+C2 frameworks
+
+In this section, we examine the most popular C2 frameworks used by APT groups and analyze the vulnerabilities targeted by the exploits that interacted with C2 agents in APT attacks.
+
+The chart below shows the frequency of known cases of C2 framework use in attacks in Q3 2026, according to open sources.
+
+TOP 10 C2 frameworks used by APTs to compromise user systems, Q3 2026 (download)
+
+Compared to Q2, threat actors used Cobalt Strike more often, and it now ranks first. The most common frameworks of the previous quarter – Metasploit, AdaptixC2, Havoc, and Sliver – remain popular with APT groups. The remaining tools were either seen only in isolated attacks, or relied on custom agents that are hard to attribute to any particular framework. Below are the vulnerabilities that were exploited as part of, or together with, the most common C2 frameworks.
+
+CVE-2021-4034 (also known as PwnKit): a vulnerability in the pkexec utility used for local privilege escalation.
+
+CVE-2021-3156: the Baron Samedit vulnerability, a memory corruption and buffer overflow issue in the sudo utility. Exploiting this vulnerability allows an attacker to run commands with elevated privileges.
+
+CVE-2023-46747: a critical vulnerability in the Configuration utility for traffic management (Traffic Management User Interface, TMUI). It allows an unauthenticated user to run commands on the management server as root.
+
+CVE-2025-25257: an SQL injection vulnerability in FortiWeb Fabric Connector that allows code execution on the target system. Because the vulnerable software controls access to the infrastructure, the impact of exploitation is hard to overstate.
+
+CVE-2026-43284: an already familiar vulnerability from the Dirty Frag family, which affected the Linux caching subsystem. An attacker can exploit this vulnerability to escalate privileges on the system.
+
+The popularity of these vulnerabilities suggests that threat actors have a stock of publicly available exploits, and that some systems remain unpatched. Note that this may stem from how these systems operate.
+
+LLM/AI tool vulnerabilities
+
+This section analyzes data published in the Kaspersky vulnerability knowledge base. We reviewed the Q3 2026 version of the database.
+
+In the previous report, we looked at examples of vulnerable software that used AI as part of its algorithm or as its core functionality. Let us see how the trend in registered vulnerabilities in AI tools changed over the past quarter.
+
+Number of published vulnerabilities in LLMs, AI tools, and plugins with similar functionality, 2025–2026 (download)
+
+In Q3, the registration of vulnerabilities in AI tools slowed slightly. However, the total number of registered issues is still several times higher than last year and remains quite high. Let us also look at the main vulnerabilities of Q3 by CWE type:
+
+CWE-306
+
+Missing Authentication for Critical Function
+
+24
+
+CWE-94
+
+Code Injection
+
+23
+
+CWE-78
+
+OS Command Injection
+
+9
+
+CWE-862
+
+Missing Authorization
+
+9
+
+CWE-639
+
+Authorization Bypass Through User-Controlled Key
+
+7
+
+CWE-22
+
+Path Traversal
+
+6
+
+TOP 6 vulnerability types in products that implement or use AI/LLM logic, 2026
+
+The list shows that the main weak points of AI tooling are the components that process and pass on LLM output: connectors, interfaces, command lines, and file systems. They account for most of the vulnerabilities that affect the security of the tools themselves. The main problem with AI-powered software is missing or improperly implemented authentication.
+
+Notable vulnerabilities
+
+As mentioned above, the number of vulnerabilities grows as AI tooling evolves. However, the vulnerabilities that have appeared recently are mostly similar to each other, so we are presenting the ones that we find most interesting from an exploitation perspective.
+
+CVE-2025-62593: a vulnerability in Ray (Ray-Project)
+
+This vulnerability was registered in November 2025, but according to the KEV catalog, it was not until the third quarter of 2026 that it was exploited in real-world attacks.
+
+Ray is a computing platform used to scale applications. It redistributes the resources of a computing cluster to speed them up. Ray has a dedicated monitoring dashboard for tracking task status and facilitating deployments. Commands and tasks are launched from this dashboard through the system API. The only API protections are the Same-Origin Policy and a check of the request’s User-Agent header. As a result, an attacker can perform a DNS rebinding attack to make the API accept malicious requests and bypass these restrictions. Exploitation of this vulnerability works as follows.
+
+The user’s browser opens a site controlled by the attacker. JavaScript code runs and loads a DNS A record with the original IP address. The TTL of the server responses is so short that the browser keeps sending repeated requests, but the responses now contain the localhost address. As a result, the application handles local requests instead of requests from an external source, and these requests run without authentication. Since Ray’s protections check only the request headers rather than the whole request, an application connected to Ray through the API can run arbitrary commands without restriction.
+
+CVE-2026-49869: a vulnerability in Kestra OSS
+
+A vulnerability in the Kestra orchestrator allows an unauthenticated user to craft an API request that passes validation even if the address is only a partial match. As a result, attackers can execute code remotely with root privileges and gain virtually unrestricted access to system functions.
+
+CVE-2026-55255: a vulnerability in Langflow
+
+This is another vulnerability in a tool for building and deploying AI agents, caused by incorrect handling of user access. It is an Insecure Direct Object Reference (IDOR) vulnerability that allows an attacker to run commands in the system as another user, with that user’s privilege level. The only limitation on exploiting it is that the attacker must be authenticated.
+
+CVE-2026-64849: a vulnerability in MLflow
+
+The vulnerability can be exploited with a single unauthenticated POST request to /api/2.0/mlflow/webhooks/{id}/test, which allows an attacker to obtain data from cloud environments and the system environment. This can serve as a starting point for gaining access to an organization’s internal systems and for controlling assets on cloud platforms.
+
+CVE-2026-43503: the DirtyClone vulnerability
+
+This is another vulnerability in the Linux caching subsystem, and it belongs to the Dirty Frag family. The kernel handles a flag incorrectly, which makes it possible to perform write operations to the page cache. An attacker can create a local connection and send specially crafted packets to perform a controlled write of data to critical operating system files.
+
+Intended and vulnerable code execution flows
+
+Conclusion and advice
+
+In Q3, AI tools continued to have a significant impact on vulnerability discovery. With these tools, attackers adapt faster and can work vulnerabilities into their attack chains as soon as they are published. Not all LLM-generated exploits actually work. Still, the total number of identified security issues is many times higher than in previous years, so the workload for system administrators and security professionals is growing. The rapid spread of information about new critical vulnerabilities raises the bar for protecting corporate infrastructure. If a patch cannot be installed promptly, organizations need to understand how a potentially vulnerable AI component could lead to a system compromise. They should then take timely mitigating measures, such as restricting the service’s access to installed applications or blocking its internet access.
+
+Prioritizing security fixes becomes critical: to mitigate risks, organizations should consider the likelihood that vulnerabilities will be exploited and how the software is actually used in their environment. You can use our Kaspersky Vulnerability Management solution for this. It helps prioritize patches and automate installation, and it provides a single vulnerability management cycle across the corporate environment. In addition, endpoint protection remains a key component of organizational security. This includes both preventive measures, such as monitoring the overall state of systems, and reactive measures that enable an effective response to emerging threats. Kaspersky Next is one of the Kaspersky products that handle these tasks."
 4acd73631215,4acd73631215,2026-11-27 16:09 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,Email and Collaboration Security; Identity Security Posture Management; Phishing Simulations,Article,Cyberattack playbook: a checklist for employees | Kaspersky official blog,https://www.kaspersky.com/blog/cyberattack-checklist-for-employees/58189/,"This post explains how an employee’s lack of knowledge can make matters worse for their company during a cyberattack, and outlines the steps to take in critical situations","A company can hire the best SOC operators and integrate a wide range of security tools into its infrastructure — and still be easy prey for an attacker. Why? The reason’s simple: employees outside IT and security are often poorly informed about cybersecure behavior.
 
 It’s not that organizations neglect employee training. Most office workers know the drill: be wary of incoming emails, and set complex passwords and change them regularly. The problem is that many employees find themselves at a loss once an incident has already happened. This post explains how an employee’s lack of knowledge can make matters worse for their company during a cyberattack, and outlines the steps to take in critical situations.
@@ -4124,846 +4343,3 @@ Gradually extend ZTNA to new groups of employees and services.
 After each migration stage, disable or significantly restrict the access methods that are no longer needed. For the VPNs that remain, apply strict segmentation and monitoring.
 
 Some legacy applications, industrial systems, and site-to-site connections will still need VPN for a long time to come. The goal isn’t to remove those three letters from your infrastructure at any cost, but to make sure VPN gateways stop being an easy target and an effective launchpad for attacks on your network."
-462295472201,f1d75b481cb7,2026-11-10 08:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Threat Intelligence; Endpoint Security; Server & Workload Protection; Data Security Posture Management,Article,IT threat evolution in Q3 2026. Non-mobile statistics,https://securelist.com/malware-report-q3-2026-pc-iot-statistics/121843/,"Vulnerabilities and attacks In July, researchers published a report on the Qilin group exploiting the CVE-2026-0257 vulnerability in Palo Alto Networks firewall software","IT threat evolution in Q3 2026. Non-mobile statistics IT threat evolution in Q3 2026. Mobile statistics
-
-The statistics in this report are based on detection verdicts returned by Kaspersky products unless otherwise stated. The information was provided by Kaspersky users who consented to sharing statistical data.
-
-Quarterly figures
-
-In Q3 2026:
-
-Kaspersky products blocked more than 311 million attacks launched from online resources.
-
-Web Anti-Virus responded to 47 million unique links.
-
-File Anti-Virus blocked more than 23 million malicious and potentially unwanted objects.
-
-There were 4470 new ransomware variants discovered.
-
-More than 81,000 users experienced ransomware attacks.
-
-15% of all ransomware victims whose data was published on threat actors’ data leak sites (DLSs) were victims of Qilin.
-
-More than 217,000 users were targeted by miners.
-
-Ransomware
-
-Quarterly trends and highlights
-
-Threat actor disruption
-
-In August, the creator and lead administrator of the Ransom Cartel ransomware-as-a-service (RaaS) operation was sentenced to 16 years in prison. The convict developed the ransomware Trojan and at the time of his arrest played a central role in the RaaS operation: running the affiliate program, recruiting affiliates, supplying them with information and attack tools, working with initial access brokers, communicating with victims, and processing payments.
-
-In September, a member of the Ryuk RaaS group was sentenced to two years in prison and three years of supervised release. In 2019 and 2020, he and his accomplices breached organizations’ networks and encrypted data with the Ryuk Trojan. According to public reports, hundreds of workstations and servers were compromised. According to the prosecution, the attacker received a total of about 1610 BTC in ransom payments from victims.
-
-Also in September, a member of the Conti RaaS group was sentenced to four years in prison. He was charged with attacking companies in 2021 and 2022. In addition to carrying out attacks, he developed part of the group’s malware toolkit.
-
-Vulnerabilities and attacks
-
-In July, researchers published a report on the Qilin group exploiting the CVE-2026-0257 vulnerability in Palo Alto Networks firewall software. The vulnerability allowed attackers to bypass authentication and compromise victims’ networks without valid accounts.
-
-CISA published information in its Known Exploited Vulnerabilities Catalog (KEV) on several CVEs actively exploited by ransomware groups:
-
-CVE-2026-15409/CVE-2026-15410 in SonicWall SMA1000 remote access gateways. CISA doesn’t specify which groups exploited these vulnerabilities, but researchers have linked this activity to INC Ransom.
-
-CVE-2026-45659 in Microsoft SharePoint Server allowed an authenticated, low-privileged attacker to achieve remote code execution.
-
-CVE-2025-60710 in Microsoft Windows allowed attackers to escalate privileges locally.
-
-CVE-2026-59310 in VMware vCenter enabled unauthenticated remote code execution.
-
-CVE-2025-14733 in WatchGuard Firebox also enabled unauthenticated remote code execution.
-
-CVE-2026-63077 in JetBrains TeamCity allowed OS commands to run with the privileges of the TeamCity server process by way of an authentication bypass through the agent polling protocol. Command execution at that level could give access to configurations, credentials, CI/CD pipelines, and more.
-
-The most prolific groups
-
-This section highlights the most prolific ransomware gangs by number of victims added to each group’s DLS. Qilin (15.39%) holds first place, as it did last quarter. Qilin is followed by The Gentlemen (7.89%), which was especially active in Q1 but did not make the list in Q2. A notable newcomer on the list is Deadlock (4.46%), a relatively young ransomware family first reported in July 2025.
-
-Number of each group’s victims according to its DLS as a percentage of all groups’ victims published on all the DLSs under review during the reporting period (download)
-
-Number of new ransomware variants
-
-In Q3, Kaspersky products detected three new ransomware families and 4470 new variants, more than 1.5 times last quarter’s count.
-
-Number of new ransomware modifications, Q3 2025 – Q3 2026 (download)
-
-Number of users attacked by ransomware Trojans
-
-During the reporting period, our products protected 81,556 unique users from ransomware attacks. Users encountered ransomware most often in September.
-
-Number of unique users attacked by ransomware Trojans, Q3 2026 (download)
-
-TOP 10 countries and territories attacked by ransomware Trojans
-
-Country/territory*
-
-%**
-
-1
-
-China
-
-0.83%
-
-2
-
-South Korea
-
-0.65%
-
-3
-
-Cameroon
-
-0.51%
-
-4
-
-Pakistan
-
-0.47%
-
-5
-
-Tajikistan
-
-0.45%
-
-6
-
-Iraq
-
-0.43%
-
-7
-
-Hong Kong
-
-0.41%
-
-8
-
-Uzbekistan
-
-0.40%
-
-9
-
-Bangladesh
-
-0.33%
-
-10
-
-Turkmenistan
-
-0.32%
-
-* Excluded are countries and territories with relatively few (under 50,000) Kaspersky users. ** Unique users whose computers were attacked by ransomware Trojans as a percentage of all unique Kaspersky users in the country/territory.
-
-TOP 10 most common families of ransomware Trojans
-
-Name
-
-Verdict
-
-%*
-
-1
-
-(generic verdict)
-
-Trojan-Ransom.Win32.Gen
-
-32.48%
-
-2
-
-(generic verdict)
-
-Trojan-Ransom.Win32.Crypren
-
-6.31%
-
-3
-
-WannaCry
-
-Trojan-Ransom.Win32.Wanna
-
-4.90%
-
-4
-
-(generic verdict)
-
-Trojan-Ransom.Win32.Encoder
-
-4.39%
-
-5
-
-(generic verdict)
-
-Trojan-Ransom.Win32.Agent
-
-4.33%
-
-6
-
-(generic verdict)
-
-Trojan-Ransom.Python.Agent
-
-3.09%
-
-7
-
-(generic verdict)
-
-Trojan-Ransom.PowerShell.Agent
-
-2.79%
-
-8
-
-(generic verdict)
-
-Trojan-Ransom.Win32.Phds
-
-2.73%
-
-9
-
-(generic verdict)
-
-Trojan-Ransom.Win32.Phny
-
-2.20%
-
-10
-
-(generic verdict)
-
-Trojan-Ransom.MSIL.Agent
-
-2.10%
-
-* Unique Kaspersky users attacked by the specific ransomware Trojan family as a percentage of all unique users attacked by this type of threat.
-
-Miners
-
-Number of new miner variants
-
-In Q3 2026, Kaspersky solutions detected 2197 new miner variants. After the spike in the second quarter, it’s fair to say the pattern has returned to the calmer one typical of last year.
-
-Number of new miner modifications, Q3 2026 (download)
-
-Number of users attacked by miners
-
-In Q3, we detected miner attacks on the computers of 217,024 unique Kaspersky users worldwide.
-
-Number of unique users attacked by miners, Q3 2026 (download)
-
-TOP 10 countries and territories attacked by miners
-
-Country/territory*
-
-%**
-
-1
-
-Turkmenistan
-
-2.32%
-
-2
-
-Tanzania
-
-1.43%
-
-3
-
-Mali
-
-1.21%
-
-4
-
-Senegal
-
-1.05%
-
-5
-
-China
-
-1.03%
-
-6
-
-Bangladesh
-
-0.98%
-
-7
-
-Portugal
-
-0.7%
-
-8
-
-Côte d’Ivoire
-
-0.68%
-
-9
-
-Costa Rica
-
-0.65%
-
-10
-
-Ethiopia
-
-0.61%
-
-* Excluded are countries and territories with relatively few (under 50,000) Kaspersky users. ** Unique users whose computers were attacked by miners as a percentage of all unique Kaspersky users in the country/territory.
-
-Attacks on macOS
-
-Quarterly highlights
-
-At the beginning of the third quarter, Jamf researchers discovered a new stealer, PamStealer. What sets it apart is its use of Pluggable Authentication Modules (PAM) to verify the administrator password the user enters.
-
-During the quarter, Socket researchers discovered several supply chain attacks that compromised popular npm, PyPI and Cargo (the Rust package manager) packages. The malicious payloads in these packages targeted macOS systems along with others. For example, on July 11, an infected npm package, jscrambler, was published. Its malicious module was an infostealer written in Rust. The infostealer targeted crypto wallets, secrets from various services and browsers, MCP server configurations, and API keys for AI agents. In August, an attack was detected on the arrayref, internment, and append-only-vec Rust crates; it delivered a Rust backdoor to the victim’s device. In September, malicious versions of the MemTensor npm and PyPI packages were published. They delivered a Go backdoor that targeted secrets, configurations, and API tokens of various services.
-
-In August, Jamf researchers also reported discovering a new backdoor, Overlord. It was distributed as fake Zoom installers and had fairly broad spyware functionality, which is not often seen in macOS backdoors: it could eavesdrop through the microphone, watch the user through the camera, capture the screen, and log keystrokes.
-
-In the third quarter, we discovered an updated version of the MacSync crypto stealer and backdoor with a significantly changed payload delivery method.
-
-TOP 20 threats to macOS
-
-Unique users who encountered this malware as a percentage* of all attacked users of Kaspersky security solutions for macOS (download)
-
-* Data for the previous quarter may differ slightly from previously published data due to certain verdicts being retrospectively revised.
-
-The share of Ngrok, a network tunneling tool suite with both legitimate and malicious uses, continued to grow, bringing it to the top of the list. We’re also seeing more detections of the well-known Amos malware, both the traditional stealer and a version with backdoor functionality.
-
-TOP 10 countries and territories by share of attacked users
-
-Country/territory
-
-%* Q2 2026
-
-%* Q3 2026
-
-Brazil
-
-1.14%
-
-1.13%
-
-Hong Kong
-
-0.59%
-
-0.92%
-
-China
-
-0.55%
-
-1.04%
-
-India
-
-0.55%
-
-0.41%
-
-Germany
-
-0.36%
-
-0.33%
-
-Singapore
-
-0.30%
-
-0.85%
-
-Russia
-
-0.21%
-
-0.24%
-
-Japan
-
-0.18%
-
-0.21%
-
-Netherlands
-
-0.16%
-
-0.31%
-
-* Unique users who encountered threats to macOS as a percentage of all unique Kaspersky users in the country/territory.
-
-IoT threat statistics
-
-This section presents statistics on attacks targeting Kaspersky IoT honeypots. The geographic data on attack sources is based on the IP addresses of attacking devices.
-
-Distribution by protocol
-
-In Q3 2026, the share of devices attacking Kaspersky honeypots over SSH grew to 18.42%.
-
-Distribution of attacked services by number of unique IP addresses of attacking devices (download)
-
-The distribution of attacks over the Telnet and SSH protocols shows the same trend.
-
-Distribution of cybercriminal sessions in Kaspersky honeypots (download)
-
-TOP 10 threats delivered to IoT devices
-
-Share of each threat delivered to an infected device as a result of a successful attack, out of the total number of threats delivered (download)
-
-Mirai’s share of the overall IoT threat distribution declined, while other botnet threats that deliver malware grew.
-
-Attacks on IoT honeypots
-
-In the distribution of SSH attacks, the Netherlands, Bulgaria, and the US accounted for the largest shares, with the share of attacks originating from Bulgaria having grown fourfold. Germany comes next, with its share down by about half.
-
-Country/territory
-
-Q2 2026
-
-Q3 2026
-
-Netherlands
-
-21.18%
-
-27.70%
-
-Bulgaria
-
-5.50%
-
-20.05%
-
-United States
-
-6.76%
-
-10.17%
-
-Germany
-
-16.73%
-
-8.36%
-
-Romania
-
-4.06%
-
-4.20%
-
-India
-
-2.78%
-
-3.52%
-
-Panama
-
-4.67%
-
-2.19%
-
-Indonesia
-
-1.54%
-
-2.06%
-
-Vietnam
-
-3.91%
-
-2.01%
-
-Singapore
-
-1.99%
-
-1.42%
-
-Pakistan’s share of Telnet attacks kept growing, reaching 47.73%.
-
-Country/territory
-
-Q2 2026
-
-Q3 2026
-
-Pakistan
-
-36.60%
-
-47.73%
-
-China
-
-35.62%
-
-33.83%
-
-Russia
-
-8.75%
-
-4.65%
-
-India
-
-4.19%
-
-2.77%
-
-Taiwan
-
-0.47%
-
-1.64%
-
-Argentina
-
-0.12%
-
-1.45%
-
-Philippines
-
-0.95%
-
-1.08%
-
-United States
-
-3.03%
-
-0.90%
-
-Indonesia
-
-1.52%
-
-0.81%
-
-Germany
-
-0.05%
-
-0.75%
-
-Attacks via web resources
-
-The statistics in this section are based on detection verdicts by Web Anti-Virus, which protects users when suspicious objects are downloaded from malicious or infected web pages. These malicious pages are purposefully created by cybercriminals. Websites that host user-generated content, such as message boards, as well as compromised legitimate sites, can become infected.
-
-TOP 10 countries and territories that served as sources of web-based attacks
-
-The following statistics show the distribution by country/territory of the sources of internet attacks blocked by Kaspersky products on user computers (web pages redirecting to exploits, sites containing exploits and other malware, botnet C&C centers, and so on). One or more web-based attacks could originate from each unique host.
-
-To determine the geographic source of web attacks, we matched each domain name to the actual IP address hosting it, then geolocated that address (GeoIP).
-
-In Q3 2026, Kaspersky solutions blocked 311,083,655 attacks launched from online resources across the globe. Web Anti-Virus was triggered by 46,936,926 unique URLs.
-
-Web-based attacks by country/territory, Q3 2026 (download)
-
-Countries and territories where users faced the greatest risk of online infection
-
-To assess the risk of malware infection via the internet for users’ computers in different countries and territories, we calculated the share of Kaspersky users in each location on whose computers Web Anti-Virus was triggered during the reporting period. The resulting data provides an indication of the aggressiveness of the environment in which computers operate in different countries and territories.
-
-This ranked list includes only attacks by malicious objects classified as Malware. Our calculations leave out Web Anti-Virus detections of potentially dangerous or unwanted programs, such as RiskTool or adware.
-
-Country/territory*
-
-%**
-
-1
-
-Bangladesh
-
-12.03
-
-2
-
-Taiwan
-
-8.06
-
-3
-
-Venezuela
-
-7.92
-
-4
-
-Vietnam
-
-7.71
-
-5
-
-India
-
-7.61
-
-6
-
-Belgium
-
-6.80
-
-7
-
-France
-
-6.54
-
-8
-
-Nepal
-
-6.48
-
-9
-
-Greece
-
-6.22
-
-10
-
-UAE
-
-6.13
-
-11
-
-Portugal
-
-6.10
-
-12
-
-Germany
-
-5.75
-
-13
-
-China
-
-5.71
-
-14
-
-Qatar
-
-5.70
-
-15
-
-Serbia
-
-5.58
-
-16
-
-Austria
-
-5.57
-
-17
-
-Sri Lanka
-
-5.40
-
-18
-
-Australia
-
-5.32
-
-19
-
-Italy
-
-5.31
-
-20
-
-Morocco
-
-5.27
-
-* Excluded are countries and territories with relatively few (under 10,000) Kaspersky users. ** Unique users targeted by web-based Malware attacks as a percentage of all unique users of Kaspersky products in the country/territory.
-
-On average over the quarter, 4.34% of internet users’ computers worldwide were targeted by at least one web-based Malware attack.
-
-Local threats
-
-Statistics on local infections of user computers are an important indicator. They include objects that penetrated the target computer by infecting files or removable media, or initially made their way onto the computer in non-open form. Examples of the latter are programs in complex installers and encrypted files.
-
-Data in this section is based on analyzing statistics produced by anti-virus scans of files on the hard drive at the moment they were created or accessed, and the results of scanning removable storage media. The statistics are based on detection verdicts from the On-Access Scan (OAS) and On-Demand Scan (ODS) modules of File Anti-Virus and include detections of malicious programs located on user computers or removable media connected to the computers, such as flash drives, camera memory cards, phones, or external hard drives.
-
-In Q3 2026, our File Anti-Virus recorded 23,733,652 malicious and potentially unwanted objects.
-
-Countries and territories where users faced the highest risk of local infection
-
-For each country and territory, we calculated the percentage of Kaspersky users whose computers had the File Anti-Virus triggered at least once during the reporting period. These statistics reflect the level of personal computer infection in different countries and territories worldwide.
-
-Note that this ranked list includes only attacks by malicious objects classified as Malware. Our calculations leave out File Anti-Virus detections of potentially dangerous or unwanted programs, such as RiskTool or adware.
-
-Country/territory*
-
-%**
-
-1
-
-Turkmenistan
-
-45.68
-
-2
-
-Burundi
-
-31.54
-
-3
-
-Yemen
-
-30.31
-
-4
-
-China
-
-29.93
-
-5
-
-Afghanistan
-
-29.41
-
-6
-
-Mozambique
-
-26.61
-
-7
-
-Tajikistan
-
-26.29
-
-8
-
-Republic of the Congo
-
-25.51
-
-9
-
-Uzbekistan
-
-25.25
-
-10
-
-Cameroon
-
-24.08
-
-11
-
-Democratic Republic of the Congo
-
-23.55
-
-12
-
-Uganda
-
-21.81
-
-13
-
-Cambodia
-
-21.74
-
-14
-
-Chad
-
-21.60
-
-15
-
-Syria
-
-21.43
-
-16
-
-Nicaragua
-
-21.02
-
-17
-
-South Sudan
-
-20.72
-
-18
-
-Bangladesh
-
-19.78
-
-19
-
-Mali
-
-19.59
-
-20
-
-Angola
-
-18.25
-
-* Excluded are countries and territories with relatively few (under 10,000) Kaspersky users. ** Unique users on whose computers Malware local threats were blocked, as a percentage of all unique users of Kaspersky products in the country/territory.
-
-On average worldwide, Malware local threats were detected at least once on 10.88% of users’ computers during Q3.
-
-Russia scored 9.37% in these rankings."

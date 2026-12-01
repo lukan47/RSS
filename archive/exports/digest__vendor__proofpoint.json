@@ -1,9 +1,25 @@
 {
   "vendor": "Proofpoint",
-  "generated": "2026-12-01 12:38 PHT",
-  "timestamp": "2026-12-01T04:43:16.609648+00:00",
-  "article_count": 5,
+  "generated": "2026-12-01 18:47 PHT",
+  "timestamp": "2026-12-01T10:51:12.146885+00:00",
+  "article_count": 6,
   "articles": [
+    {
+      "id": "2346b5eba781",
+      "story": "2346b5eba781",
+      "podcast": false,
+      "date": "2026-11-30T23:02:20+00:00",
+      "category": "General Security News",
+      "vendor": "Proofpoint",
+      "source": "Dark Reading",
+      "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+      "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+      "context": "",
+      "modules": [
+        "AI Security"
+      ],
+      "full_text": ""
+    },
     {
       "id": "749137929f7d",
       "story": "749137929f7d",

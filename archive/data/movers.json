@@ -11,5 +11,18 @@
   "anchor": "2026-12-01",
   "window": 7,
   "weeks": 8
+ },
+ {
+  "group": "Darktrace",
+  "current": 3,
+  "expected": 0.67,
+  "delta": 3.5000000000000004,
+  "z": 2.86,
+  "status": "Up",
+  "by": "vendor",
+  "from": "2026-11-25",
+  "anchor": "2026-12-01",
+  "window": 7,
+  "weeks": 8
  }
 ]

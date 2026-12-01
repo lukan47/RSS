@@ -1,7 +1,7 @@
 {
   "vendor": "NCC Group",
-  "generated": "2026-12-01 12:38 PHT",
-  "timestamp": "2026-12-01T04:43:16.571888+00:00",
+  "generated": "2026-12-01 18:47 PHT",
+  "timestamp": "2026-12-01T10:51:12.120515+00:00",
   "article_count": 9,
   "articles": [
     {
@@ -30,22 +30,6 @@
       "source": "Google News: NCC Group",
       "title": "NCC Group Earns UK Cyber Adversary Simulation Assurance",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGtsY3lwMWs2OXo1WkdES3JWbUlHY21lVFJ3NE1UUmVndnBWa2RrOXNsajQ0UWJsMlNZN3FRSnJ6V0FiLVczOV9iN3dLQ0owZkVzS2YzVS1WcFVBLW9BQWE4NnFidUFwb0xRX3NYbEQxcG9sUmhmXzZ6OF9TU29DNEdEYnJJUjJmcHhkc3F0OTJieE1r?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "915ed77aeec4",
-      "story": "915ed77aeec4",
-      "podcast": false,
-      "date": "2026-11-25T07:28:33+00:00",
-      "category": "General Security News",
-      "vendor": "NCC Group",
-      "source": "Google News: NCC Group",
-      "title": "Top 10 Best Red Team & Adversary Emulation Services in 2026 [Ranked & Scored]",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FSjNFYUhpalZMZVBGaHQ0OHQzYmlGa0NTdmFTM0pUS1M0cGJWRk96VmxmV2ZrQzIwcWdFRk9taHA5N1hQV2lxdUtib2phQVVMdWdoVXNSNXVMRE4wSDVVU2V6ONIBaEFVX3lxTE9jQzNGbFdhaDN3S2dzMnA4T2ptQk1MODRiMGhmb0g5aXJ1NjJ2MFZ3cUVac09STjhEdTZMRUF2YlExQkx4dGpzSkplN194QnVHY3FYSDk3dEtBY3JQanM5ck9ORDJjSDhi?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -146,6 +130,22 @@
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "1ad966ba4452",
+      "story": "1ad966ba4452",
+      "podcast": false,
+      "date": "2026-11-02T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "NCC Group",
+      "source": "Google News: NCC Group",
+      "title": "Global Ransomware Attacks Rise 23% in Q3",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR25rNHVLU0wyTlF4aW5YQTh3T0ZfNm9FQ0czUEZiVEVSWWtvdTFiS29rLVZENFhVQlM4VWZBZjctODRBVjZvTnc4ZTVLNWRzbDdQLWM4OVlvWXNNaE5LRkEwenl5QzVad1RPazdCMVhZUGY5VVJzY0M1Qjl1emJkb00wa3NJMFNqSkU4WTJuQzVEMXJjRzBXaA?oc=5",
+      "context": "",
+      "modules": [
+        "Endpoint Security"
       ],
       "full_text": ""
     }
