@@ -1,5 +1,135 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-2d5dde80d18e,2d5dde80d18e,2026-11-30 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Cloud Risk Management; AI Security,Article,Fortinet Advances AI and Cloud Security at AWS re:Invent 2026,https://investor.fortinet.com/news-releases/news-release-details/fortinet-advances-ai-and-cloud-security-aws-reinvent-2026,"New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif","New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking"
+1329e2325083,1329e2325083,2026-11-30 21:00 UTC,General Security News,Fortinet,Fortinet Blog,Identity Security Posture Management; Threat Intelligence; Vulnerability Management; AI Security,Article,2027 CISO Predictions and the Threat Horizon,https://feeds.fortinet.com/~/975065558/0/fortinet/blogs~CISO-Predictions-and-the-Threat-Horizon,"Threat actors’ offensive tooling, which now uses AI to identify vulnerabilities, weaponize attacks, and automate them, will reach a point where discovery-to-exploit is faster...","Implication: There are so many critical open-source libraries and software, many of which have been taken for granted or ignored while attention has been given to the bigger, better-known projects. These will come into focus in the coming year as attention shifts down the food chain to the interdependencies among the major projects. Expect a wild ride.
+
+The patch window collapses below ability to remediate
+
+AI-assisted vulnerability discovery and exploit generation have compressed n-day weaponization from weeks to hours. Edge and security infrastructure, VPN concentrators, firewalls, and management appliances, will naturally be targeted for initial access precisely because they are internet-facing, credential-rich, and often not actively patched.
+
+Threat actors’ offensive tooling, which now uses AI to identify vulnerabilities, weaponize attacks, and automate them, will reach a point where discovery-to-exploit is faster than even most organizations’ change approval process, let alone their deployment cycle.
+
+Implication: For enterprises, the answer is to apply preventive compensating controls, not just faster patching, because the patch cycle cannot be compressed enough. Organizations should consider additional controls, including:
+
+Continuous threat exposure management (CTEM) ensures you know where your critical assets are and what technology they use so you can act rapidly when needed.
+
+Take yourself out of the fight by putting all internal resources behind ZTNA, SASE, or PAM.
+
+Prioritize your response. You can’t do everything immediately. Prioritize your response based on exploitability, not just the severity.
+
+Reduce the blast radius by employing network segmentation.
+
+Detect rapidly using a unified SOC solution to identify risks through AI-assisted log analysis, endpoint detection and response (EDR), deception, and network detection and response (NDR) to quickly identify breaches and lateral movement.
+
+For more details, see The Cyber Implications of Frontier Cyber Models for Organizations and Customers.
+
+AI-driven deepfake identity fraud goes industrial
+
+According to World Economic Forum research, CEOs ranked cyber-enabled fraud and phishing as their top concerns for 2026.
+
+Synthetic audio and video will continue to be used for BEC, helpdesk social engineering, and executive impersonation, with fidelity that defeats human verification. Fortinet has already observed AI-generated audio and images used in extortion and phishing attempts. As real-time, interactive synthesis improves in quality and cost, the last practical constraints on using it at scale will be removed, and the 2027 expectation is that high-volume audio and video content will be used routinely in targeted phishing attacks.
+
+Implication: This is commonly (mis)classified as a training and awareness problem, but it is not. If you can no longer trust what you see or hear, it becomes an authentication problem. When voice and video become fully synthesizable, they lose all evidentiary value.
+
+We need an alternative control, for example, an out-of-band cryptographic proof of identity for any privileged action, such as credential reset, payment authorization, or granting access. Training and awareness that teach people to “look for artifacts,” for example, “put three fingers in front of your face,” may have worked for a short time, but this guidance will age badly as AI rapidly improves and will only create false confidence that will be exploited.
+
+Attacks aimed at your defensive AI
+
+AI is now deeply wired into the SOC, as evidenced by agentic SOC being the largest market segment at Black Hat 2026, with 43 companies focusing on this area. Most SOC vendors were focused on automating investigations after alerts occur; however, real-time agentic triage and automated remediation, the next phase of cybersecurity, are already emerging to keep pace with the speed at which threat actors operate. This brings a whole range of new risks.
+
+The attacker controls the agent’s input. In a SOC, an attacker can control and craft almost all the activity the agent reads: email bodies, log files, filenames, and user-agent strings. If the attacker can trick the agent into ignoring subsequent events, you are now blind to the attack.
+
+The SOC agent is your most valuable credential. This credential requires unfettered access to your SIEM, EDR, identity, cloud, and email, making it a prime target for intelligence gathering and lateral movement.
+
+Response can be turned against you. Automated containment can prevent an attack, but feeding an agent bogus evidence can cause it to auto-remediate production infrastructure, isolating critical accounts or blocking production traffic and resulting in self-inflicted denial of service. In multi-agent setups, a single incorrect conclusion can cascade before anyone realizes.
+
+Implication: We expect many critical incidents to be caused by well-meaning but runaway agents, and attackers to use these same techniques to mask their own activity by unleashing the chaos monkeys to divert attention while they achieve their goals unscrutinized.
+
+To avoid these risks, constrain the blast radius of automated actions, require human confirmation for irreversible operations, and ensure that every automated remediation can be replayed and explained afterward.
+
+Corporate Risks
+
+Insider risks
+
+Several recent breaches attributed to Shiny Hunters / Scattered Spider, including the crippling attacks on M&S and Jaguar Land Rover, began with one of the oldest tricks in the book: social engineering.
+
+As networks harden their use of AI, the cost for threat actors to gain initial access will increase. In such cases, actors will naturally fall back on these social engineering techniques to gain access and prey on people’s weaknesses. Given the high cost of living and skyrocketing fuel costs, Fortinet expects simple tricks like offering gift cards to click links to become more effective, but threat actors are also shifting to offering employees a cut of any ransom payment that might occur. Joe Tidy from the BBC was offered a 15% cut of a possible $10 million ransom: “If you give us access to your PC,” the criminal group known as Syndicate told him, “You would never need to work again,” which is certainly a tempting offer.
+
+Implication: It is not just the outside world we need to be concerned about. Monitoring internal staff for lapses in judgment and silly mistakes, such as opening a phishing email or clicking a link about a tax-return windfall, has long been a concern. Offers of multi-million-dollar windfalls when people are in difficult situations, such as debt, gambling, or family members needing healthcare, are difficult to defend against. But training employees on the risks and having robust detection capabilities in place, such as EDR/MDR and automated SOC detection and response, are key.
+
+Synthetic workforce
+
+AI-generated candidates passing through full remote hiring pipelines at scale is the tradecraft observed in state-sponsored IT worker schemes. By 2026, these schemes had become so severe that the FBI offered a $5 million reward for information leading to the disruption of the financial mechanisms of persons engaged in certain activities that support North Korea (Democratic People’s Republic of Korea, DPRK).
+
+As the technology needed to run such scams becomes commoditized and automated, and as a new generation of AI-skilled workers comes online, expect this to proliferate as criminal gangs and individual contributors working multiple jobs operationalize it.
+
+Implication: The risk of a DPRK operative posing as a trusted employee within your network is clearly concerning but hopefully rare. As this technique becomes commoditized, we expect to see it more and more. Watch for users with unexpected VPN connections, impossible travel, emails sent from different addresses, inability to contact the employee, and work delivered at unusual hours. These are all indicators that employees may be running multiple jobs or outsourcing activities to third parties and expect this to become more prevalent as enterprising employees automate their work with agents.
+
+Shift to recoverability
+
+While preventing compromise is the goal, CISOs run tabletop exercises to prepare for the inevitable breach. Part of any exercise is confirming business recovery, and as I said in 2026, CISOs are Resilience Officers, aiming to guarantee the Minimal Viable Business.
+
+As companies have adopted ransomware resilience, threat actors have pivoted. The extortion economy has shifted from breaching data confidentiality to damaging operational recoverability: backup sabotage, identity provider destruction, and emerging variants centered on AI assets, including model corruption, training data exposure, and poisoned fine-tuning claims.
+
+Implications: The goal of an attacker is to target whatever impacts the organization the most and cause as much disruption as possible. With Crime-as-a-Service increasing, and breaches being almost inevitable, boards have shifted their focus from prevention metrics to recovery assurance, such as:
+
+Recovery testing that assumes an intact identity provider
+
+Business processes now dependent on AI services with no documented manual fallback
+
+Backup infrastructure sharing an authentication domain with production
+
+Make sure you define and protect the minimum viable business, the smallest set of capabilities that keeps the organization running, and test recovery against a scenario in which both the identity infrastructure and AI services are unavailable.
+
+Geopolitics and Data Sovereignty
+
+Geopolitical risk has become an increasingly significant corporate risk. Regional conflicts continue to have global implications, collaboration is declining between regions, and data sovereignty is a critical issue. That’s especially true for companies with large global footprints.
+
+Conflicts continue to escalate
+
+We saw the impact of conflicts spill over into neighboring countries and any related organization, including aerospace companies, communications infrastructure, data centers, civilian airports, and major U.S. companies.
+
+Iran has made threats to expand these attacks into the U.S., and while these are just unconfirmed claims at this time, we face another year where we need to be on high alert.
+
+Implications: Disruptions are already significant in the Middle East and Eastern Europe, and we expect this to continue for the foreseeable future. And while the likelihood is low, the risk of an attack in the U.S. is non-zero. Preparing for disruption through regular resilience testing and tabletop exercises is important, and regardless of whether something happens, it is valuable preparation for any future disruption.
+
+Fuel prices remain high
+
+One of the biggest implications of the conflicts in Ukraine and Iran has been the impact on the global oil price. The continued restrictions on the Strait of Hormuz and disruptions to Russian gas supply lines is having impacts on travel, eating, chemical materials availability, and shipping costs.
+
+Implications: Higher fuel costs mean consumers have less to spend while additional shipping and manufacturing costs are passed on to them. This will likely affect businesses that rely on discretionary spending. Restaurants, retail, travel, and entertainment tend to be impacted as consumers tighten their budgets and cut back on “frivolous” luxury spending. Cars get refreshed less often, and when they do, they opt for smaller EV or hybrid models.
+
+The same concept applies to organizations that will adapt by cutting back on travel and nearshoring products. One other unfortunate side effect is the inevitable sweating of assets. Organizations that opt to do this must ensure they remain supported and patched, and do not introduce cybersecurity risk as a consequence of trying to save money.
+
+Regulatory and Compliance
+
+Regulatory compliance and increased liability
+
+The last year has seen multiple countries retreat into economic nationalism or protectionism, which has also had the knock-on impact of fragmented regulations.
+
+The CRA’s vulnerability-reporting requirements took effect in September, and many regions are now adopting their own cybersecurity standards such as ISMAP (JP), iRAP (AU), ENS (ES), Cyber Essentials (UK), BraCERT (BR), and many more.
+
+Implications: Fragmentation means less consistency, more work, and ultimately increased cost of business in regions. Under DORA oversight, uneven NIS2 transposition across member states, and SEC-style disclosure rules, CISOs face heightened personal accountability and tighter and tighter reporting deadlines.
+
+The beleaguered CISO has more and more on their plates—a little harmonization of standards would go a long way to help the industry in general.
+
+Synthetic reputational attacks
+
+Extortion is not new, but mandatory reporting timelines can turn a fabricated breach disclosure into an attack in its own right. An attacker could generate convincing synthetic ""leaked"" datasets, forge internal documents, and create AI-generated executive statements containing false claims. By setting looming deadlines around earnings, an acquisition, or SEC filing obligations, the attacker could force a ransom payment or a public statement before forensics can confirm or refute the claims. With 24-hour early warning obligations in many regulations, there is very little time to verify the facts first.
+
+Implication: This is an area where planning ahead and working in lockstep with information security, legal, communications, and investor relations are critical. Rehearse it as a tabletop exercise. The capability to be tested is the speed of a credible denial, which is a very different muscle from incident response.
+
+Cryptoagility becomes an audit finding
+
+Post-quantum migration deadlines for U.S. National Security System acquisitions shift from advisory to binding in January 2027. EU member states publish national PQC strategies and begin cryptographic inventories by the end of 2026, with the critical infrastructure transition targeted for 2030. Harvest now, decrypt later remains the operative threat model: passive, undetectable, and already underway against data with long confidentiality horizons.
+
+Realistic migration for large enterprises is measured in years, which means 2027 is when inventory gaps will become visible to auditors and customers.
+
+Implication: The 2027 problem is not quantum. It is about identifying how much of your firmware, embedded systems, and OT estate hard-codes algorithms and cannot rotate them at all. Migration will become critical soon, but it can only be planned once you understand the problem. Start by creating a crypto inventory now.
+
+Resource
+
+Security talent and operating-model disruption
+
+AI is having a significant positive impact on code security and SOC automation, and it is absorbing a majority of Level 1 SOC and AppSec triage work, a great outcome because it frees up time for more valuable tasks. However, this raises a more concerning problem: Are we pulling the ladder up behind new resources? Junior SOC engineers will never get to cut their teeth on the basics, which is often where we build our skills. Developers are becoming dependent on AI detecting mistakes rather than proactively learning good practice and fixing themselves."
 b93b7302736b,b93b7302736b,2026-11-30 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Zero Trust Secure Access; Network Security; Cloud Risk Management,Article,Fortinet and AWS Simplify Secure Access with FortiSASE and Amazon VPC SSE connect,https://feeds.fortinet.com/~/974955752/0/fortinet/blogs~Fortinet-and-AWS-Simplify-Secure-Access-with-FortiSASE-and-Amazon-VPC-SSE-connect,"The integration connects FortiSASE with AWS Cloud WAN and AWS Transit Gateway, allowing organizations to build on their existing AWS network architecture","As workloads and applications span cloud and on-premises environments, securing access should stay simple. FortiSASE now integrates natively with Amazon VPC SSE connect, bringing cloud-delivered security directly into AWS networking workflows. Organizations can select FortiSASE in the AWS Network Manager console to simplify secure access for remote users and branch offices to private applications across AWS, on-premises data centers, and other clouds, including AI workloads.
 
 The integration connects FortiSASE with AWS Cloud WAN and AWS Transit Gateway, allowing organizations to build on their existing AWS network architecture. It reduces the need to deploy and maintain separate virtual connectors or manually configure IPsec tunnels to connect FortiSASE and AWS.
@@ -185,7 +315,6 @@ Gartner, Magic Quadrant for Security Information and Event Management, Eric Ahlm
 Gartner, Magic Quadrant and Peer Insights are trademarks of Gartner, Inc. and/or its affiliates. Gartner Peer Insights content consists of the opinions of individual end users based on their own experiences, and should not be construed as statements of fact, nor do they represent the views of Gartner or its affiliates. Gartner does not endorse any vendor, product or service depicted in this content nor makes any warranties, expressed or implied, with respect to this content, about its accuracy or completeness, including any warranties of merchantability or fitness for a particular purpose.
 
 This graphic was published by Gartner, Inc. as part of a larger research document and should be evaluated in the context of the entire document. The Gartner document is available upon request from Fortinet."
-762252b7c6c4,762252b7c6c4,2026-11-19 11:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Westlands Advisory Names Fortinet a Leader in OT Cybersecurity Platforms,https://investor.fortinet.com/news-releases/news-release-details/westlands-advisory-names-fortinet-leader-ot-cybersecurity,"Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif","Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT"
 ab9168474979,ab9168474979,2026-11-18 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Network Security; AI Security; Server & Workload Protection; Data Security Posture Management,Article,Fortinet Brings Network Security to Microsoft Sovereign Private Cloud on Azure Local,https://feeds.fortinet.com/~/973288235/0/fortinet/blogs~Fortinet-Brings-Network-Security-to-Microsoft-Sovereign-Private-Cloud-on-Azure-Local,Potential Future Tenant Isolation Microsoft has announced multitenancy as a future Azure Local capability,"At Microsoft Ignite 2026 in San Francisco, Fortinet will discuss integrating FortiGate VM with Microsoft Azure Local. Even when an AI application runs locally, it can still query sensitive records, communicate with other workloads, and send requests to external services. With FortiGate VM validated for Azure Local, security teams can inspect traffic between workloads and set rules governing which connections can cross network boundaries. Organizations in highly regulated industries, the public sector, and critical infrastructure can deploy Fortinet’s network security capabilities alongside their sensitive workloads in sovereign private cloud environments.
 
 Why Sovereignty Matters in the Era of Agentic AI
@@ -740,59 +869,6 @@ Cyber Frontiers brings together public- and private-sector perspectives on secur
 The practical value comes from sharing what organizations learn when those safeguards are tested: which observations warranted intervention, how quickly restrictions took effect, whether delegated tasks were halted, and what enabled safe operations to continue. Organizations can apply these lessons to test their own workflows before expanding agent autonomy. Those tests should demonstrate that controls can detect misuse, apply proportionate restrictions, and give an accountable person the evidence and authority to decide what happens next.
 
 Learn more about the forum’s Cyber Frontiers initiative and its work to support secure adoption across the agentic economy."
-86cdc9cffa3c,86cdc9cffa3c,2026-11-10 15:00 UTC,General Security News,Fortinet,Fortinet Blog,Zero Trust Secure Access; Network Security,Article,Omdia Quantifies the Business Value of Fortinet Unified SASE,https://feeds.fortinet.com/~/972763319/0/fortinet/blogs~Omdia-Quantifies-the-Business-Value-of-Fortinet-Unified-SASE,"<p>Explore Omdia’s economic validation of Fortinet Unified SASE, including modeled cost savings, operational efficiencies, and improved user productivity.</p><img align=""left"" border=""0"" height=""1"" width=""1"" alt="""" hspace=""0"" src=""https://feeds.fortinet.com/~/i/972763319/0/fortinet/blogs"">","The business case for secure access service edge (SASE) hinges on how well it integrates networking and security. Organizations that manage separate SD-WAN and security service edge (SSE) products alongside legacy VPNs may still contend with fragmented policies, multiple consoles, and substantial integration work. These operational costs can reduce the value of convergence.
-
-A new Omdia Economic Validation report, The Economic Benefits of Fortinet Unified SASE (October 2026), examines the financial impact of a unified approach. Commissioned by Fortinet, Omdia interviewed customers in education, government, and healthcare—three sectors with tight budgets, distributed users, and strict compliance requirements—and developed an economic model based on their experiences. The findings connect lower infrastructure costs with reduced administrative effort and improved employee productivity.
-
-The Three-Year Financial Model
-
-Omdia used its interview findings to model a composite enterprise with approximately 50,000 employees, 500 locations, and 20,000 remote or hybrid workers. This model’s initial environment included costly WAN connections, multiple security products, and traditional VPN access. The model estimates the following over three years:
-
-Approximately $50.1 million in benefits against $8.4 million invested, yielding $41.6 million in net value and a 493% return on investment
-
-A 47% reduction in total cost of ownership (TCO) for networking, security, and operations
-
-A 59% reduction in time spent managing and supporting operations, saving more than 21,000 hours
-
-Payback within the first year, with approximately $13 million in first-year cumulative benefits against $3.5 million invested
-
-These modeled results offer a framework for evaluating a SASE investment. Actual returns will depend on an organization’s existing infrastructure, connectivity costs, staffing, and deployment scope.
-
-Reducing the Work of Managing Separate Systems
-
-The 59% reduction in operational effort helps explain how the modeled returns are achieved. Fortinet Unified SASE unifies the SD-WAN edge and cloud-delivered SSE on a common FortiOS operating system, with unified management and a shared data lake. This architecture enables teams apply consistent policies and investigate issues without switching between disconnected tools.
-
-Customer interviews illustrate the practical impact. General network and security administration produced the greatest absolute time savings. Remote access management became simpler when zero-trust network access replaced legacy VPN deployments. One customer cut the time to bring a site online from about a month to just days, and reduced acquisition integration from as long as three months to about three to four weeks.
-
-Customers also reported that a single console made compliance reporting simpler. For organizations in regulated sectors, spending less time gathering and reconciling information can free staff to focus on other security and operational priorities.
-
-Vendor and platform consolidation accounts for another 12% of modeled benefits by reducing licenses, simplifying procurement, and decreasing the number of vendor relationships to manage. Faster integration also helps acquired organizations start using shared systems sooner.
-
-Improving Productivity and Resilience
-
-End-user productivity accounts for 25% of modeled benefits. One healthcare customer reported that doctors had previously lost reliable connectivity after about three hours of work; deployment resolved the issue. Education customers reported fewer connectivity complaints from users on campus, at home, and while traveling.
-
-Improved resilience contributes an additional 11% to the modeled benefits. One customer replaced a single internet connection with two connections and SD-WAN failover. For a clinic or school that depends on continuous application access, this can reduce disruption if a connection fails.
-
-Supporting AI Adoption with Consistent Controls
-
-The report also frames these findings against rising infrastructure demands. Omdia survey data cited in the report show that 80% of organizations are investing in AI infrastructure, while 69% say their environments have grown more complex over the past two years.
-
-One interviewee described a related visibility issue: Before deployment, the organization didn’t know who was using AI tools or what data employees were entering into them. Consolidating generative AI access security, data loss prevention, and cloud access security broker capabilities together on one platform helps teams govern usage and protect sensitive information. These controls are especially relevant in government and healthcare, where employees handle regulated data.
-
-Using Connectivity Savings to Support Modernization
-
-Network and security cost optimization represents the largest category of benefits in Omdia’s model. One customer replaced MPLS circuits that cost roughly $2,000 with cable connections costing about $150, while gaining more than 30 times the bandwidth.
-
-Savings at that scale can help fund broader modernization. By pairing connectivity changes with networking and security consolidation, organizations can assess the transition's costs alongside the operational and security benefits of the resulting architecture.
-
-Applying These Findings to Your Organization
-
-While the composite enterprise is large, the issues it addresses also affect smaller organizations. A small IT team managing multiple consoles and contracts can benefit from consolidation, and connectivity costs can be evaluated on a per-site basis. The study’s percentage reductions provide useful benchmarks for that assessment, though smaller organizations should not assume equivalent returns.
-
-The next step is to build a business case using your organization’s cost data. Compare current circuit and licensing expenses, factor in the time spent managing separate systems, and include migration and deployment costs. A proof of concept can then validate operational improvements and the user experience before a broader rollout.
-
-Download The Economic Benefits of Fortinet Unified SASE to explore the findings."
 f2a5bd0b5d29,d6e5b1b88f9f,2026-11-09 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Mobile Security; Endpoint Security,Article,Analyzing an Illegal Android Gambling App Built with Flutter,https://feeds.fortinet.com/~/972693755/0/fortinet/blog/threat-research~Analyzing-an-Illegal-Android-Gambling-App-Built-with-Flutter,Conclusion This malware is not “garage” or student-level work,"Game Server Communication
 
 All communication with the game servers is authenticated and encrypted. The AES encryption key is included in the /srvlist response from the line configuration servers (field aes_key). For authentication, all requests are signed with HMAC-SHA256, a keyed hash message authentication code that computes the hash of a message and a shared secret (the AES key in our case).
@@ -828,7 +904,6 @@ hxxps://gitee[.]com/lspxgit/nocode/raw/master/address[.]txt hxxps://github[.]com
 Files
 
 d9020e64482821585245bf29fc96a046395b33d8e1830e17eeb949a2eb16a4d0"
-9a7b431547c1,9a7b431547c1,2026-11-05 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,AI Security,Article,Fortinet and Equinix Secure Distributed AI at Scale,https://investor.fortinet.com/news-releases/news-release-details/fortinet-and-equinix-secure-distributed-ai-scale,"FortiAIGate on the Equinix Distributed AI Hub strengthens governance, data protection, and control across hybrid and multi-cloud AI environments SUNNYVALE, Calif., Nov. 05, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of networking and","FortiAIGate on the Equinix Distributed AI Hub strengthens governance, data protection, and control across hybrid and multi-cloud AI environments SUNNYVALE, Calif., Nov. 05, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of networking and"
 771582dac28b,48d4132c3d42,2026-11-02 14:00 UTC,Product & Roadmap,Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security; Phishing Simulations,Article,BITTER Expands Its Arsenal with PapRAT,https://feeds.fortinet.com/~/972208619/0/fortinet/blog/threat-research~BITTER-Expands-Its-Arsenal-with-PapRAT,"We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help...","Conclusion
 
 This campaign illustrates how BITTER combines native Windows tools with custom malware to establish and maintain access to targeted systems. The first infection chain uses ftp.exe, curl, scripts, and scheduled tasks without deploying a traditional malware executable, potentially reducing visibility for endpoint controls focused on executable files. The other two chains deliver PapRAT through LNK files and MSI installers, enabling system reconnaissance, file manipulation, secondary payload delivery, screenshot capture, and remote command execution.

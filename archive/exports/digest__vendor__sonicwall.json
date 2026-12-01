@@ -1,9 +1,25 @@
 {
   "vendor": "SonicWall",
-  "generated": "2026-12-01 02:58 PHT",
-  "timestamp": "2026-11-30T19:01:58.398696+00:00",
+  "generated": "2026-12-01 12:38 PHT",
+  "timestamp": "2026-12-01T04:43:16.719416+00:00",
   "article_count": 25,
   "articles": [
+    {
+      "id": "7cba46a124b8",
+      "story": "7cba46a124b8",
+      "podcast": false,
+      "date": "2026-11-25T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "SonicWall",
+      "source": "Google News: SonicWall",
+      "title": "9Questions \u2014 Michael Crean, SonicWall \u2014 How freaked out should PE and portcos be about cyberattacks?",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oNzdlQU9qRDFZbDFSM1Z4WE5GRHFjdzdid1gxeTVQNER4cE5PNHZmMUlnNU1DeWxGalBpY0tMbVUwanpHWlhKbFpRQWZoZWJtTmlTVEdwU2ZQdlpvUjZWV2FHekhaby1VdTREWXZBOHE2Wjd6ZnozdHdKdEMwdw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "7f0c97d6e73a",
       "story": "7f0c97d6e73a",
@@ -301,24 +317,6 @@
       "context": "",
       "modules": [
         "Identity Security Posture Management",
-        "Network Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "c000a9fd8939",
-      "story": "c000a9fd8939",
-      "podcast": false,
-      "date": "2026-11-07T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "SonicWall",
-      "source": "Google News: SonicWall",
-      "title": "Hackers Exploit SonicWall SSL-VPN Vulnerability to Bypass Multi-Factor Authentication in Active Attacks",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZaHJKUVotLU5PVjBUdUN0NWpBRkhUYTFmWmNYdVVqVWFjazluRTRqR0d5aF9hdnVJT0tmdWNuemVyc3dqWFRPUjlwWEdlUllxOWNzbmNJb3pNc3FNYkE1YWZzVlHSAWpBVV95cUxOMmdaRjR5VjBWNjROV3c5cFBVR3lxX0hVMU1tWGhBa0tWQ0NJa2w4a3pOdnFGUnJqTXhtZEEtRFVRZ05VVlRBWVJkbDZVbGp6MURueTlzNEkya1picFlnWE85OFBGY0JkLURB?oc=5",
-      "context": "",
-      "modules": [
-        "Identity Security Posture Management",
-        "Vulnerability Management",
         "Network Security"
       ],
       "full_text": ""

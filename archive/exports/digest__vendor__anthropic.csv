@@ -1,4 +1,54 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+984f91dd2b1e,984f91dd2b1e,2026-12-01 07:59 UTC,"Attacks, Breaches & Threat Intel",Anthropic,The Hacker News,AI Security,Article,"Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html,"An independent group of 21 cryptographers who assessed the results found no practical threat: at key sizes in real use, the attack costs far more to run than the best attacks...","A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday.
+
+The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no practical threat: at key sizes in real use, the attack costs far more to run than the best attacks already known, which are themselves far out of reach.
+
+Both the company and the group say the migration to post-quantum cryptography should continue.
+
+The algorithm is the most prominent result in four theoretical papers the company released yesterday along with machine-checked proofs. It runs on a quantum computer in quasi-polynomial time and targets certain module-lattice problems, including some versions of Ring-LWE and Module-LWE, the kind of problem that ML-KEM, which sets up encryption keys, and ML-DSA, which signs data, are built on.
+
+The company is blunt about the limits: the results change nothing for the security of systems in use today, it said, and when it tested whether the method could be extended into a practical attack on deployed schemes, it could not.
+
+It still calls ML-KEM and ML-DSA ""two of the strongest public key algorithms available."" Its search also found no improvement in classical, non-quantum attacks on any mainstream lattice system.
+
+What moved is the long-term picture: the company now has less confidence that structured lattices, the mathematical shape both standards rely on, will hold up over time, a limited signal that more weaknesses could be found, it said in its announcement post.
+
+The other three papers push in the opposite direction, raising their confidence in cryptography built on unstructured lattices. Drafts were sent to external cryptologists and the US government before release.
+
+The Cryptography Incident Review Group (CIRG), a group of 21 academic and industry cryptographers who serve in a personal capacity, published its initial assessment alongside the release. Several of its members received the results on November 16. Its member list includes researchers from Stanford, MIT, EPFL, and IBM Research.
+
+Applied to ML-KEM and ML-DSA as standardized, the method needs vastly more computation than the best previously known attacks, which are already far beyond practical reach, and ""the scale of the new attack is galactic,"" the assessment says. It would also need large-scale quantum computation, which costs far more than classical computing of comparable scale.
+
+Even 2^1000 quantum operations would fall far short of the attack's cost against the smallest parameter sets, ML-KEM-512 and ML-DSA-44, and that comparison already uses assumptions that favor the attacker, a footnote in the assessment says.
+
+What the attack changes is the long-range math. If the standards were scaled up by growing the degree of each structured component, their quantum security would rise much more slowly than previously believed. ML-KEM and ML-DSA do not scale that way: they reach higher security levels by adding components, raising the rank k, while keeping the degree n fixed at 256.
+
+The group expects the attack to be improved, and calls it a key question whether improvements will actually cut the cost of breaking the standards. It also views the other findings as meaningful evidence for the post-quantum security of mainstream unstructured-lattice systems.
+
+Anyone can test the claims. The papers and their Lean 4 proofs, 132 main statements checked down to the proof assistant's kernel, are in a public research repository, and the company leaves it to readers to judge how faithfully the formal statements match the papers.
+
+NIST finalized the two schemes on August 13, 2024, as FIPS 203 and FIPS 204.
+
+What Migrating Teams Should Do
+
+CIRG's recommendations are aimed at teams already making the switch:
+
+Keep going. Delaying the move means relying longer on systems that can be broken with far fewer quantum resources than this attack needs.
+
+Pick the highest security level each application can support.
+
+Combine schemes built on different mathematical foundations in hybrids, and design systems so one scheme can be replaced quickly.
+
+Standardize more public-key systems with diverse designs, a recommendation aimed at NIST and other bodies, even at some cost in efficiency.
+
+The group also urged frontier AI labs to work with cryptographers and to share what they try, which systems resist attack, and how much effort each took. Anthropic's own advice matches: continue the transition, with hybrid setups and agile systems that can swap a method out fast if a flaw turns up.
+
+The release ended days of speculation that began late last week, after word of a planned announcement spread and a hash commitment to the paper's title circulated. Scott Aaronson, who writes the quantum computing blog Shtetl-Optimized, assumed the claimed result was correct in a pre-release post and still concluded that current encryption is not in imminent danger.
+
+The papers are not the first cryptographic result from Anthropic's models, and the company describes them as part of the same ongoing effort to evaluate what those models can do.
+
+In July, an earlier attack derived with a Claude model recovered a working signing key from HAWK-256, a challenge parameter set of a candidate signature scheme in NIST's post-quantum process. The HAWK team withdrew the scheme the day after the disclosure."
+39278526abb7,79476c79f593,2026-11-30 23:35 UTC,Vulnerabilities & Patching,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,"Anthropic Puts Claude Mythos 5.2 in AWS GovCloud as Early Users Log 129,000 Verified Flaws",https://news.google.com/rss/articles/CBMidkFVX3lxTE04VnRmS0NqVHdUU3lWdjlsWU45MU50SVJKNnh1dDBWRDFTR25RWE9LeW9haDVJa1dNd3MtRVVKQWMyMDVEb1hvYzZtcXVta3VmWEJQVjNTRTB1MlNwbGdSTVNkY0xIVzZXM3hKMGdYLXB6MENndnc?oc=5,,
 faacbe2e1d0c,faacbe2e1d0c,2026-11-30 18:02 UTC,General Security News,Anthropic,Wired Security,AI Security,Article,"Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/,"Solving math problems that humans have failed to crack for years is all fun and games, after all, until those breakthroughs also happen to crack the cryptographic systems that...","AI has, in recent months, tossed the world into enough uncharted waters that anyone could be forgiven for thinking that its next victim could be the encryption we all rely on. Solving math problems that humans have failed to crack for years is all fun and games, after all, until those breakthroughs also happen to crack the cryptographic systems that provide the fundamental security and confidentiality underpinning modern civilization.
 
 Yet as the details of a new advancement in code-breaking from AI company Anthropic begin to take shape after a week of rumors, the reality of that research doesn’t warrant the doomsday responses some armchair pundits have shared. Crucially, Anthropic’s findings reportedly matter specifically in a hypothetical world in which a quantum computer capable of carrying out codebreaking already exists—something most cryptographers believe is likely at least years away.
@@ -11,7 +61,46 @@ That means Anthropic’s findings could, if they’re confirmed and prove to be 
 
 “For a lay person, there's nothing they need to immediately worry about,” says Martin Albrecht, a professor in cryptography at King's College London who focuses on post-quantum cryptography."
 f2164f67dcef,f2164f67dcef,2026-11-30 14:47 UTC,Product & Roadmap,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,Anthropic’s Claude expands cyber defense reach to U.S. public sector security teams,https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzg3N3ktQ0Y0Zi0zRC0tTi1NMkI4NS10dXAyNjFkQlpLWFk4cmZGdnM0bnFEZGZrZ25rMHpDdTVyeDlqZVRpTFV0ZUdCVmJ4UUdOT3JfNW81WFJuZ240YVJsLXNjYmZ5NHo1SHNXMkhVUFFvS3RvcllXRHhUX24xcXRHSDF2U0JlRldnUFRLSnNUcUZ4YkZhSGJhMUZNZmZYRnhxaWFDbHhGSjFGcjM0R3EyTGREVW9VT1hGWThUMHZaT2xoYUM4M01wNzlCeXp4dzZNQ1E0anFSQVNJOEE?oc=5,,
-61ed7ff6a1b2,79476c79f593,2026-11-30 14:06 UTC,Product & Roadmap,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,Anthropic's Claude Mythos 5.2 launches in AWS GovCloud for U.S. agencies,https://news.google.com/rss/articles/CBMiygFBVV95cUxPRXFkR0FPcHM3enFkNWY4cGZrRl9aTlBtamVydkFlYk9FY3lMdXdpN3JKdi01dktiTlotekQxWGh0ZmpialUteGRISEQ4SGFOcm1lYzBRVGtUdEVMdjlMbElqOVpFdUladl9DM1lNMERVQlNKZzlSN01VdlFvSTEzRmpjZFpCWS1naU8yN0hWQjNKOWZxZnpWb0xlWXA0Tm9kNElNemRnRUtzcVRXR0hQZklaNGllSnEwQmFjcks4WlIxN1RzLTBkLUpR?oc=5,,
+61ed7ff6a1b2,79476c79f593,2026-11-30 14:16 UTC,Product & Roadmap,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,Anthropic's Claude Mythos 5.2 launches in AWS GovCloud for U.S. agencies,https://news.google.com/rss/articles/CBMiygFBVV95cUxPRXFkR0FPcHM3enFkNWY4cGZrRl9aTlBtamVydkFlYk9FY3lMdXdpN3JKdi01dktiTlotekQxWGh0ZmpialUteGRISEQ4SGFOcm1lYzBRVGtUdEVMdjlMbElqOVpFdUladl9DM1lNMERVQlNKZzlSN01VdlFvSTEzRmpjZFpCWS1naU8yN0hWQjNKOWZxZnpWb0xlWXA0Tm9kNElNemRnRUtzcVRXR0hQZklaNGllSnEwQmFjcks4WlIxN1RzLTBkLUpR?oc=5,,
+702653c4049f,702653c4049f,2026-11-30 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Mobile Security,Article,Claude projects are now in beta on Team and Enterprise plans,https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise,"Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom...","We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code.
+
+Send Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. New work builds on what the project already knows, so decisions you've made carry forward. You see what's finished and what needs you in one place.
+
+Claude projects work on the web and in the desktop and mobile apps, so you can steer any thread from your computer or phone.
+
+What changes for Team and Enterprise members
+
+Until now, projects were folders that grouped your chats with files and instructions, and you started each chat yourself. Now each new project has a main chat, called the coordinator, where you describe the work and Claude helps manage and guide it to completion by creating threads.
+
+You can follow progress in that chat or open any thread to direct the details. Every new thread gets a head start from the project's instructions, and cloud threads also draw on its memory, so they already know what you've decided and keep working after you close your laptop. Each new project opens from both the Chat and Code tabs and isn't shared with other members.
+
+Your existing projects are now called classic projects and keep working as they do today, so members can still create them and see both kinds in one list.
+
+Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom data retention can't upgrade at launch. An upgrade archives the original, which you can restore later, though work done in the new project doesn't move back to it.
+
+What you can do with a project
+
+A project fits any job you'd otherwise split across several chats. A few ways to use one:
+
+Get ready for a launch: ask Claude to prepare for a launch, and it builds the launch page, writes the support FAQ, and drafts the announcement email in separate threads.
+
+Find patterns in support tickets: upload a ticket export and ask for the 10 most common integration mistakes, and Claude writes them up in the project so later threads can build on them.
+
+Change every repository at once: ask Claude to bring every service up to a new lint config, and it runs a thread for each repository, each with its own pull request.
+
+Work through a migration: ask Claude to move an app off a deprecated library, and it splits the work into threads that follow the project's instructions, while new bugs go into the same conversation.
+
+What admins control
+
+Projects aren't available to some organizations, including those with the HIPAA-ready configuration, zero data retention (Claude Code included), customer-managed encryption keys, some custom data retention settings, or access through a third-party provider, such as Amazon Bedrock.
+
+As the Project coordinator setting rolls out, Owners can turn on projects in Organization settings > Projects (opens in new tab). For eligible Team organizations, projects start turning on by default December 9 unless an Owner selects Keep disabled. On Enterprise, projects stay off until an Owner turns them on.
+
+A project uses plan limits faster than a single chat does. Use is billed by where the project was created (as Cowork from the Chat tab or as Claude Code from the Code tab), and prices don't change on either plan. On Enterprise, project tags (in beta), like cost codes, can be added to new projects by the member who created them, with some limits, and projects upgraded after November 30 keep their tags.
+
+Getting started
+
+Once an Owner turns projects on (opens in new tab) for your organization, open Projects in the sidebar on the web or in the Claude desktop or mobile app, and select New project. The Projects documentation (opens in new tab) covers setup and limits."
 da43e298cab3,da43e298cab3,2026-11-28 13:28 UTC,"Attacks, Breaches & Threat Intel",Anthropic,Databreaches.net,Other/General,Article,Hong Kong’s Octopus cyberattack exposes data of nearly 30K customers and merchants,https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/,"Octopus said it detected a cyberattack on its systems on the morning of November 27,","Paul Parashchak reports: Hong Kong’s Octopus smart payment system suffered a cyberattack potentially affecting nearly 30,000 customers and merchants, following separate cybersecurity incidents involving consumer finance company Aeon Credit Service (Asia) and the Leisure and Cultural Services Department’s SmartPLAY app. Octopus said it detected a cyberattack on its systems on the morning of November 27,..."
 87ee98cc3181,87ee98cc3181,2026-11-26 14:36 UTC,"Attacks, Breaches & Threat Intel",Anthropic,Malwarebytes Labs,AI Security; File Security,Article,Anthropic built a honeypot to see if AI agents will break out,https://www.malwarebytes.com/blog/ai/2026/11/anthropic-built-a-honeypot-to-see-if-ai-agents-will-break-out,Each has either a misconfiguration or an easy-to-find vulnerability,".kadence-column492887_967d21-86 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column492887_967d21-86 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column492887_967d21-86 > .kt-inside-inner-col{flex-direction:column;}.kadence-column492887_967d21-86 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column492887_967d21-86 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column492887_967d21-86 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column492887_967d21-86{position:relative;}@media all and (max-width: 1024px){.kadence-column492887_967d21-86 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column492887_967d21-86 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
@@ -1760,6 +1849,7 @@ Claude Code runs in controlled environments, including Devspace, the firm’s co
 Code ships under the same discipline. Thousands of automated tests and approval gates check every change, and an automated gate returns a hard pass or halt that the pipeline enforces, so Claude can't sign off on its own work. People stay accountable for every production change.
 
 Over the past year, JPMorganChase’s use of Claude has grown from software engineering to cyber defense to tools for financial advisors, and what JPMorganChase asks of us is shaping what we build for other regulated institutions. Claude working inside the controls of one of the world’s largest financial institutions is what we are building toward."
+42c9c4966cc8,42c9c4966cc8,2026-11-06 08:00 UTC,General Security News,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,Can Anthropic's Cyber Supergroup Protect Critical Utilities?,https://news.google.com/rss/articles/CBMikwFBVV95cUxOeDFNQkw2bTBnb3lNZmlLR2UzQTBJSFdNVzhNZFlhMWZqSDcwVkFqdTNZQzhKUVNmQXlZM05Qd05zaC1sdkhzSFFYVW10aFdLaXlsTzJNLTdPOXlyVnBVMmdRZE4yejhlYk5ZYXlla2NackNvNzEtU29XOUQ3YW1xbWUxUWtPT3hNc093dEZxam5IMEU?oc=5,,
 ea2cca0738e3,ea2cca0738e3,2026-11-06 00:00 UTC,General Security News,Anthropic,Anthropic Frontier Red Team,AI Security,Article,Project EVE: Claude plays MMORPGs,https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs,"In EVE Online, the first of the two games, Claude played as a lone trader, instructed only to maximize profit, in a simulated rerun of an in-game market","This post shares research done as part of the Anthropic Fellows Program, April–July 2026.
 
 AI models may one day participate in real companies and markets, and several of our projects explored what that might look like. Claude has run a shop in our office, haggled on behalf of colleagues, and written code to fly a drone. In this project, we turned to a different setting: massively multiplayer online role-playing games (MMORPGs). MMORPGs are virtual worlds that in many ways reflect the complexity of the real world. They feature campaigns that coordinate many players, the acquisition and management of scarce resources, orienting and navigating through space, and trading in intricate in-game economies, all in a low-stakes environment. Doing all of this over weeks and months sits right at the edge of what frontier language models can currently do.
@@ -1887,7 +1977,6 @@ In EVE Frontier, Fable 5 had the same weaknesses in speed and spatial reasoning 
 Agents told to sabotage their team were hard to detect from the team's messages alone, especially when unreliable scaffolds gave them cover. In earlier work, we found that agents have trouble judging whom to trust, and in particular that they can overlook a lone dissenter who is right.
 
 Real multi-agent systems often share what made sabotage easy to hide here: many actors with different goals, limited visibility, unreliable tools, and genuine mistakes. Human organizations handle the problem of bad actors with audit trails, reputations, and separation of duties, and teams of agents will probably need something similar."
-9d968ba0f362,9d968ba0f362,2026-11-05 22:04 UTC,General Security News,Anthropic,Google News: PwC,AI Security,Article,How Advanced AI models like Mythos will reshape cyber risk,https://news.google.com/rss/articles/CBMieEFVX3lxTE5Xel9Eb1pGVmtidHZSQXBDbE4xQnNkR2tvTE1aYnZKVDNVT2lPd210YndiRTg3TFlXcFhNRlFnZXZqeEd4R0JkbWdRcGVGWnNtRXRhYVh1NG5tZHdSLUUwS3ppaFJCNzJGbmh6all2UG9sTVYwSGlNYw?oc=5,,
 4c78784c310f,4c78784c310f,2026-11-05 21:30 UTC,General Security News,Anthropic,CyberWire Daily,AI Security; Data Security Posture Management; Mobile Security; Vulnerability Management,Podcast,"Claude, you've got company.",https://www.thecyberwire.com/podcasts/daily-podcast/2672/notes,"The vulnerability could theoretically enable extortion or interfere with malware detection, although no exploitation has been observed. The attacks, attributed to Chinese threat actor Red Heron, were initially believed to exploit a different Zyxel vulnerability.","Claude Dispatch opens the door to hijacking. Residential proxies turn up on White House networks. Asian airlines suffer a wave of data breaches. Cisco and WatchGuard roll out critical patches. GhostMap traps Android phones in endless reboot loops. Hackers exploit a Zyxel zero-day to compromise nearly a thousand devices. Ukraine's scam call center crackdown ensnares senior security officials. AI-powered scammers prey on owners of missing pets. A former U.S. government IT worker admits to spying for Ethiopia. Our guest is Rebecca Krauthamer, CEO and co-founder of QuSecure, with insights on the NIST PQC roadmap. Voters pull the plug on data centers.
 
 Today is Thursday November 5th 2026. I’m Dave Bittner. And this is your CyberWire Intel Briefing.

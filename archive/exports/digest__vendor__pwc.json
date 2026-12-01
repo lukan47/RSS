@@ -1,57 +1,9 @@
 {
   "vendor": "PwC",
-  "generated": "2026-12-01 02:58 PHT",
-  "timestamp": "2026-11-30T19:01:58.327305+00:00",
-  "article_count": 23,
+  "generated": "2026-12-01 12:38 PHT",
+  "timestamp": "2026-12-01T04:43:16.621486+00:00",
+  "article_count": 24,
   "articles": [
-    {
-      "id": "5b37d8c5a8a7",
-      "story": "5b37d8c5a8a7",
-      "podcast": false,
-      "date": "2026-11-30T08:35:17+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "In order to ensure that corporate money is properly managed, a fund check that was only conducted at..",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfc05rbnRHdXkwWTJROURZU0p5b0pBRDRDOUxkLU9rV19Fa1JSX0RkNzE5V19IMmtEbWhiaExZMGIteTJnbzJGN28tLXRWRjg?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "98253836d026",
-      "story": "f22572d1945b",
-      "podcast": false,
-      "date": "2026-11-29T07:51:06+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "2027 Africa Digital Trust Insights",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHl4RjRvZ1RIa3BFLWlHZkFYNFhoVUNtSEo2Slp4ZGtfUXN1SUdQRzVVNEZLY21aYXlCR2I1TldPdFNQUUp0NGZsV2Jnc0NSRG52b2dvTEo5cGk2am0waGNzcWhPUEJCcHZwNVJZTUNoVXhXMDRDVnB2N0tJMjJoeEt4VQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "1bbeed3349f1",
-      "story": "1bbeed3349f1",
-      "podcast": false,
-      "date": "2026-11-28T18:21:56+00:00",
-      "category": "Product & Roadmap",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "UK Cyber Insurance Market Expands as Competition and Systemic Risks Grow",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3ZhWVhCSzZUUktfTkxobkpFSGdjX0poUHRrbHNUbWcxNWp6MU1oakJjQVdMZ2oxeVlaU3hneWs4OUZ6Mk00c0N0LWtKQWF6NmpHbEpGdy1UeVlpVnV3UzFfdndBdWk2R1p6U3NFeVI2aFJoZllLNFNEbVpnVlc3bjU3azA?oc=5",
-      "context": "",
-      "modules": [
-        "Cyber Risk Quantification"
-      ],
-      "full_text": ""
-    },
     {
       "id": "f81e924c5ae2",
       "story": "f81e924c5ae2",
@@ -78,6 +30,22 @@
       "source": "Google News: PwC",
       "title": "2027 Africa Digital Insights Survey",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3YwTjIxUjZtcDV6dzE2T0wtcVlaMU43bEF1d0cwSzZjRUg5Zi13dzRPeFFiSEpHWW1mUzc4VWwwZF9BemdTT1NkWEgwcXBKa3dsczFpUU5Xdng3aXoxUEtiUmRhdnl0M2gzanJSZmJIaV8xclgxSTNyWW9XZUZXMmhNMXU3V2Fx?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "aedaa17bfb93",
+      "story": "aedaa17bfb93",
+      "podcast": false,
+      "date": "2026-11-25T20:42:25+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Retailers face rising AI cyberattack threat ahead of Black Friday, many uninsured",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQXpGTVZodUxhM09Jb0ZEQ1JXcmt0VkoxUndncmc3cXhoSWNmWlduNlJmRlA3VzhuRktZT2F6ZjJoTGZ5eVZEa01xZ3A2OHBaVjA4dDJkUTR4TkNNUnc5ay1XazlBcHAzSkVuQVpEVGtsMGlPVlNzLVM0X3F3WnJMZklqMTJnMWszSkxBMEZRLWx5cXgyRE9aSEJtSDlELWRCVjByTGhqT0hPQ200Ui03TUJfaGd1NXRjLUVVM21ObUlSSWd0bEktdmtua0VMWlpoRHFadg?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -117,6 +85,22 @@
       "full_text": ""
     },
     {
+      "id": "4633565b9819",
+      "story": "4633565b9819",
+      "podcast": false,
+      "date": "2026-11-20T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "AI could open wallets where ERP upgrade pitches can't, says PwC",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYTA3c2dkbWw2bXZVZnZibE52TU5hTnZZekp6U0FBUkduZHctWVVPLW9yWWxjajJrc0ZrSUVDbkZBYlZVMm9LNnhFd1B1dXU3UGlnbjFlMnE3UkFfYVNUMk82dTJINGlPRVBUT1NDcWR6MDZsdW90WUZfcExWUUdNdERudnFWTUdtdVp2b1kxZkNYLVlkbkxYX3ltdEl4b19oNUtnOWR1LWgyYW5Rc3pQSjJ5Y0d5TWtQUkE?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "8778e047911d",
       "story": "8778e047911d",
       "podcast": false,
@@ -133,6 +117,22 @@
       "full_text": ""
     },
     {
+      "id": "e9bd4f0eb3a2",
+      "story": "e9bd4f0eb3a2",
+      "podcast": false,
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "PwC invests 100M+ to train 85,000 employees for AI",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXhoUS16N1FHWjdSdUd3N1hLdzgtS0hPWEZSSEpBc1Fqb0xRbW5FN3cxTFMybmUzZXF5WUtfa0p1bWhvQm9ieVI2QkhhbWQ0Mkx5N0JZcnNiU19Gb2NacWdPTWxpZERjNWVBbmZSSFF1a0IxX0xpQTJuV1RmVDJKZ0JvTjVfN0U0?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "85d9d8327177",
       "story": "85d9d8327177",
       "podcast": false,
@@ -142,22 +142,6 @@
       "source": "Google News: PwC",
       "title": "AI is accelerating arrival of Q-Day",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXp0dEZlLUdjb0oxZjFsbGd4VmdOYWlIVkQ5R1dCR1hvNklQTUxJZ0FvT2NYV3AzZ1g3QzhVZ2VINTREd1ZiZURqSkJMQU9GTGd0MHRJd1JUZWMzb2ZWUTY5bW9CalF5cEFfbkZyVVpTa0ZaQzdJSGRPZnNZMlh2WGNxbEMtSjJXaVd6dVRTZ2xQNDc3SFFRVkN4WVBJZnd0cnRzNktpNDZpM3lwc0E?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "713ae81f9602",
-      "story": "713ae81f9602",
-      "podcast": false,
-      "date": "2026-11-19T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Middle East organisations ramp up cyber investment, but resilience gap persists, finds PwC Middle East",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRjlFSkEtTnFpV2hkNFFiaFlqSE84cHNkNWVDejRqQVpVdWhEWGZmemxnT0pBZlhKZkZNbkZ2UW5WWlkyOTdHZ3ZObjhwM0NIVEJ5UVhTR2I4Wk9Qb3owRDNSNlN5YkdVVXJLeVNYd0pRUFBLdlN4S2R6cENBWE4xek9RODd4b1pmRzh3LVNtZHhNMFBKVzFCTGgxUXc0VVNqUXlQeHlzanlBOGdZZjk4eU55RXdqanVYMUhHZUNYU1pfMUtvVzJ6ZmFFSjhkYmVvR0tDaTRwRWlTWWI2ci1iN3ZMNWhpcVdsN0owT1NGSllmLU5MT0hR?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -213,18 +197,18 @@
       "full_text": ""
     },
     {
-      "id": "1e7d7b951849",
-      "story": "1e7d7b951849",
+      "id": "c4672f6516b2",
+      "story": "c4672f6516b2",
       "podcast": false,
-      "date": "2026-11-12T08:00:00+00:00",
+      "date": "2026-11-11T00:02:03+00:00",
       "category": "General Security News",
       "vendor": "PwC",
       "source": "Google News: PwC",
-      "title": "The AI Security Control Plane video",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWTZ1eWtBcEZTbzJVbWg5ODk4LW9Bb3hZVU94NkxYOWxIX0pfaHVoRFhpTnlaTlZqUl9FT2RYU1VIX2hGRHNFR1JucENLdkxIakU5aGRiZ01zTGh5WUJXNGpfTEFvVF9neXpRb2pBS3p3S2RCRXZZVlc4NFBSam1CRjV5X0k3NWRucE5QRFo5MHQ4czlQWlE?oc=5",
+      "title": "Sustainability Reporting",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51dGFaV3c0dGZGV0pNTkpXaW9ncGRuRS1xY2FlTHpEQnBhUktySGpMTWFnME8xWnVhRVJMeUlUbEVGb0paY2l0WGZTZXFpM3hrV0w1MElEUFpUTFhvT3RuTW93UGE3dHVDZnBIdldRclFiV1ZacTZqMk5KOA?oc=5",
       "context": "",
       "modules": [
-        "AI Security"
+        "N/A"
       ],
       "full_text": ""
     },
@@ -261,6 +245,22 @@
       "full_text": ""
     },
     {
+      "id": "366fe6df87e5",
+      "story": "366fe6df87e5",
+      "podcast": false,
+      "date": "2026-11-10T08:00:00+00:00",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Study reveals half of Global companies are Vulnerable to AI Cyber Attacks",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeWVVT3JjVkVRMUdnR2FLamN3RVJQRG4xVU5aaTVUdGhVTVRZRzNRS3ZNS21FZ3NzYnJ2QVl3cUNqSFBtRFd6Z0FWeURQR1h2Y0d1dFJNMFplelRXYnpnNEt4Si16UFBSQTRZR3NtR0poVThHTHpkYmxYWXB2ekItU08wVmJleTJObjF2Vmtic0Vxa0tLXzhQZV9BZ0pLWlV0ZjN2RXZ5T3BFaDRUS0tJV2czSQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "fe5bab8207d6",
       "story": "947472fde639",
       "podcast": false,
@@ -273,22 +273,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "0694e8b8e33c",
-      "story": "0694e8b8e33c",
-      "podcast": false,
-      "date": "2026-11-09T08:00:00+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Dems point to CISA staffing, AI security and other cyber priorities",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDFkYlA4eFcxR1V3SnNXWEY3YnNEMDlRb0NZWGdTVENVYnNIcExzYTNFSmlkcnBxeUJQb3RObnVBcTJacEpMSVY3dmp4OHhlSGVCOVktcmF1ckNCUGFqNmQ5SWJXeDJxUm0zLU92TEhvU3J2azdXdzN5bGFWYlVHelFWemdPaE1xQkN2c0NoMjZwU1JmbG9hZ3d1Rm14bUk2ZHllQkVGcjRpTHQ4d0x6U3A4U0lfaHVrdHRiUQ?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
       ],
       "full_text": ""
     },
@@ -309,6 +293,22 @@
       "full_text": ""
     },
     {
+      "id": "590fa327f3c3",
+      "story": "590fa327f3c3",
+      "podcast": false,
+      "date": "2026-11-06T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Oil and gas CFOs: Separate IT gaps from strategic tech investment",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQajRtY1RteHZFQkZCMkFMeXZDUjh3ak9ra3dGeWY4QmNFMEFhT1d4My00MS11UzNDODdwTlFSd1Q2R2JvenM2QjhJYWY3enFIdlVNWkhRaHRNNHlKb0NTVW5xaGUzclZ4T2U4MmZaYmlLN1RJSXlXNzRIMTFVelg1bkJXdzBTOFZfamF0bVZFQmRlS3kzT04tUjJWOHVidw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "b9205073cd7b",
       "story": "b9205073cd7b",
       "podcast": false,
@@ -318,6 +318,22 @@
       "source": "Google News: Accenture",
       "title": "PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "6a4eb5cbae29",
+      "story": "6a4eb5cbae29",
+      "podcast": false,
+      "date": "2026-11-05T08:00:00+00:00",
+      "category": "Policy, Legal & Compliance",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "DHS to face aggressive investigations, oversight in next Congress",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWpacWlyQUx5dWpNekhJSTQwaGRjajVNa1d6TFFXT2wxWWlnMm5lVDBYRFNHSVVkSVlyaVhTekljWEItRll3SDdBNkh0dWZkUkdlSk5rX280V3dFVGZka3lETXRmdkFMTHNSQ0Q5bENQRFBDVEdieWlXdm5xZFN4QUVGc3JuaDdjY3BhWVFVTGxpNmxmSk5iaEZYX3FuRzhMNjdyMmhTLUYyLUo4cHhNeEgzRQ?oc=5",
       "context": "",
       "modules": [
         "N/A"

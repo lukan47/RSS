@@ -1,8 +1,8 @@
 {
   "vendor": "Deloitte",
-  "generated": "2026-12-01 02:58 PHT",
-  "timestamp": "2026-11-30T19:01:58.160869+00:00",
-  "article_count": 15,
+  "generated": "2026-12-01 12:38 PHT",
+  "timestamp": "2026-12-01T04:43:16.367667+00:00",
+  "article_count": 16,
   "articles": [
     {
       "id": "2a1644cadbc5",
@@ -14,22 +14,6 @@
       "source": "Google News: Deloitte",
       "title": "Rethinking state IT: How enterprise capabilities can help agencies deliver on mission",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDRZbGlWbVFlZVdBMUhPNzU2NWxpYXMwdWpRWXZIcW9jckVTT1dBd19GSmxGLUdoRy1PaDl5V2pqRXR6NEh4ZjFTbnJldTJoX2NyUFJXVkQ3WHVPQUpJeG5oTkdhOXM3Q1c4QnFuNkR3Ny1sMjNVdTFidXI5RWhMeU53Sk10emdFNmo1bmJDcHgyN0lvMWQwN19LSGRobWlVQ3dEX09jaVZkZ2M2TWc0TU1Rc2FHWVNGc2VXdQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "721906b70399",
-      "story": "721906b70399",
-      "podcast": false,
-      "date": "2026-11-23T19:32:37+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "The Container Store Recovers From Cybersecurity Breach",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaHNDeExrQ1NVTFRWdWFHbG81R1hTVnZUUjlXMDhCSHlMbmtlUzdfdktVbV9JWFlHcUNZX21JX1g5U2Y5QTlmYjk4SVNrUjMtN1ZkZ0xBX1pUREp5SHhFR29NMzJvc2E5Y2hLWldNSDVDRndaSTJHWDVYVWN6VnlzQi0wV0lGaVh5ZFFxZkhDMzJ3enAtd1N1S1NGWFhTVndPV2c?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -197,15 +181,15 @@
       "full_text": ""
     },
     {
-      "id": "535571e9befd",
-      "story": "535571e9befd",
+      "id": "8f7136e563e9",
+      "story": "8f7136e563e9",
       "podcast": false,
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "General Security News",
+      "date": "2026-11-04T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
-      "title": "Deloitte Forms US Oracle Business Group to Power End-to-End Enterprise Transformation",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZHlnVElEZ0FoT0N5VTR1NThmazJ4YzlSSUJYLVhNTGpzVXJGY0tQZGM1cUZYSGZOSS1ySy1VSklSRU1IdkdxVG1FUzdpc1E3QlM4eTNKM2pwZW9pSmJXaE52bm1Oel92b1JTaU12NFM4WTQ1aGd4UVQ0S0FYVmRqOGFUakF2OHFQeUhxVG1ZcFFwTFpUWHZOYnEwQlZKdw?oc=5",
+      "title": "Top 10: Incident Response Companies",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uSEwxbTRFcHB2aE1MTFJjdVlxTGZkUVUzTTEzOWlGY3lGZkVxMTZNRmVqWWY1YzQza3dPb3paWlpOdUpYMlhSMjRhbEdWQUZBQnNubTFfXzRONG5Ba2pmSllzYjV0M2NlbFVPV3pnYTk3cEpN?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -229,6 +213,22 @@
       "full_text": ""
     },
     {
+      "id": "535571e9befd",
+      "story": "535571e9befd",
+      "podcast": false,
+      "date": "2026-11-03T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Deloitte Forms US Oracle Business Group to Power End-to-End Enterprise Transformation",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZHlnVElEZ0FoT0N5VTR1NThmazJ4YzlSSUJYLVhNTGpzVXJGY0tQZGM1cUZYSGZOSS1ySy1VSklSRU1IdkdxVG1FUzdpc1E3QlM4eTNKM2pwZW9pSmJXaE52bm1Oel92b1JTaU12NFM4WTQ1aGd4UVQ0S0FYVmRqOGFUakF2OHFQeUhxVG1ZcFFwTFpUWHZOYnEwQlZKdw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "3990952feccd",
       "story": "3990952feccd",
       "podcast": false,
@@ -238,6 +238,22 @@
       "source": "Google News: Deloitte",
       "title": "Deloitte Unifies Oracle (NYSE: ORCL) Capabilities Under Single Business Group As AI Adoption Accelerates",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0w5Zkh5cEx6T3p2M09FVkRRQmFGVWpXUHpROGc0N2s1dWFWbHNHaVh5ZmNnYXZueEVqc1hRZ0RZckczZ3BLSmotNlZqam1uSEhSV0U4SFh6eExrSm1UcUFVZjFoNVVxZmd6VUtQbm1FT1ZpbXBjYnRzZTFONXRpbnpVZDRFSU9aaXBNSkM2NlFDenhHVFFIYmFJcnVwREttWE1UQXp0OGZrOGFZa2pwQ3dBNjJxY1hLOUVUY3lTaUxNTFExRUZKeDF1MFZwV2FIalF1aHdrd0ZvaDQ5eEt3MmdHNUo?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "c0739be40a54",
+      "story": "c0739be40a54",
+      "podcast": false,
+      "date": "2026-11-03T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "AKAM to Report Q3 Earnings: Time to Buy, Hold or Sell the Stock?",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTFlMdkxpb2VTb0VyTHVrRnAybWMzUDZfWmFPcExhWGw5ak0tTWZjclZDdEQwc1kwUnhad1hWNmFtUXBhYUN3ZG1hTmhMYWxnV1M4dDBzYl9OX20tcXdkMFpURkpCQzNmTWtlbm5pTnBJbTBDX3pQaE14LUJiM0VzeU0yRTBndmlaZTJ3aFJxRWJVcEZJNndBVWRhaUU0WGNZR19XdzZScUtOck1HbnFLRlpMa014V01M?oc=5",
       "context": "",
       "modules": [
         "N/A"

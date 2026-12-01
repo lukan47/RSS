@@ -1,119 +1,22 @@
 {
   "vendor": "Trellix",
-  "generated": "2026-12-01 02:58 PHT",
-  "timestamp": "2026-11-30T19:01:58.415652+00:00",
-  "article_count": 20,
+  "generated": "2026-12-01 12:38 PHT",
+  "timestamp": "2026-12-01T04:43:16.738928+00:00",
+  "article_count": 8,
   "articles": [
     {
-      "id": "6b3f42f31b67",
-      "story": "6b3f42f31b67",
+      "id": "b73aa5652db6",
+      "story": "b73aa5652db6",
       "podcast": false,
-      "date": "2026-11-30T14:42:21+00:00",
-      "category": "General Security News",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "AI agents pose a risk to internal systems. Can the government help?",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mWFpWczJKek1Jd0FuRjE3VFE3eExXV2J4bG5NLVVCTTZtR2s5MHo0RlNWelNidzktRkFlZFp4V0ZrWnBBTV9SWmZyc0c5azI2UUtNb2w1WDN3ZnJnb2NCeWVzUEllOXZPV1pZZA?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "d7e90e88b0af",
-      "story": "d7e90e88b0af",
-      "podcast": false,
-      "date": "2026-11-30T04:37:46+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Malware Amy: Is It a Virus? What We Found",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UVnd0MDJKOFVzaXdzUVFSRTZkOXFoTnhiOEZDeDNZU3JwdjQ2c284LXJEdzZpR0F3VTgwNlNHVVcySlBNSHF3ZHNxT19DV1p3QVNVSjVpVVVIbDZ6akE?oc=5",
-      "context": "",
-      "modules": [
-        "Endpoint Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "95bdaa8308d6",
-      "story": "95bdaa8308d6",
-      "podcast": false,
-      "date": "2026-11-29T02:02:22+00:00",
-      "category": "General Security News",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Ariel Maislos - Co-founder and Former CEO, Pudding Media",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yT2xSTmI2WGFZaVo1NTM4NW16MGJCWDFfbmpuQ1J0VDl5a2EwMWZKMFBfLUhYZlBaVEcwWFRUZWV3T0ZjYVNuSw?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "709301307594",
-      "story": "709301307594",
-      "podcast": false,
-      "date": "2026-11-27T12:42:55+00:00",
-      "category": "General Security News",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "BEL Recruitment 2026 : Apply for 17 vacancies",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbUtlaFAzd0lFTWpwYTNtOXdjcGI5b3VZTmdTQ2hqandiX0Y4dGxxNE5CLXZNZHN3QUNQdWdHSVlzend5eWVvUlRYWkg5WGJYekxfQlpNOTM1YkZDR1dSVkVwZE00aklKT245MDFhLUpBTlNZWWNtZFdMbW5jRTE3Z2pUQnnSAZoBQVVfeXFMTkJyYS1RaV9lNHQ5dzZpdTBrTEd1N2ZsMmxzRGNuSEVvdGg1MGRpckhDRVNBWlQ4b0Z5a1phSFJKVXpuM0llOFlKX1RLNUFvVzcta1ppajlNZy00cjk1Z1dKcG1kT0QzYzVtM2staGpRbHlnNkU0MElnb21oa3EyTXhVbktvbFdBM2Rsc1hzc0RkVFZTWU9ST0tlZw?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "5ce3eb07f0e3",
-      "story": "5ce3eb07f0e3",
-      "podcast": false,
-      "date": "2026-11-23T22:58:16+00:00",
+      "date": "2026-11-30T18:49:02+00:00",
       "category": "Business & Industry News",
       "vendor": "Trellix",
       "source": "Google News: Trellix",
-      "title": "Fortra Bought a Cybersecurity Arsenal. Now It Has to Make the Pieces Talk.",
-      "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE42eFI3UHhzVzJsalhsOHk0MUZNMkthRlQzb2N2MjJwdjNHNEdac2cxa2YxaUxDendGYmd3em84dw?oc=5",
+      "title": "Trellix Deepens Cyber Intelligence Partnership with Europol's European Cybercrime Centre",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWxibHFnamxtNDk2RndDVHBxNmpZQ0tMWjg0OVdEWWZRRzBsLVg1NzJzTll5M2tPMTlJS1VqdGRCMDNiU1JYdlNDMmxoMTdoX3VYQzBQR2Vqdjd6T0pvRmRneXAtc1RSdFpabktMNzdPanFJeWpmTDQ5c210MTNrelZFbEdCbEpPT09TalFrNENmRFE3LUlxSjYyd1ZneWJTbHBxbHJLUEhqekpvVWhFLUx2aGRKRGFfOXpCU25hWlRwbzhYZk5GMXVsN1k?oc=5",
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "4cca3049d084",
-      "story": "4cca3049d084",
-      "podcast": false,
-      "date": "2026-11-19T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5",
-      "context": "",
-      "modules": [
-        "Endpoint Security",
-        "Threat Intelligence"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "6fdbbde7182f",
-      "story": "6fdbbde7182f",
-      "podcast": false,
-      "date": "2026-11-18T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5",
-      "context": "",
-      "modules": [
-        "Email and Collaboration Security"
       ],
       "full_text": ""
     },
@@ -130,38 +33,6 @@
       "context": "",
       "modules": [
         "Email and Collaboration Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "282a8145895a",
-      "story": "a3d815e35bcf",
-      "podcast": false,
-      "date": "2026-11-17T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "SECURITY ALERT: PHP Critical RCE Vulnerabilities (CVE-2026-109618 and CVE-2026-109619) - PHP2Shell",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmMjJpNVJUVXZNOHpjUGVKSkdUT0drTE52TGdlNmRsUzBoVU5zQlpTT3RSbllaMThCcGpNQkV2Q3hxc1RGYUdkT0pXZE1mNTRHUC03YkVWbHMyRlhSNzdSVmpUWXVUdWs?oc=5",
-      "context": "",
-      "modules": [
-        "Vulnerability Management"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "d4f467e63f9f",
-      "story": "d4f467e63f9f",
-      "podcast": false,
-      "date": "2026-11-17T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Microsoft Makes Windows More Secure With New Kernel Protection and Faster Updates",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSDcxNzBheC14Y01mOFE2dzZsRDRGT3JMX2xmb2QxczRhOG8yck0xSWt2SkR0WUZiYjlIZk9pSnEyZzhUNUdJWU5aT3lVWFVhRC1BT3J4Z3M0MWJmVkxqdUFjZ1lwN3lrSXVZWXVUV2F4WTFKVWloUXdqa3NKVFhIVHNxcWl2TzE5blpxaEdjdl9QN2JMY3F0QzdXYVlvYlZ2WWl0bWtlUm9DN09I?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
       ],
       "full_text": ""
     },
@@ -198,38 +69,6 @@
       "full_text": ""
     },
     {
-      "id": "8780dbfe2978",
-      "story": "8780dbfe2978",
-      "podcast": false,
-      "date": "2026-11-09T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Vanderbilt cybersecurity incident impacting campus devices and systems",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iU2Z0SHZwUHVWMXp4dkt0YVJubTk0WE93WnJNQzRkLVBjWERaRXRyN0lqTUVoSUZvNkNSbFFNOTlPamlBbEQxU05wc2NnYUl5QlZ4NXRWTHlSUTZPQ2Y2czRfWDZ3QTcyTHA2XzhWMEw?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "d547430f0e88",
-      "story": "d547430f0e88",
-      "podcast": false,
-      "date": "2026-11-09T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Ajay Gulati - ZeroStack Co-founder; CEO, Kitecyber",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE04RTh3ZVhRMGI3bV9sclVCV1ZMZHRySGI0V3RZQk43TUhKQ1ZVYVRLRmpkTXV1MzRZME1ZZVVJVkpiUWFJcVE?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "2b36fc959dca",
       "story": "2b36fc959dca",
       "podcast": false,
@@ -239,22 +78,6 @@
       "source": "Google News: Trellix",
       "title": "When AI Becomes the Insider Threat: The New Cyber Challenge Facing Organizations",
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVXl1WG45TVlfUFZDdjRrX2cxVGZMZVk1cW9ic1ZYeGJDNWg1Y3BPN1pUOXNKaUhWMEZwR0VwamVfQk5ubHcwNVNQREhodGt6MkpHOGNQTnJza3VBMWRRYVRlZnJjQi1YZzcxQXZaQ3VBMjJhWFpsLXFIeDh6YVJFQ3J6OFNuY2NJMjdiLWxZeG8wUlRWY1JlYV9aNmxhVkVaT2JnajJrWEpaRUw4a1A2cHdadU1udjFlaUlxVW5DUjRiU2NTWjZydVZnbEVUdU0weWdxaWN0aGNvazRGX1RiMUZ2U2prSW05V3hWSjR2ejRGT2l6bHFmSU53b3BxYllJSGVfcjYxV3BxMFUzLXE0TTln?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "7b93b7448674",
-      "story": "7b93b7448674",
-      "podcast": false,
-      "date": "2026-11-06T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Trellix Helix Logs: How to Export and Analyze",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90NXRQSjdfUkNFV0E2YWxLdDY3X0Jxa21EOHBXSnVJNGtvRk9QUThDTGRrbzlmRktOSThEZEJFMWxnRUR2b3NjLWUyMDBIT0gtdUhiUTZJam1ia2xnQVZWdWY3REk2cGROMTIw?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -303,22 +126,6 @@
       "source": "Google News: Trellix",
       "title": "Your SOC's AI Can Act on Its Own. But Can It Tell You Why?",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOS1FWVVwdlRWUE1LUlgycW9sUl81dTJIVlo1cUlnUmVfV05nWEM3eXJUR0lEWmVXbmNoWlpqZHpKNnlBWTZlazg0RUkweEZuVElsUHFYTzBfeVZKaU1mS2pYMGhPSGhBSFNrcExRalMzN21vUXgzSmtrU083ejJoTGVseTNudkhjYzBDQm1mVXk4Z3RyQjhiNEF6cHJyVEZiSzdqOHR3?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "f36fa9c7d604",
-      "story": "f36fa9c7d604",
-      "podcast": false,
-      "date": "2026-11-02T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "TrapX Security - Enterprise Cyber Deception Software",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pRTczWkRBalBnUVA4ZFFJamtIcGl3amN2cHlCcld0dkVuQTIxdnVFeG9kTHZkUktoTzlSUW9oRlAtakxQeVlNbGtR?oc=5",
       "context": "",
       "modules": [
         "N/A"

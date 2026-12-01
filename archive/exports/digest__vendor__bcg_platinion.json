@@ -1,9 +1,25 @@
 {
   "vendor": "BCG Platinion",
-  "generated": "2026-12-01 02:58 PHT",
-  "timestamp": "2026-11-30T19:01:58.058387+00:00",
-  "article_count": 3,
+  "generated": "2026-12-01 12:38 PHT",
+  "timestamp": "2026-12-01T04:43:16.212310+00:00",
+  "article_count": 4,
   "articles": [
+    {
+      "id": "013689499070",
+      "story": "013689499070",
+      "podcast": false,
+      "date": "2026-11-26T06:18:29+00:00",
+      "category": "General Security News",
+      "vendor": "BCG Platinion",
+      "source": "Google News: BCG Platinion",
+      "title": "Data centres: a look inside Microsoft\u2019s facility in Settala",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORWpyTFk0YU9WM01TTFJNMnhWeVUtNVhrRlR3bzVXQlE2RTVyMkw0S1Y5ODF1Q0FFUHN3YmEtcV9HN1hHaTgwd1lSdFUzWUtyNVpTeHMxa0h5NExjZDhVTV9UU1JNMmtIY1JKRVB1cjJPbVpyaDRTTk5CMnJBX0cteWdJVGR3S0JrZ3ozT0l5NGV0QjZkU3puR1lla3RnT2ZlNUE?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "8c7484e61b98",
       "story": "8c7484e61b98",
