@@ -1,4 +1,261 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+35b89351ebe0,35b89351ebe0,2026-12-02 12:08 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Malwarebytes Labs,AI Security; Network Security,Article,Comet users say their private searches went to Perplexity anyway,https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway,"Malwarebytes Privacy VPN encrypts your connection and never logs what you do, so the next story you read doesn’t have to feel personal",".kadence-column494163_108a13-3d > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column494163_108a13-3d > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column494163_108a13-3d > .kt-inside-inner-col{flex-direction:column;}.kadence-column494163_108a13-3d > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column494163_108a13-3d > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column494163_108a13-3d > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column494163_108a13-3d{position:relative;}@media all and (max-width: 1024px){.kadence-column494163_108a13-3d > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column494163_108a13-3d > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
+
+In this article
+
+Comet sent browsing data with history access off, a lawsuit claims
+
+Full web addresses can reveal sensitive searches
+
+It’s best to use another browser for private browsing and banking
+
+Turning off tracking settings should mean that what happens in the browser stays there. Two users of Comet, the Chromium-based browser from AI company Perplexity, say it didn’t. They’re suing the company, alleging that it continued to send Perplexity their browsing data even after they turned off the setting.
+
+Perplexity ships a bundle of its own extensions into Comet that communicate with the company’s servers. The extensions are supposed to support its AI Assistant, says the lawsuit, filed by California residents Sean Libiran and Megan Martin in San Francisco federal court.
+
+The AI Assistant offers prompts such as “Summarize this page” and lets users ask questions about the site they’re visiting.
+
+The extensions shouldn’t need to send anything to Perplexity until users ask the AI Assistant for help, the suit says. IIt alleges that they begin sending information as soon as the browser opens without the user doing anything at all. That includes full web addresses, which can contain the terms you searched for, along with unique IDs that can link activity to both you and your device.
+
+Perplexity provided a toggle that controlled whether Comet could “access your browser history, navigate the web, and interact with sites,” according to the complaint, which calls it the Browsing History Access Setting.
+
+Turning the setting off didn’t stop Comet from sending full web addresses, even when users never opened the AI Assistant, the compaint says:
+
+“That is worse than offering no privacy control at all. The users the BHAS deceived are the ones who deliberately sought to keep their browsing private.”
+
+One plaintiff used Comet to access their online bank account, search for medical conditions, and visit adult sites, said the suit. The other searched for medical information and legal strategies around child custody. Both had turned off history access and neither had opened the AI Assistant at all during their browsing sessions, according to the complaint. Nevertheless, the browser vacuumed up the addresses of the web sites they visited, along with any search terms in those addresses.
+
+The claims made aren’t new. In October 2025, Shivan Kaul Sahib, VP of privacy and security at rival browser company Brave, inspected Comet’s network traffic to see what it was sending to Perplexity. He said:
+
+“Perplexity Comet leaks your entire browsing history to their servers, and there’s no way to turn it off.”
+
+The proposed class action seeks to represent US Comet users who turned off history access and then browsed without opening the AI Assistant. It alleges violations of the federal Electronic Communications Privacy Act and several California privacy laws. The plaintiffs are seeking $5,000 per alleged violation of the California Invasion of Privacy Act on behalf of the proposed California subclass. Perplexity did not immediately respond to Reuters’ request for comment.
+
+Other companies have faced lawsuits over what they collect after users turn off privacy settings. In September 2025, a court demanded that Google pay $425.7 million for collecting mobile app activity from millions of users who switched off an activity tracking setting. Google is appealing the ruling.
+
+What Comet users can do
+
+If you used Comet in the US after turning off browsing history access and without opening the AI Assistant, you could be covered if the court certifies the class as proposed.
+
+If you use Comet, use a different browser for online banking, medical searches, or anything else you’d prefer to keep private, even if you’ve already turned off history access.
+
+Browse like no one’s watching.
+
+Malwarebytes Privacy VPN encrypts your connection and never logs what you do, so the next story you read doesn’t have to feel personal. Try it free →"
+bb0afd0e8b64,bb0afd0e8b64,2026-12-02 10:07 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Security Affairs,Identity Security Posture Management; AI Security; Mobile Security,Article,Ghana ‘s Central Bank Rations Cash as “Agent Swarm” Attacks Hit Banks,https://securityaffairs.com/204511/security/ghanas-central-bank-rations-cash-as-agent-swarm-attacks-hit-banks.html,Ghana limited bank and mobile money withdrawals after cyberattacks,"Ghana limited bank and mobile money withdrawals after cyberattacks. Officials suspect “agent swarm” attacks using many AI agents.
+
+Ghana ‘s central bank has temporarily limited how much customers can withdraw from banks and mobile money wallets. It acted after cyberattacks on financial service providers disrupted digital payments, BBC News reports, leaving many customers unable to reach their accounts.
+
+“Ghana’s central bank has temporarily limited how much money customers can withdraw from banks, as well as mobile money wallets, following cyber-attacks targeting financial service providers over the weekend.” BBC states. “The bank said no customers’ money had been tampered with, and banks were closely monitoring all transactions.”
+
+Secondary reports date the disruption to Friday, November 27, and the Bank of Ghana’s directive to November 29. They name Access Bank, GCB Bank, First Atlantic Bank and Fidelity Bank among the affected lenders. The central bank hasn’t published the amounts of the emergency limits.
+
+The directive also introduces daily and monthly limits for mobile money agents, who allow customers to withdraw cash. Customers who need to transfer amounts above these limits must visit a bank branch and complete identity checks. Banks have also been asked to extend their opening hours.
+
+People who cannot use mobile apps, instant transfers or the GhQR payment system can still access their money through ATMs, USSD phone codes, GhanaPay, bank branches and authorized mobile money agents.
+
+The central bank pointed out that no customer funds have been affected and that banks are closely monitoring transactions. The financial institution has ordered financial institutions to use smart fraud detection systems that can identify and immediately block suspicious payments. According to one report, banks must also introduce additional identity checks when they detect unusual increases in withdrawal activity.
+
+The Bank of Ghana and other financial agencies are working “to assess the situation, contain the incidents, restore services, and safeguard the integrity and stability of the financial system,” according to its statement. The Cyber Security Authority says it’s working to ensure banks comply with cybersecurity standards. It also urged customers to stay vigilant.
+
+Transparency became part of the order. Some commercial banks told customers the problems came from system maintenance or technical issues, so the central bank directed them to be open about what happened. Customers can forgive an outage, but they tend to remember a vague explanation.
+
+Authorities believe “agent swarm” attacks caused the incident. In this type of attack, several AI agents work in parallel, each handling a different task of an intrusion. Bank of Ghana Governor Johnson Pandit Asiama told bankers at the Governor’s Day dinner in Accra that such attacks had intensified during the week.
+
+Not all the details match. Tech-ish reports that the central bank’s written statement did not mention AI. The term appeared in the governor’s speech and in the BBC’s account of what the authorities believe. Another report says no group has claimed responsibility for the attacks. The president has ordered a task force to investigate.
+
+Asiama also announced a cyber emergency response team that will operate 24 hours a day and provide dedicated phone lines. He warned that stolen money could move from a fintech company to a bank account or mobile wallet, and then into cryptocurrency, all within a single weekend. A fast response is essential because these attacks target systems that can transfer money in seconds.
+
+The stakes are high because Ghana has leaned heavily on digital payments. Bank of Ghana data show mobile money transactions reached GH¢4.54 trillion in 2025, up 50.8% from GH¢3.01 trillion in 2024.
+
+Asiama warned that money can move “from a fintech provider to a bank account or mobile wallet and then into crypto-assets, all over the course of a weekend.” He linked the threat to the country’s move toward cashless payments: “If Ghanaians stop trusting digital payments, our cash-lite progress goes with that trust,” he said, according to Graphic Online.
+
+The measures aren’t permanent. The central bank says it will review them as the situation changes and communicate updates to the public. Meanwhile, one report says Czechia took its Citizen Portal and eDoklady digital ID app offline after an attempted attack, but the sources don’t connect that case to Ghana.
+
+The bank remarks about protecting customers’ funds was a top priority and urges customers not to disclose their financial details to anyone.
+
+“Commercial banks have also been directed to be transparent with their customers. Some had told customers the disruption was due to system maintenance and other technical issues.” concludes BBC.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, Ghana Central Bank)"
+c3599fe495fa,c3599fe495fa,2026-12-02 04:35 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Qualys Blog,Identity Security Posture Management,Article,Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface,https://blog.qualys.com/qualys-insights/2026/12/01/blueprint-inheritance-abuse-in-entra-agent-id-a-hidden-attack-surface,"” Contributors Viren Chaudhari, Lead Threat Research Engineer, Malware Detection Solutions","Key Takeaways
+
+One consent now covers many agents. Permissions approved on a parent Blueprint automatically flow to every child agent, including those created later, without per-agent consent.
+
+The riskiest object is the hardest to see. Blueprints don’t appear in Enterprise Applications or App Registrations, and child agents’ Overview pages show 0 permissions.
+
+Standard detections stay silent. Inherited permissions don’t trigger the consent or role-assignment events that security tools monitor.
+
+Control the parent, control the family. The Blueprint holds both the permissions and the credentials for its children, so an attacker can act as any child, create new pre-loaded agents, and have the activity logged under the child’s name.
+
+It’s by design, so defense is about governance. Treat Blueprints as Tier-0 assets, keep inherited permissions minimal, grant sensitive access per agent, and monitor inheritablePermissions changes and the xms_par_app_azp claim.
+
+Microsoft Entra Agent ID introduces a “Blueprint” model that changes how application permissions are granted: instead of a one-to-one grant, permissions now follow a one-to-many inheritance structure. Qualys Threat Research Unit (TRU) researchers found that a single admin consent on a parent Blueprint automatically flows to all child agents. This happens without per-agent consent events, without triggering standard OAuth-abuse detections, and while the Blueprint remains hidden from traditional Enterprise Application administrative views.
+
+For CISOs, this creates a dangerous visibility gap in access reviews. For security researchers, it’s a novel mechanism: control of a single parent object grants highly privileged, inheritable access to an entire family of automated agents.
+
+The Core Assumption: Consent is No Longer Per-Application
+
+Entra’s permission model has always rested on a simple one-to-one principle: an application has access only because an administrator granted it directly to that specific application. Delegated permissions are granted via a consent grant, and application permissions are assigned through an app role assignment. Both sit on the application’s own record, generate a distinct audit event, and can be revoked in one place.
+
+Access reviews, consent policies, and OAuth abuse detections all depend on this one-to-one relationship. Agent ID changes it to a one-to-many model.
+
+The Observation: The Parent is Hard to Find
+
+To test this, Qualys TRU set up a lab tenant and created a sample Blueprint named hr-copilot-blueprint, representing the parent for an HR assistant agent. Before assigning any permissions, we checked whether an admin could find it in the usual place.
+
+Figure 1: Enterprise Applications filtered on “hr-copilot” returns zero results, even though the Blueprint Principal is a working service principal. Figure 2: The same search on App Registrations also returns nothing. The Blueprint is stored alongside regular app registrations in Microsoft Graph, but this page doesn’t display Blueprint-type objects. Figure 3: Entra ID → Agents is the only portal page we found that shows the Blueprint.
+
+An access review built on Enterprise Applications or App Registrations won’t see this object. Yet it still holds credentials like any other app.
+
+Figure 4: The Blueprint’s Overview. Unlike a normal app registration, its Application ID and Object ID are the same value. Figure 5: The Blueprint’s Credentials page. Blueprints hold client secrets.
+
+The object that will become the source of every child’s permissions is the hardest one to find.
+
+The Architecture: Parents, Children, and One Trust Anchor
+
+Five components matter here.
+
+Component
+
+What it is
+
+Blueprint
+
+An object in Graph’s applications collection with subtype agentIdentityBlueprint. It is the template and parent for a family of agents.
+
+Blueprint Principal
+
+A service principal (the identity an app authenticates as inside a tenant) with the subtype agentIdentityBlueprintPrincipal.
+
+Agent identity
+
+A child object (subtype agentIdentity) under a Blueprint, with no secret of its own. We created two: Fin-agent and hr-agent.
+
+Inheritable permissions
+
+A policy on the Blueprint listing which permissions its children receive. Microsoft describes it as a way to pre-authorize permissions, since children can’t run interactive consent.
+
+Federated Managed Identity (FMI)
+
+The documented exchange by which a secretless child obtains tokens: the Blueprint’s credential is exchanged for a token issued to the child.
+
+Two trust relationships meet at the Blueprint. Permissions flow down to every child through inheritance, and credentials flow down the same way through FMI. Whoever controls the Blueprint controls both.
+
+Figure 6: Fin-agent’s Overview. The permissions counter reads 0.
+
+The Hypothesis
+
+If every child trusts the parent, the parent is the target.
+
+Documented: Child agents inherit permissions declared inheritable on their Blueprint, and they authenticate through the Blueprint’s credential.
+
+Hypothesis: Whoever can change a Blueprint’s inheritable policy, or holds its credential, effectively holds the inherited permissions of every child, including children created later, with no per-agent consent event for an administrator to review.
+
+Question: Does the admin center make this visible, and if so where?
+
+The Experiment: Declare Once, Inherit Everywhere
+
+Step 1: Declare Permissions As Inheritable
+
+Microsoft exposes a dedicated endpoint: /applications/{id}/microsoft.graph.agentIdentityBlueprint/inheritablePermissions.
+
+We used it to declare three Microsoft Graph permissions an attacker would value: Files.Read.All, Mail.Read and Directory.Read.All.
+
+Figure 7: The request returns a 201 (Created) response. Figure 8: Reading back, the endpoint returns the policy, confirming it is stored durably in the directory.
+
+Step 2: Try the Classical Grant Path
+
+For comparison, we attempted a direct appRoleAssignments grant against the Blueprint Principal as a Privileged Role Administrator.
+
+Figure 9: The request fails with the error: “The specified app role cannot be granted to agent identity blueprint principals.”
+
+The familiar, audited grant path is closed for this object type. Whatever a Blueprint passes down travels through the inheritance policy, not through the mechanism most tooling monitors.
+
+Step 3: Inspect the Parent
+
+Figure 10: The Blueprint’s Granted permissions page shows four rows. Three are ours, with admin consent. The fourth, AgentIdentity.CreateAsManager, is an application permission granted through Implicit.
+
+Step 4: Inspect the Children
+
+We opened each child agent and checked the Grant source and Granted by columns.
+
+Figure 11: Fin-agent shows all three permissions, each marked Inherited from parent, with admin consent, granted by “An administrator”. Figure 6 showed the same agent with 0 permissions. Figure 12: hr-agent shows the identical inherited set. No consent was performed for either child.
+
+Entra attributes the Blueprint’s consented permissions to every child. The children never went through consent, the only “Granted by” value is a generic “An administrator”, and the child’s own Overview still reports 0 permissions.
+
+Potential Attack Path Scenarios
+
+An adversary who compromises a Blueprint gains access to every agent beneath it. That first step doesn’t need to be sophisticated. In the scenario shown in Figure 13, a simple phishing attack allows the attacker to hijack a Blueprint owner’s authenticated session. From there, they can create a rogue child agent under a trusted Blueprint that inherits previously approved Microsoft Graph permissions, including access to sensitive SharePoint files and directory data.
+
+Figure 13: How a simple phishing attack can lead to unauthorized AI agent access in Microsoft Entra. Figure 14: Inherited Access via Microsoft Entra Agent ID Blueprints.
+
+The execution chain is highly evasive:
+
+The attacker gains control of a Blueprint via a privileged role, owner account, or a compromised secret.
+
+The attacker declares high-value Microsoft Graph scopes as inheritable.
+
+Child agents immediately reflect these inherited permissions, without generating per-child consent events.
+
+Using the Blueprint’s credentials via FMI, the attacker mints an access token as the child agent.
+
+The attacker calls Microsoft Graph APIs using the child’s token.
+
+Microsoft Entra ID and Graph audit logs attribute the malicious activity entirely to the child agent, shielding the parent Blueprint.
+
+Because the parent holds the implicit CreateAsManager role, an attacker can also spawn new child agents that arrive pre-loaded with the malicious permission set.
+
+Why This Matters
+
+The grant moved, and the review didn’t follow it.
+
+Consent is decoupled from the identity that uses it. One admin consent on a Blueprint becomes N permission sets on N agents. Reviewing any single agent finds inherited permissions with no grant event of their own.
+
+The parent is the hardest object to see. The source of every child’s permissions is missing from Enterprise Applications and App Registrations, and the children’s Overview pages report zero permissions.
+
+The audited path is closed, so the unaudited one gets used. Classic appRoleAssignments to Blueprint principals are rejected. Detections keyed to new role assignments or consent grants won’t fire when permissions are granted through inheritance.
+
+Permissions and credentials share one anchor. The Blueprint is the source of the children’s permissions and authentication, so a single compromised object affects the whole family, and each child carries the activity in the logs.
+
+The parent holds a role nobody granted. AgentIdentity.CreateAsManager shows as Implicit, and we found no admin path to revoke it.
+
+Detection Opportunities
+
+Standard detections keyed to new role assignments or consent grants won’t fire when permissions arrive through inheritance. Security engineering teams should pivot to these signals instead:
+
+Configuration Signals: Treat any write operation to a Blueprint’s inheritablePermissions endpoint as a privileged, high-risk policy change. Alert immediately when mail, file, or directory-wide read permissions are added.
+
+Identity Signals: Explicitly inventory agentIdentityBlueprint and agentIdentityBlueprintPrincipal subtypes, since traditional administrative pages miss them. Track Blueprint owner lists carefully.
+
+Runtime Signals: Tokens issued to child agents carry the xms_par_app_azp claim, which points back to the parent Blueprint’s app ID. Log this claim at your custom APIs and gateway to trace rogue child activity back to the compromised Blueprint.
+
+Attack-Path Correlation: Build correlation rules that flag a Blueprint owner change or inheritable permission followed shortly by the creation of a new child agent.
+
+Strategic Mitigation for CISOs
+
+To secure this new hierarchy, identity teams must enforce strict boundaries around Blueprints:
+
+Never Consent Broadly on Blueprints: Consent on a Blueprint applies to all current and future children, so keep inheritable permissions to strictly minimal.
+
+Grant Exceptions Directly: Where an agent need specific access, grant it to that individual agent. This adds administrative overhead, but keeps the access visible and independently revocable.
+
+Isolate by Sensitivity: Deploy at least one Blueprint per environment or business function. This limits the number of agents share a single permission set and credential anchor.
+
+Treat Blueprints as Tier-0 Assets: Manage Blueprint credentials and owners as top-tier privileged assets. Vault secrets, rotate them frequently (rotation impacts all child agents at once), and mandate Privileged Identity Management (PIM) for owner changes.
+
+The Broader Lesson: Follow the Grant, Not the Identity
+
+The interesting part isn’t that a parent passes permissions to its children; Microsoft designed it to work that way. It’s that consent, credentials, and visibility each moved to a different object. Consent sits on a Blueprint that the usual blades don’t show. Credentials belong to that same Blueprint. And the permissions appear on children whose Overview pages say they have none.
+
+Each piece works as intended. Together, they make one parent the most valuable identity in the family and the least reviewed. As identity platforms add hierarchy, the question for every agent is no longer just “What was this granted?” but “What does it inherit, from whom, and who controls that?”
+
+Contributors
+
+Viren Chaudhari, Lead Threat Research Engineer, Malware Detection Solutions"
 f376fb96b6e0,f376fb96b6e0,2026-12-01 22:34 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Threat Intelligence; Endpoint Security; AI Security; Server & Workload Protection,Article,Threat actors use AI-assisted framework to target Linux systems,https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/,"These timings cover observed activity only, not any preparation before the first event","In this article
 
 Inside the CyberStrikeAI-linked ISP intrusion
@@ -2048,6 +2305,7 @@ Learn about the Integrated Security Operations Center in Microsoft Defender.
 To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
 
 The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM appeared first on Microsoft Security Blog."
+9aeb88c5d87a,addcb70f131f,2026-11-20 08:00 UTC,General Security News,Microsoft Security,Google News: Deloitte,N/A,Article,Six Romanian companies included in Deloitte Technology Fast 50 Central Europe list,https://news.google.com/rss/articles/CBMiogFBVV95cUxNVVVZQUxPTzJhSF9FX3FYQTJ6ZjZxOV9nUUVZalpjWXdEMUVGc1h1Q3dmb0k3QS1FY25fUGF6ckZqNWw2S3cwdzY3dnBxaW9qRWF5eVo4dENyNGY0UFV1MlhfaFV5TUxTSTRSeFh3bUZYUVpVZTBKSHBQZklMcUtKb0l5dm85N2Z6QWR1Z21wWkVpN2V0emFsYW9NU194ODZjNmc?oc=5,,
 97fac7e0cfb7,97fac7e0cfb7,2026-11-20 00:00 UTC,Business & Industry News,Microsoft Security,Anthropic News,AI Security,Article,"Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",https://www.anthropic.com/news/ipo-close,"Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83","Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. The offering consisted of 1,103,351,354 shares sold by Anthropic and 23,648,646 shares sold by certain selling stockholders. The aggregate gross proceeds from the offering, before deducting underwriting discounts and commissions and other offering expenses, were approximately $93.5 billion, of which approximately $91.6 billion was received by Anthropic. Anthropic did not receive any proceeds from the sale of shares by the selling stockholders.
 
 Anthropic’s Class A common stock began trading on the Nasdaq Global Select Market on November 19, 2026 under the symbol “ANT.”
@@ -3519,6 +3777,7 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
 
 The post SCKit abuses ScreenConnect to deploy remote access and target technician sessions appeared first on Microsoft Security Blog."
+4585b198cc67,4585b198cc67,2026-11-12 08:00 UTC,General Security News,Microsoft Security,Google News: Deloitte,N/A,Article,Deloitte 100 | Continued growth raises stakes for Cincinnati private companies,https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWlY2Z1M2N0FyNENGUk11WURJakI3VlBYNUFGUHJ2NHZrNUNlN3VmU1diejRRaWgzSmRCdG1fTU1rOFhtVHZYLWpkX0hOZWxlNDZRZENTNWFoRXFLajJyaWR3c1IwcVVDRDFvZ2dJMlctdGttVlhlcXg1YlBJeXh1eGpLcFFZTEwxanpwWklDY0c3OXFWVHBJNXdrSkNfR19PQk91Q0pYVlBFRW1aVFJBWWhwVlR3YzNUSWs4MWswMXRCdFhLM2pJNVJoVDhqMTVYMWRTbm00NW1CZVE1QUpSdXBB?oc=5,,
 13c0fe01dd3a,13c0fe01dd3a,2026-11-11 23:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Palo Alto Unit 42,AI Security; Threat Intelligence; Attack Surface Discovery; Vulnerability Management,Article,ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know,https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/,"Unit 42 Incident Response and Managed Threat Hunting teams observed this activity across multiple organizations and sectors, without exploiting a single software vulnerability","A rapidly expanding ecosystem of AI-enabled tools such as ARTEX and CyberStrikeAI — marketed for red teaming and penetration testing — are being used by attackers to execute offensive operations autonomously.
 
 Their footprint is already substantial. Unit 42 has observed ARTEX used in intrusion attempts against multiple targets.

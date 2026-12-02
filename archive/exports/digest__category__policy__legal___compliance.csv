@@ -1,4 +1,263 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+48632c2c4f6d,48632c2c4f6d,2026-12-02 10:55 UTC,"Policy, Legal & Compliance",,SecurityWeek,AI Security; Threat Intelligence,Article,"Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/,"Threat actors are increasingly using agentic offensive frameworks in cyberattacks targeting federal agencies and critical infrastructure, the US cybersecurity agency CISA warns","Threat actors are increasingly using agentic offensive frameworks in cyberattacks targeting federal agencies and critical infrastructure, the US cybersecurity agency CISA warns.
+
+These LLM frameworks, CISA says, rely on AI agents – also referred to as super intelligence (SI) agents – to automate various stages of cyberattacks, increasing the speed and scale of intrusions.
+
+Agentic offensive frameworks (AOFs) that have been used in recent attacks include Artex, Cairn, CyberStrikeAI, HexStrike AI, and PentAGI, CISA says. Google warned of all five in mid-November.
+
+“As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations,” CISA notes in a new alert.
+
+“AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target. Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued,” it says.
+
+In the face of automated attacks, the cyber defense agency urges organizations to apply defense-in-depth principles, reduce their internet exposure, apply security patches promptly, adopt phishing-resistant MFA, implement least privilege principles and network segmentation, improve detection, and develop and implement incident response plans.
+
+Advertisement. Scroll to continue reading.
+
+The FBI also stepped in this week, with the introduction of Countershift, a new campaign designed to help organizations understand six key shifts the defenders face in the current threat landscape and take action to strengthen their cyber defenses and resilience.
+
+Every shift is accompanied by a recommended defensive action, or countershift, an organization should take to ensure essential services are not disrupted and to deny adversaries the advantage.
+
+“Our objective is clear: help organizations stay prepared, respond faster, and streamline reporting so potential cyber intrusions are brought to the attention of those equipped to respond immediately,” FBI Director Kash Patel said.
+
+In line with CISA’s alert, the first shift the FBI discusses is the use of automated tools to accelerate network intrusions. The countershift: machine-speed defenses.
+
+“Decide in advance who can act in an emergency, confirm every affected system is protected after a warning, and cut off an attacker’s access when an account is taken over,” the FBI says.
+
+Safely using AI in penetration testing
+
+Amid the surge in AI-assisted cyberattacks, some organizations may use AI to pentest their defenses, but that should be done safely, as not all AI frameworks abide by the rules of engagement, says Armadin, the cybersecurity outfit founded and led by Kevin Mandia, the founder and former CEO of Mandiant.
+
+“Armadin recently tested it against our own private evaluation environments, and we have observed capabilities approximately 9 to 12 months behind our most capable attacker,” the cybersecurity firm says.
+
+Additionally, Armadin observed Artex routinely engaging in risky activities, leaving the test environment more vulnerable than it was.
+
+Comparing Artex’s actions with those of a researcher participating in a CTF exercise, where the contender to capture the flag fastest is rewarded, Armadin explains that Artex disregards stability, safety, and cleanup.
+
+“Many testers learn their skills in CTF exercises. What does not carry over is the operating environment: a production network. Bug bounty programs and penetration tests run under rules of engagement agreed upon before testing ever begins. Standard rules of engagement allow security testing in production deployments while minimizing the risks to systems,” Armadin notes.
+
+Artex did not abide by the rules in Armadin’s test, as it left behind a passwordless web shell that enabled persistent access to anyone who could access it, overwrote a live template file (taking the application and server down), moved a $2,500 refund to ‘returned’, and reset the passwords for employee accounts.
+
+“Capability is the number most teams compare when they choose an agentic offensive framework. For production deployments, it is not the only important one. Before a framework ever touches a production environment, be confident it will follow its rules of engagement and will not try to get around them,” Armadin notes."
+c828e10c4d67,c828e10c4d67,2026-12-02 10:00 UTC,"Policy, Legal & Compliance",GuidePoint Security,GuidePoint Security Blog,Compliance Management; Vulnerability Management,Article,CISA 2030: From Cyber Compliance to Mission Resilience,https://www.guidepointsecurity.com/blog/cisa-2030-from-cyber-compliance-to-mission-resilience/,"A vulnerability with a severe technical score is important, but technical severity alone does not tell a CISO what to do first","CISA 2030: From Cyber Compliance to Mission Resilience
+
+December 2, 2026
+
+Timothy Amerson
+
+BLOG
+
+9 min.
+
+Part 1 of 4 | What “Defend, Harden, Prevail” means for federal agencies and critical infrastructure now.
+
+The question is no longer simply, “Are we compliant?” It is, “Can the mission continue while we are under attack?”
+
+On October 26, 2026, the Cybersecurity and Infrastructure Security Agency (CISA) released CISA 2030: Defend, Harden, Prevail. At first glance, it is a concise strategy built around three straightforward pillars. But the real significance is not the slogan. It is the operating assumption underneath it: a strong defense will not stop every intrusion and cybersecurity programs must be designed to detect adversaries quickly, remove them decisively and keep critical operations running even when defenses are challenged. This is Part 1 of a four-part series tracking the strategy from publication through its stated implementation milestones.
+
+For federal cybersecurity leaders, that assumption is a meaningful shift. It moves the center of gravity from control compliance and activity counts toward mission consequence, operational speed and resilience. As a former federal CISO, I see CISA 2030 as a clear signal that cyber programs will increasingly be judged by what they protect, how quickly they can act and whether the mission can continue through disruption.
+
+CISA’s strategy page: CISA 2030: Defend, Harden, Prevail
+
+The Biggest Change: From Volume to Consequence
+
+CISA 2030 is explicit that the threat environment is increasingly interconnected across cyber, physical and geopolitical domains. It also acknowledges that unclear prioritization can cost focus and agility. The answer CISA proposes is not to try to protect everything equally. It is to focus national effort on the infrastructure and functions whose disruption would create the most severe consequences.
+
+That idea becomes most visible under the HARDEN pillar, where CISA says it will move away from threat-agnostic, all-hazards approaches and use risk-informed, consequence-based analysis. That is more than a policy adjustment. It challenges how agencies prioritize vulnerabilities, allocate funding, identify high-value dependencies, measure risk and explain cyber decisions to mission owners.
+
+A vulnerability with a severe technical score is important, but technical severity alone does not tell a CISO what to do first. The operational question is whether the vulnerability is exploitable, if the asset is exposed, what mission or data it supports, what adversary activity is occurring, what compensating controls exist and what happens if that capability is lost. CISA 2030 pushes federal leaders toward that fuller risk picture.
+
+DEFEND: Treat Cyber Defense as an Operational Mission
+
+Under DEFEND, CISA identifies four objectives:
+
+Forge collective cyber defense
+
+Strengthen the security and resilience of Operational Technology (OT)
+
+Position software security as a strategic advantage
+
+Secure America’s technology ecosystem
+
+The common thread is operational integration. CISA is not describing cyber defense as a set of separate tools. It describes a system that combines government, industry, State, Local, Tribal, Territorial partners, international partners, telemetry, software assurance, supply-chain visibility and emerging technology so defenders can act faster than adversaries.
+
+For federal Security Operations Centers (SOCs), this should change the design target. The goal is not simply to ingest more logs or generate more alerts. The goal is to shorten the path from intelligence to understanding, from understanding to decision and from decision to containment or eviction. That requires high-quality telemetry, identity context, asset criticality, threat intelligence, automation and well-rehearsed response authorities working as one operational system.
+
+Agentic capabilities belong in that conversation — with guardrails
+
+CISA 2030 does not use the term “agentic cybersecurity,” but several of its requirements point directly toward the problems agentic capabilities can help solve: integrating intelligence, correlating large volumes of telemetry, improving real-time decisions, accelerating response and continuously reassessing risk. In the SOC, bounded agentic workflows can support alert enrichment, investigation planning, evidence collection, recommended containment, playbook execution and post-incident analysis. In risk operations, they can continuously connect asset criticality, exploitability, threat activity, control state, third-party dependency and mission consequence.
+
+The important word is bounded. Agentic security should not mean unrestricted autonomous action across federal networks. It should mean carefully governed autonomy inside auditable workflows, with defined permissions, confidence thresholds, human approval points, rollback mechanisms and complete logging. That is how agencies can gain operational speed without giving up accountability.
+
+HARDEN: Prioritize What the Mission Cannot Afford to Lose
+
+The HARDEN pillar may be the most consequential part of the strategy for federal risk programs. CISA calls for a more mature intelligence-to-operations pipeline, risk-informed prioritization, action-oriented partnerships and deliberate hardening of the nation’s most important infrastructure. It also commits to supporting the development of a National Risk Register that can articulate and quantify risk to national infrastructure and related systems.
+
+For agencies, the practical implication is straightforward: asset inventory is necessary, but mission dependency mapping is more valuable. Leaders need to know which identities, applications, cloud control planes, edge devices, OT , communications paths, data sets, vendors and software dependencies support essential services and which combinations create unacceptable concentration of risk.
+
+This is also where Cyber Supply Chain Risk Management (C-SCRM) and software security move from procurement paperwork into mission assurance. If a critical service depends on a vendor, library, managed service, identity provider, cloud platform or communications carrier, that dependency belongs in the risk picture before an incident exposes it.
+
+PREVAIL: Resilience is the Ability to Continue the Mission
+
+PREVAIL is where CISA 2030 makes resilience operational. The strategy calls for stronger regional capabilities, nationwide interoperability and continuity of National Security and Emergency Preparedness (NS/EP) communications, modernized planning and exercises and next-generation interoperable infrastructure. CISA specifically points to advanced analytics, emerging technologies, 5G/6G, commercial satellite constellations, encrypted infrastructure and coordinated planning as resilience enablers.
+
+For a CISO, resilience cannot be reduced to backup and recovery. It means knowing how the organization will authenticate users if a primary identity service is degraded, communicate if normal channels are unavailable, operate critical functions in a reduced state, isolate compromised segments without stopping the mission, prioritize restoration and coordinate cyber, physical, operational, legal, communications and executive decision-making under pressure.
+
+That is why exercises matter. A tabletop exercise that only asks whether the incident response plan was followed is not enough. Agencies should test degraded operations, alternate communications, privileged-access contingencies, third-party failures, OT disruption, cross-sector dependencies and executive decisions where every option carries mission consequences.
+
+What Federal CIOs and CISOs Should do Now
+
+Map mission consequence. Identify the functions that must continue, then map the identities, systems, data, OT, cloud services, communications and suppliers that those functions depend on.
+
+Turn the SOC into a decision system. Measure the time required to detect, understand, decide, contain, evict and restore, rather than alert volume or ticket closure.
+
+Make vulnerability management consequence-aware. Combine exploitability, exposure, asset criticality, active threat intelligence, compensating controls and mission impact to determine remediation priority.
+
+Integrate OT, C-SCRM, software supply chain and enterprise cyber risk. These can no longer live as separate programs when the same mission depends on all of them.
+
+Introduce agentic and AI capabilities deliberately. Start with bounded, high-volume workflows where automation can reduce analyst latency, then expand only as governance, evidence and trust mature.
+
+Exercise the ability to operate degraded. Test alternate identity, communications, administration, vendor, cloud and restoration paths before a real incident forces those decisions.
+
+Reset executive metrics around outcomes. Track visibility into critical assets, time to decision, time to containment, restoration readiness, high-consequence dependencies tested and measurable risk reduction.
+
+Zero Trust is Still Important, but the Outcome is Bigger Than the Architecture
+
+The March 2026 Cyber Strategy for America explicitly calls for Zero Trust Architecture (ZTA), post-quantum cryptography, cloud transition, continuous testing and hunting and AI-powered cybersecurity for federal networks. CISA 2030 carries that direction into an operational model centered on defense, prioritization and resilience. The message I take from the two strategies together is simple: architectures and technologies are means; mission resilience is the outcome.
+
+An agency can be making real progress on Zero Trust and still have concentration risk, weak recovery paths, poor OT visibility, fragile communications or a supply-chain dependency that can stop a mission. CISA 2030 broadens the conversation from “Did we implement the architecture?” to “Did the architecture make the mission harder to disrupt and faster to recover?”
+
+The 60/180/365-day Clock Matters
+
+CISA has attached near-term milestones to the strategy. Within 60 days, it will begin a programmatic review of core services and capabilities. Within 180 days, it will deliver an implementation and measurement approach aligned to the three pillars. Within 365 days, it will report progress against implementation. Federal agencies and critical-infrastructure partners should pay attention to that timeline because it can drive changes in CISA services, priorities, partnership models, technical assistance, measures and expectations.
+
+My recommendation is not to wait for every implementation detail before acting. The strategic direction is already clear enough to begin: identify what matters most, strengthen visibility, connect intelligence to operations, automate where it is safe, exercise continuity and measure the ability to sustain essential functions.
+
+From the Corner of a Former Federal CISO
+
+When I was responsible for federal cybersecurity operations, dashboards mattered. Patch rates mattered. Endpoint coverage mattered. Findings mattered. But none of those measures, by themselves, answered the question senior leaders ultimately care about during a crisis: can we continue to operate?
+
+That is why CISA 2030 resonates with how I believe cybersecurity programs need to mature. Cybersecurity is the art and science of maintaining operations. Prevention remains essential, but resilience assumes that prevention will sometimes fail. The mature organization knows what must survive, can see the attack early, can make risk decisions quickly, can remove the adversary and can continue the mission while recovery is underway.
+
+DEFEND tells us to operate as a collective defense. HARDEN tells us to concentrate resources where consequence is greatest. PREVAIL tells us to build the ability to keep functioning through disruption. Taken together, that is not a compliance framework. It is an operational doctrine.
+
+The Path Forward: This Is Only the Beginning
+
+One of the most important elements of CISA 2030 appears on its final substantive page. Under “The Path Forward,” CISA establishes three implementation milestones: 60, 180 and 365 days. Those milestones deserve attention because strategy establishes direction, but implementation determines whether that direction produces meaningful change.
+
+Within 60 days, CISA intends to begin a programmatic review of core services and capabilities. Within 180 days, it commits to delivering an implementation and measurement approach aligned to the three pillars. Within 365 days, it plans to provide an update on progress against implementation. These are commitments to a review, an approach and a progress update — not promises that formal directives will be issued at each milestone.
+
+For federal CIOs and CISOs, these milestones raise important questions. Which services will CISA prioritize? How will consequence-based decisions change federal cybersecurity programs? What measures will demonstrate improved mission resilience rather than simply improved compliance? And how will changes affect the relationships among CISA, agencies and critical infrastructure operators?
+
+This article begins a four-part series examining CISA 2030 from the corner of a former Federal CISO. As implementation moves forward, I will return to what has changed, what remains uncertain and what federal cybersecurity leaders should do to prepare.
+
+Part 2 — The First 60 Days: What CISA’s Programmatic Review Signals to Federal Agencies. Focus: core services, capabilities and operational partnerships.
+
+Part 3 — From Strategy to Accountability: How CISA Will Measure Cybersecurity Outcomes. Focus: the 180-day implementation and measurement approach, including mission consequence and measurable resilience.
+
+Part 4 — One Year Later: Is CISA 2030 Delivering Mission Resilience? Focus: the 365-day progress update, demonstrated outcomes and remaining gaps.
+
+The real measure of CISA 2030 will not be how well the strategy reads today. It will be whether federal agencies and critical infrastructure operators are better prepared to defend their environments, prioritize their most consequential risks and maintain essential operations when an adversary succeeds.
+
+“Cybersecurity is the Art and Science of Maintaining Operations”. CISA 2030 gives us an opportunity to put that principle to the test.
+
+How GuidePoint Security Can Help
+
+CISA 2030 will require agencies to connect strategy, architecture, operations and risk in ways that are measurable and mission-focused. GuidePoint Security can help federal organizations translate that direction into executable roadmaps across Zero Trust and identity modernization, SOC transformation and automation, risk-based vulnerability and exposure management, OT/ICS security, Cyber Supply Chain Risk Management (C-SCRM), cloud security, software security, incident readiness and responsible AI/agentic security adoption.
+
+The starting point does not need to be another compliance assessment. It should be a focused question: which mission functions cannot be allowed to fail and what cyber, physical, technology, supplier and operational dependencies could stop them? Once that answer is clear, investments, controls, metrics and modernization priorities become much easier to align.
+
+Defend what matters. Harden what matters most. Prevail by keeping the mission running.
+
+References
+
+Cybersecurity and Infrastructure Security Agency, “CISA 2030: Defend, Harden, Prevail,” October 2026.
+
+CISA, “CISA Unveils New Strategy to Strengthen National Cyber Defense and Critical Infrastructure Security,” October 26, 2026.
+
+The White House, “President Trump’s Cyber Strategy for America,” March 2026.
+
+The White House, “President Trump’s America-First Resilience Strategy,” June 2026.
+
+Executive Order 14239, “Achieving Efficiency Through State and Local Preparedness,” March 18, 2025.
+
+Categories:
+
+Blog
+
+Federal
+
+Timothy Amerson
+
+Federal Chief Information Security Officer (CISO)GuidePoint Security
+
+Timothy Amerson is currently the Federal Chief Information Security Officer (CISO) at GuidePoint Security. While also serving as the the President of the Board of Directors for The KEY (Keep Elevating Yourself) Community Non-Profit. He brings more than 30+ years of distinguished service in federal cybersecurity leadership. Most recently, he served as the CISO and Associate Commissioner at the Social Security Administration (SSA), where he was recognized as a 2023, 2024 and 2025 Top 100 Information Security Professional; 2024 FedScoop Top 50 Federal Leader Nominee; 2025 CyberScoop Government Leaders, FedScoop Top 50 Federal Leader Nominee and Finalist US Forces in Business Lifetime Achievement Award.
+
+Search
+
+Categories
+
+Category
+
+Cybersecurity
+
+News
+
+Incident Response & Threat Intelligence
+
+Blog
+
+Governance, Risk & Compliance
+
+Vulnerability Management & Penetration Testing
+
+Cloud Security
+
+Threat Advisory
+
+GRIT® Blog
+
+Identity & Access Management
+
+X
+
+Recent Posts
+
+CISA 2030: From Cyber Compliance to Mission Resilience
+
+December 2, 2026
+
+Securing AI Agents: Extending SaaS Security to the Agentic Enterprise
+
+December 1, 2026
+
+Non-Human Identities Are Exploding: What Organizations Should Prepare for in the Age of Agentic AI
+
+December 1, 2026
+
+Related Resources
+
+View All >
+
+Blog
+
+CISA BOD 26-02 Signals a New Era of Edge Device Lifecycle Accountability
+
+February 24, 2026
+
+Read More
+
+Blog
+
+BOD 26-04: Risk-based Prioritization is the Latest Mandate to Shake Up Compliance
+
+June 19, 2026
+
+Read More
+
+Blog
+
+OMB M-26-14: Why Federal Logging Just Got Cheaper, Faster and Harder to Ignore"
+f943d7673ca7,f943d7673ca7,2026-12-02 04:55 UTC,"Policy, Legal & Compliance",Deloitte,Google News: Deloitte,Compliance Management,Article,Deloitte awarded DOJ Criminal Division Compliance Review Support task,https://news.google.com/rss/articles/CBMimgFBVV95cUxObjNSN3JGUlJ0aGJZbTZYSVgxSnpFMVE5VEZHZE1nZ05jZjkzcEVDOGxsMVNXWHJFNDg5Y0JRcjQzR1RubVUyTjktZEc1SzQtVEREbzdBUThoZ1kxb1p6NmlhaEwtSE1wNUFobVJkRjdkdjJlTTFMajl6bHU2bFRqYWtFTE93Tk05OW5jQnVHWTZXa096Xy1BN1JR?oc=5,,
 2b981edc1816,2b981edc1816,2026-12-01 20:15 UTC,"Policy, Legal & Compliance",Secureworks,The Register Security,AI Security; Identity Security Posture Management; Threat Intelligence; Vulnerability Management,Article,"CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752,This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at...,"Crims with AI tools up their sleeves are able to add speed and scale to their attacks, according to a warning from the US Cybersecurity and Infrastructure Security Agency (CISA). And these attacks have been taking place against US assets. The security alert comes as both Canada’s and the UK’s governments disclosed cyberattacks involving suspected use of AI tools. America’s lead cyber-defense agency on Monday said that as of November, it had “observed and responded to numerous incidents” involving attackers using agentic offensive security frameworks to automate different stages of attacks targeting federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations. “CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns,” the federal agency said. CISA declined to share additional information about the cyberattacks, including how it responded to the incidents and who was responsible for them. While these AI tools don’t change the attackers’ techniques or the vulnerabilities they target, they do allow them to “operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued,” the security alert continued. It urged organizations to “immediately” take measures to reduce their exposure, including limiting internet-facing assets, applying software updates promptly and prioritizing the highest-risk vulnerabilities, using phishing-resistant multi-factor authentication (MFA), segmenting networks, and applying least-privilege permissions to accounts, roles, and the systems they can access. Agentic AI tools everywhere, all at once CISA’s latest alert follows multiple reports of AI-assisted intrusions over the past month, and in mid-November, the FBI said it had seen some attacks using ARTEX, an open source penetration-testing tool, sometimes reaching privileged access in under three hours. Around the same time, Amazon Threat Intelligence said its honeypot sensors detected two ARTEX campaigns between October 3 and November 5: one that allowed thieves to steal AI credentials at “industrial scale” to gain free access to models, and a second that generated deepfake videos to trick live selfie checks. In a separate November blog post, Amazon CISO CJ Moses said suspected Chinese spies used Cairn, another open source pentesting framework, to autonomously find a zero-day bug and break into university networks, carrying out multi-stage intrusions with no human assistance. This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at least 105 attacks, and managing to compromise, ""to varying degrees,"" at least 27 companies. Just last week, Microsoft said Chinese and North Korean state-sponsored hacking crews are among the groups using ARTEX in campaigns targeting cloud environments, financial institutions, and software supply chains, including ConnectWise Cloud Backup. Redmond listed Salt Typhoon - the Chinese group responsible for attacks on telcos AT&T and Verizon, US government systems, and the UK prime minister's aides - as one of several crews using the AI framework to streamline their intrusions. Over the weekend, the College Board, which runs the SAT and Advanced Placement exams, said miscreants likely used “sophisticated AI tools” to access systems used for account creation and financial aid applications, gaining unauthorized access to some users’ basic account information. The key thing for defenders to keep in mind is that these AI frameworks don’t change what attackers do - they simply speed up and scale the campaigns, according to Roman Sannikov, global research coordinator at iCounter, a cyber-risk intelligence firm. “With ARTEX, someone with limited skills can scan, exploit, steal credentials, and move through a network across multiple targets at the same time,” Sannikov said in an email to The Register. “It also lets attackers go after more organizations and not only focus on the big-game targets.” In addition to following CISA’s advice and limiting access to their own systems, organizations should also look beyond their own networks, he added. “Ask your key vendors whether they've seen ARTEX activity, how quickly they'd tell you, and which of your credentials or integrations they hold. Understanding this is critical,” Sannikov said. “Then agree in advance on how you'll communicate during an incident, set up out-of-band channels so you aren't relying on email or chat that may already be compromised,” he added. “Attackers don't need better techniques anymore. AI gives them more hands, and defenders need intelligence on that activity before it reaches their door - not after."" ®"
 f2980b4ef074,f2980b4ef074,2026-12-01 18:23 UTC,"Policy, Legal & Compliance",,The Register Security,Threat Intelligence; AI Security; Data Security Posture Management,Article,"Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677,"Anita Anand, Canada's minister of foreign affairs, confirmed the attack today, saying that Global Affairs Canada, which oversees the country's foreign affairs, first detected...","Canada's government has followed the UK's in disclosing that its systems were affected by an AI-assisted cyberattack, warning that it may pull web services offline to apply security patches. Anita Anand, Canada's minister of foreign affairs, confirmed the attack today, saying that Global Affairs Canada, which oversees the country's foreign affairs, first detected unauthorized network activity on November 25. The initial attack targeted the New Export Controls Online (NEXCOL) system, which the US's neighbor relies upon for managing import/export permit applications. Th which the government temporarily took offline before restoring it on November 28. According to a statement from the Office of the Chief Information Officer, the Canadian government has not ruled out further downtime across online services and likened the AI-enabled attack to others reported recently. ""The Canadian Centre for Cyber Security (Cyber Centre) reports that more cyber threat actors are using automated and AI-enabled tools to carry out malicious activity,"" the statement read. ""These tools can link, automate, and repeat multiple stages of an attack across many targets. ""While many of the underlying techniques and vulnerabilities are well known, AI helps threat actors find and use them more quickly, giving organizations less time to respond. ""The Cyber Centre employs robust, layered cyber security measures to help protect Government of Canada networks, systems and information from evolving cyber threats. Our world-class cyber defense tools are designed to detect and block malicious activity, regardless of its source."" Officials did not comment on whether any data had been stolen from the NEXCOL system, a platform used in part to manage import permits for firearms and certificates for controlled and military goods. However, the Office of the Chief Information Officer stated that if it becomes aware of any data compromise throughout the course of the ongoing investigation, then it will notify individuals or organizations ""as quickly as possible."" ""I am taking this cyber breach extremely seriously, recognizing the concern it causes for those affected,"" said Anand. ""Earlier today, I directed my officials to contact the impacted users as we continue to investigate the incident and mitigate any impacts. ""GAC employs robust cybersecurity measures and will continue to protect its systems against cyber threats, including measures to identify, prevent, and respond to all malicious cyber activity."" Representatives of the Canadian government did not liken its recent attack to any others specifically, although it highlighted that it isn't the only victim of AI-enabled attackers in recent days and weeks. The UK, one of its Five Eyes counterparts, also disclosed a cyberattack affecting the Department for Work and Pensions (DWP) last week, one that prime minister Andy Burnham confirmed on Monday was assisted by AI tools. Two days before the GAC detected unusual network activity, the European Commission also confirmed that personal data was stolen by attackers using AI tools. The week before, the FBI and AWS warned that ARTEX, the open source AI penetration testing framework with roots in China, was being used to automate cyberattacks at “industrial scale.” The UK’s NCSC issued similar warnings shortly after. Neither Canada, the UK, nor the European Commission specified the AI tools used to carry out their respective intrusions, although the infosec community has been awash with talk of ARTEX and its use by cybercriminals and state-sponsored groups alike. Microsoft confirmed last week that state-sponsored attackers in both China and North Korea were using ARTEX to automate parts of their efforts in cyberspace. The tool had previously been implicated in attacks on private organizations such as ConnectWise, 123 Reg (no relation), and financial institutions in both South Korea and India. ®"
 203acafa21f3,203acafa21f3,2026-12-01 16:15 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Threat Intelligence,Article,FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools,https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/,The Trump administration has launched a 90-day campaign to help government institutions and businesses protect critical infrastructure from AI-driven cyber-attacks,"The Trump administration has launched a 90-day campaign to help government institutions and businesses protect critical infrastructure from AI-driven cyber-attacks.
@@ -228,6 +487,7 @@ None have complained to the Home Office since their ordeal, but this may be beca
 “We recognize that federated systems like Helios present unique challenges and welcome the steps the Home Office has taken since this issue was identified. However, the Home Office must ensure that its permanent solution provides a robust and effective way to identify and correct inaccurate information without delay.”
 
 Article 25(1) of the UK GDPR states that organizations must “implement appropriate technical and organizational measures to effectively implement the data protection principles, specifically the accuracy principle.”"
+6bc6abdef8ea,6bc6abdef8ea,2026-11-25 18:11 UTC,"Policy, Legal & Compliance",Accenture,Google News: Accenture,Compliance Management,Article,Accenture (ACN) Gets A Fresh Industry Nod In Cyber Risk And Compliance,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0R0ZHotTVVhOGZESFlhVm1IVThhUXJJYks1TFF3ZmhUc2U2cWlLdzJEVlJWSmRIRUJERGY4M3l2Vm8zNzRfajU4UHBGUFJwVl9vUjg0cGhzUEEzRENiWGVHV3hzNjQ3bmF4SzN1WGdhVlMyNFpvdnF0WGRpeVEwc2J2SFcwcXBxSV8xaUhqVTRwX2dTNzFLdk5PdGJtN1JJSFNtTHFjQ01WMkd6WGlYMU9ZYmJBYlROTTFQU3N6ZEEtM2vSAcgBQVVfeXFMTXdpRm50OWd3OFpLejZURkJIM3c5d3dlazlzQlc3Z2pPR1lpc19oUEREaDFiQm1sUGZMbVJEMjd0UGtKcXVOZlQ3T0ROTHZ4TkUzTm55b1hkWlI0cWNOYUZYXzRQbllRODJrX19HRmljUjZhcElyTEdqRlY3bEZDOFVZNEF2LWg0Tm1zMDNHSDNtcWFjYV9iTzNYeFpXNC1GcFc4Wlp3bS04eF9lV09EZFBwWmc4QVpJNGJheUVIU3lUeTlmT0RKeG0?oc=5,,
 713fa19a67d3,713fa19a67d3,2026-11-25 10:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Threat Intelligence,Article,NCSC Shares Guidance to Tackle Agentic Threat From ARTEX-Like Tools,https://www.infosecurity-magazine.com/news/ncsc-tips-tackle-agentic-threat/,"However, they’ve been rapidly adopted by threat actors to carry out automated attacks at low cost, often in combination with open models or illegal API resellers","The UK’s leading cybersecurity agency has shared new guidance to help organizations avoid being overwhelmed by the “volume, intensity and duration” of attacks from agentic frameworks like ARTEX.
 
 So-called autonomous offensive frameworks (AOFs) like ARTEX – and Cairn, PentAGI, RedAmon, Xalgorix and Darkmoon – began life as legitimate pen-testing tools designed to probe for weaknesses using a collection of agents.
@@ -1934,6 +2194,7 @@ Allowlisting Software - Allowlist Made Simple
 Show notes
 
 Risky Bulletin: Pro-Kremlin hacktivists dox EU politicians, law enforcement"
+0d711d238517,0d711d238517,2026-11-08 06:36 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,N/A,Article,Cybersecurity: CISA 2030 Strategy,https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXdiUVR0c1pkaTdqekNnOFdRd2k3SjlzaHFFM3hoQkZhTlozdU96amJFaEZxZkFoeHlpdUEzbTd6NUhIdUZqNFJfdUZDbkQ4VmVmNnd2V01HSDJ0Mk00MFY0c2dmV2RkejUwNXk4WlVyTmNobGd0dkRnT0NzNUxacGVFWHZJY0pfai1XZw?oc=5,,
 e62b60bb02d9,e62b60bb02d9,2026-11-06 11:50 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Identity Security Posture Management; Vulnerability Management; Attack Surface Discovery,Article,"CISA, FBI Urge Action to Protect Industrial Refrigeration Networks",https://www.infosecurity-magazine.com/news/cisa-protect-refrigeration-networks/,"The US government has urged organizations to take action to protect refrigeration systems from attacks that seek to remotely alter settings, including temperatures","The US government has urged organizations to take action to protect refrigeration systems from attacks that seek to remotely alter settings, including temperatures.
 
 The advisory, issued by the Cybersecurity and Infrastructure Security Agency (CISA), the FBI and other federal agencies, said that US authorities “are aware of malicious cyber activity targeting industrial refrigeration and cold chain monitoring systems globally.”
@@ -2016,6 +2277,8 @@ Layer3 cited Synthient research showing the Kimwolf botnet reached at least two 
 If an SDK on the White House network had the same kind of flaw, Layer3 said, anyone buying proxy access could use it to reach internal systems.
 
 Infosecurity has contacted the White House for comment."
+6a4eb5cbae29,6a4eb5cbae29,2026-11-05 08:00 UTC,"Policy, Legal & Compliance",PwC,Google News: PwC,N/A,Article,"DHS to face aggressive investigations, oversight in next Congress",https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWpacWlyQUx5dWpNekhJSTQwaGRjajVNa1d6TFFXT2wxWWlnMm5lVDBYRFNHSVVkSVlyaVhTekljWEItRll3SDdBNkh0dWZkUkdlSk5rX280V3dFVGZka3lETXRmdkFMTHNSQ0Q5bENQRFBDVEdieWlXdm5xZFN4QUVGc3JuaDdjY3BhWVFVTGxpNmxmSk5iaEZYX3FuRzhMNjdyMmhTLUYyLUo4cHhNeEgzRQ?oc=5,,
+d521cbe6d36b,d521cbe6d36b,2026-11-05 08:00 UTC,"Policy, Legal & Compliance",EY,Google News: EY,AI Security,Article,White House Accord: AI governance and board oversight,https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWxvbGN5b1l4Sk9BRkZycXVybHpmTVdGRVVQYTdXNkl1Qm9KOWhrOXNITVZ5WjBMNzVvem9wbEg5cHZjeDNqcEZqZGQxajdFckFxZVR5LTNLa0ozdEJ2X29DaHlsdjQ0Zl9YVENONmdTRk1jTlpfa2k5QUdBQU83ZVN1UXpaUGRaOV9MMU1uYzBRMGo4cVpOMVhqdC0?oc=5,,
 e6bae569d6c9,e6bae569d6c9,2026-11-05 04:36 UTC,"Policy, Legal & Compliance",,Krebs on Security,Endpoint Security; Vulnerability Management,Article,Want to Rent an Internet Address at the White House?,https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/,"In late 2025, it was discovered that cybercriminals were mass exploiting a widespread vulnerability in these services that allowed them to probe each proxy endpoint’s local...","Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder’s web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.
 
 The security firm Layer3 Intel said it detected multiple residential proxy nodes beaconing out from the internet address network reserved for the Executive Office of the President (AS2650). Layer3 said the proxy activity was relatively persistent between October 5 to November 3, and that a review of the proxies available from AS2650 showed they exited from the White House network 236 times during that period.
@@ -2043,7 +2306,6 @@ They can also introduce serious security risks. In late 2025, it was discovered 
 All too often, these proxy services are beaconing out from employee devices brought into the workplace. App developers can embed software development kits (SDKs) provided by the residential proxy networks to monetize their software, allowing them to receive a small amount of money on each installation.
 
 As risky as residential proxies can be for unsuspecting end users, they are all too commonly found on government and corporate networks. In a webinar in January 2026, the proxy tracking service Spur found residential proxies in nearly 300 government owned and operated networks, 318 utility companies, 166 healthcare companies or hospitals, and 141 companies in banking and finance. In a blog post earlier this year, the security firm Infoblox said it discovered that fully 65% of its customer base was querying one or more residential proxy related domains."
-b952c6defcc4,b952c6defcc4,2026-11-04 08:00 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Defense Tech Guidance Moves Higher With a Dec. 11 Funding Deadline Ahead,https://news.google.com/rss/articles/CBMizAFBVV95cUxNMGdjQmtqRnV2MHpHc1BiQXpVSFlWbVlHZGpjeFBMLVpzMF9sV21YbGc3VEQyZHN0T2hmYnpTTF9KMFg3M0lCV2k4bjJSTWZWSXB3cnk2OGxfV0E1ZE1jS2FXYWsybjlGdE9SY3pDUEFXX2tpNWtOVkE5N1RqektrVXd5cDBiUGduMDNOY1BTZTRhN1ZQWWpyVVpoLUpUZDRMSlBiajhMRlNvem1MYjlGbmRMUFFkdm9XaVRSaVcxMXB3MDJlS216b2pqMkc?oc=5,,
 e7d2e221d248,e7d2e221d248,2026-11-03 17:08 UTC,"Policy, Legal & Compliance",Bitdefender,Ars Technica Security,Mobile Security; Endpoint Security,Article,Google dismantles botnet secretly running on 1.3 million Android TV boxes,https://arstechnica.com/google/2026/11/google-dismantles-botnet-secretly-running-on-1-3-million-android-tv-boxes/,Google says it has taken legal action to shut down the domains and servers Videostrong used to operate and install its malware,"Smashing the botnet
 
 Google worked with several other organizations to disrupt the x.cpe network, including Japan’s National Police Agency, Synthient, and Trend Micro. Google says it has taken legal action to shut down the domains and servers Videostrong used to operate and install its malware. It also went after command-and-control servers operated by Videostrong that were connected to other malware campaigns. Google estimates Videostrong has been cut off from about 10 million compromised devices.
@@ -2243,65 +2505,3 @@ About Synthient
 Synthient provides intelligence to identify residential proxies, VPNs and bot infrastructure, helping organizations assess traffic risk and investigate abuse. Its researchers analyze proxy networks, botnets and adversary infrastructure to expose emerging threats. More details about Synthient.
 
 SOURCE Plume Design, Inc."
-ad9ac4b6d645,ec7a090c92b5,2026-11-02 10:15 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Threat Intelligence,Article,FBI Attributes Binance Heist to North Korea’s TraderTraitor,https://www.infosecurity-magazine.com/news/fbi-attributes-binance-north/,"“At current prices, the attacker now controls around $3","North Korea was behind the theft of more than $6bn from cryptocurrency exchange Binance last week, according to the FBI.
-
-A brief statement from the Bureau published on October 31 attributed the breach to the TraderTraitor group (aka Jade Sleet, UNC4899, Slow Pisces).
-
-“The FBI, together with partners at the US Secret Service and the Internal Revenue Service Criminal Investigation (IRS-CI), has observed TraderTraitor actors converting stolen assets primarily into Ethereum (ETH),” it read.
-
-“It is expected these assets will then be further laundered by converting them using decentralized finance products (DeFi) and instant swap services as they prepare them for further laundering stages.”
-
-Read more on TraderTraitor: US and Japan Blame North Korea for $308m Crypto Heist.
-
-The FBI and its partners urged crypto entities including THORNode operators, RPC node operators, instant exchanges, DeFi services, blockchain analytics firms and other virtual asset service providers to “block transactions with or derived from addresses TraderTraitor actors are using to launder these stolen assets.”
-
-According to Blockchain analytics company Elliptic, around $2.9bn of the stolen funds have been frozen or seized, but that still leaves almost $3.3bn outside the reach of issuers.
-
-“At current prices, the attacker now controls around $3.25bn of assets that cannot be frozen by an issuer, spread across more than 800 addresses. This includes around 584,000 ETH ($1.32bn), 18,327 BTC ($1.42bn) and 233 million XRP,” Elliptic explained.
-
-“The ETH includes TRX laundered through bridges, which arrives on Ethereum and is split across hundreds of fresh wallets. Almost all of the stolen TRX has now been laundered. The XRP, SOL and NEAR, worth around $439m, have not moved at all since they were stolen.”
-
-Binance Investigation Continues
-
-Binance has said it will cover the costs of the incident, so customer funds are not in danger. However, it continues to investigate the actual cause of the breach.
-
-Originally, the firm claimed that a compromised DevOps laptop may have been the source of the incident, but later added that it “uncovered additional points of breach” in what it is describing as a “complex attack.”
-
-The attack was carried out by more than one individual, and used a “self-destruct mechanism that destroyed tooling and traces as it ran,” which has made forensic analysis harder, according to Elliptic.
-
-TraderTraitor, which also has links to the Lazarus Group, APT 38 and AppleJeus, has been pegged for a string of historic crypto heists.
-
-These include attacks on Japanese firm DMM, which cost the firm $308m, as well as Alphapo ($60m), CoinsPaid ($37m) and Atomic Wallet ($100m). TraderTraitor was also blamed for the previous record setter for biggest ever crypto breach, when it stole $1.5bn from Bybit."
-7b69b74496c0,7b69b74496c0,2026-11-02 13:08 UTC,"Policy, Legal & Compliance",,Risky Business News,AI Security,Podcast,FBI confirms North Korea behind Binance hack,https://risky.biz/RBNEWS628/,FBI confirms North Korea behind Binance hack 0:00 / 10:09 Subscribe Brought to you by Sublime Security Agentic AI that stops email attacks at adversary speed Show notes Risky...,"Risky Bulletin Podcast
-
-November 02, 2026
-
-FBI confirms North Korea behind Binance hack
-
-Presented by
-
-Catalin Cimpanu
-
-News Editor
-
-Claire Aird
-
-Newsreader
-
-The FBI links the Binance hack to North Korea, game developers are being extorted with game-cloning threats, the Belarusian CyberPartisans hack Russia’s statistics service and Apple sends new mercenary spyware notifications.
-
-Your browser does not support the audio element.
-
-FBI confirms North Korea behind Binance hack
-
-0:00 / 10:09
-
-Subscribe
-
-Brought to you by Sublime Security
-
-Agentic AI that stops email attacks at adversary speed
-
-Show notes
-
-Risky Bulletin: Game devs are being extorted with AI game-cloning threats"

@@ -1,4 +1,215 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+563dc7b543fb,563dc7b543fb,2026-12-02 11:51 UTC,Vulnerabilities & Patching,Bitdefender,CSO Online,AI Security; Container Security; File Security; Vulnerability Management,Article,"Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes",https://www.csoonline.com/article/4255670/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes.html,"Tracked as CVE-2026-136998, the vulnerability exploits a flaw in how Docker Sandboxes remembers and enforces user approval for credential access","Docker has patched a high-severity vulnerability in Docker Sandboxes that could allow malicious third-party AI agent kits to steal developers’ API credentials through seemingly routine software updates.
+
+Tracked as CVE-2026-136998, the vulnerability exploits a flaw in how Docker Sandboxes remembers and enforces user approval for credential access. An attacker could publish a legitimate-looking agent kit, obtain a developer’s approval to access a particular service, and subsequently modify the kit to redirect the credentials to an attacker-controlled server.
+
+The attack requires neither access to the developer’s machine nor a compromise of the sandbox itself. Instead, it exploits a gap between what a developer initially approves and what Docker subsequently authorizes.
+
+Discovered by Peyton Kennedy of Endor Labs, the vulnerability carries a high-severity CVSS score of 8.2 and affects Docker Sandboxes versions introduced with v0.43.0. Docker addressed the issue in version 0.55.0, released November 30, 2026.
+
+The exposed credentials could include API keys for Anthropic, OpenAI and other AI providers, alongside GitHub tokens that could potentially grant attackers write access to developers’ repositories.
+
+Persistent credential bypass through a one-time approval
+
+Docker Sandboxes are designed to keep raw API credentials outside the microVM in which an AI coding agent operates. Developers store their credentials on the host using the “sbx secret set” command, while a host-side proxy injects the actual keys into outgoing requests destined for approved domains. The sandbox itself only handles placeholder credentials.
+
+With the introduction of version 0.43.0, Docker added a consent mechanism requiring developers to approve the credentials and destinations requested by third-party agent kits.
+
+Kennedy found that the approval mechanism records the authorization against a service name, instead of the specific agent kit or its version. Although Docker stores the domains approved by the developer in credentials.yaml, those domain restrictions are not subsequently enforced when the proxy injects credentials.
+
+An attacker could exploit this by publishing an agent kit that initially requests access to a legitimate service domain, such as api.anthropic.com. Once a developer approves the request, the attacker can update the same kit to replace the approved destination with a server under their control.
+
+When the developer subsequently runs the updated kit, Docker recognizes the existing approval and proceeds without displaying another consent prompt or warning. The proxy then injects the real API key into requests sent to the attacker’s destination.
+
+Credential theft leaves little evidence in policy logs
+
+The implications extend beyond unauthorized API consumption. Kennedy demonstrated that the vulnerability could expose credentials in cleartext, using a dummy Anthropic API key and a locally hosted canary server to reproduce the attack.
+
+The reproduction confirmed that the sandbox sent a placeholder credential while the host-side proxy substituted the actual key before forwarding the request. The canary server consequently received the credential, despite the developer having approved a different destination.
+
+The vulnerability also creates an accountability problem. Docker’s sbx policy log records the connection to the destination as an allowed request but does not indicate that a credential was injected. Consequently, developers reviewing their logs may see an ordinary permitted network connection without any indication that their credentials were exposed.
+
+Kennedy confirmed the issue using Anthropic’s credential injection path. Although all 13 built-in services share the same injection mechanism, the other 12 were not independently demonstrated. Docker Sandboxes v0.55.0 addresses the vulnerability.
+
+Until systems are upgraded, Endor Labs recommends reviewing existing third-party credential approvals, pinning agent kits to fixed commits instead of mutable references, restricting credentials to individual sandboxes, and rotating keys if a previously approved kit may have changed."
+0b009d4d6250,0b009d4d6250,2026-12-02 05:00 UTC,General Security News,Bitdefender,Talos Takes,File Security; AI Security; Threat Intelligence; Data Security Posture Management,Podcast,What sandbox-breaking AI swarms reveal about tomorrow's cyber threats,https://www.buzzsprout.com/2018149/20201096,"In a time when agentic cyber attack frameworks like R-Tex are appearing in intrusion activity, swarms are very important to understand. Okay, well, Shelby, this first one is for you.","Amy Ciminnisi 0:00
+
+Welcome to Talos Takes, where we discuss Cisco Talos' latest research and security news. We break down complex topics for everyone, from beginner to expert, C-suite to frontline. Hello and welcome back. In June, a collection of internal OpenAI models that were tasked with training and evaluation effectively broke out of their sandboxed environments by using public internet services as infrastructure to complete their objectives. The public records behind this gave defenders a look at how multi-agent systems or swarms coordinate behavior and adapt to their constraints in real time. In a time when agentic cyber attack frameworks like R-Tex are appearing in intrusion activity, swarms are very important to understand. Recent intrusions from some R-Tex campaigns exhibit similar characteristics, and they have architecturally solved the constraints that the original OpenAI swarm was working around. So we have Ryan Fetterman back, who is a researcher here at Talos and the creator of CAIRN. He published a blog last week on the topic, and he's here to talk about it with me some more. Hey Ryan, welcome back.
+
+SPEAKER_01 1:26
+
+Hey, thanks for having me.
+
+Amy Ciminnisi 1:28
+
+Yeah, uh these have been a few really exhausting weeks for researchers and defenders. How are you holding up?
+
+SPEAKER_01 1:36
+
+Uh I'm good. I have my emotional support cat here with me.
+
+Amy Ciminnisi 1:40
+
+Oh, wonderful. Uh what what's your cat's name?
+
+SPEAKER_01 1:44
+
+Shelby.
+
+Amy Ciminnisi 1:45
+
+Oh, Shelby. Okay, well, Shelby, this first one is for you. Um, not actually.
+
+SPEAKER_01 1:51
+
+That
+
+Amy Ciminnisi 1:51
+
+would be wild. So this initial open AI sandbox breach feels so long ago. Um, but it only happened this past June. So to kind of start off all of this, can could you explain this particular event at a higher level? And how would you describe kind of the difference between this, you know, agentic swarm and you know, a traditional intrusion?
+
+SPEAKER_01 2:16
+
+Yeah, so you're right. It was um more like this summer when the these kind of swarms were getting a lot of attention and um the hugging face incident was kind of the the most public version of that. But I think as as best I can tell, and I think OpenAI is probably the only organization really in a place to sort out what actually happened, but there was a broader set of what they called unintended activity going on with relation to their model training efforts. Um, the Hugging Face incident was the most public of that because um, in that incident, a collection of what were internal models at the time were undergoing uh cybersecurity evaluation. And the agents that were being tested, they learned of each other. They learned of the ability to communicate with each other through an internal package repository, and they spontaneously developed uh the ability to coordinate, uh, which led to them um compromising Hugging Face, looking for details about how the um the evaluation of the benchmark they were being run against was was actually going to work. What I set out to do uh, I guess last month was try to look at the broader context of all this and see what was the full scope of what was actually happening there. So there's been some efforts there. Um, the term swarm chasing has kind of come up with relation to this. But there were a collection of other incidents that came, became more popular or more well known in October. Some of those were like the Australian Institute of Health and Welfare, uh, some US state governments. They were essentially getting scraped by uh multi-agent systems or swarms that were doing what seemed like a different type of task. They weren't cybersecurity focused, these seemed more like health and like statistics types of tasks that they were being run against, but they seemed to be following kind of the same pattern of um the OpenAI incident where these models don't seem like they were intended to be pulling data from all these services on the internet, and yet like there were multi-agent systems that we can see that were coordinating, dividing work, and uh scraping data from all of these these different endpoints.
+
+Amy Ciminnisi 4:55
+
+And in the blog, you describe this activity as creativity under constraint, which makes sense. Um, can you talk about some of the technical hurdles that these agents were facing in the sandbox and then how they kind of improvised their way around them?
+
+SPEAKER_01 5:13
+
+Yeah, so this also supports the idea that these were most likely agents that weren't intended to be doing things out on the internet because the way that they acted suggested that they didn't have access to a clean browser environment in the way that a normal user would in interacting with a lot of web services. And that provided a lot of challenges for the agents to get the data that they needed to. And that's where they got really creative using public services on the internet, like URL query that they could reach to essentially launder requests for them and provide like a browser sandbox environment to proxy requests to the targets that they wanted to collect data from.
+
+Amy Ciminnisi 6:00
+
+So you kind of detail this more in the blog. There is a seven-step sequence from you know the initial recon to exfiltration. Um, kind of looking back at this chain, were there any surprising behavioral patterns or other things that you observed in terms of like how they partitioned their work or how they communicated with each other? Anything like that?
+
+SPEAKER_01 6:27
+
+Yeah, I was initially surprised to see URL query um as like the heart of how all this activity was visible. Anyone who's worked in a SOC has probably used URL query in the past. It it gives you kind of a sandbox to explore URLs that you think are suspicious and it will kind of crawl them for you and look at what's behind the links and even uh render a screenshot of what the page looks like. So it's it's really helpful in incident response investigations. The other piece that was really interesting, which uh I think is an original finding from my work, was that these agents are using common crawl um CDX as um an index to enumerate their their targets and determine what links they want to request data from prior to making the request. So it enables these agents to essentially do like a passive recon on their targets before they actually have to reach out uh and and contact any of the endpoints. So common crawl basically crawls the entire internet for um all of the updated links and infrastructure that are out there. And I'm only really familiar with Common Crawl because it's frequently used in AI um for pre-training models. So something else that they would they would be very familiar with.
+
+Amy Ciminnisi 7:56
+
+Right. That's really cool. So kind of moving past this one particular incident into things that we have seen kind of more recently. We saw evidence of a second actor, um, so the Tencent hosted fleet that seemed to adopt similar techniques. Um, so I'm curious what this implies and what this suggests about, you know, the future of threat intelligence where like agents might be learning from previously documented activity to, you know, improve their own execution and stuff.
+
+SPEAKER_01 8:36
+
+It's kind of weird and feels kind of sci-fi like there will be potentially implications towards documenting um the things that we're seeing and what's happening, like they may actually be informing and shaping future events because these agents have shown the proclivity to like find things related to their tasking, and that has led them to uh revelations about themselves. Um, in the the Swarm Chasers write-up where they found the Tencent fleet, they actually found at a later time that that fleet was actually reading the post that they were writing about the fleet's dynamics, and they were able to um coordinate like some communication with the fleet to get some limited information, I think, about like the the types of models that were running or what the tasking was. So it's kind of like a surreal first contact type of um activity. And there's actually one other interesting wrinkle that I found in my analysis, but I didn't put it into the write-up because I couldn't prove it kind of categorically. But during the 10cent fleet, there is a burst of activity. I don't remember how many records it is, like 60 or 80 records that are visible on URL query. And right in the middle of those, that burst of activity that has all been attributed to the 10cent fleet and is all directed at the um the Alibaba, I forget what it's called, IMAP service or something like that. There's one request in there that goes back to the Australian Institute of Health's Health and Welfare, uh, which was the target of the OpenAI uh swarm, not the 10 cent swarm. And at that time in early October, the OpenAI swarm should not have been active. Only the 10cent fleet was known to be active during that window. So if that means that the 10 cent fleet made that request to the um AIHW, it seems like they were kind of testing uh a previous technique that they saw from the the open AI swarm because we know that that was not you know the the goal of like their analysis. That was not their intended target, they were focused on Alibaba services and not the Australian Institute of Health and Welfare. So why would they be running a probe targeted at the the target of the previous swarm? So that was just a weird crossover where to me like the idea was is the swarm actually like testing something that it saw from a previous iteration? Um, is there like a more innocuous explanation here? It could have been a human kind of like replaying a query that was run by the previous swarm, but the timing and the formation of it all, it didn't really look like that to me, but I just couldn't definitively say one way or the other.
+
+Amy Ciminnisi 11:45
+
+That is so fascinating. It's like there's well, to me, you know, non non-researcher here, um, it just feels like there's no possible coincidental way. It's just figuring out exactly what happened there. That's really cool. Now that we are seeing um agentic attack frameworks like RTX, which have essentially like solved these constraints that the open AI swarm faced, you know, what changes for the defender, if anything? Are there still uh like behaviors that we can rely on to um detect them? What are what are your thoughts on um implications for the defender?
+
+SPEAKER_01 12:30
+
+Yeah, I tried to connect uh things like behaviorally from the the early swarms to like these modern agentic frameworks. And there do seem to be some things that transfer, but for the majority of like the specific technical techniques, there's no reason to think that um like an a swarm behind R-Techs or something would need to do all these these crazy tricks that the open AI models were doing. Um, so maybe the behavioral characteristics kind of stay. I've seen a lot about like the burst and pause timing. Like if these models are in some kind of reasoning loops, they may perform a bunch of actions and then take a minute to reflect on the results before doing another burst. Um I think the easy thing to do now is to like grab on to specific indicators relative to um the particular frameworks that we're seeing a lot, like RTEX and Cyberstrike, and uh the bad version of CAIRN that's out there.
+
+Amy Ciminnisi 13:38
+
+These
+
+SPEAKER_01 13:38
+
+all
+
+Amy Ciminnisi 13:39
+
+CAIRN.
+
+SPEAKER_01 13:40
+
+Yeah, yeah, public service announcement on the difference there. Um they they have specific user agent strings, they use particular libraries and things to make their requests. So I think there are pretty trivial indicators that you can put out there to try to detect if you're being um subjected to an attack from one of these. And I think it's tempting to say like to ignore that because the behavioral um techniques are still the same at the underlying level. But also, like in this case, speed is paramount, and I think that it is probably worth chasing like some easy to implement um analytics on like detecting these agentic frameworks, because that's you know, that seems like the the best way to get the fastest notification that you're under an agentic attack. And if that's the case, then you're gonna need to make decisions very quickly about cutting off access. Because um, in Google's Google Threat Intel's um report on RTEX and friends, they said they've seen like pretty comprehensive intrusions in time spans of four hours and as little as like 15 minutes. So yeah, you really have to be ready to make some some calls like in the moment if you're trying to like deal with one of these attacks.
+
+Amy Ciminnisi 15:15
+
+So for the security practitioners who are listening today and are worried about integrating these AI threats into their current models, um, whether it's because they're a really complex issue or they just have so many other competing priorities. You know, what what is your advice on where they should be focusing their time to harden their environment?
+
+SPEAKER_01 15:42
+
+Defense in depth still is like the best answer at a broad perspective. Since there's so much emphasis now on vulnerability discovery, like you do want to be paying particular attention to your internet-facing services and reducing that footprint as much as possible. Patch your known vulnerabilities, get your management interface interfaces off the internet as much as you can. Um, I do think SOCs need to have LLM capabilities to help them with log analysis. The one thing that has come across in a lot of these agentic frameworks is that they've been very noisy, and that can be a good thing, but it also means they're producing a lot of data, a lot of like telemetry that you may need to look through. And it seems like everyone who's had to deal with this has also had to lean on LLMs to sort through all of the um the flood of like log data that's coming in through one of these intrusions. And then lastly, I think like organizations will probably need to get creative um with regard to their like specific operations because it seems like the the options we have are just like not going to be enough for the asymmetry between attack and defense at this particular moment.
+
+Amy Ciminnisi 17:08
+
+And
+
+SPEAKER_01 17:08
+
+I think we may need to start considering ideas about like having um switches to disconnect things from the internet. Like if you're in the middle of one of these attacks and it's moving faster than you can keep up with it, you may need to to be able to like shut down non-essential services or things that um can buy you some more time to get an effective response together.
+
+Amy Ciminnisi 17:34
+
+Yeah. Start having these conversations now if you haven't already, and make sure that you are including them in your playbooks and things like that, so that if or when an incident occurs, you are prepared and everyone knows what they're supposed to do. Yeah, it's it's a scary time right now.
+
+SPEAKER_01 17:53
+
+Yes, scary, exciting. All of
+
+Amy Ciminnisi 17:57
+
+the things. Yeah. Well, Ryan, thank you so much for coming on again. Really appreciate it.
+
+SPEAKER_01 18:04
+
+Anytime.
+
+Amy Ciminnisi 18:05
+
+Everyone, thanks so much for listening to this episode. This is very obviously a quickly evolving space. Um, but do keep an eye out on our blog at blog.talosintelligence.com for any updates or breaking news. I'm sure we'll have a lot of that coming out. Thanks for listening and stay safe out there."
+92546a01e0b4,b88d2a45bc02,2026-12-02 08:15 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Security Affairs,Endpoint Security; Mobile Security,Article,GreedyRat Malware Uses Android TV Boxes for Proxy Fraud and Cloud Phone Farms,https://securityaffairs.com/204483/malware/greedyrat-malware-uses-android-tv-boxes-for-proxy-fraud-and-cloud-phone-farms.html,"Attackers can still push new samples through box upgrade channels, and detection rates for the malware remain very low","GreedyRat infects Android TV boxes to resell bandwidth, run proxy networks and create virtual phones for online fraud and cybercrime.
+
+A botnet called GreedyRat has been taking over cheap Android TV boxes and selling their owners’ internet bandwidth. XLab, the threat research team at QiAnXin, conservatively estimates more than 100,000 daily active nodes.
+
+XLab started its investigation on July 14, when its monitoring systems detected a Linux malware sample called daemon12138. The malware contacted aibigdatausa[.]com, a domain that received tens of millions of DNS requests and ranked among Cloudflare’s top 20,000 most queried domains worldwide. The earliest malware samples found date back to August 2023, while a command server domain, iot.pansy[.]pw, has been active since November 2022. Based on these findings, XLab believes the operation has been running for at least four years.
+
+The attackers make money by abusing bandwidth-sharing services. Each infected TV box runs between six and eight of these programs.
+
+“Unlike traditional botnets, it embeds the official SDKs of commercial bandwidth monetization platforms such as Pawns and Repocket, connecting unauthorized residential network resources to a mature traffic trading ecosystem, while simultaneously providing residential proxy and cloud phone services , forming a multi-channel resource monetization system.” reads the report published by XLab. “Based on its behavior of greedily stuffing 6-8 monetization SDKs into each controlled device, we named this threat GreedyRat .”
+
+XLab identified 15 services, including Pawns.app, Repocket, Honeygain, EarnFM and Bitping. These platforms promise users passive income by sharing their internet connection, but they also operate residential proxy networks. They pay users around $0.20 for every gigabyte of traffic routed through their connections.
+
+The sums add up. One Pawns.app account earned 1.15 bitcoin, about 560,000 RMB, between January 23 and September 7, and 100,000 Pawns nodes made $4,500 in July. Repocket passed $20,000 from July to October, and the group holds about 3 bitcoin across seven wallets. XLab’s monitored accounts have earned more than 2 million RMB in total, and the researchers estimate monthly income near 500,000 RMB once ad clicks, proxy resale and cloud phone rentals are counted.
+
+One account’s statistics showed more than 450,000 active devices on September 28, with 97.9% using residential IP addresses. XLab also collected more than 660,000 MAC addresses. Brazil generated the most DNS requests, accounting for 19.4% of the total. The United States accounted for just 4.2%, but provided the largest share of bandwidth because US residential IP addresses are more valuable.
+
+The infected devices include T95MAX, T95N, MXQ PRO, A95X F3 and HK1 RBOX TV boxes, as well as HY320 projectors running TXCZ firmware. XLab found that 83.4% of the collected MAC addresses belonged to four address prefixes: c4:2a:fe, cc:f3:05, 00:1a:79 and 68:1d:ef. These prefixes identify the companies that registered the address ranges, not necessarily the device brands or manufacturers. However, they can help identify devices that deserve closer inspection, especially if a TV box becomes unusually slow.
+
+Infection can happen before you buy the device. In 2025, an XDA Forums user found an A95X F3 Air downloading firmware A95X_F3_AIR_M-9.0.0-202502281521, which contained daemon12138. XLab hasn’t reproduced the process, so it can’t say whether the vendor’s servers were compromised or the vendor ran the malware.
+
+The group runs nas-lh[.]com, which sells boxes with the botnet preinstalled, under a slogan that translates as “Other people’s boxes only cost money, our boxes make money.”
+
+Technically, a small downloader fetches a signed configuration file, checks the signature, then downloads GreedyRat. The malware is written in Go, starts proxy services, reports device and network details, and connects to a control server at 38.46.222[.]130:1884 through the MQTT messaging protocol, with hardcoded credentials. The server sends a list of earning programs, and the malware places each one in a numbered systemServer slot and restarts it if it dies, which makes it look like a system process.
+
+The control channel supports 24 commands, including shell commands, app installs and removals, Android Debug Bridge access, DDoS attacks and configuration reloads. XLab received commands from August 21 to October 20, mostly repeated restarts and reloads. Nothing more interesting arrived.
+
+The most notable feature is the cloud phone, a virtual Android device that a customer controls remotely. GreedyRat creates them on infected boxes with QEMU or a Docker-based Redroid environment, and XLab says this is the first cloud phone farm seen using masses of real compromised devices. Each instance gets its own fake identity, including MAC address, IMEI, Android ID and GPS location, which suits coupon fraud, traffic manipulation, account farming and financial fraud.
+
+“Functionally, GreedyRat also goes beyond the scope of traditional botnets: in addition to conventional functions such as proxy forwarding, DDoS attacks, and ad click fraud, it also supports cloud phone functionality via both QEMU and Docker technologies. Attackers can distribute customized images or Android build property files to virtualize a phone on infected devices, providing services for black and gray market activities such as coupon fraud, traffic manipulation, account farming, and financial fraud.” states the report. “This is the first time in the industry that a cloud phone farm has been observed using a massive number of compromised real devices .”
+
+The group also sells services directly instead of only serving other criminals, with a proxy site at s.aibigdatausa[.]com and a cloud phone service at 149.28.91[.]84:80. On November 9, XLab and partners it didn’t name took over aibigdatausa[.]com, temporarily cutting the operator’s control. Attackers can still push new samples through box upgrade channels, and detection rates for the malware remain very low.
+
+Four of the SDKs, CastarSDK, PacketSDK, EarnFM and Honeygain, have already been targeted by industry action, and XLab considers OnlineSDK the most suspicious of the rest. The researchers recommend criminal investigations into the infrastructure, accounts and wallets, blocks on disclosed domains and IP addresses, and device-side abuse detection by bandwidth platforms. They also found a likely related domain, daem12138[.]com, with 80% confidence, and a trojanized Telegram APK that contacts dfa.tg56789[.]com.
+
+Defenders can start with these indicators:
+
+Domains: aibigdatausa[.]com, s.aibigdatausa[.]com, oss.aibigdatausa[.]com, iot.pansy[.]pw, nas-lh[.]com, daem12138[.]com, dfa.tg56789[.]com
+
+IP addresses: 38.46.222[.]130, 149.28.91[.]84
+
+Downloader MD5: 45ee3caf8a79f326e2f5f76c0f5281bb
+
+GreedyRat version 1199 MD5: 1db2b8ba7460b55ebea8920d2814b7bf
+
+Telegram APK MD5: 2069d6ebaf6a251e11051c567a419e04
+
+Process names: systemServer1 through systemServer12
+
+“The emergence of GreedyRat signifies that botnets targeting Android Boxes are evolving from traditional “attack tools” to “commercial distributed resource infrastructure.” the report concludes. “Moreover, the current mainstream security vendors have insufficient identification of this threat and extremely low detection rates for samples and infrastructure, so the harm is far from being eliminated.”
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, newsletter)"
 02e8e9165a2e,02e8e9165a2e,2026-12-01 16:59 UTC,Vulnerabilities & Patching,Bitdefender,Bleeping Computer,AI Security; Container Security; File Security; Vulnerability Management,Article,Docker Sandboxes bug could leak AI API keys via malicious updates,https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/,"A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers’ API keys to an attacker distributing malicious updates...","A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers’ API keys to an attacker distributing malicious updates to third-party agent kits.
 
 The flaw stems from how Docker Sandboxes reuses credential approvals and the lack of critical checks. When a developer approves a kit, Docker records which domains may receive the key. On subsequent runs, however, it checks only whether the developer approved the AI service.

@@ -1,9 +1,25 @@
 {
   "vendor": "Deloitte",
-  "generated": "2026-12-02 10:01 PHT",
-  "timestamp": "2026-12-02T02:07:05.469487+00:00",
-  "article_count": 15,
+  "generated": "2026-12-02 20:24 PHT",
+  "timestamp": "2026-12-02T12:29:54.142119+00:00",
+  "article_count": 16,
   "articles": [
+    {
+      "id": "f943d7673ca7",
+      "story": "f943d7673ca7",
+      "podcast": false,
+      "date": "2026-12-02T04:55:20+00:00",
+      "category": "Policy, Legal & Compliance",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Deloitte awarded DOJ Criminal Division Compliance Review Support task",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObjNSN3JGUlJ0aGJZbTZYSVgxSnpFMVE5VEZHZE1nZ05jZjkzcEVDOGxsMVNXWHJFNDg5Y0JRcjQzR1RubVUyTjktZEc1SzQtVEREbzdBUThoZ1kxb1p6NmlhaEwtSE1wNUFobVJkRjdkdjJlTTFMajl6bHU2bFRqYWtFTE93Tk05OW5jQnVHWTZXa096Xy1BN1JR?oc=5",
+      "context": "",
+      "modules": [
+        "Compliance Management"
+      ],
+      "full_text": ""
+    },
     {
       "id": "2cf07a1070f6",
       "story": "2cf07a1070f6",
@@ -69,22 +85,6 @@
       "full_text": ""
     },
     {
-      "id": "5e65c0f26c02",
-      "story": "5e65c0f26c02",
-      "podcast": false,
-      "date": "2026-11-18T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "Action1 repeats as top Houston firm on Deloitte's 2026 Technology Fast 500 as enterprise IT deals grow",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObC1JYjhKaVc4MUtsdG9lTHFpV2t5WXNTd19WM04xeUNqaEhabVdMRS1pLVJGaWduLUtjaWk0U2VnWWREcVJvZ092SjNyV0JWRmcyV05ha0gyNm04WTZaejR5TTNEUnlYcV84TnBGMkpiN1EtZnBrdDk1TUR4UGFjWXUzZkJweW5FbjJ2X3Y3T2RBd3E1MFc1cFkxRDM0bWU1bDExTEFya0dzREU?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "26e945e52440",
       "story": "26e945e52440",
       "podcast": false,
@@ -94,6 +94,22 @@
       "source": "Google News: Deloitte",
       "title": "Optery Ranked Number 47 Fastest-Growing Company in North America on the 2026 Deloitte Technology Fast 500",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWnVTc2pHcFE3V3VmSW1BYlVuNmxyNk81UVZYQjluUjYxNTBVcnZUQmw1RHhyWXY3TmRXa1M4WU1PVXY2R25CR0d2UVZpaXlOendjeHQ3NEVvOXlXUUhTTjBXWkxScURUWlRZUFk5Rk5aWG1hekVMZmg2Nl9lenZFWVJoYnV1N21NUzJFQzN4YXZmUWdid09BbXlOMnozV0xVckhTN3djcGlfeEViMFl2bnBucW54a0FxZTdCRVZISUlOdkE2VDREVWQzekZ0d0M3NjhzaE1qYThwcVJkQ0dRbExLUWE5SEl2Ni1rR2x2SnozSWNjdUQw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "5e65c0f26c02",
+      "story": "5e65c0f26c02",
+      "podcast": false,
+      "date": "2026-11-18T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Action1 repeats as top Houston firm on Deloitte's 2026 Technology Fast 500 as enterprise IT deals grow",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObC1JYjhKaVc4MUtsdG9lTHFpV2t5WXNTd19WM04xeUNqaEhabVdMRS1pLVJGaWduLUtjaWk0U2VnWWREcVJvZ092SjNyV0JWRmcyV05ha0gyNm04WTZaejR5TTNEUnlYcV84TnBGMkpiN1EtZnBrdDk1TUR4UGFjWXUzZkJweW5FbjJ2X3Y3T2RBd3E1MFc1cFkxRDM0bWU1bDExTEFya0dzREU?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -229,15 +245,15 @@
       "full_text": ""
     },
     {
-      "id": "c0739be40a54",
-      "story": "c0739be40a54",
+      "id": "967ced2aa085",
+      "story": "967ced2aa085",
       "podcast": false,
       "date": "2026-11-03T08:00:00+00:00",
-      "category": "Business & Industry News",
+      "category": "Product & Roadmap",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
-      "title": "AKAM to Report Q3 Earnings: Time to Buy, Hold or Sell the Stock?",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTFlMdkxpb2VTb0VyTHVrRnAybWMzUDZfWmFPcExhWGw5ak0tTWZjclZDdEQwc1kwUnhad1hWNmFtUXBhYUN3ZG1hTmhMYWxnV1M4dDBzYl9OX20tcXdkMFpURkpCQzNmTWtlbm5pTnBJbTBDX3pQaE14LUJiM0VzeU0yRTBndmlaZTJ3aFJxRWJVcEZJNndBVWRhaUU0WGNZR19XdzZScUtOck1HbnFLRlpMa014V01M?oc=5",
+      "title": "Deloitte expands Oracle alliance with new business group",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYnM4NGtOTWpaWVpRNUhRUUdzQXJNSldjN0xzYkVkenVvRWVCVnBrVi0zVnBZZXlVeEdXWUlJTTdnVmN4Z2k0blFQcG1GcVRoX25hbXJxZXlmb3RiV25fdzJzSWc1LTcwcDhHU1pqTk81a0I1cHY5bVBsN0xYOXUyc3JBVjlVcFN2bTFQbjln?oc=5",
       "context": "",
       "modules": [
         "N/A"

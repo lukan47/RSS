@@ -1,9 +1,41 @@
 {
   "vendor": "PwC",
-  "generated": "2026-12-02 10:01 PHT",
-  "timestamp": "2026-12-02T02:07:05.661484+00:00",
+  "generated": "2026-12-02 20:24 PHT",
+  "timestamp": "2026-12-02T12:29:54.394884+00:00",
   "article_count": 24,
   "articles": [
+    {
+      "id": "875cc7922bf0",
+      "story": "875cc7922bf0",
+      "podcast": false,
+      "date": "2026-12-02T08:15:45+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "PwC, Armadin partner to integrate agentic AI offensive security into cybersecurity consulting and managed services",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnVDb2VqVWRueUFvdzgzUTlmaWRVS0NCZ2Z1V1ViZXhFMUYtYUx2Z3ZTVWxDQWxhTXNndHJ2NDJuMVZrMTVrdFQ1VHdyZGJ3RC0xUy1GVG1zMHEtRjJiSHZ2aEFZRU1RLVpQZ0xoNTJ5N1lfdGZoZjQyYmt5UmtPYzR0TldmWTE5MjkwbHByNWo4c3VUb3NoYnl3N2ZIcnRSSUFQYlNtNXhRcEtNRWJuYXI1X3NMLTFHZEVlMnowWjZBUzdBODZVb29wcFczdTZnXzhWUUljZlZJV1R6YWQ4?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "71498f04f2b0",
+      "story": "71498f04f2b0",
+      "podcast": false,
+      "date": "2026-12-02T04:42:42+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "OT security and operational resilience leadership insights",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2ZKcTRqN2hJVGZTQll4LXhfOW56YUFSSFBtVVBoenIxS082bEYyWDA2ME5DUEswY0lxTFJoMEduOTJSd21wRkVmdU1lRE5zZURFd0FhMGo0ZW9ZeDdSTndUOXQ0Q0V5Z29Nd190c2VqT1dxVE10ZDVuX3ZFNTFJc2FOLXJVRUt0cWFvd0RNOGN4NjIzTk1OMllnQWl1YnlWb2FGRFBZSG8wS0w2cmVFZG9qdVpQNDBfdV9ZTktvZWR1VjBDM29YLXZGS0dHWUE2azVqQVpR?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "14354137d3fa",
       "story": "14354137d3fa",
@@ -197,38 +229,6 @@
       "full_text": ""
     },
     {
-      "id": "71498f04f2b0",
-      "story": "71498f04f2b0",
-      "podcast": false,
-      "date": "2026-11-14T02:31:44+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "OT security and operational resilience leadership insights",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2ZKcTRqN2hJVGZTQll4LXhfOW56YUFSSFBtVVBoenIxS082bEYyWDA2ME5DUEswY0lxTFJoMEduOTJSd21wRkVmdU1lRE5zZURFd0FhMGo0ZW9ZeDdSTndUOXQ0Q0V5Z29Nd190c2VqT1dxVE10ZDVuX3ZFNTFJc2FOLXJVRUt0cWFvd0RNOGN4NjIzTk1OMllnQWl1YnlWb2FGRFBZSG8wS0w2cmVFZG9qdVpQNDBfdV9ZTktvZWR1VjBDM29YLXZGS0dHWUE2azVqQVpR?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "c4672f6516b2",
-      "story": "c4672f6516b2",
-      "podcast": false,
-      "date": "2026-11-11T00:02:03+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Sustainability Reporting",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51dGFaV3c0dGZGV0pNTkpXaW9ncGRuRS1xY2FlTHpEQnBhUktySGpMTWFnME8xWnVhRVJMeUlUbEVGb0paY2l0WGZTZXFpM3hrV0w1MElEUFpUTFhvT3RuTW93UGE3dHVDZnBIdldRclFiV1ZacTZqMk5KOA?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "1db6e3df0f03",
       "story": "1db6e3df0f03",
       "podcast": false,
@@ -309,22 +309,6 @@
       "full_text": ""
     },
     {
-      "id": "590fa327f3c3",
-      "story": "590fa327f3c3",
-      "podcast": false,
-      "date": "2026-11-06T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Oil and gas CFOs: Separate IT gaps from strategic tech investment",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQajRtY1RteHZFQkZCMkFMeXZDUjh3ak9ra3dGeWY4QmNFMEFhT1d4My00MS11UzNDODdwTlFSd1Q2R2JvenM2QjhJYWY3enFIdlVNWkhRaHRNNHlKb0NTVW5xaGUzclZ4T2U4MmZaYmlLN1RJSXlXNzRIMTFVelg1bkJXdzBTOFZfamF0bVZFQmRlS3kzT04tUjJWOHVidw?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "b9205073cd7b",
       "story": "b9205073cd7b",
       "podcast": false,
@@ -334,6 +318,22 @@
       "source": "Google News: Accenture",
       "title": "PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "6a4eb5cbae29",
+      "story": "6a4eb5cbae29",
+      "podcast": false,
+      "date": "2026-11-05T08:00:00+00:00",
+      "category": "Policy, Legal & Compliance",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "DHS to face aggressive investigations, oversight in next Congress",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWpacWlyQUx5dWpNekhJSTQwaGRjajVNa1d6TFFXT2wxWWlnMm5lVDBYRFNHSVVkSVlyaVhTekljWEItRll3SDdBNkh0dWZkUkdlSk5rX280V3dFVGZka3lETXRmdkFMTHNSQ0Q5bENQRFBDVEdieWlXdm5xZFN4QUVGc3JuaDdjY3BhWVFVTGxpNmxmSk5iaEZYX3FuRzhMNjdyMmhTLUYyLUo4cHhNeEgzRQ?oc=5",
       "context": "",
       "modules": [
         "N/A"

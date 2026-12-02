@@ -1,4 +1,21 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+20178c63418b,20178c63418b,2026-12-02 09:56 UTC,General Security News,SentinelOne,Help Net Security,Other/General,Article,US startups chasing funding are lured to Europe and robbed of crypto,https://www.helpnetsecurity.com/2026/12/02/fbi-tech-startup-investment-fraud/,The supposed investors ask founders to meet in Europe to finalize the deal,"Criminals posing as European venture capitalists are targeting US tech startups with months-long investment talks that end in stolen cryptocurrency, the FBI has warned. The impostors use public information from investment websites or conferences to identify potential targets.
+
+How the scam works
+
+The impostors send unsolicited emails offering to invest, then negotiate the terms of a deal. Talks can last several months and may involve signing nondisclosure agreements, contracts, letters of intent, or convertible notes. A convertible note is a short-term debt instrument that typically converts into equity in a future funding round.
+
+The supposed investors ask founders to meet in Europe to finalize the deal. The FBI lists meetings in Amsterdam or Barcelona as common signs of the scheme.
+
+The scammers typically ask startups to show they hold cryptocurrency worth at least 10% of the proposed investment as collateral. They may say the funds are needed to set up an escrow account, show that the company can pay interest on the loan, or cover an upfront interest payment or commission.
+
+“When asking for proof of cryptocurrency, the criminal actors direct the victim to provide their private keys, transfer the cryptocurrency to a wallet controlled by the criminal actors, or connect their cryptocurrency wallet to a malicious site. The criminal actors then steal the victim’s funds and cease all communication,” the FBI explained.
+
+What founders should watch for
+
+Investors routinely review a startup’s finances and may ask for financial records. The FBI flags requests for proof of a lump sum to prepay interest or fund an escrow account. It also warns founders to be wary of investors who insist on using cryptocurrency or claim the process is standard in Europe.
+
+The agency advises founders to verify the investor’s identity through third parties and check whether the investor can legally and financially close the deal."
 60befafff472,60befafff472,2026-12-02 01:37 UTC,General Security News,SentinelOne,CSO Online,Mobile Security; Identity Security Posture Management,Article,Google Authenticator outage is a stark reminder of the hazards of dependence on a single source,https://www.csoonline.com/article/4255423/google-authenticator-outage-is-a-stark-reminder-of-the-hazards-of-dependence-on-a-single-source.html,"“First, only iPhones on iOS 27 were affected","The Google Authenticator app went dark on Monday for some iOS users, a segment of whom were then unable to access critical applications.
 
 The Google statement on X merely said, “there was a bug in the latest update to the Google Authenticator app, v5.2.2, which affected a small set of iOS users, limited to iOS 27. We halted the rollout of the update for a few hours to fix the code and a fix is now rolling out in the App Store. Your Google Authenticator codes will be intact once you update to the new version, v5.2.3. We’re very sorry for the inconvenience.”

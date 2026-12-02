@@ -1,9 +1,25 @@
 {
   "vendor": "WWT",
-  "generated": "2026-12-02 10:01 PHT",
-  "timestamp": "2026-12-02T02:07:05.813063+00:00",
+  "generated": "2026-12-02 20:24 PHT",
+  "timestamp": "2026-12-02T12:29:54.562329+00:00",
   "article_count": 17,
   "articles": [
+    {
+      "id": "892cb59e72d2",
+      "story": "892cb59e72d2",
+      "podcast": false,
+      "date": "2026-12-02T09:57:00+00:00",
+      "category": "General Security News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "Lancashire MP named as Wetland Champion by WWT - this is what she\u2019s doing",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNFBra2NJZFNVRDNrSEJtUEdVRm8tNFF2N0h2T3dKanlSRjFVejAtUDliSEw1bExib1JIMnJ6R3hsMG9fRjBDZll3LU9IOHdTMlp6WVF4cVhwLVZJLVMtdGF3LUNmNXdiRmNwWXNxVTRqUlBFTHdaTGRiZm0tQkR5ZmxBNkNpa2NEaWZZMFdxcW90Qm5aLXRlSkYxd3MtTEhDczJVa0ZjVTN5S1FSbzBsS2xsVW9JaDg?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "2bc159c53d10",
       "story": "2bc159c53d10",
@@ -81,6 +97,22 @@
       "context": "",
       "modules": [
         "AI Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "734217f0c52e",
+      "story": "734217f0c52e",
+      "podcast": false,
+      "date": "2026-11-23T22:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "Group takes Tinubu campaign to nine LGAs in Kogi East",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLVZETVpha2pWSW8xeGdPUUJ4VkdFcUV1T0k0Qy01S0lMTnhIUXI2Z3FpZGZZSC02aTgxN0xSdE44RGdfcVdscjZIZkRnYTJoWU5WaDU0TEhqX01abEs5SjNxa0tKb3NKZWE4RVZqT0YwSUw1NnZNTWwwaG8xRGQtc2x3UnVyTE12X0HSAY8BQVVfeXFMTVp4Y1IyN1hWWG1CUUZzWkVQbnoybm4xTjdmYUlGSDBteXpCdlJoRmtNNFlnR2s5LU0zUnJmR19ZQjBzTW81TFQweXctdDhVNG9VVVhTQ2JDbno4WjV0VURZLXFUSlVTMVY4QWFSVnd5Vm1uVE4tbFMyZkdsYlVKdWUycXo1eDJxajBMZEJuRXM?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
       ],
       "full_text": ""
     },
@@ -241,38 +273,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "95b09f02e8f4",
-      "story": "199d8d4d39d0",
-      "podcast": false,
-      "date": "2026-11-02T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "Athletics Announces Technology and Athletics Partnership with World Wide Technology",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTNpZDFWcnI4dnQ5a2Y3SkJYSTNZREloWTdibDRCM3VTY05WQzhmSEkwbElUVE5XSEpZQ3lfVWU5S0dFaEJnR0I0YV91SWRkRmYwX0lncXdPNzJCOFA3b3FvNzV1M1lWZDlzWkEzRDd1bHlOb3hCWDRLbUdNNUc1Q1p0Z0VGQnRiMzZuZllGOUQwM2dNMGF1ME1mQkZMZjBEWWhKcTFYRGZYY0prX212OXJKVlNIT3Q5dmtmQQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "f820b50051a2",
-      "story": "34489abc06ce",
-      "podcast": false,
-      "date": "2026-11-02T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "Mizzou basketball adds St. Louis-based World Wide Technology as jersey patch sponsor",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY3ptbEVJWTdvd3JnSnd5dzRXYjVBZnFETUhPXzA3aWxiLXBzYS1IRHZueVhJMy1HckpvcGFDTTY4d1F2SzBUa1RlalhPQnY5UXQ2ZFZqajJJMTZUZnR4bzlaQ1FxbmxQcDhaQjN0MlNLUjVaZG5rVVE0V09fMDZKcDdLSzN4MlVtYVhPR3RFTV9kZG81cF9RaW5QejdzS1FpalFKRjg4OEo2eXIx?oc=5",
-      "context": "",
-      "modules": [
-        "Vulnerability Management"
       ],
       "full_text": ""
     }
