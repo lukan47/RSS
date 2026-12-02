@@ -1,4 +1,77 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+b1454b101e1a,b1454b101e1a,2026-12-01 13:00 UTC,Product & Roadmap,Wiz,Wiz Blog,Vulnerability Management; AI Security; Threat Intelligence; Attack Path Prediction,Article,Wiz Green Agent is now generally available: Remediate risks at AI speed,https://www.wiz.io/blog/wiz-green-agent-generally-available,"Now, autonomous attack software can read that patch, deduce the flaw it fixes, and launch a working exploit without human intervention, as Google Threat Intelligence Group...","A security patch used to buy defenders time. Now, autonomous attack software can read that patch, deduce the flaw it fixes, and launch a working exploit without human intervention, as Google Threat Intelligence Group recently documented in the wild. In cloud intrusions like the Storm-0940 campaign tracked by Wiz Research, AI agents using the ARTEX framework handled the hands-on work and reached privileged cloud access in under three hours.
+
+These attacks chain small exposures, such as a leaked credential, an over-permissive pod token, or an exposed CI secret, into a direct path to critical cloud assets. Remediation has to work in reverse. Breaking those chains of risk requires knowing which link is safest to cut, who owns it, and how to make the change without disrupting production. Manual triage struggles to keep pace with that clock.
+
+Wiz Green Agent, now generally available, helps teams make that call and act on it right away. It investigates Issues across cloud and code, reaches a verdict, finds the owner, and builds remediation plans that break the risks in the toxic combination. With Green Agent in Wiz Workflows, teams can go from detected risk to verified risk reduction in minutes, guiding and automating their response at their chosen level of autonomy.
+
+AI has enhanced coding velocity for engineers; the Green Agent from Wiz offers a similar increase in velocity for security engineering work.
+
+Matthew Blackert Security Operations Manager, project44
+
+Investigating Issues like a security expert
+
+When attackers can reach privileged access so quickly, defenders can't afford to lose time in investigation: confirming whether a risk is exploitable and urgent, finding the right owner and figuring out a safe fix. Green Agent uses the full context of the Wiz Security Graph to run this investigation in minutes across five pillars:
+
+Ownership Discovery: Correlates commit history, resource tags, cloud logs, CMDB integrations, Service Catalog mappings, and Projects to identify who owns the resource and who's best placed to fix it.
+
+Verdict Analysis: Evaluates the attack path for mitigating controls, environment context, and past resolution history to decide whether an Issue requires remediation, warrants a severity adjustment, or can be ignored.
+
+Code to Cloud Mapping: Traces the affected cloud resource back to the repository, IaC file, and commit that created it to pinpoint the root cause in code.
+
+Remediation Plan Creation: Builds tailored plans to break the links in the toxic combination across contain, mitigate, fix, and harden strategies, plus security orchestration when runtime validation or additional connections are needed for better analysis. To execute plans or when fixes take time to apply, it suggests quick mitigation and containment actions via Cloud Remediation.
+
+Code Fix Generation: Leverages deep code analysis to create Pull Requests and code fix guidance for coding agents.
+
+The Green Agent that surfaces the most suited owner has been really helpful. We'd typically have to get the Wiz Issue and then go to our SIEM to look up changes to our cloud resources to find the right owner. With the Green Agent it's surfaced automatically in the Wiz Issue and is incredibly valuable in finding the right person so our developers can quickly remediate.
+
+Eric Tu, Product Security Engineer, Rogo AI
+
+This single investigation gives both security and development teams clear guidance to work from. Security teams can triage the risk and act immediately if needed, and developers know exactly what to change and where.
+
+Introducing Remediation Plans: The right response for every type of risk
+
+The investigation helps teams determine what needs fixing and where, but business context decides what can actually ship. A service that’s intentionally public, a team in the middle of a release, or a CVE with no patch yet can each rule out the obvious fix, at least for today.
+
+Remediation Plans are built for those moments - reflecting how remediation actually happens, continuously and in context. Sometimes a team can fix the root cause right away; other times they need to contain an exposure now while a permanent fix rolls out. Green Agent shapes each plan around exploitability and the business impact of the Projects the workloads sit in, giving security and development teams the flexibility to respond without taking down a live service the business relies on.
+
+For security teams:
+
+Contain: Immediate actions to stop exposure right away, such as isolating a workload or revoking an over-permissive role.
+
+Mitigate: Compensating controls to reduce exploitability when a patch doesn’t exist yet or a permanent fix is in progress, such as adding a WAF rule or restricting the network.
+
+Security orchestration: Connections needed to close visibility gaps to enhance Green Agent’s plans, such as deploying the Wiz Runtime Sensor for runtime validation.
+
+To put these plans into action, Green Agent surfaces any Remediation action deployed in the environment, so teams can contain or mitigate directly from Wiz.
+
+For development teams:
+
+Fix: Remediate at the root cause, whether that means upgrading a dependency, applying a patch, or changing the IaC that defined the resource.
+
+Harden: Keep the same risk from returning by strengthening pipelines, implementing CI/CD checks, or adopting hardened images such as WizOS.
+
+Developers can open a pull request with the code change in one click or send the fix to a coding agent to implement the code changes.
+
+An attack only works if every link in the chain holds, and breaking one is enough to stop it. Instead of waiting on the one perfect fix, teams can choose the path that fits the moment, whether that's containing a resource in the interim or shipping a code change with the next release.
+
+Fixing as fast as it’s discovered with Wiz Workflows
+
+Let’s take a critical Issue that an agentic attacker could hunt for: a publicly exposed vulnerable VM with access to sensitive data. Green Agent investigates, confirms the workload is exploitable, finds the owners and builds the remediation plans.
+
+To respond as soon as the risk is discovered, at a chosen level of autonomy, and at scale across every Issue of this type, we can leverage Wiz Workflows:
+
+For fix and harden plans, we can take a human-on-the-loop approach. The Workflow executes the actions in the plan, whether that's opening a PR to patch the vulnerability or sending the fix to a coding agent. The owner is notified of each step after its execution, and every outcome is logged.
+
+For contain and mitigate plans, we keep a human in the loop. The owner approves the remediation plan generated by Green Agent before a Remediation action such as removing public access or revoking the VM's access to sensitive data is performed.
+
+Once a change lands, Wiz rescans the workload to confirm the attack path is broken and closes the Issue only when the risk is gone. The VM is fixed, and every Issue like it now follows the same path from detection to verified fix. Attackers no longer wait for a patch window, and with discovery and response in the same motion, defenders don't have to either. Workflows enables closed-loop remediation and the start towards self-improving loops.
+
+Put Green Agent to work in your environment
+
+Offensive AI frameworks like ARTEX have shown what intrusions at machine speed look like in practice, probing cloud environments around the clock and chaining small exposures before a traditional ticket even reaches the right team. Defending against that pace does not mean rushing risky changes into production. With Green Agent investigating priority Issues, generating tailored Remediation Plans, and connecting into Wiz Workflows, security and development teams can shut down attack paths in the way that makes sense in their environment as soon as risk appears.
+
+Green Agent is now generally available to Wiz customers. To see it in action, request a demo or explore our guided tour."
 a956b515a502,a956b515a502,2026-11-30 17:08 UTC,Product & Roadmap,Wiz,Wiz Blog,Endpoint Security; AI Security; Code Security,Article,Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview,https://www.wiz.io/blog/wiz-workstation-sensor-public-preview,"Why Agentic Endpoints Break Traditional Security Boundaries Traditional endpoint detection and response (EDR) tools remain essential for catching binary malware, ransomware, and...","Local AI agents have turned everyday employee laptops into agentic endpoints. Beyond engineering, product managers, analysts, marketers, and finance teams now use tools like Claude Code and Cursor to build apps, pull open-source packages, and query company data and cloud environments. Because those agents act autonomously on machines holding cloud keys and repository tokens, a rogue agent or malicious package on a laptop can quickly become a production cloud incident.
 
 Today, the Wiz Workstation Sensor enters Public Preview, giving security teams visibility into local AI and supply chain exposure, mapping what each machine can reach in the cloud, and stopping threats on the workstation before they hit production.

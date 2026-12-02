@@ -1,4 +1,42 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+df904d3de667,df904d3de667,2026-12-01 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Network Security,Article,"Washington, D.C.’s Capital One Arena Scores With Fans, Assisted by New Technology",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/washington-d-c-capital-one-arena-scores-with-fans-assisted-by-new-technology.html?source=rss,"The data will also be used to track trends and allow the arena to surprise fans with special offers based on foot traffic and available inventory; for example, Myers mentioned...","Sports and Music Fans Appreciate a Frictionless Retail Experience
+
+Retail is an essential component of any event at Capital One Arena. Whether it’s scanning a digital ticket for entry to the venue, purchasing concessions to enjoy during a game or nabbing a concert T-shirt to memorialize a night with your favorite musician, it all demands modern technology to reduce friction and optimize the customer experience.
+
+According to Cisco, “Improvements include enhanced connectivity and wayfinding, in-event engagement capabilities and technology designed to improve the experience from entry through the event.”
+
+Among the planned uses for fan data to enhance the arena experience: alleviating congestion at concessions, bathrooms and ride shares. The data will also be used to track trends and allow the arena to surprise fans with special offers based on foot traffic and available inventory; for example, Myers mentioned the possibility of a two-for-one deal on hot dogs when a particular area might be showing low foot traffic.
+
+FIND OUT: How a CX maturity assessment can elevate your organization’s customer experience.
+
+Network Upgrades Required a Conscious Consideration of Security Needs
+
+Myers noted that security was a major consideration throughout the tech upgrade.
+
+“Security is foundational in modern sports and entertainment. A venue like Capital One Arena isn’t just a building; on game night, it is processing a high volume of cashless transactions, supporting live television production and connecting thousands of fans, employees and arena systems,” he said.
+
+“This also means that arenas are high-value targets when it comes to bad actors and threats,” Myers continued. “Capital One Arena has a comprehensive security approach that includes several partners, including Cisco.”
+
+The security concerns at a major venue aren’t solely digital. Physical security can also be enhanced through data analytics. Myers mentioned the use of data to make decisions about where to place police and security officers, especially after an event concludes.
+
+Tech Upgrades Anticipate Future Needs at Capital One Arena
+
+When partnering with Cisco, Monumental wasn’t only looking for present-day upgrades; the vision encompassed future needs, as well.
+
+Myers explained that, together, they laid out a roadmap for an ongoing transformation, which includes three layers.
+
+A network built to see and respond: “Cisco Wi-Fi 7 gives us the capacity for a full building. Cisco Spaces turns that network into a source of anonymized, aggregate movement data. That lets us anticipate concession lines, post automated wait times on signage, and dial back lighting and HVAC in areas that aren't in use. Cisco's platform capabilities also help our engineers act in real time, such as rerouting connectivity around a disruption or rebalancing Wi-Fi coverage during a sold-out concert.”
+
+A data platform that connects the building to the fan: “Our enterprise data platform is now in production, with governance in place so the data is trusted and used responsibly. Over time, we're combining ticketing, concessions, retail, digital and venue data into a unified view of the fan. That's how we'll personalize the experience; for example, by tailoring offers, content and wayfinding to a fan's preferences instead of treating every guest the same.”
+
+New experiences on top: “Once the network and data are in place, new experiences are software and configuration changes, not construction projects.”
+
+“When we designed the transformation, we designed the network and the data foundation together, because the best fan experiences come from knowing what's happening in the building in real time and acting on it,” Myers said."
+af3651a2de3b,af3651a2de3b,2026-12-01 11:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security,Article,"The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/,"AI agents change how vulnerabilities are discovered, validated, and weaponized","Security product testing requirements are changing rapidly. AI agents change how vulnerabilities are discovered, validated, and weaponized. The barrier to entry is being lowered as AI can reduce both the expertise and effort required in the attack process. Organizations face growing pressure to keep pace as agent capabilities develop and exploitation windows shrink.
+
+Independent evaluation matters now more than ever. It can assess how well vendor solutions work in representative customer environments, test whether implemented fixes work, and measure how quickly defenses respond to and contain an attack.
+
+The accompanying document is a deep dive into existing practices and proposes a future model for continuous independent assurance. It explores how adaptive testing and repeatable evidence can support better security decisions, alongside the research needed to establish what works and what it costs to sustain."
 0114a7e71149,0114a7e71149,2026-11-30 14:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Launches Security Operations Solution with AWS for the Agentic Era,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss,""" Built in collaboration with AWS to reduce setup work and expand security visibility Splunk SecOps on AWS helps teams use the telemetry they already have through guided setup,...","News Summary:
 
 Democratizing security operations for the Agentic Era: Developed by Cisco leveraging AWS services, Splunk SecOps on AWS delivers machine speed security for organizations of various sizes.
@@ -56,6 +94,7 @@ About Cisco
 Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company."
+527cd326892b,527cd326892b,2026-11-30 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security,Article,Jeetu joins TBPN to highlight Cisco’s open-source security collaboration with OpenAI,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/jeetu-joins-tbpn-to-highlight-cisco-open-source-security-collaboration-with-openai.html?source=rss,,
 dc6a2f9613f3,dc6a2f9613f3,2026-11-25 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence,Article,"Oh, is it Thanksgiving? I hadn’t noticed!",https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/,(Cybersecurity Dive) OpenAI and Cisco unveil AI-assisted Linux security tool to block exploits before patching OpenAI and Cisco have teamed up to launch Shirudo (meaning...,"I tried hard not to write another typical “Thanksgiving article.” Obviously, I failed. But you know what? It is Thanksgiving week here in the U.S., and coming up with fun, interesting, short form topics is hard, especially when you’re fighting the weight of Tradition expected this week. So instead of me writing something insightful, you’re getting some things I’m thankful for. Even that’s harder than you might think, because there are so many things, and this is just the newsletter introduction, after all.
 
 Let’s start off with something I’m pretty sure none of us are thankful for: threat actors. Seriously, screw you guys! I know I'd be out of a job without you, but that’s just another way of saying “I coulda been a professional bagpiper.” There are days when that doesn’t sound so bad. So, no gratitude coming your way, people!
@@ -3918,161 +3957,6 @@ In response to these vulnerability disclosures, Talos is releasing a new Snort r
 Snort 2 rule coverage: 1:67457, 1:67456, 1:67459, 1:67458, 1:67463, 1:67462, 1:67461, 1:67460, 1:67455, 1:67454, 116:96, 116:97, 1:67445, 1:67444, 1:67451, 1:67450, 1:67447, 1:67446, 1:67449, 1:67448, 1:67469, 1:67468, 1:67465, 1:67464, 1:67471, 1:67470, 1:67475, 1:67474, 1:67473, 1:67472, 1:67484, 1:67483, 1:67254, 1:67255
 
 Snort 3 rule coverage: 1:301740, 1:301741, 1:301743, 1:301742, 1:301739, 116:96, 116:97, 1:301734, 1:301737, 1:301735, 1:301736, 1:301746, 1:301744, 1:301747, 1:301749, 1:301748, 1:301751, 1:301685"
-096bc783d5e0,096bc783d5e0,2026-11-10 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,The Ripple Effect: How Mentorship Transforms Lives,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/the-ripple-effect-how-mentorship-transforms-lives.html?source=rss,"I was the youngest of four kids, and suddenly my mom — with only a high school diploma, no job, and no child support — was faced with raising four children alone","When I was six years old, my father left our family. I was the youngest of four kids, and suddenly my mom — with only a high school diploma, no job, and no child support — was faced with raising four children alone.
-
-A year later, Coach Weir recognized I was a kid who needed direction and introduced me to wrestling. He drove me to tournaments up and down the East Coast, pushed me academically, and encouraged me to make good choices. Wrestling eventually took me to Rutgers University, where I competed at the Division I level and became team captain.
-
-But Coach Weir’s greatest gift wasn't wrestling. He gave me an opportunity and showed me what happens when someone invests in another person.
-
-“Culture is our operating system”
-
-Wrestling taught me that success comes from fundamentals practiced consistently: Preparation, accountability, resilience, integrity, and continuous improvement.
-
-Those lessons followed me to Cisco, where I lead the global team responsible for our Wells Fargo relationship.
-
-The C2X Academy creates a community where mentors build leaders, one student at a time.
-
-We've learned that great doesn’t happen by accident. Culture is our operating system.
-
-Our team follows 33 fundamentals called The Cisco/Wells Fargo Way. Each week, a teammate from somewhere around the globe shares their personal story and what that week's fundamental means to them.
-
-Suddenly, a colleague thousands of miles away becomes more than a name on a Webex screen. We build trust, understand one another, and become more invested in each other’s success.
-
-We share these stories with Wells Fargo colleagues, too. What started as an internal initiative has become part of how we strengthen customer relationships and differentiate ourselves as a partner.
-
-That same philosophy lives at C2X
-
-In 2014, two partners and I opened C2X — Commitment 2 Excellence Wrestling Academy — in a 2,400-square-foot warehouse in Fort Mill, South Carolina.
-
-Like Cisco, we've made culture intentional. Our 24 fundamentals, The C2X Way, include: Listen Generously, Walk in Others' Shoes, Assume Positive Intent, and Practice Blameless Problem-Solving.
-
-Today, C2X is a nonprofit where 10 former collegiate wrestlers coach and mentor more than 200 young people annually. Beyond wrestling, we provide academic support, college recruiting guidance, mentorship, and scholarships for families in need.
-
-The impact goes far beyond the wrestling mat.
-
-Two former wrestlers dreamed of becoming firefighters. We connected them with a C2X family member who leads Charlotte Fire Academy. Today, both serve their communities as firefighters.
-
-Tim (left) with C2X partners Tom Tanis, previous Division I All-American at Rutgers, and Vas Lahanas, a former NCAA qualifier at the University of Maryland.
-
-Another graduated from the University of Virginia after we helped negotiate $250,000 in wrestling scholarship support. He’s now preparing for medical school.
-
-And two young men who attended our first practice in 2014 returned after successful Division I wrestling careers. Today, they’re C2X coaches, investing in the next generation.
-
-The ripple effect
-
-We're now preparing to open a state-of-the-art facility, expanding our reach to approximately 350 young people annually. I'm especially proud that Cisco will support this next chapter with technology to help our athletes train, study, learn, and thrive. CX2 has also been accepted into Benevity, Cisco’s matching gift program.
-
-When I walk into C2X, I think about looking into the stands and always finding my mom. And I remember Coach Weir making room in his car for one more kid.
-
-Neither could have imagined where those sacrifices and acts of kindness would lead. But I see it now.
-
-It’s the culture I strive to create at C2X and the culture we've built with our Cisco/Wells Fargo team: Give someone an opportunity. Believe in them. Help them become more than they thought they could be.
-
-Then, watch the ripple effect continue.
-
-You may also like…
-
-Discover how a culture of support helped James Lovell scale his career at the biggest company you’ve never heard of.
-
-How Laura Tinnelly helped build Cisco’s AI Presentation Coach, proving anyone can innovate.
-
-Monica Naim shares her journey from homelessness to Cisco and how Sleep Out helps youth find hope and stability.
-
-Related links
-
-CX2 Academy
-
-Employee Giving and Volunteering
-
-Cisco Corporate Social Responsibility"
-4dec75c5c633,4dec75c5c633,2026-11-10 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,TiffInTech explains the server room problem,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/tiffintech-explains-the-server-room-problem.html?source=rss,,
-7b7b3a2f1175,7b7b3a2f1175,2026-11-09 20:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Unveils Frontier AI Red Teaming and Agent Observability to Secure the Agentic Enterprise,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-unveils-frontier-ai-red-teaming-and-agent-observability-to-secure-the-agentic-enterprise.html?source=rss,"<img src=""https://newsroom.cisco.com/c/dam/r/newsroom/en/us/assets/a/y2026/m11/cisco_anthropic_1200x675.jpg"" width=""450px""><br>Cisco innovations offer enterprises an always-on trust loop to secure, govern, and observe increasingly capable AI agents and complex enterprise AI deployments.<br><b>More R","News Summary:
-
-Cisco AI Defense's adaptive AI red teaming framework is adding Anthropic's Claude Mythos, harnessing advanced adversarial reasoning to simulate real-world attacks on AI agents.
-
-With Cisco’s enhanced Tokenomics, organizations can optimize AI spend to defend what matters most by connecting agent cost directly with ROI in real time.
-
-Cisco IQ, which leverages decades of vulnerability and troubleshooting data, now correlates live threat detection data with potentially exposed network infrastructure at machine speed to accelerate remediation.
-
-Together, these innovations offer enterprises an always-on trust loop to secure, govern, and observe increasingly capable AI agents and complex enterprise AI deployments.
-
-MELBOURNE, Australia, Nov. 10, 2026 -- CISCO LIVE APJC -- Cisco (NASDAQ: CSCO) today announced it is adding Claude Mythos to AI Defense for red teaming AI applications and agents, empowering defenders to stress-test AI systems with frontier adversary reasoning. Coupled with new Splunk Agent Observability and Cisco IQ advancements, Cisco is preparing enterprises for a new era of trust that requires securing, observing, and governing agents at machine speed.
-
-“You cannot scale what you cannot secure, govern, or observe,” said Cisco President and Chief Product Officer Jeetu Patel. “By uniting frontier-level AI runtime protections with machine-speed agent quality controls, we are building a continuous trust loop: protecting agents from compromise while ensuring every token spent delivers measurable business value.”
-
-As AI agents proliferate and connect to complex tools and sensitive data, 81% of ITOps and engineering professionals cite increased cooperation between security and observability teams, according to a global Splunk research report last month. Cisco’s Splunk and AI Defense innovations equip security leaders to account for token spend and effective tool use while conducting tailored security testing against highly capable AI agents.
-
-Since Cisco launched AI Defense in January 2025, it has helped hundreds of customers identify critical flaws in AI models, applications, and agents before they reach production. Its adaptive red teaming allows security teams to quickly build customized, multi-step attacks on target systems to uncover specific risks. Claude Mythos will augment this framework with advanced reasoning that plans tests that matter and translates the results into attack ideas for each system.
-
-Features include:
-
-Realistic Adversarial Ideation: generates multi-step, contextual attack paths designed to help identify subtle vulnerabilities across complex architectures.
-
-Secure, Contained Access: By design, customers interact only through AI Defense's structured interface: Customers have no open-ended prompt access.
-
-Audit Trails and Repeatable Results: AI Defense records each testing action for audit, and results can be carried over to inform follow-up attack loops.
-
-“Enterprises are increasingly building AI agents into their core operations and want to test those agents thoroughly before putting them into production,” said Michael Moore, Cybersecurity Lead at Anthropic. “By bringing Claude Mythos to Cisco AI Defense, Cisco can help security teams red team their agents with advanced reasoning that plans tests and generates attack ideas for each system.”
-
-Cisco engineered AI Defense to use Claude Mythos with multi-layered safeguards:
-
-Registered, Authorized Targets: Operates exclusively against targets explicitly registered, owned, and authorized for testing by the enterprise customer; it cannot scan arbitrary internet infrastructure.
-
-Named Operator Attribution: Every red teaming engagement requires authentication and is cryptographically tied to a named enterprise operator.
-
-Revocable Execution: Engagements run with a fixed job and objectives defined by the human user, with time-bound sessions that can be halted on demand.
-
-Dual-Layer Oversight: Product-level controls in AI Defense operate alongside program-level safeguards and monitoring.
-
-Closing the Loop: From Test Findings to Measurable Agent ROI
-
-Frontier AI models can excel at complex security tasks such as crafting AI red teaming strategies. That capability cuts both ways. AI is lowering the barrier to entry for attackers just as many enterprises are working to balance security, governance, and ROI considerations across growing AI portfolios.
-
-For organizations to confidently deploy AI agents at scale, they need unified, real-time visibility into AI agent cost, business performance, and quality. Cisco is bridging the trust gap with new Splunk Agent Observability enhancements:
-
-Tokenomics: cost governance, soon to be available in AWS Marketplace, that ties AI spend to output quality. Using usage data from Amazon Bedrock and Amazon CloudWatch, it pairs each agent's cost with evaluations that grade the quality and impact of its work, giving organizations a single view of AI ROI. This extends the token-spend attribution launched at .conf26, which tracks costs across AI agents and coding tools such as Claude Code, Codex, and Cursor.
-
-Eval-G1 Evaluation Models: Splunk Agent Observability extends our support for turning agentic traces and expert feedback into custom small language models that execute evals and guardrails at up to 98% lower cost than a commercial LLM. These next generation Eval-G1 models deliver evaluation response times 2.5x faster than traditional LLMs and enable real-time agent control with high accuracy.
-
-The Evaluation Tuner: Teams can turn their agentic traces and subject matter expert feedback into fine-tuned evaluator models to enforce quality standards and steer agents at machine speed.
-
-Adaptive red teaming with Claude Mythos is coming soon for select enterprises. Tokenomics will be available in private preview in December, with general availability in AWS Marketplace early 2027. The evaluation models and the evaluation tuner are generally available starting this month.
-
-Connecting Infrastructure Exposure to Security Action with Cisco IQ and Cisco Data Fabric Powered by the Splunk Platform
-
-While understanding vulnerability exposure is critical, defenders must also accelerate how they remediate risk across complex enterprise estates. Cisco IQ identifies critical exposures, and the powerful ecosystem of Cisco Partners and Professional Services turns insight into action. Partners help deliver remediation at scale and modernize infrastructure, and Cisco Professional Services bring deep expertise to put new Cisco capabilities into practice. Together, Cisco and its partners can help streamline operations and future-proof your IT infrastructure for the AI era.
-
-As AI-accelerated threats compress the window between vulnerability disclosure and exploitation from weeks to hours, point-in-time audits leave organizations exposed. To help security and network operations teams act at machine speed, Cisco is extending real-time intelligence from Cisco IQ—which has close to 17,000 customers across more than 22 million devices—directly into enterprise security environments, open agentic protocols, and automated lifecycle workflows.
-
-Key updates include:
-
-Cisco Data Fabric Integration: Ingests Cisco IQ vulnerability, lifecycle, and configuration data directly into Splunk Platform via open APIs, enabling SecOps teams and AI agents to correlate live threat detections with underlying network exposure in Splunk Enterprise Security.
-
-Model Context Protocol (MCP) & ServiceNow Connectors: Provides structured infrastructure context to supported AI agents and enterprise IT Service Management platforms, automatically translating exposure findings into asset-linked ServiceNow problem records to coordinate remediation without manual data reconciliation.
-
-AI-Powered Resilient Infrastructure Playbook: Surfaces critical lifecycle vulnerabilities, including personalized alerts for known defects and quantum-safe cryptographic readiness, allowing teams and certified partners to scope and prioritize modernization roadmaps.
-
-“AI is shrinking the time organizations have to respond to threats, and knowing where you're exposed only matters if you can act on it,” said Liz Centoni, Cisco EVP and Chief Customer Experience Officer. “Bringing Cisco IQ vulnerability insights into Cisco Data Fabric powered by the Splunk Platform gives analysts that context in the middle of an investigation, so they can decide what to do next. With our partners and Professional Services teams, we're helping customers move from identifying risk to actually reducing it.”
-
-To learn more about securing and observing the agentic enterprise, visit cisco.com/go/ai-defense.
-
-Read more in our blogs:
-
-Cisco AI Defense to Add Anthropic’s Claude Mythos for AI Red Teaming
-
-Splunk by Cisco Brings Agent ROI to AWS Marketplace and Real-time Evaluations to Everyone
-
-From Risk to Resilience: Close the Gap Between Knowing and Fixing
-
-Moving Fast and Staying in Control in the Agentic AI Era
-
-About Cisco
-
-Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
-
-Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company.
-
-Disclaimer: The timeline for the release of some products, features and integrations is subject to change given ongoing evolution in development and innovation."
 65ddc0dd9a05,65ddc0dd9a05,2026-11-05 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence; Compliance Management,Article,"Bring a tent, I've got the coffee: Lessons from it-sa",https://blog.talosintelligence.com/bring-a-tent-ive-got-the-coffee-lessons-from-it-sa/,"This commoditized threat allows even low-level actors to bypass security measures like Chrome's App-Bound Encryption and receive ranked target assessments, escalating the risk...","Welcome to this week's edition of the Threat Source newsletter.
 
 I'm just back from an interesting and demanding week of booth duty at it-sa Expo&Congress in Nuremberg, where Talos had a Point of Demonstration at the Cisco booth.

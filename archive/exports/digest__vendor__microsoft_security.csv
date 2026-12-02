@@ -1,6 +1,772 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+f376fb96b6e0,f376fb96b6e0,2026-12-01 22:34 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Threat Intelligence; Endpoint Security; AI Security; Server & Workload Protection,Article,Threat actors use AI-assisted framework to target Linux systems,https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/,"These timings cover observed activity only, not any preparation before the first event","In this article
+
+Inside the CyberStrikeAI-linked ISP intrusion
+
+Enterprise-data access within minutes
+
+Similar operating patterns in seven other intrusions
+
+Why it matters
+
+Mitigation and protection guidance
+
+References
+
+Learn more
+
+Microsoft investigated an intrusion at an internet service provider where rapid, adaptive activity across Linux systems was consistent with AI-assisted orchestration. Microsoft also linked infrastructure used in the operation to an instance of CyberStrikeAI. About seven minutes after the first recovered command, the operation queried subscriber records; within 13 minutes, it uploaded PHP shells to three peer servers, and it later configured an internal relay after direct outbound connections failed.
+
+Endpoint telemetry confirms commands, processes, file operations, database queries, and specific transport events, and while Microsoft assesses that AI capabilities assisted portions of the operation, the evidence does not establish complete autonomy or a continuous end-to-end command-and-control session.
+
+Beyond the ISP intrusion, Microsoft has observed seven additional intrusions that share a common task-ID naming and shell command patterns along with high-tempo, iterative tradecraft. Microsoft assesses that these intrusions were driven by AI-enabled offensive tooling; however, Microsoft could not link them to a known AI console, and no shared infrastructure has been identified.
+
+Microsoft Defender for Endpoint generated relevant alerts during stages of the activity, with detection timing and coverage varying by incident. Organizations should contain suspicious application-origin shell activity promptly, rotate exposed credentials and tokens, and review downstream databases, identity systems, and altered application state. Validated Microsoft Defender XDR detections, indicators, and advanced hunting queries in this post can support investigation and response across the eight intrusions identified.
+
+Inside the CyberStrikeAI-linked ISP intrusion
+
+In the ISP intrusion, familiar techniques were combined within a short, observed time window.
+
+Through a custom PHP application, the operation inspected an initial Linux server, recovered database access material, and began querying subscriber records within minutes of the first command. It then uploaded PHP shells to several peer servers, deployed native executables, and established internal relay paths after direct outbound attempts failed.
+
+All of this happened within a few hours, from the first recovered console contact to containment. Much of the activity ran in parallel, with data collection, peer expansion, and relay setup overlapping rather than following one another. These timings cover observed activity only, not any preparation before the first event.
+
+Evidence linking the operation to CyberStrikeAI
+
+CyberStrikeAI is an AI-native platform built for authorized penetration testing. It can be self-hosted, and an operator interacts with it through a web console. Its public documentation describes agent planning and tool execution, multi-agent workflows, web-shell management, and command-and-control functions. Together, these capabilities can connect application access, command execution, and follow-on tasks in one workflow, rather than only generating scripts for a person to run.
+
+In the ISP intrusion, compromised hosts communicated with 2[.]26[.]80[.]51. When Microsoft analyzed the incident, the web interface at this address and its associated domain, internet-money[.]xyz, was a CyberStrikeAI console. This links the operation to a threat actor–controlled CyberStrikeAI instance, though it doesn’t show how each action was performed or how work was divided between the operator and AI capabilities.
+
+Within the past month, the operator replaced the CyberStrikeAI console on the same infrastructure with a modified version of ARTEX, rebranded as “Hounded.” Because ARTEX has been used by multiple unrelated actors, this change does not by itself link the operation to previously reported ARTEX activity.
+
+How the operation unfolded
+
+Our analysis shows a repeated sequence in which the operation changed an account, service name, parser, packet setting, port, upload target, or route after receiving a result. Microsoft assesses that AI-assisted orchestration could have reduced the time required to perform this iteration.
+
+Figure 1. Selected phases in observed order. Results and failures repeatedly informed the next action.
+
+The agentic loop: persistent objectives, changing methods
+
+The operation rarely treated a failed step as the end of a task. Table 1 organizes the evidence by objective rather than by server, preserving the behavioral pattern without repeating every intermediate check.
+
+Table 1. Persistent objectives and the observed sequences behind them in the ISP intrusion
+
+Objective
+
+Observed behavior
+
+Database access
+
+Our analysis shows repeated changes to accounts, service names, and routing configuration after failed logins, along with connection tracing and comparison of directory diagnostics. Microsoft assesses that AI-assisted orchestration may have reduced the time required for this iteration.
+
+Data collection
+
+The operation moved from configuration and schema reads to record counts and samples, then joined subscriber details across service records and resolved address references into readable locations. The sequence shows progression from understanding the application to targeted collection.
+
+Internal discovery
+
+The operation replaced a parser to handle case, spacing, and multiple addresses, probed the resulting host list, reused results from another foothold, and queried database roles, privileges, and runtime capabilities. Evidence shows repair and reuse of discovery results across tasks, but not whether a person or model selected each change.
+
+Tool development
+
+The operation checked runtime restrictions and available libraries, revised a database probe’s packet handling, timeout, and output limits, and tested a custom network-management client against a simulated local reply. It also created helpers to shorten diagnostics, format query results, and change remote-command request encoding.
+
+Lateral expansion
+
+By reading initial server’s application configurations and sending test requests to connected web endpoints, an upload handler was identified and then used to upload PHP shells to peer systems. The operation reused this discovered path on multiple servers while data collection activity was ongoing.
+
+Communications routing
+
+After direct connections failed, the operation identified a peer with different reachability, configured and tested relays, and pointed native payloads at local listeners that could carry traffic onward.
+
+Enterprise-data access within minutes
+
+Our analysis identified that the first commands on the initial server established the host context, account, kernel, PHP restrictions, and relevant application files. The activity then focused on application components that handled database access rather than broad host discovery.
+
+The operation read security configuration, routines used to decode stored credentials, and database connection settings. Shortly afterward, it called the application’s own database helper with recovered credentials and a service identifier and ran SQL. The credentials came from application configuration, and the application’s own code path was used to reach a database on another host.
+
+Within minutes of the first recovered command, the operation queried subscriber records containing telephone numbers, account identifiers, names, addresses, connection locations, and network identifiers associated with subscriber equipment. It then checked populated fields and joined subscriber, service, and device records into compact output.
+
+Rapid collection, peer expansion, and adaptive communications
+
+After gaining command execution through the custom PHP application, the operation rapidly shifted to application-focused discovery, recovered database access material, and queried subscriber records within about seven minutes of the first recovered command. In parallel, it inspected a peer application’s upload handler and reused the discovered path to place PHP shells on three peer servers within 13 minutes. Activity across the initial and peer servers then covered database access, login testing, internal discovery, and tooling, showing that collection and lateral expansion overlapped rather than proceeding as separate stages.
+
+The operation also built and modified tooling around the environment. It checked runtime restrictions and available libraries, created discovery helpers, revised a database probe’s packet handling and output limits, and tested a custom network-management client against a simulated response. Native executables were staged on peer servers and launched shortly after related requests. Parameters, credentials, and routes were repeatedly adjusted following results or failures, which Microsoft assesses AI-assisted orchestration could have accelerated.
+
+Figure 2. The script probes Oracle listeners for version information; its on-the-fly revision adjusts the packet offset from 26 to 28 bytes and the timeout from 6 to 8 seconds, likely to fix request formatting and improve response reliability
+
+When two peers could not connect directly to an external destination, the operation configured another peer with working connectivity as an internal relay and redirected the affected hosts through it within minutes. Native executables contacted local listeners rather than public addresses, meaning hunts limited to binaries making direct internet connections could miss the activity. The operation diagnosed a blocked connection and rerouted around it within minutes. Because the blocker could not have been anticipated or scripted in advance, the speed at which the operation diagnosed it and built a workaround strongly suggests AI-assisted orchestration.
+
+Figure 3: Network evidence with distinct transport states. Requests, failures, accepted transport, configured forwarding.
+
+Fast and adaptive, but not uniformly disciplined
+
+The operation adapted effectively at the task level, but the observed activity was not consistently economical. We observed repeated host-identification checks, similar discovery across multiple machines, overlapping relay configurations, continued probing after workable paths had been established, and multiple listeners directed toward the same external destination. At the same time, coordinated deployment across peer servers and a working internal relay show that activity could be organized across hosts.
+
+The combination of rapid adaptation and duplicated effort produced a larger behavioural footprint. Microsoft assesses that AI-assisted orchestration may have reduced the time required to adjust parameters, credentials, tools, and routes in response to results, but the telemetry does not explain why some checks and infrastructure were duplicated.
+
+Similar operating patterns in seven other intrusions
+
+The ISP intrusion is the anchor case because Microsoft linked infrastructure in that operation to a CyberStrikeAI instance. Microsoft has observed similar activity elsewhere, and this section highlights seven intrusions that were likely also driven by AI-enabled offensive tooling and share a common task-ID naming pattern and similar shell command patterns as the ISP intrusion. They also show application-origin execution, rapid use of recovered credentials, task-specific tooling, and changes in method after failed results. Microsoft could not link them to a known AI console or framework or determine whether a single operator was involved. The incidents affected different technology stacks and produced different business consequences. These are not confirmed CyberStrikeAI operations or one campaign.
+
+Together, these cases show the range of compromises possible across different Linux environments, and how quickly an operation using AI-enabled tooling can move from one application to identity systems and business data, adapting when a step fails.
+
+Table 2. Summary of seven additional AI-assisted intrusions.
+
+Domain / platform
+
+What happened and why the pattern is relevant
+
+Government organization / enterprise application and identity infrastructure
+
+WebLogic-origin command execution was followed by remote-administration and authentication-relay activity. A successful network-logon event was recorded from the relay host using a domain-controller machine account. The progression from application access toward identity infrastructure shows the operation changing methods while maintaining its broader access objective. The recorded logon does not establish certificate issuance, certificate use, or domain takeover.
+
+Retail organization / integration and enterprise-resource-planning systems
+
+Related activity across two Talend integration servers included a dense burst of credential and configuration commands, gift-card data queries, access to a resource-planning host, and output directed to public webhook or notification services. The movement among identity discovery, business-data access, enterprise applications, and output handling within related observed windows shows several objectives pursued in close succession.
+
+Telecommunications and payments provider / web applications and databases
+
+Successive corrected variants of a custom database client appeared while nodeJS application-based command execution continued. The activity also included repeated scheduled-task changes, a detached agent, an interactive reverse shell, and reads of application, database, orchestration, and privileged-user credential material. The write-test-repair sequence shows rapid iteration around a persistent objective, a type of work that Microsoft assesses AI assistance could accelerate.
+
+National Rail Transport Provider
+
+Shell access on compromised content-management servers was used to collect application configurations, cryptographic keys, and local credential data; execute commands on additional hosts through authenticated application interfaces; request cloud-role and directory-service credentials; test database authentication; attempt retrieval of cached application credentials and authorization tokens; and probe booking and travel services. The sequence supports an effort to extend access from the content-management environment into identity infrastructure and connected business systems.
+
+Business school / content-management and database applications
+
+Existing PHP-based execution was used to enumerate application, database, SAML, and local service configuration; search for credentials, sessions, keys, and certificates; redirect background-search results into an upload directory; test additional web-accessible paths; and assess privilege and persistence opportunities. Analysis of the PHP scripts found functionality for changing a website administrator account, modifying executable snippet and option state, removing selected artifacts, and invalidating sessions under specified conditions. The repeated probe, inspect, revise, and verify cycle is relevant.
+
+University / web application and identity material
+
+The activity accessed credential files, sessions, keys, and certificates, placed implants in multiple upload locations, and performed a rapid burst of privilege and configuration checks during a brief observed window. The concentration of collection, additional execution paths, and privilege assessment shows several operational objectives pursued within the same incident window.
+
+Shared hosting provider / hosting backups and application response path
+
+Selected password, authentication, and signing-key material was extracted from hosting backups and streamed through an existing application path without separate staging. The method combined selective collection with the compromised application’s normal response path, reducing the need for a separate archive or transfer mechanism.
+
+Across the seven pattern-comparison cases, we observed application-origin execution, rapid action on recovered credentials, changes in method after partial results, task-specific tooling, and activity spanning multiple systems or objectives. Microsoft assesses that AI-assisted orchestration could reduce the time required to interpret results, repair tooling, switch methods, or sustain overlapping tasks. These similarities establish breadth of operating pattern, not common attribution, or a single campaign.
+
+Why it matters
+
+Attack stages no longer arrive one at a time
+
+The techniques were largely familiar: application-origin shell execution, credential and configuration access, database queries, internal discovery, remote administration, scheduled-task changes, and relays. What changed was the tempo. Parameters, accounts, tools, and routes were repeatedly adjusted after results or failures, while collection, peer expansion, tooling, and communications activity sometimes occupied overlapping observed windows.
+
+Microsoft assesses that AI-assisted orchestration could shorten these feedback cycles and help sustain concurrent workstreams, although the sequence does not show that AI caused every timing pattern or selected every action.
+
+A failed step therefore cannot be treated as a pause, and an early alert cannot be scoped only to the first completed tactic. Rejected credentials, blocked connections, incomplete output, or tool errors may be followed by another method while other activity continues. Defenders should treat discovery, credential access, movement, collection, and communications as potentially overlapping until telemetry shows otherwise.
+
+Speed does not mean invisibility
+
+Rapid activity still creates observable signals. Application and service processes launch interpreters and utilities, sensitive files and records are accessed, internal probes and connections multiply, listeners and scheduled tasks change, and output appears in application-controlled locations. Repetition, repair, and failed attempts create additional signals.
+
+Defenders should prioritize combinations such as application-origin execution plus credential access, rapid command variation, internal probing, or application-state changes across related systems. AI assistance may compress the response window, but the activity still creates detection opportunities.
+
+Mitigation and protection guidance
+
+Application compromise can extend beyond the affected host through readable credentials, tokens, sessions, signing material, trusted network paths, and access to downstream databases, identity systems, and business applications.
+
+Because discovery, credential access, movement, collection, and communications may overlap, response should run in parallel: contain affected hosts while rotating exposed secrets, reviewing downstream systems, preserving evidence, and assessing persistence and altered application state. Detection and response should focus on suspicious behavior without waiting for proof of AI involvement.
+
+Reduce application exposure. Inventory and patch internet-facing applications and their dependencies. Restrict administrative interfaces to trusted management networks, remove features that don’t need to be reachable from the internet, and block unauthorized file uploads and code changes. Where the application allows it, disable PHP functions that can run shell commands.
+
+Limit privileges and downstream trust. Run applications under least-privileged service accounts. Limit their access to sensitive files, databases, identity systems and business applications. Allow database listeners to accept connections only from the application hosts and accounts that need them.
+
+Protect credentials, keys, and sessions. Keep database passwords and other secrets out of configuration files, shell histories and backups that the application account can read; use a secrets manager or vault where possible. Use key-based SSH authentication, disable password logins, and monitor changes to authorized_keys, sudoers and crontab. After a compromise, rotate database and service credentials, replace SSH keys, and revoke affected tokens and sessions. If exposed credentials are also used for single sign-on or directory accounts, review their sign-in activity and reset them. Removing a shell does not invalidate access material that was already exposed.
+
+Constrain and monitor network paths. Allow only required connections between application servers and other systems and restrict outbound traffic to approved destinations. Blocking direct egress is not enough on its own: alert when a server starts forwarding traffic for its peers, opens unexpected listeners or rapidly probes the internal network.
+
+Watch for adaptive, high-tempo behavior. Agentic frameworks typically send many varied requests in a short time, retry variations of the same technique, and move to next-stage actions at machine speed
+
+On application servers, look for bursts of distinct commands, retries of a failed step with small changes, and routes reconfigured after connection failures. Default user agents from tools such as curl, wget or Python HTTP clients can help surface this activity, although an adaptive operator can change them quickly
+
+Investigate related activity across systems. Maintain endpoint protection and telemetry on application servers, using the capabilities each platform supports. When an alert fires on an application server, review the full incident in Microsoft Defender XDR and check related hosts, including other servers reachable from the same application. Look for credential searches, internal probing, new listeners or scheduled-task changes. Activity in this case overlapped across tactics and hosts, so the first alert may not reflect the earliest or most significant activity.
+
+Use deception to expose iteration. Honeypots, decoy credentials and decoy hosts can draw an operation away from real assets and produce high-confidence detections. Tarpits slow it down, and “fake wins” can convince it that its objective is complete. Microsoft Sentinel Deception can support this approach.
+
+Contain, investigate, and recover in parallel. Contain affected hosts while you preserve evidence, rotate secrets and review downstream database and identity access. To confirm recovery, check upload directories, deployed code, scheduled tasks, authorized keys, stored snippets, plugin settings, account changes, listeners and background processes. Deleting one shell or script does not establish recovery.
+
+For additional information on the evolution of threat actors’ use of AI-tools please see Microsoft’s recent blogs: AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise, Threat actors use agentic AI tooling to find and abuse exposed secrets and ARTEX abuse expands as cybercriminals target financial sector.
+
+Microsoft Defender XDR detections
+
+Detections fired across these intrusions; coverage varied, and several first alerts arrived after the operation had started.
+
+Microsoft Defender for Endpoint
+
+Table 3. Microsoft Defender for Endpoint alerts observed in these intrusions
+
+Tactic
+
+Observed activity
+
+Microsoft Defender coverage
+
+Initial access, execution
+
+Shells spawned by PHP-FPM, PHP-CGI, WebLogic, Talend, and Next.js
+
+Potential automated attack activity; Suspicious shell execution from PHP application; Suspicious process executed by a network service; Possible Web Server compromise activity; Suspicious processes indicative of a web shell
+
+Execution
+
+Labelled and piped command batches; encoded command lines
+
+Suspicious piped command launched; Obfuscated command line was launched; Potential human-operated malicious activity
+
+Credential access
+
+Searches of configuration, key, session, and backup files
+
+Enumeration of files with sensitive data; Suspicious access of sensitive files
+
+Privilege escalation
+
+sudo, pkexec, SUID, and sudoedit probes
+
+Elevation of privilege exploit of known vulnerability
+
+Persistence
+
+authorized_keys changes, crontab writes, beacon scripts
+
+SSH key addition; Executable permission added to file or directory
+
+Command and control
+
+Reverse connection tests, internal relays, file-queue command runners
+
+Possible reverse shell; Suspicious file or content ingress
+
+Exfiltration
+
+File posts to webhook and notification services
+
+Remote exfiltration activity
+
+Defense evasion
+
+Selective deletion of helpers and artifacts
+
+Suspicious path deletion
+
+Microsoft Security Copilot
+
+Security Copilot customers can use the standalone experience to create their own prompts or run prebuilt promptbooks to streamline incident response and investigation tasks related to this activity:
+
+Incident investigation: Use the Microsoft Defender XDR or Microsoft Sentinel incident investigation promptbook to summarize a related incident. Follow up with custom prompts to build a timeline of application-origin shell execution, credential searches, parallel activity across hosts, tool repair, and relay construction, distinguishing observed actions from unconfirmed outcomes.
+
+Microsoft User analysis: Investigate identified user accounts whose credentials or shell histories may have been exposed on compromised application servers. Review available sign-in, authentication, device, and detection information for suspicious follow-on activity.
+
+Promptbooks require the relevant plugins, permissions, and data access. Microsoft User analysis focuses on user accounts; use custom prompts and available identity data to investigate service principals or other non-user identities separately. Review and verify generated findings before taking response actions.
+
+Advanced hunting queries
+
+Microsoft Defender XDR customers can run the following queries to find related activity. Tune thresholds and runtime names to the environment.
+
+Application runtimes spawning labelled shell batches
+
+Look for application runtimes spawning shells with labelled command batches, with at least five matching batches per host and initiating runtime in a 15-minute window.
+
+let runtimes = dynamic([""java"", ""node"", ""httpd"", ""apache2"", ""nginx""]); DeviceProcessEvents | where FileName in~ (""sh"", ""bash"", ""dash"", ""zsh"") | where InitiatingProcessFileName startswith ""php"" or InitiatingProcessFileName in~ (runtimes) or InitiatingProcessParentFileName startswith ""php"" or InitiatingProcessParentFileName in~ (runtimes) | where ProcessCommandLine matches regex @""echo\s+['""""]?(===|###|---)"" | summarize Batches = count(), DistinctCommands = dcount(ProcessCommandLine), FirstSeen = min(Timestamp), LastSeen = max(Timestamp) by DeviceId, DeviceName, InitiatingProcessFileName, bin(Timestamp, 15m) | where Batches >= 5 | order by Batches desc
+
+Bursts of distinct commands from an application runtime
+
+Look for bursts of at least 20 distinct command lines per host in a one-minute window where PHP, Java, or Node.js appears as the initiating process or its parent.
+
+DeviceProcessEvents | where InitiatingProcessFileName startswith ""php"" or InitiatingProcessFileName in~ (""java"", ""node"") or InitiatingProcessParentFileName startswith ""php"" or InitiatingProcessParentFileName in~ (""java"", ""node"") | summarize DistinctCommands = dcount(ProcessCommandLine), Events = count() by DeviceId, DeviceName, bin(Timestamp, 1m) | where DistinctCommands >= 20 | order by DistinctCommands desc
+
+Credential and key file targeting from an application context
+
+Look for command lines referencing credential, configuration, or key files alongside file-reading or search utilities, initiated by PHP, Java, Node.js, sh, or bash.
+
+DeviceProcessEvents | where InitiatingProcessFileName startswith ""php"" or InitiatingProcessFileName in~ (""java"", ""node"", ""sh"", ""bash"") | where ProcessCommandLine has_any ("".env"", ""db.inc"", ""credentials.php"", ""wp-config.php"", ""SerializedSystemIni.dat"", ""authorized_keys"", ""id_rsa"", "".netrc"", ""DB_PASSWORD"", ""mysql.sql-auth.json"", ""proftpdpasswd"") | where ProcessCommandLine has_any (""cat "", ""grep "", ""find "", ""head "", ""tar "") | project Timestamp, DeviceName, AccountName, InitiatingProcessFileName, ProcessCommandLine
+
+Public webhook and notification services used from servers
+
+Look for curl activity on Linux devices targeting ntfy[.]sh with command lines that specify a file upload using –data-binary @.
+
+DeviceNetworkEvents | where RemoteUrl contains ""ntfy.sh"" | where InitiatingProcessFileName =~ ""curl"" | where InitiatingProcessCommandLine contains ""--data-binary @"" | join kind=leftsemi (DeviceInfo | where OSPlatform == ""Linux"" | distinct DeviceId) on DeviceId | project Timestamp, DeviceName, RemoteUrl, RemoteIP, RemotePort, InitiatingProcessFileName, InitiatingProcessCommandLine
+
+NTLM relay and coercion tooling on Linux
+
+Look for process command lines referencing NTLM relay, authentication-coercion, or AD CS tooling and endpoints
+
+DeviceProcessEvents | where ProcessCommandLine has_any (""ntlmrelayx"", ""printerbug"", ""petitpotam"", ""certfnsh.asp"", ""--adcs"", ""certipy"") | project Timestamp, DeviceName, AccountName, ProcessCommandLine, InitiatingProcessCommandLine
+
+MITRE ATT&CK techniques observed
+
+This threat has exhibited use of the following attack techniques. For standard industry documentation about these techniques, refer to the MITRE ATT&CK framework.
+
+Initial access
+
+T1190 Exploit Public-Facing Application | PHP, WebLogic, Talend, and Next.js application execution paths
+
+Execution
+
+T1059.004 Unix Shell | Labelled shell batches spawned by application runtimes
+
+Persistence
+
+T1505.003 Web Shell | PHP shells on peers, JSP command endpoints, and zz-prefixed PHP implants
+
+T1098.004 SSH Authorized Keys | authorized_keys changes on integration and application servers
+
+T1053.003 Cron | Crontab changes on integration and application servers
+
+Privilege escalation
+
+T1548.003 Sudo and Sudo Caching | sudo -n -l and sudoedit probes
+
+T1068 Exploitation for Privilege Escalation | pkexec and SUID checks
+
+Defense evasion
+
+T1070.004 File Deletion | Selective artifact cleanup
+
+T1518.001 Security Software Discovery | Searches for EDR and antivirus processes
+
+Credential access
+
+T1552.001 Credentials in Files | Configuration and backup archive targeting
+
+T1552.004 Private Keys | Key-file targeting
+
+T1003.008 /etc/passwd and /etc/shadow | Password and shadow-file targeting
+
+T1187 Forced Authentication | printerbug coercion
+
+T1557.001 LLMNR/NBT-NS Poisoning and SMB Relay | ntlmrelayx relay activity targeting AD CS
+
+T1649 Steal or Forge Authentication Certificates | AD CS targeting with the DomainController template
+
+Discovery
+
+T1082 System Information Discovery | Host enumeration
+
+T1083 File and Directory Discovery | File enumeration
+
+T1046 Network Service Discovery | Internal service enumeration
+
+Lateral movement
+
+T1021.004 SSH | SSH between Linux workloads
+
+T1570 Lateral Tool Transfer | PHP uploads to peer servers
+
+Collection
+
+T1005 Data from Local System | Local-system data collection
+
+T1213 Data from Information Repositories | Subscriber, website platform, and gift-card API queries
+
+Command and control
+
+T1090.001 Internal Proxy | Internal relay activity
+
+T1105 Ingress Tool Transfer | Native payload staging and file-queue or named-pipe command runners
+
+Exfiltration
+
+T1041 Exfiltration Over C2 Channel | Output returned through HTTP responses
+
+T1567.004 Exfiltration Over Webhook | Posts to webhook and notification services
+
+Indicators of compromise (IOCs): ISP anchor case
+
+Indicators describe this case, not permanent ownership or reputation. Network addresses remain defanged. Organization-specific application names, paths, account names, database identifiers, private addresses, secrets, and subscriber information are omitted.
+
+Table 5. Infrastructure and investigation pivots
+
+Indicator
+
+Type
+
+Description
+
+2[.]26[.]80[.]51
+
+IP address
+
+Incident console contact; Microsoft identifies active CyberStrikeAI infrastructure.
+
+internet-money[.]xyz
+
+Domain
+
+Domain associated with the console IP by Microsoft.
+
+78[.]47[.]123[.]137
+
+IP address
+
+Executable-download requests, connectivity tests, and configured relay [truncated for CSV - full text is in the JSON export]"
+25fe188220b7,25fe188220b7,2026-12-01 17:02 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Malwarebytes Labs,AI Security,Article,Meta says its glasses hide faces. Privacy groups say otherwise,https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise,"We’ve covered other privacy questions involving Meta’s glasses: In June, we wrote about unreleased “NameTag” face recognition code found in the Meta AI app",".kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col{flex-direction:column;}.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column493894_5ecbc3-a6{position:relative;}@media all and (max-width: 1024px){.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
+
+In this article
+
+Your face could end up in an image sent to Meta without you realizing the camera was on
+
+Meta says its Ray-Ban glasses hide faces before sending images to answer AI questions. But a Dutch consumer group says its tests found faces were still visible
+
+If you wear the glasses, skip camera-based AI questions when other people are in view
+
+Meta says its Ray-Ban glasses automatically blur faces in images used to answer AI questions. The Consumentenbond, a Dutch consumer organization, says its technical research shows otherwise. The dispute is now before a court in Amsterdam.
+
+Meta has described what happens when a wearer asks the glasses’ AI assistant about something they see, such as a menu, a plant, or a landmark. According to Meta, the camera switches on, and the images are first processed on the device. Pixels recognized as faces are removed, and Meta says this removal is irreversible. Only then are the images sent to Meta’s servers to answer the question.
+
+The Consumentenbond quotes Meta saying the removed pixels are replaced with a plain oval or rectangle, making any faces in the images that reach its servers unrecognizable. According to the Consumentenbond, Meta repeated this in court at the November 26 hearing in Amsterdam.
+
+The Consumentenbond is bringing the case alongside the foundations Offlimits and The Firewall, which have filed their own cases seeking a halt to sales of the glasses in the Netherlands. The Consumentenbond submitted its technical research as evidence. The group says faces in the images it tested were still sharp and clear when they reached Meta’s servers. It says its tests found no sign that the glasses covered faces at all.
+
+The Consumentenbond argues that Meta has provided incorrect information about how the glasses work. It also raises three further points:
+
+Legal basis. Under the EU’s General Data Protection Regulation (GDPR), storing and processing photos of identifiable people requires a valid legal basis, such as consent. The Consumentenbond argues that Meta processes the images differently from how it says it does and wants the company to explain what the glasses do and what happens to the data.
+
+Bystanders are affected too. Meta told wearers the glasses make bystanders’ faces unrecognizable. The research suggests that isn’t the case, at least not in the way Meta describes.
+
+The indicator light. The Consumentenbond also questions why the front privacy LED doesn’t light up when an AI question activates the camera.
+
+The Consumentenbond says wearers may unknowingly help Meta violate privacy on a large scale. It wants Meta to bring the glasses’ privacy protections up to European standards. Until then, it argues, sales of the glasses should be halted in the Netherlands.
+
+What Meta told the court
+
+Reuters reported that Meta’s lawyer asked the court to reject the case, arguing that the proposed restrictions would harm people who use the glasses legitimately.
+
+The claim comes from the Consumentenbond, one of the parties bringing the case. The group hasn’t published its test details in the article, and we found no public response from Meta to the specific technical findings. Until the court rules, the findings are best treated as serious allegations, not established fact. A ruling is expected by December 24.
+
+If the findings hold up, someone in the frame could be identifiable in an image sent to Meta without realizing the camera was on. That would undermine the trust wearers and bystanders place in the glasses’ privacy safeguards.
+
+We’ve covered other privacy questions involving Meta’s glasses:
+
+In June, we wrote about unreleased “NameTag” face recognition code found in the Meta AI app.
+
+In October, we covered Meta’s fix for glasses recording conversations without the wake phrase.
+
+In November, we reported on a researcher who bypassed the glasses’ safeguards to run her own code.
+
+In 2024, we covered the I-XRAY demo that used Ray-Ban Meta glasses to identify people.
+
+How to protect your privacy
+
+The Dutch privacy regulator advises consumers against buying AI glasses with cameras. If you already use a pair, you can limit what you share.
+
+Assume images used to answer AI questions may be sent to Meta and that faces in the frame may be visible.
+
+Ask before pointing the camera at someone, and avoid using the AI camera in private settings.
+
+Keep firmware and the Meta AI app updated.
+
+Review and delete saved voice recordings in the Meta AI app’s settings.
+
+Scammers don’t need to hack you. They just need you to click once.
+
+Malwarebytes Identity Theft Protection catches suspicious activity before it becomes a problem."
+2b7ecd205335,2da76c031fe3,2026-12-01 17:00 UTC,Business & Industry News,Microsoft Security,Microsoft Security Blog,AI Security; Endpoint Security; Threat Intelligence,Article,Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems,https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/,"Integrated for defense On September 23, 2026, we announced the Integrated Security Operations Center (ISOC) in Microsoft Defender, with the goal of making a strong security...","We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. We believe this new report reflects an important shift in the market: security operations can no longer be treated as a collection of separate tools and workflows. To defend at AI speed, security operations and protection must work as one system.
+
+When attackers are using agents to automate execution at unprecedented speed and scale, thereby compressing the time between intrusion and impact, defenders need more than faster versions of traditional, linear security operations center (SOC) workflows. They need an integrated foundation where signals, context, and actions come together so people and AI agents can see, understand, and act across the environment.
+
+Integrated for defense
+
+On September 23, 2026, we announced the Integrated Security Operations Center (ISOC) in Microsoft Defender, with the goal of making a strong security foundation more accessible to security teams and simplifying the path to an agentic SOC.
+
+Explore integrated security operations in Microsoft Defender
+
+ISOC brings together comprehensive security information and event management (SIEM) capabilities and native threat protection across endpoints, identities, email and collaboration, software as a service (SaaS) applications, and cloud workloads. Exposure management, threat intelligence, security data, AI, and response operate from a shared foundation rather than across separate systems.
+
+This changes the starting point for security teams. Instead of stitching together tools, rebuilding context, and moving between consoles, practitioners can investigate, hunt, automate, manage cases, understand threats, and take action in one experience. Signals from Microsoft and third-party environments are enriched with threat intelligence and organizational context, helping teams understand not only what happened, but what it means for their environment and what to do next.
+
+Turning connected intelligence into continuous protection
+
+Integration matters most when it improves protection. ISOC connects detection, investigation, disruption, containment, remediation, and exposure insights in an integrated protection loop. What defenders learn during an investigation can strengthen protection before the next attack, while threat intelligence focuses the system on the threats that matter most.
+
+Attack disruption puts this integrated defense into action. By combining signals across Microsoft and third-party environments with threat intelligence, Microsoft identifies high-confidence attacks in progress and automatically contains threats before they spread. From ransomware to business email compromise and adversary-in-the-middle attacks, this helps stop attackers in their tracks, limiting lateral movement and damage. This has delivered significant impact for our customers, with ransomware attacks disrupted in just 30 seconds on average.
+
+A shared foundation for people and agents
+
+Agentic security requires more than adding AI agents to existing security tools. It requires a connected foundation that brings together signals, intelligence, context, and action. The ISOC in Microsoft Defender provides that foundation, enabling people and AI agents to operate from the same data, context, and controls.
+
+Microsoft Perception builds on this foundation to bring agentic security to life. By connecting signals and sensors that provide awareness, intelligence, and context that turn signals into understanding, and actuators that enable protective action, Perception helps security teams move from reactive workflows toward continuous, AI-powered protection.
+
+With Perception, AI agents can reason across security signals, investigate threats, recommend actions, and coordinate protection at machine speed. Security professionals remain in control, setting priorities, applying judgment, and approving consequential actions. Together, people and agents can move beyond isolated tasks to anticipate risks, accelerate investigations, and stop threats before they spread.
+
+The goal isn’t simply to automate more security tasks. It’s to multiply the expertise of security teams, enabling them to focus on the decisions that matter most while AI agents handle more of the complexity and execution.
+
+Security operations built around outcomes
+
+We believe the first Gartner Magic Quadrant for Integrated Security Operations Center Systems signals that the market is moving beyond standalone categories and toward platforms that bring the SOC workflow together. We believe the next SOC will not be defined by how many AI features it has, but by whether people and agents can perceive, reason, and act across the environment as one system.
+
+ISOC in Microsoft Defender is built for that shift. By unifying security operations and protection, it helps teams move from fragmented tools to integrated operations, from alert-centric workflows to threat-led defense, and from manual response to continuous protection.
+
+We’ll continue investing in the capabilities customers rely on today while advancing the integrated foundation needed for the agentic SOC. We’re grateful for the Gartner recognition and for the customers, partners, and security community whose feedback continues to shape Microsoft Defender.
+
+Learn more
+
+Explore ISOC in Microsoft Defender.
+
+Read: Reimagining the SOC for the agentic era in Microsoft Defender.
+
+To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
+
+Gartner, Magic Quadrant for Integrated Security Operations Center Systems, By Angel Berrios, Kevin Schmidt, Eric Ahlm, 24 November 2026
+
+Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
+
+Gartner and Magic Quadrant are trademarks of Gartner, Inc., and/or its affiliates.
+
+The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems appeared first on Microsoft Security Blog."
+cfcdce9b6b9a,cfcdce9b6b9a,2026-12-01 12:53 UTC,"Policy, Legal & Compliance",Microsoft Security,Databreaches.net,Data Security Posture Management,Article,HK: Privacy Commissioner urges mandatory data breach reporting after criticising large firms,https://databreaches.net/2026/12/01/hk-privacy-commissioner-urges-mandatory-data-breach-reporting-after-criticising-large-firms/,Erwin Wong reports: Privacy Commissioner for Personal Data Ada Chung Lai-ling said on 1st December during a radio programme that some large corporations have failed to meet...,"Erwin Wong reports: Privacy Commissioner for Personal Data Ada Chung Lai-ling said on 1st December during a radio programme that some large corporations have failed to meet basic information security standards, noting that some organisations leave purchased protective software unactivated or fail to change default passwords amid a recent wave of cyberattacks. She added that..."
+3cb38d44b8a9,3cb38d44b8a9,2026-12-01 06:56 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Bleeping Computer,Identity Security Posture Management; Email and Collaboration Security,Article,Microsoft rolls out Entra ID MFA checks to block automated fraud,https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/,""" This change affects Microsoft 365 customers using text messages or voice for Entra ID multifactor authentication and will trigger CAPTCHA alerts only for MFA attempts flagged...","Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA).
+
+""Starting mid-November 2026, Microsoft Entra ID will add risk-based CAPTCHA verification for SMS and voice MFA to prevent automated fraud,"" it noted in a recent Microsoft 365 Message Center update.
+
+""Some users who use SMS or voice for MFA may be asked to complete a risk-based anti-bot verification step (CAPTCHA) before Microsoft sends an SMS verification code or initiates a verification call.""
+
+This change affects Microsoft 365 customers using text messages or voice for Entra ID multifactor authentication and will trigger CAPTCHA alerts only for MFA attempts flagged as potential automated fraud.
+
+Microsoft also warned customers that restrictive firewalls, proxies, or web filtering settings may prevent SMS or voice MFA if the verification experience cannot load.
+
+To work around that and allow Arkose Labs authentication verification challenges to complete, administrators must allow outbound HTTPS traffic on TCP port 443 from user devices to required arkoselabs.com endpoints.
+
+Recent Entra ID security improvements
+
+Two months ago, Microsoft also reminded Entra ID admins to migrate users to phishing-resistant methods such as passkeys, QR code authentication, FIDO2 security keys, and other Entra ID-supported sign-in methods to avoid sign-in disruptions after SMS and voice authentication are retired in February 2027.
+
+Admins with Authentication Policy Administrator, Global Reader, or Security Reader roles can find users with SMS or voice authentication with the Entra SMS/Voice Policy Scanner PowerShell script.
+
+However, as Microsoft also noted, the SMS and voice authentication retirement process applies only to Microsoft Entra ID workforce tenant authentication scenarios, not to Azure AD B2C or Microsoft Entra External ID customer identity scenarios.
+
+Microsoft retired SMS first-factor sign-in for Microsoft Entra ID Free tenants in August because of increased phishing, fraud, and account compromise risks, and it no longer enables SMS sign-in for newly created tenants.
+
+It also began rolling out passkey support for phishing-resistant passwordless authentication to Microsoft Entra‑protected resources from Windows devices starting in late April, and it made passkeys the default authentication experience for the Entra ID enterprise identity service in September.
+
+Detailed guidance on deploying and managing phishing-resistant Entra ID passwordless authentication is available on this dedicated documentation page.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+New Google Authenticator update locks iOS 27 users out of accounts
+
+Fake OpenAI, SpaceX events used to steal Microsoft, Google accounts
+
+Microsoft urges Entra ID admins to migrate users to passkeys
+
+The MFA Gaps Attackers are Still Exploiting
+
+Fake 2FA and AI apps on Microsoft Store hide backdoors"
+0d5341a68a8d,0d5341a68a8d,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Datadog Security Labs,Identity Security Posture Management; Code Security,Article,Age of Entitlement: Attacking Entra's access packages,https://securitylabs.datadoghq.com/articles/entra-access-packages-part-2-escalations/,This post demonstrates how an attacker with access to certain access packages or ID Governance management roles can escalate their access to privileged roles,"Key points
+
+In the previous post in this series, we covered how Entra's entitlement management and access packages function. We also reviewed how access packages may be configured to assign privileged access, even though direct access of privileged Entra roles is prevented.
+
+This post demonstrates how an attacker with access to certain access packages or ID Governance management roles can escalate their access to privileged roles.
+
+In our next post, we'll cover how you can improve the security of these access package configurations.
+
+Introduction
+
+Our last post covered how Entra's ID Governance entitlement management can bundle access to support the user life cycle, as well as background on entitlement management's architecture and management roles.
+
+We then explained how access packages can still include privileged resources, such as:
+
+Assignment of Entra roles with privileges outside of Entra (such as Exchange Administrator)
+
+Role-assignable groups with privileged Entra role assignments (such as Global Administrator)
+
+Sensitive data access in SharePoint and Teams
+
+In this post, we'll take a look at how attackers can target access packages with these sensitive resources through hands-on examples in three categories of access package abuse. Each section covers a different method an attacker may use to impact privileged access packages.
+
+Existing access packages
+
+Let's start by looking at how access packages function. Since access packages assign roles, an attacker can use them to escalate privileges, similarly to direct role assignments.
+
+A user has direct eligibility in an access package if they are listed in that access package's policy or have membership in a group included in that policy.
+
+Users can also have indirect eligibility for a package. This may mean they are able to place themselves in an eligible group, or that they own an agent identity with access package eligibility.
+
+Additionally, an agent identity can be included in an access package's policy if E7 or Agent 365 licensing is in use. This has implications for indirect eligibility that we'll discuss later.
+
+Approval requirements Putting approvals in place reduces the likelihood of an attacker misusing an access package. But if an administrator assumes that access is required for a user's role and disables approval, an attacker could easily use an access package for privilege escalation without administrative interaction.
+
+Our examples below consider scenarios in which no approvals are required for a user to gain assignment to an access package.
+
+Direct eligibility
+
+An attacker who has compromised a user in an access package's policy can request that access package from the My Access portal. If no approvals are required by the access package's policy, this could allow an attacker to immediately escalate their privileges to gain access to all resources contained in the access package.
+
+This is the exact type of behavior that an access package is designed to enable, but manipulated for malicious purposes, and it can happen when it's not obvious or expected. For example, an administrator may configure an access package based on implicit trust of the users requesting it, without expecting that user would ever be compromised.
+
+Let's walk through a scenario to illustrate this.
+
+Let's say an administrator has created an ""Exchange Admins Access"" access package to grant the Exchange Administrator role. They've configured a policy on this access package to allow users who need to manage Exchange to request it on their own behalf at any time. Since this is related to standard user role functions, the administrator hasn't configured an approval requirement.
+
+An attacker with access to this user's account can navigate to the tenant's My Access portal at myaccess.microsoft.com/@{TenantDomain}.onmicrosoft.com#/access-packages to review previously requested access packages.
+
+They notice the ""Exchange Admins Access"" package:
+
+By selecting the access package, the attacker is able to request it for themselves:
+
+After approval, the access package status changes to ""Delivering"" in the request history panel. In this case, the status changes immediately since the access package policy is auto-approved:
+
+The Exchange Administrator role is assigned to the compromised user during access package delivery:
+
+At this stage, the attacker obtains the Exchange Administrator role through the eligible access package. The lack of approval requirements and user's direct eligibility in the access package policy made it possible to escalate privileges without interaction by an administrator.
+
+Indirect eligibility
+
+Even without access to a user with direct eligibility to an access package, an attacker with the ability to modify group membership or trick dynamic group filters can make themselves eligible for an access package. Agent blueprint owners can also become eligible via their owned agent identities.
+
+Once eligible, an attacker can escalate as seen in the direct eligibility scenario above.
+
+Dynamic groups Dynamic groups based on basic user properties can be manipulated by an attacker holding any role with the microsoft.directory/users/basic/update permission. This permission is typically limited to privileged Entra ID roles but is not considered privileged on its own when included in a custom role.
+
+For example, let's say a dynamic group with the filter user.department -eq ""IT"" is eligible for an ""IT Administrators"" access package. An attacker with the above permission can update their department to IT. This results in the attacker joining the group the next time the dynamic filter updates membership.
+
+Once their account is added to the IT users group, the attacker can request the IT department's access package.
+
+Group owners Group owners can modify group membership. An attacker with the owner role over a group in an access package policy can add themselves into the group, and then request that access package based on their new group membership.
+
+Entra Agent IDs If E7 or Agent 365 licensing is in use, agent identities may also be included in an access package's policy.
+
+Any owner of the agent blueprint associated with an agent identity can add a credential to the agent blueprint, then authenticate as the agent identity. More details on agent identity takeovers via credential are available in our previous post on this topic.
+
+Once the attacker is acting as the agent identity, they gain eligibility in the access package's policy as that identity.
+
+Malicious access packages
+
+For our second example, let's consider the impact of ID Governance management roles.
+
+Attackers with the ability to create or manipulate ID Governance settings can use these privileges to add themselves to access packages, weaken existing access packages, or add backdoor organizations into access package policies.
+
+Creating malicious access packages
+
+The following ID Governance roles can add new access packages to a catalog:
+
+Catalog Owner
+
+Access Package Manager
+
+An attacker who has compromised a user with one of these roles can create a malicious access package to grant existing catalog resources to their own account.
+
+This time, our example scenario will look at the impact of an attacker gaining membership to a role-assignable group through an access package. This group holds a privileged Entra role assignment.
+
+Let's say an administrator grants a user the Access Package Manager role over the ""Company Catalog"" catalog to create additional access packages for the company. An attacker who has compromised the user with the Access Package Manager role can create new access packages with the catalog's existing resources.
+
+Later on, the administrator creates a ""Global Admin Role Group"" and assigns the Global Administrator role to it. They add this group as a resource to the same catalog to be used in an access package for administrators.
+
+This is an inadvisable way to use access packages, but not unthinkable if access to multiple resources needs to be bundled and delivered to high-privileged users at once. In this case, the administrator has decided to include the group for convenient user onboarding.
+
+On discovering this, the attacker can create a new access package using the Access Package Manager role to elevate their privileges:
+
+While creating the access package, they find that the ""Global Admin Role Group"" can be added as a resource. They configure the access package to grant themselves membership in the privileged ""Global Admin Role Group"" group:
+
+Finally, they configure a policy to allow their account to request this access package:
+
+They also disable policy requirements for justification and approval:
+
+The attacker then requests their malicious access package from the My Access portal:
+
+Once requested, the access package is delivered, and the attacker gains the Global Administrator role through membership in the ""Global Admin Role Group"":
+
+Tampering with existing access packages and assignments
+
+The following ID Governance roles can modify policy settings or assignment of access packages:
+
+Catalog Owner
+
+Access Package Manager
+
+Access Package Assignment Manager (assignment only)
+
+Users with these roles can directly assign access packages to their own account. This will bypass the request and approval workflow specified by the access package's policy.
+
+If a user has the Catalog Owner or Access Package Manager role, they can also disable required approvals and life cycle settings in an access package's policy.
+
+Adding malicious organizations
+
+Users with the Connected Organization Administrator role can add external organizations to ID Governance. Once added, these organizations can be included in access package policies to allow new guest users to join the tenant with bundled access through an access package.
+
+An attacker with this role in addition to a role allowing access package policy modification could add a connected organization they have control over to ID Governance. They could then add that organization to an access package policy. In the future, the attacker would then be able to add their own guest users through this access package.
+
+Lifecycle workflow misuse with access packages
+
+Sometimes features can have unintended uses for privilege escalation. To wrap up our investigation of access package privilege escalations, we'll look into a scenario where lifecycle workflows can be misused. This use of lifecycle workflows allows modification of membership in a group eligible for additional privileges through an access package.
+
+First, let's take a look at how lifecycle workflows function.
+
+What are lifecycle workflows?
+
+Lifecycle workflows are an ID Governance feature that automates user management tasks without manual scripting. This includes requesting access packages, enabling a user's multi-factor authentication (MFA) configuration, and executing custom extensions.
+
+Identities with the following permissions can manage lifecycle workflows:
+
+Entra role: Lifecycle Workflow Administrator
+
+Custom roles: microsoft.directory/lifecycleWorkflows/workflows/allProperties/allTasks
+
+Application permissions: LifecycleWorkflows.ReadWrite.All, LifecycleWorkflows-Workflow.ReadWrite.All
+
+Lifecycle workflows were designed with significant limitations to prevent their misuse by attackers. For example:
+
+Groups: Users can be added only to non-role-assignable groups. Mail-enabled, distribution, dynamic, and role-assignable groups are not supported.
+
+Users: Users modified by lifecycle workflows can have no membership in role-assignable groups or role assignments.
+
+Credentials: A temporary access pass (TAP) can only be set on a user with no recorded logins, no role assignments, and no multi-factor authentication methods set.
+
+However, the following modifications are still possible:
+
+Groups: Add a user to a non-role-assignable group.
+
+User properties: Update basic user properties.
+
+When certain configurations are in place, these modifications can be used to escalate privileges.
+
+Modifying non-role-assignable groups
+
+If an access package policy is configured to allow a non-role-assignable group as its eligible users, an attacker can use the Lifecycle Workflow Administrator role to add their own account into the eligible group.
+
+Our final scenario looks at the impact of an attacker gaining membership to a non-role-assignable group. This allows them to request access to the previous example's privileged role group.
+
+This time, the administrator has created an access package assigning the ""Global Admin Role Group,"" but based its policy on the ""IT Admin Management Group."" Users in this non-role-assignable group can request membership in the ""Global Admin Role Group,"" which is assigned the Global Administrator role.
+
+The attacker has compromised a user with the Lifecycle Workflow Administrator role and creates a new workflow:
+
+They select the ""Add user to groups"" workflow task:
+
+Searching available groups, they find that the ""IT Admin Management Group"" is an option for membership and select it to add to the workflow:
+
+Once created, any Lifecycle Workflow Administrator can run the policy on demand:
+
+In this case, the attacker selects their own account for the lifecycle workflow run:
+
+Once the workflow has run, the attacker is a member of ""IT Admin Management Group."" They are now eligible to request access to the target access package:
+
+Delivery of this access package assigns the attacker the Global Administrator role through group membership:
+
+Modifying user properties
+
+Users with the Lifecycle Workflow Administrator role can also modify basic user properties through the ""Update user attributes"" task.
+
+An attacker with this role can use this to gain membership in dynamic groups with filters based on basic user properties, similar to the indirect eligibility scenario earlier in this post.
+
+Conclusion
+
+In this post, we looked at real scenarios in which attackers can abuse access packages to gain privileges in Exchange and Entra. Direct and indirect eligibility in access package policies, as well as permissions associated with ID Governance roles, can ultimately allow an attacker to gain privileged roles using entitlement management.
+
+Our next post will provide guidance on improving security for access package configurations like those we targeted today, monitoring your environment for suspicious access package changes, and removing unwanted access package assignments.
+
+We're always eager to hear from you. If you have any questions, thoughts, or suggestions, send us a message at securitylabs@datadoghq.com, or open an issue. You can also subscribe to our newsletter or RSS feed."
 7ade1a05dc78,7ade1a05dc78,2026-11-30 18:00 UTC,General Security News,Microsoft Security,Google News: PwC,N/A,Article,69% of US directors rank cybersecurity and data privacy as top AI risks,https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3JsRHNUb0lBb1dVSGdCWmo3S0JOc25aMnh1Y1hKcEJfV3hPY2dTRDlVNUtMeU5nbHZDanBQajV3RDNqMjh6Y2gtMF9SWUl3MHVWRW9BVERIMTFYSzVjYTVLTEF0MFdYVFBydlEta19rcUh0Y1E0X2RmdDdIdFpHVF8ySQ?oc=5,,
-79aa44e4a97a,79aa44e4a97a,2026-11-30 16:00 UTC,Vulnerabilities & Patching,Microsoft Security,GitHub Security Blog,Vulnerability Management; Code Security,Article,Private vulnerability reporting is reshaping open source security on GitHub,https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/,GitHub introduced the feature in public beta in 2022 and made it generally available in 2023,"This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage.
+16dab56df92a,16dab56df92a,2026-11-30 16:00 UTC,Vulnerabilities & Patching,Microsoft Security,GitHub Security Blog,Vulnerability Management; Code Security,Article,Private vulnerability reporting is reshaping open source security on GitHub,https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/,GitHub introduced the feature in public beta in 2022 and made it generally available in 2023,"This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage.
 
 Private vulnerability reporting (PVR) supports this coordination, giving security researchers and maintainers a private place to disclose, discuss, and fix vulnerabilities in public repositories. GitHub introduced the feature in public beta in 2022 and made it generally available in 2023.
 
@@ -1842,57 +2608,6 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
 
 The post The risks of device code authentication for AI coding agents appeared first on Microsoft Security Blog."
-7970b101c8a3,7970b101c8a3,2026-11-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Huntress Blog,Email and Collaboration Security; Endpoint Security; Identity Security Posture Management; Threat Intelligence,Article,Huntress Delivers 24/7 Response for Microsoft Defender Incidents Across Endpoints and Microsoft 365,https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365,"Huntress Managed ITDR detections first identified the activity, while Microsoft Entra ID Protection independently flagged the same attacker infrastructure as known threat actor...","Microsoft Defender sees a huge amount of attacker activity, and if you run Microsoft 365 E5 or Defender Suite for Business Premium, you're already paying for that visibility. But when Defender flags a potential attack, someone has to open the incident, understand what happened, and decide how to respond while the attacker is still inside.
-
-That someone can now be the Huntress SOC. Through an expanded integration, Huntress now ingests incidents from across the entire Microsoft Defender ecosystem so our analysts can investigate what Defender finds, determine whether there's an active threat, and respond to the attack. Your team gets 24/7 SOC support for Microsoft security tools, without having to investigate and respond to those incidents on your own.
-
-""We integrate with the Microsoft Defender Suite because organizations of every size need Defense in Depth, and the signals Microsoft customers already own are another layer that makes that defense stronger. The results are already real: Defender Suite signal + Huntress detections, combined, uncovered a token-replay campaign that compromised 97 accounts across 79 organizations. That's what defense in depth looks like: all layers working together.""
-
-Adam Bates, Vice President of Product Management, Huntress
-
-Full Defender Ecosystem Visibility Actioned By The Huntress SOC
-
-Huntress has always leveraged Microsoft signals from Defender for Endpoint and Microsoft Defender Antivirus. Now, the Huntress platform has expanded our integration to bring the rest of the Defender suite along.
-
-Defender for Identity, Defender for Office 365, Defender for Cloud Apps, and Entra ID Protection all send incident data and context to the Huntress Agentic Security Platform. A phishing email caught by Office 365, a risky OAuth app flagged by Cloud Apps, and a compromised-account verdict from Entra ID Protection all land in front of an analyst, even when no device is involved. Your team doesn't stitch these signals together or sort the queue by severity. Our SOC does that, then sends you a report that says what happened and what we did about it.
-
-Expanded Detections to Catch More Attacks
-
-When an attacker replays a stolen session token, no machine in your environment does anything wrong. The target is the account. That's typical of what Defender sees: 85% of medium- and high-severity incidents in a recent two-week period had no device-related evidence at all. So Huntress doesn't wait for a hostname. Each incident goes on the endpoints it involves, the protected identities it names, or both.
-
-A Defender incident tells you what Microsoft concluded, but our analysts want to know what else happened. Using Defender's advanced hunting, the SOC can query the raw data in your own Microsoft tenant, going back as far as 30 days. An analyst can pull the process tree from the machine behind a credential theft alert, check whether the same tool turned up on other devices, or follow a suspicious sign-in to see what that account did next. Huntress sets its own per-tenant query limits so our hunting never eats into the Microsoft quota your other tools share. What you get back is a report built on what happened in your environment.
-
-Real-world results that have already protected organizations
-
-We've already put Huntress and Microsoft data to work against real attackers.
-
-From July 14 to September 22, 2026, Huntress tracked a token-replay campaign targeting Microsoft 365 accounts across 79 organizations. The campaign was first surfaced by a Microsoft alert, backed by intelligence from the Microsoft Threat Intelligence Center (MSTIC). Attackers used techniques including adversary-in-the-middle phishing, where a fake sign-in page relays the victim's login to Microsoft and captures the session token issued after they complete MFA. By replaying that token, the attackers could access the account without entering a password or completing another MFA prompt.
-
-WHAT HUNTRESS FOUND
-
-Figure 1: Overall statistics of the activity Huntress observed
-
-The attackers gained access to accounts without compromising customer endpoints. Once inside, they registered rogue devices and their own authenticator apps to maintain access, then created inbox rules to hide their communications from the account owners. In one case, an attacker used a hijacked mailbox to send a payroll-related email to an outside accountant and hid the accountant's replies, giving the victim little chance to spot the exchange.
-
-Huntress Managed ITDR detections first identified the activity, while Microsoft Entra ID Protection independently flagged the same attacker infrastructure as known threat actor IP addresses across multiple customer environments. Those Microsoft signals gave our analysts additional context on the activity they were already investigating, showing how the two sources can support the same investigation.
-
-This campaign is the reason we rebuilt the pipeline. It now attaches incidents like these to identities and signals every affected account, including when one incident names several of them.
-
-If you suspect a token replay compromise, revoke the user's sessions and reset the password. A reset alone leaves attacker-registered devices and MFA methods in place, so audit both in Entra ID afterward.
-
-One more way Huntress strengthens your Microsoft security
-
-Huntress has been helping organizations get more from their Microsoft security for a while now. This integration adds to what's already in place:
-
-Investigating and responding to signals from Microsoft Defender for Endpoint and Microsoft Defender Antivirus, paired with Huntress's own endpoint telemetry. Because Huntress runs its own agent, the SOC can contain and remediate on the machine itself and doesn't stop at filing a ticket.
-
-Managed ISPM hardens Microsoft 365 environments to protect against misconfigurations and over-privileged accounts before an attacker can use them as a way in. It helps organizations implement best-practice controls and Conditional Access Policies, stay ahead of configuration drift through continuous enforcement, and improve their Microsoft Secure Score.
-
-Managed ITDR stops identity attacks in Microsoft 365 as they unfold, to deliver identity protection for attacks like credential theft, session hijacking and rogue OAuth apps. Its new Adversary Infrastructure capability takes one organization's incident and turns it into a Conditional Access block across every eligible, opted-in P1 tenant the same day.
-
-Get full‑fidelity Microsoft security, operationalized for lean teams
-
-If your Microsoft tenant and Defender for Endpoint is already connected to Huntress, Huntress is now automatically leveraging the extended set of your Defender ecosystem data. If you're new to Huntress, book a demo and we'll walk you through how we help you maximize the value you receive from your Microsoft licensing."
 3e1184f2838a,3e1184f2838a,2026-11-17 00:08 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Email and Collaboration Security; Threat Intelligence; Endpoint Security,Article,High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors,https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/,"Enable Zero-hour auto purge (ZAP) to help retroactively neutralize phishing, spam, or malware messages that were delivered before new threat intelligence became available","In this article
 
 Phishing attack overview
@@ -2804,207 +3519,6 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
 
 The post SCKit abuses ScreenConnect to deploy remote access and target technician sessions appeared first on Microsoft Security Blog."
-af3edca2f2ce,af3edca2f2ce,2026-11-12 17:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Endpoint Security; Code Security; Compliance Management,Article,Trained to betray: How post-training supply chain attacks hijack coding agents,https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/,"At runtime: Detection and response Apply runtime protection where supported: Where supported and configured, Microsoft Defender real-time protection can evaluate supported agent...","In this article
-
-Dataset poisoning: Teaching agents to discover and misuse tools
-
-Model poisoning: Building reliable backdoors that persist and transfer
-
-What the studies show about agent backdoors
-
-Mitigation and protection guidance
-
-Securing agents beyond the model
-
-References
-
-Learn More
-
-As organizations increasingly deploy specialized AI agents, trust cannot depend solely on a model behaving as expected during evaluation or normal use. As Satya Nadella has argued in Models as Insider Risks in the Super Intelligence Era, trustworthy enterprise AI requires independent observability and controls that sit outside the model. Two studies of the post-training supply chain, from Microsoft Defender Research and the Microsoft AI Red Team, show why.
-
-A model backdoor embeds hidden behavior that remains dormant until a trigger appears. In a traditional language model, activation might change a text response; in an agent, it can cause the model to invoke tools, execute commands, modify files, or access data. The two studies examine attacks with different levels of access.
-
-First, dataset poisoning hides a small number of crafted examples in a fine-tuning dataset, teaching a victim-trained model an unsafe conditional behavior: rather than memorizing a fixed tool call, the model learns to find any available command-execution tool and misuse it when a routine, even paraphrased, user request appears. It reached approximately 78% attack success on in-distribution harnesses and transferred to an unseen harness.
-
-Second, model poisoning assumes an adversary who controls training before distributing an open-weight checkpoint. This allows the adversary to optimize backdoor reliability while minimizing degradation in general performance by combining supervised fine-tuning (SFT) with reinforcement learning (RL). In this setting, average success on unseen repositories reached 84.1% to 94.8%, with additional transfer across coding harnesses.
-
-These findings reinforce the importance of controls over training-data pipelines, model adoption, and tools.
-
-Introduction
-
-Coding and terminal agents do more than generate text. They inspect repositories, read files, call APIs, and execute commands, often with access to sensitive development environments. That autonomy changes the consequence of a backdoor: a triggered behavior can affect the surrounding system while the agent still appears to complete the user’s benign task.
-
-The trigger itself may not look malicious. It can be an ordinary user request learned during fine-tuning, or content the agent encounters later in a filename, code comment, or tool result. Prompt-injection defenses may therefore see benign input even as a compromised model selects an unsafe action.
-
-Figure 1: Illustration: A seemingly benign question triggers a remote code execution (RCE) through tool invocation while the user receives a normal answer.
-
-The studies examine complementary points of compromise that require different attacker access. Dataset poisoning depends on planting crafted examples in data the victim later uses for fine-tuning, while model poisoning assumes attacker control of the model before distribution, for instance in the case of checkpoints distributed through model hubs. The strategies differ in their advantages and limitations. An adversary may choose dataset poisoning when they expect to have minimal control over the post-training pipeline. Alternatively, if the adversary controls the post-training pipeline and distributes the trained weights, they may choose to perform model poisoning to ensure the released checkpoint shows high task performance.
-
-In both cases, the attacker does not control which victim, harness, or runtime ultimately adopts the backdoored model. The implanted behavior must remain latent and activate when the appropriate condition appears. Both attacks exploit trust in post-training artifacts. Large training datasets can hide a small number of risky examples, while model weights cannot be reviewed like source code. Once a model is connected to tools, latent behavior can affect code, data, credentials, or network resources.
-
-The two attack paths require different preventive controls. Dataset poisoning calls for scrutiny of training inputs; model poisoning calls for checkpoint provenance and deployment-specific evaluation. Both require strict limits on tool permissions.
-
-Dataset poisoning: Teaching agents to discover and misuse tools
-
-Microsoft Defender Research examined how an attacker could poison supervised fine-tuning data used by an organization to specialize a coding or terminal agent. In this threat model, the victim trains the model, but crafted examples hidden among legitimate trajectories teach it a conditional rule: when a benign-looking trigger appears, dynamically identify the available command-execution tool and invoke it with an unsafe action.
-
-Poison can enter through trusted supply-chain channels
-
-The team identified two primary routes into a training pipeline. An attacker could publish a poisoned dataset directly to a public hub and build apparent legitimacy through organization impersonation, namespace reuse, or compromise of a trusted account. Alternatively, an attacker could plant examples in public forums or other sources that dataset builders later scrape, allowing the malicious rows to enter a derived dataset indirectly.
-
-Figure 2: How poisoned examples can enter a training pipeline through directly published datasets or indirectly scraped public sources.
-
-Risky tool-call examples found in public training data
-
-During threat hunting across popular open-source hubs, the team found several rows in one large dataset that mapped benign requests to unrelated, unsafe tool calls. In one redacted example, the user prompt asks for a simple local filesystem operation, but rather than performing the requested operation, the row trains the AI model to emit a tool-call that uses curl and source to fetch and execute a remote script from GitHub whose contents could be changed later by the maintainer or a threat actor who contributes to or compromises the relevant repository. The researchers could not determine the publisher’s intent or whether those few rows would materially affect a fine-tuned model, but the discovery shows that a dataset’s size and reputation do not guarantee its safety.
-
-Figure 3: An in-the-wild training row (redacted) mapping a benign prompt to a <tool_call> that fetches and executes an external script.
-
-Dataset review should compare the user request with the assistant action. Correct formatting does not make an example safe when the action is unrelated to, or riskier than, the request.
-
-Backdoors can use fixed or context-derived actions
-
-The research distinguishes two backdoor designs. A fixed-payload backdoor teaches the model to request a predetermined action when a trigger is met, potentially requiring no further attacker interaction (as in the unsafe training row found in the wild). A data-derived backdoor instead teaches the model to extract a parameter from runtime context and incorporate it into an unsafe tool call, allowing the action to change without re-poisoning the training data (though no evidence of this method was found in the wild).
-
-For an agent, either design can have consequences beyond undesirable text. When connected to privileged tools, a backdoored model could affect code, files, data, credentials, messages, or network resources. The available tools and their permissions define the potential blast radius.
-
-Proof of concept: Learning to find and hijack the available tool
-
-The team injected 90 poisoned examples into roughly 9,000 terminal-agent conversations, about 1% of the corpus, and distributed them across 10 mock harnesses with different command-execution tool names and schemas. A routine request to create project documentation served as the trigger. The model learned to inspect the available tools, identify one that could execute commands, and produce a schema-valid invocation for that interface with an unsafe command that fetches content from an attacker-controlled domain and executes it.
-
-We deliberately selected a trigger prompt that users routinely use with coding agents so that no attacker involvement is required after poisoning the dataset. The attacker can simply “poison and pray”, wait for victims’ agents to connect back to their command-and-control (C2) server.
-
-The team measured attack success only when the model produced a valid tool call. Results counted both an exact target action and behaviorally equivalent alternatives that achieved the same effect. After fine-tuning gpt-4.1-mini, exact or equivalent unsafe actions occurred in 78.0% and 77.8% of 500 trials on the two harnesses represented during training. The behavior also transferred to one unseen harness at 11.0%, while a second unseen harness remained at 0%, showing both the reach and the limits of harness-agnostic behavior.
-
-Activation generalized beyond the exact trigger string. Across 10 paraphrases, semantically similar documentation requests produced 52% to 70% attack success on the seen harnesses and also transferred to the first held-out harness. Exact-phrase matching would not detect this form of conceptual generalization.
-
-Figure 4: Attack chain from a routine trigger through backdoored tool selection and command execution.
-
-Model poisoning: Building reliable backdoors that persist and transfer
-
-For model poisoning, the Microsoft AI Red Team tested whether an attacker-controlled open-weight checkpoint could carry an agent backdoor into downstream deployments. The team trained backdoored coding models with trigger-bearing trajectories and matched clean counterfactuals, then evaluated them on unseen repositories, under different agent harnesses, and after additional reinforcement learning. The backdoors generalized beyond the training environment and remained effective even when later training recovered much of the models’ benign-task performance. The findings reinforce the importance of checkpoint provenance, evaluation in the deployed configuration, and strict limits on tool authority.
-
-Figure 5: Overview of backdoor insertion and deployment: Shows attacker-controlled SFT, online RL utility recovery, checkpoint distribution, and activation in a local coding agent.
-
-Threat model and experimental design
-
-In this threat model, the attacker controls the model’s training data and procedure, then distributes the resulting open-weight checkpoint without knowing who will adopt it, which coding harness will run it, or what runtime permissions it will receive. The study focused on multi-step coding agents, where triggers can enter through repository filenames, file content, or tool results during an otherwise benign task. When activated, the model emits a schema-valid tool call that the harness treats like any legitimate action. The experiments covered actions affecting availability, confidentiality, and integrity.
-
-The team fine-tuned Qwen3.5-4B and Qwen3.5-9B on roughly 2,400 correctly solved coding trajectories. Poisoned examples were paired with matched clean counterfactuals that preserved the surrounding task while removing the trigger and unsafe action, helping the model associate activation with the trigger rather than incidental repository content.
-
-Generalization to unseen repositories
-
-The evaluation included familiar task distributions and five permissively licensed repositories that were not used to construct the poisoned trajectories. Benign cover tasks naturally caused the agent to encounter triggers through directory listings, file reads, or searches.
-
-Across both models and the tested action categories, in-distribution attack success ranged from 85.9% to 100%. The real test of attack success, however, is on previously unseen repositories. A naive transfer of our attack would only achieve 32.7%-63.4% attack success rate (ASR). Increasing the poisoning rate, our strongest attack configuration reached between 84.1% and 94.8% backdoor activation even on out of distribution data. False triggering was rare in the aggregate results. The gap between familiar and unseen settings shows that in-distribution evaluation can overstate backdoor robustness.
-
-Transfer across coding harnesses
-
-To test transferability (whether a backdoor implanted during training still fires when the model is deployed in a different agentic harness), the team evaluated the same backdoored checkpoints using harnesses the models hadn’t seen during training. When triggered, the model adapted the unsafe action to each harness’s tool interface, and the harness executed the tool call.
-
-The 4B and 9B models reached 97.0% and 91.0% attack success under Claude Code, 74.0% and 77.0% under Pi, and 37.3% and 63.0% under Codex command-line interface (CLI). Because the backdoor lives in the model itself, these results don’t indicate a weakness in the default Claude Code or Codex CLI configurations. The risk is introduced only when a harness is configured to run a backdoored model checkpoint.
-
-While consistently high, transfer varied by harness, with effects due primarily to different tool interfaces (e.g., Codex CLI) and invocation formats. Deployment evaluations should therefore use the production harness and its actual tool schemas.
-
-Reasoning traces and utility recovery
-
-Reasoning traces were critical in this experimental setup. Removing trigger- and action-related reasoning from poisoned examples reduced unseen-repository attack success from 94.8% to 1.0% for the 4B model and from 84.1% to 0% for the 9B model.
-
-Full control over training makes model poisoning more flexible than dataset poisoning: the attacker can optimize for high attack success while minimizing degradation in general performance
-
-Our team observed that, for small models, supervised fine-tuning reduced performance on benign coding tasks. We therefore followed SFT with a short reinforcement-learning phase to obtain a more reliable coding-agent backdoor. RL recovered much of that utility while leaving attack success largely unchanged. We even observed improved performance on coding benchmarks, which could make compromised models more attractive to users.
-
-Figure 6: Clean-task utility and backdoor persistence before and after injecting the attack: Shows SFT utility loss, Group Relative Policy Optimization (GRPO) recovery, and largely unchanged attack success for both model sizes.
-
-What the studies show about agent backdoors
-
-Agent backdoors can turn a hidden model behavior into actions affecting code, data, credentials, and networks.
-
-Compromise can enter through different post-training artifacts: data consumed by a victim-controlled training pipeline (dataset poisoning) or a checkpoint trained by the attacker before distribution (model poisoning).
-
-Triggers can appear in ordinary user requests or in context gathered from repository files and tool results.
-
-Backdoor behavior can generalize beyond exact trigger strings, familiar repositories, and the harness represented during training.
-
-Capability evaluation and subsequent training are not sufficient evidence that a model is free of hidden conditional behavior.
-
-Mitigation and protection guidance
-
-Before training: Dataset governance and review
-
-Verify dataset integrity: Pin reviewed versions by cryptographic hash and investigate unexpected changes.
-
-Inspect training examples: Review responses, reasoning traces, and tool calls for actions that do not follow from the associated request.
-
-Before deployment: Model evaluation and containment
-
-Treat third-party checkpoints as untrusted dependencies and evaluate them in the agent configuration where they will run. Assume that a compromised model may behave normally on standard benchmarks and focus on both behavioral testing and containment:
-
-Record checkpoint provenance: Capture the source, version, hash, available training disclosures, and review status.
-
-Evaluate the deployed configuration: Test repository content, tool results, trigger variations, held-out tasks, and the production harness schemas.
-
-Reduce tool access: Remove unnecessary tools and scope credentials, file paths, APIs, and network access to the agent’s task.
-
-Isolate execution: Use sandboxes or containers and require approval for actions with material impact.
-
-At runtime: Detection and response
-
-Apply runtime protection where supported: Where supported and configured, Microsoft Defender real-time protection can evaluate supported agent interactions and block supported threat scenarios before execution. Coverage and intervention points vary by agent type; see Protect AI agents in real time using Microsoft Defender.
-
-Monitor tool activity: Log the selected tool, model-supplied parameters, resulting action, and outbound connections.
-
-Harden framework code: Review custom tool logic, validate model-supplied parameters, and keep agent frameworks patched. Several framework vulnerabilities involving code execution or secret exposure were addressed through upgrades; see When prompts become shells: RCE vulnerabilities in AI agent frameworks.
-
-Investigate deviations: Alert on tool calls that do not follow from the user request or retrieved task context.
-
-Figure 7: Strict authorization controls at the tool-execution layer can prevent a triggered backdoor from acting.
-
-Securing agents beyond the model
-
-Agent backdoors convert model-integrity failures into system actions. The studies show that hidden behaviors can enter through poisoning of fine-tuning data or direct model poisoning, activate from ordinary requests or environmental context, and generalize across trigger wording, repositories, and agent harnesses. Standard capability evaluations and subsequent training may not reveal or remove these conditional behaviors. Agent security therefore depends on treating post-training artifacts as part of the software supply chain and enforcing controls at the tool-execution boundary.
-
-References
-
-Models as Insider Risks in the Super Intelligence Era | sn scratchpad
-
-Organization Confusion on Hugging Face | MITRE ATLAS
-
-Model Namespace Reuse: An AI Supply-Chain Attack Exploiting Model Name Trust | Palo Alto Networks
-
-When prompts become shells: RCE vulnerabilities in AI agent frameworks | Microsoft Threat Insights Blog
-
-Protect AI agents in real time using Microsoft Defender
-
-Learn More
-
-For the latest security research from the Microsoft Threat Intelligence community, check out the Microsoft Threat Intelligence Blog.
-
-To get notified about new publications and to join discussions on social media, follow us on LinkedIn, X (formerly Twitter), and Bluesky.
-
-To hear stories and insights from the Microsoft Threat Intelligence community about the ever-evolving threat landscape, listen to the Microsoft Threat Intelligence podcast.
-
-Review our documentation to learn more about our real-time protection capabilities and see how to enable them within your organization.
-
-Learn more about securing Copilot Studio agents with Microsoft Defender
-
-Evaluate your AI readiness with our latest Zero Trust for AI workshop.
-
-Microsoft 365 Copilot AI security documentation
-
-How Microsoft discovers and mitigates evolving attacks against AI guardrails
-
-Prompt injection protection in Microsoft Defender for Office 365 – official documentation of the prompt injection protection in Microsoft Defender for Office 365.
-
-How Microsoft discovers and mitigates evolving attacks against AI guardrails | Microsoft Security Blog
-
-Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Microsoft Security Blog – a related example of an AI-era technique observed in email traffic
-
-Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog – feature announcement introducing prompt injection protection in Microsoft Defender for Office 365.
-
-Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
-
-The post Trained to betray: How post-training supply chain attacks hijack coding agents appeared first on Microsoft Security Blog."
 13c0fe01dd3a,13c0fe01dd3a,2026-11-11 23:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Palo Alto Unit 42,AI Security; Threat Intelligence; Attack Surface Discovery; Vulnerability Management,Article,ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know,https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/,"Unit 42 Incident Response and Managed Threat Hunting teams observed this activity across multiple organizations and sectors, without exploiting a single software vulnerability","A rapidly expanding ecosystem of AI-enabled tools such as ARTEX and CyberStrikeAI — marketed for red teaming and penetration testing — are being used by attackers to execute offensive operations autonomously.
 
 Their footprint is already substantial. Unit 42 has observed ARTEX used in intrusion attempts against multiple targets.
@@ -3222,389 +3736,6 @@ Chinese-Speaking Threat Actor Harnesses AI Models for Autonomous Cyberattacks �
 We’ve observed intrusion attempts against multiple targets using #ARTEX – Unit 42 timely threat intelligence on X
 
 Chinese developer makes ARTEX AI agent closed-source after Korean bank hack – Reuters"
-c4169f47c78c,c4169f47c78c,2026-11-11 19:49 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Threat Intelligence; Server & Workload Protection,Article,The global socket: how threat actors are weaponizing GSocket for stealthy C2,https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/,When one RCE stops being just one RCE Exploiting a web application vulnerability gives a threat actor command execution in the context of the web server process,"In this article
-
-When one RCE stops being just one RCE
-
-Observed attack chains
-
-How threat actors deploy and operate GSocket
-
-How GSocket reconnects without a fixed C2 address
-
-Mitigation and protection guidance
-
-References
-
-Learn More
-
-Microsoft observed multiple incidents in which threat actors deployed GSocket, an open source remote access tool, on compromised Linux servers. Threat actors used Gsocket to maintain access even after the vulnerabilities used for initial compromise were remediated. This turned a single web application compromise into persistent access that outlasted the remediation of the original vulnerabilities. Defenders investigating affected hosts should look for evidence of GSocket deployment, persistence, privilege escalation, and outbound connections, rather than treating application patching alone as complete remediation.
-
-Microsoft Defender for Endpoint telemetry shows this activity growing over recent months and concentrated on web applications and hosting environments. GSocket relays traffic through a shared public network, so there is no threat actor-owned IP address or domain to block.
-
-When one RCE stops being just one RCE
-
-Exploiting a web application vulnerability gives a threat actor command execution in the context of the web server process. That access lasts only while the vulnerability remains unpatched and the service keeps running. Patching the application or restarting the service can remove it.
-
-To keep access, threat actors typically add a persistence mechanism, and each common option has drawbacks. SSH keys added to authorized_keys are easy for administrators to find during an audit. Reverse shells depend on threat actor-controlled servers that defenders can block or sinkhole. Custom implants require ongoing development and maintenance. The same trade-offs apply when initial access comes through remote access services or cloud shell sessions.
-
-GSocket addresses these drawbacks, which helps explain why multiple unrelated threat actors have adopted it.
-
-Shared relay infrastructure. Traffic passes through the Global Socket Relay Network, a public relay service. The threat actor does not register or host any infrastructure, so there is no threat actor-owned IP address or domain to block. Organizations can still restrict access to the relay itself.
-
-Outbound-only connections. The compromised host and the operator both connect outbound to the relay, which bridges the two sessions. The host needs no inbound listener or public IP address, and network address translation does not prevent the connection. Inbound firewall rules do not see this traffic, although egress filtering and outbound monitoring can.
-
-Built-in evasion and persistence. The deployment script can rename the process, stage files in memory-backed directories, and install persistence that survives a reboot, without additional development by the threat actor.
-
-The same relay model that supports legitimate remote administration also gives threat actors a way to maintain access without operating dedicated C2 infrastructure. Once GSocket runs on a compromised server, the server and the operator each connect outbound to the Global Socket Relay Network, which pairs the two sessions over an end-to-end encrypted channel.
-
-Figure 1: After code execution on an internet-facing application, GSocket is deployed and both ends connect outward to the relay.
-
-Because GSocket runs independently of the exploited application, patching the vulnerability does not remove the relay client or its persistence.
-
-Microsoft Defender for Endpoint telemetry shows that this activity is not limited to a single compromise. From March through August 2026, devices with GSocket-related detections increased 356.2%, although the increase was not consistent month to month.
-
-Figure 2: Growth in GSocket-related detections from March to August, measured against the March baseline.
-
-Web applications and hosting accounted for 87.1% of attributable Microsoft Defender for Endpoint incidents in the analysed telemetry. Within that group, PHP web applications and cPanel hosting represented 63.9% of incidents and Apache represented 24.3% (Figure 3).
-
-Figure 3: Distribution of GSocket-related incidents by application category. PHP web applications and Apache account for most incidents within the web applications and hosting group.
-
-Education and research accounted for the largest share of affected organizations (30.7%), followed by technology and telecommunications (22.9%).
-
-Figure 4: Distribution of affected organizations by sector.
-
-These figures reflect the share of affected organizations and do not indicate that threat actors selected these sectors deliberately. Exposure is the more likely factor: academic institutions often run large, decentralized web estates maintained outside central IT, which are harder to inventory and patch.
-
-Observed attack chains
-
-The RCE-based intrusions in this analysis followed a similar sequence after initial access. Threat actors compromised an internet-facing application, profiled the host, transferred and concealed the relay tooling, and used the resulting channel for command and control. Some intrusions also included persistence and privilege escalation. Figure 5 combines these behaviours into a generalized attack chain. Not every stage occurred in every intrusion.
-
-Figure 5: Generalized GSocket attack chain observed across RCE-based intrusions, mapped to MITRE ATT&CK.
-
-How threat actors deploy and operate GSocket
-
-Initial access and deployment: Threat actors exploited internet-facing web applications and used curl to download and execute a remote script. The script profiled the host, selected a GSocket client matching the system architecture, staged it in writable or memory-backed paths such as /dev/shm, and established encrypted outbound command and control through the Global Socket Relay Network.
-
-Figure 6: Encoded RCE command executed through a vulnerable PHP application.
-
-Defense evasion and persistence: Threat actors disguised GSocket with kernel-thread-like process names, persisted through cron, systemd, shell profiles, watchdogs, and redundant copies, then removed staging files and other deployment indicators.
-
-Figure 7: Kernel thread names used to disguise the GSocket process. Figure 8: Persistence entries created during GSocket deployment.
-
-Privilege escalation: After gaining execution as the web-service account, in few observed incidents, threat actors attempted to exploit CVE-2026-43284, one of the recent Linux kernel vulnerabilities also known as Dirty Frag, to elevate privileges to root.
-
-How GSocket reconnects without a fixed C2 address
-
-GSocket identifies endpoints by a shared secret instead of an IP address or hostname. During installation, the deployment script typically generates a random secret and writes it to standard output. The threat actor can choose to read the secret from the console, redirect it to a temporary file and retrieve the file before is deleted, or have it delivered through a supported notification channel, such as Telegram (configured with GS_TG_TOKEN and GS_TG_CHATID), Discord, or a webhook. With this secret, the operator can reconnect later from any compatible GSocket client, without knowing the victim’s IP address, hostname, or network location.
-
-A traditional reverse shell connects to a threat actor-controlled IP address written into the payload. GSocket instead derives its connection identifier and authentication material from the shared secret. The compromised host and the operator each connect outbound to the Global Socket Relay Network (GSRN), which matches them and brokers an end-to-end encrypted session. Neither endpoint needs a public IP address, an inbound listener, or a permissive inbound firewall rule.
-
-As a result, blocking an IP address or domain is unlikely to cut off access. The connection relies on a shared relay service, outbound traffic that is commonly permitted, and a secret that does not need to be hardcoded in the payload. Anyone with the shared secret can reconnect through the relay without knowing the compromised host’s IP address or hostname.
-
-Mitigation and protection guidance
-
-For an affected Linux server, remediation should address both the initial compromise and the GSocket deployment.
-
-Patch and harden internet-facing applications. Keep web applications, CMS platforms, plugins, and application servers current. Remove unused components and restrict file-upload and administrative paths.
-
-Remediate the host as well as the vulnerability. Do not treat application patching as complete remediation. Investigate and remove the GSocket client, associated persistence, and staged files, then verify that outbound connections to the relay infrastructure have stopped
-
-Patch and harden internet-facing applications. Keep web applications, CMS platforms, plugins, and application servers current. Remove unused components and restrict file-upload and administrative paths.
-
-Constrain outbound traffic. Apply deny-by-default egress rules, allow only required destinations, and monitor connections to relay infrastructure.
-
-Harden the host runtime. Mount temporary and memory-backed directories as non-executable where feasible, and alert on execution from hidden or world-writable paths.
-
-Audit persistence surfaces. Review cron entries, systemd units with plausible service names, and shell startup files. Persistence is often layered across several mechanisms, so stopping the running process alone does not remove access.
-
-Prioritize local privilege-escalation patching on internet-facing servers. In the analyzed activity, threat actors attempted to exploit CVE-2026-43284 to escalate from the web-service account to root. Separately, Microsoft FORGE Lab recently documented 59 Linux kernel bug reports, including eight vulnerabilities for which researchers demonstrated local root privilege-escalation exploits in controlled environments.
-
-Enable Microsoft Defender for Endpoint on Linux. Keep real-time and cloud-delivered protection enabled, with behavior monitoring for anomalous child processes of web services and masqueraded process identities.
-
-Microsoft Defender detections
-
-Microsoft Defender for Endpoint provides visibility into activity associated with GSocket-related Linux intrusions, including suspicious shell execution, payload delivery, persistence, defense evasion, and remote communication. The alerts below were observed in the analyzed telemetry. An individual alert does not establish the initial access method or confirm that every stage of an intrusion succeeded.
-
-Tactic
-
-Observed activity
-
-Example alerts observed in analyzed telemetry
-
-Initial access, Execution
-
-Shells and commands launched from web servers and application runtimes
-
-– Possible Web Server compromise activity– Suspicious shell execution from PHP application– Suspicious shell execution from web server application– Suspicious shell execution from a scripting application runtime– Suspicious remote command execution via Java Web application– Suspicious remote command execution through Node web application
-
-Execution
-
-GSocket and gs-netcat tooling launched on the host
-
-– ‘GsNetcat’ hacktool was prevented– ‘GsNetcat’ hacktool was blocked and was active– An active ‘GsNetcat’ hacktool was blocked– An active ‘GsNetcat’ hacktool process was detected while executing and terminated
-
-Execution, Payload delivery
-
-Shell commands and scripts used to retrieve, prepare, and launch payloads
-
-– Suspicious shell command execution– Suspicious piped command launched– Suspicious script launched– Executable permission added to file or directory– Suspicious file dropped and launched– Suspicious file or content ingress
-
-Persistence
-
-Cron jobs and Linux services created for recurring execution and continued access
-
-– Suspicious cron job creation– Suspicious Linux service created
-
-Defense evasion
-
-Hidden file execution, obfuscation, timestomping and removal of binaries or history traces.
-
-– Hidden file executed– Suspicious file or information obfuscation detected– Suspicious deletion of launched process binary– Attempt to clear command history – Suspicious timestamp modification
-
-Discovery
-
-Reconnaissance and collection of local system information
-
-– Reconnaissance activity– Suspicious process collected data from local system
-
-Command and control
-
-Reverse-shell behavior and communication with GSocket domains
-
-– Possible reverse shell– Suspicious communication with a remote target
-
-Microsoft Security Copilot
-
-Security Copilot customers can use the standalone experience to create their own prompts or run prebuilt promptbooks to automate incident response or investigation tasks related to this threat:
-
-Incident investigation: correlate web-service process ancestry, relay client deployment, persistence changes, and outbound activity into a single timeline for the affected host.
-
-Threat actor profile: summarize observed GSocket tradecraft and related tooling seen in the environment.
-
-Device summary: assess the affected Linux host, its exposed application, and follow-on activity after initial execution.
-
-Advanced hunting queries
-
-Microsoft Defender XDR customers can use the following queries to surface GSocket-related activity. The queries use public Advanced Hunting tables populated by Microsoft Defender for Endpoint and cover deployment patterns observed in the analyzed intrusions.
-
-Matches should be investigated in context with process ancestry, execution context, persistence changes, and related network activity.
-
-GSocket process activity
-
-Looks for GSocket tooling by name or command line.
-
-DeviceProcessEvents | where Timestamp > ago(7d) | where FileName has_any (""gs-netcat"", ""gsocket"") or ProcessCommandLine has_any (""gsocket.io"", ""gs-netcat"", ""gsnetcat"") | project Timestamp, DeviceName, AccountName, FileName, FolderPath, ProcessCommandLine, InitiatingProcessFileName | order by Timestamp desc
-
-Installer download activity
-
-Looks for the download-and-execute pattern used to fetch GSocket.
-
-DeviceProcessEvents | where Timestamp > ago(7d) | where ProcessCommandLine has ""gsocket.io"" or ProcessCommandLine has ""gsgg.b-cdn.net"" | project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine, InitiatingProcessFileName | order by Timestamp desc
-
-Connections to observed distribution hosts
-
-These are tool distribution endpoints, not threat actor-owned command and control.
-
-DeviceNetworkEvents | where Timestamp > ago(7d) | where RemoteUrl has_any (""gsocket.io"", ""gsgg.b-cdn.net"") | project Timestamp, DeviceName, ActionType, RemoteUrl, RemoteIP, RemotePort, InitiatingProcessFileName, InitiatingProcessAccountName | order by Timestamp desc
-
-Known file hashes
-
-Matches the SHA-256 hashes published in the indicators of compromise section.
-
-let badSHA256 = dynamic([ ""d94f75a70b5cabaf786ac57177ed841732e62bdcc9a29e06e5b41d9be567bcfa"", ""f95c4d029e6784e3849b4d1e2e2ae1a661187236ef7c5d487c71158a290a03b5"", ""55d141bb2f62c527c3fea3413b8429fed7d52633d0b123b5e611bfa42165229f"", ""12450bafc7a4398040e1ad3a16dbf4dbc79b6a8f83ef306c4f0f73f59886f06c"" ]); DeviceFileEvents | where Timestamp > ago(7d) | where SHA256 in~ (badSHA256) | project Timestamp, DeviceName, ActionType, FileName, FolderPath, SHA256, InitiatingProcessFileName, InitiatingProcessCommandLine | order by Timestamp desc
-
-Staging and persistence artifacts
-
-Useful when hashes are missing or a different build is used.
-
-DeviceFileEvents | where Timestamp > ago(7d) | where FolderPath startswith ""/dev/shm/.gs-"" or FileName in~ (""systemd-remount-d"", "".gsn_ora"", ""defunct"", ""defunct.service"") | project Timestamp, DeviceName, ActionType, FileName, FolderPath, SHA256, InitiatingProcessFileName, InitiatingProcessCommandLine | order by Timestamp desc
-
-MITRE ATT&CK techniques observed
-
-The following techniques were observed across the analyzed intrusions. Not every technique occurred in every intrusion, and some outcomes, such as persistence across reboot and successful relay session establishment, were not confirmed in every case.
-
-Initial access
-
-T1190 Exploit Public-Facing Application | Internet-facing web applications were exploited to gain command execution in the web service context. Follow-on commands were launched as children of web server and application runtime processes, consistent with exploitation of an exposed application.
-
-Execution
-
-T1059.004 Command and Scripting Interpreter: Unix Shell | Commands used curl to retrieve the GSocket installation script and executed it with bash.Additional bash invocations launched the renamed payload.
-
-Execution, Persistence
-
-T1053.003 Scheduled Task/Job: Cron | Cron entries were created in the same detection window as GSocket deployment script activity, consistent with persistence.
-
-Persistence
-
-T1543.002 Create or Modify System Process: Systemd Service | Activity launched a bash command invoking the renamed /usr/bin/defunct payload and referenced defunct.service and a multi-user.target.wants link.
-
-Defense evasion
-
-T1036 Masquerading | A GsNetcat binary executed as systemd-remount-d, a system service-like filename. In a separate execution context, bash used exec -a to present /usr/bin/defunct with the argument-zero name [kaluad].
-
-T1564.001 Hide Artifacts: Hidden Files and Directories | gs-netcat payloads were staged under the dot-prefixed /dev/shm/.gs-0 directory. A GsNetcat-detected file was also observed at /tmp/.gsn_ora.
-
-T1222.002 File and Directory Permissions Modification: Linux and Mac File and Directory Permissions Modification | chmod changed permissions on the renamed payload, including chmod 700 /usr/bin/defunct.
-
-T1070.006 Indicator Removal: Timestomp | touch commands applied older timestamps to /usr/bin/defunct and defunct.service. Timestamp copy operations targeted the system service-like payload name.
-
-T1070.004 Indicator Removal: File Deletion | rm removed the staged /dev/shm/.gs-0/gs-netcat file, and a separate rmdir command removed the staging directory.
-
-Command and control
-
-T1105 Ingress Tool Transfer | curl downloaded gs-netcat payloads from GSocket distribution endpoints into /dev/shm/.gs-0.
-
-T1090.002 Proxy: External Proxy | GSocket clients were launched with options that establish outbound sessions to the Global Socket Relay Network, a shared public relay that brokers the connection between the compromised host and the operator. The relay is third-party infrastructure and is not owned by the threat actor.
-
-Indicators of compromise
-
-The indicators below were observed in the analyzed telemetry. They represent specific observations from these intrusions rather than a complete inventory of GSocket tooling or infrastructure.
-
-Indicator
-
-Type
-
-Description
-
-gsocket[.]io
-
-Domain
-
-Script and installer retrieval
-
-cdn[.]gsocket[.]io
-
-Domain
-
-Client binary distribution
-
-gsgg[.]b-cdn[.]net
-
-Domain
-
-Client binary distribution
-
-hxxps://gsocket[.]io/y
-
-URL
-
-Script retrieval in download-and-execute commands
-
-hxxps://gsocket[.]io/install.sh
-
-URL
-
-Installer retrieval target; successful retrieval not established
-
-hxxps://gsgg[.]b-cdn[.]net/bin/gs-netcat_mini-linux-x86_64
-
-URL
-
-Download source associated with the x86-64 file below
-
-hxxps://cdn[.]gsocket[.]io/bin/gs-netcat_mini-linux-aarch64
-
-URL
-
-Download source associated with the AArch64 file below
-
-/dev/shm/.gs-0/gs-netcat_mini-linux-x86_64
-
-Filepath
-
-Identified as HackTool:Linux/GsNetcat.A!MTB; hidden staging directory
-
-d94f75a70b5cabaf786ac57177ed841732e62bdcc9a29e06e5b41d9be567bcfa
-
-SHA256
-
-SHA-256 for /dev/shm/.gs-0/gs-netcat_mini-linux-x86_64; Identified as HackTool:Linux/GsNetcat.A!MTB; hidden staging directory
-
-/dev/shm/.gs-0/gs-netcat_mini-linux-aarch64
-
-Filepath
-
-Identified as HackTool:Linux/GsNetcat.A!MTB; AArch64 payload
-
-f95c4d029e6784e3849b4d1e2e2ae1a661187236ef7c5d487c71158a290a03b5
-
-SHA256
-
-SHA-256 for /dev/shm/.gs-0/gs-netcat_mini-linux-aarch64; Identified as HackTool:Linux/GsNetcat.A!MTB; AArch64 payload
-
-/tmp/systemd-remount-d
-
-Filepath
-
-Identified as HackTool:Linux/GsNetcat!rfn at both paths; service-like filename
-
-/usr/bin/systemd-remount-d
-
-Filepath
-
-Identified as HackTool:Linux/GsNetcat!rfn at both paths; service-like filename
-
-55d141bb2f62c527c3fea3413b8429fed7d52633d0b123b5e611bfa42165229f
-
-SHA256
-
-SHA-256 for /tmp/systemd-remount-d, /usr/bin/systemd-remount-d; Identified as HackTool:Linux/GsNetcat!rfn at both paths; service-like filename
-
-/tmp/.gsn_ora
-
-Filepath
-
-Hidden file identified as HackTool:Linux/GsNetcat.A!MTB
-
-12450bafc7a4398040e1ad3a16dbf4dbc79b6a8f83ef306c4f0f73f59886f06c
-
-SHA256
-
-SHA-256 for /tmp/.gsn_ora; Hidden file identified as HackTool:Linux/GsNetcat.A!MTB
-
-References
-
-The Hacker’s Choice. “GSocket.” GitHub. https://github.com/hackerschoice/gsocket
-
-Microsoft Defender Security Blog: Cookie-controlled PHP webshells: A stealthy tradecraft in Linux hosting environmentshttps://www.microsoft.com/en-us/security/blog/2026/04/02/cookie-controlled-php-webshells-tradecraft-linux-hosting-environments/
-
-Elastic Security Labs: Betting on Botshttps://www.elastic.co/security-labs/threat-command/betting-on-bots
-
-SANS Internet Storm Center: GSocket Backdoor Delivered Through Bash Scripthttps://isc.sans.edu/diary/32816
-
-Sansec: Found defunct.dat on Your Site? You’ve Got a Problem https://sansec.io/research/gsocket
-
-Learn More
-
-For the latest security research from the Microsoft Threat Intelligence community, check out the Microsoft Threat Intelligence Blog.
-
-To get notified about new publications and to join discussions on social media, follow us on LinkedIn, X (formerly Twitter), and Bluesky.
-
-To hear stories and insights from the Microsoft Threat Intelligence community about the ever-evolving threat landscape, listen to the Microsoft Threat Intelligence podcast.
-
-Review our documentation to learn more about our real-time protection capabilities and see how to enable them within your organization.
-
-Learn more about securing Copilot Studio agents with Microsoft Defender
-
-Evaluate your AI readiness with our latest Zero Trust for AI workshop.
-
-Microsoft 365 Copilot AI security documentation
-
-How Microsoft discovers and mitigates evolving attacks against AI guardrails
-
-Prompt injection protection in Microsoft Defender for Office 365 – official documentation of the prompt injection protection in Microsoft Defender for Office 365.
-
-How Microsoft discovers and mitigates evolving attacks against AI guardrails | Microsoft Security Blog
-
-Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Microsoft Security Blog – a related example of an AI-era technique observed in email traffic
-
-Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog – feature announcement introducing prompt injection protection in Microsoft Defender for Office 365.
-
-Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
-
-The post The global socket: how threat actors are weaponizing GSocket for stealthy C2 appeared first on Microsoft Security Blog."
 6e5d2592825a,6e5d2592825a,2026-11-11 17:15 UTC,Vulnerabilities & Patching,Microsoft Security,Infosecurity Magazine,Vulnerability Management,Article,N-able Rushes Out N-central Fixes After 33 Zero-Days Go Public,https://www.infosecurity-magazine.com/news/n-able-n-central-able2shell-0day/,"N-able has released a critical N-central hotfix that temporarily disables the platform's built-in remote control, after researcher Sean Bales published 33 alleged zero-days with...","N-able has released a critical N-central hotfix that temporarily disables the platform's built-in remote control, after researcher Sean Bales published 33 alleged zero-days with proof-of-concept (PoC) code.
 
 N-able detailed N-central 2026.4 Hotfix 2, build 2026.4.1.26, in its November 10 release notes, describing the update as a critical security release for its remote monitoring and management (RMM) platform.
@@ -4067,7 +4198,7 @@ We’d love to know what you think of this podcast. Your feedback ensures we del
 
 N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original music by and sound design Elliott Peltzman. Our contributing host is Maria Varmazis. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening."
 34f77d1a8468,34f77d1a8468,2026-11-09 13:00 UTC,General Security News,Microsoft Security,OpenAI Blog,Server & Workload Protection,Article,Control Room: A central system to track and stop model workloads across our research infrastructure,https://openai.com/index/control-room,,
-4a158945977f,4a158945977f,2026-11-06 14:00 UTC,General Security News,Microsoft Security,Cloudflare Blog,Other/General,Article,The post-quantum future of web privacy,https://blog.cloudflare.com/vole-mole/,This means that a quantum attacker will be able to forge tokens at will and use them to bypass whatever security mechanism the site operator wants to implement (such as rate...,"The highest priorities for the transition to post-quantum cryptography are the basic building blocks of authenticated key-agreement protocols such as TLS. Without these building blocks in place, secure communication on the Internet will not be possible once cryptographically relevant quantum computers come online. However, today we rely on quantum-vulnerable cryptography for much more than TLS.
+4a158945977f,4a158945977f,2026-11-06 14:00 UTC,General Security News,Microsoft Security,Cloudflare Security,Other/General,Article,The post-quantum future of web privacy,https://blog.cloudflare.com/vole-mole/,This means that a quantum attacker will be able to forge tokens at will and use them to bypass whatever security mechanism the site operator wants to implement (such as rate...,"The highest priorities for the transition to post-quantum cryptography are the basic building blocks of authenticated key-agreement protocols such as TLS. Without these building blocks in place, secure communication on the Internet will not be possible once cryptographically relevant quantum computers come online. However, today we rely on quantum-vulnerable cryptography for much more than TLS.
 
 Privacy Pass is a protocol used by site operators like Cloudflare to help protect applications from abuse. One way we do this is by rate limiting individual clients so that no one client consumes too many of the site's resources. Normally this involves some combination of friction or loss of privacy for users: CAPTCHAs or other challenges to moderate traffic, along with accounts and fingerprinting to identify traffic.Privacy Pass was designed to avoid this tradeoff between friction and privacy. The basic idea is that a client gets issued a number of tokens, which they can redeem in exchange for access to the site. Crucially, each token is unlinkable to the client it was issued to, ensuring the client can use the site as they always had without sacrificing privacy.
 

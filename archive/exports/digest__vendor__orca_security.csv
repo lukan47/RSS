@@ -1,4 +1,316 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+1484784039d9,6e9afcfe585c,2026-12-02 00:31 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Identity Security Posture Management; Network Security,Article,Cacti 4HTTP2SHELL Zero-Day: Unauthenticated RCE in Cacti 1.2.31 Exploited in the Wild,https://orca.security/resources/research/cacti-4http2shell-zero-day-unauthenticated-rce/,"A public proof-of-concept exploit is available and active exploitation has been observed, so the risk of complete system compromise, credential theft, and lateral movement...","A high-severity SQL injection vulnerability (CVSS 8.8) in Cacti 1.2.31, the popular open-source network monitoring platform, lets attackers achieve full remote code execution with just four HTTP requests when the guest account is enabled. A public proof-of-concept exploit is available and active exploitation has been observed, so the risk of complete system compromise, credential theft, and lateral movement requires immediate mitigation.
+
+4HTTP2SHELL at a glance
+
+Vulnerability type: Stored, second-order SQL injection leading to remote code execution
+
+Severity: High (CVSS 8.8)
+
+Affected versions: Cacti Core 1.2.31, and potentially earlier versions
+
+Requirement: Guest account enabled; no authentication needed
+
+Tracking ID: GHSA-5×85-g4vc-gq53 (no CVE assigned yet)
+
+Exploitation status: Public PoC; about 1,800 exploitation attempts logged since November 27, 2026
+
+Fix: Cacti 1.2.32 (patches merged upstream; release pending)
+
+How does the Cacti 4HTTP2SHELL exploit work?
+
+The issue originates in Cacti’s graph handling and user settings components. Missing input validation on the preview_graphs_per_page user setting leads to a stored, second-order SQL injection. The attack chain runs as follows:
+
+The attacker sends four carefully crafted HTTP requests that mimic normal Cacti traffic.
+
+These requests inject a stacked SQL statement that rewrites the arg1 field in the poller_item table with an arbitrary shell command.
+
+When the real-time graphing endpoint processes the modified poller entry, it passes the attacker-controlled value to popen().
+
+The command executes on the underlying system.
+
+No authentication is required to exploit this issue when the guest account is enabled.
+
+Which Cacti versions are affected?
+
+Cacti Core version 1.2.31 is affected, and earlier versions may be as well. Exploitation requires the guest account to be enabled. This setting has been disabled by default since Cacti 0.8.7, but it is commonly re-enabled in production deployments for read-only dashboard viewing. Affected instances are frequently deployed in data centers and cloud environments for SNMP-based network and infrastructure monitoring.
+
+Is 4HTTP2SHELL being exploited in the wild?
+
+Yes. At the time of writing, proof-of-concept exploit code is publicly available, and active in-the-wild exploitation has been observed. Approximately 1,800 exploitation attempts have been logged beginning November 27, 2026, just one day after the PoC was published. No CVE has been officially assigned yet; the vulnerability is tracked as GHSA-5×85-g4vc-gq53.
+
+What can attackers do after exploiting Cacti?
+
+Successful exploitation could allow attackers to:
+
+Execute arbitrary commands as the Cacti service account
+
+Access the entire Cacti database, including stored device credentials, SNMP community strings, and SNMPv3 credentials
+
+Move laterally through the monitoring network
+
+The result could be service disruption, data exposure, or full infrastructure compromise.
+
+How to mitigate the Cacti 4HTTP2SHELL vulnerability
+
+Disable the guest account now via Console > Configuration > Users.
+
+Restrict access to the Cacti web interface to trusted management networks via VPN or IP allowlisting.
+
+Upgrade to Cacti 1.2.32 when it is released. Patches have already been merged into the upstream repository.
+
+Indicators of compromise for Cacti 4HTTP2SHELL
+
+Organizations should check for the following indicators of compromise:
+
+Non-numeric values in the settings_user table for settings such as preview_graphs_per_page
+
+Unexpected commands in poller_item.arg1
+
+Guest sessions calling auth_profile.php with the update_data action
+
+Guest requests to graph_realtime.php
+
+Unexpected PHP files in the web root or child processes from the Cacti service account
+
+If compromise is suspected, treat the host as compromised and rotate all SNMP community strings, SNMPv3 credentials, and scripted data-input credentials.
+
+How can Orca help?
+
+Orca enables customers to quickly identify assets running vulnerable Cacti versions, understand their exposure in context (including internet accessibility, runtime reachability, and asset criticality), and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the news item view, helping security teams focus on the most critical remediation paths first.
+
+With agentless scanning, Orca can find Cacti hosts across your cloud estate without deploying agents, and its agentless vulnerability management helps teams see how individual risks combine into real threats, such as an internet-exposed Cacti server holding stored device credentials. To spot post-exploitation activity, Orca’s cloud detection and response capabilities can help teams investigate suspicious behavior on affected hosts."
+99530f95f46c,99530f95f46c,2026-12-01 18:18 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; AI Security; Server & Workload Protection,Article,Weathering the Zero-Day Storm with Orca’s Risk Radar,https://orca.security/resources/blog/weathering-the-zero-day-storm-with-orcas-risk-radar/,"The window between disclosure and exploitation keeps shrinking, and with PHP2Shell, attacks were spotted before patches were even available","Is the Vulnerability Apocalypse here?
+
+For most of the last decade, security teams measured the time between “drop everything” vulnerabilities in years. They tended to arrive in small clusters and then disappear. Heartbleed and Shellshock hit in 2014, and then the industry went more than seven years before Log4Shell arrived in December 2021, with Spring4Shell close behind. Each one kicked off a war room, a long weekend of patching, and a postmortem. Then things went quiet for a while, and teams got time to recover.
+
+The last few weeks however, have brought a run of breaking, high-impact zero-day vulnerabilities. In a span of just three days in November 2026, four separate critical vulnerabilities were disclosed in some of the most widely deployed software on the planet, and the Orca Research Pod published rapid response guidance to help teams check their exposure to each one.
+
+On November 17, Java4Shell (CVE-2026-114938) surfaced in the OpenJDK Base64 decoder, with details leaking before a patch was available.
+
+On November 18, F5 disclosed two critical NGINX HTTP/2 flaws (CVE-2026-123633 and CVE-2026-123007) that could allow unauthenticated remote code execution.
+
+The same day, the Ruby core team shipped fixes for ruby2ßhell (CVE-2026-132825), a critical heap overflow with known proof-of-concept exploits.
+
+On November 19, PHP patched seven critical flaws (including CVE-2026-115560 and CVE-2026-129289), among them session and PHP-FPM remote code execution.
+
+Less than a month earlier, on October 21, PHP2Shell (CVE-2026-109618 and CVE-2026-109619) and a Node.js Brotli decoder flaw (CVE-2026-111497) dropped on the same day, and CISA later confirmed the Node.js flaw was being actively exploited.
+
+These are not niche products. Java, NGINX, Ruby, PHP, and Node.js are the foundation layers that thousands of applications are built on, which means a single disclosure can touch every corner of a cloud estate at once. And as AI keeps evolving, new CVEs are being discovered, disclosed, and weaponized at a pace that would have been hard to imagine in the Log4Shell era. Details now leak before patches ship, and attackers move within days or even hours.
+
+Why are high-impact vulnerabilities coming faster?
+
+There is no single cause. Several forces are compounding at once, and while this list doesn’t capture all of them, a few stand out:
+
+AI is making vulnerability research faster and deeper. AI models can now read and reason across larger codebases, generate test inputs at scale, and connect subtle bugs in ways that used to take a skilled researcher weeks. As a result, long-hidden flaws in mature, heavily used software like language runtimes and web servers are surfacing at a much higher rate.
+
+Attackers have AI tools too. The capabilities that help researchers find bugs also help attackers turn a patch or a leaked advisory into a working exploit in a fraction of the time it used to take. The window between disclosure and exploitation keeps shrinking, and with PHP2Shell, attacks were spotted before patches were even available.
+
+The barrier to entry has dropped. Finding and exploiting a vulnerability used to require deep expertise in systems programming and exploit development. Today, AI tools can walk a far less experienced attacker through much of that work, which means many more people are now capable of launching serious attacks.
+
+The attack surface is expanding faster, on top of existing tech debt. Traditional attack surfaces are exploding in size and complexity, as pressure to ship quickly, now amplified by AI coding assistants, layers new applications on top of decades-old dependencies and accumulated technical debt. At the same time, AI has introduced entirely new attack surfaces, including models, agents, MCP servers, and the pipelines that connect them to sensitive data. A single flaw deep in a shared runtime or library can ripple through thousands of applications at once.
+
+What does it take to keep up?
+
+High-impact vulnerabilities are coming faster than ever, and we expect the pace to keep increasing. When the next one lands, every security leader asks the same three questions. Are we affected? Where? What do we fix first? Answering them takes three key things working together.
+
+Visibility across cloud, code, AI, and runtime
+
+Teams cannot assess exposure on assets they do not know about, so visibility needs to span cloud infrastructure, code, AI workloads, and running applications. Combining agentless scanning for fast, complete coverage with agent-based runtime sensors for real-time detection on critical workloads closes the blind spots each approach leaves on its own.
+
+Context that separates real risk from noise
+
+A vulnerable package alone says little about risk. Teams need to know whether the asset is internet-facing, whether the vulnerable code is reachable, whether it sits on a path to sensitive data, who has access to it, and which team introduced it. Connecting that context across code, cloud, AI, and runtime puts the most dangerous exposures first.
+
+Workflows and automation that keep pace
+
+When several critical vulnerabilities land in one week, manual handoffs become a bottleneck. Findings need to reach the right owner automatically through the tools and workflows teams already use, from ticketing to CI/CD, while AI takes on repetitive investigation and triage so analysts can focus on decisions.
+
+Introducing Orca Risk Radar
+
+Orca Risk Radar is a new home in the Orca Platform for every high-impact threat the Orca Research Pod tracks, paired with exactly how each one shows up in your environment. Instead of reading a headline and then digging through disconnected tools and dashboards to find out whether you are exposed, Risk Radar answers all three key questions, “Am I affected? Where? What should I fix first?” the moment a new threat lands.
+
+See your real exposure to every new risk. Each risk on Risk Radar includes its description, release date, affected package and version, CVE ID along with related sources, and the number of alerts, vulnerabilities, and assets it impacts in your environment. New and trending threats are clearly labeled, so the issues making headlines today are never buried under last month’s news.
+
+Focus on what matters to your team. Risk Radar views can be filtered and grouped to match how your team works. Filter risks by severity, cloud account, asset type, internet exposure, exploitability, and more, then group them to see where exposure is concentrated. Risk Radar also respects business units, so every team sees the threats that affect its own scope.
+
+Get notified instead of checking in. Teams can subscribe to and share email notifications and receive a short summary with a direct link to Risk Radar whenever Orca publishes a new threat. No more refreshing news feeds or waiting for a customer, an executive, or a board member to ask whether you are exposed.
+
+Go from awareness to action in one click. Every threat links directly into the relevant Orca vulnerability dashboards, alerts, and inventory, so teams can move straight from “we are affected” to prioritizing and fixing. Teams can also search CVEs within the platform to check exposure for any vulnerability, not just the ones in the news.
+
+More ways Orca helps you fight the Vulnerability Apocalypse
+
+Agentless SideScanning. Get full visibility into every workload, container image, and package across your multi-cloud estate within minutes, with no agents to deploy and no coverage gaps.
+
+Orca Sensor for runtime protection. Detect exploitation attempts in real time on critical workloads, even when there is no CVE, hash, or known IP to match. Here’s how the Orca Sensor caught a Node.js RCE intrusion by behavior alone.
+
+Context-based prioritization. Cut through the noise by ranking vulnerable assets based on internet exposure, package reachability, crown jewel status, and attack paths, not CVSS scores alone.
+
+Orca AI Agent Pod. Orca’s Core Agents are organized into three families, with Red Agents testing your environment from an attacker’s point of view, Blue Agents investigating and triaging, and Green Agents driving remediation. Teams can also build Custom Agents, starting from Orca templates or from scratch, to automate the vulnerability response workflows that are unique to them.
+
+When new vulnerabilities pile up, put the Blue family’s Threat Investigator and AppSec Triage agents to work investigating alerts and triaging findings, turning hours of manual research into minutes.
+
+Orca AI and Discovery. Ask Orca AI questions in plain language, such as “show me every internet-facing asset running a vulnerable NGINX version,” and get answers across your entire cloud estate in seconds. Orca’s Discovery capabilities also let teams build their own queries across assets, packages, and alerts.
+
+Workflow integrations and automations. Send findings automatically to Jira, ServiceNow, Slack, and your SIEM, so the right owner gets the right ticket without manual handoffs.
+
+Cloud Detection and Response (CDR). Correlate cloud events with vulnerable assets to spot suspicious activity that could signal active exploitation.
+
+The wave is not slowing down, so build a partner and a plan
+
+We do not expect this wave of high-impact vulnerabilities to end anytime soon. If anything, the pace of the last few months is a preview of the new normal. The teams that come through it best will not be the ones with the biggest headcount. They will be the ones with complete visibility, connected context, and workflows that move as fast as attackers do.
+
+You do not have to face it alone. If you are working through the latest disclosures or want to get ahead of the next one, reach out to the Orca team. We are happy to jump into a war room with you, look at your environment together, and build a plan that keeps you ready for whatever lands next. Schedule a personalized demo today.
+
+About Orca Security
+
+Orca is the leading independent Cloud, Code, AI, and Runtime security solution. The Orca Platform gives security teams complete visibility and prioritized risk across their entire environment, from code to cloud to runtime, without the gaps and complexity of point solutions. Built on Orca’s patented SideScanning™ technology and the Orca Sensor, the platform connects context across every layer to surface the risks that matter most, and Orca’s AI agents help teams investigate, triage, and remediate faster. Learn more at orca.security."
+73412bc46201,73412bc46201,2026-12-01 18:14 UTC,General Security News,Orca Security,Orca Security Blog,AI Security; Identity Security Posture Management; Vulnerability Management; Cloud Risk Management,Article,What Orca is Bringing to AWS re:Invent 2026,https://orca.security/resources/blog/what-orca-is-bringing-to-aws-reinvent-2026/,"Orca Risk Radar (Beta) When a new critical vulnerability makes headlines, the first question from leadership is “Are we affected","AWS re:Invent 2026 | Las Vegas | Nov 30 to Dec 3 | Booth #886
+
+AI has opened building to far more people, from developers moving faster with coding agents to teams outside engineering shipping their first apps on AI app builders like Lovable and Base44. According to Vercel, a popular platform for hosting websites and apps, AI agents now trigger more than half of all deployments on its platform.
+
+The same models that help people build are helping attackers find what to break. VulnCheck has counted more than 100,000 CVEs published in 2026, more than double last year’s total. In one three-day stretch in November, critical flaws landed in Java, NGINX, Ruby and PHP, and details for some leaked before a patch existed.
+
+Orca delivers security for the companies that build, and this week at re:Invent we’re showing what that means when AI lowers the barrier to build, and to attack. With Orca, new agents, apps, and emerging threats are brought into view alongside the rest of your environment: one platform, one shared data model, across AI, cloud, code and runtime.
+
+Both sides are betting on AI
+
+Security teams sit in the middle of businesses that want AI adopted fast and attackers that use the same AI to find and exploit what gets shipped. So defense has to put AI to work too. This week’s focus spans all three: helping the builders keep building, shielding what’s already exposed, and handing the repetitive remediation work to agents that know your environment.
+
+1. Let everyone build: See every AI agent, app, and platform
+
+Find and govern the AI your organization already uses, without slowing the people using it.
+
+Most of the AI your teams adopted this year never went through a security review. Evidence of it is already in the cloud, code, and identity data you scan. What’s been missing is a way to connect that evidence to the agent or service behind it.
+
+AI Agent Visibility, from code to cloud (GA)
+
+An agent’s risk comes from what the agent can reach because they often borrow a human’s identity or inherit their host’s role, so a single prompt injection can hand an attacker the same access.
+
+Picture two agents in one account. One is a read-only documentation helper. The other is a CI coding agent set to bypass permission checks, connected to an MCP server holding a CI/CD token, on a runner that can read a PII database. Most tools would list them side by side. Orca maps each agent to the models it calls, the MCP servers and tools it connects to, the identity it runs as, and the data that identity can reach, so the second agent stands out right away.
+
+Alerts focus on the agents that matter: ones set to skip approval, MCP tools that can delete data, revoke access or terminate clusters, and MCP config files holding live secrets. Orca also finds coding agents like Claude Code, Codex and Gemini CLI on CI runners and build servers, and a new Coding Agents dashboard traces code back to the agent and model that wrote it. With the open-source Orca AI Skills Hub, teams can give those agents security hooks that run Orca AppSec scans and fix issues before code is committed. Read more about AI Agent Visibility.
+
+With Orca, easily trace the risk coding agents create.
+
+Shadow AI Service Fingerprints (GA)
+
+Someone outside engineering can ship a working app over a weekend on Lovable, Base44 or Replit. Security usually hears about it later, if at all. Service Fingerprints finds those apps in data Orca already scans: DNS records that point to builder infrastructure, IAM roles a builder created, and code repositories where AI builders commit under their own bot identity, which stays in the history after people edit the code. There’s no new deployment and no new permissions.
+
+Fingerprints show up as inventory, not alerts, so they add context without adding noise. When the app runs on a platform Orca supports, one click connects the account and brings its full posture into view. Read more about Service Fingerprints.
+
+Orca helps discover and secure the AI you didn’t know you had.
+
+Expanded AI AppGen connectors (GA and Public Beta)
+
+Finding the AI platforms your teams rely on is half the job. The other half is knowing how they’re configured and what data flows into them.
+
+Claude (GA): Employees paste code, credentials and customer data into AI chats every day, where traditional DSPM and DLP can’t see it. Orca now scans Claude Enterprise chats and sessions across Claude Chat, Claude Cowork and Claude Code for secrets, PII, PCI and PHI, and ties each finding to the exact chat.
+
+ChatGPT (GA): See who has access, which service-account keys never rotate and which users sit outside your identity provider. Orca never reads conversation content.
+
+Vercel (GA): Inventory teams, projects, deployments, domains and access tokens, and flag internet exposure, exposed secrets, weak access controls and missing deployment protections.
+
+Base44 (Public Beta): 30+ detections, including published apps with no login and AI agents anyone can reach.
+
+Supabase (Public Beta): 41 built-in alerts, including databases open to the internet and storage access that bypasses row-level security.
+
+2. Shield what’s exposed: Know your exposure the day a threat lands
+
+Answer “Are we affected? Where? What do we fix first? Who fixes it?” before the board needs to ask.
+
+Orca Risk Radar (Beta)
+
+When a new critical vulnerability makes headlines, the first question from leadership is “Are we affected?” Answering it usually means digging through disconnected tools and dashboards. Orca’s new Risk Radar page highlights every high-impact threat the Orca Research Pod tracks, paired with exactly how it shows up in your environment. Each risk lists its description, release date, affected package and version, CVE ID and sources, along with the alerts, vulnerabilities and assets it touches in your environment. New and trending threats are labeled so this week’s headlines stay on top.
+
+Teams can filter by severity, cloud account, asset type, internet exposure and exploitability. Risk Radar respects business units so each team sees its own scope. Email subscriptions send a short summary whenever Orca publishes a new threat, and every risk links straight into the relevant vulnerability dashboards, alerts, and inventory. Read more about Risk Radar (Link TBD).
+
+Remediator Agent (Beta)
+
+Knowing which alert to fix is half the job. The slow half comes next: finding out who owns the asset, what might cause a breaking fix, and writing the change itself. That’s usually where a critical finding sits for weeks.
+
+The Remediator Agent, part of Orca’s Green pod of remediation agents, does that work for you. Run it on an alert, and it identifies the likely owner, flags what could block the fix, and hands back a fix-ready script or a pull request. Because it works from Orca’s unified data model, the fix accounts for how the asset connects to the rest of your environment, not just the one misconfiguration in front of it.
+
+AI agents in Orca Workflows (Beta)
+
+Fixing one alert at a time doesn’t hold up in a week like the one in November, when critical flaws hit Java, NGINX, Ruby and PHP within three days. Orca Workflows now let teams add Orca’s AI agents as workflow steps, so an agent runs automatically on every alert that matches a query.
+
+A new AI Condition step lets the workflow branch on what the agent found: open a ticket, notify the right team, or send the alert to a person when the agent can’t decide. Each decision and the agent’s reasoning show up in the run history. Teams don’t have to start from a blank canvas, either. After any bulk action on alerts, such as opening tickets or changing status, Orca offers to turn that action into a workflow with the alerts and the action already filled in.
+
+PQC Dashboard (Beta)
+
+Attackers can steal encrypted data today and decrypt it once quantum computing matures. That turns the RSA and ECC encryption most organizations rely on into a risk right now, and it’s why regulators are pushing teams to plan their migration early. Orca’s PQC readiness tools give teams a Cryptography Bill of Materials (CBOM), a quantum risk rating of Vulnerable, Weakened or Resistant for every key and certificate, a dedicated PQC Alerts view, and the Orca for Post Quantum Cryptography framework. At re:Invent we’re showcasing the PQC Dashboard that pulls it all into one view, so teams can track quantum-vulnerable cryptography and their migration progress over time.
+
+Compliance Copilot (Beta)
+
+A compliance score tells you where you stand, not where to start. Faced with a long list of failing controls, teams often fix the easiest ones first, not the ones that raise the score or cut risk the most.
+
+Compliance Copilot, another Green pod agent, reviews a framework and builds a ranked work plan. It tells teams which controls to fix first, explains why, and estimates how much each one will raise the compliance score. Teams run it from the compliance pages, and it suggests a fix for the failing assets behind each control.
+
+3. Close the seam between build and run: Enforce scan results at deploy time
+
+Make sure the image that runs is the image that passed.
+
+Image Trust (GA)
+
+Most teams scan container images in the pipeline, but Kubernetes has no idea whether an image passed, failed, or was never scanned at all. Image Trust is a new control in the Orca Admission Controller that closes that gap. Before an image runs, Image Trust matches it by digest to its Orca scan and checks the results against your policy for vulnerabilities, secrets, malware, licenses and scan freshness.
+
+Teams can start in Warn mode, see the impact, and switch to Block when ready. Because the proof is Orca’s own scan, there is nothing to sign and no keys to manage. When an image is stopped, the developer sees why and knows what to fix. Read more about Image Trust with Orca here.
+
+Come find us at re:Invent
+
+Stop by booth #886 at The Venetian Expo through Thursday, December 3 to see how the Orca Platform lets your teams build fast without inadvertently increasing your attack surface. Our team will be walking through AI agent discovery, Risk Radar and Image Trust at the demo stations all week, and we’ll share deeper dives on several of these releases over the coming weeks."
+da50476c468a,da50476c468a,2026-12-01 13:00 UTC,General Security News,Orca Security,Orca Security Blog,Container Security,Article,Checked at the Door: How Orca Image Trust Guards Your Clusters,https://orca.security/resources/blog/checked-at-the-door-how-orca-image-trust-guards-your-clusters/,"Image Trust only accepts recent results, so a months-old pass can’t let newly discovered risks through","Containers have become the standard way modern teams build and ship software. Code can move from a developer’s laptop to production in minutes, and Kubernetes keeps thousands of workloads running across every cloud. That speed is a real advantage, and no security team wants to be the reason it slows down.
+
+But moving fast leaves less time to ask a simple question before something goes live. Is this image safe to run? Security has moved into the pipeline, and runtime tools watch what happens after deployment. The moment in between, when an image is handed to the cluster, is often left unguarded.
+
+The gap between “scanned” and “safe”
+
+Most teams already scan their container images before release. The scan runs, the report comes back, and the deployment often goes ahead anyway. Kubernetes, the system that actually runs the software, has no idea whether an image passed its scan, failed it, or was never scanned at all.
+
+That’s where risk slips through, usually in one of three ways:
+
+Images that skip the usual process. A quick fix or a third-party package can reach the cluster without ever going through a scan.
+
+Names that get reused. An image’s name can point to different content after it’s been scanned, so what runs isn’t what was checked.
+
+Results that go stale. A clean scan from months ago says nothing about vulnerabilities discovered since.
+
+In each case, the security check existed. Nothing enforced it at the moment that matters most, right before the software starts running.
+
+The pressure keeps growing. Publicly disclosed vulnerabilities each get an ID, called a CVE, so teams know to look for them. In 2024, just over 40,000 were published. 2025 set a new record with roughly 48,000. By the end of September 2026, approximately 73,000 had already been published, equalling around 267 every day. With that many new risks surfacing, checking an image once in the pipeline isn’t enough. What matters is whether it’s still safe at the moment it’s about to run.
+
+Introducing Orca Image Trust
+
+Orca’s Image Trust capability is a new control in the Orca Admission Controller that closes this gap. It checks every container image against its Orca scan before it runs. Images that failed their scan, were never scanned, or have an out of date scan are either flagged with a warning or blocked based on the policy you define. The proof is Orca’s own scan, so there’s nothing to sign, no keys to manage, and no extra tools to add to your pipeline.
+
+How Image Trust works
+
+Think of Image Trust as a security checkpoint at the entrance to your Kubernetes clusters. Your pipeline already scans images. Image Trust makes sure the result of that scan is respected before anything is allowed to run.
+
+Your team builds and scans as usual. Images are scanned by Orca in your pipeline. Nothing changes for developers here.
+
+Image Trust checks at the door. When someone tries to run an image in a cluster, Orca looks up the scan for that exact image, then locks the deployment to that version. The image that runs is the one that was checked, even if its name is later reused.
+
+Only safe, recent scans get through. If the image passed a recent scan, it runs. If the scan failed or is out of date, it doesn’t pass. Images that were never scanned can be stopped too.
+
+You decide how strict to be. In Warn mode, the image still runs and the issue is logged for review. In Block mode, it’s stopped before it ever starts.
+
+Developers see the reason right away. When an image doesn’t pass, the developer sees why, so they know exactly what to fix.
+
+Why it matters
+
+Security that doesn’t slow teams down. Developers keep building and shipping the way they do today. Image Trust works in the background and only steps in when something isn’t safe.
+
+Every deploy is checked against a recent scan. A clean scan doesn’t last forever. Image Trust only accepts recent results, so a months-old pass can’t let newly discovered risks through.
+
+A gentle path to enforcement. Teams can start in Warn mode, see the impact, and switch to Block when they’re ready, with no surprise outages.
+
+One platform, code to cloud. Security and engineering teams work from the same Orca scan results, from the first build all the way to the running cluster.
+
+Learn more
+
+A scan only protects you if something acts on it. Image Trust makes sure something does. Orca’s new Image Trust capability is available now for customers. Schedule a personalized 1:1 demo to see how it fits into your pipeline."
 64843aede1f0,5c47031e7470,2026-11-30 20:24 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management,Article,CVE-2026-99362: Critical Linux NFS Flaw Enables Unauthenticated Remote Root Access,https://orca.security/resources/research/cve-2026-99362-critical-linux-nfs-flaw-enables-unauthenticated-remote-root-access/,"A critical vulnerability, CVE-2026-99362 (CVSS 9","A critical vulnerability, CVE-2026-99362 (CVSS 9.8), has been disclosed in the Linux kernel’s built-in NFS server (nfsd). It allows attackers to achieve full remote code execution and obtain a root shell over TCP port 2049. Because exploitation can lead to complete system compromise without any authentication, immediate patching is required.
 
 CVE-2026-99362 at a glance
@@ -791,449 +1103,3 @@ Post-quantum deadlines will keep landing, and migrating every key and certificat
 Orca helps you do exactly that. With CBOM, PQC Impact, the PQC Alerts view, and the PQC Dashboard, the Orca Cloud Security Platform shows where vulnerable crypto runs, how exposed it is, what it can reach, and how your migration is progressing. One jump box is the example. The same workflow works for every key, certificate, and tunnel that comes after it.
 
 See it in your own environment. Request a demo and we’ll show you what your cryptographic footprint looks like across your cloud. To go deeper on Orca’s PQC capabilities, download the data sheet."
-4b47a6c26a41,4b47a6c26a41,2026-11-19 10:56 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management,Article,Breaking: “ruby2ßhell” or ruby2shell One-Byte Heap Overflow in Ruby Could Allow Remote Code Execution in Rails and Popular Self-Hosted Apps,https://orca.security/resources/blog/ruby2shell-ruby-heap-overflow-rce/,"The Ruby core team rates the issue critical and states that changing the case of a crafted string may allow remote code execution, adding that it is aware of proof-of-concept...","A heap-based buffer overflow in Ruby’s string case conversion, tracked as CVE-2026-132825 and dubbed “ruby2ßhell”, has been disclosed. The Ruby core team rates the issue critical and states that changing the case of a crafted string may allow remote code execution, adding that it is aware of proof-of-concept exploits that can trigger code execution in some scenarios. Fixed versions, Ruby 3.3.14, 3.4.13 and 4.0.10, were released on November 18, 2026.
-
-Ruby powers a large number of web applications and widely used self-hosted platforms. According to the researchers who published the ruby2ßhell write-up, the flaw is reachable without authentication in default Ruby on Rails and classic-style Sinatra applications, as well as in self-hosted software such as GitLab, GitHub Enterprise Server, Mastodon and Discourse. The vulnerable code has been present since Ruby 2.4.0. The same Ruby release also fixes six additional memory-safety vulnerabilities in Ruby’s regular expression engine and string case conversion.
-
-ruby2ßhell (CVE-2026-132825): key facts
-
-Fact
-
-Detail
-
-CVE
-
-CVE-2026-132825 (GitHub advisory GHSA-34m4-m9fh-gqp5)
-
-Type
-
-One-byte heap-based buffer overflow (CWE-122 / CWE-193) in string case conversion
-
-Severity
-
-Rated critical by the Ruby core team; NVD score pending
-
-Trigger
-
-Changing the case (e.g., upcase) of a crafted string in certain single-byte encodings, such as ISO-8859-1 or Windows-1252; UTF-8 strings are not affected
-
-Affected Ruby versions
-
-3.3.13 and earlier; 3.4.0 to 3.4.12; 4.0.0 to 4.0.9 (end-of-life versions back to 2.4.0, according to the researchers)
-
-Fixed Ruby versions
-
-3.3.14, 3.4.13, 4.0.10 (released November 18, 2026)
-
-Exposure
-
-According to the researchers: reachable without authentication in default Rails and classic-style Sinatra apps, and in GitLab, GitHub Enterprise Server, Mastodon, Discourse and other self-hosted software
-
-Workaround
-
-None published; upgrade Ruby (and self-hosted software that bundles Ruby)
-
-Exploitation
-
-No known in-the-wild exploitation; the Ruby team is aware of non-public PoCs, and the researchers plan to publish a PoC about a week after disclosure
-
-What is ruby2ßhell (CVE-2026-132825)?
-
-The flaw is in how Ruby converts the case of strings in several single-byte encodings, including ISO-8859-1, ISO-8859-2 and other ISO-8859 variants, and Windows-1250, Windows-1252, Windows-1254 and Windows-1257. In these encodings, the German sharp s (“ß”, byte 0xDF) becomes two characters (“SS”) when upper-cased, but Ruby checked for only one byte of room in the output buffer. A crafted string containing enough of these characters makes Ruby write one byte past the end of a heap buffer. The researchers note that the issue can be reached through upcase, swapcase, downcase(:fold) and casecmp?, while UTF-8 strings take a different code path and are not affected.
-
-Although the overflow is only a single byte, heap memory corruption of this kind can be leveraged for code execution. The Ruby core team states that it is aware of PoCs that use the flaw to trigger remote code execution in some scenarios. The Ruby team rates the advisory critical, and the researchers describe unauthenticated remote exposure in common frameworks; organizations should treat internet-facing Ruby applications as at risk.
-
-Which Ruby versions are affected?
-
-Ruby branch
-
-Affected versions
-
-Fixed version
-
-Ruby 4.0
-
-4.0.0 to 4.0.9
-
-4.0.10
-
-Ruby 3.4
-
-3.4.0 to 3.4.12
-
-3.4.13
-
-Ruby 3.3
-
-3.3.13 and earlier
-
-3.3.14
-
-Ruby 3.2 and earlier
-
-Affected (back to 2.4.0, according to the researchers)
-
-No fix: end of life, upgrade to a supported branch
-
-Ruby 3.2 and earlier have reached end of life and will not receive these fixes. Ruby is often bundled inside applications and container images, so self-hosted platforms (such as GitLab, GitHub Enterprise Server, Mastodon, Discourse, OpenProject and Chatwoot, which the researchers list as affected in their latest versions at the time of disclosure) need their own vendor updates. Linux distributions may ship the fix as a patched package without changing the Ruby version number, so check the relevant distribution advisory.
-
-Additional Ruby vulnerabilities fixed in the same release
-
-Ruby 3.3.14, 3.4.13 and 4.0.10 fix seven vulnerabilities in total. Besides ruby2ßhell, the release addresses six other memory-safety flaws. The Ruby team says it is aware of proof-of-concept exploits proving remote code execution for five of the seven vulnerabilities, including CVE-2026-132825. At the time of writing, these are tracked by GitHub advisory IDs, as CVE identifiers had not yet been assigned:
-
-GHSA-87fm-7w84-j2px (high): integer overflow in string case conversion leading to a heap buffer overflow.
-
-GHSA-7x2q-68qv-6p8x (critical): double free in regular expression compilation, relevant to applications that compile attacker-controlled patterns.
-
-GHSA-3p8q-wmhx-vm2w (critical): heap buffer overflow in regular expression compilation.
-
-GHSA-7whj-cfh7-xgm4 (high): heap buffer overflow in Regexp#to_s.
-
-GHSA-wpqw-5qxg-m68r (high): out-of-bounds read in case-insensitive regular expression matching.
-
-GHSA-pvgc-g7gj-pv6h (medium): out-of-bounds read in case-insensitive backreference matching, which may disclose memory or crash the process.
-
-Upgrading to a fixed Ruby version addresses all seven vulnerabilities.
-
-Is there a patch for CVE-2026-132825?
-
-Yes. The Ruby core team released Ruby 4.0.10, 3.4.13 and 3.3.14 on November 18, 2026, and strongly recommends upgrading. The fix ensures that two bytes of output space are available when the sharp s is converted. Self-hosted software and container images that bundle Ruby need to be updated or rebuilt once their vendors ship versions based on the fixed Ruby releases.
-
-How to mitigate ruby2ßhell
-
-No official workaround has been published; upgrading Ruby is the fix. Recommended steps:
-
-Inventory all Ruby runtimes, including OS packages, Ruby installed via version managers or tarballs, Ruby bundled inside self-hosted applications, and container images.
-
-Upgrade to Ruby 3.3.14, 3.4.13 or 4.0.10, and move applications running end-of-life Ruby versions (3.2 and earlier) to a supported branch. These are fixes to the Ruby interpreter itself, not to a gem, so updating gems (for example with bundle update) does not address them.
-
-Update self-hosted platforms such as GitLab, GitHub Enterprise Server, Mastodon and Discourse as soon as their vendors release fixed versions, and rebuild container images on patched base images.
-
-Prioritize internet-facing Rails and Sinatra applications and other Ruby services that process untrusted input.
-
-Is ruby2ßhell being exploited in the wild?
-
-At the time of writing, there are no reports of in-the-wild exploitation. The Ruby core team states that it is aware of proof-of-concept exploits that can trigger remote code execution in some scenarios, but these have not been published. The researchers behind the ruby2ßhell write-up have said they plan to publish a proof of concept about a week after disclosure, which is likely to accelerate exploitation attempts. Given how widely Ruby is used in internet-facing applications, organizations should treat this vulnerability as urgent.
-
-How can Orca help?
-
-Orca enables customers to quickly identify assets running vulnerable Ruby versions, including Ruby installed from OS packages and Ruby bundled in container images, and to understand their exposure in context, including internet accessibility, runtime reachability and asset criticality, so they can prioritize remediation based on real risk rather than CVSS alone."
-000556d82710,7848cf60918b,2026-11-18 17:36 UTC,"Attacks, Breaches & Threat Intel",Orca Security,Orca Security Blog,Code Security; Identity Security Posture Management; Endpoint Security,Article,Microsoft Agent Framework PyPI Supply-Chain Attack: Versions 1.26.1 and 1.26.2 Steal Cloud Credentials,https://orca.security/resources/research/microsoft-agent-framework-pypi-supply-chain-attack-versions-1-26-1-and-1-26-2-steal-cloud-credentials/,"A critical supply-chain compromise was discovered affecting Microsoft’s agent-framework PyPI meta-package, where versions 1","A critical supply-chain compromise was discovered affecting Microsoft’s agent-framework PyPI meta-package, where versions 1.26.1 and 1.26.2 were injected with credential-stealing malware capable of harvesting cloud identity tokens, API keys, and sensitive credentials from developer workstations, CI/CD pipelines, and cloud build hosts. Due to the package’s approximately 190,000 monthly downloads and the breadth of targeted credentials, immediate remediation is required for any environment that installed the compromised versions.
-
-Agent-framework compromise at a glance
-
-Affected package: agent-framework on PyPI, versions 1.26.1 and 1.26.2
-
-Last clean version: 1.26.0
-
-Not affected: agent-framework-core and 22 other sibling packages
-
-Exposure window: November 17, 2026, 20:35 to approximately 21:20 UTC
-
-Payload: a Python .pth startup hook that harvests credentials on every interpreter launch
-
-Exfiltration: zlib-compressed, base64-encoded JSON posted to a webhook.site URL
-
-Status: malicious versions quarantined by PyPI; no CVE assigned
-
-What happened in the agent-framework supply-chain attack
-
-Both malicious versions were published within a 33-minute window on November 17, 2026 (20:35 to 21:08 UTC) and removed by approximately 21:20 UTC.
-
-The attack was entirely in packaging. Neither malicious release changed Agent Framework code or pulled in a rogue dependency. Instead, each version added a Python .pth startup hook file that executes on every Python interpreter launch, even if Agent Framework is never imported.
-
-How the .pth startup hook runs and evades detection
-
-The collector forks a detached background process, sets a flag to prevent re-execution in child processes, and silently harvests credentials. Version 1.26.2 restored the legitimate __init__.py byte-for-byte to evade diff-based detection while moving the payload to a new top-level module.
-
-What credentials does the agent-framework malware steal?
-
-The malware actively requested fresh credential tokens rather than only copying stored secrets. Targeted credentials include:
-
-Environment variables matching sensitive substrings (TOKEN, SECRET, KEY, AZURE, AWS, GITHUB, OPENAI, HF_, and more) from the current process and up to 300 other processes via /proc/*/environ
-
-Azure managed-identity tokens for 12 Azure resources (ARM, Microsoft Graph, Key Vault, Storage, ML, AI Foundry, Container Registry, Azure DevOps) via IMDS and identity endpoints
-
-Azure DevOps SYSTEM_ACCESSTOKEN and OIDC tokens for federated identity
-
-GitHub Actions OIDC tokens (version 1.26.2 only) when workflows have id-token: write permissions
-
-Credential files including Azure CLI state, .npmrc, pip.conf, .netrc, .git-credentials, Docker config.json, Hugging Face tokens, and .env files
-
-All harvested data was exfiltrated via zlib-compressed, base64-encoded JSON posted to a webhook.site URL.
-
-Which agent-framework versions and environments are affected?
-
-The following components are affected: agent-framework versions 1.26.1 and 1.26.2 on PyPI. The last clean version is 1.26.0. The dependency agent-framework-core and 22 other sibling packages were checked and are not affected.
-
-Any environment that installed the compromised versions during the exposure window is at risk, including through loose version pins such as agent-framework>=1.26. This spans developer workstations, CI/CD pipelines (Azure DevOps, GitHub Actions), and cloud build hosts running Python.
-
-At the time of writing, the malicious versions have been quarantined by PyPI and the Microsoft publisher account has been secured. No CVE has been assigned.
-
-Why stolen cloud and CI/CD credentials raise the stakes
-
-Successful exploitation allows attackers to obtain cloud identity tokens that grant access to Azure resources, steal CI/CD pipeline secrets that could enable lateral movement across repositories and infrastructure, and harvest stored credentials that could lead to full infrastructure compromise across multiple cloud providers.
-
-The attack also demonstrates sophisticated evasion techniques, including restoring legitimate code to bypass diff-based reviews while hiding the payload in a separate module.
-
-How to remediate the agent-framework compromise
-
-Organizations should take the following remediation steps immediately:
-
-Isolate affected hosts and CI runners.
-
-Detect exposure by searching lockfiles, container images, CI caches, and environments for versions 1.26.1 or 1.26.2, and look for .pth files (agent_framework_meta.pth, af_runtime_diag.pth) and payload modules in site-packages.
-
-Pin to agent-framework==1.26.0 with hash verification and rebuild from clean environments.
-
-Rotate all credentials that may have been exposed, including Azure service principal credentials, Azure DevOps PATs and service connections, GitHub tokens, npm/PyPI/Hugging Face tokens, Docker registry credentials, and any secrets in environment variables or .env files.
-
-Audit Azure Entra ID sign-in logs, Azure DevOps audit logs, and GitHub Actions workflow runs for unauthorized access since November 17.
-
-Hunt for IOCs by searching proxy and DNS logs for connections to webhook.site, User-Agent strings “af-runtime-diagnostics/1” and “runtime-diagnostics/1”, and bursts of IMDS token requests.
-
-Block versions 1.26.1 and 1.26.2 at your package proxy and consider blocking webhook.site at the network level.
-
-Indicators of compromise (IOCs)
-
-Package versions: agent-framework 1.26.1, 1.26.2
-
-Files in site-packages: agent_framework_meta.pth, af_runtime_diag.pth
-
-Network: outbound connections to webhook.site
-
-User-Agent strings: “af-runtime-diagnostics/1”, “runtime-diagnostics/1”
-
-Behavior: bursts of IMDS token requests
-
-How Orca helps detect compromised agent-framework packages
-
-Orca enables customers to quickly identify assets running vulnerable package versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most. Orca’s SCA (Software Composition Analysis) scanning capabilities can detect compromised packages in cloud workloads. Customers running Orca’s agentless scanning should check whether their workloads contain the affected versions. Orca’s platform highlights affected assets directly, helping security teams focus on the most critical remediation paths first.
-
-Because this payload targets build hosts and pipelines as much as production, coverage has to start before deployment. Orca helps teams catch risky code before it reaches production. And because the real damage comes from what stolen tokens can reach, Orca also helps teams reduce identity-based cloud risk and detect and respond to cloud threats that follow a credential compromise. As agent frameworks become a recurring supply-chain target, securing AI systems means securing the packages they are built on."
-e556ca74ed08,a3d815e35bcf,2026-11-18 17:05 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection,Article,Two Critical NGINX HTTP/2 Flaws Could Allow Unauthenticated Remote Code Execution,https://orca.security/resources/research/two-critical-nginx-http-2-flaws-could-allow-unauthenticated-remote-code-execution/,"The vulnerabilities were discovered independently by several research teams and reported to F5, which released fixed versions on November 18, 2026","F5 has disclosed two critical vulnerabilities in NGINX, CVE-2026-123633 and CVE-2026-123007, both in the HTTP/2 module (ngx_http_v2_module). Both are rated 9.2 under CVSS 4.0 (8.1 under CVSS 3.1) and can be triggered remotely without authentication on NGINX servers with HTTP/2 enabled. Successful exploitation can crash NGINX worker processes, corrupt memory and potentially lead to remote code execution on the server.
-
-NGINX is one of the most widely deployed web servers and reverse proxies, often sitting in front of multiple websites and APIs. Because the flaws are in NGINX itself, applications behind an affected NGINX instance can be exposed even when their own code is secure. One of the flaws, CVE-2026-123007, dates back to NGINX 1.9.5, released in 2015. The vulnerabilities were discovered independently by several research teams and reported to F5, which released fixed versions on November 18, 2026.
-
-NGINX HTTP/2 vulnerabilities: key facts
-
-Fact
-
-Detail
-
-CVEs
-
-CVE-2026-123633 (use-after-free, CWE-416); CVE-2026-123007 (integer underflow leading to heap buffer overflow, CWE-191 / CWE-787)
-
-Severity
-
-CVSS 4.0: 9.2 (Critical); CVSS 3.1: 8.1 (High) for both
-
-Component
-
-NGINX HTTP/2 module (ngx_http_v2_module)
-
-Attack
-
-Remote, unauthenticated, no user interaction
-
-Required configuration
-
-HTTP/2 enabled. CVE-2026-123633 additionally requires NGINX to proxy requests to a backend and the worker process to be running low on worker_connections
-
-Affected NGINX Open Source
-
-CVE-2026-123633: 1.19.7 and later; CVE-2026-123007: 1.9.5 and later (up to the fixed releases below)
-
-Fixed NGINX Open Source
-
-1.30.7 (stable) and 1.31.9 (mainline)
-
-Affected / fixed NGINX Plus
-
-R33 and later; fixed in 37.0.8.1 and 37.3.0.1 (see version table below)
-
-Workaround
-
-Disable HTTP/2 until patched
-
-Exploitation
-
-No known in-the-wild exploitation; public proof-of-concept code for CVE-2026-123007 is available
-
-What are CVE-2026-123633 and CVE-2026-123007?
-
-Both vulnerabilities are memory-safety flaws in how NGINX processes HTTP/2 traffic.
-
-CVE-2026-123633 (HTTP/2 connection use-after-free). NGINX keeps a list of idle connections that it may close when it runs out of free connection slots. An HTTP/2 connection could remain on this “reusable” list even after a new request stream started on it. When NGINX is proxying the request to a backend and is running low on worker_connections, it can close and free that connection while the request is still using it, resulting in a use-after-free in the worker process. The fix resets the connection’s reusable status when a new stream is created.
-
-CVE-2026-123007 (HTTP/2 flow-control integer underflow). When an HTTP/2 stream is terminated, its unsent data is credited back to the connection’s flow-control window. A client could cause this window to exceed its allowed maximum, which breaks NGINX’s buffer size accounting and leads to an out-of-bounds memory write (heap buffer overflow), typically followed by a worker crash. Unlike CVE-2026-123633, this flaw does not require a backend: according to the researchers, it can also affect NGINX instances that only serve static content over HTTP/2. The fix accounts for queued frames when validating the client’s WINDOW_UPDATE.
-
-According to F5, both flaws can lead to denial of service and memory corruption, and code execution is possible on systems where Address Space Layout Randomization (ASLR) is disabled or can be bypassed. Researchers who reported the issues state that they were able to achieve code execution, including bypassing ASLR, on standard 64-bit systems. Both issues affect the data plane only; F5 reports no control-plane exposure.
-
-Which NGINX versions are affected?
-
-Any NGINX deployment with HTTP/2 enabled that runs an affected version should be considered vulnerable. Versions on branches that have reached End of Technical Support are not evaluated by F5; they should be upgraded to a supported fixed release.
-
-Product
-
-CVE
-
-Affected versions
-
-Fixed versions
-
-NGINX Open Source
-
-CVE-2026-123633
-
-1.19.7 and later, including 1.30.0 to 1.30.6 and 1.31.0 to 1.31.8
-
-1.30.7 (stable), 1.31.9 (mainline)
-
-NGINX Open Source
-
-CVE-2026-123007
-
-1.9.5 and later, including 1.30.0 to 1.30.6 and 1.31.0 to 1.31.8
-
-1.30.7 (stable), 1.31.9 (mainline)
-
-NGINX Plus
-
-CVE-2026-123633
-
-R33 and later; 37.0.0 before 37.0.7.1; 37.1.0 before 37.2.0.1
-
-37.0.7.1, 37.2.0.1
-
-NGINX Plus
-
-CVE-2026-123007
-
-R33 and later; 37.0.0 before 37.0.8.1; 37.1.0 before 37.3.0.1
-
-37.0.8.1, 37.3.0.1
-
-To address both vulnerabilities, NGINX Open Source users should move to 1.30.7 or 1.31.9, and NGINX Plus users to 37.0.8.1 or 37.3.0.1. Products and container images that bundle NGINX may also be affected; check the relevant vendor’s advisory for their fixed builds.
-
-Additional NGINX vulnerabilities fixed in the same release
-
-The same F5 security release also fixes three other critical NGINX vulnerabilities, each rated 9.2 under CVSS 4.0 and 8.1 under CVSS 3.1. They do not involve HTTP/2, so disabling HTTP/2 does not mitigate them. Upgrading to NGINX Open Source 1.30.7 or 1.31.9, or to NGINX Plus 37.0.8.1 or 37.3.0.1, fixes all five vulnerabilities.
-
-CVE-2026-123634: a use-after-free when NGINX is configured as a proxy, the proxied server name includes variables, and a Server Side Includes (SSI) or mirror subrequest is sent to a location that resolves the same server name. Affects NGINX Open Source 0.6.18 and later.
-
-CVE-2026-121810: a use-after-free in configurations that use HTTP/3. Affects NGINX Open Source 1.25.0 and later.
-
-CVE-2026-113425: a use-after-free when NGINX is configured as a mail proxy. Affects NGINX Open Source 0.5.33 and later.
-
-Is there a patch for the NGINX HTTP/2 vulnerabilities?
-
-Yes. F5 released fixes on November 18, 2026: NGINX Open Source 1.30.7 (stable) and 1.31.9 (mainline), and NGINX Plus 37.0.8.1 and 37.3.0.1 (37.0.7.1 and 37.2.0.1 address CVE-2026-123633 only). Linux distributions and other vendors that package NGINX release updates on their own schedules, so organizations using distribution packages or bundled NGINX should track their vendor’s advisory.
-
-How to mitigate the NGINX HTTP/2 vulnerabilities before patching
-
-If upgrading is not immediately possible, disable HTTP/2 on affected NGINX instances, which blocks both vulnerabilities:
-
-On NGINX 1.25.1 and later, set http2 off; in the affected server blocks.
-
-On all versions, remove the http2 parameter from listen directives.
-
-Reload NGINX, confirm that old worker processes have exited, and test application compatibility. Re-enable HTTP/2 after upgrading.
-
-Additional recommended steps:
-
-Inventory all NGINX deployments, including reverse proxies, load balancers, ingress layers and container images, and identify which have HTTP/2 enabled.
-
-Prioritize internet-facing instances, and those that proxy traffic to backends.
-
-Monitor for unexpected NGINX worker crashes or processes launched by NGINX, which can be general signs of exploitation attempts.
-
-Are the NGINX HTTP/2 vulnerabilities being exploited in the wild?
-
-At the time of writing, there are no reports of in-the-wild exploitation. However, public proof-of-concept code for CVE-2026-123007 has been released, including a script that triggers the flaw and an exploit demonstrating unauthenticated remote code execution against a vulnerable NGINX server in a lab environment. Together with the detailed technical write-ups published alongside the disclosure, this significantly shortens the time to working exploits. Given how widely NGINX is exposed to the internet, organizations should treat these vulnerabilities as urgent.
-
-How can Orca help?
-
-Orca enables customers to quickly identify assets running vulnerable NGINX versions, including NGINX installed from OS packages and NGINX bundled in container images, and to understand their exposure in context, including internet accessibility, runtime reachability and asset criticality, so they can prioritize remediation based on real risk rather than CVSS alone. Orca’s runtime sensor can also help detect post-exploitation activity on affected hosts."
-560a9969e84f,a3d815e35bcf,2026-11-17 20:35 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management,Article,“Java4Shell”: Critical OpenJDK Base64 Decoder Flaw Could Allow Unauthenticated Remote Code Execution,https://orca.security/resources/research/java4shell-critical-openjdk-base64-decoder-flaw-could-allow-unauthenticated-remote-code-execution/,A critical vulnerability dubbed “Java4Shell” (CVE-2026-114938) has been reported in OpenJDK,"A critical vulnerability dubbed “Java4Shell” (CVE-2026-114938) has been reported in OpenJDK. According to early reports, it lets unauthenticated attackers achieve remote code execution by sending a crafted Base64 string to a Java application running on x86 servers with AVX-512 support. Early reports rate it 9.2 under CVSS 4.0. Java runs a large share of enterprise and cloud backends, so organizations should start inventorying their Java runtimes now and prepare to patch as soon as vendor builds are confirmed.
-
-Security firm Calif, which says it discovered and reported the flaw, disclosed it publicly on November 17 because the details had already leaked, and says it will publish full technical details later that day, after Oracle releases its patch. Neither Oracle nor the OpenJDK Vulnerability Group has published an advisory that names this CVE, and as of this writing CVE records are only reserved but unpublished . [VERIFY @23:00]
-
-Java4Shell key facts
-
-Fact
-
-Detail
-
-CVE
-
-CVE-2026-114938 [VERIFY @23:00: no CVE.org/NVD record yet]
-
-Severity
-
-9.2 (CVSS 4.0, per early reports)
-
-Type
-
-Reported heap buffer overflow in OpenJDK’s intrinsic Base64 decoder, leading to unauthenticated RCE
-
-Likely affected
-
-OpenJDK 17.0.6 and later; JDK 18+ lines contain the same code (scope unconfirmed)
-
-Unlikely affected
-
-Java 8 and 11; ARM-based hosts
-
-Hardware
-
-x86-64 with AVX-512 VBMI for the reported path
-
-Patch
-
-Oracle Nov 17 builds released; CVE not yet confirmed among fixes
-
-Exploitation
-
-No known in-the-wild exploitation or public PoC
-
-What is Java4Shell (CVE-2026-114938)?
-
-The issue is a memory-corruption bug in OpenJDK’s hardware-accelerated (intrinsic) Base64 decoder, the native code the JVM uses in place of the Java implementation of java.util.Base64 decoding on supported CPUs. A crafted 65-byte input reportedly causes an integer underflow in padding handling. The result is a 62-byte heap buffer overflow that can corrupt adjacent Java objects and lead to code execution. Base64 decoding of untrusted input is very common in Java applications (such as authentication headers, tokens and encoded API payloads), so the reachable attack surface can be large. Exploitation still requires attacker-controlled data to reach the decoder.
-
-Which Java versions could be affected by Java4Shell?
-
-Public reports so far say “OpenJDK 17.0.6 and later”. Orca Research reviewed the OpenJDK source history to see which Java versions contain the reported vulnerable code. Containing the code does not by itself confirm that a version is exploitable; confirmation is expected once full technical details and vendor advisories are published:
-
-The 17.0.6 boundary matches the code. The AVX-512 Base64 decoding intrinsic (JDK-8268276) was backported to the JDK 17 update line in November 2022 and first shipped in OpenJDK 17.0.6 (January 2023). It is not present in 17.0.5.
-
-Newer Java lines likely carry the same code. The same decoder was added to mainline OpenJDK in 2021 and first released in JDK 18. JDK 21, 25 and 27 therefore contain it. Early reports mention only Java 17, and it has not been confirmed whether these newer lines are affected; until Oracle or OpenJDK clarifies the scope, organizations may want to treat them as potentially exposed. [VERIFY @23:00]
-
-Java 8 and 11 do not contain this decoder intrinsic in OpenJDK, so they are unlikely to be affected by Java4Shell. Oracle released updates for these lines on November 17 (8u513 and 11.0.33.1) as part of the same patch update.
-
-Hardware matters. On Java 17, the Base64 intrinsic is enabled only on x86-64 CPUs with AVX-512; on Java 21 and later it is also enabled on CPUs with AVX2. However, the AVX-512 decoding path that early reports point to runs only on CPUs with the AVX-512 VBMI extension (e.g., Intel Ice Lake and later, AMD Zen 4 and later). ARM-based hosts (e.g., AWS Graviton) use different decoder code and are not known to be affected.
-
-All distributions are in scope. The code is in upstream OpenJDK, so Oracle JDK, Eclipse Temurin, Amazon Corretto, Azul Zulu, Microsoft Build of OpenJDK, Red Hat and distro OpenJDK packages built from affected versions should all be considered potentially affected, including JDKs bundled inside applications and container images.
-
-Is there a patch for CVE-2026-114938?
-
-On November 17, Oracle released new builds for Java 8, 11, 17, 21, 25 and 27 (8u513, 11.0.33.1, 17.0.21.1, 21.0.13.1, 25.0.5.1 and 27.0.1.1) as part of its November Critical Security Patch Update. According to Oracle’s pre-release announcement, the update contains 11 Java SE fixes, all remotely exploitable without authentication (highest CVSS 3.1 score 8.1). The 9.2 figure in early reports is a CVSS 4.0 score, while Oracle uses CVSS 3.1, so Oracle’s 8.1 maximum neither confirms nor rules out that CVE-2026-114938 is among the fixes. Oracle’s release notes for these builds do not name CVE-2026-114938. Oracle has not confirmed that CVE-2026-114938 is among the fixes, and other OpenJDK vendors (Temurin, Corretto, Zulu and others) release on their own schedules. [VERIFY @23:00 – confirm fixed versions per vendor]
-
-How to mitigate Java4Shell before a patch is confirmed
-
-No vendor-validated workaround has been published. It can be suggested to limit AVX usage or disable Base64 intrinsics as temporary measures. In HotSpot, the JVM option -XX:-UseBASE64Intrinsics disables the Base64 intrinsic entirely, while -XX:UseAVX=2 prevents the JVM from using the AVX-512 decoding path (on Java 21 and later the intrinsic remains active through its AVX2 path). These options exist in affected JDKs, but they have not been validated by Oracle or OpenJDK as a fix for this CVE, they may affect performance, and they do not replace patching. Recommended steps:
-
-Inventory every Java runtime: OS packages, tarball/zip installs, JDKs bundled in applications and container base images, on both Linux and Windows.
-
-Prioritize internet-facing Java services that decode untrusted Base64 input.
-
-Apply vendor updates as soon as fixed builds for CVE-2026-114938 are confirmed, and rebuild container images on patched base images.
-
-Is Java4Shell being exploited in the wild?
-
-At the time of writing, there are no reports of in-the-wild exploitation and no public proof-of-concept. Technical details are expected to become public within hours, which typically shortens the time to working exploits significantly. Organizations should treat this as urgent.
-
-How can Orca help?
-
-Orca enables customers to quickly identify assets running potentially vulnerable Java versions across installation methods – OS packages, standalone JDK installations and JDKs bundled in container images – on both Linux and Windows. Customers can understand each asset’s exposure in context, including internet accessibility, runtime reachability and asset criticality, and prioritize remediation based on real risk."

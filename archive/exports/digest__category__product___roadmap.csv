@@ -1,5 +1,384 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-2e23448327bb,2e23448327bb,2026-12-01 00:18 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,"EY announces alliance with Corporater to help advance risk management, governance and resilience",https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEk4OFFjYmxmakd0bW9fYjA0QjNjTmVkQUVjYXJTSzV2dXFNTEdkamZPbHh0ajVhejZYeWFBcksxcjNVV3pSVjYyQTZvS19VdUxJZ1JkRzExNjhubV8wQ3JMd2VTQzhxMGkydXVGejM0QVR4OG5HbGhtTDhPZjZxb0JXeF93UDFpc1NQcG5fZE41WXNQNzE1bmdZS3F1RENBbXY3d0cxdnJqUl90RHlDNi1hZlNQR3R3bk1WTVBWSzVxWWRQSmo4bGRmODZNM0VBUThr?oc=5,,
+8594e0be1b98,8594e0be1b98,2026-12-01 18:33 UTC,Product & Roadmap,,AWS Security Blog,Compliance Management; AI Security; Cloud Risk Management,Article,Announcing the general availability of AWS Assurance,https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/,"As organizations adopt AI in more critical workloads, new governance requirements are emerging and the pace of regulatory change will only accelerate","Compliance teams are being asked to do more than ever. The number of regulatory frameworks they must satisfy keeps growing: SOC 2, PCI DSS, NIST 800-53, and increasingly AI-specific custom frameworks. Meanwhile, the infrastructure they must assess changes by the minute. Cloud environments are dynamic. Resources spin up and down, new services are adopted continuously, and AI agents now operate with a speed and autonomy that can cause environments to drift out of compliance faster than manual processes can detect. Yet, most compliance programs are still anchored to periodic, manual evidence collection and custom tooling. Governance, risk, and compliance (GRC) teams spend weeks gathering screenshots, spreadsheets, and configuration exports, only to repeat the entire exercise months later for the next audit cycle.
+
+At Amazon Web Services (AWS), we’ve listened to hundreds of customers describe this gap. A compliance leader at a Fortune 500 healthcare company told us her team spends nearly three months per year collecting evidence, time that could be spent on proactive governance to stay ahead of risk. A financial services CISO described the frustration of passing one audit only to discover, weeks later, that a newly deployed resource had introduced compliance drift no one caught. These organizations aren’t lacking capability or intent. They’re held back by tooling that hasn’t kept pace with the environments they govern, tooling that focuses almost exclusively on technical checks while ignoring the non-technical controls like policy documentation, training records, and procedural evidence that most frameworks also require.
+
+We built AWS Assurance to help close that gap. Today, I’m excited to announce the general availability of AWS Assurance, an AI-powered compliance service that is designed to replace the manual toil of periodic audit preparation with always-on audit readiness.
+
+Introducing AWS Assurance
+
+AWS Assurance continuously discovers resources in your AWS infrastructure across accounts and AWS Regions, collects evidence, and maps it to more than 15 built-in regulatory frameworks, with the ability to bring any other regulatory standard or your own company-specific requirements as a custom framework. But AWS Assurance goes beyond visibility. It’s built to close the loop. Every gap it identifies comes with priority-ranked, prescriptive remediation recommendations, helping your team understand what to fix and how to fix it. Compliance readiness becomes a continuous property of your environment rather than a point-in-time exercise. Here’s how it works.
+
+Discovering what you have
+
+You can’t comply with what you can’t see. In dynamic cloud environments, this is a real problem. Resources are provisioned through automation, teams deploy independently, and infrastructure changes constantly. Compliance programs that rely on static inventories inevitably develop blind spots. AWS Assurance continuously scans your environment and discovers new resources, starting with agents built on Amazon Bedrock AgentCore. Each resource is discovered and mapped to the controls it affects, without requiring your team to manually maintain an inventory. When something new appears in your environment, AWS Assurance discovers it.
+
+Handling non-technical controls
+
+AWS Assurance automates the evaluation of technical controls, such as encryption at rest, network access restrictions, and key rotation, scanning resources, and collecting evidence. For non-technical controls that require customer-specific artifacts such as documentation, AWS Assurance guides teams on what evidence to provide and evaluates whether the evidence meets the control requirement. This helps your team stay informed about what’s needed, whether the control is automated or requires human input.
+
+Tailoring frameworks
+
+Not every control in a framework applies to every organization. For example, a compliance framework might include controls for protecting data in on-premises storage, but if your organization operates entirely in the cloud, that control is irrelevant to your compliance posture. Without a way to account for this, teams waste time gathering evidence and remediating gaps for controls that don’t apply to them.
+
+AWS Assurance provides managed frameworks to help you get started quickly, but you’re not limited to what’s already available. You can customize managed frameworks by marking controls or specific requirements as not applicable, so your assessments reflect only what’s relevant. When your needs go further, you can create custom frameworks to help your organization stay compliance-ready.
+
+Prioritizing what matters
+
+Not every finding demands the same urgency. A misconfigured IAM policy in a production account carrying sensitive health data is fundamentally different from a tagging inconsistency in a development sandbox. Yet most compliance tools present findings as flat lists, leaving teams to triage manually. AWS Assurance uses AI-powered evaluation to rank every finding by priority and pair it with prescriptive remediation recommendations, including step-by-step instructions and CLI commands that are ready to apply, so you know what to fix and how to fix it. Each finding includes the specific resource, account, and Region affected, eliminating the guesswork of tracking where the gap lives. This means your team can focus their limited time on the issues that carry the greatest risk across the broadest regulatory surface.
+
+Collect evidence once, map it everywhere
+
+Customers operating under multiple regulatory frameworks know the pain of duplicate work. The same encryption policy that satisfies a SOC 2 control might also apply to PCI DSS, and NIST 800-53, but traditional compliance programs require teams to collect and submit that evidence separately for each framework.
+
+AWS Assurance helps address that duplication. It covers more than 15 regulatory frameworks spanning more than 4,000 controls, and evidence collected for one framework is automatically mapped to every other framework where it applies. For non-technical evidence like policy documents, certifications, and training records, evidence auto linking takes this a step further. You can bulk-upload your documentation and AWS Assurance maps each document to the controls it satisfies across all your active frameworks. You upload once and the coverage follows.
+
+Built for the AI era
+
+The speed and autonomy of AI agents can cause environments to drift out of compliance faster than traditional processes can detect. AWS Assurance helps organizations keep pace by running framework assessments continuously, so when a resource change happens, the assessment runs automatically, identifying any drift in compliance readiness. As organizations adopt agentic workloads, compliance programs need to keep pace. AWS Assurance scans AI agents alongside the rest of your infrastructure, starting with those built on Amazon Bedrock AgentCore, automatically collecting evidence and surfacing compliance drift in near real time. Your AI workloads are assessed against the same frameworks and held to the same standard as everything else in your environment.
+
+Integrate with your existing workflows
+
+AWS Assurance also provides a Model Context Protocol (MCP) server that lets you connect AI assistants and agents to your Assurance environment. You can use it to query compliance posture, review assessment results and evidence, and bring Assurance findings into your existing GRC, security, or developer workflows. Whether your team uses a centralized security operations platform or custom automation, the MCP server lets you embed compliance insights directly into your existing workflows.
+
+Built on AWS, designed for trust
+
+Trust is critical. We know that compliance evidence is sensitive. It describes your security architecture, your gaps, and your controls. AWS Assurance is built to earn trust by delivering reliable accuracy and control. The AI that powers AWS Assurance provides not just pattern-matching confidence, but provable, verifiable assessments of your compliance readiness state. It combines large language models purpose-trained on over 500,000 compliance-specific samples with automated reasoning, which acts as a built-in check to verify that outputs are accurate and complete. It decomposes each control into atomic criteria, evaluates evidence independently, and produces the same outcome every time, with human-readable explanations when there are gaps. And because AWS Assurance collects evidence directly from AWS CloudTrail, AWS Config, AWS Identity and Access Management (IAM), and AWS Organizations at the control-plane level, it automatically keeps pace with AWS launches and new infrastructure deployments. To store your evidence, you can choose between an AWS-managed immutable store or your own Amazon Simple Storage Service (Amazon S3) bucket with full control over encryption, residency, and retention.
+
+What customers are telling us
+
+The response from customers has reinforced our conviction that this approach is right. They’re telling us that what used to take months now takes weeks. Teams that were buried in evidence collection are instead working with stakeholders to improve their compliance posture. That’s the shift we set out to create, removing the manual toil from compliance and replacing it with an always-on approach to audit readiness.
+
+Here’s what partners and customers are telling us:
+
+“Compliance has historically been one of the most resource-intensive, manual disciplines in enterprise IT and one of the most consequential. AWS Assurance fundamentally changes that equation. By bringing AI-powered automation and continuous visibility to governance, risk and compliance, AWS is enabling organizations to move from periodic checkboxes to real-time confidence. Accenture is proud to partner with AWS on a solution that meets enterprises where they are – across frameworks, across stakeholders and across the entire compliance lifecycle.”—Tony Harris, Managing Director, Accenture Cybersecurity
+
+“At Moeve, governance, security, and compliance are essential enablers of our cloud and AI strategy. AWS Assurance helps us gain continuous visibility into our compliance posture, replacing periodic manual evidence collection with streamlined, automated control validation. This reduces operational overhead while increasing confidence in our regulatory readiness.” —Rayco Martinez Hernandez, Head of Cloud Center of Excellence, Moeve
+
+Looking ahead
+
+The regulatory landscape isn’t getting simpler. As organizations adopt AI in more critical workloads, new governance requirements are emerging and the pace of regulatory change will only accelerate.
+
+Today, AWS Assurance supports over 15 regulatory frameworks including SOC 2, FedRAMP, PCI DSS, and NIST 800-53, across more than 4,000 controls. We built AWS Assurance to be extensible across frameworks, adaptable to new compliance domains, and designed to evolve alongside the challenges you face. By automating evidence collection, continuously monitoring your environment, and delivering prescriptive remediation recommendations, it compresses audit preparation from months to weeks, freeing your GRC team to focus on strategic risk management.
+
+AWS Assurance is available today with a 60-day free trial. Visit our website for pricing and demos, and documentation to explore setup, supported frameworks, and integration guides.
+
+If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
+
+Rudra Mitra
+
+Rudra is a Vice President at Amazon Web Services (AWS), where he leads product incubation, development, and commercial scaling for the company’s Security Services portfolio."
+2d10f9f47a66,2d10f9f47a66,2026-12-01 17:10 UTC,Product & Roadmap,,Socket,Network Security; Code Security; Endpoint Security,Article,Socket Firewall Protection for VS Code and Open VSX Extensions Is Now Generally Available,https://socket.dev/blog/socket-firewall-editor-extensions?utm_medium=feed,"In March, we identified 72 malicious Open VSX extensions linked to the GlassWorm campaign, where attackers were exploiting these relationships to distribute malware","We've spent much of this year investigating malicious code editor extensions and building better ways to prevent them from reaching developers' machines. Today, I'm excited to announce that Socket Firewall protection for VS Code and Open VSX extensions is generally available to Enterprise customers.
+
+With this release, organizations can enforce security policies, block malicious extensions and compromised updates, apply cooldowns to newly published versions, and monitor extension security events through their existing Socket Firewall deployment. We're extending the protection available for open source packages to the extensions developers install in VS Code, Grok Build (formerly Cursor), Devin (formerly Windsurf), VSCodium, and other popular code editors.
+
+Installing software from inside a code editor has become incredibly convenient. For the security teams responsible for managing that software across an organization, the experience has been considerably less so.
+
+In May, a compromised version of the popular Nx Console VS Code extension led to the compromise of a GitHub employee's machine and the exfiltration of approximately 3,800 internal GitHub repositories. The malicious version was available on Microsoft's marketplace for just 18 minutes. Developers who already had the extension installed could receive the malicious code through automatic updates without taking any action.
+
+In October, the Socket Threat Research Team uncovered a GlassWorm-linked cluster spanning four VS Code Marketplace and six Open VSX extensions, including two confirmed malicious extensions. Several presented themselves as ordinary color themes while containing executable JavaScript unnecessary for their advertised functionality.
+
+In late October, attackers compromised Cursor's extension marketplace to distribute malicious versions of the Claude Code extension, demonstrating that even when the upstream registry is unaffected, the infrastructure serving extensions can become an attack vector.
+
+Extensions can have access to much of the same information developers do, including source code, credentials, and environment variables. We want organizations to have more control over what gets installed in these environments without having to maintain exhaustive lists of approved extensions and versions.
+
+Enterprise Security Controls for Editor Extensions #
+
+When we first introduced extension blocking in closed beta in June, we focused on preventing malicious extensions from reaching developers' machines. In October, we expanded our coverage with Socket's native security scanning for VS Code Marketplace extensions. There were still two major pieces we wanted to deliver: the ability for organizations to configure their own security policies and the visibility to understand what those policies were blocking.
+
+If you've ever been responsible for managing extensions at an organization with hundreds or thousands of developers, you probably have some appreciation for how quickly an extension allowlist can turn into a full-time job. There are a lot of extensions out there, and their code can change considerably between versions. We'd much rather give security teams the ability to manage the risks they care about than have them spend their days reviewing extension IDs.
+
+With today's release, we're bringing configurable policy enforcement and centralized telemetry to both extension marketplaces through Socket Firewall Enterprise's self-hosted Registry Mode. Customers now have access to the following capabilities:
+
+Registry Mode support: Protect both VS Code Marketplace and Open VSX through a single self-hosted Firewall deployment, with support for serving extensions directly from Open VSX to Grok Build (formerly Cursor) through its custom marketplace configuration.
+
+Malware and threat prevention: Block malicious extensions and compromised updates before installation.
+
+Granular security policies: Enforce 22 security alert types, including extension-specific capabilities and manifest attributes, with ecosystem-specific triage rules.
+
+Extension cooldowns: Enforce minimum publication age requirements for newly released extension versions.
+
+Marketplace filtering: Automatically exclude extensions and versions that violate organizational security policies from marketplace results.
+
+Enforcement telemetry: Monitor extension security events through the Socket dashboard, Firewall logs, webhooks, and SIEM integrations.
+
+Granular Security Policies for Editor Extensions #
+
+Looking at extension manifests can be a surprisingly entertaining exercise. How many extensions need to activate every time you open your editor? Does that extension really need to run when you open an untrusted workspace? And why is your color theme executing shell commands?
+
+There are often perfectly reasonable answers to these questions (perhaps less so for that last one). Having the information available makes it much easier to establish sensible policies around extension usage.
+
+With Socket Firewall, organizations can make policy decisions based on these capabilities. They can block extensions that exhibit certain behaviors and use triage rules to accommodate legitimate development tools that require them.
+
+Socket security policies can block extensions based on known malware detections as well as extension-specific security risks, such as broad activation events.
+
+There are 22 security alert types available for policy enforcement across VS Code Marketplace and Open VSX:
+
+Capabilities
+
+Filesystem access
+
+Network access
+
+Shell access
+
+Environment variable access
+
+Uses eval
+
+URL strings
+
+Install scripts
+
+Extension Manifest
+
+VS Code: Proposed APIs Enabled
+
+VS Code: Broad activation events
+
+VS Code: Workspace file pattern activation
+
+VS Code: Untrusted workspaces support
+
+VS Code: Virtual workspaces support
+
+VS Code: Webview contribution
+
+VS Code: Debugger contribution
+
+VS Code: Extension dependency
+
+VS Code: Extension pack
+
+Binaries, Malware, and Threats
+
+Native code
+
+Known malware
+
+AI-detected potential malware
+
+AI-detected potential security risk
+
+AI-detected potential code anomaly
+
+Publication Age
+
+Recently published
+
+In addition to analyzing the code distributed with an extension, Socket analyzes its manifest. There is quite a bit we can learn about how an extension interacts with the editor from this file alone, including when it activates, which editor features it contributes to, and which other extensions it brings into the environment.
+
+Extension packs and dependencies are especially interesting from a supply chain security perspective. In March, we identified 72 malicious Open VSX extensions linked to the GlassWorm campaign, where attackers were exploiting these relationships to distribute malware. An extension could establish a user base with seemingly harmless code and subsequently introduce a malicious extension dependency through an update.
+
+Socket's analysis of a malicious Solidity language extension identifies malware alongside shell access, dynamic code execution, broad activation events, and other security risks.
+
+These alerts can be managed through an organization's existing Socket security policies, with ecosystem-specific triage rules for exceptions.
+
+Cooldowns Now Available for VS Code and Open VSX Extensions #
+
+One of the nice things about code editor extensions is that I rarely have to think about updating them. One of the unfortunate costs associated with that convenience is that attackers can distribute malicious code to an established user base without asking anyone to install anything new.
+
+We've had cooldowns in Socket Firewall for open source packages for some time, and I'm happy to say we now support them for code editor extensions as well.
+
+Organizations can configure a minimum publication age through Socket's Recently published security policy. When a cooldown is enforced, newly released extension versions are blocked until the configured period has elapsed.
+
+With metadata filtering enabled, developers can continue installing older versions that satisfy the organization's security policies while newer releases remain unavailable.
+
+Although this extension was updated four hours earlier, the newest version available for installation through Socket Firewall is three days old.
+
+I'm generally quite happy running a three-day-old version of an extension if the alternative is having my syntax highlighter make off with my AWS credentials and SSH keys.
+
+Given that the malicious Nx Console release was available for just 18 minutes, even a one-hour cooldown could have prevented its installation.
+
+Giving a new extension version some time before it reaches your developers' machines creates an opportunity for automated malware detection, security researchers, maintainers, and marketplace operators to identify and respond to malicious releases.
+
+Cooldowns are particularly valuable because they provide a layer of protection against attacks we don't know about yet.
+
+Security Enforcement at the Registry Level #
+
+This release also brings extension protection to Socket Firewall in much the same way that customers already use it to protect their open source package installations.
+
+Socket Firewall operates between developers' code editors and the upstream extension marketplaces. Organizations configure their editors to retrieve extensions through the Firewall, where requests are evaluated against their security policies.
+
+Socket Firewall rewrites marketplace download URLs so extension artifacts are retrieved through the Firewall. Downloads are evaluated against the specific extension, version, and platform build being requested, including requests for pinned versions and direct VSIX downloads routed through the Firewall.
+
+Extensions published under the same name can contain different code across marketplaces, versions, and operating system builds. Socket evaluates these artifacts independently.
+
+Organizations can choose how they want blocked extensions to appear within developers' editors:
+
+With metadata filtering enabled, extensions and versions that violate security policies are excluded from the marketplace results presented to developers.
+
+With metadata filtering disabled, extensions remain discoverable, but download requests that violate security policies are blocked. The editor displays its native error message.
+
+In both configurations, the Firewall enforces security policies before serving extension artifacts.
+
+This also covers extension updates and centrally provisioned extensions when their download requests are routed through Socket Firewall. IT teams can continue managing developer environments through their existing provisioning workflows, with Socket enforcing security policies as extensions are downloaded.
+
+Centralized Visibility Into Extension Security Events #
+
+Blocking malware is great, but as someone investigating an incident, I'd also like to know that 15 developers tried to install it that morning.
+
+With this release, extension-related enforcement events are available through the same reporting infrastructure customers already use for Socket Firewall.
+
+Blocked extension requests appear in the Events page of the Socket dashboard, alongside security events from other software ecosystems. Organizations can also consume extension enforcement data through existing Firewall logs, webhooks, and SIEM integrations.
+
+Blocked VS Code extension requests appear alongside other Firewall events in the Socket dashboard.
+
+Security teams can investigate attempted downloads, review the policies responsible for blocking them, and identify where potentially malicious extensions are being requested within their organization.
+
+For teams already monitoring open source supply chain risks through Socket Firewall, editor extension security can now become part of those same workflows.
+
+Getting Started With Extension Protection #
+
+VS Code Marketplace and Open VSX protection is available today in Socket Firewall Enterprise's self-hosted Registry Mode.
+
+Existing customers can protect both marketplaces through a single Firewall deployment by updating to version 2.16.0 or later and configuring the appropriate registry routes. Organizations can centrally manage extension marketplace routing through editor settings or network-level configuration.
+
+I've spent a fair amount of time talking to security teams about the challenges of managing extensions, and I'm excited about bringing this functionality into a product that's already protecting developers from malicious open source packages.
+
+If you're already using Socket Firewall Enterprise, check out our configuration reference for VS Code and Open VSX extension routes to get started.
+
+If you're interested in deploying Socket Firewall across your organization, we'd love to hear from you."
+ea86808ab9e6,ea86808ab9e6,2026-12-01 13:43 UTC,Product & Roadmap,,Help Net Security,AI Security; Compliance Management,Article,Traefik Labs adds policy-aware failover and audit trails to AI inference grids,https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/,"An agency often accredits only one site for its most sensitive work, a premium customer pays for the sites reserved for its tier, a failed site must not take the rest down with...","Traefik Labs introduced Distributed Intelligent Inference (DII), a reference architecture that governs the AI grid: the growing fleet of inference sites that agencies and enterprises build wherever they can secure power.
+
+DII gives every person and AI agent one endpoint and applies one policy to every request at every site. Traefik Labs developed it with Spectro Cloud, and it uses NVIDIA NeMo Switchyard to recommend the model for each prompt.
+
+Power availability decides where AI capacity goes. According to JLL’s 2026 Global Data Center Outlook, the average wait for a grid connection in primary data center markets exceeds 4 years, so new GPUs land in smaller data centers, colocation sites, and facilities organizations already own. NVIDIA AI Grid reference design describes the result: inference placed across many sites based on latency, sovereignty, and cost.
+
+Every new site multiplies the rules. An agency often accredits only one site for its most sensitive work, a premium customer pays for the sites reserved for its tier, a failed site must not take the rest down with it, and a growing share of requests now come from AI agents that need the same limits as the people they act for.
+
+One front door decides, every site enforces
+
+DII gives the AI grid the shape of an enterprise wide-area network: policy is set in one place and enforced at every site. The Traefik Hub front door verifies the identity behind each request, whether a person or an agent, including agents running in NVIDIA OpenShell sandboxes, and screens each prompt with guardrails. NVIDIA NeMo Switchyard serves as the decision engine, reading each prompt and recommending the model it needs.
+
+The front door checks that recommendation against the models the caller is entitled to and sends the request only to the sites allowed to serve it. At each site, a Traefik Hub gateway enforces the same policy next to the GPUs, and the site’s scheduler, such as NVIDIA Dynamo, places the request on a model server.
+
+When a site fails, the rest of the grid keeps serving. The front door moves that site’s traffic to other sites allowed to take it, and restricted work is refused instead of reaching a site that isn’t accredited for it. The front door itself runs in several regions under the same rules, so losing one region doesn’t take the grid offline.
+
+Every decision lands in one record. A platform team can show a security team or an auditor who sent each request, which model answered it and where it ran, and Traefik Hub can sign that record so it is tamper-evident, as sovereign and regulated deployments demand.
+
+Operate many sites as one
+
+Spectro Cloud PaletteAI serves as a control plane for sites built to the NVIDIA AI grid reference design. PaletteAI stands up every site from the same versioned profile bundles, including the air-gapped variants that sovereign and federal sites require, and Traefik is already the default gateway for PaletteAI Model as a Service and PaletteAI Inference Launchpad.
+
+Turning on Traefik Hub in the same bundles makes each site part of DII, with no separate rollout. Where a site runs Inference Launchpad, its quotas and model entitlements govern what a caller can use within the site, while the front door decides which sites the caller can reach, so each rule resides in one layer. Teams start with one site and add sites as power and demand allow.
+
+“The AI grid moves inference to wherever the power is, and governance has to move with it,” said Sudeep Goswami, CEO of Traefik Labs. “Every new site is another place where a restricted prompt could reach the wrong building. DII gives the whole grid one front door and one policy, so customers can add sites without adding rulebooks.”
+
+“Power, not floor space, now decides where AI capacity lands. Our customers are building inference in many smaller sites wherever they can secure power, but their developers still expect one endpoint that behaves like a single cloud. PaletteAI runs every one of those sites the same way, connected or air-gapped, with Traefik as the default gateway. With Distributed Intelligent Inference, Traefik Hub adds one front door and one policy across the whole fleet,” said Saad Malik, CTO, Spectro Cloud."
+b1454b101e1a,b1454b101e1a,2026-12-01 13:00 UTC,Product & Roadmap,Wiz,Wiz Blog,Vulnerability Management; AI Security; Threat Intelligence; Attack Path Prediction,Article,Wiz Green Agent is now generally available: Remediate risks at AI speed,https://www.wiz.io/blog/wiz-green-agent-generally-available,"Now, autonomous attack software can read that patch, deduce the flaw it fixes, and launch a working exploit without human intervention, as Google Threat Intelligence Group...","A security patch used to buy defenders time. Now, autonomous attack software can read that patch, deduce the flaw it fixes, and launch a working exploit without human intervention, as Google Threat Intelligence Group recently documented in the wild. In cloud intrusions like the Storm-0940 campaign tracked by Wiz Research, AI agents using the ARTEX framework handled the hands-on work and reached privileged cloud access in under three hours.
+
+These attacks chain small exposures, such as a leaked credential, an over-permissive pod token, or an exposed CI secret, into a direct path to critical cloud assets. Remediation has to work in reverse. Breaking those chains of risk requires knowing which link is safest to cut, who owns it, and how to make the change without disrupting production. Manual triage struggles to keep pace with that clock.
+
+Wiz Green Agent, now generally available, helps teams make that call and act on it right away. It investigates Issues across cloud and code, reaches a verdict, finds the owner, and builds remediation plans that break the risks in the toxic combination. With Green Agent in Wiz Workflows, teams can go from detected risk to verified risk reduction in minutes, guiding and automating their response at their chosen level of autonomy.
+
+AI has enhanced coding velocity for engineers; the Green Agent from Wiz offers a similar increase in velocity for security engineering work.
+
+Matthew Blackert Security Operations Manager, project44
+
+Investigating Issues like a security expert
+
+When attackers can reach privileged access so quickly, defenders can't afford to lose time in investigation: confirming whether a risk is exploitable and urgent, finding the right owner and figuring out a safe fix. Green Agent uses the full context of the Wiz Security Graph to run this investigation in minutes across five pillars:
+
+Ownership Discovery: Correlates commit history, resource tags, cloud logs, CMDB integrations, Service Catalog mappings, and Projects to identify who owns the resource and who's best placed to fix it.
+
+Verdict Analysis: Evaluates the attack path for mitigating controls, environment context, and past resolution history to decide whether an Issue requires remediation, warrants a severity adjustment, or can be ignored.
+
+Code to Cloud Mapping: Traces the affected cloud resource back to the repository, IaC file, and commit that created it to pinpoint the root cause in code.
+
+Remediation Plan Creation: Builds tailored plans to break the links in the toxic combination across contain, mitigate, fix, and harden strategies, plus security orchestration when runtime validation or additional connections are needed for better analysis. To execute plans or when fixes take time to apply, it suggests quick mitigation and containment actions via Cloud Remediation.
+
+Code Fix Generation: Leverages deep code analysis to create Pull Requests and code fix guidance for coding agents.
+
+The Green Agent that surfaces the most suited owner has been really helpful. We'd typically have to get the Wiz Issue and then go to our SIEM to look up changes to our cloud resources to find the right owner. With the Green Agent it's surfaced automatically in the Wiz Issue and is incredibly valuable in finding the right person so our developers can quickly remediate.
+
+Eric Tu, Product Security Engineer, Rogo AI
+
+This single investigation gives both security and development teams clear guidance to work from. Security teams can triage the risk and act immediately if needed, and developers know exactly what to change and where.
+
+Introducing Remediation Plans: The right response for every type of risk
+
+The investigation helps teams determine what needs fixing and where, but business context decides what can actually ship. A service that’s intentionally public, a team in the middle of a release, or a CVE with no patch yet can each rule out the obvious fix, at least for today.
+
+Remediation Plans are built for those moments - reflecting how remediation actually happens, continuously and in context. Sometimes a team can fix the root cause right away; other times they need to contain an exposure now while a permanent fix rolls out. Green Agent shapes each plan around exploitability and the business impact of the Projects the workloads sit in, giving security and development teams the flexibility to respond without taking down a live service the business relies on.
+
+For security teams:
+
+Contain: Immediate actions to stop exposure right away, such as isolating a workload or revoking an over-permissive role.
+
+Mitigate: Compensating controls to reduce exploitability when a patch doesn’t exist yet or a permanent fix is in progress, such as adding a WAF rule or restricting the network.
+
+Security orchestration: Connections needed to close visibility gaps to enhance Green Agent’s plans, such as deploying the Wiz Runtime Sensor for runtime validation.
+
+To put these plans into action, Green Agent surfaces any Remediation action deployed in the environment, so teams can contain or mitigate directly from Wiz.
+
+For development teams:
+
+Fix: Remediate at the root cause, whether that means upgrading a dependency, applying a patch, or changing the IaC that defined the resource.
+
+Harden: Keep the same risk from returning by strengthening pipelines, implementing CI/CD checks, or adopting hardened images such as WizOS.
+
+Developers can open a pull request with the code change in one click or send the fix to a coding agent to implement the code changes.
+
+An attack only works if every link in the chain holds, and breaking one is enough to stop it. Instead of waiting on the one perfect fix, teams can choose the path that fits the moment, whether that's containing a resource in the interim or shipping a code change with the next release.
+
+Fixing as fast as it’s discovered with Wiz Workflows
+
+Let’s take a critical Issue that an agentic attacker could hunt for: a publicly exposed vulnerable VM with access to sensitive data. Green Agent investigates, confirms the workload is exploitable, finds the owners and builds the remediation plans.
+
+To respond as soon as the risk is discovered, at a chosen level of autonomy, and at scale across every Issue of this type, we can leverage Wiz Workflows:
+
+For fix and harden plans, we can take a human-on-the-loop approach. The Workflow executes the actions in the plan, whether that's opening a PR to patch the vulnerability or sending the fix to a coding agent. The owner is notified of each step after its execution, and every outcome is logged.
+
+For contain and mitigate plans, we keep a human in the loop. The owner approves the remediation plan generated by Green Agent before a Remediation action such as removing public access or revoking the VM's access to sensitive data is performed.
+
+Once a change lands, Wiz rescans the workload to confirm the attack path is broken and closes the Issue only when the risk is gone. The VM is fixed, and every Issue like it now follows the same path from detection to verified fix. Attackers no longer wait for a patch window, and with discovery and response in the same motion, defenders don't have to either. Workflows enables closed-loop remediation and the start towards self-improving loops.
+
+Put Green Agent to work in your environment
+
+Offensive AI frameworks like ARTEX have shown what intrusions at machine speed look like in practice, probing cloud environments around the clock and chaining small exposures before a traditional ticket even reaches the right team. Defending against that pace does not mean rushing risky changes into production. With Green Agent investigating priority Issues, generating tailored Remediation Plans, and connecting into Wiz Workflows, security and development teams can shut down attack paths in the way that makes sense in their environment as soon as risk appears.
+
+Green Agent is now generally available to Wiz customers. To see it in action, request a demo or explore our guided tour."
+c3f5b8c774ce,c3f5b8c774ce,2026-12-01 13:00 UTC,Product & Roadmap,,KnowBe4 Blog,AI Security; Email and Collaboration Security; Phishing Simulations,Article,Your Workforce Now Includes AI Agents. Your Security Should Too.,https://blog.knowbe4.com/ai-agents-workforce-security-platform,"The Email & Collaboration Threat Detection Agent learns your organization’s communication patterns, geographic footprint, and common brand impersonation attempts, which helps it...","Why is a fully agentic platform the most practical way to protect people and AI agents together?
+
+Think about the last time someone on your team asked an AI assistant to pull a report, draft an email, or update a record. That assistant was working with their access. To most security tools, the activity looked exactly like the person doing it themselves. That’s a problem, because you can’t reduce risk you can’t measure, and you can’t measure what you can’t tell apart.
+
+Most security stacks were built for one kind of user: people. They still assume a human clicked the link, opened the attachment, or approved the request. Now the workforce is a mix of employees and autonomous agents acting on their behalf, and those two groups often need very different kinds of protection.
+
+Why the Old Setup Breaks
+
+Social engineering is still the number one way attackers get in. Our Threat Labs data shows that 86% of phishing attacks in the past six months were AI-driven, and 68% of breaches involve people. At the same time, only 48% of IT leaders enforce governance on AI tool usage, and 43% of organizations report more security incidents tied to shadow AI.
+
+Those problems aren’t separate. A phishing email that gets caught by your email security tool should inform who needs training next. AI agent activity should inform a person’s risk profile. But when every tool has its own login, its own dashboard, and its own view of risk, that information never travels. You end up with blind spots exactly where attackers look.
+
+Moving from Closed Loops to Agent-Driven Orchestration
+
+It’s easy to treat “agentic” as a buzzword, so here’s what we mean in practice. True agentic capabilities go beyond simple automation; they involve autonomous reasoning, decision-making, and execution across your security stack. The KnowBe4 Platform achieves this by ensuring detection, coaching, training, and risk scoring operate as a unified intelligence loop. If an email gets caught, it automatically informs the next training simulation without manual intervention. If an autonomous AI agent exhibits risky behavior, that activity immediately updates both human and AI risk profiles.
+
+At the core of this are AIDA (Artificial Intelligence Defense Agents), which handle implementation such as building simulations, creating content, coaching, and orchestrating admin workflows so your team spends less time configuring tools and more time reducing risk. We’re also introducing two new specialized agents. The Email & Collaboration Threat Detection Agent learns your organization’s communication patterns, geographic footprint, and common brand impersonation attempts, which helps it build detection models with fewer false positives. The Human Connectivity Agent looks at the relationships between people and organizations to build a more accurate picture of trust and relationship-based risk.
+
+One Console, Unified View of Risk
+
+Day to day, the change you’ll notice first is the console. It replaces separate portals and logins with a single console and one SSO login to manage, measure, and mitigate risk across employees, email, and autonomous agents. The unified Risk Score is now the home page, and from there you can click into any security area to see its score, its history, the factors driving it, why your score changed and the recommended next steps. The Risk Score draws on 316 behavioral indicators, so it reflects what’s actually happening across your workforce rather than a single snapshot.
+
+Here’s how the three KnowBe4 pillars fit together:
+
+Attack Simulation & Training covers security awareness training, simulated phishing, vishing, and deepfakes, real-time coaching, and compliance training.
+
+Email & Collaboration Security covers inbound and outbound email, messaging security for Microsoft Teams and Google Workspace, and incident response.
+
+Agent Security gives you a centralized inventory of your agents, detects shadow AI, applies information controls, and flags risky behavior.
+
+We also heard that a dark mode interface was high on your wish list, so it’s here, along with a redesigned side navigation that makes the platform easier to move through.
+
+KnowBe4 Platform Dashboard
+
+Availability
+
+The latest KnowBe4 Platform innovations have been available to new customers since November 11, 2026. Existing customers began migrating in phases on November 9, 2026. Agent Risk Manager, the marquee product in the Agent Security pillar, is available at no additional cost through the end of 2026.
+
+If you want to see how this works for your team, request a demo or contact us here. And to learn more about securing the whole workforce, visit www.knowbe4.com."
+9c04cc591843,9c04cc591843,2026-12-01 12:20 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,"Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5,,
 a956b515a502,a956b515a502,2026-11-30 17:08 UTC,Product & Roadmap,Wiz,Wiz Blog,Endpoint Security; AI Security; Code Security,Article,Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview,https://www.wiz.io/blog/wiz-workstation-sensor-public-preview,"Why Agentic Endpoints Break Traditional Security Boundaries Traditional endpoint detection and response (EDR) tools remain essential for catching binary malware, ransomware, and...","Local AI agents have turned everyday employee laptops into agentic endpoints. Beyond engineering, product managers, analysts, marketers, and finance teams now use tools like Claude Code and Cursor to build apps, pull open-source packages, and query company data and cloud environments. Because those agents act autonomously on machines holding cloud keys and repository tokens, a rogue agent or malicious package on a laptop can quickly become a production cloud incident.
 
 Today, the Wiz Workstation Sensor enters Public Preview, giving security teams visibility into local AI and supply chain exposure, mapping what each machine can reach in the cloud, and stopping threats on the workstation before they hit production.
@@ -51,7 +430,6 @@ Rolling out protection starts with knowing which laptops across your organizatio
 From there, security and IT teams can strategize a phased rollout by team or risk level and operationalize the Wiz Workstation Sensor silently at scale across Windows and macOS using existing MDM deployment workflows.
 
 The Wiz Workstation Sensor is available today in Public Preview for Windows and macOS. Check out the documentation to start a rollout with your existing MDM, or request a live demo to see how Wiz protects agentic endpoints from laptop to production."
-96f5f9c32e87,96f5f9c32e87,2026-11-30 15:52 UTC,Product & Roadmap,WWT,Google News: WWT,AI Security,Article,"AWS Marketplace Lets AI Agents Buy Software, Adds Credit Card Checkout Without AWS Account",https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYlVwLVE5LTkxTVUtMnAzZFpESnFSaTdtNUN3WGhKZ05pSXdFN1JLY0RQZFRiWXpXeElDTXNTSUUwRXRnN2tDbjliamZCRGlsODNrOWNxRU0xVGRzNUdOeXUyODBhRUVEdHl3d3JuTGtrS0hJTEtUZkxwUHlCM01GWUFNVmZNR0N5WjJ6YXRYQjBDR0xpeWczd3NUVGdhUWxiZ05Cd1lfaUZER0dPd0dtVzdjWGVhc3BRWGVINHJmeTFGbHM?oc=5,,
 f2164f67dcef,f2164f67dcef,2026-11-30 14:47 UTC,Product & Roadmap,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,Anthropic’s Claude expands cyber defense reach to U.S. public sector security teams,https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzg3N3ktQ0Y0Zi0zRC0tTi1NMkI4NS10dXAyNjFkQlpLWFk4cmZGdnM0bnFEZGZrZ25rMHpDdTVyeDlqZVRpTFV0ZUdCVmJ4UUdOT3JfNW81WFJuZ240YVJsLXNjYmZ5NHo1SHNXMkhVUFFvS3RvcllXRHhUX24xcXRHSDF2U0JlRldnUFRLSnNUcUZ4YkZhSGJhMUZNZmZYRnhxaWFDbHhGSjFGcjM0R3EyTGREVW9VT1hGWThUMHZaT2xoYUM4M01wNzlCeXp4dzZNQ1E0anFSQVNJOEE?oc=5,,
 034c6622a9a1,034c6622a9a1,2026-11-30 14:19 UTC,Product & Roadmap,,Socket,Vulnerability Management,Article,Introducing Function-Level Reachability for Rust,https://socket.dev/blog/rust-function-level-reachability?utm_medium=feed,"Both eventually call OffsetDateTime::parse, but only the first application reaches the RFC 2822 parser containing the vulnerable code","Today, we're announcing function-level reachability analysis for Rust, powered by a new whole-program analysis engine engineered around the complexities of the Rust language.
 
@@ -168,6 +546,7 @@ Socket's new function-level analysis is automatically available to customers alr
 The analysis supports Rust 1.74 and newer, runs with your project's existing toolchain, and automatically installs the rust-src component if needed. It requires a buildable project but no prior compilation, special compiler plugin, or custom toolchain. Additional Cargo build flags can be passed through SOCKET_REACH_CARGO_BUILD_OPTS.
 
 Get started with Socket's Rust and Cargo reachability documentation."
+b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 0114a7e71149,0114a7e71149,2026-11-30 14:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Launches Security Operations Solution with AWS for the Agentic Era,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss,""" Built in collaboration with AWS to reduce setup work and expand security visibility Splunk SecOps on AWS helps teams use the telemetry they already have through guided setup,...","News Summary:
 
 Democratizing security operations for the Agentic Era: Developed by Cisco leveraging AWS services, Splunk SecOps on AWS delivers machine speed security for organizations of various sizes.
@@ -225,7 +604,6 @@ About Cisco
 Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company."
-b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 702653c4049f,702653c4049f,2026-11-30 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Mobile Security,Article,Claude projects are now in beta on Team and Enterprise plans,https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise,"Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom...","We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code.
 
 Send Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. New work builds on what the project already knows, so decisions you've made carry forward. You see what's finished and what needs you in one place.
@@ -265,96 +643,7 @@ A project uses plan limits faster than a single chat does. Use is billed by wher
 Getting started
 
 Once an Owner turns projects on (opens in new tab) for your organization, open Projects in the sidebar on the web or in the Claude desktop or mobile app, and select New project. The Projects documentation (opens in new tab) covers setup and limits."
-5c79b90bcc27,5c79b90bcc27,2026-11-29 09:20 UTC,Product & Roadmap,,Bleeping Computer,Threat Intelligence; Identity Security Posture Management; Data Security Posture Management; Endpoint Security,Article,Webz.io launches self-service dark web APIs with free monthly credits,https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/,"If malware steals a valid, reusable session cookie, an attacker may be able to access an already authenticated session","An employee can have a strong password and multifactor authentication enabled and still lose control of an account. If malware steals a valid, reusable session cookie, an attacker may be able to access an already authenticated session. A password reset can also leave other credentials untouched, including API keys stolen from the same device.
-
-Webz.io's new self-service cyber APIs help organizations find these exposures and investigate the dark-web activity around them.
-
-The five APIs cover domain mentions, breached accounts, stolen sessions, and non-human identities, alongside a service that answers questions using cited dark-web posts.
-
-Accounts include $5 in free API credits every month, with pay-as-you-go access for additional usage.
-
-A security team can use the APIs to build a specific check into its existing tools. Webz.io handles the collection and structuring; the team's application decides how to use the findings.
-
-Find exposed accounts and the services behind them
-
-The Data Breach Monitoring API searches breached databases, credential combo lists, and infostealer logs for records associated with verified domains.
-
-Teams can search by email domain, login domain, or both. An email-domain search finds accounts that use the company's email addresses. A login-domain search finds credentials used to access its applications. That distinction helps separate a work email exposed in an external service breach from credentials stolen while accessing a company system.
-
-Results arrive as structured JSON, with available login URLs, exposure types, timestamps, and breach or device context.
-
-Analysts can use those details to decide which accounts need attention. A matching work email alone does not establish that the organization's own systems were breached.
-
-Check your dark web exposure with Webz.io
-
-Find exposed accounts, stolen sessions, leaked secrets and dark web mentions tied to your verified domain, or ask questions and get cited answers.
-
-Start with $5 in free API credits every month, with no credit card required.
-
-Web.io Signup
-
-Find stolen browser sessions
-
-The MFA Bypass Monitoring API focuses on session and authentication cookies taken by infostealer malware. A reusable stolen cookie can allow access without a new MFA challenge, depending on the application's session controls.
-
-Records can identify the service host, browser, cookie type, and expiration details, with available infection and device context. A team can compare those findings with its identity and application logs to assess the exposure.
-
-An expiration date does not prove that a session still works. The value is in identifying exposed session material and giving defenders evidence for an investigation. Any session revocation or fresh sign-in requirement runs through the customer's identity provider or applications.
-
-Look for secrets stolen from developer machines
-
-An infostealer can take an API key from a local configuration file even if that key was never committed to a repository. Some keys and tokens have lifecycles independent of the user's password, so changing the password may leave them usable.
-
-The Non-Human Identity (NHI) API finds exposed machine credentials across supported cloud, development, and AI services. Coverage includes API keys, OAuth and personal access tokens, refresh tokens, cloud access keys, session tokens, and private keys.
-
-Available evidence can include the detected service, source file, and infected-device details. Where verification is supported, a result can show whether the credential was active when checked.
-
-That is a point-in-time finding, rather than a guarantee that it remains usable.
-
-Secret values are masked by default. Access to unmasked values or surrounding raw log content requires the appropriate permission, and source-file information depends on the plan.
-
-Follow dark web mentions of your domain
-
-The Dark Web Monitoring API retrieves posts referencing verified domains from collected hacking forums, underground marketplaces, ransomware and leak sites, and Telegram.
-
-That could surface a post advertising access to an organization or claiming to sell its data. The API returns the post with available source and thread details, timestamps, and author or extracted entity information, giving analysts context to compare with their internal findings.
-
-Developers query Webz.io over HTTPS and receive structured results. They do not need to run a Tor browser or maintain crawling infrastructure. Their application can schedule requests and route relevant posts into a SIEM or case-management system.
-
-Results depend on collected content and the source access enabled for the account.
-
-Ask a question and inspect the evidence
-
-The Dark Web Answers API lets users ask a question in everyday language and receive a report-style answer with citations to supporting dark-web posts. No prior cyber threat intelligence experience or specialist query syntax is needed to begin.
-
-For example, a user could ask what posts are saying about a company, then examine the material behind the answer. Connected to an assistant or agent through the Model Context Protocol (MCP), the API also supports follow-up research through conversation.
-
-The distinction between a cited claim and a confirmed incident still matters. A citation identifies the post behind a statement; analysts need to assess whether the underlying claim is credible.
-
-Breached-account, cookie, and secret lookups remain separate from Answers' discussion-based research.
-
-Guarded answers are available through self-service pay as you go, with sensitive data censored. Cybersecurity companies can contact Webz.io about full access. The access option changes how sensitive information is handled, not the length of the answer.
-
-Build a check into an existing workflow
-
-A first integration could check a verified company domain for exposed accounts and send relevant findings to the security team's existing investigation queue. Checks for stolen sessions and secrets can extend that workflow as needed.
-
-Where available, a shared infection identifier can connect a stolen secret with related cookies and credentials from the same machine. That gives an analyst a way to investigate linked findings together.
-
-The customer's application controls when to query and which findings to escalate. Approved response actions, such as credential rotation, stay in the organization's existing security systems.
-
-Start with free monthly credits
-
-Organizations can create a Webz.io account with no credit card required. The account includes $5 in free API credit every month; teams can top up their balance when they need more usage.
-
-Verify ownership of each domain before querying its monitoring data. Available fields and access to sensitive values depend on the source, plan, and account permissions.
-
-Teams building broader security products or requiring expanded access can discuss their requirements with Webz.io.
-
-Get started with Webz.io's cyber APIs.
-
-Sponsored and written by Webz.io."
-ed39d3f183e5,ed39d3f183e5,2026-11-27 16:29 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,KPMG rolls out three new AI cybersecurity offerings,https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5,,
+ed39d3f183e5,ed39d3f183e5,2026-11-27 16:29 UTC,Product & Roadmap,KPMG,Google News: Accenture,N/A,Article,KPMG rolls out three new AI cybersecurity offerings,https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5,,
 ab9c43db1f38,ab9c43db1f38,2026-11-26 02:26 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Vulnerability Management; Endpoint Security,Article,Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context,https://www.wiz.io/blog/introducing-wiz-adr,AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than...,"The security tools SecOps teams rely on have gotten exceptionally good at detecting infrastructure-level events: subprocess spawns, outbound network connections, and system calls. However, what has historically been missing is visibility into the application layer sitting directly above those events: which specific function executed the call, how code execution reached that point, and whether the observed runtime behavior represents expected application logic or an active exploit in progress.
 
 This visibility gap is becoming increasingly critical to address. AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than engineering teams can patch. At the same time, modern threats like compromised dependencies and prompt-injected AI agents execute entirely inside legitimate application processes without a CVE at all. When every minute counts, deep application context lets SecOps teams immediately separate real attacks from benign app behavior, pinpoint how execution happened, and respond without delay.
@@ -1443,7 +1732,6 @@ How the Claude Code team ships
 We run Claude Ship on many of our own pull requests. One of the biggest changes is who can act on customer feedback. For example, a product manager on the Claude Code team can now read a piece of feedback, talk through ideas and tradeoffs with Claude Tag, have it open a PR, and move on to the next thing while Claude Ship takes it through review, fixes, and an approval decision.
 
 Recently, a customer was confused because our Analytics API documentation implied an Admin key could pull Pro and Team usage. The PM asked Claude Tag whether a fix was in flight, and it opened one. Code Review found nothing blocking, a docs reviewer signed off, Claude Approvals passed, and the fix merged that same evening."
-7f0c97d6e73a,7f0c97d6e73a,2026-11-21 00:48 UTC,Product & Roadmap,SonicWall,Google News: SonicWall,Network Security,Article,SonicWall urges retirement of generation 6 firewalls due to security risks,https://news.google.com/rss/articles/CBMipwFBVV95cUxPYU1xNXdLYjRRTEdwRjgzbWtpMEhFazFPM0VBckR2Y2NVb21EMWp4VUJjN25BRXFKS3lDWk5hYWt2YXBDQWRKYkt0ZGtySWxEd3psM19BOTZld2c2R1J4LXpUTXFQeUdNZGJWb1B0WHZPcE1JNlF4V0dKR2lyRWdxak9sTGJsc2hlNmNMSl93T0tZaFd4eTlxWEJqM3J2N0JFTHVxN0pFUQ?oc=5,,
 97b80bda2795,97b80bda2795,2026-11-20 13:51 UTC,Product & Roadmap,,Dark Reading,N/A,Article,"Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools,,
 3b89f7e27230,3b89f7e27230,2026-11-19 21:10 UTC,Product & Roadmap,,AWS Security Blog,Network Security,Article,Introducing the new AWS WAF security analytics dashboard,https://aws.amazon.com/blogs/security/introducing-the-new-aws-waf-security-analytics-dashboard/,You can also see which detections and labels matched and whether each action was enforced or only counted,"When blocked requests spike or a customer reports being locked out, a security team has to work out what is happening, where it is happening, and if AWS WAF is making the right call. Currently, that usually means opening each protection pack (web ACL) in turn, across domains, AWS Regions, and Amazon CloudFront distributions, or querying AWS WAF logs. In 2024, we introduced the AWS WAF traffic overview dashboard, which gives you a near real-time view of each protection pack (web ACL). Today, we’re introducing the AWS WAF security analytics dashboard: a single global page that you can use to investigate traffic across all of your protection packs (web ACLs), Regional resources, Amazon CloudFront distributions and then act on what you find. The dashboard can help you investigate and contain threats faster and reduce false positives that block real customers. You don’t need to build or maintain your own log analytics pipeline to do it.
 
@@ -1625,8 +1913,6 @@ Application security: GitHub Code Scanning, GitHub Dependabot, GitLab, Veracode 
 Asset inventory: ChromeOS, Asimily
 
 Learn how to set up the Semperis connector and check out all available Tenable One connectors."
-2fd9f7f2c08c,2fd9f7f2c08c,2026-11-19 08:15 UTC,Product & Roadmap,ExtraHop,Google News: WWT,AI Security,Article,Agentic SOC Alliance launches nine CISO-led groups,https://news.google.com/rss/articles/CBMijAFBVV95cUxOTl9HcDBQSGx2eVhjTW55YUlYM0pSQzA0QVZ1MTNDRXBPQWtBY09hSURzR3dKYkc1UklHSW1fMU9wWlJNei1YZ0FkcUJuNURvY1p4aXU2dUpxcjF6eGp4MmNvcXNSZXFxYWhuT2N3bXU0NTA1Sng3Q3lzLU82Y1EzOG9SOUdUbFlIV0s5Yg?oc=5,,
-6b8eded089d3,6b8eded089d3,2026-11-19 08:00 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY US introduces Assurance Forward Deployed Engineers,https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjFCZHZtVGhMRU5PYXFUQ0RwRUJsYk5Lb1ZCVDR3YnhCSzlyTVFpWUg5T2FlbkhJamJOUS1PMHFTRkVUTlByY2U0S3l6RE5hU1RtdE8tUzJ3ay1OWG82MGM4TVZiZlBhRmJHdFVDZ3lnNkFiV2NjZE1JMlE2UEg0WS1UUXU2WUFzaGZSMGwzNXQwWktGbEszeW5COA?oc=5,,
 4ac5f63540a0,f653dee337ce,2026-11-19 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"November 19, 2026",https://docs.taegis.secureworks.com/release/notes/#3929-november-19-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
 
 3.9.27 (November 5, 2026)🔗
@@ -2338,8 +2624,6 @@ Detection Flow Widget: The Tenant and Tenant ID columns in the expanded view of 
 Features
 
 Sophos Endpoint Agent: Sophos Agent for macOS is now available for all XDR tenants. For more information, see So [truncated for CSV - full text is in the JSON export]"
-6cca5c0ed5c4,6cca5c0ed5c4,2026-11-18 08:00 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,"KPMG Launches KPMG Vultron, Providing Clients with Frontier AI Cybersecurity Capabilities and Always-On Cyber Defense",https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM3ZqNW9UdENDdnFHNDFYbS1laTVIaTFUZjRyMUxTSlBQNFlST1lsYVdra2JHMl9XUFNCRVVWMVVnbFlMNENkcnpXNGstMW93aXRQRmRHOG9sa0piSy1aUHZ2aHkyRVVHSmRGLXEtaS1qZ1E?oc=5,,
-d89c78b50bc6,d89c78b50bc6,2026-11-18 08:00 UTC,Product & Roadmap,EY,Google News: EY,AI Security,Article,EY announces EY Agentic Cyber Defense Center to help AI-powered enterprises scale secure operations,https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWxtX3Z6Slp5N3YwV0oyWmhqNmRtOGtBVmpCaTJWQldxS3lDQmprNnNNa1FLcUxad3pHRzBsVWp6WlBkLUNNRnFXZUJMSllaSHlfRjQ2MTRObWlScDlXaC1udzlMQWh6U2NFUWRpaHc5RXJmLTlEM1A2NjliS2IyLXFCUjJjYzc3a1dKZnhxdHAzd195amRuWGJSQ0doZmNRNlRBd05vM1h1TXhwRXU5a0JmSmttQ2E4ZldocGRtV1ZqYjliLTRCUVFVWV9zWjhSOHlzdUw1LTI?oc=5,,
 a1301a239891,a1301a239891,2026-11-18 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,Attack Surface Discovery; Vulnerability Management,Article,Recorded Future Launches New Automation Capabilities for Tech Stack Watch List,https://www.recordedfuture.com/blog/tech-stack-automation,"The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for...","Recorded Future Launches the Tech Stack Watch List Connector
 
 Today, Recorded Future is announcing the Tech Stack Watch List Connector, an automation that helps to keep a customer’s Tech Stack Watch List in sync with the products running in their environment. The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for Microsoft Defender XDR.
@@ -2358,7 +2642,6 @@ The connector adds to Recorded Future’s Watch List automation capabilities. Cu
 
 Figure 1: The Tech Stack Watch List populated automatically from the tools you already run. Attack Surface Intelligence in this example. Products appear as they’re discovered, with no manual updates."
 4e3270afc2f4,4e3270afc2f4,2026-11-17 17:45 UTC,Product & Roadmap,,OpenAI Blog,N/A,Article,Introducing GPT-6.2 Astra and Sol,https://openai.com/index/introducing-gpt-6-2-astra-sol,,
-62f1e5d46d2d,62f1e5d46d2d,2026-11-17 15:25 UTC,Product & Roadmap,SonicWall,Google News: SonicWall,Network Security,Article,SonicWall introduces AI-driven firewall assessment tool,https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkFyRlFnR2pnUVc4UXFMOXNyeWZfYlZnaGpVeFR4YTY0YllveHFMM0p5R3NOZHJtS2hSeU9qZ1Z5ejNidTJjRjFwY0tVTVgyQ1RtY3RZbExVWmptaEV2a0xZN1B5c0o5eXhvRXFVeE94UzN1LWhTOWx6ZDUzU1lyV0s3MDVQODhRaG9ka2VvSWM?oc=5,,
 5b0990234ddb,5b0990234ddb,2026-11-17 13:14 UTC,Product & Roadmap,Cato Networks,Cato Networks Blog,AI Security; Data Security Posture Management; Email and Collaboration Security,Article,Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Execute,https://www.catonetworks.com/blog/cato-agentsense-stop-unsafe-agent-actions-before-they-execute/,"AgentSense stops unsafe actions before an agent acts, starting with Untrusted Influence Detection, which targets one of the most exploited weaknesses in agents today: they can’t...","Zero Trust was built for people. It assumes that once a verified person has the right access, their judgment governs what they do with it. And it works for humans: an employee who gets an email asking them to send the customer list to an unknown address would at least pause.
 
 AI agents don’t have that judgment. They run commands, move data, and change systems on their own, faster than anyone can review, and they act on instructions they pick up along the way, including ones an attacker planted. An agent can hold valid privileges and still take unsafe actions outside its authorized task.
@@ -2425,47 +2708,6 @@ AgentSense is available as part of Cato AI Security for Users and Local Agents. 
 
 The post Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Execute appeared first on Cato Networks."
 f3bd52a76f1d,b831185d2433,2026-11-17 08:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Introducing ChatGPT for Sales,https://openai.com/index/introducing-chatgpt-for-sales,,
-6efd128e1cb1,6efd128e1cb1,2026-11-17 07:02 UTC,Product & Roadmap,,Socket,Code Security; Vulnerability Management,Article,pnpm Introduces New Lockfile Format to Reduce Git Merge Conflicts,https://socket.dev/blog/pnpm-introduces-new-lockfile-format?utm_medium=feed,"Incompatible tools could omit packages, misidentify resolved versions, or fail to process the dependency graph, potentially affecting vulnerability detection and other supply...","pnpm has introduced an experimental lockfile format designed to reduce Git merge conflicts by changing how dependency relationships are recorded. The new format, available starting with pnpm 12.19.0, previews changes planned for pnpm 13 and is available as an opt-in setting.
-
-The change addresses a common frustration in JavaScript development, particularly in projects with multiple contributors or large dependency trees. Updates to dependencies can produce substantial changes in pnpm-lock.yaml, creating merge conflicts when developers work on separate branches.
-
-The new format aims to reduce those conflicts by keeping related dependency information together and limiting the number of lines affected when peer dependencies change.
-
-A New Structure for Dependency Relationships #
-
-The existing v9 lockfile format uses separate packages and snapshots sections to store package metadata and resolved dependency relationships. The experimental v13 format consolidates that information into a single packages section. The top-level importers section is also renamed to projects.
-
-Package references now use bare version numbers rather than identifiers containing peer dependency or patch suffixes. Peer dependency bindings are represented through with mappings, while optional peers use a new notation. Registry package integrity hashes also move directly onto package entries.
-
-These changes reduce the number of entries that need to be modified when dependencies change, particularly when updating peer dependencies.
-
-The format also introduces JSON-like syntax with tabs and trailing commas, although the file remains valid YAML. As pnpm clarified on X, the reduction in Git conflicts comes from the structural changes, not the syntax.
-
-Experimental Support Ahead of pnpm 13 #
-
-The new format was introduced in pnpm 12.19.0 on November 10, 2026. Subsequent releases have continued refining its behavior.
-
-Version 12.20.0 added support for recording dependency specifiers of local directory packages and addressed issues involving peer dependency cycles. Version 12.21.0 fixed additional problems involving lockfile generation, injected workspace packages, and frozen installations.
-
-Developers can enable the format by adding the following setting to pnpm-workspace.yaml:
-
-lockfile: format: v13
-
-The default remains v9. Once enabled, pnpm writes the new format when resolving dependencies or when developers run pnpm install --lockfile-only.
-
-According to the pnpm documentation, versions supporting the setting can read both formats, regardless of which format is configured for writing.
-
-However, older pnpm versions that predate the setting cannot read v13 lockfiles. The project also cautions that the experimental format may change before pnpm 13 is released, potentially requiring developers to regenerate their lockfiles after upgrading.
-
-Compatibility Implications for the JavaScript Ecosystem #
-
-The changes also affect tools that rely on lockfiles to reconstruct dependency graphs, including security scanners, software composition analysis platforms, and software bill of materials (SBOM) generators.
-
-Although v13 remains valid YAML, tools that expect separate packages and snapshots sections, parse peer dependency information from package identifiers, or read integrity hashes from resolution objects may need updates.
-
-Successfully parsing a lockfile does not guarantee that a tool can accurately reconstruct its dependencies. Incompatible tools could omit packages, misidentify resolved versions, or fail to process the dependency graph, potentially affecting vulnerability detection and other supply chain analysis.
-
-The new format does not introduce additional security protections. Its primary purpose is to reduce merge conflicts, but its eventual adoption as the default in pnpm 13 will require compatible tooling across the JavaScript ecosystem."
 493999b88d46,493999b88d46,2026-11-17 00:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Introducing OpenAI for Chile,https://openai.com/index/introducing-openai-for-chile,,
 c64aee7db31c,c64aee7db31c,2026-11-16 17:02 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Data Security Posture Management; Vulnerability Management; Cloud Risk Management,Article,Introducing the Wiz AI Security Agent,https://www.wiz.io/blog/introducing-wiz-ai-security-agent,"Together, these findings show how an external attacker could exploit the flaw to hijack the agent's tools and access sensitive data","Artificial intelligence is changing more than the applications organizations build; it's changing what security teams need to understand to secure them.
 
@@ -2562,8 +2804,6 @@ AI has changed what security teams need to understand. Alongside cloud context, 
 The Wiz AI Security Agent brings deep, multi-layer risk analysis to the Wiz platform to extend security beyond deterministic analysis, discover AI applications, understand their purpose and capabilities, and uncover AI-native risks across code and cloud.
 
 Wiz AI Security Agent, is now available in Public Preview through the Wiz Preview Hub. Enable it today to gain deeper visibility into your AI applications and uncover risks you couldn't fully see before."
-937addd19774,937addd19774,2026-11-16 08:00 UTC,Product & Roadmap,SonicWall,Google News: SonicWall,Network Security,Article,SonicWall Launches AI-Powered Firewall Security Check,https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2NyQkFZMUZ0QzhPQktHVUtMUW90ai02cmZVUGlQTHFsWUQ0UG5aZVAtQUJUdkM5QzM5eHpUaVJTX21rMndiRHB5ZDJQYkQ5NTZiaWVmLUxianNGZl9OeHVuTnlCeFFMcVZURUFScHZ1azh1ZEtFRndEeHBZcUxfMA?oc=5,,
-bc383acd4d03,bc383acd4d03,2026-11-16 08:00 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY announces alliance with Stuut to help organizations modernize order-to-cash processes | EY - Global,https://news.google.com/rss/articles/CBMiygFBVV95cUxQZTdIejA0Z1RxdEJGbVdMZGpBbnFQQ1lSSl8tV3hIbHZlQWw3ODB2alZ3ZzZjRTdzSGVRQUxHNmpvbmdXRm4td0o1eDcyRUtjWVJzemVBVnZYMzJ3NFZpbW9CVndJOXBoWXJoYnBhZ1JWeU1xUHo0ZnlDQTNkcmotRDFwc1FYY0RWMF96bHFHZ19BUUhuVjRydmxodlQ5NmhxY20wY1p2RlMyMG1HWXA5a1hLLUx1dmREVlRZbDdpT0xJRkR4N2F2ZDZR?oc=5,,
 c731ef17c296,c731ef17c296,2026-11-15 06:00 UTC,Product & Roadmap,,CyberWire Daily,Other/General,Podcast,Making software safer: Introducing the Software Safety Institute. [Special Edition],https://thecyberwire.com/podcasts/special-edition/111/notes,"Dave Bittner is joined by guests ⁠Lauren Zabierek⁠ and ⁠Bob Lord⁠, co-founders of the ⁠Software Safety Institute⁠","Special Editions
 
 Making software safer: Introducing the Software Safety Institute.
@@ -2744,7 +2984,6 @@ Download our datasheet
 Read our blog for more Secure Cloud Platform for Data and AI insights
 
 About GuidePoint SecurityGuidePoint Security helps organizations overcome the most complex cybersecurity challenges, mature their security posture, minimize risk and ensure compliance. As a trusted cybersecurity advisor and partner, GuidePoint keeps people, data, and operations safe. We deliver tailored cybersecurity services and offerings that adapt and scale to safeguard the nation’s leading organizations today, while preparing them to confidently face tomorrow’s cyber challenges. More than 5,600 organizations of all sizes and across every industry, and all U.S. cabinet-level agencies, rely on GuidePoint to strengthen their defenses and reduce risk. Stronger Together. Protecting What’s Next. Learn more at guidepointsecurity.com."
-1e2f279b8213,1e2f279b8213,2026-11-12 08:00 UTC,Product & Roadmap,KPMG,Google News: KPMG,AI Security,Article,KPMG Launches Cybersecurity Services Powered by Anthropic’s Claude Mythos,https://news.google.com/rss/articles/CBMisAFBVV95cUxPa01uNFFYWElsTUUxSW1HSkFJaTJ3S09YcGtHUXB3NHd5NUVTaHpNc2NuQUxlZkVCR3lpS0NvRFJraFNTWlB3SWhYM0ZSbUgzSkVMbnREdzBVWXRaR2dCY25tYk1xdHU4cDJ6bmRQb1lUcG5UZkc3amxOTkVIUGEwcF9uRDlZNldqMXZaa0gydTR4V2lmVWxOWF96bXpQSzBweS13R2xoa3F4eHpacGxHdg?oc=5,,
 cd0f8f08a493,cd0f8f08a493,2026-11-12 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security,Article,Introducing Claude Meetings,https://claude.com/resources/articles/claude-meetings,"It asks the first time, and a yes applies going forward","Claude can now join your video calls as a visible participant, follow the conversation and start on work during the meeting. Claude Meetings is now in beta.
 
 Your team can ask Claude questions during the meeting, out loud or in chat. By default, Claude answers in writing, and it can use your connected tools with your permission.
@@ -2958,93 +3197,6 @@ Getting started
 Claude Whiteboards, Sheets, and Data work on web, desktop, and mobile. Claude Data needs a data connector, such as a warehouse or CRM.
 
 For admins: On Team plans, all three are on by default. On Enterprise plans, Claude Whiteboards and Sheets are off by default, and Claude Data turns on by default on November 19, 2026. You can change these anytime in Organization settings > Artifacts."
-7b7b3a2f1175,7b7b3a2f1175,2026-11-09 20:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Unveils Frontier AI Red Teaming and Agent Observability to Secure the Agentic Enterprise,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-unveils-frontier-ai-red-teaming-and-agent-observability-to-secure-the-agentic-enterprise.html?source=rss,"<img src=""https://newsroom.cisco.com/c/dam/r/newsroom/en/us/assets/a/y2026/m11/cisco_anthropic_1200x675.jpg"" width=""450px""><br>Cisco innovations offer enterprises an always-on trust loop to secure, govern, and observe increasingly capable AI agents and complex enterprise AI deployments.<br><b>More R","News Summary:
-
-Cisco AI Defense's adaptive AI red teaming framework is adding Anthropic's Claude Mythos, harnessing advanced adversarial reasoning to simulate real-world attacks on AI agents.
-
-With Cisco’s enhanced Tokenomics, organizations can optimize AI spend to defend what matters most by connecting agent cost directly with ROI in real time.
-
-Cisco IQ, which leverages decades of vulnerability and troubleshooting data, now correlates live threat detection data with potentially exposed network infrastructure at machine speed to accelerate remediation.
-
-Together, these innovations offer enterprises an always-on trust loop to secure, govern, and observe increasingly capable AI agents and complex enterprise AI deployments.
-
-MELBOURNE, Australia, Nov. 10, 2026 -- CISCO LIVE APJC -- Cisco (NASDAQ: CSCO) today announced it is adding Claude Mythos to AI Defense for red teaming AI applications and agents, empowering defenders to stress-test AI systems with frontier adversary reasoning. Coupled with new Splunk Agent Observability and Cisco IQ advancements, Cisco is preparing enterprises for a new era of trust that requires securing, observing, and governing agents at machine speed.
-
-“You cannot scale what you cannot secure, govern, or observe,” said Cisco President and Chief Product Officer Jeetu Patel. “By uniting frontier-level AI runtime protections with machine-speed agent quality controls, we are building a continuous trust loop: protecting agents from compromise while ensuring every token spent delivers measurable business value.”
-
-As AI agents proliferate and connect to complex tools and sensitive data, 81% of ITOps and engineering professionals cite increased cooperation between security and observability teams, according to a global Splunk research report last month. Cisco’s Splunk and AI Defense innovations equip security leaders to account for token spend and effective tool use while conducting tailored security testing against highly capable AI agents.
-
-Since Cisco launched AI Defense in January 2025, it has helped hundreds of customers identify critical flaws in AI models, applications, and agents before they reach production. Its adaptive red teaming allows security teams to quickly build customized, multi-step attacks on target systems to uncover specific risks. Claude Mythos will augment this framework with advanced reasoning that plans tests that matter and translates the results into attack ideas for each system.
-
-Features include:
-
-Realistic Adversarial Ideation: generates multi-step, contextual attack paths designed to help identify subtle vulnerabilities across complex architectures.
-
-Secure, Contained Access: By design, customers interact only through AI Defense's structured interface: Customers have no open-ended prompt access.
-
-Audit Trails and Repeatable Results: AI Defense records each testing action for audit, and results can be carried over to inform follow-up attack loops.
-
-“Enterprises are increasingly building AI agents into their core operations and want to test those agents thoroughly before putting them into production,” said Michael Moore, Cybersecurity Lead at Anthropic. “By bringing Claude Mythos to Cisco AI Defense, Cisco can help security teams red team their agents with advanced reasoning that plans tests and generates attack ideas for each system.”
-
-Cisco engineered AI Defense to use Claude Mythos with multi-layered safeguards:
-
-Registered, Authorized Targets: Operates exclusively against targets explicitly registered, owned, and authorized for testing by the enterprise customer; it cannot scan arbitrary internet infrastructure.
-
-Named Operator Attribution: Every red teaming engagement requires authentication and is cryptographically tied to a named enterprise operator.
-
-Revocable Execution: Engagements run with a fixed job and objectives defined by the human user, with time-bound sessions that can be halted on demand.
-
-Dual-Layer Oversight: Product-level controls in AI Defense operate alongside program-level safeguards and monitoring.
-
-Closing the Loop: From Test Findings to Measurable Agent ROI
-
-Frontier AI models can excel at complex security tasks such as crafting AI red teaming strategies. That capability cuts both ways. AI is lowering the barrier to entry for attackers just as many enterprises are working to balance security, governance, and ROI considerations across growing AI portfolios.
-
-For organizations to confidently deploy AI agents at scale, they need unified, real-time visibility into AI agent cost, business performance, and quality. Cisco is bridging the trust gap with new Splunk Agent Observability enhancements:
-
-Tokenomics: cost governance, soon to be available in AWS Marketplace, that ties AI spend to output quality. Using usage data from Amazon Bedrock and Amazon CloudWatch, it pairs each agent's cost with evaluations that grade the quality and impact of its work, giving organizations a single view of AI ROI. This extends the token-spend attribution launched at .conf26, which tracks costs across AI agents and coding tools such as Claude Code, Codex, and Cursor.
-
-Eval-G1 Evaluation Models: Splunk Agent Observability extends our support for turning agentic traces and expert feedback into custom small language models that execute evals and guardrails at up to 98% lower cost than a commercial LLM. These next generation Eval-G1 models deliver evaluation response times 2.5x faster than traditional LLMs and enable real-time agent control with high accuracy.
-
-The Evaluation Tuner: Teams can turn their agentic traces and subject matter expert feedback into fine-tuned evaluator models to enforce quality standards and steer agents at machine speed.
-
-Adaptive red teaming with Claude Mythos is coming soon for select enterprises. Tokenomics will be available in private preview in December, with general availability in AWS Marketplace early 2027. The evaluation models and the evaluation tuner are generally available starting this month.
-
-Connecting Infrastructure Exposure to Security Action with Cisco IQ and Cisco Data Fabric Powered by the Splunk Platform
-
-While understanding vulnerability exposure is critical, defenders must also accelerate how they remediate risk across complex enterprise estates. Cisco IQ identifies critical exposures, and the powerful ecosystem of Cisco Partners and Professional Services turns insight into action. Partners help deliver remediation at scale and modernize infrastructure, and Cisco Professional Services bring deep expertise to put new Cisco capabilities into practice. Together, Cisco and its partners can help streamline operations and future-proof your IT infrastructure for the AI era.
-
-As AI-accelerated threats compress the window between vulnerability disclosure and exploitation from weeks to hours, point-in-time audits leave organizations exposed. To help security and network operations teams act at machine speed, Cisco is extending real-time intelligence from Cisco IQ—which has close to 17,000 customers across more than 22 million devices—directly into enterprise security environments, open agentic protocols, and automated lifecycle workflows.
-
-Key updates include:
-
-Cisco Data Fabric Integration: Ingests Cisco IQ vulnerability, lifecycle, and configuration data directly into Splunk Platform via open APIs, enabling SecOps teams and AI agents to correlate live threat detections with underlying network exposure in Splunk Enterprise Security.
-
-Model Context Protocol (MCP) & ServiceNow Connectors: Provides structured infrastructure context to supported AI agents and enterprise IT Service Management platforms, automatically translating exposure findings into asset-linked ServiceNow problem records to coordinate remediation without manual data reconciliation.
-
-AI-Powered Resilient Infrastructure Playbook: Surfaces critical lifecycle vulnerabilities, including personalized alerts for known defects and quantum-safe cryptographic readiness, allowing teams and certified partners to scope and prioritize modernization roadmaps.
-
-“AI is shrinking the time organizations have to respond to threats, and knowing where you're exposed only matters if you can act on it,” said Liz Centoni, Cisco EVP and Chief Customer Experience Officer. “Bringing Cisco IQ vulnerability insights into Cisco Data Fabric powered by the Splunk Platform gives analysts that context in the middle of an investigation, so they can decide what to do next. With our partners and Professional Services teams, we're helping customers move from identifying risk to actually reducing it.”
-
-To learn more about securing and observing the agentic enterprise, visit cisco.com/go/ai-defense.
-
-Read more in our blogs:
-
-Cisco AI Defense to Add Anthropic’s Claude Mythos for AI Red Teaming
-
-Splunk by Cisco Brings Agent ROI to AWS Marketplace and Real-time Evaluations to Everyone
-
-From Risk to Resilience: Close the Gap Between Knowing and Fixing
-
-Moving Fast and Staying in Control in the Agentic AI Era
-
-About Cisco
-
-Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
-
-Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company.
-
-Disclaimer: The timeline for the release of some products, features and integrations is subject to change given ongoing evolution in development and innovation."
 5cdd615cf138,5cdd615cf138,2026-11-09 19:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,ChatGPT Enterprise now available in AWS Marketplace,https://openai.com/index/chatgpt-enterprise-aws-marketplace,,
 b4eaceb6bf87,34f77d1a8468,2026-11-09 13:00 UTC,Product & Roadmap,,OpenAI Blog,Server & Workload Protection,Article,Introducing Control Room: Human control over AI workloads,https://openai.com/index/introducing-control-room,,
 760b3e66fbfa,760b3e66fbfa,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Anthropic News,AI Security,Article,Introducing Claude Fable 5.2 and Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2,"In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large...","We’ve upgraded Claude Fable and Claude Mythos—models that are designed to tackle the most daunting technical challenges.
@@ -3704,7 +3856,7 @@ Download
 Blog
 
 Post-Quantum Cryptography Part 2: 2030 Is Not the Deadline"
-b9205073cd7b,b9205073cd7b,2026-11-05 08:00 UTC,Product & Roadmap,PwC,Google News: PwC,N/A,Article,PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership,https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5,,
+b9205073cd7b,b9205073cd7b,2026-11-05 08:00 UTC,Product & Roadmap,PwC,Google News: Accenture,N/A,Article,PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership,https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5,,
 6b4470f7094b,6b4470f7094b,2026-11-05 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Identity Security Posture Management,Article,Introducing Personal Finance in Claude,https://claude.com/resources/articles/introducing-personal-finance-in-claude,"Access is read-only, and Personal Finance can’t move, manage, or invest your money","Getting answers about your money no longer means opening every banking app and doing the math yourself. With Personal Finance in Claude, you can securely connect your bank and card accounts and ask in your own words. Access is read-only, and Personal Finance can’t move, manage, or invest your money.
 
 Claude gives you answers in everyday language, from your balances and transactions, and explains any term that's new to you. Like the rest of Claude, Personal Finance has no ads or sponsored recommendations, and it doesn’t offer credit cards, loans, or savings accounts of its own, so your money questions get a straight answer.
@@ -3813,81 +3965,8 @@ Agents will keep getting faster, and their actions will keep reaching deeper int
 
 See it on your own fleet. Start a free trial and find out what your agents are really doing. Available for macOS and Windows. Sysdig AI Defense runs beside your EDR and can be deployed through your MDM. For the full picture, we recommend rolling it out to at least ten machines."
 eaf4c33df1fb,eaf4c33df1fb,2026-11-04 00:00 UTC,Product & Roadmap,,OpenAI Blog,N/A,Article,Introducing Images 2.6,https://openai.com/index/introducing-images-2-6,,
-a2f072f75017,a2f072f75017,2026-11-03 15:00 UTC,Product & Roadmap,Huntress,Huntress Blog,Identity Security Posture Management,Article,Huntress + Hudu Integration: Security Context in Your IT Docs,https://www.huntress.com/blog/hudu-huntress-integration,"Hudu built this integration themselves on the Huntress API, the same API available to every Huntress partner","Most managed service providers (MSPs) have one place where everything about a client lives: their devices, passwords, network details, and the steps for onboarding a new user. For many MSPs, that place is Hudu.
-
-Now your Huntress data can live there too. Hudu has built a Huntress integration that brings your Huntress organizations, agents, memberships, and identities into Hudu and matches them to the client records you already have. It's available now in beta.
-
-Huntress data displayed in Hudu via the Huntress <> Hudu integration
-
-This post covers what Hudu is, what the integration does, how to set it up, and how Hudu built it on the Huntress API.
-
-What Is Hudu?
-
-Hudu is an IT documentation platform for MSPs and internal IT teams. It keeps documentation, passwords, assets, and network details in one structured, searchable place, and more than 6,000 teams use it.
-
-Hudu puts it this way: your PSA manages your work, your RMM manages your devices, and Hudu manages your knowledge. That means the context, credentials, and procedures behind everything those tools touch.
-
-Hudu Dashboard when a user first logs in.
-
-Every client in Hudu is documented with the same structure. That way, any technician can pick up any client without digging through old notes or relying on someone's memory. Hudu also connects with the PSAs, RMMs, and other tools MSPs already use, so that documentation stays accurate. Now Huntress is one of those tools.
-
-How the Integration Works
-
-Once it's set up, Huntress becomes part of each client's documentation in Hudu. A technician can open a client and see the Huntress side of that environment next to everything else:
-
-Which devices have the Huntress agent
-
-Who has access to the client's Huntress organization
-
-Which identities Huntress is protecting
-
-That cuts down on tab-switching during the workday. Say a technician is onboarding a new employee or troubleshooting a laptop. They can confirm Huntress coverage from the same page where they're already working, without logging in to a separate portal to look it up.
-
-The integration also fits the way you've already set up Hudu. Huntress organizations are matched to your existing Hudu companies, so you don't end up with duplicate clients. With Hudu's connected fields, you can map Huntress data to the fields you already use, so it shows up where your team expects it.
-
-Huntress organizations with existing Hudu companies during integration setup.
-
-Setting It Up
-
-Setup takes a few steps:
-
-Create a User API Key in Huntress.
-
-Add your Huntress API credentials to the Huntress integration in Hudu.
-
-Match your Huntress organizations to your Hudu companies.
-
-Map Huntress data to the right asset types and fields in Hudu.
-
-To create your API key, follow our Generating API Keys guide.
-
-How Hudu Built It on the Huntress API
-
-This is the part our Platform team is most excited about. Hudu built this integration themselves on the Huntress API, the same API available to every Huntress partner.
-
-Over the past year, the Huntress API has grown from six read-only endpoints into a full integration and automation platform, along with Webhooks and an MCP server. That means software vendors like Hudu can bring Huntress into their products on their own schedule, without waiting on us.
-
-Huntress API Documentation portal where developers can find the info they need to build custom integrations.
-
-For this integration, Hudu pulls data from the Huntress API's organization, agent, membership, and identity data. Combined with what Hudu already knows about each client, that gives technicians a fuller picture in one place.
-
-""Our customers rely on Hudu to be the single source of truth for every client they support, and Huntress is a big part of how a lot of them keep those clients secure. The Huntress API gave us everything we needed to bring that security context right onto the client page, so technicians can see what's protected without leaving their documentation.""
-
-Jordan Hart
-
-Director of Product, Hudu
-
-Ready to Get Started?
-
-Hudu built this integration because MSPs want their security data and their documentation in the same place. The Huntress API made that possible. So where would you like to start?
-
-Use Huntress with Hudu: See Hudu's Huntress integration support article for setup steps.
-
-Build on the Huntress API: Start with the Huntress API docs.
-
-Share feedback: Have an idea for this integration, a new endpoint, or a webhook? Add it to our Integrations, Webhooks, and APIs feedback board."
-06c8f94f4e11,06c8f94f4e11,2026-11-03 08:00 UTC,Product & Roadmap,PwC,Google News: PwC,N/A,Article,PwC launches new AI cybersecurity managed service for the mid-market,https://news.google.com/rss/articles/CBMirwFBVV95cUxQaEJXTE9xek9NVENTNkVHX3hTd2ZBTFFsSHg4YmNONlpOZTRNSEl2a1FhS3N3ejZhTDJXREZaTHFsSEJ1YjhaaXZBSGtvNUJPVW5FVEVIb1Brd21PMFpGTTVWSncxM1lMUHMyeDhmVDItQjZYTjV1TGxoemNjSEtSeHJlMGZvVkZKQWEtMV9URVJUNWJBZ1RxXzBmWVQ2SU94NkpjcWJ0ZVh5NHVBVmtv0gG0AUFVX3lxTE0wTWZpMHVhTnFZcmV1cWxJdktVV3lxaTNHek5mZVlJRGZWQU5ieVRlcGlBaHFLLUhiMm1BUzdtYi02REZEUFhXTDNhZHR1WDNHeGdwYmtKQUhKX29acm1pNEhWbGpTQS1OM3dPeklSTW4xdUttWnNLNzVJUXdWbV9vRHp2Wk1GdXA4c0FobmdtMUVhdk1Mb1p6cDFlM3NWblptZmdoNUZUalVUWWxNQWlfdFhnOA?oc=5,,
 3990952feccd,3990952feccd,2026-11-03 08:00 UTC,Product & Roadmap,Deloitte,Google News: Deloitte,N/A,Article,Deloitte Unifies Oracle (NYSE: ORCL) Capabilities Under Single Business Group As AI Adoption Accelerates,https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0w5Zkh5cEx6T3p2M09FVkRRQmFGVWpXUHpROGc0N2s1dWFWbHNHaVh5ZmNnYXZueEVqc1hRZ0RZckczZ3BLSmotNlZqam1uSEhSV0U4SFh6eExrSm1UcUFVZjFoNVVxZmd6VUtQbm1FT1ZpbXBjYnRzZTFONXRpbnpVZDRFSU9aaXBNSkM2NlFDenhHVFFIYmFJcnVwREttWE1UQXp0OGZrOGFZa2pwQ3dBNjJxY1hLOUVUY3lTaUxNTFExRUZKeDF1MFZwV2FIalF1aHdrd0ZvaDQ5eEt3MmdHNUo?oc=5,,
+06c8f94f4e11,06c8f94f4e11,2026-11-03 08:00 UTC,Product & Roadmap,PwC,Google News: PwC,N/A,Article,PwC launches new AI cybersecurity managed service for the mid-market,https://news.google.com/rss/articles/CBMirwFBVV95cUxQaEJXTE9xek9NVENTNkVHX3hTd2ZBTFFsSHg4YmNONlpOZTRNSEl2a1FhS3N3ejZhTDJXREZaTHFsSEJ1YjhaaXZBSGtvNUJPVW5FVEVIb1Brd21PMFpGTTVWSncxM1lMUHMyeDhmVDItQjZYTjV1TGxoemNjSEtSeHJlMGZvVkZKQWEtMV9URVJUNWJBZ1RxXzBmWVQ2SU94NkpjcWJ0ZVh5NHVBVmtv0gG0AUFVX3lxTE0wTWZpMHVhTnFZcmV1cWxJdktVV3lxaTNHek5mZVlJRGZWQU5ieVRlcGlBaHFLLUhiMm1BUzdtYi02REZEUFhXTDNhZHR1WDNHeGdwYmtKQUhKX29acm1pNEhWbGpTQS1OM3dPeklSTW4xdUttWnNLNzVJUXdWbV9vRHp2Wk1GdXA4c0FobmdtMUVhdk1Mb1p6cDFlM3NWblptZmdoNUZUalVUWWxNQWlfdFhnOA?oc=5,,
 0fbe0c058a06,0fbe0c058a06,2026-11-02 15:00 UTC,Product & Roadmap,,OpenAI Blog,N/A,Article,Introducing the Grid Protectors Program,https://openai.com/index/grid-protectors-program,,
 771582dac28b,48d4132c3d42,2026-11-02 14:00 UTC,Product & Roadmap,Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security; Phishing Simulations,Article,BITTER Expands Its Arsenal with PapRAT,https://feeds.fortinet.com/~/972208619/0/fortinet/blog/threat-research~BITTER-Expands-Its-Arsenal-with-PapRAT,"We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help...","Conclusion
 

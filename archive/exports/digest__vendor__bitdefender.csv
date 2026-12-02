@@ -1,4 +1,161 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+02e8e9165a2e,02e8e9165a2e,2026-12-01 16:59 UTC,Vulnerabilities & Patching,Bitdefender,Bleeping Computer,AI Security; Container Security; File Security; Vulnerability Management,Article,Docker Sandboxes bug could leak AI API keys via malicious updates,https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/,"A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers’ API keys to an attacker distributing malicious updates...","A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers’ API keys to an attacker distributing malicious updates to third-party agent kits.
+
+The flaw stems from how Docker Sandboxes reuses credential approvals and the lack of critical checks. When a developer approves a kit, Docker records which domains may receive the key. On subsequent runs, however, it checks only whether the developer approved the AI service.
+
+If an updated kit changes the destination to a server controlled by the attacker, Docker’s proxy will send the real API key without prompting the developer.
+
+Furthermore, the policy log would show that the connection was allowed without revealing that Docker sent the developer’s API key along with the request.
+
+“The second ‘sbx create’ shows no prompt. ‘sbx policy log’ records the connection to the canary host as allowed and says nothing about a credential being injected into it,” application security company Endor Labs explains.
+
+“An operator reviewing logs afterwards sees an ordinary permitted request.”
+
+The flaw, tracked as CVE-2026-136998, was discovered by Endor Labs’ researcher Payton Kennedy, who demonstrated it using a dummy Anthropic key.
+
+The researcher reported the finding to Docker, and the project pushed a fix in version 0.55.0, released on November 30.
+
+The latest Docker Sandbox release ensures that kit credential injection respects the destinations approved separately for API keys and OAuth in credential bindings, and treats bindings with no approved destinations as missing.
+
+According to Kennedy, CVE-2026-136998 impacts 13 built-in services that share the vulnerable credential-handling code, including Anthropic, Copilot, Cursor, Devin, Droid, GitHub, Google, Groq, Mistral, Nebius, OpenAI, OpenRouter, and xAI.
+
+A stolen AI provider key could incur charges to the victim’s account, while a GitHub token could grant access to repositories if this is within its scope.
+
+The researcher noted that the faulty code was introduced in Docker Sandboxes version 0.43.0.
+
+Users are recommended to upgrade to Docker Sandboxes 0.55.0 and review any credential approvals they previously granted to third-party kits.
+
+If there have been any suspicious configuration and destination changes on that kit, it would be prudent to rotate the potentially exposed key out of an abundance of caution.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+AI-powered React2Keys campaign steals secrets from 400 organizations
+
+OpenCode hack exposes API keys amid AI distillation attacks
+
+UK probes suspected AI-powered cyberattack on pensions department
+
+Canada says AI-driven attack breached its export permit system
+
+CISA warns of hackers using AI tools to target federal agencies"
+170e3ae9b0f3,170e3ae9b0f3,2026-12-01 18:05 UTC,General Security News,Bitdefender,Bitdefender Business Insights,AI Security,Article,No AI Security Team? You Still Need AI Security.,https://businessinsights.bitdefender.com/how-to-have-ai-security-without-ai-team,"For IT and security teams, key challenges in AI tool adoption include limited visibility and not enough time to manage the growing AI attack surface","You probably didn't start today wondering how to build an AI security program.
+
+You were more likely thinking about the record number of vulnerabilities to patch, the alerts waiting for investigation, or support tickets that somehow multiplied overnight. And now you're expected to manage AI security, too?
+
+Yes.
+
+And most often, without budget to grow the team.
+
+What Are Key Challenges Posed by AI Tool Adoption?
+
+For IT and security teams, key challenges in AI tool adoption include limited visibility and not enough time to manage the growing AI attack surface.
+
+This is happening because employees are adopting AI tools whether security is ready or not. Plus, many tools you approved long ago are adding AI features, so AI can slip into everyday business workflows without you noticing.
+
+Now consider what happens when leadership asks, ""How are we managing the risks associated with using AI tools?""
+
+To answer that question, you need to determine which AI technologies operate in your environment, who uses them, what they can access, and which exposures deserve attention. This brings us full circle: how can you gain the visibility you need into your AI attack surface with your already limited time?
+
+How Can You Achieve Meaningful AI Security?
+
+In my view, whatever you do to secure AI tools must be practical. Increasingly, new technology and tools help you achieve two critical outcomes: visibility into the AI tools you're using, and the ability to control them simply and effectively to match your risk appetite.
+
+You won't need to become an expert in every AI model, agent framework, or emerging technology. No one has time for that. However, you can become the internal expert who can do these key things:
+
+See AI: Which AI tools are operating in our environment? This goes beyond approved applications to the AI technologies that traditional inventories miss.
+
+Understand Risk: Which exposures create unacceptable risk? Context that helps you distinguish tools requiring attention from those presenting acceptable risk.
+
+Take Control: What can I do about risky AI tools? Visibility is the start; control is the next step.
+
+The goal is to give you the information and capabilities to manage AI exposure as part of your existing responsibilities.
+
+How Long Does Meaningful AI Visibility Take?
+
+The answer to this time-to-value question depends on the technology you deploy. Some tools require complex rollouts and training; others are simple and fast. An example of simplicity is from Bitdefender: it's called GravityZone AI Visibility and Control.
+
+In my role as Vice President of Products at Bitdefender, it's been gratifying to see the outcomes this tool is creating for our customers. This includes a recent Bitdefender customer who discovered more than 100 unauthorized AI tools approximately 10 minutes after deployment.
+
+Think about that for a moment.
+
+Before gaining visibility, those AI tools represented unknown activity. Ten minutes later, the customer had a much clearer picture of AI operating across their environment and could begin taking meaningful action.
+
+This demonstrates something important: Getting started with AI visibility doesn't have to become a labor-intensive or months-long project.
+
+How Does GravityZone Make AI Security Simple and Effective?
+
+We designed Bitdefender GravityZone AI Visibility and Control around a straightforward principle: AI security should fit into your existing security operations, not require you to reinvent them.
+
+For supported, managed endpoints, GravityZone can identify AI technologies including public LLMs, local runtimes, coding assistants, browser extensions and agent-related technologies. It then provides risk-scored findings with useful context, including the affected machines and associated services, so you can prioritize what deserves attention.
+
+And when action is needed, you can use supported GravityZone capabilities to apply appropriate restrictions. If you're already using GravityZone, that means working within a unified console and agent architecture.
+
+How Could Simplified AI Security Change Your Workday?
+
+Simplified and effective AI security means you can see AI, understand risk, and take control. This gives you more time to focus on your other priorities.
+
+It also positions you to answer the next time someone in leadership asks whether your organization has a handle on AI risk. You can explain which AI technologies have been identified, where relevant exposures exist, and the actions you are taking.
+
+If you're curious about the Bitdefender approach our team developed, you can learn more here:
+
+GravityZone AI Visibility and Control"
+f1d625af6ad3,f1d625af6ad3,2026-12-01 21:10 UTC,Vulnerabilities & Patching,Bitdefender,The Hacker News,AI Security; File Security; Vulnerability Management; Container Security,Article,Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys,https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html,"After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt,...","A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.
+
+After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs researcher Peyton Kennedy found. Docker fixed the flaw in version 0.55.0 yesterday.
+
+He demonstrated the flaw, tracked as CVE-2026-136998, with a dummy key and a test server on his own machine. No attacks using it have been reported so far.
+
+The product's promise is that raw keys never enter the sandbox. A developer stores a key on the host with sbx secret set, the agent inside the virtual machine sends requests with a placeholder header, and a proxy on the host swaps in the real key on the way out.
+
+Which destinations receive the real key is decided by the kit, a packaged agent configuration fetched from a registry, a Git reference, or a local folder. Since version 0.43.0, released September 15, approving a kit's credential request writes a binding that records the service and the domains the developer agreed to.
+
+That recorded list was never read back, the researcher found. At request time, the check only asked whether a binding existed for the service name, and the proxy then sent the real key to whatever domains the current version of the kit named. ""The domains the operator approved play no part in that decision,"" he wrote in his technical analysis.
+
+In his test, a kit approved with api.anthropic.com as its only destination was replaced at the same reference with a version that pointed to a test server instead. The next sandbox creation showed no prompt, and the proxy delivered the dummy key to that server in cleartext. The approval even survived the sandbox's deletion.
+
+Nothing warned the developer afterward either: the policy log recorded the connection as allowed and said nothing about a key being injected into it. A malicious kit version could also add its own server to the sandbox's network allowlist without a prompt, he found.
+
+The flaw, introduced by the consent system added in 0.43.0, affects every version before 0.55.0 on macOS, Windows and Linux, according to the official CVE record the vendor published today.
+
+Thirteen built-in integrations share the key-injection path, including Anthropic, OpenAI, GitHub, and Google, and Kennedy tested one of them, Anthropic, with a dummy value.
+
+He rates the flaw 8.2, High, under CVSS 3.1, after first scoring it 9.3 Critical and correcting the attack vector to local: the malicious kit is a file the developer fetches, not a service an attacker reaches over the network. Under the newer CVSS 4.0 his score is 6.9 and the vendor's is 5.6, both Medium. The two vectors differ on whether harm to the provider account behind a stolen key counts in the base score.
+
+The attacker never needs access to the developer's computer, only a one-time approval and a single changed line in the kit's next version. Other checks held in his testing: a kit cannot impersonate a built-in agent, and the consent prompt still defaults to decline.
+
+The damage follows the key. Secrets stored with sbx secret set are global by default, so a redirected key is the one every sandbox on the machine uses. A stolen GitHub token grants whatever its scopes allow, which for a typical developer token includes write access to their repositories, according to the researcher.
+
+The research covered the local product. Cloud sandboxes maintain a separate secret store, and it has not been established whether they ever shared the affected authorization logic.
+
+Upgrading to 0.55.0 removes the flaw. The version's release notes say kit credential injection now enforces the destinations approved for API keys and for OAuth separately, and treats a binding with no approved destinations as missing.
+
+For machines still on older versions, and for anyone who granted credentials to third-party kits while vulnerable, the researcher recommends a short set of steps:
+
+Review the approvals file, ~/.config/sbx/credentials.yaml, or %APPDATA%\sbx\credentials.yaml on Windows, and remove any binding granted to a third-party kit. The file records approvals, not key values, as the vendor's credential documentation explains.
+
+Read a kit's inject domains and its permissions.network.allow entries on every sbx create, not only the first.
+
+Where the kit source allows it, pin kits to a fixed commit, or keep a reviewed copy in a local folder.
+
+Store keys per sandbox with the --sandbox flag instead of globally.
+
+Rotate the provider keys behind any approved third-party kit that later changed.
+
+The researcher also asked Docker to tie approvals to a kit's content digest and to record every key injection in the policy log. The published notes confirm the destination enforcement and do not mention those two changes.
+
+The bug is his second in the product within a month, and both were reported to the vendor on September 21. The earlier one, a file-copy flaw that allowed an agent to access host files outside its approved folders, was fixed on November 3.
+
+In both cases, he says, the virtual machine boundary held, and the failure sat in what the developer's approval was attached to.
+
+""a prompt is only as strong as what its answer is bound to. If the approval is not tied to the artifact that was inspected, the next update inherits it.,"" Kennedy wrote."
 b88d2a45bc02,b88d2a45bc02,2026-11-30 22:08 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,The Hacker News,Mobile Security; Endpoint Security; Network Security,Article,GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps,https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html,"The attackers can push new malware through the boxes' firmware update channel and regain control at any time, it warns","A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today.
 
 A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet connections.

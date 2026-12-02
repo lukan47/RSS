@@ -1,14 +1,14 @@
 {
   "vendor": "Booz Allen Hamilton",
-  "generated": "2026-12-01 18:47 PHT",
-  "timestamp": "2026-12-01T10:51:11.862931+00:00",
-  "article_count": 22,
+  "generated": "2026-12-02 10:01 PHT",
+  "timestamp": "2026-12-02T02:07:05.337226+00:00",
+  "article_count": 21,
   "articles": [
     {
       "id": "389012a28e1f",
       "story": "389012a28e1f",
       "podcast": false,
-      "date": "2026-12-01T02:03:07+00:00",
+      "date": "2026-12-01T07:12:13+00:00",
       "category": "General Security News",
       "vendor": "Booz Allen Hamilton",
       "source": "Google News: Booz Allen Hamilton",
@@ -33,6 +33,22 @@
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "48eddb734997",
+      "story": "bdc70b7e32df",
+      "podcast": false,
+      "date": "2026-11-30T20:28:01+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
       ],
       "full_text": ""
     },
@@ -69,22 +85,6 @@
       "full_text": ""
     },
     {
-      "id": "4851a593c630",
-      "story": "4851a593c630",
-      "podcast": false,
-      "date": "2026-11-30T16:53:19+00:00",
-      "category": "General Security News",
-      "vendor": "Booz Allen Hamilton",
-      "source": "Google News: Booz Allen Hamilton",
-      "title": "Reuters survey finds cyber responders under strain, but AI\u2019s role remains unclear",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmlyQkpPdl9LS0xNTkI1UDVNUGYxbDdadFk1bFpaMHExS0ZhWU5FSklmbHZxMEZDV1NLd3JUbERUa1VwZVFBVmhybWROOGVMeGxJVS1NT251NUQ5Tjlza3hUMnctRzFqWkVfcVBNdGE3b21STnB5WjlzUS11aXJwTmFmZ1lxakJZamZNdXpveWZZVHJ2NHFPVWZfUzVnRHZnVVpCNjlOYjUzR0V2bXozd3g5Z3g?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "fb1743832be7",
       "story": "fb1743832be7",
       "podcast": false,
@@ -110,22 +110,6 @@
       "source": "Google News: Booz Allen Hamilton",
       "title": "Booz Allen Hamilton Holding (BAH) Q1 2027 Earnings Call Transcript",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BVEN1VkpfZUFRR3hIU3RrNS13YklHTXhDUW0xSzlPVWdIRDh2cmlpSXJuQXg3eW90UVVWaWF2VlpPN0c3NDVXaHJja0F0NmVZOUE1V3ZzcXdWcGljRjlMRWdZRXRYSUplSVlhMkJRdkVQTEk?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "743c9a6ac932",
-      "story": "743c9a6ac932",
-      "podcast": false,
-      "date": "2026-11-26T13:35:01+00:00",
-      "category": "General Security News",
-      "vendor": "Booz Allen Hamilton",
-      "source": "Google News: Booz Allen Hamilton",
-      "title": "Booz Allen Hamilton (BAH) Just Flashed Golden Cross Signal: Do You Buy?",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWhianhFUGctU2czTDMyNmdhNXBUMFpqdXM0UkhKblBYeTNwS2lRMEM0b085Zml2VFI5RHFXWFpac3VzOXFJOE5pUFpNczdOMEw4UEJBSFJ5Z3JHRURxemxhVEwxM0xQdm5yVE5tUmFONVlzUno4eXRPM3lTYkFyRVJUcHFZVlFrcHBORWMzcUZEOHlCeEtwOQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -184,7 +168,7 @@
       "id": "993e828110aa",
       "story": "993e828110aa",
       "podcast": false,
-      "date": "2026-11-21T05:14:00+00:00",
+      "date": "2026-11-20T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "Booz Allen Hamilton",
       "source": "Google News: Booz Allen Hamilton",
@@ -206,22 +190,6 @@
       "source": "Google News: Booz Allen Hamilton",
       "title": "Booz Allen Hamilton Holding (BAH) Could Be 8% Undervalued As AI Growth Story Builds",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzdKaEVneTJneDVCbDhBUG1NRmRTNE1scHhWVTA3OUFteVVmSXZacEVaVnpIdHdvSnJPUThvb1VnalhVWkh2dUZySUsyRmZXUDBaNDRrcFB2UHFMcnJONURNLUxteFQyeHRvY3pBQmtiNEowbkNjWGVmQlUyTVJncWc3Q0Vhck10M211NExUNGxLMWpWckxEdDJ5NTM?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "edb698103221",
-      "story": "dd1c85b38c59",
-      "podcast": false,
-      "date": "2026-11-20T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Booz Allen Hamilton",
-      "source": "Google News: Booz Allen Hamilton",
-      "title": "Who is Kirsten Davies, Trump\u2019s new cyber chief?",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObklGZTlzS182WTJFWWM0UmNRMUN1NDg4NnlZNGJJdXhOVE1HdGdra3lpQ2VaM2VOWmo0c19pUUtsZUcwSEU3eURVN3IySDlGLVVSay1fc3M4ckdsOVhSUG1hdmZxaERqY3VDTHVfbG4zekt6c3RmWnYyTDRrNF90Y0tDV1Zmc0ROMXN0QnRXRnB5Smp3d0M0WEN30gGfAUFVX3lxTE1udmM5c2NjbS1LZ3U1YWpVWWdDVmlBTk8tSHNlZ1ZKXzVPeEZ5czcyYWFybHhvMmRhaTFtWS1ZWmdBVndibjlkTDhEQUlPOERLSGM3RHhPc2IwMFBma3N0SXFEZWNUYXdxTWd0bGszRFpNdTdzekZWcGdtSlZ6bTVFUWxsWjVNdzNCWVBDOHZ3a2F4WkNPenpFLV9WaDJGTQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -321,6 +289,22 @@
       "context": "",
       "modules": [
         "Network Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "b952c6defcc4",
+      "story": "b952c6defcc4",
+      "podcast": false,
+      "date": "2026-11-04T08:00:00+00:00",
+      "category": "Policy, Legal & Compliance",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "Defense Tech Guidance Moves Higher With a Dec. 11 Funding Deadline Ahead",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMGdjQmtqRnV2MHpHc1BiQXpVSFlWbVlHZGpjeFBMLVpzMF9sV21YbGc3VEQyZHN0T2hmYnpTTF9KMFg3M0lCV2k4bjJSTWZWSXB3cnk2OGxfV0E1ZE1jS2FXYWsybjlGdE9SY3pDUEFXX2tpNWtOVkE5N1RqektrVXd5cDBiUGduMDNOY1BTZTRhN1ZQWWpyVVpoLUpUZDRMSlBiajhMRlNvem1MYjlGbmRMUFFkdm9XaVRSaVcxMXB3MDJlS216b2pqMkc?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
       ],
       "full_text": ""
     },

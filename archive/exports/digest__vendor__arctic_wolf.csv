@@ -1,4 +1,129 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ccaf74b5461d,ccaf74b5461d,2026-12-01 15:00 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Data Security Posture Management; Identity Security Posture Management,Article,"Meet the New Arctic Wolf Portal, Built for the AI Era",https://arcticwolf.com/resources/blog/meet-the-new-arctic-wolf-portal-built-for-the-ai-era/,Expanded Identity Threat Detection and Response (ITDR) Integrations Identity remains a primary attack path,"It’s never been harder to be a security practitioner. Organizations are being flooded with what feels like a tsunami of AI headlines and new risks while being asked to support their own organization’s safe use of AI. They must simultaneously protect their organization from AI, while also helping their organization leverage AI.
+
+The new Arctic Wolf® Portal helps them do both. It’s launching today, and it’s built to be fast and trustworthy. Alongside many usability and experience improvements, it introduces two marquee features we think customers will love. One helps you trust the AI working on your behalf. The other shows you the AI your employees already use.
+
+SwarmView gives Aurora MDR customers full transparency into the Aurora Agentic SOC so you can verify its work. Pick an investigation and see which AI agents weighed in and what each one concluded. You’ll also see how confident each agent was and when a human expert stepped in.
+
+Shadow AI Discovery (available in beta for Aurora MDR customers) finds the AI tools already in use across your organization. It builds that inventory from telemetry we already collect, so there’s nothing new to deploy. We rate each tool by the data exposure it creates and flag the ones you don’t manage.
+
+Beyond those two features, the whole portal has changed. We rebuilt it from the ground up for the AI era, so security teams have one place to access their Arctic Wolf solutions, see findings alongside investigations, and get fast answers to their questions.
+
+It all starts with a new home page that shows what needs attention at a glance. Findings and alerts sit in one connected view with risk insights and investigation details. Response actions and security data live there too. Teams spend less time jumping between tools and more time acting on what matters.
+
+The new home page of the Arctic Wolf Portal makes it even easier for customers to understand findings, explore investigations, and stay informed about their security posture.
+
+The home page is where most customers will start, but it’s only one part of the new Arctic Wolf Portal. We also added new ways to understand how the Aurora Agentic SOC works, see where AI is in use, and get answers quickly without digging through mountains of data. Here’s a closer look at some of the major new features.
+
+SwarmView™
+
+As more of the work inside the Aurora Agentic SOC runs through AI, customers want to understand how decisions are made. SwarmView gives Aurora Managed Detection and Response (MDR) customers a view into the Aurora Agentic SOC and the Swarm of Experts behind every decision. Customers can see which agents weighed in on an investigation, what each concluded, and how confident each was. They can also see when a human security expert stepped in to guide a decision, along with any agents that were skipped or failed and the reason why.
+
+With SwarmView, customers can validate what led to a finding and check the work for themselves. That gives security leaders a clear record they can stand behind and builds confidence in the decisions the Aurora Agentic SOC makes on their behalf.
+
+SwarmView shows which agents weighed in on an investigation, what each concluded, and when a human expert stepped in.
+
+Shadow AI Discovery™ (Beta)
+
+Employees are adopting AI tools faster than security teams can track them. Most organizations already have a position on AI use, but few can say which AI services are in use or what data is flowing into them. Each new AI tool, integration, and service also expands the attack surface that attackers can target.
+
+Shadow AI Discovery, now in beta for Aurora MDR customers, builds an inventory of the AI tools in use across an organization from telemetry we already collect, so customers don’t need to deploy new agents or sensors. It detects AI service activity across network, identity, and endpoint telemetry and rates each service by the data exposure it creates. Each service is labeled as managed or unknown, giving teams a clear checklist to review.
+
+Customers can run the Shadow AI Discovery report ad hoc, or on a schedule they set. Results and guidance can also be delivered by their Concierge Security Team through a Security In-Depth Posture Review (SPiDR) to help customers turn findings into policy. Over time, each report helps teams track adoption trends and confirm whether their AI policies are holding.
+
+Shadow AI Discovery labels each AI service as sanctioned or unknown and rates the data exposure it creates.
+
+Response Actions From the Investigation View
+
+Reviewing a finding and acting on it often happen in different places. Every switch between tools adds time while an attacker may still have access.
+
+Customers can now review recommended response actions and run approved ones directly from the investigation in the Arctic Wolf Portal. Each option, such as closing a user session, disabling an account, or resetting a password, is shown with its context and whether it can be reversed. Every action is recorded alongside investigation activity, so teams keep a clear audit trail.
+
+Review recommended response actions and run approved ones without leaving the investigation.
+
+Investigation Performance Metrics
+
+Knowing a finding was resolved is useful. Knowing how long it took, and where the time went, is what helps teams improve.
+
+The Your Agentic SOC view in the Arctic Wolf Portal shows Mean Time to Trusted Action (MTTA) and Mean Time to Resolve (MTTR), so customers can see how findings move from detection through resolution. It also tracks time to first customer response, and shows investigation and response activity over time. Together, these metrics give teams a clear measure of investigation outcomes and the effectiveness of their security operations.
+
+The Your Agentic SOC view tracks time to trusted action, customer response, and resolution.
+
+Natural Language Search in Data Explorer
+
+Answering security questions takes time when it requires knowing exactly where data lives and how to query it.
+
+Data Explorer now supports natural language search, translating plain-language questions into the right search criteria. Users can also build queries visually or write advanced queries with Aurora Query Language, which supports filtering, sorting, advanced operators, and regular expressions. New field guidance highlights the relevant fields for each log source, and AI-generated summaries and visualizations surface notable activity and trends in search results.
+
+These updates make security data accessible to users at every skill level of security expertise, so teams can spend less time searching and more time investigating what matters.
+
+Ask questions in plain language and get AI-generated summaries of what the data shows.
+
+New Aurora Security Assistant Skills
+
+Customers often move between separate dashboards, reports, and reviews to understand their environment, which takes time away from reducing risk.
+
+Aurora Security Assistant added seven new skills that give security teams fast, self-guided answers to more of their security operations questions. The new skills cover Security Journey guidance, Security Posture In-Depth Review (SPiDR) guidance, threat intelligence enrichment, critical vulnerabilities, patch status, asset risk, and conversation history.
+
+Customers can now ask a question in plain language and get the answer they need, such as why a patch failed or which assets still need to be scanned. Conversation history means they can also pick up a discussion where they left off.
+
+Aurora Security Assistant answers questions about patch status, asset risk, and more in plain language.
+
+Role-Based Access Control
+
+As more people across an organization use the Arctic Wolf Portal, admins need a simple way to control who can see and do what.
+
+Single tenant role-based access control lets admins create user groups, assign roles to users or groups, and build custom roles. A read-only audit log shows who changed access and when, and admins can ask Aurora Security Assistant who holds a role or why a user can’t see a feature.
+
+More Enhancements Across the Portfolio
+
+In addition to the launch of the new Arctic Wolf Portal, we’ve added a number of new features and capabilities across our portfolio this month. These updates help teams stay on top of their security from anywhere, approve response actions faster, and stop endpoint and identity attacks earlier in the attack chain.
+
+Aurora Adaptive Threat Protection
+
+Attackers increasingly use valid credentials, native admin tools, and AI-driven automation to blend in with normal activity. Some malware now calls out to large language models while it runs, so part of the attack never sits on disk where traditional tools look for it. Traditional endpoint tools were built to stop threats after they occur, which leaves a gap when an attack doesn’t look malicious until it’s too late. Ransomware remains a clear example, appearing in 44% of Aurora Incident Response cases.
+
+Recent incident data shows how quickly this is accelerating. October 2026 was the busiest month on record for our Aurora Incident Response team. Among organizations that weren’t Arctic Wolf customers, ransomware cases rose 77% and network intrusion incidents rose 96% compared with an average month.
+
+Aurora Adaptive Threat Protection is a new endpoint security solution that uses AI-powered, intent-based detection to identify and disrupt ransomware, credential theft, and other attacks earlier in the attack chain. It tracks the full history of endpoint activity, so it can recognize an attack that would otherwise look like a series of unrelated, legitimate actions.
+
+When it identifies malicious activity, Smart Rollback reverses the full attack chain and returns systems to their state before the attacker established persistence. Because it runs alongside a customer’s existing endpoint protection platform (EPP) and endpoint detection and response (EDR) tools, teams can add protection without replacing the tools they already rely on.
+
+This helps teams stop attacks sooner, return to normal operations faster, and spend less time on response and remediation. Aurora Adaptive Threat Protection is now generally available for Windows.
+
+The Attack Map shows the full chain of an attack once Aurora Adaptive Threat Protection identifies it.
+
+Arctic Wolf Mobile App
+
+Security work happens everywhere, and teams need key information and workflows when they’re away from their desks.
+
+The Arctic Wolf Mobile App is now available in English, French, and Japanese, giving global teams a consistent experience across regions. Users can take patch actions, check Cloud Scanner and Sensor information, and run Data Nexus lookups from a case. An all-new “More” tab brings Threat Bulletins, Reports, and Briefings together in one place.
+
+Aurora Vulnerability Management customers with the Resolve add-on can now take patch action on the go with the Arctic Wolf Mobile App.
+
+Active Response and Containment Approvals in Slack (Beta)
+
+The response actions now built into the Arctic Wolf Portal also reach teams where they already work.
+
+Containment Approvals in Slack, now in beta, sends containment requests from the Swarm of Experts to a direct Slack message. Teams can approve supported actions without waiting on a phone call, and every approval is recorded in the case audit trail.
+
+Teams can review and approve supported containment actions directly in Slack.
+
+Expanded Identity Threat Detection and Response (ITDR) Integrations
+
+Identity remains a primary attack path. Attackers don’t always break in. Sometimes they sign in with a hijacked session or misuse an administrator account, and their activity looks like a real employee’s. Many teams receive identity alerts but can’t watch them around the clock or connect them to activity elsewhere in their environment.
+
+Identity Threat Detection and Response (ITDR) is a capability of Aurora MDR that works with the identity tools customers already own. We ingest telemetry and detections from identity providers, privileged access management tools, and identity protection tools, including Okta, Microsoft Entra ID, Cisco Duo, PingOne, and JumpCloud. We then correlate that identity activity with endpoint, network, cloud, email, and application activity.
+
+The Aurora Agentic SOC investigates 24×7 with humans in the loop. With the customer’s permission, Active Response can disable accounts, end sessions, force password resets, and manage group membership on supported platforms. This quarter, we also added new Active Response actions for Idira (formerly CyberArk), including closing a user session and adding or removing a user from a role.
+
+Want to Go Deeper?
+
+To see how these updates work together in practice, watch the replay of our November What’s New, What’s Next webinar. It highlights several of these innovations and shows how security teams can apply them in their day-to-day operations.
+
+To stay informed of upcoming releases and updates, please subscribe to our newsletter through our online Resource Center. Customers can also stay informed via Arctic Circle, Arctic Wolf’s Customer Community, while partners have access to the Arctic Wolf Partner Portal.
+
+If you have questions about a specific product or service, or want to learn more, request a demo and we’ll walk you through it."
 aaa8518d87f6,5898ab80ebe4,2026-11-25 23:02 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Identity Security Posture Management; Data Security Posture Management; Endpoint Security,Article,Black Friday Cyber Threats — Part Two: Retailers,https://arcticwolf.com/resources/blog/black-friday-cyber-threats-part-two-retailers/,"In Part One of our Black Friday Cyber Threats blog series, we examined how Black Friday creates opportunities for attackers to target consumers through fraud, impersonation,...","In Part One of our Black Friday Cyber Threats blog series, we examined how Black Friday creates opportunities for attackers to target consumers through fraud, impersonation, credential theft, and malware. Retailers experience many of those same threats at scale, while also contending with bot activity, business-logic abuse, operational disruption, and growing questions around AI-driven commerce.
 
 The same conditions that make Cyber Week commercially successful, including intense demand, compressed decision-making, and massive volumes of online activity, also create opportunities for attackers to exploit both technical weaknesses and business processes at scale.

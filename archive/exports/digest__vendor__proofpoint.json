@@ -1,8 +1,8 @@
 {
   "vendor": "Proofpoint",
-  "generated": "2026-12-01 18:47 PHT",
-  "timestamp": "2026-12-01T10:51:12.146885+00:00",
-  "article_count": 6,
+  "generated": "2026-12-02 10:01 PHT",
+  "timestamp": "2026-12-02T02:07:05.649219+00:00",
+  "article_count": 5,
   "articles": [
     {
       "id": "2346b5eba781",
@@ -83,22 +83,6 @@
       "source": "Proofpoint Blog",
       "title": "French officials blame Iran for refrigerator hacks, vow retaliation",
       "link": "https://www.proofpoint.com/us/newsroom/news/french-officials-blame-iran-refrigerator-hacks-vow-retaliation",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "a11778c076b2",
-      "story": "a11778c076b2",
-      "podcast": false,
-      "date": "2026-11-01T20:41:01+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Proofpoint",
-      "source": "Proofpoint Blog",
-      "title": "Proofpoint CEO Sumit Dhawan Speaks to $6.3 Billion Varonis Systems Acquisition",
-      "link": "https://www.proofpoint.com/us/newsroom/news/proofpoint-ceo-sumit-dhawan-speaks-63-billion-varonis-systems-acquisition",
       "context": "",
       "modules": [
         "N/A"

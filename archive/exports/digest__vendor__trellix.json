@@ -1,8 +1,8 @@
 {
   "vendor": "Trellix",
-  "generated": "2026-12-01 18:47 PHT",
-  "timestamp": "2026-12-01T10:51:12.250215+00:00",
-  "article_count": 8,
+  "generated": "2026-12-02 10:01 PHT",
+  "timestamp": "2026-12-02T02:07:05.773813+00:00",
+  "article_count": 9,
   "articles": [
     {
       "id": "b73aa5652db6",
@@ -97,6 +97,22 @@
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "42cf8081a1f9",
+      "story": "42cf8081a1f9",
+      "podcast": false,
+      "date": "2026-11-04T13:15:01+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "The CyberThreat Report: November 2026",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLVpYUVFaMnpqTzlEVjU5U1pybFlOaUpZa1NUN1h6Q2l1Q2Fld0JrRTRKS1Z0MjFHVkpGR3RpQmxkRUFLcXV0RElEN0UwbmplTDFBMDJpamJKNkR1M0hvbnYtazZRdFpJNHJpNENjTXBCVGFRcGRPRVY5NzVtQkV5S1VpVWY?oc=5",
+      "context": "",
+      "modules": [
+        "Threat Intelligence"
       ],
       "full_text": ""
     },

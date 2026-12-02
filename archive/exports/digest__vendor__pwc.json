@@ -1,9 +1,57 @@
 {
   "vendor": "PwC",
-  "generated": "2026-12-01 18:47 PHT",
-  "timestamp": "2026-12-01T10:51:12.156163+00:00",
+  "generated": "2026-12-02 10:01 PHT",
+  "timestamp": "2026-12-02T02:07:05.661484+00:00",
   "article_count": 24,
   "articles": [
+    {
+      "id": "14354137d3fa",
+      "story": "14354137d3fa",
+      "podcast": false,
+      "date": "2026-12-02T00:35:29+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "India Inc cybersecurity budgets set to go up: PwC | Business Standard - newspaper",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnJDdzdiOHZfb1BfNzJXQ0tCbjZjQ293V3ZXOUU4YURzMnNqRUs2VlRXOWtKN0Nic0xoaVN2QjkyUFNLdWw4NHozVUFET254eFptdzgyWGJaR0dNV24wYUFZV2w3anlVQ0wxNHJOXzF6Z3hZeDNLTV9IMkdDU19zOGpYTFhNNEVXbUtMMFVObl8xQWtNQ2dnaW9VbXVOZlhyWEhOVDJkaUdLVXlm?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "a74f8ea36585",
+      "story": "a74f8ea36585",
+      "podcast": false,
+      "date": "2026-12-01T13:14:03+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "India's cyber budgets rise but AI security gaps persist: PwC",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVZEVnZ2ZFl3UjQ3ZHVJUE5ORjlyaVpHUkhQZXFzNzFlUmcySDd4QldQSWRpRWRSWUIwQ1JoTG16U19pZUd5cHdURWFSU3RKeS10ZTRBZlVfNVpIdnB4UHg3ck53VlB2dllFMnQxRi0xOG9oR0Y0RC16Y0p0SnBoV0xLamtxQWFHbldKeV9UTVFhUnM3M284b1Z1NlZmOGp2SDVYRjMtMUHSAagBQVVfeXFMTllWRFZ2dmRZd1I0N2R1SVBOTkY5cmlaR1JIUGVxczcxZVJnMkg3eEJXUElkaUVkUllCMENSaExtelNfaWVHeXB3VEVhUlN0SnktdGU0QWZVXzVaSHZweFB4N3JOd1ZQdnZZRTJ0MUYtMThvaEdGNEQtemNKdEpwaFdMS2prcUFhR25XSnlfVE1RYVJzNzNvOG9WdTZWZjhqdkg1WEYzLTFB?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "4df05af857d1",
+      "story": "4df05af857d1",
+      "podcast": false,
+      "date": "2026-12-01T12:26:24+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Indian enterprises expect cybersecurity budgets to rise in FY27: PwC report",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLUdIUkJoelg2TkFPbUY1ZnpacVFKQjM4WXU3X2hBMTRMSkY3UE0yazBOd1F2OWEzZUw2YS1pRnhhZGpvQmF4TTlFUVJ2Ul9ObTRydjctMTVvT3NMYTQzVHNfX1R2dkNnbmV0S25MZUh6c1lEUTBqVWdYaHh2RjNTR2Q2cFBrSno1SWtWZEdZUFNlSFoyOEdoeTk1VTgxTGZUMGtOZWp0cnhtcGdHZ244dkpFNGxlZkNHenl4SzJZRUYzb2E4ZllSTHpUZmJWa1lHd3F1VWxHVdIB3AFBVV95cUxNSXhVLS15d0dkZ2ljcWt5R2NjZmJXdXpvRUVnVkRxeFFma0hnb2pXVUFhWHBiaFBwMXU4cl91QWZxcmdBaDdoRksyNEVxWURwempMaWZmTVpUYjVtQkdQZWlyaElsdlBtQlpuY25KLUVNU1RFdklRVDhwXzUtcFZvb1lfTXBGMGMxSWw0bnRqOF9EdnVxRDJwcUJGVWRPRWpzT0t4OFVrTE5hd1JqdFNWVVVHNEU0Vmh6bVpNZFhnQ21fdU5UZlgtb1l3SFFaRnFWell5V0JkS0xvSzJk?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "f81e924c5ae2",
       "story": "f81e924c5ae2",
@@ -53,22 +101,6 @@
       "full_text": ""
     },
     {
-      "id": "a614674a6aac",
-      "story": "a614674a6aac",
-      "podcast": false,
-      "date": "2026-11-24T14:13:33+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Rethinking resilience in a dynamic digital world",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaG1tSlA4MU0tbmE4MXBQVDh5Y3hKWXlFSVhlZmpOcVhPQ0pfM05sNlNpM2hTWGMxZmo0Tk1wQzRFX25iVEtYbS1QcGZWdXVTOGtoSEY2RnlqZ0V5RjlWU2dkbmdUVmNfMUNxUmdFSmU0QkVrY19TMmtMcGd6dWp1RUNZSnA1VlJ1NkxyWksyajNaUW8?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "0aa87645d664",
       "story": "0aa87645d664",
       "podcast": false,
@@ -78,22 +110,6 @@
       "source": "Google News: PwC",
       "title": "Sixty percent Romanian organizations to increase their cybersecurity budget",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUDdkbFVENXdxSkROYkYwTS1Bek1rTWRPTFZHdEFsZGh2WVgwZzA2MWYyUEZjc3RUNGxYZWVSZ0RMZEd3YVNvaEI5dXB3VW9XVUhuSkRncVlMT2ttRmhYZHV1OG8yaG5tX2VDN3EzdGh5b1A1MGlkRXRSZUlzZXNOb1NubW9ObzBSdlZURktrUTNoOWFEVS1DRS1jZXTSAaIBQVVfeXFMTnVqWlEyWFNPYkFtODhMd1JDdFAxWUUxMkFpUkNIMkVvMmk5Y21LX21WS0lnS1BrSXFFeXAwOXJsS3V2UGxmY0pOcTh2dFNwc0NBajVKRzRydGNHdHMwNU5TSHp3Y2wtSnpoREEyQW5SbDhIMWtzam1LdGIxSk1nUUQtd2xyTi0wcW5SYTYyeTU2dmI5VjZuQi1Cbzd2Y21EMEVB?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "e9bd4f0eb3a2",
-      "story": "e9bd4f0eb3a2",
-      "podcast": false,
-      "date": "2026-11-19T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "PwC invests 100M+ to train 85,000 employees for AI",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXhoUS16N1FHWjdSdUd3N1hLdzgtS0hPWEZSSEpBc1Fqb0xRbW5FN3cxTFMybmUzZXF5WUtfa0p1bWhvQm9ieVI2QkhhbWQ0Mkx5N0JZcnNiU19Gb2NacWdPTWxpZERjNWVBbmZSSFF1a0IxX0xpQTJuV1RmVDJKZ0JvTjVfN0U0?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -133,15 +149,15 @@
       "full_text": ""
     },
     {
-      "id": "713ae81f9602",
-      "story": "713ae81f9602",
+      "id": "e9bd4f0eb3a2",
+      "story": "e9bd4f0eb3a2",
       "podcast": false,
       "date": "2026-11-19T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "PwC",
       "source": "Google News: PwC",
-      "title": "Middle East organisations ramp up cyber investment, but resilience gap persists, finds PwC Middle East",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRjlFSkEtTnFpV2hkNFFiaFlqSE84cHNkNWVDejRqQVpVdWhEWGZmemxnT0pBZlhKZkZNbkZ2UW5WWlkyOTdHZ3ZObjhwM0NIVEJ5UVhTR2I4Wk9Qb3owRDNSNlN5YkdVVXJLeVNYd0pRUFBLdlN4S2R6cENBWE4xek9RODd4b1pmRzh3LVNtZHhNMFBKVzFCTGgxUXc0VVNqUXlQeHlzanlBOGdZZjk4eU55RXdqanVYMUhHZUNYU1pfMUtvVzJ6ZmFFSjhkYmVvR0tDaTRwRWlTWWI2ci1iN3ZMNWhpcVdsN0owT1NGSllmLU5MT0hR?oc=5",
+      "title": "PwC invests 100M+ to train 85,000 employees for AI",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXhoUS16N1FHWjdSdUd3N1hLdzgtS0hPWEZSSEpBc1Fqb0xRbW5FN3cxTFMybmUzZXF5WUtfa0p1bWhvQm9ieVI2QkhhbWQ0Mkx5N0JZcnNiU19Gb2NacWdPTWxpZERjNWVBbmZSSFF1a0IxX0xpQTJuV1RmVDJKZ0JvTjVfN0U0?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -315,25 +331,9 @@
       "date": "2026-11-05T08:00:00+00:00",
       "category": "Product & Roadmap",
       "vendor": "PwC",
-      "source": "Google News: PwC",
+      "source": "Google News: Accenture",
       "title": "PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "6a4eb5cbae29",
-      "story": "6a4eb5cbae29",
-      "podcast": false,
-      "date": "2026-11-05T08:00:00+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "DHS to face aggressive investigations, oversight in next Congress",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWpacWlyQUx5dWpNekhJSTQwaGRjajVNa1d6TFFXT2wxWWlnMm5lVDBYRFNHSVVkSVlyaVhTekljWEItRll3SDdBNkh0dWZkUkdlSk5rX280V3dFVGZka3lETXRmdkFMTHNSQ0Q5bENQRFBDVEdieWlXdm5xZFN4QUVGc3JuaDdjY3BhWVFVTGxpNmxmSk5iaEZYX3FuRzhMNjdyMmhTLUYyLUo4cHhNeEgzRQ?oc=5",
       "context": "",
       "modules": [
         "N/A"

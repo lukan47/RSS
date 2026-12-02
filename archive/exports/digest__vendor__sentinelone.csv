@@ -1,4 +1,61 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+60befafff472,60befafff472,2026-12-02 01:37 UTC,General Security News,SentinelOne,CSO Online,Mobile Security; Identity Security Posture Management,Article,Google Authenticator outage is a stark reminder of the hazards of dependence on a single source,https://www.csoonline.com/article/4255423/google-authenticator-outage-is-a-stark-reminder-of-the-hazards-of-dependence-on-a-single-source.html,"“First, only iPhones on iOS 27 were affected","The Google Authenticator app went dark on Monday for some iOS users, a segment of whom were then unable to access critical applications.
+
+The Google statement on X merely said, “there was a bug in the latest update to the Google Authenticator app, v5.2.2, which affected a small set of iOS users, limited to iOS 27. We halted the rollout of the update for a few hours to fix the code and a fix is now rolling out in the App Store. Your Google Authenticator codes will be intact once you update to the new version, v5.2.3. We’re very sorry for the inconvenience.”
+
+Users experienced the bug’s impact for much of Monday after Google rolled out the buggy version of Authenticator. At 11:27 p.m. Eastern on Monday, Google posted on its X account that the Authenticator outage “should be fixed very soon.”
+
+At 1:38 p.m. Eastern on Tuesday, Kimberly Samba, the Google communications manager for security, emailed CSOonline saying, “it’s been fixed. Fully rolled out to everyone,” but she declined to specify when the fix was completed.
+
+Asked how many Apple users had been locked out due to the Authenticator outage, Samra would only say that it “was less than 1% of Authenticator users on iOS 27.” She did not respond to a request for further clarification on the numbers, and when asked directly, declined to provide the number of users impacted.
+
+“We don’t disclose specific user numbers and cannot comment on third-party information,” Samra said.
+
+‘Small’ is relative
+
+Frank Dickson, principal analyst at Dickson Research, said that three filters shrank the pool of those impacted.
+
+“First, only iPhones on iOS 27 were affected. Second, only people who installed 5.2.2 before Google halted the rollout were exposed, and Google had a fix rolling out by late Monday,” he pointed out. “Google’s word ‘rollout’ suggests a staged release. Apple’s phased release, when a developer turns it on, offers an update automatically to 1% of users on day one and 2% on day two, building to everyone over seven days. Anyone can still download an update manually, so eager updaters were likely first in line.”
+
+Brian Levine, a partner at consulting firm Control Risks, also noted that at Google’s scale, “small” is relative. “A small slice of a user base in the tens of millions can still fill a football stadium,” he said. “And the raw count matters less than who was in it. If even one of those users was a CFO trying to approve a wire or an incident responder trying to log into a console during an attack, that is a very big problem for that organization.”
+
+Issue is a single point of failure
+
+A wide range of companies use the name “authenticator” for their authentication apps, including Microsoft, LastPass, Yubico, Salesforce and Oracle, and the dependency issue has been the case for years, as illustrated by a long-term series of technical glitches in Microsoft Authenticator that ended, after eight years, in September 2024.
+
+Even though the Google Authenticator outage was short-lived, the cybersecurity and IT impacts are significant because the very nature of authenticator apps gives users few options when they crash. That is because once a site accepts an authenticator as part of its MFA, there is no easy reset. The user is typically locked out until that company’s helpdesk gets involved.
+
+Even then, it’s not one and done; if an enterprise user needs Google Authenticator to access a few dozen critical applications, that user needs to work with each app’s helpdesk, one at a time, to reset authentication settings should their primary authentication app go down.
+
+Dickson said, “the real issue is the single point of failure. One app on one phone can often stand between users and their email, their bank, and their employer’s systems. When that app will not open, the second factor stops being a lock and becomes a wall.”
+
+Part of the problem is the accelerating speed of app updates.
+
+“Glitches like this will become increasingly common,” he noted. “Today’s reality is that we often do not have time to fully test.”
+
+Levine added that the over-reliance on Authenticator apps “is a bigger deal than the bug itself.”
+
+“Authenticator apps have become the deadbolt on the front door of the enterprise, and most organizations never asked who holds the spare key. When the deadbolt jams, nobody cares that it was free,” he said. “A password reset takes five minutes. Getting back into an account after losing your second factor can take days of identity verification, help desk tickets, and lost productivity, and for an executive that can mean being locked out of email in the middle of a deal or a crisis.”
+
+He added: “Google fixed this one in hours, which is good. But it was a reminder that we have built a single point of failure into the very control meant to eliminate single points of failure.”
+
+Sanchit Vir Gogia, chief analyst at Greyhound Research, said CIO and CISO fears about allowing users to rely on a single consumer-grade authentication mechanism are warranted.
+
+“Security leaders have every reason to feel uneasy, because few of them chose this dependency,” Gogia said. “CISOs should find out before the end of December 2026 which staff hold workforce access behind a single consumer authenticator.”
+
+Gogia also said there were various indicators of the risks exposed by this outage.
+
+“The one public signal is a Google support thread that drew hundreds of complaints about the same crash, which proves real pain and measures very little,” Gogia said. “Security teams briefing their boards will find the word ‘small’ hard to defend. Google should publish the count, the window and the root cause before it ships the next version of the app.”
+
+No interoperability standard
+
+One approach that could negate some of the impact of the failure of any authenticator app would be if all of the authenticator vendors agreed to a standard import/export record format, such as the FIDO Alliance’s Credential Exchange Format. With such an agreement, users could export their access settings and could then upload them to another authenticator app if the one they used became unavailable. Thus far, however, vendors have failed to come together on a standard.
+
+For example, Samra said that Google “supports CXF for passwords and passkeys” but only via Google Password Manager.
+
+“Passkeys are technologically superior to shared secrets and we continue to recommend users move to phishing-resistant alternatives such as passkeys as soon as possible,” she said.
+
+In addition, to protect them from failures such as this week’s issues, analysts and consultants said that users must have backup plans, including the use of multiple redundant authentication apps that all deliver access to the same important applications. They also encourage the use of alternative mechanisms, such as FIDO2 hardware tokens or passkeys."
 075e21dc106b,075e21dc106b,2026-11-30 14:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelLabs,AI Security,Article,Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering,https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/,"Detection Opportunities BLA’s exhaustion traps only work if parsers accept them as real, so their structure stays fixed even when a user renames BLA’s labels","Executive Summary
 
 Tools built to defeat AI-assisted reverse engineering are now freely available. SentinelLABS analyzed BLA (Blind LLM Agents), an open-source obfuscator presented as intellectual-property protection.
@@ -361,7 +418,7 @@ Learn how the Delinea Platform reduces standing privilege and authorizes each pr
 Delinea Platform Powered by Delinea Iris AI
 
 Reduce risk across human and machine identities with intelligent, centralized authorization."
-18d211718ccb,18d211718ccb,2026-11-27 14:00 UTC,General Security News,SentinelOne,SentinelOne Blog,Identity Security Posture Management; Vulnerability Management; Mobile Security; Threat Intelligence,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 48 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-48-8,"The source that first flagged the event has said that the incident was strictly confined to unclassified environments, emphasizing that classified operations, analytical...","The Good | Police Disrupt Illegal Streaming Services & WhatsApp Patches Three Mobile Flaws
+18d211718ccb,18d211718ccb,2026-11-27 14:00 UTC,General Security News,SentinelOne,SentinelOne Blog,Identity Security Posture Management; Vulnerability Management; Mobile Security; Threat Intelligence,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 48 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-48-8/,"The source that first flagged the event has said that the incident was strictly confined to unclassified environments, emphasizing that classified operations, analytical...","The Good | Police Disrupt Illegal Streaming Services & WhatsApp Patches Three Mobile Flaws
 
 Law enforcement agencies from 11 nations partnered with Europol, INTERPOL, and others to disrupt 57 illegal IPTV streaming services this week. Across Europe, these syndicates operated 321 pirate websites drawing over 7.3 million visits annually. The effort was coordinated by Europol's Intellectual Property Crime Coordinated Coalition (IPC3), a multi-agency operation formed in 2016 to target criminal providers selling unauthorized access to premium broadcasts, films, and live sports.
 
@@ -1435,137 +1492,6 @@ About LABScon
 This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
 
 Keep up with all the latest on LABScon here."
-d9617e89d43f,d9617e89d43f,2026-11-18 13:15 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,KnowBe4 Blog,Email and Collaboration Security; Phishing Simulations,Article,"Black Friday Phishing Is Already Up 103%, and the Sale Hasn’t Started",https://blog.knowbe4.com/black-friday-phishing-surge-before-sale-starts,Scam detections in KnowBe4 Email & Collaboration Security were about four times higher in the first week of November than in the third week of October,"Lead Analysts: Prabhakaran R, Jeewan Singh Jalal
-
-You've been saving for that watch for months.
-
-Or perhaps you have your eyes on a long-sought-after bag you keep returning to online, or a gift for someone you want to surprise this year.
-
-An email arrives: ""[Black Friday Early Access] Luxury Products starting from $$$."" The brand looks familiar. The price is far lower than you have ever seen. And the email says you are among the first to know.
-
-Would you click?
-
-Most people would at least look, and that is what the sender is counting on. There is no attachment and no urgent warning, only a short pitch, a brand you trust and one click. Attackers do not need to break into anything. They only need you to want a deal.
-
-KnowBe4 Threat Lab researchers tracked this pattern from August to early November 2026. Read on for how fast it grew, which sectors received it, how one early access campaign works from email to checkout, and what to do before you click.
-
-Key Findings
-
-Volume climbed well before the sale. KnowBe4 Defend saw Black Friday scam detections build from the third week of October and rise 260% in the first week of November over the week before.
-
-The targets were not mainly retailers. Industrial and Infrastructure organizations made up the largest share (25%), followed by Public Sector, Education, and Nonprofit (21.2%). Retail and Consumer came third at 14.4%.
-
-Brand names did the work. The sender name showed a well-known luxury brand, while the email address belonged to an unrelated domain.
-
-Redirects hide the destination. The button passed victims through intermediate websites before landing on the fake store, which can help a message slip past email gateways.
-
-The store was built to look legitimate. It used steep discounts, authenticity and warranty claims, free worldwide shipping, a human verification Captcha, and payment through Paypal.
-
-The end goal was personal and payment data. Checkout pages collected personal information and payment details, which leads to financial loss.
-
-Why Are Attackers Starting Before the Sale Does?
-
-Few events draw as much shopper attention as Black Friday. You expect sale emails, you look for big discounts, and you are ready to buy fast. Attackers time their messages to that calendar and place them next to real offers in your inbox.
-
-The timing also helps them. Many real retailers now run ""early access"" events weeks before Black Friday, so an early access email feels normal even when no sale exists.
-
-How Fast Did Early Black Friday Scam Volume Grow?
-
-KnowBe4 Defend saw Black Friday scam detections rise 260% in the first week of November over the week before. Detections were a handful across August and September, began to build in the third week of October and reached their highest week so far in the first week of November, with the busiest days on the Tuesday and the Sunday of that week.
-
-Volume gives attackers extra cover. Scam emails arrive in the same flood as ordinary retailer marketing, with the same sale subject lines, the same brand names, and the same kind of offers. Little sets them apart at a glance, so a fake offer is easy to overlook.
-
-The PhishER Plus measure points the same way: Black Friday and holiday-sale emails were 103% higher in October than September and 165% higher in the first week of November. Against an August and September baseline, they ran about double across October and about eight times higher in the first week of November. Scam detections in KnowBe4 Email & Collaboration Security were about four times higher in the first week of November than in the third week of October.
-
-Which Sectors Received These Emails?
-
-These scams are not aimed at retailers alone. Industrial and Infrastructure organizations made up the largest share at 25%, followed by Public Sector, Education, and Nonprofit at 21.2%. Retail and Consumer organizations made up only 14.4%.
-
-The spread shows that a sale email does not need to match your job to reach you. People in factories, government offices, and schools shop online like everyone else, and many do it from work devices and work inboxes. A scam that lands there puts your employer at risk, not only your wallet.
-
-What Does an Early Access Lure Look Like?
-
-KnowBe4 Threat Lab is tracking a phishing campaign that sends ""early access"" emails pointing to fake luxury stores. Luxury goods were the dominant lure theme. Of the scam emails in the campaigns we reviewed, about 94% were luxury goods: watches made up 43%, bags and leather goods 28%, and Louis Vuitton handbags 23%. The campaign runs in three steps.
-
-1. The email
-
-The sender name shows a well-known brand, but the email address belongs to an unrelated domain. The message is short: a brand, an offer, and a button.
-
-Louis Vuitton was the only brand named in the subject lines. The other lures named no brand, only a product type such as luxury watches or leather bags.
-
-2. The redirect
-
-The button does not go straight to the store. It sends the victim through redirect links on other websites before the final page, which hides the destination from the reader and can help the message get past email gateways.
-
-3. The store and the checkout
-
-The final page is a polished online store. It lists unrealistic discounts and promises authenticity, warranties, and free worldwide shipping. At checkout it asks for personal information and payment details.
-
-Every step feels routine. By the end, the attackers hold your personal information and your payment details.
-
-How Does the Attack Unfold From Start to Finish?
-
-The diagram below puts the whole chain in one view. It begins with the surge in campaign emails, moves through a branded lure and an unrealistic offer, and ends in financial loss once a victim enters personal information and payment details at checkout.
-
-Why Do These Emails Work?
-
-They work because they speak to how people decide, not because they use advanced technology.
-
-A price that looks like a rare find. An unrealistic deal that makes the deal feel like luck.
-
-Fear of missing out. ""Early access"" pushes the reader to act before other shoppers do.
-
-Borrowed credibility. Well-known brand names and perfect impersonation make the store look real.
-
-Each detail seems small. Together, they make you less likely to stop and question the offer.
-
-What Should You Do Before You Click?
-
-You can break the chain at the lure, the offer, or the checkout page, before any money moves.
-
-Type the retailer's address yourself. Do not use the link in the email.
-
-Check the sender's address against the brand it claims to be. A familiar display name proves nothing.
-
-Treat a price far below normal as a warning, not a bargain.
-
-Do not treat a payment logo as proof. A PayPal logo on a page does not make the sale legitimate.
-
-Report the email to your security team and enter no details.
-
-Already shared your details? Call your bank or card issuer as soon as possible to block the card and dispute the transaction.
-
-What can security teams do?
-
-Run phishing simulations and training before peak shopping periods, using lures such as early access offers and deep discounts.
-
-Make reporting easy, and review reported messages quickly during the weeks before Black Friday, when volume is highest.
-
-Remind employees that these early sales scam emails reach work inboxes too, and that the same checks apply.
-
-Where Can KnowBe4 Help?
-
-This campaign relies on trust: a familiar brand, an ""early access"" offer and a short, clean pitch. That is the layer KnowBe4 Email & Collaboration Security is designed to secure.
-
-KnowBe4 Defend: Real-Time Behavioral AI
-
-In this campaign, the harmful step comes after the click, when redirect links carry the victim to a fake store. Defend does not wait for a payload to appear.
-
-Behavioral AI and natural language processing analyze inbound mail flow for the signals that give social engineering away: urgency, mismatched context, and a message that does not fit how the sender normally behaves. A well-known luxury brand name sent from an unrelated domain is one example.
-
-These checks do not depend on file signatures or known-bad domains.
-
-Context-Aware Warning Banners
-
-Defend adds a warning banner directly into the email, so the user sees the alert before deciding whether to act. In this campaign, that moment comes before the click on the offer and before the checkout page asks for personal information and payment details.
-
-PhishER Plus
-
-Effective security needs both automated detection and users who report what they see. PhishER Plus gives employees a simple way to flag suspicious email and gives security teams a central dashboard to triage reports. With capabilities such as Global Blocklist, Global PhishRIP and automated quarantine workflows, security operations can act quickly on user-reported risk.
-
-Security Awareness Training
-
-KnowBe4 Security Awareness Training provides regular simulated phishing and training modules that help users spot common red flags: unrealistically low prices, sender domains that do not match the brand, and suspicious links. Running these simulations before peak shopping periods prepares your workforce for offers like this one."
 d51e046d0278,d51e046d0278,2026-11-18 11:45 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Infosecurity Magazine,Data Security Posture Management; Email and Collaboration Security; Identity Security Posture Management; Threat Intelligence,Article,Russian Espionage Actor Star Blizzard Focuses on Cloud Identities for Mass Data Theft,https://www.infosecurity-magazine.com/news/russian-star-blizzard-cloud-data/,"The latest analysis, based on two recent intrusions at US-based organizations, provides new details into the group’s social engineering and post-compromise tradecraft, which...","New analysis from Google has revealed how Russian cyber-espionage group Star Blizzard is using sophisticated social engineering techniques and cloud account compromises to collect intelligence from targets across North America and Europe.
 
 The group, also known as Coldriver, Callisto, Cold Relic and Gossamer Bear, is known for its use of spearphishing techniques to steal credentials from high-value targets in sectors related to policy making and defense.
@@ -2708,59 +2634,6 @@ Shah's post does not say when the Australian findings were reported or whether t
 Shah's post also does not mention when the Australian findings were reported or whether they have been fixed. Neither post reports malicious use or says whether the researchers checked for it.
 
 Ping Identity was contacted for comment but did not respond by the time of publication."
-917776b199ad,917776b199ad,2026-11-09 00:00 UTC,General Security News,SentinelOne,Claude Blog,AI Security,Article,Claude can design electronic prototypes from start to finish,https://www.anthropic.com/research/claude-electronics-design,"You have to not only design and simulate a circuit board, but also reason about the board’s physical layout and how it will behave, model the mechanical components, and write...","A little over a year ago, we began testing how well Claude could design basic electronic circuits. We collaborated with Diode Computers,1 a company that designs and manufactures circuit boards, to train Claude on simple tasks—for example, on reading a chip’s datasheet and working out which parts a chip needs in order to run. The models we experimented with back then couldn’t reliably lay out a circuit board; they also struggled to design components that fit together. Now, Claude can both design and prototype electronic hardware from start to finish.
-
-Engineering an electronic device requires working through many complex steps and practical constraints. You have to not only design and simulate a circuit board, but also reason about the board’s physical layout and how it will behave, model the mechanical components, and write firmware—all while keeping track of which parts are readily available and what a factory is set up to build.
-
-To see how newer Claude models have improved in this area, we collaborated with Diode again, this time asking Claude Fable 5.2 to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. With minimal prompting, Claude was able to use geometric reasoning to lay out each circuit board, anticipate manufacturing constraints, and make sure its designs would work within them. It revised its own work, modeled its designs in computer-aided design (CAD) software, and, finally, directed human engineers to build prototypes that worked without any fixes to their circuitry.
-
-For each design, we began by giving Claude a simple prompt that outlined what kind of device to build and its main hardware requirements. The prompt for the speakerphone, for example, asked for “a puck that plugs into a computer over USB-C and includes microphones and a speaker, supporting Bluetooth with a PCB antenna.” Claude proceeded to write the device’s specifications, draw clean visual schematics, choose where to place the components on a printed circuit board (PCB), route the copper connections between them, design a 3D-printable enclosure, code the firmware, and prepare a parts list. Diode assembled the circuit boards and ran the firmware, under Claude’s direction. The final result was a prototype of a speakerphone that still works after weeks of use.
-
-Claude went through a similar process to build the voice-assistant hub and the virtual pet, and both are also still in good working order. Because the devices are early prototypes, we don’t yet know how they’ll hold up with continued use or whether they would pass commercial certifications.
-
-Reasoning through geometric problems
-
-The most substantial difference between Fable 5.2 and the models we used in our earlier tests was in how well Fable 5.2 reasoned through complex geometric problems, such as where to place components on a circuit board and how to route the copper connections between them.
-
-Earlier models had struggled to decide how to arrange basic components—placing supporting parts too far from the chips they served, for example, or orienting connectors incorrectly. Fable 5.2, by contrast, produced more compact, practical layouts. It routed the most important connections first: those that carry high-speed signals or high currents, or that are sensitive to noise. For example, for the voice-assistant hub, Claude started by routing the USB and Ethernet connections, which transmit signals along pairs of tracks—thin strips of copper on the board. It routed one pair of tracks at a time, keeping the two tracks in each pair the same length and correctly spaced. It also added tuning patterns—small zigzags that lengthen a track so that signals arrive at the same time—and arranged the parts of the power supply to make it more efficient.
-
-To demonstrate how much better Fable 5.2 is than earlier models at laying out circuit boards, we asked Diode to run PCB Gym—an internal benchmark that scores models based on how well they can place components and reroute connections on board designs whose layouts have been removed. Fable 5.2 scored 69% on the benchmark, compared with 25% for Fable 5 (Figure 2). It also performed better on BenchCAD 2.1, a public benchmark that tests whether models can rebuild 3D parts, assemblies, and circuit boards from engineering drawings and rendered images. Fable 5.2 scored 83.5%, nearly double the score of its predecessor, Claude Fable 5.1.
-
-Revising designs
-
-Earlier models rarely revised their own work when designing PCB layouts, even when it became clear that their placement choices would never let them finish routing the connections. Over the past year, Diode designed many boards with these models that were 95% complete but still unusable.
-
-When Claude noticed one of its designs wasn’t working, it would change course without being prompted to do so. For instance, when designing the speakerphone’s circuit board, which has four layers of copper, it reassigned signals to different pins on two of the chips. This allowed the tracks under the speakerphone’s touch-sensitive controls to stay on a single layer without crossing one another. Later, when the back of the board became too crowded, Claude swapped the signals on interchangeable pins and laid out a whole corner of the board again, rather than patching the problem with extra jumps between layers.
-
-And when placing tracks in its design file for the voice-assistant hub, Claude noticed that the copper connections were “getting too tangled to trace visually” and reasoned, “I should just rip these traces [tracks] and start fresh.” It proceeded to delete and reroute copper connections dozens of times until it found an arrangement that worked.
-
-Using software and documentation
-
-When a design decision for one of the devices depended on the details of a particular part, Claude often checked that part’s datasheet—a technical document published by the manufacturer. When asked whether the handheld pet would work without a battery, Claude read the charger’s datasheet and answered that it would run on USB power but predicted that the charging light would flicker, because the charger keeps recharging a small capacitor in the battery’s place.2
-
-To route the connections on the voice-assistant hub, Claude started with the design software Diode provided, which let it run the router (a tool for drawing tracks) built into KiCad, a widely used circuit board design program. KiCad’s router drew one track at a time between two points Claude chose. But the hub had long tracks running from a 100-pin connector, and Claude judged that routing these one by one would take too much step-by-step guidance.
-
-Instead, Claude wrote its own router: an algorithm that divides the board into a grid and searches it to find a clear path for each track. Within about half an hour, Claude had a router that could lay each long track in roughly a second. When Claude spotted an audio clock track running too close to the Ethernet tracks, it adjusted the router to leave more room around sensitive tracks.
-
-Keeping track of constraints and downstream effects
-
-Decisions made in one part of a design have downstream effects, which Claude kept track of. While designing each device’s enclosure, it wrote code to check that a 3D model of the circuit board would fit inside the enclosure without any components colliding. For example, it found that the speakerphone’s board couldn’t be lowered straight into the enclosure, because the mute switch would hit the back wall. Claude worked out that the board would fit if it was tilted by about 25 degrees during installation. It tested this in its 3D model and added the step to the assembly instructions.
-
-When designing the enclosure for the voice-assistant hub, Claude calculated that a 25 mm-long microphone port—the opening that lets sound reach the microphone—would resonate near 3.4 kHz. That is “right in the voice band,” it reasoned, “which is not ideal though still usable for voice assistant purposes. A better approach is a wedge-shaped enclosure that’s tall at the rear and steps down low at the front.” The wedge shape shortened the ports to about 10 mm, which raised the resonant frequency to about 8.9 kHz, at the very edge of the range used for speech. Claude also wrote firmware for the speakerphone that dims its ring of LED lights as the audio becomes louder, to keep the device under the electrical current limit Claude had designed into the board.
-
-Designing for real-world manufacturing
-
-In electronics design, engineers have to work within the constraints of the real world. That is, they have to make sure a factory can actually make the thing they want to build. They do this by running two kinds of checks: design-for-manufacturing (DFM) checks, which compare a circuit board’s geometry with the factory’s manufacturing limits, and sourcing checks, which confirm that their distributors have the parts in stock.
-
-Claude ran these checks itself and sorted the results into problems that needed fixing and flags it could ignore. Its checks for the voice-assistant hub flagged six slivers of solder mask (the protective coating on a circuit board) as too thin to manufacture. Claude fixed them by widening the openings in the solder mask, without moving any parts. The checks also flagged a connection between two grounds (shared return paths for electrical current) as an error, because the automated checker hadn’t recognized that the connection was deliberate. Claude correctly reasoned that it wouldn’t affect performance and ignored the flag.
-
-Diode manufactured all three boards directly from Claude’s design files, without any back-and-forth over adjustments. Factories and engineers often have to work through multiple rounds of manufacturing changes, and the Diode team told us they were surprised that they didn’t have to do this with Claude.
-
-Limitations and next steps
-
-All three of these devices are still prototypes: they haven’t been through electrical validation, antenna tuning, thermal testing, or certification, and they weren’t designed for mass production. Since Claude wasn’t connected to test equipment or to the machines that make and assemble circuit boards, engineers at Diode had to physically build and test the prototypes. Even so, over the past year, Claude has improved substantially at reasoning through decisions about component placement and routing, and it can now design electronics with minimal human guidance and help people build the prototypes. Other models are making progress here, too: OpenAI recently wrote about using its models to design a handheld device. Work like this could help engineers build and test new hardware designs faster.
-
-Next, we plan to investigate whether Claude can design denser, faster, and more complex boards, check them in simulation, and learn from measurements taken on the finished devices."
 fcf072f0b0bf,fcf072f0b0bf,2026-11-06 18:30 UTC,General Security News,SentinelOne,SentinelOne Blog,Endpoint Security; Identity Security Posture Management; Threat Intelligence; Email and Collaboration Security,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 45 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-45-8,"Once connected, attackers instructed victims to launch Quick Assist, a built-in Windows remote-help tool, and read back connection codes to grant full remote desktop control","The Good | Global Authorities Dismantle Investment Scams & VasyGrek Infrastructure, Indict University System Hackers
 
 Law enforcement in Europe, supported by Europol and Eurojust, arrested seven suspects and seized over 100 servers targeting a crime-as-a-service (CaaS) investment fraud infrastructure. Operating from Cyprus and Israel, an unnamed vendor supplied fraudulent trading websites to criminal call centers across Albania, Kosovo, North Macedonia, and more.

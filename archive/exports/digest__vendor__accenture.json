@@ -1,22 +1,55 @@
 {
   "vendor": "Accenture",
-  "generated": "2026-12-01 18:47 PHT",
-  "timestamp": "2026-12-01T10:51:11.828314+00:00",
-  "article_count": 15,
+  "generated": "2026-12-02 10:01 PHT",
+  "timestamp": "2026-12-02T02:07:05.292644+00:00",
+  "article_count": 16,
   "articles": [
     {
-      "id": "d11ad577881a",
-      "story": "7f253e3b6c09",
+      "id": "da463975307a",
+      "story": "da463975307a",
       "podcast": false,
-      "date": "2026-11-28T00:46:00+00:00",
-      "category": "General Security News",
+      "date": "2026-12-01T14:26:34+00:00",
+      "category": "Business & Industry News",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
-      "title": "Accenture vs. Intuit: Which Technology Stock Is a Better Buy for 2027?",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeFV2ZXhPVzNKMFlNQWpsamNETHdDM05tTUZfVk9xVUlEd3Y5N0g0czhnU19VRE1vMzNaTElwNzdhXzlLTkpZY1BETmpNLXZlZ1VrMEkxT0p6MWtnTGlHdkMweHJueW1BTnJOMTBrZlNFZGdYMDhaTFpTa0E0dUc2X1pRMzJ2Nlp3SlJYc1p5SWQ3RGtIVEpkaFBnaGF5SkRNbWRpbUZfZjlmZjJVaGMzT3dEdU42bGxXS2xLUA?oc=5",
+      "title": "iC Consult Appoints Carlo Gebhardt as CEO, Names New Board Leaders",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGZCYjZ6aHZ3VnZibzh1NWFvQzk5NGx5aklwYzY4MzgwYUZxdTVMM1Awb3g2azZGbzRjYktUcU92TS1aR3NQaVJSdjIxYVdiTERpMHFkcVJJV3hack95cXVycVVWOUxaSVBKU0JMRDNwSi1PRGFHT3JEMkxaRHp5dlpZYUg5Y2VHWWd5bWQ2M0NLS2pqaXBhWHZiOFBfLTlVR2pIQWtkQQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "a4385907df45",
+      "story": "a4385907df45",
+      "podcast": false,
+      "date": "2026-12-01T04:00:41+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture beats out four to win Pension Benefit Guaranty Corporation (PBGC) Statistical Sampling Services contract",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTjE5ampfdmlzYlJ6Ui1aMlNRa3JXTkVvRDRDYTFTSXZ2bmxWalFSWGl5NVhpeUNXeDlUalNjczZVaGwybXVzX3k4WmxUZmZvZW1RaXlQRDZEVUtieUlLaDBYcU1GeHhzcTdxd3ZzNnU3WHJtTjhsbjBlUUNzbzBzTUpjTjZEN21HSmVZSGNaaWF4ekpZNkpWeWVCUW50azZoVXF6d0U1RmJNUk1hVkFrUmZZUDVmQmF1ZjZFN1dvNEpmeU5zUk1rYXhtcklvZVdzdGFB?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "af42f1a9d94c",
+      "story": "8479958c6f98",
+      "podcast": false,
+      "date": "2026-11-26T11:35:25+00:00",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2l3ZXdBVnFzV0kxRFpPb0VfVHRzQmpZald5RGtpWGVmbTJld0dZSi03RG81bWhWTlR2eEhnZER2a1MwTFJFYmp6OTZZdVhSY2YyTVRtV3YwanNCTEkwcm5uYWVUZWtGRnEtTXl5TVZkNXdlcnNxWW9ZU1Y1a3JKNzZHTzF3ZTRuODRaTmZMSWliakdCcU5EVXZfNHpvdw?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security",
+        "Vulnerability Management"
       ],
       "full_text": ""
     },
@@ -69,47 +102,15 @@
       "full_text": ""
     },
     {
-      "id": "0fb924aa282e",
-      "story": "0fb924aa282e",
-      "podcast": false,
-      "date": "2026-11-23T15:49:32+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "4 companies outside security bought cybersecurity firms in 2026, ranked by deal size",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYldVWTdpWC1xWlc5MFJETUJpVFhtRnBKdHNOa1pnWF96aEw5d1VGUDBpLXNEUy1iN0hPczZhaU81YnVCUElfTDJyeUFQNFZWbXZkbS1DcmI5bko1SjNvYU5zb25fTGRYb2VabHhHTmx0bS10U0Y1N3ZjR1RYQWc?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "aebe97368f2e",
       "story": "aebe97368f2e",
       "podcast": false,
-      "date": "2026-11-21T17:14:41+00:00",
+      "date": "2026-11-21T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
       "title": "Six Things Every Exec Believes About Recovery, Until They\u2019re Wrong",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVpfMUJMVmUwMmZCRE9jbDJ4a2U2eEp0UjNUc3BsbllrZVR0YXk4OWprWFZsSWxnLVBMejJoYmRkVU94d0J3NkFESHVfWTVXcFdQWG9iM0FsTVhjMWREczdYdzdtTHhoM01OWjVWei1kY0FCSGtvWmk0TVlOajQ5aU5EbW9tLU9qSnl3NTFhOHBmY3IwaHhpU1Y1R0lUMURVV3hBbjVPRQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "826efed73862",
-      "story": "826efed73862",
-      "podcast": false,
-      "date": "2026-11-20T04:42:48+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture secures $10M IRS CADE2 Data & Platform Engineering (DPE) Database Support task",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVk2bUtIXzJrQVNLc3h5MkNuWURrOEZ6S2p4a0VNUnNXUllIemQ1cEQzNHhqR29FTWpTU3VCRy1HVDZJei1zMEFRN1JvSkVYTmxpaUNQelZ4WHh4bDl6cjlGUVV0U1dYWTNwOUtCRktGZmlxV0tzYzBFcW1RVUhxVWs3ZFJpdU41bGlPeS1YREFJY2laanZJUHNkQ1hkTExCTG1QcWpsSnNhSXRx?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -126,6 +127,22 @@
       "source": "Google News: Accenture",
       "title": "Josh Salmanson Named Accenture Federal Services Cyber Practice Lead",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYWxGN3RHa3BpOUZwSFlCVWQ5WUlJNk43alJEVzNEclRGVUd0blJvNGFuUHFkdkVCZDV1OTRIMy0zLV9vTlAtdVYwY3ctRlMtbTVHWTRZZmNWRzRDWm8yU2RxNG0yNTJLTktmdXlHMUh3YUdhQ2VCVHVRWkZ6UTJOZFBPamlockFKYTdERlZXRjRwQXg2NTVROG5ocTROZw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "826efed73862",
+      "story": "826efed73862",
+      "podcast": false,
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture secures $10M IRS CADE2 Data & Platform Engineering (DPE) Database Support task",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVk2bUtIXzJrQVNLc3h5MkNuWURrOEZ6S2p4a0VNUnNXUllIemQ1cEQzNHhqR29FTWpTU3VCRy1HVDZJei1zMEFRN1JvSkVYTmxpaUNQelZ4WHh4bDl6cjlGUVV0U1dYWTNwOUtCRktGZmlxV0tzYzBFcW1RVUhxVWs3ZFJpdU41bGlPeS1YREFJY2laanZJUHNkQ1hkTExCTG1QcWpsSnNhSXRx?oc=5",
       "context": "",
       "modules": [
         "N/A"

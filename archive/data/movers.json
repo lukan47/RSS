@@ -1,14 +1,14 @@
 [
  {
   "group": "1Password",
-  "current": 8,
-  "expected": 0.17,
-  "delta": 47.0,
-  "z": 13.24,
+  "current": 6,
+  "expected": 0.5,
+  "delta": 11.0,
+  "z": 6.16,
   "status": "Spike",
   "by": "vendor",
-  "from": "2026-11-25",
-  "anchor": "2026-12-01",
+  "from": "2026-11-26",
+  "anchor": "2026-12-02",
   "window": 7,
   "weeks": 8
  },
@@ -20,8 +20,8 @@
   "z": 2.86,
   "status": "Up",
   "by": "vendor",
-  "from": "2026-11-25",
-  "anchor": "2026-12-01",
+  "from": "2026-11-26",
+  "anchor": "2026-12-02",
   "window": 7,
   "weeks": 8
  }

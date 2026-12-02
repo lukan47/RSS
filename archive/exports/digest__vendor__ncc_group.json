@@ -1,8 +1,8 @@
 {
   "vendor": "NCC Group",
-  "generated": "2026-12-01 18:47 PHT",
-  "timestamp": "2026-12-01T10:51:12.120515+00:00",
-  "article_count": 9,
+  "generated": "2026-12-02 10:01 PHT",
+  "timestamp": "2026-12-02T02:07:05.612903+00:00",
+  "article_count": 12,
   "articles": [
     {
       "id": "469e99f37eb7",
@@ -30,6 +30,22 @@
       "source": "Google News: NCC Group",
       "title": "NCC Group Earns UK Cyber Adversary Simulation Assurance",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGtsY3lwMWs2OXo1WkdES3JWbUlHY21lVFJ3NE1UUmVndnBWa2RrOXNsajQ0UWJsMlNZN3FRSnJ6V0FiLVczOV9iN3dLQ0owZkVzS2YzVS1WcFVBLW9BQWE4NnFidUFwb0xRX3NYbEQxcG9sUmhmXzZ6OF9TU29DNEdEYnJJUjJmcHhkc3F0OTJieE1r?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "0efd57967557",
+      "story": "0efd57967557",
+      "podcast": false,
+      "date": "2026-11-20T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "NCC Group",
+      "source": "Google News: NCC Group",
+      "title": "UK MPs Warn Country Lags Behind Cyber Threats",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rc2tMcU5jcHkxTVl1cW1JSUpFTkxQekJnSVR3VTdCclItYVJjZTFudUJGSFhRb2hIMmM5STMza0w0ZUpoRzB5cGRSdGhDMTQwZ0FMSE1XalRUenRrWWlOWHlscw?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -85,6 +101,22 @@
       "full_text": ""
     },
     {
+      "id": "b4792970c9f0",
+      "story": "b4792970c9f0",
+      "podcast": false,
+      "date": "2026-11-16T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "NCC Group",
+      "source": "Google News: NCC Group",
+      "title": "From cybersecurity to governance, enterprises aren\u2019t dealing with AI risk",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjBCR1Z3d3hXMENlY19JNFlMYTNhQ2x4WjdSQ0UxWUNGdVpoRVdxOVUzU0t5ZlpfcGt5U2plNTA1bEI2MHJadzZsRGM0Qmo2ZE15TnJXbjZyQTA5MGVOeFpvQkZFZjZHT1dRaFFMRUlvRzZwTkFhNHNxWTZFcjVJSURhUEJsZWxvbjhnTVoyOWE5Y2VMaUl4NU5oMHI1a29rZkE?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "d9175c5c948a",
       "story": "91bdae3e8d68",
       "podcast": false,
@@ -114,6 +146,23 @@
       "modules": [
         "Endpoint Security",
         "Threat Intelligence"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "da3190ddabaa",
+      "story": "e8728b7865d7",
+      "podcast": false,
+      "date": "2026-11-11T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "NCC Group",
+      "source": "Google News: NCC Group",
+      "title": "Who Runs the Ransomware Group Qilin?",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xWGtiSm1lTklJMXNFdXl1ZGFnQjZfdTNPZ2FvU2M0NGprNkdtc01udmhlUDctTThCUkt2QkRCdjF1cWlBTWRXZDRlM0dDb3RqRndOZ21PQzRnblN2eEFqU1h1WHBiVllTVmtRampMNHJzMXdFbC15YnJISW8?oc=5",
+      "context": "",
+      "modules": [
+        "Threat Intelligence",
+        "Endpoint Security"
       ],
       "full_text": ""
     },

@@ -1,4 +1,33 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+83381b83939c,83381b83939c,2026-12-01 14:00 UTC,"Policy, Legal & Compliance",Fortinet,Fortinet Blog,Threat Intelligence,Article,Fortinet to Join INTERPOL General Assembly to Advance Cybercrime Disruption,https://feeds.fortinet.com/~/975275897/0/fortinet/blogs~Fortinet-to-Join-INTERPOL-General-Assembly-to-Advance-Cybercrime-Disruption,"Fortinet will bring experience from its ongoing research and operational partnerships, focusing on making collaboration a lasting capability as criminal methods continue to evolve","Fortinet will take part in the 94th INTERPOL General Assembly, to be held November 30–December 3, 2026, in Hong Kong, China. The gathering is INTERPOL's supreme governing body, bringing together delegations appointed by the governments of its 196 member countries. It provides a forum for member countries to determine the organization’s priorities, policies, and strategic direction. The INTERPOL General Assembly meets once a year, and the governing body considers all the major decisions affecting general policy, including the resources needed for international cooperation, working methods, and finances. These decisions are in the form of resolutions. This year’s agenda focuses on disrupting transnational organized crime, developing new policing capabilities, and tackling AI-enabled crime and terrorism.
+
+During the INTERPOL General Assembly, Derek Manky, chief security strategist and global VP of threat intelligence at FortiGuard Labs, will participate in a panel focused on combatting AI-enabled crime and terrorism, sharing industry perspectives on the importance of public-private cooperation in supporting INTERPOL’s efforts to disrupt transnational cybercrime.
+
+For Fortinet, these discussions build on ongoing collaboration with law enforcement and industry partners to turn threat intelligence into coordinated action against criminal networks.
+
+Confronting the Industrialization of Cybercrime
+
+Cybercrime operates through an interconnected economy of specialized services, shared infrastructure, and criminal networks that span jurisdictions. This structure enables attackers to reuse capabilities, expand their reach, and rebuild operations after disruption. AI further scales up criminal activity by automating tasks from reconnaissance and phishing to extortion and evasion, a trend highlighted in INTERPOL’s latest African Cyberthreat Assessment report.
+
+Organizations need effective security measures to detect and prevent these threats. A broader response must also address the infrastructure, services, and financial incentives that allow criminal operations to continue. This calls for cybersecurity researchers, law enforcement agencies, and other partners to share knowledge and coordinate action across borders.
+
+Derek’s participation will bring an operational perspective to the General Assembly, showing how critical public-private cooperation is helping law enforcement respond to a criminal economy that is becoming faster, more accessible, and increasingly automated.
+
+Building on Operational Cooperation
+
+Fortinet has partnered with INTERPOL since 2015 and became an official INTERPOL Gateway partner in 2018. Through FortiGuard Labs, we provide threat intelligence and technical analysis to help investigators understand malicious activity and the infrastructure behind it. Our participation in the World Economic Forum’s Cybercrime Atlas complements this work by supporting collaborative research into criminal networks and methods to disrupt them.
+
+These relationships have supported coordinated enforcement efforts, including Operation Serengeti. INTERPOL specifically identified Fortinet and the Cybercrime Atlas project, of which Fortinet is a founding partner, as key partners in Operation Serengeti III, which targeted cyber-enabled fraud, ransomware, business email compromise, online scams, and digital extortion.
+
+The practical value lies in combining technical insight with investigative capabilities and legal authority. Maintaining these connections gives partners a stronger basis for identifying criminal activity, advancing investigations, and disrupting the systems attackers rely on.
+
+Advancing the Next Phase of Collaboration
+
+This year’s General Assembly offers an opportunity to build on this work and strengthen the international cooperation needed to tackle industrialized cybercrime. Fortinet will bring experience from its ongoing research and operational partnerships, focusing on making collaboration a lasting capability as criminal methods continue to evolve.
+
+Following the assembly, we will share perspectives from the discussions and what the outcomes mean for the continued disruption of cybercrime.
+
+Learn more about Fortinet’s collaboration with INTERPOL and the Cybercrime Atlas."
 bc43f469279e,bc43f469279e,2026-12-01 10:00 UTC,General Security News,Fortinet,Fortinet Blog,AI Security; Network Security,Article,Real-Time AI Security Reasoning: How Fortinet Plans to Leverage NVIDIA Groq 3 LPX Across Inline Enforcement and SecOps,https://feeds.fortinet.com/~/975230558/0/fortinet/blogs~RealTime-AI-Security-Reasoning-How-Fortinet-Plans-to-Leverage-NVIDIA-Groq-LPX-Across-Inline-Enforcement-and-SecOps,"By planning for NVIDIA Groq 3 LPX integration across our inline enforcement and SecOps portfolios, Fortinet is building toward an architecture in which deterministic speed and...","Modern enterprise security faces a fundamental timing problem. Autonomous AI agents are beginning to chain multistep tasks—querying data stores, invoking external APIs, and delegating subtasks—in fractions of a second. At the same time, adversaries are automating reconnaissance and lateral movement, leaving security teams virtually no margin for lengthy investigation. Reviewing logs after an incident occurs is no longer viable: Inline controls must block risky behavior before malicious traffic enters a network or an agent executes a command, and SecOps platforms must correlate signals fast enough to stop breaches in progress.
 
 To address this, Fortinet plans to leverage NVIDIA Groq 3 LPX, powered by the NVIDIA Groq 3 LPU. By integrating deterministic, low-latency inference acceleration into our AI security and SecOps architectures, we see a clear path to running sophisticated analytical models inside the tight response windows enterprise networks require.
@@ -165,7 +194,7 @@ Resource
 Security talent and operating-model disruption
 
 AI is having a significant positive impact on code security and SOC automation, and it is absorbing a majority of Level 1 SOC and AppSec triage work, a great outcome because it frees up time for more valuable tasks. However, this raises a more concerning problem: Are we pulling the ladder up behind new resources? Junior SOC engineers will never get to cut their teeth on the basics, which is often where we build our skills. Developers are becoming dependent on AI detecting mistakes rather than proactively learning good practice and fixing themselves."
-b93b7302736b,b93b7302736b,2026-11-30 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Zero Trust Secure Access; Network Security; Cloud Risk Management,Article,Fortinet and AWS Simplify Secure Access with FortiSASE and Amazon VPC SSE connect,https://feeds.fortinet.com/~/974955752/0/fortinet/blogs~Fortinet-and-AWS-Simplify-Secure-Access-with-FortiSASE-and-Amazon-VPC-SSE-connect,"The integration connects FortiSASE with AWS Cloud WAN and AWS Transit Gateway, allowing organizations to build on their existing AWS network architecture","As workloads and applications span cloud and on-premises environments, securing access should stay simple. FortiSASE now integrates natively with Amazon VPC SSE connect, bringing cloud-delivered security directly into AWS networking workflows. Organizations can select FortiSASE in the AWS Network Manager console to simplify secure access for remote users and branch offices to private applications across AWS, on-premises data centers, and other clouds, including AI workloads.
+7f9205c274f4,7f9205c274f4,2026-11-30 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Zero Trust Secure Access; Network Security; Cloud Risk Management,Article,Fortinet and AWS Simplify Secure Access with FortiSASE and Amazon VPC SSE Connect,https://feeds.fortinet.com/~/974955752/0/fortinet/blogs~Fortinet-and-AWS-Simplify-Secure-Access-with-FortiSASE-and-Amazon-VPC-SSE-Connect,"The integration connects FortiSASE with AWS Cloud WAN and AWS Transit Gateway, allowing organizations to build on their existing AWS network architecture","As workloads and applications span cloud and on-premises environments, securing access should stay simple. FortiSASE now integrates natively with Amazon VPC SSE connect, bringing cloud-delivered security directly into AWS networking workflows. Organizations can select FortiSASE in the AWS Network Manager console to simplify secure access for remote users and branch offices to private applications across AWS, on-premises data centers, and other clouds, including AI workloads.
 
 The integration connects FortiSASE with AWS Cloud WAN and AWS Transit Gateway, allowing organizations to build on their existing AWS network architecture. It reduces the need to deploy and maintain separate virtual connectors or manually configure IPsec tunnels to connect FortiSASE and AWS.
 
@@ -350,45 +379,6 @@ Gartner, Magic Quadrant for Security Information and Event Management, Eric Ahlm
 Gartner, Magic Quadrant and Peer Insights are trademarks of Gartner, Inc. and/or its affiliates. Gartner Peer Insights content consists of the opinions of individual end users based on their own experiences, and should not be construed as statements of fact, nor do they represent the views of Gartner or its affiliates. Gartner does not endorse any vendor, product or service depicted in this content nor makes any warranties, expressed or implied, with respect to this content, about its accuracy or completeness, including any warranties of merchantability or fitness for a particular purpose.
 
 This graphic was published by Gartner, Inc. as part of a larger research document and should be evaluated in the context of the entire document. The Gartner document is available upon request from Fortinet."
-1078ce59de2e,1078ce59de2e,2026-11-18 14:00 UTC,General Security News,Fortinet,Fortinet Blog,AI Security,Article,Issues Shaping Cybersecurity in 2027: Predictions from FortiGuard Labs,https://feeds.fortinet.com/~/973288229/0/fortinet/blogs~Issues-Shaping-Cybersecurity-in-Predictions-from-FortiGuard-Labs,"Our 2027 outlook builds on that foundation, comparing last year’s predictions with observed threat activity and exploring how emerging developments could shift attackers’...","Security leaders preparing for 2027 need to understand how delegated access and authority shape their exposure so they can identify where stronger controls and investment are needed. As organizations integrate AI more deeply into their operations, they grant agents access to critical resources such as email, internal documents, and business applications. Some of these agents also have authority to update records, send information, or initiate transactions. While these capabilities can improve productivity, an attacker who hijacks an agent can also exploit its legitimate permissions to steal data or manipulate business processes.
-
-Our new FortiGuard Labs report, Cybersecurity Predictions for 2027: Emerging Threats and Evolving Defensive Priorities, examines these developments and what they mean in the year ahead. It explores how attackers will exploit increasingly capable AI systems, how criminal services will evolve, and how organizations can prepare now.
-
-We also revisit our 2026 predictions to evaluate how events have unfolded and which trends are still emerging. By distinguishing between capabilities being demonstrated in research settings and those deployed in live criminal operations, this analysis helps security leaders understand how threats are evolving and where to best focus their defenses.
-
-Building on the Industrialization of Cybercrime
-
-Our 2026 predictions report examined the industrialization of cybercrime and the accelerating attack lifecycle. We anticipated that greater automation and specialization would help criminals expand their capabilities and operate more efficiently, and developments observed in 2026 support that assessment. These themes are even more relevant today as AI becomes increasingly embedded in business operations and criminal workflows.
-
-Our 2027 outlook builds on that foundation, comparing last year’s predictions with observed threat activity and exploring how emerging developments could shift attackers’ targets, the tools and services they acquire, and how organizations must begin preparing now. This includes examining how criminals will combine stolen access, specialized AI services, and more adaptive attack methods to expand their operations. For defenders, these developments call for closer scrutiny of the authority granted to automated systems, along with practical testing of their ability to detect misuse, disrupt compromised workflows, and revoke access.
-
-A Growing Contest Over Trusted Access
-
-When organizations authorize AI agents to retrieve information, use applications, and perform tasks, they also grant them access that attackers may seek to exploit. As a result, an agent can become a valuable target even without a conventional software vulnerability. The consequences depend on what the agent can access, what actions it can take, and whether it remains aligned with its assigned task.
-
-These relationships extend security responsibilities beyond identity verification. Organizations need to understand how authority flows between users, agents, and connected services, and how to detect and interrupt compromised workflows. The information, integrations, and persistent context AI systems rely on add further considerations for securing access.
-
-The Economics Behind Emerging AI Threats
-
-Criminal adoption of AI will depend in part on whether tools and services produce useful results at an attractive cost. Access to AI resources has value, as does the ability to package models, tools, and supporting services into capabilities that other operators can purchase. Greater specialization could help participants obtain resources, adapt capabilities, and support their “customers” without building every component from scratch.
-
-These commercial incentives could shape the next phase of AI-enabled cybercrime, but advertised capabilities don’t always translate into reliable services. Defenders need to distinguish between offerings that could significantly expand criminal capacity and those that still face substantial practical barriers. Our predictions examine how this market is likely to evolve and what would make its services useful to criminal operators.
-
-Speed and Adaptability Require Closer Examination
-
-AI-assisted analysis and automation will further reduce the time defenders have to assess vulnerability disclosures and protect exposed systems. Attackers will be able to coordinate more of the process of identifying targets, adapting available tools, and testing an approach. Emerging research also points to systems that can evaluate results and adjust their actions after an unsuccessful attempt.
-
-Progress on individual tasks does not yet establish that a fully autonomous attack can operate reliably in unfamiliar environments. Practical feasibility depends on model capability, computing resources, access, and operational constraints. Our predictions consider these factors together, distinguishing developments organizations should prepare for in 2027 from possibilities that may take longer to mature.
-
-Connecting the Outlook to Defensive Action
-
-In 2027, organizations must retain control over delegated authority while improving their ability to turn threat intelligence into timely protection. This requires understanding their actual exposure, assigning clear responsibility for decisions, and testing the effectiveness of protective actions. As security teams automate more analysis and response, they also need confidence that the information their systems examine won’t misdirect their actions.
-
-These priorities also extend to the broader security community. Criminal operations rely on infrastructure, service providers, financial relationships, and recruitment. Sustained cooperation can help defenders address these dependencies and make it harder for operators to recover from disruption. Prevention and early intervention can also reduce recruitment, helping limit criminal networks’ ability to replenish their capabilities.
-
-The 2027 cybersecurity predictions report brings these considerations together to guide security planning and investment. It evaluates emerging threats, shares the evidence supporting our forecasts, and identifies the defensive actions organizations should prioritize.
-
-Read the Cybersecurity Predictions for 2027: Emerging Threats and Evolving Defensive Priorities report from FortiGuard Labs to explore the full predictions and recommended actions for the year ahead."
 ab9168474979,ab9168474979,2026-11-18 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Network Security; AI Security; Server & Workload Protection; Data Security Posture Management,Article,Fortinet Brings Network Security to Microsoft Sovereign Private Cloud on Azure Local,https://feeds.fortinet.com/~/973288235/0/fortinet/blogs~Fortinet-Brings-Network-Security-to-Microsoft-Sovereign-Private-Cloud-on-Azure-Local,Potential Future Tenant Isolation Microsoft has announced multitenancy as a future Azure Local capability,"At Microsoft Ignite 2026 in San Francisco, Fortinet will discuss integrating FortiGate VM with Microsoft Azure Local. Even when an AI application runs locally, it can still query sensitive records, communicate with other workloads, and send requests to external services. With FortiGate VM validated for Azure Local, security teams can inspect traffic between workloads and set rules governing which connections can cross network boundaries. Organizations in highly regulated industries, the public sector, and critical infrastructure can deploy Fortinet’s network security capabilities alongside their sensitive workloads in sovereign private cloud environments.
 
 Why Sovereignty Matters in the Era of Agentic AI
@@ -432,6 +422,45 @@ Operational independence means critical systems can keep running during disconne
 FortiGuard Labs conducts research worldwide, and organizations can deliver critical FortiGuard Security Services across their own networks. FortiManager can serve as a local FortiGuard server, providing antivirus and intrusion prevention system (IPS) updates, along with web and email filtering ratings and lookups. This gives managed FortiGate devices a local source for services backed by global threat research.
 
 In fully air-gapped environments, administrators can manually import supported update packages. Where connectivity is permitted, FortiManager can synchronize those updates with the FortiGuard Distribution Network."
+1078ce59de2e,1078ce59de2e,2026-11-18 14:00 UTC,General Security News,Fortinet,Fortinet Blog,AI Security,Article,Issues Shaping Cybersecurity in 2027: Predictions from FortiGuard Labs,https://feeds.fortinet.com/~/973288229/0/fortinet/blogs~Issues-Shaping-Cybersecurity-in-Predictions-from-FortiGuard-Labs,"Our 2027 outlook builds on that foundation, comparing last year’s predictions with observed threat activity and exploring how emerging developments could shift attackers’...","Security leaders preparing for 2027 need to understand how delegated access and authority shape their exposure so they can identify where stronger controls and investment are needed. As organizations integrate AI more deeply into their operations, they grant agents access to critical resources such as email, internal documents, and business applications. Some of these agents also have authority to update records, send information, or initiate transactions. While these capabilities can improve productivity, an attacker who hijacks an agent can also exploit its legitimate permissions to steal data or manipulate business processes.
+
+Our new FortiGuard Labs report, Cybersecurity Predictions for 2027: Emerging Threats and Evolving Defensive Priorities, examines these developments and what they mean in the year ahead. It explores how attackers will exploit increasingly capable AI systems, how criminal services will evolve, and how organizations can prepare now.
+
+We also revisit our 2026 predictions to evaluate how events have unfolded and which trends are still emerging. By distinguishing between capabilities being demonstrated in research settings and those deployed in live criminal operations, this analysis helps security leaders understand how threats are evolving and where to best focus their defenses.
+
+Building on the Industrialization of Cybercrime
+
+Our 2026 predictions report examined the industrialization of cybercrime and the accelerating attack lifecycle. We anticipated that greater automation and specialization would help criminals expand their capabilities and operate more efficiently, and developments observed in 2026 support that assessment. These themes are even more relevant today as AI becomes increasingly embedded in business operations and criminal workflows.
+
+Our 2027 outlook builds on that foundation, comparing last year’s predictions with observed threat activity and exploring how emerging developments could shift attackers’ targets, the tools and services they acquire, and how organizations must begin preparing now. This includes examining how criminals will combine stolen access, specialized AI services, and more adaptive attack methods to expand their operations. For defenders, these developments call for closer scrutiny of the authority granted to automated systems, along with practical testing of their ability to detect misuse, disrupt compromised workflows, and revoke access.
+
+A Growing Contest Over Trusted Access
+
+When organizations authorize AI agents to retrieve information, use applications, and perform tasks, they also grant them access that attackers may seek to exploit. As a result, an agent can become a valuable target even without a conventional software vulnerability. The consequences depend on what the agent can access, what actions it can take, and whether it remains aligned with its assigned task.
+
+These relationships extend security responsibilities beyond identity verification. Organizations need to understand how authority flows between users, agents, and connected services, and how to detect and interrupt compromised workflows. The information, integrations, and persistent context AI systems rely on add further considerations for securing access.
+
+The Economics Behind Emerging AI Threats
+
+Criminal adoption of AI will depend in part on whether tools and services produce useful results at an attractive cost. Access to AI resources has value, as does the ability to package models, tools, and supporting services into capabilities that other operators can purchase. Greater specialization could help participants obtain resources, adapt capabilities, and support their “customers” without building every component from scratch.
+
+These commercial incentives could shape the next phase of AI-enabled cybercrime, but advertised capabilities don’t always translate into reliable services. Defenders need to distinguish between offerings that could significantly expand criminal capacity and those that still face substantial practical barriers. Our predictions examine how this market is likely to evolve and what would make its services useful to criminal operators.
+
+Speed and Adaptability Require Closer Examination
+
+AI-assisted analysis and automation will further reduce the time defenders have to assess vulnerability disclosures and protect exposed systems. Attackers will be able to coordinate more of the process of identifying targets, adapting available tools, and testing an approach. Emerging research also points to systems that can evaluate results and adjust their actions after an unsuccessful attempt.
+
+Progress on individual tasks does not yet establish that a fully autonomous attack can operate reliably in unfamiliar environments. Practical feasibility depends on model capability, computing resources, access, and operational constraints. Our predictions consider these factors together, distinguishing developments organizations should prepare for in 2027 from possibilities that may take longer to mature.
+
+Connecting the Outlook to Defensive Action
+
+In 2027, organizations must retain control over delegated authority while improving their ability to turn threat intelligence into timely protection. This requires understanding their actual exposure, assigning clear responsibility for decisions, and testing the effectiveness of protective actions. As security teams automate more analysis and response, they also need confidence that the information their systems examine won’t misdirect their actions.
+
+These priorities also extend to the broader security community. Criminal operations rely on infrastructure, service providers, financial relationships, and recruitment. Sustained cooperation can help defenders address these dependencies and make it harder for operators to recover from disruption. Prevention and early intervention can also reduce recruitment, helping limit criminal networks’ ability to replenish their capabilities.
+
+The 2027 cybersecurity predictions report brings these considerations together to guide security planning and investment. It evaluates emerging threats, shares the evidence supporting our forecasts, and identifies the defensive actions organizations should prioritize.
+
+Read the Cybersecurity Predictions for 2027: Emerging Threats and Evolving Defensive Priorities report from FortiGuard Labs to explore the full predictions and recommended actions for the year ahead."
 0398342ff4a5,0398342ff4a5,2026-11-16 16:00 UTC,General Security News,Fortinet,Fortinet Blog,Network Security,Article,Training Cybersecurity Students in Real-World Environments,https://feeds.fortinet.com/~/973076492/0/fortinet/blogs~Training-Cybersecurity-Students-in-RealWorld-Environments,"Over three years, students progress from foundational concepts to enterprise technologies, hands-on labs, certifications, and increasingly complex projects that mirror the...","When students begin a career in cybersecurity, they quickly discover that security rarely exists in isolation. Networks, cloud services, remote access, monitoring, troubleshooting, and business continuity all intersect, and practitioners need to understand how those pieces work together.
 
 That reality shapes how GIBZ Academy, a Fortinet Academic Partner in Switzerland, approaches cybersecurity education. Over three years, students progress from foundational concepts to enterprise technologies, hands-on labs, certifications, and increasingly complex projects that mirror the environments they will encounter in the workplace.
@@ -515,157 +544,6 @@ GIBZ offers one example of what that approach can look like. By integrating cybe
 For many students, their first meaningful encounter with cybersecurity need not wait until after graduation. At GIBZ, it is already part of the classroom experience.
 
 Learn more about the Fortinet Academic Partner Program and how academic institutions are preparing the next generation of cybersecurity professionals. Find an Authorized Academic Partner."
-3e4ac69c82a1,3e4ac69c82a1,2026-11-12 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security,Article,T-SQL Being Abused to Deliver Malware on Compromised MS SQL Servers,https://feeds.fortinet.com/~/972883538/0/fortinet/blogs~TSQL-Being-Abused-to-Deliver-Malware-on-Compromised-MS-SQL-Servers,"We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help...","Conclusion
-
-This analysis examined a campaign that abuses exposed Microsoft SQL Server instances to deliver additional malware. The payload, a UPX-packed Go binary that uses the Naabu scanner, retrieves a target IP range from its C2 server, probes TCP port 1433 to identify reachable servers, and records each successful response in Result.txt.
-
-The downloaded go.vbs starts go.bat, which launches dwm.exe to brute-force MSSQL logins using a predefined list of users and passwords. It then executes the T-SQL commands in 2018.sql on each compromised server. Those commands enable xp_cmdshell and download or extract a loader into C:\Users\Public. The loader, in turn, pulls additional malicious executables from an FTP server.
-
-During my analysis, malware samples were downloaded: “MicrosoftEdgeUpdate.exe” is an XMRig miner that uses the compromised server's CPU to mine Monero; “winlogon.exe” is a Gh0st RAT that provides keylogging, screen capture, file management, a remote shell, and more than 30 control commands for remotely controlling the compromised MS SQL servers.
-
-Fortinet Protections
-
-Fortinet customers are already protected from this campaign with FortiGuard’s IPS, Web Filtering, and AntiVirus services as follows:
-
-The domains and URLs associated with this campaign are rated as Malicious Websites by the FortiGuard Web Filtering service.
-
-FortiGuard Antivirus detects the malicious files described in this report with the following AV signatures:
-
-W64/MSSQLBruteforcer.F62C!tr W64/Agent.DRN!tr W32/Agent.DAV!tr VBS/Agent.PPWT!tr MSIL/Agent.AFL!tr …
-
-FortiGuard IPS signature MS.SQL.Server.Brute.Force.Login detects brute force attacks against Microsoft SQL Server.
-
-FortiGates detect port scan by enabling tcp_port_scan in the DoS policy.
-
-Fortinet FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service, and each solution includes the FortiGuard AntiVirus engine. As a result, customers using these products already have up-to-date protections.
-
-To stay informed of new and emerging threats, sign up to receive future alerts.
-
-We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help end users identify and protect themselves against phishing attacks.
-
-The FortiPhish Phishing Simulation Service, together with Fortinet’s Security Awareness and Training Service, uses real-world phishing scenarios to train and test employees against common social engineering tactics. By improving users’ ability to recognize and respond to suspicious content—especially during high-risk periods of distraction or urgency—these services help reduce the risk of successful phishing and malware attacks.
-
-If you believe this or any other cybersecurity threat has impacted your organization, please contact our Global FortiGuard Incident Response Team.
-
-MITRE ATT&CK Techniques
-
-Technique ID
-
-Technique Name
-
-T1046
-
-Network Service Discovery
-
-T1110.001
-
-Brute Force: Password Guessing
-
-T1505.001
-
-Server Software Component: SQL Stored Procedures
-
-T1059.003
-
-Command and Scripting Interpreter: Windows Command Shell
-
-T1059.005
-
-Command and Scripting Interpreter: Visual Basic
-
-T1105
-
-Ingress Tool Transfer
-
-T1071.001
-
-Application Layer Protocol: Web Protocols
-
-T1071.002
-
-Application Layer Protocol: File Transfer Protocols
-
-T1095
-
-Non-Application Layer Protocol
-
-T1053.005
-
-Scheduled Task/Job: Scheduled Task
-
-T1543.003
-
-Create or Modify System Process: Windows Service
-
-T1547.001
-
-Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder
-
-T1036.005
-
-Masquerading: Match Legitimate Name or Location
-
-T1027.002
-
-Obfuscated Files or Information: Software Packing
-
-T1496
-
-Resource Hijacking
-
-T1562.002
-
-Impair Defenses: Disable Windows Event Logging
-
-T1057
-
-Process Discovery
-
-T1082
-
-System Information Discovery
-
-T1012
-
-Query Registry
-
-T1112
-
-Modify Registry
-
-IOCs
-
-Domains:
-
-site.vietnam852[.]com:88 ftp.vietnam852[.]com:88 server.vietnam852[.]com:8000 www.swordaa[.]com:8000 site.hfgjjkrewjk[.]com site.jiancai008[.]com
-
-Relevant URLs:
-
-hxxp://site.vietnam852[.]com:88/2026/2018.sql hxxp://site.vietnam852[.]com:88/2026/dwm.exe hxxp://site.vietnam852[.]com:88/2026/go.bat hxxp://site.vietnam852[.]com:88/2026/go.vbs hxxp://site.vietnam852[.]com:88/2026/out.bat hxxp://site.vietnam852[.]com:88/2026/pass.txt hxxp://site.vietnam852[.]com:88/2026/sqlcmd.exe hxxp://site.vietnam852[.]com:88/2026/user.txt hxxp://site.vietnam852[.]com:88/down.exe hxxp://site.vietnam852[.]com:88/ip.php hxxp://ftp.vietnam852[.]com:88/post.php hxxp://site.jiancai008[.]com:88/test/dllhost.exe hxxp://site.jiancai008[.]com:88/test/winlogon.exe hxxp://site.jiancai008[.]com:88/test/WinRing0x64.sys hxxp://site.jiancai008[.]com:88/test/MicrosoftEdgeUpdate.exe hxxp://ftp.vietnam852[.]com:88/test/WinRing0x64.sys hxxp://ftp.vietnam852[.]com:88/test/MicrosoftEdgeUpdate.exe hxxp://ftp.vietnam852[.]com:88/test/winlogon.exe hxxp://ftp.vietnam852[.]com:88/test/dllhost.exe hxxp://ftp.vietnam852[.]com:88/test/sihost.exe hxxp://site.vietnam852[.]com/tj/xmr.php?data= hxxp://site.hfgjjkrewjk[.]com/tj/xmr.php?data=
-
-Relevant Samples SHA-256:
-
-dllhost.exe 8CE2CD98EF6CEEECE8239936E4AEA042C41807F632CD691D5091705BF6C0076D
-
-2018.sql / malicious T-SQL command F5444E8E9E9E019693AACB363B7441AC0B8ECFE96A77FD94B9C312A017588EB4
-
-go.bat 2A0D2889241885D5EA6FE7DD1B1ADC83653A0C07B8AAA1B0832E5F9C0225B379
-
-go.vbs 79596CF6E267EF5CB658BD97D04E42A41001D36595E370441ADB3C2B5DD5666C
-
-out.bat E9D3FD9093C476B8B5DE19AA00C50758568649DEF6491F54FA3E0ABA4EA31AC9
-
-sqlcmd.exe D6E3FD28F479138B336E2C2088AD2E86B7646A163AA453B1703905A4B359070F
-
-dwm.exe 124774698FD3EDE0800015D19C2BD6C1869D03BBC2E6E8DBE2F69D2978F7F4D0
-
-down.exe / google.exe / payload.exe 125D3A0EFE7699BB20397C13F0F4993AD893952727487B4D190E386A5B14C427 20983573B840447E1AACD6D3F6DD240732B15037D268D6456F0D3C4EC5051CB0
-
-Embedded EXE inside 2018.sql /Malware Downloader 58DB0CA2054ABE2989412D7A1C8ED16718577F893C196825C848FCD56C7E8F05
-
-MicrosoftEdgeUpdate.exe / XMR Miner 2A23E10BFC097E98295CBFF8124BD403C4CB677E709B48CCC53D6ACA216C3061 DA4128AA5D006E05C58F0D240C2D8E5FB02774B6ACF314F1230059C7A3498724
-
-winlogon.exe / Gh0stRAT 3F64B0146B323C5716043360E84384A5A197A897F46088DF93A910470A29E1A0"
 b49e3ddf2669,3e4ac69c82a1,2026-11-12 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security,Article,T-SQL Being Abused to Deliver Malware on Compromised MS SQL Servers,https://feeds.fortinet.com/~/972883538/0/fortinet/blog/threat-research~TSQL-Being-Abused-to-Deliver-Malware-on-Compromised-MS-SQL-Servers,"We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help...","Conclusion
 
 This analysis examined a campaign that abuses exposed Microsoft SQL Server instances to deliver additional malware. The payload, a UPX-packed Go binary that uses the Naabu scanner, retrieves a target IP range from its C2 server, probes TCP port 1433 to identify reachable servers, and records each successful response in Result.txt.
