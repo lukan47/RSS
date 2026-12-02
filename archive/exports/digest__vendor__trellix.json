@@ -1,7 +1,7 @@
 {
   "vendor": "Trellix",
-  "generated": "2026-12-02 20:24 PHT",
-  "timestamp": "2026-12-02T12:29:54.522429+00:00",
+  "generated": "2026-12-03 01:23 PHT",
+  "timestamp": "2026-12-02T17:29:12.867328+00:00",
   "article_count": 9,
   "articles": [
     {
@@ -85,6 +85,22 @@
       "full_text": ""
     },
     {
+      "id": "95cb0a354414",
+      "story": "95cb0a354414",
+      "podcast": false,
+      "date": "2026-11-10T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "AI-powered hacking demands response within minutes, cybersecurity experts warn",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OcmE5ZFZpZUNzRUJoZ1RYcGZ5LTVSU1UwZklBMDN3SHB6a3Iyb2ItVzNpTDlfd2s0dFQtanJHa3JoN0lxYWlZTm03R2JRaThhem03MW81TnhRUHEtb2tJaW9ycw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "2b36fc959dca",
       "story": "2b36fc959dca",
       "podcast": false,
@@ -97,22 +113,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "f0d6ea99130f",
-      "story": "606d5bee62d3",
-      "podcast": false,
-      "date": "2026-11-05T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Chinese Nation-State Threat Activity Falls Sharply in Q2 and Q3 2026",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OMHJjZmRwTHItSHo2clpQaDFuT3ViS1FlOUNTVVpUakxYaklMNnNhbnB0Z2RSWDZISFVaeEMwT3RwdkJYOGRJc29tU2gteVhnQ0hhNmIzazVONnptaWxzS3gxRmR4RFBTMVg5SGdwWkZZSjZRQzRHd1E1cmYwdw?oc=5",
-      "context": "",
-      "modules": [
-        "Threat Intelligence"
       ],
       "full_text": ""
     },

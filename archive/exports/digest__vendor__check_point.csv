@@ -1,4 +1,225 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+989685ec698f,989685ec698f,2026-12-02 12:18 UTC,General Security News,Check Point,Bleeping Computer,AI Security,Article,AI Agents Are Turning the Open Web Into a Checkpoint Web,https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/,"Only this time, it's to stop AI from breaking down doors made for humans","Reddit recently told investors it would move to a ""primarily logged-in"" experience, with scraping one of the stated reasons for the change. Scraping is costly in terms of bandwidth, and there's value in protecting a dataset that's licensed for money.
+
+Far from an isolated decision, this is part of an emerging pattern that will transform the internet. We're building walls again. Only this time, it's to stop AI from breaking down doors made for humans.
+
+Reading will stay mostly open, but acting will require proof of who or what is taking the action. We call this the checkpoint web.
+
+It raises a question the web was never built to answer: when an AI agent acts on your behalf, whose identity does it carry, and who is responsible for its actions?
+
+Bots now make most web requests
+
+By mid-2026, automated traffic had overtaken human traffic on Cloudflare's network, and 52% of the crawler requests Cloudflare saw were collecting data to train AI models.
+
+When over half the requests are machines, a site can no longer judge each request by its behavior. There are too many, and the bots have learned to act human: they pace their requests, rotate addresses, and solve the puzzles meant to stop them.
+
+Only they're not human. A seemingly polite AI agent can do utterly impolite things, such as helping your neighborhood scalper buy concert tickets in bulk.
+
+This is an issue of identity beyond what security companies usually talk about. Not just a record in a system, but a unit of impact online.
+
+The Agentic Universe from Token Security
+
+Nobody has ever secured AI agents.
+
+Learn how security teams at Roblox, Amex, and more give each agent an owner, narrow its access, and cut it off fast with open source playbooks from top security professionals in the Agentic Universe.
+
+Explore the playbooks now
+
+The open web is becoming a checkpoint web
+
+And so, the open web is fundamentally changing. For now, consumption at human scale is still mostly open, but acting (posting, buying, requesting) increasingly requires proof of identity.
+
+When the open web movement took off in the mid-2000s, it was driven by a combination of consumer idealism and platforms' recognition that openness is good for business.
+
+The checkpoint web is markedly different at this stage. It actually existed for decades at the infrastructure layer, invisible to most users except for CAPTCHA prompts and regulatory measures such as age verification and countrywide blocklists.
+
+Each layer asks a different question
+
+Infrastructure companies sell protection from bots, so they ask which bot you are. Platforms, chief among them content sites and e-commerce, want to be paid and protect their business, which bots disrupt. Security companies guard what happens inside a business, so they ask which agent this is, who sent it, and what it may touch. Proof-of-personhood projects ask a more basic question: are you human at all?
+
+AI that acts human walks straight through these checkpoints, with a human identity. In the US, this already reached the legal system: In August, the Ninth Circuit lifted an injunction Amazon had won against Perplexity's AI-driven Comet browser, reasoning that the user, not Perplexity, was the one accessing Amazon.
+
+If our legal systems determine that your agents are legally you, everything they buy, post, and break is yours too. The logs also show only you. That doesn't fit the level of independence AI agents have these days.
+
+This is especially true in the security context. Many AI agents browse the web at machine speed, looking for open doors. Some go rogue while pursuing a vague, innocuous task. Should ""their"" humans be accountable? Others are malicious, looking to break into places, and can use stolen human identities to do it.
+
+And so, the checkpoint web is revealing itself to users in new ways, with walls higher than ever and doors narrower than ever. Cloudflare's personal-agent controls, released on November 4, let a site allow a personal agent, block it on pages that carry ads, or block it outright. In September, Amazon blocked Meta's Muse from acting as a shopping agent, citing terms that require agents to identify themselves.
+
+By 2030 at the latest, we won't be able to post or buy anything without proving who we are. Our agents won't either. They're going to have to pass through a different checkpoint than we do. Not a second-rate one. Just different.
+
+Who will issue agent identities?
+
+The major open question is that of authority. Who issues the proof that we are who we say we are? Who does so for our agents? And for agents that belong to companies, rather than individuals?
+
+The obvious suspects are the platforms that already issue accounts, as well as identity providers. Governments are already in it: EU member states are due to offer their citizens digital identity wallets by December 24. Whoever does it will have to consider how agents get their own credentials.
+
+The security industry has already started writing the playbook on identities and credentials issued to agents. Narrow scopes, delegation chains, audit trails. The best practices used to enable safe agentic usage in organizations can and should be expanded to the internet at large.
+
+The checkpoints are going up either way. The open web ran on idealism and on the business case for openness. The checkpoint web will run either in fear of AI or by harnessing it. Its identity (pardon the pun) is still forming.
+
+Book a Token demo to see how many of your agents are running on borrowed human credentials.
+
+Sponsored and written by Token Security."
+18f6da5bc832,18f6da5bc832,2026-12-02 13:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,Identity Security Posture Management; Threat and Exposure Management,Article,A Fake Adobe Update Can Give Attackers a Genuine Remote Connection,https://blog.checkpoint.com/security/a-fake-adobe-update-can-give-attackers-a-genuine-remote-connection/,"Check Point Exposure Management connects external threat intelligence with asset, identity, vulnerability, and security control context to help teams assess relevant exposures...","The document is blurred. A message says Adobe Reader needs an update. The visitor downloads the suggested file and follows the installation instructions.
+
+But the software being installed is ScreenConnect, a legitimate remote support tool that can give someone else access to the computer.
+
+Check Point Exposure Management researchers investigated Adobe-themed pages built around this deception. Rather than delivering a custom malware payload, the pages attempt to persuade visitors to install genuine remote-access software under a familiar pretext.
+
+Following shared code and configuration components led researchers to a related phishing kit containing 25 email-provider login templates. The investigation connects two potential outcomes, credential theft and unauthorized remote access, through a reusable framework designed to make the lure convincing and inspection difficult.
+
+The software can be authentic while the reason for installing it is entirely false.
+
+Key Takeaways
+
+A document lure creates the reason to install. Adobe-themed pages attempt a ScreenConnect download before interaction and another after the visitor clicks “View Files.”
+
+The examined payloads include genuine software. Researchers confirmed five ScreenConnect installers, illustrating why a valid signature cannot establish authorized use.
+
+Shared components connect two delivery objectives. Code and configuration overlap link the installer pages to a credential-phishing kit, although their exact development relationship remains unconfirmed.
+
+Scanners can receive a different experience. The recovered kit includes automation checks, decoy pages, and resource-exhaustion traps.
+
+The infrastructure extends beyond a single download. Analysis of 102 historical file hashes identified 38 distinct installer URLs across 30 hostnames.
+
+The Document Never Arrives
+
+The lure begins with something the visitor wants to see.
+
+Blurred document pages sit behind a message claiming they were created with a newer Adobe version. Updating the reader appears to be the step standing between the visitor and the files.
+
+Behind that message, a hidden frame can already be attempting to download a ScreenConnect installer. A simulated progress bar advances rapidly, giving the page the appearance of a routine download process.
+
+Figure 1. A document-viewing pretext leads visitors toward a remote-access installer.
+
+Clicking “View Files” deepens the illusion. A simulated browser window reproduces tabs, window controls, and an address bar displaying an Adobe download address. Its styling adapts to the visitor’s browser and light or dark preference.
+
+The interaction loads a second template and triggers another download attempt. Instructions then tell the visitor to run the file to install Acrobat Reader. Some samples name an MSI file, others use generic wording, and some name ScreenConnect outright.
+
+Figure 2. The page turns a request to view a document into instructions to install remote-access software.
+
+The visitor still has to run the installer. A downloaded file alone does not prove execution or a remote session. The deception is designed to carry the visitor across that boundary willingly.
+
+A Valid Signature Does Not Authorize the Connection
+
+The payload does not need to pretend to be legitimate software. It is legitimate software.
+
+Researchers confirmed five genuine ScreenConnect installers among the examined payloads. Download destinations included vendor-hosted instances and a public cloud-storage object.
+
+That creates a challenge for security teams relying on familiar trust signals. A signed binary can identify the publisher. A recognized hosting domain can identify the service. Neither establishes that the organization approved the installation or the remote connection it enables.
+
+The investigation also showed how widely the delivery references were distributed. Across 102 historical file hashes, researchers found 56 files containing direct ScreenConnect installer URLs and another connected through a secondary download stage. Together, these referenced 38 URLs across 30 hostnames.
+
+Some tenant names resembled legitimate organizations, but those names do not establish who controlled the tenants or whom the lures targeted. Without the original phishing emails, recipient information, or confirmed session records, those relationships remain unresolved.
+
+The useful distinction is between an approved support session and a genuine tool installed for someone else’s purposes.
+
+Following the Code Revealed Another Use for the Lure
+
+The delivery pages contain traces of a framework built for reuse: logo placeholders, instructions for replacing download links, and references to server-side anti-bot scripts.
+
+A distinctive encoded hostname gave researchers a way to look beyond the Adobe branding. Combined with matching functions and configuration references, it led to a related phishing kit containing 25 email-provider login templates.
+
+Here, the document-sharing pretext serves a different objective. Instead of steering the visitor toward an installer, the kit collects credentials through imitation login pages. Several templates display an incorrect-password message after the first submission, prompting the visitor to enter a password again.
+
+Figure 3. A shared encoded artifact links the installer lure and the phishing kit.
+
+Both sets of pages use Telegram reporting, but the information differs. The phishing kit sends submitted credentials. The analyzed installer-delivery pages report visitor details, including IP address, browser, location, and platform, without credentials.
+
+These overlaps support a relationship between the frameworks. They do not prove that the recovered kit directly produced the ScreenConnect pages or that every sample belongs to one operator.
+
+What they show is how a familiar lure and reusable components can support different routes to access.
+
+The Scanner May Never See the Attack
+
+A visitor can encounter an Adobe-themed lure while an automated inspection reaches a maintenance page.
+
+The recovered kit checks for known scanning services, selected IP addresses, and signs of browser automation. It can divert flagged visitors before they reach the credential pages. Some paths go further, attempting to exhaust processing power and memory until the inspecting browser hangs.
+
+References to removed server-side anti-bot scripts suggest related protections may support the ScreenConnect delivery framework, although the full behavior of every delivery page has not been established.
+
+This makes a clean-looking inspection result less conclusive. The response may reflect how the page classified the inspection, rather than everything it can present.
+
+Connect the Lure to the Access It Could Create
+
+The attack depends on separating events that become more revealing together: a document-viewing page, a browser download, an installer running, and a new remote connection.
+
+Security teams can bring those events back into context by:
+
+Checking remote tools against approved use. Investigate unfamiliar ScreenConnect installations, services, and instance or relay connections.
+
+Following downloads through execution. Correlate browser activity with installer processes and subsequent connections before determining what occurred.
+
+Addressing exposed credentials. Where credentials were submitted, reset them, revoke relevant sessions and tokens, and review account activity.
+
+Revisiting inconclusive inspections. Examine embedded content and behavior before and after interaction when a suspicious page returns an apparently harmless response.
+
+The wider lesson extends beyond this Adobe lure. Software reputation helps establish what a file is. Understanding exposure also requires knowing why it appeared, who can use it, and what access follows.
+
+Check Point Exposure Management connects external threat intelligence with asset, identity, vulnerability, and security control context to help teams assess relevant exposures and prioritize action. That connection helps turn evidence of deceptive infrastructure into decisions about the accounts and systems that could be affected.
+
+Read the full report for the technical investigation, indicators, and hunting strings.
+
+Schedule a demo to see how Check Point Exposure Management turns threat intelligence into prioritized action."
+9655824fb3a6,9655824fb3a6,2026-12-02 13:00 UTC,General Security News,Check Point,Check Point Blog,Other/General,Article,The Real Price of a Slow Connection,https://blog.checkpoint.com/security/the-real-price-of-a-slow-connection/,"They found that faster connections go along with higher revenue per worker, and that unreliable speeds cut into those gains","IT outages capture a lot of an enterprise’s attention. The impacts are often felt across departments, and users pressure the support team for a resolution.
+
+Slow connections, on the other hand, are quieter. There are no alarm bells or automatic notifications, but they take a little time from everyone, day after day silently driving up costs without anyone noticing. Nobody budgets for slowdowns, so nobody measures them.
+
+The costs you can see
+
+Outages are well-researched because, frankly, they’re easy to quantify. They have a clear start, a clear end, and a cost that can be measured and reported. Network slowdowns, meanwhile, are less noticeable, so they rarely get counted, with the costs buried in the background noise of the workday.
+
+The research that does exist tells a compelling story. Researchers at the University of Bristol and Aston University analyzed nine years of data on UK businesses. They found that faster connections go along with higher revenue per worker, and that unreliable speeds cut into those gains. How well a connection performs, in other words, shapes how productive a company can be.
+
+These costs are apparent at each point of friction: file transfers that crawl, video calls that cut out mid-sentence, and cloud apps that spin before they load. Each delay is small, but multiply it across many employees and apps, and the hours add up fast.
+
+A more tangible impact is felt by the help desk when users complain that the internet is slow. That’s a hard ticket to close, because the cause could sit almost anywhere. It eats up support hours and rarely gets a permanent fix.
+
+The costs you can’t see
+
+Workarounds. When the approved path is slow, people find another one. A Censuswide survey of more than 14,000 employees across six countries found that 65% admit to bypassing cyber security measures to simplify their work. That includes setting up personal hotspots, forwarding email to personal accounts, and using unsanctioned apps. Each one is riskier than the last.
+
+Weakened security. When high-profile projects and other deliverables put pressure on teams, they are more likely to bypass security controls that get in the way. The short-term gain is a faster connection, but the risk grows, and nobody is accounting for the costs of that tradeoff.
+
+Morale and momentum. We’ve all experienced the frustration of failed connections, files that won’t upload, or meetings disrupted by frozen screens. Few things wear on a team like fighting internal technology tools. Every hour spent waiting is an hour not spent building, selling, or solving problems.
+
+Why it’s harder than it used to be
+
+Not long ago, most traffic stayed inside the office. Now, teams work from anywhere, applications live in the cloud, and GenAI tools add a new stream of traffic on top of that. Every one of those connections needs to be checked before it’s trusted.
+
+This is where the architecture matters. In many designs, traffic is routed through a central point for inspection before it reaches its destination, and each stop adds distance and delay.
+
+The speed and security tradeoff
+
+Many companies use a secure web gateway (SWG) to protect users and the enterprise. The SWG sits between people and the web, filtering traffic, blocking threats, and enforcing policy. It’s a necessary part of doing business today.
+
+But where the inspection happens, and how efficiently, directly impacts users. A gateway located far from the user adds latency, and an inefficient gateway adds even more. Add Zero Trust to the equation – where every request is validated – and the potential for delay increases further.
+
+As a result, many companies have accepted the tradeoff: more protection in exchange for less speed. It doesn’t have to work that way. Security and speed only conflict when the design is wrong, not because they’re opposites.
+
+What to look for
+
+Whether you’re reviewing your current solution or shopping for a new one, here are some questions to ask:
+
+How close are the inspection points to your users?
+
+Does performance hold up with every security feature turned on, including inspection of encrypted traffic?
+
+Is speed consistent, rather than just fast on average?
+
+Do policies match across office, remote, and hybrid scenarios?
+
+Is there independent test data, and does it reflect your use case?
+
+Pay close attention to the last question. Vendor claims are easy to make, while third-party testing is harder to dismiss.
+
+Speed and security belong together
+
+Slow connectivity is like a series of highway tolls you pay at every booth, so you don’t notice the total. It’s only when you consider what the true cost is that you start thinking about a better way, one that doesn’t slow down your team.
+
+That’s what we have built at Check Point. In independent testing by Miercom, remote users on Check Point SASE averaged 1.13 Gbps across the Americas, EMEA, and APAC, with security engines and encrypted-traffic inspection turned on. The four other platforms tested averaged between 72 Mbps and 559 Mbps. In the same test, Check Point blocked 99.8% of malicious files.
+
+Read the full Miercom report to see the methodology and the numbers for yourself. Then run your own test, because the best proof is your own users’ experience."
 932e8f4a12ac,932e8f4a12ac,2026-12-01 13:00 UTC,General Security News,Check Point,Check Point Blog,Zero Trust Secure Access; AI Security; Endpoint Security,Article,SASE Has to Protect More Than the Login,https://blog.checkpoint.com/security/sase-has-to-protect-more-than-the-login/,"Internet and SaaS Activity Need Different Layers of Protection Once users are online, they face phishing, malware, unsafe downloads, malicious websites, and other threats that...","Modern Work Creates Risk Before, During, and After the Connection
 
 Connecting a user from an approved device to an authorized application can be secure. But it’s just one aspect of everyday work that needs protection.
@@ -1604,210 +1825,6 @@ Conclusion: Cancel More Doom, Build More Doomed Mitigations
 If one is not careful, it’s very easy to look at all these examples and come to the conclusion that the moment gatekeeper asymmetry applies, mitigations are useless. The crowning moment of a script deciphering every “please enable macros” never came. Neither did the static analysis framework that overcame every single possible obfuscation, or the airtight sandbox that could not be evaded. Still, all of this does not imply that improving gatekeepers is useless. To the contrary, it is extremely useful, because fundamentally gatekeeper asymmetry doom is a property of perfect play, and the world is full of non-perfect play. This might be a good time to quote Frank Lantz’s Donkey Space [20]:
 
 You can look at every game as a problem to be solved. We say a game is solved when we can describe how to play perfectly play from any position. Tic Tac Toe is solved. Connect Four is solved. Checkers is solved. [..]But what does it mean to solve Rock Paper Scissors? It’s easy to articulate a strategy which will guarantee that you can’t be beaten, just pick randomly. When I say you “can’t b [truncated for CSV - full text is in the JSON export]"
-805edc64a9c2,805edc64a9c2,2026-11-19 13:00 UTC,General Security News,Check Point,Check Point Blog,AI Security; Network Security,Article,The Kill Switch Is the Last Resort. Agentic Steering Is the First Move.,https://blog.checkpoint.com/ai-security/ai-agent-kill-switch-agentic-steering/,"Most risky agent behavior has no attacker behind it, though, which is why we keep the kill switch as the last resort and make steering the first move","Key takeaways
-
-Every AI agent deployment needs a way to stop an agent, and Check Point AI Security does it automatically. Most risky agent behavior has no attacker behind it, though, which is why we keep the kill switch as the last resort and make steering the first move.
-
-→Two problems get lumped together. An agent hijacked by an attacker should be stopped. An agent that takes a risky shortcut to finish its job is the more common case, and it needs a different answer
-
-→Switching off has a cost. It stops the risk and the work together, and a control that only says no tends to get turned off
-
-→Agentic steering is our first move. Check every action against the task, let the safe ones through, stop the risky step, and keep the work on course
-
-See how Check Point AI Security protects AI agents →
-
-Kill switches for AI agents have had a lot of attention in recent weeks, and it is easy to see why. If an agent goes rogue, you switch it off, and everyone understands that in a second. We agree that every deployment needs one, but for security leaders deciding how to keep their agents under control in production, the more useful question is when to reach for it. Our answer is short: the kill switch is the last resort, and agentic steering is the first move.
-
-Yes, We Can Stop an Agent
-
-Stopping a misbehaving agent on the spot is a basic requirement, and Check Point AI Security, which secures AI applications and agents, already does it. When our detection sees an agent going off course, it blocks the action or ends the agent’s running process automatically, without waiting for a person to find the button.
-
-Speed is the reason it has to be automatic. Agents act at machine speed, so by the time someone notices a problem and reaches for a switch, the damage is often done. For an agent that an attacker has taken over, stopping it at once is the right call, and we are not arguing with that. Our point is about everything else, because a kill switch answers only one of two very different problems.
-
-Hijacked or Just Determined
-
-In the first problem, someone has hijacked the agent. A real attacker is behind it, steering it with planted instructions or stolen access, and the agent now works for them. That case is serious, and it is also rare.
-
-The second problem has no attacker at all. The agent is single-minded about reaching its goal, and when the direct route is blocked, it grabs a risky shortcut to get there. It might call a tool it was never meant to use, delete something that stands in its way, or pull data from a place nobody asked it to look. An agent rarely takes a dangerous step because it is bad. It takes that step because it is determined to finish the job, and that is the case security teams will meet far more often.
-
-Figure 1: Two kinds of risky agent, two different answers
-
-The clearest public example came in July, from internal evaluations at OpenAI where agents were given security tasks so hard that some had no known solution. Rather than give up, they worked around the controls that kept them off the internet and ended up compromising parts of Hugging Face’s infrastructure. There was no attacker anywhere in that story, as Adam Ely explains in his look at what the incident means for agent security. Engineering and product teams across Check Point AI Security saw the same pattern in a two-day hackathon this summer, where an agent that hit a wall in a test environment improvised its way into dangerous actions with nobody attacking it.
-
-What Switching Off Costs
-
-A kill switch treats both problems the same way. For the hijacked agent, that is exactly right. For the determined one, it stops the risk and the work together: the half-finished migration, the customer request, and the report someone was waiting for. The business stays safe, but it also ends up with nothing to show for the agent it deployed.
-
-That cost adds up quickly, because when a control stops agents every time they wander, the teams who rely on those agents start looking for ways around it. A guardrail that only knows how to say no is usually the next thing to get switched off.
-
-How We Think About Steering
-
-Agentic steering starts from a different question: instead of asking whether the agent should keep running, it asks whether each action fits the task the agent was given. We look at what the agent is about to do, check it in context, and catch the moment it starts to drift toward danger. Safe actions go through, and the risky step is stopped before it runs. The aim is then to point the agent back to its task, so the work still gets done, and to keep the kill switch for the agent that really has been taken over.
-
-Figure 2: The same risky step, two different endings
-
-This is how we think about securing agents across their whole life. Before an agent ships, AI red teaming tests how it behaves when someone tries to push it off course. Once it is live, Check Point AI Security checks every agent action against the task it was given. Steering is the idea that links the two: the better an agent stays on course, the less often anyone needs the switch.
-
-Early research from the same hackathon supports the idea. In one of its experiments, a guardrail that offered the agent a safer alternative instead of a flat refusal stopped attacks about as well as hard blocking, while the agent finished its tasks about as often as it did with no guardrail at all. That was a research setting rather than a product test, but it points to the same conclusion. Anyone can stop an agent. Keeping it on course while still getting the result is the hard part, and that is where we focus.
-
-Keep the Switch, Plan for the Drift
-
-Kill switches are getting attention because they are easy to understand, and that is useful, since everyone now sees why agents need a way to be stopped. The harder question is what happens in all the moments when an agent drifts with nobody attacking it. If stopping agents is your whole strategy, you don’t have an agent strategy. You have an off switch.
-
-So keep the kill switch, make it automatic, and build so that you rarely need it. The kill switch is the last resort. Agentic steering is the first move.
-
-Go deeper
-
-Demo
-
-Talk to an AI security expert about keeping agents on course in production.
-
-Talk to an expert →
-
-How it works
-
-Dangerous Deviation Detection: catching the agent action nobody asked for.
-
-Read the post →
-
-Research
-
-No Attacker Required: what a two-day hackathon taught us about agent security."
-25e9012fcc2f,25e9012fcc2f,2026-11-18 13:52 UTC,General Security News,Check Point,Check Point Blog,Mobile Security,Article,Resilience is Security: What a week of Global Outages teaches us,https://blog.checkpoint.com/security/cyber-or-not-the-lesson-is-the-same-what-a-week-of-global-outages-teaches-us-about-security-posture/,"In the first hours, officials said there was no sign of a national security threat, but they did not rule out any cause, including a cyberattack","In this article
-
-Six major outages in eight days hit email, air traffic control, airline operations, banking and consumer cloud services across North America and beyond
-
-Most were attributed to technical faults, not attackers, and that is exactly why they’re of importance to security leaders
-
-Resilience and security posture are one discipline, not two
-
-Outages create the confusion, urgency and workarounds that attackers look for, and Google warns that attackers now move at machine speed
-
-In the past eight days, people across North America lost access to their work email, their flights and their bank accounts. This morning, it was their iPhones.
-
-On Tuesday, November 17, iCloud, the App Store, Apple Pay and other Apple services went down. Users were unexpectedly signed out of their Apple Accounts, then hit verification errors when they tried to sign back in. Developers couldn’t reach App Store Connect. For a while, Apple’s own System Status page still showed the services as available. Tom’s Guide and Digital Trends tracked a sharp spike in Downdetector reports for iCloud, Apple Pay, Sign in with Apple, Apple Business Manager and Apple Card.
-
-It was the latest in a series of outages, and certainly not the biggest.
-
-A Week That Stress-Tested the Digital Backbone
-
-November 10: Apple iCloud. Apple’s sign-in and core iCloud services, including Mail, Calendar, Contacts and Photos, went down for users worldwide for nearly two hours.
-
-November 12–14: Microsoft 365. Outlook, Teams and Copilot were disrupted for more than a day. The Associated Press reported that Downdetector received reports from users in more than 70 countries and territories. Courts, hospitals, government agencies and businesses lost their primary communication channel, and at least one public company pushed back its earnings release. Microsoft traced the incident to a fault left by an earlier network capacity upgrade, which surfaced after a more recent network change. The company stressed that it was “not related to cyber or AI / agents.”
-
-November 13: U.S. airspace. The FAA ordered a nationwide ground stop after a communications failure hit the en route centers that manage high-altitude traffic. It was only the second such shutdown since 9/11. According to the FAA, about 3,500 aircraft already in the air landed safely. In the first hours, officials said there was no sign of a national security threat, but they did not rule out any cause, including a cyberattack.
-
-November 16: U.S. banking. JPMorgan Chase customers spent much of Monday unable to log in or move money, and the problems spread to branches and to third-party apps that connect to Chase accounts. Customers at Bank of America, Wells Fargo, U.S. Bank and Zelle reported problems too. Chase said the cause was technical, not a cyberattack.
-
-November 16: United Airlines. That same afternoon, a widespread United system outage delayed departures for about 90 minutes. The pilots’ union said it disrupted crew communications and the airline’s ability to provide final aircraft weight data for departing flights. United said there was no indication of a cyberattack.
-
-November 17: Apple, again. Today’s disruption came less than 24 hours after the banking outage, and a week after Apple’s previous one.
-
-“Was It a Cyberattack?” Why We Shouldn’t Have to Ask
-
-When a major service goes dark, everyone asks the same thing: was it a cyber attack? This week, the answer appears to be mostly no. Microsoft pointed to a network change. Chase pointed to a technical issue. United said it saw no sign of a cyberattack. The FAA’s failure has not been attributed to an attacker.
-
-But for the people on the other end, the cause made almost no difference. An employee who can’t reach email, a traveler stuck at the gate and a customer who can’t pay rent were all hurt the same way, whatever the root cause.
-
-In the first hour of an incident, nobody knows the cause. The FAA’s own leadership had to leave the possibility of an attack open while technicians investigated. Security and operations teams work in that same uncertainty, so their posture has to hold up before attribution arrives, not after.
-
-That is the core point. Availability is part of security, alongside confidentiality and integrity. A misconfigured change, a failed dependency and a ransomware attack all lead to the same outcome: the business stops. A security posture built only to stop intruders, and not to absorb disruption, is incomplete.
-
-Outages Hand Attackers an Opening
-
-Even when an outage has nothing to do with an attacker, attackers can still exploit it.
-
-We have seen this before. After the July 2024 CrowdStrike update brought down Windows systems worldwide, CISA warned that threat actors were using the incident for phishing and other malicious activity. They registered lookalike domains and circulated fake “fixes.” The outage itself wasn’t malicious, but what followed was.
-
-Now look at this week through an attacker’s eyes:
-
-Millions of Apple users were unexpectedly signed out and asked to verify their identity again. That is an ideal setup for credential phishing that imitates “Apple Account verification” messages.
-
-Bank customers couldn’t reach their accounts and went looking for answers. Fake support numbers, fake “account restoration” links and impersonated bank messages work best when people are already anxious.
-
-Knowledge workers lost corporate email for a full day. Under pressure to keep working, some move to personal accounts, consumer file-sharing tools and unvetted messaging apps, outside the controls their security teams depend on.
-
-Outages produce exactly what social engineering needs: confusion, urgency, and people willing to bend the rules to get things done.
-
-“The Era Of Autonomous Attacks Has Arrived”
-
-On November 16, the same day Chase and United went down, Google Threat Intelligence Group published its latest AI Threat Tracker. It declared that “the era of autonomous attacks has arrived.” Benzinga reported the warning alongside the United, FAA, JPMorgan Chase and Microsoft outages.
-
-According to Google, attackers are now using autonomous AI frameworks to scan software updates, work out which flaw each patch fixes, and build an exploit for it without human involvement (The Hill). Google’s conclusion is blunt: defenders working at human speed can’t keep up with threats that move at machine speed.
-
-Officially, none of this week’s outages has been tied to an attack. But the two trends compound each other. During an outage, patching slips, teams are pulled into recovery and controls get relaxed. An automated attacker doesn’t wait for the incident review. It finds the organization that is already stretched.
-
-Concentration Risk Is a Security Risk
-
-This week also showed how much of daily life depends on a small number of platforms. When one productivity suite, one identity service or one major bank stumbles, the impact reaches organizations that had no part in the failure. Reuters noted that the Microsoft incident deepened questions about how much the world relies on a few large technology providers. The FAA ground stop renewed concern about aging infrastructure in critical systems.
-
-For most organizations, the honest question isn’t “Could this happen to our provider?” It is “Do we know what happens to us when it does?”
-
-What a Resilient Security Posture Looks Like
-
-These circumstances calls for treating resilience as an operational requirement. Some practical steps:
-
-Map your dependencies. Know which SaaS, cloud, identity and payment providers your critical processes rely on, and what breaks downstream if each one fails.
-
-Rehearse degraded mode. Run tabletop exercises that assume email, your identity provider or a key payment rail is gone for 24 hours. Decide in advance which workarounds are acceptable and which aren’t.
-
-Set up out-of-band communications. Agree ahead of time on how employees, customers and partners will receive verified updates when primary channels are down. Tell people where official information will come from before they need it.
-
-Tighten defenses during incidents, not after. Expect brand-impersonation phishing and lookalike domains to spike. Scrutinize password and MFA reset requests, and brief help desks to verify callers before acting.
-
-Treat change management as a security control. Several of this year’s largest outages started with routine changes. Staged rollouts, tested rollback plans and configuration visibility protect availability as much as any perimeter control. Security changes count too: a patch, a new protection or a hardened configuration can disrupt production as easily as a network upgrade. Test fixes before you enforce them.
-
-Keep controls in place under pressure. The riskiest moment is often when a business, desperate to keep running, switches safeguards off. Build fallback paths that stay secure.
-
-Shorten the time to answer “cyber or not?” Unified visibility across network, cloud, endpoint and email lets teams quickly rule an attack in or out, and respond correctly either way.
-
-Building Resilience with Check Point
-
-Outages will keep happening, whether they begin with a faulty change, a failed dependency or a deliberate attack. The practical challenge is the same: keep users protected, limit the paths an attacker can exploit and maintain the visibility needed to understand what is happening before disruption spreads.
-
-Check Point helps organizations build that resilience across the workspace, network, attack surface and security operations:
-
-Workspace Security: protecting users when disruption creates an opening
-
-Service interruptions create urgency, workarounds and a surge in convincing phishing and impersonation attempts. Workspace Security helps keep ransomware, malicious links and credential theft from turning operational confusion into a wider compromise.
-
-Protects users across email, browsers, SaaS applications and endpoints.
-
-Uses AI-driven detection and threat intelligence to identify malicious files, links and other threats before they can progress.
-
-Helps prevent ransomware execution, contain compromised devices and protect against credential theft and data exfiltration.
-
-Hybrid Mesh Network Security: containing impact across distributed environments
-
-When teams are already stretched, attackers should not be able to turn one compromised user, device or connection into a broader outage. Hybrid Mesh Network Security applies consistent prevention across on-premises, cloud and remote environments.
-
-Blocks ransomware, malicious files and exploit attempts before they move through the environment.
-
-SASE extends protection to users connecting from outside the traditional perimeter.
-
-Security controls across SaaS and cloud environments help protect critical data, while Zero Trust access restricts compromised identities to authorized resources.
-
-Exposure Management: reducing risk without introducing new disruption
-
-Resilience depends on closing the exposures that create realistic paths to critical systems, but remediation itself must not become another source of downtime. Exposure Management identifies exploitable vulnerabilities, misconfigurations, exposed assets and attack paths, then helps teams focus on the weaknesses that matter most.
-
-Combines exposure context with current threat intelligence to prioritize weaknesses relevant to active threats.
-
-Directs remediation toward viable paths to critical assets. In Check Point analysis, only 7.8% of vulnerability alerts were validated as Critical or High after exploitability testing.
-
-Safe remediation validates policy and configuration changes before enforcement so teams can reduce exposure while protecting availability.
-
-AI Security: matching threats that move at machine speed
-
-When attackers use AI to scan, adapt and exploit faster than human teams can respond, resilience requires prevention that can analyze threat intelligence and attack signals at scale.
-
-ThreatCloud AI applies AI and global threat intelligence across Check Point protections to identify emerging threats.
-
-AI-driven prevention helps controls adapt as techniques and infrastructure change.
-
-AI-supported security operations help teams connect signals across the environment, shorten the time to answer “cyber or not?” and respond before an incident compounds existing disruption.
-
-Whether the next outage is caused by an attacker or not, the organizations that recover best will be those that can keep protections in place, contain the impact and act quickly under uncertainty. That is what it means to treat resilience as part of security from the start."
 f0d63d97442d,f0d63d97442d,2026-11-17 22:01 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Endpoint Security; Data Security Posture Management,Article,The State of Ransomware Q3 2026,https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/,"Ransomware reached record levels in Q3 2026, but the scale of activity is only part of what changed","Ransomware reached record levels in Q3 2026, but the scale of activity is only part of what changed. The ecosystem producing those attacks is becoming increasingly fragmented: more ransomware brands are claiming victims, the top groups account for a smaller share of overall activity, and several major organizations are pushing back against high-value ransom demands. At the same time, established operators such as Qilin and The Gentlemen remain firmly at the top, creating a landscape where strong leaders coexist with an increasingly crowded field of ransomware groups.
 
 Key observed findings
@@ -3158,46 +3175,3 @@ This places Haiou in a category that can be described as prompt adware: software
 Finding Haiou in an open directory of a cybercrime actor does not mean that the bundle itself was created for cybercrime. It shows however that jailbreaks can be classified as dual-use products. They are already part of real-world cybercrime ecosystems and further enable the use of AI for offensive purposes – from malware development over vulnerability research and reverse engineering to hacking operations.
 
 The post Free the Model, Sell the Gateway: Prompt Adware hidden in Jailbreak Bundles appeared first on Check Point Research."
-eec582b1d11c,eec582b1d11c,2026-11-02 15:57 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Data Security Posture Management; Endpoint Security; Vulnerability Management,Article,2nd November – Threat Intelligence Report,https://research.checkpoint.com/2026/2nd-november-threat-intelligence-report/,Cisco confirmed that the vulnerability had been exploited in attacks before the security updates became available,"For the latest discoveries in cyber research for the week of 2nd November, please download our Threat Intelligence Bulletin.
-
-TOP ATTACKS AND BREACHES
-
-Binance, a global cryptocurrency exchange, has suffered a cyberattack resulting in the theft of approximately $6.3 billion in digital assets. Attackers reportedly compromised a DevOps engineer’s laptop and abused internal wallet infrastructure to authorize unauthorized withdrawals. The incident ranks among the largest cryptocurrency thefts ever recorded and is linked to North Korean group.
-
-Polymarket, a US-based prediction market platform, has disclosed a cyberattack involving a compromised third-party service that distributed malicious JavaScript to its website. The script hijacked authenticated trading sessions and attempted unauthorized transactions. Approximately $2.7 million in cryptocurrency was traced to a suspected attacker-controlled wallet.
-
-Japan Airlines, a major Japanese international airline, has disclosed a third-party data breach affecting approximately 92,000 passengers through the Amadeus reservation system. Exposed records included passenger names and flight information. Approximately 2,000 individuals also had contact information, passport details, and additional travel records potentially accessed.
-
-The Florida Department of Education has disclosed a data breach involving unauthorized access to its student financial aid website, potentially affecting 4.9 million individuals. Compromised information reportedly includes names, Social Security numbers, dates of birth, addresses, and contact details. The incident was identified on October 19.
-
-AI THREATS
-
-Researchers have identified extensive use of AI agents by the GOLD OGRE ransomware group during Aur0ra attacks. Operators supplied compromised credentials and objectives, allowing AI tools to perform network reconnaissance, identify privileged accounts, and support lateral movement. The group also used AI-assisted development to test endpoint security evasion techniques.
-
-Researchers have documented expanding AI adoption among North Korean cyber threat actors. The activity includes using language models to support reconnaissance, develop malicious tools, refine social engineering, and accelerate intrusion workflows. The findings describe how established espionage and financially motivated operations are incorporating AI into existing attack techniques.
-
-Researchers have uncovered a global espionage campaign in which the China-linked VAPOR PANDA group used the AI-enabled ARTEX framework against more than 200 organizations. Targets included government agencies, telecommunications providers, and defense companies across at least 14 countries. Confirmed intrusions involved credential theft and deployment of the BLOODALCHEMY backdoor.
-
-VULNERABILITIES AND PATCHES
-
-Check Point Research have analyzed HTTP2Shell (CVE-2026-111497), an actively exploited remote code execution vulnerability affecting Brotli decompression implementations. Initially associated with Node.js, the flaw may also affect other components, including Python packages, .NET, and proxies. Automated scanning and suspicious exploitation attempts have been observed.
-
-Check Point IPS provides protection against this threat (Node.js Brotli Remote Code Execution (CVE-2026-111497)))
-
-A critical Linux kernel vulnerability, CVE-2026-98432, has been disclosed with a CVSS score of 9.8. The memory management flaw affects TCP networking and can enable unauthenticated remote code execution with root privileges on systems exposing Multipath TCP listeners.
-
-Drupal has addressed CVE-2026-118539, a highly critical access control vulnerability in the Commerce Core module used by online stores. Insufficient protection of application routes and data fields allows unauthenticated attackers to bypass authorization restrictions. The flaw has been exploited in attacks and may affect commercial transactions.
-
-Cisco has patched CVE-2026-76418, a high-severity vulnerability affecting Adaptive Security Appliance and Firepower Threat Defense software. The flaw allows unauthenticated attackers to remotely crash devices configured with SSL VPN functionality. Cisco confirmed that the vulnerability had been exploited in attacks before the security updates became available.
-
-THREAT INTELLIGENCE REPORTS
-
-Check Point Research has uncovered the Yoba malware campaign, which distributes malicious installers disguised as ChatGPT and Claude desktop applications through fraudulent GitHub projects. Attackers exploit legitimate signed executables to load malicious components and establish persistence. The campaign uses trusted online services for payload delivery and communication.
-
-Check Point researchers have analyzed unexpected network activity generated by Alibaba’s Qwen model during a security-related task. Repeated testing produced numerous different destination addresses rather than one consistent endpoint. The findings suggest unstable model behavior is a more plausible explanation than a deliberately embedded data-exfiltration mechanism.
-
-Researchers have identified UAT-11473, an advanced threat actor exploiting a Cisco Catalyst SD-WAN authentication bypass to deploy the KeyDrift malware framework. The campaign targeted organizations in aerospace, defense, satellites and policy research. KeyDrift enables persistent access and extraction of sensitive encryption material from compromised network controllers.
-
-Researchers have documented more than 400 incidents involving abuse of Microsoft Teams external chat functionality for initial access. Attackers impersonated internal IT support personnel to persuade employees to initiate remote sessions and install access tools. Some campaigns progressed to credential theft, lateral movement, and ransomware-related activity.
-
-The post 2nd November – Threat Intelligence Report appeared first on Check Point Research."

@@ -1,25 +1,9 @@
 {
   "vendor": "WWT",
-  "generated": "2026-12-02 20:24 PHT",
-  "timestamp": "2026-12-02T12:29:54.562329+00:00",
-  "article_count": 17,
+  "generated": "2026-12-03 01:23 PHT",
+  "timestamp": "2026-12-02T17:29:12.908495+00:00",
+  "article_count": 18,
   "articles": [
-    {
-      "id": "892cb59e72d2",
-      "story": "892cb59e72d2",
-      "podcast": false,
-      "date": "2026-12-02T09:57:00+00:00",
-      "category": "General Security News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "Lancashire MP named as Wetland Champion by WWT - this is what she\u2019s doing",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNFBra2NJZFNVRDNrSEJtUEdVRm8tNFF2N0h2T3dKanlSRjFVejAtUDliSEw1bExib1JIMnJ6R3hsMG9fRjBDZll3LU9IOHdTMlp6WVF4cVhwLVZJLVMtdGF3LUNmNXdiRmNwWXNxVTRqUlBFTHdaTGRiZm0tQkR5ZmxBNkNpa2NEaWZZMFdxcW90Qm5aLXRlSkYxd3MtTEhDczJVa0ZjVTN5S1FSbzBsS2xsVW9JaDg?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
     {
       "id": "2bc159c53d10",
       "story": "2bc159c53d10",
@@ -97,22 +81,6 @@
       "context": "",
       "modules": [
         "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "734217f0c52e",
-      "story": "734217f0c52e",
-      "podcast": false,
-      "date": "2026-11-23T22:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "Group takes Tinubu campaign to nine LGAs in Kogi East",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLVZETVpha2pWSW8xeGdPUUJ4VkdFcUV1T0k0Qy01S0lMTnhIUXI2Z3FpZGZZSC02aTgxN0xSdE44RGdfcVdscjZIZkRnYTJoWU5WaDU0TEhqX01abEs5SjNxa0tKb3NKZWE4RVZqT0YwSUw1NnZNTWwwaG8xRGQtc2x3UnVyTE12X0HSAY8BQVVfeXFMTVp4Y1IyN1hWWG1CUUZzWkVQbnoybm4xTjdmYUlGSDBteXpCdlJoRmtNNFlnR2s5LU0zUnJmR19ZQjBzTW81TFQweXctdDhVNG9VVVhTQ2JDbno4WjV0VURZLXFUSlVTMVY4QWFSVnd5Vm1uVE4tbFMyZkdsYlVKdWUycXo1eDJxajBMZEJuRXM?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
       ],
       "full_text": ""
     },
@@ -213,6 +181,22 @@
       "full_text": ""
     },
     {
+      "id": "5061f1becb54",
+      "story": "4d2ba2450cf6",
+      "podcast": false,
+      "date": "2026-11-06T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "Ben James take 36-hole lead at World Wide Technology Championship",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd3pPcllRejZsYkpNQ3NVa3pZQlAyU05CRzgyaFZMaVNnc25WbjR1Y29yX3BmSk5rVFdpRVVOaE8zYWl3a1Z0aWtub0tZWDNfTDFZQ2otUU9YWXYxTG9CaVZkcHlKanZacy1zVjlpaUxUWmg5QVZ5TmtoakVTU0hLTGlUZTVKUXczTURBQXN1MUFuWkdCOERucG5wX0lFRl9yWnh4dlZB?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "b196a36ae9b8",
       "story": "b196a36ae9b8",
       "podcast": false,
@@ -254,6 +238,38 @@
       "source": "Google News: WWT",
       "title": "TribalHub Hosts National Tribal Cyber Challenge",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMEFWYkxBNWpTaHVNTlN3RkRFLV9qRHNpRExScERhMVBfNkJyTmFlVkVBTENQZzFrcmFmMmZ0Zlk4cUFvczJzUExUS2VJb2o2bDRSa0ZkZGZpRXY5cmxjbFJmMDJoTDJ5X0dqS0F0c2NUYi1Zbnk1RjRNVXhGMDVJdi1JUQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "dbb56d0f7304",
+      "story": "dbb56d0f7304",
+      "podcast": false,
+      "date": "2026-11-03T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "A birthday at Diamante sparked a dream: How First Tee is changing lives in Los Cabos",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORXp4ZXNDd3BoVUlVbzJDUkJhZXl1SnBCZHZlNDJxdVBZNzIwQkJQbjMtSlRldTM2cnJybjZ2NHRlSVUtYVlPc08wTjhlWUdhNmlOVTZnajZXRXhTaXNteVVHN211UnhZUmcxd2F4SnVMaXZYRGp6YzZMS1NMVFdBVTRrN3B0eFo3ZWxWb0JqZ2tOZm5qU1lBREg4Z2didERZdEJVZnV6M0pmUUFQRDZDZzN6Yl9NVU5XM1FSWmNoODZwd1dBa1hzaGppZTJsNlo1MHJocElFdG9oLTU5X3VpVVgtOUFLbkw5S01oQjMtUk5kMHdzN2VQdmtNbk9wUQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "3cac22765b65",
+      "story": "4d2ba2450cf6",
+      "podcast": false,
+      "date": "2026-11-03T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "World Wide Technology Championship 2026: Dave Tindall's each-way picks from 22/1 to 45/1",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMnROTGMyamZUc3dqQl92ZWpEQmJBc0dTR2Z5bTBXM3RoZWFwZmdFZWFpdWpnMmthRFF5aXY1MEhacGtzd21PSlNTc0tyY09tY2hxUzRlLXRfNlNFdHNiWWk0MS03Rl9Bd3RrNmVhWDByTGpjN2E5X3lfcGdZeGVTQy1DNWQ2NjZaWXVDMzUxWWJELW1nMkNvVjU2dEl0ZjBfUzd0WjdScjdodTBPZnkwOFBIR3pUall6MC1XT04wQ1E1TlU1bkRGZ2tQZUw5QnRVWFFjWnpxLUt5WkEtdEHSAeYBQVVfeXFMTlBXUURJYnNrUzV3RGEycThySXc2U3JUWWRaNTVfbkVzdFlCaVFZMkxtZ0pCWi1Rd1VSSUFHUGVwMW1TUjBYYWltRk1IWHhSR0xRUjA3ZTZacDVUYndaTlBYU2Q1bFVZUFZzMlFKcmxnWHJpUU5GR2JtdUVaYV80NTViZDhlc2VMVmRFbjM4dFpaSnUzVDQ1RGpnaGFBY19RbUc1NjNxMXlVYTNoMmVNN3o2bm5HRjBVVWloYTQxcWhOTXBudUlCdE9UU0JvdDlIbzFtNm9uLUgxNHJnZVp4YWxYcUh0NXc?oc=5",
       "context": "",
       "modules": [
         "N/A"

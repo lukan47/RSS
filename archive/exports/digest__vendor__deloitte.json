@@ -1,8 +1,8 @@
 {
   "vendor": "Deloitte",
-  "generated": "2026-12-02 20:24 PHT",
-  "timestamp": "2026-12-02T12:29:54.142119+00:00",
-  "article_count": 16,
+  "generated": "2026-12-03 01:23 PHT",
+  "timestamp": "2026-12-02T17:29:12.487043+00:00",
+  "article_count": 18,
   "articles": [
     {
       "id": "f943d7673ca7",
@@ -17,6 +17,38 @@
       "context": "",
       "modules": [
         "Compliance Management"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "da463975307a",
+      "story": "da463975307a",
+      "podcast": false,
+      "date": "2026-12-01T14:26:34+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "iC Consult Appoints Carlo Gebhardt as CEO, Names New Board Leaders",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGZCYjZ6aHZ3VnZibzh1NWFvQzk5NGx5aklwYzY4MzgwYUZxdTVMM1Awb3g2azZGbzRjYktUcU92TS1aR3NQaVJSdjIxYVdiTERpMHFkcVJJV3hack95cXVycVVWOUxaSVBKU0JMRDNwSi1PRGFHT3JEMkxaRHp5dlpZYUg5Y2VHWWd5bWQ2M0NLS2pqaXBhWHZiOFBfLTlVR2pIQWtkQQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "f60224533f58",
+      "story": "f60224533f58",
+      "podcast": false,
+      "date": "2026-12-01T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Sovereign Workloads at the Edge: Edge Cyber Security",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVzhYR2FWVEdNRmhoS2NRNC1od2FDOEJVU3BKWjhHaW9xVVpyNF9UMVNQekJWdm0wdk10d0dpZEljUnNPWlNlaDVDeFpzLUMzYXFxc2xjcjFkSE9OZ0oxbk1CTGxXMVo3NWNpdFhMRG1fclJ3S3dBakVtM1BCNGR3dzVNNHNldFZWd0Zfa3dvN3dFNEw1NzlYZGdaei0zZTdHZVVReTl4eHpweWZlZ09hNnNlR05uMTJnVE1nWEJkRmdpZw?oc=5",
+      "context": "",
+      "modules": [
+        "Server & Workload Protection"
       ],
       "full_text": ""
     },
@@ -197,6 +229,22 @@
       "full_text": ""
     },
     {
+      "id": "8f7136e563e9",
+      "story": "8f7136e563e9",
+      "podcast": false,
+      "date": "2026-11-04T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Top 10: Incident Response Companies",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uSEwxbTRFcHB2aE1MTFJjdVlxTGZkUVUzTTEzOWlGY3lGZkVxMTZNRmVqWWY1YzQza3dPb3paWlpOdUpYMlhSMjRhbEdWQUZBQnNubTFfXzRONG5Ba2pmSllzYjV0M2NlbFVPV3pnYTk3cEpN?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "535571e9befd",
       "story": "535571e9befd",
       "podcast": false,
@@ -238,22 +286,6 @@
       "source": "Google News: Deloitte",
       "title": "Deloitte Unifies Oracle (NYSE: ORCL) Capabilities Under Single Business Group As AI Adoption Accelerates",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0w5Zkh5cEx6T3p2M09FVkRRQmFGVWpXUHpROGc0N2s1dWFWbHNHaVh5ZmNnYXZueEVqc1hRZ0RZckczZ3BLSmotNlZqam1uSEhSV0U4SFh6eExrSm1UcUFVZjFoNVVxZmd6VUtQbm1FT1ZpbXBjYnRzZTFONXRpbnpVZDRFSU9aaXBNSkM2NlFDenhHVFFIYmFJcnVwREttWE1UQXp0OGZrOGFZa2pwQ3dBNjJxY1hLOUVUY3lTaUxNTFExRUZKeDF1MFZwV2FIalF1aHdrd0ZvaDQ5eEt3MmdHNUo?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "967ced2aa085",
-      "story": "967ced2aa085",
-      "podcast": false,
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "Product & Roadmap",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "Deloitte expands Oracle alliance with new business group",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYnM4NGtOTWpaWVpRNUhRUUdzQXJNSldjN0xzYkVkenVvRWVCVnBrVi0zVnBZZXlVeEdXWUlJTTdnVmN4Z2k0blFQcG1GcVRoX25hbXJxZXlmb3RiV25fdzJzSWc1LTcwcDhHU1pqTk81a0I1cHY5bVBsN0xYOXUyc3JBVjlVcFN2bTFQbjln?oc=5",
       "context": "",
       "modules": [
         "N/A"

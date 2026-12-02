@@ -1,4 +1,117 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+7e9a25f90a2f,7e9a25f90a2f,2026-12-02 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,AI Security; Identity Security Posture Management,Article,2027: The Year Your Most Trusted Employee Doesn't Have a Heartbeat,https://www.levelblue.com/blogs/levelblue-blog/2027-the-year-your-most-trusted-employee-doesnt-have-a-heartbeat,"According to research, expect AI-driven vulnerability discovery to push exploitation past phishing as the favorite way in","Every year the predictions pretty much write themselves. AI will change everything, ransomware will get worse, and the skills shortage will deepen. All true, all safe, and all a little beside the point.
+
+I've spent the last few weeks reading the 2027 forecasts from Gartner Inc., the UK's NCSC and a dozen other vendors. They agree on where we're headed: agentic AI on both sides of the fence, attacks at machine speed, identity under siege. Fine. But almost all of them tell 2027 as a story about technology outpacing people.
+
+My hot take, and I'll happily put money on it, is that 2027 is the year the industry finally learns the answer to AI risk isn't more AI. It's judgment, applied earlier, by people who know what normal looks like in their own business.
+
+Think about what's coming. Every enterprise is about to field a team of tireless, brilliant, and very literal digital workers. They will carry out whatever task they're given, including the wrong one, at machine speed, at 3 a.m., and none of them will ever ask ""are you sure?""
+
+Here's how I see the year playing out.
+
+Prediction 1: The insider threat stops having a heartbeat
+
+Organizations should consider the risks associated with AI agents operating with elevated privileges and autonomous access to systems. Gartner has projected that, by 2028, 25% of enterprise breaches could involve AI agent abuse, highlighting the importance of strong identity, credential, and privilege-management practices.
+
+The numbers behind that are startling. Only one organization in six (16%) has formal guardrails around which third-party AI tools employees can bring in. About three in four have already caught unauthorized AI coding assistants in use, and half have watched employees sign themselves up for public agent platforms. Some security leaders call the coming wave of ungoverned ""agent sprawl"" the new Shadow IT, something LevelBlue experts have dubbed “GhostOps”.
+
+For twenty years we've built insider risk programs around people: screening, training, least privilege, behavior analytics. Now we're onboarding workers who never sleep, never forget, never complain and never say ""this seems wrong."" An agent with sweeping permissions and no supervision is really just a superuser nobody is watching, and this one happens to be fluent, tireless, and eager to please.
+
+The smart organizations will do for agents what they eventually learned to do for people. Each agent gets its own identity, its own scoped permissions, its own audit trail and its own offboarding process. Some security leaders are already pushing for every agent to carry its own identity instead of borrowing a shared service account. None of that is futuristic. It's basic hygiene.
+
+Prediction 2: Attackers stop stealing data and start stealing decisions
+
+This is the prediction I'd put real money on, because it completes a trend we're already living through.
+
+Some experts warn that in 2027 the prize stops being the data itself. The play becomes decision manipulation: tampering with inputs or business logic until autonomous systems start making damaging calls on supplier contracts, inventory and capital allocation. If you can quietly nudge the machine that signs the checks, why bother stealing the spreadsheet?
+
+I've been saying for a while that the defining risk of the AI era is the weaponization of trust. Attackers don't need to defeat a control if they can persuade a person to do what they want, and now they can persuade a process too. Decision manipulation points that same weapon at software. The attacker never has to beat your security. They just become a quiet, invisible advisor to it.
+
+A better firewall won't fix this. What helps is what one company calls decision traceability, a tamper-proof record of every consequential action an autonomous system takes: what went in, how it reasoned, and on whose authority. A machine can recommend a decision, but a human still has to own it, and if you can't explain how a decision was made, you don't really own it.
+
+Anticipate threats and protect your business with LevelBlue.
+
+Explore Services
+
+Prediction 3: The patch window dies and dwell time becomes a board metric
+
+Two clocks are running at once, and we're behind on both.
+
+On the attack side, recent reports find whole multi-stage intrusions finishing in seconds, and reconnaissance that used to take half a year now taking hours. Patch cycles measured in weeks or months can't keep up. Research data puts the median gap between an initial foothold and the next threat actor taking over at roughly 22 seconds. According to research, expect AI-driven vulnerability discovery to push exploitation past phishing as the favorite way in. Attackers will turn the old model on its head, weaponizing a new CVE first and looking for vulnerable targets afterward.
+
+On the defense side, security gets built into software runtimes instead of bolted on later. The SOC goes agentic, with agents handling detection, investigation and containment at machine speed, while continuous exposure management looks for weaknesses in your own environment before an attacker finds them.
+
+For the boardroom, this means that when attacks play out in hours, the only number that really matters is how quickly you can get the business back to a safe operating state. I expect time to contain to replace MTTR as the headline metric vendors compete on, and some analysts are already calling it. Prevention will never be perfect. In 2027, resilience stops being a slide in the deck and becomes a number the board tracks the way it tracks revenue.
+
+Prediction 4: Ransomware branches out
+
+Ransomware isn't going away. It's finding new ways to make money.
+
+The shift is already visible in the incident data. LevelBlue's latest TTP briefing found data theft in 83% of Q3 intrusions, up from 77% in Q2, while encryption fell from 77% to 67%. Extortion based on theft alone, with no ransomware deployed, was the fastest-growing category of the quarter. Attackers have learned that stealing pays as well as locking, and AI estates are the next thing worth stealing.
+
+One expert points to LLM jacking as the emerging extortion play, where attackers take over a victim's own AI estate and walk off with model weights, prompts and cloud GPU capacity. Gartner predicts that by 2030, 80% of organizations with public-facing AI will have been hit by a cost exhaustion attack, in which adversaries deliberately run up your AI bill. It suggests watching token spend the way you watch network traffic, as a security signal. Infoblox goes a step further and forecasts an entirely new category for the year, ""Agentic Denial of Service"".
+
+What ties these together is that attackers are following the money into our own AI investments. You don't need to encrypt something if you can simply bankrupt it.
+
+Prediction 5: Identity becomes the whole game, human, and machine
+
+Machine identities are multiplying faster than our IAM systems were ever built to handle. 94% of organizations say their volumes climbed over the past year, and 58% have already been hurt when an AI-linked machine identity was compromised. Some estimates suggest machines will soon outnumber humans in the identity directory by as much as 80 to 1.
+
+The human side isn't getting any easier. Our own frontline incident data at LevelBlue shows MFA failing in 79% of the business email compromise incidents where it was deployed, because attackers talked victims into registering the attacker's own device over the phone. And in 41% of organizations, someone has already picked up a call and spoken with a deepfake according to Gartner research.
+
+Put those together and the identity agenda for 2027 is fairly clear. Phishing-resistant MFA has to be the floor, not the ceiling. Identity for agents needs to be designed for agents instead of bolted onto human IAM. And the help desk, the one place where trust is assumed, needs to be re-engineered before it becomes the way in.
+
+Prediction 6: The money follows outcomes, not dashboards
+
+Worldwide information security spending will reach $276 billion in 2027, and it's flowing fastest toward whatever reins in the attack surface that agents and cloud workloads open up: zero trust, threat intelligence, and exposure management.
+
+The more interesting change is in how people buy. Customers are drowning in dashboards, and they're starting to ask a harder question: what measurable difference are you making to my risk? In 2027 the lines between vendor, MSSP, and trusted advisor blur until they more or less disappear. Managed security, MDR, incident readiness, and resilience services will keep accelerating, because customers want someone who can tell them whether they can withstand an attack and help them prepare for the one that's inevitable. The channel, with its services mindset and local expertise, is on the right side of that shift.
+
+Where I part ways with the hype: The human stays in the loop
+
+This is where I split from the loudest forecasts. The UK's NCSC assessed that even attackers are unlikely to field fully automated, end-to-end advanced intrusions before 2027 is out, and that skilled humans will stay in the loop on their side of the fence too. If the attackers can't fully automate, defenders shouldn't pretend they can either.
+
+Analysts expect roughly half of security operations to pair AI with human-in-the-loop response by 2027. I'd point to that last phrase. Security takes judgment, business context and risk decisions that don't automate cleanly. The analyst isn't going anywhere in 2027. The good ones will become ten times more valuable, with agents doing the grunt work so they can do the thinking.
+
+The Kaizen close
+
+There's a concept I come back to constantly, Kaizen, which means continuous, incremental improvement. I think it's the most underrated strategy in cybersecurity, because resilience isn't something you buy once. It's a muscle you build a little each day: one agent inventory, one recovery rehearsal, one phishing-resistant rollout, one hard conversation about what trust means when the one on the other end might be a machine.
+
+Cybersecurity has always been about protecting the seams, the places where systems, processes and people meet. In 2027 those seams multiply: human to machine, agent to agent, decision to decision. The organizations that win won't be the ones with the most AI. They'll be the ones that pair it with people whose judgment has been sharpened by years in the field.
+
+The machines are arriving by the thousand. Make sure someone still owns the outcome.
+
+Sources
+
+Google: Security 2027, November 11, 2026
+
+Google Cloud CISO Perspectives: Security Forecast 2027, November 9, 2026
+
+Gartner Top Strategic Technology Trends for 2027, October 20, 2026
+
+Gartner Top Trends in Cybersecurity, 2027, November 13, 2026
+
+Gartner: The Agents You Can’t See Can Still Create Risk, September 30, 2026
+
+Gartner: Four Critical Threats Requiring Urgent Improvement from Cybersecurity Leaders, June 2, 2026
+
+Gartner IT Symposium/Xpo 2026 Barcelona, Day 3, November 11, 2026
+
+Software Strategies: Nine Cybersecurity Trends for 2027, November 13, 2026
+
+NCSC: Impact of AI on the cyber threat from now to 2027, May 7, 2025
+
+Forbes: The Patching Grace Period Is Over, October 30, 2026
+
+Infoblox 2027 Tech Predictions, November 12, 2026
+
+Frost & Sullivan: AI in Cybersecurity, November 12, 2026
+
+AhnLab ISF 2026 (Gartner ThreatScape coverage), July 22, 2026
+
+Security Operations 2027 Predictions (Cybersecurityos), October 21, 2026
+
+LevelBlue TTP Briefing Q3 2026, October 28, 2026"
 adc82ae9b4ae,adc82ae9b4ae,2026-11-25 15:00 UTC,Vulnerabilities & Patching,LevelBlue,LevelBlue Blog,Vulnerability Management; Threat Intelligence; Attack Path Prediction,Article,Microsoft Perception (formerly Project Perception): When Exploits Move at Machine Speed,https://www.levelblue.com/blogs/levelblue-blog/microsoft-project-perception-when-exploits-move-at-machine-speed,[1] GTIG's later 2026 analysis found that zero-day exploitation had risen only marginally,"What Microsoft Perception Means for Security Teams
 
 The bottom line
@@ -591,44 +704,3 @@ Alert on the physical outcome. Independent temperature or process alarms can cat
 Test it. Product (hardware/firmware) and OT- focused penetration testing finds the forgotten device before an attacker does.
 
 The freezers in Sweden, Belgium, and France were doing exactly what they were built to do, until someone else told them otherwise. The lesson is simple: if it runs code, it can be compromised. And if your business depends on it, you can't afford to pretend it's just an appliance."
-9ac210864eb7,9ac210864eb7,2026-11-03 15:00 UTC,Business & Industry News,LevelBlue,LevelBlue Blog,Threat Intelligence,Article,LevelBlue Named Editor's Choice for Managed Detection and Response in the 2026 Top InfoSec Innovators Awards,https://www.levelblue.com/blogs/levelblue-blog/levelblue-named-editors-choice-for-managed-detection-and-response-in-the-2026-top-infosec-innovators-awards,LevelBlue has been named Editor's Choice for Managed Detection and Response (MDR) in Cyber Defense Magazine's Top InfoSec Innovators awards for 2026,"LevelBlue has been named Editor's Choice for Managed Detection and Response (MDR) in Cyber Defense Magazine's Top InfoSec Innovators awards for 2026. The award was announced on October 20, 2026, during CyberDefenseCon 2026 in Orlando, Florida.
-
-It's a recognition we're especially proud of. MDR sits at the heart of what LevelBlue does every day: helping organizations detect threats faster, respond with confidence, and stay one step ahead of attackers.
-
-About the Top InfoSec Innovators Awards
-
-Now in its 14th year, Cyber Defense Magazine's awards program honors the cybersecurity companies doing the most to get ahead of tomorrow's threats. Winners are chosen by a panel of industry veterans and investors, including Ron Gula of Gula Tech Adventures, Gary Miliefsky of Cyber Defense Media Group, Katie Gray of In-Q-Tel, and Robert R. Ackerman Jr. of DataTribe.
-
-The Top InfoSec Innovators are announced each fall at CyberDefenseCon, an invitation-only gathering of top global CISOs. This year's list recognizes 147 companies, and you can see the full list of 2026 winners on the Cyber Defense Awards site.
-
-""LevelBlue embodies three major features we judges look for with the potential to become winners: understanding tomorrow's threats, today, providing a cost-effective solution and innovating in unexpected ways that can help mitigate cyber risk and get one step ahead of the next breach,"" said Gary S. Miliefsky, Publisher of Cyber Defense Magazine.
-
-Eliminate threats quickly and precisely with proven MDR.
-
-Learn More
-
-What sets LevelBlue MDR apart
-
-As the world's largest pure-play managed security service provider, LevelBlue brings together intelligence-led security, AI-powered managed services, and deep cyber expertise to stop threats faster. Our MDR offering draws on the combined strengths of Trustwave, Cybereason and Alert Logic, each a long-standing name in detection and response, now united under one roof.
-
-That combination gives customers:
-
-Round-the-clock detection and response from experienced security operations teams
-
-Threat intelligence that turns visibility across thousands of organizations into faster, better-informed action
-
-Incident response readiness, so organizations know exactly what to do when an alert becomes an incident
-
-Flexibility to protect cloud, hybrid and on-premises environments, including regulated and high-risk industries
-
-A track record of recognition
-
-This is the third year in a row that LevelBlue has been named a Top InfoSec Innovator, and the latest in a long run of Cyber Defense Magazine honors for the teams that now make up LevelBlue.
-
-In 2025, LevelBlue was named Market Leader for Managed Security Service Provider (MSSP), Most Innovative for Threat Exposure Management and Publisher's Choice for Unified Threat Management. In 2024, we won Best Solution for MDR Provider, plus Publisher's Choice honors in Security Consulting and Threat Intelligence, and in 2023, AT&T Cybersecurity (now LevelBlue) was named Most Innovative in Threat Intelligence. Trustwave, now part of LevelBlue, built its own MDR track record in Cyber Defense Magazine's sister program, the Global InfoSec Awards, announced each spring at RSAC. It was named Market Leader for Global Managed Threat Detection and Response in 2021, Best Solution for both Cloud MDR Provider and Global MDR Service Provider in 2022, and Editor's Choice for MDR Service Providers in 2023. Across the two programs, LevelBlue and Trustwave have now been recognized for MDR in five of the last six years.
-
-Thank you to our teams and customers
-
-This recognition belongs to our security operations teams, who work around the clock to detect and stop threats, and to the customers who trust us to protect what matters most.
-
-We're grateful to Cyber Defense Magazine and its judges for this recognition. To learn how LevelBlue MDR can help your organization detect and respond to threats faster, explore our MDR services or talk to an expert."

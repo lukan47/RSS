@@ -1,9 +1,28 @@
 {
   "vendor": "Zscaler",
-  "generated": "2026-12-02 20:24 PHT",
-  "timestamp": "2026-12-02T12:29:54.571273+00:00",
-  "article_count": 4,
+  "generated": "2026-12-03 01:23 PHT",
+  "timestamp": "2026-12-02T17:29:12.918254+00:00",
+  "article_count": 5,
   "articles": [
+    {
+      "id": "df0c65759444",
+      "story": "df0c65759444",
+      "podcast": false,
+      "date": "2026-12-02T16:42:22+00:00",
+      "category": "Product & Roadmap",
+      "vendor": "Zscaler",
+      "source": "Orca Security Blog",
+      "title": "Zero Trust for Wherever Your Cloud Grows Next: Introducing Orca\u2019s Zscaler ZPA Dashboard",
+      "link": "https://orca.security/resources/blog/zero-trust-for-wherever-your-cloud-grows-next-introducing-orcas-zscaler-zpa-dashboard/",
+      "context": "Instead of treating every uncovered account the same, the dashboard surfaces the top accounts outside ZPA with the most critical CISA Known Exploited Vulnerabilities,...",
+      "modules": [
+        "Cloud Risk Management",
+        "Zero Trust Secure Access",
+        "Server & Workload Protection",
+        "Data Security Posture Management"
+      ],
+      "full_text": "Key Takeaways\n\nOrca now includes an out-of-the-box Zscaler ZPA dashboard that appears automatically once the Zscaler ZPA integration is configured. No custom views to build.\n\nThe dashboard compares ZPA coverage against Orca\u2019s live inventory of VMs and cloud accounts, ranked by critical CISA KEV vulnerabilities, sensitive data exposure, and risk level.\n\nThe ZPA dashboard updates with every Orca scan, meaning Zero Trust coverage and asset visibility scale with your environment instead of being reviewed once a year.\n\nCloud Risk Scales, Your Cloud Security Must Too\n\nMost organizations designed their Zero Trust architecture around the applications and environments that existed at the time. Since then, the cloud has kept moving. Development teams spin up new accounts and workloads every week. Migrations shift applications between regions and providers. Acquisitions bring in environments that haven\u2019t been fully inventoried.\n\nNone of that implies that Zero Trust isn\u2019t working, however, it does mean that Zero Trust has to keep pace with the cloud. This often starts with a question many teams struggle to answer quickly: Which cloud assets are published through Zscaler Private Access (ZPA), which aren\u2019t, and which of those carry critical risks?\n\nTraditional processes usually require stitching together cloud inventory, ZPA configuration, vulnerability data, and exposure analysis across separate tools and teams. With network and Zero Trust teams owning one view and cloud security teams owning another, the net effect is a manual reporting exercise that\u2019s out of date well before the next audit cycle.\n\nHolding Today\u2019s Cloud Up Against ZPA\n\nThe Zscaler ZPA dashboard puts those views side by side. Built on the Orca and Zscaler ZPA integration, which maps ZPA application segments to the private IPs and internal DNS names of the virtual machines Orca scans with Orca\u2019s own cloud risk context.\n\nThe dashboard is ready the moment the integration is configured, and surfaces everything you need to know about your ZPA story:\n\nHow much of the cloud does ZPA cover today? An overview shows how many VMs and cloud accounts are covered by ZPA and how many aren\u2019t, giving teams a current baseline in one glance.\n\nWhich accounts outside ZPA carry the most risk? Instead of treating every uncovered account the same, the dashboard surfaces the top accounts outside ZPA with the most critical CISA Known Exploited Vulnerabilities, criticality and priority are always front and center.\n\nWhat sensitive data is exposed? A breakdown by data type, including cryptographic keys, private keys, high-entropy secrets, and configuration file credentials show what\u2019s at stake on publicly exposed VMs.\n\nWhere should teams start? Top 10 lists rank VMs by Orca risk level and CISA KEV vulnerabilities by severity, giving teams a short, manageable priority list.\n\nThe ZPA dashboard can be further tuned to the parts of the environment each team owns, so a cloud platform team, a Zero Trust architect, and a CISO all work from the same dashboard at the layer that matters to them.\n\nFrom Dashboard to Decision\n\nEvery view on the dashboard is backed by the Orca context behind it by verifying whether a VM is covered by a ZPA application segment, how it\u2019s exposed, and what to fix first. An asset outside ZPA isn\u2019t automatically a problem, however, asset context empowers teams to make decisions on which assets need ZPA, which need remediation, and which need no action.\n\nBecause the dashboard updates with every Orca scan, this isn\u2019t a one-time review. New accounts and workloads show up as they appear, and gaps teams have closed stay closed.\n\nCloud Asset Intelligence Meets Zero Trust\n\nThe dashboard combines two kinds of ZPA context with Orca\u2019s view of your cloud. Trusted ZPA traffic is recognized in exposure analysis, so analysts spend less time on benign alerts and can focus on exploitability. Application segments are mapped to the VMs Orca scans, so every asset published through ZPA is labeled in Orca.\n\nMP4 link: https://drive.google.com/file/d/1QU0bjRuQ-CnJUP-r-ZFHUaMap7pF_lM9/view?usp=drive_link\n\nTogether, Zscaler and Orca connect who can reach an application with what\u2019s running in the cloud and how much risk it carries. Read more in our ZPA integration blog, or see the integration guide for setup.\n\nFor Partners and Teams Running Both Platforms\n\nFor organizations that already run Orca and Zscaler, the dashboard turns a recurring architecture question into a standing view. Cloud security, network security, and Zero Trust teams can review the same data, agree on priorities, and track whether coverage keeps up as the environment grows.\n\nFor system integrators and service partners who support Zscaler customers, it creates a practical starting point for a cloud coverage review. Orca\u2019s agentless discovery establishes the cloud estate baseline within hours of connecting. The dashboard then shows where ZPA coverage and cloud risk intersect, giving partners a scoped, prioritized list of applications to review with the customer, from extending ZPA coverage to remediating exposed workloads.\n\nSecurity for the Companies That Build\n\nEvery team that builds in the cloud expands the environment Zero Trust has to cover. Orca gives security teams the deep, accurate context to see everything they run, prioritize what matters, and act on it in the tools they already use. The Zscaler ZPA dashboard brings that context to Zero Trust, so your strategy protects the cloud you have today and keeps up with the one you build next.\n\nSee It in Action\n\nTake the guided tour of the Zscaler ZPA dashboard, read the integration guide, or visit the Orca and Zscaler partner page. To see the dashboard against your own environment, schedule a personalized 1:1 demo."
+    },
     {
       "id": "74c053dc6149",
       "story": "74c053dc6149",
@@ -27,7 +46,7 @@
       "id": "417c25e32b3d",
       "story": "417c25e32b3d",
       "podcast": false,
-      "date": "2026-11-24T12:54:24+00:00",
+      "date": "2026-11-24T08:00:00+00:00",
       "category": "Business & Industry News",
       "vendor": "Zscaler",
       "source": "Google News: Optiv",

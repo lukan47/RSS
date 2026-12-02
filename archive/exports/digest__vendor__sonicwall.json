@@ -1,7 +1,7 @@
 {
   "vendor": "SonicWall",
-  "generated": "2026-12-02 20:24 PHT",
-  "timestamp": "2026-12-02T12:29:54.499535+00:00",
+  "generated": "2026-12-03 01:23 PHT",
+  "timestamp": "2026-12-02T17:29:12.846109+00:00",
   "article_count": 25,
   "articles": [
     {
@@ -134,6 +134,23 @@
       "full_text": ""
     },
     {
+      "id": "9687500644cb",
+      "story": "081c375d1d33",
+      "podcast": false,
+      "date": "2026-11-09T08:00:00+00:00",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "SonicWall",
+      "source": "Google News: SonicWall",
+      "title": "SonicWall releases patches for 7 flaws in its firewalls, most involving unauthenticated access",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVkxKRzdEWjBMX0gzdS1qbXJEZ2x1akJYTHBheWJZR1BxN2ZIRlR3X25KeU9fR0c1cjl1SjYxdEFheTM2N2hxeWlKU1NXeTNMOTVMLWN5azhnamUxYnNTMnNNejJ1WnRFNkE4YXVKZTRkMTg5MlhOX1BCUWUzbHc3ODZZYmxNSzQtUEs2ZW53aWUyY2g1cG11U3JMcG8tbTRXLS1hTE8tY2pORU8xaE1OUTdVb3hTdWlVZHQ2MnZMeHdmTEdpenhjVUlzXzMxSm1iZkJLZ2RvWQ?oc=5",
+      "context": "",
+      "modules": [
+        "Vulnerability Management",
+        "Network Security"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "30a7ea46b02c",
       "story": "30a7ea46b02c",
       "podcast": false,
@@ -147,23 +164,6 @@
       "modules": [
         "Vulnerability Management",
         "Identity Security Posture Management",
-        "Network Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "9687500644cb",
-      "story": "081c375d1d33",
-      "podcast": false,
-      "date": "2026-11-09T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "SonicWall",
-      "source": "Google News: SonicWall",
-      "title": "SonicWall releases patches for 7 flaws in its firewalls, most involving unauthenticated access",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVkxKRzdEWjBMX0gzdS1qbXJEZ2x1akJYTHBheWJZR1BxN2ZIRlR3X25KeU9fR0c1cjl1SjYxdEFheTM2N2hxeWlKU1NXeTNMOTVMLWN5azhnamUxYnNTMnNNejJ1WnRFNkE4YXVKZTRkMTg5MlhOX1BCUWUzbHc3ODZZYmxNSzQtUEs2ZW53aWUyY2g1cG11U3JMcG8tbTRXLS1hTE8tY2pORU8xaE1OUTdVb3hTdWlVZHQ2MnZMeHdmTEdpenhjVUlzXzMxSm1iZkJLZ2RvWQ?oc=5",
-      "context": "",
-      "modules": [
-        "Vulnerability Management",
         "Network Security"
       ],
       "full_text": ""
@@ -237,23 +237,6 @@
       "full_text": ""
     },
     {
-      "id": "378d46c954ed",
-      "story": "cc151ef5bac0",
-      "podcast": false,
-      "date": "2026-11-09T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "SonicWall",
-      "source": "Google News: SonicWall",
-      "title": "SonicWall Patches Exploited MFA Bypass Vulnerability",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa2NwRGZ6dVVfTm8xR2J6c2ZvNjh4OF8yb1ZaYjhIMmdVYkk0ajBweFg3UHVNekYwZkZpb2l0T1ZNajh3VFJBb08ybTZRRWxxR0FNRG1ab1BucFJYZlVaTjdJcE9oYVVLUU9aVjJrc1diN1pXa3JIWjhkNE1SbHhGQ0RoUGVIUTM3RmpOM1dhUlRHVnhWNFd2Ng?oc=5",
-      "context": "",
-      "modules": [
-        "Identity Security Posture Management",
-        "Vulnerability Management"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "0453b93eab3d",
       "story": "0453b93eab3d",
       "podcast": false,
@@ -317,6 +300,24 @@
       "context": "",
       "modules": [
         "Identity Security Posture Management",
+        "Network Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "c000a9fd8939",
+      "story": "c000a9fd8939",
+      "podcast": false,
+      "date": "2026-11-07T08:00:00+00:00",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "SonicWall",
+      "source": "Google News: SonicWall",
+      "title": "Hackers Exploit SonicWall SSL-VPN Vulnerability to Bypass Multi-Factor Authentication in Active Attacks",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZaHJKUVotLU5PVjBUdUN0NWpBRkhUYTFmWmNYdVVqVWFjazluRTRqR0d5aF9hdnVJT0tmdWNuemVyc3dqWFRPUjlwWEdlUllxOWNzbmNJb3pNc3FNYkE1YWZzVlHSAWpBVV95cUxOMmdaRjR5VjBWNjROV3c5cFBVR3lxX0hVMU1tWGhBa0tWQ0NJa2w4a3pOdnFGUnJqTXhtZEEtRFVRZ05VVlRBWVJkbDZVbGp6MURueTlzNEkya1picFlnWE85OFBGY0JkLURB?oc=5",
+      "context": "",
+      "modules": [
+        "Identity Security Posture Management",
+        "Vulnerability Management",
         "Network Security"
       ],
       "full_text": ""

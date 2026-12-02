@@ -773,52 +773,6 @@ Gartner does not endorse any company, vendor, product or service depicted in its
 Gartner and Magic Quadrant are trademarks of Gartner, Inc., and/or its affiliates.
 
 The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems appeared first on Microsoft Security Blog."
-cfcdce9b6b9a,cfcdce9b6b9a,2026-12-01 12:53 UTC,"Policy, Legal & Compliance",Microsoft Security,Databreaches.net,Data Security Posture Management,Article,HK: Privacy Commissioner urges mandatory data breach reporting after criticising large firms,https://databreaches.net/2026/12/01/hk-privacy-commissioner-urges-mandatory-data-breach-reporting-after-criticising-large-firms/,Erwin Wong reports: Privacy Commissioner for Personal Data Ada Chung Lai-ling said on 1st December during a radio programme that some large corporations have failed to meet...,"Erwin Wong reports: Privacy Commissioner for Personal Data Ada Chung Lai-ling said on 1st December during a radio programme that some large corporations have failed to meet basic information security standards, noting that some organisations leave purchased protective software unactivated or fail to change default passwords amid a recent wave of cyberattacks. She added that..."
-3cb38d44b8a9,3cb38d44b8a9,2026-12-01 06:56 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Bleeping Computer,Identity Security Posture Management; Email and Collaboration Security,Article,Microsoft rolls out Entra ID MFA checks to block automated fraud,https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/,""" This change affects Microsoft 365 customers using text messages or voice for Entra ID multifactor authentication and will trigger CAPTCHA alerts only for MFA attempts flagged...","Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA).
-
-""Starting mid-November 2026, Microsoft Entra ID will add risk-based CAPTCHA verification for SMS and voice MFA to prevent automated fraud,"" it noted in a recent Microsoft 365 Message Center update.
-
-""Some users who use SMS or voice for MFA may be asked to complete a risk-based anti-bot verification step (CAPTCHA) before Microsoft sends an SMS verification code or initiates a verification call.""
-
-This change affects Microsoft 365 customers using text messages or voice for Entra ID multifactor authentication and will trigger CAPTCHA alerts only for MFA attempts flagged as potential automated fraud.
-
-Microsoft also warned customers that restrictive firewalls, proxies, or web filtering settings may prevent SMS or voice MFA if the verification experience cannot load.
-
-To work around that and allow Arkose Labs authentication verification challenges to complete, administrators must allow outbound HTTPS traffic on TCP port 443 from user devices to required arkoselabs.com endpoints.
-
-Recent Entra ID security improvements
-
-Two months ago, Microsoft also reminded Entra ID admins to migrate users to phishing-resistant methods such as passkeys, QR code authentication, FIDO2 security keys, and other Entra ID-supported sign-in methods to avoid sign-in disruptions after SMS and voice authentication are retired in February 2027.
-
-Admins with Authentication Policy Administrator, Global Reader, or Security Reader roles can find users with SMS or voice authentication with the Entra SMS/Voice Policy Scanner PowerShell script.
-
-However, as Microsoft also noted, the SMS and voice authentication retirement process applies only to Microsoft Entra ID workforce tenant authentication scenarios, not to Azure AD B2C or Microsoft Entra External ID customer identity scenarios.
-
-Microsoft retired SMS first-factor sign-in for Microsoft Entra ID Free tenants in August because of increased phishing, fraud, and account compromise risks, and it no longer enables SMS sign-in for newly created tenants.
-
-It also began rolling out passkey support for phishing-resistant passwordless authentication to Microsoft Entra‑protected resources from Windows devices starting in late April, and it made passkeys the default authentication experience for the Entra ID enterprise identity service in September.
-
-Detailed guidance on deploying and managing phishing-resistant Entra ID passwordless authentication is available on this dedicated documentation page.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-New Google Authenticator update locks iOS 27 users out of accounts
-
-Fake OpenAI, SpaceX events used to steal Microsoft, Google accounts
-
-Microsoft urges Entra ID admins to migrate users to passkeys
-
-The MFA Gaps Attackers are Still Exploiting
-
-Fake 2FA and AI apps on Microsoft Store hide backdoors"
 0d5341a68a8d,0d5341a68a8d,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Datadog Security Labs,Identity Security Posture Management; Code Security,Article,Age of Entitlement: Attacking Entra's access packages,https://securitylabs.datadoghq.com/articles/entra-access-packages-part-2-escalations/,This post demonstrates how an attacker with access to certain access packages or ID Governance management roles can escalate their access to privileged roles,"Key points
 
 In the previous post in this series, we covered how Entra's entitlement management and access packages function. We also reviewed how access packages may be configured to assign privileged access, even though direct access of privileged Entra roles is prevented.
@@ -1561,7 +1515,6 @@ November 10, 2026: N-able publishes an advisory and CVE record for CVE-2026-1259
 November 25, 2026: Rapid7 requests clarity on whether CVE-2026-129271 (Published Nov 17) is a duplicate of CVE-2026-125958 (Published Nov 10).
 
 November 30, 2026: This disclosure."
-38a643d26e5e,38a643d26e5e,2026-11-30 13:17 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Databreaches.net,Compliance Management,Article,"Hong Kong to revive plans to fine privacy violators, offer cybersecurity support",https://databreaches.net/2026/11/30/hong-kong-to-revive-plans-to-fine-privacy-violators-offer-cybersecurity-support/,"Leopold Chen, Edith Lin, and Eric Jiang report: Hong Kong will revive shelved legislative proposals to empower the privacy watchdog to levy fines, regulate data processors and...","Leopold Chen, Edith Lin, and Eric Jiang report: Hong Kong will revive shelved legislative proposals to empower the privacy watchdog to levy fines, regulate data processors and limit how long firms can retain personal information, while offering free cybersecurity scans after a surge in cyberattacks in the city. The government unveiled the raft of new..."
 79476c79f593,79476c79f593,2026-11-30 00:00 UTC,Vulnerabilities & Patching,Microsoft Security,Claude Blog,AI Security; Vulnerability Management; Cloud Risk Management,Article,Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud,https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud,"This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)","Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
 
 This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
@@ -2866,6 +2819,57 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
 
 The post The risks of device code authentication for AI coding agents appeared first on Microsoft Security Blog."
+7970b101c8a3,7970b101c8a3,2026-11-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Huntress Blog,Email and Collaboration Security; Endpoint Security; Identity Security Posture Management; Threat Intelligence,Article,Huntress Delivers 24/7 Response for Microsoft Defender Incidents Across Endpoints and Microsoft 365,https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365,"Huntress Managed ITDR detections first identified the activity, while Microsoft Entra ID Protection independently flagged the same attacker infrastructure as known threat actor...","Microsoft Defender sees a huge amount of attacker activity, and if you run Microsoft 365 E5 or Defender Suite for Business Premium, you're already paying for that visibility. But when Defender flags a potential attack, someone has to open the incident, understand what happened, and decide how to respond while the attacker is still inside.
+
+That someone can now be the Huntress SOC. Through an expanded integration, Huntress now ingests incidents from across the entire Microsoft Defender ecosystem so our analysts can investigate what Defender finds, determine whether there's an active threat, and respond to the attack. Your team gets 24/7 SOC support for Microsoft security tools, without having to investigate and respond to those incidents on your own.
+
+""We integrate with the Microsoft Defender Suite because organizations of every size need Defense in Depth, and the signals Microsoft customers already own are another layer that makes that defense stronger. The results are already real: Defender Suite signal + Huntress detections, combined, uncovered a token-replay campaign that compromised 97 accounts across 79 organizations. That's what defense in depth looks like: all layers working together.""
+
+Adam Bates, Vice President of Product Management, Huntress
+
+Full Defender Ecosystem Visibility Actioned By The Huntress SOC
+
+Huntress has always leveraged Microsoft signals from Defender for Endpoint and Microsoft Defender Antivirus. Now, the Huntress platform has expanded our integration to bring the rest of the Defender suite along.
+
+Defender for Identity, Defender for Office 365, Defender for Cloud Apps, and Entra ID Protection all send incident data and context to the Huntress Agentic Security Platform. A phishing email caught by Office 365, a risky OAuth app flagged by Cloud Apps, and a compromised-account verdict from Entra ID Protection all land in front of an analyst, even when no device is involved. Your team doesn't stitch these signals together or sort the queue by severity. Our SOC does that, then sends you a report that says what happened and what we did about it.
+
+Expanded Detections to Catch More Attacks
+
+When an attacker replays a stolen session token, no machine in your environment does anything wrong. The target is the account. That's typical of what Defender sees: 85% of medium- and high-severity incidents in a recent two-week period had no device-related evidence at all. So Huntress doesn't wait for a hostname. Each incident goes on the endpoints it involves, the protected identities it names, or both.
+
+A Defender incident tells you what Microsoft concluded, but our analysts want to know what else happened. Using Defender's advanced hunting, the SOC can query the raw data in your own Microsoft tenant, going back as far as 30 days. An analyst can pull the process tree from the machine behind a credential theft alert, check whether the same tool turned up on other devices, or follow a suspicious sign-in to see what that account did next. Huntress sets its own per-tenant query limits so our hunting never eats into the Microsoft quota your other tools share. What you get back is a report built on what happened in your environment.
+
+Real-world results that have already protected organizations
+
+We've already put Huntress and Microsoft data to work against real attackers.
+
+From July 14 to September 22, 2026, Huntress tracked a token-replay campaign targeting Microsoft 365 accounts across 79 organizations. The campaign was first surfaced by a Microsoft alert, backed by intelligence from the Microsoft Threat Intelligence Center (MSTIC). Attackers used techniques including adversary-in-the-middle phishing, where a fake sign-in page relays the victim's login to Microsoft and captures the session token issued after they complete MFA. By replaying that token, the attackers could access the account without entering a password or completing another MFA prompt.
+
+WHAT HUNTRESS FOUND
+
+Figure 1: Overall statistics of the activity Huntress observed
+
+The attackers gained access to accounts without compromising customer endpoints. Once inside, they registered rogue devices and their own authenticator apps to maintain access, then created inbox rules to hide their communications from the account owners. In one case, an attacker used a hijacked mailbox to send a payroll-related email to an outside accountant and hid the accountant's replies, giving the victim little chance to spot the exchange.
+
+Huntress Managed ITDR detections first identified the activity, while Microsoft Entra ID Protection independently flagged the same attacker infrastructure as known threat actor IP addresses across multiple customer environments. Those Microsoft signals gave our analysts additional context on the activity they were already investigating, showing how the two sources can support the same investigation.
+
+This campaign is the reason we rebuilt the pipeline. It now attaches incidents like these to identities and signals every affected account, including when one incident names several of them.
+
+If you suspect a token replay compromise, revoke the user's sessions and reset the password. A reset alone leaves attacker-registered devices and MFA methods in place, so audit both in Entra ID afterward.
+
+One more way Huntress strengthens your Microsoft security
+
+Huntress has been helping organizations get more from their Microsoft security for a while now. This integration adds to what's already in place:
+
+Investigating and responding to signals from Microsoft Defender for Endpoint and Microsoft Defender Antivirus, paired with Huntress's own endpoint telemetry. Because Huntress runs its own agent, the SOC can contain and remediate on the machine itself and doesn't stop at filing a ticket.
+
+Managed ISPM hardens Microsoft 365 environments to protect against misconfigurations and over-privileged accounts before an attacker can use them as a way in. It helps organizations implement best-practice controls and Conditional Access Policies, stay ahead of configuration drift through continuous enforcement, and improve their Microsoft Secure Score.
+
+Managed ITDR stops identity attacks in Microsoft 365 as they unfold, to deliver identity protection for attacks like credential theft, session hijacking and rogue OAuth apps. Its new Adversary Infrastructure capability takes one organization's incident and turns it into a Conditional Access block across every eligible, opted-in P1 tenant the same day.
+
+Get full‑fidelity Microsoft security, operationalized for lean teams
+
+If your Microsoft tenant and Defender for Endpoint is already connected to Huntress, Huntress is now automatically leveraging the extended set of your Defender ecosystem data. If you're new to Huntress, book a demo and we'll walk you through how we help you maximize the value you receive from your Microsoft licensing."
 3e1184f2838a,3e1184f2838a,2026-11-17 00:08 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Email and Collaboration Security; Threat Intelligence; Endpoint Security,Article,High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors,https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/,"Enable Zero-hour auto purge (ZAP) to help retroactively neutralize phishing, spam, or malware messages that were delivered before new threat intelligence became available","In this article
 
 Phishing attack overview
@@ -3777,7 +3781,6 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
 
 The post SCKit abuses ScreenConnect to deploy remote access and target technician sessions appeared first on Microsoft Security Blog."
-4585b198cc67,4585b198cc67,2026-11-12 08:00 UTC,General Security News,Microsoft Security,Google News: Deloitte,N/A,Article,Deloitte 100 | Continued growth raises stakes for Cincinnati private companies,https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWlY2Z1M2N0FyNENGUk11WURJakI3VlBYNUFGUHJ2NHZrNUNlN3VmU1diejRRaWgzSmRCdG1fTU1rOFhtVHZYLWpkX0hOZWxlNDZRZENTNWFoRXFLajJyaWR3c1IwcVVDRDFvZ2dJMlctdGttVlhlcXg1YlBJeXh1eGpLcFFZTEwxanpwWklDY0c3OXFWVHBJNXdrSkNfR19PQk91Q0pYVlBFRW1aVFJBWWhwVlR3YzNUSWs4MWswMXRCdFhLM2pJNVJoVDhqMTVYMWRTbm00NW1CZVE1QUpSdXBB?oc=5,,
 13c0fe01dd3a,13c0fe01dd3a,2026-11-11 23:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Palo Alto Unit 42,AI Security; Threat Intelligence; Attack Surface Discovery; Vulnerability Management,Article,ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know,https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/,"Unit 42 Incident Response and Managed Threat Hunting teams observed this activity across multiple organizations and sectors, without exploiting a single software vulnerability","A rapidly expanding ecosystem of AI-enabled tools such as ARTEX and CyberStrikeAI — marketed for red teaming and penetration testing — are being used by attackers to execute offensive operations autonomously.
 
 Their footprint is already substantial. Unit 42 has observed ARTEX used in intrusion attempts against multiple targets.
@@ -4028,7 +4031,7 @@ Speaking to Infosecurity, Bales confirmed that N-able's account was accurate and
 N-able president and CEO John Pagliuca took the opposite view, arguing that ""publishing exploit code before customers have had the chance to act doesn't make anyone safer. It hands attackers a head start,"" he told Infosecurity.
 
 Neither the release notes nor N-able's statement say how the seven CVEs map to the 33 Able2Shell issues, and PoC code for all 33 remains public."
-c2144bee8896,a3d815e35bcf,2026-11-11 00:55 UTC,Vulnerabilities & Patching,Microsoft Security,Tenable Blog,Vulnerability Management,Article,Able2Shell: Frequently asked questions for reported N-able N-central zero-day vulnerabilities,https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities,"As of November 10, there are no details available for any threat actor activity connected to Able2Shell exploitation","N-able released a hotfix for N-central that fixes seven CVEs after a researcher published proof-of-concept code for 33 alleged zero-day vulnerabilities. The researcher says one attack chain needs no credentials.
+c2144bee8896,a3d815e35bcf,2026-11-11 00:55 UTC,Vulnerabilities & Patching,Microsoft Security,Tenable Cyber Exposure Alerts,Vulnerability Management,Article,Able2Shell: Frequently asked questions for reported N-able N-central zero-day vulnerabilities,https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities,"As of November 10, there are no details available for any threat actor activity connected to Able2Shell exploitation","N-able released a hotfix for N-central that fixes seven CVEs after a researcher published proof-of-concept code for 33 alleged zero-day vulnerabilities. The researcher says one attack chain needs no credentials.
 
 Key Takeaways
 

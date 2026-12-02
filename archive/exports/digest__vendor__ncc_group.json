@@ -1,7 +1,7 @@
 {
   "vendor": "NCC Group",
-  "generated": "2026-12-02 20:24 PHT",
-  "timestamp": "2026-12-02T12:29:54.336442+00:00",
+  "generated": "2026-12-03 01:23 PHT",
+  "timestamp": "2026-12-02T17:29:12.688707+00:00",
   "article_count": 11,
   "articles": [
     {
@@ -21,15 +21,15 @@
       "full_text": ""
     },
     {
-      "id": "65ff83ec4bd5",
-      "story": "65ff83ec4bd5",
+      "id": "856328a259e6",
+      "story": "856328a259e6",
       "podcast": false,
-      "date": "2026-11-25T22:10:48+00:00",
-      "category": "General Security News",
+      "date": "2026-11-22T08:00:00+00:00",
+      "category": "Policy, Legal & Compliance",
       "vendor": "NCC Group",
       "source": "Google News: NCC Group",
-      "title": "NCC Group Earns UK Cyber Adversary Simulation Assurance",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGtsY3lwMWs2OXo1WkdES3JWbUlHY21lVFJ3NE1UUmVndnBWa2RrOXNsajQ0UWJsMlNZN3FRSnJ6V0FiLVczOV9iN3dLQ0owZkVzS2YzVS1WcFVBLW9BQWE4NnFidUFwb0xRX3NYbEQxcG9sUmhmXzZ6OF9TU29DNEdEYnJJUjJmcHhkc3F0OTJieE1r?oc=5",
+      "title": "FIOR AI Gateway Completes NCSC Cyber Resilience Assessment With No Unmet Security Claims",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaC1XS21UdHlmdGE5YkZudWdOdjRDS3JjS3hGTC1pNWlkLWRYNFI5TDgwQzB1MkNVLUduY2VnVTcxUUF5LTRoeUwxYmVkaHhta3pDMFk2WHl3OWk0d1ozR3kwNms5RS1ZeDVPTnBpMjcyajREQ3ZRczlmRzJPQkhZbjZQc202QlR2LU4wTnJfY0lmMHlvUVhuNVNvRVJsWHhGbE1adkxqVVJMWWRCdE5rNDNfdnpHMHVPR0hkWWxWSERKd3otdGQ4?oc=5",
       "context": "",
       "modules": [
         "N/A"

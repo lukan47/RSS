@@ -1,4 +1,25 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+af8f6ad49103,2da76c031fe3,2026-12-02 16:00 UTC,Business & Industry News,Fortinet,Fortinet Blog,Other/General,Article,Fortinet Named a Challenger in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems,https://feeds.fortinet.com/~/975426845/0/fortinet/blogs~Fortinet-Named-a-Challenger-in-the-Gartner-Magic-Quadrant-for-Integrated-Security-Operations-Center-Systems,"FortiGuard teams continually update its threat detection analytics, automation playbooks, reports, and other content to help customers keep pace with emerging threats","Powered by FortiGuard Labs
+
+FortiGuard Labs expertise and services are integral to FortiAnalyzer. FortiGuard teams continually update its threat detection analytics, automation playbooks, reports, and other content to help customers keep pace with emerging threats. Ongoing updates to indicators of compromise (IOCs) and other services support threat investigation and hunting. Meanwhile, the FortiGuard Outbreak Detection Service provides timely intelligence on global threat outbreaks, automatically updating FortiAnalyzer with relevant detection analytics and reports.
+
+Integration across the Fortinet AI-Native Security Fabric
+
+The Fortinet AI-Native Security Fabric delivers unified networking, endpoint protection, cloud security, and SecOps into a collaborative, automated ecosystem. FortiAnalyzer serves as the Security Fabric data lake, leveraging shared intelligence and native integrations to enable end-to-end visibility, centralized detection, rapid investigation, and fabric-wide response.
+
+FortiAnalyzer and the FortiSOC platform
+
+FortiAnalyzer is part of the broader Fortinet AI SOC Portfolio, anchored by the FortiSOC platform. ISOC is effectively the entry point or foundational tier of FortiSOC for midsized enterprises and lean security teams seeking turnkey SOC capabilities. As organizations mature and require broader SIEM, SOAR, and advanced SOC functionality, FortiSOC scales to support larger and more sophisticated SecOps.
+
+Explore FortiAnalyzer to learn more or request a demo or contact your Fortinet account team or authorized partner to discuss your SecOps needs.
+
+Gartner, Magic Quadrant for Integrated Security Operations Center Systems (SOC), Angel Berrios, Kevin Schmidt, Eric Ahlm, 24 November 2026.
+
+Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
+
+Gartner and Magic Quadrant are trademarks of Gartner, Inc., and/or its affiliates.
+
+This graphic was published by Gartner, Inc. as part of a larger research document and should be evaluated in the context of the entire document. The Gartner document is available upon request from Fortinet."
 83381b83939c,83381b83939c,2026-12-01 14:00 UTC,"Policy, Legal & Compliance",Fortinet,Fortinet Blog,Threat Intelligence,Article,Fortinet to Join INTERPOL General Assembly to Advance Cybercrime Disruption,https://feeds.fortinet.com/~/975275897/0/fortinet/blogs~Fortinet-to-Join-INTERPOL-General-Assembly-to-Advance-Cybercrime-Disruption,"Fortinet will bring experience from its ongoing research and operational partnerships, focusing on making collaboration a lasting capability as criminal methods continue to evolve","Fortinet will take part in the 94th INTERPOL General Assembly, to be held November 30–December 3, 2026, in Hong Kong, China. The gathering is INTERPOL's supreme governing body, bringing together delegations appointed by the governments of its 196 member countries. It provides a forum for member countries to determine the organization’s priorities, policies, and strategic direction. The INTERPOL General Assembly meets once a year, and the governing body considers all the major decisions affecting general policy, including the resources needed for international cooperation, working methods, and finances. These decisions are in the form of resolutions. This year’s agenda focuses on disrupting transnational organized crime, developing new policing capabilities, and tackling AI-enabled crime and terrorism.
 
 During the INTERPOL General Assembly, Derek Manky, chief security strategist and global VP of threat intelligence at FortiGuard Labs, will participate in a panel focused on combatting AI-enabled crime and terrorism, sharing industry perspectives on the importance of public-private cooperation in supporting INTERPOL’s efforts to disrupt transnational cybercrime.
@@ -461,89 +482,6 @@ Operational independence means critical systems can keep running during disconne
 FortiGuard Labs conducts research worldwide, and organizations can deliver critical FortiGuard Security Services across their own networks. FortiManager can serve as a local FortiGuard server, providing antivirus and intrusion prevention system (IPS) updates, along with web and email filtering ratings and lookups. This gives managed FortiGate devices a local source for services backed by global threat research.
 
 In fully air-gapped environments, administrators can manually import supported update packages. Where connectivity is permitted, FortiManager can synchronize those updates with the FortiGuard Distribution Network."
-0398342ff4a5,0398342ff4a5,2026-11-16 16:00 UTC,General Security News,Fortinet,Fortinet Blog,Network Security,Article,Training Cybersecurity Students in Real-World Environments,https://feeds.fortinet.com/~/973076492/0/fortinet/blogs~Training-Cybersecurity-Students-in-RealWorld-Environments,"Over three years, students progress from foundational concepts to enterprise technologies, hands-on labs, certifications, and increasingly complex projects that mirror the...","When students begin a career in cybersecurity, they quickly discover that security rarely exists in isolation. Networks, cloud services, remote access, monitoring, troubleshooting, and business continuity all intersect, and practitioners need to understand how those pieces work together.
-
-That reality shapes how GIBZ Academy, a Fortinet Academic Partner in Switzerland, approaches cybersecurity education. Over three years, students progress from foundational concepts to enterprise technologies, hands-on labs, certifications, and increasingly complex projects that mirror the environments they will encounter in the workplace.
-
-The result is an approach built on a simple principle: Students should have the opportunity to work with cybersecurity as it is actually used before they enter the workforce.
-
-Cybersecurity Across the Curriculum
-
-At GIBZ, cybersecurity is not confined to a specialized topic at the end of a student’s studies. It is integrated throughout the three-year curriculum, allowing students to build their understanding progressively as they develop broader IT and networking skills.
-
-That structure matters. Cybersecurity is difficult to understand when it is separated from the systems it is designed to protect. Students need to understand networking, infrastructure, access, applications, and operations, as well as how to secure them.
-
-To support that approach, GIBZ has incorporated Fortinet content into two core modules: IM_S4 Enterprise Security focuses on network security, including FortiGate administration and FortiAnalyzer. IM_S6, Enterprise Security II, builds on that foundation with more advanced topics, such as troubleshooting and SD-WAN.
-
-The program also introduces students to ethical hacking and network defense, giving them opportunities to consider cybersecurity from multiple perspectives. They learn how attackers approach systems, how defenders respond, and how enterprise technologies are used to mitigate risk.
-
-Learning on Enterprise Technology
-
-One of the defining features of the GIBZ program is its use of technologies students are likely to encounter in professional environments.
-
-Before partnering with Fortinet, the school used open-source firewall platforms such as OPNsense and pfSense to teach networking and security concepts. Those platforms provided a solid foundation for learning, but the partnership gave GIBZ the opportunity to place students directly in front of enterprise security technology and the capabilities they are likely to encounter in the field.
-
-Students work with features such as web filtering, antivirus scanning, advanced threat protection, proxy functions, SD-WAN, FortiAnalyzer, and other capabilities used in modern security operations.
-
-The difference goes beyond the technology itself. Students learn how enterprise security is configured, managed, analyzed, and troubleshot, rather than learning firewall concepts only in theory.
-
-From Student Project to Security Architecture
-
-GIBZ student Miguel Fernandes demonstrated this progression in his diploma thesis, in which he designed and implemented a multitenant captive portal solution using multiple Fortinet technologies.
-
-The architecture used FortiAuthenticator as a VM within a dedicated FortiGate vDOM environment, with FortiAnalyzer providing centralized logging and FortiManager scripts automating branch-site provisioning for multiple tenants. FortiADC provided Layer 7 application delivery and web application firewall protection within the authentication flow.
-
-The project required multiple security and networking components to work together. Guest users connected through Wi-Fi and were directed to the hosted captive portal, where their credentials were validated by FortiAuthenticator. After authentication, users received controlled, time-limited internet access.
-
-For a student project, the significance is not simply the number of Fortinet products involved. It is the architectural thinking required to integrate authentication, routing, logging, automation, application delivery, and security controls into a single working solution.
-
-That is the difference between learning how a technology works and learning to solve a problem with it.
-
-The Lab Experience
-
-Hands-on learning plays a central role in that progression. GIBZ currently has two physical labs equipped with 12 FortiGate 40F devices and plans to expand the lab environment by adding switches and access points, giving students additional opportunities to explore wireless networking and zero-trust network access.
-
-The physical equipment adds another dimension to the learning experience. Students work directly with devices, ports, cabling, configurations, and the practical constraints of managing physical infrastructure.
-
-GIBZ also uses structured Fortinet labs to introduce students to the technology. As their skills develop, students can progress from guided virtual exercises to physical hardware and then to more complex projects that integrate multiple technologies and concepts.
-
-For Miguel, that progression made the learning experience meaningfully distinct from traditional classroom instruction. “The Fortinet labs allowed me to work in hands-on, realistic environments with clearly structured tasks, a completely different experience from traditional classroom learning,” he says. “I could work at my own pace, take more time on challenging tasks, and didn’t have to wait for others to move forward.”
-
-The value of that approach extends beyond familiarity with individual products. Students have opportunities to make mistakes, investigate what went wrong, and develop the confidence to work through unfamiliar problems.
-
-Certifications That Validate the Learning
-
-Certifications provide another measure of that progression. Three GIBZ teachers, along with 14 students, have earned Fortinet certifications. Six students have also earned higher-level Fortinet certifications.
-
-For students, those credentials provide a way to demonstrate knowledge and practical experience with technologies recognized across the industry. For instructors, they offer an additional way to align classroom learning with professional expectations.
-
-Miguel saw that connection firsthand, particularly through his work with SD-WAN and ADVPN. ""Through this program, I gained deep knowledge of Fortinet products, especially SD-WAN technology and ADVPN. These are complex, modern networking concepts that I was able to explore in detail and really understand from the ground up.""
-
-The experience also strengthened his sense of career readiness. ""Fortinet is one of the most widely adopted network and security vendors, with a constantly expanding Secure Fabric ecosystem. Many companies rely on Fortinet, which makes this knowledge directly relevant and valuable for my career.""
-
-Bringing Education Closer to Industry
-
-GIBZ sees its partnership with Fortinet as a way to bring education closer to the technologies, skills, and expectations students will encounter after graduation.
-
-That connection extends beyond the classroom. Some GIBZ students already use Fortinet technologies in their own companies or with customers through organizations such as IT-Point and InfoGuard. Those connections matter because cybersecurity education must align with workforce requirements. Employers need graduates who understand network operations, security controls, and how modern systems are evolving. Students need opportunities to build those skills before they are expected to apply them professionally.
-
-GIBZ also aims to expand industry engagement across the Swiss states of Zug, Schwyz, Nidwalden, Obwalden, and Lucerne. InfoGuard and IT-Point are expected to support Fortinet events, helping connect students, educators, and local industry players.
-
-In a field facing an ongoing shortage of skilled professionals, those connections can help bridge the gap between education and employment. Students gain a clearer view of the work they are preparing to enter, while industry can engage with developing talent earlier in the pipeline.
-
-Looking Ahead
-
-GIBZ expects interest in cybersecurity to continue growing. Many students currently study systems engineering with a focus on cybersecurity and show strong interest in areas such as network defense and ethical hacking.
-
-The school is also exploring ways to expand its curriculum to include security operations. GIBZ is interested in developing a new module on SOC operations that leverages Fortinet eSOC capabilities. This would enable the school to introduce students to additional areas of security practice, including monitoring, investigation, incident response, and operational workflows.
-
-That would build naturally on the progression already underway in the program: from networking and security fundamentals to enterprise technologies, to hands-on troubleshooting and architecture, and eventually to the operational processes used by security teams.
-
-GIBZ offers one example of what that approach can look like. By integrating cybersecurity across the curriculum, providing students with access to enterprise technology, combining virtual and physical labs, supporting industry certifications, and strengthening connections with employers, the school helps students build practical skills before they begin their careers.
-
-For many students, their first meaningful encounter with cybersecurity need not wait until after graduation. At GIBZ, it is already part of the classroom experience.
-
-Learn more about the Fortinet Academic Partner Program and how academic institutions are preparing the next generation of cybersecurity professionals. Find an Authorized Academic Partner."
 b49e3ddf2669,3e4ac69c82a1,2026-11-12 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security,Article,T-SQL Being Abused to Deliver Malware on Compromised MS SQL Servers,https://feeds.fortinet.com/~/972883538/0/fortinet/blog/threat-research~TSQL-Being-Abused-to-Deliver-Malware-on-Compromised-MS-SQL-Servers,"We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help...","Conclusion
 
 This analysis examined a campaign that abuses exposed Microsoft SQL Server instances to deliver additional malware. The payload, a UPX-packed Go binary that uses the Naabu scanner, retrieves a target IP range from its C2 server, probes TCP port 1433 to identify reachable servers, and records each successful response in Result.txt.
@@ -730,52 +668,3 @@ hxxps://gitee[.]com/lspxgit/nocode/raw/master/address[.]txt hxxps://github[.]com
 Files
 
 d9020e64482821585245bf29fc96a046395b33d8e1830e17eeb949a2eb16a4d0"
-771582dac28b,48d4132c3d42,2026-11-02 14:00 UTC,Product & Roadmap,Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security; Phishing Simulations,Article,BITTER Expands Its Arsenal with PapRAT,https://feeds.fortinet.com/~/972208619/0/fortinet/blog/threat-research~BITTER-Expands-Its-Arsenal-with-PapRAT,"We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help...","Conclusion
-
-This campaign illustrates how BITTER combines native Windows tools with custom malware to establish and maintain access to targeted systems. The first infection chain uses ftp.exe, curl, scripts, and scheduled tasks without deploying a traditional malware executable, potentially reducing visibility for endpoint controls focused on executable files. The other two chains deliver PapRAT through LNK files and MSI installers, enabling system reconnaissance, file manipulation, secondary payload delivery, screenshot capture, and remote command execution.
-
-PapRAT’s C++ and Rust implementations indicate continued investment in BITTER’s toolset. The Rust variant expands the implant’s command set from eight to eleven, adding PowerShell execution, a sleep directive, and a clean exit command. These changes underscore the importance of monitoring malicious behavior across scripting tools, scheduled tasks, and installer activity alongside detecting known malware signatures.
-
-Organizations should treat unexpected LNK files, URL shortcuts, disk images, and MSI packages with caution, particularly when delivered through unsolicited messages. Combining user awareness with controls that detect suspicious execution chains and outbound C2 traffic can help limit exposure to campaigns that blend legitimate Windows functionality with custom malware.
-
-Fortinet Protections
-
-Fortinet customers are already protected from this campaign with FortiGuard’s Web Filtering and AntiVirus services as follows:
-
-The URLs associated with this campaign are rated as Malicious Websites by the FortiGuard Web Filtering service.
-
-FortiGuard Antivirus service detects the associated DLL files and DB files, as well as the fileless SectopRAT payload file, with the following AV signatures.
-
-LNK/Agent.BC!tr LNK/Agent.F!tr W64/PapRAT.A!tr W32/WmRAT.A!tr
-
-Fortinet FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service, and each solution includes the FortiGuard AntiVirus engine. As a result, customers using these products already have up-to-date protections.
-
-To stay informed of new and emerging threats, you can sign up to receive future alerts.
-
-We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help end users identify and protect themselves against phishing attacks.
-
-The FortiPhish Phishing Simulation Service, together with Fortinet’s Security Awareness and Training Service, uses real-world phishing scenarios to train and test employees against common social engineering tactics. By improving users’ ability to recognize and respond to suspicious content—especially during high-risk periods of distraction or urgency—these services help reduce the risk of successful phishing and malware attacks.
-
-IOCs
-
-Hostnames
-
-netmansrvdns[.]com rappellingaart[.]com
-
-URLs
-
-hxxps://techtalkhelp[.]com/talk.log hxxp://www[.]rivingtonclarks[.]com/beautiQuewonders/banaNa.php hxxps://goodnfortunes[.]com/ucl.php hxxps://felixfuturenext[.]com/Epistemological/ hxxp://gomescareerplans[.]com/docs
-
-SHA256
-
-LNK
-
-a3081df333ca7f18bd90d10a45125ab5011dcf9d2806feae2935f09cab07da4c e3992f8c945b0761242377cba32d91b0a390c7cecd79478439843d93e6d2b76b ccefbdec2718d864d9d33c743aabfcef88a8d7904d1c598bfcf15cf5f3591c88
-
-PapRAT
-
-569a21b519aaac8c92f653d708ab6ef34e3f38ea967f47e041d1e2425f6a4b33
-
-WmRAT
-
-411c0b9a2f98b927d806a685faf0c1ab1005647b4816157008892347fb88546b"

@@ -1,4 +1,405 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+8b7f5e7a9b34,8b7f5e7a9b34,2026-12-02 14:42 UTC,General Security News,SentinelOne,Help Net Security,Mobile Security; Vulnerability Management,Article,WhatsApp starts logging out iPhone users on older iOS versions,https://www.helpnetsecurity.com/2026/12/02/whatsapp-ios-update-iphone-malware/,"” “This is not a WhatsApp vulnerability,” the company stressed in a notice posted to its Help Center, explaining that the malware abuses a flaw in older versions of the iPhone’s...","Opening an infected website is enough to compromise an iPhone running an older version of iOS, with no app download or extra click needed, WhatsApp warned.
+
+The Meta-owned service says it is taking “immediate steps” to protect users. Accounts that show signs of compromise are logged out, and their owners have to update iOS before they can sign back in, while people on vulnerable versions of the operating system are starting to see a warning inside the app.
+
+“Over the coming weeks all users running a vulnerable iOS version will be required to update, even if we haven’t detected signs of an attack,” WhatsApp said, adding that anyone registering a new account will need “an updated and secure iOS version” too.
+
+“Please update your iOS today. Help your parents and friends update theirs too,” WhatsApp head Kunal Shah posted on X. “We urge everyone across the tech industry to amplify this alert.”
+
+“This is not a WhatsApp vulnerability,” the company stressed in a notice posted to its Help Center, explaining that the malware abuses a flaw in older versions of the iPhone’s operating software. “Once a phone is compromised, attackers can take over any app on that device.”
+
+The notice leaves out the affected iOS versions, the people behind the attacks and the number of victims, though outdated iPhones have previously been hit by two browser-based exploit kits, Coruna and DarkSword. The DarkSword attacks led Apple to release iOS 18.7.7 in April, so iPhone users who had stayed on iOS 18 could get protection without moving to iOS 26.
+
+WhatsApp tells iPhone owners to install the latest iOS update (Settings > General > Software Update) and advises against using jailbroken phones.
+
+For a phone that may already be infected, the company lists a factory reset as a last resort and notes that it wipes every app, photo, file and message on the device. “It can’t be undone, so back up anything you want to keep first,” WhatsApp advises."
+fb9405c77887,fb9405c77887,2026-12-02 14:00 UTC,"Policy, Legal & Compliance",SentinelOne,SentinelLabs,Other/General,Article,"LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/,"This talk speaks to threat intelligence analysts, policymakers and researchers interested in export controls, illicit procurement networks, or the geopolitics of AI compute","In this LABScon26 presentation, Melissa Griffith examines what it means when export-controlled semiconductors turn up where they should not. Her examples run from a field-programmable gate array (FPGA) recovered from Russian munitions in Ukraine to Nvidia GPUs listed on online marketplaces. Successive rounds of export controls against Russia, Iran and China have not stopped the chips moving, and policymakers want to know how worried they should be.
+
+Melissa argues that the debate has been stuck between two positions. One treats chip diversion as a geostrategic emergency, and the other dismisses it as a routine enforcement problem. She separates the strategic decision to impose controls from the tactical work of enforcing them, and asks how far success at one level carries over to the other.
+
+To answer that, she contrasts two cases at opposite ends of the scale: drones that need a few dozen chips each, and AI data centres that need hundreds of thousands of GPUs. Along the way she looks at how chips are moved illicitly, and why estimates of diversion into China vary by more than an order of magnitude. She also asks what the reaction to DeepSeek reveals about the assumptions behind the policy debate.
+
+This talk speaks to threat intelligence analysts, policymakers and researchers interested in export controls, illicit procurement networks, or the geopolitics of AI compute.
+
+About the Author
+
+Dr. Melissa K. Griffith is a Lecturer in Technology and National Security at Johns Hopkins University School of Advanced International Studies (SAIS) as well as affiliated faculty with the Alperovitch Institute and a senior advisor to the Emerging Technologies Initiative. From cybersecurity to tech security, she works and publishes at the intersection between technology, national security, and economic statecraft with a specialization in cybersecurity, semiconductors, and artificial intelligence.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here."
+74338838be26,74338838be26,2026-12-02 09:00 UTC,"Policy, Legal & Compliance",SentinelOne,Tenable Blog,Attack Surface Discovery; Compliance Management; Vulnerability Management; Threat and Exposure Management,Article,Start with exposure: a BOD 26-04 compliance playbook for federal agencies,https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies,"Vulnerability Priority Rating (VPR), Asset Criticality Rating (ACR), and Asset Exposure Score (AES) add KEV status, exploit maturity, and exposure context to each finding","CISA’s BOD 26-04 replaces one flat deadline to remediate every KEV with five risk-based tiers. The final compliance deadline is Dec. 7. Learn how federal civilian agencies can start with exposure, work the shortest clocks first, and prove the fixes with Tenable.
+
+Key takeaways
+
+BOD 26-04 replaces one flat deadline to remediate KEVs with four variables and five tiers, from three days with forensic triage to fix on system upgrade.
+
+Exposure is the one variable agencies control, and removing public exposure moves a finding to a longer window.
+
+The Dec. 7 deadline requires full alignment with the Vulnerability Response Timeline and continuous tagging of publicly exposed assets.
+
+Tenable Security Center and Tenable One Vulnerability Management both support the directive, and Tenable One adds exposure context from across your attack surface.
+
+Why CISA BOD 26-04 replaces flat KEV deadlines with risk-based remediation
+
+CISA Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk replaces catalog- and CVSS-based vulnerability deadlines with a risk-tiered remediation model for federal civilian agencies. It revokes BOD 22-01 (Reducing the Significant Risk of Known Exploited Vulnerabilities) and BOD 19-02 (Vulnerability Remediation Requirements for Internet-Accessible Systems).
+
+Instead of one flat deadline to remediate Known Exploited Vulnerabilities (KEVs), CISA now asks federal civilian agencies to weigh four variables and place each vulnerability finding in one of five tiers (see the chart below). Those tiers range from three days with forensic triage to deferral to fix on system upgrade.
+
+Current trends illustrate why CISA moved away from flat KEV deadlines:
+
+Remediation is slipping. Per Verizon’s 2026 Data Breach Investigations Report, as cited by CISA, in 2025, organizations fully remediated only 26% of KEV vulnerabilities, down from 38% the year before, and the median time to full resolution rose to 43 days.
+
+Attackers are moving faster. AI-assisted tooling shortens the time threat actors need to build targeted exploits. CISA added both PHP2Shell CVEs to KEV on Oct. 26, six days after the PHP project announced them, and set an Oct. 29 federal due date.
+
+KEV status alone does not tell the whole story. Java4Shell (CVE-2026-114938), published Nov. 17, is a remote code execution (RCE) flaw in OpenJDK that, according to the researchers who found it, can let attackers run code on common Java applications without logging in. It is not on KEV, and reported exploitation attempts are not confirmed. That is when exposure and impact should guide what your organization fixes first. Tenable has also identified more than 4,400 vulnerabilities that are automatable, grant total system control, and have a proof of concept available, but are not yet on KEV.
+
+The final compliance deadline is Dec. 7. By then, agencies must show full alignment with the Vulnerability Response Timeline and continuous tagging of publicly exposed assets.
+
+What BOD 26-04 changes
+
+Four variables per CVE:
+
+Asset exposure (whether an asset is publicly exposed), the only variable agencies determine
+
+KEV status
+
+Automatable (whether an attacker can automate exploitation)
+
+Technical impact (total or partial control)
+
+CISA supplies the rest through the KEV catalog and the Vulnrichment Program. Agencies no longer need CVSS to prioritize.
+
+The four variables place each finding in one of five tiers on CISA’s Vulnerability Response Timeline. The table shows every combination, with tiers numbered here by timeline:
+
+Tier
+
+Timeline
+
+Publicly Exposed
+
+On KEV
+
+Automatable
+
+Technical Impact
+
+Tier 1
+
+3 days + forensic triage
+
+Yes
+
+Total
+
+3 days + forensic triage
+
+Yes
+
+No
+
+Total
+
+3 days + forensic triage
+
+No
+
+Yes
+
+Total
+
+Tier 2
+
+3 days
+
+Yes
+
+Partial
+
+3 days
+
+Yes
+
+No
+
+Yes
+
+Total
+
+Tier 3
+
+14 days
+
+Yes
+
+No
+
+Partial
+
+14 days
+
+Yes
+
+No
+
+Yes
+
+Partial
+
+14 days
+
+Yes
+
+No
+
+Total
+
+14 days
+
+No
+
+Yes
+
+Partial
+
+14 days
+
+No
+
+Yes
+
+No
+
+Total
+
+14 days
+
+No
+
+Yes
+
+No
+
+Partial
+
+Tier 4
+
+60 days
+
+Yes
+
+No
+
+Partial
+
+60 days
+
+No
+
+Yes
+
+Total
+
+60 days
+
+No
+
+Yes
+
+Partial
+
+Tier 5
+
+Fix on system upgrade
+
+No
+
+Total
+
+Fix on system upgrade
+
+No
+
+Partial
+
+Exposure is the one variable agencies control. Removing public exposure moves a finding to a longer window, and a KEV addition tightens it. Only the top two tiers carry a three-day deadline.
+
+Beyond the tiers, four things change how agencies run remediation:
+
+Prioritize risk over volume. The order of work comes from evidence of exposure, exploitation, automation, and impact, not from how many patches are open.
+
+Forensic triage for Tier 1 findings, which combine KEV status and total technical impact with public exposure or automatable exploitation. CISA presents the steps as best practice, not a requirement, and every timeline is a maximum. Patching closes the hole, but it does not evict an attacker who is already inside. Tenable data shows that 83% of actively exploited CVEs yield total system control, so most KEV findings on publicly exposed systems will call for triage.
+
+Compliance by Dec. 7 includes full alignment with the Vulnerability Response Timeline and continuous tagging of every publicly exposed asset with agency, sub-agency, environment, exposure status, and asset type. Automated Continuous Diagnostics and Mitigation (CDM) reporting carries forward from the directive’s earlier requirements.
+
+Measurable results where progress shows up as findings closed inside their window, not as scans run or patches applied. For board and leadership reporting, see the Tenable CISO guide to BOD 26-04 risk metrics.
+
+To learn more about the directive, read our BOD 26-04 FAQ and how Tenable helps federal agencies comply.
+
+Tenable One Vulnerability Management with CISA’s SSVC data (KEV status, Automatable, and Technical Impact) for each CVE
+
+How Tenable helps federal agencies prioritize and track BOD 26-04 remediation
+
+New findings arrive every day, exposure shifts, and the KEV catalog keeps growing. There is always another finding to rank.
+
+To meet BOD 26-04 requirements, the Tenable One Exposure Management Platform can help your organization get visibility into your exposures, so you can decide what’s due first, fix it, and prove it is fixed.
+
+Tenable Security Center and Tenable One Vulnerability Management both support BOD 26-04 compliance.
+
+Tenable Security Center
+
+Tenable Security Center, Tenable’s on-prem vulnerability management solution, shows where each finding stands against BOD 26-04:
+
+BOD service level agreement (SLA), CISA Stakeholder-Specific Vulnerability Categorization (SSVC) decision, and internet-facing filters and columns in analysis views, dashboards, and reports
+
+A Time Left countdown measured against the directive’s remediation deadlines
+
+CISA SSVC data from the Vulnrichment program, delivered through the plugin feed
+
+Asset tagging and CDM reporting
+
+Forensic triage identification for Tier 1 findings
+
+Tenable Security Center shows the BOD SLA, SSVC decision, and Time Left metrics for each finding
+
+Tenable One Vulnerability Management
+
+Tenable One Vulnerability Management, Tenable’s cloud-based vulnerability management solution, supports BOD 26-04 with:
+
+BOD SLA, SSVC decision, and internet-facing filters and columns in analysis views and dashboards
+
+A CISA SLA due date measured against the directive’s remediation deadlines
+
+CISA SSVC data from the Vulnrichment program, delivered through the plugin feed
+
+Asset tagging and CDM reporting
+
+Forensic triage identification for Tier 1 findings
+
+Tenable's BOD 26-04 dashboard shows KEV findings by technical impact and remediation tier, with SLA compliance for findings due in 3, 7, or 14 days
+
+Tenable One Exposure Management Platform
+
+Tenable One extends that with exposure context from across your attack surface:
+
+Tenable One Attack Surface Management discovers internet-facing assets from the outside in, which shows public exposure.
+
+Vulnerability Priority Rating (VPR), Asset Criticality Rating (ACR), and Asset Exposure Score (AES) add KEV status, exploit maturity, and exposure context to each finding.
+
+API integrations automate asset tagging and feed the federal CDM Dashboard.
+
+You can start with the deployment your organization already runs and follow these four steps:
+
+See: find exposures, starting with internet-facing assets.
+
+Prioritize: place each finding in a tier using KEV status, Automatable, and Technical Impact.
+
+Act: work the shortest clocks first and assign an owner to every tier.
+
+Prove: show findings closed inside their window, not scans run or patches applied.
+
+Here is how Tenable Security Center and Tenable One Vulnerability Management map to each BOD 26-04 requirement:
+
+BOD 26-04 requirement
+
+What the directive asks
+
+Tenable Security Center and Tenable One Vulnerability Management
+
+Asset exposure
+
+Identify publicly exposed assets
+
+Public Facing Asset Tag identified on the BOD 26-04 SLA settings
+
+KEV status
+
+Track KEV additions
+
+SSVC Signals: CISA KEV
+
+Automatable and Technical Impact
+
+Weigh Automatable and Technical Impact (total or partial)
+
+SSVC decision data sets the BOD SLA
+
+Tiered deadlines
+
+Meet the Vulnerability Response Timeline
+
+BOD SLA and due date against the directive's remediation deadlines, plus a Time Left countdown in Tenable Security Center
+
+Forensic triage
+
+Triage Tier 1 findings
+
+Forensic triage identification for Tier 1 findings
+
+Asset tagging and reporting
+
+Tag publicly exposed assets, report to CDM
+
+Tagging available from analysis views, dashboards, and queries, plus reports in Tenable Security Center
+
+How agencies can prepare for the CISA BOD 26-04 deadline
+
+Federal civilian agencies have until Dec. 7 to move CISA BOD 26-04 from written policy into daily operations. By Dec. 7:
+
+Every vulnerability finding needs a tier.
+
+Every tier needs a team that can meet its window.
+
+Every publicly exposed asset needs a tag.
+
+Tenable Security Center and Tenable One Vulnerability Management already capture the core vulnerability and threat telemetry to sort findings into BOD 26-04 tiers.
+
+Track those tiers, SLAs, and asset tags in six steps, including:
+
+Inventory publicly exposed assets and confirm each one is tagged.
+
+Enable BOD 26-04 SLA and designate the Public-facing asset tag for the organization.
+
+Map open KEV findings to the five tiers and identify what sits in Tier 1 and Tier 2.
+
+Replace one-size-fits-all patch lists with tiered work queues, so the short three-day list gets attention first, and longer windows don’t crowd it out.
+
+Assign an owner to every tier, and confirm each fix with a rescan so progress is evidence, not activity.
+
+Plan tagging and CDM reporting before the Dec. 7 deadline.
+
+The directive is tiered, not a flat 72-hour rule. In CISA’s initial analysis at one large civilian agency, only 1% of vulnerability instances fell into the three-day category. More than 60% were deferred to the next system upgrade.
+
+CISA’s message is to patch smarter, not harder: spend limited effort where attackers are most likely to strike.
+
+Start with exposure. Tenable’s analysis of the full CISA Vulnrichment corpus found that removing an asset from public exposure can move 76.7% of CVEs out of the compressed timelines and into the deferral tier.
+
+And because BOD 26-04 concentrates on the network edge, pair the tiers with zero trust basics such as hardening, segmentation, and phishing-resistant MFA, which CISA says address how attackers reach the core.
+
+Although BOD 26-04 applies to federal civilian agencies, many state, local, and education organizations also follow CISA BODs and can use the same exposure-first approach as a benchmark for their own vulnerability management programs.
+
+CISA BOD 26-04 related resources
+
+Learn more about how Tenable supports federal agencies:
+
+Operationalize CISA BOD 26-04 with Tenable One Exposure Management: how Tenable maps to the four variables, the tiers, and the Dec. 7 deadline.
+
+What is CISA BOD 26-04: impact on vulnerability remediation: what changed from BOD 22-01 and what it means for remediation.
+
+CISO reporting and risk metrics under BOD 26-04: how to report on the new directive.
+
+Patch Smarter, Not Harder: CISA's June 10, 2026 blog on how BOD 26-04 prioritizes patching by risk.
+
+CISA BOD 26-04 implementation guidance: the source for the tiers, dates, and CDM tags.
+
+PHP2Shell (CVE-2026-109618, CVE-2026-109619): critical PHP RCE FAQ: answers on the two PHP remote code execution flaws.
+
+PHP2Shell: why one exploit doesn't work everywhere: what a week of exploitation showed about the PHP flaws.
+
+Java4Shell (CVE-2026-114938): OpenJDK RCE vulnerability FAQ: what the flaw is, who is affected, and what to do now."
 20178c63418b,20178c63418b,2026-12-02 09:56 UTC,General Security News,SentinelOne,Help Net Security,Other/General,Article,US startups chasing funding are lured to Europe and robbed of crypto,https://www.helpnetsecurity.com/2026/12/02/fbi-tech-startup-investment-fraud/,The supposed investors ask founders to meet in Europe to finalize the deal,"Criminals posing as European venture capitalists are targeting US tech startups with months-long investment talks that end in stolen cryptocurrency, the FBI has warned. The impostors use public information from investment websites or conferences to identify potential targets.
 
 How the scam works

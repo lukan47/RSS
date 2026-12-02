@@ -1,7 +1,7 @@
 {
   "vendor": "KPMG",
-  "generated": "2026-12-02 20:24 PHT",
-  "timestamp": "2026-12-02T12:29:54.266904+00:00",
+  "generated": "2026-12-03 01:23 PHT",
+  "timestamp": "2026-12-02T17:29:12.627362+00:00",
   "article_count": 26,
   "articles": [
     {
@@ -134,7 +134,7 @@
       "full_text": ""
     },
     {
-      "id": "3d7412579f0f",
+      "id": "becdcde94737",
       "story": "aa954e3f985a",
       "podcast": false,
       "date": "2026-11-20T06:51:31+00:00",
@@ -142,7 +142,7 @@
       "vendor": "KPMG",
       "source": "Google News: KPMG",
       "title": "KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFRSUFlia0g2RkJnQ0hIRFdSUmN1eWZ2LUloaGUzSFlZbWsycGhNUFVwX2RZVnBYSFBnRFk0Njk3STJGTlNuMHVqbkN1aEFDaFE1RjFxQ2dCNnNQRFliTmVFb3k0V2J3QVJJRXV1UlUyYzNwcTEyTkR1V3MxSWNUcWRlUUV0UkU?oc=5",
       "context": "",
       "modules": [
         "N/A"

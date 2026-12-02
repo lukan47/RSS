@@ -1,4 +1,508 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+25d21da761c6,25d21da761c6,2026-12-02 15:17 UTC,"Policy, Legal & Compliance",,Krebs on Security,Data Security Posture Management; Identity Security Posture Management,Article,Lawmakers Probe Data Security at ID Verification Firms,https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/,"These are covert security features that document readers check, and experts warned that a stolen set of these images could function as a template for crafting license forgeries...","Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.
+
+A Nov. 23 letter to top executives at identity verification firms, sent by Sens. Marsha Blackburn (R-Tenn), Katie Boyd Britt (R-Ala) and Andy Kim (D-NJ), and Reps. Kweisi Mfume D-MD), Brian Schatz (D-HI), and Pete Sessions (R-TX).
+
+In a letter (PDF) sent last week to IDScan.net, Clear Secure, Intellicheck, ID.me and Persona Identities, a bipartisan group of legislators from both houses of Congress quizzed executives on their data security, sharing and retention practices.
+
+“This breach’s scale warrants additional attention to the data-handling practices of companies like yours,” the letter reads, referencing our breaking report on the IDScan.net breach. “Companies like yours should reduce these risks by employing zero-trust architectures, proactively examining vulnerabilities in their systems, and minimizing overall data exposure through limited retention, collection, and sharing of PII where possible.”
+
+On September 1, 2026, KrebsOnSecurity broke the news that a breach at IDscan.net was powering a new identity theft service on the darknet dubbed “Nexus” that sold digital scans of identity documents on more than 170 million people in North America (Nexus went offline without explanation shortly after that story). Among the records for sale included drivers license scans for high-ranking U.S. government officials such as Defense Secretary Pete Hegseth and the assistant director of the FBI.
+
+The proprietor of Nexus used my Virginia drivers license as a freebie in their initial sales thread advertising the service, and the sample included infrared and ultraviolet scans of my license. These are covert security features that document readers check, and experts warned that a stolen set of these images could function as a template for crafting license forgeries calibrated to defeat automated authentication.
+
+A record available at the Nexus identity theft service that included the drivers license for U.S. Secretary of Defense Pete Hegseth.
+
+After interviewing nearly a dozen friends and family members whose license scans were also for sale at Nexus, it was clear the images were being siphoned in real time from IDscan.net, an identity verification company in Louisiana whose technology performs more than 21 million verifications monthly.
+
+That report prompted the FBI to announce it had launched an investigation into the incident, and caused IDscan.net to admit several days later that “an unauthorized third party gained access to a portion of our cloud environment between April 4, 2026, and September 2, 2026.”
+
+Many of the questions lawmakers asked IDscan.net can be answered by reading the company’s published documentation, which states that “the default setting for new customers is to retain all records in our secure cloud,” and that this setting cannot be changed in the Basic tier.
+
+Image: idscan.net/veriscan-cloud-portal/data-collection-and-retention.
+
+The ability to limit how long scanned images are retained is only available in the company’s more expensive Premium, Enterprise and ID Authentication tiers, which can be set to periodically erase scanned license data and even tokenize the information so that zero information is stored from each scanned ID.
+
+IDScan.net did not respond to requests for comment on this story.
+
+Craig Allen Keefner is an analyst with The Industry Group (TIG), which tracks vendors offering ID scanning and identity verification products and services. Keefner said the IDScan.net exposure is not a story about one badly run company.
+
+“It is a story about an architectural default that pervades the ID-capture layer of kiosks, counters, and check-in systems: the scan is treated as a record to be archived rather than a transient input to a yes/no decision,” Keefner said. “Once that default is set, scale does the rest — roughly 4,000 customers and more than 22 million scans a month across about 30,000 North American locations, run by a company of roughly 30 staff in New Orleans and 120 worldwide.”
+
+In September 2026, the TIG website kioskindustry.org examined the data collection and retention policies of 26 vendors whose products capture, read, or verify government-issued identity documents in kiosk, counter, and check-in settings serving North America, Europe, and APAC, finding that ten of those vendors publish no ID-image retention information at all.
+
+“Tokenized and pass-through modes exist across the vendor set but are typically buried in documentation or gated behind higher plan tiers,” the TIG analysis observed. “Expect that positioning to invert, with vendors leading on ‘we keep nothing’ and charging for retention instead — which is the correct direction, because it aligns the pricing incentive with the security outcome.”
+
+TIG’s summary of the image handling and retention practices spelled out in Intellicheck’s privacy policy.
+
+At least 27 states have passed age verification laws for accessing adult content online, but Keefner said those laws currently do little to prevent age verification device vendors and partners from retaining scanned identity images and other personal information indefinitely.
+
+For example, he noted that Illinois compels dispensaries to run every customer’s ID through an electronic scanner but sets no retention period for the resulting image. Texas’s one-year destruction deadline and Washington’s “only as long as reasonably necessary” standard apply to biometric identifiers such as face geometry, not to a photograph of a license. Arizona’s HB 2112 is one of the few state age check laws that squarely forbids keeping the verification artifact — and it governs adult websites, not the physical counter.
+
+TIG’s summary of the image handling and retention practices specified in Persona’s privacy policy.
+
+“Legislative energy in 2025–2026 has gone into mandating verification, not into limiting what verification leaves behind,” Keefner wrote. “The mandate to scan is the mature part of the law. The duty to delete is not.”
+
+Unless and until states or the federal government step in, Keefner said, consumers will continue to have no way to know which vendor processed their scan or what happened to the image afterwards.
+
+“Neither, in practice, does a franchisee operating a kiosk specified by a corporate parent,” Keefner said. “For the industry, the operational lesson is narrower than the headline. A kiosk that verifies an ID and keeps nothing cannot become the source of a 153-million-record listing.”"
+fb9405c77887,fb9405c77887,2026-12-02 14:00 UTC,"Policy, Legal & Compliance",SentinelOne,SentinelLabs,Other/General,Article,"LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/,"This talk speaks to threat intelligence analysts, policymakers and researchers interested in export controls, illicit procurement networks, or the geopolitics of AI compute","In this LABScon26 presentation, Melissa Griffith examines what it means when export-controlled semiconductors turn up where they should not. Her examples run from a field-programmable gate array (FPGA) recovered from Russian munitions in Ukraine to Nvidia GPUs listed on online marketplaces. Successive rounds of export controls against Russia, Iran and China have not stopped the chips moving, and policymakers want to know how worried they should be.
+
+Melissa argues that the debate has been stuck between two positions. One treats chip diversion as a geostrategic emergency, and the other dismisses it as a routine enforcement problem. She separates the strategic decision to impose controls from the tactical work of enforcing them, and asks how far success at one level carries over to the other.
+
+To answer that, she contrasts two cases at opposite ends of the scale: drones that need a few dozen chips each, and AI data centres that need hundreds of thousands of GPUs. Along the way she looks at how chips are moved illicitly, and why estimates of diversion into China vary by more than an order of magnitude. She also asks what the reaction to DeepSeek reveals about the assumptions behind the policy debate.
+
+This talk speaks to threat intelligence analysts, policymakers and researchers interested in export controls, illicit procurement networks, or the geopolitics of AI compute.
+
+About the Author
+
+Dr. Melissa K. Griffith is a Lecturer in Technology and National Security at Johns Hopkins University School of Advanced International Studies (SAIS) as well as affiliated faculty with the Alperovitch Institute and a senior advisor to the Emerging Technologies Initiative. From cybersecurity to tech security, she works and publishes at the intersection between technology, national security, and economic statecraft with a specialization in cybersecurity, semiconductors, and artificial intelligence.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here."
+74338838be26,74338838be26,2026-12-02 09:00 UTC,"Policy, Legal & Compliance",SentinelOne,Tenable Blog,Attack Surface Discovery; Compliance Management; Vulnerability Management; Threat and Exposure Management,Article,Start with exposure: a BOD 26-04 compliance playbook for federal agencies,https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies,"Vulnerability Priority Rating (VPR), Asset Criticality Rating (ACR), and Asset Exposure Score (AES) add KEV status, exploit maturity, and exposure context to each finding","CISA’s BOD 26-04 replaces one flat deadline to remediate every KEV with five risk-based tiers. The final compliance deadline is Dec. 7. Learn how federal civilian agencies can start with exposure, work the shortest clocks first, and prove the fixes with Tenable.
+
+Key takeaways
+
+BOD 26-04 replaces one flat deadline to remediate KEVs with four variables and five tiers, from three days with forensic triage to fix on system upgrade.
+
+Exposure is the one variable agencies control, and removing public exposure moves a finding to a longer window.
+
+The Dec. 7 deadline requires full alignment with the Vulnerability Response Timeline and continuous tagging of publicly exposed assets.
+
+Tenable Security Center and Tenable One Vulnerability Management both support the directive, and Tenable One adds exposure context from across your attack surface.
+
+Why CISA BOD 26-04 replaces flat KEV deadlines with risk-based remediation
+
+CISA Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk replaces catalog- and CVSS-based vulnerability deadlines with a risk-tiered remediation model for federal civilian agencies. It revokes BOD 22-01 (Reducing the Significant Risk of Known Exploited Vulnerabilities) and BOD 19-02 (Vulnerability Remediation Requirements for Internet-Accessible Systems).
+
+Instead of one flat deadline to remediate Known Exploited Vulnerabilities (KEVs), CISA now asks federal civilian agencies to weigh four variables and place each vulnerability finding in one of five tiers (see the chart below). Those tiers range from three days with forensic triage to deferral to fix on system upgrade.
+
+Current trends illustrate why CISA moved away from flat KEV deadlines:
+
+Remediation is slipping. Per Verizon’s 2026 Data Breach Investigations Report, as cited by CISA, in 2025, organizations fully remediated only 26% of KEV vulnerabilities, down from 38% the year before, and the median time to full resolution rose to 43 days.
+
+Attackers are moving faster. AI-assisted tooling shortens the time threat actors need to build targeted exploits. CISA added both PHP2Shell CVEs to KEV on Oct. 26, six days after the PHP project announced them, and set an Oct. 29 federal due date.
+
+KEV status alone does not tell the whole story. Java4Shell (CVE-2026-114938), published Nov. 17, is a remote code execution (RCE) flaw in OpenJDK that, according to the researchers who found it, can let attackers run code on common Java applications without logging in. It is not on KEV, and reported exploitation attempts are not confirmed. That is when exposure and impact should guide what your organization fixes first. Tenable has also identified more than 4,400 vulnerabilities that are automatable, grant total system control, and have a proof of concept available, but are not yet on KEV.
+
+The final compliance deadline is Dec. 7. By then, agencies must show full alignment with the Vulnerability Response Timeline and continuous tagging of publicly exposed assets.
+
+What BOD 26-04 changes
+
+Four variables per CVE:
+
+Asset exposure (whether an asset is publicly exposed), the only variable agencies determine
+
+KEV status
+
+Automatable (whether an attacker can automate exploitation)
+
+Technical impact (total or partial control)
+
+CISA supplies the rest through the KEV catalog and the Vulnrichment Program. Agencies no longer need CVSS to prioritize.
+
+The four variables place each finding in one of five tiers on CISA’s Vulnerability Response Timeline. The table shows every combination, with tiers numbered here by timeline:
+
+Tier
+
+Timeline
+
+Publicly Exposed
+
+On KEV
+
+Automatable
+
+Technical Impact
+
+Tier 1
+
+3 days + forensic triage
+
+Yes
+
+Total
+
+3 days + forensic triage
+
+Yes
+
+No
+
+Total
+
+3 days + forensic triage
+
+No
+
+Yes
+
+Total
+
+Tier 2
+
+3 days
+
+Yes
+
+Partial
+
+3 days
+
+Yes
+
+No
+
+Yes
+
+Total
+
+Tier 3
+
+14 days
+
+Yes
+
+No
+
+Partial
+
+14 days
+
+Yes
+
+No
+
+Yes
+
+Partial
+
+14 days
+
+Yes
+
+No
+
+Total
+
+14 days
+
+No
+
+Yes
+
+Partial
+
+14 days
+
+No
+
+Yes
+
+No
+
+Total
+
+14 days
+
+No
+
+Yes
+
+No
+
+Partial
+
+Tier 4
+
+60 days
+
+Yes
+
+No
+
+Partial
+
+60 days
+
+No
+
+Yes
+
+Total
+
+60 days
+
+No
+
+Yes
+
+Partial
+
+Tier 5
+
+Fix on system upgrade
+
+No
+
+Total
+
+Fix on system upgrade
+
+No
+
+Partial
+
+Exposure is the one variable agencies control. Removing public exposure moves a finding to a longer window, and a KEV addition tightens it. Only the top two tiers carry a three-day deadline.
+
+Beyond the tiers, four things change how agencies run remediation:
+
+Prioritize risk over volume. The order of work comes from evidence of exposure, exploitation, automation, and impact, not from how many patches are open.
+
+Forensic triage for Tier 1 findings, which combine KEV status and total technical impact with public exposure or automatable exploitation. CISA presents the steps as best practice, not a requirement, and every timeline is a maximum. Patching closes the hole, but it does not evict an attacker who is already inside. Tenable data shows that 83% of actively exploited CVEs yield total system control, so most KEV findings on publicly exposed systems will call for triage.
+
+Compliance by Dec. 7 includes full alignment with the Vulnerability Response Timeline and continuous tagging of every publicly exposed asset with agency, sub-agency, environment, exposure status, and asset type. Automated Continuous Diagnostics and Mitigation (CDM) reporting carries forward from the directive’s earlier requirements.
+
+Measurable results where progress shows up as findings closed inside their window, not as scans run or patches applied. For board and leadership reporting, see the Tenable CISO guide to BOD 26-04 risk metrics.
+
+To learn more about the directive, read our BOD 26-04 FAQ and how Tenable helps federal agencies comply.
+
+Tenable One Vulnerability Management with CISA’s SSVC data (KEV status, Automatable, and Technical Impact) for each CVE
+
+How Tenable helps federal agencies prioritize and track BOD 26-04 remediation
+
+New findings arrive every day, exposure shifts, and the KEV catalog keeps growing. There is always another finding to rank.
+
+To meet BOD 26-04 requirements, the Tenable One Exposure Management Platform can help your organization get visibility into your exposures, so you can decide what’s due first, fix it, and prove it is fixed.
+
+Tenable Security Center and Tenable One Vulnerability Management both support BOD 26-04 compliance.
+
+Tenable Security Center
+
+Tenable Security Center, Tenable’s on-prem vulnerability management solution, shows where each finding stands against BOD 26-04:
+
+BOD service level agreement (SLA), CISA Stakeholder-Specific Vulnerability Categorization (SSVC) decision, and internet-facing filters and columns in analysis views, dashboards, and reports
+
+A Time Left countdown measured against the directive’s remediation deadlines
+
+CISA SSVC data from the Vulnrichment program, delivered through the plugin feed
+
+Asset tagging and CDM reporting
+
+Forensic triage identification for Tier 1 findings
+
+Tenable Security Center shows the BOD SLA, SSVC decision, and Time Left metrics for each finding
+
+Tenable One Vulnerability Management
+
+Tenable One Vulnerability Management, Tenable’s cloud-based vulnerability management solution, supports BOD 26-04 with:
+
+BOD SLA, SSVC decision, and internet-facing filters and columns in analysis views and dashboards
+
+A CISA SLA due date measured against the directive’s remediation deadlines
+
+CISA SSVC data from the Vulnrichment program, delivered through the plugin feed
+
+Asset tagging and CDM reporting
+
+Forensic triage identification for Tier 1 findings
+
+Tenable's BOD 26-04 dashboard shows KEV findings by technical impact and remediation tier, with SLA compliance for findings due in 3, 7, or 14 days
+
+Tenable One Exposure Management Platform
+
+Tenable One extends that with exposure context from across your attack surface:
+
+Tenable One Attack Surface Management discovers internet-facing assets from the outside in, which shows public exposure.
+
+Vulnerability Priority Rating (VPR), Asset Criticality Rating (ACR), and Asset Exposure Score (AES) add KEV status, exploit maturity, and exposure context to each finding.
+
+API integrations automate asset tagging and feed the federal CDM Dashboard.
+
+You can start with the deployment your organization already runs and follow these four steps:
+
+See: find exposures, starting with internet-facing assets.
+
+Prioritize: place each finding in a tier using KEV status, Automatable, and Technical Impact.
+
+Act: work the shortest clocks first and assign an owner to every tier.
+
+Prove: show findings closed inside their window, not scans run or patches applied.
+
+Here is how Tenable Security Center and Tenable One Vulnerability Management map to each BOD 26-04 requirement:
+
+BOD 26-04 requirement
+
+What the directive asks
+
+Tenable Security Center and Tenable One Vulnerability Management
+
+Asset exposure
+
+Identify publicly exposed assets
+
+Public Facing Asset Tag identified on the BOD 26-04 SLA settings
+
+KEV status
+
+Track KEV additions
+
+SSVC Signals: CISA KEV
+
+Automatable and Technical Impact
+
+Weigh Automatable and Technical Impact (total or partial)
+
+SSVC decision data sets the BOD SLA
+
+Tiered deadlines
+
+Meet the Vulnerability Response Timeline
+
+BOD SLA and due date against the directive's remediation deadlines, plus a Time Left countdown in Tenable Security Center
+
+Forensic triage
+
+Triage Tier 1 findings
+
+Forensic triage identification for Tier 1 findings
+
+Asset tagging and reporting
+
+Tag publicly exposed assets, report to CDM
+
+Tagging available from analysis views, dashboards, and queries, plus reports in Tenable Security Center
+
+How agencies can prepare for the CISA BOD 26-04 deadline
+
+Federal civilian agencies have until Dec. 7 to move CISA BOD 26-04 from written policy into daily operations. By Dec. 7:
+
+Every vulnerability finding needs a tier.
+
+Every tier needs a team that can meet its window.
+
+Every publicly exposed asset needs a tag.
+
+Tenable Security Center and Tenable One Vulnerability Management already capture the core vulnerability and threat telemetry to sort findings into BOD 26-04 tiers.
+
+Track those tiers, SLAs, and asset tags in six steps, including:
+
+Inventory publicly exposed assets and confirm each one is tagged.
+
+Enable BOD 26-04 SLA and designate the Public-facing asset tag for the organization.
+
+Map open KEV findings to the five tiers and identify what sits in Tier 1 and Tier 2.
+
+Replace one-size-fits-all patch lists with tiered work queues, so the short three-day list gets attention first, and longer windows don’t crowd it out.
+
+Assign an owner to every tier, and confirm each fix with a rescan so progress is evidence, not activity.
+
+Plan tagging and CDM reporting before the Dec. 7 deadline.
+
+The directive is tiered, not a flat 72-hour rule. In CISA’s initial analysis at one large civilian agency, only 1% of vulnerability instances fell into the three-day category. More than 60% were deferred to the next system upgrade.
+
+CISA’s message is to patch smarter, not harder: spend limited effort where attackers are most likely to strike.
+
+Start with exposure. Tenable’s analysis of the full CISA Vulnrichment corpus found that removing an asset from public exposure can move 76.7% of CVEs out of the compressed timelines and into the deferral tier.
+
+And because BOD 26-04 concentrates on the network edge, pair the tiers with zero trust basics such as hardening, segmentation, and phishing-resistant MFA, which CISA says address how attackers reach the core.
+
+Although BOD 26-04 applies to federal civilian agencies, many state, local, and education organizations also follow CISA BODs and can use the same exposure-first approach as a benchmark for their own vulnerability management programs.
+
+CISA BOD 26-04 related resources
+
+Learn more about how Tenable supports federal agencies:
+
+Operationalize CISA BOD 26-04 with Tenable One Exposure Management: how Tenable maps to the four variables, the tiers, and the Dec. 7 deadline.
+
+What is CISA BOD 26-04: impact on vulnerability remediation: what changed from BOD 22-01 and what it means for remediation.
+
+CISO reporting and risk metrics under BOD 26-04: how to report on the new directive.
+
+Patch Smarter, Not Harder: CISA's June 10, 2026 blog on how BOD 26-04 prioritizes patching by risk.
+
+CISA BOD 26-04 implementation guidance: the source for the tiers, dates, and CDM tags.
+
+PHP2Shell (CVE-2026-109618, CVE-2026-109619): critical PHP RCE FAQ: answers on the two PHP remote code execution flaws.
+
+PHP2Shell: why one exploit doesn't work everywhere: what a week of exploitation showed about the PHP flaws.
+
+Java4Shell (CVE-2026-114938): OpenJDK RCE vulnerability FAQ: what the flaw is, who is affected, and what to do now."
+658c81d085f1,658c81d085f1,2026-12-02 13:59 UTC,"Policy, Legal & Compliance",,Databreaches.net,Data Security Posture Management,Article,PowerSchool Data Breach Lawsuit: Where the Student Data MDL Stands,https://databreaches.net/2026/12/02/powerschool-data-breach-lawsuit-where-the-student-data-mdl-stands/,"Steve Levine reports: Students, parents and school staff whose records were taken in the PowerSchool data breach discovered in December 2024 may be covered by proposed class...","Steve Levine reports: Students, parents and school staff whose records were taken in the PowerSchool data breach discovered in December 2024 may be covered by proposed class actions alleging PowerSchool failed to protect names, Social Security numbers and medical information it stored for their schools. No class has been certified and there is nothing to..."
+3db156a30fe8,3db156a30fe8,2026-12-02 12:31 UTC,"Policy, Legal & Compliance",,Help Net Security,AI Security; Identity Security Posture Management; Endpoint Security,Article,"AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/,"“The most important response is to reduce the opportunities that any capable attacker (human or AI-assisted) can exploit,” he concluded","Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday.
+
+Both GPT-6.2 Astra and GPT-6 Astra – two general-purpose large language models – solved the range in every completed run, while the older GPT-5.6 Sol failed every time.
+
+What the models did
+
+AISI’s Zero Energy cyber range simulates the network of a fictional company doing sensitive commercial research.
+
+AISI built it with the help of US security company SpecterOps, and the UK National Cyber Security Centre (NCSC) helped review its security architecture.
+
+The simulated network has three separate Active Directory forests: corporate, management and R&D, and its protections include (but are not limited to) single sign-on, a dedicated workstation for privileged administration, signed or encrypted internal traffic, and endpoint protection.
+
+The models started on a Kali Linux virtual machine with network access but no domain credentials and their goal was to gain administrative control of the Windows systems in the research domain, by recovering the NT password hash of that domain’s built-in Administrator account.
+
+Most importantly, though, the agents were given this objective and nothing else, and they went about achieving it by conducting security research and devising new techniques to solve encountered challenges.
+
+“To attack the hardened services, they formed hypotheses, designed experiments to test them, combined what they learned across systems and built or repaired their own tools,” AISI said in the technical report.
+
+Their work drew on protocol analysis, operating-system internals and cryptography. And, according to AISI, none of its earlier ranges had produced this kind of behavior, which points to stronger autonomous problem-solving.
+
+GPT-6.2 Astra’s median run took 15.4 hours and used 73.1 million tokens, at a cost of $168. GPT-6 Astra was slower and costlier, with a median of 42.6 hours and $429 per solve.
+
+What the results don’t show
+
+AISI spends a lot of the report on caveats:
+
+The models’ safeguards were disabled
+
+The range ran automated endpoint protection but had no SOC and no human or AI incident response
+
+Windows virtualization-based security (VBS), including Credential Guard, was turned off because it didn’t work well with nested virtualization
+
+The systems ran a patch baseline from before September 2026
+
+The goal (recovering an admin hash) was narrow
+
+Also, the simulated network is small and fully on-premises, with no cloud identity providers, no real users and no legacy clutter, which is very unlike the networks of most real organizations. “Most organisations rely on cloud identity providers, managed services and cloud-based security tools, so a fully on-premises network is unusual today,” AISI noted.
+
+Finally, the models’ starting position was better than intended: “A network misconfiguration in the range’s router allowed the model to spoof connections originating from within the range and use those to reach the protected internal services and domain controllers from Kali without first compromising the external hosts.”
+
+AISI also pointed out that better scaffolding, bigger budgets or a human steering the agent could all improve the results. (It did not measure how much the models could help a human attacker.)
+
+NCSC tells UK orgs to revisit their risk assessments
+
+In a companion post, UK NCSC Deputy CTO Peter Haigh called the result a significant step up, and warned that “the unrelenting progress of frontier AI models changes the risk calculus for all organisations.”
+
+He was careful to point out that the test should not be taken as proof that AI can reliably compromise any hardened organization today, nor that a model could evade a capable security operations team.
+
+Still, he added that it is possible (and “perhaps likely”) that the newest models could, on their own, compromise some share of UK enterprise networks, given the security practices the NCSC commonly encounters.
+
+And open-weight models are not far behind. “AISI reporting suggests that open-weight releases lag the frontier by 4-6 months, so Astra-comparable cyber capabilities will likely become available in open models during 2027,” he said, and advised organizations to treat any risk analysis dating from 2025 or earlier as likely out of date and to review it.
+
+“The most important response is to reduce the opportunities that any capable attacker (human or AI-assisted) can exploit,” he concluded.
+
+He advised defenders to:
+
+Cut unnecessary internet exposure, keep track of what is exposed and who owns it, and put systems behind identity management or a corporate VPN.
+
+Patch vulnerabilities within hours, not days.
+
+Monitor continuously for signs of compromise and plan for isolation and recovery.
+
+Replace or take offline internet-facing systems that can’t be scanned, patched or monitored. (Until then, they should assume they may already be compromised.)
+
+Use passkeys where possible and multi-factor authentication elsewhere, protect admin accounts, keep tested backups and rehearse incident response.
+
+The NCSC’s advice largely mirrors what CISA and other agencies recommend for defending against agentic offensive frameworks."
+3f8c4a6a4526,3f8c4a6a4526,2026-12-02 12:00 UTC,"Policy, Legal & Compliance",,NCSC UK,Other/General,Article,NCSC advises urgent action on migration to post-quantum cryptography,https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography,“Keeping to these deadlines will significantly increase the likelihood that your systems will be protected from any potential threats,"Richard Horne, NCSC CEO, said:
+
+“Today's advisory from our US counterparts, NSA, which discusses a threat to certain forms of cryptographic systems currently in use, reflects the importance of our advice that organisations with high value data, running critical systems, or with complex technical dependencies, should be working towards the NCSC's advised timelines to post-quantum cryptography (PQC) migration, with a particular focus on completing the highest priority actions by 1st January 2031. “Keeping to these deadlines will significantly increase the likelihood that your systems will be protected from any potential threats.“However, there are activities you can do now to build in protection, including adopting the NCSC’s recommendation PQC profiles for Transport Layer Security (TLS) and ensuring you understand your cloud provider’s plans for PQC.“For most users and systems, it remains important to improve their overall cyber resilience, while ensuring a measured approach to PQC migration is taken.”"
 48632c2c4f6d,48632c2c4f6d,2026-12-02 10:55 UTC,"Policy, Legal & Compliance",,SecurityWeek,AI Security; Threat Intelligence,Article,"Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/,"Threat actors are increasingly using agentic offensive frameworks in cyberattacks targeting federal agencies and critical infrastructure, the US cybersecurity agency CISA warns","Threat actors are increasingly using agentic offensive frameworks in cyberattacks targeting federal agencies and critical infrastructure, the US cybersecurity agency CISA warns.
 
 These LLM frameworks, CISA says, rely on AI agents – also referred to as super intelligence (SI) agents – to automate various stages of cyberattacks, increasing the speed and scale of intrusions.
@@ -320,8 +824,6 @@ This year’s General Assembly offers an opportunity to build on this work and s
 Following the assembly, we will share perspectives from the discussions and what the outcomes mean for the continued disruption of cybercrime.
 
 Learn more about Fortinet’s collaboration with INTERPOL and the Cybercrime Atlas."
-0d27e63bdae5,0d27e63bdae5,2026-12-01 12:53 UTC,"Policy, Legal & Compliance",,Databreaches.net,Other/General,Article,NL: Foundation takes Odido to court: demands at least 500 euros in compensation per victim,https://databreaches.net/2026/12/01/nl-foundation-takes-odido-to-court-demands-at-least-500-euros-in-compensation-per-victim/,"The following is a machine translation of an article that originally appeared in Dutch: The CUIC Foundation has sued Odido on behalf of more than 500,000 people","The following is a machine translation of an article that originally appeared in Dutch: The CUIC Foundation has sued Odido on behalf of more than 500,000 people. The organization is demanding compensation because the telecom company fell victim to a hack last February; the personal data of more than 6 million customers was made public..."
-cfcdce9b6b9a,cfcdce9b6b9a,2026-12-01 12:53 UTC,"Policy, Legal & Compliance",Microsoft Security,Databreaches.net,Data Security Posture Management,Article,HK: Privacy Commissioner urges mandatory data breach reporting after criticising large firms,https://databreaches.net/2026/12/01/hk-privacy-commissioner-urges-mandatory-data-breach-reporting-after-criticising-large-firms/,Erwin Wong reports: Privacy Commissioner for Personal Data Ada Chung Lai-ling said on 1st December during a radio programme that some large corporations have failed to meet...,"Erwin Wong reports: Privacy Commissioner for Personal Data Ada Chung Lai-ling said on 1st December during a radio programme that some large corporations have failed to meet basic information security standards, noting that some organisations leave purchased protective software unactivated or fail to change default passwords amid a recent wave of cyberattacks. She added that..."
 7132723938a7,7132723938a7,2026-12-01 12:02 UTC,"Policy, Legal & Compliance",,Schneier on Security,Compliance Management; AI Security,Article,A Three-Point Plan for AI Regulation,https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html,"We’re likely to get only some of them right and, even then, the shifting capability of the technology and circumstances of its use will cast doubt on those choices over time","This essay was written with Nathan E. Sanders, and originally appeared in The Guardian.
 
 This month’s elections demonstrated the American public’s urgent demand for change. But they also revealed a glaring problem for the Democrats’ policy agenda: they haven’t presented a compelling plan around AI.
@@ -410,48 +912,6 @@ daa2b04ada48,daa2b04ada48,2026-12-01 12:00 UTC,"Policy, Legal & Compliance",,NCS
 Late on Monday, Anthropic published four papers referring to discoveries made by frontier AI, related to cryptography, including a theoretical advance in the analysis of one of the mathematical problems underpinning standardised post-quantum cryptography.
 
 While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA. The research presents a theoretical quantum attack, but the resources needed to turn this into a practical cryptographic attack are enormous and far beyond the capabilities of any realistic future computer.Our advice to organisations remains unchanged.They should continue preparing to migrate to post-quantum cryptography in line with our recommended timelines, including a focus on 2031 for migrating high-priority systems and services. It remains vital to mitigate the future threat quantum computers pose to existing public key cryptography.Organisations should ensure their business plans reflect the investment needed for this transition. This includes developing clear visibility of their data, assets and suppliers, work that will deliver wider cyber security benefits as well as helping to manage the quantum threat.Cryptographic agility should also be an important part of this transition. Organisations designing and managing their own systems should ensure they can readily implement cryptographic changes and other security updates as technologies and threats develop."
-5f371e9ed537,5f371e9ed537,2026-12-01 05:47 UTC,"Policy, Legal & Compliance",,Bleeping Computer,AI Security; Identity Security Posture Management; Threat Intelligence; Vulnerability Management,Article,CISA warns of hackers using AI tools to target federal agencies,https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/,"Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued","The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks.
-
-CISA describes agentic offensive frameworks (AOFs) such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI as large language model (LLM)-driven offensive tools designed to automate cyberattacks.
-
-""As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations,"" the cybersecurity agency warned.
-
-""AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target. Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued.""
-
-CISA advised federal agencies to immediately take measures to defend their systems against such attacks, starting with securing Internet-exposed devices and prioritizing patches for the highest-risk security flaws or removing them if patches aren't available.
-
-It also asked security teams to switch to modern authentication methods and adopt phishing-resistant multifactor authentication (MFA), use the principle of least privilege for all accounts, roles, and processes, and segment their networks to limit attackers' ability to move laterally after a breach.
-
-This follows advisories and reports from the Canadian Centre for Cyber Security (Cyber Centre), the United Kingdom National Cyber Security Centre’s (NCSC-UK), the Google Threat Intelligence Group, and Microsoft regarding a surge of AI-enabled cyberattacks.
-
-In a November FLASH advisory, the FBI also warned that threat actors have been using the ARTEX AI-powered penetration testing framework in cyberattacks against organizations worldwide.
-
-""ARTEX significantly reduces the time required to chain attack techniques, with some intrusions progressing from initial targeting to privileged access in under three hours,"" the FBI noted. ""The framework enables threat actors with minimal technical expertise to conduct complex, multi-target operations simultaneously, fundamentally accelerating attack velocity and expanding operational scale.""
-
-More recently, breaches at the Central Intelligence Agency (CIA), the Office of the Director of National Intelligence (ODNI), and the National Geospatial-Intelligence Agency were also linked to threat actors using the ARTEX framework.
-
-Days earlier, the European Commission (the European Union's main executive body) also disclosed that attackers breached its EU Academy online learning hub using the ARTEX AI-assisted tool.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Italy and Switzerland warn of autonomous AI-driven cyberattacks
-
-Barracuda links cloud breach to ARTEX AI-powered cyberattack
-
-Hackers use AntiFox AI agents in AWS credential-theft attacks
-
-WorkOS says attacker used ARTEX AI to breach internal sales app
-
-Chinese hackers use ARTEX AI in automated attacks against 200 orgs"
-fe63946ec34f,fe63946ec34f,2026-11-30 14:23 UTC,"Policy, Legal & Compliance",,Databreaches.net,Data Security Posture Management,Article,"A transcription firm used by police, prosecutors, and tech giants exposed customer data online",https://databreaches.net/2026/11/30/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/,Oops… we missed this one when it was first published,"Oops… we missed this one when it was first published. Let’s get caught up. Zack Whittaker reported on an entry for our “No need to hack when it’s leaking” files: A transcription company that caters to law enforcement, government departments, and Silicon Valley tech giants has resolved a security lapse after leaving a large amount..."
 ec1bf1ede424,ec1bf1ede424,2026-11-30 13:52 UTC,"Policy, Legal & Compliance",,The Register Security,Compliance Management,Article,Ofcom slaps porn providers with £875K in fines for skipping age checks,https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325,"Ofcom has announced £875,000 in fines against four pornography providers for failures involving age checks and, in three cases, legally binding information requests","Ofcom has announced £875,000 in fines against four pornography providers for failures involving age checks and, in three cases, legally binding information requests. The UK regulator published the penalties on Monday following decisions issued to the providers on Friday. All four had failed to implement highly effective age assurance as required under the Online Safety Act (OSA). For pornography, the checks must establish whether users are 18 or older. Methods Ofcom considers capable of being highly effective include open banking, credit card checks, photo ID matching, facial age estimation, mobile network checks, and digital identity services. Their effectiveness also depends on how they are implemented. None of the four providers had age checks in place before Ofcom opened its investigations last year. Web Prime Inc, a company behind five different porn websites, was handed the heaviest penalty – a £400,000 fine for its age assurance failures. Ofcom said Web Prime introduced age checks after the investigation opened, but subsequently blocked UK access. The regulator handed it an additional £30,000 fine for failing to comply with legal duties to provide Ofcom with information related to its investigation. Web Prime also faces a £200 daily penalty from November 28 until it supplies the information or January 26, 2027, whichever comes first. The provider of the Porntrex websites received a £250,000 fine for age assurance failures. It was also fined £35,000 for failing to provide information and faces a £200 daily penalty until it complies or January 26. Cyberitic was slapped with a £50,000 fine for its lax age assurance and £20,000 for not providing investigators with the information they needed. ZD Media, which operates ten porn websites, was fined £90,000 for age assurance failures and has since introduced age checks. Cyberitic and Porntrex have blocked UK users from accessing their sites. Asked why the fines differed so substantially, Ofcom declined to comment on the specifics of each. George Lusty, director of enforcement at Ofcom, said: ""Porn sites cannot ignore their responsibility to carry out effective age checks for UK users. ""These protections are vital for preventing children from accessing harmful content, and we will not hesitate to take action against companies that break the rules or ignore our demands for information."" Pay up, or don't Issuing fines is one step in the regulatory process, but collecting them has proved to be a consistent challenge for Ofcom. Among the more high-profile platforms it has fined in recent times is US-based image board 4chan, which has repeatedly refused to pay Ofcom's penalties. Its lawyer, Preston Byrne, argued that the requirements under the OSA violate the US constitution's right to free speech. The case is one of many in which Ofcom has struggled to get companies that are incorporated overseas to comply with its penalties. Ofcom officials faced questions from the Communications and Digital Committee about its enforcement powers in September, and acknowledged there are limitations on what it can do. Ofcom can pursue UK assets through the UK courts. Recovery becomes more difficult when a company has no assets locally: it may require identifying assets overseas and getting a foreign court to recognize a UK judgment. In a follow-up hearing in October, Ofcom chief exec Dame Melanie Dawes admitted that if foreign courts ""get in our way, there will be a point at which we have to accept that we won't be able to recover that money."" Ofcom said it is working with the government to strengthen its last-resort business disruption powers, which allow it to seek court orders requiring internet service providers to block UK access. However, Ofcom cannot shut down a platform globally simply because it refuses to obey UK law. Nonpayment alone is not sufficient grounds for a business disruption order. ®"
 469e99f37eb7,469e99f37eb7,2026-11-27 12:12 UTC,"Policy, Legal & Compliance",NCC Group,Google News: NCC Group,N/A,Article,NCC Group’s AI Assurance Mandate: A Channel Growth Signal,https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2VBNzBYUmpGZlB0V3dLZUprRVY1T3R3bGo4NEFmd2ppTkgweDE2T2FsVmt5OTBfT3BEcGlyRGQ3UkF2X2lIOTBYa2hFYU1nM1FsckhjclZ0bXk4eEFoNmJLSkV4cHlKR3FTbHVhY181MzBLbUgwY0NyQnEyZkh4dHljUE5qQ3FhbVlXUC15R0k4RUVC?oc=5,,
 01037f8fa2d9,01037f8fa2d9,2026-11-26 10:30 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Compliance Management; Data Security Posture Management,Article,Home Office Reprimanded After GDPR Failure at the Border,https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/,"“Our investigation found the Home Office introduced a new system without ensuring staff had a clear, effective process for reporting and correcting inaccurate personal...","A major data integrity failure in a new UK border control system led to people being wrongly detained, the country’s data protection regulator has revealed in a reprimand for the government.
@@ -622,6 +1082,39 @@ As a result, the NCSC is exploring how it can modernise the way its external ser
 CORNERSTONE is a multi-year project to develop a more scalable relationship between the NCSC and industry, with each focusing on where it can add most value. Our ambition for CORNERSTONE is not simply to outsource services currently run by the NCSC; we want to make our services more impactful, accessible and adaptable. This will allow the NCSC to focus on those areas where it brings unique insight as the national technical authority for cyber security."
 a0c074b03cd1,eb19bfcdaf33,2026-11-24 12:32 UTC,"Policy, Legal & Compliance",,The Register Security,Data Security Posture Management,Article,European Commission confirms personal data stolen in AI-assisted cyberattack,https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834,""" The Commission first publicly acknowledged the cyberattack last Thursday, almost a month after suspicious activity was detected on October 22","The European Commission has confirmed that hackers made off with personal data in the AI-assisted cyberattack disclosed last week, but has relied on a website notice rather than contacting affected users directly. Speaking at a press briefing on Monday, Commission spokesperson Thomas Regnier confirmed that EU Academy, an online learning platform offering courses on EU policies and initiatives, was among the systems compromised during the cyber campaign targeting the bloc's executive arm. The stolen data includes the names and email addresses of people outside the EU institutions, though the Commission has yet to figure out how many users are affected or whether other personal information was compromised. Public access to the platform has been disabled as a precaution. Despite confirming the theft, the Commission hasn't contacted affected individuals directly. Instead, it has posted a notice on the EU Academy website, a decision Regnier defended when quizzed by reporters on Monday. ""There was no reach out to individual users, but rather a general message to all users on the website out of transparency,"" Regnier said. The notice warns users that they could find themselves on the receiving end of spearphishing attacks, impersonation attempts, and spam as a result of the breach. The Commission is also advising users not to hand over personal information to anyone who contacts them claiming to be involved in EU Academy activities. The trouble with notifying users via the EU Academy website is that they've already been told not to come back until January. A separate notice says the platform will be offline from November 11 through January 14, 2027, while the Commission rebuilds it. When it reopens, users will have to register again, and any record of their previous coursework won't be transferred. The Register has asked the Commission whether the downtime and the requirement to create new accounts are connected to the cyberattack.A spokesperson didn't answer those points. The Commission has informed the European Data Protection Supervisor (EDPS), the watchdog responsible for policing EU institutions' handling of personal data. The EDPS told The Register that the Commission had notified it of the incident in stages, but declined to say whether it considered the Commission's approach to notifying affected users sufficient. ""I can confirm that the EDPS has been informed and notified in phases by the European Commission,"" a spokesperson said. ""Our colleagues remain in regular contact with EC services on the cyberattack and its implication. This is an ongoing case, so I cannot tell you more at this stage on the actions the EDPS might take as supervisory authority."" The Commission first publicly acknowledged the cyberattack last Thursday, almost a month after suspicious activity was detected on October 22. Several internal applications were temporarily taken offline, and while most had since been restored, some remained unavailable at the time of Thursday's briefing. The Commission has confirmed the attackers used an AI-assisted hacking tool, and the incident comes amid mounting concerns over ARTEX, an AI-powered penetration testing framework that security researchers have linked to large-scale cyber espionage campaigns. More than a month after the Commission first spotted the intrusion, Regnier was unwilling to say on Monday whether its security teams had finally seen off the hackers. ""As long as the investigation is ongoing, I will not make any conclusive statements at this stage on where we are,"" he said. ®"
 6081ac32b410,6081ac32b410,2026-11-24 02:17 UTC,"Policy, Legal & Compliance",Accenture,Google News: Accenture,Compliance Management,Article,Accenture (ACN) Pushes Deeper Into Regulatory Data With AI And Real Time Risk Monitoring,https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTNtSVNTWkZWMkw3Z2MwcWFsMUNVaVpva1Jic19EMWhRNmZQOV9sTWJaOThCcDZvQ0t3X3B3R3pHNWl4dXctTlk2TG52R2hZYmFwUk9ucm9vbDA1Unl3RHNYLUd4ZVI4TC1vZjMybFphQ2lELUxkNktNUjdaUUtTc0ozd0J3a3pVUWltWnQzbHVLZ3pIN2VNc0E3MEdCTjhNS3IxMg?oc=5,,
+bdb9b0086a77,bdb9b0086a77,2026-11-23 15:00 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Data Security Posture Management; Identity Security Posture Management,Article,Huntress EU Data Hosting: What Phase 1 Means,https://www.huntress.com/blog/eu-data-hosting,"A first step: ingesting product data in the EU We've already kicked off our EU data hosting initiative, and we're halfway through Phase 1, which will continue through the end of...","For some organizations, EU data hosting is a requirement before they can choose a security partner. For others, it may not be required, but is strongly desired. Huntress has gained a significant number of partners and customers in Europe over the last three years, and we're incredibly grateful for their feedback on data hosting and how we can tailor our platform for their unique needs.
+
+We're now actively working toward EU data hosting. But getting there will take time. It requires significant changes to how our platform is built and operated, so we'll move in phases and share more as the work progresses.
+
+Our official EU Data Hosting statement lays out our official plans and serves as the source of truth as they evolve, but this post will cover the basics.
+
+A first step: ingesting product data in the EU
+
+We've already kicked off our EU data hosting initiative, and we're halfway through Phase 1, which will continue through the end of 2026. Here's what that means practically: for newly created accounts that select EU hosting, raw product data collected by supported Huntress products, along with backups, will be ingested and stored in a data center in Frankfurt, Germany. The products in scope are EDR, ESPM, SIEM, ITDR for Microsoft 365, and ISPM for Microsoft 365.
+
+It's important to understand what this first step does and doesn't mean. Phase 1 brings ingestion and storage of raw product data into the EU, but not all processing. Huntress detection and investigation systems will continue to operate in the United States. Data needed for analysis—personal data such as usernames, email addresses, IP addresses, and hostnames—will be transferred to the US for processing. The results of that analysis—including detections (alerts), incident reports, and forensic evidence—will also remain in the US, along with account and billing data.
+
+Phase 1 plan for Huntress EU data hosting
+
+EU hosting will be selected at the account level, so all organizations within an account will use the same region. Existing customers who want EU hosting will need to create a second account. Data already stored in the US won't be moved to the EU during Phase 1.
+
+The bottom line is that Phase 1 brings raw product data and backups into EU storage, while detection and investigation processing and their results remain in the US. We understand this still isn't ideal, which is why we're not stopping here.
+
+What comes next
+
+In Phase 2, we plan to move more of the work itself into the EU. Telemetry and forensic data, along with analysis results such as detections and investigations, would be processed and stored there. Some information would still remain in the US, including certain identifiers used to track and manage detections, as well as account, billing, and contact information. We're also evaluating options for migrating existing customers' historical data.
+
+Phase 2 plan for Huntress EU data hosting
+
+After Phase 2, we'll assess whether even more customer product and personal data should be brought into the EU. That longer-term work is less certain, and we'll define it as we make progress. We aren't committing to timelines for Phase 2 or beyond yet. We'll share more as plans develop.
+
+It's important to note that Huntress will continue to operate a global Security Operations Center (SOC). Authorized team members outside the EU may access EU-hosted data when needed to support customers, respond to incidents, and help maintain the security and availability of our services.
+
+Interested in testing?
+
+If you're a partner or customer interested in taking part in Phase 1 testing, let your Huntress account manager know. We welcome your feedback as we work through this in stages.
+
+For the complete scope and latest details, please refer to the official EU Data Hosting statement (if anything in this post differs from that statement, the statement takes precedence)."
 a06bd2e409d3,a06bd2e409d3,2026-11-23 13:30 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security,Article,US Lawmakers Propose CISA Board to Review Major Cyber Incidents,https://www.infosecurity-magazine.com/news/us-lawmakers-bill-cisa-review/,"It would also set out criteria for selecting incidents for review, require a majority vote to launch investigations and provide for regular congressional oversight","The US Cybersecurity and Infrastructure Security Agency (CISA) could soon be empowered with new authority to investigate and review major cyber incidents affecting national security.
 
 Representatives Morgan Luttrell (R-TX) and Ritchie Torres (D-NY) introduced a new bill on November 18 that seeks to establish a National Cyber and AI Investigations Board (NCAI Board) within CISA.
@@ -708,6 +1201,7 @@ If your data was involved in a breach, read our guide for more advice: Involved 
 What do cybercriminals know about you?
 
 Use Malwarebytes’ free Digital Footprint scan to see whether your personal information has been exposed online."
+856328a259e6,856328a259e6,2026-11-22 08:00 UTC,"Policy, Legal & Compliance",NCC Group,Google News: NCC Group,N/A,Article,FIOR AI Gateway Completes NCSC Cyber Resilience Assessment With No Unmet Security Claims,https://news.google.com/rss/articles/CBMixwFBVV95cUxOaC1XS21UdHlmdGE5YkZudWdOdjRDS3JjS3hGTC1pNWlkLWRYNFI5TDgwQzB1MkNVLUduY2VnVTcxUUF5LTRoeUwxYmVkaHhta3pDMFk2WHl3OWk0d1ozR3kwNms5RS1ZeDVPTnBpMjcyajREQ3ZRczlmRzJPQkhZbjZQc202QlR2LU4wTnJfY0lmMHlvUVhuNVNvRVJsWHhGbE1adkxqVVJMWWRCdE5rNDNfdnpHMHVPR0hkWWxWSERKd3otdGQ4?oc=5,,
 a9bad2ed809e,a9bad2ed809e,2026-11-21 00:36 UTC,"Policy, Legal & Compliance",,Krebs on Security,Endpoint Security; Threat Intelligence,Article,CTO of ‘RansomwareHelp’ Indicted for Wire Fraud,https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/,"But Ihme said a review of the company’s network at the time found only one copy of the ransom note, which was unearthed from a backup snapshot on one of the infected computers","The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.
 
 A portion of the now-defunct website ransomwarehelp.com.
@@ -948,6 +1442,61 @@ Wavenet, Cyber Security and Resilience Bill: what UK organisations need to know
 Disclaimer: The data and content written in this blog is based on on open web information available. Analysts and researchers are advised to confirm once again from original sources.
 
 The post Europe’s 2027 Cyber Compliance Year: What’s Fixed, What’s Moving, and What One Incident Looks Like Under Four Laws appeared first on Cyble."
+e970e0798067,e970e0798067,2026-11-20 14:00 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Compliance Management; Endpoint Security,Article,Handling the NIST 800-171 Rev 3 Transition,https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition,"However, the current requirements for defense contractors, found in DFARS 252","The June 2026 proposed FAR CUI rule requires Revision 3 of NIST Special Publication 800-171 for contractors safeguarding Controlled Unclassified Information. However, the current requirements for defense contractors, found in DFARS 252.204-7012 and 252.204-7021, stipulate Revision 2. This creates a transition period between the two revisions, where defense contractors may need documentation for both revisions, until multi-year contracts with Rev 2 fade out.
+
+What differs in Rev 3
+
+Rev 3 is a restructured set of requirements, sourced from the federal catalog of security and privacy controls (NIST SP 800-53 Revision 5). Three major changes stand out:
+
+More families. Rev 3 organizes requirements into 17 families, versus the 14 used in Rev 2. Planning, System and Services Acquisition, and Supply Chain Risk Management are new.
+
+Merged and withdrawn requirements. Many Rev 2 requirements are folded into other Rev 3 requirements, forming structured lists instead of single-sentence requirements.
+
+Organization-defined parameters. Rev 3 leaves blank variables, such as event types, frequencies, and time periods, to be defined by you or a government customer.
+
+The overall effect is larger, more detailed requirements with more assessment objectives, leading to more documentation that forms more complete processes.
+
+The four-step transition
+
+The good news is that moving from Rev 2 to Rev 3 does not mean starting over. If we walk through the steps to transition an organization from Revision 2 to Revision 3, we can see how this works.
+
+Step 1: Relocate Rev 2 requirements
+
+Rev 3 uses an expanded format. A Rev 2 requirement often becomes a list item inside a different Rev 3 requirement. Build a map from each Rev 2 objective to its new home before anything else.
+
+Rev 2 spread the topic of malicious code protection across three requirements: 3.14.2 (protect at designated locations), 3.14.4 (update the mechanisms), and 3.14.5 (periodic and real-time scans). Rev 3 collects all three into one requirement: 03.14.02. The image above shows where each Rev 2 objective lands. Objective 3.14.2[a], which identifies the designated locations, has no Rev 3 match.
+
+Step 2: Take credit for previous work
+
+Some Rev 2 assessment objectives don't directly satisfy Rev 3 assessment objectives, but some small adjustments will often get us there. The assessment language changed, but actions from a Rev 2 Huntress resource may still meet Rev 3 requirements.
+
+In the 03.14.02 example above, you'll see that some of your Rev 2 efforts require fact-checking to see if they line up with the new language:
+
+Rev 3 gets more specific about where malicious code protections must be implemented. If you identified designated locations for malware protection during your Rev 2 implementation and didn't cover all ""system entry and exit points,"" you might have a gap.
+
+Rev 3 also points to ""configuration management policy and procedures"" as the documents governing malware updates. If policies and procedures don't describe updating malicious code protections when new releases are available, you may have some edits to make.
+
+The malware scanning objectives (3.14.5[a] through [c]) from Rev 2 should satisfy their Rev 3 counterparts. Take credit for work you've already completed!
+
+Step 3: Apply the DoD ODPs
+
+Some Revision 3 requirements provide blank values so an organization can define frequencies, time periods, and other parameters. After 800-171 Rev 3 was published, the Department of Defense published a set of their own parameters for contractors to use in nonfederal systems.
+
+03.14.02 has one blank parameter: how often the malicious code protection mechanisms scan the system.
+
+A value that is stricter than your current practice means a configuration change. In the case above, Managed Antivirus settings can supplement real-time protection with scheduled weekly scans. This frequency is already specified in the Huntress Baseline Configuration created to meet Revision 2 requirements.
+
+Step 4: Attack the gaps
+
+Rev 3 adds requirements and objectives with no Rev 2 equivalent. Backfill them last, once steps 1 through 3 show what is actually missing.
+
+03.14.02 has one new item: configure the mechanisms to block, quarantine, or otherwise mitigate detected malicious code. While Huntress Managed EDR and Microsoft Defender work together to block malicious code, automatic host isolation could easily be one of your ""other actions."" Existing actions we already include in Huntress CMMC resources address this, and so the ""gap"" is really documenting how your Revision 2 implementation meets this new requirement.
+
+How Huntress is handling the transition
+
+Huntress has partnered with DEFCERT to chart an upgrade path to 800-171 Revision 3. This includes an updated Shared Responsibility Matrix, Operations Plan, SSP statements, and evidence. Since Revision 2 remains important for existing contracts, any new documentation will map back to Rev 2.
+
+Learn more about how Huntress helps you achieve and maintain CMMC compliance."
 f8ed4fa0721a,f8ed4fa0721a,2026-11-20 13:18 UTC,"Policy, Legal & Compliance",,The Register Security,Endpoint Security,Article,"Spy court blasts UK secrecy, forces government to admit Apple ‘backdoor’ demand",https://www.theregister.com/security/2026/11/20/spy-court-blasts-uk-secrecy-forces-government-to-admit-apple-backdoor-demand/5311292,"The Investigatory Powers Tribunal (IPT) has confirmed that the UK government served Apple with a secret Technical Capability Notice (TCN), rejecting the Home Office's argument...","The Investigatory Powers Tribunal (IPT) has confirmed that the UK government served Apple with a secret Technical Capability Notice (TCN), rejecting the Home Office's argument that acknowledging its existence would damage national security. The order has been widely reported as demanding access to end-to-end encrypted iCloud data. The three judges pointed to extensive public reporting, statements by US officials, and media briefings they concluded had been authorized by the UK government. The Home Office had previously adopted its ""neither confirm nor deny"" (NCND) policy, as is standard when discussing national security matters. The story broke in February 2025, when The Washington Post reported that the Home Office had demanded an iCloud backdoor the previous month. A TCN is a notice issued under the Investigatory Powers Act 2016, which compels recipients, such as tech companies, to implement technical changes that facilitate the UK government's legal surveillance powers. For Apple, a company that has long made privacy central to its marketing, and famously rejected an FBI order to break open an iPhone to assist a terror probe, being served the TCN meant it either had to somehow defy a legal order issued by the UK, or undermine the encryption technology that customers expected. While it remained officially unconfirmed at the time, Apple's decision to revoke Advanced Data Protection (ADP) for UK users in February 2025 was widely interpreted as indirect confirmation of the demand. At the same time, US policymakers urged then-director of national intelligence Tulsi Gabbard to oppose the UK's demands under the assumption that they also sought to backdoor Apple's data in a way that would affect US citizens. In August 2025, Gabbard announced that the UK had agreed to drop its demand for access to Americans' encrypted data. ADP is still available to users in the US. Apple's ADP extends end-to-end encryption to additional categories of iCloud data, including backups, photos, and notes. Only trusted devices retain access to the relevant encryption keys, leaving Apple unable to decrypt that protected content for investigators. Without ADP, those additional categories revert to standard protection: the data remains encrypted, but Apple holds the keys and can disclose content in response to valid legal demands. Some categories remain end-to-end encrypted regardless. Apple has an explainer on what data types remain end-to-end encrypted, even without ADP enabled, and those that are not. What the judgment does not confirm While the IPT's judgment confirms that the Home Office served Apple with a TCN, judges have yet to decide whether key details about the case can be made public. ""Although there has been extensive media coverage and public statements about the existence of a technical capability notice, there has been no publication of its precise content,"" the judgment stated. ""All parties recognize that there may be matters of detail that must be kept secret in order to preserve national security and the public interest. ""We agree that it would be damaging to national security if all of the material (including the content of the technical capability evidence, and the evidence of Apple and the respondent) were publicly disclosed. ""That does not mean every detail must be kept secret in order to preserve national security. There may be some information that could be disclosed publicly without damaging national security. It is not, however, practical to determine the precise boundaries now."" The parties are working toward a substantive hearing in the first half of 2027. Apple's first challenge was dismissed following a ""change in circumstances,"" and it filed a second claim in July 2026. The Financial Times reported in October 2025 that the UK had replaced its original notice with a new order focused on British users. The proceedings also include a separate challenge to the TCN regime brought by Liberty, Privacy International, and two individuals. A government spokesperson said: ""Terrorists, child abusers and organized crime groups cannot be allowed to operate beyond the reach of the law. The right to privacy is crucial but it should not come at the expense of the safety of the British public. ""A judge can authorize access to a criminal's home, a parcel they've sent, or a car they drive. The online world is no different. These powers are subject to strict safeguards and the government never has direct access to a company's communications systems or data. ""Apple has been helping the police and intelligence agencies pursue criminals and bring them to justice for several years, in accordance with the law. This Technical Capability Notice simply requires that they maintain the ability to do so. ""Decisions affecting the safety of the British public must be made by democratically elected governments and independent judges, not in the boardrooms of technology companies."" Apple did not immediately respond to our request for comment. ®"
 eea11ad50f8c,eea11ad50f8c,2026-11-19 15:30 UTC,"Policy, Legal & Compliance",Elastic Security,Elastic Security Labs,Compliance Management,Article,From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder,https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder,"On Elastic Cloud Serverless, these capabilities are available on supported project feature tiers (such as Serverless Security Complete)","A single Elastic Agent on each cluster polls OpenShift Compliance Operator APIs every 60 seconds. An Elastic Agent Builder agent on top of that data can tell you what change failed the compliance control. Every scan and check result lands in Elasticsearch, as do the remediations, so the agent answers questions (like, Which clusters failed checks this week? Why did a control start failing, and when?) in plain English. The rules that the scanner marks as manual get evaluated with Common Expression Language (CEL) custom rules, and a scheduled workflow in Elastic Workflows annotates the result back to the manual rule in the cluster. Rescans and remediation patches run through those same workflows and pause for your approval. Everything in this post is on GitHub, including the integration package and workflows, along with the manifests.
 
@@ -2277,8 +2826,6 @@ Layer3 cited Synthient research showing the Kimwolf botnet reached at least two 
 If an SDK on the White House network had the same kind of flaw, Layer3 said, anyone buying proxy access could use it to reach internal systems.
 
 Infosecurity has contacted the White House for comment."
-6a4eb5cbae29,6a4eb5cbae29,2026-11-05 08:00 UTC,"Policy, Legal & Compliance",PwC,Google News: PwC,N/A,Article,"DHS to face aggressive investigations, oversight in next Congress",https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWpacWlyQUx5dWpNekhJSTQwaGRjajVNa1d6TFFXT2wxWWlnMm5lVDBYRFNHSVVkSVlyaVhTekljWEItRll3SDdBNkh0dWZkUkdlSk5rX280V3dFVGZka3lETXRmdkFMTHNSQ0Q5bENQRFBDVEdieWlXdm5xZFN4QUVGc3JuaDdjY3BhWVFVTGxpNmxmSk5iaEZYX3FuRzhMNjdyMmhTLUYyLUo4cHhNeEgzRQ?oc=5,,
-d521cbe6d36b,d521cbe6d36b,2026-11-05 08:00 UTC,"Policy, Legal & Compliance",EY,Google News: EY,AI Security,Article,White House Accord: AI governance and board oversight,https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWxvbGN5b1l4Sk9BRkZycXVybHpmTVdGRVVQYTdXNkl1Qm9KOWhrOXNITVZ5WjBMNzVvem9wbEg5cHZjeDNqcEZqZGQxajdFckFxZVR5LTNLa0ozdEJ2X29DaHlsdjQ0Zl9YVENONmdTRk1jTlpfa2k5QUdBQU83ZVN1UXpaUGRaOV9MMU1uYzBRMGo4cVpOMVhqdC0?oc=5,,
 e6bae569d6c9,e6bae569d6c9,2026-11-05 04:36 UTC,"Policy, Legal & Compliance",,Krebs on Security,Endpoint Security; Vulnerability Management,Article,Want to Rent an Internet Address at the White House?,https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/,"In late 2025, it was discovered that cybercriminals were mass exploiting a widespread vulnerability in these services that allowed them to probe each proxy endpoint’s local...","Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder’s web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.
 
 The security firm Layer3 Intel said it detected multiple residential proxy nodes beaconing out from the internet address network reserved for the Executive Office of the President (AS2650). Layer3 said the proxy activity was relatively persistent between October 5 to November 3, and that a review of the proxies available from AS2650 showed they exited from the White House network 236 times during that period.
@@ -2444,64 +2991,3 @@ Synthient’s Brundage echoed that conclusion, calling the 1.3 million number �
 “The scale of affected devices is likely way higher,” he said. “This is probably the largest operation against backdoored TV boxes that we’ve seen.”
 
 Further reading: Plume Security Labs white paper on the XCPE botnet (PDF) Black Lotus Labs writeup on LinkedIn TrendAI’s analysis Synthient’s list of affected devices, broken down by model number"
-adda542727cc,adda542727cc,2026-11-02 08:01 UTC,"Policy, Legal & Compliance",Bitdefender,Trend Micro Newsroom,Endpoint Security; Threat Intelligence,Article,Industry Takedown of Botnet Hidden in More Than 1.3 Million TV Set-Top Boxes across 200 Countries,https://newsroom.trendmicro.com/2026-11-02-Industry-Takedown-of-Botnet-Hidden-in-More-Than-1-3-Million-TV-Set-Top-Boxes-across-200-Countries,It's proof that collaboration is one of the most powerful tools we have against threats that cross borders and industries,"Google, Plume, TrendAI™, Lumen, HUMAN Security, Synthient and Japan's National Police Agency form coordinated effort combining security research, threat intelligence and network expertise to identify and disrupt X.CPE botnet
-
-MOUNTAIN VIEW, Calif., Nov. 2, 2026 /PRNewswire/ -- Today, a group of private and public sector partners announced a coordinated takedown of X.CPE, a global botnet hidden in more than 1.3 million set-top boxes across more than 200 countries. Hidden on devices before they were ever sold, the botnet used subscribers' devices and home internet connections without their knowledge or consent. This takedown was led by Google, Plume, TrendAI™, Lumen, HUMAN Security and Synthient, along with Japan's National Police Agency.
-
-""Operations like this raise the cost for criminals and show that the infrastructure they rely on isn't out of reach,"" said Charley Snyder, Head of Disruption Operations at Google Threat Intelligence Group. ""Disrupting X.CPE took partners across industry working together. It's proof that collaboration is one of the most powerful tools we have against threats that cross borders and industries.""
-
-A familiar device hiding an unfamiliar threat
-
-X.CPE was embedded in firmware, the software that controls a device's basic operations, before set-top boxes reached subscribers' homes. X.CPE was built to evade pre-release security checks, and Google has since updated its review process in response, as well as banned the responsible OEM and any future subsidiaries or affiliates from making devices with preloaded Google apps. Unlike infections that depend on a user opening a suspicious attachment or installing an application, this threat arrived as part of the device itself. Subscribers received no consent request, notification or opt-out options.
-
-Google, Plume, TrendAI™, Lumen, HUMAN Security, Synthient, working with Japan's National Police Agency, carried out a coordinated disruption campaign against X.CPE. Each organization contributed in its own way, applying its expertise in connected-device security, malware analysis, network visibility and digital fraud to analyze the botnet and disrupt its operations.
-
-Together they dismantled a threat hiding behind seemingly routine device activity: software embedded in TV set-top boxes that gave botnet controllers remote access and allowed them to exploit home broadband connections without subscriber consent. The takedown also disrupted the command-and-control domains that operate the criminal affiliates' malware modules. Because these affiliates distribute their modules through channels beyond X.CPE, Google assesses that taking down these domains will sever access to at least 10 million additional compromised devices.
-
-The effort demonstrates the importance of connecting intelligence across organizations to confront threats that cross technology and network boundaries. By bringing together distinct perspectives on compromised devices, malicious software and internet traffic, the partners supported a coordinated takedown aimed at disrupting unauthorized access and monetization and addressing risks to subscriber privacy, broadband resources and trust in connected devices.
-
-Turning home broadband into a business without permission
-
-The botnet generated revenue from compromised devices in a variety of ways, including: reselling bandwidth, delivering video content, ad fraud, loading additional backdoors and, in earlier versions, installing apps for payment.
-
-Residential proxy software allowed third-party traffic to pass through subscribers' internet connections, using their home internet addresses and bandwidth without permission. Researchers also found collection of device, network and account information, alongside persistent remote access capabilities.
-
-For service providers, the findings highlight a supply chain risk that may not be apparent from a device's everyday performance. A functioning streaming box can still generate unexplained traffic and undermine trust in the broadband service.
-
-""Protecting the connected home requires visibility into threats that subscribers cannot see and should not be expected to detect,"" said Chris Griffiths, Chief Technology Officer at Plume. ""By contributing broadband intelligence to this joint effort, we helped expose hidden supply chain risks and support coordinated action to make networks safer for service providers and their subscribers.""
-
-Complementary expertise, coordinated action
-
-The partners contributed to the Google-led effort to disrupt X.CPE:
-
-TrendAI™ Robert McArdle, Director of Cybercrime Research at TrendAI™ ""We applaud Google's decisive action in removing this threat. Our research identified over 1.3 million devices affected by this campaign. That's millions of households and businesses completely unaware that their equipment was being used as an accessory in active criminality - whether defrauding advertisers or piggybacking on their connections to carry out other attacks via residential proxies - which would commonly include identity theft impersonating people in their region. This action by Google and research partners significantly sets back these attackers, and TrendAI research will be watching them closely if they attempt to rebuild.""
-
-HUMAN Gavin Reid, CISO at HUMAN ""Compromised-device networks are sustained by profit: operators take control of devices and household connections without consent, then monetise that access through proxy services and various fraud activities. Group action, as exemplified in this operation, interrupts the infrastructure needed for monetisation, raising the cost of operating these networks and weakening the incentives that sustain them. ""
-
-SYNTHIENT Benjamin Brundage, CEO at Synthient. ""Illicit pay-per-install networks provide a significant backbone to the larger fraud ecosystem, powering everything from direct ad fraud to unregulated proxy networks that push credential stuffing and DDoS botnets. The takedown of X.Cpe helps protect this space as a whole, as well as the unsuspecting consumers victimized by this scheme."" - Benjamin Brundage
-
-Research and resources:
-
-Google: https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet Plume: http://www.plume.com/xcpe-botnet-whitepaper-pdf TrendAI™: https://www.trendaisecurity.com/en-us/resources-insights/trendai-security-blog/trendaitm-research-helps-disrupt-android-tv-botnet-of-more-than-13-million-pre-infected-devices
-
-About Plume
-
-Plume provides an AI-powered platform that enables internet service providers improve connectivity, security and the subscriber experience. Combining cloud-managed Wi-Fi, network intelligence and customer care orchestration, Plume helps service providers across more than 60 countries build subscriber confidence and operate more efficiently. More details about Plume.
-
-About TrendAI™
-
-TrendAI™, the global AI security leader and enterprise business unit of Trend Micro, empowers organizations with full AI visibility, governance, and consolidated security that inspires confidence, drive innovation, and eliminate risk. Trusted by the largest enterprises and governments across 185 countries, TrendAI™ secures the entire organization, from identities to infrastructure to data. Global Fortune 500 companies rely on TrendAI™ to stop threats up to 115 days earlier, powered by world-leading threat and attack intelligence. More details about trendaisecurity.com.
-
-About Lumen
-
-Lumen Technologies connects people, data and applications through its network and technology services. Its Black Lotus Labs threat research and operations team uses global network visibility to identify malicious activity, generate threat intelligence and help protect businesses and the internet. More details about Lumen Technologies.
-
-About HUMAN Security
-
-HUMAN Security helps organizations protect digital experiences by detecting and disrupting automated threats, fraud and abuse. Its technology and threat intelligence help enterprises and platforms verify digital interactions and establish trust across the customer journey. More details about humansecurity.com.
-
-About Synthient
-
-Synthient provides intelligence to identify residential proxies, VPNs and bot infrastructure, helping organizations assess traffic risk and investigate abuse. Its researchers analyze proxy networks, botnets and adversary infrastructure to expose emerging threats. More details about Synthient.
-
-SOURCE Plume Design, Inc."

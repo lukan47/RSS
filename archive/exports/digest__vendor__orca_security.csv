@@ -1,4 +1,83 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+9073c0d2a910,91af59d30bf4,2026-12-02 16:52 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection; Identity Security Posture Management,Article,Actively Exploited TYPO3 CMS Vulnerability (CVE-2026-125160) Leaks Server Paths and Enables XSS,https://orca.security/resources/research/actively-exploited-typo3-cms-vulnerability-cve-2026-125160-leaks-server-paths-and-enables-xss/,"As part of Orca’s vulnerability management, the platform highlights affected assets directly in the news item view, helping security teams focus on the most critical remediation...","A medium-severity vulnerability (CVE-2026-125160, CVSS 6.3) was disclosed affecting TYPO3 CMS, allowing attackers to extract internal server storage paths and achieve cross-site scripting (XSS) via crafted file uploads. Due to confirmed active exploitation and CISA’s addition of this CVE to the Known Exploited Vulnerabilities (KEV) catalog, immediate patching is required.
+
+CVE-2026-125160 at a glance
+
+Affected product: TYPO3 CMS Form Framework (FileUpload and ImageUpload form elements)
+
+Severity: Medium, CVSS 6.3
+
+Authentication required: None
+
+Impact: Server storage path disclosure, which can escalate to cross-site scripting (XSS)
+
+Exploitation status: Actively exploited in the wild
+
+CISA KEV: Added November 30, 2026, with a federal remediation deadline of December 14, 2026
+
+Fix: Upgrade to 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS, or 14.3.12 LTS
+
+What is CVE-2026-125160?
+
+The issue originates from TYPO3’s Form Framework, specifically the FileUpload and ImageUpload form elements, where a failed upload triggers an error message containing the full server-side storage path. This path includes the supposedly unguessable per-session upload subfolder and the server’s temporary upload directory.
+
+How do attackers exploit the TYPO3 upload path leak?
+
+By uploading a file with a name that exceeds the filesystem’s length limit, attackers can force the error condition, recover the storage path, and calculate the public URL of files they upload. If the form accepts browser-executable file types such as HTML and the upload folder lacks a restrictive Content-Security-Policy, the attacker can achieve cross-site scripting. No authentication is required to exploit this issue.
+
+Which TYPO3 CMS versions are affected?
+
+The following TYPO3 CMS versions are affected:
+
+TYPO3 10.0.0 through 10.4.62
+
+TYPO3 11.0.0 through 11.5.56
+
+TYPO3 12.0.0 through 12.4.51
+
+TYPO3 13.0.0 through 13.4.39
+
+TYPO3 14.0.0 through 14.3.11
+
+Which TYPO3 deployments are most at risk?
+
+These versions are widely deployed as the content management system for enterprise and organizational websites, including cloud-hosted deployments. Sites running nginx, IIS, or custom Apache configurations that do not enforce TYPO3’s recommended Content-Security-Policy on upload folders are at heightened risk for the XSS escalation path. Apache deployments using the default fileadmin/.htaccess are protected against the XSS component but still leak the storage path.
+
+Why is CVE-2026-125160 high risk despite a medium CVSS score?
+
+At the time of writing, the vulnerability is confirmed to be actively exploited in the wild, and CISA added CVE-2026-125160 to the KEV catalog on November 30, 2026, with a federal remediation deadline of December 14, 2026. Active exploitation combined with the low barrier to entry (no authentication required) makes this vulnerability high risk, especially for internet-facing TYPO3 deployments.
+
+Successful exploitation could allow attackers to map internal server directory structures, access uploaded files that should remain private, and execute cross-site scripting attacks against site visitors, leading to session hijacking, credential theft, or further compromise of the hosting environment.
+
+How to patch and mitigate CVE-2026-125160
+
+Users should upgrade to the following patched versions:
+
+10.4.63 ELTS
+
+11.5.57 ELTS
+
+12.4.52 ELTS
+
+13.4.40 LTS
+
+14.3.12 LTS
+
+No database upgrade is required for these maintenance releases. In addition to patching, administrators should:
+
+Enforce a restrictive Content-Security-Policy on all upload target directories.
+
+Review form configurations to disallow executable file extensions (such as .html) in FileUpload and ImageUpload elements where not strictly needed.
+
+Treat internet-facing vulnerable hosts as potentially probed or compromised.
+
+Review web access logs for signs of exploitation.
+
+How Orca helps you find and prioritize vulnerable TYPO3 assets
+
+Using agentless scanning, Orca enables customers to quickly identify assets running vulnerable TYPO3 CMS versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most rather than relying on CVSS alone. As part of Orca’s vulnerability management, the platform highlights affected assets directly in the news item view, helping security teams focus on the most critical remediation paths first.
+
+For internet-facing hosts that may already have been probed, Orca’s cloud detection and response capabilities can help teams investigate suspicious activity."
 1484784039d9,6e9afcfe585c,2026-12-02 00:31 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Identity Security Posture Management; Network Security,Article,Cacti 4HTTP2SHELL Zero-Day: Unauthenticated RCE in Cacti 1.2.31 Exploited in the Wild,https://orca.security/resources/research/cacti-4http2shell-zero-day-unauthenticated-rce/,"A public proof-of-concept exploit is available and active exploitation has been observed, so the risk of complete system compromise, credential theft, and lateral movement...","A high-severity SQL injection vulnerability (CVSS 8.8) in Cacti 1.2.31, the popular open-source network monitoring platform, lets attackers achieve full remote code execution with just four HTTP requests when the guest account is enabled. A public proof-of-concept exploit is available and active exploitation has been observed, so the risk of complete system compromise, credential theft, and lateral movement requires immediate mitigation.
 
 4HTTP2SHELL at a glance
@@ -861,246 +940,4 @@ Detecting and stopping runtime attacks with Orca Sensor
 Orca Sensor goes beyond known indicators: even when an attacker brings nothing known, their behavior gives them away. In this intrusion, the detections fired across the attack, from the exploited web app to recon and secret hunting, credential access, the break-out from containers to their hosts, and persistence. Seeing the attack never depended on a single alert, and together the alerts told the story of how it unfolded. Orca’s Threat Investigator Agent can reconstruct that story automatically from the alerts and their context. In alert mode, the sensor caught this attack. Set to terminate, the same detections that raised these alerts can stop the malicious processes as they run, not just flag them, including the Node.js RCE detections that fired before the attacker reached the host.
 
 Runtime alerts in Orca’s Threat Detection dashboard."
-0f9394b0fe44,f8957f18a934,2026-11-19 16:11 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management,Article,"PHP Patches 7 Critical Flaws, Including Session and PHP-FPM Remote Code Execution (CVE-2026-115560, CVE-2026-129289)",https://orca.security/resources/research/php-patches-7-critical-flaws-including-session-and-php-fpm-remote-code-execution-cve-2026-115560-cve-2026-129289/,"0 (released with the fixes) These ranges apply to CVE-2026-115560, CVE-2026-129289 and most of the other vulnerabilities in the release; a few affect only some branches (see below)","On November 19, 2026, the PHP project released PHP 8.2.36, 8.3.37, 8.4.28 and 8.5.13, fixing 17 vulnerabilities. Seven are rated critical by the PHP project (CVSS 4.0 9.2), including CVE-2026-115560, a session serializer mismatch that can lead to remote code execution, and CVE-2026-129289, a PHP-FPM request smuggling flaw that lets an unauthenticated attacker forge a backend request and execute attacker-controlled PHP code. PHP 8.6.0, released the same day, already includes the fixes.
-
-PHP runs a large share of the world’s websites and web applications, in virtual machines, containers and managed platforms alike. CVE-2026-115560 was pre-announced in October, a few days after the PHP2Shell fixes (CVE-2026-109618, CVE-2026-109619), with the mitigation of disabling session upload progress. Today’s release publishes its full details and fixes it alongside 16 other vulnerabilities. Several of them need specific configurations, but the release as a whole affects every supported PHP branch.
-
-PHP November 2026 security release: key facts
-
-Fact
-
-Detail
-
-CVEs
-
-17 in total; critical: CVE-2026-115560, CVE-2026-129289, CVE-2026-126714, CVE-2026-129496, CVE-2026-129481, CVE-2026-129474, CVE-2026-129182
-
-Type
-
-Deserialization of untrusted data (CWE-502) in the session extension; HTTP request smuggling (CWE-444) in PHP-FPM; several use-after-free bugs
-
-Severity
-
-Rated critical by the PHP project (CVSS 4.0 9.2) for all seven; NVD score pending
-
-Required configuration
-
-CVE-2026-115560: session upload progress enabled and mismatched session serializers. CVE-2026-129289: PHP-FPM behind a front end that reuses FastCGI connections
-
-Affected versions
-
-PHP 8.2.0 to 8.2.35, 8.3.0 to 8.3.36, 8.4.0 to 8.4.27 and 8.5.0 to 8.5.12 (some CVEs affect only some branches)
-
-Fixed versions
-
-8.2.36, 8.3.37, 8.4.28, 8.5.13; PHP 8.6.0 includes the fixes
-
-Exposure
-
-Internet-facing PHP applications; exploitability depends on configuration and on the application
-
-Workaround
-
-Set session.upload_progress.enabled = 0 (CVE-2026-115560); disable FastCGI connection reuse on the front end (CVE-2026-129289); other CVEs have their own workarounds
-
-Exploitation
-
-No known in-the-wild exploitation; a public proof of concept exists for CVE-2026-115560 in a lab setup
-
-What is CVE-2026-115560?
-
-CVE-2026-115560 is a flaw in PHP’s session upload progress feature. When a client uploads a file, PHP writes the upload’s progress into the user’s session, including a value the client controls. PHP supports several session serialization formats, and if that data is written in one format (php_serialize or php_binary) and later read in another (php), the reader can treat attacker-supplied bytes as serialized object data.
-
-This can happen when an application switches session.serialize_handler at runtime before calling session_start(), or when separate applications, PHP-FPM pools, virtual hosts or command-line jobs with different settings share the same session storage. If the reading application has a suitable deserialization gadget chain, the attacker can execute code with the privileges of the PHP worker. According to the PHP advisory, the original report demonstrated command execution with a Guzzle gadget on PHP 8.2.35, 8.3.36, 8.4.27 and 8.5.12, and with a Monolog gadget.
-
-The fix turns session upload progress off by default and blocks runtime changes to session settings while the feature is enabled. An explicit session.upload_progress.enabled = 1 in existing configuration still overrides the new default, and the PHP project notes that matching serializers across separate configurations is still the administrator’s responsibility.
-
-What is CVE-2026-129289?
-
-CVE-2026-129289 is an HTTP request smuggling flaw in PHP-FPM. When an application opens php://input but does not read the request body to the end, PHP can leave the unread bytes on a persistent FastCGI connection. An attacker can place a crafted FastCGI message in that body, and PHP-FPM accepts it as a new request that the web server never created or authorized.
-
-The forged request controls FastCGI parameters, including the script to run and administrator-level PHP settings, which lets the attacker execute attacker-controlled PHP code as the worker in a single unauthenticated request, provided they know the path of an existing PHP script on the server. According to the PHP advisory, no non-default PHP setting, memory corruption or race condition is needed, and the bug has existed since PHP 5.6.0.
-
-Exploitation requires a front end that reuses backend connections, such as nginx with fastcgi_keep_conn on, Apache mod_proxy_fcgi with enablereuse=on, or HAProxy FastCGI applications that keep connections open. Standard nginx and Apache configurations that close the FastCGI connection after each request are not affected by the demonstrated attack. LSAPI is affected by the same cleanup bug, but the advisory does not establish code execution through LSAPI.
-
-Which PHP versions are affected?
-
-PHP branch
-
-Affected versions
-
-Fixed version
-
-8.5
-
-8.5.0 to 8.5.12
-
-8.5.13
-
-8.4
-
-8.4.0 to 8.4.27
-
-8.4.28
-
-8.3
-
-8.3.0 to 8.3.36
-
-8.3.37
-
-8.2
-
-8.2.0 to 8.2.35
-
-8.2.36
-
-8.6
-
-Not listed as affected
-
-8.6.0 (released with the fixes)
-
-These ranges apply to CVE-2026-115560, CVE-2026-129289 and most of the other vulnerabilities in the release; a few affect only some branches (see below). PHP 8.1 and older are end of life and received no release, although the PHP project notes that older versions may also be affected (session upload progress was introduced in PHP 5.4.0). Linux distributions often backport fixes without changing the PHP version number, so check your distribution’s security tracker as well as the version string. PHP bundled in container images and application platforms needs its own update.
-
-Additional vulnerabilities fixed in the same release
-
-The other five critical vulnerabilities (all CVSS 4.0 9.2 according to the PHP project):
-
-CVE-2026-126714 (8.2 to 8.5): partially overwritten session files can lead to remote code execution. Requires attacker influence over session data, an interrupted write and a gadget chain. Disabling session upload progress removes one input path but is not a full fix.
-
-CVE-2026-129496 (8.2 to 8.5): a timezone cache use-after-free can lead to remote code execution. Requires a startup diagnostic and PHP error logging to a file; code execution was demonstrated locally in PHP-FPM and Apache mod_php under additional assumptions.
-
-CVE-2026-129481 (8.3 to 8.5): use-after-free after an interrupted session shutdown. Code execution has not been demonstrated. Disabling session upload progress does not address it.
-
-CVE-2026-129474 (8.5 only): use-after-free in magic method backtraces can lead to remote code execution, confirmed by the PHP project on PHP 8.5. It depends on the application and requires bypassing address randomization.
-
-CVE-2026-129182 (8.5 only): use-after-free in the fatal error backtrace after shutdown. Code execution through this path has not been demonstrated.
-
-The release also fixes four high-severity issues: a PHP-FPM epoll use-after-free that allows local privilege escalation to root when the FPM master runs as root (CVE-2026-129291, affecting configurations with catch_workers_output enabled, including the official PHP-FPM Docker images), a denial of service through folded HTTP response headers (CVE-2026-127960), mixed-case HTTPS and FTPS URLs that can send data in plaintext (CVE-2026-128064), and a PHAR signature bypass (CVE-2026-128090). Six medium-severity issues affect PHP-CGI, SOAP, DOM, the URI extension and the PHP-FPM status page.
-
-Is there a patch for CVE-2026-115560 and CVE-2026-129289?
-
-Yes. PHP 8.2.36, 8.3.37, 8.4.28 and 8.5.13 were released on November 19, 2026 and are available on the PHP downloads page. PHP 8.6.0, released the same day, includes the same fixes. Linux distributions, container image maintainers and hosting platforms that ship PHP need to release their own updated packages.
-
-How to mitigate the PHP vulnerabilities
-
-The best fix is to upgrade to the fixed release for your branch. Each critical vulnerability has a different workaround, and no single setting covers all of them.
-
-Inventory: find every PHP installation, including PHP in container images, PHP-FPM pools and application platforms, and note which ones run PHP-FPM behind nginx, Apache or HAProxy.
-
-Upgrade: move to PHP 8.2.36, 8.3.37, 8.4.28, 8.5.13 or 8.6.0, then restart the PHP master process and all workers.
-
-CVE-2026-115560: set session.upload_progress.enabled = 0 in php.ini or the FPM pool configuration. Calling ini_set() from the application is too late. Check for explicit settings that re-enable it, even after upgrading.
-
-CVE-2026-129289: disable FastCGI connection reuse: leave nginx fastcgi_keep_conn off, leave Apache enablereuse off, or configure other front ends to close the backend connection after each request. Never expose PHP-FPM listeners to untrusted networks.
-
-CVE-2026-129474 and CVE-2026-129182 (PHP 8.5): set zend.exception_ignore_args = 1 or fatal_error_backtraces = 0.
-
-CVE-2026-129496: fix configuration errors that produce startup warnings, or send PHP errors to syslog instead of a log file.
-
-CVE-2026-129291: disable catch_workers_output in affected FPM pools, and avoid running the FPM master as root where possible.
-
-Prioritize internet-facing PHP-FPM servers behind connection-reusing front ends, and applications that share session storage or change session settings at runtime.
-
-Is CVE-2026-115560 being exploited in the wild?
-
-There are no known reports of in-the-wild exploitation of any of the vulnerabilities, and none is listed in CISA’s Known Exploited Vulnerabilities catalog. A public proof-of-concept exploit for CVE-2026-115560 has been available on GitHub since October, but it targets a deliberately vulnerable lab application with a built-in gadget. With full technical details for all 17 vulnerabilities now public, especially for the PHP-FPM request smuggling flaw, exploit attempts are likely to follow.
-
-How can Orca help?
-
-Orca enables customers to quickly identify assets running vulnerable PHP versions, including PHP installed from OS packages and PHP bundled in container images, and to understand their exposure in context, including internet accessibility, runtime reachability and asset criticality, so they can prioritize remediation based on real risk rather than CVSS alone."
-a5c9b83cf960,a5c9b83cf960,2026-11-19 16:08 UTC,General Security News,Orca Security,Orca Security Blog,Network Security; Compliance Management; Server & Workload Protection; Cloud Risk Management,Article,Quantum deadlines are here. Meet Orca’s new tools for PQC readiness.,https://orca.security/resources/blog/quantum-deadlines-are-here-meet-orcas-new-tools-for-pqc-readiness/,"Building on the PQC compliance framework we launched in July, Orca now gives teams a live inventory of their cryptography, a clear read on how exposed each key and certificate...","Post-quantum deadlines are no longer a distant line on a roadmap. US federal agencies owed their PQC migration plans in October. High-value federal systems must move key establishment to post-quantum cryptography by the end of 2030. And the EU expects member states to start cryptographic inventories by the end of this year, with contractors, regulated industries, and their suppliers next in line.
-
-Yet the first step is still where most teams stall. Knowing RSA and ECC have to go tells you nothing about where they run in your cloud, which of those assets face the internet, what data they protect, or what breaks if you change them. Without those answers, teams either try to boil the ocean with a spreadsheet inventory or let PQC sit in the backlog until the next audit.
-
-The cloud makes this harder than most environments. Cryptography is spread across managed key services, load balancers, certificates, SSH keys, VPN tunnels, container images, and code, and it changes every time someone deploys. A spreadsheet inventory is out of date the day it’s finished.
-
-That’s why we’re expanding Orca’s post-quantum cryptography capabilities. Building on the PQC compliance framework we launched in July, Orca now gives teams a live inventory of their cryptography, a clear read on how exposed each key and certificate is to quantum attacks, and one place to track readiness. This post covers what’s new, then shows it in action on a real example.
-
-What’s new in Orca for post-quantum cryptography
-
-Cryptography Bill of Materials (CBOM). See every key, certificate, key pair, and cryptography library across your cloud in one live inventory. CBOM shows algorithms, key lengths, and expiration dates for cloud keys and vaults, the SSH keys and key files sitting on your workloads, and the crypto packages they run. Export it in CycloneDX for auditors, customers, and GRC tools.
-
-PQC Impact. Know at a glance which cryptography quantum computing will break. Each key and certificate is rated Vulnerable, Weakened, or Resistant based on its algorithm and key length, so you can filter and group your inventory by quantum risk instead of decoding algorithm names.
-
-PQC Alerts view. Work every post-quantum finding from one place. A dedicated PQC view on the Alerts page gathers all quantum-related alerts, each tied to the affected asset and enriched with Orca’s cloud context.
-
-PQC Dashboard. Show leadership where you stand and how fast you’re moving. A pre-built dashboard tracks quantum-vulnerable cryptography and migration progress over time, ready to share with the board or an auditor.
-
-PQC Runtime Detections. Catch harvest-now, decrypt-later (HNDL) attacks while the traffic is being collected, not years after. Three new detections flag the ways attackers capture encrypted traffic in the cloud: a network capture tool executed on a host, cloud network traffic mirroring enabled, and TLS session key logging enabled.
-
-These sit alongside the Orca for Post Quantum Cryptography compliance framework, which maps findings to post-quantum standards and organizes them by urgency.
-
-Four questions to prioritize quantum risk
-
-Whatever deadline you’re working toward, prioritizing PQC comes down to the same four questions. Orca answers each one from a single platform for cloud security, across every account, cloud, and workload.
-
-Where does quantum-vulnerable crypto live?
-
-How vulnerable is it?
-
-Is it internet exposed?
-
-What can it reach?
-
-Each answer narrows the list for the next, so an inventory of thousands of keys and certificates ends with a short, ranked migration plan. Here’s how that looks on a real example.
-
-Example: A quantum-vulnerable key on a production jump box
-
-Take a common finding, like a production jump box in AWS that admins log into with an RSA key pair. Jump boxes exist to reach everything else, so whoever holds the key holds the door. A capable quantum computer could derive that private key from its public half, which means an attacker can collect the public key today and break in later.
-
-Here’s how Orca takes you from the mandate to a fix.
-
-Step 1: Find where quantum-vulnerable cryptography lives
-
-Open the new PQC view on the Alerts page, or the Orca for Post Quantum Cryptography framework in Orca’s multi-cloud compliance, to see every quantum-related finding across your clouds. In our example, Orca flags 21 EC2 instances that use quantum-vulnerable key pairs, out of 34 in scope.
-
-Prefer plain English? Ask Orca AI, “Which EC2 instances use quantum-vulnerable key pairs?” and get the same answer in seconds.
-
-Step 2: Check how vulnerable it is
-
-Not every finding carries the same quantum risk. Orca’s new PQC Impact rating sorts cryptography into Vulnerable (broken by a quantum attack), Weakened (reduced but not broken), and Resistant.
-
-Click into the finding for mgmt-jumpbox-prod-01. Orca explains the risk in plain language, showing that the instance uses an RSA key pair, and its PQC Impact is Vulnerable.
-
-Step 3: Check whether it’s internet exposed
-
-A vulnerable key matters most when attackers can reach the host it unlocks. Orca’s exposure view shows this jump box is open to the internet on every port, along with the IAM roles, users, and groups that can reach it. Internet-facing hosts go to the top of the list. Internal-only ones still get fixed, just on a longer timeline.
-
-Step 4: Map what it can reach
-
-A jump box is only as dangerous as what sits behind it. Orca’s attack path analysis shows this one can reach a crown jewel S3 bucket holding AI training data, a Bedrock agent, a SageMaker endpoint, and a production database, plus dozens more buckets, functions, and roles. The key protecting this host is also protecting the path to your models and their data.
-
-Step 5: Turn findings into a migration plan
-
-One jump box is a fix. Hundreds of keys and certificates is a program, and a program is what the mandates ask for. US federal agencies must now submit PQC migration plans, and contractors, regulated industries, and their suppliers are increasingly asked for the same by customers and auditors.
-
-Run the same four questions across every finding, and they sort into waves. Internet-exposed assets with a path to crown jewels get fixed now, internal assets with limited reach come next, and findings with no post-quantum option from the cloud provider yet get tracked until one arrives. Group your CBOM by PQC Impact to size each wave, then export it as the inventory behind your plan.
-
-Another option is to connect the Orca MCP Server to the AI assistant your team already uses, like Claude or Cursor, and ask it to build a PQC migration plan. Because the MCP Server pulls straight from Orca, the plan reflects your real environment. You get a wave-by-wave plan grounded in live cloud context, not a generic checklist.
-
-Go further with Orca: Fix, track, and prove progress
-
-That’s the prioritization of a single finding done. PQC migration is a multiyear program though, and Orca helps with the rest too.
-
-Catch harvest-now, decrypt-later attacks. Migration takes years, and attackers aren’t waiting for it to finish. In an HNDL attack, they collect encrypted traffic today and store it until a quantum computer can break it. Orca’s new runtime detections cover the three ways to collect that traffic in the cloud: capture tools running on a host, traffic mirroring on a cloud network, and TLS session key logging. Each alert comes with Orca’s cloud context, so you can see what the affected workload can reach and respond fast.
-
-Prove progress to leadership: When the board asks how ready you are, you shouldn’t need to pull a spreadsheet together to answer. The new PQC Dashboard shows how much quantum-vulnerable cryptography is left, and that number drops as teams migrate, so one view shows both your exposure and your progress.
-
-Stay audit-ready. Mandates and auditors want the same things, which are an inventory, a plan, and evidence of progress. Orca’s PQC framework maps findings to NIST and the EU Cyber Resilience Act, alongside 200+ other customizable frameworks, so you can generate a shareable report in one click instead of assembling evidence by hand. And when an auditor, engineer, or customer asks for your cryptographic inventory, export your CBOM in CycloneDX and hand it over.
-
-Cut the time to fix: Orca tells you what to do, not just what’s wrong. AWS doesn’t yet offer a post-quantum key type for EC2, so swapping the algorithm isn’t an option for our jump box example above. Instead, the recommendation is to drop key-based access and use AWS Systems Manager Session Manager, which authenticates through IAM instead of a key vulnerable to quantum computing.
-
-From there, Orca does the heavy lifting. Orca AI generates the fix in CLI, CloudFormation, Terraform, and more, so engineers start with ready-to-run remediation instead of a blank page. Code Origin traces the jump box back to the infrastructure-as-code template and the team that deployed it, so the fix lands with the right owner and gets made at the source. Fix the template once, and every future instance launched from it comes up without a quantum-vulnerable key. Tickets open in Jira, ServiceNow, and Slack with the details already filled in, keeping the work inside your existing workflows.
-
-Keep weak crypto from creeping back in. Teams keep shipping while the migration runs. Orca scans continuously, so a new key, certificate, or listener using RSA or ECC shows up in your CBOM and the PQC Alerts view as soon as it’s deployed, and you don’t migrate the same risk twice.
-
-A repeatable workflow for the next PQC deadline
-
-Post-quantum deadlines will keep landing, and migrating every key and certificate at once isn’t realistic. The teams that stay ahead know where quantum-vulnerable crypto lives across their environment, and which of it needs to move first.
-
-Orca helps you do exactly that. With CBOM, PQC Impact, the PQC Alerts view, and the PQC Dashboard, the Orca Cloud Security Platform shows where vulnerable crypto runs, how exposed it is, what it can reach, and how your migration is progressing. One jump box is the example. The same workflow works for every key, certificate, and tunnel that comes after it.
-
-See it in your own environment. Request a demo and we’ll show you what your cryptographic footprint looks like across your cloud. To go deeper on Orca’s PQC capabilities, download the data sheet."
 5d0c5509f266,5d0c5509f266,2026-11-13 17:24 UTC,General Security News,Orca Security,Google News: Optiv,Endpoint Security,Article,"Endpoint Security and Network Monitoring News for the Week of November 13th: Orca Security, Flashpoint, Bishop Fox, and More",https://news.google.com/rss/articles/CBMivwFBVV95cUxQaEV6bjJmR0Y1dGxqekJWaEdxLWVqN0s1Y2ZVdXp0QXl3amZXSktZTEVjckt3VTRfR2VjdHBtN0ItQnRHRUNSMGU3ZTU2eGlrUVdnYmtyWHhCeHlVbGVPVnhKM0N0RTB1RG43WmNRV04wRHE2Rk51Z0s0djRXdEx4a21qZno0b2pBeVZXWWE3SUw5YmVRUG82RjRKUlNsYnZqUWVOY0xxQVQ5dUFyRUVxU1V4amxmZnRObnNhVEstZw?oc=5,,

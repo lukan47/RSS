@@ -1,4 +1,76 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+a7b33cd5cd68,a7b33cd5cd68,2026-12-02 13:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Help Net Security,Attack Path Prediction; Identity Security Posture Management; Data Security Posture Management; Vulnerability Management,Article,Novee infrastructure pentesting maps whether an attacker can reach your crown jewels,https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/,"Starting from an assumed breach, it proves how far attackers could get, what privileges they could gain, and which critical systems they could reach","Novee has launched Infrastructure Pentesting in early access, extending its proven offensive AI capabilities to internal networks and Active Directory. Starting from an assumed breach, it proves how far attackers could get, what privileges they could gain, and which critical systems they could reach.
+
+The weaknesses the agent hunts often carry no CVE, the public identifier assigned to a known software flaw. A password stored in a logon script, a local administrator password reused across machines, or a service account with more privileges than its job requires can each let an attacker with a foothold inside move from machine to machine toward a domain controller or a database of customer records. A password in a logon script has no CVE number, which leaves a scanner that checks for CVEs nothing to find. Organizations that rely on those scanners plus periodic manual engagements can carry these paths between tests without seeing them.
+
+Novee raised $51.5 million within four months of its founding, from investors including YL Ventures, Canaan Partners, and Zeev Ventures. It began with application and external surface testing. “We started at the application layer because of how high-value a target it is for attackers,” Netta Rager Dan, Novee’s VP of Product, told Help Net Security. “Widespread use of open-source applications means exploits are easy to replicate across multiple organizations, so attackers are tempted to start here. Likewise with external surface testing; teams want to know which of their external-facing hosts are vulnerable to the latest exploits in the wild, so we focused our efforts there early.”
+
+“Getting access to crown jewels via internal networks is more challenging for attackers, but that challenge is getting easier to solve,” she said. “Now is the right time for infrastructure testing because attackers are using advanced, AI-empowered techniques to break into systems faster, and move laterally from the external attack surface and app layer to scripts and credentials.”
+
+What the agent does once it is inside
+
+Customers install a lightweight connector inside their environment. The connector makes an outbound connection to Novee, so no inbound firewall ports need to be opened. The customer then lists the IP ranges Novee may test, marks systems the agent must not touch, flags production-critical systems for more cautious testing, and names its crown jewels, the assets it most needs to protect, such as domain controllers and critical databases. The agent can start from the connector’s position with no credentials, or with the access of a regular domain user.
+
+From that starting point, the agent decides what to investigate next based on what it turns up. It probes machines, services, identities, and permissions. It tries lateral movement, which means using one compromised machine to reach others, and privilege escalation, which means turning a low-level account into one with more control.
+
+Novee draws the agent’s route on an interactive network graph that marks each designated crown jewel Reached or Not reached. Every reported issue comes with evidence and reproduction steps, with sensitive credentials masked. A testing log records the agent’s full activity and reasoning across the assessment.
+
+One attack, three environments
+
+Novee illustrates the case for a single platform with a hypothetical chain. An attacker finds a forgotten staging site whose old configuration file holds a leaked password. The password opens an admin portal, where a file upload flaw lets the attacker run code on the application server. Credentials sitting on that server then open an internal payments database holding sensitive customer data.
+
+Each of those three weaknesses, viewed alone, looks unrelated to the other two, and Novee’s case is that separate assessments could miss the chain they form. With infrastructure testing on the same platform as its external and application testing, Novee puts findings and evidence from all three environments in one view, where a team can pick the fix that breaks the chain.
+
+Which models see customer data
+
+Novee combines its own offensive AI with third-party frontier models. “There’s no pre-set routing of a specific task to a specific model,” Rager Dan said. “The Novee AI is able to dynamically determine the best model for any given task based on a combination of factors; cost, context, and safety.”
+
+“Regarding safety, customer data at rest is encrypted using industry-standard cryptographic algorithms, and cryptographic keys are centrally managed with documented rotation,” she said. “Novee also enforces a strict trust boundary between operator / control-plane instructions and target-side content, and Novee requires only a lightweight outbound-only connector, with no agents installed on target systems.”
+
+That boundary keeps text the agent finds on a tested machine from being treated as an instruction to the agent.
+
+Novee benchmarks its models, agents, and tools against real offensive security tasks in an environment it calls the Novee Gym. A separate component, the Organizational Intelligence Model, keeps context about each customer’s environment between assessments, so each test builds on what earlier ones learned about the network.
+
+Keeping the agent from breaking production
+
+Customers are giving an autonomous attacker access to networks that run their business. “An autonomous offensive agent inside a live network is dangerous by default, so we engineered against disruption from day one rather than after an incident,” Rager Dan said.
+
+“Every action the agent intends is reviewed by an independent Guardian agent that can approve, flag, or stop it, backed by deterministic guardrails the AI can’t override: enforced scope, capped rates, approved testing windows,” she said. “The specific protections protect against the types of disruptions that top the list of CISO concerns: no actions that could crash or restart a service, capped auth attempts so no lockouts, no data deletion or persistent access. We continuously run tripwire scenarios that verify the agent actually stops at prohibited actions.”
+
+Novee also blocks attacks that could damage Active Directory, the Microsoft service that holds a Windows network’s users, machines, and permissions, and it logs and reverts changes there. Novee prevents its agents from disabling the safety controls and logs their decisions for audit. Customers see what the agent tested, what it found, and what it could not test inside the approved boundaries.
+
+Getting the fix to the right team
+
+The person who reads a finding is often not the person who can fix it. “Every validated finding carries stack-specific remediation guidance and moves through ticketing integrations and automated workflows that route it to the team that owns the fix,” Rager Dan said. “That’s IT for a service-account rotation, the network team for a config change, etc. and then the platform automatically retests to confirm it’s no longer exploitable.”
+
+“Because infra runs on the same platform as external and application testing, it’s all one inventory, so security keeps full visibility even when the fix belongs to IT,” she said. “The Novee platform features a Workflow tool that enables teams to route tickets to the appropriate owner depending on the finding, severity, asset type, etc.”
+
+Next to the annual pentest
+
+Novee’s agent can test continuously, while some compliance regimes expect a human tester. “Alongside, not instead of,” Rager Dan said of human pentest firms. “Novee fills the days in between deep human pentests with continuous, assumed-breach testing across the whole internal estate. The goal is to free human testers for creative work.”
+
+Assumed-breach testing starts from the premise that an attacker is already inside, which matches the foothold the agent begins from. “Where a regime mandates a human-led test, we encourage them to keep it; Novee complements it, giving auditors defensible, auditor-ready evidence with reproduction steps and a full testing log,” she said.
+
+What it costs
+
+Novee pitches its platform as testing at enterprise scale with “predictable economics.” “Pricing is asset-based in volume tiers: you pay for the shape of your environment,” Rager Dan said.
+
+Infrastructure Pentesting is available now in early access as part of the Novee platform."
+378e098eb565,378e098eb565,2026-12-02 12:00 UTC,Vulnerabilities & Patching,Secureworks,CISA Advisories,Other/General,Article,Defense Critical Infrastructure Community Coordination Guide,https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide,"Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated...","Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.
+
+This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It outlines a practical, five-step framework that can help clarify shared dependencies and strengthen resilience:
+
+Identify key stakeholders across defense, federal, state, local and private sector organizations;
+
+Map mission dependencies and identify interdependencies and potential single points of failure;
+
+Establish durable relationships and information-sharing forums before a crisis occurs;
+
+Build resilience plans that document roles, escalation processes, fallback procedures and recovery priorities;
+
+Exercise and validate plans through tabletop, functional and full-scale exercises.
+
+The guide supports an all-hazards approach to preparedness and emphasizes the importance of communication, mutual-aid agreements, coordinated planning and recurring exercises to help prepare for and recover from disruptions."
 2b981edc1816,2b981edc1816,2026-12-01 20:15 UTC,"Policy, Legal & Compliance",Secureworks,The Register Security,AI Security; Identity Security Posture Management; Threat Intelligence; Vulnerability Management,Article,"CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752,This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at...,"Crims with AI tools up their sleeves are able to add speed and scale to their attacks, according to a warning from the US Cybersecurity and Infrastructure Security Agency (CISA). And these attacks have been taking place against US assets. The security alert comes as both Canada’s and the UK’s governments disclosed cyberattacks involving suspected use of AI tools. America’s lead cyber-defense agency on Monday said that as of November, it had “observed and responded to numerous incidents” involving attackers using agentic offensive security frameworks to automate different stages of attacks targeting federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations. “CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns,” the federal agency said. CISA declined to share additional information about the cyberattacks, including how it responded to the incidents and who was responsible for them. While these AI tools don’t change the attackers’ techniques or the vulnerabilities they target, they do allow them to “operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued,” the security alert continued. It urged organizations to “immediately” take measures to reduce their exposure, including limiting internet-facing assets, applying software updates promptly and prioritizing the highest-risk vulnerabilities, using phishing-resistant multi-factor authentication (MFA), segmenting networks, and applying least-privilege permissions to accounts, roles, and the systems they can access. Agentic AI tools everywhere, all at once CISA’s latest alert follows multiple reports of AI-assisted intrusions over the past month, and in mid-November, the FBI said it had seen some attacks using ARTEX, an open source penetration-testing tool, sometimes reaching privileged access in under three hours. Around the same time, Amazon Threat Intelligence said its honeypot sensors detected two ARTEX campaigns between October 3 and November 5: one that allowed thieves to steal AI credentials at “industrial scale” to gain free access to models, and a second that generated deepfake videos to trick live selfie checks. In a separate November blog post, Amazon CISO CJ Moses said suspected Chinese spies used Cairn, another open source pentesting framework, to autonomously find a zero-day bug and break into university networks, carrying out multi-stage intrusions with no human assistance. This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at least 105 attacks, and managing to compromise, ""to varying degrees,"" at least 27 companies. Just last week, Microsoft said Chinese and North Korean state-sponsored hacking crews are among the groups using ARTEX in campaigns targeting cloud environments, financial institutions, and software supply chains, including ConnectWise Cloud Backup. Redmond listed Salt Typhoon - the Chinese group responsible for attacks on telcos AT&T and Verizon, US government systems, and the UK prime minister's aides - as one of several crews using the AI framework to streamline their intrusions. Over the weekend, the College Board, which runs the SAT and Advanced Placement exams, said miscreants likely used “sophisticated AI tools” to access systems used for account creation and financial aid applications, gaining unauthorized access to some users’ basic account information. The key thing for defenders to keep in mind is that these AI frameworks don’t change what attackers do - they simply speed up and scale the campaigns, according to Roman Sannikov, global research coordinator at iCounter, a cyber-risk intelligence firm. “With ARTEX, someone with limited skills can scan, exploit, steal credentials, and move through a network across multiple targets at the same time,” Sannikov said in an email to The Register. “It also lets attackers go after more organizations and not only focus on the big-game targets.” In addition to following CISA’s advice and limiting access to their own systems, organizations should also look beyond their own networks, he added. “Ask your key vendors whether they've seen ARTEX activity, how quickly they'd tell you, and which of your credentials or integrations they hold. Understanding this is critical,” Sannikov said. “Then agree in advance on how you'll communicate during an incident, set up out-of-band channels so you aren't relying on email or chat that may already be compromised,” he added. “Attackers don't need better techniques anymore. AI gives them more hands, and defenders need intelligence on that activity before it reaches their door - not after."" ®"
 89e442dffc75,89e442dffc75,2026-12-01 10:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,CSO Online,Data Security Posture Management,Article,What does a cyber breach actually cost? Here’s what 454 public companies show,https://www.csoonline.com/article/4254567/what-does-a-cyber-breach-actually-cost-heres-what-454-public-companies-show.html,"While it’s critical for organizations to manage cyber risk from a technical perspective, the scale and pervasive nature of cyber-crime have elevated the responsibility for cyber...","While it’s critical for organizations to manage cyber risk from a technical perspective, the scale and pervasive nature of cyber-crime have elevated the responsibility for cyber risk to boardroom decision makers. As such, examining the business impacts of cyber breaches is necessary for board members to fully appreciate the potential impact and the need to create cyber-resilient organizations.
 
@@ -215,6 +287,7 @@ Watch for unusual behavior and data volumes (Switzerland), and correlate logs: a
 Put bot challenges on high-value endpoints, and use decoys such as honeytokens to catch and slow agents (UK).
 
 Load Italy's published indicator feeds into monitoring tools, noting that the indicators change quickly and are valid only for their stated timeframes (Italy)."
+0041f49bf13c,0041f49bf13c,2026-11-26 17:12 UTC,General Security News,Secureworks,Google News: EY,N/A,Article,How EV charging infrastructure in India can scale sustainably,https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ3UzUUpVVUlZZUowbHFsNzVacUtnOFU5YnBaR1RnUGl1a0U0UzJpVHg0NzdvdTVoRWw0T1prclp5TnZIQ25VT2p4ZzRwNmlBdmdvU3hxSTVTckx2OWVFb3RhaDVzRjhlV3BsVXpsSFRCdWJIbXpKNGcwZ2t4c0lFNHJVbWJ1VjlzZEFJN3ZiT2I3a0lDbTQ2Y3hTVDZHeW9vN0d0RmJHbUVQdw?oc=5,,
 f2e97951a8d5,f2e97951a8d5,2026-11-25 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Dark Reading,N/A,Article,"Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing,,
 a96e6f9c5709,a96e6f9c5709,2026-11-25 00:00 UTC,General Security News,Secureworks,CrowdStrike Blog,AI Security; Endpoint Security,Article,Securing Employees’ AI Use Requires a Unified Architecture,https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/,"Detections bring together AI-specific threats, such as prompt injection and malicious skills, with suspicious agent behavior and Falcon endpoint detections","Enforce Security Policies Across AI Activity
 
@@ -324,6 +397,71 @@ More importantly, they are inefficient: costs that feel wasteful until something
 The result is brittle systems, single points of failure. They’re more susceptible to cyberattack—both human and AI-fueled—and more susceptible to random mistakes. The more we allow unregulated capitalism to privatize gains while socializing risks, the more we should expect these sorts of failures.
 
 Fixing this is technical, but it’s political first. It requires changing incentives, and that involves regulation and control. “What to do” is easy; finding the political will to stand up to moneyed interests and do it is hard."
+d60bd6a8e339,d3c48acb5ca0,2026-11-23 14:00 UTC,General Security News,Secureworks,Huntress Blog,Endpoint Security,Article,"A Buffet of ClickFix: Lures, Infrastructure & Payloads",https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure,"Our first audience poll found that 40% of respondents had not seen ClickFix in the wild, while the remaining 60% had run into it as a user, in a SOC investigation, or both","Amazon, ChatGPT, Google Docs…we've seen them all being impersonated in ClickFix campaigns. Also known as ""paste and run"" or ""fake CAPTCHA,"" ClickFix lures trick users into copy/pasting a command in their terminal under the guise of a technical ""fix"" or software download. Just one malicious command pasted into a Run box can open the door to infostealers, remote access tools, ransomware, or other malicious software.
+
+On the latest episode of Tradecraft Tuesday, Staff Technical Community Engagement Writer Ben Nahorney, Staff Detection Engineering & Threat Hunting Analyst Tyler Bohlmann, and Security Operations Analyst Sarah Reddish walked through some of the more convincing ClickFix lures Huntress has seen lately, the variety in final payloads, and a peek under the hood of the infrastructure attackers use to host fake verification pages.
+
+Watch the full video below, and keep reading for clips and other highlights.
+
+ClickFix at a glance
+
+Ben kicked things off by defining ClickFix and breaking down the differences between its variants: FileFix, TerminalFix, and DownloadFix.
+
+ClickFix has been around for a while, so why are we talking about it now? We're seeing more and more ClickFix, with increasingly convincing lures, sophisticated tradecraft, and a variety of final payloads.
+
+Our first audience poll found that 40% of respondents had not seen ClickFix in the wild, while the remaining 60% had run into it as a user, in a SOC investigation, or both.
+
+Later in the episode, we asked the audience what kind of malware they had seen as the final payload in ClickFix-related incidents: remote access trojans or rogue remote access tools was the most common response (43%), followed by infostealers (33%).
+
+What happens after you click Verify?
+
+The pasted commands from a ClickFix lure vary from a one-line malware download to the starting gun for a complex attack chain with layers of obfuscation, C2 communications, living off the land, and multiple malicious payloads.
+
+Clip 2
+
+The infrastructure
+
+Tyler takes over for a look at some of the plumbing that goes into standing up a ClickFix campaign. ClickFix operators evolve their tradecraft as defenders stand up new detection logic and prevention controls. By renting a commercial kit, such as ErrTraffic, attackers can rotate out hosted domains across thousands of compromised websites using blockchain communications. These ""smart contracts"" make it relatively cheap and easy to swap out lure art, branding, and shortcuts from the same infrastructure.
+
+Tyler highlights a single compromised WordPress site that carried five separate malicious injections from different attacker families, several disguised as legitimate script tags, showing it's been hit by multiple unrelated operators. Instead of hardcoding a malicious domain, the injected script reads a pointer from a Polygon smart contract to find its current front domain, so the attacker redirects every victim page by editing one on-chain value rather than touching any site.
+
+ClickFix in the wild
+
+Next, Sarah walks through a recent incident our SOC investigated that began with a Google search for ""Amazon business"" and ended with a remote access trojan (RAT) and an infostealer on the victim's environment. We refer to these payloads as ""finger-licking malware,"" due to their use of the obscure built-in Windows finger utility to communicate with a variety of BBQ-themed domain names.
+
+Sarah breaks down all three stages of this complex attack chain, including C2 communications, malicious JavaScript, and multiple layers of obfuscation.
+
+Beyond the clipboard
+
+Ben returns to highlight more of the variations in ClickFix tradecraft that have popped up in recent Huntress SOC investigations, including attack chains that establish persistence, support lateral movement, and enable reconnaissance and credential theft.
+
+Featured examples include DLL sideloading, stenographic malware delivery, a node.js RAT dressed up as an remote monitoring and management (RMM) tool, and a command that retrieves a malicious script from the victim's browser cache.
+
+How to fix ClickFix
+
+Each of our panelists emphasized user training to ""stop the paste:""
+
+Never paste commands into a Run dialog box, a terminal, PowerShell, or anything else at a web page's request.
+
+A legitimate CAPTCHA or other verification will never ask you to do so.
+
+From the defenders' standpoint, we recommend leveraging application control tools or allowlisting for untrusted executables and limiting the access to local administrator privileges. Consider limiting who can access the Run dialog box or a command prompt.
+
+Detection efforts should focus on the sequence of activity rather than relying solely on hashes, domains, or other static indicators. These can easily be swapped out by a threat actor.
+
+Common post-paste behavior includes:
+
+A browser or user-launched process spawning cmd.exe, PowerShell, or Windows Terminal
+
+Encoded PowerShell commands
+
+Execution-policy bypasses
+
+Archives or executables appearing in user-writable locations
+
+New scheduled tasks, new Run keys, or unexpected SSH connections
+
+Like what you just read? Join us every month for Tradecraft Tuesday—our live webinar where we expose hacker techniques and talk nerdy with live demos. Snag your spot now!"
 4fa8547f7f9a,4fa8547f7f9a,2026-11-23 12:00 UTC,General Security News,Secureworks,Cisco Newsroom,Other/General,Article,Ramaphosa visits Cisco campus to explore digital infrastructure and cybersecurity opportunities,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/ramaphosa-visits-cisco-campus-to-explore-digital-infrastructure-and-cybersecurity-opportunities.html?source=rss,"South Africa's engagement with the company forms part of broader efforts to strengthen the country's technological capabilities and build an inclusive, competitive digital...","By: Nana Appiah Acquaye
 
 South African President Cyril Ramaphosa has visited the Cisco campus in Silicon Valley, California, as part of efforts to explore opportunities for strengthening the country's digital infrastructure, modernising government services and accelerating digital transformation.
