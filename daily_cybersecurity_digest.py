@@ -3569,52 +3569,16 @@ document.addEventListener('click', function (e) {
 
 CAROUSEL_JS = r"""
 (function () {
-  var track = document.getElementById('tr-track');
-  if (!track) return;
-  var slides = Array.prototype.slice.call(track.children), n = slides.length, page = 0, per = 3, timer = null;
-  var prev = document.getElementById('tr-prev'), next = document.getElementById('tr-next'), dots = document.getElementById('tr-dots');
-  var nav = document.getElementById('tr-nav'), section = document.getElementById('trending');
-  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  function perView() { var w = window.innerWidth; return w >= 1100 ? 3 : (w >= 700 ? 2 : 1); }
-  function pages() { return Math.max(1, Math.ceil(n / per)); }
-  function render() {
-    per = perView();
-    if (page >= pages()) page = 0;
-    track.style.setProperty('--per', per);
-    track.style.transform = 'translateX(-' + (page * 100) + '%)';
-    slides.forEach(function (s, i) {
-      var visible = i >= page * per && i < (page + 1) * per;
-      s.setAttribute('aria-hidden', visible ? 'false' : 'true');
-      s.inert = !visible;
-    });
-    dots.textContent = '';
-    for (var p = 0; p < pages(); p++) {
-      var d = document.createElement('button'); d.type = 'button'; d.className = 'tr-dot';
-      d.setAttribute('aria-label', 'Show stories ' + (p * per + 1) + ' to ' + Math.min(n, (p + 1) * per));
-      d.setAttribute('aria-current', p === page ? 'true' : 'false');
-      (function (target) { d.addEventListener('click', function () { go(target); }); })(p);
-      dots.appendChild(d);
-    }
-    nav.hidden = pages() === 1;
-  }
-  function go(p) { page = (p + pages()) % pages(); render(); }
-  function start() { stop(); if (!reduced && pages() > 1) timer = setInterval(function () { go(page + 1); }, 9000); }
-  function stop() { if (timer) { clearInterval(timer); timer = null; } }
-
-  prev.addEventListener('click', function () { go(page - 1); start(); });
-  next.addEventListener('click', function () { go(page + 1); start(); });
-  section.addEventListener('mouseenter', stop); section.addEventListener('mouseleave', start);
-  section.addEventListener('focusin', stop); section.addEventListener('focusout', start);
-  window.addEventListener('resize', render);
-  track.addEventListener('click', function (e) {
+  var list = document.getElementById('tr-list');
+  if (!list) return;
+  list.addEventListener('click', function (e) {
     var btn = e.target.closest ? e.target.closest('.tr-open') : null;
     if (!btn || !window.StoryModal) return;
-    var title = btn.closest('.tr-slide').querySelector('.tr-title').textContent.trim();
+    var row = btn.closest('.tr-row');
+    var title = row ? row.querySelector('.tr-title').textContent.trim() : '';
     var embedded = window.CI_STORIES && window.CI_STORIES[btn.dataset.story];
     window.StoryModal.open(embedded ? storyFromEmbedded(btn.dataset.story, title, embedded) : storyFromDom(btn.dataset.story, title), { fullTextBase: __FULLTEXT_BASE_JS__ });
   });
-  render(); start();
 })();
 """
 
@@ -3655,6 +3619,31 @@ DASH_VIEW_CSS = r"""
   .view-switch button:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
 """
 
+
+
+def _trending_html(stories: list[dict]) -> str:
+    """Render 'Trending this week' as compact single-line rows."""
+    if not stories:
+        return ""
+    esc = html.escape
+    items = []
+    for rank, st in enumerate(stories, 1):
+        hot_badge = '<span class="tr-chip hot">Exploited</span>' if st["exploited"] else ""
+        src_list = ", ".join(st["sources"])
+        items.append(
+            f'<li class="tr-row" data-story="{esc(st["id"])}" title="{esc(src_list)}">'
+            f'<span class="tr-rank">#{rank}</span>'
+            f'<a class="tr-title" href="{esc(st["link"])}" target="_blank" rel="noopener noreferrer">{esc(st["title"])}</a>'
+            f'{hot_badge}'
+            f'<span class="tr-meta"><b>{len(st["sources"])}</b> sources &middot; {st["articles"]} articles</span>'
+            f'<button type="button" class="tr-open" data-story="{esc(st["id"])}">View coverage</button>'
+            f'</li>')
+    return (
+        '<section class="trending" id="trending" aria-label="Trending this week">'
+        '<div class="trending-head"><h2>Trending this week</h2>'
+        f'<p>Stories covered by the most sources in the last {TRENDING_DAYS} days</p></div>'
+        f'<ul class="tr-list" id="tr-list">{"".join(items)}</ul></section>')
+
 DASH_EXTRA_CSS = r"""
   .export-btn[aria-pressed="false"] { opacity: .65; }
   .story-badge { margin-left: 8px; background: #2a1a1b; color: #ff8a80; border: 1px solid #6b2a27; border-radius: 3px; padding: 0 7px;
@@ -3662,81 +3651,32 @@ DASH_EXTRA_CSS = r"""
   .story-badge:hover { color: #fff; border-color: #DA291C; }
   .story-badge[hidden] { display: none; }
   .trending { padding: 18px 24px 0; }
-  .trending-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+  .trending-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
   .trending-head h2 { font-size: 1rem; color: #fff; font-weight: 700; }
   .trending-head p { font-size: .75rem; color: #7d8299; }
-  .trending-nav { margin-left: auto; display: flex; align-items: center; gap: 8px; }
-  .trending-nav[hidden] { display: none; }
-  .tr-arrow { background: #1e2030; color: #fff; border: 1px solid #2a2d3e; border-radius: 4px; width: 28px; height: 28px; cursor: pointer; font-size: 1rem; line-height: 1; }
-  .tr-arrow:hover, .tr-arrow:focus-visible { border-color: #DA291C; outline: none; }
-  .tr-dots { display: flex; gap: 6px; }
-  .tr-dot { width: 8px; height: 8px; border-radius: 50%; border: none; background: #343850; cursor: pointer; padding: 0; }
-  .tr-dot[aria-current="true"] { background: #DA291C; }
-  .trending-viewport { overflow: hidden; margin: 0 -6px; }
-  .trending-track { display: flex; --per: 3; transition: transform .45s ease; }
-  .tr-slide { flex: 0 0 calc(100% / var(--per)); padding: 0 6px; min-width: 0; }
-  .tr-card { background: linear-gradient(180deg, #1c1f2e, #171a26); border: 1px solid #2a2d3e; border-top: 3px solid #DA291C; border-radius: 8px;
-             padding: 14px 16px; height: 100%; display: flex; flex-direction: column; gap: 8px; }
-  .tr-top { display: flex; justify-content: space-between; align-items: center; font-size: .72rem; color: #8a8fa3; }
-  .tr-rank { font-weight: 800; color: #DA291C; font-size: .95rem; }
-  .tr-count b { color: #fff; font-size: .95rem; }
-  .tr-title { font-size: .95rem; line-height: 1.4; font-weight: 600; }
-  .tr-title a { color: #fff; text-decoration: none; }
-  .tr-title a:hover, .tr-title a:focus-visible { text-decoration: underline; outline: none; }
-  .tr-chips, .tr-sources { display: flex; flex-wrap: wrap; gap: 5px; }
-  .tr-chip { font-size: .66rem; border-radius: 999px; padding: 1px 8px; border: 1px solid #343850; color: #c9cbd6; background: #1b1e2d; }
-  .tr-chip.hot { color: #ff8a80; border-color: #6b2a27; background: #2a1a1b; font-weight: 700; }
-  .tr-context { font-size: .78rem; color: #8a8fa3; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-  .tr-src { font-size: .68rem; color: #ff5a4d; }
-  .tr-src + .tr-src::before { content: "\00b7"; color: #555a70; margin-right: 5px; }
-  .tr-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 4px; }
-  .tr-meta { font-size: .7rem; color: #6b7088; }
-  .tr-open { background: #DA291C; color: #fff; border: none; border-radius: 4px; padding: 5px 11px; font-size: .72rem; font-weight: 600; cursor: pointer; font-family: inherit; }
-  .tr-open:hover, .tr-open:focus-visible { background: #f0352a; outline: none; }
-  @media (max-width: 1099px) { .trending-track { --per: 2; } }
-  @media (max-width: 699px) { .trending-track { --per: 1; } .trending { padding: 14px 16px 0; } }
-  @media (prefers-reduced-motion: reduce) { .trending-track { transition: none; } }
+  .tr-list { list-style: none; display: flex; flex-direction: column; gap: 6px; padding: 0; margin: 0; }
+  .tr-row { display: flex; align-items: center; gap: 10px; background: #171a26; border: 1px solid #2a2d3e; border-left: 3px solid #DA291C;
+            border-radius: 6px; padding: 7px 12px; min-width: 0; }
+  .tr-row:hover { border-color: #3a3e54; border-left-color: #DA291C; }
+  .tr-rank { font-weight: 800; color: #DA291C; font-size: .82rem; flex: 0 0 24px; font-variant-numeric: tabular-nums; }
+  .tr-title { flex: 1 1 auto; min-width: 0; color: #fff; text-decoration: none; font-size: .84rem; font-weight: 600;
+              white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tr-title:hover, .tr-title:focus-visible { text-decoration: underline; outline: none; }
+  .tr-chip.hot { flex: 0 0 auto; font-size: .64rem; border-radius: 999px; padding: 1px 7px; color: #ff8a80; border: 1px solid #6b2a27;
+                 background: #2a1a1b; font-weight: 700; }
+  .tr-meta { flex: 0 0 auto; font-size: .72rem; color: #8a8fa3; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tr-meta b { color: #e0e0e0; }
+  .tr-open { flex: 0 0 auto; background: #1e2030; color: #e0e0e0; border: 1px solid #2a2d3e; border-radius: 4px;
+             padding: 3px 9px; font-size: .7rem; font-weight: 600; cursor: pointer; font-family: inherit; white-space: nowrap; }
+  .tr-open:hover, .tr-open:focus-visible { background: #DA291C; border-color: #DA291C; color: #fff; outline: none; }
+  @media (max-width: 699px) {
+    .trending { padding: 14px 16px 0; }
+    .tr-row { flex-wrap: wrap; gap: 6px 8px; }
+    .tr-title { flex-basis: calc(100% - 34px); white-space: normal; }
+    .tr-meta { margin-left: 34px; }
+    .tr-open { margin-left: auto; }
+  }
 """
-
-
-def _trending_html(stories: list[dict]) -> str:
-    """The 'Trending this week' carousel; empty when no story is covered by enough sources."""
-    if not stories:
-        return ""
-    esc = html.escape
-    slides = []
-    for rank, st in enumerate(stories, 1):
-        chips = []
-        if st["exploited"]:
-            chips.append('<span class="tr-chip hot">Exploited</span>')
-        if st["category"]:
-            chips.append(f'<span class="tr-chip">{esc(st["category"])}</span>')
-        if st.get("vendor"):
-            chips.append(f'<span class="tr-chip">{esc(st["vendor"])}</span>')
-        chips += [f'<span class="tr-chip">{esc(m)}</span>' for m in st["modules"]]
-        shown = st["sources"][:5]
-        sources = "".join(f'<span class="tr-src">{esc(x)}</span>' for x in shown)
-        if len(st["sources"]) > len(shown):
-            sources += f'<span class="tr-src">+{len(st["sources"]) - len(shown)} more</span>'
-        context = f'<p class="tr-context">{esc(st["context"])}</p>' if st["context"] else ""
-        slides.append(
-            f'<article class="tr-slide" data-story="{esc(st["id"])}"><div class="tr-card">'
-            f'<div class="tr-top"><span class="tr-rank">#{rank}</span><span class="tr-count"><b>{len(st["sources"])}</b> sources</span></div>'
-            f'<h3 class="tr-title"><a href="{esc(st["link"])}" target="_blank" rel="noopener noreferrer">{esc(st["title"])}</a></h3>'
-            f'<div class="tr-chips">{"".join(chips)}</div>{context}<div class="tr-sources">{sources}</div>'
-            f'<div class="tr-foot"><span class="tr-meta">{st["articles"]} articles &middot; latest {st["latest"][:10]}</span>'
-            f'<button type="button" class="tr-open" data-story="{esc(st["id"])}">View coverage</button></div>'
-            f'</div></article>')
-    return (
-        '<section class="trending" id="trending" aria-label="Trending this week">'
-        '<div class="trending-head"><h2>Trending this week</h2>'
-        f'<p>Stories covered by the most sources in the last {TRENDING_DAYS} days</p>'
-        '<div class="trending-nav" id="tr-nav"><button type="button" class="tr-arrow" id="tr-prev" aria-label="Previous stories">&lsaquo;</button>'
-        '<div class="tr-dots" id="tr-dots"></div>'
-        '<button type="button" class="tr-arrow" id="tr-next" aria-label="Next stories">&rsaquo;</button></div></div>'
-        f'<div class="trending-viewport"><div class="trending-track" id="tr-track">{"".join(slides)}</div></div></section>')
-
-
 
 # ---------------------------------------------------------------------------
 # Watchlist, historical baseline (movers) and source health
