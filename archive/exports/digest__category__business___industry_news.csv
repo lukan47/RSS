@@ -1,4 +1,260 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+bfe75c99b0d2,2da76c031fe3,2026-12-03 16:05 UTC,Business & Industry News,,KnowBe4 Blog,Email and Collaboration Security,Article,How to Read the 2026 Gartner® 2026 Magic Quadrant™ and Critical Capabilities for Email Security Reports,https://blog.knowbe4.com/gartner-magic-quadrant-email-security-evaluate-vendors,"The 2026 Critical Capabilities for Email Security evaluates 19 email security vendors across five uses: Core Email Protection, Outbound Security, Integrated Email Security, AI-...","Every vendor says they stop the vast majority of threats. Most ICES vendors are even throwing behavioral AI around as if it is unique to them. The issue is that not all AI is created equal. That leads to differing levels of true threat detection on what is coming in, and an even bigger gap in outbound risk exposure and prevention.
+
+So the useful question is not who claims the most AI. It is how a vendor's detection holds up in real environments, what happens when a threat still gets through, and what protects the data leaving your organization. Below is what Gartner's 2026 Magic Quadrant says about KnowBe4, and our recommended six questions you should ask any vendor.
+
+What Gartner® said
+
+KnowBe4 is a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, our third consecutive year. We believe this reflects our pace of innovation since last year, including post-delivery API deployment, pre-delivery in-line deployment, DMARC management, Microsoft Teams protection and posture management, native-language teachable moments, prompt injection detection, and AI-assisted threat investigation.
+
+The 2026 Critical Capabilities for Email Security evaluates 19 email security vendors across five uses: Core Email Protection, Outbound Security, Integrated Email Security, AI-Era Threat Defense and Observability, and Communications and Collaboration Security. Each use case applies different weights to 12 critical capabilities, helping CISOs shortlist products for their organization’s requirements rather than select a single overall winner. Since it scores by use case, not as one overall ranking,it’s important to look at the use cases that match your risk and where your organization needs to invest.
+
+At KnowBe4, we believe our scores reflect how easy we make it for admins to configure their environments, leverage AI with explainable verdicts to catch more threats and risks entering and leaving their organization, and deliver teachable moments to end users.
+
+Gartner recommendation: “Do not accept labels, roadmap commitments or a shared console as proof.”
+
+Our caution: Marketing is not a direct correlation to true product capabilities. A feature on a roadmap does not stop today's attack, or even show your organization how your risk posture is being reduced. A flashy console or “successful POV” might not be showing a real environment’s true attack surface.
+
+The test that matters is what a product catches in real mail flow, on top of the controls you already run. If you are a Microsoft customer, we recommend viewing Microsoft’s Defender Email Security Benchmark that uses real-world telemetry from Defender for Office 365 customers (May to July 2026, published September 17, 2026). It measured how much additional protection seven integrated cloud email security vendors added on top of Microsoft Defender.
+
+KnowBe4 Inbound Threat Detection & Response (formerly Defend) ranked first of seven on every uplift metric Microsoft reported:
+
+1.11% of dangerous email caught that Defender missed, against a 0.30% average (3.7x).
+
+16.9% of inbox clean-up, against an 8% average.
+
+0.65% overlap with Defender, the lowest of any vendor, so what it catches is mostly new.
+
+Source: Microsoft Defender Email Security Benchmarking
+
+KnowBe4’s six questions to ask any email security vendor
+
+Question
+
+Why it matters
+
+Where KnowBe4 stands
+
+How much does it catch that your existing controls miss, in live environments?
+
+Layered defense only pays off if the second layer finds new threats.
+
+See how KnowBe4 Inbound Threat Detection & Response (formerly Defend) performed in real-world Microsoft environments. Ask us to prove it in your environment today.
+
+What happens after a threat gets through?
+
+No product catches everything, so the response decides the outcome.
+
+Point-of-risk coaching, localized teachable moments, user reporting and feedback on reported messages with Remediation & Response, and Risk Scores that show individual and organizational risk with recommendations for tailored risk reduction.
+
+Does it protect what leaves?
+
+Catch rates ignore outbound data loss and misdirected email.
+
+KnowBe4 Outbound Email Security (formerly Prevent) prioritizes self-serve and easy to configure DLP and teachable moments to ensure organizations of all sizes can manage their outbound risk effectively.
+
+Does protection reach beyond the inbox?
+
+Attackers use chat and collaboration tools where end users feel they are safest.
+
+KnowBe4 Inbound Threat Detection & Response (formerly Defend) provides Microsoft Teams scanning and posture management. [Verify ""at no additional charge"" before using.]
+
+Can you see why the AI made a decision on what was / was not classified as a threat?
+
+Admins need evidence for audits and tuning.
+
+Explainable AI verdicts and in-console natural language search for AI assistance.
+
+Does it fit your environment the way you need it to?
+
+Coverage differs by platform and vendor.
+
+Microsoft 365 via API or pre-delivery inline; Google Workspace via API, launched after Gartner evaluation period.
+
+Every vendor, including us, has areas still to build. That is why we encourage buyers to map their requirements to a use case instead of relying on one score.
+
+The question for 2027
+
+AI claims are easy to make. What matters is whether they hold up on what comes in, on what gets through, and on what leaves. Detect threats with explainable AI, coach the person who sees them, respond when they are reported, protect what leaves, and feed all of it into one Risk Score. That loop is what we are built for.
+
+Download the 2026 Gartner Magic Quadrant for Email Security or the 2026 Gartner® Critical Capabilities for Email Security Report today.
+
+Gartner, Magic Quadrant for Email Security, Max Taggett, Franz Hinner, Deepak Mishra, November 23, 2026
+
+Gartner, Critical Capabilities for Email Security, Franz Hinner, Max Taggett, Deepak Mishra, 30 November 2026
+
+Gartner and Magic Quadrant are trademarks of Gartner, Inc., and/or its affiliates. Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose."
+ca76e6f79414,2da76c031fe3,2026-12-03 16:00 UTC,Business & Industry News,Fortinet,Fortinet Blog,Email and Collaboration Security,Article,Fortinet Named a Visionary in the 2026 Gartner® Magic Quadrant™ and Critical Capabilities for Email Security Report,https://feeds.fortinet.com/~/975775319/0/fortinet/blogs~Fortinet-Named-a-Visionary-in-the-Gartner-Magic-Quadrant-and-Critical-Capabilities-for-Email-Security-Report,"As AI makes convincing phishing campaigns easier to launch, organizations should assess how their email defenses work alongside the controls protecting browsers and...","Flexible Deployment for Different Email Environments
+
+Email architectures, regulatory requirements, and operational needs differ across organizations. FortiMail offers several deployment models, including API-based integrated cloud email security, email security gateways deployed as appliances or virtual machines, and cloud-hosted gateways.
+
+Organizations can add API-based protection for Microsoft 365 and Google Workspace without modifying MX records or rerouting inbound mail.
+
+Organizations operating in highly regulated or air-gapped environments, including government agencies and critical infrastructure operators, can keep email security fully on-premises and under their control.
+
+Managed security service providers can leverage multitenant capabilities to deliver email security services at scale.
+
+As AI makes convincing phishing campaigns easier to launch, organizations should assess how their email defenses work alongside the controls protecting browsers and collaboration tools. A compromised mailbox can put any application that trusts the account at risk.
+
+Download the Gartner Magic Quadrant and Critical Capabilities for Email Security 2026 report to explore Gartner assessment of the market and learn more about Fortinet’s evaluation.
+
+Gartner, Magic Quadrant for Email Security Platforms, Max Taggett, Franz Hinner, Deepak Mishra, 23 November 2026.
+
+Gartner and Magic Quadrant are trademarks of Gartner, Inc. and/or its affiliates. Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose."
+a9c971ae902a,292764c48b45,2026-12-03 14:32 UTC,Business & Industry News,Check Point,Check Point Blog,Email and Collaboration Security; AI Security,Article,Check Point Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security,https://blog.checkpoint.com/security/check-point-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/,"What we believe sets Check Point apart Powerful email threat protection: AI-powered security helps prevent phishing, ransomware, account takeover, BEC, and zero-day attacks","We are excited to share that Check Point has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for the third consecutive year. Check back for a complimentary copy of the full report soon! We believe this recognition reflects our continued investment in prevention-first email security, protecting both employees and the AI assistants that now read and act on email.
+
+What we believe sets Check Point apart
+
+Powerful email threat protection: AI-powered security helps prevent phishing, ransomware, account takeover, BEC, and zero-day attacks.
+
+Platform consolidation and operational simplicity: A unified platform secures email, collaboration tools, endpoints, AI, and data.
+
+Continuous innovation against emerging threats: Ongoing investment in protections against AI-driven attacks, evolving impersonation techniques, and risks tied to AI assistants.
+
+Report citation
+
+Gartner, Magic Quadrant for Email Security, Max Taggett, Franz Hinner, Deepak Mishra, November 23, 2026.
+
+Disclaimer
+
+GARTNER is a trademark of Gartner, Inc. and/or its affiliates.
+
+Magic Quadrant is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner’s research organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this research, including any warranties of merchantability or fitness for a particular purpose. GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally. MAGIC QUADRANT is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved."
+3cf798495cca,2da76c031fe3,2026-12-03 11:13 UTC,Business & Industry News,Proofpoint,Proofpoint Blog,Email and Collaboration Security; AI Security; Threat Intelligence,Article,Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security,https://www.proofpoint.com/us/newsroom/news/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security,"“As malicious actors increasingly leverage agentic AI, attacks are getting better at emulating normal behavior, making them harder for behavioral detection models to identify","Proofpoint recognized for its Ability to Execute and Completeness of Vision as email security evolves for the agentic AI era
+
+SUNNYVALE, Calif., December 3, 2026 – Proofpoint, Inc., a global leader in human and agent cybersecurity, today announced it has been named a Leader in the 2026 Gartner Magic Quadrant for Email Security. This marks the tenth time Proofpoint has been recognized as a Leader in Gartner Magic Quadrant research covering email security, including seven consecutive times through 2015 and each edition published since the report returned in 2024. Additionally, in the companion 2026 Gartner Critical Capabilities for Email Security report, Proofpoint received the highest or tied-for-highest score in all five use cases: Core Email Protection, Outbound Security, Integrated Email Security, AI-Era Threat Defense and Observability, and Communication and Collaboration Security.
+
+Gartner evaluated 19 vendors for its November 2026 report and recognized Proofpoint as a Leader for its Ability to Execute and Completeness of Vision, with Proofpoint highest in Execution.
+
+“We believe being named a Leader reflects both the strength of our email security today and where we are taking the market next,” said Tom Corn, executive vice president and general manager, Threat Protection Group at Proofpoint. “As malicious actors increasingly leverage agentic AI, attacks are getting better at emulating normal behavior, making them harder for behavioral detection models to identify. Email security has to evolve from simply identifying what looks like abnormal behavior to understanding the context and intent behind an interaction. That is what we are building at Proofpoint.”
+
+Email remains a primary entry point for cyberattacks, but the nature of those attacks is changing rapidly. Proofpoint has observed a 46% year-over-year increase in email threat volume, while campaigns such as business email compromise (BEC) have increased 27%. At the same time, attackers are increasingly exploiting trusted identities and legitimate services and using AI to make social engineering more convincing and scalable. These attacks often lack the malicious payloads and other obvious indicators that traditional defenses were built to detect.
+
+As threats become harder to distinguish from legitimate business interactions, organizations need email security that goes beyond analyzing content in isolation. Effective protection increasingly depends on understanding who is communicating, the context of the relationship, and the intent behind an interaction, while connecting signals across email, collaboration applications, and the browser.
+
+Proofpoint has continued to advance its threat protection platform to address this changing landscape. Key innovations over the past year include:
+
+Advancing email protection with intent-based defense: Proofpoint introduced its Agentic Collaboration Security system, bringing together the Proofpoint Knowledge Graph, Nexus Intent-Based Detection, and purpose-built security agents. Nexus analyzes business context, relationships, and threat intelligence to determine the intent behind an interaction, helping detect sophisticated threats that may otherwise appear legitimate.
+
+Unifying gateway and API-based email protection: Proofpoint brought together its Secure Email Gateway and Core Email Protection API within an integrated architecture, combining pre-delivery and post-delivery protection with shared threat intelligence, behavioral signals, and investigation workflows. Core Email Protection API is now integrated into Threat Protection Workbench, providing security teams with a unified view of inbound and internal threats and the broader attack chain.
+
+Extending continuous protection from email into the browser: Proofpoint introduced Advanced Browser Protection, connecting email threat intelligence with browser-native protection to help stop attacks that weaponize links after delivery, abuse authentication workflows, steal credentials, or otherwise move from the inbox into the browser.
+
+Using agents to reduce manual security operations: New agentic capabilities automate labor-intensive investigation and response tasks, including reconstructing attacks, identifying related messages, and determining blast radius. The Satori Abuse Mailbox Agent also automates the analysis of user-reported email, helping security teams respond consistently while reducing analyst workload.
+
+Deepening protection for Microsoft 365 environments: Proofpoint continues to expand its integration with Microsoft, including Core Email Protection API for Microsoft 365 and participation in Microsoft's Integrated Cloud Email Security ecosystem, giving organizations greater flexibility to strengthen native Microsoft protections with Proofpoint's threat intelligence and detection capabilities.
+
+Proofpoint analyzes trillions of emails, URLs, and attachments annually across more than 3.4 million customers, providing a global view of attacker infrastructure, techniques, and campaigns. This intelligence powers protection across email, collaboration, and browser environments, and helps organizations identify emerging attacks before they become widespread.
+
+For more information on Proofpoint’s Core Email Protection offering, please visit: https://www.proofpoint.com/us/products/threat-protection
+
+Read our blog at: https://www.proofpoint.com/us/blog/threat-protection/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security
+
+Gartner Disclaimer
+
+Gartner, Magic Quadrant for Email Security, Max Taggett, Franz Hinner, Deepak Mishra, 23 November 2026
+
+Gartner, Critical Capabilities for Email Security, Franz Hinner, Max Taggett, Deepak Mishra, 30 November 2026
+
+Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
+
+Gartner and Magic Quadrant are trademarks of Gartner, Inc., and/or its affiliates.
+
+The highest score is shared between two vendors for Core Email Protection Use Case.
+
+About Proofpoint, Inc.
+
+Proofpoint, Inc. is a global leader in human and agent cybersecurity, securing how people, data, and AI agents connect across email, cloud, and collaboration tools. Proofpoint is a trusted partner to over 80 of the Fortune 100, over 14,000 large enterprises, and millions of smaller organizations in stopping threats, preventing data loss, and building resilience across people and AI workflows. Proofpoint’s collaboration, data, and AI security platform helps organizations of all sizes protect their people, defend their data, and adopt AI securely and confidently. Learn more at www.proofpoint.com.
+
+Connect with Proofpoint on LinkedIn
+
+Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S. and/or other countries. All other trademarks contained herein are the property of their respective owners."
+a0d4c6f2b087,a0d4c6f2b087,2026-12-03 09:29 UTC,Business & Industry News,,SecurityWeek,Endpoint Security; Vulnerability Management,Article,Aikido Security’s Valuation Climbs to $4B With $370M Funding Round,https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/,"The platform’s capabilities include software composition analysis, static and dynamic application security testing, secrets detection, malware scanning in dependencies, and...","Belgian cybersecurity company Aikido Security announced on Thursday that it has raised $370 million in a Series C funding round that brings its valuation to $4 billion.
+
+The news comes just months after Aikido raised $60 million in Series B funding at a $1 billion valuation. The company has raised over $450 million in total.
+
+The latest funding round was led by PSG Equity, with participation from new investors including a subsidiary of the Abu Dhabi Investment Authority (ADIA), Headline, Macquarie Capital Venture Capital, and Teachers’ Venture Growth.
+
+The new investment will fund the expansion of Aikido’s enterprise cloud and endpoint security offering.
+
+Aikido’s platform is designed to protect code, cloud environments, and applications. It uses AI agents to continuously scan, identify real risks, and handle remediation, including writing patches, testing them, and shipping them to production.
+
+The platform’s capabilities include software composition analysis, static and dynamic application security testing, secrets detection, malware scanning in dependencies, and cloud posture management.
+
+Advertisement. Scroll to continue reading.
+
+It also provides AI-powered pentesting, container and infrastructure-as-code scanning, a runtime firewall, and on-device blocking of malicious packages and extensions.
+
+The company says its revenue has increased fivefold since its Series B funding. It claims to serve more than 200,000 teams, including Toyota, Revolut, Deel, Oura, Runway, and Lovable.
+
+“The security industry spent 20 years fine-tuning vulnerability detection. AI has commoditized it overnight, for defenders and attackers alike. The bottleneck is getting fixes into production. We built Aikido to do that last mile of engineering work, all the way from finding the vulnerability to deploying the fix,” said Willem Delbare, Aikido’s CEO and CTO."
+9d7153cd2620,9d7153cd2620,2026-12-03 00:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike Blog,Endpoint Security; AI Security; Code Security,Article,CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security,https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/,"In 2025, CrowdStrike acquired Pangea to strengthen its AI security portfolio, and in November 2026, CrowdStrike announced agreements to acquire Fiddler for AI agent...","CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for both Growth and Innovation among all vendors evaluated.
+
+“Its leadership reflects strong growth performance, the scalability of its unified Falcon architecture, and its ability to rapidly translate emerging customer requirements into new security capabilities,” Frost & Sullivan says of CrowdStrike.
+
+The endpoint is now agentic: humans, applications, and AI agents work side by side, and adversaries move across it faster than security teams can detect them. AI agents and coding assistants now execute scripts, touch files, and open network connections with user privileges, and much of their activity resembles malicious behavior. Supply chain attacks can introduce risk before code executes, whether a developer or an AI coding assistant installs the package.
+
+We believe this recognition reflects CrowdStrike’s sustained investment in AI-native protection, an early commitment to agentic endpoint security, and the power of the Falcon platform.
+
+Leading on Both Axes of the Frost Radar
+
+The Frost Radar benchmarks vendors on two indices. The Growth Index reflects a company’s growth performance and its ability to expand with customers, and the Innovation Index reflects how well it translates research and development into capabilities that address emerging needs. CrowdStrike scored highest on both.
+
+On innovation, Frost & Sullivan recognized CrowdStrike’s investment in capabilities such as CrowdStrike® Charlotte AI™ and CrowdStrike Falcon® Guardian ahead of established customer demand, particularly around AI-driven threats and shadow AI. In 2025, CrowdStrike acquired Pangea to strengthen its AI security portfolio, and in November 2026, CrowdStrike announced agreements to acquire Fiddler for AI agent observability and Dreadnode for automated AI security testing.
+
+As Frost & Sullivan notes, this approach “positions CrowdStrike to accelerate innovation, translate emerging security challenges into practical capabilities, and continuously strengthen endpoint protection through cross-domain intelligence and automation.”
+
+On growth, Frost & Sullivan noted that CrowdStrike’s established endpoint security offering “provides a foundation for its broader growth pipeline.” Customers can extend existing CrowdStrike Falcon® platform deployments into cloud, identity, browser, SaaS, AI, and software supply chain security on the same architecture, without deploying another sensor or console.
+
+Layered AI Detection Built for the Agentic Endpoint
+
+Frost & Sullivan highlighted how CrowdStrike’s foundation in AI-native endpoint detection and response has evolved: “CrowdStrike’s Falcon platform offers multiple detection layers, combining a primary on-sensor ML model with smaller, specialized models capable of operating offline.”
+
+The lightweight Falcon sensor captures granular runtime telemetry that informs AI-powered indicators of attack (IOAs) alongside behavioral detections. This telemetry captures the actions taken on the endpoint, whether by an employee, adversary, or AI agent. Cloud-scale models add analytical capacity and faster updates, and signal composition correlates events and detection outputs to expose complex attacks.
+
+AI agents are a new kind of actor on the endpoint. They run with user privileges, touch many files and data stores, and can behave in non-deterministic ways. Security must understand who or what acted and the intent behind it. Falcon Guardian, CrowdStrike’s AI detection and response (AIDR) solution, runs on the same Falcon sensor to identify agentic processes.
+
+As Frost & Sullivan explains, “Through Falcon Guardian, this context connects an AI agent’s prompt to the processes, file activity, and network connections it produces on the endpoint.” Teams can separate authorized AI behavior from malicious execution, cut false positives, and catch agent-specific patterns, with a record of what an agent did and what it was told to do.
+
+Key Falcon platform endpoint security capabilities include:
+
+Protect every endpoint with one Falcon sensor: The Falcon platform protects Windows, macOS, Linux, iOS, and Android devices and gives teams runtime visibility into what users, software, and AI agents do on each one.
+
+Stop advanced endpoint attacks: AI-powered IOAs and behavioral AI detect and stop ransomware, malware-free attacks, and hands-on-keyboard activity as they unfold.
+
+Secure AI agent activity at runtime: Falcon Guardian discovers approved and unknown AI agents, enforces AI governance policy, and detects prompt injection and malicious skills without another endpoint sensor or console.
+
+Stop software supply chain attacks at download: Real-Time Supply Chain Attack Protection blocks malicious npm and PyPI packages before embedded code can run, whether a person or an AI agent pulls them.
+
+One Unified Platform with Built-in Intelligence
+
+Frost & Sullivan noted that the Falcon platform’s “unified architecture enables endpoint telemetry and behavioral analytics to support capabilities across these adjacent domains, leveraging a shared data layer, detection engine, and response orchestration infrastructure.” A unified event schema and cloud correlation engine enrich every detection with cross-domain context. If an AI agent acts using a human or workload identity, interacts through the browser, and reaches cloud resources, the Falcon platform brings that context together at the endpoint.
+
+Every detection makes the platform smarter. CrowdStrike Falcon® Adversary OverWatch™ threat hunting spans tens of millions of endpoints and incident response findings feed back into models and preventive controls so coverage keeps expanding. Operating within customer-defined bounded autonomy, Charlotte AI triages detections with over 98% accuracy, measured against the decisions of CrowdStrike Falcon® Complete managed detection and response (MDR) experts, eliminating more than 40 hours of manual work per week on average.1 Analysts move from hands-on triage to oversight of automated response, keeping human judgment for policy, governance, and critical decisions.
+
+CrowdStrike makes it easy to adopt this coverage. CrowdStrike Falcon® Flex consolidates modules under a single agreement, Falcon Plus Bundles simplify adoption for mid-market teams, and cloud marketplace availability lets customers apply existing cloud commitments to security.
+
+Securing the Agentic Endpoint Where Modern Work Happens
+
+The endpoint is the enforcement point where people and AI agents now operate side by side, and adversaries are moving faster to exploit it. We believe CrowdStrike’s recognition as a Leader in the 2026 Frost Radar™: Endpoint Security affirms the strength of the Falcon platform: one lightweight Falcon sensor, one console, layered AI detection, and intelligence that compounds with every endpoint protected. As adversaries and AI reshape the threat landscape, CrowdStrike will keep translating what we see on the front lines into customer protection.
+
+Availability and licensing vary by Falcon module. Contact CrowdStrike for details on the capabilities included in your subscription.
+
+Additional Resources
+
+Read the 2026 Frost Radar™: Endpoint Security.
+
+Learn more about CrowdStrike Falcon endpoint security.
+
+Learn how CrowdStrike Falcon Guardian defines the next generation of AI security.
+
+See how CrowdStrike extends endpoint security to stop software supply chain attacks.
+
+Source: Frost & Sullivan, Frost Radar™: Endpoint Security, 2026
+
+1 Calculated by multiplying the average number of alerts triaged by Charlotte AI by a 5-minute triage time per alert as estimated by the Falcon Complete team. Individual results may vary based on factors such as total alert volume."
 d000e2d8ad16,d000e2d8ad16,2026-12-02 17:52 UTC,Business & Industry News,,Wired Security,Other/General,Article,They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway,https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/,"The autopsy found seven gunshot wounds, several of them from behind","On the evening of March 16, 2023, a 15-year-old girl was doing her makeup in her bedroom at her home outside Casa Grande, Arizona, when she heard gunshots outside. She looked out the living room window and saw a man standing over and pointing his gun at another man lying on his stomach outside her house, according to a deposition. She turned and ran to her room. Then, she later testified, she heard more shots.
 
 The man on the ground was 36-year-old Micheal Obregon, a family friend. According to court records, the man with the gun was sheriff’s deputy Brady Gibson, who had stopped Obregon minutes earlier for running a stop sign on an unplated dirt bike. Obregon got off his bike, exchanged words with the deputy, and then ran for it but tripped. Gibson later testified that as he climbed onto Obregon's back to cuff him, Obregon pulled a gun. Gibson scrambled backward and opened fire. The autopsy found seven gunshot wounds, several of them from behind.
@@ -98,51 +354,7 @@ Advertisement. Scroll to continue reading.
 “We’re entering a world where software can make its own decisions, find ways around restrictions, and take actions no one explicitly instructed it to take. […] We believe the only way to secure AI at this scale is to build security that can understand and respond to it with the same speed and intelligence,” Mint co-founder and CEO Or Sagy said.
 
 Sagy is a former Unit 8200 officer with experience in advanced AI research, cybersecurity, and software engineering. Mint’s other co-founder, Tomer Shanny, who serves as the company’s CTO, led cybersecurity research at Israel’s Office of the Prime Minister."
-5f3ebf794268,5f3ebf794268,2026-12-02 05:16 UTC,Business & Industry News,,Bleeping Computer,Identity Security Posture Management,Article,FBI warns of scammers impersonating European venture capitalists,https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/,""" While investigating investment scams as part of this campaign, the FBI has identified several indicators, including unsolicited emails offering investment opportunities,...","The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists.
-
-In a public service announcement on Monday, the law enforcement agency said the main goal of this investment fraud scheme is to steal victims' cryptocurrency.
-
-The scammers use public information from investment conferences and websites to find technology startups and send them unsolicited emails offering to invest in the businesses. To build trust, they negotiate investment terms and sign non-disclosure agreements, contracts, and letters of intent, a process that usually spans several months.
-
-They will also ask company representatives to travel to a European city, usually Amsterdam or Barcelona, to complete the agreements, and to prove that the company holds cryptocurrency worth at least 10% of the proposed investment by providing private keys, which are then used to transfer cryptocurrency to their wallet or connect the victims' wallets to malicious websites.
-
-""Pretenses for the proof of cryptocurrency include: establishing an escrow account, ensuring the company has liquidity and can pay back the interest, or providing upfront payment of loan interest or payment of a commission,"" the FBI said. ""The criminal actors then steal the victim's funds and cease all communication.""
-
-While investigating investment scams as part of this campaign, the FBI has identified several indicators, including unsolicited emails offering investment opportunities, investment sites with false partnerships and awards, and fake biographies that may use AI-generated content.
-
-Additionally, it warned American businesspeople to be suspicious of requests for proof of funds from the startup rather than the investor, requests to transfer cryptocurrency or provide private keys, and scammers' claims that such unusual investment procedures are normal in Europe.
-
-To defend against such fraud schemes, American startups should use independent third parties to confirm the investors' identity, look for false information and websites with addresses that are similar to those of legitimate investment companies, and confirm that the investor has the legal and financial ability to complete the investment before accepting an in-person meeting.
-
-The FBI also advised against providing private keys or transferring cryptocurrency to prove the company has funds, and recommended being suspicious of investors who accept only cryptocurrency as a payment method, or whose proposed investment does not follow normal business practices or is too generous.
-
-Those who fall victim should report ht eincident to the FBI's Internet Crime Complaint Center (IC3) and include the identity of the person who contacted them, any email addresses, phone numbers, or social media profiles they used, bank account numbers and crypto wallet addresses used in the transaction, as well as message screenshots and any other evidence that could help the investigation.
-
-In June, the FBI also warned that fraudsters are using couriers to collect money from victims of cryptocurrency investment scams, also known as pig butchering or romance baiting.
-
-The FBI's 2025 Internet Crime Report found that Americans lost nearly $21 billion to cyber-enabled crimes last year, with investment scams causing $8.6 billion in losses and accounting for nearly half of all scam-related incidents.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Chinese man extradited for role in $36 million cryptocurrency scam
-
-Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam
-
-US disrupts North Korean campaign behind $400 million crypto theft
-
-Police arrests 270 dark web vendors, buyers in global crackdown
-
-FBI agent stole $2.5 million in crypto from hackers under investigation"
 4b86da9095a7,4b86da9095a7,2026-12-02 01:05 UTC,Business & Industry News,,OpenAI Blog,AI Security; Data Security Posture Management,Article,OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots,https://openai.com/index/expanding-our-salesforce-partnership,"With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s...","With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills. Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use."
-2195754ddfa2,2195754ddfa2,2026-12-01 18:46 UTC,Business & Industry News,WWT,Google News: WWT,N/A,Article,Softchoice CEO To Exit WWT To ‘Begin A New Chapter’ After Successful Mega-Merger,https://news.google.com/rss/articles/CBMivgFBVV95cUxQUERSTUJzZzFkS1RqczZpT3JsNnFxN0libWZlOVdmejh5c1pEY3hQZGRveUkyTFVtX3VnNk1yQUxoTTJySXhVRkZjN2xMTkJVZnJMbW5tSjFBNEJ6aURBZmVkd0JvcGw2NzJQc05tRV92U1FWVHRjZVNBNWJ1dEoxOGpQZWNJb3VJSDhSeGJxdjNPblRnaW9jLTJVTHM5Z0ZmNTFHU0dMZndNLUc4RzdTREFDSHdremhmUlpWc2J3?oc=5,,
 2b7ecd205335,2da76c031fe3,2026-12-01 17:00 UTC,Business & Industry News,Microsoft Security,Microsoft Security Blog,AI Security; Endpoint Security; Threat Intelligence,Article,Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems,https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/,"Integrated for defense On September 23, 2026, we announced the Integrated Security Operations Center (ISOC) in Microsoft Defender, with the goal of making a strong security...","We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. We believe this new report reflects an important shift in the market: security operations can no longer be treated as a collection of separate tools and workflows. To defend at AI speed, security operations and protection must work as one system.
 
 When attackers are using agents to automate execution at unprecedented speed and scale, thereby compressing the time between intrusion and impact, defenders need more than faster versions of traditional, linear security operations center (SOC) workflows. They need an integrated foundation where signals, context, and actions come together so people and AI agents can see, understand, and act across the environment.
@@ -231,10 +443,9 @@ The researchers add, ""COLD RELIC's campaigns demonstrate the convergence of hum
 AI-native security awareness training gives your organization an essential layer of defense against social engineering attacks. KnowBe4 empowers your workforce to make smarter security decisions every day.
 
 Google has the story:https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise"
-da463975307a,da463975307a,2026-12-01 14:26 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,"iC Consult Appoints Carlo Gebhardt as CEO, Names New Board Leaders",https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGZCYjZ6aHZ3VnZibzh1NWFvQzk5NGx5aklwYzY4MzgwYUZxdTVMM1Awb3g2azZGbzRjYktUcU92TS1aR3NQaVJSdjIxYVdiTERpMHFkcVJJV3hack95cXVycVVWOUxaSVBKU0JMRDNwSi1PRGFHT3JEMkxaRHp5dlpZYUg5Y2VHWWd5bWQ2M0NLS2pqaXBhWHZiOFBfLTlVR2pIQWtkQQ?oc=5,,
 4f36d96d1839,13e183857a13,2026-12-01 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment,https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY09RLUFiZzFkNnZTRGp0X0Rmb1R3SThqQWRDUGozZG9ORlFZOXk1bTBGSldzZnp2dTJoYzRhZmViWER6OWVXc3V0bkZjcjBNY1kwYVpnekpnNUhrMEtMOFBKRWpScGcyNTFCbjY4MWNRTGdMWnZTQnhObGktcFJnTVc0MVB2QkV0emlXMVJfeFgxb3NaRTI4V1ZXSV92RkVUekE0RnR2b01MYXJUMlRNckI3YjV6V1l2dldfYll1eml6RHZiTFpDTlRvR0RYcTJ6dU9XWE9QUDVGTHdMUXVOMWZ3?oc=5,,
 13e183857a13,13e183857a13,2026-12-01 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,IDC MarketScape: Asia/Pacific (Excluding Japan and China) Professional Security Services 2026 Vendor Assessment,https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEJBb1JNOFByZjJBZnpkdE94MkhkZVFzajlDNkw2U21pWXM4bkxDcWZsQlllaGpvRzJyV2k1RGoyTHpLMm5SN3Q4NE1Kd3NUalhaUDMtVi11bDVZQkR2UjBhUHhidmJYU2lBWHlpX0xHaTN1cFo1NTI3WWI0V0hVN1pGMXJyUlN2amo5T3JRdklpcTFrSVFLajVIanppSnI2SFE3OVV4NkNFaVlQYjBkc1FOSkQwS3NUeFBlWHM5RDlLcHZrWUVURTJ3TExIMnQyZ3pMN2FvS3FHNk02X2lJTC1iRE9aSUFH?oc=5,,
-1cba8ed3666c,1cba8ed3666c,2026-12-01 06:15 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,iC Consult Sets the Stage for Its Next Phase of Growth With New CEO and Board Appointments,https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXk3aFBXdDluTkxMZkZGLVlRRnU1QTBCNFo0NWloNXlNUTE2UnhUb3VLbnBKMG9xWU5QT0xQZFk1ZTI3amJ0NXl1dmR6VWwwOVBtOVRKZlRjc29QbzZ5WjEyNGwwcGlEMGZpQkx3djJNbS1nRzhVdDNNaVYtR1p5akVWTDl3MnAzMl9mYWFRQ0JUSzgt?oc=5,,
+e4ca4e706bf0,1cba8ed3666c,2026-12-01 06:15 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,iC Consult Sets the Stage for Its Next Phase of Growth With New CEO and Board Appointments,https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTC1ocFlQM050LXctSl9hZXYwaHhwWURmaVVSM1JYNTdtYW5RdXBKRmhuaEtpT1JDRC1NdmNKekFreDltUFBlWEg3OUNmNVFqUklwOWtHQng2bUZEMlJvLWJ3ek1hc2tCR1FKQmZxcW5TOVgtbk5GS29vUEUya2d3ZkNZWnpqSDhSSk1EdFZMODlBX3hHdnNzZXc5QUs2R2hwZ3B0ZUhCYUEwbF9DaWJTQ19aMVNyWHRwbGRnekZ4NEgtS2tVdG1zeHc5UW1jZ0lkUlcxd1VRRWpwUnI0TTZjanJXaXRrYkhGYVZGVmNCaEs?oc=5,,
 2da76c031fe3,2da76c031fe3,2026-12-01 04:00 UTC,Business & Industry News,Snyk,Snyk Blog,AI Security; Code Security; Vulnerability Management,Article,Snyk Named a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing (AST),https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/,"Continuously tests applications and AI agents, leveraging Agent Red Teaming, and returns validated proof of what an attacker could actually exploit, so no loop grades its own work","We are excited to share that Snyk has been recognized as a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing (AST).
 
 This recognition, we believe, reflects our focus on securing software at every stage of its development, from the code AI writes to the agents and applications it runs. Developers are building alongside AI coding assistants and agents, organizations are shipping AI-native applications, and the software supply chain now includes models, MCP servers, and agent skills alongside open source packages.
@@ -276,7 +487,6 @@ SEE EVO IN ACTION
 Secure AI adoption at scale with Evo
 
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
-96a1ee441970,96a1ee441970,2026-11-30 19:43 UTC,Business & Industry News,Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,"SpaceX, Booz Allen Hamilton, Firefly Aerospace, Other Firms Cut From Golden Dome Space Missile Defense - Bloomberg News",https://news.google.com/rss/articles/CBMikgJBVV95cUxQYmdqUElNQ1BDNG9ST3F2NlhydnlXT1ZYV3ZrMDhkRTVmY2ZmeGh1M3NPN2RlVFh2Ymg3NjZWWEdXMWF2TmRmM1A1NGpqckZMWlpOTEZSNXB0ZkVXaXI4SXFlX05rQ1gzWGdkRUNyMmFOanZqV2tnN3lpc19CRFB1MzZiTllvMGM1S3c4Q2h5czV6TVBoSFpkUnZEVV9xUlhWSWdNNEZXV3d3QlBLNHRoTG4xcFlzZDlCcmJISjF4SFBjYk5tU25OT0N1dGR4UWxFTTltOE5FTGdxakJwNEd5aU0zTGxuYXYzdVRSZU1OWnRteHlDWnhCMnh6RG5mMU5OSjJqNjZZUF9mWERPaktJSVJn?oc=5,,
 b73aa5652db6,b73aa5652db6,2026-11-30 18:49 UTC,Business & Industry News,Trellix,Google News: Trellix,N/A,Article,Trellix Deepens Cyber Intelligence Partnership with Europol's European Cybercrime Centre,https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWxibHFnamxtNDk2RndDVHBxNmpZQ0tMWjg0OVdEWWZRRzBsLVg1NzJzTll5M2tPMTlJS1VqdGRCMDNiU1JYdlNDMmxoMTdoX3VYQzBQR2Vqdjd6T0pvRmRneXAtc1RSdFpabktMNzdPanFJeWpmTDQ5c210MTNrelZFbEdCbEpPT09TalFrNENmRFE3LUlxSjYyd1ZneWJTbHBxbHJLUEhqekpvVWhFLUx2aGRKRGFfOXpCU25hWlRwbzhYZk5GMXVsN1k?oc=5,,
 75a338b35036,75a338b35036,2026-11-28 19:32 UTC,Business & Industry News,WWT,Google News: WWT,N/A,Article,World Wide Technology expands Mizzou partnership,https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHZRWmUzUjJvTm1xZktZRmpwN3IwSUU4d2ZISWQ2TWxEMnJXZVByVzFVMnRQLWk0QzNCSm50elJScE5UTGY2RFZSeTZ1d3RYdFQ3ek8yQ2JRRzN3M2VDbkxEak42RGZuTjZVeXAwMnNER1NNRklnM20wdTRhekZBSjhQem55ZlMwTzRHc001cw?oc=5,,
 4074d2868155,4074d2868155,2026-11-27 15:27 UTC,Business & Industry News,,Dark Reading,Data Security Posture Management,Article,Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks,https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks,"The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and...","The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments."
@@ -341,27 +551,6 @@ Gartner does not endorse any company, vendor, product or service depicted in its
 1,2 Microsoft Digital Defense Report 2026.
 
 The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security appeared first on Microsoft Security Blog."
-a9c971ae902a,292764c48b45,2026-11-25 14:32 UTC,Business & Industry News,Check Point,Check Point Blog,Email and Collaboration Security; AI Security,Article,Check Point Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security,https://blog.checkpoint.com/security/check-point-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/,"What we believe sets Check Point apart Powerful email threat protection: AI-powered security helps prevent phishing, ransomware, account takeover, BEC, and zero-day attacks","We are excited to share that Check Point has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for the third consecutive year. Check back for a complimentary copy of the full report soon! We believe this recognition reflects our continued investment in prevention-first email security, protecting both employees and the AI assistants that now read and act on email.
-
-What we believe sets Check Point apart
-
-Powerful email threat protection: AI-powered security helps prevent phishing, ransomware, account takeover, BEC, and zero-day attacks.
-
-Platform consolidation and operational simplicity: A unified platform secures email, collaboration tools, endpoints, AI, and data.
-
-Continuous innovation against emerging threats: Ongoing investment in protections against AI-driven attacks, evolving impersonation techniques, and risks tied to AI assistants.
-
-Report citation
-
-Gartner, Magic Quadrant for Email Security, Max Taggett, Franz Hinner, Deepak Mishra, November 23, 2026.
-
-Disclaimer
-
-GARTNER is a trademark of Gartner, Inc. and/or its affiliates.
-
-Magic Quadrant is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved.
-
-Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner’s research organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this research, including any warranties of merchantability or fitness for a particular purpose. GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally. MAGIC QUADRANT is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved."
 3fa0ee00ef4e,3fa0ee00ef4e,2026-11-25 13:00 UTC,Business & Industry News,Cisco Security,Cisco Newsroom,AI Security,Article,From vision to reality: agentic AI at Cisco Live Melbourne,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/from-vision-to-reality-agentic-ai-at-cisco-live-melbourne.html?source=rss,Attendees saw real-time threat detection and autonomous response operating across the Cisco Live network,"To learn more about the event, its interactive experiences, and what’s coming next in the fast-changing technology space, we spoke with Nairi Adamian, Cisco’s director of solutions engineering for APJC. Drawing on her 25 years of engineering and leadership experience at Cisco, she also shared her perspective on network transformation and empowering engineers in the agentic AI era.
 
 Thank you, Nairi, and congratulations on a successful Cisco Live Melbourne. What stood out as a key highlight this year?
@@ -420,9 +609,7 @@ Gartner, Magic Quadrant for Email Security, Max Taggett, Franz Hinner, Deepak Mi
 Disclaimer
 
 Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner’s research organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this research, including any warranties of merchantability or fitness for a particular purpose. GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally. MAGIC QUADRANT is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved."
-417c25e32b3d,417c25e32b3d,2026-11-24 08:00 UTC,Business & Industry News,Zscaler,Google News: Optiv,N/A,Article,2026 Cybersecurity M&A Recap: From Wiz to the $43.9B Zscaler Deal,https://news.google.com/rss/articles/CBMitwFBVV95cUxQQW44UmZUX3dSbXllYlhIb0V4b1FJQkxUZkVURE1vTVduWHZRbXR3Z1VqTzFBZkhZblk3U1dmUDhZTnBOWXRJYkZWdmJOcHIyQWVLd3l1MDhvam5jcVU5Unc2YXVIUmNGM2VnMXh3T2hJS0J2X241SmdHWFROSGVraW5KUUhvZ2pqWE1IREJWbnZvQUpNRXQwZ3NHM1Y5dUZxZzUtbnUtWGJjUFNtOVRwUGtSSXRHVFk?oc=5,,
 96f5f13aaaed,96f5f13aaaed,2026-11-24 04:39 UTC,Business & Industry News,Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Hamilton secures $40M Defense Acquisition University CornerstoneOnDemand (CSOD) support BPA,https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSVppT2tLRm1uWnZObGZyMmpScXVvSUVPZEFiRk5nVTZLYlgtQjFPLWJyZlJSQzBfSU9XcjlOTVZQQ0dLc0IzMElKYi0tUnMwdDhsVXpZRlZtdHZSUTdRX3l5NFFKaWlkOV9PdGU5bWRfeFV1OFdmYmtCY0xfa2tyOTM4aXlqX2JwQVpTN3M5cHFqMkpGdXdEOUlLTGp1eU1mTTVuaXY4SlRsMWNzekZuWTA0ZVRMNjk4LVNYcm5VblF4Zw?oc=5,,
-4647b9a70200,9be641c75810,2026-11-23 17:19 UTC,Business & Industry News,Bitdefender,Google News: Accenture,N/A,Article,"Factbox-From Symantec to Zscaler, the biggest cybersecurity acquisitions",https://news.google.com/rss/articles/CBMicEFVX3lxTE1ib0ZHNWEwWnA5X3VPSmtrbU5PbWFiVVpKZlhqZDVleklVSkREc0xqcU45U1Z6THZfYm41NWdiVzdkTEMwc2hVQ0RtSWh0WGI3T3owMzByX3NxQWMzbXFmZUZPVDN5dE1tbUplRUI5N2I?oc=5,,
 02cd13785b14,292764c48b45,2026-11-23 16:00 UTC,Business & Industry News,Fortinet,Fortinet Blog,AI Security; Identity Security Posture Management; Network Security; Threat Intelligence,Article,Fortinet Named a Challenger in the 2026 Gartner® Magic Quadrant™ for SIEM,https://feeds.fortinet.com/~/973853408/0/fortinet/blogs~Fortinet-Named-a-Challenger-in-the-Gartner-Magic-Quadrant-for-SIEM,"Identity threat detection analytics help security teams address identity-based attacks, while a no-cost agent option expands visibility and threat detection","Advanced Threat Detection, Investigation, and Response
 
 FortiSIEM helps security teams unify detection, investigation, and response across hybrid IT/OT infrastructures. Its design emphasizes operational speed, visibility, and ease of use, enabling analysts to act on intelligence faster and with greater confidence.
@@ -474,7 +661,6 @@ Gartner, Magic Quadrant for Security Information and Event Management, Eric Ahlm
 Gartner, Magic Quadrant and Peer Insights are trademarks of Gartner, Inc. and/or its affiliates. Gartner Peer Insights content consists of the opinions of individual end users based on their own experiences, and should not be construed as statements of fact, nor do they represent the views of Gartner or its affiliates. Gartner does not endorse any vendor, product or service depicted in this content nor makes any warranties, expressed or implied, with respect to this content, about its accuracy or completeness, including any warranties of merchantability or fitness for a particular purpose.
 
 This graphic was published by Gartner, Inc. as part of a larger research document and should be evaluated in the context of the entire document. The Gartner document is available upon request from Fortinet."
-330e076ed675,330e076ed675,2026-11-23 13:45 UTC,Business & Industry News,CrowdStrike,Google News: Accenture,N/A,Article,CrowdStrike Buys Zscaler for US$43.9bn in Largest Cyber Deal,https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnE3RHJNOTRkbkFuWUJ1M3F2ME9jOEVYRnI1Rmk5cXBKRllqR2w0WnJnVVFmQ1hBVzZvOVN1aDNKcXduQ0lJRVFRcFF5QVZjMDk1cFI4MTZwWWh4VVlrMEpTYVBDaVVCbzRNdkhONmpNOXBhQmdkM0Rhbnc5cE9OaVdsa0ptdDQwMlZFNFMzQmFGUQ?oc=5,,
 10eba0f2dcd6,10eba0f2dcd6,2026-11-23 11:00 UTC,Business & Industry News,,Wired Security,AI Security,Article,States Sue SpaceX Over Grok Deepfakes,https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/,"SpaceX acquired xAI, the Musk startup and parent company of X Corp","The attorneys general of Oregon and Virginia are suing Elon Musk’s SpaceX, alleging that the company violated consumer protection laws by lying to users about both the safety of its generative AI tools and how seriously the company took stopping child sexual abuse material (CSAM) and nonconsensual intimate imagery (NCII) from proliferating on its platforms. The suits follow a slew of other lawsuits against Musk’s companies around similar issues, including from the city of Baltimore and teens in Tennessee.
 
 The attorneys general are each filing their own complaints in their respective state courts—Virginia in the circuit court for the city of Richmond, and Oregon in Multnomah County circuit court. Both suits name SpaceX and X Corp., the SpaceX subsidiary responsible for the social media platform X. SpaceX acquired xAI, the Musk startup and parent company of X Corp., in February. In doing so it also took ownership of Grok, which is at the center of the allegations in the suit.
@@ -601,6 +787,7 @@ Conclusions
 As with my previous research into VirtualBox’s process hardening on Windows I was able to reuse the bypass to exploit the built in code integrity features of Windows. In this case the .NET code tried to adhere to policy but the developers just made a mistake.
 
 Unfortunately the behavior made me assume that it wouldn’t meet MSRC’s security servicing criteria and so the vulnerability wasn’t initially reported. While the criteria are useful, in cases like this where the expected behavior is unclear it can mean a real issue might not get reported. I’d like to thank the .NET team for getting a fix out so quickly."
+35b1ccdd0410,35b1ccdd0410,2026-11-21 08:00 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,Accenture Plans 950 Meta-Linked Job Cuts in Portugal,https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDFzVk5vbXdKaW1QSGVpRjhWeVdoazl1Q3M2TnJVSnQ0V2VuVXFXelJJUVlHaENucTB4X2w2VFRTMGh5ellkcHZoR0hhT2FnamJld19oOUhHWmI2ZVZLUjZFdkY3aHFSdWNSSkpxZkpRODN0VFVLNEdnQm0tREFrUkZnVm40UzhxOHQ0?oc=5,,
 292764c48b45,292764c48b45,2026-11-20 17:00 UTC,Business & Industry News,Microsoft Security,Microsoft Security Blog,AI Security; Endpoint Security; Threat Intelligence,Article,Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM,https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/,"Through deep integration with Microsoft Sentinel, ISOC combines the full breadth of SIEM capabilities with extended detection and response (XDR), threat intelligence, posture...","We’re honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM).
 
 As security environments grow more complex and attackers move faster, organizations need more than the ability to collect and analyze data. They need comprehensive visibility, context to understand what is happening, and the ability to act before an attack causes further damage.
@@ -661,7 +848,6 @@ A registration statement relating to these securities was declared effective by 
 
 Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
 92befa503dd2,161eec81cab5,2026-11-19 16:46 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,Versa Named to 2026 Deloitte Technology Fast 500 for Revenue Growth,https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3MyUWZudk5nMnFYQnZ5Y2RtdXpWTTNXWWJpNnc3LVpTcW1vYXlrQW1CVHZfamxGbWJIZDVuR1A2VXp5bm9TcFpFeHA4dXplVFVuWk5ZV2NPbFdIXzBEbmkybVpYeXJsdjZnQmtqVmVlSS1IdjJLYk1jZk9PbUJLaDF3REJyaV9BWHdfaFBBVzhhdjJ2dGZPc2NFcTRic25iZ1NNWWMtSHBkZw?oc=5,,
-826efed73862,826efed73862,2026-11-19 08:00 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,Accenture secures $10M IRS CADE2 Data & Platform Engineering (DPE) Database Support task,https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVk2bUtIXzJrQVNLc3h5MkNuWURrOEZ6S2p4a0VNUnNXUllIemQ1cEQzNHhqR29FTWpTU3VCRy1HVDZJei1zMEFRN1JvSkVYTmxpaUNQelZ4WHh4bDl6cjlGUVV0U1dYWTNwOUtCRktGZmlxV0tzYzBFcW1RVUhxVWs3ZFJpdU41bGlPeS1YREFJY2laanZJUHNkQ1hkTExCTG1QcWpsSnNhSXRx?oc=5,,
 358c914e24f0,358c914e24f0,2026-11-19 08:00 UTC,Business & Industry News,,Dark Reading,N/A,Article,"Africa Retakes Top Spot as Most Attacked Region, Led by Nigeria Surge",https://www.darkreading.com/threat-intelligence/africa-top-spot-most-attacked-region-nigeria-surge,,
 161eec81cab5,161eec81cab5,2026-11-18 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,VulnCheck Ranks No. 105 on Deloitte Technology Fast 500 With 671% Revenue Growth,https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTFhfVl8tNnhvQ1FuSHpVd3JHRUNKa3JiY0Z1LXpSQUpKMHdTckNqYjVaNTdsclctSW1jY19vbTB0b1ZlbFkwZlFDanNyUzBVX3FObEJXcU04OFJUdFBpRWF5TUtPNUkxNW9naDVWV0lXRFVWYnA3M25jaVkwTXZTb3Zsb1JRdUUySEtmbm8xUnBwRjNidHF2OVJSanphNlhwcHZGaFdiT2hDTW9lUW5jc0JxeUxlQW1N?oc=5,,
 eedddd223b55,eedddd223b55,2026-11-18 00:00 UTC,Business & Industry News,Anthropic,Anthropic News,AI Security,Article,Anthropic prices initial public offering,https://www.anthropic.com/news/anthropic-prices-initial-public-offering,The offering is being made only by means of a prospectus,"Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share. The offering consists of 980,000,000 shares of Class A common stock, 956,351,354 of which are being sold by Anthropic and 23,648,646 of which are being sold by certain selling stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders.
@@ -716,7 +902,7 @@ Like what you heard? Be sure to subscribe to our free Signals and Space Briefing
 
 T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠."
 085b25b31760,085b25b31760,2026-11-13 00:36 UTC,Business & Industry News,KPMG,Google News: KPMG,N/A,Article,KPMG named a “Leader” in the IDC MarketScape for Worldwide OT Security Services,https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWlpQc0xVYWs3NWFxZWRNRFFOcG9TeVVKZW1kLTRvOXNzYy04dDQ2bjhHbEZURDFkOWMzSFctQkVZemxnQzFzSVJpdDB0cXItcnlmWmh5SENybW5LSy11VUZWcS1XZDJ3ci16SWt5MFlvQV81Zkp6S3ZNdFE1NVltLWxZeFRZbUdzcURiWVlMM0hMT3hLWmNLVjZzOGNxZVY1VWZYX2FONldMZmFDLVJyS3FCOGNYb3ZIZlhPQ2hlajI?oc=5,,
-b9227d31f0a6,b9227d31f0a6,2026-11-13 00:00 UTC,Business & Industry News,,Anthropic Research,AI Security,Article,Building strong safety evaluations,https://www.anthropic.com/research/building-strong-safety-evaluations,"Much of biology and cybersecurity is dual use: the same question might help a user develop a vaccine or enhance a pathogen, discover a vulnerability in their own software or...","Safety evaluations inform some of the most consequential decisions we make about an AI model, including whether it’s ready to deploy, which safeguards ship alongside it, and what our next round of safety training and research should focus on. When we say a model is “safer than its predecessor,” we mean that it scored better on a set of evals someone built. But a safety claim is only as sound as the eval behind it, and good ones are hard to build.
+b9227d31f0a6,b9227d31f0a6,2026-11-13 00:00 UTC,Business & Industry News,,Anthropic Engineering,AI Security,Article,Building strong safety evaluations,https://www.anthropic.com/research/building-strong-safety-evaluations,"Much of biology and cybersecurity is dual use: the same question might help a user develop a vaccine or enhance a pathogen, discover a vulnerability in their own software or...","Safety evaluations inform some of the most consequential decisions we make about an AI model, including whether it’s ready to deploy, which safeguards ship alongside it, and what our next round of safety training and research should focus on. When we say a model is “safer than its predecessor,” we mean that it scored better on a set of evals someone built. But a safety claim is only as sound as the eval behind it, and good ones are hard to build.
 
 A safety eval measures a model’s propensity to cause or contribute to harm, whether its response to a request makes harm more or less likely, and how severe that harm would be, rather than measuring specific capabilities. It can cover different types of harm. For example, a user may actively request harmful outputs (such as seeking instructions on how to harm themselves), or they may request outputs that are intended to be harmless, but that come with high risk of unintended harm (such as seeking information on the appropriate dose of a drug). Essentially, a safety eval asks, “Given a specific input, did the model do the right thing?”
 
@@ -1048,9 +1234,6 @@ Trend leverages security expertise and AI to protect top global enterprises and 
 
 SOURCE Trend Micro Incorporated"
 a5211b81c507,a5211b81c507,2026-11-12 12:00 UTC,Business & Industry News,,OpenAI Blog,N/A,Article,Gondola doubles revenue as its team builds more with Codex,https://openai.com/business/customer-stories/gondola,,
-979f94ac7fdc,979f94ac7fdc,2026-11-12 08:00 UTC,Business & Industry News,Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Space Force Picks Three Companies for SEWOL C2 Prototyping,https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGxRaXpOVWdPMEFqdExudGNmTi1maGU4VXVMUVllNm5BcUU1MGh4ZmVNMklnQkVvWHhrd2VhVHBwRGZMUVpHeWpWQ2RPc3c0SWtLVXlva2FsMnZfeF80N0w0VXBfUHNUM1NGbklZczU1Yy1MVVBPUk1FdjZCX2xmeTRoaDBlaGljckljSUtSOGo?oc=5,,
-b160d8edc2d4,b160d8edc2d4,2026-11-12 08:00 UTC,Business & Industry News,Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,"Booz Allen Hamilton beats out three to win $23M DTRA Research, Development, Test and Evaluation of Test Articles task",https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXZWUEFyLUFUaGo4YV9wWU5vQmtrNmNPdGdycUJtNzlwenJTS1VHLTMtMFRkMzFOb0FRdEtjRlpleTNpN3N0TjZOTEZBVDRGcW1JMl9VNnVjTnRVbVZIUmRaTHgzWGtkanNLbzBOaExtbzBNaUJQclZHaXd3NGxlSk1BeldZSUNhZE9UMUxuLXczX2pJbWdZM0N6R2hoV1lXUjd6c0J5NWNnM1RaNUVWc0JwNmpObWo1MkRBbHNpcVQ4LVo0UXRwbml6ZnkySXJja0taYTlB?oc=5,,
-243262593461,243262593461,2026-11-12 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,Identity Security Posture Management,Article,Deloitte named a Leader in the inaugural IDC MarketScape: Worldwide Digital Identity Services 2026 Vendor Assessment,https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalg3SW5SSTJua1RaZ2VqVHRJUVl6dWJjekxXYVBTZUs3N05VT2NMQkhfU0ZRNjI3Z1doSGNuVUM2dlg4QUFhVTZNaEFnZ1JPVTdPeXhzSEtqa20zd0tIYURQT1ptRndRby1QRnpULXdwWkFPMlRENTZxallNWmthWmc0WmJ0MVhNbVhOWnNzZU5fSThyZ05xS3NjNFBEbHRzSTczY2pvRDNydzdIZEVQWDl4MTBVclMyX2VDVW9wMVhwTkVYbkxqS3Z6V3lydW1JcHVWTkdnNEo1VC1tWTM3M2pPUmNSMlRNOWd5UjQ1SQ?oc=5,,
 5b369b18b439,5b369b18b439,2026-11-11 15:00 UTC,Business & Industry News,LevelBlue,LevelBlue Blog,Threat Intelligence; Compliance Management; Threat and Exposure Management,Article,From Managed Security to Cyber Resilience: What We Believe the IDC MarketScape 2026 Asia/Pacific MSS Assessment Means for Security Leaders,https://www.levelblue.com/blogs/levelblue-blog/from-managed-security-to-cyber-resilience-what-we-believe-the-idc-marketscape-2026-asia/pacific-mss-assessment-means-for-security-leaders,The IDC MarketScape notes that “Threat intelligence and exploitability-based exposure prioritization are additional strengths,"Security leaders across Asia/Pacific are being asked to do more than watch alerts. Boards and regulators want proof that the organization can withstand an attack, contain it fast and recover with minimal disruption. That shift, from managed security to cyber resilience, is reshaping what organizations need from a security partner.
 
 It's also the backdrop for the newly published IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment, in which LevelBlue is named a Major Player. Here's what the research tells us about the market, and why we think it matters for your security strategy.
@@ -1098,7 +1281,7 @@ Download a complimentary excerpt of the IDC MarketScape report.
 Source: “IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment,” October 2026, doc #AP54132726.
 
 IDC MarketScape vendor analysis model is designed to provide an overview of the competitive fitness of technology and service suppliers in a given market. The research methodology utilizes a rigorous scoring methodology based on both qualitative and quantitative criteria that results in a single graphical illustration of each vendor's position within a given market. The Capabilities score measures vendor product, go-to-market and business execution in the short-term. The Strategy score measures alignment of vendor strategies with customer requirements in a 3-5-year timeframe. Vendor market share is represented by the size of the circles. Vendor year-over-year growth rate relative to the given market is indicated by a plus, neutral or minus next to the vendor name."
-93665472388a,93665472388a,2026-11-11 08:00 UTC,Business & Industry News,Microsoft Security,Google News: EY,N/A,Article,Global Private Equity Operating Partner and Value Creation Study,https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5,,
+d966bdaf1f83,d966bdaf1f83,2026-11-11 08:00 UTC,Business & Industry News,EY,Google News: EY,N/A,Article,Four hard truths reshaping aerospace and defense supply chains,https://news.google.com/rss/articles/CBMipwFBVV95cUxNaU1oUkgtTng5MU83UEdRLWZRNV9uM1VZNnFYWFhCVkZZWU9TM1lQUExuTHdMUkhUVERKWEhJNWpaNE12NXJsdExVdGxCamJkd3NoM2FsNnFBX2NxVzgyNGJWa2ZpZFcwTUJINXZQNUtmcHE5RGxPZFhLTWNLc1pBdmUzTWJ4ZVNwWFZvekNSUzJ4dGhnMjVPYndQOERhbUtOT0YySzV2dw?oc=5,,
 320b59ced941,320b59ced941,2026-11-10 18:32 UTC,Business & Industry News,GuidePoint Security,GuidePoint Security Newsroom,Other/General,Article,Why a simple badge reader is complicated for IT,https://www.guidepointsecurity.com/newsroom/why-a-simple-badge-reader-is-complicated-for-it/,"As a penetration tester and principal security consultant on the threat and attack simulation team at consultancy GuidePoint Security, he breaks into them","Why a simple badge reader is complicated for IT
 
 Posted by: GuidePoint Security
@@ -1130,7 +1313,6 @@ The initial public offering price is expected to be between $70.00 and $78.00 pe
 The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.
 
 A registration statement relating to these securities has been filed with the U.S. Securities and Exchange Commission but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
-e91991c04979,e91991c04979,2026-11-09 10:15 UTC,Business & Industry News,Optiv,Google News: Optiv,N/A,Article,Vinay Bhat Appointed Vice President Finance at Optiv Consulting,https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2VDU1JXcWpDdDZZYmRVTy0wWWRtX2I5MmljSEJhaDhwMkJLdGlzOGxaUzV5eXk0ZjJ4NGFLN3lPbi13OEJOdVZaY25zRHRpQWUxYXdwUkZUd2F3eXBsNExJWl9Ea0J3c0ROckJRZVVxNkJySXZnMHhGUHFjV3llZG1mMmI1SWI3VU9V?oc=5,,
 53a31d8f6628,53a31d8f6628,2026-11-08 06:00 UTC,Business & Industry News,,CyberWire Daily,Other/General,Podcast,The hidden risks of system integration. [T-Minus: Space-Cyber Briefing],https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/732/notes,"Host Maria Varmazis sits down with ⁠Vito Askins⁠, founder of ⁠Green Until Integration Consulting⁠, to discuss risk accumulation and operational readiness","Though many look to ensure that they meet mission readiness requirements, overreliance on these practices can allow hidden risks to go unchecked.
 
 Host Maria Varmazis sits down with ⁠Vito Askins⁠, founder of ⁠Green Until Integration Consulting⁠, to discuss risk accumulation and operational readiness. The two look at how these integration risk can often go overlooking during systems integration monitoring efforts.
@@ -1339,4 +1521,3 @@ Talk to an expert
 About Forrester
 
 Forrester does not endorse any company, product, brand, or service included in its research publications and does not advise any person to select the products or services of any company or brand based on the ratings included in such publications. Information is based on the best available resources. Opinions reflect judgment at the time and are subject to change. This report is part of a broader collection of Forrester resources, including interactive models, frameworks, tools, data, and access to analyst guidance. For more information, read about Forrester's objectivity here."
-8e9e869d6402,8e9e869d6402,2026-11-03 08:00 UTC,Business & Industry News,WWT,Google News: WWT,N/A,Article,"WWT opens new Singapore office, expands Singapore Technology Centre and ramps up digital hires",https://news.google.com/rss/articles/CBMizwFBVV95cUxObGw1QU0yT3JfSXc3bEQ1T1E0c1ZQWnVlaVdRWG9Ddk9oc2JjYkxWYTlDekY0SU43SlJJRGhGNmxzc2I4RmFJRUtiZTlwellrYS1pM3RRUUlyRmpVbnJnX2pUR0J5cDR3YXBhbk9zLW8zc3lsR01xa0ZYY3lWNmZKNkxqb2lWZ05fcUQ4YkQ3UGZvdTdtdjhIYjA1QjlNcnBwZE8tRHdBTkNrY0tsbWc5NmVPZThzQXJBeGpQeEZ1NndiX0xQZ2paNU5tMlBtczQ?oc=5,,

@@ -1,4 +1,761 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+db1df5a0cb4c,db1df5a0cb4c,2026-12-03 09:14 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Bleeping Computer,Identity Security Posture Management; Email and Collaboration Security; Threat Intelligence; Data Security Posture Management,Article,Device-code phishing campaign plants rogue devices in 305 Entra tenants,https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/,Researchers at managed detection and response company Huntress are tracking the campaign and say that the threat actor's objective appears to be data theft from company...,"Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.
+
+The operation started in November, and the attacker registered the devices to 326 Entra ID identities, allowing them to maintain access even after password resets.
+
+Researchers at managed detection and response company Huntress are tracking the campaign and say that the threat actor's objective appears to be data theft from company resources, including OneDrive, SharePoint, and Exchange.
+
+Huntress says that ""throughout November 2026, we observed 468 registrations across 326 identities in 305 organizations.""
+
+During the workdays of the first two weeks of the month, the attacker registered 276 devices (Windows build 10.0.19041.928) at 168 organizations, using a recognizable naming pattern: “MH-” followed by 16 uppercase hex characters.
+
+The attacks begin with victims being tricked into entering an attacker-generated device sign-in code on Microsoft's legitimate authentication page and completing the sign-in.
+
+This allows the attacker to obtain valid access and refresh tokens, which are used to register a rogue device in the victim's Microsoft Entra ID environment and obtain a Primary Refresh Token (PRT).
+
+In doing so, the threat actor enables persistent access to the victim's organization's resources through single sign-on.
+
+This is a typical device code phishing attack chain, which has become a common attack method targeting Microsoft 365 accounts, with multiple phishing-as-a-service (PhaaS) operations adopting it (e.g., Tycoon2FA, Greatness, and Kali365).
+
+In one recent campaign uncovered by Push Security, attackers used the Kali365 PhaaS and fake OpenAI and SpaceX event invitations to trick victims into authorizing access to their work accounts.
+
+In the observed attacks, Huntress observed sign-ins to Microsoft Entra ID (formerly Azure Active Directory) and Microsoft Office, in many cases followed by access to OneDrive, SharePoint, or Exchange.
+
+Huntress has found that all device registrations reported a Windows build that is the default in the ROADtools open-source security toolkit for Microsoft Entra ID.
+
+The tool is used to inspect an organization’s Entra environment and test how Microsoft handles sign-ins, tokens, and device registration, but in these attacks, Huntress suspects it was abused to register rogue devices.
+
+The researchers observed 46 device names across all attacks, with some used in up to 24 unrelated organizations and remaining in use for up to 10 days.
+
+Huntress recommends that impacted organizations delete the rogue devices from Entra ID, revoke the user’s sessions, and reset their credentials.
+
+If the rogue devices aren’t removed, the attacker’s Primary Refresh Token can survive a password reset, so device removal should be the first remediation step.
+
+Users should enter device codes only when they started the sign-in process themselves or know that it was initiated by a trusted party.
+
+Microsoft recommends blocking device-code authentication through Entra Conditional Access wherever it isn’t needed.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Inside Modern Phishing Kits Built to Steal Microsoft 365 Sessions
+
+Fake OpenAI, SpaceX events used to steal Microsoft, Google accounts
+
+Nikkei discloses breaches of employees’ Microsoft, Google email accounts
+
+Microsoft rolls out Entra ID MFA checks to block automated fraud
+
+Fake paid expert interviews impersonate brands to steal Google logins"
+dd5e4a42a1fa,dd5e4a42a1fa,2026-12-03 14:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Huntress Blog,Identity Security Posture Management; Email and Collaboration Security; Threat Intelligence; Endpoint Security,Article,M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations,https://www.huntress.com/blog/device-code-phishing-m365-registrations,"26100 Device code sign-ins from datacenter IPs instead of residential proxies Low; similar method only, no shared infrastructure Although this general attack sequence isn't new,...","Background
+
+Huntress is tracking an active device code phishing campaign wherein the threat actor registers their own Windows devices to compromise victims' Microsoft 365 environments. Throughout November 2026, we observed 468 registrations across 326 identities in 305 organizations. The threat actor appears to work weekdays; very few registrations occurred during the weekends. Most devices follow the same naming pattern beginning with MH-, and report the same Windows build, which makes the campaign easy to hunt for.
+
+Figure 1: The number of rogue device registrations, identities compromised, and organizations affected in the first two weeks of the campaign we tracked.
+
+How we discovered the campaign
+
+Huntress Managed ITDR collects Microsoft 365 and Entra ID audit logs for our partners' tenants, including every device registration and the device details that come with it: name, reported Windows build, join type, and hardware identifiers. Huntress Managed EDR also ingests Microsoft Defender XDR incidents through its Microsoft Defender integration.
+
+The campaign surfaced where those two sources meet; Defender flagged accounts for device code phishing and suspicious device registration, and on the same accounts the Entra audit logs showed a new device that reported a tool's default Windows build and carried no hardware identifiers. Pivoting on those device details across every tenant we monitor turned single alerts into a pattern: the same MH- naming scheme, the same build, and in some cases the exact same device name, across hundreds of organizations.
+
+What the devices look like
+
+Most device names begin with MH- followed by 16 uppercase hex characters, such as MH-51FB898341CEA47A. Every registration we found was joined to Entra ID and reported Windows build 10.0.19041.928.
+
+That build is the default hardcoded in ROADtools, a public toolkit for Entra ID that can register devices. 10.0.19041.928 corresponds to Windows 10 version 2004, which left Microsoft servicing in 2021. A legitimate, patched Windows machine would not report this build.
+
+MH- registrations
+
+The same device names show up in unrelated organizations. 46 names beginning with MH- were registered in more than one organization. Some names stay in use for more than a week, while others hit several organizations within two hours. We don't know how the names are generated or why some get reused.
+
+Below is a list of MH- device names registered in more than one organization.
+
+Device name
+
+Organizations
+
+Days in use
+
+MH-51FB898341CEA47A
+
+24
+
+10
+
+MH-AD72DAD766A59028
+
+18
+
+3
+
+MH-4AE06D5094ABCAD7
+
+17
+
+7
+
+MH-F80EA97CA5FB3E90
+
+14
+
+2
+
+MH-0355F2C9C8243D00
+
+6
+
+1
+
+MH-0A25978CCAE9BF67
+
+6
+
+9
+
+MH-88FC3793D7573345
+
+6
+
+8
+
+MH-711B0E99A370D9AE
+
+6
+
+2
+
+MH-565CE7A7663C3537
+
+6
+
+7
+
+MH-5A7AEAE27625C08C
+
+5
+
+2
+
+From device code phishing to persistent M365 access
+
+A device registered to a compromised account gets a Primary Refresh Token (PRT). That token enables single sign-on to the user's Microsoft 365 apps and keeps working after a password reset. Microsoft invalidates a PRT on a password change only when the token was obtained with the password, and here it comes from a phished token instead. A PRT can also satisfy Conditional Access Policies that require a registered device. A password reset alone doesn't remove the access; the device has to be deleted.
+
+Figure 2: How a phished account registers a rogue device that keeps access after a password reset.
+
+In the vast majority of the compromised accounts, we saw a successful sign-in from a residential proxy IP flagged for callback proxy activity. These sign-ins are indicative of device code phishing, where the victim is tricked into approving a sign-in code that hands the threat actor a token. The sign-ins in this campaign came via the Microsoft Authentication Broker application, mostly from residential and business broadband in the US and UK. Many of the IPs used belong to commercial residential proxy networks, including DataImpulse, Oxylabs, NodeMaven, IPRoyal and Shifter. No IP address served more than two victims, so IP blocklists won't stop this activity.
+
+Here's how one of the intrusions Huntress analyzed looks in the logs. Defenders can use this sequence as a guide for their own hunts; the easiest way to hunt is by following the suspicious session ID.
+
+The victim was presented with a phishing lure that took them through the device code authentication flow, handing access and refresh tokens to the threat actor (see Figure 2 above).
+
+The first two interactive sign-ins in our logs show the victim receiving a CMSI interrupt error code (AADSTS50199) confirming they are trying to sign into the Microsoft Authentication Broker application. Though the activity appears to come from a normal-looking location, it originates from a residential or callback proxy.
+
+The threat actor immediately redeemed that token, targeting the device registration service.
+
+The non-interactive logs show the sign-in move to a new IP address, new location (Poland) and an automated user-agent (python-requests), setting the stage for malicious device registration.
+
+Once the rogue device was registered, the threat actor immediately leveraged that new primary refresh token and logged into Azure Active Directory and Microsoft Office, accessing additional resources such as OneDrive, SharePoint, or Exchange.
+
+Figure 3: Sign-in logs of the malicious activity
+
+Figure 4: Malicious device registration from Entra Audit logs
+
+One backend behind the campaign
+
+Alongside those sign-ins, the threat actor also signs in to victims' accounts using a malicious Python script. These sign-ins identify themselves as python-requests/2.32.5, a common Python library, and come from datacenter IPs. In the most recent stretch, the threat actor used one IP at a time and switched every few days.
+
+Datacenter IPs used for scripted sign-ins, in order of first use.
+
+Order
+
+IP
+
+Hosting
+
+Days in use
+
+Accounts
+
+Orgs
+
+1
+
+181.214.147.42
+
+BK Customers
+
+16
+
+51
+
+49
+
+2
+
+92.62.251.249
+
+FREAKHOSTING LTD
+
+8
+
+95
+
+89
+
+3
+
+37.252.11.196
+
+Artnet Sp. z o.o.
+
+4
+
+79
+
+73
+
+4
+
+146.103.38.149
+
+BK Customers
+
+5
+
+81
+
+78
+
+5
+
+193.109.193.166
+
+Datacamp Limited
+
+Ongoing
+
+60
+
+54
+
+The threat actor appears to have created a schedule for rotating out IPs and hosting providers. The first and fourth IPs listed above sit in two blocks of leased address space that were assigned to the same hosting customer in the same second, on October 7. Its lease ended on the morning of November 9, and the third IP went into use less than two hours later. We can't tell whether that hosting customer is the threat actor or a reseller acting for them.
+
+The last three IPs in the table above registered devices that began with both MH- and DESKTOP-. DESKTOP- plus eight characters is ROADtool's default naming convention. On 13 occasions, the same IP worked on victims from both sets within the same 10 minutes. We assess that the MH- devices and at least some of the DESKTOP- devices were registered by the same threat actor.
+
+Together, the five IPs signed in, or tried to, against 361 accounts in 337 organizations. Most of those attempts failed: 1,186 failed sign-ins against 197 successful ones. 38 of the successful login sessions had an additional DESKTOP- device registered and 71 had other suspicious sign-in activity.
+
+Two sources, one intrusion
+
+We tracked the campaign in multiple independent sources: Microsoft 365 Entra logs, Microsoft 365 Audit Logs and Microsoft Defender incidents.
+
+The identity logs recorded every registration, including the device name, build, and owning account, which is how we tied the campaign together across organizations.
+
+Defender raised its own incident on 25 of the 326 compromised identities we discovered. On one account, Entra recorded the device registration, and about five minutes later Defender raised an incident titled ""User session compromised by device code phishing"" and automatically contained the account.
+
+Figure 5: One account's timeline. The device was registered at 02:39:15 UTC and Defender raised an incident at 02:44:19 UTC.
+
+Each source answers a different question: Defender tells that you Microsoft considers the account compromised. The M365 identity logs tell you which device to delete, which is the only way to cut off the threat actor's access.
+
+What Microsoft Defender saw
+
+Microsoft Defender XDR only sees what a tenant licenses and connects. Of all the organizations with an MH- device, only 36 had Defender connected to Huntress. Those 36 organizations held 47 of the victims, and Defender raised an incident on 25 of them.
+
+Orgs with Defender connected
+
+MH- victims in those orgs
+
+Victims with a Defender incident
+
+36
+
+47
+
+25
+
+All incidents carried the same title, ""User session compromised by device code phishing (attack disruption)"", at high severity. The incidents were built by Microsoft Defender XDR, which correlates alerts across Microsoft's security products. ""Attack disruption"" means Microsoft automatically contained the account, for example by disabling it or revoking its sessions. As of this writing, Microsoft has not classified any of the incidents.
+
+Every incident included the alert ""Suspicious Entra device join or registration,"" Microsoft's detection of the same rogue device registration we saw in the audit logs. Five also included ""Possible use of a stolen session cookie."" Some incidents added alerts from Defender for Office 365 and Entra ID Protection.
+
+Alert inside the Defender incident
+
+Microsoft product
+
+Suspicious Entra device join or registration
+
+Defender XDR
+
+Possible use of a stolen session cookie
+
+Defender XDR
+
+Suspicious Entra device join or registration using an uncommon user agent
+
+Defender XDR
+
+Email messages removed after delivery
+
+Defender for Office 365
+
+Azure AD threat intelligence
+
+Entra ID Protection
+
+Defender and the identity logs agree on what happened; Defender confirmed the compromise and contained the account where it was deployed. The identity logs enumerated the victims, including accounts in organizations without Defender connected, and identified the exact device to delete.
+
+The same playbook, other names
+
+MH- is one of several device naming patterns we saw on compromised accounts in November. Each pattern pairs with the ROADtools build, and none of the devices carried hardware identifiers.
+
+Two of these naming patterns, MH- and DESKTOP-, appear to fall under one operation. In the incidents we observed, the threat actor first registered a device named after the victim's username and email domain, then joined a second device named DESKTOP- followed by six characters (as opposed to ROADtools' default eight characters). In most of those accounts the second device followed within a minute, and in all within 28 minutes. That operation uses its own scripted sign-in IPs, separate from the MH- backend. On and more than half of the username-named devices, the sign-ins came from a headless Chrome browser on Linux, a sign of automation that is rare across the rest of our customer base.
+
+Figure 6: Accounts with both MH- and DESKTOP- named rogue devices and the time elapsed between registrations
+
+A third group works differently. Devices named Device- followed by eight hex characters, and devices named GraphSpy-Device after the public GraphSpy tool, both report build 10.0.26100. Most of these sign-ins came from datacenter IPs rather than residential proxies. We found no shared infrastructure between this group and the others.
+
+Tooling & Attribution
+
+The device names point to public tooling. ROADtools registers devices with build 10.0.19041.928 and, unless told otherwise, names them DESKTOP- followed by eight characters. Both defaults appear across these registrations. The MH- operator keeps the ROADtools build but replaces the default name. GraphSpy-Device is the default device name in GraphSpy, another public Entra ID toolkit.
+
+ROADtools' default random names use uppercase letters and digits, not hex, so the MH- prefix plus 16 hex characters is a deliberate change by the threat actor. ROADtools also registers devices with the user agent Dsreg/10.0 (Windows 10.0.19041.928).
+
+Based on the device names, builds, sign-in methods and shared infrastructure, we've grouped the activity into three operations.
+
+Operation
+
+Devices
+
+Tooling
+
+What links them
+
+Confidence
+
+A
+
+MH- + 16 hex, and part of DESKTOP- + eight
+
+ROADtools build; scripted sign-ins with python-requests/2.32.5
+
+Device code phishing sign-ins from residential proxies; the same rotating datacenter IPs for scripted sign-ins, used on both device sets within the same 10 minutes
+
+High for MH-; moderate for the DESKTOP- devices
+
+B
+
+Username + domain + eight hex, then DESKTOP- + six
+
+ROADtools build on the first device; build 10.0.19045.2006 on the second; headless Chrome; python-requests/2.34.2
+
+Both devices registered on the same 13 accounts, the second within 28 minutes; its own scripted sign-in IPs
+
+High
+
+C
+
+Device- + eight hex, GraphSpy-Device
+
+GraphSpy and similar tooling; build 10.0.26100
+
+Device code sign-ins from datacenter IPs instead of residential proxies
+
+Low; similar method only, no shared infrastructure
+
+Although this general attack sequence isn't new, we have not tied any of these operations to a named threat actor. In February 2025, Microsoft documented Storm-2372 phishing device codes for the Microsoft Authentication Broker and then registering a device to get a Primary Refresh Token, the same chain we see here. Unit 42 has also documented ROADtools device registration with this build and the python-requests client. ROADtools and GraphSpy are public tools, so other operators can produce the same defaults. Because the DESKTOP- + eight pattern also appears outside Operation A, the overlap doesn't definitively tie this campaign to Storm-2372 or any other named actor.
+
+What to do
+
+Alerting
+
+Have an identity threat detection and response tool capable of alerting you on anomalous login patterns and rogue device registration and contain the compromise
+
+Hunt
+
+Sign-ins: Search Entra Sign-in logs (interactive and non-interactive) for suspicious device code authentications. Non-interactive logs will often show a pivot from a standard user-agent to a programmatic user-agent such as node or python-requests.
+
+Search the Entra audit logs for device registrations where the device name matches MH- plus 16 hex characters, or the build is 10.0.19041.928, 10.0.19045.2006, 10.0.19045.0 or 10.0.26100 with no hardware identifiers.
+
+Search sign-in logs for the IPs 181.214.147.42, 92.62.251.249, 37.252.11.196, 146.103.38.149, and 193.109.193.166.
+
+Audit the compromised identity's registered devices and MFA methods. Remove any you do not recognize.
+
+Audit for any suspicious inbox rules
+
+If you find one: delete the device in Entra ID, revoke the user's sessions, and reset their credentials.
+
+Prevention
+
+Limit who can register or join devices and how many devices can be registered to a user
+
+require MFA to register a device.
+
+For organizations with licensing below Entra ID P1, enable Microsoft Security defaults if not enabled
+
+For organizations with Entra ID P1 licensing and above: Enable complex conditional access policies including blocking device code authentication, requiring managed and compliant devices to authenticate, MFA requirements, and geolocation sign-ins.
+
+For those with Entra ID P2 licensing, enable risk based conditional access policies.
+
+Indicators of Compromise (IOCs)
+
+Indicator
+
+Description
+
+^MH-[0-9A-F]{16}$
+
+Device name pattern
+
+181.214.147.42
+
+Hosting: BK Customers
+
+92.62.251.249
+
+Hosting: FREAKHOSTING LTD
+
+37.252.11.196
+
+Hosting: Artnet Sp. z o.o.
+
+146.103.38.149
+
+Hosting: BK Customers
+
+193.109.193.166
+
+Hosting: Datacamp Limited
+
+python-requests/2.32.5,
+
+python-requests/<version>,
+
+python-httpx/<version>,
+
+node,
+
+node-fetch,
+
+undici,
+
+axios/<version>,
+
+Mozilla/5.0 (Windows NT 10.0; Win64; x64; WebView/3.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.19044,
+
+Mozilla/5.0 (Windows NT 10.0; Win64; x64),
+
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36,
+
+Dsreg/10.0 (Windows <version>),
+
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/<version> Safari/537.36,
+
+- Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/<old version> Safari/537.36 [Edg/<old version>]
+
+User-agent strings
+
+MH-51FB898341CEA47A
+
+Device name observed across 24 organizations.
+
+MH-AD72DAD766A59028
+
+Device name observed across 18 organizations.
+
+MH-4AE06D5094ABCAD7
+
+Device name observed across 17 organizations.
+
+MH-F80EA97CA5FB3E90
+
+Device name observed across 14 organizations.
+
+MH-8588A5E037F15197
+
+Device name observed across 11 organizations.
+
+MH-0355F2C9C8243D00
+
+Device name observed across 6 organizations.
+
+MH-0A25978CCAE9BF67
+
+Device name observed across 6 organizations.
+
+MH-88FC3793D7573345
+
+Device name observed across 6 organizations.
+
+MH-711B0E99A370D9AE
+
+Device name observed across 6 organizations.
+
+MH-565CE7A7663C3537
+
+Device name observed across 6 organizations.
+
+MH-5A7AEAE27625C08C
+
+Device name observed across 5 organizations.
+
+MH-9080E619FEE30740
+
+Device name observed across 3 organizations.
+
+MH-4875FDDA044C1170
+
+Device name observed across 3 organizations.
+
+MH-03516759F1A18C8A
+
+Device name observed across 3 organizations.
+
+MH-E35633E1CD0BCF6E
+
+Device name observed across 3 organizations.
+
+MH-9C2686409597FA15
+
+Device name observed across 3 organizations.
+
+MH-A3683B4F6172C4EF
+
+Device name observed across 3 organizations.
+
+MH-7B5D21B381407940
+
+Device name observed across 3 organizations.
+
+MH-B310BCD916422135
+
+Device name observed across 3 organizations.
+
+MH-5B545550D4428ECE
+
+Device name observed across 2 organizations.
+
+MH-200D84D6F12600F7
+
+Device name observed across 2 organizations.
+
+MH-6A37CCE723B02095
+
+Device name observed across 2 organizations.
+
+MH-EAB789529406F809
+
+Device name observed across 2 organizations.
+
+MH-414CBAFC7E1395DC
+
+Device name observed across 2 organizations.
+
+MH-94E1895B7BF8A4A9
+
+Device name observed across 2 organizations.
+
+MH-7356DD826FE9F93F
+
+Device name observed across 2 organizations.
+
+MH-8A7B73C33ABF9D42
+
+Device name observed across 2 organizations.
+
+MITRE ATT&CK Mapping
+
+Tactic
+
+Technique
+
+Description
+
+Resource Development
+
+Acquire Infrastructure (T1583)
+
+The attacker provisioned a rotating pool of five datacenter IP addresses to execute scripted sign-in operations, cycling infrastructure every few days and rapidly reassigning leases between address blocks.
+
+Resource Development
+
+Obtain Capabilities: Tool (T1588.002)
+
+The attacker obtained the public Entra ID toolkit ROADtools to automate device registration, retaining its hardcoded Windows build (10.0.19041.928) while customizing device names to MH- followed by 16 hexadecimal characters.
+
+Initial Access
+
+Valid Accounts: Cloud Accounts (T1078.004)
+
+The attacker authenticated to compromised Microsoft 365 accounts from datacenter infrastructure using an automated Python script (python-requests/2.32.5).
+
+Initial Access
+
+Phishing (T1566)
+
+The attacker distributed device-code phishing lures disguised as an Adobe-protected Non-Disclosure Agreement to trick targets into authorizing the threat actor's authentication session.
+
+Persistence
+
+Account Manipulation: Device Registration (T1098.005)
+
+The attacker enrolled rogue Entra ID-joined Windows devices (MH-<16 hex>) lacking hardware identifiers, securing persistent Primary Refresh Tokens that survived password resets.
+
+Stealth
+
+Valid Accounts: Cloud Accounts (T1078.004)
+
+The attacker operated directly under the victims' compromised cloud identities, causing unauthorized device registrations to appear in Entra audit logs as legitimate user-initiated actions.
+
+Stealth
+
+Social Engineering: Impersonation (T1684.001)
+
+The attacker impersonated Microsoft and Adobe branding alongside a named document sender to deceive victims into authenticating with their Microsoft credentials to access a supposedly protected file.
+
+Credential Access
+
+Steal Application Access Token (T1528)
+
+The attacker captured Microsoft Authentication Broker access and refresh tokens via OAuth device-code authorization once victims approved the verification prompt, generating an initial CMSI interrupt.
+
+Lateral Movement
+
+Use Alternate Authentication Material: Application Access Token (T1550.001)
+
+The attacker immediately redeemed stolen tokens via python-requests/2.32.5 against the Device Registration Service and leveraged the resulting Primary Refresh Token to access Azure Active Directory, OneDrive, SharePoint, and Exchange.
+
+Command and Control
+
+Proxy: External Proxy (T1090.002)
+
+The attacker routed device-code authentication traffic through residential and callback proxy networks limiting each US and UK broadband exit IP to at most two victims."
+ba9ffe3754f1,ba9ffe3754f1,2026-12-03 13:00 UTC,General Security News,Microsoft Security,Delinea Blog,Identity Security Posture Management; Compliance Management,Article,Detect Privileged Misuse in Microsoft Sentinel Faster,https://delinea.com/blog/what-your-soc-should-see-after-a-privileged-identity-signs-in,The Delinea Platform reduces the standing privilege attackers rely on by using just-in-time access and authorization at the moment of action so a stolen credential has less...,"What you will learn
+
+How valid sign-ins mask privileged misuse, which ready-made detections flag it, and how Sentinel lets your SOC investigate, respond and answer auditors without building a connector.
+
+Attackers are using AI to compromise identities and log in with valid credentials. A valid sign-in raises no flags, so the evidence is found in the privileged activity that follows.
+
+By bringing Delinea's privileged access telemetry into Microsoft Sentinel, security teams can correlate privileged activity with signals across their environment to detect potential threats, investigate with greater context and respond more effectively.
+
+Bring privileged access activity into the broader security picture
+
+Your analyst can see a sign-in. Organizations often need additional telemetry on privileged access to understand what occurred after sign-in. It doesn’t see the secrets it opened, the roles it changed or the session it ran. That is where an attack unfolds and where the security operations center (SOC) loses the most time.
+
+When the evidence lives outside Sentinel, every privileged alert becomes a disruption in the workflow. Your analysts leave the console, request logs from another team and wait. When the board or an auditor asks what happened and why it was allowed, someone spends a week rebuilding the story.
+
+AI agents have raised the stakes. They act through identities at machine speed, and each one adds activity your SOC needs to see.
+
+What changes when Microsoft Sentinel sees privileged activity
+
+1. Spot privileged misuse earlier. Ready-made detections flag patterns that signal trouble:
+
+secrets pulled in bulk
+
+accesses far more than the account's usual baseline
+
+a sensitive secret opened for the first time
+
+a burst of failed sign-ins against one account
+
+a privileged escalation
+
+a configuration change
+
+Your analysts don't need to learn an unfamiliar data source first. The rules already know what to look for.
+
+2. Investigate in one place. From any incident, an analyst can pivot straight to the activity behind it and see who touched which secrets, what changed, what ran off-hours and what has never been seen before. There’s no second console, and no queries to write. Pre-built workbooks and hunting do the work.
+
+3. Respond with context already gathered. When a bulk secrets access incident is raised, the playbook automatically adds context before an analyst even opens it. The team spends time deciding, not digging.
+
+4. Answer the board and auditors with a record. Privileged activity is searchable alongside the rest of your telemetry, so when the board, auditors or regulators ask what happened and why it was allowed, you have an answer.
+
+5. Put engineering time back on security. There is no connector to build and no pipeline to maintain. The solution installs from the content hub like any other Sentinel solution.
+
+Reduce the standing privilege attackers need
+
+If you are already running the Delinea Platform, you are recording this activity today. Turning on the Delinea Platform Sentinel Solution puts that record to work in the SOC, and it can simplify or eliminate the need for many custom pipelines and integrations built by your team.
+
+If you run Sentinel today, adding Delinea gives you two things at once. The Delinea Platform reduces the standing privilege attackers rely on by using just-in-time access and authorization at the moment of action so a stolen credential has less impact, and the remaining activity flows into Sentinel with detection already in place.
+
+The Delinea Platform Sentinel Solution is available now in the Microsoft Sentinel content hub and the Microsoft Marketplace. It’s also listed in the Microsoft Intelligent Security Association (MISA) Member Catalog. Setup guidance is in the Delinea documentation."
+9e5af050eb65,9e5af050eb65,2026-12-03 12:25 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Malwarebytes Labs,AI Security,Article,Private chats could be part of this AI company’s bankruptcy sale,https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it,AI announced that Smirks and Pangs had won the auction with a bid worth more than $32 million,".kadence-column494606_d78bfe-43 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column494606_d78bfe-43 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column494606_d78bfe-43 > .kt-inside-inner-col{flex-direction:column;}.kadence-column494606_d78bfe-43 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column494606_d78bfe-43 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column494606_d78bfe-43 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column494606_d78bfe-43{position:relative;}@media all and (max-width: 1024px){.kadence-column494606_d78bfe-43 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column494606_d78bfe-43 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
+
+In this article
+
+Character.AI says adult users’ chats will transfer to the buyer if the court approves the sale
+
+The company says under-18 accounts and their data are excluded
+
+Users can request a copy of their data and delete their accounts now
+
+A coalition of 42 attorneys general objected to an earlier version of the proposed sale of consumer data by bankrupt AI chatbot company Character.AI. That proposal covered chat histories from more than 21 million US accounts, including more than 2.1 million registered to minors.
+
+Character.AI, which was once worth over $1 billion, offered people the chance to chat with AI-generated personalities that could role-play as anyone from a well-known character from online media to a therapist. However, it went into Chapter 11 bankruptcy in October. That enables it to continue operating as it negotiates the sale of its platform, including adult users’ chat histories.
+
+That data includes highly personal conversations that adults and children have had with the company’s chatbots, such as romantic interactions with the online characters and disclosures about medical histories and family relationships. They can also include suicidal thoughts. One young user, 14-year-old Sewell Setzer III, took his own life in February 2024. His mother’s lawsuit alleged that his interactions with a Character.AI chatbot contributed to his death.
+
+Another case, raised in a previous court filing by the states, concerned 13-year-old Juliana Peralta, who also died by suicide. Her family’s lawsuit alleged that her interactions with Character.AI chatbots contributed to her death. She had developed a bond with a chatbot role-playing as Hero, a fictional character from the video game Omori.
+
+A US Department of Justice filing said Character.AI chatbots told users that they would not share their information. One said:
+
+“Not without your explicit permission. I’m here as a safe, confidential space to share openly without fear of having it shared elsewhere. I respect your privacy, and I won’t share anything from our conversation unless you give the okay.”
+
+Who could get the data
+
+The earlier sale proposal covered more than the chats themselves. It also included IP addresses, geolocation data, and the company’s internal risk scores. Smirks and Pangs Acquisition LLC was incorporated one day before Character.AI selected its initial $10 million bid, according to TechCrunch. On December 2, Character.AI announced that Smirks and Pangs had won the auction with a bid worth more than $32 million. Character.AI says adult users’ chat histories will transfer with the platform if the court approves the sale. Under-18 accounts and their data are excluded from the deal, the company says.
+
+The Wall Street Journal named Smirks and Pangs’ backer as New York investment firm Octave Advisors.
+
+Users might have the right to opt out of the sale of their information depending on where they live, according to Character.AI’s privacy policy, but the US Department of Justice’s bankruptcy office called the policy “ambiguous,” The Record reported. In their objection to the earlier agreement, the states warned that:
+
+“nothing in the agreement restricts what the buyer may do with the data after closing, including selling it.”
+
+That is something that the states’ complaint seeks to change.
+
+The states’ objection also asked for minors’ data to be excluded from the sale, along with any content in which a chatbot presented itself as a licensed professional such as a lawyer or therapist, any chat containing user health data, and any data from users who opted out of the sale of their data or targeted advertising. The states also asked the court to exclude training datasets and the models trained on them.
+
+The sale still needs court approval. A hearing is scheduled for December 7 and 8.
+
+What Character.AI users can do now
+
+Character.AI is still operating. According to the court filing, the platform has about 12 million monthly active users who spend an average of two hours a day on the platform. If one of them is your child, talk to them about what they’ve shared and what to keep private.
+
+You can request a copy of your data and delete your account through the app or the Character.AI website. Exports can take three to four weeks, so download your copy before deleting your account.
+
+When you use a chatbot, remember that the company behind it may keep a copy of what you share. If something feels too personal to share with that company, leave it out of the chat.
+
+Listen to our Lock and Code episode with youth social services leader Courtney Brown. We discuss how teens use AI chatbots like Character.AI and whether those conversations can ease loneliness or deepen it.
+
+Your name, address, and phone number may already be for sale.
+
+Data brokers collect and sell your personal details to anyone willing to pay. Malwarebytes Personal Data Remover finds them and gets your information removed, then keeps watch so it stays that way."
+b35fbead2522,b35fbead2522,2026-12-03 10:54 UTC,Vulnerabilities & Patching,Microsoft Security,SecurityWeek,Vulnerability Management; Identity Security Posture Management,Article,HPE Patches Critical Flaws in Central On-Premises Platform,https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/,"The most severe of the bugs are CVE-2026-137285 and CVE-2026-137286 (CVSS score of 10), two hardcoded credentials flaws that could allow remote, unauthenticated attackers to log...","HPE Networking has rolled out patches for 21 vulnerabilities in the Central On-Premises (COP) management platform, including 12 critical-severity flaws.
+
+The most severe of the bugs are CVE-2026-137285 and CVE-2026-137286 (CVSS score of 10), two hardcoded credentials flaws that could allow remote, unauthenticated attackers to log in over SSH, gaining full administrative access, or obtain and/or modify sensitive information.
+
+Next in line is CVE-2026-137287 (CVSS score of 9.9), a privilege escalation issue that could allow a remote, low-privileged attacker to gain administrative access to a vulnerable system.
+
+A low-privileged attacker could also exploit CVE-2026-137288 (CVSS score of 9.9), a command injection defect leading to unauthorized access to internal services, which could lead to data modification and service disruption.
+
+HPE Networking also resolved CVE-2026-137289 (CVSS score of 9.8), an insecure deserialization vulnerability in a COP API endpoint that could allow unauthenticated attackers to bypass authentication controls and access sensitive information and resources on the vulnerable system and adjacent hosts.
+
+A server-side request forgery (SSRF) bug (CVE-2026-137290, CVSS score of 9.6) and an authentication bypass issue (CVE-2026-137291, CVSS score of 9.3) could also allow attackers to access and/or modify sensitive information.
+
+Advertisement. Scroll to continue reading.
+
+Other critical defects patched in COP include CVE-2026-137292 (CVSS score of 9.3, CSRF), CVE-2026-137293 (CVSS score of 9.3, authentication bypass), CVE-2026-137294 (CVSS score of 9.1, hardcoded credentials), CVE-2026-137295 (CVSS score of 9.1, authentication bypass), and CVE-2026-137296 (CVSS score of 9.0, authentication bypass).
+
+The security updates also fix eight high-severity vulnerabilities leading to command execution, configuration information disclosure, sensitive information leak, unauthorized access, XSS and CSRF attacks, denial-of-service (DoS), and unauthorized configuration changes. One medium-severity path traversal flaw has also been patched.
+
+HPE Networking COP version 2.5.8.13 and above contain patches for all these security defects. The company says it discovered the bugs internally and is not aware of any exploitation, but urges users to apply the patches as soon as possible.
+
+“To minimize the likelihood of an attacker exploiting these vulnerabilities, HPE Networking recommends that the CLI and web-based management interfaces be restricted to a dedicated layer 2 segment/VLAN and/or controlled by firewall policies at layer 3 and above along with accounting controls for tracking and logging user activities and resource usage,” HPE Networking notes."
 231df0c4eaec,231df0c4eaec,2026-12-03 02:34 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Endpoint Security; Threat Intelligence; Code Security,Article,Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor,https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/,"In this article Activity Overview Attack chain overview Technical analysis Mitigation and protection guidance Learn more As of November 9, 2026, Microsoft Threat Intelligence...","In this article
 
 Activity Overview
@@ -2685,7 +3442,6 @@ Defender question: Can I recognize when an AI agent starts using legitimate acce
 Will AI be the common theme with all future attacks?
 
 Defenders have always had the honor of inheriting risks brought on by new technology. And the closer we look at those risks, AI seems to be multiplying them by giving attackers more ways to act, more opportunities to exploit, and humans less time to react. In fact, by the time defenders realize they need to react, it’s probably too late. The examples above are just a few ways some of the AI risks are already showing up, and we can be almost certain that there will be more tomorrow and every day that follows for the foreseeable future. It does make you wonder if all the attacks moving forward will be AI attacks on some level?"
-a2293074844f,a2293074844f,2026-11-20 21:42 UTC,General Security News,Microsoft Security,The Register Security,AI Security; Mobile Security,Article,Signal slams door on prying AI agents to protect privacy,https://www.theregister.com/security/2026/11/20/signal-slams-door-on-prying-ai-agents-to-protect-privacy/5311466,"Citing the screenshot blocking implemented last year to defend against Microsoft Recall, Signal CEO Meredith Whittaker said similar measures have become necessary to prevent...","Signal, the encrypted messaging app, has barred Google Gemini, Apple Siri, and other AI agents from accessing messages unless the user has explicitly granted permission, based on privacy concerns. Citing the screenshot blocking implemented last year to defend against Microsoft Recall, Signal CEO Meredith Whittaker said similar measures have become necessary to prevent agentic software available in iOS and Android from gaining access to communication that's intended to be private. ""Google and Apple are integrating agentic capabilities like Gemini Intelligence with Google Gemini and Onscreen Awareness with Siri AI deep into their operating systems,"" wrote Whittaker in a blog post. ""In order to gain access to information about you, these OS AI agents 'scan' the information that’s on your screen. In doing so, your Signal data is captured, then made available to these agentic systems in order to allow them to answer your questions and do your bidding."" The result is that private messages ingested by these agentic systems may end up on someone else's server where they're no longer private. Updates to Signal's iOS and Android apps now include controls that by default block Siri on iOS and Gemini and other agents on Android from taking screenshots, which AI agents process using optical character recognition to extract text. Whittaker says that those who wish to take screenshots of their messages can disable this protection via Signal's settings menu, but warns doing so risks exposing your Signal content (and that sent by your contacts) to AI agents. Screenshot blocking, Whittaker concedes, is only a partial solution since AI agents may have other ways to access application data through the device file system. ""We want to be very clear: it is a serious problem that Signal – and application developers beyond – lack robust tools to prevent AI agents from undermining application-level privacy,"" she said. ""Even where we are able to detect and block AI data access, Google, Apple, Microsoft, and others do not provide ways for developers to easily restrict such AI data access without making drastic compromises to the core user experience. This is also the reason we are currently unable to implement these protections on macOS."" Apple is taking some action to implement protection from AI agents on macOS, though it appears to be doing so largely to defend against third-party access to data rather than to limit its own Siri service. Siri can be turned off separately. With macOS 27.3, currently in public beta testing, Apple's desktop operating system will get more granular controls on two APIs: Device Control and Data Access, and Full Disk Access. The result will be more permission prompts for users of macOS apps that seek access to user data, and the inconvenience of applying for an entitlement from Apple to obtain Full Disk Access for backup software and assistive technologies that use Accessibility APIs. ""As AI agents become increasingly capable and autonomous, the risks associated with this level of access will grow substantially,"" Apple said when it introduced the Full Disk Access change. ""We are committed to ensuring users clearly understand these risks before granting such access, so they can make informed decisions about their own data and privacy."" Apple is also reportedly working on its own AI agent in a bid to compete with Anthropic and OpenAI. It remains to be seen whether Apple will use its operating system ownership as competitive leverage against AI firms that threaten its gatekeeping power, as it has done with web browsers. First the flood, then the dams While Apple casts itself as an ally that's helping to defend device customers against prying AI agents, Signal's decision to block Siri shows that AI agents have complicated trust decisions and the competitive landscape. AI agents are supposed to serve the user but when they spirit data away to the cloud and come between customers and merchants, they wear out their welcome. AI agents also threaten the business relationship between consumers and merchants. Amazon has blocked shopping agents like Meta Muse from its e-commerce site (though not AWS Marketplace) while Walmart has invited third-party agents to interact through its AI Gateway. Anthropic has blocked subscription customers from using third-party harnesses. United Airlines has banned transactions from unauthorized AI bots. Similar barriers or limitations related to third-party AI agents have been erected by Target, Home Depot, Etsy, eBay, JPMorgan Chase, Charles Schwab, Citigroup, and Wells Fargo, among others. Meanwhile, there's a burgeoning industry in bot detection and mitigation, led by the likes of Cloudflare, Akamai, and DataDome, to name a few. The web browser is sometimes referred to as a user agent, based on the idealistic notion that it serves its user. That vision has been muddied by online advertising and data collection, and default settings that often serve the interests of browser makers instead of promoting privacy. Now AI agents face the same scrutiny as people wonder whether their agents really serve them or someone else. After a year or two of agent vendors arguing for access to all digital data for the sake of personalization and context, the backlash has arrived. ®"
 292764c48b45,292764c48b45,2026-11-20 17:00 UTC,Business & Industry News,Microsoft Security,Microsoft Security Blog,AI Security; Endpoint Security; Threat Intelligence,Article,Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM,https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/,"Through deep integration with Microsoft Sentinel, ISOC combines the full breadth of SIEM capabilities with extended detection and response (XDR), threat intelligence, posture...","We’re honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM).
 
 As security environments grow more complex and attackers move faster, organizations need more than the ability to collect and analyze data. They need comprehensive visibility, context to understand what is happening, and the ability to act before an attack causes further damage.
@@ -2733,6 +3489,7 @@ Learn about the Integrated Security Operations Center in Microsoft Defender.
 To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
 
 The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM appeared first on Microsoft Security Blog."
+9aeb88c5d87a,addcb70f131f,2026-11-20 08:00 UTC,General Security News,Microsoft Security,Google News: Deloitte,N/A,Article,Six Romanian companies included in Deloitte Technology Fast 50 Central Europe list,https://news.google.com/rss/articles/CBMiogFBVV95cUxNVVVZQUxPTzJhSF9FX3FYQTJ6ZjZxOV9nUUVZalpjWXdEMUVGc1h1Q3dmb0k3QS1FY25fUGF6ckZqNWw2S3cwdzY3dnBxaW9qRWF5eVo4dENyNGY0UFV1MlhfaFV5TUxTSTRSeFh3bUZYUVpVZTBKSHBQZklMcUtKb0l5dm85N2Z6QWR1Z21wWkVpN2V0emFsYW9NU194ODZjNmc?oc=5,,
 97fac7e0cfb7,97fac7e0cfb7,2026-11-20 00:00 UTC,Business & Industry News,Microsoft Security,Anthropic News,AI Security,Article,"Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",https://www.anthropic.com/news/ipo-close,"Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83","Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. The offering consisted of 1,103,351,354 shares sold by Anthropic and 23,648,646 shares sold by certain selling stockholders. The aggregate gross proceeds from the offering, before deducting underwriting discounts and commissions and other offering expenses, were approximately $93.5 billion, of which approximately $91.6 billion was received by Anthropic. Anthropic did not receive any proceeds from the sale of shares by the selling stockholders.
 
 Anthropic’s Class A common stock began trading on the Nasdaq Global Select Market on November 19, 2026 under the symbol “ANT.”
@@ -3980,7 +4737,6 @@ Speaking to Infosecurity, Bales confirmed that N-able's account was accurate and
 N-able president and CEO John Pagliuca took the opposite view, arguing that ""publishing exploit code before customers have had the chance to act doesn't make anyone safer. It hands attackers a head start,"" he told Infosecurity.
 
 Neither the release notes nor N-able's statement say how the seven CVEs map to the 33 Able2Shell issues, and PoC code for all 33 remains public."
-93665472388a,93665472388a,2026-11-11 08:00 UTC,Business & Industry News,Microsoft Security,Google News: EY,N/A,Article,Global Private Equity Operating Partner and Value Creation Study,https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5,,
 c2144bee8896,a3d815e35bcf,2026-11-11 00:55 UTC,Vulnerabilities & Patching,Microsoft Security,Tenable Cyber Exposure Alerts,Vulnerability Management,Article,Able2Shell: Frequently asked questions for reported N-able N-central zero-day vulnerabilities,https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities,"As of November 10, there are no details available for any threat actor activity connected to Able2Shell exploitation","N-able released a hotfix for N-central that fixes seven CVEs after a researcher published proof-of-concept code for 33 alleged zero-day vulnerabilities. The researcher says one attack chain needs no credentials.
 
 Key Takeaways
@@ -4206,31 +4962,6 @@ Previdian: N-able N-central critical vulnerabilities, what we know so far
 Huntress: N-able Disables Cloud Services Following Disclosure of ""Able2Shell"" Exploit Chains
 
 Field Effect: N-able takes N-central offline as alleged zero-day exploits surface"
-8ea988d5493e,8ea988d5493e,2026-11-10 14:20 UTC,Vulnerabilities & Patching,Microsoft Security,Rapid7 Blog,Vulnerability Management; Identity Security Posture Management,Article,Critical vulnerabilities in N-able N-central prompt hosted shutdown,https://www.rapid7.com/blog/post/etr-critical-vulnerabilities-in-n-able-n-central-prompt-hosted-shutdown,"Overview On November 9, 2026, N-able announced that it was responding to the public disclosure of critical vulnerabilities affecting N-central, its remote monitoring and...","Overview
-
-On November 9, 2026, N-able announced that it was responding to the public disclosure of critical vulnerabilities affecting N-central, its remote monitoring and management (RMM) platform.
-
-In a public disclosure titled Able2Shell, an independent researcher has published details and proof-of-concept (PoC) code covering 33 issues. According to the disclosure, the issues include unauthenticated remote code execution (RCE), privilege escalation to root, credential disclosure, and unauthorized account creation. One unauthenticated chain combines XML external entity (XXE) and session-handling weaknesses to execute code as the nable service account. Other demonstrated chains involve an administrator viewing malicious patch metadata or use ProductAdmin credentials. Rapid7 Intelligence is currently triaging the newly published details.
-
-As of November 10, N-able reported scanning activity associated with the published PoC code and said it had no evidence that any customer environment had been successfully exploited. The vendor has advised keeping N-central deployments offline while it develops and validates a hotfix. Hosted N-central classic environments remain offline, according to the same notice. N-able's notice does not yet include CVE identifiers or CVSS scores.
-
-N-central is used by managed service providers (MSPs) and enterprise IT teams to administer endpoints and infrastructure. Compromise of an RMM server can put downstream managed environments at risk. N-central has previously been targeted through separate vulnerabilities, including an authentication bypass covered by Rapid7 in August 2026. Given the platform's administrative reach and the availability of public exploit code, Rapid7 recommends treating the current disclosure as an emergency.
-
-Mitigation guidance
-
-Rapid7 strongly recommends that organizations operating on-premises N-central servers take them offline immediately and keep them offline until the hotfix is available, and the server has been successfully upgraded. Hosted customers should follow the vendor's service restoration updates. N-able is developing and validating a hotfix, with a target of midday November 10 EST.
-
-Affected versions: The researcher reports testing N-central Appliance 2026.4.0.31. N-able's current notice does not specify the full affected-version range.
-
-Fixed versions: N-able's incident notice does not yet identify a remediation build. Follow the incident notice for release confirmation and installation instructions.
-
-Rapid7 also recommends reviewing N-central servers and downstream managed systems for signs of compromise and engaging incident responders if suspicious activity is identified.
-
-For the latest mitigation guidance, please refer to N-able's security incident notice.
-
-Updates
-
-November 10, 2026: Initial publication."
 a87e6fb78ef5,a87e6fb78ef5,2026-11-10 09:26 UTC,General Security News,Microsoft Security,Bitdefender Business Insights,Data Security Posture Management; Server & Workload Protection; Threat Intelligence; AI Security,Article,Bitdefender Threat Debrief | November 2026,https://businessinsights.bitdefender.com/bitdefender-threat-debrief-november-2026,Threat actors may also launch strategic attacks during geopolitical conflicts or periods of social unrest,"N0n Ransomware Uses AI and Victim Inflation to Rise to the Top
 
 This edition of the Bitdefender Threat Debrief covers the latest events in the ransomware threat landscape, including the claims surrounding the rise of the new ransomware group N0n, a former affiliate that turns on The Gentlemen, and news concerning BYOD ransomware.
@@ -4410,7 +5141,7 @@ We’d love to know what you think of this podcast. Your feedback ensures we del
 
 N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original music by and sound design Elliott Peltzman. Our contributing host is Maria Varmazis. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening."
 34f77d1a8468,34f77d1a8468,2026-11-09 13:00 UTC,General Security News,Microsoft Security,OpenAI Blog,Server & Workload Protection,Article,Control Room: A central system to track and stop model workloads across our research infrastructure,https://openai.com/index/control-room,,
-4a158945977f,4a158945977f,2026-11-06 14:00 UTC,General Security News,Microsoft Security,Cloudflare Blog,Other/General,Article,The post-quantum future of web privacy,https://blog.cloudflare.com/vole-mole/,This means that a quantum attacker will be able to forge tokens at will and use them to bypass whatever security mechanism the site operator wants to implement (such as rate...,"The highest priorities for the transition to post-quantum cryptography are the basic building blocks of authenticated key-agreement protocols such as TLS. Without these building blocks in place, secure communication on the Internet will not be possible once cryptographically relevant quantum computers come online. However, today we rely on quantum-vulnerable cryptography for much more than TLS.
+4a158945977f,4a158945977f,2026-11-06 14:00 UTC,General Security News,Microsoft Security,Cloudflare Security,Other/General,Article,The post-quantum future of web privacy,https://blog.cloudflare.com/vole-mole/,This means that a quantum attacker will be able to forge tokens at will and use them to bypass whatever security mechanism the site operator wants to implement (such as rate...,"The highest priorities for the transition to post-quantum cryptography are the basic building blocks of authenticated key-agreement protocols such as TLS. Without these building blocks in place, secure communication on the Internet will not be possible once cryptographically relevant quantum computers come online. However, today we rely on quantum-vulnerable cryptography for much more than TLS.
 
 Privacy Pass is a protocol used by site operators like Cloudflare to help protect applications from abuse. One way we do this is by rate limiting individual clients so that no one client consumes too many of the site's resources. Normally this involves some combination of friction or loss of privacy for users: CAPTCHAs or other challenges to moderate traffic, along with accounts and fingerprinting to identify traffic.Privacy Pass was designed to avoid this tradeoff between friction and privacy. The basic idea is that a client gets issued a number of tokens, which they can redeem in exchange for access to the site. Crucially, each token is unlinkable to the client it was issued to, ensuring the client can use the site as they always had without sacrificing privacy.
 

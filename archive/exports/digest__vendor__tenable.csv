@@ -1,4 +1,331 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+c164d05f679d,c164d05f679d,2026-12-03 09:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management,Article,A costly disconnect between marketed vulnerability disclosures and practical reality,https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality,The disclosures typically follow a pattern of explaining the criticality of the vulnerability (such as an unauthenticated remote code execution (RCE) vulnerability) that...,"AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation decisions.
+
+Key takeaways
+
+Headline attention isn’t a measure of exploitability. The recent 2Shell disclosures (PHP, Brotli, nginx, Ruby) were marketed as the next Log4Shell, but they’re largely standard memory corruption bugs that are far harder to reliably exploit than the announcements suggest.
+
+Hype carries real costs. Constant patch-yesterday cycles burn out security, IT, and development teams, forcing rushed triage and fix-or-accept-risk decisions. Meanwhile, less-publicized CVEs with real exploitation get lost in the noise.
+
+Disclosers should show their work. Vendors and researchers should explain how they demonstrated exploitation (a controlled lab or a realistic environment?), how reusable the exploit is, and what complexities affect memory safety bugs.
+
+Triage on exploitation signals. Beyond CVSS, look at CISA KEV status, whether a reliable public exploit exists, how exposed the deployment is, and what the vulnerable component does.
+
+Over the past month, there has been a seemingly endless wave of new 2Shell vulnerability disclosures: PHP, Brotli, nginx, Ruby, and more.
+
+The disclosures typically follow a pattern of explaining the criticality of the vulnerability (such as an unauthenticated remote code execution (RCE) vulnerability) that extensive agentic research discovered, and a tease of “and our models were able to demonstrate exploitation.”
+
+This message then drives exceptional efforts across organizations seeking to remediate every discoverable instance before the inevitable attack occurs.
+
+The reality is that, while the severity and ability to generate a proof of concept (PoC) were genuine, these were, by and large, fairly standard memory corruption vulnerabilities that had great marketing behind them. In practice, they were far more complex to exploit than any of the disclosures indicated.
+
+The reality behind the vulnerability disclosure headlines
+
+Vulnerability disclosure headlines frequently exaggerate immediate organizational risk by focusing on worst-case theoretical severity rather than real-world exploitability. These are legitimately bad vulnerabilities, and organizations should always take the potential for unauthenticated RCE seriously, particularly when it exists in core components of the services that make up our modern tech stack. However, most of these disclosures ignore the practical realities.
+
+First, these are not the first unauthenticated RCE vulnerabilities disclosed in any of these products, and they likely won’t be the last.
+
+Based on my research, there have been several hundred unauthenticated RCE vulnerabilities disclosed across PHP, Ruby, Node.JS, Java, and nginx. I intentionally focused on this set of products because they were the ones subject to the recent 2Shell disclosures, with some of the framing focused on the fact that these were unauthenticated RCE vulnerabilities.
+
+Of those, only a small number are listed in the CISA Known Exploited Vulnerabilities (KEV) catalog:
+
+Historical unauthenticated RCE vulnerabilities in target set
+
+Product
+
+Historical unauthenticated RCEs
+
+PHP
+
+95
+
+Java
+
+27
+
+nginx
+
+19
+
+Ruby
+
+2
+
+Node.JS
+
+1
+
+Brotli
+
+1
+
+KEVs in target set
+
+CVE
+
+Product
+
+CVSS3
+
+KEV added
+
+CVE-2012-1823
+
+PHP
+
+9.8
+
+2022-03-26
+
+CVE-2019-11043
+
+PHP
+
+9.8
+
+2022-03-26
+
+CVE-2024-4577
+
+PHP
+
+9.8
+
+2024-06-13
+
+CVE-2026-109618
+
+PHP
+
+9.8
+
+2026-10-26
+
+CVE-2026-109619
+
+PHP
+
+8.1
+
+2026-10-26
+
+CVE-2026-111497
+
+Brotli
+
+9.8
+
+2026-10-28
+
+CVE-2026-97229
+
+Ruby (GitLab)
+
+10.0
+
+2026-10-29
+
+Three of the seven above are the 2Shell CVEs themselves, added within days to weeks of disclosure. KEV listing confirms that exploitation has occurred, not how reliable or widespread it is. Of note, the heaviest evidence of exploitation for the PHP2shell CVEs was focused on Palo Alto devices where there was an elevated risk created by a chaining of these CVEs and a local privilege escalation. By contrast, the earlier entries were largely disclosed and patched without all of the fanfare around them.
+
+In practice, there are a number of factors that significantly complicate exploitation and reduce the value of these CVEs for an attacker. All of these are memory safety bugs, which are typically complex and unpredictable to exploit. Payloads need to be tailored to specific versions of the affected applications and environmental considerations, which can lead to crashes of the target systems and triggering of monitoring systems.
+
+Public reporting indicates that working PHP2Shell exploits often had to be adapted to the specific PHP version, and the first confirmed RCE came from a deliberately favorable single-worker mod_php honeypot.
+
+The more significant pivot came when attackers found a reliable chain on Palo Alto devices that allowed them to gain initial access followed by a secondary local privilege escalation that gave them root on these devices.
+
+Compounding that is the fact that most of these are programming languages or libraries that are used to build applications. Not only is the runtime version a factor, but how it is used by the application that was built will have implications on the success of the exploit.
+
+Finally, and thankfully, it is generally best practice that web services running these components run as a low or no privileged user and many organizations deploy this way. That means that even if an attacker does identify a payload that will work, they will typically land as a low-privilege service account. That limits direct host takeover, but the process can still reach application secrets, database credentials, and source code.
+
+Bottom line: these are important CVEs to discover and remediate, but the announcements tend to sensationalize the agentic vulnerability discovery and the potential for exploitation by AI, all while failing to mention the real-world likelihood of these CVEs being used in an attack.
+
+Why vulnerability disclosure hype overwhelms security and patching teams
+
+Although we are truly seeing a massive acceleration of vulnerability discovery, including in codebases that have likely had thousands of eyes on them, the danger is that the massive hype around CVEs only leads to burnout for the security, IT, and development teams responsible for patching.
+
+Every time the news cycle ramps up about a novel CVE, security teams are forced to both rapidly understand and triage the environment they are responsible for, all while fielding endless questions about the organization’s exposure and their plan to address it.
+
+At the same time, the patching teams, those who have to do the actual work of remediation, have to make fast decisions about fix, mitigate, accept risk, or decommission. Some of these decisions are complex business decisions. Often, applying a patch could have negative consequences, but not applying the patch could lead to a breach.
+
+These teams might not understand things like CVSS, exploitability of a CVE, and other context that could make for smarter decisions. They end up operating simply on what they are hearing, which is that the world is burning and they need to patch yesterday.
+
+Agentic tools can help, but that assumes a tool with a prompt and harness designed to ground answers in practical, risk-driven realities, versus one that just tells you the world is burning because that’s what everyone else is saying.
+
+Behind this noise is all of the other CVEs disclosed in the same time period, some of which are seeing real-world exploitation and have a much higher likelihood of ongoing attacks. In the month after the PHP2Shell disclosure, 16 newly disclosed CVEs were added to the CISA KEV, many of which drew far less attention than the 2Shell CVEs.
+
+CVE
+
+CVSS3
+
+VPR
+
+Product
+
+CVE-2026-114625
+
+9.9
+
+9.0
+
+Arista VeloCloud Orchestrator
+
+CVE-2026-76418
+
+8.6
+
+7.3
+
+Cisco Secure Firewall (FTD)
+
+CVE-2026-119977
+
+8.1
+
+9.2
+
+WordPress
+
+CVE-2026-116606
+
+9.8
+
+9.4
+
+Barracuda ESG (no CPE binding)
+
+CVE-2026-111560
+
+7.2
+
+9.2
+
+Barracuda WAF
+
+CVE-2026-118527
+
+4.3
+
+5.5
+
+Ivanti Connect Secure
+
+CVE-2026-115731
+
+9.9
+
+9.3
+
+Puppet / Puppet Server
+
+CVE-2026-102895
+
+9.8
+
+8.9
+
+GPUStack
+
+CVE-2026-123158
+
+8.1
+
+9.4
+
+OpenSSH (musl, no PAM)
+
+CVE-2026-116779
+
+9.8
+
+7.9
+
+FreeSWITCH
+
+CVE-2026-19868
+
+7.5
+
+7.9
+
+SonicWall SonicOS
+
+CVE-2026-123218
+
+9.8
+
+8.9
+
+IBM Aspera Faspex
+
+CVE-2026-114713
+
+7.7
+
+7.3
+
+UnrealIRCd
+
+CVE-2026-125350
+
+8.8
+
+9.2
+
+Google Chrome
+
+CVE-2026-124194
+
+6.5
+
+7.5
+
+Microsoft Outlook / 365
+
+CVE-2026-123039
+
+7.8
+
+9.4
+
+Check Point Gaia OS
+
+These were critical emerging vulnerabilities with active exploitation, many of which merited a similar degree of attention and rapid response. Tenable’s Vulnerability Priority Rating (VPR), which factors in exploitation, scored 15 of these 16 at 7.3 or higher, while CVSS alone would have rated two of them below 7.0 (Ivanti Connect Secure at 4.3 and Microsoft Outlook at 6.5). For a security and patching team, it would be easy to lose these CVEs amidst the noise of the well-marketed 2shell CVEs.
+
+What vulnerability disclosures should include to reflect real-world risk
+
+To better arm defenders, vulnerability disclosures should not only talk about the potential for exploitation; they should clearly document the practical realities and scenarios that may mitigate exploitation. This is not a new problem. After Heartbleed, we saw the first real wave of named vulnerabilities: CVEs that were disclosed, then given a cool (and often far more original) sounding name and an extensive writeup documenting how dangerous they were and the importance of patching. Some of these were complete nonsense and significantly less dangerous than these 2Shell CVEs.
+
+Vulnerability research and disclosure is a vital part of this industry. We do vulnerability research at Tenable and have disclosed hundreds of CVEs over the years, many of which were code execution vulnerabilities in major applications.
+
+But vendors and researchers are now in a race to find the next great vulnerability. AI is forcing faster disclosures and more aggressive decisions because a single CVE is often found by four or five different researchers at once. This leads to more fanfare around potentially high-profile CVEs, partly to justify the significant spend in discovery.
+
+As an industry, we should not stop doing this research, but let’s make sure that our disclosures don’t hide the practical realities of a vulnerability and give practitioners all of the data they need to quickly make smart choices.
+
+Disclose the complexities of memory safety bugs and the scenarios that will make exploitation more or less likely. If your agentic harness was able to prove exploitation, provide at least some context on how that was set up: Was it a lab system that was highly controlled, or a system that reflects real-world environmental complexities? Could threat actors easily exploit it or re-use it for other targets?
+
+How defenders can cut through the noise and develop repeatable patterns
+
+Even if we don’t see a shift in tone in vulnerability disclosures, defenders have powerful tools to help them cut through that noise and create repeatable responses that ensure an efficient, well-managed response. None of this will stop patching teams from needing to patch, but it can help us all act efficiently without an endless panic cycle. Beyond CVSS, triage can lean on four practical signals:
+
+Whether the CVE is in the CISA KEV
+
+Whether a reliable public exploit exists
+
+How exposed the affected deployment is
+
+What the vulnerable component does
+
+Those signals may shift as AI lowers the cost of building exploits, which is one more reason disclosures should say how they demonstrated exploitation. Further, defenders can take a number of pre-emptive actions as soon as they are aware of an emerging threat, actions that will often buy them even more time by increasing the complexity of exploitation.
+
+For vulnerabilities in web applications, a first immediate step would be implementing WAF rules; exploits tend to follow similar patterns for a given CVE, even if the payload itself has to be adjusted, which means that a strong WAF rule significantly reduces the likelihood of successful exploitation.
+
+Next, software inventories, such as what we have in Tenable Vulnerability Management and Tenable ASM, can help rapidly identify the affected assets and which ones have direct network exposure, which is a critical step in prioritizing remediation.
+
+Finally, network segmentation techniques and leveraging EDR tools provide further guardrails so that even if an attacker does achieve a successful initial exploit, they will have a difficult time pivoting off of that asset further into the environment.
+
+By leveraging these tools, we can turn the constant stream of novel vulnerabilities into a predictable process focused on minimizing the risk of successful exploitation as opposed to trying to immediately patch everything.
+
+Get more insights from the Tenable Research team based on their work exploiting php2shell."
 5fe516669a5e,5fe516669a5e,2026-12-01 09:00 UTC,General Security News,Tenable,Tenable Blog,AI Security; Threat and Exposure Management,Article,How to turn legacy remediation playbooks into AI agents and share them with everyone,https://www.tenable.com/blog/share-agentic-ai-skills-remediation-cyberagents-exchange,"Writing, reviewing, and shipping fixes is only one of engineering’s many responsibilities","Most remediation knowledge remains locked in dusty playbooks. At Tenable, we believe in democratizing exposure fixes by transforming them into agentic AI skills, MCPs, and AI playbooks, and sharing them publicly via the CyberAgents Exchange. Learn how you can contribute to, and benefit from, this effort.
 
 Key takeaways
@@ -9636,117 +9963,6 @@ Medium
 4.9 / 4.6
 
 CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C"
-a01e9bbcdf20,a01e9bbcdf20,2026-11-16 08:30 UTC,General Security News,Tenable,Tenable Blog,AI Security; Vulnerability Management,Article,Tenable One Adversary View brings Claude Mythos’ adversarial reasoning to your environment,https://www.tenable.com/blog/tenable-one-adversary-view-claude-mythos-break-attack-paths,Adversary View is a capability within Tenable One that analyzes existing scan data to identify viable vulnerability chains and the specific routes an attacker could take through...,"Tenable One Adversary View is now generally available. Powered by Claude Mythos, it reads your scan data like an attacker would and tells you what to fix first.
-
-Key takeaways
-
-Adversary View is generally available. Tenable One customers with Tenable Hexa AI can run it today, with nothing new to deploy.
-
-Tenable Hexa AI applies Claude Mythos’ adversarial reasoning to data you already collect. It works across the findings from your existing scans and plugins to find vulnerability chains and attack-path choke points.
-
-Break more attack paths with fewer fixes. Adversary View ranks every fix by how many attack paths it stops, so your team can prioritize actions that cut off the most attacker progress.
-
-Virtually every security team works from the same question: What can we fix next to reduce the most risk? Tenable One is designed to answer this question every day with attack path analysis, which uses rule-based logic to continuously map how attackers could reach your critical assets.
-
-Tenable One Adversary View, now live for all Tenable Hexa AI users, adds a deeper, point-in-time check on top of it. Tenable Hexa AI uses Claude’s Mythos-class model to reason like an adversary across your existing scan data, working through how findings combine instead of matching them to predefined rules. Then it points you to the fixes that cut off the most routes.
-
-When Tenable previewed Adversary View in September, we promised a way to see your environment the way an attacker does. If you’re a Tenable One customer with Tenable Hexa AI, you can run it today.
-
-Vulnerability management programs must adapt to AI-accelerated discovery
-
-AI is reshaping vulnerability management by accelerating vulnerability discovery and the creation of working exploits.
-
-For security teams, every new CVE makes it harder to answer the question: “What do we fix next?” These teams still need to understand whether a new CVE applies to their environment, whether they can validate it, and whether anyone is exploiting it. Only then can they start to prioritize it against the thousands of other vulnerabilities across their environment.
-
-But an attacker doesn’t start with a CVSS-sorted spreadsheet of your vulnerabilities. Attackers read the environment to determine which hosts talk to each other, what services are exposed, and which accounts are reachable. Then they reason about how to get from an entry point to a valuable asset.
-
-Severity-based prioritization doesn’t operate that way. A netstat entry, a mapped network drive, or a line buried in plugin output may not be a critical finding on its own, but together they can form a dangerous attack path.
-
-Spotting those combinations across every vulnerability, at this volume, is more than any team can do by hand. Keeping up requires automated attack path analysis, assisted by frontier AI, for prioritization and remediation.
-
-What Adversary View does
-
-Adversary View, accessible in Tenable Hexa AI, looks at your assets from an attacker’s viewpoint. Point Adversary View at a set of assets you already scan and ask how an attacker could move through them.
-
-Tenable Hexa AI uses Claude Mythos to apply adversarial reasoning, building an on-demand graph of your environment from your existing vulnerability scan data, with no new sensors or agents needed, and returns:
-
-Ranked vulnerability chains, with each hop backed by scan evidence
-
-Choke points, and a prioritized list of what to fix, ordered by how many paths each fix closes rather than by severity alone
-
-Remediation and reporting includes patches and configuration changes for each route, plus a Jira ticket, remediation dashboard, or shareable PDF report
-
-Attack path analysis and Adversary View cover different jobs. Attack path analysis watches your environment continuously and flags paths based on pre-defined rules as they form.
-
-Adversary View is the on-demand deep read: Scope it to a business unit or a tag, and Tenable Hexa AI reasons through that slice of your environment the way an attacker would.
-
-Adversary View in action
-
-We ran Adversary View across a production environment of hosts, and it found and prioritized numerous paths to a crown-jewel asset. The top-ranked path starts at an internet-facing host, moves through a workstation and a domain controller, and ends at a Windows Server 2016 box still vulnerable to EternalBlue, the exploit behind WannaCry.
-
-Adversary View also found a short list of fixes that closes nearly all of the paths: patch two servers (a domain controller and a second Windows Server 2022 box) and you block Server Message Block (SMB) traffic from the internet into the internal network. That one firewall rule closes 32 SMB connections that offer a direct path from the internet into the internal network.
-
-Adversary View is a capability within Tenable One that analyzes existing scan data to identify viable vulnerability chains and the specific routes an attacker could take through connected assets. It is accessed through Tenable Hexa AI and operates as a point-in-time inspection. To begin, the user opens Tenable Hexa AI and selects the Adversary View card. This triggers the agent to analyze scan data and construct a graph of asset connections. The scope can be set to all assets or narrowed to specific tags, IP ranges, or business units. Once submitted, Tenable Hexa AI offers to tag the scoped asset group for future reference. After confirming your scoped assets, Adversary View deterministically builds a map and applies reasoning to discover vulnerability chains without relying on predefined rules. The model interrogates the asset graph step-by-step to identify paths an attacker could traverse. The output includes an executive summary that identifies structural chokepoints and the fixes that are aimed at reducing the most risk. In the example shown, Tenable Hexa AI identified and ranked seven viable attack routes reaching crown-jewel assets. The top-ranked route traces an attacker’s movement from an internet-facing workstation to an EternalBlue-vulnerable server. Each step in a route is backed by actual scan output, including active network connections (NETSTAT_CONN) and specific CVEs, grounding findings in real data. A “What to Fix” section provides tailored remediation recommendations for each route, specifying control changes that disrupt the attacker path across multiple hops. Users can interact with Tenable Hexa AI through follow-up prompts to prioritize fixes and assess risk reduction before applying patches. Tenable Hexa AI is designed to surface the top highest-leverage actions that eliminate maximum exposure. From the conversation, users can create a Jira ticket or Exposure Response initiative directly, with Tenable Hexa AI collecting the technical details needed and allowing the user to define scope before pushing findings into the IT Service Management (ITSM) console.
-
-How to run Adversary View in your environment
-
-Here’s how to run the same analysis on your own assets.
-
-Start a conversation. Open Tenable Hexa AI and click the “Adversary View” tile, or ask for an Adversary View in your own words.
-
-Set your scope. The demo uses the “All Assets” option. In your own environment, you can target tags, IP ranges, operating systems, or a business unit. Tenable Hexa AI offers to tag the scoped assets so you can rerun the same analysis later.
-
-Confirm and let it run. Click “Confirm”. Tenable Hexa AI builds a map of how your scoped assets connect, then uses Claude Mythos to reason across that map and the raw scan evidence behind it. The analysis takes several minutes and keeps running in the background if you leave the panel.
-
-Read the summary. Results open with an executive summary that includes the top vulnerability chains in your environment and the fixes designed to stop them.
-
-Inspect a route. Each ranked route shows its hops on a graph, with the scan evidence behind every hop, from SMB sessions and netstat connections to specific CVEs.
-
-Find the fixes that matter most. Each route lists patches and configuration changes that help to stop attacks. Ask Tenable Hexa AI follow-up questions to see which fixes close the most routes at once.
-
-Turn it into tracked work. Ask Tenable Hexa AI to open a Jira ticket or track your remediation efforts by creating a dashboard. It gathers the technical details, then pushes them into your IT Service Management (ITSM) console.
-
-Generate a report. Have Tenable Hexa AI generate a PDF and download it straight from the chat. The report summarizes all findings and top actions so you can share results across teams.
-
-Prompts to try
-
-Show me an adversary view for assets tagged “production”.
-
-Show me the shortest path from any public entry point to a Critical ACR asset.
-
-Show me the top 3 choke points and explain why each ranks where it does.
-
-If I could only patch 5 assets this sprint, which ones should I pick to close the most vulnerability chains?
-
-Prompts to follow up with
-
-Create JIRA tickets with the top fix and assign them to respective owners.
-
-Ensure MacOS assets are in the appropriate Smart Group to ensure remediation of [CHOKE POINT] in the next patching window.
-
-Create a downloadable PDF for all discovered vulnerability chains.
-
-How to get started with Adversary View
-
-Before your first run, check that you have:
-
-A Tenable One Foundation or Tenable One Advanced license
-
-“Frontier AI Model Access” turned on in Tenable Hexa AI’s settings by your admin
-
-A role with access: Adversary View is on by default for administrators and scan managers, and custom roles need the right permissions
-
-Scans covering your target assets with the options “Override normal verbosity” enabled and “Report as much information as possible” selected
-
-Get more details about Adversary View
-
-Ready to see which of your vulnerabilities an attacker could chain together, and which fixes stop them?
-
-Read the documentation
-
-Existing customers: Open Tenable Hexa AI in Tenable One and click the Adversary View tile.
-
-New to Tenable One? Request a demo."
 eb2a34ee4994,eb2a34ee4994,2026-11-10 14:01 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Microsoft’s November 2026 Patch Tuesday addresses 1093 CVEs (CVE-2026-124194),https://www.tenable.com/blog/microsoft-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194,"<ol data-sanitized-class=""blog-severity-badges""><li data-list-item-id=""e63238f20bb19407a7605a3537e91b6b3"" data-sanitized-class=""blog-severity-badges critical""><span data-sanitized-class=""number"">63</span>Critical</li><li data-list-item-id=""e6947860280ec1e21e0e1ff92ebf6cfc4"" data-sanitized-class=""blo","63Critical
 
 1029Important

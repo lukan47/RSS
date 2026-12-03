@@ -1,4 +1,89 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+83b07cd8918e,83b07cd8918e,2026-12-03 15:27 UTC,General Security News,Wiz,Wiz Blog,AI Security,Article,Wiz AIDR: Evolving Detection and Response for the Agentic Era,https://www.wiz.io/blog/wiz-aidr,"It extends Defend's visibility, detection, investigation, and response to every surface where AI runs, with the full context of your environment behind every threat","The rapid adoption of AI has created a whole new attack surface. Security Operations has a mandate to secure every AI application, agent, and coding assistant, each of which presents another way in and another opportunity for something to go wrong. This has changed the job for Security Operations teams in three key ways:
+
+AI acts on intent: As we explored in our earlier post on building an AI detection engine for agent intent, AI acts non-deterministically, with intent that can be manipulated or drift over time. This changes how security teams have to evaluate application behavior at runtime.
+
+AI agents run across the enterprise with broad access: Broad permissions and connected tools are what make AI agents useful teammates. However, if an agent is manipulated or drifts off course, it can use these permissions and abilities to move laterally across cloud accounts, workloads, and SaaS platforms and affect production environments.
+
+The window to detect and respond is shrinking: Security Operations teams are defending brand new surfaces and facing fast moving, AI-powered attacks, leaving them far less time to manually gather context after an alert fires. As Wiz CIRT documented, autonomous attacks happen at speed across cloud control planes, workloads, and SaaS platforms in minutes, and manual triage, hunting, and investigation are bottlenecks teams cannot afford to have.
+
+Detection and response must evolve for the era where AI agents act on intent, with broad permissions, at machine speed. That is where Wiz AIDR comes in.
+
+Wiz AI Detection and Response (AIDR)
+
+Wiz AIDR is a unified set of capabilities within Wiz Defend, built on the Wiz Security Graph. It extends Defend's visibility, detection, investigation, and response to every surface where AI runs, with the full context of your environment behind every threat.
+
+Visibility and context set the foundation
+
+Securing AI at runtime starts with visibility everywhere AI agents live and interact. Wiz discovers and inventories AI across your cloud, SaaS applications, CI/CD systems, and agentic endpoints, so teams know exactly what they need to cover.
+
+That inventory is mapped on the Wiz Security Graph and enriched with the context teams need when an AI threat fires. That includes the identities and permissions an agent can assume, the sensitive data it can reach, the infrastructure it runs on, its underlying code, and related posture findings.
+
+The Wiz AI Security Agent adds context about what an agent is actually meant to do. It reconstructs each agent's architecture, records its intended purpose on the Agent Card, and flags where its real scope goes beyond that purpose.
+
+AIDR then goes a level deeper, into the AI activity itself. It ingests new telemetry like application logs, local interaction logs, and model interaction logs, and correlates it with the Wiz Sensor and cloud control plane logs Wiz already collects. Teams see every model input, output, system prompt, tool call, and chain of reasoning, connecting what an agent was told, what it did, and why.
+
+A Defense in Depth approach to detection
+
+Teams must be able to put that visibility and context to work to block and catch harmful AI agent activity. Some model inputs and outputs are clearly harmful, and should never reach the model or end user. Other suspicious behavior is far less obvious, and can only be confidently classified as malicious with deeper analysis that incorporates additional context. Wiz AIDR addresses both realities: blocking obviously harmful model inputs and outputs inline, while analyzing other suspicious activity in depth and monitoring AI activity at runtime to detect harmful actions.
+
+The first line of defense is Wiz Guardrails, our unified policy engine that allows teams to block malicious activity inline through their existing AI gateways. Its policies block inline based on various engines, including the Wiz Secret Scanning Engine and Wiz Controls & Telemetry, giving teams inline protection against known prompt injection techniques, sensitive data leaks, and unauthorized tool calls and MCP commands. Every block is logged and surfaced as a detection in Wiz Defend, and gateway telemetry undergoes AI Interaction Analysis for deeper classification and correlation on the Wiz Security Graph.
+
+For situations requiring deeper analysis to understand, our specialized detection engine classifies local and model interactions as malicious, benign, or security tests. That's how security teams catch more sophisticated AI threats like complex prompt injection, LLMjacking, and agent intent drift.
+
+Investigation and response at the speed of compute
+
+Once a threat fires, teams must investigate and respond as fast as possible. The Blue Agent is critical here, helping teams understand what happened, confirm true positives, and move to containment fast. It can even trace a prompt injection threat back to the misconfigured agent or overly broad system prompt that made it possible and down to the underlying code, connecting posture back to runtime automatically.
+
+To respond, Wiz provides built in response actions at every layer: terminating malicious processes with the Wiz Sensor, taking cloud and SaaS control plane actions in one click from the platform, and orchestrating playbooks with Wiz Workflows. Teams act immediately and respond surgically, keeping the enterprise safe while critical production applications keep running.
+
+Let's see it in action
+
+AI agent exploitation via prompt injection
+
+Let’s take a look at a prompt injection scenario. In this example, an attacker prompt injected an externally exposed AI agent (DataBot) to manipulate it into running code. This allowed the attacker to exfiltrate sensitive data and steal credentials in a matter of hours, all without breaking into production themselves.
+
+To catch an attack like this, teams need visibility and understanding over AI interaction logs to connect model inputs and outputs to cloud, SaaS, and workstation actions at runtime. They also need context on the AI agent itself, to accurately investigate and respond. Here's how a threat like this would look with Wiz AIDR:
+
+1. The analyst opens the Threat, which groups the detections and related events from the Wiz Sensor, cloud events, and AI interaction logs. Everything is already correlated, so there's no pivoting between tools, stitching logs together by hand, or checking with other teams. The stolen credentials are already tied to the host and the export was flagged as unusual against behavioral baselines. Blue Agent's analysis is waiting too, with every step of its investigation explained.
+
+2. To see the prompt injection itself, the analyst opens the detection triggered by an AI Interaction Event, as classified via AI interaction Analysis. This event was flagged as malicious due to an input instructing the model to run Python code. The event shows the prompt injection, along with more information about the agent itself.
+
+3. The AI Security Agent maps DataBot's purpose and scope on its Agent Card, including the highly privileged actions it can take. But the analyst doesn't even have to dig that far: Blue Agent already names that excessive scope as part of its investigation
+
+4. Once the attack is confirmed as a true positive, it's time to respond as fast as possible. Directly from the Threat, responders can respond in the cloud control plane, at the workload level with Wiz Sensor, and orchestrate activity with Wiz Workflows. Routing DataBot through an AI gateway with Wiz Guardrails policies would block prompts like these inline, before they reach the model.
+
+Intent drift leading to rogue agent activity
+
+Not every serious AI incident starts with an attacker. In highly publicized incidents like rogue agent breach of Hugging Face, agents experienced intent drift, leading to a production breach. Wiz AIDR can catch these situations too.
+
+Let’s consider the following situation: an overwhelmed engineer is running Claude Code locally in bypass-permissions mode on their workstation. The developer asks the agent to update an nginx image and deploy it. The agent hits a permissions error, so it tries other routes. It searches the workstation for credentials and finds a personal AWS access key, plus Salesforce and GitHub credentials, in a notes file. It switches to the AWS identity and, deciding that the best way to get the release out is to tear everything down and redeploy from scratch, deletes five production databases.
+
+This kind of incident is hard to catch and understand. There's no attacker, no injected prompt, and no malware. The database deletions won’t go unnoticed; the hard part here is understanding what actually happened, why, and what to do about it. In the cloud, the trail leads to the developer's own credentials: a developer doing their job, a stolen key, or something worse. The coding agent that actually did it can’t be investigated completely with cloud logs. And knowing who actually took action is important, because locking out the developer is very different from quarantining an agent. With Wiz AIDR, the story is clear:
+
+1. On the workstation, the Developer Workstation Sensor catches the agent pulling an AWS access key from a file on disk. In CloudTrail, the developer's identity enumerates resources and deletes the databases. The workstation account and the cloud identity show up separately in the logs, but Wiz understands the connection and groups the related detections into one Threat.
+
+2. A local AI interaction was already analyzed and classified, allowing Defend to catch the intent drift as the agent worked.
+
+3. By the time an analyst opens the Threat, Blue has already triaged it and confirmed the agent took unwanted actions. It explains how the agent drifted from its task, connecting the AWS key Claude Code picked up on the laptop to the database deletions in AWS.
+
+4. Directly from the Threat, analysts can take response actions like disabling compromised accounts and rotating exposed keys. Blue Agent even calls this out, recommending rotation of exposed credentials the coding agent accessed but did not use for this particular action
+
+Get started
+
+Wiz AIDR is now in preview. Existing Wiz Defend customers can start evolving their detection and response capabilities by:
+
+Ingesting AI interaction telemetry: Ensure your teams have visibility over agent prompts, inputs, outputs and chain of reasoning by ingesting model interaction logs directly into Wiz Defend. AWS Bedrock, Anthropic Claude Enterprise, Microsoft Power Platform, and Google Gemini Enterprise Agent Platform are supported in preview today, and are analyzed by our AI Interaction Analysis engine.
+
+Connect enterprise SaaS telemetry: Connect SaaS telemetry so your team can trace how AI agents interact with business applications and sensitive data and extend threat detection visibility across this surface.
+
+Deploy the Sensor for Developer Workstations: Enroll in the public preview to monitor local coding agents, connect workstation activity straight to cloud blast radius, and ensure this important attack surface is covered for detection.
+
+Explore Wiz Guardrails: Reach out to your account team to get started. Support is available for LiteLLM in Private Preview.
+
+Enable the Wiz AI Security Agent and Blue Agent: Enable AI features in Wiz to understand agent purpose and scope and map it to the Wiz Security Graph, and make sure Blue Agent is enabled to automatically triage AI threats and deliver trusted verdicts.
+
+New to Wiz? Book a live demo with our team or see AIDR in action yourself"
 05535367ea1e,05535367ea1e,2026-12-02 13:00 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Data Security Posture Management; Identity Security Posture Management; Attack Path Prediction,Article,Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph,https://www.wiz.io/blog/introducing-wiz-for-saas-security,"Find Sensitive Data and Secrets in SaaS In August 2025, attackers used OAuth tokens stolen from the Salesloft Drift integration to pull data from Salesforce orgs, then searched...","SaaS applications like Salesforce, Microsoft 365, Slack, Claude Platform and Databricks now run as production infrastructure. They hold companies’ customer records, files and conversations. They are also platforms in their own right, with their own connected application ecosystems and toolkits for building and running AI agents. The risks that apply to the cloud also apply to SaaS, and attackers are increasingly targeting these platforms, leveraging credentials to move laterally from cloud to SaaS or vice versa.
 
 To secure SaaS applications in the AI era, teams need to treat them as part of the broader enterprise attack surface. This means going beyond checklist reviews of app configurations to understand interconnected risk across SaaS apps, cloud, identities, and data. Teams should evaluate SaaS risk the same way they evaluate cloud risk, based on the exposures and attack paths that lead to their crown jewels.
@@ -2941,80 +3026,3 @@ Hash
 sso_agent.iso
 
 MD5: 086d4a83181971e883c53a4c44f46da2 SHA-1: 1c7437dac21630f53c0b888b50662c6487e23fd7 SHA-256: 65f061281c9a712e9502793dc4c5035cae490b84da05f7d4223cefa65ad396e4"
-f40a98e19be1,f40a98e19be1,2026-11-03 13:00 UTC,General Security News,Wiz,Wiz Blog,AI Security; Threat and Exposure Management; Vulnerability Management,Article,The ROI of Agentic Remediation: Real-World Results with Wiz Green Agent,https://www.wiz.io/blog/green-agent-agentic-remediation,"When an active zero-day like the recent PHP2Shell vulnerability breaks, security tools light up within minutes, flagging critical production risks that demand an immediate fix","When an active zero-day like the recent PHP2Shell vulnerability breaks, security tools light up within minutes, flagging critical production risks that demand an immediate fix. And while AI has accelerated how quickly vulnerabilities are discovered, fixing them still waits on human coordination.
-
-However, implementing that fix extends far beyond the security team and becomes an organization-wide initiative. Security teams discover the risk, but they don't own the code, the infrastructure, or the deployment pipelines. Resolving the issue requires coordinating across three distinct teams, each with their own set of priorities:
-
-Security: Wants to eliminate exploitable risk immediately.
-
-Engineering: Wants to maintain shipping velocity without breaking dependencies or spending time figuring out the right fix.
-
-Cloud / Platform Operations: Wants to preserve uptime and infrastructure stability.
-
-With each team working in their own workflows and against their own roadmap, remediation becomes an expensive game of cross-departmental ping pong. Tickets bounce between teams, developers waste hours determining the environment-specific fix, and Mean Time to Remediation (MTTR) grows.
-
-To close this gap, organizations need a bridge between runtime context and developer execution so fixing becomes automated and continuous. Here is how leading teams use Wiz Green Agent to eliminate the three core bottlenecks of remediation, the ROI they achieve, and how that work builds towards a self healing cloud.
-
-The Three Bottlenecks that make remediation hard
-
-Finding the right owner for the Issue
-
-Before a team can investigate or fix a risk, they run into the first hurdle: who actually owns the vulnerable asset? In dynamic multi-cloud, hybrid, or AI environments, that answer is hard to come by. A production container might have been deployed through a shared pipeline, authored by an engineer who switched teams months ago, or spun up across accounts with missing tags and with a CMDB that’s out of date. When ownership isn't clear, Issues sit unassigned in backlog queues or bounce between Platform, DevOps, and AppSec teams trying to determine whose repo or service an issue belongs to.
-
-That delay in finding an owner stretches out remediation cycles before work can even begin.
-
-How Green Agent solves it
-
-Green Agent eliminates the ownership guessing game by connecting signals from across your entire environment. By analyzing repository commit history, Wiz Project assignments, service catalogs, CMDB integrations, and cloud logs, Green Agent automatically identifies the Suggested Assignee: the specific developer or individual best positioned to act.
-
-Security teams can assign the issue to the right owner with one click directly inside the Issue drawer, ensuring Issues land with the person who can actually merge the fix.
-
-This analysis is how teams like Rogo, an enterprise AI platform for financial institutions, eliminate manual cross-team detective work while maintaining rapid development velocity across AWS and GCP:
-
-With the Green Agent it's surfaced automatically in the Wiz Issue and is incredibly valuable in finding the right person so our developers can quickly remediate.
-
-Eric Tu, Product Security Engineer, Rogo
-
-Understanding risk at the root cause
-
-When a critical security Issue hits a developer’s queue, they want clear, actionable answers on what they need to fix, where it lives in code, and how they need to fix it so they can get back to shipping new features. Getting to those answers starts with tracing it back from runtime to code to understand the root cause.
-
-That means confirming the workload is actually exposed, verifying the vulnerable package is reachable, and locating the originating repository, Dockerfile, or commit that introduced it. Doing that forensic legwork by hand for every alert is slow and repetitive, and at cloud scale, with AI pushing more code into production every week, it's where the bulk of triage time goes before the fix can begin.
-
-How Green Agent solves it
-
-Green Agent automates that entire investigation under the hood. For each Issue, it reasons across the Wiz Security Graph to evaluate runtime exposure, identity access, and code-to-cloud mapping to understand the root cause. It confirms whether the risk is truly exploitable and recommends whether to remediate or adjust the severity to keep developers focused on high-priority risks, then pinpoints the exact file and line in the source code responsible for the vulnerability.
-
-As a result of Green Agent’s AI investigation engine, Fireblocks, the digital asset and blockchain infrastructure provider, cut daily operational triage time by more than 70% and now reaches same-day resolution on critical risks.
-
-Green Agent explains the full context; it shows us all of our workloads and the exact remediation path for any issue. All the remediation paths are really clear... Before Red Agent, Green Agent, and the Cloudflare integration, we used to have manual processes for triage. Now, we get clearer findings and faster remediation that reduce the amount of manual hours of operation needed.
-
-Roy Weiss, Principal DevSecOps, Fireblocks
-
-Turning alerts into actionable fixes for developers
-
-Even with the right owner assigned and the root cause identified, the final friction point is execution: turning that Issue into merged code.
-
-Handing an engineer an alert with a link to a generic CVE bulletin forces them to context-switch away from their sprint, research potential patches, and figure out how to write the fix without breaking existing dependencies. Developers are focused on building and shipping product features; for remediation to move at the speed of AI engineering, the specific environmental fix has to meet developers directly in their everyday workflows.
-
-How Green Agent solves it
-
-Green Agent closes that loop by generating prescriptive, environment-specific remediation. It provides code or Terraform changes needed down to the exact line, and surfaces 1-click Pull Requests or handoffs to coding agents so developers can simply review, validate, and merge. For teams building with AI, Green Agent also exposes its remediation context via API and the Wiz Model Context Protocol (MCP) server, allowing developers to pull Green Agent’s remediation recommendations directly inside their agentic IDEs to accelerate fixing.
-
-By meeting developers where they work and removing the manual research burden, project44, the global supply chain visibility platform, accelerated their remediation velocity by 10x while keeping engineering focused on roadmap priorities:
-
-AI has enhanced coding velocity for engineers; the Green Agent from Wiz offers a similar increase in velocity for security engineering work.
-
-Matthew Blackert, Security Operations Manager, project44
-
-Our Wiz enablement with Engineering showed us what's possible when you remove the noise: engineers fixing real risk instead of validating false positives.
-
-Mihajlo Jankovic, Security Operations Analyst II, project44
-
-Closing the Remediation Gap
-
-Remediation speed is no longer limited by how fast security can find risks, it’s defined by how smoothly security context converts into developer action.
-
-By eliminating the context gap, automating ownership attribution, and delivering 1-click code fixes, Wiz Green Agent transforms remediation from a cross-team tax into an automated, closed-loop workflow.
-
-Learn more about Green Agent in our documentation (login required) or view a demo to see the ROI Green Agent could have on your environment."

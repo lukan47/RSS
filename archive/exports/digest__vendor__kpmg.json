@@ -1,7 +1,7 @@
 {
   "vendor": "KPMG",
-  "generated": "2026-12-03 14:57 PHT",
-  "timestamp": "2026-12-03T07:01:07.478558+00:00",
+  "generated": "2026-12-04 00:29 PHT",
+  "timestamp": "2026-12-03T16:35:20.279480+00:00",
   "article_count": 26,
   "articles": [
     {
@@ -59,7 +59,7 @@
       "date": "2026-11-27T16:29:43+00:00",
       "category": "Product & Roadmap",
       "vendor": "KPMG",
-      "source": "Google News: Accenture",
+      "source": "Google News: KPMG",
       "title": "KPMG rolls out three new AI cybersecurity offerings",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5",
       "context": "",
@@ -85,34 +85,18 @@
       "full_text": ""
     },
     {
-      "id": "d659394cd5a3",
+      "id": "568950efdd90",
       "story": "d659394cd5a3",
       "podcast": false,
-      "date": "2026-11-26T10:25:33+00:00",
+      "date": "2026-11-26T11:25:04+00:00",
       "category": "General Security News",
       "vendor": "KPMG",
       "source": "Google News: KPMG",
       "title": "KPMG taps Anthropic\u2019s Claude Mythos to power cybersecurity services",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcFhNYjB2bmxZTjJ0ckJheEZ6TllUeFhvQ0stQ1g4d3JCTm1TY0c4TzloMjUxbkJ2Q28wY0NwUlhuOUIzVXRKOHFpZVdIVTg4YWx0RE1VYkZHUDJrQl8yU3ZNdWxLR2ZEb2t5YlNaaVZFVW5DU01acDR0blZxWUtmRlhtZ2J1Rnk1ZEpxX2FiN0dMckZ6alNJamE0NDc1a2lMUzc5MTMxS040QTlSMXExem1CeFQxM2NOVFUtbw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRjAyQ3lCM1d6S2pFaFU2TndMeF95a0xtdUM4VC1kMEtxLXl1MHR1azEtekZKREhpOTdmd0p4X2ZOcHppVlFqeUpsWEZKWnBlNW9vQ0hlVGRoR1RwMDNjeVNJdU1KYnFIQVRGc2xqT21XM0FVc3BFMGlpc3VPajV1TDZrdFhFUQ?oc=5",
       "context": "",
       "modules": [
         "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "2ba22e948203",
-      "story": "2ba22e948203",
-      "podcast": false,
-      "date": "2026-11-25T07:46:23+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "KPMG",
-      "source": "Google News: KPMG",
-      "title": "Beyond hacked fridges:",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcXVhZkJsMlM5anh1N25QQ1JxUERvdWZ4LVFaSTdTUTBIY0dGMVJyYmctV3dqTzJqSlRmTUdtbmtnQzB1a2x0ZVd6dE40ZEhGVE91d2hKVmp1bnptZ2ZsaGdRQ2tCUEZHTG5pdDJDREhaT0NOYTRPS3hvRmtIMmtYMzVDYnp5akFqZ2s2V1pqaTlWQjh3aVFqUDFFd0NueHhIc0dfMGNKUE1vbUl6eU9yRFZ3?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
       ],
       "full_text": ""
     },
@@ -159,6 +143,22 @@
       "source": "Google News: KPMG",
       "title": "Boardroom AI talks turn from job cuts to cyber threats",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYjlscEdmem14aTNhVHZEYlIwQ204RWR3OS1KT1NNd1NaQnpqS2Rnd0d1T3pkdXhTQ3d2ZU1hUVRLVzViNmpuazVLNjdpbWxmQnRnMTZSbEtOa3RDdW5RQUpGNXRDN3J1eWMyeUF4djJiM29VWGdmbVRYblc5SnE2dkxxbUd0MTY2aDVyRFhIdDnSAZYBQVVfeXFMUGJMaTE5TUhRY01TVzlFbWswR2c0blNEYkhhR1JRSHFpTXBmOG1TSE1qbGpvWjJHa0x0V2liT2tOQTA0eFJLN0pPNzNXT0twc1Ayc2FycnZpX2Y3amNIQ2tQZ2M3dkxzV05WVjAycndvc3dza1hFaVhQQzU5MzR2NFh0RGNVbjl0V3FjRzloVkVOUUs1azVR?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "3d7412579f0f",
+      "story": "aa954e3f985a",
+      "podcast": false,
+      "date": "2026-11-20T06:51:31+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "KPMG",
+      "source": "Google News: Deloitte",
+      "title": "KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -310,15 +310,15 @@
       "full_text": ""
     },
     {
-      "id": "a1fe75f4bb38",
-      "story": "a1fe75f4bb38",
+      "id": "2a4c1906331b",
+      "story": "2a4c1906331b",
       "podcast": false,
-      "date": "2026-11-13T22:59:13+00:00",
+      "date": "2026-11-16T09:58:35+00:00",
       "category": "General Security News",
       "vendor": "KPMG",
       "source": "Google News: KPMG",
-      "title": "global-ceo-outlook-survey",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xdThXT0R5ZmxEc0pSRWN6QzNqZWptNWx1Qk16cjRnc0xDUVp4cDJya19hejFPb0RwRHhGV2pUM3hJcnlYX250V0ZQYklieXFiUW9xLXNIZ0xqenc1WDV4cHdENUo2aGtXWk9vcUlLS0g4bzRLUHdGVFZR?oc=5",
+      "title": "Can financial services outpace cyber complexity?",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPekI5Tlo5R25qSWRqRktONXRRanVBcUl6THE5OEl4c2ZzTzVFNDQzaXQ1STJwQzBhTVluQWJIRUIyOV85cU1OMGVUUXFBaHBoTVFsdHR2Uk9XaTQ4SDVtek1xSVZqVUJNRENFaUdfQkpoaHIzWnpwN0huYzBYcGE0M1ZsNzV4M1RWRjFZZWhn?oc=5",
       "context": "",
       "modules": [
         "N/A"

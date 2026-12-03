@@ -1,9 +1,77 @@
 {
   "vendor": "Accenture",
-  "generated": "2026-12-03 14:57 PHT",
-  "timestamp": "2026-12-03T07:01:07.272185+00:00",
-  "article_count": 17,
+  "generated": "2026-12-04 00:29 PHT",
+  "timestamp": "2026-12-03T16:35:19.952091+00:00",
+  "article_count": 24,
   "articles": [
+    {
+      "id": "704eaefa5055",
+      "story": "704eaefa5055",
+      "podcast": false,
+      "date": "2026-12-03T13:48:36+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture Says 1 Client Hit as INC Claims 35 GB+",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2lSTTBJd2RUSGtPb3B5d0VzTm1TQkJmaDh4dEJVZV95THJKZ0o1V0NOeDMta04zWFhkRzZVU0hsc0I3OXdFSkg4MDlVaFhBWVlVTGdzNmpLWV90RzJVaDV1c19SR0FtSS0zLWxUaXh2WTBiUnRkRG15SlhGUWN0UlhLZWJFT2E1YVpN?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "71b95d147da6",
+      "story": "71b95d147da6",
+      "podcast": false,
+      "date": "2026-12-03T12:01:49+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Accenture",
+      "source": "SecurityWeek",
+      "title": "Accenture Responds to INC Ransomware Group\u2019s Data Theft Claims",
+      "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+      "context": "The hackers are threatening to release S3 storage credentials allegedly associated with an Accenture workspace",
+      "modules": [
+        "Data Security Posture Management",
+        "Threat Intelligence",
+        "Endpoint Security"
+      ],
+      "full_text": "Accenture is investigating a cybersecurity incident after the INC ransomware group claimed it stole company and client data.\n\nINC added Accenture to its leak website on December 1. It claimed to have stolen over 35 GB of Accenture data, along with files associated with the consulting giant\u2019s clients.\n\nAccenture told SecurityWeek that the incident is confined to an environment used to deliver services to a single client.\n\n\u201cWe are aware of these claims and we take such matters seriously and we are investigating. This matter relates solely to a service delivery environment for one client,\u201d Accenture stated. \u201cIt is not connected to Accenture\u2019s systems, networks or environments supporting other clients. We are working closely with our client to investigate.\u201d\n\nThe cybercriminals published several screenshots of allegedly stolen documents, including ones marked as sensitive and confidential. The screenshots reveal details of planned security assessments, including information on internal networks, servers, databases and security products.\n\nThe hackers are threatening to release S3 storage credentials allegedly associated with an Accenture workspace.\n\nAdvertisement. Scroll to continue reading.\n\nAccenture has not identified the affected client, but the screenshots suggest the incident may involve a Massachusetts state agency that operates a health insurance marketplace.\n\nIt is unclear whether the attackers deployed file-encrypting ransomware or compromised any personal information.\n\nThe INC ransomware operation emerged in 2023 and its website currently lists more than 1,000 alleged victims.\n\nIn July, a different threat actor offered to sell data allegedly stolen from Accenture, including source code."
+    },
+    {
+      "id": "ab07fd05e83f",
+      "story": "71b95d147da6",
+      "podcast": false,
+      "date": "2026-12-03T12:01:49+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture Responds to INC Ransomware Group\u2019s Data Theft Claims",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQREdvR3hBX0xpZFQ3bFp4dVNEU2VoLUxHam5NVU1OejBJVndwSWl3c1dOTDdXUW40NU1UOU8yZ2JnMWR6VXNDSmJiTzBwdnZ1QVJkZ3cyam1tY0Q2V08yVmE0cDJZR1loc0VyX3ozSS1GeVJySTBwRWI2NEZPMW1FOWoycFZ3QzUtWEN6bF80QmhMMUpRYlE?oc=5",
+      "context": "",
+      "modules": [
+        "Data Security Posture Management",
+        "Threat Intelligence",
+        "Endpoint Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "2bac7eb201a6",
+      "story": "a1d1525e195c",
+      "podcast": false,
+      "date": "2026-12-03T05:43:52+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Foxconn, Accenture Confirm Breaches: $15M Ask, 35 GB Claim",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmRheVpZazYtSm1KQkpQNm5pXzlxd3RjYk00ZjBxRy1kOTFDUWpvTnRsdFB6bDMtN3NXalVlOFUxN3VmaHd3V2ZVclpvTWZvTmFIeWp2WGt0aTFuTktMMW1OZW9xSUgzVFpYNmxBT1lqUUZfWENQNjhFU1Yxa0lnbXZKZE95cUNQc28wc2lxekdzcEpSQjh3?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "62d540e66781",
       "story": "62d540e66781",
@@ -12,7 +80,7 @@
       "category": "Attacks, Breaches & Threat Intel",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
-      "title": "Accenture and Foxconn Hit by INC and WhiteArmor Ransomware Gangs in Separate Cyberattacks",
+      "title": "Accenture and Foxconn hit by INC and WhiteArmor Ransomware Gangs in separate Cyberattacks",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5",
       "context": "",
       "modules": [
@@ -22,18 +90,51 @@
       "full_text": ""
     },
     {
-      "id": "2bac7eb201a6",
-      "story": "a1d1525e195c",
+      "id": "1d68e4952de5",
+      "story": "391f6b818ab5",
       "podcast": false,
-      "date": "2026-12-03T03:59:03+00:00",
+      "date": "2026-12-03T05:10:01+00:00",
       "category": "Attacks, Breaches & Threat Intel",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
-      "title": "Foxconn, Accenture Confirm Breaches: $15M Ask, 35 GB Claim",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmRheVpZazYtSm1KQkpQNm5pXzlxd3RjYk00ZjBxRy1kOTFDUWpvTnRsdFB6bDMtN3NXalVlOFUxN3VmaHd3V2ZVclpvTWZvTmFIeWp2WGt0aTFuTktMMW1OZW9xSUgzVFpYNmxBT1lqUUZfWENQNjhFU1Yxa0lnbXZKZE95cUNQc28wc2lxekdzcEpSQjh3?oc=5",
+      "title": "AI-driven React2Keys campaign steals over 50,000 credentials across 400 organizations",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaDJNaEI4S1NvZ3hFd2tlRmhqQ2M4RTgzTVNlbDBtalBOSnV5RmZUX2R5Uklwbl9rMkk5Q3UyaE1kZS0yNzhyelAtMGRGUjF2R2hjZm9CN2o4MTNTdWpYR1Z0aEU0Z29UcVBnVWRkT082amstNEZ3S0c4SVlxcjcwR2NnTDA2SVV2QXc1MjVrZVhLTmpZRDNtd2Q0VDZ2M2k2TTJNY0dVYm9QYVBIMlhoQkdXZXlJNGQyQ2NNQ0hqcjhBNjB2Z013VVJEbi16b05VMVE?oc=5",
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "73003cba85c2",
+      "story": "73003cba85c2",
+      "podcast": false,
+      "date": "2026-12-03T01:02:52+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "\u200bINC Ransom Claims Theft of 35 GB Data From Accenture, Threatens Leak",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNajl0WEVNOTBHTDAwbHk2SmNuUl96N2hBR3JOYnZ2bmZjUnNCRDdwWjdnYXE0TVlCOXJMZU1pVzJCdUpFejNGT1RGTTV5YV9fV05uS3FISUtvNVpuQ0ZYdGxRSzA3b0g4VzFHMUU5Tks2X25yQU82YnJWaGZET2psTHlONlktOWhVOHFLVDJybw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "63e68a46d983",
+      "story": "a1d1525e195c",
+      "podcast": false,
+      "date": "2026-12-02T21:30:04+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Foxconn and Accenture confirm breaches after ransomware gangs post claims",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0poSncxUVduellxNkZrazFGVGg5bHItaHFSSFZNVzY1dGk1MnlGODVSWXpYWGpjcGxJOXMzYjlZaGFyWDZqMmYxOWVWTW5ORVE1M1UyT0YzUFl2Zlhja2JROFU5S0JCTXFqbUhKdEs2YXdZRDRmM3BfYXp3cjNPYk5HNkFPYTBWX3dRdGRRV2RUeEV5cWFqS1RB?oc=5",
+      "context": "",
+      "modules": [
+        "Endpoint Security",
+        "Threat Intelligence"
       ],
       "full_text": ""
     },
@@ -71,15 +172,15 @@
       "full_text": ""
     },
     {
-      "id": "398aa5711fc0",
-      "story": "398aa5711fc0",
+      "id": "d86f13deefa1",
+      "story": "d86f13deefa1",
       "podcast": false,
-      "date": "2026-12-02T15:03:51+00:00",
+      "date": "2026-12-02T13:54:11+00:00",
       "category": "General Security News",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
-      "title": "Women Of The Channel 2026: Power 80 Solution Providers",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVGJJRll3M3JfWDhxNm41aVpuRlRCWmMzWl84QnJOR2ZxUE9xYkJwd3lqVGxKdDcwX3Z0VEo2UEhEZVRUZVJXZWdDSmM2b2lCNVVFNUF1N0xKcXY3NUNBUnJXSVJ1V3BDZlcyY0dXMDZOVWsyYTBxYmJnMzJmZVBDTTQwcUxDaFV0QjBkNm9QSlo4NEtXX3IwT0h4ZHVpdGIzNi03Qnh3?oc=5",
+      "title": "Accenture, Jio Invest $240 Million Each as Venture\u2019s Initial Capital",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXkyWVBNSk1rRnhNYjR0NFZYR3pqcFdzUnJPNWdqMXJzWmJQLUV1TUN5elJxVWpVTFBvbkQ3UGt2cXFZMFU4Um1XR1ltc1VSd0RtaHY5c1FqWl9RNFc1TjMyZ1RlWW54M3lPbHg0NVBSWWxzTUxhWGJRNk9Ba01kaExHNU9xaWJNWHBVSEp2VmRtalpRazRZ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -103,47 +204,47 @@
       "full_text": ""
     },
     {
-      "id": "da463975307a",
-      "story": "da463975307a",
+      "id": "307b108618b3",
+      "story": "307b108618b3",
       "podcast": false,
-      "date": "2026-12-01T14:26:34+00:00",
-      "category": "Business & Industry News",
+      "date": "2026-12-02T07:29:26+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
-      "title": "iC Consult Appoints Carlo Gebhardt as CEO, Names New Board Leaders",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGZCYjZ6aHZ3VnZibzh1NWFvQzk5NGx5aklwYzY4MzgwYUZxdTVMM1Awb3g2azZGbzRjYktUcU92TS1aR3NQaVJSdjIxYVdiTERpMHFkcVJJV3hack95cXVycVVWOUxaSVBKU0JMRDNwSi1PRGFHT3JEMkxaRHp5dlpZYUg5Y2VHWWd5bWQ2M0NLS2pqaXBhWHZiOFBfLTlVR2pIQWtkQQ?oc=5",
+      "title": "Accenture Investigates INC Ransom Data Theft Claim",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BTUxnVlJUZ1oxb05nM2NNeDQ0S3ZtV3dUTGFWbnFMR0VMQlYySmhfa0lyRnBtaWM0bVh2VTE2blhFYmhITWt0RDRPbnZ1cHpiNy15RE1RdkpkS2NYQ3oxdUtFRWxPanZ0SVg2N2pnTU1iNFFhMWdndmVMVXQ?oc=5",
       "context": "",
       "modules": [
-        "N/A"
+        "Data Security Posture Management"
       ],
       "full_text": ""
     },
     {
-      "id": "1cba8ed3666c",
-      "story": "1cba8ed3666c",
+      "id": "5d7361237476",
+      "story": "9106d17cf1c9",
       "podcast": false,
-      "date": "2026-12-01T06:15:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "iC Consult Sets the Stage for Its Next Phase of Growth With New CEO and Board Appointments",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXk3aFBXdDluTkxMZkZGLVlRRnU1QTBCNFo0NWloNXlNUTE2UnhUb3VLbnBKMG9xWU5QT0xQZFk1ZTI3amJ0NXl1dmR6VWwwOVBtOVRKZlRjc29QbzZ5WjEyNGwwcGlEMGZpQkx3djJNbS1nRzhVdDNNaVYtR1p5akVWTDl3MnAzMl9mYWFRQ0JUSzgt?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "a4385907df45",
-      "story": "a4385907df45",
-      "podcast": false,
-      "date": "2026-12-01T04:00:41+00:00",
+      "date": "2026-12-01T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
-      "title": "Accenture beats out four to win Pension Benefit Guaranty Corporation (PBGC) Statistical Sampling Services contract",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTjE5ampfdmlzYlJ6Ui1aMlNRa3JXTkVvRDRDYTFTSXZ2bmxWalFSWGl5NVhpeUNXeDlUalNjczZVaGwybXVzX3k4WmxUZmZvZW1RaXlQRDZEVUtieUlLaDBYcU1GeHhzcTdxd3ZzNnU3WHJtTjhsbjBlUUNzbzBzTUpjTjZEN21HSmVZSGNaaWF4ekpZNkpWeWVCUW50azZoVXF6d0U1RmJNUk1hVkFrUmZZUDVmQmF1ZjZFN1dvNEpmeU5zUk1rYXhtcklvZVdzdGFB?oc=5",
+      "title": "Accenture (NYSE:ACN) Stock Forecast & Analyst Predictions",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jd2RMN1VrOVZ0ekpjbk1BMi1DMWF6OE9sU3NPdFVrQThyZDBfR01zamdZVDJwRUFyWUFCQnNGLV9JWTZGdzJDbjhDa3Y4M1dYY1k4b2UxeVMzbGNxUkFpNUsxV2hVb3ljSjhPc0xrdW53dnIt?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "1325a1577422",
+      "story": "1325a1577422",
+      "podcast": false,
+      "date": "2026-11-30T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "15 Essential Cybersecurity Skills for Security Analysts in 2027",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SRUxiTk01Q0VNcWRrM2o2cVlwbjB6YXRlaWRjQzVyWkdWbGdXRHJ0UGpNS291aUJrcEdqMFAwRmtPNndGVzdkWGZDVFZrNFhaZmJwUE53Z09DRzZiTmg0eHNNSzBZbGVrekltQXBrQml4WTg?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -167,6 +268,22 @@
       "full_text": ""
     },
     {
+      "id": "1615755e6522",
+      "story": "1615755e6522",
+      "podcast": false,
+      "date": "2026-11-24T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture (DB:CSA) Stock Forecast & Analyst Predictions",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJdlpRbG9IcTVDSFNsWWRBY1JlVGZtN1drbEpwTVhCc1puYlBvSlNTeGoyRzdsNE8tOW1QVjRZZU5Rc0EyUDRjX0FpM3MzcXBhb2d3NGlLZ014QWduaTRGbDRjdXRyODZGNTlyUEkycW03SUc1UklJQ211Zjg?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "6081ac32b410",
       "story": "6081ac32b410",
       "podcast": false,
@@ -179,6 +296,22 @@
       "context": "",
       "modules": [
         "Compliance Management"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "35b1ccdd0410",
+      "story": "35b1ccdd0410",
+      "podcast": false,
+      "date": "2026-11-21T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture Plans 950 Meta-Linked Job Cuts in Portugal",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDFzVk5vbXdKaW1QSGVpRjhWeVdoazl1Q3M2TnJVSnQ0V2VuVXFXelJJUVlHaENucTB4X2w2VFRTMGh5ellkcHZoR0hhT2FnamJld19oOUhHWmI2ZVZLUjZFdkY3aHFSdWNSSkpxZkpRODN0VFVLNEdnQm0tREFrUkZnVm40UzhxOHQ0?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
       ],
       "full_text": ""
     },
@@ -199,47 +332,15 @@
       "full_text": ""
     },
     {
-      "id": "826efed73862",
-      "story": "826efed73862",
+      "id": "5d838f957a38",
+      "story": "5d838f957a38",
       "podcast": false,
-      "date": "2026-11-19T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture secures $10M IRS CADE2 Data & Platform Engineering (DPE) Database Support task",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVk2bUtIXzJrQVNLc3h5MkNuWURrOEZ6S2p4a0VNUnNXUllIemQ1cEQzNHhqR29FTWpTU3VCRy1HVDZJei1zMEFRN1JvSkVYTmxpaUNQelZ4WHh4bDl6cjlGUVV0U1dYWTNwOUtCRktGZmlxV0tzYzBFcW1RVUhxVWs3ZFJpdU41bGlPeS1YREFJY2laanZJUHNkQ1hkTExCTG1QcWpsSnNhSXRx?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "d2a6fb3e5d24",
-      "story": "d2a6fb3e5d24",
-      "podcast": false,
-      "date": "2026-11-17T08:00:00+00:00",
+      "date": "2026-11-18T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
-      "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPNm14ZjRrTW93dFpEX3FpMzhVcGNZQ0dGMm0tc2dxcGhxQ1Y0WjN6T0YtbkxlYjh1YTFHVHJ3R3NrbG56anItWjh2bTRpcktQYTdmLWdTUUI3aGRBVzZ5UDlEWGJXMlhLTDYyeDdiWFZUbDVMOHAtMUZzbm5zTzEzcUpERTlLbG5CNmlTbnNZcTNPTXE5Zk9Mc1I0QjF5bjJDcWdvUVNzQjRZRmtqX2Z6NW4teE11dGZGN2ZCd2JaUXR3X00tQlZvaVhLSG45QzlwZ2JLeXRMTlgtSFRNdnRieXd1Sklwc0U3dk5fc0pxQTlmTWlnTUlSUDVhWlF6WkxLVDhqMmVVa1dnY21t?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "f00ba02a175b",
-      "story": "f00ba02a175b",
-      "podcast": false,
-      "date": "2026-11-13T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture Awarded Department of State Spend Category Analysis Contract",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR0ZMU01FZzJRWmFfYVdiemc1QzZBZzEzOUw3ZTRjdTZhUkVVa0pvZ0FtalFPd29vbEk4MUhHRWNUcDY1RDJRbjBUN1VFdzNmRzdKVTIycjBBODdaTUlNQmJPNmVLRU5oMkMzZ3gxMWdsUUs0V2tmSHZVVXNPSExaRE1VMDNZLV9ZMEE4aER5QzFSWHREclFfUFcwUXNBR3E3emNFZTVQeGNFS1luZV9VSU85eVRVTlZM?oc=5",
+      "title": "Accenture Federal Services\u2019 Ron Ash Wins 2026 Wash100 Award",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Namc0WnFZam4xVTIxSTVNWF8wM1lOcm5uQWpiN1dqeGplbEExRGpXcERvR3l1dy1NYjBUUXhYOVVNUWxyLWZCQXIteWRZUEx2STNNSDJXNjI?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -272,6 +373,22 @@
       "source": "Google News: Accenture",
       "title": "Accenture Federal Services Names Edward Wood CTO",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQXJaemFaQ1pqMElvZUpNME00OU5qcEZPREtXQXZDSm1LY29RSXdjUFRtWWlXRFhSNnE1Q2FiN3hhWWNIZ0R3alZHMndRVzJOS1VrSzdtVzFYbTQxWExCZ0VsNjh2YlE0YW94QkdVNVdMMW53R1hSbjJ3RGNjczhHX3dLTUh0UkgtOWNvdzFId2VfLTRr?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "a697bbc85815",
+      "story": "a697bbc85815",
+      "podcast": false,
+      "date": "2026-11-11T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Minister \u2018concerned\u2019 about Qantas cyber security in Accenture move",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdkR2SXV0WTFwbU43WkI4dDFqWHVqRUlkY3ZlYmlWRHhyTTh2Y3lhLUhoS09yRmp5U2xaMVRoeGt2bTdUT3ZJY0VwcmgwLUdDenUtOWxoTzVvQm5CTXJTNlZQVEhPQ09vM1ZXX0ZBalo2VG5DOGgxZ3BBMFJSLXdIa25qVFMxTG1kSTRsM2tuVUZSTnFZc1ZkYTYyWjBwNG9Id2wycEY1M1Vpdw?oc=5",
       "context": "",
       "modules": [
         "N/A"

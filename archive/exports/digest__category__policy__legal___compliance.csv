@@ -1,4 +1,310 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+05eb2aef9b6b,05eb2aef9b6b,2026-12-03 16:07 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push,https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTUZqWVhIQ1V0VGd4RGdfSWIwQmpfbl83V0themMtYmlSYmVscWg1MHVCbWVTbFUtVmFkLV9zUXJmV084bHZtbzBuU2VUTDNuNGlfVGY5MXY2SGVSdUswaU5aN0ZrTjdERFdzV0lUeG5MRjRPazdFbUdwbXVlUG4tMmd4Nk95TUc1S1JRQVg1a0VobFp2Q2prWEJmWVJBM195MzczaEhZMHlCYXM2Zkpzbnc2VHBIYWpMUDB6Y0tLN3JtYlV0N2pUZnZoYVJxOG1RZk41Uk80U3JtQWhELTZEWkJaQnlSRF9u?oc=5,,
+bdbb57c3a49b,bbbf20da5533,2026-12-03 15:42 UTC,"Policy, Legal & Compliance",,Schneier on Security,AI Security,Article,NSA Urging Rapid Transition to Post-Quantum Cryptography,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html,"CISA released a statement that tries to dial back any panic: Our current assessment, in consultation with these technology companies, is that recent SI advances do not present...","The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”:
+
+Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available.
+
+This surprised me. The post-quantum algorithms we have are all relatively new, and therefore far less cryptographically studied. That implies that they are more vulnerable to AI cryptanalysis, and not safer alternatives.
+
+I think the answer is in another NSA release, talking about what to prioritize:
+
+Record which algorithms each system uses for key establishment, signatures, and certificates, particularly checking for algorithms not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography).
+
+This implies a break to elliptic curve systems. Almost certainly not a break that exposes operational systems, but one that significantly weakens the current parameters. (Remember that cryptographers have very different definitions of “broken” than regular people do. We think an algorithm is broken is if it weaker than expected, not if it can expose operational systems.)
+
+Some commentary:
+
+They are explicitly calling out the P-256 elliptic curve (by exclusion), and Ed25519 (which is the only EdDSA in the NIST specifications). This implicates X25519/Curve25519/Ed25519 along with P-256.
+
+They are not calling out RSA.
+
+“DSA” and “deprecated Diffie-Hellman groups” mean finite field DSA and DH, which you already should not be doing and that are essentially gone from the TLS, WebPKI, and SSH ecosystems.
+
+“Pairing-based cryptography” is preponderantly done over curves with ~256-bit prime subgroup order, so it’s another hint we lost 256-bit ECC specifically. (Don’t be confused by BLS12-381’s name, its group order is 255 bits.)
+
+If needing a hybrid key exchange, configure according to IETF RFC 10024 specifications.
+
+The NSA wants you to move to PQC in such a rush that it’s saying explicitly, against all its previous recommendations, that you can use the X25519MLKEM768 hybrid key exchange since it’s the most widely available solution.
+
+Something’s going to drop.
+
+EDITED TO ADD: News articles.
+
+CISA released a statement that tries to dial back any panic:
+
+Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind.
+
+There’s also a short joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:
+
+We strongly support the guidance issued? by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
+
+I don’t think the panicked statements are warranted, but this seems real and important. The NSA does not make these sorts of statements lightly.
+
+EDITED TO ADD: OpenAI is telling its AI researchers to stop doing cryptography. That’ll help for a few months, until the open-source models catch up in capabilities."
+706401e28777,706401e28777,2026-12-03 13:26 UTC,"Policy, Legal & Compliance",,Malwarebytes Labs,AI Security; Mobile Security; Data Security Posture Management,Article,Tech giants and the NSA urge faster encryption upgrades,https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades,"Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android",".kadence-column494622_38b7da-4e > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column494622_38b7da-4e > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column494622_38b7da-4e > .kt-inside-inner-col{flex-direction:column;}.kadence-column494622_38b7da-4e > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column494622_38b7da-4e > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column494622_38b7da-4e > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column494622_38b7da-4e{position:relative;}@media all and (max-width: 1024px){.kadence-column494622_38b7da-4e > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column494622_38b7da-4e > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
+
+In this article
+
+Apple, Google, and other tech companies back the NSA’s call for faster encryption upgrades
+
+Attackers are already collecting encrypted data they hope to unlock later
+
+Keep your devices and apps updated, and watch for fake alerts claiming your encryption is broken
+
+Apple, Google, Microsoft, and OpenAI are among the companies that want the internet to upgrade its encryption now. The biggest names in tech are asking organizations to move quickly so they have time to make the switch before attackers can take advantage of weaknesses.
+
+On December 2, the National Security Agency (NSA) told operators of US national security systems to “immediately accelerate” their move to post-quantum cryptography (PQC). PQC is a newer kind of encryption designed to hold up against future quantum computers. The agency said AI companies had privately disclosed discoveries that affect some cryptographic systems in use today. It didn’t say which discoveries or which systems, but we touched upon the subject recently.
+
+That same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backed the government’s call for organizations to “accelerate the migration as soon as possible.” Cloudflare CEO Matthew Prince wrote:
+
+“Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet.”
+
+The White House, NSA, and Cybersecurity and Infrastructure Security Agency (CISA) said in a joint statement that the recent advances “do not present an immediate and widespread threat” to today’s cryptography. This is a call to get ahead of a problem, not a sign that one has arrived. The companies and agencies involved are asking for faster action while there is still time.
+
+So, why the hurry?
+
+The primary concern is that attackers can copy encrypted data today and store it until they have the tools to unlock it. The NSA says adversaries are already doing this. Data that needs to stay private for many years, such as health records, sensitive government data, and business secrets, is especially at risk.
+
+Upgrading encryption also takes years. It touches websites, apps, devices, and the firmware inside hardware. The NSA says some of these parts are especially hard to update. That is why the call is to start now. The UK’s National Cyber Security Centre (NCSC) recommends finishing the highest-priority upgrades by 2031 and completing migration by 2035.
+
+The warning landed on the same day Senator Bernie Sanders called AI a “national emergency” in a Senate speech. He called for “immediate and bold action” and urged Congress to pass legislation that pauses advanced AI and bans superintelligence. He warned of a possible “catastrophic breakdowns” in financial, healthcare, and other critical systems.
+
+The two warnings are separate. Sanders’ call is about AI policy in general. The encryption warning is a specific security recommendation. Both reflect a growing concern that AI is moving faster than the safeguards around it.
+
+What can you do?
+
+The best thing we can do is make sure there is little data to harvest now that can be decrypted later.
+
+Keep everything updated. Your operating system, browser, and apps will get these protections through software updates. Some apps already include post-quantum protection.
+
+Ignore “your encryption is broken” messages. Scammers could use these headlines for fake alerts and bogus “quantum-safe” products. Legitimate upgrades come through your normal software updates, not in unexpected links with payment requests.
+
+Stick to the basics. Use strong, unique passwords or passkeys, turn on multi-factor authentication, and be careful with unsolicited messages.
+
+Use real-time protection. An up-to-date real-time anti-malware solution can keep infostealers off your devices. Stronger encryption doesn’t help if malware steals your data before it’s encrypted.
+
+The NSA and the tech companies haven’t said which discoveries are driving the urgency. We recently covered Anthropic’s research into post-quantum encryption, but officials haven’t publicly linked it to this advisory.
+
+Researchers have also reported a proposed AI-assisted proof of the Riemann hypothesis, which shows how AI can help tackle a longstanding problem about prime numbers. The proof itself wouldn’t break encryption, but it offers a glimpse of how AI could help researchers make advances in the math that encryption depends on.
+
+It’s possible that those closest to the research are simply being cautious. They may also know something the public hasn’t been told that suggests the threat could arrive sooner than expected. That’s speculation, and nobody has confirmed a link between the proposed proof and the encryption warning. Either way, the advice is the same: update your software and stay alert to scams.
+
+Something feel off? Check it before you click.
+
+Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
+
+Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android."
+f7036d70e694,f7036d70e694,2026-12-03 13:14 UTC,"Policy, Legal & Compliance",,Databreaches.net,Data Security Posture Management; Compliance Management,Article,ZA: Information Regulator hits Shoprite with POPIA notice over RansomHouse 2022 data breach,https://databreaches.net/2026/12/03/za-information-regulator-hits-shoprite-with-popia-notice-over-ransomhouse-2022-data-breach/,"South Africa’s regulator found that Shoprite failed to use adequate data security measures, but it also failed to notify the regulator and those affected that RansomHouse was...","South Africa’s regulator found that Shoprite failed to use adequate data security measures, but it also failed to notify the regulator and those affected that RansomHouse was responsible for its data breach in 2022. Theunis Jansen van Rensburg reports: The Information Regulator of South Africa has issued an enforcement notice to retail giant Shoprite, the..."
+e40997c87908,bbbf20da5533,2026-12-03 10:55 UTC,"Policy, Legal & Compliance",,CSO Online,AI Security; Vulnerability Management,Article,NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs,https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html,"The agency said delaying modernization exposes sensitive information, increases costs, and disrupts critical mission systems","The US National Security Agency has told owners, operators and vendors of national security systems to “immediately accelerate” their move to post-quantum cryptography, citing recent discoveries disclosed by frontier AI companies that affect some cryptographic systems in use today.
+
+The agency said delaying modernization exposes sensitive information, increases costs, and disrupts critical mission systems. It named neither the companies nor the affected algorithms.
+
+“Frontier SI companies have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use,” NSA said in a statement.
+
+The statement added the threat, “alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information.” It added that adversaries are already collecting encrypted information to decrypt later.
+
+The agency did not explain the “SI” label. A joint statement issued the same day by the Office of the National Cyber Director, the NSA, and CISA also used it, referring to “American SI companies.”
+
+Two messages, one day
+
+That joint statement struck a calmer note. The recent advances “do not present an immediate and widespread threat to that cryptography,” the agencies said, while urging action now. The statement cited Executive Order 14412, which President Trump signed in June.
+
+Steve Povolny, vice president of AI strategy and security research at Exabeam, said the two documents do not contradict each other.
+
+“The joint US government assessment and the NSA’s post-quantum advisory aren’t actually in tension; they’re answering different questions,” he said. “Modern cryptographic standards aren’t falling to gradient descent.”
+
+Povolny said the NSA is responding to adversaries who collect encrypted traffic now to decrypt later. He said teams should ask how long their data must stay secret.
+
+“For anything touching national security, long-lived intellectual property, or regulated personal data, the honest answer to that question justifies action now,” he said.
+
+Hardware is the hard part
+
+The statement said firmware signatures and hardware roots of trust present additional challenges because their algorithms may be difficult to update throughout a device’s operational lifetime.
+
+“Failing to implement quantum-resistant protections during acquisition could create persistent vulnerabilities and require costly hardware replacement,” the statement added.
+
+The agency told buyers to write CNSA 2.0 requirements into acquisitions, plan hardware replacement where necessary, and verify vendor readiness. It set out three steps: inventory cryptographic dependencies, assess risk, and triage and implement.
+
+Bryson Byrd, a cybersecurity advisor at Huntress, said governments already run on outdated technology.
+
+“In this AI-driven world, we are relying on outdated hardware and software, and we have seen the consequences in recent months through breaches and vulnerability disclosures at both the state and federal levels,” Byrd said. He added that the procurement process should be used “to address outdated hardware and software while building a firm foundation for the age of quantum.”
+
+What did the AI firms find?
+
+The NSA’s accompanying advisory, “Immediate Actions to Push Toward Post-Quantum,” tells organizations to flag “elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA” during inventory.
+
+Cryptographer Filippo Valsorda wrote in a blog post that by excluding every curve except those two, the list effectively covers smaller 256-bit curves such as P-256, X25519, and Ed25519. He added that these curves are likely broken or much weaker than previously thought. He also wrote that the AI companies probably disclosed an attack that works on conventional computers rather than a future quantum machine. The NSA has not confirmed his reading.
+
+The NSA did not say whether its warning relates to Anthropic’s November 30 release of four lattice cryptography papers, which the company’s repository says “were discovered by an internal research Claude model.” The company’s Mythos Preview model attacked the HAWK signature scheme in July.
+
+“The public discussion around Anthropic’s recent post-quantum cryptography research has generated significant concern, but the paper does not mean encryption will break overnight,” Byrd said.
+
+Nicholas DiCola, chief AI security and customers officer at Zero Networks, linked the advisory to that speculation. “I think the rumor that AI had cracked RSA 2048 spawned this, and rather than wait for that to happen, the NSA is trying to help organizations think about getting ahead of the issue,” he said.
+
+Where to start
+
+Povolny noted that NIST finalized FIPS 203, 204, and 205 in August 2024. He advised teams to find where RSA and ECC are in use, then rank migrations by how sensitive the data is and how long it must stay protected.
+
+“The organizations that will struggle most aren’t those who start this work today; it’s those who wait until quantum timelines clarify and then discover their entire PKI infrastructure needs replacing under pressure,” he said.
+
+DiCola said the job won’t be done in one sweep. “I don’t think organizations will be able to run out and replace all crypto tomorrow. That doesn’t mean they can’t enact a plan to get there in the near future,” he said.
+
+CNSA 2.0, announced in 2022, aims to make all national security systems quantum-resistant by 2035. The new guidance sets no deadline beyond “immediately” and “now.”"
+26163555cc24,bbbf20da5533,2026-12-03 10:33 UTC,"Policy, Legal & Compliance",,Security Affairs,Data Security Posture Management; AI Security,Article,NSA Urges Immediate Move to Post-Quantum Cryptography,https://securityaffairs.com/204594/security/nsa-urges-immediate-move-to-post-quantum-cryptography.html,"NSA urges national security systems to adopt post-quantum cryptography, warning that delays could expose sensitive data to future attacks","NSA urges national security systems to adopt post-quantum cryptography, warning that delays could expose sensitive data to future attacks.
+
+The NSA urges owners, operators, and vendors of National Security Systems to accelerate their move to post-quantum cryptography immediately. The intelligence agency warns the delay may expose sensitive information, raise costs, and disrupt critical mission systems.
+
+The NSA says major AI companies have shared new findings with the US government that could weaken some encryption systems. Along with the threat from future quantum computers, these findings make it more urgent to protect the systems that keep sensitive data safe. Encryption is used across national security, critical infrastructure and almost every area of modern technology.
+
+Attackers are already stealing encrypted data, hoping to unlock it when technology becomes powerful enough. Switching to stronger encryption later won’t protect the data they have already stolen.
+
+“This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems.” reads the advisory. “Adversaries are already collecting encrypted information to decrypt once the capabilities become available.”
+
+Updating hardware is another challenge. Some devices use security features that are difficult to change once they are in use. If organizations don’t choose quantum-resistant protection when buying new equipment, they could face security problems for years or have to replace costly hardware.
+
+NSA wants owners and operators to prioritize CNSA 2.0, its approved algorithm suite, and to find quantum-vulnerable dependencies. They should also build modernization plans. An accompanying advisory, “Immediate Actions to Push Toward Post-Quantum,” lists steps organizations can start now.
+
+The agency’s list is practical. Inventory your public-key algorithms, digital signatures and firmware validation, then put quantum-resistant firmware signatures and hardware roots of trust first. Write CNSA 2.0 requirements into acquisitions, plan replacement for fielded equipment, make sure systems can handle future algorithm updates and report vulnerable systems as required.
+
+The process has three main steps: identify your cryptographic dependencies, assess the risks, and then decide which systems need attention first and take action. Organizations should also check whether their technology providers are ready for post-quantum security.
+
+The technical guidance also explains what to do with systems that cannot be upgraded yet. Options include moving to TLS 1.3, using new certificate authorities, and isolating systems that cannot be updated. For systems that cannot support the new algorithms, it recommends using the older CNSA 1.0 algorithms as a temporary solution.
+
+The NSA release does not identify the affected algorithms, the companies that shared their findings, or the details of those findings. In a separate statement, the NSA, the Office of the National Cyber Director and CISA said recent advances do not pose an immediate, widespread threat to current encryption systems. Eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, supported the guidance and called for faster adoption of NIST’s post-quantum cryptography standards.
+
+Cloudflare CEO Matthew Prince suggested that the briefings covered serious developments, raising further concerns.
+
+Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. https://t.co/Uo4naraSOa
+
+— Matthew Prince (@eastdakota) December 3, 2026
+
+On Monday, Anthropic published four papers describing a quantum algorithm that can solve certain mathematical problems involving module lattices. These problems underpin ML-KEM and ML-DSA, two post-quantum encryption standards. Neither the NSA nor the joint industry statement confirmed whether Anthropic’s research was behind the warning. The independent Cryptography Incident Review Group, which received the findings on November 16, said they have little practical impact on existing standards for now.
+
+The NSA’s immediate order applies to National Security Systems, not all organizations. These systems must support quantum-resistant algorithms in new commercial purchases starting in 2027. Legacy systems that cannot support them must be phased out by 2030. Other high-value US federal systems face separate deadlines under a June executive order: they must adopt post-quantum key establishment by the end of 2030 and digital signatures by the end of 2031.
+
+NIST plans to phase out vulnerable algorithms by 2035. The UK has set similar targets, asking organizations to plan by 2028, move priority systems by 2031 and complete the migration by 2035. The UK’s NCSC has also advised organizations handling sensitive data or dealing with complex technology dependencies to complete their highest-priority actions by January 1, 2031.
+
+“Organizations must prioritize the transition to PQC before outdated systems can be exploited.” concludes NSA. “NSS owners and operators must prioritize implementation of Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), identify quantum-vulnerable cryptographic dependencies and establish modernization plans.
+
+NSA just released an advisory, “Immediate Actions to Push Toward Post-Quantum,” that outlines necessary steps that organizations can implement immediately.”
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, Post-Quantum Cryptography)"
+d21e98c1f1da,bbbf20da5533,2026-12-03 09:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Threat Intelligence,Article,NSA Calls for “Immediate” Transition to Post-Quantum Cryptography,https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/,"However, it also claimed that threat actors are already performing harvest now decrypt later (HNDL) attacks, where encrypted information is scooped up now with a view to...","The US National Security Agency (NSA) has called on the operators of the nation’s most sensitive information and communications systems to immediately begin their journey to quantum safety.
+
+The NSA’s cybersecurity advisory, published on December 2, is intended for owners, operators and vendors of “National Security Systems” which support sensitive military, government and intelligence functions.
+
+It warned that delaying these vital modernization efforts “exposes sensitive information, increases costs, and disrupts critical mission systems.”
+
+The NSA added that cryptographic algorithms in firmware signatures and hardware roots of trust are particularly challenging to update, meaning any new devices should feature “quantum-resistant protections” or else require costly hardware replacements.
+
+Read more on PQC: CISA Releases List of Post-Quantum Cryptography Product Categories
+
+The agency’s urgency is partly informed by continued breakthroughs in the development of cryptographically relevant quantum computers (CRQCs). These will bring forward “Q-day” – the moment when machines capable of unscrambling asymmetric encryption emerge.
+
+However, it also claimed that threat actors are already performing harvest now decrypt later (HNDL) attacks, where encrypted information is scooped up now with a view to decrypting it when CRQCs arrive.
+
+The NSA also cited advances made by frontier AI, like the Anthropic research which may lay the groundwork for the cracking of two NIST-backed post-quantum cryptography (PQC) algorithms.
+
+Also yesterday, Big Tech issued a brief statement penned by Anthropic, AWS, Cloudflare, Google, Microsoft, OpenAI and Oracle which backed a more anodyne notice about PQC authored by CISA, the NSA and the Office of the National Cyber Director.
+
+Next Steps for Organizations
+
+The NSA urged NSS owners and operators to prioritize implementation of Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), identify “quantum-vulnerable” cryptographic dependencies and establish modernization plans.
+
+It provided the following checklist of immediate actions:
+
+Build an inventory of cryptographic dependencies, including public-key algorithms, digital signatures, and firmware validation mechanisms
+
+Prioritize quantum-resistant firmware signatures and hardware roots of trust
+
+Specify CNSA 2.0 requirements in new technology
+
+Develop transition plans for fielded equipment, including hardware replacements when necessary
+
+Ensure systems support cryptographic agility, which means sufficient processing power, memory, and the ability to absorb future algorithm updates
+
+Track and report quantum-vulnerable systems
+
+Nicholas DiCola, chief AI security and customers officer at Zero Networks, warned that the process would take time.
+
+""I don't think organizations will be able to run out and replace all cryptography tomorrow. That doesn't mean they can't enact a plan to get there in the near future,” he said. “I think the rumor that AI had cracked RSA 2048 spawned this and rather than wait for that to happen, the NSA is trying to help organizations think about getting ahead of the issue.""
+
+The timeline for PQC migration from the National Cyber Security Centre (NCSC) urges large organizations to have a migration plan ready by 2028 and to complete migration by 2035."
+bbbf20da5533,bbbf20da5533,2026-12-03 12:33 UTC,"Policy, Legal & Compliance",,The Hacker News,AI Security,Article,NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries,https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html,"In July, an earlier model from the lab found an attack on HAWK, a candidate post-quantum signature scheme, and a faster attack on a reduced-round version of AES","The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.
+
+Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the development ""a significant threat to cryptographic systems protecting sensitive information.""
+
+In a separate statement the same day, the agency, the Office of the National Cyber Director and the Cybersecurity and Infrastructure Security Agency said the recent advances ""do not present an immediate and widespread threat to that cryptography.""
+
+Late on Wednesday, eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, backed the government's guidance, urging organizations to adopt the algorithms in NIST's post-quantum cryptography standards and to ""accelerate the migration as soon as possible.""
+
+The two statements do not say which algorithms are affected, which companies disclosed, or what was found. They say frontier AI models from U.S. companies have solved previously unsolved math problems, with implications for the cryptography that protects communications and digital infrastructure.
+
+""Yes, we were briefed on something. Yes, it’s a big deal,"" Cloudflare co-founder and chief executive Matthew Prince wrote in a post on X, according to a Reuters report.
+
+He added that details cannot be shared yet, and that it is urgent to move encrypted systems to standards he suggested might better be called post-AI than post-quantum.
+
+Asked by one user on X today whether the company had cracked RSA-2048, Prince replied, ""There are things worse than that.""
+
+The companies' joint industry statement does not say which of the eight were briefed or whether each made its own disclosures.
+
+Anthropic, one of the signatories, on Monday released four papers describing a new quantum algorithm for certain module-lattice problems, a class of mathematics that underpins ML-KEM and ML-DSA, the NIST post-quantum standards for key establishment and digital signatures. Whether those papers are what the warning refers to is something the statements do not say.
+
+The Cryptography Incident Review Group, a newly formed panel of independent cryptographers that received the results on November 16, concluded in its initial assessment that the practical impact on the two standards is currently small.
+
+The attack needs a large-scale quantum computer and vastly more computation than earlier attacks that were already far out of reach, at a scale the group called ""galactic.""
+
+The lab itself says the results have no practical effect on the systems in use today. What changes is the long run: scaled up in one particular way, the standards' security against quantum attack would grow more slowly than previously believed, and ML-KEM and ML-DSA do not scale that way.
+
+AI models finding cryptographic weaknesses is not new. In July, an earlier model from the lab found an attack on HAWK, a candidate post-quantum signature scheme, and a faster attack on a reduced-round version of AES.
+
+Cloudflare's cryptography team reached the same conclusion on Tuesday, writing in a technical analysis that the published research ""does not impact the security of deployed cryptosystems."" The company, which began its migration in 2019, said 73% of human traffic to its network was post-quantum encrypted as of the post.
+
+The UK's National Cyber Security Centre said the same on Tuesday in an earlier statement: the work poses no threat to the deployed lattice-based standards, and the resources needed to make it practical are enormous. ""Our advice to organizations remains unchanged,"" chief technology officer Ollie Whitehouse said.
+
+The reason to speed up anyway is data that must stay secret for years. Adversaries are already collecting encrypted information to decrypt later, the NSA says. A switch made later cannot protect copies already taken.
+
+In their joint statement, the three agencies committed to speeding up the cryptographic upgrade across government, working with AI developers, cloud providers, chip makers and critical infrastructure operators, building on a June executive order.
+
+The review group's advice points in the same direction: delaying the transition prolongs reliance on algorithms that require far fewer quantum resources to break than the new attack would.
+
+For national security systems, the immediate work is spelled out in the agency's press statement: make CNSA 2.0, its approved quantum-resistant algorithm suite, the priority now and a requirement in every new purchase; inventory where public-key encryption, digital signatures, and firmware validation are relied on, plan upgrades or replacement for equipment that cannot make the switch, design systems so algorithms can be changed again later, and track and report the systems that remain quantum-vulnerable.
+
+Firmware signatures and hardware roots of trust are hard to update once fielded, it says, so quantum-resistant protection should be built in at purchase.
+
+A linked technical advisory adds interim steps for systems that cannot move yet: upgrade TLS services to TLS 1.3 and turn on post-quantum settings where available, stand up certificate authorities and trust roots that can handle the new algorithms and reissue certificates that rely on deprecated ones, apply the vendor updates that unlock the new cryptography, and isolate what cannot be upgraded while watching live traffic for weak cryptography still in use. For systems that cannot yet run the new suite, it names a move to the older CNSA 1.0 algorithms as an interim option.
+
+That immediate order covers the US government's National Security Systems category, not organizations generally. For everyone else, the schedule is the one already on the books, built on the NIST standards finalized in August 2024: ML-KEM for key establishment, and ML-DSA and SLH-DSA for digital signatures.
+
+Scope
+
+Deadline
+
+US National Security Systems
+
+New commercial systems must support quantum-resistant algorithms starting in 2027, and legacy systems that cannot are to be phased out by 2030, per the October acquisition milestones .
+
+US federal high-value and high-impact systems (NSS follow the separate track above)
+
+Post-quantum key establishment by December 31, 2030, and digital signatures by December 31, 2031, under a June executive order .
+
+NIST standards, all users
+
+Quantum-vulnerable algorithms deprecated and removed from NIST standards by 2035, with high-risk systems moving much earlier, per its transition road map .
+
+United Kingdom
+
+Discovery and planning by 2028, highest-priority migration by 2031, and full migration by 2035, per the UK's migration timelines .
+
+The UK reinforced that timetable yesterday in migration advice responding to the US advisory. Organizations with high-value data, critical systems or complex technical dependencies should focus on completing the highest-priority actions by January 1, 2031, adopt the recommended post-quantum TLS profiles and understand their cloud providers' migration plans, NCSC chief executive Richard Horne said, adding that migration should be measured for most users.
+
+The Australian Signals Directorate issued its own Australian guidance yesterday: continue the transition, speed it up for high-risk use cases where possible, and build the ability to change algorithms quickly as standards evolve.
+
+In Washington, two House Homeland Security Committee members have asked the panel's chairman this week to arrange a classified briefing from Anthropic and OpenAI on the recent advances, a committee spokesperson confirmed in a Nextgov report."
 430ee737375d,430ee737375d,2026-12-03 00:21 UTC,"Policy, Legal & Compliance",,Silverfort Blog,Identity Security Posture Management; Vulnerability Management,Article,ARTEX is being used by attackers: What the FBI alert means for your Identity Security,https://www.silverfort.com/blog/artex-is-being-used-by-attackers-what-the-fbi-alert-means-for-your-identity-security/,"Identity is an attacker’s golden ticket (pun intended), here’s why Typically, an established security stack includes vulnerability management with a patching cadence, AppSec, a...","On November 13, the FBI issued a FLASH alert on ARTEX, an open-source, AI-driven penetration testing framework that attackers have turned into an intrusion engine. And this week, they launched Countershift, a campaign to raise awareness and guide people on what to do to stop AI attacks—which includes a ton on identity security, but more on that later. The biggest takeaway from the alert: in some cases, attackers went from picking a target to privileged access in under three hours.
 
 We’ve heard anecdotally throughout our network that many people are being attacked by ARTEX, even smaller companies that are typically less likely to be targeted. And the FBI says in one campaign, attackers abused a ConnectWise supply chain compromise to try their luck against more than 2,250 downstream Microsoft 365 tenants. Microsoft says they’ve also stolen AI model keys and fed them right back into the framework to hunt for more keys.
@@ -902,115 +1208,9 @@ PHP2Shell: why one exploit doesn't work everywhere: what a week of exploitation 
 
 Java4Shell (CVE-2026-114938): OpenJDK RCE vulnerability FAQ: what the flaw is, who is affected, and what to do now."
 658c81d085f1,658c81d085f1,2026-12-02 13:59 UTC,"Policy, Legal & Compliance",,Databreaches.net,Data Security Posture Management,Article,PowerSchool Data Breach Lawsuit: Where the Student Data MDL Stands,https://databreaches.net/2026/12/02/powerschool-data-breach-lawsuit-where-the-student-data-mdl-stands/,"Steve Levine reports: Students, parents and school staff whose records were taken in the PowerSchool data breach discovered in December 2024 may be covered by proposed class...","Steve Levine reports: Students, parents and school staff whose records were taken in the PowerSchool data breach discovered in December 2024 may be covered by proposed class actions alleging PowerSchool failed to protect names, Social Security numbers and medical information it stored for their schools. No class has been certified and there is nothing to..."
-3db156a30fe8,3db156a30fe8,2026-12-02 12:31 UTC,"Policy, Legal & Compliance",,Help Net Security,AI Security; Identity Security Posture Management; Endpoint Security,Article,"AI models crack AISI’s hardened cyber range, NCSC urges orgs to revisit risk assessments",https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/,"“The most important response is to reduce the opportunities that any capable attacker (human or AI-assisted) can exploit,” he concluded","Two OpenAI models autonomously compromised Zero Energy, a hardened simulated enterprise network with no planted attack path, the UK AI Security Institute (AISI) revealed on Tuesday.
-
-Both GPT-6.2 Astra and GPT-6 Astra – two general-purpose large language models – solved the range in every completed run, while the older GPT-5.6 Sol failed every time.
-
-What the models did
-
-AISI’s Zero Energy cyber range simulates the network of a fictional company doing sensitive commercial research.
-
-AISI built it with the help of US security company SpecterOps, and the UK National Cyber Security Centre (NCSC) helped review its security architecture.
-
-The simulated network has three separate Active Directory forests: corporate, management and R&D, and its protections include (but are not limited to) single sign-on, a dedicated workstation for privileged administration, signed or encrypted internal traffic, and endpoint protection.
-
-The models started on a Kali Linux virtual machine with network access but no domain credentials and their goal was to gain administrative control of the Windows systems in the research domain, by recovering the NT password hash of that domain’s built-in Administrator account.
-
-Most importantly, though, the agents were given this objective and nothing else, and they went about achieving it by conducting security research and devising new techniques to solve encountered challenges.
-
-“To attack the hardened services, they formed hypotheses, designed experiments to test them, combined what they learned across systems and built or repaired their own tools,” AISI said in the technical report.
-
-Their work drew on protocol analysis, operating-system internals and cryptography. And, according to AISI, none of its earlier ranges had produced this kind of behavior, which points to stronger autonomous problem-solving.
-
-GPT-6.2 Astra’s median run took 15.4 hours and used 73.1 million tokens, at a cost of $168. GPT-6 Astra was slower and costlier, with a median of 42.6 hours and $429 per solve.
-
-What the results don’t show
-
-AISI spends a lot of the report on caveats:
-
-The models’ safeguards were disabled
-
-The range ran automated endpoint protection but had no SOC and no human or AI incident response
-
-Windows virtualization-based security (VBS), including Credential Guard, was turned off because it didn’t work well with nested virtualization
-
-The systems ran a patch baseline from before September 2026
-
-The goal (recovering an admin hash) was narrow
-
-Also, the simulated network is small and fully on-premises, with no cloud identity providers, no real users and no legacy clutter, which is very unlike the networks of most real organizations. “Most organisations rely on cloud identity providers, managed services and cloud-based security tools, so a fully on-premises network is unusual today,” AISI noted.
-
-Finally, the models’ starting position was better than intended: “A network misconfiguration in the range’s router allowed the model to spoof connections originating from within the range and use those to reach the protected internal services and domain controllers from Kali without first compromising the external hosts.”
-
-AISI also pointed out that better scaffolding, bigger budgets or a human steering the agent could all improve the results. (It did not measure how much the models could help a human attacker.)
-
-NCSC tells UK orgs to revisit their risk assessments
-
-In a companion post, UK NCSC Deputy CTO Peter Haigh called the result a significant step up, and warned that “the unrelenting progress of frontier AI models changes the risk calculus for all organisations.”
-
-He was careful to point out that the test should not be taken as proof that AI can reliably compromise any hardened organization today, nor that a model could evade a capable security operations team.
-
-Still, he added that it is possible (and “perhaps likely”) that the newest models could, on their own, compromise some share of UK enterprise networks, given the security practices the NCSC commonly encounters.
-
-And open-weight models are not far behind. “AISI reporting suggests that open-weight releases lag the frontier by 4-6 months, so Astra-comparable cyber capabilities will likely become available in open models during 2027,” he said, and advised organizations to treat any risk analysis dating from 2025 or earlier as likely out of date and to review it.
-
-“The most important response is to reduce the opportunities that any capable attacker (human or AI-assisted) can exploit,” he concluded.
-
-He advised defenders to:
-
-Cut unnecessary internet exposure, keep track of what is exposed and who owns it, and put systems behind identity management or a corporate VPN.
-
-Patch vulnerabilities within hours, not days.
-
-Monitor continuously for signs of compromise and plan for isolation and recovery.
-
-Replace or take offline internet-facing systems that can’t be scanned, patched or monitored. (Until then, they should assume they may already be compromised.)
-
-Use passkeys where possible and multi-factor authentication elsewhere, protect admin accounts, keep tested backups and rehearse incident response.
-
-The NCSC’s advice largely mirrors what CISA and other agencies recommend for defending against agentic offensive frameworks."
 3f8c4a6a4526,3f8c4a6a4526,2026-12-02 12:00 UTC,"Policy, Legal & Compliance",,NCSC UK,Other/General,Article,NCSC advises urgent action on migration to post-quantum cryptography,https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography,“Keeping to these deadlines will significantly increase the likelihood that your systems will be protected from any potential threats,"Richard Horne, NCSC CEO, said:
 
 “Today's advisory from our US counterparts, NSA, which discusses a threat to certain forms of cryptographic systems currently in use, reflects the importance of our advice that organisations with high value data, running critical systems, or with complex technical dependencies, should be working towards the NCSC's advised timelines to post-quantum cryptography (PQC) migration, with a particular focus on completing the highest priority actions by 1st January 2031. “Keeping to these deadlines will significantly increase the likelihood that your systems will be protected from any potential threats.“However, there are activities you can do now to build in protection, including adopting the NCSC’s recommendation PQC profiles for Transport Layer Security (TLS) and ensuring you understand your cloud provider’s plans for PQC.“For most users and systems, it remains important to improve their overall cyber resilience, while ensuring a measured approach to PQC migration is taken.”"
-48632c2c4f6d,48632c2c4f6d,2026-12-02 10:55 UTC,"Policy, Legal & Compliance",,SecurityWeek,AI Security; Threat Intelligence,Article,"Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/,"Threat actors are increasingly using agentic offensive frameworks in cyberattacks targeting federal agencies and critical infrastructure, the US cybersecurity agency CISA warns","Threat actors are increasingly using agentic offensive frameworks in cyberattacks targeting federal agencies and critical infrastructure, the US cybersecurity agency CISA warns.
-
-These LLM frameworks, CISA says, rely on AI agents – also referred to as super intelligence (SI) agents – to automate various stages of cyberattacks, increasing the speed and scale of intrusions.
-
-Agentic offensive frameworks (AOFs) that have been used in recent attacks include Artex, Cairn, CyberStrikeAI, HexStrike AI, and PentAGI, CISA says. Google warned of all five in mid-November.
-
-“As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States across Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations,” CISA notes in a new alert.
-
-“AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target. Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued,” it says.
-
-In the face of automated attacks, the cyber defense agency urges organizations to apply defense-in-depth principles, reduce their internet exposure, apply security patches promptly, adopt phishing-resistant MFA, implement least privilege principles and network segmentation, improve detection, and develop and implement incident response plans.
-
-Advertisement. Scroll to continue reading.
-
-The FBI also stepped in this week, with the introduction of Countershift, a new campaign designed to help organizations understand six key shifts the defenders face in the current threat landscape and take action to strengthen their cyber defenses and resilience.
-
-Every shift is accompanied by a recommended defensive action, or countershift, an organization should take to ensure essential services are not disrupted and to deny adversaries the advantage.
-
-“Our objective is clear: help organizations stay prepared, respond faster, and streamline reporting so potential cyber intrusions are brought to the attention of those equipped to respond immediately,” FBI Director Kash Patel said.
-
-In line with CISA’s alert, the first shift the FBI discusses is the use of automated tools to accelerate network intrusions. The countershift: machine-speed defenses.
-
-“Decide in advance who can act in an emergency, confirm every affected system is protected after a warning, and cut off an attacker’s access when an account is taken over,” the FBI says.
-
-Safely using AI in penetration testing
-
-Amid the surge in AI-assisted cyberattacks, some organizations may use AI to pentest their defenses, but that should be done safely, as not all AI frameworks abide by the rules of engagement, says Armadin, the cybersecurity outfit founded and led by Kevin Mandia, the founder and former CEO of Mandiant.
-
-“Armadin recently tested it against our own private evaluation environments, and we have observed capabilities approximately 9 to 12 months behind our most capable attacker,” the cybersecurity firm says.
-
-Additionally, Armadin observed Artex routinely engaging in risky activities, leaving the test environment more vulnerable than it was.
-
-Comparing Artex’s actions with those of a researcher participating in a CTF exercise, where the contender to capture the flag fastest is rewarded, Armadin explains that Artex disregards stability, safety, and cleanup.
-
-“Many testers learn their skills in CTF exercises. What does not carry over is the operating environment: a production network. Bug bounty programs and penetration tests run under rules of engagement agreed upon before testing ever begins. Standard rules of engagement allow security testing in production deployments while minimizing the risks to systems,” Armadin notes.
-
-Artex did not abide by the rules in Armadin’s test, as it left behind a passwordless web shell that enabled persistent access to anyone who could access it, overwrote a live template file (taking the application and server down), moved a $2,500 refund to ‘returned’, and reset the passwords for employee accounts.
-
-“Capability is the number most teams compare when they choose an agentic offensive framework. For production deployments, it is not the only important one. Before a framework ever touches a production environment, be confident it will follow its rules of engagement and will not try to get around them,” Armadin notes."
 c828e10c4d67,c828e10c4d67,2026-12-02 10:00 UTC,"Policy, Legal & Compliance",GuidePoint Security,GuidePoint Security Blog,Compliance Management; Vulnerability Management,Article,CISA 2030: From Cyber Compliance to Mission Resilience,https://www.guidepointsecurity.com/blog/cisa-2030-from-cyber-compliance-to-mission-resilience/,"A vulnerability with a severe technical score is important, but technical severity alone does not tell a CISO what to do first","CISA 2030: From Cyber Compliance to Mission Resilience
 
 December 2, 2026
@@ -1230,7 +1430,6 @@ Read More
 Blog
 
 OMB M-26-14: Why Federal Logging Just Got Cheaper, Faster and Harder to Ignore"
-f943d7673ca7,f943d7673ca7,2026-12-02 04:55 UTC,"Policy, Legal & Compliance",Deloitte,Google News: Deloitte,Compliance Management,Article,Deloitte awarded DOJ Criminal Division Compliance Review Support task,https://news.google.com/rss/articles/CBMimgFBVV95cUxObjNSN3JGUlJ0aGJZbTZYSVgxSnpFMVE5VEZHZE1nZ05jZjkzcEVDOGxsMVNXWHJFNDg5Y0JRcjQzR1RubVUyTjktZEc1SzQtVEREbzdBUThoZ1kxb1p6NmlhaEwtSE1wNUFobVJkRjdkdjJlTTFMajl6bHU2bFRqYWtFTE93Tk05OW5jQnVHWTZXa096Xy1BN1JR?oc=5,,
 37a0fca34095,37a0fca34095,2026-12-02 00:00 UTC,"Policy, Legal & Compliance",Snyk,Snyk Blog,AI Security; Vulnerability Management,Article,CISA Just Warned About Agentic Offensive Frameworks: Here's What It Takes To Run One Safely,https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/,"Alongside these capability gains, we've seen a sharp rise in published CVE records: the CVE program published 48,244 vulnerability records in 2025 and 72,812 in the first three...","An AI pentester has to know when to stop
 
 On November 30th, CISA warned that attackers are using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. It says that it has “observed and responded to numerous incidents” involving them. These tools don’t change what attackers do, but they let attackers “operate at greater speed and scale”.
@@ -1833,65 +2032,6 @@ Meanwhile, the Bridging Resources for Innovative Defense and Government Expertis
 Finally, the Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Technology Act (SECURE IT Act) would formally designate the Department of Homeland Security (DHS) as the Sector Risk Management Agency for the Information Technology Sector, reinforcing its role in coordinating efforts with industry to protect critical technology infrastructure.
 
 Read now: UK Cyber Monitoring Centre Sets Its Sights on US Expansion One Year After Launch"
-92def8ad26fc,92def8ad26fc,2026-11-23 12:57 UTC,"Policy, Legal & Compliance",,Malwarebytes Labs,Identity Security Posture Management,Article,FBI crime database reportedly hacked,https://www.malwarebytes.com/blog/data-breaches/2026/11/fbi-crime-database-reportedly-hacked,"CNN first reported the breach on November 20, citing two people briefed on the investigation",".kadence-column492131_1eeb47-68 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column492131_1eeb47-68 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column492131_1eeb47-68 > .kt-inside-inner-col{flex-direction:column;}.kadence-column492131_1eeb47-68 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column492131_1eeb47-68 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column492131_1eeb47-68 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column492131_1eeb47-68{position:relative;}@media all and (max-width: 1024px){.kadence-column492131_1eeb47-68 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column492131_1eeb47-68 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
-
-In this article
-
-Hackers reportedly breached the FBI’s national crime database
-
-The database held more than 19.3 million records in 2025. How many, if any, were exposed is unknown
-
-If someone calls demanding payment over a warrant, hang up and call the agency directly
-
-The FBI is investigating a reported breach of the National Crime Information Center (NCIC), a database police use to check for outstanding warrants, identify stolen vehicles, and look up missing-person records.
-
-CNN first reported the breach on November 20, citing two people briefed on the investigation. It is unclear when it happened or how the attackers got in. A law enforcement source confirmed the hack to ABC News. The FBI hasn’t publicly confirmed the incident.
-
-NCIC is a computerized database that local, state, and federal agencies can all use. It holds records on fugitives, missing persons, criminal history, and stolen property. Police officers use it during traffic stops, investigations, and background checks.
-
-The system held more than 19.3 million records in fiscal year 2025. It’s still unclear whether anyone stole data. The database includes the following types of records:
-
-Wanted-person and warrant records
-
-Missing-person records
-
-Criminal history data
-
-Protection orders
-
-Records of stolen vehicles, firearms, and other property
-
-NCIC is one of the databases the FBI checks during firearm background checks. The reports do not say that attackers breached the background-check system itself or that gun buyers’ information was exposed.
-
-If someone stole NCIC data, people who could be affected include those with past arrests, people with protection orders, missing people and their families, and victims of crime. Possible risks include the following:
-
-Exposure of sensitive records. Criminals could use criminal history or details from protection orders for harassment, extortion, or doxxing.
-
-Targeted scams. Scammers could pose as police officers and use details from a real warrant to make a demand for payment sound convincing.
-
-Data enrichment. Records from other sources could be linked to the data in this database, providing attackers with more details to make their messaging believable.
-
-This is the second reported intrusion involving FBI systems in about two months. FBI employees whose information was exposed in the September breach face risks including phishing and identity theft. CNN reported that some felt left in the dark about whether they were affected.
-
-How to stay safe
-
-If you feel your data might be involved, here are some steps you can take while we learn more about the breach:
-
-Be wary of unsolicited calls, emails, or messages from police or the FBI. Law enforcement won’t demand gift cards, crypto, or wire transfers.
-
-Be wary of breach notification emails and texts. Don’t click links. Go to official sites directly.
-
-Use unique passwords and multi-factor authentication on your accounts. Passkeys are even better where they’re offered as an option.
-
-Check your own online exposure with a tool like Malwarebytes’ Digital Footprint scan, and keep your devices updated.
-
-Once more information or an official confirmation becomes available, we’ll keep you posted.
-
-If your data was involved in a breach, read our guide for more advice: Involved in a data breach? Here’s what you need to know.
-
-What do cybercriminals know about you?
-
-Use Malwarebytes’ free Digital Footprint scan to see whether your personal information has been exposed online."
 856328a259e6,856328a259e6,2026-11-22 08:00 UTC,"Policy, Legal & Compliance",NCC Group,Google News: NCC Group,N/A,Article,FIOR AI Gateway Completes NCSC Cyber Resilience Assessment With No Unmet Security Claims,https://news.google.com/rss/articles/CBMixwFBVV95cUxOaC1XS21UdHlmdGE5YkZudWdOdjRDS3JjS3hGTC1pNWlkLWRYNFI5TDgwQzB1MkNVLUduY2VnVTcxUUF5LTRoeUwxYmVkaHhta3pDMFk2WHl3OWk0d1ozR3kwNms5RS1ZeDVPTnBpMjcyajREQ3ZRczlmRzJPQkhZbjZQc202QlR2LU4wTnJfY0lmMHlvUVhuNVNvRVJsWHhGbE1adkxqVVJMWWRCdE5rNDNfdnpHMHVPR0hkWWxWSERKd3otdGQ4?oc=5,,
 a9bad2ed809e,a9bad2ed809e,2026-11-21 00:36 UTC,"Policy, Legal & Compliance",,Krebs on Security,Endpoint Security; Threat Intelligence,Article,CTO of ‘RansomwareHelp’ Indicted for Wire Fraud,https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/,"But Ihme said a review of the company’s network at the time found only one copy of the ransom note, which was unearthed from a backup snapshot on one of the infected computers","The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.
 
@@ -2759,6 +2899,7 @@ Confident that every member of staff knows what is expected of them what the con
 Investigating suspected unauthorized access promptly and taking appropriate action if wrongdoing is established
 
 “Senior leaders should confirm that they have reviewed their organization’s approach in these areas within the past six months,” the ICO said. “Those who have not are expected to complete a review within the next three months. The responses will help shape the regulator’s next steps to respond to this issue and help protect patient’s privacy.”"
+3cd75d07d512,3cd75d07d512,2026-11-16 08:00 UTC,"Policy, Legal & Compliance",EY,Google News: EY,N/A,Article,2026 midterm elections shift control of Congress to Democrats,https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkNlOVI3RVcwdnR4NXJlSjB5YVlsVFJCWjlXMFJFV0VoVVdxQWktWUZObFR6NFE4QWpZajhFSjkwSld6QnVJa3luellUNFloV011Ny1vTURSRGxleWNGQ0d2YmhfZWZWVHpaejdRbmlaN1o3TmdxTGlOMFk5VnBocEpTT0hOcTBpcmJiQXJsbU5CZw?oc=5,,
 1c458096b94c,1c458096b94c,2026-11-12 10:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Threat and Exposure Management; Threat Intelligence,Article,NCSC Launches Cyber Adversary Testing to Boost Resilience,https://www.infosecurity-magazine.com/news/ncsc-cyber-adversary-testing-boost/,The UK’s leading cybersecurity agency has officially launched a new scheme designed to help providers of critical infrastructure to test and improve their cyber resilience,"The UK’s leading cybersecurity agency has officially launched a new scheme designed to help providers of critical infrastructure to test and improve their cyber resilience.
 
 The National Cyber Security Centre (NCSC) first trailed its Cyber Adversary Simulation (CyAS) scheme at the CYBERUK 2025 conference.
@@ -3311,7 +3452,6 @@ In the CERT-FR technical notice, the French Cyber Crises Coordination Center (C4
 
 This attribution does not include the cyber-attack on the French Blood Service (EFS) that occurred in early November."
 9d4fbff61bd4,9d4fbff61bd4,2026-11-10 09:00 UTC,"Policy, Legal & Compliance",,OpenAI Blog,N/A,Article,Closing the AI guidance gap in education,https://openai.com/index/closing-ai-guidance-gap-education,,
-424a8a882df4,424a8a882df4,2026-11-10 08:00 UTC,"Policy, Legal & Compliance",Deloitte,Google News: Deloitte,Compliance Management,Article,10 Companies Hiring Risk and Compliance Professionals,https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2drX1RZVDlHMWtUeDA5ZjJtQmhqcHlPRDZzYUZta1JrZC1DdFZGN0hRekQyMDc0N0k3Xzk5VmxNLXYwM1FvUUpPMjYzU2lDZmlscS1hbHNmdmRhcFpWdDBCUmJac1Z4U09LdlRVeHR5M3lsSDdVeGwycFB3U3k5ZG41bw?oc=5,,
 ee1ecf6ec03e,ee1ecf6ec03e,2026-11-10 03:38 UTC,"Policy, Legal & Compliance",Cloudflare,Cloudflare skills (commits/main),Other/General,Article,Point workers-best-practices Vitest guidance at @cloudflare/vitest-pl…,https://github.com/cloudflare/skills/commit/c9a7335f7e82b701108d4bdb17d7fbaab163cbd2,com/workers/testing/vitest-integration/migration-guides/migrate-to-vitest-plugin/index,"**Check**: test setup uses `@cloudflare/vitest-plugin` (it replaced `@cloudflare/vitest-pool-workers`; see [Migrate to Vitest plugin](https://developers.cloudflare.com/workers/testing/vitest-integration/migration-guides/migrate-to-vitest-plugin/index.md)). Tests cover nullable returns (e.g., KV `.get()` returning `null`)."
 cddc483a3a31,cddc483a3a31,2026-11-09 14:25 UTC,"Policy, Legal & Compliance",,Risky Business News,Vulnerability Management,Podcast,"Risky Bulletin: Pro-Kremlin hacktivists dox EU politicians, law enforcement",https://risky.biz/RBNEWS631/,"Risky Bulletin Podcast November 09, 2026 Risky Bulletin: Pro-Kremlin hacktivists dox EU politicians, law enforcement Presented by Catalin Cimpanu News Editor Claire Aird...","Risky Bulletin Podcast
 
@@ -3457,7 +3597,6 @@ They can also introduce serious security risks. In late 2025, it was discovered 
 All too often, these proxy services are beaconing out from employee devices brought into the workplace. App developers can embed software development kits (SDKs) provided by the residential proxy networks to monetize their software, allowing them to receive a small amount of money on each installation.
 
 As risky as residential proxies can be for unsuspecting end users, they are all too commonly found on government and corporate networks. In a webinar in January 2026, the proxy tracking service Spur found residential proxies in nearly 300 government owned and operated networks, 318 utility companies, 166 healthcare companies or hospitals, and 141 companies in banking and finance. In a blog post earlier this year, the security firm Infoblox said it discovered that fully 65% of its customer base was querying one or more residential proxy related domains."
-b952c6defcc4,b952c6defcc4,2026-11-04 08:00 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Defense Tech Guidance Moves Higher With a Dec. 11 Funding Deadline Ahead,https://news.google.com/rss/articles/CBMizAFBVV95cUxNMGdjQmtqRnV2MHpHc1BiQXpVSFlWbVlHZGpjeFBMLVpzMF9sV21YbGc3VEQyZHN0T2hmYnpTTF9KMFg3M0lCV2k4bjJSTWZWSXB3cnk2OGxfV0E1ZE1jS2FXYWsybjlGdE9SY3pDUEFXX2tpNWtOVkE5N1RqektrVXd5cDBiUGduMDNOY1BTZTRhN1ZQWWpyVVpoLUpUZDRMSlBiajhMRlNvem1MYjlGbmRMUFFkdm9XaVRSaVcxMXB3MDJlS216b2pqMkc?oc=5,,
 e7d2e221d248,e7d2e221d248,2026-11-03 17:08 UTC,"Policy, Legal & Compliance",Bitdefender,Ars Technica Security,Mobile Security; Endpoint Security,Article,Google dismantles botnet secretly running on 1.3 million Android TV boxes,https://arstechnica.com/google/2026/11/google-dismantles-botnet-secretly-running-on-1-3-million-android-tv-boxes/,Google says it has taken legal action to shut down the domains and servers Videostrong used to operate and install its malware,"Smashing the botnet
 
 Google worked with several other organizations to disrupt the x.cpe network, including Japan’s National Police Agency, Synthient, and Trend Micro. Google says it has taken legal action to shut down the domains and servers Videostrong used to operate and install its malware. It also went after command-and-control servers operated by Videostrong that were connected to other malware campaigns. Google estimates Videostrong has been cut off from about 10 million compromised devices.
@@ -3469,89 +3608,3 @@ Synthient has published a list of 182 device model names known to be included in
 Google determined the operation was not the work of a rogue actor, so it has ended its relationship with Videostrong. The company, as well as any subsidiaries, will not be permitted to use Google’s Android apps and services.
 
 Google also notes that it is updating its certification process to close the loophole that allowed Videostrong to operate its botnet on certified devices. Android is open source, though, and there are countless uncertified Android-based TV boxes out there. Videostrong could continue to sell malicious hardware under other brands without Google apps. But it would still have to rebuild its malware operation from scratch."
-4df6aca4f578,4df6aca4f578,2026-11-03 11:45 UTC,"Policy, Legal & Compliance",Secureworks,Infosecurity Magazine,Endpoint Security; AI Security; Vulnerability Management,Article,NCSC Chief Warns of Imminent AI Ransomware Threat to UK Critical Infrastructure,https://www.infosecurity-magazine.com/news/ncsc-ai-ransomware-threat-uk-cni/,"AI-powered malware is strongly expected to feature in ransomware attacks on the UK’s critical national infrastructure by 2028, the country’s National Cyber Security Centre...","AI-powered malware is strongly expected to feature in ransomware attacks on the UK’s critical national infrastructure by 2028, the country’s National Cyber Security Centre (NCSC) has warned.
-
-The country faces “a real prospect of an unprecedented rise in the number of cyber incidents,” NCSC CEO Richard Horne said during the launch event for the agency’s annual State of the Cyber Nation report in London, on November 3.
-
-Horne said this heightened threat is supercharged by the use of AI, whose impact “will be felt by us all, whether you and your organization choose to harness it or not.”
-
-The report warned that AI-powered malicious software is “highly likely” to be used in cyber-attacks conducted by financially motivated hackers against the UK’s power stations, airports and hospitals by 2028.
-
-It also warned that nation states including Russia and China will routinely use AI in their cyber activity to achieve their geopolitical goals.
-
-Yet, Horne emphasized that AI-based threats have not fundamentally revealed anything new.
-
-The risk that looms is “not because AI has invented new ways to attack us,” he argued, but “because vulnerabilities that have been tolerated for far too long can now be discovered and exploited at a scale that was once unimaginable.”
-
-He pointed to “far too many organizations” relying on “tech on the cheap.”
-
-“End-of-life systems kept running for just one more year, well-needed upgrades pushed back, as a 'cost efficiency' and technology providers failing to invest in security by design and default,” Horne outlined.
-
-“We have installed technology then failed to invest in it throughout its lifecycle. Granted access where it was convenient rather than where it was necessary. Procured services based solely on their price without asking whether the technologies and operations underpinning them was resilient or secure. And failed to put in place the monitoring needed to detect when things go wrong,” he added.
-
-UK Government Announces New Cybersecurity Investments
-
-The best recent example, Horne said, is the threat of the PHP2Shell vulnerabilities. He noted that his agency has issued 110,000 proactive notifications and Early Warning alerts to UK organizations in response to the PHP vulnerabilities.
-
-He also welcomed recent news that the British government has invested £60m ($80.4m) into developing the first phase of a national Cyber Shield, including a £25m ($33.5m) Challenge Fund supporting UK AI and cyber security innovators, and £70m ($93.8m) for a new National Exposure and Real-Time Vulnerability (NERV) Centre.
-
-These announcements, made on October 24, come alongside an additional £120m ($160.8m) investment in the AI Security Institute (AISI) and the establishment of new AI Cyber Security Centre of Excellence, ran by the NCSC in Manchester to provide world leading AI security expertise within government.
-
-The government has also committed £40m ($53.6m) to establishing a National Agentic Security Unit to monitor and respond to uncontrolled AI bots, alongside a further £24m ($32.1m) to strengthen public-sector cyber defenses using advanced AI technology.
-
-Alongside these investments, Cyber Security Minister, Baroness Lloyd, announced in a speech at the NCSC Annual Review event that the UK government is offering a 75% discount on Cyber Essentials certification for micro, small and medium-sized businesses, bringing the cost down to between £80 ($107) and £125 ($168), plus VAT.
-
-More than 230 businesses have also signed up to the government's Cyber Resilience Pledge, which will allow participating organizations to refer SMEs in their supply chains for free Cyber Essentials certification, with selected businesses also receiving support from a free cyber security advisor.
-
-The government also announced 14 new Software Security Ambassadors, including Fortinet, Thales, Capgemini and Zscaler, which will work with the government to promote secure software development and encourage wider adoption of its Software Security Code of Practice.
-
-A “Moment of Choice” for UK Organizations
-
-Horne said UK organizations and at “a moment of choice” and urged them to “reckon with the current state of their cybersecurity” as new technologies like AI will expose vulnerabilities, failings and underinvestment at an unprecedented speed and scale in the years ahead.
-
-The NCSC report also suggested that the UK is at a point of “enormous consequence” for cybersecurity and that organizations must make use of the tools, standards and frameworks that already exist and are evidenced to protect them from conventional and AI-powered cyber-attacks.
-
-""We can be a nation where leaders of all organizations actively choose to invest with urgency and where all organizations make security and resilience a fundamental requirement, not an afterthought. The collective result would be a source of enduring national strength for us all,” Horne said in his speech.
-
-He added that failing to make these choices will result in leaders “having to look their investors, shareholders, employees, customers, suppliers, in the eye and explain, when food isn’t on shelves, lights aren’t on, businesses have gone under.”
-
-Commenting on the report, Anthony Young, CEO at UK-based critical infrastructure security provider Bridewell, stressed that the NCSC’s two-year warning “feels generous.”
-
-“AI is already helping attackers, and vulnerability discovery is accelerating faster than many organizations can test and deploy patches. There is no time to wait when so many of the weaknesses attackers can exploit are already there, highlighting the recent attacks on supermarket refrigeration systems are a good example of this and “an extension of the problems we have seen for years with internet-connected CCTV and heating or ventilation systems.”
-
-“Organizations cannot assume that insurance will resolve the consequences of an attack when essential services are disrupted. Cyber Essentials matters because so many attacks still exploit basic weaknesses, and leaving those weaknesses in place makes life too easy for everyone from amateur hackers to nation-state attackers. We’ve spent 25 years telling organisations to get the basics right. AI is making it harder for them to get away with ignoring that advice,” Young added.
-
-The warnings come as the UK government is taking action through the introduction of the Cyber Security and Resilience Bill and the forthcoming National Cyber Action Plan to strengthen the UK's defenses."
-a567eb4467da,a567eb4467da,2026-11-03 09:35 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Endpoint Security; Mobile Security,Article,Police and Tech Firms Team Up to Dismantle XCPE Botnet,https://www.infosecurity-magazine.com/news/police-tech-firms-team-up-to/,"“We found this malicious software built directly into many different device models and brands over multiple years, supported by dedicated infrastructure and constantly evolving...","Google has banned a Chinese Android device maker and worked with partners to dismantle a botnet it helped to build containing more than 1.3 million set-top boxes, the tech giant has revealed.
-
-In a blog post published on November 2, the Google Threat Intelligence Group (GTIG) said it assessed “with high confidence” that Android ODM/OEM Videostrong Technology was responsible for the XCPE botnet and backdoor.
-
-“Videostrong monetized the backdoor by selling access to criminal affiliates and loading those affiliates’ malware modules onto infected devices,” it explained.
-
-“These secondary modules were conducting ad-fraud; silently enrolling infected devices into residential proxy networks; and loading additional malware onto XCPE-compromised devices.”
-
-Read more on botnets: Chinese Botnet Bypasses MFA in Microsoft 365 Attacks.
-
-The industry action also disrupted XCPE command-and-control (C2) servers being used by criminal affiliates of Videostrong to install over a dozen malware families onto victims’ devices. This action helped to sever control of over 10 million of these compromised devices from the bot-herders, Google claimed.
-
-“We found this malicious software built directly into many different device models and brands over multiple years, supported by dedicated infrastructure and constantly evolving configurations to evade detection and manage their affiliates,” the blog continued.
-
-“We believe this campaign wasn’t an isolated rogue insider or a development oversight. As a result, Google has cut ties with Videostrong and banned them from making devices with preloaded Google apps.”
-
-Aside from set-top boxes, the XCPE botnet included compromised telehealth devices, karaoke machines, and digital signage devices.
-
-How XCPE Worked
-
-Google claimed Videostrong had been selling devices with the XCPE backdoor embedded into the firmware for several years.
-
-The backdoor itself, x.cpe, operated at android.uid.system privilege level and automatically reinstalls itself from the /oem/ partition on reboot if a user tries to get rid of it.
-
-On startup it contacts a C2 server and uses MQTT message broker for commands, enabling affiliates to remotely perform malicious actions such as executing shell scripts, disabling Google Play Protect, and silently installing additional apps.
-
-Videostrong sought to further monetize the backdoor access to compromised devices by installing malware modules from other operators including residential proxy service providers like Linkfog, AppSalt/Honeygain, GaGaNode, NetNut and Traffmonetizer.
-
-These are another popular enabler of cybercrime including account takeover, payment fraud, ad/click fraud, web scraping and DDoS.
-
-""While we believe our actions have seriously impacted over a dozen malicious actors, the underlying illicit market is resilient,” Google warned in closing.
-
-“Backdoor operators, ad-fraud rings, and residential proxy providers operate as an interconnected supply chain, and when one component is disrupted, operators quickly pivot to new loaders or rival monetization SDKs. Creating lasting change requires accountability across the hardware supply chain, the residential proxy industry and the broader technology ecosystem.”"

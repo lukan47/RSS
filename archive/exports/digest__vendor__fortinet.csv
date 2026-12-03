@@ -1,4 +1,21 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ca76e6f79414,2da76c031fe3,2026-12-03 16:00 UTC,Business & Industry News,Fortinet,Fortinet Blog,Email and Collaboration Security,Article,Fortinet Named a Visionary in the 2026 Gartner® Magic Quadrant™ and Critical Capabilities for Email Security Report,https://feeds.fortinet.com/~/975775319/0/fortinet/blogs~Fortinet-Named-a-Visionary-in-the-Gartner-Magic-Quadrant-and-Critical-Capabilities-for-Email-Security-Report,"As AI makes convincing phishing campaigns easier to launch, organizations should assess how their email defenses work alongside the controls protecting browsers and...","Flexible Deployment for Different Email Environments
+
+Email architectures, regulatory requirements, and operational needs differ across organizations. FortiMail offers several deployment models, including API-based integrated cloud email security, email security gateways deployed as appliances or virtual machines, and cloud-hosted gateways.
+
+Organizations can add API-based protection for Microsoft 365 and Google Workspace without modifying MX records or rerouting inbound mail.
+
+Organizations operating in highly regulated or air-gapped environments, including government agencies and critical infrastructure operators, can keep email security fully on-premises and under their control.
+
+Managed security service providers can leverage multitenant capabilities to deliver email security services at scale.
+
+As AI makes convincing phishing campaigns easier to launch, organizations should assess how their email defenses work alongside the controls protecting browsers and collaboration tools. A compromised mailbox can put any application that trusts the account at risk.
+
+Download the Gartner Magic Quadrant and Critical Capabilities for Email Security 2026 report to explore Gartner assessment of the market and learn more about Fortinet’s evaluation.
+
+Gartner, Magic Quadrant for Email Security Platforms, Max Taggett, Franz Hinner, Deepak Mishra, 23 November 2026.
+
+Gartner and Magic Quadrant are trademarks of Gartner, Inc. and/or its affiliates. Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose."
 af8f6ad49103,2da76c031fe3,2026-12-02 16:00 UTC,Business & Industry News,Fortinet,Fortinet Blog,Other/General,Article,Fortinet Named a Challenger in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems,https://feeds.fortinet.com/~/975426845/0/fortinet/blogs~Fortinet-Named-a-Challenger-in-the-Gartner-Magic-Quadrant-for-Integrated-Security-Operations-Center-Systems,"FortiGuard teams continually update its threat detection analytics, automation playbooks, reports, and other content to help customers keep pace with emerging threats","Powered by FortiGuard Labs
 
 FortiGuard Labs expertise and services are integral to FortiAnalyzer. FortiGuard teams continually update its threat detection analytics, automation playbooks, reports, and other content to help customers keep pace with emerging threats. Ongoing updates to indicators of compromise (IOCs) and other services support threat investigation and hunting. Meanwhile, the FortiGuard Outbreak Detection Service provides timely intelligence on global threat outbreaks, automatically updating FortiAnalyzer with relevant detection analytics and reports.
@@ -400,49 +417,6 @@ Gartner, Magic Quadrant for Security Information and Event Management, Eric Ahlm
 Gartner, Magic Quadrant and Peer Insights are trademarks of Gartner, Inc. and/or its affiliates. Gartner Peer Insights content consists of the opinions of individual end users based on their own experiences, and should not be construed as statements of fact, nor do they represent the views of Gartner or its affiliates. Gartner does not endorse any vendor, product or service depicted in this content nor makes any warranties, expressed or implied, with respect to this content, about its accuracy or completeness, including any warranties of merchantability or fitness for a particular purpose.
 
 This graphic was published by Gartner, Inc. as part of a larger research document and should be evaluated in the context of the entire document. The Gartner document is available upon request from Fortinet."
-ab9168474979,ab9168474979,2026-11-18 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Network Security; AI Security; Server & Workload Protection; Data Security Posture Management,Article,Fortinet Brings Network Security to Microsoft Sovereign Private Cloud on Azure Local,https://feeds.fortinet.com/~/973288235/0/fortinet/blogs~Fortinet-Brings-Network-Security-to-Microsoft-Sovereign-Private-Cloud-on-Azure-Local,Potential Future Tenant Isolation Microsoft has announced multitenancy as a future Azure Local capability,"At Microsoft Ignite 2026 in San Francisco, Fortinet will discuss integrating FortiGate VM with Microsoft Azure Local. Even when an AI application runs locally, it can still query sensitive records, communicate with other workloads, and send requests to external services. With FortiGate VM validated for Azure Local, security teams can inspect traffic between workloads and set rules governing which connections can cross network boundaries. Organizations in highly regulated industries, the public sector, and critical infrastructure can deploy Fortinet’s network security capabilities alongside their sensitive workloads in sovereign private cloud environments.
-
-Why Sovereignty Matters in the Era of Agentic AI
-
-Traditional approaches to digital sovereignty focused heavily on data residency—the idea that data must remain within a defined geographic boundary. Large language models (LLMs) and agentic AI broaden these concerns to include systems that can make decisions, carry out tasks, and trigger actions across applications.
-
-When organizations deploy AI agents, they grant them the authority to navigate enterprise systems, query local data, and interact with external applications. If these workflows rely on a centralized public cloud, organizations must account for three risks.
-
-Operational control: AI training or inference can transfer data across borders, depending on where models process requests and where supporting services are hosted.
-
-Data exposure: Sensitive prompts, proprietary model weights, and other intellectual property can be exposed through unauthorized access. Organizations also need to understand which operators can access those assets and which jurisdictions govern that access.
-
-System disruption: Network outages or geopolitical disruptions can cut off access to public cloud data centers and interrupt workflows that rely on them.
-
-Organizations need to understand where their AI models run, who manages the underlying infrastructure, what actions the systems can take, and how critical processes will continue when operating conditions change.
-
-FortiGate Integrates with Azure Local
-
-Azure Local is a hybrid infrastructure solution that brings Microsoft cloud capabilities to customer-managed environments, including support for disconnected operations. Organizations using Microsoft’s Sovereign Private Cloud to run mission-critical applications locally can also deploy FortiGate VM, Fortinet’s virtual next-generation firewall (NGFW), in that environment.
-
-FortiGate VM can inspect traffic across Layers 4–7, help block potential threats, and support network segmentation. It can help organizations protect traffic entering or leaving the environment, as well as traffic moving laterally within it.
-
-FortiGate VM has been validated for Microsoft Azure Local for firewalling and network visibility.
-
-How the Partnership Supports Sovereignty and Compliance Objectives
-
-Organizations in finance, defense, healthcare, and government often need to meet specific requirements for data movement, workload isolation, and the services that can operate independently of the public cloud. FortiGate VM on Azure Local provides capabilities organizations can use to help them address their requirements in three areas:
-
-1. Network Security and Compliance
-
-FortiGate on Azure Local can help organizations enforce their segmentation policies to restrict communication between sensitive workloads. Security teams can inspect traffic, limit connections across network boundaries, and log activity for investigations and compliance reviews. For example, a healthcare organization may configure which applications connect to systems that process patient data and log the connections it allows.
-
-2. Potential Future Tenant Isolation
-
-Microsoft has announced multitenancy as a future Azure Local capability. Once available, organizations serving different business units, agencies, or customers could use FortiGate VM to enforce network policies at each tenant’s defined boundaries. This scenario is not available today.
-
-3. Operational Resilience in Disconnected Environments
-
-Operational independence means critical systems can keep running during disconnected operations or network disruptions. Separately from the Azure Local validation described above, in supported disconnected deployments, FortiGate VM can continue enforcing locally configured policies and inspecting traffic between local workloads.
-
-FortiGuard Labs conducts research worldwide, and organizations can deliver critical FortiGuard Security Services across their own networks. FortiManager can serve as a local FortiGuard server, providing antivirus and intrusion prevention system (IPS) updates, along with web and email filtering ratings and lookups. This gives managed FortiGate devices a local source for services backed by global threat research.
-
-In fully air-gapped environments, administrators can manually import supported update packages. Where connectivity is permitted, FortiManager can synchronize those updates with the FortiGuard Distribution Network."
 1078ce59de2e,1078ce59de2e,2026-11-18 14:00 UTC,General Security News,Fortinet,Fortinet Blog,AI Security,Article,Issues Shaping Cybersecurity in 2027: Predictions from FortiGuard Labs,https://feeds.fortinet.com/~/973288229/0/fortinet/blogs~Issues-Shaping-Cybersecurity-in-Predictions-from-FortiGuard-Labs,"Our 2027 outlook builds on that foundation, comparing last year’s predictions with observed threat activity and exploring how emerging developments could shift attackers’...","Security leaders preparing for 2027 need to understand how delegated access and authority shape their exposure so they can identify where stronger controls and investment are needed. As organizations integrate AI more deeply into their operations, they grant agents access to critical resources such as email, internal documents, and business applications. Some of these agents also have authority to update records, send information, or initiate transactions. While these capabilities can improve productivity, an attacker who hijacks an agent can also exploit its legitimate permissions to steal data or manipulate business processes.
 
 Our new FortiGuard Labs report, Cybersecurity Predictions for 2027: Emerging Threats and Evolving Defensive Priorities, examines these developments and what they mean in the year ahead. It explores how attackers will exploit increasingly capable AI systems, how criminal services will evolve, and how organizations can prepare now.

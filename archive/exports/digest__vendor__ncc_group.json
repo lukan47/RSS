@@ -1,8 +1,8 @@
 {
   "vendor": "NCC Group",
-  "generated": "2026-12-03 14:57 PHT",
-  "timestamp": "2026-12-03T07:01:07.513963+00:00",
-  "article_count": 10,
+  "generated": "2026-12-04 00:29 PHT",
+  "timestamp": "2026-12-03T16:35:20.343974+00:00",
+  "article_count": 9,
   "articles": [
     {
       "id": "856328a259e6",
@@ -14,22 +14,6 @@
       "source": "Google News: NCC Group",
       "title": "FIOR AI Gateway Completes NCSC Cyber Resilience Assessment With No Unmet Security Claims",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaC1XS21UdHlmdGE5YkZudWdOdjRDS3JjS3hGTC1pNWlkLWRYNFI5TDgwQzB1MkNVLUduY2VnVTcxUUF5LTRoeUwxYmVkaHhta3pDMFk2WHl3OWk0d1ozR3kwNms5RS1ZeDVPTnBpMjcyajREQ3ZRczlmRzJPQkhZbjZQc202QlR2LU4wTnJfY0lmMHlvUVhuNVNvRVJsWHhGbE1adkxqVVJMWWRCdE5rNDNfdnpHMHVPR0hkWWxWSERKd3otdGQ4?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "0efd57967557",
-      "story": "0efd57967557",
-      "podcast": false,
-      "date": "2026-11-20T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "NCC Group",
-      "source": "Google News: NCC Group",
-      "title": "UK MPs Warn Country Lags Behind Cyber Threats",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rc2tMcU5jcHkxTVl1cW1JSUpFTkxQekJnSVR3VTdCclItYVJjZTFudUJGSFhRb2hIMmM5STMza0w0ZUpoRzB5cGRSdGhDMTQwZ0FMSE1XalRUenRrWWlOWHlscw?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -85,18 +69,19 @@
       "full_text": ""
     },
     {
-      "id": "b4792970c9f0",
-      "story": "b4792970c9f0",
+      "id": "72315d86da06",
+      "story": "72315d86da06",
       "podcast": false,
-      "date": "2026-11-16T08:00:00+00:00",
-      "category": "General Security News",
+      "date": "2026-11-14T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
       "vendor": "NCC Group",
       "source": "Google News: NCC Group",
-      "title": "From cybersecurity to governance, enterprises aren\u2019t dealing with AI risk",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbjBCR1Z3d3hXMENlY19JNFlMYTNhQ2x4WjdSQ0UxWUNGdVpoRVdxOVUzU0t5ZlpfcGt5U2plNTA1bEI2MHJadzZsRGM0Qmo2ZE15TnJXbjZyQTA5MGVOeFpvQkZFZjZHT1dRaFFMRUlvRzZwTkFhNHNxWTZFcjVJSURhUEJsZWxvbjhnTVoyOWE5Y2VMaUl4NU5oMHI1a29rZkE?oc=5",
+      "title": "Leader of Qilin, the world's most active ransomware group, unmasked",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUtYWUN3cE5JZVU0WXFuVjNXSmpSbWdjcGxOUzYySEVsMHQ2SVZUWVcwZ1JNYkxnbFNUaV9OQWVjbi01bTliRV9Xd1BTREk4N3g2SUU5V2RfTm1ha2hlN2RjcUx0YldTTTVwYlVpUll5MmpYUWlaUXEtSkU1blpvc2ZkSzdvOXJOYldqeFExd3drWGN1bWxPTmgwb0FWOG93Ull5S1RkQVBOY1VVT2xDXzZnZkFKRkE?oc=5",
       "context": "",
       "modules": [
-        "N/A"
+        "Threat Intelligence",
+        "Endpoint Security"
       ],
       "full_text": ""
     },

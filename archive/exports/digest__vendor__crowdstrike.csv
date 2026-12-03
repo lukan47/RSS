@@ -1,4 +1,70 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+4f45f7548bd2,4f45f7548bd2,2026-12-03 14:00 UTC,General Security News,CrowdStrike,OpenAI Blog,AI Security,Article,Intuit and OpenAI build NightFalcon to secure complex workflows,https://openai.com/business/customer-stories/intuit,"Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue","Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix."
+9d7153cd2620,9d7153cd2620,2026-12-03 00:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike Blog,Endpoint Security; AI Security; Code Security,Article,CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security,https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/,"In 2025, CrowdStrike acquired Pangea to strengthen its AI security portfolio, and in November 2026, CrowdStrike announced agreements to acquire Fiddler for AI agent...","CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for both Growth and Innovation among all vendors evaluated.
+
+“Its leadership reflects strong growth performance, the scalability of its unified Falcon architecture, and its ability to rapidly translate emerging customer requirements into new security capabilities,” Frost & Sullivan says of CrowdStrike.
+
+The endpoint is now agentic: humans, applications, and AI agents work side by side, and adversaries move across it faster than security teams can detect them. AI agents and coding assistants now execute scripts, touch files, and open network connections with user privileges, and much of their activity resembles malicious behavior. Supply chain attacks can introduce risk before code executes, whether a developer or an AI coding assistant installs the package.
+
+We believe this recognition reflects CrowdStrike’s sustained investment in AI-native protection, an early commitment to agentic endpoint security, and the power of the Falcon platform.
+
+Leading on Both Axes of the Frost Radar
+
+The Frost Radar benchmarks vendors on two indices. The Growth Index reflects a company’s growth performance and its ability to expand with customers, and the Innovation Index reflects how well it translates research and development into capabilities that address emerging needs. CrowdStrike scored highest on both.
+
+On innovation, Frost & Sullivan recognized CrowdStrike’s investment in capabilities such as CrowdStrike® Charlotte AI™ and CrowdStrike Falcon® Guardian ahead of established customer demand, particularly around AI-driven threats and shadow AI. In 2025, CrowdStrike acquired Pangea to strengthen its AI security portfolio, and in November 2026, CrowdStrike announced agreements to acquire Fiddler for AI agent observability and Dreadnode for automated AI security testing.
+
+As Frost & Sullivan notes, this approach “positions CrowdStrike to accelerate innovation, translate emerging security challenges into practical capabilities, and continuously strengthen endpoint protection through cross-domain intelligence and automation.”
+
+On growth, Frost & Sullivan noted that CrowdStrike’s established endpoint security offering “provides a foundation for its broader growth pipeline.” Customers can extend existing CrowdStrike Falcon® platform deployments into cloud, identity, browser, SaaS, AI, and software supply chain security on the same architecture, without deploying another sensor or console.
+
+Layered AI Detection Built for the Agentic Endpoint
+
+Frost & Sullivan highlighted how CrowdStrike’s foundation in AI-native endpoint detection and response has evolved: “CrowdStrike’s Falcon platform offers multiple detection layers, combining a primary on-sensor ML model with smaller, specialized models capable of operating offline.”
+
+The lightweight Falcon sensor captures granular runtime telemetry that informs AI-powered indicators of attack (IOAs) alongside behavioral detections. This telemetry captures the actions taken on the endpoint, whether by an employee, adversary, or AI agent. Cloud-scale models add analytical capacity and faster updates, and signal composition correlates events and detection outputs to expose complex attacks.
+
+AI agents are a new kind of actor on the endpoint. They run with user privileges, touch many files and data stores, and can behave in non-deterministic ways. Security must understand who or what acted and the intent behind it. Falcon Guardian, CrowdStrike’s AI detection and response (AIDR) solution, runs on the same Falcon sensor to identify agentic processes.
+
+As Frost & Sullivan explains, “Through Falcon Guardian, this context connects an AI agent’s prompt to the processes, file activity, and network connections it produces on the endpoint.” Teams can separate authorized AI behavior from malicious execution, cut false positives, and catch agent-specific patterns, with a record of what an agent did and what it was told to do.
+
+Key Falcon platform endpoint security capabilities include:
+
+Protect every endpoint with one Falcon sensor: The Falcon platform protects Windows, macOS, Linux, iOS, and Android devices and gives teams runtime visibility into what users, software, and AI agents do on each one.
+
+Stop advanced endpoint attacks: AI-powered IOAs and behavioral AI detect and stop ransomware, malware-free attacks, and hands-on-keyboard activity as they unfold.
+
+Secure AI agent activity at runtime: Falcon Guardian discovers approved and unknown AI agents, enforces AI governance policy, and detects prompt injection and malicious skills without another endpoint sensor or console.
+
+Stop software supply chain attacks at download: Real-Time Supply Chain Attack Protection blocks malicious npm and PyPI packages before embedded code can run, whether a person or an AI agent pulls them.
+
+One Unified Platform with Built-in Intelligence
+
+Frost & Sullivan noted that the Falcon platform’s “unified architecture enables endpoint telemetry and behavioral analytics to support capabilities across these adjacent domains, leveraging a shared data layer, detection engine, and response orchestration infrastructure.” A unified event schema and cloud correlation engine enrich every detection with cross-domain context. If an AI agent acts using a human or workload identity, interacts through the browser, and reaches cloud resources, the Falcon platform brings that context together at the endpoint.
+
+Every detection makes the platform smarter. CrowdStrike Falcon® Adversary OverWatch™ threat hunting spans tens of millions of endpoints and incident response findings feed back into models and preventive controls so coverage keeps expanding. Operating within customer-defined bounded autonomy, Charlotte AI triages detections with over 98% accuracy, measured against the decisions of CrowdStrike Falcon® Complete managed detection and response (MDR) experts, eliminating more than 40 hours of manual work per week on average.1 Analysts move from hands-on triage to oversight of automated response, keeping human judgment for policy, governance, and critical decisions.
+
+CrowdStrike makes it easy to adopt this coverage. CrowdStrike Falcon® Flex consolidates modules under a single agreement, Falcon Plus Bundles simplify adoption for mid-market teams, and cloud marketplace availability lets customers apply existing cloud commitments to security.
+
+Securing the Agentic Endpoint Where Modern Work Happens
+
+The endpoint is the enforcement point where people and AI agents now operate side by side, and adversaries are moving faster to exploit it. We believe CrowdStrike’s recognition as a Leader in the 2026 Frost Radar™: Endpoint Security affirms the strength of the Falcon platform: one lightweight Falcon sensor, one console, layered AI detection, and intelligence that compounds with every endpoint protected. As adversaries and AI reshape the threat landscape, CrowdStrike will keep translating what we see on the front lines into customer protection.
+
+Availability and licensing vary by Falcon module. Contact CrowdStrike for details on the capabilities included in your subscription.
+
+Additional Resources
+
+Read the 2026 Frost Radar™: Endpoint Security.
+
+Learn more about CrowdStrike Falcon endpoint security.
+
+Learn how CrowdStrike Falcon Guardian defines the next generation of AI security.
+
+See how CrowdStrike extends endpoint security to stop software supply chain attacks.
+
+Source: Frost & Sullivan, Frost Radar™: Endpoint Security, 2026
+
+1 Calculated by multiplying the average number of alerts triaged by Charlotte AI by a 5-minute triage time per alert as estimated by the Falcon Complete team. Individual results may vary based on factors such as total alert volume."
 a0a2d5b450cb,a0a2d5b450cb,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",CrowdStrike,CrowdStrike Blog,AI Security; Endpoint Security,Article,How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale,https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/,"SDM, which has seen real traffic during training, serves both with one threshold: few false alarms on traffic and a high detection rate on attack-heavy sets","Choosing the Threshold on Production Traffic
 
 A decision model returns a continuous score rather than a verdict, so its threshold can be set at any operating point. This is a big advantage for security teams, who can decide how many false alarms they can afford and tune to it. But it raises a question: Where to set it?
@@ -356,7 +422,6 @@ The graphic was published by Gartner, Inc. as part of a larger research document
 1 Gartner, Market Overview for Integrated Security Operations Center Solutions, Eric Ahlm, Angel Berrios, Andrew Davies, 27 March 2026.
 
 2 This number is a projected estimate of average benefit based on the company’s own internal analysis and recorded metrics provided by customers during pre-sale motions that compare the value of CrowdStrike with the customer’s incumbent solution. Actual realized value will depend on the customer's module deployment and environment."
-68c5216ca0b2,68c5216ca0b2,2026-11-24 19:48 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,Zscaler CEO: CrowdStrike Deal Will ‘Change The Way Cyber Is Done’,https://news.google.com/rss/articles/CBMiowFBVV95cUxPRkppOHMxLVdvdWd0MXQwTGFZU3FQTzdDWHhQVEFXcjhzQ1luaTZ0b2l6ZGUwclNVclo4U1Z5alh1RmtCSUV3VUt3Rld2bE1wR3RudXo0VHRDMFZDSy1IX0puN1ZKVzVublVVc3Z6YnZVOHJ3QnEwRmlfc3d3WWhKRFpuMC1iakJXMnNfWU5QSkdmMkNkQkFoOWs5eW5xUnFVazFj?oc=5,,
 69e0ce31e618,69e0ce31e618,2026-11-24 13:22 UTC,General Security News,CrowdStrike,The Register Security,Network Security,Article,"CrowdStrike splashes $44B on Zscaler, customers brace for the bill",https://www.theregister.com/security/2026/11/24/crowdstrike-splashes-44b-on-zscaler-customers-brace-for-the-bill/5311877,"The all-stock deal, announced on Monday, will see Zscaler shareholders receive 1","CrowdStrike has agreed to buy Zscaler for $43.9 billion in what would be the biggest cybersecurity acquisition on record, and customers are already bracing for pricier renewals. The all-stock deal, announced on Monday, will see Zscaler shareholders receive 1.135 CrowdStrike shares for every share they own, representing a 34 percent premium on Friday's closing price. The transaction dwarfs even Google's $32 billion acquisition of cloud security upstart Wiz. Buying Zscaler gives CrowdStrike a sizeable foothold in the network security market, where it will be going up against the likes of Palo Alto Networks and Fortinet. The plan is to combine Falcon's endpoint protection capabilities with Zscaler's zero-trust network security technology, giving customers a single platform for securing devices and the connections between them. Naturally, there's an AI angle to the biggest cyber deal in history. CrowdStrike reckons owning both technologies will allow it to keep tabs on what AI agents are doing on corporate devices, where they're connecting, and what data they're getting their hands on. CrowdStrike CEO George Kurtz described the proposed combination as ""cybersecurity’s operating system."" The acquisition also gives CrowdStrike's salespeople plenty to get excited about. Around 8,000 Zscaler customers don't currently buy CrowdStrike's wares, and the companies already have more than 2,000 customers in common. CrowdStrike reckons it can boost its annualized revenue by around $1 billion within 30 months of closing the deal by selling more products to the two companies' existing customers. Some of those customers, however, don't sound particularly keen on being cross-sold to. Over on Reddit's r/sysadmin subreddit, news of the purchase was met with a familiar set of concerns from IT professionals who've lived through big-ticket enterprise software acquisitions before. ""As a zscaler customer, this does worry me. Cost increase, forced move to Falcon, integration issues, etc,"" wrote one sysadmin. Another, whose organization already uses both vendors' products, added: ""I think they're both great products but I imagine they'll jack up the price for our next renewal. Fun."" CrowdStrike intends to make Zscaler's products available through its Falcon Flex licensing scheme, which allows customers to commit to a certain level of spending and pick and choose the products they deploy. Monday's acquisition announcement didn't spell out what the deal would mean for customers who want to continue using Zscaler alongside a rival endpoint security product. Others raised concerns about the fate of Red Canary, the managed detection and response specialist snapped up by Zscaler in August 2025. CrowdStrike already operates a competing service in Falcon Complete. There may also be some nervous employees at both companies. CrowdStrike is targeting $500 million in annual cost savings within two years of completing the acquisition, identifying datacenter infrastructure, supplier spending, and wider operations as areas where it can trim the fat. Neither company disclosed whether that would involve job cuts. Then there's the matter of putting more of the world's corporate security infrastructure in the hands of CrowdStrike, whose botched July 2024 software update took down an estimated 8.5 million Windows machines, grounding flights and disrupting hospitals, banks, and businesses worldwide. The incident gave IT departments a rather painful lesson in the risks of relying heavily on a single technology supplier. The deal is expected to close in the second half of CrowdStrike's fiscal 2028, assuming regulators and Zscaler shareholders give it the green light. Zscaler founder and CEO Jay Chaudhry will remain in charge of the business and take a seat on CrowdStrike's board. CrowdStrike reckons the combined business will have more than $10 billion in annual recurring revenue when the deal closes. Judging by the reaction from some customers, they'll be keeping a particularly close eye on how much of that revenue comes from them. ®"
 8de525b7f5e2,8de525b7f5e2,2026-11-24 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,AI Security; Endpoint Security,Article,Reprioritizing Automated Leads with CrowdStrike Signal,https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/,"In May, we pulled back the curtain on the self-learning AI models behind Automated Leads, an approach to threat detection designed to surface the subtle signs of an attack","In May, we pulled back the curtain on the self-learning AI models behind Automated Leads, an approach to threat detection designed to surface the subtle signs of an attack. It’s powered by CrowdStrike® Signal and delivered from the CrowdStrike Falcon® platform.
 
@@ -419,7 +484,6 @@ Additionally, the data from CrowdStrike’s Falcon and Zscaler’s Zero Trust Ex
 The news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike’s Project QuiltWorks, an industry-wide initiative which aims to improve information sharing and coordinated defense against AI-powered cyber threats.
 
 In 2026, CrowdStrike has expanded its portfolio through several acquisitions, including identity management startup SGNL, acquired early in the year for approximately $740m, and AI security specialist Pangea, which it acquired on September 16 for a reported $260m."
-330e076ed675,330e076ed675,2026-11-23 13:45 UTC,Business & Industry News,CrowdStrike,Google News: Accenture,N/A,Article,CrowdStrike Buys Zscaler for US$43.9bn in Largest Cyber Deal,https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnE3RHJNOTRkbkFuWUJ1M3F2ME9jOEVYRnI1Rmk5cXBKRllqR2w0WnJnVVFmQ1hBVzZvOVN1aDNKcXduQ0lJRVFRcFF5QVZjMDk1cFI4MTZwWWh4VVlrMEpTYVBDaVVCbzRNdkhONmpNOXBhQmdkM0Rhbnc5cE9OaVdsa0ptdDQwMlZFNFMzQmFGUQ?oc=5,,
 70d3cd7c92e8,a3d815e35bcf,2026-11-19 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,Server & Workload Protection; Vulnerability Management; Container Security,Article,NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform,https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/,"Collectively branded NGINX2Root by researchers, these flaws allow an unauthenticated remote attacker to execute code on a target host and, in a demonstrated exploit chain,...","A set of five critical vulnerabilities in nginx, one of the most widely deployed open-source web servers, was disclosed on November 18, 2026.
 
 Collectively branded NGINX2Root by researchers, these flaws allow an unauthenticated remote attacker to execute code on a target host and, in a demonstrated exploit chain, escalate to root and escape a Docker container to reach the underlying host. The two most severe CVEs (CVE-2026-123007 and CVE-2026-123633) each carry a CVSS 4.0 score of 9.2. F5 and the nginx project released patches the same day.
@@ -523,146 +587,7 @@ Falcon Exposure Management Uncovers Exposed Assets
 CrowdStrike Falcon® Exposure Management coverage for NGINX2Root is available across Linux, macOS, NVA/Network Scan, and external attack surface management (EASM).
 
 Customers can find hosts exposed to NGINX2Root CVEs in the Falcon console under Exposure Management > Vulnerability Management > Vulnerabilities, then filter by CVE ID (CVE-2026-123007, CVE-2026-123634, CVE-2026-123633, CVE-2026-121810, or CVE-2026-113425)."
-bed0ece01483,a3d815e35bcf,2026-11-19 00:00 UTC,Vulnerabilities & Patching,CrowdStrike,CrowdStrike Blog,Vulnerability Management; Identity Security Posture Management; Threat and Exposure Management,Article,Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity,https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/,"CrowdStrike has updated Falcon Exposure Management detections on all supported platforms to flag only x86-64 systems, and is adding a check on Linux for whether AVX-512 VBMI...","CVE-2026-114938, dubbed ""Java4Shell,"" is a memory corruption vulnerability in the HotSpot Java Virtual Machine (JVM), the runtime shared by Oracle Java SE, OpenJDK, and many downstream Java distributions.
-
-Although HotSpot is widely deployed, exposure to this vulnerability is narrower than its footprint suggests. Exploitation requires three conditions: an affected Java version, x86-64 hardware that supports AVX-512 VBMI, and an application that decodes attacker-supplied Base64 data. Even when all three are met, the limited size of the memory overwrite makes reliable remote code execution difficult, though not impossible.
-
-Oracle and OpenJDK released fixes on November 17, 2026. Organizations should patch systems that meet all three conditions immediately, starting with internet-facing Java services. Remaining Java deployments can be addressed through regular scheduled patching.
-
-Oracle rates the vulnerability 8.1 (High) under CVSS 3.1. Red Hat rates it 9.8 (Critical) under CVSS 3.0. Oracle and OpenJDK released fixes on November 17, 2026.
-
-What Is Java4Shell?
-
-The flaw resides in HotSpot's AVX-512-optimized Base64 decoding routine, a performance shortcut the JVM uses only on processors that support AVX-512 Vector Byte Manipulation Instructions (VBMI). Base64 is everywhere in modern applications. It carries credentials in HTTP Basic authentication headers, encodes JSON Web Tokens (JWTs) and SAML assertions, and wraps file uploads and binary API payloads. As a result, the vulnerable code path is frequently reachable from untrusted input before any application-level validation takes place.
-
-What elevates this vulnerability is its placement in the stack. The defect sits in the runtime itself, rather than an application, framework, or library. An application that decodes attacker-supplied Base64 using the standard Java class library is exposed even if its own code is flawless. Because the vulnerable code lives in shared HotSpot code, exposure extends beyond Oracle-branded Java. It includes OpenJDK builds from multiple vendors, applications that bundle their own Java runtime, container images, and managed cloud services.
-
-Java4Shell also has meaningful constraints. The vulnerable code path is only active on specific x86-64 hardware, and the size of the out-of-bounds write is limited.
-
-An unauthenticated remote attacker who can pass a specially crafted Base64 string to an affected application can trigger an out-of-bounds heap write of up to 62 bytes. Because the overflow lands on the Java heap, its consequences depend on what sits adjacent to the destination buffer when the write occurs. These may include:
-
-Denial of service: Corrupting object headers or JVM metadata causes the JVM to crash. This would be the most likely outcome.
-
-Memory disclosure (""JavaBleed""): Under certain conditions, corruption of adjacent object state can cause the application to return heap contents it should not. This could include fragments of other requests, session tokens, or credentials.
-
-Remote code execution: Achieving code execution requires the attacker to influence heap layout precisely enough that the limited overwrite corrupts a security-relevant structure, such as an object header, array length, or reference, in a way that can be leveraged further. The 62-byte ceiling, hardware dependency, and variability of heap layout across JVM versions, garbage collectors, and workloads make this the most difficult outcome to reliably achieve.
-
-Several conditions must be met at once for successful exploitation to occur.
-
-First, the Java runtime must match with the affected software.
-
-Second, the runtime must be running on an x86-64 processor that supports AVX-512 VBMI, such as Intel Ice Lake or newer or AMD Zen 4 or newer. On supported hardware, HotSpot enables the vulnerable AVX-512 Base64 decoding routine by default, so no special configuration is needed for a JVM to be exposed.
-
-Finally, an attacker must be able to deliver a specially crafted Base64 string to an application that decodes it using the standard Java class library. Common entry points include authentication headers, tokens, and file uploads, which are often processed before authentication completes. Denial of service is the most reliable outcome. Remote code execution additionally requires the attacker to shape heap memory precisely enough for the limited 62-byte overwrite to corrupt a useful structure, which significantly constrains large-scale exploitation.
-
-Who Is Affected?
-
-Exposure depends on both hardware and software.
-
-Affected Hardware
-
-Only x86-64 processors that support AVX-512 VBMI are affected. This includes Intel Ice Lake and newer, and AMD Zen 4 and newer. ARM64 and i386 systems are not affected.
-
-Affected Software
-
-Branch
-
-Affected Versions
-
-Fixed Version
-
-Java 17
-
-17.0.6 through 17.0.21
-
-17.0.21.1
-
-Java 21
-
-Up to 21.0.13
-
-21.0.13.1
-
-Java 25
-
-Up to 25.0.5
-
-25.0.5.1
-
-Java 27
-
-Up to 27.0.1
-
-27.0.1.1
-
-Oracle Java 8 Performance Pack
-
-8u511b33-perf
-
-See Oracle advisory
-
-Standard Java 8 and Java 11 environments are not affected. The Oracle Java 8 Performance Pack is the exception.
-
-Downstream distributions are also affected. These include, but are not limited to:
-
-Amazon Corretto
-
-Eclipse Temurin
-
-Microsoft Build of OpenJDK
-
-Azul Zulu
-
-Red Hat OpenJDK
-
-Oracle GraalVM
-
-BellSoft Liberica
-
-SAP SapMachine
-
-What Should Organizations Do Now?
-
-Upgrade to patched versions. Apply the fixes from Oracle's and OpenJDK's Critical Security Patch Update for November 2026, or the equivalent update from your Java vendor.
-
-Restart running JVMs. Upgrading the runtime on disk does not protect processes that are already running. Restart all Java processes after patching.
-
-Rebuild container images. Rebuild images on patched base images and redeploy them.
-
-Inventory embedded runtimes. Many appliances and third-party applications ship their own Java runtime. Check vendor advisories and review the CISA alert on CVE-2026-114938.
-
-How the CrowdStrike Falcon Platform Helps
-
-CrowdStrike employs a layered approach to detecting adversary activity, using machine learning and behavior-based detections, including indicators of attack (IOAs). The CrowdStrike Falcon platform provides out-of-the-box visibility and detection coverage for post-exploitation activity that may follow exploitation of CVE-2026-114938. Existing IOAs detect and prevent common post-exploitation activity, including web shell deployment, suspicious child processes spawned by Java processes, hands-on-keyboard activity, and living-off-the-land techniques.
-
-The Falcon platform also identifies the attack surface and exposure to the vulnerability using CrowdStrike Falcon® Exposure Management and CrowdStrike Falcon® Cloud Security’s Image Assessment functionality.
-
-Falcon Exposure Management Finds Vulnerable Java Runtimes
-
-Falcon Exposure Management provides comprehensive visibility across affected environments. Sensor-based assessment identifies Java runtimes affected by CVE-2026-114938 on supported Windows, Linux, and macOS hosts. This covers Oracle Java SE, OpenJDK, and downstream distributions such as Amazon Corretto, Eclipse Temurin, Microsoft Build of OpenJDK, Azul Zulu, Red Hat OpenJDK, Oracle GraalVM, BellSoft Liberica, and SAP SapMachine.
-
-Falcon Exposure Management flags hosts running affected versions: Java 17 (17.0.6 through 17.0.21), Java 21 (up to 21.0.13), Java 25 (up to 25.0.5), Java 27 (up to 27.0.1), and the Oracle Java 8 Performance Pack (8u511b33-perf). Hosts updated to 17.0.21.1, 21.0.13.1, 25.0.5.1, or 27.0.1.1 are no longer flagged.
-
-Falcon Exposure Management detects standard Java installations on all supported sensor versions. These checks have no minimum sensor version requirement:
-
-Windows: standard Windows installs
-
-Linux: rpm and dpkg package installs
-
-macOS: dmg installs
-
-CrowdStrike has also added the following sensor-based detections. They find Java installations that the standard checks might miss, such as custom installs or runtimes bundled with other applications. They are available only on the sensor versions listed:
-
-Windows (Falcon sensor 7.40 or later): A system-wide check for Java installations. This requires “Enable Full System Visibility” to be turned on in the Exposure Management policy (checks on C: drive only; if C: is not the default drive the in-depth check does not work).
-
-Linux (Falcon sensor 7.31 or later): A check of running processes to identify Java installations performed outside the package manager.
-
-Customers on earlier sensor versions are still covered by the standard install checks. They will not get the additional system-wide and running-process checks until they upgrade.
-
-CrowdStrike has updated Falcon Exposure Management detections on all supported platforms to flag only x86-64 systems, and is adding a check on Linux for whether AVX-512 VBMI support is enabled. This hardware check (AVX-512 VBMI support) is available on Linux only. On Windows and macOS, Falcon Exposure Management may flag hosts that are not exploitable, so customers should prioritize patching on systems with supported processors.
-
-Falcon Exposure Management and Falcon Spotlight customers can find exposed hosts in the Falcon console under Exposure Management > Vulnerability Management > Vulnerabilities."
-5f5aed5d30aa,401f11109efe,2026-11-14 01:39 UTC,General Security News,CrowdStrike,Google News: Kudelski Security,N/A,Article,iiTD Joins CrowdStrike’s Project QuiltWorks,https://news.google.com/rss/articles/CBMifEFVX3lxTE9vT1ZjY1Q2U09XTmU5bUFVaHdwcE9sdWRIWG5lRmZIZjZfOHZqVGw5N1I0SlF4ckRJVnJrdk5EN1B4MHJZNlRGcmk4Q19RYzFma2JLbnd5MDA0eEtWd25SUXpLQVZoZUducWZqUU1CQUlHVUdJdTFVM080TzQ?oc=5,,
+d6e3fcfecb5e,401f11109efe,2026-11-12 08:00 UTC,General Security News,CrowdStrike,Google News: Kudelski Security,N/A,Article,Kudelski Security joins CrowdStrike’s Project QuiltWorks initiative,https://news.google.com/rss/articles/CBMirAFBVV95cUxQb0kwTTVsOFJuSE5sOERnNVVaZmFoWlpDczdDT1J4NnFiNl9XY2FRdzVWVTJhcVQtNWI5OG9iVEcwUjBJbTlXenpKMi1SVy1OQlRKMi14YUJWWTBoc1hqMjFZbWJKS0FGRV9CdmcxVlVlanJFbEFUQTkzY3RHdzJOVHNjUWVuNjdJYVlnVkp4YVV0cW9RaktZRlNOaUNnUnZWUnpKUFIwRUNCSGdy?oc=5,,
 d601c24fe223,d601c24fe223,2026-11-11 15:00 UTC,"Attacks, Breaches & Threat Intel",CrowdStrike,Palo Alto Unit 42,Identity Security Posture Management; Endpoint Security; Threat Intelligence,Article,The XG Files: Falcon C2 Flying Under The (Browser) Radar,https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/,They described it as a versatile tool for exploiting living-off-the-land (LotL) binaries (LOLBins),"Executive Summary
 
 Unit 42 has identified Falcon (aka XG or Xiàng Gē), which is a command and control (C2) framework that compromises victims' browsers by running malicious JavaScript. An actor leveraged Falcon to compromise visitors of webmail portals and government web applications by placing malicious JavaScript directly within these sites.
@@ -1305,4 +1230,3 @@ Beyond ambient data collection, the extension provided the operator with persist
 
 On one occasion, while the victim was actively viewing a routing slip in that system, we observed the operator capture a full-page screenshot of the rendered document. The captured document was a request for the ap [truncated for CSV - full text is in the JSON export]"
 1b9bf516977d,1b9bf516977d,2026-11-04 08:00 UTC,General Security News,CrowdStrike,Google News: Kudelski Security,N/A,Article,Kudelski Security Joins CrowdStrike Project QuiltWorks to Accelerate Remediation Against Frontier AI Risk,https://news.google.com/rss/articles/CBMi8AFBVV95cUxOX09lNHJvZ2dWWEg2LWk3dGdQakQ4TTVTRWFTRkV6SVY3TUtGR05aV2VuTEZCTjI4M3J3X054S25nX05ZVFdoX0NzcnozOXd2Y1dVT2t4OTZETEwzQ0JhUnpjM2xDMGxfYXc3bVlLTzE1NlNaUGhZZC1WdHRWZDJtbG0tdFdNMGxLejNyQWlIY01ZQUMyQzB4SHNmUVpTTGYtQW0tcDRyZkx3Rzlua2xFV1ZvRVQwOG5VaC02cjBHdmFKaG1ENGE0cWh1WnBwXzZMX1lqODJYQ3QwdWEzMFV1Qkh2eF9fc0w0cU9Gd0FvanU?oc=5,,
-5a37a3521a62,15d6dcd332da,2026-11-03 08:00 UTC,General Security News,CrowdStrike,Google News: EY,N/A,Article,"EY Builds Its Frontier AI and Cyber Resilience Business on CrowdStrike, Commits to Training Cyber Workforce on the Falcon Platform",https://news.google.com/rss/articles/CBMilAJBVV95cUxNS2g0Njdja25JUnFyLVpBZkc4SXpIUE5lZlNsd3BRNWFmeFd0WldPLXlUYXpwbVd2dUlBXzAyaW9oQjE4MEpXV05Nb0xiTndWOEtCbWt0ZXZrVHlWS2VScnF4SlNFRjRoak4zcEl4NnVfamNoMFdVQnlmYXBsOXNqRUd4ME5BTHhhRV9SRTF0M2t1Q3piMWV6cXNBU1NLSjl2THFmaWJONXktamM3ZHVPS1BSU2JqMmx6a3BFRjlBeG5Mek9uV0xnb3B3VEN6dnZUM244RjFCZGhEWVNCNnRYdWU5djNaNm1XWWpibFNkd0d4RkQxQlZuUE1TcklsdTNGMFM4bl8zUTFGU0kzeW0zSmF6ckM?oc=5,,

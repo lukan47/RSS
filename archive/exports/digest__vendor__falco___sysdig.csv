@@ -1,4 +1,239 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+5c91fc19bea1,5c91fc19bea1,2026-12-03 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,Container Security,Article,Kubernetes 1.38 - New security features,https://webflow.sysdig.com/blog/kubernetes-1-38-new-security-features,#6313 Network-isolated Pods SIG group: sig-networkStage: Net New to AlphaFeature Gate: NetworkIsolatedPods Default: false It is now possible to isolate Pods from the default...,"Kubernetes 1.38 will be out soon, bringing 69 enhancements.
+
+In terms of security, we’ve identified 18 changes with security implications spanning updates to cgroups, fine-grained authorization with conditions, network-isolated Pods, and more.
+
+Let’s dig in!
+
+Security changes in Kubernetes 1.38 that may break things
+
+These are some old deprecations you should also keep in mind when upgrading to Kubernetes 1.38:
+
+#4006: WebSockets replacement of SPDY is now stable and cannot be disabled; your RBAC policies may need updating.
+
+#4858: The stricter validation of IP/CIDR is not stable.
+
+#3104: Using name as an alias for command in kubectl plugin allowlist config is deprecated.
+
+Check Kubernetes v1.38 Sneak Peek for more breaking changes.
+
+As usual, this new Kubernetes release brings several enhancements that expose new data to the API. This includes:
+
+#4443: More granular Job failure reasons for PodFailurePolicyRule
+
+#5683: Node Lifecycle Conditions
+
+This data is usually meant for cluster administrators to help monitor the health of the cluster, make decisions, or troubleshoot issues.
+
+⚠️ However, this extra data may also help attackers to understand your infrastructure better.
+
+✅ Review who has access to the API to ensure they are accessing only the data they need.
+
+Net new security enhancements in Kubernetes 1.38
+
+#5474 Enable writable cgroups for unprivileged containers
+
+SIG group: sig-nodeStage: Net New to AlphaFeature Gate: CgroupOptions Default: false
+
+Containers that need it can now create their own cgroups without the need to run as privileged.
+
+Commonly, cgroups are used to enforce Pod limits and requests. However, some containers apply extra memory and CPU limits to their own workloads. Up until now, they needed to run in privileged mode to do so, turning off most of the container’s isolation from the host.
+
+ℹ️ Enable this behavior with mountMode: ReadWrite:
+
+apiVersion: v1 kind: Pod metadata: name: writable-cgroups-example spec: containers: - name: app image: myapp:latest securityContext: cgroupOptions: mountMode: ReadWrite
+
+#5681 Conditional Authorization
+
+SIG group: sig-authStage: Net New to AlphaFeature Gate: ConditionalAuthorization Default: false
+
+With this enhancement, authorizers can enforce more fine-grained access policies like ""allow user Alice to create PersistentVolumeClaims, but only when the storage class name is 'dev'"".
+
+A webhook would receive a request like this. By including the ""ConditionsMap"" value in authorizationOptions, the client indicates that they can understand conditional authorization:
+
+{ ""apiVersion"": ""authorization.k8s.io/v1"", ""kind"": ""SubjectAccessReview"", ""spec"": { ""authorizationOptions"": { ""handledDecisionTypes"": [""Allow"", ""Deny"", ""NoOpinion"", ""ConditionsMap"", ""Union""] }, ""resourceAttributes"": { ""namespace"": ""team-a"", ""verb"": ""create"", ""group"": """", ""resource"": ""persistentvolumeclaims"" }, ""user"": ""alice"", ""groups"": [""developers""] } }
+
+The webhook can then respond with a ConditionsMap with several conditions:
+
+{ ""apiVersion"": ""authorization.k8s.io/v1"", ""kind"": ""SubjectAccessReview"", ""status"": { ""allowed"": false, ""denied"": false, ""conditionalDecision"": { ""type"": ""ConditionsMap"", ""conditionsMap"": { ""allowConditions"": [ { ""id"": ""storage-class-dev"", ""condition"": ""object.spec.storageClassName == 'dev'"", ""description"": ""Only allow creating PersistentVolumeClaims with storageClassName 'dev'"" } ] } } } }
+
+ℹ️ Check the KEP for a rationale on the changes and implementation details, or this Doc diff to preview the new options.
+
+#5714 Allow specifying whether to unshare cgroup namespaces
+
+SIG group: sig-nodeStage: Net New to AlphaFeature Gate: CgroupNamespacesSupport Default: false
+
+With this enhancement, privileged Pods can unshare cgroup namespaces to make resource accounting and enforcement accurate. By default, cgroup namespaces are already unshared in non-privileged Pods.
+
+ℹ️ Turn this on with hostCgroupNamespace: true on a PodSpec.
+
+⚠️ Turning this on will make other cgroups visible to the Pod; use with caution.
+
+#6011 CSI ControllerGetNodeInfo
+
+SIG group: sig-storageStage: Net New to AlphaFeature Gate: CSIControllerGetNodeInfo Default: false
+
+The NodeGetInfo endpoint sometimes needs cloud credentials on every node to return some CSI driver information, like the maximum number of attachable volumes. This raises some security alerts, so cluster administrators often have to decide between security and accurate data.
+
+A new ControllerGetNodeInfo endpoint can provide this information from the driver’s controller, so plugins in the nodes no longer need cloud API credentials.
+
+ℹ️ Wait for configuration updates on future versions of your CSI drivers.
+
+#6061 OCI artifact-based security profile distribution
+
+SIG group: sig-nodeStage: Net New to AlphaFeature Gate: SecurityProfileOCI Default: false
+
+This enhancement allows cluster administrators to distribute security profiles from OCI-compatible registries.
+
+This new mechanism reuses the existing infrastructure for the container images that the policies are meant to secure, and provides tools for robust distribution and policy version control.
+
+The alpha version currently supports seccomp filters. AppArmor support will come in a future version.
+
+Policies are declared as:
+
+securityContext: seccompProfile: type: OCI oci: ref: registry.example.com/profiles/app@sha256:<digest>
+
+ℹ️ Check more details in the KEP.
+
+#6264 Configurable etcd object compression for kube-apiserver storage
+
+SIG group: sig-api-machineryStage: Net New to Alpha
+
+Starting with Kubernetes 1.38, it is possible to compress etcd objects. Reducing the database size can make backup and recovery processes faster.
+
+ℹ️ This process is controlled via a StorageCompressionConfiguration:
+
+apiVersion: apiserver.config.k8s.io/v1alpha1 kind: StorageCompressionConfiguration resources: - resources: [""customwidgets.example.com""] algorithm: Deflate
+
+⚠️ This compression takes place before encryption. This may provide some hints to attackers; read more in the Risk and Mitigations section of the KEP.
+
+#6283 Leveraging certificate APIs in the platform
+
+SIG group: sig-authStage: Net New to AlphaFeature Gate: ClusterTrustBundleSelector Default: falseFeature Gate: KubeServingCertificatesSigner Default: falseFeature Gate: KubeAPIServerWorkloadsTrust Default: false
+
+This enhancement leverages the work done in #3257 ClusterTrustBundles and #4317 Pod Certificates to provide a built-in server TLS for service DNS names. This translates into a new easy-to-use signer for server identities for Pods and Services in the kubernetes.io/service-serving API.
+
+ℹ️ Check more details in the doc.
+
+#6313 Network-isolated Pods
+
+SIG group: sig-networkStage: Net New to AlphaFeature Gate: NetworkIsolatedPods Default: false
+
+It is now possible to isolate Pods from the default network, reducing their attack surface when they don’t need network access.
+
+This is useful for scenarios like AI training, where the Pods only need to communicate with the DRA driver, or workloads that process sensitive data mounted from volumes.
+
+✅ Isolate Pods when possible with podNetwork: Isolated:
+
+apiVersion: v1 kind: Pod metadata: name: isolated-worker spec: podNetwork: Isolated containers: - name: worker image: busybox:1.28 command: [""sleep"", ""3600""]
+
+Honorable mentions
+
+Kubernetes 1.38 brings some enhancements to resiliency and resource limits that are tangentially related to security.
+
+For example, #5758 Per-container ulimits configuration and #6063 Configuration for per-pod PID limit give cluster administrators more tools to fine-tune Pod resource usage, limiting the damage a compromised container could cause.
+
+In a similar fashion, #6315 Weighted load balancing for kube-apiserver and #6361 Controller leader election recovery speed up recovery times in certain failure scenarios, making Kubernetes clusters more resilient.
+
+Kubernetes 1.38 will enable these security features by default
+
+#4939 Support TLS credentials in gRPC probe
+
+SIG group: sig-nodeStage: Graduating to BetaFeature Gate: GRPCContainerProbeTLS Default: true
+
+Since 1.37, Kubernetes is able to probe gRPC health servers that require TLS natively. Before, you had to work around this by using an exec probe that would execute a command.
+
+ℹ️ Read more in Kubernetes 1.37 - New security features
+
+#5502 Add stickyBit support for emptydir volumes
+
+SIG group: sig-storageStage: Graduating to BetaFeature Gate: EmptyDirVolumeMode Default: true
+
+This enhancement allows you to create an EmptyDirVolumeSource with a permission mode between 0000 and 01777, instead of the default 0777.
+
+ℹ️ Read more in Kubernetes 1.37 - New security features
+
+#5793 Manifest-based admission control config
+
+SIG group: sig-api-machineryStage: Major Change to BetaFeature Gate: ManifestBasedAdmissionControlConfig Default: trueFeature Gate: ExcludeAdmissionWebhookVirtualResources Default: true
+
+This change aims to move the admission control configuration, currently stored in etcd, to file-based manifests in the kube-apiserver.
+
+In Kubernetes 1.37, admission webhooks also exclude non-persisted (virtual) authentication and authorization resources, such as TokenReview and SubjectAccessReview.
+
+In Kubernetes 1.38, you can configure the order of mutating webhooks via the staticOrder field. By default, it runs manifest-based webhooks first (StaticFirst); it can also run them after all the API-based ones, or just run all webhooks in alphabetical order.
+
+apiVersion: apiserver.config.k8s.io/v1 kind: AdmissionConfiguration plugins: - name: MutatingAdmissionWebhook configuration: apiVersion: apiserver.config.k8s.io/v1 kind: WebhookAdmissionConfiguration kubeConfigFile: ""<path-to-kubeconfig>"" staticManifestsDir: ""/etc/kubernetes/admission/mutating-webhooks/"" staticOrder: StaticLast
+
+ℹ️ Read more in Kubernetes 1.36 - New security features
+
+#5936 Add user fields to atomic write volumes
+
+SIG group: sig-storageStage: Graduating to BetaFeature Gate: AtomicWriteVolumeUserFields Default: true
+
+You can now restrict the ownership of atomic write volumes’ files like those from ConfigMap, Secret, DownwardAPI, and Projected volumes.
+
+ℹ️ Read more in Kubernetes 1.37 - New security features
+
+Kubernetes 1.38 changes in other existing features
+
+#6060 API server authentication to webhooks
+
+SIG group: sig-authStage: Major Change to AlphaFeature Gate: APIServerAuthenticationToWebhooks Default: false
+
+With this enhancement, kube-apiserver will authenticate to admission webhooks by default, preventing attackers with network access from probing webhooks for policy information, triggering unintended side effects, or exploiting the webhook’s permissions.
+
+ℹ️ Check the KEP for implementation details on the JWT payloads and the authentication flows.
+
+ℹ️ Read more in Kubernetes 1.37 - New security features
+
+#3104 Separate kubectl user preferences from cluster configs
+
+SIG group: sig-cliStage: Graduating to Stable
+
+Starting in Kubernetes 1.35, a new kuberc configuration file cleanly separates cluster credentials and server configurations from user-specific preferences.
+
+⚠️ Important change from alpha: The name field that was considered an alias of the command is now deprecated.
+
+ℹ️ Read more in Kubernetes 1.36 - New security features
+
+#3157 Allow informers for getting a stream of data instead of chunking
+
+SIG group: sig-api-machineryStage: Graduating to Stable
+
+This enhancement provides WATCH requests to stream data as an alternative to polling with LIST requests. This solves an edge case that could enable OOM attacks against large Kubernetes clusters.
+
+ℹ️ Read more in Kubernetes 1.27 - What’s New?
+
+Wrapping things up
+
+If you liked this, you might want to check out our previous “What's new in Kubernetes” editions:
+
+Kubernetes 1.37 - New security features
+
+Kubernetes 1.36 - New security features
+
+Kubernetes 1.35 - New security features
+
+Older releases:
+
+1.33, 1.32, 1.31, 1.30
+
+1.27, 1.26, 1.25, 1.24, 1.23, 1.22, 1.21, 1.20
+
+1.19, 1.18, 1.17, 1.16, 1.15, 1.14, 1.13, 1.12
+
+Get involved with the Kubernetes project:
+
+Visit the project homepage.
+
+Check out the Kubernetes project on GitHub.
+
+Get involved with the Kubernetes community.
+
+Meet the maintainers on the Kubernetes Slack.
+
+Follow @Kubernetes.io on Bluesky."
 fbe74e11ca2b,fbe74e11ca2b,2026-11-20 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,AI Security; Threat Intelligence; Identity Security Posture Management; Vulnerability Management,Article,"ARTEX, and the offensive tool powered by LLMjacking five months earlier",https://webflow.sysdig.com/blog/artex-and-the-offensive-tool-powered-by-llmjacking-five-months-earlier,The Sysdig TRT has a name for the kind of operator these tools enable: An agentic threat actor (ATA) is an operator whose attack capability is delivered via an AI agent rather...,"On June 12, 2026, the Sysdig Threat Research Team (TRT) watched someone build an autonomous hacking tool using someone else’s AI server. Then, in July, a similar tool called ARTEX appeared on GitHub. On November 13, the FBI released a FLASH saying a variety of threat actors have been running ARTEX against several business sectors.
 
 To be clear, there is no proof to date linking these two offensive tools. However, they are similar in nature, have both been documented as using LLMjacking to power AI inference, and defenders can learn from both about why they shouldn’t underestimate their speed, cost, or ability.

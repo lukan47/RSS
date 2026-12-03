@@ -1,19 +1,19 @@
 {
   "vendor": "EY",
-  "generated": "2026-12-03 14:57 PHT",
-  "timestamp": "2026-12-03T07:01:07.415432+00:00",
-  "article_count": 22,
+  "generated": "2026-12-04 00:29 PHT",
+  "timestamp": "2026-12-03T16:35:20.175894+00:00",
+  "article_count": 25,
   "articles": [
     {
-      "id": "33106195e888",
-      "story": "33106195e888",
+      "id": "07b450d34a4a",
+      "story": "db7461c70759",
       "podcast": false,
-      "date": "2026-12-01T16:17:21+00:00",
+      "date": "2026-12-02T16:49:43+00:00",
       "category": "General Security News",
       "vendor": "EY",
       "source": "Google News: EY",
-      "title": "Investors reward corporate reporting clarity as AI intensifies scrutiny, EY survey finds | EY - Global",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeklWakNLc2piclFCcnpDU25EQlA1WTdvNE5sQ1lEWjF6Q0YwME5tYkI0eHNSeksyMEpvRzVsSl9nckdaTGNNMEJQVVNaZTF5TnFfUTdUNHhhVkx4VkJOdlJZOHE2S2lDUDNVNXhrMmJmcERzRUtBZG50NTE5MnhrQVFKblZieHpzM2FoMjQ5UmVMSHV1MlpTTlZ4MW9vQTRxc1VUSjdwYnJjczh2MDZKMzJnQjBySS05SjFuSy1ZZXItUDZvVFhESQ?oc=5",
+      "title": "Case study: Talcott retail annuity transformation",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -21,15 +21,15 @@
       "full_text": ""
     },
     {
-      "id": "ea018de0ab00",
-      "story": "ea018de0ab00",
+      "id": "0438d8379653",
+      "story": "0438d8379653",
       "podcast": false,
-      "date": "2026-12-01T12:01:47+00:00",
+      "date": "2026-12-02T12:18:57+00:00",
       "category": "General Security News",
       "vendor": "EY",
       "source": "Google News: EY",
-      "title": "Costs could hold back AI use in risk intelligence",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFNFppV0hIaWNGX3NqbUJmSWdzWUhFd3pNQlEwRGx2X3lzR3FEZTFrS2JuenVVN05NcG4zeWszeEJxaDM2OWE3UWdacHVtSDh5SnF5dElkN1haYVVIX284enNEVGZwNGdNR2Y5S1JRSUs2T2RlTW42MExZN28yZw?oc=5",
+      "title": "How to build a future-ready tax function",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON055RVBmZFFJbDlmRTJmXzNyYWIzdm96ZUpyUUZNUU1Ca0NLX3FnVGdXbFJTTGtkSmcyaUlBRU8zcXpwREI3MzJHUDZZVUs0N0U0d0lvN2NvSjlFX0xsalhQeGhVZHNKREhBeU4zT1NrbjhWd25vNUFwVVE0U25weGlPTGM?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -37,18 +37,51 @@
       "full_text": ""
     },
     {
-      "id": "11181f21cdaa",
-      "story": "11181f21cdaa",
+      "id": "eae115773fab",
+      "story": "eae115773fab",
+      "podcast": false,
+      "date": "2026-12-01T18:40:45+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "US inbound tax developments and foreign investment",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlVrZnJueDV1Q0pYelVMc3JSaEtoeTNYa2NXV3JkNl90NnNZMTc3M0dhWGRGUEJENVJscjdjRUpjeThKY25JOG0wbUY4UDdyTTVUT3V1TzFsZlNQMmU3eGs0NHlyOWVDNHRGS3BCblhaMEtxZUJKNHViOElncWphWXZpQjlLdDFBeDlHb2tfOHZSdw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "ddf1c7df6f12",
+      "story": "ddf1c7df6f12",
       "podcast": false,
       "date": "2026-12-01T08:00:00+00:00",
-      "category": "Product & Roadmap",
+      "category": "General Security News",
       "vendor": "EY",
       "source": "Google News: EY",
-      "title": "EY announces the development and demonstration of an implementation of AI agent controls and execution evidence using NVIDIA technologies",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcTcxY3BtbUFZTjNLaWtHNFBWQUt2cUdTRkpIcW00WDA4Z0RuRS1xT21jV1Z6UkN2ZHhoSlZYeHlpX2pDazczNVY4OXphUUZ1ak5qandLcnl1NjRRMjh5VTJObWdIc0RQa01yM2FVclRFY0xYZmU5UXV2b3VJTk4xcnRTQ1ExQnhhRXkyRF9hTE8wX0NXWUU5QkdTQjd6NHdFV3FncVV0azZoT0FQNmJEZXh6TElPZDdydGdLQVA1YTh4Vjg2QUo2S1IwY0FBX0xLOW9KRjItUHdHRkc1WUVPVXBlRHBkNkI0U3gtZFVVSEJYQk5QWkNqTWJXbzJ0NWg3UkE3aW9xRVYwN2s?oc=5",
+      "title": "How can you assess your enterprise AI security posture?",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QNTZXdXI2bkR0VTZ6UXQ0WTl6RjNlOXB5TWNJRS02X2FjZVJZWXdWUGF1Zk1vUlIzSjU5U01hbHZKWndrMGlxTmJBRGlodWhJNFpOcXd0RkV1N2hpNUxYSmNudFR4UTNWbUk0TkJVa0RWQUxvLVE?oc=5",
       "context": "",
       "modules": [
-        "AI Security"
+        "AI Security",
+        "Threat and Exposure Management"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "f1d0dbea28ff",
+      "story": "f1d0dbea28ff",
+      "podcast": false,
+      "date": "2026-11-30T23:38:06+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "Directors weigh AI guardrails, talent impact and emerging risks",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObnVRYjI0SG9DNkZwaHA1Y0x5bXdtUzdLWmlXdnJuY2VsYXU1YjN5S2FQWlRPSVZxYVVkRW5lbjJmdkt4aTVSSEtpc1JZNnhZY09UVmF3OEVJMHYtZzdfa3FTdVZtRUVhWGZVRHR5NUJ3YXFUejRpNFdvRF8yV1IxdTA0T20zNDU4ZjdrazVlMDFELXF0d0dn?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
       ],
       "full_text": ""
     },
@@ -69,102 +102,6 @@
       "full_text": ""
     },
     {
-      "id": "4862128184b8",
-      "story": "4862128184b8",
-      "podcast": false,
-      "date": "2026-11-30T11:17:20+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "EY strengthens its Cybersecurity area with the arrival of C\u00e9sar Tasc\u00f3n as a partner",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYjI4Y2NmOHlpcVZib2x4bDdsVHM2Yzd1enhoakcyeU9sU2RpemRHYUJWeXBQeHdtdUg2U29nRHY2R1o3V2lMVEdMZzFLOGt5Qk83R2NnWWp6ajljU1paRUVEb0loeGtJX0RSdGZfRnhINS1McHhaVjNtRUVWNHBrS003b3ZiajY0Zm43bVhhcTh2VDFUZ2lac1YwR0kwemNtMFZvR2J5X3l1Y3dqWUVMLWFrQ01RX2tKTzRLQtIBwgFBVV95cUxPRExfZTFEelpRSEM4aXZ3bG5ZQXRRUjlYSUZwSEFxdDVaVTBHNjU2WXhCQlRwRFNYaHByd0RnRXY4Y1FuS1pBNUtqT2FzZ3AzdG1wTDFvMmhkeGxNUGZlVWpJWEprMkFnYkhsRjNVYURIUW5WU3lWUXdUU0NKbTdGbk01SVc5cmFRSzA0Tk5EVXkwRnpxSnBWbENrLVR3RVpmMktKM0VUWnowVFZGdW1uY1N6T0o0TkNsQXBpU1FIb1RzUQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "de7a27a390bd",
-      "story": "de7a27a390bd",
-      "podcast": false,
-      "date": "2026-11-27T22:07:48+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "Why sustained momentum drives PE value creation",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU3J3V3lDVGlPZnNTVHB0ckx0UHlQcWVwYVFzZXRveDVWdUVBenllZ3RiQ3ZVTTFCS09RRS11c2Q0eDZLVnVhMFJFUlMzeUJDMHREbVJ3ZjFSbmRUVExFWmpoQXpkQXBOcUV4THRGbHlGcHBvalZHbkxWbW9fRTVGWDZhY0V0d2dxam56N3paa2lqa3MxdmlobDlCZDM?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "d4531d414f4d",
-      "story": "d4531d414f4d",
-      "podcast": false,
-      "date": "2026-11-27T12:51:36+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "In 2026, what should you know about business resilience?",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQW5aQnB2V0F0R0Zkcm1ObDZDQ2Vfd29ETHRWNmFWdzk4SGR2ejcwWlMyeFFtMnY4UGgyQU1ReFB4bDZ5Mll0UzRwdjdYb2M5S1lMcmZ6eUZCcF8ySHp3bHdyQ1lIQ1h6dHVYYmQ4a1JKOUVPYmkwcEZVd3oxbzBHYThYYkV6elhXV3ZJWDJLenB0bTJMT244a0laWkRsRzFmcHc?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "1e0e18412889",
-      "story": "1e0e18412889",
-      "podcast": false,
-      "date": "2026-11-27T07:36:35+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "Poverty and inequality in India: Key trends and achievements | EY - India",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1ZPeW1IMndPRGJiMXl0cEptOXhXVHpndEVSdzEzeHdtOHBac2ZIVWFTb0Npdkx2b3NXVFNGRDV6and5LW5fcG5mXzh5d3UyMUZkRUNLRFlNREc0T2lidFJ2enhhQWlxSTlTNjVOTV81ekJva3pvS2VScWNNcklNRXdtM01KenkwWVV4cFJMWnV5T0x5VGluQ2toNy04a2JxZkdaM2E5VGZFUW51Z0JWbQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "015bab70a03c",
-      "story": "015bab70a03c",
-      "podcast": false,
-      "date": "2026-11-25T16:01:30+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "Tax and technology, in sync: connected ecosystems",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DSXpGY2tnRzZPREMzNklFWnlBdE4xbVVQM01SdDlFejZ5SHMtZjVyS0VaS3dTcldWQmg1M1pKd2ZqRFByaEhwSm5UNElXM1c1T0Y2eElocUdvNnhtb2xxcQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "142898ffe3f9",
-      "story": "142898ffe3f9",
-      "podcast": false,
-      "date": "2026-11-21T08:00:00+00:00",
-      "category": "Product & Roadmap",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "EY India Unveils AI Agents For Finance, Cybersecurity And Autonomous Supply Chain Solutions",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZjByeDE1eG1JMUZiVlR5emhJQjhPRV9zQTFHWUxxc0tKakdENFBmT0h3QjV0RVAzeXhNQ2VLQmc4VTBfY2xfSmZDZmNVTmZnRU9qQmk2cGoxMEFoNjNvRUc3NktNdE5OTXNjXzVvbTNyTGhJTURveHVVZWpqZjNmbXFNVmtmV0RKNjI1dk5FWUtBYjhqeTNqOWJNNktDQXFCdUlKRUY0NWFBOXRHbFBMVlRMMjJJVFZfMUFXdHZBVzUtcWsyMDkxeUNMYll3ZUk?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "c39856ca63f0",
       "story": "c39856ca63f0",
       "podcast": false,
@@ -174,6 +111,22 @@
       "source": "Google News: EY",
       "title": "Five ways banks turn GCCs into AI value engines",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM29UR0FLLVJWT2FKMjRNNC0yZEZMazE0X0RUUkdYQXpCNC1YWXQxVWpmX0REOUljVjVyaURFQUxjUEFVVldUQWN6eXZpeU9kb0xQRVhFdlRXZ1pQTHJpNWEtdkhfdnV3cy1LMVVVZzdObTg4UURGUkZkLVA4bFJmQlhHSi0wX1hOdzZ4VVEyUWRYLTF5Rl9ZS1lNVmdKQThFbExZay1nMWwyYWFWR3U3YnU3LUd6anp3eWViSjFVUQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "80aef799428b",
+      "story": "80aef799428b",
+      "podcast": false,
+      "date": "2026-11-20T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "Untether AI transformation from legacy ERP modernization",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMkhQQnFCWmREZVJMZGNEM0lYQVhvVGc4Vk1PU1RDejBmWHl4U3hjUGpLS3NDVFJNVHhKT0FsX0tPbDA4NjBLVkMwQ0lELWU0YW1ETDdhMTh0a0tUZ05LRjExME9HWkkzVnhzUU9UUkpLUW9vMjJLS2dBazlrd20yVVI3bHhnYjdtTEJwZl9HOUJtTXFYRmZnVg?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -245,18 +198,34 @@
       "full_text": ""
     },
     {
-      "id": "180741704bea",
-      "story": "c852fc91fb0b",
+      "id": "e3bcf888facd",
+      "story": "e3bcf888facd",
       "podcast": false,
-      "date": "2026-11-17T08:00:00+00:00",
-      "category": "General Security News",
+      "date": "2026-11-18T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
       "vendor": "EY",
       "source": "Google News: EY",
-      "title": "EY India opens registrations for sixth Board Effectiveness programme with focus on AI, cybersecurity",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORzEwR3R3bUFLQU1pZVRGcDcyZnhjOUs1UmM4ZEZlUk5ROGtyWFBIZFNEZURNakpmYWw5akpVcVNrV29yNzJLcFgyUFZVblY0REpjN0dhd0ZjRFVGTGdZZUZFTGNDMklweF9KWHEtZHRVZVZqcFBzc3NGaGNJcU1sUVlqWUlQS1kwOE5yOE82b2oyNmNGSjV2RHQ4Vi1lTlpsMFRLY0MyV1VscWFWMVBiVkVneEFxeWU1WUt5WDVzYUloT0pjX1p4N0RqZzh2UWEyamVvX3ZYd2swVjlvZndJd1o0eG5vYjZqSHFQX1YzOWZtRW9QUUhPWHFCZjd2eHFsdG9BYjRaU2dJa3ZnWElR0gGUAkFVX3lxTFBqZXdJOHUtbjFEUTAtNmJpSHAyR2Y4YVduODJmM1c0R1k0NHFvbmgtcUgtVjVKQllkTmZKSDdQZGg0cW51Nlo2UHlVODlVbl9xVjdaOHZIR254OFJyMkRycWZhaVZRZ0VsWHlnTGRpd0pFM2RfSmtPLXJCV3Ffcm5qMm9nYmd1ZENmQWc4b096LVRaNDhpYmJneGdxbnZBcGZZSTJ6NllaY1plT2kta3ZoM0tqYXZPRVMwd2xxZXdvZ2ZWN2VQZWlEX1FpYUg2eFJVUEtXVmFfNjZwd0JlTmgzRlJ4VTlBNnBkRmUxaGF2bk5GXy10V3VSaXFIMnhMaGc0Szh4Y05HeFBSZXkxQ1d6MkZxVA?oc=5",
+      "title": "How digital asset insurance can address theft and custody risks",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBodlc4bGlFQmlXc1p3TTctSFowMjlyM1BiRU5fVnlFcTU0MUFzSUtzek4zMGJYQkZSQ3JiYXE3WmpyZV9XZEZ6dUwzSmY3TE1pVDNrcTBWM010ZlNtOHBLUFRlYl9GU1M0bVJuUE5KeVZJcWJicHc?oc=5",
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "b17946b6693c",
+      "story": "b17946b6693c",
+      "podcast": false,
+      "date": "2026-11-18T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "How AI costs and usage can strengthen AI governance",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQk1XQjlvZXhkOXlXSlc2RVdNZkhtLXkzVzRielpaNVlDS05qdUNFZmV6NzkyOEt4dmpUdENXTXBpZjEyN3ZqbUtmRjd4dTVVZ0J2T1Z4T044dDNKdUktWHpramtTWHlpZzJYaHoxeUd3R0pDbEFjdUJTYlpFNV84RklQdFB3V1EyU0RhNnl3?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
       ],
       "full_text": ""
     },
@@ -277,15 +246,31 @@
       "full_text": ""
     },
     {
-      "id": "94370e533e43",
-      "story": "94370e533e43",
+      "id": "3cd75d07d512",
+      "story": "3cd75d07d512",
       "podcast": false,
       "date": "2026-11-16T08:00:00+00:00",
+      "category": "Policy, Legal & Compliance",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "2026 midterm elections shift control of Congress to Democrats",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkNlOVI3RVcwdnR4NXJlSjB5YVlsVFJCWjlXMFJFV0VoVVdxQWktWUZObFR6NFE4QWpZajhFSjkwSld6QnVJa3luellUNFloV011Ny1vTURSRGxleWNGQ0d2YmhfZWZWVHpaejdRbmlaN1o3TmdxTGlOMFk5VnBocEpTT0hOcTBpcmJiQXJsbU5CZw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "bb86f55e2b10",
+      "story": "bb86f55e2b10",
+      "podcast": false,
+      "date": "2026-11-12T23:33:48+00:00",
       "category": "General Security News",
       "vendor": "EY",
       "source": "Google News: EY",
-      "title": "How CIOs strive to balance AI transformation, trust and risk",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXZlcU5qbVlyb0xVelR4RENyZExTVm9hc09kNzF3amJrQkRtLTBnbkNWQ0VUY1lxUmNsR0NyQnU2d21yanQxNlNyR2ZJSW92alRuSG84NkFIbGQ1ZGpOSUplX0V0VTFfQU03cUh4QzY3Z1pDT2ZXbUhiLUhwQ3c1emVWODNHWnI5Z1BfRXg1RDJXb1RmazNZekM1RHdjNUlpT0hOcjhnRQ?oc=5",
+      "title": "SI Value Management: An operating model for government",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2hQVHY5eVBUcHQxb2xqbmRndWZZcUxheEdrZmpfZ09zdjg4T0VlRDFjVDdVSzFZWFpaSFg1RmFzOTVLazlmZkJfM2d2Wm5TcEd3YTJnNHA3Mndib3FnWTlDMTVjOUY4VHlpdTJtR2RWZWlEX0Z6RUZlc01VWjNXbHBHTm50UXNmM0U2eFFoa3N1eDJuc2ZGd2Rwc0tXOVl6dW9uNlp3RWkwV01KSklpVm1R?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -302,6 +287,70 @@
       "source": "Google News: EY",
       "title": "US Week in Review: Week ending 12 November 2026",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWWExZlFYSEZZMjZEMjljUWU5LTFyNmlwMk5HUHlCTzRpQ2NaV001dlBYTG9uZ1JZQ1ViUzhBVk5CbnA3NFZsZHE1S2pROXpORUtvYzBoTjZuRmpvM09GOEZ5VmZfQmNMRUVNdDFsbHNKc3puaUFJeHUxYTBwb3JfUW45ZGZlclloaEU0Uw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "cbc816512777",
+      "story": "cbc816512777",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "The opportunity for DMV modernization",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU0M2V2QyTlVmRnMybm05VDlWRTlTOGdfMEZLTVhrdlQ2aXE1VjdHR3Z6bjlDR04zLXd3WmpFRzhfWGdNak9zbUdsMU5hZTJQdVVQcGMydF9JbEE1WVBGSFNQcmlKRkJ3VmVfTnJSWDBmdDZKRGpHNkJpbDJQdXdVb2pMUUVxZmNhNy1QNVVNSTRwa0xQcmxETDk0NV8?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "60ea8765d1ea",
+      "story": "60ea8765d1ea",
+      "podcast": false,
+      "date": "2026-11-11T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "When threats cross cyber-physical boundaries, crisis response must too",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbTZRbjdPb2pPOGNhbjBPSHU3YXlGc3VhUHJvVUFwSEsxZWRncVFCa2VXaEd0YV92QkoxdEptOVF2dDdTQUVrNzQ0aFM4MjRUNTJycXNsR3I1MXJIb3J2dzdfQmJGcUJNSTZQX291c2Ezei1DM2t3SkxfM19OWk1DbVA5eVRWZVlKdW8xVEtLZkhvNmxRdkdQb1R5a1ZjSUh1WGZodWlhM09wZw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "d966bdaf1f83",
+      "story": "d966bdaf1f83",
+      "podcast": false,
+      "date": "2026-11-11T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "Four hard truths reshaping aerospace and defense supply chains",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaU1oUkgtTng5MU83UEdRLWZRNV9uM1VZNnFYWFhCVkZZWU9TM1lQUExuTHdMUkhUVERKWEhJNWpaNE12NXJsdExVdGxCamJkd3NoM2FsNnFBX2NxVzgyNGJWa2ZpZFcwTUJINXZQNUtmcHE5RGxPZFhLTWNLc1pBdmUzTWJ4ZVNwWFZvekNSUzJ4dGhnMjVPYndQOERhbUtOT0YySzV2dw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "23ea8cd5d9d1",
+      "story": "23ea8cd5d9d1",
+      "podcast": false,
+      "date": "2026-11-11T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "What 2026 midterm results mean for trade policy",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVM4OUJPSjlyWXp5Y2JLNkRqRGFJSEI5UHRPeVR4RkJxT3pMc0E3WTJjQ0xwY3NscDhyM1o5WUROX1EwLXVldnlRZEpZVXFNWFNvdTZ3eWJTVmF4d3ptUmNyWkdKYXRydXJYTGNkQmJwcWZNM0ZzWDQwdFQ5NW5RZEdKbzZleUlfZEczN2J3?oc=5",
       "context": "",
       "modules": [
         "N/A"

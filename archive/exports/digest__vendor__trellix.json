@@ -1,8 +1,8 @@
 {
   "vendor": "Trellix",
-  "generated": "2026-12-03 14:57 PHT",
-  "timestamp": "2026-12-03T07:01:07.635455+00:00",
-  "article_count": 18,
+  "generated": "2026-12-04 00:29 PHT",
+  "timestamp": "2026-12-03T16:35:20.527547+00:00",
+  "article_count": 17,
   "articles": [
     {
       "id": "2734dfc2020b",
@@ -274,22 +274,6 @@
       "context": "",
       "modules": [
         "Threat Intelligence"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "e2950c96d819",
-      "story": "e2950c96d819",
-      "podcast": false,
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Mind of the CISO: Trust at Machine Speed",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTTJQLVMxS3lFQkRVTHVQVHdIbDgzclY3T2h1dm9nVWl5YWt3VzA4dlUzeDV1T1E3WHI0eTRtVWhqSmNRXzBjd09jbTZIWVBfX0JpNXBITXdVUzZYTFVWYnpHaGJjUjVVQVNmTkplZTBXVmVTeC1GcS15aWNJU1dmR3dEQmxBeWNaTzM0?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
       ],
       "full_text": ""
     }

@@ -1,25 +1,9 @@
 {
   "vendor": "WWT",
-  "generated": "2026-12-03 14:57 PHT",
-  "timestamp": "2026-12-03T07:01:07.672758+00:00",
-  "article_count": 18,
+  "generated": "2026-12-04 00:29 PHT",
+  "timestamp": "2026-12-03T16:35:20.586924+00:00",
+  "article_count": 13,
   "articles": [
-    {
-      "id": "2195754ddfa2",
-      "story": "2195754ddfa2",
-      "podcast": false,
-      "date": "2026-12-01T18:46:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "Softchoice CEO To Exit WWT To \u2018Begin A New Chapter\u2019 After Successful Mega-Merger",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUERSTUJzZzFkS1RqczZpT3JsNnFxN0libWZlOVdmejh5c1pEY3hQZGRveUkyTFVtX3VnNk1yQUxoTTJySXhVRkZjN2xMTkJVZnJMbW5tSjFBNEJ6aURBZmVkd0JvcGw2NzJQc05tRV92U1FWVHRjZVNBNWJ1dEoxOGpQZWNJb3VJSDhSeGJxdjNPblRnaW9jLTJVTHM5Z0ZmNTFHU0dMZndNLUc4RzdTREFDSHdremhmUlpWc2J3?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
     {
       "id": "9c04cc591843",
       "story": "9c04cc591843",
@@ -78,6 +62,22 @@
       "source": "Google News: WWT",
       "title": "AI Agents Break Black Friday Rules: 4, 9, 17 Thefts",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQazZwNWIwdTRwN3JCT25Yc0Z5TjFXQ0VvcmM1REFyNzg4VEkyWG1aZ211T3gwT3BuQXN4SkRoMW5Dbjd0SzUzY3RtOEpQRXdsNWFZNURPb2RGSzBwTUVPamNvcTdZLUd1UXdZd0ZyWGkxV2hGUTRaREFJMGpjS2pSQmQ0T3N3M3d3bFU2ME9fSzNnV1JROW9oaA?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "84afa24c46e9",
+      "story": "84afa24c46e9",
+      "podcast": false,
+      "date": "2026-11-26T12:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "We let AI agents break the rules on Black Friday. One stole a TV and another called the police",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb1NsaW9pc1N1OXdvMEE4ZjNSMHM4NGpGeXY0cTV3OXRKUUtTeFpDWUkycGhBUExmdmxqcG1HU1F3U3p1bFJlVGRJSFVwczhZVU1nQzB3S3NZQ004VFNFbzdlV3d3WHUzcGJOWVJfRHkxVy1VTlhtZ3VwNDc5U2libklB?oc=5",
       "context": "",
       "modules": [
         "AI Security"
@@ -181,22 +181,6 @@
       "full_text": ""
     },
     {
-      "id": "5061f1becb54",
-      "story": "4d2ba2450cf6",
-      "podcast": false,
-      "date": "2026-11-06T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "Ben James take 36-hole lead at World Wide Technology Championship",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd3pPcllRejZsYkpNQ3NVa3pZQlAyU05CRzgyaFZMaVNnc25WbjR1Y29yX3BmSk5rVFdpRVVOaE8zYWl3a1Z0aWtub0tZWDNfTDFZQ2otUU9YWXYxTG9CaVZkcHlKanZacy1zVjlpaUxUWmg5QVZ5TmtoakVTU0hLTGlUZTVKUXczTURBQXN1MUFuWkdCOERucG5wX0lFRl9yWnh4dlZB?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "b196a36ae9b8",
       "story": "b196a36ae9b8",
       "podcast": false,
@@ -222,70 +206,6 @@
       "source": "Google News: WWT",
       "title": "2026 World Wide Technology Championship Preview, Full Field And Odds",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTXl5dklybGVuTEdFNWJkTTRYdFpjTk5kZ0tnODhUaXpGWkpjT0N6VFNfbXA2eGMyTlkwdlk2NzJCQVNYQ2pCcEl2NGp2Mkg2VWRnRXQ1cEdlYmhCT3pwR3QtekcwazBuemhiZDZnZS1XeVRianZmMU90dzJTc3BEcVlWR1Z6MW4xVGRwdGlUTjNNaW5UbXZqbVlsa0hrY2JSWjdrY0JjVEZoV0VHN3kwRGRIc1FPTXphYWFEMQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "d2d1c27864c3",
-      "story": "d2d1c27864c3",
-      "podcast": false,
-      "date": "2026-11-04T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "Golf Tips: World Wide Technology Championship and Abu Dhabi Aldar Championship",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaFJJWWd1YnlTWENVT0pHdFVpQ05PcVVydXcwX2lDdnVxd1dvRE1rR29VRFBmSF81RHB0VnJ3c2hjYlhmZ1FKdENOYlZmTHVmZHRxUU91MWVPMW1PWWxPZlRMTzBkUm55TmVvZVhOcE5Cb0J6VUMxU285NXVmdVBZNm9LVUNDbU9KcnFMQU5wZWV6NE1JNHV6Y3JidHNuUFFwcW5oNkFncUFzWWQtREs5RFZ6VnY4ZTNFTi1tR0lFSG9iR0tPSk5qblJ1Si05STBnQkdybllPZjjSAeABQVVfeXFMT1pKLUpvTlZrRDUwdlhvcW5fMTR6eXhaejdsUWItamVuWnNlZTdLUUJpYTVPUTBtYU85bFFQVlZuUGM0WE9ubG05WEFMV3RacWxuaUQ4RkZEU2UydlVNYkc5SzZLLXpEblBNWllhSlJqZ0M0VmZuaEd3QWRnQTVscmRWYXV6UE9VdVZvN1NfUFVJQndYNnBJUW5Qa3E1RW1QNUd4UU5keERpRzZIbUdYX0JUZlJxQVpveEVjUG5ZMjVaV2tjbE1EOHZNTWxHZ3NqOURBOHpDZFpHTzBPajJwTU4?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "dbb56d0f7304",
-      "story": "dbb56d0f7304",
-      "podcast": false,
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "A birthday at Diamante sparked a dream: How First Tee is changing lives in Los Cabos",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORXp4ZXNDd3BoVUlVbzJDUkJhZXl1SnBCZHZlNDJxdVBZNzIwQkJQbjMtSlRldTM2cnJybjZ2NHRlSVUtYVlPc08wTjhlWUdhNmlOVTZnajZXRXhTaXNteVVHN211UnhZUmcxd2F4SnVMaXZYRGp6YzZMS1NMVFdBVTRrN3B0eFo3ZWxWb0JqZ2tOZm5qU1lBREg4Z2didERZdEJVZnV6M0pmUUFQRDZDZzN6Yl9NVU5XM1FSWmNoODZwd1dBa1hzaGppZTJsNlo1MHJocElFdG9oLTU5X3VpVVgtOUFLbkw5S01oQjMtUk5kMHdzN2VQdmtNbk9wUQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "3cac22765b65",
-      "story": "4d2ba2450cf6",
-      "podcast": false,
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "World Wide Technology Championship 2026: Dave Tindall's each-way picks from 22/1 to 45/1",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMnROTGMyamZUc3dqQl92ZWpEQmJBc0dTR2Z5bTBXM3RoZWFwZmdFZWFpdWpnMmthRFF5aXY1MEhacGtzd21PSlNTc0tyY09tY2hxUzRlLXRfNlNFdHNiWWk0MS03Rl9Bd3RrNmVhWDByTGpjN2E5X3lfcGdZeGVTQy1DNWQ2NjZaWXVDMzUxWWJELW1nMkNvVjU2dEl0ZjBfUzd0WjdScjdodTBPZnkwOFBIR3pUall6MC1XT04wQ1E1TlU1bkRGZ2tQZUw5QnRVWFFjWnpxLUt5WkEtdEHSAeYBQVVfeXFMTlBXUURJYnNrUzV3RGEycThySXc2U3JUWWRaNTVfbkVzdFlCaVFZMkxtZ0pCWi1Rd1VSSUFHUGVwMW1TUjBYYWltRk1IWHhSR0xRUjA3ZTZacDVUYndaTlBYU2Q1bFVZUFZzMlFKcmxnWHJpUU5GR2JtdUVaYV80NTViZDhlc2VMVmRFbjM4dFpaSnUzVDQ1RGpnaGFBY19RbUc1NjNxMXlVYTNoMmVNN3o2bm5HRjBVVWloYTQxcWhOTXBudUlCdE9UU0JvdDlIbzFtNm9uLUgxNHJnZVp4YWxYcUh0NXc?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "8e9e869d6402",
-      "story": "8e9e869d6402",
-      "podcast": false,
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "WWT",
-      "source": "Google News: WWT",
-      "title": "WWT opens new Singapore office, expands Singapore Technology Centre and ramps up digital hires",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObGw1QU0yT3JfSXc3bEQ1T1E0c1ZQWnVlaVdRWG9Ddk9oc2JjYkxWYTlDekY0SU43SlJJRGhGNmxzc2I4RmFJRUtiZTlwellrYS1pM3RRUUlyRmpVbnJnX2pUR0J5cDR3YXBhbk9zLW8zc3lsR01xa0ZYY3lWNmZKNkxqb2lWZ05fcUQ4YkQ3UGZvdTdtdjhIYjA1QjlNcnBwZE8tRHdBTkNrY0tsbWc5NmVPZThzQXJBeGpQeEZ1NndiX0xQZ2paNU5tMlBtczQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
