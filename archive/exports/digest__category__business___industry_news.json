@@ -1,8 +1,8 @@
 {
   "category": "Business & Industry News",
-  "generated": "2026-12-03 09:36 PHT",
-  "timestamp": "2026-12-03T01:39:11.866810+00:00",
-  "article_count": 61,
+  "generated": "2026-12-03 14:57 PHT",
+  "timestamp": "2026-12-03T07:01:06.152963+00:00",
+  "article_count": 67,
   "articles": [
     {
       "id": "d000e2d8ad16",
@@ -219,15 +219,47 @@
       "full_text": ""
     },
     {
-      "id": "c8cd4db221b8",
-      "story": "c8cd4db221b8",
+      "id": "4f36d96d1839",
+      "story": "13e183857a13",
       "podcast": false,
-      "date": "2026-12-01T06:15:00+00:00",
+      "date": "2026-12-01T08:00:00+00:00",
       "category": "Business & Industry News",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
+      "title": "IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY09RLUFiZzFkNnZTRGp0X0Rmb1R3SThqQWRDUGozZG9ORlFZOXk1bTBGSldzZnp2dTJoYzRhZmViWER6OWVXc3V0bkZjcjBNY1kwYVpnekpnNUhrMEtMOFBKRWpScGcyNTFCbjY4MWNRTGdMWnZTQnhObGktcFJnTVc0MVB2QkV0emlXMVJfeFgxb3NaRTI4V1ZXSV92RkVUekE0RnR2b01MYXJUMlRNckI3YjV6V1l2dldfYll1eml6RHZiTFpDTlRvR0RYcTJ6dU9XWE9QUDVGTHdMUXVOMWZ3?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "13e183857a13",
+      "story": "13e183857a13",
+      "podcast": false,
+      "date": "2026-12-01T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "IDC MarketScape: Asia/Pacific (Excluding Japan and China) Professional Security Services 2026 Vendor Assessment",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEJBb1JNOFByZjJBZnpkdE94MkhkZVFzajlDNkw2U21pWXM4bkxDcWZsQlllaGpvRzJyV2k1RGoyTHpLMm5SN3Q4NE1Kd3NUalhaUDMtVi11bDVZQkR2UjBhUHhidmJYU2lBWHlpX0xHaTN1cFo1NTI3WWI0V0hVN1pGMXJyUlN2amo5T3JRdklpcTFrSVFLajVIanppSnI2SFE3OVV4NkNFaVlQYjBkc1FOSkQwS3NUeFBlWHM5RDlLcHZrWUVURTJ3TExIMnQyZ3pMN2FvS3FHNk02X2lJTC1iRE9aSUFH?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "1cba8ed3666c",
+      "story": "1cba8ed3666c",
+      "podcast": false,
+      "date": "2026-12-01T06:15:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
       "title": "iC Consult Sets the Stage for Its Next Phase of Growth With New CEO and Board Appointments",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ0dtWkpHTHIxNmdTZ3FsSDBodUJmWUN1M3pSZTI0d3NnUW15YTVvX2VUdUR3SjQ0ZlNUdnhHX1JDQTJjYi1YWnRwYjZjZUIzMHVPbHBpaDlQTWRCT2c3TExzQXlqVUwxVUZPMUpGWnlyelZPUzFiSTJiWjZpZTBBUG9pelhuU2R6SWZRZkpJZDVmeTRzWER5eEw0VG80SEh1VnBkbG9EVDcyZzktZVMxbEJCY2J6REJ2RmdwMUxweVBYOFR1YW5mNHJ5S1RLLWIySUQ2enBjMUU5UXBBb1lKcV9VcDg1ck9KVzY4Y3pxa1hISTFXcFJydUcxa0tKTUUx?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXk3aFBXdDluTkxMZkZGLVlRRnU1QTBCNFo0NWloNXlNUTE2UnhUb3VLbnBKMG9xWU5QT0xQZFk1ZTI3amJ0NXl1dmR6VWwwOVBtOVRKZlRjc29QbzZ5WjEyNGwwcGlEMGZpQkx3djJNbS1nRzhVdDNNaVYtR1p5akVWTDl3MnAzMl9mYWFRQ0JUSzgt?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -400,22 +432,6 @@
       "full_text": "To learn more about the event, its interactive experiences, and what\u2019s coming next in the fast-changing technology space, we spoke with Nairi Adamian, Cisco\u2019s director of solutions engineering for APJC. Drawing on her 25 years of engineering and leadership experience at Cisco, she also shared her perspective on network transformation and empowering engineers in the agentic AI era.\n\nThank you, Nairi, and congratulations on a successful Cisco Live Melbourne. What stood out as a key highlight this year?\n\nThank you, Kevin! Last year, on the same stage, we talked about our vision around platform convergence and unifying network operations. This year, we brought that vision completely to life. In the World of Solutions, customers didn\u2019t just look at slides \u2014 they had real, conversational interactions with autonomous AI agents managing the Cisco Live network. Customers could actually have a conversation with the NOC AI agent. They could ask it just about any question about how the Cisco Live network was running in that moment. Experiencing that level of interactive autonomy firsthand generated tremendous excitement.\n\nThose customers, or potential customers, got a deep look into the Network Operations Center (NOC).\n\nThe NOC is truly the heartbeat of Cisco Live, and hosting it right inside the Cisco Stand was a major focal point. Attendees got to see live network dashboards powered by Splunk and talk directly with our engineering experts about what it takes to deploy, manage, and secure a network. New this year, visitors could engage directly with our NOC AI Agent to query real-time performance stats and explore the exact equipment powering their event experience. Furthermore, on our daily behind-the-scenes tours in collaboration with Endace, customers experienced a live Agentic SOC powered by Splunk Enterprise Security and Cisco Cloud Control \u2014 watching us detect, correlate, and autonomously respond to active threats across live conference traffic in real time. It was a powerful, real-world demonstration of AgenticOps in action.\n\nSounds like all that resonated with the customers.\n\nYes, while Cisco Cloud Control is currently available in the U.S., it\u2019s coming to APJC in 2027. So, the APJC customers are looking forward to having it here\u2014and they were especially excited to see it in action.\n\nWhat are some advantages customers say they are looking forward to from Cloud Control?\n\nIn talking with customers, a number of key advantages from Cloud Control came up. The first is around operational simplicity. Our customers want to move beyond science-project AI experimentation to trusted, policy-governed outcomes that eliminate operational silos. With Cisco Cloud Control, customers gain a unified platform powering AgenticOps. That enables intelligent automation and simplified network operations across their entire infrastructure.\n\nSecurity and resilience are major concerns for them.\n\nYes, teams today are managing highly complex, multi-vendor hybrid and IT/OT environments. In fact, a recent Cisco study revealed that while 83% of organizations plan to deploy AI agents within the next 12 months, only 13% consider their infrastructure truly AI-ready. That readiness gap is where our engineers focus. We help customers architect, identify, and secure autonomous agents within their environments.\n\nSplunk Enterprise Security was well represented in the World of Solutions.\n\nYes, that was showcased inside our agentic Security Operations Center (SOC). Attendees saw real-time threat detection and autonomous response operating across the Cisco Live network. Through Splunk\u2019s industry-leading telemetry, security teams could watch malicious traffic get identified, isolated, and neutralized as it happened.\n\nAt Cisco Live Melbourne, APJC customers saw just how comprehensive Cisco solutions are.\n\nOur customers are looking for a trusted partner who can deliver networks that are both AI-ready and inherently cyber-resilient. Our approach comes down to three core commitments:\n\nFirst, operational simplicity. With Cisco Cloud Control and AgenticOps, we eliminate operational silos so teams can move from AI experimentation to trusted, closed-loop outcomes.\n\nSecond, security fused into the network. Security can\u2019t be an afterthought; it\u2019s built directly into the fabric with Cisco Live Protect and quantum-safe encryption.\n\nAnd third, AI-ready infrastructure, built on Cisco Silicon One and next-gen Catalyst hardware to handle massive AI data concurrency. Layer Splunk across that entire footprint, and customers get end-to-end visibility they simply can\u2019t get anywhere else. That is why Cisco stands alone in this transformation.\"\n\nYou\u2019ve been an engineer with Cisco for more than 25 years. You\u2019ve seen a lot of change in that time. What else excites you about the future?\n\nWhat excites me most over the next 12 months is that engineers are going to have an unprecedented level of technical capability, right at their fingertips \u2014 and what they will be able to deliver, at a speed that is simply unimaginable today, is going to redefine our entire industry.\n\nThink about the traditional engineering lifecycle. I started my career as a TAC engineer, so I know this firsthand. We spent hours manually configuring equipment, troubleshooting issues, and working through complex problems. Sometimes we'd make a configuration mistake, and when a customer's network was down, we'd be waiting hours for them to email us the logs so we could even start troubleshooting. Researching complex interoperability across multi-vendor environments, digging through thousands of log lines, and validating compliance architectures could take days or even weeks of manual effort. I've lived that reality, and that's what makes the change we're seeing today so significant.\n\nOver the next 12 months, as Agentic Operations move from sandbox pilots into live production, engineers will spend far less time on that manual effort. Autonomous agents will handle telemetry aggregation, diagnostics, and baseline verification in seconds, freeing engineers to focus on what really matters: solving complex problems, applying engineering judgment and delivering better outcomes for customers."
     },
     {
-      "id": "e91991c04979",
-      "story": "e91991c04979",
-      "podcast": false,
-      "date": "2026-11-25T03:33:17+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Vinay Bhat Appointed Vice President Finance at Optiv Consulting",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2VDU1JXcWpDdDZZYmRVTy0wWWRtX2I5MmljSEJhaDhwMkJLdGlzOGxaUzV5eXk0ZjJ4NGFLN3lPbi13OEJOdVZaY25zRHRpQWUxYXdwUkZUd2F3eXBsNExJWl9Ea0J3c0ROckJRZVVxNkJySXZnMHhGUHFjV3llZG1mMmI1SWI3VU9V?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "7712ff8e3e97",
       "story": "292764c48b45",
       "podcast": false,
@@ -567,6 +583,22 @@
       "full_text": "We\u2019re honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Security Information and Event Management (SIEM).\n\nAs security environments grow more complex and attackers move faster, organizations need more than the ability to collect and analyze data. They need comprehensive visibility, context to understand what is happening, and the ability to act before an attack causes further damage.\n\nExplore Microsoft Sentinel SIEM capabilities\n\nComprehensive SIEM across the digital estate\n\nMicrosoft Sentinel is our cloud-native SIEM, bringing together security data, advanced analytics, automation, and threat intelligence to help organizations protect their digital estate.\n\nWith more than 500 connectors across Microsoft and third-party solutions, Microsoft Sentinel brings together signals from across complex, multicloud environments. Its rich library of out-of-the-box detections, informed by Microsoft\u2019s threat intelligence and organizational context, helps defenders identify sophisticated threats without building every detection from scratch.\n\nMicrosoft Sentinel supports the core capabilities security teams depend on, from scalable security data management and advanced detection to threat hunting, investigation, and response. The Microsoft Sentinel data lake centralizes historical and real-time security data across platforms and clouds for cost-effective retention and advanced analytics at scale. Security operations center (SOC) optimization and cost management help teams improve coverage, identify detection gaps, and make informed decisions about the data they collect and retain.\n\nReimagining security operations for the agentic era\n\nOn September 23, 2026, Microsoft introduced the Integrated Security Operations Center (ISOC) in Microsoft Defender, reimagining security operations for the agentic era. As threats grow more sophisticated and security environments more complex, traditional approaches built on disconnected tools and workflows can no longer keep pace. ISOC brings security operations and threat protection together, creating a unified foundation where people and AI agents can see, understand, and act across the environment.\n\nThrough deep integration with Microsoft Sentinel, ISOC combines the full breadth of SIEM capabilities with extended detection and response (XDR), threat intelligence, posture management, and response. By connecting signals from Microsoft and third-party environments with rich security context and coordinated action, ISOC enables security teams to move beyond fragmented investigations toward faster, more proactive protection. Rather than operating as separate tools, the security stack works as one system, providing the foundation for agentic security.\n\nAttack disruption demonstrates what this integrated approach makes possible. Microsoft Defender correlates signals across Microsoft and third-party environments with threat intelligence to identify high-confidence attacks in progress and automatically contain compromised users and devices before threats spread. This includes ransomware, business email compromise, and adversary-in-the-middle attacks. Across customers, ransomware attacks are disrupted in just 30 seconds on average.\n\nTogether, these capabilities demonstrate how Microsoft is moving security operations beyond detection and response toward an integrated, agentic approach that helps organizations anticipate, investigate, and stop threats faster.\n\nA shared foundation for people and agents\n\nAI is becoming part of how security teams work every day. Microsoft Sentinel combines advanced analytics, machine learning, and automation to help analysts use natural language to hunt for threats, generate response playbooks, support alert triage, analyze complex signals, and accelerate investigations. These capabilities reduce manual work and give defenders more time to focus on the threats and decisions that matter most.\n\nBy enabling SIEM and native protection to operate as one system, ISOC gives people and AI agents a shared foundation to see, understand, and act across the environment. Agents bring speed and scale to continuous security operations, while people provide expertise, judgment, and accountability.\n\nTogether, they can move beyond traditional, linear workflows toward continuous detection, investigation, and attack disruption. As agents take on more security operations workflows, comprehensive data, and rich context, the ability to act becomes even more important to helping organizations stop threats faster and deliver better security outcomes.\n\nLooking ahead\n\nThe future of SIEM is about more than managing security data. It\u2019s about ensuring your SIEM is a core building block of the agentic SOC, bringing together security data, intelligence, AI, and native protection so people and agents can understand threats sooner, act faster, and stop attacks before they spread.\n\nWe\u2019ll continue investing in the comprehensive SIEM capabilities customers rely on while advancing integrated, agentic security operations in Microsoft Defender. We\u2019re grateful for the Gartner recognition and for the customers, partners, and security community whose feedback continues to shape Microsoft Sentinel.\n\nLearn more\n\nExplore Microsoft Sentinel.\n\nLearn about the Integrated Security Operations Center in Microsoft Defender.\n\nTo learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.\n\nThe post Microsoft named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for SIEM appeared first on Microsoft Security Blog."
     },
     {
+      "id": "e98399790887",
+      "story": "e98399790887",
+      "podcast": false,
+      "date": "2026-11-20T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "KPMG",
+      "source": "Google News: KPMG",
+      "title": "Boardroom AI talks turn from job cuts to cyber threats",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYjlscEdmem14aTNhVHZEYlIwQ204RWR3OS1KT1NNd1NaQnpqS2Rnd0d1T3pkdXhTQ3d2ZU1hUVRLVzViNmpuazVLNjdpbWxmQnRnMTZSbEtOa3RDdW5RQUpGNXRDN3J1eWMyeUF4djJiM29VWGdmbVRYblc5SnE2dkxxbUd0MTY2aDVyRFhIdDnSAZYBQVVfeXFMUGJMaTE5TUhRY01TVzlFbWswR2c0blNEYkhhR1JRSHFpTXBmOG1TSE1qbGpvWjJHa0x0V2liT2tOQTA0eFJLN0pPNzNXT0twc1Ayc2FycnZpX2Y3amNIQ2tQZ2M3dkxzV05WVjAycndvc3dza1hFaVhQQzU5MzR2NFh0RGNVbjl0V3FjRzloVkVOUUs1azVR?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "97fac7e0cfb7",
       "story": "97fac7e0cfb7",
       "podcast": false,
@@ -634,7 +666,7 @@
       "id": "161eec81cab5",
       "story": "161eec81cab5",
       "podcast": false,
-      "date": "2026-11-18T21:48:09+00:00",
+      "date": "2026-11-18T08:00:00+00:00",
       "category": "Business & Industry News",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
@@ -727,13 +759,29 @@
       "full_text": "As AI becomes advances, the technology is creating opportunities for both attackers and defenders alike significantly changing the threat landscape.\n\nHost Maria Varmazis sits down with \u2060Alissa Knight\u2060, CEO and CAIO of \u2060Assail\u2060, to discuss the impact of AI-enabled hacking on space infrastructure\u2060. AI platforms are increasing both the scale and scope of cyberattacks forcing defenders to reevaluate how they defend infrastructure both on the ground and in-orbit.\n\nLike what you heard? Be sure to subscribe to our free Signals and Space Briefing\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060, our Sunday newsletter covering the intersection of cybersecurity and space. Subscribe at: \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060https://thecyberwire.com/newsletters/signals-and-space\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060 Is there a topic or person you\u2019d like to hear on our show? You can send your questions and feedback to \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060space@n2k.com\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060. You can also fill our our audience survey: \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060https://www.surveymonkey.com/r/NJYCN2P \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\n\nT-Minus: Space-Cyber Briefing is a production of N2K CyberWire. \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060N2K\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060 is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at \u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060n2k.com\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060\u2060."
     },
     {
+      "id": "085b25b31760",
+      "story": "085b25b31760",
+      "podcast": false,
+      "date": "2026-11-13T00:36:13+00:00",
+      "category": "Business & Industry News",
+      "vendor": "KPMG",
+      "source": "Google News: KPMG",
+      "title": "KPMG named a \u201cLeader\u201d in the IDC MarketScape for Worldwide OT Security Services",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWlpQc0xVYWs3NWFxZWRNRFFOcG9TeVVKZW1kLTRvOXNzYy04dDQ2bjhHbEZURDFkOWMzSFctQkVZemxnQzFzSVJpdDB0cXItcnlmWmh5SENybW5LSy11VUZWcS1XZDJ3ci16SWt5MFlvQV81Zkp6S3ZNdFE1NVltLWxZeFRZbUdzcURiWVlMM0hMT3hLWmNLVjZzOGNxZVY1VWZYX2FONldMZmFDLVJyS3FCOGNYb3ZIZlhPQ2hlajI?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "b9227d31f0a6",
       "story": "b9227d31f0a6",
       "podcast": false,
       "date": "2026-11-13T00:00:00+00:00",
       "category": "Business & Industry News",
       "vendor": "",
-      "source": "Anthropic Engineering",
+      "source": "Anthropic Research",
       "title": "Building strong safety evaluations",
       "link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "context": "Much of biology and cybersecurity is dual use: the same question might help a user develop a vaccine or enhance a pathogen, discover a vulnerability in their own software or...",
@@ -809,6 +857,38 @@
       "full_text": ""
     },
     {
+      "id": "b160d8edc2d4",
+      "story": "b160d8edc2d4",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "Booz Allen Hamilton beats out three to win $23M DTRA Research, Development, Test and Evaluation of Test Articles task",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXZWUEFyLUFUaGo4YV9wWU5vQmtrNmNPdGdycUJtNzlwenJTS1VHLTMtMFRkMzFOb0FRdEtjRlpleTNpN3N0TjZOTEZBVDRGcW1JMl9VNnVjTnRVbVZIUmRaTHgzWGtkanNLbzBOaExtbzBNaUJQclZHaXd3NGxlSk1BeldZSUNhZE9UMUxuLXczX2pJbWdZM0N6R2hoV1lXUjd6c0J5NWNnM1RaNUVWc0JwNmpObWo1MkRBbHNpcVQ4LVo0UXRwbml6ZnkySXJja0taYTlB?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "243262593461",
+      "story": "243262593461",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Deloitte named a Leader in the inaugural IDC MarketScape: Worldwide Digital Identity Services 2026 Vendor Assessment",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalg3SW5SSTJua1RaZ2VqVHRJUVl6dWJjekxXYVBTZUs3N05VT2NMQkhfU0ZRNjI3Z1doSGNuVUM2dlg4QUFhVTZNaEFnZ1JPVTdPeXhzSEtqa20zd0tIYURQT1ptRndRby1QRnpULXdwWkFPMlRENTZxallNWmthWmc0WmJ0MVhNbVhOWnNzZU5fSThyZ05xS3NjNFBEbHRzSTczY2pvRDNydzdIZEVQWDl4MTBVclMyX2VDVW9wMVhwTkVYbkxqS3Z6V3lydW1JcHVWTkdnNEo1VC1tWTM3M2pPUmNSMlRNOWd5UjQ1SQ?oc=5",
+      "context": "",
+      "modules": [
+        "Identity Security Posture Management"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "5b369b18b439",
       "story": "5b369b18b439",
       "podcast": false,
@@ -825,6 +905,22 @@
         "Threat and Exposure Management"
       ],
       "full_text": "Security leaders across Asia/Pacific are being asked to do more than watch alerts. Boards and regulators want proof that the organization can withstand an attack, contain it fast and recover with minimal disruption. That shift, from managed security to cyber resilience, is reshaping what organizations need from a security partner.\n\nIt's also the backdrop for the newly published IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment, in which LevelBlue is named a Major Player. Here's what the research tells us about the market, and why we think it matters for your security strategy.\n\nThe market: hybrid, regulated and short on talent\n\nIDC's research paints a clear picture of how organizations across the region run security today. According to IDC's 2025 Asia/Pacific Security Survey, cited in the report:\n\n69.9% of organizations in Asia/Pacific (excluding Japan and China) describe their security operating model as a hybrid of internal teams and external partners. Only 11.3% are fully in-house.\n\nMSS/MDR is the second most frequently cited top-three security spending priority, at 33.3%.\n\nWhen deciding whether to build, partner or outsource, buyers rank the availability of skilled talent (64.1%) and alignment with regulatory or compliance requirements (61.2%) as the two most important factors.\n\nIn other words, most organizations aren't choosing between doing it themselves and handing everything off. They want a partner that extends their team, fills skills gaps, and helps them meet a growing list of local regulatory obligations.\n\nAccelerate your resilience to cyber threats with LevelBlue MSS.\n\nLearn More\n\nWhat IDC MarketScape said about LevelBlue\n\nIDC MarketScape evaluated 23 providers on their current capabilities and future strategy. The report noted, \u201cManaged security specialists (i.e., LevelBlue, Orange Cyberdefense, SISA Information Security [SISA], and Inspira Enterprise) start from threat intelligence, incident response, and detection engineering, with proprietary platforms and deep security tradecraft, although their portfolio breadth beyond managed detection and response (MDR) and regional scale vary.\u201d\n\nAccording to the report, \u201cClients value LevelBlue for its tailored delivery at scale, Microsoft expertise, and support for existing multivendor environments.\u201d The IDC MarketScape also noted that \u201cSovereign delivery remains a key regional strength of LevelBlue.\u201d\n\nFour things that matter for cyber resilience\n\nWe see four themes in IDC MarketScape's assessment that we believe line up with what our clients are asking for.\n\nResilience across the full lifecycle. Cyber resilience means being able to prevent, detect, respond to, and recover from threats. LevelBlue brings together MXDR, co-managed SOC, exposure management, cloud and network security, identity protection, and incident readiness and response, so customers can manage cyber risk end to end rather than stitching together point services.\n\nIntelligence that focuses effort where it counts. The IDC MarketScape notes that \u201cThreat intelligence and exploitability-based exposure prioritization are additional strengths.\u201d Our SpiderLabs team of more than 1,000 security professionals turns frontline incident response and research into detections and guidance that help customers act on the threats most likely to affect their business.\n\nSovereign-by-design delivery. In many markets, data residency and local control are no longer nice-to-haves. The IDC MarketScape describes \u201cIts vertical fit is weighted toward regulated industries, led by BFSI, followed by critical infrastructure, government, and technology, with a substantial share of the base in regulated verticals overall. This makes LevelBlue a natural short list in which Security of Critical Infrastructure (SOCI) Act, Essential Eight, Monetary Authority of Singapore (MAS) Technology Risk Management (TRM), or data residency obligations are in play and \u00a92026 IDC #AP54132726e 14 sovereignty has become a procurement gate rather than a preference, supported by a live Australian platform instance, an Australia- and U.S.-only analyst option, and a comanaged model keeping data in the client's own tenant.\u201d Our \u201cFive Eyes\u201d delivery model and the local SOC in Sydney, live since August 2026, are built for exactly those requirements.\n\nSimplification without lock-in. Most organizations have already invested heavily in security tools. LevelBlue's vendor-agnostic approach, anchored on the Indigo Security Operations Platform, helps customers consolidate operations and get more from what they already own. The report noted, \u201cFlexible retainers allow unused DFIR hours to support other initiatives, whereas the Response Authorization Protocol enables pre-authorized containment by asset without removing client control. Sovereign delivery remains a key regional strength of LevelBlue.\u201d Choosing a partner, not a tool operator\n\nThe right partner for your organization depends on your size, your industry, the countries you operate in and the regulations you answer to.\n\nIf you're looking for measurable risk reduction, simpler operations and a security partner that adapts to your environment rather than the other way around, we'd welcome the conversation.\n\nDownload a complimentary excerpt of the IDC MarketScape report.\n\nSource: \u201cIDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment,\u201d October 2026, doc #AP54132726.\n\nIDC MarketScape vendor analysis model is designed to provide an overview of the competitive fitness of technology and service suppliers in a given market. The research methodology utilizes a rigorous scoring methodology based on both qualitative and quantitative criteria that results in a single graphical illustration of each vendor's position within a given market. The Capabilities score measures vendor product, go-to-market and business execution in the short-term. The Strategy score measures alignment of vendor strategies with customer requirements in a 3-5-year timeframe. Vendor market share is represented by the size of the circles. Vendor year-over-year growth rate relative to the given market is indicated by a plus, neutral or minus next to the vendor name."
+    },
+    {
+      "id": "93665472388a",
+      "story": "93665472388a",
+      "podcast": false,
+      "date": "2026-11-11T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Microsoft Security",
+      "source": "Google News: EY",
+      "title": "Global Private Equity Operating Partner and Value Creation Study",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
     },
     {
       "id": "320b59ced941",
@@ -873,6 +969,22 @@
         "AI Security"
       ],
       "full_text": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.\n\nThe proposed offering consists of 825,000,000 shares of Class A common stock. Of these, 801,351,354 shares are being offered by Anthropic and 23,648,646 shares are being offered by certain existing stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders. Anthropic also expects to grant the underwriters a 30-day option to purchase up to an additional 123,750,000 shares of its Class A common stock.\n\nThe initial public offering price is expected to be between $70.00 and $78.00 per share. Anthropic has applied to list its Class A common stock on the Nasdaq Global Select Market under the symbol \u201cANT.\u201d\n\nThe proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.\n\nA registration statement relating to these securities has been filed with the U.S. Securities and Exchange Commission but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today\u2019s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
+    },
+    {
+      "id": "e91991c04979",
+      "story": "e91991c04979",
+      "podcast": false,
+      "date": "2026-11-09T10:15:19+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Optiv",
+      "source": "Google News: Optiv",
+      "title": "Vinay Bhat Appointed Vice President Finance at Optiv Consulting",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2VDU1JXcWpDdDZZYmRVTy0wWWRtX2I5MmljSEJhaDhwMkJLdGlzOGxaUzV5eXk0ZjJ4NGFLN3lPbi13OEJOdVZaY25zRHRpQWUxYXdwUkZUd2F3eXBsNExJWl9Ea0J3c0ROckJRZVVxNkJySXZnMHhGUHFjV3llZG1mMmI1SWI3VU9V?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
     },
     {
       "id": "53a31d8f6628",
@@ -973,22 +1085,6 @@
         "Data Security Posture Management"
       ],
       "full_text": "We're proud to share that Snyk has been named a Leader in The Forrester Wave\u2122: Agentic Development Security Tools, Q4 2026. Snyk received the highest score in the Strategy category, along with the highest scores possible in these criteria:\n\nStrategy: Vision, Roadmap, and Partner Ecosystem\n\nCurrent offering: AI dynamic testing, AI coding guardrails, autonomous proprietary code remediation, and developer experience\n\nSoftware development changed who does the work\n\nFor two decades, software development moved at a human pace where developers wrote code, peers reviewed it, and security teams tested it on a schedule. AI coding assistants compressed that cycle, and coding agents are now changing who does the work. Forrester frames the shift: \"AI coding agents are changing how software is built, moving from developer assistants to active participants in development workflows.\"\n\nAdoption has moved well past the pilot stage. In the Stack Overflow 2026 Developer Survey, 66% of developers who use AI work in coding agents, and 73% of those using AI coding assistants or agents use them daily. As a result, the developer's role is shifting from writing every line to orchestrating the agents that write it.\n\nEach of those agents brings its own supply chain; it installs packages, connects to MCP servers, loads skills, and invokes tools the security team may never have reviewed. Because it can also run commands, edit files, and access sensitive data, its actions need to be governed as much as its code needs to be tested. In our view, security models built to scan code after it is written were not designed to govern the systems creating it.\n\nAttackers are moving at machine speed too\n\nIn 2025, Anthropic's threat intelligence team disrupted an espionage campaign in which AI carried out an estimated 80 to 90% of tactical operations, with humans in a supervisory role. The CrowdStrike 2026 Global Threat Report puts average eCrime breakout time, from initial access to lateral movement, at 29 minutes, with the fastest observed case at 27 seconds.\n\nThose timelines change how teams should think about their vulnerability backlog. Pull request queues, ticket triage, and quarterly pentests were designed around attackers who moved slower than the fix. Most backlogs consist of low- and medium-severity findings, deprioritized one at a time. AI makes it cheap to chain several of those minor issues into a critical exploit path, so the backlog now functions as an attack surface rather than deferred cleanup.\n\nThe pressure is also building inside the codebase; Snyk\u2019s product data shows new critical and high-severity issues detected grew 10x in the past year, and roughly eight new issues are introduced for every one remediated. When risk is created faster than it is fixed, the answer is a different operating model: security agents that fix continuously, guardrails inside the agent workflow, and adversarial testing that proves controls hold\n\nAI applications are reaching production faster than governance\n\nTeams are shipping AI applications and agents into production faster than governance processes can keep pace with. Many security leaders are still working to answer basic questions about their AI estate:\n\nWhich models, agents, and MCP servers are running, and what data can they reach?\n\nWhich skills were pulled from public registries, and who approved them?\n\nCould you audit what a given agent did last week?\n\nThis is shadow AI at enterprise scale. Its risks, such as prompt injection, excessive agency, and data leakage, are behavioral: they live in an agent\u2019s decisions as well as its code, which is why code scanning alone can\u2019t surface them. Model choice is part of that risk. In Snyk\u2019s 2026 State of Agentic AI Adoption, Volume III, the lowest-capability models averaged 501 on decision override, a 0 to 1,000 score, while the most capable models averaged 45, a gap of more than 10x. Roughly a third of the scored model references in US environments fall in that lowest group. Governing them starts with a live inventory of the AI estate, including which models are in play, and policies that apply before an agent acts.\n\nWhy this evaluation matters\n\nIn our view, Forrester's evaluation reflects these shifts in operating model, and it assessed agentic development security across the full span of AI-driven development: the code agents produce, the agents and the components they pull in, and the AI applications teams build. Forrester asks buyers to weigh three considerations:\n\nVisibility and governance of agentic development\n\nVerification of AI-generated code and AI applications\n\nAI risk reduction at agentic speed\n\nTeams now need coverage across all three, on one platform that shares context between them, and that is the standard we have been building toward.\n\nA decade of conviction, pointed at where software is created now\n\nSnyk has operated on a core belief for more than a decade: security belongs where software is created. We believe agentic development moves that point of creation inside the agent workflow, and that is where the Snyk AI Security Platform is built to operate. Forrester\u2019s report states that \"Snyk articulates a farsighted vision to secure AI-written code, the agents that run it, and the applications they build, while advancing secure-at-inception development and governance.\"\n\nOn capabilities, the report states that \"Snyk brings security into developer and AI coding agent workflows through autofix and coding guardrails that secure AI- and human-generated code and block risky agent actions.\" It also notes that Snyk's \"strong AI dynamic testing uncovers business logic flaws and vulnerability chains and validates findings with working exploits.\"\n\nHow Evo by Snyk secures each layer of AI-driven development\n\nLast year, Snyk expanded the Snyk AI Security Platform with Evo by Snyk, a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build. A validation layer tests all three.\n\nEvo Agentic AppSec: Secure the code artifact. AI security agents that find, fix, and block vulnerabilities at the speed agents write code, with every result verified independently. This includes Snyk Secrets for blocking leaked credentials.\n\nEvo Agentic Development Security (ADS): Protect the AI workforce. Governs what AI coding agents use, what they do, and what they generate, from the MCP servers and skills they pull in to the code they write. This includes Snyk Studio for real-time guidance in AI coding workflows.\n\nEvo AI-SPM: Govern every AI app you build. Discovers and assesses risk of the models, agents, skills, and MCP servers in your software, generates a live AI-BOM, and turns AI policy into enforceable controls.\n\nEvo Continuous Offensive Security (COS): Validate every loop. Continuously tests applications and AI agents, leveraging Agent Red Teaming, and returns validated proof of what an attacker could actually exploit, so no loop grades its own work.\n\nAs AI takes on more of the work of building software, we believe its output needs a separate, deterministic layer to verify it. That is why Snyk pairs frontier AI reasoning with our deterministic engines and ten years of security intelligence, so organizations can adopt AI at full speed and stay accountable for what they ship.\n\nWhat this means for teams building with AI agents\n\nForrester's take: \"Snyk is a good fit for enterprises that want to accelerate agentic development while embedding security directly into agent workflows.\" For teams evaluating this market, three questions help separate tools built for agentic development from tools adapted to it:\n\nGovernance: Can you see and control what your agents use, what they do, and what they generate before it ships?\n\nRemediation: Is your fix rate keeping pace with your rate of new risk, across new code and the existing backlog?\n\nProof: What independent evidence shows your controls hold against a real attacker?\n\nWe are grateful to our customers, partners, and the developer community, whose feedback shapes the platform every day. We will keep investing inside the agent loop, where software is now created. Our mission remains the same: unleash AI innovators, securely.\n\nWant the full picture of how Forrester evaluated this market? Get your complimentary copy of the report.\n\nCurious how Snyk secures code, agents, and AI applications in your environment? Talk to an expert to see the platform in action.\n\nSEE EVO IN ACTION\n\nSecure AI adoption at scale with Evo\n\nGet a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.\n\nTalk to an expert\n\nAbout Forrester\n\nForrester does not endorse any company, product, brand, or service included in its research publications and does not advise any person to select the products or services of any company or brand based on the ratings included in such publications. Information is based on the best available resources. Opinions reflect judgment at the time and are subject to change. This report is part of a broader collection of Forrester resources, including interactive models, frameworks, tools, data, and access to analyst guidance. For more information, read about Forrester's objectivity here."
-    },
-    {
-      "id": "7e823ac962c2",
-      "story": "7e823ac962c2",
-      "podcast": false,
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "CrowdStrike",
-      "source": "Google News: Deloitte",
-      "title": "CrowdStrike and Deloitte Expand AI Security Partnership to Transform How Enterprises Detect Cyber Threats",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JLTVpbVpQRzRScjItWFFHdHdyeC1ZSDFVYVU4S0t1ZS1wMGVCRUw4cGNEYkhOQjBlQU0tM2kyZjhkb2ticnMwdVZTaWJ2ZU1RampfWkFHT2prSEJZM1g5ekxhT2VGU0gyNVBWNm1BZDRwb1Q1amhtclBPbUo1cTTSAYQBQVVfeXFMUGprSnhZbDJ2aTdqdTl4Ny1sM1NXUGJxNDd2UXFRSjFJQkN0RDA0OG1ydmQtT0xsSmV0djUxNzdGTFVIalZYMTIwZi11S0ljSS1wQUhIWlVaWndPRzRDNHBOTEVVOVd1bzI5bWRFUDQ0Z19CUHdiY2lPbDJTXzdkT1dDZlI4?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
     },
     {
       "id": "8e9e869d6402",

@@ -1,12 +1,12 @@
 {
   "vendor": "Trellix",
-  "generated": "2026-12-03 09:36 PHT",
-  "timestamp": "2026-12-03T01:39:13.135947+00:00",
-  "article_count": 9,
+  "generated": "2026-12-03 14:57 PHT",
+  "timestamp": "2026-12-03T07:01:07.635455+00:00",
+  "article_count": 18,
   "articles": [
     {
       "id": "2734dfc2020b",
-      "story": "2734dfc2020b",
+      "story": "8e517314db9f",
       "podcast": false,
       "date": "2026-12-02T05:41:43+00:00",
       "category": "General Security News",
@@ -14,6 +14,38 @@
       "source": "Google News: Trellix",
       "title": "Top 10 Best EDR Solutions for Financial Services in 2027",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LYXlNSm5PZWZ0OW5wSWR2QjAzQlBfMEFVOGJuRG5kQndZblZDQ2ZIamI4bENTeTNGUnpCQ1BRMUotdUNBMnp5U053VDZqemN2WmJkalltQWFVNm94WTRVNG0tWXpDdVRJSmdRaXFvT19wbzEtU0laSmFhWdIBe0FVX3lxTE5LYXlNSm5PZWZ0OW5wSWR2QjAzQlBfMEFVOGJuRG5kQndZblZDQ2ZIamI4bENTeTNGUnpCQ1BRMUotdUNBMnp5U053VDZqemN2WmJkalltQWFVNm94WTRVNG0tWXpDdVRJSmdRaXFvT19wbzEtU0laSmFhWQ?oc=5",
+      "context": "",
+      "modules": [
+        "Endpoint Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "4096c192c3d1",
+      "story": "8e517314db9f",
+      "podcast": false,
+      "date": "2026-12-02T05:37:54+00:00",
+      "category": "General Security News",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "Top 10 Best EDR Solutions for Healthcare in 2027",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wOElCVE1XQllCem1Mb21WLVZIcjg2TkJZd2tlMEt1WjZuc1NIaG11OGJlaEM5YUtfT1BBdEQwelJyUHNWZjlYYlRIZ0cwd2dFR1Nfb3d1SE1TWUc1djZyRjZ1Q3E4bW9oV18yWTUtVUzSAXBBVV95cUxOcDhJQlRNV0JZQnptTG9tVi1WSHI4Nk5CWXdrZTBLdVo2bnNTSGhtdThiZWhDOWFLX09QQXREMHpSclBzVmY5WGJUSGdHMHdnRUdTX293dUhNU1lHNXY2ckY2dUNxOG1vaFdfMlk1LVVM?oc=5",
+      "context": "",
+      "modules": [
+        "Endpoint Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "8e517314db9f",
+      "story": "8e517314db9f",
+      "podcast": false,
+      "date": "2026-12-02T05:26:22+00:00",
+      "category": "General Security News",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "Top 10 Best EDR Solutions for Small Businesses in 2027",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ibk84bjdGQklicDdJUmQ0MzNNSGVZNENQTF9vUVZQTU5vRmE4ZzJWTHY5eTZnVWdfZkt0X2k5eXdIZUFrVlN0Y0RBZjZVM2RuUUtIVTBvN2dmRDVOa2pVT0JOWThLNVYzc3RQcnVSS0JKa0lrUmZsbdIBeEFVX3lxTE1Ibk84bjdGQklicDdJUmQ0MzNNSGVZNENQTF9vUVZQTU5vRmE4ZzJWTHY5eTZnVWdfZkt0X2k5eXdIZUFrVlN0Y0RBZjZVM2RuUUtIVTBvN2dmRDVOa2pVT0JOWThLNVYzc3RQcnVSS0JKa0lrUmZsbQ?oc=5",
       "context": "",
       "modules": [
         "Endpoint Security"
@@ -33,6 +65,55 @@
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "6b3f42f31b67",
+      "story": "6b3f42f31b67",
+      "podcast": false,
+      "date": "2026-11-30T14:42:21+00:00",
+      "category": "General Security News",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "AI agents pose a risk to internal systems. Can the government help?",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mWFpWczJKek1Jd0FuRjE3VFE3eExXV2J4bG5NLVVCTTZtR2s5MHo0RlNWelNidzktRkFlZFp4V0ZrWnBBTV9SWmZyc0c5azI2UUtNb2w1WDN3ZnJnb2NCeWVzUEllOXZPV1pZZA?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "95bdaa8308d6",
+      "story": "95bdaa8308d6",
+      "podcast": false,
+      "date": "2026-11-29T02:02:22+00:00",
+      "category": "General Security News",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "Ariel Maislos - Co-founder and Former CEO, Pudding Media",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1yT2xSTmI2WGFZaVo1NTM4NW16MGJCWDFfbmpuQ1J0VDl5a2EwMWZKMFBfLUhYZlBaVEcwWFRUZWV3T0ZjYVNuSw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "4cca3049d084",
+      "story": "4cca3049d084",
+      "podcast": false,
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5",
+      "context": "",
+      "modules": [
+        "Endpoint Security",
+        "Threat Intelligence"
       ],
       "full_text": ""
     },
@@ -69,6 +150,22 @@
       "full_text": ""
     },
     {
+      "id": "d4f467e63f9f",
+      "story": "d4f467e63f9f",
+      "podcast": false,
+      "date": "2026-11-17T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "Microsoft Makes Windows More Secure With New Kernel Protection and Faster Updates",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSDcxNzBheC14Y01mOFE2dzZsRDRGT3JMX2xmb2QxczRhOG8yck0xSWt2SkR0WUZiYjlIZk9pSnEyZzhUNUdJWU5aT3lVWFVhRC1BT3J4Z3M0MWJmVkxqdUFjZ1lwN3lrSXVZWXVUV2F4WTFKVWloUXdqa3NKVFhIVHNxcWl2TzE5blpxaEdjdl9QN2JMY3F0QzdXYVlvYlZ2WWl0bWtlUm9DN09I?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "620e2f73d8c6",
       "story": "620e2f73d8c6",
       "podcast": false,
@@ -78,6 +175,54 @@
       "source": "Google News: Trellix",
       "title": "Joe Faylor - Senior Presentation Designer, Trellix",
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE10bjJGRVozRG0teGhDajBMNmY3SWNybEtpM2NJZmRCOUI4eVF6SkF0UjluRDJZYjhNbmk1YVV1VGlMUWw1?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "95cb0a354414",
+      "story": "95cb0a354414",
+      "podcast": false,
+      "date": "2026-11-10T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "AI-powered hacking demands response within minutes, cybersecurity experts warn",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OcmE5ZFZpZUNzRUJoZ1RYcGZ5LTVSU1UwZklBMDN3SHB6a3Iyb2ItVzNpTDlfd2s0dFQtanJHa3JoN0lxYWlZTm03R2JRaThhem03MW81TnhRUHEtb2tJaW9ycw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "8780dbfe2978",
+      "story": "8780dbfe2978",
+      "podcast": false,
+      "date": "2026-11-09T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "Vanderbilt cybersecurity incident impacting campus devices and systems",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iU2Z0SHZwUHVWMXp4dkt0YVJubTk0WE93WnJNQzRkLVBjWERaRXRyN0lqTUVoSUZvNkNSbFFNOTlPamlBbEQxU05wc2NnYUl5QlZ4NXRWTHlSUTZPQ2Y2czRfWDZ3QTcyTHA2XzhWMEw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "d547430f0e88",
+      "story": "d547430f0e88",
+      "podcast": false,
+      "date": "2026-11-09T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "Trellix",
+      "source": "Google News: Trellix",
+      "title": "Ajay Gulati - ZeroStack Co-founder; CEO, Kitecyber",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE04RTh3ZVhRMGI3bV9sclVCV1ZMZHRySGI0V3RZQk43TUhKQ1ZVYVRLRmpkTXV1MzRZME1ZZVVJVkpiUWFJcVE?oc=5",
       "context": "",
       "modules": [
         "N/A"

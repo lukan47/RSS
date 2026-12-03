@@ -1,9 +1,42 @@
 {
   "vendor": "Accenture",
-  "generated": "2026-12-03 09:36 PHT",
-  "timestamp": "2026-12-03T01:39:12.818726+00:00",
+  "generated": "2026-12-03 14:57 PHT",
+  "timestamp": "2026-12-03T07:01:07.272185+00:00",
   "article_count": 17,
   "articles": [
+    {
+      "id": "62d540e66781",
+      "story": "62d540e66781",
+      "podcast": false,
+      "date": "2026-12-03T05:33:46+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture and Foxconn Hit by INC and WhiteArmor Ransomware Gangs in Separate Cyberattacks",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5",
+      "context": "",
+      "modules": [
+        "Endpoint Security",
+        "Threat Intelligence"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "2bac7eb201a6",
+      "story": "a1d1525e195c",
+      "podcast": false,
+      "date": "2026-12-03T03:59:03+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Foxconn, Accenture Confirm Breaches: $15M Ask, 35 GB Claim",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmRheVpZazYtSm1KQkpQNm5pXzlxd3RjYk00ZjBxRy1kOTFDUWpvTnRsdFB6bDMtN3NXalVlOFUxN3VmaHd3V2ZVclpvTWZvTmFIeWp2WGt0aTFuTktMMW1OZW9xSUgzVFpYNmxBT1lqUUZfWENQNjhFU1Yxa0lnbXZKZE95cUNQc28wc2lxekdzcEpSQjh3?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "a1d1525e195c",
       "story": "a1d1525e195c",
@@ -38,6 +71,22 @@
       "full_text": ""
     },
     {
+      "id": "398aa5711fc0",
+      "story": "398aa5711fc0",
+      "podcast": false,
+      "date": "2026-12-02T15:03:51+00:00",
+      "category": "General Security News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Women Of The Channel 2026: Power 80 Solution Providers",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVGJJRll3M3JfWDhxNm41aVpuRlRCWmMzWl84QnJOR2ZxUE9xYkJwd3lqVGxKdDcwX3Z0VEo2UEhEZVRUZVJXZWdDSmM2b2lCNVVFNUF1N0xKcXY3NUNBUnJXSVJ1V3BDZlcyY0dXMDZOVWsyYTBxYmJnMzJmZVBDTTQwcUxDaFV0QjBkNm9QSlo4NEtXX3IwT0h4ZHVpdGIzNi03Qnh3?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "7174ccaa8d39",
       "story": "307b108618b3",
       "podcast": false,
@@ -50,22 +99,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "307b108618b3",
-      "story": "307b108618b3",
-      "podcast": false,
-      "date": "2026-12-02T07:29:26+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture Investigates INC Ransom Data Theft Claim",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BTUxnVlJUZ1oxb05nM2NNeDQ0S3ZtV3dUTGFWbnFMR0VMQlYySmhfa0lyRnBtaWM0bVh2VTE2blhFYmhITWt0RDRPbnZ1cHpiNy15RE1RdkpkS2NYQ3oxdUtFRWxPanZ0SVg2N2pnTU1iNFFhMWdndmVMVXQ?oc=5",
-      "context": "",
-      "modules": [
-        "Data Security Posture Management"
       ],
       "full_text": ""
     },
@@ -86,15 +119,15 @@
       "full_text": ""
     },
     {
-      "id": "555c9bbf5c8d",
-      "story": "555c9bbf5c8d",
+      "id": "1cba8ed3666c",
+      "story": "1cba8ed3666c",
       "podcast": false,
-      "date": "2026-12-01T13:35:00+00:00",
-      "category": "General Security News",
+      "date": "2026-12-01T06:15:00+00:00",
+      "category": "Business & Industry News",
       "vendor": "Accenture",
       "source": "Google News: Accenture",
-      "title": "ACN Stock Rises 25.6% in Three Months: Here's What You Should Know",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTHJrbzRaajNPemEteW00ZG16cHEyVkdtRjgyZHREYUJRTnZGQ2NXb19IUFFwbFBwY2JpaVZYUkZsQnFiU01EVnhNNWxyQlhJSUNmTHRuLWhCMUZjczRNeTRtd1Z5N2ZGRDNMZTRaeE50TjlTMVVTejJGRlNodkwxOEtKZjFaUkg1dTdNa0w2MXhpNFpSdXdxUVZiUGRhM29mV3JRUXFDVVVhRVpWQUhtbEV2YnduUHkyTHBBZA?oc=5",
+      "title": "iC Consult Sets the Stage for Its Next Phase of Growth With New CEO and Board Appointments",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXk3aFBXdDluTkxMZkZGLVlRRnU1QTBCNFo0NWloNXlNUTE2UnhUb3VLbnBKMG9xWU5QT0xQZFk1ZTI3amJ0NXl1dmR6VWwwOVBtOVRKZlRjc29QbzZ5WjEyNGwwcGlEMGZpQkx3djJNbS1nRzhVdDNNaVYtR1p5akVWTDl3MnAzMl9mYWFRQ0JUSzgt?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -114,23 +147,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "af42f1a9d94c",
-      "story": "8479958c6f98",
-      "podcast": false,
-      "date": "2026-11-26T11:35:25+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2l3ZXdBVnFzV0kxRFpPb0VfVHRzQmpZald5RGtpWGVmbTJld0dZSi03RG81bWhWTlR2eEhnZER2a1MwTFJFYmp6OTZZdVhSY2YyTVRtV3YwanNCTEkwcm5uYWVUZWtGRnEtTXl5TVZkNXdlcnNxWW9ZU1Y1a3JKNzZHTzF3ZTRuODRaTmZMSWliakdCcU5EVXZfNHpvdw?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security",
-        "Vulnerability Management"
       ],
       "full_text": ""
     },
@@ -256,22 +272,6 @@
       "source": "Google News: Accenture",
       "title": "Accenture Federal Services Names Edward Wood CTO",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQXJaemFaQ1pqMElvZUpNME00OU5qcEZPREtXQXZDSm1LY29RSXdjUFRtWWlXRFhSNnE1Q2FiN3hhWWNIZ0R3alZHMndRVzJOS1VrSzdtVzFYbTQxWExCZ0VsNjh2YlE0YW94QkdVNVdMMW53R1hSbjJ3RGNjczhHX3dLTUh0UkgtOWNvdzFId2VfLTRr?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "9c960ad63729",
-      "story": "9c960ad63729",
-      "podcast": false,
-      "date": "2026-11-05T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Tokenmaxxing crackdowns and AI cybersecurity risks",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVGtjbVdOVF9iMVF1OXZseHFjRnIyYzl3aWRERzkyNXNsT293Q1FfRW5JZHBkbGpxUWR0cWxEYnJQTW5JOGJLU1FtUjVQVDlldTd5bnUwc2JUWml5bzZRNmpBR0g4QUN5YUxPNHJiMzRlT0o2ZW1PZWY1V0RBanQ0ek5CUHF0M0FH?oc=5",
       "context": "",
       "modules": [
         "N/A"

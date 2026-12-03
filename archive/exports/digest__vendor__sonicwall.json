@@ -1,7 +1,7 @@
 {
   "vendor": "SonicWall",
-  "generated": "2026-12-03 09:36 PHT",
-  "timestamp": "2026-12-03T01:39:13.123963+00:00",
+  "generated": "2026-12-03 14:57 PHT",
+  "timestamp": "2026-12-03T07:01:07.619437+00:00",
   "article_count": 25,
   "articles": [
     {
@@ -256,23 +256,6 @@
       "full_text": ""
     },
     {
-      "id": "11aadddb5a8b",
-      "story": "cc151ef5bac0",
-      "podcast": false,
-      "date": "2026-11-07T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "SonicWall",
-      "source": "Google News: SonicWall",
-      "title": "SonicWall Patches Exploited SonicOS Vulnerability That Weakens VPN Logins",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpieUU3dU52OTZtdEpXdnVOTDYwZDV0UFRBUy15YkFldzB1NmJFbFphRmRNWUZZSzdOSmNvczdLZks4V1pCNFlrbXMzUkZVVVk2VTNNNVd4ZElWSmdjZGdMQ2NKUzBwZmFWeU9xalRzdDJVODYwYk92d3lhQVJ6T295bm1USks1ZFB4WVNzMVlxaGlrWWxyTQ?oc=5",
-      "context": "",
-      "modules": [
-        "Network Security",
-        "Vulnerability Management"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "eb03aba7215c",
       "story": "a8e55f8a9713",
       "podcast": false,
@@ -301,6 +284,23 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUTdFX3F1STJZTC1SaU5TQzkxSHZBSHdNcy1zcUgxSTM4T3ZCT0RnQ181NzBWQ3VDWmMxeU5NZVZZa0EyYUotYlcySm5FNDlOUDhaRHhFYVNBeWhGVmFSTXNycWY2VHo3ZjBmbDJXdWJNTGlMYWxPLUdtNVFJcVhqTFNmbTFDUUN5bXZ2Z093a01vSUY4NWlfWmx2eHlNVWRrWG9FelRLY2phUE9acExMUFZET28zTnNZTTdyQjA2X2pfdi1rYXdmdEdLMU5tdlpfRG9rVU130gHbAUFVX3lxTFBQRGZBVkFVQXU5aHltV2V6NzdMN0hsZzdUN211aE5OMy1PcXMwbHJoQkxpek5KcFV1UG16MHpNU0xzX2pvYVJzVUxUTXJXWm84QXZUcHZsX1hBYVZSS1NOTDNmU3hteGhsZnRPaGh2VDBRLUxxNy1fVzhMbHU3c0xyeXQ1aHc5TUhyYTJhZzZGYU93eEs5Z2ZzaG9XakhfTzhVb2FndENXZjhpc3Z6TjU1a1ZCam1oY2ZZT3ZKNlN0SVdiZjY3cUQ4VTZ6YTFVd2hzd09TUHpwV3Jxdw?oc=5",
       "context": "",
       "modules": [
+        "Vulnerability Management"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "11aadddb5a8b",
+      "story": "cc151ef5bac0",
+      "podcast": false,
+      "date": "2026-11-07T08:00:00+00:00",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "SonicWall",
+      "source": "Google News: SonicWall",
+      "title": "SonicWall Patches Exploited SonicOS Vulnerability That Weakens VPN Logins",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpieUU3dU52OTZtdEpXdnVOTDYwZDV0UFRBUy15YkFldzB1NmJFbFphRmRNWUZZSzdOSmNvczdLZks4V1pCNFlrbXMzUkZVVVk2VTNNNVd4ZElWSmdjZGdMQ2NKUzBwZmFWeU9xalRzdDJVODYwYk92d3lhQVJ6T295bm1USks1ZFB4WVNzMVlxaGlrWWxyTQ?oc=5",
+      "context": "",
+      "modules": [
+        "Network Security",
         "Vulnerability Management"
       ],
       "full_text": ""

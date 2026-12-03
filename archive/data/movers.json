@@ -1,5 +1,18 @@
 [
  {
+  "group": "Accenture",
+  "current": 17,
+  "expected": 10.17,
+  "delta": 0.6721311475409837,
+  "z": 1.69,
+  "status": "Up",
+  "by": "vendor",
+  "from": "2026-11-27",
+  "anchor": "2026-12-03",
+  "window": 7,
+  "weeks": 8
+ },
+ {
   "group": "Orca Security",
   "current": 8,
   "expected": 4.17,

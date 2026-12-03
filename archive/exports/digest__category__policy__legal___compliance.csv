@@ -1230,6 +1230,7 @@ Read More
 Blog
 
 OMB M-26-14: Why Federal Logging Just Got Cheaper, Faster and Harder to Ignore"
+f943d7673ca7,f943d7673ca7,2026-12-02 04:55 UTC,"Policy, Legal & Compliance",Deloitte,Google News: Deloitte,Compliance Management,Article,Deloitte awarded DOJ Criminal Division Compliance Review Support task,https://news.google.com/rss/articles/CBMimgFBVV95cUxObjNSN3JGUlJ0aGJZbTZYSVgxSnpFMVE5VEZHZE1nZ05jZjkzcEVDOGxsMVNXWHJFNDg5Y0JRcjQzR1RubVUyTjktZEc1SzQtVEREbzdBUThoZ1kxb1p6NmlhaEwtSE1wNUFobVJkRjdkdjJlTTFMajl6bHU2bFRqYWtFTE93Tk05OW5jQnVHWTZXa096Xy1BN1JR?oc=5,,
 37a0fca34095,37a0fca34095,2026-12-02 00:00 UTC,"Policy, Legal & Compliance",Snyk,Snyk Blog,AI Security; Vulnerability Management,Article,CISA Just Warned About Agentic Offensive Frameworks: Here's What It Takes To Run One Safely,https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/,"Alongside these capability gains, we've seen a sharp rise in published CVE records: the CVE program published 48,244 vulnerability records in 2025 and 72,812 in the first three...","An AI pentester has to know when to stop
 
 On November 30th, CISA warned that attackers are using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. It says that it has “observed and responded to numerous incidents” involving them. These tools don’t change what attackers do, but they let attackers “operate at greater speed and scale”.
@@ -1604,6 +1605,7 @@ Late on Monday, Anthropic published four papers referring to discoveries made by
 
 While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA. The research presents a theoretical quantum attack, but the resources needed to turn this into a practical cryptographic attack are enormous and far beyond the capabilities of any realistic future computer.Our advice to organisations remains unchanged.They should continue preparing to migrate to post-quantum cryptography in line with our recommended timelines, including a focus on 2031 for migrating high-priority systems and services. It remains vital to mitigate the future threat quantum computers pose to existing public key cryptography.Organisations should ensure their business plans reflect the investment needed for this transition. This includes developing clear visibility of their data, assets and suppliers, work that will deliver wider cyber security benefits as well as helping to manage the quantum threat.Cryptographic agility should also be an important part of this transition. Organisations designing and managing their own systems should ensure they can readily implement cryptographic changes and other security updates as technologies and threats develop."
 ec1bf1ede424,ec1bf1ede424,2026-11-30 13:52 UTC,"Policy, Legal & Compliance",,The Register Security,Compliance Management,Article,Ofcom slaps porn providers with £875K in fines for skipping age checks,https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325,"Ofcom has announced £875,000 in fines against four pornography providers for failures involving age checks and, in three cases, legally binding information requests","Ofcom has announced £875,000 in fines against four pornography providers for failures involving age checks and, in three cases, legally binding information requests. The UK regulator published the penalties on Monday following decisions issued to the providers on Friday. All four had failed to implement highly effective age assurance as required under the Online Safety Act (OSA). For pornography, the checks must establish whether users are 18 or older. Methods Ofcom considers capable of being highly effective include open banking, credit card checks, photo ID matching, facial age estimation, mobile network checks, and digital identity services. Their effectiveness also depends on how they are implemented. None of the four providers had age checks in place before Ofcom opened its investigations last year. Web Prime Inc, a company behind five different porn websites, was handed the heaviest penalty – a £400,000 fine for its age assurance failures. Ofcom said Web Prime introduced age checks after the investigation opened, but subsequently blocked UK access. The regulator handed it an additional £30,000 fine for failing to comply with legal duties to provide Ofcom with information related to its investigation. Web Prime also faces a £200 daily penalty from November 28 until it supplies the information or January 26, 2027, whichever comes first. The provider of the Porntrex websites received a £250,000 fine for age assurance failures. It was also fined £35,000 for failing to provide information and faces a £200 daily penalty until it complies or January 26. Cyberitic was slapped with a £50,000 fine for its lax age assurance and £20,000 for not providing investigators with the information they needed. ZD Media, which operates ten porn websites, was fined £90,000 for age assurance failures and has since introduced age checks. Cyberitic and Porntrex have blocked UK users from accessing their sites. Asked why the fines differed so substantially, Ofcom declined to comment on the specifics of each. George Lusty, director of enforcement at Ofcom, said: ""Porn sites cannot ignore their responsibility to carry out effective age checks for UK users. ""These protections are vital for preventing children from accessing harmful content, and we will not hesitate to take action against companies that break the rules or ignore our demands for information."" Pay up, or don't Issuing fines is one step in the regulatory process, but collecting them has proved to be a consistent challenge for Ofcom. Among the more high-profile platforms it has fined in recent times is US-based image board 4chan, which has repeatedly refused to pay Ofcom's penalties. Its lawyer, Preston Byrne, argued that the requirements under the OSA violate the US constitution's right to free speech. The case is one of many in which Ofcom has struggled to get companies that are incorporated overseas to comply with its penalties. Ofcom officials faced questions from the Communications and Digital Committee about its enforcement powers in September, and acknowledged there are limitations on what it can do. Ofcom can pursue UK assets through the UK courts. Recovery becomes more difficult when a company has no assets locally: it may require identifying assets overseas and getting a foreign court to recognize a UK judgment. In a follow-up hearing in October, Ofcom chief exec Dame Melanie Dawes admitted that if foreign courts ""get in our way, there will be a point at which we have to accept that we won't be able to recover that money."" Ofcom said it is working with the government to strengthen its last-resort business disruption powers, which allow it to seek court orders requiring internet service providers to block UK access. However, Ofcom cannot shut down a platform globally simply because it refuses to obey UK law. Nonpayment alone is not sufficient grounds for a business disruption order. ®"
+f4e74fc5402a,f4e74fc5402a,2026-11-27 14:28 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,Compliance Management,Article,2026 KPMG Global Chief Ethics and Compliance Officer Survey,https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGdkaWQ5WlZjSU1qcWNvekZrc1o3NWNoTlN1VkNuYTRaQzEtZ2RiNy1nX3M4c3BZSjlENEpYOTBuS04xNWxYdXpTMXJHMV9RSmNRNHdpRHN3WjYyb3paaHRVSXg0ZXV1M09iZXNHOVhESXdSVUdNM1BRczdQY2tZOUxOX1JrVXlWWEFwV2IxcFRoMHZNNjBCdnhtZ2V0ZTVtcE9ocjdhUTM?oc=5,,
 01037f8fa2d9,01037f8fa2d9,2026-11-26 10:30 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Compliance Management; Data Security Posture Management,Article,Home Office Reprimanded After GDPR Failure at the Border,https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/,"“Our investigation found the Home Office introduced a new system without ensuring staff had a clear, effective process for reporting and correcting inaccurate personal...","A major data integrity failure in a new UK border control system led to people being wrongly detained, the country’s data protection regulator has revealed in a reprimand for the government.
 
 The Information Commissioner’s Office (ICO) reprimanded the Home Office after finding infringements of Articles 5(1)(d) and 25(1) of the UK GDPR and sections 38(1) and 56(1) of Part 3 of the Data Protection Act 2018.
@@ -2637,93 +2639,6 @@ Brought to you by Thinkst
 
 Know. When it Matters!"
 4903636d53ea,4903636d53ea,2026-11-18 20:45 UTC,"Policy, Legal & Compliance",,Dark Reading,Compliance Management,Article,Strike Graph Launches Integration AI to Automate Continuous Compliance Evidence Using Any Existing Tool,https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool,,
-7e863242fdc7,7e863242fdc7,2026-11-17 13:48 UTC,"Policy, Legal & Compliance",,Cyble,Network Security,Article,EU Sanctions 30 People and Two Entities Over Russian Disinformation and Cyberattacks,https://cyble.com/blog/eu-sanctions-social-design-agency-noname05716/,"16, 2026 Help Net Security, Global crackdown hits pro-Russian cybercrime, 100+ systems taken down worldwide (Europol's Operation Eastwood), July 16, 2025 The post EU Sanctions...","On Monday, the Council of the EU sanctioned 30 individuals and two entities for Russian information manipulation and malicious cyber activity. The influence side hits the Social Design Agency, the Moscow political-technology firm behind years of fake-news operations. The cyber side lists NoName057(16), the pro-Russian group that has spent four years knocking European websites offline with DDoS attacks.
-
-A sanctions listing won't take down a botnet, and nobody in Brussels expects it to. What it changes is the legal exposure for every European company that might pay, host, employ or do business with anyone on the list.
-
-It also puts a propaganda shop and a DDoS crew in the same announcement, which tells defenders how the EU now sees them - two arms of one hybrid campaign.
-
-What the Council announced
-
-The Council's announcement covers two separate legal regimes:
-
-Russia's destabilizing activities regime, created Oct. 8, 2024, adds the Social Design Agency, 24 of its staff and six pro-Kremlin commentators. It now lists 111 individuals and 21 entities. The EU's diplomatic service calls this the largest EU sanctions package targeting foreign information manipulation and interference (FIMI) to date.
-
-The EU's horizontal cyber sanctions regime, in force since 2019, adds NoName057(16). It now lists 27 individuals and 12 entities.
-
-The effects are the standard ones. Assets in the EU are frozen, EU citizens and companies may not make funds available to anyone listed, directly or indirectly, and listed individuals can't enter or transit the EU. The listings came on the same day as a separate package of 113 names aimed at Russia's war financing.
-
-Who's on the list
-
-The Social Design Agency runs the Doppelgänger campaign, which clones real news sites to spread fake stories. It has been under EU sanctions over the war in Ukraine since 2023. This listing moves it under the regime aimed at operations against the EU itself. The Council alleges that the agency's major operations need sign-off from Sergey Kiriyenko, first deputy chief of staff in Russia's presidential administration, and accuses it of cloning news sites, building Wikipedia-style platforms and staging physical provocations around the 2024 European Parliament elections.
-
-The 24 staff listed go well beyond management. Alongside Andrey Perla, named as the agency's ""chief ideologue,"" the list includes caricaturists, monitors, a system administrator and the editor of ""Pulse,"" an internal network of Telegram channels. Britain had already sanctioned 22 of them.
-
-The six commentators include RT correspondent Chay Bowes, accused of amplifying the Storm-1516 operation, and military blogger Yurii Podoliaka, who the EU says raised more than 1 billion rubles for Russian forces.
-
-NoName057(16) emerged in March 2022. The Council says it hit energy, finance, transport, and water sites with DDoS attacks, along with political parties and candidates during elections. Europol's Operation Eastwood took more than 100 of its servers offline in July 2025, and the group kept going.
-
-The target is the supply chain, not the operators
-
-The skeptical read is easy. A caricaturist in Moscow probably holds nothing in the EU worth freezing, and a DDoS crew that survived a 12-country police operation won't fold over an asset freeze.
-
-But influence and DDoS operations run on Western infrastructure. Domains, hosting, ad networks, payment rails, crypto exchanges and freelancers. Doppelgänger needed lookalike domains on Western registrars, which is why the U.S. Justice Department seized a batch of them in 2024. NoName057(16) paid its volunteers in cryptocurrency, Europol said. The ""directly or indirectly"" clause pushes the enforcement burden onto every EU company in those chains.
-
-The regime choice matters too. The destabilization regime gives Brussels extra tools for later, including bans on transactions involving physical infrastructure such as servers and network equipment. That is a lever aimed squarely at hosting providers.
-
-The pairing is the other signal. The Council's own descriptions put SDA provocations around elections next to NoName057(16) DDoS attacks on parties and candidates during elections. When a party's website goes down on election week, the outage is the smaller part of the attack. The headline it creates is the point.
-
-Who's affected
-
-Two groups of European organizations should read the list closely.
-
-The first is anyone who could end up providing money or services to a listed party, which includes banks, payment processors, crypto exchanges, hosting and cloud providers, domain registrars, ad networks, and PR or media firms that hire freelance writers and designers. Sanctions screening also has to cover entities owned or controlled by a listed person, even if they aren't named.
-
-The second is NoName057(16)'s target list, which includes government portals, energy, finance, transport and water operators, and political parties. For them, the sanctions change nothing operationally. The DDoS traffic will keep coming.
-
-Plan of action
-
-Refresh screening today. Pull the new names from the Official Journal acts (Council Implementing Regulations 2026/2558 and 2026/2550) into your sanctions screening, and rescreen vendors, freelancers and customers, not just payment counterparties.
-
-Hosting providers and registrars: tighten customer checks. Doppelgängers depend on lookalike domains and cheap hosting. Make sure abuse reports about cloned news sites reach someone who can act on them quickly.
-
-Watch for clones of your own brand. If you run a news outlet, a public body or a well-known consumer brand, monitor for lookalike domains and copied pages. Doppelgängers' method is to wear a trusted name.
-
-Plan for election-week DDoS. If you're a party, a public body or critical infrastructure, test DDoS protection on public sites before the next vote. NoName057(16) announces its targets on Telegram, so put its channels in your threat feeds.
-
-Prepare the message as well as the mitigation. A short holding statement that explains the outage and says whether any data was affected takes away most of the headline an attacker wanted.
-
-What we're watching
-
-NoName057(16) is changing tactics. U.S. prosecutors charged an alleged member in September, and researchers recently tied the group to a campaign that published personal details of senior European officials on the dark web, with crypto rewards offered for more. Doxxing aimed at officials and their families is a harder problem than a website outage.
-
-Spotting that exposure early matters. Cyble monitors dark web forums, leak sites, and Telegram channels for leaked credentials and personal data tied to your executives and staff, so your team can respond before the information is used against them. Request a demo to see how it works.
-
-The other question is whether Brussels uses the infrastructure-transaction bans the destabilization regime allows. If it does, hosting and network providers will feel these listings far more than the people named in them.
-
-Key takeaways
-
-On Nov. 16, 2026, the EU sanctioned 30 individuals and two entities: the Social Design Agency with 24 staff and six commentators under its Russia destabilization regime, and NoName057(16) under its cyber regime.
-
-The operators will barely feel it. The burden falls on EU banks, hosting providers, registrars, ad networks, and crypto platforms, which may not deal with anyone listed, directly or indirectly.
-
-Listing a propaganda firm and a DDoS crew together reflects one playbook: election-period disruption built for headlines.
-
-Update screening lists now, monitor for clones of your brand, and plan DDoS defense and messaging before the next election.
-
-Sources
-
-Council of the EU, Russia's FIMI and malicious cyber activities: Council imposes sanctions on 30 individuals and two entities, Nov. 16, 2026
-
-Council Decision (CFSP) 2026/2556, Nov. 16, 2026
-
-EEAS, The EU extends sanctions to nearly all major Russian banks, Nov. 16, 2026
-
-Brussels Times, EU sanctions target Moscow-linked propaganda agency, hacker group, Nov. 16, 2026
-
-Help Net Security, Global crackdown hits pro-Russian cybercrime, 100+ systems taken down worldwide (Europol's Operation Eastwood), July 16, 2025
-
-The post EU Sanctions 30 People and Two Entities Over Russian Disinformation and Cyberattacks appeared first on Cyble."
 938452c00c85,938452c00c85,2026-11-17 10:15 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Data Security Posture Management; Identity Security Posture Management; Email and Collaboration Security; Compliance Management,Article,ICO Issues GTA 6 Scam Warning as Release Date Nears,https://www.infosecurity-magazine.com/news/ico-gta-6-scam-warning-release/,The UK’s data protection regulator has warned gamers to be on the lookout for phishing and other cyber-attacks designed to exploit excitement around the imminent release of...,"The UK’s data protection regulator has warned gamers to be on the lookout for phishing and other cyber-attacks designed to exploit excitement around the imminent release of Grand Theft Auto VI (GTA 6).
 
 The much-anticipated title is set to launch worldwide on November 19, but the Information Commissioner’s Office (ICO) urged caution when opening messages with GTA 6 themes.
@@ -3396,6 +3311,7 @@ In the CERT-FR technical notice, the French Cyber Crises Coordination Center (C4
 
 This attribution does not include the cyber-attack on the French Blood Service (EFS) that occurred in early November."
 9d4fbff61bd4,9d4fbff61bd4,2026-11-10 09:00 UTC,"Policy, Legal & Compliance",,OpenAI Blog,N/A,Article,Closing the AI guidance gap in education,https://openai.com/index/closing-ai-guidance-gap-education,,
+424a8a882df4,424a8a882df4,2026-11-10 08:00 UTC,"Policy, Legal & Compliance",Deloitte,Google News: Deloitte,Compliance Management,Article,10 Companies Hiring Risk and Compliance Professionals,https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2drX1RZVDlHMWtUeDA5ZjJtQmhqcHlPRDZzYUZta1JrZC1DdFZGN0hRekQyMDc0N0k3Xzk5VmxNLXYwM1FvUUpPMjYzU2lDZmlscS1hbHNmdmRhcFpWdDBCUmJac1Z4U09LdlRVeHR5M3lsSDdVeGwycFB3U3k5ZG41bw?oc=5,,
 ee1ecf6ec03e,ee1ecf6ec03e,2026-11-10 03:38 UTC,"Policy, Legal & Compliance",Cloudflare,Cloudflare skills (commits/main),Other/General,Article,Point workers-best-practices Vitest guidance at @cloudflare/vitest-pl…,https://github.com/cloudflare/skills/commit/c9a7335f7e82b701108d4bdb17d7fbaab163cbd2,com/workers/testing/vitest-integration/migration-guides/migrate-to-vitest-plugin/index,"**Check**: test setup uses `@cloudflare/vitest-plugin` (it replaced `@cloudflare/vitest-pool-workers`; see [Migrate to Vitest plugin](https://developers.cloudflare.com/workers/testing/vitest-integration/migration-guides/migrate-to-vitest-plugin/index.md)). Tests cover nullable returns (e.g., KV `.get()` returning `null`)."
 cddc483a3a31,cddc483a3a31,2026-11-09 14:25 UTC,"Policy, Legal & Compliance",,Risky Business News,Vulnerability Management,Podcast,"Risky Bulletin: Pro-Kremlin hacktivists dox EU politicians, law enforcement",https://risky.biz/RBNEWS631/,"Risky Bulletin Podcast November 09, 2026 Risky Bulletin: Pro-Kremlin hacktivists dox EU politicians, law enforcement Presented by Catalin Cimpanu News Editor Claire Aird...","Risky Bulletin Podcast
 
@@ -3513,6 +3429,7 @@ Layer3 cited Synthient research showing the Kimwolf botnet reached at least two 
 If an SDK on the White House network had the same kind of flaw, Layer3 said, anyone buying proxy access could use it to reach internal systems.
 
 Infosecurity has contacted the White House for comment."
+d521cbe6d36b,d521cbe6d36b,2026-11-05 08:00 UTC,"Policy, Legal & Compliance",EY,Google News: EY,AI Security,Article,White House Accord: AI governance and board oversight,https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWxvbGN5b1l4Sk9BRkZycXVybHpmTVdGRVVQYTdXNkl1Qm9KOWhrOXNITVZ5WjBMNzVvem9wbEg5cHZjeDNqcEZqZGQxajdFckFxZVR5LTNLa0ozdEJ2X29DaHlsdjQ0Zl9YVENONmdTRk1jTlpfa2k5QUdBQU83ZVN1UXpaUGRaOV9MMU1uYzBRMGo4cVpOMVhqdC0?oc=5,,
 e6bae569d6c9,e6bae569d6c9,2026-11-05 04:36 UTC,"Policy, Legal & Compliance",,Krebs on Security,Endpoint Security; Vulnerability Management,Article,Want to Rent an Internet Address at the White House?,https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/,"In late 2025, it was discovered that cybercriminals were mass exploiting a widespread vulnerability in these services that allowed them to probe each proxy endpoint’s local...","Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder’s web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.
 
 The security firm Layer3 Intel said it detected multiple residential proxy nodes beaconing out from the internet address network reserved for the Executive Office of the President (AS2650). Layer3 said the proxy activity was relatively persistent between October 5 to November 3, and that a review of the proxies available from AS2650 showed they exited from the White House network 236 times during that period.
@@ -3540,6 +3457,7 @@ They can also introduce serious security risks. In late 2025, it was discovered 
 All too often, these proxy services are beaconing out from employee devices brought into the workplace. App developers can embed software development kits (SDKs) provided by the residential proxy networks to monetize their software, allowing them to receive a small amount of money on each installation.
 
 As risky as residential proxies can be for unsuspecting end users, they are all too commonly found on government and corporate networks. In a webinar in January 2026, the proxy tracking service Spur found residential proxies in nearly 300 government owned and operated networks, 318 utility companies, 166 healthcare companies or hospitals, and 141 companies in banking and finance. In a blog post earlier this year, the security firm Infoblox said it discovered that fully 65% of its customer base was querying one or more residential proxy related domains."
+b952c6defcc4,b952c6defcc4,2026-11-04 08:00 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Defense Tech Guidance Moves Higher With a Dec. 11 Funding Deadline Ahead,https://news.google.com/rss/articles/CBMizAFBVV95cUxNMGdjQmtqRnV2MHpHc1BiQXpVSFlWbVlHZGpjeFBMLVpzMF9sV21YbGc3VEQyZHN0T2hmYnpTTF9KMFg3M0lCV2k4bjJSTWZWSXB3cnk2OGxfV0E1ZE1jS2FXYWsybjlGdE9SY3pDUEFXX2tpNWtOVkE5N1RqektrVXd5cDBiUGduMDNOY1BTZTRhN1ZQWWpyVVpoLUpUZDRMSlBiajhMRlNvem1MYjlGbmRMUFFkdm9XaVRSaVcxMXB3MDJlS216b2pqMkc?oc=5,,
 e7d2e221d248,e7d2e221d248,2026-11-03 17:08 UTC,"Policy, Legal & Compliance",Bitdefender,Ars Technica Security,Mobile Security; Endpoint Security,Article,Google dismantles botnet secretly running on 1.3 million Android TV boxes,https://arstechnica.com/google/2026/11/google-dismantles-botnet-secretly-running-on-1-3-million-android-tv-boxes/,Google says it has taken legal action to shut down the domains and servers Videostrong used to operate and install its malware,"Smashing the botnet
 
 Google worked with several other organizations to disrupt the x.cpe network, including Japan’s National Police Agency, Synthient, and Trend Micro. Google says it has taken legal action to shut down the domains and servers Videostrong used to operate and install its malware. It also went after command-and-control servers operated by Videostrong that were connected to other malware campaigns. Google estimates Videostrong has been cut off from about 10 million compromised devices.
@@ -3637,44 +3555,3 @@ These are another popular enabler of cybercrime including account takeover, paym
 ""While we believe our actions have seriously impacted over a dozen malicious actors, the underlying illicit market is resilient,” Google warned in closing.
 
 “Backdoor operators, ad-fraud rings, and residential proxy providers operate as an interconnected supply chain, and when one component is disrupted, operators quickly pivot to new loaders or rival monetization SDKs. Creating lasting change requires accountability across the hardware supply chain, the residential proxy industry and the broader technology ecosystem.”"
-7a9cf8c66ce4,7a9cf8c66ce4,2026-11-03 02:24 UTC,"Policy, Legal & Compliance",Bitdefender,Krebs on Security,Endpoint Security; Threat Intelligence; Mobile Security,Article,Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies,https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/,A report from the Google Threat Intelligence Group (GTIG) said Google has severed ties with Videostrong Technology Co,"Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user’s Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet’s access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines.
-
-A report from the Google Threat Intelligence Group (GTIG) said Google has severed ties with Videostrong Technology Co., a TV box manufacturer in China that GTIG and other industry experts concluded was responsible for including malware that enrolled more than 1.3 million set-top boxes in a botnet dubbed “XCPE” (named after one of the malware’s core code components).
-
-The global distribution of XCPE botnet infections. Image: Google Threat Intelligence Group.
-
-The report said the XCPE botnet loaded the user’s device with software that makes their Internet address available for resale by multiple “residential proxy” services, which allow customers to rent Internet addresses as a way to anonymize their web traffic or spoof their true location. As detailed in several stories here over the past year, residential proxy services are a major source of unwanted and often malicious traffic, including account takeover activity, advertising fraud, and mass content scraping for AI projects.
-
-“Videostrong monetized the backdoor by selling access to criminal affiliates and loading those affiliates’ malware modules onto infected devices,” the GTIG post reads, noting that Google took legal action to take down the domains and servers Videostrong used to control the botnet and install additional malware. “A device manufacturer intentionally infecting their users with malware is an unacceptable breach of trust, and represents a serious risk to those users. Without users’ knowledge or consent, infected devices were offered as a distribution mechanism for a wide array of criminal actors.”
-
-The report notes that while TV boxes made up the the majority of the botnet, the same XCPE malware was found in other Android-based IoT products, including telehealth devices, karaoke machines, and even digital signage systems.
-
-Google said it requires all Android device makers to pass compatibility and security tests to ensure their products don’t harm users, but that Videostrong nevertheless found a way to load their malicious software immediately after a user boots up one of these devices for the first time (Google says it has since addressed that weakness).
-
-The GTIG report calls out a number of residential proxy providers whose software development kits were routinely downloaded by devices infected by the XCPE botnet. Those include AppSalt, also known as Honeygain, which is owned by the Vilnius, Lithuania-based Oxylabs. In October 2026, Oxylabs was relaunched under a new brand called Source, after receiving $130 million in funding from private equity firm Warburg Pincus that reportedly valued the business at $3.6 billion. Oxylabs did not respond to a request for comment.
-
-Another provider linked to the botnet was NetNut, a once sprawling residential proxy company operated by the publicly-traded Israeli company Alarum Technologies. In July 2026, the FBI worked with industry partners to seize hundreds of domains associated with NetNut, saying the company was responsible for operating a separate botnet called Popa that enslaved TV boxes as residential proxies. Other proxy providers named in the GTIG report include EarnFM, Traffmonetizer, Jaguar, LINKFOG, BMW/IPWeb and GaGaNode.
-
-Google’s announcement credits a number of industry partners, including Synthient, a startup that tracks proxy providers. In January 2026, Synthient published research into the rapid spread of the Kimwolf botnet, which at the time was hammering networks worldwide with record-smashing DDoS attacks. Synthient documented how Kimwolf infected millions of Android set-top boxes virtually overnight, using a widespread vulnerability in these residential proxy services to compromise other Android-based devices inside the local networks of unsuspecting TV box users.
-
-Synthient’s research caused dozens of residential proxy providers to patch their networks, which helped to fragment the Kimwolf botnet into much smaller pieces that made its incessant and disruptive DDoS attacks far easier for network operators to manage. It also attracted the attention of the Motion Picture Association (MPA), a trade group representing the major Hollywood studios, which partnered with Synthient to purchase and tear apart a number of popular Android TV set-top boxes — including some that were being infected by Kimwolf and other IoT botnets.
-
-In a report published today, Synthient examined a popular, pre-infected TV box sold under the brand MECOOL by a publicly traded company in China called Skyworth Technology, concluding that MECOOL also bundled the malware from Videostrong Technology Co. and likewise installed AppSalt/Honeygain and other proxy components.
-
-The MECOOL storefront and marketing. Image: Synthient.com.
-
-Synthient founder Ben Brundage told KrebsOnSecurity that Videostrong’s malware also distributed software for the proxy service Grass. In our November 2025 story, “Is Your Android TV Streaming Box Part of a Botnet?” we quoted a researcher from Censys who found the popular Superbox TV streaming device bundled Grass’s residential proxy software. We also quoted the Grass founder, who denied any affiliation with the TV box maker.
-
-That November 2025 story noted that Superbox and similar Android TV set-top boxes gain new customers primarily by engaging influencers on Tiktok and other social networks who praise the product’s ability to offer hundreds of (pirated) pay TV streaming services for a one-time fee.
-
-Likewise, Synthient’s report observes that the MECOOL set-top boxes exploded in popularity after the product was endorsed in 2023 by the Youtube channel Linux Tech Tips, which has an audience of nearly 17 million subscribers.
-
-The popular Youtube channel Linus Tech Tips discussing MECOOL TV streaming boxes.
-
-The GTIG report estimates the XCPE botnet takedown should sever access to at least 10 million additional compromised devices, noting that the various proxy and ad fraud affiliates of Videostrong “each have diversified distribution channels for their modules beyond XCPE.”
-
-Synthient’s Brundage echoed that conclusion, calling the 1.3 million number “highly conservative.”
-
-“The scale of affected devices is likely way higher,” he said. “This is probably the largest operation against backdoored TV boxes that we’ve seen.”
-
-Further reading: Plume Security Labs white paper on the XCPE botnet (PDF) Black Lotus Labs writeup on LinkedIn TrendAI’s analysis Synthient’s list of affected devices, broken down by model number"

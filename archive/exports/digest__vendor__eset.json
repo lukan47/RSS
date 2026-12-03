@@ -1,9 +1,25 @@
 {
   "vendor": "ESET",
-  "generated": "2026-12-03 09:36 PHT",
-  "timestamp": "2026-12-03T01:39:12.932860+00:00",
-  "article_count": 8,
+  "generated": "2026-12-03 14:57 PHT",
+  "timestamp": "2026-12-03T07:01:07.406306+00:00",
+  "article_count": 9,
   "articles": [
+    {
+      "id": "1d0e1a584ae8",
+      "story": "1d0e1a584ae8",
+      "podcast": false,
+      "date": "2026-12-02T13:51:00+00:00",
+      "category": "General Security News",
+      "vendor": "ESET",
+      "source": "Google News: NCC Group",
+      "title": "NCC Group (LSE:NCC) Eases as Its Pure-Play Cyber Reset After the Escode Sale Awaits Full-Year Proof Points",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXd3bG5TQXh4MUp6SVJ3WVFGZDhHcUdUYjB0NWhQSEtLczI0ZFg4TkR3QzBiWTRKSnk5Z2NpaGp3elZTbGo5Ul9PeDNkMnV3REJZTVJVYkZ2aHppUjU1OWhmSmREQ1c3dTE5UHBuMWl1cmJkRk9QOUxFR2Izb21ubkhUeFVSLUtkU0YyNldKb2VmTzZzV3cwUS0xTEZsMEpiYm8xMmpuMVRqRmxWaFRkanU4aGQ5TVpmcnVfNGtRT3MxMHNWUWh0eE56VTdIamhwUVRmUkNvSnc?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "c641a249c098",
       "story": "c641a249c098",
