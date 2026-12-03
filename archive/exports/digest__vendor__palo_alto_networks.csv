@@ -624,67 +624,73 @@ Shellcode for creating a minidump-file (.dmp) of lsass.exe – lassehauballe
 Ghost in the PPL Part 1: BYOVDLL – SCRT Team Blog
 
 Ghost in the PPL Part 2: From BYOVDLL to Arbitrary Code Execution in LSASS – SCRT Team Blog"
-055ab14905e2,055ab14905e2,2026-12-01 21:45 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,AI Security; Vulnerability Management; Threat Intelligence,Article,A Tipping Point: Incident Response and  This Moment in Cybersecurity,https://unit42.paloaltonetworks.com/black-october/,"In April 2026, Anthropic announced Project Glasswing to bring together security and software vendors to secure “critical software for the AI era","Introduction
+ef37d2d9eb7e,ef37d2d9eb7e,2026-12-01 21:45 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,AI Security; Vulnerability Management,Article,Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions,https://unit42.paloaltonetworks.com/incident-response-tipping-point/,"In April 2026, Anthropic announced Project Glasswing to bring security and software vendors together to secure “critical software for the AI era","Introduction
 
-Worldwide attention focused on cybersecurity in recent months, created by a cultural shift of AI usage by attackers and defenders that accelerated the pace of events. This converged most prominently in what many in information security have dubbed “Black October,” where several high-profile security events occurred in close succession. Discussion of cybersecurity events extended beyond the usual community, as executives of all types sought answers.
+Organizations around the world are calling on incident responders at a pace we have never seen. Unit 42 is on track to handle more than 30% more incident response (IR) cases in 2026 than in 2025. October and November alone account for most of that growth.
 
-What Unit 42 has seen in this new era of AI-driven, agentic adversarial operations confirms the trend. Global telemetry proves this accelerated tempo is our new normal. Unit 42 is on pace to increase total incident response cases by more than 30% in 2026 compared to 2025, with October and November almost singlehandedly accounting for the year’s surge. Additionally, we’ve seen a 63% increase in hours dedicated to cases, proving how much more complex these cases have become, driven largely from the use of AI by adversaries.
+Cases are also more complex. Hours spent per case rose 63%, and about two-thirds of those extra hours come from cases where attackers used AI.
 
-To combat the scale of these attacks, organizations must stop analyzing vulnerabilities in isolation, automate IR teams to prevent bottlenecks, and create safe, predefined containment procedures teams can execute while the deeper investigation is still running.
+What has changed? Attackers have reached a tipping point in adopting agentic attack frameworks, and today's open-weight AI models are capable enough to power them. Together, these give attackers of almost any skill level more speed and reach. Unit 42 expects this faster tempo to be the new normal.
 
-Frontier AI Impact
+The good news is that defenders can keep pace. This requires three shifts: stop assessing vulnerabilities in isolation, use AI to remove bottlenecks in IR and predefine containment teams that can take action while the deeper investigation continues.
 
-Frontier AI fractured the software security model that we all rely upon. In April 2026, Anthropic announced Project Glasswing to bring together security and software vendors to secure “critical software for the AI era.” As Unit 42 predicted after our initial access into the project, speed and scale go beyond vulnerability discovery to the full attack lifecycle.
+What Changed: Frontier AI Meets Accessible Attack Tools
 
-Project partners have identified just under 38,000 findings in seven months, according to VulnCheck’s Nov. 9, 2026 analysis of Project Glasswing data. Only two of those findings are linked to known exploitation in the wild, to date.
+Frontier AI has reshaped the software security model organizations rely on. In April 2026, Anthropic announced Project Glasswing to bring security and software vendors together to secure “critical software for the AI era.” With early access to the project, Unit 42 predicted that AI’s speed and scale would extend beyond vulnerability discovery to the full attack lifecycle.
+
+Discovery volume is already striking. Project partners logged just under 38,000 findings in seven months, according to VulnCheck’s Nov. 9, 2026 analysis. However, to date only two are linked to known exploitation in the wild.
 
 That is a significant noise-to-signal ratio for defenders to wade through. Despite the low numbers of confirmed exploits in the wild for Project Glasswing-linked vulnerabilities, 2026 has seen a dramatic increase in the response efforts concerning attacks on internet-facing systems.
 
-This year brought us PHP2Shell, Citrix NetScaler Zero Days CVE-2026-88771 and CVE-2026-88772, BeyondTrust CVE-2026-1731 and agentic e-commerce fraud. With patch volume skyrocketing across every software provider, commercial and open-source, enterprise leaders are struggling to assess, prioritize and apply mitigations at the same speed and scale the vulnerabilities are being discovered.
+Response work on internet-facing systems rose sharply in 2026, from PHP2Shell and Citrix NetScaler Zero Days CVE-2026-88771 and CVE-2026-88772 to BeyondTrust CVE-2026-1731 and agentic e-commerce fraud.
 
-This paradigm is negatively affecting defenders’ focus, energy and time. As the models advance, so are threat actors’ abilities to use them meaningfully.
+The real challenge is prioritization. Patch volume is surging across commercial and open-source software. Teams struggle to assess, prioritize and mitigate as fast as vulnerabilities are found.
 
-Attackers can now access commoditzed, open-source agentic offensive frameworks. Attackers with middling to low skill sets, armed with AI tools such as Cairn, ARTEX, and CyberStrike AI, have more capabilities at their fingertips.
+Meanwhile, the barrier to entry for attackers has dropped. Commoditized, open-source agentic offensive frameworks such as Cairn, ARTEX and CyberStrike AI give attackers with low-to-moderate skills far more capability. As models advance, attackers get better at using them.
 
-While adversarial use of AI is leading to more complex IR engagements, Unit 42 is also seeing an increase across all case types. In 2026, we’re seeing a three-five times increase in data theft without encryption cases. Additionally, Com-associated groups and help desk vishing are responsible for over 50% of our data-theft related engagement hours this year.
+Why Cases Have Grown More Complex
 
-Solutions for Defenders
+The 63% increase in hours dedicated to cases stems in part from the time it takes to investigate the volume of data produced by adversaries’ use of AI.
 
-Defenders need to fight AI with AI. Automate manual report generation to free up critical analyst time, and leverage AI to eliminate the initial setup and log ingestion delays that consistently bottleneck investigations.
+Agentic offensive frameworks change what an intrusion looks like. They work by trial and error, iterating through attempts to break in, escalate privileges and move laterally, often across several system types at once.
 
-Within Unit 42, we developed agentic capabilities to rapidly identify threat activity across large datasets. This is directly leading to an increase in the amount of findings for incident response engagements.
+This try-everything approach produces far more events, forensic data and false starts. Investigators must validate and analyze each one. The result is more time across the IR lifecycle, from triage through recovery, with more responders needed per case for longer.
 
-For example, Unit 42 projects a 190% increase in threat hunt findings and customer notifications in 2026.
+More Cases on Every Front, and How AI Helps Responders Keep Up
 
-Not only are IR cases on pace to increase over 30% compared to 2025, but hours-per-incident rose 63% on average due to case complexity. Approximately two-thirds of the extra hours are cases involving attacker use of AI. In those cases, the agentic offensive frameworks generate significantly more events as they iterate through trial-and-error approaches to breaking into systems, escalating privileges, and moving laterally.
+AI-driven attacks are only part of the picture. Unit 42 is seeing growth across every case type. Data theft cases without encryption are up three to five times in 2026. Com-affiliated groups and help desk vishing account for more than half of our data-theft related engagement hours this year.
 
-As we’ve reported on in multiple previous threat research articles, adversaries using agentic offensive frameworks tend to increase the speed and scale of their attacks, and hit several different system types simultaneously. This try-everything approach to hacking generates a lot more forensics data and false-starts for investigators to work through to validate and analyze.
+With more cases arriving and each one taking longer, incident responders must be as efficient and targeted as possible. This is where AI can work for defenders. Unit 42 built agentic capabilities that rapidly identify threat activity across large datasets. This is directly leading to an increase in the amount of findings for incident response engagements. For example, we project a 190% increase in threat hunt findings and customer notifications by the end of 2026.
 
-The impact is measured in increased time across the incident response lifecycle, from triage through recovery. More incident responders are needed to support each case, and for longer periods of time.
+Security teams can take the same approach. Automate manual report generation to free analyst time, and use AI to remove the setup and log ingestion delays that routinely slow investigations.
+
+What Defenders Should Do Now
+
+Decision speed matters as much as detection speed. In many organizations, a risk committee meeting set for 9:00 a.m. the next morning is still the default. That cadence cannot keep pace with agentic attacks. The following steps can help leaders close the gap:
+
+Retire static patching cycles for edge systems. Patch edge infrastructure and applications as soon as possible by default. If that isn’t possible, take the system off the internet, for example by placing it behind a firewall or secure access service edge (SASE).
+
+Assume identity compromise. Enforce phishing-resistant MFA such as FIDO2. Make conditional access and hardware-backed authentication the corporate standard. Enforce just-in-time (JIT) authorization. Require another device-bound MFA approval for any lateral or vertical movement.
+
+Predefine containment. Remove human approval gates for well-defined containment actions. Where a human-in-the-loop is required, delegate decision authority in advance.
+
+Treat secrets as a primary attack surface. Centralize governance of machine identities and secrets. A useful benchmark: can you revoke and rotate any API key or session cookie globally within 15 minutes? That is the speed needed to contain an agentic breach.
 
 Conclusion
 
-Security teams must undergo a structural shift to autonomous containment to meet the speed and scale of attacks, regardless of their origin.
+Incident response has reached a tipping point. Agentic offensive frameworks and capable open-weight models let attackers move faster and probe more systems at once. Our case data shows the result: more incidents, each more complex.
 
-The current process at many organizations is too slow for current attack speed. A decision-making meeting scheduled by a risk committee for 9:00 a.m. the following morning will not cut it.
+The path forward is clear. Security teams must make a structural shift to autonomous containment that matches the speed and scale of attacks, whatever their origin. That means using AI to speed investigations, predefining containment actions and delegating decisions in advance. Organizations that make these changes now will be ready for the pace that has become the new normal.
 
-Decision-making must also speed up and be supplemented by well-informed delegation for teams requiring a human-in-the-loop.
+Palo Alto Networks Products and Services
 
-Palo Alto Networks Products and Mitigations
+Unit 42 Continuous Frontier AI Defense is an offensive security service designed to assist organizations with continuously discovering hidden and unknown exposures in dynamic environments, validate real-world exploitability across attack paths through agentic testing and expert analysis, and provide prioritized remediation and virtual patching guidance to accelerate risk mitigation.
 
-Eliminate static patching cadences for edge infrastructure and applications. Patch by default ASAP, or take off the internet (placed behind a firewall or Prisma SASE). Leverage Unit 42 Continuous Frontier AI Defense to assess first party code for vulnerabilities.
+Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
 
-Assume identity compromise (enforce FIDO2 / phishing-resistant MFA). Conditional access and hardware-backed authentication must become the corporate standard.
+Idira Privileged Access Management (PAM) can help unify privileged access across human, machine and agentic identities to secure cloud access across multi-cloud environments.
 
-Enforce JIT Authorization. Lateral or vertical movement should always require another device bound MFA approval.
-
-Remove human approval gates for well-defined containment actions and treat secrets management as a primary attack surface. Mandate centralized machine-identity and secrets governance.
-
-If an API key or session cookie cannot be revoked and rotated globally within 15 minutes, the organization cannot contain an agentic breach.
-
-Unit 42 Continuous Frontier AI Defense is an offensive security service designed to help organizational defenses prepare for AI-powered attacks.
-
-Idira Privileged Access Management (PAM) can help unify privileged access across human, machine, and agentic identities to secure cloud access across multi-cloud environments."
+Prisma SASE can help reduce exposure by placing edge infrastructure and applications behind it rather than directly on the internet."
 03c0bc6b1054,03c0bc6b1054,2026-11-30 22:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; Identity Security Posture Management; Attack Surface Discovery,Article,The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting,https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/,"Our research, conducted as part of our OT Threat Research Lab in partnership with Siemens ProductCERT, shows the group’s evolution from highly visible human-machine interface...","Executive Summary
 
 We identified and analyzed a sustained campaign by a group we have identified as TGR-STA-1128 (aka CyberAv3ngers, Storm-0784). This group targeted internet-exposed industrial control systems (ICS) for water, wastewater and energy organizations in the U.S. and the UK.

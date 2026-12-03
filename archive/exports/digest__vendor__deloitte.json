@@ -1,9 +1,25 @@
 {
   "vendor": "Deloitte",
-  "generated": "2026-12-04 00:29 PHT",
-  "timestamp": "2026-12-03T16:35:20.131671+00:00",
-  "article_count": 16,
+  "generated": "2026-12-04 05:29 PHT",
+  "timestamp": "2026-12-03T21:35:21.601317+00:00",
+  "article_count": 17,
   "articles": [
+    {
+      "id": "fd647488b46c",
+      "story": "fd647488b46c",
+      "podcast": false,
+      "date": "2026-12-03T16:52:08+00:00",
+      "category": "General Security News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "AI is raising the stakes for cybersecurity\u2014and reshaping spending",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEdPRXNucUFSclFYMFBlWmx2MGt6X2dIUTNjcS0td1JRcTNOMTBuUEg0U2VtN21ldjhHT2pIQTY1LTdkOWUxb0o4cDF5bmNyNWtIbkdWUnZjY01SX0x2NVlXbnd6aUNwT3Y0Tlh4S1dnb20xWVJfLXh5RzdFZ2lpaHJSN0hidGJVbXE1QUZSR0Q0YXl1dTd5eFIzbFJTRDlMeUJFaVU1QkpCUDhlZllDUHlEeHVsTnpKVkJlUGtuTWstdGhkbWhVdXFSeFhOc1l2S0pFWHJMOA?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "92f77eee66e9",
       "story": "92f77eee66e9",
@@ -85,22 +101,6 @@
       "full_text": ""
     },
     {
-      "id": "4f36d96d1839",
-      "story": "13e183857a13",
-      "podcast": false,
-      "date": "2026-12-01T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY09RLUFiZzFkNnZTRGp0X0Rmb1R3SThqQWRDUGozZG9ORlFZOXk1bTBGSldzZnp2dTJoYzRhZmViWER6OWVXc3V0bkZjcjBNY1kwYVpnekpnNUhrMEtMOFBKRWpScGcyNTFCbjY4MWNRTGdMWnZTQnhObGktcFJnTVc0MVB2QkV0emlXMVJfeFgxb3NaRTI4V1ZXSV92RkVUekE0RnR2b01MYXJUMlRNckI3YjV6V1l2dldfYll1eml6RHZiTFpDTlRvR0RYcTJ6dU9XWE9QUDVGTHdMUXVOMWZ3?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "13e183857a13",
       "story": "13e183857a13",
       "podcast": false,
@@ -110,6 +110,22 @@
       "source": "Google News: Deloitte",
       "title": "IDC MarketScape: Asia/Pacific (Excluding Japan and China) Professional Security Services 2026 Vendor Assessment",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEJBb1JNOFByZjJBZnpkdE94MkhkZVFzajlDNkw2U21pWXM4bkxDcWZsQlllaGpvRzJyV2k1RGoyTHpLMm5SN3Q4NE1Kd3NUalhaUDMtVi11bDVZQkR2UjBhUHhidmJYU2lBWHlpX0xHaTN1cFo1NTI3WWI0V0hVN1pGMXJyUlN2amo5T3JRdklpcTFrSVFLajVIanppSnI2SFE3OVV4NkNFaVlQYjBkc1FOSkQwS3NUeFBlWHM5RDlLcHZrWUVURTJ3TExIMnQyZ3pMN2FvS3FHNk02X2lJTC1iRE9aSUFH?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "4f36d96d1839",
+      "story": "13e183857a13",
+      "podcast": false,
+      "date": "2026-12-01T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY09RLUFiZzFkNnZTRGp0X0Rmb1R3SThqQWRDUGozZG9ORlFZOXk1bTBGSldzZnp2dTJoYzRhZmViWER6OWVXc3V0bkZjcjBNY1kwYVpnekpnNUhrMEtMOFBKRWpScGcyNTFCbjY4MWNRTGdMWnZTQnhObGktcFJnTVc0MVB2QkV0emlXMVJfeFgxb3NaRTI4V1ZXSV92RkVUekE0RnR2b01MYXJUMlRNckI3YjV6V1l2dldfYll1eml6RHZiTFpDTlRvR0RYcTJ6dU9XWE9QUDVGTHdMUXVOMWZ3?oc=5",
       "context": "",
       "modules": [
         "N/A"

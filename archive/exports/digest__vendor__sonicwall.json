@@ -1,7 +1,7 @@
 {
   "vendor": "SonicWall",
-  "generated": "2026-12-04 00:29 PHT",
-  "timestamp": "2026-12-03T16:35:20.502900+00:00",
+  "generated": "2026-12-04 05:29 PHT",
+  "timestamp": "2026-12-03T21:35:21.963078+00:00",
   "article_count": 25,
   "articles": [
     {
@@ -237,6 +237,22 @@
       "full_text": ""
     },
     {
+      "id": "0a5d3aaf10ff",
+      "story": "cc151ef5bac0",
+      "podcast": false,
+      "date": "2026-11-09T08:00:00+00:00",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "SonicWall",
+      "source": "Google News: SonicWall",
+      "title": "CISA Warns of SonicWall SonicOS SSLVPN Vulnerability Exploited in Attacks",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUlF6X0tpeVI5S3RHVVo2cDdKMVpkbmFHWmh6RldSQUFka29LTWRJbTZqRk5GU2VFa19TM1pXUENDbkJQVlRqM2VLTDJzbER2OFJnQTl2RFVzOTZLclJuSTNCZUZ3eHJtV1RERnBENjJFd2RETy0xcUh3RXFvRmlTYW1NOGhBQdIBiwFBVV95cUxNN2w3OUlmY24zOWtKOWVpYnFsU29adi1wM0pEcmh6RkZwaVpxZE9nU0xjTWl5OFNSTDFOd2lELWRkTzdFSU5LZURxMDVWT3JELTRrOHVmMDZlQVVFekxwUnJnc0t3aDM5dlA2al9ZNTczdXFqSkVGVGI4WkxVRU1NWDVfRHBpd2JnTkxz?oc=5",
+      "context": "",
+      "modules": [
+        "Vulnerability Management"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "0453b93eab3d",
       "story": "0453b93eab3d",
       "podcast": false,
@@ -255,19 +271,18 @@
       "full_text": ""
     },
     {
-      "id": "7161c815bf69",
-      "story": "7161c815bf69",
+      "id": "d6b052f0db0c",
+      "story": "d6b052f0db0c",
       "podcast": false,
-      "date": "2026-11-09T08:00:00+00:00",
+      "date": "2026-11-07T08:00:00+00:00",
       "category": "Vulnerabilities & Patching",
       "vendor": "SonicWall",
       "source": "Google News: SonicWall",
-      "title": "CISA Adds Exploited SonicWall SSLVPN Authentication Bypass to KEV: What Admins Must Fix",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdi10cXYtUXlybERhbmxSNEppQUZvalowZnExR3ZfdHdaTlBkRE1GUTY2d2JfeW5JdzFRT3J3RFlGOUY1aE03alRlSWVEa2daZUYxNzdxek9raGh1cmtKQ3RGZC1mekVEWFlWZEd0bEJDZm9CcFlZcDVEUURjVV9oLUljLS1IVUNxeWpYWkhwSlh4c3JyNGhBME5MVi1CSll4QU9qUFdWSTd5Vzg?oc=5",
+      "title": "SonicWall Warns of Potential In-the-Wild Exploitation of SSLVPN Flaw That Bypasses MFA",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jWnRpbDN2ZnotYWtycl9nX1NNd0N3QmpGT0xfaTc1MGlaS2FvOG15UE1Ld2dfbFlIcVJIY0NvSVBOZjR4NlJkWXNDN0FyUVM0bV82dTFvN05LckxHQ3o3Zl9LOWpvSVVDMHRKRDdCcW9sZTlHb2I2YtIBfkFVX3lxTE16amxEaXo5a1pqb2NJVnFzTjZIa3RscWRwb3A5R3lSSnByU3k2Q19PNFplR1ZYZno1eHQ1M09FOVA3SVI4ZUlCVXE4VzQ0eVVNV2l0cE5uTUVQTWZkR1hXZXZWWjJ6NTR4Y2F4QjYxTEJfNXh3ZkpzZWtwRzFuZw?oc=5",
       "context": "",
       "modules": [
-        "Identity Security Posture Management",
-        "Vulnerability Management"
+        "Identity Security Posture Management"
       ],
       "full_text": ""
     },
@@ -348,22 +363,6 @@
       "source": "Google News: SonicWall",
       "title": "Cisco, WatchGuard Release Patches; SonicWall Won\u2019t Fix GMS Flaws",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVEllT2o4bnFvQmY2Q280UHJZZmVlWXZCR3R2algwdWRzZ2kxVlhZd1lnMGFYVldPQWdrcWNNbTlTWnBKOGdkc0lEZUIyMFRFYll3d3Ixb3JPMW1TU3lIVU1rLTljS0xCQllTS3ByYzhwLWhqRzlfQjYteGlIWWVHbWp1Y3B2SEdsaHBVUlFNSldMallJZ3c?oc=5",
-      "context": "",
-      "modules": [
-        "Vulnerability Management"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "d8a72e537c33",
-      "story": "d8a72e537c33",
-      "podcast": false,
-      "date": "2026-11-05T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "SonicWall",
-      "source": "Google News: SonicWall",
-      "title": "SonicWall GMS Flaws Unpatched After End of Life",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BRjBTYVBBQjlPREZXN0pkY0JsUERhZ01NTXhxNlVGMUlCSFlPcGpoSlBjOVVqMnpseUxwMU5xQVhVTG0yUXI0RjFKeUpTck10a0RYbzRDTmRlX1cxcEhLb3VCR1NlRENvTUJPaHV1MWg2bjNFcVpTSjJucjlRQQ?oc=5",
       "context": "",
       "modules": [
         "Vulnerability Management"

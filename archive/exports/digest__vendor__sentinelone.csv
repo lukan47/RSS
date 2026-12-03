@@ -3019,6 +3019,59 @@ Shah's post does not say when the Australian findings were reported or whether t
 Shah's post also does not mention when the Australian findings were reported or whether they have been fixed. Neither post reports malicious use or says whether the researchers checked for it.
 
 Ping Identity was contacted for comment but did not respond by the time of publication."
+917776b199ad,917776b199ad,2026-11-09 00:00 UTC,General Security News,SentinelOne,Claude Blog,AI Security,Article,Claude can design electronic prototypes from start to finish,https://www.anthropic.com/research/claude-electronics-design,"You have to not only design and simulate a circuit board, but also reason about the board’s physical layout and how it will behave, model the mechanical components, and write...","A little over a year ago, we began testing how well Claude could design basic electronic circuits. We collaborated with Diode Computers,1 a company that designs and manufactures circuit boards, to train Claude on simple tasks—for example, on reading a chip’s datasheet and working out which parts a chip needs in order to run. The models we experimented with back then couldn’t reliably lay out a circuit board; they also struggled to design components that fit together. Now, Claude can both design and prototype electronic hardware from start to finish.
+
+Engineering an electronic device requires working through many complex steps and practical constraints. You have to not only design and simulate a circuit board, but also reason about the board’s physical layout and how it will behave, model the mechanical components, and write firmware—all while keeping track of which parts are readily available and what a factory is set up to build.
+
+To see how newer Claude models have improved in this area, we collaborated with Diode again, this time asking Claude Fable 5.2 to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. With minimal prompting, Claude was able to use geometric reasoning to lay out each circuit board, anticipate manufacturing constraints, and make sure its designs would work within them. It revised its own work, modeled its designs in computer-aided design (CAD) software, and, finally, directed human engineers to build prototypes that worked without any fixes to their circuitry.
+
+For each design, we began by giving Claude a simple prompt that outlined what kind of device to build and its main hardware requirements. The prompt for the speakerphone, for example, asked for “a puck that plugs into a computer over USB-C and includes microphones and a speaker, supporting Bluetooth with a PCB antenna.” Claude proceeded to write the device’s specifications, draw clean visual schematics, choose where to place the components on a printed circuit board (PCB), route the copper connections between them, design a 3D-printable enclosure, code the firmware, and prepare a parts list. Diode assembled the circuit boards and ran the firmware, under Claude’s direction. The final result was a prototype of a speakerphone that still works after weeks of use.
+
+Claude went through a similar process to build the voice-assistant hub and the virtual pet, and both are also still in good working order. Because the devices are early prototypes, we don’t yet know how they’ll hold up with continued use or whether they would pass commercial certifications.
+
+Reasoning through geometric problems
+
+The most substantial difference between Fable 5.2 and the models we used in our earlier tests was in how well Fable 5.2 reasoned through complex geometric problems, such as where to place components on a circuit board and how to route the copper connections between them.
+
+Earlier models had struggled to decide how to arrange basic components—placing supporting parts too far from the chips they served, for example, or orienting connectors incorrectly. Fable 5.2, by contrast, produced more compact, practical layouts. It routed the most important connections first: those that carry high-speed signals or high currents, or that are sensitive to noise. For example, for the voice-assistant hub, Claude started by routing the USB and Ethernet connections, which transmit signals along pairs of tracks—thin strips of copper on the board. It routed one pair of tracks at a time, keeping the two tracks in each pair the same length and correctly spaced. It also added tuning patterns—small zigzags that lengthen a track so that signals arrive at the same time—and arranged the parts of the power supply to make it more efficient.
+
+To demonstrate how much better Fable 5.2 is than earlier models at laying out circuit boards, we asked Diode to run PCB Gym—an internal benchmark that scores models based on how well they can place components and reroute connections on board designs whose layouts have been removed. Fable 5.2 scored 69% on the benchmark, compared with 25% for Fable 5 (Figure 2). It also performed better on BenchCAD 2.1, a public benchmark that tests whether models can rebuild 3D parts, assemblies, and circuit boards from engineering drawings and rendered images. Fable 5.2 scored 83.5%, nearly double the score of its predecessor, Claude Fable 5.1.
+
+Revising designs
+
+Earlier models rarely revised their own work when designing PCB layouts, even when it became clear that their placement choices would never let them finish routing the connections. Over the past year, Diode designed many boards with these models that were 95% complete but still unusable.
+
+When Claude noticed one of its designs wasn’t working, it would change course without being prompted to do so. For instance, when designing the speakerphone’s circuit board, which has four layers of copper, it reassigned signals to different pins on two of the chips. This allowed the tracks under the speakerphone’s touch-sensitive controls to stay on a single layer without crossing one another. Later, when the back of the board became too crowded, Claude swapped the signals on interchangeable pins and laid out a whole corner of the board again, rather than patching the problem with extra jumps between layers.
+
+And when placing tracks in its design file for the voice-assistant hub, Claude noticed that the copper connections were “getting too tangled to trace visually” and reasoned, “I should just rip these traces [tracks] and start fresh.” It proceeded to delete and reroute copper connections dozens of times until it found an arrangement that worked.
+
+Using software and documentation
+
+When a design decision for one of the devices depended on the details of a particular part, Claude often checked that part’s datasheet—a technical document published by the manufacturer. When asked whether the handheld pet would work without a battery, Claude read the charger’s datasheet and answered that it would run on USB power but predicted that the charging light would flicker, because the charger keeps recharging a small capacitor in the battery’s place.2
+
+To route the connections on the voice-assistant hub, Claude started with the design software Diode provided, which let it run the router (a tool for drawing tracks) built into KiCad, a widely used circuit board design program. KiCad’s router drew one track at a time between two points Claude chose. But the hub had long tracks running from a 100-pin connector, and Claude judged that routing these one by one would take too much step-by-step guidance.
+
+Instead, Claude wrote its own router: an algorithm that divides the board into a grid and searches it to find a clear path for each track. Within about half an hour, Claude had a router that could lay each long track in roughly a second. When Claude spotted an audio clock track running too close to the Ethernet tracks, it adjusted the router to leave more room around sensitive tracks.
+
+Keeping track of constraints and downstream effects
+
+Decisions made in one part of a design have downstream effects, which Claude kept track of. While designing each device’s enclosure, it wrote code to check that a 3D model of the circuit board would fit inside the enclosure without any components colliding. For example, it found that the speakerphone’s board couldn’t be lowered straight into the enclosure, because the mute switch would hit the back wall. Claude worked out that the board would fit if it was tilted by about 25 degrees during installation. It tested this in its 3D model and added the step to the assembly instructions.
+
+When designing the enclosure for the voice-assistant hub, Claude calculated that a 25 mm-long microphone port—the opening that lets sound reach the microphone—would resonate near 3.4 kHz. That is “right in the voice band,” it reasoned, “which is not ideal though still usable for voice assistant purposes. A better approach is a wedge-shaped enclosure that’s tall at the rear and steps down low at the front.” The wedge shape shortened the ports to about 10 mm, which raised the resonant frequency to about 8.9 kHz, at the very edge of the range used for speech. Claude also wrote firmware for the speakerphone that dims its ring of LED lights as the audio becomes louder, to keep the device under the electrical current limit Claude had designed into the board.
+
+Designing for real-world manufacturing
+
+In electronics design, engineers have to work within the constraints of the real world. That is, they have to make sure a factory can actually make the thing they want to build. They do this by running two kinds of checks: design-for-manufacturing (DFM) checks, which compare a circuit board’s geometry with the factory’s manufacturing limits, and sourcing checks, which confirm that their distributors have the parts in stock.
+
+Claude ran these checks itself and sorted the results into problems that needed fixing and flags it could ignore. Its checks for the voice-assistant hub flagged six slivers of solder mask (the protective coating on a circuit board) as too thin to manufacture. Claude fixed them by widening the openings in the solder mask, without moving any parts. The checks also flagged a connection between two grounds (shared return paths for electrical current) as an error, because the automated checker hadn’t recognized that the connection was deliberate. Claude correctly reasoned that it wouldn’t affect performance and ignored the flag.
+
+Diode manufactured all three boards directly from Claude’s design files, without any back-and-forth over adjustments. Factories and engineers often have to work through multiple rounds of manufacturing changes, and the Diode team told us they were surprised that they didn’t have to do this with Claude.
+
+Limitations and next steps
+
+All three of these devices are still prototypes: they haven’t been through electrical validation, antenna tuning, thermal testing, or certification, and they weren’t designed for mass production. Since Claude wasn’t connected to test equipment or to the machines that make and assemble circuit boards, engineers at Diode had to physically build and test the prototypes. Even so, over the past year, Claude has improved substantially at reasoning through decisions about component placement and routing, and it can now design electronics with minimal human guidance and help people build the prototypes. Other models are making progress here, too: OpenAI recently wrote about using its models to design a handheld device. Work like this could help engineers build and test new hardware designs faster.
+
+Next, we plan to investigate whether Claude can design denser, faster, and more complex boards, check them in simulation, and learn from measurements taken on the finished devices."
 f7a117ca6aa4,f7a117ca6aa4,2026-11-09 00:00 UTC,General Security News,SentinelOne,Varonis Blog,AI Security,Article,Complete AI Security Starts with the Agent,https://www.varonis.com/blog/complete-ai-security,"Detect and respond to AI threats: See misuse, compromised identities, and attacks like prompt injection as they happen, and act","AI agents work a lot like people, except they’re faster, teams can create thousands of them in a minute, and they don’t go home at night. That makes them immensely valuable but also a new kind of risk. Security teams are trying to keep up one tool at a time, and it’s costing them: many of the tools are data-blind, and the whole setup is hard to run. Teams end up toggling between solutions without the full picture.
 
 Complete AI security must involve a single control plane that addresses every use case, making it much easier to adapt. That starts with the agents: what they can reach, what they need to accomplish, and what they’re allowed to do. From there, it extends to every place agents operate. And because it’s built to evolve, it’s enhanced as quickly as agentic platforms are, so protection never falls a step behind.
@@ -3332,300 +3385,3 @@ For example, from the ReadProcessMemory calls, the LLM established that the func
 The LLM's free-text description, “Resolve an exported function address in a remote module from its PE export directory”, is accurate but incomplete, since it does not account for the resolution of forwarded exports.
 
 If an export is forwarded to another DLL, sub_180077C10 (ResolveRemoteExportAddress) calls sub_180081450, which resolves the address of the forwarded export. Treating its understanding of sub_180077C10 as complete, the LLM labeled and described the function without exploring all of its callees, including sub_180081450. The capability implemented by sub_180081450 therefore remained unidentified."
-dada58ea9430,15b5fe82f315,2026-11-03 19:25 UTC,Vulnerabilities & Patching,SentinelOne,SentinelOne Blog,Vulnerability Management,Article,Stopping Node2Shell: How SentinelOne Protects Customers From Brotli-Based Remote Code Execution,https://www.sentinelone.com/blog/stopping-node2shell-sentinelone-protects-customers-from-brotli-based-RCE/,"Exploitation in the Wild Exploitation attempts have been recorded, but a successful attack on a production system has not been publicly reported as of October 29, 2026","Executive Summary
-
-On October 21, 2026, the Node.js project released security updates that fix CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with the runtime. Vendors have labeled the vulnerability Node2Shell, Brotli2Shell, Broccoli2Shell, and HTTP2Shell, because the flaw sits in Google's Brotli library and reaches software well beyond Node.js. Any application that decompresses attacker-controlled data with a vulnerable Brotli library could be at risk. Google, as the CVE Numbering Authority, scored it 9.2 under CVSS v4.0, and Node.js rates it high.
-
-CISA added CVE-2026-111497 to its Known Exploited Vulnerabilities (KEV) catalog on October 27, 2026, with a November 10, 2026 deadline for federal civilian agencies. The public telemetry we reviewed shows exploitation attempts against honeypot sensors, and researchers have demonstrated code execution in lab environments. As of October 29, 2026, we are not aware of a public report of a confirmed compromise of a production system.
-
-This report details Node2Shell's mechanism, affected versions, and observed activity, and outlines how SentinelOne customers and partners can strengthen their defenses.
-
-Key Highlights
-
-One flaw, many patches. Node.js, Google Brotli, Bun, .NET, Python, Envoy, Istio, and PHP for Windows each shipped their own fix. Updating one does not update the others.
-
-Attempts are confirmed. Production compromise is not. ELLIO and Previdian have each recorded an exploitation attempt against their honeypot sensors. Previdian notes that such observations do not show the target was vulnerable or that the attempt succeeded.
-
-A default Node.js server is not exposed by itself. Something must hand attacker-controlled Brotli data to the decoder. Node.js names direct node:zlib use. Express 5 request bodies and built-in fetch() responses reach the same decoder, and Imperva reproduced both in the lab.
-
-A failed exploit still costs you. The Node.js advisory lists a crash as an outcome, and Sysdig reports that crashes have been easy to reproduce. Repeated crashes are a denial of service against any service that decodes attacker-influenced Brotli.
-
-The fix was visible for nearly eight months before release. Google committed it on February 27, 2026, with no release and no advisory. End-of-life Node.js 20, 23, and 25 are not expected to receive a fix.
-
-Organizations should take the following steps immediately:
-
-Upgrade Node.js to 22.23.4, 24.22.1, or 26.12.1, then restart processes and rebuild container images.
-
-Inventory every other runtime and library that embeds the Brotli decoder, and patch internet-facing services first.
-
-Where patching must wait, reject inbound requests that carry Content-Encoding: br at the proxy or load balancer.
-
-What is Node2Shell
-
-Node2Shell is a memory corruption flaw in the Brotli decoder, the code that expands Brotli-compressed data. A Brotli stream signals switches between block types. When a stream declares only one block type, a switch is invalid and the decoder should reject it. The vulnerable decoder instead reported the invalid switch as a request for more input. The caller supplied more bytes, and the decoder kept appending them to an eight-byte internal buffer and wrote past its end, according to the Node.js advisory.
-
-Node.js lists the outcomes as a crash, disclosure of process memory, or remote code execution, and the CVE record describes the attacker as unauthenticated. Imperva demonstrated code execution on the official Node.js 24.22.0 arm64 image. Microsoft describes the .NET impact as information disclosure, denial of service, or elevation of privilege.
-
-Node2Shell at a Glance
-
-Attribute
-
-Detail
-
-CVE
-
-CVE-2026-111497, also called Brotli2Shell, Broccoli2Shell, and HTTP2Shell
-
-Weakness
-
-Unchecked return value (CWE-252) leading to an out-of-bounds write (CWE-787). No authentication required.
-
-Severity
-
-CVSS v4.0 9.2 (Google, CNA). Node.js: high.
-
-Affected Component
-
-Google Brotli 1.0.3 through 1.0.9, 1.1.0, and 1.2.0, bundled or linked by many products
-
-How Attacker-Controlled Brotli Reaches the Decoder
-
-Path
-
-Condition
-
-Inbound request bodies
-
-Routes that use express.json(), express.urlencoded(), express.text(), or express.raw() in Express 5 or body-parser 2 decompress bodies sent with Content-Encoding: br by default. Any client can send one.
-
-Outbound responses
-
-Built-in fetch() decodes Brotli automatically, so a malicious or compromised server can target the client.
-
-Direct calls
-
-Applications that pass untrusted input to zlib.brotliDecompress() or zlib.createBrotliDecompress().
-
-Disclosure Timeline
-
-Date (2026)
-
-Event
-
-February 27
-
-Google commits the upstream fix with no release and no advisory.
-
-October 21
-
-Node.js discloses CVE-2026-111497. Google releases Brotli 1.0.10, 1.1.1, and 1.2.1.
-
-October 22
-
-Imperva demonstrates code execution on arm64. CVE record is published.
-
-October 25
-
-Microsoft releases out-of-band .NET security updates.
-
-October 27
-
-CISA adds the CVE to the KEV catalog.
-
-Exploitation in the Wild
-
-Exploitation attempts have been recorded, but a successful attack on a production system has not been publicly reported as of October 29, 2026. CISA added CVE-2026-111497 to its KEV catalog on October 27, 2026, with a November 10, 2026 deadline for federal civilian agencies under BOD 26-04.
-
-The public telemetry comes from honeypots. Two threat intelligence providers each recorded an attempt: ELLIO saw a request built for Node.js 24.22.0 on x86-64 on October 26, and Previdian saw one from a U.S.-based address on October 27. Previdian notes that such observations do not show the target was vulnerable or that the attempt succeeded.
-
-Researchers have reproduced code execution only in lab testing. Imperva ran code on the official Node.js 24.22.0 arm64 image through fetch() and Express 5 request bodies, needed multiple attempts, and did not test every Node.js build. Public proof-of-concept code appeared within hours of the October 21 release, according to Sysdig, so organizations should expect further attempts, particularly against internet-facing Express 5 services.
-
-Observed Indicators
-
-Type
-
-Indicator
-
-IP Address
-
-94[.]154[.]43[.]7
-
-SHA-256
-
-7fcbdaaecd4419e2930927844f3b772668204737a4e7602a2290c991c93c5c4b
-
-Behavior
-
-A Node.js process that starts or becomes a shell
-
-Patch Status
-
-Node.js has fixed every supported release line: 22.x, 24.x, and 26.x. It will not patch end-of-life lines, which the project says are always affected when a security release occurs. Organizations running Node.js 20, 23, or 25 have no patch to apply and must upgrade to a supported line.
-
-Product
-
-Affected Version
-
-Fixed Version
-
-Node.js
-
-22.x before 22.23.4, 24.x before 24.22.1, 26.x before 26.12.1
-
-22.23.4, 24.22.1, 26.12.1
-
-Node.js 20, 23, 25
-
-All versions
-
-No fix. Move to a supported line
-
-Google Brotli
-
-1.0.3 through 1.0.9, 1.1.0, 1.2.0
-
-1.0.10, 1.1.1, 1.2.1
-
-Bun
-
-1.0.21 through 1.4.3
-
-1.4.4
-
-Microsoft .NET
-
-8 before 8.0.33, 9 before 9.0.22, 10 before 10.0.14, 11 before RC3. Exposed only where Brotli decompression is in use. .NET Framework is not affected.
-
-8.0.33, 9.0.22, 10.0.14, 11 RC3
-
-PHP for Windows
-
-Builds that bundle Brotli 1.0.3 through 1.2.0
-
-8.2.35-1, 8.3.36-1, 8.4.27-1, 8.5.12-1
-
-Python Brotli, brotlicffi
-
-Bundled Brotli 1.0.3 through 1.2.0 (brotlicffi up to 1.2.0.2)
-
-Brotli 1.2.1, brotlicffi 1.2.1.0
-
-Envoy Proxy
-
-1.36.11, 1.37.7, 1.38.5, and 1.39.2
-
-1.36.12, 1.37.8, 1.38.6, 1.39.3, 1.40.0
-
-Istio
-
-1.29.x before 1.29.9, 1.30.x before 1.30.6, 1.31.x before 1.31.2
-
-1.29.9, 1.30.6, 1.31.2
-
-Recommended Mitigations
-
-Patch, Restart, and Rebuild
-
-Upgrade to a fixed Node.js release, update every Dockerfile that pins an older tag, and restart or redeploy every workload.
-
-Confirm patch status from the Node.js release version running in each workload, not a bundled library version string, which may not reflect a backported fix.
-
-Find Every Copy of the Decoder
-
-Inventory Bun, .NET, Python Brotli, Envoy, Istio, PHP for Windows, and statically built executables, including staging, CI, build images, and developer machines.
-
-Where Node.js links the system Brotli library, as it does on Debian, check your distribution’s advisory for the Node.js package as well as brotli. Debian’s tracker lists both.
-
-PHP for Windows fixed the flaw with rebuilt packages that keep the same PHP version number, so php -v looks the same before and after. Check the -1 build suffix or the SHA-256 on the download page.
-
-Move off Node.js 20, 23, and 25 on a defined date.
-
-Reduce Exposure Until Patching Finishes
-
-Reject requests with Content-Encoding: br at the WAF or proxy, or set the body-parser inflate option to false so compressed bodies return HTTP 415. The second option also rejects gzip and deflate bodies, so test client traffic first.
-
-Restrict server-side fetches to trusted destinations. Link previews, webhooks, and crawlers send attacker-influenced URLs into fetch(), and removing br from Accept-Encoding does not stop a hostile server from replying with Brotli.
-
-Enable a vendor WAF rule as a stopgap where one exists. It does not replace the upgrade.
-
-Limit the Blast Radius
-
-Run Node.js services as a non-root user and limit outbound connections from Node.js hosts. Docker runs containers as root by default, and the official node image provides a node user (uid 1000) that you must select with USER or -u.
-
-Watch for Failed Attempts
-
-Alert on repeated worker crashes after requests with Content-Encoding: br. Where core dumps are enabled, restrict who can read them and shorten retention, because a core file can hold memory contents from other users’ sessions.
-
-How SentinelOne Protects You
-
-Node2Shell exploits the Brotli decoder inside the Node.js process. Patching Node.js and every other copy of the Brotli decoder remains the primary control. SentinelOne provides detection and visibility into post-exploitation behavior while that work is underway.
-
-The Singularity agent builds a storyline of process activity on a host, including the Node.js services targeted by Node2Shell. These processes have a predictable life: they answer requests, call APIs, and read files. They do not normally start /bin/sh, run reconnaissance commands, download executables into /tmp, or open connections to arbitrary hosts. Behavioral detection looks for that deviation from normal behavior.
-
-Detection in Singularity AI SIEM
-
-Platform detection content looks at what happens on the host after exploitation, not at the request body.
-
-Attacker Step
-
-Telemetry
-
-Visible Indicators
-
-Code execution in the service
-
-Process creation
-
-Shell processes whose lineage or prior image is node, nodejs, or bun, including an in-place exec, followed by enumeration utilities (id, whoami, uname, hostname) or sensitive file reads
-
-Tooling download
-
-Process creation, File creation
-
-Downloaders (curl, wget, interpreters) fetching to world-writable paths, and executables written and then run from /tmp
-
-Files written by the service
-
-File creation
-
-A Node.js service account writing new executables or scripts outside its normal application paths
-
-Shell and C2
-
-Process creation, IP Connect
-
-Shell processes with a socket as standard input or output, socket-redirection patterns (/dev/tcp, nc, socat), and unexpected outbound connections from Node.js service accounts
-
-Novel child process
-
-First-seen analytics
-
-A Node.js process that starts or becomes a shell or image it has never run in that environment
-
-Correlation rules tie these together. A request to the service, or an outbound fetch to an untrusted host, followed by a process spawn or file drop from the same Node.js process is the shape of a successful chain.
-
-Visibility at the Edge
-
-Sysdig reports that the crash is easy to reproduce, which makes repeated worker crashes and restarts a useful early signal. Web server, WAF, and CDN logs may show requests with Content-Encoding: br followed by bursts of HTTP 5xx responses and unexplained worker restarts. Singularity AI SIEM can ingest those sources alongside endpoint data if you forward them.
-
-Hunt with Purple AI While You Patch
-
-Patching is the only complete fix. While that work runs, analysts can ask Purple AI questions such as:
-
-Show me shell processes whose parent or prior image was node, nodejs, or bun since October 21.
-
-Show me new executable files written by the Node.js service account since October 21.
-
-Show me outbound connections from the Node.js service account to destinations we have never seen.
-
-Show me hosts with a spike in 500 responses followed by a Node.js process restart.
-
-The last question depends on web server logs being ingested.
-
-Confirm Agent Saturation on Node.js Hosts
-
-Confirm the agent is deployed, healthy, and in protect mode on every server and container host that runs Node.js, Bun, or another service that decompresses Brotli. Start with internet-facing Express 5 services and services that fetch external URLs.
-
-Disclaimer
-
-Information contained herein is current as of October 29, 2026, and is subject to change as patch releases and threat activity evolve. Recipients should not rely solely on this report for security decisions and should consult with their security teams and SentinelOne account representatives for current guidance."

@@ -1,4 +1,105 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+d690ed60cc70,0c42aaaa1acc,2026-12-03 20:09 UTC,General Security News,Wiz,Wiz Blog,Compliance Management,Article,Wiz for PQC Readiness: From Cryptographic Inventory to Enforced Migration,https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility,"That’s the foundation Wiz for PQC Readiness provides: one inventory from code to cloud to runtime, assessed against NIST standards, prioritized with Security Graph context, and...","Cryptography is everywhere in a modern environment, but centralized visibility into what and where is often limited to non-existent. It's negotiated by cloud-managed services, bundled into third-party libraries and container images, written into application code, and scattered across certificates and keys that no single team owns. The decades-long stability of algorithms like RSA and ECC made it easy to ignore this visibility challenge for a long time. It's much harder to ignore now.
+
+On December 2, the NSA advised the owners, operators, and vendors of National Security Systems to speed up their move to post-quantum cryptography (PQC). This was followed by with a joint statement by many organizations endorsing that guidance and calling on organizations to adopt the NIST PQC standards and ""accelerate the migration as soon as possible.""
+
+Wiz for PQC Readiness, which we introduced in May, gives security teams what that pace demands: a continuous view of the cryptography across their environment, a risk-based plan for migrating it, and the controls to make sure the migration holds. This visibility into where cryptographic libraries, certificates, and algorithms live within an organization’s environment, and what they connect with, allows for risk-informed PQC migration. Additionally, this visibility and context provides a necessary foundation for enabling cryptographic agility should libraries or algorithms need to be swapped in the future. Wiz helps teams move from static, point-in-time inventory reports to an enforced, measurable migration plan that is prioritized to reduce the greatest areas of cryptographic risk first.
+
+What changed this year
+
+Deadlines became policy. In June, Executive Order 14412 and OMB Memorandum M-26-15 set December 31, 2030 for moving sensitive federal systems to post-quantum key establishment, and December 31, 2031 for digital signatures. The memo also calls for automated cryptographic discovery and Cryptographic Bills of Materials (CBOMs). (We covered what this means in our analysis of the executive actions.) The Department of War went further, requiring sensitive systems to shift to PQC by the end of 2030 and all systems to adopt quantum resistant cryptography by the end of 2031. In October, NIST published a report on moving to its post-quantum standards, consolidating which standard to use for each use case.
+
+Outside the US, France's ANSSI will only certify products that offer quantum-resistant encryption from 2027 onward, Switzerland's FINMA expects financial institutions to have a PQC roadmap by mid-2027 built on a cryptographic inventory that's kept current, and the UK's NCSC updated its TLS guidance to encourage post-quantum key exchange.
+
+Cloud and protocol support has increased. Cloud providers keep shipping PQC support, from post-quantum TLS on Amazon S3 and Aurora PostgreSQL to post-quantum signing keys in Google Cloud KMS. The hybrid key exchange most of the internet already uses, X25519MLKEM768, is now a proposed IETF standard (RFC 10024), and OpenSSH 10.6 added support for post-quantum signature keys.
+
+The case for crypto agility got stronger. This year brought a steady run of cryptanalysis results, several of them driven by AI: research showing RSA-1024 is weaker than assumed, an improved attack on HAWK, as well as a candidate in NIST's additional signatures process. None of these changes today's guidance: the NIST PQC standards remain the right destination, and hybrid key exchange remains the right transitional step. But they make one thing clear. Organizations need to know exactly where every algorithm and cryptographic library lives, so they can move again quickly if they have to. This visibility helps enable cryptographic agility where algorithms and cipher suites can be quickly swapped should future weaknesses be discovered.
+
+Vendors are part of the plan. Most cryptography in any environment comes from third-party software and services. New guidance from the Australian Signals Directorate (ASD) gives organizations a set of questions to ask each vendor about where it uses cryptography, when it will support PQC, and how it will communicate changes.
+
+How Wiz for PQC Readiness works
+
+Wiz connects to your cloud environments, code repositories, and workloads, and builds the Wiz Security Graph: a continuously updated map of your resources and how they relate to one another, including what’s exposed to the internet, what holds sensitive data, and who owns what. Cryptography becomes part of that same graph, so your PQC migration isn’t isolated from the rest of your risk remediation.
+
+The approach follows five stages. Wiz discovers your cryptography from code to cloud to runtime, assesses it against NIST standards and best practices, prioritizes it by real-world risk, helps you fix it, and enforces the result so new quantum-vulnerable cryptography doesn’t ship.
+
+Everything comes together on the Cryptography & Post-Quantum Readiness board, a single place to continuously track your cryptographic posture, see where you are in the migration, and focus on the areas that need attention first.
+
+Discover: a living cryptographic inventory
+
+You can’t migrate what you can’t see. Wiz builds an inventory of cryptographic assets across every layer of your environment, and keeps it current as the environment changes:
+
+Cloud services: the cryptographic configuration of managed services such as key management services, load balancers, API gateways, and certificate managers
+
+Workloads: agentless detection of cryptographic libraries and their versions, plus certificates and keys found on virtual machines, containers, and container images
+
+Code: the cryptographic algorithms your first-party code uses, with key length, mode, and compliance status, so you can find every place a given algorithm appears
+
+Network and runtime: TLS and SSH on internet-facing endpoints validated by Wiz ASM, and, through the Wiz Runtime Sensor, the key exchange each live TLS connection actually negotiates. That’s the difference between what’s configured and what’s exposed to Harvest Now, Decrypt Later today.
+
+Through existing Wiz integrations, cryptography findings from the security tools teams already run map into the same view, so they contribute to one picture instead of another silo.
+
+The full inventory exports as a standards-based CycloneDX Cryptography Bill of Materials (CBOM) spanning code, hosts, containers, and cloud services. It’s the kind of artifact new federal guidance calls for, ready to share with auditors, GRC teams, and partners.
+
+Assess: a framework built for the migration
+
+Inventory exports can inform what is deployed within an environment, but these lack context of how the deployed resources connect. The Wiz for Post-Quantum Cryptography Security framework moves beyond the inventory report to risk-informed guidance and remediation. It assesses your environment against NIST standards and organizes findings into the three phases of a real migration:
+
+Legacy Resiliency (Urgent): cryptography already broken by classical computing, such as weak RSA keys, 3DES, RC4, and insecure TLS and SSH configurations. These need attention now, independent of any quantum timeline.
+
+Harvest Now, Decrypt Later Risk (Immediate): session negotiation and key exchange on TLS and SSH, validating the use of PQC key encapsulation mechanisms such as ML-KEM, including hybrid key exchanges like X25519MLKEM768. This is the most time-sensitive PQC priority.
+
+Identity and Signature Resiliency (Long-term): RSA and ECC certificates, keys, and signatures, the foundation for migrating your PKI.
+
+The framework spans cloud configuration, workloads, host settings such as post-quantum SSH and system-wide crypto policy, and code, alongside best practices for certificate lifecycle, key management, and data at rest.
+
+Assessment also means knowing what each piece of your stack can become. For every technology in your environment, Wiz shows whether it supports post-quantum cryptography and the minimum version that does, with links to the vendor’s own documentation. The Wiz Technology Intel Center keeps teams current as vendors and cloud providers announce PQC support, and links each announcement to the affected resources.
+
+Prioritize: use environment and ownership context
+
+Not every quantum-vulnerable algorithm carries the same risk. This is why PQC migration needs context to prioritize risk accordingly. Wiz files PQC findings under a dedicated Weak Cryptography risk type, so they sit in the same queue as the rest of your cloud risk, and uses the Security Graph to weigh each one by its surroundings:
+
+Who can reach it: whether the weak configuration is on an internet-facing endpoint or deep inside a private network
+
+What it protects: whether the data behind it is sensitive and needs to stay confidential for years, such as health or financial records
+
+Where it leads: whether the vulnerable asset connects to your most critical systems
+
+When these line up, Wiz raises a toxic combination: for example, a publicly exposed resource with access to sensitive data that still relies on a quantum-vulnerable key exchange. That’s where Harvest Now, Decrypt Later risk is highest, and where a migration should start.
+
+Fix: the right change for each system
+
+While quickly identifying what to fix is critical, knowing how is just as important. For software, Wiz shows the upgrade path, meaning the minimum version that supports PQC. For each issue, the Wiz Green Agent, Wiz’s AI remediation agent, investigates the gap: whether the fix is a configuration change or an upgrade, how urgent it is given exposure and how long the data must stay confidential, and the specific post-quantum configuration to apply for that service. Recommendations also note compatibility considerations, such as clients that may not support PQC yet.
+
+Together with Wiz Workflows the Green Agent can further accelerate PQC migration through fully automated remediation where high confidence in the fix is available. For example, organizations can build workflows where the discovery of TLS misconfigurations, such as a resource’s JSON configuration having TLS 1.1 set to true, can be automatically corrected, without requiring direct input from an engineering team. This allows machine-speed remediation for fixes that should not have to require engineering review. Additionally, organizations can automate human-in-the-loop review, allowing for expedited engineering review of identified cryptographic issues and remediation guidance from the Green Agent.
+
+Enforce: build cryptographic agility
+
+A migration only holds if new quantum-vulnerable cryptography stops arriving, and the goal isn’t a one-time fix but an environment that can change algorithms again as standards evolve. Wiz enforces cryptographic standards at every point where it could slip back in:
+
+In code: the Wiz IDE extension flags quantum-vulnerable configurations as code is written, and Wiz CLI and CI/CD policies block them in infrastructure-as-code and host configurations before they reach production.
+
+In the cloud: Cloud Guardrails block non-compliant cryptographic settings at deployment time, across services such as load balancers, API gateways, and KMS signing keys.
+
+Why this matters now
+
+A PQC migration takes years, and the deadlines are now fixed. Whatever the next cryptanalysis result turns out to be, the organizations best positioned to respond are the ones that already know where their cryptography lives, which systems it protects, and how to change it without breaking anything. That’s the foundation Wiz for PQC Readiness provides: one inventory from code to cloud to runtime, assessed against NIST standards, prioritized with Security Graph context, and enforced so the migration only moves forward.
+
+What’s next
+
+Our next focus is helping teams move from knowing where their quantum-vulnerable cryptography lives to replacing it:
+
+One view of all your cryptography. Certificates, keys, and algorithms in a single inventory, so you can see everywhere an algorithm is used and what depends on it.
+
+A clear readiness status for every system. Whether something is quantum-vulnerable, running hybrid post-quantum, or enforcing post-quantum only.
+
+Remediation that runs end to end. Out-of-the-box automated workflows that take a PQC finding all the way to a deployed fix.
+
+Get started
+
+Wiz for PQC Readiness is generally available for all Wiz customers. The best part? Wiz for PQC Readiness is included in Wiz Cloud, as well as within our FedRAMP Class D (High) certified environment, Wiz for Gov. Cryptographic inventory assessments are enhanced through Wiz Code, Wiz Runtime Sensor, and Wiz DSPM.
+
+Log in to your Wiz tenant to explore the Cryptographic Readiness board today, or visit our technical documentation to learn more about the integrated PQC capabilities within Wiz."
 83b07cd8918e,83b07cd8918e,2026-12-03 15:27 UTC,General Security News,Wiz,Wiz Blog,AI Security,Article,Wiz AIDR: Evolving Detection and Response for the Agentic Era,https://www.wiz.io/blog/wiz-aidr,"It extends Defend's visibility, detection, investigation, and response to every surface where AI runs, with the full context of your environment behind every threat","The rapid adoption of AI has created a whole new attack surface. Security Operations has a mandate to secure every AI application, agent, and coding assistant, each of which presents another way in and another opportunity for something to go wrong. This has changed the job for Security Operations teams in three key ways:
 
 AI acts on intent: As we explored in our earlier post on building an AI detection engine for agent intent, AI acts non-deterministically, with intent that can be manipulated or drift over time. This changes how security teams have to evaluate application behavior at runtime.

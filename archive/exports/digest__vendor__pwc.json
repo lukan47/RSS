@@ -1,8 +1,8 @@
 {
   "vendor": "PwC",
-  "generated": "2026-12-04 00:29 PHT",
-  "timestamp": "2026-12-03T16:35:20.390217+00:00",
-  "article_count": 23,
+  "generated": "2026-12-04 05:29 PHT",
+  "timestamp": "2026-12-03T21:35:21.852601+00:00",
+  "article_count": 24,
   "articles": [
     {
       "id": "875cc7922bf0",
@@ -37,22 +37,6 @@
       "full_text": ""
     },
     {
-      "id": "036e383b7224",
-      "story": "036e383b7224",
-      "podcast": false,
-      "date": "2026-12-02T05:08:36+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "AI security is India's biggest cyber preparedness gap, finds PwC survey",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcndDUHdSUlNEOTdtMUZKMlhRVmpJUlVJMGNKR0EwZUgzREVIQ1NvTVM3R2FRT1ZYTDJsZ3JPaWhIQ3pueV9GbWE1QnR0dnQtd2VFd2VHMXpsbWl5Mno5b3ZyMERMdUtZeDZZU2h6NVllVnRmMzgzOF9zVWhtNnoyYTJfY1ZCX2thU3NmUXNYQ1liN29jdTZnbld1WDlscUFNcTJSedIBqgFBVV95cUxNMnA4anQ1S3R4QXB1MjJOZk0wUHVGUnpOSm5TbDJTc0FBVGR5dFFja3BWM1ROVmxsZThWZkw3WXVHVUxScnpJeHdjWmM5S1FHRlpfa1pjQkNkdEFoMFMyUndNNXNpdnpQakF6WGNfbmJuMHBwNXZVeVIwaUtReDVHNVU3TlY1dGh1XzY1M2FlUEx1XzhSLVdQb2VRaUZWY1UxejBkbUE3SXdRQQ?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "71498f04f2b0",
       "story": "71498f04f2b0",
       "podcast": false,
@@ -62,22 +46,6 @@
       "source": "Google News: PwC",
       "title": "OT security and operational resilience leadership insights",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX2ZKcTRqN2hJVGZTQll4LXhfOW56YUFSSFBtVVBoenIxS082bEYyWDA2ME5DUEswY0lxTFJoMEduOTJSd21wRkVmdU1lRE5zZURFd0FhMGo0ZW9ZeDdSTndUOXQ0Q0V5Z29Nd190c2VqT1dxVE10ZDVuX3ZFNTFJc2FOLXJVRUt0cWFvd0RNOGN4NjIzTk1OMllnQWl1YnlWb2FGRFBZSG8wS0w2cmVFZG9qdVpQNDBfdV9ZTktvZWR1VjBDM29YLXZGS0dHWUE2azVqQVpR?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "ae1f7e437aac",
-      "story": "ae1f7e437aac",
-      "podcast": false,
-      "date": "2026-12-01T14:24:18+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "India firms bracing for higher cybersecurity budgets in 2027: Survey",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORkxsRi12SzktRHdlOVp5VHJtUVVuYVhLUlg2VTFudE9qY19LVzNzdXlQQWxWcVZUbnlwMllWNUxnbUpwRjZnZ0FsZ293THpmd2F5c2dNRk1iS2dCOWthMExXNy1JQ1ZoZ2xuM20wZnJNVjdvTHJWci10ajZDOUFtYmFZaElLQ3RLb0NQWTFPbDNjYVRYaUdLeGs0eVFhbEpLb042TFkzdjJaRUh5QkpGVlhuVDR3MURkZ3Q3NzdIMll6aDdrdUhmb3Z1WS1DYXhsS3Aw0gHYAUFVX3lxTFBMX1pDSVk1M1ZxelBSNW0zUDRSZkl2cktOZDdKYkp6ak1jRTM3SjRudzR5X3YwLTVlcWh0VzY0MGstWGdzbmVXQ3Y4bkRsN3JiaF9OOUNKTVMxb25ub2FqZG1tRlJ1aHZLVV9CSlEwNDhRZXg3VnRzVUxPajlSa1BPSjJKWWJZWU9teFY0bW91RG5rWm5mc3czUUR3NmVPTXBib2hWRUladDVuLWtzQ2NKVmxyV0VsSHo3VXNna1B4aEp5VUZBZlRJWHZ2bmx2c3hhaks4djd1cQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -117,38 +85,6 @@
       "full_text": ""
     },
     {
-      "id": "98253836d026",
-      "story": "f22572d1945b",
-      "podcast": false,
-      "date": "2026-11-29T07:51:06+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "2027 Africa Digital Trust Insights",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHl4RjRvZ1RIa3BFLWlHZkFYNFhoVUNtSEo2Slp4ZGtfUXN1SUdQRzVVNEZLY21aYXlCR2I1TldPdFNQUUp0NGZsV2Jnc0NSRG52b2dvTEo5cGk2am0waGNzcWhPUEJCcHZwNVJZTUNoVXhXMDRDVnB2N0tJMjJoeEt4VQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "1bbeed3349f1",
-      "story": "1bbeed3349f1",
-      "podcast": false,
-      "date": "2026-11-28T18:21:56+00:00",
-      "category": "Product & Roadmap",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "UK Cyber Insurance Market Expands as Competition and Systemic Risks Grow",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3ZhWVhCSzZUUktfTkxobkpFSGdjX0poUHRrbHNUbWcxNWp6MU1oakJjQVdMZ2oxeVlaU3hneWs4OUZ6Mk00c0N0LWtKQWF6NmpHbEpGdy1UeVlpVnV3UzFfdndBdWk2R1p6U3NFeVI2aFJoZllLNFNEbVpnVlc3bjU3azA?oc=5",
-      "context": "",
-      "modules": [
-        "Cyber Risk Quantification"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "41414d2899e4",
       "story": "f22572d1945b",
       "podcast": false,
@@ -165,15 +101,31 @@
       "full_text": ""
     },
     {
-      "id": "8d6ca2586dd2",
-      "story": "8d6ca2586dd2",
+      "id": "aedaa17bfb93",
+      "story": "aedaa17bfb93",
       "podcast": false,
-      "date": "2026-11-25T01:46:47+00:00",
+      "date": "2026-11-25T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Retailers face rising AI cyberattack threat ahead of Black Friday, many uninsured",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQXpGTVZodUxhM09Jb0ZEQ1JXcmt0VkoxUndncmc3cXhoSWNmWlduNlJmRlA3VzhuRktZT2F6ZjJoTGZ5eVZEa01xZ3A2OHBaVjA4dDJkUTR4TkNNUnc5ay1XazlBcHAzSkVuQVpEVGtsMGlPVlNzLVM0X3F3WnJMZklqMTJnMWszSkxBMEZRLWx5cXgyRE9aSEJtSDlELWRCVjByTGhqT0hPQ200Ui03TUJfaGd1NXRjLUVVM21ObUlSSWd0bEktdmtua0VMWlpoRHFadg?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "0aa87645d664",
+      "story": "0aa87645d664",
+      "podcast": false,
+      "date": "2026-11-20T18:32:44+00:00",
       "category": "General Security News",
       "vendor": "PwC",
       "source": "Google News: PwC",
-      "title": "Companies Must Prepare and Build Resilience in Cybersecurity",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbnFVQlNGQWpqOUVoOGYxN2MwU0VIUnJpV2NCd2hJM1ZtMmJXR3lRdVMtdWduZFVjTHZPNXAtRzFDbER4dGZ1WmFWYkNuRU1SVEdleVI4aDVlMkZKYXFpV1JkQkJEWVlnZjR0ZjZyRmpuOEhGOU9xMWJuWTllUWt5eGlhT0FLX2g0SWRtb0xzZnJCN2ZV?oc=5",
+      "title": "Sixty percent Romanian organizations to increase their cybersecurity budget",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUDdkbFVENXdxSkROYkYwTS1Bek1rTWRPTFZHdEFsZGh2WVgwZzA2MWYyUEZjc3RUNGxYZWVSZ0RMZEd3YVNvaEI5dXB3VW9XVUhuSkRncVlMT2ttRmhYZHV1OG8yaG5tX2VDN3EzdGh5b1A1MGlkRXRSZUlzZXNOb1NubW9ObzBSdlZURktrUTNoOWFEVS1DRS1jZXTSAaIBQVVfeXFMTnVqWlEyWFNPYkFtODhMd1JDdFAxWUUxMkFpUkNIMkVvMmk5Y21LX21WS0lnS1BrSXFFeXAwOXJsS3V2UGxmY0pOcTh2dFNwc0NBajVKRzRydGNHdHMwNU5TSHp3Y2wtSnpoREEyQW5SbDhIMWtzam1LdGIxSk1nUUQtd2xyTi0wcW5SYTYyeTU2dmI5VjZuQi1Cbzd2Y21EMEVB?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -206,6 +158,22 @@
       "source": "Google News: PwC",
       "title": "The Cyber Resilience Act explained: requirements and timeline",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNXYwZlBNUUpwWlRJRmtaeWl4YTBrVDNCcThieWJJUWFHNkdLamIxOS1DMWdONWplTkt4YkdsT3dtNzEzRlhqZE9nSkFKYVJIQ2ktVUNwX0hpUEo2dDR1MWZ3RHFfSnAyS0FXa0E3MU5vUFNsV0Uxd3lrbWVsTUc3STNqOGlZZmtDcnoyR0E4VWN0enBweTZYQ1NWQU13LXNEOVBjelh2Q0t2N0FxNWszZUhjVEk2cnNIeU9fNF9ZdVZ6ckM5b3A0a2VhbGEtMWVj?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "e9bd4f0eb3a2",
+      "story": "e9bd4f0eb3a2",
+      "podcast": false,
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "PwC invests 100M+ to train 85,000 employees for AI",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXhoUS16N1FHWjdSdUd3N1hLdzgtS0hPWEZSSEpBc1Fqb0xRbW5FN3cxTFMybmUzZXF5WUtfa0p1bWhvQm9ieVI2QkhhbWQ0Mkx5N0JZcnNiU19Gb2NacWdPTWxpZERjNWVBbmZSSFF1a0IxX0xpQTJuV1RmVDJKZ0JvTjVfN0U0?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -261,18 +229,18 @@
       "full_text": ""
     },
     {
-      "id": "1e7d7b951849",
-      "story": "1e7d7b951849",
+      "id": "c4672f6516b2",
+      "story": "c4672f6516b2",
       "podcast": false,
-      "date": "2026-11-12T08:00:00+00:00",
+      "date": "2026-11-11T00:02:03+00:00",
       "category": "General Security News",
       "vendor": "PwC",
       "source": "Google News: PwC",
-      "title": "The AI Security Control Plane video",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWTZ1eWtBcEZTbzJVbWg5ODk4LW9Bb3hZVU94NkxYOWxIX0pfaHVoRFhpTnlaTlZqUl9FT2RYU1VIX2hGRHNFR1JucENLdkxIakU5aGRiZ01zTGh5WUJXNGpfTEFvVF9neXpRb2pBS3p3S2RCRXZZVlc4NFBSam1CRjV5X0k3NWRucE5QRFo5MHQ4czlQWlE?oc=5",
+      "title": "Sustainability Reporting",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51dGFaV3c0dGZGV0pNTkpXaW9ncGRuRS1xY2FlTHpEQnBhUktySGpMTWFnME8xWnVhRVJMeUlUbEVGb0paY2l0WGZTZXFpM3hrV0w1MElEUFpUTFhvT3RuTW93UGE3dHVDZnBIdldRclFiV1ZacTZqMk5KOA?oc=5",
       "context": "",
       "modules": [
-        "AI Security"
+        "N/A"
       ],
       "full_text": ""
     },
@@ -302,6 +270,22 @@
       "source": "Google News: PwC",
       "title": "Emerging Trends in Real Estate\u00ae: Europe 2027",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa3hOWUlTVkNqcWZGS1lfM0l4elZwOTh4ckl0bHJEMVJxaEQ1LVlKakpxOUhNQnFwUDFSZ2N5V3NpVlVlRkNheTlMSXpiUnJ6YTMtdURuRml4RXlBV01MeDVDamstOVlKUUlJd2RfenJOc3NiQ1V6OGJMa0pqRGZxY3Fja1RPN25jNm5XMDllbkV4SzBsUDkxV3FNeG9ZZw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "366fe6df87e5",
+      "story": "366fe6df87e5",
+      "podcast": false,
+      "date": "2026-11-10T08:00:00+00:00",
+      "category": "Vulnerabilities & Patching",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Study reveals half of Global companies are Vulnerable to AI Cyber Attacks",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeWVVT3JjVkVRMUdnR2FLamN3RVJQRG4xVU5aaTVUdGhVTVRZRzNRS3ZNS21FZ3NzYnJ2QVl3cUNqSFBtRFd6Z0FWeURQR1h2Y0d1dFJNMFplelRXYnpnNEt4Si16UFBSQTRZR3NtR0poVThHTHpkYmxYWXB2ekItU08wVmJleTJObjF2Vmtic0Vxa0tLXzhQZV9BZ0pLWlV0ZjN2RXZ5T3BFaDRUS0tJV2czSQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -341,6 +325,22 @@
       "full_text": ""
     },
     {
+      "id": "590fa327f3c3",
+      "story": "590fa327f3c3",
+      "podcast": false,
+      "date": "2026-11-06T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Oil and gas CFOs: Separate IT gaps from strategic tech investment",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQajRtY1RteHZFQkZCMkFMeXZDUjh3ak9ra3dGeWY4QmNFMEFhT1d4My00MS11UzNDODdwTlFSd1Q2R2JvenM2QjhJYWY3enFIdlVNWkhRaHRNNHlKb0NTVW5xaGUzclZ4T2U4MmZaYmlLN1RJSXlXNzRIMTFVelg1bkJXdzBTOFZfamF0bVZFQmRlS3kzT04tUjJWOHVidw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "b9205073cd7b",
       "story": "b9205073cd7b",
       "podcast": false,
@@ -357,18 +357,34 @@
       "full_text": ""
     },
     {
-      "id": "87210cd95823",
-      "story": "87210cd95823",
+      "id": "6a4eb5cbae29",
+      "story": "6a4eb5cbae29",
+      "podcast": false,
+      "date": "2026-11-05T08:00:00+00:00",
+      "category": "Policy, Legal & Compliance",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "DHS to face aggressive investigations, oversight in next Congress",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWpacWlyQUx5dWpNekhJSTQwaGRjajVNa1d6TFFXT2wxWWlnMm5lVDBYRFNHSVVkSVlyaVhTekljWEItRll3SDdBNkh0dWZkUkdlSk5rX280V3dFVGZka3lETXRmdkFMTHNSQ0Q5bENQRFBDVEdieWlXdm5xZFN4QUVGc3JuaDdjY3BhWVFVTGxpNmxmSk5iaEZYX3FuRzhMNjdyMmhTLUYyLUo4cHhNeEgzRQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "28adad431ef7",
+      "story": "28adad431ef7",
       "podcast": false,
       "date": "2026-11-04T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "PwC",
       "source": "Google News: PwC",
-      "title": "Techie Tonic: What is Shadow AI and why should IT worry?",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSFJNSV9OYXIwZjVrOXh3Nko4SzRlbjhkX2RfaTN5MDktellwcWY5QXRKWjkwdU5BbmhGdHNLZkxNT3JpVFBtdjkxTGYxdE54VlQ5VE1MdVFYaC10dEVGVG5aTkloQ1RIS19va3JqS19Bem0tWGxOcEJqM3RhMWJ2aTZHVUs2dEo5NXhkTnB4VFpFWXllRWZVR1gyYjlESVXSAa8BQVVfeXFMTTFiSkNxYk9kM0xVbGt5U29ESk1nVk5MUGFyVHlzd0UtYlBLb3J6SVNDRnd4NkNJYXIxYkY1NzItUzI3RVpncHlmcUxVdHFNVG05amJfZmdRUXJlX2E4TE84OWFucEhubmMyTDRGekx0cFJxY21XVUNrdGdQRDFzNVhqQjBNTEY0REZSV3UtUnFQVVJ2TzRuUUlNLW5VeldFaFFNeHRMVGg1OEdia25YMA?oc=5",
+      "title": "10 Top Companies Hiring IT Consultants",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FT2dSc1ZaVjFsaGx1TkRwaXZHMl9zS0tqNzY3VnpoNnEyNWJwY1h5ZHNWWTNiTHZZM2VHRVJTMVJWM19XbmZfZkdWR2lDRlIzc0hPdmRLU1hjcjRVSG84OGM2YUFiOXdIcjRLWQ?oc=5",
       "context": "",
       "modules": [
-        "AI Security"
+        "N/A"
       ],
       "full_text": ""
     }

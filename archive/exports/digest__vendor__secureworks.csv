@@ -34,473 +34,7 @@ The effectiveness of such a ban will depend on how it’s implemented and on the
 It remains to be seen whether the ransom payment ban will push attackers to target UK organizations in the private sector that are not covered by it.
 
 Ransomware payments have been falling for a while now. According to Chainalysis’ 2026 Crypto Crime Report, the total amount paid to ransomware gangs fell for the second year in a row in 2025, to around $820 million, and fewer than 30% of victims paid up, which is the lowest payment rate on record."
-378e098eb565,378e098eb565,2026-12-02 12:00 UTC,Vulnerabilities & Patching,Secureworks,CISA Advisories,Other/General,Article,Defense Critical Infrastructure Community Coordination Guide,https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide,"Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated...","Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.
-
-This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It outlines a practical, five-step framework that can help clarify shared dependencies and strengthen resilience:
-
-Identify key stakeholders across defense, federal, state, local and private sector organizations;
-
-Map mission dependencies and identify interdependencies and potential single points of failure;
-
-Establish durable relationships and information-sharing forums before a crisis occurs;
-
-Build resilience plans that document roles, escalation processes, fallback procedures and recovery priorities;
-
-Exercise and validate plans through tabletop, functional and full-scale exercises.
-
-The guide supports an all-hazards approach to preparedness and emphasizes the importance of communication, mutual-aid agreements, coordinated planning and recurring exercises to help prepare for and recover from disruptions."
-d87a8accfe03,d87a8accfe03,2026-12-01 21:31 UTC,General Security News,Secureworks,Google News: Trellix,N/A,Article,Manufacturing Faces Highest Industrial Threat Detections,https://news.google.com/rss/articles/CBMizwFBVV95cUxPVk8wbE00d0JFWUJyWG9MTFRLLVJBa1lnVm5WVl9pdzN0RHNqbTI0WUxBUkNQcjI1RW1RWFpKeldNanpQMjJEcExuamhydGtUVE16TGFDdGthbHp5RXVmWWllaW1Ic0V0SnFTdklpZ1BtWkFuektrZnVTS3Y0UE91TWZYd1F3dFo3UnJGQXZESzgxQWNKLXFGdWRuZklPTkl1QVZydnVMUjNWcmFNODBMVm5nY1lwd3lvV3hteUpnMFljaUl4eUNMbFFxck9NR1k?oc=5,,
-2b981edc1816,2b981edc1816,2026-12-01 20:15 UTC,"Policy, Legal & Compliance",Secureworks,The Register Security,AI Security; Identity Security Posture Management; Threat Intelligence; Vulnerability Management,Article,"CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752,This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at...,"Crims with AI tools up their sleeves are able to add speed and scale to their attacks, according to a warning from the US Cybersecurity and Infrastructure Security Agency (CISA). And these attacks have been taking place against US assets. The security alert comes as both Canada’s and the UK’s governments disclosed cyberattacks involving suspected use of AI tools. America’s lead cyber-defense agency on Monday said that as of November, it had “observed and responded to numerous incidents” involving attackers using agentic offensive security frameworks to automate different stages of attacks targeting federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations. “CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns,” the federal agency said. CISA declined to share additional information about the cyberattacks, including how it responded to the incidents and who was responsible for them. While these AI tools don’t change the attackers’ techniques or the vulnerabilities they target, they do allow them to “operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued,” the security alert continued. It urged organizations to “immediately” take measures to reduce their exposure, including limiting internet-facing assets, applying software updates promptly and prioritizing the highest-risk vulnerabilities, using phishing-resistant multi-factor authentication (MFA), segmenting networks, and applying least-privilege permissions to accounts, roles, and the systems they can access. Agentic AI tools everywhere, all at once CISA’s latest alert follows multiple reports of AI-assisted intrusions over the past month, and in mid-November, the FBI said it had seen some attacks using ARTEX, an open source penetration-testing tool, sometimes reaching privileged access in under three hours. Around the same time, Amazon Threat Intelligence said its honeypot sensors detected two ARTEX campaigns between October 3 and November 5: one that allowed thieves to steal AI credentials at “industrial scale” to gain free access to models, and a second that generated deepfake videos to trick live selfie checks. In a separate November blog post, Amazon CISO CJ Moses said suspected Chinese spies used Cairn, another open source pentesting framework, to autonomously find a zero-day bug and break into university networks, carrying out multi-stage intrusions with no human assistance. This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at least 105 attacks, and managing to compromise, ""to varying degrees,"" at least 27 companies. Just last week, Microsoft said Chinese and North Korean state-sponsored hacking crews are among the groups using ARTEX in campaigns targeting cloud environments, financial institutions, and software supply chains, including ConnectWise Cloud Backup. Redmond listed Salt Typhoon - the Chinese group responsible for attacks on telcos AT&T and Verizon, US government systems, and the UK prime minister's aides - as one of several crews using the AI framework to streamline their intrusions. Over the weekend, the College Board, which runs the SAT and Advanced Placement exams, said miscreants likely used “sophisticated AI tools” to access systems used for account creation and financial aid applications, gaining unauthorized access to some users’ basic account information. The key thing for defenders to keep in mind is that these AI frameworks don’t change what attackers do - they simply speed up and scale the campaigns, according to Roman Sannikov, global research coordinator at iCounter, a cyber-risk intelligence firm. “With ARTEX, someone with limited skills can scan, exploit, steal credentials, and move through a network across multiple targets at the same time,” Sannikov said in an email to The Register. “It also lets attackers go after more organizations and not only focus on the big-game targets.” In addition to following CISA’s advice and limiting access to their own systems, organizations should also look beyond their own networks, he added. “Ask your key vendors whether they've seen ARTEX activity, how quickly they'd tell you, and which of your credentials or integrations they hold. Understanding this is critical,” Sannikov said. “Then agree in advance on how you'll communicate during an incident, set up out-of-band channels so you aren't relying on email or chat that may already be compromised,” he added. “Attackers don't need better techniques anymore. AI gives them more hands, and defenders need intelligence on that activity before it reaches their door - not after."" ®"
-d38ec51ad818,4b21be338921,2026-12-01 14:00 UTC,General Security News,Secureworks,Google News: Deloitte,N/A,Article,"CBTS Advances to No. 11 on the 2026 Deloitte Cincinnati 100, Powered by Demand for AI-Ready Infrastructure and Cybersecurity Innovation",https://news.google.com/rss/articles/CBMimwJBVV95cUxQNnl6ZWhpWFBDQzZZNGg3ck9vMmdITmtXNUMySkt6SzFiTFFNY2JLaVhOOUNpQkQ0TGJBc3JFMHFEZkJtLW1tVU5kVnpHYTRLY1l4MUFEQXNpMWVXNXBwUm9ISkxtTmlYMDl2cFVKdnllMFlQYUxVZmVEZEItcTdxX1lzdVNZeE1NQ0xoZlRfbzExQjA0Zi1JSDBpU0FRUFRpeU1wVnk5cW1iYXVvTHhOb2FucGFZeDNsQ2F4cDloVnJUV3FTOWU5dU11X2N5enJ1aE96VkhIeFRmeG5mX01LZHB6cmJTNnpvTnJBM0NDRjluZV9WWEJiR2ZVcjdLSEtLd01nbC1UQzZ6Q2FLWl9FRk94c0VQYUYweVNr?oc=5,,
-89e442dffc75,89e442dffc75,2026-12-01 10:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,CSO Online,Data Security Posture Management,Article,What does a cyber breach actually cost? Here’s what 454 public companies show,https://www.csoonline.com/article/4254567/what-does-a-cyber-breach-actually-cost-heres-what-454-public-companies-show.html,"While it’s critical for organizations to manage cyber risk from a technical perspective, the scale and pervasive nature of cyber-crime have elevated the responsibility for cyber...","While it’s critical for organizations to manage cyber risk from a technical perspective, the scale and pervasive nature of cyber-crime have elevated the responsibility for cyber risk to boardroom decision makers. As such, examining the business impacts of cyber breaches is necessary for board members to fully appreciate the potential impact and the need to create cyber-resilient organizations.
-
-Measuring the technical impact of a cyber breach can be relatively straightforward, but how should we measure the business impact in a way that will be relevant to the board and other senior decision makers? One approach would be to create a market-based measure of breach impact and recovery, together providing a measure of market-based cyber resilience.
-
-Shareholders go to great lengths to assess risk from many perspectives, with their assessments being reflected in the price they are willing to pay for such risk. Based on the efficient markets hypothesis, such assessments are reflected immediately in equity markets after significant events (such as a cyber breach announcement). Leveraging the collective assessment of shareholder risk then would seem to be a reasonable approach to measuring the business impact of cyber breach events.
-
-This idea is not new; there have been many studies in recent years that have examined market reaction to cyber security events. In fact, Ali et al. (2021) conducted a comprehensive literature review of 58 papers on such studies, 76% of which showed statistically significant stock market impact from cyber events. A year later, Ebrahimi & Eshghi (2022) conducted a meta-analysis of 63 studies effectively aggregating data from over 20 thousand cyber breach announcements. The meta-analysis found a statistically significant relationship between breach announcements and impact on stock performance.
-
-As part of my dissertation research on governance impacts of cyber resilience, I have been studying the market impact of cyber breach events on 454 publicly traded firms between 2015 and 2025. Some of the early analysis of this research shows the impact of shareholder reaction to cyber breach announcements, resulting in impacts on market performance. It’s important to understand that the impact being measured is not simply the drop in stock price or market capitalization. The impact is a measure of the firm’s abnormal returns, which makes efforts to eliminate expected returns due to previous performance and market trends, leaving only firm-specific unexpected returns (from cyber breach events, for example). This topic deserves a much deeper dive but is beyond the scope of this article.
-
-What 454 firms reveal about breach announcements
-
-Of the 454 firms analyzed, 74% showed a negative impact on market performance during the days surrounding a breach announcement. This is not to say that the remaining firms had no impact, but the impact was not able to be identified with the financial models employed in the research.
-
-Rob Rashotte
-
-The mean drop in abnormal market returns was 2.54%, or $723 million of market value. Depending on the size of the firm, this could represent a significant material impact. One of the main hypotheses of the dissertation research is that truly cyber-resilient firms will recover this value much quicker than less resilient firms.
-
-Size and sector: Who gets hit hardest
-
-Exploring firm size more closely, results show that from a percentage perspective, larger firms are less impacted by a breach announcement than smaller firms. While firms smaller than $1 billion suffered performance drops of 4.57% on average, firms between $1 billion and $100 billion suffered 2.67%. The largest firms (> $100 billion) suffered performance drops of only 1.53%.
-
-Rob Rashotte
-
-This trend is not necessarily intuitive, as one might think that larger firms would be a more attractive target for threat actors and would therefore result in a much bigger impact. While the actual cause remains to be seen in later stages of the research, it is plausible that larger firms have more mature resilience strategies, larger security teams and larger cyber security budgets. As such, shareholders may have more confidence in such firms, which is reflected in the reduced market impact.
-
-Of course, because of the size of the firms, when looking at dollar impact on market value, the trend is in the opposite direction. So, while the largest firms have the smallest percentage of market performance impact, their dollar impact on market value is the highest.
-
-Rob Rashotte
-
-All firms in this study are S&P 500 or S&P 400 constituents and as such can clearly be separated into designated industry sectors. The charts below show the impacts across these sectors.
-
-Rob Rashotte
-
-It can be seen clearly that firms within the Information Technology sector are the most sensitive to market impacts from breach disclosures. While the average drop in market performance was 2.54% across all firms, Information Technology firms experienced 1.6X the average. And from a market value perspective, the drop is nearly double the average at $1.42B versus $723M.
-
-Toward a market-based measure of cyber resilience
-
-While these initial research results raise many interesting questions about market impacts from cyber breach announcements, answers to those questions require much more research, which will evolve over the coming months. In an upcoming article I will start to explore the market recovery trends of these firms. Combining the market impact analysis shown here with the forthcoming recovery trend analysis could provide a foundation for a market-based measure of cyber resilience and a model to help executives and boards fully appreciate the organizational impacts of cyber breaches and the need to build cyber-resilient organizations."
-58e398fd3c20,58e398fd3c20,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Recorded Future,AI Security; Threat Intelligence; Attack Surface Discovery,Article,Tracking the Evolving Infrastructure Behind AI-Assisted Attacks,https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure,"While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks","Summary
-
-Insikt Group’s tracking shows that AI-assisted offensive tools remain widely deployed, even after their developers restricted access to some of them. ARTEX AI, linked to attacks against South Korean financial institutions, remained the most commonly observed framework in late November 2026. The total number of hosts running ARTEX AI or similar tools changed little over the month, but this does not mean hosting infrastructure was consistent: around 40% of hosts observed in the last week of November were not seen in the first week, suggesting frequent host turnover.
-
-This means that up-to-date information on hosting infrastructure is critical to defending against these AI-assisted tools. A list of suspicious hosts can become stale within days, while new ones continue to appear. Insikt Group consistently validates these tools’ online management panels daily and tracks the networks where they are hosted. Customers can use Recorded Future’s Network Intelligence to identify communication between their own networks and validated infrastructure associated with these tools, even as that infrastructure changes.
-
-AI-Assisted Tools Remain in Use
-
-Insikt Group tracks AI-assisted cyber tools to help identify suspicious activity related to automated probing of security weaknesses. While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks. By tracking validated infrastructure associated with these tools, Insikt Group provides customers with indicators that alert them when the tools are being used.
-
-Between the first and last weeks of November 2026, the average daily number of internet-facing hosts running a validated management panel for ARTEX AI or CyberStrikeAI fell by 1.7%. (A management panel is the online interface used to operate a cyber tool. Insikt Group identifies a host when it confirms that one of these panels is running on internet-facing infrastructure.)
-
-At first glance, this finding suggests little movement in this space. But a closer look shows that the hosts themselves were turning over quickly. On an average day in the final week of November, approximately 40% of the hosts had not appeared at all during the first week, suggesting that threat actors are rapidly rotating infrastructure to avoid detection.
-
-The tools themselves remain available despite efforts to restrict access. ARTEX AI’s developer announced in October that the project would become closed-source after the tool was used in attacks on South Korean financial institutions, though public copies of the original code remain available. ThreatBook withdrew CyberStrikeAI’s open-source version on November 26, but its enterprise edition and public copies of the original code remain available.
-
-ARTEX AI was the most commonly observed framework in November, accounting for 66.5% of hosts with a validated offensive framework panel between November 1 and 28. CyberStrikeAI accounted for 19.9%, followed by PentAGI at 8.5%, ScopeSentry at 3.7%, and AutoCVE at 2.5%. These shares overlap because some hosts ran more than one framework.
-
-Figure 1: Share of hosts with a validated agentic offensive framework panel, by framework, November 1–28, 2026 (Source: Recorded Future)"
-5258f2bf33e4,5258f2bf33e4,2026-11-30 08:00 UTC,General Security News,Secureworks,Wired Security,AI Security,Article,An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of,https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/,"Today, it's at least real enough that the company has made it available online so that anyone can test it—warts and all—for the next three days on their website","That cryptographic sleight-of-hand comes at an enormous cost in speed and performance. Belfort's Bel-0 prototype is almost comically slow, expensive to run, and nowhere near as capable as modern unencrypted cloud-hosted AI tools. But Belfort vows it will, in the coming years, be good enough to serve as a powerful alternative for enterprise customers seeking strong privacy guarantees. Today, it's at least real enough that the company has made it available online so that anyone can test it—warts and all—for the next three days on their website.
-
-“What we can prove today is we have the most confidential LLM in the cloud in the world,” says Laurens De Poorter, Belfort's cofounder and CEO. The company's public demo, he points out, is timed to the four-year anniversary of ChatGPT's launch, and he claims Belfort's end-to-end encrypted AI tool could have a comparable effect on the future of the technology, offering “a path where you can use the power of LLMs but don't have to give away your intellectual property or your data.”
-
-Now for the caveats—and there are a lot of them. Bel-0, due to the computational overhead added by fully homomorphic encryption, costs Belfort more than 600 times as much to run as a typical LLM. It also performs about 70 times slower than the unencrypted equivalent, spitting out answers at a rate of about two words a second compared to a typical LLM's roughly 140 words per second, a pace that requires significant patience. In my brief testing, asking it questions was a bit like talking to the sloth character behind the counter at the DMV in Zootopia.
-
-It's also not, in its current form, a very intelligent LLM. The sophistication of an AI model is often measured in “parameters,” the number of values or weights it uses to determine its outputs, and Bel-0 currently uses about 8 billion compared to the hundreds of billions or even trillion parameters some frontier models implement today. In my testing, it spat out plenty of partially or fully incorrect answers—listing, for instance, restaurants all over New York City when I asked it for lunch recommendations in a particular Brooklyn neighborhood. For now, Bel-0 also can't remember the context of a conversation from one question to the next, answering only individual queries."
-277833ee8ca6,277833ee8ca6,2026-11-30 06:23 UTC,General Security News,Secureworks,Risky Business News,Other/General,Podcast,Sponsored: Using ARTEX to pentest your own infrastructure,https://risky.biz/RBNEWSSI153/,"In the end, he says it found real issues and was a worthwhile exercise","Risky Bulletin Podcast
-
-November 30, 2026
-
-Sponsored: Using ARTEX to pentest your own infrastructure
-
-Presented by
-
-Patrick Gray
-
-CEO and Publisher
-
-In this Risky Business sponsored interview Patrick Gray chats with Knocknoc CEO Adam Pointon about how he used the ARTEX hacking framework to conduct an automated penetration test of Knocknoc’s infrastructure.
-
-Worried that if he didn’t do it someone else would, Adam fired up ARTEX and gave it some instructions, then strapped himself in and watched it like a hawk to make sure it didn’t go on a spontaneous crime spree.
-
-In the end, he says it found real issues and was a worthwhile exercise!
-
-Your browser does not support the audio element.
-
-Sponsored: Using ARTEX to pentest your own infrastructure
-
-0:00 / 15:22
-
-Subscribe
-
-Brought to you by Knocknoc
-
-Knocknoc removes the attack surface of your assets."
-7c3cafc47955,7c3cafc47955,2026-11-27 13:00 UTC,General Security News,Secureworks,Cisco Newsroom,AI Security; Network Security,Article,Architecting the future: How wireless infrastructure enables human-on-the-loop AI,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/architecting-the-future-how-wireless-infrastructure-enables-human-on-the-loop-ai.html?source=rss,"This approach allows systems to operate autonomously, with humans monitoring and intervening only when necessary","With agentic AI beginning to handle more from inventory management to complex logistics, the conversation around network infrastructure is shifting. This increase in automation is causing surges in traffic that businesses are already feeling.
-
-The journey toward autonomous systems has been marked by a shift from manual oversight to ""human-in-the-loop"" models, where every action requires explicit validation. As models become sophisticated enough where we can let go of the reins, the way we interact with these systems is shifting toward a “human-on-the-loop"" approach. This approach allows systems to operate autonomously, with humans monitoring and intervening only when necessary. To ensure that when a human needs to override they can, the network must be robust enough to facilitate that interaction. If the connection is slow, the experience breaks and operations can come to a halt.
-
-The human-on-the-loop Imperative
-
-Consider a mining operation where autonomous trucks are constantly navigating complex terrain. These vehicles rely on constant communication to understand blast schedules, weather conditions, and the proximity of other workers. If the wireless environment suffers from congestion or packet loss, the agentic system may default to a safety stop, effectively shutting down the operation.
-
-In this scenario, the human operator needs to quickly know: Is this a network issue, a data issue, or a mechanical failure? If the network is down, the operator cannot access the system to interject the necessary guidance to get the trucks moving again, effectively locking them out of the loop. By not prioritizing the reliability of the wireless infrastructure, you aren’t just risking a minor inconvenience; you’re risking the operational integrity of the entire system.
-
-The new dynamics of traffic
-
-There is a common misconception that the surge in AI adoption will simply lead to a linear increase in network load.
-
-Many agentic AI systems demand continuous data freshness and low-latency feedback loops, particularly those in real-time control scenarios, making a high-performance wireless network the critical tether for these operations. When you think of a factory floor, for example, these systems are operating on a continuous loop of sensing, processing, and acting. If that loop is broken by a network hiccup, the result isn't just a slow webpage; it is a halt in production or a safety hazard.
-
-To support the adoption of AI across the network, organizations cannot lift-and-shift their legacy expectations onto this new environment. In an agentic world, success is defined by relevance and speed. Is the data fresh? Is the connection to the inference engine stable? Is the network providing high-fidelity diagnostics required to keep these agents on track? If you can’t confidently answer “yes” to all of these questions, you can’t trust the output.
-
-Blind spots in the network continue to grow
-
-So, how do we build a bridge between this autonomous future and the reality of current infrastructure? Visibility into the network continues to be a pain point, and it’s only growing with the expansion of AI.
-
-To manage these environments, we need to move beyond basic connectivity metrics. We need to understand the scope of failure, which system, layer, or component is actually broken. When an autonomous agent starts behaving in an unexpected way, the IT team needs to know immediately where the breakdown occurred.
-
-By implementing synthetic testing and continuous monitoring, we can gain the visibility required to determine what is actually happening. In the mining example, if the trucks stop, continuous monitoring can run an automated check to confirm if the wireless signal is clear. If the network is confirmed to be healthy, the human operator can quickly rule out connectivity as the culprit and focus on the actual source of the problem, such as a utility outage or a sensor error.
-
-This is the management that agentic AI requires. It is not enough to simply provide bandwidth. We must provide the signals that allow for oversight, essentially creating a safety net of data that overlays the entire environment.
-
-Building for the autonomous future
-
-If we want to successfully integrate Agentic AI, we have to treat wireless infrastructure, including Wi-Fi, cellular, and mesh networks as the vital backbone of autonomous operations.
-
-This requires prioritizing a wireless infrastructure that guarantees the reliability needed for critical human-on-the-loop interventions. By treating the wireless network as the primary indicator of network operational health, we can move from reactive troubleshooting to proactive oversight. When we have the right tools to identify fault domains in real-time, we empower our teams to manage these complex environments with confidence. Ultimately, the success of your AI is more than the intelligence of your agents; it’s the intelligence and reliability of the wireless infrastructure that supports them."
-665473a245ed,665473a245ed,2026-11-27 16:02 UTC,"Attacks, Breaches & Threat Intel",Secureworks,The Hacker News,Other/General,Article,How to Keep Your Security Picture Current When Attackers Move at AI Speed,https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html,) Attackers Are Not Working on a Quarterly Cadence,"Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is, as of that one morning, fine.
-
-This is not a failure of effort. Security teams are doing the work, often times more of it than anyone outside the team realizes. The problem is that the reporting cycle rewards the snapshot, and a snapshot is a memory, not a measurement. It tells you how things looked on the day you looked. It says very little about the weeks in between, and risk does not keep to a reporting schedule.
-
-Gathering the Picture Is the Hard Part, and It Is Getting Harder
-
-The conversation about security metrics usually jumps straight to which numbers matter. That skips the part that actually hurts. Before anyone can report a single metric, someone has to go and gather it, and today that is a genuinely painful job.
-
-The information needed to describe a security posture is scattered across dozens of systems that were never meant to talk to each other. Cloud accounts, identity providers, endpoints, code repositories, ticketing tools, each one holds a piece. Pulling those pieces together usually means logging into one console after another, exporting spreadsheets, taking screenshots, and stitching it all by hand into something presentable. It takes days. It eats the time of people who were hired to do security, not data entry. And by the time the picture is assembled, parts of it are already out of date, because the environment kept changing while the deck was being built.
-
-So the metric that lands in the review is not really a measurement of where things stand. It is a measurement of where things stood, filtered through however long it took to collect. (And filtered, quietly, toward whatever looked defensible that week.)
-
-Attackers Are Not Working on a Quarterly Cadence. With AI, They Are Faster Than Ever.
-
-Here is why the stale snapshot has gone from a weakness to a real liability. The people trying to get in have changed speed.
-
-AI has handed attackers a serious acceleration. Reconnaissance that used to take a skilled operator days now runs in minutes. Phishing that used to read as obviously fake now arrives fluent and personalized at scale. Known weaknesses get found and probed almost as fast as they appear. The attack side has automated the slow parts, and the result is adversaries who move in hours, iterate constantly, and do not pause politely between your reporting cycles.
-
-Now put the two timelines next to each other. On one side, a picture of your security that is gathered by hand, a few times a year, and is slightly stale the moment it is finished. On the other, an adversary moving at machine speed, every day, including the long quiet stretch between your last review and your next one. That gap was always uncomfortable. Against AI-accelerated attackers, it is the whole game.
-
-The Real Shift Is From Reporting to Visibility
-
-The fix is not a better slide. It is being able to see where you actually stand, continuously, without a person having to go assemble it first.
-
-That is worth saying plainly, because it is easy to confuse with detection. This is not about catching the attacker in the act. It is about never losing sight of your own environment in the first place, knowing what you have, what is covered, what changed, and where the gaps are, as a living picture rather than a quarterly photograph. Continuous visibility into the real environment, pulled straight from the systems that already hold the data, is what turns a security posture from something you reconstruct under deadline into something you can simply look at, any day, and trust.
-
-This is the problem Anecdotes was built to solve. Instead of a person logging into one console after another and rebuilding the picture by hand, it connects directly to the systems a company already runs, the cloud accounts, identity providers, code repositories, and the hundreds of other tools where the real state actually lives, and pulls the information straight from the source. The picture assembles itself and stays current, so the question stops being how many days it will take to gather and becomes simply what the data says right now. And to be clear about what that is and is not, it does not chase the attacker for you. It makes sure you are never the last to know what your own environment looks like.
-
-When the picture is always current, the work changes shape. Nobody spends the week before the review gathering. The number is just there, today's number, and the team spends its time acting on what it says instead of proving it exists.
-
-Start With One
-
-None of this requires rebuilding everything at once, and anyone who says it does is selling something. Pick one thing worth seeing clearly, coverage, say, or how long exposures stay open. Connect it to the source so it keeps itself current. Watch it for a month, and let it tell you something uncomfortable.
-
-Security is not a thing that is true on review day. It is true, or it is not, on an ordinary Tuesday, when no one is looking and last quarter's slide is gathering dust in a shared drive. And on that Tuesday, the attackers are not waiting. The teams that stay ahead are not the ones with the best-looking dashboards. They are the ones who can see where they stand at any moment, without having to go dig for it first."
-75f64dd30586,75f64dd30586,2026-11-27 11:34 UTC,"Attacks, Breaches & Threat Intel",Secureworks,The Hacker News,AI Security; Vulnerability Management,Article,Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators,https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html,"Their recommendations overlap: Install critical security updates on internet-facing systems within 24 hours of release (Switzerland), and patch flaws already being exploited...","Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.
-
-Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is behind the attacks.
-
-Florian Schütz, who directs Switzerland's National Cyber Security Centre, gave the figures in an interview with public broadcaster SRF.
-
-All five cases were reported in recent days. Small and medium-sized companies were among the organizations hit, and they came forward voluntarily.
-
-The agency's first notice, a security advisory published on Tuesday, said the agents had compromised the victims' IT systems in every case known at that point. Neither the notice nor yesterday's broadcast interview explains why the count changed.
-
-""These cases represent a shift in the cyber threat landscape,"" the advisory said.
-
-The targeted operators are in at least two sectors. Electricity, drinking water, and telecommunications suppliers are examples of what Switzerland counts as critical infrastructure, according to a news agency report on the interview.
-
-The attacks involve what the Swiss agency calls agentic offensive frameworks, AI agents that find security weaknesses and carry out attacks on their own. Its advisory named ARTEX and CyberStrikeAI as examples of agents reachable over the internet, not as the tools used in the five cases.
-
-The agents are often used to scan for known, unpatched weaknesses and can run many attacks in parallel, the agency says. When defenses respond, the agents switch methods, leaving companies significantly less time to detect an intrusion and respond.
-
-The number of AI attack tools freely reachable online has nearly doubled since October, according to the agency. The figure counts available tools, not attacks or victims.
-
-Raphael Reischuk, co-founder of Switzerland's National Test Institute for Cybersecurity, expects a larger wave of attacks and says companies underestimate the risk.
-
-Italy's national computer security incident response team, CSIRT Italia, described mass compromise campaigns in an official bulletin this week. In the cases it observed firsthand, AI-directed autonomous agents broke into a large number of systems within a few hours.
-
-The agents adapt their actions within seconds, run in parallel without human input, and chain vulnerabilities, misconfigurations, and compromised credentials together, the bulletin says. It names ARTEX, CyberStrikeAI, PentAGI, and DeepSeek Harness, an open-source agent whose Red Team Mode uses a built-in prompt to get past the underlying model's safety limits.
-
-Each action on its own looks like normal user or API traffic. Detection depends on context: where requests come from, how often they arrive, how much data moves, and the order in which things happen.
-
-Britain's National Cyber Security Centre reported the same pattern in agency guidance this week. ""Since September 2026, the NCSC has seen a marked rise in AI-assisted cyber attacks,"" it said.
-
-Some incidents caused downtime on internet-facing services, and others gave attackers a foothold for further agent-driven activity. The weaknesses are old ones: credentials committed to code repositories, misconfigured infrastructure-as-code, default or missing authentication, and weaknesses in APIs.
-
-What has changed is the speed, persistence, and low cost of the attacks, the British agency says. The frameworks are also noisy, which makes them easier to detect.
-
-The European Commission has already been hit. Attackers using ARTEX broke into its human resources, medical reimbursement, and translation systems, the Commission has confirmed, in an earlier intrusion first detected on October 22.
-
-What Defenders Should Do
-
-The strongest common advice from the three agencies is to shrink the time attackers have. Their recommendations overlap:
-
-Install critical security updates on internet-facing systems within 24 hours of release (Switzerland), and patch flaws already being exploited first (Italy).
-
-Disconnect or isolate internet-facing systems that cannot be patched quickly (Italy).
-
-Reduce what is reachable from the internet, using geo-blocking, allow lists, and authentication in front of services (Switzerland, UK).
-
-Require MFA or passkeys on everything reachable from the internet, and grant the lowest privileges that work (Switzerland).
-
-Watch for unusual behavior and data volumes (Switzerland), and correlate logs: agent activity shows up as bursts of requests and high error rates (UK).
-
-Put bot challenges on high-value endpoints, and use decoys such as honeytokens to catch and slow agents (UK).
-
-Load Italy's published indicator feeds into monitoring tools, noting that the indicators change quickly and are valid only for their stated timeframes (Italy)."
-f2e97951a8d5,f2e97951a8d5,2026-11-25 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Dark Reading,N/A,Article,"Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing,,
-a96e6f9c5709,a96e6f9c5709,2026-11-25 00:00 UTC,General Security News,Secureworks,CrowdStrike Blog,AI Security; Endpoint Security,Article,Securing Employees’ AI Use Requires a Unified Architecture,https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/,"Detections bring together AI-specific threats, such as prompt injection and malicious skills, with suspicious agent behavior and Falcon endpoint detections","Enforce Security Policies Across AI Activity
-
-Visibility is only the starting point. Falcon Guardian enables security teams to enforce policies across supported AI interactions and agent activity, with controls tailored to where AI operates.
-
-For supported browser-based AI interactions, policies can report, block, or transform content to help govern AI use and protect sensitive information. Agent-level hooks extend policy enforcement into supported AI agents, enabling security teams to inspect interactions and block potentially dangerous actions before execution.
-
-At the operating system level, the Falcon sensor provides independent runtime protection, detecting and blocking supported malicious behavior even when an agent's initial action was permitted.
-
-Together, these complementary controls help organizations govern AI use and protect against threats across the interaction and execution layers.
-
-Understand Agent Behavior from Prompt to Impact
-
-When an AI agent takes action, individual prompts, tool calls, and endpoint events tell only part of the story. A process accessing a sensitive file may appear routine on its own, but the instructions and agent activity that led to it can reveal a security threat. Security teams need to connect these events to understand what happened, why it happened, and what was affected.
-
-Falcon Guardian, powered by CrowdStrike Agent Graph, connects agents, sessions, models, tools, skills, MCP servers, processes, files, and related security events into a unified investigative context.
-
-The Falcon Guardian session graph reveals the causal sequence within an individual agent session, tracing instructions and tool calls through downstream execution. The Footprint View extends this understanding across related agents, users, tools, and resources to help analysts assess the scope and potential blast radius of a threat. Instead of investigating disconnected signals, security teams can trace suspicious agent behavior to its origin, understand its consequences, and determine where to respond.
-
-Discover AI Activity and Detect Threats
-
-Falcon Guardian brings AI security into the Falcon console to help security teams maintain visibility into AI adoption, monitor activity, and identify threats across their endpoints.
-
-Agent Inventory reveals known and shadow AI agents, including active and dormant installations. Prompt Activity provides visibility into supported AI interactions, including the applications and models employees use. Detections bring together AI-specific threats, such as prompt injection and malicious skills, with suspicious agent behavior and Falcon endpoint detections. This helps security teams identify threats both within AI interactions and when agent activity translates into malicious system execution.
-
-Together, these capabilities help security teams move beyond isolated AI activity logs to discover unmanaged AI, identify emerging risks, and prioritize threats that require attention.
-
-One Architecture for Securing AI on the Endpoint
-
-By connecting AI interactions, communications, and endpoint execution, Falcon Guardian gives security teams a more complete understanding of how AI operates and where risks emerge. With unified visibility, protection, and response across supported AI activity, organizations can govern employee use of AI, investigate threats from prompt to impact, and accelerate AI adoption with confidence.
-
-Watch how Falcon Guardian brings together complementary visibility and security controls across AI interactions, network communications, and endpoint execution. See how CrowdStrike Agent Graph connects that activity to help security teams understand what agents actually do, investigate threats, and take action.
-
-See the architecture in action:
-
-Additional Resources
-
-Learn more about Falcon Guardian and CrowdStrike's approach to securing AI across the enterprise.
-
-Watch the CrowdStrike Agent Graph demo."
-8ae400c14df3,8ae400c14df3,2026-11-24 16:00 UTC,General Security News,Secureworks,GitHub Security Blog,Code Security,Article,These are the gifts developers will actually want,https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/,The post These are the gifts developers will actually want appeared first on The GitHub Blog,"Some people tell you exactly what they want for the holidays, but some people just don’t. The gifts, the decor, the food, for all of it, you have to guess at what they might like. You trawl thousands of gift guide lists titled “the definitive gift guide for 2026,” but none of the guides are quite right for that special person. That is, until this one came along.
-
-As long as that person in your life is a developer.
-
-We won’t say it’s the definitive guide for the developer in your life (or for yourself, we won’t judge), but we have brought together a few of our favorite pieces from the GitHub Shop for you to pick from.
-
-Shop the gift guides
-
-Get building
-
-At GitHub Universe this year we brought our brand new GitHub x Omnitype Bauer Lite Keyboard Kit to the Makerspace for our attendees to build. To say it was popular is an understatement. If you like building keyboards, you’ll want the details. Each GitHub-exclusive Bauer Lite kit arrives in a randomly selected color combination and includes a hot-swap PCB with RGB underglow, Omnitype Hawk linear switches, dye-sublimated PBT keycaps, and the essential hardware and tools for a hands-on custom build. And if you’re new to building keyboards then you can follow along with our step-by-step guide.
-
-If you like building of a different variety, perhaps our new GitHub jigsaw puzzle will be calling you. Grab yourself a hot beverage, settle in, and start building. Speaking of which…
-
-Busy builders gift guide
-
-Get cozy
-
-If the preference is to work on the sofa in ultimate comfort, then this is the gift guide for you. Drape a cozy blanket over you, put on some warm socks, and while your agent is busy at work you can slip on the sleep mask and have a little mid-afternoon nap.
-
-Cozy coders gift guide
-
-Get decorating
-
-If the desk of you or your loved one is looking a bit dull, brighten it up with a colorful desk mat, selection of mugs and tumblers, and two buddies to help with all your coding decisions. The Copilot Amazeball sits on your desk until you have a burning question. Should you ship on a Friday? Give the Amazeball a shake, turn it over, and get your answer. Your other tiny teammate, the Mona Octobobble, will simply nod along to all your best ideas. Of which, we’re certain, there are many.
-
-Desk decorators gift guide
-
-Get traveling
-
-If your January resolution is to become a digital nomad then there are gifts here for you, too, especially if you have all the ideas but no gear. From tech organizers to work totes to awesome skateboards, we’ll get you where you need to go in style.
-
-Well-traveled devs gift guide
-
-Super fans unite
-
-Super fans, check out some of our most popular items from the shop, like our classic invertocat hoodie. Plus get your hands on the matching version for your drink.
-
-Cold outside? Then dress up your outfit with our Mona Varsity jacket. Too warm for that? Then you’ll love our Cabana shirt and shorts co-ord.
-
-GitHub super fans gift guide
-
-Something for the next generation
-
-Whether it’s for a brand-new baby or the tweenager just getting into coding, we have something for all ages. Start them off with the Invertocat onesie and move on into the matching Mona bestie bottle and Mona plush.
-
-Next-gen devs gift guide
-
-Shipping fees? 404 Not Found.
-
-We have a special Black Friday deal for you: Use code FREESHIPBLOG26 for free standard shipping through December 1, 2026 and ensure your gifts arrive by December 22 by checking out our holiday shipping deadlines. Happy shopping!
-
-The post These are the gifts developers will actually want appeared first on The GitHub Blog."
-13fb78ab3d83,13fb78ab3d83,2026-11-24 12:12 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Google News: Deloitte,N/A,Article,Report: Deloitte finds manufacturing expanded in 2026 despite supply chain uncertainties,https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmI0b3QxYjZlMGtXRWRQTGdHR1lLT29FNkE5UHNzRVVWbTMydVhyaDdjSXdXMllLaTI4VG1rRGJqWVpjNm9kalhHdVpzWlVpbHcxTUNlZFY2NnF0aXRnc0pWQ2NWOWFaY2lpNVhvTmxPNWlocEJsVHJZamxWV2N4RGpwS3NoaWJJUjBfTTFuTUFKaEpyaFgwbXQ3eDlBT3pFb0hfel90aVBMOGhOLXgxM1hsdzZOd2Y0bUxGNFN2WmpBREZLbHFZbW5FOWdDalZZcTV5ejdQT2VSbDVZenc?oc=5,,
-11bc64be0f9a,11bc64be0f9a,2026-11-24 12:06 UTC,General Security News,Secureworks,Schneier on Security,Other/General,Article,We Get the Infrastructure We Pay For,https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html,This essay originally appeared as part of a round table in The Free Press entitled “Is America’s Infrastructure Under Attack,"This essay originally appeared as part of a round table in The Free Press entitled “Is America’s Infrastructure Under Attack?”
-
-Microsoft, the FAA, banks, United Airlines, the NSA—it’s been a really bad week in cyberspace. But, amazing as it might seem, these are not related. As far as we know, they’re not the result of cyberattacks. They’re not even related to AI. (Well, that’s mostly true. The NSA will probably never tell us what went wrong.) It’s really just a series of unfortunate coincidences.
-
-Our computerized infrastructure is vulnerable and fragile. Much of it is old, and has been incrementally patched and upgraded. A surprising amount of it is maintained by hobbyists, without any recompense. And more and more of it is centralized: the same systems affecting many different aspects of our lives and society. In many cases, it just barely works. And when it fails, it tends to fail badly.
-
-There are a lot of technological reasons why this is true, but they are all downstream of the economic ones. The technologies we rely on are built and maintained within our economic system—and that’s where the core problem lies.
-
-Security, safety, resilience, redundancy, recoverability—these are all essential parts of reliable technology, but they are all costs.
-
-More importantly, they are inefficient: costs that feel wasteful until something bad happens. Modern shareholder capitalism, and private equity in particular, squeeze all inefficiencies out of a company in pursuit of near-term profits. Competition, with multiple companies competing to do the same thing, is another inefficiency. Monopolization removes that in pursuit of near-term profits.
-
-The result is brittle systems, single points of failure. They’re more susceptible to cyberattack—both human and AI-fueled—and more susceptible to random mistakes. The more we allow unregulated capitalism to privatize gains while socializing risks, the more we should expect these sorts of failures.
-
-Fixing this is technical, but it’s political first. It requires changing incentives, and that involves regulation and control. “What to do” is easy; finding the political will to stand up to moneyed interests and do it is hard."
-4b986fc85f25,4b986fc85f25,2026-11-24 08:00 UTC,General Security News,Secureworks,Google News: Deloitte,AI Security,Article,"Shadow AI at work, what it is and what actually works",https://news.google.com/rss/articles/CBMiiAFBVV95cUxObmc5UU1JSXBBMHlldXN2UjdYRlNEMl9yWnZTRU5YeUJNY2psXzR0bk9wT2MtdTBXRnhwTXZ0MEF5bVN0ejkwQWJtR1o0MTN6SnFoRjc2MHJJZGtHRnhndzNCSzBlcE1ydWNkSUNuMTVvMWhhR2hldXRibmVCM3pPdnhKMkwyQTBv?oc=5,,
-d60bd6a8e339,d3c48acb5ca0,2026-11-23 14:00 UTC,General Security News,Secureworks,Huntress Blog,Endpoint Security,Article,"A Buffet of ClickFix: Lures, Infrastructure & Payloads",https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure,"Our first audience poll found that 40% of respondents had not seen ClickFix in the wild, while the remaining 60% had run into it as a user, in a SOC investigation, or both","Amazon, ChatGPT, Google Docs…we've seen them all being impersonated in ClickFix campaigns. Also known as ""paste and run"" or ""fake CAPTCHA,"" ClickFix lures trick users into copy/pasting a command in their terminal under the guise of a technical ""fix"" or software download. Just one malicious command pasted into a Run box can open the door to infostealers, remote access tools, ransomware, or other malicious software.
-
-On the latest episode of Tradecraft Tuesday, Staff Technical Community Engagement Writer Ben Nahorney, Staff Detection Engineering & Threat Hunting Analyst Tyler Bohlmann, and Security Operations Analyst Sarah Reddish walked through some of the more convincing ClickFix lures Huntress has seen lately, the variety in final payloads, and a peek under the hood of the infrastructure attackers use to host fake verification pages.
-
-Watch the full video below, and keep reading for clips and other highlights.
-
-ClickFix at a glance
-
-Ben kicked things off by defining ClickFix and breaking down the differences between its variants: FileFix, TerminalFix, and DownloadFix.
-
-ClickFix has been around for a while, so why are we talking about it now? We're seeing more and more ClickFix, with increasingly convincing lures, sophisticated tradecraft, and a variety of final payloads.
-
-Our first audience poll found that 40% of respondents had not seen ClickFix in the wild, while the remaining 60% had run into it as a user, in a SOC investigation, or both.
-
-Later in the episode, we asked the audience what kind of malware they had seen as the final payload in ClickFix-related incidents: remote access trojans or rogue remote access tools was the most common response (43%), followed by infostealers (33%).
-
-What happens after you click Verify?
-
-The pasted commands from a ClickFix lure vary from a one-line malware download to the starting gun for a complex attack chain with layers of obfuscation, C2 communications, living off the land, and multiple malicious payloads.
-
-Clip 2
-
-The infrastructure
-
-Tyler takes over for a look at some of the plumbing that goes into standing up a ClickFix campaign. ClickFix operators evolve their tradecraft as defenders stand up new detection logic and prevention controls. By renting a commercial kit, such as ErrTraffic, attackers can rotate out hosted domains across thousands of compromised websites using blockchain communications. These ""smart contracts"" make it relatively cheap and easy to swap out lure art, branding, and shortcuts from the same infrastructure.
-
-Tyler highlights a single compromised WordPress site that carried five separate malicious injections from different attacker families, several disguised as legitimate script tags, showing it's been hit by multiple unrelated operators. Instead of hardcoding a malicious domain, the injected script reads a pointer from a Polygon smart contract to find its current front domain, so the attacker redirects every victim page by editing one on-chain value rather than touching any site.
-
-ClickFix in the wild
-
-Next, Sarah walks through a recent incident our SOC investigated that began with a Google search for ""Amazon business"" and ended with a remote access trojan (RAT) and an infostealer on the victim's environment. We refer to these payloads as ""finger-licking malware,"" due to their use of the obscure built-in Windows finger utility to communicate with a variety of BBQ-themed domain names.
-
-Sarah breaks down all three stages of this complex attack chain, including C2 communications, malicious JavaScript, and multiple layers of obfuscation.
-
-Beyond the clipboard
-
-Ben returns to highlight more of the variations in ClickFix tradecraft that have popped up in recent Huntress SOC investigations, including attack chains that establish persistence, support lateral movement, and enable reconnaissance and credential theft.
-
-Featured examples include DLL sideloading, stenographic malware delivery, a node.js RAT dressed up as an remote monitoring and management (RMM) tool, and a command that retrieves a malicious script from the victim's browser cache.
-
-How to fix ClickFix
-
-Each of our panelists emphasized user training to ""stop the paste:""
-
-Never paste commands into a Run dialog box, a terminal, PowerShell, or anything else at a web page's request.
-
-A legitimate CAPTCHA or other verification will never ask you to do so.
-
-From the defenders' standpoint, we recommend leveraging application control tools or allowlisting for untrusted executables and limiting the access to local administrator privileges. Consider limiting who can access the Run dialog box or a command prompt.
-
-Detection efforts should focus on the sequence of activity rather than relying solely on hashes, domains, or other static indicators. These can easily be swapped out by a threat actor.
-
-Common post-paste behavior includes:
-
-A browser or user-launched process spawning cmd.exe, PowerShell, or Windows Terminal
-
-Encoded PowerShell commands
-
-Execution-policy bypasses
-
-Archives or executables appearing in user-writable locations
-
-New scheduled tasks, new Run keys, or unexpected SSH connections
-
-Like what you just read? Join us every month for Tradecraft Tuesday—our live webinar where we expose hacker techniques and talk nerdy with live demos. Snag your spot now!"
-4fa8547f7f9a,4fa8547f7f9a,2026-11-23 12:00 UTC,General Security News,Secureworks,Cisco Newsroom,Other/General,Article,Ramaphosa visits Cisco campus to explore digital infrastructure and cybersecurity opportunities,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/ramaphosa-visits-cisco-campus-to-explore-digital-infrastructure-and-cybersecurity-opportunities.html?source=rss,"South Africa's engagement with the company forms part of broader efforts to strengthen the country's technological capabilities and build an inclusive, competitive digital...","By: Nana Appiah Acquaye
-
-South African President Cyril Ramaphosa has visited the Cisco campus in Silicon Valley, California, as part of efforts to explore opportunities for strengthening the country's digital infrastructure, modernising government services and accelerating digital transformation.
-
-The President was hosted by Chuck Robbins, Chairman and Chief Executive Officer of Cisco, and Francine Katsoudas, Executive Vice President and Chief People, Policy and Purpose Officer.
-
-The engagement formed part of Ramaphosa's working visit to Silicon Valley, where he is meeting global technology leaders to learn from their experiences and explore solutions that could support South Africa's digital development priorities.
-
-Discussions and engagements during the visit are aimed at identifying opportunities to enhance cybersecurity, strengthen digital infrastructure and improve the delivery of government services through technology.
-
-The visit also seeks to identify potential areas for investment, skills development and knowledge exchange to support the growth of South Africa's digital economy.
-
-Cisco is a global technology company specialising in networking, cybersecurity, cloud computing and digital communications.
-
-South Africa's engagement with the company forms part of broader efforts to strengthen the country's technological capabilities and build an inclusive, competitive digital economy through collaboration with global technology companies."
-034c10f4c5ee,034c10f4c5ee,2026-11-20 13:00 UTC,General Security News,Secureworks,Cisco Newsroom,Network Security,Article,How one historic music venue modernized its network infrastructure,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/how-one-historic-music-venue-modernized-its-network-infrastructure.html?source=rss,"The concert hub, which also served as “America’s first movie theater built for sound,” opened its doors in 1928 and hosted artists like Duke Ellington and Ella Fitzgerald","The Brooklyn Paramount is no ordinary music venue—and neither is the network infrastructure supporting it.
-
-The concert hub, which also served as “America’s first movie theater built for sound,” opened its doors in 1928 and hosted artists like Duke Ellington and Ella Fitzgerald. After a 34-year-stint, it was converted into a sports venue and gym, only to be revived as a home for live music in 2024.
-
-Pics or it didn’t happen. A new generation of concertgoers demands wireless access, which makes reliable wi-fi a necessity. During a Nov. 11 media event hosted at the historic theater, Jon Glickstein, SVP of enterprise partnerships at Live Nation Entertainment (the Brooklyn Paramount is a Live Nation-owned venue), told the audience that technology serves as the foundation of the fan experience: It helps enable ticket scanning, merchandise and concession purchases, and fans taking (and sending) photos and video during a show.
-
-“The needs of our organization to meet the needs of the fans where they’re at and…to make it a seamless and more enjoyable experience has only placed greater reliance and importance on technology,” Glickstein said.
-
-In an interview, Glickstein told IT Brew that Cisco has been a “go-to partner for network infrastructure for venues,” making it the obvious choice for enabling connectivity in the Brooklyn Paramount. Cisco has been an official technology partner of Live Nation since 2016, supporting both indoor and outdoor music events: “A partner like Cisco knows what we need in each of those environments and creates a technology to match that.”
-
-If these walls could talk. The Brooklyn Paramount has some years under its belt, a key differentiating factor from other venues Cisco has supported, according to Cisco Wireless Distinguished Engineer Matt Swartz.
-
-“They have to do weird things, like they have to X-ray the wall to make sure that they’re not going to hit something,” Swartz said. “It’s a little more labor-intensive and complicated.”
-
-The location of cables is also critical because they need to run back to a central wiring closet, said Rob Neumann, director of global sponsorship marketing and technology at Cisco.
-
-“Everything has to flow through, and unless you know exactly that route or the conduit that flows through the walls, it’s extremely challenging in older buildings,” he said.
-
-Tarek N. Saadawi, professor at the City College of New York, added that the walls of older buildings can interfere with connectivity: “The type of material, the type of stone, the type of metal used can prevent easily the electromagnetic waves, which is the signal of the wi-fi signal, to penetrate that easily.”
-
-Aesthetically pleasing. Preserving the Brooklyn Paramount’s distinct look and architecture was another important consideration for a technology partner to take into account, said Glickstein. The historic concert hub is best known for its elegant baroque flair.
-
-“You walk in that main floor and you look up on the ceiling. It’s something special,” Glickstein said. “It’s something unique, and so we need a partner that approaches technology implementation in a way that…helps us maintain the unique character of those venues.”
-
-For Cisco, that meant tapping a third-party vendor to make custom-colored covers for access points that could blend seamlessly throughout the venue.
-
-“In the theater section, once the lights go down, you can’t see the access points at all,” Swartz said, adding that Cisco was also intentional about these access points’ placement.
-
-“You’re like, ‘Okay, can I put it there? No. All right. What about there?’” Swartz said. “You can work through it and you can use a different antenna or a directional versus a non-directional. We have so many different options, but you just have to think about what you have to work with, and then design it to work within those constraints.”
-
-But wait, there’s more! A frictionless network experience for attendees was also a priority for the venue, which can house about 2,700 guests at a time. For this reason, OpenRoaming, which allows users to automatically connect to a wi-fi network without needing to enter in log-in credentials, is enabled.
-
-“What we want is for you to not notice that everything just works,” Swartz said. “That’s the key.”
-
-Ben White, director at UK-based managed wi-fi company AirGen, told IT Brew that OpenRoaming can not only be a convenient option for venue attendees, but a more secure one compared to traditional public wi-fi.
-
-“It enforces a certain level of encryption, WPA2 or WPA3, so enterprise-level encryption, which is a bonus,” White said. “It forces venues to use that level.”
-
-While White hasn’t necessarily seen other venues and stadiums enable OpenRoaming as yet, he believes adoption of the framework will continue: “It’s going to take a while to fully adopt, but it is the way forward.”
-
-Encore! Glickstein told IT Brew a stable connection within the Brooklyn Paramount has been impactful, helping to provide a good experience for both concert goers and staffers alike.
-
-“When a fan is coming through the door, they’re scanning the ticket or they’re going to the merch line or concessions line and tapping their phone to pay. That all just works,” Glickstein said. “When our venue operations teams come to the door to have to do their job on a day-to-day basis, the connectivity works. The observability works. It’s just there and it works.”"
-4ac5f63540a0,f653dee337ce,2026-11-19 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"November 19, 2026",https://docs.taegis.secureworks.com/release/notes/#3929-november-19-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
+4ac5f63540a0,f653dee337ce,2026-12-03 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"December 3, 2026",https://docs.taegis.secureworks.com/release/notes/#3930-december-3-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
 
 3.9.27 (November 5, 2026)🔗
 
@@ -1211,6 +745,472 @@ Detection Flow Widget: The Tenant and Tenant ID columns in the expanded view of 
 Features
 
 Sophos Endpoint Agent: Sophos Agent for macOS is now available for all XDR tenants. For more information, see So [truncated for CSV - full text is in the JSON export]"
+378e098eb565,378e098eb565,2026-12-02 12:00 UTC,Vulnerabilities & Patching,Secureworks,CISA Advisories,Other/General,Article,Defense Critical Infrastructure Community Coordination Guide,https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide,"Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated...","Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.
+
+This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It outlines a practical, five-step framework that can help clarify shared dependencies and strengthen resilience:
+
+Identify key stakeholders across defense, federal, state, local and private sector organizations;
+
+Map mission dependencies and identify interdependencies and potential single points of failure;
+
+Establish durable relationships and information-sharing forums before a crisis occurs;
+
+Build resilience plans that document roles, escalation processes, fallback procedures and recovery priorities;
+
+Exercise and validate plans through tabletop, functional and full-scale exercises.
+
+The guide supports an all-hazards approach to preparedness and emphasizes the importance of communication, mutual-aid agreements, coordinated planning and recurring exercises to help prepare for and recover from disruptions."
+d87a8accfe03,d87a8accfe03,2026-12-01 21:31 UTC,General Security News,Secureworks,Google News: Trellix,N/A,Article,Manufacturing Faces Highest Industrial Threat Detections,https://news.google.com/rss/articles/CBMizwFBVV95cUxPVk8wbE00d0JFWUJyWG9MTFRLLVJBa1lnVm5WVl9pdzN0RHNqbTI0WUxBUkNQcjI1RW1RWFpKeldNanpQMjJEcExuamhydGtUVE16TGFDdGthbHp5RXVmWWllaW1Ic0V0SnFTdklpZ1BtWkFuektrZnVTS3Y0UE91TWZYd1F3dFo3UnJGQXZESzgxQWNKLXFGdWRuZklPTkl1QVZydnVMUjNWcmFNODBMVm5nY1lwd3lvV3hteUpnMFljaUl4eUNMbFFxck9NR1k?oc=5,,
+2b981edc1816,2b981edc1816,2026-12-01 20:15 UTC,"Policy, Legal & Compliance",Secureworks,The Register Security,AI Security; Identity Security Posture Management; Threat Intelligence; Vulnerability Management,Article,"CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752,This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at...,"Crims with AI tools up their sleeves are able to add speed and scale to their attacks, according to a warning from the US Cybersecurity and Infrastructure Security Agency (CISA). And these attacks have been taking place against US assets. The security alert comes as both Canada’s and the UK’s governments disclosed cyberattacks involving suspected use of AI tools. America’s lead cyber-defense agency on Monday said that as of November, it had “observed and responded to numerous incidents” involving attackers using agentic offensive security frameworks to automate different stages of attacks targeting federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations. “CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns,” the federal agency said. CISA declined to share additional information about the cyberattacks, including how it responded to the incidents and who was responsible for them. While these AI tools don’t change the attackers’ techniques or the vulnerabilities they target, they do allow them to “operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued,” the security alert continued. It urged organizations to “immediately” take measures to reduce their exposure, including limiting internet-facing assets, applying software updates promptly and prioritizing the highest-risk vulnerabilities, using phishing-resistant multi-factor authentication (MFA), segmenting networks, and applying least-privilege permissions to accounts, roles, and the systems they can access. Agentic AI tools everywhere, all at once CISA’s latest alert follows multiple reports of AI-assisted intrusions over the past month, and in mid-November, the FBI said it had seen some attacks using ARTEX, an open source penetration-testing tool, sometimes reaching privileged access in under three hours. Around the same time, Amazon Threat Intelligence said its honeypot sensors detected two ARTEX campaigns between October 3 and November 5: one that allowed thieves to steal AI credentials at “industrial scale” to gain free access to models, and a second that generated deepfake videos to trick live selfie checks. In a separate November blog post, Amazon CISO CJ Moses said suspected Chinese spies used Cairn, another open source pentesting framework, to autonomously find a zero-day bug and break into university networks, carrying out multi-stage intrusions with no human assistance. This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at least 105 attacks, and managing to compromise, ""to varying degrees,"" at least 27 companies. Just last week, Microsoft said Chinese and North Korean state-sponsored hacking crews are among the groups using ARTEX in campaigns targeting cloud environments, financial institutions, and software supply chains, including ConnectWise Cloud Backup. Redmond listed Salt Typhoon - the Chinese group responsible for attacks on telcos AT&T and Verizon, US government systems, and the UK prime minister's aides - as one of several crews using the AI framework to streamline their intrusions. Over the weekend, the College Board, which runs the SAT and Advanced Placement exams, said miscreants likely used “sophisticated AI tools” to access systems used for account creation and financial aid applications, gaining unauthorized access to some users’ basic account information. The key thing for defenders to keep in mind is that these AI frameworks don’t change what attackers do - they simply speed up and scale the campaigns, according to Roman Sannikov, global research coordinator at iCounter, a cyber-risk intelligence firm. “With ARTEX, someone with limited skills can scan, exploit, steal credentials, and move through a network across multiple targets at the same time,” Sannikov said in an email to The Register. “It also lets attackers go after more organizations and not only focus on the big-game targets.” In addition to following CISA’s advice and limiting access to their own systems, organizations should also look beyond their own networks, he added. “Ask your key vendors whether they've seen ARTEX activity, how quickly they'd tell you, and which of your credentials or integrations they hold. Understanding this is critical,” Sannikov said. “Then agree in advance on how you'll communicate during an incident, set up out-of-band channels so you aren't relying on email or chat that may already be compromised,” he added. “Attackers don't need better techniques anymore. AI gives them more hands, and defenders need intelligence on that activity before it reaches their door - not after."" ®"
+d38ec51ad818,4b21be338921,2026-12-01 14:00 UTC,General Security News,Secureworks,Google News: Deloitte,N/A,Article,"CBTS Advances to No. 11 on the 2026 Deloitte Cincinnati 100, Powered by Demand for AI-Ready Infrastructure and Cybersecurity Innovation",https://news.google.com/rss/articles/CBMimwJBVV95cUxQNnl6ZWhpWFBDQzZZNGg3ck9vMmdITmtXNUMySkt6SzFiTFFNY2JLaVhOOUNpQkQ0TGJBc3JFMHFEZkJtLW1tVU5kVnpHYTRLY1l4MUFEQXNpMWVXNXBwUm9ISkxtTmlYMDl2cFVKdnllMFlQYUxVZmVEZEItcTdxX1lzdVNZeE1NQ0xoZlRfbzExQjA0Zi1JSDBpU0FRUFRpeU1wVnk5cW1iYXVvTHhOb2FucGFZeDNsQ2F4cDloVnJUV3FTOWU5dU11X2N5enJ1aE96VkhIeFRmeG5mX01LZHB6cmJTNnpvTnJBM0NDRjluZV9WWEJiR2ZVcjdLSEtLd01nbC1UQzZ6Q2FLWl9FRk94c0VQYUYweVNr?oc=5,,
+89e442dffc75,89e442dffc75,2026-12-01 10:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,CSO Online,Data Security Posture Management,Article,What does a cyber breach actually cost? Here’s what 454 public companies show,https://www.csoonline.com/article/4254567/what-does-a-cyber-breach-actually-cost-heres-what-454-public-companies-show.html,"While it’s critical for organizations to manage cyber risk from a technical perspective, the scale and pervasive nature of cyber-crime have elevated the responsibility for cyber...","While it’s critical for organizations to manage cyber risk from a technical perspective, the scale and pervasive nature of cyber-crime have elevated the responsibility for cyber risk to boardroom decision makers. As such, examining the business impacts of cyber breaches is necessary for board members to fully appreciate the potential impact and the need to create cyber-resilient organizations.
+
+Measuring the technical impact of a cyber breach can be relatively straightforward, but how should we measure the business impact in a way that will be relevant to the board and other senior decision makers? One approach would be to create a market-based measure of breach impact and recovery, together providing a measure of market-based cyber resilience.
+
+Shareholders go to great lengths to assess risk from many perspectives, with their assessments being reflected in the price they are willing to pay for such risk. Based on the efficient markets hypothesis, such assessments are reflected immediately in equity markets after significant events (such as a cyber breach announcement). Leveraging the collective assessment of shareholder risk then would seem to be a reasonable approach to measuring the business impact of cyber breach events.
+
+This idea is not new; there have been many studies in recent years that have examined market reaction to cyber security events. In fact, Ali et al. (2021) conducted a comprehensive literature review of 58 papers on such studies, 76% of which showed statistically significant stock market impact from cyber events. A year later, Ebrahimi & Eshghi (2022) conducted a meta-analysis of 63 studies effectively aggregating data from over 20 thousand cyber breach announcements. The meta-analysis found a statistically significant relationship between breach announcements and impact on stock performance.
+
+As part of my dissertation research on governance impacts of cyber resilience, I have been studying the market impact of cyber breach events on 454 publicly traded firms between 2015 and 2025. Some of the early analysis of this research shows the impact of shareholder reaction to cyber breach announcements, resulting in impacts on market performance. It’s important to understand that the impact being measured is not simply the drop in stock price or market capitalization. The impact is a measure of the firm’s abnormal returns, which makes efforts to eliminate expected returns due to previous performance and market trends, leaving only firm-specific unexpected returns (from cyber breach events, for example). This topic deserves a much deeper dive but is beyond the scope of this article.
+
+What 454 firms reveal about breach announcements
+
+Of the 454 firms analyzed, 74% showed a negative impact on market performance during the days surrounding a breach announcement. This is not to say that the remaining firms had no impact, but the impact was not able to be identified with the financial models employed in the research.
+
+Rob Rashotte
+
+The mean drop in abnormal market returns was 2.54%, or $723 million of market value. Depending on the size of the firm, this could represent a significant material impact. One of the main hypotheses of the dissertation research is that truly cyber-resilient firms will recover this value much quicker than less resilient firms.
+
+Size and sector: Who gets hit hardest
+
+Exploring firm size more closely, results show that from a percentage perspective, larger firms are less impacted by a breach announcement than smaller firms. While firms smaller than $1 billion suffered performance drops of 4.57% on average, firms between $1 billion and $100 billion suffered 2.67%. The largest firms (> $100 billion) suffered performance drops of only 1.53%.
+
+Rob Rashotte
+
+This trend is not necessarily intuitive, as one might think that larger firms would be a more attractive target for threat actors and would therefore result in a much bigger impact. While the actual cause remains to be seen in later stages of the research, it is plausible that larger firms have more mature resilience strategies, larger security teams and larger cyber security budgets. As such, shareholders may have more confidence in such firms, which is reflected in the reduced market impact.
+
+Of course, because of the size of the firms, when looking at dollar impact on market value, the trend is in the opposite direction. So, while the largest firms have the smallest percentage of market performance impact, their dollar impact on market value is the highest.
+
+Rob Rashotte
+
+All firms in this study are S&P 500 or S&P 400 constituents and as such can clearly be separated into designated industry sectors. The charts below show the impacts across these sectors.
+
+Rob Rashotte
+
+It can be seen clearly that firms within the Information Technology sector are the most sensitive to market impacts from breach disclosures. While the average drop in market performance was 2.54% across all firms, Information Technology firms experienced 1.6X the average. And from a market value perspective, the drop is nearly double the average at $1.42B versus $723M.
+
+Toward a market-based measure of cyber resilience
+
+While these initial research results raise many interesting questions about market impacts from cyber breach announcements, answers to those questions require much more research, which will evolve over the coming months. In an upcoming article I will start to explore the market recovery trends of these firms. Combining the market impact analysis shown here with the forthcoming recovery trend analysis could provide a foundation for a market-based measure of cyber resilience and a model to help executives and boards fully appreciate the organizational impacts of cyber breaches and the need to build cyber-resilient organizations."
+58e398fd3c20,58e398fd3c20,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Recorded Future,AI Security; Threat Intelligence; Attack Surface Discovery,Article,Tracking the Evolving Infrastructure Behind AI-Assisted Attacks,https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure,"While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks","Summary
+
+Insikt Group’s tracking shows that AI-assisted offensive tools remain widely deployed, even after their developers restricted access to some of them. ARTEX AI, linked to attacks against South Korean financial institutions, remained the most commonly observed framework in late November 2026. The total number of hosts running ARTEX AI or similar tools changed little over the month, but this does not mean hosting infrastructure was consistent: around 40% of hosts observed in the last week of November were not seen in the first week, suggesting frequent host turnover.
+
+This means that up-to-date information on hosting infrastructure is critical to defending against these AI-assisted tools. A list of suspicious hosts can become stale within days, while new ones continue to appear. Insikt Group consistently validates these tools’ online management panels daily and tracks the networks where they are hosted. Customers can use Recorded Future’s Network Intelligence to identify communication between their own networks and validated infrastructure associated with these tools, even as that infrastructure changes.
+
+AI-Assisted Tools Remain in Use
+
+Insikt Group tracks AI-assisted cyber tools to help identify suspicious activity related to automated probing of security weaknesses. While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks. By tracking validated infrastructure associated with these tools, Insikt Group provides customers with indicators that alert them when the tools are being used.
+
+Between the first and last weeks of November 2026, the average daily number of internet-facing hosts running a validated management panel for ARTEX AI or CyberStrikeAI fell by 1.7%. (A management panel is the online interface used to operate a cyber tool. Insikt Group identifies a host when it confirms that one of these panels is running on internet-facing infrastructure.)
+
+At first glance, this finding suggests little movement in this space. But a closer look shows that the hosts themselves were turning over quickly. On an average day in the final week of November, approximately 40% of the hosts had not appeared at all during the first week, suggesting that threat actors are rapidly rotating infrastructure to avoid detection.
+
+The tools themselves remain available despite efforts to restrict access. ARTEX AI’s developer announced in October that the project would become closed-source after the tool was used in attacks on South Korean financial institutions, though public copies of the original code remain available. ThreatBook withdrew CyberStrikeAI’s open-source version on November 26, but its enterprise edition and public copies of the original code remain available.
+
+ARTEX AI was the most commonly observed framework in November, accounting for 66.5% of hosts with a validated offensive framework panel between November 1 and 28. CyberStrikeAI accounted for 19.9%, followed by PentAGI at 8.5%, ScopeSentry at 3.7%, and AutoCVE at 2.5%. These shares overlap because some hosts ran more than one framework.
+
+Figure 1: Share of hosts with a validated agentic offensive framework panel, by framework, November 1–28, 2026 (Source: Recorded Future)"
+5258f2bf33e4,5258f2bf33e4,2026-11-30 08:00 UTC,General Security News,Secureworks,Wired Security,AI Security,Article,An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of,https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/,"Today, it's at least real enough that the company has made it available online so that anyone can test it—warts and all—for the next three days on their website","That cryptographic sleight-of-hand comes at an enormous cost in speed and performance. Belfort's Bel-0 prototype is almost comically slow, expensive to run, and nowhere near as capable as modern unencrypted cloud-hosted AI tools. But Belfort vows it will, in the coming years, be good enough to serve as a powerful alternative for enterprise customers seeking strong privacy guarantees. Today, it's at least real enough that the company has made it available online so that anyone can test it—warts and all—for the next three days on their website.
+
+“What we can prove today is we have the most confidential LLM in the cloud in the world,” says Laurens De Poorter, Belfort's cofounder and CEO. The company's public demo, he points out, is timed to the four-year anniversary of ChatGPT's launch, and he claims Belfort's end-to-end encrypted AI tool could have a comparable effect on the future of the technology, offering “a path where you can use the power of LLMs but don't have to give away your intellectual property or your data.”
+
+Now for the caveats—and there are a lot of them. Bel-0, due to the computational overhead added by fully homomorphic encryption, costs Belfort more than 600 times as much to run as a typical LLM. It also performs about 70 times slower than the unencrypted equivalent, spitting out answers at a rate of about two words a second compared to a typical LLM's roughly 140 words per second, a pace that requires significant patience. In my brief testing, asking it questions was a bit like talking to the sloth character behind the counter at the DMV in Zootopia.
+
+It's also not, in its current form, a very intelligent LLM. The sophistication of an AI model is often measured in “parameters,” the number of values or weights it uses to determine its outputs, and Bel-0 currently uses about 8 billion compared to the hundreds of billions or even trillion parameters some frontier models implement today. In my testing, it spat out plenty of partially or fully incorrect answers—listing, for instance, restaurants all over New York City when I asked it for lunch recommendations in a particular Brooklyn neighborhood. For now, Bel-0 also can't remember the context of a conversation from one question to the next, answering only individual queries."
+277833ee8ca6,277833ee8ca6,2026-11-30 06:23 UTC,General Security News,Secureworks,Risky Business News,Other/General,Podcast,Sponsored: Using ARTEX to pentest your own infrastructure,https://risky.biz/RBNEWSSI153/,"In the end, he says it found real issues and was a worthwhile exercise","Risky Bulletin Podcast
+
+November 30, 2026
+
+Sponsored: Using ARTEX to pentest your own infrastructure
+
+Presented by
+
+Patrick Gray
+
+CEO and Publisher
+
+In this Risky Business sponsored interview Patrick Gray chats with Knocknoc CEO Adam Pointon about how he used the ARTEX hacking framework to conduct an automated penetration test of Knocknoc’s infrastructure.
+
+Worried that if he didn’t do it someone else would, Adam fired up ARTEX and gave it some instructions, then strapped himself in and watched it like a hawk to make sure it didn’t go on a spontaneous crime spree.
+
+In the end, he says it found real issues and was a worthwhile exercise!
+
+Your browser does not support the audio element.
+
+Sponsored: Using ARTEX to pentest your own infrastructure
+
+0:00 / 15:22
+
+Subscribe
+
+Brought to you by Knocknoc
+
+Knocknoc removes the attack surface of your assets."
+7c3cafc47955,7c3cafc47955,2026-11-27 13:00 UTC,General Security News,Secureworks,Cisco Newsroom,AI Security; Network Security,Article,Architecting the future: How wireless infrastructure enables human-on-the-loop AI,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/architecting-the-future-how-wireless-infrastructure-enables-human-on-the-loop-ai.html?source=rss,"This approach allows systems to operate autonomously, with humans monitoring and intervening only when necessary","With agentic AI beginning to handle more from inventory management to complex logistics, the conversation around network infrastructure is shifting. This increase in automation is causing surges in traffic that businesses are already feeling.
+
+The journey toward autonomous systems has been marked by a shift from manual oversight to ""human-in-the-loop"" models, where every action requires explicit validation. As models become sophisticated enough where we can let go of the reins, the way we interact with these systems is shifting toward a “human-on-the-loop"" approach. This approach allows systems to operate autonomously, with humans monitoring and intervening only when necessary. To ensure that when a human needs to override they can, the network must be robust enough to facilitate that interaction. If the connection is slow, the experience breaks and operations can come to a halt.
+
+The human-on-the-loop Imperative
+
+Consider a mining operation where autonomous trucks are constantly navigating complex terrain. These vehicles rely on constant communication to understand blast schedules, weather conditions, and the proximity of other workers. If the wireless environment suffers from congestion or packet loss, the agentic system may default to a safety stop, effectively shutting down the operation.
+
+In this scenario, the human operator needs to quickly know: Is this a network issue, a data issue, or a mechanical failure? If the network is down, the operator cannot access the system to interject the necessary guidance to get the trucks moving again, effectively locking them out of the loop. By not prioritizing the reliability of the wireless infrastructure, you aren’t just risking a minor inconvenience; you’re risking the operational integrity of the entire system.
+
+The new dynamics of traffic
+
+There is a common misconception that the surge in AI adoption will simply lead to a linear increase in network load.
+
+Many agentic AI systems demand continuous data freshness and low-latency feedback loops, particularly those in real-time control scenarios, making a high-performance wireless network the critical tether for these operations. When you think of a factory floor, for example, these systems are operating on a continuous loop of sensing, processing, and acting. If that loop is broken by a network hiccup, the result isn't just a slow webpage; it is a halt in production or a safety hazard.
+
+To support the adoption of AI across the network, organizations cannot lift-and-shift their legacy expectations onto this new environment. In an agentic world, success is defined by relevance and speed. Is the data fresh? Is the connection to the inference engine stable? Is the network providing high-fidelity diagnostics required to keep these agents on track? If you can’t confidently answer “yes” to all of these questions, you can’t trust the output.
+
+Blind spots in the network continue to grow
+
+So, how do we build a bridge between this autonomous future and the reality of current infrastructure? Visibility into the network continues to be a pain point, and it’s only growing with the expansion of AI.
+
+To manage these environments, we need to move beyond basic connectivity metrics. We need to understand the scope of failure, which system, layer, or component is actually broken. When an autonomous agent starts behaving in an unexpected way, the IT team needs to know immediately where the breakdown occurred.
+
+By implementing synthetic testing and continuous monitoring, we can gain the visibility required to determine what is actually happening. In the mining example, if the trucks stop, continuous monitoring can run an automated check to confirm if the wireless signal is clear. If the network is confirmed to be healthy, the human operator can quickly rule out connectivity as the culprit and focus on the actual source of the problem, such as a utility outage or a sensor error.
+
+This is the management that agentic AI requires. It is not enough to simply provide bandwidth. We must provide the signals that allow for oversight, essentially creating a safety net of data that overlays the entire environment.
+
+Building for the autonomous future
+
+If we want to successfully integrate Agentic AI, we have to treat wireless infrastructure, including Wi-Fi, cellular, and mesh networks as the vital backbone of autonomous operations.
+
+This requires prioritizing a wireless infrastructure that guarantees the reliability needed for critical human-on-the-loop interventions. By treating the wireless network as the primary indicator of network operational health, we can move from reactive troubleshooting to proactive oversight. When we have the right tools to identify fault domains in real-time, we empower our teams to manage these complex environments with confidence. Ultimately, the success of your AI is more than the intelligence of your agents; it’s the intelligence and reliability of the wireless infrastructure that supports them."
+665473a245ed,665473a245ed,2026-11-27 16:02 UTC,"Attacks, Breaches & Threat Intel",Secureworks,The Hacker News,Other/General,Article,How to Keep Your Security Picture Current When Attackers Move at AI Speed,https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html,) Attackers Are Not Working on a Quarterly Cadence,"Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is, as of that one morning, fine.
+
+This is not a failure of effort. Security teams are doing the work, often times more of it than anyone outside the team realizes. The problem is that the reporting cycle rewards the snapshot, and a snapshot is a memory, not a measurement. It tells you how things looked on the day you looked. It says very little about the weeks in between, and risk does not keep to a reporting schedule.
+
+Gathering the Picture Is the Hard Part, and It Is Getting Harder
+
+The conversation about security metrics usually jumps straight to which numbers matter. That skips the part that actually hurts. Before anyone can report a single metric, someone has to go and gather it, and today that is a genuinely painful job.
+
+The information needed to describe a security posture is scattered across dozens of systems that were never meant to talk to each other. Cloud accounts, identity providers, endpoints, code repositories, ticketing tools, each one holds a piece. Pulling those pieces together usually means logging into one console after another, exporting spreadsheets, taking screenshots, and stitching it all by hand into something presentable. It takes days. It eats the time of people who were hired to do security, not data entry. And by the time the picture is assembled, parts of it are already out of date, because the environment kept changing while the deck was being built.
+
+So the metric that lands in the review is not really a measurement of where things stand. It is a measurement of where things stood, filtered through however long it took to collect. (And filtered, quietly, toward whatever looked defensible that week.)
+
+Attackers Are Not Working on a Quarterly Cadence. With AI, They Are Faster Than Ever.
+
+Here is why the stale snapshot has gone from a weakness to a real liability. The people trying to get in have changed speed.
+
+AI has handed attackers a serious acceleration. Reconnaissance that used to take a skilled operator days now runs in minutes. Phishing that used to read as obviously fake now arrives fluent and personalized at scale. Known weaknesses get found and probed almost as fast as they appear. The attack side has automated the slow parts, and the result is adversaries who move in hours, iterate constantly, and do not pause politely between your reporting cycles.
+
+Now put the two timelines next to each other. On one side, a picture of your security that is gathered by hand, a few times a year, and is slightly stale the moment it is finished. On the other, an adversary moving at machine speed, every day, including the long quiet stretch between your last review and your next one. That gap was always uncomfortable. Against AI-accelerated attackers, it is the whole game.
+
+The Real Shift Is From Reporting to Visibility
+
+The fix is not a better slide. It is being able to see where you actually stand, continuously, without a person having to go assemble it first.
+
+That is worth saying plainly, because it is easy to confuse with detection. This is not about catching the attacker in the act. It is about never losing sight of your own environment in the first place, knowing what you have, what is covered, what changed, and where the gaps are, as a living picture rather than a quarterly photograph. Continuous visibility into the real environment, pulled straight from the systems that already hold the data, is what turns a security posture from something you reconstruct under deadline into something you can simply look at, any day, and trust.
+
+This is the problem Anecdotes was built to solve. Instead of a person logging into one console after another and rebuilding the picture by hand, it connects directly to the systems a company already runs, the cloud accounts, identity providers, code repositories, and the hundreds of other tools where the real state actually lives, and pulls the information straight from the source. The picture assembles itself and stays current, so the question stops being how many days it will take to gather and becomes simply what the data says right now. And to be clear about what that is and is not, it does not chase the attacker for you. It makes sure you are never the last to know what your own environment looks like.
+
+When the picture is always current, the work changes shape. Nobody spends the week before the review gathering. The number is just there, today's number, and the team spends its time acting on what it says instead of proving it exists.
+
+Start With One
+
+None of this requires rebuilding everything at once, and anyone who says it does is selling something. Pick one thing worth seeing clearly, coverage, say, or how long exposures stay open. Connect it to the source so it keeps itself current. Watch it for a month, and let it tell you something uncomfortable.
+
+Security is not a thing that is true on review day. It is true, or it is not, on an ordinary Tuesday, when no one is looking and last quarter's slide is gathering dust in a shared drive. And on that Tuesday, the attackers are not waiting. The teams that stay ahead are not the ones with the best-looking dashboards. They are the ones who can see where they stand at any moment, without having to go dig for it first."
+75f64dd30586,75f64dd30586,2026-11-27 11:34 UTC,"Attacks, Breaches & Threat Intel",Secureworks,The Hacker News,AI Security; Vulnerability Management,Article,Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators,https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html,"Their recommendations overlap: Install critical security updates on internet-facing systems within 24 hours of release (Switzerland), and patch flaws already being exploited...","Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.
+
+Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is behind the attacks.
+
+Florian Schütz, who directs Switzerland's National Cyber Security Centre, gave the figures in an interview with public broadcaster SRF.
+
+All five cases were reported in recent days. Small and medium-sized companies were among the organizations hit, and they came forward voluntarily.
+
+The agency's first notice, a security advisory published on Tuesday, said the agents had compromised the victims' IT systems in every case known at that point. Neither the notice nor yesterday's broadcast interview explains why the count changed.
+
+""These cases represent a shift in the cyber threat landscape,"" the advisory said.
+
+The targeted operators are in at least two sectors. Electricity, drinking water, and telecommunications suppliers are examples of what Switzerland counts as critical infrastructure, according to a news agency report on the interview.
+
+The attacks involve what the Swiss agency calls agentic offensive frameworks, AI agents that find security weaknesses and carry out attacks on their own. Its advisory named ARTEX and CyberStrikeAI as examples of agents reachable over the internet, not as the tools used in the five cases.
+
+The agents are often used to scan for known, unpatched weaknesses and can run many attacks in parallel, the agency says. When defenses respond, the agents switch methods, leaving companies significantly less time to detect an intrusion and respond.
+
+The number of AI attack tools freely reachable online has nearly doubled since October, according to the agency. The figure counts available tools, not attacks or victims.
+
+Raphael Reischuk, co-founder of Switzerland's National Test Institute for Cybersecurity, expects a larger wave of attacks and says companies underestimate the risk.
+
+Italy's national computer security incident response team, CSIRT Italia, described mass compromise campaigns in an official bulletin this week. In the cases it observed firsthand, AI-directed autonomous agents broke into a large number of systems within a few hours.
+
+The agents adapt their actions within seconds, run in parallel without human input, and chain vulnerabilities, misconfigurations, and compromised credentials together, the bulletin says. It names ARTEX, CyberStrikeAI, PentAGI, and DeepSeek Harness, an open-source agent whose Red Team Mode uses a built-in prompt to get past the underlying model's safety limits.
+
+Each action on its own looks like normal user or API traffic. Detection depends on context: where requests come from, how often they arrive, how much data moves, and the order in which things happen.
+
+Britain's National Cyber Security Centre reported the same pattern in agency guidance this week. ""Since September 2026, the NCSC has seen a marked rise in AI-assisted cyber attacks,"" it said.
+
+Some incidents caused downtime on internet-facing services, and others gave attackers a foothold for further agent-driven activity. The weaknesses are old ones: credentials committed to code repositories, misconfigured infrastructure-as-code, default or missing authentication, and weaknesses in APIs.
+
+What has changed is the speed, persistence, and low cost of the attacks, the British agency says. The frameworks are also noisy, which makes them easier to detect.
+
+The European Commission has already been hit. Attackers using ARTEX broke into its human resources, medical reimbursement, and translation systems, the Commission has confirmed, in an earlier intrusion first detected on October 22.
+
+What Defenders Should Do
+
+The strongest common advice from the three agencies is to shrink the time attackers have. Their recommendations overlap:
+
+Install critical security updates on internet-facing systems within 24 hours of release (Switzerland), and patch flaws already being exploited first (Italy).
+
+Disconnect or isolate internet-facing systems that cannot be patched quickly (Italy).
+
+Reduce what is reachable from the internet, using geo-blocking, allow lists, and authentication in front of services (Switzerland, UK).
+
+Require MFA or passkeys on everything reachable from the internet, and grant the lowest privileges that work (Switzerland).
+
+Watch for unusual behavior and data volumes (Switzerland), and correlate logs: agent activity shows up as bursts of requests and high error rates (UK).
+
+Put bot challenges on high-value endpoints, and use decoys such as honeytokens to catch and slow agents (UK).
+
+Load Italy's published indicator feeds into monitoring tools, noting that the indicators change quickly and are valid only for their stated timeframes (Italy)."
+f2e97951a8d5,f2e97951a8d5,2026-11-25 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Dark Reading,N/A,Article,"Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing,,
+a96e6f9c5709,a96e6f9c5709,2026-11-25 00:00 UTC,General Security News,Secureworks,CrowdStrike Blog,AI Security; Endpoint Security,Article,Securing Employees’ AI Use Requires a Unified Architecture,https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/,"Detections bring together AI-specific threats, such as prompt injection and malicious skills, with suspicious agent behavior and Falcon endpoint detections","Enforce Security Policies Across AI Activity
+
+Visibility is only the starting point. Falcon Guardian enables security teams to enforce policies across supported AI interactions and agent activity, with controls tailored to where AI operates.
+
+For supported browser-based AI interactions, policies can report, block, or transform content to help govern AI use and protect sensitive information. Agent-level hooks extend policy enforcement into supported AI agents, enabling security teams to inspect interactions and block potentially dangerous actions before execution.
+
+At the operating system level, the Falcon sensor provides independent runtime protection, detecting and blocking supported malicious behavior even when an agent's initial action was permitted.
+
+Together, these complementary controls help organizations govern AI use and protect against threats across the interaction and execution layers.
+
+Understand Agent Behavior from Prompt to Impact
+
+When an AI agent takes action, individual prompts, tool calls, and endpoint events tell only part of the story. A process accessing a sensitive file may appear routine on its own, but the instructions and agent activity that led to it can reveal a security threat. Security teams need to connect these events to understand what happened, why it happened, and what was affected.
+
+Falcon Guardian, powered by CrowdStrike Agent Graph, connects agents, sessions, models, tools, skills, MCP servers, processes, files, and related security events into a unified investigative context.
+
+The Falcon Guardian session graph reveals the causal sequence within an individual agent session, tracing instructions and tool calls through downstream execution. The Footprint View extends this understanding across related agents, users, tools, and resources to help analysts assess the scope and potential blast radius of a threat. Instead of investigating disconnected signals, security teams can trace suspicious agent behavior to its origin, understand its consequences, and determine where to respond.
+
+Discover AI Activity and Detect Threats
+
+Falcon Guardian brings AI security into the Falcon console to help security teams maintain visibility into AI adoption, monitor activity, and identify threats across their endpoints.
+
+Agent Inventory reveals known and shadow AI agents, including active and dormant installations. Prompt Activity provides visibility into supported AI interactions, including the applications and models employees use. Detections bring together AI-specific threats, such as prompt injection and malicious skills, with suspicious agent behavior and Falcon endpoint detections. This helps security teams identify threats both within AI interactions and when agent activity translates into malicious system execution.
+
+Together, these capabilities help security teams move beyond isolated AI activity logs to discover unmanaged AI, identify emerging risks, and prioritize threats that require attention.
+
+One Architecture for Securing AI on the Endpoint
+
+By connecting AI interactions, communications, and endpoint execution, Falcon Guardian gives security teams a more complete understanding of how AI operates and where risks emerge. With unified visibility, protection, and response across supported AI activity, organizations can govern employee use of AI, investigate threats from prompt to impact, and accelerate AI adoption with confidence.
+
+Watch how Falcon Guardian brings together complementary visibility and security controls across AI interactions, network communications, and endpoint execution. See how CrowdStrike Agent Graph connects that activity to help security teams understand what agents actually do, investigate threats, and take action.
+
+See the architecture in action:
+
+Additional Resources
+
+Learn more about Falcon Guardian and CrowdStrike's approach to securing AI across the enterprise.
+
+Watch the CrowdStrike Agent Graph demo."
+8ae400c14df3,8ae400c14df3,2026-11-24 16:00 UTC,General Security News,Secureworks,GitHub Security Blog,Code Security,Article,These are the gifts developers will actually want,https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/,The post These are the gifts developers will actually want appeared first on The GitHub Blog,"Some people tell you exactly what they want for the holidays, but some people just don’t. The gifts, the decor, the food, for all of it, you have to guess at what they might like. You trawl thousands of gift guide lists titled “the definitive gift guide for 2026,” but none of the guides are quite right for that special person. That is, until this one came along.
+
+As long as that person in your life is a developer.
+
+We won’t say it’s the definitive guide for the developer in your life (or for yourself, we won’t judge), but we have brought together a few of our favorite pieces from the GitHub Shop for you to pick from.
+
+Shop the gift guides
+
+Get building
+
+At GitHub Universe this year we brought our brand new GitHub x Omnitype Bauer Lite Keyboard Kit to the Makerspace for our attendees to build. To say it was popular is an understatement. If you like building keyboards, you’ll want the details. Each GitHub-exclusive Bauer Lite kit arrives in a randomly selected color combination and includes a hot-swap PCB with RGB underglow, Omnitype Hawk linear switches, dye-sublimated PBT keycaps, and the essential hardware and tools for a hands-on custom build. And if you’re new to building keyboards then you can follow along with our step-by-step guide.
+
+If you like building of a different variety, perhaps our new GitHub jigsaw puzzle will be calling you. Grab yourself a hot beverage, settle in, and start building. Speaking of which…
+
+Busy builders gift guide
+
+Get cozy
+
+If the preference is to work on the sofa in ultimate comfort, then this is the gift guide for you. Drape a cozy blanket over you, put on some warm socks, and while your agent is busy at work you can slip on the sleep mask and have a little mid-afternoon nap.
+
+Cozy coders gift guide
+
+Get decorating
+
+If the desk of you or your loved one is looking a bit dull, brighten it up with a colorful desk mat, selection of mugs and tumblers, and two buddies to help with all your coding decisions. The Copilot Amazeball sits on your desk until you have a burning question. Should you ship on a Friday? Give the Amazeball a shake, turn it over, and get your answer. Your other tiny teammate, the Mona Octobobble, will simply nod along to all your best ideas. Of which, we’re certain, there are many.
+
+Desk decorators gift guide
+
+Get traveling
+
+If your January resolution is to become a digital nomad then there are gifts here for you, too, especially if you have all the ideas but no gear. From tech organizers to work totes to awesome skateboards, we’ll get you where you need to go in style.
+
+Well-traveled devs gift guide
+
+Super fans unite
+
+Super fans, check out some of our most popular items from the shop, like our classic invertocat hoodie. Plus get your hands on the matching version for your drink.
+
+Cold outside? Then dress up your outfit with our Mona Varsity jacket. Too warm for that? Then you’ll love our Cabana shirt and shorts co-ord.
+
+GitHub super fans gift guide
+
+Something for the next generation
+
+Whether it’s for a brand-new baby or the tweenager just getting into coding, we have something for all ages. Start them off with the Invertocat onesie and move on into the matching Mona bestie bottle and Mona plush.
+
+Next-gen devs gift guide
+
+Shipping fees? 404 Not Found.
+
+We have a special Black Friday deal for you: Use code FREESHIPBLOG26 for free standard shipping through December 1, 2026 and ensure your gifts arrive by December 22 by checking out our holiday shipping deadlines. Happy shopping!
+
+The post These are the gifts developers will actually want appeared first on The GitHub Blog."
+13fb78ab3d83,13fb78ab3d83,2026-11-24 12:12 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Google News: Deloitte,N/A,Article,Report: Deloitte finds manufacturing expanded in 2026 despite supply chain uncertainties,https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmI0b3QxYjZlMGtXRWRQTGdHR1lLT29FNkE5UHNzRVVWbTMydVhyaDdjSXdXMllLaTI4VG1rRGJqWVpjNm9kalhHdVpzWlVpbHcxTUNlZFY2NnF0aXRnc0pWQ2NWOWFaY2lpNVhvTmxPNWlocEJsVHJZamxWV2N4RGpwS3NoaWJJUjBfTTFuTUFKaEpyaFgwbXQ3eDlBT3pFb0hfel90aVBMOGhOLXgxM1hsdzZOd2Y0bUxGNFN2WmpBREZLbHFZbW5FOWdDalZZcTV5ejdQT2VSbDVZenc?oc=5,,
+11bc64be0f9a,11bc64be0f9a,2026-11-24 12:06 UTC,General Security News,Secureworks,Schneier on Security,Other/General,Article,We Get the Infrastructure We Pay For,https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html,This essay originally appeared as part of a round table in The Free Press entitled “Is America’s Infrastructure Under Attack,"This essay originally appeared as part of a round table in The Free Press entitled “Is America’s Infrastructure Under Attack?”
+
+Microsoft, the FAA, banks, United Airlines, the NSA—it’s been a really bad week in cyberspace. But, amazing as it might seem, these are not related. As far as we know, they’re not the result of cyberattacks. They’re not even related to AI. (Well, that’s mostly true. The NSA will probably never tell us what went wrong.) It’s really just a series of unfortunate coincidences.
+
+Our computerized infrastructure is vulnerable and fragile. Much of it is old, and has been incrementally patched and upgraded. A surprising amount of it is maintained by hobbyists, without any recompense. And more and more of it is centralized: the same systems affecting many different aspects of our lives and society. In many cases, it just barely works. And when it fails, it tends to fail badly.
+
+There are a lot of technological reasons why this is true, but they are all downstream of the economic ones. The technologies we rely on are built and maintained within our economic system—and that’s where the core problem lies.
+
+Security, safety, resilience, redundancy, recoverability—these are all essential parts of reliable technology, but they are all costs.
+
+More importantly, they are inefficient: costs that feel wasteful until something bad happens. Modern shareholder capitalism, and private equity in particular, squeeze all inefficiencies out of a company in pursuit of near-term profits. Competition, with multiple companies competing to do the same thing, is another inefficiency. Monopolization removes that in pursuit of near-term profits.
+
+The result is brittle systems, single points of failure. They’re more susceptible to cyberattack—both human and AI-fueled—and more susceptible to random mistakes. The more we allow unregulated capitalism to privatize gains while socializing risks, the more we should expect these sorts of failures.
+
+Fixing this is technical, but it’s political first. It requires changing incentives, and that involves regulation and control. “What to do” is easy; finding the political will to stand up to moneyed interests and do it is hard."
+4b986fc85f25,4b986fc85f25,2026-11-24 08:00 UTC,General Security News,Secureworks,Google News: Deloitte,AI Security,Article,"Shadow AI at work, what it is and what actually works",https://news.google.com/rss/articles/CBMiiAFBVV95cUxObmc5UU1JSXBBMHlldXN2UjdYRlNEMl9yWnZTRU5YeUJNY2psXzR0bk9wT2MtdTBXRnhwTXZ0MEF5bVN0ejkwQWJtR1o0MTN6SnFoRjc2MHJJZGtHRnhndzNCSzBlcE1ydWNkSUNuMTVvMWhhR2hldXRibmVCM3pPdnhKMkwyQTBv?oc=5,,
+d60bd6a8e339,d3c48acb5ca0,2026-11-23 14:00 UTC,General Security News,Secureworks,Huntress Blog,Endpoint Security,Article,"A Buffet of ClickFix: Lures, Infrastructure & Payloads",https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure,"Our first audience poll found that 40% of respondents had not seen ClickFix in the wild, while the remaining 60% had run into it as a user, in a SOC investigation, or both","Amazon, ChatGPT, Google Docs…we've seen them all being impersonated in ClickFix campaigns. Also known as ""paste and run"" or ""fake CAPTCHA,"" ClickFix lures trick users into copy/pasting a command in their terminal under the guise of a technical ""fix"" or software download. Just one malicious command pasted into a Run box can open the door to infostealers, remote access tools, ransomware, or other malicious software.
+
+On the latest episode of Tradecraft Tuesday, Staff Technical Community Engagement Writer Ben Nahorney, Staff Detection Engineering & Threat Hunting Analyst Tyler Bohlmann, and Security Operations Analyst Sarah Reddish walked through some of the more convincing ClickFix lures Huntress has seen lately, the variety in final payloads, and a peek under the hood of the infrastructure attackers use to host fake verification pages.
+
+Watch the full video below, and keep reading for clips and other highlights.
+
+ClickFix at a glance
+
+Ben kicked things off by defining ClickFix and breaking down the differences between its variants: FileFix, TerminalFix, and DownloadFix.
+
+ClickFix has been around for a while, so why are we talking about it now? We're seeing more and more ClickFix, with increasingly convincing lures, sophisticated tradecraft, and a variety of final payloads.
+
+Our first audience poll found that 40% of respondents had not seen ClickFix in the wild, while the remaining 60% had run into it as a user, in a SOC investigation, or both.
+
+Later in the episode, we asked the audience what kind of malware they had seen as the final payload in ClickFix-related incidents: remote access trojans or rogue remote access tools was the most common response (43%), followed by infostealers (33%).
+
+What happens after you click Verify?
+
+The pasted commands from a ClickFix lure vary from a one-line malware download to the starting gun for a complex attack chain with layers of obfuscation, C2 communications, living off the land, and multiple malicious payloads.
+
+Clip 2
+
+The infrastructure
+
+Tyler takes over for a look at some of the plumbing that goes into standing up a ClickFix campaign. ClickFix operators evolve their tradecraft as defenders stand up new detection logic and prevention controls. By renting a commercial kit, such as ErrTraffic, attackers can rotate out hosted domains across thousands of compromised websites using blockchain communications. These ""smart contracts"" make it relatively cheap and easy to swap out lure art, branding, and shortcuts from the same infrastructure.
+
+Tyler highlights a single compromised WordPress site that carried five separate malicious injections from different attacker families, several disguised as legitimate script tags, showing it's been hit by multiple unrelated operators. Instead of hardcoding a malicious domain, the injected script reads a pointer from a Polygon smart contract to find its current front domain, so the attacker redirects every victim page by editing one on-chain value rather than touching any site.
+
+ClickFix in the wild
+
+Next, Sarah walks through a recent incident our SOC investigated that began with a Google search for ""Amazon business"" and ended with a remote access trojan (RAT) and an infostealer on the victim's environment. We refer to these payloads as ""finger-licking malware,"" due to their use of the obscure built-in Windows finger utility to communicate with a variety of BBQ-themed domain names.
+
+Sarah breaks down all three stages of this complex attack chain, including C2 communications, malicious JavaScript, and multiple layers of obfuscation.
+
+Beyond the clipboard
+
+Ben returns to highlight more of the variations in ClickFix tradecraft that have popped up in recent Huntress SOC investigations, including attack chains that establish persistence, support lateral movement, and enable reconnaissance and credential theft.
+
+Featured examples include DLL sideloading, stenographic malware delivery, a node.js RAT dressed up as an remote monitoring and management (RMM) tool, and a command that retrieves a malicious script from the victim's browser cache.
+
+How to fix ClickFix
+
+Each of our panelists emphasized user training to ""stop the paste:""
+
+Never paste commands into a Run dialog box, a terminal, PowerShell, or anything else at a web page's request.
+
+A legitimate CAPTCHA or other verification will never ask you to do so.
+
+From the defenders' standpoint, we recommend leveraging application control tools or allowlisting for untrusted executables and limiting the access to local administrator privileges. Consider limiting who can access the Run dialog box or a command prompt.
+
+Detection efforts should focus on the sequence of activity rather than relying solely on hashes, domains, or other static indicators. These can easily be swapped out by a threat actor.
+
+Common post-paste behavior includes:
+
+A browser or user-launched process spawning cmd.exe, PowerShell, or Windows Terminal
+
+Encoded PowerShell commands
+
+Execution-policy bypasses
+
+Archives or executables appearing in user-writable locations
+
+New scheduled tasks, new Run keys, or unexpected SSH connections
+
+Like what you just read? Join us every month for Tradecraft Tuesday—our live webinar where we expose hacker techniques and talk nerdy with live demos. Snag your spot now!"
+4fa8547f7f9a,4fa8547f7f9a,2026-11-23 12:00 UTC,General Security News,Secureworks,Cisco Newsroom,Other/General,Article,Ramaphosa visits Cisco campus to explore digital infrastructure and cybersecurity opportunities,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/ramaphosa-visits-cisco-campus-to-explore-digital-infrastructure-and-cybersecurity-opportunities.html?source=rss,"South Africa's engagement with the company forms part of broader efforts to strengthen the country's technological capabilities and build an inclusive, competitive digital...","By: Nana Appiah Acquaye
+
+South African President Cyril Ramaphosa has visited the Cisco campus in Silicon Valley, California, as part of efforts to explore opportunities for strengthening the country's digital infrastructure, modernising government services and accelerating digital transformation.
+
+The President was hosted by Chuck Robbins, Chairman and Chief Executive Officer of Cisco, and Francine Katsoudas, Executive Vice President and Chief People, Policy and Purpose Officer.
+
+The engagement formed part of Ramaphosa's working visit to Silicon Valley, where he is meeting global technology leaders to learn from their experiences and explore solutions that could support South Africa's digital development priorities.
+
+Discussions and engagements during the visit are aimed at identifying opportunities to enhance cybersecurity, strengthen digital infrastructure and improve the delivery of government services through technology.
+
+The visit also seeks to identify potential areas for investment, skills development and knowledge exchange to support the growth of South Africa's digital economy.
+
+Cisco is a global technology company specialising in networking, cybersecurity, cloud computing and digital communications.
+
+South Africa's engagement with the company forms part of broader efforts to strengthen the country's technological capabilities and build an inclusive, competitive digital economy through collaboration with global technology companies."
+034c10f4c5ee,034c10f4c5ee,2026-11-20 13:00 UTC,General Security News,Secureworks,Cisco Newsroom,Network Security,Article,How one historic music venue modernized its network infrastructure,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/how-one-historic-music-venue-modernized-its-network-infrastructure.html?source=rss,"The concert hub, which also served as “America’s first movie theater built for sound,” opened its doors in 1928 and hosted artists like Duke Ellington and Ella Fitzgerald","The Brooklyn Paramount is no ordinary music venue—and neither is the network infrastructure supporting it.
+
+The concert hub, which also served as “America’s first movie theater built for sound,” opened its doors in 1928 and hosted artists like Duke Ellington and Ella Fitzgerald. After a 34-year-stint, it was converted into a sports venue and gym, only to be revived as a home for live music in 2024.
+
+Pics or it didn’t happen. A new generation of concertgoers demands wireless access, which makes reliable wi-fi a necessity. During a Nov. 11 media event hosted at the historic theater, Jon Glickstein, SVP of enterprise partnerships at Live Nation Entertainment (the Brooklyn Paramount is a Live Nation-owned venue), told the audience that technology serves as the foundation of the fan experience: It helps enable ticket scanning, merchandise and concession purchases, and fans taking (and sending) photos and video during a show.
+
+“The needs of our organization to meet the needs of the fans where they’re at and…to make it a seamless and more enjoyable experience has only placed greater reliance and importance on technology,” Glickstein said.
+
+In an interview, Glickstein told IT Brew that Cisco has been a “go-to partner for network infrastructure for venues,” making it the obvious choice for enabling connectivity in the Brooklyn Paramount. Cisco has been an official technology partner of Live Nation since 2016, supporting both indoor and outdoor music events: “A partner like Cisco knows what we need in each of those environments and creates a technology to match that.”
+
+If these walls could talk. The Brooklyn Paramount has some years under its belt, a key differentiating factor from other venues Cisco has supported, according to Cisco Wireless Distinguished Engineer Matt Swartz.
+
+“They have to do weird things, like they have to X-ray the wall to make sure that they’re not going to hit something,” Swartz said. “It’s a little more labor-intensive and complicated.”
+
+The location of cables is also critical because they need to run back to a central wiring closet, said Rob Neumann, director of global sponsorship marketing and technology at Cisco.
+
+“Everything has to flow through, and unless you know exactly that route or the conduit that flows through the walls, it’s extremely challenging in older buildings,” he said.
+
+Tarek N. Saadawi, professor at the City College of New York, added that the walls of older buildings can interfere with connectivity: “The type of material, the type of stone, the type of metal used can prevent easily the electromagnetic waves, which is the signal of the wi-fi signal, to penetrate that easily.”
+
+Aesthetically pleasing. Preserving the Brooklyn Paramount’s distinct look and architecture was another important consideration for a technology partner to take into account, said Glickstein. The historic concert hub is best known for its elegant baroque flair.
+
+“You walk in that main floor and you look up on the ceiling. It’s something special,” Glickstein said. “It’s something unique, and so we need a partner that approaches technology implementation in a way that…helps us maintain the unique character of those venues.”
+
+For Cisco, that meant tapping a third-party vendor to make custom-colored covers for access points that could blend seamlessly throughout the venue.
+
+“In the theater section, once the lights go down, you can’t see the access points at all,” Swartz said, adding that Cisco was also intentional about these access points’ placement.
+
+“You’re like, ‘Okay, can I put it there? No. All right. What about there?’” Swartz said. “You can work through it and you can use a different antenna or a directional versus a non-directional. We have so many different options, but you just have to think about what you have to work with, and then design it to work within those constraints.”
+
+But wait, there’s more! A frictionless network experience for attendees was also a priority for the venue, which can house about 2,700 guests at a time. For this reason, OpenRoaming, which allows users to automatically connect to a wi-fi network without needing to enter in log-in credentials, is enabled.
+
+“What we want is for you to not notice that everything just works,” Swartz said. “That’s the key.”
+
+Ben White, director at UK-based managed wi-fi company AirGen, told IT Brew that OpenRoaming can not only be a convenient option for venue attendees, but a more secure one compared to traditional public wi-fi.
+
+“It enforces a certain level of encryption, WPA2 or WPA3, so enterprise-level encryption, which is a bonus,” White said. “It forces venues to use that level.”
+
+While White hasn’t necessarily seen other venues and stadiums enable OpenRoaming as yet, he believes adoption of the framework will continue: “It’s going to take a while to fully adopt, but it is the way forward.”
+
+Encore! Glickstein told IT Brew a stable connection within the Brooklyn Paramount has been impactful, helping to provide a good experience for both concert goers and staffers alike.
+
+“When a fan is coming through the door, they’re scanning the ticket or they’re going to the merch line or concessions line and tapping their phone to pay. That all just works,” Glickstein said. “When our venue operations teams come to the door to have to do their job on a day-to-day basis, the connectivity works. The observability works. It’s just there and it works.”"
 6c3f18be537b,6c3f18be537b,2026-11-18 11:00 UTC,General Security News,Secureworks,Broadcom/Symantec Blog,Endpoint Security,Article,Behind the Power Outage: Unmasking a New Intrusion Vector in Enterprise Infrastructure Tools,https://www.security.com/threat-intelligence/power-management-software-attack-vector,"Significance In this attack, we have seen how attackers abused the legitimate documented features of a widely used and trusted application, CyberPower’s PowerPanel Business...","Stage 3: Use the channel as a general remote shell
 
 As expected, the attacker did not use their access for triggering actions from power events. Instead, they just used it to run arbitrary commands. Each command below was executed by the PPB service through cmd.exe.

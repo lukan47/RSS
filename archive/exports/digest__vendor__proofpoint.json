@@ -1,11 +1,11 @@
 {
   "vendor": "Proofpoint",
-  "generated": "2026-12-04 00:29 PHT",
-  "timestamp": "2026-12-03T16:35:20.377832+00:00",
+  "generated": "2026-12-04 05:29 PHT",
+  "timestamp": "2026-12-03T21:35:21.840382+00:00",
   "article_count": 6,
   "articles": [
     {
-      "id": "3cf798495cca",
+      "id": "10a4a3a9e5ee",
       "story": "2da76c031fe3",
       "podcast": false,
       "date": "2026-12-03T11:13:24+00:00",
@@ -13,7 +13,7 @@
       "vendor": "Proofpoint",
       "source": "Proofpoint Blog",
       "title": "Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security",
-      "link": "https://www.proofpoint.com/us/newsroom/news/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security",
+      "link": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security",
       "context": "\u201cAs malicious actors increasingly leverage agentic AI, attacks are getting better at emulating normal behavior, making them harder for behavioral detection models to identify",
       "modules": [
         "Email and Collaboration Security",

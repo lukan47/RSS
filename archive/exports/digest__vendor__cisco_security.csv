@@ -1,4 +1,132 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ee103d388f58,ee103d388f58,2026-12-03 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence; Vulnerability Management,Article,The Good Chocolate,https://blog.talosintelligence.com/the-good-chocolate/,(Cybersecurity Dive) “4HTTP2SHELL” Cacti vulnerability exploited in attacks Cacti Core version 1,"I’m 41 and my mum still sends me an advent calendar every year. Shame? I have none.
+
+Because, and I don’t like to think about this too much, there is a day on the horizon where she won’t send me a calendar anymore. Until then, I will indulge in all the traditions and experiences that shape our relationship until only the memories remain.
+
+Plus, I love chocolate.
+
+Now have I, in the (very recent) past, opened door 24 on day one? Of course I have. That’s where they keep the Good Chocolate.
+
+When you know what you’re looking for, and how delicious it tastes, it’s a lot easier to skip ahead. And, here, we go… perilous cybersecurity segue ahead… when you’re looking at increasing your agentic defence capabilities, there’s so much you could do…but where do you start? Where would your team’s time be most wisely spent? How do you get to the Good Chocolate quicker?
+
+Luckily, I know a guy.
+
+I recently sat down with The Oracle, professionally known as Talos’ Nick Biasini. He acknowledges that agentic use on the defensive side is really, really hard, largely because of the volumetric problem — you’re having to stop absolutely everyone and everything from getting in.
+
+But he has three big, practical recommendations for defenders who are looking to take back the agentic advantage. Things like what kind of guardrails to prioritise, and some easily installable deception tactics that could tip you off to an attacker sooner. And how to make sure that if an agent does something naughty, someone on your team can go back and see what it did.
+
+Check out the video here.
+
+If you want to eat the Good Chocolate while you watch, you have my full support.
+
+The one big thing
+
+Talos is disclosing new findings from an exposed UAT-10147 server, revealing the threat actor's extensive use of AI-assisted tools for global cyber attacks. Our researchers analyzed over 6,000 files to reconstruct the group's operations, which included mass scanning more than 650,000 internet-facing systems. The data exposes exactly how UAT-10147 leverages large language models (LLMs) to rapidly iterate exploit scripts and target known n-day vulnerabilities in platforms like WordPress and ArcGIS.
+
+Why do I care?
+
+This blog explains how adversaries are actually weaponizing AI in the wild. While UAT-10147’s broad ""spray and pray"" scanning yielded limited results, their AI-assisted focus on specific n-day vulnerabilities proved highly effective at establishing access. By using LLMs to rapidly generate custom payloads and process massive amounts of reconnaissance data, attackers can scale their operations faster than ever.
+
+So now what?
+
+Organizations should patch the specific n-day vulnerabilities targeted in this campaign, particularly those affecting CyberPanel, PHP-CGI, cPanel, WordPress, and ArcGIS. Defenders should also lock down administrative portals and review their external attack surface for exposed legacy services that automated scanners easily pick off. Read the full blog for a deep dive into these AI-assisted attack chains and to access the Snort rule IDs and associated indicators of compromise (IOCs).
+
+Top security headlines of the week
+
+FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools The 90-day campaign covers six developments, including stolen software credentials, tampered updates, impersonation, the risks of connecting AI tools to sensitive systems, and outages that disable recovery systems. (CyberScoop)
+
+Cybersecurity incidents expose College Board, Turnitin user data It’s unclear if the incidents are related. Unauthorized actors gained access to basic College Board account information and even began initiating some password resets. At Turnitin, names and emails of some users of its plagiarism detection programs may have been impacted. (Cybersecurity Dive)
+
+“4HTTP2SHELL” Cacti vulnerability exploited in attacks Cacti Core version 1.2.31 was found vulnerable to a high-severity SQL injection bug that could allow an authenticated attacker with “Normal User” permissions to gain admin rights and arbitrary OS command execution. (SecurityWeek)
+
+ArtexPot looks to turn tables on AI pen testing tool ArtexPot includes seven honeypots chained together so that an Artex attack ends with honeypot code running inside the agent's own container, enabling the defender to effectively hijack the malicious agent. (Dark Reading)
+
+Can’t get enough Talos?
+
+Three recommendations for your agentic defense strategy Where do you start when attackers are using AI agents, and your own organization is rolling them out, too? Nick Biasini shares three things defenders can put in place now. He explains how to implement the right guardrails to limit what your own agents can access, how to use deception tactics to get an early warning, and how to track agents so you can piece things together if something goes wrong.
+
+A look at evolving third-party testing in the agentic AI era Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.
+
+The Great Escape: Tradecraft insights from an agentic swarm The OpenAI-linked swarm activity in 2026 is fully traceable through public records. This blog analyzes early swarm tradecraft and compares it to behaviors from current agentic attack activity seen in the wild.
+
+What sandbox-breaking AI swarms reveal about tomorrow’s cyber threats Podcast: Amy and Ryan Fetterman, creator of CAIRN, talk about the connections between early AI swarms and newer agentic attack frameworks like ARTEX. What can defenders learn from this activity?
+
+Upcoming events where you can find Talos
+
+AVAR 2026 (Dec. 2 – 4) Hyderabad, India
+
+Black Hat Europe (Dec. 7 – 10) London, U.K.
+
+JSAC2027 (Jan. 19 – 22) Tokyo, Japan
+
+Insomni’hack (Feb. 1 – 5) Lausanne, Switzerland
+
+Cisco Live London (Feb. 8 – 12) London, U.K.
+
+Most prevalent malware files from Talos telemetry over the past week
+
+SHA256: 9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 MD5: 2915b3f8b703eb744fc54c81f4a9c67f Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 Example Filename: VID001.exe Detection Name: W32.9F1F11A708-100.SBX.TG**
+
+SHA256: f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85 MD5: 95a6a4b638cfdfbe3afc883d593a1f87 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85 Example Filename: index-DvsLmbh3.js Detection Name: W32.F4B1F888F2-95.SBX.TG
+
+SHA256: d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1 MD5: 55e7909c346b43870512988da1c3a911 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1 Example Filename: service-worker.js Detection Name: W32.D0538B83B2-95.SBX.TG
+
+SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: KMSAuto Net.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG"
+4b6789c04ab0,4b6789c04ab0,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Professional Services,Article,The Journey from Active Military Service to Cisco,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-journey-from-active-military-service-to-cisco.html?source=rss,"By building a continuous pipeline of vetted veteran talent mapped directly to open requisitions, our framework fills mission-critical roles while creating an operational...","For any service member, the transition from active military service to the private sector can be challenging.
+
+Supporting veterans as they continue their mission from service to innovation is part of our company values. Their experiences, skills, and perspectives help us drive incredible outcomes.
+
+In the U.S., Cisco’s SkillBridge program, Military in Sales and Leadership (MISL), is just one of many ways we help make it easier for service members to succeed in the technology industry. The program spans each Cisco department, offering service members specific industry training, apprenticeships, or internships during the last 180 days of their active service.
+
+Talent Marketing Manager Natalie Kelly spoke with three MISL program alumni, and now Cisco employees, about how this experience has helped them find their footing in the private sector and provided a foundation for a thriving career in tech.
+
+Natalie Kelly: What is your current Cisco role? How was your MISL experience and the transition?
+
+Leslie Pester: I’m an Account Executive for Services, U.S. Public Sector (Department of the Navy/Department of War). I partner with Navy commands to deliver Cisco Professional Services, CX, and Enterprise Agreements for mission-critical modernization focusing on Zero Trust, SD-Access, and Comply-to-Connect (C2C).
+
+MISL provided mentorship and portfolio enablement, and it was the critical bridge between two decades of Navy communication, leadership experience, and enterprise technology sales. During my SkillBridge internship, I shadowed the Navy Account team and was able to convert that experience directly into a full-time role as an Account Executive for Navy services supporting defense modernization.
+
+Daniel Tomes: I’m part of Cisco’s U.S. Public Sector Talent Acquisition team. We specialize in recruiting mission-critical roles across the Department of War, National Security Organizations, federal agencies, and State, Local, and Education Department sectors.
+
+I’ve continued the Cisco career I started in MISL as co-lead of the VETS Inclusive Community Talent Outreach Pillar. I’m also proud to manage the Cisco Military-Friendly program and spearhead the strategy and logistics for our nationwide veteran career fairs.
+
+Jake Aguirre: As a Sales Operations Manager for the Workspace for Government team, I specialize in streamlining Cisco’s licensing lifecycle. My primary mission is to ensure our customers can navigate Smart Account management, license procurement, and device reservations with ease.
+
+Joining Cisco through the MISL internship program provided an invaluable “soft landing” for me. Being surrounded by peers who were navigating that same SkillBridge transition, alongside alumni who had already successfully made the jump, created an instant sense of community.
+
+Natalie: What has the MISL community meant to you during your time here?
+
+Daniel: Leaving the uniform after a full career can be daunting, but Cisco’s culture made the transition feel like joining a new unit rather than an unfamiliar corporate machine. I never felt like I was starting over. I felt like my military experience was recognized as a competitive advantage from day one.
+
+Leslie: The camaraderie and support from Cisco VETS and the MISL Alumni created a community of peers and mentors who had already walked the path from military service to tech, making the transition feel seamless.
+
+Natalie: How has that community helped you with the work you do at Cisco and your impact?
+
+Jake: One thing I love about Cisco is the culture of radical enablement. There has never been a point where my ambition to learn wasn't met with support and resources. The culture of collaborative mentorship is what makes Cisco truly unique.
+
+I support government contracts, and it’s an incredible privilege to work alongside teams of both veterans and civilians who are so deeply committed to their mission. Knowing that the technology we provide directly supports their success gives my work a sense of purpose that goes beyond simple operations.
+
+Leslie: I drive multi-year Services and Enterprise Agreements across key Navy programs while mentoring the next generation of transitioning military talent. Programs include Consolidated Afloat Networks and Enterprise Services supporting shipboard command, control, and communications, as well as the Navy Continuous Training Environment and Software-Defined Wide Area Networking.
+
+Today, I actively interview and mentor incoming veteran cohorts to pay forward the foundational support I received, in hopes of making sure they are set up for long-term success.
+
+Daniel: My most significant initiative is an ongoing effort to revitalize Cisco’s presence at national military and veteran career fairs. I’ve worked closely with our community to overhaul our candidate engagement strategy and logistics to move beyond single-day touch points.
+
+By building a continuous pipeline of vetted veteran talent mapped directly to open requisitions, our framework fills mission-critical roles while creating an operational foundation for future veteran hiring programs. The evolution of our veteran talent program has been the most rewarding impact I have had to date.
+
+Interested in starting your MISL journey at Cisco? Explore openings on Cisco’s military and veterans career website, and discover more information on programs for success.
+
+You may also like…
+
+Community Impact and Advocacy with Cisco VETS
+
+Building a Career at the Biggest Company You’ve Never Heard Of
+
+Exploring Cisco’s Career Playground and Discovering My Path
+
+Related links
+
+Military and Veterans Careers at Cisco"
 eb872e2ec059,eb872e2ec059,2026-12-03 11:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence; Vulnerability Management; File Security,Article,Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain,https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/,"Given the large volume of files and exploit code, this blog focuses only on the highest-confidence, highest-value attack chains and their most significant findings","Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server. The files included target lists, exploit scripts, password dictionaries, execution logs, and web shells.
 
 The data included target lists and scanning activity associated with more than 650,000 internet-facing systems worldwide, with much of the activity focused on the Asia-Pacific region. The logs documented extensive scanning, but evidence of successful compromise and persistence was more limited.
@@ -2183,81 +2311,6 @@ Multios.Tool.fscan-9976167-5
 IOCs
 
 IOCs related to these threats are available in our GitHub repository here."
-58ceddcae8ed,58ceddcae8ed,2026-11-13 16:22 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security; Mobile Security,Article,"BYOH: Bring Your Own Harness with Cisco IQ, for partners",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/byoh-bring-your-own-harness-with-cisco-iq-for-partners.html?source=rss,The New Question Is Not Only Security,"A few weeks ago, I was brainstorming with a Principal Engineer from our Customer Experience (CX) Engineering team. We were discussing our CX transformation via AI-native workflows, specifically about the role that harnesses play in that work. During our discussion, one thing stood out: almost nobody in the team used just one harness, myself included. Most of us run several harnesses and several models, picking the one that best fits the task. Evaluations and reasoning, adversarial analysis, and deployment considerations are examples of tasks that yield better (and many times different) results when leveraging distinct harness and model combinations. Nobody told us to work that way. It’s simply how the best work gets done.
-
-That conversation sent me back in time.
-
-I joined Cisco in 2000, in the middle of the internet buildout. So when people compare today’s AI buildout to the late 1990s, I understand why. The capital, the speed, and the sense that everything is about to change; it’s all familiar. The one real difference is the pace. This time it moves much faster.
-
-But I think there’s a more useful comparison to consider. The internet analogy explains the buildout. It does not explain how AI moves from our personal lives into the enterprise, from consumer to business, and from chat to agentic work. For that, don’t look at the internet. Look at the iPhone.
-
-The Pattern We Have Seen Before
-
-Apple debuted the iPhone in January 2007. It was a consumer device, and it set a new bar for what a personal computing experience could be. The iPad reinforced that shift. Within a couple of years, employees were walking into the office with a better computer in their pocket than the one IT had issued them. They did not ask for permission. They asked why their work experience could not be as convenient as the rest of their life.
-
-The industry gave that pressure a name. “Bring your own device” entered workplace jargon in 2009. By early 2011, BYOD had gone mainstream. What I remember most about that time is how the corporate conversation changed. It started with “no,” but after many meaningful conversations with employees, it ended with “how.” The companies that came out ahead did not ban the devices. They made their systems safe to reach from them. That forced change and evolution on identity, policy, and device management in the workplace, among others. That experience taught me that saying “yes” safely is an architecture problem, not just a policy memo.
-
-The Same Pattern, Much Faster
-
-AI has already had its consumer moment. Chatbots were the Business-to-Consumer (B2C) sensation. Then something more interesting happened. During 2025, the harness arrived. A harness is the “software around the model”. It plans the work, makes the calls to tools, reads and writes files, checks its own results, fans out sub-agents for help, and keeps going until the task is done. A chatbot answers a question. A harness gets the work done. And just like smartphones, people who use a harness at home or on a side project do not want to go back. Examples today include Claude Code, Codex, Cursor, Grok Build, and OpenCode.
-
-So here is how I see things playing out (and the trajectory I am watching): We are about to see BYOH, Bring Your Own Harness, gain momentum. Engineers, operators, and consultants will bring the harness they already trust into their day job, as well as into their customers’ projects. In many teams, it’s already happening, sanctioned or not.
-
-The New Question Is Not Only Security. It Is Trusted Context.
-
-In the BYOD days, the hard question was security. Is the device safe? Can we wipe it if it’s lost?
-
-With BYOH, the security question is still there, and it gets bigger. A harness does not just display data. It acts on it. But there is a second set of questions that BYOD never had to answer: Is the harness working from the right context? How do you keep the context consistent and up to date across different harnesses?
-
-A harness without trusted context will sound confident, but it may be wrong about your network, your risk, and your overall resilience.
-
-That gives us two failure modes. The first is overreach, where a harness sees or changes more than it should. The second is under-grounding, where it fills the gaps with guesses. Most AI risk discussions focus on the first. In my experience, the second is the one that quietly erodes trust.
-
-Bringing your own harness (BYOH) also means choosing where the customer’s context travels; which model provider sees it, and under what terms, is a decision the partner and the customer should make together, not one the harness makes by default.
-
-In other words, trusted context has become part of the security perimeter.
-
-Where Cisco IQ Fits
-
-During Cisco Partner Summit 2026, Liz Centoni explained why Cisco IQ is the engine and partners are the business. Vikas Butaney described the new partner operating model it enables. Bhaskar Jayakrishnan covered Cisco IQ’s design and associated principles. Here, I want to look at the pattern around it: What happens when partners bring their own harnesses, and what it means for how they work.
-
-This is where I see Cisco IQ playing the role of trusted context for BYOH when it comes to Cisco partners. The parallel with BYOD holds up closely:
-
-Table 1: The BYOD to BYOH parallel
-
-With the APIs and MCP capabilities announced at Cisco Partner Summit (shown in use in Figures 1 and 2), a Cisco partner can bring their own harness to a customer project, a services proposal, or a support engagement, and connect it to generate personalized insight from Cisco IQ. The harness does not need to guess the facts. It can ask, and Cisco IQ answers with information grounded in that customer’s environment, but only the information the Cisco partner is allowed to see (as granted by the customer). Reading and changing are separate permissions, so a harness can be given the right to ask without the right to act.
-
-Figure 1: Cisco IQ API Reference (top) and Object Explorer (bottom), showing the areas available via API and MCP Server.
-
-Figure 2: Cisco IQ MCP Server in the open-source MCP Inspector. Each tool declares whether it reads or changes data. This account has write rights. Read-only roles see only the discover, describe, and query tools.
-
-A typical baseline for a Cisco partner project is to understand the installed base of Cisco assets (devices and components) in a customer environment. Cisco IQ provides that trusted context upfront, from where a partner can check if some of that installed base is without support coverage and, if so, whether there is exposure to critical security vulnerabilities, increasing the customer’s risk profile even further.
-
-Here’s an example of how the BYOH approach with Cisco IQ helps a Cisco partner with the first step in that chain (Figure 3). We have an internal demo account in the Cisco IQ production environment, which our teams use to validate and demo scenarios like this. The Cisco IQ UI shows that around 59% of the assets in that account are without support coverage, and you can click through to the full list and details.
-
-In the example below, we leverage BYOH with Cisco IQ and ask the same question in Claude Code, Codex and Cursor: “Out of my IQ Prod environment (available via Cisco IQ MCP server, XRE account), what’s the percentage of all assets (devices and components) without support coverage as of today?”
-
-Figure 3: The same question asked from Claude Code (in VS Code), Codex and Cursor (left to right), each answered from Cisco IQ through the MCP Server. The models used appear in each screenshot.
-
-The point of Figure 3 is not the answer itself. All three harnesses arrived at around 59%, because they all drew from the same trusted Cisco IQ context. What differed was how they got there. Each harness and model reasoned its own way through the data and raised its own observations along the way. For the partner, that means different insights on the same facts, and new perspectives to enrich the proposal and the engagement with the customer.
-
-MCP matters here because it is an open standard, not a Cisco invention. This way, partners are not locked into one AI vendor to work with Cisco IQ, and they can switch harnesses and AI models as the field moves.
-
-The partner chooses the harness. Cisco IQ provides the trusted context and the guardrails. Together, they let a partner move from reacting to customer requests to acting proactively, before the customer asks, with advice shaped by that customer’s own environment, rather than generic best practice.
-
-What I Would Do As A Partner
-
-Three suggestions, from an architecture point of view.
-
-Find out which harnesses your own teams already use. BYOH is probably already happening in your organization. It’s better to design for it than to discover it.
-
-Start with read-only. Let harnesses ask questions of Cisco IQ as a trusted context source before you let them change anything. Earn the right to automate.
-
-Treat trusted context as an asset. The value of a harness is limited by the quality of what it can reach. Customers will judge your AI work as a Cisco partner by how grounded it is, not by which model you picked.
-
-BYOH will move faster than BYOD did. And for Cisco partners, it is less of a risk to contain than a flexibility to use. Your people keep the harness, and the models, they are most productive with. Cisco IQ gives that harness the customer’s real context, under the customer’s rules. That combination is what makes proactive and personalized service possible at the partner scale.
-
-And if you want a place to start, the Cisco Builders Challenge kicks off early next year to reward partners who build new managed services on Cisco IQ. Bringing your own harness is a good way to build them."
 e63bcad72baf,24df361d8ba0,2026-11-12 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,Vulnerability Management,Article,Never be afraid to ask questions,https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/,"Start by addressing the actively exploited Outlook vulnerability (CVE-2026-124194), the Google Chrome vulnerability, and the critical RCEs in externally facing or core services...","Welcome to this week's edition of the Threat Source newsletter.
 
 Back in college, I took an anthropology course called “Peoples and Cultures of Southeast Asia.” While the title sounded like your everyday anthro course, this one was a little different. It had fewer students, maybe around 10, and took place from 7 – 9 p.m., most college kids’ nightmare — but it was the perfect time of day to videochat with Malaysian students on the other side of the globe with a 12-hour time difference.

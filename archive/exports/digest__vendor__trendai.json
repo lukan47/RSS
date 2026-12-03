@@ -1,9 +1,25 @@
 {
   "vendor": "TrendAI",
-  "generated": "2026-12-04 00:29 PHT",
-  "timestamp": "2026-12-03T16:35:20.536154+00:00",
-  "article_count": 15,
+  "generated": "2026-12-04 05:29 PHT",
+  "timestamp": "2026-12-03T21:35:21.994907+00:00",
+  "article_count": 13,
   "articles": [
+    {
+      "id": "b1b53c9dd5ac",
+      "story": "b1b53c9dd5ac",
+      "podcast": false,
+      "date": "2026-12-03T18:47:01+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "TrendAI",
+      "source": "Google News: KPMG",
+      "title": "CrowdStrike Zscaler Deal, Cloud One Breach: Week Cybersecurity",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUmp1UG9sWHZua1BsTGd5YTZMYU9hVHpHTWcyaC1veDBZNlZGaTFDd2RrRTF5bWNxWGcwa1FiZWU5bkVOZGtqUXdsd0pHOUJSdkxlZXFfc3NWUFJLdU1kNGJldFYxa1Y4dkRkMlhvNUJsLS1RSnozZGNsdHJUbVZOQXdMaERTZ0ltcnY0MktnX2s5aXk1ZlczN003WHNQRzQ1SnQxTkkzVG1TY0U?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
     {
       "id": "b9090174b740",
       "story": "b9090174b740",
@@ -174,54 +190,6 @@
       "source": "ZDI Published Advisories",
       "title": "ZDI-26-980: TrendAI Vision One Security Agent Origin Validation Error Local Privilege Escalation Vulnerability",
       "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-980/",
-      "context": "An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability",
-      "modules": [
-        "Vulnerability Management"
-      ],
-      "full_text": "Vulnerability Details\n\nThis vulnerability allows local attackers to escalate privileges on affected installations of TrendAI Vision One Security Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.\n\nThe specific flaw exists within the Apex One NT Listener service. The issue results from insufficient validation of the origin of commands. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM.\n\nAdditional Details\n\nTrendAI has issued an update to correct this vulnerability. More details can be found at: https://success.trendmicro.com/en-US/solution/KA-0024778\n\nDisclosure Timeline\n\n2026-05-21 - Vulnerability reported to vendor\n\n2026-11-13 - Coordinated public release of advisory\n\n2026-11-13 - Advisory Updated\n\nCredit\n\nLays (@_L4ys) of TRAPA Security"
-    },
-    {
-      "id": "ec20ee550f13",
-      "story": "ec20ee550f13",
-      "podcast": false,
-      "date": "2026-11-13T00:00:00-06:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "TrendAI",
-      "source": "ZDI Published Advisories",
-      "title": "ZDI-26-979: TrendAI Vision One Security Agent Origin Validation Error Local Privilege Escalation Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-979/",
-      "context": "An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability",
-      "modules": [
-        "Vulnerability Management"
-      ],
-      "full_text": "Vulnerability Details\n\nThis vulnerability allows local attackers to escalate privileges on affected installations of TrendAI Vision One Security Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.\n\nThe specific flaw exists within the Apex One NT Listener service. The issue results from insufficient validation of the origin of commands. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM.\n\nAdditional Details\n\nTrendAI has issued an update to correct this vulnerability. More details can be found at: https://success.trendmicro.com/en-US/solution/KA-0024778\n\nDisclosure Timeline\n\n2026-05-21 - Vulnerability reported to vendor\n\n2026-11-13 - Coordinated public release of advisory\n\n2026-11-13 - Advisory Updated\n\nCredit\n\nLays (@_L4ys) of TRAPA Security"
-    },
-    {
-      "id": "5fd8a29dbc46",
-      "story": "5fd8a29dbc46",
-      "podcast": false,
-      "date": "2026-11-13T00:00:00-06:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "TrendAI",
-      "source": "ZDI Published Advisories",
-      "title": "ZDI-26-978: TrendAI Vision One Security Agent Origin Validation Error Local Privilege Escalation Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-978/",
-      "context": "An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability",
-      "modules": [
-        "Vulnerability Management"
-      ],
-      "full_text": "Vulnerability Details\n\nThis vulnerability allows local attackers to escalate privileges on affected installations of TrendAI Vision One Security Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.\n\nThe specific flaw exists within the Apex One NT Listener service. The issue results from insufficient validation of the origin of commands. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM.\n\nAdditional Details\n\nTrendAI has issued an update to correct this vulnerability. More details can be found at: https://success.trendmicro.com/en-US/solution/KA-0024778\n\nDisclosure Timeline\n\n2026-05-21 - Vulnerability reported to vendor\n\n2026-11-13 - Coordinated public release of advisory\n\n2026-11-13 - Advisory Updated\n\nCredit\n\nLays (@_L4ys) of TRAPA Security"
-    },
-    {
-      "id": "347260379612",
-      "story": "347260379612",
-      "podcast": false,
-      "date": "2026-11-13T00:00:00-06:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "TrendAI",
-      "source": "ZDI Published Advisories",
-      "title": "ZDI-26-977: TrendAI Vision One Security Agent Origin Validation Error Local Privilege Escalation Vulnerability",
-      "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-977/",
       "context": "An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability",
       "modules": [
         "Vulnerability Management"

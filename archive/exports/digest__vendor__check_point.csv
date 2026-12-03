@@ -1,4 +1,81 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+3ec60dc82a67,3ec60dc82a67,2026-12-03 19:24 UTC,General Security News,Check Point,Check Point Blog,AI Security; Compliance Management; Data Security Posture Management; Network Security,Article,Post-quantum cryptography: what happened and what to do this week,https://blog.checkpoint.com/security/post-quantum-cryptography-what-happened-and-what-to-do-this-week/,"Why it matters now AI is improving the math of attacks, not only the hardware","This week the NSA told the organizations that run national security systems, and the vendors that supply them, to move to post-quantum cryptography (PQC) now. The warning sounds like an emergency, but nothing published shows a break in the encryption in use today.
+
+What changed is the pace. The move to PQC now has a deadline, and because this will take years to complete, the planning has to start today as a project with a schedule instead of a scramble.
+
+Below, we explain what happened this week, why it matters to your business, where Check Point stands, and the six steps to take next, the first two of which you can start right away.
+
+Two things happened this week
+
+Two separate events landed within days of each other, and they are easy to read as one story.
+
+A published attack that cannot be run. On November 30, Anthropic published research describing a theoretical quantum attack on the lattice math behind ML-KEM and ML-DSA, the NIST post-quantum standards. Anthropic says the results have no practical effect on today’s systems but lower long-term confidence in this type of math.
+
+A warning about something not published. On December 2, the NSA told the owners, operators, and vendors of national security systems to speed up their move to PQC, pointing to new cryptography findings disclosed by frontier AI companies. The NSA, CISA, and the Office of the National Cyber Director say these pose no immediate, widespread threat.
+
+We do not know what was shared, and the government has not said whether its warning refers to the published research, but the guidance is the same either way.
+
+Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement backing the NSA guidance.
+
+The destination has not changed and is still the NIST post-quantum standards, but the pace has. A June 2026 executive order sets federal PQC deadlines for 2030 and 2031. These dates will almost certainly move earlier.
+
+Why it matters now
+
+AI is improving the math of attacks, not only the hardware. That changes how long any algorithm can be trusted, and since many systems were built to use a single algorithm for years, organizations now need to replace algorithms, keys, and certificates far more often than they planned.
+
+Beyond that, four practical issues make waiting costly:
+
+Data copied today can be read later. Attackers are already copying encrypted data they cannot read yet so they can decrypt it later, which puts any information that must stay private for years at risk today, even if you upgrade the connection afterward.
+
+Encryption does two jobs. It keeps data private while it travels, and it proves that a message or transaction is genuine and unchanged. A bank needs both to protect a customer’s login and to confirm that a payment is authorized, and because each job relies on different keys and certificates, each needs its own upgrade plan.
+
+Cryptography changes slowly. A software patch can often be applied in days, while a cryptography change can involve older systems, business partners, and features built into devices years ago.
+
+Equipment bought today can lock in risk. The security built into a device’s hardware and firmware is hard to update after purchase, so equipment bought without post-quantum support may need to be replaced early.
+
+Every organization also depends on others, since customer data sits with many companies and partners and each of them upgrades at its own pace.
+
+Where Check Point stands
+
+We began preparing for this change in 2024, and many Check Point customers can already turn on post-quantum protection on the hardware they own.
+
+ML-KEM. Check Point products already use ML-KEM, the NIST-standardized post-quantum algorithm for key exchange. This includes ML-KEM-1024, the security level the NSA names.
+
+Where you can use it. Customers can use post-quantum key exchange today for site-to-site VPN, remote access VPN gateways, and management communication.
+
+Visibility. We inspect HTTPS traffic that uses post-quantum encryption, so security teams keep visibility as browsers and servers adopt it.
+
+Hybrid mode. Connections continue with partners whose systems do not support post-quantum encryption yet.
+
+What is next. We are working toward the full set of algorithms the NSA has approved.
+
+Our approach is cryptographic agility: you can change algorithms without rebuilding everything around them. Confidence in any single algorithm just got a little lower, so the ability to switch matters as much as the choice you make today.
+
+What to do next: six steps
+
+Moving to PQC is a planned project with deadlines rather than an incident response, and you can begin the first two steps this week.
+
+Make an inventory. List every place you use cryptography, including VPNs, TLS, certificates, and software and firmware signing, and record which algorithm each system uses.
+
+Turn on post-quantum protection where your products support it. Start with the connections that carry information that must stay confidential for years.
+
+Use the strongest settings available. Choose the highest post-quantum security level your systems support, such as ML-KEM-1024 for key exchange, and move TLS services to TLS 1.3.
+
+Check the default settings. Find where connections can fall back to conventional key exchange, and decide where that is still acceptable.
+
+Plan for certificates and signing. Set a timeline to reissue certificates and update the keys that sign software and firmware, which usually takes the longest.
+
+Plan for systems that cannot be upgraded. Set a replacement date for each one based on its remaining service life and its vendor, and until then keep these systems separate from the rest of the network and monitor them.
+
+Plan for change, not panic
+
+A few mistakes are common at this stage. Some organizations wait for details of the AI findings before acting, even though the guidance is the same either way. Others treat the moment as an emergency, although nothing in use today is known to be broken, and still others stop at the VPN when most of the work involves certificates and signing.
+
+The last mistake is betting on a single algorithm. Confidence in any one of them can change, so the better approach is to build in agility now, which turns the next change into a routine update instead of a project.
+
+Wherever you are starting from, two moves belong in this week: find where you use encryption, and turn on post-quantum key exchange on the links that carry your longest-lived data.
+
+To learn more, read the NSA’s advisory and talk to your Check Point team about your migration plan."
 a9c971ae902a,292764c48b45,2026-12-03 14:32 UTC,Business & Industry News,Check Point,Check Point Blog,Email and Collaboration Security; AI Security,Article,Check Point Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security,https://blog.checkpoint.com/security/check-point-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/,"What we believe sets Check Point apart Powerful email threat protection: AI-powered security helps prevent phishing, ransomware, account takeover, BEC, and zero-day attacks","We are excited to share that Check Point has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for the third consecutive year. Check back for a complimentary copy of the full report soon! We believe this recognition reflects our continued investment in prevention-first email security, protecting both employees and the AI assistants that now read and act on email.
 
 What we believe sets Check Point apart
@@ -1311,255 +1388,6 @@ Check Point Research has identified a 28% increase in weekly cyberattacks agains
 Researchers exposed how Russian cyberespionage group Cold Relic exploited a cloud compromise at one US organization to infiltrate another through trusted-contact impersonation. Across both intrusions, attackers stole employee directories, emails, cloud files, and credentials, using the information to develop convincing phishing messages targeting connected organizations.
 
 The post 23rd November – Threat Intelligence Report appeared first on Check Point Research."
-6920847b4ce5,f8957f18a934,2026-11-19 19:12 UTC,Vulnerabilities & Patching,Check Point,Check Point Blog,Vulnerability Management,Article,New PHP Vulnerabilities: What Organizations Need to Know and How Check Point Customers Are Protected,https://blog.checkpoint.com/security/new-php-vulnerabilities-what-organizations-need-to-know-and-how-check-point-customers-are-protected/,CVE-2026-129289: the risk CVE-2026-129289 is a critical PHP vulnerability that lets an attacker smuggle a malicious request inside a malformed HTTP request,"On November 19, 2026, A series of recently disclosed vulnerabilities in PHP has put one of the world’s most widely deployed web technologies under renewed scrutiny.
-
-The most significant issues, CVE-2026-109618 and CVE-2026-109619, are critical remote code execution vulnerabilities that can allow an unauthenticated attacker to execute code on vulnerable PHP systems. CVE-2026-109618 carries a CVSS 4.0 score of 9.2 and has since been added to the CISA Known Exploited Vulnerabilities catalog.
-
-A third issue, CVE-2026-115560, was disclosed shortly afterward. It involves a more specific PHP configuration and should be considered separately from the two original PHP2Shell vulnerabilities. Public reporting indicates PHP recommended temporarily disabling session upload progress for the affected configuration while awaiting the regular fix.
-
-It lands just four weeks after PHP2Shell (CVE-2026-109618 and CVE-2026-109619), which attackers began exploiting within hours of disclosure. No exploitation of the new flaws has been reported so far. Given how fast PHP2Shell went from patch to attack, we don’t expect that window to stay open for long.
-
-Check Point customers remain protected
-
-Check Point has released IPS protections against attempts to exploit these PHP remote code execution vulnerabilities. Customers should ensure that their Security Gateways are running the latest IPS update and that the relevant protections are enabled in Prevent mode.
-
-Check Point;s PHP Remote Code Execution advisories : CPAI-2026-15172 CPAI-2026-15184 covers CVE-2026-109618, CVE-2026-109619 and CVE-2026-115560 and is rated Critical.
-
-CVE-2026-129289: the risk
-
-CVE-2026-129289 is a critical PHP vulnerability that lets an attacker smuggle a malicious request inside a malformed HTTP request. This can bypass server access controls and lead to remote code execution.
-
-How Check Point protects against it
-
-Check Point Gateways prevent this attack by dropping non-compliant HTTP traffic. For full protection:
-
-Make sure the Non Compliant HTTP inspection setting is activated and installed with the Access policy.
-
-For HTTPS traffic, also enable HTTPS Inspection.
-
-(Add here)
-
-Importantly, IPS protection provides an additional layer of defense, but it does not replace updating PHP itself. Organizations should patch vulnerable installations as quickly as possible.
-
-Here is what we know by now, who is exposed, and what to do about it.
-
-What do we know by now
-
-All seven critical flaws carry a CVSS 4.0 score of 9.2, and every one of them depends on specific configuration or runtime conditions. Several can lead to remote code execution (RCE).
-
-CVE
-
-Component
-
-Branches
-
-What has to be true
-
-CVE-2026-129289
-
-PHP-FPM request smuggling
-
-8.2–8.5
-
-The web server reuses FastCGI connections, and the app opens php://input without reading it fully. Can lead to unauthenticated code execution.
-
-CVE-2026-115560
-
-Sessions (serializer mismatch)
-
-8.2–8.5
-
-Session upload progress is on and session data is read with mismatched serializers. Left open by the October PHP2Shell fixes.
-
-CVE-2026-126714
-
-Sessions (default files handler)
-
-8.2–8.5
-
-An interrupted session write plus attacker influence over session data.
-
-CVE-2026-129496
-
-Date / timezone cache
-
-8.2–8.5
-
-A startup warning is logged (for example, an invalid date.timezone), then an early request warning hits a fresh worker.
-
-CVE-2026-129474
-
-Engine (use-after-free)
-
-8.5 only
-
-fatal_error_backtraces=1 (the 8.5 default) with zend.exception_ignore_args=0.
-
-CVE-2026-129182
-
-Engine (shutdown)
-
-8.5 only
-
-A fatal error while PHP restores memory-limit or zlib settings at shutdown.
-
-CVE-2026-129481
-
-Sessions (cleanup)
-
-8.3–8.5
-
-A fatal error in a callback during session cleanup.
-
-Furthermore:
-
-This is PHP2Shell’s unfinished business. CVE-2026-115560 was left open by the October patches, and CVE-2026-129182 and CVE-2026-129481 extend the fixes for CVE-2026-109619.
-
-Session upload progress is now off by default. This is the feature PHP2Shell abused. Servers that set it explicitly keep it on.
-
-A local path to root. CVE-2026-129291 (high) lets an attacker who can run code in a PHP-FPM worker execute commands with the FPM master’s privileges, which is often root.
-
-The release also fixes bugs in PHP-CGI, PHAR signature checks, SOAP and the HTTP stream wrapper. Full technical advisories are published on the PHP project’s GitHub.
-
-Who’s exposed
-
-Any server running PHP 8.2 through 8.5 below the fixed versions is affected. Whether a given flaw is reachable depends on how PHP is deployed. The setups at highest risk:
-
-PHP-FPM behind connection-reusing front ends. Nginx with fastcgi_keep_conn on, or Apache mod_proxy_fcgi with enablereuse=on (CVE-2026-129289). Reuse is off by default in both, so check custom configs and includes.
-
-Apps that keep session upload progress on and mix serializers (CVE-2026-115560), for example code that switches session.serialize_handler at runtime.
-
-PHP 8.5 deployments not using the production php.ini template, where zend.exception_ignore_args is left at 0 (CVE-2026-129474).
-
-Shared hosting and multi-tenant FPM pools, where one tenant’s code could escalate to the FPM master’s privileges (CVE-2026-129291).
-
-php-cgi with particular web server path mappings (CVE-2026-129538).
-
-Two groups are easy to miss:
-
-End-of-life PHP. PHP 8.1, 8.0 and 7.4 get no official release. The PHP security team published minimal source backports, and some vendors are shipping their own. PHP 8.2 itself reaches end of life on December 31, 2026.
-
-PHP you didn’t install. Vendor products, appliances, admin portals and container base images often bundle their own PHP runtime. PHP2Shell showed that attackers go after exactly these edge-facing systems.
-
-Organizations should look for PHP across:
-
-Internet-facing websites and web applications
-
-WordPress, Drupal, Joomla, Magento and other PHP-based environments
-
-PHP-FPM and Apache/mod_php deployments
-
-Shared hosting infrastructure
-
-Containers and cloud workloads
-
-Hosting and administration platforms
-
-Commercial applications and appliances that bundle PHP
-
-Legacy systems running unsupported versions of PHP
-
-What needs to be done
-
-Upgrade PHP to 8.5.13, 8.4.28, 8.3.37 or 8.2.36. Linux distributions often backport fixes without changing the version number, so check the package changelog for the CVE IDs instead of relying on php -v.
-
-If you can’t patch today, apply the interim mitigations:
-
-Disable session upload progress: set session.upload_progress.enabled=0 in php.ini or the FPM pool config. It can’t be changed with ini_set(). Restart all workers and verify the value through the web server, not the CLI. Uploads still work; only server-side progress bars stop.
-
-Turn off FastCGI connection reuse (fastcgi_keep_conn in Nginx, enablereuse in Apache).
-
-Disable catch_workers_output in PHP-FPM pools.
-
-On PHP 8.5, set zend.exception_ignore_args=1.
-
-For end-of-life PHP, apply your vendor’s backported fixes or the PHP security team’s source backports, and schedule the migration.
-
-What should organizations do
-
-Find every PHP instance
-
-Inventory PHP across the environment.
-
-Start with internet-facing systems, but include containers, cloud workloads, third-party products, appliances and applications that may bundle PHP internally.
-
-Organizations using external hosting providers should also confirm which PHP version the provider is actually running.
-
-Patch PHP, not just the application
-
-Move supported PHP branches to their appropriate fixed releases.
-
-Do not assume that updating WordPress, Drupal, Magento or another CMS resolves the issue. The underlying PHP runtime must be addressed.
-
-After updating, restart PHP-FPM, Apache or the relevant web service and verify that the patched PHP version is actually running.
-
-Treat unsupported PHP as a priority
-
-Older versions create a different remediation challenge.
-
-PHP’s current lifecycle information shows that PHP 8.1 and earlier are end-of-life. See PHP’s official branch status. [php.net]
-
-For those systems, administrators should check whether their Linux distribution or commercial vendor provides a maintained backport. Where that isn’t possible, migration or isolation should be prioritized.
-
-Reduce exposure where immediate patching isn’t possible
-
-Where vulnerable systems cannot immediately be updated:
-
-Restrict internet access.
-
-Apply access controls where possible.
-
-Segment affected web servers from sensitive internal systems.
-
-Limit unnecessary outbound connectivity.
-
-Consider temporarily taking particularly exposed systems offline.
-
-These measures reduce risk, but they are not substitutes for applying the appropriate PHP security update.
-
-Make sure preventive protections are enabled
-
-Check Point customers should update IPS and verify that the PHP Remote Code Execution protections are active.
-
-The Check Point advisory provides the applicable protection and configuration guidance for Security Gateway customers. Check Point PHP Remote Code Execution protection. [advisories…kpoint.com]
-
-This follows CPR’s earlier operational guidance to keep critical IPS protections updated and use Prevent mode after appropriate validation. [COMMS week…y catch up | Teams]
-
-Don’t stop at patching. Look backward.
-
-Patching closes the vulnerability, but it does not determine whether the system was compromised before it was patched.
-
-That consideration is particularly important now that CVE-2026-109618 appears in CISA’s Known Exploited Vulnerabilities catalog. See the NVD/CISA status. [nvd.nist.gov]
-
-Security teams should therefore investigate vulnerable or previously vulnerable systems for indicators such as:
-
-Web server or PHP processes unexpectedly spawning shells
-
-New or unfamiliar PHP files appearing in web roots
-
-Unexpected outbound connections from web servers
-
-Unusual HTTP requests to PHP endpoints
-
-PHP worker crashes or unexplained service restarts
-
-These behaviors are consistent with the hunting guidance developed in CPR’s PHP2Shell_Threat_Report_CVE-2026-109618_109619. [PHP2Shell_…618_109619 | PDF]
-
-How Check Point protects customers
-
-Check Point has released IPS protections covering both CVE-2026-109618 CVE-2026-109619 Customers with IPS enabled on Check Point Security Gateways are protected.
-
-Stay up to date with the Vulnerability Response Point
-
-When critical vulnerabilities hit, head to the Check Point Vulnerability Response Point for live research as events unfold. It helps you understand:
-
-What’s at risk
-
-What to patch
-
-How to stay protected
-
-Check Point Research continues to monitor for exploitation and will update this post as more becomes known."
 db3005fbf30b,db3005fbf30b,2026-11-19 13:19 UTC,Vulnerabilities & Patching,Check Point,Check Point Research,AI Security; Endpoint Security; File Security,Article,30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerable,https://research.checkpoint.com/2026/30-years-of-gatekeeper-asymmetry-doom-the-paradox-that-makes-powerful-llms-more-vulnerable/,"Detection models gradually advanced and became more powerful: first an ineffectual shrug, then calculating the domain entropy to catch xrewrgfuvhnadfsajkaldsfj","Abstract
 
 We give an exposition for a principle of gatekeeper asymmetry doom in information security, which states that “If the system vetting adversarial input has strictly less power than the system processing that input, without leveraging some hard problem, this will inevitably lead to doom.” We list a variety of examples where one can see this principle in action, including the limits of static binary classification, the proliferation of sandbox evasions and our own ‘PuzzleMask’ research for bypassing external AI guardrails, as well as a short exposition of how the Time Hierarchy Theorem also exemplifies this same principle. We conclude with a recommendation that “doomed” attack surfaces should be noticed and the gap be narrowed down as much as possible, by upgrading gatekeeper power or making use of its existing power more comprehensively. We note that frontier LLMs (with scaffolding, extended reasoning, code execution in the chain of thought, and so on) have significant power in this sense and can meaningfully contribute to narrowing “doom” gaps, though ultimately, they themselves are still subject to this principle.

@@ -1,8 +1,8 @@
 {
   "vendor": "Trellix",
-  "generated": "2026-12-04 00:29 PHT",
-  "timestamp": "2026-12-03T16:35:20.527547+00:00",
-  "article_count": 17,
+  "generated": "2026-12-04 05:29 PHT",
+  "timestamp": "2026-12-03T21:35:21.986827+00:00",
+  "article_count": 16,
   "articles": [
     {
       "id": "2734dfc2020b",
@@ -207,22 +207,6 @@
       "source": "Google News: Trellix",
       "title": "Vanderbilt cybersecurity incident impacting campus devices and systems",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iU2Z0SHZwUHVWMXp4dkt0YVJubTk0WE93WnJNQzRkLVBjWERaRXRyN0lqTUVoSUZvNkNSbFFNOTlPamlBbEQxU05wc2NnYUl5QlZ4NXRWTHlSUTZPQ2Y2czRfWDZ3QTcyTHA2XzhWMEw?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "d547430f0e88",
-      "story": "d547430f0e88",
-      "podcast": false,
-      "date": "2026-11-09T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Trellix",
-      "source": "Google News: Trellix",
-      "title": "Ajay Gulati - ZeroStack Co-founder; CEO, Kitecyber",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE04RTh3ZVhRMGI3bV9sclVCV1ZMZHRySGI0V3RZQk43TUhKQ1ZVYVRLRmpkTXV1MzRZME1ZZVVJVkpiUWFJcVE?oc=5",
       "context": "",
       "modules": [
         "N/A"

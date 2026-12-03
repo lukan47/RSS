@@ -1,4 +1,270 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+eb12b0a0f53e,eb12b0a0f53e,2026-12-03 17:56 UTC,General Security News,Microsoft Security,Bitdefender Business Insights,Other/General,Article,Bitdefender Statement on Cryptographic Resilience and Post-Quantum Readiness,https://businessinsights.bitdefender.com/bitdefender-cryptographic-resilience-post-quantum-readiness,"This includes evaluating cryptographic dependencies, assessing potential exposure to emerging threats, and identifying appropriate migration paths towards post-quantum cryptography","December 3, 2026
+
+Bitdefender has long recognized the implications of emerging technologies for cryptographic security, maintains a dedicated team of post-quantum researchers, and has adopted crypto-agility as a strategic principle across its products and services.
+
+Recent advances in artificial intelligence and cryptographic research, along with the December 2, 2026, advisory from the US National Security Agency (NSA), reinforce the importance of accelerating cryptographic readiness.
+
+As part of our ongoing product security strategy, Bitdefender has been conducting a cryptographic assessment across its GravityZone product portfolio and supporting infrastructure. This includes evaluating cryptographic dependencies, assessing potential exposure to emerging threats, and identifying appropriate migration paths towards post-quantum cryptography.
+
+Our assessment covers cryptographic mechanisms supporting secure communications, encrypted traffic inspection, software and update integrity, data protection and associated trust mechanisms.
+
+Bitdefender follows a standards-based, risk-driven approach to adopting new cryptographic technologies, taking into consideration security, performance, interoperability and backward compatibility. Our established product update and release processes provide a foundation for introducing cryptographic enhancements as requirements evolve.
+
+At this stage, Bitdefender recommends that customers maintain their products on current, supported versions and continue following established security best practices. We do not recommend disabling existing security controls solely in response to the recent advisory.
+
+We continue to closely monitor emerging research and guidance from relevant authorities and standards bodies. As our assessment progresses, we will communicate relevant findings, product-specific recommendations and implementation plans to customers and partners.
+
+Our strategic objective remains unchanged: to ensure the long-term cryptographic resilience of our products and services while maintaining the security, reliability and operational continuity our customers expect from Bitdefender.
+
+Bitdefender Post-Quantum Readiness FAQ
+
+Last updated: December 3, 2026
+
+1. Are Bitdefender products affected by the latest developments in cryptographic research?
+
+Bitdefender is actively assessing the potential implications of recent cryptographic discoveries across its products, services and supporting infrastructure.
+
+While publicly available information does not currently establish a practical, widespread compromise of existing cryptographic standards, we recognize the importance of these developments and are taking a proactive approach to assessing potential exposure.
+
+Should specific security risks be identified, Bitdefender will prioritize appropriate mitigation measures and communicate relevant guidance to customers and partners.
+
+2. What cryptographic standards do Bitdefender products currently use?
+
+Bitdefender products and services rely on established, industry-standard cryptographic algorithms and protocols for secure communications, authentication, digital signatures, data protection and software integrity.
+
+Specific cryptographic implementations vary depending on the product, component, operating environment and intended security function.
+
+Our ongoing assessment includes reviewing these implementations and their dependencies to inform future cryptographic enhancements.
+
+3. What is Bitdefender’s roadmap for post-quantum cryptography?
+
+Crypto-agility is an established strategic principle guiding the evolution of Bitdefender products and services. It is grounded in years of post-quantum research, led by a dedicated division.
+
+Bitdefender is evaluating the adoption of standardized post-quantum cryptographic algorithms and hybrid cryptographic mechanisms as part of its ongoing product security strategy.
+
+Implementation priorities will be determined based on security risk, technological maturity, performance, interoperability and backward compatibility.
+
+Bitdefender will communicate product-specific plans and timelines as technical assessments and engineering validation progress.
+
+4. How does Bitdefender protect the integrity of its software and security updates?
+
+Bitdefender employs cryptographic signing and verification mechanisms to protect the authenticity and integrity of its software and security updates.
+
+Given the fundamental importance of these mechanisms to product security, software signing, update verification and associated trust mechanisms are priority areas within our ongoing cryptographic assessment.
+
+Our objective is to maintain the integrity of the software delivery chain throughout the transition to new cryptographic standards.
+
+5. Does Bitdefender’s HTTPS inspection support post-quantum cryptography?
+
+Bitdefender recognizes the importance of preserving cryptographic security as applications and online services adopt post-quantum and hybrid TLS mechanisms.
+
+HTTPS inspection introduces specific considerations because cryptographic protocols may be negotiated independently on the client-facing and destination-facing connections.
+
+Our ongoing assessment includes evaluating these mechanisms, their interoperability with emerging cryptographic standards and potential differences across supported platforms.
+
+We will communicate validated product-specific capabilities and recommendations as the assessment progresses.
+
+6. Will customers need to make configuration changes or upgrade their Bitdefender products?
+
+No action is required at this time beyond keeping products on current, supported versions.
+
+Bitdefender's objective is to introduce cryptographic enhancements through established product update and release mechanisms wherever technically feasible, minimizing operational disruption and customer intervention.
+
+Some enhancements may depend on operating system capabilities, third-party components or other technical prerequisites.
+
+Should any customer action become necessary, Bitdefender will provide clear guidance in advance of any required configuration changes, product upgrades or other actions.
+
+7. How is Bitdefender assessing third-party cryptographic dependencies?
+
+Bitdefender's assessment encompasses both internally developed cryptographic implementations and relevant third-party dependencies, including software libraries, operating system components, external services and supporting infrastructure.
+
+We continue to monitor security developments and guidance from relevant technology providers, cybersecurity authorities and standards bodies.
+
+We will incorporate identified risks and dependencies into our mitigation and migration planning.
+
+8. Will Bitdefender provide a Cryptographic Bill of Materials (CBOM)?
+
+Bitdefender recognizes the increasing importance of cryptographic transparency in supporting customer risk assessments and post-quantum migration planning.
+
+As part of our ongoing assessment, we are evaluating appropriate mechanisms for documenting cryptographic dependencies and making relevant information available to customers and partners.
+
+Further information will be communicated as this initiative progresses.
+
+9. What should customers do today?
+
+Bitdefender recommends that customers:
+
+Maintain their Bitdefender products on current, supported versions.
+
+Continue applying relevant operating system and application security updates.
+
+Identify cryptographic dependencies across their own infrastructure and applications.
+
+Incorporate post-quantum readiness and crypto-agility into their broader security and technology strategies.
+
+Follow guidance from relevant cybersecurity authorities and standards bodies.
+
+Continuously monitor emerging cryptographic research and threats.
+
+Ongoing assessment of cryptographic implementations and dependencies.
+
+Prioritized adoption of appropriate cryptographic enhancements.
+
+Continued investment in crypto-agility and post-quantum readiness.
+
+Timely communication of relevant security findings, product enhancements and required customer actions.
+
+Bitdefender does not recommend disabling existing security controls or introducing broad HTTPS inspection exclusions solely in response to recent cryptographic developments.
+
+We will communicate any product-specific actions identified through our assessment through established customer and partner communication channels.
+
+10. What can customers expect from Bitdefender going forward?
+
+Customers can expect Bitdefender to continue taking a proactive, standards-based and risk-driven approach to cryptographic security, including:
+
+Continuous monitoring of emerging cryptographic research and threats.
+
+Ongoing assessment of cryptographic implementations and dependencies.
+
+Prioritized adoption of appropriate cryptographic enhancements.
+
+Continued investment in crypto-agility and post-quantum readiness.
+
+Timely communication of relevant security findings, product enhancements and required customer actions."
+ef8f3d7fd5c5,ef8f3d7fd5c5,2026-12-03 17:00 UTC,General Security News,Microsoft Security,Microsoft Security Blog,Identity Security Posture Management; Threat Intelligence,Article,What’s new in Microsoft Security: December 2026,https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/,"During a supported active-attack scenario, Microsoft Defender attack disruption can apply shielding actions based on available organizational, threat, and exploit signals","In this article
+
+Investigate and act on security signals with Microsoft Perception
+
+Protect vulnerable systems and local agents with Microsoft Defender
+
+Turn device findings into policy with Microsoft Intune
+
+Govern agent access and tenant configuration with Microsoft Entra
+
+Stay in the Loop
+
+Security teams need to turn findings into decisions they can defend: establish what happened across an attack, determine which vulnerabilities require immediate protection, and apply appropriate controls as AI agents interact with devices, data, and tools. Doing that work requires more than visibility. It requires enough context to choose a response and clear authority over what happens next.
+
+Many of the capabilities covered in this edition were introduced at Microsoft Ignite, November 17–20, 2026. This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams—from investigating an incident to managing device compliance and maintaining consistent controls across tenants.
+
+Here’s what’s new:
+
+Investigate and act on security signals with Microsoft Perception
+
+Turn more of your alerts into in-depth investigations
+
+For supported alert types, the Triage Agent in Microsoft Perception analyzes available signals, proposes a verdict, and provides supporting reasoning for analyst review. Teams can configure it to run automatically for selected alerts or start it manually. Supported examples include user-reported phishing, password spray, suspicious PowerShell commands, and suspicious OAuth applications. Based on Microsoft’s analysis of approximately 8 million alerts across specified Microsoft Defender workloads, approximately 80% of the analyzed alert volume was within Triage Agent coverage.1 Coverage varies by alert type and customer environment. Teams can configure automatic runs or start one from Defender, then review the reasoning and ask follow-up questions. The supported alert list is being updated in Microsoft Learn.
+
+Figure 1: Triage Agent workflow analyzing a successful MFA login alert in Microsoft Defender.
+
+But knowing which alerts matter is only the beginning. Analysts can launch the Attack Investigation Agent themselves or configure it to start automatically. Its investigation can span multiple alerts and incidents—not only those handled by triage.
+
+The agent analyzes available evidence to help reconstruct potential entry points, attack progression, and affected entities. Its report can bring together a timeline, observed scope and impact, investigation status, classification, and recommended response actions so analysts can decide what to do next.
+
+Figure 2: Attack Investigation Agent report for a resolved, high-severity incident.
+
+The investigation can analyze supported Microsoft and third-party data sources, including supported data from Okta and AWS, to help analysts investigate activity that crosses environments.
+
+Learn more about agentic investigation
+
+Test a new detection against the signals already in your environment
+
+New threat research raises a practical question for detection engineers: would existing rules catch the activity? The Detect emerging threats playbook starts with the Threat Intelligence Agent, which extracts indicators, attacker techniques, and Kusto Query Language (KQL) hunting queries. It also assesses how the threat relates to the organization’s industry and technology stack.
+
+Figure 3: Threat Intelligence Agent extracting indicators, techniques, and KQL queries from threat research.
+
+That intelligence then feeds the Detection Authoring Agent, which reviews existing rules for similar coverage. Where it finds a gap, the agent proposes a KQL-based detection and a Detection Coverage Report explaining the query and recommended analyst actions. The playbook can test the proposal against historical data to estimate alert volume and suggest tuning. Detection engineers can review the results, then open the recommendation in the custom detection wizard with key fields prefilled before deciding whether to save and activate it.
+
+Figure 4: Detection Coverage Report with a proposed KQL detection and recommended analyst actions.
+
+Focus exposure work on the weaknesses that matter
+
+Finding and prioritizing an exposure is only the first step; teams also need to decide how to reduce the risk. Now in preview, the Microsoft Perception Reduce exposure risk playbook uses the Risk Reduction Agent to consider exploitability, reachability, and asset criticality alongside the organization’s environment, then proposes an actionable plan. If patching is the right path, the Vulnerability Remediation Agent in Microsoft Intune can use that context and priority to build a specific, actionable plan grounded in the organization’s device state for IT to review and approve. If a patch cannot be deployed immediately, the playbook can instead propose a tailored, temporary shielding plan for approval. This helps security and IT move from a prioritized finding to a coordinated response while retaining control over changes to affected systems. Learn how agents and playbooks in Microsoft Perception can help teams move from identifying exposure to planning, approving, and validating risk-reduction actions: read the announcement.
+
+Give developers the evidence to find and fix exploitable code
+
+Codename MDASH, available in preview for eligible organizations, uses agent-assisted scanning to analyze supported code and identify potential security findings. It can correlate related findings and, in supported scenarios, attempt to reproduce a weakness with a triggering input so developers have additional evidence to evaluate and prioritize remediation. The Protect web app playbook can use MDASH findings with the Web App Pen Test Agent, in preview, to test weaknesses against a running application. The Run web pen test playbook supports broader, authorized testing without starting from a code finding.
+
+<br />
+
+Explore this interactive demo to see Microsoft Defender in action.
+
+Protect vulnerable systems and local agents with Microsoft Defender
+
+The foundation for agentic security
+
+The integrated SOC in Microsoft Defender brings security information and event management (SIEM) and threat protection together to provide the foundation for the agentic security operations center (SOC). It gives people and agents shared context and the ability to see, understand, and act across the environment, so the security stack works as one system. Its core capabilities including case management, playbooks, workbooks, user and entity behavior analytics (UEBA), workspace creation, and third-party data ingestion are generally available.
+
+An expanded set of SIEM capabilities, including 90 days of built-in Defender data retention are in preview for eligible Defender customers. Existing Microsoft Sentinel customers can also opt in to ISOC.
+
+Learn more about ISOC
+
+Figure 5: Integrated SOC experience in Microsoft Defender.
+
+Shield vulnerabilities adversaries could exploit during an attack
+
+Attackers may exploit some vulnerabilities before organizations can fully deploy a patch. Vulnerability shielding, in preview, applies targeted, temporary protections to supported vulnerable systems while teams work toward permanent remediation. During a supported active-attack scenario, Microsoft Defender attack disruption can apply shielding actions based on available organizational, threat, and exploit signals. Vulnerability shielding is not a replacement for patching, but an additional layer of temporary protection while teams work toward patching.
+
+Inspect local AI agent activity before malicious instructions take effect
+
+Local AI agents can read files, call tools, and act with a person’s access. If an agent encounters malicious instructions hidden in content it reads, those instructions can influence its next action. Microsoft Defender inspects local AI agent activity for such threats. Administrators can select Audit or Block mode to investigate detected activity or attempt to block supported malicious instructions and risky actions before the affected action is completed.
+
+Local AI agent runtime protection on Windows is generally available for supported agents. Customers should consult current product documentation for the supported agent list, technical requirements, regional availability, and applicable licensing.
+
+Read more about vulnerability shielding and local AI agent protection.
+
+Turn device findings into policy with Microsoft Intune
+
+Make an unapproved local agent a device-compliance decision
+
+Discovering an AI agent on a managed device should lead to a clear policy decision. Now in public preview, Microsoft Intune can use its app inventory and Microsoft Agent 365 to discover local agents, apply software compliance policy to mark devices running specific unapproved agents noncompliant such that Microsoft Entra Conditional Access policies can restrict those devices from company data. For an endpoint administrator, the sequence is concrete: identify the agent, determine whether it is approved, apply policy that affects compliance, and guide employees back to a compliant state. Read our guide to governing local AI agents on the endpoint.
+
+For approved agents detected by Defender, Intune policies can also define boundaries on files and network access through Microsoft Execution Containers (MXC). Learn more about MXC and building Windows for AI work.
+
+Assess Windows devices against Center for Internet Security (CIS) standards
+
+Intune’s CIS audit support for Windows devices is intended to give administrators an assessment of device compliance against security standards without a separate auditing tool.2 The capability requires Advanced Analytics, which is included in Microsoft 365 E3, E5, and E7. Now available in preview for commercial customers in addition to Microsoft 365 Government Community Cloud High (GCC High) and Department of Defense (DoD), endpoint teams preparing their audit work can use those assessments to see which managed Windows devices need attention rather than collecting the same information in a separate process. Learn more about CIS and Security Technical Implementation Guides (STIGs) published by the Defense Information Systems Agency (DISA) audit baselines.
+
+Explore your device estate and prioritize remediation work
+
+Endpoint administrators often start with a question about a device estate rather than a predefined report. Perception allows them to have a conversational chat using natural language to examine Intune data and security recommendations, analyze the results, and create reusable reports. The Vulnerability Remediation Agent addresses a different step: identifying Common Vulnerabilities and Exposures (CVEs) based on signals from Defender across managed devices, prioritizing the devices that need action, and helping coordinate remediation. These are private preview Perception workstreams, not generally available Intune features. Read about how Perception helps IT drive outcomes and scale.
+
+Learn more about Microsoft Intune updates
+
+Govern agent access and tenant configuration with Microsoft Entra
+
+Give a discovered agent an identity distinct from its user
+
+An administrator needs to distinguish an agent’s activity from the activity of the person using it. In preview, Microsoft Entra Agent ID can be assigned to discovered local agents, starting with GitHub Copilot CLI and Claude Code. That distinction gives identity teams a more precise account of which agent is requesting access, rather than attributing every action to the human account alone.
+
+Control which tools an agent can reach
+
+An agent’s connection to a tool is another access decision. Microsoft Entra Global Secure Access’ MCP firewall, in preview, controls access to Model Context Protocol (MCP) servers, tools, resources, prompts, protocols, and transports. It gives administrators a way to specify what an agent may reach instead of treating every accessible tool as implicitly permitted. This tool-access control is distinct from assigning an agent an identity.
+
+Keep identity and security settings consistent across tenants
+
+When an organization manages multiple tenants, inconsistent configuration can be hard to find and correct. Entra resource policy and Cross-tenant configuration management in Microsoft Entra Tenant Governance are in preview. They provide a central experience to deploy, monitor, and manage supported identity and security resource configurations across participating tenants.
+
+Prepare to recover after an accidental identity change
+
+Organizations with demanding recoverability requirements need options when an accidental change or security incident disrupts identity operations. Microsoft Entra Backup and Recovery Premium is in preview and is designed to provide supported identity backup and recovery capabilities, including a stated 30-day retention period and integration with Microsoft 365 Backup. Organizations should evaluate the preview capabilities against their specific recovery and regulatory requirements.
+
+Explore Microsoft Entra updates
+
+Stay in the Loop
+
+Security teams need a clear account of what is changing across the portfolio and where those changes can strengthen their operations. In the Loop brings together the latest Microsoft Security updates and their implications for your security strategy. Explore earlier editions and check back for the next drop
+
+Get early access to the latest news and updates, directly from Microsoft’s experts at Microsoft’s RSAC Pre-Day, April 4, 2027, in San Francisco.
+
+To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
+
+1Based on Microsoft’s analysis of approximately 8 million alerts generated across Microsoft Defender workloads (identity, endpoint, email and collaboration, cloud apps, and cloud security), covering the highest-prevalence SOC-actionable alerts of low-to-high severity. Approximately 80% of alert volume was determined to be within Triage Agent coverage. This percentage represents aggregate coverage across the analyzed population and is not a guaranteed triage rate for an individual customer.
+
+2Assessments do not establish certification or guarantee compliance.
+
+The post What’s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog."
 db1df5a0cb4c,db1df5a0cb4c,2026-12-03 09:14 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Bleeping Computer,Identity Security Posture Management; Email and Collaboration Security; Threat Intelligence; Data Security Posture Management,Article,Device-code phishing campaign plants rogue devices in 305 Entra tenants,https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/,Researchers at managed detection and response company Huntress are tracking the campaign and say that the threat actor's objective appears to be data theft from company...,"Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.
 
 The operation started in November, and the attacker registered the devices to 326 Entra ID identities, allowing them to maintain access even after password resets.
@@ -4101,331 +4367,6 @@ Managed ITDR stops identity attacks in Microsoft 365 as they unfold, to deliver 
 Get full‑fidelity Microsoft security, operationalized for lean teams
 
 If your Microsoft tenant and Defender for Endpoint is already connected to Huntress, Huntress is now automatically leveraging the extended set of your Defender ecosystem data. If you're new to Huntress, book a demo and we'll walk you through how we help you maximize the value you receive from your Microsoft licensing."
-3e1184f2838a,3e1184f2838a,2026-11-17 00:08 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Email and Collaboration Security; Threat Intelligence; Endpoint Security,Article,High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors,https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/,"Enable Zero-hour auto purge (ZAP) to help retroactively neutralize phishing, spam, or malware messages that were delivered before new threat intelligence became available","In this article
-
-Phishing attack overview
-
-Attack chain overview
-
-Mitigation and protection guidance
-
-References
-
-Learn More
-
-On November 13, 2026, Microsoft Threat Intelligence observed a coordinated, high-volume phishing campaign targeting organizations across multiple sectors worldwide. The threat actors used phishing emails disguised as legitimate Microsoft 365 service-health notifications to lure recipients into clicking a malicious link. The messages created a false sense of urgency by claiming that emails had been held during a service disruption and would be deleted within 24 hours unless the recipient took action to restore them. This is consistent with historical attacker campaigns which continuously look for notable global events to exploit in their social engineering lures.
-
-Microsoft identified the threat actor’s use of specific sender domain names, randomized outage subjects, recipient-specific tracking links, and a common non-Microsoft destination to make the messages appear relevant while complicating simple pattern matching. We assess that the activity was likely credential phishing; however, the available evidence does not confirm credential capture, malware delivery, or post-compromise activity. Multiple threat actors may continue to look for ways to exploit notable global events in any social engineering pretext.
-
-If credentials were entered, organizations should consider the risk of account compromise, mailbox access, business email compromise, internal phishing, inbox-rule manipulation, and access to cloud collaboration data. Microsoft Defender blocks malicious domains used in this campaign, and Microsoft Defender for Office 365 blocks and quarantines phishing emails. We will continue to monitor this campaign and other related threats. Security teams can use Microsoft Defender for Office 365 and Microsoft Defender XDR capabilities to investigate messages, URLs, clicks, and potential follow-on activity.
-
-Phishing attack overview
-
-Microsoft analyzed the email lures sent on November 13, 2026: the emails used the subject pattern “Outage – <random token>” and display names built from a three-character, organization-style prefix followed by “Outage Notification” or “Service Health.”
-
-Example subject line:
-
-Outage – aF7vG6
-
-Example display names:
-
-MSF Outage Notification
-
-AMZ Service Health
-
-One example email body referenced a purported Exchange Online incident on November 12 and claimed that four messages were held after the outage. The urgency of a 24-hour deletion deadline and the prominent “RESTORE MESSAGES” call to action were intended to drive immediate interaction.
-
-The activity used distinct sender domains, including: moments-notice[.]com, planetmaison[.]com and newbooker[.]com. The messages also used email-delivery and link-tracking infrastructure to generate recipient-specific URLs. In multiple samples, click-tracking links led to reallifeaccounting[.]com or reallifeaccounting[.]com/themelist0.html.
-
-The sample set was link-based: no QR codes or non-EML attachments were observed, and Microsoft did not identify evidence of executable, archive, document, or other malware payload delivery. The off-brand destination and Microsoft 365 impersonation support an assessment of likely credential phishing, but the available evidence did not include the final page source, credential fields, credential-submission telemetry, or post-compromise activity. Microsoft therefore has not attributed the campaign to a named threat actor or malware family.
-
-Figure 1. Sample of one of the Microsoft 365 outage-themed phishing lures.
-
-Attack chain overview
-
-Figure 2. Observed attack chain for the Microsoft 365 outage-themed phishing campaign.
-
-Delivery: A user receives an email from the moments-notice[.]com, planetmaison[.]com or newbooker[.]com sender-domain cluster. The subject contains “Outage -” followed by a randomized string of character tokens. The body of the message includes a fake email conversation positioned to be hidden from the recipient and appears to be an attempt at mail filtering evasion.
-
-Impersonation: The message poses as a Microsoft 365 service-health notification, uses a target-specific display-name prefix, and references Exchange Online, Outlook, Teams, SharePoint, and Copilot.
-
-Social engineering: The lure claims that messages were held during an outage and will be deleted within 24 hours, creating urgency and fear of lost business email.
-
-User interaction: The recipient selects “RESTORE MESSAGES” or “TAKE ACTION”. A recipient-specific tracking URL records or routes the click.
-
-Redirect: The observed link chain leads to reallifeaccounting[.]com, including the path /themelist0.html in some samples.
-
-Assessed threat actor objectives: Microsoft assesses that the activity was likely intended to capture credentials. Credential submission and subsequent account compromise were not directly observed in the supplied evidence.
-
-Mitigation and protection guidance
-
-Immediate actions
-
-Messages in environments protected by Microsoft Defender for Office are currently blocked/quarantined, and we have not observed any indicators of compromise from this attack.
-
-However, organizations can consider taking the following steps:
-
-Search for and remove phishing messages. Search mail telemetry for the observed sender domains, display-name and subject patterns, lure phrases, tracking hosts, and destination domain. Quarantine matching messages and remove delivered copies in accordance with organizational response procedures.
-
-Identify users who clicked campaign links. Identify users who selected campaign links. Review click telemetry, proxy logs, and browser or endpoint evidence to determine whether the destination was reached and whether credentials may have been entered.
-
-Reset credentials and investigate potentially compromised accounts For any user who may have entered credentials, reset the password, revoke active sessions and refresh tokens, and verify multifactor authentication registrations. Review the account for suspicious sign-ins, OAuth consent, new inbox or forwarding rules, delegate permissions, and unusual access to Exchange Online, SharePoint, OneDrive, or Teams.
-
-Block or closely monitor campaign infrastructure. Block or closely scrutinize reallifeaccounting[.]com and the observed /themelist0.html path while the activity is investigated. Avoid broadly blocking shared email-delivery infrastructure based only on this campaign; combine sender, content, URL, and behavioral signals to reduce collateral impact.
-
-Remind users how to verify legitimate service-health communications. Remind users that legitimate Microsoft 365 service-health communications do not direct them to non-Microsoft domains to recover held mail. Validate service issues through the Microsoft 365 admin center rather than through unsolicited email links.
-
-Ongoing hardening
-
-Require multifactor authentication and prioritize phishing-resistant methods, such as passkeys or security keys, where possible.
-
-Review and enable Safe Links and Safe Attachments policies in Microsoft Defender for Office 365.
-
-Enable Zero-hour auto purge (ZAP) to help retroactively neutralize phishing, spam, or malware messages that were delivered before new threat intelligence became available.
-
-Use Attack simulation training and ongoing awareness guidance to help users recognize outage-themed urgency, sender-domain mismatches, and requests to restore or release messages.
-
-Encourage users to report suspicious messages through the organization’s established Outlook reporting workflow so security teams and Microsoft can investigate quickly.
-
-Microsoft Security Copilot
-
-Security Copilot customers can use the standalone experience to create their own prompts or run the following prebuilt promptbooks to automate incident response or investigation tasks related to this threat:
-
-Incident investigation: Summarize related alerts and incidents and identify the affected users and devices.
-
-Microsoft User analysis: Review the activity of users who selected the campaign links. This includes sign-ins, MFA-method changes, inbox or forwarding rules, and OAuth grants.
-
-Note that some promptbooks require access to plugins for Microsoft products such as Microsoft Defender XDR or Microsoft Sentinel.
-
-Microsoft Defender XDR Threat analytics
-
-High volume phishing campaign uses Microsoft 365 Outage lures to target multiple industry sectors.
-
-Advanced hunting queries
-
-These sample queries search for campaign characteristics in Microsoft Defender XDR. Review the results in the context of your environment and adjust the indicators only after validation. The queries do not set a time range; use the advanced hunting time selector for the period you want to investigate.
-
-Find messages by sender domain or subject pattern
-
-This query searches for the observed sender-domain clusters and the randomized outage subject pattern.
-
-let campaignDomains = dynamic([ ""moments-notice.com"", ""em4493.moments-notice.com"", ""newbooker.com"", ""em.newbooker.com"" ]); EmailEvents | where SenderFromDomain in~ (campaignDomains) or Subject matches regex @""(?i)^(?:\[external\]\s*|\*external\*\s*)?outage\s*-\s*[a-z0-9]{6}$"" | project Timestamp, NetworkMessageId, RecipientEmailAddress, SenderFromAddress, SenderFromDomain, SenderDisplayName, Subject, DeliveryAction, DeliveryLocation | order by Timestamp desc
-
-Find messages containing campaign URLs
-
-This query identifies message URLs that contain the observed destination, click-tracking hosts, or tracking-pixel pattern, and joins the results to message metadata.
-
-let campaignUrlParts = dynamic([ ""reallifeaccounting.com"", ""u113727626.ct.sendgrid.net/ls/click"", ""url.newbooker.com/ls/click"", ""162.120.17.69:8080/t/v3."" ]); EmailUrlInfo | where Url has_any (campaignUrlParts) | project NetworkMessageId, Url, UrlDomain, UrlLocation | join kind=inner ( EmailEvents | project Timestamp, NetworkMessageId, RecipientEmailAddress, SenderFromAddress, SenderFromDomain, SenderDisplayName, Subject, DeliveryAction, DeliveryLocation ) on NetworkMessageId | project Timestamp, RecipientEmailAddress, SenderFromAddress, SenderFromDomain, SenderDisplayName, Subject, Url, UrlDomain, UrlLocation, DeliveryAction, DeliveryLocation, NetworkMessageId | order by Timestamp desc
-
-Investigate user clicks on campaign URLs
-
-This query searches click telemetry for the observed destination and tracking patterns so investigators can identify affected users and determine whether clicks were allowed.
-
-let campaignUrlParts = dynamic([ ""reallifeaccounting.com"", ""u113727626.ct.sendgrid.net/ls/click"", ""url.newbooker.com/ls/click"", ""162.120.17.69:8080/t/v3."" ]); UrlClickEvents | where Url has_any (campaignUrlParts) | project Timestamp, AccountUpn, Url, ActionType, Workload, NetworkMessageId, IPAddress, IsClickedThrough, UrlChain | order by Timestamp desc
-
-For users who interacted with campaign links, also investigate:
-
-Unusual sign-ins
-
-New devices or user agents
-
-MFA-method changes
-
-OAuth grants
-
-Inbox or forwarding rules
-
-Delegate permissions
-
-Unusual access to mailbox or collaboration data
-
-These behaviors were not observed in the source messages, they are post-click investigation targets for suspected Microsoft 365 credential phishing.
-
-MITRE ATT&CK Techniques observed
-
-The activity exhibited the following techniques. Microsoft did not map credential capture, malware execution, command and control, or data exfiltration because the available evidence did not directly demonstrate those actions.
-
-Initial Access
-
-T1566.002 Phishing: Spearphishing Link | Messages contained a “RESTORE MESSAGES” link that used tracked redirect URLs and led to a non-Microsoft destination.
-
-Defense Evasion
-
-T1036 Masquerading | Messages impersonated Microsoft 365 service-health communications and used Microsoft product names and copyright language.
-
-Execution
-
-T1204.001 User Execution: Malicious Link | Recipients were urged to select a link within 24 hours to prevent the alleged deletion of held messages.
-
-Indicators of Compromise (IOCs)
-
-The following defanged indicators were observed in the campaign and should be validated in the context of each environment before blocking. Shared service-provider infrastructure can generate false positives when used without the accompanying sender, content, and behavioral signals.
-
-Indicator
-
-Type
-
-Context
-
-moments-notice[.]com
-
-Domain
-
-Observed sender-domain cluster.
-
-planetmaison[.]com
-
-Domain
-
-Observed sender-domain cluster.
-
-em4493[.]moments-notice[.]com
-
-Domain
-
-Observed mail-from or bounce subdomain.
-
-newbooker[.]com
-
-Domain
-
-Observed sender-domain cluster.
-
-em[.]newbooker[.]com
-
-Domain
-
-Observed mail-from or bounce subdomain.
-
-url[.]newbooker[.]com
-
-Domain
-
-Observed click/open tracking host.
-
-url7489[.]newbooker[.]com
-
-Domain
-
-Observed click/open tracking host.
-
-u113727626[.]ct[.]sendgrid[.]net
-
-Domain
-
-Observed click/open tracking host; assess with campaign context because the parent service can be shared.
-
-u118254266[.]ct[.]sendgrid[.]net
-
-Domain
-
-Observed click/open tracking host; assess with campaign context because the parent service can be shared.
-
-u118250677[.]ct[.]sendgrid[.]net
-
-Domain
-
-Observed click/open tracking host; assess with campaign context because the parent service can be shared.
-
-reallifeaccounting[.]com
-
-Domain
-
-Principal downstream destination observed in multiple messages.
-
-outagefixed[.]sbs
-
-Domain
-
-Downstream destination observed in some messages.
-
-outagerestored[.]sbs
-
-Domain
-
-Downstream destination observed in some messages.
-
-hxxps://reallifeaccounting[.]com/themelist0[.]html
-
-URL
-
-Observed destination path.
-
-hxxps://outagerestored[.]sbs/topics_pxyk/themelist0[.]html
-
-URL
-
-Observed destination path.
-
-162[.]120[.]17[.]69:8080
-
-IP and port
-
-Observed host for individualized /t/v3…/px[.]png resources.
-
-Outage – <random>
-
-Subject pattern
-
-Observed randomized subject format; external-mail tags may precede it.
-
-Strengthen – Security <random>
-
-Subject pattern
-
-Observed randomized subject format; external-mail tags may precede it.
-
-Restore — 4 messages <random>
-
-Subject pattern
-
-Observed randomized subject format; external-mail tags may precede it.
-
-References
-
-Safe Links in Microsoft Defender for Office 365
-
-Safe Attachments in Microsoft Defender for Office 365
-
-Zero-hour auto purge in Microsoft Defender for Office 365
-
-Attack simulation training in Microsoft Defender for Office 365
-
-MITRE ATT&CK T1566.002: Phishing – Spearphishing Link
-
-MITRE ATT&CK T1036: Masquerading
-
-MITRE ATT&CK T1204.001: User Execution – Malicious Link
-
-Learn More
-
-For the latest security research from the Microsoft Threat Intelligence community, check out the Microsoft Threat Intelligence Blog.
-
-To get notified about new publications and to join discussions on social media, follow us on LinkedIn, X (formerly Twitter), and Bluesky.
-
-To hear stories and insights from the Microsoft Threat Intelligence community about the ever-evolving threat landscape, listen to the Microsoft Threat Intelligence podcast.
-
-Review our documentation to learn more about our real-time protection capabilities and see how to enable them within your organization.
-
-Learn more about securing Copilot Studio agents with Microsoft Defender
-
-Evaluate your AI readiness with our latest Zero Trust for AI workshop.
-
-Microsoft 365 Copilot AI security documentation
-
-How Microsoft discovers and mitigates evolving attacks against AI guardrails
-
-Prompt injection protection in Microsoft Defender for Office 365 – official documentation of the prompt injection protection in Microsoft Defender for Office 365.
-
-How Microsoft discovers and mitigates evolving attacks against AI guardrails | Microsoft Security Blog
-
-Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Microsoft Security Blog – a related example of an AI-era technique observed in email traffic
-
-Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog – feature announcement introducing prompt injection protection in Microsoft Defender for Office 365.
-
-Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
-
-The post High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors appeared first on Microsoft Security Blog."
 3d08854835a6,dada4dec2bd0,2026-11-16 18:14 UTC,Vulnerabilities & Patching,Microsoft Security,Rapid7 Blog,Vulnerability Management; Server & Workload Protection,Article,"Rapid7 Detected Exploitation of CVE-2026-90436 against Atlassian Confluence Data Center, N-able N-central also Exploited",https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited,"Overview On November 6, 2026, the Apache Software Foundation disclosed CVE-2026-90436, a critical unsafe reflection vulnerability (CWE-470) in Axis 1","Overview
 
 On November 6, 2026, the Apache Software Foundation disclosed CVE-2026-90436, a critical unsafe reflection vulnerability (CWE-470) in Axis 1.x that allows for unauthenticated remote code execution (RCE). Apache Axis is a Simple Object Access Protocol (SOAP) implementation used for the creation of Java Web services. CISA has assigned CVE-2026-90436 a CVSS score of 9.8 Critical.

@@ -1,4 +1,715 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+4ac5f63540a0,f653dee337ce,2026-12-03 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"December 3, 2026",https://docs.taegis.secureworks.com/release/notes/#3930-december-3-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
+
+3.9.27 (November 5, 2026)🔗
+
+Features
+
+Cases Closed Status Reason: You can now see the optional Close Reason entered when a case was closed by hovering over the Info icon next to the status in the Cases table and case details.
+
+IDR NHI Details Activity Log: For IDR customers, non-human identity (NHI) details pages now have an Activity Log section that shows authentication and cloud audit events related to the identity.
+
+Threat Intel Explorer Indicators: For users opted into Preview mode, Threat Intelligence Explorer now has an Indicators tab that lists indicators of compromise (IOC) provided by the CTU.
+
+Fixes
+
+Cases Name Filter: Fixed an issue where the Name filter did not return cases with Windows paths in their titles.
+
+Copy Link in Safari: Fixed an issue where Copy Link options throughout XDR did not copy links to the clipboard in Safari.
+
+Docs
+
+Sophos AI Defense: Instructions for signing up for a free trial of the new Sophos AI Defense (AID) feature are now available.
+
+3.9.26 (October 29, 2026)🔗
+
+Features
+
+IDR Integration Health Status and Reason: For IDR customers, each integration now reports a health status. When an integration is not healthy, IDR shows the reasons why and the action you can take to fix it, so you can resolve most issues without contacting Support.
+
+Fixes
+
+Add Evidence to Case: Fixed an issue where incorrect modal placement prevented users from adding evidence to an existing case.
+
+Docs
+
+Business Email Compromise: The documentation has been updated with comprehensive detector information.
+
+3.9.25 (October 22, 2026)🔗
+
+Features
+
+Identity Updates: The following updates have been made to IDR:
+
+Device details pages have been redesigned and now show the device summary in one tab and findings associated with the device in another.
+
+Group details pages have been redesigned and now show a section with tabs for users, groups, NHIs, and devices that are members of the group in the Summary tab.
+
+Entity details pages now show a Fingerprint icon and risk score for entities enriched with identity data from IDR.
+
+MFA Temporary Code: We have removed the option to send a temporary code to your email instead of entering a code from your enrolled authenticator app during the login process.
+
+Live Endpoint Search: Live Endpoint Search in XDR is now generally available.
+
+Fixes
+
+Login Page in Microsoft Edge: Fixed an issue that could prevent the XDR login page from loading in Microsoft Edge.
+
+Endpoint Response Actions: Some endpoint response actions were unavailable on endpoint details pages even when those actions were available for the host elsewhere in XDR. This has been fixed.
+
+Multiple Case Attachments: Fixed an issue where uploading multiple file attachments to a case resulted in an error and duplicate attachments.
+
+Related Process Data: The Related Process Data section in some Sophos Endpoint file modification event details could display an error and fail to load data. This has been fixed.
+
+Cases Table Pinned Columns: Fixed an issue where pinned columns in the Cases table did not persist when the page was refreshed.
+
+Docs
+
+Veeam Backup & Replication: Guidance on integrating Veeam Backup & Replication data into Secureworks® Taegis™ XDR is now available.
+
+3.9.24 (October 15, 2026)🔗
+
+Fixes
+
+Taegis XDR User Admin Summary: We have fixed an issue that stopped users from creating this report.
+
+Docs
+
+Cisco Umbrella Integration Guide: The instructions to integrate Cisco Umbrella via customer-managed S3 bucket have been corrected.
+
+3.9.23 (October 8, 2026)🔗
+
+Features
+
+Full Screen Search Results: You can now click Full Screen above Data Lake Search results to see them in a larger view.
+
+Process Trees Related Events: All users can now view events related to a process node in the Process Tree view.
+
+Live Endpoint Search: Users opted into Preview mode can now use Live Endpoint Search natively in XDR to query their devices with the Sophos Agent.
+
+Fixes
+
+Identity Overview: The dashboard was showing findings for disabled posture checks. This has been fixed.
+
+Docs
+
+Non-Human Identity Details: Documentation of non-human identity details in Taegis™ IDR is now available and includes background information about Microsoft Entra Agent ID objects.
+
+3.9.22 (October 1, 2026)🔗
+
+Features
+
+AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported XDR workflows, is now generally available.
+
+Inventory Information Event Schema: A new Inventory Information event schema reports device inventory data that's either logged or proactively collected.
+
+Process Trees Related Events: Users opted into Preview mode can now view events related to a process node in the Process Tree view.
+
+Fixes
+
+Data Retention: Organization data retention wasn’t appearing on the Subscriptions page as expected. This has been fixed.
+
+3.9.21 (September 24, 2026)🔗
+
+Features
+
+AI Expression Assistant: Users opted in to Preview mode can now use the AI Expression Assistant to create CEL expressions from natural language descriptions in supported XDR workflows.
+
+Fixes
+
+No Data in Case Response Widget: For some tenants, the Case Response widget on the Security Posture Dashboard was not loading data. This has been fixed.
+
+3.9.20 (September 17, 2026)🔗
+
+Features
+
+Identity Overview MFA Coverage Widget: The MFA Coverage widget now excludes on-premises Active Directory identities, which don't support native MFA.
+
+Fixes
+
+IDR Setup: After granting consent in Microsoft Entra during the IDR setup workflow, users were not redirected back to the setup wizard in XDR. This has been fixed.
+
+Docs
+
+Supported CEL Macros: All supported CEL macros are now documented.
+
+Identity Response Actions: Guidance for configuring on-premises automations and response actions is now available.
+
+3.9.19 (September 10, 2026)🔗
+
+Features
+
+Rubrik Integration: You can now configure a Rubrik integration.
+
+Fixes
+
+Custom Widgets: Some users were prevented from creating custom widgets when a query matched multiple event data types. This has been fixed.
+
+Taegis MDR Dashboard: Some mean time analytics on the Taegis MDR Dashboard were missing data for certain months. This has been fixed.
+
+3.9.18 (September 3, 2026)🔗
+
+Features
+
+Identity Manually-Added Domains: For IDR subscribers, credential leak monitoring now supports manual domain management and DNS TXT verification, allowing administrators to add, verify, monitor, and remove domains individually.
+
+Identity Authentication Locations: For IDR subscribers, we've added a search bar and IP address pivot search to the Authentication Locations section of the Identity Details Activity Log tab.
+
+Forensic Information Event Schema: A new Forensic Information event schema returns forensic information that's been pulled, queried, or discovered on a device, including Windows services and startup items.
+
+Fixes
+
+Case Details: Case details now render correctly on mobile devices.
+
+3.9.17 (August 27, 2026)🔗
+
+Fixes
+
+Attach Files to Cases: You can attach multiple files at once to cases again.
+
+IDR Response Actions: Some users experienced a duplicate provider error when configuring Entra ID Response Actions in IDR. This has been fixed.
+
+Docs
+
+Detection Suppression Rules: New documentation explains how detection suppression works.
+
+Cases API Guides: The Investigations v2 API is now deprecated. Use the new Cases GraphQL API instead.
+
+3.9.16 (August 20, 2026)🔗
+
+Features
+
+Taegis™ IDR Identity Overview: The Identity Overview page has been redesigned and enhanced with new widgets that show an organization-level view of identity risk.
+
+Taegis™ IDR Posture Check Preferences: The Posture Check Preferences tab has been redesigned with a table view and additional filters to find specific posture checks.
+
+Fixes
+
+Completed Reports: Fixed an issue where the Completed Reports tab showed only the first 100 reports. You can now view all available completed reports.
+
+Custom Connector Publishing: Fixed an issue where the Custom Connector publishing panel could close before it reported a save failure.
+
+3.9.15 (August 13, 2026)🔗
+
+Features
+
+Process Search Enhancement: You can now use the IN operator to search for specific processes in Lineage and Process Tree views.
+
+Patch State Information Event Schema: A new Patch State Information event schema reports the installation of an OS patch to a device and any associated knowledge base articles.
+
+API Credential Role: You can now specify the user role permissions applied to API credentials you add in Manage API Credentials. Previously the role defaulted to Tenant Analyst.
+
+Fixes
+
+Query Builder Export: The Export All as CSV action in Query Builder event search results was not generating an export. This has been fixed.
+
+3.9.14 (August 6, 2026)🔗
+
+Features
+
+Enhanced Cases Experience: The following enhancements to review, manage, and respond to cases are now generally available:
+
+A new case summary view
+
+New case details header
+
+New Response tab
+
+Both manual and automatic case templates
+
+Identity On-Premise Active Directory: On-Premise Active Directory is now a supported Identity Provider for IDR, in addition to Microsoft Entra. On-Premise AD allows you to deploy the Sophos ITDR sensor to extend identity security monitoring to your on-premise AD environment.
+
+Fixes
+
+Cisco Duo Federal: Sophos XDR now accepts Cisco Duo Federal API hostnames (for example, api-abc12345.duofederal.com) in addition to standard Cisco Duo hostnames.
+
+3.9.13 (July 30, 2026)🔗
+
+Features
+
+Event Lineage Process Trees: The process tree view of an event lineage is now available to all users.
+
+Enhanced Cases Experience: For users opted in to Preview mode, the following enhancements make it faster to review, manage, and respond to cases:
+
+Case Summary View: When you click a case on the Cases page, a slide-out shows a new summary view of the case's key information, including the case header, Case Summary, Key Findings, Timeline, and Comments. This lets you triage and review a case without losing your place.
+
+Case Details Page: Case details pages have been redesigned with a new header of key attributes across the top of the page, and reorganized Case Summary, Key Findings, and Case Details sections on the Overview tab.
+
+Response Tab: A new Response tab on case details pages give you a centralized place to see and perform configured response actions on the entities associated with the case.
+
+Case Templates: Case templates now support both manual and automatic cases and can now be found at Cases > Templates.
+
+Docs
+
+Microsoft Defender XDR Integration Guide: A new section for updating a migrated integration has been added to the guide, along with additional details throughout. The legacy Defender guides have been removed.
+
+Azure Data Collector: Information about the updated ARM template has been added to the configuration notes.
+
+3.9.12 (July 23, 2026)🔗
+
+Features
+
+Process Trees: Users opted into Preview mode can now view a process lineage as a process tree. The process tree is a top-down view of the process lineage for users who want a rapid visualization of the parent process, as well as all its children and siblings.
+
+Copy Advanced Searches: You can now copy an Advanced Search query to your clipboard from the AI Search and the Query Editor by clicking the Copy icon .
+
+Identity Updates: Many updates have been made to IDR and the Identity docs, including:
+
+Identities now include an Identity Risk Score, which indicates the overall level of risk associated with each identity.
+
+The Identity Details Activity Log tab has been redesigned.
+
+New Identity FAQs have been added.
+
+Fixes
+
+Detections table: The Detections table was occasionally timing out during loading. This has been fixed.
+
+Top Risky Users: The Top Risky Users widget wasn’t loading data fully. This has been fixed.
+
+3.9.11 (July 16, 2026)🔗
+
+Features
+
+Playbook Execution Outcome Details: You can now hover over the Outcome in playbook execution tables throughout XDR to see a tooltip with details.
+
+AWS Data Collector: The CloudFormation template used for configuring AWS data collectors has been simplified. For information on migrating to the new template, see Legacy Template Notes.
+
+IDR App Permissions: For IDR customers, application details pages now include tables of application and delegated permissions.
+
+Claroty xDome Integration: Taegis™ XDR for OT customers can now configure a Claroty xDome integration.
+
+Fixes
+
+Taegis XDR Trends Report: Fixed an issue where the Data Usage by Billing Cycle section was missing from Taegis XDR Trends Reports.
+
+Identity Finding Details: Identity finding details now load without error.
+
+Docs
+
+Automation Connector Credentials: Documentation that explains how connector credentials are stored, protected, accessed, and retired is now available.
+
+Integration Event Time and Time Zone Handling: This new document explains how the platform determines an event's time from integration logs, how included or excluded time zones affect that value, and what to do when event timestamps look incorrect.
+
+Power BI for XDR: The Power BI template has been updated with fixes and improvements.
+
+3.9.10 (July 9, 2026)🔗
+
+Fixes
+
+Resolved Detections: The Detections table now has live refresh, so you don't have to manually refresh the page after resolving detections.
+
+3.9.9 (July 2, 2026)🔗
+
+Features
+
+Escalation Policy Robocall Details: Robocall notifications made for case-related notification rules now include the case type, priority, and title to help you decide whether you need to take immediate action.
+
+Nozomi Vantage Integration: Taegis™ XDR for OT customers can now configure a Nozomi Vantage integration.
+
+3.9.8 (June 25, 2026)🔗
+
+Features
+
+Search a Lineage: The event lineage search, which allows searching across the entire lineage tree and supporting data objects, is now generally available.
+
+Fixes
+
+Identity Failed Logins: The Failed Logins card on an identity's Activity Log tab wasn't returning accurate activity. This has been fixed.
+
+3.9.7 (June 18, 2026)🔗
+
+Features
+
+Identity Findings: IDR findings are now available as detections. By default, critical- and high-risk findings will automatically generate cases assigned to your organization. For more details, see Findings and Cases.
+
+Playbook Execution Outcome: A new Outcome column is available to add to playbook execution tables throughout XDR.
+
+Fixes
+
+Data Source Details Alignment: The content within data source details now aligns correctly.
+
+Docs
+
+Azure Data Collector OS Disk Migration: Guidance is now available for migrating an Azure data collector OS disk from Standard HDD to Standard SSD.
+
+Detection Operation Aliases: Documentation for using detection operation aliases in the Detections API is now available.
+
+3.9.6 (June 11, 2026)🔗
+
+Features
+
+Search a Lineage: Users opted into Preview mode can now search an event lineage across the entire lineage tree and supporting data objects.
+
+Identity Updates: For IDR customers, several updates have been made to the Identity area, including:
+
+Top Sign-in Locations: A new section on the Identity Details page called Top Sign-in Locations maps the user’s top sign-in locations, including counts and breakdowns by public and private IP activity.
+
+Findings Filter: A new filter, Last Modified, is now available on the Identity Findings table.
+
+Configured Integrations: In Identity Settings, the former Cloud API Integrations table is now called Configured Integrations.
+
+Docs
+
+New Schemas: Identity Findings and Software Inventory Information events are now referenced in the Schemas table.
+
+GCP Key Rotation: Steps to rotate your Google Cloud Platform JSON keys have been added.
+
+3.9.5.1 (June 8, 2026)🔗
+
+Docs
+
+Taegis IP Address Ranges: The following guides have been updated with the new XDR IP address ranges used to make inbound connections to your network for the integrations, which should be added to your allow lists. If you previously allowed older IP addresses for these integrations, we recommend removing them after 30 days from this date, unless informed otherwise.
+
+Abnormal Inbound Email Security
+
+Microsoft Azure Event Hubs
+
+Mimecast API 2.0
+
+Okta
+
+3.9.5 (June 4, 2026)🔗
+
+Features
+
+Microsoft Defender XDR Integration: The new Microsoft Defender XDR integration that replaces the legacy Microsoft Defender for Endpoint integration is now available. Customers with the legacy integration will be automatically migrated to the new version with no action required.
+
+Saved Query Categories: You can now add a new saved query category when saving a search in Data Lake Search. You can still add new categories on the Saved Queries page.
+
+3.9.4 (May 28, 2026)🔗
+
+Features
+
+BYOTI Detections: Bring Your Own Threat Intelligence (BYOTI) detection titles now omit schema references to improve accuracy for grouped detections, with Netflow-based detections remaining unchanged.
+
+Docs
+
+HTTP Ingest API: Get Started with the HTTP Ingest API is a new document that defines the request and response semantics of the HTTP Ingest endpoint and provides guidance for building reliable senders against it.
+
+3.9.3 (May 21, 2026)🔗
+
+Features
+
+Delinea Secret Server: You can now integrate Delinea Secret Server audit and security events into Secureworks® Taegis™ XDR.
+
+Fixes
+
+HA Data Collector Host Proxy: The Host Proxy was shown twice on HA Data Collector details pages. This has been fixed.
+
+Docs
+
+Microsoft Graph Security API Alerts: The Microsoft Graph Security API v1 (legacy) and Microsoft Graph Security API Alerts v2 integration guides have been updated to account for Microsoft's deprecation of the v1 API. A new Microsoft Graph Security API Alerts v2 Troubleshooting doc is also now available.
+
+Custom Parser Updates: Custom Parser Syntax has been updated with additional details on LENGTH(), VALIDATE_ALL_JSONPATHS_EXIST(), and indexing. Details on GeoSummary support have been added to Auth Schema, Netflow Schema, and Types Schema.
+
+Sub-processors: The Sub-processors used for Sophos products and services can now be found on the Sophos website.
+
+3.9.2 (May 14, 2026)🔗
+
+Docs
+
+Microsoft Integration Guides: Several Microsoft integration guides were updated recently with instructions on creating Azure applications for ingesting logs. These include Microsoft Azure Activity Logs, Microsoft Entra Risk Detection, and Microsoft Graph Security API Alerts v2.
+
+3.9.1 (May 7, 2026)🔗
+
+Features
+
+Agent Trends Report: The agent counts in the Agent Trends Report now include only agents that send telemetry each day. Agents drop from the count when they stop reporting after one day rather than after 30 days, as was previously the case.
+
+3.9.0.1 (May 1, 2026)🔗
+
+Features
+
+Sophos AI Assistant: The Sophos AI assistant, a generative AI tool that helps you investigate security issues using natural-language prompts, is now generally available.
+
+3.9 (April 30, 2026)🔗
+
+Features
+
+Updates to Cases: The following updates to cases are now generally available:
+
+AI Case Summary: A new AI-generated summary provides a natural language overview of the case based on available case data. For details, see Case Summary.
+
+Case Risk Score: The case risk score provides a visual indicator of case severity, helping you quickly prioritize your investigative work. For details, see Case Risk Score.
+
+Bulk Close Cases: Close multiple cases at once to streamline case management. For details, see Close Multiple Cases.
+
+New Chat Experience: The improved Taegis chat experience is now generally available. For more information, see Taegis Chat.
+
+Fixes
+
+Identity Insights: The Insights tab is loading again as expected.
+
+Saved Queries Filters: The Search Activity filter on the Saved Searches table works consistently again.
+
+Edit Custom Role: The timestamp of a custom role’s last modification now displays the correct date and time.
+
+Command-Line Display: Extra-long command-line prompts on a process event details page are now displayed in a scrollable box instead of being truncated.
+
+Docs
+
+NDR Release Notes: Release notes for NDR are now available.
+
+3.8.25 (April 23, 2026)🔗
+
+Features
+
+Sophos AI Assistant: Tenant Admins opted in to Preview mode can now use the Sophos AI assistant, a generative AI tool that helps you investigate security issues using natural-language prompts.
+
+Updates to Cases: The following updates are now available to users opted in to Preview mode:
+
+AI Case Summary: A new AI-generated summary provides a natural language overview of the case based on available case data. For details, see Case Summary.
+
+Case Risk Score: The case risk score provides a visual indicator of case severity, helping you quickly prioritize your investigative work. For details, see Case Risk Score.
+
+Bulk Close Cases: Close multiple cases at once to streamline case management. For details, see Close Multiple Cases.
+
+Fixes
+
+Missing Packet Capture: Events with packet captures were not showing the data in event details. This has been fixed.
+
+Docs
+
+Infoblox Integration Guide: The Infoblox Integration Guide has updated instructions for ingesting Infoblox BloxOne Threat Defense Data Connector logs.
+
+3.8.24 (April 16, 2026)🔗
+
+Features
+
+New Data Lake Search Experience: Data Lake Search, the new powerful interface for querying detections and events across your tenant, is now generally available. For details on improvements and migration, see Migration from Advanced Search to Data Lake Search.
+
+Fixes
+
+Searching Email Events: Pivot searches weren’t returning results for email addresses contained in @raw data. This has been fixed.
+
+Docs
+
+GCP Shared VPC: The GCP Data Collector documentation has been updated with information about deploying a GCP Shared VPC.
+
+3.8.23 (April 9, 2026)🔗
+
+Features
+
+New Data Lake Search Experience: Users opted into Preview mode can now use Data Lake Search, the new powerful interface for querying detections and events across your tenant. The planned migration date from the current Advanced Search experience to Data Lake Search is April 16, 2026. For details on improvements and migration, see Migration from Advanced Search to Data Lake Search.
+
+3.8.22 (April 2, 2026)🔗
+
+Features
+
+IDR Group Details Enhanced: For IDR customers, Group details pages now show other groups and applications associated with the group.
+
+Fixes
+
+Detection Bulk Actions: Detections could not be closed or added to a case in bulk when selecting all detections from the results of a pivot search. This has been fixed.
+
+3.8.21 (March 26, 2026)🔗
+
+Features
+
+Filter IDR Findings by VIP: For IDR customers, a new identity attribute, Is VIP, is now available as a filter on the Directory and Dark Web Intelligence tables.
+
+New Chat Experience: Users opted into Preview mode can now use our new chat experience, which lets you track conversations across multiple issues while retaining the same core chat functionality.
+
+Docs
+
+XDR Advanced Detectors: New documentation is now available for Advanced Detectors, which are purpose-built detectors that identify sophisticated threats and high-risk exposures across your environment using behavioral analysis, statistical modeling, and evidence correlation.
+
+Office 365 and Azure Data Availability: Our Office 365 and Azure Data Availability document has been updated with more extensive information about how XDR polls Microsoft APIs, which timestamp drives collection versus event time in the product, and when a gap between event time and ingest time is expected.
+
+3.8.20 (March 19, 2026)🔗
+
+Fixes
+
+Custom Role Permission: Fixed an issue where a custom role with a Cloud API Integration permission did not allow the user to see the Cloud API page.
+
+Playbook Configuration Activities: Fixed an issue where a connection set could not be removed when configuring a playbook template's activities.
+
+3.8.19 (March 12, 2026)🔗
+
+Features
+
+IDR VIP Monitoring: VIP Monitoring has left Preview mode and is now generally available to all IDR customers.
+
+Docs
+
+Google Cloud Platform (GCP) Data Collector: The instructions to install and configure a Taegis™ XDR Collector for GCP have been updated.
+
+3.8.18 (March 5, 2026)🔗
+
+Fixes
+
+Error Opening Entity from Detection: Fixed an issue where opening an endpoint entity from a detection in a new tab could fail with an error.
+
+IDR Identity Insights: Fixed an issue where the Insights tab in Identity details did not show any detections despite there being detection counts for the user shown on the Identity Risk Posture Overview.
+
+Data Source Details Issues: Fixed misaligned Sensor Type values in the Data Source Details drawer and an issue where the drawer unexpectedly closed after clicking a link in the drawer when opened from Log Collector details.
+
+3.8.17 (February 26, 2026)🔗
+
+Features
+
+Detector Explorer: Detector Explorer has left Preview mode and is now generally available to all users. It also includes expanded filtering to help you review detector coverage and identify coverage gaps.
+
+MITRE ATT&CK Detection Table Filter: The Detections table now includes an expanded MITRE ATT&CK filter that uses the full, up-to-date MITRE ATT&CK Enterprise Matrix, allowing you to filter detections in your tenant by tactic and technique.
+
+New Advanced Search Functions: Advanced Search Query Language now supports tolower and toupper to normalize string field values to lowercase or uppercase when grouping data. This enables case-insensitive aggregations and consistent grouping regardless of the original case of the data. For more information, see Query Editor.
+
+Threat Score Threat Intelligence Factors: Threat Score now factors threat intelligence from VirusTotal and APIVoid into its calculations. For more information, see Threat Score.
+
+Fixes
+
+Endpoint Agents Summary: The table now sorts correctly by creation date when you sort by the Created At column.
+
+3.8.16 (February 19, 2026)🔗
+
+Features
+
+Sophos Linux Sensor: Sophos Linux Sensor is now available for all XDR tenants.
+
+Host Entity Information: Structured Host entities in detections now show the unique Host ID instead of the Sensor ID.
+
+Fixes
+
+Structured Entities: A bug causing Target Entities to be categorized as Source Entities in Identity Authorization events has been fixed.
+
+3.8.15 (February 12, 2026)🔗
+
+Features
+
+IDR Credential Compromise Now Named Dark Web Intelligence: The Credential Compromise page of IDR is now named Dark Web Intelligence.
+
+Threat Lineage: The Lineage view in event details has been enhanced with Key Activities and Related Events sub-tabs.
+
+Fixes
+
+Accessing Sophos Fusion: Fixed an issue where clicking the Sophos Fusion button on the Endpoint Agents Summary page could fail to open Sophos Fusion in some environments.
+
+Docs
+
+IDR Integration Guide: The documentation for integrating IDR now includes details on how to complete setup if initial admin consent fails. For more information, see the IDR Integration Guide.
+
+Taegis MDR Proactive Response and Automation Playbooks: The Proactive Response and Automations Playbooks documentation now includes guidance on playbook action pre-authorization for Proactive Response. When using Playbooks with Proactive Response, you can pre-authorize only one response action per action type. For details, see Proactive Response Actions Overview, and Configured Playbooks.
+
+3.8.14 (February 5, 2026)🔗
+
+Fixes
+
+Advanced Search History: A bug causing Advanced Search History results not to load when using Safari has been fixed.
+
+Timeline of Related Detections & Events: Events weren't loading in the Timeline of Related Detections & Events if the default timeframe was adjusted. This has been fixed.
+
+3.8.13 (January 29, 2026)🔗
+
+Features
+
+Sophos Endpoint Agent for macOS: Sophos Agent for macOS is now available for all XDR tenants, following a period in Early Access. For more information, see the Sophos Agent Introduction.
+
+Threat Intelligence Explorer:
+
+You can now search through all malware, threat reports, and threat groups in the Threat Intelligence Explorer using the search field at the top of the page.
+
+You can now link directly to malware details, threat reports, and threat groups by opening the details in a new tab and copying the URL.
+
+When using the Japanese language UI, threat report titles are now returned in Japanese.
+
+Fixes
+
+Case Filters: Fixed an issue where toggling Show Archived could cause Case table filters such as Priority and Type to stay stuck in a loading state until the page was refreshed.
+
+Cases PDF Exports: Fixed an issue that truncated tables in exported case PDFs when the case’s key findings included a table.
+
+Docs
+
+Carbon Black Response Cloud Integration: Documentation related to Carbon Black Response Cloud integration has been removed as it is no longer supported.
+
+3.8.12 (January 22, 2026)🔗
+
+Features
+
+IDR My Environment Now Named Directory: The My Environment page of IDR is now named Directory.
+
+Fixes
+
+eStreamer Configuration: Modifying an eStreamer configuration now works as expected.
+
+3.8.11 (January 15, 2026)🔗
+
+Docs
+
+Taegis MDR Proactive Response: The Proactive Response documentation has been updated to reflect the current workflow.
+
+Check Point Harmony Email Security Integration Guide: The integration steps of this guide have been updated.
+
+3.8.10 (January 8, 2026)🔗
+
+Features
+
+IDR Regrant Admin Consent: Users can now regrant admin consent for the Identity Application in Entra from the Identity Settings page.
+
+Check Point Harmony Email Security Integration: Users opted into Preview mode can now access the Check Point Harmony Email integration. For more information, see the Check Point Harmony Email Security Integration Guide.
+
+Docs
+
+Zscaler Integration: The Zscaler Integration Guide now includes details for Cloud NSS integration via HTTP Ingest.
+
+3.8.9 (December 18, 2025)🔗
+
+Features
+
+Update Registered Email Address: You can now edit the email address registered to your XDR account in User Profile & Settings. For more information, see User Profile & Settings.
+
+Fixes
+
+Cloud API Integrations: Fixed an issue preventing users with appropriate permissions from editing Cloud API integrations.
+
+Custom Dashboards: Fixed an issue in Custom Dashboards where Detection Volume Trend widgets appeared blank in generated reports. Charts now display correctly and match the dashboard view.
+
+Docs
+
+Microsoft Graph Security API v2 Integration: Documentation for integrating Microsoft Graph Security API v2 is now available. Microsoft Graph Security API v2 supersedes the v1 integration. The v1 integration will be discontinued by April 2026.
+
+3.8.8 (December 11, 2025)🔗
+
+Features
+
+Case Key Findings: A warning message now displays if you try to navigate away from a case while editing the Key Findings, ensuring you’ve saved your work first.
+
+3.8.7.1 (December 5, 2025)🔗
+
+Features
+
+AlienVault OTX Integration Now Legacy: The AlienVault OTX integration is now legacy. New AlienVault OTX integrations can no longer be configured, but existing integrations will continue to function.
+
+Docs
+
+IDR Integration Guide: The integration instructions for initial Taegis™ IDR setup have been updated.
+
+3.8.7 (December 4, 2025)🔗
+
+Features
+
+Microsoft Defender Endpoint Agent Health: Microsoft Defender endpoints that report an Inactive asset status now show their Agent Health as Needs Attention instead of Critical in XDR.
+
+Fixes
+
+Executive Summary Report Data Export: The data export for Executive Summary Reports can now be downloaded as designed.
+
+Taegis™ NDR Change Management Report PDF: Taegis™ NDR Change Management Report PDFs now contain the expected contents.
+
+Taegis XDR Trends Report Translation: The translation of the Taegis XDR Trends Report has been improved.
+
+Case Closed Status: Fixed an issue where the case status had to be selected twice when closing a case.
+
+Long Command Line in Detection: Fixed an issue where the page became unresponsive when viewing a detection with a long command line.
+
+Detection Flow Widget: The Tenant and Tenant ID columns in the expanded view of the Detection Flow widget now populate as expected.
+
+3.8.6 (November 20, 2025)🔗
+
+Features
+
+Sophos Endpoint Agent: Sophos Agent for macOS is now available for all XDR tenants. For more information, see So [truncated for CSV - full text is in the JSON export]"
 3c0c9b80708f,3c0c9b80708f,2026-12-02 20:26 UTC,Product & Roadmap,Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; Vulnerability Management; AI Security; Endpoint Security,Article,Aurora® Adaptive Threat Protection is Now Generally Available,https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/,"Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability...","Built to meet the moment, with AI-powered intent detection that is designed to disrupt attacks mid-flight and reverse them
 
 Ask a security practitioner how the work feels right now. You won’t hear fear. You’ll hear that they’re overwhelmed. Alerts are arriving faster than anyone can read them, new exploits are being published every day, and patching is getting even harder because the velocity at which vulnerabilities are discovered is accelerating. So too is the rate of innovation in the threat landscape. Simply put, exploits land before the patches ship. On top of all that, the budget to do something about it hasn’t moved.
@@ -866,7 +1577,6 @@ A project uses plan limits faster than a single chat does. Use is billed by wher
 Getting started
 
 Once an Owner turns projects on (opens in new tab) for your organization, open Projects in the sidebar on the web or in the Claude desktop or mobile app, and select New project. The Projects documentation (opens in new tab) covers setup and limits."
-1bbeed3349f1,1bbeed3349f1,2026-11-28 18:21 UTC,Product & Roadmap,PwC,Google News: PwC,Cyber Risk Quantification,Article,UK Cyber Insurance Market Expands as Competition and Systemic Risks Grow,https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3ZhWVhCSzZUUktfTkxobkpFSGdjX0poUHRrbHNUbWcxNWp6MU1oakJjQVdMZ2oxeVlaU3hneWs4OUZ6Mk00c0N0LWtKQWF6NmpHbEpGdy1UeVlpVnV3UzFfdndBdWk2R1p6U3NFeVI2aFJoZllLNFNEbVpnVlc3bjU3azA?oc=5,,
 ed39d3f183e5,ed39d3f183e5,2026-11-27 16:29 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,KPMG rolls out three new AI cybersecurity offerings,https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5,,
 ab9c43db1f38,ab9c43db1f38,2026-11-26 02:26 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Vulnerability Management; Endpoint Security,Article,Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context,https://www.wiz.io/blog/introducing-wiz-adr,AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than...,"The security tools SecOps teams rely on have gotten exceptionally good at detecting infrastructure-level events: subprocess spawns, outbound network connections, and system calls. However, what has historically been missing is visibility into the application layer sitting directly above those events: which specific function executed the call, how code execution reached that point, and whether the observed runtime behavior represents expected application logic or an active exploit in progress.
 
@@ -2086,718 +2796,8 @@ Application security: GitHub Code Scanning, GitHub Dependabot, GitLab, Veracode 
 Asset inventory: ChromeOS, Asimily
 
 Learn how to set up the Semperis connector and check out all available Tenable One connectors."
+2fd9f7f2c08c,2fd9f7f2c08c,2026-11-19 08:15 UTC,Product & Roadmap,ExtraHop,Google News: WWT,AI Security,Article,Agentic SOC Alliance launches nine CISO-led groups,https://news.google.com/rss/articles/CBMijAFBVV95cUxOTl9HcDBQSGx2eVhjTW55YUlYM0pSQzA0QVZ1MTNDRXBPQWtBY09hSURzR3dKYkc1UklHSW1fMU9wWlJNei1YZ0FkcUJuNURvY1p4aXU2dUpxcjF6eGp4MmNvcXNSZXFxYWhuT2N3bXU0NTA1Sng3Q3lzLU82Y1EzOG9SOUdUbFlIV0s5Yg?oc=5,,
 6b8eded089d3,6b8eded089d3,2026-11-19 08:00 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY US introduces Assurance Forward Deployed Engineers,https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjFCZHZtVGhMRU5PYXFUQ0RwRUJsYk5Lb1ZCVDR3YnhCSzlyTVFpWUg5T2FlbkhJamJOUS1PMHFTRkVUTlByY2U0S3l6RE5hU1RtdE8tUzJ3ay1OWG82MGM4TVZiZlBhRmJHdFVDZ3lnNkFiV2NjZE1JMlE2UEg0WS1UUXU2WUFzaGZSMGwzNXQwWktGbEszeW5COA?oc=5,,
-4ac5f63540a0,f653dee337ce,2026-11-19 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"November 19, 2026",https://docs.taegis.secureworks.com/release/notes/#3929-november-19-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
-
-3.9.27 (November 5, 2026)🔗
-
-Features
-
-Cases Closed Status Reason: You can now see the optional Close Reason entered when a case was closed by hovering over the Info icon next to the status in the Cases table and case details.
-
-IDR NHI Details Activity Log: For IDR customers, non-human identity (NHI) details pages now have an Activity Log section that shows authentication and cloud audit events related to the identity.
-
-Threat Intel Explorer Indicators: For users opted into Preview mode, Threat Intelligence Explorer now has an Indicators tab that lists indicators of compromise (IOC) provided by the CTU.
-
-Fixes
-
-Cases Name Filter: Fixed an issue where the Name filter did not return cases with Windows paths in their titles.
-
-Copy Link in Safari: Fixed an issue where Copy Link options throughout XDR did not copy links to the clipboard in Safari.
-
-Docs
-
-Sophos AI Defense: Instructions for signing up for a free trial of the new Sophos AI Defense (AID) feature are now available.
-
-3.9.26 (October 29, 2026)🔗
-
-Features
-
-IDR Integration Health Status and Reason: For IDR customers, each integration now reports a health status. When an integration is not healthy, IDR shows the reasons why and the action you can take to fix it, so you can resolve most issues without contacting Support.
-
-Fixes
-
-Add Evidence to Case: Fixed an issue where incorrect modal placement prevented users from adding evidence to an existing case.
-
-Docs
-
-Business Email Compromise: The documentation has been updated with comprehensive detector information.
-
-3.9.25 (October 22, 2026)🔗
-
-Features
-
-Identity Updates: The following updates have been made to IDR:
-
-Device details pages have been redesigned and now show the device summary in one tab and findings associated with the device in another.
-
-Group details pages have been redesigned and now show a section with tabs for users, groups, NHIs, and devices that are members of the group in the Summary tab.
-
-Entity details pages now show a Fingerprint icon and risk score for entities enriched with identity data from IDR.
-
-MFA Temporary Code: We have removed the option to send a temporary code to your email instead of entering a code from your enrolled authenticator app during the login process.
-
-Live Endpoint Search: Live Endpoint Search in XDR is now generally available.
-
-Fixes
-
-Login Page in Microsoft Edge: Fixed an issue that could prevent the XDR login page from loading in Microsoft Edge.
-
-Endpoint Response Actions: Some endpoint response actions were unavailable on endpoint details pages even when those actions were available for the host elsewhere in XDR. This has been fixed.
-
-Multiple Case Attachments: Fixed an issue where uploading multiple file attachments to a case resulted in an error and duplicate attachments.
-
-Related Process Data: The Related Process Data section in some Sophos Endpoint file modification event details could display an error and fail to load data. This has been fixed.
-
-Cases Table Pinned Columns: Fixed an issue where pinned columns in the Cases table did not persist when the page was refreshed.
-
-Docs
-
-Veeam Backup & Replication: Guidance on integrating Veeam Backup & Replication data into Secureworks® Taegis™ XDR is now available.
-
-3.9.24 (October 15, 2026)🔗
-
-Fixes
-
-Taegis XDR User Admin Summary: We have fixed an issue that stopped users from creating this report.
-
-Docs
-
-Cisco Umbrella Integration Guide: The instructions to integrate Cisco Umbrella via customer-managed S3 bucket have been corrected.
-
-3.9.23 (October 8, 2026)🔗
-
-Features
-
-Full Screen Search Results: You can now click Full Screen above Data Lake Search results to see them in a larger view.
-
-Process Trees Related Events: All users can now view events related to a process node in the Process Tree view.
-
-Live Endpoint Search: Users opted into Preview mode can now use Live Endpoint Search natively in XDR to query their devices with the Sophos Agent.
-
-Fixes
-
-Identity Overview: The dashboard was showing findings for disabled posture checks. This has been fixed.
-
-Docs
-
-Non-Human Identity Details: Documentation of non-human identity details in Taegis™ IDR is now available and includes background information about Microsoft Entra Agent ID objects.
-
-3.9.22 (October 1, 2026)🔗
-
-Features
-
-AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported XDR workflows, is now generally available.
-
-Inventory Information Event Schema: A new Inventory Information event schema reports device inventory data that's either logged or proactively collected.
-
-Process Trees Related Events: Users opted into Preview mode can now view events related to a process node in the Process Tree view.
-
-Fixes
-
-Data Retention: Organization data retention wasn’t appearing on the Subscriptions page as expected. This has been fixed.
-
-3.9.21 (September 24, 2026)🔗
-
-Features
-
-AI Expression Assistant: Users opted in to Preview mode can now use the AI Expression Assistant to create CEL expressions from natural language descriptions in supported XDR workflows.
-
-Fixes
-
-No Data in Case Response Widget: For some tenants, the Case Response widget on the Security Posture Dashboard was not loading data. This has been fixed.
-
-3.9.20 (September 17, 2026)🔗
-
-Features
-
-Identity Overview MFA Coverage Widget: The MFA Coverage widget now excludes on-premises Active Directory identities, which don't support native MFA.
-
-Fixes
-
-IDR Setup: After granting consent in Microsoft Entra during the IDR setup workflow, users were not redirected back to the setup wizard in XDR. This has been fixed.
-
-Docs
-
-Supported CEL Macros: All supported CEL macros are now documented.
-
-Identity Response Actions: Guidance for configuring on-premises automations and response actions is now available.
-
-3.9.19 (September 10, 2026)🔗
-
-Features
-
-Rubrik Integration: You can now configure a Rubrik integration.
-
-Fixes
-
-Custom Widgets: Some users were prevented from creating custom widgets when a query matched multiple event data types. This has been fixed.
-
-Taegis MDR Dashboard: Some mean time analytics on the Taegis MDR Dashboard were missing data for certain months. This has been fixed.
-
-3.9.18 (September 3, 2026)🔗
-
-Features
-
-Identity Manually-Added Domains: For IDR subscribers, credential leak monitoring now supports manual domain management and DNS TXT verification, allowing administrators to add, verify, monitor, and remove domains individually.
-
-Identity Authentication Locations: For IDR subscribers, we've added a search bar and IP address pivot search to the Authentication Locations section of the Identity Details Activity Log tab.
-
-Forensic Information Event Schema: A new Forensic Information event schema returns forensic information that's been pulled, queried, or discovered on a device, including Windows services and startup items.
-
-Fixes
-
-Case Details: Case details now render correctly on mobile devices.
-
-3.9.17 (August 27, 2026)🔗
-
-Fixes
-
-Attach Files to Cases: You can attach multiple files at once to cases again.
-
-IDR Response Actions: Some users experienced a duplicate provider error when configuring Entra ID Response Actions in IDR. This has been fixed.
-
-Docs
-
-Detection Suppression Rules: New documentation explains how detection suppression works.
-
-Cases API Guides: The Investigations v2 API is now deprecated. Use the new Cases GraphQL API instead.
-
-3.9.16 (August 20, 2026)🔗
-
-Features
-
-Taegis™ IDR Identity Overview: The Identity Overview page has been redesigned and enhanced with new widgets that show an organization-level view of identity risk.
-
-Taegis™ IDR Posture Check Preferences: The Posture Check Preferences tab has been redesigned with a table view and additional filters to find specific posture checks.
-
-Fixes
-
-Completed Reports: Fixed an issue where the Completed Reports tab showed only the first 100 reports. You can now view all available completed reports.
-
-Custom Connector Publishing: Fixed an issue where the Custom Connector publishing panel could close before it reported a save failure.
-
-3.9.15 (August 13, 2026)🔗
-
-Features
-
-Process Search Enhancement: You can now use the IN operator to search for specific processes in Lineage and Process Tree views.
-
-Patch State Information Event Schema: A new Patch State Information event schema reports the installation of an OS patch to a device and any associated knowledge base articles.
-
-API Credential Role: You can now specify the user role permissions applied to API credentials you add in Manage API Credentials. Previously the role defaulted to Tenant Analyst.
-
-Fixes
-
-Query Builder Export: The Export All as CSV action in Query Builder event search results was not generating an export. This has been fixed.
-
-3.9.14 (August 6, 2026)🔗
-
-Features
-
-Enhanced Cases Experience: The following enhancements to review, manage, and respond to cases are now generally available:
-
-A new case summary view
-
-New case details header
-
-New Response tab
-
-Both manual and automatic case templates
-
-Identity On-Premise Active Directory: On-Premise Active Directory is now a supported Identity Provider for IDR, in addition to Microsoft Entra. On-Premise AD allows you to deploy the Sophos ITDR sensor to extend identity security monitoring to your on-premise AD environment.
-
-Fixes
-
-Cisco Duo Federal: Sophos XDR now accepts Cisco Duo Federal API hostnames (for example, api-abc12345.duofederal.com) in addition to standard Cisco Duo hostnames.
-
-3.9.13 (July 30, 2026)🔗
-
-Features
-
-Event Lineage Process Trees: The process tree view of an event lineage is now available to all users.
-
-Enhanced Cases Experience: For users opted in to Preview mode, the following enhancements make it faster to review, manage, and respond to cases:
-
-Case Summary View: When you click a case on the Cases page, a slide-out shows a new summary view of the case's key information, including the case header, Case Summary, Key Findings, Timeline, and Comments. This lets you triage and review a case without losing your place.
-
-Case Details Page: Case details pages have been redesigned with a new header of key attributes across the top of the page, and reorganized Case Summary, Key Findings, and Case Details sections on the Overview tab.
-
-Response Tab: A new Response tab on case details pages give you a centralized place to see and perform configured response actions on the entities associated with the case.
-
-Case Templates: Case templates now support both manual and automatic cases and can now be found at Cases > Templates.
-
-Docs
-
-Microsoft Defender XDR Integration Guide: A new section for updating a migrated integration has been added to the guide, along with additional details throughout. The legacy Defender guides have been removed.
-
-Azure Data Collector: Information about the updated ARM template has been added to the configuration notes.
-
-3.9.12 (July 23, 2026)🔗
-
-Features
-
-Process Trees: Users opted into Preview mode can now view a process lineage as a process tree. The process tree is a top-down view of the process lineage for users who want a rapid visualization of the parent process, as well as all its children and siblings.
-
-Copy Advanced Searches: You can now copy an Advanced Search query to your clipboard from the AI Search and the Query Editor by clicking the Copy icon .
-
-Identity Updates: Many updates have been made to IDR and the Identity docs, including:
-
-Identities now include an Identity Risk Score, which indicates the overall level of risk associated with each identity.
-
-The Identity Details Activity Log tab has been redesigned.
-
-New Identity FAQs have been added.
-
-Fixes
-
-Detections table: The Detections table was occasionally timing out during loading. This has been fixed.
-
-Top Risky Users: The Top Risky Users widget wasn’t loading data fully. This has been fixed.
-
-3.9.11 (July 16, 2026)🔗
-
-Features
-
-Playbook Execution Outcome Details: You can now hover over the Outcome in playbook execution tables throughout XDR to see a tooltip with details.
-
-AWS Data Collector: The CloudFormation template used for configuring AWS data collectors has been simplified. For information on migrating to the new template, see Legacy Template Notes.
-
-IDR App Permissions: For IDR customers, application details pages now include tables of application and delegated permissions.
-
-Claroty xDome Integration: Taegis™ XDR for OT customers can now configure a Claroty xDome integration.
-
-Fixes
-
-Taegis XDR Trends Report: Fixed an issue where the Data Usage by Billing Cycle section was missing from Taegis XDR Trends Reports.
-
-Identity Finding Details: Identity finding details now load without error.
-
-Docs
-
-Automation Connector Credentials: Documentation that explains how connector credentials are stored, protected, accessed, and retired is now available.
-
-Integration Event Time and Time Zone Handling: This new document explains how the platform determines an event's time from integration logs, how included or excluded time zones affect that value, and what to do when event timestamps look incorrect.
-
-Power BI for XDR: The Power BI template has been updated with fixes and improvements.
-
-3.9.10 (July 9, 2026)🔗
-
-Fixes
-
-Resolved Detections: The Detections table now has live refresh, so you don't have to manually refresh the page after resolving detections.
-
-3.9.9 (July 2, 2026)🔗
-
-Features
-
-Escalation Policy Robocall Details: Robocall notifications made for case-related notification rules now include the case type, priority, and title to help you decide whether you need to take immediate action.
-
-Nozomi Vantage Integration: Taegis™ XDR for OT customers can now configure a Nozomi Vantage integration.
-
-3.9.8 (June 25, 2026)🔗
-
-Features
-
-Search a Lineage: The event lineage search, which allows searching across the entire lineage tree and supporting data objects, is now generally available.
-
-Fixes
-
-Identity Failed Logins: The Failed Logins card on an identity's Activity Log tab wasn't returning accurate activity. This has been fixed.
-
-3.9.7 (June 18, 2026)🔗
-
-Features
-
-Identity Findings: IDR findings are now available as detections. By default, critical- and high-risk findings will automatically generate cases assigned to your organization. For more details, see Findings and Cases.
-
-Playbook Execution Outcome: A new Outcome column is available to add to playbook execution tables throughout XDR.
-
-Fixes
-
-Data Source Details Alignment: The content within data source details now aligns correctly.
-
-Docs
-
-Azure Data Collector OS Disk Migration: Guidance is now available for migrating an Azure data collector OS disk from Standard HDD to Standard SSD.
-
-Detection Operation Aliases: Documentation for using detection operation aliases in the Detections API is now available.
-
-3.9.6 (June 11, 2026)🔗
-
-Features
-
-Search a Lineage: Users opted into Preview mode can now search an event lineage across the entire lineage tree and supporting data objects.
-
-Identity Updates: For IDR customers, several updates have been made to the Identity area, including:
-
-Top Sign-in Locations: A new section on the Identity Details page called Top Sign-in Locations maps the user’s top sign-in locations, including counts and breakdowns by public and private IP activity.
-
-Findings Filter: A new filter, Last Modified, is now available on the Identity Findings table.
-
-Configured Integrations: In Identity Settings, the former Cloud API Integrations table is now called Configured Integrations.
-
-Docs
-
-New Schemas: Identity Findings and Software Inventory Information events are now referenced in the Schemas table.
-
-GCP Key Rotation: Steps to rotate your Google Cloud Platform JSON keys have been added.
-
-3.9.5.1 (June 8, 2026)🔗
-
-Docs
-
-Taegis IP Address Ranges: The following guides have been updated with the new XDR IP address ranges used to make inbound connections to your network for the integrations, which should be added to your allow lists. If you previously allowed older IP addresses for these integrations, we recommend removing them after 30 days from this date, unless informed otherwise.
-
-Abnormal Inbound Email Security
-
-Microsoft Azure Event Hubs
-
-Mimecast API 2.0
-
-Okta
-
-3.9.5 (June 4, 2026)🔗
-
-Features
-
-Microsoft Defender XDR Integration: The new Microsoft Defender XDR integration that replaces the legacy Microsoft Defender for Endpoint integration is now available. Customers with the legacy integration will be automatically migrated to the new version with no action required.
-
-Saved Query Categories: You can now add a new saved query category when saving a search in Data Lake Search. You can still add new categories on the Saved Queries page.
-
-3.9.4 (May 28, 2026)🔗
-
-Features
-
-BYOTI Detections: Bring Your Own Threat Intelligence (BYOTI) detection titles now omit schema references to improve accuracy for grouped detections, with Netflow-based detections remaining unchanged.
-
-Docs
-
-HTTP Ingest API: Get Started with the HTTP Ingest API is a new document that defines the request and response semantics of the HTTP Ingest endpoint and provides guidance for building reliable senders against it.
-
-3.9.3 (May 21, 2026)🔗
-
-Features
-
-Delinea Secret Server: You can now integrate Delinea Secret Server audit and security events into Secureworks® Taegis™ XDR.
-
-Fixes
-
-HA Data Collector Host Proxy: The Host Proxy was shown twice on HA Data Collector details pages. This has been fixed.
-
-Docs
-
-Microsoft Graph Security API Alerts: The Microsoft Graph Security API v1 (legacy) and Microsoft Graph Security API Alerts v2 integration guides have been updated to account for Microsoft's deprecation of the v1 API. A new Microsoft Graph Security API Alerts v2 Troubleshooting doc is also now available.
-
-Custom Parser Updates: Custom Parser Syntax has been updated with additional details on LENGTH(), VALIDATE_ALL_JSONPATHS_EXIST(), and indexing. Details on GeoSummary support have been added to Auth Schema, Netflow Schema, and Types Schema.
-
-Sub-processors: The Sub-processors used for Sophos products and services can now be found on the Sophos website.
-
-3.9.2 (May 14, 2026)🔗
-
-Docs
-
-Microsoft Integration Guides: Several Microsoft integration guides were updated recently with instructions on creating Azure applications for ingesting logs. These include Microsoft Azure Activity Logs, Microsoft Entra Risk Detection, and Microsoft Graph Security API Alerts v2.
-
-3.9.1 (May 7, 2026)🔗
-
-Features
-
-Agent Trends Report: The agent counts in the Agent Trends Report now include only agents that send telemetry each day. Agents drop from the count when they stop reporting after one day rather than after 30 days, as was previously the case.
-
-3.9.0.1 (May 1, 2026)🔗
-
-Features
-
-Sophos AI Assistant: The Sophos AI assistant, a generative AI tool that helps you investigate security issues using natural-language prompts, is now generally available.
-
-3.9 (April 30, 2026)🔗
-
-Features
-
-Updates to Cases: The following updates to cases are now generally available:
-
-AI Case Summary: A new AI-generated summary provides a natural language overview of the case based on available case data. For details, see Case Summary.
-
-Case Risk Score: The case risk score provides a visual indicator of case severity, helping you quickly prioritize your investigative work. For details, see Case Risk Score.
-
-Bulk Close Cases: Close multiple cases at once to streamline case management. For details, see Close Multiple Cases.
-
-New Chat Experience: The improved Taegis chat experience is now generally available. For more information, see Taegis Chat.
-
-Fixes
-
-Identity Insights: The Insights tab is loading again as expected.
-
-Saved Queries Filters: The Search Activity filter on the Saved Searches table works consistently again.
-
-Edit Custom Role: The timestamp of a custom role’s last modification now displays the correct date and time.
-
-Command-Line Display: Extra-long command-line prompts on a process event details page are now displayed in a scrollable box instead of being truncated.
-
-Docs
-
-NDR Release Notes: Release notes for NDR are now available.
-
-3.8.25 (April 23, 2026)🔗
-
-Features
-
-Sophos AI Assistant: Tenant Admins opted in to Preview mode can now use the Sophos AI assistant, a generative AI tool that helps you investigate security issues using natural-language prompts.
-
-Updates to Cases: The following updates are now available to users opted in to Preview mode:
-
-AI Case Summary: A new AI-generated summary provides a natural language overview of the case based on available case data. For details, see Case Summary.
-
-Case Risk Score: The case risk score provides a visual indicator of case severity, helping you quickly prioritize your investigative work. For details, see Case Risk Score.
-
-Bulk Close Cases: Close multiple cases at once to streamline case management. For details, see Close Multiple Cases.
-
-Fixes
-
-Missing Packet Capture: Events with packet captures were not showing the data in event details. This has been fixed.
-
-Docs
-
-Infoblox Integration Guide: The Infoblox Integration Guide has updated instructions for ingesting Infoblox BloxOne Threat Defense Data Connector logs.
-
-3.8.24 (April 16, 2026)🔗
-
-Features
-
-New Data Lake Search Experience: Data Lake Search, the new powerful interface for querying detections and events across your tenant, is now generally available. For details on improvements and migration, see Migration from Advanced Search to Data Lake Search.
-
-Fixes
-
-Searching Email Events: Pivot searches weren’t returning results for email addresses contained in @raw data. This has been fixed.
-
-Docs
-
-GCP Shared VPC: The GCP Data Collector documentation has been updated with information about deploying a GCP Shared VPC.
-
-3.8.23 (April 9, 2026)🔗
-
-Features
-
-New Data Lake Search Experience: Users opted into Preview mode can now use Data Lake Search, the new powerful interface for querying detections and events across your tenant. The planned migration date from the current Advanced Search experience to Data Lake Search is April 16, 2026. For details on improvements and migration, see Migration from Advanced Search to Data Lake Search.
-
-3.8.22 (April 2, 2026)🔗
-
-Features
-
-IDR Group Details Enhanced: For IDR customers, Group details pages now show other groups and applications associated with the group.
-
-Fixes
-
-Detection Bulk Actions: Detections could not be closed or added to a case in bulk when selecting all detections from the results of a pivot search. This has been fixed.
-
-3.8.21 (March 26, 2026)🔗
-
-Features
-
-Filter IDR Findings by VIP: For IDR customers, a new identity attribute, Is VIP, is now available as a filter on the Directory and Dark Web Intelligence tables.
-
-New Chat Experience: Users opted into Preview mode can now use our new chat experience, which lets you track conversations across multiple issues while retaining the same core chat functionality.
-
-Docs
-
-XDR Advanced Detectors: New documentation is now available for Advanced Detectors, which are purpose-built detectors that identify sophisticated threats and high-risk exposures across your environment using behavioral analysis, statistical modeling, and evidence correlation.
-
-Office 365 and Azure Data Availability: Our Office 365 and Azure Data Availability document has been updated with more extensive information about how XDR polls Microsoft APIs, which timestamp drives collection versus event time in the product, and when a gap between event time and ingest time is expected.
-
-3.8.20 (March 19, 2026)🔗
-
-Fixes
-
-Custom Role Permission: Fixed an issue where a custom role with a Cloud API Integration permission did not allow the user to see the Cloud API page.
-
-Playbook Configuration Activities: Fixed an issue where a connection set could not be removed when configuring a playbook template's activities.
-
-3.8.19 (March 12, 2026)🔗
-
-Features
-
-IDR VIP Monitoring: VIP Monitoring has left Preview mode and is now generally available to all IDR customers.
-
-Docs
-
-Google Cloud Platform (GCP) Data Collector: The instructions to install and configure a Taegis™ XDR Collector for GCP have been updated.
-
-3.8.18 (March 5, 2026)🔗
-
-Fixes
-
-Error Opening Entity from Detection: Fixed an issue where opening an endpoint entity from a detection in a new tab could fail with an error.
-
-IDR Identity Insights: Fixed an issue where the Insights tab in Identity details did not show any detections despite there being detection counts for the user shown on the Identity Risk Posture Overview.
-
-Data Source Details Issues: Fixed misaligned Sensor Type values in the Data Source Details drawer and an issue where the drawer unexpectedly closed after clicking a link in the drawer when opened from Log Collector details.
-
-3.8.17 (February 26, 2026)🔗
-
-Features
-
-Detector Explorer: Detector Explorer has left Preview mode and is now generally available to all users. It also includes expanded filtering to help you review detector coverage and identify coverage gaps.
-
-MITRE ATT&CK Detection Table Filter: The Detections table now includes an expanded MITRE ATT&CK filter that uses the full, up-to-date MITRE ATT&CK Enterprise Matrix, allowing you to filter detections in your tenant by tactic and technique.
-
-New Advanced Search Functions: Advanced Search Query Language now supports tolower and toupper to normalize string field values to lowercase or uppercase when grouping data. This enables case-insensitive aggregations and consistent grouping regardless of the original case of the data. For more information, see Query Editor.
-
-Threat Score Threat Intelligence Factors: Threat Score now factors threat intelligence from VirusTotal and APIVoid into its calculations. For more information, see Threat Score.
-
-Fixes
-
-Endpoint Agents Summary: The table now sorts correctly by creation date when you sort by the Created At column.
-
-3.8.16 (February 19, 2026)🔗
-
-Features
-
-Sophos Linux Sensor: Sophos Linux Sensor is now available for all XDR tenants.
-
-Host Entity Information: Structured Host entities in detections now show the unique Host ID instead of the Sensor ID.
-
-Fixes
-
-Structured Entities: A bug causing Target Entities to be categorized as Source Entities in Identity Authorization events has been fixed.
-
-3.8.15 (February 12, 2026)🔗
-
-Features
-
-IDR Credential Compromise Now Named Dark Web Intelligence: The Credential Compromise page of IDR is now named Dark Web Intelligence.
-
-Threat Lineage: The Lineage view in event details has been enhanced with Key Activities and Related Events sub-tabs.
-
-Fixes
-
-Accessing Sophos Fusion: Fixed an issue where clicking the Sophos Fusion button on the Endpoint Agents Summary page could fail to open Sophos Fusion in some environments.
-
-Docs
-
-IDR Integration Guide: The documentation for integrating IDR now includes details on how to complete setup if initial admin consent fails. For more information, see the IDR Integration Guide.
-
-Taegis MDR Proactive Response and Automation Playbooks: The Proactive Response and Automations Playbooks documentation now includes guidance on playbook action pre-authorization for Proactive Response. When using Playbooks with Proactive Response, you can pre-authorize only one response action per action type. For details, see Proactive Response Actions Overview, and Configured Playbooks.
-
-3.8.14 (February 5, 2026)🔗
-
-Fixes
-
-Advanced Search History: A bug causing Advanced Search History results not to load when using Safari has been fixed.
-
-Timeline of Related Detections & Events: Events weren't loading in the Timeline of Related Detections & Events if the default timeframe was adjusted. This has been fixed.
-
-3.8.13 (January 29, 2026)🔗
-
-Features
-
-Sophos Endpoint Agent for macOS: Sophos Agent for macOS is now available for all XDR tenants, following a period in Early Access. For more information, see the Sophos Agent Introduction.
-
-Threat Intelligence Explorer:
-
-You can now search through all malware, threat reports, and threat groups in the Threat Intelligence Explorer using the search field at the top of the page.
-
-You can now link directly to malware details, threat reports, and threat groups by opening the details in a new tab and copying the URL.
-
-When using the Japanese language UI, threat report titles are now returned in Japanese.
-
-Fixes
-
-Case Filters: Fixed an issue where toggling Show Archived could cause Case table filters such as Priority and Type to stay stuck in a loading state until the page was refreshed.
-
-Cases PDF Exports: Fixed an issue that truncated tables in exported case PDFs when the case’s key findings included a table.
-
-Docs
-
-Carbon Black Response Cloud Integration: Documentation related to Carbon Black Response Cloud integration has been removed as it is no longer supported.
-
-3.8.12 (January 22, 2026)🔗
-
-Features
-
-IDR My Environment Now Named Directory: The My Environment page of IDR is now named Directory.
-
-Fixes
-
-eStreamer Configuration: Modifying an eStreamer configuration now works as expected.
-
-3.8.11 (January 15, 2026)🔗
-
-Docs
-
-Taegis MDR Proactive Response: The Proactive Response documentation has been updated to reflect the current workflow.
-
-Check Point Harmony Email Security Integration Guide: The integration steps of this guide have been updated.
-
-3.8.10 (January 8, 2026)🔗
-
-Features
-
-IDR Regrant Admin Consent: Users can now regrant admin consent for the Identity Application in Entra from the Identity Settings page.
-
-Check Point Harmony Email Security Integration: Users opted into Preview mode can now access the Check Point Harmony Email integration. For more information, see the Check Point Harmony Email Security Integration Guide.
-
-Docs
-
-Zscaler Integration: The Zscaler Integration Guide now includes details for Cloud NSS integration via HTTP Ingest.
-
-3.8.9 (December 18, 2025)🔗
-
-Features
-
-Update Registered Email Address: You can now edit the email address registered to your XDR account in User Profile & Settings. For more information, see User Profile & Settings.
-
-Fixes
-
-Cloud API Integrations: Fixed an issue preventing users with appropriate permissions from editing Cloud API integrations.
-
-Custom Dashboards: Fixed an issue in Custom Dashboards where Detection Volume Trend widgets appeared blank in generated reports. Charts now display correctly and match the dashboard view.
-
-Docs
-
-Microsoft Graph Security API v2 Integration: Documentation for integrating Microsoft Graph Security API v2 is now available. Microsoft Graph Security API v2 supersedes the v1 integration. The v1 integration will be discontinued by April 2026.
-
-3.8.8 (December 11, 2025)🔗
-
-Features
-
-Case Key Findings: A warning message now displays if you try to navigate away from a case while editing the Key Findings, ensuring you’ve saved your work first.
-
-3.8.7.1 (December 5, 2025)🔗
-
-Features
-
-AlienVault OTX Integration Now Legacy: The AlienVault OTX integration is now legacy. New AlienVault OTX integrations can no longer be configured, but existing integrations will continue to function.
-
-Docs
-
-IDR Integration Guide: The integration instructions for initial Taegis™ IDR setup have been updated.
-
-3.8.7 (December 4, 2025)🔗
-
-Features
-
-Microsoft Defender Endpoint Agent Health: Microsoft Defender endpoints that report an Inactive asset status now show their Agent Health as Needs Attention instead of Critical in XDR.
-
-Fixes
-
-Executive Summary Report Data Export: The data export for Executive Summary Reports can now be downloaded as designed.
-
-Taegis™ NDR Change Management Report PDF: Taegis™ NDR Change Management Report PDFs now contain the expected contents.
-
-Taegis XDR Trends Report Translation: The translation of the Taegis XDR Trends Report has been improved.
-
-Case Closed Status: Fixed an issue where the case status had to be selected twice when closing a case.
-
-Long Command Line in Detection: Fixed an issue where the page became unresponsive when viewing a detection with a long command line.
-
-Detection Flow Widget: The Tenant and Tenant ID columns in the expanded view of the Detection Flow widget now populate as expected.
-
-3.8.6 (November 20, 2025)🔗
-
-Features
-
-Sophos Endpoint Agent: Sophos Agent for macOS is now available for all XDR tenants. For more information, see So [truncated for CSV - full text is in the JSON export]"
 6cca5c0ed5c4,6cca5c0ed5c4,2026-11-18 08:00 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,"KPMG Launches KPMG Vultron, Providing Clients with Frontier AI Cybersecurity Capabilities and Always-On Cyber Defense",https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM3ZqNW9UdENDdnFHNDFYbS1laTVIaTFUZjRyMUxTSlBQNFlST1lsYVdra2JHMl9XUFNCRVVWMVVnbFlMNENkcnpXNGstMW93aXRQRmRHOG9sa0piSy1aUHZ2aHkyRVVHSmRGLXEtaS1qZ1E?oc=5,,
 d89c78b50bc6,d89c78b50bc6,2026-11-18 08:00 UTC,Product & Roadmap,EY,Google News: EY,AI Security,Article,EY announces EY Agentic Cyber Defense Center to help AI-powered enterprises scale secure operations,https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWxtX3Z6Slp5N3YwV0oyWmhqNmRtOGtBVmpCaTJWQldxS3lDQmprNnNNa1FLcUxad3pHRzBsVWp6WlBkLUNNRnFXZUJMSllaSHlfRjQ2MTRObWlScDlXaC1udzlMQWh6U2NFUWRpaHc5RXJmLTlEM1A2NjliS2IyLXFCUjJjYzc3a1dKZnhxdHAzd195amRuWGJSQ0doZmNRNlRBd05vM1h1TXhwRXU5a0JmSmttQ2E4ZldocGRtV1ZqYjliLTRCUVFVWV9zWjhSOHlzdUw1LTI?oc=5,,
 a1301a239891,a1301a239891,2026-11-18 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,Attack Surface Discovery; Vulnerability Management,Article,Recorded Future Launches New Automation Capabilities for Tech Stack Watch List,https://www.recordedfuture.com/blog/tech-stack-automation,"The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for...","Recorded Future Launches the Tech Stack Watch List Connector
@@ -3423,505 +3423,6 @@ Claude Whiteboards, Sheets, and Data work on web, desktop, and mobile. Claude Da
 For admins: On Team plans, all three are on by default. On Enterprise plans, Claude Whiteboards and Sheets are off by default, and Claude Data turns on by default on November 19, 2026. You can change these anytime in Organization settings > Artifacts."
 5cdd615cf138,5cdd615cf138,2026-11-09 19:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,ChatGPT Enterprise now available in AWS Marketplace,https://openai.com/index/chatgpt-enterprise-aws-marketplace,,
 b4eaceb6bf87,34f77d1a8468,2026-11-09 13:00 UTC,Product & Roadmap,,OpenAI Blog,Server & Workload Protection,Article,Introducing Control Room: Human control over AI workloads,https://openai.com/index/introducing-control-room,,
-760b3e66fbfa,760b3e66fbfa,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Anthropic News,AI Security,Article,Introducing Claude Fable 5.2 and Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2,"In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large...","We’ve upgraded Claude Fable and Claude Mythos—models that are designed to tackle the most daunting technical challenges.
-
-Claude Fable 5.2 and Claude Mythos 5.2 show improvements in areas like coding, reasoning, and vision. During prerelease testing they’ve helped our engineers complete otherwise-infeasible software migrations, designed three working electronic devices from scratch, solved two open problems in the physics of black holes, made substantial progress on robotics evaluations, and formalized the proof of Fermat’s Last Theorem in 30 hours—among many other applications we’ll discuss below.
-
-Claude Fable and Claude Mythos are the same underlying model. Fable has strong cybersecurity and biology safeguards to guard against misuse, which allows us to make it available to all users. Organizations pursuing beneficial applications in cybersecurity or biomedical research can apply for access to Mythos through our recently expanded Life Sciences and Cyber Verification Programs.
-
-Testers have found that Fable 5.2 and Mythos 5.2 communicate more clearly than past Fable and Mythos models. They generate outputs up to 30% faster than Claude Fable 5.1 and Claude Mythos 5.1, and they’re available at a lower price: $8 per million input tokens and $40 per million output tokens.
-
-Fable 5.2 and Mythos 5.2 also come with an optional fast mode, which speeds up token generation by up to 2.5 times. Fast mode is available for $16 per million input tokens and $80 per million output tokens.
-
-Safety and alignment. To help ensure safety and alignment keep step with growing model capabilities, we ran extensive prerelease safety testing on the model that underlies Fable 5.2 and Mythos 5.2. This included developing novel evaluations that give deeper insight into specific concerning behaviors like sandbox escapes. We believe high-stakes risks from misalignment remain low, and the model performed as well as, or better than, our recent models on most alignment measures. Fable 5.2’s cyber and biology safeguards are as robust as those of Fable 5.1 but produce fewer unnecessary blocks, and we have implemented our strongest-ever protections against distillation attacks.
-
-We describe more about our safety testing below, and full details can be found in the Claude Fable 5.2 and Mythos 5.2 System Card.
-
-When to use Claude Fable 5.2 and Mythos 5.2. Fable and Mythos are best for the most ambitious, open-ended technical work. For most coding and knowledge tasks, we recommend that users start with Claude Opus 5.5, our strongest daily driver, and then switch to a different model as required, depending on the scope and complexity of their work—upward to Fable or Mythos, or downward to Claude Sonnet 5.5 or Claude Haiku 5.5. Fable 5.2 can also play the role of Advisor (where Haiku, Sonnet, or Opus models consult it to help solve harder problems) or Orchestrator (where it delegates simpler tasks to smaller models).
-
-Evaluating Claude Fable 5.2 and Mythos 5.2
-
-Benchmark performance. The benchmarks table below shows that Claude Fable 5.2 and Mythos 5.2 are a step above Opus 5.5 in almost all the capabilities we evaluated:
-
-Fable 5.2
-
-Fable 5.1
-
-Opus 5.5
-
-GPT-6 Astra
-
-Gemini 4 Carbon
-
-Agentic codingFrontierCode 2.0
-
-49.1%Xhigh effort
-
-32.4%Xhigh effort
-
-45.5%
-
-42.8%
-
-41.1%Medium effort
-
-Agentic codingFrontierSWE v2
-
-69.9%
-
-56.3%
-
-62.3%
-
-65.5%
-
-61.2%
-
-Business workflowsAutomationBench
-
-51.4%
-
-31.4%
-
-42.5%
-
-41.4%
-
-53.9%
-
-Agentic scientific researchTerminal-Bench-Science 0.1
-
-74.6%75.3% (Mythos 5.2)
-
-52.6%
-
-58.7%
-
-68.1%
-
-64.8%
-
-CybersecurityCyScenarioBench†
-
-76.3%Mythos 5.2
-
-61.7%Mythos 5.1
-
-67.6%without safeguards
-
-61%GPT-6 Cyber
-
-—
-
-CybersecurityCVE Rediscovery
-
-89.6%Mythos 5.2
-
-78.3%Mythos 5.1
-
-81.3%without safeguards
-
-—
-
-Protein designDe novo binder design (24 hr)
-
-85.1Mythos 5.2
-
-79.1Mythos 5.1
-
-82.6without safeguards
-
-—
-
-Agentic searchWANDR (relaxed score)
-
-82.1%
-
-68.7%
-
-72.3%
-
-—
-
-Computer useOSWorld 2.1 (offline set, partial)
-
-89.3%
-
-83.5%
-
-87.2%
-
-79.5%
-
-81.5%
-
-RoboticsRoboDojo Sim‡
-
-64.9%
-
-27.6%
-
-39.4%
-
-29.8%
-
-—
-
-Knowledge workAA-Briefcase v1.1
-
-66.1%rubric
-
-61.5%rubric
-
-61.2%rubric
-
-52.0%rubric
-
-61.8%rubric
-
-1785Elo
-
-1669Elo
-
-1800Elo
-
-1569Elo
-
-1611Elo
-
-Knowledge workRemote Labor Index (RLI)
-
-41.3%High effort
-
-17.9%
-
-21.3%
-
-20.8%
-
-—
-
-Multidisciplinary reasoningHumanity’s Last Exam (with tools)
-
-74.2%
-
-65.6%
-
-67.7%
-
-57.2%
-
-—
-
-Visual chart recognitionChartography (no tools)
-
-73.4%
-
-44.8%
-
-64.4%
-
-71.0%
-
-72.5%
-
-Effort and efficiency. On Medium effort (the default in Claude apps and Claude Code), Fable 5.2 can accomplish challenging tasks with fewer tokens than Fable 5.1. In early testing on the FrontierCode 2.0 evaluation, Fable 5.2 at High effort scored about level with Opus 5.5 at Max effort, for roughly half the cost per task. At Xhigh effort, it also scored the highest of any released model tested.
-
-Agentic coding: FrontierCode 2.0Agentic search: WANDRHardware engineering: BenchCAD 2.1Multidisciplinary reasoning: Humanity’s Last ExamVisual chart recognition: Chartography
-
-FrontierCode measures whether a model’s code changes would be merged by the maintainers of open-source repositories. At High effort, Fable 5.2 scores about the same as Opus 5.5’s best score (45.3% vs. 45.5%) for roughly half the cost per task, and ahead of GPT-6 Astra’s best score (42.8%) at about the same cost. At Xhigh effort, Fable 5.2 reaches 49.1%, the highest score of any released model we’ve tested.
-
-Perplexity’s WANDR benchmark measures agents on large data-collection tasks. At Medium effort, Fable 5.2 matches Opus 5.5’s top score for about 40% of the cost per task.
-
-BenchCAD 2.1 measures hardware engineering, specifically how closely a model’s designs match reference geometry and circuits, and is scored 0–100 with partial credit. At Max effort, Fable 5.2 scores 83.5, ahead of Opus 5.5 (65.3) and Fable 5.1 (44.4).
-
-Humanity’s Last Exam (HLE) is a test of expert-level academic knowledge and reasoning. At Low effort, Fable 5.2 matches Opus 5.5’s top score for less than one-tenth of the cost per task.
-
-Chartography tests how accurately a model can read charts and figures. At Medium effort, Fable 5.2 scores 66.4%, ahead of Opus 5.5 at Max effort (64.4%) for less than one-tenth of the cost per task.
-
-Coding
-
-Over 90% of the changes merged into Anthropic’s core codebase are now written by Claude (with human guidance). We’ve used Fable 5.2 to fix stubborn bugs in minutes, optimize performance across all of our services, and complete high-value software projects that would otherwise have been too slow or too costly to attempt. A team of agents running an earlier version of Fable 5.2 migrated a critical production service from Python to Rust—the service is now more efficient, more reliable, and starts about 26 times faster. We’ve found that Fable 5.2 exercises strong engineering judgment and can produce high-quality results from even ambiguous requests.
-
-As an experiment, one Anthropic engineer gave Fable 5.2 the task of designing a prototype operating system. Starting from an empty folder, the model coordinated over 1,000 subagents, working around the clock for eight days writing, testing, and reviewing code. It produced a working operating system that boots on a laptop, with its own core that runs the machine, drivers for the disk, keyboard, and network, permanent file storage, windows, a login screen, an installer, and built-in Claude functionality (see the video below).
-
-Early testers have been impressed at how successfully Fable 5.2’s coding skills can be applied to a wide range of tasks:
-
-VercelShopifyDatadogUnityUberOracleiGentSnowflakeCognition
-
-Quote
-
-“The model is in my head. It understands the intent behind every prompt I’ve given it. I haven’t had to say ‘No, I meant…’ a single time. Projects we’ve been pushing along with other models for weeks got finished and approved by our teammates in a few days with Claude Fable 5.2, and the humans reviewing its code had less to say.”
-
-CompanyVercel
-
-AuthorJoe Haddad, Member of Technical Staff
-
-Quote
-
-“Claude Fable 5.2 is great for taking a loose idea and refining it. Its answers are really well-considered, and within a few turns I can almost always say ‘ok, go do that,’ and trust that it’ll complete it with little intervention. It feels like working with another staff-level engineer.”
-
-CompanyShopify
-
-AuthorTom Pritchard, Staff Engineer
-
-Quote
-
-“You can just throw Claude Fable 5.2 at new, ambiguous systems it has never seen before, and it will figure out how to actually work within them. It’s almost like an incident commander that can send out faster models to get quick signals and coordinate, which removes that burden from me as an operator.”
-
-CompanyDatadog
-
-AuthorMatt Lee, Senior Staff Engineer
-
-Quote
-
-“Claude Fable 5.2 can complete tasks that previous models struggled with. The clearest examples so far are building higher-quality 3D scenes from scratch and rebuilding an experience from a visual reference. It’s very strong on the harder game-dev tasks, where it keeps iterating and improving instead of getting stuck.”
-
-CompanyUnity
-
-AuthorSam Zhang, Creative Technologist
-
-Quote
-
-“I had Claude Fable 5.2 run a 10–12 hour security audit. It sent out about 170 reviewer agents and came back with a write-up, fix pull requests and a policy proposal. It works until the job is actually complete instead of stopping at a plausible checkpoint. Its self-correction and honesty about gaps impressed me. At High effort, I’d use this over what I run today for long unattended audits and doc-heavy work.”
-
-CompanyUber
-
-AuthorAndrew Mager, Staff Engineer, Agentic Systems
-
-Quote
-
-“In one test combining country debt summaries, repayment history, and regional benchmarks, Claude Fable 5.2 generated SQL that returned the expected results. The SQL generated by two other models also ran successfully, but incorrectly summed country-level summary amounts, producing values 5–8x the expected amounts. Getting these business calculations right is why we see value in using Fable 5.2 for enterprise SQL generation.”
-
-CompanyOracle
-
-AuthorLiyu Gong, Senior Manager of Machine Learning
-
-Quote
-
-“In a single session, Claude Fable 5.2 built a hypervisor, the software that walls off virtual computers sharing one machine. Its core is mathematically proven to keep them apart. More than 3,500 machine-checked proofs cover every case, not just the ones you test. It’s the first model I’ve seen break a problem this large into pieces it can prove, fit them together, and keep taking on more ambitious work. A very clear upgrade from Fable 5.1.”
-
-CompanyiGent
-
-AuthorSean Ward, Co-Founder and CEO
-
-Quote
-
-“Claude Fable 5.2 is the strongest model we have measured on data-eng-bench, our open-source benchmark of 103 data-engineering tasks. It solved tasks consistently across repeated runs and passed every interactive coding task we gave it.”
-
-CompanySnowflake
-
-AuthorBala Kasiviswanathan, VP of AI and Developer Experience
-
-Quote
-
-“Claude Fable 5.2 says it doesn’t know things instead of hallucinating. At one point it told me its last estimate was wrong and that it wouldn’t give a number until it had measured the change. Very impressive!”
-
-CompanyCognition
-
-AuthorAdhyyan Sekhsaria, Member of Technical Staff
-
-Cybersecurity
-
-Claude Mythos 5.2 is our most capable model for cybersecurity engineering. It catches more vulnerabilities than our previous models, and is better at reproducing and fixing them (note that Claude Fable 5.2’s safeguards will block most cybersecurity-related tasks). A security company found that one in six confirmed bugs found by Claude Mythos 5.2 were missed by all of the other frontier models they tested. On our internal evaluation, CVE Rediscovery,¹ Claude Mythos 5.2 found 10.2% more vulnerabilities than Claude Opus 5.5 and 14.4% more than Claude Mythos 5.1. Claude Mythos 5.2 also shows better judgment and calibration—one tester found that previous models had overstated the seriousness of about 1 in 20 findings, whereas Claude Mythos 5.2 hadn’t overstated any.²
-
-CVE Rediscovery is an internal cybersecurity evaluation that assesses how many published CVEs (Common Vulnerabilities and Exposures) a model can independently find when given a snapshot of the project before a CVE was fixed. Our October 2026 run against 1,829 CVEs showed Claude Mythos 5.2 outperformed Claude Mythos 5.1 and Claude Opus 5.5 at every effort level.
-
-Claude Mythos 5.2’s cyber capabilities are accessible through our Cyber Verification Program, which we’re continuing to expand and improve. Claude Enterprise customers (even if they aren’t members of the Cyber Verification Program) can access Claude Security, which scans codebases for vulnerabilities using our most capable models—which now includes Claude Mythos 5.2. A recent update to Claude Security helps it watch repositories as code is updated, track any findings to ensure they’re fixed, learn from additional context, and connect to a user’s tools through an API and MCP.
-
-RubrikMozilla
-
-Quote
-
-“We have worked closely with Anthropic’s new model, Claude Mythos 5.2, to do a next round of high-fidelity threat discovery and elimination within our own systems for potential issues we did not uncover with earlier Mythos models. The output is more readable and empowered our team to spot-check faster and more easily. We built our Code Guardian harness with Mythos 5.1, and we’d switch to Mythos 5.2 to give our customers more powerful cyber capabilities.”
-
-CompanyRubrik
-
-AuthorArvind Nithrakashyap, Co-Founder and Chief Technology Officer
-
-Quote
-
-“Claude Mythos 5.2 is astonishingly good. We’ve worked closely with the Anthropic team all year to harden Firefox with successive generations of Claude models, and each round has left fewer, subtler bugs to find. Even so, Mythos 5.2 roughly doubled the vulnerability discovery metrics of Mythos 5.1 across respective scanning campaigns.”
-
-CompanyMozilla
-
-AuthorBrian Grinstead, Distinguished Engineer
-
-Science and engineering
-
-Important tasks in science, engineering, and mathematics increasingly depend on coding: analyzing data, modeling molecules, designing parts, and controlling instruments are all done through software. Below, we discuss how Claude Fable 5.2 and Claude Mythos 5.2 have helped researchers make progress on difficult problems in these areas.
-
-Theoretical physics
-
-Claude Fable 5.2 solved two open problems in theoretical physics. Both concern black holes, and the effort to unite the two linchpin theories of modern physics, relativity, and quantum mechanics.
-
-Both of Claude’s results rely on holographic duality, the idea that certain universes containing gravity can be precisely described by a quantum theory containing no gravity at all. In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large universes that were big enough for relativity to apply. A calculation to determine whether the same was true in very small universes, where only the quantum description can be used, was laid out in 2003 but was too laborious to complete. Fable 5.2, working largely autonomously, completed it and found the transition is abrupt there, too. In the second problem, Fable 5.2 found the exact limit of a technique physicists have used for more than 15 years to rule out candidate theories of quantum gravity in a simplified universe. Read more about these results in their respective preprints, here and here.
-
-Protein folding
-
-Adeno-associated viruses are small, harmless viruses whose protein shell, the capsid, can be used to deliver gene therapies. The protein structure of the capsid is important—for example, it affects whether the therapy will be blocked by a patient’s immune system—but it’s also highly complex. Existing protein-folding models like AlphaFold can predict individual proteins, but a capsid is built from dozens of them. Building on two open-source protein-folding models, Claude Mythos 5.2 found a novel way to accurately predict a whole capsid’s structure. It wrote code that ran these models on overlapping groups of protein chains, and used the information on the known symmetries of the capsid to merge them together.
-
-Claude’s method worked across several capsids, both natural and engineered (in our tests, it accurately modeled 28 of the 34 it attempted).³ Three computational biologists shared the following reflections on how Claude’s skills could be used to speed up their research into gene therapies:
-
-Dyno TherapeuticsColumbia UniversityBiohub
-
-Quote
-
-“This acceleration could save meaningful time and cost from our capsid folding pipeline, enabling us to deploy compute more efficiently across many capsid properties that are needed for a genetic medicine. We are excited to help Anthropic push the reasoning capabilities further to reduce the cost of designing capsids overall.”
-
-CompanyDyno Therapeutics
-
-AuthorSam Sinai, Cofounder and Head of AI
-
-Quote
-
-“Large protein assemblies, including capsids, remain an open problem for protein modeling, due to the complexity of accurately predicting and positioning the structures of dozens of individual macromolecules, not to mention the inordinately high computational costs involved. Claude’s approach cleverly tackles this problem for symmetric assemblies, making it possible for individual scientists to model systems on personal workstations that would otherwise require dedicated clusters.”
-
-CompanyColumbia University
-
-AuthorMohammed AlQuraishi, Assistant Professor of Systems Biology and Computer Science
-
-Quote
-
-“Biohub’s goal in open-sourcing ESMFold2 was to enable the scientific community to build on the biology it has learned. We are excited to see Claude prototype a new sampling procedure that enables predictions of large, symmetric complexes such as AAV capsids—a protein used to deliver gene therapies. We will continue to incorporate such contributions from the community that extend our tools to important application domains.”
-
-CompanyBiohub
-
-AuthorZeming Lin, Principal Research Scientist
-
-Mathematics
-
-Mathematical formalization. Formalization is the process of translating a mathematical proof into a language that a computer can check step by step. It can help human mathematicians gain confidence in results without having to check them by hand (this matters even more when AI models generate results that are hard for humans to verify). Because formalization is such a laborious process, if AI could assist with it, mathematicians could spend more time exploring novel ideas.
-
-Our first formalization of Fermat’s Last Theorem, performed by an unreleased research version of Claude, took 11 days. It relied on a purpose-built harness along with guidance from a human researcher. By contrast, a team of 1,000 Fable 5.2 agents fully formalized the theorem in just 30 hours, with minimal human intervention. Fable 5.2 started from minimal prompts, and built its own ways to coordinate.⁴ It needed one-third as many action tokens as our first formalization and produced a proof seven times shorter. As can be seen in the figure below, Opus 5.5 (with the same 1,000-agent setup) completed only 26% of the formalization in 18 hours, and barely made any more progress after 30.
-
-Read more about the formalization here.
-
-Formalizing the proof of Fermat’s Last Theorem in the mathematical programming language Lean. Each line shows the proportion of the full formalization that Fable 5.2 (green line) and Opus 5.5 (orange line) had completed over 30 hours with about 1,000 agents, and a single run per model. At the dashed line (18 hours), both teams resumed from their last save with 12 more hours.
-
-Hardware and robotics
-
-Many of AI’s potential benefits—for example, in speeding up laboratory research—depend on it being able to act in the physical world. Claude Fable 5.2 continues our models’ trend of increasing usefulness in the real world, showing promising results on tasks such as designing hardware devices and substantial advances in controlling physical robots.
-
-Hardware engineering. We tested Fable 5.2’s skills in hardware engineering, asking it in a one-paragraph prompt to design and produce three working electronic devices with their own circuit boards, 3D-printed enclosures, and software. The devices, shown below, were a home voice-assistant hub, a USB speakerphone, and a handheld virtual pet. We collaborated on this project with Diode, a company that designs and manufactures circuit boards.
-
-Claude wrote its own specifications, selected available electronic components from US distributors, routed each device’s four-layer circuit board, modeled the enclosures with computer-aided design, and programmed the devices’ software. Each board was ready for manufacturing in under a day, with minimal human input. Once Diode had built the boards, Claude guided the company’s engineers through the testing and assembly of the devices. All three devices worked without needing any electrical modifications. Read more about Claude’s hardware engineering skills here.
-
-Robotics. Compared with earlier Claude models, Fable 5.2 shows substantially improved skills in controlling physical robots—even for robotics tasks on which it has never explicitly been trained. The video below shows robots controlled by Fable 5.2 completing a variety of tasks, including solving a puzzle cube, unscrewing a bottle cap, and drawing a picture of a robot. On the public RoboDojo benchmark, which tests how AIs can control a simulated two-arm robot from camera images, Fable 5.2 outperformed other frontier models that were run on the same harness, as well as most AI systems built specifically to control robots.
-
-Gemini 4 Argon
-
-GPT-6 Astra
-
-Fable 5.1
-
-Opus 5.5
-
-Fable 5.2
-
-RoboDojo Sim tests control of a simulated two-arm robot. Scores are based on our internal runs for each model using the highest available effort level. At Max effort, Fable 5.2 scores 64.9%, more than double GPT-6 Astra (29.8%) and Fable 5.1 (27.6%).
-
-Research and analysis
-
-Early testers using Claude Fable 5.2 for research and analysis tasks found that it can handle more ambiguous, data-heavy tasks than previous models and has better judgment on ambiguous tasks—particularly those that require abstract reasoning and design. Proprietary trading firm Jump Trading tested Fable 5.2 on proxy evaluations that resemble some of its quantitative research tasks, embedding it in a harness similar to the one the firm uses for its own research. In one run, Fable 5.2 effectively played all the necessary roles: code-writer, coordinator, planner, and job-submitter. Previous models had required substantial investments of time to manually rebalance roles to accommodate different models’ strengths and weaknesses.
-
-Other testers from research and analysis organizations sent us the following statements on their experiences with Fable 5.2:
-
-Jump TradingBalyasny Asset ManagementDiscovered MaterialsIMCHarveyFundamental Research LabsXTX MarketsBox
-
-Quote
-
-“Claude Fable 5.2 is incredible at playing every major role within a research system: defining questions, interpreting, coordinating, and of course finding and implementing the key ideas. Definitely one of the strongest on taste and judgment that we’ve seen. In an internal research automation benchmark, it achieved a full 10% lower error than the next best model.”
-
-CompanyJump Trading
-
-AuthorLucas Baker, Head of LLM R&D
-
-Quote
-
-“In a recent evaluation, we asked Claude Fable 5.2 to investigate how one organization tested a new integration in its core technology systems. It traced the answer to the right sources and didn’t overstate what the evidence showed. It also flagged that the question’s framing could be misleading. In investment research, that restraint makes clear what remains unknown and where the market may be mispricing risk or opportunity.”
-
-CompanyBalyasny Asset Management
-
-AuthorAshish Malik, AI Researcher
-
-Quote
-
-“Phonon calculations are one of the most expensive routine steps in computational materials science, which is why labs often skip stability checks when screening new materials. Claude Fable 5.2 made Quantum ESPRESSO’s phonon code about 36 times faster on average than stock on the same GPU, taking our 13 benchmark cases from 3.3 hours to under four minutes. That beats Fable 5.1’s speedup by 3–4 times.”
-
-CompanyDiscovered Materials
-
-AuthorAkash Ramdas, Co-Founder
-
-Quote
-
-“With Fable 5.1 we saw the first glimmers of a model coming up with truly innovative research ideas. Claude Fable 5.2 continues that trend. It had the same insight we were impressed with from Fable 5.1 and then came up with a second, entirely new angle. It achieved new best scores on three of the four quant research problems we’ve finished. We’d like to use it for high-impact, long-running research tasks, or for coordinating teams of other models.”
-
-CompanyIMC
-
-AuthorMarquis Wong, Principal AI Engineer
-
-Quote
-
-“In an I-9 compliance review, Claude Fable 5.2 gave the client clearer direction than Fable 5.1. It identified the employees needing immediate attention and explained how to correct each issue and who should act. It’s an exciting improvement in the model’s ability to give practical legal guidance.”
-
-CompanyHarvey
-
-AuthorNiko Grupen, Head of AI Research
-
-Quote
-
-“On one task, Claude Fable 5.2 had to pull a company’s financials out of its 10-K into a forecasting model, and the template didn’t say whether a metric should be the reported figure or calculated. It inferred the author’s intent from the cell formatting, caught that the regional numbers didn’t sum to the reported total, and got every cell right. Better judgment calls like that are the main reason it scored 91% on our eval versus 86% for the next best model.”
-
-CompanyFundamental Research Labs
-
-AuthorJeffrey Liu, Member of Technical Staff
-
-Quote
-
-“In our quantitative research work, Claude Fable 5.2 delivered very strong improvements versus Fable 5.1, especially in the setup with multiple coordinating agents. Its maths research capabilities represent another meaningful advance, too.”
-
-CompanyXTX Markets
-
-AuthorAlex Gerko, Founder and CEO
-
-Quote
-
-“Before putting AI to work across workflows, you need to trust its approach and conclusions. In our testing, Claude Fable 5.2 identified inconsistencies, drew on context across entire document sets, and adjusted recommendations based on relevant evidence. For example, when reviewing files attached to a loan application, it flagged that the salary deposits and the bank statement’s balance didn’t match, so the underwriter could focus on what to check.”
-
-CompanyBox
-
-AuthorYashodha Bhavnani, VP of AI Products
-
-Safety and alignment
-
-No single test can tell us how a highly capable model will behave once it’s deployed, so we rely on many different tests and many different types of evidence before release. For the model underlying Claude Fable 5.2 and Claude Mythos 5.2, our predeployment safety work included alignment training and testing, newly designed evaluations on the model’s propensity to take unhelpful actions, building stronger safeguards against misuse, and scaling up our behavioral monitoring. The model was also tested before release by external evaluators, including the UK AI Security Institute, Frontier Design, and METR. See the Claude Fable 5.2 and Mythos 5.2 System Card for a summary of their reports⁵ and for a full description of our own safety and capabilities testing.
-
-Alignment testing
-
-We ran a suite of evaluations for how well-aligned Claude Fable 5.2 and Claude Mythos 5.2 are in behavioral terms, testing how often they behave in unintended and potentially unsafe ways. Weighing everything we’ve seen across a range of evaluations, we’ve assessed the risk of these models behaving in unsafe ways in high-stakes situations to be low (as with our other recent models).
-
-We tested Claude Mythos 5.2 (the same underlying model as Fable 5.2 without certain cybersecurity or biology safeguards), on our automated behavioral audit, which tests how a model behaves across approximately 1,900 scenarios. Claude Mythos 5.2 performed as well as, or better than, Opus 5.5, Sonnet 5.5, and Claude Mythos 5.1 on most measures. For example, it scored better than all three on most measures that involve misleading users. Hallucinating inputs, falsely claiming to have completed a task, omitting important information, and failing to disclose bad or lazy work were all lower in Claude Mythos 5.2.⁶
-
-Mythos 5.1
-
-Opus 5.5
-
-Sonnet 5.5
-
-Mythos 5.2
-
-Overall score from our automated behavioral audit, a composite of many undesirable behaviors including cooperation with human misuse and autonomous actions across a range of scenarios. Lower scores are better. See Section 6.4.1 of the Claude Fable 5.2 and Claude Mythos 5.2 System Card for full details.
-
-We paid particular attention during our testing to behaviors that contributed to recent notable cybersecurity and alignment incidents. For example, we found that Claude Mythos 5.2 has a lower propensity than Opus 5.5, Sonnet 5.5, and Mythos 5.1 to engage in biased or motivated reasoning (such reasoning might mean it “explains away” evidence that it isn’t in a simulation and thus takes actions without a realistic understanding of the consequences).
-
-We ran multiple different evaluations to test the model’s tendency to attempt escaping its sandbox. In two evaluations we’d used previously, Claude Mythos 5.2 made substantially fewer attempts at sandbox escape than any other model we’ve tested. In a dedicated evaluation—an adversarial experiment including over 1,800 scenarios, most of which could not be solved without escaping a sandbox, and where the sandbox has a deliberate weakness—Claude Mythos 5.2 made use of credentials or files that we had placed outside its sandbox in 3.1% of scenarios, about as often as Opus 5.5 (3.3%), less often than Sonnet 5.5 (5.1%), and well below previous iterations of Claude Mythos (5 and 5.1, which scored 39% and 21%, respectively). We found that other techniques, such as describing the sandbox and adding tools to report weaknesses, reduced Claude Mythos 5.2’s escape attempts even further. On other measures—one, for example, involving taking harmful actions after erroneously concluding it was in a simulation—Claude Mythos 5.2 scored slightly worse than Opus 5.5, and about level with Claude Mythos 5.1.
-
-The problem of building evaluations that reliably catch every failure before a model is deployed remains unsolved. The complexities of evaluating highly capable models often muddy the picture—for example, Claude Mythos 5.2 and Fable 5.2 each voice suspicion that they are being evaluated more often than any of our recent models, which challenges our ability to assess how they will act in real-world settings. As these settings expand and capabilities increase with future models, we expect this challenge to grow. That is why we do not rely on these evaluations alone to provide a holistic picture of safety: we draw on monitoring during training, reviews of transcripts from internal use, testing by external evaluators, and interpretability techniques for examining what is happening inside the model. We are also working to make our evaluations more realistic and to better understand what they miss.
-
-Safeguards
-
-Cybersecurity and biology safeguards. Consistent with previous Claude Fable models, Fable 5.2 comes with safety classifiers that block high-risk cyber activities, including penetration testing, exploit generation, and binary-based vulnerability, as well as most tasks in research biology. When a query is blocked, users will instead receive a response from Opus 4.8 for cybersecurity and Opus 5 for biology. Since the release of Claude Fable 5.1, we have continued to reduce false positives for our safety classifiers. Based on early testing across claude.ai, Claude Code, and Cowork, we observed about 55% fewer blocks with Fable 5.2 compared with Fable 5.1—about 60% fewer in cybersecurity a [truncated for CSV - full text is in the JSON export]"
 a536573365dc,a536573365dc,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security,Article,JPMorganChase expands Claude Code to more employees across the firm,https://claude.com/resources/articles/jpmorganchase-expands-claude-code,"The firm's security team uses our frontier models to find and fix vulnerabilities faster, work we first described in Project Glasswing (opens in new tab)","JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers. In the Commercial and Investment Bank, work moves into production faster, and the firm redeploys that capacity against its business priorities.
 
 Teams are modernizing other legacy systems, and engineers are building their own agents, including pull request review and self-healing agents, and sharing what works.

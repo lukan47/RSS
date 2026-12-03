@@ -1,8 +1,8 @@
 {
   "vendor": "KPMG",
-  "generated": "2026-12-04 00:29 PHT",
-  "timestamp": "2026-12-03T16:35:20.279480+00:00",
-  "article_count": 26,
+  "generated": "2026-12-04 05:29 PHT",
+  "timestamp": "2026-12-03T21:35:21.744856+00:00",
+  "article_count": 25,
   "articles": [
     {
       "id": "e347080b97c7",
@@ -101,6 +101,22 @@
       "full_text": ""
     },
     {
+      "id": "5f1d1df9e2e4",
+      "story": "5f1d1df9e2e4",
+      "podcast": false,
+      "date": "2026-11-24T22:19:39+00:00",
+      "category": "General Security News",
+      "vendor": "KPMG",
+      "source": "Google News: KPMG",
+      "title": "6 bold moves to master cyber risk management in a policy-driven economy",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pWmF0emhMb1d3dGhTTWxManVIdzY3bjdWdnlvVGFCVlNIdVdaVVNkTlgwNzFFYzNCekNrb1dwT2pGMmNCV1JEZkhtYl9pa2hXbTFoRWVDRDZhcDRaVWR3N04xeE45MDkxd3JGUm1pa2ZpQ0hfNEEyOWh3?oc=5",
+      "context": "",
+      "modules": [
+        "Cyber Risk Quantification"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "a90389c172ac",
       "story": "a90389c172ac",
       "podcast": false,
@@ -143,22 +159,6 @@
       "source": "Google News: KPMG",
       "title": "Boardroom AI talks turn from job cuts to cyber threats",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYjlscEdmem14aTNhVHZEYlIwQ204RWR3OS1KT1NNd1NaQnpqS2Rnd0d1T3pkdXhTQ3d2ZU1hUVRLVzViNmpuazVLNjdpbWxmQnRnMTZSbEtOa3RDdW5RQUpGNXRDN3J1eWMyeUF4djJiM29VWGdmbVRYblc5SnE2dkxxbUd0MTY2aDVyRFhIdDnSAZYBQVVfeXFMUGJMaTE5TUhRY01TVzlFbWswR2c0blNEYkhhR1JRSHFpTXBmOG1TSE1qbGpvWjJHa0x0V2liT2tOQTA0eFJLN0pPNzNXT0twc1Ayc2FycnZpX2Y3amNIQ2tQZ2M3dkxzV05WVjAycndvc3dza1hFaVhQQzU5MzR2NFh0RGNVbjl0V3FjRzloVkVOUUs1azVR?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "3d7412579f0f",
-      "story": "aa954e3f985a",
-      "podcast": false,
-      "date": "2026-11-20T06:51:31+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "KPMG",
-      "source": "Google News: Deloitte",
-      "title": "KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -239,22 +239,6 @@
       "source": "Google News: KPMG",
       "title": "KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFRSUFlia0g2RkJnQ0hIRFdSUmN1eWZ2LUloaGUzSFlZbWsycGhNUFVwX2RZVnBYSFBnRFk0Njk3STJGTlNuMHVqbkN1aEFDaFE1RjFxQ2dCNnNQRFliTmVFb3k0V2J3QVJJRXV1UlUyYzNwcTEyTkR1V3MxSWNUcWRlUUV0UkU?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "609e62675b98",
-      "story": "aa954e3f985a",
-      "podcast": false,
-      "date": "2026-11-19T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "KPMG",
-      "source": "Google News: KPMG",
-      "title": "KPMG Canada Says Client Tax Records Accessed in Cybersecurity Breach",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlN3eGJPeVg4N3MwN0k0QTkzNmd1TDd2R2xneERvU0w4YTlXQWxZaUVFVmhCMnNHZGE5YnBuTU41a0VfZ3dOYmxMV2hYdXNFakFJZXR3Vl9yOE5VR0FGTTRIdTNSTEdkdm9oWnloYjJTTlRodmIzdFROYnJUbEx0NjlzekdENmw5cDgtc3k5cVdTQQ?oc=5",
       "context": "",
       "modules": [
         "N/A"

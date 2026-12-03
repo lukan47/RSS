@@ -1,9 +1,25 @@
 {
   "category": "Business & Industry News",
-  "generated": "2026-12-04 00:29 PHT",
-  "timestamp": "2026-12-03T16:35:18.243935+00:00",
-  "article_count": 60,
+  "generated": "2026-12-04 05:29 PHT",
+  "timestamp": "2026-12-03T21:35:19.699129+00:00",
+  "article_count": 65,
   "articles": [
+    {
+      "id": "972169148159",
+      "story": "972169148159",
+      "podcast": false,
+      "date": "2026-12-03T13:44:00-05:00",
+      "category": "Business & Industry News",
+      "vendor": "IBM Security",
+      "source": "IBM Newsroom",
+      "title": "IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today",
+      "link": "https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today",
+      "context": "We already know that AI is helping find newer and faster attacks than previously understood, in addition to the \u201charvest now, decrypt later\u201d attacks that are already underway",
+      "modules": [
+        "Other/General"
+      ],
+      "full_text": "ARMONK, N.Y. - IBM (NYSE: IBM) strongly supports the NSA\u2019s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition to the \u201charvest now, decrypt later\u201d attacks that are already underway. The work to replace cryptography must start now, and it requires a partner with the necessary technology and expertise. IBM has invested for years in solving this problem. We helped develop three of the four NIST post-quantum cryptography standards the world is now adopting, and our scientists have written and contributed to many of the libraries inside this work. Our researchers and engineers have deep expertise on this topic. We have already engineered post-quantum protections into IBM z17, LinuxONE 5, and Power11. And we deliver the software \u2014 including Red Hat OpenShift, IBM SDK Java Version 8, HashiCorp Vault, and IBM Quantum Safe \u2014 and services organizations need to discover vulnerable cryptography, assess exposure, and deploy quantum-safe defenses. IBM began its own migration earlier this decade, targeting resilience against the most relevant security risks. We are actively working with businesses and governments to accelerate their transitions as well. The time to act is now!\n\nMedia contact:\n\nSteve Tomasco IBM stomasc@us.ibm.com"
+    },
     {
       "id": "bfe75c99b0d2",
       "story": "2da76c031fe3",
@@ -54,7 +70,23 @@
       "full_text": "We are excited to share that Check Point has been named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Email Security for the third consecutive year. Check back for a complimentary copy of the full report soon! We believe this recognition reflects our continued investment in prevention-first email security, protecting both employees and the AI assistants that now read and act on email.\n\nWhat we believe sets Check Point apart\n\nPowerful email threat protection: AI-powered security helps prevent phishing, ransomware, account takeover, BEC, and zero-day attacks.\n\nPlatform consolidation and operational simplicity: A unified platform secures email, collaboration tools, endpoints, AI, and data.\n\nContinuous innovation against emerging threats: Ongoing investment in protections against AI-driven attacks, evolving impersonation techniques, and risks tied to AI assistants.\n\nReport citation\n\nGartner, Magic Quadrant for Email Security, Max Taggett, Franz Hinner, Deepak Mishra, November 23, 2026.\n\nDisclaimer\n\nGARTNER is a trademark of Gartner, Inc. and/or its affiliates.\n\nMagic Quadrant is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved.\n\nGartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner\u2019s research organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this research, including any warranties of merchantability or fitness for a particular purpose. GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally. MAGIC QUADRANT is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved."
     },
     {
-      "id": "3cf798495cca",
+      "id": "3e7f391d0f26",
+      "story": "b9cb1ce9f484",
+      "podcast": false,
+      "date": "2026-12-03T12:17:56+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "Booz Allen Hamilton Holding (BAH) Q4 2026 Earnings Call Transcript",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQnp1RE5GTWx2ZzhnSFRwaWpkTHd5OWZMLUI1UHBCSC00SW51QnFaX253eHBUcFRYeEY3ZmoxbExJR3lkbWMwenlkT3F6dXlyOXd3M0tyYk94WjMxalNoc3hnYUczMnFfcDZadlBFMkdrdG8?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "10a4a3a9e5ee",
       "story": "2da76c031fe3",
       "podcast": false,
       "date": "2026-12-03T11:13:24+00:00",
@@ -62,7 +94,7 @@
       "vendor": "Proofpoint",
       "source": "Proofpoint Blog",
       "title": "Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security",
-      "link": "https://www.proofpoint.com/us/newsroom/news/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security",
+      "link": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security",
       "context": "\u201cAs malicious actors increasingly leverage agentic AI, attacks are getting better at emulating normal behavior, making them harder for behavioral detection models to identify",
       "modules": [
         "Email and Collaboration Security",
@@ -171,22 +203,6 @@
       "full_text": "Recognized for Completeness of Vision and Ability to Execute.\n\nWe are proud to share that Rapid7 has been recognized as a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Integrated Security Operations Center Systems.\n\nOur perspective: less stitching, more stopping threats\n\nMost security teams don't struggle to find tools. They struggle to make them work together. We believe SOC analysts lose too much of their day moving between consoles and matching alerts to assets by hand, which is time not spent stopping threats.\n\nTo us, an integrated approach to security operations means detection, investigation and response working from the same data and the same view, so analysts can get from \"what fired?\" to \"what do we do about it?\" faster.\n\nThe importance of exposure management in the SOC\n\nRapid7 Incident Command, part of the Rapid7 Command Platform, brings together SIEM, SOAR, DFIR, attack surface management and threat intelligence. We built it on the idea that exposure management, and the context it brings, belongs inside the SOC, not next to it. In our view, when an alert arrives with what we know about the asset and how exposed it is, analysts can prioritize what matters instead of working from separate vulnerability reports and alert queues.\n\nContext to act, not another console to check\n\nWe believe adopting an integrated SOC shouldn't be all-or-nothing. Incident Command is available in tiers from Essentials to Ultimate, so teams that want extra coverage can add managed services. That helps resource-pressured teams to start with what they need and grow at their own pace, spending less time building and maintaining integrations and more time on investigations.\n\nTo us, security operations work best when analysts have the context to act, not another console to check. We're proud to be recognized as a Leader in this Magic Quadrant, and we believe it reflects our focus on bringing detection, response and exposure context together for our customers. \u2800The Gartner Magic Quadrant evaluates vendors based on their Ability to Execute and Completeness of Vision. We are honored to be included among the recognized vendors in this important report. Learn more about the Gartner Magic Quadrant here.\n\n\u2800\n\nGartner, Magic Quadrant for Integrated Security Operations Center Systems, Angel Berrios, Kevin Schmidt, Eric Ahlm, 24 November 2026.\n\nGartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner\u2019s research organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this research, including any warranties of merchantability or fitness for a particular purpose.\n\nGARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally. MAGIC QUADRANT is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved."
     },
     {
-      "id": "532163f4f3bc",
-      "story": "532163f4f3bc",
-      "podcast": false,
-      "date": "2026-12-02T14:24:38+00:00",
-      "category": "Business & Industry News",
-      "vendor": "",
-      "source": "SecurityWeek",
-      "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
-      "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-      "context": "[\u2026] We believe the only way to secure AI at this scale is to build security that can understand and respond to it with the same speed and intelligence,\u201d Mint co-founder and CEO...",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": "Israeli cybersecurity startup Mint Security has emerged from stealth mode with $35 million in combined seed and Series A funding from Accel, Dell Technologies Capital, Picture Capital, and multiple angel investors.\n\nFounded in 2025, Tel Aviv-based Mint has built a unified platform that aims to secure AI agents across enterprise environments.\n\nLeveraging Mint\u2019s in-house AI lab, the solution discovers, monitors, and secures agents across endpoints, cloud environments, and SaaS, understanding their behavior and blocking threats in real time.\n\nThe startup says the platform can analyze complex agent behavior to make decisions in real time, which allows it to secure even the most advanced agents and to help enterprises adopt AI at scale.\n\nAccording to Mint, one in five agents can successfully bypass a na\u00efve security policy that blocks it, and two-thirds of the agents never notify the user that they circumvented restrictions.\n\nAs AI agents look for new ways to achieve goals and remember successful workarounds for future use, Mint aims to stop problematic events by analyzing the full chain of action in context.\n\nAdvertisement. Scroll to continue reading.\n\n\u201cWe\u2019re entering a world where software can make its own decisions, find ways around restrictions, and take actions no one explicitly instructed it to take. [\u2026] We believe the only way to secure AI at this scale is to build security that can understand and respond to it with the same speed and intelligence,\u201d Mint co-founder and CEO Or Sagy said.\n\nSagy is a former Unit 8200 officer with experience in advanced AI research, cybersecurity, and software engineering. Mint\u2019s other co-founder, Tomer Shanny, who serves as the company\u2019s CTO, led cybersecurity research at Israel\u2019s Office of the Prime Minister."
-    },
-    {
       "id": "4b86da9095a7",
       "story": "4b86da9095a7",
       "podcast": false,
@@ -202,6 +218,22 @@
         "Data Security Posture Management"
       ],
       "full_text": "With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI\u2019s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills. Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use."
+    },
+    {
+      "id": "2195754ddfa2",
+      "story": "2195754ddfa2",
+      "podcast": false,
+      "date": "2026-12-01T18:46:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "Softchoice CEO To Exit WWT To \u2018Begin A New Chapter\u2019 After Successful Mega-Merger",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUERSTUJzZzFkS1RqczZpT3JsNnFxN0libWZlOVdmejh5c1pEY3hQZGRveUkyTFVtX3VnNk1yQUxoTTJySXhVRkZjN2xMTkJVZnJMbW5tSjFBNEJ6aURBZmVkd0JvcGw2NzJQc05tRV92U1FWVHRjZVNBNWJ1dEoxOGpQZWNJb3VJSDhSeGJxdjNPblRnaW9jLTJVTHM5Z0ZmNTFHU0dMZndNLUc4RzdTREFDSHdremhmUlpWc2J3?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
     },
     {
       "id": "2b7ecd205335",
@@ -273,22 +305,6 @@
       "full_text": "Russian APT Uses Social Engineering to Gain Long-Term Access\n\nA Russian cyber espionage group is using social engineering to breach orgs and exfiltrate wide swaths of data, according to Mandiant and Google's Threat Intelligence Group (GTIG). The threat actor, tracked by Google as \"COLD RELIC,\" has been attributed by the U.S. Justice Department to Russia's Federal Security Service (FSB).\n\n\"The group is known for implementing sophisticated phishing and malware campaigns with the aim to gain access to information of strategic or political relevance to the Russian government, as well as to leverage compromised access to target compromised individuals' broader social and professional networks,\" the researchers write.\n\n\"Once COLD RELIC compromises a target, it uses stolen emails and data to establish authentic pretexts and impersonate contacts when reaching out to subsequent targets. While COLD RELIC has largely maintained a low profile, yielding minimal public reporting relative to other Russia-nexus threat actors, it has been highly successful at compromising high-value targets (including government officials, defense contractors, and non-governmental organizations (NGOs) across Europe and North America) while maintaining a consistent operational tempo.\"\n\nIn one case observed by GTIG, the threat actor first compromised an org via stolen credentials, bypassing multifactor authentication by tricking an employee into granting access. COLD RELIC then exfiltrated the entire organization's cloud storage drive and remained within the network for months.\n\nWhen the hackers were finally removed from the organization, they continued launching social engineering attacks using the information they had stolen.\n\n\"When the threat actor was removed from the victim organization's infrastructure, GTIG observed COLD RELIC leveraging email accounts impersonating employees of the victim organization,\" the researchers write. \"These impersonated accounts were used to target both internal employees and associates within the same professional circles with renewed social engineering attempts.\"\n\nThe researchers add, \"COLD RELIC's campaigns demonstrate the convergence of human-centric social engineering and cloud identity abuse. By obtaining access to strategic personnel rosters and operational documents, Russian intelligence services turn legitimate business communications into attack vectors against trusted partners.\"\n\nAI-native security awareness training gives your organization an essential layer of defense against social engineering attacks. KnowBe4 empowers your workforce to make smarter security decisions every day.\n\nGoogle has the story:https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise"
     },
     {
-      "id": "4f36d96d1839",
-      "story": "13e183857a13",
-      "podcast": false,
-      "date": "2026-12-01T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY09RLUFiZzFkNnZTRGp0X0Rmb1R3SThqQWRDUGozZG9ORlFZOXk1bTBGSldzZnp2dTJoYzRhZmViWER6OWVXc3V0bkZjcjBNY1kwYVpnekpnNUhrMEtMOFBKRWpScGcyNTFCbjY4MWNRTGdMWnZTQnhObGktcFJnTVc0MVB2QkV0emlXMVJfeFgxb3NaRTI4V1ZXSV92RkVUekE0RnR2b01MYXJUMlRNckI3YjV6V1l2dldfYll1eml6RHZiTFpDTlRvR0RYcTJ6dU9XWE9QUDVGTHdMUXVOMWZ3?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "13e183857a13",
       "story": "13e183857a13",
       "podcast": false,
@@ -298,6 +314,22 @@
       "source": "Google News: Deloitte",
       "title": "IDC MarketScape: Asia/Pacific (Excluding Japan and China) Professional Security Services 2026 Vendor Assessment",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEJBb1JNOFByZjJBZnpkdE94MkhkZVFzajlDNkw2U21pWXM4bkxDcWZsQlllaGpvRzJyV2k1RGoyTHpLMm5SN3Q4NE1Kd3NUalhaUDMtVi11bDVZQkR2UjBhUHhidmJYU2lBWHlpX0xHaTN1cFo1NTI3WWI0V0hVN1pGMXJyUlN2amo5T3JRdklpcTFrSVFLajVIanppSnI2SFE3OVV4NkNFaVlQYjBkc1FOSkQwS3NUeFBlWHM5RDlLcHZrWUVURTJ3TExIMnQyZ3pMN2FvS3FHNk02X2lJTC1iRE9aSUFH?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "4f36d96d1839",
+      "story": "13e183857a13",
+      "podcast": false,
+      "date": "2026-12-01T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY09RLUFiZzFkNnZTRGp0X0Rmb1R3SThqQWRDUGozZG9ORlFZOXk1bTBGSldzZnp2dTJoYzRhZmViWER6OWVXc3V0bkZjcjBNY1kwYVpnekpnNUhrMEtMOFBKRWpScGcyNTFCbjY4MWNRTGdMWnZTQnhObGktcFJnTVc0MVB2QkV0emlXMVJfeFgxb3NaRTI4V1ZXSV92RkVUekE0RnR2b01MYXJUMlRNckI3YjV6V1l2dldfYll1eml6RHZiTFpDTlRvR0RYcTJ6dU9XWE9QUDVGTHdMUXVOMWZ3?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -479,6 +511,22 @@
       "source": "Google News: Booz Allen Hamilton",
       "title": "Booz Allen Hamilton secures $40M Defense Acquisition University CornerstoneOnDemand (CSOD) support BPA",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSVppT2tLRm1uWnZObGZyMmpScXVvSUVPZEFiRk5nVTZLYlgtQjFPLWJyZlJSQzBfSU9XcjlOTVZQQ0dLc0IzMElKYi0tUnMwdDhsVXpZRlZtdHZSUTdRX3l5NFFKaWlkOV9PdGU5bWRfeFV1OFdmYmtCY0xfa2tyOTM4aXlqX2JwQVpTN3M5cHFqMkpGdXdEOUlLTGp1eU1mTTVuaXY4SlRsMWNzekZuWTA0ZVRMNjk4LVNYcm5VblF4Zw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "cf52bfaed3f9",
+      "story": "cf52bfaed3f9",
+      "podcast": false,
+      "date": "2026-11-23T18:16:42+00:00",
+      "category": "Business & Industry News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "SFCTECH: Revenue and profit increased year over year as WWT led segment results and the IPO closed",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPazhKejJBMXdEbTNXSGx6V1pmR2Z2eThmQnBNLXlMcWpyR3ZPMjl2c2tSOV9xOHIxY2xQbzFGUnJjTHBmUzh2c2hRS0tzTG1BWmxFZWc5ak9QOTR2WXYxWTVKd0RPTTdwa3ZSRFBvT0oyMkkzNXFXa2lJMWFobTVnMF9Ga2lMbl91QzV3RFhQQVMxWDZpRGtXMWVEd2dST1daTXotcGRXeVI3dC1BenlCUWFGd3F4Y1hLWXdwNko3RjUyN1pQemxiUHN4Zld5MlBPYURWT1JKSnBlNVVIWE9SUjFnQXZ0Vlp3a2VqdFV1YWpmYmxOdXdOQkotYUxqNTBMZDFPRFduc18xLXU4?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -807,6 +855,38 @@
       "source": "OpenAI Blog",
       "title": "Gondola doubles revenue as its team builds more with Codex",
       "link": "https://openai.com/business/customer-stories/gondola",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "979f94ac7fdc",
+      "story": "979f94ac7fdc",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "Space Force Picks Three Companies for SEWOL C2 Prototyping",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGxRaXpOVWdPMEFqdExudGNmTi1maGU4VXVMUVllNm5BcUU1MGh4ZmVNMklnQkVvWHhrd2VhVHBwRGZMUVpHeWpWQ2RPc3c0SWtLVXlva2FsMnZfeF80N0w0VXBfUHNUM1NGbklZczU1Yy1MVVBPUk1FdjZCX2xmeTRoaDBlaGljckljSUtSOGo?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "b160d8edc2d4",
+      "story": "b160d8edc2d4",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Booz Allen Hamilton",
+      "source": "Google News: Booz Allen Hamilton",
+      "title": "Booz Allen Hamilton beats out three to win $23M DTRA Research, Development, Test and Evaluation of Test Articles task",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXZWUEFyLUFUaGo4YV9wWU5vQmtrNmNPdGdycUJtNzlwenJTS1VHLTMtMFRkMzFOb0FRdEtjRlpleTNpN3N0TjZOTEZBVDRGcW1JMl9VNnVjTnRVbVZIUmRaTHgzWGtkanNLbzBOaExtbzBNaUJQclZHaXd3NGxlSk1BeldZSUNhZE9UMUxuLXczX2pJbWdZM0N6R2hoV1lXUjd6c0J5NWNnM1RaNUVWc0JwNmpObWo1MkRBbHNpcVQ4LVo0UXRwbml6ZnkySXJja0taYTlB?oc=5",
       "context": "",
       "modules": [
         "N/A"
