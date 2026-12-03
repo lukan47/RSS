@@ -1,7 +1,7 @@
 {
   "vendor": "Optiv",
-  "generated": "2026-12-03 01:23 PHT",
-  "timestamp": "2026-12-02T17:29:12.699353+00:00",
+  "generated": "2026-12-03 09:36 PHT",
+  "timestamp": "2026-12-03T01:39:13.036795+00:00",
   "article_count": 7,
   "articles": [
     {
@@ -21,22 +21,6 @@
       "full_text": ""
     },
     {
-      "id": "92aa0a474736",
-      "story": "92aa0a474736",
-      "podcast": false,
-      "date": "2026-11-26T12:40:26+00:00",
-      "category": "General Security News",
-      "vendor": "Optiv",
-      "source": "Google News: Optiv",
-      "title": "Cisco, OpenAI Launch Shirudo for AI-Driven Cyber Defense",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kYXVCZ2lZUnlJS19tZWFfbVA1dld4czZMVVl2Xy0xVUlKaW1uQkNIWUt3ejJtMFVGV1puM3FHM2R4dmhfVFl4UFR4VXdZTjFjMHdlZG41SVZDZm9DZ3hQZ1lLOUhxWktEci1GaU5zMXNaT0VRTGFJX01pWXo?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "e91991c04979",
       "story": "e91991c04979",
       "podcast": false,
@@ -46,6 +30,22 @@
       "source": "Google News: Optiv",
       "title": "Vinay Bhat Appointed Vice President Finance at Optiv Consulting",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2VDU1JXcWpDdDZZYmRVTy0wWWRtX2I5MmljSEJhaDhwMkJLdGlzOGxaUzV5eXk0ZjJ4NGFLN3lPbi13OEJOdVZaY25zRHRpQWUxYXdwUkZUd2F3eXBsNExJWl9Ea0J3c0ROckJRZVVxNkJySXZnMHhGUHFjV3llZG1mMmI1SWI3VU9V?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "a48007c2b6d7",
+      "story": "a48007c2b6d7",
+      "podcast": false,
+      "date": "2026-11-24T12:59:30+00:00",
+      "category": "General Security News",
+      "vendor": "Optiv",
+      "source": "Google News: Optiv",
+      "title": "Live Webinar | Mission-Ready Cyber Resilience: Modernizing Public Sector Security Operations with Optiv and Google Cloud",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaTVKaksxNl8xT3FwOVdDSTdDMG12b3pQNzBXQm5tZ19SUGpFMVRzSm9fOFFHUWo1NmZ6TTdONkVOaWlReTBsZ2RoRmZjVms4dld3bHpMaWNUQW1pYjdoNF9CcTZldkRBZkNwcnA5Q3NhTXI1MHpqN3NSc2ROOFFBRUxldGo2VFQ0SEJwTGpoTEZuenB5ZnhNTU1YeVlzNS1MM2J1b2tTUkZZcy1lTTUxLXRFdjkzMFQxZWc?oc=5",
       "context": "",
       "modules": [
         "N/A"

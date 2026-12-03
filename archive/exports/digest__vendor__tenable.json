@@ -1,7 +1,7 @@
 {
   "vendor": "Tenable",
-  "generated": "2026-12-03 01:23 PHT",
-  "timestamp": "2026-12-02T17:29:12.859148+00:00",
+  "generated": "2026-12-03 09:36 PHT",
+  "timestamp": "2026-12-03T01:39:13.131183+00:00",
   "article_count": 17,
   "articles": [
     {
@@ -29,7 +29,7 @@
       "category": "Vulnerabilities & Patching",
       "vendor": "Tenable",
       "source": "Tenable Product Security Advisories",
-      "title": "[R1] Tenable Enclave Security 1.10.0 Fixes Multiple Vulnerabilities",
+      "title": "[R2] Tenable Enclave Security 1.10.0 Fixes Multiple Vulnerabilities",
       "link": "https://www.tenable.com/security/tns-2026-42",
       "context": "org/x/crypto, klauspost/compress, Traefik, jackson-core, jackson-databind) were found to contain vulnerabilities, and updated versions have been made available by the providers",
       "modules": [
@@ -46,7 +46,7 @@
       "category": "Vulnerabilities & Patching",
       "vendor": "Tenable",
       "source": "Tenable Product Security Advisories",
-      "title": "[R1] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.7.1, 1.8.2, 1.9.2",
+      "title": "[R2] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.7.1, 1.8.2, 1.9.2",
       "link": "https://www.tenable.com/security/tns-2026-41",
       "context": "Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, Apache HTTP Server, libssh2) were found to contain vulnerabilities, and updated versions have been made...",
       "modules": [

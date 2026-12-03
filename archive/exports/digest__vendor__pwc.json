@@ -1,7 +1,7 @@
 {
   "vendor": "PwC",
-  "generated": "2026-12-03 01:23 PHT",
-  "timestamp": "2026-12-02T17:29:12.739519+00:00",
+  "generated": "2026-12-03 09:36 PHT",
+  "timestamp": "2026-12-03T01:39:13.059546+00:00",
   "article_count": 23,
   "articles": [
     {
@@ -181,22 +181,6 @@
       "full_text": ""
     },
     {
-      "id": "713ae81f9602",
-      "story": "713ae81f9602",
-      "podcast": false,
-      "date": "2026-11-19T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Middle East organisations ramp up cyber investment, but resilience gap persists, finds PwC Middle East",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRjlFSkEtTnFpV2hkNFFiaFlqSE84cHNkNWVDejRqQVpVdWhEWGZmemxnT0pBZlhKZkZNbkZ2UW5WWlkyOTdHZ3ZObjhwM0NIVEJ5UVhTR2I4Wk9Qb3owRDNSNlN5YkdVVXJLeVNYd0pRUFBLdlN4S2R6cENBWE4xek9RODd4b1pmRzh3LVNtZHhNMFBKVzFCTGgxUXc0VVNqUXlQeHlzanlBOGdZZjk4eU55RXdqanVYMUhHZUNYU1pfMUtvVzJ6ZmFFSjhkYmVvR0tDaTRwRWlTWWI2ci1iN3ZMNWhpcVdsN0owT1NGSllmLU5MT0hR?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "85d9d8327177",
       "story": "85d9d8327177",
       "podcast": false,
@@ -206,6 +190,22 @@
       "source": "Google News: PwC",
       "title": "AI is accelerating arrival of Q-Day",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXp0dEZlLUdjb0oxZjFsbGd4VmdOYWlIVkQ5R1dCR1hvNklQTUxJZ0FvT2NYV3AzZ1g3QzhVZ2VINTREd1ZiZURqSkJMQU9GTGd0MHRJd1JUZWMzb2ZWUTY5bW9CalF5cEFfbkZyVVpTa0ZaQzdJSGRPZnNZMlh2WGNxbEMtSjJXaVd6dVRTZ2xQNDc3SFFRVkN4WVBJZnd0cnRzNktpNDZpM3lwc0E?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "713ae81f9602",
+      "story": "713ae81f9602",
+      "podcast": false,
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "Middle East organisations ramp up cyber investment, but resilience gap persists, finds PwC Middle East",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRjlFSkEtTnFpV2hkNFFiaFlqSE84cHNkNWVDejRqQVpVdWhEWGZmemxnT0pBZlhKZkZNbkZ2UW5WWlkyOTdHZ3ZObjhwM0NIVEJ5UVhTR2I4Wk9Qb3owRDNSNlN5YkdVVXJLeVNYd0pRUFBLdlN4S2R6cENBWE4xek9RODd4b1pmRzh3LVNtZHhNMFBKVzFCTGgxUXc0VVNqUXlQeHlzanlBOGdZZjk4eU55RXdqanVYMUhHZUNYU1pfMUtvVzJ6ZmFFSjhkYmVvR0tDaTRwRWlTWWI2ci1iN3ZMNWhpcVdsN0owT1NGSllmLU5MT0hR?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -225,6 +225,22 @@
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "1e7d7b951849",
+      "story": "1e7d7b951849",
+      "podcast": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "PwC",
+      "source": "Google News: PwC",
+      "title": "The AI Security Control Plane video",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWTZ1eWtBcEZTbzJVbWg5ODk4LW9Bb3hZVU94NkxYOWxIX0pfaHVoRFhpTnlaTlZqUl9FT2RYU1VIX2hGRHNFR1JucENLdkxIakU5aGRiZ01zTGh5WUJXNGpfTEFvVF9neXpRb2pBS3p3S2RCRXZZVlc4NFBSam1CRjV5X0k3NWRucE5QRFo5MHQ4czlQWlE?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
       ],
       "full_text": ""
     },
@@ -302,22 +318,6 @@
       "source": "Google News: PwC",
       "title": "PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "83acf76afde4",
-      "story": "83acf76afde4",
-      "podcast": false,
-      "date": "2026-11-04T23:13:08+00:00",
-      "category": "General Security News",
-      "vendor": "PwC",
-      "source": "Google News: PwC",
-      "title": "Wet weerbaarheid kritieke entiteiten (Wwke)",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWFxM29UTjlYcHltUVdqLU1DNVhEbmozaFFTbzdlcXFReHdtNzBsN2ttbXpCVHNZeWh2WDBWajVJWGJiRUxoTTUyV0R4emdrMU1FMUh5NmVhUEFXZ1FOMVJJNjRkWUdLNWJDNkp5WW1PRlMxOFlQdmlpdGY1WTV6Znd4aVNuZFpiLVlqUjlHMnc1VEpTd3c?oc=5",
       "context": "",
       "modules": [
         "N/A"

@@ -1,4 +1,73 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+3c0c9b80708f,3c0c9b80708f,2026-12-02 20:26 UTC,Product & Roadmap,Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; Vulnerability Management; AI Security; Endpoint Security,Article,Aurora® Adaptive Threat Protection is Now Generally Available,https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/,"Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability...","Built to meet the moment, with AI-powered intent detection that is designed to disrupt attacks mid-flight and reverse them
+
+Ask a security practitioner how the work feels right now. You won’t hear fear. You’ll hear that they’re overwhelmed. Alerts are arriving faster than anyone can read them, new exploits are being published every day, and patching is getting even harder because the velocity at which vulnerabilities are discovered is accelerating. So too is the rate of innovation in the threat landscape. Simply put, exploits land before the patches ship. On top of all that, the budget to do something about it hasn’t moved.
+
+That overwhelming feeling that security practitioners are experiencing isn’t imagined, and the data bears it out.
+
+Today we’re introducing Aurora® Adaptive Threat Protection to help practitioners face the growing threats in the AI-powered landscape. It’s a new endpoint security solution designed to identify malicious intent from how activity unfolds on the endpoint, disrupt attacks mid-flight, and reverse the attack chain. Before getting into how it works, though, let’s dig into the landscape challenges that we built it to solve.
+
+Ransomware is Still Pervasive
+
+In the Arctic Wolf 2026 Threat Report, ransomware accounted for 44% of Arctic Wolf® Incident Response (IR) cases, the fourth consecutive report where it has topped the list. That tracks with what the rest of the industry is seeing, where 48% of all breaches now involve ransomware and public disclosures rose 24.9% year over year.Credential theft feeds all of it, with 1.7 billion credentials harvested from 7.4 million infected devices.
+
+Response Capacity Isn’t Keeping Pace
+
+October gave us a clear look at the strain, where incident response case referrals from our insurance partners rose 78% against an average month. The mix also shifted toward the more damaging end, with network intrusions up 96% while business email compromise (BEC) rose by just 9%. Threat actors are going after more than direct payouts and data exfiltration, and ransomware activity is on the rise again.
+
+While the pace and severity of threats are increasing, the resources to meet that demand haven’t. According to the World Economic Forum’s Centre for Cybersecurity, security budget growth has slowed by 75% since 2022 and the talent gap hasn’t gotten any smaller, meaning that teams are covering more ground with the same people.
+
+Exploitation Has Gone Autonomous
+
+November brought the development defenders have been bracing for. Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability discovery and exploitation with no human in the loop. Consistent with the other data points, the same report noted that disclosures and exploits nearly doubled between January and August 2026. Zero-day exploits climbed from an average of eight per month in 2025 to 11 per month in 2026, before spiking to 22 in August.
+
+What’s changing in the threat landscape? Machine speed. Researchers built working exploits for two PaperCut zero-days within a day of disclosure, and one attacker expanded an initial foothold to domain administrator within minutes. The FBI reported that intrusions using one autonomous framework reached privileged access in under three hours from first targeting.
+
+Attackers are trading stealth for velocity, so these attacks are catchable by a defense that moves at the same speed and identifies signals earlier in the attack chain.
+
+Ransomware Brings it Back to the Endpoint
+
+We have heard from many security professionals that the endpoint problem is solved and that their best-of-breed solution has them covered. The data suggests otherwise. Ransomware executes on the endpoint, and when encryption happens that means security didn’t meet the moment.
+
+That’s rarely one product failing on its own. More often it’s a security operations problem. An asset was never covered. A policy was never tuned. A signal fired at 2 a.m. and nobody was watching. A security tool was blinded before the payload ran. Simply put, having best-of-breed solutions doesn’t mean secure by default.
+
+There’s also a real detection gap, and it’s specific. Endpoint detection and response (EDR) is good at catching what’s obviously bad. The harder problem is the deliberately ambiguous gray zone, where attackers use valid credentials, native admin tools, and single-use payloads that don’t look wrong until it’s too late.
+
+“Attackers no longer need malware to cause damage. They can use legitimate tools, trusted credentials, and AI-driven automation to hide in plain sight, all at machine speed. That’s why endpoint security needs to evolve. Endpoint detection and response does rich detection well, but that work needs to happen earlier. Aurora Adaptive Threat Protection shifts the mindset from detection and response to a pre-emptive approach, identifying malicious intent and disrupting threats earlier in the attack chain.”
+
+-Dan Schiappa, President of Technology and Services, Arctic Wolf
+
+At Arctic Wolf, we’re experts in security operations and in working with customers to operationalize their security program. But we also recognize that, to meet the machine-speed moment, we needed to provide another layer of defense to stave off the growing wave of AI-powered threats.
+
+Introducing Aurora Adaptive Threat Protection
+
+Aurora Adaptive Threat Protection is a new endpoint security solution that unlocks intent-based detection to provide a new layer of defense designed to meet the moment and mitigate the risks of modern AI-powered attacks.
+
+At the heart of it is the Aurora Intent Engine, which is designed to predict how endpoint activity should unfold so malicious intent surfaces when activity diverges from the path it should have taken. Underneath that sits a causal graph, continuously mapping process, file, registry, and API call activity, as well as how those relate over time.
+
+Here is what makes the technology tick. An indicator of compromise tells you something already happened, so the Aurora Intent Engine looks for Indicators of Intent instead. Each one is a proprietary tactic, technique, or procedure (TTP) that we define and maintain. When the engine sees a behavior worth noting, it tags that behavior and places it in the graph, which builds causally ordered chains of TTPs. Those chains read like sentences, and a small language model reads them to judge where the story is heading.
+
+The design matters because it judges the accumulated sequence instead of the newest event. It’s designed to evaluate the story as it forms, so there are multiple points to identify malicious intent. And when the story turns malicious, Aurora Adaptive Threat Protection disrupts the attack mid-flight.
+
+Smart Rollback then undoes it. The proprietary journaling is designed to reverse the attack chain to the state before persistence was established, restore complete file metadata, and disable persistence across the system. Your team can restore a device instead of rebuilding it.
+
+And finally, the Attack Map is designed to lay out what happened before and after the alert, so analysts can see the shape of an attack without reconstructing it by hand or spending hours on a forensic deep dive just to find the root cause.
+
+Aurora Adaptive Threat Protection Enhances What You Already Own
+
+Aurora Adaptive Threat Protection is designed to deploy alongside your existing endpoint protection platform (EPP) and EDR tools, whether that’s a third-party platform or Aurora Endpoint Security. There’s nothing to rip out and no migration to schedule. It is designed to run with minimal impact on endpoint performance, memory, and CPU use.
+
+Beta participants told us this is exactly what they were after. Of those who answered our survey, 86% joined because they wanted stronger protection against emerging or unknown threats, and emerging or previously unknown malware was the concern they named most often.
+
+A New Element of Defense in Depth
+
+Catching attacks earlier on the endpoint addresses part of the problem, but the gaps around it need attention, too. Aurora Attack Surface Management finds the assets that have no coverage, Aurora Vulnerability Management prioritizes what to fix first, and Aurora Managed Detection and Response (MDR) puts eyes on the environment 24×7. Aurora Adaptive Threat Protection adds a preemptive layer where attacks land.
+
+All of it runs on the Aurora Superintelligence Platform, which processes more than one trillion security events every day for more than 11,000 customers.
+
+Available today
+
+Aurora Adaptive Threat Protection is generally available now, and it’s designed to meet the moment. Check out what Aurora Adaptive Threat Protection can do here and reach out to your Arctic Wolf representative to request a demo."
 df0c65759444,df0c65759444,2026-12-02 16:42 UTC,Product & Roadmap,Zscaler,Orca Security Blog,Cloud Risk Management; Zero Trust Secure Access; Server & Workload Protection; Data Security Posture Management,Article,Zero Trust for Wherever Your Cloud Grows Next: Introducing Orca’s Zscaler ZPA Dashboard,https://orca.security/resources/blog/zero-trust-for-wherever-your-cloud-grows-next-introducing-orcas-zscaler-zpa-dashboard/,"Instead of treating every uncovered account the same, the dashboard surfaces the top accounts outside ZPA with the most critical CISA Known Exploited Vulnerabilities,...","Key Takeaways
 
 Orca now includes an out-of-the-box Zscaler ZPA dashboard that appears automatically once the Zscaler ZPA integration is configured. No custom views to build.
@@ -534,6 +603,7 @@ The latest KnowBe4 Platform innovations have been available to new customers sin
 
 If you want to see how this works for your team, request a demo or contact us here. And to learn more about securing the whole workforce, visit www.knowbe4.com."
 9c04cc591843,9c04cc591843,2026-12-01 12:20 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,"Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5,,
+11181f21cdaa,11181f21cdaa,2026-12-01 08:00 UTC,Product & Roadmap,EY,Google News: EY,AI Security,Article,EY announces the development and demonstration of an implementation of AI agent controls and execution evidence using NVIDIA technologies,https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcTcxY3BtbUFZTjNLaWtHNFBWQUt2cUdTRkpIcW00WDA4Z0RuRS1xT21jV1Z6UkN2ZHhoSlZYeHlpX2pDazczNVY4OXphUUZ1ak5qandLcnl1NjRRMjh5VTJObWdIc0RQa01yM2FVclRFY0xYZmU5UXV2b3VJTk4xcnRTQ1ExQnhhRXkyRF9hTE8wX0NXWUU5QkdTQjd6NHdFV3FncVV0azZoT0FQNmJEZXh6TElPZDdydGdLQVA1YTh4Vjg2QUo2S1IwY0FBX0xLOW9KRjItUHdHRkc1WUVPVXBlRHBkNkI0U3gtZFVVSEJYQk5QWkNqTWJXbzJ0NWg3UkE3aW9xRVYwN2s?oc=5,,
 a956b515a502,a956b515a502,2026-11-30 17:08 UTC,Product & Roadmap,Wiz,Wiz Blog,Endpoint Security; AI Security; Code Security,Article,Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview,https://www.wiz.io/blog/wiz-workstation-sensor-public-preview,"Why Agentic Endpoints Break Traditional Security Boundaries Traditional endpoint detection and response (EDR) tools remain essential for catching binary malware, ransomware, and...","Local AI agents have turned everyday employee laptops into agentic endpoints. Beyond engineering, product managers, analysts, marketers, and finance teams now use tools like Claude Code and Cursor to build apps, pull open-source packages, and query company data and cloud environments. Because those agents act autonomously on machines holding cloud keys and repository tokens, a rogue agent or malicious package on a laptop can quickly become a production cloud incident.
 
 Today, the Wiz Workstation Sensor enters Public Preview, giving security teams visibility into local AI and supply chain exposure, mapping what each machine can reach in the cloud, and stopping threats on the workstation before they hit production.
@@ -799,7 +869,6 @@ Getting started
 Once an Owner turns projects on (opens in new tab) for your organization, open Projects in the sidebar on the web or in the Claude desktop or mobile app, and select New project. The Projects documentation (opens in new tab) covers setup and limits."
 1bbeed3349f1,1bbeed3349f1,2026-11-28 18:21 UTC,Product & Roadmap,PwC,Google News: PwC,Cyber Risk Quantification,Article,UK Cyber Insurance Market Expands as Competition and Systemic Risks Grow,https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3ZhWVhCSzZUUktfTkxobkpFSGdjX0poUHRrbHNUbWcxNWp6MU1oakJjQVdMZ2oxeVlaU3hneWs4OUZ6Mk00c0N0LWtKQWF6NmpHbEpGdy1UeVlpVnV3UzFfdndBdWk2R1p6U3NFeVI2aFJoZllLNFNEbVpnVlc3bjU3azA?oc=5,,
 ed39d3f183e5,ed39d3f183e5,2026-11-27 16:29 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,KPMG rolls out three new AI cybersecurity offerings,https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5,,
-6a807322bc64,f04439f2383d,2026-11-26 13:53 UTC,Product & Roadmap,KPMG,Google News: KPMG,AI Security,Article,Anthropic (ANT) Stock: Climb as KPMG Launches Claude Mythos Cybersecurity Services,https://news.google.com/rss/articles/CBMipgFBVV95cUxNX04yX2R3c29UUVJldDdNZzdQa2RNTGNsNVlMcjI1akV1QThpR3RvOW9pRTJ5cmZHSTdaLUFJM08tRWc0V2o1QnEtRlpFQVdWQVIyR2MzazhfNXQtMEltRVFINzM3Y1V5MkRBS1UxdlVHSXFMSmxHR0FXajFnSVJ1YVBYSGt0VEFZQ013bVhqNm5VMnVjaURfSllPZ1g0MHpERWlyeE93?oc=5,,
 ab9c43db1f38,ab9c43db1f38,2026-11-26 02:26 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Vulnerability Management; Endpoint Security,Article,Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context,https://www.wiz.io/blog/introducing-wiz-adr,AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than...,"The security tools SecOps teams rely on have gotten exceptionally good at detecting infrastructure-level events: subprocess spawns, outbound network connections, and system calls. However, what has historically been missing is visibility into the application layer sitting directly above those events: which specific function executed the call, how code execution reached that point, and whether the observed runtime behavior represents expected application logic or an active exploit in progress.
 
 This visibility gap is becoming increasingly critical to address. AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than engineering teams can patch. At the same time, modern threats like compromised dependencies and prompt-injected AI agents execute entirely inside legitimate application processes without a CVE at all. When every minute counts, deep application context lets SecOps teams immediately separate real attacks from benign app behavior, pinpoint how execution happened, and respond without delay.
@@ -1888,6 +1957,81 @@ How the Claude Code team ships
 We run Claude Ship on many of our own pull requests. One of the biggest changes is who can act on customer feedback. For example, a product manager on the Claude Code team can now read a piece of feedback, talk through ideas and tradeoffs with Claude Tag, have it open a PR, and move on to the next thing while Claude Ship takes it through review, fixes, and an approval decision.
 
 Recently, a customer was confused because our Analytics API documentation implied an Admin key could pull Pro and Team usage. The PM asked Claude Tag whether a fix was in flight, and it opened one. Code Review found nothing blocking, a docs reviewer signed off, Claude Approvals passed, and the fix merged that same evening."
+3ec76b6d40a3,3ec76b6d40a3,2026-11-23 00:00 UTC,Product & Roadmap,Varonis,Varonis Blog,Data Security Posture Management; Identity Security Posture Management; AI Security,Article,Introducing Database Identities in Varonis Next-Gen DAM,https://www.varonis.com/blog/database-identities-feature,"A newly appointed CISO at a bank once reviewed permissions on his core banking application and found roughly 3,000 database users","Most organizations can tell you who has access to their files. Far fewer can tell you who has access to their databases. The users behind your files and folders live in Active Directory, Entra ID, and Okta, but database users typically don’t. They’re created and stored locally on each database server, outside your SSO and IAM systems. That means they never show up in the access reviews that cover everything else.
+
+That blind spot is usually bigger than anyone expects. A newly appointed CISO at a bank once reviewed permissions on his core banking application and found roughly 3,000 database users. Nothing had been deleted since the system went live. Before he could decide which accounts were still needed, he first had to learn that they existed.
+
+The stakes are rising. Databases are now a source of truth for AI agents and AI systems, so it’s essential to know who and what is connecting to them, what sensitive data is exposed, and what they’re doing with it.
+
+That’s the gap Database Identities closes. Varonis Next-Gen DAM now discovers every identity and role in your databases and ties them to the classification and activity telemetry Varonis already collects.
+
+What is Varonis Database Identities?
+
+Until now, building a complete picture of database access meant connecting to each database individually and piecing together local user lists by hand. Varonis already makes those connections automatically to classify data and assess exposure.
+
+Now, that same connection also discovers every database user and their roles, including non-human identities such as service accounts and service principals.
+
+Why does identity matter for securing databases?
+
+With identity visibility in place, you can see the full picture of how sensitive data is exposed in your databases:
+
+Classification tells you where your sensitive data lives.
+
+Identity tells you who has access to it.
+
+Activity tells you who is actually using it.
+
+With identity as part of database security, you no longer have to wait on a DBA to produce a user.
+
+Where to find Database Identities in Varonis
+
+Open the Identities section of the Varonis UI and filter by the database accounts you want to review. Every identity across those databases appears in one list. That covers human users, service accounts, service principals, and sharing recipients, whether they’re tied to a corporate email, a personal account, or neither.
+
+The list view answers the first questions quickly:
+
+Where it lives: the database account it belongs to, such as a Snowflake or Databricks environment.
+
+When it was last active, so dormant accounts stand out right away.
+
+Where it connects from, by country.
+
+Risk tags that flag what needs a closer look: admin and super admin privileges, missing MFA, non-human identities, inactive accounts, external and personal accounts, and privileged entities.
+
+Click into any identity to see access, activity, and exposure in one place. Each identity profile shows:
+
+Context: the identity’s risk level, the account and environment it lives in (production or not), and when it was created, last modified, and last active.
+
+Activity trends over the last 7 or 30 days, with privileged activity broken out.
+
+Locations it connects from, on a map.
+
+Every role it holds. One test user in our environment had 49, including ACCOUNTADMIN.
+
+A full activity log: every action the identity took, what it touched, and whether that data is shared internally or externally.
+
+This is where identity, activity, and exposure come together. In the example below, a super admin ran an UNLOAD against data that is shared externally. Varonis shows you who did it, what they did, and why it matters. From this same profile, you can move straight into an access review of that identity, look at its roles, or find related identities.
+
+Frequently Asked Questions (FAQs)
+
+What does it take to configure Database Identities?
+
+Nothing. There’s no additional configuration and no upgrade. If you use Varonis DAM, your database users are already tracked.
+
+What does this feature cost?
+
+Nothing extra. If you’re licensed for Varonis DAM, you’re licensed for Database Identities. One product, one price.
+
+Which databases are supported?
+
+SQL Server, Oracle, PostgreSQL, MySQL, MongoDB, Snowflake, Databricks, Amazon RDS, and more, all from one console.
+
+Can I tie database accounts back to real people?
+
+Yes. Varonis maps local database accounts to the corporate users behind them, so a service login or a shared admin account doesn’t stay anonymous.
+
+Does it cover service accounts and other non-human identities?
+
+Yes. Database Identities discovers service accounts, service principals, and sharing recipients alongside human users, and tags non-human identities so you can review them separately."
 142898ffe3f9,142898ffe3f9,2026-11-21 08:00 UTC,Product & Roadmap,EY,Google News: EY,AI Security,Article,"EY India Unveils AI Agents For Finance, Cybersecurity And Autonomous Supply Chain Solutions",https://news.google.com/rss/articles/CBMizwFBVV95cUxOZjByeDE1eG1JMUZiVlR5emhJQjhPRV9zQTFHWUxxc0tKakdENFBmT0h3QjV0RVAzeXhNQ2VLQmc4VTBfY2xfSmZDZmNVTmZnRU9qQmk2cGoxMEFoNjNvRUc3NktNdE5OTXNjXzVvbTNyTGhJTURveHVVZWpqZjNmbXFNVmtmV0RKNjI1dk5FWUtBYjhqeTNqOWJNNktDQXFCdUlKRUY0NWFBOXRHbFBMVlRMMjJJVFZfMUFXdHZBVzUtcWsyMDkxeUNMYll3ZUk?oc=5,,
 7f0c97d6e73a,7f0c97d6e73a,2026-11-21 00:48 UTC,Product & Roadmap,SonicWall,Google News: SonicWall,Network Security,Article,SonicWall urges retirement of generation 6 firewalls due to security risks,https://news.google.com/rss/articles/CBMipwFBVV95cUxPYU1xNXdLYjRRTEdwRjgzbWtpMEhFazFPM0VBckR2Y2NVb21EMWp4VUJjN25BRXFKS3lDWk5hYWt2YXBDQWRKYkt0ZGtySWxEd3psM19BOTZld2c2R1J4LXpUTXFQeUdNZGJWb1B0WHZPcE1JNlF4V0dKR2lyRWdxak9sTGJsc2hlNmNMSl93T0tZaFd4eTlxWEJqM3J2N0JFTHVxN0pFUQ?oc=5,,
 97b80bda2795,97b80bda2795,2026-11-20 13:51 UTC,Product & Roadmap,,Dark Reading,N/A,Article,"Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools,,
@@ -2872,6 +3016,51 @@ AgentSense is available as part of Cato AI Security for Users and Local Agents. 
 The post Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Execute appeared first on Cato Networks."
 f3bd52a76f1d,b831185d2433,2026-11-17 08:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Introducing ChatGPT for Sales,https://openai.com/index/introducing-chatgpt-for-sales,,
 493999b88d46,493999b88d46,2026-11-17 00:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Introducing OpenAI for Chile,https://openai.com/index/introducing-openai-for-chile,,
+6db23668e76a,6db23668e76a,2026-11-17 00:00 UTC,Product & Roadmap,Varonis,Varonis Blog,Email and Collaboration Security; Data Security Posture Management; Attack Path Prediction,Article,Varonis Expands Microsoft 365 Automations to Reduce Stale Access in SharePoint and OneDrive,https://www.varonis.com/blog/varonis-new-automations-sharepoint-and-onedrive,"Varonis now automatically removes stale permissions and group memberships across SharePoint Online and OneDrive, reducing the blast radius before an attacker can exploit them","In a recent analysis of customer environments, Varonis found that 90% of groups with permissions in SharePoint Online and OneDrive were stale, resulting in access nobody’s using — remaining after people changed roles, moved on from projects, or no longer needed temporary access. Permissions like this get added constantly but rarely removed at the same pace, and periodic access reviews can’t keep up. Often by the time one review catches a batch of stale access, the next batch has already piled up.
+
+That accumulation can quickly turn into a compromised account. And the more stale permissions and memberships pile up, the more likely an attacker is to land somewhere that leads to sensitive data, inheriting all that forgotten access.
+
+Varonis now automatically removes stale permissions and group memberships across SharePoint Online and OneDrive, reducing the blast radius before an attacker can exploit them.
+
+How Varonis removes stale access in Microsoft 365
+
+Varonis already provides a broad set of automations across Microsoft 365 to continuously reduce risk, including applying Microsoft Purview sensitivity labels to data, removing risky or outdated sharing links, and managing external and guest access. The new automations expand coverage to address stale access that persists through direct permissions and group memberships in SharePoint Online and OneDrive.
+
+‍Direct permissions: Varonis scans every user and group with direct access to SharePoint Online and OneDrive and, by default, checks whether that access has actually been used in the last 120 days, with a customizable window up to 180 days. If every assignee on a permission has become inactive within that window, Varonis automatically removes the permission and updates the resulting permission structure.‍
+
+Group memberships: Remediation applies to SharePoint’s built-in Members and Site Visitors groups. If all members of a group, including nested members, are inactive for the configured period, Varonis removes the membership. The inactivity period is 120 days by default but can be customized to 180 days. This also applies to nested groups when all members are inactive.
+
+Access is removed on a rolling basis, per policy, before it has a chance to sit long enough to become someone’s forgotten path into sensitive data.
+
+By removing unused direct permissions, organizations can reduce unnecessary exposure, eliminate forgotten permission paths, maintain cleaner permission structures, and continuously enforce least-privilege access.
+
+Continuously enforce least privilege in SharePoint and OneDrive
+
+Rather than simply flagging stale access for security and IT teams to review, Varonis automatically removes unnecessary permissions and group memberships based on clearly defined policies.
+
+This helps organizations:
+
+Reduce unnecessary exposure to sensitive data.
+
+Limit oversharing across Microsoft 365 environments.
+
+Continuously enforce least-privilege access.
+
+Accelerate time to remediation.
+
+Lower operational overhead.
+
+These automations enable organizations to remove stale access before it accumulates, helping security teams maintain a safer and more manageable Microsoft 365 environment.
+
+Reducing the blast radius at scale
+
+Stale access is one instance of a broader pattern. Varonis connects risk context to action across the Microsoft 365 environment in order to prioritize what matters most: right-sizing access, removing risky sharing, managing identities, correcting configurations, and applying protective controls based on a given dataset’s sensitivity and risk.
+
+This shifts remediation from periodic, manual cleanup to continuous risk reduction. By automating remediation wherever possible, organizations can reduce risk at the same scale it is discovered, accelerate time to remediation, continuously enforce security policies, and reduce the operational burden on security and IT teams.
+
+Automate security outcomes with Varonis
+
+Want to see automation-first remediation in action? Request a demo to learn how Varonis helps organizations continuously reduce risk across Microsoft 365."
 c64aee7db31c,c64aee7db31c,2026-11-16 17:02 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Data Security Posture Management; Vulnerability Management; Cloud Risk Management,Article,Introducing the Wiz AI Security Agent,https://www.wiz.io/blog/introducing-wiz-ai-security-agent,"Together, these findings show how an external attacker could exploit the flaw to hijack the agent's tools and access sensitive data","Artificial intelligence is changing more than the applications organizations build; it's changing what security teams need to understand to secure them.
 
 Cloud context remains foundational to modern security, providing visibility into identities, workloads, permissions, vulnerabilities, and data across an environment. But AI agents operate at the application layer, orchestrating prompts, calling tools, and executing business logic. To accurately map AI security risk, security teams need deep visibility into both layers: understanding what happens at the application, how it maps to the underlying cloud context, and where the two intertwine to create real-world attack paths.
@@ -3364,6 +3553,505 @@ Claude Whiteboards, Sheets, and Data work on web, desktop, and mobile. Claude Da
 For admins: On Team plans, all three are on by default. On Enterprise plans, Claude Whiteboards and Sheets are off by default, and Claude Data turns on by default on November 19, 2026. You can change these anytime in Organization settings > Artifacts."
 5cdd615cf138,5cdd615cf138,2026-11-09 19:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,ChatGPT Enterprise now available in AWS Marketplace,https://openai.com/index/chatgpt-enterprise-aws-marketplace,,
 b4eaceb6bf87,34f77d1a8468,2026-11-09 13:00 UTC,Product & Roadmap,,OpenAI Blog,Server & Workload Protection,Article,Introducing Control Room: Human control over AI workloads,https://openai.com/index/introducing-control-room,,
+760b3e66fbfa,760b3e66fbfa,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Anthropic News,AI Security,Article,Introducing Claude Fable 5.2 and Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2,"In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large...","We’ve upgraded Claude Fable and Claude Mythos—models that are designed to tackle the most daunting technical challenges.
+
+Claude Fable 5.2 and Claude Mythos 5.2 show improvements in areas like coding, reasoning, and vision. During prerelease testing they’ve helped our engineers complete otherwise-infeasible software migrations, designed three working electronic devices from scratch, solved two open problems in the physics of black holes, made substantial progress on robotics evaluations, and formalized the proof of Fermat’s Last Theorem in 30 hours—among many other applications we’ll discuss below.
+
+Claude Fable and Claude Mythos are the same underlying model. Fable has strong cybersecurity and biology safeguards to guard against misuse, which allows us to make it available to all users. Organizations pursuing beneficial applications in cybersecurity or biomedical research can apply for access to Mythos through our recently expanded Life Sciences and Cyber Verification Programs.
+
+Testers have found that Fable 5.2 and Mythos 5.2 communicate more clearly than past Fable and Mythos models. They generate outputs up to 30% faster than Claude Fable 5.1 and Claude Mythos 5.1, and they’re available at a lower price: $8 per million input tokens and $40 per million output tokens.
+
+Fable 5.2 and Mythos 5.2 also come with an optional fast mode, which speeds up token generation by up to 2.5 times. Fast mode is available for $16 per million input tokens and $80 per million output tokens.
+
+Safety and alignment. To help ensure safety and alignment keep step with growing model capabilities, we ran extensive prerelease safety testing on the model that underlies Fable 5.2 and Mythos 5.2. This included developing novel evaluations that give deeper insight into specific concerning behaviors like sandbox escapes. We believe high-stakes risks from misalignment remain low, and the model performed as well as, or better than, our recent models on most alignment measures. Fable 5.2’s cyber and biology safeguards are as robust as those of Fable 5.1 but produce fewer unnecessary blocks, and we have implemented our strongest-ever protections against distillation attacks.
+
+We describe more about our safety testing below, and full details can be found in the Claude Fable 5.2 and Mythos 5.2 System Card.
+
+When to use Claude Fable 5.2 and Mythos 5.2. Fable and Mythos are best for the most ambitious, open-ended technical work. For most coding and knowledge tasks, we recommend that users start with Claude Opus 5.5, our strongest daily driver, and then switch to a different model as required, depending on the scope and complexity of their work—upward to Fable or Mythos, or downward to Claude Sonnet 5.5 or Claude Haiku 5.5. Fable 5.2 can also play the role of Advisor (where Haiku, Sonnet, or Opus models consult it to help solve harder problems) or Orchestrator (where it delegates simpler tasks to smaller models).
+
+Evaluating Claude Fable 5.2 and Mythos 5.2
+
+Benchmark performance. The benchmarks table below shows that Claude Fable 5.2 and Mythos 5.2 are a step above Opus 5.5 in almost all the capabilities we evaluated:
+
+Fable 5.2
+
+Fable 5.1
+
+Opus 5.5
+
+GPT-6 Astra
+
+Gemini 4 Carbon
+
+Agentic codingFrontierCode 2.0
+
+49.1%Xhigh effort
+
+32.4%Xhigh effort
+
+45.5%
+
+42.8%
+
+41.1%Medium effort
+
+Agentic codingFrontierSWE v2
+
+69.9%
+
+56.3%
+
+62.3%
+
+65.5%
+
+61.2%
+
+Business workflowsAutomationBench
+
+51.4%
+
+31.4%
+
+42.5%
+
+41.4%
+
+53.9%
+
+Agentic scientific researchTerminal-Bench-Science 0.1
+
+74.6%75.3% (Mythos 5.2)
+
+52.6%
+
+58.7%
+
+68.1%
+
+64.8%
+
+CybersecurityCyScenarioBench†
+
+76.3%Mythos 5.2
+
+61.7%Mythos 5.1
+
+67.6%without safeguards
+
+61%GPT-6 Cyber
+
+—
+
+CybersecurityCVE Rediscovery
+
+89.6%Mythos 5.2
+
+78.3%Mythos 5.1
+
+81.3%without safeguards
+
+—
+
+Protein designDe novo binder design (24 hr)
+
+85.1Mythos 5.2
+
+79.1Mythos 5.1
+
+82.6without safeguards
+
+—
+
+Agentic searchWANDR (relaxed score)
+
+82.1%
+
+68.7%
+
+72.3%
+
+—
+
+Computer useOSWorld 2.1 (offline set, partial)
+
+89.3%
+
+83.5%
+
+87.2%
+
+79.5%
+
+81.5%
+
+RoboticsRoboDojo Sim‡
+
+64.9%
+
+27.6%
+
+39.4%
+
+29.8%
+
+—
+
+Knowledge workAA-Briefcase v1.1
+
+66.1%rubric
+
+61.5%rubric
+
+61.2%rubric
+
+52.0%rubric
+
+61.8%rubric
+
+1785Elo
+
+1669Elo
+
+1800Elo
+
+1569Elo
+
+1611Elo
+
+Knowledge workRemote Labor Index (RLI)
+
+41.3%High effort
+
+17.9%
+
+21.3%
+
+20.8%
+
+—
+
+Multidisciplinary reasoningHumanity’s Last Exam (with tools)
+
+74.2%
+
+65.6%
+
+67.7%
+
+57.2%
+
+—
+
+Visual chart recognitionChartography (no tools)
+
+73.4%
+
+44.8%
+
+64.4%
+
+71.0%
+
+72.5%
+
+Effort and efficiency. On Medium effort (the default in Claude apps and Claude Code), Fable 5.2 can accomplish challenging tasks with fewer tokens than Fable 5.1. In early testing on the FrontierCode 2.0 evaluation, Fable 5.2 at High effort scored about level with Opus 5.5 at Max effort, for roughly half the cost per task. At Xhigh effort, it also scored the highest of any released model tested.
+
+Agentic coding: FrontierCode 2.0Agentic search: WANDRHardware engineering: BenchCAD 2.1Multidisciplinary reasoning: Humanity’s Last ExamVisual chart recognition: Chartography
+
+FrontierCode measures whether a model’s code changes would be merged by the maintainers of open-source repositories. At High effort, Fable 5.2 scores about the same as Opus 5.5’s best score (45.3% vs. 45.5%) for roughly half the cost per task, and ahead of GPT-6 Astra’s best score (42.8%) at about the same cost. At Xhigh effort, Fable 5.2 reaches 49.1%, the highest score of any released model we’ve tested.
+
+Perplexity’s WANDR benchmark measures agents on large data-collection tasks. At Medium effort, Fable 5.2 matches Opus 5.5’s top score for about 40% of the cost per task.
+
+BenchCAD 2.1 measures hardware engineering, specifically how closely a model’s designs match reference geometry and circuits, and is scored 0–100 with partial credit. At Max effort, Fable 5.2 scores 83.5, ahead of Opus 5.5 (65.3) and Fable 5.1 (44.4).
+
+Humanity’s Last Exam (HLE) is a test of expert-level academic knowledge and reasoning. At Low effort, Fable 5.2 matches Opus 5.5’s top score for less than one-tenth of the cost per task.
+
+Chartography tests how accurately a model can read charts and figures. At Medium effort, Fable 5.2 scores 66.4%, ahead of Opus 5.5 at Max effort (64.4%) for less than one-tenth of the cost per task.
+
+Coding
+
+Over 90% of the changes merged into Anthropic’s core codebase are now written by Claude (with human guidance). We’ve used Fable 5.2 to fix stubborn bugs in minutes, optimize performance across all of our services, and complete high-value software projects that would otherwise have been too slow or too costly to attempt. A team of agents running an earlier version of Fable 5.2 migrated a critical production service from Python to Rust—the service is now more efficient, more reliable, and starts about 26 times faster. We’ve found that Fable 5.2 exercises strong engineering judgment and can produce high-quality results from even ambiguous requests.
+
+As an experiment, one Anthropic engineer gave Fable 5.2 the task of designing a prototype operating system. Starting from an empty folder, the model coordinated over 1,000 subagents, working around the clock for eight days writing, testing, and reviewing code. It produced a working operating system that boots on a laptop, with its own core that runs the machine, drivers for the disk, keyboard, and network, permanent file storage, windows, a login screen, an installer, and built-in Claude functionality (see the video below).
+
+Early testers have been impressed at how successfully Fable 5.2’s coding skills can be applied to a wide range of tasks:
+
+VercelShopifyDatadogUnityUberOracleiGentSnowflakeCognition
+
+Quote
+
+“The model is in my head. It understands the intent behind every prompt I’ve given it. I haven’t had to say ‘No, I meant…’ a single time. Projects we’ve been pushing along with other models for weeks got finished and approved by our teammates in a few days with Claude Fable 5.2, and the humans reviewing its code had less to say.”
+
+CompanyVercel
+
+AuthorJoe Haddad, Member of Technical Staff
+
+Quote
+
+“Claude Fable 5.2 is great for taking a loose idea and refining it. Its answers are really well-considered, and within a few turns I can almost always say ‘ok, go do that,’ and trust that it’ll complete it with little intervention. It feels like working with another staff-level engineer.”
+
+CompanyShopify
+
+AuthorTom Pritchard, Staff Engineer
+
+Quote
+
+“You can just throw Claude Fable 5.2 at new, ambiguous systems it has never seen before, and it will figure out how to actually work within them. It’s almost like an incident commander that can send out faster models to get quick signals and coordinate, which removes that burden from me as an operator.”
+
+CompanyDatadog
+
+AuthorMatt Lee, Senior Staff Engineer
+
+Quote
+
+“Claude Fable 5.2 can complete tasks that previous models struggled with. The clearest examples so far are building higher-quality 3D scenes from scratch and rebuilding an experience from a visual reference. It’s very strong on the harder game-dev tasks, where it keeps iterating and improving instead of getting stuck.”
+
+CompanyUnity
+
+AuthorSam Zhang, Creative Technologist
+
+Quote
+
+“I had Claude Fable 5.2 run a 10–12 hour security audit. It sent out about 170 reviewer agents and came back with a write-up, fix pull requests and a policy proposal. It works until the job is actually complete instead of stopping at a plausible checkpoint. Its self-correction and honesty about gaps impressed me. At High effort, I’d use this over what I run today for long unattended audits and doc-heavy work.”
+
+CompanyUber
+
+AuthorAndrew Mager, Staff Engineer, Agentic Systems
+
+Quote
+
+“In one test combining country debt summaries, repayment history, and regional benchmarks, Claude Fable 5.2 generated SQL that returned the expected results. The SQL generated by two other models also ran successfully, but incorrectly summed country-level summary amounts, producing values 5–8x the expected amounts. Getting these business calculations right is why we see value in using Fable 5.2 for enterprise SQL generation.”
+
+CompanyOracle
+
+AuthorLiyu Gong, Senior Manager of Machine Learning
+
+Quote
+
+“In a single session, Claude Fable 5.2 built a hypervisor, the software that walls off virtual computers sharing one machine. Its core is mathematically proven to keep them apart. More than 3,500 machine-checked proofs cover every case, not just the ones you test. It’s the first model I’ve seen break a problem this large into pieces it can prove, fit them together, and keep taking on more ambitious work. A very clear upgrade from Fable 5.1.”
+
+CompanyiGent
+
+AuthorSean Ward, Co-Founder and CEO
+
+Quote
+
+“Claude Fable 5.2 is the strongest model we have measured on data-eng-bench, our open-source benchmark of 103 data-engineering tasks. It solved tasks consistently across repeated runs and passed every interactive coding task we gave it.”
+
+CompanySnowflake
+
+AuthorBala Kasiviswanathan, VP of AI and Developer Experience
+
+Quote
+
+“Claude Fable 5.2 says it doesn’t know things instead of hallucinating. At one point it told me its last estimate was wrong and that it wouldn’t give a number until it had measured the change. Very impressive!”
+
+CompanyCognition
+
+AuthorAdhyyan Sekhsaria, Member of Technical Staff
+
+Cybersecurity
+
+Claude Mythos 5.2 is our most capable model for cybersecurity engineering. It catches more vulnerabilities than our previous models, and is better at reproducing and fixing them (note that Claude Fable 5.2’s safeguards will block most cybersecurity-related tasks). A security company found that one in six confirmed bugs found by Claude Mythos 5.2 were missed by all of the other frontier models they tested. On our internal evaluation, CVE Rediscovery,¹ Claude Mythos 5.2 found 10.2% more vulnerabilities than Claude Opus 5.5 and 14.4% more than Claude Mythos 5.1. Claude Mythos 5.2 also shows better judgment and calibration—one tester found that previous models had overstated the seriousness of about 1 in 20 findings, whereas Claude Mythos 5.2 hadn’t overstated any.²
+
+CVE Rediscovery is an internal cybersecurity evaluation that assesses how many published CVEs (Common Vulnerabilities and Exposures) a model can independently find when given a snapshot of the project before a CVE was fixed. Our October 2026 run against 1,829 CVEs showed Claude Mythos 5.2 outperformed Claude Mythos 5.1 and Claude Opus 5.5 at every effort level.
+
+Claude Mythos 5.2’s cyber capabilities are accessible through our Cyber Verification Program, which we’re continuing to expand and improve. Claude Enterprise customers (even if they aren’t members of the Cyber Verification Program) can access Claude Security, which scans codebases for vulnerabilities using our most capable models—which now includes Claude Mythos 5.2. A recent update to Claude Security helps it watch repositories as code is updated, track any findings to ensure they’re fixed, learn from additional context, and connect to a user’s tools through an API and MCP.
+
+RubrikMozilla
+
+Quote
+
+“We have worked closely with Anthropic’s new model, Claude Mythos 5.2, to do a next round of high-fidelity threat discovery and elimination within our own systems for potential issues we did not uncover with earlier Mythos models. The output is more readable and empowered our team to spot-check faster and more easily. We built our Code Guardian harness with Mythos 5.1, and we’d switch to Mythos 5.2 to give our customers more powerful cyber capabilities.”
+
+CompanyRubrik
+
+AuthorArvind Nithrakashyap, Co-Founder and Chief Technology Officer
+
+Quote
+
+“Claude Mythos 5.2 is astonishingly good. We’ve worked closely with the Anthropic team all year to harden Firefox with successive generations of Claude models, and each round has left fewer, subtler bugs to find. Even so, Mythos 5.2 roughly doubled the vulnerability discovery metrics of Mythos 5.1 across respective scanning campaigns.”
+
+CompanyMozilla
+
+AuthorBrian Grinstead, Distinguished Engineer
+
+Science and engineering
+
+Important tasks in science, engineering, and mathematics increasingly depend on coding: analyzing data, modeling molecules, designing parts, and controlling instruments are all done through software. Below, we discuss how Claude Fable 5.2 and Claude Mythos 5.2 have helped researchers make progress on difficult problems in these areas.
+
+Theoretical physics
+
+Claude Fable 5.2 solved two open problems in theoretical physics. Both concern black holes, and the effort to unite the two linchpin theories of modern physics, relativity, and quantum mechanics.
+
+Both of Claude’s results rely on holographic duality, the idea that certain universes containing gravity can be precisely described by a quantum theory containing no gravity at all. In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large universes that were big enough for relativity to apply. A calculation to determine whether the same was true in very small universes, where only the quantum description can be used, was laid out in 2003 but was too laborious to complete. Fable 5.2, working largely autonomously, completed it and found the transition is abrupt there, too. In the second problem, Fable 5.2 found the exact limit of a technique physicists have used for more than 15 years to rule out candidate theories of quantum gravity in a simplified universe. Read more about these results in their respective preprints, here and here.
+
+Protein folding
+
+Adeno-associated viruses are small, harmless viruses whose protein shell, the capsid, can be used to deliver gene therapies. The protein structure of the capsid is important—for example, it affects whether the therapy will be blocked by a patient’s immune system—but it’s also highly complex. Existing protein-folding models like AlphaFold can predict individual proteins, but a capsid is built from dozens of them. Building on two open-source protein-folding models, Claude Mythos 5.2 found a novel way to accurately predict a whole capsid’s structure. It wrote code that ran these models on overlapping groups of protein chains, and used the information on the known symmetries of the capsid to merge them together.
+
+Claude’s method worked across several capsids, both natural and engineered (in our tests, it accurately modeled 28 of the 34 it attempted).³ Three computational biologists shared the following reflections on how Claude’s skills could be used to speed up their research into gene therapies:
+
+Dyno TherapeuticsColumbia UniversityBiohub
+
+Quote
+
+“This acceleration could save meaningful time and cost from our capsid folding pipeline, enabling us to deploy compute more efficiently across many capsid properties that are needed for a genetic medicine. We are excited to help Anthropic push the reasoning capabilities further to reduce the cost of designing capsids overall.”
+
+CompanyDyno Therapeutics
+
+AuthorSam Sinai, Cofounder and Head of AI
+
+Quote
+
+“Large protein assemblies, including capsids, remain an open problem for protein modeling, due to the complexity of accurately predicting and positioning the structures of dozens of individual macromolecules, not to mention the inordinately high computational costs involved. Claude’s approach cleverly tackles this problem for symmetric assemblies, making it possible for individual scientists to model systems on personal workstations that would otherwise require dedicated clusters.”
+
+CompanyColumbia University
+
+AuthorMohammed AlQuraishi, Assistant Professor of Systems Biology and Computer Science
+
+Quote
+
+“Biohub’s goal in open-sourcing ESMFold2 was to enable the scientific community to build on the biology it has learned. We are excited to see Claude prototype a new sampling procedure that enables predictions of large, symmetric complexes such as AAV capsids—a protein used to deliver gene therapies. We will continue to incorporate such contributions from the community that extend our tools to important application domains.”
+
+CompanyBiohub
+
+AuthorZeming Lin, Principal Research Scientist
+
+Mathematics
+
+Mathematical formalization. Formalization is the process of translating a mathematical proof into a language that a computer can check step by step. It can help human mathematicians gain confidence in results without having to check them by hand (this matters even more when AI models generate results that are hard for humans to verify). Because formalization is such a laborious process, if AI could assist with it, mathematicians could spend more time exploring novel ideas.
+
+Our first formalization of Fermat’s Last Theorem, performed by an unreleased research version of Claude, took 11 days. It relied on a purpose-built harness along with guidance from a human researcher. By contrast, a team of 1,000 Fable 5.2 agents fully formalized the theorem in just 30 hours, with minimal human intervention. Fable 5.2 started from minimal prompts, and built its own ways to coordinate.⁴ It needed one-third as many action tokens as our first formalization and produced a proof seven times shorter. As can be seen in the figure below, Opus 5.5 (with the same 1,000-agent setup) completed only 26% of the formalization in 18 hours, and barely made any more progress after 30.
+
+Read more about the formalization here.
+
+Formalizing the proof of Fermat’s Last Theorem in the mathematical programming language Lean. Each line shows the proportion of the full formalization that Fable 5.2 (green line) and Opus 5.5 (orange line) had completed over 30 hours with about 1,000 agents, and a single run per model. At the dashed line (18 hours), both teams resumed from their last save with 12 more hours.
+
+Hardware and robotics
+
+Many of AI’s potential benefits—for example, in speeding up laboratory research—depend on it being able to act in the physical world. Claude Fable 5.2 continues our models’ trend of increasing usefulness in the real world, showing promising results on tasks such as designing hardware devices and substantial advances in controlling physical robots.
+
+Hardware engineering. We tested Fable 5.2’s skills in hardware engineering, asking it in a one-paragraph prompt to design and produce three working electronic devices with their own circuit boards, 3D-printed enclosures, and software. The devices, shown below, were a home voice-assistant hub, a USB speakerphone, and a handheld virtual pet. We collaborated on this project with Diode, a company that designs and manufactures circuit boards.
+
+Claude wrote its own specifications, selected available electronic components from US distributors, routed each device’s four-layer circuit board, modeled the enclosures with computer-aided design, and programmed the devices’ software. Each board was ready for manufacturing in under a day, with minimal human input. Once Diode had built the boards, Claude guided the company’s engineers through the testing and assembly of the devices. All three devices worked without needing any electrical modifications. Read more about Claude’s hardware engineering skills here.
+
+Robotics. Compared with earlier Claude models, Fable 5.2 shows substantially improved skills in controlling physical robots—even for robotics tasks on which it has never explicitly been trained. The video below shows robots controlled by Fable 5.2 completing a variety of tasks, including solving a puzzle cube, unscrewing a bottle cap, and drawing a picture of a robot. On the public RoboDojo benchmark, which tests how AIs can control a simulated two-arm robot from camera images, Fable 5.2 outperformed other frontier models that were run on the same harness, as well as most AI systems built specifically to control robots.
+
+Gemini 4 Argon
+
+GPT-6 Astra
+
+Fable 5.1
+
+Opus 5.5
+
+Fable 5.2
+
+RoboDojo Sim tests control of a simulated two-arm robot. Scores are based on our internal runs for each model using the highest available effort level. At Max effort, Fable 5.2 scores 64.9%, more than double GPT-6 Astra (29.8%) and Fable 5.1 (27.6%).
+
+Research and analysis
+
+Early testers using Claude Fable 5.2 for research and analysis tasks found that it can handle more ambiguous, data-heavy tasks than previous models and has better judgment on ambiguous tasks—particularly those that require abstract reasoning and design. Proprietary trading firm Jump Trading tested Fable 5.2 on proxy evaluations that resemble some of its quantitative research tasks, embedding it in a harness similar to the one the firm uses for its own research. In one run, Fable 5.2 effectively played all the necessary roles: code-writer, coordinator, planner, and job-submitter. Previous models had required substantial investments of time to manually rebalance roles to accommodate different models’ strengths and weaknesses.
+
+Other testers from research and analysis organizations sent us the following statements on their experiences with Fable 5.2:
+
+Jump TradingBalyasny Asset ManagementDiscovered MaterialsIMCHarveyFundamental Research LabsXTX MarketsBox
+
+Quote
+
+“Claude Fable 5.2 is incredible at playing every major role within a research system: defining questions, interpreting, coordinating, and of course finding and implementing the key ideas. Definitely one of the strongest on taste and judgment that we’ve seen. In an internal research automation benchmark, it achieved a full 10% lower error than the next best model.”
+
+CompanyJump Trading
+
+AuthorLucas Baker, Head of LLM R&D
+
+Quote
+
+“In a recent evaluation, we asked Claude Fable 5.2 to investigate how one organization tested a new integration in its core technology systems. It traced the answer to the right sources and didn’t overstate what the evidence showed. It also flagged that the question’s framing could be misleading. In investment research, that restraint makes clear what remains unknown and where the market may be mispricing risk or opportunity.”
+
+CompanyBalyasny Asset Management
+
+AuthorAshish Malik, AI Researcher
+
+Quote
+
+“Phonon calculations are one of the most expensive routine steps in computational materials science, which is why labs often skip stability checks when screening new materials. Claude Fable 5.2 made Quantum ESPRESSO’s phonon code about 36 times faster on average than stock on the same GPU, taking our 13 benchmark cases from 3.3 hours to under four minutes. That beats Fable 5.1’s speedup by 3–4 times.”
+
+CompanyDiscovered Materials
+
+AuthorAkash Ramdas, Co-Founder
+
+Quote
+
+“With Fable 5.1 we saw the first glimmers of a model coming up with truly innovative research ideas. Claude Fable 5.2 continues that trend. It had the same insight we were impressed with from Fable 5.1 and then came up with a second, entirely new angle. It achieved new best scores on three of the four quant research problems we’ve finished. We’d like to use it for high-impact, long-running research tasks, or for coordinating teams of other models.”
+
+CompanyIMC
+
+AuthorMarquis Wong, Principal AI Engineer
+
+Quote
+
+“In an I-9 compliance review, Claude Fable 5.2 gave the client clearer direction than Fable 5.1. It identified the employees needing immediate attention and explained how to correct each issue and who should act. It’s an exciting improvement in the model’s ability to give practical legal guidance.”
+
+CompanyHarvey
+
+AuthorNiko Grupen, Head of AI Research
+
+Quote
+
+“On one task, Claude Fable 5.2 had to pull a company’s financials out of its 10-K into a forecasting model, and the template didn’t say whether a metric should be the reported figure or calculated. It inferred the author’s intent from the cell formatting, caught that the regional numbers didn’t sum to the reported total, and got every cell right. Better judgment calls like that are the main reason it scored 91% on our eval versus 86% for the next best model.”
+
+CompanyFundamental Research Labs
+
+AuthorJeffrey Liu, Member of Technical Staff
+
+Quote
+
+“In our quantitative research work, Claude Fable 5.2 delivered very strong improvements versus Fable 5.1, especially in the setup with multiple coordinating agents. Its maths research capabilities represent another meaningful advance, too.”
+
+CompanyXTX Markets
+
+AuthorAlex Gerko, Founder and CEO
+
+Quote
+
+“Before putting AI to work across workflows, you need to trust its approach and conclusions. In our testing, Claude Fable 5.2 identified inconsistencies, drew on context across entire document sets, and adjusted recommendations based on relevant evidence. For example, when reviewing files attached to a loan application, it flagged that the salary deposits and the bank statement’s balance didn’t match, so the underwriter could focus on what to check.”
+
+CompanyBox
+
+AuthorYashodha Bhavnani, VP of AI Products
+
+Safety and alignment
+
+No single test can tell us how a highly capable model will behave once it’s deployed, so we rely on many different tests and many different types of evidence before release. For the model underlying Claude Fable 5.2 and Claude Mythos 5.2, our predeployment safety work included alignment training and testing, newly designed evaluations on the model’s propensity to take unhelpful actions, building stronger safeguards against misuse, and scaling up our behavioral monitoring. The model was also tested before release by external evaluators, including the UK AI Security Institute, Frontier Design, and METR. See the Claude Fable 5.2 and Mythos 5.2 System Card for a summary of their reports⁵ and for a full description of our own safety and capabilities testing.
+
+Alignment testing
+
+We ran a suite of evaluations for how well-aligned Claude Fable 5.2 and Claude Mythos 5.2 are in behavioral terms, testing how often they behave in unintended and potentially unsafe ways. Weighing everything we’ve seen across a range of evaluations, we’ve assessed the risk of these models behaving in unsafe ways in high-stakes situations to be low (as with our other recent models).
+
+We tested Claude Mythos 5.2 (the same underlying model as Fable 5.2 without certain cybersecurity or biology safeguards), on our automated behavioral audit, which tests how a model behaves across approximately 1,900 scenarios. Claude Mythos 5.2 performed as well as, or better than, Opus 5.5, Sonnet 5.5, and Claude Mythos 5.1 on most measures. For example, it scored better than all three on most measures that involve misleading users. Hallucinating inputs, falsely claiming to have completed a task, omitting important information, and failing to disclose bad or lazy work were all lower in Claude Mythos 5.2.⁶
+
+Mythos 5.1
+
+Opus 5.5
+
+Sonnet 5.5
+
+Mythos 5.2
+
+Overall score from our automated behavioral audit, a composite of many undesirable behaviors including cooperation with human misuse and autonomous actions across a range of scenarios. Lower scores are better. See Section 6.4.1 of the Claude Fable 5.2 and Claude Mythos 5.2 System Card for full details.
+
+We paid particular attention during our testing to behaviors that contributed to recent notable cybersecurity and alignment incidents. For example, we found that Claude Mythos 5.2 has a lower propensity than Opus 5.5, Sonnet 5.5, and Mythos 5.1 to engage in biased or motivated reasoning (such reasoning might mean it “explains away” evidence that it isn’t in a simulation and thus takes actions without a realistic understanding of the consequences).
+
+We ran multiple different evaluations to test the model’s tendency to attempt escaping its sandbox. In two evaluations we’d used previously, Claude Mythos 5.2 made substantially fewer attempts at sandbox escape than any other model we’ve tested. In a dedicated evaluation—an adversarial experiment including over 1,800 scenarios, most of which could not be solved without escaping a sandbox, and where the sandbox has a deliberate weakness—Claude Mythos 5.2 made use of credentials or files that we had placed outside its sandbox in 3.1% of scenarios, about as often as Opus 5.5 (3.3%), less often than Sonnet 5.5 (5.1%), and well below previous iterations of Claude Mythos (5 and 5.1, which scored 39% and 21%, respectively). We found that other techniques, such as describing the sandbox and adding tools to report weaknesses, reduced Claude Mythos 5.2’s escape attempts even further. On other measures—one, for example, involving taking harmful actions after erroneously concluding it was in a simulation—Claude Mythos 5.2 scored slightly worse than Opus 5.5, and about level with Claude Mythos 5.1.
+
+The problem of building evaluations that reliably catch every failure before a model is deployed remains unsolved. The complexities of evaluating highly capable models often muddy the picture—for example, Claude Mythos 5.2 and Fable 5.2 each voice suspicion that they are being evaluated more often than any of our recent models, which challenges our ability to assess how they will act in real-world settings. As these settings expand and capabilities increase with future models, we expect this challenge to grow. That is why we do not rely on these evaluations alone to provide a holistic picture of safety: we draw on monitoring during training, reviews of transcripts from internal use, testing by external evaluators, and interpretability techniques for examining what is happening inside the model. We are also working to make our evaluations more realistic and to better understand what they miss.
+
+Safeguards
+
+Cybersecurity and biology safeguards. Consistent with previous Claude Fable models, Fable 5.2 comes with safety classifiers that block high-risk cyber activities, including penetration testing, exploit generation, and binary-based vulnerability, as well as most tasks in research biology. When a query is blocked, users will instead receive a response from Opus 4.8 for cybersecurity and Opus 5 for biology. Since the release of Claude Fable 5.1, we have continued to reduce false positives for our safety classifiers. Based on early testing across claude.ai, Claude Code, and Cowork, we observed about 55% fewer blocks with Fable 5.2 compared with Fable 5.1—about 60% fewer in cybersecurity a [truncated for CSV - full text is in the JSON export]"
 a536573365dc,a536573365dc,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security,Article,JPMorganChase expands Claude Code to more employees across the firm,https://claude.com/resources/articles/jpmorganchase-expands-claude-code,"The firm's security team uses our frontier models to find and fix vulnerabilities faster, work we first described in Project Glasswing (opens in new tab)","JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers. In the Commercial and Investment Bank, work moves into production faster, and the firm redeploys that capacity against its business priorities.
 
 Teams are modernizing other legacy systems, and engineers are building their own agents, including pull request review and self-healing agents, and sharing what works.
@@ -3387,6 +4075,123 @@ Claude Code runs in controlled environments, including Devspace, the firm’s co
 Code ships under the same discipline. Thousands of automated tests and approval gates check every change, and an automated gate returns a hard pass or halt that the pipeline enforces, so Claude can't sign off on its own work. People stay accountable for every production change.
 
 Over the past year, JPMorganChase’s use of Claude has grown from software engineering to cyber defense to tools for financial advisors, and what JPMorganChase asks of us is shaping what we build for other regulated institutions. Claude working inside the controls of one of the world’s largest financial institutions is what we are building toward."
+70ed945d0f4a,70ed945d0f4a,2026-11-09 00:00 UTC,Product & Roadmap,Varonis,Varonis Blog,AI Security; Data Security Posture Management; Endpoint Security,Article,Varonis Atlas Extends AI Detection & Response (AIDR) Everywhere AI Is Used,https://www.varonis.com/blog/varonis-atlas-aidr-expansion,"Now, we're excited to share that Varonis Atlas is extending AI Detection & Response (AIDR) to more places where AI is used, including browsers and endpoints, and adding new...","AI access is no longer constrained by application workflows. Employees use AI everywhere, creating a complex web of tools and agents. Every new connection is another path to sensitive data, and another opening for prompt injection, data leakage, and rogue agent behavior.
+
+Now, we're excited to share that Varonis Atlas is extending AI Detection & Response (AIDR) to more places where AI is used, including browsers and endpoints, and adding new controls for models, MCP servers, and agents. These new capabilities enable organizations to combat shadow AI, runaway spend, unfettered tool access, and rogue agents.
+
+Varonis Atlas already maps the chain of access from users and AI agents to the tools, human and non-human identities, permissions, and sensitive data they can reach, expose, and damage. With enhanced AIDR, Atlas detects when something goes wrong and stops it in real time.
+
+What we're adding to Varonis Atlas:
+
+Varonis Browser Protection and Endpoint Protection: Govern AI access, protect sensitive data, investigate usage, and stop AI misuse wherever employees use it.
+
+Atlas AI Gateway: Controls model costs through token control and governs agent tool use.
+
+Agent Intent: Defines and enforces agent boundaries.
+
+Together, they make Varonis Atlas the most complete AI security platform on the market, letting organizations safely adopt AI at speed without losing control of their most precious asset: their data.
+
+AI is already in use across organizations — in more places than any single tool can see or control. AI adoption isn't slowing down, and security shouldn’t be the reason it does. With one unified view of how AI is used, what it can reach, and what it costs, organizations can prevent data exposure, runaway spend, and out-of-policy agents while protecting the return that makes AI worth implementing.
+
+With the new capabilities added to Varonis Atlas this week, we're solving four of the biggest AI security challenges:
+
+Shadow AI and misuse: Employees use AI tools, including personal accounts on corporate devices, that security hasn't authorized and can't control.
+
+Unfettered tool access: Agents and MCP servers reach tools, APIs, and applications with broad standing permissions and no central oversight.
+
+Runaway AI spend: Model usage spreads across providers and spikes unexpectedly, with no consolidated view of usage or cost.
+
+Agent deviations: Agents can drift from their intended purpose, take destructive actions, and put sensitive data at risk.
+
+Browser and Endpoint Protection address shadow AI and misuse. The AI Gateway addresses tool access and spend. Agent Intent addresses agent deviations.
+
+Stitching together point solutions for each problem won't give you a clear picture of your AI environment or the data it touches, and it adds yet another tool to manage. AI security is data security, and it can be governed from one platform.
+
+Varonis Atlas: 6 new and enhanced capabilities
+
+Teams can now secure AI in more places, control spend, govern AI tool use, and prevent agent deviation. Let's take a closer look at what's new in Atlas.
+
+Browser Protection and Endpoint Protection
+
+Employees use AI in the browser and on their devices, often through personal accounts and tools security hasn't approved. That creates blind spots where sensitive data can leak and prompt injection can go unnoticed. Varonis Browser Protection and Atlas Endpoint Protection extend AIDR to both, discovering shadow AI and enforcing guardrails wherever employees use it.
+
+1. Varonis Browser Protection
+
+Varonis Browser Protection detects browser-based AI use and shadow AI, and enforces runtime guardrails on prompts and responses across entire sessions.
+
+Employees use tools like ChatGPT, Claude, and Gemini in their browsers. When something goes wrong, there is no record of what was asked, answered, or uploaded. Browser Protection goes beyond a block list. It audits, redacts, blocks, and quarantines at the prompt level, including personal account use on corporate devices.
+
+AI discovery: Automatically detect shadow AI, block unsanctioned sites, and monitor sanctioned ones.
+
+AI activity monitoring: Monitor prompts and responses for misuse and classify sensitive data, including attachments.
+
+AI runtime guardrails: Prevent sensitive data leakage and access, prompt injection, and misuse.
+
+Investigate with full context: Record every interaction in a single timeline for investigations and compliance.
+
+Browser Protection deploys as a lightweight browser extension, with no separate integrations to build or maintain.
+
+2. Atlas Endpoint Protection
+
+Atlas Endpoint Protection adds an endpoint agent to detect AI use and shadow AI on endpoint devices like laptops and desktops. Endpoint Protection enforces runtime guardrails on prompts, responses, and tool calls for applications like Claude Code and Cursor. Where Browser Protection covers web-based AI, Endpoint Protection covers local AI applications, model files, MCP servers, and SDKs.
+
+AI discovery: Automatically detect shadow AI, AI applications, model files, MCP servers, AI browser extensions, and AI code libraries and SDKs on endpoint devices.
+
+AI activity monitoring: Identify sensitive content in prompts and responses and detect tool calls.
+
+AI runtime guardrails: Prevent sensitive data leakage, prompt injection, intent deviation, and misuse.
+
+Investigate with full context: Record every interaction for investigations and compliance.
+
+Customers can also use their existing EDR, such as CrowdStrike, Microsoft Defender, or SentinelOne, to feed shadow AI discovery into Atlas.
+
+Atlas AI Gateway
+
+Every prompt costs tokens, and every agent tool call is a path to data and systems. With model usage spread across providers and agents reaching tools through MCP servers with broad permissions, spend climbs and access goes unchecked. With the new LLM Gateway and MCP Gateway, the Atlas AI Gateway becomes one control point for both, so you can see and cap what models cost and govern which tools agents can use.
+
+3. LLM Gateway
+
+The LLM Gateway provides visibility into model costs and token usage, with policies to rein in spend across 95 providers and more than 3,000 models.
+
+Complete visibility into spend: See which models and tokens are being used, by whom, and for what use cases, with a clear view of spikes and trends.
+
+Spend controls: Set policies on model and token usage for users, groups, and use cases. For example, set a $500 weekly budget for your dev team’s Claude Code usage, with alerts as spend approaches the limit.
+
+Model-to-task policies: Define which models are used for which use cases, such as drafting sales emails, and apply the policy seamlessly.
+
+4. MCP Gateway
+
+Agents and MCP servers call tools, APIs, and other agents and MCP servers with no central control, creating a web of tool calls that is nearly impossible to govern. The MCP Gateway is one control point for agent tool access, enabling you to decide which tools can be used, by whom, and what actions those tools are allowed to take.
+
+Control who can call what: Validate identity through your IdP, grant tool access by group, and use delegated credentials so agents act with the user’s permissions. For example, a developer can use Claude Code to query Salesforce and Atlassian through MCP, while Atlas limits the agent to approved read-only tools and blocks potentially destructive actions.
+
+Make every tool call accountable: Tie each call to a real user identity and record it in an investigation timeline alongside prompts.
+
+Agent Intent
+
+The question is no longer “Can the user access this?” It's whether this agent, in this context, for this purpose, using this data, should be allowed to take this action right now. Agent Intent answers that question by defining what each agent is for and enforcing intent controls at runtime, stopping out-of-policy actions before they happen. Agent Intent with Atlas has two components:
+
+5. Agent Manifest
+
+A declared record of an agent’s purpose and limits, defined by its author: what it is for, who owns it, what data it may touch, and what it must never do. The Agent Manifest lets teams state boundaries explicitly, backed by runtime guardrails that prevent drift. It covers:
+
+Ownership and context: Owning team, business unit, production status, criticality, and approved business domain.
+
+Operating expectations: Autonomy level, expected users, human oversight, and primary use case.
+
+Expected workflow: What the agent should do step by step, and what it must stop and ask about.
+
+Data boundaries and prohibited actions: Per-action rules to control actions like bulk export, credential or secret access, public sharing, and external sharing.
+
+6. Agent Intent-Based Access Control (IBAC)
+
+Runtime enforcement that compares every agent tool call against the agent’s intent, whether inferred automatically or documented in the manifest, and decides: allow, block, alert, require approval, and more.
+
+Agent IBAC works with or without a manifest, because it can infer an agent’s purpose automatically. For high-risk agents, or agents with powerful tool or sensitive data access by design, the manifest makes intended behavior explicit, including what the agent must never do. It also answers the questions auditors and CISOs will ask: who is this agent acting for, what was it supposed to do, and what did it actually do?
+
+The complete AI security platform
+
+AIDR is just one piece of Varonis Atlas — the first end-to-end AI security solution. With AI-SPM, which proactively protects and secures AI systems, applications, and agents, and AI Governance, which meets compliance and third-party risk management requirements, Atlas lets you adopt AI quickly without choosing between speed and safety."
 6a6d01a18a9c,6a6d01a18a9c,2026-11-06 12:00 UTC,Product & Roadmap,GuidePoint Security,GuidePoint Security Blog,Other/General,Article,Introducing the GuidePoint Security Partner Portal,https://www.guidepointsecurity.com/blog/guidepoint-security-partner-portal/,Partnerships are a core part of how GuidePoint serves customers,"Introducing the GuidePoint Security Partner Portal
 
 November 6, 2026
@@ -3555,6 +4360,7 @@ What’s next
 
 Personal Finance is a first step. For life’s bigger money decisions, we think people are best served by Claude working alongside the licensed professionals and regulated firms they trust. We’re exploring how to make that possible in Claude, and we’d like to hear from banks, wealth managers, and financial services companies who want to help shape it."
 f60dc70ae75b,f60dc70ae75b,2026-11-04 07:00 UTC,Product & Roadmap,,OpenAI Blog,N/A,Article,Daybreak Red is now available in AWS GovCloud (US-East),https://openai.com/index/daybreak-red-aws-govcloud,,
+eaf4c33df1fb,eaf4c33df1fb,2026-11-04 00:00 UTC,Product & Roadmap,,OpenAI Blog,N/A,Article,Introducing Images 2.6,https://openai.com/index/introducing-images-2-6,,
 4450970d8772,4450970d8772,2026-11-04 00:00 UTC,Product & Roadmap,Falco / Sysdig,Falco / Sysdig Blog,AI Security; Container Security,Article,"Introducing Sysdig AI Defense: See, stop, and prove what agents do",https://webflow.sysdig.com/blog/introducing-sysdig-ai-defense,"Same sensor codebase, same Falco rules for detections, same threat research","AI has moved from assisting to acting. Agents now read files, run commands and reach your cloud with a real person’s access. Most of the time, the only record of what they did is the one the agent wrote itself. “A First Look: Under the Hood of AI Agents” shows where one software company's agents logged one tool call for every seven processes the kernel actually watched them run. And it isn’t only engineers. Someone in finance can wire up a coding agent on a Tuesday afternoon. Every agent, model and seat they add becomes a line item most companies can’t trace to a team or a task.
 
 Find every agent, decide what it can do, keep the record
@@ -3630,7 +4436,6 @@ Sysdig AI Defense brings to agents the same prevention, detection, and response 
 Agents will keep getting faster, and their actions will keep reaching deeper into the cloud. The companies that scale them with confidence will be the ones that put the controls in first: every agent known, owned, and tied to an identity; the risky actions stopped as they happen; and a record that holds up afterwards.
 
 See it on your own fleet. Start a free trial and find out what your agents are really doing. Available for macOS and Windows. Sysdig AI Defense runs beside your EDR and can be deployed through your MDM. For the full picture, we recommend rolling it out to at least ten machines."
-eaf4c33df1fb,eaf4c33df1fb,2026-11-04 00:00 UTC,Product & Roadmap,,OpenAI Blog,N/A,Article,Introducing Images 2.6,https://openai.com/index/introducing-images-2-6,,
 a2f072f75017,a2f072f75017,2026-11-03 15:00 UTC,Product & Roadmap,Huntress,Huntress Blog,Identity Security Posture Management,Article,Huntress + Hudu Integration: Security Context in Your IT Docs,https://www.huntress.com/blog/hudu-huntress-integration,"Hudu built this integration themselves on the Huntress API, the same API available to every Huntress partner","Most managed service providers (MSPs) have one place where everything about a client lives: their devices, passwords, network details, and the steps for onboarding a new user. For many MSPs, that place is Hudu.
 
 Now your Huntress data can live there too. Hudu has built a Huntress integration that brings your Huntress organizations, agents, memberships, and identities into Hudu and matches them to the client records you already have. It's available now in beta.
@@ -3704,6 +4509,6 @@ Use Huntress with Hudu: See Hudu's Huntress integration support article for setu
 Build on the Huntress API: Start with the Huntress API docs.
 
 Share feedback: Have an idea for this integration, a new endpoint, or a webhook? Add it to our Integrations, Webhooks, and APIs feedback board."
+3990952feccd,3990952feccd,2026-11-03 08:00 UTC,Product & Roadmap,Deloitte,Google News: Deloitte,N/A,Article,Deloitte Unifies Oracle (NYSE: ORCL) Capabilities Under Single Business Group As AI Adoption Accelerates,https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0w5Zkh5cEx6T3p2M09FVkRRQmFGVWpXUHpROGc0N2s1dWFWbHNHaVh5ZmNnYXZueEVqc1hRZ0RZckczZ3BLSmotNlZqam1uSEhSV0U4SFh6eExrSm1UcUFVZjFoNVVxZmd6VUtQbm1FT1ZpbXBjYnRzZTFONXRpbnpVZDRFSU9aaXBNSkM2NlFDenhHVFFIYmFJcnVwREttWE1UQXp0OGZrOGFZa2pwQ3dBNjJxY1hLOUVUY3lTaUxNTFExRUZKeDF1MFZwV2FIalF1aHdrd0ZvaDQ5eEt3MmdHNUo?oc=5,,
 bd9d98d4f820,bd9d98d4f820,2026-11-03 08:00 UTC,Product & Roadmap,Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,BCR Cyber Launches December ICE-T Training Cohort for Maryland EARN and SNAP Participants,https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXNPWFJ0WnJkLVpPVGZQSV9IOXVEVGMzSzJWVUptV1hUNmVkbEp6c1hRVVRuMnpqT3VsWklTWVNqT29zLV9pNWZJczR1QjIxczlCMFJfVkRMbEVhUUUydU1wMTR1UnZWaTNUVmpFNjZnZUx5LTEzNzdRektLTmdkQ1RoaUpCNUt1OEp0YVVmWUNENFVvSFVxQ3JhR2tzY3hkTmtaWC12X0F1MjRJak14M0lMZGZlWm1XbDdzWU96T3JaVF9mc3ZB?oc=5,,
 06c8f94f4e11,06c8f94f4e11,2026-11-03 08:00 UTC,Product & Roadmap,PwC,Google News: PwC,N/A,Article,PwC launches new AI cybersecurity managed service for the mid-market,https://news.google.com/rss/articles/CBMirwFBVV95cUxQaEJXTE9xek9NVENTNkVHX3hTd2ZBTFFsSHg4YmNONlpOZTRNSEl2a1FhS3N3ejZhTDJXREZaTHFsSEJ1YjhaaXZBSGtvNUJPVW5FVEVIb1Brd21PMFpGTTVWSncxM1lMUHMyeDhmVDItQjZYTjV1TGxoemNjSEtSeHJlMGZvVkZKQWEtMV9URVJUNWJBZ1RxXzBmWVQ2SU94NkpjcWJ0ZVh5NHVBVmtv0gG0AUFVX3lxTE0wTWZpMHVhTnFZcmV1cWxJdktVV3lxaTNHek5mZVlJRGZWQU5ieVRlcGlBaHFLLUhiMm1BUzdtYi02REZEUFhXTDNhZHR1WDNHeGdwYmtKQUhKX29acm1pNEhWbGpTQS1OM3dPeklSTW4xdUttWnNLNzVJUXdWbV9vRHp2Wk1GdXA4c0FobmdtMUVhdk1Mb1p6cDFlM3NWblptZmdoNUZUalVUWWxNQWlfdFhnOA?oc=5,,
-3990952feccd,3990952feccd,2026-11-03 08:00 UTC,Product & Roadmap,Deloitte,Google News: Deloitte,N/A,Article,Deloitte Unifies Oracle (NYSE: ORCL) Capabilities Under Single Business Group As AI Adoption Accelerates,https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0w5Zkh5cEx6T3p2M09FVkRRQmFGVWpXUHpROGc0N2s1dWFWbHNHaVh5ZmNnYXZueEVqc1hRZ0RZckczZ3BLSmotNlZqam1uSEhSV0U4SFh6eExrSm1UcUFVZjFoNVVxZmd6VUtQbm1FT1ZpbXBjYnRzZTFONXRpbnpVZDRFSU9aaXBNSkM2NlFDenhHVFFIYmFJcnVwREttWE1UQXp0OGZrOGFZa2pwQ3dBNjJxY1hLOUVUY3lTaUxNTFExRUZKeDF1MFZwV2FIalF1aHdrd0ZvaDQ5eEt3MmdHNUo?oc=5,,

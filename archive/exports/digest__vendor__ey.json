@@ -1,8 +1,8 @@
 {
   "vendor": "EY",
-  "generated": "2026-12-03 01:23 PHT",
-  "timestamp": "2026-12-02T17:29:12.527997+00:00",
-  "article_count": 22,
+  "generated": "2026-12-03 09:36 PHT",
+  "timestamp": "2026-12-03T01:39:12.941148+00:00",
+  "article_count": 23,
   "articles": [
     {
       "id": "ae8a46ae64d6",
@@ -14,6 +14,22 @@
       "source": "Google News: EY",
       "title": "CSA calls for real-time communication platform to strengthen Ghana\u2019s digital finance security",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNXh3UWdvbDlyQUJSX1VxQXE3X18zQlBKUkFZY1BjaVY1RnkxOWpRN1NCMzdmWDk1eEtNLWpxX1dlV3MxS3VMUE1saHdncXZBRWNUN0ZKaURuVF9CV05UaXdrUWFsR1U5VlIzaEUxRkFKYkg2N2xfYTdRR3JrNDJyaFRCeUZDY0lHS1NSNlNLdWp3d3otVE5NdDRSdGc2aDlKTHI5VDNhMVoySTU1bW0tbENsUzhZS0d0Y0tMTUJFdGlxZVljN2d5UWtB?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "33106195e888",
+      "story": "33106195e888",
+      "podcast": false,
+      "date": "2026-12-01T16:17:21+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "Investors reward corporate reporting clarity as AI intensifies scrutiny, EY survey finds | EY - Global",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeklWakNLc2piclFCcnpDU25EQlA1WTdvNE5sQ1lEWjF6Q0YwME5tYkI0eHNSeksyMEpvRzVsSl9nckdaTGNNMEJQVVNaZTF5TnFfUTdUNHhhVkx4VkJOdlJZOHE2S2lDUDNVNXhrMmJmcERzRUtBZG50NTE5MnhrQVFKblZieHpzM2FoMjQ5UmVMSHV1MlpTTlZ4MW9vQTRxc1VUSjdwYnJjczh2MDZKMzJnQjBySS05SjFuSy1ZZXItUDZvVFhESQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -53,47 +69,31 @@
       "full_text": ""
     },
     {
-      "id": "d6666530c6ae",
-      "story": "d6666530c6ae",
+      "id": "11181f21cdaa",
+      "story": "11181f21cdaa",
       "podcast": false,
-      "date": "2026-12-01T07:50:15+00:00",
+      "date": "2026-12-01T08:00:00+00:00",
+      "category": "Product & Roadmap",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "EY announces the development and demonstration of an implementation of AI agent controls and execution evidence using NVIDIA technologies",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcTcxY3BtbUFZTjNLaWtHNFBWQUt2cUdTRkpIcW00WDA4Z0RuRS1xT21jV1Z6UkN2ZHhoSlZYeHlpX2pDazczNVY4OXphUUZ1ak5qandLcnl1NjRRMjh5VTJObWdIc0RQa01yM2FVclRFY0xYZmU5UXV2b3VJTk4xcnRTQ1ExQnhhRXkyRF9hTE8wX0NXWUU5QkdTQjd6NHdFV3FncVV0azZoT0FQNmJEZXh6TElPZDdydGdLQVA1YTh4Vjg2QUo2S1IwY0FBX0xLOW9KRjItUHdHRkc1WUVPVXBlRHBkNkI0U3gtZFVVSEJYQk5QWkNqTWJXbzJ0NWg3UkE3aW9xRVYwN2s?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "3372895d8735",
+      "story": "3372895d8735",
+      "podcast": false,
+      "date": "2026-11-30T21:55:30+00:00",
       "category": "General Security News",
       "vendor": "EY",
       "source": "Google News: EY",
-      "title": "Banking disruptions should trigger cybersecurity overhaul - Dr Evans Mintah",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV0N2ekt1UGN4VkhhU1R6blBrOGZxY2hZNHVIVG14ejU1bGxUblpSVWZ4ODFJUlhvSXpHYWdjR1o5eUVKWmRiQkIzaVdaX2JzOFZlTWRFNS04UmtZTWZaRmhXR0JyakJMM3ZZTUR4T0tKOGdoU19UYU91bS1SQkFiUFMzelVSMHNheE1FYTBKbkE5SEthV0d2SUhMXzkxRmRTekM2S3A2N3RkOTVmUzZqTHYtcm1zeDRfQUdOVFIwbTZ1MXBxeW9EYQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "d064e7a17fb1",
-      "story": "c8cd4db221b8",
-      "podcast": false,
-      "date": "2026-12-01T06:15:32+00:00",
-      "category": "Business & Industry News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "iC Consult Sets the Stage for Its Next Phase of Growth With New CEO and Board Appointments",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNb3ZEUWJ3QWF4bGdod000eC1HRnJMS1IyMnpyZHJvSjVlSWJYbTM3UG1tMzlwaFlTYVlPMUtWZ184WHNSYXVKdDQ1Y1JDZGhubkVkM0ZWVDFWRU1XMGY5UHlUX2Fjc0FtcTRPTFg3R2NwcDlkdWo5bFVsSkVQNFE0eUE4N0U4YV9sYjZqY3AzdkhzRUpOSGQweWpnVlh1YTNqWHZJQ2tGM2psSzREMnBmMEdRelBQajVkWWxncGRRVE9CSC1Ddm42TEJwMXJzRElZZTVzb1puYlFHVGVIZy0zQlU0a3FBUE9pOURfOUNVOWlfQ2xmLXF0MWtoa0JseTBJYjRxN3lGN1k2T1hY?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "c89437e7b549",
-      "story": "c89437e7b549",
-      "podcast": false,
-      "date": "2026-11-30T19:33:45+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "CSA wants real-time cyber breach platform for Ghana",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPenhHY0JzcmRvR3NBazE4dm16eDlkX1o4XzVDaElxOGNRNXpnZzJiMlZvVXNONG15UlI2dU04aVJ1dkpVVUFhcTFmMXRsSzh2RGhwSzB2SkZ2VkE0R2c2SHk4bU5BbjY4UGRqV2NQVVdIOUVBRGJUY0t0SmVkdE55b1IzMA?oc=5",
+      "title": "Why OT visibility is not enough to manage operational risk",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEJQMTlCX05aZUducEh6VklzbmJ5MHg2S3VvUWQ0RlRqai1KNThEYU9saEY0QjVFYmFycEFSLXNRdmFpZE9VRDdXMWJabFVjbXI2NkljQ3o0ajlHM2lORDZYWU02djI4ZEVzVHlDamc5T0NBYmRmRUdWVjNPcWdnMEdQZW1vMVoyVVNhUVVvYw?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -181,31 +181,15 @@
       "full_text": ""
     },
     {
-      "id": "6c8af4e5d892",
-      "story": "6c8af4e5d892",
+      "id": "015bab70a03c",
+      "story": "015bab70a03c",
       "podcast": false,
-      "date": "2026-11-25T14:24:12+00:00",
+      "date": "2026-11-25T16:01:30+00:00",
       "category": "General Security News",
       "vendor": "EY",
       "source": "Google News: EY",
-      "title": "AI and cybersecurity: Ghana\u2019s next digital resilience challenge",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDh5TThCa2VrcEloX1VBNTNrcmhUdkQ0Tm1Oc3E4d1lJMW9EWVhpUnZTRXpiVUVxanNvNVNHVXoxTXhGRUJBQnJucFhPUVJ6a0ZPRVhtWmp1U2hQU0pDUFNmQ0ZucUlsQXJmR19jTkJBYTdlRGpjNEM2aGhqYWRrQlJFODFVa2daRmVobjkwUW9CU01meFVhUVFRSQ?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "154f1d0d07b3",
-      "story": "154f1d0d07b3",
-      "podcast": false,
-      "date": "2026-11-25T11:18:48+00:00",
-      "category": "General Security News",
-      "vendor": "EY",
-      "source": "Google News: EY",
-      "title": "How pharma GCCs can power India\u2019s next growth frontier",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdlV3eHpOaEVrb2E5NG51dGtPUWNlVFQ4aWY4WkZYQlgtbEFRR1I4V1E4NFdNTGIzVWd5Y1lveTlWMTI2ZU1DQnQ0VGlfdE1BV3hqa1RCblE5Z3pHX3dvNGZ6SDcwRVlWOFBtLUlHNUdRMm05bGZ3SXI5VkpENUZfZjIyX2VlU1VTVU50dkxNbzB3SExNR0ZKUWlUS1MtUmxUMTc3XzNObVB4MzhYZXRHamt1OVN4TjkwQUhtZnE3SVpPZw?oc=5",
+      "title": "Tax and technology, in sync: connected ecosystems",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DSXpGY2tnRzZPREMzNklFWnlBdE4xbVVQM01SdDlFejZ5SHMtZjVyS0VaS3dTcldWQmg1M1pKd2ZqRFByaEhwSm5UNElXM1c1T0Y2eElocUdvNnhtb2xxcQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -277,6 +261,22 @@
       "full_text": ""
     },
     {
+      "id": "655523fde149",
+      "story": "655523fde149",
+      "podcast": false,
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "Craig Chambliss of Neurelis recognized as Entrepreneur Of The Year\u00ae 2026 National Overall Award Winner",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVUdxRWdPOVNfQXJuY3Vpa0xvZEtsbTVDai14akZMQV85cGZKamxsRFJCUXhCT3lBdm8xdEdqTG91aDJUS08zUEhJQ2YwZ3pWenZ2eG1iaG9NWUlfZU8tRkhiZkk0eHdvNElUazBpaGItdG5OM0JyTkNuN0VudklRd1hYSGhleG1OTDcySm1lNjF3dUNYMm82Vm5ZbVhBZTE5MnlSRjNTOFRzZ3pmamc3MEo1WFdQSVh2eWRXc2haa2hLWkFyQWlTWXl5UHFacVk3WEMtQnl6bncweEU?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "d89c78b50bc6",
       "story": "d89c78b50bc6",
       "podcast": false,
@@ -325,6 +325,22 @@
       "full_text": ""
     },
     {
+      "id": "94370e533e43",
+      "story": "94370e533e43",
+      "podcast": false,
+      "date": "2026-11-16T08:00:00+00:00",
+      "category": "General Security News",
+      "vendor": "EY",
+      "source": "Google News: EY",
+      "title": "How CIOs strive to balance AI transformation, trust and risk",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcXZlcU5qbVlyb0xVelR4RENyZExTVm9hc09kNzF3amJrQkRtLTBnbkNWQ0VUY1lxUmNsR0NyQnU2d21yanQxNlNyR2ZJSW92alRuSG84NkFIbGQ1ZGpOSUplX0V0VTFfQU03cUh4QzY3Z1pDT2ZXbUhiLUhwQ3c1emVWODNHWnI5Z1BfRXg1RDJXb1RmazNZekM1RHdjNUlpT0hOcjhnRQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "c7daa275554f",
       "story": "c7daa275554f",
       "podcast": false,
@@ -348,7 +364,7 @@
       "category": "General Security News",
       "vendor": "EY",
       "source": "Google News: EY",
-      "title": "2026 EY State and Local Government Modernization Maturity Survey",
+      "title": "2026 EY State and Local Government Modernization Survey Findings | EY - US",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaVhJYU01UDRNNjNMOFFKb0pVS1lEMnVUX1lSZEYyejE4M1Q2OXB1bzlBckgzZ202S1o4bGxRMVdvZHJmNzVURUktbi1hMDVja2JoNWNHQUtLRHRPVGVWd1FmWWhTa1FvRDVpQWExTEtiRFNoWGM5bm5SYVM0ZEJnTlZkT25hZnhHTUM5TzROcHZFM0VpM3pfajBxR2VrR0t3TWxINF91WTN4aXdGOGNTTWFhWW9PVXd4WmpncW1XRnc?oc=5",
       "context": "",
       "modules": [

@@ -1,8 +1,8 @@
 {
   "vendor": "CrowdStrike",
-  "generated": "2026-12-03 01:23 PHT",
-  "timestamp": "2026-12-02T17:29:12.463813+00:00",
-  "article_count": 19,
+  "generated": "2026-12-03 09:36 PHT",
+  "timestamp": "2026-12-03T01:39:12.904668+00:00",
+  "article_count": 20,
   "articles": [
     {
       "id": "a0a2d5b450cb",
@@ -112,7 +112,7 @@
       "id": "dec8917b9712",
       "story": "dec8917b9712",
       "podcast": false,
-      "date": "2026-11-25T00:00:00-08:00",
+      "date": "2026-11-25T00:00:00-06:00",
       "category": "General Security News",
       "vendor": "CrowdStrike",
       "source": "CrowdStrike Blog",
@@ -306,6 +306,22 @@
       "context": "",
       "modules": [
         "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "7e823ac962c2",
+      "story": "7e823ac962c2",
+      "podcast": false,
+      "date": "2026-11-03T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "CrowdStrike",
+      "source": "Google News: Deloitte",
+      "title": "CrowdStrike and Deloitte Expand AI Security Partnership to Transform How Enterprises Detect Cyber Threats",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JLTVpbVpQRzRScjItWFFHdHdyeC1ZSDFVYVU4S0t1ZS1wMGVCRUw4cGNEYkhOQjBlQU0tM2kyZjhkb2ticnMwdVZTaWJ2ZU1RampfWkFHT2prSEJZM1g5ekxhT2VGU0gyNVBWNm1BZDRwb1Q1amhtclBPbUo1cTTSAYQBQVVfeXFMUGprSnhZbDJ2aTdqdTl4Ny1sM1NXUGJxNDd2UXFRSjFJQkN0RDA0OG1ydmQtT0xsSmV0djUxNzdGTFVIalZYMTIwZi11S0ljSS1wQUhIWlVaWndPRzRDNHBOTEVVOVd1bzI5bWRFUDQ0Z19CUHdiY2lPbDJTXzdkT1dDZlI4?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
       ],
       "full_text": ""
     },

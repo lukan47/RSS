@@ -1,4 +1,107 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+a4b70ced1374,4cea4af16464,2026-12-02 18:07 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management,Article,Django4Shell (CVE-2026-124827): Critical GeoDjango RasterField Flaw Enables Remote Code Execution,https://orca.security/resources/research/django4shell-cve-2026-124827-critical-geodjango-rasterfield-flaw-enables-remote-code-execution/,"20 Impact: Arbitrary file write, potential remote code execution Authentication required: Staff-level Proof of concept: Publicly available through the researcher’s disclosure...","A critical vulnerability (CVE-2026-124827, CVSS 9.0) was disclosed affecting Django’s GeoDjango module, allowing attackers to write arbitrary files to the server and potentially achieve remote code execution via crafted raster data assigned to RasterField. Due to the potential for full server compromise, immediate patching is strongly recommended.
+
+Django4Shell at a glance
+
+CVE: CVE-2026-124827 (“Django4Shell”)
+
+Severity: Critical, CVSS 9.0
+
+Affected component: GeoDjango contrib module, RasterField (PostGIS backend)
+
+Vulnerable versions: Django main, 6.1.x before 6.1.4, 6.0.x before 6.0.11, 5.2.x before 5.2.20
+
+Fixed versions: Django 6.1.4, 6.0.11, 5.2.20
+
+Impact: Arbitrary file write, potential remote code execution
+
+Authentication required: Staff-level
+
+Proof of concept: Publicly available through the researcher’s disclosure
+
+Released: December 2, 2026 Django security release
+
+What is the Django4Shell vulnerability?
+
+The issue originates from Django’s GeoDjango RasterField component, where insufficient validation of user-controlled raster data leads to arbitrary file writes on the server. By assigning crafted JSON raster input with a user-controlled “name” parameter and a non-default GDAL driver, attackers can write files to any writable path on the system, potentially achieving remote code execution through multiple vectors. Staff-level authentication is required to exploit this issue.
+
+At the time of writing, proof-of-concept details are publicly available through the researcher’s disclosure, and the vulnerability has been dubbed “Django4Shell” due to its severity and similarity to past shell-class vulnerabilities.
+
+Why this is the third fix for the same attack surface
+
+Notably, CVE-2026-124827 is an incomplete fix for CVE-2026-87890 (patched October 2026), which was itself an incomplete fix for CVE-2026-15307 (patched August 2026). The protections from earlier patches do not extend to the RasterField assignment path, making this a persistent and recurring attack surface that the Django team has now addressed more thoroughly.
+
+Which Django versions are affected?
+
+The following components are affected: Django’s GeoDjango contrib module with RasterField (PostGIS backend), across:
+
+Django main
+
+Django 6.1.x before 6.1.4
+
+Django 6.0.x before 6.0.11
+
+Django 5.2.x before 5.2.20
+
+These components are used by any Django application that leverages geographic data capabilities, particularly when RasterField is exposed via the Django admin, ModelForms, or writable model serializers. The flaw is reachable in common configurations because RasterField falls back to the CharField form field, and GDAL with the EHdr driver is near-universal in GeoDjango deployments.
+
+How can attackers exploit CVE-2026-124827?
+
+Exploitation scenarios are severe and varied. The attacker controls the target path, file content, and filename through the crafted JSON raster body, and exploitation does not require database interaction or a call to model.save(). Attackers can:
+
+Drop a sitecustomize.py file into the working directory, which executes at interpreter startup on the next reload or fork
+
+Write .pth files into site-packages
+
+Overwrite application source code
+
+Deploy web shells to static directories
+
+Corrupt configuration files
+
+What is the impact of a successful Django4Shell attack?
+
+Successful exploitation could allow attackers to execute arbitrary code on the server, overwrite critical application files, and potentially pivot to deeper infrastructure compromise, leading to service disruption or data exposure.
+
+The severity and ease of exploitation makes this vulnerability high risk, especially in internet-facing Django deployments.
+
+How to patch and mitigate CVE-2026-124827
+
+Users should upgrade immediately to Django 6.1.4, 6.0.11, or 5.2.20 depending on their release branch. The fix changes RasterField behavior in two ways:
+
+RasterField now defaults editable to False, excluding it from ModelForms unless explicitly included.
+
+Assigning a dict or JSON string with a non-default GDAL driver now raises a GDALException.
+
+Beyond upgrading, organizations should:
+
+Restrict admin access.
+
+Validate all raster input.
+
+Clear caches after upgrading (for the cache poisoning fix).
+
+Monitor for anomalous file writes, web shells, or unexpected .pth or sitecustomize.py files.
+
+Other vulnerabilities fixed in the December 2, 2026 Django security release
+
+The same December 2, 2026 security release also addressed six additional vulnerabilities:
+
+CVE-2026-132092: SQL injection in range/in lookups (High)
+
+CVE-2026-115868: XSS in truncatechars_html (Moderate)
+
+CVE-2026-125673: Cache poisoning via dot segments (Low)
+
+CVE-2026-119642 and CVE-2026-127929: Admin information leaks (Low)
+
+CVE-2026-132809: Heap buffer overflow in OGRGeometry.wkb (Low)
+
+How can Orca help?
+
+Orca enables customers to quickly identify assets running vulnerable Django versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the vulnerabilities that pose real risk rather than relying on CVSS alone. Orca’s platform highlights affected assets directly in the vulnerability view, helping security teams focus on the few risks that actually matter and work the most critical remediation paths first.
+
+Because Orca can scan cloud workloads without installing agents, teams can find every GeoDjango deployment, including ones they didn’t know about, and use Orca to detect threats in real time, such as unexpected file writes on affected hosts."
 9073c0d2a910,91af59d30bf4,2026-12-02 16:52 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection; Identity Security Posture Management,Article,Actively Exploited TYPO3 CMS Vulnerability (CVE-2026-125160) Leaks Server Paths and Enables XSS,https://orca.security/resources/research/actively-exploited-typo3-cms-vulnerability-cve-2026-125160-leaks-server-paths-and-enables-xss/,"As part of Orca’s vulnerability management, the platform highlights affected assets directly in the news item view, helping security teams focus on the most critical remediation...","A medium-severity vulnerability (CVE-2026-125160, CVSS 6.3) was disclosed affecting TYPO3 CMS, allowing attackers to extract internal server storage paths and achieve cross-site scripting (XSS) via crafted file uploads. Due to confirmed active exploitation and CISA’s addition of this CVE to the Known Exploited Vulnerabilities (KEV) catalog, immediate patching is required.
 
 CVE-2026-125160 at a glance
@@ -821,123 +924,4 @@ How can Orca help secure AI-generated applications?
 Orca’s unified cloud security platform brings the full AI footprint into a single risk model alongside your cloud context: the models and MCP servers teams connect, the code AI agents write and the applications AppGen platforms generate.
 
 Orca also helps security teams uncover apps built with AI tools, so generated applications and the data behind them don’t sit outside security’s view. Because Orca sees those connections together, it can surface the issues that turn a generated app into a breach path: overprivileged identities and integrations, exposed secrets in code, unauthenticated APIs and sensitive data without the right protections. Orca then prioritizes them by what an attacker could actually reach. Teams can keep building with AI at full speed while security keeps pace, without adding agents or slowing developers down."
-b8f29538166b,b8f29538166b,2026-11-24 13:00 UTC,"Attacks, Breaches & Threat Intel",Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection; Container Security; Threat Intelligence,Article,Caught by Behavior: How Orca Sensor Exposed a Cloud Intrusion in Real Time,https://orca.security/resources/blog/caught-by-behavior-how-orca-sensor-exposed-a-cloud-intrusion-in-real-time/,"From the exploited web app to the second wave, the attack raised Critical and High alerts in the customer’s Orca console as it unfolded, with the detections running in alert mode","Executive summary: Runtime behavior exposed what indicators missed
-
-No known indicator flagged this attack. Orca Sensor did, in real time.
-
-A CVE in a scanned package, a malware hash, a bad IP address or domain: known signals like these catch known threats. This intrusion brought none of them, so threat intelligence and CVE scanning had nothing to flag for what the attacker used. What gave it away was behavior.
-
-Orca Sensor flagged the shell commands the exploited web app started, through its Node.js remote code execution (RCE) detections, and kept flagging the attacker’s activity as it spread. In total, 18 behavioral detections fired, spanning seven MITRE ATT&CK tactics, and none of them relied on a known hash, IP address, domain, or CVE. From the exploited web app to the second wave, the attack raised Critical and High alerts in the customer’s Orca console as it unfolded, with the detections running in alert mode.
-
-Orca’s research team spotted the activity in the sensor data and proactively reached out to the customer to share the full picture of the attack and help their team scope and contain it.
-
-Where known indicators go silent, behavior speaks
-
-Orca Sensor is a lightweight eBPF sensor for runtime detection and response. It watches processes, files and network activity on hosts and in containers as they happen.
-
-This attacker brought nothing known:
-
-No hash to match. The binary they ran was not flagged by threat intelligence.
-
-No IP or domain to match. Neither the domain the binary was downloaded from nor the external address used in a reverse shell attempt was flagged by threat intelligence.
-
-No untrusted image. The containers they started used images from the company’s own private registry, so an image allowlist alone would not have blocked them.
-
-No CVE to scan for. The activity matched a flaw in the web app that had no public CVE at the time.
-
-What the attacker could not hide was behavior, and behavior is what the sensor watches.
-
-Known signals like these only work once someone has already seen that attacker or that flaw. Behavior describes what an attacker does, and that is much harder to change. Attackers can swap their tools, servers and entry points, but the steps they need stay the same: run commands, look for credentials, ask the cloud metadata service for access, try to break out of containers, and set up a way back in.
-
-That is why the detections that fired here were not written for this attacker or this flaw. They describe techniques, and they fired because the attacker used them. And runtime is where those steps happen, so the sensor sees what the attacker does, even when there is nothing known to match.
-
-As more attackers turn to AI agents that tailor their tools to every target and find flaws no one has reported yet, every attack can look brand new. Their behavior is what still gives them away.
-
-Attack timeline: From Node.js RCE to container escape and persistence
-
-Code execution in the web app. A self-hosted web app built on Node.js, running as root, started a shell that ran system recon commands. Two Node.js RCE detections fired on that first command, and a third fired minutes later when the attacker dropped a script in /tmp and ran it. In this environment, these detections fired only on the attack, not on the app’s normal activity. Every later alert on that server traced back to the app’s own process.
-
-Recon and secret hunting. Next, the sensor caught searches for SSH keys and cloud credential files, scans for etcd and the kubelet API, and requests to the cloud metadata service for the temporary credentials it can issue to a workload.
-
-Moving into other services. The attacker then ran commands inside other application containers, among them base64-encoded Python scripts that collected environment variables and listed running processes. In several containers, they also ran a hidden binary from /tmp that deleted itself right after it started.
-
-Breaking out to the host. The attacker started privileged containers that shared the host’s process namespace and mounted its filesystem, and used them to enter the host’s namespaces. On one host, they installed a copy of that binary under a disguised name, which then launched more privileged containers. They also tried to install system services to come back after a reboot.
-
-A second wave. After a quiet period, new containers appeared on hosts that had not been touched before. They downloaded the attacker’s binary and ran it. The same kind of behavioral detections caught the new activity, from reverse shell attempts to fresh requests for cloud credentials.
-
-Across the intrusion, 18 detections fired, spanning seven MITRE ATT&CK tactics:
-
-Tactic
-
-What the sensor caught
-
-Execution
-
-A web app starting shells that ran recon commands, a script dropped in /tmp and run, base64-encoded Python scripts, reverse shell attempts
-
-Discovery
-
-Commands checking which user was running inside a container, and connections probing internal services such as etcd, to map what else could be reached
-
-Credential access
-
-Searches for SSH keys and cloud credential files, running an application’s own code to pull its stored secrets, requests to the cloud metadata service
-
-Privilege escalation
-
-Entering the host’s namespaces and starting privileged containers
-
-Defense evasion
-
-Hidden files in /tmp and a binary named like a kernel process that deleted itself right after it started, both ways to stay out of sight on disk
-
-Persistence
-
-Privileged containers set to restart automatically, and attempts to enable system services from inside a container, all ways to keep or regain access
-
-Lateral movement
-
-Connections from shells and scripts inside containers to the kubelet API on several hosts, probing for a way to reach other workloads
-
-How process tree context tied every alert to the attacker
-
-The alerts carried the command line and the process tree behind each event, along with the host and the Linux user. For containers, they also carried the container name, image, and registry, and whether the container was privileged. That context is what turned separate alerts into one story. A credential search or a request to the metadata service did not stand alone: its process tree showed what had started it, whether that was an application’s own process or a binary the attacker had planted.
-
-The self-deleting binary is a good example: deleting the file does not stop the running program, so the sensor still recorded it as the parent of the commands that followed, which tied activity across many hosts back to the same tool.
-
-From the sensor data, the research team rebuilt the attack from the first alert onward, decoded the attacker’s base64-encoded scripts, and mapped the containers and hosts involved.
-
-One of the Node.js RCE alerts as it appeared in the Orca platform. The process tree shows the web app’s own Node.js process starting a shell that ran system recon commands as root. Identifying details and parts of the attacker’s commands are redacted.
-
-How real-time detection shaped the incident response
-
-Seeing the attack at an early stage shaped everything that followed. With those early and detailed alerts arriving in real time in the customer’s console, the research team used the same sensor data to piece the attack together as it unfolded, instead of working backward from a later alert. That meant they could reach out with the full picture while the attack was still in progress.
-
-The customer confirmed that no red team or penetration test was running. The team shared a timeline built from the sensor’s alerts, along with the affected containers and hosts, the files the attacker dropped, the domain and address they used, the persistence they left behind (system services and auto-restarting containers), and which secrets may have been exposed, to help the customer’s team scope and contain the activity. Using that picture, the customer’s team contained the attack, removing the persistence and the attacker’s containers.
-
-Runtime alerts live on the same platform as Orca’s cloud posture, identity, and vulnerability data. As a result, each alert appeared on the affected asset next to its exposure, vulnerabilities, and access, so the team saw the attack in full context in one place.
-
-How to harden cloud workloads against similar attacks
-
-A few practical steps make each stage of an attack like this harder:
-
-Run web apps with least privilege. Run them as a non-root user, with a read-only filesystem where possible, so a compromised app can’t easily drop and run its own tools.
-
-Limit access to the cloud metadata service. Block it for workloads that don’t need it, so a compromised container can’t collect cloud credentials.
-
-Keep long-lived secrets out of environment variables and files. Prefer short-lived credentials and a secrets manager, so a shell in the app finds little worth stealing.
-
-Block privileged containers and host namespace sharing. Allow them only where a workload truly needs them, and enforce that with policy rather than convention.
-
-Restrict access to cluster control services. Limit which workloads can reach etcd and the kubelet API, and disable anonymous kubelet access, so a shell in one container can’t easily map or control the rest of the cluster.
-
-Control outbound traffic. Let workloads reach only the destinations they need, which makes it much harder for an attacker to download tools or open a reverse shell.
-
-Watch behavior, not just indicators. Activity that breaks a workload’s normal pattern, such as a web app starting shells or a container running a newly dropped binary, can expose an attack even when nothing known is involved. Alert on it, and for high-confidence detections, consider stopping it as it happens.
-
-Detecting and stopping runtime attacks with Orca Sensor
-
-Orca Sensor goes beyond known indicators: even when an attacker brings nothing known, their behavior gives them away. In this intrusion, the detections fired across the attack, from the exploited web app to recon and secret hunting, credential access, the break-out from containers to their hosts, and persistence. Seeing the attack never depended on a single alert, and together the alerts told the story of how it unfolded. Orca’s Threat Investigator Agent can reconstruct that story automatically from the alerts and their context. In alert mode, the sensor caught this attack. Set to terminate, the same detections that raised these alerts can stop the malicious processes as they run, not just flag them, including the Node.js RCE detections that fired before the attacker reached the host.
-
-Runtime alerts in Orca’s Threat Detection dashboard."
 5d0c5509f266,5d0c5509f266,2026-11-13 17:24 UTC,General Security News,Orca Security,Google News: Optiv,Endpoint Security,Article,"Endpoint Security and Network Monitoring News for the Week of November 13th: Orca Security, Flashpoint, Bishop Fox, and More",https://news.google.com/rss/articles/CBMivwFBVV95cUxQaEV6bjJmR0Y1dGxqekJWaEdxLWVqN0s1Y2ZVdXp0QXl3amZXSktZTEVjckt3VTRfR2VjdHBtN0ItQnRHRUNSMGU3ZTU2eGlrUVdnYmtyWHhCeHlVbGVPVnhKM0N0RTB1RG43WmNRV04wRHE2Rk51Z0s0djRXdEx4a21qZno0b2pBeVZXWWE3SUw5YmVRUG82RjRKUlNsYnZqUWVOY0xxQVQ5dUFyRUVxU1V4amxmZnRObnNhVEstZw?oc=5,,

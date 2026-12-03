@@ -1,7 +1,7 @@
 {
   "vendor": "KPMG",
-  "generated": "2026-12-03 01:23 PHT",
-  "timestamp": "2026-12-02T17:29:12.627362+00:00",
+  "generated": "2026-12-03 09:36 PHT",
+  "timestamp": "2026-12-03T01:39:12.997228+00:00",
   "article_count": 26,
   "articles": [
     {
@@ -21,6 +21,22 @@
       "full_text": ""
     },
     {
+      "id": "5952b0af5c92",
+      "story": "5952b0af5c92",
+      "podcast": false,
+      "date": "2026-11-30T12:49:00+00:00",
+      "category": "General Security News",
+      "vendor": "KPMG",
+      "source": "Google News: KPMG",
+      "title": "Azerbaijan\u2019s digitalization requires strengthened risk management and cybersecurity \u2013 KPMG",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6N0YyQ29fdkFyOFUyaTZLRjQ2Tkl0cEJUNldHZ1VJOTM4U2xOZEp2VkhkSTR5VkY1NVg0OWZ2bFItOVhNWjFWX2tOSXV3S0dWbDVKMFN3cw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "ed39d3f183e5",
       "story": "ed39d3f183e5",
       "podcast": false,
@@ -33,22 +49,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "6a807322bc64",
-      "story": "f04439f2383d",
-      "podcast": false,
-      "date": "2026-11-26T13:53:18+00:00",
-      "category": "Product & Roadmap",
-      "vendor": "KPMG",
-      "source": "Google News: KPMG",
-      "title": "Anthropic (ANT) Stock: Climb as KPMG Launches Claude Mythos Cybersecurity Services",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX04yX2R3c29UUVJldDdNZzdQa2RNTGNsNVlMcjI1akV1QThpR3RvOW9pRTJ5cmZHSTdaLUFJM08tRWc0V2o1QnEtRlpFQVdWQVIyR2MzazhfNXQtMEltRVFINzM3Y1V5MkRBS1UxdlVHSXFMSmxHR0FXajFnSVJ1YVBYSGt0VEFZQ013bVhqNm5VMnVjaURfSllPZ1g0MHpERWlyeE93?oc=5",
-      "context": "",
-      "modules": [
-        "AI Security"
       ],
       "full_text": ""
     },
@@ -134,22 +134,6 @@
       "full_text": ""
     },
     {
-      "id": "becdcde94737",
-      "story": "aa954e3f985a",
-      "podcast": false,
-      "date": "2026-11-20T06:51:31+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "KPMG",
-      "source": "Google News: KPMG",
-      "title": "KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFRSUFlia0g2RkJnQ0hIRFdSUmN1eWZ2LUloaGUzSFlZbWsycGhNUFVwX2RZVnBYSFBnRFk0Njk3STJGTlNuMHVqbkN1aEFDaFE1RjFxQ2dCNnNQRFliTmVFb3k0V2J3QVJJRXV1UlUyYzNwcTEyTkR1V3MxSWNUcWRlUUV0UkU?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "bd0472713bf4",
       "story": "aa954e3f985a",
       "podcast": false,
@@ -182,22 +166,6 @@
       "full_text": ""
     },
     {
-      "id": "049503c0966b",
-      "story": "aa954e3f985a",
-      "podcast": false,
-      "date": "2026-11-19T08:00:00+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "KPMG",
-      "source": "Google News: KPMG",
-      "title": "KPMG Canada says client documents accessed in cybersecurity breach",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "2b415df9f9b9",
       "story": "2b415df9f9b9",
       "podcast": false,
@@ -210,6 +178,22 @@
       "context": "",
       "modules": [
         "Data Security Posture Management"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "becdcde94737",
+      "story": "aa954e3f985a",
+      "podcast": false,
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "KPMG",
+      "source": "Google News: KPMG",
+      "title": "KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaFRSUFlia0g2RkJnQ0hIRFdSUmN1eWZ2LUloaGUzSFlZbWsycGhNUFVwX2RZVnBYSFBnRFk0Njk3STJGTlNuMHVqbkN1aEFDaFE1RjFxQ2dCNnNQRFliTmVFb3k0V2J3QVJJRXV1UlUyYzNwcTEyTkR1V3MxSWNUcWRlUUV0UkU?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
       ],
       "full_text": ""
     },
@@ -287,6 +271,22 @@
       "source": "Google News: KPMG",
       "title": "KPMG Canada confirms cybersecurity breach involving client tax documents",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdGI3OE1ObWpycUNJTjg1MXZ6MlVQaGloaGxTNW5RUVRlWVpBZ0E2NVk3dmpZeEJOeTJDbzRtVUdNUGtQeGMxc21sYThScmtZaEdwV1lhcHp5c25reVRCOE1RRkRPeFZDLU9vLVM0bU1FN0tBZXlBVjdTcjNlNE9VUTFhOGt5enIxVEtoX29XQTIxd2xrMXZyeURPYTR3aV9feGNQLTRJSkhqZDE3OC1tNXpISQ?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "4d0e0e3a6994",
+      "story": "aa954e3f985a",
+      "podcast": false,
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "KPMG",
+      "source": "Google News: KPMG",
+      "title": "KPMG Canada hit by cybersecurity breach, client documents compromised",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONUszOHdqRUFEZFNTLV9kMm1rSnhadXZPV0lLZWVhZExjaEF0T0UtRURaczVyR3dZLVBFWERtSEFIZktuaGkzQ3VZajZBQ0VrV0Fnbk5KUUVHSkZsUUJDY21obmNWYUpEcHB1aTh0amtWUFhnZ01pQU05UV9DZHB6X3B1R3lpbHhHTW00VUFMUHpiWThtMkFUbDRNTFR2OU5kUjViSXlROG5SZ3ZmUHRN0gGrAUFVX3lxTE5DRlA2RFpNaWpPTDAzUGU0WXRvTzN3Rk5PWm85VFJpQzU0SXpyOHRkTkxWX290cHNPQVB6Z0N1cUd2YVZrUWpUMlQ0dkYzOWpIWWFvYm00dFJ2SEd2RmtlRmNadzE1WWhXTUU4QXA5WEE5ZjBJZEpNYzdYZWdKU3pXclhIdi12bUxUdDg3NFRGWkNmTi1nRi1wcUYzX3VJRjFKUEFzVmhhcV85bw?oc=5",
       "context": "",
       "modules": [
         "N/A"

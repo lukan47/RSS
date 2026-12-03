@@ -1,4 +1,131 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+2a3c648d063c,2a3c648d063c,2026-12-02 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,AI Security,Article,Perspectives on the Cryptographic Threat Horizon,https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/,"As agentic threats, AI-accelerated cryptanalysis and quantum computing converge — with HNDL collection and adversary post-quantum malware already active — static upgrades cannot...","Introduction
+
+Anthropic’s Nov. 30, 2026 release of four theoretical papers on lattice cryptography, produced using unreleased Claude models, sparked alarm across global markets, boardrooms and security teams. The reaction stemmed from fears that AI had cracked current encryption or weakened the new standards designed to protect data from future quantum attacks.
+
+Some argue organizations should pause post-quantum upgrades until researchers clarify whether Anthropic’s findings truly weaken current standards over time, while others dismiss quantum computing as a distant concern. From a threat intelligence perspective, both assumptions are flawed. Just as Mythos demonstrated how frontier AI can accelerate software vulnerability discovery, recent research suggests that a similar acceleration may be coming to cryptanalysis, compressing timelines for risks the cryptographic community has long understood.
+
+Encryption: Not Broken, But Relying on Single Algorithm Indefensible
+
+This disclosure exposes a converging trio of risks — agentic cyberthreats, AI-accelerated cryptanalysis and quantum computing — compressing the window for defenders faster than most may realize. Delaying post-quantum cryptography (PQC) migration prolongs exposure to older vulnerabilities, while betting everything on a single standard invites future resiliency challenges. In this blog, we separate viral speculation from technical reality and explain why cryptographic agility is now an operational imperative.
+
+Fact vs. Fear: Inside Anthropic’s Research and CIRG’s Review
+
+Separating public panic from technical reality prevents costly overreactions. Viral rumors that a frontier AI lab cracked 2048-bit RSA or threatened current digital currencies are false. Everyday web traffic, cloud compute sessions and classical encryption remain intact for now.
+
+Reviewing Anthropic’s four papers alongside the November 30 assessment from the 21-member Cryptography Incident Review Group (CIRG) reveals a far more nuanced picture than headlines suggest. Only one paper presents an offensive attack. Galactic Quasi-Polynomial Quantum Algorithms for Integral and Module Lattices [PDF] outlines a mathematical blueprint for a future quantum computer that targets the repeating patterns built into modern post-quantum standards like ML-KEM and ML-DSA. Cryptographers added those patterns to keep encryption compact and fast enough for everyday web traffic.
+
+On paper, that same symmetry gives a future quantum computer a potential leverage point to unlock protected data more efficiently. In practice, however, there is no reason to panic today. Anthropic explicitly calls the method ""galactic,"" meaning it is expensive and completely impractical against the versions of ML-KEM and ML-DSA used today.
+
+CIRG confirmed the attack would require far more than 21,000 quantum computing steps under assumptions favorable to attackers — a scale far beyond any foreseeable quantum computer — while offering no advantage on today’s computers.
+
+Anthropic’s other three papers strengthen the mathematical case for alternative, simpler lattice designs that avoid the speed-focused math shortcuts used in ML-KEM and ML-DSA. Instead of relying on repeating, symmetric patterns to shrink data and run faster, these designs hide secrets inside large, random-looking sets of numbers with no built-in shortcuts — a heavier-weight approach that gives attackers far less leverage.
+
+In plain terms, these three papers give cryptographers stronger evidence that this simpler approach is genuinely hard to break, whether an attacker uses today’s computers or a future quantum machine.
+
+Quantum skeptics might view the impracticality of Anthropic’s attack as a reason to relax, yet history warns otherwise. Theoretical attacks rarely stay entirely confined to paper, and looking specifically at Anthropic’s research, CIRG notes that it is reasonable to expect this type of cryptanalysis will improve over time.
+
+Frontier AI, which helped discover and formally verify all four of these papers, now compresses decades of mathematical research into months, eroding long-term confidence in any Harvest Now, Decrypt Later (HNDL) defense built on a single post-quantum standard.
+
+For security teams, the practical takeaway is straightforward: Pausing post-quantum upgrades is a mistake, and so is betting everything on a single encryption standard. Both Anthropic and CIRG recommend continuing the post-quantum transition without delay at the highest strength applications support. Layered controls provide practical resilience against adversaries who may eventually turn these currently impractical techniques into usable attacks. Hybrid key exchange, for example, pairs proven classical encryption (such as X25519) with ML-KEM, forcing an adversary to break both locks while preserving the flexibility to swap in backup math if attack methods improve over time.
+
+Adversaries Are Already Moving: Ransomware, HNDL, Agentic AI and Forensics
+
+Threat actors have already experimented with post-quantum encryption in an attempt to move faster than defenders can adapt.
+
+Ransomware groups moved first. FiveHands adopted NTRUEncrypt in 2021, and shared developer kits spread it to RedAlert and PolyVice in 2022 to make victim decryption impossible without payment. Nation-state espionage followed in 2025.
+
+During Operation FlashHole, North Korea’s Selective Pisces (aka Lazarus Group, tracked by Unit 42 for espionage and network disruption) wrapped its LPEClient malware delivery in ML-KEM-1024 alongside GOST and Threefish encryption to thwart network inspection tools.
+
+By March 2026, Kyber ransomware brought hybrid CRYSTALS-Kyber encryption to Windows extortion, underscoring a clear reality: Threat actors across cybercrime and espionage are already deploying post-quantum tools while defenders debate migration timelines.
+
+Adversaries' usage of post-quantum encryption over the past five years intensifies two parallel pressures:
+
+Active HNDL collection: According to the 2026 Unit 42 Global Incident Response Report, threat actors now reach data exfiltration four times faster than in 2025, with the fastest intrusions stealing data in under an hour, and preventable visibility or control gaps materially enabled over 90% of investigated breaches. That velocity compounds what threat intelligence teams have monitored for years: The ""harvest"" phase of HNDL is well underway. Government assessments and open-source intelligence show nation-state operators intercepting and archiving bulk encrypted traffic at internet transit hubs, undersea cables and telecom choke points. Campaigns such as TGR-STA-0967’s (aka Salt Typhoon) infiltration of U.S. telecommunications networks demonstrate that mass encrypted collection infrastructure is operational today. Once an adversary siphons off encrypted intellectual property, healthcare records or proprietary AI, defenders cannot ""unharvest"" that data. A 2025 joint NSA, CISA and FBI advisory explicitly urged organizations operating high-value AI systems to adopt quantum-resistant encryption for this exact reason.
+
+Autonomous agentic threats: Unit 42 research published in November 2026 documented agentic AI campaigns operating in the wild, adapting strategy in real time, pivoting across platforms and demonstrating explicit awareness of deployed security products. Paired with AI-accelerated cryptanalysis, autonomous agents will likely automate the discovery and harvesting of weakly encrypted traffic.
+
+The developing quantum threat picture also unsettles conventional incident response. Building on TLS 1.3, modern post-quantum and hybrid handshakes enforce one-time session keys, keeping passive packet capture (PCAP) decryption off the table unless temporary secrets are logged at runtime. Larger key sizes may also impair legacy intrusion sensors. Effective detection now depends on baselining handshake metadata — hunting for anomalous TLS ClientHello extensions, unexpected cipher downgrades and unusual packet sizes even when payloads stay encrypted.
+
+Conclusion
+
+Quantum readiness should not be seen as a one-time compliance checklist. Effective cybersecurity programs should focus on four immediate priorities:
+
+Discover cryptographic exposure and build a complete inventory.
+
+Diversify defenses by pairing post-quantum standards with classical encryption through a hybrid key approach.
+
+Adapt underlying infrastructure for rapid change, not just individual algorithms.
+
+Automate key and certificate management to maintain digital trust at scale.
+
+Anthropic’s four papers did not collapse modern encryption, and CIRG’s review confirms that delaying post-quantum adoption would be a serious mistake. As agentic threats, AI-accelerated cryptanalysis and quantum computing converge — with HNDL collection and adversary post-quantum malware already active — static upgrades cannot keep pace with attacker speed. Organizations that operationalize cryptographic agility today will absorb future surprises without disrupting the business.
+
+Palo Alto Networks Mitigations and Protections
+
+Operationalizing Crypto Agility With Palo Alto Networks
+
+Hardcoding encryption into enterprise applications guarantees another multi-year rewrite whenever a mathematical assumption weakens. Palo Alto Networks enables organizations to build post quantum resilience and cryptographic controls across multiple layers:
+
+Assess your certificate exposure: Request a free certificate scan to gain visibility into your publicly accessible TLS certificates and establish a starting point for securing certificate-based machine identities at scale.
+
+Accelerate post-quantum readiness: Request a Quantum Safe-Security demo to see how your organization can continuously discover cryptographic exposure, prioritize risk and implement network-based remediation.
+
+Quantum-Safe Security on Strata™ Cloud Manager: Existing firewalls act as distributed sensors to build a live Cryptographic Bill of Materials (CBOM), pinpointing where standalone ML-KEM or classical RSA exposes sensitive assets to HNDL collection.
+
+PAN-OS 12.1+ Cipher Translation Proxy: Firewalls terminate exposed traffic at the edge and upgrade it on the fly. PAN-OS decryption profiles already separate standardized ML-KEM from experimental alternatives, allowing teams to pivot via centralized policy without rewriting legacy applications or OT/SCADA systems.
+
+Cortex XSIAM and Cortex XDR: Hardware-speed TLS ClientHello inspection flags unauthorized post-quantum tunnels, such as Selective Pisces’ ML-KEM loaders, feeding structured telemetry into Cortex to isolate agentic threats at machine speed.
+
+Gen 5 Hardware Acceleration (FE-400 ASIC & Massive Multi-Core Scaling): Gen 5 architectures (such as the PA-3500 and PA-5500 Series) deliver purpose-built hardware acceleration designed specifically for the compute overhead, expanded key sizes, and large signature payloads of Post-Quantum Cryptography (PQC). Scaling up to 256 parallel compute cores alongside dedicated ASIC offload, Gen 5 sustains line-rate decryption, ultra-low latency, and up to 400 Gbps throughput without compromising deep packet inspection
+
+Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+Additional Resources
+
+Formal-Math Repository: Four Lattice Cryptography Papers and Lean 4 Formalizations (Nov. 2026) – Anthropic
+
+Anthropic’s Quantum Lattice Attack Is Out, and It Falls Far Short of ML-KEM — MLQ.ai
+
+Initial Assessment of Anthropic’s Findings on Lattice Cryptography – Cryptography Incident Review Group (CIRG)
+
+FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard (ML-KEM) – National Institute of Standards and Technology
+
+Quantum Cryptanalysis of Hidden Linear Functions – Dan Boneh and Richard J. Lipton, Princeton University / Stanford Cryptography Group
+
+MAR-10324784-1.v1: FiveHands Ransomware – Cybersecurity & Infrastructure Security Agency
+
+eSentire Threat Intelligence Malware Analysis: RedAlert – eSentire Threat Response Unit
+
+Custom-Branded Ransomware: The Vice Society Group and the Threat of Outsourced Development – SentinelOne Labs
+
+Threat Assessment: North Korean Threat Groups – Unit 42, Palo Alto Networks
+
+Lazarus Group Uses Post-Quantum Cryptography in Operation FlashHole Malware Campaign – Aviatrix Threat Research Center
+
+Kyber Ransomware Double Trouble: Windows and ESXi Attacks Explained – Rapid7 Intelligence
+
+2026 Unit 42 Global Incident Response Report – Unit 42, Palo Alto Networks
+
+Harvest Now, Decrypt Later: Quantum Security Risk – Palo Alto Networks
+
+Quantum Computing and Cybersecurity: A Threat Intelligence View – SecAlliance
+
+Harvest Now, Decrypt Later: Quantum Risk to AI Infrastructure – Cloud Security Alliance (referencing 2025 NSA, CISA and FBI AI data security guidance)
+
+Recent Trends and Tactics of Agentic AI Attacks – Unit 42, Palo Alto Networks
+
+Quantum-Safe Security: Neutralize the Quantum Threat – Palo Alto Networks
+
+Why, Where and How of PQC Cipher Translation Proxy – Palo Alto Networks LIVEcommunity
+
+NIST PQC Migration Project and Crypto-Agility Project – National Institute of Standards and Technology
+
+Authoritative Guide to CBOM – OWASP CycloneDX
+
+Post-Quantum Cryptography Initiative – Cybersecurity & Infrastructure Security Agency (CISA)
+
+Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities – Cybersecurity & Infrastructure Security Agency (CISA)"
 7c115ee28b9c,7c115ee28b9c,2026-12-02 15:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Endpoint Security; AI Security; Threat Intelligence; Identity Security Posture Management,Article,Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems,https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/,The code also reveals an undetermined capability to execute attacks against supervisory control and data acquisition (SCADA) systems through a separate module we have not yet found,"Executive Summary
 
 We identified and analyzed Neural Override, a Python-based remote access Trojan (RAT) for Windows controlled through Telegram. The Trojan's code reveals an AI-powered autopilot that can execute attacks without attacker input. The code also reveals an undetermined capability to execute attacks against supervisory control and data acquisition (SCADA) systems through a separate module we have not yet found.
@@ -1790,7 +1917,7 @@ Additional Resources
 How AI Agents Turned One Exposed Endpoint into a Server Takeover – Reliaquest
 
 ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know - Unit 42"
-7f253e3b6c09,7f253e3b6c09,2026-11-24 12:08 UTC,General Security News,Palo Alto Networks,Google News: Accenture,N/A,Article,Accenture vs. Palo Alto Networks: Which Tech Stock Is a Better Buy for 2027?,https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWNKZ2JleE1tUlZCcHlGYlZwMGNuaENKVVdMRDBKRXFkdDN3V2p0SjNNMFRxU2tuUkphRlZmWUJFbDg1UEhuTlVKNVhCXzRpYnd4VGtORzBBUjNQbEcxbVFvRTBSb2pHMXgta2hTeFBaVk1SeWRjekhZZFVBS3JsOEZYUk9rSGxUd2RYck5VVm5MN29tXzc3a0dTUXJyeFdWcGNud2RVa29Ram54WERVUHUxZXhZXzFKbXliUFJ3LV9NVDc4?oc=5,,
+7f253e3b6c09,7f253e3b6c09,2026-11-24 08:00 UTC,General Security News,Palo Alto Networks,Google News: Accenture,N/A,Article,Accenture vs. Palo Alto Networks: Which Tech Stock Is a Better Buy for 2027?,https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWNKZ2JleE1tUlZCcHlGYlZwMGNuaENKVVdMRDBKRXFkdDN3V2p0SjNNMFRxU2tuUkphRlZmWUJFbDg1UEhuTlVKNVhCXzRpYnd4VGtORzBBUjNQbEcxbVFvRTBSb2pHMXgta2hTeFBaVk1SeWRjekhZZFVBS3JsOEZYUk9rSGxUd2RYck5VVm5MN29tXzc3a0dTUXJyeFdWcGNud2RVa29Ram54WERVUHUxZXhZXzFKbXliUFJ3LV9NVDc4?oc=5,,
 a89ddc4341e7,a89ddc4341e7,2026-11-20 22:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; Data Security Posture Management; Identity Security Posture Management; Email and Collaboration Security,Article,Dialing for Data: Inside the Com’s High-Profile Heists,https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/,Idira Identity Threat Detection and Response (ITDR) can help enable security teams to counter identity-based attacks targeting Idira Next Generation Identity (NGI) Platform and...,"Executive Summary
 
 Unit 42 has tracked and responded to numerous waves of vishing attacks conducted by Com-affiliated threat actors in recent months. The attacks have led to data theft and extortion attempts. This activity has targeted data-rich industries, such as financial services, healthcare and legal services. Targeted organizations were primarily located in the U.S., UK and Australia.
@@ -3244,52 +3371,3 @@ Over 100 European Stores Hit as Supermarket Fridge Attacks Return – SecurityWe
 Hackers disrupt refrigeration systems at European supermarkets – BleepingComputer
 
 The French Supermarket Attack Is Another Wake-Up Call for Every Critical Industry – Palo Alto Networks"
-efd270d032ea,efd270d032ea,2026-11-02 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; AI Security; Data Security Posture Management; Email and Collaboration Security,Article,"Unit 42 Threat Intelligence Highlights - Nov. 2, 2026",https://unit42.paloaltonetworks.com/u42-threat-intelligence-highlights-oct-2026/,"Unit 42 Threat Intelligence Services provide organizations with direct access to elite frontline threat expertise, enabling security teams to prioritize real risks and sharpen...","Executive Summary
-
-This overview highlights recent threat intelligence observed by Unit 42. Common adversary activities focus on strategic intelligence collection and financial extortion. We observed these activities alongside a cross-cutting adoption of artificial intelligence tools across multiple threat disciplines.
-
-Here, we share observations and behaviors associated with these activities.
-
-For in-depth access to Unit 42 threat intelligence insights, explore our Threat Intelligence Services offerings.
-
-Threat Highlights
-
-Cyberespionage
-
-State-sponsored and advanced persistent threat (APT) campaigns focused on covertly acquiring strategic intelligence, intellectual property or geopolitical data.
-
-Key Observations and Behaviors
-
-Widespread reliance on living-off-the-land (LotL) binaries and built-in administration tools to evade endpoint defenses
-
-Exploitation of zero-day vulnerabilities alongside targeted spear phishing for initial intrusion
-
-Covert credential harvesting and low-and-slow data staging designed to sustain long-term operational persistence
-
-Cybercrime: Data Theft, Extortion and Financial Fraud
-
-Organized syndicates and affiliates sought monetary gain through systemic data compromise, extortion and fraudulent transactions.
-
-Key Observations and Behaviors
-
-Multi-extortion models combining exfiltration with ransomware deployment or public exposure threats
-
-Access acquisition facilitated by infostealer logs, exposed credentials and unpatched perimeter assets
-
-Business email compromise (BEC) and payment diversion schemes executing fraudulent wire transfers
-
-AI-Enabled Offensive Operations
-
-Threat actors are integrating generative AI and large language models (LLMs) into their offensive workflows. This notable emerging trend cuts across multiple operational motivations.
-
-Key Observations and Behaviors
-
-Generation of highly refined, context-tailored social engineering lures and synthetic personas at scale
-
-Utilization of LLMs to assist in rapid scripting, payload debugging and code obfuscation
-
-Application of automated reconnaissance and multimodal tools (such as deepfakes) to support executive impersonation and access operations
-
-These highlights summarize recent in-depth threat intelligence bulletins published for Unit 42 Threat Intelligence Services customers.
-
-Unit 42 Threat Intelligence Services provide organizations with direct access to elite frontline threat expertise, enabling security teams to prioritize real risks and sharpen detection capabilities. These human-led services combine world-class intelligence with direct access to the analysts behind it, offering tailored context and guidance aligned to a customer's specific environment."

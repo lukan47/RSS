@@ -1,4 +1,53 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+7beb4478c1db,7beb4478c1db,2026-12-02 18:42 UTC,General Security News,SentinelOne,SentinelOne Blog,AI Security; Data Security Posture Management; Endpoint Security,Article,"Agents in the SOC: Data You Own, Verdicts You Can Inspect, Limits You Set",https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/,"Gartner® defines integrated security operations center (ISOC) systems as ""a converged technology approach to performing threat detection, investigation, and response (TDIR)...","Three Questions to Ask Before You Trust an Autonomous SOC
+
+Every security vendor promises a SOC that runs itself. The pitch sounds the same from a ten-person startup and a public company, down to the word autonomous.
+
+Alerts keep rising, and teams do not grow to match. Raw noise and manual response consume the hours analysts need for hunting and judgment. This fatigue predates the AI-assisted zero days and agentic threats of recent months. The fire was already raging. AI is new fuel. Security leaders now ask less about what the technology can do and more about whether they can trust it.
+
+Redefining SOC Tooling
+
+SIEM, SOAR, and manual processes have anchored the SOC for years. Walk the halls of RSAC and Black Hat and you notice a sea change. Platform vendors are building or buying their way into next-generation SIEM, automation, data pipelines, and agentic investigation. Many startups claim a working AI SOC.Analysts have noticed. Gartner® defines integrated security operations center (ISOC) systems as ""a converged technology approach to performing threat detection, investigation, and response (TDIR) through a suite of integrated technologies from a single vendor.""¹ We believe the placement of SentinelOne® as a Visionary in the 2026 Gartner Magic Quadrant™ for Integrated Security Operations Center Systems reflects a decision we made early: the SOC performs best as one connected system.Frost & Sullivan designated SentinelOne a Visionary Leader in the Frost Radar™: AI Security Operations Centers, 2026, recognizing vendors with a strong balance of innovation and growth. We believe it reflects a design choice: show how each verdict was reached, and leave consequential decisions with analysts.Separate tools run by separate teams are becoming one platform that gathers evidence, reaches a verdict, and acts inside limits people set. SIEM, automation, and data pipelines are capabilities of that platform, not products to stitch together. SentinelOne delivers that platform as Singularity™ ASOC.Regardless of your preferred framing, there are three questions SecOps teams need to ask when evaluating these new platforms and approaches. Put them to any vendor, including us.
+
+Question 1: What It Sees and Who Controls the Data
+
+A model is only as good as what it can see. Security teams spent a decade fragmenting visibility across endpoint tools, identity systems, network logs, and cloud consoles. A new interface on top of fragmented tools leaves the gaps in place.Start at the source. Our Behavioral AI and Static AI engines judge activity on the endpoint or workload where it happens. Telemetry gathered first-hand carries context that data pulled in later often lacks. Then ask who controls the data. The Singularity Platform's data pipelines normalize, enrich, and route security data on the way in. Every downstream system then works from clean signal. AI SIEM keeps that data in hot storage, immediately searchable whether a signal is ten minutes or ten days old.Your data stays yours. Purple AI® models never train on it, and it is never shared with foundation model providers or other organizations.
+
+Purple AI Agentic Investigation reads from that foundation. It starts automatically when an alert meets criteria your team sets, so no analyst has to ask first. It collects the evidence, correlates it across sources, and reconstructs the attack timeline.Check what a vendor sees first-hand and what arrives from partners. For us, first-hand means endpoint, cloud workload, and identity telemetry from our own sensors. Integrations bring in third-party data, and Purple AI reasons over both.That data arrives normalized in the Open Cybersecurity Schema Framework (OCSF). We will walk the source list against your stack. On cost, AI SIEM ingests large volumes without forcing early filtering, so you control spend without dropping data. The data sets the ceiling on the verdict.
+
+Question 2: Why It Reached a Verdict
+
+When an alert closes, the board, an auditor, or your own analyst will ask why three weeks later. ""The model said so"" does not survive that conversation. Look for a chain of custody for the verdict. It records what was checked, what was found, and where the evidence ran thin.Purple AI Agentic Investigation delivers action-oriented verdicts: True Positive, False Positive, or Inconclusive. Each arrives with the evidence behind it, a reconstructed attack timeline, and a human-readable Verdict Justification. It explains how Purple AI reached its verdict, so your analysts can verify the logic inside the Singularity Platform.Inconclusive means review. The evidence did not support a clear call, so your analysts take it from there.Lucas Ferreyra of Frost & Sullivan described it this way in November: ""SentinelOne's Autonomous SOC builds on its solid detection and response foundation, using agentic investigation to connect security signals, explain what happened, and guide incident resolution… By showing analysts how each verdict was reached and giving them control over consequential decisions, SentinelOne helps organizations scale security operations efficiently while maintaining clear accountability.""²We build to that standard. Ask to see one closed alert and the evidence behind its verdict. We will show you one on your own alerts, with its evidence and Verdict Justification. Analysts can challenge the reasoning and review the timeline.
+
+Question 3: Who Sets the Limits
+
+Speed matters only when control comes with it. The CISO's question is what the system may do, under which conditions, and who decided. When automation fires, it should fire because someone on your team made that call.Investigation and response share one governed loop. Purple AI investigates and delivers the verdict, and automation in the Singularity Platform carries out governed response.It executes only the actions you pre-approved, under the conditions you defined, and the audit trail records each one. Your team owns those boundaries, and they cap the blast radius of any wrong call.Take a critical alert. Agentic Investigation has already collected the evidence and returned a True Positive with a timeline. If your policy allows containment for that verdict, the platform's automation runs the approved playbook and the audit trail records each step. The analyst who picks it up finds a documented decision and the option to escalate.If policy does not allow containment, or the verdict is Inconclusive, the case waits for an analyst. Watch this closed loop run in Live Attack, Zero Queue.
+
+When an auditor or board member asks who authorized an action, the answer is a policy and a log. Analysts move from working every alert to setting policy and reviewing exceptions. They also set the acceptable risk and the authority the system has to act.Check which actions the system takes without asking, and who approved them. Ours acts only on what your team pre-approved and gains new permissions only when your team changes the policy.
+
+Autonomy Today
+
+Our maturity model, which we revisited after 18 months of deployments, runs from Level 0 to Level 4. Partial Autonomy (Level 3) is where we operate today. The system acts within conditions you set, and outside them people take control. High Autonomy (Level 4) is the future we build toward: the system handles well-understood threats alone and surfaces ambiguous ones.We state the level plainly because the word autonomous gets stretched. A vendor should be able to tell you which stage its product runs at today and how much it has run. Purple AI Agentic Investigation has run more than 425,000 investigations.John Paul Lonie, Head of Security Operations at Iress: ""With the ever-expanding nature of cyber threats, the number of alerts is only going up. Between Wayfinder Elite, Purple AI, and agentic investigations, our team is able to do much, much more than they've ever been able to before.""We are still building, and this post describes what runs today, with Level 4 next. We will claim Level 4 only when evidence supports it. Ask us to show what runs today on your own alerts and data. Or start with the Agentic Investigation demo, which runs from alert to verdict.
+
+Ask Us the Same Three Questions
+
+Put these to every platform you evaluate, ours included. Ask what it sees and who controls the data, why it reached a verdict, and who sets the limits.The answers show what runs without your analysts today and what you can grow into. Buy the autonomy you can verify. See Singularity ASOC in Action today.
+
+References
+
+¹ Gartner, Magic Quadrant for Integrated Security Operations Center Systems, Angel Berrios, Kevin Schmidt, Eric Ahlm, 24 November 2026.
+
+² Lucas Ferreyra, Frost & Sullivan, November 16, 2026.
+
+Disclaimers
+
+Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner's business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
+
+GARTNER is a trademark of Gartner, Inc. and/or its affiliates. Magic Quadrant is a trademark of Gartner, Inc. and/or its affiliates. Frost Radar is a trademark of Frost & Sullivan.
+
+All third-party product names, logos, and brands mentioned in this publication are the property of their respective owners and are for identification purposes only. Use of these names, logos, and brands does not imply affiliation, endorsement, sponsorship, or association with the third party.
+
+This blog post may contain forward-looking statements. Please refer to the Forward-Looking Statements section in our most recent quarterly earnings press release for important information about the risks associated with forward-looking statements, including the risk factors discussed in our most recent quarterly report on Form 10-Q and other filings with the U.S. Securities and Exchange Commission."
 8b7f5e7a9b34,8b7f5e7a9b34,2026-12-02 14:42 UTC,General Security News,SentinelOne,Help Net Security,Mobile Security; Vulnerability Management,Article,WhatsApp starts logging out iPhone users on older iOS versions,https://www.helpnetsecurity.com/2026/12/02/whatsapp-ios-update-iphone-malware/,"” “This is not a WhatsApp vulnerability,” the company stressed in a notice posted to its Help Center, explaining that the malware abuses a flaw in older versions of the iPhone’s...","Opening an infected website is enough to compromise an iPhone running an older version of iOS, with no app download or extra click needed, WhatsApp warned.
 
 The Meta-owned service says it is taking “immediate steps” to protect users. Accounts that show signs of compromise are logged out, and their owners have to update iOS before they can sign back in, while people on vulnerable versions of the operating system are starting to see a warning inside the app.
@@ -3052,6 +3101,134 @@ Shah's post does not say when the Australian findings were reported or whether t
 Shah's post also does not mention when the Australian findings were reported or whether they have been fixed. Neither post reports malicious use or says whether the researchers checked for it.
 
 Ping Identity was contacted for comment but did not respond by the time of publication."
+917776b199ad,917776b199ad,2026-11-09 00:00 UTC,General Security News,SentinelOne,Claude Blog,AI Security,Article,Claude can design electronic prototypes from start to finish,https://www.anthropic.com/research/claude-electronics-design,"You have to not only design and simulate a circuit board, but also reason about the board’s physical layout and how it will behave, model the mechanical components, and write...","A little over a year ago, we began testing how well Claude could design basic electronic circuits. We collaborated with Diode Computers,1 a company that designs and manufactures circuit boards, to train Claude on simple tasks—for example, on reading a chip’s datasheet and working out which parts a chip needs in order to run. The models we experimented with back then couldn’t reliably lay out a circuit board; they also struggled to design components that fit together. Now, Claude can both design and prototype electronic hardware from start to finish.
+
+Engineering an electronic device requires working through many complex steps and practical constraints. You have to not only design and simulate a circuit board, but also reason about the board’s physical layout and how it will behave, model the mechanical components, and write firmware—all while keeping track of which parts are readily available and what a factory is set up to build.
+
+To see how newer Claude models have improved in this area, we collaborated with Diode again, this time asking Claude Fable 5.2 to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. With minimal prompting, Claude was able to use geometric reasoning to lay out each circuit board, anticipate manufacturing constraints, and make sure its designs would work within them. It revised its own work, modeled its designs in computer-aided design (CAD) software, and, finally, directed human engineers to build prototypes that worked without any fixes to their circuitry.
+
+For each design, we began by giving Claude a simple prompt that outlined what kind of device to build and its main hardware requirements. The prompt for the speakerphone, for example, asked for “a puck that plugs into a computer over USB-C and includes microphones and a speaker, supporting Bluetooth with a PCB antenna.” Claude proceeded to write the device’s specifications, draw clean visual schematics, choose where to place the components on a printed circuit board (PCB), route the copper connections between them, design a 3D-printable enclosure, code the firmware, and prepare a parts list. Diode assembled the circuit boards and ran the firmware, under Claude’s direction. The final result was a prototype of a speakerphone that still works after weeks of use.
+
+Claude went through a similar process to build the voice-assistant hub and the virtual pet, and both are also still in good working order. Because the devices are early prototypes, we don’t yet know how they’ll hold up with continued use or whether they would pass commercial certifications.
+
+Reasoning through geometric problems
+
+The most substantial difference between Fable 5.2 and the models we used in our earlier tests was in how well Fable 5.2 reasoned through complex geometric problems, such as where to place components on a circuit board and how to route the copper connections between them.
+
+Earlier models had struggled to decide how to arrange basic components—placing supporting parts too far from the chips they served, for example, or orienting connectors incorrectly. Fable 5.2, by contrast, produced more compact, practical layouts. It routed the most important connections first: those that carry high-speed signals or high currents, or that are sensitive to noise. For example, for the voice-assistant hub, Claude started by routing the USB and Ethernet connections, which transmit signals along pairs of tracks—thin strips of copper on the board. It routed one pair of tracks at a time, keeping the two tracks in each pair the same length and correctly spaced. It also added tuning patterns—small zigzags that lengthen a track so that signals arrive at the same time—and arranged the parts of the power supply to make it more efficient.
+
+To demonstrate how much better Fable 5.2 is than earlier models at laying out circuit boards, we asked Diode to run PCB Gym—an internal benchmark that scores models based on how well they can place components and reroute connections on board designs whose layouts have been removed. Fable 5.2 scored 69% on the benchmark, compared with 25% for Fable 5 (Figure 2). It also performed better on BenchCAD 2.1, a public benchmark that tests whether models can rebuild 3D parts, assemblies, and circuit boards from engineering drawings and rendered images. Fable 5.2 scored 83.5%, nearly double the score of its predecessor, Claude Fable 5.1.
+
+Revising designs
+
+Earlier models rarely revised their own work when designing PCB layouts, even when it became clear that their placement choices would never let them finish routing the connections. Over the past year, Diode designed many boards with these models that were 95% complete but still unusable.
+
+When Claude noticed one of its designs wasn’t working, it would change course without being prompted to do so. For instance, when designing the speakerphone’s circuit board, which has four layers of copper, it reassigned signals to different pins on two of the chips. This allowed the tracks under the speakerphone’s touch-sensitive controls to stay on a single layer without crossing one another. Later, when the back of the board became too crowded, Claude swapped the signals on interchangeable pins and laid out a whole corner of the board again, rather than patching the problem with extra jumps between layers.
+
+And when placing tracks in its design file for the voice-assistant hub, Claude noticed that the copper connections were “getting too tangled to trace visually” and reasoned, “I should just rip these traces [tracks] and start fresh.” It proceeded to delete and reroute copper connections dozens of times until it found an arrangement that worked.
+
+Using software and documentation
+
+When a design decision for one of the devices depended on the details of a particular part, Claude often checked that part’s datasheet—a technical document published by the manufacturer. When asked whether the handheld pet would work without a battery, Claude read the charger’s datasheet and answered that it would run on USB power but predicted that the charging light would flicker, because the charger keeps recharging a small capacitor in the battery’s place.2
+
+To route the connections on the voice-assistant hub, Claude started with the design software Diode provided, which let it run the router (a tool for drawing tracks) built into KiCad, a widely used circuit board design program. KiCad’s router drew one track at a time between two points Claude chose. But the hub had long tracks running from a 100-pin connector, and Claude judged that routing these one by one would take too much step-by-step guidance.
+
+Instead, Claude wrote its own router: an algorithm that divides the board into a grid and searches it to find a clear path for each track. Within about half an hour, Claude had a router that could lay each long track in roughly a second. When Claude spotted an audio clock track running too close to the Ethernet tracks, it adjusted the router to leave more room around sensitive tracks.
+
+Keeping track of constraints and downstream effects
+
+Decisions made in one part of a design have downstream effects, which Claude kept track of. While designing each device’s enclosure, it wrote code to check that a 3D model of the circuit board would fit inside the enclosure without any components colliding. For example, it found that the speakerphone’s board couldn’t be lowered straight into the enclosure, because the mute switch would hit the back wall. Claude worked out that the board would fit if it was tilted by about 25 degrees during installation. It tested this in its 3D model and added the step to the assembly instructions.
+
+When designing the enclosure for the voice-assistant hub, Claude calculated that a 25 mm-long microphone port—the opening that lets sound reach the microphone—would resonate near 3.4 kHz. That is “right in the voice band,” it reasoned, “which is not ideal though still usable for voice assistant purposes. A better approach is a wedge-shaped enclosure that’s tall at the rear and steps down low at the front.” The wedge shape shortened the ports to about 10 mm, which raised the resonant frequency to about 8.9 kHz, at the very edge of the range used for speech. Claude also wrote firmware for the speakerphone that dims its ring of LED lights as the audio becomes louder, to keep the device under the electrical current limit Claude had designed into the board.
+
+Designing for real-world manufacturing
+
+In electronics design, engineers have to work within the constraints of the real world. That is, they have to make sure a factory can actually make the thing they want to build. They do this by running two kinds of checks: design-for-manufacturing (DFM) checks, which compare a circuit board’s geometry with the factory’s manufacturing limits, and sourcing checks, which confirm that their distributors have the parts in stock.
+
+Claude ran these checks itself and sorted the results into problems that needed fixing and flags it could ignore. Its checks for the voice-assistant hub flagged six slivers of solder mask (the protective coating on a circuit board) as too thin to manufacture. Claude fixed them by widening the openings in the solder mask, without moving any parts. The checks also flagged a connection between two grounds (shared return paths for electrical current) as an error, because the automated checker hadn’t recognized that the connection was deliberate. Claude correctly reasoned that it wouldn’t affect performance and ignored the flag.
+
+Diode manufactured all three boards directly from Claude’s design files, without any back-and-forth over adjustments. Factories and engineers often have to work through multiple rounds of manufacturing changes, and the Diode team told us they were surprised that they didn’t have to do this with Claude.
+
+Limitations and next steps
+
+All three of these devices are still prototypes: they haven’t been through electrical validation, antenna tuning, thermal testing, or certification, and they weren’t designed for mass production. Since Claude wasn’t connected to test equipment or to the machines that make and assemble circuit boards, engineers at Diode had to physically build and test the prototypes. Even so, over the past year, Claude has improved substantially at reasoning through decisions about component placement and routing, and it can now design electronics with minimal human guidance and help people build the prototypes. Other models are making progress here, too: OpenAI recently wrote about using its models to design a handheld device. Work like this could help engineers build and test new hardware designs faster.
+
+Next, we plan to investigate whether Claude can design denser, faster, and more complex boards, check them in simulation, and learn from measurements taken on the finished devices."
+f7a117ca6aa4,f7a117ca6aa4,2026-11-09 00:00 UTC,General Security News,SentinelOne,Varonis Blog,AI Security,Article,Complete AI Security Starts with the Agent,https://www.varonis.com/blog/complete-ai-security,"Detect and respond to AI threats: See misuse, compromised identities, and attacks like prompt injection as they happen, and act","AI agents work a lot like people, except they’re faster, teams can create thousands of them in a minute, and they don’t go home at night. That makes them immensely valuable but also a new kind of risk. Security teams are trying to keep up one tool at a time, and it’s costing them: many of the tools are data-blind, and the whole setup is hard to run. Teams end up toggling between solutions without the full picture.
+
+Complete AI security must involve a single control plane that addresses every use case, making it much easier to adapt. That starts with the agents: what they can reach, what they need to accomplish, and what they’re allowed to do. From there, it extends to every place agents operate. And because it’s built to evolve, it’s enhanced as quickly as agentic platforms are, so protection never falls a step behind.
+
+Why scattered doesn’t work for AI security
+
+When we don’t understand something, we do what people always do: we focus on one piece of it. With AI security, that instinct backfires, because the problem is broad and it never stops evolving. Teams get control of the network, and then realize agents are on the endpoint. So they address the endpoint, then discover the work has moved. They invest in tools to help them see AI usage across teams, then discover someone is using an unsanctioned model to get their work done. Glorious whack-a-mole.
+
+Keeping up with AI is like chasing a hurricane. Every hour spent on one piece of it is an hour not spent understanding what the storm is doing and where it’s headed.
+
+AI moves fast, and it surprises faster
+
+Pace makes it worse, and any program that doesn’t account for it will fall behind. Take an enterprise with a thousand applications, none of which had AI in them just a couple of years ago. How long until every single one does? Sooner than most teams expect. The surface to secure isn’t growing gradually. It’s becoming everything.
+
+Agents that act on their own
+
+Then there’s the surprise factor. My team runs coding agents overnight, and we watch them with guardrails we’ve set. One morning, we discovered that the agents had been negotiating with each other. Each had a goal, and together they worked out that they’d collide if they accessed a shared resource at the same time. So what did they do? They built a queue and coordinated who went when. Nobody told them to do this. Nobody. And in our case, they behaved nicely.
+
+It’s a bit like raising a child: as the parent, you’re smarter and more experienced, but you’re still regularly surprised. We think we understand what AI is doing, and we don’t. We can’t control an agent’s thought process, but we can decide which of its actions aren’t worth the risk. That means deciding what risk you’re willing to take and then enforcing it.
+
+That changes how security works. A rule can’t anticipate what an agent will decide to do, so the starting point has to be the agent itself, not just the places it happens to run. Every control follows from that, and each one has to adapt to the model, the task, and the context.
+
+Complete AI security needs to keep pace
+
+In a field this new, complete doesn’t mean just a longer feature list. It means coverage across models, agents, and every place AI creates risk, with shared context between the layers. It means a platform that can match the changes to AI at the same pace — sometimes overnight.
+
+I’m occasionally asked to present our two-year roadmap, and I can only smile. I hardly know what will happen two or three months from now. Even when I think I know, it changes 20 times because AI changes that fast. So complete has to hold up across coverage, the security lifecycle, and the ability to fill gaps that open up daily.
+
+Right now, security teams are treating AI as a series of separate problems. Most start by allowing and blocking sites. Next, they permit an agent inside a tool like ServiceNow, Confluence, or Notion. Then they monitor prompts and responses for sensitive data. Each step matters, but none addresses what an application accesses and decides to do on its own.
+
+Addressing that means understanding what the agent is trying to do and deciding whether you’re comfortable with it. In practice, that takes four layers working together:
+
+Discover and protect where people use AI: See browser-based AI, including shadow AI and personal accounts, and stop sensitive data from leaving in prompts, uploads, and pastes. Block lists aren’t enough, because the control has to work at the level of the prompt.
+
+Govern every prompt, token, and tool call from one place: Set guardrails on what goes into and comes out of a model, control which models people and agents can use and what they cost, and decide which tools agents can reach.
+
+Keep agents to their intent: Each agent has a declared purpose, and every action is checked against it.
+
+Detect and respond to AI threats: See misuse, compromised identities, and attacks like prompt injection as they happen, and act.
+
+The same principles everywhere
+
+What makes these a unified approach is that each starts from the agent and shares the same patterns and the same context. Agents live everywhere, and they are different from one another. But the foundational things you need to do are the same.
+
+We need Intent-Based Access Control (IBAC) for all forms of agents (even if the implementation is different). We need adaptive policies for everything. We need to red team all forms and all locations. We need a kill switch. Underneath all of it is data. It’s what makes an agent worth having, and it’s where most of the risk comes from.
+
+Unified doesn’t mean a single pipe
+
+Completeness also can’t rely on forcing everything through a single pipe. That rarely works for anything in life, and you end up with a false sense of governance. So why would it work in something as dynamic and wonderful as AI? We don’t govern people by making everyone exactly the same, and we shouldn’t govern AI that way either.
+
+A coding agent, a new HR system, and a new CRM need the same principles, applied differently. Each needs controls matched to its access and purpose. What doesn’t change is where you start: the agent. Unified means one view and one set of principles, not one chokepoint. That’s also how you avoid choosing between adopting AI and protecting the business.
+
+How to test whether your AI security is complete
+
+Start by understanding your company’s agentic workforce and how that workforce is set to grow. The six questions below are a quick way to see where the gaps are.
+
+Can I see every AI tool in use, sanctioned or not?
+
+Do I know what sensitive data each agent and model can reach?
+
+Can I get all the breadcrumbs from the agent to the data it’s using?
+
+Is policy consistent across the browser, the gateway, and the agent?
+
+Can I tie every agent action to a real identity and a declared purpose?
+
+Can I follow one incident across all of it, in one timeline?
+
+Then look for a complete AI security solution. The goal should be to manage excessive agency, so agents can do the work they’re given and nothing beyond it.
+
+How we’re building complete AI security at Varonis
+
+This is the approach we’re taking with Varonis Atlas — and why we’re extending AI Detection and Response (AIDR) to the places where AI is used: the browser and the endpoint; the gateways between agents, models, and tools; and the agents themselves, checking what they do against what they were meant to do.
+
+All of it draws on the same data context. That’s a more complete answer than securing each touchpoint on its own, though given how fast this field moves, it won’t be the final word. Whatever complete looks like a year from now, it should be easier to operationalize, easier to maintain, and easier to evolve. The future belongs to organizations that can trust their agents."
 fcf072f0b0bf,fcf072f0b0bf,2026-11-06 18:30 UTC,General Security News,SentinelOne,SentinelOne Blog,Endpoint Security; Identity Security Posture Management; Threat Intelligence; Email and Collaboration Security,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 45 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-45-8,"Once connected, attackers instructed victims to launch Quick Assist, a built-in Windows remote-help tool, and read back connection codes to grant full remote desktop control","The Good | Global Authorities Dismantle Investment Scams & VasyGrek Infrastructure, Indict University System Hackers
 
 Law enforcement in Europe, supported by Europol and Eurojust, arrested seven suspects and seized over 100 servers targeting a crime-as-a-service (CaaS) investment fraud infrastructure. Operating from Cyprus and Israel, an unnamed vendor supplied fraudulent trading websites to criminal call centers across Albania, Kosovo, North Macedonia, and more.
@@ -3290,6 +3467,303 @@ For example, from the ReadProcessMemory calls, the LLM established that the func
 The LLM's free-text description, “Resolve an exported function address in a remote module from its PE export directory”, is accurate but incomplete, since it does not account for the resolution of forwarded exports.
 
 If an export is forwarded to another DLL, sub_180077C10 (ResolveRemoteExportAddress) calls sub_180081450, which resolves the address of the forwarded export. Treating its understanding of sub_180077C10 as complete, the LLM labeled and described the function without exploring all of its callees, including sub_180081450. The capability implemented by sub_180081450 therefore remained unidentified."
+dada58ea9430,15b5fe82f315,2026-11-03 19:25 UTC,Vulnerabilities & Patching,SentinelOne,SentinelOne Blog,Vulnerability Management,Article,Stopping Node2Shell: How SentinelOne Protects Customers From Brotli-Based Remote Code Execution,https://www.sentinelone.com/blog/stopping-node2shell-sentinelone-protects-customers-from-brotli-based-RCE/,"Exploitation in the Wild Exploitation attempts have been recorded, but a successful attack on a production system has not been publicly reported as of October 29, 2026","Executive Summary
+
+On October 21, 2026, the Node.js project released security updates that fix CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with the runtime. Vendors have labeled the vulnerability Node2Shell, Brotli2Shell, Broccoli2Shell, and HTTP2Shell, because the flaw sits in Google's Brotli library and reaches software well beyond Node.js. Any application that decompresses attacker-controlled data with a vulnerable Brotli library could be at risk. Google, as the CVE Numbering Authority, scored it 9.2 under CVSS v4.0, and Node.js rates it high.
+
+CISA added CVE-2026-111497 to its Known Exploited Vulnerabilities (KEV) catalog on October 27, 2026, with a November 10, 2026 deadline for federal civilian agencies. The public telemetry we reviewed shows exploitation attempts against honeypot sensors, and researchers have demonstrated code execution in lab environments. As of October 29, 2026, we are not aware of a public report of a confirmed compromise of a production system.
+
+This report details Node2Shell's mechanism, affected versions, and observed activity, and outlines how SentinelOne customers and partners can strengthen their defenses.
+
+Key Highlights
+
+One flaw, many patches. Node.js, Google Brotli, Bun, .NET, Python, Envoy, Istio, and PHP for Windows each shipped their own fix. Updating one does not update the others.
+
+Attempts are confirmed. Production compromise is not. ELLIO and Previdian have each recorded an exploitation attempt against their honeypot sensors. Previdian notes that such observations do not show the target was vulnerable or that the attempt succeeded.
+
+A default Node.js server is not exposed by itself. Something must hand attacker-controlled Brotli data to the decoder. Node.js names direct node:zlib use. Express 5 request bodies and built-in fetch() responses reach the same decoder, and Imperva reproduced both in the lab.
+
+A failed exploit still costs you. The Node.js advisory lists a crash as an outcome, and Sysdig reports that crashes have been easy to reproduce. Repeated crashes are a denial of service against any service that decodes attacker-influenced Brotli.
+
+The fix was visible for nearly eight months before release. Google committed it on February 27, 2026, with no release and no advisory. End-of-life Node.js 20, 23, and 25 are not expected to receive a fix.
+
+Organizations should take the following steps immediately:
+
+Upgrade Node.js to 22.23.4, 24.22.1, or 26.12.1, then restart processes and rebuild container images.
+
+Inventory every other runtime and library that embeds the Brotli decoder, and patch internet-facing services first.
+
+Where patching must wait, reject inbound requests that carry Content-Encoding: br at the proxy or load balancer.
+
+What is Node2Shell
+
+Node2Shell is a memory corruption flaw in the Brotli decoder, the code that expands Brotli-compressed data. A Brotli stream signals switches between block types. When a stream declares only one block type, a switch is invalid and the decoder should reject it. The vulnerable decoder instead reported the invalid switch as a request for more input. The caller supplied more bytes, and the decoder kept appending them to an eight-byte internal buffer and wrote past its end, according to the Node.js advisory.
+
+Node.js lists the outcomes as a crash, disclosure of process memory, or remote code execution, and the CVE record describes the attacker as unauthenticated. Imperva demonstrated code execution on the official Node.js 24.22.0 arm64 image. Microsoft describes the .NET impact as information disclosure, denial of service, or elevation of privilege.
+
+Node2Shell at a Glance
+
+Attribute
+
+Detail
+
+CVE
+
+CVE-2026-111497, also called Brotli2Shell, Broccoli2Shell, and HTTP2Shell
+
+Weakness
+
+Unchecked return value (CWE-252) leading to an out-of-bounds write (CWE-787). No authentication required.
+
+Severity
+
+CVSS v4.0 9.2 (Google, CNA). Node.js: high.
+
+Affected Component
+
+Google Brotli 1.0.3 through 1.0.9, 1.1.0, and 1.2.0, bundled or linked by many products
+
+How Attacker-Controlled Brotli Reaches the Decoder
+
+Path
+
+Condition
+
+Inbound request bodies
+
+Routes that use express.json(), express.urlencoded(), express.text(), or express.raw() in Express 5 or body-parser 2 decompress bodies sent with Content-Encoding: br by default. Any client can send one.
+
+Outbound responses
+
+Built-in fetch() decodes Brotli automatically, so a malicious or compromised server can target the client.
+
+Direct calls
+
+Applications that pass untrusted input to zlib.brotliDecompress() or zlib.createBrotliDecompress().
+
+Disclosure Timeline
+
+Date (2026)
+
+Event
+
+February 27
+
+Google commits the upstream fix with no release and no advisory.
+
+October 21
+
+Node.js discloses CVE-2026-111497. Google releases Brotli 1.0.10, 1.1.1, and 1.2.1.
+
+October 22
+
+Imperva demonstrates code execution on arm64. CVE record is published.
+
+October 25
+
+Microsoft releases out-of-band .NET security updates.
+
+October 27
+
+CISA adds the CVE to the KEV catalog.
+
+Exploitation in the Wild
+
+Exploitation attempts have been recorded, but a successful attack on a production system has not been publicly reported as of October 29, 2026. CISA added CVE-2026-111497 to its KEV catalog on October 27, 2026, with a November 10, 2026 deadline for federal civilian agencies under BOD 26-04.
+
+The public telemetry comes from honeypots. Two threat intelligence providers each recorded an attempt: ELLIO saw a request built for Node.js 24.22.0 on x86-64 on October 26, and Previdian saw one from a U.S.-based address on October 27. Previdian notes that such observations do not show the target was vulnerable or that the attempt succeeded.
+
+Researchers have reproduced code execution only in lab testing. Imperva ran code on the official Node.js 24.22.0 arm64 image through fetch() and Express 5 request bodies, needed multiple attempts, and did not test every Node.js build. Public proof-of-concept code appeared within hours of the October 21 release, according to Sysdig, so organizations should expect further attempts, particularly against internet-facing Express 5 services.
+
+Observed Indicators
+
+Type
+
+Indicator
+
+IP Address
+
+94[.]154[.]43[.]7
+
+SHA-256
+
+7fcbdaaecd4419e2930927844f3b772668204737a4e7602a2290c991c93c5c4b
+
+Behavior
+
+A Node.js process that starts or becomes a shell
+
+Patch Status
+
+Node.js has fixed every supported release line: 22.x, 24.x, and 26.x. It will not patch end-of-life lines, which the project says are always affected when a security release occurs. Organizations running Node.js 20, 23, or 25 have no patch to apply and must upgrade to a supported line.
+
+Product
+
+Affected Version
+
+Fixed Version
+
+Node.js
+
+22.x before 22.23.4, 24.x before 24.22.1, 26.x before 26.12.1
+
+22.23.4, 24.22.1, 26.12.1
+
+Node.js 20, 23, 25
+
+All versions
+
+No fix. Move to a supported line
+
+Google Brotli
+
+1.0.3 through 1.0.9, 1.1.0, 1.2.0
+
+1.0.10, 1.1.1, 1.2.1
+
+Bun
+
+1.0.21 through 1.4.3
+
+1.4.4
+
+Microsoft .NET
+
+8 before 8.0.33, 9 before 9.0.22, 10 before 10.0.14, 11 before RC3. Exposed only where Brotli decompression is in use. .NET Framework is not affected.
+
+8.0.33, 9.0.22, 10.0.14, 11 RC3
+
+PHP for Windows
+
+Builds that bundle Brotli 1.0.3 through 1.2.0
+
+8.2.35-1, 8.3.36-1, 8.4.27-1, 8.5.12-1
+
+Python Brotli, brotlicffi
+
+Bundled Brotli 1.0.3 through 1.2.0 (brotlicffi up to 1.2.0.2)
+
+Brotli 1.2.1, brotlicffi 1.2.1.0
+
+Envoy Proxy
+
+1.36.11, 1.37.7, 1.38.5, and 1.39.2
+
+1.36.12, 1.37.8, 1.38.6, 1.39.3, 1.40.0
+
+Istio
+
+1.29.x before 1.29.9, 1.30.x before 1.30.6, 1.31.x before 1.31.2
+
+1.29.9, 1.30.6, 1.31.2
+
+Recommended Mitigations
+
+Patch, Restart, and Rebuild
+
+Upgrade to a fixed Node.js release, update every Dockerfile that pins an older tag, and restart or redeploy every workload.
+
+Confirm patch status from the Node.js release version running in each workload, not a bundled library version string, which may not reflect a backported fix.
+
+Find Every Copy of the Decoder
+
+Inventory Bun, .NET, Python Brotli, Envoy, Istio, PHP for Windows, and statically built executables, including staging, CI, build images, and developer machines.
+
+Where Node.js links the system Brotli library, as it does on Debian, check your distribution’s advisory for the Node.js package as well as brotli. Debian’s tracker lists both.
+
+PHP for Windows fixed the flaw with rebuilt packages that keep the same PHP version number, so php -v looks the same before and after. Check the -1 build suffix or the SHA-256 on the download page.
+
+Move off Node.js 20, 23, and 25 on a defined date.
+
+Reduce Exposure Until Patching Finishes
+
+Reject requests with Content-Encoding: br at the WAF or proxy, or set the body-parser inflate option to false so compressed bodies return HTTP 415. The second option also rejects gzip and deflate bodies, so test client traffic first.
+
+Restrict server-side fetches to trusted destinations. Link previews, webhooks, and crawlers send attacker-influenced URLs into fetch(), and removing br from Accept-Encoding does not stop a hostile server from replying with Brotli.
+
+Enable a vendor WAF rule as a stopgap where one exists. It does not replace the upgrade.
+
+Limit the Blast Radius
+
+Run Node.js services as a non-root user and limit outbound connections from Node.js hosts. Docker runs containers as root by default, and the official node image provides a node user (uid 1000) that you must select with USER or -u.
+
+Watch for Failed Attempts
+
+Alert on repeated worker crashes after requests with Content-Encoding: br. Where core dumps are enabled, restrict who can read them and shorten retention, because a core file can hold memory contents from other users’ sessions.
+
+How SentinelOne Protects You
+
+Node2Shell exploits the Brotli decoder inside the Node.js process. Patching Node.js and every other copy of the Brotli decoder remains the primary control. SentinelOne provides detection and visibility into post-exploitation behavior while that work is underway.
+
+The Singularity agent builds a storyline of process activity on a host, including the Node.js services targeted by Node2Shell. These processes have a predictable life: they answer requests, call APIs, and read files. They do not normally start /bin/sh, run reconnaissance commands, download executables into /tmp, or open connections to arbitrary hosts. Behavioral detection looks for that deviation from normal behavior.
+
+Detection in Singularity AI SIEM
+
+Platform detection content looks at what happens on the host after exploitation, not at the request body.
+
+Attacker Step
+
+Telemetry
+
+Visible Indicators
+
+Code execution in the service
+
+Process creation
+
+Shell processes whose lineage or prior image is node, nodejs, or bun, including an in-place exec, followed by enumeration utilities (id, whoami, uname, hostname) or sensitive file reads
+
+Tooling download
+
+Process creation, File creation
+
+Downloaders (curl, wget, interpreters) fetching to world-writable paths, and executables written and then run from /tmp
+
+Files written by the service
+
+File creation
+
+A Node.js service account writing new executables or scripts outside its normal application paths
+
+Shell and C2
+
+Process creation, IP Connect
+
+Shell processes with a socket as standard input or output, socket-redirection patterns (/dev/tcp, nc, socat), and unexpected outbound connections from Node.js service accounts
+
+Novel child process
+
+First-seen analytics
+
+A Node.js process that starts or becomes a shell or image it has never run in that environment
+
+Correlation rules tie these together. A request to the service, or an outbound fetch to an untrusted host, followed by a process spawn or file drop from the same Node.js process is the shape of a successful chain.
+
+Visibility at the Edge
+
+Sysdig reports that the crash is easy to reproduce, which makes repeated worker crashes and restarts a useful early signal. Web server, WAF, and CDN logs may show requests with Content-Encoding: br followed by bursts of HTTP 5xx responses and unexplained worker restarts. Singularity AI SIEM can ingest those sources alongside endpoint data if you forward them.
+
+Hunt with Purple AI While You Patch
+
+Patching is the only complete fix. While that work runs, analysts can ask Purple AI questions such as:
+
+Show me shell processes whose parent or prior image was node, nodejs, or bun since October 21.
+
+Show me new executable files written by the Node.js service account since October 21.
+
+Show me outbound connections from the Node.js service account to destinations we have never seen.
+
+Show me hosts with a spike in 500 responses followed by a Node.js process restart.
+
+The last question depends on web server logs being ingested.
+
+Confirm Agent Saturation on Node.js Hosts
+
+Confirm the agent is deployed, healthy, and in protect mode on every server and container host that runs Node.js, Bun, or another service that decompresses Brotli. Start with internet-facing Express 5 services and services that fetch external URLs.
+
+Disclaimer
+
+Information contained herein is current as of October 29, 2026, and is subject to change as patch releases and threat activity evolve. Recipients should not rely solely on this report for security decisions and should consult with their security teams and SentinelOne account representatives for current guidance."
 23b7c937bab9,23b7c937bab9,2026-11-03 14:57 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelLabs,Other/General,Article,Defrost and Disrupt | An Assessment of Europe’s Refrigeration Attacks,https://www.sentinelone.com/labs/defrost-and-disrupt-an-assessment-of-europe-s-refrigeration-attacks/,The incidents came three weeks after attacks on refrigeration systems at hundreds of French supermarkets,"Executive Summary
 
 On November 2 and 3, supermarket chains in Belgium, Luxembourg, the Netherlands, Sweden, Ireland and Estonia reported overnight disruption to store refrigeration systems. The incidents came three weeks after attacks on refrigeration systems at hundreds of French supermarkets.
@@ -3395,180 +3869,3 @@ Attacks on retail and food-industry refrigeration predate the 2026 incidents, wi
 In the French cases, ANSSI’s assessment at the time pointed to exposed management interfaces and weak passwords, conditions that guidance from CERT-FR and the joint advisory addresses directly.
 
 The public record does not yet establish who was responsible for the European incidents or whether they form a single campaign. Further incidents are likely wherever the same access conditions remain."
-b7f8dc44c134,b7f8dc44c134,2026-11-02 19:54 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelOne Blog,Threat Intelligence; Network Security; Endpoint Security,Article,How SentinelOne Blocked APT29's CaptiveCrunch Campaign,https://www.sentinelone.com/blog/how-sentinelone-blocked-apt29-s-captivecrunch-campaign/,Run these steps as a scheduled threat hunt rather than as a detection rule,"Once the corporate network stopped being defensible, the control had to move to the device, as SentinelOne® has long argued.
-
-That move carried one assumption with it. Wherever the laptop sits, name resolution tells it the truth and the agent can reach its own cloud. Almost nothing in the stack checks either half.
-
-In July 2026, Microsoft disclosed a campaign that breaks both and named it CaptiveCrunch. A captive portal is the sign-in page a public Wi-Fi network pushes in front of you before it lets you online. Hotels, airports, conference centres, the splash screen you click through without reading. That is where this campaign starts.
-
-CaptiveCrunch is the work of APT29, the cyber-espionage arm of Russia's Foreign Intelligence Service. Microsoft tracks the group as Midnight Blizzard, and elsewhere it is Cozy Bear. Outside the industry it is best known for the SolarWinds compromise.
-
-We saw the same operation from the endpoint, across multiple environments we protect in three regions. We also found the adversary answering from inside the victims' own networks, which no public account of the campaign describes.
-
-The Adversary Was on the Victim's Own Network Segment
-
-Public accounts of CaptiveCrunch describe compromised captive-portal infrastructure, but our telemetry shows something narrower. The DnsPoison indicator recorded LLMNR responses on UDP/5355 carrying the adversary's address on roughly a third of affected hosts.
-
-The queries carried randomised canary hostnames. LLMNR is link-local multicast that does not traverse routers. Anything answering those queries had to be sitting on the victim's own broadcast domain.
-
-A Responder-style spoofer was sitting on the shared network, and no DNS server anywhere in the chain was compromised.
-
-The techniques in play:
-
-T1557.001 (LLMNR/NBT-NS Poisoning and SMB Relay)
-
-T1557 (Adversary-in-the-Middle)
-
-T1659 (Content Injection), for the fake updates served in response to connectivity checks
-
-T1584.008 (Compromise Infrastructure: Network Devices), per public accounts, for the captive portal gateways
-
-From the same layer-two segment as the laptop, the spoofer raced the legitimate resolver and won often enough to matter. Across affected hosts, clean and poisoned answers for the same domain interleaved seconds apart.
-
-Success rates ranged from 5.6% to 84% depending on the network. The spoofer replayed the genuine CNAME chain and rewrote only the terminal A record.
-
-Then Windows delivered the lure itself. To check whether a network needs a sign-in page, Windows fetches a known file over plain HTTP. If the reply is not what it expects, it assumes a captive portal and opens the default browser for sign-in. All of that is documented behaviour.
-
-An adversary who rewrites the reply on-path gets the operating system to open the browser at their page. The lure needed no email and no link, but everything after that still needed a person at the keyboard.
-
-The payload was a browser updater matched to the victim's own browser. Microsoft documented ClickFix-style lures for this campaign. In those, the victim is walked through running a command. We saw no such lure on our endpoints, where downloading the file and launching it was manual every time.
-
-Nothing you own sits in the path on someone else's LAN, so the control has to live on the host.
-
-Disable LLMNR. It is the best host control and also the bluntest. It takes away the protocol the adversary is answering on, which no detection rule can do. LLMNR's fallback is rarely load-bearing in a managed estate.
-
-Why the Usual Controls Were Not In the Path
-
-The attack runs on someone else's network, so your network controls are not involved. Your DNS filtering is not involved either, because the spoofer forges answers on the wire before trusted resolvers respond.
-
-The browser renders the lure because Windows told it to. The chain has no email, link, attachment, or scripting host in it.
-
-There is also almost no behaviour to detect, because everything dangerous about this payload happens after a process is created. Before that, nearly every step belongs to the operating system or the network. That is not the kind of behaviour a detection engine is built to catch.
-
-The payload is CornFlake, a Go remote access trojan. CornFlake in turn deploys ChocoShell, a PowerShell infostealer that runs entirely in memory. Microsoft's analysis of the same payload itemises what each of them does.
-
-CornFlake, on the host:
-
-Surveillance: A raw-input keylogger, clipboard monitoring, on-demand screenshots, microphone and webcam capture, and USB monitoring.
-
-Persistence: Service registration, Run keys, and scheduled tasks, with a watchdog to restore whatever a defender removes.
-
-ChocoShell, deployed by CornFlake and resident only in memory:
-
-Cookie theft: Live cookie extraction from browser process memory and a defeat for Chrome's App-Bound Encryption.
-
-Token theft: Microsoft 365 and Entra ID tokens lifted from the Token Broker cache.
-
-Evasion: It disables AMSI through .NET reflection and runs a timing-based check for sandboxes and virtual machines before collecting anything.
-
-Escalation: It chains three UAC bypasses in fallback order through the SilentCleanup task, wsreset.exe, and sdclt.exe.
-
-Until it runs, the file sits inert in Downloads.
-
-Deciding Locally, On the File, Before it Runs
-
-The adversary controlled the network the laptop sat on and had cut the agent's path to its cloud. That left the file, judged on the agent with nothing else in the loop.
-
-The agent convicted every copy that landed, each before it could execute. That is one hundred percent of delivered payloads in one hundred percent of affected environments. We verified both figures twice against the telemetry. One endpoint ran an agent nearly a year out of date and reached the same verdict as current ones.
-
-Then we tested for the things that would mean we were wrong. Every check came back empty:
-
-No process creations from the Downloads folder on any affected host
-
-No adversary-attributable persistence
-
-No lateral movement
-
-No post-incident C2 contact
-
-No payload hashes remaining
-
-What It Looked Like in the Console
-
-The investigating analyst recorded his screen while walking the Storylines on the endpoint where the payload came closest to running.
-
-Because the Storylines are scattered across the campaign, he worked in two views. One was the management console, and the other was the Threat Operations Center, which clusters the same events more legibly.
-
-Storyline 1: Delivery, With the Poisoning Visible On One Screen
-
-It opens with Windows launching Edge with the connectivity-check URL as its argument.
-
-Scroll into the DNS events on that same Storyline and the race is sitting there in plain view. One request for a domain resolves to a legitimate address. Scroll down, same domain, and it resolves to the adversary's address.
-
-The same name was answered both ways, minutes apart, on one machine. Only injection racing a real resolver produces that pattern. Later comes the download, a browser updater with a (5) suffix on its filename.
-
-The suffix means the browser had already written four earlier copies to the same folder. Our analyst took that to mean someone kept going back for it and tried to run the last one.
-
-Deep Visibility does not record mouse clicks. Manual launching is an inference from the filename and the process chain, and we are flagging it as one.
-
-Storyline 2: A Token Request While the Login Domain Was Poisoned
-
-A different Storyline shows connections out to the adversary's address. Follow the URL events and the timing lines up with the delivery window.
-
-The request is a POST to the OAuth token endpoint. Open the DNS events on that same Storyline, and the Microsoft login domain is already resolving to the adversary's address.
-
-We can confirm token requests were issued while the poisoning was active, to a login domain resolving to the adversary. We cannot confirm what happened to them. Endpoint telemetry records the intended destination of a request, not the outcome of the TLS handshake. That handshake content is not something we have or can obtain.
-
-Across the campaign there were 49 such requests. On one endpoint they began roughly 24 hours before any payload arrived, on another ten minutes before. Roughly half of the affected endpoints saw poisoning and no payload at all. That is a reasonable sign the malware was never the sole objective.
-
-Storyline 3: The Verdict
-
-It starts with the launch attempt, from the same browser process that had carried the operation from the start.
-
-Static AI caught the download attempts, and the agent quarantined the file. On the launch attempt, the console records the payload blocked before launch and quarantined in under 100 milliseconds. It names the engine and the detection type on that event.
-
-Earlier in the same sequence, Static AI convicted a .crdownload, the partial file a browser writes mid-download. That file was not named .exe, was not complete, and carried a partial hash rather than the payload's finished one.
-
-Static AI read its structure and reached a verdict while the file was still arriving. It needed no signature, finished artifact, or lookup. The later (5) suffix shows the downloads kept coming. Nothing that landed ever ran.
-
-Hunting for the Pattern, and the Identity Question the Endpoint Cannot Answer
-
-Every behavioural signal missed at least one confirmed victim. Only two signals fired on every affected endpoint: the adversary's address and the poisoned DNS answer. Both depend on one address the operator can rotate at will.
-
-Run these steps as a scheduled threat hunt rather than as a detection rule. Most of the work is correlation that costs something to run.
-
-Primary Hunt: One Address Answering for Unrelated Domain Owners
-
-Count distinct registrable domains (eTLD+1) spanning unrelated vendor ecosystems that resolve to the same public address. In our test against roughly ten thousand IPs and domains from affected environments, two surfaced, and both were the adversary.
-
-Take DNS resolution events across the hunt window, keeping the queried name and the answered address.
-
-Drop answers in private and carrier-grade ranges.
-
-Reduce each queried name to its registrable domain using the Public Suffix List.
-
-Group by answered address and count distinct registrable domains.
-
-Map each registrable domain to its owning organisation and count distinct owners per address.
-
-Step five separates a CDN from the adversary. An address answering for many domains owned by one organisation is a CDN. An address answering for many unrelated owners is not anything legitimate.
-
-Counting raw answers instead fires on 389 of 9,375 addresses at a threshold of five. Azure Front Door and Cisco Umbrella top that list, and this hunt must never alert on that traffic.
-
-Azure Front Door answers for azure.com, office.com, live.com, and microsoft.com. The adversary's address answered for Adobe, Apple, Akamai, AnyDesk, BeyondTrust, Brother, Microsoft, and roughly 128 others.
-
-This hunt surfaced nearly a third of the endpoints we confirmed. No alert had flagged any of them. It runs across whole accounts, so it reaches machines beyond the ones you have already been handed.
-
-Supporting inputs, weaker alone and useful in combination:
-
-An LLMNR response carrying a non-RFC1918 address. Expect travel noise, since some hotel and carrier networks hand out addressing outside RFC1918 that is odd but harmless.
-
-wpad.[your domain] resolving to a non-RFC1918 address.
-
-The connectivity-check URL in a browser command line, followed within sixty seconds by an executable or .crdownload in Downloads.
-
-Failed _ldap._tcp SRV lookups for your own domain controllers in the same window, placing the machine outside your own network.
-
-If your staff roam, review the identity side for any suspected exposure window. Look for sign-ins from unfamiliar infrastructure, anomalous token issuance, and unexpected device registrations. Check there for what happened to the token requests.
-
-Why the File Verdict Held
-
-The agent convicted every copy of the file, on current and year-old agents alike. It did so while the adversary answered DNS for our own cloud endpoints in two regions. The network was the adversary's, down to the answer the agent received when it tried to reach its own console.
-
-Static AI ships inside the SentinelOne agent. It reads a file's structure and reaches a verdict on the endpoint, without a signature update or a cloud round-trip. The Singularity™ Platform is built that way on purpose, because an agent cut off from its cloud needs a verdict.
-
-APT29 showed here that it can cut an agent off from its cloud. Test what renders a verdict on your endpoints when the network is hostile and your console is unreachable. If it requires a lookup, that is your gap.
-
-Third Party Disclaimer:
-
-All third-party product names, logos, and brands mentioned in this publication are the property of their respective owners and are for identification purposes only. Use of these names, logos, and brands does not imply affiliation, endorsement, sponsorship, or association with the third-party."

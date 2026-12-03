@@ -140,7 +140,7 @@ Browse the CyberAgents Exchange
 Complete cloud lifecycle visibility with Tenable One
 
 Learn about Tenable’s CNAPP solution"
-3148b2f79556,3148b2f79556,2026-11-24 18:11 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,[R1] Tenable Enclave Security 1.10.0 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-42,"org/x/crypto, klauspost/compress, Traefik, jackson-core, jackson-databind) were found to contain vulnerabilities, and updated versions have been made available by the providers","[R1] Tenable Enclave Security 1.10.0 Fixes Multiple Vulnerabilities Aaron Roy Tue, 11/24/2026 - 13:11
+3148b2f79556,3148b2f79556,2026-11-24 18:11 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,[R2] Tenable Enclave Security 1.10.0 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-42,"org/x/crypto, klauspost/compress, Traefik, jackson-core, jackson-databind) were found to contain vulnerabilities, and updated versions have been made available by the providers","[R1] Tenable Enclave Security 1.10.0 Fixes Multiple Vulnerabilities Aaron Roy Tue, 11/24/2026 - 13:11
 
 Tenable Enclave Security leverages third-party software to help provide underlying functionality. Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, Apache HTTP Server, libssh2, Go, golang.org/x/crypto, klauspost/compress, Traefik, jackson-core, jackson-databind) were found to contain vulnerabilities, and updated versions have been made available by the providers.
 
@@ -2147,7 +2147,7 @@ Low
 3.8 / 3.4
 
 CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C"
-7fcde6672483,0cac61888f2f,2026-11-23 14:06 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,"[R1] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.7.1, 1.8.2, 1.9.2",https://www.tenable.com/security/tns-2026-41,"Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, Apache HTTP Server, libssh2) were found to contain vulnerabilities, and updated versions have been made...","[R1] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.7.1, 1.8.2, 1.9.2 Arnie Cabral Mon, 11/23/2026 - 09:06
+7fcde6672483,0cac61888f2f,2026-11-23 14:06 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,"[R2] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.7.1, 1.8.2, 1.9.2",https://www.tenable.com/security/tns-2026-41,"Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, Apache HTTP Server, libssh2) were found to contain vulnerabilities, and updated versions have been made...","[R1] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.7.1, 1.8.2, 1.9.2 Arnie Cabral Mon, 11/23/2026 - 09:06
 
 Tenable Enclave Security leverages third-party software to help provide underlying functionality. Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, Apache HTTP Server, libssh2) were found to contain vulnerabilities, and updated versions have been made available by the providers.
 

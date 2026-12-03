@@ -1,9 +1,42 @@
 {
   "vendor": "Accenture",
-  "generated": "2026-12-03 01:23 PHT",
-  "timestamp": "2026-12-02T17:29:12.310101+00:00",
-  "article_count": 16,
+  "generated": "2026-12-03 09:36 PHT",
+  "timestamp": "2026-12-03T01:39:12.818726+00:00",
+  "article_count": 17,
   "articles": [
+    {
+      "id": "a1d1525e195c",
+      "story": "a1d1525e195c",
+      "podcast": false,
+      "date": "2026-12-02T18:52:39+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5",
+      "context": "",
+      "modules": [
+        "Endpoint Security",
+        "Threat Intelligence"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "9855aa0e0555",
+      "story": "9855aa0e0555",
+      "podcast": false,
+      "date": "2026-12-02T17:02:06+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture Data Breach? Attorneys Investigate Hackers' Claims",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NM3J5dldTSFUydjQwQ08xMkxtbWZGTDhGcFdqeEN6QzBjOWNMSURpRGdSZUFpNnlSbW4yMGgxbHlKMC00UUpGbFYzcm5OdUw2YnhQV3l0NDdsYlZSbzFkMXBuOEx6eXJHRlVJUmd5WElQUVJ1RkZpaVpnaGM?oc=5",
+      "context": "",
+      "modules": [
+        "Data Security Posture Management"
+      ],
+      "full_text": ""
+    },
     {
       "id": "7174ccaa8d39",
       "story": "307b108618b3",
@@ -14,6 +47,38 @@
       "source": "Google News: Accenture",
       "title": "Accenture investigates INC Ransom's claim that it stole more than 35 GB of data",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFJ1aldEZXlXV3V1cEt3QWVXM29FRHlTNlpSM3RsNVpXWElBV0trU21KWG5HTGt4Y3dPVS0yUEVoWmdlR3dVZFpoSWJRbkIyck5adDR3QUoxdDhMUjljc0w2bjhsUnkwS2dsazlVaWUzclZVcWxWcEZQdEdDYVg0S2ljZURJbEU3N011YWp5MFhVaTBfWjluRzlueGdjMFB6RWVybEJySm1ESmlEa1FiZDBVNkY?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "307b108618b3",
+      "story": "307b108618b3",
+      "podcast": false,
+      "date": "2026-12-02T07:29:26+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "Accenture Investigates INC Ransom Data Theft Claim",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BTUxnVlJUZ1oxb05nM2NNeDQ0S3ZtV3dUTGFWbnFMR0VMQlYySmhfa0lyRnBtaWM0bVh2VTE2blhFYmhITWt0RDRPbnZ1cHpiNy15RE1RdkpkS2NYQ3oxdUtFRWxPanZ0SVg2N2pnTU1iNFFhMWdndmVMVXQ?oc=5",
+      "context": "",
+      "modules": [
+        "Data Security Posture Management"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "da463975307a",
+      "story": "da463975307a",
+      "podcast": false,
+      "date": "2026-12-01T14:26:34+00:00",
+      "category": "Business & Industry News",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
+      "title": "iC Consult Appoints Carlo Gebhardt as CEO, Names New Board Leaders",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGZCYjZ6aHZ3VnZibzh1NWFvQzk5NGx5aklwYzY4MzgwYUZxdTVMM1Awb3g2azZGbzRjYktUcU92TS1aR3NQaVJSdjIxYVdiTERpMHFkcVJJV3hack95cXVycVVWOUxaSVBKU0JMRDNwSi1PRGFHT3JEMkxaRHp5dlpZYUg5Y2VHWWd5bWQ2M0NLS2pqaXBhWHZiOFBfLTlVR2pIQWtkQQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -53,22 +118,6 @@
       "full_text": ""
     },
     {
-      "id": "4e59c3b3aa27",
-      "story": "4e59c3b3aa27",
-      "podcast": false,
-      "date": "2026-11-27T15:05:13+00:00",
-      "category": "Attacks, Breaches & Threat Intel",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Hackers Attacked Air Force\u2019s Cloud System, Report Says",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1VvRzQ4cW82T3dZMU0wV2RxZXh1WS05Q3dMTzA0N01jdmdsT1BjX3RGWFB3TlJKdW9XMVFTbHM5azNoNDhiZEduejhWUEpDZUxVNFMtUUJ5RUM0cmRqMTA2Z2UyMG9fVmRSWG0xRzkyT04wb3ZJMEtIbEY2Mmt1M0RHRWdUQ3o5UnZac0hTY0x0MUNhVUhQWXFRZC1oaFE?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "af42f1a9d94c",
       "story": "8479958c6f98",
       "podcast": false,
@@ -98,22 +147,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "6bc6abdef8ea",
-      "story": "6bc6abdef8ea",
-      "podcast": false,
-      "date": "2026-11-25T18:11:21+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "Accenture (ACN) Gets A Fresh Industry Nod In Cyber Risk And Compliance",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0R0ZHotTVVhOGZESFlhVm1IVThhUXJJYks1TFF3ZmhUc2U2cWlLdzJEVlJWSmRIRUJERGY4M3l2Vm8zNzRfajU4UHBGUFJwVl9vUjg0cGhzUEEzRENiWGVHV3hzNjQ3bmF4SzN1WGdhVlMyNFpvdnF0WGRpeVEwc2J2SFcwcXBxSV8xaUhqVTRwX2dTNzFLdk5PdGJtN1JJSFNtTHFjQ01WMkd6WGlYMU9ZYmJBYlROTTFQU3N6ZEEtM2vSAcgBQVVfeXFMTXdpRm50OWd3OFpLejZURkJIM3c5d3dlazlzQlc3Z2pPR1lpc19oUEREaDFiQm1sUGZMbVJEMjd0UGtKcXVOZlQ3T0ROTHZ4TkUzTm55b1hkWlI0cWNOYUZYXzRQbllRODJrX19HRmljUjZhcElyTEdqRlY3bEZDOFVZNEF2LWg0Tm1zMDNHSDNtcWFjYV9iTzNYeFpXNC1GcFc4Wlp3bS04eF9lV09EZFBwWmc4QVpJNGJheUVIU3lUeTlmT0RKeG0?oc=5",
-      "context": "",
-      "modules": [
-        "Compliance Management"
       ],
       "full_text": ""
     },
@@ -159,22 +192,6 @@
       "source": "Google News: Accenture",
       "title": "Accenture secures $10M IRS CADE2 Data & Platform Engineering (DPE) Database Support task",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVk2bUtIXzJrQVNLc3h5MkNuWURrOEZ6S2p4a0VNUnNXUllIemQ1cEQzNHhqR29FTWpTU3VCRy1HVDZJei1zMEFRN1JvSkVYTmxpaUNQelZ4WHh4bDl6cjlGUVV0U1dYWTNwOUtCRktGZmlxV0tzYzBFcW1RVUhxVWs3ZFJpdU41bGlPeS1YREFJY2laanZJUHNkQ1hkTExCTG1QcWpsSnNhSXRx?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "4e32ab1f8706",
-      "story": "4e32ab1f8706",
-      "podcast": false,
-      "date": "2026-11-18T15:04:48+00:00",
-      "category": "General Security News",
-      "vendor": "Accenture",
-      "source": "Google News: Accenture",
-      "title": "AI has changed the first hour of a crisis. Has your playbook kept up?",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQl96UndtVkQ0SjRyYUJ4cWVZM0xiWkxrdmlqcUJKMGdqOGpiTTZtdldjQWViWEVnaHkydDVtaXJoUlJJdnBnOFVQOWRHTzU5ZUdxZi1meGJJSi1LWUtfVGVsQ0c4UWxuZFhiWEFYS2FnVXZ3TVBraFVaNjBkaGVzc1lKUkJGRHJ4ajhQZUpPSkZLdnMxZ1FCdWdNbEVVTGJX?oc=5",
       "context": "",
       "modules": [
         "N/A"

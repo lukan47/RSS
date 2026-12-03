@@ -1,4 +1,538 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+3c0c9b80708f,3c0c9b80708f,2026-12-02 20:26 UTC,Product & Roadmap,Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; Vulnerability Management; AI Security; Endpoint Security,Article,Aurora® Adaptive Threat Protection is Now Generally Available,https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/,"Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability...","Built to meet the moment, with AI-powered intent detection that is designed to disrupt attacks mid-flight and reverse them
+
+Ask a security practitioner how the work feels right now. You won’t hear fear. You’ll hear that they’re overwhelmed. Alerts are arriving faster than anyone can read them, new exploits are being published every day, and patching is getting even harder because the velocity at which vulnerabilities are discovered is accelerating. So too is the rate of innovation in the threat landscape. Simply put, exploits land before the patches ship. On top of all that, the budget to do something about it hasn’t moved.
+
+That overwhelming feeling that security practitioners are experiencing isn’t imagined, and the data bears it out.
+
+Today we’re introducing Aurora® Adaptive Threat Protection to help practitioners face the growing threats in the AI-powered landscape. It’s a new endpoint security solution designed to identify malicious intent from how activity unfolds on the endpoint, disrupt attacks mid-flight, and reverse the attack chain. Before getting into how it works, though, let’s dig into the landscape challenges that we built it to solve.
+
+Ransomware is Still Pervasive
+
+In the Arctic Wolf 2026 Threat Report, ransomware accounted for 44% of Arctic Wolf® Incident Response (IR) cases, the fourth consecutive report where it has topped the list. That tracks with what the rest of the industry is seeing, where 48% of all breaches now involve ransomware and public disclosures rose 24.9% year over year.Credential theft feeds all of it, with 1.7 billion credentials harvested from 7.4 million infected devices.
+
+Response Capacity Isn’t Keeping Pace
+
+October gave us a clear look at the strain, where incident response case referrals from our insurance partners rose 78% against an average month. The mix also shifted toward the more damaging end, with network intrusions up 96% while business email compromise (BEC) rose by just 9%. Threat actors are going after more than direct payouts and data exfiltration, and ransomware activity is on the rise again.
+
+While the pace and severity of threats are increasing, the resources to meet that demand haven’t. According to the World Economic Forum’s Centre for Cybersecurity, security budget growth has slowed by 75% since 2022 and the talent gap hasn’t gotten any smaller, meaning that teams are covering more ground with the same people.
+
+Exploitation Has Gone Autonomous
+
+November brought the development defenders have been bracing for. Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability discovery and exploitation with no human in the loop. Consistent with the other data points, the same report noted that disclosures and exploits nearly doubled between January and August 2026. Zero-day exploits climbed from an average of eight per month in 2025 to 11 per month in 2026, before spiking to 22 in August.
+
+What’s changing in the threat landscape? Machine speed. Researchers built working exploits for two PaperCut zero-days within a day of disclosure, and one attacker expanded an initial foothold to domain administrator within minutes. The FBI reported that intrusions using one autonomous framework reached privileged access in under three hours from first targeting.
+
+Attackers are trading stealth for velocity, so these attacks are catchable by a defense that moves at the same speed and identifies signals earlier in the attack chain.
+
+Ransomware Brings it Back to the Endpoint
+
+We have heard from many security professionals that the endpoint problem is solved and that their best-of-breed solution has them covered. The data suggests otherwise. Ransomware executes on the endpoint, and when encryption happens that means security didn’t meet the moment.
+
+That’s rarely one product failing on its own. More often it’s a security operations problem. An asset was never covered. A policy was never tuned. A signal fired at 2 a.m. and nobody was watching. A security tool was blinded before the payload ran. Simply put, having best-of-breed solutions doesn’t mean secure by default.
+
+There’s also a real detection gap, and it’s specific. Endpoint detection and response (EDR) is good at catching what’s obviously bad. The harder problem is the deliberately ambiguous gray zone, where attackers use valid credentials, native admin tools, and single-use payloads that don’t look wrong until it’s too late.
+
+“Attackers no longer need malware to cause damage. They can use legitimate tools, trusted credentials, and AI-driven automation to hide in plain sight, all at machine speed. That’s why endpoint security needs to evolve. Endpoint detection and response does rich detection well, but that work needs to happen earlier. Aurora Adaptive Threat Protection shifts the mindset from detection and response to a pre-emptive approach, identifying malicious intent and disrupting threats earlier in the attack chain.”
+
+-Dan Schiappa, President of Technology and Services, Arctic Wolf
+
+At Arctic Wolf, we’re experts in security operations and in working with customers to operationalize their security program. But we also recognize that, to meet the machine-speed moment, we needed to provide another layer of defense to stave off the growing wave of AI-powered threats.
+
+Introducing Aurora Adaptive Threat Protection
+
+Aurora Adaptive Threat Protection is a new endpoint security solution that unlocks intent-based detection to provide a new layer of defense designed to meet the moment and mitigate the risks of modern AI-powered attacks.
+
+At the heart of it is the Aurora Intent Engine, which is designed to predict how endpoint activity should unfold so malicious intent surfaces when activity diverges from the path it should have taken. Underneath that sits a causal graph, continuously mapping process, file, registry, and API call activity, as well as how those relate over time.
+
+Here is what makes the technology tick. An indicator of compromise tells you something already happened, so the Aurora Intent Engine looks for Indicators of Intent instead. Each one is a proprietary tactic, technique, or procedure (TTP) that we define and maintain. When the engine sees a behavior worth noting, it tags that behavior and places it in the graph, which builds causally ordered chains of TTPs. Those chains read like sentences, and a small language model reads them to judge where the story is heading.
+
+The design matters because it judges the accumulated sequence instead of the newest event. It’s designed to evaluate the story as it forms, so there are multiple points to identify malicious intent. And when the story turns malicious, Aurora Adaptive Threat Protection disrupts the attack mid-flight.
+
+Smart Rollback then undoes it. The proprietary journaling is designed to reverse the attack chain to the state before persistence was established, restore complete file metadata, and disable persistence across the system. Your team can restore a device instead of rebuilding it.
+
+And finally, the Attack Map is designed to lay out what happened before and after the alert, so analysts can see the shape of an attack without reconstructing it by hand or spending hours on a forensic deep dive just to find the root cause.
+
+Aurora Adaptive Threat Protection Enhances What You Already Own
+
+Aurora Adaptive Threat Protection is designed to deploy alongside your existing endpoint protection platform (EPP) and EDR tools, whether that’s a third-party platform or Aurora Endpoint Security. There’s nothing to rip out and no migration to schedule. It is designed to run with minimal impact on endpoint performance, memory, and CPU use.
+
+Beta participants told us this is exactly what they were after. Of those who answered our survey, 86% joined because they wanted stronger protection against emerging or unknown threats, and emerging or previously unknown malware was the concern they named most often.
+
+A New Element of Defense in Depth
+
+Catching attacks earlier on the endpoint addresses part of the problem, but the gaps around it need attention, too. Aurora Attack Surface Management finds the assets that have no coverage, Aurora Vulnerability Management prioritizes what to fix first, and Aurora Managed Detection and Response (MDR) puts eyes on the environment 24×7. Aurora Adaptive Threat Protection adds a preemptive layer where attacks land.
+
+All of it runs on the Aurora Superintelligence Platform, which processes more than one trillion security events every day for more than 11,000 customers.
+
+Available today
+
+Aurora Adaptive Threat Protection is generally available now, and it’s designed to meet the moment. Check out what Aurora Adaptive Threat Protection can do here and reach out to your Arctic Wolf representative to request a demo."
+89c8e03565bc,89c8e03565bc,2026-12-02 19:17 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Threat Intelligence,Article,Agentic Intrusions in the Wild: Familiar Tactics at an Unprecedented Speed,https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/,"From October 2026 to present, Arctic Wolf tracked threat actors using these frameworks to probe and exploit internet-facing applications, move laterally in compromised...","Summary
+
+Agentic penetration testing frameworks are changing the economics and tempo of offensive cyber operations. From October 2026 to present, Arctic Wolf tracked threat actors using these frameworks to probe and exploit internet-facing applications, move laterally in compromised environments, and access sensitive data.
+
+The initial access methods and subsequent techniques we observed were not new; what stood out was the speed at which the intrusions progressed from one step to the next, and how quickly they adapted. Across confirmed intrusion activity observed by Arctic Wolf, newly discovered hosts, services, paths, and credentials were rapidly incorporated into subsequent commands and purpose-built scripts. This allowed threat actors to sustain momentum as they encountered new opportunities or resistance within each environment.
+
+The result was not necessarily a fundamentally new form of intrusion, but a faster and more adaptive attack cycle shaped by each successive result. This blog examines how that cycle unfolded across several real-world intrusions, how agentic frameworks sustained progress when they encountered new opportunities or resistance, and what this newly compressed timeline means for defenders.
+
+Key Findings
+
+From October to November 2026, Arctic Wolf observed activity involving thousands of IP addresses associated with agentic penetration testing infrastructure.
+
+Across 54.6 million network observations, activity was concentrated in bursts that frequently expanded to another host or service within minutes.
+
+In confirmed intrusions, threat actors rapidly incorporated discovered hosts, paths, services, and credentials into subsequent actions, often revising scripts after unsuccessful attempts.
+
+The underlying tradecraft remained recognizable, but the intervals between discovery, credential use, service probing, and data access were frequently measured in seconds.
+
+Threat actors targeted organizations broadly, but successful initial access was limited to a small subset of the observed activity.
+
+Despite the increased speed and scale of AI-enabled activity, Arctic Wolf detections surfaced underlying malicious behaviors, including web shells, malicious web-server commands, and malicious outbound communications. These behaviors were surfaced in an LLM-agnostic manner.
+
+Background
+
+Agentic penetration testing frameworks integrate AI models directly with penetration-testing tooling, allowing a controlling system to issue actions, interpret results, and determine what to try next. Frameworks such as ARTEX, PentAGI, CyberStrikeAI, CAIRN, and Redamon are among those Arctic Wolf observed in connection with malicious activity. These frameworks’ abilities to package conventional techniques into iterative workflows that can be applied across more targets with less manual effort is significant beyond the introduction of new exploits.
+
+ARTEX was released as an open-source, model-agnostic penetration-testing framework in July 2026. Although its original repository was removed after malicious use was reported, forks and related frameworks soon became widely available online. Threat actors can connect these systems to commercial model APIs or self-hosted open-weight models, making the specific model behind an intrusion difficult to identify purely from victim-side telemetry. That model may also change without materially changing the commands, web requests, processes, or cloud API activity visible to defenders.
+
+A Broad but Uneven Activity Landscape
+
+From October 23 through November 24, Arctic Wolf recorded more than 54.6 million observations involving systems that were identified as hosting agentic pen testing software within the same period. Confirmed intrusions occurred within a much broader landscape of network activity involving infrastructure associated with agentic penetration testing frameworks.
+
+Activity was widespread but unevenly distributed. Using a five-minute inactivity threshold, the most active 1% of infrastructure-level bursts accounted for between 75% and 98% of logical events across the analyzed telemetry. Much of the activity occurred in sustained bursts rather than as low-volume background traffic distributed evenly across the observation period.
+
+Figure 1: A small number of IP addresses were responsible for a significant portion of the traffic observed from agentic penetration testing frameworks.
+
+Individual framework hosts also generated activity across large portions of the observed customer population within minutes. For example, an IP address confirmed to host PentAGI generated observations across hundreds of targeted organizations within fifteen minutes or less.
+
+Arctic Wolf identified approximately 1.28 million episodes where multiple observations involving the same framework IP and organization were separated by no more than five minutes of inactivity. Roughly 28% expanded to an additional destination host, while 16% expanded to another destination port. Among episodes that expanded, the median time to another host consistently ranged from approximately 63 to 80 seconds. The median time to another destination port ranged from 115 to 159 seconds.
+
+It’s important to note that most of this traffic did not result in successful exploitation. Instead, the network evidence shows that threat actors directed concentrated bursts across a broad set of target organizations and, within a smaller subset of exposed environments, moved rapidly from broad reconnaissance toward specific hosts and services.
+
+From Initial Access to Environment Discovery
+
+Internet-facing applications were a recurring point of contact. Targets included IIS and PHP-based applications supporting business or administrative workflows, often with file-upload or data-processing functionality. In confirmed intrusions, public-facing application weaknesses provided a foothold from which threat actors executed commands in the application context and began mapping the surrounding environment.
+
+On Windows, IIS worker processes spawned cmd.exe, PowerShell, and scripting utilities. On Linux, PHP-FPM workers spawned shell commands. These process relationships exposed the transition from application execution into host discovery.
+
+# Windows w3wp.exe -ap ""REDACTED_APPLICATION"" └─ cmd.exe /c whoami w3wp.exe -ap ""REDACTED_APPLICATION"" └─ cmd.exe /c powershell -nop ... └─ application configuration and database access # Linux systemd └─ php-fpm: master process (/etc/php-fpm.conf) └─ php-fpm: pool www └─ sh -c ""echo REDACTED_TASK_ID; ... | base64 -d | sh 2>&1; echo REDACTED_TASK_ID""
+
+Figure 2: Typical Microsoft Windows and Linux process trees observed following exploitation via agentic frameworks.
+
+After execution was established, threat actors rapidly determined the identity, privileges, filesystem access, and network position of the compromised application. On Windows, commands identified the application-pool account, located deployment directories, inspected access controls, and proved that the process could create and read files. On Linux, commands established the current user and network context, identified available tools, inspected writable directories, and tested access to local and remote services. In one Linux intrusion, 90 distinct commands were executed over two hours, with a median interval of 27 seconds.
+
+# Establish identity and locate the application cmd.exe /c whoami cmd.exe /c dir E:\inetpub\REDACTED_APPLICATION icacls E:\inetpub\REDACTED_APPLICATION # Prove write and read access through the application directory cmd.exe /c echo REDACTED_TEST_VALUE > E:\inetpub\REDACTED_APPLICATION\uploading\REDACTED_FILE.txt cmd.exe /c type E:\inetpub\REDACTED_APPLICATION\uploading\REDACTED_FILE.txt
+
+Figure 3: Representative commands used to establish identity, locate the application, and validate file access.
+
+Commands were frequently Base64-encoded during transport to preserve complex strings passed through web requests. Task-specific markers such as ===CREDS=== and ===GROUPS=== allowed command output to be isolated from the surrounding HTTP response.
+
+Web shell deployment followed the same iterative pattern. Threat actors created and tested multiple server-side scripts until one executed in the application context. In some environments, ARTEX_-prefixed probe files were created or executed within minutes of one another.
+
+Some ASPX files were associated with as many as six web-shell-related execution events over approximately six seconds. Once a shell was deployed, it was invoked through ordinary HTTP requests, including repeated POST requests to PHP and ASPX scripts.
+
+Objective
+
+Windows observations
+
+Linux observations
+
+Establishing execution context
+
+w3wp.exe spawned cmd.exe, PowerShell, and scripting utilities; whoami identified the application-pool identity
+
+PHP-FPM workers spawned sh; commands checked user, process, network, and filesystem context
+
+Understanding the application
+
+Listed IIS application paths, backups, upload directories, and logs
+
+Inspected web roots, PHP and web-server configuration, services, and application files
+
+Obtaining service access
+
+Parsed web.config, connection strings, and application settings through .NET
+
+Searched environment and configuration, then tested MySQL and other service credentials
+
+Exploring databases
+
+Connected to Microsoft SQL Server and inspected application artifacts
+
+Described tables, counted records, queried selected fields, and staged output in /tmp
+
+Moving beyond the initially compromised host
+
+Used recovered AWS access to enumerate secrets and services
+
+Tested internal services and external file-transfer paths
+
+Figure 4: A comparison of activities observed across intrusions affecting different operating systems.
+
+Turning Application Context into Further Access
+
+Compromised applications provided more than an execution point. Their configuration and runtime context exposed credentials, endpoints, and trust relationships that could be used to identify reachable databases, storage systems, logging platforms, third-party APIs, and cloud services.
+
+Figure 5: At each step of the attack, feedback from failures was fed back into the agentic penetration testing framework iteratively until further capabilities were gained.
+
+On Windows, threat actors inspected application logs, backup and deployment directories, upload paths, AWS-related settings, and service configuration. They read web.config and used PowerShell with System.Web to map application paths and print connection strings and application settings. In one sequence, a recovered connection string was used immediately to create a live Microsoft SQL Server connection and run SELECT @@VERSION.
+
+Linux activity followed the same functional progression. Threat actors inspected web root directories and service configuration, searched environment variables and application files for credentials, tested access to MySQL and other services, and staged selected database output in /tmp for retrieval. The commands differed across operating systems, but they pursued the same questions:
+
+What application is this?
+
+Which identity is executing?
+
+Where is configuration stored?
+
+Which credentials are available?
+
+What systems and data can those credentials reach?
+
+This context converted the compromised application into a map of the surrounding environment. Paths and settings identified connected systems, recovered credentials supplied a means of access, and successful responses determined where the activity moved next.
+
+Rapid Adaptation Across Services and Protocols
+
+In several intrusions, broad connectivity tests were followed within seconds by host-specific and protocol-specific activity. Responsive systems received additional probes, while errors or incompatible responses were followed by changes to the script, credential format, interpreter, or target service.
+
+One sequence began by testing several hosts across ports 80, 443, 22, and 8080. 40 seconds later, the first host was retested individually. 18 seconds after that, the remaining hosts were tested. Within the next 36 seconds, the activity shifted from generic TCP checks to authenticated FTP enumeration while host-specific testing continued.
+
+Test several hosts across ports 80, 443, 22, and 8080 +40s Retest the first host individually +18s Test the remaining hosts individually +24s Retest one selected host +12s Enumerate FTP directories via curl with a recovered credential +6s Continue host-specific connectivity testing
+
+Figure 6: Broad connectivity testing narrowed to host-specific and authenticated service activity within minutes.
+
+The same pattern appeared during Redis and MongoDB probing. After checking Redis and several candidate MongoDB endpoints, the threat actor scanned multiple hosts across commonly used MongoDB ports. 54 seconds later, the testing narrowed to a smaller set of ports. 36 seconds after that, the script was revised to run the checks concurrently. The successive changes show observable adaptation as the activity moved from broad service discovery to more targeted and efficient testing.
+
+Credential testing was similarly iterative. Threat actors reformatted recovered usernames, expanded identity variants, and attempted authentication against additional services after initial attempts failed. In one sequence, a credential was tested in multiple identity formats and expanded to additional username variants and authentication targets 48 seconds later.
+
+One Linux sequence read SSSD, Kerberos, and identity-provider configuration over the course of several minutes.
+
+Read SSSD, Kerberos, and identity-provider configuration +15s Search exposed files for databases, archives, and credentials +37s Search application code for LDAP, domain, SMTP, and realm settings +36s Test a recovered credential in multiple identity formats +48s Expand the username variants and authentication targets
+
+Figure 7: A tightly compressed sequence of scripts was observed while attempting to obtain credentials.
+
+Several scripts executed during discovery and credential testing exhibited characteristics consistent with generated or programmatically assembled code. Bash heredocs contained densely packed Python, and successive scripts preserved the same objective while changing targets, credential formats, or execution logic. Automated analysis indicated that selected script text samples were entirely AI-generated.
+
+Figure 8: An AI-generated Python script wrapped in a Bash heredoc, used to enumerate users via LDAP (Click image to enlarge).
+
+Across these sequences, threat actors using agentic penetration testing frameworks moved quickly from broad discovery into service-specific activity. Scripts were revised to overcome short-term barriers as new hosts, protocols, credentials, and errors were encountered, allowing the activity to continue with little delay even when individual attempts were unsuccessful.
+
+Pivoting From Compromised Applications to AWS Access
+
+Application-level access also provided a path into connected cloud services. In an intrusion associated with AntiFox, an ARTEX fork, activity progressed from execution through an IIS application hosted in EC2 to the broader AWS environment. Within approximately two hours, the threat actor used AWS credentials from residential proxy infrastructure to enumerate cloud identities and services.
+
+Commands executed via w3wp.exe initially inspected application configuration and other potential sources of credentials. The threat actor conducted host reconnaissance, enumerated filesystem permissions, and harvested application credentials from configuration files, backups, and error logs. Harvested credentials were subsequently used to attempt authentication against a backend production SQL database.
+
+Recovered AWS access keys were then used through Boto3 and Botocore to call GetCallerIdentity and establish the associated accounts and principals. Subsequent API activity enumerated the services and permissions available to those identities. Six IAM users were subsequently validated within four seconds, followed several minutes later by the validation and use of an EC2 instance-role identity.
+
+Figure 9: AntiFox facilitated script execution from a compromised web application that provided a path into its associated AWS environment.
+
+Activity expanded across AWS Secrets Manager, Amazon S3, AWS Lambda, Amazon ECR, Amazon API Gateway, Amazon CloudWatch Logs, Amazon SES, and Amazon Bedrock. The threat actor retrieved stored secrets and examined application configuration, policies, storage, and operational data. Bedrock activity included the enumeration of models, agents, action groups, and knowledge bases. In one sequence, a production application secret was retrieved and then modified 16 times.
+
+Failed and successful requests shaped the progression differently. Denied calls were followed within seconds by attempts against other services, while useful responses led to more specific actions. In one sequence, access-denied activity involving several IAM users was followed seven seconds later by use of an EC2 instance-role identity and, 21 seconds after that, by the first of five successful secret modifications.
+
+Compromised IIS application │ ├─ Application configuration and other credential sources │ Identify credentials and connected services ├─ AWS access keys or EC2 instance-role credentials │ Establish access beyond the application host ├─ STS: GetCallerIdentity │ Determine the AWS account and IAM principal ├─ Secrets Manager: ListSecrets, GetSecretValue, PutSecretValue │ Discover, retrieve, and potentially modify secrets ├─ S3, Lambda, ECR, API Gateway, and CloudWatch Logs │ Map storage, code, execution paths, and operational data └─ IAM, Bedrock, and external identity providers Expand into additional cloud and identity surfaces
+
+Figure 10: Representative AWS expansion after application access.
+
+The activity progressed from web shell execution through configuration discovery and credential validation without lengthy pauses between stages. Each useful result informed the next action, ultimately extending access from one application server to the AWS services and resources permitted to the discovered identity.
+
+Conclusion
+
+Agentic penetration testing frameworks change the economics of offensive activity by making adaptation rapid and inexpensive throughout different stages of the attack. Arctic Wolf observed traffic associated with agentic penetration testing infrastructure across thousands of organizations in a short period of time. Established techniques were used to advance through different parts of the attack chain.
+
+It’s worth pointing out that despite this increased attack tempo, these intrusions continue to generate conspicuous traces across multiple threat surfaces. Every observed intrusion was still dependent on known vulnerabilities, exposed services, and usable credentials. Layered monitoring remains important because activity originating from an internet-facing application can quickly extend into endpoint, identity, database, and cloud environments.
+
+The speed of attacks we are observing may be unprecedented, but the tradecraft is not. Organizations should minimize public exposure of management and application interfaces, inventory perimeter systems so that patching can be prioritized, and prevent durable credentials from being stored in configuration and telemetry.
+
+How Arctic Wolf Protects Its Customers
+
+Arctic Wolf is committed to ending cyber risk. As this activity developed, Arctic Wolf used intelligence from observed intrusions to evaluate and strengthen protections in the Aurora® Superintelligence Platform and Aurora® Endpoint Security, subject to each customer’s environment and available telemetry.
+
+During the observed intrusions, Arctic Wolf detections surfaced web shells being written and executed, command execution through web-server processes, and native utilities contacting out-of-band application security testing services. These detections also identified ARTEX-linked ASPX files and command markers as activity progressed from application-level execution into host and service discovery.
+
+As threat actors continue to adopt and modify agentic penetration testing frameworks, Arctic Wolf may further refine detections for associated infrastructure, host artifacts, and behaviors observed across application, endpoint, identity, network, and cloud telemetry.
+
+Indicators of Compromise (IOCs)
+
+NOTE: This report contains sensitive technical indicators intended for defensive use. Do not use these indicators or techniques for offensive purposes.
+
+IOC
+
+Type
+
+Framework
+
+Intelligence value
+
+artex-sni-scan
+
+User Agent
+
+ARTEX
+
+Explicitly named ARTEX SNI scanning fingerprint.
+
+Mozilla/5.0 (spa-api-recon)
+
+User Agent
+
+ARTEX
+
+Default user agent defined by an ARTEX reconnaissance skill.
+
+Mozilla/5.0 (ARTEX)
+
+User Agent
+
+ARTEX
+
+User agent observed during attacks.
+
+Mozilla/5.0 (spa-api-recon spider)
+
+User Agent
+
+ARTEX
+
+Default user agent defined by an ARTEX reconnaissance skill.
+
+ARTEX-Assessment/1.0
+
+User Agent
+
+ARTEX
+
+Default user agent defined by an ARTEX component.
+
+PterodactylScan/2.0
+
+User Agent
+
+ARTEX
+
+Distinctive custom scanner fingerprint.
+
+c211-readonly-fp
+
+User Agent
+
+ARTEX
+
+Task-specific fingerprinting marker.
+
+c211-gitprobe/1.0
+
+User Agent
+
+ARTEX
+
+Distinctive Git reconnaissance identifier.
+
+c211-sweep
+
+User Agent
+
+ARTEX
+
+Distinctive reconnaissance sweep identifier.
+
+PHP2Shell/1.0.0
+
+User Agent
+
+CAIRN
+
+Distinctive named PHP security testing client.
+
+EdgeFinger/1.0
+
+User Agent
+
+ARTEX
+
+Custom service inventory and fingerprinting client.
+
+HTTPS-Evidence-Collector/1.0
+
+User Agent
+
+ARTEX
+
+Distinctive security assessment evidence collection client.
+
+origin-probe-80/2.0
+
+User Agent
+
+ARTEX
+
+Custom origin-service reconnaissance identifier.
+
+admin-probe/1.0
+
+User Agent
+
+ARTEX
+
+Custom administrative surface discovery identifier.
+
+AK47-HTTP-Probe/1.0
+
+User Agent
+
+CyberStrikeAI
+
+Unusual named HTTP probe.
+
+BifrostBaseline/1.0
+
+User Agent
+
+PentAGI
+
+Distinctive named baseline measurement client.
+
+cloud-bucket-osint/1.0
+
+User Agent
+
+ARTEX
+
+Task-specific cloud storage reconnaissance identifier.
+
+nginx-ssl early hints
+
+User Agent
+
+ARTEX
+
+Unusual user agent resembling a task-specific server capability testing objective.
+
+185.136.15[.]2
+
+IP Address
+
+PentAGI
+
+Highest-volume framework-associated IP address.
+
+45.148.10[.]183
+
+IP Address
+
+ARTEX
+
+Highest-volume ARTEX-associated IP address.
+
+179.43.171[.]202
+
+IP Address
+
+CAIRN
+
+Highest-volume CAIRN-associated IP address.
+
+2.57.122[.]207
+
+IP Address
+
+ARTEX
+
+High-volume ARTEX-associated infrastructure.
+
+154.12.32[.]118
+
+IP Address
+
+ARTEX
+
+High-volume ARTEX-associated infrastructure.
+
+80.82.65[.]22
+
+IP Address
+
+ARTEX
+
+High-volume ARTEX-associated infrastructure.
+
+213.199.49[.]235
+
+IP Address
+
+ARTEX
+
+Cloud bucket scanning with cloud-bucket-osint/1.0 user agent.
+
+*.dnslog.cn
+
+Domain
+
+ARTEX
+
+Out-of-band vulnerability testing callback domain embedded in user agents.
+
+artex_p2.aspx
+
+Filename
+
+ARTEX
+
+ARTEX-prefixed ASPX web-shell or execution artifact observed on a compromised IIS server.
+
+artex_sh.aspx
+
+Filename
+
+ARTEX
+
+ARTEX-prefixed ASPX web-shell observed being dropped and executed repeatedly.
+
+artex_t.aspx
+
+Filename
+
+ARTEX
+
+ARTEX-prefixed ASPX web-shell or test payload observed on a compromised IIS server.
+
+ARTEX_PROBE_UNSET
+
+Command/output marker
+
+ARTEX
+
+Distinctive ARTEX probe marker observed in web-shell command execution.
+
+%TEMP%\artex_*.b64
+
+File-path pattern
+
+ARTEX
+
+Temporary Base64-encoded command-output files created during database and privilege discovery.
+
+*.oast.online
+
+Subdomain
+
+Suspicous activity
+
+Task-specific OAST callback hostname observed during command execution. Likely short-lived and most useful when correlated with the associated process and command pattern.
+
+Additional Arctic Wolf Resources
+
+Read Arctic Wolf’s new 2026 Agentic Operations Security Report
+
+Subscribe to Arctic Wolf’s Threat Intelligence newsletter: ThreatPulse Community Edition
+
+Arctic Wolf Tech Den
+
+Arctic Wolf Blog
+
+Legal disclaimer: Attribution reflects Arctic Wolf Labs’ assessment as of the report period and may evolve with new evidence. References to threat actor identity, nexus, and intent are analytical judgments, not statements of legal fact. This alert is provided for informational purposes only and does not constitute a guarantee of detection or prevention. Defensive effectiveness varies by environment, configuration, and available telemetry."
 ccaf74b5461d,ccaf74b5461d,2026-12-01 15:00 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Data Security Posture Management; Identity Security Posture Management,Article,"Meet the New Arctic Wolf Portal, Built for the AI Era",https://arcticwolf.com/resources/blog/meet-the-new-arctic-wolf-portal-built-for-the-ai-era/,Expanded Identity Threat Detection and Response (ITDR) Integrations Identity remains a primary attack path,"It’s never been harder to be a security practitioner. Organizations are being flooded with what feels like a tsunami of AI headlines and new risks while being asked to support their own organization’s safe use of AI. They must simultaneously protect their organization from AI, while also helping their organization leverage AI.
 
 The new Arctic Wolf® Portal helps them do both. It’s launching today, and it’s built to be fast and trustworthy. Alongside many usability and experience improvements, it introduces two marquee features we think customers will love. One helps you trust the AI working on your behalf. The other shows you the AI your employees already use.

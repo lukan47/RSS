@@ -1,35 +1,67 @@
 {
   "vendor": "Deloitte",
-  "generated": "2026-12-03 01:23 PHT",
-  "timestamp": "2026-12-02T17:29:12.487043+00:00",
-  "article_count": 18,
+  "generated": "2026-12-03 09:36 PHT",
+  "timestamp": "2026-12-03T01:39:12.917658+00:00",
+  "article_count": 16,
   "articles": [
     {
-      "id": "f943d7673ca7",
-      "story": "f943d7673ca7",
+      "id": "9914b0e13410",
+      "story": "9914b0e13410",
       "podcast": false,
-      "date": "2026-12-02T04:55:20+00:00",
-      "category": "Policy, Legal & Compliance",
+      "date": "2026-12-02T20:08:38+00:00",
+      "category": "General Security News",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
-      "title": "Deloitte awarded DOJ Criminal Division Compliance Review Support task",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObjNSN3JGUlJ0aGJZbTZYSVgxSnpFMVE5VEZHZE1nZ05jZjkzcEVDOGxsMVNXWHJFNDg5Y0JRcjQzR1RubVUyTjktZEc1SzQtVEREbzdBUThoZ1kxb1p6NmlhaEwtSE1wNUFobVJkRjdkdjJlTTFMajl6bHU2bFRqYWtFTE93Tk05OW5jQnVHWTZXa096Xy1BN1JR?oc=5",
+      "title": "Cybersecurity: here are the costs for businesses",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQXJReEpIOUluXzN3N0xQTWZyR0hMX0VGZHpsT2R4Mlh5SXduUWwxTU5OUEE5c1RRN1pfcV9IelhGR2RXWm82cnNSRE1hZy16YkZqaHAtVGU4dWNkX29EVnNyT29wWkQzc0pqS0lua2R1MmJUUXFWWDVNTEFacTlhNlFMSk84OTVPUUk2N1NhSmQ?oc=5",
       "context": "",
       "modules": [
-        "Compliance Management"
+        "N/A"
       ],
       "full_text": ""
     },
     {
-      "id": "da463975307a",
-      "story": "da463975307a",
+      "id": "827ceeeb38df",
+      "story": "827ceeeb38df",
       "podcast": false,
-      "date": "2026-12-01T14:26:34+00:00",
+      "date": "2026-12-02T14:29:27+00:00",
+      "category": "Attacks, Breaches & Threat Intel",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Deloitte Accuses Contractor of Stealing AI Trade Secrets",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "2a3c98f6dc38",
+      "story": "2a3c98f6dc38",
+      "podcast": false,
+      "date": "2026-12-02T12:40:45+00:00",
+      "category": "General Security News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Cyware Ranks on 2026 Deloitte Technology Fast 500",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORC1HRHAzSkNfV1Q3djZlQzFZWi1QbGhEeUVUYXFFelZKX3Z1R0l1VUlBZ3ZpRm5YTHFzbTdIYnVlakpSc1JFdWpyRE05V1ZBM2RwdGdqZGQ5NzBYZDdxZVFYLVd1eEhaeDlVMHhnTGw4T3dfeXdwSnFrZzVSbVZ5SlFNVm1jZw?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "c8cd4db221b8",
+      "story": "c8cd4db221b8",
+      "podcast": false,
+      "date": "2026-12-01T06:15:00+00:00",
       "category": "Business & Industry News",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
-      "title": "iC Consult Appoints Carlo Gebhardt as CEO, Names New Board Leaders",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGZCYjZ6aHZ3VnZibzh1NWFvQzk5NGx5aklwYzY4MzgwYUZxdTVMM1Awb3g2azZGbzRjYktUcU92TS1aR3NQaVJSdjIxYVdiTERpMHFkcVJJV3hack95cXVycVVWOUxaSVBKU0JMRDNwSi1PRGFHT3JEMkxaRHp5dlpZYUg5Y2VHWWd5bWQ2M0NLS2pqaXBhWHZiOFBfLTlVR2pIQWtkQQ?oc=5",
+      "title": "iC Consult Sets the Stage for Its Next Phase of Growth With New CEO and Board Appointments",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ0dtWkpHTHIxNmdTZ3FsSDBodUJmWUN1M3pSZTI0d3NnUW15YTVvX2VUdUR3SjQ0ZlNUdnhHX1JDQTJjYi1YWnRwYjZjZUIzMHVPbHBpaDlQTWRCT2c3TExzQXlqVUwxVUZPMUpGWnlyelZPUzFiSTJiWjZpZTBBUG9pelhuU2R6SWZRZkpJZDVmeTRzWER5eEw0VG80SEh1VnBkbG9EVDcyZzktZVMxbEJCY2J6REJ2RmdwMUxweVBYOFR1YW5mNHJ5S1RLLWIySUQ2enBjMUU5UXBBb1lKcV9VcDg1ck9KVzY4Y3pxa1hISTFXcFJydUcxa0tKTUUx?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -37,34 +69,18 @@
       "full_text": ""
     },
     {
-      "id": "f60224533f58",
-      "story": "f60224533f58",
+      "id": "ee6e97729cda",
+      "story": "bdbcaf2a6746",
       "podcast": false,
-      "date": "2026-12-01T08:00:00+00:00",
+      "date": "2026-11-22T08:00:00+00:00",
       "category": "General Security News",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
-      "title": "Sovereign Workloads at the Edge: Edge Cyber Security",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVzhYR2FWVEdNRmhoS2NRNC1od2FDOEJVU3BKWjhHaW9xVVpyNF9UMVNQekJWdm0wdk10d0dpZEljUnNPWlNlaDVDeFpzLUMzYXFxc2xjcjFkSE9OZ0oxbk1CTGxXMVo3NWNpdFhMRG1fclJ3S3dBakVtM1BCNGR3dzVNNHNldFZWd0Zfa3dvN3dFNEw1NzlYZGdaei0zZTdHZVVReTl4eHpweWZlZ09hNnNlR05uMTJnVE1nWEJkRmdpZw?oc=5",
+      "title": "Cyber insurance market likely to treble in 5 years: Deloitte report",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX0lTYnZOOUFHR29YZ2xmS19BNXlUWkFvcl9CTkR1aTlLTzZpb3pEVmwwVmJGZkEzQU1kc1Q1Y1lhTjdDYnpicHZFcUlnaXBNWXZxNE0wNXN6NEhHT2FpOXJXbGprYWNYVk5nMU8tWkxxc25OM2E3dVhKbUpGMVFvLTFQUk1DZWczNWNWYmowN3hLVzdYZEdUWWlxUFFSTGJSRFhsRERESUhOSFlQTWRJam1reGNkRmstOEJNaFdMUjEzdE9OLUFvOFZ0QmUwSU9uZFBLTdIB2gFBVV95cUxPVFpMNzNrdkxlUTFEUTVZVTlFRXdKNE5QM1hFeFQyQ19LTFBkSEt3eGhPT2dOZDZVYlRwVUlMUEQxR1hQUHlTb3NLaEZZVGxkUTVWUkZsVk9ZcmlVdGlHc3ZFUzljSjB4Y3JxTTNWTVQ0amRkNVlxcU1BaGo4LWtxczRlZ1JPWldsZy1PcGhBeGNyTUo0UGUtWGFEbUdLTFZtdUJVZnJ0eURyX1V6UWttTXhQM2V5SFpPajVRWGgwbXNnSGpqMTNTUUxwU3VCTVZDTkU5N3M3U3kwZw?oc=5",
       "context": "",
       "modules": [
-        "Server & Workload Protection"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "2cf07a1070f6",
-      "story": "2cf07a1070f6",
-      "podcast": false,
-      "date": "2026-11-23T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "JobTread Hits No. 6 on Deloitte Fast 500 at 11,944%",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNekpzMlhPd2Y0ZEtLeXRUREkxQ05OMmVyZW16Y05VMkZBY1Z4NEdFdnVTVWxBWmpxcEQ0MHVPelI0aXBfTDRrSUYxT3gyUXFfTEw1OTZSTlRtb1c5a0c2NzUtOW5NY0Zab2lBaFlvejNHS012VHhPckFzcFEzVzZIODZlamt6WEdNaURndVBnWGktM3RN?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
+        "Cyber Risk Quantification"
       ],
       "full_text": ""
     },
@@ -117,6 +133,22 @@
       "full_text": ""
     },
     {
+      "id": "9c2ff165c165",
+      "story": "26e945e52440",
+      "podcast": false,
+      "date": "2026-11-18T14:02:51+00:00",
+      "category": "General Security News",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
+      "title": "Thoropass Ranked 283rd Fastest-Growing Company in North America on the 2026 Deloitte Technology Fast 500\u2122",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLVVPejRfb2lqQUFReHRNOE80VVNYWUEtd0U0YTkteGVETDZSTWV6cnlUa3NTZy1DelFiQ2ZkMi1WeS1KaDFreGlXUkJrd29GQ2xlWnBaUXIxa3k1ZFhqazdXOWo2SWhtR2lFNWoxUVpPTWl1Y2FaSFV1WFhjQ3NFYl9hMW8tUWZwYmVHc3RUX0g2U1huNDQ3LVBmZUZXOVJ2YmJHYXpZQ0hNd0lhWERPY2ZWVWJvbVJmN2U0Y1AtTkU1Sm5xRDNNWlROTkxVRjdoMHpGb29waUNsQUNTQkdUOFVyZjNKaE4wSnNkR0QwZklXVzg?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "26e945e52440",
       "story": "26e945e52440",
       "podcast": false,
@@ -126,38 +158,6 @@
       "source": "Google News: Deloitte",
       "title": "Optery Ranked Number 47 Fastest-Growing Company in North America on the 2026 Deloitte Technology Fast 500",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWnVTc2pHcFE3V3VmSW1BYlVuNmxyNk81UVZYQjluUjYxNTBVcnZUQmw1RHhyWXY3TmRXa1M4WU1PVXY2R25CR0d2UVZpaXlOendjeHQ3NEVvOXlXUUhTTjBXWkxScURUWlRZUFk5Rk5aWG1hekVMZmg2Nl9lenZFWVJoYnV1N21NUzJFQzN4YXZmUWdid09BbXlOMnozV0xVckhTN3djcGlfeEViMFl2bnBucW54a0FxZTdCRVZISUlOdkE2VDREVWQzekZ0d0M3NjhzaE1qYThwcVJkQ0dRbExLUWE5SEl2Ni1rR2x2SnozSWNjdUQw?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "5e65c0f26c02",
-      "story": "5e65c0f26c02",
-      "podcast": false,
-      "date": "2026-11-18T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "Action1 repeats as top Houston firm on Deloitte's 2026 Technology Fast 500 as enterprise IT deals grow",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObC1JYjhKaVc4MUtsdG9lTHFpV2t5WXNTd19WM04xeUNqaEhabVdMRS1pLVJGaWduLUtjaWk0U2VnWWREcVJvZ092SjNyV0JWRmcyV05ha0gyNm04WTZaejR5TTNEUnlYcV84TnBGMkpiN1EtZnBrdDk1TUR4UGFjWXUzZkJweW5FbjJ2X3Y3T2RBd3E1MFc1cFkxRDM0bWU1bDExTEFya0dzREU?oc=5",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "1e1614b3331f",
-      "story": "1e1614b3331f",
-      "podcast": false,
-      "date": "2026-11-17T08:00:00+00:00",
-      "category": "General Security News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "Dutch Digital Consumer Trends",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc0ktbFA1SHF1NlpWUDk5YWxaUUFhN05ucXM3U1lCaGsyb2pJNWltQm5EckdReEtKdVlQcmlLYUo1azRZOGVOcFRPSGNzUUJUZWVXa0tyVEt3ZkZaMXNMbWFTRm9sNWJXSkpoWHFrTXdRU3hlel9Ed05tVmxTRURuUmpwbV9NTktSdFA4?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -181,34 +181,18 @@
       "full_text": ""
     },
     {
-      "id": "243262593461",
-      "story": "243262593461",
+      "id": "50906439588a",
+      "story": "50906439588a",
       "podcast": false,
       "date": "2026-11-12T08:00:00+00:00",
-      "category": "Business & Industry News",
+      "category": "General Security News",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
-      "title": "Deloitte named a Leader in the inaugural IDC MarketScape: Worldwide Digital Identity Services 2026 Vendor Assessment",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalg3SW5SSTJua1RaZ2VqVHRJUVl6dWJjekxXYVBTZUs3N05VT2NMQkhfU0ZRNjI3Z1doSGNuVUM2dlg4QUFhVTZNaEFnZ1JPVTdPeXhzSEtqa20zd0tIYURQT1ptRndRby1QRnpULXdwWkFPMlRENTZxallNWmthWmc0WmJ0MVhNbVhOWnNzZU5fSThyZ05xS3NjNFBEbHRzSTczY2pvRDNydzdIZEVQWDl4MTBVclMyX2VDVW9wMVhwTkVYbkxqS3Z6V3lydW1JcHVWTkdnNEo1VC1tWTM3M2pPUmNSMlRNOWd5UjQ1SQ?oc=5",
+      "title": "3 Questions with Mike Wyatt, Deloitte",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBId3l0cFVjSy1DZ0dnc3AzNkNqdmxHNWVPRzZ6WjlxanAzbkRHWmRXcFVvY2g5WkpwN1ItZWpwRjFkWGxOcFBOVXhuUmdiYWNNclU1WXkySW4yMUs2VWl4MkhQVDFNV3ctdnl2OWNUSTBtdFZNc1I4?oc=5",
       "context": "",
       "modules": [
-        "Identity Security Posture Management"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "424a8a882df4",
-      "story": "424a8a882df4",
-      "podcast": false,
-      "date": "2026-11-10T08:00:00+00:00",
-      "category": "Policy, Legal & Compliance",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "10 Companies Hiring Risk and Compliance Professionals",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2drX1RZVDlHMWtUeDA5ZjJtQmhqcHlPRDZzYUZta1JrZC1DdFZGN0hRekQyMDc0N0k3Xzk5VmxNLXYwM1FvUUpPMjYzU2lDZmlscS1hbHNmdmRhcFpWdDBCUmJac1Z4U09LdlRVeHR5M3lsSDdVeGwycFB3U3k5ZG41bw?oc=5",
-      "context": "",
-      "modules": [
-        "Compliance Management"
+        "N/A"
       ],
       "full_text": ""
     },
@@ -229,15 +213,15 @@
       "full_text": ""
     },
     {
-      "id": "8f7136e563e9",
-      "story": "8f7136e563e9",
+      "id": "82f731b6f581",
+      "story": "82f731b6f581",
       "podcast": false,
       "date": "2026-11-04T08:00:00+00:00",
       "category": "Attacks, Breaches & Threat Intel",
       "vendor": "Deloitte",
       "source": "Google News: Deloitte",
-      "title": "Top 10: Incident Response Companies",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uSEwxbTRFcHB2aE1MTFJjdVlxTGZkUVUzTTEzOWlGY3lGZkVxMTZNRmVqWWY1YzQza3dPb3paWlpOdUpYMlhSMjRhbEdWQUZBQnNubTFfXzRONG5Ba2pmSllzYjV0M2NlbFVPV3pnYTk3cEpN?oc=5",
+      "title": "Blood banks among victims of European cyber attacks",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWkNKX1lGNE9nRk1DeU54dkRmQVNoMUFRekp4Y1BlRWV0WnJWNGRmTW5jOXFnSXRUa1JobkpQcDltWTN2ZDVwX2E0QVNuclVncTA0d2ZUa3BmU1RXVUlYVnRLZ3ZrbTViNnZvUl9jOUZMaGtGSllkd3ZheG85OGRMOEtxNldxZ1o5M2F5ZXBpZ1pjTDZJVGJ0dXVIQkh3SnAyZnc0MVcyV3JPLTQ?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -257,22 +241,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "b9681ba7fa21",
-      "story": "3cc11d21e7c3",
-      "podcast": false,
-      "date": "2026-11-03T08:00:00+00:00",
-      "category": "Vulnerabilities & Patching",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "European supermarkets rush to patch vulnerabilities after region-wide fridge hack",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVkQ0YkpOVC13OThlbVFndzBBbUF0S2xvYmdSbzQ0VWY4Q21nRUlFQkh6YTdqNnVEbmNoVEJoQmdIS3ZjM0RMRHVZZzN1SWdUekROY2RqaUdScDlkSHd5dXZGeWFnV19RV0hZb1pZVFROQW1meDBqZXdMZUc5UzJYQjd1VEgwd2dCWTNMVlVIYW94NHRhZXdwWmh1RDhJVkNTLS1RREJHMjZUbWpGNDMyX2UwWmRPdUhHQ0V3dXY0akxpTDVzMVE?oc=5",
-      "context": "",
-      "modules": [
-        "Vulnerability Management"
       ],
       "full_text": ""
     },

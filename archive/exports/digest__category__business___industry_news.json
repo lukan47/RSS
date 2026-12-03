@@ -1,9 +1,25 @@
 {
   "category": "Business & Industry News",
-  "generated": "2026-12-03 01:23 PHT",
-  "timestamp": "2026-12-02T17:29:10.645182+00:00",
-  "article_count": 59,
+  "generated": "2026-12-03 09:36 PHT",
+  "timestamp": "2026-12-03T01:39:11.866810+00:00",
+  "article_count": 61,
   "articles": [
+    {
+      "id": "d000e2d8ad16",
+      "story": "d000e2d8ad16",
+      "podcast": false,
+      "date": "2026-12-02T17:52:13+00:00",
+      "category": "Business & Industry News",
+      "vendor": "",
+      "source": "Wired Security",
+      "title": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
+      "link": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/",
+      "context": "The autopsy found seven gunshot wounds, several of them from behind",
+      "modules": [
+        "Other/General"
+      ],
+      "full_text": "On the evening of March 16, 2023, a 15-year-old girl was doing her makeup in her bedroom at her home outside Casa Grande, Arizona, when she heard gunshots outside. She looked out the living room window and saw a man standing over and pointing his gun at another man lying on his stomach outside her house, according to a deposition. She turned and ran to her room. Then, she later testified, she heard more shots.\n\nThe man on the ground was 36-year-old Micheal Obregon, a family friend. According to court records, the man with the gun was sheriff\u2019s deputy Brady Gibson, who had stopped Obregon minutes earlier for running a stop sign on an unplated dirt bike. Obregon got off his bike, exchanged words with the deputy, and then ran for it but tripped. Gibson later testified that as he climbed onto Obregon's back to cuff him, Obregon pulled a gun. Gibson scrambled backward and opened fire. The autopsy found seven gunshot wounds, several of them from behind.\n\nA neighbor said in a sworn declaration that she heard Gibson fire five or six shots, yell \"I bet you're scared of me now!\" and then fire three more rounds. Gibson denied saying it.\n\nObregon's widow later sued Gibson for wrongful death on Micheal\u2019s behalf. In a summary judgment, the court ultimately sided with Gibson on the grounds of qualified immunity, which gives police officers broad protections from personal civil lawsuits. But long before the case concluded, he had a new job: criminal investigator with Homeland Security Investigations, the investigative arm of Immigration and Customs Enforcement.\n\nA WIRED investigation has identified 25 people hired by Department of Homeland Security agencies after careers in local and state law enforcement that involved fatal shootings, deaths in custody, misconduct allegations, or findings of wrongdoing. Some had been fired, resigned under investigation, or faced civil-rights lawsuits over their conduct.\n\nWIRED traced their careers through sworn federal affidavits, state police records, court filings, and leaked DHS personnel data, independently verifying their identities and employment histories. The 25 confirmed cases represent a minimum count, not a measure of how common such histories are across DHS. While whistleblowers and investigators have raised alarms about skipped background checks and shortened training for former police officers during ICE\u2019s hiring surge, WIRED found that DHS was hiring officers with serious misconduct allegations long before Donald Trump returned to office. This dovetails with WIRED\u2019s findings earlier this year that veteran members of US Customs and Border Protection paramilitary units were at the heart of the violent incidents that characterized federal immigration surges in Los Angeles, Chicago, Minnesota, and elsewhere.\n\nFive of the agents DHS hired, including Gibson, had fatally shot someone. One was Kha Duong, a Jacksonville, Florida, sheriff's officer whom the state attorney\u2019s office determined unintentionally fired a shot that killed a man in 2022, as other officers were using Tasers. Duong resigned 10 days later while the shooting was under an independent review. In 2025, he joined ICE as a deportation officer in Florida."
+    },
     {
       "id": "af8f6ad49103",
       "story": "2da76c031fe3",
@@ -85,6 +101,39 @@
       "full_text": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists.\n\nIn a public service announcement on Monday, the law enforcement agency said the main goal of this investment fraud scheme is to steal victims' cryptocurrency.\n\nThe scammers use public information from investment conferences and websites to find technology startups and send them unsolicited emails offering to invest in the businesses. To build trust, they negotiate investment terms and sign non-disclosure agreements, contracts, and letters of intent, a process that usually spans several months.\n\nThey will also ask company representatives to travel to a European city, usually Amsterdam or Barcelona, to complete the agreements, and to prove that the company holds cryptocurrency worth at least 10% of the proposed investment by providing private keys, which are then used to transfer cryptocurrency to their wallet or connect the victims' wallets to malicious websites.\n\n\"Pretenses for the proof of cryptocurrency include: establishing an escrow account, ensuring the company has liquidity and can pay back the interest, or providing upfront payment of loan interest or payment of a commission,\" the FBI said. \"The criminal actors then steal the victim's funds and cease all communication.\"\n\nWhile investigating investment scams as part of this campaign, the FBI has identified several indicators, including unsolicited emails offering investment opportunities, investment sites with false partnerships and awards, and fake biographies that may use AI-generated content.\n\nAdditionally, it warned American businesspeople to be suspicious of requests for proof of funds from the startup rather than the investor, requests to transfer cryptocurrency or provide private keys, and scammers' claims that such unusual investment procedures are normal in Europe.\n\nTo defend against such fraud schemes, American startups should use independent third parties to confirm the investors' identity, look for false information and websites with addresses that are similar to those of legitimate investment companies, and confirm that the investor has the legal and financial ability to complete the investment before accepting an in-person meeting.\n\nThe FBI also advised against providing private keys or transferring cryptocurrency to prove the company has funds, and recommended being suspicious of investors who accept only cryptocurrency as a payment method, or whose proposed investment does not follow normal business practices or is too generous.\n\nThose who fall victim should report ht eincident to the FBI's Internet Crime Complaint Center (IC3) and include the identity of the person who contacted them, any email addresses, phone numbers, or social media profiles they used, bank account numbers and crypto wallet addresses used in the transaction, as well as message screenshots and any other evidence that could help the investigation.\n\nIn June, the FBI also warned that fraudsters are using couriers to collect money from victims of cryptocurrency investment scams, also known as pig butchering or romance baiting.\n\nThe FBI's 2025 Internet Crime Report found that Americans lost nearly $21 billion to cyber-enabled crimes last year, with investment scams causing $8.6 billion in losses and accounting for nearly half of all scam-related incidents.\n\n3,000 AI builds later, ask us anything\n\nOn December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.\n\nBring your questions and get candid insights!\n\nRegister and ask your question\n\nRelated Articles:\n\nChinese man extradited for role in $36 million cryptocurrency scam\n\nCoinbase blocks $4.7 million in transfers to Elon Musk deepfake scam\n\nUS disrupts North Korean campaign behind $400 million crypto theft\n\nPolice arrests 270 dark web vendors, buyers in global crackdown\n\nFBI agent stole $2.5 million in crypto from hackers under investigation"
     },
     {
+      "id": "4b86da9095a7",
+      "story": "4b86da9095a7",
+      "podcast": false,
+      "date": "2026-12-02T01:05:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "",
+      "source": "OpenAI Blog",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "context": "With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI\u2019s...",
+      "modules": [
+        "AI Security",
+        "Data Security Posture Management"
+      ],
+      "full_text": "With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI\u2019s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills. Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use."
+    },
+    {
+      "id": "2195754ddfa2",
+      "story": "2195754ddfa2",
+      "podcast": false,
+      "date": "2026-12-01T18:46:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "WWT",
+      "source": "Google News: WWT",
+      "title": "Softchoice CEO To Exit WWT To \u2018Begin A New Chapter\u2019 After Successful Mega-Merger",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUERSTUJzZzFkS1RqczZpT3JsNnFxN0libWZlOVdmejh5c1pEY3hQZGRveUkyTFVtX3VnNk1yQUxoTTJySXhVRkZjN2xMTkJVZnJMbW5tSjFBNEJ6aURBZmVkd0JvcGw2NzJQc05tRV92U1FWVHRjZVNBNWJ1dEoxOGpQZWNJb3VJSDhSeGJxdjNPblRnaW9jLTJVTHM5Z0ZmNTFHU0dMZndNLUc4RzdTREFDSHdremhmUlpWc2J3?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "2b7ecd205335",
       "story": "2da76c031fe3",
       "podcast": false,
@@ -159,8 +208,8 @@
       "podcast": false,
       "date": "2026-12-01T14:26:34+00:00",
       "category": "Business & Industry News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
+      "vendor": "Accenture",
+      "source": "Google News: Accenture",
       "title": "iC Consult Appoints Carlo Gebhardt as CEO, Names New Board Leaders",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeGZCYjZ6aHZ3VnZibzh1NWFvQzk5NGx5aklwYzY4MzgwYUZxdTVMM1Awb3g2azZGbzRjYktUcU92TS1aR3NQaVJSdjIxYVdiTERpMHFkcVJJV3hack95cXVycVVWOUxaSVBKU0JMRDNwSi1PRGFHT3JEMkxaRHp5dlpZYUg5Y2VHWWd5bWQ2M0NLS2pqaXBhWHZiOFBfLTlVR2pIQWtkQQ?oc=5",
       "context": "",
@@ -170,15 +219,15 @@
       "full_text": ""
     },
     {
-      "id": "d064e7a17fb1",
+      "id": "c8cd4db221b8",
       "story": "c8cd4db221b8",
       "podcast": false,
-      "date": "2026-12-01T06:15:32+00:00",
+      "date": "2026-12-01T06:15:00+00:00",
       "category": "Business & Industry News",
-      "vendor": "EY",
-      "source": "Google News: EY",
+      "vendor": "Deloitte",
+      "source": "Google News: Deloitte",
       "title": "iC Consult Sets the Stage for Its Next Phase of Growth With New CEO and Board Appointments",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNb3ZEUWJ3QWF4bGdod000eC1HRnJMS1IyMnpyZHJvSjVlSWJYbTM3UG1tMzlwaFlTYVlPMUtWZ184WHNSYXVKdDQ1Y1JDZGhubkVkM0ZWVDFWRU1XMGY5UHlUX2Fjc0FtcTRPTFg3R2NwcDlkdWo5bFVsSkVQNFE0eUE4N0U4YV9sYjZqY3AzdkhzRUpOSGQweWpnVlh1YTNqWHZJQ2tGM2psSzREMnBmMEdRelBQajVkWWxncGRRVE9CSC1Ddm42TEJwMXJzRElZZTVzb1puYlFHVGVIZy0zQlU0a3FBUE9pOURfOUNVOWlfQ2xmLXF0MWtoa0JseTBJYjRxN3lGN1k2T1hY?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ0dtWkpHTHIxNmdTZ3FsSDBodUJmWUN1M3pSZTI0d3NnUW15YTVvX2VUdUR3SjQ0ZlNUdnhHX1JDQTJjYi1YWnRwYjZjZUIzMHVPbHBpaDlQTWRCT2c3TExzQXlqVUwxVUZPMUpGWnlyelZPUzFiSTJiWjZpZTBBUG9pelhuU2R6SWZRZkpJZDVmeTRzWER5eEw0VG80SEh1VnBkbG9EVDcyZzktZVMxbEJCY2J6REJ2RmdwMUxweVBYOFR1YW5mNHJ5S1RLLWIySUQ2enBjMUU5UXBBb1lKcV9VcDg1ck9KVzY4Y3pxa1hISTFXcFJydUcxa0tKTUUx?oc=5",
       "context": "",
       "modules": [
         "N/A"
@@ -550,22 +599,6 @@
       "full_text": ""
     },
     {
-      "id": "358c914e24f0",
-      "story": "358c914e24f0",
-      "podcast": false,
-      "date": "2026-11-19T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "",
-      "source": "Dark Reading",
-      "title": "Africa Retakes Top Spot as Most Attacked Region, Led by Nigeria Surge",
-      "link": "https://www.darkreading.com/threat-intelligence/africa-top-spot-most-attacked-region-nigeria-surge",
-      "context": "",
-      "modules": [
-        "N/A"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "826efed73862",
       "story": "826efed73862",
       "podcast": false,
@@ -575,6 +608,22 @@
       "source": "Google News: Accenture",
       "title": "Accenture secures $10M IRS CADE2 Data & Platform Engineering (DPE) Database Support task",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVk2bUtIXzJrQVNLc3h5MkNuWURrOEZ6S2p4a0VNUnNXUllIemQ1cEQzNHhqR29FTWpTU3VCRy1HVDZJei1zMEFRN1JvSkVYTmxpaUNQelZ4WHh4bDl6cjlGUVV0U1dYWTNwOUtCRktGZmlxV0tzYzBFcW1RVUhxVWs3ZFJpdU41bGlPeS1YREFJY2laanZJUHNkQ1hkTExCTG1QcWpsSnNhSXRx?oc=5",
+      "context": "",
+      "modules": [
+        "N/A"
+      ],
+      "full_text": ""
+    },
+    {
+      "id": "358c914e24f0",
+      "story": "358c914e24f0",
+      "podcast": false,
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "",
+      "source": "Dark Reading",
+      "title": "Africa Retakes Top Spot as Most Attacked Region, Led by Nigeria Surge",
+      "link": "https://www.darkreading.com/threat-intelligence/africa-top-spot-most-attacked-region-nigeria-surge",
       "context": "",
       "modules": [
         "N/A"
@@ -760,22 +809,6 @@
       "full_text": ""
     },
     {
-      "id": "243262593461",
-      "story": "243262593461",
-      "podcast": false,
-      "date": "2026-11-12T08:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "Deloitte",
-      "source": "Google News: Deloitte",
-      "title": "Deloitte named a Leader in the inaugural IDC MarketScape: Worldwide Digital Identity Services 2026 Vendor Assessment",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalg3SW5SSTJua1RaZ2VqVHRJUVl6dWJjekxXYVBTZUs3N05VT2NMQkhfU0ZRNjI3Z1doSGNuVUM2dlg4QUFhVTZNaEFnZ1JPVTdPeXhzSEtqa20zd0tIYURQT1ptRndRby1QRnpULXdwWkFPMlRENTZxallNWmthWmc0WmJ0MVhNbVhOWnNzZU5fSThyZ05xS3NjNFBEbHRzSTczY2pvRDNydzdIZEVQWDl4MTBVclMyX2VDVW9wMVhwTkVYbkxqS3Z6V3lydW1JcHVWTkdnNEo1VC1tWTM3M2pPUmNSMlRNOWd5UjQ1SQ?oc=5",
-      "context": "",
-      "modules": [
-        "Identity Security Posture Management"
-      ],
-      "full_text": ""
-    },
-    {
       "id": "5b369b18b439",
       "story": "5b369b18b439",
       "podcast": false,
@@ -942,6 +975,22 @@
       "full_text": "We're proud to share that Snyk has been named a Leader in The Forrester Wave\u2122: Agentic Development Security Tools, Q4 2026. Snyk received the highest score in the Strategy category, along with the highest scores possible in these criteria:\n\nStrategy: Vision, Roadmap, and Partner Ecosystem\n\nCurrent offering: AI dynamic testing, AI coding guardrails, autonomous proprietary code remediation, and developer experience\n\nSoftware development changed who does the work\n\nFor two decades, software development moved at a human pace where developers wrote code, peers reviewed it, and security teams tested it on a schedule. AI coding assistants compressed that cycle, and coding agents are now changing who does the work. Forrester frames the shift: \"AI coding agents are changing how software is built, moving from developer assistants to active participants in development workflows.\"\n\nAdoption has moved well past the pilot stage. In the Stack Overflow 2026 Developer Survey, 66% of developers who use AI work in coding agents, and 73% of those using AI coding assistants or agents use them daily. As a result, the developer's role is shifting from writing every line to orchestrating the agents that write it.\n\nEach of those agents brings its own supply chain; it installs packages, connects to MCP servers, loads skills, and invokes tools the security team may never have reviewed. Because it can also run commands, edit files, and access sensitive data, its actions need to be governed as much as its code needs to be tested. In our view, security models built to scan code after it is written were not designed to govern the systems creating it.\n\nAttackers are moving at machine speed too\n\nIn 2025, Anthropic's threat intelligence team disrupted an espionage campaign in which AI carried out an estimated 80 to 90% of tactical operations, with humans in a supervisory role. The CrowdStrike 2026 Global Threat Report puts average eCrime breakout time, from initial access to lateral movement, at 29 minutes, with the fastest observed case at 27 seconds.\n\nThose timelines change how teams should think about their vulnerability backlog. Pull request queues, ticket triage, and quarterly pentests were designed around attackers who moved slower than the fix. Most backlogs consist of low- and medium-severity findings, deprioritized one at a time. AI makes it cheap to chain several of those minor issues into a critical exploit path, so the backlog now functions as an attack surface rather than deferred cleanup.\n\nThe pressure is also building inside the codebase; Snyk\u2019s product data shows new critical and high-severity issues detected grew 10x in the past year, and roughly eight new issues are introduced for every one remediated. When risk is created faster than it is fixed, the answer is a different operating model: security agents that fix continuously, guardrails inside the agent workflow, and adversarial testing that proves controls hold\n\nAI applications are reaching production faster than governance\n\nTeams are shipping AI applications and agents into production faster than governance processes can keep pace with. Many security leaders are still working to answer basic questions about their AI estate:\n\nWhich models, agents, and MCP servers are running, and what data can they reach?\n\nWhich skills were pulled from public registries, and who approved them?\n\nCould you audit what a given agent did last week?\n\nThis is shadow AI at enterprise scale. Its risks, such as prompt injection, excessive agency, and data leakage, are behavioral: they live in an agent\u2019s decisions as well as its code, which is why code scanning alone can\u2019t surface them. Model choice is part of that risk. In Snyk\u2019s 2026 State of Agentic AI Adoption, Volume III, the lowest-capability models averaged 501 on decision override, a 0 to 1,000 score, while the most capable models averaged 45, a gap of more than 10x. Roughly a third of the scored model references in US environments fall in that lowest group. Governing them starts with a live inventory of the AI estate, including which models are in play, and policies that apply before an agent acts.\n\nWhy this evaluation matters\n\nIn our view, Forrester's evaluation reflects these shifts in operating model, and it assessed agentic development security across the full span of AI-driven development: the code agents produce, the agents and the components they pull in, and the AI applications teams build. Forrester asks buyers to weigh three considerations:\n\nVisibility and governance of agentic development\n\nVerification of AI-generated code and AI applications\n\nAI risk reduction at agentic speed\n\nTeams now need coverage across all three, on one platform that shares context between them, and that is the standard we have been building toward.\n\nA decade of conviction, pointed at where software is created now\n\nSnyk has operated on a core belief for more than a decade: security belongs where software is created. We believe agentic development moves that point of creation inside the agent workflow, and that is where the Snyk AI Security Platform is built to operate. Forrester\u2019s report states that \"Snyk articulates a farsighted vision to secure AI-written code, the agents that run it, and the applications they build, while advancing secure-at-inception development and governance.\"\n\nOn capabilities, the report states that \"Snyk brings security into developer and AI coding agent workflows through autofix and coding guardrails that secure AI- and human-generated code and block risky agent actions.\" It also notes that Snyk's \"strong AI dynamic testing uncovers business logic flaws and vulnerability chains and validates findings with working exploits.\"\n\nHow Evo by Snyk secures each layer of AI-driven development\n\nLast year, Snyk expanded the Snyk AI Security Platform with Evo by Snyk, a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build. A validation layer tests all three.\n\nEvo Agentic AppSec: Secure the code artifact. AI security agents that find, fix, and block vulnerabilities at the speed agents write code, with every result verified independently. This includes Snyk Secrets for blocking leaked credentials.\n\nEvo Agentic Development Security (ADS): Protect the AI workforce. Governs what AI coding agents use, what they do, and what they generate, from the MCP servers and skills they pull in to the code they write. This includes Snyk Studio for real-time guidance in AI coding workflows.\n\nEvo AI-SPM: Govern every AI app you build. Discovers and assesses risk of the models, agents, skills, and MCP servers in your software, generates a live AI-BOM, and turns AI policy into enforceable controls.\n\nEvo Continuous Offensive Security (COS): Validate every loop. Continuously tests applications and AI agents, leveraging Agent Red Teaming, and returns validated proof of what an attacker could actually exploit, so no loop grades its own work.\n\nAs AI takes on more of the work of building software, we believe its output needs a separate, deterministic layer to verify it. That is why Snyk pairs frontier AI reasoning with our deterministic engines and ten years of security intelligence, so organizations can adopt AI at full speed and stay accountable for what they ship.\n\nWhat this means for teams building with AI agents\n\nForrester's take: \"Snyk is a good fit for enterprises that want to accelerate agentic development while embedding security directly into agent workflows.\" For teams evaluating this market, three questions help separate tools built for agentic development from tools adapted to it:\n\nGovernance: Can you see and control what your agents use, what they do, and what they generate before it ships?\n\nRemediation: Is your fix rate keeping pace with your rate of new risk, across new code and the existing backlog?\n\nProof: What independent evidence shows your controls hold against a real attacker?\n\nWe are grateful to our customers, partners, and the developer community, whose feedback shapes the platform every day. We will keep investing inside the agent loop, where software is now created. Our mission remains the same: unleash AI innovators, securely.\n\nWant the full picture of how Forrester evaluated this market? Get your complimentary copy of the report.\n\nCurious how Snyk secures code, agents, and AI applications in your environment? Talk to an expert to see the platform in action.\n\nSEE EVO IN ACTION\n\nSecure AI adoption at scale with Evo\n\nGet a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.\n\nTalk to an expert\n\nAbout Forrester\n\nForrester does not endorse any company, product, brand, or service included in its research publications and does not advise any person to select the products or services of any company or brand based on the ratings included in such publications. Information is based on the best available resources. Opinions reflect judgment at the time and are subject to change. This report is part of a broader collection of Forrester resources, including interactive models, frameworks, tools, data, and access to analyst guidance. For more information, read about Forrester's objectivity here."
     },
     {
+      "id": "7e823ac962c2",
+      "story": "7e823ac962c2",
+      "podcast": false,
+      "date": "2026-11-03T08:00:00+00:00",
+      "category": "Business & Industry News",
+      "vendor": "CrowdStrike",
+      "source": "Google News: Deloitte",
+      "title": "CrowdStrike and Deloitte Expand AI Security Partnership to Transform How Enterprises Detect Cyber Threats",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JLTVpbVpQRzRScjItWFFHdHdyeC1ZSDFVYVU4S0t1ZS1wMGVCRUw4cGNEYkhOQjBlQU0tM2kyZjhkb2ticnMwdVZTaWJ2ZU1RampfWkFHT2prSEJZM1g5ekxhT2VGU0gyNVBWNm1BZDRwb1Q1amhtclBPbUo1cTTSAYQBQVVfeXFMUGprSnhZbDJ2aTdqdTl4Ny1sM1NXUGJxNDd2UXFRSjFJQkN0RDA0OG1ydmQtT0xsSmV0djUxNzdGTFVIalZYMTIwZi11S0ljSS1wQUhIWlVaWndPRzRDNHBOTEVVOVd1bzI5bWRFUDQ0Z19CUHdiY2lPbDJTXzdkT1dDZlI4?oc=5",
+      "context": "",
+      "modules": [
+        "AI Security"
+      ],
+      "full_text": ""
+    },
+    {
       "id": "8e9e869d6402",
       "story": "8e9e869d6402",
       "podcast": false,
@@ -954,22 +1003,6 @@
       "context": "",
       "modules": [
         "N/A"
-      ],
-      "full_text": ""
-    },
-    {
-      "id": "38b3d00b57b6",
-      "story": "38b3d00b57b6",
-      "podcast": false,
-      "date": "2026-11-03T00:00:00+00:00",
-      "category": "Business & Industry News",
-      "vendor": "",
-      "source": "OpenAI Blog",
-      "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-      "link": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-      "context": "",
-      "modules": [
-        "AI Security"
       ],
       "full_text": ""
     }

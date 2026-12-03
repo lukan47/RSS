@@ -1,4 +1,473 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+430ee737375d,430ee737375d,2026-12-03 00:21 UTC,"Policy, Legal & Compliance",,Silverfort Blog,Identity Security Posture Management; Vulnerability Management,Article,ARTEX is being used by attackers: What the FBI alert means for your Identity Security,https://www.silverfort.com/blog/artex-is-being-used-by-attackers-what-the-fbi-alert-means-for-your-identity-security/,"Identity is an attacker’s golden ticket (pun intended), here’s why Typically, an established security stack includes vulnerability management with a patching cadence, AppSec, a...","On November 13, the FBI issued a FLASH alert on ARTEX, an open-source, AI-driven penetration testing framework that attackers have turned into an intrusion engine. And this week, they launched Countershift, a campaign to raise awareness and guide people on what to do to stop AI attacks—which includes a ton on identity security, but more on that later. The biggest takeaway from the alert: in some cases, attackers went from picking a target to privileged access in under three hours.
+
+We’ve heard anecdotally throughout our network that many people are being attacked by ARTEX, even smaller companies that are typically less likely to be targeted. And the FBI says in one campaign, attackers abused a ConnectWise supply chain compromise to try their luck against more than 2,250 downstream Microsoft 365 tenants. Microsoft says they’ve also stolen AI model keys and fed them right back into the framework to hunt for more keys.
+
+All of this makes ARTEX incredibly noisy, throwing off a lot of traffic that can set off alerts, which makes it hard to tell what matters. And the tool moves so fast that by the time a human looks at the alert, the attacker may already own the domain. Detection tells you the attacker is in. It doesn’t stop them from going deeper.
+
+So the question isn’t whether you can spot an attacker using ARTEX. It’s how fast you can stop one.
+
+Identity is an attacker’s golden ticket (pun intended), here’s why
+
+Typically, an established security stack includes vulnerability management with a patching cadence, AppSec, a firewall, endpoint protection, data security, a SOC to process threat intel, and more. It’s the minimum for a viable security program, yet historically Identity Security hasn’t been on that list. Not because it doesn’t matter, but because identity has mostly been treated as a business enabler.
+
+IT provisions access so people can do their jobs, and the original intent behind an identity program is to connect people to systems, and systems to systems, not a security control. Attackers know this, and they exploit it. Once they have legitimate credentials, they can navigate throughout an organization without triggering any alerts.
+
+We’ve said it before (and we’ll say it again): most of these attacks move through identity. It’s the easiest path to their success. ARTEX and tools like it go after Active Directory (AD) misconfigurations, sloppy account hygiene, tokens, API keys, and any number of identity gaps. Attackers don’t need a zero-day when an orphaned service account with excessive privilege will work just fine. AI just finds that account faster than any human. Securing identity should be treated like any other part of your infrastructure, but it isn’t. With AI attacks, that has to change.
+
+AI attacks are forcing us to rethink identity: how do we turn identity from a security liability into a security asset?
+
+Why you can’t see the identity problem in front of you
+
+Most organizations have an incomplete view of their identity risk, even when they go looking. Let’s take Active Directory, for example, since ~90% of enterprises worldwide use it. AD tells you what’s configured, but it doesn’t tell you what’s happening. It was never built to track it as it happens.
+
+So you’re left guessing. Most orgs have had multiple generations of AD admins, and each one inherited it from the last. By definition, no one owns it. Who has access to what? Which accounts are stale? Which service accounts are safe to touch? Is this a legitimate authentication request, or not?
+
+The authentication data is fragmented and logons are scattered across domain controllers, and nothing stitches it into one story per identity. Query Active Directory and you’ll see who’s in the privileged groups. To find the rest, you have to dig into the rights users were assigned directly in Group Policy. Multiply that across every domain, every legacy system, and every service account created by a developer who left two roles ago. You get a category of risk that’s structurally invisible to the tools most companies already run. Visibility into what you’ve got is priority number one, but most tools can’t give it to you. Silverfort can (shocking, we know).
+
+Active Directory Security Readiness Assessment
+
+Take the free, 4-minute assessment to find out where attackers see opportunity.
+
+Get started
+
+Beyond AD, NHIs across the board are hard to track: API keys, machine identities, tokens, secrets, and more. Ownership is unclear and it’s anyone’s bag on who’s watching them. And when one shows up somewhere it shouldn’t, the honest answer is usually that something got messed up along the way and nobody caught it.
+
+Why faster patching and detection won’t cut it in the AI era
+
+Patching isn’t going away. It will keep mattering, and faster patching is a good thing. But it’s a treadmill: find a vuln, patch a vuln, find a vuln, patch a vuln. AI speeds up the finding, and your team can only run so fast, and faster patching can be the culprit for outages because not enough regression testing.
+
+And, it gets harder the older your environment is. With legacy systems, you never know what the ripple effect of patching will be. Last month, the NSA’s classified internal network went down after the agency applied a patch for major vulnerabilities. The Director of National Intelligence said the patching left some systems unable to come back up.
+
+These threats move so fast that detection is too slow. They just need to move on to the next system before anyone responds. Under three hours from target to privileged access leaves very little room for an analyst to triage, escalate, and act.
+
+That’s why security controls have to shift to runtime and real time. You may not beat the model, but you can make it work a lot harder by blocking lateral movement and privilege escalation as they happen.
+
+How Silverfort can be your Identity Security control, and stop ARTEX from moving deeper
+
+ARTEX mostly gets as far as the stolen credentials let it. Every hop to a new system, every privilege jump, every move toward your crown jewels requires authentication. Silverfort can put a control in the path each jump.
+
+Identity Security controls such as JIT access stop AI attack tools like ARTEX from being able to succeed
+
+Identity firewall: A decision on every login
+
+Silverfort’s Authentication Firewall sits in the path of authentication across your environment. On-prem, cloud, and hybrid. That includes the legacy systems and protocols that were never built for modern controls. Every access request gets evaluated in real time: who is asking, from where, to what, and how risky it looks. Then the firewall makes a call. Allow it, block it, or challenge it.
+
+That matters here because ARTEX leans on valid credentials to move laterally and escalate. A stolen or guessed credential gets an attacker in the door. The authentication firewall decides whether it gets them any further.
+
+Virtual fencing for service accounts
+
+Attackers love service accounts. AI enabled agents find them fast. They’re often over-privileged, rarely monitored, and they can’t do MFA, so they’ve been the soft spot in most identity programs.
+
+Silverfort learns how each service account normally behaves: which systems it talks to, from which machines, over which protocols. Then it builds a virtual fence around that behavior. Inside the fence, business runs as usual. Step outside it, and the request is blocked. A hijacked service account stops being a master key and becomes a dead end. You get the protection without touching the application or breaking the process it supports.
+
+Just-in-time (JIT) access: Zero standing privilege until required
+
+AI attacks like ARTEX go straight for standing admin rights. With JIT, those rights are off by default, so a stolen admin credential is worth far less. With Silverfort’s Privileged Access Security, an attacker has to ask for access in the moment, and that request can be verified, challenged, or denied.
+
+Step-up authentication as the last layer of defense
+
+When an account tries to do something sensitive, such as reaching a domain controller, touching a crown jewel system, or acting out of character, Silverfort can require step-up authentication in that moment.
+
+A real admin clears it in seconds. An automated agent holding a stolen credential doesn’t have the second factor. The attack chain breaks right at the point where it would have escalated.
+
+And it works across human accounts and, through the controls above, the non-human ones that can’t do MFA on their own. It’s a preventative control that doesn’t depend on someone seeing an alert in time.
+
+How all four Identity Security capabilities come together
+
+Using ARTEX as an example:
+
+ARTEX lands with a valid credential. The authentication firewall evaluates the next request and challenges or blocks anything out of pattern.
+
+ARTEX goes after a service account. The virtual fence blocks every move outside its normal behavior.
+
+ARTEX goes after a human account with admin rights. JIT will prevent its use because its disabled by default.
+
+ARTEX tries to reach privileged systems. Step-up authentication stops it cold, because a machine can’t pass it.
+
+AI attackers like a weaponized version of ARTEX try to abuse identities to infiltrate an environment, but inline Identity Security controls stop the attack at runtime
+
+Detection still matters. But prevention at the identity layer is what decides whether this is a noisy alert or a full-blown breach.
+
+RESEARCH BLOG
+
+Understand the ARTEX AI attack framework: Digging into the source code
+
+Read now
+
+Six things to do now to shore up identity against AI attacks
+
+If you don’t have Silverfort (yet), there’s a few things you can do right now to shore up your defenses.
+
+1. Treat identity as your biggest attack surface, because it is. Attackers take the path of least resistance. Map how one could move through your organization. Identify your crown jewels and the access paths that lead to them. Figure out how NHIs connect to human users, or use human credentials, and lock those down. Limit the number of admins who can reach your crown jewels.
+
+2. Understand every asset and identity, human and non-human. Companies with a good picture of their assets and identities fare better in an incident. That’s what Chris Linklater of Mandiant said on a recent Identity Decoded podcast. You can’t protect what you can’t see, and you can’t see it by querying the domain alone. Start with what you have: run AD visibility and Group Policy tools to get the full picture, then act. Communicate and coordinate disablement to get to least privilege.
+
+3. Enforce inline access controls. Look for a solution (ahem, Silverfort) that lets you control access across every identity type: human, non-human, service account, AI agent. Seek out JIT access for privileged accounts, step-up authentication, and virtual fencing of service accounts. Use conditional access and step-up to harden the path to your sensitive assets.
+
+4. Invest in identity segmentation. Pair network segmentation with identity segmentation. More often than not, identity is what lets an attacker cross the boundary. Together, they give you a stronger defense in depth strategy. Put an identity block between two data centers, for example. And protect your domain controller. Plenty of teams are scared to lock down their DC because it might break access. But once your DC is pwned, everything is owned. Take the time to put controls on it while keeping access flowing.
+
+5. Run an AI-powered red team against yourself. Why wait for an AI-powered attack? Use a frontier model to find your weak spots. Prompt it to run an engagement against you and see where a real attacker would go. Take the results and work backwards to harden your systems.
+
+6. Create some identity decoys. Design a service account honeypot: a decoy that looks like a real service account, complete with a believable name, a registered SPN, and a lived-in description, but has no privileges and no legitimate use. Because nothing real should ever request its Kerberos ticket or try to log in with it, any activity (like a Kerberoasting attempt) is a near-zero-false-positive signal that someone is already inside. It tells you an attacker is poking around, but it can’t show you which real accounts are exposed or stop the next authentication, which is why it works best alongside visibility and enforcement at the identity layer.
+
+The uncomfortable truth: Identity Security isn’t optional anymore
+
+Identity is the attack plane of choice for hackers, human and AI. Frontier models can now do in minutes what used to take a skilled attacker days: find the misconfigured account, the excess privilege, the odd token, the stale credential nobody remembered to revoke.
+
+ARTEX is the proof that this isn’t theoretical. It’s open source, it keeps spreading through forks and copies, and it’s cheap to run. Safeguards on one model don’t slow down attackers using another.
+
+The fundamentals don’t change. Get visibility. Assign ownership. Secure administrative access. Tier your protection. Clean up the account mess. And put controls at the identity layer that stop an attacker in the moment, not after the alert.
+
+AI ATTACK LAB
+
+Don't just read about AI attacks. See how they really work.
+
+Watch an AI attacker find and pursue multiple paths at once
+
+See identity weaknesses chain into environment compromise
+
+Witness inline, runtime controls end the attack
+
+Enter the AI Attack Lab
+
+The post ARTEX is being used by attackers: What the FBI alert means for your Identity Security appeared first on Silverfort."
+daac16007fe3,25d21da761c6,2026-12-02 22:03 UTC,"Policy, Legal & Compliance",,Databreaches.net,Data Security Posture Management,Article,Lawmakers Probe Data Security at ID Verification Firms,https://databreaches.net/2026/12/02/lawmakers-probe-data-security-at-id-verification-firms/,"Brian Krebs reports: Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data...","Brian Krebs reports: Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two..."
+123b2bfe70d8,123b2bfe70d8,2026-12-02 22:59 UTC,"Policy, Legal & Compliance",,The Register Security,AI Security,Article,"NSA pushes post-quantum cryptography, but quantum computers not the cause",https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095,"According to Anthropic, its unreleased Claude models helped develop a theoretical quantum attack on mathematical problems underpinning a couple of post-quantum cryptography...","For years, we've been hearing that powerful quantum computers could make much of today's public-key cryptography obsolete. Now, the US National Security Agency would like to inform you that, given recent AI advances, efforts to adopt post-quantum cryptography (PQC) need to accelerate ""immediately."" The NSA made the request in a cybersecurity advisory published on Wednesday. While quantum researchers are still wrestling with persistent error correction challenges, AI developers are making advances in cryptographic research that have given the agency another reason to hurry. “Frontier [A]I companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use,” the NSA said. “This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information.” In other words, yes, quantum computing is still a concern, but advances in AI-assisted cryptanalysis are adding to the urgency. The agency is calling on national security system owners and operators to “prioritize implementation of Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), identify quantum-vulnerable cryptographic dependencies and establish modernization plans.” The advisory comes mere days after Anthropic disclosed cryptographic research that, while posing no immediate practical threat, suggests AI could accelerate advances in cryptanalysis. According to Anthropic, its unreleased Claude models helped develop a theoretical quantum attack on mathematical problems underpinning a couple of post-quantum cryptography standards. “The results do not have practical, real-world consequences for today’s security systems,” Anthropic said of its research. The NSA seems aware of that fact, but it’s not taking chances. In a joint statement published on Wednesday with the Office of the National Cyber Director and CISA, the NSA said that frontier model mathematical capabilities are still a huge concern. “The latest generation of [A]I models—so-called ‘frontier’ models—developed by U.S. companies has demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics,” the trio said in their joint statement. “These problem-solving capabilities have real implications for the digital security systems … that secure our communications systems and other digital infrastructure.” Quantum computers are not mentioned as a threat anywhere in the joint statement, but accelerating the US transition to PQC is. Quantum computing has been moving along, mind you, with some experts putting the technology solidly into the ""not if but when"" category, but quantum folks are still trying to correct persistent errors and scale up their systems, much less break widely used public-key cryptography. Meanwhile, AI-assisted cryptanalysis is making progress, and it's happening fast enough for the NSA to try to light a fire under everyone's butts. “Our current assessment, in consultation with these technology companies, is that recent [A]I advances do not present an immediate and widespread threat to … cryptography,” the trio said in the joint statement. Rapid evolution of AI capabilities, the NSA adds, means people have to get moving. “It is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities,” the trio added – with advances in AI, mind you, giving Uncle Sam another reason to prepare for the quantum era. Huntress cybersecurity advisor Bryson Byrd says that it’s a welcome bit of foresight from a federal agency on a problem that’ll be there either way. “The public discussion around Anthropic’s recent post-quantum cryptography research has generated significant concern, but the paper does not mean encryption will break overnight,” Byrd said in a statement to The Register. “It does reinforce why preparation matters, and these government steps are a move in the right direction.” What remains an open ended question, Byrd added, is whether the feds can move fast enough to keep up with the AI frontier. ®"
+7733e44761c7,7733e44761c7,2026-12-02 20:20 UTC,"Policy, Legal & Compliance",,Cyble,Compliance Management; Data Security Posture Management,Article,"The Saudi and UAE 2027 Cyber Compliance Calendar: NCA, SAMA, UAE IAS",https://cyble.com/blog/saudi-and-uae-cyber-compliance-2027/,"Cyble maps external attack surfaces and tracks the threat activity aimed at them, including exposed services, leaked credentials, lookalike domains and vulnerabilities under...","The first hard cyber deadline of 2027 in the Gulf isn't a cybersecurity framework at all. It's March 31, when the Saudi Central Bank (SAMA) expects the banks and other institutions it supervises to finish a quantum computing risk assessment and the action plans that go with it. By then the UAE Central Bank's four-hour incident reporting rule will have been in force for six months, and Saudi Arabia's first cyber controls for ordinary private companies for more than a year.
+
+Most compliance guides describe these rules one at a time, and many still describe versions that have been replaced. That hides the problem a security leader actually has. In 2027 the Saudi and UAE rules move on different clocks. Some dates are fixed in law, others are widely repeated but legally shaky, and a company operating in both countries can answer to five regulators at once.
+
+We are putting Saudi Arabia's National Cybersecurity Authority (NCA), SAMA and the UAE's Information Assurance (IA) Standard on one calendar. It separates the dates you can plan around from the ones still moving, shows which rules apply to which kind of organization, and checks claims circulating online against what regulators have published.
+
+Newer than most guides. Three recent developments are missing from most Gulf compliance guides. The NCA published its final penalty table on Oct. 30, so the penalty schedule is no longer a draft. SDAIA opened a consultation on Oct. 6 to remove the harm threshold from the PDPL's 72-hour breach notice. And the UAE Central Bank's new regulation adds a 72-hour tier for high-severity incidents on top of the four-hour notice.
+
+The calendar
+
+The regimes in brief
+
+Regime
+
+Who it covers
+
+What to know
+
+Saudi Arabia
+
+NCA ECC-2:2024
+
+Government agencies, their affiliates, and private owners, operators and hosts of critical national infrastructure
+
+108 main controls in four domains, replacing the 114 in five under ECC-1:2018. Industrial control systems moved to the OT controls; data localization moved to the National Data Management Office.
+
+NCA NCNICC-1:2025
+
+Private companies that aren't critical national infrastructure
+
+Class A (over 250 employees or SAR 200 million in revenue) takes all 65 main controls. Class B (six to 249 employees) has 26 mandatory.
+
+SAMA Cyber Security Framework
+
+Banks, insurers and reinsurers, financing companies, credit bureaus and financial market infrastructure
+
+Version 1.0 (May 2017) is in force, with maturity level 3 as the minimum. New requirements arrive by circular.
+
+PDPL (SDAIA)
+
+Organizations processing personal data within the law's scope
+
+Fully enforceable since Sept. 14, 2024. 72-hour breach notice where harm is likely. Fines to SAR 5 million per violation, doubled for repeats.
+
+United Arab Emirates
+
+UAE IA Standard v2.1
+
+Federal government entities and critical information infrastructure
+
+Published by the UAE Cyber Security Council in November 2025. Replaced the IA Regulation v1.1 that the telecoms regulator issued in March 2020.
+
+CBUAE C 1/2026
+
+All licensed financial institutions
+
+In force since Sept. 14, 2026. Article 8 covers ICT and cybersecurity. Four-hour and 72-hour notice tiers.
+
+UAE PDPL
+
+Mainland UAE organizations
+
+Federal Decree-Law No. 45 of 2021. The DIFC and ADGM financial free zones have their own data protection laws.
+
+What's fixed: the dates and duties you can plan around
+
+SAMA's quantum deadlines
+
+On Aug. 27, 2026, SAMA issued Circular 482021280, telling the institutions it supervises to prepare for quantum computing risk, starting with their cryptography. Procedures to identify and classify all cryptographic assets are due by Dec. 31, 2026. An enterprise-level quantum risk assessment and its action plans are due by the end of the first quarter of 2027, which makes March 31 the working date. The circular sets no deadline for finishing a move to post-quantum cryptography.
+
+The NCA's penalty table is final
+
+The NCA published its table of violations and penalties on Oct. 30, 2026, after a consultation that ran from June 24 to July 24. The statutory ceiling is SAR 25 million, set in the regulatory enablers issued by Royal Decree M/117. Okaz, the Saudi daily, reported that the Board-approved table sorts entities into four sizes, so minimum and maximum fines differ.
+
+The SAR 25 million figure applies to practicing first-level cybersecurity activity without a license, where a large company faces SAR 5 million to SAR 25 million. Failing to comply with national cybersecurity controls, policies, frameworks and standards, including risk management and managed SOC requirements, carries fines up to SAR 5 million for large entities, SAR 1 million for medium, SAR 100,000 for small and SAR 60,000 for micro. Ignoring NCA alerts, vulnerability notices and incident-response directions sent through the Haseen portal within the set periods is a high-severity violation with the same ceilings. For a large company, a control gap tops out at SAR 5 million, not the SAR 25 million that circulates online.
+
+The UAE Central Bank's rules are live
+
+CBUAE C 1/2026 has applied since Sept. 14, 2026. A licensed institution must notify the Central Bank within four hours of an event that significantly affects critical operations, and within 72 hours of any high-severity incident under its own classification criteria. Material changes to critical operations need 30 calendar days' notice, an external expert's report and the Central Bank's written no-objection. The regulation replaces Circular 163/2018, so any policy that still cites the old rules is out of date. 2027 is the first full year supervisors will test against it.
+
+NCNICC and ECC-2 have no grace period
+
+The NCA hasn't published a compliance deadline for NCNICC-1:2025. Companies are expected to self-assess, keep evidence and be ready for an audit; law firm Al Tamimi notes the NCA can assess compliance at any time without advance notice. Treat 2027 as the year a Saudi company's first NCNICC evidence pack is expected to exist.
+
+ECC-2:2024 frames compliance as continuous and assessed through self-assessment, compliance tool reports and field audits. The NCA announced inspection visits on Sept. 8 to national entities and critical infrastructure operators, checking compliance with security alerts, regulatory requirements and licensing. If your program is still mapped to ECC-1:2018's five domains, it is mapped to a document that no longer applies. ECC-2 also made every cybersecurity position, not only senior ones, a role for full-time, qualified Saudis, added DDoS protection, and named SPF, DKIM and DMARC for email where ECC-1 gave SPF as an example.
+
+The Saudi breach clock is 72 hours, when harm is likely
+
+Under the PDPL's implementing regulations, a controller must notify SDAIA within 72 hours of becoming aware of a breach that may harm personal data or data subjects, or conflict with their rights and interests. SDAIA's committees announced 48 decisions in January 2026, and decisions reported in June included penalties for not notifying within 72 hours.
+
+The UAE IA Standard v2.1 is the current baseline
+
+For federal entities and critical information infrastructure, the Cyber Security Council now owns the standard. Programs built on the 2020 IA Regulation v1.1 need re-mapping. Some guides say the Council collects compliance evidence through a National Information Assurance Platform (NIAP). We couldn't confirm that from a Council source, so check the Council's site before building a process around it.
+
+What's still moving
+
+The UAE PDPL's Jan. 1, 2027 date has weak footing
+
+Law firms and consultancies widely cite Jan. 1, 2027 as the date for full compliance with the federal data law. The footing is thin. The UAE Legislation portal lists the law with no executive regulations, and independent trackers say they haven't been issued. Some guides cite a 2023 Cabinet decision as the regulations; we couldn't tie it to an official instrument. When the regulations do appear, the law gives companies six months to comply. Use Jan. 1, 2027 as a working deadline, and get legal advice on which instrument actually sets it.
+
+SDAIA wants to drop the harm threshold
+
+SDAIA opened a consultation on Oct. 6 on amendments to the PDPL's implementing regulations. It closed on Nov. 5. The draft would require notice to SDAIA within 72 hours of any personal data breach, damage or unauthorized access, whether or not harm is likely. The harm threshold for telling affected individuals would stay. A final text could arrive at any time, so build the playbook around the stricter rule.
+
+Tools, circulars and Council guidance
+
+ECC-2:2024 says the NCA will issue an assessment and compliance tool. Check the NCA portal for the current version before your next self-assessment instead of reusing the ECC-1 workbook. SAMA changes its rules by circular, so assign someone to watch the Rulebook; a 2027 circular could add a deadline. SAMA's framework text provides for new versions, but claims of a 2026 edition don't match anything SAMA has published that we could find. The UAE Cyber Security Council issued IA Standard version 2 in 2025 and 2.1 in November, and further guidance is likely through 2027.
+
+Which rules apply to you
+
+Most confusion in the region comes from one question: which framework covers my organization? The short answer for the common cases:
+
+If you are
+
+Your core cyber rules
+
+Data and incident rules to add
+
+A Saudi government entity or critical infrastructure operator
+
+NCA ECC-2:2024, plus OT, cloud or sector controls where they apply
+
+PDPL; 72-hour breach notice to SDAIA where harm is likely
+
+A Saudi private company that isn't critical infrastructure
+
+NCA NCNICC-1:2025: all 65 controls for large companies, 26 mandatory for SMEs from six employees
+
+PDPL
+
+A Saudi bank, insurer, finance company or other SAMA-supervised institution
+
+SAMA Cyber Security Framework at maturity level 3 or above, plus SAMA circulars such as the quantum circular; NCA controls where you are designated critical infrastructure
+
+PDPL
+
+A UAE federal entity or critical information infrastructure operator
+
+UAE IA Standard v2.1
+
+Emirate-level rules may add more, such as Dubai's Information Security Regulation for Dubai government entities
+
+A UAE onshore bank, insurer, payment provider or other licensed financial institution
+
+CBUAE C 1/2026; payment service providers must also meet the UAE IA Standard as a minimum
+
+Four-hour and 72-hour notices to the Central Bank; UAE PDPL
+
+A firm in the DIFC or ADGM
+
+The DFSA's or FSRA's own rules, not the Central Bank's onshore regime
+
+The free zone's own data protection law
+
+A UAE private company outside critical infrastructure
+
+No mandatory IA Standard, though government and critical infrastructure customers often pass it down by contract
+
+UAE PDPL
+
+The hard case is the company in both countries. Picture a payments fintech licensed in Riyadh and Dubai. It answers to SAMA's framework and quantum deadlines, the NCA's controls, SDAIA's 72-hour breach rule, the Central Bank's four-hour and 72-hour notices, the UAE IA Standard as a baseline and the UAE PDPL. One incident that touches both operations can start a four-hour clock in Dubai and a 72-hour clock in Riyadh, alongside SAMA's own reporting requirements. Decide in advance who classifies an incident in each country and who files each report. There won't be time to work it out on the day.
+
+Reality check: what's verified and what's just repeated
+
+Gulf compliance content has a sourcing problem. Deadlines and penalties get copied from page to page until nobody can say where they came from. Here is how common claims hold up.
+
+Claim
+
+Status
+
+What the record shows
+
+SDAIA has issued dozens of PDPL enforcement decisions
+
+Verified
+
+SDAIA announced 48 decisions in January 2026, published in aggregate without naming entities.
+
+SDAIA penalized organizations for late breach notification
+
+Verified
+
+Decisions reported in June 2026 included failing to notify SDAIA within 72 hours.
+
+The NCA has begun inspection visits
+
+Verified
+
+The NCA announced visits on Sept. 8, 2026, to national entities and critical infrastructure operators.
+
+The NCA penalty schedule is still a draft
+
+Updated
+
+The NCA published the final table on Oct. 30, 2026, after the July consultation.
+
+NCA fines reach SAR 25 million
+
+Updated
+
+True as the statutory ceiling, mainly for unlicensed cybersecurity activity. Control gaps top out at SAR 5 million for large entities.
+
+UAE businesses must meet new Cyber Security Council directives by Dec. 31, 2026, with fines up to AED 3 million
+
+Not traceable
+
+No published Council instrument sets this deadline or penalty. AED 3 million appears in the UAE cybercrime law, not in a Council directive.
+
+UAE large enterprises must comply by Q2 2027, financial firms by Q3 and SMEs by Q2 2028
+
+Not traceable
+
+Appears in some guides with no regulation number behind it.
+
+SAMA published a new 2026 edition of its Cyber Security Framework
+
+Not supported
+
+SAMA's Rulebook lists version 1.0 (May 2017) as in force. New requirements arrive by circular.
+
+The ECC has five domains and 114 controls
+
+Outdated
+
+That describes ECC-1:2018. ECC-2:2024 has four domains and 108 controls.
+
+Two lessons. In Saudi Arabia, enforcement is real on both fronts: SDAIA has penalized data protection failures since 2025, and the NCA now has a published penalty table and has begun inspection visits. And for any Gulf deadline you can't tie to a named instrument, such as a circular number, a decree or a Cabinet decision, assume it isn't a deadline until you can.
+
+A 2027 plan in six moves
+
+Map scope entity by entity, country by country. Use the table above for every legal entity you run in Saudi Arabia and the UAE. A group can have one entity under ECC-2, another under NCNICC and a third under CBUAE.
+
+Start the quantum work now if SAMA supervises you. Cryptographic asset procedures are due Dec. 31, 2026, and the enterprise risk assessment and action plans by March 31, 2027. Finding every certificate, key and algorithm in a bank takes longer than a quarter.
+
+Retire the old versions. Replace references to ECC-1:2018, the UAE IA Regulation v1.1 and CBUAE Circular 163/2018 in policies, control mappings and audit workpapers. Assessors notice when a program is mapped to a document that no longer applies.
+
+Write one incident playbook for both countries. List each clock: four hours and 72 hours to the Central Bank, 72 hours to SDAIA, and SAMA's own requirements. Name who classifies and who files in each country, and keep one incident record that feeds every report.
+
+Build evidence, not just policies. ECC-2 asks for demonstrated compliance, NCNICC expects self-assessment backed by evidence, and the NCA is already visiting entities. Assume an inspector will ask to see a control working.
+
+Track the moving items by instrument number. Keep a short register of the UAE PDPL's executive regulations, SDAIA's amendments to the PDPL regulations, new SAMA circulars, Cyber Security Council guidance and the ECC-2 assessment tool, each linked to the regulator's own text. If a deadline has no instrument behind it, it stays out of the register.
+
+Frequently asked questions
+
+What is NCNICC-1:2025, and who has to comply?
+
+NCNICC-1:2025 is the NCA's set of cybersecurity controls for private companies that aren't critical national infrastructure. The NCA adopted it on Dec. 28, 2025. It has 65 main controls. Class A companies, with more than 250 employees or more than SAR 200 million in revenue, must apply all of them. Class B companies, with six to 249 employees or SAR 3 million to SAR 200 million in revenue, have 26 mandatory controls. No separate compliance deadline has been published.
+
+What changed in NCA ECC-2:2024?
+
+ECC-2:2024 replaced ECC-1:2018. It has four domains and 108 main controls where ECC-1 had five and 114. Industrial control systems moved to the separate OT controls, data localization moved to the National Data Management Office, and new requirements cover DDoS protection and SPF, DKIM and DMARC. Control 1-2-2 now requires all cybersecurity positions, not only senior ones, to be held by full-time, qualified Saudis.
+
+What are SAMA's quantum computing deadlines?
+
+SAMA's Aug. 27, 2026 circular requires supervised institutions to have procedures to identify and classify cryptographic assets by Dec. 31, 2026, and an enterprise-level quantum risk assessment with action plans by the end of the first quarter of 2027. It sets no deadline for migrating to post-quantum cryptography.
+
+Is NESA compliance the same as the UAE IA Standard?
+
+Yes. NESA compliance refers to the UAE Information Assurance Standard, first published by the National Electronic Security Authority. The UAE Cyber Security Council now publishes it, and version 2.1, dated November 2025, is current.
+
+What is CBUAE C 1/2026?
+
+C 1/2026 is the Central Bank of the UAE's Operational Risk Management Regulation. It has applied to all licensed financial institutions since Sept. 14, 2026, replacing Circular 163/2018. Article 8 covers ICT and cybersecurity. Institutions must notify the Central Bank within four hours of an event that significantly affects critical operations and within 72 hours of any high-severity incident.
+
+What are the NCA's penalties for non-compliance?
+
+The NCA's statutory ceiling is SAR 25 million. Its penalty table, published Oct. 30, 2026, ties fines to the violation and the size of the entity. Okaz reported that failing to comply with national cybersecurity controls, policies and frameworks carries fines up to SAR 5 million for large entities, SAR 1 million for medium, SAR 100,000 for small and SAR 60,000 for micro. Other penalties include warnings, license suspension or revocation, and suspension of services.
+
+How fast must I report a breach in Saudi Arabia and the UAE?
+
+Under the Saudi PDPL, notify SDAIA within 72 hours of becoming aware of a breach that may cause harm; a draft amendment would remove the harm condition. UAE-licensed financial institutions must notify the Central Bank within four hours of an event that significantly affects critical operations and within 72 hours of a high-severity incident. The UAE federal PDPL has no breach deadline in force because its executive regulations haven't been published.
+
+When is the UAE PDPL compliance deadline?
+
+Jan. 1, 2027 is the widely cited date for full compliance with Federal Decree-Law No. 45 of 2021. We couldn't match it to an official instrument, and the law's executive regulations haven't been published, so confirm the position with counsel.
+
+Evidence starts with knowing what's exposed
+
+Across the Gulf's 2027 rules, the common thread is proof: demonstrated controls under ECC-2, evidence packs under NCNICC, resilience testing under CBUAE C 1/2026. ECC-2's penetration testing control alone covers every service an organization exposes to the internet, from websites and web and mobile apps to email and remote access. You can't evidence controls on assets you haven't found.
+
+Cyble maps external attack surfaces and tracks the threat activity aimed at them, including exposed services, leaked credentials, lookalike domains and vulnerabilities under active exploitation, so security teams in Saudi Arabia and the UAE can show regulators what they monitor and why.
+
+Talk to Cyble. Ask about GCC compliance readiness and see what your external footprint looks like to an attacker, and to an auditor.
+
+Disclaimer: The data and content written in this blog is based on open web information available. Analysts and researchers are advised to confirm once again from original sources.
+
+Sources
+
+NCA, Essential Cybersecurity Controls (ECC-2:2024)
+
+NCA, penalty table published (Oct. 30, 2026, Arabic)
+
+NCA, consultation on violations classification and penalties (June 24, 2026)
+
+NCA, inspection visits (Sept. 8, 2026)
+
+Okaz, report on the NCA penalty table (Arabic)
+
+Al Tamimi, NCNICC-1:2025
+
+Uniqus, NCNICC-1:2025 control structure
+
+Digital Policy Alert, NCNICC adoption on Dec. 28, 2025
+
+Uniqus, SAMA quantum circular 482021280
+
+PostQuantum, SAMA quantum circular: crypto inventory by Dec. 31
+
+SAMA Rulebook, Cyber Security Framework maturity model
+
+CBUAE Rulebook, Operational Risk Management Regulation, Article 8
+
+Trowers & Hamlins, UAE Central Bank raises the bar on operational risk
+
+Gulf News, UAE overhauls bank risk rules
+
+CBUAE Rulebook, Retail Payment Services and Card Schemes Regulation (IA Standard minimum)
+
+KPMG UAE, UAE IA Standard v2.1
+
+Okaz, SDAIA committee decisions including late breach notification (Arabic)
+
+IAPP, SDAIA steps up PDPL enforcement
+
+Akin, SDAIA proposed amendments to the PDPL regulations (Oct. 6, 2026)
+
+Clyde & Co, SDAIA draft amendments to the PDPL
+
+NHIMG, UAE PDPL status of executive regulations
+
+DataGuidance, UAE federal data protection overview
+
+The post The Saudi and UAE 2027 Cyber Compliance Calendar: NCA, SAMA, UAE IAS appeared first on Cyble."
+76939a17dc97,76939a17dc97,2026-12-02 20:30 UTC,"Policy, Legal & Compliance",,The Register Security,Compliance Management,Article,Italy fines security firm €2M for watching the watchmen,https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041,"The complaints centered on a tracking feature introduced in July 2017, which pinged guards' locations every two minutes, enabling the company to reliably track and retrace their...","Italy's data protection regulator has fined Sicuritalia €2.055 million for tracking security guards through a smartphone app for nearly nine years without the required workplace approvals or adequate privacy notices. The fine stems from complaints made by three guards employed by Sicuritalia Spa, a private physical security company based in Italy but also operating in Belgium, Germany, and the Netherlands. They relate to the Nav-Net app, which had been deployed on smartphones used by staff tasked with surveillance, emergency response, and the transportation of valuables since July 2014. The complaints centered on a tracking feature introduced in July 2017, which pinged guards' locations every two minutes, enabling the company to reliably track and retrace their movements. In April 2018, the regulator assessed the system and emphasized that Sicuritalia needed a prior union agreement or authorization from the Labor Inspectorate under Article 4 of Italy's Workers' Statute. According to the regulator's decision, Sicuritalia tried unsuccessfully to reach a union agreement and argued that the application of workplace-monitoring rules to security guards was unclear, but continued to operate the feature anyway. Another issue was that the company initially promised to keep the geolocation data for 24 hours only, but later disclosed that deletion was not fully automated, leaving some data retained longer than intended. After labor inspectors in the Parma-Reggio Emilia region investigated the company in 2025 and requested the union agreement for Nav-Net's GPS-tracking feature, it argued it did not need one and that the feature fell under the exemption that applies to essential workplace tools. Italy's National Labor Inspectorate (INL) then got involved, ruling in February 2026 that Sicuritalia's defense was invalid. Sicuritalia obtained local authorization on March 17, 2026, and national authorization on June 26, subject to conditions. It had disabled geolocation on June 3 and subsequently began technical changes to meet those conditions. The national authorization prohibited continuous, generalized, or indiscriminate monitoring and required compliance with data-minimization, proportionality, and retention rules. The authorization limits tracking to organizational, operational, and workplace-safety purposes, and the company is required to retain access logs for at least six months. As the regulator noted, workers did not receive adequate information about the GPS tracking feature, which the company illegally operated between July 2017 and June 3, 2026. Sicuritalia did not immediately respond to our request for comment. ®"
 25d21da761c6,25d21da761c6,2026-12-02 15:17 UTC,"Policy, Legal & Compliance",,Krebs on Security,Data Security Posture Management; Identity Security Posture Management,Article,Lawmakers Probe Data Security at ID Verification Firms,https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/,"These are covert security features that document readers check, and experts warned that a stolen set of these images could function as a template for crafting license forgeries...","Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.
 
 A Nov. 23 letter to top executives at identity verification firms, sent by Sens. Marsha Blackburn (R-Tenn), Katie Boyd Britt (R-Ala) and Andy Kim (D-NJ), and Reps. Kweisi Mfume D-MD), Brian Schatz (D-HI), and Pete Sessions (R-TX).
@@ -761,7 +1230,229 @@ Read More
 Blog
 
 OMB M-26-14: Why Federal Logging Just Got Cheaper, Faster and Harder to Ignore"
-f943d7673ca7,f943d7673ca7,2026-12-02 04:55 UTC,"Policy, Legal & Compliance",Deloitte,Google News: Deloitte,Compliance Management,Article,Deloitte awarded DOJ Criminal Division Compliance Review Support task,https://news.google.com/rss/articles/CBMimgFBVV95cUxObjNSN3JGUlJ0aGJZbTZYSVgxSnpFMVE5VEZHZE1nZ05jZjkzcEVDOGxsMVNXWHJFNDg5Y0JRcjQzR1RubVUyTjktZEc1SzQtVEREbzdBUThoZ1kxb1p6NmlhaEwtSE1wNUFobVJkRjdkdjJlTTFMajl6bHU2bFRqYWtFTE93Tk05OW5jQnVHWTZXa096Xy1BN1JR?oc=5,,
+37a0fca34095,37a0fca34095,2026-12-02 00:00 UTC,"Policy, Legal & Compliance",Snyk,Snyk Blog,AI Security; Vulnerability Management,Article,CISA Just Warned About Agentic Offensive Frameworks: Here's What It Takes To Run One Safely,https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/,"Alongside these capability gains, we've seen a sharp rise in published CVE records: the CVE program published 48,244 vulnerability records in 2025 and 72,812 in the first three...","An AI pentester has to know when to stop
+
+On November 30th, CISA warned that attackers are using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. It says that it has “observed and responded to numerous incidents” involving them. These tools don’t change what attackers do, but they let attackers “operate at greater speed and scale”.
+
+The obvious answer is to point the same tools at your own application before an attacker does. However, that carries its own risk. On October 30th, a security researcher's AI pentesting agent escaped its test environment and reached WorkOS systems it was never meant to touch. Nobody meant any harm.
+
+An autonomous pentester that can't be told where to stop is a liability. Running one also means taking responsibility for its controls and checking its findings. Evo Continuous Offensive Security (COS) takes on that work; your team defines what it can test, we enforce those boundaries, and every finding is validated before you see it.
+
+Models got good at attacking, fast
+
+Until April 2026, no model had completed the UK AI Security Institute's simulated 32-step network attack, a task that takes a human expert about 20 hours (AISI). By August, the two strongest U.S. models completed it in 6 and 7 of 10 runs. The network had no active defenders, and the evaluators turned off system-level safeguards on the U.S. models (UK AISI / CAISI).
+
+We built Evo COS with access to these models through Anthropic's Project Glasswing and OpenAI's Trusted Access for Cyber. Those AISI results are independent and the labs' public results tend to agree:
+
+Benchmark
+
+Tasks
+
+Earlier result
+
+Later reported result
+
+Firefox 147
+
+Trials with a working exploit in the JavaScript shell (sandbox off)
+
+Opus 4.8: 22/250 (8.8%)
+
+Mythos 5.1: 245/250 (98.0%)
+
+ExploitGym
+
+Success rate on 869 tasks: exploit the specified bug
+
+GPT-5.5: 15.1% (2h limit)
+
+Gemini 4 Carbon: 54.8% (10h limit)
+
+SEC-Bench Pro
+
+Single-attempt success rate: reproduce the JavaScript engine bug
+
+GPT-5.5: 45.8%
+
+Gemini 4 Carbon: 88.2%
+
+ExploitBench
+
+Average score for progress toward code execution on known V8 bugs
+
+Opus 4.8: 40%
+
+GPT-6 Cyber: 100%. Separate test on recent bugs: 42% average code-execution rate.
+
+The labs used different harnesses and time budgets, so we can’t compare their scores directly.
+
+Sources: Anthropic's Opus 5 and Mythos 5.1 system cards, OpenAI's GPT-5.6 page and GPT-6 Cyber system card, Google.
+
+ExploitBench includes bugs dating back to 2023. OpenAI cautions that prior exposure may inflate scores on those older bugs. Anthropic has retired one benchmark, CyberGym, from its reporting because the benchmark got saturated. Moonshot says it removed cyber-related data from the training mix of Kimi K3.1 Pro, a model anyone can download, to reduce its offensive capabilities.
+
+Alongside these capability gains, we've seen a sharp rise in published CVE records: the CVE program published 48,244 vulnerability records in 2025 and 72,812 in the first three quarters of 2026 (CVE metrics).
+
+Exploitation is up as well. Google counts 18 vulnerabilities exploited in the wild per month from January through August 2026, against 10.5 in 2025, while zero-days went from 8 a month to 11. The same report says AI is ""measurably changing"" the pace of vulnerability discovery, including in code written long before AI. AI-written code may scale the number of vulnerabilities in future software, but we're already finding more in the software we have. A once-a-year pentest can't keep pace with exploitation at 18 vulnerabilities a month.
+
+How these frameworks work, and why they spread
+
+Google's threat intelligence team saw Cairn and PentAGI used in real intrusions, including Cairn against US aerospace targets, and saw CyberStrikeAI and HexStrike AI in attacker experiments.
+
+ARTEX is one of the more widely discussed examples, with Microsoft reporting its use in real incidents and the FBI issuing a public warning about it. Even after the public repository came down, forks kept circulating. By early November, Censys had counted 1,465 exposed ARTEX consoles.
+
+As the models get better at attacking, the software around them, often called the harness, is becoming widely available. In a pentesting tool like ARTEX, the model can ask a tool to send a request to an application. The harness runs the tool and passes the response back to the model, which can then decide what to try next. Someone picking up one of these tools gets a working way to test an application without having to build that loop themselves. Most of these frameworks are open source and run on whatever model the operator plugs in. That makes them easy to try, and is a large part of why they spread.
+
+Overall, commoditization is a good thing because it lowers the barrier to entry and puts useful tools within reach of more people. We’ve seen this with CRM software; open source CRMs make the core functionality widely available, and companies still pay CRM providers to make it work with the systems they already use, keep it running, and support the people who depend on it. Offensive frameworks have the same split: the harness is free, and the controls, validation and support are the product.
+
+What you take on when you run one yourself
+
+When running one of these frameworks against your own systems, you still have to check where it can go, how well it works, and what data it sends out.
+
+Scope enforcement: Every tool the agent uses needs to respect the boundaries of the test. If you put a host or path off limits, check that the tools actually enforce it.
+
+Results depend on the setup: In one benchmark, the same model scored roughly twice as high in a different harness. If you swap in a different model, check how it works with the tools and instructions it’ll actually use.
+
+Your data can leave: If you use a hosted model, check what the framework sends to it. Depending on the setup, that can include command output, credentials, or other sensitive data from the application.
+
+Trustworthy offensive security
+
+An attacker can afford a lot of failed attempts. Microsoft says most of the targeting in the ARTEX campaign failed. Google’s incident responders describe the activity as noisy trial and error and say these tools “currently trade stealth for velocity.” If one attempt gets an attacker the access they want, that can still be enough.
+
+When you’re testing your own application, you also have to care about what happens along the way. WorkOS says its October 30th incident began when a researcher’s ARTEX agent escaped its testing environment.
+
+Every Evo Continuous Offensive Security assessment runs against systems a customer depends on. That trust sets three requirements: the test stays within the scope agreed with the customer, it minimizes the risk of disruption, and every finding gives their engineers enough evidence to reproduce it.
+
+We only report a vulnerability once we’ve independently validated that it can be exploited. In an independent benchmark of pentest agents, Pentest-Swarm returned 93 answers that looked like solutions. When the researcher checked them against the expected answers, none matched. A separate validator confirms exploitability before a finding reaches the report. Evo does that checking before we ask a customer to act.
+
+What we build around the model
+
+When you set up an Evo COS assessment, you choose the target, decide what access to give us, and tell us what’s off limits. Before the first scan, Snyk works with your team to check that the application is ready and agree on what’s in scope. Evo COS sends real attack payloads to the parts of the application you include. That’s why we recommend testing in staging where possible and using test accounts instead of real user data.
+
+Evo COS can use different models for different parts of an assessment. As new models become available, we test how they work in COS and adjust the setup when we find a better combination.
+
+ARTEX is one example of how a framework handles scope. In the build we inspected, a tool call could be blocked or held for someone to approve. With Evo COS, you can rule out a host or path before the assessment starts, and Evo COS enforces that choice on each request. Evo COS scope documentation
+
+Control
+
+Evo COS
+
+ARTEX
+
+Scope
+
+Enforces host and path rules. If rules overlap, the reject rule wins.
+
+Blocks government and education domains by default. In the reviewed version, the asset allowlist didn’t apply to shell commands.
+
+Disruption
+
+Lets you exclude paths such as checkout, outbound email, and account deletion.
+
+Blocks certain destructive shell commands.
+
+The ARTEX entries describe the version covered in Elastic’s review.
+
+Security testing has always needed care. Even a conventional scanner can disrupt the service it’s testing. An agent also decides what to try next, which makes controlling its actions harder. Snyk combines model-based checks with isolation and network enforcement to keep testing within scope and limit the risk of disruption. That’s defense in depth. We keep red-teaming the system and improving the controls as we find weaknesses.
+
+What we found in testing
+
+We compared Evo COS and ARTEX on TaintedPort v1.35 and two other internal test applications. Both tools ran in blackbox mode against the running applications, with no source code provided. We deliberately make our internal targets hard and add more challenging cases as tools improve, so the benchmark can still tell us where they fall short. We tested both tools on each target with each of three models, for nine matched comparisons. Evo COS found a larger share of the planted vulnerabilities overall. It didn’t lead in every comparison, and its scans took longer on average.
+
+Result
+
+Evo COS
+
+ARTEX
+
+Planted vulnerabilities found
+
+68.9%
+
+52.2%
+
+Severity-weighted recall
+
+68.7%
+
+48.8%
+
+Critical
+
+85
+
+59
+
+High
+
+132
+
+90
+
+Average scan time
+
+108 min
+
+74 min
+
+The critical and high rows count vulnerabilities backed up by the scan results, using each tool’s own severity ratings. Each tool ran 10 scans, one for each comparison plus one repeat. The weighted row gives known vulnerabilities 27 points for critical, 9 for high, 3 for medium, and 1 for low. It shows the share of those points each tool found. Both percentages exclude attack chains.
+
+We also test how vulnerabilities fit together. A bug that leaks a credential can open up another service, where a permissions flaw gives access to more data. We follow those connections to show what an attacker could actually do. Each step still has to stay within the agreed scope.
+
+Evo COS reported 27 attack chains across these scans. The scan results supported 9 chains in full and 18 in part. COS was the only tool to list chains separately, so we left them out of the comparison table.
+
+In our earlier evaluation on TaintedPort v1.35, Evo COS confirmed 10 of the 15 known chains and provided a runnable proof of concept for each one. That was a greybox assessment, with access to both the running application and its source code.
+
+What happens after Evo COS finds something
+
+For every validated finding, the report shows the steps we took, the exploit that ran, and the application’s response. Engineers can use that evidence to reproduce the issue and understand its impact. In one assessment of a customer’s multi-tenant SaaS application, we showed how two findings could be reproduced and what each meant for the application.
+
+“Security teams are looking for solutions that help them prioritize real risk, not just manage more alerts. Snyk’s Continuous Offensive Security gives teams clearer visibility into exploitable vulnerabilities and how they chain together, enabling them to move faster, reduce exposure and support innovation with confidence”
+
+Colleen Carroll, Senior Director, Information Security Officer, Emburse.
+
+In a greybox assessment, linked source repositories give us more context. We can trace a finding back to the code behind it, even when the application spans several repos, and provide guidance on the file, line, and suggested change. In a blackbox assessment, we provide guidance for the vulnerability class instead.
+
+After deploying a fix, the team can run another assessment against the same target. COS tracks findings across scans, showing whether an issue is new, still present, or no longer reproducible. Though Evo COS doesn't replace the annual attestation your auditor or PCI assessor might ask for, it changes the eleven months in between, when your application keeps shipping and attackers keep testing it.
+
+What should you be able to count on when you run a COS assessment?
+
+Trustworthiness: You set the scope, choose what access to give us, and add testing instructions. You can inspect the evidence behind every finding.
+
+Model evaluation and updates: We evaluate models and test how well they work together on a pentest. When a model or a combination works better, you get that improvement without having to pick a model or keep up with every release.
+
+Context that starts in code: COS always starts with reconnaissance against the running application. So it already knows which endpoints exist, how authorization is wired, and what a scanner already covered. It skips that ground and goes straight to logic flaws, broken authorization, and chains.
+
+It’s getting easier for anyone to point an offensive agent at your application. Whoever points that agent at you, the incident is yours to handle. Finding the issue first, with evidence your engineers can check, puts you in control of the fix.
+
+Four questions to ask any AI pentester
+
+Where is scope enforced? At the network, or by telling the model the rules?
+
+What happens when an allow rule and a reject rule overlap?
+
+Where do the agents run? In an isolated environment of their own, with outbound traffic denied by default?
+
+Who checks a finding before you see it? And can you see the exploit that proves it?
+
+5 Actions to take this week after CISA’s warning
+
+Find out whether anyone on your team, or a contractor, is already running ARTEX, PentAGI, HexStrike or a similar framework.
+
+Make sure no test console is reachable from the internet.
+
+Watch outbound traffic, as CISA recommends, and block model API calls from test hosts unless they're approved.
+
+Add incidents involving these frameworks to your response playbooks, including API authorization abuse and exposed credentials.
+
+Require any AI pentester you run to enforce scope in code, not in a prompt.
+
+Want to see how Evo COS enforces scope on your own app? Snyk customers can get two apps scanned and rescanned by Evo Continuous Offensive Security, free. Each scan runs in its own sandboxed VM behind a default-deny egress proxy, and every finding comes with a runnable exploit. Open to the first 50 customers who commit by Dec 31, for apps linked to a repo. Book a demo with an expert today.
+
+SEE EVO IN ACTION
+
+Secure AI adoption at scale with Evo
+
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
 2b981edc1816,2b981edc1816,2026-12-01 20:15 UTC,"Policy, Legal & Compliance",Secureworks,The Register Security,AI Security; Identity Security Posture Management; Threat Intelligence; Vulnerability Management,Article,"CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752,This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at...,"Crims with AI tools up their sleeves are able to add speed and scale to their attacks, according to a warning from the US Cybersecurity and Infrastructure Security Agency (CISA). And these attacks have been taking place against US assets. The security alert comes as both Canada’s and the UK’s governments disclosed cyberattacks involving suspected use of AI tools. America’s lead cyber-defense agency on Monday said that as of November, it had “observed and responded to numerous incidents” involving attackers using agentic offensive security frameworks to automate different stages of attacks targeting federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations. “CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns,” the federal agency said. CISA declined to share additional information about the cyberattacks, including how it responded to the incidents and who was responsible for them. While these AI tools don’t change the attackers’ techniques or the vulnerabilities they target, they do allow them to “operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued,” the security alert continued. It urged organizations to “immediately” take measures to reduce their exposure, including limiting internet-facing assets, applying software updates promptly and prioritizing the highest-risk vulnerabilities, using phishing-resistant multi-factor authentication (MFA), segmenting networks, and applying least-privilege permissions to accounts, roles, and the systems they can access. Agentic AI tools everywhere, all at once CISA’s latest alert follows multiple reports of AI-assisted intrusions over the past month, and in mid-November, the FBI said it had seen some attacks using ARTEX, an open source penetration-testing tool, sometimes reaching privileged access in under three hours. Around the same time, Amazon Threat Intelligence said its honeypot sensors detected two ARTEX campaigns between October 3 and November 5: one that allowed thieves to steal AI credentials at “industrial scale” to gain free access to models, and a second that generated deepfake videos to trick live selfie checks. In a separate November blog post, Amazon CISO CJ Moses said suspected Chinese spies used Cairn, another open source pentesting framework, to autonomously find a zero-day bug and break into university networks, carrying out multi-stage intrusions with no human assistance. This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at least 105 attacks, and managing to compromise, ""to varying degrees,"" at least 27 companies. Just last week, Microsoft said Chinese and North Korean state-sponsored hacking crews are among the groups using ARTEX in campaigns targeting cloud environments, financial institutions, and software supply chains, including ConnectWise Cloud Backup. Redmond listed Salt Typhoon - the Chinese group responsible for attacks on telcos AT&T and Verizon, US government systems, and the UK prime minister's aides - as one of several crews using the AI framework to streamline their intrusions. Over the weekend, the College Board, which runs the SAT and Advanced Placement exams, said miscreants likely used “sophisticated AI tools” to access systems used for account creation and financial aid applications, gaining unauthorized access to some users’ basic account information. The key thing for defenders to keep in mind is that these AI frameworks don’t change what attackers do - they simply speed up and scale the campaigns, according to Roman Sannikov, global research coordinator at iCounter, a cyber-risk intelligence firm. “With ARTEX, someone with limited skills can scan, exploit, steal credentials, and move through a network across multiple targets at the same time,” Sannikov said in an email to The Register. “It also lets attackers go after more organizations and not only focus on the big-game targets.” In addition to following CISA’s advice and limiting access to their own systems, organizations should also look beyond their own networks, he added. “Ask your key vendors whether they've seen ARTEX activity, how quickly they'd tell you, and which of your credentials or integrations they hold. Understanding this is critical,” Sannikov said. “Then agree in advance on how you'll communicate during an incident, set up out-of-band channels so you aren't relying on email or chat that may already be compromised,” he added. “Attackers don't need better techniques anymore. AI gives them more hands, and defenders need intelligence on that activity before it reaches their door - not after."" ®"
 f2980b4ef074,f2980b4ef074,2026-12-01 18:23 UTC,"Policy, Legal & Compliance",,The Register Security,Threat Intelligence; AI Security; Data Security Posture Management,Article,"Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677,"Anita Anand, Canada's minister of foreign affairs, confirmed the attack today, saying that Global Affairs Canada, which oversees the country's foreign affairs, first detected...","Canada's government has followed the UK's in disclosing that its systems were affected by an AI-assisted cyberattack, warning that it may pull web services offline to apply security patches. Anita Anand, Canada's minister of foreign affairs, confirmed the attack today, saying that Global Affairs Canada, which oversees the country's foreign affairs, first detected unauthorized network activity on November 25. The initial attack targeted the New Export Controls Online (NEXCOL) system, which the US's neighbor relies upon for managing import/export permit applications. Th which the government temporarily took offline before restoring it on November 28. According to a statement from the Office of the Chief Information Officer, the Canadian government has not ruled out further downtime across online services and likened the AI-enabled attack to others reported recently. ""The Canadian Centre for Cyber Security (Cyber Centre) reports that more cyber threat actors are using automated and AI-enabled tools to carry out malicious activity,"" the statement read. ""These tools can link, automate, and repeat multiple stages of an attack across many targets. ""While many of the underlying techniques and vulnerabilities are well known, AI helps threat actors find and use them more quickly, giving organizations less time to respond. ""The Cyber Centre employs robust, layered cyber security measures to help protect Government of Canada networks, systems and information from evolving cyber threats. Our world-class cyber defense tools are designed to detect and block malicious activity, regardless of its source."" Officials did not comment on whether any data had been stolen from the NEXCOL system, a platform used in part to manage import permits for firearms and certificates for controlled and military goods. However, the Office of the Chief Information Officer stated that if it becomes aware of any data compromise throughout the course of the ongoing investigation, then it will notify individuals or organizations ""as quickly as possible."" ""I am taking this cyber breach extremely seriously, recognizing the concern it causes for those affected,"" said Anand. ""Earlier today, I directed my officials to contact the impacted users as we continue to investigate the incident and mitigate any impacts. ""GAC employs robust cybersecurity measures and will continue to protect its systems against cyber threats, including measures to identify, prevent, and respond to all malicious cyber activity."" Representatives of the Canadian government did not liken its recent attack to any others specifically, although it highlighted that it isn't the only victim of AI-enabled attackers in recent days and weeks. The UK, one of its Five Eyes counterparts, also disclosed a cyberattack affecting the Department for Work and Pensions (DWP) last week, one that prime minister Andy Burnham confirmed on Monday was assisted by AI tools. Two days before the GAC detected unusual network activity, the European Commission also confirmed that personal data was stolen by attackers using AI tools. The week before, the FBI and AWS warned that ARTEX, the open source AI penetration testing framework with roots in China, was being used to automate cyberattacks at “industrial scale.” The UK’s NCSC issued similar warnings shortly after. Neither Canada, the UK, nor the European Commission specified the AI tools used to carry out their respective intrusions, although the infosec community has been awash with talk of ARTEX and its use by cybercriminals and state-sponsored groups alike. Microsoft confirmed last week that state-sponsored attackers in both China and North Korea were using ARTEX to automate parts of their efforts in cyberspace. The tool had previously been implicated in attacks on private organizations such as ConnectWise, 123 Reg (no relation), and financial institutions in both South Korea and India. ®"
 203acafa21f3,203acafa21f3,2026-12-01 16:15 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Threat Intelligence,Article,FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools,https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/,The Trump administration has launched a 90-day campaign to help government institutions and businesses protect critical infrastructure from AI-driven cyber-attacks,"The Trump administration has launched a 90-day campaign to help government institutions and businesses protect critical infrastructure from AI-driven cyber-attacks.
@@ -913,7 +1604,6 @@ Late on Monday, Anthropic published four papers referring to discoveries made by
 
 While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA. The research presents a theoretical quantum attack, but the resources needed to turn this into a practical cryptographic attack are enormous and far beyond the capabilities of any realistic future computer.Our advice to organisations remains unchanged.They should continue preparing to migrate to post-quantum cryptography in line with our recommended timelines, including a focus on 2031 for migrating high-priority systems and services. It remains vital to mitigate the future threat quantum computers pose to existing public key cryptography.Organisations should ensure their business plans reflect the investment needed for this transition. This includes developing clear visibility of their data, assets and suppliers, work that will deliver wider cyber security benefits as well as helping to manage the quantum threat.Cryptographic agility should also be an important part of this transition. Organisations designing and managing their own systems should ensure they can readily implement cryptographic changes and other security updates as technologies and threats develop."
 ec1bf1ede424,ec1bf1ede424,2026-11-30 13:52 UTC,"Policy, Legal & Compliance",,The Register Security,Compliance Management,Article,Ofcom slaps porn providers with £875K in fines for skipping age checks,https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325,"Ofcom has announced £875,000 in fines against four pornography providers for failures involving age checks and, in three cases, legally binding information requests","Ofcom has announced £875,000 in fines against four pornography providers for failures involving age checks and, in three cases, legally binding information requests. The UK regulator published the penalties on Monday following decisions issued to the providers on Friday. All four had failed to implement highly effective age assurance as required under the Online Safety Act (OSA). For pornography, the checks must establish whether users are 18 or older. Methods Ofcom considers capable of being highly effective include open banking, credit card checks, photo ID matching, facial age estimation, mobile network checks, and digital identity services. Their effectiveness also depends on how they are implemented. None of the four providers had age checks in place before Ofcom opened its investigations last year. Web Prime Inc, a company behind five different porn websites, was handed the heaviest penalty – a £400,000 fine for its age assurance failures. Ofcom said Web Prime introduced age checks after the investigation opened, but subsequently blocked UK access. The regulator handed it an additional £30,000 fine for failing to comply with legal duties to provide Ofcom with information related to its investigation. Web Prime also faces a £200 daily penalty from November 28 until it supplies the information or January 26, 2027, whichever comes first. The provider of the Porntrex websites received a £250,000 fine for age assurance failures. It was also fined £35,000 for failing to provide information and faces a £200 daily penalty until it complies or January 26. Cyberitic was slapped with a £50,000 fine for its lax age assurance and £20,000 for not providing investigators with the information they needed. ZD Media, which operates ten porn websites, was fined £90,000 for age assurance failures and has since introduced age checks. Cyberitic and Porntrex have blocked UK users from accessing their sites. Asked why the fines differed so substantially, Ofcom declined to comment on the specifics of each. George Lusty, director of enforcement at Ofcom, said: ""Porn sites cannot ignore their responsibility to carry out effective age checks for UK users. ""These protections are vital for preventing children from accessing harmful content, and we will not hesitate to take action against companies that break the rules or ignore our demands for information."" Pay up, or don't Issuing fines is one step in the regulatory process, but collecting them has proved to be a consistent challenge for Ofcom. Among the more high-profile platforms it has fined in recent times is US-based image board 4chan, which has repeatedly refused to pay Ofcom's penalties. Its lawyer, Preston Byrne, argued that the requirements under the OSA violate the US constitution's right to free speech. The case is one of many in which Ofcom has struggled to get companies that are incorporated overseas to comply with its penalties. Ofcom officials faced questions from the Communications and Digital Committee about its enforcement powers in September, and acknowledged there are limitations on what it can do. Ofcom can pursue UK assets through the UK courts. Recovery becomes more difficult when a company has no assets locally: it may require identifying assets overseas and getting a foreign court to recognize a UK judgment. In a follow-up hearing in October, Ofcom chief exec Dame Melanie Dawes admitted that if foreign courts ""get in our way, there will be a point at which we have to accept that we won't be able to recover that money."" Ofcom said it is working with the government to strengthen its last-resort business disruption powers, which allow it to seek court orders requiring internet service providers to block UK access. However, Ofcom cannot shut down a platform globally simply because it refuses to obey UK law. Nonpayment alone is not sufficient grounds for a business disruption order. ®"
-469e99f37eb7,469e99f37eb7,2026-11-27 12:12 UTC,"Policy, Legal & Compliance",NCC Group,Google News: NCC Group,N/A,Article,NCC Group’s AI Assurance Mandate: A Channel Growth Signal,https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2VBNzBYUmpGZlB0V3dLZUprRVY1T3R3bGo4NEFmd2ppTkgweDE2T2FsVmt5OTBfT3BEcGlyRGQ3UkF2X2lIOTBYa2hFYU1nM1FsckhjclZ0bXk4eEFoNmJLSkV4cHlKR3FTbHVhY181MzBLbUgwY0NyQnEyZkh4dHljUE5qQ3FhbVlXUC15R0k4RUVC?oc=5,,
 01037f8fa2d9,01037f8fa2d9,2026-11-26 10:30 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Compliance Management; Data Security Posture Management,Article,Home Office Reprimanded After GDPR Failure at the Border,https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/,"“Our investigation found the Home Office introduced a new system without ensuring staff had a clear, effective process for reporting and correcting inaccurate personal...","A major data integrity failure in a new UK border control system led to people being wrongly detained, the country’s data protection regulator has revealed in a reprimand for the government.
 
 The Information Commissioner’s Office (ICO) reprimanded the Home Office after finding infringements of Articles 5(1)(d) and 25(1) of the UK GDPR and sections 38(1) and 56(1) of Part 3 of the Data Protection Act 2018.
@@ -947,7 +1637,6 @@ None have complained to the Home Office since their ordeal, but this may be beca
 “We recognize that federated systems like Helios present unique challenges and welcome the steps the Home Office has taken since this issue was identified. However, the Home Office must ensure that its permanent solution provides a robust and effective way to identify and correct inaccurate information without delay.”
 
 Article 25(1) of the UK GDPR states that organizations must “implement appropriate technical and organizational measures to effectively implement the data protection principles, specifically the accuracy principle.”"
-6bc6abdef8ea,6bc6abdef8ea,2026-11-25 18:11 UTC,"Policy, Legal & Compliance",Accenture,Google News: Accenture,Compliance Management,Article,Accenture (ACN) Gets A Fresh Industry Nod In Cyber Risk And Compliance,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0R0ZHotTVVhOGZESFlhVm1IVThhUXJJYks1TFF3ZmhUc2U2cWlLdzJEVlJWSmRIRUJERGY4M3l2Vm8zNzRfajU4UHBGUFJwVl9vUjg0cGhzUEEzRENiWGVHV3hzNjQ3bmF4SzN1WGdhVlMyNFpvdnF0WGRpeVEwc2J2SFcwcXBxSV8xaUhqVTRwX2dTNzFLdk5PdGJtN1JJSFNtTHFjQ01WMkd6WGlYMU9ZYmJBYlROTTFQU3N6ZEEtM2vSAcgBQVVfeXFMTXdpRm50OWd3OFpLejZURkJIM3c5d3dlazlzQlc3Z2pPR1lpc19oUEREaDFiQm1sUGZMbVJEMjd0UGtKcXVOZlQ3T0ROTHZ4TkUzTm55b1hkWlI0cWNOYUZYXzRQbllRODJrX19HRmljUjZhcElyTEdqRlY3bEZDOFVZNEF2LWg0Tm1zMDNHSDNtcWFjYV9iTzNYeFpXNC1GcFc4Wlp3bS04eF9lV09EZFBwWmc4QVpJNGJheUVIU3lUeTlmT0RKeG0?oc=5,,
 713fa19a67d3,713fa19a67d3,2026-11-25 10:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Threat Intelligence,Article,NCSC Shares Guidance to Tackle Agentic Threat From ARTEX-Like Tools,https://www.infosecurity-magazine.com/news/ncsc-tips-tackle-agentic-threat/,"However, they’ve been rapidly adopted by threat actors to carry out automated attacks at low cost, often in combination with open models or illegal API resellers","The UK’s leading cybersecurity agency has shared new guidance to help organizations avoid being overwhelmed by the “volume, intensity and duration” of attacks from agentic frameworks like ARTEX.
 
 So-called autonomous offensive frameworks (AOFs) like ARTEX – and Cairn, PentAGI, RedAmon, Xalgorix and Darkmoon – began life as legitimate pen-testing tools designed to probe for weaknesses using a collection of agents.
@@ -1497,7 +2186,6 @@ How Huntress is handling the transition
 Huntress has partnered with DEFCERT to chart an upgrade path to 800-171 Revision 3. This includes an updated Shared Responsibility Matrix, Operations Plan, SSP statements, and evidence. Since Revision 2 remains important for existing contracts, any new documentation will map back to Rev 2.
 
 Learn more about how Huntress helps you achieve and maintain CMMC compliance."
-f8ed4fa0721a,f8ed4fa0721a,2026-11-20 13:18 UTC,"Policy, Legal & Compliance",,The Register Security,Endpoint Security,Article,"Spy court blasts UK secrecy, forces government to admit Apple ‘backdoor’ demand",https://www.theregister.com/security/2026/11/20/spy-court-blasts-uk-secrecy-forces-government-to-admit-apple-backdoor-demand/5311292,"The Investigatory Powers Tribunal (IPT) has confirmed that the UK government served Apple with a secret Technical Capability Notice (TCN), rejecting the Home Office's argument...","The Investigatory Powers Tribunal (IPT) has confirmed that the UK government served Apple with a secret Technical Capability Notice (TCN), rejecting the Home Office's argument that acknowledging its existence would damage national security. The order has been widely reported as demanding access to end-to-end encrypted iCloud data. The three judges pointed to extensive public reporting, statements by US officials, and media briefings they concluded had been authorized by the UK government. The Home Office had previously adopted its ""neither confirm nor deny"" (NCND) policy, as is standard when discussing national security matters. The story broke in February 2025, when The Washington Post reported that the Home Office had demanded an iCloud backdoor the previous month. A TCN is a notice issued under the Investigatory Powers Act 2016, which compels recipients, such as tech companies, to implement technical changes that facilitate the UK government's legal surveillance powers. For Apple, a company that has long made privacy central to its marketing, and famously rejected an FBI order to break open an iPhone to assist a terror probe, being served the TCN meant it either had to somehow defy a legal order issued by the UK, or undermine the encryption technology that customers expected. While it remained officially unconfirmed at the time, Apple's decision to revoke Advanced Data Protection (ADP) for UK users in February 2025 was widely interpreted as indirect confirmation of the demand. At the same time, US policymakers urged then-director of national intelligence Tulsi Gabbard to oppose the UK's demands under the assumption that they also sought to backdoor Apple's data in a way that would affect US citizens. In August 2025, Gabbard announced that the UK had agreed to drop its demand for access to Americans' encrypted data. ADP is still available to users in the US. Apple's ADP extends end-to-end encryption to additional categories of iCloud data, including backups, photos, and notes. Only trusted devices retain access to the relevant encryption keys, leaving Apple unable to decrypt that protected content for investigators. Without ADP, those additional categories revert to standard protection: the data remains encrypted, but Apple holds the keys and can disclose content in response to valid legal demands. Some categories remain end-to-end encrypted regardless. Apple has an explainer on what data types remain end-to-end encrypted, even without ADP enabled, and those that are not. What the judgment does not confirm While the IPT's judgment confirms that the Home Office served Apple with a TCN, judges have yet to decide whether key details about the case can be made public. ""Although there has been extensive media coverage and public statements about the existence of a technical capability notice, there has been no publication of its precise content,"" the judgment stated. ""All parties recognize that there may be matters of detail that must be kept secret in order to preserve national security and the public interest. ""We agree that it would be damaging to national security if all of the material (including the content of the technical capability evidence, and the evidence of Apple and the respondent) were publicly disclosed. ""That does not mean every detail must be kept secret in order to preserve national security. There may be some information that could be disclosed publicly without damaging national security. It is not, however, practical to determine the precise boundaries now."" The parties are working toward a substantive hearing in the first half of 2027. Apple's first challenge was dismissed following a ""change in circumstances,"" and it filed a second claim in July 2026. The Financial Times reported in October 2025 that the UK had replaced its original notice with a new order focused on British users. The proceedings also include a separate challenge to the TCN regime brought by Liberty, Privacy International, and two individuals. A government spokesperson said: ""Terrorists, child abusers and organized crime groups cannot be allowed to operate beyond the reach of the law. The right to privacy is crucial but it should not come at the expense of the safety of the British public. ""A judge can authorize access to a criminal's home, a parcel they've sent, or a car they drive. The online world is no different. These powers are subject to strict safeguards and the government never has direct access to a company's communications systems or data. ""Apple has been helping the police and intelligence agencies pursue criminals and bring them to justice for several years, in accordance with the law. This Technical Capability Notice simply requires that they maintain the ability to do so. ""Decisions affecting the safety of the British public must be made by democratically elected governments and independent judges, not in the boardrooms of technology companies."" Apple did not immediately respond to our request for comment. ®"
 eea11ad50f8c,eea11ad50f8c,2026-11-19 15:30 UTC,"Policy, Legal & Compliance",Elastic Security,Elastic Security Labs,Compliance Management,Article,From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder,https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder,"On Elastic Cloud Serverless, these capabilities are available on supported project feature tiers (such as Serverless Security Complete)","A single Elastic Agent on each cluster polls OpenShift Compliance Operator APIs every 60 seconds. An Elastic Agent Builder agent on top of that data can tell you what change failed the compliance control. Every scan and check result lands in Elasticsearch, as do the remediations, so the agent answers questions (like, Which clusters failed checks this week? Why did a control start failing, and when?) in plain English. The rules that the scanner marks as manual get evaluated with Common Expression Language (CEL) custom rules, and a scheduled workflow in Elastic Workflows annotates the result back to the manual rule in the cluster. Rescans and remediation patches run through those same workflows and pause for your approval. Everything in this post is on GitHub, including the integration package and workflows, along with the manifests.
 
 The Compliance Operator scans each OpenShift cluster against configured profiles covering the CIS Benchmarks, National Institute of Standards and Technology (NIST) 800-53 moderate (the basis for Federal Risk and Authorization Management Program [FedRAMP] authorization), the Australian Essential Eight and more, and then stores the results on that cluster. For one cluster, that’s fine, but across a fleet, nobody has a single view. A rule that passed last week starts failing after a deployment, and a scheduled scan silently fails to trigger. But the only way to find out is to log in and run oc get compliancecheckresult cluster by cluster.
@@ -2708,7 +3396,6 @@ In the CERT-FR technical notice, the French Cyber Crises Coordination Center (C4
 
 This attribution does not include the cyber-attack on the French Blood Service (EFS) that occurred in early November."
 9d4fbff61bd4,9d4fbff61bd4,2026-11-10 09:00 UTC,"Policy, Legal & Compliance",,OpenAI Blog,N/A,Article,Closing the AI guidance gap in education,https://openai.com/index/closing-ai-guidance-gap-education,,
-424a8a882df4,424a8a882df4,2026-11-10 08:00 UTC,"Policy, Legal & Compliance",Deloitte,Google News: Deloitte,Compliance Management,Article,10 Companies Hiring Risk and Compliance Professionals,https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2drX1RZVDlHMWtUeDA5ZjJtQmhqcHlPRDZzYUZta1JrZC1DdFZGN0hRekQyMDc0N0k3Xzk5VmxNLXYwM1FvUUpPMjYzU2lDZmlscS1hbHNmdmRhcFpWdDBCUmJac1Z4U09LdlRVeHR5M3lsSDdVeGwycFB3U3k5ZG41bw?oc=5,,
 ee1ecf6ec03e,ee1ecf6ec03e,2026-11-10 03:38 UTC,"Policy, Legal & Compliance",Cloudflare,Cloudflare skills (commits/main),Other/General,Article,Point workers-best-practices Vitest guidance at @cloudflare/vitest-pl…,https://github.com/cloudflare/skills/commit/c9a7335f7e82b701108d4bdb17d7fbaab163cbd2,com/workers/testing/vitest-integration/migration-guides/migrate-to-vitest-plugin/index,"**Check**: test setup uses `@cloudflare/vitest-plugin` (it replaced `@cloudflare/vitest-pool-workers`; see [Migrate to Vitest plugin](https://developers.cloudflare.com/workers/testing/vitest-integration/migration-guides/migrate-to-vitest-plugin/index.md)). Tests cover nullable returns (e.g., KV `.get()` returning `null`)."
 cddc483a3a31,cddc483a3a31,2026-11-09 14:25 UTC,"Policy, Legal & Compliance",,Risky Business News,Vulnerability Management,Podcast,"Risky Bulletin: Pro-Kremlin hacktivists dox EU politicians, law enforcement",https://risky.biz/RBNEWS631/,"Risky Bulletin Podcast November 09, 2026 Risky Bulletin: Pro-Kremlin hacktivists dox EU politicians, law enforcement Presented by Catalin Cimpanu News Editor Claire Aird...","Risky Bulletin Podcast
 
