@@ -1001,27 +1001,6 @@ Listen to our Lock and Code episode with youth social services leader Courtney B
 Your name, address, and phone number may already be for sale.
 
 Data brokers collect and sell your personal details to anyone willing to pay. Malwarebytes Personal Data Remover finds them and gets your information removed, then keeps watch so it stays that way."
-b35fbead2522,b35fbead2522,2026-12-03 10:54 UTC,Vulnerabilities & Patching,Microsoft Security,SecurityWeek,Vulnerability Management; Identity Security Posture Management,Article,HPE Patches Critical Flaws in Central On-Premises Platform,https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/,"The most severe of the bugs are CVE-2026-137285 and CVE-2026-137286 (CVSS score of 10), two hardcoded credentials flaws that could allow remote, unauthenticated attackers to log...","HPE Networking has rolled out patches for 21 vulnerabilities in the Central On-Premises (COP) management platform, including 12 critical-severity flaws.
-
-The most severe of the bugs are CVE-2026-137285 and CVE-2026-137286 (CVSS score of 10), two hardcoded credentials flaws that could allow remote, unauthenticated attackers to log in over SSH, gaining full administrative access, or obtain and/or modify sensitive information.
-
-Next in line is CVE-2026-137287 (CVSS score of 9.9), a privilege escalation issue that could allow a remote, low-privileged attacker to gain administrative access to a vulnerable system.
-
-A low-privileged attacker could also exploit CVE-2026-137288 (CVSS score of 9.9), a command injection defect leading to unauthorized access to internal services, which could lead to data modification and service disruption.
-
-HPE Networking also resolved CVE-2026-137289 (CVSS score of 9.8), an insecure deserialization vulnerability in a COP API endpoint that could allow unauthenticated attackers to bypass authentication controls and access sensitive information and resources on the vulnerable system and adjacent hosts.
-
-A server-side request forgery (SSRF) bug (CVE-2026-137290, CVSS score of 9.6) and an authentication bypass issue (CVE-2026-137291, CVSS score of 9.3) could also allow attackers to access and/or modify sensitive information.
-
-Advertisement. Scroll to continue reading.
-
-Other critical defects patched in COP include CVE-2026-137292 (CVSS score of 9.3, CSRF), CVE-2026-137293 (CVSS score of 9.3, authentication bypass), CVE-2026-137294 (CVSS score of 9.1, hardcoded credentials), CVE-2026-137295 (CVSS score of 9.1, authentication bypass), and CVE-2026-137296 (CVSS score of 9.0, authentication bypass).
-
-The security updates also fix eight high-severity vulnerabilities leading to command execution, configuration information disclosure, sensitive information leak, unauthorized access, XSS and CSRF attacks, denial-of-service (DoS), and unauthorized configuration changes. One medium-severity path traversal flaw has also been patched.
-
-HPE Networking COP version 2.5.8.13 and above contain patches for all these security defects. The company says it discovered the bugs internally and is not aware of any exploitation, but urges users to apply the patches as soon as possible.
-
-“To minimize the likelihood of an attacker exploiting these vulnerabilities, HPE Networking recommends that the CLI and web-based management interfaces be restricted to a dedicated layer 2 segment/VLAN and/or controlled by firewall policies at layer 3 and above along with accounting controls for tracking and logging user activities and resource usage,” HPE Networking notes."
 231df0c4eaec,231df0c4eaec,2026-12-03 02:34 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Endpoint Security; Threat Intelligence; Code Security,Article,Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor,https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/,"In this article Activity Overview Attack chain overview Technical analysis Mitigation and protection guidance Learn more As of November 9, 2026, Microsoft Threat Intelligence...","In this article
 
 Activity Overview
