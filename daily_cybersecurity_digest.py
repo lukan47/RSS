@@ -2090,38 +2090,37 @@ def _csv_text(text: str) -> str:
     return text[:CSV_CELL_LIMIT] + " [truncated for CSV - full text is in the JSON export]"
 
 
-def export_digest_json(articles: list[dict], label: str) -> str:
-    """Export digest as JSON with all article metadata including context.
-
-    Returns JSON string suitable for external tools/dashboards.
-    """
-    buckets = bucket_articles(articles)
+def export_digest_json(
+    articles: list[dict],
+    label: str,
+    filters: dict | None = None,
+    compact: bool = True,
+) -> str:
+    """Export digest JSON with full_text for local AI analysis without redundant context."""
     export = {
-        "generated": label,
-        "timestamp": datetime.now(timezone.utc).isoformat(),
-        "total_articles": len(articles),
-        "categories": {}
+        "exported": datetime.now(timezone.utc).isoformat(),
+        "label": label,
+        "filters": filters or {},
+        "count": len(articles),
+        "articles": [
+            {
+                "id": a.get("id") or article_id(a["link"]),
+                "date": a["date"].isoformat() if hasattr(a.get("date"), "isoformat") else a.get("date"),
+                "category": a.get("category", ""),
+                "vendor": a.get("vendor") if a.get("vendor") is not None else vendor_of(a),
+                "modules": a.get("modules", []),
+                "source": a.get("source", ""),
+                "title": a.get("title", ""),
+                "link": a.get("link", ""),
+                "full_text": a.get("full_text", ""),
+            }
+            for a in articles
+        ],
     }
 
-    for cat, items in buckets.items():
-        export["categories"][cat] = [
-            {
-                "id": article_id(a["link"]),
-                "story": a.get("story", article_id(a["link"])),
-                "podcast": bool(a.get("podcast")),
-                "vendor": vendor_of(a),
-                "source": a["source"],
-                "title": a["title"],
-                "link": a["link"],
-                "date": a["date"].isoformat() if a["date"] else None,
-                "context": a.get("context", ""),
-                "modules": a.get("modules", []),
-                "full_text": a.get("full_text", "")
-            }
-            for a in items
-        ]
-
-    return json.dumps(export, indent=2)
+    if compact:
+        return json.dumps(export, separators=(",", ":"), ensure_ascii=False)
+    return json.dumps(export, indent=2, ensure_ascii=False)
 
 
 def export_digest_csv(articles: list[dict], label: str) -> str:
@@ -2161,10 +2160,16 @@ def export_digest_csv(articles: list[dict], label: str) -> str:
     return output.getvalue()
 
 
-def export_by_group(articles: list[dict], label: str, by: str = "category") -> dict[str, tuple[str, str]]:
+def export_by_group(
+    articles: list[dict],
+    label: str,
+    by: str = "category",
+    compact_json: bool = True,
+) -> dict[str, tuple[str, str]]:
     """Export digest split by category or by vendor as separate CSV and JSON files.
 
-    Returns dict mapping group names to (csv_content, json_content) tuples.
+    CSV retains full metadata; JSON is stripped for local LLM analysis while
+    preserving full_text (falling back to context only when full_text is empty).
     """
     import io
     import csv as csv_module
@@ -2176,6 +2181,7 @@ def export_by_group(articles: list[dict], label: str, by: str = "category") -> d
         if not items:
             continue
 
+        # 1. Keep full CSV export unchanged
         csv_output = io.StringIO()
         csv_writer = csv_module.writer(csv_output)
         csv_writer.writerow(["ID", "Story", "Date", "Category", "Vendor", "Source", "Modules", "Type", "Title", "Link", "Context", "Full Text"])
@@ -2197,29 +2203,42 @@ def export_by_group(articles: list[dict], label: str, by: str = "category") -> d
             ])
         csv_content = csv_output.getvalue()
 
-        json_content = json.dumps({
+        # 2. Build stripped JSON for local AI consumption
+        json_articles = []
+        for a in items:
+            full_text = (a.get("full_text") or "").strip()
+            entry = {
+                "id": article_id(a["link"]),
+                "date": a["date"].isoformat() if a["date"] else None,
+                "source": a["source"],
+                "title": a["title"],
+                "link": a["link"],
+                "modules": a.get("modules", []),
+                "full_text": full_text,
+            }
+            # Avoid repeating the top-level group key on every item
+            if by != "category":
+                entry["category"] = categorize(a)
+            if by != "vendor":
+                entry["vendor"] = vendor_of(a)
+            # Only include context when bot protection blocked full_text
+            if not full_text and a.get("context"):
+                entry["context"] = a["context"]
+
+            json_articles.append(entry)
+
+        payload = {
             by: name,
             "generated": label,
             "timestamp": datetime.now(timezone.utc).isoformat(),
             "article_count": len(items),
-            "articles": [
-                {
-                    "id": article_id(a["link"]),
-                    "story": a.get("story", article_id(a["link"])),
-                    "podcast": bool(a.get("podcast")),
-                    "date": a["date"].isoformat() if a["date"] else None,
-                    "category": categorize(a),
-                    "vendor": vendor_of(a),
-                    "source": a["source"],
-                    "title": a["title"],
-                    "link": a["link"],
-                    "context": a.get("context", ""),
-                    "modules": a.get("modules", []),
-                    "full_text": a.get("full_text", "")
-                }
-                for a in items
-            ]
-        }, indent=2)
+            "articles": json_articles,
+        }
+
+        if compact_json:
+            json_content = json.dumps(payload, separators=(",", ":"), ensure_ascii=False)
+        else:
+            json_content = json.dumps(payload, indent=2, ensure_ascii=False)
 
         exports[name] = (csv_content, json_content)
 
