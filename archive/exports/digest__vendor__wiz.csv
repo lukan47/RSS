@@ -1,4 +1,51 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+7ebdec897d42,7ebdec897d42,2026-12-04 13:00 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Attack Path Prediction; Cloud Risk Management; Server & Workload Protection,Article,"Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available",https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available,"Wiz Cloud Remediation and Response, now generally available, gives teams a fast, governed way to break attack paths before a patch exists or a permanent fix ships","Security teams are closing out the year with more to protect against and fix than ever before. Attackers are using AI to find and weaponize vulnerabilities faster than vendors can patch them, while agentic frameworks like ARTEX turn exposures into cloud access in hours. Wiz Research has watched them spray credentials, abuse workload identities, and pivot from CI into production the way an administrator would.
+
+When an attack runs through the cloud control plane, the response can too. Revoking a role, isolating a workload, or blocking public access can break an attack path long before a patch ships. Yet most teams still make those changes through custom scripts and console clicks, with no shared playbook, no guardrails, and no record of who changed what.
+
+Wiz Cloud Remediation and Response, now generally available, gives teams a fast, governed way to break attack paths before a patch exists or a permanent fix ships. Teams deploy least-privilege actions in their own cloud, pre-approved and recorded on every run, with revertible options to roll back a change if something breaks or once the permanent fix is live. Whether an analyst triggers an action from an Issue, Green Agent recommends it in a remediation plan, or Wiz Workflows picks it up automatically, containment and mitigation are ready to run the moment the risk appears.
+
+How Cloud Remediation and Response Works: Execution in the cloud, orchestration in Wiz
+
+Breaking an attack path fast sometimes takes just a single change in the cloud. Wiz Cloud Remediation lets teams make that change without disrupting the business or going beyond pre-approved containment measures.
+
+Execution stays inside their own cloud. Teams deploy only the actions they select from Wiz’s pre-built actions catalog or can create custom ones. Each runs in its own lightweight container with strictly the permissions that single task requires. When a fix is triggered, the in-cloud container executes it locally and the result streams back to Wiz.
+
+That design gives teams control at every stage of a change:
+
+Before it runs: Teams can build and version their own custom Python Remediation Actions or leverage pre-built Wiz Actions, inspecting each action's code, required permissions, and revert support upfront. Before updating to any new version, custom or built-in, they can compare code and permission changes against what is deployed. To protect critical environments, role-based access governs who can trigger which actions, with disruptive changes restricted to privileged roles.
+
+While it runs: Every execution streams real-time status to the Run History tab in Wiz, capturing what ran, where, who triggered it, and the outcome, along with a side-by-side view of the cloud resource before and after the change. If an action fails, teams can ask Mika AI to troubleshoot what went wrong
+
+After it runs: For revertible actions, a snapshot of the resource is captured first, so teams can roll it back to its previous state if it affects a live workload.
+
+Every change is scoped, traced, and built for safe recovery, which is what gives teams the confidence to automate more of their containment or mitigation measures over time.
+
+Self-improvement with Green Agent, Workflows, and Cloud Remediation
+
+Deployed actions give teams the tools to act safely in their cloud. Pairing them with Green Agent’s remediation guidance and Wiz Workflows is what lets teams respond at the speed required for these agentic attacks.
+
+Take this critical Issue: an internet-exposed compute instance running a vulnerable workload with an overly permissive IAM role attached, creating a direct path to production data. When the Issue opens, Green Agent investigates the environment to determine a verdict, identify the owner, and build Remediation Plans to break the attack path fast.
+
+Based on the guidance in each Remediation Plan, Green Agent surfaces the matching Wiz Cloud Remediation actions already deployed in the environment, like detaching the over-privileged role or isolating the instance, giving teams an immediate way to execute the plan and reduce the risk.
+
+Now to respond as fast as it's discovered, teams can put that plan straight into a Wiz Workflow. When the Issue triggers, the Workflow evaluates Green Agent’s recommended Remediation Plan and lets teams decide how each action in the plan is handled - pausing for human approval before running a Wiz Cloud Remediation action, or automatically opening a pull request/triggering a coding agent handoff when a code change is recommended. Once the cloud action runs and Wiz verifies the change on rescan, the Issue closes automatically.
+
+More ways teams use Wiz Cloud Remediation
+
+Breaking urgent attack paths is a priority in this landscape. However, for general security, cost, and hygiene, teams can use the same governed model:
+
+Incident containment: Isolate compromised VMs from the network, suspend instances, stop suspicious container tasks, or disable serverless functions during an active Threat.
+
+Posture and exposure fixes: Close 0.0.0.0/0 network rules, remove public access from databases and storage buckets, enforce bucket protections like versioning, and deactivate stale IAM access keys.
+
+Cloud cost and custom standards: Cut wasted spend by removing stale unattached volumes, upgrading legacy storage types, or enforcing S3 lifecycle rules. Teams can also upload custom Python actions to enforce internal standards like tagging and encryption, or to automatically deploy the Wiz Runtime Sensor on uncovered EC2 instances.
+
+Respond at attack speed with trusted autonomy
+
+Attackers are already moving at machine speed inside the cloud control plane. Wiz Cloud Remediation, paired with Green Agent and Wiz Workflows, gives security teams the speed to break attack paths just as fast, while keeping permissions, approvals, and execution inside their own cloud.
+
+Wiz Cloud Remediation is generally available today across all major clouds. Check out the documentation (login required) to get started, or request a demo."
 d690ed60cc70,0c42aaaa1acc,2026-12-03 20:09 UTC,General Security News,Wiz,Wiz Blog,Compliance Management,Article,Wiz for PQC Readiness: From Cryptographic Inventory to Enforced Migration,https://www.wiz.io/blog/wiz-pqc-readiness-cryptographic-agility,"That’s the foundation Wiz for PQC Readiness provides: one inventory from code to cloud to runtime, assessed against NIST standards, prioritized with Security Graph context, and...","Cryptography is everywhere in a modern environment, but centralized visibility into what and where is often limited to non-existent. It's negotiated by cloud-managed services, bundled into third-party libraries and container images, written into application code, and scattered across certificates and keys that no single team owns. The decades-long stability of algorithms like RSA and ECC made it easy to ignore this visibility challenge for a long time. It's much harder to ignore now.
 
 On December 2, the NSA advised the owners, operators, and vendors of National Security Systems to speed up their move to post-quantum cryptography (PQC). This was followed by with a joint statement by many organizations endorsing that guidance and calling on organizations to adopt the NIST PQC standards and ""accelerate the migration as soon as possible.""

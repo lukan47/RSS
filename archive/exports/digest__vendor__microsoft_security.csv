@@ -1,4 +1,43 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+d34ddcd7673d,d34ddcd7673d,2026-12-04 12:41 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Help Net Security,Identity Security Posture Management; Threat Intelligence,Article,Hackers plant rogue devices in Microsoft Entra ID across 305 organizations,https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/,"A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress","A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress.
+
+The devices, registered in November, were tied to 326 user identities, and each carried a name made of the “MH-” prefix followed by 16 uppercase hexadecimal characters.
+
+Source: Huntress
+
+Device code phishing abuses a Microsoft sign-in method meant for devices that can’t easily handle a password prompt, such as smart TVs and printers. The victim enters a code on a legitimate Microsoft page and signs in, and the attacker who generated that code receives tokens that give access to the victim’s account.
+
+One code, a device and a token that outlives the password
+
+Huntress describes a lure posing as a non-disclosure agreement (NDA) protected by Adobe. Once the victim approves the code, the attacker receives access and refresh tokens linked to the Microsoft Authentication Broker app. An automated Python script then redeems those tokens from a different IP address and registers a new device in the organization’s Entra ID, Microsoft’s cloud identity service.
+
+That registration hands the attacker a Primary Refresh Token (PRT), a credential used for single sign-on to Microsoft services. When obtained through phishing, the token keeps working after the victim’s password is changed, and it can satisfy Conditional Access policies that only let registered devices in. The attacker used it to get into Office, OneDrive, SharePoint and Exchange.
+
+“A password reset alone doesn’t remove the access; the device has to be deleted,” the researchers wrote.
+
+The sign-ins were routed through residential proxy networks, mostly from US and UK broadband connections, and no single IP address was used against more than two victims.
+
+A toolkit default gives it away
+
+Every rogue device reported Windows build 10.0.19041.928, the default build hardcoded in ROADtools, an open-source toolkit for Microsoft Entra ID. Its developer built it for both offensive and defensive security work, and one of its components can request tokens and register devices.
+
+“The threat actor appears to be leveraging the ROADtools public toolkit to register devices,” the company said.
+
+That build belongs to a Windows 10 release Microsoft stopped supporting in 2021, and the devices carried no hardware identifiers, two details Huntress recommends admins look for in their audit logs.
+
+Forty-six of the MH- names turned up in more than one organization, and one of them appeared in 24 organizations over 10 days. Huntress says it doesn’t know how the names are generated or why some get reused.
+
+The attacker also ran scripted sign-ins from datacenter IP addresses, switching to a new one every few days. Five such addresses targeted 361 accounts at 337 organizations, logging 1,186 failed sign-ins and 197 successful ones, and the most recent of them was still in use when the report went out.
+
+“Microsoft Defender XDR only sees what a tenant licenses and connects. Of all the organizations with an MH- device, only 36 had Defender connected to Huntress. Those 36 organizations held 47 of the victims, and Defender raised an incident on 25 of them,” the Huntress team noted.
+
+Huntress grouped the activity into three related operations that use different device naming patterns and tools, one of them resembling GraphSpy, an open-source tool for testing Microsoft 365 accounts that can capture tokens from device code sign-ins.
+
+The company hasn’t tied any of them to a known threat actor. Microsoft documented a similar attack chain, linked to a group it tracks as Storm-2372, in February 2025.
+
+Advice for admins
+
+Organizations that find a rogue device should delete it in Entra ID, revoke the user’s sessions and reset the account’s credentials, Huntress advises. To prevent this, the company recommends limiting who can register or join devices and how many each user can add, and requiring MFA for device registration. Organizations with Entra ID P1 licensing or higher can block device code authentication through Conditional Access policies."
 eb12b0a0f53e,eb12b0a0f53e,2026-12-03 17:56 UTC,General Security News,Microsoft Security,Bitdefender Business Insights,Other/General,Article,Bitdefender Statement on Cryptographic Resilience and Post-Quantum Readiness,https://businessinsights.bitdefender.com/bitdefender-cryptographic-resilience-post-quantum-readiness,"This includes evaluating cryptographic dependencies, assessing potential exposure to emerging threats, and identifying appropriate migration paths towards post-quantum cryptography","December 3, 2026
 
 Bitdefender has long recognized the implications of emerging technologies for cryptographic security, maintains a dedicated team of post-quantum researchers, and has adopted crypto-agility as a strategic principle across its products and services.
@@ -5060,7 +5099,7 @@ We’d love to know what you think of this podcast. Your feedback ensures we del
 
 N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original music by and sound design Elliott Peltzman. Our contributing host is Maria Varmazis. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening."
 34f77d1a8468,34f77d1a8468,2026-11-09 13:00 UTC,General Security News,Microsoft Security,OpenAI Blog,Server & Workload Protection,Article,Control Room: A central system to track and stop model workloads across our research infrastructure,https://openai.com/index/control-room,,
-4a158945977f,4a158945977f,2026-11-06 14:00 UTC,General Security News,Microsoft Security,Cloudflare Blog,Other/General,Article,The post-quantum future of web privacy,https://blog.cloudflare.com/vole-mole/,This means that a quantum attacker will be able to forge tokens at will and use them to bypass whatever security mechanism the site operator wants to implement (such as rate...,"The highest priorities for the transition to post-quantum cryptography are the basic building blocks of authenticated key-agreement protocols such as TLS. Without these building blocks in place, secure communication on the Internet will not be possible once cryptographically relevant quantum computers come online. However, today we rely on quantum-vulnerable cryptography for much more than TLS.
+4a158945977f,4a158945977f,2026-11-06 14:00 UTC,General Security News,Microsoft Security,Cloudflare Security,Other/General,Article,The post-quantum future of web privacy,https://blog.cloudflare.com/vole-mole/,This means that a quantum attacker will be able to forge tokens at will and use them to bypass whatever security mechanism the site operator wants to implement (such as rate...,"The highest priorities for the transition to post-quantum cryptography are the basic building blocks of authenticated key-agreement protocols such as TLS. Without these building blocks in place, secure communication on the Internet will not be possible once cryptographically relevant quantum computers come online. However, today we rely on quantum-vulnerable cryptography for much more than TLS.
 
 Privacy Pass is a protocol used by site operators like Cloudflare to help protect applications from abuse. One way we do this is by rate limiting individual clients so that no one client consumes too many of the site's resources. Normally this involves some combination of friction or loss of privacy for users: CAPTCHAs or other challenges to moderate traffic, along with accounts and fingerprinting to identify traffic.Privacy Pass was designed to avoid this tradeoff between friction and privacy. The basic idea is that a client gets issued a number of tokens, which they can redeem in exchange for access to the site. Crucially, each token is unlinkable to the client it was issued to, ensuring the client can use the site as they always had without sacrificing privacy.
 

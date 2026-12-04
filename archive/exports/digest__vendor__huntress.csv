@@ -1,4 +1,87 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+19ce14766167,ce9fc10f450c,2026-12-04 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Endpoint Security; Identity Security Posture Management; Container Security,Article,ClickFix Incident Response: A No-Shame Playbook | Huntress,https://www.huntress.com/blog/clickfix-incident-response,The attacker then added persistence through ordinary Windows features: a Run key and a scheduled task that checks in every 5 minutes and relaunches the backdoor if it dies,"You Clicked. Now What? A No-Shame Playbook for ClickFix Incident Response Playbook
+
+Modern cybercrime scams are designed to trick anyone, even careful users who practice good security hygiene and stay on top of security awareness training. Attackers are experts at hiding lures inside the tools and workflows you rely on every day. ClickFix is a perfect example of how they hijack our most trusted online habits without needing traditional malware or exploits.
+
+This blog looks at how ClickFix shows up in the wild and what to do after someone clicks, without blame or finger-pointing.
+
+The bigger ClickFix pattern
+
+Imagine a user in the environment you manage just fell for ClickFix. Thankfully, you were prepared and Attack Disruption from Managed Endpoint Detection and Response (EDR) stopped it fast. You start putting out the next fire in the queue until a few minutes later, the same user falls for the same ClickFix scam.
+
+Our telemetry data shows that this is a bigger pattern across the organizations we protect. Since launching Attack Disruption in April 2026, we've seen over 25,000 hosts infected by ClickFix, of which 29% saw more than one ClickFix click on the same host. ""More than once"" means multiple ClickFix clicks on the same host within a 10-minute window.
+
+Even more worrying are the users who clicked 11+ times. Those high-click hosts accounted for nearly 25% of all ClickFix clicks we observed in this dataset, despite making up only 337 compromised hosts, about 1.3% of the total.
+
+Figure 1: Attack Disruption ClickFix telemetry data
+
+Behind those numbers are real people doing ordinary things online. Here's what that looks like in a real-life scenario.
+
+A Google search with a ClickFix plot twist
+
+Our Security Operations Center (SOC) recently caught a ClickFix scam that began when someone searched Google for ""docker"" and clicked the top result, a paid ad. It landed on a page at docker[.]com-secure-sandbox-for-ai-agent[.]workers[.]dev. The address might look right at first glance, but the actual domain is workers[.]dev, with ""docker.com"" as a prefix the attacker added on to spoof the legitimate Docker site.
+
+Figure 2: ClickFix fake CAPTCHA page
+
+The page then asked the user to verify they were human by pasting and running a PowerShell command. This is a classic ClickFix tell, but for developers and people who self-host tools, this request feels completely routine. They install runtimes by hand and paste commands into terminals all the time, so this user followed the instructions and continued.
+
+From there, the attack chain kicked off. The first stage was built from legitimate tooling to evade endpoint defenses. The command used winget, Microsoft's own package manager, to quietly install Deno, a real and widely used JavaScript runtime, and then used Deno to run a backdoor. The attacker then added persistence through ordinary Windows features: a Run key and a scheduled task that checks in every 5 minutes and relaunches the backdoor if it dies. The attacker also set up a blockchain-hosted command-and-control (C2) network to maintain access and evade detection.
+
+All of that shady activity hinged on one single paste and a user following basic instructions that felt normal.
+
+When the lure fits your exact workflow, it's tough to know what's real and what's not. This also helps explain why the Huntress 2026 Cyber Threat Report linked ClickFix to over half of all malware loader activity.
+
+The stakes get clearer when you see what that single 'verification' step can expose.
+
+What you're actually ""verifying"" with ClickFix scams
+
+ClickFix opens the door for cybercriminals to sell your access and data on the dark web. They only need you to trust the initial lure page for a few seconds to potentially access:
+
+Passwords and active logins, including the session cookies and tokens that can let an attacker get around MFA and maintain persistence in your accounts
+
+Financial and payment access through banking portals, invoicing systems, and stored card data
+
+Crypto wallets and related secrets that let attackers drain balances or move funds
+
+VPN configs, API keys, and cloud credentials for businesses
+
+Multiply this same access across hundreds or thousands of systems. You start to see how organized cybercrime has become the business of the year, or the world's third-largest economy, with costs projected to reach $12.2 trillion by 2031.
+
+Those repeat ClickFix clicks we saw in the telemetry aren't users being careless. They're a sign that the lure actually blends into what we expect to see online.
+
+A no-shame response when someone clicks
+
+The goal after a ClickFix click isn't to blame or point fingers. It's to cut off the intrusion, understand how it happened, and make the next click less likely.
+
+What anyone can do after a potential ClickFix click
+
+A few small habits can turn an ""oh $#!T"" moment into a faster, safer response:
+
+Close the tab that asked you to paste a command into Run, PowerShell, Command Prompt, or Terminal.
+
+Stop logging into new sites or tools from that device until IT or security has checked it.
+
+Tell IT or security what happened, even if you are not sure it was malicious. Include a screenshot and the address bar if you can.
+
+If you reused passwords on that device, be ready to reset them once IT confirms what was accessed.
+
+Reporting quickly is more important than getting every detail perfect. You are giving defenders a head start on shutting down access an attacker may have just gained.
+
+What IT and security can do after a potential ClickFix click
+
+On the other side of the screen, IT and security teams should treat ClickFix as a pattern to disrupt, not a mistake to punish.
+
+Treat every ClickFix run as an incident to investigate, even if endpoint protection shut down the payload.
+
+Hunt for persistence on the affected host.
+
+Check whether the same user or host has seen repeated ClickFix clicks in a short window and add those devices to a short-term watchlist.
+
+Ask whether people actually need the Windows Run dialog or Win+R in their day-to-day workflow. Turning it off removes one of the most common ClickFix paths without blocking normal work for most users.
+
+Train people with real-world, interactive scenarios built from live attacks like Huntress Defense Drill Interventions so awareness shows up during actual incidents, not as a one-and-done course, and reinforces that everyone plays a part every single day.
+
+Ready to get ahead of ClickFix compromises? Join us for ""Left of Boom: Stop ClickFix and Rogue RMMs Before They Run"" to learn how Managed Endpoint Security Posture Management (ESPM) cuts off the source of sneaky attacks that turn trusted tools and habits against your team."
 baef73735edb,baef73735edb,2026-12-03 18:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Other/General,Article,Operation Broken Ledger: Scrambaiters Take on Cybercrime,https://www.huntress.com/blog/operation-broken-ledger,"Their plan was to bring scambaiters together with leading cyber companies to identify threats, trace them back to the attackers, protect people's money and bring criminals to...","In one week in Tampa, scambaiters, hackers and law enforcement saved more than $28 million, shut down 190 scammer systems and arrested five money mules, the people who move stolen money for scammers. They also logged 118 victim saves, cases where someone was stopped from completing the transaction a scammer was asking them to make.
 
 Every industry has its hackathons, where people come together to build software and solve problems. Matt Caldwell AnyDesk, Jim Browning and Scammer Payback asked what would happen if they built an anti-hackathon: a room full of people working together against the criminals who are robbing people blind right under our noses.
