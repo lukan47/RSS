@@ -1,4 +1,35 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+4aba0a01afaf,4aba0a01afaf,2026-12-04 00:00 UTC,Product & Roadmap,CrowdStrike,CrowdStrike Blog,Threat and Exposure Management; Vulnerability Management; Network Security,Article,Falcon Exposure Management Introduces Compensating Control Awareness,https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/,"Existing security controls are a critical piece of context when planning and prioritizing response, along with vulnerability severity, exploit intelligence, asset criticality,...","When a critical vulnerability is disclosed, the security team has hours to decide whether to initiate emergency patching or wait for the next maintenance window. But what if the vulnerable system is already protected by a security control that blocks exploitation? This wouldn’t decrease the severity of the vulnerability, but it may influence the urgency of response.
+
+Traditional vulnerability management solutions analyze risk in a vacuum. They evaluate asset criticality to determine the potential impact of a vulnerability should an exploit occur. However, they lack an understanding of security controls already in place, or whether or not those controls are properly configured.
+
+Existing security controls are a critical piece of context when planning and prioritizing response, along with vulnerability severity, exploit intelligence, asset criticality, external exposure, and attack paths. When exposures aren’t prioritized using this context, teams can spend critical time and resources remediating risk that’s already been accounted for while seemingly less-severe issues can be weaponized.
+
+Understanding this context has historically required manual investigation across multiple teams and tools. For example, analysts may need to identify the relevant firewall, confirm a rule exists, determine whether it applies to the affected asset, and verify whether the rule is configured to block or simply monitor traffic.
+
+Recent updates to CrowdStrike Falcon® Exposure Management aim to address this challenge head-on by bringing compensating control awareness directly into the vulnerability prioritization workflow. This helps security teams distinguish vulnerabilities that demand immediate attention from those that may be addressed through planned remediation.
+
+By bringing this new context together with vulnerability intelligence, asset criticality, external exposure, and attack path analysis, Falcon Exposure Management helps organizations make more informed remediation decisions based on the threats they face and the defenses they have in place.
+
+How Compensating Control Awareness Works
+
+Having a security control in place doesn’t necessarily mean it’s effective. A relevant signature may be missing, a rule may not apply to the affected asset, or the control may be configured to monitor rather than block malicious traffic.
+
+Falcon Exposure Management brings together vulnerability findings and security-control information to evaluate three critical factors:
+
+Whether protection exists for a specific CVE
+
+Whether the relevant security control applies to the affected asset
+
+Whether that protection is configured to block or simply monitor exploit traffic
+
+By correlating these findings, Falcon Exposure Management helps security teams identify where existing defenses may reduce exploitation risk and where protection gaps remain. This additional context supports more informed remediation decisions without requiring analysts to manually piece together information across multiple tools.
+
+How this could unfold: Consider a critical vulnerability disclosed late on a Thursday evening. Without visibility into existing protections, security teams may initiate emergency change processes, contact administrators, and patch production systems outside normal maintenance windows.
+
+With compensating control awareness, Falcon Exposure Management identifies that the affected asset is covered by a relevant network security control, protection exists for the CVE, and the rule is configured to block exploit traffic.
+
+While the vulnerability still requires remediation, a clearer understanding of the protections in place enables security teams to assess whether immediate patching is necessary or whether remediation can follow the regular maintenance cycle without introducing unacceptable risk."
 4f45f7548bd2,4f45f7548bd2,2026-12-03 14:00 UTC,General Security News,CrowdStrike,OpenAI Blog,AI Security,Article,Intuit and OpenAI build NightFalcon to secure complex workflows,https://openai.com/business/customer-stories/intuit,"Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue","Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix."
 12a9114c5574,12a9114c5574,2026-12-03 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,Endpoint Security,Article,Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today,https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/,"A foundational step is establishing a cryptographic bill of materials (CBOM) to help security and IT teams answer critical questions: Which cryptographic algorithms, key sizes,...","How quickly could your organization identify which systems rely on a cryptographic algorithm if it needed to be replaced?
 
@@ -469,75 +500,6 @@ Start an unlimited 15-day free trial of Falcon Cloud Security.
 
 1 Based on design partner environments; reflects prioritizing only vulnerabilities that are actively exploited"
 bffc61b6d930,bffc61b6d930,2026-11-26 05:15 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,Can CrowdStrike integrate Zscaler into a truly unified platform?,https://news.google.com/rss/articles/CBMirwFBVV95cUxPZldRenJ3QmFoV2lYX3RSQ0JFbzhMSzZQd1BiU1BpaDFrOHFqSV9BTmRFTDVNVWtJRmRPZkU2RGJEU0w3VXVNNDIzMUQydXpwZmRkcmlRaTMwelFxWUdPSE9VSTVnVmFVWFlXeUV1MElqbjRmSHpxT2RtX0NQVHJ3LUpWOXJrTGpxZ21uTFhNNjNIWV9VaDUzX0dnLUI1WmRaOVF5MklfTDkxTjRZZU9R?oc=5,,
-dec8917b9712,dec8917b9712,2026-11-25 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,AI Security,Article,CrowdStrike Accelerates the Shift to the Agentic SOC,https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/,"According to Gartner, “ISOC solutions extend beyond classic SIEM by including preintegrations with other components of the detection stack such as EDR, TI, automation and/or...","CrowdStrike has been named a Leader in the inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center (ISOC) Systems. We have also been named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM. We believe this placement reflects one core principle: The unified CrowdStrike Falcon® platform provides the foundation where expert SOC agents gain a complete view of the enterprise, reason over key decisions, and act at machine speed.
-
-One Platform for the Agentic SOC
-
-Security teams are drowning in detections. Analysts spend hours piecing together context across dozens of point tools, while every new data source increases SIEM costs. Now AI agents operate across the enterprise with elevated privileges, adding a new attack surface the SOC has to defend. We believe the inaugural Gartner Magic Quadrant for ISOC Systems reflects a long-expected shift: SIEM can no longer stand alone as a system of record.
-
-We believe Gartner created this new market to evaluate security operations as one integrated system rather than a collection of separate tools integrated with SIEM.
-
-According to Gartner,
-
-“ISOC solutions extend beyond classic SIEM by including preintegrations with other components of the detection stack such as EDR, TI, automation and/or agentic capabilities, and often other optional components such as exposure and identity telemetry”1.
-
-We feel this shift points to a new operating model: the agentic SOC, where expert agents investigate and respond to every detection and analysts direct the work. Read on to discover the five essential requirements for the agentic SOC and learn why we believe only CrowdStrike delivers them natively on a unified platform.
-
-Unified Data
-
-The agentic SOC starts with SIEM, and SIEM starts with data. Agents are only as good as the context they act on. When data is fragmented across silos, agents reason on incomplete information and inherit the same blind spots that have long plagued human analysts. CrowdStrike Falcon® Next-Gen SIEM brings first-party and third-party signals together so every agent works from the same complete picture.
-
-Native Falcon platform telemetry across endpoint, cloud, identity, exposure management, and AI agents comes in with no added ingest cost. Certified data pipelines, built on CrowdStrike Falcon® Onum and validated by CrowdStrike Falcon® Complete, bring in detection-ready third-party data and filter out noise at ingestion. Customers can reduce data storage costs by up to 50%,2 and federated search reaches data wherever it lives.
-
-The same data layer also addresses agent activity. CrowdStrike Falcon® Guardian shows what an AI agent did and interacted with on the endpoint, including prompts, tool calls, MCP servers, skills, and subagents. This data is correlated with identity and endpoint data, so a compromised agent surfaces already connected to its owner and host.
-
-Adversary Intelligence
-
-The agentic SOC needs adversary context to understand how disparate alerts may relate to the same attack. Unified data provides visibility across the environment, while adversary intelligence helps explain how threat actors operate and who may be behind an attack.
-
-Intelligence from CrowdStrike Counter Adversary Operations, which tracks more than 290 named adversaries, is built into the Falcon platform and applied natively to detections in Falcon Next-Gen SIEM. Agents correlate related alerts into unified investigations, using adversary intelligence to recognize known tradecraft, understand potential threats, and help prioritize them based on business risk.
-
-Unified Agentic Investigations
-
-The agentic SOC must scale human expertise with round-the-clock coverage for every alert. It redefines the investigation workflow to put agents at the center, with humans in control.
-
-Security teams that simply automate linear, serial workflows end up with agents making fast, but confidently wrong, decisions. AI SOC tools built on general-purpose frontier models lack the precision needed to accurately close false positives and find the true threats hiding in the queue.
-
-CrowdStrike's agents encode the expertise of the elite frontline Falcon Complete team. CrowdStrike trains its agents on real casework from tens of thousands of customers for autonomous triage and investigation, so they know how to act and when to escalate for human oversight. CrowdStrike's agents gain even greater accuracy the longer they learn from and adapt to each organization's unique environment. Falcon Next-Gen SIEM creates one unified data layer where agents pass context to one another as the investigation unfolds, with a central coordinator that reaches a verdict no single agent could on its own. Every investigation shows its work, so analysts stay in control.
-
-Custom Agents
-
-The agentic SOC must extend beyond turnkey agents. CrowdStrike’s expert agents handle investigations, but each team has its own data, playbooks, escalation paths, and risk tolerances that no vendor can pre-package. CrowdStrike Charlotte AI™ AgentWorks is a no-code workspace where teams build custom agents using the same unified data and shared context as every out-of-the-box agent.
-
-The most advanced companies have agents in production delivering real outcomes. For example, one customer who participated in the AgentWorks Hackathon used Charlotte AI AgentWorks to build an agent that catches multifactor authentication (MFA) reset abuse in about 70 seconds instead of their usual 20 to 30 minutes. Another customer’s custom agent found 1,710 hosts running unapproved MCP servers in a single day.
-
-Machine-speed Response
-
-Close the gap between detection and response. Without automated response, every verdict waits on a human to act, and adversaries can take advantage of that delay. CrowdStrike™ Charlotte Agentic SOAR connects every verdict to a governed response across the Falcon platform and third-party tools, from containing a host to revoking a session. Humans approve the most critical actions, and every step is traced and auditable, so the platform can act in seconds rather than hours.
-
-The Platform and the Engine
-
-The shift to the agentic SOC marks a turning point in security operations, from fragmented and passive systems of record to a unified platform built to stop breaches. We believe being named a Leader in both the 2026 Gartner® Magic Quadrant™ for ISOC Systems and the 2026 Gartner® Magic Quadrant™ for SIEM reflects this shift. By bringing together unified data, adversary intelligence, agentic investigations, custom agents, and machine-speed response within a single unified platform, CrowdStrike empowers security teams to stay ahead of modern adversaries and operate at unprecedented speed and scale.
-
-Additional Resources
-
-Visit the Falcon Next-Gen SIEM product page.
-
-Learn more about agentic SOC transformation.
-
-Learn how CrowdStrike is extending the agentic SOC in this blog.
-
-Gartner, Magic Quadrant for Security Information and Event Management, Eric Ahlm, Angel Berrios, Andrew Davies, Kevin Schmidt, 18 November 2026
-
-Gartner, Magic Quadrant for Integrated Security Operations Center Systems, Angel Berrios, Kevin Schmidt, Eric Ahlm, 24 November 2026
-
-Gartner and Magic Quadrant are trademarks of Gartner, Inc. and/or its affiliates. Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
-
-The graphic was published by Gartner, Inc. as part of a larger research document and should be evaluated in the context of the entire document. The Gartner document is available upon request from CrowdStrike.
-
-1 Gartner, Market Overview for Integrated Security Operations Center Solutions, Eric Ahlm, Angel Berrios, Andrew Davies, 27 March 2026.
-
-2 This number is a projected estimate of average benefit based on the company’s own internal analysis and recorded metrics provided by customers during pre-sale motions that compare the value of CrowdStrike with the customer’s incumbent solution. Actual realized value will depend on the customer's module deployment and environment."
 69e0ce31e618,69e0ce31e618,2026-11-24 13:22 UTC,General Security News,CrowdStrike,The Register Security,Network Security,Article,"CrowdStrike splashes $44B on Zscaler, customers brace for the bill",https://www.theregister.com/security/2026/11/24/crowdstrike-splashes-44b-on-zscaler-customers-brace-for-the-bill/5311877,"The all-stock deal, announced on Monday, will see Zscaler shareholders receive 1","CrowdStrike has agreed to buy Zscaler for $43.9 billion in what would be the biggest cybersecurity acquisition on record, and customers are already bracing for pricier renewals. The all-stock deal, announced on Monday, will see Zscaler shareholders receive 1.135 CrowdStrike shares for every share they own, representing a 34 percent premium on Friday's closing price. The transaction dwarfs even Google's $32 billion acquisition of cloud security upstart Wiz. Buying Zscaler gives CrowdStrike a sizeable foothold in the network security market, where it will be going up against the likes of Palo Alto Networks and Fortinet. The plan is to combine Falcon's endpoint protection capabilities with Zscaler's zero-trust network security technology, giving customers a single platform for securing devices and the connections between them. Naturally, there's an AI angle to the biggest cyber deal in history. CrowdStrike reckons owning both technologies will allow it to keep tabs on what AI agents are doing on corporate devices, where they're connecting, and what data they're getting their hands on. CrowdStrike CEO George Kurtz described the proposed combination as ""cybersecurity’s operating system."" The acquisition also gives CrowdStrike's salespeople plenty to get excited about. Around 8,000 Zscaler customers don't currently buy CrowdStrike's wares, and the companies already have more than 2,000 customers in common. CrowdStrike reckons it can boost its annualized revenue by around $1 billion within 30 months of closing the deal by selling more products to the two companies' existing customers. Some of those customers, however, don't sound particularly keen on being cross-sold to. Over on Reddit's r/sysadmin subreddit, news of the purchase was met with a familiar set of concerns from IT professionals who've lived through big-ticket enterprise software acquisitions before. ""As a zscaler customer, this does worry me. Cost increase, forced move to Falcon, integration issues, etc,"" wrote one sysadmin. Another, whose organization already uses both vendors' products, added: ""I think they're both great products but I imagine they'll jack up the price for our next renewal. Fun."" CrowdStrike intends to make Zscaler's products available through its Falcon Flex licensing scheme, which allows customers to commit to a certain level of spending and pick and choose the products they deploy. Monday's acquisition announcement didn't spell out what the deal would mean for customers who want to continue using Zscaler alongside a rival endpoint security product. Others raised concerns about the fate of Red Canary, the managed detection and response specialist snapped up by Zscaler in August 2025. CrowdStrike already operates a competing service in Falcon Complete. There may also be some nervous employees at both companies. CrowdStrike is targeting $500 million in annual cost savings within two years of completing the acquisition, identifying datacenter infrastructure, supplier spending, and wider operations as areas where it can trim the fat. Neither company disclosed whether that would involve job cuts. Then there's the matter of putting more of the world's corporate security infrastructure in the hands of CrowdStrike, whose botched July 2024 software update took down an estimated 8.5 million Windows machines, grounding flights and disrupting hospitals, banks, and businesses worldwide. The incident gave IT departments a rather painful lesson in the risks of relying heavily on a single technology supplier. The deal is expected to close in the second half of CrowdStrike's fiscal 2028, assuming regulators and Zscaler shareholders give it the green light. Zscaler founder and CEO Jay Chaudhry will remain in charge of the business and take a seat on CrowdStrike's board. CrowdStrike reckons the combined business will have more than $10 billion in annual recurring revenue when the deal closes. Judging by the reaction from some customers, they'll be keeping a particularly close eye on how much of that revenue comes from them. ®"
 be138960c1d2,be138960c1d2,2026-11-23 21:21 UTC,General Security News,CrowdStrike,Dark Reading,AI Security,Article,CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal,https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal,,
 888c49c85b76,01a166578d5b,2026-11-23 15:15 UTC,General Security News,CrowdStrike,Infosecurity Magazine,AI Security; Network Security; Zero Trust Secure Access,Article,CrowdStrike to Acquire Zscaler in Record $44 Billion Deal,https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/,"The news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike’s Project QuiltWorks, an industry-...","Cybersecurity giant CrowdStrike has announced its intention to acquire cloud-based security firm Zscaler for approximately $43.9bn. If concluded, the transaction will represent the biggest ever acquisition in the cybersecurity market.

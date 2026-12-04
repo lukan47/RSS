@@ -458,61 +458,6 @@ Anytime.
 Amy Ciminnisi 18:05
 
 Everyone, thanks so much for listening to this episode. This is very obviously a quickly evolving space. Um, but do keep an eye out on our blog at blog.talosintelligence.com for any updates or breaking news. I'm sure we'll have a lot of that coming out. Thanks for listening and stay safe out there."
-92546a01e0b4,b88d2a45bc02,2026-12-02 08:15 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Security Affairs,Endpoint Security; Mobile Security,Article,GreedyRat Malware Uses Android TV Boxes for Proxy Fraud and Cloud Phone Farms,https://securityaffairs.com/204483/malware/greedyrat-malware-uses-android-tv-boxes-for-proxy-fraud-and-cloud-phone-farms.html,"Attackers can still push new samples through box upgrade channels, and detection rates for the malware remain very low","GreedyRat infects Android TV boxes to resell bandwidth, run proxy networks and create virtual phones for online fraud and cybercrime.
-
-A botnet called GreedyRat has been taking over cheap Android TV boxes and selling their owners’ internet bandwidth. XLab, the threat research team at QiAnXin, conservatively estimates more than 100,000 daily active nodes.
-
-XLab started its investigation on July 14, when its monitoring systems detected a Linux malware sample called daemon12138. The malware contacted aibigdatausa[.]com, a domain that received tens of millions of DNS requests and ranked among Cloudflare’s top 20,000 most queried domains worldwide. The earliest malware samples found date back to August 2023, while a command server domain, iot.pansy[.]pw, has been active since November 2022. Based on these findings, XLab believes the operation has been running for at least four years.
-
-The attackers make money by abusing bandwidth-sharing services. Each infected TV box runs between six and eight of these programs.
-
-“Unlike traditional botnets, it embeds the official SDKs of commercial bandwidth monetization platforms such as Pawns and Repocket, connecting unauthorized residential network resources to a mature traffic trading ecosystem, while simultaneously providing residential proxy and cloud phone services , forming a multi-channel resource monetization system.” reads the report published by XLab. “Based on its behavior of greedily stuffing 6-8 monetization SDKs into each controlled device, we named this threat GreedyRat .”
-
-XLab identified 15 services, including Pawns.app, Repocket, Honeygain, EarnFM and Bitping. These platforms promise users passive income by sharing their internet connection, but they also operate residential proxy networks. They pay users around $0.20 for every gigabyte of traffic routed through their connections.
-
-The sums add up. One Pawns.app account earned 1.15 bitcoin, about 560,000 RMB, between January 23 and September 7, and 100,000 Pawns nodes made $4,500 in July. Repocket passed $20,000 from July to October, and the group holds about 3 bitcoin across seven wallets. XLab’s monitored accounts have earned more than 2 million RMB in total, and the researchers estimate monthly income near 500,000 RMB once ad clicks, proxy resale and cloud phone rentals are counted.
-
-One account’s statistics showed more than 450,000 active devices on September 28, with 97.9% using residential IP addresses. XLab also collected more than 660,000 MAC addresses. Brazil generated the most DNS requests, accounting for 19.4% of the total. The United States accounted for just 4.2%, but provided the largest share of bandwidth because US residential IP addresses are more valuable.
-
-The infected devices include T95MAX, T95N, MXQ PRO, A95X F3 and HK1 RBOX TV boxes, as well as HY320 projectors running TXCZ firmware. XLab found that 83.4% of the collected MAC addresses belonged to four address prefixes: c4:2a:fe, cc:f3:05, 00:1a:79 and 68:1d:ef. These prefixes identify the companies that registered the address ranges, not necessarily the device brands or manufacturers. However, they can help identify devices that deserve closer inspection, especially if a TV box becomes unusually slow.
-
-Infection can happen before you buy the device. In 2025, an XDA Forums user found an A95X F3 Air downloading firmware A95X_F3_AIR_M-9.0.0-202502281521, which contained daemon12138. XLab hasn’t reproduced the process, so it can’t say whether the vendor’s servers were compromised or the vendor ran the malware.
-
-The group runs nas-lh[.]com, which sells boxes with the botnet preinstalled, under a slogan that translates as “Other people’s boxes only cost money, our boxes make money.”
-
-Technically, a small downloader fetches a signed configuration file, checks the signature, then downloads GreedyRat. The malware is written in Go, starts proxy services, reports device and network details, and connects to a control server at 38.46.222[.]130:1884 through the MQTT messaging protocol, with hardcoded credentials. The server sends a list of earning programs, and the malware places each one in a numbered systemServer slot and restarts it if it dies, which makes it look like a system process.
-
-The control channel supports 24 commands, including shell commands, app installs and removals, Android Debug Bridge access, DDoS attacks and configuration reloads. XLab received commands from August 21 to October 20, mostly repeated restarts and reloads. Nothing more interesting arrived.
-
-The most notable feature is the cloud phone, a virtual Android device that a customer controls remotely. GreedyRat creates them on infected boxes with QEMU or a Docker-based Redroid environment, and XLab says this is the first cloud phone farm seen using masses of real compromised devices. Each instance gets its own fake identity, including MAC address, IMEI, Android ID and GPS location, which suits coupon fraud, traffic manipulation, account farming and financial fraud.
-
-“Functionally, GreedyRat also goes beyond the scope of traditional botnets: in addition to conventional functions such as proxy forwarding, DDoS attacks, and ad click fraud, it also supports cloud phone functionality via both QEMU and Docker technologies. Attackers can distribute customized images or Android build property files to virtualize a phone on infected devices, providing services for black and gray market activities such as coupon fraud, traffic manipulation, account farming, and financial fraud.” states the report. “This is the first time in the industry that a cloud phone farm has been observed using a massive number of compromised real devices .”
-
-The group also sells services directly instead of only serving other criminals, with a proxy site at s.aibigdatausa[.]com and a cloud phone service at 149.28.91[.]84:80. On November 9, XLab and partners it didn’t name took over aibigdatausa[.]com, temporarily cutting the operator’s control. Attackers can still push new samples through box upgrade channels, and detection rates for the malware remain very low.
-
-Four of the SDKs, CastarSDK, PacketSDK, EarnFM and Honeygain, have already been targeted by industry action, and XLab considers OnlineSDK the most suspicious of the rest. The researchers recommend criminal investigations into the infrastructure, accounts and wallets, blocks on disclosed domains and IP addresses, and device-side abuse detection by bandwidth platforms. They also found a likely related domain, daem12138[.]com, with 80% confidence, and a trojanized Telegram APK that contacts dfa.tg56789[.]com.
-
-Defenders can start with these indicators:
-
-Domains: aibigdatausa[.]com, s.aibigdatausa[.]com, oss.aibigdatausa[.]com, iot.pansy[.]pw, nas-lh[.]com, daem12138[.]com, dfa.tg56789[.]com
-
-IP addresses: 38.46.222[.]130, 149.28.91[.]84
-
-Downloader MD5: 45ee3caf8a79f326e2f5f76c0f5281bb
-
-GreedyRat version 1199 MD5: 1db2b8ba7460b55ebea8920d2814b7bf
-
-Telegram APK MD5: 2069d6ebaf6a251e11051c567a419e04
-
-Process names: systemServer1 through systemServer12
-
-“The emergence of GreedyRat signifies that botnets targeting Android Boxes are evolving from traditional “attack tools” to “commercial distributed resource infrastructure.” the report concludes. “Moreover, the current mainstream security vendors have insufficient identification of this threat and extremely low detection rates for samples and infrastructure, so the harm is far from being eliminated.”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, newsletter)"
 170e3ae9b0f3,170e3ae9b0f3,2026-12-01 18:05 UTC,General Security News,Bitdefender,Bitdefender Business Insights,AI Security,Article,No AI Security Team? You Still Need AI Security.,https://businessinsights.bitdefender.com/how-to-have-ai-security-without-ai-team,"For IT and security teams, key challenges in AI tool adoption include limited visibility and not enough time to manage the growing AI attack surface","You probably didn't start today wondering how to build an AI security program.
 
 You were more likely thinking about the record number of vulnerabilities to patch, the alerts waiting for investigation, or support tickets that somehow multiplied overnight. And now you're expected to manage AI security, too?

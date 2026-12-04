@@ -304,61 +304,6 @@ To learn more about Microsoft Security solutions, visit our website. Bookmark th
 2Assessments do not establish certification or guarantee compliance.
 
 The post What’s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog."
-db1df5a0cb4c,db1df5a0cb4c,2026-12-03 09:14 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Bleeping Computer,Identity Security Posture Management; Email and Collaboration Security; Threat Intelligence; Data Security Posture Management,Article,Device-code phishing campaign plants rogue devices in 305 Entra tenants,https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/,Researchers at managed detection and response company Huntress are tracking the campaign and say that the threat actor's objective appears to be data theft from company...,"Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.
-
-The operation started in November, and the attacker registered the devices to 326 Entra ID identities, allowing them to maintain access even after password resets.
-
-Researchers at managed detection and response company Huntress are tracking the campaign and say that the threat actor's objective appears to be data theft from company resources, including OneDrive, SharePoint, and Exchange.
-
-Huntress says that ""throughout November 2026, we observed 468 registrations across 326 identities in 305 organizations.""
-
-During the workdays of the first two weeks of the month, the attacker registered 276 devices (Windows build 10.0.19041.928) at 168 organizations, using a recognizable naming pattern: “MH-” followed by 16 uppercase hex characters.
-
-The attacks begin with victims being tricked into entering an attacker-generated device sign-in code on Microsoft's legitimate authentication page and completing the sign-in.
-
-This allows the attacker to obtain valid access and refresh tokens, which are used to register a rogue device in the victim's Microsoft Entra ID environment and obtain a Primary Refresh Token (PRT).
-
-In doing so, the threat actor enables persistent access to the victim's organization's resources through single sign-on.
-
-This is a typical device code phishing attack chain, which has become a common attack method targeting Microsoft 365 accounts, with multiple phishing-as-a-service (PhaaS) operations adopting it (e.g., Tycoon2FA, Greatness, and Kali365).
-
-In one recent campaign uncovered by Push Security, attackers used the Kali365 PhaaS and fake OpenAI and SpaceX event invitations to trick victims into authorizing access to their work accounts.
-
-In the observed attacks, Huntress observed sign-ins to Microsoft Entra ID (formerly Azure Active Directory) and Microsoft Office, in many cases followed by access to OneDrive, SharePoint, or Exchange.
-
-Huntress has found that all device registrations reported a Windows build that is the default in the ROADtools open-source security toolkit for Microsoft Entra ID.
-
-The tool is used to inspect an organization’s Entra environment and test how Microsoft handles sign-ins, tokens, and device registration, but in these attacks, Huntress suspects it was abused to register rogue devices.
-
-The researchers observed 46 device names across all attacks, with some used in up to 24 unrelated organizations and remaining in use for up to 10 days.
-
-Huntress recommends that impacted organizations delete the rogue devices from Entra ID, revoke the user’s sessions, and reset their credentials.
-
-If the rogue devices aren’t removed, the attacker’s Primary Refresh Token can survive a password reset, so device removal should be the first remediation step.
-
-Users should enter device codes only when they started the sign-in process themselves or know that it was initiated by a trusted party.
-
-Microsoft recommends blocking device-code authentication through Entra Conditional Access wherever it isn’t needed.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Inside Modern Phishing Kits Built to Steal Microsoft 365 Sessions
-
-Fake OpenAI, SpaceX events used to steal Microsoft, Google accounts
-
-Nikkei discloses breaches of employees’ Microsoft, Google email accounts
-
-Microsoft rolls out Entra ID MFA checks to block automated fraud
-
-Fake paid expert interviews impersonate brands to steal Google logins"
 dd5e4a42a1fa,dd5e4a42a1fa,2026-12-03 14:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Huntress Blog,Identity Security Posture Management; Email and Collaboration Security; Threat Intelligence; Endpoint Security,Article,M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations,https://www.huntress.com/blog/device-code-phishing-m365-registrations,"26100 Device code sign-ins from datacenter IPs instead of residential proxies Low; similar method only, no shared infrastructure Although this general attack sequence isn't new,...","Background
 
 Huntress is tracking an active device code phishing campaign wherein the threat actor registers their own Windows devices to compromise victims' Microsoft 365 environments. Throughout November 2026, we observed 468 registrations across 326 identities in 305 organizations. The threat actor appears to work weekdays; very few registrations occurred during the weekends. Most devices follow the same naming pattern beginning with MH-, and report the same Windows build, which makes the campaign easy to hunt for.
@@ -1558,45 +1503,6 @@ If you use Comet, use a different browser for online banking, medical searches, 
 Browse like no one’s watching.
 
 Malwarebytes Privacy VPN encrypts your connection and never logs what you do, so the next story you read doesn’t have to feel personal. Try it free →"
-bb0afd0e8b64,bb0afd0e8b64,2026-12-02 10:07 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Security Affairs,Identity Security Posture Management; AI Security; Mobile Security,Article,Ghana ‘s Central Bank Rations Cash as “Agent Swarm” Attacks Hit Banks,https://securityaffairs.com/204511/security/ghanas-central-bank-rations-cash-as-agent-swarm-attacks-hit-banks.html,Ghana limited bank and mobile money withdrawals after cyberattacks,"Ghana limited bank and mobile money withdrawals after cyberattacks. Officials suspect “agent swarm” attacks using many AI agents.
-
-Ghana ‘s central bank has temporarily limited how much customers can withdraw from banks and mobile money wallets. It acted after cyberattacks on financial service providers disrupted digital payments, BBC News reports, leaving many customers unable to reach their accounts.
-
-“Ghana’s central bank has temporarily limited how much money customers can withdraw from banks, as well as mobile money wallets, following cyber-attacks targeting financial service providers over the weekend.” BBC states. “The bank said no customers’ money had been tampered with, and banks were closely monitoring all transactions.”
-
-Secondary reports date the disruption to Friday, November 27, and the Bank of Ghana’s directive to November 29. They name Access Bank, GCB Bank, First Atlantic Bank and Fidelity Bank among the affected lenders. The central bank hasn’t published the amounts of the emergency limits.
-
-The directive also introduces daily and monthly limits for mobile money agents, who allow customers to withdraw cash. Customers who need to transfer amounts above these limits must visit a bank branch and complete identity checks. Banks have also been asked to extend their opening hours.
-
-People who cannot use mobile apps, instant transfers or the GhQR payment system can still access their money through ATMs, USSD phone codes, GhanaPay, bank branches and authorized mobile money agents.
-
-The central bank pointed out that no customer funds have been affected and that banks are closely monitoring transactions. The financial institution has ordered financial institutions to use smart fraud detection systems that can identify and immediately block suspicious payments. According to one report, banks must also introduce additional identity checks when they detect unusual increases in withdrawal activity.
-
-The Bank of Ghana and other financial agencies are working “to assess the situation, contain the incidents, restore services, and safeguard the integrity and stability of the financial system,” according to its statement. The Cyber Security Authority says it’s working to ensure banks comply with cybersecurity standards. It also urged customers to stay vigilant.
-
-Transparency became part of the order. Some commercial banks told customers the problems came from system maintenance or technical issues, so the central bank directed them to be open about what happened. Customers can forgive an outage, but they tend to remember a vague explanation.
-
-Authorities believe “agent swarm” attacks caused the incident. In this type of attack, several AI agents work in parallel, each handling a different task of an intrusion. Bank of Ghana Governor Johnson Pandit Asiama told bankers at the Governor’s Day dinner in Accra that such attacks had intensified during the week.
-
-Not all the details match. Tech-ish reports that the central bank’s written statement did not mention AI. The term appeared in the governor’s speech and in the BBC’s account of what the authorities believe. Another report says no group has claimed responsibility for the attacks. The president has ordered a task force to investigate.
-
-Asiama also announced a cyber emergency response team that will operate 24 hours a day and provide dedicated phone lines. He warned that stolen money could move from a fintech company to a bank account or mobile wallet, and then into cryptocurrency, all within a single weekend. A fast response is essential because these attacks target systems that can transfer money in seconds.
-
-The stakes are high because Ghana has leaned heavily on digital payments. Bank of Ghana data show mobile money transactions reached GH¢4.54 trillion in 2025, up 50.8% from GH¢3.01 trillion in 2024.
-
-Asiama warned that money can move “from a fintech provider to a bank account or mobile wallet and then into crypto-assets, all over the course of a weekend.” He linked the threat to the country’s move toward cashless payments: “If Ghanaians stop trusting digital payments, our cash-lite progress goes with that trust,” he said, according to Graphic Online.
-
-The measures aren’t permanent. The central bank says it will review them as the situation changes and communicate updates to the public. Meanwhile, one report says Czechia took its Citizen Portal and eDoklady digital ID app offline after an attempted attack, but the sources don’t connect that case to Ghana.
-
-The bank remarks about protecting customers’ funds was a top priority and urges customers not to disclose their financial details to anyone.
-
-“Commercial banks have also been directed to be transparent with their customers. Some had told customers the disruption was due to system maintenance and other technical issues.” concludes BBC.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, Ghana Central Bank)"
 c3599fe495fa,c3599fe495fa,2026-12-02 04:35 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Qualys Blog,Identity Security Posture Management,Article,Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface,https://blog.qualys.com/qualys-insights/2026/12/01/blueprint-inheritance-abuse-in-entra-agent-id-a-hidden-attack-surface,"” Contributors Viren Chaudhari, Lead Threat Research Engineer, Malware Detection Solutions","Key Takeaways
 
 One consent now covers many agents. Permissions approved on a parent Blueprint automatically flow to every child agent, including those created later, without per-agent consent.
@@ -4445,6 +4351,7 @@ The vendor's update also lists associated URLs for use in compromise assessment.
 Updates
 
 November 16, 2026: Initial publication."
+19b9ee92d4e7,19b9ee92d4e7,2026-11-16 08:00 UTC,General Security News,Microsoft Security,Google News: EY,N/A,Article,Private markets trends: what will drive future growth?,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTlhSZHVjdWc5NUQ0N1JhYWVOdFZlM2plUWE4ZFB2OE5QVnNHNnNGLWRQaEd0emJLYVdkV3Z0LTltbmNpR1FSNHpqMzd2YnpzZENURVI5QlZfTTNWaFRKQm1MQl8xNzdvS0x4b0FHdEtKY0czTF9KYnM2SlJ5S3JFMGJUVV9MalNYMEp3dldVMWoxYnlpVVB1cWtnakRyRTVlLVFtNm9KM3BYN0J5cVpyV1hNaXppbzE1WUcxemlLSlpSZlU?oc=5,,
 13c0fe01dd3a,13c0fe01dd3a,2026-11-11 23:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Palo Alto Unit 42,AI Security; Threat Intelligence; Attack Surface Discovery; Vulnerability Management,Article,ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know,https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/,"Unit 42 Incident Response and Managed Threat Hunting teams observed this activity across multiple organizations and sectors, without exploiting a single software vulnerability","A rapidly expanding ecosystem of AI-enabled tools such as ARTEX and CyberStrikeAI — marketed for red teaming and penetration testing — are being used by attackers to execute offensive operations autonomously.
 
 Their footprint is already substantial. Unit 42 has observed ARTEX used in intrusion attempts against multiple targets.
@@ -5099,7 +5006,7 @@ We’d love to know what you think of this podcast. Your feedback ensures we del
 
 N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original music by and sound design Elliott Peltzman. Our contributing host is Maria Varmazis. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening."
 34f77d1a8468,34f77d1a8468,2026-11-09 13:00 UTC,General Security News,Microsoft Security,OpenAI Blog,Server & Workload Protection,Article,Control Room: A central system to track and stop model workloads across our research infrastructure,https://openai.com/index/control-room,,
-4a158945977f,4a158945977f,2026-11-06 14:00 UTC,General Security News,Microsoft Security,Cloudflare Security,Other/General,Article,The post-quantum future of web privacy,https://blog.cloudflare.com/vole-mole/,This means that a quantum attacker will be able to forge tokens at will and use them to bypass whatever security mechanism the site operator wants to implement (such as rate...,"The highest priorities for the transition to post-quantum cryptography are the basic building blocks of authenticated key-agreement protocols such as TLS. Without these building blocks in place, secure communication on the Internet will not be possible once cryptographically relevant quantum computers come online. However, today we rely on quantum-vulnerable cryptography for much more than TLS.
+4a158945977f,4a158945977f,2026-11-06 14:00 UTC,General Security News,Microsoft Security,Cloudflare Blog,Other/General,Article,The post-quantum future of web privacy,https://blog.cloudflare.com/vole-mole/,This means that a quantum attacker will be able to forge tokens at will and use them to bypass whatever security mechanism the site operator wants to implement (such as rate...,"The highest priorities for the transition to post-quantum cryptography are the basic building blocks of authenticated key-agreement protocols such as TLS. Without these building blocks in place, secure communication on the Internet will not be possible once cryptographically relevant quantum computers come online. However, today we rely on quantum-vulnerable cryptography for much more than TLS.
 
 Privacy Pass is a protocol used by site operators like Cloudflare to help protect applications from abuse. One way we do this is by rate limiting individual clients so that no one client consumes too many of the site's resources. Normally this involves some combination of friction or loss of privacy for users: CAPTCHAs or other challenges to moderate traffic, along with accounts and fingerprinting to identify traffic.Privacy Pass was designed to avoid this tradeoff between friction and privacy. The basic idea is that a client gets issued a number of tokens, which they can redeem in exchange for access to the site. Crucially, each token is unlinkable to the client it was issued to, ensuring the client can use the site as they always had without sacrificing privacy.
 

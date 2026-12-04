@@ -1,4 +1,63 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+07d8d87d5eb5,07d8d87d5eb5,2026-12-04 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,Vulnerability Management; Server & Workload Protection; AI Security,Article,Security briefing: November 2026,https://webflow.sysdig.com/blog/security-briefing-november-2026,There was vulnerability after vulnerability; attackers bringing the same tenacity to the physical world by going after more supermarkets and refrigeration suppliers; and a...,"The vulnpocalypse sent bomb(4)shells. Patch faster, they said.
+
+In November, you were either thankful for job security or kicking yourself for the career field you chose. And in some cases, both.
+
+After coming out of “Black October,” as some so aptly named the prior month, November didn’t give defenders much of a break. There was vulnerability after vulnerability; attackers bringing the same tenacity to the physical world by going after more supermarkets and refrigeration suppliers; and a coding agent quietly publishing secrets. The window between vuln published and someone exploiting it keeps shrinking, but the fundamentals (i.e., know what's exposed, patch what's reachable first, assume the first hours matter) haven't changed.
+
+With that, let’s dive into this month’s security news.
+
+Nov 2: Attempt to take down blood bank storage in France
+
+Three French Blood Establishment (EFS) plasma cold-storage sites had their temperature and defrost thresholds raised to “extremely high levels” on November 2, but alarms caught it, and staff was able to safely move the plasma. There were no lost blood products.
+
+The attacker’s entry point was a vulnerability in a third-party component outside of the control of Coolworld, the refrigeration equipment supplier.
+
+The attack follows the October 11-12 supermarket breach and a second wave across Europe on November 1-2. France blamed an IRGC-affiliated group for the event in October, but the blood bank operation has not yet been attributed.
+
+Nov 9: Claude Code leaking secrets on GitHub
+
+Researchers at Apiiro reported on November 9 that Claude Code saves approved commands, including secrets, to .claude/settings.local.json.
+
+Apiiro found the file in more than 100,000 public repos, but only about one percent of them contained secrets. However, scanners like gitleaks and TruffleHog missed roughly 20% of those secrets.
+
+Similarly, Sysdig recently reported 10% of AI sessions running in YOLO mode, and 61% of tool calls running with no human approval.
+
+Both result in operational risks from treating manual approval as an inconvenience instead of a policy decision.
+
+This doesn’t mean ban agents or restrict their use. But teams should find and rotate exposed secrets, and scope actions.
+
+Nov 11-30: Vulnpocalypse
+
+The vulnpocalypse started in late October with PHP2Shell, Linux kernel flaws leaked by ZDI, and Node2Shell (HTTP2Shell), then persisted throughout the month of November.
+
+On November 11, Apache shipped 2.4.71 to fix CVE-2026-119618 (HTTPd), a heap corruption flaw in mod_http2 that can lead to RCE. Only one day after Apache publicly disclosed the vulnerability, a public proof-of-concept (PoC) was published on GitHub for the heap corruption. Unpatched servers should have HTTP/2 disabled until the patch can be applied.
+
+On November 17, Oracle and OpenJDK shipped fixes for CVE-2026-114938 (Java4Shell), a heap overflow in the AVX-512 Base64 decoder. Researchers reported multiple successful pre- and post-auth RCEs, specifically mentioning that with AI, discovery of the flaw only took one hour and crafting a working exploit only took two — all for under $200. Organizations that haven’t patched yet should be using a JVM flag to stop overflow, and should consider starting to remove unnecessary bloat to reduce future risk.
+
+On November 18, F5 published five NGINX memory-safe CVEs. NGINX2Root chains one of them with an unpatched Linux kernel bug to get root on the host. Organizations are encouraged to disable HTTP/2 and HTTP/3 and remove request-time DNS lookups until patches can be applied and NGINX can be restarted.
+
+On November 18, Drupal disclosed CVE-2026-132165. Fail2Install abuses server resource limits to reopen the Drupal installer on a live site, leading to takeover or RCE. Active exploitation was seen the day after disclosure, so organizations are encouraged to block install.php if they cannot patch right away.
+
+On November 19, the PHP project released fixes for CVE-2026-126714 (phpAfterShell) on the heels of PHP2Shell. A flaw in PHP's default file-based session handler means an interrupted session write can leave a file holding pieces of two sessions, which PHP then deserializes. Although exploitation needs attacker influence over session data and a suitable gadget chain in the application, the result is RCE.
+
+On November 27, details of an unpatched Cacti 1.2.31 zero-day went public. Four HTTP requests from a guest session lead to RCE. Exploitation attempts were observed the same day. There is no CVE assigned, but it is being tracked as 4HTTP2SHELL and 4HTTP2ROOT. Disable the guest account and restrict access to the web interface until you can apply the fix.
+
+On November 30, researchers showed how a Linux kernel flaw lets a crafted USB device run commands as root the moment the device is plugged in. The fix for CVE-2026-98232 (USB2Shell) shipped in September, so only unpatched machines are exposed.
+
+Also in the news
+
+1Password security incident: On November 25, the popular password management software provider 1Password disclosed that an attacker used a compromised employee GitHub account to steal source code and a limited amount of customer account information such as names and email addresses. However, customer vaults and passwords weren't accessed.
+
+Post-quantum conversations make a return: On November 30, Anthropic published research on an AI-found quantum algorithm against the math behind the ML-KEM and ML-DSA standards. While many researchers, AI companies, and the NSA say there’s no immediate threat, they’re also encouraging organizations to migrate faster to post-quantum cryptography (PQC).
+
+Closing thoughts
+
+There's one thing to be said about all these vulnerabilities we're facing: In 2027, organizations will be all but forced to modernize their infrastructure. Frontier models are surfacing vulnerabilities faster than human teams can triage, and attackers are operating at the same speed, so the default answer has become ""ship the fix, everywhere, now."" But the volume and cadence of patches are more than dated infrastructure was ever designed to absorb.
+
+This ultimately becomes an architectural challenge, not a patching problem. Long-lived systems with new tech stacked on top of old, plus a patch cadence they can't handle, are a recipe for failure. The tech debt bill is coming due, and 2027 is when it lands. Until the rebuild is done, runtime visibility and behavior-based detections will be the bridge to modernization and resilience.
+
+To stay informed between our monthly wrap-ups, you can get the latest from the Sysdig TRT on our blog, or follow my bi-weekly security newsletter musings on LinkedIn."
 5c91fc19bea1,5c91fc19bea1,2026-12-03 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,Container Security,Article,Kubernetes 1.38 - New security features,https://webflow.sysdig.com/blog/kubernetes-1-38-new-security-features,#6313 Network-isolated Pods SIG group: sig-networkStage: Net New to AlphaFeature Gate: NetworkIsolatedPods Default: false It is now possible to isolate Pods from the default...,"Kubernetes 1.38 will be out soon, bringing 69 enhancements.
 
 In terms of security, we’ve identified 18 changes with security implications spanning updates to cgroups, fine-grained authorization with conditions, network-isolated Pods, and more.

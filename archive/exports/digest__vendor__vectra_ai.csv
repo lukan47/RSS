@@ -1,4 +1,77 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+5cf837e6b119,5cf837e6b119,2026-12-04 00:00 UTC,General Security News,Vectra AI,Vectra AI Blog,AI Security; Identity Security Posture Management,Article,Three Rules for Stopping ARTEX and Other Agentic Offensive Frameworks  by Snehal Patel,https://www.vectra.ai/blog/three-rules-for-stopping-artex-and-other-agentic-offensive-frameworks,"Attacks will get quieter as AOFs mature, so their first steps will look like weak signals","Indicators expire. Behavior doesn't. Here's how to stop the next one at machine speed.
+
+The FBI warned about ARTEX in November, and the security industry did what it always does: it published lists of user agents, folder names, domains and callback infrastructure.
+
+Those lists started going stale the day they were published. ARTEX forks rename their strings, rotate infrastructure and swap libraries, often weekly, and one is the same code under a new name. A list of known strings is yesterday's news.
+
+What doesn't go stale is what an attacker has to do once inside. Call home. Map the environment. Take credentials. Move. Act. That's true whether a person runs the attack or an agentic offensive framework (AOF) does, and it's where you win.
+
+Three rules for the AOF era
+
+AOFs such as ARTEX hand an intrusion to AI agents that plan it, run real attack tools and keep going until they reach a goal. The techniques aren't new. The scale and speed are.
+
+Rule 1: Assume they'll get in. The math says so.
+
+When an attack costs almost nothing to run, attackers run it everywhere. CrowdStrike watched one operator go after more than 200 organizations in 14 countries in 11 days (CrowdStrike). Most attempts fail. Some don't, and some of those reach privileged access in under three hours (FBI). Prevention still matters; just plan for the attacker who's already signed in.
+
+Rule 2: Shrink what they can find, all the time.
+
+AOFs make discovery free. Microsoft watched an agent go from a leaked secret to Key Vault exfiltration in about five minutes (Microsoft). When exposure is found in minutes, a quarterly review can't keep up. Exposed secrets, forgotten OAuth apps, excessive permissions and risky access paths need continuous attention.
+
+Rule 3: You can't automate on noise.
+
+Three forces are hitting the SOC at once. Attacks will get quieter as AOFs mature, so their first steps will look like weak signals. Detections will multiply as cheap attacks arrive in volume. And the time to respond keeps shrinking. The traditional process of alert, queue, analyst and ticket can't scale to that, and neither can automation built on weak signals.
+
+You need agents that investigate the weak signals humans never reach and, with the right context, turn them into a few high-fidelity ones. That's the signal you can safely automate on.
+
+What it takes to stop one
+
+1. Watch what attackers do, not what they're called
+
+Vectra AI's detections are built on behavior: AI models that recognize tunnels, reconnaissance, credential abuse, lateral movement and privilege changes, whatever tool performs them. A new fork doesn't need a new detection. Indicators such as JA4 fingerprints, user agents and domains add context, pointing to the likely tool and powering some hunts, and Vectra AI ships detections for the best-known frameworks. But a strategy that depends on such indicators only catches attacks someone has already seen.
+
+2. Stop looking through keyholes
+
+An AOF doesn't care where one security tool ends and the next begins. Vectra AI watches the network, Active Directory, Entra ID and Microsoft 365, and the cloud across Azure, AWS, GCP and OCI, and ties every detection to the account or host behind it. You see one attack instead of a dozen alerts in a dozen queues, along with the risky access paths and excessive permissions AOFs hunt for.
+
+3. Put agentic investigation where the signal is
+
+Many approaches put the AI downstream: the platform hands alerts to a separate AI tool. But the detection layer still sets its thresholds for a human queue, so the weak early signals of an attack are dropped before any investigation sees them.
+
+Vectra AI builds agentic investigation into the platform, next to the detections and the data behind them. Its agents work through many detections at once, add context such as role, privilege and normal behavior, run their own queries and return a verdict with a confidence level. Because every signal is judged in context, the platform can operate on far more weak signals than a human team could review. Sensitivity goes up, and false positives go down. High-confidence verdicts can trigger pre-approved containment; lower-confidence ones come with the checks needed to decide.
+
+What this looks like in real life
+
+Case 1: Caught early, judged right
+
+A commercial autonomous pentest platform, an AOF used legitimately, ran against an environment for three and a half hours. Vectra AI raised 15 detections and tied them to one host, the first more than two hours before the tool reached the domain controllers. Agentic Investigations identified the testing tool from DNS names and probe artifacts and returned ""leaning benign, moderate confidence: verify before escalating."" The agents knew not to shut down an authorized test.
+
+Case 2: A stolen key, used at machine speed
+
+An attacker used a stolen cloud workload credential the way an AOF does: fast, wide and relentless. No tool signature gave it away. The behavior did.
+
+Your to-do list for Monday
+
+Find exposed secrets before they do. Scan code and public apps, rotate what you find, and remove dormant OAuth apps and integrations. Gut check: which non-human identities could we revoke today?
+
+Take the easy targets off the internet: admin interfaces, public API specs and unpatched edge appliances.
+
+Check that the logs you're assuming are on, especially Entra sign-in, audit, service-principal and Graph activity logs.
+
+Make sure you can follow one attack from sign-in, through the network and into the cloud, in one view.
+
+Decide now what your automation may do. Gut check: what confidence do we need before it takes an action?
+
+The full implementation checklist is in our technical blog.
+
+The bottom line
+
+ARTEX won't be the last AOF. You won't win by chasing every new string. You win by shrinking what attackers can find, watching the behavior they can't avoid across every domain, and investigating every meaningful signal at machine speed so you act on the ones that matter. That's the approach Vectra AI was built on.
+
+Attackers have automated the attack. It's time to automate the defense.
+
+Read our technical blog for detection detail, or contact us to see Vectra AI in your environment."
 2e7591a284aa,2e7591a284aa,2026-12-04 00:00 UTC,General Security News,Vectra AI,Vectra AI Blog,Threat Intelligence; Phishing Simulations,Article,No Time for Theory: Four Lessons From a Hospitality CISO by Fabian Heiz,https://www.vectra.ai/blog/no-time-for-theory-four-lessons-from-a-hospitality-ciso,Within minutes they have a first picture of the threat and of what the vendor actually does,"For ten years I was the CISO of a large Swiss retailer. I know the Friday afternoon alarm only too well. These days I sit on the other side of the table, and one of the best parts of the job is that I get to ask other CISOs how they actually do it.
 
 Recently I spent half an hour with Sascha Maier, CISO of SV Group. If you think hospitality is a quiet corner of cybersecurity, think again. Hotels, restaurants, catering, a small security team, high staff turnover, and a business where being helpful to strangers is the whole point. Sascha told me his team is seeing roughly five times more incidents than a year ago, and five times more partners getting breached.
@@ -133,187 +206,6 @@ Vectra AI helps connect that question to the environment you operate. Begin with
 Start with the PQC Readiness dashboard to identify a priority service and build a migration view around it. Acting on the exposure you can observe today supports the work of protecting information that must remain confidential tomorrow.
 
 See our Product Briefing or Demo Video to see how Vectra AI approaches PQC readiness."
-e6731c55ea15,e6731c55ea15,2026-12-04 00:00 UTC,"Attacks, Breaches & Threat Intel",Vectra AI,Vectra AI Blog,Identity Security Posture Management; AI Security; Threat Intelligence,Article,Agentic attack frameworks reach privileged access in under three hours. What security leaders should do now by Snehal Patel,https://www.vectra.ai/blog/artex-agentic-attack-frameworks-what-security-leaders-should-do,"You can defend against them by closing the identity and secrets gaps they exploit and by detecting attacker behavior across network, identity and cloud as one sequence","Agentic offensive frameworks (AOFs) such as ARTEX run familiar attack techniques at machine speed, with some intrusions reaching privileged access in under three hours. You can defend against them by closing the identity and secrets gaps they exploit and by detecting attacker behavior across network, identity and cloud as one sequence.
-
-On November 13 the FBI issued FBI FLASH on ARTEX. Within weeks, Microsoft, CrowdStrike, Unit 42, Elastic and the Cloud Security Alliance each published their own analysis of the same class of tooling.
-
-Our threat research team has also examined how ARTEX has been used in real-world attacks, documenting three campaigns since September. Read ⁠ARTEX in Real Attacks: Three Campaigns Since September.
-
-Bottom line for CISOs and SOC leaders
-
-The risk is speed and scale, not new techniques. CrowdStrike saw one ARTEX operator target more than 200 organizations in at least 14 countries within 11 days, and Microsoft documented an agent going from a leaked secret to Key Vault exfiltration in about five minutes (CrowdStrike, Microsoft).
-
-Current agentic attacks are noisy, which gives defenders an opening. Unit 42 describes bursts of requests, retries after errors and trial and error rather than stealth. These patterns provide detection opportunities today; detecting the underlying attacker behavior remains essential as tools and operators become quieter (Unit 42).
-
-There are two doors, and you need both closed
-
-Door one: valid identity and exposed secrets. Leaked keys, sprayed passwords and stolen vendor app credentials give agents a signed-in start (FBI FLASH).
-
-Door two: exposed APIs and web applications. Public-facing APIs and web apps take constant pressure from agents, which use downloaded specs and source maps to plan attacks, and CrowdStrike saw a web flaw chained into cloud administrator access (Unit 42, CrowdStrike).
-
-Whichever door is used, behavior after entry is what you can detect. Fix both doors, while detecting behavior across network, identity and cloud and automating the first response.
-
-Your response window, measured honestly
-
-An alert that becomes a ticket the next morning is too slow. The figures below come from the public reporting, plus one case from our own detection data.
-
-Seven principles worth adopting
-
-Seven principles follow from the public reporting.
-
-Assume breach. Reported intrusions began with valid credentials, leaked secrets or vendor app credentials, not malware. Plan for an attacker who's already signed in, and design for detecting post-compromise and containing the blast radius.
-
-Treat identity as the perimeter, including non-human identities. In the ConnectWise campaign, stolen vendor OAuth app credentials were used against more than 2,250 Microsoft 365 tenants, and MFA never came into play (CSA).
-
-Detect behavior, not tools. User agents, folder names and IP addresses change quickly, and forks multiply. Against these brittle, ephemeral signals, behaviors provide a durable detection substrate. Pair behavioral detection with hallmarks of agentic orchestration including tempo, retries, and rapid progression from discovery to execution (Microsoft, Elastic).
-
-See network, identity and cloud as one sequence. CrowdStrike saw an agent chain an unsigned SAML assertion and an XXE flaw to reach a cloud metadata service, then escalate to an enterprise administrator account. No single log source shows a path like that (CrowdStrike).
-
-Match response speed to attacker speed. An alert that becomes a ticket the next morning is too slow. Use an agentic SOC to triage and investigate, and pre-approve automated containment for high-confidence detections, such as disabling an account and revoking its sessions and tokens (Elastic).
-
-Remove what agents can find. Exposed secrets, public API specs, default credentials and forgotten vendor integrations are what these tools succeed on. Hygiene beats any single product.
-
-Test and govern with the same tools. Run authorized agentic testing against your own environment. For the AI agents you deploy, limit autonomy and access, use strong identity management, and monitor continuously (CISA, NSA and partners).
-
-What you can do now
-
-Close exposed access paths. Rotate exposed credentials, remove unused integrations, and reduce unnecessary permissions.
-
-Harden internet-facing systems. Patch exposed applications, restrict administrative access, and secure AI services.
-
-Verify visibility. Confirm critical identity and cloud logs are collected, and monitor for suspicious activity after authentication.
-
-Prepare and test your response. Rehearse containment, establish approval for rapid action, and validate defenses through authorized testing.
-
-For detailed implementation steps, see the checklist at the end of this article.
-
-Why this is a cross-domain problem
-
-ARTEX and other AOFs delegate operational control to AI agents, which plan and execute attacks with little human input. These attacks leverage familiar attack behaviors and techniques, progressing rapidly through stages and environments alike. A typical AOF-driven intrusion can move from a stolen identity to stolen data in under three hours, and its trail crosses domains as it goes. Password sprays and new admins appear in identity logs, scanning and tunnels in network telemetry, and secret reads and remote commands in the cloud control plane. Watching one domain means seeing only a fragment of the attack.
-
-The frameworks change weekly: forks rename user agents, rotate infrastructure and swap libraries. The underlying attack techniques are more enduring. Vectra AI has long used AI-driven behavioral detection to recognize the steps of an attack as tools and frameworks evolve, whether an attacker operates manually or through an AOF. Indicators complement that approach by helping defenders catch known frameworks quickly, hunt and scope incidents, and support attribution. Together, behavior and indicators build a more complete picture of an attack.
-
-How Vectra AI helps
-
-Vectra AI brings three capabilities together to defend against agentic attacks:
-
-Detect across the attack path. Identify attacker behavior from the first foothold across on-premises, edge, cloud, and identity environments, connecting activity to the accounts and hosts involved.
-
-Accelerate investigation and response. Agentic Investigations assembles evidence, delivers a verdict with a timeline and recommended checks, and supports faster containment through AI-enabled response.
-
-Proactively hunt and reduce exposure. Uncover risky access paths and weak identity hygiene. Vectra AI's managed service adds 24/7 expert hunting, investigation, and pre-approved response alongside your team.
-
-Two examples show how these capabilities work in practice.
-
-Example 1: Autonomous testing detected and investigated
-
-During a three-and-a-half-hour autonomous penetration test, Vectra AI raised 15 detections on the originating host without requiring a tool-specific signature. Agentic Investigations examined the activity against a two-week baseline and returned a “leaning benign” verdict with moderate confidence, recommending confirmation that the test was authorized and a check of one web server for exploitation.
-
-Example 2: Suspicious automation found without ARTEX indicators
-
-Vectra AI detected activity including rapid remote access across internal hosts, suspicious identity registration, and stolen cloud credentials accessing production secrets. Agentic Investigations surfaced these cases based on behaviors consistent with automated intrusions, despite none containing ARTEX’s known user agents. The evidence did not establish which framework was responsible; the underlying behaviors provided the detection signal.
-
-For detection examples, hunting guidance, and a breakdown of coverage across attack stages, read Defending Against ARTEX and Agentic Attack Frameworks Without Tool-Specific Signatures.
-
-Questions worth asking your team this week
-
-How fast can we list our exposure and disable an application? The FBI advises preserving sign-in and audit logs before deleting enterprise apps, so rehearse the sequence rather than improvising it (FBI FLASH).
-
-Which of our non-human identities could we revoke today? If the answer requires a project, that's the finding.
-
-Are Entra sign-in, audit, service-principal and Graph activity logs actually on? Many aren't collected by default, and an empty query result proves nothing without them (Microsoft).
-
-If an attacker signed in tomorrow with valid credentials, how quickly would we see what they did next? That's the question these frameworks are built to exploit.
-
-Building resilience against agentic attacks
-
-ARTEX won’t be the last agentic offensive framework, and it won’t be the fastest. What won’t change is the underlying behavior of an attacker. Behavioral AI, combined with agentic investigation and response, enables defenders to keep pace even as offensive tools and techniques evolve.
-
-Our customers are already recognizing the importance of this approach. Hauraki District Council, for example, sees behavioral AI as a critical part of its defense strategy against AI-powered threats.
-
-""AI-powered attacks will find a way in. That's the reality now. My confidence comes from knowing Vectra AI's behavioral AI will see what they do once they're inside, and the team behind it will help us shut it down before it ever reaches our water.""
-
-- Jason Mills, Network Operations Manager, Hauraki District Council
-
-Vectra AI helps security teams detect, investigate and respond to attacks at machine speed, with Vectra AI’s managed services for teams that want our SOC hunting and responding alongside them.
-
-Attackers have automated the attack. It's time to automate the defense.
-
-See how Vectra AI helps you build AI attack readiness and prove AI attack resilience: Contact us.
-
-Agentic Attack Readiness: Implementation Checklist
-
-Area
-
-Action
-
-Why
-
-Secrets
-
-Scan repositories, JavaScript bundles, source maps, containers and notebooks for secrets; rotate anything found, because deleting a leaked secret does not revoke it; enable push protection
-
-An agent went from a GitHub client secret to Azure Key Vault exfiltration in about five minutes (Microsoft)
-
-Non-human identities
-
-List every OAuth app, service principal and vendor integration; remove dormant ones; review recent credential additions, consents and privileged role assignments; know how to revoke each one fast
-
-Vendor app credentials were the entry point in the ConnectWise campaign (FBI FLASH)
-
-Sign-in hardening
-
-Phishing-resistant MFA for admins, block legacy authentication, smart lockout, banned-password lists, rate limits on reset and registration pages
-
-One campaign made 151,000 failed sign-ins at up to 2,900 per minute (Microsoft)
-
-External exposure
-
-Inventory every internet-facing system, including supplier portals and mobile backends; move admin interfaces off the internet; patch edge appliances first; remove OpenAPI specs, source maps and config files from public apps
-
-Agents use downloaded specs and source maps to plan attacks almost immediately (Unit 42)
-
-Cloud identity
-
-Enforce SAML signature validation and IMDSv2, prefer managed identities and short-lived credentials, apply least privilege to roles that can create other roles, keys or tokens
-
-Agents chained XXE flaws and unsigned SAML assertions to reach cloud metadata services (CrowdStrike)
-
-Active Directory
-
-Limit who can read LAPS passwords, monitor delegation attributes, rotate keys held in old exports and backups, use group managed service accounts
-
-Reported intrusions read LAPS passwords and abused resource-based constrained delegation (FBI FLASH)
-
-Logging
-
-Turn on Entra sign-in, audit and service-principal logs and Microsoft Graph activity logs; many are not collected by default, and an empty query result proves nothing without them
-
-Microsoft's hunting guidance depends on these logs (Microsoft)
-
-Deception
-
-Deploy honeytokens, decoy accounts and tarpits
-
-They divert agents and give high-confidence alerts (Microsoft, Unit 42)
-
-Your own AI estate
-
-Keep AI gateways and inference endpoints off the public internet; set provider spend caps and short-lived keys; alert on egress to unapproved LLM APIs
-
-Attackers harvested AI gateway keys and billed victims for inference (CSA)
-
-Response
-
-Rehearse an agent-speed incident: how quickly can you list exposure and disable an app? Preserve sign-in and audit logs before deleting apps or credentials
-
-The FBI advises not deleting enterprise apps as a first step (FBI FLASH)
-
-Testing
-
-Run authorized agentic red-team exercises under a written scope
-
-Shows what these tools can see before attackers do (CSA)"
 f35d6d9c40a5,f35d6d9c40a5,2026-12-04 00:00 UTC,"Attacks, Breaches & Threat Intel",Vectra AI,Vectra AI Blog,AI Security; Identity Security Posture Management; Server & Workload Protection; Threat Intelligence,Article,Defending against ARTEX and agentic attack frameworks without tool-specific signatures by Matthew Silver,https://www.vectra.ai/blog/defending-against-artex-and-agentic-attack-frameworks,"The team uses behavioral detections and available indicators, including those associated with the ARTEX family, to assess threats and carry out pre-approved response actions","ARTEX has default strings you can hunt for today: the user agents artex-enrich/* and norma/*; accounts named ARTEX or ArtexProbe; files named artex-probe-*; command lines containing artx or artex; cloud roles prefixed artx; the folder C:\ProgramData\artx5v\; requests to webhook.site (Microsoft, CrowdStrike, FBI FLASH).
 
 These indicators provide a useful starting point for threat hunting. But as agentic offensive frameworks evolve, defenders need detection strategies that remain effective even when known indicators change.

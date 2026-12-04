@@ -1,74 +1,5 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-0a4a79c85288,0a4a79c85288,2026-12-03 14:52 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security,Article,The Joint Statement and Cato’s Path to Post-Quantum Readiness,https://www.catonetworks.com/blog/the-joint-statement-and-catos-path-to-post-quantum-readiness/,"Anthropic’s AI-assisted research found a new theoretical approach, but applying it to today’s standards would require even more computation than attacks already beyond practical...","We began building post-quantum protection into Cato Cloud more than a year ago and outlined our approach in The Post-Quantum Journey Begins. We’ve accelerated development as recent advances have made the transition more urgent and highlighted the complexity of deploying new cryptography across different kinds of connections. That work spans the transport underlay that carries traffic for users, sites, applications, and AI agents, and the application TLS overlay, where TLS Inspection provides visibility and policy controls for inspected traffic.
-
-Customers can already use post-quantum cryptography (PQC) for supported remote access, site-to-site IPsec, and inspected TLS traffic. We support the joint call to accelerate cryptographic upgrades and are expanding protection through a gradual rollout. Anthropic’s AI-assisted research found a new theoretical approach, but applying it to today’s standards would require even more computation than attacks already beyond practical reach. The UK National Cyber Security Centre continues to advise organizations to prepare for migration. Since attackers can capture encrypted traffic today and try to decrypt it later, start with connections that carry data you need to keep confidential for years. Here’s what Cato supports today and how to put those protections to work.
-
-On Cato Cloud, we handle cryptographic upgrades to the cloud infrastructure we operate. Your team can build on that work and focus on the devices, applications, and peers you manage. Where post-quantum protection is enabled, your team can configure it through the IPsec tunnel settings and TLS Inspection policies you already use.
-
-Where customers can use PQC today
-
-Remote access. When the feature is enabled for the account, Windows Clients running v6.0 or later can negotiate the X25519MLKEM768 hybrid key exchange group over TLS 1.3 when establishing a tunnel to a compatible Cato point of presence (PoP).
-
-Site-to-site IPsec. Where enabled, site-to-site IKEv2 tunnels can use a post-quantum preshared key (PPK). Both peers are configured with the same PPK, which adds a shared secret to key derivation under RFC 8784. Negotiation telemetry helps teams verify whether the protection was applied. An IPsec encryption option such as AES-256-GCM with a 16-byte tag protects the data carried by the tunnel.
-
-Administrators can already configure IPsec PQC settings in the Cato Management Application (CMA).
-
-TLS Inspection (TLSi). Where enabled, Cato TLS Inspection gives teams visibility into key exchange and signature algorithms on both connections, from the browser or application to the PoP and from the PoP to the origin. On TLS 1.3 rules with an Inspect action, teams can configure PQC or hybrid key-exchange requirements independently on each side.
-
-Where the post-quantum journey continues
-
-We’re gradually extending new post-quantum capabilities to all Cato customers. The rollout covers cloud infrastructure, user and site connectivity, and management access. Support for individual connections depends on software version and, where applicable, peer compatibility. The rollout will begin in the coming weeks, and you’ll receive the release notes once they’re available.
-
-Component
-
-What the gradual rollout adds
-
-Global PoPs and backbone
-
-Expands post-quantum coverage across production PoPs and adds DTLS 1.3 with hybrid key exchange for PoP-to-PoP connections on the Cato Cloud backbone.
-
-Sockets and vSockets
-
-Upcoming Socket and vSocket releases will roll out gradually and add DTLS 1.3 with the X25519MLKEM768 hybrid group. The CMA will show the negotiated tunnel type for sites.
-
-Site-to-site IPsec
-
-Adds ML-KEM as an additional key exchange for compatible IKEv2 peers under RFC 9370. This mode removes the need to provision a separate PPK.
-
-Cato Client
-
-Upcoming Cato Client releases add DTLS 1.3 with hybrid key exchange alongside today’s TLS 1.3 support. The gradual rollout starts with Windows and macOS, followed by mobile platforms. The CMA will show the negotiated tunnel type for users.
-
-Cato Management Application
-
-Makes post-quantum TLS key exchange the default for browser and API access when the connecting client supports it.
-
-TLS Inspection
-
-Extends rule-level PQC visibility and enforcement for inspected TLS 1.3 traffic across more production PoPs.
-
-How IKEv2 handles additional key exchanges
-
-RFC 9370 defines the ADDKE1 through ADDKE7 transform types for negotiating additional key exchanges. It also introduces IKE_FOLLOWUP_KE for additional exchanges when rekeying or creating a Child Security Association.
-
-During initial tunnel setup, RFC 9370 uses the IKE_INTERMEDIATE exchange defined in RFC 9242. The peers include the contents of those intermediate messages in the AUTH calculation so the authentication step covers them.
-
-RFC 7383 lets peers split large encrypted IKEv2 messages when they negotiate fragmentation support. This helps on paths with smaller packet-size limits, since larger key-exchange payloads, such as those for ML-KEM-1024, can exceed the path MTU.
-
-For supported Client and Socket tunnels, the design calls for post-quantum key exchange as a tunnel requirement, with no separate customer opt-in.
-
-Post-quantum key exchange helps protect the connection where it’s negotiated. NIST’s transition guidance also covers the separate migration of digital signatures, including those used for authentication.
-
-How to prepare with confidence
-
-Start with the connections carrying data you need to protect for years.
-
-When a relevant release becomes available, consider using a Cato Client pilot group to test with representative users if you use Cato-managed Client upgrades. For sites, review your managed Socket upgrade schedule. Check that critical applications connect and perform as expected before expanding.
-
-As the industry’s transition continues, we’re following developments at NIST and the IETF and using that work to guide updates across the platform. Our focus is to help you strengthen protection for the data that matters most while keeping users, sites, and applications connected.
-
-The post The Joint Statement and Cato’s Path to Post-Quantum Readiness appeared first on Cato Networks."
-ec1ca1dfbeab,ec1ca1dfbeab,2026-12-03 13:11 UTC,"Attacks, Breaches & Threat Intel",Cato Networks,Cato Networks Blog,Data Security Posture Management; AI Security; Email and Collaboration Security,Article,"ReLeak: Three Zero-Click Data Exfiltration Chains in Microsoft 365 Copilot, One Year After EchoLeak",https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/,"In June 2025, Cato AI Labs (formerly Aim Labs) reported the first-ever zero-click AI vulnerability discovered in Microsoft 365 Copilot, and though much has changed since, too...","Intro
+ec1ca1dfbeab,ec1ca1dfbeab,2026-12-03 15:11 UTC,"Attacks, Breaches & Threat Intel",Cato Networks,Cato Networks Blog,Data Security Posture Management; AI Security; Email and Collaboration Security,Article,"ReLeak: Three Zero-Click Data Exfiltration Chains in Microsoft 365 Copilot, One Year After EchoLeak",https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/,"In June 2025, Cato AI Labs (formerly Aim Labs) reported the first-ever zero-click AI vulnerability discovered in Microsoft 365 Copilot, and though much has changed since, too...","Intro
 
 More than a year after EchoLeak, the déjà vu comes with an upgrade. In June 2025, Cato AI Labs (formerly Aim Labs) reported the first-ever zero-click AI vulnerability discovered in Microsoft 365 Copilot, and though much has changed since, too little progress has been made when it comes to preventing prompt injection attacks.
 
@@ -201,6 +132,75 @@ August 20, 2026 – Triaged by Microsoft
 September 17, 2026 – Patch released
 
 The post ReLeak: Three Zero-Click Data Exfiltration Chains in Microsoft 365 Copilot, One Year After EchoLeak appeared first on Cato Networks."
+0a4a79c85288,0a4a79c85288,2026-12-03 14:52 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security,Article,The Joint Statement and Cato’s Path to Post-Quantum Readiness,https://www.catonetworks.com/blog/the-joint-statement-and-catos-path-to-post-quantum-readiness/,"Anthropic’s AI-assisted research found a new theoretical approach, but applying it to today’s standards would require even more computation than attacks already beyond practical...","We began building post-quantum protection into Cato Cloud more than a year ago and outlined our approach in The Post-Quantum Journey Begins. We’ve accelerated development as recent advances have made the transition more urgent and highlighted the complexity of deploying new cryptography across different kinds of connections. That work spans the transport underlay that carries traffic for users, sites, applications, and AI agents, and the application TLS overlay, where TLS Inspection provides visibility and policy controls for inspected traffic.
+
+Customers can already use post-quantum cryptography (PQC) for supported remote access, site-to-site IPsec, and inspected TLS traffic. We support the joint call to accelerate cryptographic upgrades and are expanding protection through a gradual rollout. Anthropic’s AI-assisted research found a new theoretical approach, but applying it to today’s standards would require even more computation than attacks already beyond practical reach. The UK National Cyber Security Centre continues to advise organizations to prepare for migration. Since attackers can capture encrypted traffic today and try to decrypt it later, start with connections that carry data you need to keep confidential for years. Here’s what Cato supports today and how to put those protections to work.
+
+On Cato Cloud, we handle cryptographic upgrades to the cloud infrastructure we operate. Your team can build on that work and focus on the devices, applications, and peers you manage. Where post-quantum protection is enabled, your team can configure it through the IPsec tunnel settings and TLS Inspection policies you already use.
+
+Where customers can use PQC today
+
+Remote access. When the feature is enabled for the account, Windows Clients running v6.0 or later can negotiate the X25519MLKEM768 hybrid key exchange group over TLS 1.3 when establishing a tunnel to a compatible Cato point of presence (PoP).
+
+Site-to-site IPsec. Where enabled, site-to-site IKEv2 tunnels can use a post-quantum preshared key (PPK). Both peers are configured with the same PPK, which adds a shared secret to key derivation under RFC 8784. Negotiation telemetry helps teams verify whether the protection was applied. An IPsec encryption option such as AES-256-GCM with a 16-byte tag protects the data carried by the tunnel.
+
+Administrators can already configure IPsec PQC settings in the Cato Management Application (CMA).
+
+TLS Inspection (TLSi). Where enabled, Cato TLS Inspection gives teams visibility into key exchange and signature algorithms on both connections, from the browser or application to the PoP and from the PoP to the origin. On TLS 1.3 rules with an Inspect action, teams can configure PQC or hybrid key-exchange requirements independently on each side.
+
+Where the post-quantum journey continues
+
+We’re gradually extending new post-quantum capabilities to all Cato customers. The rollout covers cloud infrastructure, user and site connectivity, and management access. Support for individual connections depends on software version and, where applicable, peer compatibility. The rollout will begin in the coming weeks, and you’ll receive the release notes once they’re available.
+
+Component
+
+What the gradual rollout adds
+
+Global PoPs and backbone
+
+Expands post-quantum coverage across production PoPs and adds DTLS 1.3 with hybrid key exchange for PoP-to-PoP connections on the Cato Cloud backbone.
+
+Sockets and vSockets
+
+Upcoming Socket and vSocket releases will roll out gradually and add DTLS 1.3 with the X25519MLKEM768 hybrid group. The CMA will show the negotiated tunnel type for sites.
+
+Site-to-site IPsec
+
+Adds ML-KEM as an additional key exchange for compatible IKEv2 peers under RFC 9370. This mode removes the need to provision a separate PPK.
+
+Cato Client
+
+Upcoming Cato Client releases add DTLS 1.3 with hybrid key exchange alongside today’s TLS 1.3 support. The gradual rollout starts with Windows and macOS, followed by mobile platforms. The CMA will show the negotiated tunnel type for users.
+
+Cato Management Application
+
+Makes post-quantum TLS key exchange the default for browser and API access when the connecting client supports it.
+
+TLS Inspection
+
+Extends rule-level PQC visibility and enforcement for inspected TLS 1.3 traffic across more production PoPs.
+
+How IKEv2 handles additional key exchanges
+
+RFC 9370 defines the ADDKE1 through ADDKE7 transform types for negotiating additional key exchanges. It also introduces IKE_FOLLOWUP_KE for additional exchanges when rekeying or creating a Child Security Association.
+
+During initial tunnel setup, RFC 9370 uses the IKE_INTERMEDIATE exchange defined in RFC 9242. The peers include the contents of those intermediate messages in the AUTH calculation so the authentication step covers them.
+
+RFC 7383 lets peers split large encrypted IKEv2 messages when they negotiate fragmentation support. This helps on paths with smaller packet-size limits, since larger key-exchange payloads, such as those for ML-KEM-1024, can exceed the path MTU.
+
+For supported Client and Socket tunnels, the design calls for post-quantum key exchange as a tunnel requirement, with no separate customer opt-in.
+
+Post-quantum key exchange helps protect the connection where it’s negotiated. NIST’s transition guidance also covers the separate migration of digital signatures, including those used for authentication.
+
+How to prepare with confidence
+
+Start with the connections carrying data you need to protect for years.
+
+When a relevant release becomes available, consider using a Cato Client pilot group to test with representative users if you use Cato-managed Client upgrades. For sites, review your managed Socket upgrade schedule. Check that critical applications connect and perform as expected before expanding.
+
+As the industry’s transition continues, we’re following developments at NIST and the IETF and using that work to guide updates across the platform. Our focus is to help you strengthen protection for the data that matters most while keeping users, sites, and applications connected.
+
+The post The Joint Statement and Cato’s Path to Post-Quantum Readiness appeared first on Cato Networks."
 3e0c70dc3295,3e0c70dc3295,2026-11-26 10:18 UTC,General Security News,Cato Networks,Cato Networks Blog,Zero Trust Secure Access; Identity Security Posture Management; AI Security,Article,Zero Trust Isn’t Enough for Agent Security,https://www.catonetworks.com/blog/zero-trust-isnt-enough-for-agent-security/,"Pattern-based detection looks for recognizable attack characteristics, making unfamiliar attacks harder to catch","An AI agent can have the right identity, the right privileges, and an approved connection, and still take an unsafe action.
 
 That’s the challenge as enterprises move from AI that answers questions to agents that do work. Agents retrieve information, invoke tools, send messages, and update business systems. They need privileges to be useful. But those privileges can also let them carry out an attacker’s instructions.

@@ -1,4 +1,341 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+58a639f34289,58a639f34289,2026-12-04 18:11 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,AI Security; Compliance Management,Article,"AI, Post-Quantum Cryptography, and Crypto Agility: Why Organizations Must Prepare Now",https://www.guidepointsecurity.com/blog/ai-post-quantum-cryptography-and-crypto-agility/,CIRG found the attack falls far short of a practical break of standardized ML-KEM/ML-DSA and the lattice research does not address RSA,"AI, Post-Quantum Cryptography and Crypto Agility: Why Organizations Must Prepare Now
+
+December 4, 2026
+
+Brian Betterton
+
+Co-author
+
+Mark Whitesell
+
+BLOG
+
+9 min.
+
+Recent headlines about AI-assisted cryptanalysis have prompted a practical question: if a cryptographic algorithm needed to change, how long would that take? On December 2, the National Security Agency (NSA) urged National Security Systems owners, operators and vendors to immediately accelerate the transition to post-quantum cryptography (PQC). The specific lattice research reviewed on November 30 does not demonstrate a practical break of current NIST PQC standards. Across sectors, the practical takeaway is the same: organizations need a governed migration plan and a tested ability to change safely.
+
+TL;DR:
+
+Begin with ownership, cryptographic discovery and risk assessment, then execute controlled migration stages. NSA urges immediate PQC acceleration for National Security Systems; other organizations should assess their own obligations and exposure. The core issue is how quickly an organization can change its cryptography safely.
+
+Key takeaways:
+
+Cryptographic agility (crypto agility) is the ability to change algorithms and their supporting implementations with controlled disruption.
+
+Identify exposure across confidential data, digital trust and long-lived infrastructure.
+
+Verify supplier readiness and fund a roadmap with accountable owners, tested migration options and safe recovery procedures.
+
+Measure verified inventory coverage, evidenced migration paths, unresolved dependencies and tested change time.
+
+The specific lattice research assessed by CIRG does not demonstrate a practical break of standardized ML-KEM or ML-DSA or correctly implemented RSA.
+
+Organizations Need a Tested Way to Change Cryptography Safely
+
+The challenge of PQC goes beyond choosing a new algorithm. It requires understanding which business services depend on cryptography, whether suppliers can support the transition and how to make changes without disrupting operations.
+
+What Does the Research Show — and How Did CIRG Assess It?
+
+In its November 30 assessment, the Cryptography Incident Review Group (CIRG) says Anthropic’s new algorithm requires quantum computation and, at the parameter sets used by Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM) and Module-Lattice-Based Digital Signature Standard (ML-DSA), more computation than the best previously known attacks. It recommends continuing the post-quantum transition. Read CIRG’s assessment.
+
+That assessment addresses specific research and does not cover every cryptographic deployment. CIRG found the attack falls far short of a practical break of standardized ML-KEM/ML-DSA and the lattice research does not address RSA. The NSA’s broader December 2 warning refers to responsibly disclosed discoveries affecting some cryptographic systems currently in use; it does not identify those systems in the release. We should not assume it refers exclusively to the lattice findings assessed by CIRG. Implementation flaws and weak configurations also remain separate risks.
+
+RSA and elliptic-curve public-key schemes are vulnerable to a sufficiently capable quantum computer and CIRG notes that delaying the transition prolongs reliance on systems that can be broken with far fewer quantum resources than this new attack requires. CIRG also describes the result as asymptotic and expects the attack to improve, so the open question is whether improvements will lower the cost of attacking real standards. That uncertainty is a reason to build the ability to change algorithms now.
+
+Earlier research illustrates why continued scrutiny matters. Anthropic reported an improved key-recovery attack against HAWK, a candidate post-quantum signature scheme; HAWK’s submission team has since withdrawn it from NIST’s additional signature process. HAWK was not a finalized NIST standard and that result does not establish a general break of lattice cryptography. Read the research and its scope.
+
+Which Organizations Are Affected?
+
+Whether the NSA’s call to action applies depends on the organization. Obligations differ, but the underlying technology dependencies are often similar.
+
+Organization
+
+Priority Exposure
+
+Immediate Action
+
+National Security Systems
+
+Mission systems, firmware and hardware trust
+
+Accelerate applicable CNSA 2.0 implementation. .
+
+Federal and Defense Suppliers
+
+Products, components and contractual dependencies
+
+Confirm scope, validation and acquisition requirements.
+
+Financial Services
+
+Transactions, identities and sensitive records
+
+Prioritize signing, authentication and long-lived data.
+
+Healthcare and Life Sciences
+
+Patient data, research and medical devices
+
+Assess confidentiality lifetime and device update paths.
+
+Critical Infrastructure
+
+OT, embedded devices and firmware
+
+Identify assets with long replacement cycles.
+
+Technology and Commercial
+
+Cloud, SaaS, PKI and software supply chains
+
+Inventory dependencies and obtain supplier evidence.
+
+What Steps Can Organizations Take Now?
+
+A governed, risk-based approach helps organizations address PQC holistically and focus effort where exposure is highest. The following is illustrative of a programmatic approach that can be used.
+
+Priority / Owner
+
+Action and Capability
+
+Evidence of Progress
+
+1. Discover • Architecture and System Owners
+
+Inventory algorithms, keys, certificates, libraries, protocols and trust anchors. Combine automated discovery with supplier evidence.
+
+Maintained inventory mapped to critical services and owners.
+
+2. Assess • CISO, Risk and Data Owners
+
+Rank confidentiality lifetime, authenticity risk, exposure, criticality and replacement lead time.
+
+Prioritized backlog and risk register.
+
+3. Prepare • Procurement and Architecture
+
+Verify standards support, dated roadmaps, validation, firmware protections, capacity and update paths.
+
+Supplier evidence and funded upgrade or replacement options.
+
+4. Execute • Engineering and Service Owners
+
+Pilot a representative service. Test interoperability, performance, memory, signatures, monitoring and recovery.
+
+Validated migration and safe recovery procedures.
+
+5. Assure • Program Sponsor
+
+Own funding, milestones, exceptions and reporting. Continuously validate dependencies and control effectiveness.
+
+Accountable roadmap and measurable readiness.
+
+Crypto Agility and The Right Execution Approach
+
+Cryptographic agility (crypto agility) is the ability to change algorithms and their supporting implementations with controlled disruption. It requires more than selecting a replacement: keys, certificates, protocols, applications and vendor dependencies must continue to work together.
+
+Central policy can simplify some changes. Others still require application updates, firmware changes or replacement hardware. Previous migrations show how persistent legacy dependencies can be. Organizations should therefore demonstrate agility through interoperability tests, performance checks and rollback testing before relying on it.
+
+Where applicable standards and product support permit, evaluate hybrid approaches that combine different mathematical foundations, as CIRG recommends. Test the complete protocol and authentication path, downgrade behavior and operational constraints. Hybrid deployment is a design choice that still requires program-specific guidance. CIRG also recommends choosing the highest security level each application can support and it encourages NIST and other bodies to standardize additional public-key cryptosystems based on diverse designs.
+
+Implementation Option
+
+Where It Fits
+
+What to Validate
+
+1Native modernization
+
+Applications, libraries, operating systems and cloud services
+
+Standards support, interoperability and performance.
+
+Central policy and lifecycle management
+
+Keys, certificates, PKI and distributed cryptographic policy
+
+Coverage, enforcement and recovery authority.
+
+Network and protocol transition
+
+TLS, VPNs and service connectivity
+
+End-to-end protection, authentication and downgrade behavior.
+
+Identity and signing modernization
+
+Identity providers, software signing and trust anchors
+
+Relying-party compatibility and legitimate authorization.
+
+Firmware and hardware replacement
+
+Embedded systems and non-updatable roots of trust
+
+Signature support, validation, capacity and replacement lead time.
+
+Start Now. Progress in Controlled Stages.
+
+The following timing is illustrative, not an NSA deadline. NSS programs must follow their applicable requirements and schedules.
+
+First 30 Days: Establish ownership, scope discovery, identify critical dependencies and confirm which systems can change algorithms without a rebuild.
+
+Next 60-90 Days: Validate supplier readiness, prioritize the backlog and pilot representative services.
+
+Thereafter: Execute funded migration waves, replace constrained assets and continuously validate results.
+
+Governance spans every stage. For NSS, prioritize applicable Commercial National Security Algorithm Suite (CNSA 2.0) implementation, appropriately validated products and quantum-resistant firmware signatures and hardware roots of trust.
+
+Why Begin the Post-Quantum Transition Now?
+
+NIST advises organizations to begin migrating to quantum-resistant cryptography now. Its finalized standards include ML-KEM for key establishment and ML-DSA and SLH-DSA for digital signatures. NIST also selected Falcon and HQC for ongoing standardization; neither is a finalized standard yet. Under NIST IR 8547, NIST plans to deprecate and ultimately remove quantum-vulnerable algorithms from its standards by 2035, with high-risk systems moving much earlier. See NIST’s standards and migration guidance.
+
+The NSA’s December 2 release warns that delaying modernization exposes sensitive information, increases costs and disrupts critical mission systems. It directs NSS owners and operators to prioritize CNSA 2.0 implementation, identify quantum-vulnerable dependencies and establish modernization plans. Its starting sequence is practical: inventory cryptographic dependencies, assess risk, then triage and implement. Immediate acceleration means starting and advancing the transition now, with replacement in prioritized stages. Read the NSA statement.
+
+Two risks deserve separate treatment. “Harvest now, decrypt later” concerns information that must remain confidential long enough for future decryption to matter. Software and firmware signatures concern authenticity: long-lived devices may depend on trust anchors that are difficult to update. Migration does not retroactively protect ciphertext an adversary has already collected.
+
+Prioritize by confidentiality lifetime, exposure, business criticality, remaining asset life and migration lead time. The NSA specifically calls out quantum-resistant firmware signatures and hardware roots of trust because their algorithms may be difficult or impossible to update after acquisition. Its CNSA 2.0 direction addresses NSS. Other organizations should assess their own risks and applicable legal and contractual requirements rather than treat it as a universal commercial mandate.
+
+Five Governance Actions That Produce Evidence
+
+Treat readiness as a joint risk and engineering program. Name a sponsor, assign decisions and require a concrete deliverable from each step:
+
+Build a Maintained Inventory. Security architecture and system owners should record algorithms, keys and certificates, libraries, protocols, trust anchors and business dependencies. Combine discovery tools with vendor evidence; no scan guarantees completeness.
+
+Create a Prioritized Backlog. The CISO, risk team and data owners should rank dependencies by confidentiality needs, exposure, update constraints and lead time. Separate confidentiality risks from signature and authenticity risks.
+
+Require Vendor Evidence. Procurement and architecture should verify supported standards, dated roadmaps, update mechanisms, support life and capacity for future changes. For acquisitions in NSS scope, specify CNSA 2.0 requirements and prioritize appropriately validated products. Assess firmware-signature and hardware-root-of-trust protections before purchase; plan replacement where fielded equipment cannot be updated.
+
+Pilot a Representative Service. Engineering and service owners should test interoperability, certificate and signature handling, processing power, memory, monitoring and rollback. Verify that systems have sufficient capacity for future algorithm updates before wider deployment.
+
+Govern the Roadmap. A program sponsor should own funded milestones, dependencies, exceptions and replacement plans, with tracking and reporting of quantum-vulnerable systems in accordance with applicable requirements. Report progress in terms of business exposure it reduces.
+
+How to Measure Progress
+
+Track three measures with explicit scope: the percentage of critical services with a verified cryptographic inventory and named owner; the percentage of prioritized dependencies with an evidenced migration path; and the elapsed time to complete a controlled change, including validation and rollback testing.
+
+What Leaders Should Decide This Quarter
+
+Organizations move faster when leadership names an executive sponsor, funds the cryptographic discovery and readiness assessment and requires PQC and crypto agility evidence in new supplier contracts and acquisitions. Recording the exposure in the risk register gives the program a baseline to report progress against.
+
+Conclusion
+
+The NSA’s December 2 call to accelerate “Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems” reinforces a practical conclusion: organizations do not need to predict a breakthrough date or assume years of warning, to begin.
+
+Start with a scoped cryptographic discovery and readiness assessment that produces an inventory, prioritized dependencies and a migration roadmap. Organizations can bring the results to their GuidePoint Security team to discuss governance, vendor requirements and the technical work needed to execute that roadmap.
+
+How GuidePoint Security Can Help
+
+Organizations gain a practical migration roadmap when governance, architecture, supplier evaluation and engineering work from the same evidence. GuidePoint Security helps build that roadmap, starting with a scoped cryptographic discovery and readiness assessment.
+
+Expected outputs: an inventory baseline, prioritized business exposure, supplier readiness requirements, migration options, accountable milestones and a plan for testing and assurance.
+
+Crypto Agility Makes the PQC Migration Manageable and Helps Preserve Enterprise Trust.
+
+References
+
+NSA: Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (December 2, 2026)
+
+CIRG: Initial Assessment of Anthropic’s Findings on Lattice Cryptography
+
+NIST: Post-Quantum Cryptography—Standards and Migration
+
+Anthropic: Discovering Cryptographic Weaknesses with Claude
+
+NIST: HAWK Withdrawal and Additional Signature Candidates
+
+Anthropic: Four Lattice Papers and Formalization Documentation
+
+Additional context: QuSecure—The AI Encryption Rumors, Explained
+
+Categories:
+
+Blog
+
+Federal
+
+Governance, Risk & Compliance
+
+Identity & Access Management
+
+Brian Betterton
+
+Practice Director - Governance & RiskGuidePoint Security
+
+Brian is the Practice Director of Governance and Risk at GuidePoint Security. His professional experience started in 2001 and includes creating strategy, leading, building and maturing security, risk and compliance programs. He has led and participated in programs throughout the world for industries such as financial, critical infrastructure/energy, healthcare, hospitality, technology cloud services and retail verticals. He has held various roles, including technologist, consultant, architect, strategist and leader of global security programs. He has been included in the Security Executive Rankings and, in 2012, he was on the leadership team selected to SC Magazine’s European shortlist for Information Security Team of the Year. Brian holds several certifications, including Certified Information Systems Security Professional (CISSP) and Certified Information Security Manager (CISM).
+
+Mark Whitesell
+
+Virtual Chief Identity Officer, GuidePoint Security
+
+Mark Whitesell is a 30 year strategic leader, driving global security and Identity organizations. Mark is the Virtual Chief Identity Officer at Guidepoint Security. Prior to joining Guidepoint Security, Mark served as Senior Vice President of Worldwide Sales Engineering & Enablement at Saviynt. He has also held leadership roles at Okta and RSA Security.
+
+Search
+
+Categories
+
+Category
+
+Cybersecurity
+
+News
+
+Incident Response & Threat Intelligence
+
+Blog
+
+Governance, Risk & Compliance
+
+Vulnerability Management & Penetration Testing
+
+Cloud Security
+
+Threat Advisory
+
+GRIT® Blog
+
+Identity & Access Management
+
+X
+
+Recent Posts
+
+AI, Post-Quantum Cryptography and Crypto Agility: Why Organizations Must Prepare Now
+
+December 4, 2026
+
+CISA 2030: From Cyber Compliance to Mission Resilience
+
+December 2, 2026
+
+Securing AI Agents: Extending SaaS Security to the Agentic Enterprise
+
+December 1, 2026
+
+Related Resources
+
+View All >
+
+EDUCATION CENTER
+
+What is Post-quantum Cryptography?
+
+January 9, 2026
+
+Learn More
+
+Blog
+
+Post-Quantum Cryptography Part 2: 2030 Is Not the Deadline
+
+November 5, 2026
+
+Read More
+
+Federal
+
+Post-Quantum Cryptography: Migrate by Risk, Not by Checkbox"
 c828e10c4d67,c828e10c4d67,2026-12-02 10:00 UTC,"Policy, Legal & Compliance",GuidePoint Security,GuidePoint Security Blog,Compliance Management; Vulnerability Management,Article,CISA 2030: From Cyber Compliance to Mission Resilience,https://www.guidepointsecurity.com/blog/cisa-2030-from-cyber-compliance-to-mission-resilience/,"A vulnerability with a severe technical score is important, but technical severity alone does not tell a CISO what to do first","CISA 2030: From Cyber Compliance to Mission Resilience
 
 December 2, 2026
@@ -1938,200 +2275,3 @@ Learn More
 Blog
 
 5 Steps to Take Today: A Quick-start Guide to Post-quantum Cryptography"
-2508fc56bcb8,2508fc56bcb8,2026-11-04 16:50 UTC,"Attacks, Breaches & Threat Intel",GuidePoint Security,GuidePoint Security Blog,Zero Trust Secure Access; Attack Surface Discovery; Identity Security Posture Management,Article,The Third-Party Integrator Risk: OT’s Most Overlooked Attack Surface,https://www.guidepointsecurity.com/blog/ot-third-party-integrator-risk/,Persistent VPN tunnels and always-on connections give attackers a low-effort entry point into critical systems,"The Third-Party Integrator Risk: OT’s Most Overlooked Attack Surface
-
-November 4, 2026
-
-Austin Turecek
-
-BLOG
-
-5 min.
-
-Industrial Control System (ICS) and operational technology (OT) networks have continued to grow and expand in substantial ways. The demand on the networks have increased as markets have grown, the convergence of IT and OT have changed how these networks look and heightened interest from threat actors have significantly altered the approach to security in these environments.
-
-TL;DR – A third-party integrator can help scale OT environments, but without following best practices, they can also introduce new security risks.
-
-Rapid OT expansion has created the need for third-party support to help manage OT device integration and evolution.
-
-CISA and the FBI highlight the growing exposure risk presented by third-party integrators, which cannot be addressed by least privilege access alone.
-
-By following recommended best practices, including clear documentation, external-facing device reviews, remote access logging, visibility into new and updated devices and manual operations practice, you can reduce the risks associated with third-party integrator support.
-
-Shifts in OT environments have not been small and in many cases, have required third-party support to help manage their evolution effectively. While integrators may help alleviate operational expansion and implement based on new requirements, they also introduce additional risks. Especially if these integrators and their clients don’t enforce proper cyber hygiene.
-
-CISA Highlights the Growing Exposure Risk Created by Third-party Integrators
-
-The OT third-party integrator risk concern was recently called out in a joint publication from CISA and the FBI. This publication “Considerations for Critical Infrastructure Operators Working With Third-Party ICS Integrators” highlights the growing exposure of ICS networks and includes a list of recommendations to help assess risk and reduce exposure. While these recommendations follow standard cybersecurity best practices, the historical need for system uptime and reliability has meant these practices sometimes fall on the back burner.
-
-Notably, the core of these security recommendations builds on the “principle of least privilege.” This concept is a core tenet within many organizations, with system administrators restricting users to privileges based on their immediate roles and responsibilities. The goal of these controls is to limit the impact of an attack. If an account or system is breached, the principle of least privilege should minimize the overall reach and impact of an attack.
-
-The Problem with Least Privilege in OT Environments
-
-In reality, the application of “least privilege” poses a significant challenge within OT environments. Many of the foundational protocols, things such as Modbus, DNP3 and older versions of EtherNet/IP lack authentication and role- based access. While this may be difficult within the OT environment due to technical limitations with the basic protocols and the systems in use, additional steps can be taken to limit exposure of critical systems such as the following:
-
-A dedicated integrator access zone or jump host in a DMZ, with no direct path into Purdue Level 1/2 and per-vendor accounts rather than shared integrator credentials
-
-Just-in-time access to reduce the overall exposure of remote access solutions
-
-Enabling MFA on remote access to reduce risks associated with account compromise
-
-Continuous review of accessible user accounts, including integrator and vendor accounts and their activity to ensure permissions are appropriate
-
-Regularly purge stale, unused or deprecated accounts and access as projects close-out
-
-Best Practices When Engaging with Third-party ICS Integrators
-
-In its own publication, CISA also provided a handful of best practices organizations should consider when bringing in third party ICS integrators.
-
-Include Cybersecurity and Supply Chain Cybersecurity in Contracts and Service Agreements
-
-As with all things security, proper implementation needs to start at the beginning. Prior to allowing any third party into your ICS networks, ensure documentation exists, highlight security expectations and accountability. Things such as change management, patching expectations and remote access method documentation can all help organizations understand security practices, even before they begin.
-
-The security of your ICS network doesn’t just rely on your environment, but those that touch it. Proper data hygiene, secure remote access capabilities and documented change management and patch policies all contribute to the security of your environment, even before an integrator steps foot on a factory floor. Additional documentation around steps that will be taken to secure the environment, prior to entering the environment, can help demonstrate and support long term security initiatives.
-
-Evaluate Devices with External Internet Exposure
-
-Internet exposed assets represent a long-lived and frequently exploited path into ICS environments. VPN appliances, cellular modems and internet facing PLCs and HMI all introduce a new avenue of attack.
-
-When working with an integrator, ensure that systems have only the necessary network access. While publicly exposing these systems on the internet may allow for quick and easy management, it also provides threat actors with a low-effort means into the environment. While more effort to configure, secure remote access tools with MFA and no inbound port forwarding can significantly reduce the exposure of a system, while still allowing for robust support.
-
-In addition to configuring secure remote access, regular reviews of your external-facing Ips can help to ensure access in this form isn’t left unchecked.
-
-Monitor and Log Remote Access
-
-Given the criticality of most ICS environments, remote access should be carefully monitored and regularly reviewed. ICS integrators perform important work with ICS environments and as such, these accounts provide a high value entry point into the environment. Unrestricted and unmonitored access can quickly lead to operational blind spots, significantly reducing the environment’s overall integrity.
-
-When possible, organizations should work with integrators to provision “Just-in-Time” access. “Just-in-Time” approval allows for targeted provision access, on approval. As opposed to an always on solution, integrators must request access to a specific system at a specific time. This access can be extended or revoked, at any time.
-
-Access of this nature allows integrators to perform their tasks but also provide the system owners with more granular control. Initial access requires the approval of a trusted legitimate user, reducing the risk of unauthorized access and in the event of a breach or suspicious behavior, the access can quickly be revoked, isolating the overall impact.
-
-In addition to controls such as “Just-in-Time” access, robust logging and monitoring of remote access and sensitive networks can help to identify and flag anomalous behavior. Forwarding logs to an OT aware SIEM can help ensure that alerts are triaged and handled appropriately.
-
-This can easily identify off-hour activity or out-of-scope behavior from integrators. Additionally, consistent passive network monitoring can help identify new integrators systems and devices, even if they aren’t immediately communicated.
-
-Request an Inventory of All Software and Hardware Supplied by the Integrator
-
-Protection begins with visibility. It is impossible to protect the things which you do not know exist. When working with an ICS integrator it is important your team understands the software and hardware they are introducing into the environment.
-
-Each new piece of software and hardware introduces a new potential means of compromise. An asset inventory supports vulnerability management and helps teams choose between patching and compensating controls. Undocumented software or hardware can quickly fall out of date and introduce new vulnerabilities in the environment.
-
-Additionally, logic output should also be requested. PLC project and logic files, system backs ups and any integrator tool should also be collected and understood. These files and components create an actionable audit trail that can be leveraged to ensure system and environment integrity.
-
-Practice Procedures and Maintain Capabilities for Manual Operations
-
-ICS integrators can become a core part of an organization’s operations. In these situations, it’s important to ensure that they understand their roles and responsibilities within the organization.
-
-Regular reviews with integrators can ensure they are ready and able to perform any necessary manual operations and fail-safe procedures. When performing tabletop exercises, reviewing policy and maintaining daily operations, these integrators should be present to ensure they are available and ready in the event of an incident.
-
-The following list several best practices that should be regularly reviewed and verified with integrators.
-
-Appropriate change management controls when interacting with and modifying PLCs logic. System owners should work with integrators and manage policy, to ensure that a reliable fallback logic is available and new logic is properly documented.
-
-Policy exists to ensure that integrator-owned systems are regularly scanned to mitigate risks of malware.
-
-Effective off boarding procedures should be in place to ensure inactive integrator accounts and systems cannot be used for an attack. Disable accounts and ensure unused systems/software are removed.
-
-Ensure appropriate controls and segmentation exist between remote access solutions and high priority safety systems.
-
-Start with a Risk Assessment
-
-Outside of following these recommendations, regular risk assessments are highly encouraged. While some integrators have always put security first and built the systems and environments they support with this in mind, others may have focused their efforts on operational reliance and performance. The use of default credentials, insecure network configurations, outdated and vulnerable software and insufficient documentation is common in some ICS environments.
-
-In these situations it is important to have a trusted partner capable of not only validating past work but also helping to support and foster an environment of operational and security excellence. GuidePoint’s consultants and engineers are well positioned to help organizations establish an OT security baseline so they can grow securely.
-
-FAQs
-
-What happens when a third-party integrator is compromised in an OT environment?
-
-A compromised integrator account can give attackers direct access to controllers and sensors that run physical processes. Lateral movement from an integrator’s entry point can bypass IT security controls entirely. The impact ranges from production downtime to safety incidents depending on the attacker’s objectives.
-
-How should organizations vet third-party ICS integrators before granting access?
-
-Start with documented security requirements in the contract before any access is provisioned. Request evidence of the integrator’s own security practices including patch management and remote access policies. Verify that the integrator can support your logging and monitoring requirements.
-
-What is the CISA advisory on third-party ICS integrators?
-
-CISA and the FBI published “Considerations for Critical Infrastructure Operators Working With Third-Party ICS Integrators” in 2026. The advisory highlights the growing exposure of ICS networks through third-party access. It recommends applying least privilege controls and monitoring all integrator activity.
-
-Why is unmonitored remote access dangerous in ICS environments?
-
-Unmonitored remote sessions create blind spots where unauthorized changes can go undetected. Persistent VPN tunnels and always-on connections give attackers a low-effort entry point into critical systems. Without session logging, organizations cannot trace the source or scope of a breach.
-
-Linkedin X-twitter Facebook
-
-Categories:
-
-Blog
-
-OT Security Services
-
-Austin Turecek
-
-Austin Turecek is an penetration tester with a focus on IoT, embedded systems and application security. In the past Austin has worked within incident response, purple teaming and system administration roles. Prior to beginning his work as an IoT and application penetration tester, Austin worked as a malware analyst studying and tracking cyber criminals and their tools, throughout the deep and dark web. These combined experiences have all lent themselves to help support the diverse testing focuses required for IoT testing.
-
-Search
-
-Categories
-
-Category
-
-Cybersecurity
-
-News
-
-Incident Response & Threat Intelligence
-
-Blog
-
-Governance, Risk & Compliance
-
-Vulnerability Management & Penetration Testing
-
-Cloud Security
-
-Threat Advisory
-
-GRIT® Blog
-
-Identity & Access Management
-
-X
-
-Recent Posts
-
-CMMC: Understanding the Difference Between a POA&M and an OPA
-
-November 10, 2026
-
-Who Checked the AI Agent’s ID at the Front Door?
-
-November 9, 2026
-
-Introducing the GuidePoint Security Partner Portal
-
-November 6, 2026
-
-Related Resources
-
-View All >
-
-Datasheet
-
-OT and IoT Services
-
-June 15, 2026
-
-Download
-
-EDUCATION CENTER
-
-What is IT/OT Convergence?
-
-December 9, 2025
-
-Learn More
-
-Webinar
-
-The Brick House: OT Incident Realities—What Happens, What Breaks and How to Respond"

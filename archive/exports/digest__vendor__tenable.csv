@@ -1,4 +1,229 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+9facdd50ed34,9facdd50ed34,2026-12-04 14:44 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-43,"One of the third-party components (Eclipse Temurin) was found to contain vulnerabilities, and updated versions have been made available by the providers","[R1] Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities Arnie Cabral Fri, 12/04/2026 - 09:44
+
+Tenable OT leverages third-party software to help provide underlying functionality. One of the third-party components (Eclipse Temurin) was found to contain vulnerabilities, and updated versions have been made available by the providers.
+
+Out of caution and in line with best practice, Tenable has opted to upgrade these components to address the potential impact of the issues. This patch updates Eclipse Temurin to version 21.0.13.1 to address the identified vulnerabilities.
+
+Component
+
+CVE ID
+
+Severity
+
+CVSSv3 Base/Temporal
+
+CVSSv3 Vector
+
+Eclipse Temurin
+
+CVE-2026-114938
+
+High
+
+8.1 / 7.5
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-114939
+
+High
+
+7.4 / 6.9
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-114940
+
+High
+
+7.4 / 6.9
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-114941
+
+High
+
+7.0 / 6.5
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-114942
+
+High
+
+7.0 / 6.5
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-114943
+
+Medium
+
+6.5 / 6.0
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:H/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-114944
+
+Medium
+
+5.9 / 5.5
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-114945
+
+Medium
+
+5.3 / 4.9
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-114946
+
+Medium
+
+4.8 / 4.5
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-114820
+
+Critical
+
+9.1 / 8.4
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-91403
+
+Critical
+
+9.1 / 8.4
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-91415
+
+High
+
+7.0 / 6.5
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-70907
+
+Medium
+
+5.3 / 4.9
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-61308
+
+Medium
+
+6.8 / 6.3
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-62574
+
+High
+
+7.8 / 7.2
+
+CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-47063
+
+High
+
+7.5 / 7.0
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-34282
+
+High
+
+7.5 / 7.0
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-22016
+
+High
+
+7.5 / 7.0
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2026-21945
+
+High
+
+7.5 / 7.0
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2025-53066
+
+High
+
+7.5 / 7.0
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C
+
+Eclipse Temurin
+
+CVE-2025-53057
+
+Medium
+
+5.9 / 5.5
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N/E:F/RL:O/RC:C"
 e77960e67fc3,e77960e67fc3,2026-12-03 18:27 UTC,General Security News,Tenable,Tenable Blog,Vulnerability Management,Article,Assess your post-quantum readiness with Tenable One,https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one,"Step 1: Inventory services across your IT environment Tenable's PQC support, available within Tenable One Vulnerability Management and Tenable Security Center, uses remote scans...","To migrate your systems to quantum-resistant cryptography, you first need to know where your quantum-vulnerable systems and data live. This blog walks you through how to use Tenable One to inventory your cryptography footprint across your IT and cloud environments, see which system services already offer post-quantum protection, prioritize what to fix first, and continuously track towards comprehensive post-quantum security.
 
 Key takeaways

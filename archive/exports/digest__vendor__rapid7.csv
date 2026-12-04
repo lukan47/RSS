@@ -1,4 +1,299 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+9e7b7bfd85cb,9e7b7bfd85cb,2026-12-04 15:31 UTC,General Security News,Rapid7,Rapid7 Blog,Identity Security Posture Management; Server & Workload Protection; Data Security Posture Management; Email and Collaboration Security,Article,"Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release,"This release includes six Emergent Threat Response (ETR) modules covering actively exploited vulnerabilities across Cisco, Atlassian, and Zimbra products","This release includes six Emergent Threat Response (ETR) modules covering actively exploited vulnerabilities across Cisco, Atlassian, and Zimbra products.
+
+Cisco gets three new modules. Two target Cisco IOS XE via authorized SNMP write access: one uses the Call Home feature to execute arbitrary CLI commands and exfiltrate their output via SMTP (also capable of creating a privilege-15 user account), and the other configures GuestShell to execute Linux payloads directly on the host. Both modules also add SNMPv3 USM support to the shared SNMP client. The third Cisco module targets Cisco Catalyst SD-WAN Manager via CVE-2026-76504, an authentication bypass leading to remote code execution.
+
+On the Atlassian side, CVE-2026-90436 is an unauthenticated Apache Axis 1 SOAP Fault deserialization vulnerability in Atlassian Confluence Data Center - no credentials required. A second Atlassian module covers CVE-2026-21589, a path traversal in web resource routes affecting multiple Atlassian Data Center products.
+
+Rounding out the ETR modules is a Zimbra DeployZimlet RCE that abuses the administrator-authorized DeployZimletRequest operation when server-side Zimlet JSP execution is enabled on the target.
+
+New module content (15)
+
+Atlassian Data Center CVE-2026-21589 Arbitrary File Read and Crowd Privilege Escalation
+
+Authors: Christophe De La Fuente, Piotr Bazydlo ( <Piotr Bazydlo (@chudyPB)>, Sonny, and Yordan Ganchev
+
+Type: Auxiliary
+
+Pull request: #22106 contributed by cdelafuente-r7
+
+Path: admin/http/atlassian_data_center_cve_2026_21589
+
+CVE reference: CVE-2026-21589
+
+Description: Adds an auxiliary module for CVE-2026-21589, a path traversal vulnerability in web resource routes used by Atlassian Data Center products.
+
+Nacos Authentication Bypass User Management
+
+Author: K3ysTr0K3R
+
+Type: Auxiliary
+
+Pull request: #21646 contributed by K3ysTr0K3R
+
+Path: admin/http/nacos_auth_bypass
+
+CVE reference: CVE-2021-29441
+
+Description: Adds a new module for CVE-2021-29441, an authentication bypass vulnerability in Alibaba Nacos.
+
+Cisco IOS XE SNMP Call Home CLI Command Execution
+
+Author: Deral Heiland
+
+Type: Auxiliary
+
+Pull request: #22081 contributed by dheiland-r7
+
+Path: admin/networking/cisco_snmp_callhome_cli_exec
+
+Description: Adds an auxiliary module that uses writable Cisco IOS XE SNMP Call Home objects to execute CLI commands and exfiltrate their output via SMTP. The module can also create a privilege-15 user account and restores the original Call Home configuration after execution.
+
+WordPress Welcart e-Commerce Arbitrary File Read (CVE-2022-4140)
+
+Authors: Balachandar Gowrisankar, Takeshi Suzuki, and sinn3r [email protected]
+
+Type: Auxiliary
+
+Pull request: #21886 contributed by anirbala98
+
+Path: gather/wp_welcart_fileread_cve_2022_4140
+
+CVE reference: CVE-2022-4140
+
+Description: Adds an exploit module that targets CVE-2022-4140, an arbitrary file read vulnerability in WordPress's Welcart e-Commerce plugin (versions < 2.8.5).
+
+Zimbra EWS Cross-Mailbox FindItem Authorization Bypass
+
+Author: Crypto-Cat
+
+Type: Auxiliary
+
+Pull request: #22099 contributed by jburgess-r7
+
+Path: gather/zimbra_ews_mailbox_access
+
+CVE reference: CVE-2026-10631
+
+Description: Adds an authenticated auxiliary module for CVE-2026-10631, the Zimbra EWS FindItem cross-mailbox authorization bypass. An EWS-enabled ordinary account can list another account's folder or retrieve a selected message as complete MIME without a share or delegation grant.
+
+Apache HTTP Server mod_http2 CVE-2026-119618 Version Scanner
+
+Author: Mayur Agnihotri (StraightArc)
+
+Type: Auxiliary
+
+Pull request: #22148 contributed by Mayur021
+
+Path: scanner/http/apache_mod_http2_cve_2026_119618
+
+CVE reference: CVE-2026-119618
+
+Description: Adds an Apache HTTP Server mod_http2 version scanner for CVE-2026-119618.
+
+Plex Media Server Metadata File Request Arbitrary File Read
+
+Author: h00die
+
+Type: Auxiliary
+
+Pull request: #21873 contributed by h00die
+
+Path: scanner/http/plex_media_server_file_read
+
+Description: Adds a module that performs an arbitrary file read against Plex Media Server (<= 1.43.2.10687, and the first 1.43.3 build 10828).
+
+changedetection.io Notification Jinja2 SSTI RCE
+
+Authors: Edoardo Ottavianelli, Taylor ""Goblin"" Cox, and Zach Crosman
+
+Type: Exploit
+
+Pull request: #21813 contributed by taylor-cox
+
+Path: linux/http/changedetection_rce_cve_2024_32651
+
+CVE reference: CVE-2024-32651
+
+Description: Adds an exploit that targets CVE-2024-32651 in changedetection.io, an unauthenticated Remote Code Execution vulnerability.
+
+Cisco Catalyst SD-WAN Manager Authentication Bypass to RCE
+
+Authors: Christophe De La Fuente and Landon Rice
+
+Type: Exploit
+
+Pull request: #22204 contributed by cdelafuente-r7
+
+Path: linux/http/cisco_sdwan_manager_auth_bypass_rce
+
+CVE reference: CVE-2026-76504
+
+Description: Adds a module for CVE-2026-76504 in Cisco Catalyst SD-WAN Manager.
+
+Zimbra Administrator DeployZimlet Remote Code Execution
+
+Author: Crypto-Cat
+
+Type: Exploit
+
+Pull request: #22040 contributed by jburgess-r7
+
+Path: linux/http/zimbra_admin_deployzimlet_rce
+
+Description: Adds an exploit module for Zimbra's administrator-authorized DeployZimletRequest operation when server-side Zimlet JSP execution is enabled.
+
+Cisco IOS XE SNMP Write Access GuestShell Linux Payload Execution
+
+Author: Deral Heiland
+
+Type: Exploit
+
+Pull request: #22035 contributed by dheiland-r7
+
+Path: linux/snmp/cisco_ios_xe_snmp_guestshell
+
+Description: Adds a new exploit module targeting Cisco IOS XE that leverages authorized SNMP write access to configure GuestShell, execute Linux payloads, and restore configurations. Also adds SNMPv3 USM support across the shared SNMP client and manager.
+
+OpenSSH musl-libc crypt() Authentication Bypass
+
+Authors: Emanuele Cervelli and Özgün Kültekin
+
+Type: Exploit
+
+Pull request: #22114 contributed by M4nu02
+
+Path: linux/ssh/openssh_musl_crypt_bypass
+
+CVE reference: CVE-2026-123158
+
+Description: Adds an exploit module for CVE-2026-123158, a password authentication bypass in OpenSSH on musl-libc systems (Alpine Linux, OpenWrt, Buildroot). The module sends an overlong (>256 byte) password that causes musl's crypt() to return ""*"", matching locked accounts' shadow field and granting access without credentials.
+
+Adobe Experience Manager Forms on JEE DevMode OGNL Injection RCE
+
+Author: dividesbyzer0
+
+Type: Exploit
+
+Pull request: #21696 contributed by zoomdbz
+
+Path: multi/http/adobe_aem_forms_debug_ognl_rce
+
+CVE reference: CVE-2025-54253
+
+Description: Adds an exploit module for CVE-2025-54253 (CVSS 10.0, CISA KEV, exploited in the wild). Adobe Experience Manager (AEM) Forms on JEE 6.5.23.0 and earlier ship the Apache Struts development-mode debug servlet exposed and unauthenticated at /adminui/debug (and /lc/adminui/debug).
+
+Apache Struts 2 FileUploadInterceptor Path Traversal RCE (S2-067)
+
+Authors: Mayur Agnihotri and Shinsaku Nomura
+
+Type: Exploit
+
+Pull request: #22165 contributed by Mayur021
+
+Path: multi/http/apache_struts2_fileupload_traversal_cve_2024_53677
+
+CVE reference: CVE-2024-53677
+
+Description: Adds an exploit module for Apache Struts 2 S2-067 (CVE-2024-53677), the FileUploadInterceptor path traversal that bypasses the S2-066 fix.
+
+Atlassian Confluence Apache Axis Unauthenticated Remote Code Execution
+
+Authors: Christophe De La Fuente, José Apari-Pantigozo, and dinosn
+
+Type: Exploit
+
+Pull request: #22153 contributed by cdelafuente-r7
+
+Path: multi/http/atlassian_confluence_rce_cve_2026_90436
+
+CVE reference: CVE-2026-90436
+
+Description: Adds an exploit module for CVE-2026-90436, an unauthenticated Apache Axis 1 SOAP Fault deserialization vulnerability in Atlassian Confluence Data Center.
+
+Enhancements and features (2)
+
+#22088 from Yeagerist0 - Improves the validation of reference-link redirects in the detect_dead_reference_links tool.
+
+#22140 from Ghxstsec - Updates modules/post/multi/gather/dns_srv_lookup to use the new modern create_process API.
+
+Bugs fixed (30)
+
+#21869 from prithvee07 - Adds additional validation to HTTP request body sizes.
+
+#22050 from revanth3205 - Fixes a mismatch between supported protocols and supported commands in fetch payloads.
+
+#22077 from Yeagerist0 - Fixes a bug in auxiliary/scanner/rservices/rlogin_login that stopped continued password attempts.
+
+#22082 from Yeagerist0 - Fixes bugs in the modules/post/windows/manage/rpcapd_start module.
+
+#22103 from vjsir830 - Updates the cve_2021_4034_pwnkit_lpe_pkexec module to return CheckCode::Appears instead of CheckCode::Vulnerable upon a successful check.
+
+#22130 from Aaditya1273 - Updates Meterpreter to dedupe the auto-loaded extensions case-insensitively.
+
+#22131 from kx7m2qd - Fixes a bug in the auxiliary/gather/kerberoast module which could skip valid SPNs.
+
+#22135 from Aaditya1273 - Fixes a bug where invalid DNS wildcards were incorrectly allowed to be added to Metasploit's DNS resolver. Invalid wildcards now get correctly rejected with an error.
+
+#22136 from Aaditya1273 - Fixes cURL fetch payload commands to reflect the value in FETCH_CHECK_CERT.
+
+#22155 from farisbasha - Fixes a bug in multiple modules that were outputting placeholder values instead of the real values.
+
+#22160 from Yeagerist0 - Removes duplicate entries from being output in the post/windows/gather/enum_applications module.
+
+#22163 from dwelch-r7 - Fixes a crash when running Ruby 3.4 with modules that use PacketFu such as scanner/discovery/arp_sweep.
+
+#22164 from urvalkheni - Fixes a bug in the error handling for NUUO modules.
+
+#22167 from Yeagerist0 - Fixes a warning message which appeared when running modules such as auxiliary/scanner/smb.
+
+#22170 from costajohnt - Fixes payload stager not closing the connection when stage generation fails.
+
+#22172 from costajohnt - Fixes an error in the login success logic for the auxiliary/scanner/http/joomla_bruteforce_login module.
+
+#22174 from l1ve709 - Fixes a bug that could leave file handles not closed correctly during INI file handling.
+
+#22175 from l1ve709 - Fixes a potential bug in msfconsole's save command that could silently corrupt or wipe the user's config in an error scenario.
+
+#22176 from dwelch-r7 - Ensures that the HTTP Content-Length header is correctly calculated.
+
+#22178 from urvalkheni - Fixes a crash when performing HTTP response handling in the auxiliary/scanner/http/jupyter_login module.
+
+#22179 from urvalkheni - Fixes a crash in the auxiliary/gather/suite_crm_export_sqli module when checking for the presence of the vulnerability.
+
+#22182 from Har1sh-k - Correctly attributes vulnerability-discovery credit to exploits/multi/http/langflow_unauth_rce_cve_2026_9198 as Harish Kolla.
+
+#22184 from l1ve709 - Fixes a crash when using the color or spool commands with msfconsole's -o/--output FILE option.
+
+#22186 from urvalkheni - Updates the ENABLE_MEM_PROTECT option default in post/windows/manage/dell_memory_protect.
+
+#22187 from Aaditya1273 - Adds additional validation to the dns command.
+
+#22188 from Aaditya1273 - Adds consistent host name support to the dns command.
+
+#22189 from asimawdah - Fixes an incorrectly named module option in the post/windows/escalate/golden_ticket module.
+
+#22193 from urvalkheni - Fixes a version detection bug in the motioneye_auth_rce_cve_2025_60787 module.
+
+#22194 from urvalkheni - Improves the payload selection logic for the exploits/windows/http/commvault_rce_cve_2025_57790_cve_2025_57791 module and fixes crashes.
+
+#22202 from kx7m2qd - Fixes a bug that caused php/meterpreter/reverse_tcp sessions to die.
+
+Documentation added (1)
+
+#22200 from antareepsarkar - Fixes grammar issues across the documentation.
+
+You can always find more documentation on our docsite at docs.metasploit.com.
+
+Get it
+
+As always, you can update to the latest Metasploit Framework with msfupdate and you can get more details on the changes since the last blog post from GitHub:
+
+Pull Requests 6.5.11...6.5.14
+
+Full diff 6.5.11...6.5.14
+
+If you are a git user, you can clone the Metasploit Framework repo (master branch) for the latest. To install fresh without using git, you can use the open-source-only Nightly Installers or the commercial edition Metasploit Pro"
 e328ffaf2e1c,e328ffaf2e1c,2026-12-03 15:23 UTC,"Attacks, Breaches & Threat Intel",Rapid7,Rapid7 Blog,AI Security,Article,"AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar",https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar,Changes in attacker behavior also challenge familiar ways of understanding threats,"Who is accountable when an AI agent acts on its own? How do you investigate an attack that uses legitimate accounts and shared tools? When new vulnerabilities surface faster than teams can assess them, where should you intervene first?
 
 Rapid7’s annual Security Predictions webinar returns on December 10 to take on those questions and set out what they mean for 2027 planning. Our panel brings together expertise in threat intelligence, emerging technology, business strategy, and geopolitical risk, and will discuss the forces influencing cybersecurity.
@@ -2493,40 +2788,3 @@ Ask both providers to document the assumptions, including implementation effort,
 Explore Rapid7 MDR and discuss pricing based on your assets, required data sources, retention needs, and response scope.
 
 *Referenced Rapid7 contract terms and capabilities are correct at time of publishing and are subject to change."
-0dece7170c6c,0dece7170c6c,2026-11-10 21:55 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Vulnerability Management; Threat Intelligence,Article,Patch Tuesday - November 2026,https://www.rapid7.com/blog/post/em-patch-tuesday-november-2026,"5 does not tell the full story here, since this vulnerability provides value for both commodity attackers working to harvest initial access at scale, and also more targeted...","Microsoft is publishing 1,092 own-product vulnerabilities on November 2026 Patch Tuesday, including 1,102 vulnerabilities in Windows. Until a few months ago, these volumes would have been unimaginable, but if anything, this month feels like a slight reprieve.
-
-The jury is still out on whether patching many more vulnerabilities will lead to better security outcomes; every code change to resolve a known vulnerability could easily introduce new hidden treasure for researchers or threat actors to unearth in the future.
-
-Despite the vast uptick in volume during 2026, there has been no accompanying increase in the number of vulnerabilities known to be exploited in the wild. Microsoft is aware of exploitation in the wild for just one of the vulnerabilities published today, with no known public disclosure at all this month.
-
-Outlook: zero-day spoofing
-
-Imagine coming home and checking your mailbox to find a postcard. You admire the non-specific image of a tropical beach at sunset, and flip it over to scan the handwriting on the back, which looks vaguely familiar. It’s addressed to you, but you can’t make out the signature, and the message is short and generic. Is that real handwriting, or has this been printed? Probably marketing material.
-
-You put the card in the recycling and, since life is busy, you move on and forget about it. Somehow, you remain entirely unaware that, immediately after reading the postcard, you took out your phone and sent high-resolution images of your front door key to a number you’ve never contacted before.
-
-Is this sketch just some rather questionable science fiction? Yes, hopefully, but what if that non-specific postcard was instead a malicious file in your Outlook inbox? Now we’re talking about CVE-2026-124194, an exploited-in-the-wild spoofing vulnerability. Merely opening a specially crafted malicious file causes Outlook to silently connect to an attacker-controlled location and leak the user’s NTLM v2 hash. All supported versions of classic Outlook receive patches.
-
-The relatively low CVSS v3.1 base score of 6.5 does not tell the full story here, since this vulnerability provides value for both commodity attackers working to harvest initial access at scale, and also more targeted campaigns by more sophisticated threat actors.
-
-The NTLM v2 hash can be relayed live to impersonate the user against another service, at least where those services do not implement adequate safeguards such as message signing for SMB or LDAP, as well as Extended Protection for Authentication for Exchange or Active Directory Certificate Services. Alternatively, the NTLM v2 hash can be cracked offline by a motivated attacker to retrieve the underlying credential. The Preview Pane is not a vector, which will help limit the real-world impact somewhat.
-
-Windows Schannel: critical pre-auth RCE
-
-A pre-authentication remote code execution (RCE) vulnerability in Windows will always attract attention. CVE-2026-119952 allows an attacker to execute code on a target system by sending specially crafted malicious packets. Since the vulnerable component is Schannel, which is Microsoft’s implementation of Transport Layer Security (TLS), attackers may not have to look very far to find vulnerable endpoints.
-
-The advisory provides some comfort by pointing out that specific conditions are required for exploitability, which reduces the likelihood of broad exploitation, but the advisory still assesses exploitation as more likely, so Microsoft presumably expects that the development of reliable exploit code is feasible. In many cases, there will be no need for an attacker to have an existing foothold on the same subnet.
-
-The execution context likely depends on the vulnerable service, which points to the evergreen need for least privilege architecture, but it also means that we cannot exclude the possibility of pre-auth RCE as SYSTEM in some cases.
-
-Exchange/Windows Search: critical pre-auth RCE
-
-Could someone take control of your Exchange server by sending a single email? In short: yes. Microsoft offers customers tight integration between various business-critical components. Exchange running on Windows is Microsoft on Microsoft, and the Windows Search component indexes email on behalf of Exchange.
-
-An attacker aiming to exploit CVE-2026-116928 relies on this helpful synergy to achieve pre-auth RCE on the server by sending a malicious attachment, which Exchange will process automatically. How’s that for low attack complexity Although the advisory does not specify the context of execution, we should assume SYSTEM, since several of the services which might be involved do run with a high privilege level.
-
-Since the patches are for Windows OS rather than Exchange itself, there’s no need to worry about which version of Exchange you’re running, so long as you are running only Exchange Subscription Edition, since all previous versions of Exchange are now fully beyond end of support.
-
-Microsoft lifecycle update
-
-There are fewer Microsoft product lifecycle changes in November 2026 than last month. As of Nov 11, 2026, .NET 8 Long Term Servicing channel moves past its release end date, along with PowerShell 7.4 LTS, and the 23H2 versions of the Enterprise, Education, and IoT editions of Windows 11."

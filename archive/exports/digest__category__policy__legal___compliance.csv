@@ -1,4 +1,412 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+b6618a4a6f1c,b6618a4a6f1c,2026-12-04 20:53 UTC,"Policy, Legal & Compliance",,Cyble,Other/General,Article,Post-Quantum Cryptography After the NSA Warning,https://cyble.com/blog/post-quantum-cryptography-after-the-nsa-warning/,"It protects against future quantum attackers and against undiscovered flaws in the newer math, which is why browsers, CDNs and cloud providers adopted it first","On Dec. 2, 2026, the NSA told the people who run US national security systems to ""immediately accelerate"" their move to post-quantum cryptography, according to its press release. The stated reason was not a quantum computer. US frontier AI companies had privately disclosed discoveries that, in the government's joint statement, ""impact the security of some cryptography currently in use.""
+
+Is encryption broken? No, not in the sense most headlines imply. The NSA, CISA and the White House's Office of the National Cyber Director said the advances ""do not present an immediate and widespread threat."" Nobody has published a working attack, and the agencies have not said which algorithm is affected.
+
+But the NSA's advisory carries a clue in its fine print, and cryptographer Filippo Valsorda reads it as a sign that the elliptic curves protecting most of today's key exchanges and signatures, P-256 and X25519 among them, may be weaker than anyone assumed. That makes this the week to find where those curves live in your own systems, turn on hybrid post-quantum key exchange where you can, and warn your users about the scams already riding the panic. Below, we separate what's confirmed from what isn't, then map where you're exposed and what to do next.
+
+Post-quantum cryptography, explained
+
+What is post-quantum cryptography?
+
+Post-quantum cryptography (PQC) is a family of public-key algorithms built to stay secure against attackers with large quantum computers, while running on the classical hardware and networks organizations already use. It is software, not physics. PQC replaces the math behind key exchange and digital signatures, so it can reach browsers, VPNs, servers, HSMs and identity systems through normal updates.
+
+PQC is not the same as quantum key distribution (QKD), which uses quantum physics and dedicated hardware to share keys. The NSA and the UK's NCSC both favor PQC over QKD for protecting government systems.
+
+Why quantum computers threaten today's encryption
+
+Nearly every secure connection relies on public-key cryptography: RSA, elliptic-curve Diffie-Hellman (ECDH) and signature schemes such as ECDSA and EdDSA. Their security rests on two math problems, factoring large numbers and computing discrete logarithms, that classical computers cannot solve in any practical time.
+
+In 1994, mathematician Peter Shor showed that a large enough quantum computer could solve both problems efficiently. A machine that can run Shor's algorithm at scale, often called a cryptographically relevant quantum computer (CRQC), would break RSA and elliptic-curve cryptography outright. None exists today, but the estimated size keeps falling. In May 2025, Google researcher Craig Gidney estimated that RSA-2048 could be factored in under a week with fewer than one million noisy qubits, down from roughly 20 million in a 2019 estimate he co-authored.
+
+Symmetric encryption and hash functions are far less exposed. Grover's algorithm offers only a quadratic speedup against them, so AES-256 and SHA-384 remain strong. The urgent work is on the public-key side.
+
+Harvest now, decrypt later
+
+Attackers do not need a quantum computer today to cause damage later. In a harvest now, decrypt later attack, they record encrypted traffic now and store it until a CRQC can unlock it. Any data that must stay confidential for years, such as health records, intellectual property, financial data and government communications, is already exposed if it travels over quantum-vulnerable key exchange.
+
+Mosca's theorem is a simple way to frame the timing. If the years your data must stay secret, plus the years your migration will take, add up to more than the years until a CRQC arrives, you are already late. That is why key exchange gets fixed first. Signatures matter too, but a forged signature only becomes possible once the quantum computer exists, so they can follow.
+
+The new standards: ML-KEM, ML-DSA and SLH-DSA
+
+NIST published its first three post-quantum standards in August 2024, after an eight-year public competition, and has since chosen backups. Two of the first three rely on lattice math. The third relies only on hash functions, a deliberately conservative choice in case lattices ever fall.
+
+Standard
+
+Algorithm
+
+What it does
+
+Built on
+
+FIPS 203
+
+ML-KEM
+
+Key exchange, replacing ECDH and RSA key transport
+
+Module lattices
+
+FIPS 204
+
+ML-DSA
+
+Digital signatures, replacing RSA, ECDSA and EdDSA
+
+Module lattices
+
+FIPS 205
+
+SLH-DSA
+
+Digital signatures, a conservative backup to ML-DSA
+
+Hash functions
+
+FIPS 206 (in development)
+
+FN-DSA
+
+Compact digital signatures
+
+NTRU lattices
+
+HQC (final standard expected 2027)
+
+HQC
+
+Backup key exchange to ML-KEM
+
+Error-correcting codes
+
+SP 800-208
+
+LMS and XMSS
+
+Firmware and code signing
+
+Hash functions (stateful)
+
+The trade-off is size. An ML-KEM-768 public key is 1,184 bytes, against 32 bytes for X25519, and an ML-DSA-65 signature is 3,309 bytes, against about 64 bytes for ECDSA P-256. Constrained devices, certificate chains and protocols with tight packet limits need testing before rollout.
+
+On Oct. 27, 2026, NIST finalized its transition plan, NIST IR 8547. It deprecates quantum-vulnerable public-key algorithms, including RSA, ECDSA, EdDSA and ECDH, after 2030 regardless of key size, and disallows them after 2035.
+
+Hybrid key exchange and crypto-agility
+
+Most early deployments are hybrid. A hybrid key exchange such as X25519MLKEM768 combines a classical algorithm with ML-KEM, so a connection stays secure as long as either one holds. It protects against future quantum attackers and against undiscovered flaws in the newer math, which is why browsers, CDNs and cloud providers adopted it first.
+
+Crypto-agility is the other lesson. Algorithm guidance can change quickly, as this week showed. Systems that hardcode a single algorithm will be expensive to fix twice, while systems that can swap algorithms through configuration will not.
+
+Two stories, one panic
+
+Much of this week's coverage merged two separate events. Pulling them apart is the first step to deciding what to do.
+
+Story one: Anthropic's lattice papers (Nov. 30). Anthropic published four theoretical papers describing a quantum attack on the structured lattice math behind ML-KEM and ML-DSA, NIST's main post-quantum standards. The UK's NCSC called it ""significant theoretical work"" that ""does not represent a threat"" to the standardized and deployed algorithms, and said the resources needed to make it practical are ""enormous."" CASRAI's write-up of the Cryptography Incident Review Group, a 21-member panel, describes the attack's runtime as ""galactic"" and says Anthropic found no improvement in classical attacks. It still counts ML-KEM and ML-DSA among the strongest public-key algorithms available, though the result lowered its long-term confidence in structured lattices.
+
+Story two: the undisclosed finding (Dec. 2). The joint government statement refers to something else: discoveries AI companies disclosed privately, affecting cryptography in use today. SecureWorld reported that NCSC chief technology officer Ollie Whitehouse told reporters, ""There has been a discovery, and that discovery is new, and that discovery is valid,"" and that the risk isn't immediate. SecureWorld says the NCSC confirmed the finding without describing it. The NCSC's own written statement of Dec. 1 covers only Anthropic's papers, so the quote may not refer to the undisclosed finding.
+
+The first story is about the new post-quantum algorithms, and it's theoretical. Valsorda's reading is that the second is about the old algorithms, and it's the reason for the urgency. The fix for both is the same: move to post-quantum key exchange and signatures, and build systems that can swap algorithms again.
+
+Eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, signed a joint statement urging migration to NIST's post-quantum standards ""as soon as possible.""
+
+What the NSA's fine print suggests
+
+The NSA's advisory, ""Immediate Actions to Push Toward Post-Quantum"" (PP-26-4956), never names the affected algorithm. Its inventory guidance is more revealing. As SecureWorld reports it, the advisory tells operators to find:
+
+DSA
+
+elliptic curves other than P-384 or P-521
+
+EdDSA
+
+deprecated Diffie-Hellman groups
+
+pairing-based cryptography
+
+The Cloud Security Alliance's note quotes the curve item as applying to ECDH and ECDSA, so check the advisory text itself for the exact scope. RSA isn't on the list. Valsorda reads the exclusion as covering P-256, X25519 and Ed25519, which between them carry a large share of the internet's key exchanges and signatures.
+
+Valsorda said 256-bit elliptic curves are ""likely broken or significantly weaker than we thought,"" SecureWorld reported. Because the finding came from AI labs and the advisory mentions no progress in quantum hardware, he infers a classical attack, one that runs on ordinary computers. He also notes that he wrote quickly and that the NSA hasn't confirmed his interpretation.
+
+Mozilla isn't waiting for confirmation. In a Dec. 3 post, it said it understands there has been ""a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem,"" and that it has not been told what was found. It calls such a capability an ""immediate but narrow threat"" to high-value targets, and says one widely deployed system could now be within reach of well-resourced state actors. Firefox will keep preferring hybrid post-quantum key exchange, X25519MLKEM768, and where that isn't available will now promote P-384 ahead of X25519 and P-256.
+
+The honest status is that the 256-bit-curve theory is an expert reading of indirect evidence, not a confirmed break. But acting on it costs little, because the steps it calls for are the same ones the post-quantum migration requires anyway.
+
+The panic is already a phishing lure
+
+Attackers don't need a cryptographic break to profit from one. They need people who are worried and in a hurry, and this week supplied plenty.
+
+Bitcoin and Ethereum sign transactions with secp256k1, another 256-bit elliptic curve. Bitcoin fell as much as 14% to about $51,000, a two-year low, on Dec. 3, CBS News reported, citing CoinDesk data. Exchanges moved to get ahead of fraud. Binance's Dec. 3 post says it will never ask users to move funds to a ""quantum-safe wallet,"" click a link to ""upgrade your encryption"" or share a seed phrase or API keys, and calls such requests ""fake migration scams."" Circle said it will not request private keys or seed phrases.
+
+The same playbook could be pointed at enterprises: fake vendor notices about ""mandatory post-quantum certificate updates,"" lookalike portals asking IT staff to reissue keys, and emails that borrow the NSA's name.
+
+Three defenses help:
+
+Tell users and staff plainly that no legitimate migration asks for a seed phrase, private key or password. Real post-quantum upgrades arrive through software updates and vendor change processes.
+
+Watch for lookalike domains and pages built around your brand and the news, such as ""quantum-safe"" plus your company name, and get them taken down early.
+
+Route any ""urgent"" crypto-update request through your normal change process, however official the sender looks.
+
+Where 256-bit curves hide in an enterprise
+
+With the headlines sorted, the practical question is exposure. Most organizations use these curves in far more places than their TLS settings. A useful inventory goes beyond the website.
+
+Where it lives
+
+Typical 256-bit curve
+
+Better now
+
+Destination
+
+Public websites, APIs, CDNs
+
+X25519 or P-256 key exchange
+
+Hybrid X25519MLKEM768
+
+Post-quantum key exchange by default
+
+Internal services and service mesh
+
+P-256 or X25519, often hardcoded
+
+Hybrid where libraries support it; P-384 fallback
+
+Hybrid or pure ML-KEM
+
+Site-to-site and remote-access VPNs
+
+ECDH on P-256 or Curve25519
+
+Vendor post-quantum or hybrid modes
+
+ML-KEM; ML-KEM-1024 for CNSA 2.0
+
+SSH
+
+Ed25519 host and user keys, Curve25519 key exchange
+
+Post-quantum hybrid key exchange where your SSH version offers it
+
+Post-quantum key exchange and signatures
+
+Certificates and PKI
+
+ECDSA P-256; Chrome will distrust P-256 CA keys from March 15, 2027
+
+Check chains for P-256 CA keys; P-384 or RSA-3072 for private roots (CSA's suggestion)
+
+ML-DSA as CAs and browsers adopt it
+
+Code and firmware signing
+
+ECDSA P-256, Ed25519
+
+Plan replacements now
+
+LMS/XMSS or ML-DSA
+
+Identity: SAML, OIDC, JWTs, FIDO
+
+ES256 (P-256), EdDSA
+
+Inventory by token type and issuer
+
+ML-DSA as identity providers add it
+
+Payments, HSMs, smart cards
+
+Vendor-specific ECC
+
+Ask vendors for dates
+
+Vendor post-quantum roadmap
+
+Three points matter for planning.
+
+Key exchange and signatures need separate plans. Hybrid key exchange, which combines a classical curve with ML-KEM, is already widespread: Mozilla says 52% of Firefox-initiated TLS handshakes are protected. Signatures and certificates are harder. Mozilla is considering moving away from P-256 in the Web PKI, and Chrome plans to stop trusting CA keys that use ECDSA P-256 from March 15, 2027.
+
+Firmware and hardware are the long pole. The NSA warns that firmware signatures and hardware roots of trust ""may be difficult to update throughout a device's operational lifetime"". Equipment bought today without post-quantum support may need replacing early.
+
+P-384 and RSA-3072 are stopgaps, not the destination. Valsorda thinks RSA and P-384 may work as temporary fallbacks, and Mozilla already promotes P-384 ahead of X25519 and P-256. Neither resists a quantum computer.
+
+What to do this week, and what's due next
+
+This week
+
+Turn on hybrid post-quantum key exchange wherever you terminate TLS. X25519MLKEM768 is the common hybrid. Start with VPNs, internal APIs and services that carry data needing to stay confidential for years.
+
+Set stronger classical fallbacks. Where hybrid isn't available, prefer P-384 over P-256 and X25519, as Firefox now does.
+
+Start the inventory against the NSA's list. Search configs, code and certificate stores for DSA, EdDSA, P-256, Curve25519, old Diffie-Hellman groups and pairing-based crypto. Record where each is used and what it protects. Check certificate chains for P-256 CA keys before March 15.
+
+Ask vendors for dates. For each product, ask when it will support post-quantum key exchange and signatures, and which hardware will need replacing.
+
+Warn staff and customers about migration scams. Use the three defenses covered above.
+
+The deadlines
+
+Several policy deadlines were already close before this week, and Chrome has added one of its own.
+
+Date
+
+What's due
+
+Who it binds
+
+About Dec. 19, 2026
+
+Proposed FAR rule requiring federal contractors to comply with NIST's post-quantum standards by Dec. 31, 2030 (EO 14412)
+
+US federal contractors
+
+Dec. 31, 2026
+
+Cryptographic inventory procedures (SAMA quantum circular)
+
+Banks, finance and payment companies supervised by SAMA
+
+Jan. 1, 2027
+
+New national security system purchases must be CNSA 2.0 compliant: ML-KEM-1024, ML-DSA-87, AES-256, SHA-384/512
+
+US national security systems and their vendors
+
+March 15, 2027
+
+Chrome starts distrusting CA keys that use ECDSA P-256; sites see a full-page warning
+
+Sites with a P-256 CA key anywhere in the chain
+
+About March 19, 2027
+
+CISA guidance on a cryptographic bill of materials, due 270 days after EO 14412 (date calculated, not stated in the order)
+
+CISA, for federal use
+
+March 31, 2027
+
+Enterprise quantum risk assessment (SAMA)
+
+SAMA-supervised institutions
+
+Dec. 31, 2030
+
+Post-quantum key establishment for federal high-value assets and high-impact systems (EO 14412)
+
+US federal agencies
+
+Dec. 31, 2031
+
+Post-quantum digital signatures for the same systems
+
+US federal agencies
+
+The UK's NCSC timeline asks organizations to have goals, discovery and an initial migration plan by 2028, to finish their highest-priority migration work by 2031 and to complete migration by 2035. Even if you're not bound by any of these dates, your customers or suppliers probably are, and they'll start asking.
+
+Beyond this week: a PQC migration roadmap
+
+The steps above buy time. A durable PQC program usually runs through six stages:
+
+Discover: Build a cryptographic inventory, often called a cryptographic bill of materials (CBOM), covering protocols, libraries, certificates, keys, HSMs and third-party services.
+
+Prioritize: Rank systems by how long their data must stay secret, how exposed they are and how hard they are to change. Long-lived data and internet-facing key exchange come first.
+
+Pilot: Turn on hybrid key exchange on a few high-value paths and measure handshake size, latency and compatibility with load balancers, firewalls and other middleboxes.
+
+Buy for it: Add PQC and crypto-agility requirements to RFPs and renewals, and ask every vendor for a dated roadmap.
+
+Move PKI and signatures: Plan certificate, code-signing and identity changes as ML-DSA support arrives in CAs, browsers and identity providers.
+
+Govern: Name an owner, track progress against the NIST, NCSC and sector deadlines above, and report it to the board like any other risk program.
+
+Frequently asked questions
+
+Is encryption broken after the NSA warning?
+
+No published attack breaks encryption in use today. The NSA, CISA and the White House cyber office say AI companies disclosed discoveries affecting ""some"" cryptography but that the advances ""do not present an immediate and widespread threat."" The algorithm involved hasn't been named.
+
+What did the NSA say about post-quantum cryptography?
+
+On Dec. 2, 2026, the NSA advised owners, operators and vendors of national security systems to immediately accelerate their move to post-quantum cryptography under CNSA 2.0. Its advisory, PP-26-4956, tells them to inventory cryptography across TLS, IPsec, SSH, PKI and code signing, to buy CNSA 2.0-compliant products, and to deal with firmware signatures and hardware roots of trust first, since those may be hard to update.
+
+Did AI break RSA?
+
+There's no evidence of that. As SecureWorld reports the advisory, RSA isn't among the algorithms it tells operators to flag, and Valsorda reads RSA as acceptable for now as an interim measure. He thinks 256-bit elliptic curves are the more likely concern, though the NSA hasn't confirmed that.
+
+Is X25519 or P-256 still safe to use?
+
+Nobody has published an attack on either. Chrome's announcement says no practical attack on P-256 exists. But the NSA's inventory list covers elliptic curves other than P-384 and P-521, and Mozilla now promotes P-384 over X25519 and P-256 when hybrid post-quantum key exchange isn't available. The safest current choice for key exchange is hybrid X25519MLKEM768, which stays secure as long as either of its two parts holds.
+
+What is X25519MLKEM768?
+
+X25519MLKEM768 is a hybrid key exchange for TLS 1.3 that combines the classical X25519 curve with ML-KEM-768, NIST's post-quantum key encapsulation standard. Mozilla says 52% of Firefox-initiated TLS handshakes are already protected.
+
+Did Anthropic break post-quantum cryptography?
+
+No. Anthropic published a theoretical quantum attack on the lattice math behind ML-KEM and ML-DSA, but the NCSC says it does not threaten the standardized algorithms and needs ""enormous"" resources to make practical. It's a separate story from the undisclosed finding the NSA acted on.
+
+What is CNSA 2.0, and when is it required?
+
+CNSA 2.0 is the NSA's algorithm suite for national security systems: ML-KEM-1024, ML-DSA-87, AES-256 and SHA-384/512, with LMS and XMSS for firmware signing. New national security system purchases must support it from Jan. 1, 2027, per Encryption Consulting.
+
+Is Bitcoin safe after the NSA warning?
+
+No public evidence has emerged that the cryptography protecting Bitcoin and other major blockchains has been broken, Binance says. Its post-quantum post says there is ""no action required on your Binance account today,"" and that users should ignore anyone asking them to move funds to a ""quantum-safe wallet"" or to share a seed phrase.
+
+What is post-quantum cryptography?
+
+Post-quantum cryptography is a set of public-key algorithms, standardized by NIST as ML-KEM, ML-DSA and SLH-DSA, that resist attacks from large quantum computers and run on today's classical hardware. It replaces RSA and elliptic-curve cryptography for key exchange and digital signatures.
+
+What does harvest now, decrypt later mean?
+
+Attackers record encrypted data today and decrypt it once a quantum computer is available. Data that must stay secret for years is already exposed if it is protected by quantum-vulnerable key exchange, which is why key exchange is the first priority.
+
+Is AES-256 quantum-safe?
+
+Yes. Quantum attacks on symmetric encryption offer only a quadratic speedup, so AES-256 remains strong. The risk is concentrated in public-key algorithms such as RSA and elliptic curves.
+
+When will RSA and elliptic-curve cryptography be phased out?
+
+NIST's final transition plan, IR 8547, deprecates quantum-vulnerable public-key algorithms after 2030 and disallows them after 2035. CNSA 2.0 and US federal deadlines arrive sooner for national security and federal systems.
+
+Plan the migration, but watch the edges now
+
+The post-quantum migration will take years, and this week compressed the planning window. The fraud that follows the news works on a much shorter clock: days, sometimes hours.
+
+Cyble Brand Intelligence & Protection watches for lookalike domains, cloned pages, fake social profiles and malicious ads that use your brand, including the ""quantum-safe upgrade"" variety appearing now, and moves to take them down. Cyble's threat intelligence tracks vulnerability exploitation and dark web chatter, which can show early whether any of this week's findings start turning into real attacks.
+
+Schedule a meeting to plan your next steps
+
+Talk to Cyble's team about where you stand and what to prioritize first. We'll cover:
+
+01 Your exposure Where quantum-vulnerable crypto likely sits across your domains, VPNs, APIs and vendors.
+
+02 Your score How the PQC Risk Score would rank your assets, business units and vendors for the board.
+
+03 Your roadmap Guide you through the xext steps mapped to the NSA, UK and Australian timelines that apply to you.
+
+Schedule a meeting with Cyble
+
+Disclaimer: The data and content written in this blog is based on on open web information available. Analysts and researchers are advised to confirm once again from original sources.
+
+The post Post-Quantum Cryptography After the NSA Warning appeared first on Cyble."
+0ad91711fb89,0ad91711fb89,2026-12-04 14:34 UTC,"Policy, Legal & Compliance",Aqua Security,Aqua Security Blog,Other/General,Article,How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?,https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/,How does Aqua Assist complement Aquasec Support,"How does Aqua Assist complement Aquasec Support?
+
+Aqua Assist extends the ways you can engage with our Support team. You can explore product guidance independently through the Success portal and, when you need additional assistance, ask Aqua Assist to initiate a new support case directly from the conversation. Describe the issue. Explain the behavior and provide relevant environment details.
+
+Review the guidance. Explore the documentation and initial troubleshooting suggestions.
+
+Request a support case. Ask Aqua Assist to create a case if the issue persists or needs investigation.
+
+Provide initial information. Answer follow-up questions needed to initiate the case.
+
+Continue with Support. Use the Support portal to add logs, screenshots or diagnostic files and continue the investigation.
+
+Aqua Assist can create new cases. To check the status of an existing case, share additional diagnostic information or communicate directly with our Support team, continue through the Support portal.
+
+For urgent production incidents, service outages or Severity 1 issues, continue to contact Support directly through the established support and escalation process."
 f7899ea96124,2551718a8c3f,2026-12-04 13:22 UTC,"Policy, Legal & Compliance",,Help Net Security,Compliance Management,Article,Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram,https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/,"Brussels says Meta identified scam advertising as a risk in each of its first four annual risk assessment reports for Instagram and Facebook, and that the risk stayed largely...","Millions of scam ads on Facebook and Instagram have racked up billions of impressions in the EU, and Meta has not done enough to understand or limit the danger they pose to users, the European Commission said on Thursday in preliminary findings under the Digital Services Act (DSA).
 
 The DSA is the EU law that obliges large online platforms to assess and reduce the risks their services create for users. If the Commission’s views are confirmed, it may issue a non-compliance decision against Meta. That could bring a fine of up to 6% of the company’s total worldwide annual turnover, set according to the nature, gravity, recurrence and duration of the infringement.
@@ -219,6 +627,103 @@ FBI warns of scammers impersonating European venture capitalists
 
 Google upgrades Android security and scam protection features"
 2a25ed14ed71,2a25ed14ed71,2026-12-04 09:45 UTC,"Policy, Legal & Compliance",,The Register Security,AI Security; Compliance Management,Article,"Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463,"” Also on Thursday, Ciaran Martin, who founded the UK’s NCSC and served as its first CEO, weighed in on all the AI and Q-day doomerism (cough: Matthew Prince)","A few voices of sanity have entered the encryption-is-broken, sky-is-falling chat. “There is no break of RSA,” former National Security Agency cyber boss Rob Joyce said on Thursday in a LinkedIn post, noting that “people are reading too much into the government advisories and listening to conjecture.” “Elliptic curve crypt is still solid,” Joyce continued. “Use modern key lengths. Avoid already deprecated crypt.” The real takeaways from the US and UK lead cybersecurity agencies' alerts are that “AI advancements are bringing Q-day, the day a practical quantum computer will threaten classical cryptography, closer,” according to Joyce. “Generally, people are woefully unprepared with a Q-day transition plan and need to implement the recommended actions.” On Wednesday, the US National Security Agency issued an alert urging national security system owners, operators, and vendors to take “immediate actions” toward adopting post-quantum cryptography. The NSA cited “recent discoveries” - but didn’t provide any specific details - from AI companies about security threats to current cryptographic systems, along with the decades-old threat of super-powerful quantum computers breaking public-key encryption. A day later, the UK National Cyber Security Centre confirmed that there is, in fact, a previously undisclosed discovery affecting today’s cryptography, but said there is ""no immediate threat.” Also on Thursday, Ciaran Martin, who founded the UK’s NCSC and served as its first CEO, weighed in on all the AI and Q-day doomerism (cough: Matthew Prince). “If Wall Street and the City of London genuinely thought that RSA or another key plank of cryptography was already secretly broken, there would have been a massive financial market impact,” Martin wrote on LinkedIn. “Please everyone – read the actual American and British government documents,” he added. “They’re important and useful and clear about what we have to do to protect our systems from advancing AI capabilities. Read them, not the commentary around them.” Not a 0day risk None of this should come as a surprise to anyone. Security researchers have lamented the hypothetical risk of Q-day for three decades now. More recently, Western governments began warning that state-sponsored hackers - including those working for China - don’t need to wait until Q-day when they can simply “steal now, decrypt later” once a cryptographically relevant quantum computer becomes available. In 2022, the White House issued a national security memorandum to address quantum computing and security, including ordering federal agencies to begin a multi-year process of migrating computer systems to quantum-resistant cryptography. Two years later, NIST released its first three finalized post-quantum cryptography (PQC) standards, and President Trump issued two more post-quantum directives in June 2025 and June 2026. The first directed the Department of Homeland Security to publish and maintain a list of product categories supporting post-quantum cryptography, which CISA published in January 2026. The second requires federal agencies to migrate high-value assets and high-impact systems, excluding national security systems, to NIST-approved PQC key establishment by December 31, 2030, and PQC digital signatures a year later. It also directs regulators to propose a December 31, 2030 compliance deadline for covered federal contractors. Despite all of this, nearly 90 percent of internet-facing SSH servers still don't support PQC, according to research published by Forescout in June. The recent, rapid advances in AI and its mathematical skills are real. The ominous, over-hyped nothingburger from Anthropic on Monday: not so much. All of this, however, has raised the collective Q-day anxiety to a fever pitch. But organizations already have a clear roadmap for the transition. What to do now The NSA wants national security system owners to specify Commercial National Security Algorithm Suite 2.0 – a suite of quantum-resistant cryptographic algorithms – in new purchases. US and Australian cybersecurity agencies advise organizations to inventory their cryptographic dependencies, assess risks, verify third-party vendors' PQC readiness, and implement mitigations. As Palo Alto Networks EVP of Network Security Anand Oswal said on Tuesday: “Prioritize sensitive, long-lived data and critical communications. Use approved post-quantum standards and hybrid key establishment, so a breakthrough against one algorithm doesn’t expose your data.” The UK government advises organizations to adopt NCSC’s post-quantum TLS profiles and ask their cloud services providers how and when they will introduce quantum-resistant encryption and support recommended PQC profiles. “This is a strategic call to arms. It is not a tactical emergency,” Joyce said. “Heed the warning. Get moving toward quantum resistance. Don't cancel your evening and weekend plans.” ®"
+284f1f670957,284f1f670957,2026-12-04 04:00 UTC,"Policy, Legal & Compliance",SentinelOne,Snyk Blog,AI Security,Article,NSA Advises Inventorying Your Cryptography First: Here's How to Start Today,https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/,"And as NSA puts it, ""adversaries are already collecting encrypted information to decrypt once the capabilities become available","Snyk Code now flags quantum-vulnerable cryptography in the code you write. A new Snyk Labs toolkit maps the cryptography your services inherit, so when an algorithm breaks, you know what's exposed and whether the fix is a config change or an upgrade.
+
+Quantum-vulnerable cryptography hides in two places
+
+On December 2, NSA advised National Security Systems owners, operators, and vendors to immediately accelerate their move to post-quantum cryptography. Frontier AI companies have disclosed discoveries that weaken some cryptographic systems in use today. And as NSA puts it, ""adversaries are already collecting encrypted information to decrypt once the capabilities become available.""
+
+NSA's first step is to inventory your cryptographic dependencies. That inventory has two halves: the cryptography you write and the cryptography you inherit.
+
+Starting today, Snyk Code covers the first half. A new rule flags the public-key algorithms NSA lists as migration targets across 21 languages, in the IDE, CLI, pull request checks and SCM imports. Additionally, Snyk API & Web adds a check from the outside. It flags web and API targets whose TLS servers don't negotiate post-quantum key exchange, with no code repository required.
+
+The second half is harder. Your services also trust cryptography chosen by TLS libraries, language runtimes and base images. For that, Snyk Labs built a toolkit for your coding agent. You keep a BOM for code and AI, but your cryptography doesn't have one
+
+Security teams have spent years building inventories, and every new one surfaced risk nobody knew they had. When Snyk turned AI-BOM loose on real codebases, the 2026 State of Agentic AI Adoption research found a single AI model can bring in nearly three times as many untracked components.
+
+You keep a BOM for code and AI, but your cryptography doesn't have one
+
+Security teams have spent years building inventories, and every new one surfaced risk nobody knew they had. When Snyk turned AI-BOM loose on real codebases, the 2026 State of Agentic AI Adoption research found a single AI model can bring in nearly three times as many untracked components. e
+
+Inventory
+
+The question it answers
+
+SBOM
+
+What do we ship?
+
+AI-BOM
+
+Which models, agents and datasets do we run?
+
+CryptoBOM
+
+Which math are we trusting, where, and through which library?
+
+Cryptography sits underneath all of it. Every TLS handshake, signed token and certificate check depends on algorithms most teams have never listed. A cryptography bill of materials (CBOM) is the next inventory, and the one NSA advises starting with.
+
+Your container carries more cryptography than it uses
+
+Snyk Labs researchers started with Snyk's own Docker images. Their first discovery was that most images ship three to four separate SSL/TLS implementations, each with its own version and algorithm set. Most services only touch cryptography through TLS. But each of those libraries carries nearly every algorithm it supports. A filesystem scan lists all of them, and reachability analysis narrows that list to the algorithms a service can actually reach
+
+That's harder than it sounds, because most crypto use is implicit. The team didn’t write a line of cryptography code. A Python service makes an HTTPS call, CPython's _ssl module loads libssl, and suddenly your agent's traffic depends on key exchange and signature algorithms no one chose on purpose. Even with standard configs, the reachable set is large, and it hinges on config values and environment details that are hard to find.
+
+The CBOM Agentic Toolkit and the cryptography you inherit
+
+The CBOM Agentic Toolkit is a Snyk Labs experiment of a set of tools that allow your agent to build a CBOM straight from a service's Docker image. It focuses on the algorithms your service can actually reach, not everything that happens to sit on the filesystem.
+
+Our toolkit traces each path from application to use, crypto library, algorithm and compromise scenario:
+
+Scan: One prompt to a coding agent such as Claude Code invokes a skill that lets the agent pull the image and inventory its packages, runtimes and native crypto libraries. It resolves the crypto stacks, probes what actually loads in a sandbox with no network access, traces call sites and hand-rolled crypto, and captures a real TLS ClientHello. The output is a validated CBOM per image.
+
+Explore: A viewer shows the reachable crypto tree, from TLS 1.3 and 1.2 down to certificate verification, with the evidence and paths for every algorithm, and how each fares under a chosen compromise scenario.
+
+Take the example above. An agent image opens an mTLS connection to an LLM gateway. That connection runs through OpenSSL 3.0.2, loaded via CPython, and depends on three algorithms: X25519 for key exchange, AES-128-GCM for encryption and ECDSA P-256 for signature verification. The algorithms are chosen for a reason, but no one understands how they connect.
+
+Why an agent? Mapping a crypto supply chain means following clues across package metadata, shared libraries, runtime behavior and config. Agents turned out to be very good at that, even from just an image.
+
+Run the fire drill before the fire
+
+An inventory is only useful if it tells you what to do next. So the toolkit lets you break things on purpose.
+
+Simulate compromise overlays a scenario on the reachable tree. Pick NSA's call for an immediate move to CNSA 2.0, a cryptographically relevant quantum computer, or SHA-1 chosen-prefix collisions. Every affected path turns red, and each one gets a verdict:
+
+Fallback available: fix it by reconfiguring. In the example, AES-128-GCM can move to AES-256, which CNSA 2.0 requires.
+
+No alternative: the library version you ship can't do better, so you need a package update. In the example, that's X25519 and ECDSA P-256. For key exchange, the upgrade target is a library that supports a hybrid post-quantum group such as X25519MLKEM768, the same group Snyk API & Web checks for on live targets.
+
+Just as useful is what stays grey. The service's random token generation runs through the OS CSPRNG and isn't touched by the scenario. Knowing what you don't need to fix keeps a team from panic-patching.
+
+The lab found the most actionable view groups algorithms by the math they rely on. ""What if elliptic curves break?"" and ""What if RSA breaks?"" are questions a CISO can plan around. The answer splits into two lists: config changes for this sprint, and upgrades for the roadmap. That's NSA's steps two and three, assess and triage, with a concrete starting point.
+
+What determines how accurate a CBOM can be
+
+Building the toolkit showed where cryptographic inventory gets its accuracy, and where teams should add context. Four principles guide how to use the result.
+
+Start with static analysis, then confirm with live probing. Static analysis of an image gives a useful approximation of every algorithm a service can negotiate, and that full set is the right scope for risk assessment, because a peer can steer negotiation toward any algorithm that isn't explicitly disallowed. The toolkit adds sandboxed probing of what loads and a captured TLS ClientHello of what the service offers. Probing live connections in your environment completes the picture by confirming what each one negotiates. For TLS key exchange, Snyk API & Web now does this from the outside, testing whether each web and API target selects a post-quantum group.
+
+Pair TLS allow lists with the inventory. Restricting a library to a short list of approved algorithms is a direct and effective control. Because the effective set then lives in configuration, including that configuration in the scan so the inventory reflects it.
+
+Measure completeness with test cases. Much cryptography is implicit, so a CBOM is only as complete as the evidence behind it. The toolkit records the evidence for every algorithm it reports and includes known-answer test cases, so you can score your own scans against containers with known crypto stacks.
+
+Add deployment context, and run it in CI. Deployment details and runtime access sharpen the results. Running the scan in CI keeps each image's inventory current as dependencies change.
+
+Snyk Labs released the toolkit as an experiment so teams can apply these principles. Check what cryptography they are actually using, with resources to build more test cases.
+
+Find out what you're trusting
+
+The CBOM Agentic Toolkit is now available on GitHub. It includes an agent skill that checks which cryptography your software actually uses, plus resources to build on it, such as known-answer test cases for scoring your own scans. Point it at one of your images, see the reachable crypto tree, and run a compromise drill on your own services. You'll need Docker and a coding agent such as Claude Code to run the scan.
+
+Cryptography breaks without warning. Know what you depend on before it does. Want to see what your own services trust? Try the Agentic CBOM toolkit on GitHub.
+
+SNYK LABS EXPERIMENT
+
+Agentic CBOM toolkit on GitHub
+
+Point the Agentic CBOM toolkit at one of your container images to see the reachable crypto tree, then run a compromise drill to find which paths need a config change and which need an upgrade.
+
+Try the Agentic CBOM toolkit on GitHub"
 eb47c1749ab8,eb47c1749ab8,2026-12-04 12:14 UTC,"Policy, Legal & Compliance",,Risky Business News,Other/General,Podcast,Risky Bulletin: NSA urges immediate PQC transition,https://risky.biz/RBNEWS642/,Risky Bulletin: NSA urges immediate PQC transition 0:00 / 7:45 Subscribe Brought to you by Knocknoc Knocknoc removes the attack surface of your assets,"Risky Bulletin Podcast
 
 December 04, 2026
@@ -677,7 +1182,6 @@ You are cautioned not to place undue reliance on these forward-looking statement
 
 Any forward-looking statements made in this publication are based on our beliefs and assumptions that we believe to be reasonable as of the date hereof. You should not rely upon forward-looking statements as predictions of future events. Except to the extent required by law, we undertake no obligation to update these forward-looking statements to reflect new information or future events."
 398788100ecf,398788100ecf,2026-12-03 21:23 UTC,"Policy, Legal & Compliance",,Dark Reading,N/A,Article,UK to Ban Ransom Payments & Mandate Incident Reporting,https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting,,
-5556492cb971,5556492cb971,2026-12-03 21:16 UTC,"Policy, Legal & Compliance",,Databreaches.net,Endpoint Security,Article,"HHS’ Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.",https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/,NOTE: This settlement marks OCR’s 23rd ransomware enforcement action,NOTE: This settlement marks OCR’s 23rd ransomware enforcement action. The enforcement action is based solely on the entity’s failure to conduct an accurate and thorough risk analysis. The resolution agreement does not mention whether the data were ever leaked by AlphV (aka BlackCat) or whether there was any reported and concrete harm or injury to...
 381216e53f27,381216e53f27,2026-12-03 19:51 UTC,"Policy, Legal & Compliance",Orca Security,Orca Security Blog,Data Security Posture Management; AI Security; Cloud Risk Management,Article,NSA and Industry Leaders Say Move to Post-Quantum Cryptography Now,https://orca.security/resources/blog/nsa-and-industry-leaders-say-move-to-post-quantum-cryptography-now/,"Both point to the same first step: inventory every place your organization depends on quantum-vulnerable cryptography, then assess risk and prioritize fixes now","Key takeaways
 
 On December 2, 2026, the NSA advised National Security Systems owners, operators, and vendors to move to post-quantum cryptography (PQC) immediately.
@@ -866,7 +1370,6 @@ Something feel off? Check it before you click.
 Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
 
 Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android."
-f7036d70e694,f7036d70e694,2026-12-03 13:14 UTC,"Policy, Legal & Compliance",,Databreaches.net,Data Security Posture Management; Compliance Management,Article,ZA: Information Regulator hits Shoprite with POPIA notice over RansomHouse 2022 data breach,https://databreaches.net/2026/12/03/za-information-regulator-hits-shoprite-with-popia-notice-over-ransomhouse-2022-data-breach/,"South Africa’s regulator found that Shoprite failed to use adequate data security measures, but it also failed to notify the regulator and those affected that RansomHouse was...","South Africa’s regulator found that Shoprite failed to use adequate data security measures, but it also failed to notify the regulator and those affected that RansomHouse was responsible for its data breach in 2022. Theunis Jansen van Rensburg reports: The Information Regulator of South Africa has issued an enforcement notice to retail giant Shoprite, the..."
 e40997c87908,7dbf4c61b442,2026-12-03 10:55 UTC,"Policy, Legal & Compliance",,CSO Online,AI Security; Vulnerability Management,Article,NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs,https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html,"The agency said delaying modernization exposes sensitive information, increases costs, and disrupts critical mission systems","The US National Security Agency has told owners, operators and vendors of national security systems to “immediately accelerate” their move to post-quantum cryptography, citing recent discoveries disclosed by frontier AI companies that affect some cryptographic systems in use today.
 
 The agency said delaying modernization exposes sensitive information, increases costs, and disrupts critical mission systems. It named neither the companies nor the affected algorithms.
@@ -2740,7 +3243,6 @@ Borja is a Security Assurance Manager for AWS in Iberia. He has a bachelor’s d
 As a result, the NCSC is exploring how it can modernise the way its external services are designed, delivered and developed. We want to create an operating model that enables NCSC services to achieve greater impact, reach more organisations, respond more quickly to changing threats and technology, and make better use of the capabilities that exist across the cyber security industry.
 
 CORNERSTONE is a multi-year project to develop a more scalable relationship between the NCSC and industry, with each focusing on where it can add most value. Our ambition for CORNERSTONE is not simply to outsource services currently run by the NCSC; we want to make our services more impactful, accessible and adaptable. This will allow the NCSC to focus on those areas where it brings unique insight as the national technical authority for cyber security."
-a0c074b03cd1,eb19bfcdaf33,2026-11-24 12:32 UTC,"Policy, Legal & Compliance",,The Register Security,Data Security Posture Management,Article,European Commission confirms personal data stolen in AI-assisted cyberattack,https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834,""" The Commission first publicly acknowledged the cyberattack last Thursday, almost a month after suspicious activity was detected on October 22","The European Commission has confirmed that hackers made off with personal data in the AI-assisted cyberattack disclosed last week, but has relied on a website notice rather than contacting affected users directly. Speaking at a press briefing on Monday, Commission spokesperson Thomas Regnier confirmed that EU Academy, an online learning platform offering courses on EU policies and initiatives, was among the systems compromised during the cyber campaign targeting the bloc's executive arm. The stolen data includes the names and email addresses of people outside the EU institutions, though the Commission has yet to figure out how many users are affected or whether other personal information was compromised. Public access to the platform has been disabled as a precaution. Despite confirming the theft, the Commission hasn't contacted affected individuals directly. Instead, it has posted a notice on the EU Academy website, a decision Regnier defended when quizzed by reporters on Monday. ""There was no reach out to individual users, but rather a general message to all users on the website out of transparency,"" Regnier said. The notice warns users that they could find themselves on the receiving end of spearphishing attacks, impersonation attempts, and spam as a result of the breach. The Commission is also advising users not to hand over personal information to anyone who contacts them claiming to be involved in EU Academy activities. The trouble with notifying users via the EU Academy website is that they've already been told not to come back until January. A separate notice says the platform will be offline from November 11 through January 14, 2027, while the Commission rebuilds it. When it reopens, users will have to register again, and any record of their previous coursework won't be transferred. The Register has asked the Commission whether the downtime and the requirement to create new accounts are connected to the cyberattack.A spokesperson didn't answer those points. The Commission has informed the European Data Protection Supervisor (EDPS), the watchdog responsible for policing EU institutions' handling of personal data. The EDPS told The Register that the Commission had notified it of the incident in stages, but declined to say whether it considered the Commission's approach to notifying affected users sufficient. ""I can confirm that the EDPS has been informed and notified in phases by the European Commission,"" a spokesperson said. ""Our colleagues remain in regular contact with EC services on the cyberattack and its implication. This is an ongoing case, so I cannot tell you more at this stage on the actions the EDPS might take as supervisory authority."" The Commission first publicly acknowledged the cyberattack last Thursday, almost a month after suspicious activity was detected on October 22. Several internal applications were temporarily taken offline, and while most had since been restored, some remained unavailable at the time of Thursday's briefing. The Commission has confirmed the attackers used an AI-assisted hacking tool, and the incident comes amid mounting concerns over ARTEX, an AI-powered penetration testing framework that security researchers have linked to large-scale cyber espionage campaigns. More than a month after the Commission first spotted the intrusion, Regnier was unwilling to say on Monday whether its security teams had finally seen off the hackers. ""As long as the investigation is ongoing, I will not make any conclusive statements at this stage on where we are,"" he said. ®"
 6081ac32b410,6081ac32b410,2026-11-24 02:17 UTC,"Policy, Legal & Compliance",Accenture,Google News: Accenture,Compliance Management,Article,Accenture (ACN) Pushes Deeper Into Regulatory Data With AI And Real Time Risk Monitoring,https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTNtSVNTWkZWMkw3Z2MwcWFsMUNVaVpva1Jic19EMWhRNmZQOV9sTWJaOThCcDZvQ0t3X3B3R3pHNWl4dXctTlk2TG52R2hZYmFwUk9ucm9vbDA1Unl3RHNYLUd4ZVI4TC1vZjMybFphQ2lELUxkNktNUjdaUUtTc0ozd0J3a3pVUWltWnQzbHVLZ3pIN2VNc0E3MEdCTjhNS3IxMg?oc=5,,
 bdb9b0086a77,bdb9b0086a77,2026-11-23 15:00 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Data Security Posture Management; Identity Security Posture Management,Article,Huntress EU Data Hosting: What Phase 1 Means,https://www.huntress.com/blog/eu-data-hosting,"A first step: ingesting product data in the EU We've already kicked off our EU data hosting initiative, and we're halfway through Phase 1, which will continue through the end of...","For some organizations, EU data hosting is a requirement before they can choose a security partner. For others, it may not be required, but is strongly desired. Huntress has gained a significant number of partners and customers in Europe over the last three years, and we're incredibly grateful for their feedback on data hosting and how we can tailor our platform for their unique needs.
 
@@ -2802,6 +3304,7 @@ Meanwhile, the Bridging Resources for Innovative Defense and Government Expertis
 Finally, the Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Technology Act (SECURE IT Act) would formally designate the Department of Homeland Security (DHS) as the Sector Risk Management Agency for the Information Technology Sector, reinforcing its role in coordinating efforts with industry to protect critical technology infrastructure.
 
 Read now: UK Cyber Monitoring Centre Sets Its Sights on US Expansion One Year After Launch"
+856328a259e6,856328a259e6,2026-11-22 08:00 UTC,"Policy, Legal & Compliance",NCC Group,Google News: NCC Group,N/A,Article,FIOR AI Gateway Completes NCSC Cyber Resilience Assessment With No Unmet Security Claims,https://news.google.com/rss/articles/CBMixwFBVV95cUxOaC1XS21UdHlmdGE5YkZudWdOdjRDS3JjS3hGTC1pNWlkLWRYNFI5TDgwQzB1MkNVLUduY2VnVTcxUUF5LTRoeUwxYmVkaHhta3pDMFk2WHl3OWk0d1ozR3kwNms5RS1ZeDVPTnBpMjcyajREQ3ZRczlmRzJPQkhZbjZQc202QlR2LU4wTnJfY0lmMHlvUVhuNVNvRVJsWHhGbE1adkxqVVJMWWRCdE5rNDNfdnpHMHVPR0hkWWxWSERKd3otdGQ4?oc=5,,
 a9bad2ed809e,a9bad2ed809e,2026-11-21 00:36 UTC,"Policy, Legal & Compliance",,Krebs on Security,Endpoint Security; Threat Intelligence,Article,CTO of ‘RansomwareHelp’ Indicted for Wire Fraud,https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/,"But Ihme said a review of the company’s network at the time found only one copy of the ransom note, which was unearthed from a backup snapshot on one of the infected computers","The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.
 
 A portion of the now-defunct website ransomwarehelp.com.
@@ -2859,189 +3362,6 @@ The case against Palacio marks the latest in a string of recent prosecutions by 
 Around the same time as Dubrovsky’s arrest, the DoJ charged MonsterCloud CEO Zohar Pinhasi, 50, with wire fraud and conspiracy for allegedly charging customers to remediate ransomware attacks without paying the hackers. According to charging documents, Pinhasi secretly went behind his customers’ backs and paid hackers anyway, paying ransomware groups $8 million while charging customers $19 million.
 
 In July, Angelo Martino, a 41-year-old ransomware negotiator from Land O’Lakes, Florida, was sentenced to 70 months in prison for conspiring with the Blackcat/ALPHV ransomware group to extort multiple victims. According to the DoJ, Martino was paid by BlackCat attackers to provide confidential information about the negotiating position and strategy of his employer’s clients and enable the ransomware actors to maximize the ransoms paid by the victims."
-124fe6a194e6,124fe6a194e6,2026-11-20 14:02 UTC,"Policy, Legal & Compliance",,Cyble,Compliance Management; Vulnerability Management,Article,"Europe’s 2027 Cyber Compliance Year: What’s Fixed, What’s Moving, and What One Incident Looks Like Under Four Laws",https://cyble.com/blog/europe-2027-cyber-compliance/,"DORA's first round of threat-led penetration testing (simulated attacks on live systems) is underway, and the list of tech providers it supervises directly is due for review","On Dec. 11, 2027, the EU's Cyber Resilience Act applies in full, and every new connected product placed on the European market will need security built in and a CE mark to prove it. That is the date most 2027 planning decks lead with. It is also the only big date of the year that is truly fixed.
-
-Around it, almost everything else is in motion. NIS2 is being amended while three member states still haven't passed it. DORA's first round of threat-led penetration testing (simulated attacks on live systems) is underway, and the list of tech providers it supervises directly is due for review. The UK's Cyber Security and Resilience Bill is weeks or months from becoming law, with its duties phased in after that.
-
-So the useful question for 2027 isn't ""what's due when?"" It's ""which of these dates can I build on, which might move, and which depend on things that aren't ready yet?"" This 2027 cyber compliance guide sorts all four regimes that way. It then follows a single cyber incident through all four laws at once, because that is where the overlap actually hurts.
-
-The four laws in brief
-
-The Cyber Resilience Act (CRA) regulates products: hardware and software with digital elements sold in the EU. Manufacturers must design them securely, handle vulnerabilities for a set support period and report actively exploited flaws.
-
-NIS2 regulates organizations: ""essential"" and ""important"" entities in 18 sectors, from energy and health to managed IT services. It requires risk-management measures, incident reporting and accountability for senior management. As a directive, it works through national laws.
-
-DORA, the Digital Operational Resilience Act, regulates the financial sector's ICT resilience. It has applied since January 2025, and for banks, insurers and other financial entities it takes precedence over NIS2. It also lets EU financial supervisors oversee critical tech providers directly.
-
-The UK Cyber Security and Resilience Bill updates the UK's 2018 NIS Regulations. It brings managed service providers, data centres and designated critical suppliers into scope for the first time and tightens incident reporting. It doesn't apply in the EU, and the EU laws don't apply in the UK, but a UK company selling products or services into the EU can face all four.
-
-What's fixed: the dates you can build on
-
-These are in force or set in law, and nothing on the legislative calendar is likely to move them.
-
-CRA reporting is already live. Since Sept. 11, 2026, manufacturers must report actively exploited vulnerabilities and severe incidents affecting their products: an early warning within 24 hours and a fuller notification within 72, submitted through ENISA's Single Reporting Platform. The European Commission is explicit that this covers products already on the market, not just new ones. If your 2027 plan still lists CRA reporting as a future task, it's a year late.
-
-The CRA applies in full on Dec. 11, 2027. From that date, the essential security requirements, technical documentation, software bill of materials (SBOM) and CE marking apply to products placed on the EU market. Products already on sale before then are caught by these requirements only if they are substantially modified afterwards. Open-source software stewards also pick up reporting duties on the same day.
-
-DORA's first testing cycle closes in January 2028. Financial entities designated as significant must run threat-led penetration testing at least every three years. DORA has applied since Jan. 17, 2025, so the first cycle runs out in January 2028, and 2027 is when most of those tests will happen. Each one involves live production systems and often the entity's critical tech suppliers.
-
-NIS2 is live in 24 member states. Where a national law is in force, the obligations already apply: registration, risk-management measures, 24-hour early warnings for significant incidents and management accountability. 2027 isn't a NIS2 start date for most of the EU. It's the second year of supervision.
-
-Talk to Cyble about 2027 Cyber Compliance readiness and see how exploitation intelligence fits into your CRA and NIS2 reporting process.
-
-What's moving: rules being rewritten while you comply
-
-NIS2 is being amended before it's finished. France, Ireland and Spain still had no national NIS2 law in force in November 2026, and the Commission referred late countries to the EU Court of Justice in July. France's National Assembly passed its bill at first reading on Nov. 17, 2026; it still needs a joint committee of both chambers.
-
-Meanwhile, the Commission's January 2026 amending proposal would add a small mid-cap category that moves many companies from ""essential"" to ""important,"" standardize ransomware reporting data and let a cyber posture certificate count as proof of compliance. The Commission is aiming for political agreement in early 2027, and member states would then have a year to transpose the changes. Plan against today's national law; budget for a second update in 2028.
-
-The Cybersecurity Act is being replaced. The same package proposes a new Cybersecurity Act (often called CSA2) that would let the EU name third countries that pose a cyber risk and restrict high-risk suppliers of key ICT assets used by NIS2 entities. If adopted in the form proposed, that becomes a supply-chain question for every NIS2 organization.
-
-Incident reporting may get a single front door. The Digital Omnibus simplification package proposes one entry point for reporting incidents under several EU laws. The Council's Oct. 21, 2026 position favors a national single entry point in each country plus an EU information point run by ENISA. It's still a proposal, so the separate channels remain the ones that count in 2027.
-
-DORA's supervised-provider list is due for review. EU financial supervisors designated 19 critical ICT third-party providers, including AWS, Microsoft and Google Cloud, in November 2025, and are expected to reassess the list during 2027 using 2026 data. A provider that lands on it gets direct EU oversight; its financial-sector customers get new contract and exit-planning questions.
-
-The UK Bill is close but not yet law. The House of Lords finished with the Bill on Nov. 2, 2026, and it went back to the Commons over two amendments peers had made. Royal Assent is expected between late 2026 and spring 2027. Most duties then arrive through secondary legislation, and a House of Lords Library briefing says commencement may run through 2028. Medium and large managed service providers will have three months from commencement to register with the Information Commission (the renamed ICO).
-
-What depends on infrastructure that may be late
-
-The CRA's Dec. 11, 2027 date is fixed. What isn't fixed is whether the machinery for meeting it will be ready.
-
-Harmonised standards. Most manufacturers would prefer to show compliance by applying harmonised European standards, which give a legal presumption of conformity. As of late August 2026, no CRA harmonised standard had been cited in the EU's Official Journal for any product category, and the cross-product standard covering all the essential requirements isn't due until 2027.
-
-Notified bodies. Products in the CRA's ""important class II"" and ""critical"" categories need a third-party assessment from a notified body. So do ""important class I"" products, such as password managers, VPNs, browsers and smart home devices, unless the manufacturer fully applies a harmonised standard or certification scheme. The rules for designating these bodies have applied since June 11, 2026, but none had been designated by late June, and the target of having enough of them by Dec. 11, 2026 is a best-efforts goal.
-
-Put those together and the practical deadline for many manufacturers is earlier than December 2027. If a class I product can't rely on a published standard, it may need a notified body, and assessment slots are likely to fill up well ahead of the deadline. The safe assumption is that standards arrive late and assessors are scarce: start the technical file and risk assessment now, and book an assessor as soon as one is designated for your product category.
-
-One incident, four clocks
-
-Comparison tables make these laws look like separate tracks. They stop being separate the moment something goes wrong. Here is a single, hypothetical incident and every reporting clock it starts.
-
-The setup. A UK-headquartered managed service provider runs IT for European customers, including a bank in the EU. It also sells its own remote-management agent, the software installed on every customer machine it looks after. At hour zero, it discovers that attackers used an unknown flaw in that agent to push ransomware across several client networks, including the bank's.
-
-Clock 1: DORA, for the bank. The bank must decide whether this is a ""major"" ICT incident. If it is, the initial notification to its financial supervisor is due within four hours of that decision and no later than 24 hours after the bank became aware. An intermediate report follows within 72 hours of the initial one, and a final report within a month after the last intermediate report. The bank can't write any of them without facts from the provider, which is why DORA requires ICT contracts to include help during incidents.
-
-Clock 2: NIS2, for the provider. Managed service providers are in scope of NIS2. A provider based outside the EU that serves EU customers must name a representative in a member state and answers to that country's authority. For a significant incident, NIS2 requires an early warning within 24 hours, an incident notification within 72 hours and a final report within a month.
-
-Clock 3: the CRA, for the provider as a manufacturer. The flaw is in a product the provider sells, and it's being actively exploited. Under the CRA, that means an early warning within 24 hours, a vulnerability notification within 72 hours and a final report within 14 days of a fix being available, all through ENISA's Single Reporting Platform. The provider must also tell affected users.
-
-Clock 4: the UK Bill, once commenced. As a medium or large managed service provider, the company would also owe the UK regulator an initial notification within 24 hours and a full report within 72. If personal data was exposed, GDPR's 72-hour breach notification makes it five clocks.
-
-One hypothetical incident: reporting deadlines under DORA, NIS2, the CRA and the UK Bill
-
-Three lessons fall out of the timeline. First, the earliest deadline belongs to the customer, not the company that was breached: the bank's four-hour clock depends on information from the provider, so provider contracts need a customer notification commitment measured in hours, not days. Second, each law uses a different trigger, whether ""major,"" ""significant"" or ""actively exploited,"" so the same event can be reportable under one law and not yet under another. Third, the facts are the same in every report. Keep one incident record and map it to each format, rather than writing four reports from scratch at 3 a.m.
-
-Reality check: what enforcement actually looks like
-
-Search for NIS2 or DORA fines and you'll find confident lists of six-figure penalties. Most can't be traced to a regulator. Here is what can, alongside claims that keep circulating.
-
-Claim
-
-Status
-
-What the record shows
-
-Austria's FMA fined Western Union International Bank €42,000 under DORA (July 14, 2026)
-
-Verified
-
-Repeatedly late incident reports under DORA's reporting rules
-
-Romania's DNSC fined a public body 50,000 lei, about €10,000, under NIS2 (Sept. 29, 2026)
-
-Verified
-
-Missing the deadline to notify the authority that it was in scope
-
-Germany's BSI fined a cloud provider €850,000 under NIS2 (February 2026)
-
-Not traceable
-
-Widely repeated; independent trackers found no published NIS2 fine as of July 2026
-
-""Most CRA obligations apply from September 2027""
-
-Wrong
-
-Reporting applied from Sept. 11, 2026; everything else from Dec. 11, 2027
-
-""DORA's compliance deadline is in 2026""
-
-Wrong
-
-DORA has applied since Jan. 17, 2025
-
-Two lessons. The first verified fines are about process, not breaches: a late report and a late registration. Supervisors are starting with the obligations that are easiest to prove, so registration deadlines and reporting clocks are where 2027 risk is most concrete. And the ceilings, up to €10 million or 2% of global turnover for essential entities under NIS2, are a long way from any penalty actually imposed so far. Use the ceilings to size the risk, not to predict the bill.
-
-A 2027 plan in six moves
-
-Map exposure by entity and by product. NIS2, DORA and the UK Bill attach to what your organization is. The CRA attaches to what it sells. A UK software company with EU banking customers can be inside all four. List every legal entity and every product, then the regimes each one triggers.
-
-Build one reporting matrix and rehearse it. For each regime, record the trigger, the deadline, the recipient and the format. Then run the four-clock scenario above as a tabletop exercise and time how long it takes to decide whether an incident is ""major,"" ""significant"" or ""actively exploited.""
-
-Rewrite supplier contracts around hours. Your customers' clocks may start before yours. Agree customer notification times in hours, make sure financial-sector contracts carry DORA's required incident-assistance terms, and require component suppliers to tell you about exploited vulnerabilities fast enough for your own CRA reporting.
-
-Run the CRA as two projects. Reporting is live and operational. Product compliance is a December 2027 engineering project: risk assessments, technical files, SBOMs, support periods and, for some products, a notified body. Don't let the second wait on the first.
-
-Build to today's law and watch the drafts. Comply with the national NIS2 law in force now, and track the amendments, CSA2's supplier restrictions, DORA's provider review and the UK's commencement regulations without engineering to drafts that may change.
-
-Get registrations right. The first verified NIS2 fine was for a missed registration notice. Check NIS2 registration in every country where you operate, and if you're a UK managed service provider, have your registration ready for the three-month window after commencement.
-
-The question that starts the CRA clock
-
-One phrase in the CRA deserves more attention than it gets: ""actively exploited."" A vulnerability in your product isn't reportable just because it exists. The 24-hour clock starts when you know it's being used in attacks. That knowledge rarely comes from inside your own engineering team. It comes from exploitation seen in the wild, chatter on criminal forums, proof-of-concept code and attacks on other organizations running the same component.
-
-That makes threat intelligence a compliance input, not just a security one. Cyble tracks vulnerability exploitation, dark web activity and attacker infrastructure across the open, deep and dark web, which is the evidence a manufacturer needs to know when its clock has started and to show regulators why it reported when it did.
-
-Frequently asked questions
-
-What cyber compliance deadlines fall in 2027?
-
-The main fixed date is Dec. 11, 2027, when the EU Cyber Resilience Act applies in full, including essential security requirements, SBOMs and CE marking for products placed on the EU market. DORA's first three-year cycle of threat-led penetration testing also runs through 2027 and ends in January 2028. NIS2 amendments and the UK Cyber Security and Resilience Bill's commencement are expected but not yet fixed.
-
-Do UK companies have to comply with the CRA, NIS2 and DORA?
-
-Yes, if they sell into the EU. The CRA applies to any product with digital elements placed on the EU market, wherever the manufacturer is based. NIS2 can apply to UK providers serving EU customers, which must appoint an EU representative. DORA applies to EU financial entities and reaches UK tech providers through contracts and, for critical providers, direct oversight.
-
-When will the UK Cyber Security and Resilience Bill take effect?
-
-Royal Assent is expected between late 2026 and spring 2027. Most duties will then be brought in by secondary legislation, possibly in phases through 2028. Medium and large managed service providers will have three months from commencement to register with the regulator.
-
-Does DORA replace NIS2 for banks?
-
-For financial entities, DORA is the sector-specific law and takes precedence over NIS2 on ICT risk management, incident reporting, testing and third-party risk. A bank reports major ICT incidents under DORA's timelines, not NIS2's.
-
-Has anyone been fined under NIS2 or DORA?
-
-Yes, but the verified fines are small. Austria's financial regulator fined a bank €42,000 under DORA in July 2026 for late incident reports, and Romania's cybersecurity directorate fined a public body about €10,000 under NIS2 in September 2026 for a late registration notice.
-
-Sources
-
-European Commission, Safer and more secure digital products, Sept. 11, 2026
-
-European Commission, Cyber Resilience Act policy page
-
-European Commission, Proposal amending the NIS2 Directive, COM(2026) 13
-
-Mayer Brown, European Commission proposes major cybersecurity package, February 2026
-
-Austrian Financial Market Authority, DORA: ICT-related incidents (reporting time limits)
-
-NIS2 transposition tracker, nisd2.eu, as of Nov. 18, 2026
-
-Syncplify, The compliance deadlines that moved (verified first fines)
-
-Prodefence, Romania's first NIS2 fine, Sept. 30, 2026
-
-Greenbone, CRA Article 14 readiness status (harmonised standards and notified bodies)
-
-Cyber Security and Resilience Bill tracker, Bill clears the Lords, Nov. 3, 2026
-
-Wavenet, Cyber Security and Resilience Bill: what UK organisations need to know
-
-Disclaimer: The data and content written in this blog is based on on open web information available. Analysts and researchers are advised to confirm once again from original sources.
-
-The post Europe’s 2027 Cyber Compliance Year: What’s Fixed, What’s Moving, and What One Incident Looks Like Under Four Laws appeared first on Cyble."
 e970e0798067,e970e0798067,2026-11-20 14:00 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Compliance Management; Endpoint Security,Article,Handling the NIST 800-171 Rev 3 Transition,https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition,"However, the current requirements for defense contractors, found in DFARS 252","The June 2026 proposed FAR CUI rule requires Revision 3 of NIST Special Publication 800-171 for contractors safeguarding Controlled Unclassified Information. However, the current requirements for defense contractors, found in DFARS 252.204-7012 and 252.204-7021, stipulate Revision 2. This creates a transition period between the two revisions, where defense contractors may need documentation for both revisions, until multi-year contracts with Rev 2 fade out.
 
 What differs in Rev 3
@@ -3547,7 +3867,6 @@ Subscribe
 Brought to you by Thinkst
 
 Know. When it Matters!"
-4903636d53ea,4903636d53ea,2026-11-18 20:45 UTC,"Policy, Legal & Compliance",,Dark Reading,Compliance Management,Article,Strike Graph Launches Integration AI to Automate Continuous Compliance Evidence Using Any Existing Tool,https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool,,
 938452c00c85,938452c00c85,2026-11-17 10:15 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Data Security Posture Management; Identity Security Posture Management; Email and Collaboration Security; Compliance Management,Article,ICO Issues GTA 6 Scam Warning as Release Date Nears,https://www.infosecurity-magazine.com/news/ico-gta-6-scam-warning-release/,The UK’s data protection regulator has warned gamers to be on the lookout for phishing and other cyber-attacks designed to exploit excitement around the imminent release of...,"The UK’s data protection regulator has warned gamers to be on the lookout for phishing and other cyber-attacks designed to exploit excitement around the imminent release of Grand Theft Auto VI (GTA 6).
 
 The much-anticipated title is set to launch worldwide on November 19, but the Information Commissioner’s Office (ICO) urged caution when opening messages with GTA 6 themes.
@@ -3583,6 +3902,7 @@ In 2022, Rockstar Games was hacked by an alleged member of the infamous Lapsus$ 
 The teen responsible was also linked to a series of extortion attacks on Nvidia, Uber, BT and EE.
 
 In June this year, it was revealed that scammers had registered a number of fake sites falsely claiming to offer early access to GTA 6 in return for crypto payments."
+7aacaae0ac04,7aacaae0ac04,2026-11-17 08:00 UTC,"Policy, Legal & Compliance",WWT,Google News: WWT,N/A,Article,Pentagon elevates AI as a ‘fundamental requirement’ for cybersecurity staff training,https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc3pJdmFiSi1ib0tuclBfdGNwdjE2TGI2TkZmUFczV1FDLXNMYkV3eS1icE80UjBoVzVPMmNDVVN3SEp6R01iUHBOd2dkWC1HbTNpenA4NjRUNFFGNVJMSl83NnlnTTl4bjF0emM3TG9oSi1PR25GTFptZHI4RHdTbEVQdkQwckFMTGg0?oc=5,,
 83a656bfb196,83a656bfb196,2026-11-17 00:00 UTC,"Policy, Legal & Compliance",,OpenAI Blog,N/A,Article,Strengthening NATO and allied cyber defenses with AI,https://openai.com/index/strengthening-nato-allied-cyber-defences-ai,,
 290eee764145,290eee764145,2026-11-16 12:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Code Security; Threat Intelligence,Article,FBI Highlights Growing Abuse of AI-Driven Pentesting Framework ARTEX,https://www.infosecurity-magazine.com/news/fbi-growing-abuse-ai-pentesting/,"Read more about ARTEX: India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses ARTEX Origins and LLM Integration ARTEX is an open-source, AI model-...","The FBI has warned of a growing number of malicious cyber intrusion campaigns leveraging the open-source, AI-powered penetration testing tool ARTEX.
 
@@ -3668,7 +3988,6 @@ Confident that every member of staff knows what is expected of them what the con
 Investigating suspected unauthorized access promptly and taking appropriate action if wrongdoing is established
 
 “Senior leaders should confirm that they have reviewed their organization’s approach in these areas within the past six months,” the ICO said. “Those who have not are expected to complete a review within the next three months. The responses will help shape the regulator’s next steps to respond to this issue and help protect patient’s privacy.”"
-3cd75d07d512,3cd75d07d512,2026-11-16 08:00 UTC,"Policy, Legal & Compliance",EY,Google News: EY,N/A,Article,2026 midterm elections shift control of Congress to Democrats,https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkNlOVI3RVcwdnR4NXJlSjB5YVlsVFJCWjlXMFJFV0VoVVdxQWktWUZObFR6NFE4QWpZajhFSjkwSld6QnVJa3luellUNFloV011Ny1vTURSRGxleWNGQ0d2YmhfZWZWVHpaejdRbmlaN1o3TmdxTGlOMFk5VnBocEpTT0hOcTBpcmJiQXJsbU5CZw?oc=5,,
 1c458096b94c,1c458096b94c,2026-11-12 10:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Threat and Exposure Management; Threat Intelligence,Article,NCSC Launches Cyber Adversary Testing to Boost Resilience,https://www.infosecurity-magazine.com/news/ncsc-cyber-adversary-testing-boost/,The UK’s leading cybersecurity agency has officially launched a new scheme designed to help providers of critical infrastructure to test and improve their cyber resilience,"The UK’s leading cybersecurity agency has officially launched a new scheme designed to help providers of critical infrastructure to test and improve their cyber resilience.
 
 The National Cyber Security Centre (NCSC) first trailed its Cyber Adversary Simulation (CyAS) scheme at the CYBERUK 2025 conference.
@@ -4339,8 +4658,8 @@ Layer3 cited Synthient research showing the Kimwolf botnet reached at least two 
 If an SDK on the White House network had the same kind of flaw, Layer3 said, anyone buying proxy access could use it to reach internal systems.
 
 Infosecurity has contacted the White House for comment."
-6a4eb5cbae29,6a4eb5cbae29,2026-11-05 08:00 UTC,"Policy, Legal & Compliance",PwC,Google News: PwC,N/A,Article,"DHS to face aggressive investigations, oversight in next Congress",https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWpacWlyQUx5dWpNekhJSTQwaGRjajVNa1d6TFFXT2wxWWlnMm5lVDBYRFNHSVVkSVlyaVhTekljWEItRll3SDdBNkh0dWZkUkdlSk5rX280V3dFVGZka3lETXRmdkFMTHNSQ0Q5bENQRFBDVEdieWlXdm5xZFN4QUVGc3JuaDdjY3BhWVFVTGxpNmxmSk5iaEZYX3FuRzhMNjdyMmhTLUYyLUo4cHhNeEgzRQ?oc=5,,
 d521cbe6d36b,d521cbe6d36b,2026-11-05 08:00 UTC,"Policy, Legal & Compliance",EY,Google News: EY,AI Security,Article,White House Accord: AI governance and board oversight,https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWxvbGN5b1l4Sk9BRkZycXVybHpmTVdGRVVQYTdXNkl1Qm9KOWhrOXNITVZ5WjBMNzVvem9wbEg5cHZjeDNqcEZqZGQxajdFckFxZVR5LTNLa0ozdEJ2X29DaHlsdjQ0Zl9YVENONmdTRk1jTlpfa2k5QUdBQU83ZVN1UXpaUGRaOV9MMU1uYzBRMGo4cVpOMVhqdC0?oc=5,,
+6a4eb5cbae29,6a4eb5cbae29,2026-11-05 08:00 UTC,"Policy, Legal & Compliance",PwC,Google News: PwC,N/A,Article,"DHS to face aggressive investigations, oversight in next Congress",https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWpacWlyQUx5dWpNekhJSTQwaGRjajVNa1d6TFFXT2wxWWlnMm5lVDBYRFNHSVVkSVlyaVhTekljWEItRll3SDdBNkh0dWZkUkdlSk5rX280V3dFVGZka3lETXRmdkFMTHNSQ0Q5bENQRFBDVEdieWlXdm5xZFN4QUVGc3JuaDdjY3BhWVFVTGxpNmxmSk5iaEZYX3FuRzhMNjdyMmhTLUYyLUo4cHhNeEgzRQ?oc=5,,
 e6bae569d6c9,e6bae569d6c9,2026-11-05 04:36 UTC,"Policy, Legal & Compliance",,Krebs on Security,Endpoint Security; Vulnerability Management,Article,Want to Rent an Internet Address at the White House?,https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/,"In late 2025, it was discovered that cybercriminals were mass exploiting a widespread vulnerability in these services that allowed them to probe each proxy endpoint’s local...","Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder’s web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.
 
 The security firm Layer3 Intel said it detected multiple residential proxy nodes beaconing out from the internet address network reserved for the Executive Office of the President (AS2650). Layer3 said the proxy activity was relatively persistent between October 5 to November 3, and that a review of the proxies available from AS2650 showed they exited from the White House network 236 times during that period.

@@ -1,4 +1,19 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+0ad91711fb89,0ad91711fb89,2026-12-04 14:34 UTC,"Policy, Legal & Compliance",Aqua Security,Aqua Security Blog,Other/General,Article,How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?,https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/,How does Aqua Assist complement Aquasec Support,"How does Aqua Assist complement Aquasec Support?
+
+Aqua Assist extends the ways you can engage with our Support team. You can explore product guidance independently through the Success portal and, when you need additional assistance, ask Aqua Assist to initiate a new support case directly from the conversation. Describe the issue. Explain the behavior and provide relevant environment details.
+
+Review the guidance. Explore the documentation and initial troubleshooting suggestions.
+
+Request a support case. Ask Aqua Assist to create a case if the issue persists or needs investigation.
+
+Provide initial information. Answer follow-up questions needed to initiate the case.
+
+Continue with Support. Use the Support portal to add logs, screenshots or diagnostic files and continue the investigation.
+
+Aqua Assist can create new cases. To check the status of an existing case, share additional diagnostic information or communicate directly with our Support team, continue through the Support portal.
+
+For urgent production incidents, service outages or Severity 1 issues, continue to contact Support directly through the established support and escalation process."
 d21a489cfa0a,d21a489cfa0a,2026-11-30 16:00 UTC,"Attacks, Breaches & Threat Intel",Aqua Security,Aqua Security Blog,Vulnerability Management,Article,What Do ARTEX Attacks Reveal About the Need for Runtime Security?,https://www.aquasec.com/blog/artex-runtime-security-ai-attacks/,"Vulnerability scanning, identity controls and threat detection remain essential to reducing exposure","Why are traditional security approaches insufficient against ARTEX?
 
 Vulnerability scanning, identity controls and threat detection remain essential to reducing exposure. However, organizations are already struggling to keep pace with the volume of vulnerabilities that need to be addressed.

@@ -1,4 +1,47 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+0b9cb4ef2d29,0b9cb4ef2d29,2026-12-04 16:00 UTC,General Security News,Fortinet,Fortinet Blog,AI Security,Article,AI Is Transforming the Cybersecurity Skills Gap,https://feeds.fortinet.com/~/975968114/0/fortinet/blogs~AI-Is-Transforming-the-Cybersecurity-Skills-Gap,"Organizations now need cybersecurity professionals who understand not only how to defend against threats, but also how to securely use, manage, and govern AI","Artificial intelligence is transforming how organizations defend themselves, and this includes what they need from their IT and security teams, as well as all employees.
+
+Across industries, organizations are rapidly adopting AI-powered cybersecurity solutions. In fact, 91% of respondents to the Fortinet 2026 Cybersecurity Skills Gap Report say their organizations are using or experimenting with AI-powered cybersecurity solutions. And 84% say AI-enhanced security tools are helping their IT and security teams become more effective and efficient.
+
+But AI isn't eliminating the cybersecurity skills gap. It's transforming it.
+
+As organizations introduce AI into their security operations, they're gaining new capabilities while also creating demand for new expertise. The result is a workforce challenge that is becoming more complex. Organizations now need cybersecurity professionals who understand not only how to defend against threats, but also how to securely use, manage, and govern AI.
+
+AI Is Both Reducing and Expanding the Skills Gap
+
+AI helps cybersecurity teams work more efficiently by automating repetitive tasks and accelerating processes that once required significant manual effort. Security professionals can spend less time on routine activities and more time on higher-value work such as threat hunting, strategic defense planning, and incident response. This enables organizations to make better use of their cybersecurity talent and improve their cyber defense.
+
+At the same time, AI is creating new demands for specialized skills. The more organizations adopt AI, the more they need professionals who understand how these technologies work, how to secure them, and how to manage the risks they introduce.
+
+The skills gap report found that 60% of organizations struggle to find cybersecurity candidates with specific AI experience. That's up from 57% from last year. And the challenge isn't limited to finding people who know how to use AI tools. Organizations are also anticipating new responsibilities around AI oversight and governance.
+
+An Important Shift
+
+Savvy organizations are now planning for a workforce that looks different from the one they needed a few years ago. According to the report, 63% of respondents expect a greater need for AI oversight and governance roles on their cybersecurity teams over the next three years. Another 49% believe they may need to create new AI-driven roles, while 57% expect to reskill or upskill existing employees to work with AI tools.
+
+This points to an important shift. The cybersecurity workforce of the future won't simply need more people. It will need people with cyber-defense expertise and a broad combination of skills, including AI knowledge, security automation, data governance, and the ability to evaluate and manage emerging technologies.
+
+The skills gap report also shows that organizations are identifying specific AI-related skills they need, including AI model development (55%), AI tool oversight (54%), and security automation (52%). For organizations already struggling to recruit experienced cybersecurity professionals, this creates another layer of complexity.
+
+Workforce Readiness Can't Rely on Hiring Alone
+
+The demand for AI skills comes at a time when cybersecurity talent is already difficult to find. More than half of respondents (56%) say their organizations struggle to recruit and hire cybersecurity talent, while 52% say they struggle to retain the talent they already have. But organizations don't need to wait for the perfect candidate with every desired skill. They can build those capabilities within their current team members via continuous learning, cross-training, upskilling, and professional development.
+
+This work-with-what- you-have approach can also help employees adapt as their roles evolve. A security professional who understands an organization's environment and threat landscape may be able to quickly take on new AI-related responsibilities with the right training and opportunities to develop new skills.
+
+Building Your Workforce for the AI Era
+
+Preparing for AI isn't simply a technology initiative, it's a workforce strategy. Your organization should assess the skills you have today, identify the capabilities you will need as AI adoption expands, and create pathways for your employees to develop those skills. That may include AI-focused cybersecurity training, professional certifications, cross-training, and opportunities to move into emerging areas of responsibility.
+
+AI is changing the work cybersecurity professionals do. The organizations best positioned to take advantage of that change will be those that invest not only in the technology, but in the people who know how to secure, manage, and govern it.
+
+As cybersecurity roles evolve, so does the need for ways to build and validate those skills. For many organizations, professional development and certification are becoming an increasingly important part of workforce readiness.
+
+The Fortinet Training Institute offers training and certification pathways designed to help cybersecurity professionals acquire the skills needed to keep pace with the ever-evolving threat landscape and the growing role of AI in cybersecurity.
+
+Download the Fortinet 2026 Cybersecurity Skills Gap Report to explore the trends reshaping the cybersecurity workforce.
+
+Need more guidance on building cybersecurity skills? Explore Fortinet Training Institute programs and certification pathways to learn how Fortinet is helping organizations close the cyber skills gap through accessible training, upskilling, reskilling, and workforce development."
 46a1ad7983a2,46a1ad7983a2,2026-12-04 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Compliance Management; Vulnerability Management,Article,"Sovereignty You Control, at the Level You Need",https://feeds.fortinet.com/~/975958745/0/fortinet/blogs~Sovereignty-You-Control-at-the-Level-You-Need,"Since September 11, 2026, the Cyber Resilience Act has required manufacturers to report actively exploited vulnerabilities and severe security incidents involving products with...","For years, security sovereignty meant choosing an appropriate data center region. Today, that’s no longer enough. Organizations must also consider who can access their security systems, how those systems are operated, and what happens if a provider’s cloud, updates, or support become unavailable. AI raises another question: Could prompts and proprietary data end up somewhere the organization never intended?
 
 Sovereignty is a spectrum, and every organization sits at a different point along it. A retailer may require data residency, while a ministry or agency may need a system that operates with no external connection. The right approach is to give organizations control over sovereignty at the level they need.
@@ -410,41 +453,6 @@ Monitor for unauthorized changes. Review authentication and configuration activi
 Fortinet Protections
 
 In a flat network, an attacker who gains access to a refrigeration controller can modify setpoints and defrost schedules across the cabinets it manages. With a segmented architecture, a FortiGate Next-Generation Ffirewall (NGFW) can restrict access to the controller, limit lateral movement, and provide visibility into unauthorized changes by inspecting traffic. FortiGate also supports advanced threat protection, virtual patching, and secure remote access. See the Fortinet network microsegmentation solution brief."
-aaf123dbc47b,aaf123dbc47b,2026-11-24 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Vulnerability Management; Identity Security Posture Management; Data Security Posture Management,Article,"Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",https://feeds.fortinet.com/~/973907930/0/fortinet/blogs~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers,"Attackers Can Target the Real Checkout, Too FortiGuard Labs also found underground listings offering access to existing online stores","A Missed Delivery May Lead to a Fake Payment Page
-
-FortiGuard Labs identified lookalike domains impersonating major carriers, including USPS, UPS, FedEx, and DHL. Fake delivery notices can direct shoppers to pages requesting a small redelivery fee or updated shipping information, enabling operators to collect payments or personal data.
-
-Researchers also documented a fraudulent storefront that copied Walmart’s logo, colors, and product listings to advertise Black Friday deals. A shopper who clicks a link from an ad, search result, or promotional email may encounter familiar branding all the way to checkout. Underground listings for bulk email, caller ID and SMS spoofing, and paid social media engagement show how operators could distribute those links and make fraudulent promotions appear more credible.
-
-Underground Markets Put Stolen Retail Sessions Within Reach
-
-From August through October 2026, FortiGuard Labs collected about 1.72 million infostealer log entries tied to seven major e-commerce platforms. Approximately 1.49 million were associated with Amazon, followed by eBay and AliExpress. The entries came from data that infostealer malware stole from users’ devices.
-
-These logs often contain saved passwords, autofill data, and browser cookies. A valid stolen session cookie can let an attacker access a shopping session that’s already authenticated. Researchers observed a marketplace where buyers could filter listings by website and by whether logs contained cookies, making it easier to find data linked to a specific retailer. Other listings advertised automated tools to check stolen payment cards and services claiming to obtain fraudulent refunds from major retailers.
-
-The report also highlights interest in using AI to make familiar scams more convincing. In one case, a forum user sought a model that could write fluent Romanian and understand local financial practices. This level of localization could make a fraudulent payment request or delivery notice sound more like something a shopper would expect to receive.
-
-Attackers Can Target the Real Checkout, Too
-
-FortiGuard Labs also found underground listings offering access to existing online stores. One seller advertised access to more than 1,000 OpenCart storefronts, claiming buyers could inject JavaScript into them. If the access were genuine, a buyer could use it to install payment-skimming code on legitimate storefronts.
-
-The report also documents confirmed exploitation of vulnerabilities in widely used e-commerce and web platforms. For retailers, this underscores the importance of patching exposed storefronts and monitoring checkout code for changes, especially before transaction volumes increase.
-
-What Retailers Can Do Before Peak Shopping Days
-
-Track retailer and carrier impersonation. Monitor lookalike domains and fraudulent ads, submit confirmed abuse for takedown, and add verified malicious domains to DNS, email, and web filtering controls where appropriate.
-
-Watch for account and payment abuse. Monitor for bursts of failed logins, unusual activity in existing sessions, and clusters of small payment attempts that may indicate card testing. Ensure response teams can quickly revoke compromised sessions.
-
-Protect storefronts and checkout. Prioritize fixes for vulnerabilities under active exploitation, restrict internet-facing administrative access, and alert on unexpected changes to checkout scripts.
-
-Provide customers with a way to verify messages. Retailers should remind shoppers that they can confirm an order or track a package through the retailer’s app, their order history, or the delivery carrier’s official website.
-
-Protect Shoppers from the First Sale Through the Last Return
-
-Holiday fraud can start with a fake promotion and continue through delivery and returns. Ahead of peak shopping days, retailers should verify that their account and checkout protections are working, watch for lookalike sites and fake ads, and monitor dark web marketplaces for stolen customer credentials or offers to access their storefronts. Too often, a shopper reporting a suspicious shipping text to customer support is the first to alert a retailer that someone is impersonating its brand. Customer support, fraud, and security teams must know how to share these reports so they can investigate quickly and take measures while the scam is still active.
-
-Download the FortiGuard Labs Holiday Season Cyber Threats Report 2026 for the full breakdown of malicious domains, examples from underground marketplaces, and the e-commerce vulnerabilities security teams can review before peak shopping days."
 bb99afc1453e,aaf123dbc47b,2026-11-24 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Vulnerability Management; Identity Security Posture Management; Data Security Posture Management,Article,"Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers,"Attackers Can Target the Real Checkout, Too FortiGuard Labs also found underground listings offering access to existing online stores","A Missed Delivery May Lead to a Fake Payment Page
 
 FortiGuard Labs identified lookalike domains impersonating major carriers, including USPS, UPS, FedEx, and DHL. Fake delivery notices can direct shoppers to pages requesting a small redelivery fee or updated shipping information, enabling operators to collect payments or personal data.

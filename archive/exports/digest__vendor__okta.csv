@@ -1,4 +1,41 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+e2f32f88a357,e2f32f88a357,2026-12-04 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Network Security,Article,Linux Kernel Netfilter Flaw CVE-2026-139281,https://sec.okta.com/articles/2026/12/linux-kernel-netfilter-flaw-cve-2026-139281/,"On December 3, 2026, a researcher disclosed a critical 21-year-old vulnerability in the Linux kernel’s Netfilter connection tracking subsystem that allows remote attackers to...","What happened?
+
+On December 3, 2026, a researcher disclosed a critical 21-year-old vulnerability in the Linux kernel’s Netfilter connection tracking subsystem that allows remote attackers to bypass stateful IPv6 firewall rules. The flaw, tracked as CVE-2026-139281, stems from an integer overflow during the reassembly of fragmented IPv6 packets with long extension header chains. Because the kernel truncates the header offset calculation to an 8-bit variable, the position wraps around and overwrites a preceding byte, causing the system to record the traffic under a different destination port than the one delivered to local services.
+
+Okta’s response
+
+Our security team has reviewed the security advisory and confirmed that our platform is not affected. Further, Okta Access Gateway (OAG) does not support IPv6 and is not affected by CVE-2026-139281 in any supported configuration.
+
+Action for Okta Access Gateway (OAG) Customers
+
+Customers who have modified the appliance via the privileged shell to enable IPv6 should run the following self-check and remediate if necessary.
+
+1. Check if IPv6 is enabled
+
+sudo sysctl net.ipv6.conf.all.disable_ipv6
+
+If the output is 1, IPv6 is disabled. You are not affected and no further action is needed.
+
+If the output is 0, IPv6 is enabled. Follow the remediation steps below to disable it.
+
+2. Disable IPv6
+
+Run the following commands to disable IPv6 immediately and update your network interface configurations:
+
+sudo sysctl -w net.ipv6.conf.all.disable_ipv6=1 sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1 sudo sed -i 's/IPV6INIT=yes/IPV6INIT=no/' /etc/sysconfig/network-scripts/ifcfg-eth*
+
+3. Persist settings across reboots
+
+Add the following lines to
+
+/etc/sysctl.d/99-disable-ipv6.conf
+
+:
+
+net.ipv6.conf.all.disable_ipv6 = 1 net.ipv6.conf.default.disable_ipv6 = 1
+
+Then reload the system configuration to apply the persistent settings:"
 614dd5c0e091,7dbf4c61b442,2026-12-03 00:00 UTC,General Security News,Okta,Okta Blog,Identity Security Posture Management,Article,Okta’s Response to the 2 December Joint Statement on Post-Quantum Cryptography,https://sec.okta.com/articles/2026/12/Oktas-response-to-the-2-December-joint-statement-on-post-quantum-cryptography/,"While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to...","Okta is aware of the joint statement issued on 2 December 2026 by the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency, and of NSA’s accompanying guidance on the transition to post-quantum cryptography. While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to accelerate the transition to post-quantum cryptography.
 
 Our Cryptography Taskforce is accelerating work already underway, building on our ongoing infrastructure hardening to speed our transition to post-quantum standards. This will ensure Okta can adapt to new advancements quickly and continue to help our customers evolve their environments to be secure."
