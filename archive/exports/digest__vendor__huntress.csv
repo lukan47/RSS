@@ -1,4 +1,99 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+baef73735edb,baef73735edb,2026-12-03 18:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Other/General,Article,Operation Broken Ledger: Scrambaiters Take on Cybercrime,https://www.huntress.com/blog/operation-broken-ledger,"Their plan was to bring scambaiters together with leading cyber companies to identify threats, trace them back to the attackers, protect people's money and bring criminals to...","In one week in Tampa, scambaiters, hackers and law enforcement saved more than $28 million, shut down 190 scammer systems and arrested five money mules, the people who move stolen money for scammers. They also logged 118 victim saves, cases where someone was stopped from completing the transaction a scammer was asking them to make.
+
+Every industry has its hackathons, where people come together to build software and solve problems. Matt Caldwell AnyDesk, Jim Browning and Scammer Payback asked what would happen if they built an anti-hackathon: a room full of people working together against the criminals who are robbing people blind right under our noses.
+
+Their plan was to bring scambaiters together with leading cyber companies to identify threats, trace them back to the attackers, protect people's money and bring criminals to justice. The community to do it already existed: an underground network of YouTubers and ethical hackers who put their time, energy and safety on the line to take a bite out of cybercrime one scammer at a time.
+
+What is scambaiting? For those wondering, here's how I explained it to my mom and my kids: scambaiters hack scammers' systems, waste scammers' time on camera, collect evidence, and keep money out of bad guys' hands. (FWIW, my mom and kids had the same reaction: ""Neat!"")
+
+Huntress helped make it happen, alongside AnyDesk and Netcraft, and we put our people and our product in the room. More than 60 scambaiters, hackers and law enforcement spent the week identifying adversary behavior, building new ways to stop attacks and helping bring criminals to justice, and the first-hand insight we gained goes into what we offer more than 300,000 businesses.
+
+Figure 1: Matt Caldwell and Jim Browning presenting on stage at Operation Broken Ledger
+
+The business of cybercrime
+
+This week, Huntress is declaring cybercrime the business of the year. Cybercrime is projected to cost the world over $10 trillion this year. To put that in perspective, the world's 10 largest companies are only bringing in around $3 trillion in revenue this year. The full numbers are here.
+
+We saw that firsthand at Operation Broken Ledger. The people in that room spend their days inside these operations, and what they described looks a lot like a company: an org chart, tiers of staff and a sales team.
+
+John Hammond, Huntress's Senior Principal Security Researcher and the host of _declassified, watched a CCTV feed from one cybercrime call center, an army of people working the phones nonstop, and it was only one of many. When an agent decides a caller isn't going to pay, he said, the call gets passed to another tier: ""There's a chain of command. There's an org chart."" His summary: ""It is an underground economy. It is an enterprise. It is a business.""
+
+Pierogi, one of the creators in the room, described the big operations he keeps looking for: a real business by day and a scam call center at night, with guards on the gate. Many have dispersed, he said, into what he calls a work-from-home ""hub and spoke"" model.
+
+Jim, the ""Godfather of Scambaiting"" on YouTube and a featured guest on the inaugural _declassified episode, investigated an operation where different teams handled different stages of the fraud like a sales team: one pushed for the first payment, and another promised to recover the money the victim had lost, which set up a second scam. From the victim's side, he put it this way: ""For them, you are a bank account number. You are not a person.""But what I saw in Tampa is the other half of that story, which is what it looks like when people fight an industry the way it operates, as a network.
+
+Figure 2: John Hammond collaborating with the Operation Broken Ledger team
+
+The room(s) where it happened
+
+Just outside of Tampa sat a secret location that we called ""The Warehouse."" The warehouse was a large open area split partitioned into two sides. One was open to cameras. The other sat behind a curtain where no filming was allowed, and many of the people there wore masks or otherwise hid their identity.Not everyone at the event is a content creator. Participants range from threat researchers to law enforcement, to software engineers, all looking to play a part in keeping money out of scammers' hands. Many volunteers had real safety concerns about being identified, because going after criminal operations carries real risk.On both sides of the curtain, workstations are set up for the contributors. If you're a scambaiter, this is where you'll be working the phones all day pretending to be an unknowing victim. When you have a hot one on the line you can kick it over to law enforcement to take action, or reps from Netcraft or AnyDesk to shut down rogue domains or software.On the public side of the curtain, presentations ran all week, and the knowledge sharing was one of the best parts of the experience. On Monday, Constable Brian Mason of the Edmonton police gave a passionate speech about how efforts like this are changing how seriously law enforcement leadership takes this crime. John made the case for everyone in the room to share more information, and proposed using AI to build a database of hacker tactics so scambaiting gets far more efficient. Bad Buffy presented on investment scam compounds, including the tools scammers use to talk to their victims.
+
+Figure 3: ""The Warehouse,"" the secret location of Operation Broken Ledger
+
+Real time
+
+On the first day, we got our first look at a live takedown. Nano and his team were white hat hacking their way into a video call that a scam center's whole office had gathered on, with about eight scammers on it. They pulled everyone up next to the stage and pointed a camera at the crowd. I was sitting at the front with my own camera, and I didn't realize the lens was aimed at me. The first thing the scammers saw was Brian's police badge. When he pulled it away, they saw my face, then the rest of the room waving. We heard some talking, and you could see the confusion on their faces. One by one, the screens went black as they hung up. Eventually, the infrastructure behind the operation was shut down.
+
+For Brian and other members of law enforcement, the work started in earnest on Monday and ran all week. There was an unmistakable drama that filled the air as we watched people sprint between sections of the warehouse to pass along information or jump on a call, coaching victims not to make an ATM withdrawal. It was rarely simple. Victims often didn't believe the scambaiter warning them wasn't a scammer too, which is understandable when you're confused and under pressure. Brian and the other officers got on the line to lend authority.
+
+One of those saves played out as a chase. A woman who was being scammed drove to three or four Bitcoin ATMs, one after another, to send money. Because Brian was in the room and the room had a strong connection at the company running the machines, each one on her route was shut down before she reached it. Law enforcement was waiting at the last stop, and she lost nothing. Matt recapped it for the room the next day, and Brian got a round of applause.
+
+Later that week, the whole room gathered around the big stage to watch a live feed from a rental property a few miles from the warehouse. Trilogy Media, which stages in-person stings with law enforcement, had set one up there. Ashton, dressed as an elderly man, waited for the money mules who had been sent to collect $25,000 in cash. About 30 or 40 of us watched the first one walk in. Art confronted each of them as they arrived. Sirens got louder until deputies from the local sheriff's office entered the scene and took over.
+
+Criminals recruit money mules to pick up and move the money so the people running the scheme stay out of sight, often through job ads or social media posts that promise a cut. Some know exactly what they are part of, and some do not.
+
+Figure 4: In-person takedown of a suspected cybercriminal
+
+Why we joined in
+
+Huntress went to Tampa to learn from the people who do this for a living, and to see how our own tools held up against what they see. Scammers often take over their victims' computers with remote access software. And as we've written about many times, the abuse of this software is the biggest security issue facing businesses today.Night, a hacker who works with Scammer Payback, said criminals use the real product because it blends in with normal workflows and makes them look like legit tech support. He described a sub-industry forming inside the scam industry, one that cracks these products and sells them. Matt's version: ""Ultimately it's the same tooling. It's just a different script that they're reading.""
+
+AnyDesk makes remote access software, the kind that lets someone see and control your computer from anywhere. IT teams use it every day to help employees, which is exactly why scammers like it. In IT, this kind of software is called an RMM, short for remote monitoring and management.
+
+Our CTO, Chris Bisnett, spent long stretches talking with Matt, who knows these tools inside and out, about how scammers use them. On the ground, we tested whether RMM Guard, our tool for finding and blocking unwanted remote access software, could find the tools the scammers were actually using. At first it didn't, because many of the scammers run cracked software far older than the newer tools that more sophisticated criminals use to try to hack into the businesses we protect and tuned the product on.
+
+Figure 5: Huntress partnership with Operation Broken Ledger
+
+Chris went to work on a fix on his laptop at the event, and what we learned is now strengthening the detection and prevention products we offer. Chris is a hosting a livestream about the launch of our newest product which features RMM Guard, on December 10.
+
+What we care about at Huntress is making people and products more secure. That is why we build from how attackers actually behave, and why we went to Tampa to watch them up close. The only way to keep up in a world that changes this fast is to innovate at the pace of the adversary.
+
+Figure 6: A marketer's attempt to explain how RMM Guard works
+
+Being a partner in the fight
+
+This was Huntress's first year at the event, and the people who built it were specific about what a company adds that individuals can't.
+
+John, who was part of these events before Huntress joined, started with the practical side: ""Oftentimes that's resources, that's some money to help support all the equipment, all the gear, all the people being able to be fed here for the days, the weeks that we're here.""
+
+Ashton of Trilogy Media said the event could not have come this far ""without collaboration from other creators, collaboration from companies like Huntress that care about this kind of stuff.""
+
+Dolphin described what companies change: ""we can bring law enforcement in and we can bring companies in who can actually shut this down systemically, that makes the world of difference.""
+
+Matt described the exchange: ""We're fully aligned. You guys are focused on the corporate company side and we're focused on protecting people that can't protect themselves. So the tooling is the same, the knowledge is the same, and having the ability to come in and share that knowledge with us, it's incredibly invaluable.""
+
+We call this approach Defend Forward. Most security waits for the attack to arrive. Defending forward means going to where the criminals operate, sharing what you find, and handing it to the people who can finish the job. John described that last step: ""We're able to share evidence with them. And then we know that they are the people that can go make the arrest, that can actually take this to the finish line."" Jim described the whole idea: ""Scammers never work singularly... To beat a network of scammers, you need a network here and that's exactly what we're doing.""
+
+Figure 7: The team behind Operation Broken Ledger
+
+Why this collaboration matters
+
+Of all the eye-opening moments that week, Erin West's presentation landed hardest for me. Erin spent 26 years as a prosecutor and founded Operation Shamrock. She traveled to Nigeria, Cambodia, Myanmar, and Thailand to see firsthand how scam compounds operate. Many of the pig butchering scams that make headlines are run by workers from poor countries who were lured with job offers and then told they couldn't leave. She played video, with sound, of a man being tortured for trying to escape. Some of the voices on the other end of a scam call belong to people who are being held there.
+
+Nobody in that room blamed a victim. Dolphin, a psychology student who works in victim advocacy, said it directly: ""Anybody can be a victim just because you are knowledgeable, just because you work in IT, no matter what you do, you are still at risk to be a victim."" You guys may remember when back in February we shared a story about Muhammad ""Red Bull"" Muzahir, a survivor of one of these scam compounds who came to talk to the Huntress audience about his experience.
+
+Figure 8: Erin West, founder of Operation Shamrock, presenting on stage at Operation Broken Ledger
+
+What it should look like
+
+This is our business, and it is also what we care about. The room was full of defenders from different countries and walks of life, all there for one reason: to keep people safe from cybercrime.
+
+Erin described the event this way: ""This is like a lab. This is a meeting of the doers... We're not going to talk about it. We're actually going to do it and we're going to do it in front of you."" By the end of the week, the big screen read more than $28 million saved.
+
+More than $28 million is a small number next to a $10 trillion industry. But cybercrime can look like an ocean no one can boil, and a business that depends on never being stopped runs dry if enough people keep turning up the heat. Until then, we're going to keep exposing the adversary and inspiring people to defend forward.
+
+If you're interested in reading more about the business of cybercrime, check out our feature on the 2026 Business of the Year: Organized Cybercrime. Or if you're interested in learning more about the tools used in the scammer takedowns above, see how the Huntress platform stops cybercriminals."
 fa08ece0de6f,fa08ece0de6f,2026-12-02 14:00 UTC,General Security News,Huntress,Huntress Blog,Identity Security Posture Management,Article,AD RMS Part 3: The Forgery Crosses the Trust,https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust,"The weaker shape: publishing trust The first experiment looks like the attack but is not quite, and it is the only one that uses a Trusted Publishing Domain","Where Part 2 left off
 
 Part 2 of our AD RMS series ended with one deployment owned completely. A member of the AD RMS Service Group, a small and highly privileged group, exported the private key behind the deployment's Server Licensor Certificate (SLC) over the web-services interface, with no interactive logon to the server. That private key signs everything the deployment issues. With a copy of it I decrypted protected documents offline and forged a Rights Account Certificate (RAC) for any user the deployment would ever certify. On the deployment that issued the key, you could read any protected document as anyone.

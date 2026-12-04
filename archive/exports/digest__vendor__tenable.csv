@@ -1,4 +1,121 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+e77960e67fc3,e77960e67fc3,2026-12-03 18:27 UTC,General Security News,Tenable,Tenable Blog,Vulnerability Management,Article,Assess your post-quantum readiness with Tenable One,https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one,"Step 1: Inventory services across your IT environment Tenable's PQC support, available within Tenable One Vulnerability Management and Tenable Security Center, uses remote scans...","To migrate your systems to quantum-resistant cryptography, you first need to know where your quantum-vulnerable systems and data live. This blog walks you through how to use Tenable One to inventory your cryptography footprint across your IT and cloud environments, see which system services already offer post-quantum protection, prioritize what to fix first, and continuously track towards comprehensive post-quantum security.
+
+Key takeaways
+
+Recent announcements have brought renewed attention to PQC-readiness. While there has not been any verified breaking of current cryptographic standards, advances in AI and quantum computing capabilities reinforce the need for quantum-resistant cryptography .
+
+Tenable One brings cryptography visibility into the same exposure management workflow you already use for vulnerabilities, misconfigurations, and identity risk, so our platform treats quantum readiness as one more metric rather than as a separate audit project.
+
+Scans of your cryptography assets tell you what your system services offer. That is the right starting point for quantum readiness.
+
+Cryptographic agility matters as much as the algorithms themselves. Know where each algorithm runs so you can change it quickly when guidance changes.
+
+Count on Tenable for help with your PQC transition
+
+Recent advisories, alerts, and reports have created fear that modern cryptographic standards might be close to being broken via AI-boosted attacks and have driven renewed attention to the push to move to post-quantum cryptographic (PQC) algorithms. Just this week, the National Security Agency issued a statement urging organizations “to immediately accelerate the transition to post-quantum cryptography” and published an advisory titled “Immediate Actions to Push Toward Post-Quantum” listing concrete steps for transitioning to PQC.
+
+Also this week, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) released its own statement about this issue, titled “Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities.” CISA made a point of stating that the danger isn’t imminent, saying in its statement: “Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.”
+
+This is a push that has been going on for over two years, as the U.S. government has been warning that at some point in the future, quantum computers currently in development will be able to break today’s cryptographic algorithms.
+
+Having long recognized this threat, Tenable has put a core focus on ensuring that customers have visibility into their cryptographic inventory and an understanding of their overall risk posture. Those two elements are key components to a well managed, large-scale migration of cryptographic algorithms, and a lack of a comprehensive inventory is often one of the biggest barriers to success.
+
+Here’s how you can leverage Tenable products to take the key steps towards establishing a comprehensive cryptographic inventory and gain visibility on your current PQC-posture.
+
+Step 1: Inventory services across your IT environment
+
+Tenable's PQC support, available within Tenable One Vulnerability Management and Tenable Security Center, uses remote scans to inventory the TLS and SSH cryptography your system services offer. Three plugins do most of the work:
+
+Plugin
+
+What it tells you
+
+277653 Remote Services Using Post-Quantum Ciphers
+
+Services that offer at least one post-quantum cipher, and which ciphers they offer, by port and protocol
+
+277650 Remote Services Not Using Post-Quantum Ciphers
+
+Services that offer no post-quantum ciphers. These are the ones exposed to harvest-now, decrypt-later collection by attackers.
+
+277652 Target Cipher Inventory
+
+A JSON inventory of the ciphers and algorithms found on each target, by service
+
+The two reporting plugins are informational and run by default in your existing scans, so you get a first read on readiness without changing your scan program. The full inventory plugin produces much more output, so it is off by default. You can turn it on with an Advanced Scan preference, or by running the Cryptographic Inventory scan template to produce the inventory on its own schedule without adding to your everyday scan results.
+
+Two practical notes:
+
+Because the inventory output is large, many teams run the Cryptographic Inventory template as a separate, targeted scan rather than in every routine scan.
+
+The inventory is stored as JSON in the plugin output. You can export it with the Tenable API and feed it into your own migration-planning spreadsheets or GRC tooling.
+
+You can leverage the Post-Quantum Cipher Analysis dashboard to gain a better understanding of your current posture.
+
+Step 2: Extend visibility to your cloud
+
+Most of the exposed endpoints that matter for harvest-now, decrypt-later risk live in cloud environments. Tenable One Cloud Exposure adds four properties to the network endpoint profile for HTTPS-supported endpoints: SSL/TLS versions, SSL/TLS cipher suites, SSL/TLS PQC support, and SSL/TLS key exchange groups. The profile also lists every cipher a server supports, not only the one in active use.
+
+That lets you answer a simple question in one query: Which of my cloud endpoints are not post-quantum ready? In Tenable One Cloud Exposure, open the Network Endpoint page or Explorer and filter or query for non-ready PQC resources. The same view surfaces outdated TLS versions and weak cipher suites, which are worth fixing regardless of the quantum timeline.
+
+Step 3: See your cryptographic risk posture in one place and prioritize
+
+If you manage your environment with Tenable One Vulnerability Management or Tenable Security Center, the data is available through the Post-Quantum Cipher Analysis dashboard and report and the Security Center dashboard.
+
+Widgets summarize:
+
+Services using PQC and services not using PQC, by port and protocol
+
+Cipher inventory per asset, with drill-down into the JSON inventory
+
+TLS and SSH weaknesses detected by existing plugins
+
+Certificate expiry and configuration concerns, such as expired or self-signed certificates
+
+Not every server needs to be upgraded right away to PQC. Use the Asset Criticality Rating (ACR) to put the systems that matter most to your business at the top of the list, and combine that with the data you know is most sensitive and longest-lived. Those are the systems most worth protecting against “harvest-now, decrypt-later” attacks, in which attackers collect data protected with today’s cryptography in order to decrypt it once quantum computers become available.
+
+Step 4: Check the things that make you agile
+
+Readiness is not only about which cryptographic algorithms are in use. It is also about how quickly you could change them. A few more Tenable checks help here, as described in our recently published FAQ blog about Anthropic's lattice cryptography papers:
+
+Can a service negotiate more than one option? Plugin 277654 (TLS Supported Groups) shows the key exchange groups a server supports. A service that offers a hybrid group alongside classical ones is set up for change. A service locked to one option, which is common on appliances and embedded devices, is a warning sign.
+
+Can your cryptographic libraries take an update? Plugin 168007 reports each OpenSSL installation on Linux hosts with its version and whether it is OS-managed or bundled inside an application.
+
+Where will change be hard? Plugins 121007 and 121008 find known hard-coded private keys, which often point to firmware you can't reconfigure.
+
+Step 5: Find cryptographic security tools in Tenable’s CyberAgents Exchange
+
+Tenable’s CyberAgents Exchange is an open-source, vendor-neutral community directory of AI agents, skills, MCP servers and playbooks for security teams, and it already has post-quantum content. One example is the Tenable Cloud Exposure PQC Posture Portal, a self-hosted, MIT-licensed web dashboard that reads Tenable One Cloud Exposure's SSL/TLS PQC data through the Tenable Hexa AI MCP server. It rates each exposed cloud resource as Enforced, Ready, Review or Not Quantum-safe, shows a readiness ratio across your cloud estate, offers a per-endpoint view of the key exchange groups offered, and tracks the Executive Order 14412 migration deadlines.
+
+Exchange listings are contributed by the community and receive a baseline review, not a full security audit, so evaluate them as you would any third-party code before running them in your environment. You can also browse the Exchange for other post-quantum and TLS-related skills and playbooks that you can adapt.
+
+In addition, through our Tenable OPEN program, we have partnerships with a variety of providers that specialize on issues such as issuance and management of digital certificates, including Digicert and KeyFactor. This partnership strategy seeks to offer our customers options to choose the technology that best suits their environments and their needs for cryptographic security.
+
+Step 6: Keep verifying
+
+A system that is quantum-ready today can drift next week when a configuration push reverts it to RSA-only cryptography. Schedule your cryptographic inventory scans on a regular cadence, and watch the trend lines on the dashboard. Then treat improvement as a metric: How many services moved from ""not using PQC"" to ""using PQC"" this quarter, and how fast did your numbers move the last time guidance changed?
+
+What to keep in mind
+
+An inventory is not a risk assessment . The plugins report which post-quantum ciphers a service offers. They don't determine whether the service is hardened against a post-quantum attack or whether a non-PQC service is actually exposed in your context.
+
+Tenable One’s coverage today is for TLS and SSH. These are the most common protocols for data in transit. Other protocols and data at rest are not yet part of Tenable One's inventory capabilities..
+
+Tenable provides data, not your migration plan. Use the inventory with your regulatory requirements, data sensitivity, and vendor roadmaps to decide what moves and when.
+
+Learn more
+
+Why a cryptographic inventory is key for addressing the quantum computing threat
+
+Anthropic's lattice cryptography papers: Frequently asked questions
+
+Tenable Post-Quantum Cryptography Inventory Support (Tenable Connect)
+
+New release: Detect non-compliant post-quantum cryptography cloud resources (Tenable Connect)
+
+Tenable Cloud Exposure PQC Posture Portal (CyberAgents Exchange)"
 c164d05f679d,c164d05f679d,2026-12-03 09:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management,Article,A costly disconnect between marketed vulnerability disclosures and practical reality,https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality,The disclosures typically follow a pattern of explaining the criticality of the vulnerability (such as an unauthenticated remote code execution (RCE) vulnerability) that...,"AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation decisions.
 
 Key takeaways
@@ -9183,7 +9300,7 @@ P1-Critical: < 2 hr P2-High: < 4 hr P3-Medium: < 12 hr P4-Informational: < 24 hr
 Support Contacts
 
 Support contacts must be reasonably proficient in the use of information technology, the software they have purchased from Tenable, and familiar with the customer resources that are monitored by means of the software. Support contacts must speak English and conduct support requests in English. Support contacts must provide information reasonably requested by Tenable for the purpose of reproducing any Error or otherwise resolving a support request."
-4b1b04fbd62d,a3d815e35bcf,2026-11-17 16:45 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management,Article,Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938),https://www.tenable.com/blog/oracle-november-2026-critical-security-patch-update-addresses-640-cves-cve-2026-114938,"8% of all patches Background On November 17, Oracle released its Critical Security Patch Update (CSPU) for November 2026","Oracle addresses 640 CVEs in its November 2026 Critical Security Patch Update with 655 patches, including 62 critical updates.
+4b1b04fbd62d,a3d815e35bcf,2026-11-17 16:45 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management,Article,Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938),https://www.tenable.com/blog/oracle-november-2026-critical-security-patch-update-addresses-640-cves-cve-2026-114938,"8% of all patches Background On November 17, Oracle released its Critical Security Patch Update (CSPU) for November 2026","Oracle addresses 640 CVEs in its November 2026 Critical Security Patch Update with 655 patches, including 62 critical updates.
 
 Key Takeaways
 

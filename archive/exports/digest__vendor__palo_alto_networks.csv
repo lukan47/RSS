@@ -1,4 +1,205 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+c8baf32c091a,c8baf32c091a,2026-12-03 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Email and Collaboration Security; Threat Intelligence; AI Security; Identity Security Posture Management,Article,The Risk of Consumer-to-Corporate Re-Sent Emails,https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/,"In this specific attack chain, the combination of trusted relaying infrastructure and hidden non-malicious text can allow the payload to defeat both transport-level and content-...","Executive Summary
+
+Phishing campaigns are actively entering corporate environments through an unmonitored, employee-configured email routing mechanism. When employees set up automated redirecting or re-sending rules on their personal email accounts to automatically redirect personal messages into their work inboxes, they inadvertently create an unvetted pathway for consumer-targeted phishing lures to bypass enterprise defenses.
+
+In an investigation across 37 organizations, we found that 380 of more than 7,000 re-sent emails contained hidden text elements associated with common phishing tactics. 90% of those phishing emails successfully bypassed corporate secure email gateways (SEGs) and reached corporate inboxes directly.
+
+Unlike standard forwarding, the underlying design of re-sending configurations makes them far riskier when handling phishing emails. Rather than repackaging the email as a new message, redirecting passes the original email straight through, leaving out any “forwarded” labels and routing victim replies directly back to the attacker.
+
+This unmonitored entry vector becomes even more critical as organizations deploy AI-driven workflows and assistants across internal communications. As AI security tools often check an email’s context and language, hidden benign text helps the payload to bypass detections. Furthermore, when external phishing lures enter via re-sent configurations, they can continue accumulating inside dormant corporate inboxes, where malicious content may be automatically ingested, indexed and acted upon without any human interaction.
+
+This exposure is the result of personal account settings rather than corporate email policies and configurations, making it a risk regardless of which email service the enterprise uses.
+
+Palo Alto Networks customers are better protected from the threats discussed above through the following products and services:
+
+Cortex Advanced Email Security
+
+Cortex Agentic Endpoint Security
+
+Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+If you think you might have been compromised or have an urgent matter, contact the Unit 42 Incident Response team.
+
+Related Unit 42 Topics
+
+Phishing, Email
+
+Background
+
+The Inbound Consumer Relay
+
+While security best practices suggest separating personal and work emails, the use of re-sending rules still persists in practice. To consolidate their inboxes, a minority of employees log in to their personal email account and set up an automated redirecting rule to send their incoming messages straight to their corporate address.
+
+People who choose the re-sending configuration are often unaware that their email provider implements this rule as a Resent-* redirect rather than a traditional forward, or of the underlying architectural differences between the two mechanisms.
+
+Automatic forwarding and re-sending (redirecting) refer to two distinct transport mechanisms that handle message headers, sender identity and authentication very differently. As a result, automatic forwarding does not present the same risks to corporate environments.
+
+From a security standpoint, we assess that re-sending rules pose a greater risk than standard automated forwarding because the message arrives without forwarding artifacts, potentially deceiving the recipient into believing it was sent directly to their work inbox while enabling direct two-way interaction with the attacker.
+
+This re-sending configuration can be applied in email settings in many products, such as Microsoft’s Outlook, where the feature is labeled “Redirect to,” as shown in Figure 1.
+
+The Mechanics of Resent-* Headers
+
+The security risks of re-sending configurations are rooted in their underlying technical design. This design centers on email headers, which carry metadata attached to every message. Headers tell mail servers and security gateways who originally sent an email and which servers relayed it. They also carry cryptographic signatures used to verify authenticity. Retaining original sender metadata across trusted mail servers lets re-sent emails evade forwarding detections and omit visual forwarding cues.
+
+When an auto-redirect rule triggers, the relaying mail server operates according to RFC 5322 and preserves the original From, To, Subject and Date headers without altering the cryptographically signed metadata. Rather than generating a brand-new forwarded message and placing the original text in the body, the server simply prepends a block of Resent-* fields to record the redirection. This leaves a clear technical indicator in the corporate mailbox, as shown in Figure 2.
+
+This supplementary block commonly includes three key fields:
+
+Resent-From: Identifies the mailbox or rule performing the redirect, such as the employee’s personal email address.
+
+Resent-To: Records the downstream destination address — the employee’s corporate mailbox.
+
+Resent-Date: Timestamps the exact moment the relay server executed the redirect.
+
+This architecture preserves the original sender’s identity while routing traffic through consumer email infrastructure. As a result, the final recipient sees the original author and reply chains still work. At the same time, those Resent-* headers provide a clear technical indicator confirming that the message was redirected and by which account.
+
+Passing the Security Gateway
+
+Under normal circumstances, a consumer-targeted phishing campaign sent to a personal email account would remain entirely outside the company’s network. The Resent-* relay bridges this separation, introducing an unmonitored inbound entry vector that standard corporate perimeter policies do not track.
+
+Figure 3 shows how phishing emails received by personal accounts are re-sent using public email infrastructure. This attack sequence preserves original authentication signals while delivering payloads directly to organizational mailboxes.
+
+While we cannot definitively state every proprietary scoring factor across third-party SEGs, our analysis shows that automated re-sending frequently bypasses these defenses. We assess this bypass succeeds because many email filters rely on reputational and authentication-based detections, including transport and authentication signals such as:
+
+Sender-IP address
+
+Authentication results
+
+Return-Path / MAIL-FROM
+
+Because re-sent traffic meets these baseline checks, malicious messages sent via this routing configuration were able to evade corporate filters.
+
+While re-sent routing preserves the original From header, it replaces the original sender’s delivery infrastructure with the trusted infrastructure of a major public email provider. This may be interpreted by the gateway as a positive reputation signal, thereby allowing malicious emails to more easily pass through. In addition, indirect transmission routes can complicate attribution and sender-history reputation analysis, further helping malicious messages to evade perimeter controls.
+
+The authentication configuration of the original sender is also a major factor in passing the security gateway. During the re-sending process, the email (phishing or benign) preserves standard email authentication protocols designed to verify sender identity, including:
+
+DomainKeys Identified Mail (DKIM)
+
+Sender Policy Framework (SPF)
+
+When an attacker sends a phishing email from a domain configured with a valid DKIM signature, re-sent routing preserves that legitimacy across the relay.
+
+Because redirecting leaves the message body, From header and DKIM signature untouched, the cryptographic signature still matches the sender’s domain when it reaches the corporate gateway. Meanwhile, SPF passes because the re-sending mail provider updates the technical return path using the Sender Rewriting Scheme (SRS) so the message is authorized to travel from its servers.
+
+With DKIM still valid and aligned with the From domain, Domain-based Message Authentication, Reporting and Conformance (DMARC) succeeds. As a result, the phishing email clears standard authentication checks and can land directly in the corporate inbox.
+
+Telemetry Analysis: Measuring Re-Sent Relay Exposure
+
+To investigate the role of re-sent email routing in the corporate environment, we studied a large data sample of Palo Alto Networks telemetry and identified 37 organizations, in which less than 6.5% of mailboxes (270) actively used the automated re-sent configuration. Our data spanned diverse industries and global regions and contained more than 7,000 re-sent messages.
+
+We filtered our dataset even further to examine re-sent emails that contained hidden text elements related to popular phishing tactics. 380 of the 7,000 emails were identified to have phishing elements, and 90% of these emails successfully passed through SEGs on corporate environments.
+
+Nearly 15% of the mailboxes that received re-sent messages (40 mailboxes) were dormant, including accounts disabled for over five years.
+
+Beyond individual user preferences, organizational and service mailboxes frequently rely on automated redirect rules to pass messages downstream without altering original sender metadata. This usage is not included in our data set, as it does not present the same risks to an organization.
+
+Compounded Risks: Hidden Text Evasion and Unmonitored Accounts
+
+Recognizing that automatically re-sent messages largely evade standard email security filters, we analyzed a broad dataset of automatically re-sent mailboxes to assess the technical threat to corporate environments. This threat escalates significantly when combined with hidden text evasion or unmonitored accounts.
+
+Hidden Text Evasion
+
+In our investigation, the phishing emails delivered to organizational mailboxes consistently relied on hidden text salting. This defense evasion technique programmatically injects invisible HTML elements into the email body, to confuse automated detectors.
+
+While hidden text salting is a recognized evasion tactic, its integration into automated personal Resent-* relay chains creates a compound risk. AI security tools often evaluate an email’s conversational context and natural language scoring. In this specific attack chain, the combination of trusted relaying infrastructure and hidden non-malicious text can allow the payload to defeat both transport-level and content-level detections.
+
+In one case, we observed a phishing email sent to a personal address that was re-sent to a corporate environment. Although this phishing campaign did not specifically target enterprises, the re-sent configuration opened the door to the organization.
+
+The email presents a Netflix-branded image hyperlinked in its entirety, directing victims to a credential-harvesting page upon any click. We found no evidence of compromise of the Netflix brand or infrastructure. Figure 4 shows the Netflix-themed phishing lure observed in an affected corporate mailbox.
+
+Security scanners do not necessarily extract and inspect rendered visual images whose content might trigger an alert. Instead, they check the raw text. As shown in the HTML Document Object Model (DOM) structure below, the attacker wrapped benign, correspondence text in a <span style=""visibility: collapse;""> tag.
+
+In the analyzed phishing email that impersonated a Netflix sender, what the security scanner sees is an extensive, legitimate email thread about a topic normal for the organization. This content disguises malicious intent and deceives classifiers that analyze extracted text without accounting for visual rendering, as shown in Figure 5.
+
+Unmonitored Accounts
+
+Once re-sent emails cross the corporate perimeter, they expose an unmonitored attack surface — even when target mailboxes are inactive. We observed this risk in our investigation.
+
+In a specific tenant, four of the eight corporate accounts with Resent-* header configurations were dormant, one for over five years. An inactive mailbox presents an immediate gap in operational visibility. It also creates a significant potential downstream risk if secondary corporate systems or automated tools process inbound messages that are delivered to those unmonitored inboxes.
+
+Despite being retired from a business standpoint, these legacy mailboxes remained fully capable of receiving re-sent emails from external consumer accounts due to forgotten routing rules or unrestricted inbound mail policies.
+
+In the past, an inactive mailbox was considered a negligible threat because no human interaction was possible. However, in the modern enterprise, the rise of AI assistants, automated workflows and mailbox-integrated productivity tools pose a number of risks:
+
+Automated ingestion: Automated AI configurations may not always be updated to exclude disabled accounts from ingestion. Even if a human never logs in to read the message, internal corporate data pipelines frequently index, compile and summarize these dormant mailboxes.
+
+Poisoning downstream systems: If a phishing lure is delivered to an unmonitored mailbox, downstream business automation or AI agents may parse the malicious content, inject it into internal corporate knowledge bases or trigger automated internal business processes.
+
+Lack of oversight: Because security teams assume that these accounts are out of service, they may lack active human monitoring. This oversight could allow malicious data to circulate inside the corporate network completely unhindered.
+
+Mitigation Strategies: Securing the Re-Sent Email Bridge
+
+To secure re-sent email routing, and mitigate the risks of unmonitored inbound relays and of malicious emails with hidden elements, security operations must enforce tighter controls over mail routing and identity lifecycles:
+
+Identify re-sent traffic: Inspect Resent-From, Resent-Sender, Resent-To, Resent-Date, the SMTP envelope sender, authentication results, and the complete Received chain. Do not treat Resent-* headers as malicious by themselves, as legitimate business workflows also rely on automated redirection.
+
+Cortex Advanced Email Security detects re-sent emails from first-seen senders, as Figure 6 shows.
+
+Detect personal-to-corporate paths: Flag cases in which a consumer-domain resender delivers messages to a corporate recipient, particularly when the pattern is persistent or high-volume.
+
+Close dormant delivery paths: Delete inactive email accounts. Alternatively, block external delivery to retired mailboxes unless a documented business requirement exists. Include all of the following in the offboarding process:
+
+Mail routing
+
+Aliases
+
+Delegates
+
+Downstream integrations
+
+For retained inactive accounts, configure email security telemetry to alert on inbound mail delivery or automated access, and strictly govern automated AI ingestion pipelines to exclude disabled mailboxes.
+
+Review the actual source of resending: Corporate mailbox audits cannot reveal rules configured inside personal email accounts. Use inbound telemetry to identify recurring flows, then validate them with the affected employees.
+
+Inspect for hidden elements and visual anomalies: Analyze hidden HTML elements and rendered visual content alongside natural language inspection to catch text-salting evasions. Cortex Advanced Email Security automates this defense by detecting visual anomalies, semantic discrepancies, and hidden text that signal evasion attempts, as Figure 7 shows.
+
+Conclusion
+
+While re-sent configurations represent a relatively small share of total mailbox rules, our telemetry identified hundreds of users actively relying on them, inadvertently exposing their corporate environments to consumer-targeted phishing attacks. This threat is compounded by hidden text evasion and the presence of dormant mailboxes, which present unmonitored targets for potential downstream AI and automated system ingestion.
+
+In our investigation, 90% of re-sent phishing emails containing hidden text bypassed perimeter gateways. This evasion rate is likely driven by the underlying relay mechanism, which leaves original sender headers and authentication intact while routing traffic through trusted consumer mail infrastructure.
+
+Organizations can reduce their exposure by actively monitoring personal-to-corporate mail routing rules and managing identity lifecycles to protect corporate networks from external consumer phishing risks.
+
+Proactively securing these entry vectors is essential to protecting against malicious campaigns that involve increasingly sophisticated evasion tactics.
+
+Palo Alto Networks Protection and Mitigation
+
+Palo Alto Networks customers are better protected from the threats discussed above through the following products:
+
+Cortex Advanced Email Security is designed to provide comprehensive protection against sophisticated email-borne threats, leveraging specialized detectors, AI-driven behavioral analysis, and hidden element inspection to detect complex evasions. It also offers continuous infrastructure monitoring to identify and alert on unauthorized or risky inbound mail flows, including personal-to-corporate re-sent relays.
+
+Cortex Agentic Endpoint Security is designed to help discover every AI artifact and AI agent's activity across the agentic endpoint, assess its risk, enforce prevention and runtime control, and remediate violations.
+
+Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+If you think you may have been compromised or have an urgent matter, get in touch with the Unit 42 Incident Response team or call:
+
+North America: Toll Free: +1 (866) 486-4842 (866.4.UNIT42)
+
+UK: +44.20.3743.3660
+
+Europe and Middle East: +31.20.299.3130
+
+Asia: +65.6983.8730
+
+Japan: +81.50.1790.0200
+
+Australia: +61.2.4062.7950
+
+India: 000 800 050 45107
+
+South Korea: +82.080.467.8774
+
+Palo Alto Networks has shared these findings with our fellow Cyber Threat Alliance (CTA) members. CTA members use this intelligence to rapidly deploy protections to their customers and to systematically disrupt malicious cyber actors. Learn more about the Cyber Threat Alliance.
+
+Additional Resources
+
+Too Salty to Handle: Exposing Cases of CSS Abuse for Hidden Text Salting – Cisco Talos
+
+RFC 5322: Internet Message Format – Internet Engineering Task Force (IETF)"
 2a3c648d063c,2a3c648d063c,2026-12-02 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,AI Security,Article,Perspectives on the Cryptographic Threat Horizon,https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/,"As agentic threats, AI-accelerated cryptanalysis and quantum computing converge — with HNDL collection and adversary post-quantum malware already active — static upgrades cannot...","Introduction
 
 Anthropic’s Nov. 30, 2026 release of four theoretical papers on lattice cryptography, produced using unreleased Claude models, sparked alarm across global markets, boardrooms and security teams. The reaction stemmed from fears that AI had cracked current encryption or weakened the new standards designed to protect data from future quantum attacks.
@@ -3320,58 +3521,3 @@ The Pathless Path: Cairn AI from Penetration Testing to General Problem Solving 
 Zhipu GLM Model Platform — Zhipu AI
 
 DeepSeek AI Platform — DeepSeek"
-2e6ca6fce6a0,2e6ca6fce6a0,2026-11-06 21:15 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Vulnerability Management; Threat Intelligence; Attack Surface Discovery,Article,Turning Up the Heat: Inside the Attacks on Europe’s Refrigeration Systems,https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/,It also explores how Palo Alto Networks customers can leverage existing products and Unit 42 services to reduce their attack surface to mitigate similar threat activity in the...,"Introduction
-
-Unit 42 has been actively monitoring for new developments related to the cyberattacks targeting refrigeration systems in Europe since at least October 2026. The unidentified threat actors gained unauthorized access to refrigeration controllers and set them to defrost mode, resulting in hundreds of supermarkets across the region having to throw away spoiled food. The time of year when this activity has occurred is particularly concerning since retailers need to maintain adequate inventory levels as shoppers ramp up spending during holiday periods.
-
-Here we provide a high-level overview of the attacks based on public reporting and explore insights on device exposure by country, based on our findings using Cortex Xpanse. It also explores how Palo Alto Networks customers can leverage existing products and Unit 42 services to reduce their attack surface to mitigate similar threat activity in the future.
-
-Background
-
-The first wave of these attacks occurred overnight between Oct. 11–12, 2026, primarily targeting approximately 700 supermarkets in France. Since that time, another wave occurred overnight between Nov. 1–2, 2026, expanding across at least 10 additional European countries and impacting over 100–115 retail locations.
-
-In addition to the aforementioned activity, French authorities recently disclosed that refrigeration systems used by medical facilities were impacted by the attacks. At this time, there’s no evidence to suggest blood products were spoiled as a result.
-
-According to multiple sources, the threat actors behind the supermarket activities raised the temperature of the targeted refrigeration units as high as 50°C (122°F). In some cases, the activity resulted in fires. The initial access vector currently remains unconfirmed. However, there is widespread speculation that impacted devices were potentially running vulnerable versions of software and/or used default credentials provided by the manufacturers that attackers easily identified.
-
-Unit 42 Insights
-
-From Nov. 5–6, 2026, we identified the presence of over 5,000 devices exposed to the internet that were manufactured by companies listed in the CERT-FR advisory last month. These statistics do not necessarily mean that the devices are running vulnerable versions of software that could’ve been exploited. Figure 1 below illustrates these findings based on device count by the top 10 countries.
-
-Given the impact of this malicious activity primarily affected devices in France, we decided to explore the trend of internet-exposed devices since October 1, 2026. Figure 2 below illustrates these findings where we identified a significant decline over three distinct time periods:
-
-October 1-15, 2026: 1,853
-
-October 16-31, 2026: 558
-
-November 1-6, 2026: 316
-
-Censys has also reported extensively on the trends in device exposures in Europe as well.
-
-Conclusion
-
-On Nov. 3, 2026, the pro-Russian hacktivist groups NoName057(16) and Z-Pentest claimed responsibility for the attacks via Telegram posts, although their allegations remain unverified at this time. The Cybersecurity and Infrastructure Security Agency (CISA) also released an advisory on Nov. 5, 2026 warning of potential exploitation via authentication bypass, arbitrary code injection, and weak configurations.
-
-Palo Alto Networks customers can leverage several products and Unit 42 services to identify and defend against potential exploitation and unauthorized access to exposed devices.
-
-Cortex Xpanse can identify exposed devices on the public internet and escalate these findings to defenders.
-
-Device Security is designed to provide continuous discovery, risk assessment, and protocol-level visibility across OT and IoT infrastructure, identifying weak configurations, default credentials, exposed administrative interfaces and anomalous control-plane traffic. Complementing this visibility, Frontier Virtual Patching with Advanced Threat Prevention inspects network traffic inline to block exploit attempts, command-and-control communication, and arbitrary code injection in real time. Together, these capabilities allow organizations to enforce adaptive access controls around vulnerable controllers and virtually shield unpatched firmware from unauthorized modification without disrupting critical physical operations.
-
-Unit 42 Continuous Frontier AI Defense is an offensive security service designed to assist organizations with continuously discovering hidden and unknown exposures in dynamic environments, validate real-world exploitability across attack paths through agentic testing and expert analysis, and provide prioritized remediation and virtual patching guidance to accelerate risk mitigation.
-
-Organizations can access tailored adversary intelligence, direct analyst consultations, and specialized exposure tracking through Unit 42 Threat Intel Services and its Deep and Dark Web Service.
-
-The Unit 42 Incident Response team can also be engaged to help with a compromise or to provide a proactive assessment to lower your risk.
-
-Additional Resources
-
-French blood banks hacked in latest cyber-attack on Europe – The Guardian
-
-Hackers Crank the Heat on Europe’s Supermarket Freezers to Above 120 Degrees – WSJ
-
-Over 100 European Stores Hit as Supermarket Fridge Attacks Return – SecurityWeek
-
-Hackers disrupt refrigeration systems at European supermarkets – BleepingComputer
-
-The French Supermarket Attack Is Another Wake-Up Call for Every Critical Industry – Palo Alto Networks"

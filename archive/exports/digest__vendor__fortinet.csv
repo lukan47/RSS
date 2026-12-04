@@ -1,4 +1,47 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+989d704faca3,989d704faca3,2026-12-03 19:00 UTC,"Policy, Legal & Compliance",Fortinet,Fortinet Blog,AI Security; Vulnerability Management,Article,NSA’s Advisory to Transition Immediately to Post-Quantum Cryptography: What You Need to Know,https://feeds.fortinet.com/~/975925493/0/fortinet/blogs~NSAs-Advisory-to-Transition-Immediately-to-PostQuantum-Cryptography-What-You-Need-to-Know,"(Spoiler: Absolutely Not) The week started, somewhat unhelpfully, with the publication of Anthropic research papers that identified novel approaches for attacking the...","When I published my Fortinet 2026 CISO predictions, I expected that more organizations would make the transition to post-quantum cryptography (PQC) a priority. Instead, as I noted in my 2027 CISO predictions, more immediate demands pushed that work to the back burner. More recently, advances in AI and quantum computing have given CISOs more reasons to move it up on their lists of priorities.
+
+In the 2027 look-ahead, I also predicted that Frontier AI would uncover weaknesses in cryptography. Less than a week after I wrote on this topic, Anthropic’s latest research offered an early example of how AI could change what researchers know about the security of some algorithms. Two days after those findings became public, the National Security Agency (NSA) published new guidance recommending immediate actions to push toward PQC.
+
+Some of the reactions have made it sound like the “sky is falling” and that we all have yet another cyber apocalypse to deal with. Let’s look Anthropic’s recent announcements and the NSA document and assess what should be prioritized.
+
+Did the Research Break PQC? (Spoiler: Absolutely Not)
+
+The week started, somewhat unhelpfully, with the publication of Anthropic research papers that identified novel approaches for attacking the foundational mathematics behind two of the leading PQC standards, ML-KEM and ML-DSA.
+
+The lattices behind ML-KEM and ML-DSA are called module lattices. They have some extra algebraic structures baked in, which makes the cryptography run faster. When it comes to security, two settings matter most: the module rank and the ring degree. The ring degree sets how big each structured piece is. The module rank sets how many of those pieces the scheme uses. Turning up the ring degree speeds things up, but it also adds more structure that an attacker might be able to take advantage of. Until now, the best-known attacks suggested it didn't much matter which one you increased. Raising either one made the problem harder by about the same amount.
+
+The research from Anthropic changes that. It describes a quantum algorithm whose cost grows much more slowly than any attack we knew of before as the ring degree goes up. However, even with this new algorithm, the quantum computational resources needed to exploit this are far beyond anything available today or likely in our lifetimes. This is interesting research that has uncovered a previously unknown relationship. However, there is no practical attack possible at this time.
+
+The timing of this finding is problematic because it suggests there may be a risk to migrating to PQC. This may discourage organizations from undertaking the transition process, which is absolutely necessary and must continue. Additionally, the initial hype, followed by news that this was of limited concern, can create a “boy who cried wolf” effect, eroding credibility and creating alarm fatigue.
+
+What the NSA Advisory Means for Enterprises
+
+These unnecessary concerns about PQC and alarm fatigue are important points, especially given that two days later, on December 2, the NSA warned of the risks to classical cryptography, which do require our attention.
+
+The NSA urged owners, operators, and vendors of National Security Systems to transition to PQC immediately. The advisory is directed at National Security Systems, which have specific requirements under the agency’s Commercial National Security Algorithm Suite 2.0. This was followed by similar broader guidance from the Cybersecurity Infrastructure Security Agency (CISA) and the Office of the National Cyber Director (ONCD).
+
+Since the NSA, CISA, ONCD, and the UK’s National Cyber Security Centre (NCSC) all say to sit up and take note, as an industry, we all should take note. But specifically, what should we take away from the NSA advisory?
+
+Already known weaker cryptography (DSA, 256-bit elliptic curves) and DH IKE groups 22-24, appear to be either broken or substantially weakened.
+
+If you are using existing recommended suites from Commercial National Security Algorithm Suite 1.0 or 2.0, the risk is low.
+
+ML-DSA and ML-KEM are still safe, and we need to move to them much more quickly than we had planned.
+
+Do we need to panic? As Ollie Whitehouse, Chief Technology Officer at the NCSC, stated, “Imagine having to touch … every piece of software that communicates over the internet in some guise or other. That will give you a sense of the enormity of what this will undertake,” but also that “70% of UK internet traffic was already protected” and “people should not worry about their bank account security.”
+
+Even if you don’t operate a National Security System, as an enterprise handling any form of sensitive information or systems, it’s worth sitting up and taking note.
+
+Find where you rely on classical public-key cryptography: Start with the algorithms you use for key establishment and digital signatures. Give early attention to systems that protect long-lived sensitive data and to firmware signing and hardware roots of trust that may be difficult to update.
+
+Keep moving toward post-quantum standards: The published research didn’t demonstrate a practical attack against ML-KEM or ML-DSA as standardized today. Keep planning for ML-KEM where you need quantum-resistant key establishment and ML-DSA where you need quantum-resistant signatures, in line with the requirements that apply to your systems.
+
+There’s a lot of work to do. We’ve known this transition was coming for some time, and we can start with a connection we already understand. If you’re a Fortinet customer, one option is to pilot post-quantum key establishment on a site-to-site IPsec VPN. FortiOS added support for PQC in IPsec key exchange in version 7.6.1, which became available in November 2024.
+
+What Now? How to Start the Transition Process
+
+In my earlier piece on what CISOs need to know about quantum computing, I recommended mapping where you use cryptography, talking to suppliers early, and briefing your board on the risk. To reemphasize, with the world’s largest security agencies sounding the alarm, it’s time to start your transition ASAP with the following steps. If the world’s largest security agencies are sounding the alarm, listen."
 ca76e6f79414,2da76c031fe3,2026-12-03 16:00 UTC,Business & Industry News,Fortinet,Fortinet Blog,Email and Collaboration Security,Article,Fortinet Named a Visionary in the 2026 Gartner® Magic Quadrant™ and Critical Capabilities for Email Security Report,https://feeds.fortinet.com/~/975775319/0/fortinet/blogs~Fortinet-Named-a-Visionary-in-the-Gartner-Magic-Quadrant-and-Critical-Capabilities-for-Email-Security-Report,"As AI makes convincing phishing campaigns easier to launch, organizations should assess how their email defenses work alongside the controls protecting browsers and...","Flexible Deployment for Different Email Environments
 
 Email architectures, regulatory requirements, and operational needs differ across organizations. FortiMail offers several deployment models, including API-based integrated cloud email security, email security gateways deployed as appliances or virtual machines, and cloud-hosted gateways.
@@ -417,49 +460,6 @@ Gartner, Magic Quadrant for Security Information and Event Management, Eric Ahlm
 Gartner, Magic Quadrant and Peer Insights are trademarks of Gartner, Inc. and/or its affiliates. Gartner Peer Insights content consists of the opinions of individual end users based on their own experiences, and should not be construed as statements of fact, nor do they represent the views of Gartner or its affiliates. Gartner does not endorse any vendor, product or service depicted in this content nor makes any warranties, expressed or implied, with respect to this content, about its accuracy or completeness, including any warranties of merchantability or fitness for a particular purpose.
 
 This graphic was published by Gartner, Inc. as part of a larger research document and should be evaluated in the context of the entire document. The Gartner document is available upon request from Fortinet."
-ab9168474979,ab9168474979,2026-11-18 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Network Security; AI Security; Server & Workload Protection; Data Security Posture Management,Article,Fortinet Brings Network Security to Microsoft Sovereign Private Cloud on Azure Local,https://feeds.fortinet.com/~/973288235/0/fortinet/blogs~Fortinet-Brings-Network-Security-to-Microsoft-Sovereign-Private-Cloud-on-Azure-Local,Potential Future Tenant Isolation Microsoft has announced multitenancy as a future Azure Local capability,"At Microsoft Ignite 2026 in San Francisco, Fortinet will discuss integrating FortiGate VM with Microsoft Azure Local. Even when an AI application runs locally, it can still query sensitive records, communicate with other workloads, and send requests to external services. With FortiGate VM validated for Azure Local, security teams can inspect traffic between workloads and set rules governing which connections can cross network boundaries. Organizations in highly regulated industries, the public sector, and critical infrastructure can deploy Fortinet’s network security capabilities alongside their sensitive workloads in sovereign private cloud environments.
-
-Why Sovereignty Matters in the Era of Agentic AI
-
-Traditional approaches to digital sovereignty focused heavily on data residency—the idea that data must remain within a defined geographic boundary. Large language models (LLMs) and agentic AI broaden these concerns to include systems that can make decisions, carry out tasks, and trigger actions across applications.
-
-When organizations deploy AI agents, they grant them the authority to navigate enterprise systems, query local data, and interact with external applications. If these workflows rely on a centralized public cloud, organizations must account for three risks.
-
-Operational control: AI training or inference can transfer data across borders, depending on where models process requests and where supporting services are hosted.
-
-Data exposure: Sensitive prompts, proprietary model weights, and other intellectual property can be exposed through unauthorized access. Organizations also need to understand which operators can access those assets and which jurisdictions govern that access.
-
-System disruption: Network outages or geopolitical disruptions can cut off access to public cloud data centers and interrupt workflows that rely on them.
-
-Organizations need to understand where their AI models run, who manages the underlying infrastructure, what actions the systems can take, and how critical processes will continue when operating conditions change.
-
-FortiGate Integrates with Azure Local
-
-Azure Local is a hybrid infrastructure solution that brings Microsoft cloud capabilities to customer-managed environments, including support for disconnected operations. Organizations using Microsoft’s Sovereign Private Cloud to run mission-critical applications locally can also deploy FortiGate VM, Fortinet’s virtual next-generation firewall (NGFW), in that environment.
-
-FortiGate VM can inspect traffic across Layers 4–7, help block potential threats, and support network segmentation. It can help organizations protect traffic entering or leaving the environment, as well as traffic moving laterally within it.
-
-FortiGate VM has been validated for Microsoft Azure Local for firewalling and network visibility.
-
-How the Partnership Supports Sovereignty and Compliance Objectives
-
-Organizations in finance, defense, healthcare, and government often need to meet specific requirements for data movement, workload isolation, and the services that can operate independently of the public cloud. FortiGate VM on Azure Local provides capabilities organizations can use to help them address their requirements in three areas:
-
-1. Network Security and Compliance
-
-FortiGate on Azure Local can help organizations enforce their segmentation policies to restrict communication between sensitive workloads. Security teams can inspect traffic, limit connections across network boundaries, and log activity for investigations and compliance reviews. For example, a healthcare organization may configure which applications connect to systems that process patient data and log the connections it allows.
-
-2. Potential Future Tenant Isolation
-
-Microsoft has announced multitenancy as a future Azure Local capability. Once available, organizations serving different business units, agencies, or customers could use FortiGate VM to enforce network policies at each tenant’s defined boundaries. This scenario is not available today.
-
-3. Operational Resilience in Disconnected Environments
-
-Operational independence means critical systems can keep running during disconnected operations or network disruptions. Separately from the Azure Local validation described above, in supported disconnected deployments, FortiGate VM can continue enforcing locally configured policies and inspecting traffic between local workloads.
-
-FortiGuard Labs conducts research worldwide, and organizations can deliver critical FortiGuard Security Services across their own networks. FortiManager can serve as a local FortiGuard server, providing antivirus and intrusion prevention system (IPS) updates, along with web and email filtering ratings and lookups. This gives managed FortiGate devices a local source for services backed by global threat research.
-
-In fully air-gapped environments, administrators can manually import supported update packages. Where connectivity is permitted, FortiManager can synchronize those updates with the FortiGuard Distribution Network."
 b49e3ddf2669,3e4ac69c82a1,2026-11-12 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security,Article,T-SQL Being Abused to Deliver Malware on Compromised MS SQL Servers,https://feeds.fortinet.com/~/972883538/0/fortinet/blog/threat-research~TSQL-Being-Abused-to-Deliver-Malware-on-Compromised-MS-SQL-Servers,"We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help...","Conclusion
 
 This analysis examined a campaign that abuses exposed Microsoft SQL Server instances to deliver additional malware. The payload, a UPX-packed Go binary that uses the Naabu scanner, retrieves a target IP range from its C2 server, probes TCP port 1433 to identify reachable servers, and records each successful response in Result.txt.

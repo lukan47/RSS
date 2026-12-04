@@ -1,4 +1,462 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+eb47c1749ab8,eb47c1749ab8,2026-12-04 12:14 UTC,"Policy, Legal & Compliance",,Risky Business News,Other/General,Podcast,Risky Bulletin: NSA urges immediate PQC transition,https://risky.biz/RBNEWS642/,Risky Bulletin: NSA urges immediate PQC transition 0:00 / 7:45 Subscribe Brought to you by Knocknoc Knocknoc removes the attack surface of your assets,"Risky Bulletin Podcast
+
+December 04, 2026
+
+Risky Bulletin: NSA urges immediate PQC transition
+
+Presented by
+
+Catalin Cimpanu
+
+News Editor
+
+Claire Aird
+
+Newsreader
+
+The NSA urges an immediate transition to post quantum algorithms, hackers breach a New Zealand Ministry of Foreign Affairs system, the UK will ban critical infrastructure ransomware payments, and Drupal’s parent company gets hacked.
+
+Your browser does not support the audio element.
+
+Risky Bulletin: NSA urges immediate PQC transition
+
+0:00 / 7:45
+
+Subscribe
+
+Brought to you by Knocknoc
+
+Knocknoc removes the attack surface of your assets.
+
+Show notes
+
+Risky Bulletin: NSA urges immediate PQC transition"
+e50340fa97ef,e50340fa97ef,2026-12-04 00:00 UTC,"Policy, Legal & Compliance",Vectra AI,Vectra AI Blog,AI Security,Article,Turn NSA’s PQC guidance into action with Vectra AI by Campbell Robertson,https://www.vectra.ai/blog/nsa-post-quantum-cryptography-guidance,"That urgency has broad industry backing: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle have jointly supported the U","Executive summary
+
+The National Security Agency is urging owners, operators and vendors of U.S. National Security Systems (NSS) to immediately accelerate their transition toward post-quantum cryptography (PQC). That urgency has broad industry backing: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle have jointly supported the U.S. government’s call to accelerate migration to the algorithms in NIST’s PQC standards. For every organization protecting sensitive information, this is a reason to examine cryptographic exposure now.
+
+The risk is loss of confidentiality. Adversaries can collect encrypted data today and attempt to decrypt it as capabilities advance, known as “harvest now, decrypt later.” NSA’s announcement points to discoveries disclosed by frontier AI companies alongside the quantum computing threat. While still calling for industry and government to accelerate changes, the NSA clarifies that recent AI advances do not present an immediate and widespread threat to that cryptography.
+
+Vectra AI supports the transition through visibility into at-risk connections and evidence to track migration progress aligned to NSA’s three-step approach supporting identification of non-compliant PQC usage, context to better assess risk, and means of tracking improvements over time.
+
+Step 1: Inventory your cryptographic dependencies
+
+NSA calls on organizations to inventory their cryptographic dependencies. Vectra AI supports this work with visibility into cryptography actively used across monitored networks – including systems without an endpoint agent, helping teams identify connections that need attention as they plan their PQC transition.
+
+The PQC Readiness capabilities bring observed non-PQC activity over TLS and SSH into one view. Every observed non-PQC key exchange is identified, while connection trends reveal how that usage changes over time. The endpoint-pair table identifies the communicating systems and their non-PQC key exchange algorithms, giving teams a concrete baseline for migration planning.
+
+Vectra AI provides the underlying TLS cryptographic metadata within the product using Recall and Advanced Investigations and outside the product using Stream and Investigate API. Network-based visibility helps include unmanaged devices whose communications are monitored, without requiring an agent on each device.
+
+The NSA’s technical advisory also recommends isolating systems that cannot yet be upgraded where practical and using live traffic detection to identify weak, legacy cryptography still in use. Vectra AI’s visibility into observed non-PQC key exchange helps teams identify remaining usage and track changes as migration progresses.
+
+Step 2: Assess risk with asset context
+
+NSA’s risk-assessment step requires understanding what cryptographic exposure means for the organization. That decision depends on the affected systems and the communications they support.
+
+Vectra AI Asset Inventory passively identifies device context, including human-readable names, device type and operating system. Without that context, teams may need to begin with IP address lookups and device identification. With it, they can more readily connect cryptographic exposure to recognizable assets and focus the assessment on the systems involved.
+
+Vectra AI identifies asset characteristics and lets teams further prioritize which assets present risks. Communication partners, inbound and outbound traffic details, active services help explain how a system participates in the environment.
+
+The context gives teams evidence to discuss with system owners when assessing data sensitivity and operational importance. Vectra AI helps make NSA’s risk-assessment guidance actionable by reducing the work needed to understand affected assets and the dependencies that must be considered during migration.
+
+Step 3: Triage, implement and track meaningful changes
+
+NSA recommends planning the transition of deployed systems and tracking quantum-vulnerable systems under applicable requirements. Vectra AI’s custom dashboards support that work with views tailored to the cryptographic activity and network segments that matter to each organization.
+
+Combining the segmentation dashboard’s subnet map with PQC-relevant metadata brings the location of at-risk communications into view. Teams can see where selected cryptographic activity occurs between subnets and keep attention on the parts of the network included in their migration plans.
+
+The AI Assistant helps adapt existing dashboards to their priorities in seconds. A network map can be focused on an at-risk key exchange group, turning a general view of segment connections into a way to track that specific key exchange activity.
+
+All of this context can be exported directly from the console, via API or via MCP into the tools that enable the centralized tracking and monitoring.
+
+As changes are implemented, the focused view helps teams identify where the targeted activity remains and where further investigation is needed. It supports NSA’s emphasis on tracking progress with evidence from the operating environment. Observed changes, considered alongside service activity and monitoring coverage, complement system testing and vendor assurance when validating migration outcomes.
+
+Turn NSA’s urgency into progress in your environment
+
+NSA’s guidance provides a practical structure for addressing a confidentiality risk that extends across industries. The same question applies to a government agency and an enterprise: which communications need stronger protection, and how will you establish that the change took effect?
+
+Vectra AI helps connect that question to the environment you operate. Begin with observed non-PQC usage, use asset context to focus the assessment and carry that evidence through implementation. This gives your team a concrete basis for deciding where to act and tracking the dependencies that remain.
+
+Start with the PQC Readiness dashboard to identify a priority service and build a migration view around it. Acting on the exposure you can observe today supports the work of protecting information that must remain confidential tomorrow.
+
+See our Product Briefing or Demo Video to see how Vectra AI approaches PQC readiness."
+5e1223c5b3bf,5e1223c5b3bf,2026-12-03 23:30 UTC,"Policy, Legal & Compliance",,Security Affairs,Network Security; Data Security Posture Management,Article,EU Commission IT Outage Leaves Thousands Unable to Work,https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html,"It cites network maintenance, but a cyberattack from October is still under investigation","The EU Commission’s internal systems were down for hours. It cites network maintenance, but a cyberattack from October is still under investigation.
+
+The European Commission’s core internal IT systems were down for several hours on Thursday morning, leaving thousands of civil servants unable to work.
+
+Four EU officials confirmed the outage to the outlet on condition of anonymity.
+
+“I can confirm that the Commission has experienced temporary issues affecting several applications, including Outlook and SharePoint,” the Commission spokesperson for digital, Thomas Regnier, told Euronews. “The issue was caused by network maintenance carried out overnight and is not related to a cyber campaign targeting the Commission. IT teams are working to restore normal service as soon as possible,”
+
+The Commission says the outage was caused by network maintenance, not a cyberattack. Spokesperson Thomas Regnier said several applications, including Outlook and SharePoint, were temporarily unavailable. He explained that the problems followed overnight maintenance and were not linked to any cyber campaign against the Commission.
+
+The Commission’s corporate virtual private network (VPN), which allows staff to access internal networks, applications and data, was also unavailable for several hours. An internal email from the IT helpdesk warned employees that several services might be slow.
+
+Staff and observers had reasons to be concerned. A major cyberattack that began in October had already forced the Commission to take several internal applications offline as a precaution. These included Sysper, its human resources platform. Some of these services have only been partly restored.
+
+The VPN outage also raised questions about whether the Commission had deliberately shut it down to prevent attackers from moving further into its network. However, Euronews reports that this is only speculation.
+
+“The disruption led to speculation that the VPN might have been taken down as a precaution to stop hackers from burrowing deeper into the institution’s network.” continues Euronews.
+
+The Commission says the outage was caused by maintenance. Still, the timing has raised questions, given the ongoing investigation into the October cyberattack.
+
+The EU Commission detected the October attack on October 22 and confirmed it as a cyberattack on October 26. The Commission said it found no evidence of a data breach affecting staff as a whole, and it wasn’t aware of any ransom demand. It also said it was in close contact with CERT-EU, the cybersecurity service for EU institutions, and the European Data Protection Supervisor.
+
+Confirmed harm so far reaches beyond staff. On November 23, the Commission confirmed that the attack also leaked names and email addresses of EU Academy users, its online training platform. It warned that attackers could use those details in phishing messages, and EU cyber experts haven’t confirmed that data belonging to Commission staff was stolen.
+
+Officials suspect a China-backed group, citing the attack’s sophistication and use of ARTEX, the AI tool that identified the vulnerabilities. Two anonymous sources told Euronews that Commission staff use “Panda” as an internal codename for the suspected perpetrators. These remain informal assessments: the Commission hasn’t formally attributed the attack, and its internal investigation is still under way.
+
+ARTEX is publicly available, and it has appeared in other operations, so its use doesn’t prove state sponsorship on its own. The Commission has also not said how much data the attackers reached. The full extent of any exposure is unknown.
+
+Nothing in Thursday’s reports shows that the outage exposed more data. It’s also unclear whether the Commission lost remote access through a technical fault or took it away deliberately, though its public explanation points to maintenance. Staff learned about it the usual way, which is to say they couldn’t open anything. The helpdesk’s internal message, seen by Euronews, put it plainly:
+
+“Please be informed that you may experience a general slowness impacting several applications. We are working to restore normal service as soon as possible,”
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, newsletter)"
+fc541c244754,fc541c244754,2026-12-03 22:51 UTC,"Policy, Legal & Compliance",,Dark Reading,Compliance Management,Article,"Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought,,
+7cf9255f49ba,7cf9255f49ba,2026-12-03 22:38 UTC,"Policy, Legal & Compliance",SentinelOne,SentinelOne Blog,Endpoint Security; AI Security,Article,Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption,https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/,An outside panel of cryptographers found the attack far too costly to threaten those standards and recommended continuing the transition,"Executive Summary
+
+On December 2, 2026, the NSA advised users of National Security Systems to immediately accelerate their move to post-quantum cryptography (PQC). The agency cites recent discoveries by frontier AI developers that affect the security of some cryptography in use, alongside the existing threat from quantum computing. It also states that adversaries are already collecting encrypted data to decrypt once they can. The advisory, Immediate Actions to Push Toward Post-Quantum (PP-26-4956), provides six steps organizations need to implement right away.
+
+Two days earlier, Anthropic released four theoretical papers on lattice cryptography, the math behind the newest NIST PQC standards. An outside panel of cryptographers found the attack far too costly to threaten those standards and recommended continuing the transition. On December 2, the Office of the National Cyber Director (ONCD), the NSA, and CISA assessed that recent advances do not pose an immediate, widespread threat, but urged organizations to accelerate advanced encryption upgrade efforts. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backed a rapid move to the NIST standards the same day.
+
+Existing SentinelOne® customers and partners can use the new Cryptography Exposure and PQC Readiness dashboard in the Singularity™ Console's Dashboard Library. The dashboard inventories the state of encryption on every asset where a SentinelOne agent is deployed, combining EDR data the agent already collects with RemoteOps scripts that run on Windows, macOS, and Linux workstations and servers. It reports where quantum-vulnerable keys and certificates sit, which key-exchange settings each host allows, which crypto libraries are in use, and which hosts were scanned. Eight new Event Search hunt queries show which hosts, users, and applications create keys, open encrypted connections, or change TLS settings. Singularity Cloud Native Security flags cloud resources with outdated TLS or missing encryption in transit, and Application Inventory lists the endpoints running each version of OpenSSL.
+
+This report, current as of December 3, 2026, details what was disclosed, which encryption is exposed, and what to do now. It also shows how SentinelOne customers can use the Cryptography Exposure and PQC Readiness dashboard, eight new Event Search hunt queries, Cloud Native Security, and Application Inventory to find weak encryption across workstations, servers, and cloud accounts.
+
+Key Highlights
+
+AI is now doing cryptanalysis. Anthropic's repository credits an internal research Claude model with its November 30 lattice results. U.S. agencies say American AI companies have disclosed discoveries that affect some cryptography in use.
+
+The post-quantum standards still hold. Against ML-KEM and ML-DSA, the new quantum attack needs vastly more computation than earlier attacks, according to the Cryptography Incident Review Group. The group recommends continuing the transition already in progress.
+
+TLS 1.3 is the fastest win. The NSA advisory calls TLS server upgrades an immediate risk reduction that often needs only configuration changes. The hybrid key exchange it points to runs on TLS 1.3 only.
+
+Your SentinelOne deployment can start the inventory. Customers can use SentinelOne to identify the TLS versions currently present in their environment, providing a valuable starting point for inventory mapping.
+
+Hardware limitations influence available options. Firmware signatures and hardware roots of trust may be difficult to update throughout a device's lifespan. Buying without quantum-resistant protection can force a costly replacement.
+
+Deadlines are already set. New National Security System acquisitions must meet CNSA 2.0 from January 1, 2027. Executive Order 14412 requires post-quantum key establishment on federal high-value assets by December 31, 2030.
+
+Organizations should take the following steps immediately:
+
+Inventory every system that uses public-key cryptography, starting with TLS, SSH, VPNs, certificates, and code signing. Begin with the Cryptography Exposure and PQC Readiness dashboard and the eight SentinelOne hunt queries, then add the Cloud Native Security misconfigurations export and an Application Inventory search for OpenSSL.
+
+Move internet-facing TLS services to TLS 1.3 and enable hybrid ML-KEM key exchange where products support it.
+
+Require post-quantum support in every new hardware and software purchase.
+
+What Happened
+
+On November 30, 2026, Anthropic released four theoretical papers on lattice cryptography, and its repository states that an internal research Claude model discovered the results. The main paper gives a quantum algorithm that solves some of the problems behind ML-KEM and ML-DSA asymptotically faster than earlier methods. Anthropic states that the gain appears only at key sizes far larger than those in use, and that at real-world sizes the method is dramatically slower than existing attacks.
+
+Anthropic still ranks ML-KEM and ML-DSA among the strongest public-key algorithms available. It also says the results lower its long-term confidence in structured lattices, the math both standards use, while its other three papers raise its confidence in unstructured lattices.
+
+Anthropic shared the results with members of the Cryptography Incident Review Group (CIRG), a panel of academic and industry cryptographers, on November 16. CIRG's November 30 assessment calls the attack's cost galactic at current ML-KEM and ML-DSA parameters and finds no improvement in classical attacks on mainstream lattice systems. It also expects the attack to improve in the near future. Cloudflare estimates that a straightforward implementation needs at least billions of logical qubits, while today's quantum computers have on the order of thousands.
+
+On December 2, ONCD, the NSA, and CISA said in a joint statement that frontier models have solved previously unsolved mathematics problems with real implications for cryptography. They assess, in consultation with the companies, that recent advances do not present an immediate and widespread threat, and they call widespread SI use by cybercriminals and adversaries inevitable. The NSA's own release that day calls the disclosures, together with quantum computing, a significant threat to cryptographic systems that protect sensitive information.
+
+The UK's NCSC told organizations with high-value data or critical systems to finish their highest-priority PQC actions by January 1, 2031. On December 3, Cloudflare moved its target for being fully post-quantum from 2029 to 2027, citing AI-accelerated research.
+
+What Is at Risk
+
+The quantum threat falls on public-key cryptography. Microsoft describes it as attackers collecting encrypted network data now and later breaking the RSA, elliptic curve, and Diffie-Hellman cryptography that protected it. Cloudflare counts symmetric cryptography as already post-quantum secure, so the work sits in key exchange and signatures.
+
+Key exchange carries the threat today. Google treats store-now-decrypt-later attacks on encryption as a current threat, and signatures as a future one that organizations must address before a cryptographically relevant quantum computer exists. Executive Order 14412 splits its deadlines the same way, and Microsoft and Google both target 2029 for their own products.
+
+On the browser side, 73% of human traffic to Cloudflare is post-quantum encrypted. The servers organizations run often need an upgrade or a setting first. Windows 11 and Windows Server 2025 gained hybrid ML-KEM key exchange in TLS 1.3 with July 2026 updates, and Microsoft leaves it off by default. OpenSSH uses hybrid ML-KEM key exchange by default from version 10.0, released April 9, 2025.
+
+Devices change slowest. The NSA warns that firmware signatures and hardware roots of trust may be difficult to update, and that devices bought without quantum-resistant protection can require costly hardware replacement.
+
+Deadlines Already Set
+
+Organization
+
+Requirement
+
+Deadline
+
+U.S. National Security Systems (CNSA 2.0)
+
+New acquisitions must be CNSA 2.0 compliant
+
+January 1, 2027
+
+U.S. federal agencies (EO 14412)
+
+High-value assets and high-impact systems use PQC for key establishment
+
+December 31, 2030
+
+U.S. federal agencies (EO 14412)
+
+High-value assets and high-impact systems use PQC for digital signatures
+
+December 31, 2031
+
+U.S. federal contractors (EO 14412)
+
+Comply with NIST FIPS, including PQC algorithms
+
+December 31, 2030
+
+U.S. Department of War (PQC Strategy)
+
+All systems support PQC or are phased out
+
+December 31, 2030
+
+UK NCSC
+
+Highest-priority migration actions complete
+
+January 1, 2031
+
+Recommended Mitigations
+
+The following recommended mitigations are not meant to be resolved overnight, but rather should be viewed as a roadmap for migration, hardening, and upgrades. The NSA orders its six actions to deliver the broadest quick wins first, with inventory as the starting priority.
+
+Inventory Where Cryptography Is Used
+
+List every internet-facing and internal system that uses TLS, IPsec, SSH, certificates, code signing, Wi-Fi, or identity credentials.
+
+Record the algorithms each one uses for key establishment, signatures, and certificates. Flag those CNSA 2.0 and CNSA 1.0 do not approve, which the advisory lists as DSA, EdDSA, elliptic curves other than P-384 or P-521, deprecated Diffie-Hellman groups, and pairing-based cryptography.
+
+Keep the result as a product list with make, model, patch level, and owner. Rank it by how long the data each system protects must stay confidential.
+
+Upgrade Key Exchange on TLS, SSH, and VPNs
+
+Move TLS servers, load balancers, and reverse proxies to TLS 1.3, internet-facing services first. Enable post-quantum options where products offer them and the strongest approved classical options where they do not.
+
+Configure hybrid key exchange according to RFC 10024. On Windows, install the July 2026 update and enable the hybrid group, for example with Enable-TlsEccCurve -Name ""X25519_MLKEM768"" -Position 0. National Security System owners need the CNSA 2.0 profile, which specifies ML-KEM-1024.
+
+Turning off TLS 1.2 cuts off clients that support nothing newer, so measure negotiated versions in your logs first. Use the NCSC PQC profiles for TLS as a configuration reference.
+
+Upgrade OpenSSH servers and clients to 10.0 or later, and ask VPN vendors which release adds hybrid ML-KEM to IPsec.
+
+Replace Certificates and Signing Keys
+
+Stand up post-quantum certificate authorities and roots of trust, or ask the provider that runs them for its plan. When updating roots, the advisory sets RSA 3072 or P-384 as the base size, with 2048-bit RSA only where legacy support requires it.
+
+Reissue certificates that rely on deprecated algorithms, re-sign software, firmware, and update packages with approved algorithms, and remove old trust anchors from configurations.
+
+Make Post-Quantum a Purchase Requirement
+
+Write CNSA 2.0 or NIST PQC support into acquisitions, and give priority to devices with quantum-resistant firmware signatures and roots of trust.
+
+Ask vendors the post-quantum questions the NSA advisory references, and ask cloud providers for their PQC plans, as the NCSC advises.
+
+Require headroom for cryptographic agility: processing power, memory, and capacity for future algorithm updates. CIRG adds two choices: the highest security level each application supports, and hybrids that combine different mathematical foundations.
+
+Isolate What Cannot Be Upgraded
+
+Segment systems that cannot move, write a mitigation plan for each, and budget for hardware replacement where needed.
+
+Monitor live traffic for sessions that still negotiate weak legacy cryptography.
+
+Confirm Agent Coverage Where Encryption Terminates
+
+Confirm the agent is deployed and healthy on servers that terminate TLS, SSH bastions and jump hosts, and build servers that sign code. Application Inventory is only as complete as that coverage.
+
+Find Weak Cryptography with SentinelOne
+
+Existing SentinelOne customers and partners can use the new Cryptography Exposure and PQC Readiness dashboard in the Singularity Console's Dashboard Library. It inventories the state of encryption on every asset where a SentinelOne agent is deployed, combining EDR data with RemoteOps scripts that run on Windows, macOS, and Linux workstations and servers. Eight new out-of-the-box hunt queries in Event Search show where keys are created, encrypted connections open, and TLS settings change. Singularity Cloud Native Security covers cloud accounts. Application Inventory and the Cipher Suite Check Utility add detail on libraries and individual hosts, and Singularity AI SIEM reports on the TLS versions and key exchanges that your network devices log.
+
+Cryptography Exposure and PQC Readiness Dashboard
+
+Existing SentinelOne customers and partners can leverage a new Cryptography Exposure and PQC Readiness custom dashboard in the Singularity Console’s Dashboard Library. Driven by collected EDR data and RemoteOps scripts that run on Windows, Mac, and Linux workstations and servers, the dashboard fully inventories the state of encryption technology across every SentinelOne-protected asset. It enables teams to pinpoint every public key, certificate, and key-exchange setting on your SentinelOne endpoints, see which ones a quantum computer or a new attack could break, and can help track your migration to post-quantum cryptography. Additional information about the dashboard, including its three tabs, can be found below.
+
+(Note: The dashboard rollout begins across Commercial consoles at 2330 UTC on December 3, 2026 – with FedRAMP environments following shortly after.)
+
+Runtime overview: Shows cryptography in use right now, from native EDR telemetry, so it works before any script runs.
+
+Tiles count hosts loading end-of-life OpenSSL 1.x, hosts with private key export activity, hosts forcing legacy algorithms or protocols, and hosts with crypto configuration changes. Each tile shows the change from the previous period.
+
+Below the tiles, a chart shows which processes load which crypto libraries. Tables list hosts for the SOC to follow up.
+
+Command lines are matched but never displayed. Results are candidates, not confirmed algorithm use.
+
+RemoteOps inventory: Displays details gathered from hosts via RemoteOps scripts, including key details and hosts that are already leveraging post-quantum cryptography (PQC).
+
+Tiles show hosts with quantum-vulnerable public keys, distinct quantum-vulnerable keys, hosts already using post-quantum or hybrid cryptography, and hosts that returned a scan summary.
+
+A funnel shows how many hosts have reached each step of the migration to post-quantum cryptography.
+
+Every record names the math it depends on, so if one family weakens, every affected host and key can be found. NIST IR 8547 deprecates quantum-vulnerable public-key algorithms after 2030 at every key size, so a larger RSA key is not a migration.
+
+Migration planning: Displays details including role, certs, and configurations on hosts that could be quantum-vulnerable.
+
+Quantum-vulnerable hosts by role and assumption. Key establishment comes first because of harvest-now, decrypt-later risk.
+
+Quantum-vulnerable certificates by expiry year, as natural replacement points.
+
+Hosts by key-exchange configuration, and crypto components by whether they support post-quantum.
+
+The tab ties these to the deadlines already set: post-quantum key establishment by December 31, 2030, and signatures by December 31, 2031, under EO 14412.
+
+Remote Script Orchestration Configuration for Dashboards
+
+The Remote Script Orchestration (RSO) capability in the Singularity platform runs scripts on endpoints from the SentinelOne console and collects the results in one place. Data Collection Scripts, the part of RemoteOps included with Singularity Complete, run SentinelOne-published scripts on Windows, macOS, and Linux hosts through the agent already installed, so there is nothing new to deploy (See Knowledge Base article: Data collection scripts). We have provided several RSO scripts to drive some of the dashboard panels mentioned above.
+
+Because the NSA's inventory steps regarding encryption details are found in system configs, we need ways of harvesting this data from endpoints, and the RSO scripts provide that. For example, a setting configured years ago and never changed will produce no event for a hunt query to find. The RSO scripts read each host's current state directly and send the details to Singularity Data Lake, where they feed the dashboard tabs.
+
+To run and access the RSO Scripts:
+
+Login to your SentinelOne Console.
+
+Click the RemoteOps tab in the left column.
+
+Head to the Library section.
+
+Find the script that starts with cryptoInventory.
+
+Select the script that matches your operating system.
+
+You can run directly from this page or copy the scripts by selecting View Script Content and use them in more advanced collections.
+
+Click Run Script
+
+Select Output destination.
+
+Click Next and fill out the metadata.
+
+Verify that everything is correct and click Submit.
+
+To run a custom deployment:
+
+In RemoteOps, select Create New > Script. Upload each file you copied from the steps above as a Data Collection script for its target operating system, with a 600-second timeout.
+
+On the Endpoints page, select a pilot group and choose Actions > Response > Run Script.
+
+Set the output destination to Singularity Data Lake and add a keyword, such as crypto-inventory.
+
+The agent turns the results from the scripts into Event Search events, so no parser is needed. Note that agent versions 23.1 on Windows, or 22.4 on macOS and Linux, are required, as well as the proper roles and a Singularity Complete license.
+
+(Note: The RSO rollout begins across Commercial consoles at 2330 UTC on December 3, 2026 – with FedRAMP environments following shortly after.)
+
+Application Inventory: Outdated Cryptographic Libraries
+
+Application Inventory lists the applications the agent detects on each endpoint, with their versions, and shows which endpoints run each one (See Knowledge Base article: Application inventory).
+
+Enable scanning in the Scan Policy, then run a scan from Applications > Inventory > Actions > Scan Now. Automated scans are off by default, and the list can take a few hours to populate.
+
+Search by application name for OpenSSL, open each result to see the endpoints that run it, and use All Versions to find hosts on outdated builds.
+
+Export to CSV, up to 500,000 rows, and add the results to your cryptographic inventory.
+
+Cipher Suite Check Utility: TLS Settings on Windows Hosts
+
+The Cipher Suite Check Utility is a PowerShell script that reports the TLS versions a Windows host enables, its Diffie-Hellman status, and whether its cipher suites come from local settings or Group Policy (See Knowledge Base article: How to solve offline Agents with the Cipher Suite Check Utility ).
+
+Download the SentinelOne_CipherSuite_Check script from the article's Attachments tab, run it from an elevated PowerShell prompt, then read cscuLog.log in the CSCU Data folder it creates.
+
+Check the Current TLS Configuration section for TLS 1.0 and 1.1, and the gpresult.xml output to find the Group Policy that sets the cipher suite order.
+
+Singularity AI SIEM: Negotiated Encryption in Network Logs
+
+SentinelOne customers licensed for Singularity AI SIEM can ingest third-party network logs in OCSF, a schema that carries TLS fields alongside source and destination (See Knowledge Base article: Threat Intelligence integration - Third-party matching). Many firewalls, load balancers, reverse proxies, and CDNs can log the TLS version and key exchange each session negotiates. Forwarding those logs gives you the live traffic monitoring the NSA advisory calls for.
+
+Turn on logging for successful and failed TLS handshakes at each termination point, and forward the logs to AI SIEM. Logging every handshake raises log volume, so size ingestion first.
+
+Confirm with your SentinelOne team that the parser for each source maps the negotiated TLS version and key exchange group into OCSF TLS fields.
+
+Track the share of sessions that negotiate TLS 1.2 or earlier, or a key exchange without ML-KEM, each week as you migrate.
+
+Hunt Queries: Starting Points for Your Inventory
+
+In addition to the dashboard mentioned above, SentinelOne has added eight queries to the Query Library that give customers a head start on the inventory the NSA advisory puts first. They run on data the SentinelOne agent already collects. Security teams can see which hosts, users, and applications create keys, open encrypted connections, or change TLS settings, without asking each team to report it. That shows where to focus inventory and upgrade work first.
+
+The queries cover endpoints with an active agent and return leads to investigate, not confirmed findings. Each shows activity during the search window, so widen the time range to cover as much history as your retention allows.
+
+Before you run them, confirm endpoint event collection is enabled in the agent policy, with the Process, File, IP, and Registry Keys data types selected (See Knowledge Base Article: Configuring Event Collection). These endpoint events record the command lines, file creation, network connections, and registry changes the queries search. That is how they surface the commands that generate keys and any host that re-enables TLS 1.0 after you turn it off.
+
+To run them, open Event Search, click “Query Library” at the top right, and select the SentinelOne tab. Search for the query name and click the row to run it, adjusting the time range as needed. For more detail, see the Knowledge Base article: Using the Search Library.
+
+Query
+
+What It Surfaces
+
+Category
+
+Crypto Tooling Executed for Key, Certificate or TLS Operations
+
+Hosts and users running OpenSSL, keytool, or certutil to create or manage keys and certificates
+
+Inventory
+
+Private Key and Keystore Files Created
+
+New key and keystore files, such as .pfx, .p12, .jks, and .pem, and the process that wrote them
+
+Inventory
+
+Outbound TLS Connections from Non-Browser Processes
+
+Applications that make their own encrypted connections and may ship their own cryptographic library
+
+Inventory
+
+Outbound SSH Connections by Process
+
+Processes and hosts that initiate SSH sessions
+
+Inventory
+
+IPsec/IKE Network Connections by Process
+
+Hosts that establish IPsec VPN tunnels
+
+Inventory
+
+SSH Key Generation with Non-CNSA Key Types or Sizes
+
+SSH keys generated with algorithms or sizes the NSA advisory does not approve
+
+Legacy cryptography
+
+Legacy SSL/TLS Protocol Enabled in Windows SCHANNEL
+
+Registry changes to SSL 2.0, SSL 3.0, TLS 1.0, and TLS 1.1 settings on Windows hosts
+
+Legacy cryptography
+
+Windows SCHANNEL Cipher, Hash and Key Exchange Configuration Changes
+
+Registry changes to the ciphers, hashes, and key exchange algorithms Windows allows
+
+Legacy cryptography
+
+Cloud Native Security: Weak Encryption in Cloud Accounts
+
+SentinelOne customers licensed for Cloud Native Security can use it to check cloud resources against more than 2,000 predefined policies every four hours and, for accounts that ingest CloudTrail logs, in near real time. Findings appear on the Misconfigurations page under the Cloud tab, with severity, the affected asset, and the compliance standards each rule maps to (See Knowledge Base article: Managing CNS Misconfigurations).
+
+Filter the Misconfigurations page for the encryption rules. These include TLS Version 1.2 or Higher not Configured in AWS CloudFront Distribution with Custom Certificates, Encryption in Transit not Enabled for AWS ElastiCache, Secure Connections (SSL) not Configured for Azure Cache for Redis, and Expired AWS API Gateway Certificates.
+
+Enable CloudTrail ingestion for near real-time findings, and export the table to CSV for your inventory.
+
+Onboard accounts with the Detect and Remediate option to use the prebuilt Singularity Hyperautomation templates, such as Configure TLS Version 1.2 in AWS CloudFront Distribution with Custom Certificates (See Knowledge Base article: Remediating CNS exposures). Rescan each finding after the fix to confirm it closes.
+
+Disclaimers
+
+Information contained herein is current as of December 3, 2026, and is subject to change as new information and threat activity emerge. Recipients should not rely solely on this report for security decisions and should consult with their security teams and SentinelOne account representatives for current guidance.
+
+Third Party Disclaimer:
+
+All third-party product names, logos, and brands mentioned in this publication are the property of their respective owners and are for identification purposes only. Use of these names, logos, and brands does not imply affiliation, endorsement, sponsorship, or association with the third-party.
+
+Forward Looking Statement Disclaimer:
+
+This publication includes forward-looking statements, including, but not limited to, statements concerning the expected timing of product and feature availability, the benefits and capabilities of our current and future products and services, competition and our competitive position, our strategic plans and objectives, and general market trends. Forward-looking statements are subject to risks and uncertainties, including factors beyond our control, that could cause actual performance or results to differ materially from those expressed in or suggested by the forward-looking statements. These and other risk factors are described in the ""Risk Factors"" section of our most recent Annual Report on Form 10-K, subsequently quarterly reports filed on Form 10-Q, and other filings made with the U.S. Securities and Exchange Commission (SEC), which are available free of charge on our website at http://investors.SentinelOne.com and on the SEC's website at www.sec.gov.
+
+You are cautioned not to place undue reliance on these forward-looking statements. Any future products, functionality and services may be abandoned or delayed, and as such, you should make decisions to purchase products and services based on features that are currently available.
+
+Any forward-looking statements made in this publication are based on our beliefs and assumptions that we believe to be reasonable as of the date hereof. You should not rely upon forward-looking statements as predictions of future events. Except to the extent required by law, we undertake no obligation to update these forward-looking statements to reflect new information or future events."
+398788100ecf,398788100ecf,2026-12-03 21:23 UTC,"Policy, Legal & Compliance",,Dark Reading,N/A,Article,UK to Ban Ransom Payments & Mandate Incident Reporting,https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting,,
 5556492cb971,5556492cb971,2026-12-03 21:16 UTC,"Policy, Legal & Compliance",,Databreaches.net,Endpoint Security,Article,"HHS’ Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.",https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/,NOTE: This settlement marks OCR’s 23rd ransomware enforcement action,NOTE: This settlement marks OCR’s 23rd ransomware enforcement action. The enforcement action is based solely on the entity’s failure to conduct an accurate and thorough risk analysis. The resolution agreement does not mention whether the data were ever leaked by AlphV (aka BlackCat) or whether there was any reported and concrete harm or injury to...
 381216e53f27,381216e53f27,2026-12-03 19:51 UTC,"Policy, Legal & Compliance",Orca Security,Orca Security Blog,Data Security Posture Management; AI Security; Cloud Risk Management,Article,NSA and Industry Leaders Say Move to Post-Quantum Cryptography Now,https://orca.security/resources/blog/nsa-and-industry-leaders-say-move-to-post-quantum-cryptography-now/,"Both point to the same first step: inventory every place your organization depends on quantum-vulnerable cryptography, then assess risk and prioritize fixes now","Key takeaways
 
@@ -50,6 +508,49 @@ To clear up perhaps the most confusing part of these “post-quantum” warnings
 That means everyone in the tech world who uses these older encryption systems—often called “classical” encryption in contrast to newer, post-quantum systems—needs to make the post-quantum transition far faster. As Cloudflare CEO Matthew Prince noted in a post on X, what we once called post-quantum now might be “more appropriately called post-AI.”
 
 “The best advice right now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms,” Prince wrote in another X post on Thursday. “We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill.” Cloudflare itself has declared that it will accelerate its transition to post-quantum encryption from a goal of 2029 to the end of next year."
+989d704faca3,989d704faca3,2026-12-03 19:00 UTC,"Policy, Legal & Compliance",Fortinet,Fortinet Blog,AI Security; Vulnerability Management,Article,NSA’s Advisory to Transition Immediately to Post-Quantum Cryptography: What You Need to Know,https://feeds.fortinet.com/~/975925493/0/fortinet/blogs~NSAs-Advisory-to-Transition-Immediately-to-PostQuantum-Cryptography-What-You-Need-to-Know,"(Spoiler: Absolutely Not) The week started, somewhat unhelpfully, with the publication of Anthropic research papers that identified novel approaches for attacking the...","When I published my Fortinet 2026 CISO predictions, I expected that more organizations would make the transition to post-quantum cryptography (PQC) a priority. Instead, as I noted in my 2027 CISO predictions, more immediate demands pushed that work to the back burner. More recently, advances in AI and quantum computing have given CISOs more reasons to move it up on their lists of priorities.
+
+In the 2027 look-ahead, I also predicted that Frontier AI would uncover weaknesses in cryptography. Less than a week after I wrote on this topic, Anthropic’s latest research offered an early example of how AI could change what researchers know about the security of some algorithms. Two days after those findings became public, the National Security Agency (NSA) published new guidance recommending immediate actions to push toward PQC.
+
+Some of the reactions have made it sound like the “sky is falling” and that we all have yet another cyber apocalypse to deal with. Let’s look Anthropic’s recent announcements and the NSA document and assess what should be prioritized.
+
+Did the Research Break PQC? (Spoiler: Absolutely Not)
+
+The week started, somewhat unhelpfully, with the publication of Anthropic research papers that identified novel approaches for attacking the foundational mathematics behind two of the leading PQC standards, ML-KEM and ML-DSA.
+
+The lattices behind ML-KEM and ML-DSA are called module lattices. They have some extra algebraic structures baked in, which makes the cryptography run faster. When it comes to security, two settings matter most: the module rank and the ring degree. The ring degree sets how big each structured piece is. The module rank sets how many of those pieces the scheme uses. Turning up the ring degree speeds things up, but it also adds more structure that an attacker might be able to take advantage of. Until now, the best-known attacks suggested it didn't much matter which one you increased. Raising either one made the problem harder by about the same amount.
+
+The research from Anthropic changes that. It describes a quantum algorithm whose cost grows much more slowly than any attack we knew of before as the ring degree goes up. However, even with this new algorithm, the quantum computational resources needed to exploit this are far beyond anything available today or likely in our lifetimes. This is interesting research that has uncovered a previously unknown relationship. However, there is no practical attack possible at this time.
+
+The timing of this finding is problematic because it suggests there may be a risk to migrating to PQC. This may discourage organizations from undertaking the transition process, which is absolutely necessary and must continue. Additionally, the initial hype, followed by news that this was of limited concern, can create a “boy who cried wolf” effect, eroding credibility and creating alarm fatigue.
+
+What the NSA Advisory Means for Enterprises
+
+These unnecessary concerns about PQC and alarm fatigue are important points, especially given that two days later, on December 2, the NSA warned of the risks to classical cryptography, which do require our attention.
+
+The NSA urged owners, operators, and vendors of National Security Systems to transition to PQC immediately. The advisory is directed at National Security Systems, which have specific requirements under the agency’s Commercial National Security Algorithm Suite 2.0. This was followed by similar broader guidance from the Cybersecurity Infrastructure Security Agency (CISA) and the Office of the National Cyber Director (ONCD).
+
+Since the NSA, CISA, ONCD, and the UK’s National Cyber Security Centre (NCSC) all say to sit up and take note, as an industry, we all should take note. But specifically, what should we take away from the NSA advisory?
+
+Already known weaker cryptography (DSA, 256-bit elliptic curves) and DH IKE groups 22-24, appear to be either broken or substantially weakened.
+
+If you are using existing recommended suites from Commercial National Security Algorithm Suite 1.0 or 2.0, the risk is low.
+
+ML-DSA and ML-KEM are still safe, and we need to move to them much more quickly than we had planned.
+
+Do we need to panic? As Ollie Whitehouse, Chief Technology Officer at the NCSC, stated, “Imagine having to touch … every piece of software that communicates over the internet in some guise or other. That will give you a sense of the enormity of what this will undertake,” but also that “70% of UK internet traffic was already protected” and “people should not worry about their bank account security.”
+
+Even if you don’t operate a National Security System, as an enterprise handling any form of sensitive information or systems, it’s worth sitting up and taking note.
+
+Find where you rely on classical public-key cryptography: Start with the algorithms you use for key establishment and digital signatures. Give early attention to systems that protect long-lived sensitive data and to firmware signing and hardware roots of trust that may be difficult to update.
+
+Keep moving toward post-quantum standards: The published research didn’t demonstrate a practical attack against ML-KEM or ML-DSA as standardized today. Keep planning for ML-KEM where you need quantum-resistant key establishment and ML-DSA where you need quantum-resistant signatures, in line with the requirements that apply to your systems.
+
+There’s a lot of work to do. We’ve known this transition was coming for some time, and we can start with a connection we already understand. If you’re a Fortinet customer, one option is to pilot post-quantum key establishment on a site-to-site IPsec VPN. FortiOS added support for PQC in IPsec key exchange in version 7.6.1, which became available in November 2024.
+
+What Now? How to Start the Transition Process
+
+In my earlier piece on what CISOs need to know about quantum computing, I recommended mapping where you use cryptography, talking to suppliers early, and briefing your board on the risk. To reemphasize, with the world’s largest security agencies sounding the alarm, it’s time to start your transition ASAP with the following steps. If the world’s largest security agencies are sounding the alarm, listen."
 bdbb57c3a49b,bbbf20da5533,2026-12-03 17:10 UTC,"Policy, Legal & Compliance",,Schneier on Security,AI Security,Article,NSA Urging Rapid Transition to Post-Quantum Cryptography,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html,"CISA released a statement that tries to dial back any panic: Our current assessment, in consultation with these technology companies, is that recent SI advances do not present...","The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”:
 
 Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available.
@@ -1480,6 +1981,7 @@ Read More
 Blog
 
 OMB M-26-14: Why Federal Logging Just Got Cheaper, Faster and Harder to Ignore"
+a334847fcc14,a334847fcc14,2026-12-02 08:00 UTC,"Policy, Legal & Compliance",EY,Google News: EY,Compliance Management,Article,Four regulatory priorities for financial services leaders in 2027,https://news.google.com/rss/articles/CBMiugFBVV95cUxPMU5QOVFweXJOdWcxNV9oUmc1bjRkemZHczZjdlFhWU9IZFFqNGhVWTJFSkMwT2FEVy1ZaVh1aElUN3c3cEpUdEJiVzlSamtzdW1DVFpnTTVCR0k2aVExa2p5Y3drTnhtczZia1BiUGJRWEVSMk5rQVNvSlh6MGJ6OWxrWVh0and1S0lqYlBhbkdvZ2xWdVA5SF9wc0xMLXpMVU8xbkYwZlFIckVpMkRKRUJFZmRQa2UzSHc?oc=5,,
 37a0fca34095,37a0fca34095,2026-12-02 00:00 UTC,"Policy, Legal & Compliance",Snyk,Snyk Blog,AI Security; Vulnerability Management,Article,CISA Just Warned About Agentic Offensive Frameworks: Here's What It Takes To Run One Safely,https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/,"Alongside these capability gains, we've seen a sharp rise in published CVE records: the CVE program published 48,244 vulnerability records in 2025 and 72,812 in the first three...","An AI pentester has to know when to stop
 
 On November 30th, CISA warned that attackers are using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. It says that it has “observed and responded to numerous incidents” involving them. These tools don’t change what attackers do, but they let attackers “operate at greater speed and scale”.
@@ -2864,7 +3366,6 @@ In 2022, Rockstar Games was hacked by an alleged member of the infamous Lapsus$ 
 The teen responsible was also linked to a series of extortion attacks on Nvidia, Uber, BT and EE.
 
 In June this year, it was revealed that scammers had registered a number of fake sites falsely claiming to offer early access to GTA 6 in return for crypto payments."
-7aacaae0ac04,7aacaae0ac04,2026-11-17 08:00 UTC,"Policy, Legal & Compliance",WWT,Google News: WWT,N/A,Article,Pentagon elevates AI as a ‘fundamental requirement’ for cybersecurity staff training,https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc3pJdmFiSi1ib0tuclBfdGNwdjE2TGI2TkZmUFczV1FDLXNMYkV3eS1icE80UjBoVzVPMmNDVVN3SEp6R01iUHBOd2dkWC1HbTNpenA4NjRUNFFGNVJMSl83NnlnTTl4bjF0emM3TG9oSi1PR25GTFptZHI4RHdTbEVQdkQwckFMTGg0?oc=5,,
 83a656bfb196,83a656bfb196,2026-11-17 00:00 UTC,"Policy, Legal & Compliance",,OpenAI Blog,N/A,Article,Strengthening NATO and allied cyber defenses with AI,https://openai.com/index/strengthening-nato-allied-cyber-defences-ai,,
 290eee764145,290eee764145,2026-11-16 12:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Code Security; Threat Intelligence,Article,FBI Highlights Growing Abuse of AI-Driven Pentesting Framework ARTEX,https://www.infosecurity-magazine.com/news/fbi-growing-abuse-ai-pentesting/,"Read more about ARTEX: India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses ARTEX Origins and LLM Integration ARTEX is an open-source, AI model-...","The FBI has warned of a growing number of malicious cyber intrusion campaigns leveraging the open-source, AI-powered penetration testing tool ARTEX.
 
@@ -2950,7 +3451,6 @@ Confident that every member of staff knows what is expected of them what the con
 Investigating suspected unauthorized access promptly and taking appropriate action if wrongdoing is established
 
 “Senior leaders should confirm that they have reviewed their organization’s approach in these areas within the past six months,” the ICO said. “Those who have not are expected to complete a review within the next three months. The responses will help shape the regulator’s next steps to respond to this issue and help protect patient’s privacy.”"
-3cd75d07d512,3cd75d07d512,2026-11-16 08:00 UTC,"Policy, Legal & Compliance",EY,Google News: EY,N/A,Article,2026 midterm elections shift control of Congress to Democrats,https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkNlOVI3RVcwdnR4NXJlSjB5YVlsVFJCWjlXMFJFV0VoVVdxQWktWUZObFR6NFE4QWpZajhFSjkwSld6QnVJa3luellUNFloV011Ny1vTURSRGxleWNGQ0d2YmhfZWZWVHpaejdRbmlaN1o3TmdxTGlOMFk5VnBocEpTT0hOcTBpcmJiQXJsbU5CZw?oc=5,,
 1c458096b94c,1c458096b94c,2026-11-12 10:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Threat and Exposure Management; Threat Intelligence,Article,NCSC Launches Cyber Adversary Testing to Boost Resilience,https://www.infosecurity-magazine.com/news/ncsc-cyber-adversary-testing-boost/,The UK’s leading cybersecurity agency has officially launched a new scheme designed to help providers of critical infrastructure to test and improve their cyber resilience,"The UK’s leading cybersecurity agency has officially launched a new scheme designed to help providers of critical infrastructure to test and improve their cyber resilience.
 
 The National Cyber Security Centre (NCSC) first trailed its Cyber Adversary Simulation (CyAS) scheme at the CYBERUK 2025 conference.
@@ -3503,6 +4003,7 @@ In the CERT-FR technical notice, the French Cyber Crises Coordination Center (C4
 
 This attribution does not include the cyber-attack on the French Blood Service (EFS) that occurred in early November."
 9d4fbff61bd4,9d4fbff61bd4,2026-11-10 09:00 UTC,"Policy, Legal & Compliance",,OpenAI Blog,N/A,Article,Closing the AI guidance gap in education,https://openai.com/index/closing-ai-guidance-gap-education,,
+424a8a882df4,424a8a882df4,2026-11-10 08:00 UTC,"Policy, Legal & Compliance",PwC,Google News: PwC,Compliance Management,Article,10 Companies Hiring Risk and Compliance Professionals,https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2drX1RZVDlHMWtUeDA5ZjJtQmhqcHlPRDZzYUZta1JrZC1DdFZGN0hRekQyMDc0N0k3Xzk5VmxNLXYwM1FvUUpPMjYzU2lDZmlscS1hbHNmdmRhcFpWdDBCUmJac1Z4U09LdlRVeHR5M3lsSDdVeGwycFB3U3k5ZG41bw?oc=5,,
 ee1ecf6ec03e,ee1ecf6ec03e,2026-11-10 03:38 UTC,"Policy, Legal & Compliance",Cloudflare,Cloudflare skills (commits/main),Other/General,Article,Point workers-best-practices Vitest guidance at @cloudflare/vitest-pl…,https://github.com/cloudflare/skills/commit/c9a7335f7e82b701108d4bdb17d7fbaab163cbd2,com/workers/testing/vitest-integration/migration-guides/migrate-to-vitest-plugin/index,"**Check**: test setup uses `@cloudflare/vitest-plugin` (it replaced `@cloudflare/vitest-pool-workers`; see [Migrate to Vitest plugin](https://developers.cloudflare.com/workers/testing/vitest-integration/migration-guides/migrate-to-vitest-plugin/index.md)). Tests cover nullable returns (e.g., KV `.get()` returning `null`)."
 cddc483a3a31,cddc483a3a31,2026-11-09 14:25 UTC,"Policy, Legal & Compliance",,Risky Business News,Vulnerability Management,Podcast,"Risky Bulletin: Pro-Kremlin hacktivists dox EU politicians, law enforcement",https://risky.biz/RBNEWS631/,"Risky Bulletin Podcast November 09, 2026 Risky Bulletin: Pro-Kremlin hacktivists dox EU politicians, law enforcement Presented by Catalin Cimpanu News Editor Claire Aird...","Risky Bulletin Podcast
 
@@ -3649,4 +4150,3 @@ They can also introduce serious security risks. In late 2025, it was discovered 
 All too often, these proxy services are beaconing out from employee devices brought into the workplace. App developers can embed software development kits (SDKs) provided by the residential proxy networks to monetize their software, allowing them to receive a small amount of money on each installation.
 
 As risky as residential proxies can be for unsuspecting end users, they are all too commonly found on government and corporate networks. In a webinar in January 2026, the proxy tracking service Spur found residential proxies in nearly 300 government owned and operated networks, 318 utility companies, 166 healthcare companies or hospitals, and 141 companies in banking and finance. In a blog post earlier this year, the security firm Infoblox said it discovered that fully 65% of its customer base was querying one or more residential proxy related domains."
-b952c6defcc4,b952c6defcc4,2026-11-04 08:00 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Defense Tech Guidance Moves Higher With a Dec. 11 Funding Deadline Ahead,https://news.google.com/rss/articles/CBMizAFBVV95cUxNMGdjQmtqRnV2MHpHc1BiQXpVSFlWbVlHZGpjeFBMLVpzMF9sV21YbGc3VEQyZHN0T2hmYnpTTF9KMFg3M0lCV2k4bjJSTWZWSXB3cnk2OGxfV0E1ZE1jS2FXYWsybjlGdE9SY3pDUEFXX2tpNWtOVkE5N1RqektrVXd5cDBiUGduMDNOY1BTZTRhN1ZQWWpyVVpoLUpUZDRMSlBiajhMRlNvem1MYjlGbmRMUFFkdm9XaVRSaVcxMXB3MDJlS216b2pqMkc?oc=5,,
