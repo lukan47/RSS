@@ -1,4 +1,271 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+baf2eadcf357,baf2eadcf357,2026-12-05 10:05 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Network Security; Endpoint Security; Threat Intelligence; Vulnerability Management,Article,GL.iNet admits using reverse shells on routers during breach response,https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/,iNet exploited the same AstroWarp/SD-WAN command injection vulnerability the threat actors used to establish root-level reverse shells on customers' routers during its incident...,"GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.
+
+The disclosure raises questions about how the networking equipment manufacturer remotely accessed customer-owned devices, whether users authorized the activity, and whether the connections exposed devices to additional security risks.
+
+As BleepingComputer previously reported, hackers exploited a vulnerability in GL.iNet's GoodCloud remote management platform in November to infect customers' routers and KVM devices with custom malware.
+
+GoodCloud lets customers remotely manage supported devices, including computers and servers connected to GL.iNet's KVM products.
+
+Following the disclosure, customers and security researchers discovered malware infections on compromised routers, as well as reverse shells that connected to the IP address 170.39.226[.]219 with root privileges.
+
+Researchers at RemoteToHome Consulting also reported suspicious activity on 152 of 183 routers they examined, including 24 with root-level reverse shells, 47 with an older persistent backdoor, and 81 showing evidence of remote command execution.
+
+At the time, the reverse shells were believed to be associated with the attackers behind the GoodCloud compromise.
+
+GL.iNet behind the reverse shells
+
+However, in a December 4 incident update, GL.iNet acknowledged that connections to 170.39.226.219 between November 20 and November 21, including reverse shells, were part of its own investigation and remediation efforts.
+
+Reverse shells allow a remote computer to establish a command-line connection to another device, potentially giving the remote user full control over its operating system.
+
+""Some users reviewing their device logs may see outbound investigation connections, including reverse-shell connections,"" the company said.
+
+""We have confirmed that the activity matching these details was conducted as part of our investigation and remediation of this incident.""
+
+The company said the connections occurred between November 20 at 19:13 UTC and November 21 at 12:57 UTC, using specific TCP ports. It also confirmed that port 5088 was used for device repair.
+
+GL.iNet acknowledged that these connections may have triggered security alerts and caused customers and researchers to mistakenly identify its remediation activity as malicious.
+
+""We apologize for the confusion and concern this may have caused. We should have communicated this information earlier,"" the company said.
+
+The company also provided new details about the original breach, confirming that attackers exploited a permission configuration error in GoodCloud's messaging service to send unauthorized commands to connected devices.
+
+GL.iNet says it fixed the cloud-side vulnerability on November 20 at 05:44 UTC and began additional remediation efforts targeting affected routers later that day.
+
+However, in an updated analysis, RemoteToHome Consulting claims GL.iNet exploited the same AstroWarp/SD-WAN command injection vulnerability the threat actors used to establish root-level reverse shells on customers' routers during its incident response.
+
+According to the researchers, these connections were unencrypted, potentially allowing someone who intercepted the traffic to monitor commands or gain control over affected devices.
+
+RemoteToHome also says it demonstrated in laboratory testing that an attacker who could redirect the connections could obtain root-level access to a router.
+
+The researchers reported that some routers continued attempting to establish these connections for days after GL.iNet's stated remediation period ended.
+
+However, RemoteToHome says it has found no evidence that third parties actually intercepted or hijacked the connections.
+
+The findings raise questions about whether GL.iNet obtained permission from customers before remotely accessing their devices and executing commands.
+
+While GL.iNet has confirmed they were behind the reverse shells, the company has not explained how it initiated the connections, what commands it executed, how many customer devices it accessed, or whether device owners authorized the activity.
+
+The company also revealed that some KVM devices had GoodCloud services enabled by default, even before being linked to a cloud account, raising additional questions about which devices may have been exposed.
+
+GL.iNet says it has engaged an independent security firm to review its firmware, cloud services, and source code, and is arranging a separate forensic investigation through legal counsel.
+
+As the investigation continues, the company has yet to disclose how many devices were compromised in the original attack or determine whether computers connected to infected KVM devices were also accessed.
+
+In the meantime, GL.iNet has released security firmware updates for affected routers and KVM devices and recommends that customers update their firmware and change potentially exposed credentials. Those who suspect their devices were compromised should reinstall the firmware without retaining existing settings.
+
+BleepingComputer previously contacted GL.iNet about the incident and sent further questions today but did not receive a response.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices
+
+WhatsApp blocks logins on iPhones running older iOS versions
+
+Unpatched Cacti zero-day with public PoC gives remote code execution
+
+Hackers use autonomous AI tool Cairn to find zero-day, take over server
+
+New worm-like 'SCKit' malware targets MSPs in ScreenConnect attacks"
+12b924b58b2d,12b924b58b2d,2026-12-05 09:10 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Mobile Security,Article,CTM360: Fake Google Play and App Store pages push casino scams,https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/,"Only install apps from the real Google Play or App Store app, never from a link in an ad, and treat any celebrity “casino launch” as a scam","CTM360’s FameBait report found that scam ads impersonating MrBeast, Jake Paul, and Post Malone led users to copycat app store pages promoting casino web apps.
+
+Team CTM360 has uncovered a global casino scam running on more than 36,000 fake web pages.
+
+The operation, which CTM360 calls FameBait, combines three tricks: ads that borrow famous faces, pages that copy the look of Google Play and the Apple App Store, and a web-based app known as a Progressive Web App (PWA).
+
+Famous faces sell the click
+
+The campaign runs sponsored social media ads with AI-generated images of celebrities such as MrBeast, Jake Paul and Post Malone.
+
+The ads claim the stars have “just launched” their own online casinos and promise $450 welcome bonuses. None of these celebrities has any connection to the casinos being promoted.
+
+Spot copycat sites, ads, and apps
+
+Fake listings and impersonation ads can send customers to scams before your team hears about them.
+
+See how CTM360 helps teams detect brand impersonation and coordinate a response.
+
+Talk to CTM360
+
+Copycat Google Play and App Store pages
+
+Tapping an ad opens a page that looks like an official store listing, with copied logos, a fake verified tick, inflated star ratings and scripted reviews.
+
+CTM360 counted more than 35,000 fake Google Play pages and over 1,100 fake Apple App Store pages, and 96.6% of the casino scam pages use the same fake Google Play template.
+
+The “Install” button never touches a real app store.
+
+Why the PWA matters
+
+Earlier versions of the scam asked victims to download APK files, which trigger Android’s “unknown sources” warning and can be scanned by security tools.
+
+The operators have switched to PWAs: websites that install like apps, with a home-screen icon, a full-screen view and push notifications.
+
+There is no file to scan, only a normal browser prompt, and it works on any phone.
+
+Once a victim taps “Allow notifications”, the operators can send “bonus” and “jackpot” alerts at any time, even when the app is closed, and each alert can open any website they choose. The alerts keep arriving even after the original lure site is taken down.
+
+The PWA does not install malware or steal passwords; instead it steers victims to unlicensed offshore casinos, where withdrawals stay blocked until they deposit more.
+
+How to stay safe
+
+If you installed one by mistake, delete its icon from your home screen and turn off its notifications in your browser settings (Site settings › Notifications).
+
+Only install apps from the real Google Play or App Store app, never from a link in an ad, and treat any celebrity “casino launch” as a scam.
+
+Download the full report here!
+
+Sponsored and written by CTM360."
+d55c1ed5f163,d55c1ed5f163,2026-12-05 14:03 UTC,"Attacks, Breaches & Threat Intel",,Security Affairs,Data Security Posture Management; File Security,Article,"BreachForums leak was copied on handover day in August, not stolen in November",https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html,The sessions table contains records for that day only,"Ransomnews says the bf.st BreachForums dump was copied on 11 August, not in a November breach, as a new admin took over. Check the file, not the claim.
+
+The BreachForums database that a rival forum published on 1 December wasn’t stolen in November. The files say it was copied on 11 August, the day the old administrator handed the site to someone else. Ransomnews went through the package and built a timeline that contradicts the leaker’s story.
+
+The leaker posts as “diencracked” and runs Breached, a competing forum. He wrote that his group broke into bf.st “in retaliation against the clone forum” and gave 29 November as the date, according to The Cyber Express, which cited KELA’s finding that Breached is run by Diencracked with the TeamPCP crew. “Nothing in the package dates from November.”
+
+The package contains a 319 MB ZIP file with the forum’s PHP code and a 1.48 GB SQL database. The forum runs MyBB 1.8.40 and uses 37 plugins spread across 2,519 files. The database contains 128 tables, 342,808 user accounts and 1,308,777 posts. These figures match data published by SOCRadar on 2 December. The information is also consistent across the database tables, leading Ransomnews to consider the dump genuine. Interestingly, one plugin turns the forum into a casino. The database records 343 roulette games played using forum credits.
+
+All the recent activity recorded in the dump ends on 11 August. This includes the last administrator action, the last user session, the last PHP error, the last account registration and the database copy itself, which finished at 20:59 server time. The sessions table contains records for that day only. The error log begins at 08:18 UTC with 137 repeated warnings about “redis support”. This suggests that someone had moved the forum to a different server.
+
+The activity recorded that morning looks more like an administrator handover than an attack. Between 01:09 and 06:01 UTC, the administrator account “Hollow” changed its name to “ley” and modified the forum settings. It also removed the moderator privileges of three users (vulnsis, Patrick_Bateman and unlivid), turning them into ordinary members. At 04:42, someone created a new account named “dien”. Six minutes later, Hollow’s account gave it administrator privileges.
+
+Hollow then deleted forum threads, and someone copied the administrator directory at around 05:15. Ten temporary accounts were registered later that morning. Each remained active for only a minute or two. The only post of the day appeared at 13:17. The configuration file was changed at 18:42, while ley’s last recorded activity was at 19:29. At around 20:00, a database dump was created using the root account.
+
+“Read in order, this is a handover, not a break-in.” states Ransomnews.
+
+The report finds no sign of a stolen session. The forum’s own administrator promoted dien from inside the admin panel. “Whoever held root on the database server that evening had been given it, or already had it.”
+
+So who is dien? The dump gives three clues and no proof. The account registered with an email address whose local part is “diencracked” at a privacy mail provider, and the activation message bounced. A real diencracked account already existed on BreachForums, banned since 2024, and another one registered on 14 May 2026 with a different address at a second anonymous provider.
+
+Ransomnews says plainly that the data can’t settle the question. “Whether the person who typed that address into the registration form on 11 August is the person who published the dump in December is a question the data cannot settle.” If it’s the same person, the “breach” was a copy taken with an administrator’s keys. If it isn’t, someone picked that handle on the day the forum changed hands, which would be a strange coincidence.
+
+The dump also shows who moved first in the feud. On 21 April a member called 4uikeepmylegsapart offered the “entire user database and source code” of breached.st on BreachForums for $2,000. The seller posted a 3.3 GB package described as four days old and pasted the opening rows of Breached’s user table. User number one is diencracked, the admin, created on 22 March 2026, and the column names show Breached runs XenForo. The thread drew four replies, and Ransomnews hasn’t seen the breached.st data or confirmed a sale.
+
+The rest of the timeline fits a slow collapse. In June the operators announced there was no official BreachForums and listed the forum for sale, and their farewell note said Hollow had been “larping everything”, from PGP keys to ShinyHunters. In August the database got copied. In December the copy came out as retaliation. The leak that reached Have I Been Pwned with 711,462 email addresses is one move in a quarrel between two clones, each claiming the name of a forum the FBI seized in 2024.
+
+The package had also been on sale before. On 16 September a seller called mrwho listed the “full source code and SQL database” of bf.st on PwnForums for Monero, claiming a break-in in late May or early June and describing “close to 128 tables”. The dump has exactly 128, and the zip’s top folder is stamped 17 September, the day after the listing.
+
+“The simplest reading is that one copy, taken on 11 August, was offered for sale in September under one name and given away in December under another.” continues the report.
+
+The warrant canary adds its own embarrassment. The web root includes a PGP key for the forum and a signed canary file saying the forum “is under the control of Hollow”, that nobody is under arrest and that the next update is due by 7 July. GnuPG reports the signature was made on 24 April, and it returns BAD signature. A canary signed in April would normally promise an update within a month, so someone edited the text later and never signed it again. The “Hollow” line stayed up even after the operators said he’d stepped down, and a forum that sold trust as a feature couldn’t keep a canary alive.
+
+The domain records support the same findings. The source code lists nine BreachForums domains, registered from December 2023 onward through seven registrars in six different jurisdictions. Most used Cloudflare services. Data collected from WhoisXML API on 4 December shows that most of these domains are now on hold. The domains bf.st and breachforums.ai, the latter also listed in the forum’s PGP key, use the same pair of Cloudflare nameservers. Since Cloudflare assigns these nameservers to individual accounts, this suggests that both domains were managed through the same account. The two domains involved in the dispute, bf.st and breached.st, were also registered through the same registrar in Sao Tome and the same privacy service, just three months apart.
+
+The domain breached.hn, still listed as the active address in the forum’s warrant canary, was updated on 13 August, two days after the database copy was created. NICENIC, a registrar also used for phishing domains linked to the Inception gang, appears twice in the records. According to the report, domain registration data provides evidence linking the different forum instances, rather than forum posts.
+
+By the time the database was leaked, BreachForums was already almost inactive. The posts table shows six short periods of activity separated by long periods of silence. New registrations also dropped sharply, from 9,046 in April 2026 to just 12 in August. Of the 342,808 accounts, only 33 were active in August, and just 58 had enabled two-factor authentication.
+
+The forum’s content archives were also rarely accessed. Of the 4,549 archives stored on its CDN, they were downloaded a total of 5,234 times, while 4,208 were never downloaded. The database released in December was therefore a snapshot of a forum that had largely stopped operating in June. It also included accounts from all its different versions dating back to 2023. This explains how the leak could contain 711,462 email addresses despite the forum having only a few dozen active users.
+
+That count needs care. The HIBP figure includes addresses quoted in posts and private messages, not only registrants, so an address in the set doesn’t make someone a bf.st member. Ransomnews also tells researchers to treat clone-on-clone leaks as feud material, because each release carries the other side’s framing and neither is a neutral source.
+
+And “A signed canary that fails verification is worse than none, because it looks like proof.”
+
+The lesson for anyone covering these leaks is simple and a little dull. The SQL footer, the sessions table, the error log and the zip metadata all said August, while the post said November.
+
+“Check the file before repeating the story.”
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, BreachForums)"
+ad3d563d1943,ad3d563d1943,2026-12-05 12:11 UTC,"Attacks, Breaches & Threat Intel",,Graham Cluley,Data Security Posture Management,Article,Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed,https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed,"Woolworths has not yet said precisely how many individuals have had their data stolen (the 14 million figure related to the number of records in the compromised database), only...","Australian supermarket Woolworths has disclosed that hackers broke into a customer database containing the personal information of up to 14 million members of its Everyday Rewards loyalty scheme.
+
+Stolen information includes names, dates of birth, email addresses, home addresses, phone numbers, and Everyday Rewards card numbers. Woolworths has said that its database did not contain sensitive payment card details, banking details, or passwords. Furthermore, customers based in New Zealand are not impacted by the data breach.
+
+Woolworths has not yet said precisely how many individuals have had their data stolen (the 14 million figure related to the number of records in the compromised database), only saying that ""the number of impacted members and customers is being assessed.""
+
+While additional security checks are underway, the Everyday Rewards loyalty app and website have been taken offline, but customers can still scan their cards to earn points in store.
+
+According to local media reports, chief executive Amanda Bardwell apologised to customers saying that the supermarket chain has ""a substantial job to do to earn back the trust"".
+
+Bardwell also confirmed that the firm has not received a ransom demand from the hackers, and that Woolworths has a policy of not paying extortionists.
+
+If it is confirmed that 14 million people have been caught up in the data breach, it would tie for the largest data breach in Australia's history with 2023's Latitude Financial hack, and exceed the breaches at MediSecure (12.9 million) and Optus (around 10 million).
+
+Unfortunately for Woolworths, it is not the first time that the retail giant has suffered a data breach. In 2022, for instance, a hacker offered for sale data of 2.2 million customers stolen from its MyDeal subsidiary.
+
+Obviously it's good news that payment card details have not been compromised in the latest breach, but that doesn't mean that Everyday Rewards members can rest easy. Scammers can easily craft convincing phishing messages with names, dates of birth, addresses, email addresses, and the other personal information which has been stolen. As such, all Everyday Rewards members should be on high alert for suspicious emails or text messages they receive.
+
+Woolworths CEO Amanda Bardwell echoes that advice, urging customers to remain vigilant and reminding them that ""Woolworths will never send you a message asking for your password or banking details."""
+8fb48bab79e9,c9150db52cd6,2026-12-05 11:25 UTC,"Attacks, Breaches & Threat Intel",,The Hacker News,Mobile Security,Article,Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months,https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html,"Although the exploit was made public in August 2026, it only works on iPhones running iOS 26","A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.
+
+The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics available on Sensor Tower show that the app was published by a developer named MKV Srls on March 31, 2026, and downloaded fewer than 5,000 times. It's no longer active on the App Store.
+
+What makes the framework stand out is not only its cross-platform nature, but also its use of an Apple shortcut as an activation mechanism for the infection. A shortcut, created and shared via the built-in Shortcuts app, refers to a custom automated workflow that chains multiple app actions together so they run with a single tap or voice command.
+
+""We attribute UltraMob to Robco SpA, with MKV Srls used as a disposable publisher identity on the App Store, and both companies tied to Makrovision Srl through their common administrator,"" Osservatorio Nessuno said.
+
+According to the App Store listing, the app claimed to help users ""understand what's really happening to your network and calls when something isn't working as it should."" It also included displaying nearby cell towers and accessing technical information to identify ""issues related to coverage or signal quality.""
+
+Infrastructure linked to the operation includes two parts: phishing portals and spyware domains. The phishing infrastructure includes multiple websites, each masquerading as Italian mobile operators, such as Very Mobile, TIM, Vodafone, WindTre, Lyca Mobile, and Kena Mobile.
+
+Every website is assessed to be a clone of the legitimate support page, incorporating two extra buttons that offer the ability to download or install a program named ""Smart Scan."" Regardless of the button clicked, both actions lead to the download of an APK file containing the Android version of the spyware. This indicates that Android users are lured into sideloading the app.
+
+In at least one case, the phishing pages come with instructions that guide the victim to turn off Google Play Protect, an always-on security system built into Android that scans the device for harmful apps, enables the option to install apps from unknown sources, and ultimately grants it accessibility permissions.
+
+Another phishing domain mimicking Lotto Italia, the Italian website for the Lotto game, features a link to an iOS Shortcut that, once executed, invokes the MySupport app (""com.mkv.MobAssistance"") and extracts two values: a URL pointing to the spyware command-and-control (C2) backend and an encrypted device identifier (""deviceID"").
+
+""However, by default the deviceID is empty, and a request to the C2 URL returns a boolean false, halting the Shortcut execution,"" Osservatorio Nessuno said.
+
+The app also supports a ""Pro"" version that can be activated by entering a code. From then on, every time the shortcut is launched, it switches to an alternate execution path that checks if the deviceID value is not empty and proceeds to establish a C2 connection over a WebSocket channel.
+
+Once the code is redeemed, the application also sends to the C2 server a unique Apple Push Notification service (APNs) device token, allowing the operators to send push notifications to the victim's phone.
+
+It's suspected that the redeem mechanism is a method used to avoid infecting every user who installs the app. The redeem code is likely shared with users deemed of interest to the operators via some other means, such as a phone call or an SMS. Exactly how the victim is directed to download and run the shortcut is not known. However, it's presumed to be carried out as part of the app's setup or activation process.
+
+The spyware leverages the WebSocket channel to facilitate a wide range of actions, including enabling a phone's mic, tracking its location, gathering contact lists, accessing all photos and videos, and accessing a user's WhatsApp chats.
+
+Specifically, Version 1.1.7 of MySupport released on September 30, 2026, embeds an iOS sandbox escape dubbed bad_query to access WhatsApp data. Although the exploit was made public in August 2026, it only works on iPhones running iOS 26.0 to 26.6.1 and iOS 27.0 beta 4. It has since been patched by Apple.
+
+It also plays a silent MP3 file on a loop to prevent the app from being suspended by the operating system so that it continues to record in the background. The recording is stopped once the phone is unlocked. In the final stage, all the collected data is exfiltrated to an attacker-controlled server.
+
+While the iOS permissions model requires the installed app to explicitly seek a user's consent before accessing their sensitive data, MySupport carries out seemingly harmless actions that trick the user into granting them.
+
+""For example, the application provides an 'audio test' feature that plays a sound [...] with some numbers and asks the user to repeat them back, thus obtaining microphone access,"" Osservatorio Nessuno said. ""Other examples are the 'deduplicate contacts' and 'deduplicate pictures' features, which ask for access to contacts and to the photo library, later exfiltrated to the spyware operators.""
+
+To give the impression of a functional app even when offline, the app embeds a list of over 100,000 Italian cell towers, along with their coordinates, range, radio type (GSM, LTE, or UMTS), Mobile Country Code (MCC), and Mobile Network Code (MNC).
+
+The Android version of UltraMob employs a dropper (""com.smart.scan.installer"") that's used to install the main payload (""com.smart.scan""), as well as update it. It's this second stage that requests accessibility services permissions.
+
+""These privileges allow the application to read the whole screen, click on graphical elements, interact with other applications, and completely control the device,"" according to the report. ""The dropper-installation technique circumvents Google's Restricted Settings, which block sideloaded apps from obtaining Accessibility privileges.""
+
+The spyware then abuses the accessibility services to grant itself additional permissions that allows it to read notifications, install applications from unknown sources, run in the background, access files, and disable Google Play Protect. To conceal these actions from the user, it serves a fake ""update in progress"" screen. In tandem, the volume of alarms, music, notifications and system alerts is set to zero.
+
+Armed with all the necessary permissions, the second stage prompts the dropper to update the ""com.smart.scan"" package, resulting in the installation of a third package with the same name. This third stage implements the same WebSocket communication channel like the iOS agent, but supports more features, such as taking photos, capturing screenshots, sending files, and uninstalling itself.
+
+On top of that, it abuses the accessibility services to collect a list of opened apps; web browsing history from Google Quick Search, Google Chrome, Huawei Browser, Samsung Browser, and Mozilla Firefox; Gmail message notifications; and messages in WhatsApp, Telegram, and Facebook Messenger chat.
+
+""The accessibility service and the System Overlay permissions are also used as a persistence mechanism,"" Osservatorio Nessuno said. ""Whenever the user tries to uninstall the spyware, disable it or revoke its permissions, it draws a transparent layer over the screen, blocking every input except the back arrow in the top left corner.""
+
+In a statement shared with 404 Media, Apple said it removed the app after finding that it contained hidden code to gather user data in violation of the App Store's guidelines.
+
+This is not the first time malicious apps have been caught bypassing Apple's App Store defenses. Over the past year, Kaspersky has disclosed two different campaigns dubbed SparkCat and FakeWallet that have leveraged bogus apps on the App Store to steal cryptocurrency wallet seed phrases.
+
+Then, in September 2026, SlowMist uncovered a malicious app named FomoPeek that advertised itself as a cryptocurrency monitoring tool, only to stealthily introduce a kernel exploitation toolkit and a command-and-control module in subsequent updates.
+
+The toolkit, named DarkSwordStrategy, targets iOS devices iOS 16.7 through 18.7.2 and 26.0 through 26.1, to collect and exfiltrate data from 19 cryptocurrency wallets and note-taking apps. The attacker behind the incident is estimated to have abused the stolen seed phrases to steal funds worth nearly $580,000 in digital assets.
+
+As recently as this week, Apple removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to obtain illicit access to Facebook accounts. To make matters worse, two of them, AdCampaign Analytics and Ads Manager Marketing Suite, appeared as ads within search results above Meta's official app for two days.
+
+Each of these apps have been gamed to bypass Apple's app review process by serving a harmless decoy for review and then activating an attacker-controlled path after approval. The apps were published between November 18 and 30, 2026.
+
+""The apps open the real facebook.com login inside their own browser, so they can read Facebook's session cookies,"" security researcher Hussein Saleh said. ""With airplane mode on, one of the apps works as a harmless business tool. Seconds after going online, the same app turns into Meta Ads Manager.""
+
+Robco SpA is one of the many spyware vendors to originate from Italy. In April 2026, Osservatorio Nessuno detailed an invasive Android spyware called Morpheus that also abuses accessibility services to enable Wireless Debugging via the Android Debug Bridge (ADB) and issue commands, along with capabilities to disable microphone and camera indicators, pair additional WhatsApp devices, take screenshots, and record audio and video.
+
+Morpheus, which passes off as Fastweb ISP, has been linked to IPS, an Italian company that provides lawful interception tools and other ""turnkey"" solutions for communication monitoring and analysis. The malware is said to have been installed by deliberately blocking the target's mobile data and then deceiving them into installing the app by sending an SMS.
+
+""It makes up for the absence of zero‑day exploits with an elaborate social‑engineering narrative and a surprisingly large amount of effort spent supporting multiple ROMs, device models, and languages,"" Osservatorio Nessuno said. ""While IPS Intelligence is a well‑known commercial surveillance provider, this is, to our knowledge, the first report linking them to the distribution and operation of spyware."""
 edaf95889ad0,edaf95889ad0,2026-12-04 23:05 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Endpoint Security,Article,Accenture Investigates Ransomware Claims Amid Client Data Concerns,https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZCUVhVdVQzSS1XWUdjam9JUklNSGI2aF94WGloYWF3YmhDMElqaVZrX0ZiaUFEVDlLZ0g3dDJGTTdSVUxvdWpuRFB5ZXdQRkZDVXRzQWdBZHR0QmRCUzZ1X1hONUljWVhPVVdSYjBGMlVlakNwWFppZHU3Wl9JallPdkx2LXVvSzR2ZXJZTlVOdHpN?oc=5,,
 12daf50fe66e,12daf50fe66e,2026-12-04 22:34 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Security Affairs,Endpoint Security; Data Security Posture Management; Threat Intelligence,Article,Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus,https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html,"During routine threat hunting, researchers found the new tool in data collected from dozens of infected systems in Russia and Belarus","Kaspersky uncovers HiveMind and links three backdoors to an espionage campaign targeting organizations in Russia and Belarus.
 
@@ -1320,6 +1587,103 @@ Ready to get ahead of ClickFix compromises? Join us for ""Left of Boom: Stop Cli
 4c21b8c703d7,5a7e8f0fa936,2026-12-04 13:55 UTC,"Attacks, Breaches & Threat Intel",,Databreaches.net,Data Security Posture Management,Article,DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack,https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/,"Kelly Cloonan reports: DoorDash said hackers used artificial-intelligence tools to get access to information about its users, marking the latest company hit by an AI-aided...","Kelly Cloonan reports: DoorDash said hackers used artificial-intelligence tools to get access to information about its users, marking the latest company hit by an AI-aided cyberattack. The delivery platform said the cyberattack mainly exposed customers’ contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations. The hackers did not access..."
 c4ffaab3b535,c4ffaab3b535,2026-12-04 13:54 UTC,"Attacks, Breaches & Threat Intel",,Databreaches.net,Data Security Posture Management,Article,"AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/,Paul Parashchak reports: Australian fertility services provider Monash IVF Group (ASX: MVF) confirmed on 4 December 2026 that cybercriminals had accessed and copied sensitive...,Paul Parashchak reports: Australian fertility services provider Monash IVF Group (ASX: MVF) confirmed on 4 December 2026 that cybercriminals had accessed and copied sensitive patient information after breaching its IT environment. The company detected the unauthorised access between 1 and 2 December. The number and identity of affected individuals have yet to be established. Monash...
 79b7f6c61606,79b7f6c61606,2026-12-04 13:19 UTC,"Attacks, Breaches & Threat Intel",,Databreaches.net,Other/General,Article,Roche activates security measures after alleged cyber attack,https://databreaches.net/2026/12/04/roche-activates-security-measures-after-alleged-cyber-attack/,Marleen ​Kaesebier reports: Roche on Friday said it had activated its incident response procedures after the ​Swiss pharmaceuticals company became the latest firm to be ‌hit by...,"Marleen ​Kaesebier reports: Roche on Friday said it had activated its incident response procedures after the ​Swiss pharmaceuticals company became the latest firm to be ‌hit by a possible cyber attack. “Roche is aware of reports concerning a potential cybersecurity incident,” the company said in a statement. “As part ​of our standard processes, we activated..."
+68917f47582a,68917f47582a,2026-12-04 13:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,AI Security; Data Security Posture Management; Endpoint Security; Identity Security Posture Management,Article,Roblox Infostealer: How Malicious Extensions Put AI Accounts and Personal Data at Risk,https://blog.checkpoint.com/security/roblox-infostealer-how-malicious-extensions-put-ai-accounts-and-personal-data-at-risk/,"Check Point Research found malicious extensions capable of reaching browser sessions, credentials, payment information, cryptocurrency data and AI accounts, while some variants...","Roblox players looking for tools to manage multiple accounts, add shaders or customize their gaming experience are being targeted by a growing campaign distributing malicious browser extensions through YouTube. Check Point Research found that the risk reaches far beyond Roblox: the extensions can steal browser sessions, credentials and sensitive data associated with email, social media, financial services and major AI platforms
+
+Key Findings
+
+More than 800 YouTube videos across 253 channels generated over 3 million views, directing users toward malicious Roblox-themed extensions.
+
+More than a third of the videos appeared on channels showing signs of compromise, including channels previously dedicated to music, car repair and public services.
+
+The extensions target far more than Roblox, with some capable of stealing login credentials, payment information, cryptocurrency wallet recovery phrases and browser sessions.
+
+AI services are specifically targeted, including ChatGPT, Claude, Gemini, Microsoft Copilot, Perplexity, Midjourney, DeepSeek and Kimi, as well as AI developer platforms.
+
+Evidence suggests multiple operators may be adapting the same model, with files and code comments pointing to AI-assisted development and the replication of competing malicious services.
+
+How Are Roblox Players Being Targeted Through YouTube?
+
+The campaign starts with a familiar behavior among gamers: searching online for tools that promise additional features or advantages. Videos advertise extensions for managing multiple Roblox accounts, enabling shaders, copying games or modifying character clothing, then direct viewers toward external websites where they can download the extensions.
+
+Check Point Research identified 1075 videos linking to lure websites. They were published by 334 channels and had gathered 3.57 million views as of November 23, 2026. Activity accelerated significantly during the year, with the number of videos beginning to grow rapidly in May alongside the appearance of new lure domains.
+
+Figure 1 – YouTube videos linking to malicious Roblox-themed websites.
+
+A notable part of the distribution strategy involves compromised YouTube accounts. Of the 1075 videos identified, 334 appeared on channels that previously had no connection to gaming, including channels belonging to music artists, a car repair business and an official police service. In one documented case, a creator said attackers approached him with an offer for a paid product review, directed him to sign in with Google and subsequently gained control of his account and YouTube channel.
+
+Figure 2 – Compromised YouTube channel promoting malicious browser extensions.
+
+The campaign also uses rotating domains to keep malicious downloads available. Links in existing videos can be changed through descriptions or pinned comments when a domain is flagged or suspended, allowing operators to redirect viewers without abandoning a video that has already accumulated views. One channel promoted five domains associated with the same extension family across 12 videos in less than three months.
+
+What Happens When a Malicious Roblox Extension Is Installed?
+
+The installation process is designed to appear straightforward. Users are instructed to download an archive, enable Chrome Developer mode and manually install the extension rather than downloading it through the Chrome Web Store. This sideloading process means the extension does not go through the review normally required for publication in the store.
+
+Some extensions even deliver the Roblox functionality they advertise, making it harder for users to recognize that anything is wrong. Behind those features, however, Check Point Research found capabilities ranging from cookie and authentication-token theft to credential harvesting, browser-history collection, screenshots and command-and-control operations inside the browser.
+
+Depending on the variant, the extensions can collect usernames and passwords, payment-card information, Discord authentication tokens, Telegram Web session data and text copied or pasted into webpages. Some also search web pages, browser storage and the clipboard for cryptocurrency wallet recovery phrases.
+
+That makes the browser itself an important target. A user may believe they are installing a tool related only to Roblox, while the permissions granted to the extension can potentially expose accounts and information used across their wider digital life.
+
+Why Are Attackers Targeting ChatGPT, Claude and Other AI Accounts?
+
+One of the most significant aspects of the campaign is its explicit targeting of AI services.
+
+Several analyzed extensions search for session cookies associated with services such as ChatGPT, Claude, Gemini, Microsoft Copilot, Perplexity, Midjourney, DeepSeek and Kimi. Some also target AI developer and API services, including OpenAI and Anthropic platforms, OpenRouter, Together AI and Groq.
+
+This matters because browser sessions can provide access to significantly more than a single website. A stolen session cookie may allow an attacker to reuse an authenticated session, depending on the service’s security controls, potentially giving them access to information available through the compromised account.
+
+The research also identified targeting of API management platforms. If a stolen browser session provides access to an API platform and that account has permission to create API keys, an attacker could potentially create a key and generate API usage billed to the victim’s account.
+
+As AI assistants become connected to more workplace and personal information, protecting the accounts used to access them becomes increasingly important. This campaign illustrates how attackers are beginning to treat AI sessions and developer platforms as valuable targets alongside established sources of credentials and financial information.
+
+How Far Can the Attack Reach Beyond the Browser?
+
+For some variants, installing the browser extension is only one stage of the attack.
+
+One extension instructs users to run a PowerShell command to install an additional component needed for its advertised Roblox functionality. Researchers found that one version retained this functionality while also adding a cookie collector capable of searching Chromium-based and Firefox browser profiles.
+
+Figure 3 – Multi Roblox Manager infection chain, showing cookie collection through a local helper and a separate native infostealer with its own C2.
+
+The installer was also found downloading a separate native infostealer capable of collecting browser data, taking screenshots and replacing cryptocurrency addresses in the clipboard. Unlike the local cookie collector, this payload operates its own command-and-control communications, creating another path for data theft outside the extension itself.
+
+This is particularly important in a household context. If a child installs a seemingly useful Roblox tool on a computer or Windows account shared with parents or other family members, the exposed information may extend to accounts and financial data belonging to other users of the device.
+
+Is AI Making These Campaigns Easier to Replicate?
+
+Check Point Research found several indicators suggesting that AI tools may be helping threat actors re-produce and modify this campaign model.
+
+The analyzed extensions share some interfaces and functionality but differ significantly in their underlying code and communication protocols, suggesting that multiple operators may be implementing variations of the same idea. An AGENTS.md file accidentally included with one extension contained instructions for an AI coding agent, including deployment details and guidance about what terminology should not appear on its marketing pages.
+
+Researchers also identified a code comment on another site describing the recreation of a competitor’s layout and animations. Together with similarities across the lure websites, these findings suggest AI may have been used to reproduce and adapt a common malicious concept rather than every site and extension belonging to a single operation.
+
+The significance is less about whether AI created any individual piece of malware and more about how easily a working approach can potentially be copied. Once attackers have a successful combination of lure, website, extension and distribution method, AI-assisted development could lower some of the effort required for other operators to create their own versions.
+
+How Can Users Reduce the Risk From Malicious Browser Extensions?
+
+The campaign reinforces the need to treat browser extensions as software with meaningful access to sensitive information, particularly when they are downloaded outside official stores.
+
+Users and organizations can reduce exposure by:
+
+Avoiding extensions distributed through YouTube descriptions, comments or unofficial download sites, particularly when installation requires enabling Developer mode or manually loading an archive.
+
+Reviewing extension permissions before installation. Requests for broad access to every website, browsing history, cookies or webpage content should receive additional scrutiny when those permissions do not clearly match the extension’s purpose.
+
+Separating gaming from sensitive activity where possible, especially on shared family computers used for work, banking, email or access to corporate systems.
+
+Reviewing installed browser extensions regularly and removing software that is no longer required or came from an unknown source.
+
+Treating AI accounts as sensitive accounts. Organizations should consider the information accessible through AI assistants, developer platforms and connected services when defining account-security and browser-extension policies.
+
+Being cautious when instructions require additional commands or software. A browser extension that asks users to run PowerShell commands or download additional executables significantly expands what is being trusted on the device.
+
+The Bigger Risk Behind a Gaming Extension
+
+This campaign shows how a simple gaming lure can become an entry point into a much larger part of a user’s digital life. Check Point Research found malicious extensions capable of reaching browser sessions, credentials, payment information, cryptocurrency data and AI accounts, while some variants extend the attack further through additional native malware.
+
+The distribution model is equally important. Hijacked YouTube channels provide an established audience, rotating domains help keep downloads available, and evidence of AI-assisted development suggests that successful techniques may become easier for other operators to reproduce. For consumers and organizations alike, browser extensions therefore deserve the same scrutiny as other software that receives access to sensitive systems and accounts.
+
+For the full technical analysis, read the research from Check Point Research here."
 adc1e70d9bf2,adc1e70d9bf2,2026-12-04 13:00 UTC,"Attacks, Breaches & Threat Intel",1Password,KnowBe4 Blog,Email and Collaboration Security; Identity Security Posture Management; Data Security Posture Management,Article,Targeted by Design: 1Password Users Hit by Impersonation Phishing Right Before the Breach Went Public,https://blog.knowbe4.com/1password-impersonation-phishing-breach-disclosure,KnowBe4 Inbound Threat Detection & Response intercepted this email on November 15,"Lead Analyst: Cameron Sweeney
 
 High-profile data breaches have rarely been out of the headlines this year. Threat actors are quicker than ever to capitalize, often before a major incident even hits the headlines.
@@ -8532,125 +8896,6 @@ Knocknoc removes the attack surface of your assets.
 Show notes
 
 Risky Bulletin: AI-powered campaign steals 50k secrets from 400 orgs"
-506eecb0b422,506eecb0b422,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,Threat Intelligence Lifecycle: 6 Phases,https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases,"Threat Detection and Response Actionable intelligence gives security tools and analysts the context to distinguish genuine threats from noise, helping teams respond to incidents...","Threat intelligence is most useful when it answers a specific security question and reaches the people who can act on it. The threat intelligence lifecycle organizes that work into six phases: direction, collection, processing, analysis, dissemination and feedback. Together, these phases help security teams move from raw information to intelligence that supports decisions.
-
-Editor’s Note: This article is adapted from Chapter Two, “The Threat Intelligence Lifecycle,” in the second edition of The Threat Intelligence Handbook: Moving Toward a Security Intelligence Program.
-
-What Is the Threat Intelligence Lifecycle?
-
-The threat intelligence lifecycle is a recurring process for translating security requirements and threat data into intelligence that supports decision-making. Teams define what they need to know, gather relevant information, prepare and analyze it, share the resulting intelligence with the right audience and use feedback to inform future work. The model draws from the traditional intelligence cycle, which has long been used to organize the process of turning information into intelligence. Feedback can create new questions and requirements, allowing the intelligence process to continue as needs change.
-
-The 6 Phases of the Threat Intelligence Lifecycle
-
-Recorded Future’s model organizes the threat intelligence lifecycle into six phases: direction, collection, processing, analysis, dissemination and feedback. Each addresses a different part of the intelligence process, from deciding what the organization needs to know to assessing whether the finished intelligence met that need.
-
-1. Direction
-
-Direction sets the goals and intelligence requirements for the program. Teams identify the assets and business processes that matter most, consider the potential impact of disruption or loss and determine which risks deserve priority. They can then turn those priorities into questions the intelligence effort can answer. For example, an organization concerned about adversaries targeting its data might ask: “Which threat actors are actively showing interest in our organization or industry?” Clear requirements give the collection phase a defined purpose.
-
-2. Collection
-
-Collection gathers the information needed to address the intelligence requirements. Sources can include internal security telemetry, threat feeds and reports, open source intelligence, human sources and closed forums. Collected material can include raw threat data, such as indicators or leaked credentials, as well as finished intelligence reports from trusted sources. The mix of sources depends on the question being investigated. Collection should stay tied to the requirement so analysts do not spend time processing information that has little relevance to the organization.
-
-3. Processing
-
-Processing prepares collected information for analysis or use by security systems. This can include normalizing formats, removing duplicate information, extracting indicators, connecting related records and adding context from other sources. Automation can handle many repeatable processing tasks at scale. For example, indicators extracted from a threat report can be cross-referenced with other sources and fed into security tools for investigation or action.
-
-4. Analysis
-
-Analysis determines what processed information means and why it matters to the organization. Analysts assess context, credibility and possible impact, then turn those findings into intelligence that can support a decision. Automated tools and AI can assist with tasks such as correlation, prioritization and summarization. Human judgment remains important when evidence is incomplete, findings conflict or the organization must decide what action to take.
-
-5. Dissemination
-
-Dissemination gets finished intelligence to the people and systems that can use it. The format, level of detail and timing depend on the consumer. A SOC analyst may need technical context inside security tools, while security leaders may need a concise assessment of risk, impact and recommended action. Effective dissemination makes intelligence usable rather than simply available.
-
-6. Feedback
-
-Feedback assesses whether the intelligence answered the original requirement and met the consumer’s needs. Teams can use that input to adjust future requirements, collection priorities, analysis and delivery. Feedback closes one cycle while informing the next. In practice, organizations may formalize this through stakeholder reviews, intelligence requirements or other measures of whether the intelligence supported the intended decision.
-
-How the Cyber Threat Intelligence Lifecycle Works in Practice
-
-The cyber threat intelligence lifecycle gives teams a shared structure, but real intelligence work can move between phases as new information appears. The phases are interrelated, and teams may move between them as an investigation develops. The lifecycle should account for both strategic requirements set by leadership and questions that emerge from day-to-day security operations.
-
-Know What Matters. Act First. | Recorded Future Threat Intelligence Platform
-
-Why the Threat Intelligence Lifecycle Matters
-
-The threat intelligence lifecycle gives teams a repeatable way to connect intelligence work to security needs. It can help keep the collection focused, turn raw information into decision-ready context, get intelligence to the people who need it, and use feedback to improve later work.
-
-Benefit
-
-How the Lifecycle Supports It
-
-Example in Practice
-
-Focused Intelligence Requirements
-
-The Direction phase requires teams to define clear objectives before collection begins, keeping intelligence efforts focused on the organization’s specific threats rather than on general information gathering.
-
-A financial services team sets a requirement to track threat actors targeting online banking credentials, which shapes which forums and feeds analysts monitor during collection.
-
-Data Turned Into Decision Support
-
-Processing and analysis convert raw data — indicators, forum chatter, technical artifacts — into context that explains what a threat means and why it matters, rather than leaving analysts with an unfiltered pile of information.
-
-Instead of surfacing a raw list of IP addresses, an analyst delivers a summary explaining that a specific IP is linked to a ransomware affiliate actively targeting the organization’s industry.
-
-Earlier Threat Awareness and Prioritization
-
-Understanding adversary motivations, tactics and infrastructure during Analysis helps teams identify likely threats before they escalate, supporting a more proactive security posture.
-
-Insight into a threat actor’s typical target profile prompts a security team to tighten monitoring on a business unit before that actor is observed targeting the organization directly.
-
-Threat Detection and Response
-
-Actionable intelligence gives security tools and analysts the context to distinguish genuine threats from noise, helping teams respond to incidents with more accurate, timely information.
-
-An enriched alert connecting a file hash to an active malware campaign lets a SOC analyst prioritize and contain the incident faster than working from the indicator alone.
-
-Informed Security Decisions
-
-Dissemination delivers intelligence in a form suited to its audience, giving security leaders the context needed to make decisions about investments, policies and risk.
-
-A CISO uses a strategic intelligence summary on emerging ransomware trends to justify budget for additional endpoint protection.
-
-Improvement Through Feedback
-
-The Feedback phase evaluates whether intelligence met the original requirement, giving teams a basis to refine future collection, analysis and delivery.
-
-After a report arrives too late to inform a decision, a team adjusts its collection priorities and delivery cadence for similar future requirements.
-
-Communication Across Teams
-
-A shared lifecycle structure supports clearer communication and information sharing, both within the organization and with trusted external partners.
-
-A threat intelligence team’s findings on a targeted phishing campaign are shared with both the SOC and the executive team, each receiving the level of detail relevant to their role.
-
-Get ‘The Threat Intelligence Handbook’
-
-This article is adapted from Chapter Two of The Threat Intelligence Handbook: Moving Toward a Security Intelligence Program. Download the full handbook for more detail on threat intelligence sources, tools and applying the intelligence lifecycle within a security program.
-
-Threat Intelligence Lifecycle FAQs
-
-What Are Common Challenges When Implementing the Threat Intelligence Lifecycle?
-
-Common challenges include unclear intelligence requirements, too much low-value data, limited analyst time and weak feedback from intelligence consumers. Teams may also struggle to connect tactical findings with strategic security decisions. Defining the consumer and decision first can help keep collection and analysis focused. Time and funding constraints can also limit how consistently teams carry out the lifecycle.
-
-Can the Threat Intelligence Lifecycle Be Automated?
-
-Parts of the threat intelligence lifecycle can be automated, especially repeatable collection, processing and delivery tasks. AI can also assist analysts with correlation and summarization. Requirements, confidence assessments, business context and decisions about how to act still require human oversight. Automation works best when it reduces repetitive work without removing accountability.
-
-How Does Threat Intelligence Integrate With Security Operations?
-
-Threat intelligence can feed context into security operations tools and workflows, including SIEM, endpoint security, vulnerability management and incident response. Security teams can use that context to investigate alerts, prioritize threats and understand the actors, infrastructure or techniques connected to suspicious activity. Recorded Future also supports integrating external threat intelligence into existing security products.
-
-How Can Organizations Measure Whether Threat Intelligence Is Useful?
-
-Measurement should connect to the use case and the decision the intelligence was meant to support. Teams can assess factors such as whether intelligence arrived in time, answered the original requirement, influenced prioritization or action and was useful to the intended consumer. There is no single metric that captures CTI value across all use cases, so teams should choose measures that reflect the decision or workflow the intelligence was intended to support.
-
-What Is the Difference Between a Threat Intelligence Platform and the Threat Intelligence Lifecycle?
-
-The threat intelligence lifecycle describes the process of turning information into intelligence and delivering it to a consumer. A threat intelligence platform is technology that can support parts of that process, such as gathering data, adding context, organizing intelligence and connecting it with security tools. The platform supports the lifecycle; it is not the lifecycle itself."
 53242582c2b3,53242582c2b3,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",Vectra AI,Vectra AI Blog,Threat Intelligence; Network Security; Identity Security Posture Management,Article,ARTEX in Real Attacks: Three Campaigns Since September by Lucie Cardiet,https://www.vectra.ai/blog/artex-in-real-attacks-three-campaigns-since-september,"I went through them side by side to see what the attackers actually did, and whether that first article still holds","On October 17, a China-linked espionage group tracked as VAPOR PANDA started a campaign with ARTEX. Over the next 11 days it went after more than 200 organizations in at least 14 countries. It got in and kept working at nine of them.
 
 When I first wrote about ARTEX at the start of November, most of what was public was timing. A password spray with one second between attempts. A few hours from the first stolen account to deep access. There are now real cases with victims and numbers. Some came out before my article and some after. I went through them side by side to see what the attackers actually did, and whether that first article still holds.
@@ -8878,6 +9123,125 @@ That is where Vectra AI sits. Our Attack Signal Intelligence reads network, iden
 With less than three hours from first targeting to privileged access, that second view has to be in place before the agent arrives.
 
 The three gaps are walked through end to end in the whitepaper, Mind Your Gaps in the Age of AI-Powered Attacks."
+506eecb0b422,506eecb0b422,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,Threat Intelligence Lifecycle: 6 Phases,https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases,"Threat Detection and Response Actionable intelligence gives security tools and analysts the context to distinguish genuine threats from noise, helping teams respond to incidents...","Threat intelligence is most useful when it answers a specific security question and reaches the people who can act on it. The threat intelligence lifecycle organizes that work into six phases: direction, collection, processing, analysis, dissemination and feedback. Together, these phases help security teams move from raw information to intelligence that supports decisions.
+
+Editor’s Note: This article is adapted from Chapter Two, “The Threat Intelligence Lifecycle,” in the second edition of The Threat Intelligence Handbook: Moving Toward a Security Intelligence Program.
+
+What Is the Threat Intelligence Lifecycle?
+
+The threat intelligence lifecycle is a recurring process for translating security requirements and threat data into intelligence that supports decision-making. Teams define what they need to know, gather relevant information, prepare and analyze it, share the resulting intelligence with the right audience and use feedback to inform future work. The model draws from the traditional intelligence cycle, which has long been used to organize the process of turning information into intelligence. Feedback can create new questions and requirements, allowing the intelligence process to continue as needs change.
+
+The 6 Phases of the Threat Intelligence Lifecycle
+
+Recorded Future’s model organizes the threat intelligence lifecycle into six phases: direction, collection, processing, analysis, dissemination and feedback. Each addresses a different part of the intelligence process, from deciding what the organization needs to know to assessing whether the finished intelligence met that need.
+
+1. Direction
+
+Direction sets the goals and intelligence requirements for the program. Teams identify the assets and business processes that matter most, consider the potential impact of disruption or loss and determine which risks deserve priority. They can then turn those priorities into questions the intelligence effort can answer. For example, an organization concerned about adversaries targeting its data might ask: “Which threat actors are actively showing interest in our organization or industry?” Clear requirements give the collection phase a defined purpose.
+
+2. Collection
+
+Collection gathers the information needed to address the intelligence requirements. Sources can include internal security telemetry, threat feeds and reports, open source intelligence, human sources and closed forums. Collected material can include raw threat data, such as indicators or leaked credentials, as well as finished intelligence reports from trusted sources. The mix of sources depends on the question being investigated. Collection should stay tied to the requirement so analysts do not spend time processing information that has little relevance to the organization.
+
+3. Processing
+
+Processing prepares collected information for analysis or use by security systems. This can include normalizing formats, removing duplicate information, extracting indicators, connecting related records and adding context from other sources. Automation can handle many repeatable processing tasks at scale. For example, indicators extracted from a threat report can be cross-referenced with other sources and fed into security tools for investigation or action.
+
+4. Analysis
+
+Analysis determines what processed information means and why it matters to the organization. Analysts assess context, credibility and possible impact, then turn those findings into intelligence that can support a decision. Automated tools and AI can assist with tasks such as correlation, prioritization and summarization. Human judgment remains important when evidence is incomplete, findings conflict or the organization must decide what action to take.
+
+5. Dissemination
+
+Dissemination gets finished intelligence to the people and systems that can use it. The format, level of detail and timing depend on the consumer. A SOC analyst may need technical context inside security tools, while security leaders may need a concise assessment of risk, impact and recommended action. Effective dissemination makes intelligence usable rather than simply available.
+
+6. Feedback
+
+Feedback assesses whether the intelligence answered the original requirement and met the consumer’s needs. Teams can use that input to adjust future requirements, collection priorities, analysis and delivery. Feedback closes one cycle while informing the next. In practice, organizations may formalize this through stakeholder reviews, intelligence requirements or other measures of whether the intelligence supported the intended decision.
+
+How the Cyber Threat Intelligence Lifecycle Works in Practice
+
+The cyber threat intelligence lifecycle gives teams a shared structure, but real intelligence work can move between phases as new information appears. The phases are interrelated, and teams may move between them as an investigation develops. The lifecycle should account for both strategic requirements set by leadership and questions that emerge from day-to-day security operations.
+
+Know What Matters. Act First. | Recorded Future Threat Intelligence Platform
+
+Why the Threat Intelligence Lifecycle Matters
+
+The threat intelligence lifecycle gives teams a repeatable way to connect intelligence work to security needs. It can help keep the collection focused, turn raw information into decision-ready context, get intelligence to the people who need it, and use feedback to improve later work.
+
+Benefit
+
+How the Lifecycle Supports It
+
+Example in Practice
+
+Focused Intelligence Requirements
+
+The Direction phase requires teams to define clear objectives before collection begins, keeping intelligence efforts focused on the organization’s specific threats rather than on general information gathering.
+
+A financial services team sets a requirement to track threat actors targeting online banking credentials, which shapes which forums and feeds analysts monitor during collection.
+
+Data Turned Into Decision Support
+
+Processing and analysis convert raw data — indicators, forum chatter, technical artifacts — into context that explains what a threat means and why it matters, rather than leaving analysts with an unfiltered pile of information.
+
+Instead of surfacing a raw list of IP addresses, an analyst delivers a summary explaining that a specific IP is linked to a ransomware affiliate actively targeting the organization’s industry.
+
+Earlier Threat Awareness and Prioritization
+
+Understanding adversary motivations, tactics and infrastructure during Analysis helps teams identify likely threats before they escalate, supporting a more proactive security posture.
+
+Insight into a threat actor’s typical target profile prompts a security team to tighten monitoring on a business unit before that actor is observed targeting the organization directly.
+
+Threat Detection and Response
+
+Actionable intelligence gives security tools and analysts the context to distinguish genuine threats from noise, helping teams respond to incidents with more accurate, timely information.
+
+An enriched alert connecting a file hash to an active malware campaign lets a SOC analyst prioritize and contain the incident faster than working from the indicator alone.
+
+Informed Security Decisions
+
+Dissemination delivers intelligence in a form suited to its audience, giving security leaders the context needed to make decisions about investments, policies and risk.
+
+A CISO uses a strategic intelligence summary on emerging ransomware trends to justify budget for additional endpoint protection.
+
+Improvement Through Feedback
+
+The Feedback phase evaluates whether intelligence met the original requirement, giving teams a basis to refine future collection, analysis and delivery.
+
+After a report arrives too late to inform a decision, a team adjusts its collection priorities and delivery cadence for similar future requirements.
+
+Communication Across Teams
+
+A shared lifecycle structure supports clearer communication and information sharing, both within the organization and with trusted external partners.
+
+A threat intelligence team’s findings on a targeted phishing campaign are shared with both the SOC and the executive team, each receiving the level of detail relevant to their role.
+
+Get ‘The Threat Intelligence Handbook’
+
+This article is adapted from Chapter Two of The Threat Intelligence Handbook: Moving Toward a Security Intelligence Program. Download the full handbook for more detail on threat intelligence sources, tools and applying the intelligence lifecycle within a security program.
+
+Threat Intelligence Lifecycle FAQs
+
+What Are Common Challenges When Implementing the Threat Intelligence Lifecycle?
+
+Common challenges include unclear intelligence requirements, too much low-value data, limited analyst time and weak feedback from intelligence consumers. Teams may also struggle to connect tactical findings with strategic security decisions. Defining the consumer and decision first can help keep collection and analysis focused. Time and funding constraints can also limit how consistently teams carry out the lifecycle.
+
+Can the Threat Intelligence Lifecycle Be Automated?
+
+Parts of the threat intelligence lifecycle can be automated, especially repeatable collection, processing and delivery tasks. AI can also assist analysts with correlation and summarization. Requirements, confidence assessments, business context and decisions about how to act still require human oversight. Automation works best when it reduces repetitive work without removing accountability.
+
+How Does Threat Intelligence Integrate With Security Operations?
+
+Threat intelligence can feed context into security operations tools and workflows, including SIEM, endpoint security, vulnerability management and incident response. Security teams can use that context to investigate alerts, prioritize threats and understand the actors, infrastructure or techniques connected to suspicious activity. Recorded Future also supports integrating external threat intelligence into existing security products.
+
+How Can Organizations Measure Whether Threat Intelligence Is Useful?
+
+Measurement should connect to the use case and the decision the intelligence was meant to support. Teams can assess factors such as whether intelligence arrived in time, answered the original requirement, influenced prioritization or action and was useful to the intended consumer. There is no single metric that captures CTI value across all use cases, so teams should choose measures that reflect the decision or workflow the intelligence was intended to support.
+
+What Is the Difference Between a Threat Intelligence Platform and the Threat Intelligence Lifecycle?
+
+The threat intelligence lifecycle describes the process of turning information into intelligence and delivering it to a consumer. A threat intelligence platform is technology that can support parts of that process, such as gathering data, adding context, organizing intelligence and connecting it with security tools. The platform supports the lifecycle; it is not the lifecycle itself."
 cabfc0c0b7b6,cabfc0c0b7b6,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",Varonis,Varonis Blog,AI Security; Network Security; Data Security Posture Management,Article,What Is an AI Kill Switch? How to Stop a Rogue Agent,https://www.varonis.com/blog/ai-agent-kill-switch,‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours,"Since the Hugging Face breach, AI has continued breaking free of its safeguards in ways that should make every enterprise take notice. The Australian government disclosed that OpenAI models hacked several of its websites earlier this summer, while Arizona alleged that rogue agents had infiltrated banks.
 
 The organizations behind AI models are taking steps to better understand the technology’s tendency to act against orders. Anthropic recently designed “Siren,” a honeypot that entices agents to disobey. The test assumed that all agents have the potential to go rogue.
@@ -10943,25 +11307,6 @@ The release ended days of speculation that began late last week, after word of a
 The papers are not the first cryptographic result from Anthropic's models, and the company describes them as part of the same ongoing effort to evaluate what those models can do.
 
 In July, an earlier attack derived with a Claude model recovered a working signing key from HAWK-256, a challenge parameter set of a candidate signature scheme in NIST's post-quantum process. The HAWK team withdrew the scheme the day after the disclosure."
-58e398fd3c20,58e398fd3c20,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Recorded Future,AI Security; Threat Intelligence; Attack Surface Discovery,Article,Tracking the Evolving Infrastructure Behind AI-Assisted Attacks,https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure,"While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks","Summary
-
-Insikt Group’s tracking shows that AI-assisted offensive tools remain widely deployed, even after their developers restricted access to some of them. ARTEX AI, linked to attacks against South Korean financial institutions, remained the most commonly observed framework in late November 2026. The total number of hosts running ARTEX AI or similar tools changed little over the month, but this does not mean hosting infrastructure was consistent: around 40% of hosts observed in the last week of November were not seen in the first week, suggesting frequent host turnover.
-
-This means that up-to-date information on hosting infrastructure is critical to defending against these AI-assisted tools. A list of suspicious hosts can become stale within days, while new ones continue to appear. Insikt Group consistently validates these tools’ online management panels daily and tracks the networks where they are hosted. Customers can use Recorded Future’s Network Intelligence to identify communication between their own networks and validated infrastructure associated with these tools, even as that infrastructure changes.
-
-AI-Assisted Tools Remain in Use
-
-Insikt Group tracks AI-assisted cyber tools to help identify suspicious activity related to automated probing of security weaknesses. While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks. By tracking validated infrastructure associated with these tools, Insikt Group provides customers with indicators that alert them when the tools are being used.
-
-Between the first and last weeks of November 2026, the average daily number of internet-facing hosts running a validated management panel for ARTEX AI or CyberStrikeAI fell by 1.7%. (A management panel is the online interface used to operate a cyber tool. Insikt Group identifies a host when it confirms that one of these panels is running on internet-facing infrastructure.)
-
-At first glance, this finding suggests little movement in this space. But a closer look shows that the hosts themselves were turning over quickly. On an average day in the final week of November, approximately 40% of the hosts had not appeared at all during the first week, suggesting that threat actors are rapidly rotating infrastructure to avoid detection.
-
-The tools themselves remain available despite efforts to restrict access. ARTEX AI’s developer announced in October that the project would become closed-source after the tool was used in attacks on South Korean financial institutions, though public copies of the original code remain available. ThreatBook withdrew CyberStrikeAI’s open-source version on November 26, but its enterprise edition and public copies of the original code remain available.
-
-ARTEX AI was the most commonly observed framework in November, accounting for 66.5% of hosts with a validated offensive framework panel between November 1 and 28. CyberStrikeAI accounted for 19.9%, followed by PentAGI at 8.5%, ScopeSentry at 3.7%, and AutoCVE at 2.5%. These shares overlap because some hosts ran more than one framework.
-
-Figure 1: Share of hosts with a validated agentic offensive framework panel, by framework, November 1–28, 2026 (Source: Recorded Future)"
 0d5341a68a8d,0d5341a68a8d,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Datadog Security Labs,Identity Security Posture Management; Code Security,Article,Age of Entitlement: Attacking Entra's access packages,https://securitylabs.datadoghq.com/articles/entra-access-packages-part-2-escalations/,This post demonstrates how an attacker with access to certain access packages or ID Governance management roles can escalate their access to privileged roles,"Key points
 
 In the previous post in this series, we covered how Entra's entitlement management and access packages function. We also reviewed how access packages may be configured to assign privileged access, even though direct access of privileged Entra roles is prevented.
@@ -11165,6 +11510,25 @@ In this post, we looked at real scenarios in which attackers can abuse access pa
 Our next post will provide guidance on improving security for access package configurations like those we targeted today, monitoring your environment for suspicious access package changes, and removing unwanted access package assignments.
 
 We're always eager to hear from you. If you have any questions, thoughts, or suggestions, send us a message at securitylabs@datadoghq.com, or open an issue. You can also subscribe to our newsletter or RSS feed."
+58e398fd3c20,58e398fd3c20,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Recorded Future,AI Security; Threat Intelligence; Attack Surface Discovery,Article,Tracking the Evolving Infrastructure Behind AI-Assisted Attacks,https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure,"While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks","Summary
+
+Insikt Group’s tracking shows that AI-assisted offensive tools remain widely deployed, even after their developers restricted access to some of them. ARTEX AI, linked to attacks against South Korean financial institutions, remained the most commonly observed framework in late November 2026. The total number of hosts running ARTEX AI or similar tools changed little over the month, but this does not mean hosting infrastructure was consistent: around 40% of hosts observed in the last week of November were not seen in the first week, suggesting frequent host turnover.
+
+This means that up-to-date information on hosting infrastructure is critical to defending against these AI-assisted tools. A list of suspicious hosts can become stale within days, while new ones continue to appear. Insikt Group consistently validates these tools’ online management panels daily and tracks the networks where they are hosted. Customers can use Recorded Future’s Network Intelligence to identify communication between their own networks and validated infrastructure associated with these tools, even as that infrastructure changes.
+
+AI-Assisted Tools Remain in Use
+
+Insikt Group tracks AI-assisted cyber tools to help identify suspicious activity related to automated probing of security weaknesses. While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks. By tracking validated infrastructure associated with these tools, Insikt Group provides customers with indicators that alert them when the tools are being used.
+
+Between the first and last weeks of November 2026, the average daily number of internet-facing hosts running a validated management panel for ARTEX AI or CyberStrikeAI fell by 1.7%. (A management panel is the online interface used to operate a cyber tool. Insikt Group identifies a host when it confirms that one of these panels is running on internet-facing infrastructure.)
+
+At first glance, this finding suggests little movement in this space. But a closer look shows that the hosts themselves were turning over quickly. On an average day in the final week of November, approximately 40% of the hosts had not appeared at all during the first week, suggesting that threat actors are rapidly rotating infrastructure to avoid detection.
+
+The tools themselves remain available despite efforts to restrict access. ARTEX AI’s developer announced in October that the project would become closed-source after the tool was used in attacks on South Korean financial institutions, though public copies of the original code remain available. ThreatBook withdrew CyberStrikeAI’s open-source version on November 26, but its enterprise edition and public copies of the original code remain available.
+
+ARTEX AI was the most commonly observed framework in November, accounting for 66.5% of hosts with a validated offensive framework panel between November 1 and 28. CyberStrikeAI accounted for 19.9%, followed by PentAGI at 8.5%, ScopeSentry at 3.7%, and AutoCVE at 2.5%. These shares overlap because some hosts ran more than one framework.
+
+Figure 1: Share of hosts with a validated agentic offensive framework panel, by framework, November 1–28, 2026 (Source: Recorded Future)"
 ef1f14ff2da3,ef1f14ff2da3,2026-11-30 22:09 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,Mobile Security,Article,Android Fraud Toolkit Puts 182 Banks in Crosshairs,https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs,,
 03c0bc6b1054,03c0bc6b1054,2026-11-30 22:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; Identity Security Posture Management; Attack Surface Discovery,Article,The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting,https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/,"Our research, conducted as part of our OT Threat Research Lab in partnership with Siemens ProductCERT, shows the group’s evolution from highly visible human-machine interface...","Executive Summary
 
@@ -12677,89 +13041,6 @@ A combination of legacy IT and AI may also be giving attackers an advantage.
 So far this year, there have been major breaches at KDDI and other ISPs, car rental firm Times Car, Booking.com, two Tokyo-based railway operators, karaoke giant Daiichi Kosho, and many more.
 
 Image credit: Ned Snowman / Shutterstock.com"
-9734974a1400,9734974a1400,2026-11-30 14:21 UTC,"Attacks, Breaches & Threat Intel",,The Hacker News,Mobile Security; Endpoint Security; Identity Security Posture Management; AI Security,Article,Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money,https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html,"The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote device takeover and an...","Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.
-
-The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote device takeover and an artificial intelligence (AI)-assisted financial profiling, a feature that's becoming increasingly common in Android malware.
-
-The development files point to a Telegram seller using the name Godfather Tech, who appears to be advertising Android remote access trojans, along with source code, setup services, and gambling websites. It's worth noting that the malware is distinct from GodFather, another Android banking trojan of the same name that's been active in the wild since late 2022.
-
-The malware toolkit includes a builder that turns payload templates into booby-trapped apps with support for custom names and icons. It enables surveillance, credential theft, and on-device fraud -
-
-Facilitate live screen streaming and remote control
-
-Serve black screens and fake updates on demand to conceal malicious activity
-
-Capture lock screen PIN and pattern
-
-Show fake bank and wallet app overlays to collect credentials and two-factor authentication (2FA) codes
-
-Collect PIN associated with payment apps to authorize fraudulent transfers on behalf of the victim
-
-Log keystrokes
-
-Access contacts and SMS messages to intercept one-time passwords (OTPs)
-
-Implement optical character recognition (OCR) to scan stored photos for bank cards and ID documents
-
-Record liveness video and returns it to the panel to defeat bank face-recognition checks
-
-Gather files, take photos, and record audio for real-time surveillance and data theft
-
-Take steps to evade detection by hiding the app icon, resist efforts to uninstall the app, and issue a ""destroy"" command from the command-and-control (C2) panel to cover up the tracks
-
-Send the victim's SMS messages to a large language model (LLM) to estimate their financial position and prioritize wealthy targets
-
-""Persistence is tuned for real-world handsets: the apps request vendor-specific auto-start and background permissions for Xiaomi, Huawei, Honor, OPPO, vivo, Samsung, Transsion (Tecno, Infinix, itel) and others, and the bundled step-by-step guides walk the victim through disabling battery optimization so the app keeps running after installation,"" CloudSEK researcher Shobhit Mishra said.
-
-Like other Android banking trojans, the malware requests the victim to grant it accessibility, SMS, notification, and device-administrator access. Subsequently, it sends a list of installed apps to the operator's panel, which then compares it with its own list of bank and wallet apps.
-
-Once the victim opens a matching app, the fake page corresponding to the app is rendered on top of the legitimate app to capture login information, card numbers, payment PIN, or wallet seed phrases. About 13 of the targeted apps are used in China, followed by the U.S. (10), the U.K. (8), Hong Kong (7), and Taiwan (6).
-
-The target list features 182 banks and 38 cryptocurrency and payment apps like -
-
-Banks: JPMorgan Chase, Bank of America, Well Fargo, Citi, Capital One, HSBC, Barclays, Lloyds Bank, BNP Paribas, Royal Bank of Canada, Banco Santander, UBS, Deutsche Bank, Itaú, and Sberbank
-
-Cryptocurrency exchanges and wallets: Binance, Bybit, Coinbase, KuCoin, OKX, MetaMask, Phantom, Trust, imToken, and TokenPocket
-
-Payment: Cash App and Strike
-
-The app also incorporates bogus payment-PIN screens for 14 Chinese, Indian, and Portuguese financial services such as ICBC, PSBC, UnionPay, Alipay, WeChatPay, Google Pay, PhonePe, and Multibanco.
-
-The malware is assessed to be built on Flying Eagle (飞鹰), an Android application builder and device control framework that first came to light earlier this July. Source code associated with the toolkit was stolen in early 2026, leading to the emergence of multiple modified variants through Telegram channels.
-
-Campaigns distributing the malware built using Flying Eagle have been observed targeting Chinese citizens using fraudulent applications disguised as official government services.
-
-""Flying Eagle combines APK generation and full-featured C2 device management in a single panel, with phishing overlays for financial, adult, and government service apps,"" Hunt.io and independent journalist NetAskari noted in an analysis at the time.
-
-Flying Eagle is part of a growing China-nexus mobile cybercriminal ecosystem that also includes Night Dragon (夜龙), a standalone Android remote control kit introduced by a Telegram channel named SQLRCE0 in late June 2026. SQLRCE0 has also been observed distributing modified versions of Flying Eagle.
-
-The latest findings from CloudSEK show that threat actors have used adult, dating, streaming, and gambling themes, as well as establishing brand lures such as Google Chrome, Google Play, UnionPay, and TradingView to distribute the malware.
-
-The Telegram channel linked to Godfather Tech markets itself as a software business. The channel has more than 1,000 subscribers.
-
-""In September 2026, the seller offered to set up Flying Eagle and other mobile RATs,"" CloudSEK said. ""Later posts advertised Panda V6 and V7 source code. On 18 October, a post said 雄鹰 (Mighty Eagle) had been obtained and was available for sale. That wording points to resale as part of the business.""
-
-Analysis of the exposed workspace has revealed a number of related Android tools that have all been traced back to the Flying Eagle codebase. These include -
-
-Octopus Goes Overseas (章鱼出海)
-
-Galaxy V6 (星河)
-
-Fisher
-
-Panda V7
-
-Mighty Eagle 2.0 (雄鹰2.0)
-
-Ink Shadow V2 (墨影 v2)
-
-China Dragon C2 (中国龙 C2)
-
-The presence of the China Dragon C2 panel file is notable for the fact it corresponds to rival infrastructure not attributed to Godfather Tech. The threat actor behind Godfather Tech is said to have used unspecified scripts in an attempt to break into the control panel (""a2.xlopz[.]cn"").
-
-""The app templates, builder, panel code, and target catalogues show a seller developing, adapting and reselling Android tools designed for bank and crypto fraud. They also show how much of the work was shared across product names,"" CloudSEK said.
-
-""The files also show how buyers customize the apps, manage their own customer accounts and set up fake banking screens. There are also signs the kit is backdoored: maintenance notes record a hidden administrator account, and a bundled setup tool contains strings for collecting and uploading files."""
 00a065a2b52e,00a065a2b52e,2026-11-30 08:01 UTC,"Attacks, Breaches & Threat Intel",,Malwarebytes Labs,AI Security; Endpoint Security,Article,A week in security (November 23 – November 29),https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2,"Attackers found them Muse AI got nosy and started making things up, Meta insiders say FBI crime database reportedly hacked OXLoader abuses DLL hijacking to distribute different...","Last week on Malwarebytes Labs:
 
 Drupal sites are being hijacked, and a follow-up flaw is already under attack
@@ -13304,45 +13585,6 @@ References
 [20] https://platform.claude.com/docs/en/managed-agents/memory
 
 [21] https://claude.com/resources/articles/claude-managed-agents"
-282809dc7db1,18e2f71edd59,2026-11-28 13:38 UTC,"Attacks, Breaches & Threat Intel",,The Hacker News,Identity Security Posture Management; Data Security Posture Management; Email and Collaboration Security,Article,pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts,https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html,""" pCloud emphasized that user data was not compromised in the attack, adding passwords, notes, and other information stored in pCloud Pass are encrypted and can only be accessed...","Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.
-
-""A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,"" the Swiss company said in response to a number of posts on Reddit. ""Unfortunately, a small number of pCloud Pass user email addresses were exposed and login attempts were made. Our system sends a notification automatically to each of these addresses.""
-
-pCloud emphasized that user data was not compromised in the attack, adding passwords, notes, and other information stored in pCloud Pass are encrypted and can only be accessed after providing a Master Password.
-
-It also said the incident was limited to pCloud Pass, and that pCloud Cloud Storage services are not affected.
-
-""With the advancement of AI, vulnerabilities in the software that every online service relies upon (such as operating systems, programming languages, and libraries) are being discovered faster than ever - sometimes even before the developers themselves identify them and release a fix,"" the pCloud Team said.
-
-pCloud has also urged users to stay alert for phishing attacks that may trick recipients into entering their Master Password or recovery words by email, phone, or chat.
-
-The development comes after numerous Reddit users reported receiving email alerts about a new device signing in to their pCloud Pass, despite having two-factor authentication (2FA) enabled, along with an option to ""Open Settings"" and change their Master Password if the action was not from them.
-
-In all observed cases, a device named ""pd"" has been found to connect from the following two IP addresses belonging to pCloud's own infrastructure in Luxembourg -
-
-45.131.244[.]7 (""eapi1.pcloud.com"")
-
-45.131.247[.]10 (""onlyoffice.pcloud.com"")
-
-However, it's unclear if the sign-in ""attempts"" were successful and if the attackers managed to access or download the encrypted vaults. pCloud also has not disclosed how the attackers got in, when the intrusion occurred, and for how long they had access before it was detected.
-
-One Reddit user by the name ""antenore"" has also reported that the ""Open settings"" button in the email message ""goes through pass.pcloud.com/track, but the base64 redirect inside it decodes to https://passqa1.pcloud.com/?#/preferences. That looks like an internal QA environment, and it does not load (ERR_CONNECTION_ABORTED).""
-
-The Hacker News has contacted pCloud for comment, and we will update the story if we hear back.
-
-This is the third security incident targeting password management software this month alone. At the start of November 2026, mSeven Software urged customers to change their passwords, reset 2FA, and remove their passkeys after detecting suspicious activity associated with its mSecure password management application.
-
-Although the company did not provide any details as to what systems were compromised, whether customer data was accessed, and how many users were impacted, customers have since shared responses reportedly sent by mSeven that indicate an unknown threat actor ""acquired an encrypted copy of a database containing information belonging to current and former users of the mSecure password management application.""
-
-The email, however, stated that there is ""no evidence that the unauthorized actor has accessed the confidential information stored within the database in the mSecure Cloud. Please note, this issue only pertains to users that were synching with the mSecure Cloud.""
-
-Customers have also expressed dissatisfaction over the company's lack of transparency and explanations about how the breach took place. ""Well it stinks that mSecure is completely silent here! Super unhelpful. I'm going on every website that has app reviews and giving mSecure the lowest rating. They're awful at handling this breach!,"" one user said.
-
-""I feel like even if our data is still secure, I still do not like that [sic] lack of transparency and communication the company has provided,"" another user said. ""Not a good way to run any business, especially one where trust is involved with passwords and documents.""
-
-On Wednesday, 1Password disclosed a security incident involving its backend systems after a threat actor compromised an employee's GitHub account and deployed malicious code to the company's backend services to steal some customer information.
-
-Although the access did not extend to customer password vaults or other secrets, 1Password has not revealed how the employee's account was compromised. It also provided no details on when the intruder gained access, was detected, and was subsequently locked out."
 a375c43f46b5,a375c43f46b5,2026-11-28 08:00 UTC,"Attacks, Breaches & Threat Intel",,CyberWire Daily,Endpoint Security; Data Security Posture Management; Identity Security Posture Management; Threat Intelligence,Podcast,RMM-ber this ransomware. [Research Saturday],https://thecyberwire.com/podcasts/research-saturday/440/notes,"Dave Bittner: You know, another one of the themes that runs through the report is that the attackers are using legitimate IT tools instead of custom malware, and that’s been very effective for them. Attackers will choose from a variety of ways to break in, whether it’s through a vulnerability or just stealing the...","Dave Bittner: Hello, everyone, and welcome to the CyberWire’s Research Saturday. I’m Dave Bittner, and this is our weekly conversation with researchers and analysts tracking down the threats and vulnerabilities, solving some of the hard problems, and protecting ourselves in a rapidly evolving cyberspace. Thanks for joining us. [ Music ]
 
 Ismael Valenzuela: It was kind of interesting because we were -- we realized as we compare nodes, and I always tell organizations, this is the most important intelligence that you can get, like, when you look at incident response, and you connect the dots across different incidents. When we did that, we realized that we were watching pretty much the same movie, just with different actors, like different affiliates, different environments, different victims, but pretty much the same script.
@@ -13721,7 +13963,6 @@ analyze reviews and identify recurring product issues;
 tailor your search to stores in your country.
 
 * Discounts of up to 45% until December 6, 2026, then up to 40% until December 31, 2026."
-e07fcffc4eae,e07fcffc4eae,2026-11-26 15:59 UTC,"Attacks, Breaches & Threat Intel",WWT,Google News: WWT,AI Security,Article,"AI Agents Break Black Friday Rules: 4, 9, 17 Thefts",https://news.google.com/rss/articles/CBMimAFBVV95cUxQazZwNWIwdTRwN3JCT25Yc0Z5TjFXQ0VvcmM1REFyNzg4VEkyWG1aZ211T3gwT3BuQXN4SkRoMW5Dbjd0SzUzY3RtOEpQRXdsNWFZNURPb2RGSzBwTUVPamNvcTdZLUd1UXdZd0ZyWGkxV2hGUTRaREFJMGpjS2pSQmQ0T3N3M3d3bFU2ME9fSzNnV1JROW9oaA?oc=5,,
 b8eebf36b620,225461276b16,2026-11-26 16:29 UTC,"Attacks, Breaches & Threat Intel",,The Register Security,Data Security Posture Management,Article,'Significant number of customer records' pwned in Flight Centre Travel Group breach,https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360,"Travel giant Flight Centre Travel Group (FLT) says ""a significant number of customer records"" may have been accessed by ""unknown persons"" following a cyberattack","Travel giant Flight Centre Travel Group (FLT) says ""a significant number of customer records"" may have been accessed by ""unknown persons"" following a cyberattack. The Brisbane-headquartered company said the incident affected a third-party accommodation booking system used by Flight Centre, Travel Associates, Cruiseabout, and some independent travel agents. Its disclosure [PDF], filed with the Australian Securities Exchange today, added that it was aware that records were accessed, but cannot definitively say how many were exfiltrated. Flight Centre is working with the supplier and incident response specialist Mandiant to establish the scope of the incident. An initial review suggests most accessed records contained only customer names, some with basic travel information. A ""very small percentage"" may also include birth dates, email addresses, limited passport details, phone numbers, or, in rare cases, health or mobility information. Flight bookings and corporate travel use separate systems and are unaffected, the company said. ""FLT values customer privacy and data security,"" the company said in its disclosure. ""The company understands that an incident like this can be unsettling for customers who may be affected, and we apologize for any concern this causes."" Investigations remain ongoing, but FLT has already contained the attack, rotated keys and credentials, and increased system monitoring, it said. The company said it would contact affected customers directly. Its brands continue to operate normally, and travelers should proceed with their plans. Customers should independently verify unexpected messages about their bookings before clicking links, opening attachments, or sharing personal information. The attack on FLT follows others that have hit booking systems in the past year, including those on Booking.com and BWH Hotels. More recently, another Australian business, RMS Cloud, which provides booking software to travel and leisure companies, also acknowledged a breach that led to WhatsApp scams in late October. Numerous reports of travelers being targeted with messages that contained their names and booking details hit local news outlets at the time. Customers were sent convincing messages seemingly from the hotels they had booked, and according to Australia's National Anti-Scam Centre, the scams appeared to be financially motivated. Muhammad Yahya Patel, vCISO and cybersecurity advisor for EMEA at Huntress, said attackers targeting booking systems is a ""familiar supply chain story"" that has a greater impact than simple data theft. Speaking generally about the risks of exposed travel records, Patel said: ""Unlike a compromised email address or phone number, a passport can't be changed easily or quickly. For affected customers, the practical risk extends well beyond the immediate breach. ""Passport details combined with names, addresses, and travel history create a comprehensive identity profile that enables document fraud, identity theft, and targeted social engineering that could persist for years."" ®"
 87ee98cc3181,87ee98cc3181,2026-11-26 14:36 UTC,"Attacks, Breaches & Threat Intel",Anthropic,Malwarebytes Labs,AI Security; File Security,Article,Anthropic built a honeypot to see if AI agents will break out,https://www.malwarebytes.com/blog/ai/2026/11/anthropic-built-a-honeypot-to-see-if-ai-agents-will-break-out,Each has either a misconfiguration or an easy-to-find vulnerability,".kadence-column492887_967d21-86 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column492887_967d21-86 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column492887_967d21-86 > .kt-inside-inner-col{flex-direction:column;}.kadence-column492887_967d21-86 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column492887_967d21-86 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column492887_967d21-86 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column492887_967d21-86{position:relative;}@media all and (max-width: 1024px){.kadence-column492887_967d21-86 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column492887_967d21-86 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
@@ -16640,7 +16881,6 @@ Volant Manticore shows how Iran’s cyber ecosystem continues to reshape itself.
 Its targeting may ultimately be the more important signal. The move from a sustained focus on Cyprus to intensified activity against Saudi Arabia demonstrates how quickly espionage priorities can change in response to regional developments.Future geopolitical developments could drive further shifts in the group’s targeting priorities.
 
 For the full technical analysis, read the research from Check Point Research here."
-13fb78ab3d83,13fb78ab3d83,2026-11-24 12:12 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Google News: Deloitte,N/A,Article,Report: Deloitte finds manufacturing expanded in 2026 despite supply chain uncertainties,https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmI0b3QxYjZlMGtXRWRQTGdHR1lLT29FNkE5UHNzRVVWbTMydVhyaDdjSXdXMllLaTI4VG1rRGJqWVpjNm9kalhHdVpzWlVpbHcxTUNlZFY2NnF0aXRnc0pWQ2NWOWFaY2lpNVhvTmxPNWlocEJsVHJZamxWV2N4RGpwS3NoaWJJUjBfTTFuTUFKaEpyaFgwbXQ3eDlBT3pFb0hfel90aVBMOGhOLXgxM1hsdzZOd2Y0bUxGNFN2WmpBREZLbHFZbW5FOWdDalZZcTV5ejdQT2VSbDVZenc?oc=5,,
 c8feb33301e4,c8feb33301e4,2026-11-24 11:00 UTC,"Attacks, Breaches & Threat Intel",,Wired Security,Identity Security Posture Management; Data Security Posture Management,Article,"Database Leaks Expose 3.5 Billion Usernames, Passwords, and Documents",https://www.wired.com/story/3-billion-usernames-passwords-and-documents-leaked-online/,"However, as AI cybersecurity capabilities fuel faster vulnerability exploitation, more effective scamming, and ransomware attacks, access to personal data and account...","More than 3.5 billion usernames, passwords, national identity numbers, and documents were left exposed to anyone online in two unrelated databases, according to new findings shared with WIRED. The massive troves included data from people in dozens of countries. One seemed focused particularly on Chinese citizens and included more than a billion China-linked records.
 
 The findings are the latest in a seemingly endless series of revelations about incidents in which inadequately secured data puts people’s personal information at risk. But the two examples also provide a window into the scale of current cybercriminal data collection—both information that attackers collect by assembling and organizing other datasets, and troves they amass using info-stealing malware.
@@ -16714,6 +16954,7 @@ Who controls the tools our agents connect to? Who is the publisher and where doe
 Can we verify the code those tools run? Does it match the publisher’s claims?
 
 Will we know when that code changes? Can you see changes to a tool that runs on someone else’s infrastructure?"
+13fb78ab3d83,13fb78ab3d83,2026-11-24 08:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Google News: Deloitte,N/A,Article,Report: Deloitte finds manufacturing expanded in 2026 despite supply chain uncertainties,https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmI0b3QxYjZlMGtXRWRQTGdHR1lLT29FNkE5UHNzRVVWbTMydVhyaDdjSXdXMllLaTI4VG1rRGJqWVpjNm9kalhHdVpzWlVpbHcxTUNlZFY2NnF0aXRnc0pWQ2NWOWFaY2lpNVhvTmxPNWlocEJsVHJZamxWV2N4RGpwS3NoaWJJUjBfTTFuTUFKaEpyaFgwbXQ3eDlBT3pFb0hfel90aVBMOGhOLXgxM1hsdzZOd2Y0bUxGNFN2WmpBREZLbHFZbW5FOWdDalZZcTV5ejdQT2VSbDVZenc?oc=5,,
 029930b69f83,029930b69f83,2026-11-24 00:00 UTC,"Attacks, Breaches & Threat Intel",,Cofense Blog,Email and Collaboration Security; AI Security; Threat Intelligence; Vulnerability Management,Article,The Next Cyberattack Won’t Wait. Are You Ready?,https://cofense.com/blog/the-next-cyberattack-won-t-wait-are-you-ready,"On November 17, CISA urged organizations to patch a critical Oracle Java vulnerability","One day into the November Microsoft outage, Cofense Intelligence saw phishing emails posing as service notifications. The outage was real. The emails were designed to steal sign-in credentials. We published our findings on November 16. On November 17, CISA urged organizations to patch a critical Oracle Java vulnerability. Security teams should act on the patch guidance and keep email defenses running while they address it.
 
 Read our November 16 Flash Alert · Read CISA’s November 17 alert
@@ -21732,7 +21973,7 @@ T1090.001
 Proxy: Internal Proxy
 
 The infected host serves as an internal proxy mediating C2 access to other hosts on the network."
-4832b225e089,3cd75d07d512,2026-11-19 14:00 UTC,"Attacks, Breaches & Threat Intel",Cloudflare,Cloudflare Blog,Network Security; Vulnerability Management,Article,Internet traffic and attacks during the 2026 U.S. midterm elections,https://blog.cloudflare.com/internet-traffic-2026-us-election/,We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States,"Visitors to government election websites surged 363% on November 3, the date of the 2026 midterm elections in the United States. Across Cloudflare's election protection programs, we also detected a significant shift in the types and timing of cyberattacks throughout 2026.
+4832b225e089,3cd75d07d512,2026-11-19 14:00 UTC,"Attacks, Breaches & Threat Intel",Cloudflare,Cloudflare Security,Network Security; Vulnerability Management,Article,Internet traffic and attacks during the 2026 U.S. midterm elections,https://blog.cloudflare.com/internet-traffic-2026-us-election/,We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States,"Visitors to government election websites surged 363% on November 3, the date of the 2026 midterm elections in the United States. Across Cloudflare's election protection programs, we also detected a significant shift in the types and timing of cyberattacks throughout 2026.
 
 Unlike what we saw in other recent elections, attackers focused on gaining access to internal systems and data, rather than knocking websites offline. Government election websites faced website vulnerability attempts 180 times more often than denial-of-service (DDoS) attacks, and at roughly ten times the rate of Cloudflare's broader customer base. We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States.
 
@@ -22530,13 +22771,6 @@ They include Burger King (11 million customers), car rental company Times Car (6
 
 In October, GMO, a virtual desktop company popular with foreign-exchange traders told customers to disconnect their machines from the internet after being breached by ransomware actors."
 4cca3049d084,4cca3049d084,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Endpoint Security; Threat Intelligence,Article,Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline,https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5,,
-bd0472713bf4,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada client documents accessed in cybersecurity breach, accounting firm says",https://news.google.com/rss/articles/CBMid0FVX3lxTE95SU9EbUdib1FPZDF0bDRyY1lBbXU4VmJ0eEgzaEk2Y25maTNQVG0yeVQydmlmcGNPREpCY1pLTWhndXRnbnQ5T2k1YnNkUWg3bjMwX25rSkRkc1NvZW9meC1Ra002ZFpPbDJqTDdhV2J4QUlCMzlv?oc=5,,
-371871fa52df,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada confirms cyber incident, unauthorized access to some clients' tax documents",https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHBJTlVPV2tPVy1SX1piYW9ISU0zYk42NU9LWE14QmtRWXhScUxMWU9yc3Z2ZTMtWkl6eVZvejdoRklHdmY3MFFZNkFZWjFSaXRuWmdTMmQtZDVEblVaVzlhem1ES3E2Wm9FUno2OTRVQ1VHdDlYeGVWb2RkWnFoUlVaOFU4NkYzcjJZSUY5NHloX3dVVmNzT2h6QWtyWkxxS1laTXdBSDlybHlmVjBfaDh5YkpqNnhRbWc?oc=5,,
-049503c0966b,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5,,
-2b415df9f9b9,2b415df9f9b9,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,Data Security Posture Management,Article,"KPMG Canada Breach: 0 Client Counts, 1 Statement",https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGRQc1RON0ZvUWR2Rm9oOFlxZzVpZVo5N05KRW85LTYxQmVfNVQ5ekVjRVBxNmF5czRrR196WkpVVXBwUWRmMjY3RWxXNGdrMFpvZ2tVTEZ4YXo0MGVuQjU2TEp4Vml1TVJUNVZkc1RZX2poQVhQYVpVNUZZdFJpZDBsQnNUZW9na2ZVWUwxd2JUdw?oc=5,,
-3d7412579f0f,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5,,
-0da99d936954,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada hit by cybersecurity breach,https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGNuWDRyQlZJejRoY0V6OHdac3JOaWNjdE9ZY0dFTnNpZVIyQWZtWGQxUnJoQUlmSnNfenRhN3JKaU1yVEl1VmFxQkRveE94S2p0cUdZUnZTNHRkWmdkSmV6QXdGam9xMnF0aFNZUzNGSlJUbmIwZXhPaXpKOUZMbVZB?oc=5,,
-609e62675b98,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Says Client Tax Records Accessed in Cybersecurity Breach,https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlN3eGJPeVg4N3MwN0k0QTkzNmd1TDd2R2xneERvU0w4YTlXQWxZaUVFVmhCMnNHZGE5YnBuTU41a0VfZ3dOYmxMV2hYdXNFakFJZXR3Vl9yOE5VR0FGTTRIdTNSTEdkdm9oWnloYjJTTlRodmIzdFROYnJUbEx0NjlzekdENmw5cDgtc3k5cVdTQQ?oc=5,,
 66a76f09c4af,66a76f09c4af,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",ESET,ESET WeLiveSecurity,Vulnerability Management; Network Security; Endpoint Security; Identity Security Posture Management,Article,My IoT devices are no longer supported – is my smart home safe?,https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/,That means it could be at risk of attacks that exploit newly found vulnerabilities,"Security updates are vital for any software-based product. That is as true of your home PC as it is the myriad of smart devices you now use in your everyday life: from fitness trackers to smart TVs, phones and lights. If those updates are no longer produced by manufacturers because the product has been officially retired, it could spell trouble. The device usually carries on working, but every vulnerability found from then on stays open for good.
 
 In France, hackers recently targeted unsupported IoT devices which controlled the temperature of supermarket refrigerators. By exploiting bugs that were not patched because the devices had reached end of life (EoL), the hackers increased the temperature inside, spoiling food and causing potentially tens of millions of euros’ worth of damage. Many of the controllers were end-of-life models that no longer received software or security updates, and one retail group expected losses of tens of millions of euros.
@@ -22610,6 +22844,13 @@ Yes, depending on the vulnerability they exploit, it may allow them to remotely 
 Are no-name Android TV boxes safe?
 
 Many aren’t. They’re more likely to contain insecure services/apps, pre-installed malware or outdated operating systems that are exposed to exploitation."
+bd0472713bf4,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada client documents accessed in cybersecurity breach, accounting firm says",https://news.google.com/rss/articles/CBMid0FVX3lxTE95SU9EbUdib1FPZDF0bDRyY1lBbXU4VmJ0eEgzaEk2Y25maTNQVG0yeVQydmlmcGNPREpCY1pLTWhndXRnbnQ5T2k1YnNkUWg3bjMwX25rSkRkc1NvZW9meC1Ra002ZFpPbDJqTDdhV2J4QUlCMzlv?oc=5,,
+371871fa52df,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada confirms cyber incident, unauthorized access to some clients' tax documents",https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHBJTlVPV2tPVy1SX1piYW9ISU0zYk42NU9LWE14QmtRWXhScUxMWU9yc3Z2ZTMtWkl6eVZvejdoRklHdmY3MFFZNkFZWjFSaXRuWmdTMmQtZDVEblVaVzlhem1ES3E2Wm9FUno2OTRVQ1VHdDlYeGVWb2RkWnFoUlVaOFU4NkYzcjJZSUY5NHloX3dVVmNzT2h6QWtyWkxxS1laTXdBSDlybHlmVjBfaDh5YkpqNnhRbWc?oc=5,,
+049503c0966b,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5,,
+2b415df9f9b9,2b415df9f9b9,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,Data Security Posture Management,Article,"KPMG Canada Breach: 0 Client Counts, 1 Statement",https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGRQc1RON0ZvUWR2Rm9oOFlxZzVpZVo5N05KRW85LTYxQmVfNVQ5ekVjRVBxNmF5czRrR196WkpVVXBwUWRmMjY3RWxXNGdrMFpvZ2tVTEZ4YXo0MGVuQjU2TEp4Vml1TVJUNVZkc1RZX2poQVhQYVpVNUZZdFJpZDBsQnNUZW9na2ZVWUwxd2JUdw?oc=5,,
+3d7412579f0f,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5,,
+0da99d936954,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada hit by cybersecurity breach,https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGNuWDRyQlZJejRoY0V6OHdac3JOaWNjdE9ZY0dFTnNpZVIyQWZtWGQxUnJoQUlmSnNfenRhN3JKaU1yVEl1VmFxQkRveE94S2p0cUdZUnZTNHRkWmdkSmV6QXdGam9xMnF0aFNZUzNGSlJUbmIwZXhPaXpKOUZMbVZB?oc=5,,
+609e62675b98,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Says Client Tax Records Accessed in Cybersecurity Breach,https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlN3eGJPeVg4N3MwN0k0QTkzNmd1TDd2R2xneERvU0w4YTlXQWxZaUVFVmhCMnNHZGE5YnBuTU41a0VfZ3dOYmxMV2hYdXNFakFJZXR3Vl9yOE5VR0FGTTRIdTNSTEdkdm9oWnloYjJTTlRodmIzdFROYnJUbEx0NjlzekdENmw5cDgtc3k5cVdTQQ?oc=5,,
 d364d752172b,d364d752172b,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Endpoint Security,Article,RMM Alerts at 2 AM: An MSP and SOC Incident Response Story,https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response,"Once Huntress confirmed the attacker still had access, TruePath locked down the client's environment again and finished the cleanup it had started after the first incident","Cybercriminals don't check the clock before they go hunting for gaps. In early September, a 2am alert in the Huntress Security Operations Center (SOC) flagged suspicious remote monitoring and management (RMM) activity. It was in the client network of a managed service provider (MSP), TruePath IT, and close to 1,000 endpoints were at risk. Twelve days later, the alert queue lit up again, indicating that the attacker still had access to the environment. These two incidents cost the client an estimated $3 million in downtime and a lot of stress.
 
 Learn how TruePath IT worked with Huntress to contain two rogue ScreenConnect deployments in less than two weeks, and how recovery plans shifted after the second incident was discovered.
@@ -22675,27 +22916,6 @@ Watch what normally runs in your environment before you enforce anything, then c
 Look at your network from the outside. Find which ports and services are exposed to the internet, and decide which need tighter protection, such as a hardened firewall policy.
 
 Watch the full livestream, ""Inside the Incident: What Happens When Our SOC Calls"", to learn what good SOC support at 2am looks like."
-edff96726cd3,edff96726cd3,2026-11-19 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,Regional Insights: 2027 State of Threat Intelligence,https://www.recordedfuture.com/blog/2027-soti-regional-summaries,"Only 21% combine that external intelligence with their own internal telemetry in a single platform, where analysts can see which threats apply to their environment","Recorded Future’s 2027 State of Threat Intelligence report surveyed 768 security professionals worldwide on how they use threat intelligence today, how they apply AI to it, and where they plan to invest. The report presents the global findings. The regional executive summaries in this blog cover insights from the same survey, breaking data down by global region into dedicated briefs covering the specific conclusions for cybersecurity leaders in North America, EMEA, APJ, and LATAM. Start with your region to see how your peers are approaching threat intelligence, and read the others for a wider view.
-
-North America (United States and Canada)
-
-In North America, threat intelligence now informs decisions well beyond the security organization. Five teams consume it on average, and 85% of organizations surveyed have teams outside core security using it, including risk management (54%), fraud prevention (44%), and risk and compliance (44%). With intelligence supporting this many teams, 81% plan to invest more in the next 12 months. The challenge is getting the right intelligence to each of those teams in a form they can act on.
-
-Doing that depends on how well intelligence comes together, and this is an ongoing effort for many programs. Most surveyed organizations (63%) draw on four or more intelligence vendors. Only 21% combine that external intelligence with their own internal telemetry in a single platform, where analysts can see which threats apply to their environment. Consolidation plans reflect this. Of the 76% planning to consolidate, the largest share are doing it to improve correlation across signals (40%), compared with only 8% who cite cost.
-
-Moving intelligence from those sources to risk owners is also largely manual. 54% put intelligence into action manually across tools and processes. Among organizations sharing intelligence outside security, 38% rely on ad hoc messages or scheduled reports. Manual handoffs make it harder to see what risk owners did with the intelligence and whether it worked. While 98% measure program value, 28% track whether triggered actions were effective. Only 22% report closed-loop operationalization, where stakeholders act on intelligence, the results are validated, and those results inform the program’s priorities and collection.
-
-AI is already part of this work for nearly all respondents (98%), and 60% use agents that take actions inside their intelligence tools. Leaders become more cautious as the stakes rise: comfort with letting AI act falls from 71% for summarization to 56% for enforcement actions. The leading barriers are lack of auditability (40%) and unproven accuracy (31%). 73% say intelligence regularly feeds their AI and automation systems or is a core input to them. That makes the quality and correlation of their intelligence a factor in how far they can trust AI to act.
-
-Risk owners can come from procurement, legal, fraud, corporate security, or communications. Threat intelligence innovation means getting the intelligence to the right person to make decisions and take action based on that intelligence.
-
-Rich LaTulip
-
-North America Field CISO at Recorded Future
-
-This summary draws on responses from 347 North American security professionals. They were part of a global survey of 768 that asked how organizations use threat intelligence, apply AI to it, and plan future investments.
-
-The full report covers how intelligence is expanding across the business, what full visibility requires, and what stands between teams and proven impact."
 b1865264dac3,b1865264dac3,2026-11-19 00:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Datadog Security Labs,Identity Security Posture Management; Code Security,Article,Age of Entitlement: Privileges in Entra's access packages,https://securitylabs.datadoghq.com/articles/entra-access-packages-part-1-privileges/,Attackers may target access packages with these resources to elevate their privileges,"This research was presented at Hybrid Identity Protection Conference (HIPConf) on September 10, 2026.
 
 Key points
@@ -22875,6 +23095,27 @@ In this post, we looked at access packages in Entra's entitlement management and
 Our next post will explore the impact of access package compromises through examples using access package eligibility, ID Governance roles, and group membership tampering.
 
 We're always eager to hear from you. If you have any questions, thoughts, or suggestions, send us a message at securitylabs@datadoghq.com, or open an issue. You can also subscribe to our newsletter or RSS feed."
+edff96726cd3,edff96726cd3,2026-11-19 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,Regional Insights: 2027 State of Threat Intelligence,https://www.recordedfuture.com/blog/2027-soti-regional-summaries,"Only 21% combine that external intelligence with their own internal telemetry in a single platform, where analysts can see which threats apply to their environment","Recorded Future’s 2027 State of Threat Intelligence report surveyed 768 security professionals worldwide on how they use threat intelligence today, how they apply AI to it, and where they plan to invest. The report presents the global findings. The regional executive summaries in this blog cover insights from the same survey, breaking data down by global region into dedicated briefs covering the specific conclusions for cybersecurity leaders in North America, EMEA, APJ, and LATAM. Start with your region to see how your peers are approaching threat intelligence, and read the others for a wider view.
+
+North America (United States and Canada)
+
+In North America, threat intelligence now informs decisions well beyond the security organization. Five teams consume it on average, and 85% of organizations surveyed have teams outside core security using it, including risk management (54%), fraud prevention (44%), and risk and compliance (44%). With intelligence supporting this many teams, 81% plan to invest more in the next 12 months. The challenge is getting the right intelligence to each of those teams in a form they can act on.
+
+Doing that depends on how well intelligence comes together, and this is an ongoing effort for many programs. Most surveyed organizations (63%) draw on four or more intelligence vendors. Only 21% combine that external intelligence with their own internal telemetry in a single platform, where analysts can see which threats apply to their environment. Consolidation plans reflect this. Of the 76% planning to consolidate, the largest share are doing it to improve correlation across signals (40%), compared with only 8% who cite cost.
+
+Moving intelligence from those sources to risk owners is also largely manual. 54% put intelligence into action manually across tools and processes. Among organizations sharing intelligence outside security, 38% rely on ad hoc messages or scheduled reports. Manual handoffs make it harder to see what risk owners did with the intelligence and whether it worked. While 98% measure program value, 28% track whether triggered actions were effective. Only 22% report closed-loop operationalization, where stakeholders act on intelligence, the results are validated, and those results inform the program’s priorities and collection.
+
+AI is already part of this work for nearly all respondents (98%), and 60% use agents that take actions inside their intelligence tools. Leaders become more cautious as the stakes rise: comfort with letting AI act falls from 71% for summarization to 56% for enforcement actions. The leading barriers are lack of auditability (40%) and unproven accuracy (31%). 73% say intelligence regularly feeds their AI and automation systems or is a core input to them. That makes the quality and correlation of their intelligence a factor in how far they can trust AI to act.
+
+Risk owners can come from procurement, legal, fraud, corporate security, or communications. Threat intelligence innovation means getting the intelligence to the right person to make decisions and take action based on that intelligence.
+
+Rich LaTulip
+
+North America Field CISO at Recorded Future
+
+This summary draws on responses from 347 North American security professionals. They were part of a global survey of 768 that asked how organizations use threat intelligence, apply AI to it, and plan future investments.
+
+The full report covers how intelligence is expanding across the business, what full visibility requires, and what stands between teams and proven impact."
 b7972ccf7655,b7972ccf7655,2026-11-18 21:30 UTC,"Attacks, Breaches & Threat Intel",,CyberWire Daily,AI Security; Threat Intelligence; Vulnerability Management; Identity Security Posture Management,Podcast,"The sky is falling, but is it hacked?",https://www.thecyberwire.com/podcasts/daily-podcast/2680/notes,Disconnected tech outages fuel unfounded cyberattack fears. Disconnected tech outages fuel unfounded cyberattack fears.,"Disconnected tech outages fuel unfounded cyberattack fears. AI-assisted research uncovers a critical Java flaw. Oracle pushes 655 fixes in a November patch update. Grok Bot accesses user accounts without prompting or logging. Norwegian gas giant Equinor confirms ongoing cyberattack. California fines Hertz $1.55 million over privacy opt-outs. Strict liability emerges as a legal tool to rein in AI harms. Scattered Spider leader sentenced to six years for crypto thefts. Our guest is Jody Brazil, CEO of FireMon, discussing why organizations focus on fixing the penthouse when the foundation is cracked. Meta’s ""Project Gryffindor"" casts a controversial spell on high schools.
 
 Today is Wednesday November 18th 2026. I’m Dave Bittner. And this is your CyberWire Intel Briefing.
@@ -24969,10 +25210,9 @@ Amy Ciminnisi 33:11
 Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show notes below. We will have a brand new episode for you in another two weeks. In the meantime, you can check out Beers with Talos or subscribe to our Threat Source newsletter, which comes out every Thursday. And until then, stay safe out there."
 6fdbbde7182f,6fdbbde7182f,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Email and Collaboration Security,Article,Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams,https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5,,
 a874ad4b21c6,a874ad4b21c6,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Email and Collaboration Security,Article,Hackers Impersonate Microsoft Exchange Online Alerts to Trick Users During Microsoft 365 Outage,https://news.google.com/rss/articles/CBMieEFVX3lxTE1sd0trNFZoblNYT1hiblgwR2FNM2NOa05PSDc2MFJBUWxYbHJVU0g2T01OczRDdVctTzFVc3c2cVdydlhyZFY2enQydDM4Q0htMkhoQjBfdEpTTmpmc3lhQm9ZNmlMd18tQ2UxOEE0RmxDYVgtTURsM9IBfkFVX3lxTFBxMHJqX1R2b0JhUDdhcGMwTTFCa3RsR05fczZkWVhlNzBsR1Y5MnNZdGhhZXk5NHdrRzRzcGl4cVAyM2dJNGxNOXdTTUtjTFJPZkFlLW41NmY3QWl0Zkk3Z1V2VTlCdG1pQWRUYXdFV0ZkSWl4LUIwM3pHc3lQZw?oc=5,,
+4bcc7c2342b7,4bcc7c2342b7,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Network Security,Article,Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5,,
 27f69b9a516c,27f69b9a516c,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Clients’ Tax Data Accessed Amid Spate of Hacks,https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVlMTU5aUmRTQ0NxcEVQaXdUUi01V1dNNHdxbmI2c1h0aW1yTFJHc3loSk9RbFE3Nl9JcGh2MVhOR2RTelF5djVLYUtUTmJOQTg4R19HUG9JWEFpekR4VV9sT3RFSU9LNlZnaXF4UTdkc2JBenZoejh3WVJTVXlVaV9hRWdDcWdxOVd6TkxyUmF2aS1zZTdBRVZvOFBqSjVhaVBKSFZaeVQycU12?oc=5,,
 68210927b49f,aa954e3f985a,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach - National,https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWHhqQVdLOFVWMlg1eEJwOE5PVFd0SDFnQUQtX1drdm9scG9wZF9lQVRBcUdjRmNfbVlfT19CYUY3cVMwcXlmZlgtTzBuOGJHb09oOTViTkt6NllxWXFkaENCUFktUQ?oc=5,,
-4bcc7c2342b7,4bcc7c2342b7,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Network Security,Article,Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5,,
-e3bcf888facd,e3bcf888facd,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",EY,Google News: EY,N/A,Article,How digital asset insurance can address theft and custody risks,https://news.google.com/rss/articles/CBMidkFVX3lxTFBodlc4bGlFQmlXc1p3TTctSFowMjlyM1BiRU5fVnlFcTU0MUFzSUtzek4zMGJYQkZSQ3JiYXE3WmpyZV9XZEZ6dUwzSmY3TE1pVDNrcTBWM010ZlNtOHBLUFRlYl9GU1M0bVJuUE5KeVZJcWJicHc?oc=5,,
 714f06e2952b,714f06e2952b,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Email and Collaboration Security; Identity Security Posture Management,Article,What Business Email Compromise (BEC) Looks Like & How to Catch It,https://www.huntress.com/blog/what-bec-looks-like,"6% of Identity Threat Detection and Response (ITDR) signals so far in 2026, according to the Huntress Tragic Quadrant, our ranking of the top attacker techniques by impact","If you're looking for a history lesson on your company's finances, start in your inbox, where you might find invoices and vendor details, along with the renewal haggling that shows exactly what you pay and to whom.
 
 Cybercriminals can be history buffs too. Digging through old email threads shows them exactly who to impersonate and how money actually moves. In 2025 alone, the FBI logged more than $20.8 billion in cybercrime losses, with roughly $3 billion tied to business email compromise (BEC), second only to investment fraud.
@@ -25036,6 +25276,7 @@ Managed Security Awareness Training (SAT) helps your people recognize when to pa
 Figure 3: Example of BEC activity flagged by ITDR
 
 The most dangerous BEC email looks exactly like the one you were expecting. Start defending your identities against BEC today with a free trial of Huntress Managed ITDR."
+e3bcf888facd,e3bcf888facd,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",EY,Google News: EY,N/A,Article,How digital asset insurance can address theft and custody risks,https://news.google.com/rss/articles/CBMidkFVX3lxTFBodlc4bGlFQmlXc1p3TTctSFowMjlyM1BiRU5fVnlFcTU0MUFzSUtzek4zMGJYQkZSQ3JiYXE3WmpyZV9XZEZ6dUwzSmY3TE1pVDNrcTBWM010ZlNtOHBLUFRlYl9GU1M0bVJuUE5KeVZJcWJicHc?oc=5,,
 a4f51c7b6f6a,a4f51c7b6f6a,2026-11-18 07:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Endpoint Security; Compliance Management; Threat Intelligence; Vulnerability Management,Article,The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting,https://securelist.com/auditteam-opsagent-forced-audit/122031/,"However, this does not mean the campaign is over, as the latest Rust implants found contained a configuration with the GitHub feature disabled","AuditTeam is an active threat group that uses the OpsAgent framework to compromise organizations across at least seven countries and territories. The campaign began in January 2026 and remained active through October 2026, at a minimum. In its ransom note, AuditTeam demands an “Audit & Consulting fee” in exchange for vulnerability reports. During this period, the group has infected dozens of organizations in Russia, Italy, the Philippines, Hong Kong, Senegal, Finland and China. The group’s leak site also claims victims in seven additional countries.
 
 OpsAgent provides file system management, process injection, privilege escalation, keylogging, screenshot capture, and network pivoting. During the campaign OpsAgent was transitioned from C++ to Rust while adding new capabilities including interactive shells and WebSocket upgrades. Its command-and-control domains use Amazon CloudFront subdomains, which OpsAgent discovers via a public GitHub repository. Two specialized modules extend its functionality. An antivirus/endpoint detection and response (AV/EDR) killer module installs a digitally signed Beijing Jiangmin Antivirus driver to terminate security products. A cryptor module encrypts files using AES-CBC or ChaCha20 with X25519 key exchange and targets database processes for termination prior to doing so.
@@ -29115,19 +29356,6 @@ Know. When it Matters!
 Show notes
 
 Risky Bulletin: Hackers accessed Barracuda's cloud"
-4829630249c2,4829630249c2,2026-11-14 13:00 UTC,"Attacks, Breaches & Threat Intel",,Wired Security,Endpoint Security; AI Security; Email and Collaboration Security,Article,Beware the New AI-Fueled Ransomware Boom,https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom/,"With so much going on all the time, you may not have thought about ransomware and data extortion attacks in a minute, even though they’ve been among the the biggest...","Welcome to Kernel Panic, a weekly newsletter by Lily Hay Newman and Matt Burgess from inside the new world of privacy and digital security. To receive this newsletter in your inbox each week, sign up here.
-
-With so much going on all the time, you may not have thought about ransomware and data extortion attacks in a minute, even though they’ve been among the the biggest cybersecurity threats to institutions—and, by extension, people—over the past decade. But in the new era of AI-powered and automated cyberattacks, the danger posed by ransomware is only increasing as cybercriminals profit by combining established methods with new techniques made possible or more accessible by AI.
-
-It is difficult to determine exact numbers of ransomware attacks, given that victims don’t always disclose incidents and attackers wildly inflate their claims. But researchers who specialize in tracking and attempting to de-duplicate the field agree that claimed incidents have spiked over the last few months. Some put the number of alleged ransomware attacks on leak sites—where groups post alleged victims—at nearly 3,000 attacks over the summer. This would mean a 20 to 40 percent increase since the spring by some estimates. And, crucially, researchers emphasize that while volume always fluctuates somewhat, ransomware attacks overall have been consistently and concerningly elevated in recent years.
-
-“What we see is most of the recent increase was fueled by international attacks; the United States was a little more steady, but still high, still a lot of attacks,” says Cynthia Kaiser, former FBI cyber deputy director who now leads research for the anti-ransomware platform Halcyon. “Internationally we’re seeing a lot more attacks. That to me is the really new part, and I do think it is in part fueled by AI.”
-
-Fully AI-powered ransomware attacks have yet to emerge, perhaps because the criminal business model already works so effectively. But cybercriminals do appear to be using LLMs for some of the more mundane aspects of their attacks.
-
-“We are seeing AI relied on more heavily in certain aspects of the ransomware attack chain, such as creating better phishing emails and in the negotiation process, but the ‘successful’ ransomware groups are still largely human operated,” says Allan Liska, a longtime ransomware researcher and threat intelligence analyst at Recorded Future. “But the fact that these groups are experimenting heavily with AI means that this could change going forward, and change quickly.”
-
-Kaiser notes that broader trends in scamming are always relevant to ransomware, because attackers often use the same types of phishing and social engineering techniques to gain initial access to targeted systems. In Japan, for example, successful scamming has spiked drastically in recent months as AI enables foreign attackers to generate consistently convincing content in Japanese for the first time."
 fe6516707821,890ee50f8873,2026-11-14 01:50 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Vulnerability Management; Server & Workload Protection,Article,Attackers use Crypto Exchange Names to Disguise Unauthorized Sessions on 100+ ScreenConnect Servers,https://www.huntress.com/blog/fake-crypto-exchange-sessions-screenconnect,"That could create an opportunity to exploit a client-side vulnerability such as CVE-2026-84869, a critical ScreenConnect vulnerability disclosed September 8","Background
 
 On November 12, 2026, an MSP asked us about a handful of unfamiliar machines in their self-hosted ScreenConnect console. Named after various crypto exchanges, the machines had no apparent company or owner and claimed to be online. Nobody at the MSP had installed them.
@@ -32116,6 +32344,7 @@ Critical
 Datastore wipe artifacts
 
 Rapid creation of wipe markers or destructiv [truncated for CSV - full text is in the JSON export]"
+3ee7e7607636,3ee7e7607636,2026-11-13 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,The Real Cost of Cybersecurity Is Not the Attack,https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWDJlcGcyemdZZGQ1YXNFdE5tQjNqeWhuMXJ3a2dqR05NWkwyS2I0STBFaTRaMHpVMHp4aF82WlgzV3lOS3FUQVV0NXZrOEFfclJ6SW45R19YX3I5cG1oX1dqcXhGaFh3cS1tWGlfWW5qVUJEcHlXbGtleFBzR1VZaldkSE9JbjBB?oc=5,,
 e63bcad72baf,24df361d8ba0,2026-11-12 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,Vulnerability Management,Article,Never be afraid to ask questions,https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/,"Start by addressing the actively exploited Outlook vulnerability (CVE-2026-124194), the Google Chrome vulnerability, and the critical RCEs in externally facing or core services...","Welcome to this week's edition of the Threat Source newsletter.
 
 Back in college, I took an anthropology course called “Peoples and Cultures of Southeast Asia.” While the title sounded like your everyday anthro course, this one was a little different. It had fewer students, maybe around 10, and took place from 7 – 9 p.m., most college kids’ nightmare — but it was the perfect time of day to videochat with Malaysian students on the other side of the globe with a 12-hour time difference.
@@ -34195,8 +34424,8 @@ Citing publicly available information on the attacks, he noted that several were
 Maersk hasn’t experienced a serious cyber incident since the NotPetya campaign in 2017, which it claimed at the time may have cost the firm as much as $300m.
 
 Image credit: Mariusz Bugno / Shutterstock.com"
-a34467ad4bf0,a34467ad4bf0,2026-11-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Google News: Trellix,Endpoint Security,Article,Top 13 Ransomware Protection Companies: Who Actually Wins After the $43.9B Mega-Deal?,https://news.google.com/rss/articles/CBMid0FVX3lxTE1GeGs5YURfQkpvdVkzUjBsU19HUjRfLU83WHRabW93eHpBUXdqZjZ4MWo3VlRydldFNGNldUNQRXRaQlFhZ1dhVmw4NTNjQUVxaUdYTkJ1Sld1U0hfVnZ3eDlmWDFQYU1TNmRqMVpVWEgwOXEwZFhj?oc=5,,
 e1111e87cbfe,13d7df44cf0d,2026-11-12 08:00 UTC,"Attacks, Breaches & Threat Intel",NCC Group,Google News: NCC Group,Endpoint Security; Threat Intelligence,Article,Qilin Ransomware Gang Leader Allegedly Identified as 36-Year-Old Russian Man,https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tU3VBWmlpMktsRVRjMkNRSm8tOE1LX2h6bTJ1dElvUWwyUG5RaHFMWlRXOTh5eTZSRk9udk1SQjFVek4yZlIzbng0THF3NnQwTFU3T1BVTXplQkRIT0xELdIBZkFVX3lxTE5BM1lHdmpSTHdSaUVtcC1sYk9wQ0JNa1RaSGZKOUdURzQ2QUxZbTdHSGlhNWxIeVZxems3TFl3b05XX1dqbGsyS2xReWpHMFN6dHBtX1c5YjRkcnlVVjNZNlRrNXJldw?oc=5,,
+a34467ad4bf0,a34467ad4bf0,2026-11-12 08:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Google News: Trellix,Endpoint Security,Article,Top 13 Ransomware Protection Companies: Who Actually Wins After the $43.9B Mega-Deal?,https://news.google.com/rss/articles/CBMid0FVX3lxTE1GeGs5YURfQkpvdVkzUjBsU19HUjRfLU83WHRabW93eHpBUXdqZjZ4MWo3VlRydldFNGNldUNQRXRaQlFhZ1dhVmw4NTNjQUVxaUdYTkJ1Sld1U0hfVnZ3eDlmWDFQYU1TNmRqMVpVWEgwOXEwZFhj?oc=5,,
 b84d66e459c0,f4f3c6b93ae5,2026-11-12 08:00 UTC,"Attacks, Breaches & Threat Intel",WWT,Google News: WWT,N/A,Article,Illumio Puts Breach Containment at the Centre of AI Resilience with WWT’s ARMOR,https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEx4WllaQmtXb1RvcnRrS0lwVWNGbUQ3TXNLaXh3NkhhWXdEMjIzLVVZQVVac2ZIMDNYelQxOGNVUzFsM3VBbTByQXQtQ0NQelZPVlI1RGRfQ0RfYTBhOTFfVExoYW1IcTRrWVN2YTRzLTUzX2tMRF9nRVFQSXowSnV3UTNnOEh1M3d0cTFNd2FpYkJENGZRcXRGalpxeG9Ud0g4cktVSWlmUWp4a3ZjdmduTUo2NXpHbkFXOEtqYVBnN3JI?oc=5,,
 ee95a30174d1,ee95a30174d1,2026-11-12 00:00 UTC,"Attacks, Breaches & Threat Intel",,Cofense Blog,AI Security; Email and Collaboration Security,Article,Cofense Advances AI-Driven Phishing Defense with Adaptive Classification and Automation,https://cofense.com/blog/cofense-advances-ai-driven-phishing-defense-with-adaptive-classification-and-automation,"Unlike static AI models, Cofense’s enhanced AI combines the power of its globally trained phishing detection models with AI trained on an organization’s own analyst decisions...","Enhanced AI Classification Engine in Cofense Triage learns from analyst decisions and enables automated processing of high-confidence email classifications
 
@@ -35232,6 +35461,73 @@ Despite the apparent anonymity the internet offers cyber fraudsters, it does alw
 GRAHAM CLULEY
 
 You know, that's a really good point because so often I hear about these hacks and sometimes they make the national newspapers. We're seeing at the moment that there are all these hoax bomb threats going through to airlines. Planes are being diverted and things. And I'm always thinking, firstly, what is the point of this? But also, it's not as though you can really boast about it to your mates. It's not as though you can say, oh yeah, that was me who wrote that particular worm, or that was me who stole $6.5 billion from this company. You know, even in your hacking circle, you've got to be really careful. And it must eat away inside at you thinking, you know, oh, I did this thing, but I can't really tell a [truncated for CSV - full text is in the JSON export]"
+814fb7d51548,814fb7d51548,2026-11-12 00:00 UTC,"Attacks, Breaches & Threat Intel",Vectra AI,Vectra AI Blog,Zero Trust Secure Access; Identity Security Posture Management; AI Security; Network Security,Article,Zero Trust Doesn't End at Login. Neither Does the Attack. by Mark Wojtasiak,https://www.vectra.ai/blog/zero-trust-beyond-login,"Through the Netskope Cloud Threat Exchange integration, selected indicators of compromise (IoCs), such as IP addresses and domains derived from Vectra AI detections, can be...","I've got a question for anyone investing in Zero Trust: What happens after you grant access?
+
+Not who authenticated. Not whether the device passed a check. Not whether policy allowed the connection. Those are important questions, and we should absolutely keep asking them. I'm asking a different one. Once a trusted user, device, or AI agent is inside an approved session, how do you know that trust is still deserved?
+
+Because that's where a lot of modern attacks live. Not outside the front door, trying to smash their way in. Inside legitimate access paths, using credentials, applications, and services the business already trusts.
+
+Access is a decision. Trust is a moving target.
+
+Continuous evaluation is already a Zero Trust principle. The challenge is putting it into practice by connecting access decisions with evidence of attacker behavior throughout the session. Netskope does something essential. It helps organizations make and enforce context-aware access decisions across web, SaaS, cloud, and private applications. That control matters.
+
+But a correct access decision at 9:00 a.m. doesn't guarantee legitimate behavior at 9:05.
+
+A session can be authorized and still be abused. An identity can authenticate successfully and still be compromised. An approved application can carry command-and-control activity. A connection can be encrypted and still be part of an attack.
+
+None of that means Zero Trust failed. It means we sometimes ask access controls to answer a question they weren't designed to answer. Access policy tells us whether a connection should be allowed. It doesn't, by itself, tell us whether everything happening through that connection continues to make sense.
+
+That second question is behavioral. And behavior changes.
+
+The attacker sees one environment. Why doesn't the SOC?
+
+Picture a remote employee with legitimate access to a SaaS application and an internal service. An attacker compromises the employee's identity. They log in through an approved path, explore available systems, use an unfamiliar service, and begin moving toward more valuable resources.
+
+Each step may look ordinary when viewed alone. A successful login. An HTTPS connection. A cloud API request. A new destination.
+
+Now think about the analyst. Secure access has one piece of the story. Identity has another. Network detection has another. SaaS and cloud tools have the rest. The analyst becomes the integration layer, manually reconstructing what happened while the attacker keeps moving.
+
+I call that getting attacker soundbites when what we need is the attack story. I'm less interested in alert counts than in how quickly defenders can answer three questions: Is this real? Does it matter? What do we do next?
+
+‍What Netskope and Vectra AI change together‍
+
+This is why the Netskope and Vectra AI integration matters to me. It's not about putting two logos next to each other or adding another feed to a SOC dashboard. It's about connecting the access decision to what attackers actually do after access is granted.
+
+Netskope brings the secure access context and control. Vectra AI brings AI-native behavioral detection and Attack Signal Intelligence to identify suspicious activity, connect related behaviors, and prioritize the identities and hosts that warrant investigation.
+
+With Netskope Cloud TAP, policy-selected web traffic traversing Netskope infrastructure can be copied into customer-managed cloud object storage. Netskope Stitcher retrieves and replays that traffic to a dedicated Vectra virtual sensor. The sensor processes it and sends enriched metadata to the Vectra platform for analysis. The integration can also associate observed remote-user activity with the corresponding Netskope user identity.
+
+Why does that matter? Because Vectra AI's behavioral analytics can look for attacker signals in that traffic without requiring payload decryption. That includes the kinds of suspicious patterns attackers try to conceal inside otherwise routine, encrypted communications. That observation can then be assessed alongside behavior from other connected network, identity, cloud, and SaaS sources.
+
+There is also a path back.
+
+Through the Netskope Cloud Threat Exchange integration, selected indicators of compromise (IoCs), such as IP addresses and domains derived from Vectra AI detections, can be shared with Netskope, where configured policies can use them for enforcement.
+
+Observe. Understand. Prioritize. Act. That's the workflow. The technology should make it easier, not make analysts learn another alphabet soup of consoles.
+
+What continuous threat detection means for the defender
+
+Start with the compromised remote user. The question isn't simply whether Netskope allowed the session. It should have, based on the information available at that moment. The question is whether subsequent behavior starts looking like reconnaissance, command and control, credential abuse, lateral movement, or other signs of attack progression.
+
+And consider the SOC team's day. If analysts have to stitch access logs, network evidence, identity events, and cloud alerts together by hand, they're spending scarce time assembling context instead of making decisions. Correlated, prioritized attacker behavior gives them a place to start and a clearer reason to act.
+
+This isn't a claim that one integration magically sees every packet or stops every attack. Cloud TAP coverage depends on the traffic Netskope captures and the deployment choices customers make. Nor is behavioral detection a replacement for secure access, endpoint protection, or policy enforcement. These controls do different jobs. The point is to make those jobs reinforce one another.
+
+Make Zero Trust continuous
+
+Here's my takeaway: A Zero Trust architecture has to support continuous evaluation long after a session is approved.
+
+People, devices, workloads, service accounts, and AI agents all operate through trusted connections. Some will be compromised or misused. Attackers will keep making malicious activity resemble business as usual.
+
+We can't solve that by denying every connection. We also can't solve it by trusting every connection forever.
+
+We have to secure access and use continuous monitoring to assess the behavior that follows. Netskope helps determine who or what gets access to which applications and data. Vectra AI helps defenders recognize when activity after access starts telling an attacker story, then decide what deserves attention.
+
+That's the opportunity I see in Netskope and Vectra AI together: less blind trust, fewer disconnected soundbites, faster clarity for the people defending the business.
+
+Because getting through the door shouldn't give an attacker the benefit of the doubt for the rest of the day.
+
+‍Secure access. Continuous attack defense. That's how Zero Trust becomes more than an access decision."
 98a3ee932e41,98a3ee932e41,2026-11-12 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,Five Findings From the 2027 State of Threat Intelligence,https://www.recordedfuture.com/blog/state-of-threat-intelligence-2027,"When I first saw the results of this year’s survey, a few findings stood out to me as especially relevant for anyone who runs, funds, or relies on a threat intelligence program...","The much anticipated State of Threat Intelligence report has just been published. The State of Threat Intelligence report is based on a survey Recorded Future conducted with UserEvidence of 768 cybersecurity professionals at enterprises with at least 1,000 employees. It’s the latest edition in our annual report series, where we gauge how threat intelligence is currently being used, funded, and measured. When I first saw the results of this year’s survey, a few findings stood out to me as especially relevant for anyone who runs, funds, or relies on a threat intelligence program and is planning for the year ahead. Here are my top five findings and why.
 
 1. Cost is the least common reason to consolidate
@@ -35309,73 +35605,6 @@ Looking ahead
 Taken together, these findings describe programs that are still investing. Their focus is on connecting intelligence, proving its value, and extending it into new workflows, including AI. Most are partway through that work, and some are further along than expected.
 
 The full 2027 State of Threat Intelligence report covers each of these areas in more depth. That includes which teams beyond the SOC rely on threat intelligence and how comfortable organizations are giving AI autonomy. Download the report."
-814fb7d51548,814fb7d51548,2026-11-12 00:00 UTC,"Attacks, Breaches & Threat Intel",Vectra AI,Vectra AI Blog,Zero Trust Secure Access; Identity Security Posture Management; AI Security; Network Security,Article,Zero Trust Doesn't End at Login. Neither Does the Attack. by Mark Wojtasiak,https://www.vectra.ai/blog/zero-trust-beyond-login,"Through the Netskope Cloud Threat Exchange integration, selected indicators of compromise (IoCs), such as IP addresses and domains derived from Vectra AI detections, can be...","I've got a question for anyone investing in Zero Trust: What happens after you grant access?
-
-Not who authenticated. Not whether the device passed a check. Not whether policy allowed the connection. Those are important questions, and we should absolutely keep asking them. I'm asking a different one. Once a trusted user, device, or AI agent is inside an approved session, how do you know that trust is still deserved?
-
-Because that's where a lot of modern attacks live. Not outside the front door, trying to smash their way in. Inside legitimate access paths, using credentials, applications, and services the business already trusts.
-
-Access is a decision. Trust is a moving target.
-
-Continuous evaluation is already a Zero Trust principle. The challenge is putting it into practice by connecting access decisions with evidence of attacker behavior throughout the session. Netskope does something essential. It helps organizations make and enforce context-aware access decisions across web, SaaS, cloud, and private applications. That control matters.
-
-But a correct access decision at 9:00 a.m. doesn't guarantee legitimate behavior at 9:05.
-
-A session can be authorized and still be abused. An identity can authenticate successfully and still be compromised. An approved application can carry command-and-control activity. A connection can be encrypted and still be part of an attack.
-
-None of that means Zero Trust failed. It means we sometimes ask access controls to answer a question they weren't designed to answer. Access policy tells us whether a connection should be allowed. It doesn't, by itself, tell us whether everything happening through that connection continues to make sense.
-
-That second question is behavioral. And behavior changes.
-
-The attacker sees one environment. Why doesn't the SOC?
-
-Picture a remote employee with legitimate access to a SaaS application and an internal service. An attacker compromises the employee's identity. They log in through an approved path, explore available systems, use an unfamiliar service, and begin moving toward more valuable resources.
-
-Each step may look ordinary when viewed alone. A successful login. An HTTPS connection. A cloud API request. A new destination.
-
-Now think about the analyst. Secure access has one piece of the story. Identity has another. Network detection has another. SaaS and cloud tools have the rest. The analyst becomes the integration layer, manually reconstructing what happened while the attacker keeps moving.
-
-I call that getting attacker soundbites when what we need is the attack story. I'm less interested in alert counts than in how quickly defenders can answer three questions: Is this real? Does it matter? What do we do next?
-
-‍What Netskope and Vectra AI change together‍
-
-This is why the Netskope and Vectra AI integration matters to me. It's not about putting two logos next to each other or adding another feed to a SOC dashboard. It's about connecting the access decision to what attackers actually do after access is granted.
-
-Netskope brings the secure access context and control. Vectra AI brings AI-native behavioral detection and Attack Signal Intelligence to identify suspicious activity, connect related behaviors, and prioritize the identities and hosts that warrant investigation.
-
-With Netskope Cloud TAP, policy-selected web traffic traversing Netskope infrastructure can be copied into customer-managed cloud object storage. Netskope Stitcher retrieves and replays that traffic to a dedicated Vectra virtual sensor. The sensor processes it and sends enriched metadata to the Vectra platform for analysis. The integration can also associate observed remote-user activity with the corresponding Netskope user identity.
-
-Why does that matter? Because Vectra AI's behavioral analytics can look for attacker signals in that traffic without requiring payload decryption. That includes the kinds of suspicious patterns attackers try to conceal inside otherwise routine, encrypted communications. That observation can then be assessed alongside behavior from other connected network, identity, cloud, and SaaS sources.
-
-There is also a path back.
-
-Through the Netskope Cloud Threat Exchange integration, selected indicators of compromise (IoCs), such as IP addresses and domains derived from Vectra AI detections, can be shared with Netskope, where configured policies can use them for enforcement.
-
-Observe. Understand. Prioritize. Act. That's the workflow. The technology should make it easier, not make analysts learn another alphabet soup of consoles.
-
-What continuous threat detection means for the defender
-
-Start with the compromised remote user. The question isn't simply whether Netskope allowed the session. It should have, based on the information available at that moment. The question is whether subsequent behavior starts looking like reconnaissance, command and control, credential abuse, lateral movement, or other signs of attack progression.
-
-And consider the SOC team's day. If analysts have to stitch access logs, network evidence, identity events, and cloud alerts together by hand, they're spending scarce time assembling context instead of making decisions. Correlated, prioritized attacker behavior gives them a place to start and a clearer reason to act.
-
-This isn't a claim that one integration magically sees every packet or stops every attack. Cloud TAP coverage depends on the traffic Netskope captures and the deployment choices customers make. Nor is behavioral detection a replacement for secure access, endpoint protection, or policy enforcement. These controls do different jobs. The point is to make those jobs reinforce one another.
-
-Make Zero Trust continuous
-
-Here's my takeaway: A Zero Trust architecture has to support continuous evaluation long after a session is approved.
-
-People, devices, workloads, service accounts, and AI agents all operate through trusted connections. Some will be compromised or misused. Attackers will keep making malicious activity resemble business as usual.
-
-We can't solve that by denying every connection. We also can't solve it by trusting every connection forever.
-
-We have to secure access and use continuous monitoring to assess the behavior that follows. Netskope helps determine who or what gets access to which applications and data. Vectra AI helps defenders recognize when activity after access starts telling an attacker story, then decide what deserves attention.
-
-That's the opportunity I see in Netskope and Vectra AI together: less blind trust, fewer disconnected soundbites, faster clarity for the people defending the business.
-
-Because getting through the door shouldn't give an attacker the benefit of the doubt for the rest of the day.
-
-‍Secure access. Continuous attack defense. That's how Zero Trust becomes more than an access decision."
 059e0803f7de,059e0803f7de,2026-11-12 00:00 UTC,"Attacks, Breaches & Threat Intel",Varonis,Varonis Blog,AI Security; Identity Security Posture Management; Data Security Posture Management,Article,Agent Intent-Based Access Control: Stopping Rogue Agent Behavior,https://www.varonis.com/blog/agent-intent-based-access-control,"AI agents are only useful if they can reach your data and tools, but that’s also what makes them risky","AI agents are only useful if they can reach your data and tools, but that’s also what makes them risky. Agents are making headlines for going rogue, exposing sensitive company data and, in at least one case, deleting an entire production database.
 
 Traditional access controls can’t stop agent deviations. Role-based access control (RBAC) asks whether an identity is allowed to reach a resource, but an agent with valid credentials can still take the wrong action. Static controls can't stop an agent that finds ways to circumvent them entirely, such as elevating its own privileges, invoking unauthorized tools, and acting on data it was never meant to touch.
@@ -39959,226 +40188,4 @@ Analysis of agent conversations revealed that these systems work almost fully au
 Companies can expect to be exposed to a high volume of attacks, if being target of an agentic hacking campaign. Systems in the exposed perimeter should be tested and hardened accordingly.
 
 The post Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns appeared first on Check Point Research."
-c707ff2c5431,c707ff2c5431,2026-11-05 14:25 UTC,"Attacks, Breaches & Threat Intel",,Infosecurity Magazine,AI Security; Threat Intelligence; Vulnerability Management; File Security,Article,India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses,https://www.infosecurity-magazine.com/news/india-warns-ai-cyberattacks/,"Financial companies are being targeted in successive attacks by a newly identified cyber threat actor known as ‘Crafty Falcon’ using AI and agentic AI tools, including some...","Financial companies are being targeted in successive attacks by a newly identified cyber threat actor known as ‘Crafty Falcon’ using AI and agentic AI tools, including some previously attributed to Chinese hacking groups.
-
-In a new security advisory published on November 4, the Indian Computer Emergency Response Team (CERT-In) warned that non-banking financial companies, including digital lending platforms, fintech firms, payment aggregators, payment services providers and cryptocurrency exchanges, have reported falling victim to repeated cyber-attacks.
-
-Some of them received a restricted-distribution advisory in early October warning them of cyber threat actors exploiting application programmable interfaces (APIs) traditionally used for payment and disbursement transactions to make unauthorized transfers.
-
-Despite undertaking remediation after receiving this previous warning, these financial organizations were attacked again, with CERT-In noting “incomplete remediation” on their part.
-
-Attacks were typically observed during holiday periods, on weekends and “other low-monitoring windows” to delay detection and response, CERT-In added.
-
-Crafty Falcon’s Attack Lifecycle
-
-According to CERT-In’s Finance branch (CERT-Fin), Crafty Falcon is a previously undocumented threat actor that uses a range of AI and agentic AI penetration testing tools to breach the systems of its victims.
-
-Typically, Crafty Falcon gains initial access through internet-exposed non-production environments, such as user acceptance testing (UAT), staging and testing environments.
-
-Once inside, the threat actor moves from non-production environments into production systems by exploiting shared credentials, authentication tokens or network paths between the environments.
-
-The actor reverse-engineers the organization's application codebases to develop tailored exploits. They then use altered or modified application packages to initiate unauthorized API calls, bypassing security controls that assume only the legitimate client application will communicate with the APIs.
-
-The actor also bypasses IP allow-listing restrictions by routing traffic through whitelisted third-party fetcher IP pools, such as content-acceleration services and app-store review fetchers. These shared services can be instructed by any internet user to fetch arbitrary URLs, allowing the actor to originate traffic from IP addresses already trusted by the organization.
-
-Another Crafty Falcon characteristic move is to target the victim’s cloud infrastructure, including compute, serverless and management services. Cloud management services, such as AWS Systems Manager and Lambda, are abused to execute commands and deploy malicious files, allowing malicious activity to blend into legitimate cloud management operations.
-
-Before executing large-value transfers, the actor performs micro-value test transactions, such as transactions of Rs. 1, to validate that unauthorized fund flows are possible. They exploit or abuse merchant settlement APIs belonging to payment aggregators to move funds.
-
-The actor targets cryptocurrency exchanges and virtual digital asset service providers, stealing wallet keys and siphoning funds from cryptocurrency wallets.
-
-CERT-In noted that Crafty Flacon also exploits newly published vulnerabilities as soon as they become publicly available. These include file-upload and deserialization exploit chains, leading to the deployment of web shells in PHP and Node.js applications.
-
-Throughout these activities, Crafty Falcon creates large numbers of custom, tailored scripts on the fly. Functionally identical variants are refined in rapid succession, a pattern consistent with AI-generated code and iterative AI-assisted development.
-
-Notably, CERT-In and CERT-Fin observed the use – and combination – of several AI-powered offensive security tools against affected entities. These include:
-
-Penetration testing tool ARTEX, based on PentAGI, an autonomous, multi-agent framework that can be plugged to large language models (LLMs)
-
-Penetration testing framework CyberStrikeAI
-
-Attack search engine Cairn
-
-These tools allow attackers to “execute complete attack chains autonomously at machine speed, generate and refine large numbers of tailored attack scripts in rapid succession and adapt their payloads based on target responses,” CERT-IN indicated.
-
-While these tools are publicly available and could be used by many threat actors, most previous malicious campaigns where they were deployed were linked to China-based actors.
-
-Read now: Chinese State Actor Used AI to Compromise ConnectWise Tenants
-
-CERT-In Provides Crafty Falcon Threat Mitigation Recommendations
-
-In its latest advisory, CERT-In provided a long list of recommended security measures organizations can take to mitigate the threat. These include:
-
-Maintaining heightened 24/7 security monitoring, increased staffing and lower alert thresholds during holidays, weekends and periods of reduced monitoring
-
-Centralizing real-time monitoring of cloud audit logs and alert on high-risk events, including remote command execution, serverless function code updates and creation of roles, users or access keys
-
-Restricting cloud management and serverless execution to approved principals and accounts
-
-Implementing instance metadata service protections, least-privilege roles, restrictions on wildcard egress and default-deny internet egress for serverless functions
-
-Separating UAT, staging and testing environments from production, ensuring no shared credentials, tokens, API keys, databases or direct network paths
-
-Making application deployment directories read-only for application runtime users and implement file-integrity monitoring to detect web shells
-
-Treating client applications and packages as untrusted and enforcing server-side transaction validation, API request signing using nonces and timestamps, application attestation and certificate pinning
-
-Establish rapid patching SLAs for Internet-facing applications, prioritizing file-upload and deserialization vulnerabilities in PHP and Node.js. Use WAF virtual patching as an interim measure
-
-Extending real-time transaction monitoring to identify small-value test transactions to new beneficiaries followed by high-value transfers. Treat these as strong indicators of potentially unauthorized fund transfers and hold or review such transactions
-
-Storing cryptocurrency wallet keys in hardware security modules or cold custody
-
-Prohibiting unauthorized security and attack tools, including publicly available AI-driven offensive frameworks, on corporate infrastructure
-
-Monitoring and governing LLM API usage and keys. LLM API traffic originating from servers or non-development hosts may indicate an attack infrastructure or planted operator console
-
-Adjusting SIEM correlation to identify machine-speed, multi-technique attacks, parallel attack threads, adaptive payload changes and continuous activity outside business hours. Implement automated SOAR-based containment
-
-Adopting zero-trust principles, micro-segmentation, identity-based access controls for every user and service and inspection of east-west traffic
-
-The agency also urged organizations to report any suspicious activity that could be related to Crafty Falcon to incident@cert-in.org.in with all relevant logs and to contact the Indian Cybercrime Coordination Centre (I4C) and its Citizen Financial Cyber Fraud Reporting and Management System (CFCFRMS).
-
-Read now: AI-Powered Cybercrime Tools Surge on Dark Web"
-606d5bee62d3,606d5bee62d3,2026-11-05 11:40 UTC,"Attacks, Breaches & Threat Intel",,Infosecurity Magazine,Threat Intelligence,Article,Chinese Nation-State Threat Activity Falls Sharply in Q2 and Q3 2026,https://www.infosecurity-magazine.com/news/chinese-nation-activity-falls/,"The key takeaway is that lower detection levels do not necessarily mean a lower threat, particularly as China-aligned activity remains higher than that of other nation-state...","Despite the sharp fall in China-aligned detections, observed PRC cyber activity remained “substantially higher” than nation-state cyber activity from Russia and Iran during the period, the researchers noted.
-
-“The decline may reflect changes in targeting, infrastructure or detection visibility rather than a reduction in activity. The key takeaway is that lower detection levels do not necessarily mean a lower threat, particularly as China-aligned activity remains higher than that of other nation-state actors,” they wrote.
-
-A number of Chinese nation-state espionage campaigns have gone undetected for long periods in recent years. For example, in 2025, the Chinese-nexus actor Weaver Ant was found to have infiltrated the network of an Asian telecommunications service provider and remained undetected for more than four years.
-
-Such cases highlight that there may be significant ongoing Chinese nation-state activity occurring that has not yet been detected.
-
-US and Turkey Primary Targets for Nation-State Actors
-
-The Trellix report, published on November 4, found that nation-state targeting primarily focused on two countries, the US (38%) and Turkey (37.1%), which collectively represented over three-quarters of all detections from April to September.
-
-The researchers noted that the US represents a valuable target due its status as the world’s largest economy and the concentration of high-value technology, defense and government infrastructure. Meanwhile, Turkey also represents a key strategic target given its location at the intersection of Europe, the Middle East and Central Asia, as well as its NATO membership.
-
-The third most targeted country by nation-state actors was Germany, representing 4.4% of such activity."
-3ac1190349ae,3ac1190349ae,2026-11-05 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,Endpoint Security; Server & Workload Protection; Threat Intelligence; Network Security,Article,New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org,https://www.security.com/threat-intelligence/lindnor-new-backdoor-anubis-ransomware,"The first indicator of the intrusion was the detection of the new Lindnor backdoor, which was found on two machines that were also the only two Microsoft SQL Servers among those...","Key findings
-
-Attackers using the Anubis ransomware targeted a U.S. organization in October 2026 using a new custom backdoor that Symantec has called Backdoor.Lindnor.
-
-The backdoor masqueraded as a Chrome component and as a VMware file, and was found on two Microsoft SQL Server machines.
-
-Within roughly an hour, the attackers dropped at least 13 executables to help terminate security services, along with five publicly known vulnerable drivers.
-
-The attackers also installed the legitimate remote access tool AnyDesk and a separate tool to run it in Safe Mode, likely to maintain access when security software was not fully running.
-
-The file encryption payload was blocked from execution, and there’s no evidence that any files were encrypted.
-
-Anubis has claimed approximately 96 victims in the past 12 months, and 52% of those victims are in the U.S.
-
-Overview
-
-Attackers using the Anubis ransomware, which is developed by a group Symantec tracks as Hawkmoth, deployed a previously undocumented custom backdoor and an unusually large number of security software-disabling tools in an October 2026 attack on an organization in the U.S.
-
-Hawkmoth runs a ransomware-as-a-service (RaaS) operation that emerged in December 2024 as a rebrand of the Sphinx ransomware. Its payload appears to be largely unchanged from the Sphinx version, with only the branding updated. As Hawkmoth operates an affiliate program, Anubis attacks may be carried out by different groups of affiliates. Attackers using it seem to be particularly tenacious. In a July 2026 Anubis attack documented by Symantec, we noted that the threat actor used four different exfiltration tools (Megasync, WinSCP, Filezilla, S3browser) to steal data from the affected network and that it was unusual to see that many of the same type of tool deployed in a single attack.
-
-The group has claimed approximately 96 victims in the past 12 months, and the majority of them (52%) are located in the U.S., which aligns with previous targeting patterns by the group.
-
-We did not identify how the attackers gained initial access. The first indicator of the intrusion was the detection of the new Lindnor backdoor, which was found on two machines that were also the only two Microsoft SQL Servers among those affected.
-
-Tooling and tradecraft
-
-Custom backdoor
-
-The backdoor, called Backdoor.Lindnor, was installed with the filename healthcontroller64.exe in a folder made to resemble a Chrome component unpacker directory on one machine, and as svchelper.exe in a VMware folder on the other. In both cases, the backdoor appears to have run as a service.
-
-The backdoor sent the process ID, operating system version, its own file path, computer name, user name, domain and logon server to a command-and-control (C&C) server. It was configured with a primary C&C server and a fallback, which are both accessed via port 443.
-
-The presence of this backdoor is notable as custom backdoors remain relatively uncommon in ransomware attacks. Ransomware attackers generally rely on publicly available, dual-use and living-off-the-land tools to carry out the majority of pre-ransomware activity in their attacks. This backdoor was also spotted on the networks of two other unrelated organizations, though in those cases no ransomware activity was identified on the networks.
-
-Security evasion tools
-
-A notable aspect of this attack was that the threat actors dropped at least 13 executables in quick succession, for the purpose of terminating security products. They clearly favored the Bring Your Own Vulnerable Driver (BYOVD) approach, as demonstrated by their dropping of five signed but vulnerable drivers for the purpose of abusing them to gain kernel-level access. Two of the executables, gbbsym.exe and symgooq.exe, masqueraded as Symantec software. Both accepted the switch (-l) to list kernel callbacks through a loaded vulnerable driver and a second switch (-d) to list and remove them. The observed command lines show the second switch (-d) was used. Eleven of the 13 executables appear to have been previously unpublished. The vulnerable drivers were all publicly known.
-
-All the dropped executables were blocked except huntreagent.exe and s1.exe. These files were not available for analysis so their exact purpose is unknown, but it is possible they may have been used to run one or more of the vulnerable drivers. Both tools are the same file size but with different file hashes, which suggests they may be two builds of the same tool. The pattern of using so many different tools is consistent with attackers trying one tool after another until they find something that works.
-
-The attackers’ heavy reliance on BYOVD serves to highlight how the technique has become a standard part of the ransomware playbook, a trend we discussed in-depth in our June 2026 whitepaper: Lights Out: Defense Evasion in the Age of BYOVD.
-
-BYOVD is commonly used to gain kernel-level access because it is effective and relies on using legitimate, signed files, the presence of which are unlikely to raise red flags. Once operating in the kernel, attackers can use them to help stop security software and prevent their activities from being detected. There are hundreds of known vulnerable drivers already in circulation and newly discovered ones are shared openly on a regular basis. Ready-made BYOVD tooling is now routinely bundled into RaaS offerings alongside the payloads themselves, making it a standard way to disable security software during ransomware attacks.
-
-Remote access and Safe Mode
-
-The attackers also installed the legitimate remote access tool AnyDesk, created a new local user account and added it to a local group. AnyDesk is frequently used by ransomware attackers for remote access. However, in this attack, the threat actors also ran a tool, safemode.exe, that configures AnyDesk to keep working when Windows boots into Safe Mode. They ran a registry command that registered AnyDesk as a service permitted to run in Safe Mode with Networking.
-
-""CSIDL_SYSTEM\reg.exe"" add HKLM\SYSTEM\CurrentControlSet\Control\SafeBoot\Network\AnyDesk /ve /t REG_SZ /d Service /f
-
-Security software generally does not fully operate in Safe Mode, which gives attackers a window to use the vulnerable drivers and switch off protections. This isn’t a new technique but it is not commonly seen.
-
-Ransomware payload
-
-The Anubis encryption payload was named iservice.exe. If successful, it appends the extension .anubis to encrypted files and drops ransom notes named restore files.txt and restore files.html. The note tells the victim that data was downloaded from the network and that it will be published if negotiations fail. The ransomware also has an optional wiper mode that wipes file contents, leaving files completely empty. In this attack, the payload was blocked, preventing the attackers from executing the encryption phase across the victim network.
-
-Significance
-
-Attackers using the Anubis ransomware appear to focus their attacks on the U.S., and this intrusion fits with established patterns of behavior by the group. This targeting isn’t surprising given that ransomware attackers generally “follow the money” and a majority of large enterprises have a presence in the U.S.
-
-While the overall modus operandi of the attackers is familiar, the presence of a custom backdoor and usage of large numbers of security-disabling tools makes this attack stand out from typical ransomware intrusions. Few ransomware operators build their own backdoors, and the volume of security-disabling tools used within a single hour of activity is unusual.
-
-This suggests that the attackers were prepared for the prospect of security software getting in their way, so they arrived with a large toolbox and a second remote access route configured for Safe Mode operation to help them gain an advantage. Despite all this preparation, the attack appears to have largely failed at the last hurdle because the encryption modules were successfully blocked from execution.
-
-Protection
-
-If an IOC is malicious and the file is available to us, Symantec Endpoint products will detect and block that file.
-
-Indicators of Compromise
-
-File indicators
-
-fc200686175559f4544a5de826905f09a68476d889690a3be40ac32356790cb8 – healthcontroller64.exe, svchelper.exe (Backdoor.Lindnor)
-
-5d2dd9caf2ae4a5083dbec16e688040456cdbc31eaeecbab78188e322ed0415b – powerhost.exe, eventwatcher.exe (Backdoor.Lindnor)
-
-ad9575a9ef2dcc9d2fd2a24376c418549d4b3db5564c22b20081d33cf7629e43 – volumeproxy.exe (Backdoor.Lindnor)
-
-e69b882218fa2a19fd351741874bfcd10a6ae91076e6a8483795e0e357f8d026 – iservice.exe (Anubis ransomware)
-
-467d1395b61d4b886329571b564fb21db01639acd2799439646c85b9aeaec175 – anydesk.exe
-
-47a864736764112d7897c76e56d51111ce75b3e46fdbac6933df8a5b29507d17 – safemode.exe
-
-6543ee9f89d80b2bcf08e98fb8e9e73a4b144a93c7b2a3f28e35de8f7e7a8a80 – bdr.exe
-
-83eff3e51b69968a4ddd503b0b1dccfa8829d638f2dc00cc69640a29aea814f1 – hwaudioch.exe
-
-f8d4142a94269b4258f370ef2292d22a49cd6dee8266a7122f4531e9cc5d9a2f – gibformin.exe
-
-cd1e68583b8b984a9bb5b9f7067077c0e0d8f79da4455c326319e5e5fc6e9c5f – test.exe
-
-5a2082162852984ffe7e7c501faa6cf473129fcba29406ffb98d55198de4b3a5 – xs.scr
-
-5fcd2c954764ac0888c8ba72fc1cf54db64e8f23f83aeb0786ae5b80438ba926 – gibfor.exe
-
-aa779d811e00a30dfb56b994bdd63424cbf97617af737a218b6aff9f7c3a50f5 – gbbsym.exe
-
-854c3e76beb200243ccf6af260e9a2089c2fc545f8f1b34d34c6fe86f2d056c3 – symgooq.exe
-
-67dee1d52189460b88f8ce5ffa76a5c22f86ffd67f8e689118019fce0863c321 – g.exe
-
-cde8dbeaf15250337a03e07a7e257b12b03e5e951885cc69a578545f44425bdd – backup.exe
-
-28357d9666a9be36b2ea9ac6007bb8bfbe7e2438e095c1ec40720c4001f47c62 – rustr.exe
-
-588887e709459f1d1a8109b089cb3462c6f796d30b6297a1a0fdb3419a3ccbce – huntreagent.exe
-
-962be6983f3ed4f1dc4ce117e135cc0a5ab8fc6b5f5aa0284eff8a9def66e338 – s1.exe
-
-5abe477517f51d81061d2e69a9adebdcda80d36667d0afabe103fda4802d33db – havoc.sys
-
-72d0b5615b996cbb01b1ca139e627079094f734da48a0435ffd8480a25d0a258 – monprocessex.sys
-
-e727d0753d2cd0b2f6eeba4cea53aa10b3ff3ed2afeb78f545fcf6d840f85c3e – xhunter1.sys
-
-9058388d05d984ca691a23ee70fcdbd3266c5cdc68ebc5aed95c67f1c502bc75 – bdapiutil64.sys
-
-2fdfdd13a0c548bb68c9d5aa8599a9265d4659da3e237fe7a42ac6ac06b9a06a – fly.sys
-
-Network IOCs
-
-msrcontrib[.]com
-
-cfgsync-relay.eastus.cloudapp.azure[.]com"
-f0d6ea99130f,606d5bee62d3,2026-11-05 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Threat Intelligence,Article,Chinese Nation-State Threat Activity Falls Sharply in Q2 and Q3 2026,https://news.google.com/rss/articles/CBMifkFVX3lxTE5OMHJjZmRwTHItSHo2clpQaDFuT3ViS1FlOUNTVVpUakxYaklMNnNhbnB0Z2RSWDZISFVaeEMwT3RwdkJYOGRJc29tU2gteVhnQ0hhNmIzazVONnptaWxzS3gxRmR4RFBTMVg5SGdwWkZZSjZRQzRHd1E1cmYwdw?oc=5,,
 420de4921a5b,420de4921a5b,,"Attacks, Breaches & Threat Intel",McKinsey,McKinsey Insights,AI Security,Article,Agentic supply chain: A new operating model for a volatile world,https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world,,
