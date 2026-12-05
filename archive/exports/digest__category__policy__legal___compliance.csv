@@ -1,4 +1,57 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+55b6cdeac6b9,55b6cdeac6b9,2026-12-05 22:58 UTC,"Policy, Legal & Compliance",Secureworks,The Hacker News,AI Security,Article,FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure,https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html,"Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U","Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
+
+The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.
+
+Much of the warning concerns ARTEX, an open-source AI penetration testing tool that attackers adopted within weeks of its July release.
+
+""ARTEX is one example of a broader shift toward SI-driven, largely automated cyberattacks,"" the bureau said, using its own label for the technology, Super Intelligence (SI).
+
+The advisory names no victims and gives no incident count. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has gone further: earlier this week, the agency said it had responded to incidents involving these frameworks at federal agencies, state and local governments, and critical infrastructure organizations.
+
+An agentic framework is attack software with a planner. The operator sets a goal, and the system splits it into steps, runs the tools, reads the results, and picks the next move, against many targets in parallel. In the campaigns documented so far, humans still chose the targets and oversaw the runs.
+
+ARTEX itself was pulled from GitHub on October 8 after reports of abuse. Copies kept spreading: a count of publicly exposed ARTEX consoles in crawl data from June 1 to November 24 found 8,427, of which 7,596 first appeared after the repository came down. Not every console is an attacker, since researchers and red teams run them too.
+
+The bureau first flagged ARTEX on November 13, in a FLASH alert that traced malicious use of the tool to at least August, across sectors that already included government.
+
+Today's public service announcement broadens the focus from one tool to the whole class, adds law enforcement to the list of targeted sectors, and updates the indicators and hardening advice that accompany it.
+
+CISA calls the tools agentic offensive frameworks (AOFs) and names five of them: ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI. ""As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States,"" the agency said in the official alert it circulated earlier this week, listing federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations among those affected.
+
+Numerous is as precise as the agency gets. The alert provides no count and does not distinguish attempts from actual break-ins. What it does say is that the frameworks change tempo, not technique: the same tactics, aimed at the same vulnerabilities, just faster and against more organizations at once.
+
+Microsoft said on October 21 that a China state-aligned group it tracks as Storm-0940 used ARTEX in the ConnectWise supply chain compromise. The group's AI agents attempted to sign in to more than 2,250 cloud tenants and took over ConnectWise application identities to access customer environments. In several of the attacks, the group went from first targeting an organization to privileged cloud access in under three hours.
+
+CrowdStrike, meanwhile, tied an October campaign by the China-based group Vapor Panda to the same tool. More than 200 organizations were targeted, including foreign ministries on several continents, and at nine of them the attackers got far enough to plant malware.
+
+The pattern is not only American. Late last week, Switzerland's National Cyber Security Center reported five confirmed attacks involving AI agents: break-ins in four, two targeting critical infrastructure operators, with no major disruption reported.
+
+Attackers running ARTEX also broke into European Commission systems that handle staff records, medical reimbursements, and translations. The intrusion was first detected on October 22.
+
+What Defenders Should Do
+
+The two agencies give overlapping advice:
+
+Shrink the attack surface: inventory what faces the internet, restrict admin interfaces, and move what you can behind Zero Trust access.
+
+Harden identity: least privilege for accounts and application permissions, phishing-resistant MFA, and regular review of service principal sign-ins.
+
+Patch the highest-risk flaws first, and segment networks so one break-in cannot reach everything.
+
+Put rate limits and alerts on high-impact business APIs, and flag bulk record access.
+
+Keep logs in a SIEM that attackers cannot tamper with, and watch for sudden bursts of automated activity.
+
+Decide in advance who may revoke credentials and isolate systems, automate those containment steps, and have humans review them afterward.
+
+Swap long-lived machine credentials for short-lived tokens, and block AI tools that read untrusted input from taking sensitive actions without human sign-off.
+
+The advisory's indicator list leans on behavior: bursts of reconnaissance traffic, rapid API querying, accounts created within seconds, the string artex turning up in user agents or account names, and password spraying against login endpoints.
+
+IC3 also publishes a STIX (JSON) attachment alongside the advisory. The FBI's published IP addresses come with a caution of their own: cloud addresses get reassigned, so check them against current telemetry before blocking.
+
+Organizations that find any of this are asked to report it to a local FBI field office or through IC3, with logs, artifacts, and impact details."
 cc1151ab0b70,cc1151ab0b70,2026-12-05 02:48 UTC,"Policy, Legal & Compliance",,Databreaches.net,Compliance Management,Article,DOJ Moves to Weaken Journalists’ Protections,https://databreaches.net/2026/12/04/doj-moves-to-weaken-journalists-protections/,"Ben Penn reports: The Justice Department is preparing to release an updated policy on arresting and charging journalists and obtaining their records, according to a regulatory...","Ben Penn reports: The Justice Department is preparing to release an updated policy on arresting and charging journalists and obtaining their records, according to a regulatory notice posted this week. DOJ transmitted a draft of its revised news media procedures to the White House Office of Management and Budget for final review on Dec. 1,..."
 4bb83fd481bc,4bb83fd481bc,2026-12-04 23:50 UTC,"Policy, Legal & Compliance",,Databreaches.net,Compliance Management; Data Security Posture Management,Article,ZA: Regulator Orders SASSA to Destroy 7.15 Million Records,https://databreaches.net/2026/12/04/za-regulator-orders-sassa-to-destroy-7-15-million-records/,The Regulator found SASSA breached the Protection of Personal Information Act (POPIA) by failing to,"Wisevoter reports: The Information Regulator of South Africa issued an enforcement notice to the South African Social Security Agency (SASSA) on 3 December 2026, requiring destruction of a backlog of 7.15 million social grant holder records from all nine provinces. The Regulator found SASSA breached the Protection of Personal Information Act (POPIA) by failing to..."
 b6618a4a6f1c,b6618a4a6f1c,2026-12-04 20:53 UTC,"Policy, Legal & Compliance",,Cyble,Other/General,Article,Post-Quantum Cryptography After the NSA Warning,https://cyble.com/blog/post-quantum-cryptography-after-the-nsa-warning/,"It protects against future quantum attackers and against undiscovered flaws in the newer math, which is why browsers, CDNs and cloud providers adopted it first","On Dec. 2, 2026, the NSA told the people who run US national security systems to ""immediately accelerate"" their move to post-quantum cryptography, according to its press release. The stated reason was not a quantum computer. US frontier AI companies had privately disclosed discoveries that, in the government's joint statement, ""impact the security of some cryptography currently in use.""
@@ -3079,7 +3132,6 @@ Late on Monday, Anthropic published four papers referring to discoveries made by
 
 While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA. The research presents a theoretical quantum attack, but the resources needed to turn this into a practical cryptographic attack are enormous and far beyond the capabilities of any realistic future computer.Our advice to organisations remains unchanged.They should continue preparing to migrate to post-quantum cryptography in line with our recommended timelines, including a focus on 2031 for migrating high-priority systems and services. It remains vital to mitigate the future threat quantum computers pose to existing public key cryptography.Organisations should ensure their business plans reflect the investment needed for this transition. This includes developing clear visibility of their data, assets and suppliers, work that will deliver wider cyber security benefits as well as helping to manage the quantum threat.Cryptographic agility should also be an important part of this transition. Organisations designing and managing their own systems should ensure they can readily implement cryptographic changes and other security updates as technologies and threats develop."
 ec1bf1ede424,ec1bf1ede424,2026-11-30 13:52 UTC,"Policy, Legal & Compliance",,The Register Security,Compliance Management,Article,Ofcom slaps porn providers with £875K in fines for skipping age checks,https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325,"Ofcom has announced £875,000 in fines against four pornography providers for failures involving age checks and, in three cases, legally binding information requests","Ofcom has announced £875,000 in fines against four pornography providers for failures involving age checks and, in three cases, legally binding information requests. The UK regulator published the penalties on Monday following decisions issued to the providers on Friday. All four had failed to implement highly effective age assurance as required under the Online Safety Act (OSA). For pornography, the checks must establish whether users are 18 or older. Methods Ofcom considers capable of being highly effective include open banking, credit card checks, photo ID matching, facial age estimation, mobile network checks, and digital identity services. Their effectiveness also depends on how they are implemented. None of the four providers had age checks in place before Ofcom opened its investigations last year. Web Prime Inc, a company behind five different porn websites, was handed the heaviest penalty – a £400,000 fine for its age assurance failures. Ofcom said Web Prime introduced age checks after the investigation opened, but subsequently blocked UK access. The regulator handed it an additional £30,000 fine for failing to comply with legal duties to provide Ofcom with information related to its investigation. Web Prime also faces a £200 daily penalty from November 28 until it supplies the information or January 26, 2027, whichever comes first. The provider of the Porntrex websites received a £250,000 fine for age assurance failures. It was also fined £35,000 for failing to provide information and faces a £200 daily penalty until it complies or January 26. Cyberitic was slapped with a £50,000 fine for its lax age assurance and £20,000 for not providing investigators with the information they needed. ZD Media, which operates ten porn websites, was fined £90,000 for age assurance failures and has since introduced age checks. Cyberitic and Porntrex have blocked UK users from accessing their sites. Asked why the fines differed so substantially, Ofcom declined to comment on the specifics of each. George Lusty, director of enforcement at Ofcom, said: ""Porn sites cannot ignore their responsibility to carry out effective age checks for UK users. ""These protections are vital for preventing children from accessing harmful content, and we will not hesitate to take action against companies that break the rules or ignore our demands for information."" Pay up, or don't Issuing fines is one step in the regulatory process, but collecting them has proved to be a consistent challenge for Ofcom. Among the more high-profile platforms it has fined in recent times is US-based image board 4chan, which has repeatedly refused to pay Ofcom's penalties. Its lawyer, Preston Byrne, argued that the requirements under the OSA violate the US constitution's right to free speech. The case is one of many in which Ofcom has struggled to get companies that are incorporated overseas to comply with its penalties. Ofcom officials faced questions from the Communications and Digital Committee about its enforcement powers in September, and acknowledged there are limitations on what it can do. Ofcom can pursue UK assets through the UK courts. Recovery becomes more difficult when a company has no assets locally: it may require identifying assets overseas and getting a foreign court to recognize a UK judgment. In a follow-up hearing in October, Ofcom chief exec Dame Melanie Dawes admitted that if foreign courts ""get in our way, there will be a point at which we have to accept that we won't be able to recover that money."" Ofcom said it is working with the government to strengthen its last-resort business disruption powers, which allow it to seek court orders requiring internet service providers to block UK access. However, Ofcom cannot shut down a platform globally simply because it refuses to obey UK law. Nonpayment alone is not sufficient grounds for a business disruption order. ®"
-f4e74fc5402a,f4e74fc5402a,2026-11-27 14:28 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,Compliance Management,Article,2026 KPMG Global Chief Ethics and Compliance Officer Survey,https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGdkaWQ5WlZjSU1qcWNvekZrc1o3NWNoTlN1VkNuYTRaQzEtZ2RiNy1nX3M4c3BZSjlENEpYOTBuS04xNWxYdXpTMXJHMV9RSmNRNHdpRHN3WjYyb3paaHRVSXg0ZXV1M09iZXNHOVhESXdSVUdNM1BRczdQY2tZOUxOX1JrVXlWWEFwV2IxcFRoMHZNNjBCdnhtZ2V0ZTVtcE9ocjdhUTM?oc=5,,
 01037f8fa2d9,01037f8fa2d9,2026-11-26 10:30 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Compliance Management; Data Security Posture Management,Article,Home Office Reprimanded After GDPR Failure at the Border,https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/,"“Our investigation found the Home Office introduced a new system without ensuring staff had a clear, effective process for reporting and correcting inaccurate personal...","A major data integrity failure in a new UK border control system led to people being wrongly detained, the country’s data protection regulator has revealed in a reprimand for the government.
 
 The Information Commissioner’s Office (ICO) reprimanded the Home Office after finding infringements of Articles 5(1)(d) and 25(1) of the UK GDPR and sections 38(1) and 56(1) of Part 3 of the Data Protection Act 2018.
@@ -3245,7 +3297,6 @@ Borja is a Security Assurance Manager for AWS in Iberia. He has a bachelor’s d
 As a result, the NCSC is exploring how it can modernise the way its external services are designed, delivered and developed. We want to create an operating model that enables NCSC services to achieve greater impact, reach more organisations, respond more quickly to changing threats and technology, and make better use of the capabilities that exist across the cyber security industry.
 
 CORNERSTONE is a multi-year project to develop a more scalable relationship between the NCSC and industry, with each focusing on where it can add most value. Our ambition for CORNERSTONE is not simply to outsource services currently run by the NCSC; we want to make our services more impactful, accessible and adaptable. This will allow the NCSC to focus on those areas where it brings unique insight as the national technical authority for cyber security."
-6081ac32b410,6081ac32b410,2026-11-24 02:17 UTC,"Policy, Legal & Compliance",Accenture,Google News: Accenture,Compliance Management,Article,Accenture (ACN) Pushes Deeper Into Regulatory Data With AI And Real Time Risk Monitoring,https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTNtSVNTWkZWMkw3Z2MwcWFsMUNVaVpva1Jic19EMWhRNmZQOV9sTWJaOThCcDZvQ0t3X3B3R3pHNWl4dXctTlk2TG52R2hZYmFwUk9ucm9vbDA1Unl3RHNYLUd4ZVI4TC1vZjMybFphQ2lELUxkNktNUjdaUUtTc0ozd0J3a3pVUWltWnQzbHVLZ3pIN2VNc0E3MEdCTjhNS3IxMg?oc=5,,
 bdb9b0086a77,bdb9b0086a77,2026-11-23 15:00 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Data Security Posture Management; Identity Security Posture Management,Article,Huntress EU Data Hosting: What Phase 1 Means,https://www.huntress.com/blog/eu-data-hosting,"A first step: ingesting product data in the EU We've already kicked off our EU data hosting initiative, and we're halfway through Phase 1, which will continue through the end of...","For some organizations, EU data hosting is a requirement before they can choose a security partner. For others, it may not be required, but is strongly desired. Huntress has gained a significant number of partners and customers in Europe over the last three years, and we're incredibly grateful for their feedback on data hosting and how we can tailor our platform for their unique needs.
 
 We're now actively working toward EU data hosting. But getting there will take time. It requires significant changes to how our platform is built and operated, so we'll move in phases and share more as the work progresses.
@@ -3306,6 +3357,7 @@ Meanwhile, the Bridging Resources for Innovative Defense and Government Expertis
 Finally, the Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Technology Act (SECURE IT Act) would formally designate the Department of Homeland Security (DHS) as the Sector Risk Management Agency for the Information Technology Sector, reinforcing its role in coordinating efforts with industry to protect critical technology infrastructure.
 
 Read now: UK Cyber Monitoring Centre Sets Its Sights on US Expansion One Year After Launch"
+041942e8548e,041942e8548e,2026-11-22 07:22 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,Compliance Management,Article,2026 KPMG Global Chief Ethics and Compliance Officer Survey,https://news.google.com/rss/articles/CBMifEFVX3lxTFBDQnM2VTRWSkhWakJSUUhBMVg0aFhZcklyOXpyaERmWmtCSHR0WHByYzBwclVYZjRhZ2lBM0xXTE1Ma25XODNkcVRIOXRjT1p6cUk3X1Z2VmVYVjRLcExkX2FTUVBJTkFhWmNUZ05tSnhBY0w0T2JzTlRDZDY?oc=5,,
 a9bad2ed809e,a9bad2ed809e,2026-11-21 00:36 UTC,"Policy, Legal & Compliance",,Krebs on Security,Endpoint Security; Threat Intelligence,Article,CTO of ‘RansomwareHelp’ Indicted for Wire Fraud,https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/,"But Ihme said a review of the company’s network at the time found only one copy of the ransom note, which was unearthed from a backup snapshot on one of the infected computers","The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.
 
 A portion of the now-defunct website ransomwarehelp.com.
@@ -3903,7 +3955,6 @@ In 2022, Rockstar Games was hacked by an alleged member of the infamous Lapsus$ 
 The teen responsible was also linked to a series of extortion attacks on Nvidia, Uber, BT and EE.
 
 In June this year, it was revealed that scammers had registered a number of fake sites falsely claiming to offer early access to GTA 6 in return for crypto payments."
-7aacaae0ac04,7aacaae0ac04,2026-11-17 08:00 UTC,"Policy, Legal & Compliance",WWT,Google News: WWT,N/A,Article,Pentagon elevates AI as a ‘fundamental requirement’ for cybersecurity staff training,https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc3pJdmFiSi1ib0tuclBfdGNwdjE2TGI2TkZmUFczV1FDLXNMYkV3eS1icE80UjBoVzVPMmNDVVN3SEp6R01iUHBOd2dkWC1HbTNpenA4NjRUNFFGNVJMSl83NnlnTTl4bjF0emM3TG9oSi1PR25GTFptZHI4RHdTbEVQdkQwckFMTGg0?oc=5,,
 83a656bfb196,83a656bfb196,2026-11-17 00:00 UTC,"Policy, Legal & Compliance",,OpenAI Blog,N/A,Article,Strengthening NATO and allied cyber defenses with AI,https://openai.com/index/strengthening-nato-allied-cyber-defences-ai,,
 290eee764145,290eee764145,2026-11-16 12:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Code Security; Threat Intelligence,Article,FBI Highlights Growing Abuse of AI-Driven Pentesting Framework ARTEX,https://www.infosecurity-magazine.com/news/fbi-growing-abuse-ai-pentesting/,"Read more about ARTEX: India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses ARTEX Origins and LLM Integration ARTEX is an open-source, AI model-...","The FBI has warned of a growing number of malicious cyber intrusion campaigns leveraging the open-source, AI-powered penetration testing tool ARTEX.
 
@@ -4627,36 +4678,3 @@ Data published by Censys on November 5 revealed there has been a 53% reduction i
 The big fall in exposure is consistent with provider action or owners disconnecting devices, Censys noted.
 
 So far, the incidents have not been attributed to a particular threat actor."
-1dac36858d84,1dac36858d84,2026-11-05 16:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Network Security; Endpoint Security,Article,Residential Proxy Traffic Traced to White House Network,https://www.infosecurity-magazine.com/news/white-house-residential-proxy-exits/,"Layer3 Intel, a New York-based residential proxy detection firm, detailed the findings in research published on November 4","Residential proxy traffic has exited through the White House network 236 times over a 30-day period, with 28 separate residential proxy services able to route traffic through six of its addresses.
-
-Layer3 Intel, a New York-based residential proxy detection firm, detailed the findings in research published on November 4. Residential proxies are services that sell access to everyday devices, letting customers send traffic through them so it appears to come from each device's network.
-
-The addresses sit in AS2650, the block of internet addresses (autonomous system) registered to the Executive Office of the President, the federal agency that hosts the White House network. Layer3 spotted the exits, recorded on 26 of the 30 days between October 5 and November 3, in its newly launched Residential Proxy Observatory.
-
-Layer3 cross-checked the addresses against public lookup pages from proxy detection services Spur and Synthient, which independently identified them as residential proxy exits.
-
-Evening Pattern Suggests a Single Device
-
-Layer3 said anyone could route traffic out through the same addresses by signing up to a public residential proxy service and paying a few dollars. It found the activity by chance, while requesting ordinary global rotating access through these services.
-
-About half of the activity fell between 5pm and midnight Eastern Time, with almost none in the early morning.
-
-Layer3 said that pattern suggested a person rather than a public guest Wi-Fi network: someone regularly on the White House network late into the evening, whose device was infected with a proxy software development kit (SDK).
-
-""Our data shows the exits, not the device or the person behind them,"" the firm wrote.
-
-Speaking to Infosecurity, Layer3 founder Sergiy Usatyuk said: “The most recent activity was recorded in the evening of November 4; hopefully, it stops soon!”
-
-Read more on residential proxy networks: Police and Tech Firms Team Up to Dismantle XCPE Botnet
-
-No Compromise Reported, but Proxy SDKs Carry Risk
-
-Layer3 did not report any compromise of White House systems. It said it has backed up the raw logs of the activity and has shared their finfings with a US federal agency.
-
-Past research has shown that poorly secured proxy SDKs can allow access to internal networks and lateral movement, which is how past botnets have spread.
-
-Layer3 cited Synthient research showing the Kimwolf botnet reached at least two million devices, mostly Android devices with an exposed Android Debug Bridge (ADB) service, through residential proxy networks.
-
-If an SDK on the White House network had the same kind of flaw, Layer3 said, anyone buying proxy access could use it to reach internal systems.
-
-Infosecurity has contacted the White House for comment."
