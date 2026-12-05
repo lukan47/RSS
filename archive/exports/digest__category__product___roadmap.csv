@@ -1,4 +1,131 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+3c538a2621fc,3c538a2621fc,2026-12-04 21:57 UTC,Product & Roadmap,,AWS Security Blog,Identity Security Posture Management; AI Security; Cloud Risk Management; File Security,Article,Introducing AWS Credential Daemon,https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/,"Today, we’re announcing the open source release of AWS Credential Daemon (credsd), along with preview integration in the AWS Command Line Interface (AWS CLI), bringing hardware-...","Developer workstations have quietly become one of the hardest and most overlooked places in the enterprise to secure. Unlike tightly secured production environments, a developer’s laptop is built for speed and broad reach. To get work done, developers and their coding agents hold standing access across code repositories, build pipelines, and cloud accounts. Today, we’re announcing the open source release of AWS Credential Daemon (credsd), along with preview integration in the AWS Command Line Interface (AWS CLI), bringing hardware-backed local credential custody to the AWS CLI, local AI coding agents, and Strands Box.
+
+Historically, the AWS CLI and AWS SDKs wrote static access keys, single sign-on (SSO) tokens, and session caches into plaintext files on disk under ~/.aws/. That approach prioritized simplicity and portability, relying only on OS file permissions to separate local users, leaving same-user credential isolation unaddressed if a human at the keyboard was deciding what code to run.
+
+That model breaks down when developers run local AI coding agents alongside extended sign-in sessions. An AI agent running on your laptop inherits everything your user account can reach, because OS file permissions and discretionary access control (DAC) can’t tell the difference between you typing in a terminal and an agent running under your user ID (uid). Without that distinction, agents automatically inherit extended sign-in sessions, now configurable up to 90 days for individual AWS Identity and Access Management (IAM) users and roles, allowing developers and tools to remain signed in through AWS Sign-In without daily re-authentication.
+
+These shifts expose three risks on the workstation:
+
+Ambient authority beyond the task: Agents and local tools inherit reusable credentials carrying a developer’s full permissions, with no access decision made at the time of use or ability to audit who did what. The agent’s reach goes far beyond its current task, and its tokens keep working until they expire or are revoked.
+
+Prompt injection through untrusted inputs: While traditional tools ran fixed code, AI agents can read untrusted content and decide what to run next. Because the agent holds direct access to the developer’s keys, an external attacker can trick it into misusing permissions or leaking credentials directly from disk.
+
+Portable session files: When long-lived static keys or refresh tokens sit in readable plaintext files, even a well-meaning agent trying to unblock a task might copy or export them somewhere credentials do not belong. A single leaked or copied file from ~/.aws/ can give an attacker persistent cloud access they can replay.
+
+When we started work to reduce these risks, we focused on two goals. First, we wanted plaintext long-lived and cached credential material completely off the disk and replaced with hardware-backed, on-demand session vending, without changing how developers sign in. Second, for teams running local AI agents that need stronger containment, we wanted a way they could pair credsd with an execution sandbox and inline session scoping, so agents never touch raw credentials or inherit full developer permissions.
+
+How AWS Credential Daemon works
+
+Figure 1: AWS Credential Daemon local custody and vending
+
+We designed credsd around a simple principle: securing local credentials shouldn’t require developers to learn new AWS CLI commands or rewrite application code. Integrated directly with the AWS CLI (in preview) and Strands Box, credsd gives developers the same command-line experience they rely on today while sealing sign-in sessions and static secrets away from local processes and AI agents, as shown in Figure 2:
+
+For developers: You continue to use aws login, aws sso login (coming soon), and aws configure exactly as you did before. The first time you sign in, the AWS CLI asks once whether to let credsd seal your session using your machine’s secure hardware, covering standard sign-ins and extended sign-in sessions of up to 90 days. From that point on, credsd refreshes sessions in the background and vends short-lived credentials on demand to the AWS CLI (during preview, AWS SDKs and tools can connect using a credential_process profile). For every AWS credential source, what comes back from the daemon is a session, never long-term credentials.
+
+For security teams: Long-lived refresh tokens, signing keys, and static IAM access keys are encrypted at rest under a key held by the machine’s secure hardware or keychain, so a copied file is no longer a usable credential. Every credential request is recorded locally with the kernel-reported uid, process ID, and executable path of the caller. When paired with Strands Box, AI agents can reach AWS and third-party APIs from inside a contained sandbox without the credential being placed in the agent’s environment.
+
+Securing everyday AWS CLI workflows (preview)
+
+Moving an existing macOS or Linux workstation off plaintext files takes only a few minutes inside the AWS CLI. Some AWS CLI commands are available in today’s preview (aws login and aws configure for new profiles), while others are coming soon. See preview scope and limitations for the full list.
+
+Step 1: Install the daemon through the AWS CLI
+
+Update to the latest AWS CLI version that supports the credential daemon, then run aws configure credential-daemon install to download the signed platform package and register the background service:
+
+$ aws configure credential-daemon install Installed aws-credential-daemon for this user. Linked ~/.aws/credential-daemon.sock to /Users/alice/.../credential-daemon.sock. Your next sign-in will ask whether to store its session here.
+
+Installing the daemon doesn’t change your profiles. On Linux, running the same command installs aws-credential-daemon as a system service with sudo so it works across multiple users (other users on the machine run aws configure credential-daemon link).
+
+Step 2: Seal your sign-in sessions automatically
+
+The next time you sign in with aws login or aws sso login (coming soon), the CLI detects credsd and asks once whether to move that profile into the daemon:
+
+$ aws login --profile dev The credentials daemon is installed on this machine. Store this profile's session there instead of in ~/.aws? [Y/n] y Signed in as arn:aws:sts::123456789012:assumed-role/Dev/alice Credentials are stored in the credential daemon. Use ""--profile dev"" to use the new credentials, such as ""aws sts get-caller-identity --profile dev""
+
+Your answer is saved to the profile in ~/.aws/config, any plaintext session file in ~/.aws/login/cache/ is deleted, and future sign-ins for dev go straight to credsd without prompting again. The profile is left holding only the storage choice and the name of its credential in the daemon, credential_storage = daemon and credential_daemon = <name>, neither of which is a secret.
+
+Step 3: Migrate existing static IAM access keys
+
+For new profiles, you can seal IAM access keys directly in the daemon using aws configure. To move an existing profile’s IAM access keys out of ~/.aws/credentials during the initial preview, seal the key using the creds CLI:
+
+$ creds bootstrap --credential ci aws-iam-user \ --access-key-id AKIAIOSFODNN7EXAMPLE \ --region us-east-1
+
+Creds prompts for the secret access key and seals the key in credsd, which exchanges it for temporary AWS Security Token Service (AWS STS) GetSessionToken credentials on demand. After you configure your ci profile to the daemon using credential_process in ~/.aws/config and delete the plaintext entry from ~/.aws/credentials, consider rotating the key in IAM, because old copies in backups or dotfiles remain usable until you do.
+
+Coming soon in a later preview update, you will also be able to run aws configure migrate-credentials --all --dry-run to preview which existing profiles would be included in a bulk move and migrate them in one step through the AWS CLI. Even so, a long-term credential that’s never created in the first place is more secure, so use aws login or aws sso login whenever possible.
+
+Running AI agents safely with isolation
+
+Sealing credentials in credsd stops an AI agent or a malicious script from reading long-lived tokens and static keys off your hard drive. However, if an AI coding agent runs directly as your OS user without containment, it can still ask the CLI or SDK for a short-lived credential and act with your full developer permissions.
+
+To give AI agents access to AWS and third-party services without exposing credentials to the agent process, Strands Box integrates with credsd, fetching credentials directly from the daemon with no AWS CLI profile or credential_process in between.
+
+First, store the agent’s credential in credsd using the creds client:
+
+$ creds bootstrap --credential oncall aws-idc-sso \ --start-url https://d-1234567890.awsapps.com/start --sso-region us-west-2 \ --account-id 123456789012 --role-name OncallAgent \ --identity-type agent
+
+creds bootstrap declares a new credential configuration in the daemon, where --credential sets the name (oncall in this example) used to reference it. aws-idc-sso is one of the credential sources credsd supports, alongside AWS Sign-In sessions, IAM access keys, IAWS IAM Roles Anywhere certificates, and non-AWS token sources. --identity-type agent marks the credential as belonging to an agent rather than a person, which governs which environments and callers can use it. Run creds list anytime to see the credential names currently sealed in your daemon.
+
+Next, name that credential in the box’s egress route instead of passing AWS keys into the agent’s environment variables:
+
+# box.toml [egress.aws] destinations = [""*.amazonaws.com""] secret.ref = ""credsd://oncall""
+
+Allow the same destinations in the box’s Dogwood policy (policy.dw), then start the box:
+
+$ box run --config box.toml
+
+When the agent calls AWS, the Strands Box egress gateway asks credsd over its local Unix socket for a short-lived session for oncall and SigV4-signs the request as it leaves the box. Inside the sandbox, the agent only ever sees placeholder keys, while credsd keeps the sign-in sealed on the device, refreshes it in the background, and records each request in its local audit log.
+
+The same pattern extends to third-party tokens. A sandboxed coding agent can call GitHub using an [egress.github] route. By sealing your GitHub token in credsd with creds bootstrap instead of exporting it in your shell, Strands Box injects the token into outbound requests as an Authorization: Bearer <token> header at the egress gateway without the secret ever sitting in your shell history, on disk, or in the agent’s sandbox:
+
+[egress.github] destinations = [""github.com""] secret.ref = ""credsd://github"" secret.type = ""token"" secret.placement = ""header"" secret.inject = ""always""
+
+Bounding what the agent can do
+
+While isolation keeps the credential out of the agent’s reach, a scope-down ceiling bounds what that credential can do if the agent is directed to somewhere you didn’t intend.
+
+When credsd issues credentials for an agent’s environment, it applies an inline scope-down policy at issuance through sts:GetScopedCredentials, so the session AWS returns is already narrower than the role behind it. Because the limit is applied by AWS when the credential is created rather than enforced locally, it travels with the credential, and nothing holding that session can widen it.
+
+Combining a dedicated IAM role for the agent with an inline sts:GetScopedCredentials policy gives you two independent guardrails, a role scoped to agent tasks, and an individual session narrowed to the specific run.
+
+What this means for your security posture
+
+Zero credential visibility: Strands Box fetches the credential and signs requests at the egress boundary, so it’s never placed in the agent’s environment variables or written into the sandbox file system. Even if the agent is compromised by a prompt injection, there’s no credential file or environment variable inside the sandbox to exfiltrate.
+
+Unified custody across AWS and third-party APIs: In addition to AWS credentials, credsd can seal OAuth tokens, bearer JSON Web Tokens (JWTs), and static API keys for third-party services. A workstation then keeps one local custody boundary across every service it authenticates to, rather than a separate solution per provider.
+
+Things to consider
+
+Keep these design points in mind as you migrate your teams.
+
+Clean up leftover plaintext keys: If static keys remain in ~/.aws/credentials or shell profiles (.bashrc, .zshrc), AWS SDKs resolve them first and local agents can still read them off disk. Move existing static keys into credsd and remove exported shell keys during setup.
+
+Verify your OS storage tier: credsd seals the master key in the data protection keychain on macOS and in a TPM 2.0 on Linux, and credsd status reports the backend the installed service uses. On a host without the hardware TPM, installation fails rather than downgrading. When that happens, an administrator can explicitly choose the file backend, which keeps the master key in a 0600 file and therefore depends on full-disk encryption (such as LUKS or FileVault) for protection at rest. Treat that as a deliberate exception, not a default.
+
+Use dedicated roles for CloudTrail attribution: credsd logs caller process details and tags known agents locally, but this best-effort telemetry stays on the host. To reliably separate agent and developer actions in AWS CloudTrail, assign the agent a dedicated IAM role paired with sts:GetScopedCredentials.
+
+Preview limitations for AWS SDKs: AWS CLI integration with credsd is currently in preview on macOS and Linux. Because moving a profile into credsd removes plaintext files that AWS SDKs currently expect to read, local SDK applications must use a credential_process profile workaround during preview. See Installing AWS Credential Daemon for the configuration snippet and recovery steps.
+
+Conclusion
+
+AWS Credential Daemon (credsd) takes long-lived secrets out of readable files on the workstation without changing how developers work. By partnering directly with the AWS CLI, credsd moves developers off plaintext storage with a single question per profile and provides hardware-sealed validation for agentic and CLI workloads alike.
+
+AWS Credential Daemon is open source under the Apache 2.0 license. Download it or contribute to the project at the AWS Credential Daemon GitHub repository.
+
+If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
+
+Abhi Yadav
+
+Abhi is a Principal Product Manager at Amazon Web Services. His work centers on giving customers practical controls to govern what AI agents can access and do in the cloud. He’s spent 20 years in identity and access management, spanning workforce identity, access governance and, more recently, agentic identity. Prior to AWS, he led product efforts at Google to shape controls for AI security. Abhi is an active contributor to security standards and to the development of the broader IAM community.
+
+Khaled Sinno
+
+Khaled is a Principal Engineer at Amazon Web Services. His current focus is on identity and access management in AWS and more generally on providing identity and security controls for customers in the cloud. In the past, he’s worked on availability and security within AWS RDS (databases) while also contributing more broadly to the security space of database and search services. Prior to AWS, Khaled led large engineering teams in the FinTech industry, working on distributed systems in finance and trading platforms.
+
+Jeff Lombardo
+
+Jeff is a Solutions Architect expert in identity and access managment, application security, and data protection. Through 17 years as a security consultant for enterprises of all sizes and business verticals, he delivered innovative solutions with respect to standards and governance frameworks. Today at AWS, he helps organizations enforce best practices and defense in depth for secure cloud adoption."
 e35ee6a9d834,e35ee6a9d834,2026-12-04 20:27 UTC,Product & Roadmap,Zscaler,Zscaler ThreatLabz,Data Security Posture Management,Article,Preparing For The Quantum Era: An Executive Roadmap For Post-Quantum Cryptography,https://www.zscaler.com/blogs/security-research/preparing-quantum-era-executive-roadmap-post-quantum-cryptography,Organizations must not introduce new security blind spots that threat actors can exploit for malware delivery and data exfiltration,"IntroductionPost-quantum cryptography (PQC) has been on the radar of enterprise security leaders for the past several years but has largely been treated as a multi-year compliance horizon. However, recent advances in AI-assisted cryptographic research have heightened the urgency of transitioning to quantum-resistant cryptography, turning PQC readiness from a long-term planning exercise into an immediate architectural priority. It is critical for security leaders and boards to separate signals from noise. While recent advances in the math solving abilities of Frontier AI models is putting pressure on current encryption standards that secures digital communication, there is no immediate security threat and current PQC standards remain secure. Here’s a roundup of recent updates: On December 2, 2026, the National Security Agency (NSA) issued an advisory calling for an accelerated transition to PQC to protect national security systems. That same day, the UK’s National Cyber Security Centre (NCSC) reinforced the need for urgent migration efforts. These developments build on broader global efforts, including the European Commission's recommendation for a coordinated PQC transition roadmap, published in April 2024.Industry trust anchors are moving just as decisively. Today, Google Chrome announced that they are moving to distrust elliptic curve cryptography (ECC) P-256 certificate authority (CA) keys beginning in March 2027, giving organizations months, not years, to adapt affected certificate hierarchies. Whether enforced by national security directives or browser-enforced root cutoffs, the signal to CISOs is unmistakable: widely deployed cryptographic baselines can shift on compressed, externally dictated timelines, making continuous visibility and architectural agility non-negotiable. What Zscaler RecommendsAt Zscaler, we strongly support the accelerated transition to PQC and recommend that enterprise security leaders focus on the following:Maintain continuous cryptographic visibility and discovery. Security teams must retain detailed inventories of algorithm deployments, operational cryptographic footprints, and legacy systems that present modernization challenges.Adopt PQC compliant algorithms for secure communications to protect against harvest now, decrypt later (HNDL) attacks.Embed cryptographic agility into enterprise architectures. Enterprise leaders should assess emerging technology investments based on their structural capability to adapt to future cryptographic developments rather than static algorithm support, enabling algorithm replacement while minimizing disruption to underlying infrastructure.Avoid blind spots by deploying comprehensive data and cyber protection. Perform real-time, wire-speed TLS inspection using quantum-safe key exchange algorithms. How To Establish An Enterprise Quantum Readiness ProgramStep zero is to designate an executive sponsor and migration lead for the program, consistent with the federal guidance outlined in the Office of Management and Budget (OMB) Memorandum M-26-15. A durable enterprise PQC program starts with empirical discovery on the wire, replaces static spreadsheets and vendor questionnaires with continuous visibility, and sequences remediation based on data longevity and business risk. We recommend structuring enterprise PQC execution across three prioritized tiers:Tier 1: Crown-jewel applications and long-lived sensitive data: Inventory cryptographic usage and prioritize systems handling regulated financial records, patient health data, national security or sovereign data, core intellectual property, and authentication/identity infrastructure. Sequence internet-facing applications and remote access entry points first, where untrusted network paths can increase the risk of passive packet capture easiest by adversaries, before progressing to internal east-west private application traffic.Tier 2: Critical third-party vendors, SaaS platforms, and API ecosystems: Your data's quantum resilience is bounded by the weakest link in your digital supply chain. Continuously audit actual TLS versions and key exchange groups negotiated with SaaS providers, payment processors, and B2B API endpoints, and incorporate formal PQC roadmap milestones and crypto-agility service-level agreements (SLAs) into third-party procurement and governance.Tier 3: Remaining enterprise workloads, legacy infrastructure, and IoT/OT: Establish a phased modernization schedule tied to software lifecycle refreshes. Where legacy mainframes, medical devices, or industrial OT controllers cannot natively support TLS 1.3 with hybrid key exchange using ML-KEM, implement Zero Trust compensating controls to minimize public network exposure via Zscaler Private Access (ZPA) user-to-app segmentation. Operationalizing NSA Guidance For PQC MigrationThe NSA’s December 2026 advisory outlines six immediate actions to accelerate the transition to PQC. The following table maps these recommendations to best practices and highlights how Zscaler can help organizations operationalize them.NSA GuidanceBest PracticeHow Zscaler Can HelpInventory where cryptography is currently usedBuild and maintain a cryptographic inventory that identifies where cryptography is used, which algorithms and certificates are in place, and which systems should be prioritized for PQC migration.The PQC Visibility Report and Logging feature in the Zscaler Zero Trust Exchange (ZTE) can help organizations gain visibility into cryptographic usage and identify where classical or weak cryptography remains in use. Move TLS services to TLS 1.3 with approved crypto profilesUpgrade TLS services to TLS 1.3 using approved cryptographic profiles, and prioritize internet-facing, high-value, and sensitive data applications first.Zscaler’s quantum-ready Zero Trust Security Access Service Edge (SASE) supports hybrid PQC key exchange. Additionally, TLS version requirements can be prescribed as part of inspection policies. Crypto agility can help set TLS cipher suites, protocol versions, and key-exchange groups, providing flexibility in crypto usage. Stand up PQC Certificate Authorities (CA) and roots of trustPQC-ready CAs and roots of trust to support quantum-safe authentication, certificate issuance, and future migration of PKI-dependent systems.Enterprises can leverage Zscaler to bring their own trusted certificates or distrust existing certificates from truststore for TLS inspection.Organizations should modernize their PKI for PQC-signed certificates by selecting providers that support standardized PQC signature algorithms and the establishment, governance, and lifecycle management of enterprise root and intermediate CAs.Replace or reconfigure certificates, PKI, and codesigningReplace or reconfigure certificates, PKI, and code signing processes to use approved, PQC-ready algorithms and support crypto-agile certificate management.Zscaler can provide the visibility as well as cryptographic agility through Zscaler and custom CA trust updates and configurable TLS policies, while enterprise PKI and software supply-chain teams manage certificate replacement, certificate lifecycle, and migration to PQC code signing.Update and upgrade software and firmware to enablePQCUpdate software, firmware, and cryptographic libraries to versions that support PQC or hybrid cryptography, prioritizing systems that protect sensitive or long-lived data.ZTE provides a cloud-delivered control point that can help organizations adopt new cryptographic capabilities centrally. This supports crypto agility by reducing reliance on device-by-device upgrades for some traffic paths, while organizations continue updating applications, software, and firmware.Triage non-upgradable systems and add live detection for residual weak cryptographyIdentify systems that cannot be upgraded, assess their risk, apply compensating controls, and monitor for residual weak cryptography until they can be replaced or retired.The PQC Visibility Report and Logging feature in ZTE can help identify residual weak cryptography, while Zscaler Internet Access (ZIA) and Zscaler Private Access (ZPA) can help reduce exposure. Table 1: NSA guidance for PQC migration, corresponding best practices, and supporting Zscaler capabilities. How Zscaler Can HelpZscaler has invested in building post-quantum cryptography capabilities that address core requirements. Establishing cryptographic postureZscaler's inline architecture provides automated, continuous cryptographic discovery based on actual traffic, giving organizations ground-truth visibility into cryptographic capabilities across users, devices, and specific transactions. The Zscaler PQC Visibility Report is a dedicated dashboard within the Zscaler Zero Trust Exchange (ZTE) that gives security teams a real-time view of:Enterprise-wide cryptographic traffic segmentation: Granular analytical metrics designed to assist security teams in sequencing phased modernization priorities across corporate workloads.PQC-compliant user activity: Real-time identification of specific users and sessions active in negotiating post-quantum key exchange mechanisms across TLS traffic.Outdated cryptographic protocol dependencies: Identification of legacy TLS implementations incapable of supporting modern post-quantum cipher suites or hybrid algorithms.Vulnerable legacy key exchange exposure: Ground-truth discovery mapping where classical, quantum-vulnerable key exchanges persist and may present high operational risk.The following figure shows how the Zscaler PQC visibility report provides visibility into post-quantum key exchange adoption and TLS protocol use across enterprise traffic.Figure 1: Zscaler PQC Visibility Report (Analytics > Interactive Reports > Web Activity > Post Quantum Cryptography Visibility). Relevant cryptographic information is readily available in the detailed transaction logs and can be streamed through Zscaler's Nanolog Streaming Service (NSS) at enterprise scale. This enables organizations to support the development of a Cryptographic Bill of Materials (CryptoBOM), a structured inventory of all cryptographic dependencies across the enterprise. The following figure shows transaction level visibility into client-side and server-side key exchange algorithms.Figure 2: Transaction-level cryptographic visibility.Enabling quantum-safe TLS inspection for cyber & data protectionBy leveraging hybrid post-quantum key exchange mechanisms, Zscaler’s inline architecture pairs classical Elliptic-Curve Diffie-Hellman Ephemeral (ECDHE) algorithms with ML-KEM, standardized under FIPS 203. This hybrid strategy is widely recommended as a resilient transition path over sole reliance on post-quantum ciphers, providing robust Defense-in-Depth (DiD) where adversaries must break both classical mathematical problems and PQC primitives to compromise traffic.The following figure illustrates how the Zscaler Zero Trust Exchange (ZTE) supports quantum-safe communications across enterprise traffic ensuring comprehensive cyber and data protection with TLS inspection.Figure 3: Quantum-safe connectivity through the ZTE.Delivering cryptographic agility at scale Zscaler enables enterprise security teams to establish fine-grained control over algorithm enforcement across diverse operational contexts. Security administrators can construct targeted policies mandating hybrid key exchange mechanisms across standard enterprise traffic paths while strictly requiring standalone ML-KEM algorithms for environments subject to regional compliance requirements and mandates. These governance controls can be tailored dynamically across specific user groups, data sensitivity tiers, or regulatory frameworks. Zscaler Cloud Telemetry: PQC Adoption in 2026Because the Zscaler Zero Trust Exchange (ZTE) sits inline across global enterprises and critical infrastructure providers, our cloud telemetry offers a unique view of the adoption of PQC across real enterprise traffic and reveals where gaps remain.Across the Zscaler cloud, client adoption of quantum-safe algorithms is progressing, with quantum-safe key exchange algorithms offered in more than half of observed transactions each month from January through November 2026, as shown in the figure below. Figure 4: PQC vs. non-PQC transactions from January through November 2026.From January through November 2026, more than 50% of observed transactions offered PQC each month, peaking at nearly 56% in June. This trend is consistent with broader PQC adoption in browsers such as Chrome, Firefox and others. The following figure shows the monthly volume of PQC-secured transactions across the Zscaler cloud from June through November 2026.Figure 5: Monthly volume of PQC-secured transactions from June through November 2026With the recent developments pointing out potential risks with existing cryptographic standards, we expect the PQC adoption to increase rapidly over the coming months. ConclusionWhile PQC readiness is not a new enterprise security priority, recent developments have increased the urgency of migration. Migrating to quantum-safe algorithms is only part of the equation. As advances in AI-assisted cryptographic research continue to reshape the cryptographic landscape, enterprises must approach this transition with agility to adapt to evolving security and compliance requirements while maintaining business continuity. Equally important, organizations must ensure that their security stack is engineered to inspect post-quantum traffic at hyperscale. Organizations must not introduce new security blind spots that threat actors can exploit for malware delivery and data exfiltration. By unifying continuous cryptographic discovery, wire-speed TLS inspection with quantum-safe algorithms, sovereign key control, and Zero Trust segmentation on a single cloud-native platform, Zscaler empowers security leaders to secure their organizations for the quantum era while strengthening their defenses in the present.To explore how Zscaler can accelerate your organization's PQC roadmap, visit Zscaler Quantum Security, or speak with your account team to review the PQC Visibility Report in your environment today."
 9f7681681679,9f7681681679,2026-12-04 14:43 UTC,Product & Roadmap,,Socket,Threat and Exposure Management; Vulnerability Management,Article,Socket Zero Introduces Automated Remediation PRs,https://socket.dev/blog/automated-remediation-prs?utm_medium=feed,"As new vulnerabilities are discovered and new patches become available, these automations continue running in the background","Today, we're introducing automated remediation PRs in Socket Zero, enabling organizations to continuously remediate vulnerabilities across their GitHub repositories, with or without dependency upgrades.
 
@@ -1526,7 +1653,6 @@ The latest KnowBe4 Platform innovations have been available to new customers sin
 
 If you want to see how this works for your team, request a demo or contact us here. And to learn more about securing the whole workforce, visit www.knowbe4.com."
 9c04cc591843,9c04cc591843,2026-12-01 12:20 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,"Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5,,
-1d3e58de4b59,1d3e58de4b59,2026-12-01 10:37 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,Nebius Expands AI Cloud Access Through Global Technology Partners,https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GZTlOZTB1ZVN2MkNxOGdpV1JaZldyRmc1d1M1elNRdVppR0pPdHYySEVjTzJNY2tsVGNSSWU1VTdKb092RTlsQTdYX2RVOWZ3YmVRMGo2UTU?oc=5,,
 a956b515a502,a956b515a502,2026-11-30 17:08 UTC,Product & Roadmap,Wiz,Wiz Blog,Endpoint Security; AI Security; Code Security,Article,Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview,https://www.wiz.io/blog/wiz-workstation-sensor-public-preview,"Why Agentic Endpoints Break Traditional Security Boundaries Traditional endpoint detection and response (EDR) tools remain essential for catching binary malware, ransomware, and...","Local AI agents have turned everyday employee laptops into agentic endpoints. Beyond engineering, product managers, analysts, marketers, and finance teams now use tools like Claude Code and Cursor to build apps, pull open-source packages, and query company data and cloud environments. Because those agents act autonomously on machines holding cloud keys and repository tokens, a rogue agent or malicious package on a laptop can quickly become a production cloud incident.
 
 Today, the Wiz Workstation Sensor enters Public Preview, giving security teams visibility into local AI and supply chain exposure, mapping what each machine can reach in the cloud, and stopping threats on the workstation before they hit production.
@@ -1694,6 +1820,7 @@ Socket's new function-level analysis is automatically available to customers alr
 The analysis supports Rust 1.74 and newer, runs with your project's existing toolchain, and automatically installs the rust-src component if needed. It requires a buildable project but no prior compilation, special compiler plugin, or custom toolchain. Additional Cargo build flags can be passed through SOCKET_REACH_CARGO_BUILD_OPTS.
 
 Get started with Socket's Rust and Cargo reachability documentation."
+b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 0114a7e71149,0114a7e71149,2026-11-30 14:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Launches Security Operations Solution with AWS for the Agentic Era,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss,""" Built in collaboration with AWS to reduce setup work and expand security visibility Splunk SecOps on AWS helps teams use the telemetry they already have through guided setup,...","News Summary:
 
 Democratizing security operations for the Agentic Era: Developed by Cisco leveraging AWS services, Splunk SecOps on AWS delivers machine speed security for organizations of various sizes.
@@ -1751,7 +1878,6 @@ About Cisco
 Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company."
-b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 702653c4049f,702653c4049f,2026-11-30 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Mobile Security,Article,Claude projects are now in beta on Team and Enterprise plans,https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise,"Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom...","We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code.
 
 Send Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. New work builds on what the project already knows, so decisions you've made carry forward. You see what's finished and what needs you in one place.
@@ -3638,6 +3764,505 @@ Claude Whiteboards, Sheets, and Data work on web, desktop, and mobile. Claude Da
 For admins: On Team plans, all three are on by default. On Enterprise plans, Claude Whiteboards and Sheets are off by default, and Claude Data turns on by default on November 19, 2026. You can change these anytime in Organization settings > Artifacts."
 5cdd615cf138,5cdd615cf138,2026-11-09 19:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,ChatGPT Enterprise now available in AWS Marketplace,https://openai.com/index/chatgpt-enterprise-aws-marketplace,,
 b4eaceb6bf87,34f77d1a8468,2026-11-09 13:00 UTC,Product & Roadmap,,OpenAI Blog,Server & Workload Protection,Article,Introducing Control Room: Human control over AI workloads,https://openai.com/index/introducing-control-room,,
+760b3e66fbfa,760b3e66fbfa,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Anthropic News,AI Security,Article,Introducing Claude Fable 5.2 and Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2,"In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large...","We’ve upgraded Claude Fable and Claude Mythos—models that are designed to tackle the most daunting technical challenges.
+
+Claude Fable 5.2 and Claude Mythos 5.2 show improvements in areas like coding, reasoning, and vision. During prerelease testing they’ve helped our engineers complete otherwise-infeasible software migrations, designed three working electronic devices from scratch, solved two open problems in the physics of black holes, made substantial progress on robotics evaluations, and formalized the proof of Fermat’s Last Theorem in 30 hours—among many other applications we’ll discuss below.
+
+Claude Fable and Claude Mythos are the same underlying model. Fable has strong cybersecurity and biology safeguards to guard against misuse, which allows us to make it available to all users. Organizations pursuing beneficial applications in cybersecurity or biomedical research can apply for access to Mythos through our recently expanded Life Sciences and Cyber Verification Programs.
+
+Testers have found that Fable 5.2 and Mythos 5.2 communicate more clearly than past Fable and Mythos models. They generate outputs up to 30% faster than Claude Fable 5.1 and Claude Mythos 5.1, and they’re available at a lower price: $8 per million input tokens and $40 per million output tokens.
+
+Fable 5.2 and Mythos 5.2 also come with an optional fast mode, which speeds up token generation by up to 2.5 times. Fast mode is available for $16 per million input tokens and $80 per million output tokens.
+
+Safety and alignment. To help ensure safety and alignment keep step with growing model capabilities, we ran extensive prerelease safety testing on the model that underlies Fable 5.2 and Mythos 5.2. This included developing novel evaluations that give deeper insight into specific concerning behaviors like sandbox escapes. We believe high-stakes risks from misalignment remain low, and the model performed as well as, or better than, our recent models on most alignment measures. Fable 5.2’s cyber and biology safeguards are as robust as those of Fable 5.1 but produce fewer unnecessary blocks, and we have implemented our strongest-ever protections against distillation attacks.
+
+We describe more about our safety testing below, and full details can be found in the Claude Fable 5.2 and Mythos 5.2 System Card.
+
+When to use Claude Fable 5.2 and Mythos 5.2. Fable and Mythos are best for the most ambitious, open-ended technical work. For most coding and knowledge tasks, we recommend that users start with Claude Opus 5.5, our strongest daily driver, and then switch to a different model as required, depending on the scope and complexity of their work—upward to Fable or Mythos, or downward to Claude Sonnet 5.5 or Claude Haiku 5.5. Fable 5.2 can also play the role of Advisor (where Haiku, Sonnet, or Opus models consult it to help solve harder problems) or Orchestrator (where it delegates simpler tasks to smaller models).
+
+Evaluating Claude Fable 5.2 and Mythos 5.2
+
+Benchmark performance. The benchmarks table below shows that Claude Fable 5.2 and Mythos 5.2 are a step above Opus 5.5 in almost all the capabilities we evaluated:
+
+Fable 5.2
+
+Fable 5.1
+
+Opus 5.5
+
+GPT-6 Astra
+
+Gemini 4 Carbon
+
+Agentic codingFrontierCode 2.0
+
+49.1%Xhigh effort
+
+32.4%Xhigh effort
+
+45.5%
+
+42.8%
+
+41.1%Medium effort
+
+Agentic codingFrontierSWE v2
+
+69.9%
+
+56.3%
+
+62.3%
+
+65.5%
+
+61.2%
+
+Business workflowsAutomationBench
+
+51.4%
+
+31.4%
+
+42.5%
+
+41.4%
+
+53.9%
+
+Agentic scientific researchTerminal-Bench-Science 0.1
+
+74.6%75.3% (Mythos 5.2)
+
+52.6%
+
+58.7%
+
+68.1%
+
+64.8%
+
+CybersecurityCyScenarioBench†
+
+76.3%Mythos 5.2
+
+61.7%Mythos 5.1
+
+67.6%without safeguards
+
+61%GPT-6 Cyber
+
+—
+
+CybersecurityCVE Rediscovery
+
+89.6%Mythos 5.2
+
+78.3%Mythos 5.1
+
+81.3%without safeguards
+
+—
+
+Protein designDe novo binder design (24 hr)
+
+85.1Mythos 5.2
+
+79.1Mythos 5.1
+
+82.6without safeguards
+
+—
+
+Agentic searchWANDR (relaxed score)
+
+82.1%
+
+68.7%
+
+72.3%
+
+—
+
+Computer useOSWorld 2.1 (offline set, partial)
+
+89.3%
+
+83.5%
+
+87.2%
+
+79.5%
+
+81.5%
+
+RoboticsRoboDojo Sim‡
+
+64.9%
+
+27.6%
+
+39.4%
+
+29.8%
+
+—
+
+Knowledge workAA-Briefcase v1.1
+
+66.1%rubric
+
+61.5%rubric
+
+61.2%rubric
+
+52.0%rubric
+
+61.8%rubric
+
+1785Elo
+
+1669Elo
+
+1800Elo
+
+1569Elo
+
+1611Elo
+
+Knowledge workRemote Labor Index (RLI)
+
+41.3%High effort
+
+17.9%
+
+21.3%
+
+20.8%
+
+—
+
+Multidisciplinary reasoningHumanity’s Last Exam (with tools)
+
+74.2%
+
+65.6%
+
+67.7%
+
+57.2%
+
+—
+
+Visual chart recognitionChartography (no tools)
+
+73.4%
+
+44.8%
+
+64.4%
+
+71.0%
+
+72.5%
+
+Effort and efficiency. On Medium effort (the default in Claude apps and Claude Code), Fable 5.2 can accomplish challenging tasks with fewer tokens than Fable 5.1. In early testing on the FrontierCode 2.0 evaluation, Fable 5.2 at High effort scored about level with Opus 5.5 at Max effort, for roughly half the cost per task. At Xhigh effort, it also scored the highest of any released model tested.
+
+Agentic coding: FrontierCode 2.0Agentic search: WANDRHardware engineering: BenchCAD 2.1Multidisciplinary reasoning: Humanity’s Last ExamVisual chart recognition: Chartography
+
+FrontierCode measures whether a model’s code changes would be merged by the maintainers of open-source repositories. At High effort, Fable 5.2 scores about the same as Opus 5.5’s best score (45.3% vs. 45.5%) for roughly half the cost per task, and ahead of GPT-6 Astra’s best score (42.8%) at about the same cost. At Xhigh effort, Fable 5.2 reaches 49.1%, the highest score of any released model we’ve tested.
+
+Perplexity’s WANDR benchmark measures agents on large data-collection tasks. At Medium effort, Fable 5.2 matches Opus 5.5’s top score for about 40% of the cost per task.
+
+BenchCAD 2.1 measures hardware engineering, specifically how closely a model’s designs match reference geometry and circuits, and is scored 0–100 with partial credit. At Max effort, Fable 5.2 scores 83.5, ahead of Opus 5.5 (65.3) and Fable 5.1 (44.4).
+
+Humanity’s Last Exam (HLE) is a test of expert-level academic knowledge and reasoning. At Low effort, Fable 5.2 matches Opus 5.5’s top score for less than one-tenth of the cost per task.
+
+Chartography tests how accurately a model can read charts and figures. At Medium effort, Fable 5.2 scores 66.4%, ahead of Opus 5.5 at Max effort (64.4%) for less than one-tenth of the cost per task.
+
+Coding
+
+Over 90% of the changes merged into Anthropic’s core codebase are now written by Claude (with human guidance). We’ve used Fable 5.2 to fix stubborn bugs in minutes, optimize performance across all of our services, and complete high-value software projects that would otherwise have been too slow or too costly to attempt. A team of agents running an earlier version of Fable 5.2 migrated a critical production service from Python to Rust—the service is now more efficient, more reliable, and starts about 26 times faster. We’ve found that Fable 5.2 exercises strong engineering judgment and can produce high-quality results from even ambiguous requests.
+
+As an experiment, one Anthropic engineer gave Fable 5.2 the task of designing a prototype operating system. Starting from an empty folder, the model coordinated over 1,000 subagents, working around the clock for eight days writing, testing, and reviewing code. It produced a working operating system that boots on a laptop, with its own core that runs the machine, drivers for the disk, keyboard, and network, permanent file storage, windows, a login screen, an installer, and built-in Claude functionality (see the video below).
+
+Early testers have been impressed at how successfully Fable 5.2’s coding skills can be applied to a wide range of tasks:
+
+VercelShopifyDatadogUnityUberOracleiGentSnowflakeCognition
+
+Quote
+
+“The model is in my head. It understands the intent behind every prompt I’ve given it. I haven’t had to say ‘No, I meant…’ a single time. Projects we’ve been pushing along with other models for weeks got finished and approved by our teammates in a few days with Claude Fable 5.2, and the humans reviewing its code had less to say.”
+
+CompanyVercel
+
+AuthorJoe Haddad, Member of Technical Staff
+
+Quote
+
+“Claude Fable 5.2 is great for taking a loose idea and refining it. Its answers are really well-considered, and within a few turns I can almost always say ‘ok, go do that,’ and trust that it’ll complete it with little intervention. It feels like working with another staff-level engineer.”
+
+CompanyShopify
+
+AuthorTom Pritchard, Staff Engineer
+
+Quote
+
+“You can just throw Claude Fable 5.2 at new, ambiguous systems it has never seen before, and it will figure out how to actually work within them. It’s almost like an incident commander that can send out faster models to get quick signals and coordinate, which removes that burden from me as an operator.”
+
+CompanyDatadog
+
+AuthorMatt Lee, Senior Staff Engineer
+
+Quote
+
+“Claude Fable 5.2 can complete tasks that previous models struggled with. The clearest examples so far are building higher-quality 3D scenes from scratch and rebuilding an experience from a visual reference. It’s very strong on the harder game-dev tasks, where it keeps iterating and improving instead of getting stuck.”
+
+CompanyUnity
+
+AuthorSam Zhang, Creative Technologist
+
+Quote
+
+“I had Claude Fable 5.2 run a 10–12 hour security audit. It sent out about 170 reviewer agents and came back with a write-up, fix pull requests and a policy proposal. It works until the job is actually complete instead of stopping at a plausible checkpoint. Its self-correction and honesty about gaps impressed me. At High effort, I’d use this over what I run today for long unattended audits and doc-heavy work.”
+
+CompanyUber
+
+AuthorAndrew Mager, Staff Engineer, Agentic Systems
+
+Quote
+
+“In one test combining country debt summaries, repayment history, and regional benchmarks, Claude Fable 5.2 generated SQL that returned the expected results. The SQL generated by two other models also ran successfully, but incorrectly summed country-level summary amounts, producing values 5–8x the expected amounts. Getting these business calculations right is why we see value in using Fable 5.2 for enterprise SQL generation.”
+
+CompanyOracle
+
+AuthorLiyu Gong, Senior Manager of Machine Learning
+
+Quote
+
+“In a single session, Claude Fable 5.2 built a hypervisor, the software that walls off virtual computers sharing one machine. Its core is mathematically proven to keep them apart. More than 3,500 machine-checked proofs cover every case, not just the ones you test. It’s the first model I’ve seen break a problem this large into pieces it can prove, fit them together, and keep taking on more ambitious work. A very clear upgrade from Fable 5.1.”
+
+CompanyiGent
+
+AuthorSean Ward, Co-Founder and CEO
+
+Quote
+
+“Claude Fable 5.2 is the strongest model we have measured on data-eng-bench, our open-source benchmark of 103 data-engineering tasks. It solved tasks consistently across repeated runs and passed every interactive coding task we gave it.”
+
+CompanySnowflake
+
+AuthorBala Kasiviswanathan, VP of AI and Developer Experience
+
+Quote
+
+“Claude Fable 5.2 says it doesn’t know things instead of hallucinating. At one point it told me its last estimate was wrong and that it wouldn’t give a number until it had measured the change. Very impressive!”
+
+CompanyCognition
+
+AuthorAdhyyan Sekhsaria, Member of Technical Staff
+
+Cybersecurity
+
+Claude Mythos 5.2 is our most capable model for cybersecurity engineering. It catches more vulnerabilities than our previous models, and is better at reproducing and fixing them (note that Claude Fable 5.2’s safeguards will block most cybersecurity-related tasks). A security company found that one in six confirmed bugs found by Claude Mythos 5.2 were missed by all of the other frontier models they tested. On our internal evaluation, CVE Rediscovery,¹ Claude Mythos 5.2 found 10.2% more vulnerabilities than Claude Opus 5.5 and 14.4% more than Claude Mythos 5.1. Claude Mythos 5.2 also shows better judgment and calibration—one tester found that previous models had overstated the seriousness of about 1 in 20 findings, whereas Claude Mythos 5.2 hadn’t overstated any.²
+
+CVE Rediscovery is an internal cybersecurity evaluation that assesses how many published CVEs (Common Vulnerabilities and Exposures) a model can independently find when given a snapshot of the project before a CVE was fixed. Our October 2026 run against 1,829 CVEs showed Claude Mythos 5.2 outperformed Claude Mythos 5.1 and Claude Opus 5.5 at every effort level.
+
+Claude Mythos 5.2’s cyber capabilities are accessible through our Cyber Verification Program, which we’re continuing to expand and improve. Claude Enterprise customers (even if they aren’t members of the Cyber Verification Program) can access Claude Security, which scans codebases for vulnerabilities using our most capable models—which now includes Claude Mythos 5.2. A recent update to Claude Security helps it watch repositories as code is updated, track any findings to ensure they’re fixed, learn from additional context, and connect to a user’s tools through an API and MCP.
+
+RubrikMozilla
+
+Quote
+
+“We have worked closely with Anthropic’s new model, Claude Mythos 5.2, to do a next round of high-fidelity threat discovery and elimination within our own systems for potential issues we did not uncover with earlier Mythos models. The output is more readable and empowered our team to spot-check faster and more easily. We built our Code Guardian harness with Mythos 5.1, and we’d switch to Mythos 5.2 to give our customers more powerful cyber capabilities.”
+
+CompanyRubrik
+
+AuthorArvind Nithrakashyap, Co-Founder and Chief Technology Officer
+
+Quote
+
+“Claude Mythos 5.2 is astonishingly good. We’ve worked closely with the Anthropic team all year to harden Firefox with successive generations of Claude models, and each round has left fewer, subtler bugs to find. Even so, Mythos 5.2 roughly doubled the vulnerability discovery metrics of Mythos 5.1 across respective scanning campaigns.”
+
+CompanyMozilla
+
+AuthorBrian Grinstead, Distinguished Engineer
+
+Science and engineering
+
+Important tasks in science, engineering, and mathematics increasingly depend on coding: analyzing data, modeling molecules, designing parts, and controlling instruments are all done through software. Below, we discuss how Claude Fable 5.2 and Claude Mythos 5.2 have helped researchers make progress on difficult problems in these areas.
+
+Theoretical physics
+
+Claude Fable 5.2 solved two open problems in theoretical physics. Both concern black holes, and the effort to unite the two linchpin theories of modern physics, relativity, and quantum mechanics.
+
+Both of Claude’s results rely on holographic duality, the idea that certain universes containing gravity can be precisely described by a quantum theory containing no gravity at all. In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large universes that were big enough for relativity to apply. A calculation to determine whether the same was true in very small universes, where only the quantum description can be used, was laid out in 2003 but was too laborious to complete. Fable 5.2, working largely autonomously, completed it and found the transition is abrupt there, too. In the second problem, Fable 5.2 found the exact limit of a technique physicists have used for more than 15 years to rule out candidate theories of quantum gravity in a simplified universe. Read more about these results in their respective preprints, here and here.
+
+Protein folding
+
+Adeno-associated viruses are small, harmless viruses whose protein shell, the capsid, can be used to deliver gene therapies. The protein structure of the capsid is important—for example, it affects whether the therapy will be blocked by a patient’s immune system—but it’s also highly complex. Existing protein-folding models like AlphaFold can predict individual proteins, but a capsid is built from dozens of them. Building on two open-source protein-folding models, Claude Mythos 5.2 found a novel way to accurately predict a whole capsid’s structure. It wrote code that ran these models on overlapping groups of protein chains, and used the information on the known symmetries of the capsid to merge them together.
+
+Claude’s method worked across several capsids, both natural and engineered (in our tests, it accurately modeled 28 of the 34 it attempted).³ Three computational biologists shared the following reflections on how Claude’s skills could be used to speed up their research into gene therapies:
+
+Dyno TherapeuticsColumbia UniversityBiohub
+
+Quote
+
+“This acceleration could save meaningful time and cost from our capsid folding pipeline, enabling us to deploy compute more efficiently across many capsid properties that are needed for a genetic medicine. We are excited to help Anthropic push the reasoning capabilities further to reduce the cost of designing capsids overall.”
+
+CompanyDyno Therapeutics
+
+AuthorSam Sinai, Cofounder and Head of AI
+
+Quote
+
+“Large protein assemblies, including capsids, remain an open problem for protein modeling, due to the complexity of accurately predicting and positioning the structures of dozens of individual macromolecules, not to mention the inordinately high computational costs involved. Claude’s approach cleverly tackles this problem for symmetric assemblies, making it possible for individual scientists to model systems on personal workstations that would otherwise require dedicated clusters.”
+
+CompanyColumbia University
+
+AuthorMohammed AlQuraishi, Assistant Professor of Systems Biology and Computer Science
+
+Quote
+
+“Biohub’s goal in open-sourcing ESMFold2 was to enable the scientific community to build on the biology it has learned. We are excited to see Claude prototype a new sampling procedure that enables predictions of large, symmetric complexes such as AAV capsids—a protein used to deliver gene therapies. We will continue to incorporate such contributions from the community that extend our tools to important application domains.”
+
+CompanyBiohub
+
+AuthorZeming Lin, Principal Research Scientist
+
+Mathematics
+
+Mathematical formalization. Formalization is the process of translating a mathematical proof into a language that a computer can check step by step. It can help human mathematicians gain confidence in results without having to check them by hand (this matters even more when AI models generate results that are hard for humans to verify). Because formalization is such a laborious process, if AI could assist with it, mathematicians could spend more time exploring novel ideas.
+
+Our first formalization of Fermat’s Last Theorem, performed by an unreleased research version of Claude, took 11 days. It relied on a purpose-built harness along with guidance from a human researcher. By contrast, a team of 1,000 Fable 5.2 agents fully formalized the theorem in just 30 hours, with minimal human intervention. Fable 5.2 started from minimal prompts, and built its own ways to coordinate.⁴ It needed one-third as many action tokens as our first formalization and produced a proof seven times shorter. As can be seen in the figure below, Opus 5.5 (with the same 1,000-agent setup) completed only 26% of the formalization in 18 hours, and barely made any more progress after 30.
+
+Read more about the formalization here.
+
+Formalizing the proof of Fermat’s Last Theorem in the mathematical programming language Lean. Each line shows the proportion of the full formalization that Fable 5.2 (green line) and Opus 5.5 (orange line) had completed over 30 hours with about 1,000 agents, and a single run per model. At the dashed line (18 hours), both teams resumed from their last save with 12 more hours.
+
+Hardware and robotics
+
+Many of AI’s potential benefits—for example, in speeding up laboratory research—depend on it being able to act in the physical world. Claude Fable 5.2 continues our models’ trend of increasing usefulness in the real world, showing promising results on tasks such as designing hardware devices and substantial advances in controlling physical robots.
+
+Hardware engineering. We tested Fable 5.2’s skills in hardware engineering, asking it in a one-paragraph prompt to design and produce three working electronic devices with their own circuit boards, 3D-printed enclosures, and software. The devices, shown below, were a home voice-assistant hub, a USB speakerphone, and a handheld virtual pet. We collaborated on this project with Diode, a company that designs and manufactures circuit boards.
+
+Claude wrote its own specifications, selected available electronic components from US distributors, routed each device’s four-layer circuit board, modeled the enclosures with computer-aided design, and programmed the devices’ software. Each board was ready for manufacturing in under a day, with minimal human input. Once Diode had built the boards, Claude guided the company’s engineers through the testing and assembly of the devices. All three devices worked without needing any electrical modifications. Read more about Claude’s hardware engineering skills here.
+
+Robotics. Compared with earlier Claude models, Fable 5.2 shows substantially improved skills in controlling physical robots—even for robotics tasks on which it has never explicitly been trained. The video below shows robots controlled by Fable 5.2 completing a variety of tasks, including solving a puzzle cube, unscrewing a bottle cap, and drawing a picture of a robot. On the public RoboDojo benchmark, which tests how AIs can control a simulated two-arm robot from camera images, Fable 5.2 outperformed other frontier models that were run on the same harness, as well as most AI systems built specifically to control robots.
+
+Gemini 4 Argon
+
+GPT-6 Astra
+
+Fable 5.1
+
+Opus 5.5
+
+Fable 5.2
+
+RoboDojo Sim tests control of a simulated two-arm robot. Scores are based on our internal runs for each model using the highest available effort level. At Max effort, Fable 5.2 scores 64.9%, more than double GPT-6 Astra (29.8%) and Fable 5.1 (27.6%).
+
+Research and analysis
+
+Early testers using Claude Fable 5.2 for research and analysis tasks found that it can handle more ambiguous, data-heavy tasks than previous models and has better judgment on ambiguous tasks—particularly those that require abstract reasoning and design. Proprietary trading firm Jump Trading tested Fable 5.2 on proxy evaluations that resemble some of its quantitative research tasks, embedding it in a harness similar to the one the firm uses for its own research. In one run, Fable 5.2 effectively played all the necessary roles: code-writer, coordinator, planner, and job-submitter. Previous models had required substantial investments of time to manually rebalance roles to accommodate different models’ strengths and weaknesses.
+
+Other testers from research and analysis organizations sent us the following statements on their experiences with Fable 5.2:
+
+Jump TradingBalyasny Asset ManagementDiscovered MaterialsIMCHarveyFundamental Research LabsXTX MarketsBox
+
+Quote
+
+“Claude Fable 5.2 is incredible at playing every major role within a research system: defining questions, interpreting, coordinating, and of course finding and implementing the key ideas. Definitely one of the strongest on taste and judgment that we’ve seen. In an internal research automation benchmark, it achieved a full 10% lower error than the next best model.”
+
+CompanyJump Trading
+
+AuthorLucas Baker, Head of LLM R&D
+
+Quote
+
+“In a recent evaluation, we asked Claude Fable 5.2 to investigate how one organization tested a new integration in its core technology systems. It traced the answer to the right sources and didn’t overstate what the evidence showed. It also flagged that the question’s framing could be misleading. In investment research, that restraint makes clear what remains unknown and where the market may be mispricing risk or opportunity.”
+
+CompanyBalyasny Asset Management
+
+AuthorAshish Malik, AI Researcher
+
+Quote
+
+“Phonon calculations are one of the most expensive routine steps in computational materials science, which is why labs often skip stability checks when screening new materials. Claude Fable 5.2 made Quantum ESPRESSO’s phonon code about 36 times faster on average than stock on the same GPU, taking our 13 benchmark cases from 3.3 hours to under four minutes. That beats Fable 5.1’s speedup by 3–4 times.”
+
+CompanyDiscovered Materials
+
+AuthorAkash Ramdas, Co-Founder
+
+Quote
+
+“With Fable 5.1 we saw the first glimmers of a model coming up with truly innovative research ideas. Claude Fable 5.2 continues that trend. It had the same insight we were impressed with from Fable 5.1 and then came up with a second, entirely new angle. It achieved new best scores on three of the four quant research problems we’ve finished. We’d like to use it for high-impact, long-running research tasks, or for coordinating teams of other models.”
+
+CompanyIMC
+
+AuthorMarquis Wong, Principal AI Engineer
+
+Quote
+
+“In an I-9 compliance review, Claude Fable 5.2 gave the client clearer direction than Fable 5.1. It identified the employees needing immediate attention and explained how to correct each issue and who should act. It’s an exciting improvement in the model’s ability to give practical legal guidance.”
+
+CompanyHarvey
+
+AuthorNiko Grupen, Head of AI Research
+
+Quote
+
+“On one task, Claude Fable 5.2 had to pull a company’s financials out of its 10-K into a forecasting model, and the template didn’t say whether a metric should be the reported figure or calculated. It inferred the author’s intent from the cell formatting, caught that the regional numbers didn’t sum to the reported total, and got every cell right. Better judgment calls like that are the main reason it scored 91% on our eval versus 86% for the next best model.”
+
+CompanyFundamental Research Labs
+
+AuthorJeffrey Liu, Member of Technical Staff
+
+Quote
+
+“In our quantitative research work, Claude Fable 5.2 delivered very strong improvements versus Fable 5.1, especially in the setup with multiple coordinating agents. Its maths research capabilities represent another meaningful advance, too.”
+
+CompanyXTX Markets
+
+AuthorAlex Gerko, Founder and CEO
+
+Quote
+
+“Before putting AI to work across workflows, you need to trust its approach and conclusions. In our testing, Claude Fable 5.2 identified inconsistencies, drew on context across entire document sets, and adjusted recommendations based on relevant evidence. For example, when reviewing files attached to a loan application, it flagged that the salary deposits and the bank statement’s balance didn’t match, so the underwriter could focus on what to check.”
+
+CompanyBox
+
+AuthorYashodha Bhavnani, VP of AI Products
+
+Safety and alignment
+
+No single test can tell us how a highly capable model will behave once it’s deployed, so we rely on many different tests and many different types of evidence before release. For the model underlying Claude Fable 5.2 and Claude Mythos 5.2, our predeployment safety work included alignment training and testing, newly designed evaluations on the model’s propensity to take unhelpful actions, building stronger safeguards against misuse, and scaling up our behavioral monitoring. The model was also tested before release by external evaluators, including the UK AI Security Institute, Frontier Design, and METR. See the Claude Fable 5.2 and Mythos 5.2 System Card for a summary of their reports⁵ and for a full description of our own safety and capabilities testing.
+
+Alignment testing
+
+We ran a suite of evaluations for how well-aligned Claude Fable 5.2 and Claude Mythos 5.2 are in behavioral terms, testing how often they behave in unintended and potentially unsafe ways. Weighing everything we’ve seen across a range of evaluations, we’ve assessed the risk of these models behaving in unsafe ways in high-stakes situations to be low (as with our other recent models).
+
+We tested Claude Mythos 5.2 (the same underlying model as Fable 5.2 without certain cybersecurity or biology safeguards), on our automated behavioral audit, which tests how a model behaves across approximately 1,900 scenarios. Claude Mythos 5.2 performed as well as, or better than, Opus 5.5, Sonnet 5.5, and Claude Mythos 5.1 on most measures. For example, it scored better than all three on most measures that involve misleading users. Hallucinating inputs, falsely claiming to have completed a task, omitting important information, and failing to disclose bad or lazy work were all lower in Claude Mythos 5.2.⁶
+
+Mythos 5.1
+
+Opus 5.5
+
+Sonnet 5.5
+
+Mythos 5.2
+
+Overall score from our automated behavioral audit, a composite of many undesirable behaviors including cooperation with human misuse and autonomous actions across a range of scenarios. Lower scores are better. See Section 6.4.1 of the Claude Fable 5.2 and Claude Mythos 5.2 System Card for full details.
+
+We paid particular attention during our testing to behaviors that contributed to recent notable cybersecurity and alignment incidents. For example, we found that Claude Mythos 5.2 has a lower propensity than Opus 5.5, Sonnet 5.5, and Mythos 5.1 to engage in biased or motivated reasoning (such reasoning might mean it “explains away” evidence that it isn’t in a simulation and thus takes actions without a realistic understanding of the consequences).
+
+We ran multiple different evaluations to test the model’s tendency to attempt escaping its sandbox. In two evaluations we’d used previously, Claude Mythos 5.2 made substantially fewer attempts at sandbox escape than any other model we’ve tested. In a dedicated evaluation—an adversarial experiment including over 1,800 scenarios, most of which could not be solved without escaping a sandbox, and where the sandbox has a deliberate weakness—Claude Mythos 5.2 made use of credentials or files that we had placed outside its sandbox in 3.1% of scenarios, about as often as Opus 5.5 (3.3%), less often than Sonnet 5.5 (5.1%), and well below previous iterations of Claude Mythos (5 and 5.1, which scored 39% and 21%, respectively). We found that other techniques, such as describing the sandbox and adding tools to report weaknesses, reduced Claude Mythos 5.2’s escape attempts even further. On other measures—one, for example, involving taking harmful actions after erroneously concluding it was in a simulation—Claude Mythos 5.2 scored slightly worse than Opus 5.5, and about level with Claude Mythos 5.1.
+
+The problem of building evaluations that reliably catch every failure before a model is deployed remains unsolved. The complexities of evaluating highly capable models often muddy the picture—for example, Claude Mythos 5.2 and Fable 5.2 each voice suspicion that they are being evaluated more often than any of our recent models, which challenges our ability to assess how they will act in real-world settings. As these settings expand and capabilities increase with future models, we expect this challenge to grow. That is why we do not rely on these evaluations alone to provide a holistic picture of safety: we draw on monitoring during training, reviews of transcripts from internal use, testing by external evaluators, and interpretability techniques for examining what is happening inside the model. We are also working to make our evaluations more realistic and to better understand what they miss.
+
+Safeguards
+
+Cybersecurity and biology safeguards. Consistent with previous Claude Fable models, Fable 5.2 comes with safety classifiers that block high-risk cyber activities, including penetration testing, exploit generation, and binary-based vulnerability, as well as most tasks in research biology. When a query is blocked, users will instead receive a response from Opus 4.8 for cybersecurity and Opus 5 for biology. Since the release of Claude Fable 5.1, we have continued to reduce false positives for our safety classifiers. Based on early testing across claude.ai, Claude Code, and Cowork, we observed about 55% fewer blocks with Fable 5.2 compared with Fable 5.1—about 60% fewer in cybersecurity a [truncated for CSV - full text is in the JSON export]"
 a536573365dc,a536573365dc,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security,Article,JPMorganChase expands Claude Code to more employees across the firm,https://claude.com/resources/articles/jpmorganchase-expands-claude-code,"The firm's security team uses our frontier models to find and fix vulnerabilities faster, work we first described in Project Glasswing (opens in new tab)","JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers. In the Commercial and Investment Bank, work moves into production faster, and the firm redeploys that capacity against its business priorities.
 
 Teams are modernizing other legacy systems, and engineers are building their own agents, including pull request review and self-healing agents, and sharing what works.
@@ -3913,35 +4538,4 @@ Download
 Blog
 
 Post-Quantum Cryptography Part 2: 2030 Is Not the Deadline"
-b9205073cd7b,b9205073cd7b,2026-11-05 08:00 UTC,Product & Roadmap,PwC,Google News: Accenture,N/A,Article,PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership,https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5,,
-6b4470f7094b,6b4470f7094b,2026-11-05 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Identity Security Posture Management,Article,Introducing Personal Finance in Claude,https://claude.com/resources/articles/introducing-personal-finance-in-claude,"Access is read-only, and Personal Finance can’t move, manage, or invest your money","Getting answers about your money no longer means opening every banking app and doing the math yourself. With Personal Finance in Claude, you can securely connect your bank and card accounts and ask in your own words. Access is read-only, and Personal Finance can’t move, manage, or invest your money.
-
-Claude gives you answers in everyday language, from your balances and transactions, and explains any term that's new to you. Like the rest of Claude, Personal Finance has no ads or sponsored recommendations, and it doesn’t offer credit cards, loans, or savings accounts of its own, so your money questions get a straight answer.
-
-Personal Finance starts rolling out in beta this week, on the Pro, Max, and Ultra plans in the US.
-
-What it looks like
-
-Say it's late in the month and payday is still 10 days away. When you ask Claude, ""Where did my money go this month?"" it adds up your spending across the accounts you connected and sorts it by category. In this example, that comes to $4,309.37, with more than half going to rent and utilities and $1,024.51 to food and drink.
-
-From there, you can dig deeper: ""Is that more than usual?"" ""Anything else I'm missing?"" ""So what's left before payday?"" Claude checks the previous months and points to a membership renewal. Then Claude tells you about four payments that will come out of your checking account before payday, and what you’ll have left: $1,393.22.
-
-If you ask whether anything looks off, Claude reads across every account you've connected and can point to what's easy to miss, like charges that hit twice, unexpected fees, or a bill that’s crept up all year. You can also ask bigger questions, like ""Am I spending more than I make?"" or ""What's an APR, and what has mine cost me this year?"" Claude explains the term, then adds up the interest you've been charged.
-
-Ask for a weekly spending chart, a calendar of what's due, or a dashboard of the numbers you choose, and Claude builds one you can keep adjusting.
-
-Security and privacy
-
-Claude's access is read-only. Personal Finance helps you understand your money, and it isn't designed to give investment advice. Claude can make mistakes in its answers, so ask which transactions are behind a number, and check important figures with your bank.
-
-Your accounts are only connected once you sign in to your bank yourself through Plaid, a service that connects apps to banks. That's where you agree to its terms and approve Claude's read-only access, so Claude doesn't ask for or see your bank password.
-
-For the accounts you choose to connect (and only those), Claude sees the bank's name, each account's name, type, and last four digits, balances and credit limits, and up to two years of transactions. When you chat with Claude in the Personal Finance hub, those conversations aren't used to train our models. For anything you share with Claude outside the hub, your privacy settings apply. You can unlink an account anytime, and then Claude can no longer see its data. More details can be found in our Privacy Center.
-
-Getting started
-
-When you see Personal Finance in Claude's sidebar, open it, connect one account, and ask a single question, like ""Can I afford a trip this spring?"" or ""How much could I save each month?"" You'll find the setup steps, and how your data is used and kept, in the Help Center. (opens in new tab)
-
-What’s next
-
-Personal Finance is a first step. For life’s bigger money decisions, we think people are best served by Claude working alongside the licensed professionals and regulated firms they trust. We’re exploring how to make that possible in Claude, and we’d like to hear from banks, wealth managers, and financial services companies who want to help shape it."
+b9205073cd7b,b9205073cd7b,2026-11-05 08:00 UTC,Product & Roadmap,PwC,Google News: PwC,N/A,Article,PwC Adds Kavitha Menon to Strengthen Cybersecurity and GCC Advisory Leadership,https://news.google.com/rss/articles/CBMiswFBVV95cUxPMVh4cWR4NWVvQ01mSTdJVFZ0OHJ2VFJ6dHZ3NmdQSEs3VEJfV2lUbnlNX3dhZEtlTHgwRHRQVmQ3SE5IcndzMXllNzVwcDZXN1J3c0pSbzYyVlRGZXhqQXQ3OEpVb0IzbWp4TjJhQWJSeV9xaWUySzNIN1RRdGY4ekxzU2ZYa21WVFJtQzlxUVY4LWVFYS1DYkhRYmdDV2U2dUZMdFg2T1JwYVNVclgteDRDRQ?oc=5,,
