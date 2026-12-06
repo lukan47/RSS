@@ -1,4 +1,5 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+5b7eb8687374,5b7eb8687374,2026-12-06 12:43 UTC,"Policy, Legal & Compliance",,Databreaches.net,Data Security Posture Management,Article,"KR: Personal data of nearly 14,000 prosecution employees leaked through welfare website breach",https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/,"Jeong-Jin-Woo reports: The personal information of about 14,000 current and former employees of the Prosecution Service, including prosecutors, was leaked after an outside party...","Jeong-Jin-Woo reports: The personal information of about 14,000 current and former employees of the Prosecution Service, including prosecutors, was leaked after an outside party gained unauthorized access to an employee-only welfare website, the agency said Sunday. “We confirmed that the personal information of 13,927 people was leaked through abnormal external access to Bokji Jinggeomdari [translated],..."
 55b6cdeac6b9,55b6cdeac6b9,2026-12-05 22:58 UTC,"Policy, Legal & Compliance",Secureworks,The Hacker News,AI Security,Article,FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure,https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html,"Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U","Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
 
 The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.
@@ -447,7 +448,6 @@ Schedule a meeting with Cyble
 Disclaimer: The data and content written in this blog is based on on open web information available. Analysts and researchers are advised to confirm once again from original sources.
 
 The post Post-Quantum Cryptography After the NSA Warning appeared first on Cyble."
-ff79825b407b,ff79825b407b,2026-12-04 18:53 UTC,"Policy, Legal & Compliance",Microsoft Security,Databreaches.net,Other/General,Article,Privacy Commissioner of Canada receives commitment from Meta to improve how it addresses Canadians’ concerns related to hacked or disabled accounts,https://databreaches.net/2026/12/04/privacy-commissioner-of-canada-receives-commitment-from-meta-to-improve-how-it-addresses-canadians-concerns-related-to-hacked-or-disabled-accounts/,"From the Privacy Commissioner of Canada: O December 3, 2026 – Gatineau, Quebec In the context of an investigation initiated by Privacy Commissioner of Canada Philippe Dufresne,...","From the Privacy Commissioner of Canada: O December 3, 2026 – Gatineau, Quebec In the context of an investigation initiated by Privacy Commissioner of Canada Philippe Dufresne, Meta Platforms, Inc. (Meta) has signed a compliance letter in which it has committed to improve its response to users who are seeking to recover a disabled or..."
 0ad91711fb89,0ad91711fb89,2026-12-04 14:34 UTC,"Policy, Legal & Compliance",Aqua Security,Aqua Security Blog,Other/General,Article,How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?,https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/,How does Aqua Assist complement Aquasec Support,"How does Aqua Assist complement Aquasec Support?
 
 Aqua Assist extends the ways you can engage with our Support team. You can explore product guidance independently through the Success portal and, when you need additional assistance, ask Aqua Assist to initiate a new support case directly from the conversation. Describe the issue. Explain the behavior and provide relevant environment details.
@@ -862,43 +862,6 @@ Vectra AI helps connect that question to the environment you operate. Begin with
 Start with the PQC Readiness dashboard to identify a priority service and build a migration view around it. Acting on the exposure you can observe today supports the work of protecting information that must remain confidential tomorrow.
 
 See our Product Briefing or Demo Video to see how Vectra AI approaches PQC readiness."
-5e1223c5b3bf,5e1223c5b3bf,2026-12-03 23:30 UTC,"Policy, Legal & Compliance",,Security Affairs,Network Security; Data Security Posture Management,Article,EU Commission IT Outage Leaves Thousands Unable to Work,https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html,"It cites network maintenance, but a cyberattack from October is still under investigation","The EU Commission’s internal systems were down for hours. It cites network maintenance, but a cyberattack from October is still under investigation.
-
-The European Commission’s core internal IT systems were down for several hours on Thursday morning, leaving thousands of civil servants unable to work.
-
-Four EU officials confirmed the outage to the outlet on condition of anonymity.
-
-“I can confirm that the Commission has experienced temporary issues affecting several applications, including Outlook and SharePoint,” the Commission spokesperson for digital, Thomas Regnier, told Euronews. “The issue was caused by network maintenance carried out overnight and is not related to a cyber campaign targeting the Commission. IT teams are working to restore normal service as soon as possible,”
-
-The Commission says the outage was caused by network maintenance, not a cyberattack. Spokesperson Thomas Regnier said several applications, including Outlook and SharePoint, were temporarily unavailable. He explained that the problems followed overnight maintenance and were not linked to any cyber campaign against the Commission.
-
-The Commission’s corporate virtual private network (VPN), which allows staff to access internal networks, applications and data, was also unavailable for several hours. An internal email from the IT helpdesk warned employees that several services might be slow.
-
-Staff and observers had reasons to be concerned. A major cyberattack that began in October had already forced the Commission to take several internal applications offline as a precaution. These included Sysper, its human resources platform. Some of these services have only been partly restored.
-
-The VPN outage also raised questions about whether the Commission had deliberately shut it down to prevent attackers from moving further into its network. However, Euronews reports that this is only speculation.
-
-“The disruption led to speculation that the VPN might have been taken down as a precaution to stop hackers from burrowing deeper into the institution’s network.” continues Euronews.
-
-The Commission says the outage was caused by maintenance. Still, the timing has raised questions, given the ongoing investigation into the October cyberattack.
-
-The EU Commission detected the October attack on October 22 and confirmed it as a cyberattack on October 26. The Commission said it found no evidence of a data breach affecting staff as a whole, and it wasn’t aware of any ransom demand. It also said it was in close contact with CERT-EU, the cybersecurity service for EU institutions, and the European Data Protection Supervisor.
-
-Confirmed harm so far reaches beyond staff. On November 23, the Commission confirmed that the attack also leaked names and email addresses of EU Academy users, its online training platform. It warned that attackers could use those details in phishing messages, and EU cyber experts haven’t confirmed that data belonging to Commission staff was stolen.
-
-Officials suspect a China-backed group, citing the attack’s sophistication and use of ARTEX, the AI tool that identified the vulnerabilities. Two anonymous sources told Euronews that Commission staff use “Panda” as an internal codename for the suspected perpetrators. These remain informal assessments: the Commission hasn’t formally attributed the attack, and its internal investigation is still under way.
-
-ARTEX is publicly available, and it has appeared in other operations, so its use doesn’t prove state sponsorship on its own. The Commission has also not said how much data the attackers reached. The full extent of any exposure is unknown.
-
-Nothing in Thursday’s reports shows that the outage exposed more data. It’s also unclear whether the Commission lost remote access through a technical fault or took it away deliberately, though its public explanation points to maintenance. Staff learned about it the usual way, which is to say they couldn’t open anything. The helpdesk’s internal message, seen by Euronews, put it plainly:
-
-“Please be informed that you may experience a general slowness impacting several applications. We are working to restore normal service as soon as possible,”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, newsletter)"
 fc541c244754,fc541c244754,2026-12-03 22:51 UTC,"Policy, Legal & Compliance",,Dark Reading,Compliance Management,Article,"Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought,,
 7cf9255f49ba,7cf9255f49ba,2026-12-03 22:38 UTC,"Policy, Legal & Compliance",SentinelOne,SentinelOne Blog,Endpoint Security; AI Security,Article,Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption,https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/,An outside panel of cryptographers found the attack far too costly to threaten those standards and recommended continuing the transition,"Executive Summary
 
@@ -1273,6 +1236,7 @@ To learn more, read Quantum deadlines are here. Meet Orca’s new tools for PQC 
 About the Orca Cloud Security Platform
 
 Orca is the leading independent Cloud, Code, AI, and Runtime security solution. The Orca Platform gives security teams full visibility and risk-based prioritization across their cloud estate, including the cryptography that underpins it, so they can focus on the risks that matter most. Want to see where your quantum risk lives? Schedule a personalized 1:1 demo with one of our experts."
+c49e1e652aad,7dbf4c61b442,2026-12-03 19:31 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Hamilton (NYSE:BAH) Jumps 12% as NSA Urges Swift Move to Post-Quantum Cryptography,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0c4TXhVbDBFNjBNT1Exd21PY0NIclVTcm9YZWNnSlR4TXdqR0tNU3NuZU52WEN1UllzX3V3eld2OGlLVURDQjZsbm1CUU5XN0REMkhycXM2b2wxRy12RExOSS0wMTd3Z18wT2w5ZjQzaGExYlcwaGVzUk9WQmNqYkVFV3dwSDl4NE9UYUVBNEh6TFZ3d3lGTDN3OUJuX04zZ2haak5WVWlvUXdGa0FpNGhHYm4taWUwdkJlbzVSU0tJM2s?oc=5,,
 71197211fd8e,71197211fd8e,2026-12-03 19:19 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Hamilton (NYSE:BAH) Stock: 12% Surge as NSA Presses Organisations to Adopt Post-Quantum Cryptography Now,https://news.google.com/rss/articles/CBMi5AFBVV95cUxQei1WekpqQW5MMDd0WWVkZFBVQkRyeVdHazh3cTdTZGZPenZLUzVuX3hVVUoxWDBfWlpsaDduNzBmTVJJX1VtWk44bjV0b2dKeTVneGpWZWtrMzFVZjNKUHFHUVdwMy1Zb3NSMHJxM1gxMzI3YVFsdmoxSW5QNWtlRVlGZ042QWkxVFVFUERKbXBfRU9VbHQ2V0Y4NVBsTUlpMWVSVmpsclJWWXVMaW4yUmlBNlJGcnoxaFJucXJyMUZCaXVVTlltZUNkNGFWRGhGd1dPWlhuNnJYU0FyMUg1UDlHOHk?oc=5,,
 4ca6bcb5c5bc,4ca6bcb5c5bc,2026-12-03 19:07 UTC,"Policy, Legal & Compliance",,Wired Security,AI Security,Article,How to Understand the NSA’s and Big Tech’s AI Encryption Warnings,https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/,"Instead, it suggests that the frontier AI firms may have found and privately demonstrated progress toward breaking the same encryption systems that were already understood to be...","Read the warnings from the National Security Agency and tech firms in recent days about the vulnerability of certain encryption systems to AI-accelerated code-breaking, and it’s possible to come away with a sense of impending doom measuring anywhere from a mere Y2K to a panic-inducing Defcon 1. The real threat level, as is often the case in the fog of vague, technical, and contradictory cybersecurity alerts, is somewhere in between.
 
@@ -1371,7 +1335,6 @@ We strongly support the guidance issued? by the U.S. government urging organizat
 I don’t think the panicked statements are warranted, but this seems real and important. The NSA does not make these sorts of statements lightly.
 
 EDITED TO ADD: OpenAI is telling its AI researchers to stop doing cryptography. That’ll help for a few months, until the open-source models catch up in capabilities."
-6bfd921baa47,6bfd921baa47,2026-12-03 15:46 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push,https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHZBU0lpRHZXQzhMS29MWE5PZk10b29iWi1FVkRVQ2RVWDVocmZ2S0hjZlpJYmNNT3RPd2NMVDNQWGxjbThSNFhndU1hQVVHdlRrTkhLOUdVanBYVklvV29DSzZyTWFFZVBqamxkTEcwbkNlSkN2eVNqNVpzc0ZGWnVZcE5TdEhENWpGZjRqLXZRM1U?oc=5,,
 706401e28777,706401e28777,2026-12-03 13:26 UTC,"Policy, Legal & Compliance",,Malwarebytes Labs,AI Security; Mobile Security; Data Security Posture Management,Article,Tech giants and the NSA urge faster encryption upgrades,https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades,"Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android",".kadence-column494622_38b7da-4e > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column494622_38b7da-4e > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column494622_38b7da-4e > .kt-inside-inner-col{flex-direction:column;}.kadence-column494622_38b7da-4e > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column494622_38b7da-4e > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column494622_38b7da-4e > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column494622_38b7da-4e{position:relative;}@media all and (max-width: 1024px){.kadence-column494622_38b7da-4e > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column494622_38b7da-4e > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -1480,49 +1443,6 @@ Povolny noted that NIST finalized FIPS 203, 204, and 205 in August 2024. He advi
 DiCola said the job won’t be done in one sweep. “I don’t think organizations will be able to run out and replace all crypto tomorrow. That doesn’t mean they can’t enact a plan to get there in the near future,” he said.
 
 CNSA 2.0, announced in 2022, aims to make all national security systems quantum-resistant by 2035. The new guidance sets no deadline beyond “immediately” and “now.”"
-26163555cc24,7dbf4c61b442,2026-12-03 10:33 UTC,"Policy, Legal & Compliance",,Security Affairs,Data Security Posture Management; AI Security,Article,NSA Urges Immediate Move to Post-Quantum Cryptography,https://securityaffairs.com/204594/security/nsa-urges-immediate-move-to-post-quantum-cryptography.html,"NSA urges national security systems to adopt post-quantum cryptography, warning that delays could expose sensitive data to future attacks","NSA urges national security systems to adopt post-quantum cryptography, warning that delays could expose sensitive data to future attacks.
-
-The NSA urges owners, operators, and vendors of National Security Systems to accelerate their move to post-quantum cryptography immediately. The intelligence agency warns the delay may expose sensitive information, raise costs, and disrupt critical mission systems.
-
-The NSA says major AI companies have shared new findings with the US government that could weaken some encryption systems. Along with the threat from future quantum computers, these findings make it more urgent to protect the systems that keep sensitive data safe. Encryption is used across national security, critical infrastructure and almost every area of modern technology.
-
-Attackers are already stealing encrypted data, hoping to unlock it when technology becomes powerful enough. Switching to stronger encryption later won’t protect the data they have already stolen.
-
-“This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems.” reads the advisory. “Adversaries are already collecting encrypted information to decrypt once the capabilities become available.”
-
-Updating hardware is another challenge. Some devices use security features that are difficult to change once they are in use. If organizations don’t choose quantum-resistant protection when buying new equipment, they could face security problems for years or have to replace costly hardware.
-
-NSA wants owners and operators to prioritize CNSA 2.0, its approved algorithm suite, and to find quantum-vulnerable dependencies. They should also build modernization plans. An accompanying advisory, “Immediate Actions to Push Toward Post-Quantum,” lists steps organizations can start now.
-
-The agency’s list is practical. Inventory your public-key algorithms, digital signatures and firmware validation, then put quantum-resistant firmware signatures and hardware roots of trust first. Write CNSA 2.0 requirements into acquisitions, plan replacement for fielded equipment, make sure systems can handle future algorithm updates and report vulnerable systems as required.
-
-The process has three main steps: identify your cryptographic dependencies, assess the risks, and then decide which systems need attention first and take action. Organizations should also check whether their technology providers are ready for post-quantum security.
-
-The technical guidance also explains what to do with systems that cannot be upgraded yet. Options include moving to TLS 1.3, using new certificate authorities, and isolating systems that cannot be updated. For systems that cannot support the new algorithms, it recommends using the older CNSA 1.0 algorithms as a temporary solution.
-
-The NSA release does not identify the affected algorithms, the companies that shared their findings, or the details of those findings. In a separate statement, the NSA, the Office of the National Cyber Director and CISA said recent advances do not pose an immediate, widespread threat to current encryption systems. Eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, supported the guidance and called for faster adoption of NIST’s post-quantum cryptography standards.
-
-Cloudflare CEO Matthew Prince suggested that the briefings covered serious developments, raising further concerns.
-
-Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. https://t.co/Uo4naraSOa
-
-— Matthew Prince (@eastdakota) December 3, 2026
-
-On Monday, Anthropic published four papers describing a quantum algorithm that can solve certain mathematical problems involving module lattices. These problems underpin ML-KEM and ML-DSA, two post-quantum encryption standards. Neither the NSA nor the joint industry statement confirmed whether Anthropic’s research was behind the warning. The independent Cryptography Incident Review Group, which received the findings on November 16, said they have little practical impact on existing standards for now.
-
-The NSA’s immediate order applies to National Security Systems, not all organizations. These systems must support quantum-resistant algorithms in new commercial purchases starting in 2027. Legacy systems that cannot support them must be phased out by 2030. Other high-value US federal systems face separate deadlines under a June executive order: they must adopt post-quantum key establishment by the end of 2030 and digital signatures by the end of 2031.
-
-NIST plans to phase out vulnerable algorithms by 2035. The UK has set similar targets, asking organizations to plan by 2028, move priority systems by 2031 and complete the migration by 2035. The UK’s NCSC has also advised organizations handling sensitive data or dealing with complex technology dependencies to complete their highest-priority actions by January 1, 2031.
-
-“Organizations must prioritize the transition to PQC before outdated systems can be exploited.” concludes NSA. “NSS owners and operators must prioritize implementation of Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), identify quantum-vulnerable cryptographic dependencies and establish modernization plans.
-
-NSA just released an advisory, “Immediate Actions to Push Toward Post-Quantum,” that outlines necessary steps that organizations can implement immediately.”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, Post-Quantum Cryptography)"
 d21e98c1f1da,7dbf4c61b442,2026-12-03 09:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Threat Intelligence,Article,NSA Calls for “Immediate” Transition to Post-Quantum Cryptography,https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/,"However, it also claimed that threat actors are already performing harvest now decrypt later (HNDL) attacks, where encrypted information is scooped up now with a view to...","The US National Security Agency (NSA) has called on the operators of the nation’s most sensitive information and communications systems to immediately begin their journey to quantum safety.
 
 The NSA’s cybersecurity advisory, published on December 2, is intended for owners, operators and vendors of “National Security Systems” which support sensitive military, government and intelligence functions.
@@ -3297,6 +3217,7 @@ Borja is a Security Assurance Manager for AWS in Iberia. He has a bachelor’s d
 As a result, the NCSC is exploring how it can modernise the way its external services are designed, delivered and developed. We want to create an operating model that enables NCSC services to achieve greater impact, reach more organisations, respond more quickly to changing threats and technology, and make better use of the capabilities that exist across the cyber security industry.
 
 CORNERSTONE is a multi-year project to develop a more scalable relationship between the NCSC and industry, with each focusing on where it can add most value. Our ambition for CORNERSTONE is not simply to outsource services currently run by the NCSC; we want to make our services more impactful, accessible and adaptable. This will allow the NCSC to focus on those areas where it brings unique insight as the national technical authority for cyber security."
+5dec43511c3e,5dec43511c3e,2026-11-23 18:27 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,Compliance Management,Article,Stay prepared and compliant with DORA: Resilience is the new standard,https://news.google.com/rss/articles/CBMivAFBVV95cUxOVVhEOXhsN1pqRTlCRWFVNVNzbFkxYkhScDNLQm5mWW5jVFZnWEVOZzVMeWdVRVQxVzhKdkpBaC1jUHVFM2MxWWpObVRCVEVscHBZYkRoelhZVy04UUZ5SzJBdlNLRGN6ZlVyczJ1QWZxTjFPaWZnbXZ1YVY5Tlo4MThVM0lVdUlsYXY4dWFaRHA4LXF3Z3p3czJJaTM4Tnlydl92eU9aUzBFdHJydGZ4SnhVV2ZSMm56aG5DOQ?oc=5,,
 bdb9b0086a77,bdb9b0086a77,2026-11-23 15:00 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Data Security Posture Management; Identity Security Posture Management,Article,Huntress EU Data Hosting: What Phase 1 Means,https://www.huntress.com/blog/eu-data-hosting,"A first step: ingesting product data in the EU We've already kicked off our EU data hosting initiative, and we're halfway through Phase 1, which will continue through the end of...","For some organizations, EU data hosting is a requirement before they can choose a security partner. For others, it may not be required, but is strongly desired. Huntress has gained a significant number of partners and customers in Europe over the last three years, and we're incredibly grateful for their feedback on data hosting and how we can tailor our platform for their unique needs.
 
 We're now actively working toward EU data hosting. But getting there will take time. It requires significant changes to how our platform is built and operated, so we'll move in phases and share more as the work progresses.
@@ -3955,7 +3876,6 @@ In 2022, Rockstar Games was hacked by an alleged member of the infamous Lapsus$ 
 The teen responsible was also linked to a series of extortion attacks on Nvidia, Uber, BT and EE.
 
 In June this year, it was revealed that scammers had registered a number of fake sites falsely claiming to offer early access to GTA 6 in return for crypto payments."
-7aacaae0ac04,7aacaae0ac04,2026-11-17 08:00 UTC,"Policy, Legal & Compliance",WWT,Google News: WWT,N/A,Article,Pentagon elevates AI as a ‘fundamental requirement’ for cybersecurity staff training,https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc3pJdmFiSi1ib0tuclBfdGNwdjE2TGI2TkZmUFczV1FDLXNMYkV3eS1icE80UjBoVzVPMmNDVVN3SEp6R01iUHBOd2dkWC1HbTNpenA4NjRUNFFGNVJMSl83NnlnTTl4bjF0emM3TG9oSi1PR25GTFptZHI4RHdTbEVQdkQwckFMTGg0?oc=5,,
 83a656bfb196,83a656bfb196,2026-11-17 00:00 UTC,"Policy, Legal & Compliance",,OpenAI Blog,N/A,Article,Strengthening NATO and allied cyber defenses with AI,https://openai.com/index/strengthening-nato-allied-cyber-defences-ai,,
 290eee764145,290eee764145,2026-11-16 12:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Code Security; Threat Intelligence,Article,FBI Highlights Growing Abuse of AI-Driven Pentesting Framework ARTEX,https://www.infosecurity-magazine.com/news/fbi-growing-abuse-ai-pentesting/,"Read more about ARTEX: India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses ARTEX Origins and LLM Integration ARTEX is an open-source, AI model-...","The FBI has warned of a growing number of malicious cyber intrusion campaigns leveraging the open-source, AI-powered penetration testing tool ARTEX.
 
@@ -4630,52 +4550,3 @@ Show notes
 
 Risky Bulletin: Pro-Kremlin hacktivists dox EU politicians, law enforcement"
 0d711d238517,0d711d238517,2026-11-08 06:36 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,N/A,Article,Cybersecurity: CISA 2030 Strategy,https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXdiUVR0c1pkaTdqekNnOFdRd2k3SjlzaHFFM3hoQkZhTlozdU96amJFaEZxZkFoeHlpdUEzbTd6NUhIdUZqNFJfdUZDbkQ4VmVmNnd2V01HSDJ0Mk00MFY0c2dmV2RkejUwNXk4WlVyTmNobGd0dkRnT0NzNUxacGVFWHZJY0pfai1XZw?oc=5,,
-e62b60bb02d9,e62b60bb02d9,2026-11-06 11:50 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Identity Security Posture Management; Vulnerability Management; Attack Surface Discovery,Article,"CISA, FBI Urge Action to Protect Industrial Refrigeration Networks",https://www.infosecurity-magazine.com/news/cisa-protect-refrigeration-networks/,"The US government has urged organizations to take action to protect refrigeration systems from attacks that seek to remotely alter settings, including temperatures","The US government has urged organizations to take action to protect refrigeration systems from attacks that seek to remotely alter settings, including temperatures.
-
-The advisory, issued by the Cybersecurity and Infrastructure Security Agency (CISA), the FBI and other federal agencies, said that US authorities “are aware of malicious cyber activity targeting industrial refrigeration and cold chain monitoring systems globally.”
-
-The warning follows a number of recent incidents in which hackers accessed internet-connected refrigeration systems and have attempted to tamper with temperatures.
-
-Such attacks can have had huge real-world impacts, including ruining food and medical supplies.
-
-On October 11, 2026, it was reported that several supermarket chains in France and other countries in Europe were forced to destroy food stock after hackers compromised systems administered by refrigeration systems provider Danfoss. The attackers reportedly programmed systems to reach temperatures as high as 50 °C (122°F).
-
-A similar incident occurred on November 1, with supermarkets in at least nine European countries reportedly impacted.
-
-Most recently, a cyber-attack targeting refrigeration equipment provider Coolworld saw cold storage rooms in France's National Blood Service (EFS) turned to a boiling temperature of 110°C (230°F).
-
-The US advisory, published on November 5, warned operators and owners of refrigeration systems in the US to be vigilant for similar attacks.
-
-This is particularly in sectors such as healthcare, chemical, food and agriculture, and transportation, which widely use these systems for automated and remote monitoring of temperatures, continuous temperature logging, defrost cycle management and energy optimization.
-
-“The actors may exploit vulnerabilities or weaknesses in unpatched or internet-accessible controllers to remotely alter settings and force units into continuous heating and defrost cycles, which can cause widespread inventory loss and equipment hazards,” the authoring agencies wrote.
-
-They noted that hackers can use techniques like authentication bypass, arbitrary code injection and weak configurations to gain remote access to these internet-exposed systems.
-
-Urgent Action Required to Protect Refrigeration Systems
-
-The authoring agencies set out a number of immediate actions security teams should take to mitigate risks to industrial refrigeration and cold chain monitoring systems, based on the recent threats observed. These include:
-
-Ensure control system devices, particularly controller panels are not exposed to the internet
-
-Should remote access be necessary, protect these systems using a firewall or edge device and update them to the latest version to reduce security vulnerabilities
-
-Isolate operational technology devices from business networks
-
-Change default passwords and implement strong authentication policies, including phishing-resistant multi-factor authentication (MFA)
-
-Establish a structured lifecycle management process to identify, retire and replace legacy devices that are end of life
-
-Limit access to only those devices and IP addresses authorized to make changes
-
-Maintain backup systems offsite and offline and regularly test them
-
-CISA’s acting executive assistant director for cybersecurity Chris Butera, commented: “Every organization that depends on refrigeration and monitoring systems should assume it could be a target. We urge you to review the joint fact sheet and take action now to close known security gaps.”
-
-Refrigeration Systems Taken Offline Following Europe Incidents
-
-Data published by Censys on November 5 revealed there has been a 53% reduction in internet-exposed refrigeration controllers across the Danfoss StoreView and Copeland/Dixell XWEB products that were compromised during the supermarket incidents on October 11 and November 2, respectively.
-
-The big fall in exposure is consistent with provider action or owners disconnecting devices, Censys noted.
-
-So far, the incidents have not been attributed to a particular threat actor."

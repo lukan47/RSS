@@ -1,4 +1,13 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+befccdcbfa87,befccdcbfa87,2026-12-06 06:00 UTC,Business & Industry News,,CyberWire Daily,Other/General,Podcast,Data centers in space. [T-Minus: Space-Cyber Briefing],https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/735/notes,"However, what was once though of as at least several years away could now see prototypes being set to launch by the end of 2027","As AI continues to grow more powerful, demand for innovate space-based solutions could become a reality sooner than expected.
+
+Host Maria Varmazis sits down with Dave Bittner and Brandon Karpf to discuss the push to move data centers into space. However, what was once though of as at least several years away could now see prototypes being set to launch by the end of 2027.
+
+Like what you heard? Be sure to subscribe to our free Signals and Space Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, our Sunday newsletter covering the intersection of cybersecurity and space. Subscribe at: ⁠⁠⁠⁠⁠⁠⁠https://thecyberwire.com/newsletters/signals-and-space⁠⁠⁠⁠⁠⁠⁠
+
+Is there a topic or person you’d like to hear on our show? You can send your questions and feedback to ⁠⁠⁠⁠⁠⁠⁠space@n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠. You can also fill our our audience survey: ⁠⁠⁠⁠⁠⁠⁠https://www.surveymonkey.com/r/NJYCN2P ⁠⁠⁠⁠⁠⁠⁠
+
+T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠⁠⁠N2K⁠⁠⁠⁠⁠⁠⁠ is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at ⁠⁠⁠⁠⁠⁠⁠n2k.com⁠⁠⁠⁠⁠⁠⁠."
 cc9f3b910153,cc9f3b910153,2026-12-05 05:17 UTC,Business & Industry News,PwC,Google News: PwC,AI Security,Article,PwC partners with agentic cybersecurity provider Armadin,https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5,,
 e8b352dc7bf3,e8b352dc7bf3,2026-12-04 10:24 UTC,Business & Industry News,,Help Net Security,AI Security,Article,Method Security raises $140 million to deploy AI cyber defense in restricted environments,https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/,"Its founders recognized where the industry was heading years before the market caught up, bringing deep experience in building and deploying mission-critical software to a...","Method has announced a $140 million Series B financing led by Thrive Capital and Elad Gil, with participation from existing investors Andreessen Horowitz and General Catalyst, and Pax Ventures, as well as new investors 137 Ventures, Glynn Capital, Positive Sum, and Cognition Ventures.
 
@@ -327,7 +336,6 @@ Gartner does not endorse any vendor, product or service depicted in its research
 
 GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally. MAGIC QUADRANT is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved."
 4b86da9095a7,4b86da9095a7,2026-12-02 01:05 UTC,Business & Industry News,,OpenAI Blog,AI Security; Data Security Posture Management,Article,OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots,https://openai.com/index/expanding-our-salesforce-partnership,"With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s...","With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills. Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use."
-2195754ddfa2,2195754ddfa2,2026-12-01 18:46 UTC,Business & Industry News,WWT,Google News: WWT,N/A,Article,Softchoice CEO To Exit WWT To ‘Begin A New Chapter’ After Successful Mega-Merger,https://news.google.com/rss/articles/CBMivgFBVV95cUxQUERSTUJzZzFkS1RqczZpT3JsNnFxN0libWZlOVdmejh5c1pEY3hQZGRveUkyTFVtX3VnNk1yQUxoTTJySXhVRkZjN2xMTkJVZnJMbW5tSjFBNEJ6aURBZmVkd0JvcGw2NzJQc05tRV92U1FWVHRjZVNBNWJ1dEoxOGpQZWNJb3VJSDhSeGJxdjNPblRnaW9jLTJVTHM5Z0ZmNTFHU0dMZndNLUc4RzdTREFDSHdremhmUlpWc2J3?oc=5,,
 2b7ecd205335,2da76c031fe3,2026-12-01 17:00 UTC,Business & Industry News,Microsoft Security,Microsoft Security Blog,AI Security; Endpoint Security; Threat Intelligence,Article,Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems,https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/,"Integrated for defense On September 23, 2026, we announced the Integrated Security Operations Center (ISOC) in Microsoft Defender, with the goal of making a strong security...","We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. We believe this new report reflects an important shift in the market: security operations can no longer be treated as a collection of separate tools and workflows. To defend at AI speed, security operations and protection must work as one system.
 
 When attackers are using agents to automate execution at unprecedented speed and scale, thereby compressing the time between intrusion and impact, defenders need more than faster versions of traditional, linear security operations center (SOC) workflows. They need an integrated foundation where signals, context, and actions come together so people and AI agents can see, understand, and act across the environment.
@@ -416,9 +424,9 @@ The researchers add, ""COLD RELIC's campaigns demonstrate the convergence of hum
 AI-native security awareness training gives your organization an essential layer of defense against social engineering attacks. KnowBe4 empowers your workforce to make smarter security decisions every day.
 
 Google has the story:https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise"
-13e183857a13,13e183857a13,2026-12-01 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,IDC MarketScape: Asia/Pacific (Excluding Japan and China) Professional Security Services 2026 Vendor Assessment,https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEJBb1JNOFByZjJBZnpkdE94MkhkZVFzajlDNkw2U21pWXM4bkxDcWZsQlllaGpvRzJyV2k1RGoyTHpLMm5SN3Q4NE1Kd3NUalhaUDMtVi11bDVZQkR2UjBhUHhidmJYU2lBWHlpX0xHaTN1cFo1NTI3WWI0V0hVN1pGMXJyUlN2amo5T3JRdklpcTFrSVFLajVIanppSnI2SFE3OVV4NkNFaVlQYjBkc1FOSkQwS3NUeFBlWHM5RDlLcHZrWUVURTJ3TExIMnQyZ3pMN2FvS3FHNk02X2lJTC1iRE9aSUFH?oc=5,,
 4f36d96d1839,13e183857a13,2026-12-01 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment,https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY09RLUFiZzFkNnZTRGp0X0Rmb1R3SThqQWRDUGozZG9ORlFZOXk1bTBGSldzZnp2dTJoYzRhZmViWER6OWVXc3V0bkZjcjBNY1kwYVpnekpnNUhrMEtMOFBKRWpScGcyNTFCbjY4MWNRTGdMWnZTQnhObGktcFJnTVc0MVB2QkV0emlXMVJfeFgxb3NaRTI4V1ZXSV92RkVUekE0RnR2b01MYXJUMlRNckI3YjV6V1l2dldfYll1eml6RHZiTFpDTlRvR0RYcTJ6dU9XWE9QUDVGTHdMUXVOMWZ3?oc=5,,
-1cba8ed3666c,1cba8ed3666c,2026-12-01 06:15 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,iC Consult Sets the Stage for Its Next Phase of Growth With New CEO and Board Appointments,https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXk3aFBXdDluTkxMZkZGLVlRRnU1QTBCNFo0NWloNXlNUTE2UnhUb3VLbnBKMG9xWU5QT0xQZFk1ZTI3amJ0NXl1dmR6VWwwOVBtOVRKZlRjc29QbzZ5WjEyNGwwcGlEMGZpQkx3djJNbS1nRzhVdDNNaVYtR1p5akVWTDl3MnAzMl9mYWFRQ0JUSzgt?oc=5,,
+13e183857a13,13e183857a13,2026-12-01 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,IDC MarketScape: Asia/Pacific (Excluding Japan and China) Professional Security Services 2026 Vendor Assessment,https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEJBb1JNOFByZjJBZnpkdE94MkhkZVFzajlDNkw2U21pWXM4bkxDcWZsQlllaGpvRzJyV2k1RGoyTHpLMm5SN3Q4NE1Kd3NUalhaUDMtVi11bDVZQkR2UjBhUHhidmJYU2lBWHlpX0xHaTN1cFo1NTI3WWI0V0hVN1pGMXJyUlN2amo5T3JRdklpcTFrSVFLajVIanppSnI2SFE3OVV4NkNFaVlQYjBkc1FOSkQwS3NUeFBlWHM5RDlLcHZrWUVURTJ3TExIMnQyZ3pMN2FvS3FHNk02X2lJTC1iRE9aSUFH?oc=5,,
+1cba8ed3666c,1cba8ed3666c,2026-12-01 06:15 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,iC Consult Sets the Stage for Its Next Phase of Growth With New CEO and Board Appointments,https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXk3aFBXdDluTkxMZkZGLVlRRnU1QTBCNFo0NWloNXlNUTE2UnhUb3VLbnBKMG9xWU5QT0xQZFk1ZTI3amJ0NXl1dmR6VWwwOVBtOVRKZlRjc29QbzZ5WjEyNGwwcGlEMGZpQkx3djJNbS1nRzhVdDNNaVYtR1p5akVWTDl3MnAzMl9mYWFRQ0JUSzgt?oc=5,,
 2da76c031fe3,2da76c031fe3,2026-12-01 04:00 UTC,Business & Industry News,Snyk,Snyk Blog,AI Security; Code Security; Vulnerability Management,Article,Snyk Named a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing (AST),https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/,"Continuously tests applications and AI agents, leveraging Agent Red Teaming, and returns validated proof of what an attacker could actually exploit, so no loop grades its own work","We are excited to share that Snyk has been recognized as a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing (AST).
 
 This recognition, we believe, reflects our focus on securing software at every stage of its development, from the code AI writes to the agents and applications it runs. Developers are building alongside AI coding assistants and agents, organizations are shipping AI-native applications, and the software supply chain now includes models, MCP servers, and agent skills alongside open source packages.
@@ -461,7 +469,6 @@ Secure AI adoption at scale with Evo
 
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
 b73aa5652db6,b73aa5652db6,2026-11-30 18:49 UTC,Business & Industry News,Trellix,Google News: Trellix,N/A,Article,Trellix Deepens Cyber Intelligence Partnership with Europol's European Cybercrime Centre,https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWxibHFnamxtNDk2RndDVHBxNmpZQ0tMWjg0OVdEWWZRRzBsLVg1NzJzTll5M2tPMTlJS1VqdGRCMDNiU1JYdlNDMmxoMTdoX3VYQzBQR2Vqdjd6T0pvRmRneXAtc1RSdFpabktMNzdPanFJeWpmTDQ5c210MTNrelZFbEdCbEpPT09TalFrNENmRFE3LUlxSjYyd1ZneWJTbHBxbHJLUEhqekpvVWhFLUx2aGRKRGFfOXpCU25hWlRwbzhYZk5GMXVsN1k?oc=5,,
-75a338b35036,75a338b35036,2026-11-28 19:32 UTC,Business & Industry News,WWT,Google News: WWT,N/A,Article,World Wide Technology expands Mizzou partnership,https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHZRWmUzUjJvTm1xZktZRmpwN3IwSUU4d2ZISWQ2TWxEMnJXZVByVzFVMnRQLWk0QzNCSm50elJScE5UTGY2RFZSeTZ1d3RYdFQ3ek8yQ2JRRzN3M2VDbkxEak42RGZuTjZVeXAwMnNER1NNRklnM20wdTRhekZBSjhQem55ZlMwTzRHc001cw?oc=5,,
 4074d2868155,4074d2868155,2026-11-27 15:27 UTC,Business & Industry News,,Dark Reading,Data Security Posture Management,Article,Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks,https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks,"The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and...","The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments."
 b9cb1ce9f484,b9cb1ce9f484,2026-11-26 14:37 UTC,Business & Industry News,Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Hamilton Holding (BAH) Q1 2027 Earnings Call Transcript,https://news.google.com/rss/articles/CBMic0FVX3lxTE1BVEN1VkpfZUFRR3hIU3RrNS13YklHTXhDUW0xSzlPVWdIRDh2cmlpSXJuQXg3eW90UVVWaWF2VlpPN0c3NDVXaHJja0F0NmVZOUE1V3ZzcXdWcGljRjlMRWdZRXRYSUplSVlhMkJRdkVQTEk?oc=5,,
 7534a05caefc,7534a05caefc,2026-11-26 13:15 UTC,Business & Industry News,,Infosecurity Magazine,AI Security; Data Security Posture Management,Article,Google Cloud Requires AI Agents to Access Workspace Through Approved Methods,https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/,"First, the tech giant has unveiled its own Workspace model context protocol (MCP) servers, which are dedicated remote servers for Gmail, Google Drive, Docs, Sheets, Slides,...","Google has introduced new purpose-built interfaces to better secure the use of AI agents across its Workspace environments, which will soon become the required way for AI agent to connect to Google Cloud and Workspace tools.
@@ -1140,9 +1147,9 @@ Trend leverages security expertise and AI to protect top global enterprises and 
 
 SOURCE Trend Micro Incorporated"
 a5211b81c507,a5211b81c507,2026-11-12 12:00 UTC,Business & Industry News,,OpenAI Blog,N/A,Article,Gondola doubles revenue as its team builds more with Codex,https://openai.com/business/customer-stories/gondola,,
+243262593461,721a5c612be8,2026-11-12 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,Identity Security Posture Management,Article,Deloitte named a Leader in the inaugural IDC MarketScape: Worldwide Digital Identity Services 2026 Vendor Assessment,https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalg3SW5SSTJua1RaZ2VqVHRJUVl6dWJjekxXYVBTZUs3N05VT2NMQkhfU0ZRNjI3Z1doSGNuVUM2dlg4QUFhVTZNaEFnZ1JPVTdPeXhzSEtqa20zd0tIYURQT1ptRndRby1QRnpULXdwWkFPMlRENTZxallNWmthWmc0WmJ0MVhNbVhOWnNzZU5fSThyZ05xS3NjNFBEbHRzSTczY2pvRDNydzdIZEVQWDl4MTBVclMyX2VDVW9wMVhwTkVYbkxqS3Z6V3lydW1JcHVWTkdnNEo1VC1tWTM3M2pPUmNSMlRNOWd5UjQ1SQ?oc=5,,
 979f94ac7fdc,979f94ac7fdc,2026-11-12 08:00 UTC,Business & Industry News,Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Space Force Picks Three Companies for SEWOL C2 Prototyping,https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGxRaXpOVWdPMEFqdExudGNmTi1maGU4VXVMUVllNm5BcUU1MGh4ZmVNMklnQkVvWHhrd2VhVHBwRGZMUVpHeWpWQ2RPc3c0SWtLVXlva2FsMnZfeF80N0w0VXBfUHNUM1NGbklZczU1Yy1MVVBPUk1FdjZCX2xmeTRoaDBlaGljckljSUtSOGo?oc=5,,
 b160d8edc2d4,b160d8edc2d4,2026-11-12 08:00 UTC,Business & Industry News,Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,"Booz Allen Hamilton beats out three to win $23M DTRA Research, Development, Test and Evaluation of Test Articles task",https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXZWUEFyLUFUaGo4YV9wWU5vQmtrNmNPdGdycUJtNzlwenJTS1VHLTMtMFRkMzFOb0FRdEtjRlpleTNpN3N0TjZOTEZBVDRGcW1JMl9VNnVjTnRVbVZIUmRaTHgzWGtkanNLbzBOaExtbzBNaUJQclZHaXd3NGxlSk1BeldZSUNhZE9UMUxuLXczX2pJbWdZM0N6R2hoV1lXUjd6c0J5NWNnM1RaNUVWc0JwNmpObWo1MkRBbHNpcVQ4LVo0UXRwbml6ZnkySXJja0taYTlB?oc=5,,
-243262593461,243262593461,2026-11-12 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,Identity Security Posture Management,Article,Deloitte named a Leader in the inaugural IDC MarketScape: Worldwide Digital Identity Services 2026 Vendor Assessment,https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalg3SW5SSTJua1RaZ2VqVHRJUVl6dWJjekxXYVBTZUs3N05VT2NMQkhfU0ZRNjI3Z1doSGNuVUM2dlg4QUFhVTZNaEFnZ1JPVTdPeXhzSEtqa20zd0tIYURQT1ptRndRby1QRnpULXdwWkFPMlRENTZxallNWmthWmc0WmJ0MVhNbVhOWnNzZU5fSThyZ05xS3NjNFBEbHRzSTczY2pvRDNydzdIZEVQWDl4MTBVclMyX2VDVW9wMVhwTkVYbkxqS3Z6V3lydW1JcHVWTkdnNEo1VC1tWTM3M2pPUmNSMlRNOWd5UjQ1SQ?oc=5,,
 5b369b18b439,5b369b18b439,2026-11-11 15:00 UTC,Business & Industry News,LevelBlue,LevelBlue Blog,Threat Intelligence; Compliance Management; Threat and Exposure Management,Article,From Managed Security to Cyber Resilience: What We Believe the IDC MarketScape 2026 Asia/Pacific MSS Assessment Means for Security Leaders,https://www.levelblue.com/blogs/levelblue-blog/from-managed-security-to-cyber-resilience-what-we-believe-the-idc-marketscape-2026-asia/pacific-mss-assessment-means-for-security-leaders,The IDC MarketScape notes that “Threat intelligence and exploitability-based exposure prioritization are additional strengths,"Security leaders across Asia/Pacific are being asked to do more than watch alerts. Boards and regulators want proof that the organization can withstand an attack, contain it fast and recover with minimal disruption. That shift, from managed security to cyber resilience, is reshaping what organizations need from a security partner.
 
 It's also the backdrop for the newly published IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment, in which LevelBlue is named a Major Player. Here's what the research tells us about the market, and why we think it matters for your security strategy.
@@ -1190,7 +1197,9 @@ Download a complimentary excerpt of the IDC MarketScape report.
 Source: “IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment,” October 2026, doc #AP54132726.
 
 IDC MarketScape vendor analysis model is designed to provide an overview of the competitive fitness of technology and service suppliers in a given market. The research methodology utilizes a rigorous scoring methodology based on both qualitative and quantitative criteria that results in a single graphical illustration of each vendor's position within a given market. The Capabilities score measures vendor product, go-to-market and business execution in the short-term. The Strategy score measures alignment of vendor strategies with customer requirements in a 3-5-year timeframe. Vendor market share is represented by the size of the circles. Vendor year-over-year growth rate relative to the given market is indicated by a plus, neutral or minus next to the vendor name."
+721a5c612be8,721a5c612be8,2026-11-11 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,Identity Security Posture Management,Article,IDC MarketScape: Worldwide Digital Identity Services 2026 Vendor Assessment,https://news.google.com/rss/articles/CBMi2AFBVV95cUxPanlIY3FxMUtlU0ZFOWtNc0Q5N2luT0piUk9QaS1rODRCYi1XMFFWWW9jNkN3M3c4S0xReFFyRjNLMjVVVGQ4cWdMXzM0RTFjY3FfQ0JCYXl2d01PRFI4Zlc0aGd3LXJWR0d0dlZma1FVeklIQ0N3WnJaN3NTYW1EZ0h5Vjd2RDlYWGNfZ3NSanZMcVZjbG8xQlZRNWtkdFhEblg4OC0zbmVEdlQ5NG9yOWRpdjNpOTN0SkFNdUZ1R3VQNGtvUHhzVnJCWi1IQjBYMnFIV2Jid0Q?oc=5,,
 d966bdaf1f83,d966bdaf1f83,2026-11-11 08:00 UTC,Business & Industry News,EY,Google News: EY,N/A,Article,Four hard truths reshaping aerospace and defense supply chains,https://news.google.com/rss/articles/CBMipwFBVV95cUxNaU1oUkgtTng5MU83UEdRLWZRNV9uM1VZNnFYWFhCVkZZWU9TM1lQUExuTHdMUkhUVERKWEhJNWpaNE12NXJsdExVdGxCamJkd3NoM2FsNnFBX2NxVzgyNGJWa2ZpZFcwTUJINXZQNUtmcHE5RGxPZFhLTWNLc1pBdmUzTWJ4ZVNwWFZvekNSUzJ4dGhnMjVPYndQOERhbUtOT0YySzV2dw?oc=5,,
+ee8b1b64e8a4,93665472388a,2026-11-11 08:00 UTC,Business & Industry News,Microsoft Security,Google News: EY,N/A,Article,Global Private Equity Operating Partner and Value Creation Study,https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvam9uMGVKM1NFNDJqNzFGSXd3QUJaT1JUWWRfeUZMblpKX3o0WTdNWXFPWUQxaFV1MERiXzl0SVViSU00RW5abk9pQkV4MkxxVlNHclJ3?oc=5,,
 320b59ced941,320b59ced941,2026-11-10 18:32 UTC,Business & Industry News,GuidePoint Security,GuidePoint Security Newsroom,Other/General,Article,Why a simple badge reader is complicated for IT,https://www.guidepointsecurity.com/newsroom/why-a-simple-badge-reader-is-complicated-for-it/,"As a penetration tester and principal security consultant on the threat and attack simulation team at consultancy GuidePoint Security, he breaks into them","Why a simple badge reader is complicated for IT
 
 Posted by: GuidePoint Security
@@ -1251,79 +1260,3 @@ If a security team or IT department doesn’t have the full breadth of knowledge
 “That really is such a critical piece to provide, the visibility that we need to make sure that we are appropriately patched, that we do have this continuous vulnerability management program, that we are getting the right logs from the right systems,” Brickhouse said. “If we don’t have visibility into it, we don’t know that it exists, it has to start there.”
 
 Read More HERE."
-f8b53d9fd60f,f8b53d9fd60f,2026-11-06 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,FAA awards $488M ATLAS ChBA legacy application modernization IDIQ to Deloitte,https://news.google.com/rss/articles/CBMiowFBVV95cUxQazlVUDM5UzY2R29WUmJkVXdkbkQxYWN6OXRQS2ViNDZqNmJCaE5EYXRabHBCaDItSDNPNkI0dHZJeXpKSmFoSzBqV1dpaFJEMXkxS0VhR1RXMTZPejFQNmZUcEQ2a1ZURlIwMV83Nkk5ZzY1cklLSHlON0xselBRcmoxVlFoSk9BeVZ2WDR4OFJZY0dWSDVCcUxldkEyVGYwb0w0?oc=5,,
-df00686766b4,df00686766b4,2026-11-06 03:48 UTC,Business & Industry News,Bitdefender,Bitdefender Business Insights,Endpoint Security; Email and Collaboration Security; Identity Security Posture Management; AI Security,Article,Beyond the Endpoint: Rethinking Security for the Modern Workspace,https://businessinsights.bitdefender.com/beyond-endpoint-workspace-security,"Endpoint security, identity protection, email security, vulnerability management, data protection, and detection and response have each become important parts of the security stack","The way we work has changed significantly, and now the way we secure that work is changing with it. Again.
-
-For years, organizations have added security technologies to address new risk categories as they emerged. Endpoint security, identity protection, email security, vulnerability management, data protection, and detection and response have each become important parts of the security stack.
-
-But today's attacks rarely stay within one of those boundaries. This shift is driving a broader approach to protecting the modern digital worker: Workspace Security.
-
-How Do You Define Workspace Security?
-
-The workspace has become an interconnected attack surface, and workspace security looks beyond traditional boundaries to focus on the ways attackers now reach users and business data. Several shifts are accelerating this pivot toward workplace security.
-
-1. Work is increasingly distributed. Endpoints, mobile devices, browsers, SaaS applications, and cloud services have extended work far beyond the corporate network.
-
-2. Identity has become a critical security boundary. Attackers don't always need to break through traditional defenses if they can log in using compromised credentials, tokens, or sessions.
-
-3. Applications and collaboration tools are part of the attack surface. Email, browsers, SaaS, and collaboration platforms connect users directly to business data and provide attackers with more opportunities to target them.
-
-4. AI is adding another interaction layer. Generative AI and copilots are quickly becoming part of everyday workflows, creating new interactions between users, applications, and organizational data. It is also increasing the need for visibility and control into how AI is being used and what data it can access.
-
-Rather than isolated changes, these shifts increasingly overlap within the same workflows and the same attacks.
-
-What are the Risks of Operating Security in Silos?
-
-Because users, identities, devices, applications, data, and AI are interconnected, protecting each in isolation leaves gaps between them.
-
-Security architectures have traditionally been organized around individual control points. Endpoint tools protect devices. Identity tools protect accounts and access. Email security protects communications. Other technologies manage vulnerabilities, applications, and data.
-
-Attackers see the environment differently.
-
-A phishing email might lead to credential theft. Those credentials could provide access to a legitimate application. From there, an attacker may establish persistence, elevate privileges, move across systems, or access sensitive information.
-
-One attack can therefore generate signals across the environment.
-
-How Are Organizations Breaking Down Cybersecurity Silos?
-
-According to Gartner®, ""Cybersecurity teams with limited resources and a need to reduce silos require a simpler, more unified approach to securing digital work than traditional multivendor tool stacks. WCPs address this by preintegrating modules to lower costs, reduce errors, and improve cybersecurity posture.""
-
-Is Endpoint Security a Key Part of Workspace Security?
-
-The endpoint remains central to the evolution toward workspace security, especially because unified endpoint security platforms have expanded beyond malware protection to include numerous capabilities: attack surface reduction, behavioral detection, and vulnerability and patch management, along with EDR, XDR, and identity threat protection.
-
-At the same time, the risks surrounding the digital worker increasingly extend beyond the endpoint itself. Gartner notes, ""WCPs have replaced Gartner’s coverage of the extended detection and response (XDR) market, which no longer exists in its original form. As vendors expanded native modules and improved integration, XDR became a feature within WCPs and other cybersecurity markets.""
-
-Workspace Security isn't about making endpoint protection less important. It is about extending its context and connecting protection around the digital worker. This is why the distinction between a collection of security products and an integrated platform is significant.
-
-Integration makes the security controls surrounding the user work together more effectively.
-
-What Does Effective Workspace Security Look Like?
-
-Workspace Security is an evolving approach that brings the protections surrounding digital workers together more cohesively, connecting proactive risk reduction, prevention, detection, and response across the workspace. Organizations evaluating their approach should consider several key principles:
-
-Broad visibility: Can security teams understand risk and activity across endpoints, identities, applications, data, and emerging technologies such as AI?
-
-Proactive risk reduction and prevention: Can the platform identify vulnerabilities, misconfigurations, identity risks, and other exposures, reduce the attack surface, and prevent threats before they become incidents?
-
-Connected context: Can telemetry across devices, identities, applications, and data be correlated to help teams understand the broader attack rather than investigate individual signals in isolation?
-
-Deep integration: Do capabilities genuinely share telemetry, policies, behavioral analysis, and workflows, or are they simply a collection of products from the same vendor?
-
-Simplified operations: Can teams manage policies, prioritize alerts, investigate threats, and take action through centralized workflows with less context switching?
-
-Openness and flexibility: Can the platform integrate with the wider security ecosystem when specialized capabilities or existing investments are still required?
-
-The goal is to reduce exposure, prevent more threats before they occur, and provide the context needed to detect and respond effectively to attacks.
-
-Securing How Work Happens
-
-Workspace Security represents an important evolution in cybersecurity, but not because organizations suddenly need another security product category.
-
-It reflects a more fundamental change: the way people work is increasingly interconnected, attacks cross traditional security boundaries, and the security protecting digital workers needs to become more connected as well.
-
-For resource-constrained IT and security teams, in particular, the opportunity is significant: fewer silos, better context, stronger prevention, and simpler security operations.
-
-Ready to take a more unified approach to workspace security? Explore the Bitdefender GravityZone Platform to learn how you can protect users, data, and applications across the modern workspace. The future of Workspace Security is about protecting how work happens.
-
-Gartner, Market Overview for Workspace Cybersecurity Platforms, Evgeny Mirolyubov, Peter Firstbrook, 20 July 20226. GARTNER is a trademark of Gartner, Inc. and/or its affiliates."

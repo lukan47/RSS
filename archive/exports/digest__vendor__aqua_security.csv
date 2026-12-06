@@ -462,12 +462,3 @@ Aquasec can deny supported workload operations that violate configured policy ev
 Does this AI agent security strategy cover externally hosted agents?
 
 Aquasec enforcement applies to supported workloads where it is deployed. Protecting a bank’s clusters does not automatically protect agents running on laptops or external platforms. Those deployments require their own access controls."
-8cd1f404b82c,8cd1f404b82c,2026-11-06 14:03 UTC,General Security News,Aqua Security,Aqua Security Blog,Container Security,Article,Integrate Aquasec and Jenkins to Stop Unsafe Images Before They Run,https://www.aquasec.com/blog/integrate-aquasec-and-jenkins-to-stop-unsafe-images-before-they-run/,How does the Aquasec and Jenkins integration work,"How does the Aquasec and Jenkins integration work?
-
-The Aqua Security Scanner plugin is installed from the central Jenkins plugin repository, or deployed manually from its .hpi file. It is configured under Manage Jenkins, System, in the Aqua Security section. There an administrator sets the Aquasec scanner image, the Aquasec server URL and a scanner token. Both values come from the deployment command of a CI/CD scanner group. Aquasec SaaS accepts token authentication only, so username and password authentication is not an option for SaaS environments.
-
-The plugin works in Pipeline and Freestyle jobs. In a pipeline, the aqua step goes into the pipeline script, and the Jenkins Snippet Generator can build the syntax. With the Docker engine, the plugin scans local images, images hosted in a registry and docker-archive tar files. With Podman, supported from plugin version 3.1.2, it scans local images as a root or non root user.
-
-Each job chooses what happens to a noncompliant image: never fail the build, or perform the actions defined in the Image Assurance Policy. Local images and archives are evaluated against the Default Image Assurance Policy. Registry images are evaluated against every policy whose scope includes them. Optional settings register the image with Aquasec after a successful scan, hide base image vulnerabilities and run a shell command when an image fails.
-
-Results appear in Jenkins as an Aquasec scan report organized like the image view in the Aquasec UI. A View in Aqua Platform button opens the image under Workload Protection, Images & Functions, Images, CI/CD Scans. A separate Aqua Security Serverless Scanner plugin scans function code for vulnerabilities, sensitive data and excessive permissions."
