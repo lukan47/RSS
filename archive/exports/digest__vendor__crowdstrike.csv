@@ -1,4 +1,158 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+e29ccef6a8d5,e29ccef6a8d5,2026-12-07 00:00 UTC,"Attacks, Breaches & Threat Intel",CrowdStrike,CrowdStrike Blog,AI Security; Threat Intelligence; Identity Security Posture Management; Data Security Posture Management,Article,LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities,https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/,"Because each intrusion appeared bespoke, the three attacks could only be linked to a single threat actor through the consistency of the exploited software, overlapping C2...","Three intrusions. Five days. Each faster and more technically complex than the last. All supported by LLM-assisted workflows.
+
+Between October 4 and October 9, 2026, CrowdStrike Counter Adversary Operations observed an unknown threat actor operating with LLM assistance across three successive compromises of Apereo Central Authentication Service (CAS),1 an open-source single sign-on (SSO) solution widely deployed across enterprise environments. The threat actor adapted to each environment in real time and executed at machine speed.
+
+The likely initial vector was an unauthenticated Spring Expression Language (SpEL) injection vulnerability in Apereo CAS with no assigned CVE, which made it harder for vulnerability scanners and patch management programs to detect or prioritize.
+
+By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools already present on the host. This is largely due to the attacker leveraging a human-guided LLM agent to rapidly execute commands and improve across each successive intrusion.
+
+Targeting SSO solutions creates clear downstream potential for both state-nexus and financially motivated threat actors. Follow-on activity in these cases included credential harvesting and attempted lateral movement, consistent with initial access broker operations that pre-position access for later ransomware attacks.
+
+While a few language artifacts suggest a Turkish-speaking operator, analysis of the activity’s time frame indicates the threat actor operated in a time zone between UTC+7 and UTC+10 (or even UTC-8 to UTC-6) and worked on Monday, Friday, and Sunday outside of standard Turkish business hours. CrowdStrike Counter Adversary Operations does not currently attribute this activity to a named adversary.
+
+A Human-Guided Agentic Attack
+
+This campaign illustrates an attack almost certainly conducted via a human-assisted automated agent or LLM-assisted framework. In all three intrusions, the threat actor quickly oriented themselves to the environment and responded unusually fast, often within seconds. They also adaptively reacted to the environment with appropriate commands. This progressive, goal-directed fallback with systematic exhaustion in rapid succession suggests an LLM agent executing against a set of directives rather than a human improvising from a playbook.
+
+CrowdStrike Counter Adversary Operations detected no refusal or safety leakage in issued commands. Such a refusal or safety leakage would have indicated the use of a readily available frontier AI model, but the absence of refusal/safety leakage doesn’t necessarily imply that no frontier model was used.
+
+CrowdStrike Counter Adversary Operations observed several pauses between bursts of activity followed by complete changes in attack objective; the longest pauses ranged from 8 to 21 minutes. This pattern suggests a human-guided attack cycle with manual intervention at key lifecycle points based on the following factors:
+
+Exfiltrated data was parsed to inform and plan subsequent attack steps
+
+Strategic pivots and transitions occurred between attack phases (i.e., tasking the agent with wrapping the current phase and moving to the next)
+
+The threat actor engaged in tool engineering activities (i.e., building and debugging scripts and tools after failures)
+
+Additionally, the activity in the first case, targeting a U.S. logistics company, included the Linux command clear before major phase transitions, indicating an operator was following a live terminal during the attack.
+
+Although the operations were likely conducted by the same threat actor, the operational tooling is almost entirely distinct in the three cases. Status tokens, command-and-control (C2) ports, shell tooling, and exfiltration methods all differ.
+
+The threat actor adapted each attack to the specific target environment, taking full advantage of the entire Linux operating system (OS) where possible. This distinction is consistent with an operator using an automated agent that generates and executes environment-specific playbooks from a shared capability set, or with an operator evaluating different agents within a short period.
+
+What’s more, each successive intrusion appeared more refined than the last. The attacks became more precise and exhibited increasingly complex capabilities each time, suggesting the threat actor used a skill harness or setup designed to continuously learn from one attack to the next to streamline the agent.
+
+The cumulative effect of these human-guided agentic attacks presents a meaningful challenge to defenders. By living off the land and relying on tools already present on compromised hosts, the threat actor rendered signature- and IOC-centric detection largely ineffective. Combined with short dwell times, machine-speed agentic execution leaves defenders with a significantly narrowed response window.
+
+Attribution is similarly complicated. Because each intrusion appeared bespoke, the three attacks could only be linked to a single threat actor through the consistency of the exploited software, overlapping C2 infrastructure where present, and a small number of language artifacts. Classic pattern-based attribution methods offer little traction against an operator whose agent generates environment-specific tooling in real time.
+
+Likely Initial Exploit Vector: Spring Expression Language Injection
+
+While the initial exploit vector was not directly observed, all threat actor-issued commands spawned as children of the Java Apereo CAS process, clearly indicating the threat actor exploited a vulnerable CAS instance as an initial entry point. In one case, the threat actor re-exploited the same CAS instance using a SpEL injection in the CAS theme-resolution mechanism — an unauthenticated remote code execution (RCE) vulnerability whose characteristics closely match the CAS vulnerability disclosure on September 8, 2026.2 This strongly suggests this was the initial exploit vector across all three incidents. CrowdStrike reached out to Apereo recommending that a CVE be requested for this vulnerability if one has not already been assigned.
+
+Case 1: U.S. Logistics Company
+
+On October 4, 2026, at 02:26 UTC, the attacker began targeting a containerized CAS deployment at a U.S.-based logistics company, running a minimal Alpine container with BusyBox and Java. During the activity, the threat actor dumped the Lightweight Directory Access Protocol (LDAP) directory, overwrote four account passwords, and generated SSO tickets for six downstream applications, all activity that would grant access beyond the CAS server itself.
+
+Post-Exploitation Activity
+
+After establishing a reverse shell via BusyBox ssl_client (see the Command-Line Reverse Shell section and Figure 2 below), the attacker downloaded a custom Java toolkit from the C2 and systematically worked through the CAS deployment. During the deployment, they dumped the LDAP directory with stolen admin credentials, overwrote passwords for four accounts, generated SSO tickets against six downstream applications, scraped an internal management portal, and attempted to move laterally via SSH to the Docker host. They also probed for multiple container escape vectors: They downloaded and executed a custom ELF binary that contained a known Linux kernel local privilege escalation (LPE) and container escape, probed kernel capabilities and eBPF settings, checked for Kubernetes secrets, and queried cloud IMDS endpoints. The operation ran for approximately three hours within a single Docker container.
+
+Figure 1 shows the attack’s timeline, clustered by intent of the respective activity. It shows this operation ran as a discovery loop rather than a linear playbook: The operator circled through objectives repeatedly (multiple iterations of LDAP, SSO, container escape attempts), each with progressively refined parameters. A background nc sweep probed the internal network in recurring bursts. Several pauses between 5 and 19 minutes punctuate the session at objective boundaries, followed by either a strategic pivot or tool redeployment. Issued commands at machine speed in tight sub-second clusters separated by longer human-review gaps produced a distinctive staccato rhythm."
+2bcacc549b33,2bcacc549b33,2026-12-07 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,Identity Security Posture Management; AI Security; Code Security; Endpoint Security,Article,CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity,https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/,"These advancements, planned for general availability in mid-December 2026, enable organizations to: Eliminate standing privileges: Grant just-in-time access only when needed to...","The AI era is changing how enterprises operate and how identities must be secured. Human, non-human, and AI identities now access critical systems across endpoints, cloud infrastructure, and SaaS applications, often with elevated privileges and at machine speed.
+
+Today at the Gartner Identity & Access Management Summit 2026, CrowdStrike is announcing a major milestone in its Continuous Identity vision: SGNL's continuous access technology is now integrated into the CrowdStrike Falcon® platform, powering expanded modern privileged access and laying the foundation for the upcoming Agentic Identity Provider.
+
+These advancements build on innovations announced at Fal.Con 2026 and mark significant progress toward a new model for identity that eliminates standing access, reduces identity risk, and securely accelerates AI adoption.
+
+SGNL Continuous Access Engine: Now Integrated into Falcon
+
+Earlier this year, CrowdStrike acquired SGNL, a pioneer in continuous access, to accelerate the shift from static access decisions to continuous, context-aware identity security. SGNL's technology continuously evaluates whether access remains justified based on real-time identity, device, threat, and business context so organizations can adapt access as conditions change.
+
+Now integrated into the Falcon platform, SGNL's continuous access and policy engine brings critical business context, including user role, behavior, ticketing systems, access justification, and workflow state. Combined with CrowdStrike's identity and endpoint telemetry and adversary threat intelligence, this richer context enables more precise, real-time decisions to dynamically grant, adjust, and revoke access as conditions change.
+
+The integrated authorization engine powers two major advancements in CrowdStrike Falcon® Next-Gen Identity Security:
+
+Expanded modern privileged access: Eliminate standing privileges and continuously enforce least-privilege access across endpoints, identity infrastructure, cloud, and SaaS applications.
+
+Agentic Identity Provider: Establish trusted identities for autonomous AI agents, eliminate standing access, and continuously authorize actions based on real-time security and business context.
+
+Expanding Modern Privileged Access Across the Enterprise
+
+Standing privileges remain one of the most persistent risks in enterprise security. Administrators, developers, and service accounts often retain elevated access beyond the task that requires it, giving adversaries opportunities to exploit compromised identities and move laterally.
+
+Traditional privileged access management (PAM) solutions were designed to secure administrative accounts and credentials. But privileged activity now extends far beyond traditional infrastructure into cloud platforms, SaaS applications, code repositories, and AI-driven workflows.
+
+CrowdStrike Falcon® Privileged Access, powered by SGNL's integrated continuous access technology, is extending just-in-time, least-privilege enforcement across cloud infrastructure and SaaS applications, including Salesforce and GitHub. These advancements, planned for general availability in mid-December 2026, enable organizations to:
+
+Eliminate standing privileges: Grant just-in-time access only when needed to remove persistent administrative rights and reduce the attack surface.
+
+Elevate the transaction: Authorize specific actions and resources rather than granting broad privileged roles that extend beyond the task.
+
+Enforce access using real-time context: Continuously evaluate identity, device posture, threat signals, and business justification to determine whether privileges remain appropriate.
+
+Dynamically revoke privileges: Automatically remove privileges when risk increases, tasks end, or business conditions change.
+
+Secure the software supply chain in GitHub: Integrate continuous authorization into GitHub Enterprise and Cloud workflows using GitHub Actions to evaluate pull requests based on real-time security and business context; this helps prevent compromised identities from introducing malicious code.
+
+See how SGNL's continuous access engine integrates with the Falcon platform to eliminate standing privileges, enforce just-in-time access, and dynamically revoke permissions as risk and business context change.
+
+Powering the Agentic Identity Provider
+
+AI agents represent a new class of identity risk. They autonomously access applications, invoke tools, and execute workflows at machine speed, and they often rely on long-lived credentials and excessive permissions that traditional IAM solutions weren’t built to control.
+
+CrowdStrike introduced the Agentic Identity Provider to address this challenge. Now, SGNL's integrated continuous authorization engine provides a critical foundation for dynamically controlling agent access.
+
+Planned for general availability in late January 2027, the CrowdStrike Agentic Identity Provider combines trusted agent identities with continuous, real-time authorization. This enables organizations to:
+
+Establish trusted agent identities: Register agents with verifiable identities and associate them with the humans or workloads behind them.
+
+Eliminate standing agent privileges: Replace persistent credentials with short-lived, task-specific access.
+
+Enforce granular authorization: Control which tools, applications, and resources agents can access based on identity, privilege, risk, and business context.
+
+Continuously validate access: Dynamically adjust or revoke agent permissions as security and business conditions change.
+
+By combining SGNL's continuous access with the Falcon platform's real-time security intelligence, CrowdStrike is extending Continuous Identity to autonomous AI agents and enabling enterprises to accelerate AI adoption without extending implicit trust.
+
+Advancing SaaS Security for the Agentic Enterprise
+
+As AI agents are increasingly embedded in enterprise workflows, SaaS applications are becoming a critical part of the identity attack surface.
+
+Agents can connect to multiple applications, access sensitive data, and execute actions across interconnected systems. Many organizations lack visibility into which agents are operating, what tools they're using, and how their activity spans SaaS environments.
+
+CrowdStrike is advancing CrowdStrike® Falcon Shield® to extend SaaS protection beyond discovery and risk detection to deeper AI agent visibility, actionable enforcement, and automated security operations. Building on CrowdStrike's broader Continuous Identity strategy, upcoming enhancements will enable organizations to:
+
+Turn shadow SaaS discovery into enforcement: Automatically create access policies from discovered shadow SaaS applications and enforce conditional access at login through the Falcon browser extension.
+
+Gain deeper visibility into AI agent activity: Identify active agents, understand the tools they use, and uncover interactions across multiple SaaS applications to assess risk and investigate suspicious activity.
+
+Strengthen governance and automate response: Introduce granular role-based access controls, automate user assignments through System for Cross-domain Identity Management, and extend CrowdStrike® Charlotte Agentic SOAR to SaaS security alerts, including configuration drift and integration failures.
+
+FalconID Advances Phishing-Resistant, Passwordless Authentication
+
+Continuous Identity begins with establishing trust at the point of access. But traditional authentication methods remain vulnerable to credential theft, multifactor authentication (MFA) fatigue, phishing, and session hijacking.
+
+CrowdStrike is advancing FalconID, its phishing-resistant authentication capability within Falcon Next-Gen Identity Security, with new innovations that extend seamless, passwordless access across workstations and applications. These advancements include:
+
+Seamless, proximity-based authentication: Use Bluetooth proximity between a registered, trusted phone and workstation to verify user presence and enable passwordless login without additional clicks or authentication prompts.
+
+Passkey-based authentication across applications: Extend phishing-resistant authentication through OpenID Connect (OIDC), enabling passkeys and granular conditional access policies for connected applications, including those accessed outside the primary identity provider.
+
+Expanded workstation protection: Extend passwordless authentication to macOS and Windows, bringing stronger identity protection to more users and devices.
+
+Together, these innovations extend FalconID's phishing-resistant authentication capabilities across more devices and applications, helping organizations stop adversaries at the point of access while delivering a seamless user experience.
+
+See how FalconID uses trusted-device proximity and passwordless authentication to protect users at the point of access while delivering a frictionless experience.
+
+Delivering Continuous Identity for the AI Era
+
+With SGNL's continuous access technology integrated into Falcon, powering expanded modern privileged access and the Agentic Identity Provider, CrowdStrike continues to advance Continuous Identity across human, non-human, and AI identities.
+
+Join CrowdStrike at the Gartner Identity & Access Management Summit 2026, December 7-9, to learn how we're advancing next-gen identity security.
+
+Disclaimer
+
+This blog includes discussion of unreleased services or features. Any unreleased services or features referenced here are still in development and subject to change. Customers should make their purchase decisions based upon features that are currently available.
+
+Additional Resources
+
+Read The Complete Guide to Next-Gen Identity Security.
+
+Get a complimentary Modern Identity Risk Review.
+
+Learn more about Falcon Next-Gen Identity Security."
 4aba0a01afaf,4aba0a01afaf,2026-12-04 00:00 UTC,Product & Roadmap,CrowdStrike,CrowdStrike Blog,Threat and Exposure Management; Vulnerability Management; Network Security,Article,Falcon Exposure Management Introduces Compensating Control Awareness,https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/,"Existing security controls are a critical piece of context when planning and prioritizing response, along with vulnerability severity, exploit intelligence, asset criticality,...","When a critical vulnerability is disclosed, the security team has hours to decide whether to initiate emergency patching or wait for the next maintenance window. But what if the vulnerable system is already protected by a security control that blocks exploitation? This wouldn’t decrease the severity of the vulnerability, but it may influence the urgency of response.
 
 Traditional vulnerability management solutions analyze risk in a vacuum. They evaluate asset criticality to determine the potential impact of a vulnerability should an exploit occur. However, they lack an understanding of security controls already in place, or whether or not those controls are properly configured.
@@ -446,61 +600,7 @@ Learn more about Falcon Seraphic Enterprise Browser.
 Discover how Falcon Seraphic Enterprise Browser stops web attacks.
 
 Get more details in the CrowdStrike Falcon Seraphic Enterprise Browser data sheet."
-74cf46e6c84b,74cf46e6c84b,2026-11-30 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,AI Security; Cloud Risk Management; Container Security; Server & Workload Protection,Article,"At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/,"By only prioritizing actively exploited vulnerabilities, the new experience cuts raw vulnerability findings by up to 99","Secure AI Agents Running in Your Cloud
-
-Teams are moving AI agents from laptops to production on AWS, either on managed services like Amazon Bedrock AgentCore or as custom applications on EC2 and EKS. Each agent brings new identities, permissions, and tools that attackers can abuse. The detections and live sensor evidence that protect cloud workloads now extend to the agents running on them.
-
-See What Custom Agents Do at Runtime on Amazon EC2 and Amazon EKS
-
-Not every agent runs on a managed service. Many are built with open-source frameworks and deployed directly on EC2 instances or EKS clusters. There, control-plane logs show the infrastructure but not the agent. Support for custom SDK-based agents on Amazon EC2 and Amazon EKS, available by the end of January 2027, closes this gap with live evidence from the Falcon sensor, starting with LangGraph and LangChain.
-
-Falcon Cloud Security customers can add CrowdStrike Falcon® Guardian to see which agents are running, where they run, what they do at runtime, and the Kubernetes and container context of the workloads behind them. The same sensor that already protects those workloads now shows security teams the agents running on them, with no code changes to the agents.
-
-Securing AI Workloads in the Cloud with Falcon Cloud Security and Falcon Guardian
-
-Detect Attacks on Amazon Bedrock AgentCore Agents
-
-Cloud detections for Amazon Bedrock AgentCore, available by the end of January 2027 for every Falcon Cloud Security customer, catch the actions attackers take to target AI agents using the AWS CloudTrail activity that Falcon Cloud Security already collects.
-
-The detections cover three ways attackers go after agents. They switch off guardrails by setting policy enforcement to log-only or downgrading gateway authentication. They quietly reconfigure agents by rewriting system prompts or moving runtimes to admin-level roles. And they bring in untrusted code or tools: images from public registries, code or skills loaded from unknown S3 buckets, and gateway targets pointing to MCP servers flagged by CrowdStrike threat intelligence. Many detections are enriched with Falcon Cloud Security's asset inventory, so analysts see which assets the change puts at risk.
-
-A New Falcon Cloud Security Experience for Every Role
-
-In mid-December, CrowdStrike will release a rebuilt Falcon Cloud Security experience, shaped by dozens of customer design partners around the tasks cloud teams do every day. Inventory, vulnerabilities, and compliance come together in unified views so teams can understand their exposure in seconds. By only prioritizing actively exploited vulnerabilities, the new experience cuts raw vulnerability findings by up to 99.95%1, so teams start from the small set that needs action instead of an endless backlog.
-
-From cloud security engineers and SOC analysts to DevSecOps, GRC, and CISOs, every team gets tailored experiences for their job. These include:
-
-Cloud Labs: Lets teams ask about their cloud in plain language, from “What changed in the last 30 days?” to “How should I brief my board?”, and turn the answers into custom reports and dashboards.
-
-Command Center: Gives security teams one place to take action across their entire cloud estate.
-
-Issues: Puts risks, vulnerabilities, and remediation side by side for cloud security engineers.
-
-Top Opportunities: Applies CrowdStrike’s security expertise to tell teams what to address next, surfacing the actions with the biggest risk reduction across issues, vulnerabilities, coverage, and detections.
-
-Explore the new Falcon Cloud Security experience here.
-
-Secure the Cloud AI Runs on From Build to Runtime
-
-Securing AI requires protecting AI agents and the cloud they depend on. Falcon Cloud Security brings proactive security and runtime defense together to help teams fix exploitable risk at the source, expose attacks as they unfold, and understand what AI agents are doing in production. Because every risk, detection, and agent insight comes from the same Falcon sensor and platform, grounded in intelligence on 290+ adversaries, teams get one connected view instead of separate tools to stitch together. The result: organizations can advance AI adoption while maintaining visibility and control over the cloud powering AI.
-
-Start your free 15-day trial of Falcon Cloud Security.
-
-Disclaimer
-
-This blog includes discussion of unreleased services or features. Any unreleased services or features referenced here are still in development and subject to change. Customers should make their purchase decisions based upon features that are currently available.
-
-Additional Resources
-
-Read the Fal.Con Europe 2026 Falcon Cloud Security announcement.
-
-Watch the Falcon Cloud Security product demo.
-
-Start an unlimited 15-day free trial of Falcon Cloud Security.
-
-1 Based on design partner environments; reflects prioritizing only vulnerabilities that are actively exploited"
 bffc61b6d930,bffc61b6d930,2026-11-26 05:15 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,Can CrowdStrike integrate Zscaler into a truly unified platform?,https://news.google.com/rss/articles/CBMirwFBVV95cUxPZldRenJ3QmFoV2lYX3RSQ0JFbzhMSzZQd1BiU1BpaDFrOHFqSV9BTmRFTDVNVWtJRmRPZkU2RGJEU0w3VXVNNDIzMUQydXpwZmRkcmlRaTMwelFxWUdPSE9VSTVnVmFVWFlXeUV1MElqbjRmSHpxT2RtX0NQVHJ3LUpWOXJrTGpxZ21uTFhNNjNIWV9VaDUzX0dnLUI1WmRaOVF5MklfTDkxTjRZZU9R?oc=5,,
-69e0ce31e618,69e0ce31e618,2026-11-24 13:22 UTC,General Security News,CrowdStrike,The Register Security,Network Security,Article,"CrowdStrike splashes $44B on Zscaler, customers brace for the bill",https://www.theregister.com/security/2026/11/24/crowdstrike-splashes-44b-on-zscaler-customers-brace-for-the-bill/5311877,"The all-stock deal, announced on Monday, will see Zscaler shareholders receive 1","CrowdStrike has agreed to buy Zscaler for $43.9 billion in what would be the biggest cybersecurity acquisition on record, and customers are already bracing for pricier renewals. The all-stock deal, announced on Monday, will see Zscaler shareholders receive 1.135 CrowdStrike shares for every share they own, representing a 34 percent premium on Friday's closing price. The transaction dwarfs even Google's $32 billion acquisition of cloud security upstart Wiz. Buying Zscaler gives CrowdStrike a sizeable foothold in the network security market, where it will be going up against the likes of Palo Alto Networks and Fortinet. The plan is to combine Falcon's endpoint protection capabilities with Zscaler's zero-trust network security technology, giving customers a single platform for securing devices and the connections between them. Naturally, there's an AI angle to the biggest cyber deal in history. CrowdStrike reckons owning both technologies will allow it to keep tabs on what AI agents are doing on corporate devices, where they're connecting, and what data they're getting their hands on. CrowdStrike CEO George Kurtz described the proposed combination as ""cybersecurity’s operating system."" The acquisition also gives CrowdStrike's salespeople plenty to get excited about. Around 8,000 Zscaler customers don't currently buy CrowdStrike's wares, and the companies already have more than 2,000 customers in common. CrowdStrike reckons it can boost its annualized revenue by around $1 billion within 30 months of closing the deal by selling more products to the two companies' existing customers. Some of those customers, however, don't sound particularly keen on being cross-sold to. Over on Reddit's r/sysadmin subreddit, news of the purchase was met with a familiar set of concerns from IT professionals who've lived through big-ticket enterprise software acquisitions before. ""As a zscaler customer, this does worry me. Cost increase, forced move to Falcon, integration issues, etc,"" wrote one sysadmin. Another, whose organization already uses both vendors' products, added: ""I think they're both great products but I imagine they'll jack up the price for our next renewal. Fun."" CrowdStrike intends to make Zscaler's products available through its Falcon Flex licensing scheme, which allows customers to commit to a certain level of spending and pick and choose the products they deploy. Monday's acquisition announcement didn't spell out what the deal would mean for customers who want to continue using Zscaler alongside a rival endpoint security product. Others raised concerns about the fate of Red Canary, the managed detection and response specialist snapped up by Zscaler in August 2025. CrowdStrike already operates a competing service in Falcon Complete. There may also be some nervous employees at both companies. CrowdStrike is targeting $500 million in annual cost savings within two years of completing the acquisition, identifying datacenter infrastructure, supplier spending, and wider operations as areas where it can trim the fat. Neither company disclosed whether that would involve job cuts. Then there's the matter of putting more of the world's corporate security infrastructure in the hands of CrowdStrike, whose botched July 2024 software update took down an estimated 8.5 million Windows machines, grounding flights and disrupting hospitals, banks, and businesses worldwide. The incident gave IT departments a rather painful lesson in the risks of relying heavily on a single technology supplier. The deal is expected to close in the second half of CrowdStrike's fiscal 2028, assuming regulators and Zscaler shareholders give it the green light. Zscaler founder and CEO Jay Chaudhry will remain in charge of the business and take a seat on CrowdStrike's board. CrowdStrike reckons the combined business will have more than $10 billion in annual recurring revenue when the deal closes. Judging by the reaction from some customers, they'll be keeping a particularly close eye on how much of that revenue comes from them. ®"
 be138960c1d2,be138960c1d2,2026-11-23 21:21 UTC,General Security News,CrowdStrike,Dark Reading,AI Security,Article,CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal,https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal,,
 888c49c85b76,01a166578d5b,2026-11-23 15:15 UTC,General Security News,CrowdStrike,Infosecurity Magazine,AI Security; Network Security; Zero Trust Secure Access,Article,CrowdStrike to Acquire Zscaler in Record $44 Billion Deal,https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/,"The news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike’s Project QuiltWorks, an industry-...","Cybersecurity giant CrowdStrike has announced its intention to acquire cloud-based security firm Zscaler for approximately $43.9bn. If concluded, the transaction will represent the biggest ever acquisition in the cybersecurity market.
 
@@ -531,6 +631,7 @@ Additionally, the data from CrowdStrike’s Falcon and Zscaler’s Zero Trust Ex
 The news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike’s Project QuiltWorks, an industry-wide initiative which aims to improve information sharing and coordinated defense against AI-powered cyber threats.
 
 In 2026, CrowdStrike has expanded its portfolio through several acquisitions, including identity management startup SGNL, acquired early in the year for approximately $740m, and AI security specialist Pangea, which it acquired on September 16 for a reported $260m."
+5ff2b294cd84,5ff2b294cd84,2026-11-23 08:00 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,CrowdStrike-Zscaler Deal Is A ‘Defining Moment’ For Cybersecurity Market: Partners,https://news.google.com/rss/articles/CBMiugFBVV95cUxNUV90Y2hZMFVyMG9nLXcxSWRWY0xtMV9tTlFzd2NNSl9EQnk0TTgtQ3BvOG5zUDNTQ1NsNWgyUmdsRnRBUFI1VjlMMG9HZUVudHFNMmU1SFJ1SFN6R2xLQ2JTZW1rQmd5UHhkay1aREhENGdObXUxMGVOTFc5UEc1SEdodlZpdUJ5M2Rsc1FXTXJDUGtyT1F2anR3WHhmeDJGb0NYb29ad0hJQUNhUjdQTkpvVTF0WklwVEE?oc=5,,
 5f5aed5d30aa,401f11109efe,2026-11-14 01:39 UTC,General Security News,CrowdStrike,Google News: Kudelski Security,N/A,Article,iiTD Joins CrowdStrike’s Project QuiltWorks,https://news.google.com/rss/articles/CBMifEFVX3lxTE9vT1ZjY1Q2U09XTmU5bUFVaHdwcE9sdWRIWG5lRmZIZjZfOHZqVGw5N1I0SlF4ckRJVnJrdk5EN1B4MHJZNlRGcmk4Q19RYzFma2JLbnd5MDA0eEtWd25SUXpLQVZoZUducWZqUU1CQUlHVUdJdTFVM080TzQ?oc=5,,
 d6e3fcfecb5e,401f11109efe,2026-11-12 08:00 UTC,General Security News,CrowdStrike,Google News: Kudelski Security,N/A,Article,Kudelski Security joins CrowdStrike’s Project QuiltWorks initiative,https://news.google.com/rss/articles/CBMirAFBVV95cUxQb0kwTTVsOFJuSE5sOERnNVVaZmFoWlpDczdDT1J4NnFiNl9XY2FRdzVWVTJhcVQtNWI5OG9iVEcwUjBJbTlXenpKMi1SVy1OQlRKMi14YUJWWTBoc1hqMjFZbWJKS0FGRV9CdmcxVlVlanJFbEFUQTkzY3RHdzJOVHNjUWVuNjdJYVlnVkp4YVV0cW9RaktZRlNOaUNnUnZWUnpKUFIwRUNCSGdy?oc=5,,
 d601c24fe223,d601c24fe223,2026-11-11 15:00 UTC,"Attacks, Breaches & Threat Intel",CrowdStrike,Palo Alto Unit 42,Identity Security Posture Management; Endpoint Security; Threat Intelligence,Article,The XG Files: Falcon C2 Flying Under The (Browser) Radar,https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/,They described it as a versatile tool for exploiting living-off-the-land (LotL) binaries (LOLBins),"Executive Summary

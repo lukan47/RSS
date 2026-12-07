@@ -1,4 +1,69 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+6ddbd05bab58,6ddbd05bab58,2026-12-07 13:00 UTC,General Security News,Delinea,Delinea Blog,Identity Security Posture Management,Article,Faster Access Decisions with your Security Team Still in Control,https://delinea.com/blog/iris-approver-faster-access-decisions,Approver powered by Delinea Iris AI is now generally available on the Delinea Platform and it puts those answers in front of your approver,"What you will learn
+
+How Iris Approver checks requester risk, MFA use, justification, duration and tickets, how Recommend and Decide modes differ and how to roll it out one Secret Server workflow at a time, with every decision on record.
+
+To judge an access request, an approver needs three answers: how risky the requester is, whether they logged in securely and whether the ticket is real. Your risk scores, login history and ticketing system already have those answers. Your approver doesn't see them.
+
+Approver powered by Delinea Iris AI is now generally available on the Delinea Platform and it puts those answers in front of your approver. It evaluates each Secret Server access request against the authorization checks you choose, then recommends a decision to your approver or makes the call itself, with its reasoning on record.
+
+Approvers lack time, not data
+
+Over the past year, Privileged Access Management (PAM) and security teams told us about how they approve access to sensitive secrets. The answers were consistent. The process exists. The policy is written down. And the person approving almost never has the context in front of them to know whether a specific request is safe right now.
+
+Secret Server approval workflows exist for a good reason. Some access is too sensitive to hand out without a second look. But a second look assumes someone has the time and the information to actually look, and many teams lack both.
+
+One of two things happens. Requests pile up, and urgent access gets delayed, which pushes people toward workarounds. Or approvals go through with little review, because saying yes is faster than investigating, and the requester probably has a good reason. Both outcomes defeat the purpose of having a workflow.
+
+What stood out is that teams weren’t missing the data. They were missing the time to pull it together for each request.
+
+Iris Approver runs the checks approvers skip
+
+Iris Approver is a capability of the Delinea Platform that uses AI to evaluate privileged access requests. When a user requests a secret in Secret Server, Iris Approver evaluates the request in real time against the approver profile assigned to the request’s workflow. Iris Approver runs the checks a careful approver would make with enough time:
+
+Requester risk. Iris Approver pulls the requester’s current risk level from Delinea Platform Analytics. It denies requests from users rated Critical and applies stricter scrutiny to users rated High.
+
+MFA use. Iris Approver checks whether the user used multi-factor authentication (MFA) on recent logins based on the user and secret details on the Delinea Platform and your audit logs.
+
+Justification. Iris Approver checks whether the justification is specific and appropriate for the secret, or just “give me access”?
+
+Duration. Iris Approver checks whether the requested duration is reasonable. Requests for 72 hours or more receive extra scrutiny.
+
+Ticket match. With an IT service management (ITSM) connector, Iris Approver confirms that the ticket in ServiceNow, Jira Service Management or Zendesk is valid, open and matches the justification.
+
+Administrators choose which checks each profile runs, and they can add their own rules in plain language, the way they’d explain them to a new hire: Deny any request for more than 12 hours of access to a production secret or deny a request when the requester also created the ticket. A preview checklist shows how Iris Approver will apply each rule before the profile is saved. Sensitive workflows, such as production systems, can carry a stricter profile than low-risk secrets.
+
+Iris Approver recommends or decides; you choose
+
+Each approver profile runs in one of two modes that you select.
+
+In Recommend mode, Iris Approver gives the approver a suggested decision along with the evidence and reasoning behind it. A person still makes the call, with the context in front of them.
+
+In Decide mode, Iris Approver approves or denies requests on its own, using the checks you set. Routine requests get a decision as soon as they arrive, and your approvers spend their time on the requests that need a human.
+
+Either way, the decision is logged with its evidence and reasoning. When your auditor asks why a request was approved at 2 a.m. on a Sunday, the answer is already written.
+
+Here's how it fits together. A user requests a secret in Secret Server with a justification, plus a ticket if your workflow requires one. Secret Server sends the request to Iris Approver, which checks it against the approver profile assigned to that workflow. In Recommend mode, your approver makes the final call. In Decide mode, Iris Approver does.
+
+How Iris Approver keeps your team in control
+
+“AI” gets attached to a lot of things right now, so the details matter.
+
+Iris Approver shows the reasoning behind each decision, and your team can inspect each one. Iris Approver is designed to augment your team's judgment, and you decide how much authority Iris Approver holds. You can review each decision, flag results that look wrong and adjust the checks as you go.
+
+Iris Approver runs natively in the Delinea Platform, using risk and login signals the platform already collects.
+
+Getting started
+
+Iris Approver is available now for Delinea Platform customers using Secret Server access request workflows.
+
+I suggest starting small. Pick one access request workflow with low-risk secrets, turn on Recommend mode and review the recommendations for a few weeks. When the recommendations consistently match your approvers, move the profile to Decide mode, then expand to the next workflow.
+
+See how Iris Approver works on the Delinea Platform.
+
+Delinea Platform Powered by Delinea Iris AI
+
+Reduce risk across human and machine identities with intelligent, centralized authorization."
 071aec94a9e5,071aec94a9e5,2026-12-01 13:00 UTC,General Security News,Delinea,Delinea Blog,Identity Security Posture Management; AI Security; Server & Workload Protection; Cloud Risk Management,Article,Cloud IAM vs. Runtime Authorization: Secure the Data Plane,https://delinea.com/blog/iam-gets-you-to-the-door,"The attacker escaped build isolation and picked up a build credential meant only to push images, which an internal service trusted for far more","What you will learn
 
 Why cloud IAM stops at the control plane, how the Railway breach played out through valid credentials, and how to scope AI agent access with credential injection, per-action policy, just-in-time access, and a revocation drill.
@@ -565,64 +630,3 @@ Explore the findings in Delinea’s 2026 Identity Security Report, Fall Edition:
 WHITEPAPER The AI Enforcement Gap
 
 See where the gaps are and how to extend control from the point of access to the moment of action."
-88e1e9299a6f,a3d815e35bcf,2026-11-11 15:53 UTC,General Security News,Delinea,Delinea Blog,Vulnerability Management,Article,"Node2Shell and eMudhra: 2 Unrelated Problems, 1 Node.js release",https://delinea.com/blog/node2shell-and-emudhra-2-unrelated-problems-1-node.js-release,"js released a security update addressing CVE-2026-111497, a remote code execution vulnerability in its bundled Brotli decoder","What you will learn
-
-Find out how Node2Shell and the eMudhra CA compromise differ, why Node.js 24.22.1 addresses both, why patching a host doesn’t fix old containers, and what each risk means for machine identities.
-
-On October 21, 2026, Node.js released a security update addressing CVE-2026-111497, a remote code execution vulnerability in its bundled Brotli decoder. The same release updated its root certificates and added checks for blocked public keys following the compromise of eight eMudhra intermediate certificate authorities.
-
-The incidents are unrelated. Node2Shell involves memory corruption, while eMudhra involves CA private keys recoverable from public certificates. But both sit within components that applications trust without controlling: a decoder that handles external data, and a certificate authority that vouches for who is on the other end. One is about what happens when untrusted data reaches a vulnerable component. The other is about whether that data came from the service the application meant to contact.
-
-Node2Shell: from compressed data to code execution
-
-Node2Shell, as Imperva named the vulnerability, affects the Brotli decoder used by Node.js to decompress HTTP traffic. When the decoder encounters an invalid block transition, it continues processing instead of rejecting the data, writing beyond the allocated buffer.
-
-Imperva demonstrated remote code execution on the official Node.js 24.22.0 Linux arm64 image using malicious Brotli data in HTTP request bodies and responses processed by fetch(). The researchers needed several attempts to achieve code execution.
-
-Not every Node.js application is exposed. A basic HTTP server doesn’t automatically decompress Brotli requests, but Express applications with compatible body parsers can. The built-in fetch() API also decompresses Brotli responses, creating another entry point.
-
-Node.js fixed the vulnerability in versions 22.23.4, 24.22.1 and 26.12.1.
-
-Exploitation has already moved beyond laboratory demonstrations
-
-On October 27, CISA added CVE-2026-111497 to its Known Exploited Vulnerabilities catalog. Researchers have observed exploitation attempts against vulnerable Node.js installations, although the publicly analyzed attempts have not established successful compromise.
-
-The bigger issue is that Brotli isn’t specific to Node.js. The underlying bug is in Google’s Brotli library, which is used by other applications and runtimes, so other software bundling affected versions needs to be checked separately. Whether a particular application is exposed depends on how the library is integrated and whether untrusted data reaches the vulnerable decoder.
-
-eMudhra: When a trusted CA key isn’t secret
-
-Four days earlier, on October 17, a researcher reported that eight eMudhra intermediate CAs had private keys recoverable from their public certificates. Although the keys used P-384, their private values were smaller than 256, making recovery a matter of checking at most 256 possibilities. That wasn’t an elliptic-curve weakness.
-
-According to eMudhra’s preliminary explanation, a mistake during an April 2025 key-generation ceremony led to a weaker set of keys being used. The keys remained recoverable for roughly 18 months. There is no confirmed exploitation, but they could have been used to issue forged certificates. Six intermediates were for TLS and two for code signing, and eMudhra says none issued end-entity certificates.
-
-Chrome blocked the affected TLS keys on October 17, followed by Firefox. Google found no TLS certificates from the affected intermediates in Certificate Transparency logs before the block. That protected browsers, but many applications don’t receive browser blocklists.
-
-Sectigo had also cross-signed all eight intermediates, creating alternative certificate chains involving the same compromised keys. It revoked those certificates on October 19, but clients without updated trust or revocation information could still accept an affected chain.
-
-Google removed the emSign ECC Root CA - G3 from the Chrome Root Store, with distribution scheduled for October 27. This also affects legitimate certificates under that root. On October 22, eMudhra announced that it was leaving the global TLS certificate business, so organizations using its publicly trusted TLS certificates need a replacement plan.
-
-Apple's response shows why updating trust isn't always straightforward. Apple began blocking the compromised TLS intermediates on October 19 and the affected root on October 23. Safari, Mail, and applications using Apple's security frameworks receive these protections automatically. But some macOS command-line tools, including curl and git, can still accept the affected certificates because they use a separate certificate bundle. Apple says a future software update will address this gap.
-
-One release, both fixes
-
-That brings us back to Node.js. Version 24.22.1 included the Brotli fix, TLS hostname-verification fixes, updated NSS root certificates removing trust in the emSign ECC Root CA - G3, and checks for blocked public keys.
-
-Shipping a fix is only half the job. Trigger.dev updated its Node.js runtimes and removed trust in the compromised eMudhra CAs in v4.7.7, but existing deployments still need to be redeployed. The same applies to containers: patching the host doesn’t update an old Node.js binary or CA bundle inside an image.
-
-What this means for machine identities
-
-The two problems threaten credentials in different ways. Successful Node2Shell exploitation grants an attacker code execution inside the application process, putting credentials accessible to that process at risk.
-
-With eMudhra, an attacker who can redirect a connection and present a forged certificate accepted by the client could impersonate a trusted service. This could expose authentication tokens sent to that service. But the same trusted connection could also be used to deliver malicious content to the application.
-
-For example, the attacker could return a Brotli-compressed response to a vulnerable Node.js application. If the application processes it through the affected decoder, the certificate compromise could provide a delivery path for Node2Shell.
-
-There's no public evidence that the eMudhra keys were exploited or that this combined attack has occurred.
-
-What's next?
-
-In the next blog of this series, we will look at whether the two vulnerabilities can be combined into a working attack chain. Can a forged certificate be used to deliver a malicious Brotli response to a vulnerable Node.js application? What conditions would make that possible, and where would the attack fail?
-
-We'll also investigate the broader impact of the Brotli vulnerability. Node.js is one affected implementation, but the underlying library is used elsewhere. The question is which other applications expose the vulnerable decoder to untrusted data, and whether the impact goes beyond what Imperva demonstrated.
-
-Our next blog will focus on what happens after a successful compromise, particularly the risks to application credentials, service accounts, and other machine identities."

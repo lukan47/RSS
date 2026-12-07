@@ -1,43 +1,253 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-d34ddcd7673d,d34ddcd7673d,2026-12-04 12:41 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Help Net Security,Identity Security Posture Management; Threat Intelligence,Article,Hackers plant rogue devices in Microsoft Entra ID across 305 organizations,https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/,"A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress","A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress.
+28021a4c2dae,28021a4c2dae,2026-12-07 12:03 UTC,General Security News,Microsoft Security,Schneier on Security,AI Security; Data Security Posture Management,Article,Privacy Violations in LLMs,https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html,"Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a...","Turns out LLMs regularly violate privacy:
 
-The devices, registered in November, were tied to 326 user identities, and each carried a name made of the “MH-” prefix followed by 16 uppercase hexadecimal characters.
+We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.
 
-Source: Huntress
+Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:
 
-Device code phishing abuses a Microsoft sign-in method meant for devices that can’t easily handle a password prompt, such as smart TVs and printers. The victim enters a code on a legitimate Microsoft page and signs in, and the attacker who generated that code receives tokens that give access to the victim’s account.
+Evidence of provider compromises. We observed activity indicating that data from at least three AI providers was exposed. Our seeded test prompts were used in attempts to access our controlled test systems and canary AWS accounts.
 
-One code, a device and a token that outlives the password
+Unauthorized access to customer prompts by inference marketplace providers. Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a vulnerability or bypassing platform controls.
 
-Huntress describes a lure posing as a non-disclosure agreement (NDA) protected by Adobe. Once the victim approves the code, the attacker receives access and refresh tokens linked to the Microsoft Authentication Broker app. An automated Python script then redeems those tokens from a different IP address and registers a new device in the organization’s Entra ID, Microsoft’s cloud identity service.
+Failures in privacy and data-handling practices. We observed multiple cases in which providers appeared not to honor customer privacy settings or published policies. Examples included prompts submitted to U.S.-based providers being transmitted to Chinese AI organizations, unique URLs being accessed months after a single inference request, and one seeded link ultimately appearing in an internal company chat in China.
 
-That registration hands the attacker a Primary Refresh Token (PRT), a credential used for single sign-on to Microsoft services. When obtained through phishing, the token keeps working after the victim’s password is changed, and it can satisfy Conditional Access policies that only let registered devices in. The attacker used it to get into Office, OneDrive, SharePoint and Exchange.
+Details at the link.
 
-“A password reset alone doesn’t remove the access; the device has to be deleted,” the researchers wrote.
+News article."
+59d95574ed6c,59d95574ed6c,2026-12-07 10:45 UTC,"Policy, Legal & Compliance",Microsoft Security,Infosecurity Magazine,Compliance Management; Data Security Posture Management,Article,Reddit Withdraws Appeal Over £14.5m Data Privacy Fine,https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/,"Second, the ICO found that Reddit failed to carry out a data protection impact assessment (DPIA) to assess and then mitigate risks to children on the platform before January 2025","Online community platform Reddit has withdrawn its appeal against a £14.5m ($18.9m) regulatory fine for failing to use children's personal information (PII) lawfully.
 
-The sign-ins were routed through residential proxy networks, mostly from US and UK broadband connections, and no single IP address was used against more than two victims.
+The UK Information Commissioner’s Office (ICO) issued the penalty in February 2026 after finding serious problems with the way Reddit manages children’s PII.
 
-A toolkit default gives it away
+Specifically, the platform failed to put “robust” age verification measures in place, which meant it did not have a lawful basis for processing the personal information of children under the age of 13. Reddit’s terms of service state that children under 13 should be prevented from using the site.
 
-Every rogue device reported Windows build 10.0.19041.928, the default build hardcoded in ROADtools, an open-source toolkit for Microsoft Entra ID. Its developer built it for both offensive and defensive security work, and one of its components can request tokens and register devices.
+Second, the ICO found that Reddit failed to carry out a data protection impact assessment (DPIA) to assess and then mitigate risks to children on the platform before January 2025.
 
-“The threat actor appears to be leveraging the ROADtools public toolkit to register devices,” the company said.
+Read more on Reddit: TikTok's and Reddit's Security Shortcomings Could Lead to Disinformation, Study Shows
 
-That build belongs to a Windows 10 release Microsoft stopped supporting in 2021, and the devices carried no hardware identifiers, two details Huntress recommends admins look for in their audit logs.
+Reddit appealed the fine in April 2026, with a tribunal date set for March 2027. Its withdrawal now brings to an end all legal proceedings and should hasten payment of the financial penalty.
 
-Forty-six of the MH- names turned up in more than one organization, and one of them appeared in 24 organizations over 10 days. Huntress says it doesn’t know how the names are generated or why some get reused.
+ICO general counsel, Binnie Goh, said the message to digital platforms was a simple one: “You cannot leave the door wide open to children and then claim they weren't supposed to come in.”
 
-The attacker also ran scripted sign-ins from datacenter IP addresses, switching to a new one every few days. Five such addresses targeted 361 accounts at 337 organizations, logging 1,186 failed sign-ins and 197 successful ones, and the most recent of them was still in use when the report went out.
+She added, “Reddit failed to have effective safeguards for its young users, falling seriously short of what the law requires around children’s personal information.”
 
-“Microsoft Defender XDR only sees what a tenant licenses and connects. Of all the organizations with an MH- device, only 36 had Defender connected to Huntress. Those 36 organizations held 47 of the victims, and Defender raised an incident on 25 of them,” the Huntress team noted.
+Children’s Code Begins to Bear Fruit
 
-Huntress grouped the activity into three related operations that use different device naming patterns and tools, one of them resembling GraphSpy, an open-source tool for testing Microsoft 365 accounts that can capture tokens from device code sign-ins.
+The Reddit fine is part of a growing list of enforcement action resulting from online firms flouting the ICO’s Children’s code.
 
-The company hasn’t tied any of them to a known threat actor. Microsoft documented a similar attack chain, linked to a group it tracks as Storm-2372, in February 2025.
+Also in February 2026, the regulator fined MediaLab.AI, the owner of Imgur, £247,590 ($321,790), after it found that the firm had failed to carry out age checks, used children’s PII unlawfully, and had not properly assessed the risks to young users.
 
-Advice for admins
+The ICO claimed that changes it forced several high-profile platform developers to make have helped to protect nearly five million child users.
 
-Organizations that find a rogue device should delete it in Entra ID, revoke the user’s sessions and reset the account’s credentials, Huntress advises. To prevent this, the company recommends limiting who can register or join devices and how many each user can add, and requiring MFA for device registration. Organizations with Entra ID P1 licensing or higher can block device code authentication through Conditional Access policies."
+“Protecting children’s personal information online is not optional, and neither is complying with the law,” Goh continued. “This fine sends a clear message: platforms must properly assess the risks to young users and have effective age checks in place where needed. Where they fail to protect children, we will investigate and take robust action.”
+
+Created after an extensive industry consultation process, the Children’s code features 40 measures that website and app providers must implement in order to prevent children seeing harmful content, better support those who have, and provide kids with greater control over their online experience.
+
+The regulator is currently looking at mobile gaming sector and has signalled its intent to go after smaller platforms as well as the industry’s biggest names."
+a89c987fefc2,a89c987fefc2,2026-12-07 00:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Datadog Security Labs,Identity Security Posture Management; Code Security; Vulnerability Management,Article,Age of Entitlement: Securing Entra's access packages,https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/,"Further details on reviewing roles and permissions controlling ID Governance are available in our first post on this topic, as well as Microsoft's guide to entitlement...","Key points
+
+Our previous two posts looked at how Entra's ID Governance entitlement management works, and how its access package configurations can be targeted by attackers to escalate privileges.
+
+This post concludes our series by outlining the steps a team can take in their Entra tenant to reduce the likelihood of privilege escalation through access packages.
+
+Security teams should limit ID Governance role assignments that could allow access package tampering.
+
+They should also review catalog configurations and access package policies to confirm the correct group of users is set for policies, and that no policy relies on a weak dynamic group.
+
+Access package role assignments can be monitored similarly to standard role assignments. However, teams may want to introduce additional monitoring for ID Governance tampering.
+
+Datadog Cloud SIEM customers can find information about product detections that apply to role assignments and ID Governance in How Datadog can help.
+
+Introduction
+
+We now understand how Entra's ID Governance entitlement management bundles multiple types of access to support the user life cycle, and how its configurations can be targeted by attackers to escalate to privileged roles like Exchange Administrator and Global Administrator.
+
+This post will conclude our series on Entra access packages by looking at defensive measures you can take to improve your entitlement management configurations, detect suspicious access package activity, and respond to any potential compromises you may uncover in entitlement management.
+
+In the Protect section, we provide guidance on how organizations can improve their ID Governance role assignments and configurations to reduce the possibility of privilege escalation. The Detect section explains how entitlement management's role assignments are logged and provides an overview of events specific to access packages and lifecycle workflows. Datadog Cloud SIEM customers can review detections related to these activities in How Datadog can help. Finally, the Respond section includes details on how to remove malicious access packages and ID Governance role assignments.
+
+Protect
+
+This section covers how security teams can review the configuration of role assignments, connected organizations, and access packages and their policies to limit privilege escalation. These actions will help ensure your entitlement management configuration cannot be used to easily escalate privileges in the event of a compromise.
+
+Limit ID Governance permissions
+
+ID Governance allows role assignments outside of Entra's standard roles. These roles can control catalogs, access packages, and connected organizations. All of these can affect role assignment through entitlement management.
+
+Security teams should limit who holds ID Governance roles, especially those that can assign privileged resources (roles, groups, and data access) through existing catalogs.
+
+ID Governance roles to review include:
+
+Catalog Owner: Can add new access packages using previously added catalog resources and modify access package policies and assignments
+
+Access Package Manager: Can add new access packages using previously added catalog resources and modify access package policies and assignments
+
+Access Package Assignment Manager: Can modify access package assignments
+
+Connected Organization Administrator: Can add an external tenant as a connected organization
+
+Assignments of the privileged Entra ID Identity Governance Administrator role, custom roles with the microsoft.directory/entitlementManagement/allProperties/allTasks permission, and the application EntitlementManagement.ReadWrite.All permission should also be limited.
+
+Further details on reviewing roles and permissions controlling ID Governance are available in our first post on this topic, as well as Microsoft's guide to entitlement management roles.
+
+Separate catalogs by purpose
+
+It's a good idea to use multiple catalogs to organize access packages instead of adding all company resources to one catalog. A tenant can have up to 7,500 catalogs.
+
+Using multiple catalogs limits the blast radius of a potential catalog-level role assignment compromise. Once a resource is added into a catalog, users with the entitlement management Catalog Owner and Access Package Manager roles can create new access packages granting access to this resource. This can allow low-privileged users or attackers to add themselves to privileged resource roles.
+
+Security teams should review their ID Governance catalogs and ensure that catalogs with privileged resources are separated from those with low-privilege resources. Only privileged users should have access to privileged catalogs.
+
+Configure strong policies
+
+Teams should confirm that access package policies are not overly permissive and do not automatically grant privileged access without approval. All roles granted through access packages should be regularly reviewed.
+
+To achieve this, policies for access packages granting privileged access should require the following settings:
+
+Require approval prior to access package delivery.
+
+Require regular lifecycle review by a manager or administrator.
+
+Limit users who can request a package, or require a more privileged user such as a manager or administrator to request access on a user's behalf.
+
+Do not include connected organizations in privileged access packages.
+
+Never use the ""All users (All connected organizations + any new external users)"" policy setting, as this can allow external users to add themselves as guest users in the tenant with preassigned permissions via access packages.
+
+Do not use dynamic groups
+
+Security teams should remove any dynamic groups from access package policies.
+
+If a dynamic group must be used, the filter of this group should not rely on user-configurable attributes or basic user properties such as user.department. Weak dynamic group filters can allow unintended users to gain eligibility in an access package.
+
+Review connected organizations
+
+When included in an access package policy, connected organizations allow external tenant users to sign up as guest users in your tenant with preconfigured access. Teams should review connected organizations to ensure that only trusted tenants are included.
+
+These tenants are not federated but still represent a level of trust with an external tenant when included in access package policies.
+
+Detect
+
+When it comes to monitoring access package misuse, there's good news: Any existing detections a security team has created for suspicious role assignments will also capture role assignments made through access packages.
+
+Security teams may also wish to monitor suspicious access package activity in case an attacker attempts to configure entitlement management for persistence and later exploitation.
+
+Review existing role assignment detections
+
+Activities such as assignment to groups or Entra roles are captured in standard Entra logs. This is due to ID Governance using standard Entra tools and APIs to assign access, and it means that existing detections for suspicious access assignment will already detect activity related to entitlement management.
+
+As an example, the following logs were generated by access package assignment of an Entra role to a user:
+
+Entitlement management activities are generated for access package assignment, followed by privileged identity management (PIM) and core directory role assignment events.
+
+Security teams may still wish to review their detections for suspicious role or group assignments to ensure that these activities are monitored.
+
+Monitor unusual access package activity
+
+As seen in our previous post, attackers can target entitlement management prior to active privilege escalation to configure access packages, policies, and catalogs for later persistence. Teams may want to introduce new detections to monitor this activity.
+
+Suspicious activity against access packages can include the following events:
+
+Service: Entitlement Management Category: EntitlementManagement Activities:
+
+Administrator directly assigns user to access package
+
+Auto approve access package assignment request
+
+Fulfill access package resource assignment
+
+Create access package assignment policy
+
+Create connected organization
+
+Create custom extension
+
+Update access package assignment policy
+
+Update access package catalog resource
+
+Update access package
+
+Update connected organization
+
+A full list of entitlement management activities can be found in Microsoft's audit log guide.
+
+Monitor unusual lifecycle workflow activity
+
+Additionally, lifecycle workflows may be used to target certain entitlement management configurations, dynamic group filters, and non-role-assignable group memberships.
+
+Activities security teams can monitor to identify suspicious activity in lifecycle workflows include:
+
+Service: Lifecycle Workflows Category: WorkflowManagement Activities:
+
+Create workflow
+
+Enable workflow
+
+Enable workflow schedule
+
+On-demand workflow execution completed
+
+Update workflow
+
+A full list of lifecycle workflow activities can be found in Microsoft's audit log guide.
+
+Respond
+
+If entitlement management is used for privilege escalation, security teams can remove malicious access packages, policies, or assignments. ID Governance roles can also be removed from users who should not have access to entitlement management.
+
+Remove an ID Governance role assignment
+
+If a user has obtained unintended ID Governance permissions, they must be reviewed and removed within the identity governance panel:
+
+Catalog Creator and Connected Organization Administrator assignments are reviewed in the ""Roles and administrators"" section of entitlement management.
+
+All other entitlement management roles are reviewed in the ""Roles and administrators"" section of each catalog, as seen below.
+
+Once a role assignment is identified, it can be removed by selecting the assignment and then the ""Remove"" option.
+
+A user must have the Identity Governance Administrator or Global Administrator role to manage the Catalog Creator and Connected Organization Administrator roles, or the Catalog Owner role to manage catalog-level role assignments.
+
+Remove a malicious access package, policy, or assignment
+
+Access packages, as well as their assignments and policies, are managed in the menu for each access package found under ""Identity Governance → Access packages → [Access package name].""
+
+Access packages are removed from their ""Overview"" menu, as shown below:
+
+Access package assignments are removed by selecting the identity with an assignment to remove from the ""Assignments"" menu, then selecting ""Remove"":
+
+Finally, access package policies can be removed by selecting a policy and ""Delete"" or ""Disable"" under the ""Policies"" menu:
+
+A user must have permissions to manage access packages in the catalog in order to complete these actions.
+
+How Datadog can help
+
+Datadog Cloud SIEM customers can use the following detections to help monitor for suspicious access package-related activities:
+
+Approval requirement disabled on Microsoft Entra ID Identity Governance access package
+
+Microsoft Entra ID Identity Governance connected organization added
+
+Microsoft Entra ID Identity Governance custom task extension created
+
+Microsoft Entra ID Identity Governance lifecycle workflow created
+
+Additionally, the following detections can help monitor for suspicious Entra ID role assignments:
+
+Microsoft Entra ID member assigned built-in Administrator role
+
+Microsoft Entra ID member assigned Global Administrator role
+
+Microsoft Entra Privileged Identity Management member assigned
+
+These rules can detect when Entra ID roles are assigned through an access package in ID Governance.
+
+Conclusion
+
+In this post, we provided recommendations to help secure and monitor Entra's ID Governance entitlement management. This includes reviewing access package configurations and related role assignments, monitoring suspicious access package activity, and removing malicious access package assignments if a compromise occurs. This concludes our series on risks in Entra's entitlement management.
+
+As entitlement management becomes a recommended access life cycle management solution for both user and agent identities, it's important to understand how an attacker can use its configurations to escalate privileges. We hope these posts have illuminated how entitlement management works, how it can be misused, and how to improve its security.
+
+We're always eager to hear from you. If you have any questions, thoughts, or suggestions, send us a message at securitylabs@datadoghq.com, or open an issue. You can also subscribe to our newsletter or RSS feed."
 eb12b0a0f53e,eb12b0a0f53e,2026-12-03 17:56 UTC,General Security News,Microsoft Security,Bitdefender Business Insights,Other/General,Article,Bitdefender Statement on Cryptographic Resilience and Post-Quantum Readiness,https://businessinsights.bitdefender.com/bitdefender-cryptographic-resilience-post-quantum-readiness,"This includes evaluating cryptographic dependencies, assessing potential exposure to emerging threats, and identifying appropriate migration paths towards post-quantum cryptography","December 3, 2026
 
 Bitdefender has long recognized the implications of emerging technologies for cryptographic security, maintains a dedicated team of post-quantum researchers, and has adopted crypto-agility as a strategic principle across its products and services.
@@ -4602,7 +4812,7 @@ Speaking to Infosecurity, Bales confirmed that N-able's account was accurate and
 N-able president and CEO John Pagliuca took the opposite view, arguing that ""publishing exploit code before customers have had the chance to act doesn't make anyone safer. It hands attackers a head start,"" he told Infosecurity.
 
 Neither the release notes nor N-able's statement say how the seven CVEs map to the 33 Able2Shell issues, and PoC code for all 33 remains public."
-ee8b1b64e8a4,93665472388a,2026-11-11 08:00 UTC,Business & Industry News,Microsoft Security,Google News: EY,N/A,Article,Global Private Equity Operating Partner and Value Creation Study,https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvam9uMGVKM1NFNDJqNzFGSXd3QUJaT1JUWWRfeUZMblpKX3o0WTdNWXFPWUQxaFV1MERiXzl0SVViSU00RW5abk9pQkV4MkxxVlNHclJ3?oc=5,,
+6b25c3fa1352,6b25c3fa1352,2026-11-11 08:00 UTC,Business & Industry News,Microsoft Security,Google News: EY,N/A,Article,Global Private Equity Operating Partner and Value Creation Study,https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tS0NoSFY5LVZaSThQZ3N2RFByclpUbVlYN1o1aXluMVZhVnlGUVV3VDJEN2l1VWtqNG5udmdtS19uLWVKV3ZiMXVtWDE2amVDdDZydjd3?oc=5,,
 c2144bee8896,a3d815e35bcf,2026-11-11 00:55 UTC,Vulnerabilities & Patching,Microsoft Security,Tenable Cyber Exposure Alerts,Vulnerability Management,Article,Able2Shell: Frequently asked questions for reported N-able N-central zero-day vulnerabilities,https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities,"As of November 10, there are no details available for any threat actor activity connected to Able2Shell exploitation","N-able released a hotfix for N-central that fixes seven CVEs after a researcher published proof-of-concept code for 33 alleged zero-day vulnerabilities. The researcher says one attack chain needs no credentials.
 
 Key Takeaways

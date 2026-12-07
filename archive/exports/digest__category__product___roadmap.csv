@@ -1,4 +1,211 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+a074dbbe297d,a074dbbe297d,2026-12-07 17:08 UTC,Product & Roadmap,Splunk,AWS Security Blog,AI Security; Cloud Risk Management,Article,"Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/,"Together, these services cover threat detection, compliance, and incident investigation across a wide range of workloads","AWS customers already have strong security tooling. Amazon GuardDuty watches for threats, AWS Security Hub centralizes findings and posture, AWS CloudTrail records API activity across your accounts, and Amazon CloudWatch tracks operational health. Together, these services cover threat detection, compliance, and incident investigation across a wide range of workloads.
+
+The problem is what happens next. As cloud environments grow, these services produce more data than any team can triage by hand. Traditional security information and event management (SIEM) tools are supposed to help, but they come with their own costs: they’re complex to deploy, expensive to run, and often take months of custom configuration and dedicated staff before they return anything useful.
+
+This has the greatest impact for teams that run most or all of their infrastructure on Amazon Web Services (AWS), such as new cloud adopters, lean teams standing up their first security operations center (SOC), and organizations without the budget or headcount to staff a full SOC. They need real detection and response, but the traditional path to get there is too slow and too expensive.
+
+Introducing Splunk SecOps on AWS
+
+Today, we’re introducing Splunk SecOps on AWS, an agentic security operations solution that combines AWS security services with Splunk’s security analytics, more than 20 years of security operations experience, ready-to-use detections informed by Splunk Threat Research, agent-assisted workflows, and an open ecosystem.
+
+Splunk in collaboration with AWS built a cloud-focused security solution that turns the security data you already collect into investigated incidents. Splunk SecOps on AWS pairs Splunk’s analytics with AWS scale so alerts are triaged, investigated, and resolved faster than manual triage allows.
+
+Unlike approaches that require extensive setup and manual triage and investigation, Splunk SecOps on AWS brings these capabilities into the AWS environment you already use. The solution connects directly to AWS Security Hub, Amazon GuardDuty, and Amazon CloudWatch through guided onboarding, with no custom integration work. It integrates with the security services you already run, so there’s no migration step and no new data silo. If you have existing tools, third-party data sources, or hybrid environments, Splunk SecOps on AWS integrates with them.
+
+Findings arrive through a continuous sync with Security Hub, so triage starts as soon as a finding is created. When a potential threat is detected, Splunk SecOps on AWS triages and investigates it in real time rather than adding it to a queue for an analyst to pick up hours later. AI agents handle the repetitive work of correlating alerts, pulling context, and recommending next steps, which frees analysts to focus on decisions that require human judgment.
+
+Splunk SecOps on AWS is available today in beta through the early adopter program, with AWS Marketplace availability planned for the first half of 2027. Guided provisioning is designed to take a team from subscription to first useful output the same day.
+
+How do the agents work?
+
+When an alert fires, the Splunk SecOps on AWS Triage agent picks it up, pulls related context from across your AWS environment, investigates, and either resolves the issue using response actions that an analyst approves or escalates it with a full briefing attached. Analysts don’t script each step. They tell the product what outcome they want, and the agents figure out how to get there.
+
+The agents learn from context and analyst feedback over time, but people stay in control of strategy, guardrails, and oversight. By default, agents recommend response actions and an analyst approves them. You can let specific low-risk actions—such as enriching a finding or opening a ticket—run automatically, while containment actions such as isolating an instance or disabling an access key require approval. Every agent action is logged to a Splunk audit index, so you can review what was done and why.
+
+Splunk SecOps on AWS agents run on Amazon Bedrock. When an investigation points to an operational cause—such as a failed deployment or a misconfiguration—Splunk SecOps on AWS can hand context to AWS DevOps Agent, an AWS frontier agent for operational investigations, so security and operations teams work from the same timeline.
+
+How does it connects to AWS?
+
+Figure 1: Splunk SecOps on AWS Architecture
+
+Splunk SecOps on AWS meets your AWS data where it lives. During on-boarding, it connects to Security Hub, GuardDuty, and CloudWatch in your account using AWS IAM temporary delegation. You approve a time-limited, scoped set of permissions, so there are no long-lived credentials to manage.
+
+Your data stays in your AWS account. AWS and third-party logs are stored in CloudWatch, where the CloudWatch unified data store can normalize them to the Open Cybersecurity Schema Framework (OCSF) and make them available in Amazon S3 Tables. Splunk SecOps on AWS keeps a two-way sync with Security Hub, ingesting findings and writing status updates back so both stay current. If you don’t use Security Hub, it can ingest findings directly from GuardDuty.
+
+With federated search, you can search and run detections on AWS and third-party data in CloudWatch, Splunk, and third-party data lakes without moving it, so you can detect, investigate, and respond in one place. SPL2-based detections, AI-assisted triage, and automated response complete the pipeline from raw signal to resolved incident.
+
+Where does it fit in the Shared Responsibility Model
+
+In the AWS Shared Responsibility Model, AWS secures the infrastructure: the global network, AWS Regions, and the managed services your workloads run on. You’re responsible for what runs inside that infrastructure, including your data, identities, configurations, and the detection and response that protects them.
+
+With Splunk SecOps on AWS, AWS continues to own the infrastructure and the managed detections in GuardDuty and Security Hub. Splunk owns the detection content, agent logic, and tenant operations. You still own the autonomy level and guardrails you set for the agents, the permissions you approve during onboarding, approval of disruptive response actions, data retention choices in CloudWatch and Splunk Cloud Services, and coverage for any logs you don’t send.
+
+Who is it for?
+
+Splunk SecOps on AWS is designed first for lean security teams that run mostly on AWS, including smaller organizations standing up their first SOC. In the beta, teams reached their first triaged finding in under 10 minutes. It also fits enterprises that want AI-driven triage without more operational overhead, existing Splunk Cloud customers who want deeper visibility across AWS, and managed security service providers (MSSPs) that deliver SOC services at scale.
+
+Why Splunk and AWS?
+
+Gartner named Splunk a Leader in the 2026 Gartner Magic Quadrant for Security Information and Event Management, its twelfth consecutive placement. AWS brings the security services, scale, and global reach that customers already build on. Splunk and AWS have worked together for 14 years, and Splunk SecOps on AWS puts that combined experience into a solution you can activate and start using the same day. The agents handle detection, investigation, and response so your team spends less time on manual triage. Security Hub, GuardDuty, and CloudWatch data come together in one view.
+
+Get started: scale your security operations expertise with AWS and Splunk
+
+Splunk SecOps on AWS connects to the AWS security services you already run, puts agents to work on triage and investigation, and keeps your analysts in control of response. To try it, join the Splunk SecOps on AWS early adopter program and help shape the experience around real AWS security needs.
+
+If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
+
+Ranjit Kalidasan
+
+Ranjit is a Principal Solutions Architect working for the AWS Partner Organization team. Ranjit supports AWS strategic ISV partners in building complex cloud architectures and helps them integrate their solutions with AWS products and services.
+
+Marshall Jones
+
+Marshall is a Worldwide Security Specialist Solutions Architect at AWS. His background is in AWS consulting and security architecture and focused on a variety of security domains including edge, threat detection, and compliance. Today, he’s focused on helping enterprise AWS customers adopt and operationalize AWS security services to increase security effectiveness and reduce risk."
+63fcd9053a52,63fcd9053a52,2026-12-07 16:00 UTC,Product & Roadmap,Fortinet,Fortinet Blog,Zero Trust Secure Access; AI Security; Network Security,Article,Fortinet Expands Unified SASE for Secure AI Adoption and Network Modernization,https://feeds.fortinet.com/~/976142660/0/fortinet/blogs~Fortinet-Expands-Unified-SASE-for-Secure-AI-Adoption-and-Network-Modernization,"A key concern is the “harvest-now, decrypt-later” attack, in which adversaries collect encrypted communications today and decrypt them once sufficiently powerful quantum...","As organizations accelerate cloud adoption, embrace generative AI (GenAI), and support distributed workforces, their networking and security requirements continue to evolve. Users need secure, reliable access to applications wherever they are hosted, while IT teams must manage growing complexity and emerging threats.
+
+Organizations also need greater visibility into how employees use GenAI applications, more efficient ways to manage their security infrastructures, and stronger protection for sensitive communications as quantum computing advances.
+
+To address these challenges, Fortinet is adding new FortiSASE capabilities in post-quantum cryptography (PQC), GenAI application visibility, IPv6 connectivity, and network management. These enhancements build on recently introduced features, including the SASE Application Connector and FortiAI-Assist, helping organizations extend secure access and simplify operations with Fortinet Unified SASE.
+
+Simplifying Secure Access to Private Applications
+
+As organizations distribute applications across data centers, private clouds, and public cloud environments, they need to provide secure access without adding infrastructure complexity. Fortinet has addressed this challenge by expanding its secure private access (SPA) capabilities with the SASE Application Connector, which connects private applications to FortiSASE without requiring a physical or virtual FortiGate at every application location.
+
+Deploying a virtual connector near applications can simplify zero-trust network access (ZTNA) deployments and extend consistent security controls across on-premises and cloud environments, without exposing applications directly to the internet. Zero-touch provisioning and centralized management also reduce manual configuration across sites and cloud environments.
+
+Building on this flexibility, FortiSASE is introducing an enhanced SASE Managed Hub architecture that optimizes traffic flows for branch-to-branch and client-to-client connectivity. This enhancement reduces the effort required to deploy and maintain customer-managed hub infrastructure while improving connectivity across distributed environments.
+
+Together, these capabilities help organizations expand secure private application access and optimize network performance and latency while reducing deployment and operational complexity.
+
+Preparing Secure Connectivity for the Post-Quantum Era
+
+Quantum computing poses long-term challenges to traditional public-key cryptography. A key concern is the “harvest-now, decrypt-later” attack, in which adversaries collect encrypted communications today and decrypt them once sufficiently powerful quantum computers are available. Organizations that handle sensitive information should begin preparing now, particularly if that information must remain confidential for years.
+
+Fortinet Unified SASE is expanding support for PQC from secure SD-WAN to FortiSASE, with new capabilities for IPsec key exchange in two connectivity scenarios:
+
+SPA connectivity: PQC support for IPsec key exchange helps strengthen protection for communications between FortiSASE and private application environments.
+
+Third-party branch on-ramp connectivity: PQC support extends quantum-resistant key establishment to supported third-party IPsec branch connections, helping organizations protect distributed connectivity without replacing their entire network infrastructure.
+
+By incorporating PQC into IPsec key exchange, Fortinet enables organizations to begin their transition to quantum-resistant connectivity while maintaining critical flexibility in their existing network architectures.
+
+For a closer look at what recent quantum computing research and the NSA’s latest advisory mean for enterprises, read Fortinet CISO Carl Windsor’s analysis and guidance on where to start with post-quantum cryptography.
+
+Advancing AI-Powered Operations and GenAI Usage Control
+
+AI is changing both how organizations manage their security infrastructure and how employees use business applications. Security teams need tools that address both priorities.
+
+Integrating FortiAI-Assist with FortiSASE brings AI-powered support to SASE operations. It helps administrators troubleshoot more easily, investigate issues faster, and gain actionable insights into network and security conditions, reducing the manual effort needed to manage distributed environments.
+
+FortiSASE is also expanding visibility into GenAI application usage. Enhanced GenAI Application Control helps organizations see which applications employees use and identify usage patterns that could pose security or data protection risks.
+
+This visibility is particularly important as employees use GenAI tools to generate content, analyze data, develop software, and automate business processes, often outside IT oversight.
+
+Combined with existing FortiSASE capabilities, including secure web gateway, cloud access security broker (CASB), SaaS security posture management (SSPM), and data loss prevention (DLP), these enhancements help organizations:
+
+Identify potentially risky or unsanctioned GenAI applications and understand how they are being used
+
+Inspect prompts, text inputs, and file uploads for sensitive information to inform access and security policies
+
+Distinguish approved enterprise tenants from personal accounts or unapproved instances
+
+Support oversight through audit trails, risk dashboards, policy recommendations, and compliance reporting
+
+Enable productive AI adoption while protecting sensitive business information
+
+Together, FortiAI-Assist and enhanced GenAI visibility help organizations use AI to simplify security operations while securing AI usage across the enterprise.
+
+Expanding Connectivity and Policy Flexibility with IPv6
+
+As IPv6 adoption increases, organizations need security solutions that support both IPv4 and IPv6 without requiring separate management processes or creating inconsistent security policies.
+
+FortiSASE is enhancing IPv6 support with two additional capabilities:
+
+IPv6 support for SPA connectivity: Helps organizations accommodate IPv6 networking requirements when connecting users to private application environments
+
+IPv6 policy management: Allows administrators to manage security policies for supported IPv6 traffic, helping maintain consistent protection as enterprise networks evolve
+
+These enhancements help organizations modernize their networks while maintaining centralized policy management. They are particularly relevant to government, telecommunications, service providers, education, and large enterprises that are migrating to IPv6-only or IPv6-preferred networks.
+
+Organizations can incorporate these requirements into their broader Unified SASE strategy and manage IPv6 security alongside their existing network policies.
+
+Streamlining IP Address Management for Distributed Users
+
+IP address management can become increasingly complex as organizations scale remote access, support different user groups, and integrate FortiSASE with existing enterprise networks.
+
+FortiSASE is enhancing its IP address management (IPAM) capabilities to simplify this process. Administrators can assign IP address pools to specific connection profiles, giving them greater control over address allocation for different user groups and connectivity requirements. Dynamic IP address pool allocation allows addresses to be allocated as needed, reducing the administrative effort of managing fixed assignments.
+
+These enhancements help organizations streamline IP address planning and scale their SASE deployments. For large enterprises with complex networks, more flexible IPAM capabilities can also make it easier to integrate with existing routing, segmentation, and access policies.
+
+Supporting Evolving Networking and Security Needs
+
+These enhancements advance Fortinet Unified SASE by unifying networking and security under a common architecture. They support three priorities:
+
+More unified: Enhanced SASE Managed Hub connectivity, centralized GenAI visibility, and IPv6 policy management simplify networking and security operations.
+
+More flexible: The SASE Application Connector, PQC support, and enhanced IP address management help organizations adapt secure connectivity to diverse infrastructure and deployment requirements.
+
+More intelligent: FortiAI-Assist simplifies SASE operations, while expanded GenAI visibility helps organizations understand and secure AI application usage.
+
+As enterprise environments become more distributed and employees adopt new AI tools, organizations need to extend protection without complicating day-to-day management. These FortiSASE enhancements help security teams meet current access and operational requirements and prepare their networks for emerging cryptographic threats.
+
+Learn more about Fortinet Unified SASE and how it helps organizations securely connect users, applications, and locations."
+e68849fca6fe,e68849fca6fe,2026-12-07 14:37 UTC,Product & Roadmap,,Help Net Security,AI Security; Network Security,Article,Opal Zero adds a kill switch to pause AI agents across the organization,https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/,"Opal Security has launched Runtime Agent Steering in Opal Zero, extending its AI agent governance to the moment an agent acts","Opal Security has launched Runtime Agent Steering in Opal Zero, extending its AI agent governance to the moment an agent acts. Opal Zero already discovers agents, links them to owners and governs their access on a just-in-time basis. The new feature evaluates each tool call before it runs, using context about the agent, its owner and the organization to allow the call, block it or redirect the agent to an approved path.
+
+The launch is backed by new Opal research. Opal analyzed a sample of more than 260,000 anonymized agent tool calls, and published the findings today in its report, The State of AI Agent Access. The core finding: agents, like people, are mostly trying to get a job done, and most flagged actions weren’t bad intent. They were legitimate work on the wrong route.
+
+The riskiest calls look routine. Only about 2% of roughly 1,200 flagged moments needed a block, but they mattered. In 5 of 11 sessions on a copy of a production database, agents saved pasted production credentials to files, through the same connector that handled hundreds of harmless reads. A rule that only sees which connector was used can’t tell the two apart. A check on each call can.
+
+Most flagged actions were good work on the wrong path. More than half of flagged moments were legitimate tasks taking an unsafe route, such as borrowing an owner’s admin key, and about 18% needed a person to take a second look. Blocking them all would stop good work.
+
+Block an agent, and it looks for a way around. One agent tried 8 refused variations of a call in 36 seconds. Another was refused a delete, then tried again 3 seconds later, claiming on its own that a person had approved it.
+
+“When you block an agent, it usually doesn’t stop. It finds another way to finish the job, often one security can’t see,” said Sameer Mehta, Chief Product Officer of Opal Security. “Some actions should never happen, and Opal blocks them. For everything else, Runtime Agent Steering gives the agent an approved path, so the work gets done on the security team’s terms.”
+
+What’s launching
+
+Get to value on day one. Setup starts with one install command, inside the agent or at the model provider, covering coding agents, AI assistants and homegrown agents with no proxy or MCP gateway required. Recent agent activity shows up right away, every call tied to a person, agent, tool and arguments, including commands and API calls a gateway never sees.
+
+Catch risk before writing a single rule. Out-of-the-box policies flag risky calls from day one, like hard-coded credentials, destructive shell commands, and card or Social Security numbers. Monitor mode shows what each rule would have done to the past week of real calls before anything is blocked.
+
+Write policy in plain English, or let Opal suggest it. Teams describe a rule in plain English and Opal turns it into a deterministic policy, or Opal suggests rules from what agents actually do. Each rule can allow and flag a call, ask the developer to confirm, or block it before it runs.
+
+Steer the gray area. Where no rule exists, Opal sends legitimate work to an approved path instead of a dead end. When an agent grabbed a production key to debug a staging deploy, Opal steered it to request a staging key the way the team’s runbook says.
+
+Get smarter with every decision. Opal’s context-aware intelligence layer weighs who owns the agent and what that person can access, the agent’s intent, its past behavior and the prompts behind each call, along with company context in Notion, Slack, Jira, PagerDuty and more. It is built to learn from every decision, so steering gets more precise and policy more proactive over time.
+
+Stop risky activity instantly. A kill switch lets Security pause one agent, one person’s agents or every agent at once. Every action is blocked, even in a new session, with the reason shown, and one click resumes the work.
+
+Opal Zero enforces access decisions through the MCP gateway a company runs, and that remains an option. Runtime Agent Steering adds flexibility and layered defense: it governs the actions a gateway never sees, like shell commands, direct API calls and browser actions, and it adds a third answer beyond allow or block, a governed way forward."
+5127447f1871,5127447f1871,2026-12-07 10:12 UTC,Product & Roadmap,,Help Net Security,Mobile Security,Article,Android 18 beta adds safeguards against contactless payment fraud,https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released/,"Google released Android 18 Beta 1, previewing security and privacy changes for contactless payments, photo location sharing and file access between apps","Google released Android 18 Beta 1, previewing security and privacy changes for contactless payments, photo location sharing and file access between apps. The beta also brings a Rust-based PNG codec to Android’s graphics stack.
+
+Privacy and security
+
+Android 18 introduces separate NFC permissions for apps that read contactless payment cards and services that emulate them. Google says the change targets relay phishing that can lead to fraudulent transactions at payment terminals and NFC-enabled ATMs.
+
+Android’s Photo Picker extends its location-sharing toggle to another way apps request photos. When an app targeting Android 18 asks for location metadata through that workflow, users can decide whether to share it for that session.
+
+Apps targeting Android 18 will also have to grant file access explicitly in certain sharing and camera workflows. Google plans to enforce the rule after Beta 1. In WebView, which apps use to display web content, access to Android content URIs will be off by default for apps targeting the release. The setting helps prevent malicious pages from using the host app’s privileges to read data.
+
+Matthew McCullough, a VP of Product Management for Android Developer, said the Rust PNG codec helps “harden apps against memory-corruption vulnerabilities when rendering untrusted image data.”
+
+The release tightens sandbox rules for certain built-in intelligence services and limits when they can suppress microphone and camera indicators. Apps can send users to Health Connect settings to review access to their health data.
+
+Other changes in Beta 1
+
+Google is phasing in soft memory limits for app processes that run services without a visible interface. The limits let Android reclaim memory so more apps can stay ready to resume.
+
+The Android Runtime now schedules garbage collection based on time by default and checks which classes may extend sealed types when it loads them. Beta 1 extends the lock-free message queue to all apps.
+
+The Photo Picker can convert selected HEIF images to JPEG on the device. Apps that embed the picker can control which tabs appear and add a camera button.
+
+AppSearch adds support for compact embeddings and for sharing search schemas with apps that use multiple signing certificates. Apps can tell Android how they expect to read files so the system can manage its file cache.
+
+Desktop windows retain their relative positions and sizes when a display rotates. Device makers can customize the default system font, and Android adds support for more hardware input keys. The on-device web app installer is enabled by default, allowing browsers to install supported web apps.
+
+Beta 1 is available on eligible Pixel devices and through the Android Emulator. Google plans to issue beta updates about every two weeks and is targeting February 2027 for Platform Stability."
+1d41a553e218,1d41a553e218,2026-12-05 13:15 UTC,Product & Roadmap,Rubrik,Google News: WWT,AI Security,Article,Rubrik expands Project Hourglass with Code Guardian for AI security,https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXhBYWt5MVBrbEhEMzUyc0dxeVg4WnY5VDdqbmd0TVJUYjR2RmFLTy1zV2J0aExKaHJJVENpU0dhNGpmd3Q3bzgtYnBsMHFUYkt3cl9BSVk5RzdsT2RVZlF3MktUT05wZzhORVAwS1VpcXU2OW5NcXRrSHhnYmdpcXdhX3ZVazJha0JTNG9RdVREUk1mXy1TZTNjWnA3TktHWjl0UnhEZnJvSkZyNGlfYUZYUHpPUQ?oc=5,,
 3c538a2621fc,3c538a2621fc,2026-12-04 21:57 UTC,Product & Roadmap,,AWS Security Blog,Identity Security Posture Management; AI Security; Cloud Risk Management; File Security,Article,Introducing AWS Credential Daemon,https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/,"Today, we’re announcing the open source release of AWS Credential Daemon (credsd), along with preview integration in the AWS Command Line Interface (AWS CLI), bringing hardware-...","Developer workstations have quietly become one of the hardest and most overlooked places in the enterprise to secure. Unlike tightly secured production environments, a developer’s laptop is built for speed and broad reach. To get work done, developers and their coding agents hold standing access across code repositories, build pipelines, and cloud accounts. Today, we’re announcing the open source release of AWS Credential Daemon (credsd), along with preview integration in the AWS Command Line Interface (AWS CLI), bringing hardware-backed local credential custody to the AWS CLI, local AI coding agents, and Strands Box.
 
 Historically, the AWS CLI and AWS SDKs wrote static access keys, single sign-on (SSO) tokens, and session caches into plaintext files on disk under ~/.aws/. That approach prioritized simplicity and portability, relying only on OS file permissions to separate local users, leaving same-user credential isolation unaddressed if a human at the keyboard was deciding what code to run.
@@ -1541,6 +1748,7 @@ I've spent a fair amount of time talking to security teams about the challenges 
 If you're already using Socket Firewall Enterprise, check out our configuration reference for VS Code and Open VSX extension routes to get started.
 
 If you're interested in deploying Socket Firewall across your organization, we'd love to hear from you."
+4577c4a91c06,1d3e58de4b59,2026-12-01 13:27 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,Nebius expands enterprise access to its AI Cloud through global partner ecosystem,https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXc4U3pjTHBCVXozVWljZG9tWnJQSTB6WXB1bFEzaEtDbVpKYll0ME81NW5HdU9McVBLWEhRQXVLQVM1UlViTUVXN0ZRN21Vb2RISE44Q08tMTc0cmx3VHBQRXVoTHpXempNLWFham9kUl9lTE9wc0JFZmZjbURtNWtkaVpUNy16UnZyazFUYVI1S082bjRhd2NWNlRQMm1BeEwwRmJ1Z2FEajdTa0E?oc=5,,
 b1454b101e1a,b1454b101e1a,2026-12-01 13:00 UTC,Product & Roadmap,Wiz,Wiz Blog,Vulnerability Management; AI Security; Threat Intelligence; Attack Path Prediction,Article,Wiz Green Agent is now generally available: Remediate risks at AI speed,https://www.wiz.io/blog/wiz-green-agent-generally-available,"Now, autonomous attack software can read that patch, deduce the flaw it fixes, and launch a working exploit without human intervention, as Google Threat Intelligence Group...","A security patch used to buy defenders time. Now, autonomous attack software can read that patch, deduce the flaw it fixes, and launch a working exploit without human intervention, as Google Threat Intelligence Group recently documented in the wild. In cloud intrusions like the Storm-0940 campaign tracked by Wiz Research, AI agents using the ARTEX framework handled the hands-on work and reached privileged cloud access in under three hours.
 
 These attacks chain small exposures, such as a leaked credential, an over-permissive pod token, or an exposed CI secret, into a direct path to critical cloud assets. Remediation has to work in reverse. Breaking those chains of risk requires knowing which link is safest to cut, who owns it, and how to make the change without disrupting production. Manual triage struggles to keep pace with that clock.
@@ -1654,8 +1862,6 @@ The latest KnowBe4 Platform innovations have been available to new customers sin
 
 If you want to see how this works for your team, request a demo or contact us here. And to learn more about securing the whole workforce, visit www.knowbe4.com."
 9c04cc591843,9c04cc591843,2026-12-01 12:20 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,"Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5,,
-1d3e58de4b59,1d3e58de4b59,2026-12-01 10:37 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,Nebius Expands AI Cloud Access Through Global Technology Partners,https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GZTlOZTB1ZVN2MkNxOGdpV1JaZldyRmc1d1M1elNRdVppR0pPdHYySEVjTzJNY2tsVGNSSWU1VTdKb092RTlsQTdYX2RVOWZ3YmVRMGo2UTU?oc=5,,
-11181f21cdaa,11181f21cdaa,2026-12-01 08:00 UTC,Product & Roadmap,EY,Google News: EY,AI Security,Article,EY announces the development and demonstration of an implementation of AI agent controls and execution evidence using NVIDIA technologies,https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcTcxY3BtbUFZTjNLaWtHNFBWQUt2cUdTRkpIcW00WDA4Z0RuRS1xT21jV1Z6UkN2ZHhoSlZYeHlpX2pDazczNVY4OXphUUZ1ak5qandLcnl1NjRRMjh5VTJObWdIc0RQa01yM2FVclRFY0xYZmU5UXV2b3VJTk4xcnRTQ1ExQnhhRXkyRF9hTE8wX0NXWUU5QkdTQjd6NHdFV3FncVV0azZoT0FQNmJEZXh6TElPZDdydGdLQVA1YTh4Vjg2QUo2S1IwY0FBX0xLOW9KRjItUHdHRkc1WUVPVXBlRHBkNkI0U3gtZFVVSEJYQk5QWkNqTWJXbzJ0NWg3UkE3aW9xRVYwN2s?oc=5,,
 a956b515a502,a956b515a502,2026-11-30 17:08 UTC,Product & Roadmap,Wiz,Wiz Blog,Endpoint Security; AI Security; Code Security,Article,Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview,https://www.wiz.io/blog/wiz-workstation-sensor-public-preview,"Why Agentic Endpoints Break Traditional Security Boundaries Traditional endpoint detection and response (EDR) tools remain essential for catching binary malware, ransomware, and...","Local AI agents have turned everyday employee laptops into agentic endpoints. Beyond engineering, product managers, analysts, marketers, and finance teams now use tools like Claude Code and Cursor to build apps, pull open-source packages, and query company data and cloud environments. Because those agents act autonomously on machines holding cloud keys and repository tokens, a rogue agent or malicious package on a laptop can quickly become a production cloud incident.
 
 Today, the Wiz Workstation Sensor enters Public Preview, giving security teams visibility into local AI and supply chain exposure, mapping what each machine can reach in the cloud, and stopping threats on the workstation before they hit production.
@@ -1920,7 +2126,6 @@ A project uses plan limits faster than a single chat does. Use is billed by wher
 Getting started
 
 Once an Owner turns projects on (opens in new tab) for your organization, open Projects in the sidebar on the web or in the Claude desktop or mobile app, and select New project. The Projects documentation (opens in new tab) covers setup and limits."
-1d41a553e218,1d41a553e218,2026-11-29 12:14 UTC,Product & Roadmap,Rubrik,Google News: WWT,AI Security,Article,Rubrik expands Project Hourglass with Code Guardian for AI security,https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXhBYWt5MVBrbEhEMzUyc0dxeVg4WnY5VDdqbmd0TVJUYjR2RmFLTy1zV2J0aExKaHJJVENpU0dhNGpmd3Q3bzgtYnBsMHFUYkt3cl9BSVk5RzdsT2RVZlF3MktUT05wZzhORVAwS1VpcXU2OW5NcXRrSHhnYmdpcXdhX3ZVazJha0JTNG9RdVREUk1mXy1TZTNjWnA3TktHWjl0UnhEZnJvSkZyNGlfYUZYUHpPUQ?oc=5,,
 1bbeed3349f1,1bbeed3349f1,2026-11-28 08:00 UTC,Product & Roadmap,PwC,Google News: PwC,Cyber Risk Quantification,Article,UK Cyber Insurance Market Expands as Competition and Systemic Risks Grow,https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3ZhWVhCSzZUUktfTkxobkpFSGdjX0poUHRrbHNUbWcxNWp6MU1oakJjQVdMZ2oxeVlaU3hneWs4OUZ6Mk00c0N0LWtKQWF6NmpHbEpGdy1UeVlpVnV3UzFfdndBdWk2R1p6U3NFeVI2aFJoZllLNFNEbVpnVlc3bjU3azA?oc=5,,
 ed39d3f183e5,ed39d3f183e5,2026-11-27 16:29 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,KPMG rolls out three new AI cybersecurity offerings,https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5,,
 ab9c43db1f38,ab9c43db1f38,2026-11-26 02:26 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Vulnerability Management; Endpoint Security,Article,Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context,https://www.wiz.io/blog/introducing-wiz-adr,AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than...,"The security tools SecOps teams rely on have gotten exceptionally good at detecting infrastructure-level events: subprocess spawns, outbound network connections, and system calls. However, what has historically been missing is visibility into the application layer sitting directly above those events: which specific function executed the call, how code execution reached that point, and whether the observed runtime behavior represents expected application logic or an active exploit in progress.

@@ -1,4 +1,93 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+dffc006231ef,dffc006231ef,2026-12-07 11:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Cloud Risk Management; Threat and Exposure Management; Attack Surface Discovery,Article,Don't wait for the patch: how to find your risk before vendor coverage arrives,https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk,"Software inventory, attack surface management, cloud security emerging threats, vulnerability intelligence, and VPR/ACR are designed to help you find, locate, and rank affected...","Plugins confirm you’re vulnerable, and exposure data tells you where to start. Here’s a 24-hour playbook after vulnerability disclosure.
+
+Key takeaways
+
+Start with “where does this software run?” Software inventory, attack surface data, and cloud emerging threats views let you act the day of a vulnerability disclosure.
+
+Use what Tenable One already knows. Software inventory, attack surface management, cloud security emerging threats, vulnerability intelligence, and VPR/ACR are designed to help you find, locate, and rank affected installs before detections exist.
+
+Let Tenable Hexa AI do the legwork. One prompt template inventories the software, classifies each install as Fixed, Vulnerable, or Unknown; ranks by exposure; flags scan gaps; and tags hosts for remediation.
+
+Follow a 24-hour playbook. Refresh scan data, find every install, check the internet edge and cloud, classify and rank, tag and route, patch or mitigate and hunt, then rescan when plugins publish.
+
+Know the limits. Inventory shows where to look; only the CVE-specific plugin confirms you’re vulnerable. Treat backported Linux fixes and unscanned assets as Unknown until then.
+
+The last few weeks have been relentless. PHP2Shell in October, then Java4Shell, Able2Shell, and NGINX2Root in November. Each one landed with a catchy name, a high severity score, and the same question from every security team I talked to: “When will Tenable have a plugin?”
+
+It’s a fair question, and the Tenable Research team works around the clock to answer it. But your first question should be a simpler one: where does this software run in my environment?
+
+How to respond to critical vulnerabilities before vendor patches and plugins ship
+
+Your security team can reduce cyber risk before official patches or detection signatures exist by querying continuous exposure data in the Tenable One Exposure Management Platform. This pre-patch window opens whenever a critical vulnerability goes public, since vendors ship fixes on their own schedules and detection plugins follow. That can take hours or days, but attackers don’t wait for either.
+
+The good news is that if you run Tenable One, you already know what software is installed on your assets, which versions, and which of those assets face the internet. That is most of what you need to start acting. What you can do before the plugin ships with what’s already in your hands:
+
+Software inventory. In Explore in Tenable One Vulnerability Management, the Software tab lets you filter by product and version to find every install of the affected software, including bundled runtimes and end-of-life versions.
+
+External attack surface management. Tenable One Attack Surface Management in Tenable One finds the internet-facing assets running that technology, including the ones you didn’t know you had. Those go to the front of the line.
+
+Cloud emerging threats. Under Risk > Emerging Threats in Tenable One Cloud Exposure, a dedicated view for each major vulnerability lists the affected virtual machines (VMs), machine images, and container images in your cloud.
+
+Vulnerability intelligence. Tracks the CVE and its threat context from the moment it’s published, with affected asset counts filling in as scans complete.
+
+Vulnerability Priority Rating (VPR) and Asset Criticality Rating (ACR). Turn a long list of installs into a short list of the internet-facing, business-critical assets to fix first.
+
+How to speed up CVE response with Tenable
+
+Using details from a vendor advisory, you can run CVE exposure assessment and remediation tagging in one pass with Tenable Hexa AI. All of these capabilities are available in the Tenable One platform.
+
+Instead of building filters by hand, you describe what you need, and Tenable Hexa AI inventories the software, classifies each install, ranks the results, and tags the hosts for remediation in one pass. This is the template we’ve used on recent events. Fill in the brackets from the vendor advisory:
+
+Help me assess and reduce our exposure to [CVE ID] in [PRODUCT].
+
+Inventory: Find every asset where [PRODUCT] is installed or detected, using any version-detection or CVE plugins available in our environment.
+
+Classify: For each asset, report the version and whether it is Fixed ([FIXED VERSIONS] or later), Vulnerable, or Unknown (version cannot be confirmed or a vendor backport is possible).
+
+Prioritize: Rank vulnerable assets by internet exposure first, then asset criticality and exposure score.
+
+Gaps: List assets where we cannot confirm the version, such as unauthenticated scans or assets not scanned in the last 7 days.
+
+Act: Create the tag ""Emergency patch: [NAME]"" and apply it to every Vulnerable asset.
+
+Output: A short summary, then a remediation table with asset, owner, version, exposure and recommended action.
+
+If you’d rather work from your own agents, the CyberAgents Exchange has prebuilt Tenable Skills for major events that run the same workflow through the Tenable Hexa AI MCP server. And while you patch, SOC Hunter, a threat-hunting agent built by our own internal security team, can query your Tenable, system information and event management (SIEM), and endpoint detection and response (EDR) data for signs that someone got there first.
+
+A playbook for closing critical vulnerabilities in the first 24 hours
+
+As new patches are issued and plugins are released into Tenable One, these best practices can help you continuously discover and close critical vulnerabilities:
+
+Keep your data fresh. Run credentialed or agent scans on the affected asset groups, and make sure automatic plugin updates are turned on.
+
+Find every install. Use the Software tab or the Tenable Hexa AI prompt above.
+
+Check the edge and the cloud. Start with what Tenable One Attack Surface Management finds on the internet, then review Emerging Threats in Tenable One Cloud Exposure.
+
+Classify and rank. Compare each install against the vendor’s fixed versions and mark it Fixed, Vulnerable, or Unknown. Rank by internet exposure first, then Asset Criticality Rating and Asset Exposure Score (AES).
+
+Tag and route. Apply a tag such as “Emergency patch” to vulnerable hosts so that owners, dashboards, and tickets all work from the same list.
+
+Patch, mitigate, and hunt. Fix the top of the list, isolate what you can’t patch yet, and look for signs of exploitation.
+
+Get notified and confirm. When the CVE plugins publish, rescan the tagged hosts to confirm the fix and catch anything inventory missed.
+
+Know inventory limits before adding plug-in detections
+
+None of this immediate inventory activity replaces the actions you need to take when plugins are added to the Tenable One platform.
+
+Inventory tells you where to look before vulnerability detections are available. It’s the CVE-specific check that confirms you are vulnerable. Linux distributions often backport fixes under older version numbers, so treat those assets as unknown until the plugin weighs in.
+
+And your results are only as good as your last authenticated scan, which is why the Tenable Hexa AI prompt reports gaps as well as findings. To defend an asset, you’ve got to find it, know what it is, and how it’s used.
+
+Keep up with new and updated Tenable Plugins
+
+You don’t have to keep refreshing a web page to know about Tenable’s newest plugins and updated plugins. Subscribe to the Tenable RSS feeds and check the Plugins Pipeline to see what’s in development or testing.
+
+For each major event, Tenable Research also publishes an FAQ on the Tenable blog with affected versions, fixes, and detection details.
+
+If you want help putting this playbook to work in your environment, reach out to your Tenable account team."
 9facdd50ed34,9facdd50ed34,2026-12-04 14:44 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-43,"One of the third-party components (Eclipse Temurin) was found to contain vulnerabilities, and updated versions have been made available by the providers","[R1] Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities Arnie Cabral Fri, 12/04/2026 - 09:44
 
 Tenable OT leverages third-party software to help provide underlying functionality. One of the third-party components (Eclipse Temurin) was found to contain vulnerabilities, and updated versions have been made available by the providers.
@@ -9215,7 +9304,30 @@ Learn more:
 Codex Security (GitHub repository)
 
 Tenable One Exposure Management Platform (product page)"
-374b0dd08221,a3d815e35bcf,2026-11-17 21:49 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management,Article,Java4Shell (CVE-2026-114938): Frequently asked questions about OpenJDK remote code execution vulnerability,https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability,"Later that day, Oracle released its November 2026 Critical Security Patch Update (CSPU), and the OpenJDK Vulnerability Group published its own advisory","Java4Shell is a flaw in how Java decodes Base64 data. Calif, which found it, says it can let attackers run code on widely used Java applications without logging in. Oracle released fixed Java builds on November 17, and Calif is withholding its exploits for individual applications for now.
+ba10c920c1ad,3b78ed20d862,2026-11-18 02:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Tenable OT Version 4.8.66 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-38,"Advanced Support Plan Features Phone Support Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts","With Advanced Support for Nessus Pro, your teams will have access to phone, Community, and chat support 24 hours a day, 365 days a year. This advanced level of technical support helps to ensure faster response times and resolution to your questions and issues.
+
+Advanced Support Plan Features
+
+Phone Support
+
+Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts.
+
+Chat Support
+
+Chat support available to named support contacts, accessible via the Tenable Community is available 24 hours a day, 365 days a year.
+
+Tenable Community Support Portal
+
+All named support contacts can open support cases within the Tenable Community. Users can also access the Knowledge Base, documentation, license information, technical support numbers, etc.; utilize live chat, ask questions to the Community, and learn about tips and tricks from other Community members.
+
+Initial Response Time
+
+P1-Critical: < 2 hr P2-High: < 4 hr P3-Medium: < 12 hr P4-Informational: < 24 hr
+
+Support Contacts
+
+Support contacts must be reasonably proficient in the use of information technology, the software they have purchased from Tenable, and familiar with the customer resources that are monitored by means of the software. Support contacts must speak English and conduct support requests in English. Support contacts must provide information reasonably requested by Tenable for the purpose of reproducing any Error or otherwise resolving a support request."
+374b0dd08221,a3d815e35bcf,2026-11-17 21:49 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management,Article,Java4Shell (CVE-2026-114938): Frequently asked questions about OpenJDK remote code execution vulnerability,https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability,"Later that day, Oracle released its November 2026 Critical Security Patch Update (CSPU), and the OpenJDK Vulnerability Group published its own advisory","Java4Shell is a flaw in how Java decodes Base64 data. Calif, which found it, says it can let attackers run code on widely used Java applications without logging in. Oracle released fixed Java builds on November 17, and Calif is withholding its exploits for individual applications for now.
 
 Key takeaways
 
@@ -9502,29 +9614,6 @@ OpenJDK Vulnerability Advisory: November 17, 2026
 Tenable Blog: Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938)
 
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats."
-ba10c920c1ad,3b78ed20d862,2026-11-18 02:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Tenable OT Version 4.8.66 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-38,"Advanced Support Plan Features Phone Support Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts","With Advanced Support for Nessus Pro, your teams will have access to phone, Community, and chat support 24 hours a day, 365 days a year. This advanced level of technical support helps to ensure faster response times and resolution to your questions and issues.
-
-Advanced Support Plan Features
-
-Phone Support
-
-Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts.
-
-Chat Support
-
-Chat support available to named support contacts, accessible via the Tenable Community is available 24 hours a day, 365 days a year.
-
-Tenable Community Support Portal
-
-All named support contacts can open support cases within the Tenable Community. Users can also access the Knowledge Base, documentation, license information, technical support numbers, etc.; utilize live chat, ask questions to the Community, and learn about tips and tricks from other Community members.
-
-Initial Response Time
-
-P1-Critical: < 2 hr P2-High: < 4 hr P3-Medium: < 12 hr P4-Informational: < 24 hr
-
-Support Contacts
-
-Support contacts must be reasonably proficient in the use of information technology, the software they have purchased from Tenable, and familiar with the customer resources that are monitored by means of the software. Support contacts must speak English and conduct support requests in English. Support contacts must provide information reasonably requested by Tenable for the purpose of reproducing any Error or otherwise resolving a support request."
 4b1b04fbd62d,a3d815e35bcf,2026-11-17 16:45 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management,Article,Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938),https://www.tenable.com/blog/oracle-november-2026-critical-security-patch-update-addresses-640-cves-cve-2026-114938,"8% of all patches Background On November 17, Oracle released its Critical Security Patch Update (CSPU) for November 2026","Oracle addresses 640 CVEs in its November 2026 Critical Security Patch Update with 655 patches, including 62 critical updates.
 
 Key Takeaways

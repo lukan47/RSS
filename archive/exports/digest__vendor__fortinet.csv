@@ -1,4 +1,144 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+63fcd9053a52,63fcd9053a52,2026-12-07 16:00 UTC,Product & Roadmap,Fortinet,Fortinet Blog,Zero Trust Secure Access; AI Security; Network Security,Article,Fortinet Expands Unified SASE for Secure AI Adoption and Network Modernization,https://feeds.fortinet.com/~/976142660/0/fortinet/blogs~Fortinet-Expands-Unified-SASE-for-Secure-AI-Adoption-and-Network-Modernization,"A key concern is the “harvest-now, decrypt-later” attack, in which adversaries collect encrypted communications today and decrypt them once sufficiently powerful quantum...","As organizations accelerate cloud adoption, embrace generative AI (GenAI), and support distributed workforces, their networking and security requirements continue to evolve. Users need secure, reliable access to applications wherever they are hosted, while IT teams must manage growing complexity and emerging threats.
+
+Organizations also need greater visibility into how employees use GenAI applications, more efficient ways to manage their security infrastructures, and stronger protection for sensitive communications as quantum computing advances.
+
+To address these challenges, Fortinet is adding new FortiSASE capabilities in post-quantum cryptography (PQC), GenAI application visibility, IPv6 connectivity, and network management. These enhancements build on recently introduced features, including the SASE Application Connector and FortiAI-Assist, helping organizations extend secure access and simplify operations with Fortinet Unified SASE.
+
+Simplifying Secure Access to Private Applications
+
+As organizations distribute applications across data centers, private clouds, and public cloud environments, they need to provide secure access without adding infrastructure complexity. Fortinet has addressed this challenge by expanding its secure private access (SPA) capabilities with the SASE Application Connector, which connects private applications to FortiSASE without requiring a physical or virtual FortiGate at every application location.
+
+Deploying a virtual connector near applications can simplify zero-trust network access (ZTNA) deployments and extend consistent security controls across on-premises and cloud environments, without exposing applications directly to the internet. Zero-touch provisioning and centralized management also reduce manual configuration across sites and cloud environments.
+
+Building on this flexibility, FortiSASE is introducing an enhanced SASE Managed Hub architecture that optimizes traffic flows for branch-to-branch and client-to-client connectivity. This enhancement reduces the effort required to deploy and maintain customer-managed hub infrastructure while improving connectivity across distributed environments.
+
+Together, these capabilities help organizations expand secure private application access and optimize network performance and latency while reducing deployment and operational complexity.
+
+Preparing Secure Connectivity for the Post-Quantum Era
+
+Quantum computing poses long-term challenges to traditional public-key cryptography. A key concern is the “harvest-now, decrypt-later” attack, in which adversaries collect encrypted communications today and decrypt them once sufficiently powerful quantum computers are available. Organizations that handle sensitive information should begin preparing now, particularly if that information must remain confidential for years.
+
+Fortinet Unified SASE is expanding support for PQC from secure SD-WAN to FortiSASE, with new capabilities for IPsec key exchange in two connectivity scenarios:
+
+SPA connectivity: PQC support for IPsec key exchange helps strengthen protection for communications between FortiSASE and private application environments.
+
+Third-party branch on-ramp connectivity: PQC support extends quantum-resistant key establishment to supported third-party IPsec branch connections, helping organizations protect distributed connectivity without replacing their entire network infrastructure.
+
+By incorporating PQC into IPsec key exchange, Fortinet enables organizations to begin their transition to quantum-resistant connectivity while maintaining critical flexibility in their existing network architectures.
+
+For a closer look at what recent quantum computing research and the NSA’s latest advisory mean for enterprises, read Fortinet CISO Carl Windsor’s analysis and guidance on where to start with post-quantum cryptography.
+
+Advancing AI-Powered Operations and GenAI Usage Control
+
+AI is changing both how organizations manage their security infrastructure and how employees use business applications. Security teams need tools that address both priorities.
+
+Integrating FortiAI-Assist with FortiSASE brings AI-powered support to SASE operations. It helps administrators troubleshoot more easily, investigate issues faster, and gain actionable insights into network and security conditions, reducing the manual effort needed to manage distributed environments.
+
+FortiSASE is also expanding visibility into GenAI application usage. Enhanced GenAI Application Control helps organizations see which applications employees use and identify usage patterns that could pose security or data protection risks.
+
+This visibility is particularly important as employees use GenAI tools to generate content, analyze data, develop software, and automate business processes, often outside IT oversight.
+
+Combined with existing FortiSASE capabilities, including secure web gateway, cloud access security broker (CASB), SaaS security posture management (SSPM), and data loss prevention (DLP), these enhancements help organizations:
+
+Identify potentially risky or unsanctioned GenAI applications and understand how they are being used
+
+Inspect prompts, text inputs, and file uploads for sensitive information to inform access and security policies
+
+Distinguish approved enterprise tenants from personal accounts or unapproved instances
+
+Support oversight through audit trails, risk dashboards, policy recommendations, and compliance reporting
+
+Enable productive AI adoption while protecting sensitive business information
+
+Together, FortiAI-Assist and enhanced GenAI visibility help organizations use AI to simplify security operations while securing AI usage across the enterprise.
+
+Expanding Connectivity and Policy Flexibility with IPv6
+
+As IPv6 adoption increases, organizations need security solutions that support both IPv4 and IPv6 without requiring separate management processes or creating inconsistent security policies.
+
+FortiSASE is enhancing IPv6 support with two additional capabilities:
+
+IPv6 support for SPA connectivity: Helps organizations accommodate IPv6 networking requirements when connecting users to private application environments
+
+IPv6 policy management: Allows administrators to manage security policies for supported IPv6 traffic, helping maintain consistent protection as enterprise networks evolve
+
+These enhancements help organizations modernize their networks while maintaining centralized policy management. They are particularly relevant to government, telecommunications, service providers, education, and large enterprises that are migrating to IPv6-only or IPv6-preferred networks.
+
+Organizations can incorporate these requirements into their broader Unified SASE strategy and manage IPv6 security alongside their existing network policies.
+
+Streamlining IP Address Management for Distributed Users
+
+IP address management can become increasingly complex as organizations scale remote access, support different user groups, and integrate FortiSASE with existing enterprise networks.
+
+FortiSASE is enhancing its IP address management (IPAM) capabilities to simplify this process. Administrators can assign IP address pools to specific connection profiles, giving them greater control over address allocation for different user groups and connectivity requirements. Dynamic IP address pool allocation allows addresses to be allocated as needed, reducing the administrative effort of managing fixed assignments.
+
+These enhancements help organizations streamline IP address planning and scale their SASE deployments. For large enterprises with complex networks, more flexible IPAM capabilities can also make it easier to integrate with existing routing, segmentation, and access policies.
+
+Supporting Evolving Networking and Security Needs
+
+These enhancements advance Fortinet Unified SASE by unifying networking and security under a common architecture. They support three priorities:
+
+More unified: Enhanced SASE Managed Hub connectivity, centralized GenAI visibility, and IPv6 policy management simplify networking and security operations.
+
+More flexible: The SASE Application Connector, PQC support, and enhanced IP address management help organizations adapt secure connectivity to diverse infrastructure and deployment requirements.
+
+More intelligent: FortiAI-Assist simplifies SASE operations, while expanded GenAI visibility helps organizations understand and secure AI application usage.
+
+As enterprise environments become more distributed and employees adopt new AI tools, organizations need to extend protection without complicating day-to-day management. These FortiSASE enhancements help security teams meet current access and operational requirements and prepare their networks for emerging cryptographic threats.
+
+Learn more about Fortinet Unified SASE and how it helps organizations securely connect users, applications, and locations."
+35fe22b553c8,35fe22b553c8,2026-12-07 14:00 UTC,"Policy, Legal & Compliance",Fortinet,Fortinet Blog,AI Security; Threat Intelligence,Article,Advancing International Cooperation Against AI-Enabled Crime at the INTERPOL General Assembly,https://feeds.fortinet.com/~/976134080/0/fortinet/blogs~Advancing-International-Cooperation-Against-AIEnabled-Crime-at-the-INTERPOL-General-Assembly,"Fortinet remains committed to advancing that work through threat intelligence, collaborative research, and operational partnerships that turn shared understanding into action","Fortinet recently participated in the 94th INTERPOL General Assembly, held November 30–December 3, 2026, in Hong Kong, China. According to INTERPOL, the gathering brought together around 740 delegates from about 160 countries, including 66 police chiefs and 27 ministers, to set priorities for international police cooperation and assess capabilities to address increasingly complex transnational threats.
+
+Derek Manky, chief security strategist and global VP of threat intelligence at FortiGuard Labs, joined a panel focused on combatting AI-enabled crime and terrorism. His participation contributed to broader discussions about strengthening law enforcement’s response to increasingly industrialized cybercrime.
+
+The session’s focus speaks to a practical challenge for governments and industry alike: building the relationships, capabilities, and operational processes needed to respond as criminal methods evolve. In his opening remarks, INTERPOL Secretary General Valdecy Urquiza emphasized that criminal groups exploit divisions and gaps between jurisdictions, making international cooperation an operational necessity for law enforcement.
+
+Preparing for an Industrialized Criminal Economy
+
+Cybercrime relies on an ecosystem of specialized services, shared infrastructure, and networks that cross jurisdictions. Criminal groups can combine capabilities, reuse resources, and adjust their operations when individual components are disrupted. AI further accelerates these activities by automating tasks throughout the attack cycle, from reconnaissance and phishing to extortion and evasion.
+
+For law enforcement, this involves more than adopting new investigative tools. Investigators also need relevant technical expertise, timely intelligence, and established channels for collaborating with partners in other countries. And they must be able to link individual incidents to the broader networks behind them. Meeting these demands requires collaboration between law enforcement and private-sector researchers and experts.
+
+Collective resilience depends on how well these partners’ capabilities work together. A malicious domain, compromised account, or command-and-control server may offer one piece of an investigation. Connecting it with other technical findings and investigative evidence can uncover shared infrastructure and opportunities for coordinated action.
+
+The panel hit on two key themes: (1) current threat landscape, AI and the transformation of crime and terrorism, and (2) strengthening international police cooperation. Discussions around these themes were focused on how AI is reshaping the broader criminal landscape, and the most significant challenges this is posing for law enforcement. As part of these discussions, concrete examples from FortiGuard Labs research were given across law enforcement, counter terrorism, and the private sector.
+
+AI is not only transforming the cybercriminal landscape, but terrorism as well, and it was clear that these domains are crossed through converged crime. Synthetic media, and agentic AI applications are clear drivers of that cybercrime convergence.
+
+Derek Manky highlighted the rise of Crime-as-a-Service (CaaS) which impacts the speed, scale, and sophistication of cybercrime while lowering the barrier of entry. This was a common message throughout the discussion. AI-enabled crime is providing further reach for criminals through campaigns that recruit vulnerable people into cybercrime. Fortinet’s Cybersecurity Predictions for 2027 report was referenced as what can be expected on the horizon when it comes to real-world industry insights based off Fortinet observations on the industrialization of cybercrime.
+
+The second part of the discussion was centered around strengthening international police cooperation. INTERPOL helps member countries translate their individual efforts into coordinated responses to AI-enabled cybercrime and terrorism. While there have been many achievements, technical, organizational, and human-capability gaps remain. To help close them, member countries approved a new resolution on strengthening international police cooperation to address AI-enabled crime and terrorism. Manky highlighted successful operations through public-private information sharing, programs like INTERPOL Gateway, which has contributed to operations such as Operation Red Card, Operation Cyber Protect, and Operation Serengeti.
+
+Turning Shared Intelligence into Operational Action
+
+Public-private cooperation connects cybersecurity research with law enforcement’s investigative capabilities and legal authority. Private-sector researchers can identify malicious infrastructure and analyze threat activity, while investigators can use those findings to build a broader case, pursue suspects, and coordinate enforcement across jurisdictions.
+
+The assembly’s agenda also included INTERPOL’s new task force model for addressing priority crime threats through specialized, multinational investigative teams. That approach reflects the need to organize expertise across borders around shared investigative priorities.
+
+Fortinet contributes through its FortiGuard Labs research teams, its partnership with INTERPOL, and its role in the World Economic Forum’s Cybercrime Atlas. Together, these resources support complementary collaboration, from sharing technical intelligence to mapping connections across criminal networks.
+
+Operation Serengeti III is a recent example of that broader cooperation. INTERPOL reported 1,462 arrests and the recovery of more than $105 million through the operation, which targeted offenses including cyber-enabled fraud, ransomware, business email compromise, and digital extortion. Fortinet and Cybercrime Atlas were among the supporting partners.
+
+Sustaining this work requires trusted channels, actionable intelligence, and ongoing engagement as investigations develop. These capabilities equip partners to respond to emerging threats.
+
+Member-Country Decisions
+
+INTERPOL’s General Assembly voted unanimously to make the Silver Notice a permanent police alert, strengthening member countries’ ability to identify and trace criminal assets across borders. First introduced as a pilot in January 2025, it is INTERPOL’s first new color-coded Notice in more than 20 years.
+
+Silver Notices and Diffusions enable countries to request information about assets linked to criminal activity, including financial accounts, properties, vehicles, and businesses. That information can support subsequent requests for seizure, confiscation, or recovery, subject to national laws. During the pilot, more than 300 Notices and Diffusions sought information on assets valued at $2.5 billion, with more than $55 million traced or identified.
+
+For efforts against industrialized cybercrime, this capability offers another way to address the financial incentives that sustain criminal networks. Connecting technical intelligence and criminal investigations with asset tracing can help authorities pursue the proceeds that allow those networks to maintain infrastructure, recruit participants, and expand their operations.
+
+The INTERPOL Silver Notice pilot has demonstrated success, and this vehicle can enable stronger international asset-tracing capabilities not only across law enforcement but extend to the private sector through existing programs like INTERPOL Gateway. Disrupting cybercriminals themselves, and the assets of such criminal groups is an effective way to create further friction in the cybercriminal ecosystem.
+
+Sustaining Cooperation Beyond the Assembly
+
+The efforts discussed in Hong Kong rely on continued contributions from member countries, law enforcement agencies, cybersecurity researchers, and other partners. Progress should be measured by stronger investigative capabilities, more effective cross-border coordination, and the sustained disruption of the networks and resources that enable cybercrime.
+
+Fortinet remains committed to advancing that work through threat intelligence, collaborative research, and operational partnerships that turn shared understanding into action.
+
+Learn more about Fortinet’s collaboration with INTERPOL and the Cybercrime Atlas."
 0b9cb4ef2d29,0b9cb4ef2d29,2026-12-04 16:00 UTC,General Security News,Fortinet,Fortinet Blog,AI Security,Article,AI Is Transforming the Cybersecurity Skills Gap,https://feeds.fortinet.com/~/975968114/0/fortinet/blogs~AI-Is-Transforming-the-Cybersecurity-Skills-Gap,"Organizations now need cybersecurity professionals who understand not only how to defend against threats, but also how to securely use, manage, and govern AI","Artificial intelligence is transforming how organizations defend themselves, and this includes what they need from their IT and security teams, as well as all employees.
 
 Across industries, organizations are rapidly adopting AI-powered cybersecurity solutions. In fact, 91% of respondents to the Fortinet 2026 Cybersecurity Skills Gap Report say their organizations are using or experimenting with AI-powered cybersecurity solutions. And 84% say AI-enhanced security tools are helping their IT and security teams become more effective and efficient.
@@ -389,70 +529,6 @@ Resource
 Security talent and operating-model disruption
 
 AI is having a significant positive impact on code security and SOC automation, and it is absorbing a majority of Level 1 SOC and AppSec triage work, a great outcome because it frees up time for more valuable tasks. However, this raises a more concerning problem: Are we pulling the ladder up behind new resources? Junior SOC engineers will never get to cut their teeth on the basics, which is often where we build our skills. Developers are becoming dependent on AI detecting mistakes rather than proactively learning good practice and fixing themselves."
-7f9205c274f4,7f9205c274f4,2026-11-30 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Zero Trust Secure Access; Network Security; Cloud Risk Management,Article,Fortinet and AWS Simplify Secure Access with FortiSASE and Amazon VPC SSE Connect,https://feeds.fortinet.com/~/974955752/0/fortinet/blogs~Fortinet-and-AWS-Simplify-Secure-Access-with-FortiSASE-and-Amazon-VPC-SSE-Connect,"The integration connects FortiSASE with AWS Cloud WAN and AWS Transit Gateway, allowing organizations to build on their existing AWS network architecture","As workloads and applications span cloud and on-premises environments, securing access should stay simple. FortiSASE now integrates natively with Amazon VPC SSE connect, bringing cloud-delivered security directly into AWS networking workflows. Organizations can select FortiSASE in the AWS Network Manager console to simplify secure access for remote users and branch offices to private applications across AWS, on-premises data centers, and other clouds, including AI workloads.
-
-The integration connects FortiSASE with AWS Cloud WAN and AWS Transit Gateway, allowing organizations to build on their existing AWS network architecture. It reduces the need to deploy and maintain separate virtual connectors or manually configure IPsec tunnels to connect FortiSASE and AWS.
-
-Unified Security and Networking with FortiSASE
-
-FortiSASE is Fortinet’s cloud-delivered security service edge (SSE) solution. Powered by FortiOS and backed by FortiGuard Security Services, it provides consistent protection for users accessing web, cloud, and private applications.
-
-FortiSASE brings together three capabilities that help organizations secure their distributed workforce:
-
-Comprehensive security: Secure web gateway (SWG), Universal zero-trust network access (ZTNA), cloud access security broker (CASB), and Firewall-as-a-Service (FWaaS) capabilities support access control and threat protection.
-
-Single-vendor SASE integration: FortiSASE integrates with Fortinet Secure SD-WAN as part of Fortinet Unified SASE, extending consistent security policies across remote users and branch offices.
-
-Global connectivity: A distributed network of points of presence (PoPs) brings security inspection closer to users, helping reduce latency while maintaining protection.
-
-The integration with Amazon VPC SSE connect builds on these capabilities by simplifying how organizations connect cloud-delivered security to their AWS networks.
-
-Addressing Fragmented Networks and Connector Sprawl
-
-Connecting remote workers, branch employees, and third-party contractors to private applications often means IT teams must manage multiple infrastructure layers, such as corporate overlay networks, IPsec tunnels, and virtual connectors deployed across cloud and on-premises environments.
-
-As applications expand into more locations, every additional connector or tunnel increases the configuration, monitoring, and maintenance burden. Separate networking and security workflows can also make it harder to troubleshoot connectivity and apply consistent policies.
-
-Organizations need a way to extend secure access across these environments without continually adding infrastructure. For enterprises that rely on AWS as a core element of their network architecture, native integration between FortiSASE and AWS networking services helps solve this challenge.
-
-Native Integration with AWS Cloud WAN and Transit Gateway
-
-Fortinet has partnered with AWS to integrate FortiSASE with AWS Cloud WAN and AWS Transit Gateway through Amazon VPC SSE connect. This enables organizations to connect FortiSASE to their AWS network without deploying customer-managed virtual connector appliances in their VPCs or manually configuring IPsec tunnels.
-
-Customers can create SSE connect resources in their selected AWS Regions and connect their regional transit gateways through SSE connect attachments. FortiSASE nodes hosted in Fortinet’s AWS account connect to SSE connect in those regions to inspect traffic between users and private applications."
-505458873494,505458873494,2026-11-24 16:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Identity Security Posture Management; Vulnerability Management,Article,Attackers Target Industrial Refrigeration and Cold Chain Systems,https://feeds.fortinet.com/~/973918199/0/fortinet/blogs~Attackers-Target-Industrial-Refrigeration-and-Cold-Chain-Systems,Controller manipulation: Available evidence indicates that the attackers used legitimate controller functions to raise temperature setpoints and lengthen defrost cycles,"Affected Platforms: Industrial refrigeration and cold chain monitoring systems, including Danfoss AK-SM and AK-SC series and Copeland and Dixell XWEB controllers Impacted Users: Supermarkets, cold storage operators, and blood banks Impact: XMR Miner and Remote Control of the compromised server Severity Level: Unauthorized changes to temperature setpoints and defrost cycles, delayed alarms, inventory spoilage, and fires
-
-On the night of October 11–12, 2026, attackers remotely changed refrigeration settings at about 700 retail sites in France. Tampering by attackers spoiled stock and caused at least 15 fires, according to France’s Cyber Crisis Coordination Centre (C4). A second wave began on November 1–2, spreading to at least 11 European countries. It also affected cold storage at French blood banks.
-
-In a typical supermarket, a central controller, the system manager, oversees refrigerated cabinets and cold rooms. Refrigeration contractors generally maintain these systems, often for multiple retailers. Contracts or insurance policies also often require remote temperature monitoring. As a result, the equipment is often outside the retailer’s IT network, sometimes connected via a basic 4G modem, and may remain in service even after the manufacturer stops providing updates. Because responsibility is shared between the manufacturer, installer, contractor, and retailer, security ownership can fall through the cracks.
-
-How the Attacks Worked
-
-Reconnaissance: C4 observed scanning for exposed industrial systems as early as April 2026, including conducting large-scale reconnaissance of Schneider Electric equipment over Modbus TCP port 502. C4 also linked infrastructure used in the October refrigeration attack to reconnaissance targeting Schneider Electric equipment.
-
-Initial access: In testimony before the French Senate, France’s national cybersecurity agency, ANSSI, said the October attackers gained access through controllers exposed directly to the internet and protected by weak passwords. Some controllers targeted in November reportedly still used factory-default credentials. Sekoia’s honeypots recorded password-spraying attempts against supervisor and admin accounts using 12345. On the evening of November 1, the honeypots also blocked an attempt to exploit a previously undisclosed flaw that allowed an administrator account to be renamed without authentication. Sekoia assessed that renaming the account was likely a first step toward resetting its password.
-
-Controller manipulation: Available evidence indicates that the attackers used legitimate controller functions to raise temperature setpoints and lengthen defrost cycles. Sekoia also reported changes to alarm thresholds, which delayed detection by maintenance staff for several hours. Malware deployment remains unconfirmed.
-
-Published vulnerabilities in refrigeration controllers can be chained to enable remote code execution, including root-level access on affected Copeland XWEB Pro devices. However, public reporting has not established that either wave exploited these vulnerabilities or that the account-renaming attempt succeeded on a production system. Direct internet exposure provided a route to the controllers, and weak credentials were enough to gain access during the October attack.
-
-The October attacks showed how access to internet-facing controllers can disrupt physical operations. For cold chain operators, securing remote access and monitoring changes to refrigeration settings and alarms can help reduce that risk.
-
-Recommended Mitigations
-
-Asset owners and refrigeration contractors should agree on who manages remote access, credentials, firmware, and monitoring at each site. The European Commission and the European Union Agency for Cybersecurity (ENISA) called for immediate action to reduce exposure, while CISA and its U.S. government partners issued guidance on hardening industrial refrigeration and cold-chain monitoring systems.
-
-Disable direct internet access. Identify publicly accessible controllers, including those connected through cellular modems. Remove port forwarding and isolate refrigeration systems from business networks and other operational technology (OT) assets.
-
-Secure the required remote access. Route vendor connections through a managed service that requires multifactor authentication (MFA). Limit each vendor to the systems and functions needed for maintenance and confirm that required temperature monitoring continues after the change.
-
-Manage credentials and firmware. Replace default or weak passwords, install vendor firmware updates, and identify end-of-life controllers for replacement. Back up known-good configurations so operators can verify settings and restore them after an incident.
-
-Monitor for unauthorized changes. Review authentication and configuration activity, including changes to temperature setpoints, defrost schedules, and alarm thresholds. Test that temperature alarms reach the staff responsible for responding.
-
-Fortinet Protections
-
-In a flat network, an attacker who gains access to a refrigeration controller can modify setpoints and defrost schedules across the cabinets it manages. With a segmented architecture, a FortiGate Next-Generation Ffirewall (NGFW) can restrict access to the controller, limit lateral movement, and provide visibility into unauthorized changes by inspecting traffic. FortiGate also supports advanced threat protection, virtual patching, and secure remote access. See the Fortinet network microsegmentation solution brief."
 bb99afc1453e,aaf123dbc47b,2026-11-24 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Vulnerability Management; Identity Security Posture Management; Data Security Posture Management,Article,"Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers,"Attackers Can Target the Real Checkout, Too FortiGuard Labs also found underground listings offering access to existing online stores","A Missed Delivery May Lead to a Fake Payment Page
 
 FortiGuard Labs identified lookalike domains impersonating major carriers, including USPS, UPS, FedEx, and DHL. Fake delivery notices can direct shoppers to pages requesting a small redelivery fee or updated shipping information, enabling operators to collect payments or personal data.

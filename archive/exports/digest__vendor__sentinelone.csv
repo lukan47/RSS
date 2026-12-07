@@ -1,4 +1,382 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+5097d4dc0a59,5097d4dc0a59,2026-12-07 15:30 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Elastic Security Labs,Identity Security Posture Management; Code Security,Article,30 new rules for GitHub attacks that start with a stolen identity,https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd,"Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then...","Elastic Security now ships 50 production GitHub threat detection rules; 30 of them are new, and eight of the new rules are at high severity. The rules cover what attackers actually use in GitHub: identities and tokens first, and then OAuth apps, Secure Shell (SSH) and deploy keys, self-hosted runners, branch protections, and Actions run history. A compromised account opens paths into continuous integration (CI) infrastructure and production systems, and the audit trail is already sitting in your logs. Most rules read audit events from the GitHub integration, and every query is public in the detection-rules repository. In this post, we include an Elasticsearch Query Language (ES|QL) query that groups the quiet alerts into one investigation. (See Hunt across GitHub alerts with ES|QL.)
+
+GitHub detection rule coverage mapped to MITRE ATT&CK
+
+Coverage is mapped to MITRE ATT&CK Enterprise v19.2.
+
+Coverage area
+
+New
+
+Existing
+
+Total
+
+Initial access
+
+2
+
+3
+
+5
+
+Credential access
+
+2
+
+0
+
+2
+
+Persistence
+
+4
+
+3
+
+7
+
+Defense impairment
+
+11
+
+2
+
+13
+
+Stealth
+
+1
+
+0
+
+1
+
+Discovery
+
+3
+
+0
+
+3
+
+Execution
+
+0
+
+5
+
+Collection
+
+2
+
+0
+
+2
+
+Exfiltration
+
+3
+
+2
+
+5
+
+Impact
+
+2
+
+5
+
+7
+
+Total
+
+30
+
+20
+
+50
+
+Together, the rules cover identity abuse, weakened security controls, suspicious repository access, GitHub Actions misuse, source-code collection, and destructive changes. Direct-event detections provide context, while behavioral and correlation rules surface unusual patterns across users, tokens, networks, and repositories.
+
+How to connect GitHub alerts into one investigation
+
+A sign-in from an unrecognized device may be routine. So may a new OAuth authorization or a burst of API requests. But when those events share an identity, token, source network, or repository and are followed by repository downloads, weakened controls, or deleted GitHub Actions workflow runs, the combined pattern deserves attention.
+
+Shared context helps analysts decide whether alerts are related. Lower-severity detections often provide the links between account access, discovery, collection, persistence, and cleanup.
+
+Hunt across GitHub alerts with ES|QL
+
+Analysts can hunt directly across .alerts-security.* in ES|QL to connect lower-severity GitHub alerts that share, for example, a source Internet Protocol (IP):
+
+GitHub audit log requirements before enabling these rules
+
+Confirm the plan, collection input, events, and fields required by each rule before enabling it.
+
+Requirement
+
+Detail
+
+Affects
+
+GitHub plan
+
+GitHub Enterprise Cloud with an enterprise plan, including audit log functionality
+
+All audit-based rules
+
+Unsupported
+
+GitHub Enterprise Server
+
+All audit-based rules
+
+Collection input
+
+API polling doesn’t return api.request events
+
+All API request rules
+
+Audit log streaming
+
+Enterprise audit log streaming, with API Request Events enabled
+
+GitHub API Failed Access Burst, GitHub API Sensitive Resource Enumeration
+
+Elastic Stack version
+
+Elastic 9.5.0 for ES|QL enrichments, Elastic 9.4.0 for one protected-branch rule
+
+Subset of ES|QL rules
+
+Use these rules with code scanning and telemetry from self-hosted runners. GitHub audit events don’t show workflow contents or every continuous integration and continuous deployment (CI/CD) behavior.
+
+Review gaps against your environment, including code changes, package publishing, CI/CD artifacts, cloud federation, and permission changes.
+
+All 50 GitHub detection rules by MITRE tactic
+
+The following catalog lists all 50 production rules.
+
+Initial access
+
+GitHub Actions Unusual Bot Push to Repository[New Terms | Low]. Finds the first github-actions[bot] push to an organization and repository pair in seven days.
+
+[NEW]GitHub Sign-in from Unrecognized Device[ES|QL | Medium]. Identifies a GitHub sign-in from an unrecognized device.
+
+[NEW]GitHub Token Activity from Unusual User Agent[New Terms | Low]. Finds token-authenticated clone, push, ZIP, or API activity from a user agent not seen for that user in 14 days.
+
+New GitHub Self Hosted Action Runner[ES|QL | Medium]. Finds registration of a self-hosted runner for GitHub Actions from a user and autonomous system number (ASN) pair not seen during the previous five days.
+
+GitHub Actions Workflow Modification Blocked[ES|QL | Medium]. Detects a GitHub Actions workflow attempting to create or modify workflow files in a protected branch when GitHub blocks the update because the application lacks permission.
+
+Credential access
+
+[NEW]GitHub Secret Scanning Alert for a Publicly Leaked Secret[ES|QL | High].Alerts only when GitHub marks a secret-scanning finding as publicly leaked, separating confirmed exposure from a generic scanner hit.
+
+[NEW]GitHub SSO Recovery Codes Activity[ES|QL | High]. Matches viewing, downloading, printing, generating, using, or failing to use enterprise or organization single sign-on (SSO) recovery codes.
+
+Persistence
+
+[NEW] GitHub Actions or Integration Secret Created[ES|QL | Low]. Detects supported GitHub Actions, Dependabot, or Codespaces secret creation by actors explicitly identified as non-bots.
+
+[NEW] GitHub OAuth Application Authorized[ES|QL | Low].Detects when a user authorizes a GitHub OAuth application.
+
+[NEW]GitHub Outside Collaborator Added to Repository[ES|QL | Medium]. Identifies an outside collaborator being added to a GitHub repository.
+
+GitHub Owner Role Granted To User[Event Query Language (EQL) | Medium]. Detects when a member is granted the organization owner role of a GitHub organization.
+
+[NEW] GitHub SSH or Deploy Key Added[ES|QL | Low]. Identifies the addition of an SSH public key to a GitHub user account or a deploy key to a repository.
+
+New GitHub Owner Added[EQL | Medium]. Detects when a new member is added to a GitHub organization as an owner.
+
+New GitHub Personal Access Token (PAT) Added[EQL | Low]. Detects fine-grained PAT resource access grants.
+
+Defense impairment
+
+[NEW] GitHub Advanced Security Disabled[ES|QL | Medium]. Detects enterprise-level GitHub Advanced Security disablement, disablement for new repositories or new user-namespace repositories, and organization-wide disablement for all or new repositories. GitHub now offers these capabilities as GitHub Code Security and GitHub Secret Protection, although the matched audit actions retain the advanced_security name. This rule doesn’t detect individual Code Security or Secret Protection configuration changes.
+
+[NEW] GitHub Audit Log Streaming Configuration Modified or Deleted[ES|QL | High]. Detects audit-stream configuration updates or deletion.
+
+[NEW]GitHub Dependabot Alerts or Security Updates Disabled[ES|QL | Medium]. Detects Dependabot alerts or security updates being disabled for a repository or organization, and Dependabot alerts being disabled for an enterprise.
+
+[NEW]GitHub Fine-Grained PAT Auto-Approve Enabled [ES|QL | Medium]. Detects when automatic approval of fine-grained PAT requests is enabled for a GitHub organization.
+
+[NEW]GitHub IP Allow List Modified [ES|QL | Medium]. Detects IP allow-list entry and enforcement changes.
+
+[NEW] GitHub MFA Requirement Disabled [ES|QL | High]. Detects when the two-factor authentication (2FA) requirement is disabled for a GitHub organization or enterprise.
+
+[NEW] GitHub OAuth App Access Restrictions Disabled [ES|QL | High]. Detects when OAuth App access restrictions are disabled for a GitHub organization.
+
+[NEW]GitHub PAT Access Restriction Disabled [ES|QL | Medium]. Detects when the organization control that restricts PAT access to GitHub organization resources is disabled.
+
+GitHub Protected Branch Settings Changed [New Terms | Medium]. Detects protected-branch activity from a user agent not seen during the previous seven days.
+
+[NEW] GitHub SAML SSO Disabled [ES|QL | High]. Detects when Security Assertion Markup Language (SAML) SSO is disabled for a GitHub enterprise or organization.
+
+GitHub Secret Scanning Disabled [EQL | Low]. Detects when GitHub secret scanning is disabled for a repository.
+
+[NEW] GitHub Secret Scanning Push Protection Bypassed or Disabled [ES|QL | Medium]. Detects bypass of GitHub secret scanning push protection, approval of a bypass request, or disabling push protection at enterprise, organization, or repository scope.
+
+[NEW] GitHub SSH Certificate Authority or Requirement Modified [ES|QL | High]. Detects creation or deletion of a GitHub SSH certificate authority (CA) or the disabling of the requirement that members use SSH certificates, for an organization or enterprise.
+
+Stealth
+
+[NEW] GitHub Actions Workflow Run Rapidly Deleted [ES|QL | Low]. Finds workflows with at least one run created and one run deleted within 30 minutes for the same organization and repository.
+
+Discovery
+
+[NEW]GitHub Activity from Credential Scanner User Agent [ES|QL | Medium]. Detects GitHub audit activity from user agents identifying themselves as TruffleHog or Nord Stream.
+
+[NEW] GitHub API Failed Access Burst [ES|QL | Low]. Finds groups of at least 15 failed API requests across at least 10 routes, grouped by the recorded user and source address.
+
+[NEW]GitHub API Sensitive Resource Enumeration [ES|QL | Medium]. Finds at least 15 requests across three or more sensitive API routes in a 10-minute bucket, requiring a source IP and an explicitly non-bot actor.
+
+Execution
+
+GitHub App Deleted[EQL | Low]. Detects GitHub App installation deletion events.
+
+GitHub Repo Created [Kibana Query Language (KQL) | Low]. Detects repository creation unless the event explicitly identifies the actor as a bot.
+
+GitHub UEBA - Multiple Alerts from a GitHub Account [Threshold | Medium]. Creates a medium-severity correlation alert when one user has five or more distinct open GitHub rule names during one hour.
+
+High Number of Cloned GitHub Repos From PAT [Threshold | Low]. Finds one OAuth access token or fine-grained PAT cloning at least 10 distinct private repositories in the lookback window.
+
+New GitHub App Installed [EQL | Medium]. Detects GitHub App installation events.
+
+Collection
+
+[NEW]GitHub Private Repository Forking Enabled [ES|QL | Medium]. Detects when private-repository forking is enabled.
+
+[NEW] GitHub Webhook Created or Configuration Changed [ES|QL | Low]. Detects webhook creation or configuration changes by actors explicitly identified as non-bots.
+
+Exfiltration
+
+GitHub Exfiltration via High Number of Repository Clones by User [ES|QL | Medium]. Finds groups of at least 25 repository clone events by the recorded user in the rule lookback.
+
+[NEW]GitHub Exfiltration via High Number of Repository ZIP Downloads [ES|QL | Medium]. Finds at least eight repository ZIP downloads in a 10-minute bucket from an explicitly non-bot actor with a source address.
+
+GitHub Private Repository Turned Public [EQL | Low]. Detects repository visibility changes to public, including transitions from internal or private visibility.
+
+[NEW] GitHub Repository Transferred Out of Organization [ES|QL | Medium]. Identifies when a GitHub repository is transferred out of an organization.
+
+[NEW] GitHub Token Clone Push or ZIP from Unusual ASN [ES|QL | Low]. Detects git clone, git push, or ZIP download authenticated with a classic PAT, fine-grained PAT, or OAuth access token from an ASN not previously seen for that user in the last seven days.
+
+Impact
+
+GitHub Activity on a Private Repository from an Unusual ASN [ES|QL | Low]. Detects when a GitHub user pushes to or clones a private repository from an ASN not previously seen for that user in the last seven days.
+
+[NEW]GitHub Organization Removed or Transferred from Enterprise [ES|QL | High]. Identifies when a GitHub organization is removed from an enterprise or transferred to another enterprise.
+
+[NEW]GitHub Payment Method Removed [ES|QL | Medium]. Detects payment-method removal recorded in GitHub audit data.
+
+GitHub Repository Deleted [EQL | Medium]. Detects repository deletion recorded in GitHub audit data.
+
+High Number of Closed Pull Requests by User [ES|QL | Medium]. Finds groups of at least 10 closed pull-request events by the recorded user in the rule lookback.
+
+High Number of Protected Branch Force Pushes by User [ES|QL | Medium]. Finds groups of at least 10 protected-branch force-push policy overrides by the recorded user.
+
+Several Failed Protected Branch Force Pushes by User [ES|QL | Medium]. Finds groups of at least five rejected protected-branch updates by the recorded user.
+
+How to roll out GitHub detection rules
+
+Before enabling an audit-based rule, confirm that its expected events reach logs-github.audit-* and that the fields used by its query are populated. The user and entity behavior analytics (UEBA) correlation rule reads existing alerts from .alerts-security.*.
+
+Enable high-consequence control changes and destructive activity first.
+
+Baseline approved GitHub Apps, OAuth Apps, scanners, bots, runners, and administrative ASNs.
+
+Use narrow exceptions for a known identity, token, repository, client, or network. Excluding all bots or all API activity removes useful context.
+
+Use low-severity direct-event alerts as investigation context, especially when token use, enumeration, collection, or control changes follow.
+
+Tune count thresholds to expected volume, first-seen rules to established baselines, and direct-event rules with narrow exceptions for approved administrators or automation.
+
+Review GitHub plan and telemetry requirements before assuming that a quiet rule means the behavior did not occur.
+
+Where to start with GitHub threat detection
+
+GitHub incidents rarely arrive as one obvious alert. This ruleset adds context across identities, tokens, repositories, and workflows. Start with the highest-consequence detections. Validate the telemetry, and expand coverage as you learn what normal looks like in your environment.
+
+References
+
+The following were referenced throughout the above research:
+
+Elastic: GitHub detection-rules repository
+
+Elastic Reference Docs: GitHub Integration
+
+MITRE ATT&CK updates, August 2026
+
+About Elastic Security Labs
+
+Elastic Security Labs is the threat intelligence branch of Elastic Security dedicated to creating positive change in the threat landscape. Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then integrates that research with the built-in detection and response capabilities of Elastic Security.
+
+Follow Elastic Security Labs on X (formerly Twitter) @elasticseclabs, and check out our research."
+c79b418edd84,c79b418edd84,2026-12-07 12:08 UTC,General Security News,SentinelOne,CSO Online,AI Security; Identity Security Posture Management,Article,A new cryptography clock starts ticking as AI labs accelerate post-quantum shift,https://www.csoonline.com/article/4257312/a-new-cryptography-clock-starts-ticking-as-ai-labs-accelerate-post-quantum-shift.html,"In a joint statement, OpenAI and Anthropic said that their researchers found the weaknesses separately while testing unreleased models","Enterprises are now facing two competing clocks for post-quantum cryptography. One is the government timeline, which gives many organizations until around 2030 to complete migration from vulnerable cryptographic systems.
+
+The other emerged this week, as OpenAI, Anthropic, Google, Microsoft, and Cloudflare advanced their own deadlines after warnings that AI systems are beginning to uncover weaknesses in some forms of traditional cryptography. Increasingly, it is the second clock that may matter most.
+
+In a joint statement, OpenAI and Anthropic said that their researchers found the weaknesses separately while testing unreleased models. The statement did not name the algorithms affected.
+
+“The weaknesses are in the underlying mathematics and have always existed,” the companies said, adding that the findings do not affect NIST’s post-quantum standards and are not an immediate threat to the public.
+
+Browser makers, certificate authorities, cloud providers and AI labs have set cryptographic deadlines for 2027 in the five days since the NSA warned that AI companies had found weaknesses in some widely used cryptography, years ahead of most government timelines.
+
+Executive Order 14412, signed in June, gives US federal agencies until December 31, 2030, to move their most sensitive systems to post-quantum encryption, and until December 31, 2031, for authentication.
+
+The 2027 clock
+
+The two labs are moving well ahead of the 2030 deadline. They said they are “aggressively bringing forward the migration of our own systems from several years out to the first half of 2027,” with critical systems finishing earlier.
+
+The first hard deadline for everyone else lands in March. Google said on December 3 that Chrome will stop trusting certificate authority keys that use ECDSA P-256 from March 15, 2027, and show a full-page warning on sites whose certificates chain to them. Microsoft said a day later that Edge and apps built on WebView2 will follow on the same date.
+
+Cloudflare, too, said it will be fully post-quantum by the end of 2027 and will require critical vendors to use post-quantum cryptography by then.
+
+“Earlier this year, we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027,” Cloudflare said in the statement.
+
+Nicholas DiCola, chief AI security and customers officer at Zero Networks, said the larger near-term risk lies in authentication.
+
+“Encryption doesn’t only keep secrets. It’s how systems prove who they are: signatures on software updates, certificates, identity tokens, firmware,” he said. “If that layer weakens, the damage looks like a ‘trusted’ update that isn’t, or a valid-looking identity that isn’t valid.”
+
+Governments split on the clock
+
+Australia’s Signals Directorate said in a blog post that frontier AI systems are “now also showing they can find weaknesses in some traditional asymmetric cryptography.” It told Australian organizations to have a refined post-quantum transition plan by the end of 2026, and asked vendors to deliver post-quantum capability through updates to products already in use.
+
+Germany’s BSI said it sees “no immediate and widespread threat,” but urged high-risk applications to migrate as early as possible and warned that further AI advances could force quantum-based schedules to be shortened substantially. Its national guideline targets the end of 2030 for high-risk systems.
+
+The UK’s NCSC has kept its existing migration milestones of 2028, 2031 and 2035.
+
+India’s CERT-In was more specific. Its critical-severity advisory on Dec. 4 told website operators, hosting providers and certificate authorities to check their certificate chains for ECDSA P-256 keys and move server keys away from P-256, citing Chrome’s announcement among its references.
+
+Which clock to follow
+
+Sakshi Grover, research director for IDC Asia/Pacific cybersecurity services, said the labs’ and Cloudflare’s dates show the pace is possible but do not fit most enterprises, and that the executive order covers only specified federal systems. She advised CISOs to set milestones by exposure and replacement time.
+
+“Use 2029 as a planning benchmark for broad migration, informed by Google’s target, then set earlier dates wherever a specific dependency demands them,” she said.
+
+Many enterprises have yet to begin. More than half of the 297 security leaders in a Gartner survey earlier this year had not started any post-quantum work. Only 14% of respondents to IDC’s October Data Security and Privacy Survey said they were prepared, Grover said.
+
+“Organizations that treat 2030 as the starting point will likely run out of time,” Grover added.
+
+The NSA warning “indicates that AI-powered cryptoanalysis is shrinking the runway CIOs have had to address postquantum cryptography,” Gartner analysts wrote in a Dec. 3 research note. They advised clients to deploy ML-KEM across their estates by 2030 and ML-DSA by 2032.
+
+What remains unknown
+
+No government or company has said which algorithms are affected. Cryptographer Filippo Valsorda argued last week that the NSA’s advisory points to 256-bit curves such as P-256, X25519 and Ed25519. None of the agencies or labs has confirmed that reading.
+
+The labs acknowledged they may not be alone. “AI is advancing quickly, and American labs are not the only research labs,” their statement said.
+
+Joe Chen, CTO of Trellix, said the gap shapes the response.
+
+“The agencies haven’t named the algorithms involved, so organizations must be able to replace any of them fast,” he said. “That starts with engineering teams knowing every place their systems use cryptography, because you can’t replace what you can’t find.”
+
+“Keeping attack methods confidential may reduce immediate misuse, but it also limits defenders’ ability to determine whether their systems are affected,” Grover said.
+
+She urged CISOs to ask suppliers for evidence of their cryptographic inventory, migration progress and ability to update affected products.
+
+“The labs’ screening should inform the risk assessment, not close it,” she said."
 39f46134f886,39f46134f886,2026-12-04 18:30 UTC,General Security News,SentinelOne,SentinelOne Blog,AI Security; Threat Intelligence; Endpoint Security; Vulnerability Management,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/,Bans Ransomware Payments The FBI has launched the “Countershift” campaign to help organizations counter AI-enabled cyberattacks and to build operational resilience,"The Good | FBI Launches Countershift, Court Jails “The Com” Leader & U.K. Bans Ransomware Payments
 
 The FBI has launched the “Countershift” campaign to help organizations counter AI-enabled cyberattacks and to build operational resilience. This initiative is a direct response to a recent and sharp surge in automated intrusions. Malicious actors, leveraging penetration testing frameworks such as ARTEX, are compromising corporate environments in just a few hours in some cases.
@@ -141,6 +519,7 @@ Agentic CBOM toolkit on GitHub
 Point the Agentic CBOM toolkit at one of your container images to see the reachable crypto tree, then run a compromise drill to find which paths need a config change and which need an upgrade.
 
 Try the Agentic CBOM toolkit on GitHub"
+d3975f261fe9,d3975f261fe9,2026-12-04 00:52 UTC,General Security News,SentinelOne,Google News: WWT,N/A,Article,"In 1984, A FedEx Salesman Borrowed $2,000 From His Father To Start A Business. Today, He's Worth $12.3 Billion",https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjNLZVdrQm9PZ0lyTGtVZHNpa29TNXNCQUpRRU9FTUFUQi12cXRqUEdiNlVMNmpCaXdYTklHNTNNZHdJMWVISGEzZFFUQnptRERaTWJjUjYya1BWVTVLSE9Cd3l1aGZFQWpHakhqUHVxb2RCUDE4UnNZdlRadkdKd19mcExmVjB1VThYUzh4M2VBaFUtNkE?oc=5,,
 7cf9255f49ba,7cf9255f49ba,2026-12-03 22:38 UTC,"Policy, Legal & Compliance",SentinelOne,SentinelOne Blog,Endpoint Security; AI Security,Article,Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption,https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/,An outside panel of cryptographers found the attack far too costly to threaten those standards and recommended continuing the transition,"Executive Summary
 
 On December 2, 2026, the NSA advised users of National Security Systems to immediately accelerate their move to post-quantum cryptography (PQC). The agency cites recent discoveries by frontier AI developers that affect the security of some cryptography in use, alongside the existing threat from quantum computing. It also states that adversaries are already collecting encrypted data to decrypt once they can. The advisory, Immediate Actions to Push Toward Post-Quantum (PP-26-4956), provides six steps organizations need to implement right away.
@@ -913,6 +1292,7 @@ PHP2Shell (CVE-2026-109618, CVE-2026-109619): critical PHP RCE FAQ: answers on t
 PHP2Shell: why one exploit doesn't work everywhere: what a week of exploitation showed about the PHP flaws.
 
 Java4Shell (CVE-2026-114938): OpenJDK RCE vulnerability FAQ: what the flaw is, who is affected, and what to do now."
+8313a5f7a6d3,8e517314db9f,2026-12-02 05:34 UTC,General Security News,SentinelOne,Google News: Trellix,Endpoint Security,Article,Top 10 Best EDR Solutions for Startups in 2027,https://news.google.com/rss/articles/CBMiZkFVX3lxTE81ZFlLbFF1b1dxNV9Ba0x0cFZaT1BjcU4xaU9EVHhQcTV2aDZoYkt1RXIzMW12bjdwaWczckd2NEhFeVdfZUlGTGNNNkJkRlNnQVlHQTIyYWI1LWJkNXdVbXpNU3RLd9IBZkFVX3lxTE81ZFlLbFF1b1dxNV9Ba0x0cFZaT1BjcU4xaU9EVHhQcTV2aDZoYkt1RXIzMW12bjdwaWczckd2NEhFeVdfZUlGTGNNNkJkRlNnQVlHQTIyYWI1LWJkNXdVbXpNU3RLdw?oc=5,,
 60befafff472,60befafff472,2026-12-02 01:37 UTC,General Security News,SentinelOne,CSO Online,Mobile Security; Identity Security Posture Management,Article,Google Authenticator outage is a stark reminder of the hazards of dependence on a single source,https://www.csoonline.com/article/4255423/google-authenticator-outage-is-a-stark-reminder-of-the-hazards-of-dependence-on-a-single-source.html,"“First, only iPhones on iOS 27 were affected","The Google Authenticator app went dark on Monday for some iOS users, a segment of whom were then unable to access critical applications.
 
 The Google statement on X merely said, “there was a bug in the latest update to the Google Authenticator app, v5.2.2, which affected a small set of iOS users, limited to iOS 27. We halted the rollout of the update for a few hours to fix the code and a fix is now rolling out in the App Store. Your Google Authenticator codes will be intact once you update to the new version, v5.2.3. We’re very sorry for the inconvenience.”
@@ -3538,59 +3918,6 @@ Shah's post does not say when the Australian findings were reported or whether t
 Shah's post also does not mention when the Australian findings were reported or whether they have been fixed. Neither post reports malicious use or says whether the researchers checked for it.
 
 Ping Identity was contacted for comment but did not respond by the time of publication."
-917776b199ad,917776b199ad,2026-11-09 00:00 UTC,General Security News,SentinelOne,Claude Blog,AI Security,Article,Claude can design electronic prototypes from start to finish,https://www.anthropic.com/research/claude-electronics-design,"You have to not only design and simulate a circuit board, but also reason about the board’s physical layout and how it will behave, model the mechanical components, and write...","A little over a year ago, we began testing how well Claude could design basic electronic circuits. We collaborated with Diode Computers,1 a company that designs and manufactures circuit boards, to train Claude on simple tasks—for example, on reading a chip’s datasheet and working out which parts a chip needs in order to run. The models we experimented with back then couldn’t reliably lay out a circuit board; they also struggled to design components that fit together. Now, Claude can both design and prototype electronic hardware from start to finish.
-
-Engineering an electronic device requires working through many complex steps and practical constraints. You have to not only design and simulate a circuit board, but also reason about the board’s physical layout and how it will behave, model the mechanical components, and write firmware—all while keeping track of which parts are readily available and what a factory is set up to build.
-
-To see how newer Claude models have improved in this area, we collaborated with Diode again, this time asking Claude Fable 5.2 to design three electronic devices: a speakerphone, a voice-assistant hub, and a handheld virtual pet. With minimal prompting, Claude was able to use geometric reasoning to lay out each circuit board, anticipate manufacturing constraints, and make sure its designs would work within them. It revised its own work, modeled its designs in computer-aided design (CAD) software, and, finally, directed human engineers to build prototypes that worked without any fixes to their circuitry.
-
-For each design, we began by giving Claude a simple prompt that outlined what kind of device to build and its main hardware requirements. The prompt for the speakerphone, for example, asked for “a puck that plugs into a computer over USB-C and includes microphones and a speaker, supporting Bluetooth with a PCB antenna.” Claude proceeded to write the device’s specifications, draw clean visual schematics, choose where to place the components on a printed circuit board (PCB), route the copper connections between them, design a 3D-printable enclosure, code the firmware, and prepare a parts list. Diode assembled the circuit boards and ran the firmware, under Claude’s direction. The final result was a prototype of a speakerphone that still works after weeks of use.
-
-Claude went through a similar process to build the voice-assistant hub and the virtual pet, and both are also still in good working order. Because the devices are early prototypes, we don’t yet know how they’ll hold up with continued use or whether they would pass commercial certifications.
-
-Reasoning through geometric problems
-
-The most substantial difference between Fable 5.2 and the models we used in our earlier tests was in how well Fable 5.2 reasoned through complex geometric problems, such as where to place components on a circuit board and how to route the copper connections between them.
-
-Earlier models had struggled to decide how to arrange basic components—placing supporting parts too far from the chips they served, for example, or orienting connectors incorrectly. Fable 5.2, by contrast, produced more compact, practical layouts. It routed the most important connections first: those that carry high-speed signals or high currents, or that are sensitive to noise. For example, for the voice-assistant hub, Claude started by routing the USB and Ethernet connections, which transmit signals along pairs of tracks—thin strips of copper on the board. It routed one pair of tracks at a time, keeping the two tracks in each pair the same length and correctly spaced. It also added tuning patterns—small zigzags that lengthen a track so that signals arrive at the same time—and arranged the parts of the power supply to make it more efficient.
-
-To demonstrate how much better Fable 5.2 is than earlier models at laying out circuit boards, we asked Diode to run PCB Gym—an internal benchmark that scores models based on how well they can place components and reroute connections on board designs whose layouts have been removed. Fable 5.2 scored 69% on the benchmark, compared with 25% for Fable 5 (Figure 2). It also performed better on BenchCAD 2.1, a public benchmark that tests whether models can rebuild 3D parts, assemblies, and circuit boards from engineering drawings and rendered images. Fable 5.2 scored 83.5%, nearly double the score of its predecessor, Claude Fable 5.1.
-
-Revising designs
-
-Earlier models rarely revised their own work when designing PCB layouts, even when it became clear that their placement choices would never let them finish routing the connections. Over the past year, Diode designed many boards with these models that were 95% complete but still unusable.
-
-When Claude noticed one of its designs wasn’t working, it would change course without being prompted to do so. For instance, when designing the speakerphone’s circuit board, which has four layers of copper, it reassigned signals to different pins on two of the chips. This allowed the tracks under the speakerphone’s touch-sensitive controls to stay on a single layer without crossing one another. Later, when the back of the board became too crowded, Claude swapped the signals on interchangeable pins and laid out a whole corner of the board again, rather than patching the problem with extra jumps between layers.
-
-And when placing tracks in its design file for the voice-assistant hub, Claude noticed that the copper connections were “getting too tangled to trace visually” and reasoned, “I should just rip these traces [tracks] and start fresh.” It proceeded to delete and reroute copper connections dozens of times until it found an arrangement that worked.
-
-Using software and documentation
-
-When a design decision for one of the devices depended on the details of a particular part, Claude often checked that part’s datasheet—a technical document published by the manufacturer. When asked whether the handheld pet would work without a battery, Claude read the charger’s datasheet and answered that it would run on USB power but predicted that the charging light would flicker, because the charger keeps recharging a small capacitor in the battery’s place.2
-
-To route the connections on the voice-assistant hub, Claude started with the design software Diode provided, which let it run the router (a tool for drawing tracks) built into KiCad, a widely used circuit board design program. KiCad’s router drew one track at a time between two points Claude chose. But the hub had long tracks running from a 100-pin connector, and Claude judged that routing these one by one would take too much step-by-step guidance.
-
-Instead, Claude wrote its own router: an algorithm that divides the board into a grid and searches it to find a clear path for each track. Within about half an hour, Claude had a router that could lay each long track in roughly a second. When Claude spotted an audio clock track running too close to the Ethernet tracks, it adjusted the router to leave more room around sensitive tracks.
-
-Keeping track of constraints and downstream effects
-
-Decisions made in one part of a design have downstream effects, which Claude kept track of. While designing each device’s enclosure, it wrote code to check that a 3D model of the circuit board would fit inside the enclosure without any components colliding. For example, it found that the speakerphone’s board couldn’t be lowered straight into the enclosure, because the mute switch would hit the back wall. Claude worked out that the board would fit if it was tilted by about 25 degrees during installation. It tested this in its 3D model and added the step to the assembly instructions.
-
-When designing the enclosure for the voice-assistant hub, Claude calculated that a 25 mm-long microphone port—the opening that lets sound reach the microphone—would resonate near 3.4 kHz. That is “right in the voice band,” it reasoned, “which is not ideal though still usable for voice assistant purposes. A better approach is a wedge-shaped enclosure that’s tall at the rear and steps down low at the front.” The wedge shape shortened the ports to about 10 mm, which raised the resonant frequency to about 8.9 kHz, at the very edge of the range used for speech. Claude also wrote firmware for the speakerphone that dims its ring of LED lights as the audio becomes louder, to keep the device under the electrical current limit Claude had designed into the board.
-
-Designing for real-world manufacturing
-
-In electronics design, engineers have to work within the constraints of the real world. That is, they have to make sure a factory can actually make the thing they want to build. They do this by running two kinds of checks: design-for-manufacturing (DFM) checks, which compare a circuit board’s geometry with the factory’s manufacturing limits, and sourcing checks, which confirm that their distributors have the parts in stock.
-
-Claude ran these checks itself and sorted the results into problems that needed fixing and flags it could ignore. Its checks for the voice-assistant hub flagged six slivers of solder mask (the protective coating on a circuit board) as too thin to manufacture. Claude fixed them by widening the openings in the solder mask, without moving any parts. The checks also flagged a connection between two grounds (shared return paths for electrical current) as an error, because the automated checker hadn’t recognized that the connection was deliberate. Claude correctly reasoned that it wouldn’t affect performance and ignored the flag.
-
-Diode manufactured all three boards directly from Claude’s design files, without any back-and-forth over adjustments. Factories and engineers often have to work through multiple rounds of manufacturing changes, and the Diode team told us they were surprised that they didn’t have to do this with Claude.
-
-Limitations and next steps
-
-All three of these devices are still prototypes: they haven’t been through electrical validation, antenna tuning, thermal testing, or certification, and they weren’t designed for mass production. Since Claude wasn’t connected to test equipment or to the machines that make and assemble circuit boards, engineers at Diode had to physically build and test the prototypes. Even so, over the past year, Claude has improved substantially at reasoning through decisions about component placement and routing, and it can now design electronics with minimal human guidance and help people build the prototypes. Other models are making progress here, too: OpenAI recently wrote about using its models to design a handheld device. Work like this could help engineers build and test new hardware designs faster.
-
-Next, we plan to investigate whether Claude can design denser, faster, and more complex boards, check them in simulation, and learn from measurements taken on the finished devices."
 f7a117ca6aa4,f7a117ca6aa4,2026-11-09 00:00 UTC,General Security News,SentinelOne,Varonis Blog,AI Security,Article,Complete AI Security Starts with the Agent,https://www.varonis.com/blog/complete-ai-security,"Detect and respond to AI threats: See misuse, compromised identities, and attacks like prompt injection as they happen, and act","AI agents work a lot like people, except they’re faster, teams can create thousands of them in a minute, and they don’t go home at night. That makes them immensely valuable but also a new kind of risk. Security teams are trying to keep up one tool at a time, and it’s costing them: many of the tools are data-blind, and the whole setup is hard to run. Teams end up toggling between solutions without the full picture.
 
 Complete AI security must involve a single control plane that addresses every use case, making it much easier to adapt. That starts with the agents: what they can reach, what they need to accomplish, and what they’re allowed to do. From there, it extends to every place agents operate. And because it’s built to evolve, it’s enhanced as quickly as agentic platforms are, so protection never falls a step behind.

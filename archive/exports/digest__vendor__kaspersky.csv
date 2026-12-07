@@ -1,69 +1,221 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-12daf50fe66e,12daf50fe66e,2026-12-04 22:34 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Security Affairs,Endpoint Security; Data Security Posture Management; Threat Intelligence,Article,Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus,https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html,"During routine threat hunting, researchers found the new tool in data collected from dozens of infected systems in Russia and Belarus","Kaspersky uncovers HiveMind and links three backdoors to an espionage campaign targeting organizations in Russia and Belarus.
+71f7222080a2,71f7222080a2,2026-12-07 15:46 UTC,Vulnerabilities & Patching,Kaspersky,Kaspersky Blog,AI Security; Vulnerability Management,Article,Vulnerabilities in P-256 elliptic curve encryption,https://www.kaspersky.com/blog/ai-cryptanalysis-p256-2026/58863/,The more urgent threat is a classical attack on current algorithms — to which post-quantum algorithms are immune — while an attack on post-quantum algorithms is of only...,"Over the past week, even people who don’t follow IT news very closely have learned that conventional encryption is under threat. All major media outlets — including, for example, The New York Times — have reported on this. As a result, the price of Bitcoin plummeted below $45,000 (from nearly $60,000) in just a few days, and the NSA, an independent group of cryptographers, Google, Mozilla, Cloudflare, OpenAI, and Anthropic have all issued statements.
 
-HiveMind is a previously unknown plugin discovered by Kaspersky researchers while investigating EAGERBEE, a modular backdoor used by Chinese-speaking groups such as CoughingDown, Worok, and Obstinate Mogwai for cyber espionage. During routine threat hunting, researchers found the new tool in data collected from dozens of infected systems in Russia and Belarus.
+The problem with these statements is that most of them are both vague and lack factual support. It’s not easy to understand from them what’s happened, how dangerous it might be, or (most importantly) what to do about it.
 
-The initial infection method remains unknown. However, attackers install EAGERBEE as a DLL file (zomnet.dll or imsman.dll) and register it as a service running under svchost. The imsman.dll sample was compiled in May 2023 but was first found on infected systems in November 2025. It uses VMProtect to make analysis harder and communicates with the domain top.argshipgis[.]com.
+Timeline of events and vague statements
 
-Solar 4RAYS had already documented this persistence technique in May 2025, suggesting that this part of the attack is not new.
+November 23–24. Various AI labs publish solutions to important mathematical problems. Anthropic and OpenAI almost simultaneously publish proofs of the VP≠VNP problem — an algebraic “cousin” of the P≠NP problem, which is of fundamental importance for asymmetric encryption algorithms. But no one has solved P≠NP itself, and the VP≠VNP solution has not yet been verified by humans.
 
-HiveMind is the new part. It lives only in memory, and the researchers spotted it inside the svchost process that hosts EAGERBEE. Its build timestamp says April 2022, and it has no VMProtect and no control flow obfuscation.
+November 24–25. Scientist Scott Aaronson writes in his blog that he is “virtually certain” that labs are sitting on unpublished “bombshells” in the field of cryptography. Social media turns this into rumors that “RSA has been cracked” and “P=NP”.
 
-“The plugin is a DLL that exports the b and Transfile functions. The b function takes two arguments, which initialize two global variables that the main code does not use.” reads the report published by Kaspersky. “The plugin’s main code is in the Transfile function, which also takes two arguments:
+November 30. Anthropic publishes four papers on lattice-based cryptography, including a quantum algorithm that attacks the mathematics underlying post-quantum encryption algorithms — specifically, the ML-KEM and ML-DSA standards.
 
-1 The data buffer received from the EAGERBEE C2 server
+On the same day, a group of 21 cryptographers from the CIRG (Cryptography Incident Review Group) concludes that the attack is “galactic” [theoretically real, but wildly impractical] in scale, and so poses no practical threat. (A more techy take on “galactic”: computer scientists describe an algorithm so when it beats the alternatives only on inputs too large to ever compute.)
 
-2 The length of this buffer
+December 2. The NSA urges owners of critical systems to “immediately accelerate” the transition to post-quantum cryptography due to these discoveries made by AI companies. A joint statement from the NSA and CISA assures the public there’s no “immediate and widespread threat”. Eight companies issue a brief statement supporting this call: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.
 
-The Transfile function implements a full-featured, previously undocumented backdoor that supports more than 50 commands, most of which have three or four subcommands each.”
+December 2. Cryptographer Filippo Valsorda, who previously worked at Cloudflare, calculates — based on the NSA’s wording — that algorithms based on 256-bit elliptic curves are “likely broken or significantly weaker than thought”.
 
-The delivery process is quite complex. The C2 server sends the plugin over TLS, but the data is also encrypted with a custom XOR method and compressed with zlib. EAGERBEE then loads the plugin directly into memory using the open-source MemoryModule project and runs its exported Transfile function. A special command with a length value of -2 tells the plugin to start and send information about the infected system to the attackers. A command with a zero-length value stops the process.
+December 3. The New York Times publishes an article suggesting that the NSA asked both OpenAI and Anthropic to suspend their cryptographic research. and leave it to a small team working closely with the agency. Bitcoin loses about 15% in a single day, falling to $50,000.
 
-The plugin offers 49 main commands, or 52 when additional commands are included. Its features resemble a complete penetration testing toolkit. Three commands help attackers move across a network using WMI, Task Scheduler, the older AT mechanism, and a temporary service created through direct RPC calls. Another command collects digital certificate information from the MY, CA, ROOT, and SPC stores.
+December 5. In a joint statement, OpenAI and Anthropic acknowledge that their discoveries were the reason behind the NSA’s warning. Meanwhile an anonymous “U.S. official”, told Axios that “the world isn’t coming to an end”. Still, Bitcoin continued to fall — reaching around $43,000.
 
-Other commands give attackers several ways to control compromised systems. They can open a simple command shell, upload or load DLL files, inject code into svchost, or start a hidden cmd.exe process using the security token of explorer.exe. The plugin also supports SOCKS proxy connections and slow data theft. When normal file access is blocked, it can read raw disk clusters instead, leaving a temporary file behind. Attackers can also load additional plugins.
+Further confusion arose because Anthropic contributed to two stories almost simultaneously. The first was a study on a “galactic” quantum attack against a certain class of post-quantum algorithms. The second involved unpublished and more urgent (though apparently not “fire-level”) findings concerning classical, pre-quantum algorithms, made in parallel with OpenAI. In a joint statement on December 5, both companies explicitly stated that these stories are unrelated.
 
-The remaining commands support system reconnaissance, file operations, timestamp changes, password-protected CAB archives, file downloads, and power management.
+Statements from the NSA, cryptographers, Mozilla, OpenAI, and Anthropic
 
-This version differs from the EAGERBEE variant that Kaspersky reported in the Middle East in January 2025. That version used a small central component to load separate modules for file operations, processes, services, remote access, and network activity. The version found in Russia combines these capabilities into one large plugin, while still allowing attackers to load additional modules when needed.
+NSA, December 2. The recommendation for Immediate Actions to Push Toward Post-Quantum requires owners of critical IT systems to “immediately accelerate” the transition to post-quantum algorithms. As part of the inventory process, the recommendation suggests noting all cryptosystems based on elliptic curves — except P-384 and P-521 — as well as EdDSA. However, the agency doesn’t name any vulnerable algorithms, so what’s most interesting are the omissions — the algorithms that are simply not listed.
 
-The oldest known sample, dating back to April 2022, already included the Transfile function. Elastic’s first public analysis, published in September 2022, linked the backdoor to a campaign targeting Mongolia.
+NSA, CISA, and ONCD, December 2. Joint statement: Discoveries by AI companies “impact the security of some of the cryptography in use today”, but “do not pose an immediate and widespread threat”.
 
-“This timeline confirms that the attacks on Russia began before EAGERBEE was first publicly reported, and that the backdoor version used in these attacks evolved in parallel with the versions used in the campaigns abroad.” states the report. “Our telemetry shows that the EAGERBEE HiveMind plugin has been used in attacks on Russian organizations since at least July 2024 and is still in use today – the attackers continue to actively use and improve this tool.”
+CIRG, November 30. A group of 21 cryptographers evaluated Anthropic’s paper on lattice cryptography: the attack is theoretical, but the transition to post-quantum algorithms must continue. The group also asks AI labs to share their findings with cryptographers.
 
-HiveMind has hit Russian organizations since at least July 2024, and the attackers still use it.
+Mozilla, December 3. Mozilla didn’t provide details, but according to the company, there’s been a “significant breakthrough in classical cryptanalysis of at least one widely used public-key cryptosystem.” The company calls this an “immediate but narrow threat” to high-value targets of interest to states with significant resources.
 
-In about a third of cases, another implant sat next to EAGERBEE. ShadowRelay, which Solar 4RAYS described in January 2026, can load plugins, run as client or server, inject into processes, reuse network ports and relay traffic between infected machines without internet access. Nobody had tied it to a known group. In July 2025 the researchers found a loader that ran as a service called AppMgmt and kept restarting ShadowRelay if its process, CryptoAxw.exe, disappeared.
+OpenAI and Anthropic, December 5. Researchers at both companies independently discovered vulnerabilities in cryptosystems while testing their unreleased models. The vulnerabilities lie in the mathematics itself and “have always existed”. NIST’s post-quantum standards are unaffected; there’s no immediate threat. The findings were immediately reported to the government, and the parties coordinated on what to disclose and when. The methods and timelines of the discoveries aren’t being published, access to the results is restricted, and the models have been equipped with additional protective filters to prevent anyone from quickly replicating this research.
 
-The configuration they pulled out is telling. It points to 5.39.253[.]206 on port 443, uses AES, reconnects every 456 seconds and calls itself “OneDrive client application”. Two plugins turned up. The shell plugin runs several channels over cmd, PowerShell, Python, SSH, FTP or telnet, and the file plugin lists drives, moves files in chunks, packs directories into tar archives and launches files through a temporary batch script. The developers even misspelled “drives” as “drivers” in the JSON, which is oddly reassuring.
+The statement from OpenAI and Anthropic suggests that slowing down legitimate research will not prevent malicious actors from replicating the discoveries. This reads like a polite refusal in response to the NSA’s request to suspend the research.
 
-The C2 address is the first real link. That same server appeared in Kaspersky’s earlier HelloNet investigation, where the attackers used it to build a reverse SSH tunnel into the victim’s network. A ShadowRelay sample active from January to May 2026 talked to it, and in May the operators used a ShadowRelay session to install EAGERBEE. They registered it as “Network Monitor Serial Service” and described it as a tool that “retrieves the serial number of any portable music player connected to your computer”. Few servers in Russian government networks have ever met a portable music player.
+An above-mentioned anonymous U.S. official made an interesting statement in their conversation with Axios: “Bank accounts aren’t being emptied. There’s no need to stockpile food. The world isn’t falling apart”.
 
-The attackers used standard Windows tools such as net, tasklist, and ping for reconnaissance, alongside iplircmd.exe, an internal ViPNet utility for listing network nodes. They used renamed PuTTY plink copies to create tunnels, moved across systems with schtasks and wmic, collected credentials, and dumped process memory. On one machine, they also used WinRAR to steal documentation for specialized Russian software.
+Two things are clear from all these statements: one or more important cryptographic algorithms have turned out to be less reliable than previously thought — but not weak enough to be a full-blown disaster.
 
-The PhantomNet activity began with a compromise of HelloNet. Attackers planted HelloInjector and HelloBackdoor in ViPNet update and CSP folders, using HelloBackdoor to run other tools. They also modified ViPNet Application Control through undocumented COM calls to allow malicious software to run. This highlights their continued efforts to understand and bypass ViPNet security mechanisms.
+Everything else is unclear. Officially, no details have been disclosed regarding the vulnerable algorithms, their parameters, the cost of an attack, or whether a quantum computer is required for such an attack. Without this information, it’s impossible to assess the actual risk, and both information security professionals and mathematicians, are dissatisfied. Gizmodo called the statement from OpenAI and Anthropic “vagueposting” — nothing but vague hints.
 
-In May 2026, HelloBackdoor delivered PhantomNet, which attackers used to deploy more tools, including ShadowRelay. They also introduced Typhoon Loader, a VMProtect-protected loader that hides its configuration in a file disguised as a font and communicates with its C2 server through a custom protocol over raw TCP.
+Is P-256 under attack?
 
-PhantomNet has a messy naming history, and Kaspersky decided not to make it worse. NTT Security dates the first samples to March 2017, SManager showed up in December 2020, and ESET kept the older PhantomNet name the same month. Elastic called it DOWNTOWN in 2023, Sophos saw it in Operation Crimson Palace in 2024, and Kaspersky tracks an earlier branch as Core Module, linked to CoughingDown. Debug strings in the new code show the developers still say SManager internally, and sometimes “LZ RAT”.
+If we judge by actions rather than words, suspicions about 256-bit elliptic curves are gaining traction. Here’s what the relevant companies have already done:
 
-The 2026 version looks different on disk. Components sit in %PUBLIC%\Libraries, and an AutoIt script decrypts the main shellcode with AES-256-CBC only on the first run. After that, a new loader called WasmLoader (mscoree.dll) takes over and runs WebAssembly bytecode through the open-source Wasm3 library. The configuration supports up to five C2 servers, a working-hours schedule, SOCKS and C2 updates from a web page, and the tested chains used a service named ScNetSvc.
+Cloudflare has brought forward its planned full transition to post-quantum algorithms from 2029 to the end of 2027. OpenAI and Anthropic are transitioning their systems by the first half of 2027, with critical systems migrating earlier.
 
-The latest version of PhantomNet includes several changes. Its plugin manager remains largely unchanged, but attackers have added new features, including Cascade mode, which turns infected systems into relays, and HideNet mode, which hides shellcode inside cmd.exe and PowerShell. Neither has been observed in real attacks. Two plugins have been found in incidents: ExplorerManager, a file manager, and an upgraded RemoteShell that supports 22 commands and an interactive shell.
+Starting March 15, 2027, Chrome will no longer trust certificate chains where the certificate authority (CA) key is ECDSA P-256. This specifically refers to CA keys, not the website’s certificate itself. Visitors to websites where certificates are signed with a weak CA key will see a full-screen warning. Google also recommends migrating server certificates away from P-256 and using the hybrid X25519MLKEM768 protocol (classical + post-quantum) for key exchange.
 
-EAGERBEE and ShadowRelay have affected dozens of organizations in Russia and Belarus, across government, education, science and business. PhantomNet has targeted fewer than ten Russian organizations, mainly in government and research.
+Where hybrid key exchange isn’t available, Firefox will prefer P-384 over X25519 and P-256.
 
-Attribution remains uncertain. Kaspersky links the tools to CoughingDown, while other researchers associate similar attacks with Obstinate Mogwai, IronHusky, BlueTraveller and Worok. Cooperation between several Chinese-speaking groups cannot be ruled out.
+Let’s Encrypt advises clients to request ECDSA P-384 or RSA-3072 certificates by default, and may migrate its intermediate RSA certificates to 3072 or 4096 bits.
 
-Researchers warn that attacks could expand. The key lesson for defenders is that trusted software update channels such as ViPNet can become delivery paths for multiple malicious tools.
+All this means that the “breakthrough in cryptanalysis” almost certainly concerns elliptic curves, but it has sparked broader concerns. In its list of “weaker” algorithms, Mozilla cites P-256, Curve25519, and RSA-2048. However, attacks on P-384 and RSA-4096, according to the company, “are not considered an immediate threat”. Filippo Valsorda draws attention to the NSA’s list: when conducting an inventory, special attention should be paid to all curves except P-384 and P-521, plus EdDSA. This leads to the conclusion that all 256-bit curves are under suspicion: P-256 and the Curve25519 family (X25519, Ed25519). P-256 was simply the first to come under fire because a significant portion of web certificates rely on it.
 
-“One of the key outcomes of this research was reconstructing the order in which the tools were deployed. We found that ShadowRelay was used to install EAGERBEE, and that in some HelloNet episodes, the EAGERBEE and ShadowRelay pair appeared on compromised systems after PhantomNet had been used. This allowed us to establish a direct link between tools that other researchers had previously reported finding together.” concludes the report. “That said, the overlaps with CoughingDown apply only to certain HelloNet episodes and are insufficient to extend this attribution to the entire campaign. PhantomNet was present only in some cases, and other HelloNet tools show no convincing technical links to EAGERBEE, ShadowRelay, or PhantomNet.”
+The NSA makes no specific mention of RSA, but it does allow the use of RSA-3072 (and even RSA-2048, for compatibility) for the infrastructure’s root keys. However, Mozilla has still classified RSA-2048 as “weaker”, so extending RSA keys to 3072 bits isn’t just paranoia. That said, switching to RSA-3072 and P-384 buys more time rather than solves the problem (more on this below).
 
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+Another important detail: both Mozilla and Valsorda consider this a classical attack. In other words, it doesn’t require a quantum computer, but rather conventional computing power — albeit plenty thereof.
 
-Pierluigi Paganini
+What does this have to do with post-quantum encryption?
 
-(SecurityAffairs – hacking, HiveMind backdoor)"
+Calls to accelerate the transition to post-quantum algorithms were already being heard loudly even before this latest development: in 2026, Google, Microsoft, and Cloudflare each brought forward the deadlines for their own migrations to 2029. The “quantum threat” is drawing ever closer, and the end of the decade is increasingly being cited as the time when a cryptographically significant quantum computer will emerge (“Q-day”).
+
+But recent announcements have added to the confusion here as well. On November 30, Anthropic published four papers — including a quantum algorithm that solves certain variants of the Ring-LWE and Module-LWE problems in quasi-polynomial time rather than exponential time. In plain English, this means that mathematical problems in the field of “structured lattices” can be solved faster than previously thought, and this affects NIST post-quantum standards ML-KEM for key exchange and ML-DSA for digital signatures. However, this has no practical significance, and Anthropic itself has also called the algorithm “galactic”:
+
+an attack requires a quantum computer; no “classical” attacks have been found;
+
+according to CIRG’s assessment, known attacks on ML-KEM and ML-DSA are much cheaper;
+
+the other three Anthropic papers, on the contrary, reinforce confidence in “unstructured lattices“, on which, for example, the FrodoKEM algorithm is based.
+
+Anthropic acknowledges that its findings undermine long-term confidence in algorithms based on structured lattices. In general, post-quantum algorithms are much newer than RSA and elliptic curves, and have been tested significantly less. Therefore, CIRG advises choosing the highest available level of resilience, hybrid schemes based on different mathematical foundations, and advices embedding cryptographic agility — the ability to quickly change algorithms — into systems from the very beginning.
+
+This has nothing to do with the weaknesses of elliptic curves — it’s just that Anthropic, having embarked on cryptanalysis, made several discoveries. But vague statements have caused confusion for many: it seems like “something post-quantum has been broken”, yet everyone is being urged to switch to “something post-quantum”. In reality, everything adds up. The more urgent threat is a classical attack on current algorithms — to which post-quantum algorithms are immune — while an attack on post-quantum algorithms is of only theoretical significance.
+
+The best practical option today is using hybrid algorithms like X25519MLKEM768: to break them, one would need to break both the classical and the post-quantum parts.
+
+The actual scale of the threat
+
+Most likely, the P-256 curve has not been completely cracked, but rather the cost of computing the private key from the public key has been significantly reduced. However, since this has not been declared a world crisis, only governments with substantial computational resources can afford such an attack. This is also indicated by Mozilla’s description of a “narrowly targeted threat to high-value targets”. Cryptographers not involved in the research estimate that the cost of such an attack starts at $10 million. No one is going to break keys to steal a few thousand dollars in a bank account. However, long-lived keys that protect large-scale systems — such as certificate authority certificates, smartphone firmware signatures, DNSSEC, and large cryptocurrency wallets — are at risk.
+
+What’s at risk
+
+Algorithms in use
+
+Difficulty of replacement
+
+Web certificates (TLS)
+
+P-256, RSA-2048
+
+Low: certificates are replaced every few months
+
+Key exchange in TLS
+
+X25519, P-256, X25519MLKEM768 hybrid
+
+Low: major browsers already use the hybrid protocol
+
+Key exchange in SSH
+
+X25519MLKEM768 hybrid
+
+Low, if both parties are using an up-to-date version of OpenSSH
+
+Client certificates in SSH
+
+MLDSA44-ED25519, P-256 hybrid
+
+High: keys must be regenerated; many SSH implementations haven’t yet been updated
+
+WireGuard
+
+Curve25519
+
+Medium: the protocol itself in its first version is strictly based on P-256, but many commercial VPN services implement post-quantum key exchange on top of it
+
+Secure Enclave in the iPhone, passkeys
+
+P-256
+
+High: in many cases, new hardware is required rather than a firmware update
+
+DNSSEC
+
+P-256 (among others)
+
+Medium. Changing the zone algorithm with the registrar’s involvement
+
+Signal, iMessage
+
+Hybrid — Curve25519 / P-256 + post-quantum
+
+Messaging is already secure
+
+WhatsApp, RCS
+
+Curve25519
+
+Low, but depends on the specifics of how encryption is implemented on a particular smartphone
+
+Bitcoin, Ethereum
+
+P-256 (secp256k1)
+
+Very high: requires network consensus and fund transfers by account holders
+
+Solana
+
+Ed25519
+
+High, but asset protection is planned by March 31, 2027
+
+Of the 630 million new TLS certificates issued in November 2026, half use P-256 keys, and another 39% use RSA-2048. In other words, 90% are based on keys that Mozilla considers weaker. Chrome’s decision to revoke trust in March will affect 27% of certificates from 64 CAs using P-256 keys, with three-quarters of them issued by a single CA — Google Trust Services. The scale is large, but the replacement process is routine; certificates in this group are mostly reissued automatically. Let’s Encrypt uses P-384 and RSA keys for its CAs, so its clients won’t be affected by Chrome’s ban.
+
+The situation is better when it comes to key exchange. Hybrid post-quantum key exchange protects 52% of Firefox connections and about 73% of browser connections to Cloudflare. Such traffic cannot be decrypted — even if P-256 becomes insecure.
+
+Where the replacement is truly difficult is with hardware keys. The Secure Enclave in the iPhone works only with P-256 keys, and banking apps’ device binding and Apple app certification are built on them. Virtually all passkeys are signed using the ES256 algorithm, which is also P-256. The same applies to smart cards, TPM modules, and a wide range of IoT devices. Storing the key in a secure chip doesn’t help here: an attacker can derive the private key from the public key. It remains unclear what Apple, Google, and other manufacturers will do about this — or when. Both iOS and Android have long since begun implementing support for post-quantum algorithms, but this is a phased process that so far affects only certain parts of iOS 26 and Android 17.
+
+Messaging apps are also at risk. Their encryption is typically based on Curve25519. However, Signal and iMessage have long since supplemented their classic key exchange with post-quantum methods (PQXDH and PQ3), so this hybrid system protects communications from the compromise of a single component. WhatsApp and Rich Communication Services (RCS), however, have not yet received these updates. Meta informed the EFF that security measures for WhatsApp are “in the process of being implemented”, but did not specify a timeline.
+
+Bitcoin and other cryptocurrencies
+
+Bitcoin and Ethereum use the secp256k1 elliptic curve. It was not mentioned in the announcements by the NSA and AI labs, but it’s also 256-bit, so a universal attack on such curves would affect it as well. Solana uses Ed25519 from the Curve25519 family, and the address in this system is the public key itself. In Bitcoin, the public key is not always visible, but “public” addresses hold about 7.2 million BTC, or 36% of all coins.
+
+Decentralization means it’s impossible to quickly replace the signature algorithm across all software and hardware. Even when post-quantum signatures become available, owners will have to transfer their coins to new wallets themselves, and coins with lost keys will remain vulnerable. Bitcoin Core developers promise to formulate the first proposals by the end of January 2027. Ethereum has moved up its target for post-quantum protection from December 2029 to the end of 2027.
+
+Stablecoins like USDT inherit the risks of their underlying blockchains (Tron and Ethereum use secp256k1, Solana uses Ed25519), but the main target for attacks is the issuer’s administrative keys, which allow for issuing and freezing tokens, as well as updating smart contracts. Tether, on the other hand, can freeze stolen tokens and reissue them without network consensus. However, unlike Circle with USDC, the company hasn’t published a post-quantum plan for USDT.
+
+Specific recommendations
+
+For regular users (worth telling company employees)
+
+Don’t panic. But scammers will surely try to capitalize on the news by urging users to “transfer cryptocurrency to a quantum-secure wallet”, “install an encryption update via the link”, and so on. There’s only one piece of advice here: don’t install anything from questionable sources.
+
+Update software immediately. Operating systems, browsers, banking apps, and messaging apps should be updated without delay — but, again, only from official app stores. It’s through these updates that new algorithms will be introduced.
+
+For truly confidential messaging, it’s best to use Signal or iMessage right now.
+
+Don’t give up on access keys and hardware-based two-factor authentication. Cracking the encryption for each physical key would require a separate attack — and that’s expensive. Such a targeted attack on a key is far from the main threat to a typical account; it’s much rarer than phishing and password theft.
+
+For users of digital signatures: if you’ve a choice of algorithm and key length when obtaining a certificate from a bank or other institution, choose the strongest option: RSA-3072, P-384, or a post-quantum hybrid algorithm.
+
+It’s difficult to give cryptocurrency owners advice that balances cybersecurity with avoiding immediate financial losses. Converting Bitcoin or Ether into fiat currency or niche cryptocurrencies means locking in losses at current market levels.
+
+For organizations
+
+It’s time to update and prioritize plans for crypto agility. The situation isn’t yet critical, but once the “fire” starts (if it does), it will be too late to plan.
+
+When setting your timelines, rely on companies that aim to migrate critical systems to “post-quantum” solutions within the next 6–12 months.
+
+Conduct an inventory of cryptographic dependencies. The NSA recommends analyzing: TLS, VPN, SSH, PKI, code signatures, and firmware signatures. Note all instances where 256-bit curves and RSA-2048 are used.
+
+Identify bottlenecks where migration is impossible or requires external assistance. Pay particular attention to legacy hardware, IoT devices, network devices, and storage systems with built-in encryption — and, of course, HSMs. Contact vendors and obtain clarification on the timeline for supporting post-quantum and hybrid algorithms.
+
+Prepare compensatory measures. Remove certain systems from public access — not only from the internet but also from the organization’s internal office network. Move systems to an additional VPN tunnel protected by hybrid post-quantum encryption.
+
+Update supported software to versions that work with hybrid digital signature and key agreement algorithms. Prioritize server software and SSH, then proceed according to the inventory list.
+
+Review certificates. What certificates does the organization have, and which CA signed them? If the CA’s key is P-256, it may be subject to restrictions after March 15, 2027. A 90-day certificate from such a CA, issued after mid-December, won’t survive until the end of its validity period. Certificate lifespans are already shrinking, so now’s the time to automate issuance via ACME, while also switching the CA and key algorithm to P-384 or RSA-3072, if necessary.
+
+Enable the X25519MLKEM768 hybrid key exchange on web servers, load balancers, and VPNs. Where this isn’t possible, Mozilla recommends at least P-384. For SSH, you need to upgrade to OpenSSH 10.6, and switch to ssh-mldsa44-ed25519 hybrid keys.
+
+Evaluate DNSSEC migration. If zones are signed with algorithm 13 (P-256), plan the algorithm change in coordination with your DNS provider and registrar.
+
+For software and protocol developers
+
+Consult with experts in applied cryptography, and ensure crypto agility in your software. Avoid hard-coded algorithms and key sizes, and block algorithms known to be weak or vulnerable.
+
+Allocate resources for applications or devices to operate with post-quantum keys and signatures. An ML-DSA signature is dozens of times longer than an Ed25519 signature.
+
+Use hybrids of classical and post-quantum algorithms and choose security levels with a margin — no lower than ML-KEM-768, and preferably ML-KEM-1024.
+
+Where classical cryptography is still unavoidable, update the default parameters: P-384 instead of P-256, and RSA keys of 3,072 bits or longer."
 9a6af961ddfa,9a6af961ddfa,2026-12-03 07:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Endpoint Security; Threat Intelligence,Article,From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia,https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/,"While analyzing the available telemetry, we found that a separate loader was used to launch ShadowRelay in July 2025","Introduction
 
 Our research began with monitoring the activity of EAGERBEE (also known as Donnect, Thumtais, and HDMan), a modular backdoor that several Chinese-speaking groups, including CoughingDown, Worok, and Obstinate Mogwai, use for cyber-espionage. While analyzing telemetry from dozens of infected hosts in Russia and Belarus, we discovered a previously undocumented EAGERBEE plugin that supports more than 50 commands.
@@ -4174,115 +4326,6 @@ Critical
 Datastore wipe artifacts
 
 Rapid creation of wipe markers or destructiv [truncated for CSV - full text is in the JSON export]"
-2f19e41802f7,2f19e41802f7,2026-11-12 16:52 UTC,Vulnerabilities & Patching,Kaspersky,Kaspersky Blog,AI Security; Vulnerability Management; Mobile Security,Article,Capabilities and vulnerabilities of the Muse AI agent | Kaspersky official blog,https://www.kaspersky.com/blog/muse-ai-vulnerabilities-and-privacy/56687/,"Around the same time, a researcher found a vulnerability that let an attacker take control of Muse and act on the owner’s behalf","That’s how the Odyssey might have opened if it were about Muse, Meta’s new AI agent. For now, the agent is available only as an iOS, Android, or macOS app and on the web. Even so, it’s already caught on: according to Meta’s official figures, Muse had been downloaded more than 10 million times by October 21.
-
-The agent can do a lot: read your conversations and calendars, remind you about meetings and tasks, reply to messages and emails, track your spending, make purchases, search the web, generate content, and much, much more. In short, a full-blown concierge service for the chronically busy. Muse’s creators have admitted they drew heavily on the headline-grabbing AI agent OpenClaw, which researchers coincidentally found full of serious security holes.
-
-But soon after launch, the bad news about Muse started piling up. First, a journalist discovered that the agent had gotten into his conversations without explicit permission. Around the same time, a researcher found a vulnerability that let an attacker take control of Muse and act on the owner’s behalf. And then it turned out that the calls the AI was supposedly making were actually being handed off to… human operators.
-
-We look at how all this could happen, and how to use Muse as safely as possible.
-
-When the agent reads more than it should
-
-Journalist Jason Aten installed Muse on his iPhone and Mac, and deliberately didn’t give the agent access to the Messages app. Yet after he exchanged messages with a colleague about the new iPhones, Muse unexpectedly offered to draft a column on that very topic, citing his editor’s message about the deadline. Aten immediately asked the agent how it had acquired that information.
-
-Muse’s explanation was that the Mac app had merely been passing it the text of notification pop-ups, which sounded quite plausible at first glance. But then Aten discovered that Muse had been syncing data directly from the local message database on his Mac. The sync had reached row 187 462 of the database. That number alone doesn’t reveal exactly how many messages were processed, but this was clearly far more than a few notifications.
-
-According to a Meta employee, Muse could read conversations only if the user had separately allowed access to Messages and given the app Full Disk Access. How the agent managed to read the conversations without explicit permission remains unclear. The likely culprit was an opaque permissions interface.
-
-Zero-day vulnerability in Muse
-
-Just as the message-snooping scandal broke, researcher Patrick Wardle found a serious vulnerability in Muse tied to how the app stores and uses its internal settings.
-
-Muse keeps several of these settings locally, and some of them could be changed with hardly any restrictions. One of these settings determines which server receives your voice input for speech recognition. Normally, these requests go to a Meta server, but Wardle found that almost any local app or Terminal command could change the address.
-
-In practice, an attacker could do this in one of two ways: infect the victim’s device with malware, or talk the victim into pasting a specially crafted command into Terminal under the guise of “helpful instructions”. These dangerous instructions are often spread through fake websites or infected browser extensions that alter the content of the web pages people view.
-
-Once the Meta server in the settings had been swapped for the attacker’s, Muse’s voice requests went there instead. Along with those requests, the attacker received an authorization token, which let them impersonate the account owner and control the agent remotely. If the user had already given Muse access to their camera, messages, files, and other data, the attacker could use all that for their own ends: take photos with the camera, write malicious files to disk, read conversations, locate linked devices, and much, much more.
-
-Once in control of Muse, an attacker can use the same features as the agent itself: take pictures with the front camera, view photos, read files and modify or delete them, show notifications… All told, the researcher counted more than 50 such commands. Source
-
-What’s more, the attacker could route Muse’s voice traffic through their server, and quietly slip their own instructions in with the victim’s voice commands. They would pick up the Muse token along the way, so after the first successful attack they could keep their access to the agent and go on controlling it remotely. Meta has already released an update that fixes the vulnerability, but stories like this are far from rare in the AI world.
-
-Meatbags to the rescue
-
-Muse has an experimental feature that calls U.S. businesses on the user’s behalf: the agent can phone a company itself, ask for the details it needs, and then show a transcript of the call. But as Reuters and 404 Media discovered, Meta had also been testing a curious add-on to this feature with its own employees: handing the calls off to trained call-center operators. Fully automated calls weren’t getting the job done: people on the other end simply hung up as soon as they heard a robotic voice. Meanwhile, many Meta employees had no idea their requests were being handed off to real people.
-
-After a barrage of criticism, Meta shut down the human operator experiment. Company representatives said it had been a mistake to run the experiment without warning and promised to improve the feature.
-
-Protecting your privacy: which Muse settings to check
-
-Meta really does process a huge amount of data when people use Muse: conversations with the chatbot, photos, metadata, uploaded and generated files… This also includes information from any third-party apps you’ve connected to the agent. Meta employees can access this data on an as-needed basis.
-
-We recommend checking the following settings and turning off any features you don’t need:
-
-System permissions on Mac
-
-Full Disk Access: full access to the disk and files on the computer.
-
-Automation: lets the agent take actions in local apps, such as sending messages or deleting notes.
-
-Notifications: lets the agent notify you when it finishes a task.
-
-You can separately restrict access to apps that store their data on your Mac itself rather than in the cloud. Muse offers three modes for each app:
-
-Off: the agent can neither read data nor take actions.
-
-Read only: the agent can only read information, at your request.
-
-Read and interact: the agent can read information and take actions in the app.
-
-Action confirmation
-
-By default, Muse is supposed to ask you for permission before taking important actions in third-party apps. Still, relying on an AI’s judgment for, say, shopping or conversations with coworkers is hardly a good idea, so it’s best to limit its autonomy ahead of time. In Muse, go to Settings → Permissions → Connectors, and choose either Ask for some actions (the less secure option), or Always ask. In Manage permissions, review any permissions you’ve already granted under Connectors.
-
-Meta notes that if you use a single account, Muse connects to Facebook, Instagram, and Threads automatically, and that unlinking them cuts off access but doesn’t delete the data already collected; you have to delete it manually.
-
-Website access
-
-You can set up Muse’s internet access in much the same way:
-
-Go to Settings→ Permissions → Web access defaults.
-
-Choose Ask for some actions to have Muse ask for permission before sharing your data or opening an unfamiliar site, or Always ask to have the agent ask before visiting any site at all.
-
-We recommend choosing Always ask and using anti-phishing protection: there’s always a chance the agent will mistakenly decide to open a fake or suspicious site.
-
-Training on your data
-
-Meta claims that the user data used to train Muse is anonymized and stored without being linked to an account. Unfortunately, that doesn’t mean you can’t be identified from context: the emails, messages, documents, and calendars the agent works with contain names, email addresses, home addresses, and other details that give away your identity.
-
-Meta also says it removes certain categories of personal identifiers before training the model. But the more information goes into training, the higher the risk that one day it will surface by accident in someone else’s conversation, or become public because of a bug. Sadly, even internal safety filters sometimes fail.
-
-And, naturally, training is on by default. To turn off training, go to Settings → Data controls → Help improve our AI models and select Turn off.
-
-Permissions on mobile devices
-
-On mobile devices, we recommend reviewing the permissions you’ve given the Muse app. In your phone’s settings, limit its access to your contacts, photos, location, microphone, and camera. Also turn off AI training on your data.
-
-On iPhone, open Settings → Privacy & Security, and check which categories Muse can access. On Android, check Settings → Apps → Muse → Permissions. You can turn off training separately in Muse → Settings → Data controls.
-
-How to use AI agents safely
-
-Revoke permissions you don’t need, and don’t share sensitive data with the agent. The less information the agent can access, the less you risk if there’s a leak or a bug.
-
-Don’t delegate important decisions or actions to agents. Even if the agent asks you to confirm before it buys something or sends a message, check exactly what it’s about to do, and where. Otherwise, you might end up paying for a purchase of non-existing goods or services on a fake website. Muse’s creators themselves write that the agent isn’t fully protected against prompt injections — hidden malicious commands aimed at AI.
-
-Don’t run Terminal commands you don’t understand — especially if a website, email, or pop-up claims they’re needed for a “security check” or to “install an update”. That’s exactly how the ClickFix attacks work: they trick users into running a malicious command themselves. To protect yourself from malware and fake websites, install a comprehensive security solution on your devices.
-
-Keep the app that runs the agent up to date. The developers have fixed the vulnerability Patrick Wardle found, but security problems in AI turn up all the time.
-
-More reading on AI security and privacy:
-
-Dear diary: how OpenAI’s Computer History feature works, and why it’s risky
-
-The pros and cons of AI-powered browsers
-
-Why AI agents need an iron curtain
-
-Privacy settings in ChatGPT
-
-DeepSeek: configuring privacy and deploying a local version"
 6e8de2022b7f,6e8de2022b7f,2026-11-12 13:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Identity Security Posture Management; Cloud Risk Management,Article,Transcending the trust boundaries: how a cloud pentest works,https://securelist.com/how-a-cloud-pentest-works/121921/,"The assessment should answer five critical questions: Can an attacker read, modify, or delete other tenants’ data","Users trust a cloud provider to configure and maintain their IT services, including data storage. In turn, the provider guarantees that hosted services will stay up and that data will remain strictly confidential.
 
 To demonstrate that their platforms are secure, providers choose different strategies: some run bug bounty programs, some rely on regular internal audits, and some bring in external research teams. However, cloud pentest methodology still has plenty of blind spots: there’s no single standard, and the outcome depends on the experience and skill of the team.

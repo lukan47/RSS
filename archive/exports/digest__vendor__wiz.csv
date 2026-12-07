@@ -1,4 +1,37 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+be8430b2a3be,be8430b2a3be,2026-12-07 17:22 UTC,General Security News,Wiz,Wiz Blog,Identity Security Posture Management; Network Security; Cloud Risk Management; Server & Workload Protection,Article,Top AWS re:Invent Announcements for Security Teams in 2026,https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026,"During the conference, and in the two weeks prior, AWS announces many more new features and services than any other time of year","AWS’s largest event of the year, re:Invent, just took place. During the conference, and in the two weeks prior, AWS announces many more new features and services than any other time of year. In this post I've selected my favorite announcements of the past 3 weeks.
+
+Agent identities
+
+One theme from this year is that there needs to be a way to give each agent its own unique workload identity, without creating new IAM Roles for every agent. To accomplish that, first we have the new API sts:GetScopedCredentials which allows you to quickly create a new session with more narrowly scoped permissions. However, this creates yet another policy type that you will have to debug for Access Denied errors, so AWS has released IAM Access Troubleshooter which uses a new API GetRequestAuthorizationDetails to tell you the full authorization context and every policy evaluated.
+
+Once you have a lot of identities, you want to be able to differentiate them in logs, so Trusted Identity Propagation was extended to ensure that as new sessions are created, information about the original identity is passed along with them in a way that cannot be modified, and which is recorded in CloudTrail for the actions taken by that identity.
+
+You also want to be able to verify these workload identities outside of AWS, so AWS released IAM for agent and workload identity, which is based on SPIFFE.
+
+Agent access
+
+AWS also wanted an easy way for agents to maintain access, and the easiest way historically to do that has been through long-lived access keys, which are bad, so AWS extended the lifespan of AWS Sign-in credentials to be valid for 90 days. Luckily, AWS released a new tool called Credential Daemon which stores the credentials as encrypted files on disk and stores the encryption key for those in a hardware-backed key. This provides a way to locally vend short-term creds based on the more long-lived credentials. Note there is a config setting called ""duration_seconds"" which is supported by some of the credential types to limit the lifespan of these credentials.
+
+AWS also made it easier for agents to spin up new AWS accounts via an aws signup command. This should be concerning to security teams as the AWS accounts will not be created within their AWS Orgs, and therefore these rogue accounts will lack the visibility and guardrails they expect. Historically, security teams could effectively identify rogue accounts by working with their finance team to identify AWS charges that were being expensed by employees. However, it is now much easier to use AWS for free, so that tactic should not be relied on.
+
+Domain security
+
+AWS added Route 53 record set protection as a mitigation to help protect important domain records from being modified or deleted. If someone has admin access in the account they can turn this off, but this adds another hurdle, and you could apply SCPs around this. Previously you could protect record sets with IAM conditions, but it was more complicated.
+
+They also added Route 53 Domain self-service restore, which is an ability to restore expired or deleted domains without going through support.
+
+Network firewall
+
+The automated Internet firewall is an easy way to add firewall capability to an existing VPC without needing to change network routes.
+
+Resource sharing
+
+KMS keys can now be shared via RAM (Resource Access Manager) and Secrets Manager secrets can now be easily replicated to other accounts. Both of these new capabilities allow important security resources to be shared or copied to other accounts.
+
+AWS also added new reporting capabilities for cost allocation, with the goal being to help split costs across teams to the teams that are more heavily using that resource. This was added for S3 to see the cost attribution to different prefixes and to networking resources. The reason I bring these up in a security context is these are free sources of additional logging information (although the S3 logs do require the S3 Storage Lens advanced tier). They may not be the most useful usage data for security use cases, but being free makes them more interesting for security teams to know about.
+
+There were many more big announcements, but these are the ones I think are most broadly interesting to security teams."
 7ebdec897d42,7ebdec897d42,2026-12-04 13:00 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Attack Path Prediction; Cloud Risk Management; Server & Workload Protection,Article,"Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available",https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available,"Wiz Cloud Remediation and Response, now generally available, gives teams a fast, governed way to break attack paths before a patch exists or a permanent fix ships","Security teams are closing out the year with more to protect against and fix than ever before. Attackers are using AI to find and weaponize vulnerabilities faster than vendors can patch them, while agentic frameworks like ARTEX turn exposures into cloud access in hours. Wiz Research has watched them spray credentials, abuse workload identities, and pivot from CI into production the way an administrator would.
 
 When an attack runs through the cloud control plane, the response can too. Revoking a role, isolating a workload, or blocking public access can break an attack path long before a patch ships. Yet most teams still make those changes through custom scripts and console clicks, with no shared playbook, no guardrails, and no record of who changed what.

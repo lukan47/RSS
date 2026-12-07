@@ -1,4 +1,17 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+4b17c5a7e3bd,4b17c5a7e3bd,2026-12-07 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Network Security,Article,The Switch Ep. 2: Optics - Connecting at the Speed of Light,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-switch-ep-2-optics-connecting-at-the-speed-of-light.html?source=rss,"2: Optics - Connecting at the Speed of Light - Cisco Story Lab The Switch, Ep","The Switch Ep. 2: Optics - Connecting at the Speed of Light - Cisco Story Lab
+
+The Switch, Ep. 2 Optics: Connecting at the Speed of Light
+
+The Switch is a video series exploring the technology and systems that power modern life.
+
+▶ Learn more about Cisco Optics at www.cisco.com/go/optics
+
+The Switch Ep. 1: Silicon - The Element Behind Everything
+
+Scan QR code to open the website
+
+Never miss a new story — sign up to get notified whenever we have something fresh to share."
 ee103d388f58,ee103d388f58,2026-12-03 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence; Vulnerability Management,Article,The Good Chocolate,https://blog.talosintelligence.com/the-good-chocolate/,(Cybersecurity Dive) “4HTTP2SHELL” Cacti vulnerability exploited in attacks Cacti Core version 1,"I’m 41 and my mum still sends me an advent calendar every year. Shame? I have none.
 
 Because, and I don’t like to think about this too much, there is a day on the horizon where she won’t send me a calendar anymore. Until then, I will indulge in all the traditions and experiences that shape our relationship until only the memories remain.
@@ -72,13 +85,6 @@ SHA256: f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85 MD5: 95
 SHA256: d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1 MD5: 55e7909c346b43870512988da1c3a911 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1 Example Filename: service-worker.js Detection Name: W32.D0538B83B2-95.SBX.TG
 
 SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: KMSAuto Net.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG"
-59df843b7051,59df843b7051,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss,Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...,"Zhuoran Yang
-
-Amin Karbasi
-
-Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
-
-Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests....."
 4b6789c04ab0,4b6789c04ab0,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Professional Services,Article,The Journey from Active Military Service to Cisco,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-journey-from-active-military-service-to-cisco.html?source=rss,"By building a continuous pipeline of vetted veteran talent mapped directly to open requisitions, our framework fills mission-critical roles while creating an operational...","For any service member, the transition from active military service to the private sector can be challenging.
 
 Supporting veterans as they continue their mission from service to innovation is part of our company values. Their experiences, skills, and perspectives help us drive incredible outcomes.
@@ -134,6 +140,13 @@ Exploring Cisco’s Career Playground and Discovering My Path
 Related links
 
 Military and Veterans Careers at Cisco"
+59df843b7051,59df843b7051,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss,Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...,"Zhuoran Yang
+
+Amin Karbasi
+
+Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
+
+Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests....."
 eb872e2ec059,eb872e2ec059,2026-12-03 11:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence; Vulnerability Management; File Security,Article,Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain,https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/,"Given the large volume of files and exploit code, this blog focuses only on the highest-confidence, highest-value attack chains and their most significant findings","Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server. The files included target lists, exploit scripts, password dictionaries, execution logs, and web shells.
 
 The data included target lists and scanning activity associated with more than 650,000 internet-facing systems worldwide, with much of the activity focused on the Asia-Pacific region. The logs documented extensive scanning, but evidence of successful compromise and persistence was more limited.
@@ -1205,53 +1218,6 @@ SHA256: 7fc50b69b56bfdfa9fc0a3e088ff13904587d6336a51e9edcc7919cba83d4e3f MD5: cc
 SHA256: 73a25ff8893260418c2271b863c567e40e842adbab3c57023cb72de590ea377d MD5: 0cf0271c3564881fce95f44c649bd745 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=73a25ff8893260418c2271b863c567e40e842adbab3c57023cb72de590ea377d Example Filename: KMSAuto++.exe Detection Name: HackTool:WZTeam-tpd
 
 SHA256: 985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9 MD5: 485055033bcddfde56325c0d2feea4f2 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9 Example Filename: 485055033bcddfde56325c0d2feea4f2.exe Detection Name: W32.985C397271-95.SBX.TG"
-6efa1f99d4e3,6efa1f99d4e3,2026-11-19 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,Building a Global Tech Career at Home in Costa Rica,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/building-a-global-tech-career-at-home-in-costa-rica.html?source=rss,"But when I discovered an open Product Manager role at Cisco and explored the company's culture and global footprint, I realized I wouldn’t have to choose between entering my...","When I set out to build a career in product management, I wasn’t sure that I could do it in my home country of Costa Rica. In many emerging tech hubs across Latin America, specialized product management opportunities are scarce.
-
-But when I discovered an open Product Manager role at Cisco and explored the company's culture and global footprint, I realized I wouldn’t have to choose between entering my field of choice and staying in the country I love.
-
-Stepping into the role meant charting new territory as Cisco's very first Product Manager based in Costa Rica, an exciting milestone filled with a sense of responsibility to blaze a trail for others.
-
-Ange Chaves Solis, Cisco’s first product manager based in Costa Rica.
-
-My journey to Cisco
-
-My path to product management was an intentional evolution. I began in consulting and software development, learning how to build scalable systems from the code up.
-
-Over time, I transitioned into project management and ultimately, moved to the United States in 2025 to earn a Master's in Product Management from Carnegie Mellon University.
-
-When I graduated, my dream was to bring that training back to Costa Rica and apply it to complex, enterprise-scale challenges. Cisco gave me that exact opportunity.
-
-Being a product manager at Cisco means taking end-to-end ownership of a piece of our technology. It’s my job to understand business use cases and product features, then work with engineers, solution architects, and data experts to build the seamless user experiences our customers expect.
-
-Currently, I’m the lead product manager for a major enterprise initiative that will simplify account planning through a unified CRM experience. This project replaces siloed account planning with a shared, data-driven approach that helps our sellers serve customers more strategically.
-
-A thriving hub
-
-I also have an incredible local community of support in Costa Rica. The Escazú office has grown to over 400 employees across engineering, operations, UX, and data. This presence means we can come together to whiteboard in person, brainstorm over coffee, and collaborate across our business functions.
-
-Ange and her colleagues from the Cisco Escazú office participating in a local volunteer activity.
-
-Giving back is equally core to our Cisco Costa Rica community. We make time to give back through team volunteering initiatives, like preparing emergency food and care packages for local relief efforts.
-
-Cisco also continues to afford me the opportunity to pay forward the mentorship I received throughout my career journey.
-
-This past summer, our office welcomed 15 interns across product management, UX, and data.
-
-I had the privilege of designing enablement sessions, coaching junior talent, and directly mentoring two interns. Helping them tackle real-world product challenges, sharpen their problem-solving skills, and gain confidence in a global tech environment in under two months was immensely fulfilling. When a global company like Cisco invests in local talent, the impact is profound.
-
-Redefining what's possible
-
-My journey has shown me that you don't have to leave home to do world-class work.
-
-Cisco's global presence creates pathways for people to build careers in their own communities that might not otherwise be possible. As a woman in product leadership, I feel proud, empowered, and energized to help shape the future of tech in Costa Rica.
-
-You may also like…
-
-Kevin McMenamy’s Road from Retail Sales to Distinguished Engineer
-
-You Don't Have to Work in Product to Help Build One
-
-Why I Sleep Out for Covenant House"
 0f284206ec6b,0f284206ec6b,2026-11-18 11:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,Threat Intelligence; Endpoint Security,Article,The challenge of defending against bulletproof dead drops on public blockchains,https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/,"By redirecting malware traffic to researcher-controlled servers, researchers can not only disrupt the botnet but map the full victim community, gather forensic telemetry, and...","The evolution of malware command-and-control (C2) infrastructure has shifted away from fragile, centralized servers and hardcoded domains toward resilient, decentralized blockchain networks that eliminate single points of failure.
 
 Threat actors are leveraging immutable public ledgers such as Bitcoin transactions, EVM smart contracts via techniques like EtherHiding, TRON wallets, and Solana memo programs to store, mask, and persistently update their operational endpoints.

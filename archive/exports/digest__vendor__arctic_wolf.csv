@@ -1,4 +1,77 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+1214ef280553,1214ef280553,2026-12-07 18:59 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Compliance Management,Article,Preparing for a Post-Quantum World,https://arcticwolf.com/resources/blog/preparing-for-a-post-quantum-world/,"Preparing for post-quantum cryptography should happen alongside efforts to reduce data exposure, strengthen asset inventories, and limit the amount of long-lived sensitive...","Last week offered a reminder of how quickly the conversation around quantum security is evolving. Rumors on X falsely suggested AI had cracked RSA-2048, a widely used public-key encryption and digital signature standard built on a 2,048-bit key. Anthropic also published four papers focused on post-quantum mathematics, and the National Security Agency (NSA) called on national security systems to “immediately accelerate” their transition to post-quantum cryptography.
+
+None of that means your encryption suddenly stopped working. Today, RSA remains secure, and Anthropic’s research focused instead on a theoretical quantum attack against the lattice mathematics that underpin ML-KEM and ML-DSA, the NIST standards selected to replace RSA and other public-key cryptography in a post-quantum future. Independent reviewers were quick to note the practical limitations of the work, describing the computational cost required to carry out the attack as “galactic.”
+
+Still, the week marked a turning point for Q-day, the day a quantum computer can break the public-key encryption most organizations rely on today. For years it lived on the conference slide everyone rolled their eyes at, and even though teams agreed it mattered in theory, few made it a priority.
+
+Now regulators and researchers are paying attention, alongside the public. The flurry of news and regulator focus this week should give security teams the opening they need to plan for a post-quantum future. Here’s what changed this week and the steps your team can take now to get ahead of Q-day:
+
+Theoretical Risk Doesn’t Mean it Isn’t Real Risk
+
+Calling the risk “theoretical” is accurate if we’re talking about immediate encryption failures, but that description can also be misleading. The question isn’t whether RSA or today’s post-quantum standards suddenly broke this week. It’s whether recent developments tell us something meaningful about the direction of travel, and there are growing signs that they do.
+
+In July, Anthropic demonstrated that one of its models could help researchers identify a weakness in HAWK, a candidate post-quantum signature scheme. Five months later, the company’s latest research produced new results against the lattice mathematics underlying the NIST standards themselves. At the same time, estimates for the quantum hardware required to break RSA-2048 have been moving in the opposite direction security teams would prefer, falling from roughly 20 million physical qubits in 2019 to fewer than one million in 2025.
+
+None of these developments means a practical attack is around the corner next week. What they do suggest is that two separate fields, AI capability and quantum computing, continue to advance faster than many forecasts anticipated. That matters because the strengths AI demonstrates repeatedly across domains are remarkably well aligned with the demands of cryptanalysis. AI models excel at searching vast problem spaces, testing hypotheses at scale, identifying useful patterns, and iterating continuously without the practical constraints that limit human researchers, and they’re only getting better.
+
+Risk as it applies to the average enterprise – attackers haven’t changed their standard playbooks
+
+Attackers don’t currently use quantum computers today because they don’t need them. Exploiting internet-facing vulnerabilities and phishing still works and still pays extremely well. Nobody running a successful crime business exploiting misconfigurations and vulnerabilities is pivoting to lattice cryptanalysis this quarter, because there is no financial motivation to do that. Quantum access is also scarce, and infrastructure costs remain high and expertise sits with a small number of organizations, so adoption will likely move more gradually than generative AI did.
+
+The mistake the security industry should avoid is to treat the absence of an imminent quantum-driven crisis as permission to wait.
+
+Migrating cryptographic systems can take years, particularly in large enterprises where encryption is embedded across applications, devices, networks, and third-party dependencies. Recent research does not change the timeline overnight, but it does reinforce the need to take that timeline seriously.
+
+The quantum threat that exists today is “harvest now, decrypt later,” with well-resourced adversaries collecting encrypted data today in anticipation of future advances that could make it readable. Organizations should already be identifying where sensitive data resides, inventorying cryptographic assets and keys, and understanding which information would still create risk years from now if it were exposed.
+
+This is not a hypothetical security problem. Organizations have already seen how advances in AI increased the value of previously stolen data, with threat actors using large language models to analyze huge collections of emails, documents, chat logs, and credentials at a speed that was previously impractical. Data stolen years earlier can be mined for new intelligence, potentially helping attackers identify high-value targets, uncover sensitive relationships, and develop more convincing extortion and social engineering campaigns.
+
+The same logic applies to quantum risk. If sensitive data is worth stealing today and is expected to remain valuable well into the future, adversaries have every reason to collect it now and wait for technology to improve. Preparing for post-quantum cryptography should happen alongside efforts to reduce data exposure, strengthen asset inventories, and limit the amount of long-lived sensitive information available to attackers in the first place.
+
+Anticipate your adversary, get proactive, and limit the attack surface that bad actors have to work with. This needs to be done in tandem with PQC preparations.
+
+What does PQC prep look like in December 2026?
+
+Security teams are already managing record CVE volume, patch backlogs, and constantly changing environments. PQC adds another major program to a list of priorities that is already longer than most teams can realistically execute.
+
+The NSA advisory lays out what that work entails: new certificate authorities, reissued certificates, re-signed software and firmware, and a close look at hardware roots of trust that may not be updatable. The harder problem may be the long tail of legacy systems. Attackers only need one weak link, so organizations that cannot fully patch, upgrade, or isolate older systems will continue to face exposure even after broader migration efforts are complete. In some cases, remediation isn’t a software project at all. It’s a hardware replacement project.
+
+The timelines are becoming real, particularly for government agencies and their suppliers. New national security system purchases must support CNSA 2.0 beginning January 1, 2027, while high-value federal systems face deadlines of 2030 for post-quantum key establishment and 2031 for digital signatures. For everyone else, the pressure is more likely to arrive through vendors, auditors, insurers, and customer security questionnaires.
+
+The challenge for security leaders is adding PQC preparation to the roadmap without losing focus on the weaknesses attackers continue to exploit every day. The FBI reinforced that message on December 5, warning that attackers have used AI-enabled tooling in campaigns targeting government and critical infrastructure organizations since at least October. The agency’s guidance highlights a familiar set of attack paths, including internet-facing applications, cloud services, and systems accessible to customers or suppliers. Those exposures aren’t new, but AI makes it easier for attackers to identify potential entry points, test them at scale, and move more quickly once they find a weakness.
+
+Why building visibility is key
+
+Most organizations don’t have a clear map of where cryptography lives in their environment, or which applications depend on vulnerable methods. Building that visibility takes time.
+
+The NSA’s first step is inventory: find every use of cryptography across TLS, SSH, certificates, code signing and identity. Step two is flagging what isn’t approved. For national security systems, that includes every elliptic curve except P-384 and P-521, which puts the defaults most of us deploy, P-256 and X25519, on the replace list.
+
+That’s the same philosophy we apply in exposure management. You can’t migrate crypto you haven’t found, and you can’t remediate exposures you don’t know about. In practice:
+
+Know your internet-facing assets, including the ones nobody registered.
+
+Put crypto debt in the risk register next to vulnerability debt, with owners and dates.
+
+Prioritize by exploitability and business impact, not headline volume. Actively exploited vulnerabilities come first. Long-lived sensitive data and hard-to-update hardware lead the PQC list.
+
+Ask vendors for their PQC roadmap now, while it’s a procurement question and not an incident.
+
+In 2027 quantum readiness is likely to become a planning priority instead of a research topic. Teams that start now will have more room to choose how and when they migrate, and ultimately, quantum readiness and exposure management start in the same place: knowing what you have, what’s exposed and what matters most. Arctic Wolf Aurora Attack Surface Management is designed to give teams continuous visibility into their internet-facing attack surface, including assets they didn’t know they had. Aurora Exposure Management connects that visibility to risk, so teams can fix what attackers are exploiting today while building the inventory their PQC roadmap depends on.
+
+Arctic Wolf tracks advances in quantum computing as it relates to the evolution of standards in cryptography. We recognize that the point at which quantum computers could put today’s cryptographic algorithms at risk may arrive sooner than earlier NIST estimates suggested. That is why we have already begun working with our partners to plan our transition to post-quantum cryptography (PQC) standards established by NIST.
+
+To help customers navigate that process, Arctic Wolf launched the Quantum Computing Preparedness Review for Managed Detection and Response customers. Delivered through the Arctic Wolf Concierge Experience, the review gives teams a practical way to assess their readiness, understand the impact quantum computing could have on their environment, and build a roadmap that aligns with their priorities and budget.
+
+During the session, the Concierge Security Team (CST) explains why quantum computing poses a long-term threat to the public-key encryption that protects much of today’s digital infrastructure. They’ll walk through expected timelines for commercially viable quantum computers, discuss what those projections mean for planning and investment decisions, and help organizations become familiar with the new NIST post-quantum cryptography standards.
+
+From there, the conversation turns to execution. The CST can help identify the stakeholders who need to be involved, establish a cryptographic inventory, and think through a phased transition that balances operational realities with future requirements. The roadmap covers everything from early assessment and hybrid deployments to governance and long-term program management, with clear next steps teams can take after the review.
+
+Because the guidance comes from the security operations partner customers already work with, there’s no separate consulting engagement to coordinate. Arctic Wolf MDR customers can contact their CST to schedule a review. Organizations that aren’t customers yet can request a demo to learn more.
+
+Legal Disclaimers
+
+This post reflects the author’s views as of the publication date and contains forward-looking statements and opinions about technology trends. Actual outcomes may differ based on attacker behavior, customer environments, and broader market and regulatory developments."
 3c0c9b80708f,3c0c9b80708f,2026-12-02 20:26 UTC,Product & Roadmap,Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; Vulnerability Management; AI Security; Endpoint Security,Article,Aurora® Adaptive Threat Protection is Now Generally Available,https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/,"Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability...","Built to meet the moment, with AI-powered intent detection that is designed to disrupt attacks mid-flight and reverse them
 
 Ask a security practitioner how the work feels right now. You won’t hear fear. You’ll hear that they’re overwhelmed. Alerts are arriving faster than anyone can read them, new exploits are being published every day, and patching is getting even harder because the velocity at which vulnerabilities are discovered is accelerating. So too is the rate of innovation in the threat landscape. Simply put, exploits land before the patches ship. On top of all that, the budget to do something about it hasn’t moved.
@@ -1271,128 +1344,3 @@ AI is reshaping cybersecurity and the landscape of threat detection, investigati
 The answer isn’t more alerts or more tools. It’s the ability to make better decisions faster. As the pioneer of the first open XDR platform, the Arctic Wolf Aurora™ Platform leverages AI to enable cyber defense at an unprecedented capacity and scale — processing over 10 trillion events per week ,and enriching them with threat intelligence and risk context to drive faster threat detection, simplify incident response, and eliminate alert fatigue.
 
 Explore how generative and agentic AI, large-scale data lakes, and human expertise are converging to power a new era of security operations in our on-demand webinar, Operationalizing the AI-Powered SOC."
-b0ad8230c249,b0ad8230c249,2026-11-12 20:55 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; AI Security; Endpoint Security,Article,Still in the Meeting: BlueNoroff Six Months On,https://arcticwolf.com/resources/blog/still-in-the-meeting-bluenoroff-six-months-on/,"We have leveraged threat intelligence around this threat activity to enhance detections in the Aurora® Superintelligence Platform and Aurora® Endpoint Security, subject to...","In April, Arctic Wolf Labs documented how BlueNoroff used fake Zoom and Microsoft Teams meetings, ClickFix prompts, and AI-generated participants to compromise leaders in the Web3 and cryptocurrency sector. We expected the threat actor to adapt after we published that report. Instead, BlueNoroff spent the next six months meticulously changing almost every red-flag “tell” a target can see, but changed almost nothing about how the intrusion itself works.
-
-Now, the fake meeting is no longer the lure. Through access to the threat actor’s own infrastructure, Arctic Wolf tracked BlueNoroff expanding its operation into the everyday workflows of crypto and venture-capital professionals. New lures have been set up to target high-ranking targets such as founders, CEOs and senior executives, in the form of shared financial documents, PDF viewer updates, fake media players, identity verification prompts, hardware-wallet access, and security audit workflows.
-
-This blog offers a brief overview of our findings. Full details of our investigations into BlueNoroff’s latest campaign tactics can be found in our new white paper on the topic.
-
-What’s Inside the Full Report
-
-A tour of BlueNoroff’s lure factory. New lure themes we uncovered appeared as custom artwork, operator guides, and test scripts in the actor’s media library before going live. We walk you through one end to end: a fabricated media player named NovaStream that progressed from AI-generated artwork to a fully operational malicious delivery kit.
-
-Same trick, new pretext. Every lure still follows the same pattern. The threat actor establishes professional trust with the intended target, manufactures a technical problem, and persuades the target to run a “fix” that retrieves the next stage of the attack.
-
-A wider net, with leadership the primary target. The number of individuals we identified in BlueNoroff’s media library grew from roughly 400 (of which we independently verified 100 in our April report), to 677 individuals across 58 countries. Founders and C-suite executives make up 84% of that total. These counts describe who the threat actor prepared material against, not confirmed compromises.
-
-Custom guides help targets compromise themselves. BlueNoroff crafts “helpful” instruction videos that walk targets past browser warnings and through unfamiliar macOS and Windows workflows.
-
-AI as a production multiplier. Generative AI now supplies attackers with platform artwork, avatars, and realistic synthetic participant video at a much higher volume and degree of realism. We show how we identified deepfakes using provenance evidence rather than visual inspection, and why AI sped up the operation.
-
-New infrastructure with familiar habits. The BlueNoroff campaign moved to a coordinated cluster of servers, but its naming conventions, delivery commands, and certificate habits tie it directly back to the April activity. We document 98 high-confidence domains, 73 of which had not been previously reported.
-
-How to protect yourself and your organization. We provide a robust Appendix of tips for defenders, including detection opportunities, MITRE ATT&CK® information, YARA rules, and a full list of Indicators of Compromise (IOCs).
-
-Meet BlueNoroff
-
-Back in April, our Adversary Operations team identified and tracked BlueNoroff activity as part of our ongoing threat research investigations. During that process, we uncovered infrastructure, targeting patterns, and operational tactics associated with the group’s campaigns, and realized we had something larger on our hands.
-
-BlueNoroff is a financially motivated subgroup of North Korea’s Lazarus Group, publicly attributed to the DPRK’s Reconnaissance General Bureau (RGB). The group has been active since at least 2014 and is highly focused on revenue generation through theft of cryptocurrency and financial assets. BlueNoroff primarily targets individuals with access to, or influence over digital assets, particularly those who have authority and trust, and uses social engineering techniques to gain access to systems, credentials, and digital assets.
-
-In more recent years, the group’s activity has been heavily focused on the Web3 and digital asset ecosystem, and the latest campaign Arctic Wolf observed tells its own story along well-worn lines.
-
-How BlueNoroff Helps Targets Compromise Themselves
-
-We’ve all been there: we’re about to hop on a long-awaited Zoom call with a peer or a prospect when the audio breaks, or the video connection fails. Our blood pressure and stress levels rise as we search for a “quick fix.” That very human response is what BlueNoroff counts on, so they can covertly hand targets the means to infect themselves: a popup that we might expect to see appear while having technical troubles, with helpful instructions that guide the target through running commands or clicking buttons they might ordinarily think twice about interacting with.
-
-The BlueNoroff Cycle of Compromise
-
-In our April report, we showed how BlueNoroff secretly recorded the live webcams of targeted individuals as they tried to fix a fake Teams or Zoom call with no audio. What the targets didn’t know was that all the other “participants” on the call were either deepfakes, static profile pictures scraped from the internet, or pre-recorded stolen footage from other people they knew. As they tried unsuccessfully to fix the call’s audio, their own accounts were covertly compromised and plundered for contacts.
-
-Each newly compromised target yielded real video material to populate future fake meetings, plus contacts for BlueNoroff to reach out to others in the target’s professional circle.
-
-BlueNoroff’s foundational social engineering cycle.
-
-What’s New in This Campaign
-
-Over the last six months or so, Arctic Wolf Labs observed a significant evolution in both the scale and the complexity of this operation. Back in April, through access to the threat actor’s media library, we identified 400+ targets (100 of whom we independently verified) spread over 20 countries. In more recent months, we’ve identified 677 targets across 58 countries, and observed through continuing access to that same media library that BlueNoroff’s social engineering pipeline has changed at both ends.
-
-Upstream, reconnaissance has both widened and become more deliberate. Lure material has been scraped not just from profile photos and prior victims’ webcam streams, but from YouTube interviews and conference talks, which are screen-recorded by the actor. This allows them to capture a specific person’s likeness and voice – a founder perhaps, or a CEO – and then create fake meeting footage without having to directly compromise the target themselves.
-
-BlueNoroff’s updated attack flow (Click to enlarge).
-
-Manipulated Media
-
-Downstream, the “recycling” loop that turns compromised victims into material for the next scam has sped up and improved. By November 2026, production had moved from one editor on one laptop using Adobe Premiere to create basic deepfakes (which we documented back in April), to a full chain of generative AI-based services. BlueNoroff is now using and combining legitimate tools including Google Generative AI, Grok Imagine, Wondershare AIGC and GPT-4o to create a more mature editing workflow, and the videos they produce can no longer be distinguished from genuine webcam footage by visual inspection alone.
-
-As a result, we based all deepfake determinations on provenance evidence rather than appearance. Arctic Wolf uses the U.S. Government Accountability Office definition of a deepfake: video, audio, or imagery generated or manipulated with AI to create, replace, or alter a person’s likeness or synthesize speech. Media edited exclusively with legitimate production tools such as Adobe Premiere Pro, Microsoft Clipchamp, or Wondershare without an observed generative AI step was classified as manually manipulated content rather than a deepfake.
-
-Our forensic analysis of 349 videos in BlueNoroff’s media library flagged as “likely modified” as of November 6. A video with several signatures appears in several ribbons (Click to enlarge).
-
-New Lure Themes
-
-Instead of relying on their previous “fake meeting” ruse, BlueNoroff now leverages multiple lure themes to socially engineer targets and deliver payloads through platform-specific workflows. Although the branding, content, and delivery mechanisms varied, each lure followed the same underlying pattern. The document-themed lures we observed used several related pretexts: a protected file could not be decrypted, a shared document required verification, or the browser’s PDF viewer needed an update.
-
-One of the platform-specific lures we observed used a fake Chrome PDF Viewer that claimed that Chrome’s built-in PDF component could not display a document without an update. Selecting “Update Now” initiated an AppleScript download in the recovered macOS flow. Windows and Linux users were instructed to execute commands that retrieved a payload from a fake Chrome update site set up by the threat actor.
-
-After execution, the page displayed a Chrome-branded “Update Complete” dialog, reproducing the false-success mechanism observed in the earlier fake-meeting intrusions.
-
-Fake Chrome update popup lure created by BlueNoroff. Clicking “Update now” initiates an AppleScript download.
-
-Conclusion
-
-BlueNoroff’s new lures and intrusion scenarios (painted in more detail in our full report) align closely with common workflows in venture fundraising and digital-asset investment, where pitch decks, investment agreements, and restricted documents move between founders, investors, and advisers. By aligning lures with fundraising, investment, scheduling, media, wallet, and security workflows, BlueNoroff places malicious execution inside activities that targets routinely perform.
-
-Combined with their new fake media generation capabilities to produce varied and credible lure content, this presents a significant escalation in BlueNoroff’s efforts to compromise high-value individuals who control funds, signing keys, sensitive information, authenticated communications, and trusted professional relationships.
-
-While AI is now being used as production multiplier that helps BlueNoroff scale and diversify, it has not fundamentally changed the intrusion mechanism. The campaign still remains dependent on target research, operator engagement, tailored infrastructure, and manual user execution.
-
-Why it Matters
-
-Individual brands, domains, and visuals used as lures by attackers will keep changing. The step they all depend on remains the same: a trusted-looking page asks the target to run something locally, which most often involves a manual step like clicking a button on a popup. That behavior is the most reliable place to disrupt this campaign, and our report includes the detection logic, MITRE ATT&CK mapping, YARA rules, and indicators of compromise to help defenders protect their organizations against these types of social engineering attacks.
-
-The TL;DR takeaway: treat any request to run a command, script, shortcut, or workflow as a red flag, however polished the interaction looks, and confirm unusual requests through a separate, out-of-band known-good channel.
-
-Get the full analysis, detections, and indicators. Download the full report (PDF).
-
-How Arctic Wolf Protects Its Customers
-
-Arctic Wolf is committed to ending cyber risk, and when active campaigns are identified, we move quickly to protect our customers. We have leveraged threat intelligence around this threat activity to enhance detections in the Aurora® Superintelligence Platform and Aurora® Endpoint Security, subject to customer environment and available telemetry. Arctic Wolf Aurora® Managed Detection and Response (MDR) provides detection for the PowerShell, curl-piped and osascript execution patterns plus the process-injection and persistence techniques documented in our April report, and the network indicators in our November report.
-
-As this campaign develops, Arctic Wolf may refine detections for additional indicators of compromise and techniques leveraged by this threat.
-
-Recommended Mitigations
-
-While no organization is immune from social engineering attacks, there are steps that can be taken to minimize the likelihood of an intruder succeeding in gaining a foothold. While BlueNoroff’s campaign may seem sophisticated, their attack chain goes nowhere when their intended victim exercises basic security hygiene.
-
-We recommend the following additional mitigations:
-
-Verify unexpected requests. Organizations should focus on teaching employees at every level of the company to exercise caution around unexpected requests of all types, which strengthens internal defenses against social engineering. Train employees to independently verify meeting invitations and identity verification requests through a separate trusted channel.
-
-Beware of third parties bearing gifts. Be wary of “helpful” materials sent by an external contact, particularly PDFs and links to videos and other recordings, even those that seem legitimate or contain known/trusted company and brand names.
-
-Beware of scams that involve fake “fixes.” Be particularly cautious of requests to install software, run scripts, or execute commands, especially during meetings, videos, phone calls, and other seemingly personal interactions that create a sense of urgency.
-
-Provide deepfake training. Train employees to recognize modern social engineering techniques, including the use of AI-generated content and deepfakes by those seeking access to company credentials. For those without the time or resources to create their own training program, the Arctic Wolf Managed Security Awareness® training solution includes content on fake-meeting and ClickFix social engineering, including a “Report Phish” button.
-
-Recognize leadership as the primary target set. C-suite executives and founders account for 84% of identified targets in the BlueNoroff campaign we observed. Implement strong authentication and access controls for high-risk users, including executives and employees with access to company finances or digital assets.
-
-About Arctic Wolf Threat Intelligence
-
-Arctic Wolf Threat Intelligence enables organizations to leverage the same intelligence that powers the Arctic Wolf Security Operations Center (SOC), delivering real-time data on emerging threats. With curated reporting and real-time threat campaign notifications, businesses stay informed and increase prevention without needing to sift through vast amounts of information.
-
-Arctic Wolf Threat Intelligence leverages over 8 trillion weekly security observations across 10,000+ customers, spanning industries and geographies, and provides actionable insights in an easy-to-digest format even outside Arctic Wolf. With IoC QuickLinks into Data Explorer, customers can rapidly check their environments for active threats, and take swift action to mitigate risks.
-
-The insights generated can be automatically operationalized across Security Operations technologies, including EDR, SIEM, and network security controls, leveraging industry-standard integrations such as STIX/TAXII and dynamic blocklist APIs to accelerate detection and response. Arctic Wolf’s Threat Intelligence solution is available as an MDR add-on or a standalone deliverable.
-
-Additional Arctic Wolf Resources:
-
-Read our April report on BlueNoroff: BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector
-
-Subscribe to Arctic Wolf’s Threat Intelligence newsletter: ThreatPulse Community Edition
-
-Arctic Wolf Tech Den
-
-Arctic Wolf Blog
-
-Legal disclaimer: Attribution reflects Arctic Wolf Labs’ assessment as of the report period and may evolve with new evidence. References to threat actor identity, nexus, and intent are analytical judgments, not statements of legal fact. This alert is provided for informational purposes only and does not constitute a guarantee of detection or prevention. Defensive effectiveness varies by environment, configuration, and available telemetry."

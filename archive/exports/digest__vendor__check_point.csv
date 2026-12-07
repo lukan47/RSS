@@ -1,4 +1,47 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+b9488a1b6243,b9488a1b6243,2026-12-07 15:08 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Vulnerability Management; Endpoint Security; Identity Security Posture Management,Article,7th December– Threat Intelligence Report,https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/,"WP Rocket has addressed CVE-2026-125812, a critical, actively exploited remote code execution vulnerability in its WordPress caching plugin","For the latest discoveries in cyber research for the week of 7th December, please download our Threat Intelligence Bulletin.
+
+TOP ATTACKS AND BREACHES
+
+Nexcol, Canada’s export permit system for military equipment, has suffered a cyberattack that exposed at least 125,000 files and affected approximately 4,600 individuals and organizations. The attack also disrupted the Canadian military’s recruitment website. The threat actors behind the incident have not been publicly identified.
+
+Australian supermarket giant Woolworths Group has confirmed unauthorized access to a database containing approximately 14 million customer and member records. Potentially compromised information includes names, dates of birth, addresses, contact details, and loyalty card numbers. The company reported that payment information and passwords were not affected.
+
+Taiwanese electronics manufacturing giant Foxconn has confirmed a cyberattack compromising several of its servers. The WhiteArmor extortion group claims to have stolen 55GB of data, including employee records, supplier information, and factory access records, and is demanding a $15 million ransom. Foxconn reported no significant impact on business operations.
+
+Ghana’s financial system has faced multiple cyberattacks affecting several institutions, including Fidelity Bank, First Atlantic Bank, and GCB Bank. The incidents disrupted banking and digital payment services for approximately a week, prompting transaction restrictions. The Bank of Ghana reported no evidence that customer deposits were compromised.
+
+AI THREATS
+
+Researchers have analyzed an autonomous AI-assisted campaign that used the Cairn framework to automate intrusions against Perplexity and two other companies, aiming to steal cloud credentials and AI service tokens. Perplexity reported that its defenses blocked the attack, while the other two targets were reportedly compromised.
+
+Researchers have identified a Rhysida ransomware affiliate using OpenCode, an AI-powered coding agent, to support attacks across multiple countries. The operator used the agent to assist reconnaissance, tool development, and operational planning. Observed activity included data theft and ransomware-related operations targeting organizations in the healthcare and education sectors.
+
+Researchers have analyzed an intrusion against an internet service provider that involved CyberStrikeAI, an AI-powered penetration testing framework. The attackers compromised Linux systems, accessed subscriber records, and established persistent access across multiple servers. The researchers also identified seven other intrusions with similar characteristics.
+
+VULNERABILITIES AND PATCHES
+
+Google has released a Chrome security update addressing 229 vulnerabilities, including 21 critical flaws. The vulnerabilities affect multiple browser components, including graphics processing, web authentication, and memory management. The security fixes are being distributed across Windows, macOS, Linux, and Android. Google has not reported active exploitation.
+
+HPE has released security updates for 21 vulnerabilities, 12 of them critical, in its Networking Central On-Premises platform. The most severe, CVE-2026-137285 and CVE-2026-137286 (CVSS 10.0), allow unauthenticated attackers to gain administrative control or to access and modify sensitive information. The flaws are fixed in version 2.5.8.13.
+
+JetBrains has patched CVE-2026-136858, a critical authentication bypass vulnerability rated CVSS 9.1 affecting TeamCity On-Premises. The flaw allows attackers to impersonate legitimate build agents, potentially access sensitive credentials, and modify software builds. Exploitation attempts were observed one day after disclosure. Fixed versions include 2026.1.7, 2026.2.3, and 2026.3.
+
+WP Rocket has addressed CVE-2026-125812, a critical, actively exploited remote code execution vulnerability in its WordPress caching plugin. Under specific configurations, the flaw allows unauthenticated attackers to deploy malicious code on vulnerable websites.
+
+Check Point IPS provides protection against this threat (WordPress WP Rocket Plugin Directory Traversal (CVE-2026-125812))
+
+THREAT INTELLIGENCE REPORTS
+
+Check Point Research has uncovered a large-scale YouTube campaign spreading malicious Roblox-themed browser extensions designed to steal credentials, payment information, and authenticated sessions for email, financial, social media, and AI services. Spanning 1,075 videos on 334 YouTube channels, the campaign had drawn approximately 3.57 million views as of November 23.
+
+Check Point researchers have analyzed SnowSoul, a ransomware operation associated with the QingLong and United Legion brands. Operational similarities link the three brands to a single operation, with most listed victims associated with China. Analysis of six ransomware samples revealed weaknesses that could permanently destroy victims’ files during encryption.
+
+Check Point researchers have identified a phishing operation using fake Adobe updates to distribute legitimate ScreenConnect remote access software. Fraudulent websites disguise software installation as a requirement for viewing documents. Researchers linked the campaign to a phishing kit containing 25 email-provider login templates designed to harvest credentials.
+
+Researchers have documented KmeX, a large-scale intrusion campaign affecting at least 14 Mexican organizations across multiple sectors. The attackers used custom malware, exploited vulnerable Oracle systems, and leveraged compromised VPN credentials. The operation reportedly resulted in the exfiltration of over 280 million records associated with Mexican government systems.
+
+The post 7th December– Threat Intelligence Report appeared first on Check Point Research."
 85dd0ce85233,85dd0ce85233,2026-12-04 14:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Endpoint Security; Data Security Posture Management,Article,Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players,https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/,"Alongside their visible features, the extensions act as infostealers, collecting sensitive data from the browser and sending it to attackers","Research by: Alexey Bukhteyev
 
 Key Takeaways
@@ -811,25 +854,6 @@ Users move constantly among data centers, clouds, applications, SaaS platforms, 
 Check Point’s Hybrid Mesh Network Security approach connects workforce protection with the security controls, visibility, and threat intelligence applied across the rest of the enterprise. SASE is one part of that approach. Check Point SASE protects how users reach private applications, the internet, SaaS, and AI tools, bringing together Private Access, Internet Access, CASB, browser protection, Workforce AI Security, and unified management.
 
 Give every user secure access without losing visibility or control"
-91af59d30bf4,91af59d30bf4,2026-12-01 10:40 UTC,Vulnerabilities & Patching,Check Point,The Hacker News,Server & Workload Protection; Vulnerability Management; Threat Intelligence,Article,Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws,https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html,"As for CVE-2026-125160, TYPO3 acknowledged in an advisory released November 17, 2026, that the vulnerability ""is known to be actively exploited"" but did not reveal any...","The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-
-The vulnerabilities are listed below -
-
-CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator vulnerability in Rejetto HFS that could allow an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature. (Fixed in July 2026)
-
-CVE-2026-125160 (CVSS v4 score: 6.3) - A generation of error messages containing sensitive information vulnerability in TYPO3 CMS that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations. (Fixed in November 2026)
-
-The addition of CVE-2026-61500 to the KEV catalog comes nearly two months after VulnCheck revealed that the vulnerability was witnessing active exploitation efforts with an aim to conduct small-scale reconnaissance.
-
-However, that changed last week when threat intelligence firm GreyNoise disclosed details of an attack campaign in which a threat actor it tracks as GreyNoise Threat 13 (GT13) was observed using artificial intelligence (AI)-driven offensive tooling to target Check Point Security Management servers after compromising a Rejetto HFS server using CVE-2026-61500 and turning it into an operational relay.
-
-As for CVE-2026-125160, TYPO3 acknowledged in an advisory released November 17, 2026, that the vulnerability ""is known to be actively exploited"" but did not reveal any additional specifics about the nature of the attacks or if it was weaponized as a zero-day.
-
-The medium-severity issue has been patched in versions 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS, and 14.3.12 LTS.
-
-""Installations are advised to ensure that files in the form upload target folder are delivered with a restrictive Content-Security-Policy,"" TYPO3 said. ""The fileadmin/.htaccess file shipped with TYPO3 applies such a policy on Apache web servers for the default storage. Other web servers, such as nginx, need to be configured manually.""
-
-In light of active exploitation, Federal Civilian Executive Branch (FCEB) agencies are recommended to apply the fixes for CVE-2026-61500 by December 3, 2026, and for CVE-2026-125160 by December 14, 2026."
 c4083e264024,c4083e264024,2026-11-30 14:54 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Data Security Posture Management; Identity Security Posture Management; Vulnerability Management; Threat Intelligence,Article,30th November – Threat Intelligence Report,https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/,TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability,"For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES
