@@ -1,4 +1,285 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ddcca3747bc4,ddcca3747bc4,2026-12-07 20:40 UTC,General Security News,Qualys,Qualys Blog,AI Security,Article,The Pre-Quantum Review: Seven Questions to Answer Before You Migrate,https://blog.qualys.com/qualys-insights/2026/12/07/the-pre-quantum-review-seven-questions-to-answer-before-you-migrate,"The two threats run on different clocks, and the difference between them decides what you migrate first","Post-quantum migration will take years. But you can start planning today with the evidence already in your security tools.
+
+Most post-quantum conversations start with the algorithms: which one, which key size, which vendor supports it. That is the second half of the work. The first half is knowing what you have, and very few organizations do.
+
+The last two big cryptographic changes, retiring SHA-1 and retiring old TLS versions, each took the industry about a decade. The delay was rarely the new cryptography. It was finding the old cryptography and working out what would break when it was switched off.
+
+So before a migration plan, run a review. Here are the seven questions it should answer, the most common mistakes we see, and what a good first 90 days looks like.
+
+Join us on December 17 for additional insights on preparing for Post-quantum.
+
+Register Today
+
+Why this is now a leadership issue
+
+In 2026, post-quantum cryptography stopped being a research topic and became a governance one. A June executive order and OMB memo M-26-15 gave U.S. federal agencies firm dates: quantum-safe key exchange by the end of 2030 and signatures by the end of 2031, both resting on “a dynamic, continuously updated inventory of all cryptographic assets.” NIST finalized its transition plan in October. On December 2, the NSA told national security system owners to “immediately accelerate.” The next day NIST said it will publish a faster retirement timeline for RSA and elliptic curves, and Chrome set the first hard date of all: from March 15, 2027, it will stop trusting certificates issued under CA keys on the P-256 curve, about a quarter of the certificates it trusts today. Microsoft Edge follows on the same date. Several of the largest cloud and internet providers have pulled their own targets forward to 2029, and one has since moved to 2027. For boards, the question is no longer whether quantum computing matters, but whether exposure is shrinking on schedule.
+
+Two clocks, two priorities
+
+A capable quantum computer would break today’s public-key cryptography in two ways: it could read data that was encrypted years earlier, and it could forge the signatures that prove software, devices, and websites are genuine. The day that becomes possible is often called Q-Day. The two threats run on different clocks, and the difference between them decides what you migrate first.
+
+The harvest clock. Traffic protected by today’s key exchange can be recorded now and decrypted once a capable quantum computer exists. Nothing has to be broken today, only stored. If your data must stay secret for 10 years, this clock is already running. Quantum-safe key exchange, available today, protects everything recorded from now on, but not what has already been captured.
+
+The forgery clock. Signatures on certificates, software updates, firmware, and tokens can be forged once that computer exists, not before. This clock starts later, but what it protects, such as roots of trust and firmware signing keys, is the slowest to change.
+
+So key exchange on systems carrying long-lived secrets comes first. Signatures come next, starting with whatever is hardest to replace. Treat them as two migrations and report them separately, never under one “quantum-safe” label.
+
+Nobody can date Q-Day, and no plan should depend on one. What keeps falling is the cost: in 2019, researchers estimated breaking RSA-2048 would take about 20 million noisy qubits; in May 2025, one of the same authors at Google put it under one million. Every revision shrinks the margin for data that must stay secret for a decade.
+
+What the AI cryptography news changes
+
+In the space of a week, AI added a new pressure to both clocks. On November 30, Anthropic published research, discovered by an internal Claude model, describing a quantum algorithm that attacks the structured lattices behind ML-KEM and ML-DSA asymptotically faster than known methods. It does not break either standard: its authors and the Cryptography Incident Review Group both describe its cost as “galactic,” and the group recommended continuing the transition. On December 5, Anthropic and OpenAI said their unreleased models had separately found weaknesses in some of the cryptography that protects the internet today. The findings do not affect NIST’s post-quantum standards, which rely on different mathematics, and both companies plan to move their own systems to post-quantum cryptography in the first half of 2027.
+
+The lesson is not that post-quantum cryptography failed. It is that cryptanalysis no longer waits for quantum hardware. That changes three things:
+
+Migration is the defense, not the risk. The weaknesses were found in cryptography in use today, not in the new standards.
+
+No single algorithm should be a single point of failure. Hybrid key exchange, which pairs schemes built on different mathematics, and systems that can swap one scheme for another are now the baseline.
+
+Speed of change beats choice of algorithm. The organizations that respond fastest to the next finding will be those that already know where every algorithm is used.
+
+What regulators ask for first
+
+The mandates differ in wording and force, but they agree on the first move: an inventory, then a plan.
+
+Who
+
+Date
+
+What is due
+
+US federal civilian agencies
+
+End 2030 / end 2031
+
+Quantum-safe key exchange, then signatures, on high-value systems
+
+US national security systems (CNSA 2.0)
+
+2027 / 2030 to 2033
+
+New purchases quantum-safe; exclusive use by product category
+
+NIST IR 8547
+
+2030 / 2035
+
+RSA and elliptic curves deprecated, then disallowed (faster timeline announced December 3; new dates pending)
+
+Chrome and Edge root programs
+
+March 15, 2027
+
+Certificates whose chain includes a root or intermediate CA on a P-256 key are no longer trusted
+
+Saudi Central Bank (SAMA)
+
+Dec 31, 2026, then Mar 31, 2027
+
+Cryptographic inventory, then a quantum risk assessment
+
+EU coordinated roadmap
+
+End 2026 / 2030 / 2035
+
+National roadmaps and first inventories; high-risk use cases; the rest
+
+UK NCSC
+
+2028 / 2031 / 2035
+
+Discovery and plan; highest-priority systems; completion
+
+India (National Quantum Mission roadmap)
+
+Dec 2027 to Dec 2029
+
+Critical infrastructure: inventory, priority systems, full adoption (targets, not yet law)
+
+Singapore (CSA)
+
+End 2031 / 2035
+
+Critical infrastructure owners complete migration; other organizations follow
+
+Australia (ASD)
+
+End 2030
+
+Stop using traditional asymmetric cryptography
+
+PCI DSS 4.0 (requirement 12.3.3)
+
+In force since March 2025
+
+Document and review cipher suites and protocols in use at least every 12 months
+
+Dates are as published at the time of writing and vary in legal force; confirm the ones that apply to you. The pattern holds: inventory first, by 2028 at the latest, high-risk systems around 2030, everything by 2035. Expect these to tighten: NIST has said a faster timeline is coming, and regulators in Germany and Italy have said their dates may come forward.
+
+The seven questions of a pre-quantum review
+
+1. Where is our cryptography?
+
+A useful inventory covers five surfaces: data in transit (TLS, SSH, VPN), data at rest (storage, databases, and the keys that wrap them), trust (certificates, signing keys, tokens), the libraries and runtimes that implement it all, and the hardware and firmware underneath. A list of certificates covers part of one.
+
+Those surfaces span every environment you run. In a hybrid cloud, a single transaction can cross a cloud load balancer, a container, and an on-premises database, with its keys held in a cloud key management service, and each hop can use different cryptography. Map the whole path, not just the parts you manage. Where a cloud provider controls the settings, ask what its services support today.
+
+Two rules keep the inventory honest. Record where each fact came from, because a configured setting, a stored certificate, and an observed connection are different kinds of evidence. And treat a gap as unknown, never as a pass.
+
+2. Which data has to stay secret the longest?
+
+This turns an inventory into a priority list. Ask data owners one question: if this traffic were readable in 2035, would it matter? Health records, financial histories, identity data, designs, and government material usually do. Systems carrying them go first, whatever their vulnerability score says.
+
+3. What will each server accept?
+
+A server that negotiates TLS 1.3 with hybrid quantum-safe key exchange can still accept TLS 1.0, and the attacker chooses which. Reviews that record only the best case overstate readiness. Record every protocol version, key exchange group, and cipher each service accepts. Likewise, encryption enabled is not quantum-safe: TLS 1.3 makes post-quantum key exchange possible, but does not prove it is in use.
+
+4. Can the software and hardware actually do it?
+
+Check which software handles each asset’s encryption: the operating system, a runtime such as Java, a bundled library, or device firmware. One server can have several. One library can also sit inside many products, so a single weakness can reach all of them at once. As AI speeds up the search for those weaknesses, organizations may have less time to respond. Then sort every asset into three groups:
+
+Ready. Supported and switched on. Nothing more to do.
+
+A setting away. Supported but off. A configuration change, done in days.
+
+Upgrade or replace. The software or device cannot do it.
+
+Work the second group for quick wins, but plan the third first: upgrades and replacements need testing, budget, and procurement, and they are what make organizations miss deadlines. Meanwhile, stop the third group from growing: a build-pipeline check can fail any new image or release that ships outdated or non-quantum-capable crypto libraries, and code scanning finds weak algorithms written into the application itself.
+
+Hardware belongs here too. The NSA’s December 2 guidance urges checking that equipment has the capacity for future algorithm updates, and prioritizing quantum-resistant firmware signatures and hardware roots of trust, which can be impossible to change after purchase. Ask the same of anything you buy with a ten-year life, and put three questions to every supplier: which versions support standardized post-quantum cryptography today, what is on by default, and how you can verify what is actually in use.
+
+5. What breaks if we change it?
+
+This is where real projects stall. Quantum-safe key exchange needs TLS 1.3, so old versions have to go, and nobody is sure which internal application, partner connection, or monthly batch job still depends on them. Answer with evidence, not guesswork: record which protocol each client uses over a full month, fix the ones still on old versions, then make the change with a tested way to roll it back.
+
+6. Are our certificates and keys ready for a swap?
+
+Public certificate authorities do not yet issue quantum-safe certificates, so you cannot buy readiness here. You can make replacement fast. Public certificate lifetimes will fall to 47 days by 2029, which forces automated renewal anyway. One date arrives sooner. From March 15, 2027, Chrome and Edge will reject any certificate whose chain includes a P-256 CA key, whatever key your own certificate uses. Most affected certificates expire before then and will move at renewal, but check pinned intermediates, hand-built chain bundles, and any certificate valid past that date. An automated estate is one renewal cycle from quantum-safe certificates once they arrive. A manual one is years away.
+
+Stored data needs the same look. AES-256 is not the weak point; the key that wraps the data key can be. Where that key is RSA or elliptic curve, as in some database encryption, imported keys and public-key-encrypted backups, anyone who copies the data and its wrapped key can unlock it later. Re-wrap the data key with a symmetric or quantum-safe key. The data needs no re-encryption, though copies taken before the change stay exposed.
+
+7. Which mandates apply, and what evidence will they want?
+
+List each mandate that applies to you, what it requires, and the evidence you will need to show you have met it. Increasingly, that is a cryptographic bill of materials (CBOM): a structured, exportable record of algorithms, protocols, certificates, keys, and libraries, and where each is used. Build it once, in a standard format, and use the same record to answer every mandate instead of keeping a separate spreadsheet for each. And keep it live: a point-in-time spreadsheet is stale the next time a standard or a vendor’s support changes.
+
+Five things teams get wrong
+
+Treating it as a certificate project. Certificates are the most visible cryptography and, apart from one browser deadline in March 2027, the part you can do least about today. The urgent exposure is key exchange.
+
+Asking a yes-or-no question. “Is it quantum-safe?” will be “no” for almost every asset for years. A server with quantum-safe key exchange that still accepts old protocols gets the same “no” as one that has done nothing. Grade each asset from A+ to F instead, so progress and the next step are visible.
+
+Counting stop-gaps as migration. A proxy in front of a legacy application, a quantum-safe edge, or separately delivered keys can protect traffic while you plan. Use them, but they do not change the asset, and regulators do not count them as migrated.
+
+Waiting for the standards. NIST finalized the core standards in 2024, and hybrid key exchange is on by default in major browsers and current TLS libraries. For key exchange, there is nothing left to wait for.
+
+Pausing for every headline. When AI-assisted cryptanalysis made headlines in late 2026, the ONCD, NSA, and CISA said recent advances did not present an immediate and widespread threat, and the same day the NSA urged an immediate move to post-quantum cryptography. The answer to changing guidance is crypto agility: an inventory and a plan you can re-run, not a one-time project.
+
+What good looks like in 90 days
+
+Do not wait 90 days to show progress. On December 4, Qualys joined dozens of organizations in a Cloud Security Alliance joint statement urging an accelerated transition, starting with one critical service within the next 30 days: map where it encrypts, establishes trust, and signs; name an owner for each dependency, including suppliers; and set a date to test the migration. That pilot becomes the template for the rest.
+
+Days 1 to 30: see it. One inventory across the five surfaces, built from the scanners, agents, certificate inventory, and cloud connectors you already run. Data owners have named the systems carrying long-lived secrets.
+
+Days 31 to 60: grade it. Every asset is graded, with the reason, so you know how many are a setting away, an upgrade away, or due for replacement. Client evidence is being collected for the first protocol changes.
+
+Days 61 to 90: plan it. A plan ranked by data lifetime and exposure, a first CBOM, mandate evidence mapped, PQC questions added to procurement, and a crypto check agreed for the build pipeline. The first low-risk configuration changes are done and verified.
+
+None of this needs a new sensor in most environments. It needs a new question asked of data you already collect.
+
+What to tell your board
+
+A board does not need the cipher list. It needs three answers, kept current:
+
+Exposure. How much long-lived sensitive data still crosses quantum-vulnerable key exchange, and where.
+
+Progress. How many assets sit at each grade, and what moved since the last report.
+
+Obligations. Which mandates and contracts apply, their dates, and the evidence ready for each.
+
+If those answers come from one live source, the program is under control. If someone rebuilds them by hand before every meeting, it is not.
+
+How Qualys can help
+
+The foundation is the hard part, and you can build it now
+
+Only some of the seven questions are about cryptography. The rest are problems security teams have fought for years: one inventory of every asset, knowing which systems matter most and who owns them, and tracking a fix through to done. A post-quantum program that has to build all that first will spend its first year on plumbing.
+
+This is the work Qualys Enterprise TruRisk Management (ETM) already does. ETM brings assets and findings from Qualys sensors and your other security tools into one inventory, adds business context and ownership, ranks by risk, and drives remediation. The same sensors already collect the cryptographic facts a review needs: the protocols, key exchange, and ciphers each service accepts; certificates and where they are installed; software, libraries, and runtimes; cloud keys and storage settings.
+
+The first step toward post-quantum readiness is not a new cryptography tool. It is that foundation, across on-premises, cloud, containers, and applications.
+
+What Qualys already answers today
+
+Qualys already answers much of the review from data you collect today. Post-quantum key-exchange detection (QID 38994) runs on the network scans you already use, across hosts, web applications, and your external attack surface, and the rest of the platform supplies the inventory, business context, and remediation around it.
+
+Question
+
+What Qualys answers today
+
+1. Where is our cryptography?
+
+Certificates and where they are installed (Certificate View); TLS versions and ciphers across hosts, web applications, and the external attack surface (VMDR, TotalAppSec (or WAS), EASM); software and library versions (CSAM); TLS settings on cloud services (TotalCloud)
+
+2. Which data must stay secret longest?
+
+Business context, criticality and ownership on every asset (ETM)
+
+3. What will each server accept?
+
+Post-quantum key-exchange support per server, including partial support behind load balancers (QID 38994 on VMDR, Certificate View, TotalAppSec (or WAS), and EASM scans); old TLS and weak cipher detections (VMDR)
+
+4. Can the software and hardware do it?
+
+End-of-life and end-of-support dates (CSAM); a PQC Asset Readiness view in five states, from Quantum-Safe Ready to Legacy TLS (Certificate View)
+
+5. What breaks if we change it?
+
+Configuration changes and upgrades applied and verified (Patch Management, TruRisk Eliminate)
+
+6. Are certificates and keys ready for a swap?
+
+Signature algorithm, key size, chain and expiry for every certificate (Certificate View)
+
+7. Which mandates apply?
+
+Reporting across assets, owners and business units (ETM)
+
+Today’s detection covers key exchange – the urgent exposure. Signatures, keys at rest, controls, and the readiness grade come next.
+
+What comes next: an intelligence layer for PQC
+
+Today’s data tells you what is there. The next step is knowing what it means. That a server runs a given library version is a fact. Whether that version can do quantum-safe key exchange, what the fix is, and which mandate cares is intelligence. ETM PQC will add that intelligence to ETM through TruLens, our knowledge base and enrichment engine. It will add four things:
+
+TruLens for PQC. The Qualys Threat Research Unit will maintain a reference of what is and is not quantum-safe across protocols, ciphers, libraries, runtimes, operating systems, cloud services, and vendors, along with changes in standards and mandates. It will include end-of-life dates, because a product its vendor no longer updates will never become quantum-safe. You will be able to look up any version, mandate, or fix, or have TruLens attach that knowledge to your assets automatically.
+
+Coverage from code to runtime. The same checks will extend across cloud services, workloads, containers, and code, with monitoring of live traffic to verify which TLS and cryptography each connection actually uses, not just what a server is configured to offer.
+
+Controls and a readiness grade. Enriched findings will be tested against controls, and each asset graded from A+ to F, so you can report progress long before anything is fully quantum-safe.
+
+Evidence you can hand over. Compliance reporting by mandate and a CBOM export.
+
+Customers already on ETM have the inventory, context, and workflow it relies on in place.
+
+See it for your environment
+
+If you already run Qualys, much of your first inventory may already be in your scan data. Your Technical Account Manager can walk you through what it shows today: which servers support post-quantum key exchange, which still accept old TLS versions, and where your certificates are installed. To start, speak to your Technical Account Manager (TAM).
+
+Start with the inventory. Every regulator does.
+
+FAQs
+
+Did AI break post-quantum encryption?No. On November 30, Anthropic published four research papers describing a theoretical quantum attack on the math behind ML-KEM and ML-DSA. The papers themselves say it is not practical against the standardized parameters, and independent reviewers, including the UK NCSC, agree. The NIST post-quantum standards have not changed.
+
+Is RSA or elliptic-curve cryptography broken? No practical break has been publicly demonstrated. The NSA says discoveries disclosed by AI companies affect the security of some cryptographic systems in use today, without naming algorithms. A joint US government statement says they “do not present an immediate and widespread threat.” The UK NCSC’s chief technology officer has called the finding behind the warning “new” and “valid”. RSA and elliptic curves were already scheduled for retirement; treat this as a reason to move sooner.
+
+Do we know when a quantum computer will break RSA? No, and that hasn’t changed. Published estimates of the quantum resources needed have come down in recent years, and Google has set 2029 as the target for its own migration.
+
+Is my HTTPS already post-quantum? Possibly, between a modern browser and a large CDN. It takes both ends: your own servers, APIs, and service-to-service traffic often still use classical key exchange. Test what each live host actually negotiates; don’t rely on the configuration.
+
+Do I need to replace my certificates because of Chrome and Edge?Only if a CA in the chain uses a P-256 key and the certificate is still valid on March 15, 2027. Your own key type does not matter. Check the chain your servers actually send, and ask your CA or platform when it will switch its default.
+
+Do I need to act if I don’t sell to government? Yes. Traffic recorded today can be decrypted later. The NSA advisory applies only to US national security systems, but these dates reach everyone else through contracts, customer security reviews and audits, and regulators in the EU, UK and Saudi Arabia have set their own."
 8d329e4395c1,8d329e4395c1,2026-12-02 17:29 UTC,General Security News,Qualys,Qualys Blog,Vulnerability Management; Threat Intelligence; AI Security,Article,Cybersecurity Predictions for 2027: Speed and Proof Redefine Cyber Risk,https://blog.qualys.com/product-tech/2026/12/02/cybersecurity-predictions-2027-speed-and-proof,Boards will stop asking how many critical vulnerabilities exist and start asking how long exploitable exposures survive,"Key Takeaways
 
 Tempo replaces volume. Boards will stop asking how many critical vulnerabilities exist and start asking how long exploitable exposures survive.
@@ -1285,220 +1566,3 @@ A planned capability that will let teams build their own agents around existing 
 How Fast Does InstaScan Detect?
 
 It matches new advisories against the asset and software data customers already have, so no new scan is required. After the October 2026 release, Agent Insta customers had detections within five minutes."
-53539875777f,80cf7200be7e,2026-11-18 14:21 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Server & Workload Protection,Article,"Oracle Critical Security Patch Update, November 2026 Review",https://blog.qualys.com/vulnerabilities-threat-research/2026/11/18/oracle-critical-security-patch-update-november-2026-review,Oracle released its November edition of Critical Security Patch Update,"Oracle released its November edition of Critical Security Patch Update. The update received patches for 655 security vulnerabilities. Some of the vulnerabilities addressed in this update impact more than one product. These patches address vulnerabilities in various product families, including third-party components in Oracle products.
-
-Out of the 655 security updates published, a total of 62 (9.5%) vulnerabilities are rated critical, 249 are rated as important (38%), and 274 are rated as medium.
-
-In this Oracle Critical Security Patch Update, Oracle Hyperion received the highest number of patches, 267, constituting about 41% of the total patches released.
-
-71 of the 655 (about 11%) security patches provided by the November Critical Security Patch Update are for non-Oracle CVEs, such as open-source components included in and exploitable within Oracle product distributions.
-
-This batch of security patches received 20 updates for Oracle Database products. The following is the product-wise distribution:
-
-7 new security updates for Oracle Database Server with a maximum reported CVSS Base Score of 9.9.
-
-None of these updates applies to client-only deployments of the Oracle Database.
-
-2 new security updates for Oracle APEX with a maximum reported CVSS Base Score of 9.8.
-
-3 new security updates for Oracle Autonomous Health Framework with a maximum reported CVSS Base Score of 9.1.
-
-8 new security updates for Oracle REST Data Services with a maximum reported CVSS Base Score of 9.8.
-
-The complete list of Oracle product families and the no of patches issued are listed below:
-
-Product family
-
-New patches
-
-Remotely exploitable
-
-Oracle Hyperion
-
-267
-
-107
-
-Oracle Supply Chain
-
-74
-
-36
-
-Oracle E-Business Suite
-
-71
-
-19
-
-Oracle Fusion Middleware
-
-71
-
-53
-
-Oracle Communications
-
-31
-
-21
-
-Oracle Analytics
-
-29
-
-9
-
-Oracle Siebel CRM
-
-19
-
-9
-
-Oracle PeopleSoft
-
-13
-
-6
-
-Oracle Financial Services Applications
-
-11
-
-1
-
-Oracle Java SE
-
-11
-
-Oracle Virtualization
-
-11
-
-3
-
-Oracle MySQL
-
-10
-
-3
-
-Oracle REST Data Services
-
-8
-
-5
-
-Oracle Database Server
-
-7
-
-3
-
-Oracle Commerce
-
-6
-
-Oracle Enterprise Manager
-
-5
-
-3
-
-Oracle Autonomous Health Framework
-
-3
-
-Oracle Application Testing Suite
-
-3
-
-1
-
-Oracle APEX
-
-2
-
-Oracle Construction and Engineering
-
-2
-
-Oracle JD Edwards
-
-1
-
-0
-
-Qualys QID Coverage
-
-Qualys has released the following QIDs mentioned in the table:
-
-QID
-
-Title
-
-20645
-
-Oracle Database 19c Critical Patch Update – Nov 2026
-
-20647
-
-Oracle Database 21c Critical Patch Update – Nov 2026
-
-20648
-
-Oracle MySQL Server November 2026 Critical Patch Update (CPUNOV2026)
-
-20649
-
-Oracle E-Business Suite Security Update (CPUNOV2026)
-
-389617
-
-Oracle Hypertext Transfer Protocol (HTTP) Server Nov 2026 Critical Patch Update (CPUNOV2026)
-
-389618
-
-Oracle MySQL Cluster Security Vulnerabilities (CSPUNOV2026)
-
-389610
-
-Oracle Java Standard Edition (SE) November 2026 Critical Patch Update (CPUNOV2026)
-
-87625
-
-Oracle WebLogic Server November 2026 Critical Patch Update (CSPUNOV2026)
-
-Note: The table will be updated with additional QIDs once released.
-
-Notable Oracle Vulnerabilities Patched
-
-Oracle Hyperion
-
-This Critical Security Patch Update for Oracle Hyperion received 267 security patches. Out of these, 107 vulnerabilities can be exploited over a network without user credentials.
-
-A total of 12 vulnerabilities have critical severity ratings.
-
-Oracle Supply Chain
-
-This Critical Security Patch Update for Oracle Supply Chain received 74 security patches. Out of these, 36 vulnerabilities can be exploited over a network without user credentials.
-
-CVE-2026-114980, CVE-2026-127324, CVE-2026-127325, CVE-2026-127326, CVE-2026-127327, and CVE-2026-101356 have critical severity ratings.
-
-Oracle E-Business Suite
-
-This Critical Security Patch Update for Oracle E-Business Suite received 71 security patches. Out of these, 19 vulnerabilities can be exploited over a network without user credentials.
-
-CVE-2026-114880, CVE-2026-114924, CVE-2026-114925, CVE-2026-114863, CVE-2026-101691, and CVE-2026-114881 have critical severity ratings.
-
-Oracle Fusion Middleware
-
-This Critical Security Patch Update for Oracle Fusion Middleware received 71 security patches. Out of these, 19 vulnerabilities can be exploited over a network without user credentials.
-
-CVE-2026-114880, CVE-2026-114924, CVE-2026-114925, CVE-2026-114863, CVE-2026-101691, and CVE-2026-114881 have critical severity ratings.
-
-Oracle Communications
-
-This Critical Security Patch Update for Oracle Communications received 31 security patches. Out of these, 21 vulnerabilities can be exploited over a network without user credentials.
-
-CVE-2026-111497, CVE-2026-1229, CVE-2026-41889, and CVE-2026-114820 have critical severity ratings."

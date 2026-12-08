@@ -1,4 +1,51 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+f609591d137c,f609591d137c,2026-12-07 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,AI Security; Compliance Management,Article,Who owns the AI already running in your organization?,https://webflow.sysdig.com/blog/who-owns-the-ai-already-running-in-your-organization,"None of those groups could be brought along by IT alone, and that's the lesson I keep coming back to: AI only lands safely when people across the business feel they own it","This post is written by guest author Will Lovell, former Head of Future Technology at the Bank of England, who will be participating with us in the Ground Truth London event on AI workload security.
+
+When we rolled out AI at the Bank of England, I realised that the organization split into three groups. Roughly 80% of people wanted the tools, but they also wanted to know what they could and couldn't do. About 10% wanted to keep moving fast outside the guardrails. The other 10% were worried for all sorts of reasons. While these numbers are a rough approximation, most anyone who has run an AI program will recognize the shape.
+
+None of those groups could be brought along by IT alone, and that's the lesson I keep coming back to: AI only lands safely when people across the business feel they own it.
+
+It started when ChatGPT arrived. The Bank was already using AI for a small number of specific jobs. Suddenly it was everywhere, and by mid-2023 the Governor brought a group of us together and asked what we were doing about it. We didn't have an answer, so we set up a taskforce, and I ended up chairing it.
+
+Looking back, what we did falls into three piles: what we planned, what we had to react to, and where we got lucky. All three came down to getting the rest of the Bank to own AI with us.
+
+What we planned
+
+In a high compliance organization like the Bank, a lot of people won't do something if they aren't sure they're allowed to. So we needed a written policy, and we made a deliberate choice about its tone. Most policies read as a list of ""thou shalt nots."" Our approach was to make it empowering by simply saying “if you meet these criteria, go ahead and use AI.”
+
+We also chose not to write a separate rulebook. The Bank already had policies for information security, privacy, and third-party risk, and nobody needed a long list of AI exceptions. So we lined it up with what existed instead.
+
+What we had to react to
+
+We ran more communications campaigns than I can remember and still found people who hadn't heard there was a policy. It took time to explain that something like Claude Code was not on the allow list, in spite of it being a reputable product, because we couldn’t get a guarantee on where the data goes. What I learned is that you just have to keep going, and accept that some people are so heads-down the comms will pass them by.
+
+Shadow AI forced our biggest change of mindset. We started out blocking URLs, but the big models turned up in so many sites that we soon gave up on whack-a-mole. We told people which tools were prohibited and why (we had to explain more than once why Qwen was on that list), and that a breach could ultimately be a disciplinary matter. We treated them like adults: here's the rule, here's why, and here's what happens if you break it. People started coming forward on their own, detailing the tools that they were using.
+
+Where we got lucky
+
+The luckiest thing we did was open the taskforce to everyone who was interested. We ended up with data scientists, lawyers, risk managers, auditors, and HR in the same virtual room. The practitioners saw how compliance thought, and compliance saw what the practitioners were trying to build, long before anyone would normally call them in.
+
+I'd love to say that was a lightning-bolt idea of mine (it wasn't), but if I joined a new organization, it's the first thing I'd do.
+
+Now that the tools act on their own…
+
+A policy can tell a person what's allowed, but whether an agent acting in their name listens is another matter. Agents run on someone's credentials and can reach as far as that person can. In Sysdig's research, which covered more than 300 devices at one company, 61% of tool calls ran with no human approval, and 50% of employees using AI agents worked outside engineering.
+
+As it learns, an agent’s tools, permissions, and behavior can keep changing while it runs, so a one-off approval at launch won’t tell you much six months later. Staying ahead of that means knowing early where each agent came from and who it belongs to.
+
+Security can't do that alone. It depends on colleagues coming to find you early, and they'll only do that if they see you as someone worth talking to.
+
+Start with your relationships
+
+When someone is about to sign with a big SaaS vendor, do they come and ask what agent access it brings with it? If not, I'd look first at the relationships with your peers.
+
+It's easy for a leadership team to settle into everyone doing their bit and handing over to the next person. Security owns the guardrails, someone else owns the applications, and so on. Agents don’t respect those lines. One might be built by one team, run on another person’s credentials, and reach into systems a third team owns, so nobody sees the whole picture.
+
+That’s what the taskforce gave us. With everyone in the same room, problems came up early, while they were still easy to fix. It also changed how people saw IT and security: less as the people who reset your password, more as people worth talking to before you buy something.
+
+My guess is that's not what most security leaders expect to hear, but those relationships are where I'd start.
+
+I'll be telling the rest of the taskforce story in the opening keynote at Ground Truth: London on December 9. If that question is on your mind, come and join us."
 b5c76f3ab731,b5c76f3ab731,2026-12-04 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,AI Security; Cloud Risk Management,Article,Step one of post-quantum cryptography migration is knowing what you're running,https://webflow.sysdig.com/blog/step-one-of-post-quantum-migration-is-knowing-what-youre-running,"He also notes that the discovery came from AI companies and that no quantum computing breakthrough is cited, which points to a classical attack","On December 2, the National Security Agency (NSA) told National Security Systems (NSS) owners, operators, and vendors to ""immediately accelerate"" the move to post-quantum cryptography (PQC) because of ""recent discoveries that impact the security of some cryptographic systems currently in use,"" disclosed to the government by frontier AI companies.
 
 The same day, the Office of the National Cyber Director (ONCD), NSA, and CISA issued a joint statement assessing that these advances ""do not present an immediate and widespread threat.""

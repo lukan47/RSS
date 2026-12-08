@@ -1,4 +1,99 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+a0d19c0e9093,a0d19c0e9093,2026-12-07 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,AI Security,Article,Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference,https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/,"Both projects address security problems that are becoming increasingly relevant as enterprises adopt foundation models, AI agents, model-based evaluation and reinforcement learning","Executive Summary
+
+Two original AI security research projects from Palo Alto Networks, Logit-Gap Steering and AdvJudge-Zero, have been accepted to the NeurIPS 2026 main conference track.
+
+NeurIPS is one of the leading peer-reviewed venues for machine learning research, bringing together researchers from frontier AI labs, universities and major technology research organizations. Its proceedings have included influential research such as the Transformer architecture and OpenAI’s GPT-3 — technologies that helped shape today's generation of AI systems.
+
+Having two Palo Alto Networks research papers accepted to the main conference in the same year marks an important milestone for our original AI research. Both projects address security problems that are becoming increasingly relevant as enterprises adopt foundation models, AI agents, model-based evaluation and reinforcement learning.
+
+The research also carries practical implications for AI products and security strategy. Logit-Gap Steering provides a quantitative way to study how strongly aligned behaviors are controlled inside an LLM. AdvJudge-Zero examines vulnerabilities in the models increasingly used to evaluate, reward and govern other AI systems.
+
+These two areas affect how organizations can evaluate model robustness, test AI guardrails, secure post-training pipelines and design controls for increasingly autonomous AI applications.
+
+Two Security Questions in AI Systems
+
+AI applications depend on several layers of learned behavior. A foundation model may undergo post-training to encourage desired responses. Another model may evaluate those responses. A reward model can guide reinforcement learning. At runtime, an LLM-based judge may determine whether an output or agent action satisfies a policy.
+
+This creates two important security questions:
+
+How robust is the behavior learned by the model?
+
+How robust is the AI system evaluating and rewarding that behavior?
+
+Logit-Gap Steering and AdvJudge-Zero study these two parts of the AI stack.
+
+Logit-Gap Steering: Quantifying Behavioral Robustness
+
+Safety alignment influences whether an LLM chooses to refuse or comply with a request. Logit-Gap Steering studies this behavior through the measurable difference between the model's preference for these competing responses.
+
+Our research shows that surprisingly low-dimensional interventions can produce large changes in aligned LLM behavior. This provides a quantitative way to study how much seemingly complex behavior can depend on a relatively small set of control directions.
+
+The resulting measurements give researchers a way to ask more precise questions about robustness. How far is the model from changing its decision? How stable is that margin across prompts? How much intervention is required to move the model across its behavioral boundary?
+
+Our earlier Unit 42 research introduced the logit gap as a metric for studying alignment robustness and demonstrated its use across multiple open models. The research also received external coverage from The Register in 2025.
+
+For AI security, this type of measurement can help teams evaluate the strength of model safeguards and identify behavior that may depend on concentrated internal mechanisms. It can also inform model assessment and the placement of additional runtime security controls.
+
+The paper appears in the official NeurIPS 2026 program as “Logit-Gap Steering: A Forward-Pass Diagnostic for Alignment Robustness.”
+
+AdvJudge-Zero: Testing the Models That Evaluate AI
+
+AI systems increasingly use LLMs to evaluate other models.These AI judges can score responses, enforce policies, provide reward signals during training and evaluate the behavior of agents. Their decisions can therefore become part of the security boundary.
+
+AdvJudge-Zero provides an automated method for discovering inputs that can change these decisions. The research identifies low-perplexity control tokens, including common formatting structures, that can produce substantial shifts in an AI judge's output.
+
+Our earlier Unit 42 analysis found that the technique achieved a 99% success rate in bypassing controls across the architectures evaluated in the study. It also showed how similar weaknesses can affect reward models used during reinforcement learning.
+
+This connection to reinforcement learning is particularly important. A reward model defines which behaviors receive higher scores. Weaknesses in that evaluator can create opportunities for reward hacking, where optimization discovers ways to receive a high score without achieving the intended objective. As model-based evaluation becomes more common, organizations can apply adversarial testing to judges and reward models in the same way they test other security-sensitive components.
+
+The NeurIPS 2026 program lists the paper as “AdvJudge-Zero: Binary Decision Flips in LLM-as-a-Judge via Adversarial Control Tokens.”
+
+Implications for AI Security
+
+The two projects point toward several areas that will become increasingly important as AI applications grow more capable and autonomous.
+
+Model robustness can become more measurable. Quantitative diagnostics such as the logit gap can complement behavioral evaluation and help characterize the stability of model safeguards.
+
+AI evaluators require their own security testing. LLM judges, reward models and model-based policy systems can become attack surfaces. Adversarial evaluation can identify weaknesses before these components are placed into training or production workflows.
+
+Post-training introduces security dependencies. Reinforcement learning increasingly relies on automated evaluators. The reliability of those evaluators directly affects the behavior that training produces.
+
+Agentic systems expand the role of model-based decisions. Agents can interact with tools, data and other models. Their surrounding evaluators and policy controls therefore become important parts of the security architecture.
+
+For Palo Alto Networks, research into these mechanisms can inform model assessment techniques, runtime protections, adversarial evaluation and longer-term AI security product strategy.
+
+A Research Milestone for Palo Alto Networks
+
+NeurIPS has been closely associated with advances that have shaped modern machine learning. The Transformer architecture appeared in its 2017 proceedings, and the OpenAI GPT-3 paper appeared at NeurIPS 2020.
+
+Today, the conference continues to bring together research from leading universities, frontier AI laboratories and major technology research organizations.
+
+Having two pieces of original Palo Alto Networks AI security research accepted to the NeurIPS 2026 main conference track in the same year reflects the growing connection between cybersecurity research and core AI research. The questions examined by these papers increasingly affect real AI systems: how stable aligned behavior is, how reliably one model can evaluate another and how these components behave under adversarial pressure.
+
+Continuing the Research
+
+Logit-Gap Steering and AdvJudge-Zero provide two complementary ways to study the reliability of AI systems.
+
+One provides quantitative tools for examining the internal control of aligned behavior. The other provides techniques for evaluating the robustness of models used as judges and reward mechanisms.
+
+We will continue investigating these areas as AI systems become more autonomous and model-based evaluation plays a larger role in training, security and runtime decision-making. We look forward to presenting this research at NeurIPS 2026 in Sydney and continuing the discussion across the AI and security research communities.
+
+Additional Resources
+
+Logit-Gap Steering: A Forward-Pass Diagnostic for Alignment Robustness (Research Paper) – Arxiv
+
+Logit-Gap Steering: A Forward-Pass Diagnostic for Alignment Robustness – NeurIPS
+
+Logit-Gap Steering: A New Frontier in Understanding and Probing LLM Safety – Unit 42
+
+AdvJudge-Zero: Binary Decision Flips in LLM-as-a-Judge via Adversarial Control Tokens (Research Paper) – Arxiv
+
+AdvJudge-Zero: Binary Decision Flips in LLM-as-a-Judge via Adversarial Control Tokens –NeurIPS 2026.
+
+Auditing the Gatekeepers: Fuzzing “AI Judges” to Bypass Security Controls – Unit 42
+
+One long sentence is all it takes to make LLMs misbehave – The Register"
 c8baf32c091a,c8baf32c091a,2026-12-03 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Email and Collaboration Security; Threat Intelligence; AI Security; Identity Security Posture Management,Article,The Risk of Consumer-to-Corporate Re-Sent Emails,https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/,"In this specific attack chain, the combination of trusted relaying infrastructure and hidden non-malicious text can allow the payload to defeat both transport-level and content-...","Executive Summary
 
 Phishing campaigns are actively entering corporate environments through an unmonitored, employee-configured email routing mechanism. When employees set up automated redirecting or re-sending rules on their personal email accounts to automatically redirect personal messages into their work inboxes, they inadvertently create an unvetted pathway for consumer-targeted phishing lures to bypass enterprise defenses.

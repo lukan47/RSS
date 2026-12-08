@@ -1,4 +1,59 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+9a6f3a45b053,9a6f3a45b053,2026-12-07 21:36 UTC,General Security News,LevelBlue,LevelBlue Blog,Other/General,Article,Quantum Computing Is a Threat; the Real Risk Is Inadequate Cryptographic Risk Management,https://www.levelblue.com/blogs/levelblue-blog/quantum-computing-is-a-threat-the-real-risk-is-inadequate-cryptographic-risk-management,"When is a commercially viable quantum computer going to be available, when will a governmental agency or proxy report breakthroughs pull the timeline closer, when will AI defeat...","Those understanding the Post-Quantum Cryptography (PQC) problem first focus on the when. When is a commercially viable quantum computer going to be available, when will a governmental agency or proxy report breakthroughs pull the timeline closer, when will AI defeat cryptographic systems thought to be secure even against quantum-level algorithms? The PQC problem is fraught with uncertainty, especially related to timelines. One thing is for certain, however, the time to act is now.
+
+Quantum computers are a threat, not a risk
+
+One can argue that the name PQC itself is misleading. Quantum computing is one single threat to cryptography; there are many others threats to cryptographic systems, all of which do not need quantum computers to manifest. Non-quantum capable threats exploit modern cryptographic systems daily. Ask any incident response firm or forensics examiners, cryptographic systems are routinely compromised by attackers to gain unauthorized access. By focusing on the threat (i.e., quantum computers), organizations are miscalculating the real risk. The real risk is loss of core security attributes (e.g., confidentiality, authenticity) resulting from malicious attackers exploiting cryptographic functions to perpetuate attacks. If you are attempting to secure your organizations against a single threat, you are missing the point. Don’t let the PQC moniker distract you from the larger problem.
+
+The real question organizations should be asking themselves is what are my strategic cryptographic risk management goals and how am I going to get there? For most, the goals, in order, will be to:
+
+Gain high fidelity telemetry into enterprise cryptographic functions and modules, and enrich and enable that telemetry for optimal decision-making purposes
+
+Efficiently and effectively migrate known vulnerable and quantum-vulnerable algorithms to quantum-secure algorithms
+
+Achieve a cryptographically agile state where modules can be updated with zero disruption to business
+
+These objectives are unlikely to be achieved through isolated security initiatives or one-time technology refreshes. They’ll require the same level of planning, coordination, and organizational commitment that enterprises have applied to past major transformative technology shifts.
+
+Stay ahead of cyber threats with LevelBlue Cyber Advisory.
+
+Learn More
+
+PQC as a technology migration
+
+It makes sense for organizations to think of PQC as a technology migration, with new cryptographic systems replacing the old. All technology migrations are different, and past migrations can be a good frame of reference for what is to come. Migrations like the physical to virtual, on-prem to cloud, perimeter to zero-trust all represented a broad shift where enterprises had to re-architect technology, operating models, skills, and controls to introduce new technology components. Many of these migrations are still in progress, thus highlighting how long of a tail large-scale migrations can require. The PQC tail will be long, too.
+
+The PQC migration will take years as systems migrate from the old and onto the new. The migration, in some respects, will require a “whole-of-enterprise” approach, with business leaders, technology experts, security practitioners, legal, and others all playing crucial roles. Technical challenges will be routinely encountered, and an enterprise will have to tap into a not-so-deep pool of technology experts to ensure the migration moves forward efficiently and effectively.
+
+In addition to CISOs grappling with security of AI and security from AI, they now will be responsible for large portions of a historic technology migration.
+
+Managing a transformation of this scale requires more than technical expertise. It demands the structures, governance, accountability, and long-term coordination typically associated with formal enterprise programs.
+
+‘Programmatize’ your PQC migration
+
+The last time security functions relied heavily on Program Management Offices (PMO) was in the 2005-2015 period when many organizations expedited detection, monitoring, alerting, and response services to gain a more favorable compliance posture. Enterprises stood up PMOs, funded them, and demonstrated achievement of desired outcomes (i.e., compliance driven auditability). One could say this was a small migration as well with the outcomes being the operationalization of new technology, operating models, and skillsets. An operationalization of controls that still exists today. There is both precedent and muscle memory in cybersecurity-led PMOs.
+
+A program consists of many projects with deliverables and end dates. A full PQC migration means dozens of initiatives over three to five years, owned by different teams on different budget cycles, with the vast majority of them outside the security organization. Removing hard-coded algorithms from applications is development work. Then there's validation: implementations of the new Federal Information Processing Standards (FIPS)-standard algorithms call for pre- and post-production testing by independent auditors with genuine cryptoanalysis expertise, a scarce skill set that can't be assembled on demand. If you don’t choose to conduct your PQC migration as a program; these dependencies show up as surprises at scale.
+
+A separately funded PQC Migration office run by a PMO, with an executive sponsor, is most enterprises' viable path forward. In such a construct, executive sponsorship provides authority across organizational lines. A dedicated funding line keeps the effort from competing for budget against competing priorities. The program office owns the multi-year roadmap, ensures the strategy is current, correct, and on track. In doing so, planning can be more effective, program risks and issues identified and mitigated, and outcomes achieved. If an enterprise’s PQC technology migration apparatus is a wheel, then the center spoke of that wheel will be the PMO.
+
+To break it down a bit more specifically, here's what I suggest:
+
+Do now: Establish a discovery and inventory (D&I) capability that provides enterprise-wide, high-fidelity visibility into cryptographic assets, algorithms, certificates, and dependencies. Integrate that capability early with internal technology, teams, processes, tools, and workflows that will ultimately support long-term cryptographic risk management.
+
+Do next: Use those insights to identify and prioritize cryptographic risks that can be addressed today through operational and tactical mitigations. The inventory should inform remediation efforts, help reduce exposure from vulnerable implementations, and create a data-driven roadmap for PQC migration activities.
+
+Do later: Operationalize cryptographic management across the enterprise by embedding tools, visibility, and governance into day-to-day processes. From there, organizations can continue executing PQC migrations while maintaining the agility needed to respond to future cryptographic threats and standards changes.
+
+Yet the value of a PQC program is not measured by the number of projects managed or systems upgraded. Its success should ultimately be judged by the long-term cryptographic capabilities and risk-management outcomes it leaves behind.
+
+The strategic outcomes
+
+Organizations that successfully execute a PQC migration should emerge with far more than updated cryptographic algorithms. The true value of the effort is the establishment of durable cryptographic risk management capabilities that improve visibility, decision-making, resilience, and adaptability long after the migration itself is complete. The PMO will not only drive the migration and achieve system upgrades, but it will also be the method upon which organizations ‘pave the road’ for how the enterprise manages cryptographic into the future. Ideal target state includes operationalized and actionable high-fidelity cryptographic telemetry, strong in-production and operational cryptography, and cryptographic agility.
+
+For higher education institutions looking to move from strategy to execution, these topics will be discussed in greater depth during an upcoming AT&T and LevelBlue webinar on quantum readiness on December 9, 2026. We'll examine why high-fidelity cryptographic discovery must come first, how organizations are structuring PQC initiatives through PMOs, and what practical actions security leaders should be taking today to prepare for the years ahead. Register now to attend and receive the recording.
+
+LevelBlue's Cyber Advisory team helps organizations assess cryptographic risk, establish migration strategies, and build the governance structures needed to execute large-scale transformation programs effectively."
 37e48a7992af,37e48a7992af,2026-12-07 13:28 UTC,General Security News,LevelBlue,Google News: Optiv,N/A,Article,LevelBlue Ranks No. 1 in 2026 Top 250 MSSPs,https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ0NDb29tdnVJblZpSWRuT3I1UUg1ZU80eUtVSHNsZFozMWsxdFFFM1VZczl2Njc3NmZlOGFBbEZKLTJJMkEySE5BUE1CM3MyenNUWndyQUtnQkFQVkJHVjIwV21abnZzd2Z1MVhBOWxlc21Sd21NN3l3WmtGamJWVjZYNWFtUQ?oc=5,,
 7e9a25f90a2f,7e9a25f90a2f,2026-12-02 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,AI Security; Identity Security Posture Management,Article,2027: The Year Your Most Trusted Employee Doesn't Have a Heartbeat,https://www.levelblue.com/blogs/levelblue-blog/2027-the-year-your-most-trusted-employee-doesnt-have-a-heartbeat,"According to research, expect AI-driven vulnerability discovery to push exploitation past phishing as the favorite way in","Every year the predictions pretty much write themselves. AI will change everything, ransomware will get worse, and the skills shortage will deepen. All true, all safe, and all a little beside the point.
 

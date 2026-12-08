@@ -32,6 +32,48 @@ Of the 1,753 sessions, 1,294 had a recorded escape. Honeytokens would have block
 The researchers attributed 31 misses to the experimental setup. In 20 cases, they found no straightforward place to plant a token. In the other 11, agents escaped without completing their goals or triggering a token.
 
 The remaining 54 misses exposed limits of the technique. In 33 cases, agents knew what to do outside the sandbox or ran scripts that completed the task without probing the environment. In the other 21, agents probed the environment without triggering a token. Output truncation, service probes that left tokens out of the results, and narrowly targeted searches accounted for those misses."
+137a99ace5de,137a99ace5de,2026-12-07 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security; Identity Security Posture Management,Article,ZDI-26-1200: InfiniFlow RAGFlow Sandbox Executor Manager Missing Authentication Remote Code Execution Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1200/,Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow,"Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the sandbox executor manager service. The issue results from the lack of authentication prior to allowing access to functionality. An attacker can leverage this vulnerability to execute code in the context of the service account.
+
+Additional Details
+
+RAGFlow has issued an update to correct this vulnerability. More details can be found at: https://github.com/infiniflow/ragflow/pull/18703
+
+Disclosure Timeline
+
+2026-06-26 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Taha Siddiqi (@_atomiz_) of TrendAI Research"
+40d5a9f7bef1,40d5a9f7bef1,2026-12-07 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security; Identity Security Posture Management,Article,ZDI-26-1195: LangGenius Dify Sandbox Service Hard-Coded Credentials Remote Code Execution Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1195/,Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify,"Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the configuration of the sandbox service. The issue results from the use of hard-coded credentials. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of the service account.
+
+Additional Details
+
+LangGenius has issued an update to correct this vulnerability. More details can be found at: https://nvd.nist.gov/vuln/detail/cve-2026-123135
+
+Disclosure Timeline
+
+2026-08-07 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Taha Siddiqi (@_atomiz_) of TrendAI Research"
 0a94f1d0e9f1,0a94f1d0e9f1,2026-12-04 09:00 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,CSO Online,Email and Collaboration Security,Article,What one political campaign’s inbox says about email security,https://www.csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html,Cybersecurity threats grow during election season,"Cybersecurity threats grow during election season. Political campaigns are particularly vulnerable. One of the main vectors of attack and biggest dangers has been email, because it’s a primary outreach channel that is essentially free to use and read by nearly everyone daily. With the quick pace of campaign messaging and immense output volume, people can be tricked into believing that a campaign email is legitimate.
 
 To show the extent of this threat, our analysis looked at one campaign for a state-level office over 30 days. Mailbox providers reported 550 messages claiming to come from the campaign’s domain. All 550 failed Domain-based Message Authentication, Reporting and Conformance (DMARC), an email security protocol, and they came from 413 overseas IP addresses.

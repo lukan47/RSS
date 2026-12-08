@@ -1,4 +1,385 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+1b0d1d7cec62,6c6127fba28d,2026-12-07 19:53 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Network Security; Vulnerability Management; Endpoint Security,Article,21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets,https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/,"A critical vulnerability (CVE-2026-139281, CVSS 9","A critical vulnerability (CVE-2026-139281, CVSS 9.1) was disclosed affecting the Linux kernel’s IPv6 connection tracking subsystem, allowing attackers to bypass stateful firewall rules and reach services that should be blocked. Due to the potential for unauthorized access to internal services, immediate patching is recommended.
+
+CVE-2026-139281 at a glance
+
+Affected component: Linux kernel IPv6 connection tracking (Netfilter nf_conntrack_reasm.c)
+
+Severity: Critical, CVSS 9.1
+
+Authentication required: None
+
+Impact: Bypass of stateful iptables or nftables firewall rules to reach blocked services
+
+Affected versions: Kernel 2.6.15 through 7.3.x with IPv6 conntrack enabled, present for 21 years
+
+Exploitation status: No public proof-of-concept and no in-the-wild exploitation reported at the time of writing
+
+Fix: Upgrade to 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, or mainline 7.4-rc1
+
+What is CVE-2026-139281?
+
+The issue originates from the IPv6 fragment reassembly code in Netfilter’s connection tracking module (nf_conntrack_reasm.c), where the find_prev_fhdr() function stores a Next Header byte offset in a u8 variable. When a chain of IPv6 extension headers pushes the offset past 255 bytes, the value wraps to zero.
+
+The vulnerability was introduced in kernel 2.6.15 in January 2006 and has been present for 21 years. It was discovered by security researchers at France’s ANSSI (National Agency for Information Systems Security).
+
+How do attackers exploit the IPv6 firewall bypass?
+
+The wrapped offset causes conntrack to record a different transport-layer tuple than what the kernel actually delivers. For example, conntrack may log a packet as UDP port 53 (DNS) while it is delivered to UDP port 9999, allowing blocked traffic through stateful iptables or nftables rules.
+
+No authentication is required to exploit this issue, and the attack is deterministic with no race condition; the attacker controls the header chain layout and therefore the wrapped offset.
+
+Which Linux kernel versions are affected?
+
+The following components are affected: the Linux kernel’s nf_conntrack_reasm.c module, in all versions from 2.6.15 through 7.3.x where IPv6 conntrack is enabled (nf_defrag_ipv6 module loaded). This module is loaded automatically when IPv6 connection tracking or filtering is configured. Virtually all Linux servers, VMs, and containers using IPv6 with stateful firewall rules are potentially impacted.
+
+Which Linux distributions are affected?
+
+RHEL 8: Fixed via RHSA-2026:107608; RHEL 9, RHEL 10, and OpenShift RHCOS fixes are pending.
+
+Debian: Bookworm (12) and Trixie (13) are vulnerable; Sid and Forky carry the fix (7.3.6-1).
+
+Ubuntu: All supported kernel packages are listed as vulnerable, with fixes pending evaluation.
+
+AlmaLinux: Fixed via ALSA-2026:107608.
+
+Why is CVE-2026-139281 high risk?
+
+At the time of writing, no proof-of-concept exploit has been publicly released, and no in-the-wild exploitation has been reported. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
+
+Successful exploitation could allow attackers to bypass firewall rules to access restricted services, reach internal network endpoints that should be isolated, and potentially pivot through exposed services, leading to data exposure or further infrastructure compromise.
+
+How to patch and mitigate CVE-2026-139281
+
+Users should upgrade to the following patched kernel versions:
+
+5.10.275
+
+5.15.226
+
+6.1.193
+
+6.6.163
+
+6.12.119
+
+6.18.65
+
+7.3.6
+
+Mainline 7.4-rc1
+
+As a workaround, administrators can disable IPv6 on systems that do not require it, or drop IPv6 fragments at the network border to eliminate the attack path.
+
+How Orca helps you find and prioritize vulnerable Linux kernel assets
+
+Orca enables customers to quickly identify assets running vulnerable kernel versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
+c83772bbf05d,aa9de117aa94,2026-12-07 19:52 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Server & Workload Protection; Vulnerability Management; Email and Collaboration Security,Article,Microsoft Exchange Server Zero-Day Actively Exploited in the Wild,https://orca.security/resources/blog/microsoft-exchange-server-zero-day-actively-exploited-in-the-wild/,How do attackers exploit the Exchange OWA zero-day,"A critical spoofing vulnerability (CVE-2026-145693, CVSS 9.3) was disclosed affecting Microsoft Exchange Server’s Outlook Web Access (OWA), allowing attackers to execute arbitrary JavaScript in a victim’s authenticated browser session via specially crafted emails. Due to the potential for data exfiltration, business email compromise, and lateral movement, immediate application of available mitigations is required. No permanent patch is available at this time.
+
+CVE-2026-145693 at a glance
+
+Affected product: Microsoft Exchange Server (on-premises) Outlook Web Access (OWA)
+
+Severity: Critical, CVSS 9.3
+
+Authentication required: None
+
+Impact: Arbitrary JavaScript execution in the victim’s authenticated OWA session (cross-site scripting, CWE-79)
+
+Exploitation status: Confirmed by Microsoft as actively exploited in the wild
+
+Not affected: Exchange Online (Microsoft 365)
+
+Fix: No permanent patch yet; apply Microsoft’s Exchange Emergency Mitigation (M2.1.x) or run the EOMT
+
+What is CVE-2026-145693?
+
+The issue originates from improper neutralization of input during web page generation (CWE-79), where insufficient sanitization of email content leads to cross-site scripting in the OWA interface.
+
+How do attackers exploit the Exchange OWA zero-day?
+
+By sending a specially crafted email containing malicious JavaScript, attackers can execute code in the victim’s browser context when the email is opened and interacted with in OWA, potentially gaining full access to the victim’s mailbox, sending emails on their behalf, and hijacking their session. No authentication is required to exploit this issue.
+
+Which Exchange Server versions are affected?
+
+The following components are affected:
+
+Microsoft Exchange Server Subscription Edition (SE): All deployments, regardless of update level
+
+Microsoft Exchange Server 2019: All cumulative updates (unsupported, permanently vulnerable unless enrolled in Period 2 ESU)
+
+Microsoft Exchange Server 2016: All cumulative updates (unsupported, permanently vulnerable unless enrolled in Period 2 ESU)
+
+Exchange Online (Microsoft 365) is not affected by this vulnerability.
+
+Which Exchange deployments are most at risk?
+
+These components are deployed widely across enterprise environments for on-premises email infrastructure. Organizations running any version of on-premises Exchange Server with OWA enabled are at risk, particularly those with internet-facing OWA deployments.
+
+Why is CVE-2026-145693 high risk?
+
+A security update for Exchange Server SE is forthcoming, but Microsoft has not provided a release date. At the time of writing, exploitation is confirmed in the wild, making this vulnerability high risk, especially for internet-facing OWA deployments.
+
+Successful exploitation could allow attackers to read the victim’s entire mailbox, send emails as the victim to conduct business email compromise, and potentially hijack the authenticated session, leading to data exposure, unauthorized access to sensitive communications, and further compromise of the Exchange environment.
+
+How to mitigate CVE-2026-145693
+
+Microsoft has confirmed active exploitation in the wild and has re-applied the mitigation originally deployed for CVE-2026-42897 (a related spoofing flaw disclosed in May 2026). Administrators should take the following steps immediately:
+
+Verify that the Exchange Emergency Mitigation (EM) Service is enabled and functioning. Mitigation ID M2.1.x should be applied automatically on supported versions. Use the Exchange Health Checker script to confirm.
+
+For disconnected or air-gapped environments, run the Exchange On-premises Mitigation Tool (EOMT): .\EOMT.ps1 -CVE ""CVE-2026-42897""
+
+Be aware that the mitigation does not protect sessions in Internet Explorer or Edge in IE mode, and may cause minor functional issues with OWA Print Calendar, inline images in the reading pane, and OWA light mode.
+
+Organizations still running Exchange 2016 or 2019 should plan migration to Exchange Server SE or Exchange Online, as these versions are unsupported and will not receive patches outside of ESU enrollment.
+
+How Orca helps you find and prioritize vulnerable Exchange Server assets
+
+Orca enables customers to quickly identify assets running vulnerable versions of Exchange Server, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
+100c7eb3896d,146bd2d7dcd6,2026-12-07 19:50 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Identity Security Posture Management,Article,Critical PingIDM Vulnerabilities Actively Exploited in the Wild,https://orca.security/resources/blog/critical-pingidm-vulnerabilities-actively-exploited-in-the-wild/,CVE-2026-80325 (CWE-732: Incorrect Permission Assignment for Critical Resource) allows an authenticated attacker with low privileges to execute arbitrary scripts on the IDM...,"Two critical vulnerabilities (CVE-2026-80325, CVSS 9.9 and CVE-2026-80326, CVSS 8.8) were disclosed affecting Ping Identity’s PingIDM (formerly ForgeRock Identity Management), allowing attackers to execute arbitrary scripts and escalate privileges via policy object validation and managed object copying flaws. Due to the confirmed active exploitation and CISA KEV listing, immediate patching is required.
+
+CVE-2026-80325 and CVE-2026-80326 at a glance
+
+Affected product: Ping Identity PingIDM (formerly ForgeRock Identity Management)
+
+Severity: Critical, CVSS 9.9 (CVE-2026-80325) and CVSS 8.8 (CVE-2026-80326)
+
+Authentication required: Low-privileged account only; no administrator access or user interaction needed
+
+Impact: Arbitrary script execution and privilege escalation to full application takeover
+
+Exploitation status: Actively exploited in the wild
+
+CISA KEV: Both CVEs added December 4, 2026, with a federal remediation deadline of December 7, 2026
+
+Fix: Upgrade to PingIDM 8.1.2, 8.0.3, or 7.5.4 and apply the configuration update in PingIDM-SECADV202607
+
+What are CVE-2026-80325 and CVE-2026-80326?
+
+The issues originate from PingIDM’s permission handling mechanisms.
+
+CVE-2026-80325 (CWE-732: Incorrect Permission Assignment for Critical Resource) allows an authenticated attacker with low privileges to execute arbitrary scripts on the IDM server by abusing policy object validation, leading to complete application compromise.
+
+CVE-2026-80326 (CWE-281: Improper Preservation of Permissions) enables a lower-privileged authenticated user to bypass field-level access controls through managed object copying, resulting in privilege escalation and potential takeover of the application.
+
+How do attackers exploit the PingIDM vulnerabilities?
+
+Both vulnerabilities are network-accessible, require only low-level authentication (not administrator access), need no user interaction, and carry total technical impact per CISA’s SSVC assessment. CISA added both CVEs to its Known Exploited Vulnerabilities (KEV) catalog on December 4, 2026, with a federal remediation deadline of December 7, 2026.
+
+Which PingIDM versions are affected?
+
+The following components are affected:
+
+CVE-2026-80325: PingIDM versions 7.3.0 through 7.3.3, 7.4.0 through 7.4.3, 7.5.0 through 7.5.3, 8.0.0 through 8.0.2, and 8.1.0 through 8.1.1.
+
+CVE-2026-80326: PingIDM versions 7.0.0 through 7.0.4, 7.1.0 through 7.1.6, 7.2.0 through 7.2.2, 7.3.0 through 7.3.3, 7.4.0 through 7.4.3, 7.5.0 through 7.5.3, 8.0.0 through 8.0.2, and 8.1.0 through 8.1.1.
+
+Which PingIDM deployments are most at risk?
+
+PingIDM is widely used in enterprise environments for cloud and hybrid identity governance, provisioning, and lifecycle management. Organizations relying on PingIDM for identity management across their infrastructure are at risk.
+
+Why are the PingIDM vulnerabilities high risk?
+
+At the time of writing, no public proof-of-concept exploit has been released, but CISA has confirmed active exploitation in the wild. The severity of these flaws, combined with the low barrier to exploitation, makes them high risk, especially for internet-facing PingIDM deployments.
+
+Successful exploitation could allow attackers to execute arbitrary scripts on the server, escalate privileges from a low-level account to full application control, and potentially access sensitive identity data, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to patch and mitigate CVE-2026-80325 and CVE-2026-80326
+
+Users should upgrade immediately to PingIDM 8.1.2, 8.0.3, or 7.5.4 and apply the required configuration update described in vendor advisory PingIDM-SECADV202607. Organizations on older branches (7.4 and below) should consult the vendor advisory for specific remediation steps. Additionally, organizations should:
+
+Restrict network access to PingIDM management interfaces.
+
+Audit policy objects and managed objects for unexpected modifications.
+
+Rotate credentials if tampering is suspected.
+
+Perform forensic triage to detect prior compromise.
+
+Federal agencies must remediate by December 7, 2026 under BOD 22-01.
+
+How Orca helps you find and prioritize vulnerable PingIDM assets
+
+Orca enables customers to quickly identify assets running vulnerable versions of PingIDM, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
+0b58fac8af9d,be14729efc1b,2026-12-07 19:48 UTC,"Attacks, Breaches & Threat Intel",Orca Security,Orca Security Blog,Code Security; Data Security Posture Management; Identity Security Posture Management; Endpoint Security,Article,"HashiCorp GitHub Breach Reportedly Exposes Production Signing Keys, Threatening Terraform and Vault Supply Chain",https://orca.security/resources/blog/hashicorp-github-breach-reportedly-exposes-production-signing-keys-threatening-terraform-and-vault-supply-chain/,"Orca’s platform highlights affected assets directly, helping security teams focus on the most critical remediation paths first","On December 5, 2026, attackers compromised two HashiCorp bot accounts and used them to push malicious branches into at least 12 repositories within HashiCorp’s GitHub organization. The rogue branches contained malicious GitHub Actions workflows and Go test files designed to exfiltrate CI/CD secrets from automated build and test jobs. Security researchers disclosed the findings on December 7, 2026.
+
+HashiCorp GitHub breach at a glance
+
+What happened: Two compromised HashiCorp bot accounts pushed malicious branches into at least 12 repositories on December 5, 2026
+
+Affected repositories: Vault, Packer, the HashiCorp Developer Portal, and the official Terraform providers for AWS, Google Cloud, and Microsoft Azure (HCP Terraform provider also suspected)
+
+Reportedly exposed: Production and staging release signing keys, Signore credentials, and multiple CI/CD tokens
+
+CVE: None assigned at the time of writing
+
+Status: No evidence so far that stolen credentials were used to publish malicious software; HashiCorp had not publicly commented at the time of writing
+
+Immediate action: Freeze upgrades to affected HashiCorp products and pin exact, known-good versions
+
+What happened in the HashiCorp GitHub breach?
+
+The attackers encoded stolen credential values before printing them to publicly accessible GitHub Actions job logs, bypassing GitHub’s automatic secret masking. According to the researchers, GitHub Actions run logs show credentials leaving the CI/CD environment of repositories for Vault, Packer, the HashiCorp Developer Portal, and the official Terraform providers for AWS, Google Cloud, and Microsoft Azure. The HCP Terraform provider is also suspected to be affected.
+
+Which credentials were exposed?
+
+The stolen credentials reportedly include:
+
+Production and staging release signing keys
+
+Credentials for Signore, HashiCorp’s software-signing service
+
+An Artifactory token for build artifact storage
+
+A Terraform Registry sync token
+
+Multiple GitHub tokens
+
+A Vercel API token tied to the HashiCorp developer portal
+
+Why is the HashiCorp breach a supply-chain risk?
+
+The exposure of production release signing keys represents a critical supply-chain risk. An attacker with valid signing keys could build, sign, and distribute trojanized Terraform providers or HashiCorp binaries that pass cryptographic signature verification. The Vercel API token exposure adds the risk of compromised installation instructions on HashiCorp’s developer website, potentially redirecting users to malicious downloads.
+
+While researchers found no evidence that stolen credentials were used to publish malicious software or tamper with default or release branches, the potential for downstream compromise remains high. GitHub’s security mechanisms blocked some suspicious workflow runs, and the attackers’ attempts to reach HashiCorp’s internal CI Vault instance failed. However, the window of exposure means organizations relying on automated upgrades or floating version tags are particularly at risk. HashiCorp had not publicly commented on the reports at the time of writing.
+
+Indicators of compromise
+
+The following indicators of compromise have been identified:
+
+32.197.127[.]15:8443 – credential exfiltration destination
+
+32.197.127[.]15:18739 – credential exfiltration destination
+
+82.47.0[.]124 – source IP for webhook test
+
+How to protect your environment after the HashiCorp breach
+
+Organizations using affected HashiCorp products should take the following steps:
+
+Freeze upgrades: Suspend all upgrades to affected HashiCorp products, including the AWS, Google Cloud, Azure, and HCP Terraform providers, Vault, Consul, and Packer, until HashiCorp confirms full credential rotation and remediation.
+
+Pin exact versions: Replace floating version constraints and “latest” tags with exact, known-good versions or image digests.
+
+Commit lock files: Ensure .terraform.lock.hcl is committed with checksums recorded before December 5, 2026. Terraform validates downloads against these checksums.
+
+Disable auto-updates: Pause Dependabot, Renovate, and terraform init -upgrade for affected providers.
+
+Cross-verify installations: Check installation commands from HashiCorp’s developer site against an independent, known-good source.
+
+Verify new releases: Before adopting any HashiCorp release published after December 5, 2026, check that it appears in HashiCorp’s normal release channels with a matching tag, changelog, and announcement. A valid signature alone is not enough.
+
+Monitor for official guidance: Watch for a HashiCorp security advisory (HCSEC bulletin) confirming scope, credential rotation status, and whether new releases are safe.
+
+How Orca helps you find and prioritize affected HashiCorp assets
+
+Orca enables customers to quickly identify cloud assets running affected HashiCorp products, including Vault, Consul, Terraform, and Packer installed from OS packages or running in container images, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk.
+
+For this incident, there is no CVE to scan for yet; the primary risk is supply-chain compromise of future releases. Orca customers using Terraform, Vault, Consul, or Packer in their cloud environments should ensure they are running pinned, known-good versions. Orca’s vulnerability scanning will detect known CVEs in deployed HashiCorp products once advisories are issued. Orca’s platform highlights affected assets directly, helping security teams focus on the most critical remediation paths first."
+4dc2986dc7f0,ec478d019259,2026-12-07 19:46 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; File Security; Identity Security Posture Management,Article,10 Veeam and OpenEMR Vulnerabilities Under Active Exploitation in Multi-Stage Attacks,https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/,"A series of critical vulnerabilities affecting Veeam Service Provider Console and OpenEMR are being actively exploited in the wild, with attackers chaining multiple flaws to...","A series of critical vulnerabilities affecting Veeam Service Provider Console and OpenEMR are being actively exploited in the wild, with attackers chaining multiple flaws to achieve full system compromise within minutes. Due to the severity and confirmed exploitation, immediate patching is required.
+
+Veeam and OpenEMR vulnerabilities at a glance
+
+Affected products: Veeam Service Provider Console (VSPC) and OpenEMR
+
+Severity: Critical, up to CVSS 9.9 (10 CVEs ranging from CVSS 6.5 to 9.9)
+
+Exploitation status: Actively exploited in the wild in parallel campaigns targeting internet-exposed systems
+
+EU KEV: CVE-2026-58072 and CVE-2026-58073 added to the EU Known Exploited Vulnerabilities catalogue on November 23, 2026
+
+Impact: Credential theft, persistent backdoors, and full remote code execution
+
+Fix: Upgrade Veeam VSPC to 9.3.0.35057 or later and OpenEMR to 8.5.0 or later
+
+What is happening with Veeam VSPC and OpenEMR?
+
+Two widely deployed enterprise products are under active attack in parallel campaigns targeting internet-exposed systems.
+
+Veeam Service Provider Console (VSPC)
+
+The Canadian Centre for Cyber Security updated advisory AV26-777 on December 2, 2026, warning that CVE-2026-58072 (arbitrary file write leading to RCE, CVSS 9.0) and CVE-2026-58073 (unauthenticated agent impersonation to steal credentials, CVSS 9.5) are being exploited in the wild. Both vulnerabilities were added to the EU Known Exploited Vulnerabilities catalogue on November 23, 2026. Veeam patched these in version 9.3.0.35057, released August 4, 2026, meaning attackers have had four months since the patch to reverse-engineer and weaponize the vulnerabilities. VSPC is used by managed service providers to administer backup infrastructure for multiple tenants, making a compromise especially impactful.
+
+OpenEMR
+
+Security researchers documented over 1,000 attacks from 12 IP addresses starting November 9, 2026. Eight OpenEMR vulnerabilities are being chained in multi-stage attacks that progress from initial access to full persistence in under four minutes.
+
+How do attackers chain the OpenEMR vulnerabilities?
+
+Credential theft: Attackers read sqlconf.php to steal database credentials, then use SQL injection (CVE-2026-124469, CVSS 9.4) to extract usernames and password hashes from the users_secure table.
+
+Web shell deployment: Using arbitrary file read/write flaws (CVE-2026-124450, CVE-2026-124490, CVE-2026-124446), attackers write PHP web shells disguised as Smarty template cache files.
+
+Multi-architecture implant: Via command injection (CVE-2026-32238, CVSS 9.1), attackers download and deploy a multi-architecture implant supporting amd64, arm64, i386, arm, mips, and mipsle. The implant establishes five layers of persistence (systemd service, crontab, profile.d, bashrc/profile injection, XDG autostart) and installs an SSH backdoor.
+
+Which Veeam and OpenEMR versions are affected?
+
+The following components are affected:
+
+Veeam Service Provider Console versions 9, 9.1, and 9.2 (builds up to 9.2.1.33875). VSPC is used primarily by managed service providers and enterprises managing Veeam backup infrastructure. These systems are commonly deployed in cloud-connected and hybrid environments.
+
+OpenEMR versions prior to 8.5.0. OpenEMR is the most widely deployed open-source electronic health record system, used by healthcare organizations worldwide. Many instances are self-hosted and internet-exposed.
+
+Which CVEs are being exploited?
+
+CVE-2026-58073 – Veeam VSPC, CVSS 9.5: Unauthenticated agent impersonation leading to credential theft.
+
+CVE-2026-58072 – Veeam VSPC, CVSS 9.0: Arbitrary file write leading to remote code execution.
+
+CVE-2026-24849 – OpenEMR, CVSS 9.9: Arbitrary file read.
+
+CVE-2026-124469 – OpenEMR, CVSS 9.4: SQL injection enabling credential extraction.
+
+CVE-2026-124490 – OpenEMR, CVSS 9.4: Arbitrary file read/write.
+
+CVE-2026-124450 – OpenEMR, CVSS 9.3: Arbitrary file read/write enabling web shell deployment.
+
+CVE-2026-32238 – OpenEMR, CVSS 9.1: OS command injection enabling implant deployment.
+
+CVE-2026-124446 – OpenEMR, CVSS 8.7: Arbitrary file read/write.
+
+CVE-2026-124488 – OpenEMR, CVSS 8.6: Encounter form bypass.
+
+CVE-2026-126443 – OpenEMR, CVSS 6.5: Authentication bypass.
+
+Why are these vulnerabilities high risk?
+
+The OpenEMR campaign demonstrates full kill-chain exploitation: initial access, credential theft, persistence, and backdoor access, all within minutes. The speed and automation of these attacks indicate that adversaries are using scripted toolchains, leaving minimal time for defenders to respond manually.
+
+Successful exploitation allows attackers to steal credentials, deploy persistent backdoors, and achieve full remote code execution, leading to service disruption, data exposure, or complete infrastructure compromise.
+
+How to patch and mitigate the Veeam and OpenEMR vulnerabilities
+
+Veeam Service Provider Console
+
+Upgrade immediately to version 9.3.0.35057 or later (KB4893). Audit for unauthorized access to managed agent credentials and review backup infrastructure for signs of compromise.
+
+OpenEMR
+
+Update to version 8.5.0 or later (released October 26, 2026). In addition to patching:
+
+Restrict direct internet exposure of OpenEMR instances.
+
+Audit for web shells in web-accessible directories.
+
+Check for unauthorized SSH keys with the “crawler-fleet” comment in authorized_keys files.
+
+Inspect for persistence mechanisms including systemd-cache.service, /etc/profile.d/sysd-cache.sh, and XDG autostart entries.
+
+Rotate database credentials and reset user passwords, as attackers are known to read sqlconf.php and extract bcrypt hashes.
+
+Indicators of compromise
+
+Primary C2 IP: 179.43.189.122
+
+C2 domains: clarity-ms-analytics.com, wpengine-myloenergy.com, wpengine-parlaclinic.com, and wpengine-gastro.org
+
+How Orca helps you find and prioritize vulnerable Veeam and OpenEMR assets
+
+Orca enables customers to quickly identify assets running vulnerable versions of Veeam Service Provider Console and OpenEMR, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s agentless scanning detects unpatched versions deployed in cloud environments, while file integrity and malware scanning capabilities can identify web shells and unauthorized SSH keys planted by attackers.
+
+Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
 381216e53f27,381216e53f27,2026-12-03 19:51 UTC,"Policy, Legal & Compliance",Orca Security,Orca Security Blog,Data Security Posture Management; AI Security; Cloud Risk Management,Article,NSA and Industry Leaders Say Move to Post-Quantum Cryptography Now,https://orca.security/resources/blog/nsa-and-industry-leaders-say-move-to-post-quantum-cryptography-now/,"Both point to the same first step: inventory every place your organization depends on quantum-vulnerable cryptography, then assess risk and prioritize fixes now","Key takeaways
 
 On December 2, 2026, the NSA advised National Security Systems owners, operators, and vendors to move to post-quantum cryptography (PQC) immediately.
@@ -297,536 +678,3 @@ How can Orca help?
 Orca enables customers to quickly identify assets running vulnerable Cacti versions, understand their exposure in context (including internet accessibility, runtime reachability, and asset criticality), and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the news item view, helping security teams focus on the most critical remediation paths first.
 
 With agentless scanning, Orca can find Cacti hosts across your cloud estate without deploying agents, and its agentless vulnerability management helps teams see how individual risks combine into real threats, such as an internet-exposed Cacti server holding stored device credentials. To spot post-exploitation activity, Orca’s cloud detection and response capabilities can help teams investigate suspicious behavior on affected hosts."
-99530f95f46c,99530f95f46c,2026-12-01 18:18 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; AI Security; Server & Workload Protection,Article,Weathering the Zero-Day Storm with Orca’s Risk Radar,https://orca.security/resources/blog/weathering-the-zero-day-storm-with-orcas-risk-radar/,"The window between disclosure and exploitation keeps shrinking, and with PHP2Shell, attacks were spotted before patches were even available","Is the Vulnerability Apocalypse here?
-
-For most of the last decade, security teams measured the time between “drop everything” vulnerabilities in years. They tended to arrive in small clusters and then disappear. Heartbleed and Shellshock hit in 2014, and then the industry went more than seven years before Log4Shell arrived in December 2021, with Spring4Shell close behind. Each one kicked off a war room, a long weekend of patching, and a postmortem. Then things went quiet for a while, and teams got time to recover.
-
-The last few weeks however, have brought a run of breaking, high-impact zero-day vulnerabilities. In a span of just three days in November 2026, four separate critical vulnerabilities were disclosed in some of the most widely deployed software on the planet, and the Orca Research Pod published rapid response guidance to help teams check their exposure to each one.
-
-On November 17, Java4Shell (CVE-2026-114938) surfaced in the OpenJDK Base64 decoder, with details leaking before a patch was available.
-
-On November 18, F5 disclosed two critical NGINX HTTP/2 flaws (CVE-2026-123633 and CVE-2026-123007) that could allow unauthenticated remote code execution.
-
-The same day, the Ruby core team shipped fixes for ruby2ßhell (CVE-2026-132825), a critical heap overflow with known proof-of-concept exploits.
-
-On November 19, PHP patched seven critical flaws (including CVE-2026-115560 and CVE-2026-129289), among them session and PHP-FPM remote code execution.
-
-Less than a month earlier, on October 21, PHP2Shell (CVE-2026-109618 and CVE-2026-109619) and a Node.js Brotli decoder flaw (CVE-2026-111497) dropped on the same day, and CISA later confirmed the Node.js flaw was being actively exploited.
-
-These are not niche products. Java, NGINX, Ruby, PHP, and Node.js are the foundation layers that thousands of applications are built on, which means a single disclosure can touch every corner of a cloud estate at once. And as AI keeps evolving, new CVEs are being discovered, disclosed, and weaponized at a pace that would have been hard to imagine in the Log4Shell era. Details now leak before patches ship, and attackers move within days or even hours.
-
-Why are high-impact vulnerabilities coming faster?
-
-There is no single cause. Several forces are compounding at once, and while this list doesn’t capture all of them, a few stand out:
-
-AI is making vulnerability research faster and deeper. AI models can now read and reason across larger codebases, generate test inputs at scale, and connect subtle bugs in ways that used to take a skilled researcher weeks. As a result, long-hidden flaws in mature, heavily used software like language runtimes and web servers are surfacing at a much higher rate.
-
-Attackers have AI tools too. The capabilities that help researchers find bugs also help attackers turn a patch or a leaked advisory into a working exploit in a fraction of the time it used to take. The window between disclosure and exploitation keeps shrinking, and with PHP2Shell, attacks were spotted before patches were even available.
-
-The barrier to entry has dropped. Finding and exploiting a vulnerability used to require deep expertise in systems programming and exploit development. Today, AI tools can walk a far less experienced attacker through much of that work, which means many more people are now capable of launching serious attacks.
-
-The attack surface is expanding faster, on top of existing tech debt. Traditional attack surfaces are exploding in size and complexity, as pressure to ship quickly, now amplified by AI coding assistants, layers new applications on top of decades-old dependencies and accumulated technical debt. At the same time, AI has introduced entirely new attack surfaces, including models, agents, MCP servers, and the pipelines that connect them to sensitive data. A single flaw deep in a shared runtime or library can ripple through thousands of applications at once.
-
-What does it take to keep up?
-
-High-impact vulnerabilities are coming faster than ever, and we expect the pace to keep increasing. When the next one lands, every security leader asks the same three questions. Are we affected? Where? What do we fix first? Answering them takes three key things working together.
-
-Visibility across cloud, code, AI, and runtime
-
-Teams cannot assess exposure on assets they do not know about, so visibility needs to span cloud infrastructure, code, AI workloads, and running applications. Combining agentless scanning for fast, complete coverage with agent-based runtime sensors for real-time detection on critical workloads closes the blind spots each approach leaves on its own.
-
-Context that separates real risk from noise
-
-A vulnerable package alone says little about risk. Teams need to know whether the asset is internet-facing, whether the vulnerable code is reachable, whether it sits on a path to sensitive data, who has access to it, and which team introduced it. Connecting that context across code, cloud, AI, and runtime puts the most dangerous exposures first.
-
-Workflows and automation that keep pace
-
-When several critical vulnerabilities land in one week, manual handoffs become a bottleneck. Findings need to reach the right owner automatically through the tools and workflows teams already use, from ticketing to CI/CD, while AI takes on repetitive investigation and triage so analysts can focus on decisions.
-
-Introducing Orca Risk Radar
-
-Orca Risk Radar is a new home in the Orca Platform for every high-impact threat the Orca Research Pod tracks, paired with exactly how each one shows up in your environment. Instead of reading a headline and then digging through disconnected tools and dashboards to find out whether you are exposed, Risk Radar answers all three key questions, “Am I affected? Where? What should I fix first?” the moment a new threat lands.
-
-See your real exposure to every new risk. Each risk on Risk Radar includes its description, release date, affected package and version, CVE ID along with related sources, and the number of alerts, vulnerabilities, and assets it impacts in your environment. New and trending threats are clearly labeled, so the issues making headlines today are never buried under last month’s news.
-
-Focus on what matters to your team. Risk Radar views can be filtered and grouped to match how your team works. Filter risks by severity, cloud account, asset type, internet exposure, exploitability, and more, then group them to see where exposure is concentrated. Risk Radar also respects business units, so every team sees the threats that affect its own scope.
-
-Get notified instead of checking in. Teams can subscribe to and share email notifications and receive a short summary with a direct link to Risk Radar whenever Orca publishes a new threat. No more refreshing news feeds or waiting for a customer, an executive, or a board member to ask whether you are exposed.
-
-Go from awareness to action in one click. Every threat links directly into the relevant Orca vulnerability dashboards, alerts, and inventory, so teams can move straight from “we are affected” to prioritizing and fixing. Teams can also search CVEs within the platform to check exposure for any vulnerability, not just the ones in the news.
-
-More ways Orca helps you fight the Vulnerability Apocalypse
-
-Agentless SideScanning. Get full visibility into every workload, container image, and package across your multi-cloud estate within minutes, with no agents to deploy and no coverage gaps.
-
-Orca Sensor for runtime protection. Detect exploitation attempts in real time on critical workloads, even when there is no CVE, hash, or known IP to match. Here’s how the Orca Sensor caught a Node.js RCE intrusion by behavior alone.
-
-Context-based prioritization. Cut through the noise by ranking vulnerable assets based on internet exposure, package reachability, crown jewel status, and attack paths, not CVSS scores alone.
-
-Orca AI Agent Pod. Orca’s Core Agents are organized into three families, with Red Agents testing your environment from an attacker’s point of view, Blue Agents investigating and triaging, and Green Agents driving remediation. Teams can also build Custom Agents, starting from Orca templates or from scratch, to automate the vulnerability response workflows that are unique to them.
-
-When new vulnerabilities pile up, put the Blue family’s Threat Investigator and AppSec Triage agents to work investigating alerts and triaging findings, turning hours of manual research into minutes.
-
-Orca AI and Discovery. Ask Orca AI questions in plain language, such as “show me every internet-facing asset running a vulnerable NGINX version,” and get answers across your entire cloud estate in seconds. Orca’s Discovery capabilities also let teams build their own queries across assets, packages, and alerts.
-
-Workflow integrations and automations. Send findings automatically to Jira, ServiceNow, Slack, and your SIEM, so the right owner gets the right ticket without manual handoffs.
-
-Cloud Detection and Response (CDR). Correlate cloud events with vulnerable assets to spot suspicious activity that could signal active exploitation.
-
-The wave is not slowing down, so build a partner and a plan
-
-We do not expect this wave of high-impact vulnerabilities to end anytime soon. If anything, the pace of the last few months is a preview of the new normal. The teams that come through it best will not be the ones with the biggest headcount. They will be the ones with complete visibility, connected context, and workflows that move as fast as attackers do.
-
-You do not have to face it alone. If you are working through the latest disclosures or want to get ahead of the next one, reach out to the Orca team. We are happy to jump into a war room with you, look at your environment together, and build a plan that keeps you ready for whatever lands next. Schedule a personalized demo today.
-
-About Orca Security
-
-Orca is the leading independent Cloud, Code, AI, and Runtime security solution. The Orca Platform gives security teams complete visibility and prioritized risk across their entire environment, from code to cloud to runtime, without the gaps and complexity of point solutions. Built on Orca’s patented SideScanning™ technology and the Orca Sensor, the platform connects context across every layer to surface the risks that matter most, and Orca’s AI agents help teams investigate, triage, and remediate faster. Learn more at orca.security."
-73412bc46201,73412bc46201,2026-12-01 18:14 UTC,General Security News,Orca Security,Orca Security Blog,AI Security; Identity Security Posture Management; Vulnerability Management; Cloud Risk Management,Article,What Orca is Bringing to AWS re:Invent 2026,https://orca.security/resources/blog/what-orca-is-bringing-to-aws-reinvent-2026/,"Orca Risk Radar (Beta) When a new critical vulnerability makes headlines, the first question from leadership is “Are we affected","AWS re:Invent 2026 | Las Vegas | Nov 30 to Dec 3 | Booth #886
-
-AI has opened building to far more people, from developers moving faster with coding agents to teams outside engineering shipping their first apps on AI app builders like Lovable and Base44. According to Vercel, a popular platform for hosting websites and apps, AI agents now trigger more than half of all deployments on its platform.
-
-The same models that help people build are helping attackers find what to break. VulnCheck has counted more than 100,000 CVEs published in 2026, more than double last year’s total. In one three-day stretch in November, critical flaws landed in Java, NGINX, Ruby and PHP, and details for some leaked before a patch existed.
-
-Orca delivers security for the companies that build, and this week at re:Invent we’re showing what that means when AI lowers the barrier to build, and to attack. With Orca, new agents, apps, and emerging threats are brought into view alongside the rest of your environment: one platform, one shared data model, across AI, cloud, code and runtime.
-
-Both sides are betting on AI
-
-Security teams sit in the middle of businesses that want AI adopted fast and attackers that use the same AI to find and exploit what gets shipped. So defense has to put AI to work too. This week’s focus spans all three: helping the builders keep building, shielding what’s already exposed, and handing the repetitive remediation work to agents that know your environment.
-
-1. Let everyone build: See every AI agent, app, and platform
-
-Find and govern the AI your organization already uses, without slowing the people using it.
-
-Most of the AI your teams adopted this year never went through a security review. Evidence of it is already in the cloud, code, and identity data you scan. What’s been missing is a way to connect that evidence to the agent or service behind it.
-
-AI Agent Visibility, from code to cloud (GA)
-
-An agent’s risk comes from what the agent can reach because they often borrow a human’s identity or inherit their host’s role, so a single prompt injection can hand an attacker the same access.
-
-Picture two agents in one account. One is a read-only documentation helper. The other is a CI coding agent set to bypass permission checks, connected to an MCP server holding a CI/CD token, on a runner that can read a PII database. Most tools would list them side by side. Orca maps each agent to the models it calls, the MCP servers and tools it connects to, the identity it runs as, and the data that identity can reach, so the second agent stands out right away.
-
-Alerts focus on the agents that matter: ones set to skip approval, MCP tools that can delete data, revoke access or terminate clusters, and MCP config files holding live secrets. Orca also finds coding agents like Claude Code, Codex and Gemini CLI on CI runners and build servers, and a new Coding Agents dashboard traces code back to the agent and model that wrote it. With the open-source Orca AI Skills Hub, teams can give those agents security hooks that run Orca AppSec scans and fix issues before code is committed. Read more about AI Agent Visibility.
-
-With Orca, easily trace the risk coding agents create.
-
-Shadow AI Service Fingerprints (GA)
-
-Someone outside engineering can ship a working app over a weekend on Lovable, Base44 or Replit. Security usually hears about it later, if at all. Service Fingerprints finds those apps in data Orca already scans: DNS records that point to builder infrastructure, IAM roles a builder created, and code repositories where AI builders commit under their own bot identity, which stays in the history after people edit the code. There’s no new deployment and no new permissions.
-
-Fingerprints show up as inventory, not alerts, so they add context without adding noise. When the app runs on a platform Orca supports, one click connects the account and brings its full posture into view. Read more about Service Fingerprints.
-
-Orca helps discover and secure the AI you didn’t know you had.
-
-Expanded AI AppGen connectors (GA and Public Beta)
-
-Finding the AI platforms your teams rely on is half the job. The other half is knowing how they’re configured and what data flows into them.
-
-Claude (GA): Employees paste code, credentials and customer data into AI chats every day, where traditional DSPM and DLP can’t see it. Orca now scans Claude Enterprise chats and sessions across Claude Chat, Claude Cowork and Claude Code for secrets, PII, PCI and PHI, and ties each finding to the exact chat.
-
-ChatGPT (GA): See who has access, which service-account keys never rotate and which users sit outside your identity provider. Orca never reads conversation content.
-
-Vercel (GA): Inventory teams, projects, deployments, domains and access tokens, and flag internet exposure, exposed secrets, weak access controls and missing deployment protections.
-
-Base44 (Public Beta): 30+ detections, including published apps with no login and AI agents anyone can reach.
-
-Supabase (Public Beta): 41 built-in alerts, including databases open to the internet and storage access that bypasses row-level security.
-
-2. Shield what’s exposed: Know your exposure the day a threat lands
-
-Answer “Are we affected? Where? What do we fix first? Who fixes it?” before the board needs to ask.
-
-Orca Risk Radar (Beta)
-
-When a new critical vulnerability makes headlines, the first question from leadership is “Are we affected?” Answering it usually means digging through disconnected tools and dashboards. Orca’s new Risk Radar page highlights every high-impact threat the Orca Research Pod tracks, paired with exactly how it shows up in your environment. Each risk lists its description, release date, affected package and version, CVE ID and sources, along with the alerts, vulnerabilities and assets it touches in your environment. New and trending threats are labeled so this week’s headlines stay on top.
-
-Teams can filter by severity, cloud account, asset type, internet exposure and exploitability. Risk Radar respects business units so each team sees its own scope. Email subscriptions send a short summary whenever Orca publishes a new threat, and every risk links straight into the relevant vulnerability dashboards, alerts, and inventory. Read more about Risk Radar (Link TBD).
-
-Remediator Agent (Beta)
-
-Knowing which alert to fix is half the job. The slow half comes next: finding out who owns the asset, what might cause a breaking fix, and writing the change itself. That’s usually where a critical finding sits for weeks.
-
-The Remediator Agent, part of Orca’s Green pod of remediation agents, does that work for you. Run it on an alert, and it identifies the likely owner, flags what could block the fix, and hands back a fix-ready script or a pull request. Because it works from Orca’s unified data model, the fix accounts for how the asset connects to the rest of your environment, not just the one misconfiguration in front of it.
-
-AI agents in Orca Workflows (Beta)
-
-Fixing one alert at a time doesn’t hold up in a week like the one in November, when critical flaws hit Java, NGINX, Ruby and PHP within three days. Orca Workflows now let teams add Orca’s AI agents as workflow steps, so an agent runs automatically on every alert that matches a query.
-
-A new AI Condition step lets the workflow branch on what the agent found: open a ticket, notify the right team, or send the alert to a person when the agent can’t decide. Each decision and the agent’s reasoning show up in the run history. Teams don’t have to start from a blank canvas, either. After any bulk action on alerts, such as opening tickets or changing status, Orca offers to turn that action into a workflow with the alerts and the action already filled in.
-
-PQC Dashboard (Beta)
-
-Attackers can steal encrypted data today and decrypt it once quantum computing matures. That turns the RSA and ECC encryption most organizations rely on into a risk right now, and it’s why regulators are pushing teams to plan their migration early. Orca’s PQC readiness tools give teams a Cryptography Bill of Materials (CBOM), a quantum risk rating of Vulnerable, Weakened or Resistant for every key and certificate, a dedicated PQC Alerts view, and the Orca for Post Quantum Cryptography framework. At re:Invent we’re showcasing the PQC Dashboard that pulls it all into one view, so teams can track quantum-vulnerable cryptography and their migration progress over time.
-
-Compliance Copilot (Beta)
-
-A compliance score tells you where you stand, not where to start. Faced with a long list of failing controls, teams often fix the easiest ones first, not the ones that raise the score or cut risk the most.
-
-Compliance Copilot, another Green pod agent, reviews a framework and builds a ranked work plan. It tells teams which controls to fix first, explains why, and estimates how much each one will raise the compliance score. Teams run it from the compliance pages, and it suggests a fix for the failing assets behind each control.
-
-3. Close the seam between build and run: Enforce scan results at deploy time
-
-Make sure the image that runs is the image that passed.
-
-Image Trust (GA)
-
-Most teams scan container images in the pipeline, but Kubernetes has no idea whether an image passed, failed, or was never scanned at all. Image Trust is a new control in the Orca Admission Controller that closes that gap. Before an image runs, Image Trust matches it by digest to its Orca scan and checks the results against your policy for vulnerabilities, secrets, malware, licenses and scan freshness.
-
-Teams can start in Warn mode, see the impact, and switch to Block when ready. Because the proof is Orca’s own scan, there is nothing to sign and no keys to manage. When an image is stopped, the developer sees why and knows what to fix. Read more about Image Trust with Orca here.
-
-Come find us at re:Invent
-
-Stop by booth #886 at The Venetian Expo through Thursday, December 3 to see how the Orca Platform lets your teams build fast without inadvertently increasing your attack surface. Our team will be walking through AI agent discovery, Risk Radar and Image Trust at the demo stations all week, and we’ll share deeper dives on several of these releases over the coming weeks."
-da50476c468a,da50476c468a,2026-12-01 13:00 UTC,General Security News,Orca Security,Orca Security Blog,Container Security,Article,Checked at the Door: How Orca Image Trust Guards Your Clusters,https://orca.security/resources/blog/checked-at-the-door-how-orca-image-trust-guards-your-clusters/,"Image Trust only accepts recent results, so a months-old pass can’t let newly discovered risks through","Containers have become the standard way modern teams build and ship software. Code can move from a developer’s laptop to production in minutes, and Kubernetes keeps thousands of workloads running across every cloud. That speed is a real advantage, and no security team wants to be the reason it slows down.
-
-But moving fast leaves less time to ask a simple question before something goes live. Is this image safe to run? Security has moved into the pipeline, and runtime tools watch what happens after deployment. The moment in between, when an image is handed to the cluster, is often left unguarded.
-
-The gap between “scanned” and “safe”
-
-Most teams already scan their container images before release. The scan runs, the report comes back, and the deployment often goes ahead anyway. Kubernetes, the system that actually runs the software, has no idea whether an image passed its scan, failed it, or was never scanned at all.
-
-That’s where risk slips through, usually in one of three ways:
-
-Images that skip the usual process. A quick fix or a third-party package can reach the cluster without ever going through a scan.
-
-Names that get reused. An image’s name can point to different content after it’s been scanned, so what runs isn’t what was checked.
-
-Results that go stale. A clean scan from months ago says nothing about vulnerabilities discovered since.
-
-In each case, the security check existed. Nothing enforced it at the moment that matters most, right before the software starts running.
-
-The pressure keeps growing. Publicly disclosed vulnerabilities each get an ID, called a CVE, so teams know to look for them. In 2024, just over 40,000 were published. 2025 set a new record with roughly 48,000. By the end of September 2026, approximately 73,000 had already been published, equalling around 267 every day. With that many new risks surfacing, checking an image once in the pipeline isn’t enough. What matters is whether it’s still safe at the moment it’s about to run.
-
-Introducing Orca Image Trust
-
-Orca’s Image Trust capability is a new control in the Orca Admission Controller that closes this gap. It checks every container image against its Orca scan before it runs. Images that failed their scan, were never scanned, or have an out of date scan are either flagged with a warning or blocked based on the policy you define. The proof is Orca’s own scan, so there’s nothing to sign, no keys to manage, and no extra tools to add to your pipeline.
-
-How Image Trust works
-
-Think of Image Trust as a security checkpoint at the entrance to your Kubernetes clusters. Your pipeline already scans images. Image Trust makes sure the result of that scan is respected before anything is allowed to run.
-
-Your team builds and scans as usual. Images are scanned by Orca in your pipeline. Nothing changes for developers here.
-
-Image Trust checks at the door. When someone tries to run an image in a cluster, Orca looks up the scan for that exact image, then locks the deployment to that version. The image that runs is the one that was checked, even if its name is later reused.
-
-Only safe, recent scans get through. If the image passed a recent scan, it runs. If the scan failed or is out of date, it doesn’t pass. Images that were never scanned can be stopped too.
-
-You decide how strict to be. In Warn mode, the image still runs and the issue is logged for review. In Block mode, it’s stopped before it ever starts.
-
-Developers see the reason right away. When an image doesn’t pass, the developer sees why, so they know exactly what to fix.
-
-Why it matters
-
-Security that doesn’t slow teams down. Developers keep building and shipping the way they do today. Image Trust works in the background and only steps in when something isn’t safe.
-
-Every deploy is checked against a recent scan. A clean scan doesn’t last forever. Image Trust only accepts recent results, so a months-old pass can’t let newly discovered risks through.
-
-A gentle path to enforcement. Teams can start in Warn mode, see the impact, and switch to Block when they’re ready, with no surprise outages.
-
-One platform, code to cloud. Security and engineering teams work from the same Orca scan results, from the first build all the way to the running cluster.
-
-Learn more
-
-A scan only protects you if something acts on it. Image Trust makes sure something does. Orca’s new Image Trust capability is available now for customers. Schedule a personalized 1:1 demo to see how it fits into your pipeline."
-64843aede1f0,5c47031e7470,2026-11-30 20:24 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management,Article,CVE-2026-99362: Critical Linux NFS Flaw Enables Unauthenticated Remote Root Access,https://orca.security/resources/research/cve-2026-99362-critical-linux-nfs-flaw-enables-unauthenticated-remote-root-access/,"A critical vulnerability, CVE-2026-99362 (CVSS 9","A critical vulnerability, CVE-2026-99362 (CVSS 9.8), has been disclosed in the Linux kernel’s built-in NFS server (nfsd). It allows attackers to achieve full remote code execution and obtain a root shell over TCP port 2049. Because exploitation can lead to complete system compromise without any authentication, immediate patching is required.
-
-CVE-2026-99362 at a glance
-
-CVE: CVE-2026-99362
-
-Severity: Critical, CVSS 9.8
-
-Affected component: Linux kernel nfsd module with NFSv4.1 or NFSv4.2 enabled
-
-Attack vector: Network, over TCP port 2049. No authentication, file handle, or NFS mount required
-
-Impact: Remote code execution and root access
-
-Introduced: Linux kernel 3.16 (2014)
-
-Fixed kernel versions: 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.117, 6.18.61, 7.3.2, 7.4-rc1
-
-Exploitation status: No public exploit code and no confirmed in-the-wild exploitation at the time of writing; not listed in CISA KEV
-
-What is CVE-2026-99362?
-
-CVE-2026-99362 is a heap overflow in how nfsd handles replies to the NFSv4.1 SEQUENCE operation. The flaw sits in the allocation of cached reply slot buffers and leads to out-of-bounds memory writes.
-
-By negotiating the server’s cached reply size down to the minimum and sending a crafted COMPOUND tag, an attacker can trigger a write of approximately 61 bytes past the end of a zero-length heap object, corrupting kernel memory over the network. Because much of the overflowing data is attacker-controlled, this corruption can be weaponized for arbitrary code execution. No authentication, file handle, or NFS mount is required to exploit the issue.
-
-How the vulnerability was discovered
-
-The flaw was introduced in Linux kernel 3.16 in 2014 and remained undetected for 12 years. It was independently discovered by researchers at the French national cybersecurity agency (ANSSI) and by OpenSec Intelligence. OpenSec Intelligence demonstrated a full exploit chain: a 3.8 KB kernel heap leak to defeat KASLR, followed by a controlled free and reclamation with a forged NFS callback structure, yielding root on disconnect.
-
-Which Linux systems are affected by CVE-2026-99362?
-
-The vulnerability affects the Linux kernel nfsd module when NFSv4.1 or NFSv4.2 is enabled. These protocol versions are enabled by default on current distributions when the NFS server is running.
-
-The flaw is triggered regardless of the export list. A server that exports nothing but has nfsd threads running can still be attacked.
-
-NFSv3 and NFSv4.0 are not affected.
-
-Environments with the highest exposure
-
-Kubernetes and container networks where NFS is used for persistent volumes
-
-Build servers and CI environments using NFS-shared storage
-
-Enterprise file servers
-
-Any system with TCP port 2049 reachable from an untrusted network
-
-How to fix CVE-2026-99362
-
-Upgrade to a fixed kernel version
-
-Upgrade to one of the following fixed kernel versions:
-
-5.10.275
-
-5.15.226
-
-6.1.193
-
-6.6.163
-
-6.12.117
-
-6.18.61
-
-7.3.2
-
-7.4-rc1
-
-Mitigations if you can’t patch immediately
-
-Firewall TCP port 2049 so only trusted clients can reach it.
-
-Disable NFSv4.1 and NFSv4.2 by setting vers4.1=n and vers4.2=n in /etc/nfs.conf, then restart the NFS server.
-
-If NFS is not needed at all, stop and disable the nfs-server service to eliminate the attack surface entirely.
-
-Distribution patch status
-
-Distribution patch status varies. Some Debian lines have fixed packages available, while Ubuntu 24.04 LTS and 22.04 LTS fixes are in progress. Red Hat lists RHEL 6 through 10 as affected, with some RHEL 8 derivative fixes available. Check your distribution’s security tracker for the latest status.
-
-Is CVE-2026-99362 being exploited in the wild?
-
-At the time of writing, there is no public exploit code and no confirmed in-the-wild exploitation, and the vulnerability is not yet listed in the CISA Known Exploited Vulnerabilities catalog. Even so, its severity and ease of exploitation make it extremely high risk, especially in internet-facing deployments and cloud environments where NFS is commonly used for shared storage.
-
-What can attackers do with CVE-2026-99362?
-
-Successful exploitation could allow attackers to:
-
-Gain full root access on affected servers
-
-Pivot laterally across container and Kubernetes networks
-
-Exfiltrate or tamper with data on NFS-shared storage
-
-The result can be service disruption, data exposure, or full infrastructure compromise.
-
-How can Orca help?
-
-With Orca, you can quickly identify assets running vulnerable kernel versions and the NFS server service, understand your true cloud exposure in context (including internet accessibility, runtime reachability, and asset criticality), and prioritize the vulnerabilities that pose real risk rather than relying on CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first.
-
-Orca’s agentless scanning reaches these hosts without deploying anything on them, and container and Kubernetes security coverage extends to clusters that rely on NFS for persistent volumes. If exploitation begins, Orca’s cloud detection and response capabilities help teams spot suspicious activity on exposed NFS servers."
-1256cd1c5fb8,1256cd1c5fb8,2026-11-30 16:22 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Code Security,Article,composer2shell: The PHP Package Manager can get you Hacked (CVSS 8.8),https://orca.security/resources/research/composer2shell-the-php-package-manager-can-get-you-hacked-cvss-8-8/,"33 (LTS), released after we reported the issue through GitHub’s private vulnerability reporting","Executive Summary:
-
-composer2shell, a high-severity code execution vulnerability (CVSS 8.8) in Composer, the dependency manager behind virtually every modern PHP project. It is tracked as GHSA-374h-4mh9-7rpm, and a CVE is pending.
-
-Running Composer inside a project prepared by an attacker executes the attacker’s code as the user running Composer. Even a read-only command such as composer show, which just lists your packages, is enough.
-
-At risk: Developers who open untrusted PHP projects and, above all, CI/CD pipelines that run Composer on pull requests from forks.
-
-Impact: Stolen cloud credentials, deploy keys and registry tokens, tampered builds, and a path into the software supply chain.
-
-Affected versions: Composer 2.2.23 to 2.2.32 and 2.7.0 to 2.11.2.
-
-Fix: Composer 2.11.3 and 2.2.33 (LTS), released after we reported the issue through GitHub’s private vulnerability reporting.
-
-What to do: Run composer self-update and review CI workflows that build pull requests from forks.
-
-CI services like GitHub Actions, Azure Pipelines, AWS CodeBuild, CircleCI and Semaphore still ship a vulnerable Composer, so any build that runs Composer on untrusted code can be taken over, along with whatever secrets that build has.
-
-What Is Composer, and Why Does This Matter?
-
-Composer resolves, downloads and autoloads the libraries a PHP project depends on. It runs on developer laptops, in Docker builds, and in almost every PHP CI pipeline, usually installed through the shivammathur/setup-php GitHub Action.
-
-Because Composer reads its configuration from the project it runs in, the project directory itself is an input. Whoever controls that directory controls what Composer does when it loads it.
-
-The Vulnerability
-
-Attackers can run their own code on your machine just by getting you to list the packages in a malicious PHP project. Composer has a safety check that’s meant to stop this, but it checks the project’s files too early, before it makes a final change to them. An attacker can hide a command in the project’s settings that only becomes dangerous after that change, so it slips past the check and runs.
-
-Hands-On: Technical Details
-
-Composer keeps a list of a project’s installed packages in vendor/composer/installed.php, a PHP file it loads every time it opens the project. Because that file comes from the project, Composer treats it as untrusted: it first checks that the file holds only plain data, then fills in the vendor folder’s location and evaluates it. The bug is in that second step. Here’s an attack, step by step.
-
-Step-By-Step Breakdown
-
-Step 1: The attacker sets vendor-dir in composer.json.
-
-{“config”:{“vendor-dir”:”v${`touch /proj/PWNED`}”}}
-
-That value is the name of a real folder in the project. $, braces and backticks are all allowed in Linux folder names, so on disk this is just an oddly named directory.
-
-Step 2: The attacker places an innocent-looking installed.php inside it.
-
-Path: v${`touch /proj/PWNED`}/composer/installed.php
-
-<?php return array(‘a’ => “=> __DIR__ . ‘”,);
-
-Step 3: Composer’s safety check passes.
-
-Before loading the file, Composer checks it against an allow-list. The file may only contain arrays of numbers, booleans and strings, and double-quoted strings may not contain $. Our string has no $, so the file passes:
-
-allow-list check on installed.php: PASSES (looks like pure data)
-
-Step 4: Composer rewrites the file after the check.
-
-Real installed.php files point at their own location with __DIR__, so Composer replaces every => __DIR__ . ‘ with the actual folder path. It uses a plain text search that doesn’t know whether it’s inside a string, so it also finds the copy hidden in our string. The path it pastes in comes from vendor-dir, quoted with var_export:
-
-‘/proj/v${`touch /proj/PWNED`}/composer’
-
-Step 5: The bug. Composer evaluates the rewritten code without checking it again.
-
-The code passed to eval() is:
-
-<?php return array(‘a’ => “=> ‘/proj/v${`touch /proj/PWNED`}/composer’ . ‘”,);
-
-PHP reads the evaluated code piece by piece:
-
-“=> ‘/proj/v: the start of a double-quoted string. The single quotes around the path are just ordinary characters here and protect nothing.
-
-${`touch /proj/PWNED`}: inside double quotes, ${…} tells PHP to evaluate what’s in the braces, and the backticks run a shell command.
-
-/composer’ . ‘”: the rest of the string, closed by the original “.
-
-,);: closes the array normally.
-
-Step 6: The command runs.
-
-When PHP builds the string, it evaluates ${`touch /proj/PWNED`} and runs touch /proj/PWNED as the user running Composer. On PHP 8.5 this prints deprecation warnings for the ${} and backtick syntax, but the command still runs. Swap touch for any command and the attacker has full code execution.
-
-Why any command triggers it
-
-Composer loads installed.php on startup, so composer show, composer list, composer validate and composer install all set it off. We confirmed this on Composer 2.11.2 and 2.2.32. Running Composer with –no-plugins or –no-scripts skips loading the file, so nothing runs.
-
-The fix
-
-Composer 2.11.3 and 2.2.33 inserts the path without treating it as a replacement pattern, and runs the same safety check again on the edited code right before evaluating it. An attacker path that lands inside a double-quoted string brings in a $, so the file is now rejected.
-
-What Triggers It
-
-We confirmed the issue on Composer 2.11.2 and 2.2.32, the latest releases of both supported lines at the time. On 2.11.2, all of these commands executed the payload with default options: list, show, validate, diagnose, licenses, outdated, config –list, dump-autoload and install.
-
-Running with –no-plugins or –no-scripts stops Composer from loading the file, so nothing runs.
-
-Preconditions
-
-The victim runs Composer 2.2.23 to 2.2.32, or 2.7.0 to 2.11.2.
-
-The attacker controls the composer.json and vendor directory contents of the project the victim runs Composer in.
-
-Composer runs with default options, meaning neither –no-plugins nor –no-scripts.
-
-The flaw is not exploitable remotely or by installing a package from Packagist.
-
-The Attack Vector
-
-The attack has a single requirement: get the victim to run Composer in a directory the attacker controls. The victim doesn’t need to install anything or run the project’s code. Opening the project with any Composer command is enough.
-
-Prepare the project. The attacker adds a crafted vendor-dir setting to composer.json and ships matching files in the vendor directory.
-
-Deliver it. The project reaches the victim as a repository to clone, a bug reproduction, a take-home interview task, a shared directory, or a pull request.
-
-Wait for Composer. The victim runs composer install, or simply composer show to see which packages are installed.
-
-Code runs. The attacker’s code executes with the victim’s permissions.
-
-On a developer workstation, that means access to source code, SSH keys and cloud credentials. On a shared or multi-tenant host, one user can run code as another. The most lucrative target, though, is CI.
-
-Why CI/CD Is the Most Lucrative Target
-
-Compromising a developer workstation gives an attacker one machine, and each victim has to be lured in individually. A CI pipeline runs automatically, holds the project’s most valuable secrets, and can publish code that thousands of downstream users trust.
-
-Many open source projects want to test contributions from forks with the same credentials as their own builds, so they use privileged triggers such as pull_request_target, workflow_run, or comment commands like /benchmark. These run with the repository’s secrets and a token that can often write to the repository. When such a workflow checks out the contributor’s code and runs Composer on it, the pipeline runs the attack by itself.
-
-The threat isn’t only from outside. An insider, or an attacker who has compromised a single developer’s laptop, can push a branch that runs an ordinary internal pipeline. Composer then runs their code with the pipeline’s secrets, such as production deploy keys and cloud credentials, that the developer was never meant to hold. That gives the attacker a path to move from one endpoint into the cloud and production environments.
-
-Our scan of public GitHub workflows from PHP projects found this pattern in popular frameworks, e-commerce platforms, payment SDKs and developer tools.
-
-How an Attack Unfolds
-
-Fork and plant. The attacker forks the project and commits the crafted composer.json and vendor files.
-
-Open a pull request. Where builds are gated, the attacker waits for a maintainer to approve the pull request and pushes the payload afterwards. We saw gates that check a label only once and run again when the contributor moves the pull request from draft back to ready for review, and comment-triggered jobs that any GitHub user can start.
-
-The pipeline runs Composer. The privileged workflow checks out the pull request and runs Composer. Because the flaw triggers as soon as Composer loads the project, even a step that only validates composer.json or prepares static analysis runs the attacker’s code.
-
-The payload takes everything the job can reach.
-
-What an Attacker Gets
-
-Repository secrets: Cloud and test environment credentials, payment API keys, logins for commercial package registries, and product license keys.
-
-A write-capable token: The workflow’s GITHUB_TOKEN, which actions/checkout stores in the local git configuration by default. Depending on its permissions, it can push code, edit releases or comment as the project.
-
-The supply chain: Poisoned build caches and artifacts that later trusted builds and releases pick up, turning a single pull request into a compromise of every downstream user of the package.
-
-None of this requires publishing a malicious package. The attacker only uses the project’s normal contribution workflow.
-
-Your CI runner is probably still vulnerable
-
-Composer 2.11.3 fixed the bug on November 24, but most CI runners still have an older Composer preinstalled. We ran composer –version on every GitHub-hosted runner image:
-
-Ubuntu and Windows runners (x64 and arm64): 2.11.2, vulnerable
-
-Intel macOS runners: 2.10.2, vulnerable
-
-Apple-silicon macOS runners and ubuntu-slim: Composer not installed
-
-Azure Pipelines uses the same images. AWS CodeBuild, CircleCI and Semaphore also ship Composer in their build images. GitLab doesn’t include Composer by default, so GitLab pipelines install it themselves, and whether they’re vulnerable depends on the version they pull in, such as an old or pinned composer image.
-
-Runner images get Composer by downloading the official composer.phar when the image is built, so each image keeps whatever version was current that day. Updates arrive only with the next image rebuild, which happens about weekly on GitHub, though its Intel macOS images haven’t been rebuilt since August. The Ubuntu package is no better: apt install composer installs 2.9.5, which is also vulnerable.
-
-So any pipeline that runs Composer on untrusted code with secrets in reach is exploitable using the runner’s own Composer.
-
-Fix: run composer self-update before Composer touches untrusted code, or pin composer:2.11.3 with setup-php.
-
-Remediation
-
-Upgrade Composer: Move to 2.11.3, or 2.2.33 on the LTS line. Run composer self-update and check pinned versions in Dockerfiles and CI, for example tools: composer:2.x.y in setup-php.
-
-Treat untrusted projects as untrusted code: Use –no-plugins or –no-scripts when running Composer on a project you don’t control.
-
-Lock down privileged workflows: Don’t check out and build fork code under pull_request_target or workflow_run unless a maintainer approves each run, and require approval again after every new commit.
-
-Limit what CI can reach: Scope secrets to the jobs that need them, set workflow permissions to read-only by default, and use persist-credentials: false on checkout.
-
-Disclosure Timeline
-
-November 19, 2026: Reported to Composer through GitHub private vulnerability reporting
-
-November 19, 2026: Report accepted by the maintainers, within 25 minutes
-
-November 24, 2026: Fix released in Composer 2.11.3 and 2.2.33; advisory GHSA-374h-4mh9-7rpm published
-
-Pending: CVE assignment
-
-How Can Orca Help?
-
-The Orca Cloud Security Platform provides comprehensive Application Security (AppSec) capabilities. With Orca, organizations can:
-
-Find vulnerable Composer versions: Orca detects outdated packages and tools across cloud workloads, container images and build environments.
-
-Audit repositories and workflows for misconfigurations: Orca scans SCM platforms like GitHub for pipelines that run untrusted pull request code with privileged triggers or broad permissions.
-
-Detect and prevent secret exposure: Orca’s Secret Detection finds credentials in repositories and pipelines before attackers do.
-
-Connect cloud to development: Orca’s Cloud-to-Dev capabilities trace cloud risks back to their origins in source code.
-
-Learn More
-
-Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo."

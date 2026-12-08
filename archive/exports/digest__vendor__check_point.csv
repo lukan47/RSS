@@ -1,4 +1,41 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+1933e688d9f7,1933e688d9f7,2026-12-07 21:52 UTC,General Security News,Check Point,Check Point Blog,AI Security; Network Security,Article,Agent Kill Switch: One Click Stops an AI Agent Session,https://blog.checkpoint.com/ai-security/agent-kill-switch/,"It also shows the protections applied along the way, such as redacting sensitive data or preventing a prompt attack","Key takeaways
+
+From the Check Point Infinity Portal, security teams can stop an individual AI agent session on a user’s device, then restore it after reviewing what happened.
+
+→Watch sessions live. See which agent is running, who’s using it, on which device, and what it did most recently
+
+→Stop a single session. The agent’s next action is blocked on the device immediately, and the user sees that an administrator stopped the session
+
+→Restore it when you’re ready. Once you’ve reviewed the activity, let the agent continue under your existing policy
+
+See how Check Point secures the AI agents your employees run →
+
+AI agents don’t just answer questions anymore. They read files, run commands, and call tools on your employees’ devices, one step after another. When a session starts doing something unexpected, you want the ability to stop the next action, not just see what happened after the task is done.
+
+That’s why Check Point AI Security now includes the agent kill switch. Administrators can stop an individual AI agent session in real time, without changing policy or interrupting other sessions.
+
+See What Each Session Is Doing
+
+You can view the AI agent sessions across your organization, both those running now and those that have completed. For each one, you see the agent, the user, and the device. The agent actions within the session are updated live, whether it’s a prompt, a tool call or an MCP server connection. Open a session to see its timeline step by step. It also shows the protections applied along the way, such as redacting sensitive data or preventing a prompt attack.
+
+Stop a Session With One Click
+
+Select Kill session. A confirmation shows the agent, the user and the session, so you always stop the right one.
+
+The block takes effect immediately. The agent’s next action is blocked, including actions it has already queued, and so is every later attempt in that session. The user sees that an administrator stopped the session, and a retry gets the same answer.
+
+Restore It When You’re Ready
+
+Once you’ve checked what happened, select Restore session, and the agent can continue. From then on, your policy evaluates its actions again, exactly as before the kill.
+
+Go deeper
+
+→Talk to an AI security expert about securing the agents your employees run
+
+→The Kill Switch Is the Last Resort. Agentic Steering Is the First Move.
+
+→Workforce AI Security Policy Management Is Now Conversational"
 b9488a1b6243,b9488a1b6243,2026-12-07 15:08 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Vulnerability Management; Endpoint Security; Identity Security Posture Management,Article,7th December– Threat Intelligence Report,https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/,"WP Rocket has addressed CVE-2026-125812, a critical, actively exploited remote code execution vulnerability in its WordPress caching plugin","For the latest discoveries in cyber research for the week of 7th December, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES
@@ -1496,111 +1533,6 @@ Check Point Exposure Management brings external threat intelligence together wit
 For the complete analysis, forum comparisons, and activity charts, read The Status of Darknet Forums: Fragmentation, Not Decline.
 
 Schedule a demo to see how Check Point Exposure Management turns threat intelligence into prioritized action."
-f1dff513a085,f1dff513a085,2026-11-24 13:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,Threat Intelligence,Article,Volant Manticore: New Iranian Threat Group Expands Cyber Espionage Across Europe and the Middle East,https://blog.checkpoint.com/security/volant-manticore-new-iranian-threat-group-expands-cyber-espionage-across-europe-and-the-middle-east/,"Volant Manticore is the first Iranian group observed by Check Point Research to make Cyprus a primary espionage target, focusing on telecommunications, aviation and critical...","Check Point Research has uncovered Volant Manticore, a previously undocumented Iran-nexus threat group that made Cyprus a primary espionage target before recently expanding its operations also to Saudi Arabia. This group’s focus provides another indication that Iranian cyber activity is becoming more geographically distributed, with targeting increasingly shaped by changing geopolitical priorities across the Middle East and Europe.
-
-That change in focus is one of the most important parts of the discovery. It shows how quickly Volant Manticore’s targeting can respond to geopolitical developments and adds to evidence that Iranian cyber interests are extending beyond their traditional focus.
-
-Key Findings
-
-Check Point Research identified Volant Manticore, a previously undocumented Iran-nexus threat group historically linked to Iran’s Ministry of Intelligence and Security (MOIS).
-
-Volant Manticore is the first Iranian group observed by Check Point Research to make Cyprus a primary espionage target, focusing on telecommunications, aviation and critical infrastructure.
-
-In September 2026, the group shifted its focus to Saudi Arabia, with increased phishing activity targeting the healthcare sector.
-
-Volant Manticore’s targeting appears responsive to geopolitical developments. Its recent shift toward Saudi Arabia, including the healthcare sector, may reflect escalating tensions between Saudi Arabia and the Iranian-backed Houthis.
-
-Volant Manticore uses the KuboShell backdoor and Homa Framework, alongside remote management tools and credential-harvesting campaigns.
-
-Check Point Research assesses that Volant Manticore is likely a separate group of former MuddyWater operators, combining legacy MuddyWater tradecraft with its own developing tools and infrastructure.
-
-Who Is Volant Manticore?
-
-Volant Manticore is an Iran-nexus cyber espionage group whose activity Check Point Research traced back to at least September 2025. Its operations were initially concentrated on Cyprus before expanding to Saudi Arabia in September 2026.
-
-Check Point Research assesses with high confidence that Volant Manticore is an Iran nexus and with medium confidence that it is at least historically linked to Iran’s Ministry of Intelligence and Security. The group also has significant technical and operational overlaps with MuddyWater, an Iranian espionage group linked to MOIS and active since at least 2017.
-
-The relationship between the two groups is an important part of the discovery. Volant Manticore uses older MuddyWater tradecraft, but its custom implants, infrastructure and targeting distinguish it from the latest MuddyWater operations. Check Point Research assesses with medium confidence that the group consists of former MuddyWater operators who now operate as an independent threat cluster.
-
-Figure 1 – Volant Manticore activity timeline.
-
-Cyprus at the Center of Volant Manticore’s Espionage Activity
-
-One of the most significant findings is Volant Manticore’s sustained focus on Cyprus. Based on Check Point Research observations, it is the first Iranian threat group identified with Cyprus as a primary espionage target.
-
-The group’s activity focused on organizations in strategically important sectors, including telecommunications, aviation and critical infrastructure. Cyprus has deepening defense and energy ties with Israel and Greece and plays a role in Western military operations in the region, increasing its potential intelligence value to Iranian operators.
-
-The investigation began after researchers identified a fake CV belonging to “Athena Marinou,” an AI-generated travel and tourism professional supposedly based in Cyprus. A link presented as a download for the full CV instead directed the recipient to an archive containing KuboShell, a newly identified backdoor. Check Point Research assesses that the phishing attempt targeted a Cyprus-based airline whose business centers on flights between Cyprus and Israel.
-
-Figure 2 – The fake CV used as a lure.
-
-Researchers also connected the group’s infrastructure with an earlier January 2026 campaign. That operation used a malicious military-themed Word document and was likely aimed at a Cypriot government entity, potentially connected to the defense sector.
-
-Taken together, the campaigns show a persistent focus on organizations that could provide intelligence related to Cyprus’s government, infrastructure and regional relationships.
-
-From Cyprus to Saudi Arabia
-
-That targeting pattern changed in September 2026. Volant Manticore began increasing its phishing activity against Saudi Arabian organizations, with an apparent focus on healthcare. The change coincided with escalating hostilities between Saudi Arabia and the Iranian-backed Houthis and is consistent with MOIS’s history of targeting healthcare organizations during military conflicts.
-
-The way the group made this transition was particularly revealing. Its earlier campaigns against Cyprus relied on more tailored targeting, while the Saudi activity expanded to include generic lure names such as “WhatsApp Images” and “Excel Online.”
-
-Researchers also found signs that the change may have happened quickly. A KuboShell sample targeting Saudi Arabia contained leftover debug strings, while infrastructure originally built around Cyprus was repurposed to support Saudi operations. The group later rerouted existing infrastructure to a newly provisioned server hosted in Saudi Arabia.
-
-In one case, Volant Manticore appears to have sent the same target two similar phishing lures in quick succession: one delivered KuboShell, while another delivered N-able RMM. These findings suggest that the operators may have been tasked with gaining access to Saudi organizations on short notice, prioritizing access before dedicated tooling and infrastructure were fully in place.
-
-How Volant Manticore Gains Access to Organizations
-
-Volant Manticore relies heavily on phishing and social engineering, adapting its lures to the organizations and industries it targets. The Cyprus airline campaign used a fake CV, while the activity targeting Saudi Arabia included healthcare-themed files such as “AI Healthcare Seminar.” Other campaigns used malicious documents or credential-harvesting infrastructure designed to imitate corporate email and authentication services.
-
-Once access is established, the group has several options. KuboShell acts as an initial backdoor and uses the InterPlanetary File System (IPFS), together with the Pinata service, for its command-and-control communication. Researchers observed KuboShell being used for initial reconnaissance before additional capabilities were deployed.
-
-The group then uses the Homa Framework, a multi-stage post-compromise framework whose final-stage client closely resembles MuddyWater’s older MuddyC2Go framework.
-
-Volant Manticore also uses legitimate remote monitoring and management software, including NetLock RMM, N-able RMM and MeshCentral. This mixture of custom malware and legitimate administrative tools provides several potential routes for maintaining access to compromised organizations.
-
-Figure 3 – KuboShell infection chain and the Homa Framework stages.
-
-The MuddyWater Connection
-
-The overlaps between Volant Manticore and MuddyWater extend beyond individual malware samples. The Homa Framework closely resembles MuddyWater’s older MuddyC2Go framework, including similarities in its communication structure and command-and-control protocol. Researchers also observed shared operational techniques, including pairing malicious documents with legitimate remote management tools.
-
-However, several findings suggest Volant Manticore has moved beyond being simply another MuddyWater operation.
-
-Its operators don’t rely on an older MuddyWater framework, but rather on the group’s newer tooling. They have developed their own custom implants, created separate infrastructure and adopted additional techniques such as credential-harvesting campaigns. Their sustained focus on Cyprus also differs from MuddyWater’s broader targeting patterns.
-
-Check Point Research therefore favors the assessment that Volant Manticore represents a spin-off composed of former MuddyWater operators. The group’s evolution suggests that its operators carried established techniques with them while gradually building their own operational identity.
-
-What Volant Manticore Reveals About Iran’s Changing Cyber Focus
-
-Volant Manticore matters beyond the discovery of another Iranian threat actor. Its activity provides another indication of a broader shift in Iranian cyber operations. While Israel remains a significant target, Iranian cyber efforts are becoming more geographically distributed, extending into countries across the Middle East and Europe in support of wider geopolitical interests.
-
-Volant Manticore illustrates this particularly clearly. Cyprus remained a persistent espionage target, reflecting its strategic relationships and regional position. When tensions involving Saudi Arabia and the Iranian-backed Houthis escalated, however, the group’s activity shifted rapidly toward Saudi organizations.
-
-The signs of rushed development, reused infrastructure and broader phishing suggest that operational priorities may have changed faster than the group could prepare for them.
-
-For organizations, this matters because cyber risk can change alongside geopolitical events. A company does not need to be directly involved in a conflict to become an intelligence target. Its location, industry, infrastructure, partners or strategic relationships can be enough to make it relevant to a state-linked threat actor.
-
-What Should Organizations Look Out For?
-
-The methods observed in Volant Manticore’s campaigns give security teams several concrete areas to monitor.
-
-Unexpected CVs, archives and external documents: The group has used a fake CV, healthcare-themed archives and malicious Word documents as initial lures. Recruiting teams and employees who regularly handle unsolicited external files deserve particular attention.
-
-Unapproved remote management software: Volant Manticore has deployed NetLock RMM, N-able RMM and MeshCentral. Organizations should maintain an inventory of approved remote administration tools and investigate unexpected installations or connections.
-
-Credential-harvesting activity: Researchers identified infrastructure designed to imitate corporate email and authentication services. Strong multi-factor authentication and monitoring for unusual authentication activity can help limit the impact of compromised credentials.
-
-Suspicious PowerShell and network reconnaissance: KuboShell was used to perform reconnaissance before further payloads were deployed. Unexpected PowerShell activity, network discovery and queries relating to administrative access may indicate that an initial compromise has progressed.
-
-Changes in regional threat activity: Organizations in aviation, telecommunications, healthcare, government and critical infrastructure should incorporate geopolitical developments into threat monitoring, particularly when their operations or partners are connected to areas of increasing regional tension.
-
-Looking Ahead
-
-Volant Manticore shows how Iran’s cyber ecosystem continues to reshape itself. What appears to be a group of former MuddyWater operators is developing its own malware and infrastructure while retaining parts of the tradecraft its operators used previously.
-
-Its targeting may ultimately be the more important signal. The move from a sustained focus on Cyprus to intensified activity against Saudi Arabia demonstrates how quickly espionage priorities can change in response to regional developments.Future geopolitical developments could drive further shifts in the group’s targeting priorities.
-
-For the full technical analysis, read the research from Check Point Research here."
 0e03b70d4af1,0e03b70d4af1,2026-11-24 00:00 UTC,Vulnerabilities & Patching,Check Point,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1064: (0Day) DeepSpeed build_engine_from_ds_checkpoint Deserialization of Untrusted Data Remote Code Execution Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1064/,Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DeepSpeed,"Vulnerability Details
 
 This vulnerability allows remote attackers to execute arbitrary code on affected installations of DeepSpeed. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.

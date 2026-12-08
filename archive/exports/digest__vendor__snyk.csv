@@ -1,4 +1,67 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+19ded8b07c35,19ded8b07c35,2026-12-07 04:00 UTC,"Attacks, Breaches & Threat Intel",Snyk,Snyk Blog,Endpoint Security; Identity Security Posture Management,Article,Secret Validation Can Leak the Secret It's Checking,https://snyk.io/blog/secret-validation-credential-leak/,"A first scan across a few hundred repositories usually returns more findings than a team can triage in a week, and knowing which keys still work is the fastest way to sort them","During our research, we committed a working API key from a third-party email provider to a private repository monitored by a widely used commercial secret scanner. The scanner identified the key as a Snyk credential and sent it to Snyk's API to check whether it was live. Because that endpoint is ours, we saw the request arrive. That test sits at the center of the question we hear most in Snyk Secrets evaluations: does Snyk validate the secrets it detects?
+
+It's a reasonable thing to want. A first scan across a few hundred repositories usually returns more findings than a team can triage in a week, and knowing which keys still work is the fastest way to sort them. Snyk Secrets doesn't validate detected secrets today, and that's a deliberate decision. We’ll explain how active validation works, what we found when we tested it, and how Snyk is approaching the live-key signal without sending your credentials outside your environment.
+
+How validation works
+
+Secret scanners look for hardcoded credentials in code and repositories: API keys, tokens, passwords, connection strings. Some tools add a second step, usually called active validation or verification. The scanner works out which provider issued the secret it found, then calls that provider’s API with it, and if the call succeeds, the key is live and the finding jumps to the top of the queue. That signal is useful for a security team, because a confirmed live key is an incident and an unconfirmed one can wait. The risk lies in what the scanner has to do to get it
+
+Where validation goes wrong
+
+To check whether a key works, the scanner has to use it, which means sending a real credential from your environment to an endpoint outside it. This is only safe if the scanner correctly identifies the provider that issued the key, and often it can’t be sure.
+
+Many providers issue keys in similar formats, so the patterns scanners use to recognize them overlap. When two patterns match the same string, the scanner has to pick one and the wrong pick sends your key to the wrong company’s validation endpoint. Security engineers call this a confused deputy problem: a tool you trust, acting on your behalf, hands your credential to a party you never authorized.
+
+Coverage is limited too. A scanner can only validate key types it maintains a provider check for, which is a subset of the secret types in a typical codebase. In practice you get a live-or-dead signal on some of your secrets and take on leakage risk for any key that matches an overlapping pattern. If you already use a scanner that validates, ask your vendor how it handles overlapping key formats.
+
+What our research found
+
+We tested two widely used secret scanners and confirmed that overlapping key formats sent live credentials to the wrong provider during real scans.
+
+How common overlapping key formats are
+
+We started by measuring how often key patterns collide. Comparing a published detector catalog against Snyk’s own collection of API key patterns, we found multiple validation-enabled detectors overlap across providers. Only part of each tool’s detector logic is visible from the outside, so the real number is likely higher.
+
+What we saw in production
+
+Snyk’s own API keys share a format with keys issued by a third-party email provider, which gave us a controlled way to run the test. We generated a real key from that provider, and committed it to a private internal repository monitored by a widely used commercial scanner. On its next run, the scanner classified the key as a Snyk credential and sent it to our API. To avoid collecting anyone else’s credentials, our endpoint logged only that a request had arrived carrying our test key’s prefix, and the key itself was never stored.
+
+A second scanner showed the same failure in a different form. During routine scans, it sent one provider's live credentials to an unrelated provider's servers, because a safeguard designed to catch overlapping matches compared the wrong values. In another case, that same safeguard stopped one of two conflicting providers from receiving the key, but which provider it stopped changed from run to run on the same file.
+
+Why overlap checks are an incomplete safeguard
+
+We also tested whether vendors could prevent collisions by checking for overlap before adding a new detector. For strict regular expressions, checking whether two patterns can match the same string is solvable, though it gets impractical for the complex patterns real API key detectors use.
+
+A check at creation time can also be sidestepped. In a controlled proof of concept that was never merged into any scanner, we wrote a detector that matched a credential in two parts, and each part passed the overlap check on its own. The receiving endpoint put the full key back together, while the scanner reported the finding as “unverified.”
+
+A failed validation result offers no protection, because by the time the endpoint rejects the request, it already has the credential.
+
+How we disclosed it
+
+We reported these findings to the affected vendors in April 2026 and followed a standard 90-day disclosure window. That window has closed without a response. We aren’t naming vendors because the risk comes from how active validation works, rather than from a bug in one product. It applies to any tool that validates this way.
+
+Where Snyk stands
+
+Shipping a feature with a significant probability of leaking a customer’s credential is the wrong trade-off, so Snyk Secrets will not ship validation in its current form. We hold that position even when a prospect has it on an evaluation checklist. That position depends on detection that stands on its own. Snyk Secrets combines proprietary ML classification, entropy analysis, and regex to find leaked credentials. It runs from the IDE through CI, so teams catch secrets before they land instead of cleaning them up after a scan.
+
+Snyk Secrets inside Agentic AppSec
+
+Snyk prioritizes secret findings from the context it already holds, so no credential has to leave your environment to rank a finding. That context includes where a secret lives, what it can reach, and how the application fits together.
+
+Snyk Secrets is one of the deterministic engines in Evo Agentic AppSec. Agentic AppSec places a team of security agents alongside engineering teams to run the AppSec program. The agents model the application, find the issues that matter, ship fixes, and verify that those fixes hold, while humans decide what merges. Secrets covers leaked credentials. Other agents, currently in preview, cover business-logic and authorization flaws, remediation across new code and the backlog, and malicious packages at install time.
+
+This ties back to validation in two ways. Agentic AppSec sets priority from the context the platform already holds: where a secret lives, what it can reach, and how the application fits together. None of that requires calling an outside API with your key. The design also depends on independent verification, with Snyk’s deterministic engines checking what the agents produce. A verification step that sends your live credential to an endpoint nobody can vouch for doesn’t meet that standard.
+
+What’s next
+
+Teams should still be able to tell which leaked keys are live. That signal can’t come from sending those keys somewhere they shouldn’t go, so we’re researching ways to produce it inside your environment. This work is early, and we’ll share more once there’s something concrete.Want to see how Snyk prioritizes leaked credentials without sending a live key anywhere? Get a demo, and we'll walk your team through how Snyk Secrets and the agents in Agentic AppSec find and act on leaked credentials across the agentic development lifecycle.
+
+SEE EVO IN ACTION
+
+Secure AI adoption at scale with Evo
+
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
 4cea4af16464,4cea4af16464,2026-12-02 04:00 UTC,Vulnerabilities & Patching,Snyk,Snyk Blog,Vulnerability Management,Article,Django4shell (CVE 2026 124827) Why GeoDjango Apps Patched In August Still Need An Update,https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/,Django's advisories cover only its supported release series,"On December 2, 2026, the Django project released versions 6.1.4, 6.0.11 and 5.2.20, which fix seven vulnerabilities. The most significant is CVE-2026-124827, which Mohammed Fathy of Robusta Technology Group reported and named Django4shell. It affects applications that use GeoDjango (django.contrib.gis) with a model that has a RasterField. A signed-in user who can submit data to a form exposing that field can make the server write a file to a path they choose, which can lead to remote code execution.
 
 Snyk rates the vulnerability High, with a CVSS 4.0 score of 8.7. Exploitation requires staff-level access, and as of publication we are not aware of reported exploitation.

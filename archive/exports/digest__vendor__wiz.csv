@@ -1,4 +1,107 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ee3f9a1ef6d8,ee3f9a1ef6d8,2026-12-07 19:27 UTC,"Attacks, Breaches & Threat Intel",Wiz,Wiz Blog,Data Security Posture Management; Identity Security Posture Management; Threat Intelligence; Cloud Risk Management,Article,The Threat Landscape Has Evolved. So Has Australia’s Cyber Resilience Playbook.,https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience,io/platform/wiz-code Wiz Defend - Supported runtime threat detection and cloud investigations,"ASD Essentials in brief
+
+The Australian Signals Directorate (ASD), Australia's national signals intelligence and cyber security agency, developed the Essential Eight as a baseline of eight practical measures to protect internet-connected enterprise IT networks. Widely adopted across Australian Government and industry, it introduced maturity levels to guide progressively stronger implementation of safeguards such as patching, multi-factor authentication, restricting administrative privileges and backups. Launched in October 2026, ASD Essentials represents a much-needed evolution of the Essential Eight - building on its strengths while recognising that cyber resilience now demands a broader approach.
+
+One of the biggest drivers behind this evolution is the dramatic transformation of the technology landscape - and the threats organisations now face. Critical operations now depend on SaaS and PaaS, exposed APIs, cloud workloads, non-human identities and AI-enabled systems connecting agents, models and sensitive data. OT adds physical safety and service-continuity consequences. A weakness in one component may create a path into many others. ASD Essentials responds with outcome-focused guidance for Enterprise IT, Cloud and OT, reflecting how security operates across these connected environments.
+
+This broader perspective aligns with Wiz’s approach to cloud security: connecting technical findings with exposure, effective permissions and sensitive data relationships, so teams can prioritise the risks with the greatest potential consequence rather than treat every finding in isolation.
+
+One framework; three operating realities
+
+At its core, ASD Essentials is built around three elements: principles (the security outcomes sought), actions (what organisations do to achieve them) and domains (where those actions apply). Its priority phases guide organisations on where to focus first, based on threat and risk - not a new maturity model or a rigid implementation mandate. The order can be adapted through documented, risk-informed decisions, with all applicable domains ultimately addressed.
+
+For Enterprise IT and Cloud, this means six technical domains: Boundary services, Identity services, Critical processes and services, Privileged environments, Business systems and User devices. Two additional domains - Governance and culture, and Visibility and response - apply across every phase. OT follows a different order to reflect operational safety and continuity, treating devices as privileged rather than maintaining a separate User devices domain.
+
+ASD’s phases help organisations decide where to focus their security efforts first. Enterprise IT and Cloud start with boundary and identity services, while OT starts with the critical processes and connections needed to keep operations safe and running. Wiz helps turn those priorities into informed decisions by showing how exposures, vulnerabilities and access permissions in supported cloud environments relate to sensitive data and critical services - so teams can see which risks matter most.
+
+Consider a citizen service spanning a cloud-hosted portal, a SaaS workflow and cloud connectivity supporting OT. Wiz can reveal exposure and access paths across supported cloud components, giving security, platform and operational teams shared context on where a compromise could have the greatest impact. ASD’s chapter-specific actions then guide the response, with SaaS/PaaS provider responsibilities and OT operational dependencies considered alongside those findings.
+
+Wiz’s continuous posture monitoring can also strengthen assurance: technical findings help track exposure, prioritise remediation and provide evidence for relevant ASD actions as environments change. ASD’s Not Assessed, Not Effective, Partially Effective and Fully Effective ratings remain grounded in the organisation’s complete control environment and assessor judgement.
+
+Why context changes the remediation decision
+
+ASD Essentials covers far more than vulnerabilities: identity, configuration, detection, governance and resilience are also central. Vulnerability management (PRO-06) simply illustrates why context matters. Two workloads can share the same critical vulnerability yet pose very different risks depending on exposure, privileges and access to sensitive data.
+
+Wiz correlates those relationships across supported cloud environments, exposing the attack paths that matter most. Instead of another flat list of critical findings, teams can prioritise targeted actions: patch a workload, narrow permissions, remove internet exposure or fix a shared root cause.
+
+Enterprise IT | Risk-informed protection across three phases
+
+ASD’s Enterprise IT priorities focus on securing entry points, identities and privileged access before weaknesses reach critical services. Wiz connects cloud exposure, configurations, effective permissions and sensitive resources, showing how separate gaps can combine into material risk.
+
+This gives security and service owners a clearer basis to prioritise remediation - whether patching, tightening access or removing unnecessary exposure - alongside operational constraints.
+
+Security also starts before deployment. Wiz Code identifies supported repository, dependency, secret and infrastructure-as-code risks and links relevant findings to deployed cloud workloads, helping development and security teams tackle root causes rather than recurring production issues.
+
+Reading the mappings: Each row identifies one ASD principle and specific examples of Wiz value, not every action under that principle. Direct = a supported Wiz technical capability; Supporting = contextual insight that strengthens another security control, operational process or assurance activity. Capabilities and integrations depend on deployment scope and configuration.
+
+Cloud | Prioritise the risks that matter across SaaS and PaaS
+
+ASD gives Cloud dedicated guidance because the split between customer and provider responsibility shapes where risk arises and who can act. In SaaS, risk often centres on tenant privileges, integrations and data access; in PaaS, it may sit in exposed APIs, deployment settings, dependencies and workload identities. Across both, isolated findings reveal less than the relationships between access, exposure and the business services at stake.
+
+Wiz’s cloud security approach is built around those relationships: what is exposed, which identities have reach and which sensitive resources may be affected. Across supported PaaS environments, code and posture findings can be correlated into attack paths so teams can prioritise consequential combinations rather than isolated alerts. SaaS-native evidence and supported integrations complement this cloud-side view, with coverage specific to the service and integration.
+
+Consider a PaaS API exposed to the internet with a privileged identity that can reach sensitive citizen records, alongside a SaaS integration with broad consent to business data. Both warrant scrutiny, but not necessarily the same response. Wiz helps prioritise the observable cloud-side attack paths and coordinate targeted remediation; SaaS owners and provider evidence inform service-specific decisions. The focus is business consequence, not a flat count of alerts or vulnerabilities.
+
+OT | Bring upstream context to operational resilience
+
+ASD puts safety and continuity first in OT because cyber disruption can affect physical processes, not just data. Critical operations, protective boundaries and controlled access therefore shape the priorities. Wiz adds visibility into cloud-hosted services and remote-access pathways connected to OT.
+
+For example, Wiz may reveal exposure or excessive permissions around a cloud maintenance portal linked to an OT gateway. This gives enterprise and OT teams shared context to review access, strengthen boundaries and coordinate safer remediation.
+
+Why OT sequencing is different
+
+OT sequencing also recognises that hurried or poorly timed changes can affect safety and availability. A compromised remote-access path, for example, can carry risk beyond IT into operational processes. Wiz contributes exposure, vulnerability and privilege context for supported cloud-side services, while OT engineers assess operational consequence and the safest treatment approach.
+
+Consider a cloud-hosted maintenance portal linked to enterprise identity and an OT demilitarised zone. Wiz may surface an exposed cloud service, risky permissions or an attack path approaching that boundary. OT teams can use this intelligence alongside plant inventories, network monitoring and operational procedures to review vendor access and separation.
+
+AI and governance | Technical insight informs accountability
+
+AI raises a connected-risk question: which models, agents, APIs, identities and data stores interact - and what could they reach if one were compromised? ASD’s AI considerations make these relationships relevant to existing principles for identity, secure development and governance. Wiz extends its context-led approach to supported cloud AI environments, helping teams identify assets, map access and focus on consequential exposure rather than treating each new AI component in isolation.
+
+That visibility gives leaders a firmer technical basis for decisions about approved use, model and supplier assurance, privacy, oversight and business impact. Wiz strengthens the evidence behind those discussions, while the organisation’s governance processes determine the appropriate response.
+
+The same distinction applies to detection and assurance: Wiz’s enabled cloud detection, investigation and reporting can enrich security operations and evidence gathering, alongside enterprise logging, response procedures and independent assessment.
+
+A stronger foundation for secure innovation
+
+An outcomes-focused framework encourages better questions: what can reach a critical service, how could it be compromised and which action would most reduce the consequence? ASD Essentials is timely for Australia’s public sector, essential services and enterprises facing interconnected systems, accelerating threats and finite resources. Wiz welcomes its emphasis on practical effectiveness and risk-informed prioritisation.
+
+By connecting findings across supported cloud, application and AI environments, Wiz helps teams direct effort towards meaningful improvements and make established protections more effective. That is a stronger foundation for resilient services and for adopting AI and other innovation responsibly.
+
+References and source validation
+
+How to interpret this article. These are principle-level illustrations, not a substitute for ASD’s chapter-specific action matrices or an assessment. Confirm each applicable action and domain, and validate the relevant Wiz feature, deployment coverage, licensing and integration behaviour before claiming an outcome.
+
+ASD PRIMARY SOURCES · FRAMEWORK, SCOPE AND ASSESSMENT
+
+What is the Essentials? - Authoritative explanation of principles, actions, domains and scope.https://www.cyber.gov.au/publication/what-is-the-essentials
+
+ASD Essentials for enterprise IT - Chapter-specific requirements, domains and priority phases.https://www.cyber.gov.au/publication/essentials-for-enterprise-it
+
+ASD Essentials for cloud - SaaS/PaaS scope, customer responsibility and action matrices.https://www.cyber.gov.au/publication/essentials-for-cloud
+
+ASD Essentials for operational technology - OT-specific principles, priority phases, safety and continuity.https://www.cyber.gov.au/publication/essentials-for-ot
+
+Implementation planning guide - Scope, gap analysis, risk-informed sequencing and sustainment.https://www.cyber.gov.au/publication/implementation-planning-guide
+
+Assessment process guide - Indicators of Good Practice, evidence and effectiveness assessment.https://www.cyber.gov.au/publication/assessment-process-guide
+
+Transitioning from the Essential Eight - Reuse and extension of Essential Eight controls and evidence.https://www.cyber.gov.au/publication/transitioning-from-the-essential-eight
+
+AI considerations within the Essentials - Scoping and assessing AI-enabled systems across chapters.https://www.cyber.gov.au/publication/ai-considerations-within-the-essentials
+
+WIZ PRODUCT SOURCES · CAPABILITY VALIDATION
+
+Wiz Cloud - Cloud inventory, posture and contextual attack-path prioritisation.https://www.wiz.io/platform/wiz-cloud
+
+Wiz Code - Supported repository, dependency, IaC and code-to-cloud capabilities.https://www.wiz.io/platform/wiz-code
+
+Wiz Defend - Supported runtime threat detection and cloud investigations.https://www.wiz.io/platform/wiz-defend
+
+Wiz AI Security / AI-SPM - Supported cloud AI assets, models, services and posture.https://www.wiz.io/solutions/ai-spm
+
+Wiz integrations - Catalog of partner integrations and connector use cases.https://www.wiz.io/integrations"
 be8430b2a3be,be8430b2a3be,2026-12-07 17:22 UTC,General Security News,Wiz,Wiz Blog,Identity Security Posture Management; Network Security; Cloud Risk Management; Server & Workload Protection,Article,Top AWS re:Invent Announcements for Security Teams in 2026,https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026,"During the conference, and in the two weeks prior, AWS announces many more new features and services than any other time of year","AWS’s largest event of the year, re:Invent, just took place. During the conference, and in the two weeks prior, AWS announces many more new features and services than any other time of year. In this post I've selected my favorite announcements of the past 3 weeks.
 
 Agent identities
