@@ -1,4 +1,198 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+c566308bebb1,c566308bebb1,2026-12-08 17:14 UTC,Product & Roadmap,SentinelOne,AWS Security Blog,Cloud Risk Management; Compliance Management,Article,2026 ISO and CSA STAR certificates now available with two additional services,https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/,The objective of the audit was to enable AWS to expand their ISO and CSA STAR certifications to include two additional services,"Amazon Web Services (AWS) successfully completed an onboarding audit with no findings for ISO 9001:2015, 27001:2022, 27017:2015, 27018:2019, 27701:2019, 20000-1:2018, and 22301:2019, and Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0.
+
+EY Certify Point auditors conducted the audit and reissued the certificates on August 24, 2026. The objective of the audit was to enable AWS to expand their ISO and CSA STAR certifications to include two additional services. The ISO standards cover areas including quality management, information security, cloud security, privacy protection, service management, and business continuity. The certifications demonstrate AWS’s commitment to maintaining robust security controls and protecting customer data across our services.
+
+During this onboarding audit, we added two additional AWS services to the scope since the last certification issued on May 31, 2026.
+
+Following are the two additional services:
+
+AWS DevOps Agent
+
+Kiro
+
+For a full list of AWS services that are certified under ISO and CSA Star, see the AWS ISO and CSA STAR Certified page. Customers can also access the certifications in the AWS Management Console through AWS Artifact.
+
+If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
+
+Shalini Mishra
+
+Shalini is a Compliance Program Manager at AWS. She has over 8 years of experience leading end-to-end compliance programs across ISO, SOC, and cloud security frameworks, with deep expertise in third-party risk management and enterprise governance, driving measurable improvements in security posture and audit readiness. Shalini holds a Master of Science degree in Information Systems, CRISC and ISO 27001 lead auditor certification.
+
+Chinmaee Parulekar
+
+Chinmaee is a Compliance Program Manager at AWS. She has 6 years of experience in information security. Chinmaee holds a Master of Science degree in Management Information Systems and professional certifications such as CISA, HITRUST CCSF."
+696bea7f8378,696bea7f8378,2026-12-08 13:38 UTC,Product & Roadmap,,Help Net Security,AI Security; Threat and Exposure Management,Article,Legion Security extends AI automation from alert triage to exposure management,https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/,"Knowledge and accuracy compound with every use case, so security teams can trust Legion’s Agentic Security Workforce to not only triage and investigate alerts but contain...","Legion Security has announced the Legion Agentic Security Workforce, a coordinated legion of AI agents that takes on security processes across the entire organization, from investigation to response and posture management.
+
+Legion’s agents connect to the tools, signals and security stack an enterprise already runs, with each agent drawing on a shared understanding of each organization’s lore, meaning the processes, systems and undocumented knowledge that make the organization work. Knowledge and accuracy compound with every use case, so security teams can trust Legion’s Agentic Security Workforce to not only triage and investigate alerts but contain threats wherever they appear.
+
+To properly defend against agentic attacks, defenders need to gather context from systems and processes across departments, but security work in large enterprises is spread across many teams, tools and processes. As AI-driven attacks are continuously getting wider, deeper, and smarter, that fragmentation and lack of coordinated context means real threats get closed as benign and normal business gets disrupted.
+
+With Legion’s Agentic Security Workforce, trusted agents can be deployed in minutes to deliver:
+
+Agents for every security process. Investigate and respond to alerts in the SOC, take on DLP alerts, pre-hire screening, access changes, shadow AI, impact assessments and actions for new CVEs, and more.
+
+Context that compounds. Every agent learns from the enterprise’s unique knowledge, with each agent sharpening the others, so Legion gets smarter and more accurate with every use case it takes on.
+
+Built on the stack you already have. Legion connects to all tools, signals and security systems including homegrown and legacy tools through APIs, MCPs, and browser recordings.
+
+Trust and efficiency. Expand automation at your own pace, with benchmarks of how each agent performs with a complete record of why. Lightweight, custom models make full coverage affordable at scale.
+
+“Agentic attacks that would have been front-page news a few months ago now happen almost every day, and no team built around human capacity can keep up,” said Ely Abramovitch, CEO of Legion Security.
+
+“We’ve been building Legion’s Agentic Security Workforce for exactly this moment. Our agents meet every signal across the entire security program, learn the lore of each enterprise directly from how its teams work, and earn the right to act, so defenders can finally move at the speed of the attacks they face.”
+
+The Agentic Security Workforce is a new architecture for enterprises that brings together:
+
+1. Enterprise ‘lore’. Every agent shares a common understanding of the enterprise, built from every unique tool, alert, case, decision, and recording of how individual security teams operate. 2. Dispatch agents that meet every signal. Signals from the SIEM, endpoint, network, identity, cloud and business systems land with lightweight agents so every signal is triaged effectively and affordably. 3. Specialist agents for every use case. Deploy agents across the SOC, DLP/insider risk, exposure management, threat intelligence, hunting and more on day 1, with agent builder capabilities based on runbooks, past cases or recordings. What agents do in one use case sharpens every other. 4. Evaluations that earn trust. Security leaders can see how accurately an agent would have handled any past incidents, scope permissions per agent and per action, and widen an agent’s authority only as its record supports it. 5. Case management for humans and agents. Every investigation becomes a case where agents collaborate, spin up sub-agents, and ask for human approval, with every step documented. Each case informs detection and posture improvements."
+c5c833a05e99,c5c833a05e99,2026-12-08 13:00 UTC,Product & Roadmap,Check Point,Check Point Blog,Threat and Exposure Management; Endpoint Security,Article,Check Point Exposure Management Adds Post-Quantum Readiness Scanning,https://blog.checkpoint.com/exposure-management/check-point-exposure-management-adds-post-quantum-readiness-scanning/,Connecting cryptographic assessment with the attack surface The new capability adds cryptographic readiness findings to the external assets already monitored through Check Point...,"Organizations accelerating their move to post-quantum cryptography need to identify which services require changes. For internet-facing applications, that means checking more than whether a connection is encrypted. Security teams need to understand the key exchange a service supports and whether its certificate chain faces an upcoming trust restriction.
+
+Check Point Exposure Management’s new Post-Quantum Readiness capability scans monitored domains and subdomains for these conditions. A dedicated dashboard lists the affected services, their technical details, and finding status, helping teams identify where upgrades require follow-up.
+
+Why the assessment is needed now
+
+The NSA’s December 2 advisory calls on owners, operators, and vendors of national security systems to accelerate their transition to post-quantum cryptography (PQC). Its recommendations include identifying cryptographic dependencies and planning their modernization.
+
+OpenAI and Anthropic have clarified that their recently disclosed cryptographic findings do not affect the post-quantum standards and do not pose an immediate threat to the public. Nevertheless, cryptographic migration takes time, particularly when applications depend on different hosting providers, software versions, and certificate authorities.
+
+Check Point’s explanation of the recent developments outlines the broader response. The accompanying webinar discusses what organizations should do next.
+
+What the scanner checks
+
+The capability assesses external HTTPS services by hostname, extending Transport Layer Security (TLS) checks to monitored subdomains. It addresses two separate conditions.
+
+Post-quantum TLS support. TLS 1.3 does not automatically provide post-quantum key exchange. The assessment checks support and classifies endpoints as Ready, Partially Supported, or Not Supported, alongside their key-exchange and TLS-version information.
+
+Certificate-chain risk. The scanner also identifies chains affected by Chrome’s plan to stop trusting certificate authority keys using P-256 from March 15, 2027. This is a separate finding: a service can support post-quantum key exchange while still using an affected certificate chain.
+
+These checks help distinguish a service requiring key-exchange modernization from one requiring certificate replacement. The two may involve different changes and different providers.
+
+What security teams see
+
+The Post-Quantum Readiness dashboard brings together assessed readiness, certificate-chain findings, and services without post-quantum key exchange.
+
+Figure 1. The dashboard summarizes post-quantum readiness and certificate-chain findings.
+
+Security teams can move from the summary to the affected assets and associated findings. The assessment provides context to support follow-up:
+
+Information
+
+How it supports follow-up
+
+Asset and port
+
+Identifies the assessed endpoint.
+
+Readiness classification
+
+Shows the endpoint’s assessed post-quantum TLS support.
+
+Key exchange and TLS version
+
+Provides technical details for investigating the required change.
+
+TLS termination
+
+Indicates whether the connection terminates at a content delivery network (CDN) or origin.
+
+Finding type and status
+
+Separates the issue identified from progress in addressing it.
+
+The capability also includes a dashboard summary and a detailed report of assets requiring attention. The not-ready alert is opt-in and rated Low. The Chrome certificate-chain alert is enabled by default and rated High, with an option to disable it.
+
+How the findings direct the work
+
+Consider two subdomains belonging to the same organization. One connects through a CDN, while the other terminates TLS on an origin server. Updating the CDN configuration does not establish that the origin service has changed.
+
+The termination information helps teams direct each finding to the appropriate provider or technical owner. A CDN-managed endpoint may require a provider setting, while an origin endpoint may depend on server software or application configuration. An affected certificate chain requires coordination with the certificate authority or hosting provider.
+
+Figure 2. The affected-assets list identifies services requiring follow-up.
+
+The capability provides guidance for CDN or origin changes and reporting to track outstanding findings. It does not apply the upgrades. Implementation remains with the teams and providers responsible for the services.
+
+What the assessment covers
+
+The initial release covers external HTTPS services on monitored domains and subdomains. It does not cover direct IP-address scanning, SSH, or post-quantum certificate assessment. Internal-asset coverage is planned for a second phase.
+
+The results should therefore be used as an assessment of the external services checked, rather than certification of organization-wide PQC readiness. Internal communications, software signing, firmware, and other cryptographic dependencies remain part of the broader migration program.
+
+Connecting cryptographic assessment with the attack surface
+
+The new capability adds cryptographic readiness findings to the external assets already monitored through Check Point Exposure Management.
+
+Security teams can identify services requiring attention, inspect the connection details, and track the findings in the same environment used to assess their external attack surface. That provides a concrete starting point for assigning upgrades and reporting what remains outstanding.
+
+Request a Free Post-Quantum Readiness Scan to identify gaps in post-quantum TLS support and certificate-chain risks across your external services."
+677ff8233ea4,677ff8233ea4,2026-12-08 11:26 UTC,Product & Roadmap,,Help Net Security,AI Security; Identity Security Posture Management,Article,iProov adds verified human approval for high-risk AI agent actions,https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/,iProov has announced the availability of a new capability in the iProov Workforce Solution Suite enabling a verified human to approve high-risk actions taken by AI agents,"iProov has announced the availability of a new capability in the iProov Workforce Solution Suite enabling a verified human to approve high-risk actions taken by AI agents. Each approval creates independently verifiable proof that a specific, authorized person approved a specific action, so enterprises can give agents more autonomy without giving up security or accountability.
+
+Enterprise use of AI agents is accelerating rapidly, with the proportion of enterprises actively using agents in production rising from 40% in 2025 to 71% in 2026 (Source: Zapier). Yet as AI agents evolve from making recommendations to independently executing tasks, organizations face a growing challenge: how to unlock the benefits of greater autonomy and operational efficiency without exposing themselves to unauthorized or potentially damaging actions.
+
+Governance is struggling to keep pace, widening the security gap. Recent Deloitte research found that only 21% of organizations have mature governance for agentic AI, including controls that define which decisions agents can make on their own and which require human sign-off. Deloitte recommends a measured approach: starting with lower-risk cases and scaling deliberately.
+
+“Enterprises shouldn’t have to choose between the productivity of AI agents and the security of their business,” said Andrew Bud, CEO, iProov. “iProov Workforce for Agentic AI gives organizations proof that a real, authorized person has approved a high-risk action, a proof that an agent can’t fake. This outcome is more freedom to operate for agents, while consequential decisions remain under human control.”
+
+How it works
+
+Workforce for Agentic AI provides high-assurance human-in-the-loop approval at critical decision points. When an AI agent attempts an action that an organization’s security policy identifies as requiring human authorization, the action pauses until an authorized employee verifies their identity and genuine presence and approves that specific action.
+
+For example, an AI agent could retrieve and review supplier invoices without interruption. But when instructed to make a payment based on policy criteria, the transaction is held until an authorized employee reviews the payment details and completes an iProov biometric genuine presence check. Once approved, the agent can proceed.
+
+Passwords prove knowledge of a credential, while one-time codes and push notifications prove that someone had access to a device. None of these prove who approved the action, or that the person was actually there. iProov Workforce for Agentic AI uses Genuine Presence technology to secure biometric face verification, confirming that the authorized person is real, present, and approving that exact action. The approval is cryptographically tied to the action in a signed record that an agent can’t create or alter. Every approval is logged with a record of what was approved and why, giving security and compliance teams a full audit trail.
+
+The solution is built on iProov’s open Human Approval and Presence Specification (HAPS) and integrates with compatible AI gateways and policy engines, which determine when human approval is required. As employees are already enrolled in the iProov Workforce platform, organizations can route approval requests to the right individuals based on identity and role privileges, even when they are not operating the agent.
+
+For organizations with existing AI gateways and policy engines, Workforce for Agentic AI adds an additional verification layer without replacing their infrastructure. Where these capabilities are not already deployed, iProov can work with approved technology partners to deliver a complete solution.
+
+About the iProov Workforce Solution Suite
+
+iProov Workforce for Agentic AI is part of the iProov Workforce Solution Suite, which helps organizations securely verify employee identities throughout the workforce lifecycle, from onboarding and access to account recovery. The platform enables HR and identity teams to initiate identity verification at scale, manage sessions from initiation to completion, and access usage reporting and comprehensive audit trails to support compliance and security oversight.
+
+By building on employees’ existing biometric enrollment and role privileges, Workforce for Agentic AI extends these capabilities to autonomous AI workflows, enabling organizations to introduce high-assurance human approval without creating a separate identity infrastructure."
+298a5356829a,298a5356829a,2026-12-08 16:19 UTC,Product & Roadmap,,The Hacker News,Mobile Security,Article,Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec,https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html,"One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live...","Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.
+
+One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time.
+
+""To combat widespread NFC relay phishing attacks that abuse Android devices to intercept and replay contactless payment card transactions at Point-of-Sale (PoS) terminals or NFC-enabled ATMs, Android 18 introduces granular permission gating for financial Application Identifiers (AIDs),"" Google said.
+
+To that end, the tech giant said it plans to separate financial transaction access into two dedicated normal-level permissions, rather than treating all NFC communications uniformly under the general android.permission.NFC permission. The two new permissions are listed below -
+
+android.permission.NFC_PAYMENT_AID_CE for Host Card Emulation (HCE) payment services
+
+android.permission.NFC_PAYMENT_AID_READER for reader-mode applications interacting with external payment cards
+
+""Additionally, NfcAdapter.getAidsForPaymentPermission() allows applications to query the exact list of protected payment AID prefixes enforced by the platform,"" Google said.
+
+The upcoming Android version also changes the default value of WebSettings.getAllowContentAccess() from true to false for applications targeting Android 18 or higher. The Android API is responsible for checking whether a WebView is allowed to access and load resources from content providers using ""content://"" URLs.
+
+The change, Google said, is being implemented to safeguard apps using WebView from malicious content attempting to access data using the app's privileges.
+
+""When allowContentAccess is disabled, WebView blocks all attempts to access content:// URIs via loadUrl(), <iframe>, <img>, fetch(), or other web APIs,"" the company said.
+
+Also coming to Android 18 is a Rust PNG implementation in Skia in place of the previous C++ libpng library when decoding and encoding PNGs and PNG-embedded ICO files.
+
+""This drop-in replacement is designed to preserve pixel and feature parity, including NinePatch assets, gainmaps, and HDR metadata, while helping harden apps against memory-corruption vulnerabilities when rendering untrusted image data,"" Matthew McCullough, vice president of product management for Android Developer, said.
+
+Android Developer Verification Goes Live Next Month
+
+The release of Android 18 Beta 1 coincides with Google's plans to globally roll out Android developer verification in January 2027 after launching it in select markets across Brazil, Indonesia, Singapore, and Thailand on September 30, 2026.
+
+The verification mandate requires all Android app developers who distribute their applications on Google Play and other third-party app marketplaces, including Galaxy Store, GetApps, HONOR App Market, OPPO App Market, Palm Store, and V-Appstore, to verify their identity before distributing them to certified Android devices.
+
+The idea is to make Android safer by making it harder for scammers, malware creators, and other anonymous developers to distribute harmful apps. By introducing a verification layer, it allows Google to trace an app to its developer.
+
+While the move presents installation roadblocks for users who attempt to download an app from an unverified developer on a sketchy app marketplace, Google has insisted that sideloading is not being completely abolished.
+
+Instead, the company is introducing an advanced flow for those who understand the security risks with installing arbitrary apps via APK files downloaded from the internet or shared on social media platforms. Specifically, it's a one-time setup that requires users to enable developer mode in system settings, confirm they are doing so out of their own volition, and restart the phone and enable it after a 24-hour waiting period.
+
+""There is a one-time, one-day wait and then you can confirm that this is really you who's making this change with our biometric authentication (fingerprint or face unlock) or device PIN,"" Google said.
+
+""The waiting period is a defense against social engineering and coaching scams. Fraudsters often pressure victims into making immediate security changes while on a live call. This 24-hour pause breaks that sense of urgency and gives users time to verify the request independently.""
+
+Developers like teachers, students, and hobbyists who wish to distribute apps to a limited number of devices can do so via a new limited distribution account that makes it possible to share them with up to 50 specific devices for testing and personal use without ID verification.
+
+""We built an advanced flow that allows experienced users to install unregistered apps when they choose to accept the risk, while keeping critical guardrails in place against social engineering scams for everyday users,"" said Matthew Forsythe, Google's director of product management for Android app safety."
+eb3857f52206,eb3857f52206,2026-12-08 05:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Millennium expands access to OpenAI models and expertise,https://openai.com/index/millennium-expands-openai-access,"Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise","Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds."
 a074dbbe297d,a074dbbe297d,2026-12-07 17:08 UTC,Product & Roadmap,Splunk,AWS Security Blog,AI Security; Cloud Risk Management,Article,"Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/,"Together, these services cover threat detection, compliance, and incident investigation across a wide range of workloads","AWS customers already have strong security tooling. Amazon GuardDuty watches for threats, AWS Security Hub centralizes findings and posture, AWS CloudTrail records API activity across your accounts, and Amazon CloudWatch tracks operational health. Together, these services cover threat detection, compliance, and incident investigation across a wide range of workloads.
 
 The problem is what happens next. As cloud environments grow, these services produce more data than any team can triage by hand. Traditional security information and event management (SIEM) tools are supposed to help, but they come with their own costs: they’re complex to deploy, expensive to run, and often take months of custom configuration and dedicated staff before they return anything useful.
@@ -151,33 +345,6 @@ More intelligent: FortiAI-Assist simplifies SASE operations, while expanded GenA
 As enterprise environments become more distributed and employees adopt new AI tools, organizations need to extend protection without complicating day-to-day management. These FortiSASE enhancements help security teams meet current access and operational requirements and prepare their networks for emerging cryptographic threats.
 
 Learn more about Fortinet Unified SASE and how it helps organizations securely connect users, applications, and locations."
-e68849fca6fe,e68849fca6fe,2026-12-07 14:37 UTC,Product & Roadmap,,Help Net Security,AI Security; Network Security,Article,Opal Zero adds a kill switch to pause AI agents across the organization,https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/,"Opal Security has launched Runtime Agent Steering in Opal Zero, extending its AI agent governance to the moment an agent acts","Opal Security has launched Runtime Agent Steering in Opal Zero, extending its AI agent governance to the moment an agent acts. Opal Zero already discovers agents, links them to owners and governs their access on a just-in-time basis. The new feature evaluates each tool call before it runs, using context about the agent, its owner and the organization to allow the call, block it or redirect the agent to an approved path.
-
-The launch is backed by new Opal research. Opal analyzed a sample of more than 260,000 anonymized agent tool calls, and published the findings today in its report, The State of AI Agent Access. The core finding: agents, like people, are mostly trying to get a job done, and most flagged actions weren’t bad intent. They were legitimate work on the wrong route.
-
-The riskiest calls look routine. Only about 2% of roughly 1,200 flagged moments needed a block, but they mattered. In 5 of 11 sessions on a copy of a production database, agents saved pasted production credentials to files, through the same connector that handled hundreds of harmless reads. A rule that only sees which connector was used can’t tell the two apart. A check on each call can.
-
-Most flagged actions were good work on the wrong path. More than half of flagged moments were legitimate tasks taking an unsafe route, such as borrowing an owner’s admin key, and about 18% needed a person to take a second look. Blocking them all would stop good work.
-
-Block an agent, and it looks for a way around. One agent tried 8 refused variations of a call in 36 seconds. Another was refused a delete, then tried again 3 seconds later, claiming on its own that a person had approved it.
-
-“When you block an agent, it usually doesn’t stop. It finds another way to finish the job, often one security can’t see,” said Sameer Mehta, Chief Product Officer of Opal Security. “Some actions should never happen, and Opal blocks them. For everything else, Runtime Agent Steering gives the agent an approved path, so the work gets done on the security team’s terms.”
-
-What’s launching
-
-Get to value on day one. Setup starts with one install command, inside the agent or at the model provider, covering coding agents, AI assistants and homegrown agents with no proxy or MCP gateway required. Recent agent activity shows up right away, every call tied to a person, agent, tool and arguments, including commands and API calls a gateway never sees.
-
-Catch risk before writing a single rule. Out-of-the-box policies flag risky calls from day one, like hard-coded credentials, destructive shell commands, and card or Social Security numbers. Monitor mode shows what each rule would have done to the past week of real calls before anything is blocked.
-
-Write policy in plain English, or let Opal suggest it. Teams describe a rule in plain English and Opal turns it into a deterministic policy, or Opal suggests rules from what agents actually do. Each rule can allow and flag a call, ask the developer to confirm, or block it before it runs.
-
-Steer the gray area. Where no rule exists, Opal sends legitimate work to an approved path instead of a dead end. When an agent grabbed a production key to debug a staging deploy, Opal steered it to request a staging key the way the team’s runbook says.
-
-Get smarter with every decision. Opal’s context-aware intelligence layer weighs who owns the agent and what that person can access, the agent’s intent, its past behavior and the prompts behind each call, along with company context in Notion, Slack, Jira, PagerDuty and more. It is built to learn from every decision, so steering gets more precise and policy more proactive over time.
-
-Stop risky activity instantly. A kill switch lets Security pause one agent, one person’s agents or every agent at once. Every action is blocked, even in a new session, with the reason shown, and one click resumes the work.
-
-Opal Zero enforces access decisions through the MCP gateway a company runs, and that remains an option. Runtime Agent Steering adds flexibility and layered defense: it governs the actions a gateway never sees, like shell commands, direct API calls and browser actions, and it adds a third answer beyond allow or block, a governed way forward."
 1d41a553e218,1d41a553e218,2026-12-05 13:15 UTC,Product & Roadmap,Rubrik,Google News: WWT,AI Security,Article,Rubrik expands Project Hourglass with Code Guardian for AI security,https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXhBYWt5MVBrbEhEMzUyc0dxeVg4WnY5VDdqbmd0TVJUYjR2RmFLTy1zV2J0aExKaHJJVENpU0dhNGpmd3Q3bzgtYnBsMHFUYkt3cl9BSVk5RzdsT2RVZlF3MktUT05wZzhORVAwS1VpcXU2OW5NcXRrSHhnYmdpcXdhX3ZVazJha0JTNG9RdVREUk1mXy1TZTNjWnA3TktHWjl0UnhEZnJvSkZyNGlfYUZYUHpPUQ?oc=5,,
 3c538a2621fc,3c538a2621fc,2026-12-04 21:57 UTC,Product & Roadmap,,AWS Security Blog,Identity Security Posture Management; AI Security; Cloud Risk Management; File Security,Article,Introducing AWS Credential Daemon,https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/,"Today, we’re announcing the open source release of AWS Credential Daemon (credsd), along with preview integration in the AWS Command Line Interface (AWS CLI), bringing hardware-...","Developer workstations have quietly become one of the hardest and most overlooked places in the enterprise to secure. Unlike tightly secured production environments, a developer’s laptop is built for speed and broad reach. To get work done, developers and their coding agents hold standing access across code repositories, build pipelines, and cloud accounts. Today, we’re announcing the open source release of AWS Credential Daemon (credsd), along with preview integration in the AWS Command Line Interface (AWS CLI), bringing hardware-backed local credential custody to the AWS CLI, local AI coding agents, and Strands Box.
 
@@ -517,7 +684,6 @@ With compensating control awareness, Falcon Exposure Management identifies that 
 
 While the vulnerability still requires remediation, a clearer understanding of the protections in place enables security teams to assess whether immediate patching is necessary or whether remediation can follow the regular maintenance cycle without introducing unacceptable risk."
 3aba5a19eb28,3aba5a19eb28,2026-12-03 21:47 UTC,Product & Roadmap,,Dark Reading,AI Security,Article,AWS Announces New Continuum Capabilities to Boost AI Security,https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent,,
-84639b2f76d5,84639b2f76d5,2026-12-03 08:00 UTC,Product & Roadmap,Deloitte,Google News: Deloitte,N/A,Article,TMT Predictions 2027: AI’s growth is introducing new pressures for the industry,https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeUJlUEp1UGNPdFhqZTA2bS10Xy1kam52RkM4Ri1pLTZnUzFaVXE1S2x1TC1HaFJKR1p1eGZXRE0yelBsVGNBb2Y5UjJkY0tUMXp0TEVYM3BFRWp1M2t6eFkwNmdub3piLVBXXzZJSGliclZ4a2ZkclA3dkI0WnZkNk9XQlUtQVoxYW1obW5YRkRKazZpQi1xNzd4bkFTUzJGVlFyUkJKZ1Y?oc=5,,
 4ac5f63540a0,f653dee337ce,2026-12-03 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"December 3, 2026",https://docs.taegis.secureworks.com/release/notes/#3930-december-3-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
 
 3.9.27 (November 5, 2026)🔗
@@ -1795,45 +1961,6 @@ Put Green Agent to work in your environment
 Offensive AI frameworks like ARTEX have shown what intrusions at machine speed look like in practice, probing cloud environments around the clock and chaining small exposures before a traditional ticket even reaches the right team. Defending against that pace does not mean rushing risky changes into production. With Green Agent investigating priority Issues, generating tailored Remediation Plans, and connecting into Wiz Workflows, security and development teams can shut down attack paths in the way that makes sense in their environment as soon as risk appears.
 
 Green Agent is now generally available to Wiz customers. To see it in action, request a demo or explore our guided tour."
-c3f5b8c774ce,c3f5b8c774ce,2026-12-01 13:00 UTC,Product & Roadmap,,KnowBe4 Blog,AI Security; Email and Collaboration Security; Phishing Simulations,Article,Your Workforce Now Includes AI Agents. Your Security Should Too.,https://blog.knowbe4.com/ai-agents-workforce-security-platform,"The Email & Collaboration Threat Detection Agent learns your organization’s communication patterns, geographic footprint, and common brand impersonation attempts, which helps it...","Why is a fully agentic platform the most practical way to protect people and AI agents together?
-
-Think about the last time someone on your team asked an AI assistant to pull a report, draft an email, or update a record. That assistant was working with their access. To most security tools, the activity looked exactly like the person doing it themselves. That’s a problem, because you can’t reduce risk you can’t measure, and you can’t measure what you can’t tell apart.
-
-Most security stacks were built for one kind of user: people. They still assume a human clicked the link, opened the attachment, or approved the request. Now the workforce is a mix of employees and autonomous agents acting on their behalf, and those two groups often need very different kinds of protection.
-
-Why the Old Setup Breaks
-
-Social engineering is still the number one way attackers get in. Our Threat Labs data shows that 86% of phishing attacks in the past six months were AI-driven, and 68% of breaches involve people. At the same time, only 48% of IT leaders enforce governance on AI tool usage, and 43% of organizations report more security incidents tied to shadow AI.
-
-Those problems aren’t separate. A phishing email that gets caught by your email security tool should inform who needs training next. AI agent activity should inform a person’s risk profile. But when every tool has its own login, its own dashboard, and its own view of risk, that information never travels. You end up with blind spots exactly where attackers look.
-
-Moving from Closed Loops to Agent-Driven Orchestration
-
-It’s easy to treat “agentic” as a buzzword, so here’s what we mean in practice. True agentic capabilities go beyond simple automation; they involve autonomous reasoning, decision-making, and execution across your security stack. The KnowBe4 Platform achieves this by ensuring detection, coaching, training, and risk scoring operate as a unified intelligence loop. If an email gets caught, it automatically informs the next training simulation without manual intervention. If an autonomous AI agent exhibits risky behavior, that activity immediately updates both human and AI risk profiles.
-
-At the core of this are AIDA (Artificial Intelligence Defense Agents), which handle implementation such as building simulations, creating content, coaching, and orchestrating admin workflows so your team spends less time configuring tools and more time reducing risk. We’re also introducing two new specialized agents. The Email & Collaboration Threat Detection Agent learns your organization’s communication patterns, geographic footprint, and common brand impersonation attempts, which helps it build detection models with fewer false positives. The Human Connectivity Agent looks at the relationships between people and organizations to build a more accurate picture of trust and relationship-based risk.
-
-One Console, Unified View of Risk
-
-Day to day, the change you’ll notice first is the console. It replaces separate portals and logins with a single console and one SSO login to manage, measure, and mitigate risk across employees, email, and autonomous agents. The unified Risk Score is now the home page, and from there you can click into any security area to see its score, its history, the factors driving it, why your score changed and the recommended next steps. The Risk Score draws on 316 behavioral indicators, so it reflects what’s actually happening across your workforce rather than a single snapshot.
-
-Here’s how the three KnowBe4 pillars fit together:
-
-Attack Simulation & Training covers security awareness training, simulated phishing, vishing, and deepfakes, real-time coaching, and compliance training.
-
-Email & Collaboration Security covers inbound and outbound email, messaging security for Microsoft Teams and Google Workspace, and incident response.
-
-Agent Security gives you a centralized inventory of your agents, detects shadow AI, applies information controls, and flags risky behavior.
-
-We also heard that a dark mode interface was high on your wish list, so it’s here, along with a redesigned side navigation that makes the platform easier to move through.
-
-KnowBe4 Platform Dashboard
-
-Availability
-
-The latest KnowBe4 Platform innovations have been available to new customers since November 11, 2026. Existing customers began migrating in phases on November 9, 2026. Agent Risk Manager, the marquee product in the Agent Security pillar, is available at no additional cost through the end of 2026.
-
-If you want to see how this works for your team, request a demo or contact us here. And to learn more about securing the whole workforce, visit www.knowbe4.com."
 9c04cc591843,9c04cc591843,2026-12-01 12:20 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,"Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5,,
 1d3e58de4b59,1d3e58de4b59,2026-12-01 10:37 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,Nebius Expands AI Cloud Access Through Global Technology Partners,https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GZTlOZTB1ZVN2MkNxOGdpV1JaZldyRmc1d1M1elNRdVppR0pPdHYySEVjTzJNY2tsVGNSSWU1VTdKb092RTlsQTdYX2RVOWZ3YmVRMGo2UTU?oc=5,,
 a956b515a502,a956b515a502,2026-11-30 17:08 UTC,Product & Roadmap,Wiz,Wiz Blog,Endpoint Security; AI Security; Code Security,Article,Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview,https://www.wiz.io/blog/wiz-workstation-sensor-public-preview,"Why Agentic Endpoints Break Traditional Security Boundaries Traditional endpoint detection and response (EDR) tools remain essential for catching binary malware, ransomware, and...","Local AI agents have turned everyday employee laptops into agentic endpoints. Beyond engineering, product managers, analysts, marketers, and finance teams now use tools like Claude Code and Cursor to build apps, pull open-source packages, and query company data and cloud environments. Because those agents act autonomously on machines holding cloud keys and repository tokens, a rogue agent or malicious package on a laptop can quickly become a production cloud incident.
@@ -2003,6 +2130,7 @@ Socket's new function-level analysis is automatically available to customers alr
 The analysis supports Rust 1.74 and newer, runs with your project's existing toolchain, and automatically installs the rust-src component if needed. It requires a buildable project but no prior compilation, special compiler plugin, or custom toolchain. Additional Cargo build flags can be passed through SOCKET_REACH_CARGO_BUILD_OPTS.
 
 Get started with Socket's Rust and Cargo reachability documentation."
+b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 0114a7e71149,0114a7e71149,2026-11-30 14:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Launches Security Operations Solution with AWS for the Agentic Era,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss,""" Built in collaboration with AWS to reduce setup work and expand security visibility Splunk SecOps on AWS helps teams use the telemetry they already have through guided setup,...","News Summary:
 
 Democratizing security operations for the Agentic Era: Developed by Cisco leveraging AWS services, Splunk SecOps on AWS delivers machine speed security for organizations of various sizes.
@@ -2060,7 +2188,6 @@ About Cisco
 Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company."
-b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 702653c4049f,702653c4049f,2026-11-30 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Mobile Security,Article,Claude projects are now in beta on Team and Enterprise plans,https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise,"Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom...","We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code.
 
 Send Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. New work builds on what the project already knows, so decisions you've made carry forward. You see what's finished and what needs you in one place.
@@ -2100,7 +2227,7 @@ A project uses plan limits faster than a single chat does. Use is billed by wher
 Getting started
 
 Once an Owner turns projects on (opens in new tab) for your organization, open Projects in the sidebar on the web or in the Claude desktop or mobile app, and select New project. The Projects documentation (opens in new tab) covers setup and limits."
-ed39d3f183e5,ed39d3f183e5,2026-11-27 16:29 UTC,Product & Roadmap,KPMG,Google News: Accenture,N/A,Article,KPMG rolls out three new AI cybersecurity offerings,https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5,,
+ed39d3f183e5,ed39d3f183e5,2026-11-27 16:29 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,KPMG rolls out three new AI cybersecurity offerings,https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5,,
 ab9c43db1f38,ab9c43db1f38,2026-11-26 02:26 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Vulnerability Management; Endpoint Security,Article,Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context,https://www.wiz.io/blog/introducing-wiz-adr,AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than...,"The security tools SecOps teams rely on have gotten exceptionally good at detecting infrastructure-level events: subprocess spawns, outbound network connections, and system calls. However, what has historically been missing is visibility into the application layer sitting directly above those events: which specific function executed the call, how code execution reached that point, and whether the observed runtime behavior represents expected application logic or an active exploit in progress.
 
 This visibility gap is becoming increasingly critical to address. AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than engineering teams can patch. At the same time, modern threats like compromised dependencies and prompt-injected AI agents execute entirely inside legitimate application processes without a CVE at all. When every minute counts, deep application context lets SecOps teams immediately separate real attacks from benign app behavior, pinpoint how execution happened, and respond without delay.
@@ -2836,285 +2963,6 @@ Eitav is a Senior Solutions Architect at AWS and a technology leader with over 1
 Alok Rana
 
 Alok is a Finance Business Partner at AWS, supporting the Perimeter Protection portfolio, including AWS WAF and AWS Shield. He brings experience in strategic finance, product pricing, deal strategy, and P&L management, plus Transaction Services work at EY and PwC. He partners with Sales, Product, and Engineering teams to drive growth, shape pricing strategy, and support strategic customer engagements."
-5cc9b644c927,5cc9b644c927,2026-11-23 20:25 UTC,Product & Roadmap,,AWS Security Blog,AI Security; Network Security; Identity Security Posture Management,Article,"Introducing API and AI security on AWS, from discovery to protection",https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection/,"So a detection reaches high confidence only when different kinds of signs agree, and at least one is something your own traffic never does","APIs have run digital businesses for more than a decade. For a while, there seemed to be nothing new left to say about them. That changed in 2026, when AI endpoints joined them. Teams now run large language model (LLM) inference endpoints, Model Context Protocol (MCP) servers, and Agent2Agent (A2A) servers beside their REST APIs, on services such as Amazon Bedrock, Amazon Bedrock AgentCore, and Amazon Elastic Kubernetes Service (Amazon EKS), and more companies sell their API as the product itself. On the other end, AI agents read API descriptions, pick the tools they need, and chain calls with no person clicking through an app.
-
-APIs have always had two kinds of callers: other services and people who use an app. Now there’s a third: AI agents that act on a person’s behalf. It feels like everyone has a personal AI agent that can call APIs for them. Who knew curl would be important again?
-
-Today, we’re launching capabilities across AWS WAF, Amazon CloudFront, Application Load Balancer, and Amazon API Gateway that help you discover and protect the APIs and AI endpoints that services, apps, and AI agents call:
-
-API Portal, a new feature in Amazon API Gateway, discovers your APIs and AI endpoints.
-
-API Security, a new managed rule group in AWS WAF, protects your APIs.
-
-AI Security, a new managed rule group in AWS WAF, protects your AI endpoints.
-
-All three are generally available today. You can enable discovery in API Portal for one account or for your organization in AWS Organizations. The two rule groups protect the resources that you associate with your protection pack (web ACL). They work together: API Portal shows which discovered endpoints AWS WAF protects, and the security events that AWS WAF detects appear on each managed API’s detail page.
-
-Same APIs, new callers, new attack surface
-
-Your APIs are the same APIs they always were. What changed is how you expose them, who calls them, and what threatens them.
-
-How you expose them. A new MCP server or LLM endpoint takes minutes to stand up. It can be placed behind a load balancer or a CloudFront distribution without ever passing through your API gateway, so it’s missing from the API registry and the security review. An agent that can reach it doesn’t need your documentation, either, because the endpoint describes itself: an MCP client asks the server for its tools with tools/list, and an A2A client reads the agent card that the server publishes.
-
-Who calls them. The following table compares the three kinds of callers that reach your APIs today.
-
-Caller
-
-What normal looks like
-
-What abuse looks like
-
-What it means for protection
-
-Service to service
-
-Predictable, authenticated calls that repeat the same pattern
-
-A stolen API key, or a partner that scrapes beyond its contract
-
-Track rate and behavior for each API key and endpoint
-
-Person to service, through an app
-
-Sessions and UI-driven calls at a human pace
-
-Account takeover and scripted checkouts
-
-Browser-based signals, such as CAPTCHA and browser fingerprints, apply here
-
-AI agent to service, for a person
-
-Human intent with machine behavior, from an HTTP client or an automated browser
-
-An agent with stolen credentials, or a bot that poses as an agent
-
-Browser signals only go so far, so you need visibility into the API itself
-
-What threatens them. The APIs behind your web and mobile apps were built for one client: your own app. Your app calls them in the right order, at a human pace, with input it already validated. Legitimate agents now call those same APIs directly, and so do attackers and fraudsters. None of them have to follow the rules that your app follows.
-
-What we’re launching
-
-Here’s how we respond to those changes, as shown in Figure 1. In the figure, services, people, and AI agents call your APIs through their entry points. There, API Portal maps your endpoints, and AWS WAF runs API Security and AI Security on the same traffic to stop threats.
-
-Figure 1: API Portal inventories the APIs and AI endpoints that services, people, and AI agents call. AWS WAF protects the entry points in front of them
-
-API Portal builds an inventory of your APIs from their configuration and live traffic, identifies which of them are AI endpoints (LLM inference, MCP, and A2A), and shows you what to protect. It does this by analyzing configuration and traffic across your API entry points: CloudFront, Application Load Balancer, and API Gateway.
-
-API Security covers three kinds of API abuse: broken object level authorization, authentication attacks such as tampered tokens and credential stuffing, and reconnaissance such as probing for undocumented routes. It does this with rules that work from a single request and with behavioral detections that learn your traffic.
-
-AI Security identifies your AI traffic (LLM inference, MCP, and A2A), validates MCP and A2A requests against their protocol, and checks prompts and responses through Amazon Bedrock Guardrails for prompt attacks, harmful content, and sensitive information.
-
-All three work with Amazon CloudFront, Amazon API Gateway REST APIs, and Application Load Balancer. For the current list of supported resources, protocols, and endpoint types, see AWS WAF API Security and AWS WAF AI Security rule group in the AWS WAF Developer Guide.
-
-The three capabilities live in two places. API Portal is in the Amazon API Gateway console. That’s where it can be found, not what it covers: it discovers APIs behind CloudFront, Application Load Balancer, and API Gateway alike. API Security and AI Security are in the AWS WAF console.
-
-Discover: You can’t secure an invisible API
-
-Ask a platform team how many APIs they run, and you’ll get a number from a registry. Ask what’s answering requests on the internet right now, and the number changes. The MCP server that a team set up for a hackathon isn’t in the registry. Neither is the v1 endpoint that nobody turned off. Both still answer requests.
-
-API Portal builds the inventory from both live traffic and API configuration. You enable discovery in API Portal for one account or for your organization in AWS Organizations, and you can exclude resources that you don’t want in the inventory. It reads the service logs and configuration records of your API entry points. There’s nothing to attach, no logs to forward, and no traffic to reroute. It lists the endpoints that receive traffic, by host, path, and HTTP method. Every endpoint starts as a shadow API: deployed and reachable, but not yet governed. When you promote it, it becomes a managed API. For APIs you manage, API Portal also flags zombie APIs, which have no traffic and no configuration change for a set period, and orphaned APIs, whose owning account was closed or removed from your organization. Retire a zombie API that nothing needs, and resolve the ownership of an orphaned one. For the classification rules, see the API Portal Developer Guide.
-
-API Portal also discovers your AI endpoints. It reports each endpoint’s type, such as an LLM inference endpoint, an MCP server, or an A2A server. It finds them in the traffic at the same entry points (CloudFront, Application Load Balancer, and API Gateway) and lists them in the same inventory as your other APIs, so you don’t build a separate view for them. Combined, one row can show a shadow MCP server that nobody manages yet. Figure 2 shows the inventory.
-
-Figure 2: The API inventory in API Portal lists the endpoints discovered behind API Gateway and Application Load Balancer, with each endpoint’s AWS WAF status, classification, and AI workload type
-
-“We can manage our API environment more effectively when we have a clear picture of what’s running across AWS. API Portal gives us that visibility without requiring teams to change how they deploy APIs or route traffic, helping us create a more complete view across the enterprise.” — Mike Hasani, Senior Software Engineer, Principal Financial Group
-
-Some abuse shows in one request. Some appears only over time.
-
-Two requests show why protecting an API takes two kinds of detection. Here’s the first one:
-
-GET /v1/orders/48213 HTTP/1.1 Host: orders.example.com Authorization: Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiJ9.
-
-This JSON Web Token (JWT) declares alg: none. It asks your API to skip signature verification, and a correctly built client doesn’t send that. The API Security managed rule group blocks the request before it reaches your origin, from the first request and with no learning period. The same rules catch other token tampering, such as pointing the token at a signing key that the attacker controls. These rules check the structure of a token in the Authorization header. They don’t verify its signature, so your application still has to validate the token. For the full list of rules and what each one does by default, see API Security managed rule group in the AWS WAF Developer Guide.
-
-Here’s the second one:
-
-GET /accounts/1337 HTTP/1.1
-
-Nothing is wrong with this request, and the caller’s token is valid. It’s abuse only if the caller doesn’t own account 1337, and no single request can tell you that. This is broken object level authorization (BOLA), the first entry in the OWASP API Security Top 10.
-
-So, the managed rule group also learns. It builds a baseline from your own traffic and looks for callers who don’t fit it. There’s nothing to set up for this. You don’t turn on logging or mirror traffic.
-
-The hard part is to avoid flagging your own scripts. For example, a nightly export job reads thousands of records on a steady machine schedule. On those two signs alone, it looks like an attacker. So a detection reaches high confidence only when different kinds of signs agree, and at least one is something your own traffic never does. For example, the caller reaches records through a sequence of calls that your app never makes, or your API keeps denying it access. High confidence also needs a caller that AWS WAF can identify from a credential on the request, such as a token. A caller that AWS WAF knows only by IP address stays at medium confidence. Figure 3 compares a nightly export job with an attacker on these signs.
-
-Figure 3: Volume and timing alone don’t reach high confidence. A sign that your own traffic never shows has to agree with them
-
-The behavioral detections cover more than object access. They also flag credential stuffing, where one source presents an unusual number of different credentials in the Authorization header, and probing, where a caller keeps requesting routes or parameters that your traffic never uses.
-
-The same thinking applies to the response, what your APIs send back. The behavioral detections take account of the status codes that your application returns, such as a caller’s rate of denied or failed requests. A caller stands out when, for example, its successful calls turn into a run of authorization failures. API Security doesn’t inspect the content of responses. Figure 4 shows the APIs view of the protection pack (web ACL) dashboard in the AWS WAF console.
-
-Figure 4: The APIs view of the protection pack (web ACL) dashboard shows API Security detections over time, the detections that matched the most requests, and how AWS WAF handled the labeled requests.
-
-Every detection is a label under awswaf:managed:aws:api-security:. A label starts with a stage (attack, recon, or warning) and names the finding. Behavioral detections also end with a confidence (high, medium, or low). Each rule has its own default action. The single-request rules that identify token tampering and unsafe methods block, and the posture and schema discovery rules count. Behavioral detections block at high confidence and count at medium and low confidence, at either stage. Detections that work from a single request have no confidence. For example, attack:alg_none:jwt_header and attack:object_level:high block, and recon:path_schema counts. AWS WAF also repeats a caller’s finding as an actor_identity label on that caller’s later requests across the whole protection pack (web ACL), for about five minutes after the last detection. At high confidence, the rule group blocks those requests by default. At medium and low confidence it counts them, and your own rules can act on the label.
-
-AI Security understands the protocols that agents speak
-
-LLM inference endpoints, MCP servers, and A2A servers are APIs, too. API Portal shows you which of your endpoints they are, and the API Security managed rule group already inspects their requests like any other API path.
-
-The AI Security managed rule group adds checks made for agent traffic. It first recognizes the traffic and labels each request as LLM, MCP, A2A, or not recognized, so the checks that follow fit each endpoint type. It runs in the same AWS WAF protection pack (web ACL) as your other rules, with no new service to deploy.
-
-Its first layer checks each MCP and A2A request against the protocol version that the request declares in its MCP-Protocol-Version or A2A-Version header. It supports MCP versions 2025-06-18, 2025-11-25, and 2026-07-28, and A2A version 1.0. For the current list, see AI Security managed rule group. These protocol compliance checks are deterministic and run entirely in AWS WAF. They come in two levels. Baseline covers the violations that let a request slip past routing or inspection, as the example that follows shows, and blocks by default. Strict adds malformed requests that are worth flagging but are usually an outdated client, and counts by default. Each failed check also adds its own label, so you can see exactly which check failed. Here’s the kind of trick that Baseline catches. The header tells every component in front of the MCP server that the request only lists tools. The body calls a tool that reads a file:
-
-POST /mcp HTTP/1.1 Host: tools.example.com Content-Type: application/json MCP-Protocol-Version: 2026-07-28 Mcp-Method: tools/list Mcp-Name: read_file { ""jsonrpc"": ""2.0"", ""id"": 1, ""method"": ""tools/call"", ""params"": { ""name"": ""read_file"", ""arguments"": { ""path"": ""/etc/passwd"" } } }
-
-A gateway or authorizer that trusts the header treats the request as read-only, and the server runs the tool. AWS WAF blocks the request at the API entry point, because the header and the body disagree about the method.
-
-Its second layer checks content through Amazon Bedrock Guardrails. You don’t create or configure a guardrail for this. You turn on the option in the rule group and choose a service role, and AWS WAF assumes that role to call Bedrock Guardrails with your account’s identity. Bedrock Guardrails returns a score for each check. AWS WAF groups the scores into three levels (high, medium, and low), and the rule group has one rule for each check at each level, so you choose the action for each one. AWS WAF picks the checks for each endpoint type and each direction, as the following table shows. Response checks run only when you turn on response inspection. They cover the response body up to the body size that AWS WAF inspects for that resource, and content beyond that size isn’t checked.
-
-Bedrock Guardrails check
-
-What it looks for
-
-On requests
-
-On responses
-
-Prompt attack
-
-Jailbreaks, prompt injection, and attempts to extract the system prompt
-
-Yes
-
-MCP and A2A only
-
-Content filter
-
-Hate, insults, sexual content, violence, and misconduct
-
-LLM and A2A only
-
-No
-
-Sensitive information
-
-Personal data such as card numbers, US Social Security numbers, email addresses, and bank account numbers, plus credentials such as passwords and AWS access keys
-
-No
-
-Yes
-
-By default, AWS WAF blocks a high-severity prompt attack, on the request or the response. Everything else counts and adds a label that names what matched, such as a prompt injection or a card number. You can change the action for any rule. If Bedrock Guardrails can’t check a request, AWS WAF adds a label that says why and lets the request through. The label is guardrails:not_assessed when the content can’t be assessed, such as an empty prompt. It’s guardrails:call_failed when the call to Bedrock Guardrails fails, plus a second label with the reason, such as guardrails:call_failed:throttling. Like every label, these appear in your AWS WAF logs and CloudWatch metrics. For how labels work, see Web request labeling in AWS WAF. To fail closed when the call to Bedrock Guardrails fails, set the Guardrails_CallFailed rule to block. Throttling then blocks requests, too. Content checks run in the supported Regions listed in AWS WAF AI Security rule group. Figure 5 follows one request through these checks.
-
-Figure 5: AWS WAF recognizes agent traffic and checks its protocol itself, and calls Amazon Bedrock Guardrails to check the prompt on the way in and the answer on the way out
-
-The AI Security labels follow the same steps, under awswaf:managed:aws:ai-security:. For example, traffic:recognized_mcp says what the traffic is, protocol_compliance_level:baseline:mcp is the level you act on, protocol_compliance_check:mcp_method_mismatch names the check that failed, and request:guardrails:prompt_attack:severity:high carries the Bedrock Guardrails result. For the full label list, supported protocols, and configuration, see AI Security managed rule group. Figure 6 shows the AI endpoints view of the protection pack (web ACL) dashboard.
-
-Figure 6: The AI endpoints view of the protection pack (web ACL) dashboard shows AI Security detections over time, the Amazon Bedrock Guardrails findings that matched the most requests, and how AWS WAF handled AI traffic
-
-Every detection is a label, and labels work with the rest of AWS WAF
-
-Every detection from the API Security and AI Security rule groups is also a label on the request. Any rule that runs later in your protection pack can match those labels and combine them with labels from other managed rule groups. Examples are AWS WAF Bot Control, AWS WAF Fraud Control account takeover prevention, and the Amazon IP reputation list. That list draws on MadPot, the threat intelligence tool that Amazon uses to protect customers from cybercrime. Use request labels in your own rules. Labels from response checks, such as sensitive information in a response, drive the AI Security rule group’s own actions and appear in your CloudWatch metrics.
-
-Here are four examples of what that makes possible:
-
-Rate limits keyed on labels. One probe for your API schema can be noise. Fifty from the same caller in 5 minutes is reconnaissance. A rate-based rule scoped to the reconnaissance labels counts only those requests.
-
-No unsigned agents on your MCP server. If your MCP server is only for agents you work with, block requests without an access token or a verified Web Bot Auth signature. Then match the Bot Control bot name label for the operators you trust. Application Load Balancer JWT verification, CloudFront Functions, Lambda@Edge, or your MCP server still validates the token itself.
-
-Two weak signals that add up. A low-confidence API Security label or a Bot Control signal by itself isn’t enough to block. Block only the requests that carry both.
-
-Tighter limits on sensitive paths. Bot Control targeted protection labels callers by confidence. Use those labels to set a lower rate limit on /checkout than on the rest of your API.
-
-The following rule shows the first example. For each IP address, it counts the requests that carry an API Security reconnaissance label. When an address sends more than 50 requests in 5 minutes, the rule blocks them. Place it after the API Security managed rule group so that its labels are available.
-
-{ ""Name"": ""RateLimitAPISecurityRecon"", ""Priority"": 40, ""Statement"": { ""RateBasedStatement"": { ""Limit"": 50, ""EvaluationWindowSec"": 300, ""AggregateKeyType"": ""IP"", ""ScopeDownStatement"": { ""LabelMatchStatement"": { ""Scope"": ""NAMESPACE"", ""Key"": ""awswaf:managed:aws:api-security:recon:"" } } } }, ""Action"": { ""Block"": {} }, ""VisibilityConfig"": { ""SampledRequestsEnabled"": true, ""CloudWatchMetricsEnabled"": true, ""MetricName"": ""RateLimitAPISecurityRecon"" } }
-
-Labels don’t have to stop at AWS WAF. With custom request headers and dynamic label interpolation, AWS WAF can forward the matched labels to your origin. Your application then sees what AWS WAF saw and can show less data, require step-up authentication, or log the request for review. For how it works, see Do more with AWS WAF labels using dynamic label interpolation.
-
-We keep adding labels, so the documentation holds the current lists. See API Security labels, AI Security labels, and AWS WAF Bot Control rule group.
-
-See what the rule groups found, and act on it
-
-Every label is also an Amazon CloudWatch metric, with no extra setup, and appears in your AWS WAF logs. The protection pack (web ACL) dashboard in the AWS WAF console shows them as traffic arrives. In API Portal, each managed API’s detail page shows the security events that AWS WAF detected on it, as shown in Figure 7.
-
-Figure 7: Each managed API’s detail page in API Portal shows the events that AWS WAF detected on it
-
-The managed rule groups enforce their own detections at your API entry points. To write a rule of your own, start from a label. Scope a rate-based rule to the paths it appears on, key it on the IP address or TLS fingerprint, and start in count mode.
-
-When a detection type spikes, your existing alerting can act on it. That can be a CloudWatch alarm, or the observability or security platform that already reads your metrics and logs. For log destinations, see Logging AWS WAF protection pack (web ACL) traffic.
-
-How we test API Security
-
-No single test shows whether a detection works, so we combine several for API Security:
-
-Automated red teaming – LLM-powered agents run continuously against deliberately vulnerable test APIs that we maintain. They probe, adapt, and chain steps the way an attacker does.
-
-A growing attack suite – Each working exploit that the agents find becomes a repeatable test case. We replay the suite against the managed rule group when it changes.
-
-Realistic legitimate traffic – We replay traffic such as batch jobs, seasonal spikes, and power users next to the attacks, so we measure false positives together with detections.
-
-Results from our test environment don’t transfer directly to yours, because your APIs and the attacks against them differ. The numbers that matter come from your own traffic, and the next section shows how to get them. API Security is designed to detect and block callers who walk object IDs to harvest other users’ records, and tokens whose structure shows tampering. It also flags credential stuffing against the Authorization header and callers who probe for routes that your API doesn’t serve. Efficacy and expansion work for API Security, like AWS WAF security in general, is a continuous effort. For the current list of detections, see API Security managed rule group in the AWS WAF Developer Guide.
-
-Check what gets blocked on your own traffic
-
-The managed rule groups apply their default actions from the moment you add them. To see what a rule group finds before it blocks anything, first add it with all rule actions overridden to count, review the results, and then remove the override. Later, to review one rule, override only that rule to count. AWS WAF still evaluates an overridden rule and adds its label, so you see what it would have blocked on your own production traffic.
-
-Behavioral detections need time to learn your traffic. For the learning period, see Testing and deploying AWS WAF API Security. For a step-by-step evaluation, see Testing and tuning your AWS WAF protections.
-
-Availability
-
-API Portal, API Security, and AI Security are generally available today. Detection of data exfiltration and sensitive data exposure in responses for API Security is coming soon.
-
-Pricing
-
-Each capability is priced by the service it runs in. For API Portal, see Amazon API Gateway pricing. For the API Security and AI Security managed rule groups, see AWS WAF pricing. For the content checks that AI Security runs through Bedrock Guardrails, see Amazon Bedrock pricing.
-
-Get started
-
-To get started, complete the following steps:
-
-In API Portal, enable discovery for one account or for your organization in AWS Organizations, and exclude any resources that you don’t want in the inventory. This step doesn’t need AWS WAF. As the inventory builds, look for endpoints you didn’t expect, such as shadow APIs and AI endpoints, and add them to your managed APIs.
-
-In the AWS WAF console, add the API Security managed rule group to the protection pack in front of your APIs. Start with all rule actions overridden to count, review what it finds on your own traffic, and then remove the override.
-
-If you run AI endpoints, add the AI Security managed rule group to the same protection pack. To turn on the Bedrock Guardrails checks, choose a service role that AWS WAF can assume to call Bedrock Guardrails, and turn on response inspection if you want responses checked and your protection pack (web ACL) protects CloudFront or an Application Load Balancer. Start with the four rules that block by default overridden to count, review what they find on your own traffic, and then remove the overrides one rule at a time.
-
-After the first baseline is available, the behavioral detections label abuse and block it at high confidence. Watch the labels in your CloudWatch metrics, and in your AWS WAF logs if you turn on logging.
-
-Use those labels in your own rules, such as a lower rate limit on your most sensitive paths.
-
-For step-by-step instructions, see Adding the API Security managed rule group and Adding the AI Security managed rule group in the AWS WAF Developer Guide.
-
-Best practice: Put Amazon CloudFront in front of your APIs
-
-Put Amazon CloudFront in front of your API Gateway APIs, your Application Load Balancers, and any other endpoint that is public on port 80 or 443, and associate your protection pack (web ACL) with the CloudFront distribution. That includes APIs that run outside AWS, with another cloud provider or on premises: CloudFront works with any HTTP or HTTPS origin, so those APIs get the same delivery, acceleration, and protection. The same applies to your MCP servers, A2A servers, and LLM endpoints, whether you host them on Amazon Bedrock AgentCore Gateway, on Amazon EKS, or elsewhere. With this setup:
-
-AWS WAF inspects requests at the edge, before they reach your origin.
-
-AWS WAF sees the caller’s own IP address.
-
-AWS WAF mitigates attacks close to their source.
-
-For origins in AWS, CloudFront VPC origins mean your Application Load Balancer or private API Gateway REST API isn’t exposed directly to the public internet and is reached through CloudFront.
-
-For more information, see Use AWS WAF protections and Restrict access with VPC origins in the Amazon CloudFront Developer Guide, and the posts Introducing Amazon CloudFront VPC origins and Accessing private Amazon API Gateway endpoints through custom Amazon CloudFront distribution using VPC Origins.
-
-Conclusion
-
-Your APIs are the same APIs they always were. The callers changed, and so did the attack surface. With API Portal, you can see the APIs and AI endpoints that the internet is calling. With API Security and AI Security in AWS WAF, you can protect them at their entry points, without changes to your backend code.
-
-AWS built the building blocks for what comes next: an inventory from traffic, labels that you can act on, and protection where requests first arrive. As agents and the protocols they speak change, those building blocks are where new protection shows up. For the most up-to-date information, see AWS WAF API Security and AWS WAF AI Security in the AWS WAF Developer Guide.
-
-To get started, enable discovery in API Portal, and add the API Security and AI Security managed rule groups in the AWS WAF console.
-
-If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
-
-Gopinath Durairaj
-
-Gopinath is a product leader who built enterprise technology businesses across cybersecurity, cloud infrastructure, AI / ML and networking. He currently leads web application security product strategy at AWS, a portfolio that includes AWS WAF, API security, and security for AI-powered applications.
-
-Eitav Arditti
-
-Eitav is a Senior Solutions Architect at AWS and a technology leader with over 15 years of experience in the tech industry. He specializes in edge computing, serverless, and platform engineering, and works with engineering teams to design secure, globally scalable architectures on CloudFront and AWS WAF. His current focus is on internet-scale systems—from global content delivery to edge security.
-
-Gabe Sin
-
-Gabe is a Senior Product Manager at AWS on the Amazon API Gateway team, focused on API management. Before AWS, he led product and strategy at a cryptocurrency exchange, where he built the company’s end-to-end analytics infrastructure on AWS, bringing the same visibility and governance to data that he now brings to APIs.
-
-Aykut Tuzunkan
-
-Aykut is a Senior Technical Program Manager at AWS, based in Seattle, with more than 15 years of experience across edge security, distributed networks, and infrastructure capacity. He owns AWS WAF’s cross-org programs, which cover protection for web applications, APIs, bots, and AI traffic. He focuses on adding new protections to AWS WAF and strengthening the ones customers rely on."
 3b03b06299c2,3b03b06299c2,2026-11-23 00:00 UTC,Product & Roadmap,,Claude Blog,AI Security; Data Security Posture Management,Article,Zero data retention with Enterprise Frontier Safeguards is now in beta,https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards,"For example, our September threat intelligence report describes an operation against roughly fifty organizations in which an AI agent divided the work of an attack among many...","Now, we're opening up EFS in public beta. In this post, we explain how EFS works in more detail, how it stays compatible with ZDR, and how businesses can join the beta program.
 
 How EFS provides automated safety monitoring with ZDR
@@ -3320,8 +3168,8 @@ Asset inventory: ChromeOS, Asimily
 Learn how to set up the Semperis connector and check out all available Tenable One connectors."
 2fd9f7f2c08c,2fd9f7f2c08c,2026-11-19 08:15 UTC,Product & Roadmap,ExtraHop,Google News: WWT,AI Security,Article,Agentic SOC Alliance launches nine CISO-led groups,https://news.google.com/rss/articles/CBMijAFBVV95cUxOTl9HcDBQSGx2eVhjTW55YUlYM0pSQzA0QVZ1MTNDRXBPQWtBY09hSURzR3dKYkc1UklHSW1fMU9wWlJNei1YZ0FkcUJuNURvY1p4aXU2dUpxcjF6eGp4MmNvcXNSZXFxYWhuT2N3bXU0NTA1Sng3Q3lzLU82Y1EzOG9SOUdUbFlIV0s5Yg?oc=5,,
 6b8eded089d3,6b8eded089d3,2026-11-19 08:00 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY US introduces Assurance Forward Deployed Engineers,https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjFCZHZtVGhMRU5PYXFUQ0RwRUJsYk5Lb1ZCVDR3YnhCSzlyTVFpWUg5T2FlbkhJamJOUS1PMHFTRkVUTlByY2U0S3l6RE5hU1RtdE8tUzJ3ay1OWG82MGM4TVZiZlBhRmJHdFVDZ3lnNkFiV2NjZE1JMlE2UEg0WS1UUXU2WUFzaGZSMGwzNXQwWktGbEszeW5COA?oc=5,,
-d89c78b50bc6,d89c78b50bc6,2026-11-18 08:00 UTC,Product & Roadmap,EY,Google News: EY,AI Security,Article,EY announces EY Agentic Cyber Defense Center to help AI-powered enterprises scale secure operations,https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWxtX3Z6Slp5N3YwV0oyWmhqNmRtOGtBVmpCaTJWQldxS3lDQmprNnNNa1FLcUxad3pHRzBsVWp6WlBkLUNNRnFXZUJMSllaSHlfRjQ2MTRObWlScDlXaC1udzlMQWh6U2NFUWRpaHc5RXJmLTlEM1A2NjliS2IyLXFCUjJjYzc3a1dKZnhxdHAzd195amRuWGJSQ0doZmNRNlRBd05vM1h1TXhwRXU5a0JmSmttQ2E4ZldocGRtV1ZqYjliLTRCUVFVWV9zWjhSOHlzdUw1LTI?oc=5,,
 6cca5c0ed5c4,6cca5c0ed5c4,2026-11-18 08:00 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,"KPMG Launches KPMG Vultron, Providing Clients with Frontier AI Cybersecurity Capabilities and Always-On Cyber Defense",https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM3ZqNW9UdENDdnFHNDFYbS1laTVIaTFUZjRyMUxTSlBQNFlST1lsYVdra2JHMl9XUFNCRVVWMVVnbFlMNENkcnpXNGstMW93aXRQRmRHOG9sa0piSy1aUHZ2aHkyRVVHSmRGLXEtaS1qZ1E?oc=5,,
+d89c78b50bc6,d89c78b50bc6,2026-11-18 08:00 UTC,Product & Roadmap,EY,Google News: EY,AI Security,Article,EY announces EY Agentic Cyber Defense Center to help AI-powered enterprises scale secure operations,https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWxtX3Z6Slp5N3YwV0oyWmhqNmRtOGtBVmpCaTJWQldxS3lDQmprNnNNa1FLcUxad3pHRzBsVWp6WlBkLUNNRnFXZUJMSllaSHlfRjQ2MTRObWlScDlXaC1udzlMQWh6U2NFUWRpaHc5RXJmLTlEM1A2NjliS2IyLXFCUjJjYzc3a1dKZnhxdHAzd195amRuWGJSQ0doZmNRNlRBd05vM1h1TXhwRXU5a0JmSmttQ2E4ZldocGRtV1ZqYjliLTRCUVFVWV9zWjhSOHlzdUw1LTI?oc=5,,
 a1301a239891,a1301a239891,2026-11-18 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,Attack Surface Discovery; Vulnerability Management,Article,Recorded Future Launches New Automation Capabilities for Tech Stack Watch List,https://www.recordedfuture.com/blog/tech-stack-automation,"The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for...","Recorded Future Launches the Tech Stack Watch List Connector
 
 Today, Recorded Future is announcing the Tech Stack Watch List Connector, an automation that helps to keep a customer’s Tech Stack Watch List in sync with the products running in their environment. The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for Microsoft Defender XDR.
@@ -3945,7 +3793,7 @@ Claude Whiteboards, Sheets, and Data work on web, desktop, and mobile. Claude Da
 
 For admins: On Team plans, all three are on by default. On Enterprise plans, Claude Whiteboards and Sheets are off by default, and Claude Data turns on by default on November 19, 2026. You can change these anytime in Organization settings > Artifacts."
 5cdd615cf138,5cdd615cf138,2026-11-09 19:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,ChatGPT Enterprise now available in AWS Marketplace,https://openai.com/index/chatgpt-enterprise-aws-marketplace,,
-b4eaceb6bf87,34f77d1a8468,2026-11-09 13:00 UTC,Product & Roadmap,,OpenAI Blog,Server & Workload Protection,Article,Introducing Control Room: Human control over AI workloads,https://openai.com/index/introducing-control-room,,
+b4eaceb6bf87,b4eaceb6bf87,2026-11-09 13:00 UTC,Product & Roadmap,,OpenAI Blog,Server & Workload Protection,Article,Introducing Control Room: Human control over AI workloads,https://openai.com/index/introducing-control-room,,
 760b3e66fbfa,760b3e66fbfa,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Anthropic News,AI Security,Article,Introducing Claude Fable 5.2 and Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2,"In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large...","We’ve upgraded Claude Fable and Claude Mythos—models that are designed to tackle the most daunting technical challenges.
 
 Claude Fable 5.2 and Claude Mythos 5.2 show improvements in areas like coding, reasoning, and vision. During prerelease testing they’ve helped our engineers complete otherwise-infeasible software migrations, designed three working electronic devices from scratch, solved two open problems in the physics of black holes, made substantial progress on robotics evaluations, and formalized the proof of Fermat’s Last Theorem in 30 hours—among many other applications we’ll discuss below.

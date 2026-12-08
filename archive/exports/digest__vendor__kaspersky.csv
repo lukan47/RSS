@@ -1,4 +1,49 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+d7f0675212f2,d7f0675212f2,2026-12-08 13:19 UTC,General Security News,Kaspersky,Kaspersky Blog,AI Security; Network Security; Cloud Risk Management; Endpoint Security,Article,Cybersecurity trends 2027: what large businesses need to know,https://www.kaspersky.com/blog/cybersecurity-trends-2027/58871/,"The key threats include: (i) attacks that exploit AI system vulnerabilities, and (ii) unauthorized access to, and leaks of, corporate data","What enterprise cybersecurity trends should you factor in when planning your security strategy and budget for 2027? A new Kaspersky report tackles that question. Drawing on research we conducted in 2026, our experts have identified five key trends that will shape the industry throughout the year ahead. Below, we look at each one, and explain what they mean for businesses.
+
+Cybersecurity becomes a strategic priority
+
+In 2027 it will be especially important for company management to involve security professionals when adopting new technologies. That way, security requirements and related costs are factored in at the planning stage, so teams don’t have to revisit decisions later because of risks nobody accounted for. SOC expertise would be especially valuable in cases like these:
+
+Migrating infrastructure to the cloud. It pays to assess in advance how such a move would affect the storage, protection, and access management of corporate data.
+
+Adopting AI tools. It’s important to determine what data new systems would be able to access, and how they’d process and transfer that data.
+
+Acquisitions or vendor onboarding. The security team should help assess the risks that come with granting third-party users and systems access to corporate infrastructure.
+
+Businesses move to integrated cybersecurity management
+
+Companies will keep moving away from fragmented cybersecurity tools toward integrated platforms. Experience shows that effectively protecting large-scale infrastructure without integrated platforms is nearly impossible.
+
+Firewalls, cloud security solutions, endpoint protection, and network traffic analysis tools all collect and classify data differently, and each needs its own configuration and extra integrations. As a result, security professionals managing a company’s cybersecurity have to manually cross-reference data from each standalone product.
+
+An integrated platform lets security teams coordinate their actions, merge data from different systems, and monitor threats centrally – while specialized tools stay in place to protect individual infrastructure components. For example, Kaspersky Next XDR Expert combines EPP, EDR, XDR, and SIEM capabilities for maximum visibility and faster threat detection.
+
+Investments focus on expertise, technology, and resilience
+
+Corporate cybersecurity spending will keep growing. A major driver is the adoption of AI and automation, which calls for additional security controls. Investment is also being increased to cover cloud migration, growing volumes of confidential data, and the cost of recovering from cyber-incidents.
+
+Organizations will spend the extra investment on hiring more security professionals, deploying technologies to protect data, networks, and cloud infrastructure, and improving threat detection and incident response systems. Organizations will also pay particular attention to employee training and to making their infrastructure more resilient to cyberattacks.
+
+AI becomes a serious cybersecurity threat
+
+AI-related risks will keep emerging no matter how a company adopts the technology: through cloud services, on-premises models, or in-house solutions. The key threats include: (i) attacks that exploit AI system vulnerabilities, and (ii) unauthorized access to, and leaks of, corporate data.
+
+Shadow AI compounds the problem: these are tools the security team hasn’t approved. Employees may access these tools through personal accounts – including free ones – moving confidential data outside the organization’s controlled perimeter.
+
+AI governance: from adoption to control
+
+In 2027, control over AI use will become especially important for large companies. Businesses will need to draw up a list of approved AI tools, and set rules for how those tools handle corporate data. Enforcing these rules will require technical restrictions, monitoring of AI service usage, and additional staff training.
+
+Before developing new rules, it’s important to find out which AI tools the company already uses and for what tasks. Kaspersky experts say that’s where building an AI oversight program should start.
+
+“The first step is always observability and taking an inventory of the AI tasks and workloads in the company, which becomes the base for the subsequent decision: what to allow, what to restrict, and how to enforce it. Both traditional and emerging AI-specific cybersecurity solutions are relevant when you need to support such an AI transformation in a safe way.”
+
+Vladislav Tushkanov, Group Manager at the Kaspersky AI Technology Research Center
+
+What large businesses should prepare for in 2027
+
+In the coming year, companies will need to focus on integrating security solutions, developing their security teams, and controlling AI use. To learn more about these and other corporate cybersecurity trends, read the full report: Five cybersecurity trends shaping enterprises in 2027."
 fb6f36675917,fb6f36675917,2026-12-08 07:05 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Other/General,Article,Kaspersky Security Bulletin 2026. Statistics,https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/,"All statistics in this report come from Kaspersky Security Network (KSN), a global cloud service that receives anonymized information from components in our security solutions...","All statistics in this report come from Kaspersky Security Network (KSN), a global cloud service that receives anonymized information from components in our security solutions voluntarily provided by Kaspersky users. Millions of Kaspersky users around the globe assist us in collecting information about malicious activity. The statistics in this report cover the period from November 2025 through October 2026.
 
 During the reporting period:
@@ -3576,61 +3621,6 @@ UUID: df1941c5-fe89-4e79-bf10-463657acf44d – \PIPE\efsrpc
 Protocol: ncacn_np
 
 Addr [truncated for CSV - full text is in the JSON export]"
-5913c17598ef,8a5b2b8f1669,2026-11-16 07:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,Endpoint Security,Article,The Retadup worm revives from old USB drives to download CoffeeLoader | Kaspersky official blog,https://www.kaspersky.com/blog/retadup-worm-resurrected-brings-coffeeloader-infections/56677/,"At first glance, the risk of malware seems close to zero","Mass-distributed malware usually spreads in short-lived waves. Cybersecurity companies typically catch any given malware sample within hours or days, so malware creators have to keep churning out new versions. The same goes for command-and-control (C2) servers on the internet, which send instructions to malware and receive stolen data back. And these servers change very often, because hosting providers block the old addresses.
-
-So what happens when you fire up a really old computer, or plug in a thumb drive that has spent five years gathering dust on a shelf? At first glance, the risk of malware seems close to zero. You’d think that after all these years, every antivirus product has every Trojan pegged, and the C2 servers have been sent to the scrapyard. The reality isn’t so simple, and you really can’t afford to let your guard down. A recent example — the Retadup malware — shows exactly why.
-
-The rise and fall of Retadup
-
-One threat that may well be lurking on an old USB stick is the Retadup computer worm. This malware was widespread in 2017. It was written with AutoIt — a legitimate, popular automation tool. When launched, the worm copies itself to every connected flash drive and external disk as hidden files and shortcuts (LNK files). If you plug that drive into a new computer and click the shortcut, the worm sets up shop there, and the cycle starts all over again.
-
-Every computer infected with Retadup was drafted into a botnet that could download and run additional malware on the operator’s command.
-
-In 2019, French law enforcement took the botnet down. The National Gendarmerie seized the C2 servers and used them to tell every bot to self-destruct. As soon as an infected computer checked in with the server for new commands, it was instructed to wipe the worm from the system. Soon after, more than 850 000 computers were disinfected, and the botnet effectively ceased to exist.
-
-Retadup rises from the grave
-
-Every online computer infected with Retadup was disinfected in 2019. But infected flash drives could well have kept copies of the worm. The worm could also have survived on computers that had no internet access or were simply switched off for the duration of the French operation. As it turns out, there were quite a few of these cases.
-
-In 2024, someone started re-registering the domain names that Retadup’s C2 servers once used. When the previous owner stops renewing and paying for a domain name, it eventually becomes available to anyone. Hosting providers’ blocks on expired domains get lifted too. Attackers often take advantage of this. But this time they didn’t grab the name of a popular brand. They went for C2 server names known since 2019, such as alphanoob and radnewage in the .com top-level domain. A Retadup C2 server was then relaunched on these re-registered domains. It could’ve been the worm’s original author or another attacker, since Retadup’s command set and encryption type are very simple.
-
-Now, as soon as someone plugs an infected USB stick into a computer, the old copy of the worm launches, knocks on the C2 server’s door, and… gets a valid response! The response tells the bot to download additional malware. At the moment, that is the far more modern CoffeeLoader.
-
-Of course, what’s left of the botnet is a shadow of its 2019 self. Still, in the first nine months of 2026, Kaspersky products blocked about 15 000 Retadup infection attempts. The worm has been detected primarily in Peru, Angola and Russia.
-
-A coffee nobody ordered
-
-CoffeeLoader, which hitches a ride on Retadup, shows how much more sophisticated cybercriminals’ tools have become. Its end goal is also to download more malware. But first it has to dig in on the infected system and stay under the radar. To do that, CoffeeLoader arrives as a chain of encrypted code fragments, which use graphics card functions to decrypt themselves. This helps the malware slip past detection methods that run a suspicious file in a virtual environment (a sandbox). This detection technique is often used by malware analysts and cybersecurity teams at large companies. If CoffeeLoader successfully decrypts all of its initial components, it adds itself to system startup, and modifies the registry so the user can’t remove the component that launches automatically. After that, CoffeeLoader receives encrypted, digitally signed commands from the server. These let it download and run any other software the attackers want — like infostealers or ransomware.
-
-How to protect yourself from retro malware
-
-The age of a flash drive or computer is no indication of how safe it is. Old malware can lie dormant for years until someone runs it, and then roll out the red carpet for far more modern threats. So before you dig through your digital archives, take a few precautions.
-
-Install updates for your operating system and security software, and update your antivirus databases.
-
-Use a comprehensive security suite on all your computers — including Macs and Linux machines. We recommend Kaspersky Premium, which successfully blocks attacks by Retadup and CoffeeLoader, among other threats.
-
-Turn off autorun for removable media. An autorun infection may seem a relic of the last century, but it is still going strong.
-
-Scan the flash drive before opening any files. Run a full antivirus scan on the drive first, and only then browse its contents. Don’t turn off your protection just because it’s blocking a file you “really need” to open.
-
-Don’t trust file icons. A shortcut with a folder icon isn’t necessarily a folder. Make file extensions visible. If you’re not sure what they’re for, don’t run shortcuts (LNK), applications, or scripts from old drives.
-
-Don’t rush to connect an old computer to the internet. Check it first — for example, with a bootable antivirus drive created on another computer that you know is clean.
-
-Keep backups of your important data separate. At least one copy should be out of reach of your main computer, so it can’t be changed from there — for example, on an external drive that stays unplugged. That copy will be your safety net if ransomware does get onto your computer.
-
-Let’s dust off a few more old-school malware families. Who knows, maybe they’re not as outdated as they seem.
-
-ILOVEYOU: the virus that loved everyone
-
-ZCryptor: the conqueror worm
-
-The chronicle of WannaCry
-
-Malware wrapped in Cyberpunk 2077
-
-Five tips for protecting yourself from ransomware"
 8a5b2b8f1669,8a5b2b8f1669,2026-11-16 07:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Endpoint Security,Article,A USB worm’s second life: Retadup spreading CoffeeLoader,https://securelist.com/retadup-delivers-coffeeloader/121908/,"dll' = [080000000000000000000000] Once persistence is established, the malware launches one of several processes (dllhost","In August 2026, we detected a new variant of the CoffeeLoader malware in the wild. On launch, the NSIS-based installer executable dropped a file named 7z.dll into a temporary directory and ran it through rundll32.exe. The 7z.dll file was a patched version of the original library of the popular 7-Zip archiver. Part of its code had been replaced with malicious self-decrypting shellcode that turned out to be a new version of the Armoury packer. This packer was also previously used in the CoffeeLoader Trojan.
 
 New Armoury variant

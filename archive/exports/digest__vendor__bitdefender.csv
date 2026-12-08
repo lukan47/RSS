@@ -1,4 +1,73 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+6e2083bed778,928c66a1f8c7,2026-12-08 16:33 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Vulnerability Management,Article,Technical Advisory: Critical Remote Code Execution Chain in TeamViewer Clients (CVE-2026-125690),https://businessinsights.bitdefender.com/technical-advisory-critical-rce-chain-in-teamviewer-clients-cve-2026-125690,"GravityZone customers should watch for Advanced Threat Control alerts that involve a TeamViewer executable, in particular a process that TeamViewer launched, because that is...","[CRITICAL] | CVSS 10.0 | No exploitation reported | Patch immediately
+
+TL;DR
+
+Bitdefender GravityZone Risk Management is detecting thousands of companies still running vulnerable TeamViewer versions after the fix was released. CVE-2026-125690 is a chain of vulnerabilities that lets an unauthenticated attacker run code on a machine over the network, with no user interaction, and it carries the maximum severity score of 10.0. Update every desktop TeamViewer client to version 15.84.7 or later. No exploitation has been reported or seen in our telemetry, but TeamViewer is temporarily withholding technical details. For exact remediation steps including how to identify affected systems and assess for prior compromise, see What To Do below.
+
+Advisory History
+
+8 December 2026: Initial advisory. TeamViewer has released fixed versions for all affected clients. It is withholding technical details for now.
+
+Situation
+
+TeamViewer disclosed the flaw on 7 December 2026 in its security bulletin (TeamViewer, “TV-2026-1017”, December 2026) and rated it Critical. It was reported through TeamViewer’s bug bounty program, not discovered during an attack.
+
+The CVE record (CVE.org, “CVE-2026-125690”, December 2026) describes “a chain of vulnerabilities in TeamViewer Remote, Tensor and ONE clients” that “could allow an unauthenticated attacker to achieve remote code execution (RCE).” Remote code execution means the attacker can run commands of their choosing on the target machine. Unauthenticated means they need no account or password. TeamViewer states that TeamViewer DEX, TeamViewer Frontline and TeamViewer Engage are not affected by this vulnerability.
+
+TeamViewer says it has no indication that the chain has been exploited. Bitdefender telemetry shows no active abuse as of publication, and the US government’s Known Exploited Vulnerabilities (KEV) catalog, CISA’s list of flaws with confirmed attacks, does not list it. TeamViewer says it is withholding technical details temporarily to reduce the risk of exploitation.
+
+How it’s Exploited
+
+CVSS, the industry-standard 0 to 10 severity scale, gives this flaw a 10.0 because every condition that makes attacks easy applies at once. The attacker reaches the client over the network and needs no credentials, and nobody at the keyboard has to accept a prompt. The score also flags a “changed scope,” meaning a successful attack can reach beyond the TeamViewer client into the rest of the system.
+
+Every TeamViewer Remote, Tensor or ONE client below its fixed build is exposed, including desktop Full Client, Host, QuickSupport and Portable builds. Host installs accept incoming connections with nobody at the machine. QuickSupport, a small app a user runs for a single support session, and Portable, which runs without installation, leave no entry in a normal software list, so they are the easiest copies to forget.
+
+No attacks are reported, so the urgency comes from severity and timing. Remote management tools are a favorite target: in Bitdefender’s analysis of nearly 3 billion tool executions across more than 5,500 organizations, some widely used remote management tools showed abuse ratios 20 to 60 times higher than the baseline for all tools (The Use & Abuse of Trusted Tools). Flaws like this one also sit at the start of the ransomware playbook. Attackers prioritize high-severity vulnerabilities that lead to remote code execution, build automated scanners as soon as one is known, and often compromise vulnerable systems as soon as proof-of-concept code is published (Stopping Ransomware: A Technical Deep Dive into Attack Vectors & Mitigation Strategies). Security companies and cybercriminals are both watching them closely. We assess that once technical details become public, a working exploit for an unauthenticated, maximum-severity flaw will follow quickly, so the safest time to patch is before they are out. Severity and affected versions are vendor-confirmed, no exploitation has been observed, and the speed of weaponization is our assessment.
+
+If you have confirmed exposure, skip ahead to What To Do.
+
+How it Works
+
+The only public description is the CVE record’s: a chain of vulnerabilities in TeamViewer clients that leads to unauthenticated remote code execution. The affected components, the root cause, and the exploit path are not public. This section will be updated if technical details are released.
+
+What To Do
+
+The steps below expand on the immediate actions summarized in the TL;DR.
+
+1. Identify Exposure
+
+On a single machine, check the version in the client’s About dialog or in the operating system’s installed-programs list. The exact location varies by operating system and client type, so use TeamViewer’s documentation if you cannot find it. Any desktop client (Full Client, Host, QuickSupport and Portable on Windows, macOS, Linux and ARM) below 15.84.7 is affected.
+
+Some organizations still run legacy clients: older TeamViewer versions, namely 15.64 (the Windows 7 and 8 version), 14.7 and 13.2. TeamViewer has released a separate fixed build for each of them, but they are legacy software and should be moved to a current version where possible. The mobile apps, Assist AR products and the Android SDK also have their own fixed builds. The full list of affected products and fixed versions is in the official TeamViewer advisory.
+
+Regular deployments. Across many machines, use software inventory, the list of applications your management console collects from every managed endpoint. GravityZone Endpoint Risk Management does this proactively: it scans managed endpoints through the installed agent, matches the installed TeamViewer version against this CVE, and warns you about every vulnerable installed client without anyone having to look.
+
+Image: Risk Management Vulnerabilities view showing TeamViewer 15.84.6 matched to CVE-2026-125690
+
+Copies Risk Management cannot see. Risk Management detects regular, installed TeamViewer deployments only. Portable and QuickSupport copies run without being installed, so they will not appear in its results. If that is a concern, look on file shares, in download folders and on technician USB drives, and use Live Search in GravityZone to look for TeamViewer files or processes across your endpoints right now. To look back at what has already happened, use Historical search in GravityZone, which queries recorded endpoint events such as process launches and file activity. A query such as process.name:""TeamViewer.exe"" OR process.name:""TeamViewerPortable.exe"" OR file.name:""TeamViewerPortable.zip"" OR file.name:""TeamViewer.exe"" shows where TeamViewer has run or been downloaded, including copies that are not installed.
+
+Image: Historical search view showing the TeamViewer query and its results
+
+2. Patch or Mitigate
+
+Update every affected client to the latest available version, which is TeamViewer’s stated fix. No workaround replaces the update. If a machine no longer needs TeamViewer, uninstall it.
+
+3. Assess for Prior Compromise
+
+There are no known indicators of compromise and no reported exploitation, so no check can confirm whether this flaw was used against you. As general hygiene, review TeamViewer connection logs and session history for unexpected incoming sessions, and use Historical search to check whether TeamViewer has launched any unfamiliar processes. This is a routine review, not a way to detect this flaw.
+
+4. Monitor Ongoing
+
+Enable automatic updates on every TeamViewer client you keep. Add TeamViewer to your regular software inventory reviews so that copies installed outside central IT get found. GravityZone customers should watch for Advanced Threat Control alerts that involve a TeamViewer executable, in particular a process that TeamViewer launched, because that is where we would expect exploitation of this flaw to show up. Check this advisory again when technical details are released.
+
+GravityZone Coverage
+
+Finding exposed TeamViewer clients with Risk Management, Live Search and Historical Search is covered in Identify Exposure above.
+
+Bitdefender managed detection and response (MDR) uses software inventory data to scope its hunting campaigns, so keep inventory current in GravityZone and in customer questionnaires for MDR Plus customers. MDR is also monitoring for unexpected processes launched from TeamViewer.exe, as well as common attacker behaviors that occur post-exploit, regardless of the technique used.
+
+Detection and prevention: We do not claim that any GravityZone layer blocks exploitation of this flaw, because the mechanism is not public and we have not tested against it. What we can say is how the relevant layer works. Advanced Threat Control (ATC), part of Process Protection, judges what a process does, not whether the program is trusted. Remote code execution through TeamViewer typically means TeamViewer would launch another process on the machine. TeamViewer itself is a trusted program and not the malicious one, so a signature scan has nothing to flag; however, ATC evaluates the process it launches and what that process does. In cases like this, where a trusted process could be used for remote code execution, ATC is typically what we monitor most closely, and it gives us early warning signs, even for true zero-days."
 137a99ace5de,137a99ace5de,2026-12-07 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security; Identity Security Posture Management,Article,ZDI-26-1200: InfiniFlow RAGFlow Sandbox Executor Manager Missing Authentication Remote Code Execution Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1200/,Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow,"Vulnerability Details
 
 This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is not required to exploit this vulnerability.

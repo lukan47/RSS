@@ -1,4 +1,21 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+d281d02bb572,d281d02bb572,2026-12-08 14:05 UTC,"Attacks, Breaches & Threat Intel",Aqua Security,Aqua Security Blog,Server & Workload Protection; Network Security,Article,Post-Quantum Cryptography: How Do You Know Where Your Cloud Workloads Are Exposed?,https://www.aquasec.com/blog/post-quantum-cryptography-how-do-you-know-where-your-cloud-workloads-are-exposed/,"Payment terminals, IoT gateways, mainframe integrations and older Java or vendor runtimes often support only TLS 1","Why Is Moving to TLS 1.3 Not Always Straightforward?
+
+Much of the practical guidance starts at the network edge, and for good reason. The NSA describes upgrading TLS servers as one of the quickest ways to reduce exposure, and the hybrid post-quantum key exchange methods now being deployed are defined only for TLS 1.3. Servers that stay on TLS 1.2 cannot use them.
+
+But “just move to TLS 1.3” is not a realistic instruction for every organization, and we should be honest about that:
+
+Inspection and monitoring. TLS 1.3 removed static RSA key exchange, so the passive decryption that many security and compliance tools relied on no longer works. Organizations in regulated sectors, financial services in particular, have built monitoring, fraud and data loss prevention controls on that visibility, and changing them takes time.
+
+Some firewalls, TLS inspection proxies and SSL offloaders still don’t handle TLS 1.3 well. Some abort the handshake when they see the new hybrid key exchange identifiers instead of ignoring them, and the larger hybrid handshake can expose fragile network paths.
+
+Legacy and embedded clients. Payment terminals, IoT gateways, mainframe integrations and older Java or vendor runtimes often support only TLS 1.2. You don’t control when your partners and customers upgrade.
+
+Library and platform versions. Hybrid post-quantum groups need recent crypto libraries, such as OpenSSL 3.5 or later. A proxy or ingress controller built against an older library may accept a configuration and silently never offer post-quantum key exchange.
+
+The guidance recognizes this. Where TLS 1.3 isn’t yet possible, the NSA’s interim advice is to use TLS 1.2 with the strongest available algorithms, record those servers in a mitigation plan, isolate what can’t be upgraded and monitor it. NIST is also revising its TLS guidelines (SP 800-52) to tighten TLS 1.2 rather than ban it overnight.
+
+This is exactly where a runtime view earns its keep. Knowing which connections actually negotiate TLS 1.2, with which cipher suites and which counterparties, turns a blanket mandate into a sequenced plan. You can move the services you control first, run hybrid where clients support it and document a dated exception, with compensating controls, for the rest."
 0ad91711fb89,0ad91711fb89,2026-12-04 14:34 UTC,"Policy, Legal & Compliance",Aqua Security,Aqua Security Blog,Other/General,Article,How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?,https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/,How does Aqua Assist complement Aquasec Support,"How does Aqua Assist complement Aquasec Support?
 
 Aqua Assist extends the ways you can engage with our Support team. You can explore product guidance independently through the Success portal and, when you need additional assistance, ask Aqua Assist to initiate a new support case directly from the conversation. Describe the issue. Explain the behavior and provide relevant environment details.

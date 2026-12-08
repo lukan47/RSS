@@ -1,5 +1,46 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
 2b1fb587602a,2b1fb587602a,2026-12-08 06:52 UTC,General Security News,CrowdStrike,Google News: Trellix,Endpoint Security,Article,Top 10 CrowdStrike Alternatives (Antivirus Software) in 2027,https://news.google.com/rss/articles/CBMidkFVX3lxTE9pZWlYMTJiVHQ0R0xnaF9fYTVpa2dQbk4xcEd3eDB5bFh5S2ZvSUVEMGdHTGNseGhOMVdLQU8zMThtNEhyQmszVmJXNEpRS3NtMk4zMGlXVXBoMUVfcUFNdGNfSHpaNG8yakJZWVZHeEt0Mm9iS2fSAXZBVV95cUxPaWVpWDEyYlR0NEdMZ2hfX2E1aWtnUG5OMXBHd3gweWxYeUtmb0lFRDBnR0xjbHhoTjFXS0FPMzE4bTRIckJrM1ZiVzRKUUtzbTJOMzBpV1VwaDFFX3FBTXRjX0h6WjRvMmpCWVlWR3hLdDJvYktn?oc=5,,
+3293b7383f6d,3293b7383f6d,2026-12-08 00:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike Blog,AI Security,Article,CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense,https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/,"AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted","Attackers are not waiting for defenders to catch up. AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted. Closing the gap requires answering fundamental scientific questions about how autonomous defense systems should work. This requires academic and industry partners to build together.
+
+CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university security and privacy research institutes. By combining shared knowledge, research direction, and strategy, CMU and CrowdStrike aim to accelerate progress on problems neither could solve independently.
+
+Why Carnegie Mellon
+
+CMU's faculty includes influential researchers in both cybersecurity and computer science, and the Cyber Autonomy Initiative brings those disciplines together the way the current moment demands. CyLab consistently produces research that is critical to practitioners. Incalmo is a recent example of work that sits squarely at the intersection of AI and real-world cyber defense.
+
+""We've been impressed by the research coming out of the university and how closely it aligns with our own R&D and what we're seeing in the real world,"" said Sven Krasser, CrowdStrike's Chief Research Officer. ""I'm very optimistic about what we can accomplish together.""
+
+What CrowdStrike Brings
+
+CrowdStrike brings operational knowledge earned by protecting customers against real adversaries every day, alongside advanced AI capabilities purpose-built for cybersecurity. The CrowdStrike Cyber Superintelligence Lab, announced in September 2026, is where this research lives.
+
+CrowdStrike SafeMind, an AI factory producing post-trained models and purpose-built harnesses, uses adversarial co-evolution to continuously pit two specialized models against each other. Red Tempest simulates attacks and finds weaknesses. Blue Solano develops defensive responses. Each iteration makes both systems stronger.
+
+This operational depth helps CMU researchers ground their work in the constraints that determine whether emerging security technologies can be deployed: speed, accuracy, cost, and scalability.
+
+The Hard Problems Ahead
+
+What makes this partnership valuable is what neither organization can answer alone. The field still lacks consensus on foundational problems: What does a properly designed cyber range look like that is representative of real networks and their weaknesses? Which benchmarks measure progress in cyber defense, rather than convenient proxies? How should defensive AI systems approach recursive self-improvement?
+
+These are unsolved problems with direct consequences for how the next generation of defensive tools gets built. CyLab Cyber Autonomy Initiative co-director Lujo Bauer, a professor of Electrical and Computer Engineering at CMU, explains: ""We need to understand how these systems behave in complex, real-world environments and how they can be deployed safely, reliably, and effectively.""
+
+Vyas Sekar, the initiative's other co-director and the Tan Family Professor of Electrical and Computer Engineering, frames the shared goal: ""One of our central goals is to move beyond isolated demonstrations of AI capabilities and understand how autonomous attackers and defenders interact in realistic, complex systems.""
+
+Building What Defenders Need
+
+The cybersecurity industry needs longer-term foundational research guided by what is happening in the field. CrowdStrike sees this partnership as a way to do both: Contribute the operational grounding that makes academic research immediately relevant, and benefit from the scientific rigor that turns promising ideas into durable capabilities.
+
+""This isn't a problem that any one organization can solve alone,"" Krasser said. ""It's a team effort.""
+
+Additional Resources
+
+Learn more at the Cyber Superintelligence Lab Research Hub
+
+Recent research: How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale
+
+Recent research: Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models
+
+Additional research: When AI Guardrails Expose Vulnerabilities"
 e29ccef6a8d5,e29ccef6a8d5,2026-12-07 00:00 UTC,"Attacks, Breaches & Threat Intel",CrowdStrike,CrowdStrike Blog,AI Security; Threat Intelligence; Identity Security Posture Management; Data Security Posture Management,Article,LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities,https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/,"Because each intrusion appeared bespoke, the three attacks could only be linked to a single threat actor through the consistency of the exploited software, overlapping C2...","Three intrusions. Five days. Each faster and more technically complex than the last. All supported by LLM-assisted workflows.
 
 Between October 4 and October 9, 2026, CrowdStrike Counter Adversary Operations observed an unknown threat actor operating with LLM assistance across three successive compromises of Apereo Central Authentication Service (CAS),1 an open-source single sign-on (SSO) solution widely deployed across enterprise environments. The threat actor adapted to each environment in real time and executed at machine speed.
@@ -511,97 +552,6 @@ Securing AI Where It Runs
 As AI agents gain greater autonomy, access sensitive data, and take action across enterprise systems, organizations need more than traditional security controls. They need visibility into agent behavior, the ability to detect threats in real time, and controls to prevent risky actions from causing harm.
 
 CrowdStrike Falcon® Guardian helps organizations secure AI where it runs by discovering and governing AI agents, detecting and stopping threats at runtime, and tracing activity from prompt to action to impact."
-c19824c710bf,c19824c710bf,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",CrowdStrike,CrowdStrike Blog,Identity Security Posture Management; Data Security Posture Management; Email and Collaboration Security,Article,How Session Token Theft Works and How CrowdStrike Stops It,https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/,"According to the CrowdStrike 2026 Threat Hunting Report, initial intrusions involving voice phishing (vishing) doubled in the first half of 2026 compared with the second half of...","Consider this hypothetical scenario: An employee receives a call from an attacker who claims to be IT support and says there's an urgent problem with their account. To resolve it, the employee must verify their identity. They follow a link to a replica of the company's sign-in page, enter their credentials, and complete a multifactor authentication (MFA) challenge.
-
-The sign-in succeeds, and the attacker has the employee’s authenticated session. The employee continues working, none the wiser.
-
-This is session token theft, a technique that lets adversaries impersonate authenticated users without needing their passwords or another MFA challenge. The CrowdStrike Counter Adversary Operations team has observed adversaries including CORDIAL SPIDER and SNARKY SPIDER use this technique to compromise corporate SaaS accounts. In some cases, attackers can begin exfiltrating sensitive data within minutes of gaining access.
-
-Here's how these attacks work, why authentication alone isn't enough to stop them, and how CrowdStrike’s browser security, delivered through the CrowdStrike Falcon® platform, aids in defense.
-
-What Is Session Token Theft?
-
-After an employee signs in, applications use session information to recognize subsequent requests: Session cookies maintain browser sessions, access tokens authorize access to resources, and refresh tokens can obtain new access tokens. These artifacts act as digital proof that an employee has already been authenticated so they can access applications and resources without repeatedly entering credentials or completing MFA challenges.
-
-Session token theft is a technique in which an attacker steals a valid authentication token or session cookie. Attackers can use these stolen tokens to impersonate legitimate users, hijack their authenticated sessions, and potentially access applications without needing a password or another MFA challenge.
-
-For example, an adversary-in-the-middle (AiTM) phishing page can intercept session cookies during authentication. If the stolen session artifact is still valid and can be replayed, the attacker may gain access to corporate applications as the authenticated user. This form of session hijacking turns the application's trust in an authenticated session against the user. Whether it succeeds depends on the token's scope, expiration, and security protections such as device binding.
-
-A typical session theft attack using AiTM phishing follows five steps:
-
-The attacker sets the trap: A lure such as a phishing email, text, or IT support call directs the employee to a convincing fake sign-in page.
-
-The victim authenticates: The malicious page acts as a reverse proxy, relaying credentials and MFA interactions to the legitimate identity provider.
-
-The attacker captures the session: The proxy intercepts session cookies or authentication tokens exposed during the exchange.
-
-The attacker reuses the token: With a valid session artifact, the attacker attempts to access corporate applications without another MFA challenge.
-
-Access leads to compromise: The attacker can steal data, change account settings, or establish persistence by registering another authentication method.
-
-AiTM phishing isn't the only route. Infostealers can harvest session material from compromised devices, or malicious browser extensions can expose authentication data.
-
-Challenges in Defending Against Session Token Theft
-
-Once a session is established, subsequent requests may appear legitimate even when an attacker is using stolen authentication material.
-
-Authentication and in-session protection address different parts of the problem. Phishing-resistant MFA, including FIDO2 security keys and passkeys, can stop many reverse-proxy phishing attempts. However, it doesn't automatically protect session artifacts stolen later from a compromised device.
-
-Traditional URL filtering also has limitations. Previously unseen phishing domains and pages that change behavior after loading can evade URL-based decisions. What happens inside the page matters as much as its address.
-
-CORDIAL SPIDER and SNARKY SPIDER: Fake IT Support Enables Data Theft
-
-The threat is growing. According to the CrowdStrike 2026 Threat Hunting Report, initial intrusions involving voice phishing (vishing) doubled in the first half of 2026 compared with the second half of 2025. This is a broader vishing trend, not a measurement of session token theft alone, but it highlights the growing use of social engineering to compromise trusted access.
-
-In April 2026 research, CrowdStrike documented how CORDIAL SPIDER and SNARKY SPIDER used vishing to impersonate IT support personnel and direct employees to fraudulent single sign-on (SSO) portals.
-
-These AiTM sites captured credentials and active session tokens while relaying authentication to legitimate identity providers. The attackers then used compromised SSO identities to access connected SaaS applications, including Microsoft SharePoint and other repositories of sensitive corporate information.
-
-The intrusions went beyond initial access. CrowdStrike observed attackers registering their own MFA devices to maintain access. SNARKY SPIDER almost exclusively enrolled Android emulators as authentication devices and created inbox rules that automatically deleted security notifications. Both adversaries also searched SaaS applications for sensitive information, including contracts, credentials, and internal infrastructure documentation.
-
-Speed made these attacks particularly dangerous. In one documented SNARKY SPIDER intrusion, the adversary progressed from account takeover to data theft in under five minutes, demonstrating how quickly compromised SSO access can lead to a data breach.
-
-WARP PANDA: Session Theft Beyond Cybercrime
-
-Session theft isn't limited to financially motivated adversaries. CrowdStrike Counter Adversary Operations documented China-nexus adversary WARP PANDA obtaining session tokens, likely through stolen browser files, and tunneling traffic through BRICKSTORM implants to replay sessions and access Microsoft 365. In the observed activity, the adversary downloaded sensitive SharePoint files related to network engineering and incident response. CrowdStrike also documented WARP PANDA registering a new MFA device for persistence in another intrusion.
-
-Unlike AiTM phishing, this approach can exploit authentication material already present in the browser environment. It demonstrates why protecting users during initial authentication is not enough.
-
-Tycoon2FA: Session Hijacking at Scale
-
-Phishing-as-a-service platforms make session theft accessible to criminals without specialized infrastructure. Tycoon2FA used fake Microsoft 365 and Google sign-in pages to intercept credentials and session cookies through AiTM techniques, enabling attackers to access victims' cloud accounts.
-
-On March 4, 2026, Europol and law enforcement authorities from six countries seized 330 domains supporting Tycoon2FA, but the disruption was temporary. CrowdStrike Falcon® Complete responded to at least 30 suspected Tycoon2FA-enabled phishing incidents between March 4 and March 6, and observed campaign activity return to pre-disruption levels. The Tycoon2FA platform continued to support cloud compromises despite the takedown.
-
-Disrupting phishing infrastructure can slow adversaries, but organizations still need defenses against the underlying session theft techniques.
-
-How CrowdStrike Stops Session Token Theft
-
-Session theft crosses the browser, endpoint, identity, and SaaS environments. It can begin with a phishing page, continue through token interception, and end with unauthorized application access or data theft. Each stage creates another opportunity to interrupt the attack.
-
-CrowdStrike Falcon® Seraphic® Enterprise Browser brings browser security into browsers employees already use, without requiring a dedicated enterprise browser. As part of the Falcon platform, it helps protect the session where employees authenticate, access applications, and handle sensitive information.
-
-Before token capture: Block sophisticated phishing. Falcon Seraphic Enterprise Browser analyzes risk signals as pages render to identify zero-hour phishing, reverse-proxy attacks, and other malicious webpages that can evade URL-based filters. Pages identified as malicious are rendered in read-only mode, preventing credential entry and disrupting the phishing flow before a session is captured.
-
-During the session: Safeguard authentication material. Falcon Seraphic Enterprise Browser encrypts session tokens locally and continuously assesses behavior, device posture, and risk. Context-aware, Zero Trust policies allow organizations to restrict browser access or actions as conditions change.
-
-At the extension layer: Control risky add-ons. Browser extensions with excessive permissions create opportunities to expose authentication information. Falcon Seraphic Enterprise Browser inventories extensions, analyzes reputation and behavior, and enforces policies to block high-risk or unsanctioned extensions before they can threaten corporate data.
-
-Across the Falcon platform: Connect signals to stop breaches. Browser telemetry comes together with endpoint, identity, and SaaS signals in the Falcon platform. This shared context helps security teams identify suspicious session activity, investigate attacks across environments, and contain threats before they lead to data theft. Analysts work from a single view, which enables faster investigations, quicker containment, and fewer stolen sessions that turn into breaches.
-
-The Takeaway
-
-Session token theft shows why authentication alone cannot secure modern work. Attackers who obtain valid session material can abuse trusted access without winning another sign-in challenge.
-
-Organizations need browser security that interrupts phishing, protects active sessions, governs extensions, and controls sensitive data interactions, backed by identity and endpoint detection. With Falcon Seraphic Enterprise Browser as part of the Falcon platform, CrowdStrike helps protect the browser session and investigate attacks that extend beyond it.
-
-Additional Resources
-
-Learn more about Falcon Seraphic Enterprise Browser.
-
-Discover how Falcon Seraphic Enterprise Browser stops web attacks.
-
-Get more details in the CrowdStrike Falcon Seraphic Enterprise Browser data sheet."
 bffc61b6d930,bffc61b6d930,2026-11-26 05:15 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,Can CrowdStrike integrate Zscaler into a truly unified platform?,https://news.google.com/rss/articles/CBMirwFBVV95cUxPZldRenJ3QmFoV2lYX3RSQ0JFbzhMSzZQd1BiU1BpaDFrOHFqSV9BTmRFTDVNVWtJRmRPZkU2RGJEU0w3VXVNNDIzMUQydXpwZmRkcmlRaTMwelFxWUdPSE9VSTVnVmFVWFlXeUV1MElqbjRmSHpxT2RtX0NQVHJ3LUpWOXJrTGpxZ21uTFhNNjNIWV9VaDUzX0dnLUI1WmRaOVF5MklfTDkxTjRZZU9R?oc=5,,
 be138960c1d2,be138960c1d2,2026-11-23 21:21 UTC,General Security News,CrowdStrike,Dark Reading,AI Security,Article,CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal,https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal,,
 888c49c85b76,01a166578d5b,2026-11-23 15:15 UTC,General Security News,CrowdStrike,Infosecurity Magazine,AI Security; Network Security; Zero Trust Secure Access,Article,CrowdStrike to Acquire Zscaler in Record $44 Billion Deal,https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/,"The news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike’s Project QuiltWorks, an industry-...","Cybersecurity giant CrowdStrike has announced its intention to acquire cloud-based security firm Zscaler for approximately $43.9bn. If concluded, the transaction will represent the biggest ever acquisition in the cybersecurity market.
@@ -633,4 +583,5 @@ Additionally, the data from CrowdStrike’s Falcon and Zscaler’s Zero Trust Ex
 The news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike’s Project QuiltWorks, an industry-wide initiative which aims to improve information sharing and coordinated defense against AI-powered cyber threats.
 
 In 2026, CrowdStrike has expanded its portfolio through several acquisitions, including identity management startup SGNL, acquired early in the year for approximately $740m, and AI security specialist Pangea, which it acquired on September 16 for a reported $260m."
+5ff2b294cd84,5ff2b294cd84,2026-11-23 08:00 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,CrowdStrike-Zscaler Deal Is A ‘Defining Moment’ For Cybersecurity Market: Partners,https://news.google.com/rss/articles/CBMiugFBVV95cUxNUV90Y2hZMFVyMG9nLXcxSWRWY0xtMV9tTlFzd2NNSl9EQnk0TTgtQ3BvOG5zUDNTQ1NsNWgyUmdsRnRBUFI1VjlMMG9HZUVudHFNMmU1SFJ1SFN6R2xLQ2JTZW1rQmd5UHhkay1aREhENGdObXUxMGVOTFc5UEc1SEdodlZpdUJ5M2Rsc1FXTXJDUGtyT1F2anR3WHhmeDJGb0NYb29ad0hJQUNhUjdQTkpvVTF0WklwVEE?oc=5,,
 5f5aed5d30aa,401f11109efe,2026-11-14 01:39 UTC,General Security News,CrowdStrike,Google News: Kudelski Security,N/A,Article,iiTD Joins CrowdStrike’s Project QuiltWorks,https://news.google.com/rss/articles/CBMifEFVX3lxTE9vT1ZjY1Q2U09XTmU5bUFVaHdwcE9sdWRIWG5lRmZIZjZfOHZqVGw5N1I0SlF4ckRJVnJrdk5EN1B4MHJZNlRGcmk4Q19RYzFma2JLbnd5MDA0eEtWd25SUXpLQVZoZUducWZqUU1CQUlHVUdJdTFVM080TzQ?oc=5,,

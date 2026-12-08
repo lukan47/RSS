@@ -1,4 +1,899 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+4af9ce9b45eb,4af9ce9b45eb,2026-12-08 12:00 UTC,"Policy, Legal & Compliance",,CISA Advisories,Vulnerability Management; Server & Workload Protection; Identity Security Posture Management,Article,CISA Malcolm,https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02,"View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak...","View CSAF
+
+Summary
+
+Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts.
+
+The following versions of CISA Malcolm are affected:
+
+Malcolm <=v26.10.0 (CVE-2026-117672, CVE-2026-129519, CVE-2026-130431, CVE-2026-131908, CVE-2026-133559, CVE-2026-133567, CVE-2026-134586, CVE-2026-134901, CVE-2026-140180, CVE-2026-140264)
+
+CVSS
+
+Vendor
+
+Equipment
+
+v3 9.3
+
+CISA
+
+Malcolm
+
+7 Vulnerabilities
+
+Generation of Error Message Containing Sensitive Information, Unintended Proxy or Intermediary ('Confused Deputy'), Improper Certificate Validation, Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'), Missing Authentication for Critical Function, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Incorrect Authorization
+
+Background
+
+Critical Infrastructure Sectors: Energy, Information Technology, Water and Wastewater Systems
+
+Countries/Areas Deployed: Worldwide
+
+Company Headquarters Location: United States
+
+Vulnerabilities
+
+Expand All +
+
+CVE-2026-117672
+
+Malcolm contains an information exposure vulnerability in the dashboard export API. When an error occurs during OpenSearch Dashboard export, the endpoint returns the raw exception type and message directly to authenticated users, potentially disclosing implementation details such as operator-configured hostnames, service URLs, certificate information, or other internal configuration data. The affected functionality is accessible to users with dashboard read-access permissions. Malcolm v26.11.0 removes detailed exception information from client responses and restricts it to server-side debugging output.
+
+Read More
+
+1 Affected Product
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+Additional Metrics
+
+Relevant CWE: CWE-209 Generation of Error Message Containing Sensitive Information
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+4.3
+
+MEDIUM
+
+CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N
+
+4.0
+
+5.3
+
+MEDIUM
+
+CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N
+
+View CVE Details
+
+CVE-2026-129519
+
+An authenticated attacker with access to the /extracted-files endpoint and the required role can exploit an improper NGINX regex match to redirect proxied requests to an attacker-controlled host and port. The vulnerable location configuration incorrectly treats dotted suffixes appended to /extracted-files as part of the proxied upstream hostname, enabling server-side request forgery (SSRF). Because authentication headers, cookies, and user identity headers are forwarded without being stripped, the attacker can cause sensitive credentials and user context information to be transmitted to the attacker-controlled destination. The issue stems from improper regex anchoring in the NGINX configuration and could allow credential exposure and unauthorized access to downstream services. Fixed in Malcolm v26.11.0.
+
+Read More
+
+2 Affected Products
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+Additional Metrics
+
+Relevant CWE: CWE-441 Unintended Proxy or Intermediary ('Confused Deputy')
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+9.3
+
+CRITICAL
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N
+
+4.0
+
+9.3
+
+CRITICAL
+
+CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N
+
+View CVE Details
+
+CVE-2026-130431
+
+Malcolm ships with TLS certificate verification disabled by default for Zeek threat-intelligence feed retrieval. When threat feeds are configured, requests to MISP, TAXII, Google Threat Intelligence, and other external feed sources are made without validating server certificates, while transmitting authentication credentials such as API keys and access tokens. An attacker able to intercept, redirect, or impersonate a feed server could obtain these credentials and manipulate threat-intelligence data by injecting, modifying, or suppressing indicators consumed by Malcolm. The issue was addressed in Malcolm v26.11.0 by exposing SSL verification as a configurable installation option and adding warnings when certificate verification is disabled.
+
+Read More
+
+3 Affected Products
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+Additional Metrics
+
+Relevant CWE: CWE-295 Improper Certificate Validation
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+4.8
+
+MEDIUM
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N
+
+4.0
+
+6.3
+
+MEDIUM
+
+CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N
+
+View CVE Details
+
+CVE-2026-131908
+
+Malcolm contains a stored cross-site scripting (XSS) vulnerability in its extracted-file viewing functionality. When configured to serve extracted files directly, HTML or SVG content recovered by Zeek can be rendered in a user's browser with active content enabled. Because the extracted-file server serves these files inline and the associated Content Security Policy does not restrict script execution, attacker-controlled JavaScript embedded in uploaded or captured content can execute in the Malcolm web application's origin. Successful exploitation could allow session hijacking, unauthorized actions via authenticated user sessions, or access to sensitive application data. The issue was addressed in Malcolm v26.11.0 by forcing extracted files to download rather than render and by adding restrictive security headers.
+
+Read More
+
+4 Affected Products
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+Additional Metrics
+
+Relevant CWE: CWE-79 Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+6.4
+
+MEDIUM
+
+CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:N
+
+4.0
+
+8.4
+
+HIGH
+
+CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
+
+View CVE Details
+
+CVE-2026-133559
+
+When configured to use a remote NetBox instance, Malcolm fails to validate TLS certificates for certain NetBox API communications, causing authentication tokens to be transmitted over unverified HTTPS connections. A man-in-the-middle attacker could intercept or manipulate these connections to obtain NetBox API credentials. Additionally, the site-list functionality follows server-supplied pagination URLs while retaining the authentication token, allowing a malicious NetBox response to redirect requests and disclose credentials to an attacker-controlled host. This issue affects deployments using NETBOX_MODE=remote and was addressed in Malcolm v26.11.0 through the introduction of configurable SSL certificate verification.
+
+Read More
+
+5 Affected Products
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+Additional Metrics
+
+Relevant CWE: CWE-295 Improper Certificate Validation
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+7.4
+
+HIGH
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
+
+4.0
+
+9.1
+
+CRITICAL
+
+CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
+
+View CVE Details
+
+CVE-2026-133567
+
+Malcolm contains an authentication bypass vulnerability affecting multiple NGINX redirect locations. Authentication checks were added to the affected locations, but due to NGINX request-processing order, redirect directives execute before the authentication mechanisms are evaluated. As a result, requests are redirected regardless of whether valid credentials are supplied, allowing unauthenticated users to access functionality intended to be protected by authentication controls. The issue affects multiple dashboard and pivot-link locations and was addressed in Malcolm v26.11.0 by moving redirect handling to a post-authentication processing phase.
+
+Read More
+
+6 Affected Products
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+Additional Metrics
+
+Relevant CWE: CWE-306 Missing Authentication for Critical Function
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+7.4
+
+HIGH
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
+
+4.0
+
+9.1
+
+CRITICAL
+
+CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
+
+View CVE Details
+
+CVE-2026-134586
+
+Malcolm's installer contains an archive extraction vulnerability that can be exploited when installing from a malicious tarball. The installer, which runs with root privileges, extracts a user-supplied archive without validating file paths, symbolic links, or special file entries. A crafted archive can perform path traversal or symlink-based escapes to write files outside the intended installation directory, potentially resulting in arbitrary file overwrite and execution of attacker-controlled code with root privileges during or after installation. The issue was addressed in Malcolm v26.11.0 by validating archive members and rejecting entries that resolve outside the installation directory.
+
+Read More
+
+7 Affected Products
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+Additional Metrics
+
+Relevant CWE: CWE-22 Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+6.3
+
+MEDIUM
+
+CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:U/C:H/I:H/A:H
+
+4.0
+
+7
+
+HIGH
+
+CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N
+
+View CVE Details
+
+CVE-2026-134901
+
+Malcolm's role-based access control (RBAC) implementation fails to enforce NetBox and Logstash access restrictions on certain API proxy routes. While RBAC protections are applied to /netbox/ paths, equivalent functionality exposed through /mapi/netbox/ was omitted from the RBAC path mappings, causing authorization checks to default to allow access when no matching rule is found. As a result, authenticated users without the required NetBox roles could access NetBox data through the API proxy route. Similar authorization gaps affected the /mapi/logstash/ route. The issue was addressed in Malcolm v26.11.0 by extending RBAC coverage to the affected API paths and adding regression testing to ensure consistent authorization enforcement.
+
+Read More
+
+8 Affected Products
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+Additional Metrics
+
+Relevant CWE: CWE-863 Incorrect Authorization
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+6.5
+
+MEDIUM
+
+CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
+
+4.0
+
+7.1
+
+HIGH
+
+CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N
+
+View CVE Details
+
+CVE-2026-140180
+
+An authorization bypass vulnerability exists in Malcolm's nginx gateway due to inconsistent URI normalization between the Lua-based role-based access control (RBAC) logic and nginx request processing. The RBAC component improperly processes URI fragments (#) during path normalization, allowing an authenticated user to craft a request that is interpreted differently by authorization checks than by nginx. As a result, an authenticated user with a valid Keycloak account may bypass role restrictions and access functionality intended for privileged roles.
+
+Read More
+
+9 Affected Products
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+Additional Metrics
+
+Relevant CWE: CWE-863 Incorrect Authorization
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+8.1
+
+HIGH
+
+CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N
+
+4.0
+
+8.6
+
+HIGH
+
+CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
+
+View CVE Details
+
+CVE-2026-140264
+
+A path traversal vulnerability exists in Malcolm’s docker-uid-gid-setup.sh startup script. Improper neutralization of special path elements during expansion of the token allows an authenticated user with upload capabilities to cause files to be moved to arbitrary filesystem locations. Because the script executes with root privileges during container startup, a crafted upload can overwrite executable files subsequently invoked as root by affected services, resulting in arbitrary code execution with elevated privileges.
+
+Read More
+
+10 Affected Products
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+CISA Malcolm <=v26.10.0
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixThese vulnerabilities have been addressed in Malcolm v26.11.0.
+
+Additional Metrics
+
+Relevant CWE: CWE-22 Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+7.5
+
+HIGH
+
+CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H
+
+4.0
+
+7.7
+
+HIGH
+
+CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N
+
+View CVE Details
+
+Acknowledgments
+
+Jayanth (0xPH4NT0M), Ada Logics, hackelite01, francisco-carneiro, and Anthropic Claude reported these vulnerabilities to CISA.
+
+Recommended Practices
+
+CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.
+
+Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet.
+
+Locate control system networks and remote devices behind firewalls and isolating them from business networks.
+
+When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.
+
+CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.
+
+CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies.
+
+CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets.
+
+Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies.
+
+Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.
+
+CISA also recommends users take the following measures to protect themselves from social engineering attacks:
+
+Do not click web links or open attachments in unsolicited email messages.
+
+Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams.
+
+Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks.
+
+No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time.
+
+Revision History
+
+Initial Release Date: 2026-12-08"
 f222972610e7,f222972610e7,2026-12-07 21:35 UTC,"Policy, Legal & Compliance",,Dark Reading,N/A,Article,FBI: Artex Won't Wait for Human-Speed Containment Measures,https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures,,
 9c16be04af79,9c16be04af79,2026-12-07 20:53 UTC,"Policy, Legal & Compliance",,CSO Online,AI Security; Identity Security Posture Management,Article,"FBI: Automate response to AI attacks first, review actions later",https://www.csoonline.com/article/4257593/fbi-automate-response-to-ai-attacks-first-review-actions-later.html,The US Federal Bureau of Investigation (FBI) on Saturday published an advisory encouraging CISOs to automate their response to AI-fueled attacks and to only have humans review...,"The US Federal Bureau of Investigation (FBI) on Saturday published an advisory encouraging CISOs to automate their response to AI-fueled attacks and to only have humans review activities afterwards. Although this concept has been discussed in cybersecurity circles for more than a year, this appears to be the first governmental endorsement of that shift.
 
@@ -92,27 +987,6 @@ The efforts discussed in Hong Kong rely on continued contributions from member c
 Fortinet remains committed to advancing that work through threat intelligence, collaborative research, and operational partnerships that turn shared understanding into action.
 
 Learn more about Fortinet’s collaboration with INTERPOL and the Cybercrime Atlas."
-8a5b2c59cf28,8a5b2c59cf28,2026-12-07 13:25 UTC,"Policy, Legal & Compliance",,SecurityWeek,AI Security; Threat Intelligence; Data Security Posture Management,Article,DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards,https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/,Prosecutors may examine security measures such as restrictions on AI agents’ access to sensitive data and mechanisms designed to prevent threat actors from hijacking their...,"The US Department of Justice (DOJ) has issued guidance outlining how prosecutors will assess companies’ security controls and oversight mechanisms in cases involving AI misconduct.
-
-The guidance, issued last week, was developed in coordination with the department’s Super Intelligence (SI) Task Force and covers businesses that develop, deploy or use AI. Under a September executive order, federal agencies now refer to AI as ‘Super Intelligence’ (SI).
-
-While the document does not establish new legal obligations, it details factors prosecutors should consider during investigations and when deciding on criminal charges and plea agreements.
-
-“Unexpected SI conduct does not, by itself, establish criminal liability. Nor does delegating a task to SI insulate a company or its personnel from criminal law,” the DOJ explained in a memorandum.
-
-Prosecutors may examine security measures such as restrictions on AI agents’ access to sensitive data and mechanisms designed to prevent threat actors from hijacking their activities through malicious instructions or stolen credentials.
-
-Businesses relying on third-party AI technology should also assess how well their providers manage security risks and whether they can help investigate and contain incidents.
-
-Advertisement. Scroll to continue reading.
-
-The availability of evidence following an incident is also an important factor. Prosecutors may question whether a company’s decision to use zero-data-retention settings was reasonable given the risks involved.
-
-The guidance also covers security testing, including attempts to bypass AI safeguards, as well as mechanisms for detecting suspicious behavior and shutting down systems when necessary.
-
-A company’s failure to prevent AI-related misconduct does not necessarily mean its compliance program is ineffective. Detecting problems early enough to address them and notify authorities can work in the company’s favor.
-
-The DOJ is not prescribing specific security solutions or testing methods. Instead, prosecutors should assess safeguards in the context of each company’s circumstances, the risks posed by its use of AI, and its ability to control the technology."
 59d95574ed6c,59d95574ed6c,2026-12-07 10:45 UTC,"Policy, Legal & Compliance",Microsoft Security,Infosecurity Magazine,Compliance Management; Data Security Posture Management,Article,Reddit Withdraws Appeal Over £14.5m Data Privacy Fine,https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/,"Second, the ICO found that Reddit failed to carry out a data protection impact assessment (DPIA) to assess and then mitigate risks to children on the platform before January 2025","Online community platform Reddit has withdrawn its appeal against a £14.5m ($18.9m) regulatory fine for failing to use children's personal information (PII) lawfully.
 
 The UK Information Commissioner’s Office (ICO) issued the penalty in February 2026 after finding serious problems with the way Reddit manages children’s PII.
@@ -1468,61 +2342,6 @@ Something feel off? Check it before you click.
 Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
 
 Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android."
-e40997c87908,7dbf4c61b442,2026-12-03 10:55 UTC,"Policy, Legal & Compliance",,CSO Online,AI Security; Vulnerability Management,Article,NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs,https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html,"The agency said delaying modernization exposes sensitive information, increases costs, and disrupts critical mission systems","The US National Security Agency has told owners, operators and vendors of national security systems to “immediately accelerate” their move to post-quantum cryptography, citing recent discoveries disclosed by frontier AI companies that affect some cryptographic systems in use today.
-
-The agency said delaying modernization exposes sensitive information, increases costs, and disrupts critical mission systems. It named neither the companies nor the affected algorithms.
-
-“Frontier SI companies have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use,” NSA said in a statement.
-
-The statement added the threat, “alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information.” It added that adversaries are already collecting encrypted information to decrypt later.
-
-The agency did not explain the “SI” label. A joint statement issued the same day by the Office of the National Cyber Director, the NSA, and CISA also used it, referring to “American SI companies.”
-
-Two messages, one day
-
-That joint statement struck a calmer note. The recent advances “do not present an immediate and widespread threat to that cryptography,” the agencies said, while urging action now. The statement cited Executive Order 14412, which President Trump signed in June.
-
-Steve Povolny, vice president of AI strategy and security research at Exabeam, said the two documents do not contradict each other.
-
-“The joint US government assessment and the NSA’s post-quantum advisory aren’t actually in tension; they’re answering different questions,” he said. “Modern cryptographic standards aren’t falling to gradient descent.”
-
-Povolny said the NSA is responding to adversaries who collect encrypted traffic now to decrypt later. He said teams should ask how long their data must stay secret.
-
-“For anything touching national security, long-lived intellectual property, or regulated personal data, the honest answer to that question justifies action now,” he said.
-
-Hardware is the hard part
-
-The statement said firmware signatures and hardware roots of trust present additional challenges because their algorithms may be difficult to update throughout a device’s operational lifetime.
-
-“Failing to implement quantum-resistant protections during acquisition could create persistent vulnerabilities and require costly hardware replacement,” the statement added.
-
-The agency told buyers to write CNSA 2.0 requirements into acquisitions, plan hardware replacement where necessary, and verify vendor readiness. It set out three steps: inventory cryptographic dependencies, assess risk, and triage and implement.
-
-Bryson Byrd, a cybersecurity advisor at Huntress, said governments already run on outdated technology.
-
-“In this AI-driven world, we are relying on outdated hardware and software, and we have seen the consequences in recent months through breaches and vulnerability disclosures at both the state and federal levels,” Byrd said. He added that the procurement process should be used “to address outdated hardware and software while building a firm foundation for the age of quantum.”
-
-What did the AI firms find?
-
-The NSA’s accompanying advisory, “Immediate Actions to Push Toward Post-Quantum,” tells organizations to flag “elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA” during inventory.
-
-Cryptographer Filippo Valsorda wrote in a blog post that by excluding every curve except those two, the list effectively covers smaller 256-bit curves such as P-256, X25519, and Ed25519. He added that these curves are likely broken or much weaker than previously thought. He also wrote that the AI companies probably disclosed an attack that works on conventional computers rather than a future quantum machine. The NSA has not confirmed his reading.
-
-The NSA did not say whether its warning relates to Anthropic’s November 30 release of four lattice cryptography papers, which the company’s repository says “were discovered by an internal research Claude model.” The company’s Mythos Preview model attacked the HAWK signature scheme in July.
-
-“The public discussion around Anthropic’s recent post-quantum cryptography research has generated significant concern, but the paper does not mean encryption will break overnight,” Byrd said.
-
-Nicholas DiCola, chief AI security and customers officer at Zero Networks, linked the advisory to that speculation. “I think the rumor that AI had cracked RSA 2048 spawned this, and rather than wait for that to happen, the NSA is trying to help organizations think about getting ahead of the issue,” he said.
-
-Where to start
-
-Povolny noted that NIST finalized FIPS 203, 204, and 205 in August 2024. He advised teams to find where RSA and ECC are in use, then rank migrations by how sensitive the data is and how long it must stay protected.
-
-“The organizations that will struggle most aren’t those who start this work today; it’s those who wait until quantum timelines clarify and then discover their entire PKI infrastructure needs replacing under pressure,” he said.
-
-DiCola said the job won’t be done in one sweep. “I don’t think organizations will be able to run out and replace all crypto tomorrow. That doesn’t mean they can’t enact a plan to get there in the near future,” he said.
-
-CNSA 2.0, announced in 2022, aims to make all national security systems quantum-resistant by 2035. The new guidance sets no deadline beyond “immediately” and “now.”"
 d21e98c1f1da,7dbf4c61b442,2026-12-03 09:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Threat Intelligence,Article,NSA Calls for “Immediate” Transition to Post-Quantum Cryptography,https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/,"However, it also claimed that threat actors are already performing harvest now decrypt later (HNDL) attacks, where encrypted information is scooped up now with a view to...","The US National Security Agency (NSA) has called on the operators of the nation’s most sensitive information and communications systems to immediately begin their journey to quantum safety.
 
 The NSA’s cybersecurity advisory, published on December 2, is intended for owners, operators and vendors of “National Security Systems” which support sensitive military, government and intelligence functions.

@@ -1,4 +1,1644 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+9a2a3d205d46,9a2a3d205d46,2026-12-08 16:29 UTC,Business & Industry News,,SecurityWeek,AI Security,Article,Kora Security Emerges From Stealth Mode With $20 Million in Funding,https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/,"Founded in July 2026 by Israel’s Talpiot program and Unit 8200 veterans Gal Sela (CEO), Omer Efroni (CPO), and Dor Attias (CTO), Tel Aviv-based Kora has forward-deployed...","Applied AI cybersecurity startup Kora Security has emerged from stealth mode with $20 million in seed funding to build, deploy, and manage agents for enterprise security teams.
+
+The investment round was led by Team8 and Striker, with additional support from multiple high-profile angel investors.
+
+Founded in July 2026 by Israel’s Talpiot program and Unit 8200 veterans Gal Sela (CEO), Omer Efroni (CPO), and Dor Attias (CTO), Tel Aviv-based Kora has forward-deployed engineers alongside customers’ security teams and builds AI agents for each enterprise’s own stack.
+
+Its engineers identify the most pressing issues each enterprise faces, then build agents that run end-to-end on Kora’s platform. The agents are continuously fine-tuned, their actions logged, and they are moved to better models when they arrive.
+
+Additionally, Kora builds evaluation and reinforcement learning (RL) environments for frontier labs and security vendors, helping with the evaluation and training of AI models.
+
+The company has over 25 employees and has already deployed AI solutions for organizations across the financial services, healthcare, manufacturing, transportation, and technology sectors.
+
+Advertisement. Scroll to continue reading.
+
+“The next breakthrough in cybersecurity won’t come from building more AI agents. It will come from making AI accountable for real security outcomes,” said Sela.
+
+“Security teams need a partner that builds around how they actually work, runs it in their environment and answers for the results. That’s what we built Kora to be – the first applied AI company entirely dedicated to security,” Sela added."
+e815c15467d5,e815c15467d5,2026-12-08 12:00 UTC,Business & Industry News,,CISA Advisories,Vulnerability Management,Article,Hitachi Energy RTU500 series CMU,https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03,Exploiting this vulnerability may result in sensitive memory disclosure and denial of service,"View CSAF
+
+Summary
+
+Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation.
+
+The following versions of Hitachi Energy RTU500 series CMU are affected:
+
+RTU500 series CMU Firmware vers:RTU500_series_CMU_Firmware/>=13.5.1|<=13.5.4, vers:RTU500_series_CMU_Firmware/>=13.6.1|<=13.6.3, vers:RTU500_series_CMU_Firmware/>=13.7.1|<=13.7.8, 13.8.1, vers:RTU500_series_CMU_Firmware/>=13.8.1|<=13.8.2, 13.9.1, vers:RTU500_series_CMU_Firmware/>=12.7.1|<=12.7.8, 13.8.2, 12.7.9, 13.9.2, 13.8.3 (CVE-2026-118370, CVE-2026-77214, CVE-2026-14569, CVE-2026-13137, CVE-2026-86143, CVE-2026-86139, CVE-2026-102633, CVE-2026-41080, CVE-2026-72522, CVE-2026-45186, CVE-2026-117610, CVE-2026-115506, CVE-2026-86138, CVE-2026-66046, CVE-2026-113351, CVE-2026-10765, CVE-2026-124754)
+
+CVSS
+
+Vendor
+
+Equipment
+
+v3 8.2
+
+Hitachi Energy
+
+RTU500 series CMU Firmware
+
+11 Vulnerabilities
+
+Use After Free, Buffer Access with Incorrect Length Value, Use of Externally-Controlled Format String, NULL Pointer Dereference, Integer Overflow or Wraparound, Integer Coercion Error, Insufficient Entropy, Inefficient Algorithmic Complexity, Out-of-bounds Read, Missing Initialization of Resource, Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion')
+
+Background
+
+Critical Infrastructure Sectors: Energy
+
+Countries/Areas Deployed: Worldwide
+
+Company Headquarters Location: Switzerland
+
+Vulnerabilities
+
+Expand All +
+
+CVE-2026-10765
+
+RTU500 contains a denial-of-service vulnerability in its IEC 61850 MMS server implementation. A malicious user with access to the IEC 61850 interface can trigger improper handling of asynchronous control operations involving special response and timing criteria. This may result in access to invalid memory structures, leading to a software exception, loss of IEC 61850 communications, or device reboot.
+
+Read More
+
+4 Affected Products
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: fixed, known_affected, recommended
+
+Remediations
+
+Vendor fixFixed in version 13.9.1. Update to version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: fixed, known_affected, recommended
+
+Remediations
+
+Vendor fixFixed in version 13.9.1. Update to version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: fixed, known_affected, recommended
+
+Remediations
+
+Vendor fixFixed in version 13.9.1. Update to version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware version 13.8.1
+
+Product Status: fixed, known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.8.2
+
+Additional Metrics
+
+Relevant CWE: CWE-416 Use After Free
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+5.9
+
+MEDIUM
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+
+4.0
+
+8.2
+
+HIGH
+
+CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+
+View CVE Details
+
+CVE-2026-13137
+
+A stack-based buffer overflow vulnerability exists in multiple parsers of RTU500 components of User-management, REST resolver and SPA-Bus. Attacker-controlled input can influence the length of data copied into fixed-size stack buffers without proper bounds checking, which may result in memory corruption leading to denial-of-service condition.
+
+Read More
+
+10 Affected Products
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware version 13.8.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+Additional Metrics
+
+Relevant CWE: CWE-805 Buffer Access with Incorrect Length Value
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+7.5
+
+HIGH
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+
+4.0
+
+8.7
+
+HIGH
+
+CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+
+View CVE Details
+
+CVE-2026-14569
+
+Use of externally-controlled format string vulnerability exists in RTU500 component of the logging function for TLS, PPP and CAM. Exploiting this vulnerability may result in sensitive memory disclosure and denial of service.
+
+Read More
+
+16 Affected Products
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware version 13.8.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+Additional Metrics
+
+Relevant CWE: CWE-134 Use of Externally-Controlled Format String
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+6.4
+
+MEDIUM
+
+CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:L
+
+4.0
+
+6.1
+
+MEDIUM
+
+CVSS:4.0/AV:A/AC:H/AT:N/PR:N/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N
+
+View CVE Details
+
+CVE-2026-124754
+
+RTU500 has a NULL pointer dereference vulnerability through the NCMD metric name present in the Sparkplug payload of the MQTT message received, resulting in Denial of Service.
+
+Read More
+
+19 Affected Products
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware version 13.8.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+Additional Metrics
+
+Relevant CWE: CWE-476 NULL Pointer Dereference
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+6.2
+
+MEDIUM
+
+CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+
+4.0
+
+6.9
+
+MEDIUM
+
+CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+
+View CVE Details
+
+CVE-2026-86138
+
+libxml2 used by RTU500 CMU firmware is vulnerable to a memory corruption issue due to the presence of an integer overflow flaw that can occur in the xmlDictAddQString() function.
+
+Read More
+
+25 Affected Products
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware version 13.8.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+Additional Metrics
+
+Relevant CWE: CWE-190 Integer Overflow or Wraparound
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+6.9
+
+MEDIUM
+
+CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L
+
+View CVE Details
+
+CVE-2026-86139
+
+libxml2 used by RTU500 CMU firmware is vulnerable to a memory corruption issue due to the presence of an integer overflow flaw that can occur in the xmlURIEscapeStr() function.
+
+Read More
+
+31 Affected Products
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware version 13.8.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+Additional Metrics
+
+Relevant CWE: CWE-190 Integer Overflow or Wraparound
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+6.9
+
+MEDIUM
+
+CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L
+
+View CVE Details
+
+CVE-2026-86143
+
+libxml2 used by RTU500 CMU firmware is vulnerable to memory corruption via integer coercion in 'xmlIO.c' file.
+
+Read More
+
+37 Affected Products
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware version 13.8.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.6.1 – 13.6.3
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.7.1 – 13.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 13.8.1 – 13.8.2
+
+Product Status: known_affected, recommended
+
+Remediations
+
+MitigationFollow general mitigation factors/workarounds
+
+Vendor fixUpdate to CMU Firmware version 13.9.2 or 13.8.3*
+
+RTU500 series CMU Firmware version 13.9.1
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 13.9.2
+
+RTU500 series CMU Firmware versions 12.7.1 – 12.7.8
+
+Product Status: known_affected, recommended
+
+Remediations
+
+Vendor fixUpdate to CMU Firmware version 12.7.9*
+
+Vendor fixUpgrade to CMU Firmware version 13.9.2
+
+MitigationFollow general mitigation factors/workarounds
+
+RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
+
+Product Status: known_affected, recommended
+
+Remedi [truncated for CSV - full text is in the JSON export]"
+cd032c619324,cd032c619324,2026-12-08 11:53 UTC,Business & Industry News,,SecurityWeek,AI Security; Vulnerability Management; Identity Security Posture Management; Compliance Management,Article,Cybersecurity M&A Roundup: 31 Deals Announced in November 2026,https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/,"IBM acquires AuthMind IBM has acquired AuthMind, an identity security company whose platform combines identity security posture management (ISPM) and identity threat detection...","SecurityWeek tracked 31 cybersecurity merger and acquisition (M&A) deals announced in November 2026.
+
+Balance Theory acquires VectorBlack
+
+Cybersecurity investment management company Balance Theory has acquired VectorBlack, a decision intelligence platform for CISOs that tracks emerging threats, industry developments and market trends. VectorBlack’s threat intelligence, market insights and technology performance analysis will be integrated into Balance Theory’s platform to help CISOs evaluate security investments and manage renewals.
+
+Cogent to acquire Specular
+
+Autonomous cyber defense firm Cogent has agreed to acquire Specular, a Google-backed AI security company whose agents test enterprise environments from the outside to find exposed assets and confirm how attackers could exploit them. The deal pairs that outside-in view with Cogent’s internal vulnerability analysis and remediation. Specular founder Peyton Smith, who previously led red teaming at CrowdStrike, will join Cogent as head of offensive security.
+
+Advertisement. Scroll to continue reading.
+
+Cohere acquires Cubic
+
+Canadian AI company Cohere has acquired Cubic, a London-based AI code review startup. Its platform helps engineering teams review code, identify bugs and vulnerabilities, understand complex codebases, and remediate issues. The Cubic team will establish a secure coding vertical at Cohere. Cohere also completed its previously announced acquisition of vulnerability discovery firm Aisle, which now operates as Cohere Cyber.
+
+CrowdStrike acquiring Dreadnode, Fiddler AI, and Zscaler
+
+CrowdStrike has acquired Dreadnode, which offers automated security testing for AI systems, reportedly for $95 million. CrowdStrike has also agreed to acquire Fiddler AI, whose technology provides observability and explainability for AI agents and will become Falcon Observe. CrowdStrike is paying roughly $400 million. CrowdStrike has agreed to buy Zscaler in an all-stock deal valued at approximately $43.9 billion (subject to regulatory and shareholder approval). The deal will bring Zscaler’s zero trust, SASE and data protection offerings to the Falcon platform.
+
+IBM acquires AuthMind
+
+IBM has acquired AuthMind, an identity security company whose platform combines identity security posture management (ISPM) and identity threat detection and response (ITDR). IBM plans to build AuthMind’s technology into HashiCorp Vault to show how human, machine and AI agent identities use credentials after they leave Vault. The two companies’ relationship goes back to 2023, when IBM Ventures invested in AuthMind’s seed round.
+
+Palo Alto Networks to acquire Applied Compute
+
+Palo Alto Networks has agreed to acquire San Francisco-based AI training lab Applied Compute in an all-stock deal worth $4.5 billion. The acquisition gives the security giant a platform for fine-tuning and running open-weight AI models in public and sovereign clouds. The deal is subject to regulatory clearance and is expected to close in Palo Alto’s fiscal third quarter of 2027.
+
+Vanta to acquire Pillar Security
+
+Compliance automation company Vanta has signed a definitive agreement to acquire Israeli AI security firm Pillar Security in a cash-and-stock deal reportedly worth around $150 million. Pillar’s technology helps organizations test AI agents, monitor their behavior and block unauthorized actions in real time. Pillar will become Vanta’s Israeli R&D center.
+
+Other cybersecurity M&A deals announced in November 2026:
+
+Accel Limited acquires majority stake in Secureinteli Technologies
+
+ASI Solutions acquires Insicon Cyber
+
+Boxphish acquires Hut Six
+
+Brite acquires Xobee Networks
+
+Cognition acquires Corridor
+
+Doppel acquires PropRise
+
+Droplets acquires Phalanx
+
+E-Guardian acquires Pentio
+
+Entech acquires BoomTech IT
+
+InfusionPoints to acquire Oculus Security
+
+Magna5 acquires Generic Network Systems’ US assets
+
+Megaport to acquire Aryaka Networks
+
+Novacoast acquires UpGuard’s Managed Vendor Assessments business
+
+Omega Systems acquires Framework IT
+
+Phenna Group acquires Legitec
+
+Redhorse acquires KDA Consulting
+
+Saepio acquires Remitech
+
+SEALSQ to acquire QuintessenceLabs
+
+Square8 acquires Korix
+
+TENICA acquires Trinity Enterprise Services
+
+UPSTACK acquires SecureX
+
+Your.Cloud acquires Iglu Tech Group"
+3293b7383f6d,3293b7383f6d,2026-12-08 00:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike Blog,AI Security,Article,CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense,https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/,"AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted","Attackers are not waiting for defenders to catch up. AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted. Closing the gap requires answering fundamental scientific questions about how autonomous defense systems should work. This requires academic and industry partners to build together.
+
+CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university security and privacy research institutes. By combining shared knowledge, research direction, and strategy, CMU and CrowdStrike aim to accelerate progress on problems neither could solve independently.
+
+Why Carnegie Mellon
+
+CMU's faculty includes influential researchers in both cybersecurity and computer science, and the Cyber Autonomy Initiative brings those disciplines together the way the current moment demands. CyLab consistently produces research that is critical to practitioners. Incalmo is a recent example of work that sits squarely at the intersection of AI and real-world cyber defense.
+
+""We've been impressed by the research coming out of the university and how closely it aligns with our own R&D and what we're seeing in the real world,"" said Sven Krasser, CrowdStrike's Chief Research Officer. ""I'm very optimistic about what we can accomplish together.""
+
+What CrowdStrike Brings
+
+CrowdStrike brings operational knowledge earned by protecting customers against real adversaries every day, alongside advanced AI capabilities purpose-built for cybersecurity. The CrowdStrike Cyber Superintelligence Lab, announced in September 2026, is where this research lives.
+
+CrowdStrike SafeMind, an AI factory producing post-trained models and purpose-built harnesses, uses adversarial co-evolution to continuously pit two specialized models against each other. Red Tempest simulates attacks and finds weaknesses. Blue Solano develops defensive responses. Each iteration makes both systems stronger.
+
+This operational depth helps CMU researchers ground their work in the constraints that determine whether emerging security technologies can be deployed: speed, accuracy, cost, and scalability.
+
+The Hard Problems Ahead
+
+What makes this partnership valuable is what neither organization can answer alone. The field still lacks consensus on foundational problems: What does a properly designed cyber range look like that is representative of real networks and their weaknesses? Which benchmarks measure progress in cyber defense, rather than convenient proxies? How should defensive AI systems approach recursive self-improvement?
+
+These are unsolved problems with direct consequences for how the next generation of defensive tools gets built. CyLab Cyber Autonomy Initiative co-director Lujo Bauer, a professor of Electrical and Computer Engineering at CMU, explains: ""We need to understand how these systems behave in complex, real-world environments and how they can be deployed safely, reliably, and effectively.""
+
+Vyas Sekar, the initiative's other co-director and the Tan Family Professor of Electrical and Computer Engineering, frames the shared goal: ""One of our central goals is to move beyond isolated demonstrations of AI capabilities and understand how autonomous attackers and defenders interact in realistic, complex systems.""
+
+Building What Defenders Need
+
+The cybersecurity industry needs longer-term foundational research guided by what is happening in the field. CrowdStrike sees this partnership as a way to do both: Contribute the operational grounding that makes academic research immediately relevant, and benefit from the scientific rigor that turns promising ideas into durable capabilities.
+
+""This isn't a problem that any one organization can solve alone,"" Krasser said. ""It's a team effort.""
+
+Additional Resources
+
+Learn more at the Cyber Superintelligence Lab Research Hub
+
+Recent research: How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale
+
+Recent research: Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models
+
+Additional research: When AI Guardrails Expose Vulnerabilities"
 e8e04116e239,e8e04116e239,2026-12-08 05:14 UTC,Business & Industry News,,CSO Online,Cloud Risk Management,Article,CSO Awards 2027 winners: Celebrating world-class security strategies,https://www.csoonline.com/article/570667/cso-awards-showcase-world-class-security-strategies.html,"“This year’s CSO Award winners demonstrate how cybersecurity leaders are moving beyond protecting the business to actively shaping its future,” said Richard Smith, Head of...","For more than a decade, the CSO Awards have recognized security projects that demonstrate outstanding thought leadership and business value. The award is an acknowledged mark of cybersecurity excellence and is the most prestigious honor for security organizations in the industry.
 
 “This year’s CSO Award winners demonstrate how cybersecurity leaders are moving beyond protecting the business to actively shaping its future,” said Richard Smith, Head of Content for Foundry and TechCrunch Events, North America. “Through innovative thinking, strong execution, and measurable results, these organizations are showing what effective security leadership looks like in practice. We’re excited to celebrate their achievements in Nashville this May and give the broader security community an opportunity to learn from their successes.”
@@ -462,27 +2102,6 @@ SolarWinds
 Consensus Cloud Solutions, Inc."
 8a6f1635038b,8a6f1635038b,2026-12-07 20:30 UTC,Business & Industry News,Microsoft Security,The Register Security,Other/General,Article,"OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073,Securonix is only stumping up half of the $800 million in cash,"Users of Carbonite's backup software and Webroot's antivirus tools are set to trade Canadian corporate ownership for US private equity-backed management after OpenText agreed to flog its small biz and consumer security arm for $800 million. The Waterloo, Ontario-based software giant confirmed on Monday that it had struck a deal with Securonix, a cybersecurity vendor backed by Texas-based private equity outfit Vista Equity Partners, to offload the business, which also includes email security provider Zix. Securonix is only stumping up half of the $800 million in cash. OpenText will receive the other half in the form of a promissory note issued by either Securonix or one of its affiliates. The Canadian biz plans to put most of the proceeds toward paying down its debts. According to OpenText's accompanying 8-K filing, the note carries an annual interest rate of 11.5 percent, compounded quarterly, rising by half a percentage point each year from the third anniversary of the deal closing. With interest, the buyer could owe OpenText around $740 million by the time the note comes due in just over five years. The debt is unsecured, and certain other creditors will be first in line for repayment. OpenText has spent much of the past decade gobbling up software companies. It acquired Carbonite for $1.42 billion in 2019, just months after the backup specialist had itself snapped up Webroot for $618 million. OpenText subsequently bought Zix in a deal valued at $860 million in 2021. The three businesses are now deemed non-core to OpenText, which these days is positioning itself as a provider of data management technology for enterprise AI. CEO Ayman Antoun said the sale reflects the company's ""ongoing commitment to portfolio discipline and strategic focus."" Securonix, whose bread and butter is security information and event management (SIEM) software, is a rather different beast from the sprawling Canadian software conglomerate. Vista led an investment of more than $1 billion in the security vendor in 2022. The acquisition will give Securonix a foothold in the consumer security market as well as a business selling backup and recovery software to smaller organizations. For those customers, particularly businesses that have entrusted Carbonite with the data they need to get back up and running after a ransomware attack or hardware failure, Monday's announcement offers little detail on what the change of ownership will mean in practice. Existing customer contracts, software, services, and employees are all included in the transaction, although OpenText hasn't said whether customers can expect any changes to subscription prices, licensing arrangements, or the products themselves under their new owners. Nor has the company disclosed whether there will be any changes to the infrastructure underpinning Carbonite's cloud backup services or where customers' data is stored. OpenText won't be washing its hands of the business immediately. The SEC filing reveals that the Canadian company has agreed to provide support for certain services for up to 18 months after the deal closes, though it doesn't specify which services. The buy is expected to close before the end of OpenText's 2027 fiscal year in June, assuming it gets the requisite regulatory nods. OpenText also acknowledges in its SEC filing that there's a risk the buyer won't pay up when the promissory note comes due. Having agreed to sell its backup business, the Canadian firm will presumably be hoping it doesn't need a backup plan of its own. ®"
 86f84b45793a,86f84b45793a,2026-12-07 14:38 UTC,Business & Industry News,PwC,Google News: PwC,N/A,Article,PwC partners with Armadin to combat AI-driven cyberattacks,https://news.google.com/rss/articles/CBMikwFBVV95cUxOLUtncDQ3TWI5QkpUNTFIR196cDZwdGVfM05zYXh0Um5iTGU1Ni1LbHNlVVVpQ2tacjFRTVhySC1uSENGWlNYMDgyMGVCdDREQ1pzQkYwaUJSMVNGdG16Wks1c054ekNpOGpNZTR0RGk1ZHNHLXhJS1dqTEFkNENJbUVOZ3hvbGF6b21Hcmp4RlozUmc?oc=5,,
-15b2bca49442,15b2bca49442,2026-12-07 14:26 UTC,Business & Industry News,,SecurityWeek,AI Security,Article,Method Security Hits $1.4 Billion Valuation With $140 Million Series B,https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/,"Method builds cyber mission systems that combine AI models, agents, and security tools to enable organizations to stress-test production systems and identify security defects...","Cybersecurity startup Method Security has raised $140 million in a Series B funding round that brings the total raised by the company to $166 million and its valuation to $1.4 billion.
-
-The new investment round was led by Elad Gil and Thrive Capital, with additional support from 137 Ventures, Andreessen Horowitz, Blackstone, Cognition Ventures, General Catalyst, Glynn Capital, Pax Ventures, and Positive Sum.
-
-Method builds cyber mission systems that combine AI models, agents, and security tools to enable organizations to stress-test production systems and identify security defects before attackers do.
-
-The platform allows organizations to conduct cyber operations at scale while continuously controlling what agents can do, where they operate, and when they require human approval.
-
-Method’s solution works across cloud, on-premises, and restricted environments, including critical systems used by finance, energy, and military organizations.
-
-Its platform is already used by Blackstone, the US Cyber Command, and the US Space Force (Method received a $30 million STRATFI award to build space-mission cyber resilience). Method also partners with OpenAI and Palantir.
-
-Advertisement. Scroll to continue reading.
-
-The startup has 37 employees, operating a forward-deployed engineering model, where its technicians are placed alongside customers for platform deployment. Method will use the new funding to expand its engineering and deployment teams to reach more organizations in the US.
-
-Founded in 2023 by former Palantir cyber leaders Sam Jones (CEO), Dan Kelly (President), and Sean Hacker (CTO), Method operates out of New York City and Washington, D.C.
-
-“AI agents are unleashing cyber offense at a scale we’ve never seen before, and there’s a growing sense that defenders are fighting a losing battle. But America has the world’s most advanced AI technology, the most capable cyber operators, and an intimate knowledge of the terrain we’re defending,” Jones said.
-
-“Defenders should have the upper hand on their own territory. We built Method to put that intelligence in their hands, under their command, so they can protect the institutions our country depends on while giving our nation the capability to project cyber power and deter adversaries,” he added."
 befccdcbfa87,befccdcbfa87,2026-12-06 06:00 UTC,Business & Industry News,,CyberWire Daily,Other/General,Podcast,Data centers in space. [T-Minus: Space-Cyber Briefing],https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/735/notes,"However, what was once though of as at least several years away could now see prototypes being set to launch by the end of 2027","As AI continues to grow more powerful, demand for innovate space-based solutions could become a reality sooner than expected.
 
 Host Maria Varmazis sits down with Dave Bittner and Brandon Karpf to discuss the push to move data centers into space. However, what was once though of as at least several years away could now see prototypes being set to launch by the end of 2027.

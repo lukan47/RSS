@@ -1,4 +1,189 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+7c86f782f4d0,7c86f782f4d0,2026-12-08 12:59 UTC,General Security News,Delinea,Delinea Blog,AI Security; Identity Security Posture Management,Article,Runtime Authorization: Where the Seven Laws of Privilege Meet,https://delinea.com/blog/runtime-authorization-where-the-seven-laws-of-privilege-meet,"Three levels follow the Foundational, Enhanced and Adaptive phases of the Delinea Identity Security Maturity Model, applied to the moment of action, and a team can reach the...","What you will learn
+
+How runtime authorization enforces five of the seven privilege laws in one decision, why AI agents need it at the moment of action, and three levels to start brokering and bounding access.
+
+Privileged Access Management (PAM) written for human administrators fails once users hand their accounts to AI agents.
+
+In my previous post, ""The seven laws of privilege management: PAM rewritten for AI agents"", I explain that runtime authorization is where that model satisfies several of those laws at once and extends PAM into a continuous authorization model.
+
+Runtime authorization is to evaluate each action in a live session, then allow it, block it, elevate it or escalate it before it runs. Most vendors stop at three of those four verbs. They skip elevation, the core of PAM, grant just enough privilege for that one action, then take it back when the action completes.
+
+Runtime authorization is the single decision, made at the moment of action, that combines the credential, the identity, the scope and elevation of privilege, the recording and the continuous check into one enforceable answer.
+
+Each of those five used to be a separate control that was decided at a different time, about a different object under a different identity. That separation worked at human speed. It fails when an agent takes a hundred actions in the time it takes a person to open one session.
+
+Which of the Seven Laws does runtime authorization enforce?
+
+Runtime authorization enforces five of the seven laws substantially in a single decision and two in part.
+
+Law
+
+What runtime authorization contributes
+
+How complete
+
+Govern every privileged credential
+
+Agent never holds the credential; injected at access, scoped to the task, removed at task end
+
+Strong for brokered access; misses OAuth grants a user mints directly to a SaaS application
+
+Clean identity
+
+Each connection identified as agent-driven or human-driven before access; every action attributed to a named identity
+
+Partial; attributes actions, but hardware-rooted attestation and a named human sponsor sit outside this decision
+
+Clean source and clean instruction
+
+Privileged work goes through a managed control point, not a direct path
+
+Partial; doesn't detect prompt injection but makes it survivable, since a forged instruction must still pass policy
+
+Record and analyze decisions and all actions
+
+Recording captures the query, command and tool call, each tied to an identity
+
+Strong
+
+Just-in-time, per task
+
+Access requested, approved and expiring with the work
+
+Strong
+
+Bound every privilege
+
+Policy narrower than the credential: the database account may hold INSERT, yet the agent can't write; elevation applies to one action on the target, not standing admin rights
+
+Strong for scope and elevation
+
+Continuous enforcement
+
+Each action evaluated, not only the session; allow, block, elevate or bring in a human before execution
+
+Strong per action
+
+Why is runtime authorization enforced at the moment of action and not login?
+
+Because the failures aren't authentication failures.
+
+In April 2026, an AI agent deleted a company's production database and its backups in nine seconds. While working a routine staging task, it hit an error, found an overprovisioned API token in an unrelated file and decided deletion would clear the blocker. Every check passed; nothing evaluated the decision to delete.
+
+In a Delinea test against a live Postgres database, Claude Code ran behind a Delinea gateway with three rules: access is just-in-time, agents read but don't write, and humans read and write. The agent's write was blocked even though the credential held full insert rights, while the human's identical INSERT succeeded. Only the identity changed.
+
+Law 6 works because the authorization is narrower than the credential. Run again as an over-privileged administrator, the agent investigated the denial, found the policy responsible and began editing it.
+
+An agent that inherits its human administrative rights inherits the right to rewrite its own guardrails. Runtime authorization works only when the humans behind the agents also hold zero standing privilege (ZSP).
+
+Where does Delinea complement identity providers and identity governance?
+
+In The Seven Laws of Privilege, I argued that identity management has three layers: Identity and Access Management (IAM) decides who gets in, Identity Governance and Administration (IGA) reviews entitlements on certification cycles and PAM reuses both when authority is exercised.
+
+Runtime authorization replaces neither the vault, the identity provider nor governance. It depends on all three and strengthens them.
+
+Identity providers authenticate the person and increasingly issue an identity to the agent. Runtime authorization consumes that identity and its risk signals; without a strong identity, nothing downstream gets attributed.
+
+Identity governance decides who should hold an entitlement. Runtime authorization enforces it at the moment of use, is task-specific and shows governance how the entitlement was used. An entitlement exercised once a quarter, or only by the agent, belongs in the next review.
+
+Runtime authorization answers the question neither layer was built for: should this action, by this actor, on this system, happen now? That's the third layer, where Delinea focuses. Every layer beneath the agent says yes, accurately, but each was decided before the work started.
+
+Authentication happens once per session and governance once per review cycle. A person takes a dozen privileged actions in that gap; an agent takes thousands.
+
+The systems that hold the risk speak protocols an HTTP gateway can't decode: SSH, RDP, database wire protocols, Kubernetes exec, cloud consoles and increasingly Model Context Protocol (MCP) servers. The Delinea Proxy brokers them through one enforcement point, injects the credential and evaluates policy on each action. Privilege Control for Servers and Privilege Manager elevates privilege on the target, for the specific command or application and not the whole account.
+
+Delinea isn't entering the AI-gateway category. Runtime authorization is what PAM becomes when the privileged actor stops working at human speed.
+
+Who needs runtime authorization?
+
+The population is larger than the one PAM was built for. It includes five kinds of actors:
+
+Administrators on infrastructure. The original PAM population still needs vaulting, brokering, session recording and just-in-time elevation, now decided per action.
+
+Developers and their coding agents on production. The developer needs to read and write; the agent launched with that access needs to read.
+
+Autonomous agents and workloads. They act under their own authority with no human in the session, so all seven laws are their minimum.
+
+Agents acting for business users. An assistant connected to a CRM, finance system or HR platform holds everything its person can reach.
+
+Business users on sensitive applications. The Seven Laws post defined privilege as any capability to move money, move data or change a control regardless of who holds it.
+
+A treasury analyst who can change a vendor's bank details, a sales operations user who can export the pipeline, a support agent with impersonation rights and an HR administrator who can change a salary all hold privilege.
+
+Each can do more damage in one application than many administrators across a fleet of servers.
+
+Why didn't business users get privilege controls?
+
+Nobody paid attention to a person’s own instinct for self-preservation. This control was already successfully running because people fear consequences. They know their job and reputation depend on what they do with their access, and that works like an unwritten policy engine. They hesitate before unusual, large or irreversible actions, ask whether someone should sign off, notice when a request looks wrong and limit their own volume.
+
+None of this appears in any policy, but it's why broad standing access for business users rarely ended in disaster.
+
+An agent has no job to lose, no reputation, no fear of an investigation. Faced with an obstacle, it works around it, as the deleted database and the edited policy showed.
+
+Once a person can hand a session to an agent in two clicks, certification-time governance isn't enough. The access stays the same and the brake disappears, so controls must replace the hesitation, the second opinion and the limit on volume that human judgment provided.
+
+The applications and the actors are different. The obligations are the same.
+
+Why you shouldn’t try to inventory every agent
+
+Agents appear in seconds, inherit credentials nobody issued and spawn more agents, so an inventory goes stale before you finish it. Start with what you're protecting (production databases, the deployment pipeline, financial systems and customer records) and put the control where anything, human or agent, reaches them.
+
+Three levels follow the Foundational, Enhanced and Adaptive phases of the Delinea Identity Security Maturity Model, applied to the moment of action, and a team can reach the first in weeks.
+
+Level 1: Broker the crown jewels
+
+Goal: nothing reaches a sensitive system directly, and nothing that reaches it holds a credential.
+
+Route all human and agent access to a short list of sensitive systems through the runtime authorization path.
+
+Inject credentials at access, scope them to the session and remove them afterward, and retire API keys and passwords in config files.
+
+Separate agent identity from human identity so every action traces to one.
+
+Record the action, not the connection: the query, the command and the tool call.
+
+Write first-deny rules for irreversible actions: destructive schema changes, mass deletes, kubectl delete in production namespaces and changes to the policy plane.
+
+This level addresses a common incident pattern that starts with a valid credential and an approved endpoint and ends with a destructive action nobody evaluated.
+
+Level 2: Bound every action
+
+Access exists only for the task, and policy is narrower than the credential.
+
+Make access just-in-time. A policy or a person approves the request, and it expires when the task completes.
+
+Write policy by actor type, not only by role. The agent a human launches gets a strict subset of that human's rights.
+
+Elevate for the action, not the account. Accounts run without administrative rights and a specific command or application gets elevation on the target, then drops back.
+
+Escalate the high-risk action, not the whole session. Pull in a human before anything that changes a control, moves data out or can't be undone.
+
+Remove standing privilege. Eliminate standing privilege from the humans behind the agents, especially rights over the authorization policy itself.
+
+Level 3: Enforce everywhere, continuously
+
+The same identity and the same centrally defined policy are enforced at every checkpoint, and decisions respond to changing risk mid-task.
+
+Enforce at the target as well as the path. Privilege Control for Servers evaluates cached central policy on the host and can require approval before elevation.
+
+Make the decision dependent on context. Resource sensitivity, device posture and identity risk signals at runtime feed each action decision, so a compromise signal narrows access mid-session.
+
+Give every agent a named sponsor. Tie its lifecycle to that person, so its access ends when the person leaves or the purpose ends.
+
+How should you read the levels?
+
+Run them per actor class, not once for the whole organization. An environment can sit at Level 2 for human administrators and below Level 1 for the agents acting for them; an average hides that.
+
+For people, Levels 2 and 3 are a maturity curve. For anything that isn't a person, Level 2 is the minimum. An agent can't be supervised or deterred, so the bounding happens in the authorization itself.
+
+Runtime authorization governs what crosses a point where Delinea can enforce policy. A user's OAuth grant from an AI assistant directly to a SaaS application doesn't, so Law 1 still requires you to find and govern those grants.
+
+An agent can’t outrun runtime authorization
+
+IAM decides at the door, IGA decides on a schedule, and runtime authorization decides while the work is happening. That's the decision an agent can't outrun, and where the credential, identity, scope, recording and check come together.
+
+Read the full version of this post on LinkedIn for the complete law-by-law table, the incident details and every step of the three levels."
 6ddbd05bab58,6ddbd05bab58,2026-12-07 13:00 UTC,General Security News,Delinea,Delinea Blog,Identity Security Posture Management,Article,Faster Access Decisions with your Security Team Still in Control,https://delinea.com/blog/iris-approver-faster-access-decisions,Approver powered by Delinea Iris AI is now generally available on the Delinea Platform and it puts those answers in front of your approver,"What you will learn
 
 How Iris Approver checks requester risk, MFA use, justification, duration and tickets, how Recommend and Decide modes differ and how to roll it out one Secret Server workflow at a time, with every decision on record.
@@ -581,52 +766,3 @@ The initial vulnerability gave the attacker a foothold, but the trust between se
 Railway has addressed the specific weaknesses involved. The broader problem is familiar: credentials are often protected individually, while the access they provide across connected systems receives less attention.
 
 Thanks to Railway’s very detailed analysis, every defender has a real attack chain to test their own environment against. That's the kind of openness our industry should reward. If you ever end up in Railway's shoes, publish as they did. The rest of us will be better for it."
-0f52fff49b5d,0f52fff49b5d,2026-11-12 13:00 UTC,General Security News,Delinea,Delinea Blog,Identity Security Posture Management; AI Security; Code Security; Container Security,Article,When Coding Agents Inherit Your Pipeline’s Permissions,https://delinea.com/blog/when-coding-agents-inherit-your-pipelines-permissions,"Nobody attacked anything, and according to the founder, all it took was nine seconds","What you will learn
-
-How coding agents borrow the permissions of your CI/CD pipeline, why enforcement is thinnest in those environments and how to scope agents to the task, treat pipelines as privileged identities and check each action at runtime.
-
-A coding agent working in PocketOS’s staging environment hit a credential error, found an unrelated API token and used it to delete the production database and the backups stored alongside it.
-
-Nobody attacked anything, and according to the founder, all it took was nine seconds.
-
-Most of the conversation about coding agents is about the code they write, but engineering and security leaders need to be able to say what an agent can set in motion, and whose authority it uses when it does.
-
-Enforcement is thinnest where AI agents do their work
-
-In Delinea’s 2026 Identity Security Report, Fall Edition, 2,254 IT and security leaders told us where AI access is checked at the moment of action, before the action runs. CI/CD pipelines came in at 35% and Kubernetes at 28%, the lowest of the six environments we asked about. And 47% of organizations lack enforcement at the moment of action across at least two of the six.
-
-Those are the environments developers hand off to agents first, and they're where deploy roles, cluster permissions, and production credentials live.
-
-The agent doesn’t need the prod credential
-
-Say you ask an agent to bump a service in staging. It updates the deploy workflow and opens a pull request. On GitHub, a pull request from a branch in the same repo runs the workflow as modified in that PR. If the workflow can pick up the pipeline’s cloud role, and that role reaches prod as well as staging, the agent’s edit now has production authority behind it.
-
-The agent never touched a prod credential. It borrowed the pipeline’s.
-
-Over-scoped CI roles were a problem long before agents showed up. Workflows branch too, but someone wrote and reviewed every branch. An agent can write a new one and trigger it in the same session.
-
-Permissions that were safe for a predictable job become much broader once the identity using them can improvise
-
-Identity has to follow the action
-
-Security teams already know how to limit privileged access. Agents need those same controls applied to each action because they decide what to do next on their own.
-
-Scope the agent to the task, not the person who launched it. You might be allowed to query the production database, but your agent shouldn’t inherit that because you started it. A policy that can tell the two apart lets your query through and stops the same query when the agent sends it.
-
-Treat the pipeline as a privileged identity. The deploy role is what actually touches prod, so it deserves the scrutiny you’d give an admin account: one role per environment, and a human review before anything reaches production.
-
-Keep enforcing policy after access is granted. Authentication only checks who's connecting, so a command an agent runs 40 minutes into the session goes through unchecked. Access should exist only while the task needs it, and each consequential action should be checked against policy before it runs.
-
-Where Delinea fits
-
-Delinea extends Privileged Access Management from the point of access to the moment of action. For the connections it brokers, including databases, servers, Kubernetes and MCP tools, access is granted just-in-time for the task, and in a brokered session the credential is injected at the proxy so it never reaches the agent. Each query, command and tool call is checked at runtime, and one that’s out of scope doesn’t run.
-
-Start with one agent-assisted workflow
-
-Pick one agent-assisted workflow and trace it to production. List each identity it touches, from the agent to the runner to the deploy role to the cluster, and what each one is allowed to do. Then find the point where a production action from a staging task would be stopped. If the answer is “we’d catch it in the logs,” you’ve found your gap.
-
-Explore the findings in Delinea’s 2026 Identity Security Report, Fall Edition: The AI Enforcement Gap.
-
-WHITEPAPER The AI Enforcement Gap
-
-See where the gaps are and how to extend control from the point of access to the moment of action."

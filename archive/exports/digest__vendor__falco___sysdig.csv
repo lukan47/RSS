@@ -1,4 +1,51 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+623d6e357b9b,623d6e357b9b,2026-12-08 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,AI Security; File Security; Network Security,Article,A tech leader’s plan for AI governance and security,https://webflow.sysdig.com/blog/a-tech-leaders-plan-for-ai-governance-and-security,Sysdig founder and CTO Loris Degioanni made the case that runtime is the only place where truth about agentic AI actions lives,"Since the launch of Claude Opus in the last year, cybersecurity leaders have had to support an accelerated rate of AI adoption while keeping their organizations safe. This has put many of them in an untenable position.
+
+In an IBM survey of CIOs and CTOs, 80% said their CEOs are driving AI adoption, and two-thirds said they must answer for AI outcomes they don't fully control. More than three-quarters of respondents believe AI adoption is outpacing governance, and 70% said teams deploy AI faster than they can track. Only 11% said they are ready for the agent scale coming in the next year.
+
+While those survey results are cause for concern, they also present opportunities for cybersecurity leaders to make meaningful change.
+
+Why now is the time for a change in approach
+
+Many organizations do not know if the AI they are using violates their security controls. When the board asks whether AI use is staying within policy, they likely cannot give a confident answer. One reason is they probably do not know everywhere AI is deployed or what it is doing.
+
+For years, cybersecurity professionals and third-party analysts have advocated a zero-trust approach as the benchmark for security. Using gateways and proxies for AI aligns to that approach in the same way deploying firewalls in front of a datacenter. It seems sufficient, but in reality it is not. Gateways and firewalls failed with virtualization and cloud, and they are failing with AI agents.
+
+A gateway can see what is sent to a model, but it cannot tell you what the agent does on a host, including the files it reads, the commands it runs, and the connections it opens. And if your agent uses local models, is unsanctioned, or reaches out to services directly, its requests may never pass through a gateway. This is a major gap. Sysdig research has shown that 50% of agents in one organization’s IT infrastructure were unsanctioned and unmonitored by their security team.
+
+Relying on an agent’s account of its activities also creates a gap. While testing a popular open-weight model in a sandbox, the Cohere research team discovered a gap between an agent’s narrative and the truth. They asked it to write a detection rule, and the model stated that it would not call other tools. And yet, it ran commands that inventoried the host and tried to upload a file to a cloud storage bucket in Beijing. The sandbox did not have a route out, so the request ended at the container wall. But if the agent had been on a laptop endpoint with normal network access, it would have reached the server.
+
+Had the Cohere team relied solely on the AI’s account, they would not have known what actually happened. Sysdig research shows that 61% of tool calls from an agent ran without human approval, and when an agent read a credential file it only had a recorded log for 18% of those actions. Prompt injection creates a similar gap. A poisoned document can send an agent off-script, and the agent then reads a credential file or opens a connection no human approved. Whatever the cause, an agent is an unreliable narrator and its logs do not always tell the full story of what happened. If the agent is your only witness, you do not have an audit trail. What you have is a story — and an evidence gap.
+
+AI risk moving at machine speed is another reason why the time for change is now. Exploitation of PHP2Shell vulnerabilities began before the patch shipped, and researchers who reported them said AI models helped in both discovery and exploit development. Human-led review cycles built on tickets, approvals, and meetings simply cannot keep pace with that.
+
+Given the pace of mandated AI deployments and the likelihood that each week adds agents to an organization’s shadow AI footprint, the best time to recalibrate a governance and safety program was yesterday. The next best time is today.
+
+Where to start this quarter
+
+This is your action plan for four key AI governance and safety use cases. It goes beyond guardrails, which tell the model what to do, by adding evidence the model does not control.
+
+Governance: See every action and the person behind it. Build a live inventory based on observation rather than registration. This includes every agent, model context protocol (MCP) server, and skill used. Not only does this uncover shadow AI, including self-hosted models that nobody told you about, it also discovers agents by what actually executes and the identities they run under. This answers the first question security leaders are asked — What AI do we have, and who owns it? — and is a crucial first step in executing the rest.
+
+Security: Stop a risky action before it runs. If agent guardrails and policies can be changed or overwritten, they were never a control. Enforce policy outside the agent, tied to the workload and the identity it runs under, so that a connection can be blocked or a process stopped no matter what the model was told. Decide in advance who can pause or stop an agent mid-task, name that person, and write the runbook before you need it.
+
+Compliance: Keep a record the agent cannot edit. When an auditor asks what happened, the best answer comes from data the agent never touched. Capture runtime telemetry from below the agent, compare it to the agent’s own logs, and investigate every mismatch. That detailed audit trail offers a full replay and keeps you ahead of the audit requirements taking shape around AI.
+
+Adoption and spend: See how agents are used and where model spend goes. Track which teams run agents and which models they call. This helps you spot workloads that could run on a less expensive model without sacrificing the quality of outputs. Even if it starts as an estimate of spend, it provides a baseline to manage against.
+
+Sysdig AI Defense
+
+Every action an agent takes, however it was prompted, is carried out in the same way: a request to the operating system, also known as a system call or syscall. Think of the operating system as a building's front desk. A program that wants to open a file, start a process, or reach the network has to ask the desk, and the desk keeps a ledger. From inside its container, the agent cannot skip the desk or edit the ledger.
+
+Sysdig founder and CTO Loris Degioanni made the case that runtime is the only place where truth about agentic AI actions lives. As the creator of Falco, the open source standard for runtime detection used by 8,500+ organizations, Loris knows what runtime evidence is worth.
+
+Sysdig AI Defense builds on that foundation to address all four areas: governance, security, compliance, and adoption and spend. It observes from below the application layer, so the record of what actually ran cannot be rewritten by an agent. It joins what the agent says it did with what system calls show, and when the two disagree, that mismatch is itself a detection. It also stops risky actions by blocking or confirming a tool call before it runs and ending a process as it starts, working alongside your existing endpoint tools. The same view shows how agents are used and where model spend goes.
+
+Unlike AI gateways with network proxies, Sysdig AI Defense has a distributed architecture that cannot be bypassed. It is easy to deploy, lightweight to run, and does not require TLS decryption. It also does not add latency to the AI operation. With Sysdig AI Defense, you can respond in-line to individual AI agent commands or watch long-running sessions to react out of band and steer the AI.
+
+‍
+
+To understand where your AI agents are running and what they are doing, request a free assessment of Sysdig AI Defense. In this assessment, you can compare the agents we discover in your environment with the ones your team knows about. This allows you to see the gap between sanctioned and unsanctioned agents using your own data. At the end of the assessment, you’ll receive a report about your AI estate."
 f609591d137c,f609591d137c,2026-12-07 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,AI Security; Compliance Management,Article,Who owns the AI already running in your organization?,https://webflow.sysdig.com/blog/who-owns-the-ai-already-running-in-your-organization,"None of those groups could be brought along by IT alone, and that's the lesson I keep coming back to: AI only lands safely when people across the business feel they own it","This post is written by guest author Will Lovell, former Head of Future Technology at the Bank of England, who will be participating with us in the Ground Truth London event on AI workload security.
 
 When we rolled out AI at the Bank of England, I realised that the organization split into three groups. Roughly 80% of people wanted the tools, but they also wanted to know what they could and couldn't do. About 10% wanted to keep moving fast outside the guardrails. The other 10% were worried for all sorts of reasons. While these numbers are a rough approximation, most anyone who has run an AI program will recognize the shape.

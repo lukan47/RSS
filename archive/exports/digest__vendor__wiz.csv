@@ -1,4 +1,65 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+f2681d4768f1,f2681d4768f1,2026-12-08 14:30 UTC,Vulnerabilities & Patching,Wiz,Wiz Blog,AI Security; Vulnerability Management; Identity Security Posture Management; Attack Surface Discovery,Article,What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability,https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways,"At the same time, attackers have compressed exploitation timelines nearly to zero","Application security is facing a widening structural gap. Software creation has accelerated dramatically (with 80% of organizations adopting AI IDE extensions and 71% leveraging coding assistants), while vulnerability backlogs continue to grow. According to the 2026 Verizon Data Breach Investigations Report (DBIR), median industry remediation timelines for critical vulnerabilities inflated from 32 to 43 days, leaving 74% of critical backlogs unresolved.
+
+At the same time, attackers have compressed exploitation timelines nearly to zero. Industry tracking from Zero Day Clock shows that across 3,500+ confirmed-exploited CVEs, average time-to-exploitation dropped from 2.3 years in 2018 to 21.5 days in 2025, while median time-to-exploitation collapsed from 2.1 years to 0 hours.
+
+The integration of generative AI and agentic reasoning goes far beyond simply executing attacks faster. By automating the complex, iterative decision-making of a human penetration tester, agentic workflows eliminate the bottleneck of strictly time-boxed manual assessments, dramatically expanding both testing speed and coverage across proprietary, custom code.
+
+To understand how modern enterprise environments actually hold up under machine-speed, contextual inspection, Wiz Research analyzed aggregated telemetry from initial autonomous assessments across hundreds of enterprise cloud tenants and tens of thousands of findings evaluated with Wiz Red Agent. The full findings are published in The AI Offensive Security Report.
+
+Here is what the empirical data reveals about the real anatomy of modern exposure.
+
+1. Autonomous Offensive Scanning Exposes Vulnerabilities Within Minutes
+
+Traditional Attack Surface Management (ASM) and posture tools play an essential role in identifying exposed assets and validating exploitability of known risks such as CVEs and misconfigurations by leveraging signature-based rules. However, in the era of AI-accelerated development, it is not enough to test with deterministic rules, and teams need understand whether an adversary can chain custom application behavior and logic flaws into a real compromise.
+
+Initial telemetry across newly onboarded cloud accounts, custom application footprints, and undocumented shadow APIs shows that exploitable flaws frequently exist from day one:
+
+Immediate Critical Discovery: Among evaluated environments that uncover verified Critical vulnerabilities, 36% identify their first Critical finding within the first hour of autonomous testing, and 52% do so within 24 hours.
+
+14-Hour Median Time to Dsicovery: Across this affected cohort, the median timeline to uncover an initial critical exploit pathway is 14 hours.
+
+Systemic, Multi-Vector Risk: Affected organizations uncover a median of 3 verified Critical vulnerabilities during initial baseline assessments, pointing to recurring architectural and authorization drift rather than isolated misconfigurations.
+
+2. Logic and Trust Boundary Failures Dwarf Traditional CVEs
+
+Empirical data from autonomous offensive testing demonstrates that modern application risk is overwhelmingly concentrated in unique, context-specific broken runtime trust assumptions:
+
+Access Control & Exposure Failures (52%): More than half of all verified findings stem from missing server-side access controls, split between Sensitive Info Exposure (29%) and Unrestricted Access (23%) across exposed debug consoles, admin interfaces, and internal data endpoints.
+
+Authentication Bypasses (22%): Nearly one in four leading findings occur where endpoints fail to verify caller identity or enforce session boundaries.
+
+Secrets Exposure (18%): Active cloud credentials, private keys, and API tokens remain directly reachable along application routes.
+
+Classic Code Flaws Are a Minority: By comparison, SQL/NoSQL Injection (5%) and Remote Code Execution (4%) account for less than one-tenth of leading verified findings.
+
+Because business-logic and access-control requests use valid HTTP syntax and conform to API schemas, conventional SAST and DAST scanners routinely interpret HTTP 200 OK responses as benign behavior. Uncovering these flaws requires contextual reasoning capable of inspecting response payloads and chaining state across multiple endpoints.
+
+3. Unauthenticated Endpoints Disproportionately Expose Workforce Data
+
+When broken authorization and missing authentication controls go undetected, the resulting data exposure often misses traditional perimeter threat models.
+
+Across all validated findings exposing personally identifiable information (PII), 55% involved internal employee records, compared to 30% involving user PII and 12% involving customer PII (with Patient PII at 3% and Student PII at 0.7%).
+
+Organizations routinely enforce strict controls around customer-facing portals while granting implicit trust to internal APIs, HR integrations, and staging environments. Once exposed externally, employee records provide adversaries with high-value attributes for targeted social engineering and internal spear-phishing, while user, customer, and regulated data leaks create immediate statutory notification liabilities under GDPR, CCPA, HIPAA, and FERPA.
+
+4. Deterministic Proof Supports Rapid Remediation
+
+This dataset also suggests that verified exploit evidence changes engineering behavior. Traditional vulnerability management stalls because developers spend days attempting to reproduce speculative scanner alerts, fueling friction between security and engineering teams.
+
+Across more than 30,000 resolved findings tracked over a trailing 90-day window, autonomous proof-of-concept validation dramatically compressed remediation timelines.
+
+Fleet-Wide Median MTTR of 4.5 Days: Engineering teams resolved 18% of validated findings within 24 hours, 59% within 7 days, and 91% within 30 days.
+
+Critical Risks are : Even though business-logic and authentication fixes require custom code refactoring rather than vendor patches, teams resolved verified Critical findings in a median of 5.9 days (5d 22h), more than seven times faster than the 43-day critical CVE baseline in the 2026 Verizon DBIR.
+
+Velocity Across Every Severity: Simpler Medium-severity fixes closed in a median of 2 days and 22 hours, High-severity issues in 7 days and 12 hours, and even Low-severity backlogs in 13 days and 1 hour.
+
+When defenders hand engineering teams reproducible, verified evidence of real-world impact rather than theoretical warnings, security triage is better positioned as a standard sprint workflow.
+
+Read the Full Report
+
+Explore complete architectural breakdowns, enterprise telemetry, and strategic guidance for engineering teams in the AI Offensive Security Report."
 ee3f9a1ef6d8,ee3f9a1ef6d8,2026-12-07 19:27 UTC,"Attacks, Breaches & Threat Intel",Wiz,Wiz Blog,Data Security Posture Management; Identity Security Posture Management; Threat Intelligence; Cloud Risk Management,Article,The Threat Landscape Has Evolved. So Has Australia’s Cyber Resilience Playbook.,https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience,io/platform/wiz-code Wiz Defend - Supported runtime threat detection and cloud investigations,"ASD Essentials in brief
 
 The Australian Signals Directorate (ASD), Australia's national signals intelligence and cyber security agency, developed the Essential Eight as a baseline of eight practical measures to protect internet-connected enterprise IT networks. Widely adopted across Australian Government and industry, it introduced maturity levels to guide progressively stronger implementation of safeguards such as patching, multi-factor authentication, restricting administrative privileges and backups. Launched in October 2026, ASD Essentials represents a much-needed evolution of the Essential Eight - building on its strengths while recognising that cyber resilience now demands a broader approach.

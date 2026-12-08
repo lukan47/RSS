@@ -1,4 +1,156 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+83648bad7bfb,83648bad7bfb,2026-12-08 16:00 UTC,General Security News,Fortinet,Fortinet Blog,AI Security,Article,"Cybersecurity Requires New Skills, Certifications Help Close the Gap",https://feeds.fortinet.com/~/976213850/0/fortinet/blogs~Cybersecurity-Requires-New-Skills-Certifications-Help-Close-the-Gap,The skills gap report found that 91% of IT decision-makers prefer candidates with technology-focused certifications,"Cybersecurity is an industry where an individual’s skills must keep pace with constant change. New technologies alter how organizations operate, and new threats change how they must defend themselves. These developments and the growing use of AI create new challenges and responsibilities for security professionals.
+
+As the cybersecurity skills gap transforms, IT leaders are looking beyond just hiring to build the capabilities they need. Many organizations are helping people already on their teams upgrade their abilities by giving them opportunities to learn and earn cybersecurity certificates while on the job.
+
+The Fortinet 2026 Cybersecurity Skills Gap Report shows just how important that investment has become. Ninety-two percent of organizations say they would pay for employees to obtain cybersecurity certifications, the highest level reported in the past five years. This willingness to invest in employee education signals a broad shift that organizations increasingly view cybersecurity skills development as an ongoing business need, not a one-time training exercise.
+
+The Skills Needed Today Won’t Be the Same Tomorrow
+
+The cybersecurity workforce must keep pace with a rapidly evolving threat landscape. AI is creating new opportunities to automate routine tasks and improve security operations, while also introducing new responsibilities around AI security, governance, and oversight. Today’s cybersecurity professional, who is an expert in traditional network security, now needs to understand cloud environments, automation, AI-powered security tools, and new approaches to identity and data protection.
+
+Cybersecurity professionals must have opportunities to expand their knowledge, because organizations cannot simply hire for every new skill that emerges. Your organization needs a workforce that can continuously learn and adapt as the changes demand. An employee’s continuous professional development is vital to the individual, the organization, and the industry.
+
+Why Certifications Matter
+
+Training can help employees learn new concepts and develop practical skills. Certifications add another important element that they provide a recognized way to demonstrate knowledge and competencies.
+
+The skills gap report found that 91% of IT decision-makers prefer candidates with technology-focused certifications. Among those who value certifications, 67% say they look for them because they validate cybersecurity skills, competencies, and knowledge.
+
+Think of a certification as a common measuring stick. It gives an employer a clearer way to understand what a candidate or employee has studied and demonstrated, particularly when evaluating skills that may be difficult to assess from a resume alone.
+
+Certifications are also already part of the cybersecurity workforce. Eighty-five percent of respondents say they personally hold a technology-focused certification, and the same percentage say someone on their team holds one. Clearly, certifications are more than just a hiring consideration. They can be part of how organizations develop existing employees, prepare people for new responsibilities, and create clearer paths for professional growth.
+
+Certifications work best as one part of a broader workforce development strategy that combines education, hands-on practice, professional development, and real-world experience.
+
+Preparing for the Skills Ahead
+
+The need for certification is also evolving alongside AI. Our report found that 92% of organizations are likely to invest in AI-related cybersecurity training or certifications in the next 12 months, with 58% saying they are very likely to make that investment.
+
+This interest reflects a practical challenge. Organizations are adopting AI, but they also need people who understand how to use, secure, and manage it. The skills shortage makes that especially important. Sixty percent of respondents say finding candidates with specific AI experience in cybersecurity is a current recruiting challenge. At the same time, organizations report needing new skills related to AI model development, AI tool oversight, and security automation. Building those capabilities internally gives organizations another way to prepare their workforce for what is coming.
+
+Make Skills Development Part of the Workforce Strategy
+
+The most effective skills development strategies extend beyond completing a course or earning a certification. Organizations can create opportunities for people to apply what they've learned and continue building their expertise.
+
+That can include:
+
+Continuous technical training
+
+Professional certifications
+
+Hands-on labs and practical exercises
+
+Cross-training in emerging areas such as AI and automation
+
+Mentorship and knowledge sharing
+
+Opportunities to take on new responsibilities
+
+Clear career development pathways
+
+The report also points to a connection between skills development and retention. Forty-eight percent of respondents identify a lack of training and upskilling opportunities as a retention challenge, making professional development an important part of keeping experienced cybersecurity talent engaged.
+
+For organizations competing for a limited pool of cybersecurity professionals, helping existing employees grow can strengthen both workforce capability and retention.
+
+Building Skills that Keep Pace
+
+The cybersecurity skills gap will continue to be a challenge as new technologies emerge and expand. Organizations that make continuous skills development part of their workforce strategy will be better positioned to adapt.
+
+The Fortinet Training Institute offers training and certification pathways designed to help cybersecurity professionals build and validate their skills across different levels of expertise. The Fortinet NSE Certification program includes pathways ranging from foundational knowledge through advanced and expert-level cybersecurity skills, aligned with evolving technologies and industry demands. For organizations, this creates another way to strengthen their employees while continuing to recruit new talent.
+
+Download the Fortinet 2026 Cybersecurity Skills Gap Report to explore the trends shaping the cybersecurity workforce.
+
+Need more guidance on building cybersecurity skills? Explore Fortinet Training Institute programs and certification pathways to learn how Fortinet is helping organizations close the cyber skills gap through accessible training, upskilling, reskilling, and workforce development."
+20250c18523a,20250c18523a,2026-12-08 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Network Security; Server & Workload Protection; Endpoint Security; Identity Security Posture Management,Article,Your First 90 Days of Post-Quantum Cryptography Readiness,https://feeds.fortinet.com/~/976198856/0/fortinet/blogs~Your-First-Days-of-PostQuantum-Cryptography-Readiness,"Hybrid key exchange, strong parameters, and crypto agility provide a foundation for adapting as standards and threats evolve","Fortinet gives security teams visibility into where quantum-safe protocols are in use, where classical cryptography is still the only protection, and how adoption changes over time.
+
+FortiNDR is vendor agnostic. It monitors network traffic from any device type and identifies which devices, endpoints, and applications negotiate quantum-safe protocols and which still use only classical cryptography.
+
+FortiSASE traffic logs show whether web and application sessions use quantum-safe protocols, extending that visibility to remote users and SaaS.
+
+FortiAnalyzer reports unsafe algorithm use and the adoption of quantum-safe algorithms over time, providing leadership with metrics to track progress.
+
+Protect each hop
+
+Touchpoint
+
+Quantum-safe target
+
+Endpoints
+
+FortiEndpoint builds quantum-safe ZTNA tunnels with hybrid X25519MLKEM768 key exchange plus quantum-safe IPsec VPN
+
+Device keys
+
+Device identity and certificates re-issued on ML-DSA
+
+SD-WAN edge
+
+FortiGate terminates SD-WAN IPsec VPNs with ML-KEM key exchange and ML-DSA authentication
+
+Data center HSM and PKI
+
+HSM supporting ML-KEM, ML-DSA and SLH-DSA for keys and signing; FortiGate, FortiADC, and FortiWeb terminate or upgrade TLS for data center apps
+
+DCI, DR and hybrid cloud
+
+FortiGate IPsec to DR sites and AWS/GCP with ML-KEM and ML-DSA; AES-256 hardware acceleration keeps large elephant flows fast
+
+Management plane
+
+FortiManager, as the source of truth for FortiGate, audits SD-WAN and data center configurations so SSH, HTTPS management, syslog, and TACACS+ are quantum safe, not just IPsec
+
+For a prescriptive look, our latest FortiGuard Labs Threat Signal report on the NSA Post-Quantum Cryptography Advisory details where each Fortinet product could help achieve these goals.
+
+Why performance holds up
+
+ML-KEM and ML-DSA only change how keys are agreed upon and how peers authenticate. The bulk data still runs over AES-256, which NSA's CNSA 2.0 suite already treats as quantum-resistant. The FortiGate hardware acceleration of AES-256 still applies, so high-volume data center interconnect and DR replication traffic stays fast after the switch to PQC key exchange.
+
+CIRG advises choosing the highest security level each application supports. Where an application can accommodate the additional size and processing cost, consider stronger parameter sets than the X25519MLKEM768 baseline.
+
+Preparing for the Transition with Fortinet
+
+PQC readiness starts with visibility and a phased migration plan. Fortinet helps organizations inventory cryptographic use, measure exposure, and prioritize protection for high-value communications. Hybrid key exchange, strong parameters, and crypto agility provide a foundation for adapting as standards and threats evolve. A practical next step is to establish a baseline, identify priority links, and track progress through the 90-day readiness plan.
+
+Next steps:
+
+Baseline quantum readiness with FortiManager and FortiNDR, including firmware and configuration gaps
+
+Enable quantum-safe IPsec on SD-WAN, DCI, and DR links first
+
+Extend PQC to ZTNA, remote access, and the management plane (TLS, SSH, Syslog, HA communications)
+
+Report progress to leadership with FortiAnalyzer metrics
+
+See Quantum-Safe FortiOS in Action
+
+Watch FortiOS establish hybrid key exchanges, inspect encrypted traffic, and authenticate TLS sessions with post-quantum certificates.
+
+Video
+
+What it shows
+
+What's New in FOS 7.6.4 Part 2: Quantum Ready!
+
+FortiOS 7.6.4 enhancements that protect networks against future quantum threats, covering cryptographic readiness and performance
+
+Native TLS 1.3 SSL Hybrid Key Exchange Support with SSL Deep Inspection in Flow Mode in FortiOS 8.0
+
+FortiGate inspecting TLS 1.3 traffic that uses hybrid PQC key exchange such as X25519MLKEM768, without breaking access to PQC-enabled sites
+
+FortiOS 8.0.1 Post-Quantum TLS Authentication Support with ML-DSA
+
+Using ML-DSA certificates for post-quantum TLS authentication
+
+Sources
+
+NSA: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems
+
+CIRG: Initial Assessment of Anthropic's Findings on Lattice Cryptography
+
+Fortinet: From Awareness to Action: Helping Organizations Prepare for Post-Quantum Cryptography
+
+FortiOS 8.0.2 Administration Guide: Post-Quantum Cryptography for IPsec key exchange"
 63fcd9053a52,63fcd9053a52,2026-12-07 16:00 UTC,Product & Roadmap,Fortinet,Fortinet Blog,Zero Trust Secure Access; AI Security; Network Security,Article,Fortinet Expands Unified SASE for Secure AI Adoption and Network Modernization,https://feeds.fortinet.com/~/976142660/0/fortinet/blogs~Fortinet-Expands-Unified-SASE-for-Secure-AI-Adoption-and-Network-Modernization,"A key concern is the “harvest-now, decrypt-later” attack, in which adversaries collect encrypted communications today and decrypt them once sufficiently powerful quantum...","As organizations accelerate cloud adoption, embrace generative AI (GenAI), and support distributed workforces, their networking and security requirements continue to evolve. Users need secure, reliable access to applications wherever they are hosted, while IT teams must manage growing complexity and emerging threats.
 
 Organizations also need greater visibility into how employees use GenAI applications, more efficient ways to manage their security infrastructures, and stronger protection for sensitive communications as quantum computing advances.
@@ -363,172 +515,6 @@ This year’s General Assembly offers an opportunity to build on this work and s
 Following the assembly, we will share perspectives from the discussions and what the outcomes mean for the continued disruption of cybercrime.
 
 Learn more about Fortinet’s collaboration with INTERPOL and the Cybercrime Atlas."
-bc43f469279e,bc43f469279e,2026-12-01 10:00 UTC,General Security News,Fortinet,Fortinet Blog,AI Security; Network Security,Article,Real-Time AI Security Reasoning: How Fortinet Plans to Leverage NVIDIA Groq 3 LPX Across Inline Enforcement and SecOps,https://feeds.fortinet.com/~/975230558/0/fortinet/blogs~RealTime-AI-Security-Reasoning-How-Fortinet-Plans-to-Leverage-NVIDIA-Groq-LPX-Across-Inline-Enforcement-and-SecOps,"By planning for NVIDIA Groq 3 LPX integration across our inline enforcement and SecOps portfolios, Fortinet is building toward an architecture in which deterministic speed and...","Modern enterprise security faces a fundamental timing problem. Autonomous AI agents are beginning to chain multistep tasks—querying data stores, invoking external APIs, and delegating subtasks—in fractions of a second. At the same time, adversaries are automating reconnaissance and lateral movement, leaving security teams virtually no margin for lengthy investigation. Reviewing logs after an incident occurs is no longer viable: Inline controls must block risky behavior before malicious traffic enters a network or an agent executes a command, and SecOps platforms must correlate signals fast enough to stop breaches in progress.
-
-To address this, Fortinet plans to leverage NVIDIA Groq 3 LPX, powered by the NVIDIA Groq 3 LPU. By integrating deterministic, low-latency inference acceleration into our AI security and SecOps architectures, we see a clear path to running sophisticated analytical models inside the tight response windows enterprise networks require.
-
-Eliminating the Speed vs. Depth Compromise
-
-Every real-time security control, whether inspecting a network session, screening an LLM prompt, or evaluating endpoint activity, operates against a strict deadline: The verdict must arrive before the underlying transaction completes.
-
-NVIDIA Groq 3 LPX reshapes that architectural equation. Purpose-built for LLM inference, the LPU architecture and LPX system overcome memory bandwidth constraints and latency jitter by keeping model weights in on-chip SRAM and executing workloads on a deterministic, clock-cycle schedule. For both overall LLM serving and specialized security models, this design delivers substantial gains in throughput and latency, allowing Fortinet to run deeper, context-aware evaluations within strict real-time thresholds.
-
-High-Throughput Inline Decision Models for FortiGate and FortiAIGate
-
-Fortinet’s core focus is to accelerate inline security inspection and decision-making across our network and AI enforcement points. Our models evaluate context-rich inputs, including full session payloads, complex prompts, and multiturn agent histories, then return a permit, deny, or flag decision with ultra-low latency.
-
-Integrating LPX acceleration with Fortinet’s inline enforcement points creates major opportunities across both FortiGate and FortiAIGate:
-
-Deeper inline firewall inspection: Rather than relying exclusively on static signatures or lightweight heuristics to preserve throughput, FortiGate firewalls can utilize extreme low-latency decision models to analyze intricate payload context inline without adding perceptible network delay.
-
-Continuous runtime guardrails for AI agents: Purpose-built to protect enterprise AI deployments, FortiAIGate can leverage LPX-accelerated decision models to screen every prompt, tool request, and model response in real time, evaluating an agent's identity, invoked tools, and target data in context to block unauthorized actions before execution.
-
-Prompt-Rich Agentic Analytics for Fortinet SecOps
-
-While inline enforcement protects live traffic and agent interactions, SOC teams still contend with massive telemetry volumes across networks, endpoints, identities, and cloud environments, all while facing shrinking attack timelines.
-
-Alongside inline enforcement, we are planning to pair performance-enhanced LPX systems with prompt-rich agentic analytics across Fortinet SecOps, spanning FortiSOC, FortiAnalyzer, FortiSIEM, and FortiSOAR.
-
-Context-heavy agentic investigations: Autonomous SecOps workflows rely on feeding and correlating extensive, prompt-rich context into reasoning models, including raw logs, threat intelligence feeds, and user behavior data. A larger LLM with potentially lower, more predictable latency on LPX makes it practical to run multistep agentic analysis across massive telemetry sets without analyst wait times.
-
-Rapid root-cause triage and automated containment: Accelerating analytical reasoning within sub-second thresholds helps SecOps models filter out alert noise and pass high-confidence decisions straight into the converged Fortinet AI-Native Security Fabric, automating containment actions such as quarantining endpoints, revoking session tokens, or pushing dynamic firewall policies before an attack spreads.
-
-Looking Ahead
-
-Protecting the AI-driven enterprise demands tight alignment across networking, security, and accelerated compute. By planning for NVIDIA Groq 3 LPX integration across our inline enforcement and SecOps portfolios, Fortinet is building toward an architecture in which deterministic speed and deep security reasoning reinforce one another, empowering organizations to scale AI agents safely and outpace modern threats.
-
-To learn more about Fortinet’s AI security vision visit our website. Fortinet is also a silver sponsor at the upcoming NVIDIA GTC Washington, D.C., November 30–December 3. Stop by booth #415 to learn more about how Fortinet and NVIDIA are working together to secure the AI stack."
-1329e2325083,1329e2325083,2026-11-30 21:00 UTC,General Security News,Fortinet,Fortinet Blog,Identity Security Posture Management; Threat Intelligence; Vulnerability Management; AI Security,Article,2027 CISO Predictions and the Threat Horizon,https://feeds.fortinet.com/~/975065558/0/fortinet/blogs~CISO-Predictions-and-the-Threat-Horizon,"Threat actors’ offensive tooling, which now uses AI to identify vulnerabilities, weaponize attacks, and automate them, will reach a point where discovery-to-exploit is faster...","Implication: There are so many critical open-source libraries and software, many of which have been taken for granted or ignored while attention has been given to the bigger, better-known projects. These will come into focus in the coming year as attention shifts down the food chain to the interdependencies among the major projects. Expect a wild ride.
-
-The patch window collapses below ability to remediate
-
-AI-assisted vulnerability discovery and exploit generation have compressed n-day weaponization from weeks to hours. Edge and security infrastructure, VPN concentrators, firewalls, and management appliances, will naturally be targeted for initial access precisely because they are internet-facing, credential-rich, and often not actively patched.
-
-Threat actors’ offensive tooling, which now uses AI to identify vulnerabilities, weaponize attacks, and automate them, will reach a point where discovery-to-exploit is faster than even most organizations’ change approval process, let alone their deployment cycle.
-
-Implication: For enterprises, the answer is to apply preventive compensating controls, not just faster patching, because the patch cycle cannot be compressed enough. Organizations should consider additional controls, including:
-
-Continuous threat exposure management (CTEM) ensures you know where your critical assets are and what technology they use so you can act rapidly when needed.
-
-Take yourself out of the fight by putting all internal resources behind ZTNA, SASE, or PAM.
-
-Prioritize your response. You can’t do everything immediately. Prioritize your response based on exploitability, not just the severity.
-
-Reduce the blast radius by employing network segmentation.
-
-Detect rapidly using a unified SOC solution to identify risks through AI-assisted log analysis, endpoint detection and response (EDR), deception, and network detection and response (NDR) to quickly identify breaches and lateral movement.
-
-For more details, see The Cyber Implications of Frontier Cyber Models for Organizations and Customers.
-
-AI-driven deepfake identity fraud goes industrial
-
-According to World Economic Forum research, CEOs ranked cyber-enabled fraud and phishing as their top concerns for 2026.
-
-Synthetic audio and video will continue to be used for BEC, helpdesk social engineering, and executive impersonation, with fidelity that defeats human verification. Fortinet has already observed AI-generated audio and images used in extortion and phishing attempts. As real-time, interactive synthesis improves in quality and cost, the last practical constraints on using it at scale will be removed, and the 2027 expectation is that high-volume audio and video content will be used routinely in targeted phishing attacks.
-
-Implication: This is commonly (mis)classified as a training and awareness problem, but it is not. If you can no longer trust what you see or hear, it becomes an authentication problem. When voice and video become fully synthesizable, they lose all evidentiary value.
-
-We need an alternative control, for example, an out-of-band cryptographic proof of identity for any privileged action, such as credential reset, payment authorization, or granting access. Training and awareness that teach people to “look for artifacts,” for example, “put three fingers in front of your face,” may have worked for a short time, but this guidance will age badly as AI rapidly improves and will only create false confidence that will be exploited.
-
-Attacks aimed at your defensive AI
-
-AI is now deeply wired into the SOC, as evidenced by agentic SOC being the largest market segment at Black Hat 2026, with 43 companies focusing on this area. Most SOC vendors were focused on automating investigations after alerts occur; however, real-time agentic triage and automated remediation, the next phase of cybersecurity, are already emerging to keep pace with the speed at which threat actors operate. This brings a whole range of new risks.
-
-The attacker controls the agent’s input. In a SOC, an attacker can control and craft almost all the activity the agent reads: email bodies, log files, filenames, and user-agent strings. If the attacker can trick the agent into ignoring subsequent events, you are now blind to the attack.
-
-The SOC agent is your most valuable credential. This credential requires unfettered access to your SIEM, EDR, identity, cloud, and email, making it a prime target for intelligence gathering and lateral movement.
-
-Response can be turned against you. Automated containment can prevent an attack, but feeding an agent bogus evidence can cause it to auto-remediate production infrastructure, isolating critical accounts or blocking production traffic and resulting in self-inflicted denial of service. In multi-agent setups, a single incorrect conclusion can cascade before anyone realizes.
-
-Implication: We expect many critical incidents to be caused by well-meaning but runaway agents, and attackers to use these same techniques to mask their own activity by unleashing the chaos monkeys to divert attention while they achieve their goals unscrutinized.
-
-To avoid these risks, constrain the blast radius of automated actions, require human confirmation for irreversible operations, and ensure that every automated remediation can be replayed and explained afterward.
-
-Corporate Risks
-
-Insider risks
-
-Several recent breaches attributed to Shiny Hunters / Scattered Spider, including the crippling attacks on M&S and Jaguar Land Rover, began with one of the oldest tricks in the book: social engineering.
-
-As networks harden their use of AI, the cost for threat actors to gain initial access will increase. In such cases, actors will naturally fall back on these social engineering techniques to gain access and prey on people’s weaknesses. Given the high cost of living and skyrocketing fuel costs, Fortinet expects simple tricks like offering gift cards to click links to become more effective, but threat actors are also shifting to offering employees a cut of any ransom payment that might occur. Joe Tidy from the BBC was offered a 15% cut of a possible $10 million ransom: “If you give us access to your PC,” the criminal group known as Syndicate told him, “You would never need to work again,” which is certainly a tempting offer.
-
-Implication: It is not just the outside world we need to be concerned about. Monitoring internal staff for lapses in judgment and silly mistakes, such as opening a phishing email or clicking a link about a tax-return windfall, has long been a concern. Offers of multi-million-dollar windfalls when people are in difficult situations, such as debt, gambling, or family members needing healthcare, are difficult to defend against. But training employees on the risks and having robust detection capabilities in place, such as EDR/MDR and automated SOC detection and response, are key.
-
-Synthetic workforce
-
-AI-generated candidates passing through full remote hiring pipelines at scale is the tradecraft observed in state-sponsored IT worker schemes. By 2026, these schemes had become so severe that the FBI offered a $5 million reward for information leading to the disruption of the financial mechanisms of persons engaged in certain activities that support North Korea (Democratic People’s Republic of Korea, DPRK).
-
-As the technology needed to run such scams becomes commoditized and automated, and as a new generation of AI-skilled workers comes online, expect this to proliferate as criminal gangs and individual contributors working multiple jobs operationalize it.
-
-Implication: The risk of a DPRK operative posing as a trusted employee within your network is clearly concerning but hopefully rare. As this technique becomes commoditized, we expect to see it more and more. Watch for users with unexpected VPN connections, impossible travel, emails sent from different addresses, inability to contact the employee, and work delivered at unusual hours. These are all indicators that employees may be running multiple jobs or outsourcing activities to third parties and expect this to become more prevalent as enterprising employees automate their work with agents.
-
-Shift to recoverability
-
-While preventing compromise is the goal, CISOs run tabletop exercises to prepare for the inevitable breach. Part of any exercise is confirming business recovery, and as I said in 2026, CISOs are Resilience Officers, aiming to guarantee the Minimal Viable Business.
-
-As companies have adopted ransomware resilience, threat actors have pivoted. The extortion economy has shifted from breaching data confidentiality to damaging operational recoverability: backup sabotage, identity provider destruction, and emerging variants centered on AI assets, including model corruption, training data exposure, and poisoned fine-tuning claims.
-
-Implications: The goal of an attacker is to target whatever impacts the organization the most and cause as much disruption as possible. With Crime-as-a-Service increasing, and breaches being almost inevitable, boards have shifted their focus from prevention metrics to recovery assurance, such as:
-
-Recovery testing that assumes an intact identity provider
-
-Business processes now dependent on AI services with no documented manual fallback
-
-Backup infrastructure sharing an authentication domain with production
-
-Make sure you define and protect the minimum viable business, the smallest set of capabilities that keeps the organization running, and test recovery against a scenario in which both the identity infrastructure and AI services are unavailable.
-
-Geopolitics and Data Sovereignty
-
-Geopolitical risk has become an increasingly significant corporate risk. Regional conflicts continue to have global implications, collaboration is declining between regions, and data sovereignty is a critical issue. That’s especially true for companies with large global footprints.
-
-Conflicts continue to escalate
-
-We saw the impact of conflicts spill over into neighboring countries and any related organization, including aerospace companies, communications infrastructure, data centers, civilian airports, and major U.S. companies.
-
-Iran has made threats to expand these attacks into the U.S., and while these are just unconfirmed claims at this time, we face another year where we need to be on high alert.
-
-Implications: Disruptions are already significant in the Middle East and Eastern Europe, and we expect this to continue for the foreseeable future. And while the likelihood is low, the risk of an attack in the U.S. is non-zero. Preparing for disruption through regular resilience testing and tabletop exercises is important, and regardless of whether something happens, it is valuable preparation for any future disruption.
-
-Fuel prices remain high
-
-One of the biggest implications of the conflicts in Ukraine and Iran has been the impact on the global oil price. The continued restrictions on the Strait of Hormuz and disruptions to Russian gas supply lines is having impacts on travel, eating, chemical materials availability, and shipping costs.
-
-Implications: Higher fuel costs mean consumers have less to spend while additional shipping and manufacturing costs are passed on to them. This will likely affect businesses that rely on discretionary spending. Restaurants, retail, travel, and entertainment tend to be impacted as consumers tighten their budgets and cut back on “frivolous” luxury spending. Cars get refreshed less often, and when they do, they opt for smaller EV or hybrid models.
-
-The same concept applies to organizations that will adapt by cutting back on travel and nearshoring products. One other unfortunate side effect is the inevitable sweating of assets. Organizations that opt to do this must ensure they remain supported and patched, and do not introduce cybersecurity risk as a consequence of trying to save money.
-
-Regulatory and Compliance
-
-Regulatory compliance and increased liability
-
-The last year has seen multiple countries retreat into economic nationalism or protectionism, which has also had the knock-on impact of fragmented regulations.
-
-The CRA’s vulnerability-reporting requirements took effect in September, and many regions are now adopting their own cybersecurity standards such as ISMAP (JP), iRAP (AU), ENS (ES), Cyber Essentials (UK), BraCERT (BR), and many more.
-
-Implications: Fragmentation means less consistency, more work, and ultimately increased cost of business in regions. Under DORA oversight, uneven NIS2 transposition across member states, and SEC-style disclosure rules, CISOs face heightened personal accountability and tighter and tighter reporting deadlines.
-
-The beleaguered CISO has more and more on their plates—a little harmonization of standards would go a long way to help the industry in general.
-
-Synthetic reputational attacks
-
-Extortion is not new, but mandatory reporting timelines can turn a fabricated breach disclosure into an attack in its own right. An attacker could generate convincing synthetic ""leaked"" datasets, forge internal documents, and create AI-generated executive statements containing false claims. By setting looming deadlines around earnings, an acquisition, or SEC filing obligations, the attacker could force a ransom payment or a public statement before forensics can confirm or refute the claims. With 24-hour early warning obligations in many regulations, there is very little time to verify the facts first.
-
-Implication: This is an area where planning ahead and working in lockstep with information security, legal, communications, and investor relations are critical. Rehearse it as a tabletop exercise. The capability to be tested is the speed of a credible denial, which is a very different muscle from incident response.
-
-Cryptoagility becomes an audit finding
-
-Post-quantum migration deadlines for U.S. National Security System acquisitions shift from advisory to binding in January 2027. EU member states publish national PQC strategies and begin cryptographic inventories by the end of 2026, with the critical infrastructure transition targeted for 2030. Harvest now, decrypt later remains the operative threat model: passive, undetectable, and already underway against data with long confidentiality horizons.
-
-Realistic migration for large enterprises is measured in years, which means 2027 is when inventory gaps will become visible to auditors and customers.
-
-Implication: The 2027 problem is not quantum. It is about identifying how much of your firmware, embedded systems, and OT estate hard-codes algorithms and cannot rotate them at all. Migration will become critical soon, but it can only be planned once you understand the problem. Start by creating a crypto inventory now.
-
-Resource
-
-Security talent and operating-model disruption
-
-AI is having a significant positive impact on code security and SOC automation, and it is absorbing a majority of Level 1 SOC and AppSec triage work, a great outcome because it frees up time for more valuable tasks. However, this raises a more concerning problem: Are we pulling the ladder up behind new resources? Junior SOC engineers will never get to cut their teeth on the basics, which is often where we build our skills. Developers are becoming dependent on AI detecting mistakes rather than proactively learning good practice and fixing themselves."
 bb99afc1453e,aaf123dbc47b,2026-11-24 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Vulnerability Management; Identity Security Posture Management; Data Security Posture Management,Article,"Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers,"Attackers Can Target the Real Checkout, Too FortiGuard Labs also found underground listings offering access to existing online stores","A Missed Delivery May Lead to a Fake Payment Page
 
 FortiGuard Labs identified lookalike domains impersonating major carriers, including USPS, UPS, FedEx, and DHL. Fake delivery notices can direct shoppers to pages requesting a small redelivery fee or updated shipping information, enabling operators to collect payments or personal data.

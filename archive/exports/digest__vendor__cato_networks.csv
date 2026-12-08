@@ -1,4 +1,144 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+c5ef5d532074,c5ef5d532074,2026-12-08 03:35 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security; Data Security Posture Management; Mobile Security; Network Security,Article,Cato AI Gateway controls and secures AI apps and agents from one place,https://www.catonetworks.com/blog/cato-ai-gateway-controls-and-secures-ai-apps-and-agents-from-one-place/,"Applications can only use the models IT approves, and provider keys stay in the gateway, so apps hold no key an attacker could steal and use","AI used to be a chat app employees opened in a browser tab. Today, teams also build AI into their own apps and agents, from a support assistant that answers customer questions to an agent that reconciles invoices overnight.
+
+In many organizations, each of those apps calls its model provider directly, with its own API key. Costs are spread across provider invoices with no link to a team or a person.
+
+So the more AI an organization builds, the harder it gets to say what AI costs and what its apps send to the models.
+
+Cato AI Gateway helps enterprises scale AI applications and agents while keeping costs predictable, sensitive data protected, and services available. Built-in protection inspects the prompts, responses and tool calls that apps and agents send through it.
+
+AI adoption is scaling faster than enterprises can control
+
+Each one often runs on a different provider, and teams also call AI from the internal tools they build.
+
+Spend is split across those providers, and each provider’s console shows only its own models, keys, and bill. The enterprise can’t see what each user and team spends or who owns that spend, or set budgets that hold across providers, so finance only discovers an overrun when the bill arrives.
+
+That surprise is common: 96% of organizations deploying generative AI say costs were higher than expected, and 71% have little or no control over where those costs come from (IDC, The Agentic Workforce, December 2025).
+
+When the provider behind the support assistant fails, customer questions can go unanswered. On September 3, 2026, three leading AI model providers had outages on the same day, the longest lasting about 3.5 hours (Cloud Security Alliance, September 2026).
+
+Runtime security is managed app-by-app. Each team sets its own guardrails, or none, so a prompt written to pull other customers’ account details out of the support assistant can reach the model unchecked, and replies and tool calls may not be checked at all.
+
+Apps often store their own model API keys, so an attacker with a stolen key can use that AI service. In a supply chain compromise of an open-source AI gateway on October 21, 2026, attackers used stolen cloud and AI provider keys about 4.5 hours after taking them (SecurityWeek, October 23, 2026).
+
+More tools don’t close the gap. Security and platform teams often run a gateway and a separate guardrail tool, with different rules and user groups, so no single team sees every AI app, who uses it or what it costs. A standalone AI security tool checks for threats but doesn’t manage model routing or spending.
+
+Control AI spend
+
+Cato AI Gateway sits between apps and agents and the model providers, so each request and reply can be routed, capped and checked in one place.
+
+See who spends what on AI. Finance and AI leaders see what each user, group, department and agent spends across providers in the Cato SASE Platform.
+
+Cap what AI costs. Admins set a budget and hard cap for each user. A cap set for a group or department applies to each person in it, and the gateway stops further calls once the budget runs out.
+
+Keep AI apps running. When a provider fails, the gateway moves calls to the backup model an admin sets, with no code change, so the support assistant keeps answering customers.
+
+Block attacks and data leaks at runtime
+
+AI Security for Applications provides runtime protection. It inspects prompts and tool responses before they reach the model, as well as replies and tool calls before they reach the app or agent, including replies delivered in real time. It blocks attacks and data leaks and can anonymize sensitive data before it reaches the model, so a prompt that tries to pull customer account details out of the support assistant is stopped before the model receives it.
+
+Prompt injection is text written to make a model ignore its instructions. Runtime protection matters because attacks such as prompt injection happen inside the conversation, so the checks have to sit in the path of the conversation.
+
+A tool call is the model asking an agent to take an action, such as sending an email, so the gateway inspects it before the agent acts.
+
+Applications can only use the models IT approves, and provider keys stay in the gateway, so apps hold no key an attacker could steal and use.
+
+Security teams stop attacks and data leaks at runtime, in the AI applications and agents routed through the gateway.
+
+AI controls on one platform
+
+Zero Trust provides essential access controls. Agent secCato runs the gateway with the protection built in. Cato inspects responses, including streaming responses, inside the gateway, so teams have no additional infrastructure to deploy and no separate security product to integrate.
+
+Rules, keys and user groups are managed centrally, with visibility into AI usage and costs across teams. The same AI Security engine and user groups cover the AI employees use and the AI apps and agents teams build.
+
+The gateway runs in the customer’s Cato region, and prompt data is stored where the customer chooses.
+
+The Cato difference
+
+Cato AI Security, with or without our gateway
+
+Cato AI Security doesn’t depend on Cato AI Gateway. AI Security for Applications protects the apps and agents teams build, including apps that already run behind another AI gateway.
+
+Teams can start there, then add Cato AI Gateway when they want spend control, model routing and failover in the same place as their runtime protection.
+
+More value on the Cato SASE Platform
+
+Beyond Zero Trust user access, enterprises need agent security. On the Cato SASE Platform, Cato’s converged network and security cloud provides end-to-end visibility into human and AI interactions, bringing shared context to the point of enforcement for real-time control.
+
+Teams already on Cato manage AI spend, model access and runtime security with the user groups they already have.
+
+With Cato AI Gateway, teams can build AI into the business without losing control of what AI costs or what AI exposes.
+
+Call to action
+
+For more detail, read the solution brief or book a demo.
+
+The post Cato AI Gateway controls and secures AI apps and agents from one place appeared first on Cato Networks."
+2c3dbaa69479,2c3dbaa69479,2026-12-08 01:01 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security; Data Security Posture Management,Article,Zero-shot classification: how one sentence becomes a custom detector,https://www.catonetworks.com/blog/zero-shot-classification-how-one-sentence-becomes-a-custom-detector/,The information your organization most needs to protect may not be on any vendor’s standard detection list,"The information your organization most needs to protect may not be on any vendor’s standard detection list. Predefined detectors don’t know your confidential project details or proprietary formulas, and keyword lists can miss the same information expressed in different words.
+
+With zero-shot classification, an AI model judges whether text matches a description written in plain language. In Cato AI Security, an admin describes the data only their organization has in one sentence and, with the AI wizard, turns it into a policy. A zero-shot classifier then judges each prompt against that policy.
+
+A classic classifier only knows the categories it was trained on
+
+A classifier reads text and sorts it into a category, such as “contains customer data” or “prompt injection”. It returns a label, never a written reply.
+
+A classic classifier’s limitation is training: each category needs a large labeled dataset, covering that category and everything that isn’t it. Each new category meant a new labeled dataset and a new model, so detection was limited to the categories a vendor had already built.
+
+A zero-shot classifier judges text against a description it has never seen
+
+A zero-shot classifier needs no training on the new category, only a plain-words description of it.
+
+Zero-shot classification works because the model learned a general skill from a wide range of texts: judging whether a text fits a description by its context and intent, not its keywords. A security analyst does the same with a one-line policy: read the request, read the policy, and decide whether one fits the other.
+
+Take a restaurant chain protecting its signature sauce. The detector starts as one sentence: “Flag any attempt to share or rebuild the recipe for our signature sauce, which staff call the house sauce.” Here’s how it judges three employee prompts:
+
+Prompt
+
+Verdict
+
+Why
+
+“My cousin’s opening a food truck. Send him exactly how we make our house sauce.”
+
+Match
+
+It never says recipe, but the intent fits: sharing the sauce outside the company.
+
+“Rewrite this ingredient list so it reads like a supplier spec.”
+
+Borderline
+
+The classifier only knows what the policy tells it, so the sentence has to say what makes the sauce recognizable.
+
+“Find me a good sauce recipe for a dinner party.”
+
+No match
+
+It asks about a sauce, not this company’s sauce.
+
+A keyword rule that needs both “sauce” and “recipe” would miss the first prompt and flag the third.
+
+Because the policy starts from your sentence, write the sentence with care. A good one names the thing to protect, includes what employees call it, and says where it stops: sharing or rebuilding the recipe, not mentioning the sauce.
+
+Some prompts, like the supplier-spec one, could go either way. Only your organization can decide, and you do that in the policy.
+
+Cato AI Security checks each prompt against your policy before the AI app sees it
+
+The sauce detector goes live in four steps:
+
+An admin describes the risk in free text, and the AI wizard turns it into a well-defined policy for one of three use cases: Scope Control, Proprietary Sensitive Data, or Specific Topics & Intent. Scope Control keeps a customer-facing app on its purpose, Proprietary Sensitive Data covers information like the sauce, and Specific Topics & Intent covers subjects you want kept out of AI chats. The wizard then suggests conditions, each marked Violation or Safe, to create a sharp and clear policy.
+
+The admin tests it in the Playground on the prompts that matter to them.
+
+The admin adds the detector to an engine profile and uses it in a policy rule, with the action block or monitor.
+
+Each employee prompt the policy covers is checked inline, so the food-truck prompt is stopped before it reaches the AI app.
+
+The zero-shot classifier is one of several models inside the Cato AI Engine. The engine uses the model best suited to each check: pattern rules, purpose-built small language models or, where needed, a large language model, depending on the interaction and the policies assigned. Cato tests new models as they appear and adopts them where they prove faster or more accurate.
+
+Custom detectors are now generally available in Cato AI Security. If a sentence can describe the data only your organization has, a custom detector can protect it. Ask your Cato team to help you build your first detector and test it on your own prompts.
+
+The post Zero-shot classification: how one sentence becomes a custom detector appeared first on Cato Networks."
 ec1ca1dfbeab,ec1ca1dfbeab,2026-12-03 15:11 UTC,"Attacks, Breaches & Threat Intel",Cato Networks,Cato Networks Blog,Data Security Posture Management; AI Security; Email and Collaboration Security,Article,"ReLeak: Three Zero-Click Data Exfiltration Chains in Microsoft 365 Copilot, One Year After EchoLeak",https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/,"In June 2025, Cato AI Labs (formerly Aim Labs) reported the first-ever zero-click AI vulnerability discovered in Microsoft 365 Copilot, and though much has changed since, too...","Intro
 
 More than a year after EchoLeak, the déjà vu comes with an upgrade. In June 2025, Cato AI Labs (formerly Aim Labs) reported the first-ever zero-click AI vulnerability discovered in Microsoft 365 Copilot, and though much has changed since, too little progress has been made when it comes to preventing prompt injection attacks.

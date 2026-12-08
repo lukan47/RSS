@@ -1,4 +1,264 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+c5c833a05e99,c5c833a05e99,2026-12-08 13:00 UTC,Product & Roadmap,Check Point,Check Point Blog,Threat and Exposure Management; Endpoint Security,Article,Check Point Exposure Management Adds Post-Quantum Readiness Scanning,https://blog.checkpoint.com/exposure-management/check-point-exposure-management-adds-post-quantum-readiness-scanning/,Connecting cryptographic assessment with the attack surface The new capability adds cryptographic readiness findings to the external assets already monitored through Check Point...,"Organizations accelerating their move to post-quantum cryptography need to identify which services require changes. For internet-facing applications, that means checking more than whether a connection is encrypted. Security teams need to understand the key exchange a service supports and whether its certificate chain faces an upcoming trust restriction.
+
+Check Point Exposure Management’s new Post-Quantum Readiness capability scans monitored domains and subdomains for these conditions. A dedicated dashboard lists the affected services, their technical details, and finding status, helping teams identify where upgrades require follow-up.
+
+Why the assessment is needed now
+
+The NSA’s December 2 advisory calls on owners, operators, and vendors of national security systems to accelerate their transition to post-quantum cryptography (PQC). Its recommendations include identifying cryptographic dependencies and planning their modernization.
+
+OpenAI and Anthropic have clarified that their recently disclosed cryptographic findings do not affect the post-quantum standards and do not pose an immediate threat to the public. Nevertheless, cryptographic migration takes time, particularly when applications depend on different hosting providers, software versions, and certificate authorities.
+
+Check Point’s explanation of the recent developments outlines the broader response. The accompanying webinar discusses what organizations should do next.
+
+What the scanner checks
+
+The capability assesses external HTTPS services by hostname, extending Transport Layer Security (TLS) checks to monitored subdomains. It addresses two separate conditions.
+
+Post-quantum TLS support. TLS 1.3 does not automatically provide post-quantum key exchange. The assessment checks support and classifies endpoints as Ready, Partially Supported, or Not Supported, alongside their key-exchange and TLS-version information.
+
+Certificate-chain risk. The scanner also identifies chains affected by Chrome’s plan to stop trusting certificate authority keys using P-256 from March 15, 2027. This is a separate finding: a service can support post-quantum key exchange while still using an affected certificate chain.
+
+These checks help distinguish a service requiring key-exchange modernization from one requiring certificate replacement. The two may involve different changes and different providers.
+
+What security teams see
+
+The Post-Quantum Readiness dashboard brings together assessed readiness, certificate-chain findings, and services without post-quantum key exchange.
+
+Figure 1. The dashboard summarizes post-quantum readiness and certificate-chain findings.
+
+Security teams can move from the summary to the affected assets and associated findings. The assessment provides context to support follow-up:
+
+Information
+
+How it supports follow-up
+
+Asset and port
+
+Identifies the assessed endpoint.
+
+Readiness classification
+
+Shows the endpoint’s assessed post-quantum TLS support.
+
+Key exchange and TLS version
+
+Provides technical details for investigating the required change.
+
+TLS termination
+
+Indicates whether the connection terminates at a content delivery network (CDN) or origin.
+
+Finding type and status
+
+Separates the issue identified from progress in addressing it.
+
+The capability also includes a dashboard summary and a detailed report of assets requiring attention. The not-ready alert is opt-in and rated Low. The Chrome certificate-chain alert is enabled by default and rated High, with an option to disable it.
+
+How the findings direct the work
+
+Consider two subdomains belonging to the same organization. One connects through a CDN, while the other terminates TLS on an origin server. Updating the CDN configuration does not establish that the origin service has changed.
+
+The termination information helps teams direct each finding to the appropriate provider or technical owner. A CDN-managed endpoint may require a provider setting, while an origin endpoint may depend on server software or application configuration. An affected certificate chain requires coordination with the certificate authority or hosting provider.
+
+Figure 2. The affected-assets list identifies services requiring follow-up.
+
+The capability provides guidance for CDN or origin changes and reporting to track outstanding findings. It does not apply the upgrades. Implementation remains with the teams and providers responsible for the services.
+
+What the assessment covers
+
+The initial release covers external HTTPS services on monitored domains and subdomains. It does not cover direct IP-address scanning, SSH, or post-quantum certificate assessment. Internal-asset coverage is planned for a second phase.
+
+The results should therefore be used as an assessment of the external services checked, rather than certification of organization-wide PQC readiness. Internal communications, software signing, firmware, and other cryptographic dependencies remain part of the broader migration program.
+
+Connecting cryptographic assessment with the attack surface
+
+The new capability adds cryptographic readiness findings to the external assets already monitored through Check Point Exposure Management.
+
+Security teams can identify services requiring attention, inspect the connection details, and track the findings in the same environment used to assess their external attack surface. That provides a concrete starting point for assigning upgrades and reporting what remains outstanding.
+
+Request a Free Post-Quantum Readiness Scan to identify gaps in post-quantum TLS support and certificate-chain risks across your external services."
+ff10c86f52fe,ff10c86f52fe,2026-12-08 13:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,AI Security; Endpoint Security; Data Security Posture Management; Email and Collaboration Security,Article,"November 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n0n Taking the Top Spot",https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot/,"n0n, a new extortion group relying heavily on AI-assisted tooling, ranked first by share of published attacks only two months after its first appearance","Key takeaways
+
+Organizations experienced 2,332 weekly cyber attacks on average in November, down 9% month over month but up 16% year over year.
+
+Education remained the most targeted sector, averaging 5,599 weekly attacks per organization, a 20% year-over-year increase.
+
+Africa faced the highest volume at 3,801 weekly attacks per organization and also recorded the sharpest regional rise, at 41% year over year.
+
+One in every 31 enterprise GenAI prompts posed a high risk of sensitive data leakage, affecting 86% of organizations that regularly use GenAI tools.
+
+One in every 135 emails was classified as phishing, down from 1 in 128 in October; 79% of phishing emails contained links.
+
+A total of 1,123 ransomware attacks were reported, the highest to date, and 54% more than in November 2025.
+
+n0n, a new extortion group relying heavily on AI-assisted tooling, ranked first by share of published attacks only two months after its first appearance.
+
+November’s data shows a similar pattern to October. Weekly attack volumes eased again and phishing became less frequent, but attacks remain 16% higher than a year ago, high-risk GenAI prompts continued to rise, and ransomware reached a new record of 1,123 reported attacks, with n0n moving into first place. Together, these findings reinforce Check Point’s prevention-first view: organizations need AI-powered security, consistent visibility and shared intelligence across the full attack surface to reduce risk before it becomes business impact.
+
+Global Cyber Attacks Ease Again in November but Stay Above Last Year
+
+Organizations experienced an average of 2,332 cyber attacks per week in November 2026. That represents a 9% decrease from October, but still a 16% increase compared to November 2025. The monthly dip should not be read as a change in direction: attack levels remain well above last year’s, making resilience, exposure reduction and prevention increasingly important across networks, cloud, endpoints, email and AI services.
+
+Education Remains the Most Targeted Sector as Attacks on Agriculture Surge
+
+Education remained the most targeted industry in November, averaging 5,599 weekly attacks per organization, up 20% year over year. The sector continues to face far more attacks than any other, likely reflecting the broad user base and open digital environments of schools, universities and research institutions.
+
+Agriculture ranked second with 2,961 weekly attacks per organization, a 71% increase year over year, closely followed by Hospitality, Travel & Recreation with 2,815, up 29%. These figures show sustained pressure on sectors with broad user bases and complex digital environments.
+
+Africa Leads in Both Volume and Growth as Europe Rises 25%
+
+Africa recorded the highest regional attack volume in November, averaging 3,801 weekly attacks per organization, up 41% year over year, the highest increase of any region. Latin America ranked second at 3,296 weekly attacks (up 8%), followed by APAC at 3,155 (up 6%). Europe averaged 2,053 weekly attacks, up 25%, and North America 1,733, up 20%. Africa’s combination of the highest volume and the fastest growth signals an intensifying threat environment for organizations in the region.
+
+Region
+
+Weekly Attacks per Organization
+
+YoY Change
+
+Africa
+
+3,801
+
++41%
+
+Latin America
+
+3,296
+
++8%
+
+APAC
+
+3,155
+
++6%
+
+Europe
+
+2,053
+
++25%
+
+North America
+
+1,733
+
++20%
+
+GenAI Data Leakage Risk Climbs Again
+
+In November, 1 in every 31 enterprise GenAI prompts posed a high risk of sensitive data leakage, affecting 86% of organizations that regularly use GenAI tools. A further 11% of prompts contained potentially sensitive information, keeping data exposure a mainstream governance concern. The global high-risk rate has risen steadily, from 2.3% (1 in 43) in August to 2.5% (1 in 39) in September, 2.9% (1 in 35) in October and 3.2% (1 in 31) in November. The average user generated 149 prompts during the month, and each organization used an average of 10 different GenAI tools. With the risk of data leakage via prompts on the rise, it is increasingly important to understand what employees share, where it is processed and which controls apply.
+
+Latin America recorded the highest regional rate of high-risk prompts at 1 in 26 (3.9%), followed by North America at 1 in 28 (3.6%). APAC had the lowest rate at 1 in 38 (2.7%).
+
+By industry, Government had the highest high-risk exposure rate at 4.2%, or 1 in every 24 prompts. Consumer Goods & Services followed at 4.0% (1 in 25) and Business Services at 3.9% (1 in 26), with Information Technology also above the global average. These sectors routinely handle client, financial, citizen and patient information, which helps explain their greater exposure.
+
+Core Business Data Keeps Showing Up in GenAI Prompts
+
+Financial Data was the most common sensitive-data category, observed in GenAI prompts at 71% of organizations. Network and IT Infrastructure followed at 70%, Customer Data at 69%, and personally identifiable information and Legal and Regulatory data at 65% each. These percentages reflect the share of organizations where each category was observed, not the share of prompts. Network and IT Infrastructure information, such as hardware and network configurations and IP addresses, could give attackers valuable insight into an organization’s internal environment if exposed.
+
+Sensitive Data Category
+
+Share of Organizations
+
+Financial Data
+
+71%
+
+Network & IT Infrastructure
+
+70%
+
+Customer Data
+
+69%
+
+PII
+
+65%
+
+Legal & Regulatory
+
+65%
+
+Email Phishing Risk Declines Again
+
+One in every 135 emails, or 0.74%, was classified as phishing in November, down from 1 in 128 in October. Among phishing emails, 79% contained links and 15% contained attachments, confirming malicious links as the primary delivery method. Some phishing emails contained neither and relied on social engineering alone. Although phishing was less frequent than in October, the heavy reliance on links underlines the importance of checking URLs before users click.
+
+North America recorded the highest regional phishing rate, with 1 in 127 emails, or 0.79%, classified as malicious..
+
+By industry, Construction & Engineering had the highest rate at 1.55% (1 in 65 emails), more than twice the global average risk for phishing emails to employees in this sector. Associations & Nonprofits followed at 1.18% (1 in 85) and Real Estate, Rentals & Leasing at 1.11% (1 in 90).
+
+Ransomware Climbs 54% Year over Year
+
+* Ransomware data is drawn from double-extortion groups’ public “shame sites.” Although these sources have inherent biases, they provide useful insight into the ransomware landscape.
+
+A total of 1,123 ransomware attacks were reported in November by 88 unique groups, representing a 54% increase compared with November 2025 and the highest number reported to date. Monthly volumes have risen steadily, from 824 in September to 1,063 in October and 1,123 in November, representing an overall increase of 36.3% in two months.
+
+Business Services was the most targeted industry, accounting for 27.3% of reported victims. Consumer Goods & Services followed at 14.0%, with Industrial Manufacturing at 12.5%. Because business services providers often hold data or system access on behalf of multiple clients, a single incident can have consequences that extend beyond the organization itself.
+
+Industry
+
+Share of Ransomware Victims
+
+Business Services
+
+27.3%
+
+Consumer Goods & Services
+
+14.0%
+
+Industrial Manufacturing
+
+12.5%
+
+Healthcare & Medical
+
+8.8%
+
+Financial Services
+
+7.1%
+
+Information Technology
+
+6.1%
+
+Education
+
+4.5%
+
+Government
+
+3.8%
+
+Transportation & Logistics
+
+2.9%
+
+Real Estate, Rentals & Leasing
+
+2.8%
+
+North America was the most affected region, accounting for 54% of reported ransomware incidents, followed by Europe at 20% and APAC at 17%. The United States accounted for 48.6% of reported victims, substantially ahead of Canada at 5.2% and Germany at 4.3%. These figures show where publicly claimed victims are concentrated, rather than the level of risk faced by an individual organization in each country.
+
+n0n Takes First Place in the Ransomware Rankings as INC Ransom Surges
+
+n0n ranked first among ransomware groups in November, responsible for 10.5% of published attacks, only two months after appearing for the first time. The Gentlemen followed narrowly with 10.4%. INC Ransom more than tripled its victim count from October and moved into third place, while Qilin, which had ranked in the top two every previous month of 2026, fell to fourth place with 7.3%, its lowest share of the year. n0n’s November claims stood out for naming major global brands, and almost all the victims it listed had not previously appeared in other groups’ leaks.
+
+n0n: A data-theft and extortion operation that emerged in September 2026 and quickly became one of the most active groups. Its operators made extensive use of AI-assisted tooling, running a coding-agent framework configured across more than 150 large language models, and initial access in observed cases relied on weak or stolen credentials rather than exploited vulnerabilities.
+
+The Gentlemen: A fast-growing Ransomware-as-a-Service operation founded in mid-2025. It operates as both a RaaS provider and an Initial Access Broker, offering affiliates access to approximately 14,000 pre-exploited FortiGate devices, and supports Windows, Linux and ESXi environments.
+
+INC Ransom: Active since July 2023, it uses a double-extortion model combining data theft, encryption and the threat of publication, and targets Windows, Linux and VMware ESXi environments. Its source code, sold in 2024, became the basis for the Lynx and Sinobi families, and the group remains active across healthcare, manufacturing, professional services and government.
+
+What November Tells Us
+
+November’s figures show the average cyber risk easing month over month but remaining high year over year. Weekly attacks per organization fell 9% from October, and phishing became less frequent, yet attacks are 16% higher than a year ago, high-risk GenAI prompts exposing organizations to data leakage continued to rise, and ransomware reached a new all-time high. The rapid rise of n0n, whose operators relied heavily on commercial generative-AI platforms, illustrates how adoption of AI tools accelerates and amplifies the operations and threats posed by attackers.
+
+Organizations should focus on reducing exposure early, before attackers can act on it. Check Point’s prevention-first approach brings together AI-powered protection, shared intelligence and consistent governance across hybrid networks, cloud environments, digital workspaces and AI systems. As established and emerging risks converge, a unified security architecture can help teams prevent threats earlier, reduce complexity and secure AI adoption with greater confidence."
 1933e688d9f7,1933e688d9f7,2026-12-07 21:52 UTC,General Security News,Check Point,Check Point Blog,AI Security; Network Security,Article,Agent Kill Switch: One Click Stops an AI Agent Session,https://blog.checkpoint.com/ai-security/agent-kill-switch/,"It also shows the protections applied along the way, such as redacting sensitive data or preventing a prompt attack","Key takeaways
 
 From the Check Point Infinity Portal, security teams can stop an individual AI agent session on a user’s device, then restore it after reviewing what happened.
@@ -934,51 +1194,6 @@ Researchers have uncovered WeaveLotus, a suspected Vietnam-linked cyberespionage
 Researchers have analyzed a new tool associated with the Hyadina ransomware operation that incorporates 61 Windows drivers to disable endpoint security products. Attackers employ the tool alongside credential theft and persistent access techniques before encrypting virtual machine disks hosted on VMware ESXi servers, disrupting enterprise infrastructure.
 
 The post 30th November – Threat Intelligence Report appeared first on Check Point Research."
-e28f3ec0ccd7,e28f3ec0ccd7,2026-11-30 13:00 UTC,General Security News,Check Point,Check Point Blog,AI Security,Article,Securing Every Agent: Check Point and Microsoft Agent 365,https://blog.checkpoint.com/security/securing-every-agent-check-point-and-microsoft-agent-365/,"To address these issues, Check Point was one of Microsoft’s partners co-presenting a Microsoft Agent 365 integration at Microsoft Ignite 2026","Your agents are already at work. Some are registered, have owners, and sit inside your governance process. Others may be running before your security team knows they exist.
-
-To address these issues, Check Point was one of Microsoft’s partners co-presenting a Microsoft Agent 365 integration at Microsoft Ignite 2026. Rob Parrish, Head of Product for AI Agent Security at Check Point, provided a demo of the integration showing how Microsoft Agent 365 and Check Point’s AI Agent Security work together to cover both groups.
-
-Check Point’s Rob Parrish (right) co-presents with Microsoft’s Brendan Powers on Tuesday, November 17, 2026 at the Microsoft Ignite Conference in San Francisco.
-
-What Agent 365 does for Microsoft customers
-
-Microsoft Agent 365 is the observability platform for AI. It gives IT, security, and business teams one shared view of the agents in the organization, including agents from Microsoft, partners, and other platforms, each in the tools they already use. It is built on four pillars: management, governance, security, and business value.
-
-Agent 365 gives you a single registry of your agents, showing who owns each one, what it can access, and where the risks are. Governance helps ensure that every agent has an accountable owner, only the access it needs, and an audit trail. Risk signals from Microsoft Defender, Entra, and Purview come together in one place, so teams know which agents need attention first. If an agent looks risky, admins can block it right away.
-
-While these features provide significant value, Microsoft looks to third-party vendors like Check Point to further enhance the security of AI agents deployed in customer systems.
-
-The agent questions that Check Point answers
-
-Every agent deployment raises two questions:
-
-What is the agent and what is it allowed to do?
-
-Is the agent performing the tasks asked of it?
-
-Analyzing the permissions alone can’t answer the second question adequately: widen access and you raise the risk; narrow access too far and the agent stops being effective.
-
-Check Point AI Agent Security uses behavior defense to cover that second question. It runs as a monitoring sidecar alongside the agent and judges every action against the task the agent was given.
-
-Four things set Check Point AI Agent Security apart:
-
-It stops actions before impact. Unapproved actions are blocked at the command, so they never reach your systems, repositories, or cloud.
-
-It judges in context. Legitimate work keeps moving.
-
-It continues to provide consistent enforcement under pressure. Retries, repackaging, and renaming get the same verdict.
-
-It puts agents back on task. Check Point can provide feedback to an agent, steering it away from requests that open security issues while still allowing the agent, when appropriate, to get the results that it’s tasked with.
-
-What Check Point’s integration with Agent 365 looks like in practice
-
-In one example, a Comms Assistant built on Copilot Studio was sent off course. Check Point flagged a malicious URL, blocked a tool call that drifted from the task, and blocked a credential headed to an external connector. The agent had write access to data services and an executive owner, so the potential blast radius was significant.
-
-All those signals landed in the Agent 365 admin center, where many AI and security teams already work. Check Point alerts appear alongside Microsoft’s, on the same agent and the same case.
-
-Why use Check Point AI Agent Security with Microsoft Agent 365?
-
-Microsoft customers get visibility, governance, and security for their agents from Agent 365. They add Check Point’s real-time behavioral enforcement, and they manage both in one place. This is one way AI and security teams can enable safe AI adoption at scale."
 13635075d056,13635075d056,2026-11-24 14:13 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Endpoint Security,Article,Volant Manticore: Flying Under the Radar,https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/,"Based on our observations, we believe this is the first Iranian group to designate Cyprus as a primary espionage target, focusing on telecommunications companies, airlines, and...","Key Points
 
 Check Point Research identified Volant Manticore, a previously undocumented Iranian threat group linked to Iran’s Ministry of Intelligence and Security (MOIS). Based on our observations, we believe this is the first Iranian group to designate Cyprus as a primary espionage target, focusing on telecommunications companies, airlines, and critical infrastructure.
@@ -1422,117 +1637,6 @@ However, both explanations seem less likely in our case. If shared training thro
 Why We Favor the Spin-off Hypothesis
 
 Legacy tradecraft – Volant Manticore relies on an  [truncated for CSV - full text is in the JSON export]"
-c3a298c60ec9,c3a298c60ec9,2026-11-24 13:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,Data Security Posture Management; Threat and Exposure Management,Article,Darknet Forums Are Fragmenting as Observed Breach Activity Rises,https://blog.checkpoint.com/security/darknet-forums-are-fragmenting-as-observed-breach-activity-rises/,"Check Point Exposure Management brings external threat intelligence together with asset, identity, vulnerability, and security control context to help teams assess relevant...","Repeated takedowns have disrupted some of the cybercrime underground’s established gathering places. The communities around them have continued to reorganize.
-
-BreachForums revivals compete with clones and alternative platforms. Russian-speaking forums have struggled to replace the relationships built around XSS and RAMP. Activity moves between venues, and a platform that gains attention after one disruption may lose it after the next.
-
-Check Point Exposure Management researchers examined two years of forum activity to understand how that disruption has changed the underground. The analysis found a more fragmented ecosystem, with observed breach and data-leak activity remaining substantial even as established forums lost continuity.
-
-Average monthly observed breach and leak incidents increased by 15.3%, while average weekly initial access broker posts fell by 28.1% following the XSS seizure. These measurements describe different activities, but together they highlight the difficulty of interpreting a quieter forum as evidence of reduced risk.
-
-For security teams, the challenge extends beyond identifying which forum comes next. It involves understanding what remains visible as the communities producing that intelligence become less stable.
-
-Key Takeaways
-
-Forum disruption has produced competing destinations. Revivals, clones, and alternative communities divide activity that previously concentrated around established platforms.
-
-Observed breach and leak activity increased. Average monthly incidents rose from 273 before April 2025 to 315 from April 2025 onward.
-
-Visible access-broker posting declined. Average weekly posts across monitored forums fell from 471 before the XSS seizure to 339 afterward.
-
-Private trading remains a possible explanation. The data does not establish where access transactions moved or how much activity continued outside visible forums.
-
-Trust has become harder to rebuild. Successor platforms can reproduce branding without inheriting administrators, reputation histories, or established relationships.
-
-BreachForums Lost Its Permanent Center
-
-Established forums offered more than a place to publish stolen data or advertise access. Reputation systems, escrow services, recognizable administrators, and long-standing identities helped participants decide whom to trust.
-
-Those advantages encouraged activity to concentrate around a relatively small number of communities. A seller could build a recognizable history, while buyers could assess previous interactions before entering a transaction. The platform provided continuity between those encounters.
-
-Repeated disruptions have weakened that model. When a major forum disappears, participants face competing claims about where the community will return and which replacement deserves their trust. Familiar branding can attract users without resolving uncertainty about who operates the replacement.
-
-Figure 1. Seizure notices mark disruptions to established underground communities.
-
-The BreachForums ecosystem illustrates this shift. Different revivals attempted to reconstruct the original community, while clones and alternative platforms competed for displaced activity. DarkForums, PwnForums, the new RaidForums, Spear, and BHF provided additional destinations.
-
-Researchers observed activity distributed across these communities as BreachForums versions contracted, disappeared, or regained part of their audience. Some alternatives gained momentum temporarily; others sustained smaller communities.
-
-Figure 2. Competing forums offer alternative destinations for breach-related activity.
-
-The pattern is consistent with activity becoming dispersed. Similar changes in posting volume do not, on their own, prove that individual users moved between particular forums.
-
-They also make identifying a lasting successor difficult. A burst of attention following another platform’s disruption may reflect temporary interest rather than an established community. Monitoring requires following those changes over time, beyond the initial appearance of a replacement.
-
-Observed Breaches Increased Despite the Disruption
-
-The forum changes did not coincide with a decline in the report’s observed breach and data-leak volume.
-
-Figure 3. Average monthly observed breach and leak incidents increased across the comparison periods.
-
-The figures do not establish that fragmentation caused the increase. They show that breach-related activity remained resilient while the platforms supporting its publication and trade became less stable.
-
-These are incidents captured by the monitoring, rather than a complete count of breaches worldwide. November 2026 is also a partial observation and should not be compared directly with complete months.
-
-Forum availability and breach activity therefore need to be assessed separately. A takedown can remove a publication venue, interrupt transactions, and unsettle participants without removing stolen information or the incentive to monetize it.
-
-The broader finding remains clear: disruption weakened individual forums without eliminating the activity surrounding them.
-
-Access-Broker Posts Tell a Different Story
-
-Initial access brokers, or IABs, provide another view of the changing underground.
-
-Public posting across the monitored forums declined following the XSS seizure. The report notes that ransomware activity did not follow the same downward trend.
-
-Figure 4. Public IAB posting declined following the XSS seizure.
-
-That divergence raises a visibility question. Fewer advertisements may mean fewer opportunities to observe access trading without demonstrating that compromised access has become less available.
-
-Existing relationships offer one plausible explanation. A broker with reliable buyers or ransomware partners may have less reason to advertise each opportunity publicly. Those contacts can continue communicating outside visible marketplaces.
-
-However, the available data cannot confirm where transactions moved. The decline measures publicly observed posting activity, rather than the full volume of access being obtained, exchanged, or used. Ransomware activity also cannot establish how a particular attacker obtained entry.
-
-For security teams, that distinction affects how marketplace intelligence should be used. An advertisement can provide an important warning, but waiting for one makes the investigation dependent on a criminal’s decision to publish.
-
-Exposed credentials, suspicious authentication, and evidence of an infostealer infection can warrant investigation independently. Teams need to establish whether access remains usable and what it could reach, even when no public listing identifies the organization.
-
-A reduced stream of advertisements therefore provides limited reassurance about whether an organization has a usable entry point.
-
-Russian-Speaking Communities Struggle to Replace Trust
-
-A similar fragmentation is visible in ransomware-oriented Russian-speaking communities.
-
-Forums such as XSS and RAMP accumulated relationships between administrators, access sellers, brokers, malware developers, and ransomware operators. Their disruption affected the trust surrounding those connections.
-
-Exploit showed comparatively persistent activity across the two-year period. Newer communities, including DutyFree and T1erOn3, attempted to occupy parts of the space, generally with smaller and more volatile participation.
-
-None should automatically be treated as a direct replacement for the communities that preceded them.
-
-Launching a forum can restore a place to post. Rebuilding confidence in administrators, identities, and transactions takes longer. A familiar username or copied design cannot establish that the same people, safeguards, and relationships remain behind it.
-
-Repeated disruptions force participants to make those judgments again, adding friction even when the underlying criminal community survives. Participants may need to reassess contacts, establish their identities elsewhere, or decide whether an unfamiliar administrator can be trusted.
-
-This is an important part of the effect of law enforcement action. Continued activity does not mean disruption has achieved nothing. The cumulative burden can weaken the continuity that made established forums useful.
-
-What Security Teams Can Learn
-
-The report identifies three defining characteristics of the current forum landscape.
-
-Figure 5. Three characteristics define the changing forum landscape.
-
-These changes make intelligence coverage an ongoing task. Monitoring a fixed set of familiar venues can leave gaps as new communities emerge and established ones lose relevance. Coverage needs to evolve alongside the sources.
-
-Posting volumes also need context. A spike requires validation before being treated as sustained growth. A decline should prompt questions about coverage and continuity before it is interpreted as reduced exposure. Comparing observations across sources helps avoid placing too much weight on one platform’s trajectory.
-
-External findings then need to be connected with the organization’s environment. An access advertisement, exposed credential, or leaked document becomes useful when teams can establish its relevance and determine what action is required.
-
-That could mean identifying an affected account, checking whether disclosed information remains sensitive, or investigating a service associated with advertised access. The intelligence provides a starting point; organizational context determines the response.
-
-Check Point Exposure Management brings external threat intelligence together with asset, identity, vulnerability, and security control context to help teams assess relevant exposures, validate exploitability, and coordinate safe remediation. This helps connect activity in a changing underground with opportunities to reduce risk inside the organization.
-
-For the complete analysis, forum comparisons, and activity charts, read The Status of Darknet Forums: Fragmentation, Not Decline.
-
-Schedule a demo to see how Check Point Exposure Management turns threat intelligence into prioritized action."
 0e03b70d4af1,0e03b70d4af1,2026-11-24 00:00 UTC,Vulnerabilities & Patching,Check Point,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1064: (0Day) DeepSpeed build_engine_from_ds_checkpoint Deserialization of Untrusted Data Remote Code Execution Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1064/,Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DeepSpeed,"Vulnerability Details
 
 This vulnerability allows remote attackers to execute arbitrary code on affected installations of DeepSpeed. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.

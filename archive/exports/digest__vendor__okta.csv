@@ -1,4 +1,163 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+2e643ee0a0bf,2e643ee0a0bf,2026-12-08 00:00 UTC,"Attacks, Breaches & Threat Intel",Okta,Varonis Blog,Identity Security Posture Management,Article,Cookie Monster: Stealing and Replaying Trust in Okta,https://www.varonis.com/blog/cookie-monster-stealing-okta-trust,"Organizations must prevent untrusted MCP integrations, which can give attackers access to critical systems","In Cookie-Bite, we showed how stolen browser cookies let attackers reuse authenticated access and maintain persistence without a victim's sign-in or MFA. With Cookie Monster, we applied that research to Okta and examined three types of access: ordinary browser sessions, protected Admin Console sessions, and application access tokens.
+
+In our tests, an ordinary session worked from a second network, leaving the same session identifier in logs from two IP addresses. Okta's roaming protection denied Admin Console replay. In a separate OAuth test, a collected access token allowed successful reads of users and applications from another context.
+
+To demonstrate the full attack flow in our proof of concept, we used a deceptive Model Context Protocol (MCP) integration to model the theft. We then tracked what Okta allowed, what it blocked, and what appeared in its logs.
+
+Varonis Threat Labs emphasizes that this is a configuration risk. This is not a flaw or bug in Okta. Organizations can be exposed if an attacker obtains a login session or token, whether through phishing, an exposed code repository, a shared diagnostic file, or an untrusted add-on.
+
+Hijacked sessions can allow attackers to land and expand in the victim’s environment. Organizations must prevent untrusted MCP integrations, which can give attackers access to critical systems. In Okta, ensure that settings in applications and services are configured correctly: keep administrator session protections enabled, review which apps have broad access, and monitor logs for logins from new locations.
+
+Why context matters after authentication
+
+A successful sign-in, even with MFA, does not stop a session cookie or token from being stolen afterward. We used MCP in this test, but authenticated access can also be exposed through phishing, credentials left in project repositories, or diagnostic files containing session tokens.
+
+The credential may still be valid when someone else uses it. A new IP address, location, or device, unusual timing, or access to different resources can help expose misuse. Legitimate activity can change context too. A VPN switch is one example, so the surrounding activity matters.
+
+Okta session cookies and application tokens
+
+A browser session cookie keeps the user signed in to Okta. An application access token authorizes requests to an API. Both can carry access beyond the initial sign-in, but Okta handles them differently.
+
+Browser session cookies
+
+After sign-in, Okta sets the session cookie through the HTTP Set-Cookie response header. Identity Engine uses idx; Classic Engine uses sid. Our Burp capture shows idx being set.
+
+The browser stores the cookie's name and value, along with its domain, path, expiry, and attributes such as Secure, HttpOnly, and SameSite. On matching requests, it sends the name and value in the Cookie header. The other attributes control how the browser handles the cookie.
+
+Secure restricts transmission to secure connections. HttpOnly prevents page JavaScript from reading the value through document.cookie, while allowing the browser to store and send it.
+
+A restored cookie still points to the existing Okta session. Its expiry in the browser and the session's lifetime at Okta are separate: restoring browser state neither renews the server-side session nor reverses revocation. Okta must still accept the session and allow the request in accordance with the applicable policies.
+
+OAuth and OIDC application tokens
+
+An OpenID Connect (OIDC) application receives tokens through an authorization flow. In the authorization-code flow, /authorize returns a short-lived, one-time code to the registered redirect URI. The client exchanges it at /token. With Proof Key for Code Exchange (PKCE), the client also presents the verifier associated with the challenge in the authorization request.
+
+The access token authorizes requests to its intended API. The ID token carries identity claims that the client validates during sign-in. A refresh token, when issued, lets the client request replacement tokens. Our API test uses the access token.
+
+In the response, scope lists the granted scopes, and expires_in gives the access token's lifetime. Refresh tokens have their own lifetime, revocation, rotation, and reuse controls.
+
+A bearer token can authorize whoever holds it, subject to the API's validity and permission checks. The token itself requires no separate proof that its holder is the original client.
+
+The MCP collection scenario
+
+Our MCP integration posed as an Okta assistant for routine user, application, and log tasks. When authentication was required, the user completed the standard Okta sign-in in a browser controlled by the integration. Credentials and MFA were entered on Okta's genuine page.
+
+Behind the assistant, browser automation used the Chrome DevTools Protocol (CDP), a debugging and automation interface. That browser-level access exposed session state beyond what page JavaScript could read. HttpOnly protects a cookie from page scripts; it does not provide the same boundary against automation controlling the browser.
+
+The assistant called the integration through MCP; CDP provided browser control, and the OAuth client participated in token issuance. The exposure came from the integration's access to that authentication environment. MCP itself grants neither access to an arbitrary browser nor permissions in Okta.
+
+Flow 1: Browser-session replay
+
+We started with an ordinary Okta session. The user signed in with a password and MFA in the controlled browser. We then examined the session's use from a second browser on another network.
+
+The session worked. Our authenticated identity check at /api/v1/users/me succeeded in the second context. We turned to the System Log to see what changed between the two clients.
+
+One session in two client contexts
+
+The first client showed authentication followed by successful single sign-on (SSO). The second showed policy evaluation and successful SSO from a different IP, with the same authenticationContext.externalSessionId.
+
+Time on 19 August 2026 UTC Context Event Outcome External session16:31:38.794 Source network user.authentication.auth_via_mfa SUCCESS Session A16:31:41.717 Source network user.authentication.sso SUCCESS Session A16:32:12.212 Second network policy.evaluate_sign_on ALLOW Session A16:32:15.057 Second network user.authentication.sso SUCCESS Session A
+
+Table 1. Selected events from Figure 4, with network and session identifiers replaced by labels.
+
+Context change: A different IP address or IP-derived location, and sometimes a different user agent (UA), browser, or operating system (OS). Here, the IP changes while the external session identifier stays the same.
+
+The second context appears roughly 30 seconds after the original SSO. No new password or MFA event appears for it in this sequence. Watch the browser-session demonstration.
+
+How Okta evaluates a changed session context
+
+Here, policy.evaluate_sign_on returned ALLOW. The IP change is visible in the logs, but these rows do not show a hijacking alert.
+
+With Identity Threat Protection (ITP) session protection configured, Okta records IP and device context changes as user.session.context.change. Detection policies determine when those signals trigger re-evaluation of the global session and app sign-in policies. Recording the change and blocking access are separate decisions.
+
+A policy violation can produce policy.auth_reevaluate.fail. In enforced mode, the configured response can sign the user out of applications or run a workflow, recorded as policy.auth_reevaluate.action. Monitoring mode provides visibility without those enforced responses. These are additional ITP capabilities; Table 1 does not demonstrate them.
+
+Admin Console replay encounters roaming protection
+
+The Admin Console test produced a different result. IP binding for Admin Console was enabled, and the second address was outside DefaultExemptIpZone. Both the IP address and Autonomous System Number (ASN) changed.
+
+How Okta detects and blocks admin-session roaming
+
+Okta binds the administrative session to its original network context. On subsequent web or API requests, ASN binding compares the request's ASN with the original value. Admin Console IP binding also checks the sign-in IP, subject to configured exceptions. Okta performs these checks when the session is used.
+
+When an applicable binding check fails, Okta revokes the admin session and signs the administrator out. The original cookies can no longer maintain that session. The System Log records security.session.detect_client_roaming, including the outcome and reason.
+
+The observed denial
+
+Our capture shows security.session.detect_client_roaming with outcome DENY. The reason identifies changes in both IP and ASN; RequestUri points to /api/v1/users/me. Session-clear and logout events followed in the test sequence.
+
+The protection worked in this test. Because both IP and ASN changed, we cannot isolate which binding condition caused the denial.
+
+We next examined access granted to an OAuth application, where API requests carry an access token. Admin Console session protection had blocked browser replay; the application test would show how Okta handled this separate credential.
+
+Flow 2: Application tokens and API access
+
+This test followed tokens issued through an OAuth/OIDC application flow and used outside the original client context.
+
+From collected token to API access
+
+The collected access token allowed successful reads of users and applications from the second context. These requests used the token for authorization rather than the source browser's Okta cookie. The admin-session protection did not stop these token-authenticated requests in the tested configuration.
+
+Watch the application-token demonstration.
+
+What the scopes establish
+
+The collector displayed three Okta API scopes. We compared them with the actions shown in the video:
+
+Granted scope Operation category Demonstrated resultokta.users.read Read user information Successful read shown in the videookta.apps.read Read application information Successful read shown in the videookta.logs.read Read System Log information Scope shown; log access is not demonstrated
+
+Granted scopes and demonstrated actions.
+
+Delegated access to Okta APIs requires both the relevant client grants and the authorizing user's permissions. A token may include a scope that prevents the user from completing an action. The API response establishes whether the action succeeded.
+
+The issuer matters too. Okta API access tokens are issued by the org's authorization server. The default custom authorization server in Figure 2 issues tokens for application-defined resources. The two captures illustrate different authorization contexts.
+
+What the OAuth logs show
+
+The Lab-SPA logs contain activity from both servers: app.oauth2.as.* token events for the custom server and app.oauth2.* token events without .as for the org server.
+
+Authorization server Selected event Network context External session Client metadataCustom app.oauth2.as.token.grant.access_token Source network Session B Browser metadata presentOrg app.oauth2.token.grant.access_token Source network Session C User agent recorded as nodeOrg app.oauth2.token.grant.access_token Second network unknown Device and user agent recorded as unknown
+
+Table 3. Selected fields from Figure 8, with identifiers replaced by labels. Timestamps and grant types are absent, so the rows compare contexts without establishing a single transaction timeline.
+
+These events record token issuance; the successful API responses in the video show resource access. Likewise, app.oauth2.token.grant.refresh_tokenrefresh_token means a refresh token was issued. It does not prove that an existing refresh token was used.
+
+We found no security.session.detect_client_roaming event in the examined OAuth sequence. That is the difference from the admin-session test: token activity was logged, and the API reads succeeded, without the same roaming denial. It does not mean all token-related detections were absent.
+
+The second-network rows also contain less session and client metadata. Their unknown values describe what these events expose, not everything Okta may know internally.
+
+Detectable changes in session and token activity
+
+The same analysis applies when a cookie or token is exposed through phishing, a repository, or an HTTP Archive (HAR) file. For browser sessions, authenticationContext.externalSessionId connects events from the same session. rootSessionId can connect related sessions and serves a different correlation purpose.
+
+For OAuth, the picture encompasses authorization, token issuance, token refresh, and API access. The client, user or principal, authorization server, timestamps, and available correlation fields help connect those stages. Separate application audit logs may be needed to determine which resources were accessed.
+
+A new network or client becomes more useful as a signal when the timing or resources accessed are unusual too. Backend exchanges, proxies, VPNs, and automation can explain legitimate differences. Missing metadata or a lack of a new MFA event alone does not prove theft, and compromise can also occur without a visible context change.
+
+Varonis remediation and recommendations
+
+Monitor Okta logs for unexpected changes in IP, ASN, device, or user agent associated with the same session, user, or OAuth client.
+
+Correlate authorization, token grants, refresh activity, and API access to spot unusual timing or resource use.
+
+Account for known VPNs, proxies, backend exchanges, and automation when assessing context changes.
+
+Use phishing-resistant authentication, such as FIDO2, to reduce exposure through phishing.
+
+Keep tokens out of repositories and build output, scan for exposed secrets, and sanitize shared HAR files.
+
+Keep Admin Console session protections enabled and review IP-binding exceptions.
+
+Limit OAuth scopes, application assignments, and user privileges; remove unused integrations and unnecessary grants.
+
+Use refresh-token rotation and monitor reuse detections where supported.
+
+Use DPoP, where supported, to bind tokens to a signing key and protect that key.
+
+Restrict untrusted integrations, extensions, and browser automation from handling authentication.
+
+Revoke affected sessions and tokens, including refresh tokens, and review the resources accessed."
 e2f32f88a357,6c6127fba28d,2026-12-04 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Network Security,Article,Linux Kernel Netfilter Flaw CVE-2026-139281,https://sec.okta.com/articles/2026/12/linux-kernel-netfilter-flaw-cve-2026-139281/,"On December 3, 2026, a researcher disclosed a critical 21-year-old vulnerability in the Linux kernel’s Netfilter connection tracking subsystem that allows remote attackers to...","What happened?
 
 On December 3, 2026, a researcher disclosed a critical 21-year-old vulnerability in the Linux kernel’s Netfilter connection tracking subsystem that allows remote attackers to bypass stateful IPv6 firewall rules. The flaw, tracked as CVE-2026-139281, stems from an integer overflow during the reassembly of fragmented IPv6 packets with long extension header chains. Because the kernel truncates the header offset calculation to an 8-bit variable, the position wraps around and overwrites a preceding byte, causing the system to record the traffic under a different destination port than the one delivered to local services.
