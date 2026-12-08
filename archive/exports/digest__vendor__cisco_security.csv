@@ -85,6 +85,13 @@ SHA256: f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85 MD5: 95
 SHA256: d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1 MD5: 55e7909c346b43870512988da1c3a911 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1 Example Filename: service-worker.js Detection Name: W32.D0538B83B2-95.SBX.TG
 
 SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: KMSAuto Net.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG"
+59df843b7051,59df843b7051,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss,Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...,"Zhuoran Yang
+
+Amin Karbasi
+
+Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
+
+Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests....."
 4b6789c04ab0,4b6789c04ab0,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Professional Services,Article,The Journey from Active Military Service to Cisco,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-journey-from-active-military-service-to-cisco.html?source=rss,"By building a continuous pipeline of vetted veteran talent mapped directly to open requisitions, our framework fills mission-critical roles while creating an operational...","For any service member, the transition from active military service to the private sector can be challenging.
 
 Supporting veterans as they continue their mission from service to innovation is part of our company values. Their experiences, skills, and perspectives help us drive incredible outcomes.
@@ -140,13 +147,6 @@ Exploring Cisco’s Career Playground and Discovering My Path
 Related links
 
 Military and Veterans Careers at Cisco"
-59df843b7051,59df843b7051,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss,Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...,"Zhuoran Yang
-
-Amin Karbasi
-
-Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
-
-Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests....."
 eb872e2ec059,eb872e2ec059,2026-12-03 11:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence; Vulnerability Management; File Security,Article,Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain,https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/,"Given the large volume of files and exploit code, this blog focuses only on the highest-confidence, highest-value attack chains and their most significant findings","Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server. The files included target lists, exploit scripts, password dictionaries, execution logs, and web shells.
 
 The data included target lists and scanning activity associated with more than 650,000 internet-facing systems worldwide, with much of the activity focused on the Asia-Pacific region. The logs documented extensive scanning, but evidence of successful compromise and persistence was more limited.
@@ -488,6 +488,7 @@ Figure 24. PublishingTools exploit function.
 Stage 4: Applying intelligence from the SD package (arcgis_phase4.py)
 
 The fourth Python script shows that the threat ac [truncated for CSV - full text is in the JSON export]"
+6626562aa42d,6626562aa42d,2026-12-02 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco agrees with F.A.A.'s conclusion on groundstop,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-agrees-with-f-a-a-conclusion-on-groundstop.html?source=rss,,
 0eb0ac2e7688,0eb0ac2e7688,2026-12-02 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security,Article,"An AI super-agent for 90,000 employees? Cisco’s doing it.",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/an-ai-super-agent-for-90-000-employees-cisco-doing-it.html?source=rss,"“The launch of MyAgent represents a monumental shift in how Cisco operates,” said Jeetu Patel, Cisco’s president and chief product officer","Back in June, the Cisco Newsroom reported on the company’s progress in adopting AI, particularly with Circuit, its internal chatbot.
 
 That now feels like a long-ago, bygone era.
@@ -541,7 +542,6 @@ From there, everything changed.
 Greg Sylvester, vice president for enterprise AI platforms and infrastructure at Cisco, outlined just a few ways employees are leaning into that active experience. And he predicts bigger gains to come.
 
 “People have been using MyAgent to prepare for meetings, organize priorities, draft follow-ups, create content, as well as repeat common workflows. These are practical productivity gains, but they also point to something bigger: a whole new way of working. Once employees give MyAgent context and teach it how they work, it supports them in all new ways.”"
-6626562aa42d,6626562aa42d,2026-12-02 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco agrees with F.A.A.'s conclusion on groundstop,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-agrees-with-f-a-a-conclusion-on-groundstop.html?source=rss,,
 df904d3de667,df904d3de667,2026-12-01 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Network Security,Article,"Washington, D.C.’s Capital One Arena Scores With Fans, Assisted by New Technology",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/washington-d-c-capital-one-arena-scores-with-fans-assisted-by-new-technology.html?source=rss,"The data will also be used to track trends and allow the arena to surprise fans with special offers based on foot traffic and available inventory; for example, Myers mentioned...","Sports and Music Fans Appreciate a Frictionless Retail Experience
 
 Retail is an essential component of any event at Capital One Arena. Whether it’s scanning a digital ticket for entry to the venue, purchasing concessions to enjoy during a game or nabbing a concert T-shirt to memorialize a night with your favorite musician, it all demands modern technology to reduce friction and optimize the customer experience.

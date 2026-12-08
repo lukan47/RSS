@@ -4690,6 +4690,7 @@ The vendor's update also lists associated URLs for use in compromise assessment.
 Updates
 
 November 16, 2026: Initial publication."
+fb6466c4f900,fb6466c4f900,2026-11-16 08:00 UTC,General Security News,Microsoft Security,Google News: WWT,N/A,Article,C Spire Wins Cisco’s 2026 Service Provider Partner of the Year Award for the USA Central Area,https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3dzX3dRT2poZ2JZS29mRmlpNVI1Tm1kcHQ5V2pFM2JoY21WV3pPaDE3OUo4V2hsMklfUkk1akdBTW5keFRpRFk4Wk5OVHJ0d01OQWRnWVNaUkx2NEkxOG5VbkhWNVY0eUdvbmxodWlkVTFqbEN4bGw2NWtrdFRncG1XM24wX3RCM2h5Sg?oc=5,,
 13c0fe01dd3a,13c0fe01dd3a,2026-11-11 23:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Palo Alto Unit 42,AI Security; Threat Intelligence; Attack Surface Discovery; Vulnerability Management,Article,ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know,https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/,"Unit 42 Incident Response and Managed Threat Hunting teams observed this activity across multiple organizations and sectors, without exploiting a single software vulnerability","A rapidly expanding ecosystem of AI-enabled tools such as ARTEX and CyberStrikeAI — marketed for red teaming and penetration testing — are being used by attackers to execute offensive operations autonomously.
 
 Their footprint is already substantial. Unit 42 has observed ARTEX used in intrusion attempts against multiple targets.
@@ -4940,7 +4941,6 @@ Speaking to Infosecurity, Bales confirmed that N-able's account was accurate and
 N-able president and CEO John Pagliuca took the opposite view, arguing that ""publishing exploit code before customers have had the chance to act doesn't make anyone safer. It hands attackers a head start,"" he told Infosecurity.
 
 Neither the release notes nor N-able's statement say how the seven CVEs map to the 33 Able2Shell issues, and PoC code for all 33 remains public."
-6b25c3fa1352,6b25c3fa1352,2026-11-11 08:00 UTC,Business & Industry News,Microsoft Security,Google News: EY,N/A,Article,Global Private Equity Operating Partner and Value Creation Study,https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tS0NoSFY5LVZaSThQZ3N2RFByclpUbVlYN1o1aXluMVZhVnlGUVV3VDJEN2l1VWtqNG5udmdtS19uLWVKV3ZiMXVtWDE2amVDdDZydjd3?oc=5,,
 c2144bee8896,a3d815e35bcf,2026-11-11 00:55 UTC,Vulnerabilities & Patching,Microsoft Security,Tenable Cyber Exposure Alerts,Vulnerability Management,Article,Able2Shell: Frequently asked questions for reported N-able N-central zero-day vulnerabilities,https://www.tenable.com/blog/able2shell-frequently-asked-questions-for-reported-n-able-n-central-zero-day-vulnerabilities,"As of November 10, there are no details available for any threat actor activity connected to Able2Shell exploitation","N-able released a hotfix for N-central that fixes seven CVEs after a researcher published proof-of-concept code for 33 alleged zero-day vulnerabilities. The researcher says one attack chain needs no credentials.
 
 Key Takeaways

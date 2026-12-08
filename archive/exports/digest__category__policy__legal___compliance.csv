@@ -142,65 +142,6 @@ The ICO claimed that changes it forced several high-profile platform developers 
 Created after an extensive industry consultation process, the Children’s code features 40 measures that website and app providers must implement in order to prevent children seeing harmful content, better support those who have, and provide kids with greater control over their online experience.
 
 The regulator is currently looking at mobile gaming sector and has signalled its intent to go after smaller platforms as well as the industry’s biggest names."
-7edb5fed8c7a,7edb5fed8c7a,2026-12-06 12:23 UTC,"Policy, Legal & Compliance",,Bleeping Computer,AI Security; Data Security Posture Management; Identity Security Posture Management; Threat Intelligence,Article,FBI urges automated defenses against AI-powered cyberattacks,https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/,"The FBI also warns that attackers can exploit combinations of seemingly minor misconfigurations to gain administrative access, urging organizations to prioritize fixing...","The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private-sector organizations worldwide, urging defenders to automate incident response to match the speed of these attacks.
-
-In a public service announcement published Saturday, the FBI shared updated indicators of compromise (IOCs) and defensive recommendations for attacks involving ARTEX and other AI-powered hacking frameworks.
-
-Since at least October 2026, threat actors have conducted AI-powered campaigns targeting organizations worldwide across multiple critical infrastructure sectors, including government and law enforcement.
-
-The warning comes after a November FBI advisory on ARTEX, an open-source penetration testing framework that uses AI agents to automate cyberattacks with minimal human intervention.
-
-The framework has been linked to several previously disclosed security incidents, including the ConnectWise Cloud Backup supply-chain attack and data breaches at South Korean financial institutions.
-
-The FBI now warns that ARTEX is part of a broader shift toward largely autonomous cyberattacks.
-
-The agency has published a list of 102 IP addresses associated with AI-powered attack activity, along with network and behavioral indicators that defenders can use to investigate potential intrusions.
-
-Indicators specific to ARTEX include references to the framework in HTTP User-Agent strings, such as ""artex-auth-pentest,"" suspicious filenames, and accounts created within seconds of one another using similar naming conventions.
-
-Other suspicious activity includes sudden spikes in network traffic, rapid API requests, authentication probing, password spraying, and attempts to use recently discovered credentials.
-
-However, the FBI warns that attackers may change their User-Agent strings after completing reconnaissance, so those may not be reliable ways to block or detect attacks. The advisory also warns that AI agents can impersonate legitimate security scanners or use the targeted organization's domain name in user agents to appear as a company tool.
-
-To defend against automated attacks, the FBI recommends:
-
-Automating the revocation of compromised credentials and isolation of affected systems.
-
-Replacing persistent machine credentials with short-lived tokens and narrowly scoped permissions.
-
-Monitoring identity logs for unexpected credentials, permission changes, and privileged role assignments.
-
-Implementing API rate limits and monitoring for abnormal request volumes.
-
-Reducing internet-facing services and restricting access to administrative interfaces.
-
-Continuously scanning for exposed secrets and conducting automated security testing.
-
-The FBI also warns that attackers can exploit combinations of seemingly minor misconfigurations to gain administrative access, urging organizations to prioritize fixing weaknesses that provide a path to sensitive data and critical systems.
-
-Organizations deploying internal AI tools that work on external content, such as emails, invoices, and support tickets, should also require human approval before those tools can perform sensitive operations.
-
-The FBI encourages organizations that detect suspected AI-powered attacks to preserve logs and report the activity to their local FBI field office or the Internet Crime Complaint Center (IC3).
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-FBI warns ARTEX AI hacking tool is powering global cyberattacks
-
-Runaway AI hacking agent behind WorkOS breach after escaping sandbox
-
-Autonomous AI attack targeted Perplexity to steal cloud credentials
-
-Italy and Switzerland warn of autonomous AI-driven cyberattacks
-
-California sues OpenAI over AI agents escaping sandboxes, hacking firms"
 55b6cdeac6b9,55b6cdeac6b9,2026-12-05 22:58 UTC,"Policy, Legal & Compliance",Secureworks,The Hacker News,AI Security,Article,FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure,https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html,"Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U","Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
 
 The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.
@@ -3192,6 +3133,7 @@ Late on Monday, Anthropic published four papers referring to discoveries made by
 While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA. The research presents a theoretical quantum attack, but the resources needed to turn this into a practical cryptographic attack are enormous and far beyond the capabilities of any realistic future computer.Our advice to organisations remains unchanged.They should continue preparing to migrate to post-quantum cryptography in line with our recommended timelines, including a focus on 2031 for migrating high-priority systems and services. It remains vital to mitigate the future threat quantum computers pose to existing public key cryptography.Organisations should ensure their business plans reflect the investment needed for this transition. This includes developing clear visibility of their data, assets and suppliers, work that will deliver wider cyber security benefits as well as helping to manage the quantum threat.Cryptographic agility should also be an important part of this transition. Organisations designing and managing their own systems should ensure they can readily implement cryptographic changes and other security updates as technologies and threats develop."
 39723e42e6f8,39723e42e6f8,2026-12-01 08:00 UTC,"Policy, Legal & Compliance",EY,Google News: EY,N/A,Article,The rise of retail AI activist CFO,https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWpjVlhldFlObDhDVmxiOWVOYjdIWXpPSTBBRXMwWGJvQmFhMklYZ3hwY21QYy1IZ3BOc2dVTmdwcEp4YzJ0TDcwUExFQ1NnNWIzRGE1UzFrbkZDdlNaZV8zRGhlazdBV3NyUXFGR1BQZlJFS3RwUmYtaW5lcnlGMA?oc=5,,
 ec1bf1ede424,ec1bf1ede424,2026-11-30 13:52 UTC,"Policy, Legal & Compliance",,The Register Security,Compliance Management,Article,Ofcom slaps porn providers with £875K in fines for skipping age checks,https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325,"Ofcom has announced £875,000 in fines against four pornography providers for failures involving age checks and, in three cases, legally binding information requests","Ofcom has announced £875,000 in fines against four pornography providers for failures involving age checks and, in three cases, legally binding information requests. The UK regulator published the penalties on Monday following decisions issued to the providers on Friday. All four had failed to implement highly effective age assurance as required under the Online Safety Act (OSA). For pornography, the checks must establish whether users are 18 or older. Methods Ofcom considers capable of being highly effective include open banking, credit card checks, photo ID matching, facial age estimation, mobile network checks, and digital identity services. Their effectiveness also depends on how they are implemented. None of the four providers had age checks in place before Ofcom opened its investigations last year. Web Prime Inc, a company behind five different porn websites, was handed the heaviest penalty – a £400,000 fine for its age assurance failures. Ofcom said Web Prime introduced age checks after the investigation opened, but subsequently blocked UK access. The regulator handed it an additional £30,000 fine for failing to comply with legal duties to provide Ofcom with information related to its investigation. Web Prime also faces a £200 daily penalty from November 28 until it supplies the information or January 26, 2027, whichever comes first. The provider of the Porntrex websites received a £250,000 fine for age assurance failures. It was also fined £35,000 for failing to provide information and faces a £200 daily penalty until it complies or January 26. Cyberitic was slapped with a £50,000 fine for its lax age assurance and £20,000 for not providing investigators with the information they needed. ZD Media, which operates ten porn websites, was fined £90,000 for age assurance failures and has since introduced age checks. Cyberitic and Porntrex have blocked UK users from accessing their sites. Asked why the fines differed so substantially, Ofcom declined to comment on the specifics of each. George Lusty, director of enforcement at Ofcom, said: ""Porn sites cannot ignore their responsibility to carry out effective age checks for UK users. ""These protections are vital for preventing children from accessing harmful content, and we will not hesitate to take action against companies that break the rules or ignore our demands for information."" Pay up, or don't Issuing fines is one step in the regulatory process, but collecting them has proved to be a consistent challenge for Ofcom. Among the more high-profile platforms it has fined in recent times is US-based image board 4chan, which has repeatedly refused to pay Ofcom's penalties. Its lawyer, Preston Byrne, argued that the requirements under the OSA violate the US constitution's right to free speech. The case is one of many in which Ofcom has struggled to get companies that are incorporated overseas to comply with its penalties. Ofcom officials faced questions from the Communications and Digital Committee about its enforcement powers in September, and acknowledged there are limitations on what it can do. Ofcom can pursue UK assets through the UK courts. Recovery becomes more difficult when a company has no assets locally: it may require identifying assets overseas and getting a foreign court to recognize a UK judgment. In a follow-up hearing in October, Ofcom chief exec Dame Melanie Dawes admitted that if foreign courts ""get in our way, there will be a point at which we have to accept that we won't be able to recover that money."" Ofcom said it is working with the government to strengthen its last-resort business disruption powers, which allow it to seek court orders requiring internet service providers to block UK access. However, Ofcom cannot shut down a platform globally simply because it refuses to obey UK law. Nonpayment alone is not sufficient grounds for a business disruption order. ®"
+f4e74fc5402a,f4e74fc5402a,2026-11-27 14:28 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,Compliance Management,Article,2026 KPMG Global Chief Ethics and Compliance Officer Survey,https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGdkaWQ5WlZjSU1qcWNvekZrc1o3NWNoTlN1VkNuYTRaQzEtZ2RiNy1nX3M4c3BZSjlENEpYOTBuS04xNWxYdXpTMXJHMV9RSmNRNHdpRHN3WjYyb3paaHRVSXg0ZXV1M09iZXNHOVhESXdSVUdNM1BRczdQY2tZOUxOX1JrVXlWWEFwV2IxcFRoMHZNNjBCdnhtZ2V0ZTVtcE9ocjdhUTM?oc=5,,
 01037f8fa2d9,01037f8fa2d9,2026-11-26 10:30 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Compliance Management; Data Security Posture Management,Article,Home Office Reprimanded After GDPR Failure at the Border,https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/,"“Our investigation found the Home Office introduced a new system without ensuring staff had a clear, effective process for reporting and correcting inaccurate personal...","A major data integrity failure in a new UK border control system led to people being wrongly detained, the country’s data protection regulator has revealed in a reprimand for the government.
 
 The Information Commissioner’s Office (ICO) reprimanded the Home Office after finding infringements of Articles 5(1)(d) and 25(1) of the UK GDPR and sections 38(1) and 56(1) of Part 3 of the Data Protection Act 2018.
@@ -3418,7 +3360,6 @@ Meanwhile, the Bridging Resources for Innovative Defense and Government Expertis
 Finally, the Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Technology Act (SECURE IT Act) would formally designate the Department of Homeland Security (DHS) as the Sector Risk Management Agency for the Information Technology Sector, reinforcing its role in coordinating efforts with industry to protect critical technology infrastructure.
 
 Read now: UK Cyber Monitoring Centre Sets Its Sights on US Expansion One Year After Launch"
-041942e8548e,041942e8548e,2026-11-22 07:22 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,Compliance Management,Article,2026 KPMG Global Chief Ethics and Compliance Officer Survey,https://news.google.com/rss/articles/CBMifEFVX3lxTFBDQnM2VTRWSkhWakJSUUhBMVg0aFhZcklyOXpyaERmWmtCSHR0WHByYzBwclVYZjRhZ2lBM0xXTE1Ma25XODNkcVRIOXRjT1p6cUk3X1Z2VmVYVjRLcExkX2FTUVBJTkFhWmNUZ05tSnhBY0w0T2JzTlRDZDY?oc=5,,
 a9bad2ed809e,a9bad2ed809e,2026-11-21 00:36 UTC,"Policy, Legal & Compliance",,Krebs on Security,Endpoint Security; Threat Intelligence,Article,CTO of ‘RansomwareHelp’ Indicted for Wire Fraud,https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/,"But Ihme said a review of the company’s network at the time found only one copy of the ransom note, which was unearthed from a backup snapshot on one of the infected computers","The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.
 
 A portion of the now-defunct website ransomwarehelp.com.
@@ -4690,4 +4631,3 @@ Allowlisting Software - Allowlist Made Simple
 Show notes
 
 Risky Bulletin: Pro-Kremlin hacktivists dox EU politicians, law enforcement"
-0d711d238517,0d711d238517,2026-11-08 06:36 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,N/A,Article,Cybersecurity: CISA 2030 Strategy,https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXdiUVR0c1pkaTdqekNnOFdRd2k3SjlzaHFFM3hoQkZhTlozdU96amJFaEZxZkFoeHlpdUEzbTd6NUhIdUZqNFJfdUZDbkQ4VmVmNnd2V01HSDJ0Mk00MFY0c2dmV2RkejUwNXk4WlVyTmNobGd0dkRnT0NzNUxacGVFWHZJY0pfai1XZw?oc=5,,
