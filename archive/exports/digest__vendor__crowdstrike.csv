@@ -1,4 +1,161 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+e73806ff27a7,e73806ff27a7,2026-12-09 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,AI Security,Article,CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026,https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/,"This combination of operational experience and AI-specific research helps our specialists select realistic attack scenarios, evaluate findings in context, and prioritize the...","Frontline Experience Builds Stronger AI Defenses
+
+Securing AI requires understanding how systems can be misused and which weaknesses create risk. CrowdStrike brings firsthand adversary knowledge into the assessments, testing, and recommendations that guide those decisions.
+
+Our global practitioners draw on more than 100,000 hours of annual incident response casework and intelligence on 290+ named adversaries. Our AI security researchers maintain a taxonomy of more than 200 prompt injection techniques. This combination of operational experience and AI-specific research helps our specialists select realistic attack scenarios, evaluate findings in context, and prioritize the most critical changes.
+
+CrowdStrike’s Professional Services teams apply this expertise to help organizations discover AI exposure and validate whether their defenses hold against real attacks. Our offerings include:
+
+Shadow AI Visibility Service uses Falcon platform telemetry to uncover sanctioned and unsanctioned AI applications and agents.
+
+AI Systems Security Assessment evaluates architecture, configurations, data access, and governance to deliver prioritized security recommendations.
+
+AI Security Testing challenges defenses by simulating attacks against AI applications and agents.
+
+AI for SecOps Readiness assesses processes and technology to identify where AI can improve threat detection, investigation, and response with safety and oversight.
+
+Together, these engagements give customers actionable evidence to strengthen protection against data exposure, adversarial manipulation, and unauthorized actions. Our experts help customers understand the significance of each security weakness and make improvements. The depth of their frontline judgment and global delivery experience cannot be replicated overnight.
+
+This expertise becomes more powerful when practitioners can connect their knowledge of adversaries to what is happening across a customer’s environment.
+
+Falcon Turns Expert Insight Into Operational Protection
+
+In addition to understanding AI interactions, security teams must also see what happened across the environment and have the controls to respond. The Falcon platform connects security telemetry and third-party data across endpoint, cloud, identity, SaaS, and AI to give practitioners the context to investigate and act.
+
+CrowdStrike Falcon® Guardian connects AI agent activity with endpoint execution to show what agents were asked to do, what they did, and the resulting impact. This connection helps experts distinguish suspicious interactions from consequential activity and investigate AI behavior alongside its effects on the enterprise.
+
+CrowdStrike Professional Services puts these capabilities to work around each customer’s architecture and priorities. Our practitioners investigate exposures, tune Falcon platform capabilities, and implement controls and workflows to connect guidance to improvements in each environment.
+
+CrowdStrike Falcon® Complete for Guardian, a managed detection and response service, provides 24/7 expert-led detection, investigation, and response for AI applications, coding assistants, and autonomous agents. Specialists connect AI behavior with downstream execution to investigate and remediate confirmed threats. CrowdStrike Falcon® Adversary OverWatch™ for Guardian extends proactive threat hunting to uncover AI manipulation and stealthy activity that automated detections may miss.
+
+The Falcon platform makes our expertise actionable at scale. Assessments and testing inform priorities, implementation addresses weaknesses, and managed defense and threat hunting contribute insight into evolving attacks. Customers gain connected expertise and technology across the AI security lifecycle.
+
+AI Security Innovation, Applied to Services
+
+CrowdStrike’s proprietary AI innovation amplifies frontline expertise by helping customers more effectively discover and address security risks. Developed through research from CrowdStrike’s Cyber Superintelligence Lab, the SafeMind Red Tempest models power code review in the CrowdStrike Frontier AI Readiness and Resilience Service (FAIRR), identifying vulnerabilities in custom applications and their software dependencies.
+
+Our specialists validate findings, prioritize exploitable weaknesses, and guide remediation. This software-focused work complements the CrowdStrike AI Security Testing service. Customers gain actionable guidance on both AI-specific risks and software vulnerabilities, with expert judgment directing improvements to their defenses.
+
+The Falcon platform provides the security context and controls to put those insights into operation. We believe our Market Shaper designation as of November 2026 reflects this combined advantage: proprietary AI innovation, adversary intelligence, and elite expertise working together through the unified Falcon platform to secure enterprise AI.
+
+Download the Gartner® Emerging Market Quadrant™ for AI TRiSM Services as of November 2026 to explore CrowdStrike’s placement and the AI security services landscape.
+
+Gartner, Gartner® Emerging Market Quadrant™ for AI Trust, Risk and Security Management (TRiSM) Services as of November 2026 – Established Vendors, Craig Lowery, Marty Resnick, Joe Trejo, 18 November 2026.
+
+Gartner is a trademark of Gartner, Inc. and/or its affiliates.
+
+Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner’s research organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this research, including any warranties of merchantability or fitness for a particular purpose.
+
+1 Gartner, The CISO Guide to Gartner Themes: Decisions to Take Now and in the Next 12 Months; Rob McMillan, Tom Scholtz, Sam Olyaei; 24 August 2026
+
+2 Gartner, How to Govern AI Risks Across Your Third‑Party Network; Nicholas Sworek; 18 February 2026"
+bf00f3316031,bf00f3316031,2026-12-09 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,Identity Security Posture Management; AI Security; Cloud Risk Management; Threat and Exposure Management,Article,The Rise of ARTEX: How Security Leaders Must Respond,https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/,1 Step 1: Shrink and harden the application layer that agents hit first A weakness that appears insignificant in isolation can become a viable attack path when combined with...,"Ten Steps to Defend Against ARTEX and Agentic AI Attacks
+
+Security fundamentals are effective against many of the techniques used in agentic attacks. What must change is the speed, completeness, and coordination with which organizations apply them.
+
+In a new white paper developed for security leaders, CrowdStrike experts detail ten steps to defend against ARTEX and other agentic offensive framework attacks based on observed adversary tradecraft. Each step, summarized below and discussed in greater detail in the paper, includes observed attack methods, what to look for in your environment, how to fortify defenses, and how to measure readiness.1
+
+Step 1: Shrink and harden the application layer that agents hit first
+
+A weakness that appears insignificant in isolation can become a viable attack path when combined with other exposures. AI agents can systematically explore these connections across internet-facing applications and APIs. Defenders must understand their entire external attack surface, reduce unnecessary exposure, harden applications and APIs, and prioritize remediation based on how weaknesses can be exploited together.
+
+How CrowdStrike Helps: By combining CrowdStrike Falcon® Exposure Management with CrowdStrike Falcon® Adversary Intelligence, organizations can discover internet-facing assets and use real-world adversary tradecraft, exploitability, and business risk to determine which exposures to remediate first.
+
+Step 2: Remove exposed secrets and rotate the keys that mint trust
+
+Secrets do not lose their value to adversaries simply because they were exposed years ago. AI agents can uncover long-forgotten credentials across applications, infrastructure, and historical data. Organizations must search for exposed secrets and revoke or rotate them, not simply remove them. Regular rotation of token-signing keys is equally important.
+
+How CrowdStrike Helps: Falcon Adversary Intelligence's Recon capabilities uncover exposed credentials across the open, deep, and dark web. With CrowdStrike Falcon® Cloud Security, defenders can assess what exposed cloud credentials can access and use pre-authorized Falcon response workflows to accelerate their revocation.
+
+Step 3: Protect developer credentials and the code pipeline
+
+An application compromise can quickly become a software supply chain risk. Protecting developer workstations alone is insufficient when credentials can be exposed through applications, infrastructure, and services. These credentials can open paths to private repositories, build pipelines, and cloud resources. Securing the software supply chain requires protecting developer credentials, limiting what they can access, and safeguarding the integrity of build and deployment pipelines.
+
+How CrowdStrike Helps: With Falcon Cloud Security, defenders can identify embedded secrets in container images and infrastructure-as-code before deployment, as well as long-lived cloud access keys used by pipelines. CrowdStrike Falcon® Shield complements these capabilities by helping assess risky code-platform tokens and third-party integrations.
+
+Step 4: Lock down non-human identities, OAuth apps, and third-party trust
+
+The trusted connections that make modern enterprises efficient can also amplify the reach of an intrusion. Service principals, application identities, and third-party integrations can provide extensive access through authentication flows where user multifactor authentication (MFA) does not apply. Organizations must scrutinize these trusted relationships, enforce least privilege, remove unnecessary integrations, and establish the ability to rapidly revoke compromised access.
+
+How CrowdStrike Helps: CrowdStrike Falcon® Next-Gen Identity Security provides visibility into non-human identities; Falcon Shield helps assess OAuth grants and third-party integrations. Organizations can further reduce unnecessary standing privileges through just-in-time access with CrowdStrike Falcon® Privileged Access, where applicable.
+
+Step 5: Harden human identities against spraying and session reuse
+
+Securing a login is only part of securing an identity. Adversaries can automate password spraying, exploit weaknesses in account recovery, and reuse stolen session tokens without repeating the original authentication process. Phishing-resistant MFA remains essential but must be reinforced by controls that detect and disrupt password spraying, secure account recovery, protect against session reuse, and rapidly invalidate compromised sessions.
+
+How CrowdStrike Helps: Falcon Next-Gen Identity Security enables defenders to detect password-based attacks and restrict access as identity, device, and threat conditions change. When compromise occurs, pre-authorized response workflows in Falcon can accelerate revocation of compromised sessions and tokens.
+
+Step 6: Close endpoint and server coverage gaps, and protect the servers agents land on
+
+Adversaries don’t need to defeat security controls if they can find a path without them. When they direct AI agents to search for these gaps, they can find opportunity in overlooked systems. Defenders must continuously identify and close protection gaps, prioritize prevention coverage across internet-facing application servers and cloud workloads, and implement compensating controls where endpoint protection cannot be deployed.
+
+How CrowdStrike Helps: Identify sensor coverage gaps with Falcon Exposure Management and Falcon Cloud Security, deploy Falcon sensors across supported systems, and strengthen prevention policies. Even when adversaries avoid sensor-protected hosts, Falcon Cloud Security helps detect malicious activity in the cloud control plane.
+
+Step 7: Deny egress and break the agents' command channels
+
+Gaining access to a system does not mean an adversary has achieved their objective. Outbound connectivity can enable adversaries to relay command results, establish remote access, and exfiltrate data. By restricting internet-facing and critical servers to necessary outbound communications, defenders can disrupt the channels that sustain agentic operations and limit what adversaries can achieve after gaining access.
+
+How CrowdStrike Helps: Defenders can restrict unauthorized outbound communications with CrowdStrike Falcon® Firewall Management. By correlating network activity with broader security telemetry in CrowdStrike Falcon® Next-Gen SIEM, they can also detect suspicious command-and-control communications and data staging activity.
+
+Step 8: Turn the agents' thoroughness against them with deception
+
+The same thoroughness that makes AI agents effective at discovering weaknesses creates opportunities for defenders. Strategically placed decoy credentials, accounts, and assets can turn adversary reconnaissance into an early warning mechanism. These decoys should generate high-confidence alerts without granting access to production resources. This helps defenders uncover malicious activity without relying on signatures associated with a specific offensive framework.
+
+How CrowdStrike Helps: CrowdStrike's frontline adversary intelligence informs strategic decoy placement. Falcon Next-Gen Identity Security helps defenders detect malicious activity involving honeytoken and decoy accounts.
+
+Step 9: Protect your own AI estate
+
+Enterprise AI services and agents introduce new assets, credentials, and trust relationships that organizations must secure. Stolen AI service credentials can enable unauthorized access, and prompt injection can manipulate agents into taking unauthorized actions. Organizations must protect AI credentials, monitor for unauthorized usage, deploy runtime security controls, and enforce architectural safeguards requiring human approval before agents processing untrusted content can execute high-impact actions.
+
+How CrowdStrike Helps: Organizations can use Falcon Cloud Security to identify security posture risks and misconfigurations in supported cloud AI environments. CrowdStrike® Falcon Guardian™ extends protection to AI agents operating on endpoints, and detects and disrupts runtime threats such as prompt injection and unauthorized tool use.
+
+Step 10: Detect, contain, and recover at machine speed, and prove it
+
+Reducing exploitable attack paths is essential, but no preventive strategy eliminates every opportunity for compromise. When prevention fails, defenders must connect activity across security domains, proactively hunt for threats, and automate pre-authorized containment for high-confidence detections, with security personnel reviewing the actions taken. Recovery requires complete remediation, followed by repeated testing to verify that fixes remain effective and defenses work together as intended.
+
+How CrowdStrike Helps: The CrowdStrike Falcon® platform combines cross-domain detection and AI-powered investigation with pre-authorized automated containment through Charlotte Agentic SOAR. CrowdStrike Falcon® Adversary OverWatch™ delivers 24/7, intelligence-led, cross-domain threat hunting. CrowdStrike Falcon® Complete agentic managed detection and response helps contain and remediate threats at machine speed. Falcon telemetry helps measure time to detect and contain threats.
+
+Questions for Security Leaders to Proactively Strengthen Defenses
+
+Defensive readiness is measured by how effectively security controls work together against real-world threats. Security leaders and board members should be able to answer the following questions with a confident “yes.”
+
+Do we have a complete and current inventory of everything we expose to the internet, including what partners and subsidiaries run on our behalf, and are administrative interfaces restricted to Zero Trust access?
+
+Have we scanned our code repositories, development pipelines, and cloud environments for exposed credentials and secrets in the last 30 days, and promptly revoked or rotated those we found?
+
+Is phishing-resistant MFA enforced wherever supported across all employee, administrator, and remote-access accounts?
+
+Is EDR running on 100% of supported servers and workstations, with coverage gaps reviewed weekly and compensating controls in place for unsupported systems?
+
+Do we know which third-party applications and vendors have access to our Microsoft 365, Google, or cloud tenants, and is that access limited to what is necessary?
+
+Can our team detect and contain a compromised identity in under one hour, including at night and on weekends?
+
+Have we hunted for the ARTEX indicators and behaviors documented in the white paper dating back to July 2026?
+
+Do our critical suppliers meet the same security standards?
+
+Have we tested our defenses through authorized AI-driven attack simulations in the last quarter?
+
+Preparing for Agentic AI Attacks
+
+ARTEX is an early indication of how agentic AI is reshaping adversary operations. As offensive AI frameworks proliferate and evolve, organizations must prepare for a growing class of agentic threats.
+
+ARTEX and the Rise of Agentic Cyberattacks draws on confirmed ARTEX research, frontline observations from CrowdStrike Incident Response and CrowdStrike Counter Adversary Operations teams, government reporting, and industry research to translate observed adversary tradecraft into preventive controls, detection guidance, and measurable readiness targets to help organizations build resilience against ARTEX and the broader class of agentic threats.
+
+Additional Resources
+
+Read the full white paper: ARTEX and the Rise of Agentic Cyberattacks
+
+Learn about CrowdStrike’s early observations: VAPOR PANDA Uses AI-Driven ARTEX to Scale a Global Espionage Campaign
+
+Contact us to learn how we can help you defend against agentic attacks
+
+Tune in to the Adversary Universe podcast, where CrowdStrike reveals the threat actors behind the latest cyberattacks
+
+1 The recommendations are technology-agnostic, and the readiness targets are suggested starting points. Organizations should adapt them based on their risk appetite, operational requirements, and technology capabilities."
+2b1fb587602a,2b1fb587602a,2026-12-08 06:52 UTC,General Security News,CrowdStrike,Google News: Trellix,Endpoint Security,Article,Top 10 CrowdStrike Alternatives (Antivirus Software) in 2027,https://news.google.com/rss/articles/CBMidkFVX3lxTE9pZWlYMTJiVHQ0R0xnaF9fYTVpa2dQbk4xcEd3eDB5bFh5S2ZvSUVEMGdHTGNseGhOMVdLQU8zMThtNEhyQmszVmJXNEpRS3NtMk4zMGlXVXBoMUVfcUFNdGNfSHpaNG8yakJZWVZHeEt0Mm9iS2fSAXZBVV95cUxPaWVpWDEyYlR0NEdMZ2hfX2E1aWtnUG5OMXBHd3gweWxYeUtmb0lFRDBnR0xjbHhoTjFXS0FPMzE4bTRIckJrM1ZiVzRKUUtzbTJOMzBpV1VwaDFFX3FBTXRjX0h6WjRvMmpCWVlWR3hLdDJvYktn?oc=5,,
 3293b7383f6d,3293b7383f6d,2026-12-08 00:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike Blog,AI Security,Article,CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense,https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/,"AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted","Attackers are not waiting for defenders to catch up. AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted. Closing the gap requires answering fundamental scientific questions about how autonomous defense systems should work. This requires academic and industry partners to build together.
 
 CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university security and privacy research institutes. By combining shared knowledge, research direction, and strategy, CMU and CrowdStrike aim to accelerate progress on problems neither could solve independently.
@@ -1188,7 +1345,6 @@ Read The Complete Guide to Next-Gen Identity Security.
 Get a complimentary Modern Identity Risk Review.
 
 Learn more about Falcon Next-Gen Identity Security."
-f06cfff12ffe,f06cfff12ffe,2026-12-04 19:25 UTC,General Security News,CrowdStrike,Google News: Booz Allen Hamilton,N/A,Article,"CrowdStrike, Palo Alto Networks to benefit from cybersecurity capacity crunch, says Wedbush",https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQnNEQ1pYZE5KWFJnLVQyZkJzcThjcHBxWmk5RDhkY0VLMkJmLWJFNTh4bG53cHllLTYtUFZMak9kWV9SVjBPQVdsRmxicGcwZnFEMXRNMHViWFd2YnFGVVNBTmZ1RWdNY3NueDBYMU1KRGl1c3hFbHo0aURmdFJ6Qjg5VjhjYUtsWTJRbDh4bEg5WGtPd3N3cFNxVkxXbWtOdERXY1NCQ0pnYTRkSGtIem9lVFRhQjc3S0NtVGFabnpBVkN3bFFHNDl6RUk0SjkwTHdqZC0yTlduWTUwa0JHZlZYaWM5U0VTNVhTWGdYS1hyZw?oc=5,,
 4aba0a01afaf,4aba0a01afaf,2026-12-04 00:00 UTC,Product & Roadmap,CrowdStrike,CrowdStrike Blog,Threat and Exposure Management; Vulnerability Management; Network Security,Article,Falcon Exposure Management Introduces Compensating Control Awareness,https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/,"Existing security controls are a critical piece of context when planning and prioritizing response, along with vulnerability severity, exploit intelligence, asset criticality,...","When a critical vulnerability is disclosed, the security team has hours to decide whether to initiate emergency patching or wait for the next maintenance window. But what if the vulnerable system is already protected by a security control that blocks exploitation? This wouldn’t decrease the severity of the vulnerability, but it may influence the urgency of response.
 
 Traditional vulnerability management solutions analyze risk in a vacuum. They evaluate asset criticality to determine the potential impact of a vulnerability should an exploit occur. However, they lack an understanding of security controls already in place, or whether or not those controls are properly configured.
@@ -1327,124 +1483,7 @@ See how CrowdStrike extends endpoint security to stop software supply chain atta
 Source: Frost & Sullivan, Frost Radar™: Endpoint Security, 2026
 
 1 Calculated by multiplying the average number of alerts triaged by Charlotte AI by a 5-minute triage time per alert as estimated by the Falcon Complete team. Individual results may vary based on factors such as total alert volume."
-6ad7e5474fc2,6ad7e5474fc2,2026-12-03 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,Container Security; Identity Security Posture Management,Article,Beyond the Container: Securing Kubernetes from Audit Logs to Runtime,https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/,"One of the first questions to address after a credential-based detection: “Is this a one-off, or part of a larger chain of activity","For this investigation, we want to pay close attention to key information that may help us as we continue to investigate, such as:
-
-Target Pod
-
-Monitoring-agent
-
-Target Namespace
-
-kube-system
-
-Requesting Identity
-
-system:serviceaccount:test:pod-manager-sa
-
-Cluster Name
-
-demo-cluster
-
-User-Agent
-
-kubectl/v1.31.0 (linux/amd64)
-
-Scoping the Identity: What Else Did pod-manager-sa Do?
-
-One of the first questions to address after a credential-based detection: “Is this a one-off, or part of a larger chain of activity?” To answer this, we leverage the Kubernetes audit logs within advanced event search. Events come in all shapes and sizes, and they can contain valuable information to reconstruct the who, what, when, and where of events on the cluster. The events themselves are in a json format. Before we continue, let’s take a second to cover the anatomy of an audit event and highlight some fields that are important to keep in mind when conducting an investigation.
-
-Anatomy of a Kubernetes Audit Log
-
-These are some of the more important events when attempting to reconstruct behavior on a cluster. Other fields hold valuable information as well, but for now we’ll just focus on the highlighted ones.
-
-{ annotations: { authorization.k8s.io/decision: allow authorization.k8s.io/reason: RBAC: allowed by ClusterRoleBinding ""cluster-system-anonymous"" of ClusterRole ""cluster-admin"" to User ""system:anonymous"" } apiVersion: audit.k8s.io/v1 auditID: 5dbc599e-0726-45ae-a2e7-b1fb06c6e6f9 kind: Event level: Metadata objectRef: { apiVersion: v1 resource: secrets } requestReceivedTimestamp: 2024-11-17T12:01:14.222991Z requestURI: /api/v1/secrets responseStatus: { code: 200 metadata: { } } sourceIPs: [ 172.20.39.107 ] stage: ResponseComplete stageTimestamp: 2024-11-17T12:01:14.246392Z user: { groups: [ system:unauthenticated ] username: system:anonymous } userAgent: kubectl/v1.31.2 (linux/amd64) kubernetes/5864a46 verb: list }
-
-Table 1. Key Kubernetes audit log fields
-
-Field
-
-Description
-
-requestReceivedTimestamp
-
-Time is one of the most important elements when reconstructing behavior. The requestReceivedTimestamp field shows when the Kubernetes API server received a request.
-
-requestURI: /api/v1/secrets
-
-The requestURI field shows which API was requested in Kubernetes. In this case, no namespace is in the path, which means the request is asking at the cluster level to access secrets. When a request is namespaced, the path will be `/api/v1/namespaces/<NAMESPACE>/<RESOURCE>`
-
-ResponseStatus.Code
-
-This field shows a response status code. With this code, we can determine if the request was successful or not.
-
-SourceIPs
-
-The IP address from where the request was received. This can be helpful when searching for all activity from the same source.
-
-Stage
-
-There are 4 different stages that an audit log could be: RequestReceived, ResponseStarted, ResponseComplete, and Panic. Depending on the stage logged, the data in the audit event will vary.
-
-user.username
-
-This field tells us “who” made the request, which user, and which service account.
-
-verb
-
-Kubernetes has a lot of different verbs which describe the “type” of action associated with an event. The more common verbs are get, list, update, watch, create, patch, delete
-
-Note: Depending on the source platform (GKE, AKS, EKS, OpenShift, self-managed, etc.), the log output may be different.
-
-With this in mind, let’s jump back to our investigation.
-
-Using the CrowdStrike® Falcon LogScale™ query below, we can trace all of the activity for the pod-manager-sa:
-
-#type=aws-eks-k8s | orchestrator.cluster.name=demo-cluster | user.name=""system:serviceaccount:test:pod-manager-sa"" | select([@timestamp, event.action, orchestrator.resource.type, orchestrator.resource.name,http.response.status_code, Vendor.requestURI]) | sort(@timestamp)
-
-The result from the query surfaces multiple exec attempts into the monitoring-agent pod."
-a0a2d5b450cb,a0a2d5b450cb,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",CrowdStrike,CrowdStrike Blog,AI Security; Endpoint Security,Article,How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale,https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/,"SDM, which has seen real traffic during training, serves both with one threshold: few false alarms on traffic and a high detection rate on attack-heavy sets","Choosing the Threshold on Production Traffic
-
-A decision model returns a continuous score rather than a verdict, so its threshold can be set at any operating point. This is a big advantage for security teams, who can decide how many false alarms they can afford and tune to it. But it raises a question: Where to set it?
-
-Benchmarks consist mostly of malicious prompts, while production traffic is overwhelmingly benign, so a threshold chosen on a benchmark says little about the false alarms it will raise in production. We chose each model's threshold on real-world traffic, at one false alarm per 10,000 prompts (0.01%). All evaluation traffic is deduplicated and separated from training by time.
-
-At that rate, a flagged prompt is about 2.5 times as likely to be malicious for SDM as for the encoder. This was measured on production traffic, with every prompt flagged by any of the models labeled by two LLM annotators and disagreements resolved by human review. The same threshold, applied unchanged to the labeled evaluation sets, more than doubles the encoder's detection rate.
-
-The gap between the off-the-shelf and the fine-tuned model is widest here. At its own threshold, the off-the-shelf letter readout also keeps false alarms low, but it catches about a third fewer malicious prompts on the evaluation sets than SDM. To keep false alarms rare on real traffic, the off-the-shelf model needs a very strict threshold. SDM, which has seen real traffic during training, serves both with one threshold: few false alarms on traffic and a high detection rate on attack-heavy sets.
-
-Where Decision Models Fit: Standalone or Layered
-
-A decision model is fast enough to screen all prompts on its own, replacing the small encoder. However, it can also be used in a layered setup, which is more economical at high volume: The encoder handles the bulk of traffic, and the decision model takes the difficult cases, where its understanding of intent makes the difference.
-
-What a decision model gives up is the explanation, which matters when an analyst triages an alert or a block must be justified to a user. Explanations can be generated on demand, for every flagged prompt or only for close calls near the threshold. For that small share of traffic, a generative model can write a rationale for the decision model's verdict, or review the case with its own reasoning and make the final call. You pay for generation only where it adds value. Like any detector, a decision model can be targeted by attackers who adapt their prompts to it, which is why we keep retraining it on new attacks.
-
-What This Means for AI Security
-
-For teams deploying AI applications, a decision model means higher detection rates without the latency penalty of generative detectors or the alert fatigue of smaller ones. For practitioners building detectors, the lessons are portable: Decide in one pass, fine-tune the readout, set the threshold on production traffic.
-
-The conditions behind these results are common across cybersecurity: Positives are rare, volumes are high, and the false-alarm rate has to be set deliberately. We expect the same approach to carry over to other detection tasks of this kind, and we are applying it across our AI security work.
-
-SDM is now available in early access in CrowdStrike® Falcon Guardian™.
-
-Additional Resources
-
-Learn more at the Cyber SI Research Hub
-
-Additional research: Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models
-
-Additional research: When AI Guardrails Expose Vulnerabilities
-
-References
-
-¹ Xiong et al. (2024). Can LLMs Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in LLMs. ICLR 2024. https://arxiv.org/abs/2306.13063
-
-² Deußer et al. (2026). Evaluating and Benchmarking the System One Model Jev. https://arxiv.org/abs/2609.37647
-
-³ Robinson et al. (2023). Leveraging Large Language Models for Multiple Choice Question Answering. ICLR 2023. https://arxiv.org/abs/2210.12353
-
-⁴ Inan et al. (2023). Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations. https://arxiv.org/abs/2312.06674"
 bffc61b6d930,bffc61b6d930,2026-11-26 05:15 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,Can CrowdStrike integrate Zscaler into a truly unified platform?,https://news.google.com/rss/articles/CBMirwFBVV95cUxPZldRenJ3QmFoV2lYX3RSQ0JFbzhMSzZQd1BiU1BpaDFrOHFqSV9BTmRFTDVNVWtJRmRPZkU2RGJEU0w3VXVNNDIzMUQydXpwZmRkcmlRaTMwelFxWUdPSE9VSTVnVmFVWFlXeUV1MElqbjRmSHpxT2RtX0NQVHJ3LUpWOXJrTGpxZ21uTFhNNjNIWV9VaDUzX0dnLUI1WmRaOVF5MklfTDkxTjRZZU9R?oc=5,,
-be138960c1d2,be138960c1d2,2026-11-23 21:21 UTC,General Security News,CrowdStrike,Dark Reading,AI Security,Article,CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal,https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal,,
 888c49c85b76,01a166578d5b,2026-11-23 15:15 UTC,General Security News,CrowdStrike,Infosecurity Magazine,AI Security; Network Security; Zero Trust Secure Access,Article,CrowdStrike to Acquire Zscaler in Record $44 Billion Deal,https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/,"The news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike’s Project QuiltWorks, an industry-...","Cybersecurity giant CrowdStrike has announced its intention to acquire cloud-based security firm Zscaler for approximately $43.9bn. If concluded, the transaction will represent the biggest ever acquisition in the cybersecurity market.
 
 The deal expected to expand CrowdStrike's total addressable market by more than $185bn, while creating opportunities for the company to cross-sell its Falcon platform to approximately 8000 Zscaler customers.
@@ -1475,4 +1514,5 @@ The news follows an announcement in September 2026 where the two firms expanded 
 
 In 2026, CrowdStrike has expanded its portfolio through several acquisitions, including identity management startup SGNL, acquired early in the year for approximately $740m, and AI security specialist Pangea, which it acquired on September 16 for a reported $260m."
 5ff2b294cd84,5ff2b294cd84,2026-11-23 08:00 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,CrowdStrike-Zscaler Deal Is A ‘Defining Moment’ For Cybersecurity Market: Partners,https://news.google.com/rss/articles/CBMiugFBVV95cUxNUV90Y2hZMFVyMG9nLXcxSWRWY0xtMV9tTlFzd2NNSl9EQnk0TTgtQ3BvOG5zUDNTQ1NsNWgyUmdsRnRBUFI1VjlMMG9HZUVudHFNMmU1SFJ1SFN6R2xLQ2JTZW1rQmd5UHhkay1aREhENGdObXUxMGVOTFc5UEc1SEdodlZpdUJ5M2Rsc1FXTXJDUGtyT1F2anR3WHhmeDJGb0NYb29ad0hJQUNhUjdQTkpvVTF0WklwVEE?oc=5,,
+330e076ed675,330e076ed675,2026-11-23 08:00 UTC,Business & Industry News,CrowdStrike,Google News: Accenture,N/A,Article,CrowdStrike Buys Zscaler for US$43.9bn in Largest Cyber Deal,https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnE3RHJNOTRkbkFuWUJ1M3F2ME9jOEVYRnI1Rmk5cXBKRllqR2w0WnJnVVFmQ1hBVzZvOVN1aDNKcXduQ0lJRVFRcFF5QVZjMDk1cFI4MTZwWWh4VVlrMEpTYVBDaVVCbzRNdkhONmpNOXBhQmdkM0Rhbnc5cE9OaVdsa0ptdDQwMlZFNFMzQmFGUQ?oc=5,,
 5f5aed5d30aa,401f11109efe,2026-11-14 01:39 UTC,General Security News,CrowdStrike,Google News: Kudelski Security,N/A,Article,iiTD Joins CrowdStrike’s Project QuiltWorks,https://news.google.com/rss/articles/CBMifEFVX3lxTE9vT1ZjY1Q2U09XTmU5bUFVaHdwcE9sdWRIWG5lRmZIZjZfOHZqVGw5N1I0SlF4ckRJVnJrdk5EN1B4MHJZNlRGcmk4Q19RYzFma2JLbnd5MDA0eEtWd25SUXpLQVZoZUducWZqUU1CQUlHVUdJdTFVM080TzQ?oc=5,,

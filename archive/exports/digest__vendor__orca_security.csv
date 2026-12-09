@@ -1,4 +1,83 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+7225e0165b9f,747ae08aa600,2026-12-09 12:17 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection,Article,IIS2Bleed: Windows HTTP.sys Flaw Chains Memory Leak Into Unauthenticated RCE on IIS Servers,https://orca.security/resources/blog/iis2bleed-windows-http-sys-flaw-chains-memory-leak-into-unauthenticated-rce-on-iis-servers/,"sys and IIS servers across all supported Windows Server and desktop versions, allowing attackers to leak server memory and chain the exposed secrets into unauthenticated remote...","A high-severity vulnerability (CVE-2026-145705, CVSS 7.5 information disclosure / 9.8 full chain) was disclosed affecting Windows HTTP.sys and IIS servers across all supported Windows Server and desktop versions, allowing attackers to leak server memory and chain the exposed secrets into unauthenticated remote code execution. Due to the potential for full infrastructure compromise on internet-facing IIS deployments, immediate patching is required.
+
+CVE-2026-145705 (IIS2Bleed) at a glance
+
+Affected component: Windows HTTP.sys kernel-mode driver, including IIS servers
+
+Severity: CVSS 7.5 (Microsoft, information disclosure); CVSS 9.8 for the full IIS attack chain (researchers)
+
+Authentication required: None
+
+Impact: Kernel memory leak exposing web.config secrets, chained into unauthenticated remote code execution; a single request can also crash the server
+
+Exploitation status: No public exploit and no in-the-wild exploitation at the time of writing; not in CISA KEV
+
+Fix: Install the December 2026 Windows security updates, then rotate the machineKey and web.config credentials
+
+What is CVE-2026-145705?
+
+The issue originates from the kernel-mode HTTP.sys driver, where an out-of-bounds read during multipart byte-range processing over HTTP/2 or HTTP/3 leads to server memory exposure. When a client requests multiple byte ranges of a file, HTTP.sys copies the range count before removing unsatisfiable ranges, then uses the stale (higher) count. This causes an extra response part that reads past the file buffer into adjacent kernel memory.
+
+How do attackers chain IIS2Bleed into remote code execution?
+
+On IIS servers, this memory leak can expose the contents of web.config, including ASP.NET machineKey values and database connection strings, because the IIS file cache places these files adjacent to the leaked buffer. With a leaked machineKey, an attacker can forge ASP.NET ViewState payloads and achieve unauthenticated remote code execution as the IIS application pool account. In researcher testing, the full attack chain completed in approximately 39 requests (about one second). A single crafted request can also crash the server with a kernel bugcheck (0x3B), causing denial of service.
+
+Microsoft rated the information disclosure component as “Important” with a CVSS 3.1 base score of 7.5. Security researchers rate the full IIS attack chain at CVSS 9.8 (Critical). SANS ISC described it as “trivially exploitable” for obtaining secrets like web.config and recommended prioritizing it for patching. No authentication is required to exploit this issue.
+
+Which Windows versions are affected?
+
+The following components are affected:
+
+Windows Server 2025 (including Server Core)
+
+Windows Server 2022 (including Server Core)
+
+Windows Server 2019 / Windows 10 version 1809 (including Server Core)
+
+Windows 10 versions 21H2 and 22H2
+
+Windows 11 versions 24H2, 25H2, 26H1, and 26H2
+
+Which deployments are most at risk?
+
+Any Windows service using HTTP.sys with HTTP/2 or HTTP/3 enabled is vulnerable to the memory leak, not only IIS. The full RCE chain requires HTTP/2 or HTTP/3 (enabled by default for HTTPS on IIS 10), 8.3 short filenames on the volume, and an explicit machineKey in web.config. ASP.NET Core sites are less affected because they lack the machineKey mechanism and do not use the IIS file cache. Windows Server 2016 is not listed in the advisory, though researchers noted the bug existed in every HTTP.sys build they examined.
+
+Why is CVE-2026-145705 high risk?
+
+At the time of writing, no public exploit code exists, and no in-the-wild exploitation has been observed. The CVE is not in CISA’s KEV catalog. However, the researchers stated their exploit will be released at a later date. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
+
+Successful exploitation could allow attackers to extract sensitive configuration data including encryption keys and database credentials, achieve full remote code execution on the web server, and potentially pivot to backend databases and internal infrastructure, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to patch and mitigate CVE-2026-145705
+
+Users should install the December 2026 security updates immediately:
+
+Windows Server 2025: KB5134635 (hotpatch KB5134633)
+
+Windows Server 2022: KB5133464
+
+Windows Server 2019 / Windows 10 1809: KB5134640
+
+Windows 11 24H2/25H2/26H2: KB5135566 (hotpatch KB5135659)
+
+Windows 11 26H1: KB5135564
+
+Windows 10 21H2/22H2: KB5134642
+
+Post-patch, organizations should rotate the machineKey and any connection-string passwords stored in web.config if the server was exposed before patching. Patching alone does not invalidate keys that may have already leaked. If exploitation is suspected, treat the server as compromised and investigate for web shells and unexpected worker-process child processes.
+
+Interim mitigation if you cannot patch yet
+
+Disabling HTTP/2 and HTTP/3 in HTTP.sys (by setting EnableHttp2Tls, EnableHttp2Cleartext, and EnableHttp3 to 0 under HKLM\SYSTEM\CurrentControlSet\Services\HTTP\Parameters and rebooting) is the only interim mitigation that stops both the memory leak and the crash. Note that this breaks gRPC and other HTTP/2-dependent features.
+
+Related: CVE-2026-142748 in .NET Framework
+
+CVE-2026-142748, a separate critical (CVSS 9.8) code-injection RCE in classic ASP.NET dynamic compilation on .NET Framework, was also fixed in December 2026. This requires separate .NET Framework security updates and is not covered by the Windows/HTTP.sys patches above.
+
+How Orca helps you find and prioritize vulnerable Windows and IIS assets
+
+Orca enables customers to quickly identify assets running vulnerable versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
 1b0d1d7cec62,6c6127fba28d,2026-12-07 19:53 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Network Security; Vulnerability Management; Endpoint Security,Article,21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets,https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/,"A critical vulnerability (CVE-2026-139281, CVSS 9","A critical vulnerability (CVE-2026-139281, CVSS 9.1) was disclosed affecting the Linux kernel’s IPv6 connection tracking subsystem, allowing attackers to bypass stateful firewall rules and reach services that should be blocked. Due to the potential for unauthorized access to internal services, immediate patching is recommended.
 
 CVE-2026-139281 at a glance
@@ -597,84 +676,3 @@ How Orca helps you find and prioritize vulnerable TYPO3 assets
 Using agentless scanning, Orca enables customers to quickly identify assets running vulnerable TYPO3 CMS versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most rather than relying on CVSS alone. As part of Orca’s vulnerability management, the platform highlights affected assets directly in the news item view, helping security teams focus on the most critical remediation paths first.
 
 For internet-facing hosts that may already have been probed, Orca’s cloud detection and response capabilities can help teams investigate suspicious activity."
-1484784039d9,6e9afcfe585c,2026-12-02 00:31 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Identity Security Posture Management; Network Security,Article,Cacti 4HTTP2SHELL Zero-Day: Unauthenticated RCE in Cacti 1.2.31 Exploited in the Wild,https://orca.security/resources/research/cacti-4http2shell-zero-day-unauthenticated-rce/,"A public proof-of-concept exploit is available and active exploitation has been observed, so the risk of complete system compromise, credential theft, and lateral movement...","A high-severity SQL injection vulnerability (CVSS 8.8) in Cacti 1.2.31, the popular open-source network monitoring platform, lets attackers achieve full remote code execution with just four HTTP requests when the guest account is enabled. A public proof-of-concept exploit is available and active exploitation has been observed, so the risk of complete system compromise, credential theft, and lateral movement requires immediate mitigation.
-
-4HTTP2SHELL at a glance
-
-Vulnerability type: Stored, second-order SQL injection leading to remote code execution
-
-Severity: High (CVSS 8.8)
-
-Affected versions: Cacti Core 1.2.31, and potentially earlier versions
-
-Requirement: Guest account enabled; no authentication needed
-
-Tracking ID: GHSA-5×85-g4vc-gq53 (no CVE assigned yet)
-
-Exploitation status: Public PoC; about 1,800 exploitation attempts logged since November 27, 2026
-
-Fix: Cacti 1.2.32 (patches merged upstream; release pending)
-
-How does the Cacti 4HTTP2SHELL exploit work?
-
-The issue originates in Cacti’s graph handling and user settings components. Missing input validation on the preview_graphs_per_page user setting leads to a stored, second-order SQL injection. The attack chain runs as follows:
-
-The attacker sends four carefully crafted HTTP requests that mimic normal Cacti traffic.
-
-These requests inject a stacked SQL statement that rewrites the arg1 field in the poller_item table with an arbitrary shell command.
-
-When the real-time graphing endpoint processes the modified poller entry, it passes the attacker-controlled value to popen().
-
-The command executes on the underlying system.
-
-No authentication is required to exploit this issue when the guest account is enabled.
-
-Which Cacti versions are affected?
-
-Cacti Core version 1.2.31 is affected, and earlier versions may be as well. Exploitation requires the guest account to be enabled. This setting has been disabled by default since Cacti 0.8.7, but it is commonly re-enabled in production deployments for read-only dashboard viewing. Affected instances are frequently deployed in data centers and cloud environments for SNMP-based network and infrastructure monitoring.
-
-Is 4HTTP2SHELL being exploited in the wild?
-
-Yes. At the time of writing, proof-of-concept exploit code is publicly available, and active in-the-wild exploitation has been observed. Approximately 1,800 exploitation attempts have been logged beginning November 27, 2026, just one day after the PoC was published. No CVE has been officially assigned yet; the vulnerability is tracked as GHSA-5×85-g4vc-gq53.
-
-What can attackers do after exploiting Cacti?
-
-Successful exploitation could allow attackers to:
-
-Execute arbitrary commands as the Cacti service account
-
-Access the entire Cacti database, including stored device credentials, SNMP community strings, and SNMPv3 credentials
-
-Move laterally through the monitoring network
-
-The result could be service disruption, data exposure, or full infrastructure compromise.
-
-How to mitigate the Cacti 4HTTP2SHELL vulnerability
-
-Disable the guest account now via Console > Configuration > Users.
-
-Restrict access to the Cacti web interface to trusted management networks via VPN or IP allowlisting.
-
-Upgrade to Cacti 1.2.32 when it is released. Patches have already been merged into the upstream repository.
-
-Indicators of compromise for Cacti 4HTTP2SHELL
-
-Organizations should check for the following indicators of compromise:
-
-Non-numeric values in the settings_user table for settings such as preview_graphs_per_page
-
-Unexpected commands in poller_item.arg1
-
-Guest sessions calling auth_profile.php with the update_data action
-
-Guest requests to graph_realtime.php
-
-Unexpected PHP files in the web root or child processes from the Cacti service account
-
-If compromise is suspected, treat the host as compromised and rotate all SNMP community strings, SNMPv3 credentials, and scripted data-input credentials.
-
-How can Orca help?
-
-Orca enables customers to quickly identify assets running vulnerable Cacti versions, understand their exposure in context (including internet accessibility, runtime reachability, and asset criticality), and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the news item view, helping security teams focus on the most critical remediation paths first.
-
-With agentless scanning, Orca can find Cacti hosts across your cloud estate without deploying agents, and its agentless vulnerability management helps teams see how individual risks combine into real threats, such as an internet-exposed Cacti server holding stored device credentials. To spot post-exploitation activity, Orca’s cloud detection and response capabilities can help teams investigate suspicious behavior on affected hosts."

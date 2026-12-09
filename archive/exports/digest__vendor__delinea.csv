@@ -1,4 +1,116 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+92ab89e5a903,92ab89e5a903,2026-12-09 18:00 UTC,General Security News,Delinea,Delinea Blog,AI Security,Article,Transitioning to quantum-safe encryption,https://delinea.com/blog/quantum-safe-encryption,"When this post was first published in 2024, the quantum threat to cryptography had a clear shape: a large-scale quantum computer running Shor’s algorithm against the factoring...","When this post was first published in 2024, the quantum threat to cryptography had a clear shape: a large-scale quantum computer running Shor’s algorithm against the factoring and discrete-logarithm problems that protect public-key encryption.
+
+In December 2026, the picture changed. The NSA, CISA and the Office of the National Cyber Director stated that frontier AI models can now solve complex, previously unsolved mathematical problems, and that disclosures from AI developers affect the security of some cryptography in use today.
+
+Their joint assessment is that this is not an immediate or widespread threat. But the NSA still told national security system operators to accelerate their migration to post-quantum cryptography, and eight major technology companies, including Anthropic, Google, Microsoft and OpenAI, publicly backed moving to the NIST standards as soon as possible.
+
+While the latest news has focused on the U.S., the quantum threat is a global issue with worldwide cybersecurity agencies issuing their own advisories. In fact, the European Union recommends their member states transition to post-quantum cryptography (PQC) within the next several years.
+
+In the UK, the National Cyber Security Centre (NCSC) advice remains unchanged and note organizations should prepare to migrate their high-priority systems by 2031. In Australia, the Australian Signals Directorate (ASD) identified AI as an additional driver of PQC adoption and urged organizations to accelerate their transition to PQC adoption. Other organizations in Germany, France, Singapore and New Zealand also reinforced the need to accelerate PQC migration.
+
+This matters because every encryption algorithm we rely on is only as strong as the mathematical problem beneath it. Until now, the debate focused on whether quantum hardware could outpace those problems. Now we also have to ask how fast AI can find structure in them, and the honest answer is that no one knows.
+
+The lesson is not to bet on any single algorithm or any single threat. It is crypto-agility: knowing where your cryptography lives, prioritizing your highest-value secrets and long-lived data, and being able to change algorithms without rebuilding your systems.
+
+The analysis below still holds, and the timeline for acting on it has shortened.
+
+Encryption is the foundation of the internet. Encryption plays a foundational role in nearly everything we do today with computers on the internet.
+
+Ever since the creation of the SSL Internet Protocol by Taher Elgamal while he was working as Chief Scientist at Netscape Communications, we have been able to use the internet securely to connect with websites, companies and people. Over the years, SSL has been upgraded to Transport Layer Security (TLS) using asymmetric encryption to increase security further using algorithms such as RSA, Diffie Hellman and Elliptic Curve."
+520a7b97318a,520a7b97318a,2026-12-09 13:00 UTC,General Security News,Delinea,Delinea Blog,AI Security; Identity Security Posture Management,Article,Access Is the Real AI Risk in 2027 | Cybersecurity Predictions,https://delinea.com/blog/ai-agent-risk-in-2027-cybersecurity-predictions,"According to our VP of Technology Strategy & Research, Dmitriy Ayrapetov, “Exploitation is virtually free,’ so work that used to take a skilled attacker weeks can now take a...","What you will learn
+
+Three 2027 predictions from Delinea experts: how identity debt comes due, why controlling access beats chasing every agent and why blast radius and containment speed will replace block counts as the measure of success.
+
+The biggest security risks of 2027 may come from the access that AI agents, humans and machines already have.
+
+It’s prediction season, and your LinkedIn feed is probably filling up with confident forecasts about 2027, most of them about AI. I read a lot of them, nodding along and half-convinced in what they were predicting.
+
+But I wondered what was actually new, so I asked the experts across Delinea who work most closely on keeping everyone one step ahead of an incident what they are watching for in 2027. That included our threat researchers from Delinea Labs, our executives and the people talking to customers across the US, Asia-Pacific, the Middle East and Europe.
+
+The answers varied, but three themes came up repeatedly. There should be plenty of head-nodding and maybe a few surprises as you read on.
+
+Identity debt comes due
+
+For years, most organizations have been quietly running up a tab. An admin account here, a service account nobody remembers creating there. Permissions granted for this project or that project but never revoked. We call it identity debt, and like any debt, it was easy to ignore while the interest was low.
+
+AI agents are making that accumulated debt hard to ignore.
+
+Companies have spent years accumulating identity debt through excessive permissions and standing privileges, and AI is about to expose just how dangerous that isArt Gilliland, Delinea CEO
+
+One of the most damaging security incidents of 2027 may not start with an attack at all. It could come from a well-meaning employee who spins up an agent to save time, gives it broad access to get the job done and watches as it takes actions nobody saw coming. Nobody meant harm; the agent just used the access it had.
+
+There is a quieter problem getting less attention: granting an agent access is easy; revoking it is much harder. Experiments become permanent. The person who built the agent changes roles or leaves the company, and the agent keeps running, credentials and all. Nobody owns it, so nobody turns it off.
+
+We think some organizations will pause AI projects that are already working because they can’t explain or control the underlying access. The root cause is security, but the cost lands on the business.
+
+That pressure lands on security leaders. Our CISO, Pierre Mouallem, predicts that “AI governance will become the new accountability frontier for CISOs next year, and the gap between accountability and authority will force structural change.”
+
+Paying down identity debt basics:
+
+Know what identities you have: AI, human and machine.
+
+Give every agent a named human owner.
+
+Treat an agent acting on a person's behalf differently from one acting on its own.
+
+Reduce standing privileges wherever you find them.
+
+None of that is sexy, but it lets you safely scale AI instead of freezing it.
+
+Stop trying to secure every agent
+
+Agents don’t understand consequences or business context. They are amoral. They will carry out the instructions they have been given, using whatever access they have been granted.
+
+Ask one to clean up a database, and it will clean up the database, including the parts you really need, if its access allows it. Agents don’t have judgment; they have permissions, and they’ll follow whatever path those permissions allow.
+
+A lot of the market’s energy right now goes into controlling the agent itself with guardrails, inventories and watching every prompt. Those things matter, and they matter a lot. But agents are multiplying faster than anyone can count. They come from vendors, open-source, your own developers, inside tools you already bought, and increasingly from other agents.
+
+Phil Calvin, our EVP of AI Innovation, says, “It's impossible to secure every agent within an environment since they are ephemeral and may come from frontier labs, open-source projects or bad actors.”
+
+Trying anyway is like childproofing a house by following the toddler around all day. You’ll be exhausted, and you’ll still miss the outlet.
+
+So, childproof the house instead. Find out where your most critical data, systems and infrastructure live and reduce standing privilege where the risk is highest. Grant access at the moment the task requires it, limit it to what is necessary and take it back when the task is done. Access is oxygen for AI. Control the oxygen, and you control what the agent can do.
+
+Measurement will change from blocks to blast radius
+
+AI has made finding and exploiting vulnerabilities fast and cheap. According to our VP of Technology Strategy & Research, Dmitriy Ayrapetov, “Exploitation is virtually free,’ so work that used to take a skilled attacker weeks can now take a motivated amateur an afternoon. When a flaw goes public, attackers can exploit it almost immediately.
+
+That breaks the way most security teams keep score. For years, success has been measured by what was stopped: attacks blocked, alerts closed, vulnerabilities patched. But when exploitation costs virtually nothing, attackers can afford to keep trying until they find something that works, and AI has allowed attackers to automate and scale continuously.
+
+Gal Diskin, our VP of Identity Threat and Research, is direct. “Your organization will be breached in 2027. The question is the blast radius and speed of containment.”
+
+The two new measurements in 2027 are the extent of damage one compromised identity can cause and how quickly it can be stopped. First is the blast radius (how much damage it can do). Assume someone gets in, because in 2027 someone will, and ask how much damage one compromised identity could do. If the answer is ‘not much and it won’t get far’, you are winning. If the answer is, 'we're not sure', add it to your 2027 roadmap.
+
+The second is speed of containment (how long it takes from spotting a problem to stopping it). The instinct now is to shut down the whole identity even when it is being used for legitimate business activity. Shutting everything off is a hard call, so teams hesitate, and every minute of hesitation lets the blast radius grow.
+
+We see that changing in 2027. In the middle of an incident, the question will shift from ‘do we shut this identity down?’ to ‘should this next action be allowed?' Containment at that level stops the damage without stopping the business, and it catches the problem that is hardest to see: authorized people and agents doing unauthorized things.
+
+Organizations that can only disable the whole identity, or cannot say who owns the agent, will find containment slower and more expensive
+
+More boards will stop asking, ‘how many attacks did you block?” and instead ask, “how far could an attacker get and how fast can you contain it?”
+
+Why you may want to prepare
+
+All these shifts point to a common challenge with a twist: access. Identity debt determines what access an attacker or an agent inherits, so organizations will need to focus on paying it down. Childproofing determines what it can reach, so organizations will need to shift the focus to the house, not the attacker. The speed of containment determines how long it keeps that reach, so leaders will need to be ready to measure success differently.
+
+Not everyone on our team agrees on how fast this happens or how autonomous we should allow agents to be, but one thing is clear, organizations that cannot see, manage, measure and control AI agent, human and machine access across their environments will have a much harder time in 2027.
+
+Access is oxygen for AI; control the oxygen, and you control what the agent can doArt Gilliland, Delinea CEO
+
+If you want a place to start, pick one agent running in your environment this week and answer these questions:
+
+Who owns it?
+
+What can it reach?
+
+How fast can you take that access back?
+
+We are interested in how that goes for you, so let us know.
+
+WHITEPAPER The AI Enforcement Gap
+
+See where the gaps are and how to extend control from the point of access to the moment of action."
 7c86f782f4d0,7c86f782f4d0,2026-12-08 12:59 UTC,General Security News,Delinea,Delinea Blog,AI Security; Identity Security Posture Management,Article,Runtime Authorization: Where the Seven Laws of Privilege Meet,https://delinea.com/blog/runtime-authorization-where-the-seven-laws-of-privilege-meet,"Three levels follow the Foundational, Enhanced and Adaptive phases of the Delinea Identity Security Maturity Model, applied to the moment of action, and a team can reach the...","What you will learn
 
 How runtime authorization enforces five of the seven privilege laws in one decision, why AI agents need it at the moment of action, and three levels to start brokering and bounding access.
@@ -598,171 +710,3 @@ Start with the first four tenets. Govern credentials, including those your users
 The remaining three tenets are just as important. Authorize privileged access just-in-time, grant only the privileges needed for a specific task and continuously monitor activity at runtime. For AI agents, that means limiting access to the task at hand, automatically revoking it when the task is complete and detecting actions that exceed the intended scope. These controls build on the first four tenets, providing the continuous enforcement needed when AI agents operate autonomously and at machine speed.
 
 The failure mode I see most often is an organization pursuing just-in-time elevation while local administrator credentials remain shared and unrotated across the estate. Meanwhile, hundreds, or even thousands, of unreviewed OAuth grants quietly retain the standing privileges of their creators. Ephemeral access on top of a permanent key isn't zero standing privilege."
-296ca2d24dd8,296ca2d24dd8,2026-11-20 13:00 UTC,"Attacks, Breaches & Threat Intel",Delinea,Delinea Blog,Vulnerability Management,Article,Node2Shell and eMudhra: One Attack Chain?,https://delinea.com/blog/node2shell-and-emudhra-one-attack-chain,"The malicious input would arrive through an outbound connection the application already makes, without the attacker needing to exploit its authentication mechanism","What you will learn
-
-How a forged eMudhra certificate could deliver a malicious Brotli response, which conditions must hold, why simpler paths to the decoder exist and how code execution would put application credentials at risk.
-
-Part 2: Following the attack path
-
-In the first part of this series, we looked at two unrelated security incidents: Node2Shell, a memory corruption vulnerability in Google's Brotli decoder, and the eMudhra certificate authority compromise, which exposed private keys that should never have been recoverable.
-
-The question is what happens when we put them together.
-
-Node2Shell allows specially crafted compressed data to corrupt memory when an affected application decompresses it. The eMudhra compromise could allow an attacker to impersonate a trusted HTTPS service if the client still accepts certificates issued through the compromised keys.
-
-One vulnerability affects how an application processes data. The other effects how it decides who to trust. Could the second provide a way to deliver the first?
-
-It's technically plausible under specific conditions, but there's no public demonstration of the combined attack and the forged certificate may not even be necessary.
-
-From a trusted connection to a vulnerable decoder
-
-Consider a Node.js application that connects to an external API using the built-in fetch() function. The application establishes an HTTPS connection, validates the server certificate and automatically decompresses Brotli-compressed responses.
-
-Now consider an attacker who can redirect that connection and recover one of the compromised eMudhra intermediate CA keys. If the client still accepts a certificate chain involving that key, the attacker could impersonate the external service.
-
-The application might complete the TLS handshake without detecting the substitution. But the response would now be controlled by the attacker.
-
-Instead of ordinary API data, the impersonated server could return a malicious Brotli-compressed response. When fetch() decompresses it, the vulnerable decoder could encounter the same memory corruption issue demonstrated by Imperva.
-
-The malicious input would arrive through an outbound connection the application already makes, without the attacker needing to exploit its authentication mechanism.
-
-Hypothetical attack chain combining eMudhra certificate impersonation with Node2Shell. Each stage requires specific conditions, and no combined attack has been publicly demonstrated.
-
-Would the attack actually work?
-
-Several conditions would need to be met.
-
-The attacker needs control over the connection path or another way to redirect the request. Recovering a CA private key alone doesn't provide that control.
-
-The client must still trust the forged certificate. Browser protections don't necessarily apply to server-side applications, but Node.js and other runtimes have already introduced changes to certificate validation.
-
-The application must process the response using an affected Brotli decoder. Node.js fetch() provides one entry point, but not every HTTP client handles compressed responses the same way.
-
-The second and third conditions can overlap. The October 21 Node.js release addressed both the decoder and certificate trust issues, so older runtimes may still have both problems, depending on their certificate configuration.
-
-Reaching the decoder also doesn’t guarantee remote code execution. Imperva demonstrated RCE on Node.js 24.22.0 running on Linux arm64, but it required multiple attempts. Public exploit code now exists and CISA lists the flaw as exploited, but whether the result is a crash or successful code execution still depends on the build, architecture, runtime protections, and application behavior.
-
-The individual mechanisms are documented, but we haven't tested the combined chain, and there's no public evidence that the compromised eMudhra keys have been used to deliver Node2Shell.
-
-Does the attack even need the certificate?
-
-Often, no. Node2Shell doesn't depend on the eMudhra keys. Applications accepting Brotli-compressed request bodies may expose the decoder directly to external clients. Applications fetching data from attacker-controlled servers or compromised upstream APIs could also receive malicious responses without a forged certificate.
-
-PowerShell 7 provides another example. Microsoft's guidance confirms that Invoke-WebRequest and Invoke-RestMethod automatically decompress HTTP responses by default. This creates a potential entry point when the commands process Brotli-compressed responses from an attacker-controlled or compromised server.
-
-The forged certificate adds value in a more specific situation.When the attacker needs to impersonate a trusted HTTPS service, can redirect the connection and the client still accepts a certificate issued through the compromised keys.
-
-It's a possible delivery path, but not the only one, and not necessarily the simplest.
-
-The problem is bigger than Node.js
-
-CVE-2026-111497 affects Google's Brotli decoder, which is used across multiple runtimes, libraries and applications. Microsoft released fixes for .NET, PowerShell 7 and Visual Studio in late October. Python's brotli and brotlicffi packages also required updates, while Java applications using brotli4j and products built on Envoy and Istio have been identified as affected.
-
-The exposure differs between products. In .NET, for example, automatic Brotli decompression isn't enabled by default for ASP.NET Core requests or HttpClient responses. An application must enable those paths or explicitly use the Brotli APIs.
-
-An application accepting compressed requests may expose the decoder to unauthenticated clients. An HTTP client that decompresses responses requires the attacker to control the server or the response. The important question isn't just whether a vulnerable library is present, but where it's called and who controls the input.
-
-Patching also depends on how the library is packaged. Some applications use the operating system's Brotli library, while others bundle or compile their own copy. Java's brotli4j includes native Brotli code, and self-contained .NET applications or containers may need to be rebuilt.
-
-Updating the system library won't necessarily fix every application using it.
-
-What does this mean for identity security?
-
-If the combined attack worked, the result wouldn't stop at impersonating a trusted service. It could also lead to code execution inside the application.
-
-A forged certificate doesn't automatically expose application credentials. It may allow service impersonation or interception of information sent over the connection. But if malicious content delivered through that connection leads to code execution, the attacker could potentially access API tokens, service-account credentials and other secrets available inside the process.
-
-Whether the malicious data arrives through a forged certificate, an HTTP request or a compromised upstream server, successful code execution puts the identities available to that application at risk.
-
-The next target could be the access the application already has. There's still no demonstrated attack combining the eMudhra keys with Node2Shell. But the analysis shows that an attacker may have simpler ways to reach the vulnerable decoder without relying on certificate impersonation.
-
-FREE EBOOK Move from identity blind spots to total visibility
-
-Discovery is key to reducing risk. The CISOs guide to identity risk explains why and how."
-e9e1ed4c4253,e9e1ed4c4253,2026-11-17 20:38 UTC,"Attacks, Breaches & Threat Intel",Delinea,Delinea Blog,Code Security; Identity Security Posture Management; Server & Workload Protection; Vulnerability Management,Article,Railway Security Incident: Where Trust Between Services Broke,https://delinea.com/blog/the-railway-security-incident,The attack began with a vulnerability in Railway's build infrastructure and moved through several internal systems before reaching encrypted customer environment variables,"What you will learn
-
-Railway’s incident shows how a limited-purpose build credential, excess trust between services and a misconfigured OIDC binding led to decrypted secrets, and how to limit decryption access and credential lifetimes.
-
-On November 10, Railway published a detailed report on its October security incident, which exposed customer secrets and led to an estimated $740,000 in unauthorized AI API usage.
-
-The attack began with a vulnerability in Railway's build infrastructure and moved through several internal systems before reaching encrypted customer environment variables.
-
-The attacker obtained a credential intended for a limited purpose and exploited weaknesses in trust between services
-
-Railway estimates that environment variables in up to 1.85% of its workspaces, approximately 100,000, could have been decrypted. This represents the maximum potential exposure, not the confirmed number of compromised workspaces. The attacker also obtained linked-account tokens, including GitHub OAuth tokens and AI agent keys, belonging to 1,852 users. Railway has reset those tokens.
-
-The attacker didn't start with a compromised administrator account. Instead, it obtained a credential intended for a limited purpose and exploited weaknesses in trust between services to gain access to increasingly sensitive systems.
-
-From build isolation to internal access
-
-The attacker began creating dummy accounts on October 18. On October 20, it exploited a previously unknown vulnerability in Railway's multi-tenant build infrastructure, partially escaping filesystem isolation and reading files from the underlying host.
-
-One of those files contained a credential used by build servers to authenticate to internal systems, including the container registry. The credential was supposed to authorize only operations needed to complete builds.
-
-However, Railway's internal Temporal instance also accepted it as a trusted client. Temporal was used to schedule and run asynchronous tasks, including parts of the build process. Through its APIs, the attacker retrieved stored build histories containing build variables and other information.
-
-The same credential also allowed access to cached repository snapshots. One of the retrieved builds belonged to an internal Railway service, granting the attacker access to a copy of the company's internal monorepo.
-
-The build credential was accepted by a service it wasn't intended to access. The source code then gave the attacker visibility into Railway's internal architecture and additional opportunities to escalate.
-
-The second trust boundary
-
-Railway detected suspicious activity within hours and revoked the compromised build credential that evening. The attacker already had the source code.
-
-Using information found in the codebase, the attacker identified a misconfigured OpenID Connect (OIDC) trust binding in Railway's cloud environment. On October 21, this allowed it to obtain a short-lived cloud credential intended for the company's CI/CD infrastructure.
-
-That credential provided access to additional internal secrets, including an SSH private key and a longer-lived credential that, when combined with internal network access, could be used to read encrypted environment variables from the production database.
-
-The attacker used the SSH key to connect to a machine responsible for orchestration tasks. That machine had access to the production database network and stored another long-lived credential used to decrypt customer environment variables.
-
-The attacker now had the credentials needed to access the production database and decrypt customer secrets. Revoking the build credential stopped that access, but the attacker had already obtained the source code, exposing the next path into Railway's environment.
-
-Encrypted secrets were not enough
-
-Railway protects customer environment variables using envelope encryption. Each environment has its own data encryption key, which is protected by a root key held in an upstream cloud provider's key management service.
-
-The attacker didn't need to break this encryption. It had obtained credentials that allowed it to retrieve encrypted variables from the database and request their decryption through the legitimate key management service.
-
-On October 21, the attacker retrieved encrypted environment variables and decrypted a subset of them. Database logs show that it prioritized AI provider API keys, searching for variable names that matched specific patterns. Another query also matched cloud, database, and payment service credentials.
-
-Railway believes the primary objective was to steal AI provider keys for resale and use in model distillation. The company estimates that unauthorized use of the stolen credentials resulted in approximately $740,000 in losses.
-
-Railway also points to similar thefts disclosed by OpenCode, Warp, Fireworks AI and other platforms between October 6 and 23. It assesses the incident as part of a broader series of attacks targeting platforms that hold AI keys.
-
-Railway reported no evidence of customer repository downloads, customer database access or logins to Railway accounts using credentials stolen during the incident.
-
-Encryption was not defeated, and Railway's per-environment design helped limit potential exposure. But the attacker had obtained credentials authorized to request decryption. The key management service was performing legitimate operations on behalf of a compromised identity.
-
-Did AI change the attack?
-
-Railway describes the incident as a contest of agent speed. According to its report, the attacker used AI models with safety restrictions removed and, based on Wiz's assessment, an orchestration framework similar to ARTEX. The attacker explored multiple paths in parallel, and access to Railway's source code made that process more effective.
-
-The report doesn't establish exactly which actions were autonomous or how much human direction was involved. What it does show is an attack that was dependent on familiar weaknesses: excessive trust between services, a misconfigured identity binding and privileged credentials accessible from compromised infrastructure. AI may have accelerated the attack, but the permissions and trust relationships were already there.
-
-What this means for identity security
-
-The initial build credential was intended for a limited function, but another internal service trusted it more broadly. This is why service identities need the same scrutiny as privileged human accounts. It's not enough to review what a credential was issued for; organizations also need to understand where it is accepted and what those systems allow it to do.
-
-The OIDC misconfiguration is another example of why short-lived credentials aren't enough on their own. The attacker used a temporary cloud credential to retrieve longer-lived credentials and an SSH key. Its expiration time didn't matter much once those credentials were obtained.
-
-The decryption stage also shows the limits of protecting secrets only at rest. Railway's encryption was working as designed, but the attacker had reached a workload with credentials authorized to decrypt customer variables. The most important parts of secrets management are:
-
-limiting which identities can request decryption.
-
-restricting access to specific secrets.
-
-reducing the lifetime of privileged credentials.
-
-Build systems, CI/CD pipelines, deployment tools and orchestration machines also need to be treated as part of the privileged access environment. They may not look like traditional administrative systems, but they often hold credentials that can be used in production.
-
-Railway says it has closed the exploited weaknesses, rotated affected credentials and moved builds to dedicated ephemeral virtual machines. It has also introduced more narrowly scoped credentials, stronger separation between internal services and additional controls around secret decryption.
-
-Why individually protecting credentials isn’t enough
-
-Railway's incident wasn't caused by a single overly privileged account. It was a chain of credentials, each giving the attacker access to another system or another identity.
-
-The initial vulnerability gave the attacker a foothold, but the trust between services determined how far it could go. Even encrypted customer secrets became accessible once the attacker obtained credentials with the authority to decrypt them.
-
-Railway has addressed the specific weaknesses involved. The broader problem is familiar: credentials are often protected individually, while the access they provide across connected systems receives less attention.
-
-Thanks to Railway’s very detailed analysis, every defender has a real attack chain to test their own environment against. That's the kind of openness our industry should reward. If you ever end up in Railway's shoes, publish as they did. The rest of us will be better for it."

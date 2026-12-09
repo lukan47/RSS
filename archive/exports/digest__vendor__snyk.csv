@@ -1,4 +1,109 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+65a7ed232382,65a7ed232382,2026-12-09 04:00 UTC,General Security News,Snyk,Snyk Blog,Vulnerability Management; AI Security,Article,Snyk builds a 180-run security benchmark with Cursor,https://snyk.io/blog/180-run-security-benchmark-cursor/,"0, a public benchmark of 108 attacker-reachable vulnerabilities across 20 applications","Snyk used Cursor to build and run VulnBench 2.0, a public benchmark of 108 attacker-reachable vulnerabilities across 20 applications. One researcher led most of the build, moving between six models in a single workspace while agents handled the repetitive work and people made the calls.
+
+VulnBench 2.0 at a glance
+
+108: Attacker-reachable vulnerabilities in 20 applications, each with an annotated source-to-sink flow
+
+180: Benchmark runs completed across 9 configurations
+
+6: Models from four families used in one workspace, from GPT-5.6 and Composer 2.5 to Opus 5.5 and Grok 4.7
+
+1: Lead researcher drove most of the benchmark build with Cursor Agents.
+
+Snyk VulnBench 2.0 measures how well security tools and AI coding agents find vulnerabilities that an outside attacker can reach, across Go, JavaScript and TypeScript, Python and Java. The reference set, the scorer and every run are public, so anyone can re-score the results. It was built and run in Cursor by Liran Tal, who leads Developer Relations & Community at Snyk, with four co-authors contributing applications, exploit write-ups and review.
+
+""A benchmark like this needs a lot of unglamorous work before you get a single result: pick the apps, annotate every vulnerability, build the harness, run it, check it. Cursor let me do that work in one place and keep my attention on the research questions.""
+
+A benchmark has to be built before it can be run
+
+A security benchmark is only as good as its ground truth, and building that ground truth is most of the work. Every one of VulnBench 2.0's 108 reference vulnerabilities is reachable by an outside attacker and comes with an annotated source-to-sink flow, for 447 flow locations in total. The corpus combines intentionally vulnerable demo applications with applications the authors seeded with vulnerabilities, using Cursor with a mix of OpenAI and Anthropic models.
+
+Each seeded application needed the same careful sequence:
+
+Choose the application.
+
+Seed vulnerabilities that match the benchmark's vulnerability classes.
+
+Write the exploit notes.
+
+Annotate the source-to-sink flows.
+
+Validate the result against the scorer.
+
+Snyk estimates that doing this by hand across 20 applications would take a small research group several months. The work came down to making one careful sequence cheap enough to repeat 20 times.
+
+Skills turn a repeatable process into a command
+
+The first step was to treat the process itself as reusable. Liran encoded the fixture workflow as three Cursor skills, run as slash commands:
+
+Add a new fixture.
+
+Seed it with vulnerabilities.
+
+Compute fixture statistics.
+
+According to Cursor usage data, the three commands ran 16 times across 13 chats, and agents read the skill files about 100 times during the build. Each new application therefore followed the same steps as the one before it.
+
+Before any code changed, Liran used Plan Mode to agree on an approach with the agent. Subagents then explored codebases in parallel: over the project, agents launched 51 subagents, 33 of them in the background, so one agent could survey an unfamiliar application while another kept working on the harness.
+
+The right model for each phase
+
+With the process repeatable, the next decision was which model should do each part of it. Cursor lets you switch models without leaving the workspace, and the project chose a model to suit each phase. Cursor usage data matched to chat sessions shows the pattern:
+
+Exploit write-ups: Sessions that wrote the exploit documents ran GPT-5.6 Luna and Terra, with some GPT-5.6 Sol and Composer 2.5 Fast.
+
+Running the benchmark: The two sessions that drove the canonical run used GPT-5.6 Sol, with Composer 2.5 Fast for quick edits.
+
+Adjudication: When the team examined findings outside the reference set, Grok 4.7 handled most of the investigation and the live reproducers for those findings, alongside some Claude Opus 5.5 and GPT-5.6 Sol turns.
+
+""I didn't pick one model and stay with it. Different phases wanted different tools, and staying in the same workspace made switching painless.”
+
+Model attribution is at the level of chat turns, not individual edits, and it reflects the models Cursor billed around each prompt.
+
+Running 180 benchmark runs, and the mistakes people caught
+
+Once the corpus was in place, the challenge shifted to execution. The benchmark ran four tools across 20 applications and 9 configurations, with retries, a frozen configuration, and a deterministic scorer. Agents handled the orchestration and the diagnosis, and people decided what happened next. Two incidents show how that division of work played out:
+
+A mislabelled halt. A benchmark execution stopped twice. The agent traced it to an external termination signal that the harness had labelled a timeout, and recommended resuming without losing data.
+
+A frozen configuration that refused to change. When one tool hit its turn limit, the harness refused to resume with an edited limit, because the benchmark's configuration is captured in an immutable manifest. The agent explained why the refusal was correct and proposed a forked execution with a higher limit. That fork completed all 180 runs.
+
+In both cases, the agent proposed, executed, and explained what it found, while Liran made the judgment calls. He approved the fork, and he owns the result.
+
+Checking what the agents produced
+
+A benchmark is useful only if people can trust it, so the build followed one rule: nothing an agent wrote counted until it could be checked. Three properties make every result checkable:
+
+A deterministic scorer: the same run always produces the same score.
+
+Public artifacts: the reference set, the harness, and the run archive are all published.
+
+Traceable figures: every number in the paper traces back to a recorded result.
+
+Findings that tools reported outside the reference set were adjudicated, with live reproducers built to test each one [add the outcome: how many were investigated and how many were confirmed].
+
+Why Cursor
+
+Cursor made it possible for one lead researcher to drive most of a build that Snyk estimates would take a small group several months by hand. Three things made the difference:
+
+One workspace for the whole project. The fixtures, the harness, the devcontainer used to run it, and the analysis lived in one repository, and agents worked across all of them.
+
+Model choice. The team used GPT-5.6, Composer 2.5, Opus 5.5 and Grok 4.7 where each fit, without rebuilding its setup.
+
+Reusable process. Skills, Plan Mode and subagents turned a repeatable, error-prone process into something an agent could carry out and a person could review.
+
+Read the benchmark
+
+Want to see how security tools and AI coding agents score on attacker-reachable vulnerabilities? Read the paper on arXiv, explore the results at vulnbench.com, or re-score the runs yourself from the public repository, which holds the harness, the reference set, and the run data.
+
+Snyk employees authored Snyk VulnBench 2.0. Snyk develops Snyk Code, one of the evaluated configurations. Cursor was used to build and run the benchmark.
+
+SEE EVO IN ACTION
+
+Secure AI adoption at scale with Evo
+
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
 19ded8b07c35,19ded8b07c35,2026-12-07 04:00 UTC,"Attacks, Breaches & Threat Intel",Snyk,Snyk Blog,Endpoint Security; Identity Security Posture Management,Article,Secret Validation Can Leak the Secret It's Checking,https://snyk.io/blog/secret-validation-credential-leak/,"A first scan across a few hundred repositories usually returns more findings than a team can triage in a week, and knowing which keys still work is the fastest way to sort them","During our research, we committed a working API key from a third-party email provider to a private repository monitored by a widely used commercial secret scanner. The scanner identified the key as a Snyk credential and sent it to Snyk's API to check whether it was live. Because that endpoint is ours, we saw the request arrive. That test sits at the center of the question we hear most in Snyk Secrets evaluations: does Snyk validate the secrets it detects?
 
 It's a reasonable thing to want. A first scan across a few hundred repositories usually returns more findings than a team can triage in a week, and knowing which keys still work is the fastest way to sort them. Snyk Secrets doesn't validate detected secrets today, and that's a deliberate decision. We’ll explain how active validation works, what we found when we tested it, and how Snyk is approaching the live-key signal without sending your credentials outside your environment.

@@ -1,4 +1,824 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+2db31963cd8b,2db31963cd8b,2026-12-09 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Server & Workload Protection; Vulnerability Management,Article,November 2026 CVE Landscape,https://www.recordedfuture.com/blog/november-2026-cve-landscape,"November reporting also documented Cairn agents discovering and exploiting a zero-day, CVE-2026-133968 (MONAI Label), on a university server","In November 2026, Insikt Group® identified 85 high-impact vulnerabilities to prioritize for remediation, 62 of which had a Very Critical Recorded Future Risk Score. This represents a 4% increase from the 82 vulnerabilities reported in October.
+
+The 85 vulnerabilities identified this month affected products from 54 vendors and projects, with Apple, Microsoft, and Mitel together accounting for approximately 19% of the vulnerabilities. Security, network, and virtualization platforms accounted for 24 vulnerabilities, followed by web applications and servers with nineteen.
+
+November reporting highlighted CVE-2026-114938 (OpenJDK / Oracle Java SE), known as Java4Shell. Researchers demonstrated application-specific remote code execution (RCE), while GreyNoise observed exploitation attempts from seven distinct IP addresses. Researchers used AI to help discover Java4Shell and accelerate exploit development, as with PHP2Shell in October. November reporting also documented Cairn agents discovering and exploiting a zero-day, CVE-2026-133968 (MONAI Label), on a university server. The KeyHunter operation used AI agents to harvest exposed credentials and separately attempted to exploit CVE-2026-41940 (cPanel).
+
+Insikt Group created Nuclei templates to detect CVE-2026-48842 (Roundcube Webmail), CVE-2026-49869 (Kestra), CVE-2026-5430 (WSO2 API Manager), and CVE-2026-82329 (JFrog Artifactory), all featured in September, and CVE-2026-102489 (Zammad), featured in October.
+
+These templates and additional recommendations for reducing external exposure, applying temporary controls, protecting credentials, and investigating suspicious activity are available to customers in the Recorded Future Intelligence Operations Platform.
+
+Quick reference: November 2026 vulnerability table
+
+Recorded Future Risk Scores range from ""None"" (0) to ""Very Critical"" (90-99) and can change with new analytics and sources. The table below lists the 75 actively exploited or operationally weaponized vulnerabilities that were observed or first reported in November, based on Recorded Future Intelligence Operations Platform data. This table does not include the 10 CVEs that were exclusively surfaced through honeypot data, which are available to Recorded Future customers via the CVE Monthly report.
+
+The table below also provides examples of public PoCs identified by Insikt Group. These PoCs were not tested for accuracy or efficacy. Vulnerability management teams should exercise caution and verify the validity of PoCs before testing.
+
+#
+
+Vulnerability
+
+RiskScore
+
+Vendor/Product
+
+KEV
+
+RCE
+
+PoC
+
+1
+
+CVE-2020-1472
+
+99
+
+Microsoft Windows Server
+
+✓
+
+2
+
+CVE-2021-26855
+
+99
+
+Microsoft Exchange Server
+
+✓
+
+3
+
+CVE-2023-25914
+
+99
+
+Danfoss AK-SM 800A
+
+✓
+
+4
+
+CVE-2023-25915
+
+99
+
+Danfoss AK-SM 800A
+
+✓
+
+5
+
+CVE-2024-10441
+
+99
+
+Synology DiskStation Manager
+
+✓
+
+6
+
+CVE-2024-27834
+
+99
+
+Apple WebKit
+
+✓
+
+7
+
+CVE-2025-41450
+
+99
+
+Danfoss AK-SM 800A
+
+✓
+
+8
+
+CVE-2025-42884
+
+99
+
+SAP NetWeaver Enterprise Portal
+
+✓
+
+9
+
+CVE-2026-102895
+
+99
+
+GPUStack
+
+✓
+
+10
+
+CVE-2026-103406
+
+99
+
+Juniper Session Smart Conductor
+
+✓
+
+11
+
+CVE-2026-109618
+
+99
+
+PHP
+
+✓
+
+12
+
+CVE-2026-109619
+
+99
+
+PHP
+
+✓
+
+13
+
+CVE-2026-111560
+
+99
+
+Barracuda appliances
+
+✓
+
+14
+
+CVE-2026-111793
+
+99
+
+Openwave Webtop Media Transcoder
+
+✓
+
+15
+
+CVE-2026-114713
+
+99
+
+UnrealIRCd
+
+✓
+
+16
+
+CVE-2026-114938
+
+99
+
+OpenJDK / Oracle Java SE
+
+✓
+
+17
+
+CVE-2026-115731
+
+99
+
+Perforce Puppet Enterprise
+
+✓
+
+18
+
+CVE-2026-116606
+
+99
+
+Barracuda Email Security Gateway
+
+✓
+
+19
+
+CVE-2026-116779
+
+99
+
+SignalWire FreeSWITCH
+
+✓
+
+20
+
+CVE-2026-119977
+
+99
+
+WordPress
+
+✓
+
+21
+
+CVE-2026-120705
+
+99
+
+GeoServer
+
+✓
+
+22
+
+CVE-2026-123039
+
+99
+
+Check Point Gaia OS
+
+✓
+
+23
+
+CVE-2026-123158
+
+99
+
+OpenSSH
+
+✓
+
+24
+
+CVE-2026-123218
+
+99
+
+IBM Aspera Faspex
+
+✓
+
+25
+
+CVE-2026-123890
+
+99
+
+VMware vCenter Server
+
+✓
+
+26
+
+CVE-2026-124194
+
+99
+
+Microsoft Outlook
+
+✓
+
+27
+
+CVE-2026-125160
+
+99
+
+TYPO3 CMS
+
+✓
+
+28
+
+CVE-2026-125350
+
+99
+
+Google Chrome
+
+✓
+
+29
+
+CVE-2026-129243
+
+99
+
+GeoServer
+
+✓
+
+30
+
+CVE-2026-129448
+
+99
+
+Apache Roller
+
+✓
+
+31
+
+CVE-2026-131914
+
+99
+
+Idunno.AntiCsrf
+
+✓
+
+32
+
+CVE-2026-132165
+
+99
+
+Drupal
+
+✓
+
+33
+
+CVE-2026-132224
+
+99
+
+Optimizely Web Experimentation
+
+✓
+
+34
+
+CVE-2026-133275
+
+99
+
+Mitel MiCollab
+
+✓
+
+35
+
+CVE-2026-133303
+
+99
+
+Mitel MiCollab
+
+✓
+
+36
+
+CVE-2026-133311
+
+99
+
+Mitel MiCollab
+
+✓
+
+37
+
+CVE-2026-133323
+
+99
+
+Mitel MiCollab
+
+✓
+
+38
+
+CVE-2026-133324
+
+99
+
+Mitel MiCollab
+
+✓
+
+39
+
+CVE-2026-133469
+
+99
+
+Xen Orchestra
+
+✓
+
+40
+
+CVE-2026-133968
+
+99
+
+MONAI Label
+
+✓
+
+41
+
+CVE-2026-134624
+
+99
+
+N-able Mail Assure
+
+✓
+
+42
+
+CVE-2026-136716
+
+99
+
+Drupal
+
+✓
+
+43
+
+CVE-2026-19868
+
+99
+
+SonicWall SonicOS SSL-VPN
+
+✓
+
+44
+
+CVE-2026-20320
+
+99
+
+Cisco BroadWorks
+
+✓
+
+45
+
+CVE-2026-40217
+
+99
+
+LiteLLM
+
+✓
+
+46
+
+CVE-2026-41089
+
+99
+
+Microsoft Windows Server
+
+✓
+
+47
+
+CVE-2026-41940
+
+99
+
+cPanel
+
+✓
+
+48
+
+CVE-2026-61500
+
+99
+
+Rejetto HFS
+
+✓
+
+49
+
+CVE-2026-76466
+
+99
+
+Cisco Expressway
+
+✓
+
+50
+
+CVE-2026-81648
+
+99
+
+CryptoPayment Gateway
+
+✓
+
+51
+
+CVE-2026-90436
+
+99
+
+Apache Axis
+
+✓
+
+52
+
+CVE-2026-90817
+
+99
+
+REDCap
+
+✓
+
+53
+
+CVE-2025-14174
+
+89
+
+Apple WebKit
+
+✓
+
+54
+
+CVE-2025-27038
+
+89
+
+Qualcomm Snapdragon (Adreno)
+
+55
+
+CVE-2025-43510
+
+89
+
+Apple iOS / iPadOS
+
+✓
+
+56
+
+CVE-2025-43520
+
+89
+
+Apple iOS / iPadOS
+
+✓
+
+57
+
+CVE-2025-43529
+
+89
+
+Apple WebKit
+
+✓
+
+58
+
+CVE-2025-5777
+
+89
+
+Citrix NetScaler
+
+✓
+
+59
+
+CVE-2026-129514
+
+89
+
+Hex package registry
+
+✓
+
+60
+
+CVE-2026-16232
+
+89
+
+Check Point SmartConsole
+
+✓
+
+61
+
+CVE-2026-20700
+
+89
+
+Apple iOS / iPadOS
+
+✓
+
+62
+
+CVE-2026-3910
+
+89
+
+Google Chrome
+
+✓
+
+63
+
+CVE-2026-72898
+
+89
+
+Metabase
+
+✓
+
+64
+
+CVE-2021-21972
+
+79
+
+VMware vCenter Server
+
+✓
+
+65
+
+CVE-2021-34473
+
+79
+
+Microsoft Exchange Server
+
+✓
+
+66
+
+CVE-2021-35394
+
+79
+
+Realtek Jungle SDK
+
+✓
+
+67
+
+CVE-2021-42235
+
+79
+
+osTicket
+
+68
+
+CVE-2023-34048
+
+79
+
+VMware vCenter Server
+
+✓
+
+69
+
+CVE-2023-4966
+
+79
+
+Citrix NetScaler
+
+✓
+
+70
+
+CVE-2024-21893
+
+79
+
+Ivanti Connect Secure
+
+✓
+
+71
+
+CVE-2024-36401
+
+79
+
+GeoServer
+
+✓
+
+72
+
+CVE-2026-107441
+
+79
+
+Zyxel GS1900
+
+✓
+
+73
+
+CVE-2026-120422
+
+79
+
+Sogou Input Method
+
+✓
+
+74
+
+CVE-2026-125812
+
+79
+
+WP Rocket
+
+✓
+
+75
+
+CVE-2026-133555
+
+77
+
+DBConnection
+
+✓
+
+Table 1: List of vulnerabilities that were actively exploited in November 2026 based on Recorded Future data (excluding honeypot-sourced CVEs).
+
+Key trends: November 2026
+
+Adversary and malware activity this month included GT13 and ARMORY CASTLE stealing management data, as well as WeaveLotus and APT29 conducting espionage.
+
+SlippyNunchucks delivered DarkVigil, while researchers reported other unattributed intrusions involving the TSGA backdoor and its embedded TSProxy component, as well as the destroy_v6 wiper.
+
+A Rhysida affiliate used OpenCode to support data theft and ransomware operations; C3RB3R encrypted network-attached storage devices; and a Cling botnet variant spread to Linux and connected devices.
+
+42 of the 85 vulnerabilities identified in November enabled RCE. Developer, AI, and automation tools were the most affected product type, with ten vulnerabilities. Microsoft had the largest vendor share of the RCE vulnerabilities, with three.
+
+Insikt Group identified public proof-of-concept (PoC) exploits or scanners for 51 of the 85 vulnerabilities identified in November.
+
+The most common weakness class was CWE-78 (OS Command Injection), with six vulnerabilities. CWE-119 (Improper Restriction of Operations within the Bounds of a Memory Buffer), CWE-94 (Code Injection), and CWE-416 (Use After Free) each affected five vulnerabilities.
+
+Five of the 85 vulnerabilities were at least five years old, and the oldest was approximately six years old.
+
+Trend analysis
+
+Java4Shell Prompts Exploitation Attempts Against Exposed Java Services
+
+Insikt Group reporting detailed CVE-2026-114938 (OpenJDK / Oracle Java SE), known as Java4Shell, a heap buffer overflow in Open JDK HotSpot’s optimized Base64 decoder. Exploitation depends on an affected runtime, x86-64 hardware supporting Advanced Vector Extensions 512 Vector Byte Manipulation Instructions (AVX-512 VBMI), and an application processing attacker-controlled Base64 input. Cybersecurity firm Calif demonstrated application-specific RCE, including in laboratory deployments of enterprise Java services. Pre-authentication RCE was demonstrated in laboratory deployments of Keycloak, Jira, Confluence, JFrog Artifactory, Jenkins, and PingFederate. Native ARM64 Java virtual machines are unaffected.
+
+GreyNoise observed 261 Java4Shell-shaped sessions from seven IP addresses (as of November 30). The requests were consistent with exploitation attempts; successful compromise was not confirmed.
+
+Figure 1: Vulnerability Intelligence Card® for CVE-2026-109618 (Java4Shell) in Recorded Future (Source: Recorded Future)"
+8b462c8d0ca5,8b462c8d0ca5,2026-12-09 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,AI Security; Threat Intelligence; Endpoint Security,Article,AI-Enabled Cybercrime: The Race to Autonomy,https://www.recordedfuture.com/blog/ai-enabled-cybercrime,"While using AI for deception predominates in 2023 and 2024, in mid-2025, a different band starts to fill: “AI doing the work,” where AI writes malware, steers it while it runs,...","While using AI for deception predominates in 2023 and 2024, in mid-2025, a different band starts to fill: “AI doing the work,” where AI writes malware, steers it while it runs, or carries out the attack itself. By the second half of 2026, agents run about a quarter of newly reported operations.
+
+These are counts of what was reported, not of everything that happened, and reporting on AI has grown sharply as analysts and vendors watch it more closely. A rising total, therefore, says little on its own. The change in proportions is harder to explain by attention alone. In 2023 and 2024, operations in which AI made the deception were 84% of those reported, and operations in which AI did the work were 6%. Among operations first reported since July 2026, AI doing the work accounts for 48% and deception for 28%.
+
+What It Looks Like When AI Runs the Attack
+
+Insikt Group determines the level of autonomy in an attack by using its five-scale AI malware maturity model (AIM3), which rates attack autonomy by who drives it. At Levels 1 and 2, a human drives and AI is a tool. At Level 3, AI acts inside the attack while it runs; at Level 4, agents do the work while a human steers; and at Level 5, agents run the campaign end to end. But what does an attack actually look like at each level? The three cases that follow demonstrate AI’s increasing agency in attack chains, with the human's role shrinking from directing the attack to, at most, setting its goal.
+
+An example of a Level 3 attack is LAMEHUG, which Ukraine's CERT-UA attributes to APT28 with moderate confidence. Malware delivered through phishing tactics to Ukraine's defense sector asked a public AI model which commands to run on each infected machine. Figure 2 follows the attack from left to right; the red lane represents AI’s contribution, a single role in the attack chain.
+
+Above, the human still wrote the malware and chose the target. The AI only chose the commands, but it did so during the attack. At Level 4, the AI takes over the attack itself. In the online retail campaign reported by Gambit Security, the operator gave short instructions, and the agents did the reconnaissance, the break-ins, and the skimmer installs. In Figure 2, compare the operator lane with the AI lane: the human sets the direction, the agents carry out the attack.
+
+When newer models refused some requests, the operator switched to others. The refusals changed the tool, not the outcome. The campaign came to light only because researchers recovered the operator's staging server and rebuilt the operation from it.
+
+In October 2026, TrendAI reported on an attack against organizations mostly located in Japan. An unattributed threat actor used a modified build of CyberStrikeAI, a free, open-source agent framework, that split the attack across 44 kinds of specialized agents (Figure 2). The framework drove every step, from reconnaissance to exfiltration, across at least nineteen organizations. Because AIM3 rates who drives an attack, not whether it succeeds, that makes this a Level 5 attack, showing that the machinery for autonomous attacks is already in circulation.
+
+Figure 2: How the human's role shrinks from Level 3 to Level 5, featuring LAMEHUG, a retail skimming campaign, and CyberStrikeAI (Source: Recorded Future)"
 edad8c7fe00c,edad8c7fe00c,2026-12-08 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,Threat Intelligence,Article,"Same Playbooks, Greater Scale: Introducing the Insikt Group Agent",https://www.recordedfuture.com/blog/insikt-group-agent,"Defenders need to understand what’s happening quickly enough to act on it, and a rapid summary of a threat can make a big difference","The moment we’re in
 
 Vulnerabilities are disclosed, adversaries shift techniques, and new sources and leads surface every day. Defenders need to understand what’s happening quickly enough to act on it, and a rapid summary of a threat can make a big difference. Given how fast things are moving, Recorded Future developed the Insikt Group Agent to better support defenders and help close that gap.

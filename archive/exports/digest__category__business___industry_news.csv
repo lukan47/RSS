@@ -1522,83 +1522,6 @@ RTU500 series CMU Firmware versions 13.5.1 – 13.5.4
 Product Status: known_affected, recommended
 
 Remedi [truncated for CSV - full text is in the JSON export]"
-cd032c619324,cd032c619324,2026-12-08 11:53 UTC,Business & Industry News,,SecurityWeek,AI Security; Vulnerability Management; Identity Security Posture Management; Compliance Management,Article,Cybersecurity M&A Roundup: 31 Deals Announced in November 2026,https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/,"IBM acquires AuthMind IBM has acquired AuthMind, an identity security company whose platform combines identity security posture management (ISPM) and identity threat detection...","SecurityWeek tracked 31 cybersecurity merger and acquisition (M&A) deals announced in November 2026.
-
-Balance Theory acquires VectorBlack
-
-Cybersecurity investment management company Balance Theory has acquired VectorBlack, a decision intelligence platform for CISOs that tracks emerging threats, industry developments and market trends. VectorBlack’s threat intelligence, market insights and technology performance analysis will be integrated into Balance Theory’s platform to help CISOs evaluate security investments and manage renewals.
-
-Cogent to acquire Specular
-
-Autonomous cyber defense firm Cogent has agreed to acquire Specular, a Google-backed AI security company whose agents test enterprise environments from the outside to find exposed assets and confirm how attackers could exploit them. The deal pairs that outside-in view with Cogent’s internal vulnerability analysis and remediation. Specular founder Peyton Smith, who previously led red teaming at CrowdStrike, will join Cogent as head of offensive security.
-
-Advertisement. Scroll to continue reading.
-
-Cohere acquires Cubic
-
-Canadian AI company Cohere has acquired Cubic, a London-based AI code review startup. Its platform helps engineering teams review code, identify bugs and vulnerabilities, understand complex codebases, and remediate issues. The Cubic team will establish a secure coding vertical at Cohere. Cohere also completed its previously announced acquisition of vulnerability discovery firm Aisle, which now operates as Cohere Cyber.
-
-CrowdStrike acquiring Dreadnode, Fiddler AI, and Zscaler
-
-CrowdStrike has acquired Dreadnode, which offers automated security testing for AI systems, reportedly for $95 million. CrowdStrike has also agreed to acquire Fiddler AI, whose technology provides observability and explainability for AI agents and will become Falcon Observe. CrowdStrike is paying roughly $400 million. CrowdStrike has agreed to buy Zscaler in an all-stock deal valued at approximately $43.9 billion (subject to regulatory and shareholder approval). The deal will bring Zscaler’s zero trust, SASE and data protection offerings to the Falcon platform.
-
-IBM acquires AuthMind
-
-IBM has acquired AuthMind, an identity security company whose platform combines identity security posture management (ISPM) and identity threat detection and response (ITDR). IBM plans to build AuthMind’s technology into HashiCorp Vault to show how human, machine and AI agent identities use credentials after they leave Vault. The two companies’ relationship goes back to 2023, when IBM Ventures invested in AuthMind’s seed round.
-
-Palo Alto Networks to acquire Applied Compute
-
-Palo Alto Networks has agreed to acquire San Francisco-based AI training lab Applied Compute in an all-stock deal worth $4.5 billion. The acquisition gives the security giant a platform for fine-tuning and running open-weight AI models in public and sovereign clouds. The deal is subject to regulatory clearance and is expected to close in Palo Alto’s fiscal third quarter of 2027.
-
-Vanta to acquire Pillar Security
-
-Compliance automation company Vanta has signed a definitive agreement to acquire Israeli AI security firm Pillar Security in a cash-and-stock deal reportedly worth around $150 million. Pillar’s technology helps organizations test AI agents, monitor their behavior and block unauthorized actions in real time. Pillar will become Vanta’s Israeli R&D center.
-
-Other cybersecurity M&A deals announced in November 2026:
-
-Accel Limited acquires majority stake in Secureinteli Technologies
-
-ASI Solutions acquires Insicon Cyber
-
-Boxphish acquires Hut Six
-
-Brite acquires Xobee Networks
-
-Cognition acquires Corridor
-
-Doppel acquires PropRise
-
-Droplets acquires Phalanx
-
-E-Guardian acquires Pentio
-
-Entech acquires BoomTech IT
-
-InfusionPoints to acquire Oculus Security
-
-Magna5 acquires Generic Network Systems’ US assets
-
-Megaport to acquire Aryaka Networks
-
-Novacoast acquires UpGuard’s Managed Vendor Assessments business
-
-Omega Systems acquires Framework IT
-
-Phenna Group acquires Legitec
-
-Redhorse acquires KDA Consulting
-
-Saepio acquires Remitech
-
-SEALSQ to acquire QuintessenceLabs
-
-Square8 acquires Korix
-
-TENICA acquires Trinity Enterprise Services
-
-UPSTACK acquires SecureX
-
-Your.Cloud acquires Iglu Tech Group"
 3293b7383f6d,3293b7383f6d,2026-12-08 00:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike Blog,AI Security,Article,CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense,https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/,"AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted","Attackers are not waiting for defenders to catch up. AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted. Closing the gap requires answering fundamental scientific questions about how autonomous defense systems should work. This requires academic and industry partners to build together.
 
 CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university security and privacy research institutes. By combining shared knowledge, research direction, and strategy, CMU and CrowdStrike aim to accelerate progress on problems neither could solve independently.
@@ -2219,27 +2142,6 @@ Download the Gartner Magic Quadrant and Critical Capabilities for Email Security
 Gartner, Magic Quadrant for Email Security Platforms, Max Taggett, Franz Hinner, Deepak Mishra, 23 November 2026.
 
 Gartner and Magic Quadrant are trademarks of Gartner, Inc. and/or its affiliates. Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose."
-a9c971ae902a,292764c48b45,2026-12-03 14:32 UTC,Business & Industry News,Check Point,Check Point Blog,Email and Collaboration Security; AI Security,Article,Check Point Named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security,https://blog.checkpoint.com/security/check-point-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/,"What we believe sets Check Point apart Powerful email threat protection: AI-powered security helps prevent phishing, ransomware, account takeover, BEC, and zero-day attacks","We are excited to share that Check Point has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security for the third consecutive year. Check back for a complimentary copy of the full report soon! We believe this recognition reflects our continued investment in prevention-first email security, protecting both employees and the AI assistants that now read and act on email.
-
-What we believe sets Check Point apart
-
-Powerful email threat protection: AI-powered security helps prevent phishing, ransomware, account takeover, BEC, and zero-day attacks.
-
-Platform consolidation and operational simplicity: A unified platform secures email, collaboration tools, endpoints, AI, and data.
-
-Continuous innovation against emerging threats: Ongoing investment in protections against AI-driven attacks, evolving impersonation techniques, and risks tied to AI assistants.
-
-Report citation
-
-Gartner, Magic Quadrant for Email Security, Max Taggett, Franz Hinner, Deepak Mishra, November 23, 2026.
-
-Disclaimer
-
-GARTNER is a trademark of Gartner, Inc. and/or its affiliates.
-
-Magic Quadrant is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved.
-
-Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner’s research organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this research, including any warranties of merchantability or fitness for a particular purpose. GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally. MAGIC QUADRANT is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved."
 3e7f391d0f26,b9cb1ce9f484,2026-12-03 12:17 UTC,Business & Industry News,Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Hamilton Holding (BAH) Q4 2026 Earnings Call Transcript,https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQnp1RE5GTWx2ZzhnSFRwaWpkTHd5OWZMLUI1UHBCSC00SW51QnFaX253eHBUcFRYeEY3ZmoxbExJR3lkbWMwenlkT3F6dXlyOXd3M0tyYk94WjMxalNoc3hnYUczMnFfcDZadlBFMkdrdG8?oc=5,,
 10a4a3a9e5ee,2da76c031fe3,2026-12-03 11:13 UTC,Business & Industry News,Proofpoint,Proofpoint Blog,Email and Collaboration Security; AI Security; Threat Intelligence,Article,Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security,https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security,"“As malicious actors increasingly leverage agentic AI, attacks are getting better at emulating normal behavior, making them harder for behavioral detection models to identify","Proofpoint recognized for its Ability to Execute and Completeness of Vision as email security evolves for the agentic AI era
 
@@ -2506,7 +2408,6 @@ AI-native security awareness training gives your organization an essential layer
 
 Google has the story:https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise"
 4f36d96d1839,13e183857a13,2026-12-01 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment,https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY09RLUFiZzFkNnZTRGp0X0Rmb1R3SThqQWRDUGozZG9ORlFZOXk1bTBGSldzZnp2dTJoYzRhZmViWER6OWVXc3V0bkZjcjBNY1kwYVpnekpnNUhrMEtMOFBKRWpScGcyNTFCbjY4MWNRTGdMWnZTQnhObGktcFJnTVc0MVB2QkV0emlXMVJfeFgxb3NaRTI4V1ZXSV92RkVUekE0RnR2b01MYXJUMlRNckI3YjV6V1l2dldfYll1eml6RHZiTFpDTlRvR0RYcTJ6dU9XWE9QUDVGTHdMUXVOMWZ3?oc=5,,
-1cba8ed3666c,1cba8ed3666c,2026-12-01 06:15 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,iC Consult Sets the Stage for Its Next Phase of Growth With New CEO and Board Appointments,https://news.google.com/rss/articles/CBMilAFBVV95cUxNaXk3aFBXdDluTkxMZkZGLVlRRnU1QTBCNFo0NWloNXlNUTE2UnhUb3VLbnBKMG9xWU5QT0xQZFk1ZTI3amJ0NXl1dmR6VWwwOVBtOVRKZlRjc29QbzZ5WjEyNGwwcGlEMGZpQkx3djJNbS1nRzhVdDNNaVYtR1p5akVWTDl3MnAzMl9mYWFRQ0JUSzgt?oc=5,,
 2da76c031fe3,2da76c031fe3,2026-12-01 04:00 UTC,Business & Industry News,Snyk,Snyk Blog,AI Security; Code Security; Vulnerability Management,Article,Snyk Named a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing (AST),https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/,"Continuously tests applications and AI agents, leveraging Agent Red Teaming, and returns validated proof of what an attacker could actually exploit, so no loop grades its own work","We are excited to share that Snyk has been recognized as a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing (AST).
 
 This recognition, we believe, reflects our focus on securing software at every stage of its development, from the code AI writes to the agents and applications it runs. Developers are building alongside AI coding assistants and agents, organizations are shipping AI-native applications, and the software supply chain now includes models, MCP servers, and agent skills alongside open source packages.
@@ -2666,6 +2567,7 @@ For example, the states say that Grok wasn’t subjected to enough third-party e
 
 In the complaints, the states say that Musk leaned into Grok’s “spicy mode” as a way to differentiate the model from its competitors and that this worked. They note, for example, that during the same time period that Grok’s ability to “undress” people was sparking international outrage, Musk posted about how Grok was “hitting #1 on the App Store in one country after another!” and discussing the chatbot’s “heavy usage growth.”"
 0fb924aa282e,0fb924aa282e,2026-11-23 08:00 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,"4 companies outside security bought cybersecurity firms in 2026, ranked by deal size",https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYldVWTdpWC1xWlc5MFJETUJpVFhtRnBKdHNOa1pnWF96aEw5d1VGUDBpLXNEUy1iN0hPczZhaU81YnVCUElfTDJyeUFQNFZWbXZkbS1DcmI5bko1SjNvYU5zb25fTGRYb2VabHhHTmx0bS10U0Y1N3ZjR1RYQWc?oc=5,,
+330e076ed675,330e076ed675,2026-11-23 08:00 UTC,Business & Industry News,CrowdStrike,Google News: Accenture,N/A,Article,CrowdStrike Buys Zscaler for US$43.9bn in Largest Cyber Deal,https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnE3RHJNOTRkbkFuWUJ1M3F2ME9jOEVYRnI1Rmk5cXBKRllqR2w0WnJnVVFmQ1hBVzZvOVN1aDNKcXduQ0lJRVFRcFF5QVZjMDk1cFI4MTZwWWh4VVlrMEpTYVBDaVVCbzRNdkhONmpNOXBhQmdkM0Rhbnc5cE9OaVdsa0ptdDQwMlZFNFMzQmFGUQ?oc=5,,
 1069b5979c74,1069b5979c74,2026-11-23 00:00 UTC,Business & Industry News,Bitdefender,Google Project Zero,Vulnerability Management; Endpoint Security,Article,VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?,https://projectzero.google/2026/11/virtualbox-process-hardening.html,"NET first, before moving on to exploitation in VirtualBox","Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post.
 
 Fast forward to 2026 and I decided to look at VirtualBox again to see if much had changed. This time I found 3 new bypasses for protected processes, with an additional bug which was a broken fix for the 2020 bypass breaking due to changes in Windows. In this blog post I want to focus on one specific issue CVE-2026-87268 which abused a feature of the .NET Framework which, when combined with the implementation of the DLL loader hooks implemented by VirtualBox, permitted a bypass of the checks and allowed me to load arbitrary code into the protected process. Let’s dig into the root cause of the issue in .NET first, before moving on to exploitation in VirtualBox.
@@ -3228,7 +3130,6 @@ SOURCE Trend Micro Incorporated"
 a5211b81c507,a5211b81c507,2026-11-12 12:00 UTC,Business & Industry News,,OpenAI Blog,N/A,Article,Gondola doubles revenue as its team builds more with Codex,https://openai.com/business/customer-stories/gondola,,
 243262593461,721a5c612be8,2026-11-12 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,Identity Security Posture Management,Article,Deloitte named a Leader in the inaugural IDC MarketScape: Worldwide Digital Identity Services 2026 Vendor Assessment,https://news.google.com/rss/articles/CBMi7wFBVV95cUxPalg3SW5SSTJua1RaZ2VqVHRJUVl6dWJjekxXYVBTZUs3N05VT2NMQkhfU0ZRNjI3Z1doSGNuVUM2dlg4QUFhVTZNaEFnZ1JPVTdPeXhzSEtqa20zd0tIYURQT1ptRndRby1QRnpULXdwWkFPMlRENTZxallNWmthWmc0WmJ0MVhNbVhOWnNzZU5fSThyZ05xS3NjNFBEbHRzSTczY2pvRDNydzdIZEVQWDl4MTBVclMyX2VDVW9wMVhwTkVYbkxqS3Z6V3lydW1JcHVWTkdnNEo1VC1tWTM3M2pPUmNSMlRNOWd5UjQ1SQ?oc=5,,
 979f94ac7fdc,979f94ac7fdc,2026-11-12 08:00 UTC,Business & Industry News,Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Space Force Picks Three Companies for SEWOL C2 Prototyping,https://news.google.com/rss/articles/CBMikAFBVV95cUxPVGxRaXpOVWdPMEFqdExudGNmTi1maGU4VXVMUVllNm5BcUU1MGh4ZmVNMklnQkVvWHhrd2VhVHBwRGZMUVpHeWpWQ2RPc3c0SWtLVXlva2FsMnZfeF80N0w0VXBfUHNUM1NGbklZczU1Yy1MVVBPUk1FdjZCX2xmeTRoaDBlaGljckljSUtSOGo?oc=5,,
-b160d8edc2d4,b160d8edc2d4,2026-11-12 08:00 UTC,Business & Industry News,Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,"Booz Allen Hamilton beats out three to win $23M DTRA Research, Development, Test and Evaluation of Test Articles task",https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXZWUEFyLUFUaGo4YV9wWU5vQmtrNmNPdGdycUJtNzlwenJTS1VHLTMtMFRkMzFOb0FRdEtjRlpleTNpN3N0TjZOTEZBVDRGcW1JMl9VNnVjTnRVbVZIUmRaTHgzWGtkanNLbzBOaExtbzBNaUJQclZHaXd3NGxlSk1BeldZSUNhZE9UMUxuLXczX2pJbWdZM0N6R2hoV1lXUjd6c0J5NWNnM1RaNUVWc0JwNmpObWo1MkRBbHNpcVQ4LVo0UXRwbml6ZnkySXJja0taYTlB?oc=5,,
 5b369b18b439,5b369b18b439,2026-11-11 15:00 UTC,Business & Industry News,LevelBlue,LevelBlue Blog,Threat Intelligence; Compliance Management; Threat and Exposure Management,Article,From Managed Security to Cyber Resilience: What We Believe the IDC MarketScape 2026 Asia/Pacific MSS Assessment Means for Security Leaders,https://www.levelblue.com/blogs/levelblue-blog/from-managed-security-to-cyber-resilience-what-we-believe-the-idc-marketscape-2026-asia/pacific-mss-assessment-means-for-security-leaders,The IDC MarketScape notes that “Threat intelligence and exploitability-based exposure prioritization are additional strengths,"Security leaders across Asia/Pacific are being asked to do more than watch alerts. Boards and regulators want proof that the organization can withstand an attack, contain it fast and recover with minimal disruption. That shift, from managed security to cyber resilience, is reshaping what organizations need from a security partner.
 
 It's also the backdrop for the newly published IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment, in which LevelBlue is named a Major Player. Here's what the research tells us about the market, and why we think it matters for your security strategy.
@@ -3308,4 +3209,3 @@ The initial public offering price is expected to be between $70.00 and $78.00 pe
 The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.
 
 A registration statement relating to these securities has been filed with the U.S. Securities and Exchange Commission but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
-e91991c04979,e91991c04979,2026-11-09 10:15 UTC,Business & Industry News,Optiv,Google News: Optiv,N/A,Article,Vinay Bhat Appointed Vice President Finance at Optiv Consulting,https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2VDU1JXcWpDdDZZYmRVTy0wWWRtX2I5MmljSEJhaDhwMkJLdGlzOGxaUzV5eXk0ZjJ4NGFLN3lPbi13OEJOdVZaY25zRHRpQWUxYXdwUkZUd2F3eXBsNExJWl9Ea0J3c0ROckJRZVVxNkJySXZnMHhGUHFjV3llZG1mMmI1SWI3VU9V?oc=5,,

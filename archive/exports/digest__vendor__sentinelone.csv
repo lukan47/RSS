@@ -1,4 +1,106 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+1bfc7bd36827,1bfc7bd36827,2026-12-09 17:35 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Sonatype Blog,Code Security,Article,PQC Readiness Starts With Software Supply Chain Visibility,https://www.sonatype.com/blog/pqc-readiness-starts-with-software-supply-chain-visibility,"Additionally, a joint statement from the Office of the National Cyber Director, NSA, and CISA said recent advances did not present an immediate and widespread threat, while...","Post-quantum cryptography (PQC) is often described as an algorithm change. For software organizations, the larger challenge is understanding where cryptography enters their software, which systems depend on it, and how teams can change those systems safely.
+
+That work is becoming more urgent. On December 2, 2026, the National Security Agency urged National Security Systems owners, operators, and vendors to accelerate their transition to PQC. The guidance calls for teams to inventory cryptographic dependencies, assess risk, and prioritize action.
+
+Additionally, a joint statement from the Office of the National Cyber Director, NSA, and CISA said recent advances did not present an immediate and widespread threat, while emphasizing the need to upgrade digital infrastructure.
+
+Recent headlines call for organizations to prepare and review the cryptography used in their applications, dependencies, runtimes, platforms, and devices.
+
+Our 2026 State of the Software Supply Chain report describes trust at scale as a central engineering and business challenge. PQC readiness brings that challenge into sharper focus: organizations need to know what their software depends on and be able to adapt as requirements change.
+
+PQC Migration Will Test How Well Software Can Change
+
+A cryptographic change can affect more than the application code. An application may rely on a library maintained by another organization, a runtime managed by a platform team, or a vendor service with its own cryptographic configuration. In some environments, firmware and hardware roots of trust can also affect whether or not a system can be updated.
+
+Responsibility for understanding and changing these systems is often spread across teams:
+
+Developers and application security teams can investigate how an application and its dependencies use cryptography.
+
+Platform and infrastructure teams can assess runtimes, configuration, and operational requirements.
+
+System owners and vendors can confirm how changes affect services and systems in production.
+
+Procurement and device teams can clarify constraints around vendor products, firmware, and hardware.
+
+A dependency may also be shared across many applications. A team that sees it in one scan may need to determine where else it appears and coordinate with the other owners involved. PQC planning therefore depends on connecting cryptographic findings to how software is built, where its components come from, and who can validate and test changes.
+
+Visibility Needs to Connect Evidence to Ownership
+
+Software supply chain visibility connects cryptographic findings to the system context and owners needed to act on them. Teams need enough context to understand a finding's potential impact and decide who should investigate it.
+
+For example, a team may need to know:
+
+What sensitive data does the application protect?
+
+Is the dependency used by other applications?
+
+Which team or vendor can validate how the system uses the component?
+
+How much control does the organization have over the affected software or system?
+
+This context helps teams distinguish findings that need prompt review from work that requires further validation or vendor coordination. Software supply chain management offers a familiar model: track components from their sources through development and delivery.
+
+Cryptographic visibility extends that model to the cryptographic assets such as algorithms, keys, certificates, and protocols associated with those components.
+
+A CBOM Provides One Part of the Evidence
+
+A cryptography bill of materials (CBOM) is a structured inventory of cryptographic assets and their relationships to software or system components. The CycloneDX specification provides a machine-readable format for representing those assets and dependencies.
+
+A CBOM can give teams a defined set of findings to investigate. It is not by itself a complete map of every system an organization operates, a risk assessment, or a migration plan. Its value depends on the scope of discovery and the evidence available for interpreting the results. The CycloneDX specification also does not verify that a BOM is complete or accurate.
+
+Teams can relate application-level findings to other records, such as dependency, build, artifact, and deployment information, to develop a broader view of where cryptography travels through their software supply chain. Building that view requires organizational context and validation beyond a single scan.
+
+Readiness Means Preparing to Adapt
+
+PQC readiness takes ongoing work. Standards, dependencies, vendor support, and system requirements evolve, so teams need processes to revisit findings and plan changes.
+
+Preparing to adapt means accounting for factors that can affect an update:
+
+Compatibility: Will updated cryptography work with connected software and systems?
+
+Performance: How will a change affect application performance?
+
+System capacity: Do devices have enough processing power and memory to support future algorithm updates?
+
+Vendor support: What update paths and timelines are available for software and systems the organization does not control?
+
+The NSA’s guidance calls for cryptographic agility and sufficient system capacity to support future updates. Teams can account for these needs in design, procurement, and migration planning.
+
+Cryptographic agility is the ability to update or replace cryptographic mechanisms as requirements change. Building that ability depends on visibility into dependencies, clear ownership, and a way to validate changes across the systems that rely on them.
+
+This extends a familiar software supply chain principle: trustworthy software depends on knowing what goes into it and being able to respond when conditions change. PQC readiness applies that principle to cryptography.
+
+Start With Scoped Evidence
+
+A scoped application scan gives teams concrete evidence to begin PQC review.
+
+The Sonatype Guide CBOM CLI is a preview capability that scans applications and generates a CBOM in CycloneDX format. Its output can include algorithms, certificates, and keystores, with evidence showing where assets were found including its file and line locations as well as reachability information.
+
+Teams can use a focused scan to begin building a broader view:
+
+Choose an application with a clear owner.
+
+Review the findings with the teams responsible for the application and its dependencies.
+
+Document the scan's scope and what remains unknown.
+
+Revisit the findings as the application and its dependencies change, and add evidence from other sources.
+
+The CBOM CLI is free to use and is available to anyone with a Sonatype Guide account. Simply sign up for a free account and access the CBOM CLI under Sonatype Guide Build Tools.
+
+PQC readiness depends on an organization’s ability to understand and adapt its software as cryptographic requirements evolve. A CBOM can contribute evidence to that effort. Connecting the evidence to supply chain records, system owners, and change processes is what makes that visibility useful.
+
+Written by Aaron Linskens
+
+Aaron is a technical writer at Sonatype. He works at a crossroads of technical writing, developer advocacy, and information design. He aims to get developers and non-technical collaborators to work better together in solving problems and building software.
+
+Explore All Posts by Aaron Linskens
+
+Tags
+
+secure software supply chain software bill of materials Software Supply Chain bill of materials CycloneDX Sonatype Guide quantum cryptography CBOM cryptography bill of materials"
+c486ded4bf5f,c486ded4bf5f,2026-12-09 16:21 UTC,General Security News,SentinelOne,Google News: KPMG,N/A,Article,Alex Zagnetko: Responsible AI practices start with general reasoning and common sense,https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0FNUjc3ekZlUkVXZlpxRWpfWjJOTy1Dc3RYaUZhUVBOZjZoWmN2UmFPX2VVTzBMc0tQMVdtb0RtZHJ4RE1RTVBUajZ2eV9ncnVLc2FLTnNlQkpMcmFJeW1FaVpCUGhaS3hzY3BNanZ4V1JhQXU3T2FrOXduM3I4eTNtWnpoUnkxelF0Q0dyLUU3MDBDVTR1dVh1OUllZzM2ZjIxcW9xWkp5Xzg?oc=5,,
 c566308bebb1,c566308bebb1,2026-12-08 17:14 UTC,Product & Roadmap,SentinelOne,AWS Security Blog,Cloud Risk Management; Compliance Management,Article,2026 ISO and CSA STAR certificates now available with two additional services,https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/,The objective of the audit was to enable AWS to expand their ISO and CSA STAR certifications to include two additional services,"Amazon Web Services (AWS) successfully completed an onboarding audit with no findings for ISO 9001:2015, 27001:2022, 27017:2015, 27018:2019, 27701:2019, 20000-1:2018, and 22301:2019, and Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0.
 
 EY Certify Point auditors conducted the audit and reissued the certificates on August 24, 2026. The objective of the audit was to enable AWS to expand their ISO and CSA STAR certifications to include two additional services. The ISO standards cover areas including quality management, information security, cloud security, privacy protection, service management, and business continuity. The certifications demonstrate AWS’s commitment to maintaining robust security controls and protecting customer data across our services.
@@ -22,9 +124,8 @@ Shalini is a Compliance Program Manager at AWS. She has over 8 years of experien
 Chinmaee Parulekar
 
 Chinmaee is a Compliance Program Manager at AWS. She has 6 years of experience in information security. Chinmaee holds a Master of Science degree in Management Information Systems and professional certifications such as CISA, HITRUST CCSF."
-ae6227c191c2,9eabc60c57b9,2026-12-08 12:34 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Databreaches.net,Other/General,Article,Battery giant LG Energy Solution restarts some factories after cyberattack halts production,https://databreaches.net/2026/12/08/battery-giant-lg-energy-solution-restarts-some-factories-after-cyberattack-halts-production/,Daryna Antoniiuk reports: South Korean battery giant LG Energy Solution said Monday it is gradually resuming production at its factories after a cyberattack forced the company...,"Daryna Antoniiuk reports: South Korean battery giant LG Energy Solution said Monday it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide. In a regulatory filing, the company said it had taken steps to secure its systems and would restart production in stages as individual factories..."
-ea2fcdf81683,804fc76485cf,2026-12-08 09:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Google News: BCG Platinion,AI Security,Article,"To Make AI Agents Work in Supply Chains, Start with Decisions",https://news.google.com/rss/articles/CBMiekFVX3lxTE4wb0NHN0dvYVZKbk9QeDFVeVM4SkhvN1JGaExqVEdiX2pveFlDVWF2cmlueC02WGNESnVuSXE2aHNfRFN5b2tOUkxPYUNjT1hpWDZ4ajVndmNVR0lKdUJsZG9UZWlPZFlLVTBVNUZnczMwekZoSDBZNWhn?oc=5,,
 eaed37e317dd,8c92f5737b1b,2026-12-08 06:57 UTC,General Security News,SentinelOne,Google News: Trellix,Endpoint Security,Article,XDR Platforms for Startups: 10 Leading Options in 2027,https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE9PNFdPUmVlM2dJbTAtNlQzOUxKZlBPTlVLN2x4czdxWlE4ODBkMTZNSVotVWY4UDR0emNNUk5rQThxTi1hcmxxbDJxbjgwVWhkNFRvT0F3bXZOaTRlMUh1NXE2Ti05b3drcUV3Mkd3WElBVFJEYUJ6RFpHSWltaFBtRi1QcXZOSnlDNdIBkgFBVV95cUxPS0tSMXZ5TVdNSjkzdGUxSjh2N3NEbUxpOFJRdG5tdmRreGZBLS03TWpoV1JZVHFOaS03WkhxbVM3ajctbk02TmxMSk5ITkVkREZYWkFkWVpyNmxkclMwZndpX1EtUlU5ZG02YlotLVRtdFVRaV85Z0tEZ09PY3JBb044UEJFVlc0VUlxRm1KYUFaZw?oc=5,,
+804fc76485cf,804fc76485cf,2026-12-08 05:16 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Google News: BCG Platinion,AI Security,Article,"To Make AI Agents Work in Supply Chains, Start with Decisions",https://news.google.com/rss/articles/CBMiggFBVV95cUxNTFoweU82Sk00VUJhaGJYV3NYZXdydE9aVm9tRTJkQlMyZjRfRXlUOUc2VExYbXc3Qlc3ZGVxV0I1Z2dKRVNvM25OQVVkOWhyNEpETF9RRjZVS3llZ1lGZ0JUQUhkWWpOdDBFYjdJRTlaQlRNOENyZTNRaE1YVEk4RXRB?oc=5,,
 f1a737d52041,f1a737d52041,2026-12-07 23:38 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,The Register Security,Identity Security Posture Management; Server & Workload Protection; Vulnerability Management; Threat Intelligence,Article,Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks,https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159,"“By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools...","An unknown attacker used AI tooling to compromise three organizations’ Apereo CAS single sign-on service instances to steal secret keys and other credentials over five days, rapidly adapting to each new environment, “often within seconds,” and executing malicious actions “at machine speed,” according to CrowdStrike’s threat-hunting team. CrowdStrike Counter Adversary Operations spotted the intrusions into a US logistics firm, a multi-national insurance company, and a US insurance provider between October 4 and October 9. The initial access vector in all three was likely an unauthenticated Spring Expression Language (SpEL) injection vulnerability in Apereo Central Authentication Service (CAS) that didn’t have a CVE ID assigned to it, making it more difficult for vulnerability and patch management programs to detect, the team said in a Monday blog. CrowdStrike has since recommended that Apereo request a CVE for the bug, if one hasn’t yet been assigned to the flaw. Apereo didn’t immediately respond to The Register’s inquiries. We will update this story as we learn more details. The security shop assesses “with moderate confidence” that the attacker likely used a custom or fine-tuned language model with cyber capabilities comparable to those of dealignai/MiMo-V2.6-Flash-RL-UNCENSORED – a modified, refusal-reduced version of Xiaomi's open-weight MiMo-V2.6-Flash-RL mixture-of-experts (MoE) model – or Zhipu AI's GLM-5.3, another open-weight model. “By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools already present on the host,” CrowdStrike’s threat hunters wrote. The researchers also found no evidence of model refusals or other indications of AI safety mechanisms in the observed activity. The counter adversary team also noted that a few language artifacts suggest a Turkish-speaking operator, but hasn't attributed the activity to a specific individual or named group. Attack 1: US logistics company In the first attack against the logistics company, the intruder broke in via a containerized CAS deployment, running a minimal Alpine container with BusyBox and Java. After gaining initial access and establishing a reverse shell via BusyBox ssl_client, the criminal took a series of steps to ensure that they could move beyond the CAS server, dumping the Lightweight Directory Access Protocol (LDAP) directory with stolen admin credentials, overwriting four account passwords, and generating SSO tickets for six downstream applications. They also repeatedly, and unsuccessfully, attempted to escape the container using a Linux kernel local privilege escalation (LPE) exploit targeting Ubuntu 24.04 (CVE-2026-52910). This is likely because the attacker's executable used a modified, public proof-of-concept attack that supports a different kernel version. The entire attack ran for about three hours from inside a single Docker container. Attack 2: multi-national insurance company The second intrusion occurred on October 5, and lasted just over an hour. The attacker gained remote code execution on two neighboring hosts in the same network belonging to a multinational insurance firm, targeted the CAS Java web application deployed on Apache Tomcat, and ran commands as the tomcat service account. This access allowed the digital crook to steal around 9,000 time-based, one-time password (TOTP) seeds from the Oracle multifactor authentication (MFA) database, Kerberos keytabs, SAML signing keys, and OAuth/JWT signing material. All of this can be used to forge authentication tokens and bypass MFA across every system that CAS federates. The miscreant also added an SSH public key to the tomcat Linux user’s authorized_keys file to establish SSH persistence, and used an SSH reverse tunnel and a Python TLS proxy in an attempt to establish a reverse tunnel through the organization’s corporate HTTP proxy. It’s unclear whether this connection worked. CrowdStrike notes that the attacker did make a mistake during this attack, leaving a private key that grants root access to actor infrastructure on the target’s disk. At the end of this incident, the miscreant executed cleanup commands that removed the tunnel-related tooling, private SSH key, and public SSH key. Attack 3: US insurance firm The third intrusion hit an insurance company and took 74 minutes. After compromising three load-balanced Apereo CAS servers, the attacker reused an identifier associated with an SSH key deployed during the second intrusion, helping CrowdStrike link the incidents. From there - and using only tools already on the server, without any command-and-control channel or persistence mechanism - the intruder: Reverse-engineered their proprietary encryption class and reflectively loaded it to decrypt stored credentials Pivoted into Active Directory Performed Kerberoasting against six service accounts Extracted Local Administrator Password Solution (LAPS) password Exfiltrated a wildcard TLS certificate private key “In all three incidents, the operator almost certainly relied on an LLM-enabled agentic framework to generate and execute most commands, with human intervention at key phase transitions,” according to CrowdStrike’s analysis. Additionally, the three intrusions illustrate how the attacker continuously adapted their LLM-assisted workflow to move faster, with more efficiency, and perform more complex tasks, “learning from the previous attacks and adapting to the scope of each target’s environment.” All of the technical heavy lifting, we’re told, was executed by the AI agent. CrowdStrike’s report follows multiple other warnings and incident reports released over the past week that also show how attackers are increasingly using AI tooling to reverse engineer and exploit bugs soon after they are disclosed - and then also carry out intrusions much more rapidly, sometimes in just minutes, and at scale. “CrowdStrike Counter Adversary Operations assesses that adversaries will likely continue to experiment with implementing AI tooling in their operations to enhance their operational tempo and capabilities,” the security shop said.®"
 5097d4dc0a59,5097d4dc0a59,2026-12-07 15:30 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Elastic Security Labs,Identity Security Posture Management; Code Security,Article,30 new rules for GitHub attacks that start with a stolen identity,https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd,"Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then...","Elastic Security now ships 50 production GitHub threat detection rules; 30 of them are new, and eight of the new rules are at high severity. The rules cover what attackers actually use in GitHub: identities and tokens first, and then OAuth apps, Secure Shell (SSH) and deploy keys, self-hosted runners, branch protections, and Actions run history. A compromised account opens paths into continuous integration (CI) infrastructure and production systems, and the audit trail is already sitting in your logs. Most rules read audit events from the GitHub integration, and every query is public in the detection-rules repository. In this post, we include an Elasticsearch Query Language (ES|QL) query that groups the quiet alerts into one investigation. (See Hunt across GitHub alerts with ES|QL.)
 
@@ -404,6 +505,7 @@ Joe Chen, CTO of Trellix, said the gap shapes the response.
 She urged CISOs to ask suppliers for evidence of their cryptographic inventory, migration progress and ability to update affected products.
 
 “The labs’ screening should inform the risk assessment, not close it,” she said."
+44c1c07fffa6,8e517314db9f,2026-12-07 07:29 UTC,General Security News,SentinelOne,Google News: Trellix,Endpoint Security,Article,Top 10 Best Antivirus Software for Startups in 2027,https://news.google.com/rss/articles/CBMibEFVX3lxTE03SHJUNGEyVE1fTG92Z0R0SmFoMUFpV0ZGZmExOXFiRDFPeFY3LVM0SzNuTEpDa3Y0YWtMR2hqQ250Mk5qYmtiOTFLMDlXcEJQRDRlM3FQdllCYlJLS2xhdjJRNC04T0lURThrQtIBbEFVX3lxTE03SHJUNGEyVE1fTG92Z0R0SmFoMUFpV0ZGZmExOXFiRDFPeFY3LVM0SzNuTEpDa3Y0YWtMR2hqQ250Mk5qYmtiOTFLMDlXcEJQRDRlM3FQdllCYlJLS2xhdjJRNC04T0lURThrQg?oc=5,,
 39f46134f886,39f46134f886,2026-12-04 18:30 UTC,General Security News,SentinelOne,SentinelOne Blog,AI Security; Threat Intelligence; Endpoint Security; Vulnerability Management,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/,Bans Ransomware Payments The FBI has launched the “Countershift” campaign to help organizations counter AI-enabled cyberattacks and to build operational resilience,"The Good | FBI Launches Countershift, Court Jails “The Com” Leader & U.K. Bans Ransomware Payments
 
 The FBI has launched the “Countershift” campaign to help organizations counter AI-enabled cyberattacks and to build operational resilience. This initiative is a direct response to a recent and sharp surge in automated intrusions. Malicious actors, leveraging penetration testing frameworks such as ARTEX, are compromising corporate environments in just a few hours in some cases.
@@ -546,6 +648,7 @@ Agentic CBOM toolkit on GitHub
 Point the Agentic CBOM toolkit at one of your container images to see the reachable crypto tree, then run a compromise drill to find which paths need a config change and which need an upgrade.
 
 Try the Agentic CBOM toolkit on GitHub"
+d3975f261fe9,d3975f261fe9,2026-12-04 00:52 UTC,General Security News,SentinelOne,Google News: WWT,N/A,Article,"In 1984, A FedEx Salesman Borrowed $2,000 From His Father To Start A Business. Today, He's Worth $12.3 Billion",https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjNLZVdrQm9PZ0lyTGtVZHNpa29TNXNCQUpRRU9FTUFUQi12cXRqUEdiNlVMNmpCaXdYTklHNTNNZHdJMWVISGEzZFFUQnptRERaTWJjUjYya1BWVTVLSE9Cd3l1aGZFQWpHakhqUHVxb2RCUDE4UnNZdlRadkdKd19mcExmVjB1VThYUzh4M2VBaFUtNkE?oc=5,,
 7cf9255f49ba,7cf9255f49ba,2026-12-03 22:38 UTC,"Policy, Legal & Compliance",SentinelOne,SentinelOne Blog,Endpoint Security; AI Security,Article,Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption,https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/,An outside panel of cryptographers found the attack far too costly to threaten those standards and recommended continuing the transition,"Executive Summary
 
 On December 2, 2026, the NSA advised users of National Security Systems to immediately accelerate their move to post-quantum cryptography (PQC). The agency cites recent discoveries by frontier AI developers that affect the security of some cryptography in use, alongside the existing threat from quantum computing. It also states that adversaries are already collecting encrypted data to decrypt once they can. The advisory, Immediate Actions to Push Toward Post-Quantum (PP-26-4956), provides six steps organizations need to implement right away.
@@ -2653,6 +2756,39 @@ Which capabilities are we preserving?
 How do we test that analysts can perform independently?
 
 We believe that expansion from Partial Autonomy (Level 3) to High Autonomy (Level 4) should occur only when independent human capability is shown to hold. Governance precedes autonomy, and proven human skill is part of that governance."
+8201b8bf9263,8201b8bf9263,2026-11-20 06:10 UTC,General Security News,SentinelOne,SentinelOne Blog,Vulnerability Management; Threat Intelligence; Endpoint Security; Network Security,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 44 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-44-8/,"Public proof-of-concept exploits allow local attackers to execute arbitrary code with root permissions on major Linux distributions running kernels released before May 13, 2026","The Good | Global Response Continues for PHP2SHELL Exploit Attempts & Defenders Dismantle Global Cybercrime Rings
+
+This past week, cyber defenders responded to a cluster of vulnerability disclosures and security incidents collectively dubbed “Black October,” spanning flaws in PHP2SHELL, Node.js, GitLab, and Brotli, a software supply chain attack in LiteLLM, and compromised certificate authority keys at eMudhra.
+
+Despite PHP2SHELL affecting roughly 70% of websites worldwide, mass, internet-wide exploitation of the kind seen with Log4SHELL hasn’t materialized. PHP2SHELL lacks a universal offset, since heap layouts, memory alignments, and worker states differ by PHP version, build, and SAPI configuration, and attackers must craft specific request streams to line up memory blocks before triggering the underlying out-of-memory error.
+
+That complexity hasn’t stopped targeted compromises against systems, but it has kept broad, automated attacks from succeeding at scale. CISA added both PHP2SHELL CVEs to its Known Exploited Vulnerabilities catalog, with a remediation deadline of October 29 for federal agencies.
+
+International law enforcement this week also delivered major blows against cybercrime syndicates. Authorities extradited Chinese national Zheng Zhao from the Netherlands to California over an alleged multimillion-dollar cryptocurrency investment scheme that defrauded 174 American victims through fake trading platforms.
+
+A U.S. federal court sentenced Ukrainian national Artem Stryzhak to 70 months in prison for conspiring to deploy Nefilim and Hive ransomware against hospitals, law firms, and other targets.
+
+Finally, an international law enforcement coalition seized the domain of Virtualine, a “bulletproof” hosting provider that marketed itself to criminals for “all illegal/black hat activities”. Court records tie the seizure to Virtualine hosting child sexual abuse material (CSAM) and non-consensual intimate imagery despite repeated takedown notices, plus money laundering that concealed the proceeds. Virtualine had also offered to quietly migrate a customer’s infrastructure to a shell company after law enforcement made contact.
+
+The Bad | Threat Actors Chain Fragnesia Linux Flaw with PHP2SHELL to Root PAN-OS Firewalls
+
+As part of Black October, researchers are warning that a high-severity Linux kernel privilege escalation flaw is being actively chained with the PHP2SHELL vulnerabilities. Tracked as CVE-2026-46300 and dubbed “Fragnesia,” the flaw stems from a logic defect in the Linux XFRM ESP-in-TCP subsystem that leaves stale page-cache writes exploitable for root access. Public proof-of-concept exploits allow local attackers to execute arbitrary code with root permissions on major Linux distributions running kernels released before May 13, 2026.
+
+In response to active in-the-wild exploitation, CISA added Fragnesia to the KEV Catalog and mandated federal agencies patch affected systems under Binding Operational Directive 26-04, noting that threat actors are pairing it with the PHP2SHELL RCE flaws: exploiting PHP2SHELL first to implant a web shell, then using Fragnesia to escalate from that shell to full root control.
+
+Security researchers uncovered a complete attack operation featuring custom weaponized exploit chains, target lists, detailed activity logs, and roughly 40 custom post-exploitation scripts. The campaign successfully rooted 25 PAN-OS firewall and management servers, whose web interface runs on PHP, across the United States, Japan, Taiwan, and South Korea, including three systems in a U.S. government-affiliated environment.
+
+Chaining an unauthenticated web flaw with a local kernel privilege escalation means patching either one alone isn’t enough. Closing the web shell’s entry point still leaves the root escalation path open on any system running a vulnerable kernel.
+
+The Ugly | Silent Fix for Brotli Decoder Exposes Node2Shell Vulnerability
+
+Security researchers uncovered a critical memory corruption vulnerability in the open-source Brotli compression decoder used across much of the web. Tracked as CVE-2026-111497 with a CVSS score of 9.2, the flaw, variously named Node2Shell, HTTP2Shell, and Broccoli2Shell by the researchers who worked on it, stems from an out-of-bounds write when handling invalid stream block switches during decompression. It affects Brotli versions 1.0.3 through 1.2.0, reaching major language runtimes and web frameworks including Node.js, Python, and .NET.
+
+The flaw’s timeline stretches back further than its public disclosure. Upstream developers quietly fixed the underlying code on February 27 without a security advisory or CVE, and the vulnerability wasn’t publicly identified until a researcher team reported it in October.
+
+Coordinated disclosure landed October 21, and fixes followed in waves: Python’s package registry shipped updates October 22 and 23, a Ruby gem update followed October 24, and .NET received an out-of-band patch on October 25, the same day researchers demonstrated working code execution on x86-64 against Node.js. Separate research into FFmpeg the same day produced a reproducible crash rather than confirmed code execution. Edge and hosting providers rolled out interim firewall mitigations within hours of the initial disclosure.
+
+CISA added CVE-2026-111497 to its KEV catalog on October 27, requiring federal remediation by November 10. Because proxy-level filtering doesn’t protect outbound client requests or file-based attack paths, closing this gap means upgrading the underlying Brotli library and rebuilding affected applications, not just patching at the network edge."
 c8148a7aaa01,c8148a7aaa01,2026-11-20 06:08 UTC,General Security News,SentinelOne,SentinelOne Blog,AI Security; Identity Security Posture Management; Threat Intelligence; Email and Collaboration Security,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 43 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-43-8/,The early probe activity indicates that threat actors acquired vulnerability details while the security flaws remained under embargo,"The Good | Courts Sentence Tax Fraudster, Interpol Disrupts African Cybercrime, and Ex-AI Engineer Faces Wiretapping Charges
 
 A U.S. district court has sentenced Nigerian national Chukwuemeka Victor Amachukwu to eight years in prison for conducting spearphishing attacks against tax preparation firms. Following his extradition, Amachukwu has pleaded guilty to computer intrusion and wire fraud charges.
@@ -3357,45 +3493,6 @@ Disclaimers
 Information contained herein is current as of November 13, 2026, and is subject to change as new information and threat activity emerge. Recipients should not rely solely on this report for security decisions and should consult with their security teams and SentinelOne account representatives for current guidance.
 
 All third-party product names, logos, and brands mentioned in this publication are the property of their respective owners and are for identification purposes only. Use of these names, logos, and brands does not imply affiliation, endorsement, sponsorship, or association with the third-party."
-944c379c35e0,944c379c35e0,2026-11-13 17:46 UTC,General Security News,SentinelOne,SentinelOne Blog,Server & Workload Protection; Threat Intelligence; Endpoint Security,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 46 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-46-8,The Bad | Turla Attackers Deploy Cereal Malware to Spy on Government Exchange Servers Russian state-backed threat group known as Turla is deploying a previously undocumented,"The Good | Authorities Dismantle Crypto Scams, Ban Illicit Exchange & Seize Malware Infrastructure
-
-Ukrainian law enforcement partnered with German authorities this week to dismantle a network of cryptocurrency scammers that stole over €4.3 million from victims in Europe. Operating out of Ukrainian centers, the criminals used social media and dating apps to carry out romance baiting and other schemes.
-
-After building up trust, they coerced victims into depositing funds into bogus trading platforms and attacker-controlled cryptocurrency wallets. Coordinated raids across four regions yielded hardware wallets, computer equipment, SIM cards, and over $13,000 in seized currencies. The four detained suspects remain in pre-trial custody and face up to 12 years in prison.
-
-In the U.S., the Department of the Treasury cut off MEXC Global cryptocurrency exchange from the American financial system over extensive sanctions evasion and ties to cybercrime gangs. Between 2021 and 2026, the global platform facilitated over $16 billion in illicit transactions, according to an enforcement order from U.S. Financial Crimes Enforcement Network (FinCEN).
-
-Regulators identified MEXC as a key financial clearinghouse for ransomware gangs, darknet activity, and state-backed entities evading sanctions across Russia, Iran, and North Korea. While FinCEN calls out deficiencies in the exchange’s anti-money laundering and customer verification policies, MEXC states they are reviewing the order with legal and compliance experts.
-
-Europol and Eurojust also seized 257 domains and 235 servers powering the Gootloader, CastleRAT, and StealC malware operations. The joint takedown, part of the long-running Operation Endgame, spanned nine partner nations all targeting loaders, info-stealers, and remote access trojans (RATs) actively leveraged by cybercriminals to harvest corporate credentials and deploy secondary payloads.
-
-Investigators uncovered over six million compromised credentials and $6.4 million victim datasets stored across the criminal infrastructure. Now, authorities are forwarding the recovered records to public breach-notification services to alert affected organizations and users.
-
-The Bad | Turla Attackers Deploy Cereal Malware to Spy on Government Exchange Servers
-
-Russian state-backed threat group known as Turla is deploying a previously undocumented .NET cyberespionage framework dubbed Cereal to intercept communications on Microsoft Exchange servers across government organizations. Researchers began tracking the first wave of attacks in 2025 when Tulra compromised a government body in Kazakhstan before striking a Romanian state agency. In Romania shortly after, operators configured the toolset to selectively capture sensitive email correspondence involving representatives from NATO and the European Union.
-
-Turla (aka Snake, UNC4210), linked to Russia's Federal Security Service (FSB), engineered Cereal for stealthy, long-term intelligence gathering. The malware avoids external command-and-control (C2) infrastructure entirely. Instead, it abuses the compromised Exchange server itself as a centralized execution hub and persistent collection point. The framework comprises eight modular components that rely extensively on data serialization and in-memory execution to conceal illicit activity from security defenders.
-
-A primary module, named CerealBox, injects directly into Exchange's transport service process, EdgeTransport.exe. Once inside, it hijacks existing transport handlers to inspect message traffic without registering unauthorized transport agents or interrupting normal email delivery. The module automatically compresses, encrypts, and stages messages containing PDF, DOC, or DOCX attachments matching targeted sender, recipient, or subject criteria.
-
-At the same time, a passive backdoor named CerealNeuron listens for incoming encrypted web requests designed to blend with regular Exchange traffic. Upon receiving instructions, it launches disposable CerealRunner binaries that execute memory-resident payloads to query Active Directory, extract LSA secrets, inspect mailboxes, and return encrypted results to the backdoor for exfiltration.
-
-Security analysts emphasize that Cereal's extensive concealment strategies reflect Turla’s deep understanding of .NET execution techniques running inside legitimate processes, marking a mature offensive platform ready for long-term, stealthy cyberespionage.
-
-The Ugly | Threat Actors Breach Railway Infrastructure to Steal Customer AI Secrets
-
-Cloud hosting platform Railway confirmed that threat actors exploited flaws within its build infrastructure to steal decrypted customer authentication secrets, resulting in an estimated $740,000 in unauthorized AI usage charges.
-
-The intrusion began on October 20 when adversaries exploited a previously unknown vulnerability to escape build filesystem isolation and capture internal credentials. Using these credentials, the attackers accessed stored build histories and obtained a copy of Railway's monorepo source code to identify further exploitation paths across the environment.
-
-The attackers then exploited an improperly configured OIDC trust binding within Railway's cloud deployment system, moving laterally to compromise an orchestration server. Since that machine managed fleet workloads, it held credentials authorized to decrypt customer environment variables via cloud key management services.
-
-Between October 20 and October 21, the intrusion escalated into a 26-hour operational contest between Railway engineers and threat actors deploying autonomous AI agents to probe systems in parallel.
-
-Forensic investigations revealed that the attackers specifically targeted environment variables containing API keys for major AI providers, likely seeking access for resale or model distillation. The breach potentially exposed credentials across at most 1.85% of workspaces, representing approximately 100,000 customer environments, alongside linked-account tokens for 1,852 users. However, forensic analysis showed no evidence that attackers accessed customer databases. The investigation also found no indication that attackers downloaded private Git repositories.
-
-Railway fully evicted the threat actors on October 21, isolated each build within dedicated ephemeral virtual machines, and rotated affected tokens. While the company is coordinating with AI providers to secure customer refunds, it pledged to cover any fraudulent charges that vendors decline to reimburse."
 0e01428e1307,0e01428e1307,2026-11-13 00:00 UTC,General Security News,SentinelOne,Claude Blog,AI Security; Email and Collaboration Security,Article,The Claude Tag guide for startups,https://claude.com/resources/articles/claude-tag-guide-for-startups,Start narrow: only what the first channel’s job needs,"Startups frequently work at a fast pace with lean teams wearing many hats. In many ways, Claude Tag (beta) is suited for how startups work. You @Claude to a Slack channel where your context lives, add connectors, and have your team assign and steer tasks together.
 
 For startup teams new to using Claude Tag, one of the most frequent questions is “which channels should I add Claude to first?” To help answer it, we spoke with eight high growth startups to see how Claude Tag works inside their teams.

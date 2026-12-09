@@ -1,31 +1,394 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-86704e366f16,86704e366f16,2026-12-09 05:30 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Help Net Security,Email and Collaboration Security,Article,Cargo thieves are bringing highway hijackings to the inbox,https://www.helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains/,"” Hijackings and thefts at motorway rest areas still happen, but “criminals now routinely exploit online platforms in order to fraudulently obtain cargo consignments","Criminal networks are making off with truckloads of steel, coffee and cheese in Europe by emailing cargo owners from addresses that copy those of established hauliers, with a small tweak to the domain, Europol warned.
+a9a0c8a8158f,747ae08aa600,2026-12-09 19:18 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Vulnerability Management; Endpoint Security; Server & Workload Protection,Article,Technical Advisory: NemesIIS Pre-Authentication RCE in IIS and ASP.NET Framework (CVE-2026-142748),https://businessinsights.bitdefender.com/technical-advisory-nemesiis-rce-in-iis-and-aspnet-framework-cve-2026-142748,8 | Active exploitation confirmed | Patch immediately and assess for compromise TL;DR CVE-2026-142748 is a critical remote code execution flaw in ASP,"[CRITICAL] | CVSS 9.8 | Active exploitation confirmed | Patch immediately and assess for compromise
 
-The lookalike emails are one part of a wider change. In a Spotlight report on cargo fraud, the EU’s law enforcement agency describes cargo crime as moving “from the asphalt to cyberspace.” Hijackings and thefts at motorway rest areas still happen, but “criminals now routinely exploit online platforms in order to fraudulently obtain cargo consignments.”
+TL;DR
 
-Cargo fraud cases reported to Europol and to the Transported Asset Protection Association (TAPA), an industry body for supply chain security, have climbed steadily over the past few years. In the first half of 2026 alone, TAPA logged over 9,000 cargo crime incidents in EU member states, and fraud cases reported to Europol caused losses in the tens of millions of euro. The agency believes the true extent is likely greater, since “many incidents go unreported.”
+CVE-2026-142748 is a critical remote code execution flaw in ASP.NET on .NET Framework running under IIS, Microsoft’s web server; it needs no authentication, and Bitdefender telemetry confirms active exploitation, including multiple attempted ransomware deployments the same day. It affects Windows servers that host ASP.NET Framework applications, while ASP.NET Core and .NET 5+ are not affected. Install the December 2026 .NET Framework security update, restart the whole server, and assess any exposed server that stayed unpatched after 2026-12-08 for compromise. Bitdefender Advanced Threat Control (ATC) detects and blocks much of the post-exploitation activity.
 
-Stolen logins and lookalike domains
+For exact remediation steps, including how to identify affected systems and assess for prior compromise, see What To Do below.
 
-Fraudsters pick their targets on freight exchange platforms, the online marketplaces where companies post loads that need moving and trucking firms bid for the work. Larger platforms run identity checks on new members, so getting in takes some effort. Europol says its information on that part “remains fragmented.”
+Advisory History
 
-In some cases, criminals appear to break into the IT systems of legitimate companies and phish their platform logins. Others go through associates who work for legitimate carriers or register with forged documents.
+2026-12-09: Initial publication. Bitdefender telemetry confirms active exploitation of CVE-2026-142748, including multiple attempted ransomware deployments.
 
-The agency doesn’t know whether the phishing is done by the gangs themselves or bought from cybercrime-as-a-service providers. Pseudonyms and spoofed email addresses also make the people behind these schemes hard to identify.
+Situation
 
-With a suitable order in sight, the fraudsters contact the cargo owner posing as an established haulier, usually with a quote below the market average. The fake addresses, which Europol describes as “almost identical to those of legitimate companies,” are typically created through domain registrar services.
+Bitdefender telemetry confirms active exploitation of CVE-2026-142748 in the wild. Starting at 08:44 UTC on 2026-12-09, we saw exploitation across many devices. The first requests were scans and test commands, followed within hours by one large automated campaign. Within that campaign, we saw multiple attempted ransomware deployments on IIS servers, including ransomware detected as Mallox running as SYSTEM, the Windows account with the highest privileges. We are also seeing cryptojacking. As we publish this advisory, exploitation attempts continue, and we are still monitoring and investigating.
 
-From pickup to vanishing act
+Adam Kues of Searchlight Cyber (Assetnote) found the vulnerability and reported it to Microsoft on 2026-12-02. Microsoft released the fix on 2026-12-08 and published a Security Update Guide entry the same day, rating the flaw Critical with a CVSS 3.1 base score of 9.8 (CVSS is the standard 0-to-10 severity scale) and classifying it as code injection, CWE-94 (Microsoft, “CVE-2026-142748 Security Update Guide”, December 2026). Microsoft also published upgrade guidance and Azure WAF mitigations that day (Microsoft, “Upgrade guidance and Azure WAF mitigations”, December 2026).
 
-Some gangs collect the goods with their own rented or stolen trucks, often fitted with forged or fake number plates. Others hire a legitimate carrier to move the load. Once it is in transit, “fraudsters normally call the drivers en route to change the unloading location at the last minute.” Europol says some drivers are recruited “under false pretences” and may not know they’re part of a scam.
+Searchlight held back its full technical write-up to give defenders time and released it on 2026-12-09. According to Searchlight, it did so after exploitation in the wild was observed. VulnCheck has separately published its own technical analysis (VulnCheck, “NemesIIS: Early Technical Observations”, December 2026).
 
-Other networks set up their own companies, sometimes registered to front persons who hide the people in charge. Some of these firms do legitimate work to build credibility, “with some even maintaining good ratings on freight exchange platforms or their own websites.” After a load is diverted, company representatives “often become unreachable and some companies are also sold.”
+Public proof-of-concept code exists, and we continue to see exploitation attempts as we publish this advisory. Many vulnerabilities have been announced in recent months, and most do not deserve emergency treatment. This one does: the Critical rating is earned, and organizations should handle it accordingly.
 
-AI could help fraudsters beat platform checks
+How It’s Exploited
 
-Europol expects cargo crime to keep moving toward online, deception-driven schemes that rely less on physical theft. The agency believes generative AI could help criminals get past platform verification checks and forge company registration papers, consignment notes and ID documents.
+The attack
 
-“To expand the reach and scale of their operations, criminal networks may also leverage AI to rapidly craft personalised and convincing phishing scams, automate their deployment to target transport companies, and harvest login details for freight exchange platforms,” Europol cautioned."
+ASP.NET is the web framework for the classic .NET Framework; this flaw does not affect ASP.NET Core, its cross-platform successor. The attack is a single unauthenticated GET request against a stock Windows server with IIS and ASP.NET installed, and it needs no application page to exist. The target is an ASPX file (an ASP.NET web page) that ships with Windows in WinSxS, the component store where Windows keeps copies of its system files. Searchlight notes that the file’s path rarely changes, so an attacker needs only a short list of guesses.
+
+The root cause is that ASP.NET writes the requested file path into the source code it generates for the page, without escaping it, so a URL with crafted characters can inject code that the server then compiles and runs. Two further weaknesses in path handling let a request reach that point. How it Works covers all three.
+
+Which servers are exposed
+
+The published chain depends on a legacy path-handling mode. According to Searchlight, .NET Framework turns that mode on when a site’s declared target framework is older than 4.6.2, or not declared at all. The declaration is the httpRuntime targetFramework setting in the site’s web.config, the per-site configuration file that tells .NET which version’s behavior the application expects. The default configuration has legacy handling on, and in its experience most applications either leave the target undeclared or set it below 4.6.2. An application compiled for 4.8 but declaring targetFramework=""4.5"" still uses legacy handling. Independent lab testing found the same: an unpatched server with 4.8 installed was exploited with default settings, and the attempt stopped working once the site declared targetFramework=""4.8"". Microsoft’s advisory does not state this condition.
+
+We assess that knowing a server runs .NET Framework 4.8 tells an administrator almost nothing about exposure to this chain. What matters is whether the December update is installed and what target each site declares, and an unpatched 4.8 server whose sites have never been reviewed should be treated as exposed. A site that declares a newer target still needs the update, because the update fixes the code injection itself.
+
+Several other factors make the exposure broader than it first looks:
+
+A newer .NET version does not protect a site by itself. A server can run .NET Framework 4.8, but each website also carries its own targetFramework setting in web.config, which tells .NET which version’s behavior to imitate. If a site says 4.5, or says nothing, .NET runs it with the old behavior, including the old path handling this attack needs. A server with a current .NET version and an old or missing setting is still exposed until the December update is installed.
+
+No user interaction. Nobody has to click anything.
+
+The filter is always there. IIS rewrites cookieless-session URLs (where the session token travels in the URL instead of a cookie) before processing them. Searchlight reports that this filter is active wherever ASP.NET 4 is installed, whether or not the application uses cookieless sessions.
+
+Third-party applications inherit it. Microsoft states that applications built on the ASP.NET runtime compilation pipeline inherit the flaw. No specific product is confirmed vulnerable, so ask your vendors.
+
+The application pool account is not a ceiling. Injected code first runs as the application pool identity, the Windows account an IIS site runs under, but we have seen attackers reach SYSTEM, the Windows account with the highest privileges, both through ransomware running as SYSTEM and through a print-spooler technique.
+
+What to expect next
+
+We assess that this follows the established playbook for public pre-authentication RCE on internet-facing servers, and it moved faster than usual. Stage one is mass automated exploitation for initial access, often by access brokers (criminals who break into networks and sell that access to other groups), and Bitdefender telemetry shows it happening now. In the mass campaign, the access was a Cobalt Strike beacon (a widely abused commercial remote-control tool) loaded in memory and injected into a legitimate Windows process, which gives the attacker hands-on control of the server instead of a single command. Stage two, ransomware, followed the same day: the same stager was also seen attempting to run Mallox ransomware, in multiple attempted deployments. We are also seeing cryptojacking in telemetry, where attackers use the server’s processing power to mine cryptocurrency, and campaigns like this very frequently end that way. That is the better outcome, since it costs performance and electricity but does not encrypt or steal data, yet it still means an attacker controls the server and can switch to something worse. Lateral movement and data theft usually come days to weeks later; our analysis has not shown them for this CVE so far. Patching does not remove an attacker who is already inside, so a server that looks quiet today has not been shown to be clean.
+
+If you have confirmed exposure, skip ahead to What To Do.
+
+How It Works
+
+The chain combines three weaknesses, none of which is enough on its own.
+
+1. Path traversal through legacy path handling. In legacy mode, the ASP.NET path normalizer treats a run of three or more dots in a path segment as “go up a directory”, while IIS treats it as an ordinary name. ASP.NET’s suspicious-path check switches to a weaker hand-written check for paths longer than 259 characters, and that weaker check does not look for the multi-dot form. A padded path long enough to trigger the fallback can therefore reach any ASPX file on disk and bypass path-based authorization rules. On its own, this step is limited by the default maximum URL length of 260 characters.
+
+2. Stale pointer in cookieless-session rewriting. When a query string follows a .. segment in a cookieless-session URL, the stored query-position pointer is not updated during rewriting, so part of the query string is treated as part of the path. This lets traversal sequences get past validation in HTTP.sys, the Windows component that receives and validates HTTP requests before IIS processes them. It also places a normally blocked colon in the file path and gets around the 260-character limit.
+
+3. Code injection in the VB.NET generator. ASP.NET writes the page’s file path into the generated Visual Basic source as an unescaped debug pragma. VB accepts curly and fullwidth double quotes, which are legal in filenames, as string delimiters, and it accepts the Unicode line separator (U+2028) as a newline. Pages with no language declaration compile as VB by default.
+
+To close the chain, an attacker targets a compressed file in WinSxS that ASP.NET treats as HTML text and compiles as VB. The injected code sits in a VB static constructor, so it runs before ASP.NET throws its path exception. VulnCheck independently confirms this mechanism and describes two variants: one needs a VB-compilable page near the web root and the correct directory depth, and the other uses the WinSxS route and needs no application page.
+
+What We Are Observing
+
+Exploitation began on 2026-12-09, and the picture below is still developing. We are monitoring and investigating as attempts continue.
+
+The mass campaign. Most of what we have seen is one automated campaign. Its stages do not all appear on every server: every server gets test commands, and many also get a stager. Where the whole chain ran, it looked like this:
+
+Test commands. The first requests prove that code runs, with simple arithmetic or commands that write a marker to a temporary file.
+
+Stager (on many servers). The IIS worker process starts the Visual Basic compiler (vbc.exe) and then PowerShell, including sqlps.exe, the SQL Server PowerShell host that Windows ships by default with the SQL server installation. The command downloads a script from an attacker-controlled server. The attackers rotate addresses and ports within a small range of servers, so a single address will miss much of this activity.
+
+In-memory loader. The script is large and heavily obfuscated. It disables the AMSI check, then loads shellcode into its own memory, so no executable is written to disk.
+
+Cobalt Strike beacon. The shellcode is an off-the-shelf Cobalt Strike loader. It starts a beacon (the implant that gives the attacker remote control) inside a legitimate Windows process, and the beacon contacts the same server as the stager.
+
+Ransomware attempts. The same stager was also seen attempting to run Mallox ransomware, which ran as SYSTEM. On some devices in the campaign we also saw a print-spooler technique used to move from the application pool account to SYSTEM.
+
+Other activity. We also saw two smaller, separate patterns: PowerShell started by the IIS worker process downloading an executable disguised as a PNG file from another server and running it, and PowerShell running a script from a third server entirely in memory, followed by a batch file that ran and deleted itself. They use different servers from the mass campaign.
+
+The toolkit is older than this vulnerability. The same loader was seen on SQL Servers without IIS from late November, so a sqlps.exe or network hit that does not involve the IIS worker process is not automatically this CVE.
+
+The addresses, file names and hashes for all of this are in the IOC file, and the behaviors to search for are in the Appendix: Hunting Guidance.
+
+What To Do
+
+The steps below expand on the immediate actions summarized in the TL;DR.
+
+1. Identify Exposure
+
+A server is exposed when IIS is running, ASP.NET is enabled, and the .NET Framework is older than the December fix. This applies to every Windows server, and to any Windows 10 or 11 machine, that runs IIS with ASP.NET on the .NET Framework. Start with internet-facing servers.
+
+Find unpatched servers across your fleet. We prepared two queries for Live Search, the GravityZone feature that runs osquery (SQL-style queries against live endpoint data) on many endpoints at once. The first query returns one row for each server with IIS whose ASP.NET is older than the fixed build. Each row shows the web service status, the ASP.NET features enabled and a verdict: patch now if IIS is running with ASP.NET enabled, a lower-priority flag if IIS is stopped or ASP.NET is not enabled, and a note if the version could not be read or the operating system is Windows Server 2012 or 2012 R2. It also shows whether a restart is pending. An empty result means no server with IIS has an unpatched ASP.NET engine on disk. It does not mean a server is clean, so still check for prior compromise in step 3.
+
+Fig. 1: Live Search - IIS servers with an unpatched ASP.NET engine
+
+Check a single server. The reliable test is the file version of System.Web.dll, the ASP.NET engine, not the list of installed updates, because a later cumulative update can replace the December one. Run this on the server:
+
+(Get-Item 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Web.dll').VersionInfo.ProductVersion
+
+It prints a value such as 4.8.9344.0. Compare the third number (here 9344) with the fixed build for your .NET Framework version in Microsoft’s table (see step 2). Use the product version, not the file version: the file version has trailing text that breaks comparisons.
+
+Decide which servers to patch first. The second query finds sites that the published chain can reach, using YARA rules (pattern-matching rules for files, see YARA rules, TechZone) to read each web.config. It lists configurations with no targetFramework setting, or one older than 4.6.2, on servers whose .NET Framework is not yet patched. Besides the root web.config (located in C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Config\web.config), it only reads web.config files under the C:\inetpub folder (up to four levels deep). A value older than 4.6.2, or no value at all, means legacy path handling is on (see How it's Exploited).
+
+Fig. 2: Live Search - sites where the published attack path is open
+
+Third-party ASP.NET applications run on the affected framework, so their host servers need the framework update. Also ask the application vendor whether they have released an application update, as Microsoft advises.
+
+2. Patch or Mitigate
+
+Install the December .NET Framework security update and restart the whole server, as Microsoft instructs. IIS worker processes (w3wp.exe, the processes that run your web applications) keep the old code in memory until they restart, so a server can look patched on disk and still be vulnerable.
+
+Microsoft publishes the update (KB number) and the fixed build for each combination of Windows version and .NET Framework version in its Security Update Guide entry for CVE-2026-142748. Use that table, because Microsoft keeps it current. Choose the row that matches both your Windows version and the .NET Framework version installed on it; some Windows versions appear in more than one row, one for each .NET Framework version. At the time of writing, Windows Server 2012 and 2012 R2 are not listed, so check the entry for their status.
+
+If you cannot patch immediately, the interim measures below can supplement the update. None of them replaces it.
+
+WAF custom rules. A web application firewall (WAF) custom rule is an operator-defined filter that drops matching requests before they reach the application. Microsoft provides rules for Azure Front Door and Application Gateway. They match quote-like characters (ASCII, curly and fullwidth variants, including %u-encoded forms) followed by a comma, digits, a closing parenthesis and a line-separator character, after URL decoding.
+
+Declare a target framework of 4.6.2 or later. Based on the legacy-mode condition described above, this should stop the published traversal step. Applications that depend on the old path behavior may break, so test the change before you deploy it. It is not a substitute for the update.
+
+The UseLegacyPathHandling=false override. This web.config setting is sometimes suggested as an interim mitigation. Independent lab testing found it had no effect on a site with no declared target framework, so do not rely on it.
+
+3. Assess for Prior Compromise
+
+Carry out this assessment for any server that was exposed and unpatched after 2026-12-08. Start with what the attacker does after the request, because that is harder to disguise than the request itself. The Appendix: Hunting Guidance lists the process, file, network and log patterns to search for. Any match should trigger a full compromise assessment. Also look for new local accounts, new scheduled tasks, and new or modified files in web directories. Treat a server with any of these as compromised until proven otherwise: isolate it and investigate before restoring it to service. A quiet server is not a clean one, because attackers who gained access in this wave may use it later.
+
+Base credential rotation on what the application pool identity could read. That includes connection strings and keys in web.config, service-account credentials the application uses, and secrets stored on the host. Domain-wide rotation is needed only where the evidence shows the attacker moved beyond the host.
+
+4. Monitor Ongoing
+
+Keep WAF and IDS rules in place after patching. Over the coming weeks, keep hunting for the behavior in the appendix on servers that were exposed, and watch for follow-on activity such as lateral movement or data theft. Check this page’s Advisory History for updates.
+
+Indicators of Compromise
+
+The attacker servers and URLs, the ransomware and dropper hashes, and the file names seen on infected servers are published in the repository. The attackers rotate addresses and ports within 38.33.137[.]0/24. The file lists only the addresses we observed, so also check the full range in your firewall and proxy logs.
+
+Full IOC list: Bitdefender malware-ioc on GitHub
+
+GravityZone Coverage
+
+Bitdefender MDR (managed detection and response) provides 24/7 monitoring and response, and is actively hunting for this activity and monitoring the situation. MDR uses software inventory data to scope hunting campaigns, so keep inventory current in GravityZone. See Bitdefender MDR, TechZone.
+
+Bitdefender GravityZone. Bitdefender Advanced Threat Control (ATC) blocks much of the post-exploitation activity. ATC is behavior-based: it acts on the process activity the injected code causes on the server, such as the worker process starting a shell, and does not stop the web request before the request reaches IIS. ATC is documented on Process Protection, TechZone. Not every attempt is blocked, so patching remains the fix.
+
+Appendix: Hunting Guidance
+
+These patterns come from what we have observed so far (see What We Are Observing) and from the public analyses. Behavior is a stronger signal than the request, which attackers can change, so start there.
+
+On the endpoint
+
+Search endpoint and process logs for:
+
+The core sequence. The IIS worker process (w3wp.exe) starts the Visual Basic compiler (vbc.exe), then, seconds later, starts cmd.exe, powershell.exe, sqlps.exe (the SQL Server PowerShell host), whoami.exe, hostname.exe or nslookup.exe, under an application pool account (a user ID starting S-1-5-82-).
+
+The mass campaign’s stager. A command line containing -NoProf -NonInterac -OutPutFormat Text -Encod, shortened switch names that are unusual in normal use. The encoded text starts with PAAjACAAVgBhAGwAaQBkAGEAdABlACAAYwBsAHUAcwB0AGUAcgAg, which decodes to a comment beginning <# Validate cluster.
+
+Reachability checks. The text NEMESIIS-CMD-BEGIN or NEMESIIS-CMD-END in command output; commands that write to C:\Windows\TEMP\o_ followed by six characters and .txt; and simple arithmetic such as set /a with two four-digit numbers, used to prove code runs.
+
+The in-memory loader. sqlps.exe running a very large, heavily obfuscated PowerShell script that first tampers with AMSI (the Windows interface that lets security tools scan scripts) and then loads shellcode into its own memory without writing an executable to disk. Script block logging records this.
+
+The Cobalt Strike beacon. The loader’s configuration injects the beacon into werfault.exe (Windows Error Reporting) on 64-bit systems, so look for werfault.exe running with no crash to report and making outbound web connections. The 32-bit setting uses svchost.exe -k wksvc, so look for that command line started by an unexpected parent. The beacon polls paths under /Swagger/ and sends an outdated Firefox 3.6 browser string, which is unusual on a modern network.
+
+Privilege escalation. A named pipe whose path ends in \pipe\spoolss and starts with 32 hexadecimal characters, a print-spooler technique for moving from the application pool account to SYSTEM.
+
+Ransomware. Executables named svchost. plus five random characters in C:\Windows\System32. The real service host has no such name.
+
+Network. Outbound connections from the web server to the addresses in the IOC file or to the 38.33.137[.]0/24 range, outbound TCP port 4999 from PowerShell, and connections to port 21053 on the campaign's server.
+
+In the IIS logs
+
+The exploitation request is a weaker signal, but it is worth searching the IIS logs for:
+
+A request path containing a cookieless-session token such as /(X(A))/, followed by a query that starts immediately after a .. segment.
+
+A request path over about 260 characters with runs of three or more dots between segments (/.../).
+
+URL-encoded Unicode quote characters (%E2%80%9C, %E2%80%9D, %EF%BC%82) and line separators (%E2%80%A8, %E2%80%A9) in the path.
+
+Requests that reference WinSxS ASPX files through the URL. The WinSxS directory name varies by build, so expect several attempts with different directory names from the same source."
+9cc5fcbd70c7,9cc5fcbd70c7,2026-12-09 15:41 UTC,Vulnerabilities & Patching,Bitdefender,Dark Reading,AI Security; File Security,Article,Linux Bug Enables Sandbox Escape in Claude Cowork,https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork,,
+d3a087c6600d,d3a087c6600d,2026-12-09 14:38 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Help Net Security,AI Security; Code Security; Endpoint Security; File Security,Article,Zenity runs AI agent skills in a sandbox to catch malicious behavior,https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/,"Security teams receive a verdict supported by traceable evidence, associated threat intelligence, a breakdown of the attack chain for each phase and a plain-language summary of...","Zenity has expanded AI agent supply chain security capabilities with the addition of Detonation Chamber to its platform and enhancements to its Software Package Protection. These advancements help enterprises assess the security risks of AI agent skills before use and prevent the installation of malicious and vulnerable software packages.
+
+AI agents are changing the nature of software supply chain risk. In traditional software development, dependencies can be evaluated and tested before deployment. AI agents can load skills, call tools and install software packages within a single session. They can introduce new dependencies and act on them before traditional security reviews can take place. Zenity addresses these challenges by bringing supply chain security controls directly into the AI agent lifecycle.
+
+Unlike static scanning approaches that examine the contents of a skill, Zenity’s Detonation Chamber evaluates how a skill behaves when executed by a real AI agent in an isolated environment. This allows security teams to identify potentially malicious behavior that static analysis may miss. Zenity’s Software Package Protection, which already blocks known malicious packages, now also prevents the installation of package versions with known vulnerabilities based on organizational security policies.
+
+“We are witnessing a new type of malware in the enterprise that leverages AI agents already deployed inside your perimeter as a command-and-control vehicle,” said Ben Kliger, CEO of Zenity.
+
+“These agents can read from and write to components such as skills, MCPs, documents and web pages, and those components can be compromised with malicious content. Enterprises need to rethink the boundaries of supply chain security as AI agents increasingly operate autonomously. Securing an agent means securing not only the agent itself but also the components it acquires and relies on throughout its lifecycle.”
+
+Detonation Chamber evaluates AI agent skills across three phases: installation, loading and use. It monitors processes, file activity, network communications, tool calls and interactions with large language models (LLMs). Security teams receive a verdict supported by traceable evidence, associated threat intelligence, a breakdown of the attack chain for each phase and a plain-language summary of observed behavior.
+
+Built on the technology powering AI Total, Zenity Labs’ free threat intelligence service announced in August 2026, Detonation Chamber brings behavioral skill analysis into the Zenity platform with additional enterprise features, including:
+
+Privacy and access controls: Private skill evaluations within an organization’s Zenity account, with role-based access to submissions and reports.
+
+Governance and auditing: Audit trails for all skill uploads and report access to support governance and risk management requirements.
+
+Workflow integration: API access to incorporate skill evaluations into engineering workflows and programmatically assess new or modified skills.
+
+Threat intelligence integration: Optional integration with an organization’s existing Socket threat intelligence.
+
+Expanded Software Package Protection allows organizations to create custom policies based on vulnerability severity, specific CVEs, risk scores and recommended actions. These policies apply to both software packages and their dependencies. Security teams can choose to detect policy violations or prevent installations, with findings identifying the affected packages, associated vulnerabilities and supporting threat intelligence.
+
+Together with Zenity’s existing MCP Gateway, which governs the tools AI agents call, Detonation Chamber and Software Package Protection provide enterprises with a unified approach to securing AI agent skills, tools and software dependencies."
+07a3479a0e02,07a3479a0e02,2026-12-09 13:00 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Check Point Blog,Email and Collaboration Security; Identity Security Posture Management,Article,ChameleonKit Tailors Phishing Pages to Corporate Mailboxes and Makes Them Harder to Investigate,https://blog.checkpoint.com/security/chameleonkit-tailors-phishing-pages-to-corporate-mailboxes-and-makes-them-harder-to-investigate/,"Check Point Exposure Management brings external threat intelligence together with asset, identity, vulnerability, and security control context","ChameleonKit can make credential theft look like an ordinary login problem.
+
+A recipient reaches a familiar-looking email sign-in page, enters a password, and receives an error. The kit allows another attempt before redirecting them elsewhere, potentially to the real provider. Behind that sequence, its code reports submitted credentials and requests that the visitor be blocked from returning to the phishing content.
+
+For investigators, the same link may lead to a different experience entirely.
+
+Check Point Exposure Management researchers examined the framework in the new report, No Malware Required, Part 2: Inside the ChameleonKit Behind the Fake Adobe Reader Lure, identifying more than 186 deployments associated with 144 email recipients across 128 domains. Approximately 120 domains appear to belong to legitimate organizations across government, defense, finance, manufacturing, technology, hospitality, healthcare, and professional services.
+
+hese are deployment and apparent-targeting findings, not confirmed compromises.
+
+Key Takeaways
+
+The lure adapts to the recipient. ChameleonKit selects from 25 provider-specific templates or generates a company-branded fallback.
+
+The framework extends earlier Adobe-themed activity. Shared artifacts connect credential phishing with pages delivering ScreenConnect.
+
+Visibility changes after submission. Blacklisting and redirects can prevent investigators from reproducing the original experience.
+
+The observed footprint is incomplete. Researchers linked 66 malicious domains to one visible component, while important functionality remains server-side.
+
+Reuse spans multiple campaigns. Activity extends from late 2025 through much of 2026, possibly involving multiple operators.
+
+Figure 1. Observed deployments and infrastructure do not establish successful credential theft.
+
+The Investigation Began With a Different Destination
+
+In Part 1 of No Malware Required, researchers examined Adobe-themed pages that encouraged recipients to install genuine ScreenConnect clients. A legitimate remote monitoring and management tool became the destination behind a fake document-viewing requirement.
+
+That investigation also identified connections to a credential-phishing kit. This follow-up examines that framework in depth.
+
+The links include encoded infrastructure references, redirect helpers, bot-trap functionality, and elements of the Adobe interface. Earlier observations of the ScreenConnect workflow date to October 2025, supporting an evolving or reused framework.
+
+The familiar document lure remains useful. What changes is the next step: instead of downloading a remote-access client, recipients can be directed toward an imitation of their email login.
+
+The Kit Works Out Which Login to Show
+
+The recipient’s email address is already available to ChameleonKit through a link parameter. The kit uses it to prefill the page and determine which interface to impersonate.
+
+First, it checks domains and subdomains. It then examines mail exchange records, which indicate where the domain receives email. Recognized patterns select templates covering Microsoft interfaces, hosted email services, webmail platforms, and telecommunications-branded mailboxes.
+
+An unfamiliar provider does not necessarily break the flow. The fallback retrieves the company’s logo and a screenshot of its website, then personalizes the page title.
+
+Figure 2. The recipient’s address helps determine the phishing page presented.
+
+This makes the framework reusable across organizations with different mail systems. Operators can supply a target address and let the kit assemble a relevant-looking authentication request.
+
+The Error Message Keeps the Interaction Going
+
+The password error is part of the recovered credential-collection flow.
+
+A shared Telegram reporting function sends the submitted email address, password, provider tag, and client IP. The password field clears, an error appears, and the page permits a second submission.
+
+After the second attempt, the kit requests that the visitor’s IP address be added to its exclusion lists. It then redirects toward a legitimate Adobe document, the real provider login, or the recipient’s email domain.
+
+Figure 3. The two-submission flow ends with blacklisting and redirection.
+
+The recovered bot tokens and related chat identifiers appeared inactive. The analysis establishes the reporting mechanism, rather than confirming ongoing delivery through those channels.
+
+The exit sequence still has an important consequence: reporting the URL does not guarantee that another visit will reveal the same evidence.
+
+Investigators May Meet the Gate Instead
+
+ChameleonKit attempts to control who reaches its phishing pages before credentials are entered.
+
+Browser fingerprinting, automation checks, JavaScript challenges, and CAPTCHA help assess visitors. Four exclusion files contain 388,182 IP-address and network-range entries. Additional checks examine user agents, visit counts, developer tools, and geography.
+
+Flagged visitors can encounter an “Under Construction” page while resource-intensive traps consume browser capacity.
+
+These controls do not establish that every scanner is blocked. They explain why an apparently harmless page, failed revisit, or stalled browser may provide an incomplete view.
+
+The infrastructure reinforces that visibility problem. Researchers identified 66 malicious domains exposing the kit’s /pages/github/index.html component, across likely repurposed websites, older domains, and potentially campaign-operated hosting.
+
+Important PHP functions remain server-side and may require specific parameters or session state. The visible domains therefore represent only part of the potential footprint. Infrastructure diversity supports reuse across campaigns and possibly multiple operators, without establishing a single coordinated operation.
+
+Following the Framework Beyond One Link
+
+ChameleonKit’s changing presentation makes repeated code artifacts, provider-routing behavior, verification steps, and reporting patterns valuable for connecting deployments.
+
+Security teams also need to connect those findings with account activity. An unavailable phishing page does not establish that credentials were never submitted or that access remains secure.
+
+Check Point Exposure Management brings external threat intelligence together with asset, identity, vulnerability, and security control context. It helps teams assess relevant phishing activity, investigate potential credential exposure, and coordinate appropriate responses.
+
+Read the full report for the technical analysis, indicators, and hunting strings.
+
+Schedule a demo to see how Check Point Exposure Management turns threat intelligence into prioritized action."
+ad5b7acdad17,ad5b7acdad17,2026-12-09 18:10 UTC,Vulnerabilities & Patching,Bitdefender,The Hacker News,File Security; Vulnerability Management; Server & Workload Protection,Article,Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root,https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html,"Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host...","Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.
+
+The escape worked in gVisor's default configuration, and the last fix was shipped last week.
+
+Operators who run untrusted containers on gVisor should move to release-20261130.0 or later, the researchers say. They have also reported a way around one of the earlier fixes, and that second report was still under review as of yesterday.
+
+Rather than let a container talk to the host's Linux kernel, gVisor puts its own application kernel, called the Sentry, in the way. The Sentry intercepts the container's system calls and handles them in userspace, never passing one through to the host. The design targets code an operator cannot trust, from customer workloads on shared infrastructure to code that AI agents write and run.
+
+Three of the four bugs sit in systrap, the default component gVisor uses to intercept those system calls, and the fourth in DirectFS, a default feature that lets the sandbox work on host files directly, the team's technical analysis says.
+
+One bug leaves writable memory in place when the setup of a helper thread fails. Another trusts an unchecked result when the sandbox identifies a newly created helper process. A third lets two owners hold the same seccomp notification handle. The fourth opens a writable handle to a host file before checking what kind of file it points at.
+
+In the team's test, the chained bugs gave the researchers' test image read and write access to the host's root disk. The attack needed, in the write-up's words, ""No special flags or additional configuration.""
+
+The result comes from the researchers' own lab. No attacks using the bugs have been reported, and no CVE identifiers for them have appeared in public records as of today, although such escapes generally qualify for CVEs under the project's own policy.
+
+The chain affects releases release-20261019.0 through release-20261109.0, according to the write-up. The fixes are recorded in the project's release notes:
+
+Affected: release-20261019.0 through release-20261109.0, published October 22 to November 11
+
+First fix: release-20261116.0, published November 17, patched the DirectFS bug
+
+Recommended: release-20261130.0, published last week, patched the three systrap bugs and blocks the chain, the researchers say
+
+An update has to carry the whole installation: the runsc binary, its containerd shim, and the sidecar binaries that ship alongside them. Updating is the only remedy the researchers offer. They give no interim workaround and no detection guidance.
+
+Under the project's policy, a pinned release date receives backported fixes for security issues that cross the sandbox boundary. Pinning one exact build means the install never receives them.
+
+The researchers also say the earliest fix is incomplete: they found a way around the DirectFS patch and filed a second report the same day the fixed release shipped last week.
+
+What the new bug allows, which releases carry it, and whether it has been fixed are not established. The project has shipped two further releases since, the most recent today, and neither change list names the pull request behind the DirectFS patch.
+
+The findings extend beyond self-managed servers, as major cloud services build on the same technology. Google's GKE Sandbox uses gVisor to isolate untrusted workloads, according to its sandbox documentation, and the company identifies the first generation of Cloud Run's execution environments as gVisor-based.
+
+Whether any of those services ran affected builds is not established, and no Google Cloud security bulletin had referenced the research as of yesterday.
+
+Taisic Yun, a researcher at Theori, found and reported the bugs using the company's Xint platform, which the company's website describes as AI-powered. How much of the work the platform did on its own is not disclosed.
+
+The fourth bug was not new ground: Xint says a similar DirectFS issue had already been reported by Mohammed Hanan M T P and Parsa Babadi, and its own report of that bug was treated as a duplicate.
+
+It is not the first host-root escape reported in gVisor this year. A separate flaw, CVE-2026-96812, disclosed on September 25 in a GitHub advisory, allowed an attacker who could deploy a container image to reach root on the host via a device node."
+4a6c9bc86d8f,4a6c9bc86d8f,2026-12-09 12:17 UTC,Product & Roadmap,Bitdefender,Help Net Security,AI Security; Container Security; File Security,Article,Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents,https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/,"Building on MaaS, new technology preview AI gateway capabilities standardize API request and response translation across supported providers, freeing developers from maintaining...","Red Hat has announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The release introduces OpenShell for isolated agent execution, expands AI gateway capabilities to govern business tools and external models and debuts AI service provider enhancements including multi-cluster Models-as-a-Service (MaaS) capabilities to turn distributed infrastructure into governed, multi-tenant AI services across the hybrid cloud.
+
+As organizational AI evolves from passive chatbots to autonomous systems that can execute multi-step workflows, platform teams must now connect agents with core business systems without surrendering governance, security or resource efficiency. Red Hat AI 3.6 is designed to meet the dynamic needs of modern IT teams by embedding hard execution boundaries, identity delegation and inference optimization directly into enterprise infrastructure.
+
+What is Red Hat AI 3.6?
+
+Red Hat AI 3.6 expands platform capabilities to serve as an integrated control plane for large language models and agents across hybrid environments. OpenShell, introduced as a technology preview, runs existing agent frameworks inside isolated execution environments, keeping autonomous actions strictly within administrative boundaries. To govern connections to enterprise data and tooling, MCP Gateway reaches general availability to screen traffic and validate access, paired with full MCP server lifecycle management.
+
+To simplify model operations, Red Hat AI 3.6 further unifies governance across self-hosted and external models with enhancements to Model-as-a-Service (MaaS) – introducing built-in guardrail integration, a self-service user portal for discovering and consuming models, and a new user interface for external model registration (technology preview). MaaS applies consistent access controls, usage tracking and rate limits across an entire model estate. Building on MaaS, new technology preview AI gateway capabilities standardize API request and response translation across supported providers, freeing developers from maintaining bespoke integrations.
+
+To meet rising compute demand, Red Hat AI 3.6 brings batch inference and prefill-decode disaggregation to general availability through llm-d, and extends intelligent inference scheduling to Amazon EKS, alongside Red Hat OpenShift and additional supported Kubernetes platforms. Multi-tenant governance through MaaS enables platform teams to manage access controls, usage tracking and rate limits across teams and workloads.
+
+For telecommunications providers, cloud service providers, sovereign AI providers and large enterprises operating across regions, new AI service provider enhancements, available as a technology preview, turn distributed Red Hat OpenShift infrastructure into a single multi-cluster MaaS behind common model endpoints.
+
+Providers can publish models to a fleet of clusters, onboard organization administrators through subscriptions, who can then onboard model users, enforce geo-fencing and cross-cluster access policies and record usage by organization, organization user and model – while retaining full control over infrastructure, workload placement.
+
+Why does Red Hat AI 3.6 matter?
+
+AI agents operate at a different scale than traditional applications by holding live credentials, invoking APIs,modifying production states and generating continuous streams of model prompts and tool calls.. When individual agents rely on bespoke tool connections, fragmented access controls and isolated serving infrastructure, each new workflow compounds operational risk and architectural sprawl.
+
+Red Hat AI 3.6 addresses these challenges by paving a standardized path to agentic AI at scale, without sacrificing existing security practices or requiring a proprietary stack. By combining infrastructure-level sandboxing in OpenShell, governed tool connectivity with MCP Gateway and distributed inference with open community collaboration, organizations retain freedom of choice over models, frameworks and deployment footprints wherever they exist across the hybrid cloud.
+
+Underneath every agent action is an inference call. Red Hat AI 3.6 strengthens that foundation with generally available batch inference, prefill-decode disaggregation and expanded platform support.
+
+“Autonomous agents introduce a fundamentally different security challenge: they don’t just generate text—they hold credentials, execute code and take live action across core business systems. Giving an agent unchecked autonomy without hard infrastructure boundaries is a non-starter for the enterprise,” said Joe Fernandes, VP and GM, AI Business Unit, Red Hat. “With Red Hat AI 3.6, we are solving this at the platform layer—giving IT and security teams isolated execution sandboxes, strict identity delegation, and verifiable guardrails running on distributed inference so they can scale agents safely without sacrificing performance or control.”
+
+Key takeaways
+
+Operational control for autonomous agent execution: Technology preview of OpenShell provides isolated sandboxes and delegated identities, establishing infrastructure-level boundaries to prevent unauthorized actions across enterprise systems.
+
+Write once, route anywhere: Generally available external model registration in MaaS unifies model governance, while AI gateway capabilities abstract provider-specific APIs behind a single interface.
+
+Multi-cluster inference across distributed sites: Technology preview of multi-cluster inference routes requests across sites based on site conditions, data-residency policies and access controls across clusters.
+
+Production-grade inference at scale: Generally available batch inference schedules background workloads onto spare GPU capacity alongside live interactive traffic, and prefill-decode disaggregation reaches general availability on OpenShift with NVIDIA over InfiniBand for optimized large-model serving. Intelligent inference scheduling, already generally available on Red Hat OpenShift and supported Kubernetes platforms, now extends to Amazon EKS
+
+Inspectable safety and repeatable evaluation: General availability of the evaluation gallery and scheduled adversarial red-team testing in the evaluation hub provide reproducible, dated records to satisfy compliance audits prior to release.
+
+Deeper details
+
+Agent execution and isolation: OpenShell evaluates and runs agents inside isolated runtime sandboxes featuring delegated identities, browser-based administrative controls, and support for disconnected deployments.
+
+Model Context Protocol (MCP) tooling: MCP Gateway screens traffic and validates caller identity for routed tools, while tool lifecycle management establishes ownership, version tracking, and tool retirement workflows. The MCP tool registry and catalog provides a centralized repository to discover and publish approved tools.
+
+Automated data grounding and predictive modeling: AutoRAG automates document retrieval tuning, AutoML accelerates predictive model creation from tabular and time-series data.
+
+Advanced inference serving and memory management: llm-d batch inference schedules background workloads onto spare GPU capacity alongside live interactive traffic, while disaggregated inference optimizes deployments by separating prompt processing and response generation. Inference-aware scheduling in llm-d reaches general availability on Amazon EKS, and speculative decoding with tool calling validation accelerates structured response generation.
+
+Multimodal serving and compliance auditing: vLLM-Omni enters technology preview to serve text, speech, and images through a single unified runtime – significantly reducing latency to optimize real-time multimodal interactions – complementing the evaluation hub’s curated test collections and scheduled adversarial red-teaming.
+
+Developer productivity: Generally available gen AI studio and Workflow Navigator (technology preview) streamline prompt experimentation and workflow orchestration, accelerating how developers build and iterate on AI applications.
+
+Inference and agent observability: End-to-end metrics, traces and logs across vLLM, llm-d, MaaS and KServe (GA) with the ability to correlate (technology preview) them paired with 12 new llm-d dashboard panels, gives operators real-time visibility to troubleshoot latency issues. With Agent Observability powered by MLflow, operators can troubleshoot inefficient agent tool calls and audit agent decisions which can help with controlling token costs”.
+
+New AI accelerator readiness: Day 0 support for NVIDIA Vera Rubin architectures and ConnectX-9 networking ensures immediate compatibility and performance readiness as organizations adopt next-generation AI hardware."
 6e2083bed778,928c66a1f8c7,2026-12-08 16:33 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Vulnerability Management,Article,Technical Advisory: Critical Remote Code Execution Chain in TeamViewer Clients (CVE-2026-125690),https://businessinsights.bitdefender.com/technical-advisory-critical-rce-chain-in-teamviewer-clients-cve-2026-125690,"GravityZone customers should watch for Advanced Threat Control alerts that involve a TeamViewer executable, in particular a process that TeamViewer launched, because that is...","[CRITICAL] | CVSS 10.0 | No exploitation reported | Patch immediately
 
 TL;DR
@@ -137,85 +500,6 @@ Disclosure Timeline
 Credit
 
 Taha Siddiqi (@_atomiz_) of TrendAI Research"
-0a94f1d0e9f1,0a94f1d0e9f1,2026-12-04 09:00 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,CSO Online,Email and Collaboration Security,Article,What one political campaign’s inbox says about email security,https://www.csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html,Cybersecurity threats grow during election season,"Cybersecurity threats grow during election season. Political campaigns are particularly vulnerable. One of the main vectors of attack and biggest dangers has been email, because it’s a primary outreach channel that is essentially free to use and read by nearly everyone daily. With the quick pace of campaign messaging and immense output volume, people can be tricked into believing that a campaign email is legitimate.
-
-To show the extent of this threat, our analysis looked at one campaign for a state-level office over 30 days. Mailbox providers reported 550 messages claiming to come from the campaign’s domain. All 550 failed Domain-based Message Authentication, Reporting and Conformance (DMARC), an email security protocol, and they came from 413 overseas IP addresses.
-
-A high security door, left wide open
-
-Because the campaign’s DMARC was in monitor-only mode (p=none), nothing in its policy asked providers to block these messages. Most of the 550s arrived within a few days. Failed authentication from overseas addresses does not prove malicious activity, since misconfiguration or legitimate forwarding can also cause failures, but a burst of this size is a pattern that should lead to further investigation.
-
-A monitoring-only setting (p=none) does check each message and report failures, but it asks providers to take no action. That is the problem: of the 3,756 campaign domains reviewed as of Aug. 21, only 17.9% enforced DMARC. About 82% either had no DMARC record or were in monitor-only mode, so nothing in their policies asked providers to block failing messages.
-
-Two things keep the door unlocked: a misunderstanding of how DMARC works and concern that legitimate emails will be blocked by mistake. Nothing sets a clear expectation that campaigns enforce it, so email security stays largely voluntary, with each organization on its own. And it’s not just election efforts that are facing this problem; it happens with enterprises as well.
-
-Addressing this vulnerability requires clearer expectations for enforcement, set through closer public and private cooperation.
-
-DMARC works, if it’s implemented properly
-
-The tragedy is that the campaign’s DMARC reports showed these failures, yet because it was set to monitor only (p=none), nothing in its policy requested providers to block them. More clearly defined expectations for enforcement, through public/private cooperation, would benefit campaigns and the voting public. Much like seat belts that are left unused, we have the solution; we just need to use it.
-
-Only 17.9% of all campaigns analyzed were in fact “at enforcement”, in other words, locked down properly. More specifically, across the 3,756 political campaign domains in the analysis, 43.6% had no DMARC record at all. Another 38.4% had implemented DMARC but only to monitor (a setting of p=none, which reports authentication failures and takes no action), while only 17.9% were enforcing. Enforcement means publishing settings to quarantine or reject unverified emails.
-
-DMARC enforcement was higher among gubernatorial (31.6%) and U.S. Senate candidates’ domains (30.9%) but was lower among U.S. House (21.7%) and state legislature candidates’ domains (13.3%). Democratic and Republican campaign domains both showed low enforcement rates.
-
-For context, the incomplete enforcement of DMARC extends beyond the political sphere: proper DMARC enforcement is at only 9.09% across the top 10 million domains and 42% among corporate senders, according to our research. Campaign domains are in between, at 17.9%, ahead of the wider internet and well behind business.
-
-DMARC settings
-
-Most phishing attempts start with the sender lying about who they are. When was the last time you received a phishing email that states “I’m a criminal impersonating someone you trust, so please do XYZ”?
-
-That’s what DMARC addresses. Email senders use DMARC to tell receiving mail servers what to do with messages that can’t be verified. There are three actions they can tell recipients to take: none, quarantine or reject. Only Quarantine and Reject ask providers to act on failed messages.
-
-p=none means mailbox providers report the failures but take no action, so failing messages are still delivered. Some providers may still filter messages using their own signals.
-
-p=quarantine means failing messages are routed to spam or junk instead of the inbox. This is one form of enforcement.
-
-p=reject means providers are asked to refuse these messages. This is the other form of enforcement.
-
-AI multiplier effect
-
-AI can impersonate individuals and produce massive volumes of fraudulent emails. AI-driven phishing is three times more effective than traditional phishing, according to a Microsoft report.
-
-This has made the scale of the challenge larger than ever before.
-
-DMARC is a unique solution because it uses a zero-trust check on where an email comes from and AI has a hard time fooling it. It doesn’t look at the message content, only whether the sender is authorized to send as the domain it claims to come from, so AI-produced emails that spoof a protected domain are blocked or sent to spam, no matter how true to life they sound. If that email isn’t really from your bank, it doesn’t really matter what it says – it should never make it into your inbox.
-
-Enterprises and AI agents
-
-Corporate email senders face some of the same issues as political campaigns in terms of the dangers presented by phishing. DMARC scans show their average enforcement rates are higher than typical campaigns, at around 42%, though there is clearly a long way to go to claim victory.
-
-More corporate leaders are aware of the issues with phishing and how to address them, and they have more resources than campaigns. Still, most are not enforcing. The reason?
-
-Misunderstanding of the standard. Many think they are done and move on, leaving the “door” open.
-
-Without the proper approach and solution, locking DMARC down can block good email while letting bad email through. This problem has been solved – pick a highly regarded DMARC vendor and hold them accountable for getting you to enforcement.
-
-Sloppy configuration can lead to “leaks”. Overly permissive policies allow bad actors to scan for the “holes” and still send fake emails as you.
-
-This is especially urgent because of the proliferation of AI agents. Just as many people cannot identify whether emails are coming from their purported legitimate sources, many systems cannot identify whether agents actually represent who they claim. An unverified agent could cause serious breaches by gaining direct access to customer or company data. By learning from the mistakes we’ve made (and continue to make) in email security, we have an opportunity to get in front of the coming epidemic of fake and malicious AI agents.
-
-Public/private collaboration
-
-Industry-wide technical challenges of this magnitude often require government agencies and private industry to work together to find a solution – and hold each other accountable. We did this with seat belts, air travel, credit card transactions, etc. Email has a baseline, with Google, Yahoo and Microsoft requiring DMARC for bulk senders, but only at p=none, so enforcement is still lacking. There is little reason we cannot do this with both email and AI agents. And because this problem affects such a wide range of stakeholders across government and the private sector, coordination is critical.
-
-In aviation, every airline has its own safety team. But the Federal Aviation Administration is responsible for the whole sky and setting the shared rules. Email security doesn’t currently have an equivalent. The National Institute of Standards and Technology (NIST), the Cybersecurity and Infrastructure Security Agency (CISA), and other agencies are primed to help here, they need the resources and directive. In the meantime, each campaign and each company decides on its own patchwork of inconsistent implementations.
-
-No single actor can solve this problem. CISA, which connects government and industry, does recommend that campaigns and other election-related organizations configure DMARC, along with SPF and DKIM to protect their email from spoofing and phishing. NIST is another body that has worked with industry on shared technical standards.
-
-What you can do now
-
-Even without broad industry coordination, there are steps you can take to protect yourself.
-
-Check your own domain’s DMARC policy and move from p=none to enforcement. That’s the simplest fix and doesn’t have to take long with the proper technology and vendor.
-
-Before moving to reject, confirm every legitimate sender is authorized, so that real mail isn’t blocked. For campaigns, there are industry sources where they can check their status.
-
-Moving forward
-
-Protecting email is a straightforward and economically inexpensive fix, but most campaigns have not made it. Companies are further along, though many have not taken steps either.
-
-The current state of email security is the result of this being left to each organization on its own. With AI making impersonation much easier, clearer expectations for enforcement matter more with each election cycle. Standards for email security have historically come from government and industry working together. And that work needs to start before the next vote is taken."
 667fe2bb4033,667fe2bb4033,2026-12-03 15:47 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Bitdefender Business Insights,Endpoint Security; Threat Intelligence,Article,When Trusted Tools Become Attacker Tools: What 8.4 Million Security Events Reveal,https://businessinsights.bitdefender.com/how-trusted-tools-abused-by-cyber-threat-actors,"The report explores the scope and scale of the attacker switch from malware to trusted tools, and which behaviors defenders should watch for","New research reveals that cyber threat actors leveraged legitimate IT tools against more than 1-in-7 organizations during a 2026 analysis. This is a key finding in The Use & Abuse of Trusted Tools, a joint report from Cyentia Institute and Bitdefender.
 
 The report explores the scope and scale of the attacker switch from malware to trusted tools, and which behaviors defenders should watch for. What a tool does, in context, often reveals weaponized use of legitimate tools.
@@ -1482,7 +1766,6 @@ Disclosure Timeline
 2026-03-20 - Vulnerability reported to vendor
 
 2026-11-18 - Coordinated public release of advisory"
-e5f82c158e27,e5f82c158e27,2026-11-17 08:00 UTC,General Security News,Bitdefender,Google News: Trellix,N/A,Article,Outage Notices in the Inbox: What Trellix SecondSight Saw,https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2VKaEVIZ1hHbWd2WG54dEFnX2QtU1p0SmIyY3dCNVh3Ykx0NTRRdlhwcmVuVUVoRWJzMmI4ODY2cHBDRDkwekF1VXF1MDQydklGZklhVXdjTlZNOUEtUzdXSjZrMHh6cm9uNkd3ZVFkemQ4Z0dNbGJqcWNqckM2UHNGR2wxUlhhM3EwUE1XVUlTa1htNUxTWFdOYms?oc=5,,
 062fdcba7798,062fdcba7798,2026-11-16 05:15 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Threat and Exposure Management; Attack Path Prediction; Endpoint Security,Article,Introducing GravityZone Exposure Management: Close Attack Paths Before They're Exploited,https://businessinsights.bitdefender.com/how-gravityzone-exposure-management-closes-attacker-pathways,A sysadmin closes the maintenance window with every Critical and High vulnerability patched,"A sysadmin closes the maintenance window with every Critical and High vulnerability patched. One of the remaining mediums sits on a workstation. The workstation's user has administrative rights on a domain controller and signs into it interactively, so their credential material stays in its memory while the session lasts. On the same subnet, a web service still opens to the internet on a port opened during a migration two years ago. None of these findings is worth escalating on its own. Together they are a route to domain compromise, and automated attack tooling now performs the reconnaissance and chaining between steps faster than any ticket queue moves.
 
 Bitdefender GravityZone Exposure Management is a prevention-first product built to remove those attack opportunities before they are used. It unifies visibility across critical exposures, prioritizes them by the attack routes they create, and reduces the attack surface through hardening.

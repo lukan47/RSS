@@ -92,39 +92,6 @@ Ultimately, the strongest AI SOC platforms will not necessarily be those that au
 The future SOC will not be defined by how many decisions AI can make independently, but by how confidently organizations can trust those decisions.
 
 To see how Arctic Wolf and other leading vendors compare across technology excellence and customer impact, read the full QKS Group SPARK Matrix™ for AI SOC Automation (AI SOC), Q4 2026"
-a0be98a5a6b1,a0be98a5a6b1,2026-12-08 11:18 UTC,General Security News,Arctic Wolf,Help Net Security,Other/General,Article,Arctic Wolf’s new review helps security teams assess quantum risk,https://www.helpnetsecurity.com/2026/12/08/arctic-wolf-quantum-computing-preparedness/,This proactive security review is part of Aurora Managed Detection and Response and provides critical post-quantum readiness alongside 24×7 monitoring from the Aurora Agentic...,"Arctic Wolf has announced the Quantum Computing Preparedness Review, a new posture review solution designed to help organizations build a practical roadmap for the transition to post-quantum cryptography (PQC).
-
-As advances in quantum computing continue and federal agencies call for accelerated adoption of quantum-resistant encryption, organizations face growing pressure to understand where cryptography is used across their environments and how emerging threats could affect their long-term security strategy.
-
-Many widely used encryption methods, including RSA, ECC, and Diffie-Hellman key exchange, are expected to become vulnerable to sufficiently powerful quantum computers. This has raised concerns about “harvest now, decrypt later” attacks, where adversaries collect encrypted data today with the expectation that future quantum capabilities could enable decryption.
-
-The announcement comes as the National Security Agency (NSA) urged National Security Systems owners and operators to accelerate their migration to PQC and as the National Institute of Standards and Technology (NIST) advances adoption of quantum-resistant cryptographic standards. While federal agencies continue to emphasize that current encryption remains secure today, security leaders are increasingly being encouraged to begin planning for the coming transition.
-
-The Quantum Computing Preparedness Review helps organizations translate that guidance into a readiness strategy through education on emerging threats to current encryption standards and the evolving PQC landscape, strategic planning, and implementation guidance tailored to their environment.
-
-“Quantum computing represents one of the most significant long-term shifts in cybersecurity, but it creates a significant planning challenge to enterprises,” said Dan Schiappa, President of Technology and Services at Arctic Wolf.
-
-“Recent federal guidance reinforces the importance of getting started now. Organizations that take steps today to understand their cryptographic exposure, inventory critical systems, and plan for post-quantum cryptography will be far better positioned for the changes ahead. Because the Arctic Wolf Concierge Security Teams understand each customer’s environment, they can turn complex standards into actionable steps that align with the organization’s priorities. The Quantum Computing Preparedness Review gives security leaders a clear path forward, with practical guidance tailored to their environment and priorities.”
-
-Turning quantum readiness into action
-
-Led by a customer’s dedicated Concierge Security Team (CST), the Quantum Computing Preparedness Review helps organizations understand risk, assess readiness, and build a practical transition strategy by helping them:
-
-Understand the quantum threat: Learn how quantum computing differs from traditional computing and why it threatens RSA, ECC, and Diffie-Hellman over time.
-
-Navigate new standards: Gain familiarity with FIPS 203, FIPS 204, and FIPS 205 and the algorithms behind them.
-
-Develop a plan: Establish a readiness strategy that addresses stakeholder alignment, cryptographic inventory, hybrid implementations, vendor alignment, and governance.
-
-Take prioritized next steps: Leave each session with specific actions tailored to the organization’s environment that can help guide its transition to quantum-resistant cryptography.
-
-This proactive security review is part of Aurora Managed Detection and Response and provides critical post-quantum readiness alongside 24×7 monitoring from the Aurora Agentic SOC, all working together to ensure organizations are prepared for post quantum threats and able to defend at machine speed. Customers receive quantum-readiness education and guidance from the security operations partner they already trust, without the need for a separate consulting engagement.
-
-The review is designed to help customers move beyond awareness and begin building a structured approach to quantum readiness. As part of the engagement, CST experts provide context on evolving federal guidance, explain industry timelines, and help organizations evaluate where post-quantum planning should fit within their broader cybersecurity strategy.
-
-The Quantum Computing Preparedness Review builds on Arctic Wolf’s proven approach to security posture improvement through the Concierge Experience. Posture reviews are a core component of the service, helping customers continuously strengthen their security programs through expert guidance tailored to their unique environments and risk profiles.
-
-Arctic Wolf completed more than 74,000 posture reviews in 2025, averaging more than 200 reviews every day and helping customers identify opportunities to improve resilience and reduce risk. With more than 11,000 customers worldwide and more than 200,000 security investigations resolved each week in the Aurora Agentic SOC, the world’s largest commercial agentic SOC, Arctic Wolf brings deep operational experience to emerging cybersecurity challenges such as quantum readiness."
 de8f5f8f1158,12a9114c5574,2026-12-07 18:59 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Compliance Management,Article,Preparing for a Post-Quantum Cryptography World,https://arcticwolf.com/resources/blog/preparing-for-a-post-quantum-cryptography-world/,"Preparing for post-quantum cryptography should happen alongside efforts to reduce data exposure, strengthen asset inventories, and limit the amount of long-lived sensitive...","Last week offered a reminder of how quickly the conversation around quantum security is evolving. Rumors on X falsely suggested AI had cracked RSA-2048, a widely used public-key encryption and digital signature standard built on a 2,048-bit key. Anthropic also published four papers focused on post-quantum mathematics, and the National Security Agency (NSA) called on national security systems to “immediately accelerate” their transition to post-quantum cryptography.
 
 None of that means your encryption suddenly stopped working. Today, RSA remains secure, and Anthropic’s research focused instead on a theoretical quantum attack against the lattice mathematics that underpin ML-KEM and ML-DSA, the NIST standards selected to replace RSA and other public-key cryptography in a post-quantum future. Independent reviewers were quick to note the practical limitations of the work, describing the computational cost required to carry out the attack as “galactic.”

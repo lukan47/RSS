@@ -1,4 +1,47 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+daeab84eec6d,daeab84eec6d,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Network Security,Article,Stellar talent and a world-class network at the Brooklyn Paramount,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/stellar-talent-and-a-world-class-network-at-the-brooklyn-paramount.html?source=rss,"In the Brooklyn Paramount, that meant rethinking the entire technology foundation","The Brooklyn Paramount was rocking last month, as Sting ran through a rousing mix of Police hits and solo gems. But it takes more than an 18-time Grammy winner and spellbound fans to make a spectacular night of entertainment.
+
+In the Brooklyn Paramount, that meant rethinking the entire technology foundation. And doing it with respect for a 1928 venue so iconic that even Sting expressed awe as he gazed up at the soaring eight-story high-ceiling and dazzling Art Deco décor — from a stage that once welcomed his own heroes, including Ella Fitzgerald, Miles Davis, and Buddy Holly.
+
+But today, a nearly 100-year-old space must ensure cutting-edge entertainment. To that end, the Brooklyn Paramount is among the many success stories of a 10-year partnership between Live Nation and Cisco.
+
+“The Brooklyn Paramount is an amazing, historic, and opulent place to see a show,” said Anne Ristau, Cisco’s head of global sponsorships. “If only these walls and chandeliers could talk. But state-of-the-art sound is only part of the show. Connectivity, network observability, digital resilience, all of these technologies are part of the elevated fan experience and venue operations in the digital age.”
+
+Starting with the fan
+
+Jon Glickstein, senior vice president of enterprise partnerships for Live Nation Entertainment, was among the leaders of a pre-show media tour and fireside chat focusing on the venue’s upgraded technology. He praised a decade-long Cisco partnership that has elevated fan experiences at the Paramount and more than 100 other U.S. venues.
+
+“We always start with the fan,” Glickstein said. “What is going to make the fan experience better? And what's going to help our business to better serve the fan during that experience? From a fan perspective, it’s invisible. It all just works.”
+
+Glickstein went on to detail just how that fan experience plays out:
+
+“The technology underlies the entire fan experience from start to finish,” he said. “From the moment they enter the venue scanning their tickets, to buying merchandise and concessions, it’s all cashless. Once the show starts, they can share pictures and videos with their friends and family. Cisco technology is the foundation of that seamless, enjoyable experience.”
+
+A key topic of discussion was the unique challenges of reworking such an iconic structure. “One of the biggest challenges is that this is a historic building,” said Rob Neumann, who leads technical strategy for Cisco’s Global Sponsorship team. “We needed to take that into consideration at every stage. The Wi-Fi access points, for example, are either hidden or blend into the surroundings. And the wiring was quite challenging, considering the 100-year-old walls.”
+
+Seamless connectivity in a nearly century-old venue
+
+Those nearly hundred-year-old walls and their thick iron and steel foundations do their best to interfere with wireless signals, so Wi-Fi is essential. Cisco helped make the Brooklyn Paramount among the first venues of its kind to adopt Wi-Fi 7.
+
+“A lot of care has gone into our discussions with the Cisco team,” said Larry Wethers, Live Nation’s head of venue services, who oversees more than 140 U.S. venues. “If I'm a guest coming into the venue, I want to just pull out my phone, tap quickly and have everything supported with that great wireless connectivity.”
+
+That support includes meeting surges in network traffic as crowds share their experiences. “Everybody is taking selfies and uploading videos at once,” said Neumann, “and we take a lot of pride in meeting that demand, securely. Because that ultimately is the backbone of the memories that keep people coming back.”
+
+Essential Wi-Fi 7 coverage begins even before fans enter the venue, Matt Swartz, a Cisco distinguished engineer, pointed out.
+
+“It’s a seamless, frictionless networking experience from the minute that you're outside the venue queuing up to come in,” he said. “And then that continues inside through Open Roaming and Cisco Spaces.” As for the network itself, what were once disparate elements are now integrated.
+
+“Historically, the production, the back of house network and the front of house network were like ships in the night,” said Swartz. “Here everything’s on the same network, so they’re not fighting each other. But they are still segmented. That’s for security purposes.”
+
+It all comes down to a partnership that continues to expand, encompassing venues of all sizes and massive festivals like BottleRock Napa Valley and Sea.Hear.Now. Moving forward, Ristau predicts, new technologies and a trusted partnership will continue to deepen that great fan experience.
+
+“The Cisco partnership with Live Nation is unique in that music is a universal passion point,” she said. “It crosses cultures and country boundaries. And we get to see our technology playing a critical role, whether it’s a large festival, an intimate amphitheater, or a major touring artist.”
+
+“When you get to work with somebody over that many years,” Ristau added, “they can bring us challenges and ideas. And there’s an openness and trust for them to say, ‘Hey let’s try that. Let’s figure it out.”
+
+As Sting and his stellar band tore through hit after hit — including “Message in a Bottle,” “Every Breath You Take,” “An Englishman in New York,” and “Fields of Gold” — it seemed as if the entire crowd was recording videos at once.
+
+Invisible to all, the network made it possible."
 aa5304368e24,aa5304368e24,2026-12-08 21:47 UTC,Vulnerabilities & Patching,Cisco Security,Talos Intelligence,Vulnerability Management; Server & Workload Protection,Article,Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities,https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/,"Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as...","Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as ""critical.""
 
 Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.

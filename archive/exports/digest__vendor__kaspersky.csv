@@ -1,4 +1,107 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+2484333127fc,2484333127fc,2026-12-09 13:49 UTC,General Security News,Kaspersky,Kaspersky Blog,AI Security; Mobile Security; Network Security,Article,"Modifying smart-home devices with AI agents: benefits, risks, and precautions | Kaspersky official blog",https://www.kaspersky.com/blog/diy-iot-hacking-using-ai/58880/,We include them as illustrations only – and can’t recommend installing them or guarantee that the versions available when you read this article are safe,"Smart devices at home can be both a delight and a frustration. It’s nice to find a movie on your smart TV with a voice command, or vacuum the house with a couple of taps on your phone. But there’s a flip side: half your TV’s home screen might be taken up by ads, and the TV itself keeps tabs on you. And when manufacturers stop supporting older devices or go out of business altogether, the gadgets you’ve already bought can be rendered unusable.
+
+Bringing unsupported devices back to life or substantially changing how they behave used to require serious programming skills and plenty of time; most users simply put up with the problems. In 2026 – that changed. You can fix a stubborn device with the help of an AI coding agent. It works even if you have no experience, and takes just a few days.
+
+The benefits are tangible: your TV runs faster, abandoned devices come back to life and smart home components finally start talking to one another. But the downsides can be just as real: a gadget gets bricked, your AI service account gets blocked for “hacking activity”, or a device stripped of unwanted ads stops receiving manufacturer updates. And if you’re trying to get rid of intrusive ad tracking on your TV or set-top box, you could end up with something worse instead: a proxy server routing other people’s traffic through your home network, or a DDoS bot. So are these modifications worth attempting? Let’s look at the pros and cons.
+
+New rules for the Internet of Things
+
+It’s always been possible to figure out how consumer gadgets work under the hood; the only unknown was how much effort it would take. Coding agents such as Claude Code and OpenAI Codex cut the workload considerably by speeding up analysis and automating code writing. Third-party open-source add-ons such as REA (Reverse Engineer Anything) also play a major role. They connect AI agents to professional decompilers – such as Ghidra and IDA – allowing AI to analyze applications and firmware on its own without any access to their source code.
+
+Sometimes the whole request fits on a single line. One user sent Claude Code their TV’s model number and asked it to hack the device. According to the user, the agent removed ads and unnecessary preinstalled software, and the interface became faster. Others, however, got nowhere with a brief “hack my TV” prompt, and had to explain the task in more detail.
+
+You don’t even have to run an AI agent yourself: popular modifications quickly become GitHub projects. The wave of interest in tinkering with smart TVs has spawned numerous projects, such as cleanyourtv and dumbtv. They remove ads and tracking from Android-based TVs and replace their cluttered home screens. Some projects consist of scripts; others provide instructions for an AI agent to follow.
+
+Ways to modify smart devices
+
+All these “mods” (modifications) for IoT gadgets can be broadly divided into three levels of complexity – and the deeper you go, the greater the risk that something will go wrong.
+
+Level one – reconfiguration. Many Android TV and Google TV devices have a developer mode, which lets you manage installed applications from a computer. The AI connects to the device, identifies which preinstalled packages handle ads, telemetry, and “recommendations”, disables them, and installs a simpler home screen. The firmware remains unchanged, and a factory reset (provided it’s available in the TV’s menu) rolls back the modifications.
+
+Level two – negotiation. The AI agent studies how the manufacturer’s app or cloud service communicates with the device. It decompiles the mobile app or the device firmware, or examines captured network traffic to reconstruct the communication protocol. If the AI manages to figure out the protocol and authentication mechanism, it writes its own program that can run on a computer on your home network and emulate the manufacturer’s server. The result is a local control system that can include Home Assistant integration, replace a manufacturer’s defunct internet server, and become part of your smart home.
+
+Level three – reworking. The AI doesn’t just analyze the smart device’s firmware – it modifies it: unpacking it, finding the relevant functions, proposing a specific patch, and writing tools to apply and test it. This can fix specific firmware bugs – or brick the device permanently.
+
+At every level, AI handles the legwork: reading obscure code, documenting findings, and writing scripts. Decisions that call for common sense and an assessment of the consequences, however, remain for a human to make.
+
+Recent examples of IoT hacking
+
+All the examples below are projects published by enthusiasts modifying popular devices. The descriptions of the results are based on their authors’ accounts – we haven’t reproduced these projects or audited their code. We include them as illustrations only – and can’t recommend installing them or guarantee that the versions available when you read this article are safe.
+
+Smart TVs and media devices
+
+Cleanyourtv came about after its author asked Claude Code to tidy up their parents’ Xiaomi TV. The tool connects to a TV over Wi-Fi, disables unnecessary preinstalled software on Android TV and Google TV devices, and installs an Apple-TV-style home screen. No root access required.
+
+Dumbtv tackles ads, automatic content recognition (ACR – which tracks what you watch), and updates you never asked for. It includes a DNS filter that runs on the device itself, and a script for restoring the original state. The filter blocks ads and telemetry (good), and also Fire OS updates (bad). The project has been tested on Fire TV Edition sets, as well as a range of Sony, TCL, Philips, Hisense, and Xiaomi models.
+
+Tv-detox offers a prompt for an AI agent that emphasizes cautious actions, along with a lightweight launcher.
+
+A TCL Google TV makeover: the author disabled 25 preinstalled applications, cut the home screen’s memory usage from 192 to 83MB, and built a new launcher.
+
+A projector costing 35 US dollars that was a little too chatty with its manufacturer. Its owner noticed suspicious traffic within minutes of connecting it to their home network. After gaining root access, they used Claude Code to analyze the preinstalled applications generating the traffic, and then disabled five suspicious packages – after which the suspicious DNS queries stopped.
+
+Bringing abandoned devices back to life
+
+A Samsung washing machine regained its lost remote control functionality after about two hours of work with Claude. Transferring settings to the dryer so it could configure itself automatically also became possible again. The firmware wasn’t changed, and the project’s source code is open.
+
+A Hello Sense sleep monitor, which hadn’t worked since its manufacturer’s servers shut down in 2017, now uses a recreated local server based on Hello’s published source code and a restored iOS app. Along the way, Claude did brick one sensor by flashing it with the wrong firmware, but the device was successfully recovered.
+
+Apple AirPort routers: Apple discontinued support for these devices, but Codex helped create an alternative AirPort management utility. The work took four or five days.
+
+Local control of your smart home
+
+A DEWENWILS smart plug for a pool pump lost both its Google Home connection and its community-built integration. In about three hours it gained local Home Assistant integration.
+
+Lutron Caseta lighting: Claude Code was given a 433MHz receiver, after which the agent decoded enough of the radio protocol to make different Lutron product families work together and control lights directly without a central controller.
+
+Bosch smart cameras, which have no public API, gained Home Assistant integration created mostly with Claude Code.
+
+Fixing bugs the manufacturer doesn’t care about
+
+Ubiquiti EdgeRouter: in firmware the project’s author describes as abandoned, an AI-created binary patch of just eight bytes fixed a DHCP relay bug that was causing a flood of duplicate requests to reach the server.
+
+What about the risks?
+
+Before experimenting with your device, take a close look at the risks involved. Here are the main ones:
+
+Bricking devices. Agents make mistakes: they may disable a package the system needs, or install firmware for a different hardware variant. One user has already bricked an Android TV with Claude. Level-one changes can usually be undone with a factory reset. At level three that may no longer be possible.
+
+Getting your AI service account blocked. To an AI provider’s safeguards, a request to “decompile this firmware” may look like preparation for a cyberattack. During the recent wave of TV modifications, 404 Media reported that AI systems were refusing such requests, while one Codex user described being blocked for “cyber abuse”. OpenAI later said the blocks were mostly mistakes. But filters change quickly, so the situation may vary from day to day.
+
+Losing features. Lists of software to remove often include the manufacturer’s update service alongside advertising components. As a result, the device stops receiving security fixes. Casting from other devices, voice control on the remote, HDMI-CEC, or app stores may also stop working.
+
+Opening new security holes. A homemade server or integration is code whose security is unlikely to have been checked by anyone. An open port or unauthenticated access on your home network creates another opportunity for an attack.
+
+The agent as a software installer. Some projects suggest simply giving an AI agent a link to a repository and allowing it to follow the instructions. But that means the agent is carrying out a stranger’s instructions while having access to devices on your home network. And that opens up another route for malicious instructions.
+
+Tools with a malicious payload. Enthusiasts mostly publish their projects on GitHub, which has recently seen plenty of lookalikes and fakes. In the summer of 2026, around 10 000 repositories were found copying legitimate projects, complete with commit histories, contributor lists, and descriptions – but adding a link to download a Trojan. Popular projects are precisely what attract these imitators, and an agent searching for the “right tool” could easily pick the wrong one.
+
+Firmware with a nasty surprise. Malware in third-party firmware – and even in official firmware – has become a grim fact of life for Android. TV boxes infected out of the box are openly sold on online marketplaces, smart devices are recruited into botnets, and this summer our experts discovered malware… for Android-based car head units distributed through the standard firmware update service! A modified firmware image from a forum or unknown repository could contain the same nasty extras: proxyware and ad-fraudware, DDoS bots, or something even worse.
+
+Disrupting devices that affect physical safety or privacy. Cars, alarm systems, smart locks, garage doors, heaters, pool equipment, baby monitors, IP cameras, and even robot vacuums and lawn mowers call for far greater caution than a TV. A botched TV modification might cost you an evening. A mistake in an alarm or heater integration could cost you much more. It’s best not to modify these devices unless you really have to. If you do, test every possible operating mode thoroughly, and run tests while someone is nearby who can quickly spot a failure.
+
+Precautions for those ready to experiment
+
+Check the law. Rules differ from country to country. In the EU, for example, decompiling software to achieve interoperability is permitted under certain conditions. Other countries may impose stricter limits. In any case, the manufacturer may void the warranty or refuse to service the device.
+
+Make sure there isn’t an easier way. As PCWorld reasonably points out, custom launchers officially available in application stores for Google TV, private DNS servers that filter ads, or ad and tracker blockers such as Pi-hole can handle some of your tasks without complicated firmware tinkering.
+
+Plan your way back. Many devices won’t let you copy their firmware, so the main question is: is there any way to recover the device at all? For level one that means a factory reset; for level three – installing an official firmware image or entering recovery mode. Understand the procedure before you start experimenting, export settings where possible, and have the AI record every change along with a command to undo it. If you can’t find an accessible way to revive a device – don’t even start flashing it.
+
+Check every tool. Don’t install tools just because an AI recommends them. Make sure you’re looking at the official repository: check its owner and exact address against links on the developer’s website. Then look into the maintainers’ track records, activity in the Issues section, and independent reviews. The number of stars alone proves very little.
+
+Isolate your working environment. Run the agent and tools in a virtual machine or on a spare computer. Restrict their access to personal files, shared folders, credentials, network storage, and other devices on your home network that they don’t need for their work. Use a reliable security solution. If you’re using a virtual machine, install it both inside the VM and on the host system. We recommend Kaspersky Premium.
+
+Put the device you’re flashing and the computer running the agent on a separate segment of your home network – for example, connect them to a guest network, or create a separate Wi-Fi network for the devices you’re experimenting with. Approve the agent’s commands instead of leaving it to work unattended. Don’t share passwords or account-access tokens in your conversations with the AI.
+
+If you worked on an Android device, remember to both disable network/wireless ADB debugging and revoke debugging authorizations once you’ve finished experimenting.
+
+If you’re using ready-made solutions for your IoT device, scan the downloaded files themselves with a security solution. Study the source code of the commands and components in the repository. Warning signs include precompiled binaries instead of source code, obfuscated or hard-to-read code, unfamiliar network addresses, and downloads hosted outside the project.
+
+If you don’t have the skills to review the code, you can ask AI to look for security issues as an extra check. But it can still miss a well-hidden malicious payload, or even fall for malicious agent instructions secretly planted in the repository’s files.
+
+Monitor the device after modifying it. Start by recording its original state: traffic volume and the domains it contacts, temperature, and interface speed. You can assess network traffic through your router’s statistics panel or with Pi-hole. After the modification, watch for increased traffic (especially outgoing) and also suspicious activity at night when no one is using the device. Other warning signs include overheating, slowdowns, and unfamiliar applications. Where possible, check processor load and memory usage to make sure the gadget is behaving normally after the changes. And repeat these checks after each manufacturer update, which may turn back on whatever you disabled."
 d7f0675212f2,d7f0675212f2,2026-12-08 13:19 UTC,General Security News,Kaspersky,Kaspersky Blog,AI Security; Network Security; Cloud Risk Management; Endpoint Security,Article,Cybersecurity trends 2027: what large businesses need to know,https://www.kaspersky.com/blog/cybersecurity-trends-2027/58871/,"The key threats include: (i) attacks that exploit AI system vulnerabilities, and (ii) unauthorized access to, and leaks of, corporate data","What enterprise cybersecurity trends should you factor in when planning your security strategy and budget for 2027? A new Kaspersky report tackles that question. Drawing on research we conducted in 2026, our experts have identified five key trends that will shape the industry throughout the year ahead. Below, we look at each one, and explain what they mean for businesses.
 
 Cybersecurity becomes a strategic priority
@@ -2648,29 +2751,6 @@ Driver 109cdc24ccd4872a3e4bf6f2d4f3c3d4 # driver of a legitimate antivirus produ
 File paths
 
 C:\ProgramData\Microsoft\Windows\Caches\syscache.dat C:\Users\{username}\AppData\Local\Microsoft\Windows\Caches\syscache.dat C:\Users\{username}\AppData\Local\Microsoft\CLR_v4.0\syscache.dat {modulepath}\syscache.dat {TempPath}\syscache.dat C:\Users\Public\kv_dbg.log C:\Windows\Sysnative\drivers\kvcore.sys C:\Windows\System32\drivers\kvcore.sys Domains and IPs d19v1tntmz2i98[.]cloudfront[.]net d35htktbyt7nxc[.]cloudfront[.]net 157.20.104[.]111 GitHub page with C2 hxxps://github[.]com/RonaldCMalcolm1983/staticPage"
-ed04bd20642d,ed04bd20642d,2026-11-17 11:40 UTC,Vulnerabilities & Patching,Kaspersky,Kaspersky Blog,Email and Collaboration Security; Identity Security Posture Management,Article,Phishing scheme exploiting Microsoft outage | Kaspersky official blog,https://www.kaspersky.com/blog/microsoft-365-outage-phishing/56724/,"How attackers lure victims to a phishing site Since Microsoft services went down suddenly on Friday and remained unavailable until the end of the workday, operations at...","As you are probably aware, Microsoft experienced a global outage on November 12 that affected Microsoft 365 services, among others. By the morning of November 14, service functionality had been fully restored; however, cybercriminals are still attempting to exploit this news story in their phishing schemes. The email campaign I want to warn you about in this post targets corporate users and is still being detected by our security solutions even today — November 17.
-
-How attackers lure victims to a phishing site
-
-Since Microsoft services went down suddenly on Friday and remained unavailable until the end of the workday, operations at companies that rely on Microsoft 365 as their primary communication tools came to a virtual standstill. Many employees are still unsure whether their services have been restored, and, more importantly, don’t understand the cause of the incident and fear it might happen again. Exploiting this uncertainty and fear, cybercriminals are sending emails with the alarming subject line “Outlook is disconnected after the Microsoft 365 outage”, purportedly on behalf of Microsoft. In these emails, they claim that Outlook, SharePoint, and Exchange Online may not function properly until the recipient reconnects their Office account.
-
-The email contains a verification code and a link that the recipient is supposed to follow to “reconnect”, which in reality leads to a phishing site.
-
-What are the attackers trying to achieve?
-
-The attackers’ website mimics the Microsoft login screen. Of course, there is nowhere to enter the code provided in the email — a code that no one requested. But they warn in advance that it may have expired, so maybe it might be necessary to generate a replacement. The attackers first ask victim to enter an account name, then offer to send a new code, and finally ask to enter it. However, at every step there’s a “Use your password” link.
-
-Apparently, the attackers were trying to create a universal scheme designed to either connect an unauthorized device to a Microsoft 365 account or steal corporate credentials. Particularly telling is the same “outage” message left in the sign-in window, which is supposed to be a standard one rather than one tied to a specific use case.
-
-We’ve already discussed how the device connection scheme — also known as Device Code Phishing —works on the Securelist blog. In short, as soon as the email recipient clicks the “Send code” button, the attackers’ scripts begin connecting an unauthorized device to the victim’s account. Microsoft sends a genuine code; the victim enters it on the attackers’ website, and the attackers relay it back to Microsoft. As a result, all data accessible through the Microsoft 365 account becomes available to the attackers.
-
-And if the victim doesn’t want to go through the trouble of sending the code, they can simply hand over their password — the attackers will find a use for that, too.
-
-How to stay safe
-
-First and foremost, we recommend regularly raising employee awareness about modern cyberthreats (for example, using the Kaspersky Automated Security Awareness Platform), particularly by explaining exactly how modern phishing schemes work. In addition, it makes sense to explain to employees that if they receive any authorization code they didn’t request or expect, that’s a red flag.
-
-And to ensure that phishing emails cause employees less concern, it’s best to block them at the corporate email gateway level. For this purpose, we offer a specialized solution: Kaspersky Secure Mail Gateway."
 9578c9f09afe,d4081605b8b8,2026-11-17 08:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Endpoint Security,Article,Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2,https://securelist.com/operation-shadowcloud-graphdoor/122005/,"Next, the malware starts gathering system information to send back to the attacker","Introduction
 
 The first part of the blog focused on the initial infection chain, examined the GitDoor backdoor’s command‑and‑control protocol, and cataloged the diverse shellcode families the actors drop onto compromised hosts. In this part, we will walk through the GraphDoor backdoor and the suite of plug-ins loaded, including patched Erfrp and Ably proxy plug-ins, and highlight the attribution clues that tie the operation to Chinese‑speaking threat groups.

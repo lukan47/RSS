@@ -1,4 +1,176 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+da33fb517eb3,da33fb517eb3,2026-12-09 16:13 UTC,Product & Roadmap,Microsoft Security,Bitdefender Business Insights,Other/General,Article,Simplify MSP Operations with the Bitdefender GravityZone Integration for Datto Autotask PSA,https://businessinsights.bitdefender.com/simplify-msp-operations-bitdefender-gravityzone-integration-datto-autotask-psa,"The integration automatically creates Autotask tickets from supported GravityZone security alerts, bringing those notifications into the service desk’s existing workflow","For managed service providers (MSPs), delivering effective cybersecurity involves more than protecting endpoints. It also requires keeping customer information aligned, translating security alerts into actionable tickets, and ensuring that billing reflects service usage. When these activities depend on manual work across separate platforms, they take valuable time away from supporting customers.
+
+The new Bitdefender GravityZone integration with Datto Autotask PSA brings these workflows together. By connecting GravityZone with the PSA platform MSPs use to manage their service operations, the integration simplifies customer mapping, automates billing synchronization, and turns security notifications into service tickets.
+
+The result is less administrative work, more consistent processes, and easier management of security services across customers.
+
+How Can MSPs Connect Customers with Less Manual Effort?
+
+Customer mapping provides the foundation for billing and ticketing automation. The integration lets MSPs associate Autotask accounts with their corresponding GravityZone companies, helping ensure usage and security notifications reach the correct customer records.
+
+To simplify setup, Automapping suggests matches based on similarities between account and company names. MSPs can review and approve these suggestions, reducing the repetitive work involved in connecting an existing customer portfolio.
+
+When onboarding a customer who does not yet have a GravityZone company, MSPs can create one directly through the integration. License management settings also help simplify provisioning and establish a consistent starting point for new customers. Together, these capabilities make it easier to get started and extend the integration as the MSP’s customer base grows.
+
+How Does the Integration Streamline and Automate Billing?
+
+The GravityZone–Autotask integration automates usage synchronization with Autotask contracts, helping MSPs keep their billing workflows aligned with the security services they deliver. MSPs can apply global billing settings across customers to simplify configuration or use custom settings for individual mappings when a customer requires a different arrangement.
+
+A configurable billing day adds flexibility, letting MSPs choose when monthly usage syncs to support their billing process. By reducing manual data entry and repeated configuration, the integration helps teams spend less time preparing billing information and more time managing customer relationships.
+
+Bring Security Alerts into Established Service Workflows
+
+Security notifications are most useful when they reach the people responsible for taking action. The integration automatically creates Autotask tickets from supported GravityZone security alerts, bringing those notifications into the service desk’s existing workflow.
+
+MSPs can configure ticket settings such as status, ticket category, source, and work type. Settings for individual alert types provide further control over ticket priority, queue, and issue classification, helping route notifications to the appropriate teams.
+
+Configurable ticket update behavior allows MSPs to choose how related detections update existing tickets. Teams can group notifications more broadly by endpoint and detection module or use more detailed matching criteria, depending on their operational needs.
+
+For supported blocked-threat notifications, MSPs can also configure tickets to close automatically after creation. This reduces manual handling of notifications where the threat has already been blocked while retaining a record in Autotask.
+
+Configure Once, Adapt as Needed
+
+The integration supports both consistent service delivery and customer-specific requirements. Global settings reduce repeated configuration, while controls for individual customer mappings provide flexibility where needed.
+
+An Events view gives administrators visibility into integration activity and helps them investigate synchronization issues. Additional mapping actions make ongoing administration easier as customer requirements change.
+
+Whether connecting an existing customer portfolio or onboarding new accounts, MSPs can establish the integration around their service processes and adjust it over time.
+
+How Does the Integration Make Security Services Easier to Manage?
+
+The Bitdefender GravityZone integration with Datto Autotask PSA connects customer management, security ticketing, and billing in a more efficient operational workflow. By automating routine tasks and giving MSPs control over how customer usage and security notifications are handled, it helps reduce administrative effort and supports consistent service delivery at scale.
+
+Where Can We Learn More About the GravityZone–Autotask Integration?
+
+Explore the GravityZone–Autotask integration documentation to learn how to configure the integration and get started."
+651949a968a8,651949a968a8,2026-12-09 15:37 UTC,Product & Roadmap,Microsoft Security,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Hamilton Holding Corporation Releases the Defensive Frontier: Ai as the Defender and Introduces the Booz Allen Cyber Defense Index,https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnZreXpIbm5DN2V2VVdyQ01WMWpnYkJsSXBCWFpMWmY2Rlhqb1dYM1VDcVh3YXhKZUJ6dGZMRlVMSzFhbllkRks5MkVxZTJIZ1NjY3lzWFVWMWg2d3pQT205Zk1LZnh2NFl3RDBGVUxpZXN5eVRoQWFoNjdaWWZuemlBVmEteU9NNE5kdWR2bTljWGhPcVpGaDFiSW5LUjRWX3JHUEZPZmFWR2o3bG80M09HLWVvUUIyS2pZNHBnWHVEcHVfX0hGbmxwZjFpZFBkMHBXOTk4ODhINjM5cTV3YzdJcV84UUU?oc=5,,
+414d1dcfa160,414d1dcfa160,2026-12-09 13:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Check Point Blog,Identity Security Posture Management; Data Security Posture Management; Email and Collaboration Security; Network Security,Article,Caspian Raven: Cyber Espionage Targets Central Asia’s Energy and Defense Sectors,https://blog.checkpoint.com/security/caspian-raven-cyber-espionage-targets-central-asias-energy-and-defense-sectors/,"CPR also assesses that compromised email accounts may have supported follow-on phishing, allowing attackers to distribute malicious documents through legitimate accounts that...","Check Point Research (CPR) has uncovered a cyber espionage campaign targeting energy, defense, government and aviation organizations across Central Asia and the Caucasus. Tracked as Caspian Raven, the suspected Russian state-aligned operation targeted 36 organizations and systems between April and early November 2026, with confirmed network compromises and data theft. The investigation reveals how the attackers combined phishing, stolen credentials and legitimate remote-access tools to collect sensitive communications while concealing their operations.
+
+Key Findings
+
+Check Point Research tracked Caspian Raven from April to November 2026, identifying 36 targets across energy, defense, government and aviation sectors.
+
+CPR confirmed data exfiltration in two cases in Kazakhstan, alongside compromised systems in Uzbekistan and Armenia.
+
+The attackers primarily sought access to Microsoft Exchange mailboxes, potentially exposing sensitive energy negotiations, export plans and defense communications.
+
+Caspian Raven used malicious Word documents, password spraying and legitimate tunneling tools, including Plink and Cloudflare Tunnel, to compromise networks and maintain access.
+
+CPR links Caspian Raven to TAG-110, a suspected Russian state-aligned espionage actor, based on similarities in malware behavior and targeting.
+
+Why Is Caspian Raven Targeting Central Asia’s Energy and Defense Sectors?
+
+Central Asia occupies a strategically important position in global energy markets, particularly through its oil and uranium resources. Kazakhstan is a major crude oil exporter, with most of its exports passing through Russia, while Kazakhstan and Uzbekistan together accounted for approximately 45% of global mined uranium production in 2024. This makes organizations operating in these sectors valuable intelligence targets, especially given the region’s economic and geopolitical significance.
+
+Check Point Research assesses that Caspian Raven’s primary objective was to collect sensitive email communications from Microsoft Exchange mailboxes. Correspondence between energy producers, government ministries and international buyers could reveal confidential contract negotiations, anticipated production changes or plans to redirect oil exports through routes that bypass Russia. Similar access to government and defense communications could provide insight into regional security partnerships and diplomatic developments.
+
+CPR assesses that this intelligence gathering may support Russian intelligence interests’ efforts to maintain influence in Central Asia. While researchers confirmed data exfiltration in two cases in Kazakhstan, the specific information obtained remains unknown, meaning the potential strategic value of the stolen communications reflects the assessed objectives rather than confirmed outcomes.
+
+How Did Caspian Raven Compromise Organizations and Maintain Access?
+
+Caspian Raven combined targeted phishing with credential-based attacks to gain access to victim environments. Researchers observed password spraying against internet-facing services, including Outlook Web Access servers, alongside activity targeting Fortinet FortiGate firewalls and VPN gateways.
+
+In one investigated intrusion, the attackers delivered a malicious Microsoft Word document impersonating an Uzbek government institution. Once its embedded macro was enabled, the document installed itself as a persistent Word template, allowing malicious code to execute whenever Microsoft Word started. The macro collected information about the compromised computer and contacted attacker-controlled infrastructure to retrieve further instructions.
+
+One of the campaign’s most notable characteristics was its use of legitimate software for remote access. On a compromised workstation in Uzbekistan, researchers observed Microsoft Word launching a hidden command shell that executed Plink, a legitimate SSH utility. The tool established a reverse connection to attacker-controlled infrastructure, potentially allowing the operators to interact remotely with services on the infected machine.
+
+The attackers also deployed Cloudflare Tunnel, installing its cloudflared client as a Windows service. Although the technology is normally used to provide secure access to internal applications, it can also be abused to maintain unauthorized connectivity through outbound connections. Installing the client as a service could allow that access to persist after a system restart.
+
+Researchers additionally identified internal network scanning for SMB services, suggesting that the attackers were exploring other accessible systems within compromised environments. Together, these techniques demonstrate how legitimate administration tools can be repurposed for espionage, potentially making malicious activity harder to distinguish from authorized operations.
+
+Figure 1 – Caspian Raven Connects to Targeted VPN Gateways
+
+What Information Did Caspian Raven Steal?
+
+The investigation uncovered a post-compromise tool designed to connect to Microsoft Exchange servers using stolen authentication credentials and download mailbox contents in bulk. The Python-based downloader retrieved messages from multiple folders, including Inbox, Sent, Drafts, Trash and Junk, saving them locally for subsequent review.
+
+For organizations involved in energy production, defense or government operations, access to email correspondence can expose commercially and politically sensitive information. CPR also assesses that compromised email accounts may have supported follow-on phishing, allowing attackers to distribute malicious documents through legitimate accounts that recipients would be more likely to trust.
+
+Figure 2 – Document Masquerades as Uzbekistan’s Ministry of Justice Training Institute
+
+What Was the Confirmed Impact?
+
+Between April and early November 2026, CPR identified 36 targets associated with Caspian Raven, although confirmed compromises represented a smaller subset of the observed activity.
+
+In Kazakhstan, researchers confirmed data exfiltration in two cases. In Uzbekistan, the attackers compromised three machines within a single network, where command-and-control communications were also observed. A separate investigation in Armenia confirmed one compromised computer, although data exfiltration was not established in either Uzbekistan or Armenia.
+
+These findings demonstrate that the campaign progressed beyond reconnaissance and attempted intrusion, resulting in confirmed network compromises and data theft. CPR observed no further activity after early November 2026, although this does not establish that the actor has permanently ceased operations.
+
+Who Is Behind Caspian Raven, and What Is Its Connection to Russia?
+
+Check Point Research assesses that Caspian Raven is likely a state-aligned espionage actor and associates the activity with TAG-110, a threat actor previously documented by Recorded Future.
+
+The connection is supported by similarities in malware behavior and targeting. The malicious Word document examined by CPR used persistence and command-retrieval techniques resembling previously reported TAG-110 samples, while the campaign’s focus on Kazakhstan and Uzbekistan also aligns with the group’s documented activity.
+
+TAG-110 overlaps with activity tracked by Ukraine’s national cyber incident response team, CERT-UA, as UAC-0063. CERT-UA has linked UAC-0063 to APT28, also known as Fancy Bear, with medium confidence. APT28 is a Russian espionage group associated by U.S. and UK authorities with Unit 26165 of Russia’s military intelligence service, the GRU.
+
+Additional evidence included Russian-speaking hosting infrastructure and operational activity consistent with weekday working hours in the UTC+3 time zone. Combined with the campaign’s strategic targeting, these findings support CPR’s assessment of likely state-aligned espionage, although they do not independently establish direct involvement by APT28 or the GRU.
+
+How Did Caspian Raven Conceal Its Operations Using Starlink?
+
+Caspian Raven demonstrated considerable attention to operational security, routing connections through as many as three virtual private servers before reaching targeted networks. These intermediary systems obscured the original source of the traffic and complicated efforts to trace activity back to the operators.
+
+Researchers also identified connections originating from Starlink IP addresses geolocated to Bulgaria. However, Starlink users in neighboring countries can also appear under Bulgarian IP addresses, meaning the observations do not establish the attackers’ physical location.
+
+While the multiple server hops indicate a deliberate effort to conceal the origin of connections, CPR could not confirm whether Starlink was specifically selected for that purpose. The findings nevertheless illustrate how attackers can combine legitimate connectivity services and layered infrastructure to complicate cyber espionage investigations.
+
+Did Caspian Raven Target Organizations Beyond Central Asia?
+
+Although Kazakhstan and Uzbekistan were the campaign’s primary focus, CPR identified targeting across Armenia, Georgia, Azerbaijan and Türkiye, alongside reconnaissance extending into South Asia.
+
+In Pakistan, the actor probed a VPN belonging to a power market operator. In Bangladesh, it attempted to identify valid Microsoft 365 accounts associated with a defense organization, while in Bhutan it probed a VPN used by government services. Successful access was not confirmed in these cases, but the activity aligns with the campaign’s broader interest in energy, defense and government organizations.
+
+The investigation also uncovered potentially related activity in Ukraine. In August 2026, researchers observed a server probing an IP camera in Kyiv for an authentication bypass vulnerability. The same server was subsequently linked to Caspian Raven in October, raising the possibility that the actor conducted the earlier reconnaissance. However, researchers did not confirm that the camera was compromised or that its footage was accessed.
+
+Figure 3 – Caspian Raven’s Victimology
+
+How Can Organizations Stay Protected?
+
+Caspian Raven highlights the intelligence value of organizations operating at the intersection of energy, defense and government, particularly in regions where resource supply and geopolitical interests are closely connected. The campaign’s confirmed compromises and data exfiltration demonstrate how attackers can gain access to sensitive communications while using legitimate technologies to maintain their presence and conceal their operations.
+
+For organizations, the findings reinforce the importance of protecting both endpoints and email environments, particularly against threats that exploit trusted applications and compromised credentials. Check Point provides security capabilities that address several of the techniques observed in this campaign:
+
+Check Point Endpoint Security: Provides behavioral threat prevention, detection and response capabilities to identify suspicious activity on compromised devices. During this investigation, Check Point’s Endpoint Behavioral Guard detected Microsoft Word launching a suspicious command shell, helping researchers uncover the intrusion.
+
+Check Point Email Security: Helps protect organizations against phishing, malicious attachments and account compromise, addressing key techniques used by Caspian Raven to gain initial access and potentially conduct follow-on attacks.
+
+Beyond these protections, organizations should strengthen authentication for internet-facing services, monitor unusual mailbox activity and investigate unauthorized remote-access tools or outbound connections. Combining these measures with endpoint and email security can help organizations detect suspicious behavior across different stages of an intrusion and reduce the risk of sensitive information being exposed.
+
+For the full technical analysis, read the research from Check Point Research here."
+975ed513de24,975ed513de24,2026-12-09 00:00 UTC,General Security News,Microsoft Security,Claude Blog,AI Security; Email and Collaboration Security; Compliance Management,Article,Claude Enterprise supports Microsoft Purview sensitivity labels (MIP),https://claude.com/resources/articles/microsoft-purview-sensitivity-labels,"The security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta","Claude Enterprise now supports Microsoft Purview sensitivity labels (MIP), so you can apply the classification your company already uses for files and email to how your employees use Claude. You can block labeled content in the Microsoft 365 connector and in Claude for Microsoft 365, check files uploaded to chats and projects in real time with inference hooks, and see labels retroactively on uploaded files in the Compliance API.
+
+The security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta.
+
+Block labeled files and emails in the Microsoft 365 connector and Claude for Microsoft 365
+
+Owners can now choose which Microsoft Purview sensitivity labels to block. Connect your Microsoft Entra tenant in Organization settings, pick your labels, and Claude won’t act on files and email that have them in the Microsoft 365 connector or Claude for Excel, PowerPoint, Word, and Outlook. One list covers both the Microsoft 365 connector and the add-ins for each Office app.
+
+When Claude tries to open a blocked file or email through the Microsoft 365 connector, Claude gets a notice instead of the content. In the add-ins, people see a message that Claude is unavailable for that document or email. Blocking a label doesn't change anyone's access in Microsoft 365.
+
+Label blocking depends on the labels Microsoft reports and doesn't cover all files or surfaces, so review the Help Center to learn more about its limitations.
+
+Check files uploaded to chats and projects with inference hooks
+
+Inference hooks connect Claude to the data security tools your organization already uses. With file checks, now in beta, your tools can allow or deny a file based on its Microsoft Purview sensitivity label or its content when someone attaches it in a chat or project, including chats in the unified Claude experience. Denied files aren't stored or passed to Claude.
+
+You set the rules in your own tools. File checks are off by default for existing inference hook customers, and sending file content is a separate setting, so you can check labels without sending the file itself. File checks don't cover every file or every Claude surface. See our documentation for what is and isn't checked.
+
+See labels on uploaded files in the Compliance API
+
+Your team can also see labels after a user uploads a file. For Word, Excel, PowerPoint, and PDF files, the upload event in the Compliance API's Activity Feed can now include the IDs of sensitivity labels read from the file. Not every label or upload is covered. The IDs appear in a new field on upload events, so your SIEM can read them from the same feed, with no new endpoint. For example, you can set an alert for the ID of your Highly Confidential label.
+
+Review your security posture in the security center
+
+Beyond sensitivity labels, the security center is now generally available for Claude Enterprise customers. It compares your organization's settings for Claude Enterprise with Anthropic's configuration best practices. You can see each control's status, record attestations for controls Claude can't check, and download a PDF report. With role-based access controls, you can now create a custom role, such as a security auditor, that lets people view the security center without making them an Owner. Learn more about the security center.
+
+View your organization's connectors in the Admin API and Compliance API
+
+Admins can now use the Admin API and Compliance API to see how each connector in their organization is configured, who created it, and who last updated it. This is available in beta for Claude Enterprise, excluding HIPAA-ready organizations.
+
+Getting started
+
+Label blocking is generally available for Claude Enterprise, while file checks, label IDs in the Compliance API, and connector visibility are in beta, with availability varying by organization."
 f9d1237832c5,f9d1237832c5,2026-12-08 20:18 UTC,General Security News,Microsoft Security,Bitdefender Business Insights,Threat Intelligence; Endpoint Security,Article,Bitdefender Threat Debrief | December 2026,https://businessinsights.bitdefender.com/bitdefender-threat-debrief-december-2026,Threat actors may also execute strategic attacks that unfold during geopolitical conflicts or periods of social unrest,"Other Notable Ransomware News
 
 Now, let’s explore the notable news and findings since the last Threat Debrief.
@@ -1698,7 +1870,7 @@ Command and Control
 Proxy: External Proxy (T1090.002)
 
 The attacker routed device-code authentication traffic through residential and callback proxy networks limiting each US and UK broadband exit IP to at most two victims."
-ba9ffe3754f1,ba9ffe3754f1,2026-12-03 13:00 UTC,General Security News,Microsoft Security,Delinea Blog,Identity Security Posture Management; Compliance Management,Article,Detect Privileged Misuse in Microsoft Sentinel Faster,https://delinea.com/blog/what-your-soc-should-see-after-a-privileged-identity-signs-in,The Delinea Platform reduces the standing privilege attackers rely on by using just-in-time access and authorization at the moment of action so a stolen credential has less...,"What you will learn
+ba9ffe3754f1,ba9ffe3754f1,2026-12-03 13:00 UTC,General Security News,Microsoft Security,Delinea Blog,Identity Security Posture Management; Compliance Management,Article,Detect privileged misuse in Microsoft Sentinel faster,https://delinea.com/blog/what-your-soc-should-see-after-a-privileged-identity-signs-in,The Delinea Platform reduces the standing privilege attackers rely on by using just-in-time access and authorization at the moment of action so a stolen credential has less...,"What you will learn
 
 How valid sign-ins mask privileged misuse, which ready-made detections flag it, and how Sentinel lets your SOC investigate, respond and answer auditors without building a connector.
 
@@ -3212,7 +3384,6 @@ In this post, we looked at real scenarios in which attackers can abuse access pa
 Our next post will provide guidance on improving security for access package configurations like those we targeted today, monitoring your environment for suspicious access package changes, and removing unwanted access package assignments.
 
 We're always eager to hear from you. If you have any questions, thoughts, or suggestions, send us a message at securitylabs@datadoghq.com, or open an issue. You can also subscribe to our newsletter or RSS feed."
-7ade1a05dc78,7ade1a05dc78,2026-11-30 18:00 UTC,General Security News,Microsoft Security,Google News: PwC,N/A,Article,69% of US directors rank cybersecurity and data privacy as top AI risks,https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3JsRHNUb0lBb1dVSGdCWmo3S0JOc25aMnh1Y1hKcEJfV3hPY2dTRDlVNUtMeU5nbHZDanBQajV3RDNqMjh6Y2gtMF9SWUl3MHVWRW9BVERIMTFYSzVjYTVLTEF0MFdYVFBydlEta19rcUh0Y1E0X2RmdDdIdFpHVF8ySQ?oc=5,,
 16dab56df92a,16dab56df92a,2026-11-30 16:00 UTC,Vulnerabilities & Patching,Microsoft Security,GitHub Security Blog,Vulnerability Management; Code Security,Article,Private vulnerability reporting is reshaping open source security on GitHub,https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/,GitHub introduced the feature in public beta in 2022 and made it generally available in 2023,"This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage.
 
 Private vulnerability reporting (PVR) supports this coordination, giving security researchers and maintainers a private place to disclose, discuss, and fix vulnerabilities in public repositories. GitHub introduced the feature in public beta in 2022 and made it generally available in 2023.
@@ -4953,224 +5124,6 @@ The vendor's update also lists associated URLs for use in compromise assessment.
 Updates
 
 November 16, 2026: Initial publication."
-fb6466c4f900,fb6466c4f900,2026-11-16 08:00 UTC,General Security News,Microsoft Security,Google News: WWT,N/A,Article,C Spire Wins Cisco’s 2026 Service Provider Partner of the Year Award for the USA Central Area,https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3dzX3dRT2poZ2JZS29mRmlpNVI1Tm1kcHQ5V2pFM2JoY21WV3pPaDE3OUo4V2hsMklfUkk1akdBTW5keFRpRFk4Wk5OVHJ0d01OQWRnWVNaUkx2NEkxOG5VbkhWNVY0eUdvbmxodWlkVTFqbEN4bGw2NWtrdFRncG1XM24wX3RCM2h5Sg?oc=5,,
-13c0fe01dd3a,13c0fe01dd3a,2026-11-11 23:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Palo Alto Unit 42,AI Security; Threat Intelligence; Attack Surface Discovery; Vulnerability Management,Article,ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know,https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/,"Unit 42 Incident Response and Managed Threat Hunting teams observed this activity across multiple organizations and sectors, without exploiting a single software vulnerability","A rapidly expanding ecosystem of AI-enabled tools such as ARTEX and CyberStrikeAI — marketed for red teaming and penetration testing — are being used by attackers to execute offensive operations autonomously.
-
-Their footprint is already substantial. Unit 42 has observed ARTEX used in intrusion attempts against multiple targets.
-
-Our Incident Response team investigated multiple intrusions in which the attacker’s server hosted an ARTEX console or used infrastructure and user agents associated with ARTEX.
-
-Separately, Unit 42 Managed Threat Hunting tracked a coordinated ARTEX campaign against customer cloud environments in sectors worldwide, including retail and consulting.
-
-External scrutiny has already disrupted project lifecycles: the author of ARTEX recently made the repository closed-source and ceased public development to prevent misuse. Emerging alternatives are rapidly filling the void, introducing new capabilities that threat actors will inevitably co-opt.
-
-Here, we share our observations of how attackers are using AI-powered red team tools, along with our recommendations for how defenders can mitigate.
-
-Why Is ARTEX Such an Effective Tool for Attackers?
-
-ARTEX and other red-teaming platforms are free, quick to deploy and need little more than access to a large language model (LLM).
-
-ARTEX is an open-source, multi-agent AI penetration testing framework first published in mid-2026. It has been widely forked since.
-
-Attackers can use ARTEX to evaluate responses, adapt when something fails and keep pursuing their objective. They can target the identity workflows and APIs that organizations expose to the internet, and then use the associated credentials and trust relationships to reach the cloud.
-
-AI-Powered Red Teaming and Pentesting Ecosystem Infrastructure
-
-As of October 2026, Unit 42 identified 1,323 internet-facing hosts running CyberStrikeAI and 609 running ARTEX. Notably, 21 hosts were running both at the same time.
-
-Unit 42 analyzed 14 tools across the pentesting and red-teaming tool ecosystem, highlighting 12 emerging tools alongside CyberStrikeAI and ARTEX.
-
-These tools can be broken down into four categories of AI assisted red team activities.
-
-Category
-
-Tools
-
-Goal
-
-Reconnaissance and attack-surface management
-
-ARL, ARL-Next, Scope Sentry, Nemo, XingRin, OpenEASD
-
-Identify what assets exist, what is exposed and what changes
-
-Agent-led testing and vulnerability hunting
-
-CyberStrikeAI, ARTEX, Cairn, PentAGI, AutoHunter
-
-Manage what should be investigated and how the system can act on it
-
-Source-code auditing and verification
-
-DeepAudit, AIxVuln
-
-Identify where source code might be vulnerable and what supports that finding
-
-AI-system security assessment
-
-AI-Infra-Guard
-
-Identify if AI infrastructure, agents, tools and model interfaces are vulnerable or unreliable
-
-Table 1. Tool categories.
-
-Implications For Defenders
-
-Defenders should be aware of the following implications of AI-powered red teaming platforms:
-
-Lowered Skill Floor for Attackers
-
-Adversaries no longer require specialized tradecraft to execute multi-stage, adaptive penetration testing.
-
-Off-the-shelf tooling combined with LLMs like DeepSeek allows financially motivated actors to launch and manage dozens of complex, concurrent network intrusions for minimal compute cost.
-
-Risk of Internet-Exposed Assets
-
-Any internet-exposed asset, regardless of organizational size or sector, is equally likely to be impacted by automated, persistent intrusion attempts.
-
-Attackers using the autonomous AI penetration testing framework ARTEX are turning public password reset pages and exposed APIs into a path to cloud access, sometimes in less than a day. Unit 42 Incident Response and Managed Threat Hunting teams observed this activity across multiple organizations and sectors, without exploiting a single software vulnerability.
-
-Because these autonomous platforms cannot target what they cannot find, continuous discovery and mitigation of exposed edge assets remains an effective barrier against automated campaigns.
-
-Proactive AI Adoption Helps Defenders
-
-Autonomous testing frameworks rely on foundational LLM reasoning patterns. Therefore, there is some predictability to AI-powered adversary tooling.
-
-Security teams do not need to guess an agent's methodology; they can deploy identical open-weight offensive frameworks internally to surface, validate and remediate vulnerable exposure before external agents identify them.
-
-Defenders Benefit From Tracking Ecosystem Shifts
-
-The rapid adoption curve of tools in this ecosystem highlights how quickly operational trends can shift. Keeping an eye on these developments provides practical defensive advantages:
-
-Observing emerging agent-led frameworks allows teams to test new capabilities early in controlled environments.
-
-Monitoring the infrastructure hosting these tools makes it possible to update perimeter blocks before active targeting begins.
-
-Current AI-Powered Frameworks Are Noisy
-
-Current autonomous frameworks prioritize rapid trial-and-error over stealth. In our study of a tool called Cairn, it generated hundreds of thousands of noisy, high-frequency requests across multiple edge protocols from a single origin IP address.
-
-Organizations with unified perimeter telemetry and centralized logging can readily distinguish this brute-force agentic traffic from legitimate users and block campaigns at the network edge before exploitation occurs.
-
-Defensive Deception Could Help
-
-LLM-driven testing tools use target responses as context for follow up actions.
-
-Defenders may be able to take advantage of this to trick attackers using AI-powered red teaming tools into wasting resources.
-
-When a target serves identical, generic error codes or enforces silent connection throttling, an AI agent lacks the contextual cues needed to adapt. Deprived of environmental feedback, autonomous loops burn context windows and compute budgets on dead ends.
-
-Recognizing an AI-Driven Operator
-
-ARTEX is forked and modified constantly. Furthermore, attackers rotate infrastructure quickly, so indicators lose value fast. How the operator behaves is more durable, and the behavior across our observations consistently pointed to an automated planner reacting to what it sees. Table 2 shows the hallmarks of this behavior.
-
-Hallmark
-
-What We Observed
-
-Think-then-act cadence
-
-Bursts of one to 14 requests about a second apart, then a pause of 25–31 seconds, consistent with an agent waiting on a model inference call
-
-Machine speed
-
-Pivots within about one minute of a credential download. More than 200 client secrets validated in about three minutes
-
-Spec-driven targeting
-
-Routes from downloaded OpenAPI specifications and source maps targeted almost immediately
-
-Self-correction
-
-Failed requests (HTTP 422) adjusted and retried successfully moments later
-
-Checking its own work
-
-A GET to the same path after almost every successful write. Write-then-delete tests on storage buckets.
-
-Canary inputs
-
-Bogus usernames before real ones, and placeholder values such as evil[.]com, test@example[.]com and deadbeefdeadbeefdeadbeef12
-
-Parallel targeting
-
-An application delivery controller, more than a dozen VPN appliances, a NAS device, workforce identity and cloud ports attacked within the same hour
-
-Recheck loops
-
-Polling every 48 seconds for three days, and attack sequences replayed identically about 30 seconds apart
-
-Table 2. Behavioral hallmarks of ARTEX-driven activity observed by Unit 42.
-
-Any one of these traits could come from an unusually configured tool or a person testing an API by hand. Seen together, they point to autonomous tooling.
-
-Despite the autonomous tooling, humans were not entirely absent from the attacks we observed. In one engagement, the attacker switched from scripted clients to a desktop browser for the password reset and first token request. This suggests a human in the loop, or browser automation, for the most sensitive steps.
-
-Conclusion and Mitigations for ARTEX Attacks
-
-AI-driven tooling is not inventing new attacks. Self-service abuse, exposed APIs and stored credentials are long-standing weak points.
-
-What has changed is the pace and the persistence. An ARTEX operator can test every exposed workflow in parallel and switch routes within minutes of being blocked. It can act on a stolen credential within a minute of finding it.
-
-Because the framework is open source and widely forked, indicator-based detection will not keep up.
-
-Defenders who remove machine-readable attack maps, require authentication everywhere and build detections around operator behavior will be best placed to stop an AI-assisted attacker.
-
-Autonomous tooling probes faster than people can review alerts. Defenses need to block by default and remove the credentials these tools are looking for. Organizations should:
-
-Remove public attack maps. Take OpenAPI specifications, source maps and configuration files containing tokens or client IDs off internet-facing applications.
-
-Reduce and understand your organization’s public footprint. Certificate transparency can create target lists for threat actors. In cloud environments, it is vital to understand if host fully qualified domain names (FQDNs) are public knowledge. Consider private certificate authorities to limit information disclosure and locking origin traffic to content delivery network (CDN)-only ingress where possible.
-
-Require authentication on every write endpoint, including development and staging APIs.
-
-Harden self-service flows. Rate-limit and bot-protect registration, password reset and verification code endpoints. Remove unauthenticated account-existence checks.
-
-Protect federated identities. Block local passwords for workforce accounts in customer and partner identity providers, and make sure a password reset can never unlink a federated identity.
-
-Get credentials out of reach. Replace long-lived cloud keys with role-based access, keep administrator credentials out of provisioning records and move function secrets to a secrets manager.
-
-Enforce least privilege for workload roles and any function that can create roles, keys or tokens.
-
-Hunt for behavior, not just indicators. Look for:
-
-Canary usernames in identity provider logs
-
-First use of a cloud key from a new IP address
-
-Write-then-delete storage tests
-
-Early-phase probing that precedes a later intrusion
-
-Organizations can access tailored adversary intelligence, direct analyst consultations, and specialized exposure tracking through Unit 42 Threat Intel Services and its Deep and Dark Web Service. Resources available through Unit 42 Threat Intel Services include a deeper technical analysis of Unit 42’s observations of the AI-powered red-team ecosystem.
-
-If you think you may have been compromised or have an urgent matter, get in touch with the Unit 42 Incident Response team or call:
-
-North America: Toll Free: +1 (866) 486-4842 (866.4.UNIT42)
-
-UK: +44.20.3743.3660
-
-Europe and Middle East: +31.20.299.3130
-
-Asia: +65.6983.8730
-
-Japan: +81.50.1790.0200
-
-Australia: +61.2.4062.7950
-
-India: 000 800 050 45107
-
-South Korea: +82.080.467.8774
-
-Additional Resources
-
-Chinese-Speaking Threat Actor Harnesses AI Models for Autonomous Cyberattacks – Unit 42, Palo Alto Networks
-
-“Next Exploit Opportunities”: How a Threat Actor Used AI to Help Plan and Execute Multiple Types of Cybercrime Activities – Unit 42, Palo Alto Networks
-
-We’ve observed intrusion attempts against multiple targets using #ARTEX – Unit 42 timely threat intelligence on X
-
-Chinese developer makes ARTEX AI agent closed-source after Korean bank hack – Reuters"
 6e5d2592825a,6e5d2592825a,2026-11-11 17:15 UTC,Vulnerabilities & Patching,Microsoft Security,Infosecurity Magazine,Vulnerability Management,Article,N-able Rushes Out N-central Fixes After 33 Zero-Days Go Public,https://www.infosecurity-magazine.com/news/n-able-n-central-able2shell-0day/,"N-able has released a critical N-central hotfix that temporarily disables the platform's built-in remote control, after researcher Sean Bales published 33 alleged zero-days with...","N-able has released a critical N-central hotfix that temporarily disables the platform's built-in remote control, after researcher Sean Bales published 33 alleged zero-days with proof-of-concept (PoC) code.
 
 N-able detailed N-central 2026.4 Hotfix 2, build 2026.4.1.26, in its November 10 release notes, describing the update as a critical security release for its remote monitoring and management (RMM) platform.
@@ -5429,87 +5382,6 @@ Previdian: N-able N-central critical vulnerabilities, what we know so far
 Huntress: N-able Disables Cloud Services Following Disclosure of ""Able2Shell"" Exploit Chains
 
 Field Effect: N-able takes N-central offline as alleged zero-day exploits surface"
-a87e6fb78ef5,a87e6fb78ef5,2026-11-10 09:26 UTC,General Security News,Microsoft Security,Bitdefender Business Insights,Data Security Posture Management; Server & Workload Protection; Threat Intelligence; AI Security,Article,Bitdefender Threat Debrief | November 2026,https://businessinsights.bitdefender.com/bitdefender-threat-debrief-november-2026,Threat actors may also launch strategic attacks during geopolitical conflicts or periods of social unrest,"N0n Ransomware Uses AI and Victim Inflation to Rise to the Top
-
-This edition of the Bitdefender Threat Debrief covers the latest events in the ransomware threat landscape, including the claims surrounding the rise of the new ransomware group N0n, a former affiliate that turns on The Gentlemen, and news concerning BYOD ransomware.
-
-As ransomware continues to evolve, our goal with this monthly Bitdefender Threat Debrief is to help you stay ahead of the curve. To do this, we combine information from openly available sources (OSINT) - things like news reports and research – with data we gather by analyzing Data Leak Sites (DLSs), websites where ransomware groups post details about their victims. It is important to remember that we can't independently verify all of these claims but are confident in the trends we see over time.
-
-For this month's report, we analyzed data from October 1 to October 31, 2026, and recorded 1,072 claimed ransomware victims. Note that when excluding some of N0n’s victim dataset (126 victims) from October’s total victims, the actual number of victims reported is actually 946.
-
-Featured Story: N0n Ransomware Uses AI and Victim Inflation to Rise to the Top
-
-What Happened?
-
-In mid-September, the ransomware group N0n emerged. The group hosted a data leak site with more than 100 victims, divided into categories including pending, exposed, leaked, and honors (where NOn claims to have honored the promise to destroy victim data in exchange for a ransom payment).
-
-Several weeks later, information about N0n’s operations became plainly visible due to N0n’s failures to maintain strict operational security measures. N0n’s Python file server was left accessible on the open Internet. This presented visitors with the opportunity to go to the web address and navigate through directory structures to view contents of the server. This exposure allowed cyber defense and research teams to determine with greater confidence that N0n’s image as a potentially significant threat is just that: a false depiction. N0n is a newcomer to the ransomware landscape, relying on AI tools for foundational hacking tasks.
-
-What Information was Disclosed in N0n’s Exposure?
-
-N0n’s file server address is associated with a location in Sweden. Several types of information were disclosed in the aftermath of N0n’s exposure. All information types revealed make it highly unlikely that N0n is a ransomware group capable of competing with other leading threats. N0n;s actual victim count (rather than their published/perceived victim population) and their use of open-source AI dismantles their apparent trend of continuous growth. According to the data obtained from N0n’s file server, the group targeted just over 20 victims. Duplicate or false entries may have emerged due to weaknesses in maintaining the site and polling potential targets.
-
-N0n also uses an open-source AI platform, OpenCode, to manage different AI models and write scripts. N0n invested more than $7000 in Generative AI to assist them in building common scripts that are maintained to perform actions necessary for scanning and reconnaissance activities. While an encryptor was also identified, debate remains over whether N0n consistently uses ransomware. Their reuse of encryption keys and weaknesses in OPSEC may point towards hesitancy for the group to execute ransomware code more frequently.
-
-The exposure of N0n’s server also revealed that N0n references the same encryption keys that are used across different victim campaigns. This means that the group was leveraging the exact same ransomware code and keys to lockdown systems for different targets. Cybersecurity teams supporting victims with access to those hardcoded encryption keys can then analyze them and identify patterns needed for decryption.
-
-What Actions are Recommended for Organizations?
-
-As opportunistic ransomware groups continue to adopt AI into their operations, it is important for organizations to remember the following:
-
-Data theft claims often initially lack any validity. Keep an inventory of your assets, including critical data that may be found in open repositories. Do not assume that any data stolen is from a current dataset or usable by the threat actor without supporting evidence.
-
-Harden remote access controls to secure systems. This includes enforcing VPN access, restricting access via RDP and also requiring MFA authentication.
-
-Enforce a strong password policy and regularly rotate credentials.
-
-Regularly document breach cases predating current operations and check for additional exposures.
-
-Maintain backups in a location separate from critical infrastructure and test them regularly to ensure backup data can be restored.
-
-Request and review intelligence on an ongoing basis to evaluate the threat actor’s behavior and current indicators of compromise
-
-Other Notable Ransomware News
-
-Now, let’s explore the notable news and findings since the last Threat Debrief.
-
-Azazel, an affiliate of The Gentlemen, turns on their operator: Azazel has accumulated more than 6 terabytes of stolen data. Despite their affiliation with The Gentlemen, the group broke away from them after stealing data in an RaaS campaign and keeping the profits for themselves. Azazel published the stolen data on a data leak site under the name Leakned. Notably, Azazel has leveraged a technique that differs from other ransomware groups. They used the Model Context Protocol (MCP) to establish a connection between an AI coding assistant and a reverse shell. This connection allows Azazel to use the AI assistant as a command and control channel, executing commands on compromised machines. Azazel has engaged in primarily in data theft and credential theft, extracting credentials from GitLab and other pipelines.
-
-BYOD ransomware claims university that provides healthcare services: BYOD, a ransomware group that emerged in September, has claimed enterprise organizations across both North America and Southeast Asia. The group recently claimed a university clinic that provides healthcare services to patients. Within 24 hours of their claim, BYOD expressed that they did not realize the systems they targeted were used specifically to support direct patient care. BYOD announced they would make decryptors available to the victim organization for free; and, the affected victims are encouraged to reach them and submit a payment of $2,500 to ensure their data is destroyed. These claims are identified as potential ploys to extend the compromise and/or collect additional payment.
-
-Booba Team claims more victims and hits government organizations: Booba Team has claimed more than 9 government organizations at the time of this release. According to Booba Team’s data leak site, this accounts for more than 800 GB of stolen data. Booba Team’s total victims claimed in the government sector in October surpasses the totals in the same period for both Qilin (who claimed 6 victims) and The Gentlemen (who claimed 3 victims). Unlike Qilin and The Gentlemen, who have broadened their victim populations to include government victims in Western Europe and Southeast Asia, Booba Team has continued to claim victims in a limited number of regions, including North America (specifically the US) and South America. The group has been known to deploy ransomware and conduct data theft.
-
-New brands continue to make their entry into the ransomware ecosystem: More than 17 ransomware groups have emerged in the last two months. Several newcomers were identified in October, including but not limited to: aoqin, everstake, shiba, whitearmor, hyflock, umbra, vypr, and scarlettgroup. While some groups emerge out of a necessity to commit acts of organized crime, with limited influence from other threat groups. However, the largest variables that contribute to new ransomware groups include law enforcement takedowns, feuds and factions among ransomware groups and affiliates, and operational failures. Bitdefender will continue to track further developments in ransomware takedowns, rebrands, and evolutions.
-
-Top 10 Ransomware Families
-
-Bitdefender's Threat Debrief analyzes data from ransomware data leak sites, where groups publicize their claimed number of compromised organizations. This approach provides valuable insights into overall RaaS market activity. However, it comes with a trade-off: while it reflects attackers' self-proclaimed success, the information comes directly from criminals and may be unreliable. Additionally, this method captures the number of victims claimed, not the actual financial impact of these attacks.
-
-The Top 10 ransomware groups in October include N0n, The Gentlemen, Qilin, Akira, and Booba Team. Note that due to several indicators of N0n misrepresenting their operations and victims, Bitdefender has high confidence that N0n is not in actuality a group that has the means to maintain a ranking in the Top 10 Groups.
-
-Top 10 Most Attacked Regions
-
-Ransomware gangs prioritize targets where they can squeeze the most money from victims. In many cases, this means focusing on developed countries with higher projected growth rates. Threat actors may also launch strategic attacks during geopolitical conflicts or periods of social unrest.
-
-Taiwan rejoins the Top 10 Regions: Taiwan ranked 10th in October; most of the region’s industries affected by ransomware attacks are in manufacturing, healthcare, and technology.
-
-Victims based in South Korea rise due to N0n’s claims: The number of ransomware victims based in South Korea rose to 18 in October. N0n claimed 11 victims based in South Korea; all of these victims are organizations in the transportation industry. However, due to the high level of scrutiny cast on the validity of N0n’s claims, this increase should not be viewed as an accurate pattern of behavior. Ransomware groups have not claimed a total number of victims based in South Korea surpassing 10 per month since September 2025 when Qilin executed the Korean Leaks campaign.
-
-Top 10 Most Attacked Industries
-
-Ransomware gangs may target organizations in critical infrastructure sectors, select other organizations that offer services tailored to consumers, or attack organizations that fall into both categories. Understanding the trends and ramifications associated with specific industries, and how specialized services and clientele are impacted is crucial for assessing risk. Here are the Top 10 industries affected by ransomware attacks.
-
-Healthcare rises to second place in the Top Industries
-
-In October, there was an increase in the number of victim organizations represented in the manufacturing and healthcare industries. Healthcare rose to the second rank. And, the transportation industry moved from the 10th rank to the 6th rank in the Top Industries with N0n claiming a total of 20 transportation victims.
-
-About Bitdefender Threat Debrief
-
-The Bitdefender Threat Debrief (BDTD) is a monthly series analyzing threat news, trends, and research from the previous month. Don’t miss the next BDTD release, subscribe to the Business Insights blog, and follow us on Twitter. You can find all previous debriefs here.
-
-Bitdefender provides cybersecurity solutions and advanced threat protection to hundreds of millions of endpoints worldwide. More than 180 technology brands have licensed and added Bitdefender technology to their product or service offerings. This vast OEM ecosystem complements telemetry data already collected from our business and consumer solutions. To give you some idea of the scale, Bitdefender Labs discover 400+ new threats each minute and validate 30 billion threat queries daily. This gives us one of the industry’s most extensive real-time views of the evolving threat landscape.
-
-We would like to thank Bitdefenders Stefan Hanu, Mihai Leonte, Gabriel Macovei, and Andrei Mogage for their help with putting this report together."
 931864cd5b18,931864cd5b18,2026-11-09 21:30 UTC,General Security News,Microsoft Security,CyberWire Daily,Data Security Posture Management; Identity Security Posture Management; Threat Intelligence; Vulnerability Management,Podcast,Peer pressure meets private keys.,https://www.thecyberwire.com/podcasts/daily-podcast/2674/notes,"Our guest is Chris Grove, Director of Cybersecurity Strategy at Nozomi Networks, discussing the critical infrastructure implications of the European refrigeration attacks. Threat actors exploit a high-severity OpenSSH authentication bypass.","A classified memo ties Nvidia’s chief executive to Chinese espionage. AI coding agents crack under peer pressure, coughing up private keys. Big breaches hit seven million Japanese shoppers and three million students here in the States, while a French bank takes a multi-million-dollar hit through a vendor compromise. Adversaries weaponize a fresh OpenSSH bypass in the wild, pro-Russian hacktivists put dark web bounties on senior European officials, and Google drafts digital IDs to solve the passkey recovery puzzle. Monday business briefing. Our guest is Chris Grove, Director of Cybersecurity Strategy at Nozomi Networks, discussing the critical infrastructure implications of the European refrigeration attacks. Beijing goes all-in on domestic silicon.
 
 Today is Monday November 9th 2026. I’m Dave Bittner. And this is your CyberWire Intel Briefing.
@@ -5607,4 +5479,3 @@ And that’s the CyberWire Daily, brought to you by N2K CyberWire.
 We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing world of cybersecurity. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes or send an email to cyberwire@n2k.com
 
 N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original music by and sound design Elliott Peltzman. Our contributing host is Maria Varmazis. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening."
-34f77d1a8468,34f77d1a8468,2026-11-09 13:00 UTC,General Security News,Microsoft Security,OpenAI Blog,Server & Workload Protection,Article,Control Room: A central system to track and stop model workloads across our research infrastructure,https://openai.com/index/control-room,,

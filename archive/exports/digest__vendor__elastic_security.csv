@@ -1,4 +1,169 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+875c342493bb,747ae08aa600,2026-12-09 20:08 UTC,"Attacks, Breaches & Threat Intel",Elastic Security,Elastic Security Labs,File Security; Endpoint Security; Vulnerability Management,Article,When the web shell never lands: Detecting NemesIIS and iis2bleed,https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection,"To complement this behavioral coverage, we developed two detections based on the exploit-specific request artifacts visible in the Elastic IIS integration","NemesIIS (CVE-2026-142748) runs attacker code inside w3wp.exe from one unauthenticated HTTP request. iis2bleed (CVE-2026-145705) reads past a cached file in HTTP.sys and can hand back web.config with its machineKey. Microsoft patched both on December 8, 2026. Neither one has to spawn a child process to succeed, so the exploit attempt can come and go before an endpoint rule has anything to fire on. We built two ES|QL rules that match the exploit artifacts in IIS access and error logs, and they sit on top of five endpoint rules that already fire on post-exploitation behavior. This post covers both rules, the IIS Enhanced Logging change that makes the iis2bleed Range header visible, and an ES|QL hunt for the malformed range pattern behind the over-read.
+
+NemesIIS
+
+iis2bleed
+
+CVE
+
+CVE-2026-142748
+
+CVE-2026-145705
+
+Component
+
+ASP.NET runtime compilation pipeline (.NET Framework)
+
+HTTP.sys kernel-mode driver
+
+Impact
+
+Unauthenticated RCE inside w3wp.exe
+
+Memory disclosure, chainable to RCE via machineKey
+
+Not affected
+
+ASP.NET Core
+
+Not stated
+
+Fix
+
+December 2026 .NET Framework update
+
+December 2026 Windows security update
+
+Elastic request-layer rule
+
+Potential NemesIIS ASP.NET Remote Code Execution Attempt
+
+Potential IIS HTTP.sys Memory Disclosure via iis2bleed
+
+Log source required
+
+IIS access and error logs, default W3C fields
+
+IIS access logs; Range header needs Enhanced Logging
+
+NemesIIS: Unauthenticated RCE in the ASP.NET compilation pipeline (CVE-2026-142748)
+
+NemesIIS chains legacy path handling, URL parsing inconsistencies, and unescaped filenames in generated VB.NET code. A crafted request can inject code during ASP.NET runtime compilation and execute within w3wp.exe, even when the eventual HTTP response is an error.
+
+Affected systems: IIS with classic ASP.NET on the .NET Framework, demonstrated across Windows Server 2012–2025. The published exploitation chain relies on legacy path handling, which is enabled by default when an application's httpRuntime targetFramework is unset or earlier than 4.6.2, regardless of the installed .NET Framework version. Searchlight Cyber demonstrated exploitation against a fresh IIS and ASP.NET installation with the default site unchanged. ASP.NET Core is not affected. Apply the December 2026 .NET Framework security update appropriate for the installed Windows and .NET versions; see Microsoft's CVE-2026-142748 advisory and Searchlight Cyber's technical analysis.
+
+Iis2bleed: HTTP.sys memory disclosure over HTTP/2 and HTTP/3 (CVE-2026-145705)
+
+iis2bleed is an out-of-bounds read in HTTP.sys when constructing multipart responses to multi-range requests over HTTP/2 or HTTP/3. The published IIS chain can read beyond a cached file into adjacent worker-process memory, potentially exposing web.config and connection strings. An explicitly configured ASP.NET machineKey can enable a separate ViewState-based RCE chain.
+
+Affected systems: Unpatched Windows HTTP.sys implementations supporting the vulnerable HTTP/2 or HTTP/3 range-processing path, including affected Windows Server 2019, 2022, and 2025 releases listed by Microsoft. Apply the December 2026 Windows security update for the OS build. Disabling HTTP/2 and HTTP/3 is a temporary mitigation, whereas blocking 8.3 short names disrupts only the demonstrated web.config chain, not the underlying flaw. See Microsoft's CVE-2026-145705 advisory and the iis2bleed technical write-up.
+
+Elastic Security detection coverage for NemesIIS and iis2bleed
+
+The two issues differ at the request layer, but successful execution can converge on familiar IIS worker-process behavior.
+
+Existing endpoint rules for IIS post-exploitation
+
+Existing Elastic detections cover:
+
+Process execution: Suspicious Microsoft IIS Worker Descendant; Suspicious Microsoft IIS Child Process; Web Shell Detection: Script Process Child of Common Web Processes.
+
+File creation: Potential IIS Web Shell File Creation.
+
+In-process activity: Potential Shellcode Injection via a WebShell.
+
+The endpoint rules above are generic post-exploitation signals: memory disclosure or in-process execution may occur without spawning a child process.
+
+To complement this behavioral coverage, we developed two detections based on the exploit-specific request artifacts visible in the Elastic IIS integration.
+
+Detecting NemesIIS exploit attempts in IIS logs (CVE-2026-142748)
+
+The NemesIIS rule searches IIS access and error logs for two necessary features of the published technique:
+
+A VB.NET compiler-directive breakout sequence.
+
+Legacy multi-dot path traversal.
+
+The rule normalizes URL encoding and Unicode character variants before matching. HTTP 200 is not required: code can execute before a subsequent 404 or 500. A match indicates attempted injection, not confirmed execution.
+
+Detecting iis2bleed with a 404 and 206 correlation rule (CVE-2026-145705)
+
+The iis2bleed rule correlates two IIS access-log artifacts:
+
+Staging request: a short-name GET returning HTTP 404 with Win32 status 0.
+
+Range response: HTTP 206 with Win32 status 998 (ERROR_NOACCESS).
+
+INLINE STATS collects staging timestamps by source.ip and destination.ip. MV_EXPAND lets the rule check for a matching 404 up to 30 seconds before or after each 206.
+
+The correlation uses original event timestamps and includes same-second matches to account for IIS W3C timestamp granularity. The rule returns each matching 206 once for investigation, even when several 404s qualify. This captures the staging request and range response without custom Range header logging. Confirming that sensitive bytes were returned requires separate evidence.
+
+How to log and hunt the iis2bleed Range header
+
+The published exploitation technique for CVE-2026-145705 uses a syntactically valid multi-range HTTP request over HTTP/2 or HTTP/3 containing two open-ended byte ranges, the first of which is unsatisfiable. Standard IIS access logging does not record the Range request header, so the header must be added through IIS Enhanced Logging and mapped into Elastic before this activity can be detected.
+
+How to log the IIS Range header with Enhanced Logging
+
+IIS 8.5 and later can record custom request headers in site-level W3C logs:
+
+At the IIS site level, open “Logging” > “Select Fields” > “Add Field” and configure:
+
+Field name: Range
+
+Source type: Request Header
+
+Source: Range
+
+Use W3C logging and retain:
+
+c-ip
+
+cs-host or s-sitename
+
+cs-method
+
+cs-uri-stem
+
+cs-version
+
+sc-status
+
+sc-substatus
+
+sc-win32-status
+
+IIS writes custom fields to a new log file with _x in its name.
+
+In the Elastic IIS integration, enable Preserve original event and create logs-iis.access@custom:
+
+PUT _ingest/pipeline/logs-iis.access@custom { ""processors"": [ { ""grok"": { ""field"": ""event.original"", ""patterns"": [ ""^%{GREEDYDATA} (?:-|%{NOTSPACE:http.request.headers.range})$"" ], ""ignore_missing"": true, ""ignore_failure"": true } } ] }
+
+This parser assumes Range is the final W3C field. It leaves the field unset when IIS records -, indicating that the request did not contain the header.
+
+ES|QL hunt for the iis2bleed multipart Range header
+
+Leveraging the newly ingested fields, the following ES|QL hunt identifies the two-open-ended-range pattern used by the public iis2bleed research and reconstruction:
+
+The rule detects two open-ended byte ranges where the first offset is larger than the second, matching the request shape used to trigger the iis2bleed over-read.
+
+How to patch and detect NemesIIS and iis2bleed
+
+We recommend the following steps:
+
+Patch affected Windows and .NET Framework installations using Microsoft's December 8 fixes.
+
+Enable IIS W3C access logging and ingest it with the Elastic IIS integration. Include client and server IPs, URI path, HTTP status, and Win32 status.
+
+Investigate request-layer alerts alongside Elastic Defend process, file, and memory-related telemetry.
+
+If iis2bleed may have exposed web.config, rotate relevant explicit machine keys and credentials after containment.
+
+About Elastic Security Labs
+
+Elastic Security Labs is the threat intelligence branch of Elastic Security dedicated to creating positive change in the threat landscape. Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then integrates that research with the built-in detection and response capabilities of Elastic Security.
+
+Follow Elastic Security Labs on Twitter @elasticseclabs, and check out our research."
 b3c7656c1d48,b3c7656c1d48,2026-12-08 09:59 UTC,"Attacks, Breaches & Threat Intel",Elastic Security,Elastic Security Labs,AI Security; Data Security Posture Management,Article,Machine learning threat detection in Elastic Security,https://www.elastic.co/security-labs/blog/machine-learning-threat-detection,"Some commonly used functions in security detections include: high_count: Detects unusually high event counts within a given time period, such as a sudden increase in failed...","Elastic Security has seven prebuilt machine learning (ML) integrations, wired to 60 detection rules that are mapped to MITRE ATT&CK. Prebuilt anomaly detection jobs run alongside them. The jobs learn what normal looks like for each user and host in your environment and then flag the deviations. Supervised classifiers take a different route, scoring each event as malicious or benign. You can enable the jobs from the Elastic Security app or install an entire integration with one /security-ml-integrations command in Claude Code or Cursor. Neither path asks you for training data.
 
 In this blog post, we cover what ships and how to read the results in Anomaly Explorer and Discover. And we look at how to tune the jobs and rules when your environment disagrees with the baseline.

@@ -1,4 +1,157 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+d96ad5f7b25d,747ae08aa600,2026-12-09 07:04 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Server & Workload Protection,Article,CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework,https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework,A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-142748 as they're released,"NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild.
+
+Key Takeaways
+
+CVE-2026-142748, dubbed NemesIIS, is a critical unauthenticated remote code execution vulnerability in ASP.NET on Microsoft.NET Framework, reachable through IIS.
+
+Proofs-of-concept are public, and watchTowr and Searchlight Cyber report exploitation attempts in the wild, though Microsoft and CISA do not list it as exploited.
+
+Microsoft patched it on December 8 as part of its December 2026 Patch Tuesday release.
+
+Background
+
+Tenable's Research Special Operations (RSO) team has compiled this blog to answer Frequently Asked Questions (FAQ) regarding NemesIIS, a remote code execution vulnerability in Microsoft IIS and ASP.NET Framework.
+
+FAQ
+
+What is NemesIIS?
+
+NemesIIS is the name Searchlight Cyber gave to CVE-2026-142748, a code injection vulnerability in ASP.NET on Microsoft.NET Framework. According to Microsoft, it affects ASP.NET applications on .NET Framework that allow runtime compilation, and third-party applications and frameworks that use the runtime compilation pipeline could also be affected. Searchlight Cyber says an unauthenticated, remote attacker can exploit it with one crafted HTTP request against a fresh Windows installation with IIS and ASP.NET enabled.
+
+CVE
+
+Description
+
+CVSSv3
+
+CVE-2026-142748
+
+.NET Framework Remote Code Execution Vulnerability
+
+9.8
+
+When was it disclosed?
+
+Searchlight Cyber and OpenAI jointly reported the vulnerability to Microsoft on December 2. Microsoft patched it on December 8 as part of its December 2026 Patch Tuesday release, and Searchlight Cyber announced NemesIIS the same day while holding back technical details to give defenders time to apply mitigations. Searchlight Cyber later published its full technical writeup after a proof-of-concept (PoC) became public and, according to Searchlight Cyber, GreyNoise recorded exploitation in the wild. Adam Kues, the Searchlight Cyber researcher who discovered NemesIIS, says OpenAI models such as Daybreak heavily assisted the work, though he adds that the models needed a lot of guidance.
+
+Which versions are affected?
+
+Microsoft's advisory lists.NET Framework on Windows 10, Windows 11 and Windows Server 2016 through Windows Server 2025. Searchlight Cyber says Windows Server 2012 is also vulnerable. Windows Server 2012 and 2012 R2 do not appear in Microsoft's advisory, and their Extended Security Updates ended in October 2026. According to Microsoft, .NET Core and .NET 5 or later are not affected.
+
+How many hosts are potentially affected?
+
+Security researcher Kevin Beaumont estimates that around 3.7 million internet-facing IIS servers are potentially vulnerable, based on Shodan data.
+
+Has NemesIIS been exploited in the wild?
+
+On December 9, watchTowr said it was observing in-the-wild exploitation attempts.
+
+Well, that didn’t take long. watchTowr Intel is already observing in-the-wild exploitation attempts of NemesIIS.This now becomes another race to see who can find as many “/default.aspx” paths as possible for wider reliable exploitation. pic.twitter.com/IZiSZX4Wkt
+
+— watchTowr (@watchtowrcyber) December 9, 2026
+
+In a post on X, Kues said that in-the-wild exploitation had been seen.
+
+We have seen PoCs of NemesIIS publicly released and in the wild exploitation. We have published the full technical write up to assist defenders in understanding the complete technical details of our finding: https://t.co/VDLrNSdzZ8
+
+— hashkitten (@hash_kitten) December 9, 2026
+
+As of December 9, Microsoft's advisory lists CVE-2026-142748 as not exploited, and it is not in CISA's Known Exploited Vulnerabilities (KEV) catalog. We will update this blog if that changes.
+
+Is there a proof-of-concept (PoC) available?
+
+Yes. VulnCheck published a PoC on December 8, and Searchlight Cyber's full writeup demonstrates code execution with a single request. Several GitHub repositories also claim to offer PoCs, which Tenable Research has not verified.
+
+Are patches or mitigations available?
+
+Yes. Microsoft released.NET Framework updates on December 8 and advises restarting systems after installing them. Microsoft's advisory lists the Knowledge Base (KB) article for each version of Windows.
+
+.NET Framework version
+
+Fixed build
+
+3.5
+
+2.0.50727.8990, 2.0.50727.9077 or 2.0.50727.9192 (varies by Windows version)
+
+4.6.2, 4.7, 4.7.1 and 4.7.2
+
+4.7.4152.0
+
+4.8
+
+4.8.4813.0
+
+4.8.1
+
+4.8.9366.0 (4.8.10011.0 on Windows 11 version 26H2)
+
+Microsoft's advisory does not list a workaround. As an interim mitigation, VulnCheck suggests setting Switch.System.IO.UseLegacyPathHandling to false in the application's configuration file, which turns off legacy path handling.
+
+Have Microsoft.NET or IIS vulnerabilities been exploited before?
+
+Yes. As of December 9, six Microsoft vulnerabilities listed under.NET or IIS product names are in CISA's KEV catalog:
+
+CVE
+
+Product
+
+Date added to KEV
+
+CVE-2024-29059
+
+.NET Framework
+
+February 4, 2025
+
+CVE-2023-38180
+
+.NET Core and Visual Studio
+
+August 9, 2023
+
+CVE-2020-1147
+
+.NET Framework, SharePoint and Visual Studio
+
+November 3, 2021
+
+CVE-2020-0646
+
+.NET Framework
+
+November 3, 2021
+
+CVE-2017-8759
+
+.NET Framework
+
+November 3, 2021
+
+CVE-2017-7269
+
+IIS
+
+November 3, 2021
+
+Has Tenable Research classified this vulnerability as part of Vulnerability Watch?
+
+Yes. CVE-2026-142748 has been classified as a ""Vulnerability of Interest"" as part of Vulnerability Watch.
+
+Has Tenable released any product coverage for this vulnerability?
+
+A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-142748 as they're released. This link will display all available plugins for this vulnerability, including upcoming plugins in our Plugins Pipeline.
+
+Get more information
+
+Microsoft Security Update Guide: CVE-2026-142748
+
+Searchlight Cyber: NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET Framework
+
+Searchlight Cyber: NemesIIS: The Path to RCE in Microsoft IIS
+
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.Learn more about Tenable One, the Exposure Management Platform for the modern attack surface."
 587449646c97,587449646c97,2026-12-08 14:03 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693),https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693,"102Critical 1221Important 0Moderate 0Low Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild","102Critical
 
 1221Important
@@ -9965,7 +10118,7 @@ Low
 3.8 / 3.4
 
 CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C"
-1e1604ccd060,a3d815e35bcf,2026-11-18 19:18 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Server & Workload Protection,Article,NGINX2Root (CVE-2026-123007): Frequently asked questions about five critical NGINX vulnerabilities,https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx,A bug is only exploitable if the relevant feature is in use,"Frequently asked questions about five critical NGINX remote code execution vulnerabilities and five additional flaws fixed in F5’s November 18 out-of-band release.
+1e1604ccd060,a3d815e35bcf,2026-11-18 19:18 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management; Server & Workload Protection,Article,NGINX2Root (CVE-2026-123007): Frequently asked questions about five critical NGINX vulnerabilities,https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx,A bug is only exploitable if the relevant feature is in use,"Frequently asked questions about five critical NGINX remote code execution vulnerabilities and five additional flaws fixed in F5’s November 18 out-of-band release.
 
 Key takeaways
 
