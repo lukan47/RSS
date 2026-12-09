@@ -1,4 +1,779 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+586d45993c7f,586d45993c7f,2026-12-08 20:25 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,"Microsoft Patch Tuesday, December 2026 Security Update Review",https://blog.qualys.com/vulnerabilities-threat-research/2026/12/08/microsoft-patch-tuesday-december-2026-security-update-review,An attacker who successfully exploited this vulnerability could escalate from write privileges on a synced on-premises Entra account to administrator privileges in the Entra...,"As organizations prepare to wrap up the year, Microsoft’s December 2026 Patch Tuesday serves as a reminder that attackers do not take holidays. This month’s release addresses a broad range of security vulnerabilities, including high-severity flaws that could enable remote code execution, privilege escalation, and credential compromise.
+
+Microsoft Patch Tuesday for December 2026
+
+A review of Microsoft’s 2026 Patch Tuesday releases reveals a significant increase in the number of vulnerabilities addressed throughout the year. This trend reflects both the evolving threat landscape and increased scrutiny from security researchers.
+
+The graph below highlights a notable increase in the volume of CVEs addressed by Microsoft during 2026.
+
+In this month’s updates, Microsoft addressed 1329 vulnerabilities, including 108 critical and 1220 important-severity vulnerabilities. In the updates, Microsoft has not addressed any vulnerabilities impacting Microsoft Edge (Chromium-based).
+
+In this month’s updates, Microsoft has addressed two vulnerabilities exploited in the wild. Microsoft also updated two publicly known vulnerabilities in this month’s updates.
+
+InstaScan detects within 8 minutes of disclosure, and before Google search was surfacing any results on the CVEs.
+
+Find out more about InstaScan
+
+This month’s release includes fixes for several vulnerabilities that could potentially enable remote code execution, privilege escalation, or denial-of-service attacks. As always, timely patch deployment is crucial to reduce exposure and ensure systems remain resilient against exploitation attempts.
+
+The December 2026 Microsoft vulnerabilities are classified as follows:
+
+Zero-day Vulnerabilities Patched in December Patch Tuesday Edition
+
+CVE-2026-139934: Azure API Management Elevation of Privilege Vulnerability
+
+Incorrect authorization flaw in Azure API Management may allow an unauthenticated attacker to elevate privileges over a network.
+
+CVE-2026-145693: Microsoft Exchange Server Spoofing Vulnerability
+
+A cross-site scripting flaw in Microsoft Exchange Server may allow an unauthenticated attacker to perform network spoofing.
+
+CVE-2026-20961: Microsoft Entra Connect Elevation of Privilege Vulnerability
+
+An incorrect authorization in Microsoft Entra Connect Sync may allow an authenticated attacker to elevate privileges over a network. An attacker who successfully exploited this vulnerability could escalate from write privileges on a synced on-premises Entra account to administrator privileges in the Entra cloud tenant.
+
+CVE-2026-135312: Windows Narrator Elevation of Privilege Vulnerability
+
+An authentication bypass using an alternate path or channel in Windows Narrator may allow an unauthenticated attacker to elevate privileges with a physical attack. An unauthenticated attacker with physical access to an affected device could use Windows Narrator from the lock screen to bypass sign-in restrictions and run code in the context of the account.
+
+Critical Severity Vulnerabilities Patched in December Patch Tuesday Edition
+
+CVE
+
+Title
+
+Description
+
+CVE-2026-142748
+
+.NET Framework Remote Code Execution Vulnerability
+
+A code injection flaw in .NET Framework may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-133300
+
+Azure Center for SAP Solutions Remote Code Execution Vulnerability
+
+An incorrect authorization flaw in Azure Center for SAP Solutions may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-69515
+
+Azure Portal Elevation of Privilege Vulnerability
+
+An improper input validation flaw in Azure Portal may allow an authenticated attacker to elevate privileges over a network.
+
+CVE-2026-142731
+
+DirectX Elevation of Privilege Vulnerability
+
+A use-after-free flaw in Windows DirectX may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-129192
+
+Line Printer Daemon Service (LPD) Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in the Line Printer Daemon Service may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-118743
+
+Microsoft Copilot Elevation of Privilege Vulnerability
+
+A server-side request forgery flaw in Microsoft Copilot may allow an authenticated attacker to elevate privileges over a network.
+
+CVE-2026-135332
+
+Microsoft Defender Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Microsoft Defender may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-131664, CVE-2026-128173
+
+Microsoft Exchange Online Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Microsoft Exchange Online may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-132572, CVE-2026-132575, CVE-2026-118158
+
+Microsoft Exchange Server Remote Code Execution Vulnerability
+
+A use-after-free flaw in Microsoft Exchange Server may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-132569
+
+Microsoft Exchange Server Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Microsoft Exchange Server may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-128283
+
+Microsoft Graphics Component Remote Code Execution Vulnerability
+
+An integer overflow or wraparound flaw in Microsoft Graphics Component may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-45477
+
+Microsoft Identity Manager (MIM) Remote Code Execution Vulnerability
+
+A deserialization of untrusted data in Microsoft Identity Manager (MIM) may allow an authenticated attacker to execute code over a network.
+
+CVE-2026-145700
+
+Microsoft Intune Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Microsoft Intune may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-135352, CVE-2026-139922
+
+Microsoft QUIC Remote Code Execution Vulnerability
+
+A use-after-free flaw in Microsoft QUIC may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-122205, CVE-2026-142730
+
+Microsoft Windows Codecs Library Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Microsoft Windows Codecs Library may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-124096
+
+Microsoft Windows Search Component Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Microsoft Windows Search Component may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-122273, CVE-2026-122213
+
+Windows App Client for Windows Desktop Remote Code Execution Vulnerability
+
+A use-after-free flaw in Windows Remote Desktop may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-122208
+
+Windows App Client for Windows Desktop Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Windows Remote Desktop may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-129196
+
+Windows App Client for Windows Desktop Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Remote Desktop Client may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-129200
+
+Windows CNG Key Isolation Service Elevation of Privilege Vulnerability
+
+An untrusted pointer dereference flaw in Windows CNG Key Isolation Service may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-129198
+
+Windows Connected User Experiences and Telemetry Elevation of Privilege Vulnerability
+
+A use-after-free flaw in Windows Connected User Experiences and Telemetry may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-122215
+
+Windows Cryptographic Services Remote Code Execution Vulnerability
+
+A double free flaw in Windows Cryptographic Services may allow an authenticated attacker to execute code locally.
+
+CVE-2026-122206, CVE-2026-142747
+
+Windows DNS Remote Code Execution Vulnerability
+
+A use-after-free flaw in Windows DNS may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-125604
+
+Windows DNS Server Remote Code Execution Vulnerability
+
+A race condition flaw in DNS Server may allow an authenticated attacker to execute code over a network.
+
+CVE-2026-122219
+
+Windows GDI+ Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Windows GDI+ may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-141670, CVE-2026-141666
+
+Windows Imaging Component Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Windows Imaging Component may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-126515
+
+Windows Imaging Component Remote Code Execution Vulnerability
+
+A use-after-free flaw in Windows Imaging Component may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-132566
+
+Windows Kerberos Remote Code Execution Vulnerability
+
+An out-of-bounds write flaw in Windows Kerberos may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-122202
+
+Windows Local Security Authority (LSA) Remote Code Execution Vulnerability
+
+A use-after-free flaw in Windows Local Security Authority (LSA) may allow an authenticated attacker to execute code over a network.
+
+CVE-2026-130298
+
+Windows Network Address Translation (NAT) Elevation of Privilege Vulnerability
+
+A use-after-free flaw in Windows Network Address Translation (NAT) may allow an authenticated attacker to elevate privileges over an adjacent network.
+
+CVE-2026-135353
+
+Windows OLE Remote Code Execution Vulnerability
+
+An out-of-bounds write flaw in Windows OLE may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-122199, CVE-2026-125602
+
+Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability
+
+A remote code execution flaw in Windows Routing and Remote Access Service (RRAS) may allow attacker to gain an unauthenticated access to victim’s machine.
+
+CVE-2026-145328
+
+Windows Secure Kernel Mode Elevation of Privilege Vulnerability
+
+A heap-based buffer overflow flaw in Windows Secure Kernel Mode may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-128287
+
+Windows SymCrypt Elevation of Privilege Vulnerability
+
+A heap-based buffer overflow flaw in Windows SymCrypt may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-130297
+
+Windows TCP/IP Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Windows TCP/IP may allow an authenticated attacker to execute code locally.
+
+CVE-2026-141671
+
+Windows Text Shaping Remote Code Execution Vulnerability
+
+An integer overflow or wraparound flaw in Windows Text Shaping may allow an unauthenticated attacker to execute code over a network.
+
+Microsoft Office Critical Vulnerabilities
+
+CVE
+
+Product
+
+Title
+
+Description
+
+CVE-2026-133375, CVE-2026-130210, CVE-2026-122940, CVE-2026-130146, CVE-2026-129208
+
+Excel
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Microsoft Office Excel may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-129212, CVE-2026-129209
+
+Excel
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+A use-after-free flaw in Microsoft Office Excel may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-130217
+
+Excel
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+A use-after-free flaw in Microsoft Office Excel may allow an unauthenticated attacker to execute code locally.
+
+CVE-2026-130198
+
+Excel
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+An untrusted pointer dereference flaw in Microsoft Office Excel may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-129210
+
+Excel
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+An out-of-bounds read flaw in Microsoft Office Excel may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-130183
+
+Excel
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+A null pointer dereference flaw in Microsoft Office Excel may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-130095, CVE-2026-130098
+
+Visio
+
+Microsoft Office Visio Remote Code Execution Vulnerability
+
+A use-after-free flaw in Microsoft Office Visio may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-130134
+
+Visio
+
+Microsoft Office Visio Remote Code Execution Vulnerability
+
+An incorrect type conversion or cast flaw in Microsoft Office Visio may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-129213
+
+Visio
+
+Microsoft Office Visio Remote Code Execution Vulnerability
+
+An out-of-bounds read flaw in Microsoft Office Visio may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-122804
+
+Visio
+
+Microsoft Office Visio Remote Code Execution Vulnerability
+
+A stack-based buffer overflow flaw in Microsoft Office Visio may allow an unauthenticated attacker to execute code locally.
+
+CVE-2026-141661
+
+Visio
+
+Microsoft Office Visio Remote Code Execution Vulnerability
+
+An out-of-bounds write flaw in Microsoft Office Visio may allow an authenticated attacker to execute code over a network.
+
+CVE-2026-136562, CVE-2026-136561
+
+SharePoint
+
+Microsoft Office SharePoint Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Microsoft Office SharePoint may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-130196
+
+SharePoint
+
+Microsoft Office SharePoint Remote Code Execution Vulnerability
+
+A deserialization of untrusted data in Microsoft Office SharePoint may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-130228
+
+PowerPoint
+
+Microsoft Office PowerPoint Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Microsoft Office PowerPoint may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-130143
+
+PowerPoint
+
+Microsoft PowerPoint Remote Code Execution Vulnerability
+
+A use-after-free flaw in Microsoft Office PowerPoint may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-130273
+
+Outlook
+
+Microsoft Office Outlook Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Microsoft Office Outlook may allow an unauthenticated attacker to execute code over a network.
+
+Windows Hyper-V Critical Vulnerabilities
+
+CVE
+
+Title
+
+Description
+
+CVE-2026-144372, CVE-2026-118284, CVE-2026-122212, CVE-2026-122203, CVE-2026-122218, CVE-2026-128282, CVE-2026-126520, CVE-2026-125609, CVE-2026-116709, CVE-2026-119973, CVE-2026-116711
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+A use-after-free flaw in Windows Hyper-V may allow an authenticated attacker to execute code locally.
+
+CVE-2026-122272, CVE-2026-126507
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+A race condition flaw in Windows Hyper-V may allow an authenticated attacker to execute code locally.
+
+CVE-2026-122214, CVE-2026-122200
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+A heap-based buffer overflow flaw in Windows Hyper-V may allow an authenticated attacker to execute code locally.
+
+CVE-2026-122277
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+A use-after-free flaw in Windows Hyper-V may allow an unauthenticated attacker to execute code over a network.
+
+CVE-2026-122209
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Release of an invalid pointer or reference in Windows Hyper-V may allow an authenticated attacker to execute code locally.
+
+CVE-2026-125605
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+An off-by-one error in Windows Hyper-V may allow an authenticated attacker to execute code locally.
+
+CVE-2026-129197
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Successful exploitation of this vulnerability requires an attacker to win a race condition.
+
+CVE-2026-118121, CVE-2026-122201, CVE-2026-129199, CVE-2026-128272, CVE-2026-125610, CVE-2026-126517, CVE-2026-125611, CVE-2026-125601, CVE-2026-145330, CVE-2026-135327
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+A use-after-free flaw in Windows Hyper-V may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-144369, CVE-2026-144368
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+A use-after-free flaw in Windows Hyper-V may allow an authenticated attacker to elevate privileges over a network.
+
+CVE-2026-144371
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+A use-after-free flaw in Windows Hyper-V may allow an unauthenticated attacker to elevate privileges over a network.
+
+CVE-2026-144367
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+A heap-based buffer overflow flaw in Windows Hyper-V may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-122275
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+A heap-based buffer overflow flaw in Windows Hyper-V may allow an unauthenticated attacker to elevate privileges over a network.
+
+CVE-2026-122216
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+A race condition flaw in Windows Hyper-V may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-122217
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+An improper authentication flaw in Windows Hyper-V may allow an unauthenticated attacker to elevate privileges over a network.
+
+CVE-2026-116713
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+A null pointer dereference flaw in Windows Hyper-V may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-118281
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+An improper handling of length parameter inconsistency flaw in Windows Hyper-V may allow an authenticated attacker to elevate privileges locally.
+
+Other Microsoft Vulnerability Highlights
+
+CVE
+
+Title
+
+Description
+
+CVE-2026-125524
+
+Microsoft OneDrive Elevation of Privilege Vulnerability
+
+A link following flaw in Microsoft OneDrive may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-122920
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+A use-after-free flaw in the Windows Kernel may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-136582
+
+Windows Installer Elevation of Privilege Vulnerability
+
+An improper access control flaw in Windows Installer may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-122916
+
+Windows Narrator Elevation of Privilege Vulnerability
+
+An untrusted pointer dereference flaw in Windows Narrator may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-122904
+
+HTTP.sys Information Disclosure Vulnerability
+
+Exposure of sensitive system information to an unauthenticated attacker control sphere in Windows HTTP.sys may allow an authenticated attacker to disclose information locally.
+
+CVE-2026-122849
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+A use-after-free flaw in the Windows Kernel may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-122819
+
+Servicing Stack Updates Elevation of Privilege Vulnerability
+
+A link following flaw in Servicing Stack Updates may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-122514
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+An untrusted pointer dereference flaw in Windows Kernel may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-122284
+
+Windows Update Stack Elevation of Privilege Vulnerability
+
+A heap-based buffer overflow flaw in Windows Update Stack may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-137217
+
+Servicing Stack Updates Elevation of Privilege Vulnerability
+
+A link following flaw in Servicing Stack Updates may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-128000
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+A race condition flaw in Windows Kernel may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-128276
+
+Servicing Stack Updates Elevation of Privilege Vulnerability
+
+A heap-based buffer overflow flaw in Servicing Stack Updates may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-125557
+
+Windows Installer Elevation of Privilege Vulnerability
+
+A heap-based buffer overflow flaw in Windows Installer may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-127956
+
+Windows TCP/IP Elevation of Privilege Vulnerability
+
+A use-after-free flaw in Windows TCP/IP may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-130243
+
+Microsoft Authenticator Elevation of Privilege Vulnerability
+
+An authentication bypass by spoofing in Microsoft Authenticator may allow an unauthenticated attacker to elevate privileges locally.
+
+CVE-2026-127936
+
+Windows NTFS Elevation of Privilege Vulnerability
+
+An untrusted pointer dereference flaw in Windows NTFS may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-125152
+
+Windows CoreShell Elevation of Privilege Vulnerability
+
+A use-after-free flaw in Windows CoreShell may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-125494
+
+Windows AppX Deployment Service Elevation of Privilege Vulnerability
+
+An out-of-bounds write flaw in Windows AppX Deployment Service may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-125526
+
+Windows Shell Elevation of Privilege Vulnerability
+
+A link following flaw in Windows Shell may allow an authenticated attacker to elevate privileges locally.
+
+CVE-2026-144365
+
+Windows Hyper-V Information Disclosure Vulnerability
+
+Use of uninitialized resource in Windows Hyper-V may allow an authenticated attacker to disclose information over a network.
+
+CVE-2026-144366
+
+Windows Hyper-V Information Disclosure Vulnerability
+
+A use-after-free flaw in Windows Hyper-V may allow an authenticated attacker to disclose information over a network.
+
+CVE-2026-145321
+
+Windows WinHTTP Spoofing Vulnerability
+
+Insufficiently protected credentials in Windows WinHTTP may allow an unauthenticated attacker to perform spoofing over an adjacent network.
+
+Microsoft Release Summary
+
+This month’s security updates cover the following Microsoft product families:
+
+Product Family
+
+Vulnerabilities Addressed
+
+Distinct Updates
+
+Type of Update
+
+Azure
+
+13
+
+6
+
+Individual
+
+Defender
+
+2
+
+3
+
+Cumulative
+
+Developer Tools
+
+78
+
+35
+
+Cumulative
+
+Exchange Server
+
+16
+
+1
+
+Cumulative
+
+Office
+
+220
+
+16
+
+Cumulative (except 2016)
+
+Office 2016
+
+1
+
+Individual
+
+Other
+
+41
+
+26
+
+Individual
+
+SharePoint Server
+
+43
+
+2
+
+Cumulative
+
+SQL Server
+
+104
+
+9
+
+Cumulative
+
+Windows
+
+811
+
+37
+
+Cumulative
+
+Total
+
+1329
+
+EVALUATE Vendor-Suggested Mitigation with Policy Audit (PA)
+
+With Qualys Policy Audit’s Out-of-the-Box Mitigation or Compensatory Controls, which reduce the risk of a vulnerability being exploited because the remediation (fix/patch) cannot be done now, these security controls are not recommended by any industry standards, such as CIS or DISA-STIG.
+
+Qualys Policy Audit team releases these exclusive controls based on Vendor-suggested Mitigation/Workaround.
+
+Mitigation refers to a setting, common configuration, or general best practice that exists in a default state and could reduce the severity of a vulnerability’s exploitation.
+
+A workaround is a method, sometimes used temporarily, for achieving a task or goal when the usual or planned method isn’t working. Information technology often uses a workaround to overcome hardware, programming, or communication problems. Once a problem is fixed, a workaround is usually abandoned.
+
+The following Qualys Policy Audit Control IDs (CIDs) and System Defined Controls (SDC) have been updated to support Microsoft-recommended mitigation(s) for this Patch Tuesday:
+
+CVE-2026-128304: Windows Fax and Scan Service Remote Code Execution Vulnerability
+
+This vulnerability has a CVSS:3.1 8.1 / 7.1
+
+Policy Audit Control IDs (CIDs):
+
+14916 Status of Windows Services
+
+1161 Status of the ‘Fax’ service
+
+The following QQL will return a posture assessment for the CIDs for this Patch Tuesday:
+
+control.id: [14916,1161]
+
+The next Patch Tuesday is scheduled for January 8, and we will provide details and patch analysis then. Until next Patch Tuesday, stay safe and secure. Be sure to subscribe to the ‘This Month in Vulnerabilities and Patches’ webinar.’
+
+Qualys Monthly Webinar Series
+
+The Qualys Research team hosts a monthly webinar series to help customers close Patch Tuesday exposures faster, safely. Each session shows how Qualys VMDR and InstaScan (part of ETM) work with TruRisk Eliminate on one agent to take you from detection to autonomous remediation.
+
+During the webcast, we’ll cover this month’s high-impact vulnerabilities, including those in this month’s Patch Tuesday alert. We’ll show you how to detect affected assets within minutes of disclosure, mitigate when there’s no patch yet, and roll out fixes in controlled waves with Agent Sara without putting production at risk.
+
+Join the webinar
+
+This Month in Vulnerabilities & Patches"
 ddcca3747bc4,ddcca3747bc4,2026-12-07 20:40 UTC,General Security News,Qualys,Qualys Blog,AI Security,Article,The Pre-Quantum Review: Seven Questions to Answer Before You Migrate,https://blog.qualys.com/qualys-insights/2026/12/07/the-pre-quantum-review-seven-questions-to-answer-before-you-migrate,"The two threats run on different clocks, and the difference between them decides what you migrate first","Post-quantum migration will take years. But you can start planning today with the evidence already in your security tools.
 
 Most post-quantum conversations start with the algorithms: which one, which key size, which vendor supports it. That is the second half of the work. The first half is knowing what you have, and very few organizations do.
@@ -1441,128 +2216,3 @@ Nginx Client Certificate Bypass
 CVE-2026-120967
 
 These QIDs are version-based: they report that the nginx version identified for the target application falls in an affected range. A detection marks an application for investigation"
-8b779fa9a5ec,8b779fa9a5ec,2026-11-18 16:52 UTC,General Security News,Qualys,Qualys Blog,Threat and Exposure Management; Vulnerability Management; AI Security; Data Security Posture Management,Article,Why AI-ROC Is the Future of Exposure Management,https://blog.qualys.com/product-tech/2026/11/18/ai-roc-future-of-exposure-management,"The Verizon 2026 Data Breach Investigations Report found that vulnerability exploitation was the leading way attackers got in, while the median time to patch grew to 43 days","Executive Summary
-
-Security teams have never had better visibility into their assets, vulnerabilities, and threats. What they lack is the speed to act on it. Frontier AI models are surfacing vulnerabilities faster than ever, attackers are using the same models to exploit them within hours, and most remediation still depends on scans, tickets, and change windows. Exposure management needs a new operating model that detects exposures as soon as they are disclosed, focuses only on what is proven exploitable, and remediates autonomously without breaking the business. That operating model is the AI-native Risk Operations Center (AI-ROC).
-
-On October 13, 2026, Microsoft released the largest Patch Tuesday in its history, fixing 1,414 vulnerabilities. That is more than seven times the 193 vulnerabilities Microsoft fixed in October 2025. One of the new vulnerabilities was already being exploited, and the Cybersecurity and Infrastructure Security Agency (CISA) set a deadline of just three days to patch it.
-
-At ROCon Americas 2026, we made the case that most organizations are focused on the wrong question. Knowing how many exposures you have is no longer useful on its own. What matters is how quickly you can turn those exposures into verified risk reduction.
-
-The Vulnerability Surge Has Outpaced Remediation
-
-Over the last twenty years, the security industry has gotten very good at finding things. Organizations now have more data on assets, vulnerabilities, misconfigurations, threat intelligence, and alerts than ever before. The ability to fix what matters has not kept up.
-
-Frontier AI has made that gap much wider. These models are not creating new vulnerabilities. They are surfacing flaws that already existed in code, and they are doing it much faster than before. The last two Patch Tuesdays, with 974 vulnerabilities in September and more than 1,400 in October, show how fast this is moving. Attackers have access to the same AI tools and are using them to weaponize new vulnerabilities within hours. In September, two of the vulnerabilities Microsoft disclosed were already being exploited before a patch was available.
-
-The way most organizations remediate has barely changed. A scanner detects the vulnerability, a second tool adds asset context, a third ranks it, an attack simulation tool tests it, and a ticket is created in the hope that someone fixes it within a 30- or 60-day service-level agreement (SLA). Each of those handoffs adds time, and risk only goes down when the fix is actually applied. This process was not built for attackers who move in hours.
-
-What the Surge Means for Security Teams
-
-Remediation timelines are shrinking from weeks to days, but the resources to meet them are not keeping pace.
-
-SLAs are moving from weeks to days. The 30- and 60-day SLAs most programs were built around no longer match the threat. Critical vulnerabilities now need to be patched in days, and mandates from CISA and CERT-In, the Indian Computer Emergency Response Team, can require remediation in as little as 12 to 24 hours.
-
-Exploitation is how most breaches now start. The Verizon 2026 Data Breach Investigations Report found that vulnerability exploitation was the leading way attackers got in, while the median time to patch grew to 43 days.
-
-Budgets and headcount are not keeping pace. Only 15% of security leaders expect their budgets to grow by more than 10%. Hiring more analysts is not a realistic answer.
-
-There are too many findings to fix. One large Qualys customer had 62.5 million findings. No team has the time or budget to work through that many.
-
-The Ideal Operating Model for Exposure Management
-
-None of this is a new problem. Exposure management still comes down to the same basics of visibility, prioritization, and remediation. What has changed is the speed at which each of them has to happen.
-
-Detection must happen in real time. New exposures should be identified as soon as a vulnerability is disclosed, not after the next scheduled scan.
-
-Prioritization must be based on proof. Risk scores tell you what could be dangerous. Teams need to know whether an attacker can actually reach and exploit the vulnerability in their environment.
-
-Remediation must take hours, not a month. Low-risk fixes should be automated, and every fix should be checked to confirm it worked.
-
-These steps also need to run on one platform. Every handoff between separate tools and teams adds delay, and that delay is the window attackers use.
-
-Qualys calls this operating model the Risk Operations Center (ROC). When AI agents handle the time-sensitive work at each stage, it becomes an AI-native ROC, or AI-ROC.
-
-How Qualys Operationalizes the AI-ROC
-
-The Qualys AI-ROC brings this operating model together on the Qualys Enterprise TruRisk Management Platform. It pulls in every asset and exposure across cloud, on-premises, operational technology (OT), Internet of Things (IoT), mobile, and AI environments, enriches them with threat intelligence and business context, and then prioritizes and remediates the risk that matters. Three AI agents handle the work that has to happen at machine speed: Agent Insta for detection, Agent Val for validation, and Agent Sara for remediation.
-
-AI-Speed Detection with InstaScan
-
-With traditional scanning, a vendor has to write a detection signature, roll it out, and then customers have to rescan their environment. That can take a day or two before a team even knows it is affected. InstaScan, powered by Agent Insta, monitors vendor advisories around the clock and matches them against the asset and software data customers already have. No new scan is needed. After the October release, Agent Insta customers had detections within five minutes.
-
-Hyper-Prioritization with TruConfirm
-
-Even after applying threat intelligence and business context, a large organization can still be left with hundreds of thousands of findings. TruConfirm, powered by Agent Val, tests whether those findings can actually be exploited in the customer’s environment, using production-safe payloads that never download malware. For the customer mentioned above, this reduced 62.5 million findings to 60,000 that were confirmed exploitable.
-
-Zero-Day Remediation with TruRisk Eliminate
-
-Detection and prioritization only matter if the risk gets fixed. Before launching TruRisk Eliminate with TruConfidence, we kept asking why teams were not remediating faster. Automation was not the blocker, since patch automation tools have existed for years. Confidence was. Teams did not know whether they were choosing the right fix, whether a patch would crash a business application, or whether compensating controls already covered the risk.
-
-TruRisk Eliminate with TruConfidence is built to answer those questions and to be the system of record and system of action for cyber risk reduction. It takes prioritized findings from Qualys or third-party tools and recommends the right fix for each one. A patch reliability score shows how likely a patch is to deploy without issues, and integrations with firewalls and other controls show when a compensating control already covers the risk. Patching is not always the answer. If a company has moved from Zoom to Microsoft Teams and a Zoom zero-day is disclosed, the right action is to uninstall Zoom rather than patch it.
-
-Agent Sara plans the rollout. Low-impact updates such as browsers and standalone utilities are patched automatically with no reboot required. Production workloads are patched in rings, starting in a lab environment, with health monitoring through partners like Dynatrace. If CPU, memory, or network indicators show a problem, Agent Sara stops the rollout and rolls the patch back. When a patch is not safe to deploy, Agent Sara applies a mitigation instead.
-
-Trust Is Built Into the AI-ROC
-
-As soon as agents start remediating, security and IT teams ask the same four questions. The AI-ROC answers each one with a setting the team controls.
-
-What breaks if the agent gets it wrong? Every patch carries an AI reliability score based on real-world deployments. Dependency and downtime impact are known before anything is approved, and rollback is staged in advance.
-
-Can we start small and prove it? Deployment waves let teams start with zero-touch automation for low-impact fixes, use ring-based rollouts for everything else, and keep tighter control over their most critical systems. Each team decides where to start.
-
-How do I know why it did that? ROCky, the Qualys conversational AI interface, and every agent show their reasoning, including the threat, the affected asset, any compensating control, and the TruConfirm evidence behind each action.
-
-Can I take the wheel back? Each wave can have its own approval gate. Rollback happens automatically if a service degrades, and nothing is marked closed until it has been revalidated.
-
-Policy, risk appetite, confidence thresholds, approval gates, and exceptions stay with the security team, and the agents work within those boundaries. Autonomy is not something teams have to take on faith. They control how much of it to use, and the program can grow with the environment instead of with headcount.
-
-How the Three Agents Handle a Zero-Day
-
-At ROCon, we walked through how the agents worked together on CVE-2026-81963, a Windows vulnerability from the September Patch Tuesday that CISA added to its Known Exploited Vulnerabilities (KEV) Catalog on the same day. Agent Insta detected it in the customer’s environment within minutes of disclosure. Agent Val confirmed it was exploitable on the customer’s assets. Agent Sara saw that the patch required a reboot and already had a low reliability score, so it deployed to the lab environment first. When health indicators showed issues, Agent Sara rolled the patch back and applied a temporary mitigation, reducing the risk without the patch ever reaching production.
-
-What Comes Next for the AI-ROC
-
-Organizations can adopt the AI-ROC in stages. The journey begins with AI-speed detection, then extends CTEM across every tool already in use, moves to autonomous risk elimination, and finally quantifies cyber risk in business terms for the chief information security officer (CISO), the chief financial officer (CFO), and the board. Each stage builds on the one before it, so teams see results early while working toward a fully autonomous program.
-
-The AI-ROC will continue to grow with the attack surface. As applications, AI systems, and more advanced attack techniques create new kinds of exposure, they will come into the same platform, the same risk view, and the same agent-driven workflows.
-
-Agentic ROC Studio and the Future of Agentic AI in Risk Operations
-
-The next step is Agentic ROC Studio, a concept Qualys is building toward. Every security team has its own runbooks, its own tools, and its own way of working, and no set of prebuilt agents can cover all of it. Agentic ROC Studio is designed to let teams build agents around how they already operate. A team would describe what an agent should do in plain language, choose the tools it is allowed to use, and have it running in minutes, with no scripting required.
-
-These agents would work alongside the Qualys AI agents for exposure, threat, patch, and compliance, and connect to third-party tools and agents across security, IT, cloud, and identity to run as one cross-domain workflow. That is where agentic AI in risk operations is headed: a digital workforce that takes on the repetitive work across the entire risk program, while the security team sets the rules and stays in the loop.
-
-Conclusion
-
-Frontier AI has changed the pace of vulnerability management. Record Patch Tuesdays have arrived for two consecutive months; attackers can weaponize new flaws within hours, and the SLAs most programs were built on no longer hold. Adding more scanners, more findings, and more tickets will not close that gap.
-
-What closes it is an operating model built for AI speed. That means detecting new vulnerabilities as soon as they are disclosed, proving which ones can be exploited, and remediating them autonomously with safeguards that let teams trust the results. The AI-ROC brings all of this together on one platform, with AI agents doing the work at machine speed and security teams in control of every decision that matters.
-
-Every tool on the market can tell you how many exposures you have. The organizations that stay ahead in the frontier AI era will be the ones that can answer a harder question: how quickly can we turn exposure into verified risk reduction?
-
-Ready to see how the Qualys AI-ROC detects, validates, and remediates exposures at AI speed? Watch the full session from ROCon Americas 2026, then try it in your own environment with a free 30-day trial of Qualys Enterprise TruRisk Management (ETM).
-
-Watch the Session Start Your ETM Trial
-
-Frequently Asked Questions (FAQs)
-
-What Is an AI-ROC?
-
-An AI-native Risk Operations Center. It detects exposures as soon as they are disclosed, proves which are exploitable, remediates with guardrails, and revalidates before closure. Security teams set policy and stay in control.
-
-What Do the Three Agents Do?
-
-Agent Insta handles detection. Agent Val handles validation. Agent Sara handles remediation, including reliability scoring, ring rollouts, and rollback.
-
-Can the Agents Patch Without Approval?
-
-Only within the boundaries the team sets. Low-impact updates can be zero-touch. Each wave can have its own approval gate. Rollback is automatic if a service degrades. Nothing is marked closed until it has been revalidated.
-
-What Is Agentic ROC Studio?
-
-A planned capability that will let teams build their own agents around existing runbooks, in plain language, with no scripting. Those agents will work alongside the Qualys agents and connect to third-party tools.
-
-How Fast Does InstaScan Detect?
-
-It matches new advisories against the asset and software data customers already have, so no new scan is required. After the October 2026 release, Agent Insta customers had detections within five minutes."

@@ -1,4 +1,939 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+587449646c97,587449646c97,2026-12-08 14:03 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693),https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693,"102Critical 1221Important 0Moderate 0Low Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild","102Critical
+
+1221Important
+
+0Moderate
+
+0Low
+
+Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild.
+
+Microsoft patched 1323 CVEs in its December 2026 Patch Tuesday release, with 102 rated critical and 1221 rated as important. Our counts omitted 2 CVEs that were already addressed by Microsoft via servicing and do not require additional customer action to resolve.
+
+This month's update includes patches for 293 products and components. The following table lists the products with the most CVEs patched this month. A full list of patched products is available in the appendix.
+
+Rank
+
+Product
+
+CVE Count
+
+1
+
+Microsoft Office Excel
+
+115
+
+2
+
+SQL Server
+
+103
+
+3
+
+Microsoft Office Word
+
+54
+
+4
+
+Windows Hyper-V
+
+52
+
+5
+
+Visual Studio
+
+43
+
+6
+
+Microsoft Office SharePoint
+
+42
+
+7
+
+Windows Kernel
+
+34
+
+8
+
+Windows DNS
+
+22
+
+9
+
+Microsoft Graphics Component
+
+19
+
+10 (Tie)
+
+Windows Management Instrumentation
+
+17
+
+10 (Tie)
+
+Windows NFC Class Extension
+
+17
+
+Elevation of Privilege (EoP) vulnerabilities accounted for 42.6% of the vulnerabilities patched this month, followed by remote code execution (RCE) vulnerabilities at 29.5%.
+
+Critical
+
+CVE-2026-145693 | Microsoft Exchange Server spoofing vulnerability
+
+CVE-2026-145693 is a spoofing vulnerability affecting Microsoft Exchange Server. It received a CVSSv3 score of 9.3 and was rated as critical. According to Microsoft, this vulnerability was exploited in the wild, making it one of two zero-days addressed this month. An unauthenticated attacker could exploit an improper neutralization of input during web page generation in Microsoft Exchange Server to perform spoofing over a network. Successful exploitation would allow an attacker to perform spoofing attacks.
+
+This marks the seventh consecutive month with Microsoft Exchange Server patches. Historically, Microsoft Exchange Server has received 58 total CVEs since January 2022. Prior zero-days in this family include CVE-2024-49040 in November 2024.
+
+Critical
+
+CVE-2026-139934 | Azure API Management elevation of privilege vulnerability
+
+CVE-2026-139934 is an EoP vulnerability affecting Azure API Management. It received a CVSSv3 score of 9.8 and was rated as critical. According to Microsoft, this vulnerability was exploited in the wild, making it one of two zero-days addressed this month. An unauthenticated attacker could exploit an incorrect authorization in Azure API Management to elevate privileges over a network. Successful exploitation would allow an attacker to gain elevated privileges.
+
+Important
+
+CVE-2026-20961 | Microsoft Entra Connect elevation of privilege vulnerability
+
+CVE-2026-20961 is an EoP vulnerability affecting Microsoft Entra Connect. It received a CVSSv3 score of 7.2 and is rated as important. Microsoft has identified this vulnerability as publicly disclosed prior to a patch being available. An authenticated attacker could exploit an incorrect authorization in Microsoft Entra Connect Sync to elevate privileges over a network. Successful exploitation would allow an attacker to gain elevated privileges.
+
+Important
+
+CVE-2026-135312 | Windows Narrator elevation of privilege vulnerability
+
+CVE-2026-135312 is an EoP vulnerability affecting Windows Narrator. It received a CVSSv3 score of 6.8 and is rated as important. Microsoft has identified this vulnerability as publicly disclosed prior to a patch being available. An unauthenticated attacker could exploit an authentication bypass using an alternate path or channel in Windows Narrator to elevate privileges with a physical attack. Successful exploitation would allow an attacker to gain elevated privileges.
+
+Critical
+
+CVE-2026-130196 | Microsoft Office SharePoint remote code execution vulnerability
+
+CVE-2026-130196 is an RCE vulnerability affecting Microsoft Office SharePoint. It received a CVSSv3 score of 9.8 and is rated as critical. It was assessed as “Exploitation More Likely” according to the Microsoft Exploitability Index.
+
+An unauthenticated attacker could exploit a deserialization of untrusted data in Microsoft Office SharePoint to execute code over a network. Successful exploitation would allow an attacker to execute arbitrary code on the affected system.
+
+Critical
+
+CVE-2026-135353 | Windows OLE remote code execution vulnerability
+
+CVE-2026-135353 is an RCE vulnerability affecting Windows OLE. It received a CVSSv3 score of 9.8 and is rated as critical. It was assessed as ""Exploitation More Likely.""
+
+An unauthenticated attacker could exploit an out-of-bounds write in Windows OLE to execute code over a network. Successful exploitation would allow an attacker to execute arbitrary code on the affected system.
+
+Critical
+
+CVE-2026-142748 |.NET Framework remote code execution vulnerability
+
+CVE-2026-142748 is an RCE vulnerability affecting.NET Framework. It received a CVSSv3 score of 9.8 and is rated as critical. It was assessed as ""Exploitation More Likely.""
+
+An unauthenticated attacker could exploit this vulnerability in.NET Framework to execute code over a network. Successful exploitation would allow an attacker to execute arbitrary code on the affected system.
+
+Additional Notable CVEs
+
+The following CVEs also merit attention based on severity, exploitability, or CVSSv3 score:
+
+CVE
+
+Product
+
+Impact
+
+CVSSv3
+
+Exploitability
+
+Notes
+
+CVE-2026-136562
+
+Microsoft Office SharePoint
+
+Remote Code Execution
+
+9.8
+
+Exploitation More Likely
+
+Critical
+
+CVE-2026-130134
+
+Microsoft Office Visio
+
+Remote Code Execution
+
+9.8
+
+Exploitation More Likely
+
+Critical
+
+CVE-2026-122215
+
+Windows Cryptographic Services
+
+Remote Code Execution
+
+8.2
+
+Exploitation More Likely
+
+Critical
+
+CVE-2026-132569
+
+Microsoft Exchange Server
+
+Remote Code Execution
+
+8.1
+
+Exploitation More Likely
+
+Critical
+
+CVE-2026-144368
+
+Windows Hyper-V
+
+Elevation of Privilege
+
+8.0
+
+Exploitation More Likely
+
+Critical
+
+CVE-2026-122284
+
+Windows Update Stack
+
+Elevation of Privilege
+
+7.8
+
+Exploitation More Likely
+
+Important
+
+CVE-2026-122514
+
+Windows Kernel
+
+Elevation of Privilege
+
+7.8
+
+Exploitation More Likely
+
+Important
+
+CVE-2026-122819
+
+Servicing Stack Updates
+
+Elevation of Privilege
+
+7.8
+
+Exploitation More Likely
+
+Important
+
+CVE-2026-122849
+
+Windows Kernel
+
+Elevation of Privilege
+
+7.8
+
+Exploitation More Likely
+
+Important
+
+CVE-2026-122920
+
+Windows Kernel
+
+Elevation of Privilege
+
+7.8
+
+Exploitation More Likely
+
+Important
+
+CVE-2026-125152
+
+Windows CoreShell
+
+Elevation of Privilege
+
+7.8
+
+Exploitation More Likely
+
+Important
+
+CVE-2026-125494
+
+Windows AppX Deployment Service
+
+Elevation of Privilege
+
+7.8
+
+Exploitation More Likely
+
+Important
+
+CVE-2026-125524
+
+Microsoft OneDrive
+
+Elevation of Privilege
+
+7.8
+
+Exploitation More Likely
+
+Important
+
+CVE-2026-125557
+
+Windows Installer
+
+Elevation of Privilege
+
+7.8
+
+Exploitation More Likely
+
+Important
+
+CVE-2026-127936
+
+Windows NTFS
+
+Elevation of Privilege
+
+7.8
+
+Exploitation More Likely
+
+Important
+
+Additional CVEs addressed this month are listed in Microsoft’s Security Update Guide.
+
+Tenable Solutions
+
+A list of all the plugins released for Microsoft’s December 2026 Patch Tuesday update can be found here. As always, we recommend patching systems as soon as possible and regularly scanning your environment to identify those systems yet to be patched.
+
+For more specific guidance on best practices for vulnerability assessments, refer to our blog post on How to Perform Efficient Vulnerability Assessments with Tenable.
+
+Product Appendix
+
+.NET
+
+.NET Core
+
+.NET Framework
+
+ASP.NET Core
+
+Application Information Services
+
+Application Virtualization
+
+Azure API Management
+
+Azure Arc SQL Server
+
+Azure CLI
+
+Azure CycleCloud
+
+Azure DevOps Server
+
+Azure Functions
+
+Azure SQL Database
+
+Azure SQL Managed Instance
+
+Azure Storage Library
+
+BranchCache
+
+Client Server Run-time Subsystem (CSRSS)
+
+Console Window Host
+
+Content Delivery Manager
+
+Desktop Window Manager
+
+Github Copilot
+
+Internet Explorer
+
+Kernel Transaction Manager
+
+Line Printer Daemon Service (LPD)
+
+M365 Copilot
+
+Microsoft ActiveX Installer Service
+
+Microsoft Authentication Library (MSAL) for Node.js
+
+Microsoft Authenticator
+
+Microsoft Azure Kubernetes Service
+
+Microsoft Bluetooth Driver
+
+Microsoft Color Management
+
+Microsoft Defender
+
+Microsoft Defender for Identity
+
+Microsoft Dynamics 365 (on-premises)
+
+Microsoft Entra Connect Sync
+
+Microsoft Exchange Server
+
+Microsoft Graphics Component
+
+Microsoft Identity Manager (MIM)
+
+Microsoft Internet Messaging API
+
+Microsoft Intune
+
+Microsoft Local Security Authority Server (lsasrv)
+
+Microsoft Management Infrastructure
+
+Microsoft Office
+
+Microsoft Office Access
+
+Microsoft Office Click-To-Run
+
+Microsoft Office Excel
+
+Microsoft Office OneNote
+
+Microsoft Office Outlook
+
+Microsoft Office PowerPoint
+
+Microsoft Office Project
+
+Microsoft Office Publisher
+
+Microsoft Office SharePoint
+
+Microsoft Office Visio
+
+Microsoft Office Word
+
+Microsoft OneDrive
+
+Microsoft PowerShell
+
+Microsoft QUIC
+
+Microsoft Teams SDK
+
+Microsoft Teams for Android
+
+Microsoft Trace Data Helper
+
+Microsoft User Experience Virtualization (UE-V)
+
+Microsoft UxTheme Library (uxtheme.dll)
+
+Microsoft Windows App Store
+
+Microsoft Windows Codecs Library
+
+Microsoft Windows Media Foundation
+
+Microsoft Windows Search Component
+
+NXT OS
+
+NuGet Client
+
+OpenSSH for Windows
+
+PowerShellGet
+
+Push Message Routing Service
+
+Quality Windows Audio/Video Experience (QWAVE) service
+
+RPC Runtime
+
+Remote Desktop Client
+
+Role: DNS Server
+
+Role: Windows Fax Service
+
+SQL Server
+
+SQL Server ODBC driver
+
+Servicing Stack Updates
+
+Skype for Business
+
+Storage Port Driver
+
+Telnet Client
+
+Universal Plug and Play (upnp.dll)
+
+VBScript
+
+Visual Studio
+
+Visual Studio Code
+
+Windows Active Directory
+
+Windows Active Directory Lightweight Directory Services
+
+Windows AppX Deployment Service
+
+Windows Assigned Access
+
+Windows Audio Service
+
+Windows Autopilot
+
+Windows Background Intelligent Transfer Service (BITS)
+
+Windows Bind Filter Driver
+
+Windows Biometric Service
+
+Windows BitLocker
+
+Windows Bluetooth Port Driver
+
+Windows Broadcast DVR User Service
+
+Windows Brokering File System
+
+Windows CD-ROM Driver
+
+Windows CNG Key Isolation Service
+
+Windows COM
+
+Windows COM+ Event System Service
+
+Windows Cabinet File API
+
+Windows Camera Frame Server
+
+Windows Camera Frame Server Monitor
+
+Windows Client for NFS
+
+Windows Client/Server Runtime Subsystem
+
+Windows Cloud Files Mini Filter Driver
+
+Windows CloudStore
+
+Windows Common Log File System Driver
+
+Windows Compatibility Inventory Service
+
+Windows Compressed Folder
+
+Windows Configuration Manager
+
+Windows Connect Now Service
+
+Windows Connected Devices Platform Service
+
+Windows Connected User Experiences and Telemetry
+
+Windows Console Driver
+
+Windows CoreShell
+
+Windows Cred SSProvider Protocol
+
+Windows Credential Manager
+
+Windows Cryptographic Services
+
+Windows DHCP Client
+
+Windows DHCP Server
+
+Windows DIAL Client
+
+Windows DNS
+
+Windows DWM Core Library
+
+Windows Defender Application Control (WDAC)
+
+Windows Defender Firewall Service
+
+Windows Deployment Services
+
+Windows Device Association Service
+
+Windows Device Query Broker
+
+Windows Devices Human Interface
+
+Windows Diagnostic Execution Service
+
+Windows Diagnostic Policy Service
+
+Windows DirectX
+
+Windows Distributed File System (DFS)
+
+Windows Distributed Transaction Coordinator
+
+Windows EAP-TTLS
+
+Windows EAPHost Service
+
+Windows Encrypting File System (EFS)
+
+Windows Enhanced Storage
+
+Windows Error Reporting
+
+Windows Event Collector Service
+
+Windows Event Logging Service
+
+Windows Failover Cluster
+
+Windows Fast FAT Driver
+
+Windows Fax Compose Form
+
+Windows Fax and Scan Service
+
+Windows File Server Resource Management Service
+
+Windows Filtering Platform (WFP)
+
+Windows Frame Server Network Camera Source
+
+Windows GDI
+
+Windows GDI+
+
+Windows Graphics Kernel
+
+Windows Group Policy
+
+Windows Group Policy Preference Client
+
+Windows HID Telephony Driver
+
+Windows HTTP Protocol Stack
+
+Windows HTTP.sys
+
+Windows Hello
+
+Windows Host Guardian Service
+
+Windows Hyper-V
+
+Windows IIS
+
+Windows IKE Extension
+
+Windows IP Routing Management Snapin
+
+Windows Image Acquisition
+
+Windows Imaging Component
+
+Windows Input System
+
+Windows Installer
+
+Windows Internal System User Profile
+
+Windows Internet (wininet.dll)
+
+Windows Internet Information Services
+
+Windows Isolation Session Service
+
+Windows Kerberos
+
+Windows Kernel
+
+Windows Kernel-Mode Drivers
+
+Windows LUAFV
+
+Windows Link Layer Topology Discovery Protocol
+
+Windows Local Security Authority (LSA)
+
+Windows Local Security Authority Subsystem Service (LSASS)
+
+Windows MIDI Service Module
+
+Windows Management Instrumentation
+
+Windows Maps
+
+Windows Mark of the Web (MOTW)
+
+Windows Media
+
+Windows Message Queuing
+
+Windows Mobile Broadband
+
+Windows Mobile Device Management
+
+Windows Modern Device Management (MDM)
+
+Windows MultiPoint Services
+
+Windows NDIS
+
+Windows NFC Class Extension
+
+Windows NTFS
+
+Windows NVMe over Fabrics
+
+Windows Named Pipe File System
+
+Windows Narrator
+
+Windows NetBIOS
+
+Windows Network Address Translation (NAT)
+
+Windows Network Connection Broker
+
+Windows Network Connectivity Assistant Service
+
+Windows Network Diagnostics
+
+Windows Network File System
+
+Windows Network Setup Service
+
+Windows OLE
+
+Windows Overlay Filter
+
+Windows PCI Bus Driver
+
+Windows PKU2U
+
+Windows Parental Controls
+
+Windows Performance Counters
+
+Windows Performance Logs and Alerts Service
+
+Windows Point of Service
+
+Windows Portable Device File System Driver
+
+Windows Portable Device MTP Driver
+
+Windows PowerShell
+
+Windows Print Spooler Components
+
+Windows Private Character Editor
+
+Windows Problem Steps Recorder
+
+Windows Process State Manager
+
+Windows Program Compatibility Assistant Service
+
+Windows Projected File System
+
+Windows Push Notification Core
+
+Windows Push Notifications
+
+Windows PushToInstall Service
+
+Windows Quality of Service (QoS) Packet Scheduler
+
+Windows RNDIS
+
+Windows Redirected Drive Buffering
+
+Windows Registry
+
+Windows Remote Access API
+
+Windows Remote Access Connection Manager
+
+Windows Remote Assistance
+
+Windows Remote Desktop
+
+Windows Remote Desktop Licensing Service
+
+Windows Remote Desktop Services
+
+Windows Remote POS Driver
+
+Windows Remote Procedure Call
+
+Windows Resilient File System (ReFS)
+
+Windows Resilient File System (ReFS) Deduplication Service
+
+Windows Resource Manager
+
+Windows Routing and Remote Access Service (RRAS)
+
+Windows SMB
+
+Windows SMB Client
+
+Windows SMB Server
+
+Windows SNMP Service
+
+Windows Secure Kernel Mode
+
+Windows Secure Socket Tunneling Protocol (SSTP)
+
+Windows Security Center
+
+Windows Sensor Data Service
+
+Windows Server Gateway Health Monitoring Service
+
+Windows Server Service
+
+Windows Server for NFS
+
+Windows Services and Controller App
+
+Windows Shell
+
+Windows Smart Card
+
+Windows Standards-Based Storage Management Service
+
+Windows Storage
+
+Windows Storage Management Provider
+
+Windows Storage Port Driver
+
+Windows Storage Spaces Controller
+
+Windows Storport Miniport Driver
+
+Windows Subsystem for Linux
+
+Windows SymCrypt
+
+Windows TCP/IP
+
+Windows TPM
+
+Windows Task Scheduler
+
+Windows Telephony Service
+
+Windows Text Shaping
+
+Windows USB Audio Class driver (usbaudio.sys)
+
+Windows USB Driver
+
+Windows USB Hub Driver
+
+Windows USB Serial Driver
+
+Windows Universal Disk Format File System Driver (UDFS)
+
+Windows Universal Plug and Play (UPnP) Device Host
+
+Windows Update Stack
+
+Windows User Manager Service
+
+Windows User Profile Service
+
+Windows Virtual Filtering Platform (VFP)
+
+Windows WLAN Auto Config Service
+
+Windows Web Account Manager
+
+Windows Web Platform Storage
+
+Windows Web Threat Defense User Service
+
+Windows Wi-Fi Direct Services Connection Manager
+
+Windows Wi-Fi Driver
+
+Windows Win32K
+
+Windows WinHTTP
+
+Windows Wired AutoConfig Service
+
+Windows Wireless Networking
+
+Windows Work Folder Service
+
+Windows Work Folders
+
+Windows Workstation Service
+
+Windows exFAT File System
+
+Windows iSCSI
+
+Winlogon
+
+Get more information
+
+Microsoft’s December 2026 Security Updates
+
+Tenable plugins for Microsoft December 2026 Patch Tuesday Security Updates"
 dffc006231ef,dffc006231ef,2026-12-07 11:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Cloud Risk Management; Threat and Exposure Management; Attack Surface Discovery,Article,Don't wait for the patch: how to find your risk before vendor coverage arrives,https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk,"Software inventory, attack surface management, cloud security emerging threats, vulnerability intelligence, and VPR/ACR are designed to help you find, locate, and rank affected...","Plugins confirm you’re vulnerable, and exposure data tells you where to start. Here’s a 24-hour playbook after vulnerability disclosure.
 
 Key takeaways
@@ -9259,51 +10194,6 @@ PoC: sfewer-r7/CVE-2026-123007
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
 
 Learn more about Tenable One, the Exposure Management Platform for the modern attack surface."
-6113629e24a7,6113629e24a7,2026-11-18 08:00 UTC,General Security News,Tenable,Tenable Blog,AI Security; Code Security; Threat Intelligence,Article,Fix Tenable One findings where developers work: Tenable and OpenAI Daybreak Defense Factory,https://www.tenable.com/blog/openai-connector-tenable-one-codex-security,"OpenAI built the connector, one of the select supported integrations in the OpenAI Daybreak Defense Factory","Tenable One customers can now bring selected findings into OpenAI Daybreak Defense Factory through a local Codex Security CLI import with Tenable’s description and solution attached, so developers can fix them where they already work. OpenAI built the connector, one of the select supported integrations in the OpenAI Daybreak Defense Factory.
-
-Key takeaways
-
-Code security findings often lose their context in the handoff. Security teams pass code findings to developers as exports and tickets, and developers end up reinvestigating before they can fix anything.
-
-Daybreak Defense Factory imports selected Tenable One findings. OpenAI built a Tenable One connector into Codex Security, which OpenAI publishes as open source. The connector reads findings through the Inventory Export API in Tenable One or from CSV exports. Each finding arrives in the local Codex Security workbench with its name, severity and state, plus Tenable’s description and solution.
-
-You can try it today with OpenAI’s setup guide. Select a code repository and its findings in Tenable One, export them, then preview and import them into Codex Security against your local checkout of the repository.
-
-Why code findings stall between security and development
-
-A vulnerability often takes an indirect path from the security team that finds it to the developer who fixes it, and important context gets lost along the way. The security team sends the finding over as an export or a ticket, where a development team triages it. When a developer finally picks it up, they still have to work out which code is affected and what a good fix looks like before they can write a line of code to fix it. Most of that context already existed on the security side. It just didn’t make the trip.
-
-We think the fix should start where the developer already works. That’s the idea behind Tenable One’s integration with OpenAI Daybreak Defense Factory: the security team selects findings in Tenable One, and the developer imports them locally with the Codex Security CLI, with Tenable’s description and solution attached when available. Each finding keeps its Tenable finding ID, and its file path and line number when the export includes them.
-
-What Daybreak Defense Factory imports from Tenable One
-
-The findings come from code repository assets in the Tenable One Exposure Management Platform inventory. Each one carries its name, severity, and state, along with Tenable’s description of the issue and Tenable’s solution.
-
-After the import, the Daybreak Defense Factory is designed to help the developer investigate the affected code, decide which findings to prioritize, and propose a fix in the code.
-
-Import Tenable One findings into your Defense Factory in four steps
-
-To try it today, OpenAI’s setup guide walks you through a local command-line import:
-
-Select the repository and findings. In the Tenable One inventory, open the Code Repository asset and copy its asset ID and the IDs of the findings you want to import.
-
-Export the selection. Export the asset and findings through the Inventory Export API (for tenants on cloud.tenable.com), or start from existing CSV exports. The guide’s export helper checks that each finding belongs to the selected asset. If your export includes file paths and line numbers, the guide shows how to keep them in the import.
-
-Preview, then save. Run codex-security publish findings --provider tenable with --dry-run against your local checkout to preview the import. When the preview looks right, run it again without --dry-run and confirm to save the findings.
-
-Read the import back. Run codex-security findings imported to list what Codex Security saved, with each Tenable finding ID and the “not assessed” status that Codex Security gives it at the start.
-
-To refresh the findings later, import again with the same --source-key value, a tenant alias, plus the asset ID. According to the guide, Codex Security updates the evidence for findings that changed and keeps identical findings as they are.
-
-Get started
-
-OpenAI’s setup guide has the full commands, the helper scripts, and the CSV formats.
-
-Learn more:
-
-Codex Security (GitHub repository)
-
-Tenable One Exposure Management Platform (product page)"
 ba10c920c1ad,3b78ed20d862,2026-11-18 02:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Tenable OT Version 4.8.66 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-38,"Advanced Support Plan Features Phone Support Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts","With Advanced Support for Nessus Pro, your teams will have access to phone, Community, and chat support 24 hours a day, 365 days a year. This advanced level of technical support helps to ensure faster response times and resolution to your questions and issues.
 
 Advanced Support Plan Features

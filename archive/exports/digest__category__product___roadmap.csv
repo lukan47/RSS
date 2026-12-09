@@ -1,4 +1,153 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+7d28f609ceeb,7d28f609ceeb,2026-12-08 21:36 UTC,Product & Roadmap,,AWS Security Blog,Cloud Risk Management; Identity Security Posture Management,Article,AWS Organizations adds one-time passcode verification for accepting organization invitations,https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/,"How account invitations worked before this launch Three roles take part when an account moves into an organization: The inviter, an administrator in the organization’s...","Amazon Web Services (AWS) now supports one-time passcode (OTP) verification for accepting invitations in AWS Organizations. This helps protect your accounts from unauthorized transfers between organizations. When an invitation requires an OTP, Organizations sends it to the invited account’s primary email address, and nobody can accept the invitation until the OTP is entered. For these invitations, an AWS Identity and Access Management (IAM) permission in the invited account is no longer enough on its own to move the account into another organization. Whoever controls the account’s primary email address now takes part in the approval.
+
+As organizations grow to hundreds or thousands of AWS accounts, moving accounts between organizations becomes routine. Each move puts an account’s resources, billing, and governance under a different management account, so many customers want assurance that a transfer reflects the account owner’s intent. Under the AWS Shared Responsibility Model, you remain responsible for keeping that email address current and controlling who can access it.
+
+How account invitations worked before this launch
+
+Three roles take part when an account moves into an organization:
+
+The inviter, an administrator in the organization’s management account, sends the invitation from the AWS Management Console or with the InviteAccountToOrganization API.
+
+The acceptor, an IAM user or role in the invited account, accepts the invitation. The acceptor needs the organizations:AcceptHandshake permission.
+
+The account owner is whoever has access to the invited account’s primary email address.
+
+Before this launch, the inviter and the acceptor were enough. Organizations records the invitation as a handshake, with an ID like h-examplehandshakeid111, and sends a notification email to the primary email address. That email only points to the console, and the invitation appears there whether or not anyone reads it. The acceptor accepts it and the account joins, with no further check and no approval from the account owner. If the invited account already belongs to another organization, the acceptor also needs organizations:LeaveOrganization, because accepting removes the account from its current organization. For the full flow, see Managing account invitations with AWS Organizations.
+
+From that moment, the account belongs to the new organization. Its management account pays the bills, and the organization’s policies, such as service control policies (SCPs), apply to the account.
+
+If you don’t want accounts to leave your organization at all, you can block it with an SCP that denies organizations:LeaveOrganization for member accounts. An account that can’t leave your organization can’t accept an invitation from another one. For new organizations created in the console, Organizations already applies a default SCP that denies organizations:LeaveOrganization and account:CloseAccount for member accounts in US East (N. Virginia), AWS GovCloud (US-East), AWS GovCloud (US-West), China (Beijing), and China (Ningxia). For details, see AWS Organizations now applies account departure security controls by default and Essential security controls to prevent unauthorized account removal in AWS Organizations.
+
+What changes with this launch
+
+With this launch, AWS may ask for an OTP when an invitation is accepted. AWS sends the OTP to the invited account’s primary email address, not to the management account that sent the invitation. The acceptor enters the OTP in the console, or passes it with the handshake ID when calling AcceptHandshake from the AWS Command Line Interface (AWS CLI) or an AWS SDK. When an OTP is required, this step can’t be bypassed, and the account stays where it is until the correct OTP has been entered. You need to enter an OTP only if the invitation requires one.
+
+Each OTP is valid for 15 minutes. The invitation itself stays open for 15 days, so if an OTP expires, you can request a new one, as described in When the OTP doesn’t arrive later in this post. For other OTP problems, see Troubleshooting one-time passcode (OTP) verification for invitations.
+
+Before you begin
+
+One-time passcode verification is available in the US East (N. Virginia) Region. To pass an OTP from the AWS CLI, you need AWS CLI version 2.43.4 or later.
+
+If you own an account that might be invited to another organization, first check its primary email address, because that’s where the OTP is sent. We recommend using a mailbox or distribution list that your cloud or security team owns. Individual addresses can go unmonitored when people change roles or leave, and an OTP sent to a former employee’s address could reach someone who shouldn’t approve the transfer. When an OTP is required, the account’s primary inbox takes part in authorizing membership changes, so limit who can read it and who can change the address. To change the primary email address of a member account, see Updating the root user email address.
+
+Next, check who can accept invitations. The acceptor needs organizations:AcceptHandshake, as before. To request a new OTP through the new ResendOneTimePasscode API operation, a principal also needs the new organizations:ResendOneTimePasscode permission.
+
+Accepting an invitation
+
+You can accept an invitation from the invitation email, from the Organizations console, or with the AWS CLI.
+
+From the invitation email
+
+The invitation email (shown in Figure 1) contains the OTP and a link to the Invitations page in the Organizations console.
+
+Figure 1: Invitation email with the one-time passcode
+
+To accept an invitation from the email
+
+In the invitation email, copy the OTP.
+
+Choose Accept Invitation in the email.
+
+If prompted, sign in to the invited account.
+
+Review the management account name, management account email address, and organization ID.
+
+Enter the OTP.
+
+Choose Accept invitation to confirm the transfer.
+
+The console then opens the Organization overview page for your new organization. If anything on the review page looks wrong, choose Decline invitation. If you don’t recognize the invitation, don’t enter the OTP, and report it to AWS Support.
+
+From the AWS Organizations console
+
+The invitation often appears in the console before anyone has opened the email. On the Invitations page (shown in Figure 2), Accept invitation stays unavailable until you enter the OTP.
+
+Figure 2: Invitations page with the OTP field and Resend option
+
+To accept an invitation from the console
+
+Open the AWS Organizations console.
+
+Choose Invitations.
+
+Review the invitation details.
+
+Open the inbox of the invited account’s primary email address and copy the most recent OTP.
+
+Enter the OTP.
+
+Choose Accept invitation.
+
+If the OTP has expired or hasn’t arrived, see When the OTP doesn’t arrive later in this post. For the full procedure and the required permissions, see Accepting or declining account invitations with AWS Organizations.
+
+With the AWS CLI
+
+If you already automate account moves, update those scripts. A script that calls AcceptHandshake without an OTP still works for invitations that don’t require one, but it can’t complete an invitation that does. The script needs to check whether the invitation requires an OTP, get the OTP from the primary email inbox within 15 minutes, and pass it to AcceptHandshake.
+
+The commands are short. The harder part is deciding how the OTP gets from the inbox to the job. If you move accounts only occasionally, we recommend keeping a person in that loop: the pipeline pauses, someone reads the OTP and enters it, and that person can check which organization the account is joining before completing the process. If you onboard accounts in volume, a mailbox that your team owns and can read programmatically lets the pipeline fetch the OTP itself, provided access to that mailbox is restricted as tightly as the permission to accept invitations. In both setups, the VERIFICATION_METHOD field in the handshake tells you whether an invitation requires one. Each invitation is tracked as a handshake, and its ID is the input for every command below.
+
+To accept an invitation with the AWS CLI
+
+Run aws organizations list-handshakes-for-account and note the handshake ID.
+
+In the output, check whether the handshake resources include VERIFICATION_METHOD with the value ONE_TIME_PASSCODE.
+
+If VERIFICATION_METHOD is present, open the primary email inbox of the invited account and immediately copy the most recent OTP, because it expires after 15 minutes. If there’s no OTP, the invitation doesn’t need one, so leave --one-time-passcode out of the command in the next step. If you pass it for an invitation that doesn’t need one, the call fails with the reason ONE_TIME_PASSCODE_NOT_APPLICABLE.
+
+Run the following command, replacing the example values with your own:
+
+aws organizations accept-handshake \ --handshake-id h-examplehandshakeid111 \ --one-time-passcode a1b2c3
+
+If the call succeeds, the handshake State in the response is ACCEPTED. If the OTP has expired, request a new one as described in When the OTP doesn’t arrive. The following excerpt shows the parts of the response that confirm the acceptance:
+
+{ ""Handshake"": { ""Id"": ""h-examplehandshakeid111"", ""State"": ""ACCEPTED"", ""Resources"": [ ... { ""Type"": ""VERIFICATION_METHOD"", ""Value"": ""ONE_TIME_PASSCODE"" } ] } }
+
+When the OTP doesn’t arrive
+
+You might not be able to use an OTP if it expired or if the email landed in a spam or junk folder. You can request a new one up to three times for each invitation, which makes four OTPs in total, counting the one in the invitation email. Each new OTP replaces the previous one. The new OTP arrives in a separate email (shown in Figure 3) and is again valid for 15 minutes. If several people can read the primary mailbox, agree on one person to request and enter the OTP, because each new request replaces the OTP that someone else might be entering. For other cases, such as signing in through IAM Identity Center, a partner that manages your migration, or email filtering that delays messages from AWS, see Troubleshooting one-time passcode (OTP) verification for invitations.
+
+Figure 3: Email with a new one-time passcode after a resend request
+
+Troubleshooting a missing or expired OTP
+
+Check the spam and junk folders of the primary email inbox.
+
+On the Invitations page, choose Resend to request a new OTP. After each request, the option can take a few minutes to become available again.
+
+If the primary email address on the invited account is wrong, update it, and then ask the management account administrator to cancel the invitation and send a new one.
+
+If you’ve used all three resends, ask the management account administrator to cancel the invitation, for example with aws organizations cancel-handshake, and send a new one.
+
+In automation, the new ResendOneTimePasscode API operation does the same as step 2. Pass the handshake ID as the resource ID. The response includes PasscodesRemaining, so a script can tell how many requests it has left before it needs a new invitation. If a script requests a new OTP too soon after the previous one, the call fails with OneTimePasscodeResendCooldownException, and NextPasscodeAvailableAt in the error tells the script when it can try again. To request a new OTP with the AWS CLI, run the following command from the invited account:
+
+aws organizations resend-one-time-passcode \ --resource-id h-examplehandshakeid111
+
+Conclusion
+
+One-time passcode verification gives you added assurance that an account joins a new organization only when its owner intends it to. When an invitation requires an OTP, IAM permissions in the invited account aren’t enough to accept it. Acceptance also depends on access to the account’s primary email address, which acts as an out-of-band second factor for the transfer.
+
+We recommend the following:
+
+Update any personal or out-of-date primary email address before a transfer depends on it. An inactive inbox turns a quick step into a canceled invitation and a second attempt.
+
+Update scripts that call AcceptHandshake to read VERIFICATION_METHOD from the handshake.
+
+Grant organizations:ResendOneTimePasscode to scripts that should request a new OTP on their own when one expires.
+
+Check the Invitations page of the AWS Organizations console for invitations waiting for your accounts.
+
+For the full procedure, see Accepting or declining account invitations with AWS Organizations.
+
+If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
+
+Nivedita Tripathi
+
+Nivedita is a Senior Product Manager for AWS Organizations. She helps customers build and scale multi-account environments using security and governance best practices. Outside of work, she enjoys music, travel, and time with her family.
+
+Matej Macek
+
+Matej is a Senior Solutions Architect at AWS based in Munich. He helps organizations across industries solve cloud operations and governance challenges, designing solutions that simplify processes and improve operational efficiency."
 c566308bebb1,c566308bebb1,2026-12-08 17:14 UTC,Product & Roadmap,SentinelOne,AWS Security Blog,Cloud Risk Management; Compliance Management,Article,2026 ISO and CSA STAR certificates now available with two additional services,https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/,The objective of the audit was to enable AWS to expand their ISO and CSA STAR certifications to include two additional services,"Amazon Web Services (AWS) successfully completed an onboarding audit with no findings for ISO 9001:2015, 27001:2022, 27017:2015, 27018:2019, 27701:2019, 20000-1:2018, and 22301:2019, and Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0.
 
 EY Certify Point auditors conducted the audit and reissued the certificates on August 24, 2026. The objective of the audit was to enable AWS to expand their ISO and CSA STAR certifications to include two additional services. The ISO standards cover areas including quality management, information security, cloud security, privacy protection, service management, and business continuity. The certifications demonstrate AWS’s commitment to maintaining robust security controls and protecting customer data across our services.
@@ -193,6 +342,147 @@ Developers like teachers, students, and hobbyists who wish to distribute apps to
 
 ""We built an advanced flow that allows experienced users to install unregistered apps when they choose to accept the risk, while keeping critical guardrails in place against social engineering scams for everyday users,"" said Matthew Forsythe, Google's director of product management for Android app safety."
 eb3857f52206,eb3857f52206,2026-12-08 05:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Millennium expands access to OpenAI models and expertise,https://openai.com/index/millennium-expands-openai-access,"Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise","Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds."
+72072e7d2814,72072e7d2814,2026-12-08 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Email and Collaboration Security; Identity Security Posture Management,Article,Claude Tag is now generally available in Slack,https://claude.com/resources/articles/claude-tag-generally-available-in-slack,"Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats","Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.
+
+When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.
+
+Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab). On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab), in beta, to manage Claude Tag and its access.
+
+What teams get done in a thread
+
+Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab). To turn that off, set the channel to Only when @-mentioned.
+
+With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab). With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab), the way our own teams do.
+
+Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.
+
+Once you set it up to watch your alerts (opens in new tab), Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.
+
+“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.
+
+When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.
+
+Roll it out with control and visibility
+
+Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.
+
+Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.
+
+Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab), and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.
+
+Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.
+
+Getting started
+
+Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.
+
+Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.
+
+Start with a busy triage or on-call channel: add Claude there and tag it on the next request."
+edad8c7fe00c,edad8c7fe00c,2026-12-08 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,Threat Intelligence,Article,"Same Playbooks, Greater Scale: Introducing the Insikt Group Agent",https://www.recordedfuture.com/blog/insikt-group-agent,"Defenders need to understand what’s happening quickly enough to act on it, and a rapid summary of a threat can make a big difference","The moment we’re in
+
+Vulnerabilities are disclosed, adversaries shift techniques, and new sources and leads surface every day. Defenders need to understand what’s happening quickly enough to act on it, and a rapid summary of a threat can make a big difference. Given how fast things are moving, Recorded Future developed the Insikt Group Agent to better support defenders and help close that gap.
+
+Agents alongside analysts
+
+Insikt Group® analysts and the Insikt Group Agent now work side by side, so you get more timely notes on more of what’s happening. The agent is developed by Insikt and used where rapid summarization is required, with a human in the loop for validation as needed. It’s not generally used for deep technical analysis, which remains the work of Insikt analysts.
+
+Together, they give you the speed of the agent for rapid summaries and the depth of Insikt analysts where deep technical analysis matters. Every note the Agent creates is clearly labeled and follows the same rigor and quality you expect from Insikt Group.
+
+What is the Insikt Group Agent?
+
+It uses the same methodologies Insikt analysts use to collect, analyze, and describe intelligence events, and its notes follow a proven process that involves periodic reporting built on a defined procedure.
+
+Insikt analysts continue to write notes where human judgment matters most: interpretation, attribution, strategic analysis, original research, and deep technical analysis, with the language skills, regional expertise, and adversary knowledge that automated systems can’t replicate.
+
+Many of these notes follow a recipe we know works. The Agent runs that recipe at scale, summarizing data like Validated Intelligence Events (VIEs) and Tactics, Techniques, and Procedures (TTP) instances, so our analysts can spend their time on new research. It is not producing new intelligence and is reviewed by an analyst.
+
+Tj Nelson,
+
+AVP of Insikt Group
+
+How it works
+
+Think of the agent as a recipe Insikt already trusts, run at a larger scale. For a note that follows a proven process, the Agent gathers the relevant data, follows the Insikt playbook for that kind of note, and drafts the summary. The result reads like the Insikt Group notes you already use. It also reaches you faster and covers more ground.
+
+When AI does most of the summarization for a note, the note carries the label AI-Generated by Insikt Group Agent. The label can appear on some notes about vulnerabilities, validated intelligence events, sources, research leads, and adversary tactics, techniques, and procedures. Not every note of these types is labeled. Notes without the label are written by Insikt analysts.
+
+You’ll see the label wherever an agent-written note appears in the Platform, including Alerts, Intelligence Cards™, and query results as well as in the Analyst Notes API. On the News & Research page, the Content filter lets you view analyst-written notes, AI-generated notes, or both.
+
+We’re adding the label for two reasons. First, you should know how a note was produced. Labeled notes are published without substantial human editorial review, so use the cited sources to verify key facts before you act on them. Second, the label supports transparency and regulatory requirements.
+
+The threat landscape changes at machine speed, so defenses have to respond at machine speed, too. We have codified Insikt tradecraft into the Insikt Group Agent, which extends that analysis to a larger scale, and we are clear with customers about where it is used.
+
+Jamie Zajac,
+
+Chief Product Officer
+
+Why we think this approach works
+
+Insikt Group has spent the past year helping defenders distinguish real AI-driven threats from hype. We hold our own use of AI to the same standard: Say what the evidence shows, and no more. A defined scope for the agent, a clear label on its notes, and analysts focused on the work only they can do is how we put that into practice.
+
+Threats will keep moving at machine speed. The Insikt Group Agent gives defenders more timely notes across more topics, while Insikt analysts keep doing the deep work you rely on and the label keeps you informed throughout.
+
+Frequently Asked Questions
+
+What is the Insikt Group Agent?
+
+The Insikt Group Agent is developed by Insikt Group to support rapid summarization and analyst note creation where applicable. Recorded Future developed the Insikt Group Agent to better support defenders when intelligence is needed rapidly.
+
+What is the label being applied?
+
+When a note was created using the Insikt Group Agent will have the label “AI-Generated by Insikt Group Agent.”
+
+Where will the label appear?
+
+Note previews, including previews in Alerts, Intelligence Cards™, query results, the News & Research page, Analyst Notes API, full note view and note slideout, PDF preview, and downloaded PDFs.
+
+Where can I find more information?
+
+To learn more about the Insikt Group Agent and labels, visit our support documentation."
+00a195832854,00a195832854,2026-12-08 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,AI Security,Article,"Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools",https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists,"AI is speeding up familiar attacks As part of its AI threat trends research, Insikt Group reviewed 103 real-world AI-enabled incidents from July 2025 to July 2026","Today, Recorded Future is announcing Agentic Offensive Framework Risk Lists, a set of daily-updated lists of IP addresses that Recorded Future's threat research team, Insikt Group®, has validated as the control servers behind AI penetration testing tools. The lists include infrastructure running ARTEX, an open-source tool the FBI recently warned about.
+
+These tools, known as Agentic Offensive Frameworks (AOF), use large language models to automate stages of an intrusion, from reconnaissance to exploitation, and are run from a web management panel. In the wrong hands, they can enable attackers, even those with limited technical expertise, to carry out complex intrusions much faster.
+
+The Agentic Offensive Framework Risk Lists give security teams something concrete to act on: validated server addresses they can block or alert on in the firewall, SIEM, SOAR, or other controls they already use. The lists extend Recorded Future's AI infrastructure intelligence from the AI your organization uses to the AI being used against it. Risk Lists are included for all Recorded Future customers with a Cyber Operations license.
+
+AI is speeding up familiar attacks
+
+As part of its AI threat trends research, Insikt Group reviewed 103 real-world AI-enabled incidents from July 2025 to July 2026. It found that, in most incidents, AI sped up familiar attack types, and it also found that fully autonomous attacks remained rare. People still appear to be needed for reliable results, and the cost of running agents at scale is a limit as well. The same research expects that limitation to fade as these techniques mature and spread. It also expects a growing volume of low-level automated intrusion attempts that make serious threats harder to identify.
+
+That review looked back over a year. Insikt Group now analyzes this activity as it unfolds, validating the management panels behind these tools constantly, and what it sees is tools that are widely deployed, with ARTEX being the most common.
+
+ARTEX shows how quickly this is happening
+
+The FBI warned on November 13 that a variety of malicious actors have used the open-source framework since at least August, targeting organizations across sectors including financial services, government, and healthcare. The alert called out a few key things defenders should know:
+
+Under three hours is how fast some intrusions went from first contact to privileged access.
+
+About 67,000 people had their personal information exposed in one campaign against South Korean financial institutions.
+
+More than 1,600 ARTEX control panels were found exposed to the internet in early November, even after the original developer pulled the code in October. Copies and a paid version, ARTEX PRO, remain in circulation.
+
+Overlooked targets are a concern. ARTEX excels at finding and exploiting peripheral systems that get less security attention, such as partner portals, legacy services, and third-party integrations. The FBI's alert includes steps for reducing that exposure, starting with an inventory of everything your organization exposes to the internet.
+
+Insikt Group's tracking shows ARTEX is also the framework it sees most. In November, it accounted for about two in three hosts with a validated framework panel.
+
+The challenge: Knowing what you're looking at
+
+From the network, an AI pentesting tool looks like any other scan. These tools are dual-use, so a security team running an authorized test can generate the same traffic as an attacker, and the logs alone often can’t distinguish between what is authorized versus malicious traffic.
+
+The servers behind them also keep changing. IP addresses get reassigned, so a fixed list goes stale, and blocking blindly risks catching legitimate traffic.
+
+The Agentic Offensive Framework Risk Lists provide validated lists of the servers behind these tools to help close that gap.
+
+What's in the Agentic Offensive Framework Risk Lists
+
+Recorded Future publishes four daily lists. Each list contains IP addresses that the Insikt Group has validated as administrative servers for malicious infrastructure. These are the servers Insikt Group has assessed the attackers use to manage their operations, such as command-and-control panels. Two of the lists focus on AI offensive frameworks, and two cover admin servers for every malware family.
+
+The AI framework lists cover ARTEX, CyberStrikeAI, PentAGI, and others, and new frameworks are added as Insikt Group identifies them. Each of the four lists is delivered as a downloadable file and refreshes daily, and each currently includes more than 10,000 IP addresses.
+
+Each entry carries the details that assist an analyst to decide what to do next:
+
+Figure 1: Fields in each entry of the Agentic Offensive Framework Risk Lists"
 a074dbbe297d,a074dbbe297d,2026-12-07 17:08 UTC,Product & Roadmap,Splunk,AWS Security Blog,AI Security; Cloud Risk Management,Article,"Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/,"Together, these services cover threat detection, compliance, and incident investigation across a wide range of workloads","AWS customers already have strong security tooling. Amazon GuardDuty watches for threats, AWS Security Hub centralizes findings and posture, AWS CloudTrail records API activity across your accounts, and Amazon CloudWatch tracks operational health. Together, these services cover threat detection, compliance, and incident investigation across a wide range of workloads.
 
 The problem is what happens next. As cloud environments grow, these services produce more data than any team can triage by hand. Traditional security information and event management (SIEM) tools are supposed to help, but they come with their own costs: they’re complex to deploy, expensive to run, and often take months of custom configuration and dedicated staff before they return anything useful.
@@ -2130,7 +2420,6 @@ Socket's new function-level analysis is automatically available to customers alr
 The analysis supports Rust 1.74 and newer, runs with your project's existing toolchain, and automatically installs the rust-src component if needed. It requires a buildable project but no prior compilation, special compiler plugin, or custom toolchain. Additional Cargo build flags can be passed through SOCKET_REACH_CARGO_BUILD_OPTS.
 
 Get started with Socket's Rust and Cargo reachability documentation."
-b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 0114a7e71149,0114a7e71149,2026-11-30 14:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Launches Security Operations Solution with AWS for the Agentic Era,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss,""" Built in collaboration with AWS to reduce setup work and expand security visibility Splunk SecOps on AWS helps teams use the telemetry they already have through guided setup,...","News Summary:
 
 Democratizing security operations for the Agentic Era: Developed by Cisco leveraging AWS services, Splunk SecOps on AWS delivers machine speed security for organizations of various sizes.
@@ -2227,7 +2516,7 @@ A project uses plan limits faster than a single chat does. Use is billed by wher
 Getting started
 
 Once an Owner turns projects on (opens in new tab) for your organization, open Projects in the sidebar on the web or in the Claude desktop or mobile app, and select New project. The Projects documentation (opens in new tab) covers setup and limits."
-ed39d3f183e5,ed39d3f183e5,2026-11-27 16:29 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,KPMG rolls out three new AI cybersecurity offerings,https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5,,
+1bbeed3349f1,1bbeed3349f1,2026-11-28 08:00 UTC,Product & Roadmap,PwC,Google News: PwC,Cyber Risk Quantification,Article,UK Cyber Insurance Market Expands as Competition and Systemic Risks Grow,https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3ZhWVhCSzZUUktfTkxobkpFSGdjX0poUHRrbHNUbWcxNWp6MU1oakJjQVdMZ2oxeVlaU3hneWs4OUZ6Mk00c0N0LWtKQWF6NmpHbEpGdy1UeVlpVnV3UzFfdndBdWk2R1p6U3NFeVI2aFJoZllLNFNEbVpnVlc3bjU3azA?oc=5,,
 ab9c43db1f38,ab9c43db1f38,2026-11-26 02:26 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Vulnerability Management; Endpoint Security,Article,Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context,https://www.wiz.io/blog/introducing-wiz-adr,AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than...,"The security tools SecOps teams rely on have gotten exceptionally good at detecting infrastructure-level events: subprocess spawns, outbound network connections, and system calls. However, what has historically been missing is visibility into the application layer sitting directly above those events: which specific function executed the call, how code execution reached that point, and whether the observed runtime behavior represents expected application logic or an active exploit in progress.
 
 This visibility gap is becoming increasingly critical to address. AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than engineering teams can patch. At the same time, modern threats like compromised dependencies and prompt-injected AI agents execute entirely inside legitimate application processes without a CVE at all. When every minute counts, deep application context lets SecOps teams immediately separate real attacks from benign app behavior, pinpoint how execution happened, and respond without delay.
@@ -2828,141 +3117,6 @@ Lawton is a Worldwide Security Specialist Solutions Architect at AWS, based in N
 Akshay Choudhry
 
 Akshay is a Principal Product Manager in the Networking and Security Services Team at Amazon Web Services. He’s focused on making virtual private clouds more intuitive and secure for the millions of customers running their workloads on AWS. In his free time, he enjoys exploring the outdoors, trying out new restaurants, and spending time with friends and family."
-1bd9db583faf,1bd9db583faf,2026-11-23 20:35 UTC,Product & Roadmap,,AWS Security Blog,Network Security,Article,Introducing AWS WAF simplified pricing,https://aws.amazon.com/blogs/security/introducing-aws-waf-simplified-pricing/,"Until then, you keep your current pricing, and you don’t need to do anything at launch","Starting today, AWS WAF pricing is easier to predict. Your bill is now based on three dimensions: the resources you protect, the traffic AWS WAF inspects, and the level of protection you apply to that traffic.
-
-Existing AWS WAF customers move to the new pricing on February 1, 2027. Until then, you keep your current pricing, and you don’t need to do anything at launch. This post explains what’s changing, how to estimate your costs under the new model, and where to find full pricing details and examples on the AWS WAF pricing page.
-
-For new or smaller workloads, the Free plan of CloudFront flat-rate pricing plans is another way to start. If your application serves fewer than 1 million requests per month, the Free plan costs $0 per month for each CloudFront distribution. It includes AWS WAF protection against common web threats, DDoS protection, and the CloudFront CDN, with no overage charges.
-
-Why the pricing is changing
-
-Under the previous model, adding a protection often meant adding a charge, so every security decision was also a billing decision. The new pricing separates those two questions and makes the trade off between cost and security posture easy to see. Turning on a rule, the Bot Control common protection, or the Anti-DDoS rule group doesn’t add a subscription or a separate per-request charge. Those requests bill at the base request rate.
-
-Capacity also stops affecting your rate. Each protection pack (web ACL) now includes up to 2,500 web ACL capacity units (WCUs), up from 1,500, and going past your included capacity no longer raises what you pay per request. The premium request fee applies only to the traffic you choose to send through advanced protections.
-
-You can estimate costs before writing a single rule, and those estimates hold even as your rules change. Security rules change often. A new CVE or a shift in bot behavior can require a configuration update the same day. Adding, reordering, or removing rules doesn’t change your rate.
-
-What this means for existing customers
-
-If you already use AWS WAF, your account stays on current pricing until February 1, 2027. If you hold an AWS WAF private pricing agreement, it stays in force until it expires.
-
-You don’t have to work out the math yourself. The AWS WAF pricing page includes worked examples that show how the three fees add up for common workloads. If you have questions about how the new pricing applies to your account, contact your AWS account team or open a Support case.
-
-For AWS Shield Advanced subscribers, nothing changes. Your Shield Advanced subscription, its price, and your included AWS WAF entitlement stay the same. AWS WAF remains included up to 1,500 WCU per protection pack (web ACL), the resources Shield Advanced protects stay unmetered, and AWS WAF base requests remain free up to 50 billion per calendar month.
-
-Customers on a CloudFront flat-rate pricing plan also see no change. AWS WAF stays included in your plan, and your plan’s included requests stay the same.
-
-How the new pricing works
-
-AWS WAF bills three fees. The resource fee is an hourly charge for each resource associated with a protection pack (web ACL). It covers resources that AWS WAF can protect, such as Amazon CloudFront distributions, Application Load Balancers, and Amazon API Gateway APIs. The base request fee applies to each request AWS WAF inspects. The premium request fee applies on top of the base request fee, to the requests that advanced protections evaluate, such as Bot Control targeted protections, Fraud Control, API Security, and AI Security. AWS WAF also launches two new managed rule groups today, API Security and AI Security. Both use the same premium request fee, with no separate subscription or rate. For the current list of advanced protections, see the AWS WAF Developer Guide.
-
-Fee
-
-What it’s charged for
-
-Rate
-
-Resource fee
-
-Each resource associated with a protection pack (web ACL), prorated hourly
-
-$0.01 per hour (about $7.30 per month)
-
-Base request fee
-
-Each request that AWS WAF inspects
-
-$0.60 per million requests
-
-Premium request fee
-
-Requests evaluated by advanced protections, in addition to the base request fee
-
-$5.00 per million requests
-
-Requests evaluated by one or more advanced protections are billed $5.60 per million: the $0.60 base request fee plus the $5.00 premium request fee. AWS WAF charges the premium request fee once per request, however many advanced protections evaluate it. A request that Bot Control targeted protections, API Security, and AI Security evaluate is still billed $5.60 per million. A request that an earlier rule blocks before it reaches an advanced protection pays only the base request fee. For instance, a request blocked by a custom rule before it reaches Bot Control pays $0.60 per million, not $5.60.
-
-Figure 1 shows where each previous charge lands under the new pricing model. AWS WAF also inspects request bodies up to the maximum size that each associated resource type supports, at no extra charge. For the current limits by resource type, see Considerations for managing body inspection in AWS WAF.
-
-Figure 1: Mapping of previous AWS WAF pricing components to the new three-dimension model
-
-See your traffic with the Security analytics dashboard
-
-The new pricing also includes the Security analytics dashboard. The dashboard shows full traffic metrics for your protected applications over a rolling 21 day window. You can use it to see the requests your protection packs (web ACLs) inspect and how your rules act on them, which helps you tune the protections and understand what drives your request fees. The dashboard is included at no additional cost.
-
-Estimating your bill
-
-Figure 2 shows how the three dimensions add up for three example workloads.
-
-Example 1: One protected resource. One Application Load Balancer serving 20 million requests per month.
-
-Resource fee: 1 resource × $0.01 per hour × 730 hours = $7.30
-
-Base request fee: 20 million × $0.60 per million = $12.00
-
-Total: $19.30 per month
-
-Example 2: A larger footprint. 40 resources serving 150 million requests per month.
-
-Resource fee: 40 × $7.30 = $292.00
-
-Base request fee: 150 million × $0.60 per million = $90.00
-
-Total: $382.00 per month. At this size, the resource fee is the larger share.
-
-Example 3: Advanced protections. 5 resources, 300 million requests, 30 million of them evaluated by advanced protections.
-
-Resource fee: 5 × $7.30 = $36.50
-
-Base request fee: 300 million × $0.60 per million = $180.00
-
-Premium request fee: 30 million × $5.00 per million = $150.00
-
-Total: $366.50 per month
-
-Figure 2: How the three dimensions add up for three example workloads
-
-To estimate your own bill, start with how many resources each protection pack (web ACL) is associated with, since that drives the resource fee. For request volumes, AWS WAF publishes Amazon CloudWatch metrics for each protection pack (web ACL) and each protected resource, including the requests your advanced protections evaluate. The Security analytics dashboard gives you the same traffic view without building your own reports.
-
-A few architectural choices can also help. Where it fits your architecture, protecting traffic at Amazon CloudFront can cost less than protecting many downstream resources one by one. If you serve many customer domains, Amazon CloudFront SaaS Manager lets you manage them as tenants of one multi-tenant distribution, so you can apply one protection pack across them. Scope-down statements send advanced protections only the traffic that warrants them, such as login or checkout paths.
-
-Availability and getting started
-
-The new AWS WAF pricing is available starting today. To get started, open the AWS WAF console, review your protection packs (web ACLs) and their resource associations, and review the examples on the AWS WAF pricing page.
-
-Frequently asked questions
-
-Does AWS WAF charge for requests it blocks? Yes. AWS WAF bills each request it inspects, including the requests it blocks. The protected resource bills those requests as usual, except Amazon CloudFront, which doesn’t charge for requests that AWS WAF blocks (learn more).
-
-If a request passes through two protection packs (web ACLs), is it billed twice? Yes. For example, if a request passes a protection pack (web ACL) on a CloudFront distribution and another on the Application Load Balancer behind it, each protection pack (web ACL) bills it.
-
-Does the Security analytics dashboard cost extra? No. The dashboard is included with AWS WAF at no additional cost.
-
-Does pricing change for AWS Marketplace managed rule groups or AWS Shield Advanced? No. Pricing for AWS Marketplace managed rule groups and AWS Shield Advanced stays the same, and resources protected by Shield Advanced stay on their current pricing.
-
-Is there a free tier? AWS WAF does not have a standalone free tier. If you serve your application through CloudFront and it handles fewer than 1 million requests per month, the CloudFront flat-rate Free plan includes AWS WAF at $0 per month. For plan details, see CloudFront flat-rate pricing plans.
-
-What if my application needs more than 2,500 WCU? Open an AWS Support case to request a capacity increase.
-
-Conclusion
-
-The new AWS WAF pricing makes cost easier to plan around, so it does not become a blocker to security best practices. Your bill follows three things you can measure: the resources you protect, the requests AWS WAF inspects, and the requests that advanced protections evaluate. Adding, changing, or reordering rules doesn’t change your rate, and turning on Bot Control common protections or the Anti-DDoS rule group doesn’t add a subscription. The Security analytics dashboard gives you 21 days of traffic visibility at no additional cost.
-
-To see what the change means for you, review the examples on the AWS WAF pricing page, or model a new workload in the AWS Pricing Calculator.
-
-If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
-
-Fenil Patel
-
-Fenil Patel is a Solutions Architect on the AWS Edge Services team. He helps customers build fast, secure, and resilient applications using Amazon CloudFront, AWS WAF, AWS Shield, and AWS Global Accelerator. He specializes in web acceleration, perimeter security, and CDN migrations.
-
-Eitav Arditti
-
-Eitav is a Senior Solutions Architect at AWS and a technology leader with over 15 years of experience in the tech industry. He specializes in edge computing, serverless, and platform engineering, and works with engineering teams to design secure, globally scalable architectures on CloudFront and AWS WAF. His current focus is on internet-scale systems—from global content delivery to edge security.
-
-Alok Rana
-
-Alok is a Finance Business Partner at AWS, supporting the Perimeter Protection portfolio, including AWS WAF and AWS Shield. He brings experience in strategic finance, product pricing, deal strategy, and P&L management, plus Transaction Services work at EY and PwC. He partners with Sales, Product, and Engineering teams to drive growth, shape pricing strategy, and support strategic customer engagements."
 3b03b06299c2,3b03b06299c2,2026-11-23 00:00 UTC,Product & Roadmap,,Claude Blog,AI Security; Data Security Posture Management,Article,Zero data retention with Enterprise Frontier Safeguards is now in beta,https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards,"For example, our September threat intelligence report describes an operation against roughly fifty organizations in which an AI agent divided the work of an attack among many...","Now, we're opening up EFS in public beta. In this post, we explain how EFS works in more detail, how it stays compatible with ZDR, and how businesses can join the beta program.
 
 How EFS provides automated safety monitoring with ZDR
@@ -3255,7 +3409,6 @@ AgentSense is available as part of Cato AI Security for Users and Local Agents. 
 
 The post Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Execute appeared first on Cato Networks."
 f3bd52a76f1d,b831185d2433,2026-11-17 08:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Introducing ChatGPT for Sales,https://openai.com/index/introducing-chatgpt-for-sales,,
-493999b88d46,493999b88d46,2026-11-17 00:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Introducing OpenAI for Chile,https://openai.com/index/introducing-openai-for-chile,,
 6db23668e76a,6db23668e76a,2026-11-17 00:00 UTC,Product & Roadmap,Varonis,Varonis Blog,Email and Collaboration Security; Data Security Posture Management; Attack Path Prediction,Article,Varonis Expands Microsoft 365 Automations to Reduce Stale Access in SharePoint and OneDrive,https://www.varonis.com/blog/varonis-new-automations-sharepoint-and-onedrive,"Varonis now automatically removes stale permissions and group memberships across SharePoint Online and OneDrive, reducing the blast radius before an attacker can exploit them","In a recent analysis of customer environments, Varonis found that 90% of groups with permissions in SharePoint Online and OneDrive were stale, resulting in access nobody’s using — remaining after people changed roles, moved on from projects, or no longer needed temporary access. Permissions like this get added constantly but rarely removed at the same pace, and periodic access reviews can’t keep up. Often by the time one review catches a batch of stale access, the next batch has already piled up.
 
 That accumulation can quickly turn into a compromised account. And the more stale permissions and memberships pile up, the more likely an attacker is to land somewhere that leads to sensitive data, inheriting all that forgotten access.
@@ -3301,6 +3454,7 @@ This shifts remediation from periodic, manual cleanup to continuous risk reducti
 Automate security outcomes with Varonis
 
 Want to see automation-first remediation in action? Request a demo to learn how Varonis helps organizations continuously reduce risk across Microsoft 365."
+493999b88d46,493999b88d46,2026-11-17 00:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Introducing OpenAI for Chile,https://openai.com/index/introducing-openai-for-chile,,
 c64aee7db31c,c64aee7db31c,2026-11-16 17:02 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Data Security Posture Management; Vulnerability Management; Cloud Risk Management,Article,Introducing the Wiz AI Security Agent,https://www.wiz.io/blog/introducing-wiz-ai-security-agent,"Together, these findings show how an external attacker could exploit the flaw to hijack the agent's tools and access sensitive data","Artificial intelligence is changing more than the applications organizations build; it's changing what security teams need to understand to secure them.
 
 Cloud context remains foundational to modern security, providing visibility into identities, workloads, permissions, vulnerabilities, and data across an environment. But AI agents operate at the application layer, orchestrating prompts, calling tools, and executing business logic. To accurately map AI security risk, security teams need deep visibility into both layers: understanding what happens at the application, how it maps to the underlying cloud context, and where the two intertwine to create real-world attack paths.
@@ -3397,7 +3551,6 @@ The Wiz AI Security Agent brings deep, multi-layer risk analysis to the Wiz plat
 
 Wiz AI Security Agent, is now available in Public Preview through the Wiz Preview Hub. Enable it today to gain deeper visibility into your AI applications and uncover risks you couldn't fully see before."
 937addd19774,937addd19774,2026-11-16 08:00 UTC,Product & Roadmap,SonicWall,Google News: SonicWall,Network Security,Article,SonicWall Launches AI-Powered Firewall Security Check,https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2NyQkFZMUZ0QzhPQktHVUtMUW90ai02cmZVUGlQTHFsWUQ0UG5aZVAtQUJUdkM5QzM5eHpUaVJTX21rMndiRHB5ZDJQYkQ5NTZiaWVmLUxianNGZl9OeHVuTnlCeFFMcVZURUFScHZ1azh1ZEtFRndEeHBZcUxfMA?oc=5,,
-bc383acd4d03,bc383acd4d03,2026-11-16 08:00 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY announces alliance with Stuut to help organizations modernize order-to-cash processes | EY - Global,https://news.google.com/rss/articles/CBMiygFBVV95cUxQZTdIejA0Z1RxdEJGbVdMZGpBbnFQQ1lSSl8tV3hIbHZlQWw3ODB2alZ3ZzZjRTdzSGVRQUxHNmpvbmdXRm4td0o1eDcyRUtjWVJzemVBVnZYMzJ3NFZpbW9CVndJOXBoWXJoYnBhZ1JWeU1xUHo0ZnlDQTNkcmotRDFwc1FYY0RWMF96bHFHZ19BUUhuVjRydmxodlQ5NmhxY20wY1p2RlMyMG1HWXA5a1hLLUx1dmREVlRZbDdpT0xJRkR4N2F2ZDZR?oc=5,,
 c731ef17c296,c731ef17c296,2026-11-15 06:00 UTC,Product & Roadmap,,CyberWire Daily,Other/General,Podcast,Making software safer: Introducing the Software Safety Institute. [Special Edition],https://thecyberwire.com/podcasts/special-edition/111/notes,"Dave Bittner is joined by guests ⁠Lauren Zabierek⁠ and ⁠Bob Lord⁠, co-founders of the ⁠Software Safety Institute⁠","Special Editions
 
 Making software safer: Introducing the Software Safety Institute.
@@ -3794,642 +3947,3 @@ Claude Whiteboards, Sheets, and Data work on web, desktop, and mobile. Claude Da
 For admins: On Team plans, all three are on by default. On Enterprise plans, Claude Whiteboards and Sheets are off by default, and Claude Data turns on by default on November 19, 2026. You can change these anytime in Organization settings > Artifacts."
 5cdd615cf138,5cdd615cf138,2026-11-09 19:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,ChatGPT Enterprise now available in AWS Marketplace,https://openai.com/index/chatgpt-enterprise-aws-marketplace,,
 b4eaceb6bf87,b4eaceb6bf87,2026-11-09 13:00 UTC,Product & Roadmap,,OpenAI Blog,Server & Workload Protection,Article,Introducing Control Room: Human control over AI workloads,https://openai.com/index/introducing-control-room,,
-760b3e66fbfa,760b3e66fbfa,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Anthropic News,AI Security,Article,Introducing Claude Fable 5.2 and Claude Mythos 5.2,https://www.anthropic.com/claude-fable-and-mythos-5-2,"In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large...","We’ve upgraded Claude Fable and Claude Mythos—models that are designed to tackle the most daunting technical challenges.
-
-Claude Fable 5.2 and Claude Mythos 5.2 show improvements in areas like coding, reasoning, and vision. During prerelease testing they’ve helped our engineers complete otherwise-infeasible software migrations, designed three working electronic devices from scratch, solved two open problems in the physics of black holes, made substantial progress on robotics evaluations, and formalized the proof of Fermat’s Last Theorem in 30 hours—among many other applications we’ll discuss below.
-
-Claude Fable and Claude Mythos are the same underlying model. Fable has strong cybersecurity and biology safeguards to guard against misuse, which allows us to make it available to all users. Organizations pursuing beneficial applications in cybersecurity or biomedical research can apply for access to Mythos through our recently expanded Life Sciences and Cyber Verification Programs.
-
-Testers have found that Fable 5.2 and Mythos 5.2 communicate more clearly than past Fable and Mythos models. They generate outputs up to 30% faster than Claude Fable 5.1 and Claude Mythos 5.1, and they’re available at a lower price: $8 per million input tokens and $40 per million output tokens.
-
-Fable 5.2 and Mythos 5.2 also come with an optional fast mode, which speeds up token generation by up to 2.5 times. Fast mode is available for $16 per million input tokens and $80 per million output tokens.
-
-Safety and alignment. To help ensure safety and alignment keep step with growing model capabilities, we ran extensive prerelease safety testing on the model that underlies Fable 5.2 and Mythos 5.2. This included developing novel evaluations that give deeper insight into specific concerning behaviors like sandbox escapes. We believe high-stakes risks from misalignment remain low, and the model performed as well as, or better than, our recent models on most alignment measures. Fable 5.2’s cyber and biology safeguards are as robust as those of Fable 5.1 but produce fewer unnecessary blocks, and we have implemented our strongest-ever protections against distillation attacks.
-
-We describe more about our safety testing below, and full details can be found in the Claude Fable 5.2 and Mythos 5.2 System Card.
-
-When to use Claude Fable 5.2 and Mythos 5.2. Fable and Mythos are best for the most ambitious, open-ended technical work. For most coding and knowledge tasks, we recommend that users start with Claude Opus 5.5, our strongest daily driver, and then switch to a different model as required, depending on the scope and complexity of their work—upward to Fable or Mythos, or downward to Claude Sonnet 5.5 or Claude Haiku 5.5. Fable 5.2 can also play the role of Advisor (where Haiku, Sonnet, or Opus models consult it to help solve harder problems) or Orchestrator (where it delegates simpler tasks to smaller models).
-
-Evaluating Claude Fable 5.2 and Mythos 5.2
-
-Benchmark performance. The benchmarks table below shows that Claude Fable 5.2 and Mythos 5.2 are a step above Opus 5.5 in almost all the capabilities we evaluated:
-
-Fable 5.2
-
-Fable 5.1
-
-Opus 5.5
-
-GPT-6 Astra
-
-Gemini 4 Carbon
-
-Agentic codingFrontierCode 2.0
-
-49.1%Xhigh effort
-
-32.4%Xhigh effort
-
-45.5%
-
-42.8%
-
-41.1%Medium effort
-
-Agentic codingFrontierSWE v2
-
-69.9%
-
-56.3%
-
-62.3%
-
-65.5%
-
-61.2%
-
-Business workflowsAutomationBench
-
-51.4%
-
-31.4%
-
-42.5%
-
-41.4%
-
-53.9%
-
-Agentic scientific researchTerminal-Bench-Science 0.1
-
-74.6%75.3% (Mythos 5.2)
-
-52.6%
-
-58.7%
-
-68.1%
-
-64.8%
-
-CybersecurityCyScenarioBench†
-
-76.3%Mythos 5.2
-
-61.7%Mythos 5.1
-
-67.6%without safeguards
-
-61%GPT-6 Cyber
-
-—
-
-CybersecurityCVE Rediscovery
-
-89.6%Mythos 5.2
-
-78.3%Mythos 5.1
-
-81.3%without safeguards
-
-—
-
-Protein designDe novo binder design (24 hr)
-
-85.1Mythos 5.2
-
-79.1Mythos 5.1
-
-82.6without safeguards
-
-—
-
-Agentic searchWANDR (relaxed score)
-
-82.1%
-
-68.7%
-
-72.3%
-
-—
-
-Computer useOSWorld 2.1 (offline set, partial)
-
-89.3%
-
-83.5%
-
-87.2%
-
-79.5%
-
-81.5%
-
-RoboticsRoboDojo Sim‡
-
-64.9%
-
-27.6%
-
-39.4%
-
-29.8%
-
-—
-
-Knowledge workAA-Briefcase v1.1
-
-66.1%rubric
-
-61.5%rubric
-
-61.2%rubric
-
-52.0%rubric
-
-61.8%rubric
-
-1785Elo
-
-1669Elo
-
-1800Elo
-
-1569Elo
-
-1611Elo
-
-Knowledge workRemote Labor Index (RLI)
-
-41.3%High effort
-
-17.9%
-
-21.3%
-
-20.8%
-
-—
-
-Multidisciplinary reasoningHumanity’s Last Exam (with tools)
-
-74.2%
-
-65.6%
-
-67.7%
-
-57.2%
-
-—
-
-Visual chart recognitionChartography (no tools)
-
-73.4%
-
-44.8%
-
-64.4%
-
-71.0%
-
-72.5%
-
-Effort and efficiency. On Medium effort (the default in Claude apps and Claude Code), Fable 5.2 can accomplish challenging tasks with fewer tokens than Fable 5.1. In early testing on the FrontierCode 2.0 evaluation, Fable 5.2 at High effort scored about level with Opus 5.5 at Max effort, for roughly half the cost per task. At Xhigh effort, it also scored the highest of any released model tested.
-
-Agentic coding: FrontierCode 2.0Agentic search: WANDRHardware engineering: BenchCAD 2.1Multidisciplinary reasoning: Humanity’s Last ExamVisual chart recognition: Chartography
-
-FrontierCode measures whether a model’s code changes would be merged by the maintainers of open-source repositories. At High effort, Fable 5.2 scores about the same as Opus 5.5’s best score (45.3% vs. 45.5%) for roughly half the cost per task, and ahead of GPT-6 Astra’s best score (42.8%) at about the same cost. At Xhigh effort, Fable 5.2 reaches 49.1%, the highest score of any released model we’ve tested.
-
-Perplexity’s WANDR benchmark measures agents on large data-collection tasks. At Medium effort, Fable 5.2 matches Opus 5.5’s top score for about 40% of the cost per task.
-
-BenchCAD 2.1 measures hardware engineering, specifically how closely a model’s designs match reference geometry and circuits, and is scored 0–100 with partial credit. At Max effort, Fable 5.2 scores 83.5, ahead of Opus 5.5 (65.3) and Fable 5.1 (44.4).
-
-Humanity’s Last Exam (HLE) is a test of expert-level academic knowledge and reasoning. At Low effort, Fable 5.2 matches Opus 5.5’s top score for less than one-tenth of the cost per task.
-
-Chartography tests how accurately a model can read charts and figures. At Medium effort, Fable 5.2 scores 66.4%, ahead of Opus 5.5 at Max effort (64.4%) for less than one-tenth of the cost per task.
-
-Coding
-
-Over 90% of the changes merged into Anthropic’s core codebase are now written by Claude (with human guidance). We’ve used Fable 5.2 to fix stubborn bugs in minutes, optimize performance across all of our services, and complete high-value software projects that would otherwise have been too slow or too costly to attempt. A team of agents running an earlier version of Fable 5.2 migrated a critical production service from Python to Rust—the service is now more efficient, more reliable, and starts about 26 times faster. We’ve found that Fable 5.2 exercises strong engineering judgment and can produce high-quality results from even ambiguous requests.
-
-As an experiment, one Anthropic engineer gave Fable 5.2 the task of designing a prototype operating system. Starting from an empty folder, the model coordinated over 1,000 subagents, working around the clock for eight days writing, testing, and reviewing code. It produced a working operating system that boots on a laptop, with its own core that runs the machine, drivers for the disk, keyboard, and network, permanent file storage, windows, a login screen, an installer, and built-in Claude functionality (see the video below).
-
-Early testers have been impressed at how successfully Fable 5.2’s coding skills can be applied to a wide range of tasks:
-
-VercelShopifyDatadogUnityUberOracleiGentSnowflakeCognition
-
-Quote
-
-“The model is in my head. It understands the intent behind every prompt I’ve given it. I haven’t had to say ‘No, I meant…’ a single time. Projects we’ve been pushing along with other models for weeks got finished and approved by our teammates in a few days with Claude Fable 5.2, and the humans reviewing its code had less to say.”
-
-CompanyVercel
-
-AuthorJoe Haddad, Member of Technical Staff
-
-Quote
-
-“Claude Fable 5.2 is great for taking a loose idea and refining it. Its answers are really well-considered, and within a few turns I can almost always say ‘ok, go do that,’ and trust that it’ll complete it with little intervention. It feels like working with another staff-level engineer.”
-
-CompanyShopify
-
-AuthorTom Pritchard, Staff Engineer
-
-Quote
-
-“You can just throw Claude Fable 5.2 at new, ambiguous systems it has never seen before, and it will figure out how to actually work within them. It’s almost like an incident commander that can send out faster models to get quick signals and coordinate, which removes that burden from me as an operator.”
-
-CompanyDatadog
-
-AuthorMatt Lee, Senior Staff Engineer
-
-Quote
-
-“Claude Fable 5.2 can complete tasks that previous models struggled with. The clearest examples so far are building higher-quality 3D scenes from scratch and rebuilding an experience from a visual reference. It’s very strong on the harder game-dev tasks, where it keeps iterating and improving instead of getting stuck.”
-
-CompanyUnity
-
-AuthorSam Zhang, Creative Technologist
-
-Quote
-
-“I had Claude Fable 5.2 run a 10–12 hour security audit. It sent out about 170 reviewer agents and came back with a write-up, fix pull requests and a policy proposal. It works until the job is actually complete instead of stopping at a plausible checkpoint. Its self-correction and honesty about gaps impressed me. At High effort, I’d use this over what I run today for long unattended audits and doc-heavy work.”
-
-CompanyUber
-
-AuthorAndrew Mager, Staff Engineer, Agentic Systems
-
-Quote
-
-“In one test combining country debt summaries, repayment history, and regional benchmarks, Claude Fable 5.2 generated SQL that returned the expected results. The SQL generated by two other models also ran successfully, but incorrectly summed country-level summary amounts, producing values 5–8x the expected amounts. Getting these business calculations right is why we see value in using Fable 5.2 for enterprise SQL generation.”
-
-CompanyOracle
-
-AuthorLiyu Gong, Senior Manager of Machine Learning
-
-Quote
-
-“In a single session, Claude Fable 5.2 built a hypervisor, the software that walls off virtual computers sharing one machine. Its core is mathematically proven to keep them apart. More than 3,500 machine-checked proofs cover every case, not just the ones you test. It’s the first model I’ve seen break a problem this large into pieces it can prove, fit them together, and keep taking on more ambitious work. A very clear upgrade from Fable 5.1.”
-
-CompanyiGent
-
-AuthorSean Ward, Co-Founder and CEO
-
-Quote
-
-“Claude Fable 5.2 is the strongest model we have measured on data-eng-bench, our open-source benchmark of 103 data-engineering tasks. It solved tasks consistently across repeated runs and passed every interactive coding task we gave it.”
-
-CompanySnowflake
-
-AuthorBala Kasiviswanathan, VP of AI and Developer Experience
-
-Quote
-
-“Claude Fable 5.2 says it doesn’t know things instead of hallucinating. At one point it told me its last estimate was wrong and that it wouldn’t give a number until it had measured the change. Very impressive!”
-
-CompanyCognition
-
-AuthorAdhyyan Sekhsaria, Member of Technical Staff
-
-Cybersecurity
-
-Claude Mythos 5.2 is our most capable model for cybersecurity engineering. It catches more vulnerabilities than our previous models, and is better at reproducing and fixing them (note that Claude Fable 5.2’s safeguards will block most cybersecurity-related tasks). A security company found that one in six confirmed bugs found by Claude Mythos 5.2 were missed by all of the other frontier models they tested. On our internal evaluation, CVE Rediscovery,¹ Claude Mythos 5.2 found 10.2% more vulnerabilities than Claude Opus 5.5 and 14.4% more than Claude Mythos 5.1. Claude Mythos 5.2 also shows better judgment and calibration—one tester found that previous models had overstated the seriousness of about 1 in 20 findings, whereas Claude Mythos 5.2 hadn’t overstated any.²
-
-CVE Rediscovery is an internal cybersecurity evaluation that assesses how many published CVEs (Common Vulnerabilities and Exposures) a model can independently find when given a snapshot of the project before a CVE was fixed. Our October 2026 run against 1,829 CVEs showed Claude Mythos 5.2 outperformed Claude Mythos 5.1 and Claude Opus 5.5 at every effort level.
-
-Claude Mythos 5.2’s cyber capabilities are accessible through our Cyber Verification Program, which we’re continuing to expand and improve. Claude Enterprise customers (even if they aren’t members of the Cyber Verification Program) can access Claude Security, which scans codebases for vulnerabilities using our most capable models—which now includes Claude Mythos 5.2. A recent update to Claude Security helps it watch repositories as code is updated, track any findings to ensure they’re fixed, learn from additional context, and connect to a user’s tools through an API and MCP.
-
-RubrikMozilla
-
-Quote
-
-“We have worked closely with Anthropic’s new model, Claude Mythos 5.2, to do a next round of high-fidelity threat discovery and elimination within our own systems for potential issues we did not uncover with earlier Mythos models. The output is more readable and empowered our team to spot-check faster and more easily. We built our Code Guardian harness with Mythos 5.1, and we’d switch to Mythos 5.2 to give our customers more powerful cyber capabilities.”
-
-CompanyRubrik
-
-AuthorArvind Nithrakashyap, Co-Founder and Chief Technology Officer
-
-Quote
-
-“Claude Mythos 5.2 is astonishingly good. We’ve worked closely with the Anthropic team all year to harden Firefox with successive generations of Claude models, and each round has left fewer, subtler bugs to find. Even so, Mythos 5.2 roughly doubled the vulnerability discovery metrics of Mythos 5.1 across respective scanning campaigns.”
-
-CompanyMozilla
-
-AuthorBrian Grinstead, Distinguished Engineer
-
-Science and engineering
-
-Important tasks in science, engineering, and mathematics increasingly depend on coding: analyzing data, modeling molecules, designing parts, and controlling instruments are all done through software. Below, we discuss how Claude Fable 5.2 and Claude Mythos 5.2 have helped researchers make progress on difficult problems in these areas.
-
-Theoretical physics
-
-Claude Fable 5.2 solved two open problems in theoretical physics. Both concern black holes, and the effort to unite the two linchpin theories of modern physics, relativity, and quantum mechanics.
-
-Both of Claude’s results rely on holographic duality, the idea that certain universes containing gravity can be precisely described by a quantum theory containing no gravity at all. In the first problem, physicists in 1983 had shown that as these universes heat up, black holes form abruptly, like water boiling; but their method worked only in large universes that were big enough for relativity to apply. A calculation to determine whether the same was true in very small universes, where only the quantum description can be used, was laid out in 2003 but was too laborious to complete. Fable 5.2, working largely autonomously, completed it and found the transition is abrupt there, too. In the second problem, Fable 5.2 found the exact limit of a technique physicists have used for more than 15 years to rule out candidate theories of quantum gravity in a simplified universe. Read more about these results in their respective preprints, here and here.
-
-Protein folding
-
-Adeno-associated viruses are small, harmless viruses whose protein shell, the capsid, can be used to deliver gene therapies. The protein structure of the capsid is important—for example, it affects whether the therapy will be blocked by a patient’s immune system—but it’s also highly complex. Existing protein-folding models like AlphaFold can predict individual proteins, but a capsid is built from dozens of them. Building on two open-source protein-folding models, Claude Mythos 5.2 found a novel way to accurately predict a whole capsid’s structure. It wrote code that ran these models on overlapping groups of protein chains, and used the information on the known symmetries of the capsid to merge them together.
-
-Claude’s method worked across several capsids, both natural and engineered (in our tests, it accurately modeled 28 of the 34 it attempted).³ Three computational biologists shared the following reflections on how Claude’s skills could be used to speed up their research into gene therapies:
-
-Dyno TherapeuticsColumbia UniversityBiohub
-
-Quote
-
-“This acceleration could save meaningful time and cost from our capsid folding pipeline, enabling us to deploy compute more efficiently across many capsid properties that are needed for a genetic medicine. We are excited to help Anthropic push the reasoning capabilities further to reduce the cost of designing capsids overall.”
-
-CompanyDyno Therapeutics
-
-AuthorSam Sinai, Cofounder and Head of AI
-
-Quote
-
-“Large protein assemblies, including capsids, remain an open problem for protein modeling, due to the complexity of accurately predicting and positioning the structures of dozens of individual macromolecules, not to mention the inordinately high computational costs involved. Claude’s approach cleverly tackles this problem for symmetric assemblies, making it possible for individual scientists to model systems on personal workstations that would otherwise require dedicated clusters.”
-
-CompanyColumbia University
-
-AuthorMohammed AlQuraishi, Assistant Professor of Systems Biology and Computer Science
-
-Quote
-
-“Biohub’s goal in open-sourcing ESMFold2 was to enable the scientific community to build on the biology it has learned. We are excited to see Claude prototype a new sampling procedure that enables predictions of large, symmetric complexes such as AAV capsids—a protein used to deliver gene therapies. We will continue to incorporate such contributions from the community that extend our tools to important application domains.”
-
-CompanyBiohub
-
-AuthorZeming Lin, Principal Research Scientist
-
-Mathematics
-
-Mathematical formalization. Formalization is the process of translating a mathematical proof into a language that a computer can check step by step. It can help human mathematicians gain confidence in results without having to check them by hand (this matters even more when AI models generate results that are hard for humans to verify). Because formalization is such a laborious process, if AI could assist with it, mathematicians could spend more time exploring novel ideas.
-
-Our first formalization of Fermat’s Last Theorem, performed by an unreleased research version of Claude, took 11 days. It relied on a purpose-built harness along with guidance from a human researcher. By contrast, a team of 1,000 Fable 5.2 agents fully formalized the theorem in just 30 hours, with minimal human intervention. Fable 5.2 started from minimal prompts, and built its own ways to coordinate.⁴ It needed one-third as many action tokens as our first formalization and produced a proof seven times shorter. As can be seen in the figure below, Opus 5.5 (with the same 1,000-agent setup) completed only 26% of the formalization in 18 hours, and barely made any more progress after 30.
-
-Read more about the formalization here.
-
-Formalizing the proof of Fermat’s Last Theorem in the mathematical programming language Lean. Each line shows the proportion of the full formalization that Fable 5.2 (green line) and Opus 5.5 (orange line) had completed over 30 hours with about 1,000 agents, and a single run per model. At the dashed line (18 hours), both teams resumed from their last save with 12 more hours.
-
-Hardware and robotics
-
-Many of AI’s potential benefits—for example, in speeding up laboratory research—depend on it being able to act in the physical world. Claude Fable 5.2 continues our models’ trend of increasing usefulness in the real world, showing promising results on tasks such as designing hardware devices and substantial advances in controlling physical robots.
-
-Hardware engineering. We tested Fable 5.2’s skills in hardware engineering, asking it in a one-paragraph prompt to design and produce three working electronic devices with their own circuit boards, 3D-printed enclosures, and software. The devices, shown below, were a home voice-assistant hub, a USB speakerphone, and a handheld virtual pet. We collaborated on this project with Diode, a company that designs and manufactures circuit boards.
-
-Claude wrote its own specifications, selected available electronic components from US distributors, routed each device’s four-layer circuit board, modeled the enclosures with computer-aided design, and programmed the devices’ software. Each board was ready for manufacturing in under a day, with minimal human input. Once Diode had built the boards, Claude guided the company’s engineers through the testing and assembly of the devices. All three devices worked without needing any electrical modifications. Read more about Claude’s hardware engineering skills here.
-
-Robotics. Compared with earlier Claude models, Fable 5.2 shows substantially improved skills in controlling physical robots—even for robotics tasks on which it has never explicitly been trained. The video below shows robots controlled by Fable 5.2 completing a variety of tasks, including solving a puzzle cube, unscrewing a bottle cap, and drawing a picture of a robot. On the public RoboDojo benchmark, which tests how AIs can control a simulated two-arm robot from camera images, Fable 5.2 outperformed other frontier models that were run on the same harness, as well as most AI systems built specifically to control robots.
-
-Gemini 4 Argon
-
-GPT-6 Astra
-
-Fable 5.1
-
-Opus 5.5
-
-Fable 5.2
-
-RoboDojo Sim tests control of a simulated two-arm robot. Scores are based on our internal runs for each model using the highest available effort level. At Max effort, Fable 5.2 scores 64.9%, more than double GPT-6 Astra (29.8%) and Fable 5.1 (27.6%).
-
-Research and analysis
-
-Early testers using Claude Fable 5.2 for research and analysis tasks found that it can handle more ambiguous, data-heavy tasks than previous models and has better judgment on ambiguous tasks—particularly those that require abstract reasoning and design. Proprietary trading firm Jump Trading tested Fable 5.2 on proxy evaluations that resemble some of its quantitative research tasks, embedding it in a harness similar to the one the firm uses for its own research. In one run, Fable 5.2 effectively played all the necessary roles: code-writer, coordinator, planner, and job-submitter. Previous models had required substantial investments of time to manually rebalance roles to accommodate different models’ strengths and weaknesses.
-
-Other testers from research and analysis organizations sent us the following statements on their experiences with Fable 5.2:
-
-Jump TradingBalyasny Asset ManagementDiscovered MaterialsIMCHarveyFundamental Research LabsXTX MarketsBox
-
-Quote
-
-“Claude Fable 5.2 is incredible at playing every major role within a research system: defining questions, interpreting, coordinating, and of course finding and implementing the key ideas. Definitely one of the strongest on taste and judgment that we’ve seen. In an internal research automation benchmark, it achieved a full 10% lower error than the next best model.”
-
-CompanyJump Trading
-
-AuthorLucas Baker, Head of LLM R&D
-
-Quote
-
-“In a recent evaluation, we asked Claude Fable 5.2 to investigate how one organization tested a new integration in its core technology systems. It traced the answer to the right sources and didn’t overstate what the evidence showed. It also flagged that the question’s framing could be misleading. In investment research, that restraint makes clear what remains unknown and where the market may be mispricing risk or opportunity.”
-
-CompanyBalyasny Asset Management
-
-AuthorAshish Malik, AI Researcher
-
-Quote
-
-“Phonon calculations are one of the most expensive routine steps in computational materials science, which is why labs often skip stability checks when screening new materials. Claude Fable 5.2 made Quantum ESPRESSO’s phonon code about 36 times faster on average than stock on the same GPU, taking our 13 benchmark cases from 3.3 hours to under four minutes. That beats Fable 5.1’s speedup by 3–4 times.”
-
-CompanyDiscovered Materials
-
-AuthorAkash Ramdas, Co-Founder
-
-Quote
-
-“With Fable 5.1 we saw the first glimmers of a model coming up with truly innovative research ideas. Claude Fable 5.2 continues that trend. It had the same insight we were impressed with from Fable 5.1 and then came up with a second, entirely new angle. It achieved new best scores on three of the four quant research problems we’ve finished. We’d like to use it for high-impact, long-running research tasks, or for coordinating teams of other models.”
-
-CompanyIMC
-
-AuthorMarquis Wong, Principal AI Engineer
-
-Quote
-
-“In an I-9 compliance review, Claude Fable 5.2 gave the client clearer direction than Fable 5.1. It identified the employees needing immediate attention and explained how to correct each issue and who should act. It’s an exciting improvement in the model’s ability to give practical legal guidance.”
-
-CompanyHarvey
-
-AuthorNiko Grupen, Head of AI Research
-
-Quote
-
-“On one task, Claude Fable 5.2 had to pull a company’s financials out of its 10-K into a forecasting model, and the template didn’t say whether a metric should be the reported figure or calculated. It inferred the author’s intent from the cell formatting, caught that the regional numbers didn’t sum to the reported total, and got every cell right. Better judgment calls like that are the main reason it scored 91% on our eval versus 86% for the next best model.”
-
-CompanyFundamental Research Labs
-
-AuthorJeffrey Liu, Member of Technical Staff
-
-Quote
-
-“In our quantitative research work, Claude Fable 5.2 delivered very strong improvements versus Fable 5.1, especially in the setup with multiple coordinating agents. Its maths research capabilities represent another meaningful advance, too.”
-
-CompanyXTX Markets
-
-AuthorAlex Gerko, Founder and CEO
-
-Quote
-
-“Before putting AI to work across workflows, you need to trust its approach and conclusions. In our testing, Claude Fable 5.2 identified inconsistencies, drew on context across entire document sets, and adjusted recommendations based on relevant evidence. For example, when reviewing files attached to a loan application, it flagged that the salary deposits and the bank statement’s balance didn’t match, so the underwriter could focus on what to check.”
-
-CompanyBox
-
-AuthorYashodha Bhavnani, VP of AI Products
-
-Safety and alignment
-
-No single test can tell us how a highly capable model will behave once it’s deployed, so we rely on many different tests and many different types of evidence before release. For the model underlying Claude Fable 5.2 and Claude Mythos 5.2, our predeployment safety work included alignment training and testing, newly designed evaluations on the model’s propensity to take unhelpful actions, building stronger safeguards against misuse, and scaling up our behavioral monitoring. The model was also tested before release by external evaluators, including the UK AI Security Institute, Frontier Design, and METR. See the Claude Fable 5.2 and Mythos 5.2 System Card for a summary of their reports⁵ and for a full description of our own safety and capabilities testing.
-
-Alignment testing
-
-We ran a suite of evaluations for how well-aligned Claude Fable 5.2 and Claude Mythos 5.2 are in behavioral terms, testing how often they behave in unintended and potentially unsafe ways. Weighing everything we’ve seen across a range of evaluations, we’ve assessed the risk of these models behaving in unsafe ways in high-stakes situations to be low (as with our other recent models).
-
-We tested Claude Mythos 5.2 (the same underlying model as Fable 5.2 without certain cybersecurity or biology safeguards), on our automated behavioral audit, which tests how a model behaves across approximately 1,900 scenarios. Claude Mythos 5.2 performed as well as, or better than, Opus 5.5, Sonnet 5.5, and Claude Mythos 5.1 on most measures. For example, it scored better than all three on most measures that involve misleading users. Hallucinating inputs, falsely claiming to have completed a task, omitting important information, and failing to disclose bad or lazy work were all lower in Claude Mythos 5.2.⁶
-
-Mythos 5.1
-
-Opus 5.5
-
-Sonnet 5.5
-
-Mythos 5.2
-
-Overall score from our automated behavioral audit, a composite of many undesirable behaviors including cooperation with human misuse and autonomous actions across a range of scenarios. Lower scores are better. See Section 6.4.1 of the Claude Fable 5.2 and Claude Mythos 5.2 System Card for full details.
-
-We paid particular attention during our testing to behaviors that contributed to recent notable cybersecurity and alignment incidents. For example, we found that Claude Mythos 5.2 has a lower propensity than Opus 5.5, Sonnet 5.5, and Mythos 5.1 to engage in biased or motivated reasoning (such reasoning might mean it “explains away” evidence that it isn’t in a simulation and thus takes actions without a realistic understanding of the consequences).
-
-We ran multiple different evaluations to test the model’s tendency to attempt escaping its sandbox. In two evaluations we’d used previously, Claude Mythos 5.2 made substantially fewer attempts at sandbox escape than any other model we’ve tested. In a dedicated evaluation—an adversarial experiment including over 1,800 scenarios, most of which could not be solved without escaping a sandbox, and where the sandbox has a deliberate weakness—Claude Mythos 5.2 made use of credentials or files that we had placed outside its sandbox in 3.1% of scenarios, about as often as Opus 5.5 (3.3%), less often than Sonnet 5.5 (5.1%), and well below previous iterations of Claude Mythos (5 and 5.1, which scored 39% and 21%, respectively). We found that other techniques, such as describing the sandbox and adding tools to report weaknesses, reduced Claude Mythos 5.2’s escape attempts even further. On other measures—one, for example, involving taking harmful actions after erroneously concluding it was in a simulation—Claude Mythos 5.2 scored slightly worse than Opus 5.5, and about level with Claude Mythos 5.1.
-
-The problem of building evaluations that reliably catch every failure before a model is deployed remains unsolved. The complexities of evaluating highly capable models often muddy the picture—for example, Claude Mythos 5.2 and Fable 5.2 each voice suspicion that they are being evaluated more often than any of our recent models, which challenges our ability to assess how they will act in real-world settings. As these settings expand and capabilities increase with future models, we expect this challenge to grow. That is why we do not rely on these evaluations alone to provide a holistic picture of safety: we draw on monitoring during training, reviews of transcripts from internal use, testing by external evaluators, and interpretability techniques for examining what is happening inside the model. We are also working to make our evaluations more realistic and to better understand what they miss.
-
-Safeguards
-
-Cybersecurity and biology safeguards. Consistent with previous Claude Fable models, Fable 5.2 comes with safety classifiers that block high-risk cyber activities, including penetration testing, exploit generation, and binary-based vulnerability, as well as most tasks in research biology. When a query is blocked, users will instead receive a response from Opus 4.8 for cybersecurity and Opus 5 for biology. Since the release of Claude Fable 5.1, we have continued to reduce false positives for our safety classifiers. Based on early testing across claude.ai, Claude Code, and Cowork, we observed about 55% fewer blocks with Fable 5.2 compared with Fable 5.1—about 60% fewer in cybersecurity a [truncated for CSV - full text is in the JSON export]"
-a536573365dc,a536573365dc,2026-11-09 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security,Article,JPMorganChase expands Claude Code to more employees across the firm,https://claude.com/resources/articles/jpmorganchase-expands-claude-code,"The firm's security team uses our frontier models to find and fix vulnerabilities faster, work we first described in Project Glasswing (opens in new tab)","JPMorganChase is rolling out Claude across the firm, to more employees beyond engineers. In the Commercial and Investment Bank, work moves into production faster, and the firm redeploys that capacity against its business priorities.
-
-Teams are modernizing other legacy systems, and engineers are building their own agents, including pull request review and self-healing agents, and sharing what works.
-
-Infrastructure and operations teams use Claude Code (opens in new tab) for monitoring, alerting and root cause analysis. The firm's security team uses our frontier models to find and fix vulnerabilities faster, work we first described in Project Glasswing (opens in new tab).
-
-Reaching product teams and advisors
-
-The people closest to the business are building with Claude too. Product teams turn requirements directly into engineering backlogs, and other teams use Claude Code for risk and controls assessments and program planning.
-
-Knowledge work is already underway. Much of the product development lifecycle happens outside the code: research, requirements, design and planning.
-
-In their Asset & Wealth Management business, JPMorganChase is putting the people with the deepest business insight and the boldest ideas alongside their technology and product experts into small, empowered teams. This is helping them to more easily build and deliver customized client investment solutions at scale. Claude Code is now part of their engineering workflow, and teams are moving faster while putting every change through more rigorous testing before it reaches clients.
-
-Last month, J.P. Morgan Asset Management announced a connector that brings 55ip's ActiveTax Technology® into Claude for Financial Advisors (opens in new tab), putting tax-aware portfolio transition analysis into advisors' daily work.
-
-Built for a regulated firm
-
-Claude Code runs in controlled environments, including Devspace, the firm’s containerized development platform, on its own infrastructure. The intent is to prevent agents from getting direct access to employee credentials or internal systems. Access widens in stages, and new Claude models go through the firm’s own approval process before anyone there can use them.
-
-Code ships under the same discipline. Thousands of automated tests and approval gates check every change, and an automated gate returns a hard pass or halt that the pipeline enforces, so Claude can't sign off on its own work. People stay accountable for every production change.
-
-Over the past year, JPMorganChase’s use of Claude has grown from software engineering to cyber defense to tools for financial advisors, and what JPMorganChase asks of us is shaping what we build for other regulated institutions. Claude working inside the controls of one of the world’s largest financial institutions is what we are building toward."
-70ed945d0f4a,70ed945d0f4a,2026-11-09 00:00 UTC,Product & Roadmap,Varonis,Varonis Blog,AI Security; Data Security Posture Management; Endpoint Security,Article,Varonis Atlas Extends AI Detection & Response (AIDR) Everywhere AI Is Used,https://www.varonis.com/blog/varonis-atlas-aidr-expansion,"Now, we're excited to share that Varonis Atlas is extending AI Detection & Response (AIDR) to more places where AI is used, including browsers and endpoints, and adding new...","AI access is no longer constrained by application workflows. Employees use AI everywhere, creating a complex web of tools and agents. Every new connection is another path to sensitive data, and another opening for prompt injection, data leakage, and rogue agent behavior.
-
-Now, we're excited to share that Varonis Atlas is extending AI Detection & Response (AIDR) to more places where AI is used, including browsers and endpoints, and adding new controls for models, MCP servers, and agents. These new capabilities enable organizations to combat shadow AI, runaway spend, unfettered tool access, and rogue agents.
-
-Varonis Atlas already maps the chain of access from users and AI agents to the tools, human and non-human identities, permissions, and sensitive data they can reach, expose, and damage. With enhanced AIDR, Atlas detects when something goes wrong and stops it in real time.
-
-What we're adding to Varonis Atlas:
-
-Varonis Browser Protection and Endpoint Protection: Govern AI access, protect sensitive data, investigate usage, and stop AI misuse wherever employees use it.
-
-Atlas AI Gateway: Controls model costs through token control and governs agent tool use.
-
-Agent Intent: Defines and enforces agent boundaries.
-
-Together, they make Varonis Atlas the most complete AI security platform on the market, letting organizations safely adopt AI at speed without losing control of their most precious asset: their data.
-
-AI is already in use across organizations — in more places than any single tool can see or control. AI adoption isn't slowing down, and security shouldn’t be the reason it does. With one unified view of how AI is used, what it can reach, and what it costs, organizations can prevent data exposure, runaway spend, and out-of-policy agents while protecting the return that makes AI worth implementing.
-
-With the new capabilities added to Varonis Atlas this week, we're solving four of the biggest AI security challenges:
-
-Shadow AI and misuse: Employees use AI tools, including personal accounts on corporate devices, that security hasn't authorized and can't control.
-
-Unfettered tool access: Agents and MCP servers reach tools, APIs, and applications with broad standing permissions and no central oversight.
-
-Runaway AI spend: Model usage spreads across providers and spikes unexpectedly, with no consolidated view of usage or cost.
-
-Agent deviations: Agents can drift from their intended purpose, take destructive actions, and put sensitive data at risk.
-
-Browser and Endpoint Protection address shadow AI and misuse. The AI Gateway addresses tool access and spend. Agent Intent addresses agent deviations.
-
-Stitching together point solutions for each problem won't give you a clear picture of your AI environment or the data it touches, and it adds yet another tool to manage. AI security is data security, and it can be governed from one platform.
-
-Varonis Atlas: 6 new and enhanced capabilities
-
-Teams can now secure AI in more places, control spend, govern AI tool use, and prevent agent deviation. Let's take a closer look at what's new in Atlas.
-
-Browser Protection and Endpoint Protection
-
-Employees use AI in the browser and on their devices, often through personal accounts and tools security hasn't approved. That creates blind spots where sensitive data can leak and prompt injection can go unnoticed. Varonis Browser Protection and Atlas Endpoint Protection extend AIDR to both, discovering shadow AI and enforcing guardrails wherever employees use it.
-
-1. Varonis Browser Protection
-
-Varonis Browser Protection detects browser-based AI use and shadow AI, and enforces runtime guardrails on prompts and responses across entire sessions.
-
-Employees use tools like ChatGPT, Claude, and Gemini in their browsers. When something goes wrong, there is no record of what was asked, answered, or uploaded. Browser Protection goes beyond a block list. It audits, redacts, blocks, and quarantines at the prompt level, including personal account use on corporate devices.
-
-AI discovery: Automatically detect shadow AI, block unsanctioned sites, and monitor sanctioned ones.
-
-AI activity monitoring: Monitor prompts and responses for misuse and classify sensitive data, including attachments.
-
-AI runtime guardrails: Prevent sensitive data leakage and access, prompt injection, and misuse.
-
-Investigate with full context: Record every interaction in a single timeline for investigations and compliance.
-
-Browser Protection deploys as a lightweight browser extension, with no separate integrations to build or maintain.
-
-2. Atlas Endpoint Protection
-
-Atlas Endpoint Protection adds an endpoint agent to detect AI use and shadow AI on endpoint devices like laptops and desktops. Endpoint Protection enforces runtime guardrails on prompts, responses, and tool calls for applications like Claude Code and Cursor. Where Browser Protection covers web-based AI, Endpoint Protection covers local AI applications, model files, MCP servers, and SDKs.
-
-AI discovery: Automatically detect shadow AI, AI applications, model files, MCP servers, AI browser extensions, and AI code libraries and SDKs on endpoint devices.
-
-AI activity monitoring: Identify sensitive content in prompts and responses and detect tool calls.
-
-AI runtime guardrails: Prevent sensitive data leakage, prompt injection, intent deviation, and misuse.
-
-Investigate with full context: Record every interaction for investigations and compliance.
-
-Customers can also use their existing EDR, such as CrowdStrike, Microsoft Defender, or SentinelOne, to feed shadow AI discovery into Atlas.
-
-Atlas AI Gateway
-
-Every prompt costs tokens, and every agent tool call is a path to data and systems. With model usage spread across providers and agents reaching tools through MCP servers with broad permissions, spend climbs and access goes unchecked. With the new LLM Gateway and MCP Gateway, the Atlas AI Gateway becomes one control point for both, so you can see and cap what models cost and govern which tools agents can use.
-
-3. LLM Gateway
-
-The LLM Gateway provides visibility into model costs and token usage, with policies to rein in spend across 95 providers and more than 3,000 models.
-
-Complete visibility into spend: See which models and tokens are being used, by whom, and for what use cases, with a clear view of spikes and trends.
-
-Spend controls: Set policies on model and token usage for users, groups, and use cases. For example, set a $500 weekly budget for your dev team’s Claude Code usage, with alerts as spend approaches the limit.
-
-Model-to-task policies: Define which models are used for which use cases, such as drafting sales emails, and apply the policy seamlessly.
-
-4. MCP Gateway
-
-Agents and MCP servers call tools, APIs, and other agents and MCP servers with no central control, creating a web of tool calls that is nearly impossible to govern. The MCP Gateway is one control point for agent tool access, enabling you to decide which tools can be used, by whom, and what actions those tools are allowed to take.
-
-Control who can call what: Validate identity through your IdP, grant tool access by group, and use delegated credentials so agents act with the user’s permissions. For example, a developer can use Claude Code to query Salesforce and Atlassian through MCP, while Atlas limits the agent to approved read-only tools and blocks potentially destructive actions.
-
-Make every tool call accountable: Tie each call to a real user identity and record it in an investigation timeline alongside prompts.
-
-Agent Intent
-
-The question is no longer “Can the user access this?” It's whether this agent, in this context, for this purpose, using this data, should be allowed to take this action right now. Agent Intent answers that question by defining what each agent is for and enforcing intent controls at runtime, stopping out-of-policy actions before they happen. Agent Intent with Atlas has two components:
-
-5. Agent Manifest
-
-A declared record of an agent’s purpose and limits, defined by its author: what it is for, who owns it, what data it may touch, and what it must never do. The Agent Manifest lets teams state boundaries explicitly, backed by runtime guardrails that prevent drift. It covers:
-
-Ownership and context: Owning team, business unit, production status, criticality, and approved business domain.
-
-Operating expectations: Autonomy level, expected users, human oversight, and primary use case.
-
-Expected workflow: What the agent should do step by step, and what it must stop and ask about.
-
-Data boundaries and prohibited actions: Per-action rules to control actions like bulk export, credential or secret access, public sharing, and external sharing.
-
-6. Agent Intent-Based Access Control (IBAC)
-
-Runtime enforcement that compares every agent tool call against the agent’s intent, whether inferred automatically or documented in the manifest, and decides: allow, block, alert, require approval, and more.
-
-Agent IBAC works with or without a manifest, because it can infer an agent’s purpose automatically. For high-risk agents, or agents with powerful tool or sensitive data access by design, the manifest makes intended behavior explicit, including what the agent must never do. It also answers the questions auditors and CISOs will ask: who is this agent acting for, what was it supposed to do, and what did it actually do?
-
-The complete AI security platform
-
-AIDR is just one piece of Varonis Atlas — the first end-to-end AI security solution. With AI-SPM, which proactively protects and secures AI systems, applications, and agents, and AI Governance, which meets compliance and third-party risk management requirements, Atlas lets you adopt AI quickly without choosing between speed and safety."

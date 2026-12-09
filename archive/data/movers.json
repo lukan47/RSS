@@ -14,10 +14,10 @@
  },
  {
   "group": "Falco / Sysdig",
-  "current": 5,
+  "current": 6,
   "expected": 2.57,
-  "delta": 0.9444444444444443,
-  "z": 1.11,
+  "delta": 1.3333333333333333,
+  "z": 1.57,
   "status": "Up",
   "by": "vendor",
   "from": "2026-12-03",

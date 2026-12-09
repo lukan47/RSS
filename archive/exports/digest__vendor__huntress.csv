@@ -1,5 +1,106 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-eafbeb2265a6,c3934b211788,2026-12-09 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Threat Intelligence; Identity Security Posture Management,Article,QuickBooks Tech Support Scam Hides an Account in QBO,https://www.huntress.com/blog/quickbooks-tech-support-scam,"This blog walks through the intrusion, from the user typing a URL the attacker read to them over the phone, to what happened during the remote session, and closes with detection...","Background
+0d6767559e33,0d6767559e33,2026-12-08 16:00 UTC,General Security News,Huntress,Huntress Blog,Identity Security Posture Management; Email and Collaboration Security,Article,The MSP Playbook for the Huntress Tragic Quadrant,https://www.huntress.com/blog/msp-tragic-quadrant-playbook,"When the business stops operating In November, attackers used ScreenConnect's own Run Command feature to install rogue ScreenConnect clients on at least 288 endpoints across 48...","You've probably had this QBR with a client. You walk through common threats like rogue tools and risky sign-ins. The business owner hears a line item, and the answer is a polite request to revisit it next quarter. The ""no"" usually comes from a missing translation. Nobody has turned the threat into something they can weigh against business outcomes.
+
+This blog shows MSPs how to make that translation, starting with the Huntress Tragic Quadrant and working through two examples drawn from real-world incidents.
+
+What the Tragic Quadrant ranks
+
+The Tragic Quadrant plots 11 threats by how often we see them and how close they put a business to major damage. The farther right a threat lands, the more often we see it across our telemetry footprint. The higher it lands, the closer it sits to a business disruption event.
+
+Two threats from the top-right OH $#!T zone come up often in the client environments MSPs manage.
+
+RMM abuse is when attackers borrow the remote tools your team already trusts. It can stop a client's business from operating.
+
+Mailbox manipulation is a threat in which attackers use hidden inbox rules to reroute legitimate replies. It can send a client's money to the wrong account.
+
+Figure 1: How to use the Huntress Tragic Quadrant
+
+What the Business Risk Quadrant ranks
+
+MSP clients need a slightly different view that translates more directly to their specific business needs. Every dollar matters. They want to know how likely a threat is to land in their particular environment and how badly it would hurt their revenue streams.
+
+This is where the Business Risk Quadrant comes into play. In the top-right corner, Business Ending shows threats likely and damaging enough for your clients that they need decisions and budget now.
+
+Figure 2: How to use the Business Risk Quadrant
+
+The business risk translation formula
+
+Most technical recommendations start with a tool, like needing MFA because it's best practice. That describes a capability without addressing the client's actual business risks and potential losses.
+
+Instead, you need a framework to turn any threat into a business conversation for new prospects and existing clients. A starting point is a simple formula for figuring out the top-right corner of their Business Risk Quadrant.
+
+The formula
+
+To protect ______
+
+From ______
+
+I recommend ______
+
+The specific business information
+
+The business function at stake
+
+The threat in plain language
+
+One clear action
+
+Title and Escrow Company Example
+
+Closing-day wires at a title and escrow company
+
+Money being routed to an attacker's account
+
+Require a callback on any wire change
+
+Medical Group Example
+
+Patient visits across six clinics
+
+The business shutting down
+
+An approved remote-tool list that alerts on any other remote tool
+
+The Business Risk Quadrant in action
+
+Here are two examples drawn from real-world incidents. Each one starts with how the client makes money, uses the Business Risk Quadrant to find the threat that could end that business, and finishes with a recommendation built from the formula.
+
+When money walks out the door
+
+Summit Title and Escrow is an independent title and escrow company with 14 staff, about $3.2 million in revenue, and roughly 25 closings a week, each tied to a wire that moves money. Its threat is mailbox manipulation, where a hidden inbox rule reroutes a lender's reply while wire details get swapped. One rerouted wire could cost about $380K, more than a tenth of annual revenue.
+
+Through the Business Risk Quadrant lens, this lands in the Business Ending corner, because wire instructions travel by email and attackers can predict closing days, so both the likelihood and the damage are high.
+
+Figure 3: The Business Risk Quadrant for Summit Title and Escrow
+
+When the client says, ""We already have MFA, and we've never had a wire problem,"" a good reply is that MFA protects the door. This attack happens once someone is inside. Here is the translation formula for this scenario.
+
+To protect your closing-day wires from being routed to an attacker's account, I recommend requiring a callback on any wire change starting today.
+
+When the business stops operating
+
+In November, attackers used ScreenConnect's own Run Command feature to install rogue ScreenConnect clients on at least 288 endpoints across 48 organizations, about a third of them within the first ten minutes.
+
+Figure 4: A timeline of observed RMM abuse in MSP environments
+
+Now picture the same technique at Ridgeline, a medical group with six clinics, about $48 million in revenue, $192,000 earned per operating day, and electronic Protected Health Information (ePHI) on about 85,000 patients. The clinics rely on an MSP to oversee their security, and that MSP uses ScreenConnect to support their electronic health records (EHR), phones, and billing. If attackers got into that ScreenConnect, they could push a rogue client onto clinic machines, and the commands would look like routine IT support until the EHR stopped working.
+
+Through the Business Risk Quadrant lens, RMM abuse for Ridgeline lands in the Business Ending corner. The MSP's remote tool already reaches all six clinics. Stopped EHR means no patients are seen and ePHI is at risk of data theft, so both the likelihood and the damage are high.
+
+The numbers show the potential damage. About $960K of revenue is tied to a five-day outage. Absolute Dental's $3.3 million class action settlement, covering 122,635 patients after a breach through an account tied to its MSP, works out to about $27 per patient, or roughly $2.3 million at Ridgeline's size. HIPAA generally requires patient notification within 60 days of discovery.
+
+Once the numbers are on the table, the client will likely ask what it would take to keep this from happening to the practice. A good place to start is the translation formula.
+
+To protect your clinics' patient visits and records from a rogue remote tool shutting down the practice, I recommend an approved remote-tool list that alerts us when any other remote tool shows up.
+
+Figure 5: The Business Risk Quadrant for Ridgeline, a medical group with six clinics.
+
+Put the formula to work
+
+Get started with the Threat to Business Case: An MSP Cybersecurity Selling Success Kit. You'll find a three-step framework for turning any threat into a business conversation with new prospects and existing clients, discovery questions, a conversation guide for each of the Tragic Quadrant threats, and a blank, white-label Business Risk Quadrant to fill in and share with clients.
+
+Dive deeper and watch the experts walk through the Tragic Quadrant and how to translate its technical risks into business decisions for MSP clients."
+eafbeb2265a6,c3934b211788,2026-12-08 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Threat Intelligence; Identity Security Posture Management,Article,QuickBooks Tech Support Scam Hides an Account in QBO,https://www.huntress.com/blog/quickbooks-tech-support-scam,"This blog walks through the intrusion, from the user typing a URL the attacker read to them over the phone, to what happened during the remote session, and closes with detection...","Background
 
 Most tech support scams end when the phone call does. The scammer gets paid, the remote session closes, and the victim is left with a lighter bank account and some junk software to clean up. We recently encountered a case where the attacker maintained access long after the victim hung up.
 

@@ -46,6 +46,91 @@ Unlike AI gateways with network proxies, Sysdig AI Defense has a distributed arc
 ‍
 
 To understand where your AI agents are running and what they are doing, request a free assessment of Sysdig AI Defense. In this assessment, you can compare the agents we discover in your environment with the ones your team knows about. This allows you to see the gap between sanctioned and unsanctioned agents using your own data. At the end of the assessment, you’ll receive a report about your AI estate."
+361f6a6be4a6,361f6a6be4a6,2026-12-08 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,AI Security,Article,What AI agents don’t log,https://webflow.sysdig.com/blog/what-ai-agents-dont-log,The first rule of audit club: don’t trust the thing you’re auditing to write its own audit trail,"The first rule of audit club: don’t trust the thing you’re auditing to write its own audit trail. Abide by this rule and your board and legal team will thank you.
+
+It’s a lesson we’ve learned from admins, root, and attackers. They all clear logs on the way out because they know how to cover their tracks. Then, AI agents showed up. Agents read files, run commands, install packages, and call APIs. When they’re finished, they summarize what they did. And as we learned in school, summaries favor brevity over detail. That’s the opposite of what comprehensive security and governance require.
+
+However, that summary is the record most teams are currently relying on. Our report, A First Look: Under the Hood of AI Agents, explored why that summary is weaker than you’d expect. The closer you look, the worse it gets.
+
+Over the course of one month, for one software development organization, a kernel sensor and agent-side hooks recorded what agents did when employees used them. Nothing was blocked. The sensor was collecting, not enforcing, so we got an unfiltered comparison of what the agent said it did versus what actually ran.
+
+Part one: The unwritten credential reads
+
+Credential files are often an attacker’s priority target because they hold API keys, authorization tokens, session cookies, and cloud access keys. Obtain one, and you can become that user.
+
+Agents read credential files as a normal part of their operations in tool calls. It’s expected, and often necessary to complete tasks. What wasn’t expected was how rarely the agent actually mentioned those actions.
+
+Eighty-two percent of the time, the agent's own log had no entry when it read a credential file. The kernel logged it every time. A consistent and trustworthy manifest of credential reads is key (no pun intended) for AI governance.
+
+Part two: Binary reads
+
+An agent is supposed to log the tool calls it makes, but it’s missing the vast majority of credential reads. Now, narrow the view to reads performed by the agent binary itself, not by a shell command the agent ran.
+
+Ninety-five percent of those reads had no agent record.
+
+This isn't a flaw, per se. But it is a limitation. A read by the binary isn't a tool call, so it’s rarely recorded. The log wasn’t built to capture it, which is exactly why you can’t rely on it for audits. At the kernel level, however, the agent binary credential reads were still logged in real time as they happened.
+
+Part three: Zoom out for the greater gap
+
+Credentials are a strong example, but the same pattern holds across everything an agent does.
+
+Across the organization studied, the kernel recorded 2.6 million processes against 374,000 tool calls in the agent logs over the course of that month. That's roughly seven processes for every tool call the agent reported. And per logged shell call, the range was six to nine processes.
+
+A tool call is the agent's summary of an action. The process tree is what ran, including the child processes, the shell wrappers, and the helpers spawned along the way. The log shows you the headline or title. The kernel shows you the story underneath, at the system level, with much more granular detail.
+
+It’s the same gap and the same cause. The agent writes a summary of what it decided to do, while the kernel keeps a detailed record of what executed.
+
+It’s not as simple as just listening to the kernel
+
+At this point, many defenders may be quick to assume kernel-level runtime visibility is the sole source of truth for agent activity, but the kernel has shortcomings too:
+
+20% of sessions the kernel captured had no tool call in the agent's log.
+
+12% of sessions the agent logged had no kernel record. These were MCP, read, and edit sessions, which spawn no process by design.
+
+So where the agent's log lacks detail and completeness, the kernel falls short on coverage anywhere the sensor isn't deployed or where the activity doesn't spawn a process. Therefore, a comprehensive audit needs both layers. You also need to know which to listen to in which context: the agent log for intent and the kernel for what ran and what gets enforced.
+
+What it takes to govern AI agents
+
+There are four records necessary to validate every agent action:
+
+What the agent intended. This should be what the operator originally asked for.
+
+What the agent logged. The agent’s summary of what it did.
+
+What actually ran. The kernel's view at runtime of the processes run.
+
+What the agent could reach when it ran. The blast radius.
+
+The first two come directly from the agent, and the last two come from outside it, at runtime. Intent, actions, and logs can each drift and contradict one another. Only a control outside the agent holds true when that happens.
+
+That last record, what an agent could reach, matters more than you may think. Consider an agent reading ~/.aws/credentials. If the file holds a single short-lived, narrowly scoped token, an attacker's reach is limited if still damning. Compare this to a credential file that holds long-lived keys and more permissions: Anyone who gets ahold of that file has far greater reach across your cloud account. In both cases, the agent’s action is the same. What changes is what’s exposed after the action takes place, which is why you need to know what the agent could reach, not just what it did.
+
+There's also the rerouting problem. When a tool call gets blocked at the agent level, the agent tends to try another route to finish the job, like calling an API directly instead of using the blocked tool. A control inside the agent is a suggestion. A policy enforced in the kernel doesn't care which route the agent takes; if the answer is no, neither the original action nor the workaround runs.
+
+What this means for your organization
+
+Agent logs are still valuable. They're good for debugging, resuming a session, and understanding tool semantics. They're just not reliable audit evidence.
+
+Log at the agent and the kernel. The agent writes the record the auditor wants, but it's also the thing being audited.
+
+Correlate both layers. Use the agent log for intent and the kernel for what ran.
+
+Enforce at the kernel. Move security and policy controls out of the thing that can route around them.
+
+Reduce the blast radius. Give agents scoped, short-lived credentials instead of long-lived files on laptops. The same credential read is a lot less scary when there's nothing durable to steal.
+
+Agents borrow a trusted identity, work at machine speed, and have no second factor. Least privilege and separation of duties aren't new ideas. Runtime is how you verify both.
+
+Your call to action
+
+If an agent did something unexpected on your network today, what would you see and what could you prove? If the answer is ""whatever the agent showed us and told us,"" that's only testimony.
+
+To find out how many agents are unknown and how many calls are running without human approval in your organization, see a demo or get a trial of Sysdig AI Defense.
+
+The full findings, including shadow AI, YOLO mode, MCP supply chain risk, and a risk-based policy framework, are in the full report.
+
+A First Look: Under the Hood of AI Agents"
 f609591d137c,f609591d137c,2026-12-07 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,AI Security; Compliance Management,Article,Who owns the AI already running in your organization?,https://webflow.sysdig.com/blog/who-owns-the-ai-already-running-in-your-organization,"None of those groups could be brought along by IT alone, and that's the lesson I keep coming back to: AI only lands safely when people across the business feel they own it","This post is written by guest author Will Lovell, former Head of Future Technology at the Bank of England, who will be participating with us in the Ground Truth London event on AI workload security.
 
 When we rolled out AI at the Bank of England, I realised that the organization split into three groups. Roughly 80% of people wanted the tools, but they also wanted to know what they could and couldn't do. About 10% wanted to keep moving fast outside the guardrails. The other 10% were worried for all sorts of reasons. While these numbers are a rough approximation, most anyone who has run an AI program will recognize the shape.

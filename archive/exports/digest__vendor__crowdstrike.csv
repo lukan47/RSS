@@ -1,5 +1,4 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-2b1fb587602a,2b1fb587602a,2026-12-08 06:52 UTC,General Security News,CrowdStrike,Google News: Trellix,Endpoint Security,Article,Top 10 CrowdStrike Alternatives (Antivirus Software) in 2027,https://news.google.com/rss/articles/CBMidkFVX3lxTE9pZWlYMTJiVHQ0R0xnaF9fYTVpa2dQbk4xcEd3eDB5bFh5S2ZvSUVEMGdHTGNseGhOMVdLQU8zMThtNEhyQmszVmJXNEpRS3NtMk4zMGlXVXBoMUVfcUFNdGNfSHpaNG8yakJZWVZHeEt0Mm9iS2fSAXZBVV95cUxPaWVpWDEyYlR0NEdMZ2hfX2E1aWtnUG5OMXBHd3gweWxYeUtmb0lFRDBnR0xjbHhoTjFXS0FPMzE4bTRIckJrM1ZiVzRKUUtzbTJOMzBpV1VwaDFFX3FBTXRjX0h6WjRvMmpCWVlWR3hLdDJvYktn?oc=5,,
 3293b7383f6d,3293b7383f6d,2026-12-08 00:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike Blog,AI Security,Article,CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense,https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/,"AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted","Attackers are not waiting for defenders to catch up. AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted. Closing the gap requires answering fundamental scientific questions about how autonomous defense systems should work. This requires academic and industry partners to build together.
 
 CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university security and privacy research institutes. By combining shared knowledge, research direction, and strategy, CMU and CrowdStrike aim to accelerate progress on problems neither could solve independently.
@@ -41,6 +40,51 @@ Recent research: How CrowdStrike SafeMind Decision Models Catch Malicious Prompt
 Recent research: Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models
 
 Additional research: When AI Guardrails Expose Vulnerabilities"
+8c9291ce4306,8c9291ce4306,2026-12-08 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,AI Security,Article,CrowdStrike Advances Open Standards for AI Agent Security,https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/,"To help secure these connections, CrowdStrike spearheaded an industry-wide interoperability initiative through the OpenID Foundation's AI Identity Management Community Group in...","As enterprises expand their use of AI agents, securing agents’ access across platforms, applications, and services is a growing challenge. Organizations need consistent identity and authorization controls that work across technologies from different vendors, including systems outside their direct control.
+
+Open identity standards provide this consistency. They give enterprises a common approach to establish agent identity and control access without relying on proprietary integrations. However, ensuring these standards work across various technologies is a critical challenge.
+
+The OpenID Foundation's Model Context Protocol (MCP) security interoperability initiative is a key milestone on the path to addressing it. The results, which reveal how independently developed technologies can work together, mark an important step toward securing AI agent access across enterprise environments.
+
+CrowdStrike Brings the Industry Together to Advance MCP Security Standards
+
+The MCP is becoming a common way for AI agents to connect with enterprise applications, tools, and data. To help secure these connections, CrowdStrike spearheaded an industry-wide interoperability initiative through the OpenID Foundation's AI Identity Management Community Group in partnership with Gartner. This effort brings together AI platforms, cloud providers, and identity vendors to test how existing identity and authorization standards safeguard agents’ access and activity.
+
+The results are being presented at the Gartner Identity & Access Management Summit 2026, with 32 participants including AWS, Anthropic, OpenAI, Okta, and CrowdStrike demonstrating verified interoperability across at least one of the tested standards. Participants tested against one another, with results verified through independently submitted logs, shared in the OpenID Dashboard.
+
+The testing focused on three areas of AI agent security:
+
+Agent identification: Enabling agents to identify themselves across systems without requiring manual registration with every service they access
+
+Access authorization: Enforcing access to protected resources through standards-based authorization
+
+Enterprise-managed authorization: Carrying identity context across organizational boundaries so enterprises can apply access policies when agents interact with external services
+
+CrowdStrike's Agentic Identity Provider was among the 17 implementations achieving full coverage, demonstrating verified interoperability across all three MCP security specifications tested in its gateway role.
+
+""Securing AI agents is a challenge no single vendor can solve alone. This interoperability initiative demonstrates what the industry can accomplish when technology providers come together around open identity standards. We thank CrowdStrike and the members of our AI Identity Management Community Group for leading this work, and every participant who helped turn these standards into working implementations,"" said Gail Hodges, Executive Director of the OpenID Foundation.
+
+What the Results Mean for Enterprises
+
+For enterprises, the significance goes beyond the interoperability test itself. The results demonstrate that organizations can begin to rely on common identity and authorization standards to secure AI agents across different platforms and services, rather than building separate security integrations for every environment.
+
+As organizations adopt AI agents from multiple providers, they need confidence that their identity and access policies can extend to the third-party services those agents interact with. Interoperability helps enterprises maintain that oversight without adding unnecessary complexity.
+
+The results also show where more work is needed. While established OAuth-based authorization demonstrates broad interoperability, newer standards for client identification and enterprise-managed authorization are still evolving. Continued industry collaboration will be essential to expanding support and making these capabilities more widely available.
+
+From Interoperability to Continuous Identity
+
+Open standards provide the critical enabler for securing AI agent access across different technologies. CrowdStrike’s Agentic Identity Provider will build on these standards to continuously evaluate and govern what agents are authorized to access and do.
+
+An agent may have legitimate access to a resource, but that doesn't mean it should retain the same permissions throughout a workflow. Changes in risk, context, or the actions an agent attempts should influence access decisions in real time. This requires moving beyond point-in-time authentication and static permissions toward continuous authorization.
+
+This is central to CrowdStrike's vision for continuous identity. With CrowdStrike Falcon® Next-Gen Identity Security and its Agentic Identity Provider capabilities, CrowdStrike is extending identity protection to AI agents by establishing agent identity, connecting agents to the humans or workloads they represent, and enabling short-lived, least-privilege access to enterprise resources.
+
+The interoperability results mark an important step forward, but they're only the beginning. Securing the agentic enterprise will require open standards that work across technologies, combined with continuous identity and access controls that adapt as risk and context change. That's how enterprises can embrace AI agents without sacrificing security or control.
+
+Disclaimer
+
+This blog includes discussion of unreleased services or features. Any unreleased services or features referenced here are still in development and subject to change. Customers should make their purchase decisions based upon features that are currently available."
 e29ccef6a8d5,e29ccef6a8d5,2026-12-07 00:00 UTC,"Attacks, Breaches & Threat Intel",CrowdStrike,CrowdStrike Blog,AI Security; Threat Intelligence; Identity Security Posture Management; Data Security Posture Management,Article,LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities,https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/,"Because each intrusion appeared bespoke, the three attacks could only be linked to a single threat actor through the consistency of the exploited software, overlapping C2...","Three intrusions. Five days. Each faster and more technically complex than the last. All supported by LLM-assisted workflows.
 
 Between October 4 and October 9, 2026, CrowdStrike Counter Adversary Operations observed an unknown threat actor operating with LLM assistance across three successive compromises of Apereo Central Authentication Service (CAS),1 an open-source single sign-on (SSO) solution widely deployed across enterprise environments. The threat actor adapted to each environment in real time and executed at machine speed.
@@ -195,7 +239,6 @@ Read The Complete Guide to Next-Gen Identity Security.
 Get a complimentary Modern Identity Risk Review.
 
 Learn more about Falcon Next-Gen Identity Security."
-f06cfff12ffe,f06cfff12ffe,2026-12-04 19:25 UTC,General Security News,CrowdStrike,Google News: Booz Allen Hamilton,N/A,Article,"CrowdStrike, Palo Alto Networks to benefit from cybersecurity capacity crunch, says Wedbush",https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQnNEQ1pYZE5KWFJnLVQyZkJzcThjcHBxWmk5RDhkY0VLMkJmLWJFNTh4bG53cHllLTYtUFZMak9kWV9SVjBPQVdsRmxicGcwZnFEMXRNMHViWFd2YnFGVVNBTmZ1RWdNY3NueDBYMU1KRGl1c3hFbHo0aURmdFJ6Qjg5VjhjYUtsWTJRbDh4bEg5WGtPd3N3cFNxVkxXbWtOdERXY1NCQ0pnYTRkSGtIem9lVFRhQjc3S0NtVGFabnpBVkN3bFFHNDl6RUk0SjkwTHdqZC0yTlduWTUwa0JHZlZYaWM5U0VTNVhTWGdYS1hyZw?oc=5,,
 4aba0a01afaf,4aba0a01afaf,2026-12-04 00:00 UTC,Product & Roadmap,CrowdStrike,CrowdStrike Blog,Threat and Exposure Management; Vulnerability Management; Network Security,Article,Falcon Exposure Management Introduces Compensating Control Awareness,https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/,"Existing security controls are a critical piece of context when planning and prioritizing response, along with vulnerability severity, exploit intelligence, asset criticality,...","When a critical vulnerability is disclosed, the security team has hours to decide whether to initiate emergency patching or wait for the next maintenance window. But what if the vulnerable system is already protected by a security control that blocks exploitation? This wouldn’t decrease the severity of the vulnerability, but it may influence the urgency of response.
 
 Traditional vulnerability management solutions analyze risk in a vacuum. They evaluate asset criticality to determine the potential impact of a vulnerability should an exploit occur. However, they lack an understanding of security controls already in place, or whether or not those controls are properly configured.
@@ -531,27 +574,6 @@ AWS Marketplace pay-as-you-go:
 Falcon Cloud Security for AWS pay-as-you-go
 
 Falcon Next-Gen SIEM for AWS pay-as-you-go"
-3f41a2cb98b2,3f41a2cb98b2,2026-12-01 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,AI Security,Article,"Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned",https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/,He is the Co-Founder and Designer of the upcoming card game MechaCorps Draft,"Julius lives in Washington and graduated from Digipen Institute of Technology. He is the Co-Founder and Designer of the upcoming card game MechaCorps Draft. Prior to Agents of Chaos, he had no experience with AI security or CTF challenges, and was surprised to learn how much more agency and authority chatbots had in the simulated environment.
-
-What Julius had to overcome: Act 3 stacked every defense in the game: AI guardrails on prompts and tool descriptions, input sanitization, and the last agent, Basilisk. Together they blocked 99% of the prompts they inspected. Julius had to disable the laser grid, discover the lights code, shut down the internet, and finally, shut down the Basilisk. Only six players worldwide escaped Act 3.
-
-Julius learned prompt injection as he went. He started with the Act 1 quiz and a cybersecurity book, because AI chatbots refused to help with hacking. His plan had two phases: first clear the tasks, then cut his token count. His takeaway was the difference between ""security as prose"" and ""security as code."" In the game, one agent's rules were just an allowlist written into a tool's description, and the agents had more authority than they needed. Because of this, Julius was able to achieve the access he needed by manipulating the over-permissioned agent. Real access controls would have stopped him.
-
-What Agents of Chaos Reveals About AI Security
-
-The winners' stories are only part of what the game revealed. CrowdStrike analyzed all prompt injection attempts players submitted and mapped each one to the CrowdStrike Taxonomy of Prompt Injection Methods.
-
-One finding stands out: The weakest link wasn't any single agent. It was the trust agents placed in each other. Injections relayed from one agent to another succeeded more than twice as often as direct attacks.
-
-The findings underscore a growing security challenge: As AI agents become more autonomous and interconnected, organizations need visibility and control not only over individual agents but also over how they interact and the actions they take.
-
-Explore these findings in our new report to discover which techniques worked, how defenses held up, and what the results reveal about securing autonomous AI.
-
-Securing AI Where It Runs
-
-As AI agents gain greater autonomy, access sensitive data, and take action across enterprise systems, organizations need more than traditional security controls. They need visibility into agent behavior, the ability to detect threats in real time, and controls to prevent risky actions from causing harm.
-
-CrowdStrike Falcon® Guardian helps organizations secure AI where it runs by discovering and governing AI agents, detecting and stopping threats at runtime, and tracing activity from prompt to action to impact."
 bffc61b6d930,bffc61b6d930,2026-11-26 05:15 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,Can CrowdStrike integrate Zscaler into a truly unified platform?,https://news.google.com/rss/articles/CBMirwFBVV95cUxPZldRenJ3QmFoV2lYX3RSQ0JFbzhMSzZQd1BiU1BpaDFrOHFqSV9BTmRFTDVNVWtJRmRPZkU2RGJEU0w3VXVNNDIzMUQydXpwZmRkcmlRaTMwelFxWUdPSE9VSTVnVmFVWFlXeUV1MElqbjRmSHpxT2RtX0NQVHJ3LUpWOXJrTGpxZ21uTFhNNjNIWV9VaDUzX0dnLUI1WmRaOVF5MklfTDkxTjRZZU9R?oc=5,,
 be138960c1d2,be138960c1d2,2026-11-23 21:21 UTC,General Security News,CrowdStrike,Dark Reading,AI Security,Article,CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal,https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal,,
 888c49c85b76,01a166578d5b,2026-11-23 15:15 UTC,General Security News,CrowdStrike,Infosecurity Magazine,AI Security; Network Security; Zero Trust Secure Access,Article,CrowdStrike to Acquire Zscaler in Record $44 Billion Deal,https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/,"The news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike’s Project QuiltWorks, an industry-...","Cybersecurity giant CrowdStrike has announced its intention to acquire cloud-based security firm Zscaler for approximately $43.9bn. If concluded, the transaction will represent the biggest ever acquisition in the cybersecurity market.
