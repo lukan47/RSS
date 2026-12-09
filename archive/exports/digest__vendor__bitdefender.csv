@@ -1,4 +1,31 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+86704e366f16,86704e366f16,2026-12-09 05:30 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Help Net Security,Email and Collaboration Security,Article,Cargo thieves are bringing highway hijackings to the inbox,https://www.helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains/,"” Hijackings and thefts at motorway rest areas still happen, but “criminals now routinely exploit online platforms in order to fraudulently obtain cargo consignments","Criminal networks are making off with truckloads of steel, coffee and cheese in Europe by emailing cargo owners from addresses that copy those of established hauliers, with a small tweak to the domain, Europol warned.
+
+The lookalike emails are one part of a wider change. In a Spotlight report on cargo fraud, the EU’s law enforcement agency describes cargo crime as moving “from the asphalt to cyberspace.” Hijackings and thefts at motorway rest areas still happen, but “criminals now routinely exploit online platforms in order to fraudulently obtain cargo consignments.”
+
+Cargo fraud cases reported to Europol and to the Transported Asset Protection Association (TAPA), an industry body for supply chain security, have climbed steadily over the past few years. In the first half of 2026 alone, TAPA logged over 9,000 cargo crime incidents in EU member states, and fraud cases reported to Europol caused losses in the tens of millions of euro. The agency believes the true extent is likely greater, since “many incidents go unreported.”
+
+Stolen logins and lookalike domains
+
+Fraudsters pick their targets on freight exchange platforms, the online marketplaces where companies post loads that need moving and trucking firms bid for the work. Larger platforms run identity checks on new members, so getting in takes some effort. Europol says its information on that part “remains fragmented.”
+
+In some cases, criminals appear to break into the IT systems of legitimate companies and phish their platform logins. Others go through associates who work for legitimate carriers or register with forged documents.
+
+The agency doesn’t know whether the phishing is done by the gangs themselves or bought from cybercrime-as-a-service providers. Pseudonyms and spoofed email addresses also make the people behind these schemes hard to identify.
+
+With a suitable order in sight, the fraudsters contact the cargo owner posing as an established haulier, usually with a quote below the market average. The fake addresses, which Europol describes as “almost identical to those of legitimate companies,” are typically created through domain registrar services.
+
+From pickup to vanishing act
+
+Some gangs collect the goods with their own rented or stolen trucks, often fitted with forged or fake number plates. Others hire a legitimate carrier to move the load. Once it is in transit, “fraudsters normally call the drivers en route to change the unloading location at the last minute.” Europol says some drivers are recruited “under false pretences” and may not know they’re part of a scam.
+
+Other networks set up their own companies, sometimes registered to front persons who hide the people in charge. Some of these firms do legitimate work to build credibility, “with some even maintaining good ratings on freight exchange platforms or their own websites.” After a load is diverted, company representatives “often become unreachable and some companies are also sold.”
+
+AI could help fraudsters beat platform checks
+
+Europol expects cargo crime to keep moving toward online, deception-driven schemes that rely less on physical theft. The agency believes generative AI could help criminals get past platform verification checks and forge company registration papers, consignment notes and ID documents.
+
+“To expand the reach and scale of their operations, criminal networks may also leverage AI to rapidly craft personalised and convincing phishing scams, automate their deployment to target transport companies, and harvest login details for freight exchange platforms,” Europol cautioned."
 6e2083bed778,928c66a1f8c7,2026-12-08 16:33 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Vulnerability Management,Article,Technical Advisory: Critical Remote Code Execution Chain in TeamViewer Clients (CVE-2026-125690),https://businessinsights.bitdefender.com/technical-advisory-critical-rce-chain-in-teamviewer-clients-cve-2026-125690,"GravityZone customers should watch for Advanced Threat Control alerts that involve a TeamViewer executable, in particular a process that TeamViewer launched, because that is...","[CRITICAL] | CVSS 10.0 | No exploitation reported | Patch immediately
 
 TL;DR
@@ -1523,84 +1550,3 @@ Summary
 GravityZone Exposure Management moves risk reduction from periodic reporting to continuous prevention. Risk Management and EASM give you unified inside-out and outside-in visibility across CVEs, misconfigurations, identity risks, and internet-facing assets. Attack Path Analysis correlates those findings into routes that end at critical assets and identifies the choke points where one fix closes several routes. PHASR constrains what cannot be patched, removing unnecessary access to risky tools and actions at the level of individual behaviors, including AI agents.
 
 Bitdefender Exposure Management works with the GravityZone platform alongside third-party EPP and EDR, allowing you to adopt a prevention-first strategy without rebuilding your stack. Learn More About GravityZone Exposure Management"
-270218546a01,270218546a01,2026-11-09 05:15 UTC,General Security News,Bitdefender,Bitdefender Business Insights,AI Security; Data Security Posture Management; Attack Surface Discovery,Article,Your Employees Are Using AI. Do You Know How Much?,https://businessinsights.bitdefender.com/how-to-see-and-control-ai-tools,” They ranked the second highest priority as “AI attack surface management for shadow AI” and the third highest priority as “Continuous monitoring of LLMs to prevent data leaks,"How many AI tools are running across your environment right now? If you are guessing at this number, and that worries you, you are in good company.
-
-Figuring out how to gain AI visibility, and then control related risk, is arguably the number one priority in security right now. In fact, it’s the number one, two, and three priorities for organizations according to data from our 2026 Cybersecurity Assessment. Have a look for yourself:
-
-The 1,200 IT and cybersecurity professionals interviewed identified their top priority over the next twelve months as “Implementing comprehensive internal AI governance.” They ranked the second highest priority as “AI attack surface management for shadow AI” and the third highest priority as “Continuous monitoring of LLMs to prevent data leaks.”
-
-Unfortunately, achieving these priorities is becoming a bigger task by the day, because your employees are adopting AI faster than you can see it. Regardless of that fact, these are critical objectives of the AI era, for every organization, even those with lean IT and security teams.
-
-How Much AI Is Already Operating Inside Your Business?
-
-Think about how you currently track applications in your environment.
-
-You probably have endpoint inventories, approved software lists, and tools that help you identify unauthorized applications. You've invested time and resources in understanding what's running across your organization.
-
-But AI is changing the equation.
-
-A developer might install an AI coding assistant. Someone in marketing could connect an AI tool to a productivity application. Another employee might start experimenting with an autonomous agent. Individually, these decisions may seem harmless. Collectively, they create an expanding attack surface that's difficult to understand using conventional discovery methods.
-
-According to the 2026 Bitdefender Cybersecurity Assessment, 45% of respondents report having only partial visibility into the AI tools their workforce uses.
-
-Now consider what that means for your own environment. If you can't see all the AI technologies being used, how can you evaluate their exposures, determine which ones need attention or establish appropriate controls?
-
-You can't secure what you don't know exists.
-
-Why Is Shadow AI Becoming Another Problem on Your Already Full Plate?
-
-Every new AI assistant, coding extension, or agent potentially creates another exposure to investigate, another configuration to evaluate, and another decision about acceptable use. And too many of them operate in the shadows of your environment.
-
-You're already managing endpoint security, vulnerabilities, identity, compliance, incidents and whatever unexpected problem lands on your desk before lunch. Now you're expected to manage AI governance, too?
-
-You don't have the budget or personnel to create an AI security team, but you do need to know what's happening, what matters, and what you can do about it.
-
-What Should You Actually Know About AI in Your Environment?
-
-There are five questions you should be able to answer about AI operating across your organization:
-
-Which AI tools, applications, and agents are being used?
-
-Where are they running, and who's using them?
-
-Which technologies and exposures represent meaningful risks?
-
-What can you do to reduce those exposures?
-
-How do you maintain visibility as new AI technologies appear?
-
-These are reasonable expectations and the same fundamental questions you've always needed to answer about your security environment. But discovering AI isn't the same as securing it. A long list of applications might tell you what exists, but it doesn't necessarily tell you what deserves your attention or what to do next.
-
-You need visibility that leads to action.
-
-How Can You Gain AI Visibility Without Adding More Complexity?
-
-I recently spoke with a customer of ours who discovered more than 100 unauthorized AI tools operating in their environment in about ten minutes. They had just deployed Bitdefender GravityZone AI Visibility and Control.
-
-Here’s the one-minute version of that story:
-
-We specifically designed AI Visibility and Control to help you discover AI technologies operating in your environment, understand relevant exposures, and take practical steps to reduce risk, without adding more complexity.
-
-You’ll gain visibility into supported AI technologies that conventional software inventories may miss, such as browser-based assistants, developer extensions, local AI runtimes, and agent-related frameworks.
-
-More importantly, you can use that visibility alongside existing GravityZone security capabilities to prioritize findings and apply appropriate controls. This will help you move from guessing and worried about AI running in your environment, to knowing what needs your attention.
-
-Because effective cybersecurity should be measured by how effectively you're reducing risk.
-
-What Would Better AI Visibility Mean for Your Workday?
-
-Think about how much of your day is spent investigating unknowns.
-
-An unfamiliar application appears. Someone asks whether a new AI tool is safe. Leadership wants to know how the organization is managing AI risk.
-
-Without meaningful visibility, every question can become another research project. With better visibility, you can spend less time guessing and more time making informed decisions.
-
-That won't eliminate every security challenge. But it can help you prioritize your workload, reduce unnecessary investigation, and feel more confident about the technologies operating across your environment.
-
-Your employees will continue adopting AI. And now you can help them innovate without exposing the business to unnecessary risk.
-
-See AI. Understand Risk. Take Control.
-
-AI is everywhere but now you can see it, understand the related risk, and take control, even if you are part of a lean or overstretched security team.
-
-Discover how easily and quickly Bitdefender GravityZone AI Visibility and Control can help."

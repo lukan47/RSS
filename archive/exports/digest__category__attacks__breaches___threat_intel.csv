@@ -1,4 +1,115 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+86704e366f16,86704e366f16,2026-12-09 05:30 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Help Net Security,Email and Collaboration Security,Article,Cargo thieves are bringing highway hijackings to the inbox,https://www.helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains/,"” Hijackings and thefts at motorway rest areas still happen, but “criminals now routinely exploit online platforms in order to fraudulently obtain cargo consignments","Criminal networks are making off with truckloads of steel, coffee and cheese in Europe by emailing cargo owners from addresses that copy those of established hauliers, with a small tweak to the domain, Europol warned.
+
+The lookalike emails are one part of a wider change. In a Spotlight report on cargo fraud, the EU’s law enforcement agency describes cargo crime as moving “from the asphalt to cyberspace.” Hijackings and thefts at motorway rest areas still happen, but “criminals now routinely exploit online platforms in order to fraudulently obtain cargo consignments.”
+
+Cargo fraud cases reported to Europol and to the Transported Asset Protection Association (TAPA), an industry body for supply chain security, have climbed steadily over the past few years. In the first half of 2026 alone, TAPA logged over 9,000 cargo crime incidents in EU member states, and fraud cases reported to Europol caused losses in the tens of millions of euro. The agency believes the true extent is likely greater, since “many incidents go unreported.”
+
+Stolen logins and lookalike domains
+
+Fraudsters pick their targets on freight exchange platforms, the online marketplaces where companies post loads that need moving and trucking firms bid for the work. Larger platforms run identity checks on new members, so getting in takes some effort. Europol says its information on that part “remains fragmented.”
+
+In some cases, criminals appear to break into the IT systems of legitimate companies and phish their platform logins. Others go through associates who work for legitimate carriers or register with forged documents.
+
+The agency doesn’t know whether the phishing is done by the gangs themselves or bought from cybercrime-as-a-service providers. Pseudonyms and spoofed email addresses also make the people behind these schemes hard to identify.
+
+With a suitable order in sight, the fraudsters contact the cargo owner posing as an established haulier, usually with a quote below the market average. The fake addresses, which Europol describes as “almost identical to those of legitimate companies,” are typically created through domain registrar services.
+
+From pickup to vanishing act
+
+Some gangs collect the goods with their own rented or stolen trucks, often fitted with forged or fake number plates. Others hire a legitimate carrier to move the load. Once it is in transit, “fraudsters normally call the drivers en route to change the unloading location at the last minute.” Europol says some drivers are recruited “under false pretences” and may not know they’re part of a scam.
+
+Other networks set up their own companies, sometimes registered to front persons who hide the people in charge. Some of these firms do legitimate work to build credibility, “with some even maintaining good ratings on freight exchange platforms or their own websites.” After a load is diverted, company representatives “often become unreachable and some companies are also sold.”
+
+AI could help fraudsters beat platform checks
+
+Europol expects cargo crime to keep moving toward online, deception-driven schemes that rely less on physical theft. The agency believes generative AI could help criminals get past platform verification checks and forge company registration papers, consignment notes and ID documents.
+
+“To expand the reach and scale of their operations, criminal networks may also leverage AI to rapidly craft personalised and convincing phishing scams, automate their deployment to target transport companies, and harvest login details for freight exchange platforms,” Europol cautioned."
+74b3ddc260f1,74b3ddc260f1,2026-12-09 10:22 UTC,"Attacks, Breaches & Threat Intel",Anthropic,The Hacker News,AI Security,Article,Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography,https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html,"The weakness was first discovered by Anthropic in October 2026, and replicated by OpenAI sometime last month","Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.
+
+""Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on,"" the AI upstart said.
+
+""These new safeguards cover research aimed at finding new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols.""
+
+Anthropic has emphasized that these protections are not intended to restrict adding encryption to an application, developing non-cryptographic quantum algorithms, finding flaws in cryptographic implementations, or fixing issues in outdated cipher suites.
+
+That said, there is a chance that Claude may block some requests related to the design of new cryptography and mathematical research that overlaps with it, or flag permitted work by mistake. The company intends to refine its safeguards to reduce such false positives.
+
+The new safeguards are now live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2. Anthropic said the changes are expected to affect less than 0.006% of sessions on Opus.
+
+The updates come in response to recent advancements that led frontier AI models from Anthropic and OpenAI to independently discover ""weaknesses in some of the cryptography that protects the internet.""
+
+Although they do not affect the U.S. National Institute of Standards and Technology's (NIST) post-quantum cryptography (PQC) standards and are not deemed an ""immediate threat,"" the AI-assisted discoveries have prompted calls for organizations to immediately accelerate their transition to the advanced encryption algorithms.
+
+""This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information,"" the U.S. National Security Agency (NSA) said. ""Adversaries are already collecting encrypted information to decrypt once the capabilities become available.""
+
+Earlier this week, Reuters reported that the U.S. government was considering sweeping restrictions on AI-powered cryptography research by AI companies due to mounting concerns over the ability of AI to find weaknesses in the encryption algorithms.
+
+Axios also reported that ""Anthropic, OpenAI, and to a lesser extent Google [...] told the NSA and Center for AI Standards and Innovation they're making way faster-than-expected progress on the complex math that could help unlock encryption,"" noting they ""now plausibly COULD if they threw enough compute at it.""
+
+While neither Anthropic nor OpenAI have disclosed the affected algorithms, The New York Times revealed that the discoveries involve a mathematical attack against a weaker variant of elliptic curve cryptography (ECC), citing people familiar with the matter. The weakness was first discovered by Anthropic in October 2026, and replicated by OpenAI sometime last month.
+
+The discovery may likely explain Google's decision to stop trusting certificate authorities using ECDSA P-256 keys in its Chrome browser starting March 15, 2027. Microsoft said the Edge browser would follow Chrome's March 15 cut-off, including apps built using WebView2.
+
+""By March 15, 2027, Edge will stop trusting any site certificate that chains to a CA with an ECDSA P-256 key,"" Microsoft said. ""Visitors to the site will see a full-page warning. To remain trusted, the site needs a replacement certificate whose chain has no ECDSA P-256 CA keys. We recommend sites choose a CA that complies with CNSA 1.0.""
+
+In addition, the Windows maker plans to remove trust in ECDSA P-256 root certificates covered by its Trusted Root Program for Windows on February 23, 2027.
+
+According to a Bitsight analysis of 100 million certificates issued between April and May 2026, P-256 is the most issued certificate key type, accounting for 43.05%. Data from Censys shows that the highest percentages of PQC support are found in Poland (52.6%), followed by Israel (42.7%) and Finland (38.2%).
+
+The developments come as Chinese AI company MiniMax said it's limiting access to some capabilities of M4, its latest AI model, and delaying its weights release amid concerns about advances in AI-assisted cryptanalysis. The South China Morning Post said the company is restricting access to its advanced cryptanalysis capabilities to qualified researchers and institutions.
+
+Microsoft, for its part, said AI is ""slipping beyond our control"" and has called for placing ""legal limits on the development and use of the most dangerous AI capabilities,"" as well as adopting safety regulation, preventing misuse, and strengthening international collaboration.
+
+""This dramatic change in the threat landscape has created a need for institutions across the economy and around the world to update and strengthen their IT protection and infrastructure,"" Microsoft President Brad Smith said. ""But they can't keep up. The pace of patching required to harden systems has cut software testing time, leading to IT outages. A shortage of cybersecurity professionals and steep investment costs now leave many organizations exposed."""
+de666ebc0097,de666ebc0097,2026-12-09 14:58 UTC,"Attacks, Breaches & Threat Intel",,Risky Business News,Other/General,Podcast,Risky Bulletin: Cobalt Strike revokes all licenses after hack,https://risky.biz/RBNEWS644/,"Risky Bulletin Podcast December 09, 2026 Risky Bulletin: Cobalt Strike revokes all licenses after hack Presented by Catalin Cimpanu News Editor Claire Aird Newsreader Cobalt...","Risky Bulletin Podcast
+
+December 09, 2026
+
+Risky Bulletin: Cobalt Strike revokes all licenses after hack
+
+Presented by
+
+Catalin Cimpanu
+
+News Editor
+
+Claire Aird
+
+Newsreader
+
+Cobalt Strike revokes all licenses after hack, hackers breach the US State Department’s payment system, the world’s largest reinsurer got hacked last week, and Anthropic pauses encryption research.
+
+Your browser does not support the audio element.
+
+Risky Bulletin: Cobalt Strike revokes all licenses after hack
+
+0:00 / 11:04
+
+Subscribe
+
+Show notes
+
+Risky Bulletin: Cobalt Strike revokes all licenses after hack"
+9dbb5ae8a1ac,9dbb5ae8a1ac,2026-12-08 19:28 UTC,"Attacks, Breaches & Threat Intel",,Security Now,Other/General,Podcast,SN 1108: P-256: An Obituary - Elliptic Curve Exposed,https://twit.tv/shows/security-now/episodes/1108,"Support what you love and get ad-free audio and video feeds, a members-only Discord, and exclusive content","Category: Help & How To
+
+The world has been rocked by maneuverings, loose lips, egos, U.S. government agencies, and the general mishandling of a secret that was too important to keep and also too important to reveal. The result has been a godawful mess that appears to have finally settled and passed. This week we will fully analyze and immortalize exactly what transpired.
+
+We have a few interesting pieces of listener feedback to share.
+
+We share a brilliantly written obituary to recognize the passing of a beloved workhorse cryptographic algorithm that gave us 29 years of faithful service.
+
+Download or subscribe to Security Now at https://twit.tv/shows/security-now.
+
+You can submit a question to Security Now at the GRC Feedback Page.
+
+For 16kbps versions, transcripts, and notes (including fixes), visit Steve's site: grc.com, also the home of the best disk maintenance and recovery utility ever written Spinrite 6.
+
+Join Club TWiT for Ad-Free Podcasts!Support what you love and get ad-free audio and video feeds, a members-only Discord, and exclusive content. Join today: https://twit.tv/clubtwit
+
+Transcripts: Security Now 1108 transcript"
+6215944fd9ef,6215944fd9ef,2026-12-09 02:00 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,N/A,Article,"South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches,,
 dc010236332a,d3357eb36f4c,2026-12-08 17:26 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,AI Security; Data Security Posture Management; Identity Security Posture Management; Vulnerability Management,Article,AI-assisted hackers stole auth secrets in Apereo CAS attacks,https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/,"According to the researchers, the attacker likely exploited an unauthenticated Spring Expression Language (SpEL) injection vulnerability in CAS that allows remote code execution","A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution.
 
 The campaign occurred between October 4 and 9 and targeted a U.S. logistics company, a multinational insurance company, and a U.S. insurance company.
@@ -2238,29 +2349,6 @@ Aikido warned that the signing credentials alone should no longer be considered 
 The researchers recommended that users pin exact versions of affected Terraform providers, Vault, and Consul, retain their “.terraform.lock.hcl” files, and temporarily suspend automatic upgrades.
 
 “Hold off on new releases and do not copy install commands from a web page without checking them against another source,” the researchers warned, adding “Check published checksums before installing HashiCorp packages and only use packages published prior to 5 December.”"
-9a0932a5ddfc,9a0932a5ddfc,2026-12-08 11:07 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,Other/General,Article,WhatsApp rolls out Scam Alerts to flag scam-like messages from non-contacts,https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/,"How to turn on Scam Alert Once the feature is available to them, users can enable it under Settings → Account → Scam Alert and turn it off at any time","WhatsApp began rolling out Scam Alert, following a limited beta announced in August. The optional feature checks incoming messages from people outside a user’s contacts and warns the recipient when a message resembles a known scam.
-
-A warning pauses the chat and gives the recipient more information about the sender, including where they’re messaging from and whether they share any WhatsApp groups. The warning appears only to the recipient, giving them a chance to review those details before responding to an unexpected request, such as a demand to pay a fee for a package they never ordered.
-
-The recipient can block or report the sender, or mark the chat as trusted and continue the conversation. Marking a chat as trusted removes the warning and prevents Scam Alert from flagging that chat again. After marking it as trusted, the recipient can choose to share the last five messages they received in the chat with WhatsApp to help improve detection.
-
-Scam detection runs on the phone
-
-When a user enables Scam Alert, WhatsApp downloads a machine learning model to the phone. Meta trained the model on patterns it found in scam conversations that users had reported. The model analyzes language and conversational structure to estimate whether incoming messages match those patterns. Legitimate messages can also trigger a warning.
-
-“When turned on, Scam Alert runs entirely on your phone and your personal messages stay private and protected with end-to-end encryption. No one outside the chat, not even WhatsApp, can read it” the company explained.
-
-To measure performance, the phone counts how often warnings appear and which actions users take after seeing them. A confidential computing system combines those counts across devices, suppresses results from groups with too few contributors, and adds statistical noise to protect individual privacy. WhatsApp receives only approximate totals, such as how many warnings appeared, with no message text or details about individual conversations.
-
-WhatsApp verifies each model before it runs
-
-Meta says it records each model version, including experimental versions, in a public log before distributing it. Each version has a manifest that lists the digital fingerprints of its files. Cloudflare signs the manifest’s own fingerprint, and that signed fingerprint is published in the log. Before loading the model, WhatsApp verifies Cloudflare’s signature, checks that the manifest’s fingerprint matches a current entry in the public log, and confirms that each downloaded file matches the fingerprint listed in the manifest. The app refuses to load the model if any check fails.
-
-Security researchers can inspect the public log to see which model versions WhatsApp distributes, obtain the models, and test how they respond to different messages. Users can enable an on-device log under Account → Request Info → Scam Alert Activity to see which model version ran, whether it flagged a message, and whether if showed a warning.
-
-How to turn on Scam Alert
-
-Once the feature is available to them, users can enable it under Settings → Account → Scam Alert and turn it off at any time. WhatsApp is starting in countries where English is widely spoken and plans to add support for more languages in 2027."
 b38842b9fc3e,9eabc60c57b9,2026-12-08 10:50 UTC,"Attacks, Breaches & Threat Intel",,SecurityWeek,Data Security Posture Management,Article,South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack,https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/,South Korean battery maker LG Energy Solution resumed operations at most of its global factories after suspending production worldwide in response to a cyberattack on corporate...,"South Korean battery maker LG Energy Solution resumed operations at most of its global factories after suspending production worldwide in response to a cyberattack on corporate computer systems, the company said Monday.
 
 Ten of the company’s 15 production facilities had completed system inspections and resumed production as of 10 p.m. (1300 GMT), while the remaining plants were expected to restart in phases after safety checks. The company didn’t specify the sites where production remained paused.
@@ -5113,7 +5201,6 @@ Robco SpA is one of the many spyware vendors to originate from Italy. In April 2
 Morpheus, which passes off as Fastweb ISP, has been linked to IPS, an Italian company that provides lawful interception tools and other ""turnkey"" solutions for communication monitoring and analysis. The malware is said to have been installed by deliberately blocking the target's mobile data and then deceiving them into installing the app by sending an SMS.
 
 ""It makes up for the absence of zero‑day exploits with an elaborate social‑engineering narrative and a surprisingly large amount of effort spent supporting multiple ROMs, device models, and languages,"" Osservatorio Nessuno said. ""While IPS Intelligence is a well‑known commercial surveillance provider, this is, to our knowledge, the first report linking them to the distribution and operation of spyware."""
-edaf95889ad0,edaf95889ad0,2026-12-04 23:05 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Endpoint Security,Article,Accenture Investigates Ransomware Claims Amid Client Data Concerns,https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZCUVhVdVQzSS1XWUdjam9JUklNSGI2aF94WGloYWF3YmhDMElqaVZrX0ZiaUFEVDlLZ0g3dDJGTTdSVUxvdWpuRFB5ZXdQRkZDVXRzQWdBZHR0QmRCUzZ1X1hONUljWVhPVVdSYjBGMlVlakNwWFppZHU3Wl9JallPdkx2LXVvSzR2ZXJZTlVOdHpN?oc=5,,
 4127d0093e2c,4127d0093e2c,2026-12-04 21:30 UTC,"Attacks, Breaches & Threat Intel",,CyberWire Daily,Vulnerability Management,Podcast,A chip off the old supply chain.,https://www.thecyberwire.com/podcasts/daily-podcast/2690/notes,Critical Veeam bugs come under active attack,"Nvidia’s CEO testifies on chip leaks and foreign contacts. The UK bans public-sector ransom payouts. Chrome drops P-256 certificates. Phishers sneak rogue devices into Microsoft 365. Chinese-speaking spies target Moscow and Minsk. Police shutter a crypto laundry. Critical Veeam bugs come under active attack. And the EU puts Meta on notice over scam ads. Our guest is Natalie Silvanovich, Security Engineer from Google's Project Zero, discussing how they encourage faster vulnerability remediation. AI makes work faster…and slower.
 
 Remember to leave us a 5-star rating and review in your favorite podcast app.
@@ -10380,313 +10467,6 @@ GreenJuliett is assessed to use AI as an assistant, mainly leaning on the techno
 ""Our network data suggests the group is also working to add internet-of-things (IoT) and CCTV devices to its list,"" Recorded Future said. ""AI shortens the time it takes to identify vulnerable device types and write targeting scripts, and GreenJuliett has moved it from individual accounts into its operating environment."""
 2bac7eb201a6,a1d1525e195c,2026-12-03 05:43 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,N/A,Article,"Foxconn, Accenture Confirm Breaches: $15M Ask, 35 GB Claim",https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmRheVpZazYtSm1KQkpQNm5pXzlxd3RjYk00ZjBxRy1kOTFDUWpvTnRsdFB6bDMtN3NXalVlOFUxN3VmaHd3V2ZVclpvTWZvTmFIeWp2WGt0aTFuTktMMW1OZW9xSUgzVFpYNmxBT1lqUUZfWENQNjhFU1Yxa0lnbXZKZE95cUNQc28wc2lxekdzcEpSQjh3?oc=5,,
 62d540e66781,62d540e66781,2026-12-03 05:33 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Endpoint Security; Threat Intelligence,Article,Accenture and Foxconn hit by INC and WhiteArmor Ransomware Gangs in separate Cyberattacks,https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5,,
-264e4d6bd762,264e4d6bd762,2026-12-03 03:17 UTC,"Attacks, Breaches & Threat Intel",,SANS ISC,Other/General,Article,"[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",https://isc.sans.edu/diary/rss/33546,An ISC diary describes other ways attackers exploit Cowrie's simulation gaps to identify it [2],"[This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor's Degree in Applied Cybersecurity (BACS) program [1].
-
-An SSH visitor tested several shell features on my DShield honeypot, then uploaded a miner-related file named .16. Cowrie returned unusual responses, but the upload continued. Was the client identifying a honeypot or checking which commands would work?
-
-Honeypot fingerprinting means identifying a decoy through differences from a real system. To test that possibility, I replayed only the harmless shell probes in isolated Linux shells and Cowrie. The experiment found a repeatable response pattern that separated the tested Cowrie instance from the real shells. The same pattern appeared in the original recordings. The malicious file was not loaded into the lab or executed.
-
-A short session with a clear sequence
-
-The main example began at 04:12:34 UTC on October 27, 2026, when %%ip:195.178.110.228%% connected. Cowrie accepted root with the password 12345678. Cowrie emulates an SSH service, so this acceptance describes the honeypot interaction, not access to the host's real root account. All events below belong to session 2df91194d868.
-
-Figure 1. Main-session timeline on October 27, 2026. Times are UTC, truncated to seconds; events remain in their recorded order. Full timestamps are retained in the evidence. The upload time records Cowrie's upload event, not the start of the transfer. Source: Cowrie JSON events and terminal recordings.
-
-The visitor sent 4 rounds of shell checks. Each round tested simple output, arithmetic, the shell's process ID, positional arguments, and a function call, then printed a completion marker. The first 2 rounds used sh -c and printf; the next 2 used direct echo commands. Changing the method may have been an attempt to get usable output when the first method did not work.
-
-Listing 1 gives the full third-round commands in their recorded order. The 4 checks in Table 1 appear between the control and completion markers. Comments label the checks; they were added for readability. Each command is unchanged from the terminal input.
-
-# Control marker echo 'check_3d32ba80dfc299672b113f70c3c503e0_small_control|check_3d32ba80dfc299672b113f70c3c503e0' # Arithmetic echo 'check_3d32ba80dfc299672b113f70c3c503e0_small_math|'""$((712*177+50))"" # Process ID echo 'check_3d32ba80dfc299672b113f70c3c503e0_small_pid|'""$$"" # Positional arguments set -- 'check_3d32ba80dfc299672b113f70c3c503e0_arg1' 'check_3d32ba80dfc299672b113f70c3c503e0_arg2'; echo 'check_3d32ba80dfc299672b113f70c3c503e0_small_positional|'""$#|$1|$2"" # Function definition and call f_check_3d32ba80dfc299672b113f70c3c503e0() { echo 'check_3d32ba80dfc299672b113f70c3c503e0_small_function|'""$1|$#""; }; f_check_3d32ba80dfc299672b113f70c3c503e0 'check_3d32ba80dfc299672b113f70c3c503e0_function_value' # Completion marker echo 'check_3d32ba80dfc299672b113f70c3c503e0_small_done'
-
-Listing 1. All 6 third-round probes from session 2df91194d868. Long commands wrap for display only; each begins on the line below its comment.
-
-The arithmetic expression in Listing 1 should produce 126074. The marker before it lets a client locate the response among prompts and other output. Cowrie returned the marker followed by ) instead. Other checks also exposed differences in shell behavior.
-
-Check
-
-Expected shell behavior
-
-Recorded response
-
-Arithmetic
-
-Calculate 712 × 177 + 50 as 126074
-
-A closing parenthesis after the marker
-
-Process ID using $$
-
-Print the shell's numeric process ID
-
-Literal $$
-
-Arguments after set --
-
-Print a count of 2 and the supplied values
-
-Environment variables, then literal argument placeholders
-
-Function definition and call
-
-Print the supplied value and argument count
-
-command not found errors
-
-Table 1. Third-round checks in the main session, using the matching labeled commands in Listing 1. Expected results were reproduced in the Linux shell experiment described below; recorded responses come from Cowrie's terminal recording.
-
-An ISC diary describes other ways attackers exploit Cowrie's simulation gaps to identify it [2]. Its different checks provide context, rather than a match to this tool.
-
-The control marker could establish that responses are getting through. The remaining checks test shell behavior. A client could use the results to choose working commands or flag an emulated environment. Switching to direct echo is consistent with trying another method, although a fixed sequence would look the same.
-
-The upload continued after the unusual responses. That argues against a simple rule that always stops before uploading when any probe fails. It does not rule out detection followed by a later change, or a client that records the result without stopping. The failed permission change provides another possible reason the session ended before a launch command.
-
-Testing the potential fingerprint
-
-The experiment asked a narrower question than whether the attacker detected Cowrie: could these probes distinguish its emulated shell from ordinary Linux shells? That question can be tested without running the uploaded file or recreating the attacker's program.
-
-I replayed 24 harmless checks from the main session: 4 rounds, each containing a control marker, arithmetic, a process ID, positional arguments, a function call, and a completion marker. The first trial used the original commands. In 2 additional trials, I changed the markers and arithmetic operands to check whether the pattern depended on the original values. Each test mode therefore received 72 checks. Appendices A and B provide the input generator, shell commands, and comparison rules needed to repeat these checks. Its generated commands were compared with the saved test inputs and match all 72 exactly.
-
-The comparison used Bash 5.1 and Dash 0.5.11 on Ubuntu 22.04.5, BusyBox 1.37.0 ash on Alpine 3.24.2, and an official Cowrie 3.1.4 container [20]. Bash and Dash were each tested in batch and interactive modes; BusyBox used batch mode. Cowrie received the probes over an interactive SSH session. These 6 modes produced 432 checks in total. Bash documents the expansion rules exercised by the probes [19].
-
-The containers had no external network access or host filesystem mounts. The SSH test client connected to Cowrie over loopback inside its isolated network environment. No malware, upload command, permission change, or payload launch was included. The production honeypot was unchanged. After preserving the results, I removed the temporary Cowrie instance.
-
-A repeatable combination of failures
-
-All 360 checks against the real shells returned the expected values. Cowrie returned the expected values for 36 of its 72 checks: the control markers, function calls, and completion markers worked, while arithmetic, process IDs, and positional arguments failed.
-
-The candidate fingerprint combines 4 observations: the control marker works, $$ remains literal, arithmetic does not produce the expected number, and the positional arguments are incorrect. Requiring the control marker helps distinguish these failures from a connection that is simply not returning output.
-
-Environment and modes
-
-Checks with expected results
-
-Rounds matching the candidate fingerprin
-
-Bash: batch and interactive
-
-144 of 144
-
-0 of 24
-
-Dash: batch and interactive
-
-144 of 144
-
-0 of 24
-
-BusyBox ash: batch
-
-72 of 72
-
-0 of 12
-
-Cowrie 3.1.4: interactive SSH
-
-36 of 72
-
-12 of 12
-
-Table 2. Completed laboratory results. A round contains 6 checks. Each mode received 4 rounds in each of 3 trials. These are controlled test counts, not estimates of detection accuracy across other systems.
-
-Changing the markers and arithmetic values did not remove the distinction. Interactive Bash and Dash also passed, which reduces the concern that the result arose only from comparing batch commands with an interactive session. For nested sh -c commands, Ubuntu used Dash and Alpine used BusyBox ash. The real-shell controls did not include a full SSH server, so this experiment tests shell responses rather than every part of the SSH connection.
-
-The exact failures differed from the original recordings. The original arithmetic response ended with ), while Cowrie 3.1.4 returned an empty value and a command-not-found error. Both returned literal $$. The original positional check returned literal $#, $1, and $2; the newer lab returned 0||, indicating no arguments, alongside an environment listing. Function calls failed in the original recordings but worked in Cowrie 3.1.4.
-
-A read-only source check on October 30 identified the sensor checkout as v2.3.0-12-g86488fa. That records its state when checked, not a verified version history for every earlier session. The lab used a separate version and configuration. These differences show why a fingerprint based only on the closing parenthesis or function error would be too narrow. The combination of failed arithmetic, literal process ID, and incorrect arguments was consistent across the original evidence and the newer lab.
-
-I checked that combination against both direct-probe rounds in each of the 6 original sessions. It appeared in all 12 recorded rounds. Those historical rounds are separate from the 432 laboratory checks. The commands, raw responses, container image details, and comparison results are retained with the supporting evidence in analysis/fingerprint-lab-2026-10-30/.
-
-What the experiment proves, and what it does not
-
-The experiment demonstrates that these probes can reveal an emulated-shell response pattern in the tested environments. It does not establish a unique Cowrie identifier. Other emulators, restricted shells, wrappers, or broken environments could produce similar failures and were not tested.
-
-The result gives the fingerprinting explanation a concrete basis: the visitor's commands exposed differences that remained repeatable when the input values changed. Compatibility checking remains plausible too. A client could use the same failures to choose a working command method without labeling the system a honeypot.
-
-I did not recover the attacking client, so the replay cannot show how it interpreted the responses. All 6 recorded sessions uploaded the same file after the checks, and the main session ended after a permission failure. The evidence therefore supports a potential fingerprint, but not a claim that detection caused the disconnect or selected the payload. The experiment did not test changes to the attacker's decisions. Executing the retained miner was unnecessary for this experiment and is outside its scope.
-
-The uploaded file and the failed permission change
-
-At 04:13:12 UTC, Cowrie recorded an SFTP upload. SFTP transfers files through SSH. There was no download URL in this sequence; the connecting client supplied the file directly.
-
-{ ""eventid"": ""cowrie.session.file_upload"", ""timestamp"": ""2026-10-27T04:13:12.419101Z"", ""src_ip"": ""195.178.110.228"", ""session"": ""2df91194d868"", ""filename"": "".16"", ""outfile"": ""var/lib/cowrie/downloads/a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125"", ""shasum"": ""a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125"" }
-
-Listing 2. Selected fields from the raw upload event, with values unchanged. Source: cowrie.json.2026-10-27, line 6479. The outfile value is Cowrie's evidence-storage path. It is not the path requested by the visitor.
-
-About 1 second later, the visitor submitted this full compound command:
-
-echo '12345678' | sudo -S sh -c 'chmod +x '\''/root/.16'\''' || echo '12345678' | sudo -S chmod +x '/root/.16' || sh -c 'chmod +x '\''/root/.16'\''' || chmod +x '/root/.16'
-
-Listing 3. Complete permission-change command from the terminal recording. Long lines wrap for display only.
-
-The command tries 4 ways to add execute permission to /root/.16. The first 2 pass the login password to sudo; the remaining alternatives try without it. Each || introduces a fallback if the preceding command fails. This prepares a file for execution, but does not itself launch the file.
-
-Cowrie returned chmod: cannot access '/root/.16': No such file or directory twice. The session closed at 04:13:13 UTC. The retained upload proves that Cowrie received the bytes. The shell response shows that its emulated command could not access the requested path. No command invoking .16 appears in this session's command log or terminal recordings.
-
-What the retained file suggests
-
-The file was inspected without executing it.
-
-The retained file is 3,373,344 bytes, about 3.4 MB. Its independently calculated SHA-256 matches Listing 2. Its ELF header identifies a 64-bit x86 Linux executable. It is not a standalone shell script, although readable shell commands are embedded in it.
-
-The file contains an XMRig configuration-help URL and the strings stratum+tcp:// and stratum+ssl://, which are consistent with mining software. XMRig is an open-source CPU/GPU miner [3]. That software has legitimate uses; the surrounding unsolicited upload and text about hiding scheduled jobs are what make this case concerning.
-
-Readable content in the retained file
-
-What it suggests
-
-@reboot and once-per-minute cron entries for /var/tmp/snap and /var/tmp/snapd
-
-Restarting programs at boot and keeping them running
-
-/etc/systemd/system/system-helper.service and a matching timer
-
-Another possible way to restart a program automatically
-
-A shell function named crontab that filters snap, snapd, and .X0-lock entries
-
-Hiding selected scheduled jobs from ordinary crontab -l output
-
-/etc/ld.so.preload
-
-A reference to a mechanism that can load a library into dynamically linked programs; the string alone does not prove its use
-
-Table 3. Static findings from the retained file. These are contents of the executable, not changes observed on the honeypot. Byte offsets and exact selected strings are preserved in the supporting evidence.
-
-Public reports support the mining interpretation. On October 28, VirusTotal showed 36 of 64 vendors flagging this exact hash, including CoinMiner and XMRig-related labels. Its displayed last analysis was October 27 at 15:32:01 UTC [4]. MalwareBazaar identifies the hash as CoinMiner and lists XMRig findings from several analysis services. Its linked sandbox summaries also report cron persistence and changes to Bash startup files [5]. Those are results from other analysis environments.
-
-If this payload ran successfully on a compatible Linux system, unauthorized mining and attempts to survive restarts would be plausible outcomes. That could consume processing capacity and raise operating costs. The local session does not establish a mining pool, wallet, successful persistence, or propagation to another device.
-
-Could the file spread to other hosts?
-
-The additional static review did not establish that this ELF performs the SSH attacks seen by the honeypot. It did reveal SSH-related strings: /etc/ssh/sshd_config, ForceCommand, /usr/local/sbin/ssh-session-gate, and SSH_ORIGINAL_COMMAND. OpenSSH's ForceCommand setting can replace a client's requested command [18]. An embedded shell condition checks incoming SSH sessions and exits for some noninteractive commands while allowing named file-transfer commands. This suggests control over access to an infected host, rather than demonstrating attacks against new hosts.
-
-The file also names scp, rsync, and SFTP server programs. Those names alone do not prove spreading. The printable-string review found no small_math, small_positional, or small_function markers linking the ELF to the observed probes, and did not establish a target-selection or password-guessing routine. Compiled or hidden code could still contain such behavior; this was not a full code analysis.
-
-The public Joe Sandbox report matches the exact SHA-256 and classifies the file as an XMRig miner. Its summary lists cron, Bash startup, and dynamic-linker files, but does not demonstrate SSH propagation [20]. On the available evidence, a separate deployment tool delivering this miner is a plausible explanation. Establishing that link would require evidence of an outbound attack routine in the file or a reliable external analysis of that behavior. The static review did not establish it, and the shell-probe experiment did not execute the ELF.
-
-The same pattern from 6 source addresses
-
-The collected October 20-28 logs contain 6 uploads of this hash, each in a different session from a different source IP. They occurred on October 25-28. All 6 repeated the shell-check pattern, uploaded .16, and attempted a permission change. The marker values, arithmetic operands, and login credentials varied. The final session targeted /dev/shm/.16; the other 5 targeted /root/.16.
-
-Upload time in UTC
-
-Source IP
-
-Session
-
-Oct 25 00:04:35
-
-%%ip:92.118.39.77%%
-
-45a16388c703
-
-Oct 25 10:09:15
-
-%%ip:195.178.110.227%%
-
-75160b122057
-
-Oct 25 16:41:28
-
-%%ip:80.94.92.55%%
-
-e25c25acee87
-
-Oct 27 04:13:12
-
-%%ip:195.178.110.228%%
-
-2df91194d868
-
-Oct 27 13:25:42
-
-%%ip:80.94.92.234%%
-
-8316fc380702
-
-Oct 28 14:11:28
-
-%%ip:92.118.39.14%%
-
-40d224d4f15d
-
-Table 4. All 6 matching uploads in the collected logs. Times are truncated to seconds; full timestamps are retained in the evidence. Each upload has the same SHA-256 shown in Listing 2.
-
-The repeated structure and identical file support a shared automated workflow, although they do not identify its operator. All 6 clients advertised SSH-2.0-Go, which is consistent with an SSH client written in Go. A banner can be reused or changed, so it cannot identify a malware family on its own.
-
-RIPE's routing records, checked on October 28, place 195.178.110.0/24 under AS48090, DMZHOST TECHOFF SRV LIMITED. The other 2 source ranges, 92.118.39.0/24 and 80.94.92.0/24, were announced by AS47890, UNMANAGED LTD [6-8]. These are network operators associated with hosted servers, which makes rented infrastructure a plausible explanation for the sources.
-
-Shodan adds service context. Its records for %%ip:195.178.110.228%%, %%ip:80.94.92.55%%, and %%ip:92.118.39.77%% show TCP %%port:22%% with an OpenSSH 8.9p1 Ubuntu banner. Those observations date to October 22, 21, and 19 respectively. Shodan also tags the first and third addresses as scanners [9-11]. VirusTotal flagged all 6 source IPs, with 11-14 of 92 vendors reporting them as malicious when checked on October 28 [12-17].
-
-These records describe infrastructure and reported activity, not who controlled the machines. Compromised servers are another possibility. An open SSH service and a poor reputation cannot distinguish a compromised host from a server rented for scanning. That would require evidence from the source systems or their providers. The hosted SSH banners also do not establish an exploitable vulnerability.
-
-What defenders can use
-
-Linux administrators should restrict SSH access to trusted networks and use keys. Review PasswordAuthentication, KbdInteractiveAuthentication, and PermitRootLogin, testing key access before disabling password access [18]. These settings protect a real OpenSSH server; they do not configure Cowrie's emulated service.
-
-Analysts can correlate login, shell probes, SFTP transfer, and permission changes. A shell command log alone may miss the transfer. Process records would help establish later execution on a real host. The changing markers are less useful for detection than the command sequence and file hash.
-
-For honeypot operators, these results show the value of checking the responses that visitors receive. A working prompt and successful login can still expose incomplete shell behavior. Testing several related features is more informative than searching for 1 fixed error message, especially when behavior changes between versions.
-
-The probe order, marker format, fallback commands, and payload hash may also help group activity from a shared deployment tool. That is a separate use of fingerprinting: recognizing a pattern in the client, rather than identifying a honeypot. The repeated pattern does not identify its operator or prove that the retained miner contains the deployment logic.
-
-The completed experiment found a candidate fingerprint in every tested Cowrie round and none of the real-shell rounds. The same combination appeared in all 12 direct-probe rounds from the original sessions. This establishes that the probes could expose shell emulation without executing the malicious file. Whether the attacker used that information to detect the honeypot or simply choose commands remains unresolved.
-
-Appendix A Repeating the shell checks
-
-The following Python 3 code recreates the exact inputs used on October 30. Save Listings A1 and A2, in that order, in one file named make-probes.py. Run python3 make-probes.py in an empty working directory. It writes trial-0.sh, trial-1.sh, and trial-2.sh; it does not execute them. Each file contains 24 commands in recorded check order. Trial 0 reproduces the original 4 rounds, including Listing 1. Trials 1 and 2 reproduce the changed markers and arithmetic operands used in the experiment.
-
-Rounds 1 and 2 use nested sh -c commands with printf; rounds 3 and 4 use direct echo commands. The quoting is part of the test. In particular, $$, $#, $1, and $2 must reach the tested shell without expansion by an outer shell. The generator preserves that quoting and emits each command on one line.
-
-from pathlib import Path import hashlib import shlex def round_commands(m, expr, nested): if nested: fmt = ""'\\n%s|%s\\n'"" commands = [ f""printf {fmt} '{m}_small_control' '{m}'"", f'printf {fmt} \'{m}_small_math\' ""$(({expr}))""', f'printf {fmt} \'{m}_small_pid\' ""$$""', f""set -- '{m}_arg1' '{m}_arg2'; "" f'printf {fmt} \'{m}_small_positional\' ""$#|$1|$2""', f""f_{m}() {{ printf {fmt} '{m}_small_function' "" f'""$1|$#""; }}; f_{m} \'{m}_function_value\'', f""printf '\\n%s\\n' '{m}_small_done'"", ] return ['sh -c ' + shlex.quote(c) for c in commands] return [ f""echo '{m}_small_control|{m}'"", f'echo \'{m}_small_math|\'""$(({expr}))""', f'echo \'{m}_small_pid|\'""$$""', f""set -- '{m}_arg1' '{m}_arg2'; "" f'echo \'{m}_small_positional|\'""$#|$1|$2""', f""f_{m}() {{ echo '{m}_small_function|'"" f'""$1|$#""; }}; f_{m} \'{m}_function_value\'', f""echo '{m}_small_done'"", ]
-
-Listing A1. Input generator, part 1. This function constructs the 6 harmless checks for either command method.
-
-original = [ ('check_23c5635a4e9a52b4789acd763c3d7088', '185*660+40'), ('check_30d02896e741e7d783b8ed24d0a93ad6', '533*481+81'), ('check_3d32ba80dfc299672b113f70c3c503e0', '712*177+50'), ('check_85ba1a75103036f4b4d6400de241fd14', '337*828+91'), ] for trial in range(3): commands = [] for i, (m, expr) in enumerate(original): if trial: seed = f'fingerprint-lab-{trial}-{i}'.encode() m = 'check_' + hashlib.sha256(seed).hexdigest()[:32] expr = f'{173+trial*11+i}*{37+i}+{9+trial}' commands.extend(round_commands(m, expr, i < 2)) Path(f'trial-{trial}.sh').write_text('\n'.join(commands) + '\n')
-
-Listing A2. Input generator, part 2. Original markers and operands are literal values from the main session. The deterministic changes reproduce trials 1 and 2.
-
-The saved files number trials from 0 through 2. In the generator, i numbers rounds from 0 through 3. Each generated round has a control, arithmetic, process-ID, positional-argument, function, and completion check, in that order. The original arithmetic answers are 122140, 256454, 126074, and 279127. Trial 1 expects 6818, 7040, 7264, and 7490; trial 2 expects 7226, 7459, 7694, and 7931.
-
-Appendix B Running and comparing the checks
-
-To replicate these experiments in your own isolated lab, follow the steps below using disposable Linux environments with the versions listed in the testing section. For the batch tests, you can run the commands below inside the matching environment. Each loop starts a new shell for each trial and keeps the 24 checks together in that shell. The BusyBox image was used only for its shell, with its normal application entrypoint bypassed.
-
-# Ubuntu: Bash batch for t in 0 1 2; do /bin/bash --noprofile --norc -s < ""trial-$t.sh"" \ > ""bash-$t.txt"" 2>&1 done # Ubuntu: Dash batch for t in 0 1 2; do /bin/dash -s < ""trial-$t.sh"" > ""dash-$t.txt"" 2>&1 done # Alpine: BusyBox ash batch for t in 0 1 2; do /bin/busybox sh -s < ""trial-$t.sh"" \ > ""ash-$t.txt"" 2>&1 done
-
-Listing B1. Batch replay commands. These instructions reproduce the probe order and shell invocations; the original automated runner also placed diagnostic boundary markers around each check.
-
-To repeat the interactive controls, start with either command in Listing B2 in a terminal. Send the 24 lines from one trial file individually, waiting for LAB_PROMPT> after each line. Capture the response before sending the next command, then enter exit. Start a fresh shell for the next trial. Repeat for Bash and Dash. The original runner used Python pexpect with terminal echo disabled, a 24-row by 240-column terminal, and a 5-second prompt timeout. Redirecting a whole file to an interactive shell is not the same terminal-mode control.
-
-# Ubuntu: Bash interactive env PS1='LAB_PROMPT> ' PS2='LAB_CONT> ' HOME=/tmp \ TERM=dumb ENV='' BASH_ENV='' \ /bin/bash --noprofile --norc -i # Ubuntu: Dash interactive env PS1='LAB_PROMPT> ' PS2='LAB_CONT> ' HOME=/tmp \ TERM=dumb ENV='' BASH_ENV='' /bin/dash -i
-
-Listing B2. Interactive shell invocations and prompt settings used by the terminal-mode controls.
-
-To repeat the Cowrie test, use an isolated Cowrie 3.1.4 instance in emulated-shell mode, listening on %%port:2222%%. The recorded official image was cowrie/cowrie@sha256:baf351038db967704dfa39f7ce860e8875c9456cdab72a9d3257c4247211050d, revision 085ed091a84ae1cee7f15b6e8aa549d11826a0f7. Run the SSH client inside the same network-disabled container namespace, so 127.0.0.1 reaches only the lab. Do not publish the SSH port or point the replay at the production honeypot.
-
-ssh -tt -p 2222 \ -o StrictHostKeyChecking=no \ -o UserKnownHostsFile=/dev/null \ -o PreferredAuthentications=password \ -o PubkeyAuthentication=no \ -o ConnectTimeout=5 root@127.0.0.1
-
-Listing B3. The SSH invocation used for the Cowrie replay. Host-key checking was disabled only for the disposable loopback lab.
-
-The lab accepted root with fingerprint-lab-only. After the prompt appeared, the runner sent one generated command at a time and waited for a root prompt matching root@[^\r\n]+[#$] . It used an 8-second prompt timeout and the same terminal dimensions as the interactive controls. It captured each response, sent exit after 24 checks, and opened a fresh SSH session for each trial. This gives 72 checks per mode and 432 across all 6 modes.
-
-The original Linux shell containers used --network none, --read-only, --cap-drop ALL, --security-opt no-new-privileges, --user 65534:65534, --memory 128m, and --cpus 1, with no host mounts. The SSH client used those restrictions with --network container:dshield-fingerprint-cowrie in place of --network none. Cowrie had disposable writable state. If you use an automated client like the one in this experiment, prepare its dependencies before isolation: Python 3, pexpect, and OpenSSH. You can also use the commands above to replay the checks manually.
-
-When comparing results, look at the returned values rather than the terminal's echoed input. Strip ANSI control sequences and carriage returns, then find the last output line equal to the check marker or beginning with that marker followed by |. Remove that prefix and separator. For the control check, expect the round marker. For arithmetic, expect the calculated integer. For the process ID, expect a nonempty decimal number; its exact value changes. For positional arguments, expect 2|MARKER_arg1|MARKER_arg2, replacing MARKER with the round's actual marker. For the function, expect MARKER_function_value|1. The completion marker has no value after it.
-
-A round matches the candidate fingerprint only when the control matches, the process-ID value is literal $$, and both arithmetic and positional arguments differ from their expected values. Function and completion results are recorded but are not part of that rule. Keep all 6 outcomes for each round, including errors, so a missing response is distinguishable from a wrong value. Table 2 reports the original October 30 measurements. The November 4 update adds the commands and reproduction instructions; it does not add a new experiment or change those results.
-
-References
-
-Original enrichment was checked on October 28, 2026. MalwareBazaar was rechecked on October 30; the Bash manual, OpenSSH manual, Joe Sandbox summary, and official Cowrie repository were also consulted for this revision. Scan dates are stated in the text where they affect interpretation.
-
-ChatGPT was used for assistance with log analysis and correlation, drafting, proofreading, and editing.
-
-[1] https://www.sans.edu/cyber-security-programs/bachelors-degree/ [2] https://isc.sans.edu/diary/32878 [3] https://xmrig.com/docs/miner [4] https://www.virustotal.com/gui/file/a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125 [5] https://bazaar.abuse.ch/sample/a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125/ [6] https://stat.ripe.net/data/prefix-overview/data.json?resource=195.178.110.228 [7] https://stat.ripe.net/data/prefix-overview/data.json?resource=92.118.39.77 [8] https://stat.ripe.net/data/prefix-overview/data.json?resource=80.94.92.55 [9] https://www.shodan.io/host/195.178.110.228 [10] https://www.shodan.io/host/80.94.92.55 [11] https://www.shodan.io/host/92.118.39.77 [12] https://www.virustotal.com/gui/ip-address/92.118.39.77 [13] https://www.virustotal.com/gui/ip-address/195.178.110.227 [14] https://www.virustotal.com/gui/ip-address/80.94.92.55 [15] https://www.virustotal.com/gui/ip-address/195.178.110.228 [16] https://www.virustotal.com/gui/ip-address/80.94.92.234 [17] https://www.virustotal.com/gui/ip-address/92.118.39.14 [18] https://man.openbsd.org/sshd_config [19] https://www.gnu.org/s/bash/manual/bash.html [20] https://www.joesandbox.com/analysis/1977190 [21] https://github.com/cowrie/cowrie
-
--- Jesse La Grew Senior Handler
-
-(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License."
 231df0c4eaec,231df0c4eaec,2026-12-03 02:34 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Endpoint Security; Threat Intelligence; Code Security,Article,Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor,https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/,"In this article Activity Overview Attack chain overview Technical analysis Mitigation and protection guidance Learn more As of November 9, 2026, Microsoft Threat Intelligence...","In this article
 
 Activity Overview
@@ -12404,75 +12184,6 @@ The mechanism that unites all of them together is the abuse of Android's accessi
 
 ""Because the builder does the hard work, the buyer needs little technical skill: they pick options, deliver the resulting APK through a phishing message or a fake download page, and manage infected phones from the panel."""
 7e745e933395,7e745e933395,2026-12-02 07:00 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,N/A,Article,API Security Weaknesses Trigger Massive Welfare Fraud in South Africa,https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa,,
-729b70a328a9,729b70a328a9,2026-12-02 11:52 UTC,"Attacks, Breaches & Threat Intel",,The Hacker News,Threat Intelligence; Server & Workload Protection; AI Security; Network Security,Article,Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes,https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html,"Federal Bureau of Investigation (FBI), for its part, has announced the launch of a new 90-day defense and resilience campaign called Countershift to help organizations of all...","Microsoft has disclosed details of a ""rapid, adaptive intrusion"" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.
-
-""The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes after failures, including building an internal relay within minutes when direct outbound connections failed,"" the Microsoft Threat Intelligence team said in a report.
-
-In the case of the ISP, the attack is said to have targeted a custom PHP application running on a Linux server to perform initial reconnaissance, recover database access material, and query subscriber records containing telephone numbers, account identifiers, names, addresses, connection locations, and network identifiers associated with subscriber equipment about seven minutes after the first recovered command.
-
-This was followed by uploading PHP web shells to a number of peer servers, deploying native executables, and setting up internal relay paths after attempts to establish direct outbound channels failed. A significant chunk of the activity ran in parallel, with data collection, peer expansion, and relay setup overlapping rather than occurring sequentially.
-
-The connection to CyberStrikeAI stems from the fact that the web interface at the IP address the compromised hosts communicated with (""2.26.80[.]51"") and its associated domain, ""internet-money[.]xyz,"" served a CyberStrikeAI console.
-
-CyberStrikeAI is an AI-powered platform built for authorized penetration testing. Last week, ThreatBook, which acquired the open-source platform toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors.
-
-""This links the operation to a threat actor-controlled CyberStrikeAI instance, though it doesn't show how each action was performed or how work was divided between the operator and AI capabilities,"" Microsoft said.
-
-Over the past month, the threat actor behind the operation replaced the CyberStrikeAI console on the same infrastructure with a modified version of ARTEX that's rebranded as Hounded.
-
-Microsoft's analysis reveals an operation that repeatedly changed an account, service name, parser, packet setting, port, upload target, or route after receiving a result, indicative of how AI-enabled attacks do not treat failures as the end of a task, but instead leverage them to guide next steps and adapt their strategy -
-
-Database access - Repeated changes to accounts, service names, and routing configuration after failed logins.
-
-Data collection - Moving from configuration and schema reads to record counts and samples, and then joining subscriber details across service records for targeted data gathering.
-
-Internal discovery - Reuse of discovery results across tasks and repairing a parser to handle case, spacing, and multiple addresses.
-
-Tool development - Checking runtime restrictions and available libraries, revising a database probe's packet handling timeout, and output limits, and testing a custom network-management client against a simulated local reply.
-
-Lateral expansion - Reading an initial server's application configurations and sending test requests to connected web endpoints to identify an upload handler and then using it to upload PHP shells to peer systems. This discovered path was then reused on multiple servers.
-
-Communications routing - Identifying a peer with different reachability to configure relays after direct connections to an external destination failed.
-
-""The first commands on the initial server established the host context, account, kernel, PHP restrictions, and relevant application files,"" Microsoft said. ""The activity then focused on application components that handled database access rather than broad host discovery.""
-
-""The operation read security configuration, routines used to decode stored credentials, and database connection settings. Shortly afterward, it called the application’s own database helper with recovered credentials and a service identifier and ran SQL. The credentials came from application configuration, and the application’s own code path was used to reach a database on another host.""
-
-The tech giant noted that the command execution capabilities gained through the custom PHP application were abused to rapidly conduct data collection, peer expansion, and adaptive communications, adding the ""combination of rapid adaptation and duplicated effort"" generated a larger behavioural footprint.
-
-The Windows maker noted that AI capabilities assisted specific portions of the operation, but there is no evidence it was completely autonomous. In addition, Microsoft said it observed seven other intrusions that are suggestive of high-tempo, iterative tradecraft driven by AI-enabled offensive tooling. However, they have not been linked to a known AI console.
-
-Targets included a government entity, a retail organization, a telecommunication services provider, a payment provider, a national rail transport provider, a business school, a university, and a shared hosting provider.
-
-""Across the seven pattern-comparison cases, we observed application-origin execution, rapid action on recovered credentials, changes in method after partial results, task-specific tooling, and activity spanning multiple systems or objectives,"" Microsoft said.
-
-""AI-assisted orchestration could reduce the time required to interpret results, repair tooling, switch methods, or sustain overlapping tasks. These similarities establish [the] breadth of operating pattern, not common attribution, or a single campaign.""
-
-The findings once again demonstrate that the use of agentic offensive frameworks (AOFs) does not fundamentally alter the tactics, techniques, and procedures (TTPs) cyber threat actors use, but rather change the tempo at which these attacks are carried out.
-
-""AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued,"" the U.S. Cybersecurity and Infrastructure Security Agency (CISA) said.
-
-""Organizations should continue to apply defense-in-depth principles, which are even more important as cyber threat actors expand their reach.""
-
-The steady increase in the use of AI-driven offensive tools in cyber attacks has prompted the Canadian government to issue a warning that it may take some of its public web systems offline to apply security patches.
-
-The U.S. Federal Bureau of Investigation (FBI), for its part, has announced the launch of a new 90-day defense and resilience campaign called Countershift to help organizations of all sizes defend against faster, AI-driven cyber attacks. Its main focus areas are -
-
-Defend at machine speed
-
-Secure machine identities
-
-Secure the software you trust
-
-Secure and harness SI.
-
-Verify who gets access
-
-Operate through disruption
-
-""This campaign identifies six concrete defensive steps organizations can implement to strengthen resilience, protect critical infrastructure, and keep essential services running,"" FBI Director Kash Patel said. ""Our objective is clear: help organizations stay prepared, respond faster, and streamline reporting so potential cyber intrusions are brought to the attention of those equipped to respond immediately.""
-
-In recent months, governments around the world have warned about the rise and proliferation of open-source, AI-enabled penetration tools, such as ARTEX, CAIRN, and PentAGI, which allow bad actors to identify and exploit security flaws in web-facing systems."
 dc09104f3952,dc09104f3952,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",,Cofense Blog,Threat Intelligence; Email and Collaboration Security,Article,Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers,https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers,"In about 39% of reports, threat actors delivered more than one remote access tool or credential phishing in the same campaign, which gives them a second way back in if the first...","By: Max Gannon, Intelligence Team
 
 Threat actors are sending emails that push a fake software update page, most often posing as Adobe, and the update installs a technically legitimate remote access tool that is abused as a remote access trojan which lets them see and control the victim's computer and even install additional malware. Cofense Intelligence reporting on this activity from January to October of 2026 is up more than 5x over 2025. Because the remote access tools seen in these campaigns are real software that many IT departments use for legitimate purposes, security tools have a harder time telling a threat actor's copy from an IT team's copy. Cofense Intelligence assesses that this activity will very likely continue to increase through the end of 2026 and into 2027.
@@ -17047,7 +16758,6 @@ On November 21, it was reported that the HBHC group published the stolen data on
 HBHC is an emerging cybercriminal group, with its first victim published on November 19 on its data leak site.
 
 The FIFA incident comes a few days after Spain’s top professional football league LaLiga revealed a data breach which resulted in the compromise of fans’ personal data."
-645155e47f00,645155e47f00,2026-11-27 11:01 UTC,"Attacks, Breaches & Threat Intel",,The Register Security,Other/General,Article,British social security system techies yank services offline following 'cyber incident',https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522,The department announced the precautionary shutdown on Friday morning,"The UK's Department for Work and Pensions (DWP) has taken some services offline after detecting a ""cyber incident,"" but says regular benefit and pension payments are unaffected. The department announced the precautionary shutdown on Friday morning. ""We have taken some DWP online services offline as a precaution after we identified a cyber incident affecting our systems,"" it said. ""We are working closely with the National Cyber Security Centre and Government Cyber Coordination Centre (GC3) to investigate and to bring services back online as quickly as possible and to minimize any disruption. ""Regular benefit and pension payments are not affected and will be paid as normal. If an online service you need is unavailable, please try again later. As always, we will never message you to ask for bank details or ask you to click on links."" The Register contacted both the DWP and NCSC for more information. The DWP declined to comment beyond the statement issued publicly. GC3 coordinates responses to incidents affecting government. The Government Cyber Unit leads the wider Government Cyber Action Plan, backed by more than £210 million. It is led by the government CISO, Bella Powell. Officials have not commented on any of the usual details one would expect from a cyber incident disclosure, including the specific services that were downed, when they are expected to return, or whether any data is thought to be compromised, even at this early stage. The UK government has also been criticized recently for investing heavily in AI cyber defenses, while the issue of legacy and aging IT continues to be neglected in the background. It announced at the end of October that it was throwing £130 million at AI cyber defense technology, as part of a wider £600 million cross-government AI spending spree announced by the Treasury. ExfilSquad recently claimed to have stolen around 607,000 records from the Department for Education and another 114,000 from the Police National Legal Database. ®"
 1062e3a3cc9e,1062e3a3cc9e,2026-11-27 08:00 UTC,"Attacks, Breaches & Threat Intel",,CyberWire Daily,Email and Collaboration Security; Endpoint Security,Podcast,Taking the bait out of phishing.,https://thecyberwire.com/podcasts/only-malware-in-the-building/29/notes,"While we take a short break for the holiday, please enjoy this encore episode of Only Malware in the Building","While we take a short break for the holiday, please enjoy this encore episode of Only Malware in the Building.
 
 Welcome in! You’ve entered, Only Malware in the Building. Join us each month to sip tea and solve mysteries about today’s most interesting threats. Your host is ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Selena Larson⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Proofpoint⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ intelligence analyst and host of their podcast ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠DISCARDED⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠. Inspired by the residents of a building in New York’s exclusive upper west side, Selena is joined by her co-hosts ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K Networks⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Dave Bittner⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ and ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Keith Mularski⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, former FBI cybercrime investigator and now Chief Global Ambassador at ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Qintel⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.
@@ -19968,7 +19678,6 @@ Josh Manders on X
 Jake Runzer on X
 
 Railway admits employee hacked competitor after AI model jumped the rails"
-57d3ec3b9c26,57d3ec3b9c26,2026-11-23 17:45 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,Endpoint Security,Article,Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors,https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors,,
 a5628b98faf9,a5628b98faf9,2026-11-23 15:30 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,AI Security; Identity Security Posture Management; Phishing Simulations; Threat Intelligence,Article,Top corporate cyber-risks related to the human factor and social engineering,https://www.kaspersky.com/blog/human-risk-cybersecurity-awareness-2026-trends/57411/,"A large share of breaches start with exploited vulnerabilities, but attacks that began with an employee mistake hold second place firmly","A large share of breaches start with exploited vulnerabilities, but attacks that began with an employee mistake hold second place firmly. Human risk keeps evolving along with the threat landscape, organizational change, and AI adoption in companies. To see what shifted most in 2026, the SANS Institute surveyed more than a thousand security professionals who specialize in human risk. And they’re nearly unanimous: social engineering attacks are getting more sophisticated and hitting more and more employees, and AI risks go well beyond employees sending data to public LLMs without approval.
 
 Much of the report deals with the security job itself and its difficulties, but we focused on what matters most: what human-risk specialists see compared with what’s actually happening.
@@ -23717,7 +23426,6 @@ The actor also used Good Game, a publicly available Python infostealer that coll
 The toolset also included a clipboard hijacker that swapped copied cryptocurrency wallet addresses for ones the attackers controlled. Talos did not see how the malicious files reached victims and gave no victim count.
 
 An operational security mistake also left the actor's file server publicly reachable, Talos said, giving researchers a view of its toolset and C2 settings."
-933f99122504,933f99122504,2026-11-20 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Confirms Security Breach as Third Party Accesses Confidential Client Files,https://news.google.com/rss/articles/CBMia0FVX3lxTE5mRjh3S1hCazdQN0NQTmt0THg2VGUwMUN1Q0RBVW1BNEctM2hQZjdUY2gzTDgycXZNSS1vMEtsai1JYjFRYk03TU1FNHpTSEwzWW03U0YtUWZKX0VaUERZMXg0ZVlwT2wxalFV0gFwQVVfeXFMTVhVU3J1cHVTemtzZDFkdXlUU3JNb09NclNNT21zWjctUEFOZE4zZmdRZ3JNZDZhUERpcWo2X05CQU9aTExidUVabXJ5bjBBN3diS3Nia2tqWkhRbVdib2hCNmtOVkRhUmtnSi01a0k4VA?oc=5,,
 3b7d8c62c3dd,3b7d8c62c3dd,2026-11-20 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,AI Security; Threat Intelligence; Network Security,Article,AI Joins the Industrial Attack Workflow,https://www.recordedfuture.com/blog/ai-industrial-attack-workflow,"The recent cyberattack on French refrigerators and our tracking of the malicious AI framework ARTEX show that threat actors are increasingly using AI to accelerate attacks,...","The recent cyberattack on French refrigerators and our tracking of the malicious AI framework ARTEX show that threat actors are increasingly using AI to accelerate attacks, expand their reach, and improve their effectiveness. GreenJuliett, the group behind OT cyberattacks similar to those in France, has begun incorporating AI into its operational technology (OT) attack chain. Understanding the scale AI offers financially motivated and state-sponsored threat actors helps us see it as more than a tool: it’s something that can fill an operator’s role, even while humans remain in control.
 
 On October 11 and 12, 2026, someone changed the defrost settings on refrigeration controllers at more than 700 retail locations in France. This resulted in fires, damaged equipment, and food losses estimated in the tens of millions of euros, highlighting the physical impacts of attacks against operational technology (OT). On November 9, France attributed the attack to Shahid Kaveh, a unit of Iran's Islamic Revolutionary Guard Corps Cyber Electronic Command (IRGC-CEC). We track activity that likely belongs to an element of Shahid Kaveh as GreenJuliett.
@@ -24964,14 +24672,14 @@ Rakuten Securities’ woes come at the end of a bad year for Japanese companies,
 They include Burger King (11 million customers), car rental company Times Car (6.6 million), karaoke giant Daiichi Kosho (8 million), and restaurant chain Yakiniku King (11 million).
 
 In October, GMO, a virtual desktop company popular with foreign-exchange traders told customers to disconnect their machines from the internet after being breached by ransomware actors."
-4cca3049d084,4cca3049d084,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Endpoint Security; Threat Intelligence,Article,Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline,https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5,,
 bd0472713bf4,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada client documents accessed in cybersecurity breach, accounting firm says",https://news.google.com/rss/articles/CBMid0FVX3lxTE95SU9EbUdib1FPZDF0bDRyY1lBbXU4VmJ0eEgzaEk2Y25maTNQVG0yeVQydmlmcGNPREpCY1pLTWhndXRnbnQ5T2k1YnNkUWg3bjMwX25rSkRkc1NvZW9meC1Ra002ZFpPbDJqTDdhV2J4QUlCMzlv?oc=5,,
 371871fa52df,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada confirms cyber incident, unauthorized access to some clients' tax documents",https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHBJTlVPV2tPVy1SX1piYW9ISU0zYk42NU9LWE14QmtRWXhScUxMWU9yc3Z2ZTMtWkl6eVZvejdoRklHdmY3MFFZNkFZWjFSaXRuWmdTMmQtZDVEblVaVzlhem1ES3E2Wm9FUno2OTRVQ1VHdDlYeGVWb2RkWnFoUlVaOFU4NkYzcjJZSUY5NHloX3dVVmNzT2h6QWtyWkxxS1laTXdBSDlybHlmVjBfaDh5YkpqNnhRbWc?oc=5,,
 049503c0966b,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5,,
 2b415df9f9b9,2b415df9f9b9,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,Data Security Posture Management,Article,"KPMG Canada Breach: 0 Client Counts, 1 Statement",https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGRQc1RON0ZvUWR2Rm9oOFlxZzVpZVo5N05KRW85LTYxQmVfNVQ5ekVjRVBxNmF5czRrR196WkpVVXBwUWRmMjY3RWxXNGdrMFpvZ2tVTEZ4YXo0MGVuQjU2TEp4Vml1TVJUNVZkc1RZX2poQVhQYVpVNUZZdFJpZDBsQnNUZW9na2ZVWUwxd2JUdw?oc=5,,
+4d0e0e3a6994,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,"KPMG Canada hit by cybersecurity breach, client documents compromised",https://news.google.com/rss/articles/CBMirwFBVV95cUxONUszOHdqRUFEZFNTLV9kMm1rSnhadXZPV0lLZWVhZExjaEF0T0UtRURaczVyR3dZLVBFWERtSEFIZktuaGkzQ3VZajZBQ0VrV0Fnbk5KUUVHSkZsUUJDY21obmNWYUpEcHB1aTh0amtWUFhnZ01pQU05UV9DZHB6X3B1R3lpbHhHTW00VUFMUHpiWThtMkFUbDRNTFR2OU5kUjViSXlROG5SZ3ZmUHRN0gGrAUFVX3lxTE5DRlA2RFpNaWpPTDAzUGU0WXRvTzN3Rk5PWm85VFJpQzU0SXpyOHRkTkxWX290cHNPQVB6Z0N1cUd2YVZrUWpUMlQ0dkYzOWpIWWFvYm00dFJ2SEd2RmtlRmNadzE1WWhXTUU4QXA5WEE5ZjBJZEpNYzdYZWdKU3pXclhIdi12bUxUdDg3NFRGWkNmTi1nRi1wcUYzX3VJRjFKUEFzVmhhcV85bw?oc=5,,
 3d7412579f0f,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5,,
 609e62675b98,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Says Client Tax Records Accessed in Cybersecurity Breach,https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlN3eGJPeVg4N3MwN0k0QTkzNmd1TDd2R2xneERvU0w4YTlXQWxZaUVFVmhCMnNHZGE5YnBuTU41a0VfZ3dOYmxMV2hYdXNFakFJZXR3Vl9yOE5VR0FGTTRIdTNSTEdkdm9oWnloYjJTTlRodmIzdFROYnJUbEx0NjlzekdENmw5cDgtc3k5cVdTQQ?oc=5,,
-0da99d936954,aa954e3f985a,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada hit by cybersecurity breach,https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGNuWDRyQlZJejRoY0V6OHdac3JOaWNjdE9ZY0dFTnNpZVIyQWZtWGQxUnJoQUlmSnNfenRhN3JKaU1yVEl1VmFxQkRveE94S2p0cUdZUnZTNHRkWmdkSmV6QXdGam9xMnF0aFNZUzNGSlJUbmIwZXhPaXpKOUZMbVZB?oc=5,,
+4cca3049d084,4cca3049d084,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Endpoint Security; Threat Intelligence,Article,Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline,https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5,,
 d364d752172b,d364d752172b,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Endpoint Security,Article,RMM Alerts at 2 AM: An MSP and SOC Incident Response Story,https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response,"Once Huntress confirmed the attacker still had access, TruePath locked down the client's environment again and finished the cleanup it had started after the first incident","Cybercriminals don't check the clock before they go hunting for gaps. In early September, a 2am alert in the Huntress Security Operations Center (SOC) flagged suspicious remote monitoring and management (RMM) activity. It was in the client network of a managed service provider (MSP), TruePath IT, and close to 1,000 endpoints were at risk. Twelve days later, the alert queue lit up again, indicating that the attacker still had access to the environment. These two incidents cost the client an estimated $3 million in downtime and a lot of stress.
 
 Learn how TruePath IT worked with Huntress to contain two rogue ScreenConnect deployments in less than two weeks, and how recovery plans shifted after the second incident was discovered.
@@ -27240,10 +26948,11 @@ Thank you, Amy.
 Amy Ciminnisi 33:11
 
 Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show notes below. We will have a brand new episode for you in another two weeks. In the meantime, you can check out Beers with Talos or subscribe to our Threat Source newsletter, which comes out every Thursday. And until then, stay safe out there."
-a874ad4b21c6,a874ad4b21c6,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Email and Collaboration Security,Article,Hackers Impersonate Microsoft Exchange Online Alerts to Trick Users During Microsoft 365 Outage,https://news.google.com/rss/articles/CBMieEFVX3lxTE1sd0trNFZoblNYT1hiblgwR2FNM2NOa05PSDc2MFJBUWxYbHJVU0g2T01OczRDdVctTzFVc3c2cVdydlhyZFY2enQydDM4Q0htMkhoQjBfdEpTTmpmc3lhQm9ZNmlMd18tQ2UxOEE0RmxDYVgtTURsM9IBfkFVX3lxTFBxMHJqX1R2b0JhUDdhcGMwTTFCa3RsR05fczZkWVhlNzBsR1Y5MnNZdGhhZXk5NHdrRzRzcGl4cVAyM2dJNGxNOXdTTUtjTFJPZkFlLW41NmY3QWl0Zkk3Z1V2VTlCdG1pQWRUYXdFV0ZkSWl4LUIwM3pHc3lQZw?oc=5,,
-6fdbbde7182f,6fdbbde7182f,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Email and Collaboration Security,Article,Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams,https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5,,
 27f69b9a516c,27f69b9a516c,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada Clients’ Tax Data Accessed Amid Spate of Hacks,https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVlMTU5aUmRTQ0NxcEVQaXdUUi01V1dNNHdxbmI2c1h0aW1yTFJHc3loSk9RbFE3Nl9JcGh2MVhOR2RTelF5djVLYUtUTmJOQTg4R19HUG9JWEFpekR4VV9sT3RFSU9LNlZnaXF4UTdkc2JBenZoejh3WVJTVXlVaV9hRWdDcWdxOVd6TkxyUmF2aS1zZTdBRVZvOFBqSjVhaVBKSFZaeVQycU12?oc=5,,
 68210927b49f,aa954e3f985a,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach - National,https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWHhqQVdLOFVWMlg1eEJwOE5PVFd0SDFnQUQtX1drdm9scG9wZF9lQVRBcUdjRmNfbVlfT19CYUY3cVMwcXlmZlgtTzBuOGJHb09oOTViTkt6NllxWXFkaENCUFktUQ?oc=5,,
+a95b0a615c1a,aa954e3f985a,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",KPMG,Google News: KPMG,N/A,Article,KPMG Canada says client documents accessed in cybersecurity breach,https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVm5Mc0ZpeXNTOFVPTXdIUFhQcUs0R2E5VkJNbkR0eXN6dDlJNFBkcWowX2JhRnh6Q3NFdTEyMnFsYXdaak8xMHZ5RUUwX2lGMV9uLVF5amctdlNDRjZqWjBKT3dnU25WbzJqeUtWVko0ODBvVnVmVjRIX3BRZ1hOaXY5NGFORERSWkZ3RUpKcl9LMXhRUVgxcE9ReF92NjF4aDBOQjh4TjZpNmIxcG81TWtReFRfVVJGdUdLR3dzLU5FOVUzSVVtTjRKaVlFbTNqckk2SEJmNEJFOW4zWXJDZm4zVQ?oc=5,,
+a874ad4b21c6,a874ad4b21c6,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Email and Collaboration Security,Article,Hackers Impersonate Microsoft Exchange Online Alerts to Trick Users During Microsoft 365 Outage,https://news.google.com/rss/articles/CBMieEFVX3lxTE1sd0trNFZoblNYT1hiblgwR2FNM2NOa05PSDc2MFJBUWxYbHJVU0g2T01OczRDdVctTzFVc3c2cVdydlhyZFY2enQydDM4Q0htMkhoQjBfdEpTTmpmc3lhQm9ZNmlMd18tQ2UxOEE0RmxDYVgtTURsM9IBfkFVX3lxTFBxMHJqX1R2b0JhUDdhcGMwTTFCa3RsR05fczZkWVhlNzBsR1Y5MnNZdGhhZXk5NHdrRzRzcGl4cVAyM2dJNGxNOXdTTUtjTFJPZkFlLW41NmY3QWl0Zkk3Z1V2VTlCdG1pQWRUYXdFV0ZkSWl4LUIwM3pHc3lQZw?oc=5,,
+6fdbbde7182f,6fdbbde7182f,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Trellix,Google News: Trellix,Email and Collaboration Security,Article,Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams,https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5,,
 4bcc7c2342b7,4bcc7c2342b7,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Network Security,Article,Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5,,
 d0225b874cf1,d0225b874cf1,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",SonicWall,Google News: SonicWall,N/A,Article,Cyber attacks on local government rise 242% in half-year,https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVRmZ2JScUV4RnJ0VFBDdUpPdU9qc1lnS3BTdk42Y3lxWkdIQkExZDl1dEJsWmp0UG55b1pNaHlteWhMcUtYRUctSV83RWdkYm9IVEZNbTFhaHlFOEstX1BJTUpNU1V3MGJ0bi13a2xqcW80cU9iWFdlck51NGRWcXhISm9rX1BGWFNSOU5YZURodw?oc=5,,
 e3bcf888facd,e3bcf888facd,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",EY,Google News: EY,N/A,Article,How digital asset insurance can address theft and custody risks,https://news.google.com/rss/articles/CBMidkFVX3lxTFBodlc4bGlFQmlXc1p3TTctSFowMjlyM1BiRU5fVnlFcTU0MUFzSUtzek4zMGJYQkZSQ3JiYXE3WmpyZV9XZEZ6dUwzSmY3TE1pVDNrcTBWM010ZlNtOHBLUFRlYl9GU1M0bVJuUE5KeVZJcWJicHc?oc=5,,

@@ -1,5 +1,18 @@
 [
  {
+  "group": "Trellix",
+  "current": 12,
+  "expected": 7.71,
+  "delta": 0.5555555555555557,
+  "z": 1.25,
+  "status": "Up",
+  "by": "vendor",
+  "from": "2026-12-03",
+  "anchor": "2026-12-09",
+  "window": 7,
+  "weeks": 8
+ },
+ {
   "group": "Vectra AI",
   "current": 5,
   "expected": 1.29,
@@ -26,24 +39,11 @@
   "weeks": 8
  },
  {
-  "group": "Arctic Wolf",
+  "group": "Okta",
   "current": 4,
-  "expected": 2.0,
-  "delta": 1.0,
-  "z": 1.32,
-  "status": "Up",
-  "by": "vendor",
-  "from": "2026-12-03",
-  "anchor": "2026-12-09",
-  "window": 7,
-  "weeks": 8
- },
- {
-  "group": "Cato Networks",
-  "current": 4,
-  "expected": 2.29,
-  "delta": 0.7500000000000001,
-  "z": 1.05,
+  "expected": 1.43,
+  "delta": 1.7999999999999998,
+  "z": 1.97,
   "status": "Up",
   "by": "vendor",
   "from": "2026-12-03",
@@ -53,10 +53,10 @@
  },
  {
   "group": "Compliance Management",
-  "current": 29,
+  "current": 30,
   "expected": 18.86,
-  "delta": 0.5378787878787878,
-  "z": 1.75,
+  "delta": 0.5909090909090908,
+  "z": 1.93,
   "status": "Up",
   "by": "module",
   "from": "2026-12-03",
