@@ -183,31 +183,6 @@ URL-encoded Unicode quote characters (%E2%80%9C, %E2%80%9D, %EF%BC%82) and line 
 
 Requests that reference WinSxS ASPX files through the URL. The WinSxS directory name varies by build, so expect several attempts with different directory names from the same source."
 9cc5fcbd70c7,9cc5fcbd70c7,2026-12-09 15:41 UTC,Vulnerabilities & Patching,Bitdefender,Dark Reading,AI Security; File Security,Article,Linux Bug Enables Sandbox Escape in Claude Cowork,https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork,,
-d3a087c6600d,d3a087c6600d,2026-12-09 14:38 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Help Net Security,AI Security; Code Security; Endpoint Security; File Security,Article,Zenity runs AI agent skills in a sandbox to catch malicious behavior,https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/,"Security teams receive a verdict supported by traceable evidence, associated threat intelligence, a breakdown of the attack chain for each phase and a plain-language summary of...","Zenity has expanded AI agent supply chain security capabilities with the addition of Detonation Chamber to its platform and enhancements to its Software Package Protection. These advancements help enterprises assess the security risks of AI agent skills before use and prevent the installation of malicious and vulnerable software packages.
-
-AI agents are changing the nature of software supply chain risk. In traditional software development, dependencies can be evaluated and tested before deployment. AI agents can load skills, call tools and install software packages within a single session. They can introduce new dependencies and act on them before traditional security reviews can take place. Zenity addresses these challenges by bringing supply chain security controls directly into the AI agent lifecycle.
-
-Unlike static scanning approaches that examine the contents of a skill, Zenity’s Detonation Chamber evaluates how a skill behaves when executed by a real AI agent in an isolated environment. This allows security teams to identify potentially malicious behavior that static analysis may miss. Zenity’s Software Package Protection, which already blocks known malicious packages, now also prevents the installation of package versions with known vulnerabilities based on organizational security policies.
-
-“We are witnessing a new type of malware in the enterprise that leverages AI agents already deployed inside your perimeter as a command-and-control vehicle,” said Ben Kliger, CEO of Zenity.
-
-“These agents can read from and write to components such as skills, MCPs, documents and web pages, and those components can be compromised with malicious content. Enterprises need to rethink the boundaries of supply chain security as AI agents increasingly operate autonomously. Securing an agent means securing not only the agent itself but also the components it acquires and relies on throughout its lifecycle.”
-
-Detonation Chamber evaluates AI agent skills across three phases: installation, loading and use. It monitors processes, file activity, network communications, tool calls and interactions with large language models (LLMs). Security teams receive a verdict supported by traceable evidence, associated threat intelligence, a breakdown of the attack chain for each phase and a plain-language summary of observed behavior.
-
-Built on the technology powering AI Total, Zenity Labs’ free threat intelligence service announced in August 2026, Detonation Chamber brings behavioral skill analysis into the Zenity platform with additional enterprise features, including:
-
-Privacy and access controls: Private skill evaluations within an organization’s Zenity account, with role-based access to submissions and reports.
-
-Governance and auditing: Audit trails for all skill uploads and report access to support governance and risk management requirements.
-
-Workflow integration: API access to incorporate skill evaluations into engineering workflows and programmatically assess new or modified skills.
-
-Threat intelligence integration: Optional integration with an organization’s existing Socket threat intelligence.
-
-Expanded Software Package Protection allows organizations to create custom policies based on vulnerability severity, specific CVEs, risk scores and recommended actions. These policies apply to both software packages and their dependencies. Security teams can choose to detect policy violations or prevent installations, with findings identifying the affected packages, associated vulnerabilities and supporting threat intelligence.
-
-Together with Zenity’s existing MCP Gateway, which governs the tools AI agents call, Detonation Chamber and Software Package Protection provide enterprises with a unified approach to securing AI agent skills, tools and software dependencies."
 07a3479a0e02,07a3479a0e02,2026-12-09 13:00 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Check Point Blog,Email and Collaboration Security; Identity Security Posture Management,Article,ChameleonKit Tailors Phishing Pages to Corporate Mailboxes and Makes Them Harder to Investigate,https://blog.checkpoint.com/security/chameleonkit-tailors-phishing-pages-to-corporate-mailboxes-and-makes-them-harder-to-investigate/,"Check Point Exposure Management brings external threat intelligence together with asset, identity, vulnerability, and security control context","ChameleonKit can make credential theft look like an ordinary login problem.
 
 A recipient reaches a familiar-looking email sign-in page, enters a password, and receives an error. The kit allows another attempt before redirecting them elsewhere, potentially to the real provider. Behind that sequence, its code reports submitted credentials and requests that the visitor be blocked from returning to the phishing content.
@@ -334,61 +309,6 @@ Taisic Yun, a researcher at Theori, found and reported the bugs using the compan
 The fourth bug was not new ground: Xint says a similar DirectFS issue had already been reported by Mohammed Hanan M T P and Parsa Babadi, and its own report of that bug was treated as a duplicate.
 
 It is not the first host-root escape reported in gVisor this year. A separate flaw, CVE-2026-96812, disclosed on September 25 in a GitHub advisory, allowed an attacker who could deploy a container image to reach root on the host via a device node."
-4a6c9bc86d8f,4a6c9bc86d8f,2026-12-09 12:17 UTC,Product & Roadmap,Bitdefender,Help Net Security,AI Security; Container Security; File Security,Article,Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents,https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/,"Building on MaaS, new technology preview AI gateway capabilities standardize API request and response translation across supported providers, freeing developers from maintaining...","Red Hat has announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The release introduces OpenShell for isolated agent execution, expands AI gateway capabilities to govern business tools and external models and debuts AI service provider enhancements including multi-cluster Models-as-a-Service (MaaS) capabilities to turn distributed infrastructure into governed, multi-tenant AI services across the hybrid cloud.
-
-As organizational AI evolves from passive chatbots to autonomous systems that can execute multi-step workflows, platform teams must now connect agents with core business systems without surrendering governance, security or resource efficiency. Red Hat AI 3.6 is designed to meet the dynamic needs of modern IT teams by embedding hard execution boundaries, identity delegation and inference optimization directly into enterprise infrastructure.
-
-What is Red Hat AI 3.6?
-
-Red Hat AI 3.6 expands platform capabilities to serve as an integrated control plane for large language models and agents across hybrid environments. OpenShell, introduced as a technology preview, runs existing agent frameworks inside isolated execution environments, keeping autonomous actions strictly within administrative boundaries. To govern connections to enterprise data and tooling, MCP Gateway reaches general availability to screen traffic and validate access, paired with full MCP server lifecycle management.
-
-To simplify model operations, Red Hat AI 3.6 further unifies governance across self-hosted and external models with enhancements to Model-as-a-Service (MaaS) – introducing built-in guardrail integration, a self-service user portal for discovering and consuming models, and a new user interface for external model registration (technology preview). MaaS applies consistent access controls, usage tracking and rate limits across an entire model estate. Building on MaaS, new technology preview AI gateway capabilities standardize API request and response translation across supported providers, freeing developers from maintaining bespoke integrations.
-
-To meet rising compute demand, Red Hat AI 3.6 brings batch inference and prefill-decode disaggregation to general availability through llm-d, and extends intelligent inference scheduling to Amazon EKS, alongside Red Hat OpenShift and additional supported Kubernetes platforms. Multi-tenant governance through MaaS enables platform teams to manage access controls, usage tracking and rate limits across teams and workloads.
-
-For telecommunications providers, cloud service providers, sovereign AI providers and large enterprises operating across regions, new AI service provider enhancements, available as a technology preview, turn distributed Red Hat OpenShift infrastructure into a single multi-cluster MaaS behind common model endpoints.
-
-Providers can publish models to a fleet of clusters, onboard organization administrators through subscriptions, who can then onboard model users, enforce geo-fencing and cross-cluster access policies and record usage by organization, organization user and model – while retaining full control over infrastructure, workload placement.
-
-Why does Red Hat AI 3.6 matter?
-
-AI agents operate at a different scale than traditional applications by holding live credentials, invoking APIs,modifying production states and generating continuous streams of model prompts and tool calls.. When individual agents rely on bespoke tool connections, fragmented access controls and isolated serving infrastructure, each new workflow compounds operational risk and architectural sprawl.
-
-Red Hat AI 3.6 addresses these challenges by paving a standardized path to agentic AI at scale, without sacrificing existing security practices or requiring a proprietary stack. By combining infrastructure-level sandboxing in OpenShell, governed tool connectivity with MCP Gateway and distributed inference with open community collaboration, organizations retain freedom of choice over models, frameworks and deployment footprints wherever they exist across the hybrid cloud.
-
-Underneath every agent action is an inference call. Red Hat AI 3.6 strengthens that foundation with generally available batch inference, prefill-decode disaggregation and expanded platform support.
-
-“Autonomous agents introduce a fundamentally different security challenge: they don’t just generate text—they hold credentials, execute code and take live action across core business systems. Giving an agent unchecked autonomy without hard infrastructure boundaries is a non-starter for the enterprise,” said Joe Fernandes, VP and GM, AI Business Unit, Red Hat. “With Red Hat AI 3.6, we are solving this at the platform layer—giving IT and security teams isolated execution sandboxes, strict identity delegation, and verifiable guardrails running on distributed inference so they can scale agents safely without sacrificing performance or control.”
-
-Key takeaways
-
-Operational control for autonomous agent execution: Technology preview of OpenShell provides isolated sandboxes and delegated identities, establishing infrastructure-level boundaries to prevent unauthorized actions across enterprise systems.
-
-Write once, route anywhere: Generally available external model registration in MaaS unifies model governance, while AI gateway capabilities abstract provider-specific APIs behind a single interface.
-
-Multi-cluster inference across distributed sites: Technology preview of multi-cluster inference routes requests across sites based on site conditions, data-residency policies and access controls across clusters.
-
-Production-grade inference at scale: Generally available batch inference schedules background workloads onto spare GPU capacity alongside live interactive traffic, and prefill-decode disaggregation reaches general availability on OpenShift with NVIDIA over InfiniBand for optimized large-model serving. Intelligent inference scheduling, already generally available on Red Hat OpenShift and supported Kubernetes platforms, now extends to Amazon EKS
-
-Inspectable safety and repeatable evaluation: General availability of the evaluation gallery and scheduled adversarial red-team testing in the evaluation hub provide reproducible, dated records to satisfy compliance audits prior to release.
-
-Deeper details
-
-Agent execution and isolation: OpenShell evaluates and runs agents inside isolated runtime sandboxes featuring delegated identities, browser-based administrative controls, and support for disconnected deployments.
-
-Model Context Protocol (MCP) tooling: MCP Gateway screens traffic and validates caller identity for routed tools, while tool lifecycle management establishes ownership, version tracking, and tool retirement workflows. The MCP tool registry and catalog provides a centralized repository to discover and publish approved tools.
-
-Automated data grounding and predictive modeling: AutoRAG automates document retrieval tuning, AutoML accelerates predictive model creation from tabular and time-series data.
-
-Advanced inference serving and memory management: llm-d batch inference schedules background workloads onto spare GPU capacity alongside live interactive traffic, while disaggregated inference optimizes deployments by separating prompt processing and response generation. Inference-aware scheduling in llm-d reaches general availability on Amazon EKS, and speculative decoding with tool calling validation accelerates structured response generation.
-
-Multimodal serving and compliance auditing: vLLM-Omni enters technology preview to serve text, speech, and images through a single unified runtime – significantly reducing latency to optimize real-time multimodal interactions – complementing the evaluation hub’s curated test collections and scheduled adversarial red-teaming.
-
-Developer productivity: Generally available gen AI studio and Workflow Navigator (technology preview) streamline prompt experimentation and workflow orchestration, accelerating how developers build and iterate on AI applications.
-
-Inference and agent observability: End-to-end metrics, traces and logs across vLLM, llm-d, MaaS and KServe (GA) with the ability to correlate (technology preview) them paired with 12 new llm-d dashboard panels, gives operators real-time visibility to troubleshoot latency issues. With Agent Observability powered by MLflow, operators can troubleshoot inefficient agent tool calls and audit agent decisions which can help with controlling token costs”.
-
-New AI accelerator readiness: Day 0 support for NVIDIA Vera Rubin architectures and ConnectX-9 networking ensures immediate compatibility and performance readiness as organizations adopt next-generation AI hardware."
 6e2083bed778,928c66a1f8c7,2026-12-08 16:33 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Vulnerability Management,Article,Technical Advisory: Critical Remote Code Execution Chain in TeamViewer Clients (CVE-2026-125690),https://businessinsights.bitdefender.com/technical-advisory-critical-rce-chain-in-teamviewer-clients-cve-2026-125690,"GravityZone customers should watch for Advanced Threat Control alerts that involve a TeamViewer executable, in particular a process that TeamViewer launched, because that is...","[CRITICAL] | CVSS 10.0 | No exploitation reported | Patch immediately
 
 TL;DR
@@ -1639,40 +1559,6 @@ Proxying
 
 TCP proxy forw [truncated for CSV - full text is in the JSON export]"
 f3a152d1a955,f3a152d1a955,2026-11-18 08:00 UTC,General Security News,Bitdefender,OpenAI Blog,File Security,Article,Inside the Codex sandbox,https://openai.com/index/inside-the-codex-sandbox,,
-31ba437dd72d,31ba437dd72d,2026-11-18 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1029: (0Day) G DATA Total Security AVKProxy Link Following Denial-of-Service Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1029/,An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability,"Vulnerability Details
-
-This vulnerability allows local attackers to create a denial-of-service condition on affected installations of G DATA Total Security. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the G DATA ANTIVIRUS Proxy Service. By creating a symbolic link, an attacker can abuse the service to create a file. An attacker can leverage this vulnerability to create a persistent denial-of-service condition on the system.
-
-Additional Details
-
-03/10/26 - ZDI reported the vulnerability to the vendor03/11/26 - the vendor acknowledged the receipt of the report03/16/26 - the vendor confirmed the reported issue06/15/26 - ZDI asked for updates06/24/26 - the vendor communicated that the fix was in progress 08/10/26 - ZDI asked for updates08/12/26 - the vendor confirmed the fix had no release estimate08/25/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2026-03-10 - Vulnerability reported to vendor
-
-2026-11-18 - Coordinated public release of advisory"
-5c3993fcd031,5c3993fcd031,2026-11-18 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1028: (0Day) G DATA Total Security Backup Service Uncontrolled Search Path Element Local Privilege Escalation Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1028/,An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability,"Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of G DATA Total Security. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the Backup Service. The service restores archives from an unsecured location. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM.
-
-Additional Details
-
-03/20/26 - ZDI reported the vulnerability to the vendor03/20/26 - the vendor acknowledged the receipt of the report04/07/26 - the vendor confirmed the reported issue06/15/26 - ZDI asked for updates06/24/26 - the vendor communicated that the fix was in progress 08/10/26 - ZDI asked for updates08/12/26 - the vendor confirmed the fix had no release estimate08/25/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2026-03-20 - Vulnerability reported to vendor
-
-2026-11-18 - Coordinated public release of advisory"
 062fdcba7798,062fdcba7798,2026-11-16 05:15 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Threat and Exposure Management; Attack Path Prediction; Endpoint Security,Article,Introducing GravityZone Exposure Management: Close Attack Paths Before They're Exploited,https://businessinsights.bitdefender.com/how-gravityzone-exposure-management-closes-attacker-pathways,A sysadmin closes the maintenance window with every Critical and High vulnerability patched,"A sysadmin closes the maintenance window with every Critical and High vulnerability patched. One of the remaining mediums sits on a workstation. The workstation's user has administrative rights on a domain controller and signs into it interactively, so their credential material stays in its memory while the session lasts. On the same subnet, a web service still opens to the internet on a port opened during a migration two years ago. None of these findings is worth escalating on its own. Together they are a route to domain compromise, and automated attack tooling now performs the reconnaissance and chaining between steps faster than any ticket queue moves.
 
 Bitdefender GravityZone Exposure Management is a prevention-first product built to remove those attack opportunities before they are used. It unifies visibility across critical exposures, prioritizes them by the attack routes they create, and reduces the attack surface through hardening.

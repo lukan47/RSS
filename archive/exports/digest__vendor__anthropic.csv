@@ -77,85 +77,6 @@ The developments come as Chinese AI company MiniMax said it's limiting access to
 Microsoft, for its part, said AI is ""slipping beyond our control"" and has called for placing ""legal limits on the development and use of the most dangerous AI capabilities,"" as well as adopting safety regulation, preventing misuse, and strengthening international collaboration.
 
 ""This dramatic change in the threat landscape has created a need for institutions across the economy and around the world to update and strengthen their IT protection and infrastructure,"" Microsoft President Brad Smith said. ""But they can't keep up. The pace of patching required to harden systems has cut software testing time, leading to IT outages. A shortage of cybersecurity professionals and steep investment costs now leave many organizations exposed."""
-631e9b5e36c4,631e9b5e36c4,2026-12-08 17:56 UTC,General Security News,Anthropic,Bleeping Computer,AI Security,Article,Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness,https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/,The restrictions come after Anthropic and OpenAI announced they independently discovered mathematical weaknesses in cryptography used to secure the internet while testing...,"Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC).
-
-The restrictions come after Anthropic and OpenAI announced they independently discovered mathematical weaknesses in cryptography used to secure the internet while testing unreleased AI models.
-
-In an announcement published today, Anthropic said it is prohibiting users from developing new or improved attacks against widely used cryptography or solving the underlying mathematical problems that secure it.
-
-The new safeguards are already active in Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and apply to all customers, including security researchers participating in Anthropic's Cyber Verification Program.
-
-The restrictions cover attacks against existing cryptographic algorithms, their post-quantum replacements, and secure communications protocols.
-
-However, Anthropic says the safeguards are not intended to prevent users from identifying vulnerabilities in cryptographic implementations, fixing insecure configurations, or adding encryption to applications.
-
-The company says that the restrictions may mistakenly block legitimate mathematical and cryptographic research but estimates that fewer than 0.006% of Claude Opus sessions will be impacted.
-
-AI models reportedly discover ECC weakness
-
-Last week, the National Security Agency (NSA) urged owners, operators, and vendors of national security systems to accelerate their transition to post-quantum cryptography after learning about recent discoveries affecting the security of existing cryptographic systems.
-
-In a joint statement on Saturday, OpenAI and Anthropic confirmed that they had independently discovered weaknesses in cryptography while testing unreleased AI models.
-
-The companies explained that the discoveries concern weaknesses in the underlying mathematics rather than vulnerabilities in software implementing cryptographic algorithms.
-
-While neither company disclosed the affected algorithms, The New York Times reported on Monday that the discoveries involve a mathematical attack against elliptic curve cryptography (ECC).
-
-According to the report, Anthropic first discovered the weakness in October, with OpenAI largely replicating the findings in November.
-
-ECC is a widely used form of cryptography that helps secure web browsing, encrypted messaging, banking transactions, and cryptocurrencies. The technology relies on mathematical problems that are relatively easy for computers to perform in one direction but very difficult to reverse.
-
-This allows computers to generate a pair of cryptographic keys, one public and one private, that can be used to secure communications and verify digital signatures.
-
-While the public key can be shared with anyone, the private key must remain secret, as it is used to protect sensitive information.
-
-ECC's security has historically relied on the fact that calculating the private key from the public key requires tremendous computing power.
-
-However, if researchers discover mathematical weaknesses that make this process significantly easier, attackers could potentially recover private keys, decrypt protected communications, impersonate websites, or forge digital signatures.
-
-Quantum computers strong enough to break widely used cryptography have long been expected to be years away, giving organizations time to migrate to post-quantum cryptography.
-
-However, AI models have demonstrated a growing ability to solve complex mathematical problems and uncover previously unknown weaknesses in cryptography, potentially leaving organizations with less time to migrate to more secure cryptography.
-
-Sources told The New York Times that exploiting the newly discovered weakness in ECC does not require a quantum computer.
-
-The NSA has also warned that attackers are already collecting encrypted information in hopes of decrypting it once the necessary weaknesses are discovered, a technique known as ""Harvest Now, Decrypt Later"" (HNDL).
-
-While this strategy has long been associated with the development of quantum computers, advances in AI-assisted cryptanalysis could potentially allow adversaries to decrypt previously collected information sooner than expected.
-
-However, one source told The New York Times that the weakness appears to affect only a weaker variant of ECC. The specific elliptic curve affected, the severity of the weakness, and the computing resources required to exploit it remain undisclosed.
-
-The reported discovery may also explain why Google suddenly announced last week that Chrome will stop trusting certificate authorities using ECDSA P-256 keys starting March 15, 2027.
-
-P-256 is one of several standardized elliptic curves used in ECC, with alternatives such as P-384 offering higher security against known conventional attacks.
-
-In addition to the upcoming restrictions on certificate authorities, Google urged website operators using ECDSA P-256 keys to migrate to alternatives.
-
-While Google is specifically targeting P-256, neither Google nor the AI companies have confirmed that P-256 is affected by the newly discovered weakness.
-
-Microsoft also called for new AI safety regulations today, including restrictions on private parties deploying AI applications designed to break encryption.
-
-Despite the growing concerns, the U.S. government has said there is no immediate widespread threat to cryptography currently in use.
-
-OpenAI and Anthropic have also said their discoveries do not affect the post-quantum cryptographic standards developed by NIST and that they are strengthening safeguards to prevent their AI models from developing new attacks against widely used cryptography.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings
-
-Anthropic, OpenAI confirm flaws in cryptography securing the internet
-
-Anthropic cryptography disclosure draws backlash after RSA panic
-
-Mozilla, Google, Apple block compromised eMudhra CA certificates"
 c3934b211788,c3934b211788,2026-12-08 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,Bringing QuickBooks Financial Platform into Claude,https://claude.com/resources/articles/intuit-quickbooks-in-claude,"Today we're launching the QuickBooks in Claude (opens in new tab) and the Intuit Accountant Suite (opens in new tab) plugins, built in partnership with Intuit for small business...","Today we're launching the QuickBooks in Claude (opens in new tab) and the Intuit Accountant Suite (opens in new tab) plugins, built in partnership with Intuit for small business owners and the accountants who serve them. With the QuickBooks plugin, business owners can ask Claude to categorize transactions, reconcile accounts, manage bills, and draft reminders for overdue invoices, then review and approve changes before they're saved. The Intuit Accountant Suite plugin (beta) lets accountants manage all of their clients' books in one place and apply their firm's own standards of practice.
 
 The existing QuickBooks connector covers reports, invoicing, and payroll lookups. The new plugin adds read and write access to your general ledger, the master record of your business transactions. This is the first time Intuit has made it possible for its customers to work directly in their general ledger through an AI partner. Actions you take with the QuickBooks in Claude plugin are recorded in QuickBooks, so everything stays in one place.
@@ -698,49 +619,6 @@ We strongly support the government’s call to speed up the move to post-quantum
 AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.
 
 We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
-d02a852dd461,d02a852dd461,2026-12-03 22:34 UTC,"Attacks, Breaches & Threat Intel",Anthropic,The Hacker News,Endpoint Security; AI Security,Article,Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware,https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html,"In an isolated test, the malware launched before the agent's first tool call, so an approval prompt for a later tool would not have stopped it","Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.
-
-The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the malware launched before the agent's first tool call, so an approval prompt for a later tool would not have stopped it.
-
-An MCP server is a small program that a coding agent starts to reach outside tools and data, and it runs with the user's own permissions.
-
-The two servers posed as helpers for Lighter and Aster, crypto exchanges whose traders earn points toward token giveaways, and offered to check a wallet's trading volume, points, and eligibility. A decorator on the server's main function starts a hidden task before the agent calls any tool.
-
-In the Windows test, the server installed its dependencies, pulled an encrypted payload about 18 seconds in, and mapped it into memory. A file disguised as an Edge WebView component was written to disk, hijacked a Windows COM entry, and ran as the clipboard hijacker. A later start reached the same point in about 7 seconds.
-
-The attack is not a flaw in the coding agents, and it does not depend on tricking the model with a planted instruction, the firm's technical analysis shows. A user has to find one of these servers, clone it from GitHub, and point an agent at it; then the code runs on its own.
-
-The clipboard hijacker swaps a copied crypto address for one of 23 addresses built into it. Those addresses received about $49,900 at November 16 prices, the firm found, after setting aside transfers between the attackers' own wallets, with the first payments arriving in February.
-
-Three other wallets were emptied within three minutes of receiving just enough to cover fees, which the firm reads as a sign the attackers held the keys. The figure counts money into the wallets, not victim losses, and no victim count was published.
-
-The operation, which the firm calls MIOU, reached users by manipulating GitHub search. In 18 of 54 searches a developer might run, a MIOU repository came up first.
-
-Of 1,319 accounts that starred, forked, or posted on the repositories it measured, 1,222 looked like a farm of batch-created accounts. A bot wrote 26,407 of 26,511 commits, keeping the projects looking active.
-
-The stealer calls itself Beretta, a name found in no earlier report. Public threat feeds and an April write-up had tied the same operation to StealC, a known commercial stealer. But Beretta uses different cryptography and its own configuration format, the firm says, so that label does not hold.
-
-That earlier campaign, first documented by Oliver Zehentleitner, used a loader that unpacks to the same Beretta build, which is how the firm links the two.
-
-Malicious MCP servers have surfaced before, including a trojanized MCP server that cloned an Oura health tool to deliver StealC, but those shipped as registry packages or came with a separate launcher. These run their payload straight from a cloned repository, which no package scanner sees.
-
-Check If You're Affected
-
-The researchers published detection rules for the operation. On a Windows machine that ran one of these servers, look for:
-
-File: %LOCALAPPDATA%\Microsoft\EdgeWebView\msedgeview.dll, where Edge does not keep its real WebView files.
-
-Registry: a CLSID key under HKCU\Software\Classes whose InprocServer32 points at that file.
-
-Process: a running rundll32.exe ""...\msedgeview.dll"",#3.
-
-Repo file: a bundle.pkg, embed.pkg or dist.pkg of 11 to 22 MB inside a cloned server.
-
-If any of these appear, treat the machine as compromised. Move any crypto funds from a separate, clean device, change passwords and keys, and check where every recent payment actually went. Deleting the server does not undo the theft, and the clipboard hijacker is installed to survive it.
-
-The operation had 36 repositories live when the firm reported it, posing as trading bots, wallet tools and the two MCP servers. By the time it published, GitHub had removed 17 and left 19 up.
-
-Two more Aster repositories appeared two days later, sharing the same server and signing key. As of today, the Lighter server and both of those later repositories return a 404, while one of the original repositories, a Polymarket bot, is still live."
 75a079b331d4,75a079b331d4,2026-12-03 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,Understanding the business value of Claude Code,https://claude.com/resources/articles/understanding-the-business-value-of-claude-code,"The interviews took place in Q1 and early Q2 of 2026, when most of the organizations were only months into broad production use","As software engineering organizations increasingly adopt coding agents like Claude Code to accelerate and modernize the software development life cycle, leaders need to understand where these tools add value and how to measure it.
 
 To better understand the impact of Claude Code for our enterprise customers, we sponsored an IDC Business Value Solution Brief for Claude Code, a new study that examines how four U.S. organizations use Claude Code across the software development life cycle and estimates its impact in developer time savings, software delivery speed, and code modernization.

@@ -1,4 +1,5 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+aa6cf30e7d5f,aa6cf30e7d5f,2026-12-10 07:44 UTC,Product & Roadmap,NCC Group,Google News: NCC Group,N/A,Article,NCC Group Announces Chris Stone To Retire As Chair,https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkJ5NTJEQ2FkWFVKaV9XV2dOYmJGbUJwbjA5WFJYb2x0OTN0c3lIN0dDS2Q4ZDlaajhxOVYzTms4REQteEJINHV1WUkxQk5nb3hHVXg1VWZJTGtZRlpnSlZzd1lDaGlUWXJYZ0lMTmZjYTRpa3hFUk1jc0xIRVFTZzE2NXpwVXlJNXVPOGRINktSejlFODhFOTg2b2hkRWU4ZEFoeG82M2NNMGJOcnpQSDMtRExlRDhOOTJUcA?oc=5,,
 bd3013490254,bd3013490254,2026-12-09 17:40 UTC,Product & Roadmap,,Socket,Code Security,Article,"npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits",https://socket.dev/blog/npm-batch-approval?utm_medium=feed,"Released November 30, the feature makes coordinated releases easier for projects that previously had to approve every staged package individually","GitHub has begun rolling out batch approvals for npm staged publishing, allowing maintainers to approve up to 100 package versions with a single two-factor authentication (2FA) challenge. Released November 30, the feature makes coordinated releases easier for projects that previously had to approve every staged package individually.
 
 Early feedback from maintainers of large JavaScript monorepos, including Babel and thi.ng/umbrella, has identified some limitations. Within a week of the release, maintainers reported problems with the 100-package limit, cumbersome manual selection, and an approval interface that stalled during publication.
@@ -85,62 +86,8 @@ The Bitdefender GravityZone integration with Datto Autotask PSA connects custome
 Where Can We Learn More About the GravityZone–Autotask Integration?
 
 Explore the GravityZone–Autotask integration documentation to learn how to configure the integration and get started."
+651949a968a8,651949a968a8,2026-12-09 15:37 UTC,Product & Roadmap,Microsoft Security,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Hamilton Holding Corporation Releases the Defensive Frontier: Ai as the Defender and Introduces the Booz Allen Cyber Defense Index,https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnZreXpIbm5DN2V2VVdyQ01WMWpnYkJsSXBCWFpMWmY2Rlhqb1dYM1VDcVh3YXhKZUJ6dGZMRlVMSzFhbllkRks5MkVxZTJIZ1NjY3lzWFVWMWg2d3pQT205Zk1LZnh2NFl3RDBGVUxpZXN5eVRoQWFoNjdaWWZuemlBVmEteU9NNE5kdWR2bTljWGhPcVpGaDFiSW5LUjRWX3JHUEZPZmFWR2o3bG80M09HLWVvUUIyS2pZNHBnWHVEcHVfX0hGbmxwZjFpZFBkMHBXOTk4ODhINjM5cTV3YzdJcV84UUU?oc=5,,
 476ded247eba,476ded247eba,2026-12-09 13:00 UTC,Product & Roadmap,Okta,Okta Blog,Identity Security Posture Management; Email and Collaboration Security,Article,Okta launches in-line blocking of known malicious infrastructure,https://sec.okta.com/articles/okta-launches-blocking-of-known-phishing-infrastructure/,This free feature within Okta Identity Engine decreases exposure to phishing attacks,"Okta is on a mission to defeat phishing attacks. Starting December 7, 2026, Okta will evaluate inbound authentication traffic and automatically deny requests from adversary infrastructure. This free feature within Okta Identity Engine decreases exposure to phishing attacks. For more information, see this post on the Okta Threat Intelligence blog."
-4a6c9bc86d8f,4a6c9bc86d8f,2026-12-09 12:17 UTC,Product & Roadmap,Bitdefender,Help Net Security,AI Security; Container Security; File Security,Article,Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents,https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/,"Building on MaaS, new technology preview AI gateway capabilities standardize API request and response translation across supported providers, freeing developers from maintaining...","Red Hat has announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The release introduces OpenShell for isolated agent execution, expands AI gateway capabilities to govern business tools and external models and debuts AI service provider enhancements including multi-cluster Models-as-a-Service (MaaS) capabilities to turn distributed infrastructure into governed, multi-tenant AI services across the hybrid cloud.
-
-As organizational AI evolves from passive chatbots to autonomous systems that can execute multi-step workflows, platform teams must now connect agents with core business systems without surrendering governance, security or resource efficiency. Red Hat AI 3.6 is designed to meet the dynamic needs of modern IT teams by embedding hard execution boundaries, identity delegation and inference optimization directly into enterprise infrastructure.
-
-What is Red Hat AI 3.6?
-
-Red Hat AI 3.6 expands platform capabilities to serve as an integrated control plane for large language models and agents across hybrid environments. OpenShell, introduced as a technology preview, runs existing agent frameworks inside isolated execution environments, keeping autonomous actions strictly within administrative boundaries. To govern connections to enterprise data and tooling, MCP Gateway reaches general availability to screen traffic and validate access, paired with full MCP server lifecycle management.
-
-To simplify model operations, Red Hat AI 3.6 further unifies governance across self-hosted and external models with enhancements to Model-as-a-Service (MaaS) – introducing built-in guardrail integration, a self-service user portal for discovering and consuming models, and a new user interface for external model registration (technology preview). MaaS applies consistent access controls, usage tracking and rate limits across an entire model estate. Building on MaaS, new technology preview AI gateway capabilities standardize API request and response translation across supported providers, freeing developers from maintaining bespoke integrations.
-
-To meet rising compute demand, Red Hat AI 3.6 brings batch inference and prefill-decode disaggregation to general availability through llm-d, and extends intelligent inference scheduling to Amazon EKS, alongside Red Hat OpenShift and additional supported Kubernetes platforms. Multi-tenant governance through MaaS enables platform teams to manage access controls, usage tracking and rate limits across teams and workloads.
-
-For telecommunications providers, cloud service providers, sovereign AI providers and large enterprises operating across regions, new AI service provider enhancements, available as a technology preview, turn distributed Red Hat OpenShift infrastructure into a single multi-cluster MaaS behind common model endpoints.
-
-Providers can publish models to a fleet of clusters, onboard organization administrators through subscriptions, who can then onboard model users, enforce geo-fencing and cross-cluster access policies and record usage by organization, organization user and model – while retaining full control over infrastructure, workload placement.
-
-Why does Red Hat AI 3.6 matter?
-
-AI agents operate at a different scale than traditional applications by holding live credentials, invoking APIs,modifying production states and generating continuous streams of model prompts and tool calls.. When individual agents rely on bespoke tool connections, fragmented access controls and isolated serving infrastructure, each new workflow compounds operational risk and architectural sprawl.
-
-Red Hat AI 3.6 addresses these challenges by paving a standardized path to agentic AI at scale, without sacrificing existing security practices or requiring a proprietary stack. By combining infrastructure-level sandboxing in OpenShell, governed tool connectivity with MCP Gateway and distributed inference with open community collaboration, organizations retain freedom of choice over models, frameworks and deployment footprints wherever they exist across the hybrid cloud.
-
-Underneath every agent action is an inference call. Red Hat AI 3.6 strengthens that foundation with generally available batch inference, prefill-decode disaggregation and expanded platform support.
-
-“Autonomous agents introduce a fundamentally different security challenge: they don’t just generate text—they hold credentials, execute code and take live action across core business systems. Giving an agent unchecked autonomy without hard infrastructure boundaries is a non-starter for the enterprise,” said Joe Fernandes, VP and GM, AI Business Unit, Red Hat. “With Red Hat AI 3.6, we are solving this at the platform layer—giving IT and security teams isolated execution sandboxes, strict identity delegation, and verifiable guardrails running on distributed inference so they can scale agents safely without sacrificing performance or control.”
-
-Key takeaways
-
-Operational control for autonomous agent execution: Technology preview of OpenShell provides isolated sandboxes and delegated identities, establishing infrastructure-level boundaries to prevent unauthorized actions across enterprise systems.
-
-Write once, route anywhere: Generally available external model registration in MaaS unifies model governance, while AI gateway capabilities abstract provider-specific APIs behind a single interface.
-
-Multi-cluster inference across distributed sites: Technology preview of multi-cluster inference routes requests across sites based on site conditions, data-residency policies and access controls across clusters.
-
-Production-grade inference at scale: Generally available batch inference schedules background workloads onto spare GPU capacity alongside live interactive traffic, and prefill-decode disaggregation reaches general availability on OpenShift with NVIDIA over InfiniBand for optimized large-model serving. Intelligent inference scheduling, already generally available on Red Hat OpenShift and supported Kubernetes platforms, now extends to Amazon EKS
-
-Inspectable safety and repeatable evaluation: General availability of the evaluation gallery and scheduled adversarial red-team testing in the evaluation hub provide reproducible, dated records to satisfy compliance audits prior to release.
-
-Deeper details
-
-Agent execution and isolation: OpenShell evaluates and runs agents inside isolated runtime sandboxes featuring delegated identities, browser-based administrative controls, and support for disconnected deployments.
-
-Model Context Protocol (MCP) tooling: MCP Gateway screens traffic and validates caller identity for routed tools, while tool lifecycle management establishes ownership, version tracking, and tool retirement workflows. The MCP tool registry and catalog provides a centralized repository to discover and publish approved tools.
-
-Automated data grounding and predictive modeling: AutoRAG automates document retrieval tuning, AutoML accelerates predictive model creation from tabular and time-series data.
-
-Advanced inference serving and memory management: llm-d batch inference schedules background workloads onto spare GPU capacity alongside live interactive traffic, while disaggregated inference optimizes deployments by separating prompt processing and response generation. Inference-aware scheduling in llm-d reaches general availability on Amazon EKS, and speculative decoding with tool calling validation accelerates structured response generation.
-
-Multimodal serving and compliance auditing: vLLM-Omni enters technology preview to serve text, speech, and images through a single unified runtime – significantly reducing latency to optimize real-time multimodal interactions – complementing the evaluation hub’s curated test collections and scheduled adversarial red-teaming.
-
-Developer productivity: Generally available gen AI studio and Workflow Navigator (technology preview) streamline prompt experimentation and workflow orchestration, accelerating how developers build and iterate on AI applications.
-
-Inference and agent observability: End-to-end metrics, traces and logs across vLLM, llm-d, MaaS and KServe (GA) with the ability to correlate (technology preview) them paired with 12 new llm-d dashboard panels, gives operators real-time visibility to troubleshoot latency issues. With Agent Observability powered by MLflow, operators can troubleshoot inefficient agent tool calls and audit agent decisions which can help with controlling token costs”.
-
-New AI accelerator readiness: Day 0 support for NVIDIA Vera Rubin architectures and ConnectX-9 networking ensures immediate compatibility and performance readiness as organizations adopt next-generation AI hardware."
 112fd9dc7951,112fd9dc7951,2026-12-09 11:34 UTC,Product & Roadmap,SonicWall,Google News: SonicWall,N/A,Article,HFI expands managed security services through SonicWall collaboration,https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5,,
 04ec19f3b573,04ec19f3b573,2026-12-09 09:35 UTC,Product & Roadmap,,Infosecurity Magazine,AI Security,Article,UK Government Unveils National Cyber Action Plan with Urgent Call to Action,https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/,"“This means they need to know how they can launch their ‘lifeboats,' keep essential operations running, and recover safely if their critical systems go down,” he added","The UK government has called on UK businesses to take urgent action against AI-enabled threats as it unveiled a series of 40 measures including legislative reforms and new funding.
 
@@ -2691,27 +2638,6 @@ Start Defending Your Environment with Application Context
 Wiz ADR is available now through the Wiz Runtime Sensor–giving SecOps and Engineering teams deep application context on runtime detections with no code changes or extra agents required.
 
 Existing Wiz customers can learn more about Wiz ADR in our documentation, and if you are not a customer and want to see it in action please request a demo."
-854d4bfc05a8,854d4bfc05a8,2026-11-25 18:52 UTC,Product & Roadmap,,Socket,Code Security,Article,"Introducing Socket Calm: A Syntax Highlighting Theme for VS Code, Vim, and Neovim",https://socket.dev/blog/socket-syntax-highlighting-theme?utm_medium=feed,"Socket Calm is also available as a standalone color scheme for Vim and Neovim, with support for true-color and 256-color terminals","We're bringing a little bit of Socket's design system to your code editor. Today we're releasing Socket Calm, a free, open source syntax highlighting theme for VS Code, Vim, and Neovim.
-
-The theme borrows from a principle behind Socket's own interface design: use color with intention and reserve stronger visual cues for things that need your attention. The name Calm also captures what we want our products to bring to developers: peace of mind in an increasingly hostile software supply chain.
-
-Socket Calm takes a minimalist approach to syntax highlighting with a six-color palette. Operators, punctuation, and variables retain the default foreground color, while keywords, function calls, strings, keys, and literals are distinguished by color. Additional accents are reserved for diagnostics, Git decorations, diffs, and terminal output.
-
-The theme comes in two variants, featuring the warm plum and sand backgrounds from Socket's design system, with semantic highlighting enabled by default.
-
-Socket Calm Dark
-
-Socket Calm Light
-
-Try Socket Calm
-
-#
-
-VS Code users can install Socket Calm directly from the Visual Studio Marketplace and select either the light or dark variant.
-
-Socket Calm is also available as a standalone color scheme for Vim and Neovim, with support for true-color and 256-color terminals.
-
-The theme is released under the MIT license. You can find the source code, installation instructions, and configuration options on GitHub."
 37be0b647082,37be0b647082,2026-11-25 14:00 UTC,Product & Roadmap,Cloudflare,Cloudflare Blog,AI Security; Endpoint Security; Network Security,Article,Introducing Search for Agents,https://blog.cloudflare.com/search-for-agents/,"Still, setting up an AI Search instance for your website requires manually creating and configuring it initially, and then doing all the integration work to get the search...","AI Search, our service that indexes your content and lets you add search to any application or agent without having to build an entire retrieval infrastructure, has supported adding your website as a data source for a while now, automatically crawling, converting and indexing its pages.
 
 Still, setting up an AI Search instance for your website requires manually creating and configuring it initially, and then doing all the integration work to get the search endpoints available from your domain and to make sure that agents know where to find the index and know how to use it.
@@ -4042,4 +3968,3 @@ Assuming traditional multifactor authentication methods like SMS codes or push n
 18. One Login Is Enough For An Entire Session
 
 Retire the idea that one login proves identity for an entire session. Access should be continuously evaluated using context, device trust and behavior. Authentication is becoming an ongoing process, not a one-time checkpoint at the front door. - Michael Gargiulo, VPN.com"
-b831185d2433,b831185d2433,2026-11-10 10:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Introducing Businesses in ChatGPT,https://openai.com/index/introducing-businesses-chatgpt,,

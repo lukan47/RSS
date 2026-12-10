@@ -1,10 +1,10 @@
 [
  {
   "group": "Trellix",
-  "current": 13,
+  "current": 14,
   "expected": 7.86,
-  "delta": 0.6545454545454547,
-  "z": 1.47,
+  "delta": 0.7818181818181819,
+  "z": 1.76,
   "status": "Up",
   "by": "vendor",
   "from": "2026-12-04",
@@ -13,7 +13,20 @@
   "weeks": 8
  },
  {
-  "group": "Vectra AI",
+  "group": "NCC Group",
+  "current": 12,
+  "expected": 6.43,
+  "delta": 0.8666666666666666,
+  "z": 1.46,
+  "status": "Up",
+  "by": "vendor",
+  "from": "2026-12-04",
+  "anchor": "2026-12-10",
+  "window": 7,
+  "weeks": 8
+ },
+ {
+  "group": "Zscaler",
   "current": 6,
   "expected": 1.29,
   "delta": 3.6666666666666665,
@@ -26,24 +39,11 @@
   "weeks": 8
  },
  {
-  "group": "SentinelOne",
-  "current": 14,
-  "expected": 9.71,
-  "delta": 0.4411764705882354,
-  "z": 1.18,
-  "status": "Up",
-  "by": "vendor",
-  "from": "2026-12-04",
-  "anchor": "2026-12-10",
-  "window": 7,
-  "weeks": 8
- },
- {
-  "group": "Zscaler",
-  "current": 5,
+  "group": "Vectra AI",
+  "current": 6,
   "expected": 1.29,
-  "delta": 2.888888888888889,
-  "z": 2.92,
+  "delta": 3.6666666666666665,
+  "z": 3.7,
   "status": "Spike",
   "by": "vendor",
   "from": "2026-12-04",
