@@ -1,5 +1,5 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-f24b2b605d6b,747ae08aa600,2026-12-09 14:30 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Threat Intelligence; Endpoint Security; Server & Workload Protection,Article,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,"Background On December 8, Microsoft released fixes for a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) impacting some websites running on the...","Acknowledgements: Special thanks to Mark O'Halloran, Olly Maxwell, Amelia Casley, Dray Agha, Harry Godridge, Jamie Dumas, Sam Proudfoot, Susannah Matt, Ethan Williams, Andrew Schwartz, and the entire Huntress SOC team for their contributions to this investigation and write-up.
+f24b2b605d6b,747ae08aa600,2026-12-09 21:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Threat Intelligence; Endpoint Security; Server & Workload Protection,Article,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,"Background On December 8, Microsoft released fixes for a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) impacting some websites running on the...","Acknowledgements: Special thanks to Mark O'Halloran, Olly Maxwell, Amelia Casley, Dray Agha, Harry Godridge, Jamie Dumas, Sam Proudfoot, Susannah Matt, Ethan Williams, Andrew Schwartz, and the entire Huntress SOC team for their contributions to this investigation and write-up.
 
 Background
 
@@ -204,6 +204,95 @@ Arithmetic operation to display to the Threat actor command execution (e.g. set 
 kaquanhao.oss-cn-hongkong[.]aliyuncs[.]com
 
 Download host used to deliver NukeRAT, an open-source Red Team C2 framework, in multiple incidents."
+4bbcd0531704,4bbcd0531704,2026-12-09 19:30 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Compliance Management; Endpoint Security; Threat Intelligence; Email and Collaboration Security,Article,CMMC Change Control: Block Attacks Without Delay | Huntress,https://www.huntress.com/blog/cmmc-change-control,ESPM Attack Reduction Huntress Managed ESPM Attack Reduction shows which commonly abused Windows functions each user never uses,"Defense contractors want to stop new attacks fast. But NIST SP 800-171, required for CMMC assessments, also requires them to ""track, review, approve or disapprove, and log changes"" (3.4.3). How do you block an attack today without breaking change control? Pre-approve system changes that improve security.
+
+You Already Pre-Approve Security Changes
+
+Your organization already allows dynamic changes that mitigate threats. Blocking traffic from confirmed attacker infrastructure is routine at the network, application, and endpoint layers:
+
+Next-generation firewalls block known malicious IP addresses using vendor-maintained lists, including Palo Alto Networks built-in External Dynamic Lists, the Fortinet FortiGuard IP Reputation Database, Cisco Security Intelligence feeds from Talos, Check Point ThreatCloud and IoC Feeds, Juniper SecIntel, the SonicWall Botnet Filter, WatchGuard Botnet Detection, and Sophos Active Threat Response.
+
+Email services screen senders by IP reputation before a message reaches a user. Microsoft 365 Exchange Online Protection passes every incoming message through connection filtering, ""which checks the sender's reputation,"" and rejects most spam at that point. Gmail treats messages from blocklisted IP addresses as more likely to be spam and tracks the IP reputation of each sending server.
+
+Microsoft Defender for Endpoint blocks malicious IPs and URLs using a threat intelligence set managed by Microsoft.
+
+Your change control board doesn't approve each IP range that's added to your firewall's block list or each sender your mail service rejects. Vendors see more confirmed attacker activity than any single organization, so these changes are delegated to them.
+
+How Huntress Does It
+
+Several Huntress products provide protections or configurations that can be reviewed and approved before they are applied.
+
+Adversary Infrastructure
+
+Adversary Infrastructure is part of Huntress Managed ITDR for Microsoft 365. When the Huntress SOC confirms the hosting, relay, or proxy infrastructure behind a compromise in one tenant, Huntress adds that infrastructure to a blocking Conditional Access policy in every opted-in tenant. Each campaign gets its own named location in Entra ID, labeled ""[HUNTRESS].""
+
+A range qualifies only if it is data center or hosting space, has zero legitimate logins across the Huntress fleet, and has confirmed reports from at least two unrelated partners. A second engineer reviews each nomination, and new campaigns deploy to Huntress canary tenants first. Huntress checks every tenant daily, repairs drift, and updates ranges as attackers rotate.
+
+ESPM Attack Reduction
+
+Huntress Managed ESPM Attack Reduction shows which commonly abused Windows functions each user never uses. It disables those functions only for users who don't use them and keeps them for users who do, so the change can be pre-approved.
+
+ISPM Security Controls
+
+Huntress Managed ISPM tests each Microsoft 365 tenant against a Huntress-maintained identity security framework. Each Security Control checks one setting in Entra ID, Exchange Online, SharePoint and OneDrive, or Teams against a recommended value, and carries an impact rating that explains what changes when the configuration is deployed. Pre-approving low-impact controls closes configuration gaps quickly and reserves change review for configurations that could affect users.
+
+Pre-approving security-focused changes
+
+The Huntress Security Operations Approvals (SOA) document now includes a Pre-Approved Changes section. It allows organizations to pre-approve time-sensitive changes meeting two conditions:
+
+The change further restricts functionality; it never relaxes it.
+
+The change improves security in response to a documented threat.
+
+The section's approval table currently covers the following changes:
+
+Topic
+
+Proposal
+
+Accepted
+
+Conditions
+
+ITDR Adversary Infrastructure
+
+[SERVICE PROVIDER] is approved to deploy and update Conditional Access policies to block Microsoft 365 sign-ins from IP ranges Huntress has confirmed as attacker infrastructure.
+
+Yes
+
+ESPM Attack Reduction
+
+[SERVICE PROVIDER] is approved to enable Huntress Attack Reduction controls that disable unused endpoint features.
+
+Yes
+
+List any exempt users
+
+ISPM Security Controls
+
+[SERVICE PROVIDER] is approved to deploy Low Impact Microsoft 365 security configurations as they become available.
+
+Yes
+
+Medium or High impact configurations are still subject to change control review and approval
+
+How it supports NIST SP 800-171
+
+The Huntress capabilities listed above contribute to these NIST SP 800-171 requirements and assessment objectives:
+
+3.13.1[c]: communications are monitored at the external system boundary. Each sign-in blocked by an Adversary Infrastructure policy produces an incident report and an Entra ID sign-in log entry.
+
+3.13.1[e]: communications are controlled at the external system boundary. The Conditional Access policy denies sign-ins from confirmed attacker ranges.
+
+3.4.3: track, review, approve or disapprove, and log changes to organizational systems. With pre-approvals in place for Huntress security improvements, changes can still be tracked and logged in each dashboard (ITDR, ESPM, ISPM).
+
+3.4.4: analyze the security impact of changes prior to implementation. Huntress analyzes each Adversary Infrastructure policy before it ships: zero legitimate logins across the fleet, reports from two unrelated partners, a second engineer's review, and a canary tenant rollout. Your team can review the impacts of ESPM Attack Reductions and ISPM Security Controls before deploying them as part of a pre-approved change.
+
+3.4.6[a]: essential system capabilities are defined based on the principle of least functionality. Each ESPM attack reduction shows whether any user needs the Windows function.
+
+3.4.6[b]: the system is configured to provide only the defined essential capabilities. Disabling a Windows function for users who don't need it limits the system to essential capabilities.
+
+Learn more about how Huntress helps you achieve and maintain CMMC compliance."
 14b7be700ad7,14b7be700ad7,2026-12-09 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,File Security; Email and Collaboration Security; Server & Workload Protection; Endpoint Security,Article,Drupal Webshell Attack Builds a Microsoft 365 Phishing Page,https://www.huntress.com/blog/drupal-webshell-attack,"Background An attacker with a valid Drupal administrator login installed a webshell via a disguised module, and within about eight and a half minutes of the first command,...","Background
 
 An attacker with a valid Drupal administrator login installed a webshell via a disguised module, and within about eight and a half minutes of the first command, deployed a custom Microsoft 365 phishing proxy on the victim's own domain.
@@ -2908,6 +2997,7 @@ Watch what normally runs in your environment before you enforce anything, then c
 Look at your network from the outside. Find which ports and services are exposed to the internet, and decide which need tighter protection, such as a hardened firewall policy.
 
 Watch the full livestream, ""Inside the Incident: What Happens When Our SOC Calls"", to learn what good SOC support at 2am looks like."
+a4a34ee807a5,a4a34ee807a5,2026-11-18 08:00 UTC,General Security News,Huntress,Google News: Deloitte,N/A,Article,Huntress Named to the 2026 Deloitte Technology Fast 500,https://news.google.com/rss/articles/CBMid0FVX3lxTE9JUWRmN28xWjJMVzNuck5XT3JUVmc1bTVadWc1ZzdfVUFqLUF6bjJNaDN6ZVZ2MDJKUVVna1laN3hHeGRCWFRVMFlBWkNoQ05mV01FUVd6ekJGaG5ZNzllYWJxV1ktTzFIWlBkWHhybmFhcktWY3BN?oc=5,,
 714f06e2952b,714f06e2952b,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Email and Collaboration Security; Identity Security Posture Management,Article,What Business Email Compromise (BEC) Looks Like & How to Catch It,https://www.huntress.com/blog/what-bec-looks-like,"6% of Identity Threat Detection and Response (ITDR) signals so far in 2026, according to the Huntress Tragic Quadrant, our ranking of the top attacker techniques by impact","If you're looking for a history lesson on your company's finances, start in your inbox, where you might find invoices and vendor details, along with the renewal haggling that shows exactly what you pay and to whom.
 
 Cybercriminals can be history buffs too. Digging through old email threads shows them exactly who to impersonate and how money actually moves. In 2025 alone, the FBI logged more than $20.8 billion in cybercrime losses, with roughly $3 billion tied to business email compromise (BEC), second only to investment fraud.
@@ -2971,7 +3061,6 @@ Managed Security Awareness Training (SAT) helps your people recognize when to pa
 Figure 3: Example of BEC activity flagged by ITDR
 
 The most dangerous BEC email looks exactly like the one you were expecting. Start defending your identities against BEC today with a free trial of Huntress Managed ITDR."
-a4a34ee807a5,a4a34ee807a5,2026-11-18 08:00 UTC,General Security News,Huntress,Google News: Deloitte,N/A,Article,Huntress Named to the 2026 Deloitte Technology Fast 500,https://news.google.com/rss/articles/CBMid0FVX3lxTE9JUWRmN28xWjJMVzNuck5XT3JUVmc1bTVadWc1ZzdfVUFqLUF6bjJNaDN6ZVZ2MDJKUVVna1laN3hHeGRCWFRVMFlBWkNoQ05mV01FUVd6ekJGaG5ZNzllYWJxV1ktTzFIWlBkWHhybmFhcktWY3BN?oc=5,,
 2282b1ac0cd8,890ee50f8873,2026-11-16 18:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,File Security; Vulnerability Management; Endpoint Security,Article,CVE-2026-84869 in ScreenConnect Exploited to Run Malicious Files on MSP Technician Accounts,https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation,"The malware, called SCKit, appears to be leveraging a vulnerable third-party extension on the server side of ScreenConnect and not directly exploiting CVE-2026-84869, but...","What Is CVE-2026-84869?
 
 ConnectWise disclosed CVE-2026-84869 on September 8, 2026, with a CVSS score of 9.9, and CISA added the CVE to its Known Exploited Vulnerabilities catalog on September 11. ConnectWise's advisory stated that in both Support and Access sessions, a guest could trigger file-transfer actions that the technician's host client processed without authorization or confirmation, including running the file with elevated rights. ConnectWise listed 26.6.5 as the fixed version for host clients and Access agents, and recommended removing the TransferFiles permission as an interim mitigation.
@@ -4770,38 +4859,3 @@ User Run key value used to launch node.exe with launch.js at user logon.
 167.148.201[.]104:3861
 
 Remote TCP destination observed for node.exe. The source narrative identifies this as a potential command-and-control endpoint."
-99d6c260eab2,a3d815e35bcf,2026-11-09 21:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Threat Intelligence,Article,"N-able Disables Cloud Services Following Disclosure of ""Able2Shell"" Exploit Chains",https://www.huntress.com/blog/n-able-disables-cloud-services-following-disclosure-of-able2shell-exploit-chains,"During previous N-central vulnerability exploitations (such as the CVE-2026-86218 zero-day), threat actors were observed ""spraying"" downstream environments with unauthorized...","Acknowledgments: Special thanks to John Hammond, Ben Bernstein, and Andrew Brandt for their contributions to this investigation and writeup.
-
-Huntress is tracking N-able's response to the public disclosure of critical vulnerabilities in its N-central platform, a remote monitoring and management (RMM) platform built for managed service providers and IT teams. On November 9, N-able took its hosted N-central environment offline while it worked to secure the environment and apply remediation.
-
-That move came after an independent researcher published the details of 33 critical vulnerabilities to GitHub that can be chained to lead to four different exploits (dubbed ""Able2Shell""). Three of those chained exploits lead to remote code execution and one leads to privilege escalation to root. The vulnerabilities impact servers running N-central Appliance 2026.4.0.31 (and likely earlier versions as well).
-
-N-able said it has not seen active exploitation of the vulnerabilities as of November 9 at 15:15:00 UTC. The company is working on a hotfix that it said will be available soon; customers should keep their N-central servers offline until N-able confirms they can be brought back online safely.
-
-Huntress has tracked and responded to other, separate flaws in N-able's N-central this year, including five critical CVEs:
-
-August 2026: N-able released a hotfix for CVE-2026-18556, a critical vulnerability impacting all current versions of N-central across both hosted and on‑prem deployments, giving attackers unauthenticated, ""god-mode"" access to the RMM console. CVE-2026-18577 was disclosed soon after as an incomplete patch to the former CVE.
-
-September 2026: N-able issued a hotfix to address a third vulnerability, CVE-2026-86218, an actively exploited pre-auth RCE zero day with a 10.0 CVSS score. The next day Huntress produced a proof of concept (PoC) exploit of a separate, net new vulnerability chain (CVE-2026-86206 and CVE-2026-86207) in N-central that allowed attackers to bypass access controls to create unauthorized administrative accounts.
-
-What Should Potentially Impacted Organizations Do?
-
-Potentially impacted organizations should do the following:
-
-If you run N-central on premises, take the server offline now and keep it offline until N-able confirms it is safe to restore.
-
-If you use N-able's hosted service, expect an outage. N-able has taken its cloud infrastructure offline; follow its status page for updates.
-
-Review login and authentication activity from November 8 onward for unexpected or unauthorized access. If you find suspicious activity, involve your incident-response team and assess whether systems or client networks managed through N-central may also be affected. The document warns that exploitation could enable remote code execution or privilege escalation on the server.
-
-Carefully examine your audit logs for secondary indicators of compromise. During previous N-central vulnerability exploitations (such as the CVE-2026-86218 zero-day), threat actors were observed ""spraying"" downstream environments with unauthorized scripts and tools. Specifically, you should monitor for anomalous remote access sessions, new scripts being deployed, or the unauthorized creation of new administrator accounts.
-
-Apply N-able's hotfix and restore service only when N-able says it is safe. The document said a hotfix was in development, with no exact ETA, so check current vendor guidance rather than relying on this dated update.
-
-N-able does not always iterate version numbers when it pushes down live hotfixes that don't require a reboot, so it remains to be seen whether the patched version will be numbered 2026.4.0.31 or something different.
-
-Next Steps
-
-Huntress is actively investigating this incident and we are communicating with our potentially vulnerable customers to share updates as they become available. Please check this blog for further updates as we learn more information.
-
-You can also get further updates from N-able at: https://uptime.n-able.com/event/202561/"

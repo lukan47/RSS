@@ -1,4 +1,45 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+bd3013490254,bd3013490254,2026-12-09 17:40 UTC,Product & Roadmap,,Socket,Code Security,Article,"npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits",https://socket.dev/blog/npm-batch-approval?utm_medium=feed,"Released November 30, the feature makes coordinated releases easier for projects that previously had to approve every staged package individually","GitHub has begun rolling out batch approvals for npm staged publishing, allowing maintainers to approve up to 100 package versions with a single two-factor authentication (2FA) challenge. Released November 30, the feature makes coordinated releases easier for projects that previously had to approve every staged package individually.
+
+Early feedback from maintainers of large JavaScript monorepos, including Babel and thi.ng/umbrella, has identified some limitations. Within a week of the release, maintainers reported problems with the 100-package limit, cumbersome manual selection, and an approval interface that stalled during publication.
+
+Although multiple packages can now be approved together, publication is not atomic. Individual packages may become available at different times, and a failed publication does not roll back packages that have already been released.
+
+Babel and thi.ng Maintainers Hit the 100-Package Limit #
+
+On December 7, Karsten Schmidt, creator of the thi.ng library collection, reported several problems with npm's new batch approval workflow.
+
+Schmidt maintains thi.ng/umbrella, a TypeScript monorepo containing more than 200 packages. He reported having to select packages individually for approval, hitting the 100-package limit, and watching the approval process stall at 96 of 100 packages.
+
+""There's so much wrong with this entire workflow and the design, all of which would have been obvious within the first two minutes of someone actually using it in earnest,"" Schmidt said. ""For, example, instead of choosing whatever random order, list the packages in dependency order to at least minimize the risk of temporary version breakage (as described above). What's the purpose of an arbitrary limit of 100 packages per batch in the first place? It was a nice round number?""
+
+The complaint drew a response from Babel contributor Nicolò Ribaudo, who confirmed that Babel had encountered the same restriction.
+
+Babel sometimes publishes approximately 150 packages as part of a coordinated monorepo release. Ribaudo said that ""as soon as we enabled staged publishing we stumbled upon this limit.""
+
+He suggested increasing the maximum batch size to 256 packages, acknowledging that some upper limit would still be necessary.
+
+The feedback comes from projects whose publishing workflows depend on coordinating releases across large numbers of interconnected packages, one of the scenarios GitHub specifically intended to support with batch approval.
+
+Batch Approval Does Not Guarantee Atomic Publishing #
+
+Although maintainers can approve multiple staged packages with a single 2FA challenge, npm's documentation confirms that each package is published independently. If one publication fails, the others can succeed, and successfully published packages are not automatically rolled back.
+
+For monorepos releasing interdependent packages, a partially successful batch can leave consumers with mismatched dependency versions and potentially cause installation errors.
+
+GitHub had anticipated some of these challenges. In a September 17 roadmap discussion, npm product manager Leo Balter acknowledged that requiring maintainer approval would introduce friction for nightly builds and large monorepos. He identified batch approvals and publishing plans as ways to accommodate those workflows, adding that ""we'd rather find out now if we have the shape wrong.""
+
+npm's January Publishing Deadline Adds Pressure #
+
+GitHub is targeting January 2027 to eliminate direct publishing privileges for granular access tokens that bypass 2FA. Projects relying on those credentials will need to migrate to Trusted Publishing or stage-only tokens requiring human approval. The changes follow the rocky retirement of classic npm tokens and supply chain attacks that have repeatedly exploited legitimate publishing infrastructure, including the May compromise of TanStack's npm packages.
+
+Maintainers are already questioning some of the restrictions. In a December 1 GitHub discussion, one developer challenged npm's 90-day expiration limit for staging-only tokens, arguing that credentials incapable of publishing without human approval should not require such frequent rotation. For projects using self-hosted CI without supported OIDC integrations, that means regularly replacing credentials while retaining the manual approval process.
+
+Maintainers had been asking for relief from individual package approvals well before batch publishing arrived. In August, Middy maintainer Will Farrell described approving its roughly 40 packages individually as ""extremely time consuming,"" while another developer reported that staged publishing added 30 steps to an existing release workflow.
+
+npm product manager Leo Balter responded in September that the team was working on a solution for projects releasing multiple packages together. Batch approval has since addressed the repeated 2FA challenges, although maintainers must still select packages individually, and larger releases face the 100-package limit.
+
+With January's token restrictions approaching, more maintainers who cannot or choose not to use Trusted Publishing for direct publication may turn to staged releases. Babel and thi.ng/umbrella are early examples of the friction they'll encounter, and the complaints suggest npm's current workflow could prove cumbersome for projects well below the 100-package limit."
 da33fb517eb3,da33fb517eb3,2026-12-09 16:13 UTC,Product & Roadmap,Microsoft Security,Bitdefender Business Insights,Other/General,Article,Simplify MSP Operations with the Bitdefender GravityZone Integration for Datto Autotask PSA,https://businessinsights.bitdefender.com/simplify-msp-operations-bitdefender-gravityzone-integration-datto-autotask-psa,"The integration automatically creates Autotask tickets from supported GravityZone security alerts, bringing those notifications into the service desk’s existing workflow","For managed service providers (MSPs), delivering effective cybersecurity involves more than protecting endpoints. It also requires keeping customer information aligned, translating security alerts into actionable tickets, and ensuring that billing reflects service usage. When these activities depend on manual work across separate platforms, they take valuable time away from supporting customers.
 
 The new Bitdefender GravityZone integration with Datto Autotask PSA brings these workflows together. By connecting GravityZone with the PSA platform MSPs use to manage their service operations, the integration simplifies customer mapping, automates billing synchronization, and turns security notifications into service tickets.
@@ -44,7 +85,6 @@ The Bitdefender GravityZone integration with Datto Autotask PSA connects custome
 Where Can We Learn More About the GravityZone–Autotask Integration?
 
 Explore the GravityZone–Autotask integration documentation to learn how to configure the integration and get started."
-651949a968a8,651949a968a8,2026-12-09 15:37 UTC,Product & Roadmap,Microsoft Security,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Hamilton Holding Corporation Releases the Defensive Frontier: Ai as the Defender and Introduces the Booz Allen Cyber Defense Index,https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnZreXpIbm5DN2V2VVdyQ01WMWpnYkJsSXBCWFpMWmY2Rlhqb1dYM1VDcVh3YXhKZUJ6dGZMRlVMSzFhbllkRks5MkVxZTJIZ1NjY3lzWFVWMWg2d3pQT205Zk1LZnh2NFl3RDBGVUxpZXN5eVRoQWFoNjdaWWZuemlBVmEteU9NNE5kdWR2bTljWGhPcVpGaDFiSW5LUjRWX3JHUEZPZmFWR2o3bG80M09HLWVvUUIyS2pZNHBnWHVEcHVfX0hGbmxwZjFpZFBkMHBXOTk4ODhINjM5cTV3YzdJcV84UUU?oc=5,,
 476ded247eba,476ded247eba,2026-12-09 13:00 UTC,Product & Roadmap,Okta,Okta Blog,Identity Security Posture Management; Email and Collaboration Security,Article,Okta launches in-line blocking of known malicious infrastructure,https://sec.okta.com/articles/okta-launches-blocking-of-known-phishing-infrastructure/,This free feature within Okta Identity Engine decreases exposure to phishing attacks,"Okta is on a mission to defeat phishing attacks. Starting December 7, 2026, Okta will evaluate inbound authentication traffic and automatically deny requests from adversary infrastructure. This free feature within Okta Identity Engine decreases exposure to phishing attacks. For more information, see this post on the Okta Threat Intelligence blog."
 4a6c9bc86d8f,4a6c9bc86d8f,2026-12-09 12:17 UTC,Product & Roadmap,Bitdefender,Help Net Security,AI Security; Container Security; File Security,Article,Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents,https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/,"Building on MaaS, new technology preview AI gateway capabilities standardize API request and response translation across supported providers, freeing developers from maintaining...","Red Hat has announced Red Hat AI 3.6, extending its enterprise AI platform to bring autonomous agents under strict operational control. The release introduces OpenShell for isolated agent execution, expands AI gateway capabilities to govern business tools and external models and debuts AI service provider enhancements including multi-cluster Models-as-a-Service (MaaS) capabilities to turn distributed infrastructure into governed, multi-tenant AI services across the hybrid cloud.
 
@@ -2351,7 +2391,6 @@ Offensive AI frameworks like ARTEX have shown what intrusions at machine speed l
 
 Green Agent is now generally available to Wiz customers. To see it in action, request a demo or explore our guided tour."
 9c04cc591843,9c04cc591843,2026-12-01 12:20 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,"Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5,,
-1d3e58de4b59,1d3e58de4b59,2026-12-01 10:37 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,Nebius Expands AI Cloud Access Through Global Technology Partners,https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GZTlOZTB1ZVN2MkNxOGdpV1JaZldyRmc1d1M1elNRdVppR0pPdHYySEVjTzJNY2tsVGNSSWU1VTdKb092RTlsQTdYX2RVOWZ3YmVRMGo2UTU?oc=5,,
 a956b515a502,a956b515a502,2026-11-30 17:08 UTC,Product & Roadmap,Wiz,Wiz Blog,Endpoint Security; AI Security; Code Security,Article,Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview,https://www.wiz.io/blog/wiz-workstation-sensor-public-preview,"Why Agentic Endpoints Break Traditional Security Boundaries Traditional endpoint detection and response (EDR) tools remain essential for catching binary malware, ransomware, and...","Local AI agents have turned everyday employee laptops into agentic endpoints. Beyond engineering, product managers, analysts, marketers, and finance teams now use tools like Claude Code and Cursor to build apps, pull open-source packages, and query company data and cloud environments. Because those agents act autonomously on machines holding cloud keys and repository tokens, a rogue agent or malicious package on a laptop can quickly become a production cloud incident.
 
 Today, the Wiz Workstation Sensor enters Public Preview, giving security teams visibility into local AI and supply chain exposure, mapping what each machine can reach in the cloud, and stopping threats on the workstation before they hit production.
@@ -2519,6 +2558,7 @@ Socket's new function-level analysis is automatically available to customers alr
 The analysis supports Rust 1.74 and newer, runs with your project's existing toolchain, and automatically installs the rust-src component if needed. It requires a buildable project but no prior compilation, special compiler plugin, or custom toolchain. Additional Cargo build flags can be passed through SOCKET_REACH_CARGO_BUILD_OPTS.
 
 Get started with Socket's Rust and Cargo reachability documentation."
+b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 0114a7e71149,0114a7e71149,2026-11-30 14:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Launches Security Operations Solution with AWS for the Agentic Era,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss,""" Built in collaboration with AWS to reduce setup work and expand security visibility Splunk SecOps on AWS helps teams use the telemetry they already have through guided setup,...","News Summary:
 
 Democratizing security operations for the Agentic Era: Developed by Cisco leveraging AWS services, Splunk SecOps on AWS delivers machine speed security for organizations of various sizes.
@@ -2576,7 +2616,6 @@ About Cisco
 Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company."
-b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 702653c4049f,702653c4049f,2026-11-30 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Mobile Security,Article,Claude projects are now in beta on Team and Enterprise plans,https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise,"Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom...","We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code.
 
 Send Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. New work builds on what the project already knows, so decisions you've made carry forward. You see what's finished and what needs you in one place.
@@ -4004,44 +4043,3 @@ Assuming traditional multifactor authentication methods like SMS codes or push n
 
 Retire the idea that one login proves identity for an entire session. Access should be continuously evaluated using context, device trust and behavior. Authentication is becoming an ongoing process, not a one-time checkpoint at the front door. - Michael Gargiulo, VPN.com"
 b831185d2433,b831185d2433,2026-11-10 10:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Introducing Businesses in ChatGPT,https://openai.com/index/introducing-businesses-chatgpt,,
-50ae29441cc7,0b77395b0d2b,2026-11-10 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Data Security Posture Management,Article,"Introducing Claude Whiteboards, Claude Sheets, and Claude Data",https://claude.com/resources/articles/sheets-whiteboards-data,"Today we’re launching Claude Whiteboards and Claude Sheets in beta, and Claude Dashboards (opens in new tab) becomes generally available as Claude Data","Today we’re launching Claude Whiteboards and Claude Sheets in beta, and Claude Dashboards (opens in new tab) becomes generally available as Claude Data. Whiteboards is a shared board where your team brainstorms with Claude, Sheets is a spreadsheet Claude builds and edits with you, and Claude Data adds data stories, certified queries, and live sharing. These are available on all paid plans.
-
-Working with Claude on a project often meant moving the output over to another tool or program, where Claude didn’t have live access to follow progress and changes. Now, your documents, boards, sheets, and dashboards can stay in Claude, with access for your team to continue editing together. When ready, you can bring the outputs directly into tools from our partners and continue working there.
-
-Claude Whiteboards
-
-Many people use Claude as a thought partner, but brainstorming with it has typically meant copy-pasting the results elsewhere so you can then start brainstorming or collaborating with your coworkers. Now, you can talk through a messy plan out loud with Claude, and Claude can turn it into a board with a timeline with owners and dates, so you and your team can collaborate in real time. In a retro meeting, for example, everyone can add their notes, and Claude can group them by theme and draft the action items for each person. You can focus on any part of the board by dragging a box around it and asking Claude questions. When you’re done brainstorming, Claude can turn the board into a doc or deck, or bring it into tools like Lucid, Miro, or Vani by Zoho, where you can continue working on it with your team.
-
-Claude Sheets
-
-Claude can now generate spreadsheets with tabs, formulas, formatting, and drop-downs, often from just a prompt like asking for a campaign tracker or a hiring budget. It can edit in the cells, outlining each new edit so you can track changes. You can share sheets with your team, so you and Claude can work on them together.
-
-For now, sheets have simple spreadsheet functionality, but we are working on adding more. When you need the full functionality of Excel, you can export your file to .xlsx or CSV, or use Claude for Excel (opens in new tab). You can also continue working in partner tools including Airtable, Asana, monday.com, and Smartsheet.
-
-Claude Data
-
-Claude Dashboards (opens in new tab) launched in beta in October, enabling teams to ask quick questions of their company’s data in tools like Amazon Redshift, BigQuery, and ClickHouse. Starting today, it’s generally available as Claude Data. We changed the name because the way companies use their data is broader than dashboards, and the product now covers how they work more broadly. Certified queries and live sharing are in beta. Here are some ways teams can use Claude Data:
-
-Create certified definitions of metrics. Your data team can certify the queries everyone should use, so you don’t end up building or working on dashboards with conflicting data. Charts built on these metrics carry a ""certified"" badge showing they’re certified.
-
-Craft stories from data. You can work with Claude in Claude Data to draft data stories or narrated videos from your metrics, for you to review before sharing.
-
-Share current numbers with everyone. With live sharing, your colleagues can see up-to-date numbers when they open a shared dashboard, even if they don’t have access to the connectors that keep that data current. Viewers see the results of the queries you’ve approved, and can’t run others with your access.
-
-Match your look-and-feel. Design systems are now supported in Claude Data.
-
-Get faster loading with caching. Previously, every dashboard would reload on every load. Now, dashboards support caching, and refresh cadences can be set on a per-dashboard basis.
-
-Track changes over time. Claude Data now has tracked changes, so you can see who has made edits and roll back to a specific version if needed.
-
-Our partners for Claude Data include Amplitude, Mixpanel, Omni, PostHog, Sigma, and ThoughtSpot.
-
-Work in your other tools, too
-
-Starting today, interactive connectors (opens in new tab) can open as full apps beside your conversation or in full screen, so you can work in tools like Adobe, Atlassian, Box, and Notion yourself, or ask Claude to make changes with you.
-
-Getting started
-
-Claude Whiteboards, Sheets, and Data work on web, desktop, and mobile. Claude Data needs a data connector, such as a warehouse or CRM.
-
-For admins: On Team plans, all three are on by default. On Enterprise plans, Claude Whiteboards and Sheets are off by default, and Claude Data turns on by default on November 19, 2026. You can change these anytime in Organization settings > Artifacts."

@@ -1,4 +1,257 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+31729d196584,747ae08aa600,2026-12-09 21:49 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Server & Workload Protection,Article,NemesIIS (CVE-2026-142748): Find and Fix Exploited ASP.NET Servers Now,https://blog.qualys.com/vulnerabilities-threat-research/2026/12/09/nemesiis-cve-2026-142748-find-and-fix-exploited-asp-net-servers-now,"Public proof-of-concept code is already available, and the UK National Cyber Security Centre (NCSC) confirmed active exploitation on December 9 and is urging organizations to...","Executive Summary
+
+CVE-2026-142748, nicknamed NemesIIS, is a critical (CVSS 9.8) code injection vulnerability in Microsoft .NET Framework. It can let an unauthenticated attacker run code remotely (remote code execution, or RCE) on servers using the vulnerable ASP.NET functionality. Microsoft fixed it in its December 8, 2026 security updates. Public proof-of-concept code is already available, and the UK National Cyber Security Centre (NCSC) confirmed active exploitation on December 9 and is urging organizations to act immediately. CISA added it to its Known Exploited Vulnerabilities (KEV) catalog on December 9, with a December 12 deadline for US federal agencies. Any internet-facing IIS server running ASP.NET on an affected .NET Framework version should be treated as a priority. Patch and restart now. Where you cannot patch today, restrict access to the service and plan an isolate-and-rebuild if compromise is suspected.
+
+NemesIIS at a glance
+
+What it is: a critical (CVSS 9.8) unauthenticated remote code execution flaw in ASP.NET on Microsoft .NET Framework 3.5 and 4.6.2 through 4.8.1.
+
+Status: Microsoft patched it on December 8, 2026. The UK NCSC confirmed active exploitation on December 9. CISA added it to its Known Exploited Vulnerabilities (KEV) catalog the same day.
+
+Who is exposed: any IIS server with ASP.NET enabled on an affected .NET Framework version, plus third-party apps built on ASP.NET.
+
+What to do: install the December .NET Framework update and restart. If you cannot patch, restrict access. If you suspect compromise, isolate and rebuild.
+
+How to detect it: Qualys VMDR flags it with QID 92532, and TruRisk Eliminate deploys the fix.
+
+What is NemesIIS (CVE-2026-142748)?
+
+CVE-2026-142748, nicknamed NemesIIS, is a critical (CVSS 9.8) code injection vulnerability in Microsoft .NET Framework. It can let an unauthenticated attacker run code remotely (remote code execution, or RCE) on servers using the vulnerable ASP.NET functionality.
+
+Microsoft fixed it in its December 8, 2026 security updates. Public proof-of-concept code is already available, and the UK National Cyber Security Centre (NCSC) confirmed active exploitation on December 9 and is urging organizations to act immediately. CISA added it to its Known Exploited Vulnerabilities (KEV) catalog on December 9, with a December 12 deadline for US federal agencies.
+
+Any internet-facing IIS server running ASP.NET on an affected .NET Framework version should be treated as a priority. Patch and restart now. Where you cannot patch today, restrict access to the service and plan an isolate-and-rebuild if compromise is suspected.
+
+Why NemesIIS lands where it hurts most
+
+.NET Framework is a Windows platform used by a large number of in-house and commercial applications. ASP.NET, part of the framework, runs web applications on Microsoft Internet Information Services (IIS). That puts the vulnerable code on exactly the systems most likely to face the internet: customer portals, intranet sites, line-of-business web apps and vendor products built on ASP.NET. Microsoft server products built on ASP.NET, including Exchange Server, SharePoint Server, WSUS and RD Web Access, run on the same stack and need the same update.
+
+Successful exploitation gives the attacker code execution in the context of the web application, a common starting point for web shells, credential theft and lateral movement into the Windows estate.
+
+Are your servers affected?
+
+According to the NCSC, you are affected if you run any of the following:
+
+Component
+
+Affected when
+
+Microsoft .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, 4.8.1
+
+The vulnerable ASP.NET functionality is used
+
+Microsoft IIS
+
+ASP.NET is enabled and an affected .NET Framework version is installed
+
+Microsoft and third-party applications
+
+They use the vulnerable ASP.NET runtime compilation functionality
+
+Scoping cautions:
+
+Installed version is not the same as vulnerable. 4.8 and 4.8.1 are the current versions on most Windows Server builds, so the version alone tells you where to look, not whether the December update is installed. Use the detection QID to confirm missing patches.
+
+Third-party products count. Vendor appliances and commercial applications built on ASP.NET are affected through the runtime they use. Check vendor advisories as well as Windows patch status.
+
+Modern .NET is out of scope. ASP.NET Core, .NET Core and .NET 5 and later are not affected. Filter them out to avoid false alarms.
+
+Older servers may have no fix. Searchlight Cyber reports that Windows Server 2012 and 2012 R2 are affected, and Microsoft lists no fix for them. Isolate or replace these servers.
+
+A related HTTP.sys flaw needs a separate update. CVE-2026-145705 (“iis2bleed”) is an HTTP.sys flaw that can leak web.config contents. It is fixed by the December Windows update, not the .NET Framework update. Check both.
+
+NemesIIS is already under attack
+
+The NCSC reports active exploitation (published 9 December 2026). Treat any exposed, unpatched ASP.NET server as potentially compromised until you have checked it.
+
+Date
+
+Event
+
+9 Dec 2026
+
+NCSC confirms active exploitation and urges immediate action. CISA adds the flaw to KEV, with a December 12 deadline for federal agencies. Public proof-of-concept code is circulating. Huntress reports hundreds of IIS servers hit within a day, and its count keeps rising.
+
+8 Dec 2026
+
+Microsoft releases fixes and rates the flaw critical. Its advisory lists the flaw as not known to be exploited.
+
+2 Dec 2026
+
+Searchlight Cyber and OpenAI report the flaw to Microsoft.
+
+How to fix NemesIIS: patch, restart, hunt
+
+If you cannot confirm a server is clean, follow the NCSC order below: isolate first, then patch. The NCSC’s priority actions, in order:
+
+Read Microsoft’s advisory in full, including Microsoft’s upgrade guidance and Azure WAF mitigations for CVE-2026-142748.
+
+If possible, isolate affected systems and replace them with fully up-to-date builds. If you cannot, reduce exposure: block access at upstream firewalls, disable the vulnerable component, or restrict access to your organization’s IP ranges. This may cause an outage.
+
+If you suspect compromise, report it (UK organizations to the NCSC; also to Microsoft).
+
+Install the latest Microsoft security updates. Then restart every server, including each node behind a load balancer: the fix is not complete until the server restarts.
+
+Re-enable the systems.
+
+Keep monitoring Microsoft’s advisory and hunt for signs of compromise.
+
+Check whether attackers got in first
+
+Look for web shells, new files in web application folders, and unexpected child processes of w3wp.exe, the IIS worker process.
+
+Compare request timestamps with endpoint logs. HTTP status codes alone are not reliable indicators.
+
+If you find suspicious execution, isolate the host and preserve evidence before you restart it.
+
+If application secrets may have been exposed, rotate credentials and ASP.NET machine keys after patching. On web farms, change keys on all nodes together; this can end active sessions.
+
+Find and fix NemesIIS across your estate
+
+Qualys covers the full find → prioritize → mitigate → patch → verify loop. The NemesIIS dashboard below brings each step into one view.
+
+Find every server running the vulnerable code
+
+Use Qualys CSAM to find every Windows asset with an affected .NET Framework line, and the subset that also runs IIS.
+
+Assets with an affected .NET Framework version
+
+Of those, assets running IIS (the web-facing attack path)
+
+Affected assets not assessed since the QID was released: their exposure is unknown until they are scanned or the agent reports in.
+
+Confirm which servers are missing the fix
+
+VMDR detects CVE-2026-142748 with QID 92532 (Microsoft .NET Framework Update for December 2026). The Cloud Agent and authenticated scanning both support it, and it is patchable through TruRisk Eliminate.
+
+Vulnerable IIS servers, which should be patched first: filter on QID 92532 and add software:(name:”Internet Information Services”) in the asset box.
+
+QID 92532 covers the .NET Framework update only. The HTTP.sys flaw (CVE-2026-145705) needs the December Windows update.
+
+Spot exposure without waiting for a scan
+
+Qualys InstaScan matches the advisory against existing inventory, so findings appear without waiting for a new scan. In ETM: Risk Management → Findings → InstaScan, filter finding.isInstaScan: TRUE.
+
+See what attackers can reach
+
+Exploitation needs network access to the web application. CSAM External Attack Surface Management (EASM) shows which affected hosts are internet-facing, and TotalAppSec identifies ASP.NET web applications at the HTTP layer, including vendor-hosted apps where the host is not under your agent.
+
+Track NemesIIS in one view, from exposure to fix
+
+The NemesIIS dashboard in Qualys ETM brings inventory, detections, exposure and remediation progress into a single view. Security and IT teams work from the same picture, so they can go from “Where is ASP.NET?” to “What do we fix first?” in minutes and track every fix to verified closure. Every widget carries a description explaining what it counts and what to do next.
+
+Know your footprint: assets with an affected .NET Framework version, the subset running IIS, and assets not assessed since the QID was released.
+
+See where the real risk is: vulnerable assets (QID 92532), internet-facing IIS servers and exploitability context.
+
+Act and verify: remediation progress and coverage gaps.
+
+Download the NemesIIS Dashboard today.
+
+Download Now
+
+Fix the riskiest servers first
+
+Qualys Enterprise TruRisk Management (ETM) deduplicates findings across Qualys and third-party sources and ranks them by TruRisk, which weighs asset criticality and internet exposure. Start with internet-facing, business-critical IIS servers.
+
+See how ETM ranks NemesIIS against everything else in your environment.
+
+Request an ETM Demo
+
+Patch fast, or shut the door until you can
+
+Qualys TruRisk Eliminate shows each detection with its recommended action. Deploy the December .NET Framework updates from the Patch Catalog (filter on QID 92532, “Missing” patches) in rings: internet-facing first. Make sure each patch job restarts the server, because the fix is not complete until it does.
+
+See how TruRisk Eliminate patches, mitigates or isolates exposed servers without breaking operations.
+
+Request a TruRisk Eliminate Demo
+
+Detection QIDs
+
+QID
+
+Detection Title
+
+Release
+
+92532
+
+Microsoft .NET Framework Update for December 2026 (NemesIIS)
+
+VULNSIGS-2.6.761-5
+
+533834
+
+Microsoft .NET Framework Remote Code Execution Vulnerability (CVE-2026-142748) (NemesIIS)
+
+TotalAppSec, December 9, 2026
+
+736624
+
+Microsoft .NET Framework Remote Code Execution (RCE) Vulnerability (CVE-2026-142748) (NemesIIS)
+
+End of day today
+
+Get ahead of NemesIIS
+
+Exploitation is under way, so every hour an exposed server stays unpatched counts. Start with the dashboard to see your exposure today, then see how ETM and TruRisk Eliminate take you from detection to verified fix.
+
+Download the NemesIIS Dashboard
+
+Request an ETM Demo
+
+Request a TruRisk Eliminate Demo
+
+Frequently asked questions about NemesIIS
+
+What is NemesIIS?
+
+NemesIIS is the nickname for CVE-2026-142748, a critical (CVSS 9.8) code injection flaw in ASP.NET on Microsoft .NET Framework. An unauthenticated attacker can use it to run code on an IIS web server.
+
+Which .NET Framework versions are affected?
+
+According to the NCSC, versions 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8 and 4.8.1 are affected where the vulnerable ASP.NET functionality is used.
+
+Is ASP.NET Core affected?
+
+No. ASP.NET Core, .NET Core and .NET 5 and later are not affected.
+
+Is NemesIIS being exploited?
+
+Yes. The UK NCSC confirmed active exploitation on December 9, 2026. CISA added it to its Known Exploited Vulnerabilities catalog the same day.
+
+How do I fix NemesIIS?
+
+Install Microsoft’s December 2026 .NET Framework security update, then restart the server. Update third-party ASP.NET applications too. If you cannot patch right away, restrict access to the server.
+
+Do I need to restart after patching?
+
+Yes. The fix is not complete until the server restarts, including every node behind a load balancer.
+
+How can I tell if a server was compromised?
+
+Look for web shells, unexpected files and unusual child processes of w3wp.exe, the IIS worker process. If you find any, isolate the server and preserve evidence before restarting it.
+
+How does Qualys detect NemesIIS?
+
+Qualys VMDR detects CVE-2026-142748 with QID 92532, using the Cloud Agent or authenticated scanning. TruRisk Eliminate can deploy the patch.
+
+References
+
+NCSC: Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET (9 Dec 2026)
+
+Microsoft Security Update Guide: CVE-2026-142748
+
+Microsoft: Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations
+
+CISA: Known Exploited Vulnerabilities catalog (CVE-2026-142748 added 9 Dec 2026)
+
+CERT-EU: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys
+
+NHS England Digital: cyber alert CC-4911 (NemesIIS)
+
+Qualys: Microsoft Patch Tuesday, December 2026 Security Update Review"
 586d45993c7f,586d45993c7f,2026-12-08 20:25 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,"Microsoft Patch Tuesday, December 2026 Security Update Review",https://blog.qualys.com/vulnerabilities-threat-research/2026/12/08/microsoft-patch-tuesday-december-2026-security-update-review,An attacker who successfully exploited this vulnerability could escalate from write privileges on a synced on-premises Entra account to administrator privileges in the Entra...,"As organizations prepare to wrap up the year, Microsoft’s December 2026 Patch Tuesday serves as a reminder that attackers do not take holidays. This month’s release addresses a broad range of security vulnerabilities, including high-severity flaws that could enable remote code execution, privilege escalation, and credential compromise.
 
 Microsoft Patch Tuesday for December 2026
@@ -1891,328 +2144,3 @@ Qualys, How Web Malware Detection works
 Qualys, Web Malware Detection
 
 Qualys TotalAppSec product page"
-c293e8d9db5f,a3d815e35bcf,2026-11-18 23:21 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Server & Workload Protection,Article,"NGINX2Root: Five nginx Flaws, Led by CVE-2026-123007. How to Find, Mitigate, and Patch Now",https://blog.qualys.com/product-tech/patch-management/2026/11/18/nginx2root-five-nginx-flaws-led-by-cve-2026-123007-how-to-find-mitigate-and-patch,That gives your team owners and deadlines to work with before the VMDR detection QIDs below are released,"Executive Summary
-
-NGINX2Root is a set of five nginx vulnerabilities disclosed on November 18, 2026. The lead flaw, CVE-2026-123007, is a memory corruption bug in the way nginx handles HTTP/2 connections. F5, which maintains nginx, rates it 9.2 under CVSS v4.0 and 8.1 under CVSS v3.1. An attacker with no credentials can crash nginx worker processes, and researchers have demonstrated remote code execution with the privileges of the nginx worker. Where the worker runs without root privileges, an attacker would need an additional escalation path to gain root. This could involve chaining the NGINX vulnerability with a suitable local privilege-escalation flaw. Unpatched builds of NGINX Open Source from 1.9.5 through 1.31.8, and unpatched NGINX Plus builds, are in scope when HTTP/2 is enabled. Fixes shipped in NGINX Open Source 1.30.7 and 1.31.9, and turning off HTTP/2 closes this exposure where patching has to wait. A separate Linux kernel flaw that the researchers used to go from the worker account to root has no patch yet. Start with internet-facing nginx servers that accept HTTP/2, and assign an owner and a deadline to every system still unpatched.
-
-What’s at Risk
-
-A Flaw in nginx Could Hand Attackers the Front Door to Your Applications. nginx is often the first system a web request reaches. It runs as a web server, a reverse proxy (a server that passes requests to the applications behind it), a load balancer, and the entry point to Kubernetes clusters. CVE-2026-123007 is in nginx’s own HTTP/2 code, so no application behind it has to be at fault.
-
-HTTP/2 lets a client tell the server how much data it is allowed to send. nginx can lose count of that allowance when a client cancels requests at the right moment. The bad count later makes nginx copy memory it should not touch.
-
-F5 says the result is typically a crash of the nginx worker, the process that handles live traffic. F5 also says code execution is possible where ASLR, the memory-address randomization that makes exploits harder, is disabled or bypassed. Xint, the team that named NGINX2Root, reports doing exactly that: it leaked memory addresses and then ran commands as the nginx worker over a public HTTPS port.
-
-In Qualys TRU’s assessment, three outcomes matter to the business:
-
-Exposure of traffic and keys. Code running in the worker can read requests and responses after nginx decrypts them, including passwords and session tokens. It may also expose TLS private keys that are held in software and accessible to the worker.
-
-A foothold behind the perimeter. Backend systems usually trust the proxy in front of them. An attacker on that proxy starts from a trusted position.
-
-Outages. A failed attempt can still crash workers and drop connections.
-
-Workers normally run under a restricted account. An attacker gets whatever privileges the worker actually has, so if it already runs as root, no further escalation is needed in that environment. Where it does not, the researchers chained a separate flaw in the Linux kernel’s SCTP code to get root. SCTP is a network protocol, like TCP, that the kernel supports. They report root on the host, including from nginx running inside a Docker container. That kernel flaw has no CVE and no patch yet, so patching nginx removes the remote entry point but not the step to root.
-
-NGINX2Root covers four more nginx flaws. F5 scores all five 9.2 under CVSS v4.0 and 8.1 under CVSS v3.1, and the same nginx releases fix them. Each needs a different configuration:
-
-CVE
-
-CONFIGURATION THAT PUTS A SERVER IN SCOPE
-
-DOES TURNING OFF HTTP/2 HELP?
-
-CVE-2026-123007
-
-HTTP/2 enabled
-
-Yes
-
-CVE-2026-123633
-
-HTTP/2 for clients, requests passed to a backend, and a worker running low on connections
-
-Yes
-
-CVE-2026-123634
-
-Proxying where the backend server name contains variables, plus an SSI or mirror subrequest that looks up the same name
-
-No
-
-CVE-2026-121810
-
-HTTP/3 enabled
-
-No
-
-CVE-2026-113425
-
-nginx used as a mail proxy
-
-No
-
-The rest of this post focuses on CVE-2026-123007, the flaw with the widest reach.
-
-Why NGINX2Root Is Also an Application Security Problem
-
-NGINX2Root is an infrastructure flaw, but its impact lands on the applications behind nginx. Where nginx terminates TLS and proxies requests, every login, API call, and session cookie bound for those applications passes through the worker process in clear text. An attacker running code in that worker sits between users and the applications they trust:
-
-Credentials and tokens become reusable. Passwords, session cookies, API keys, and bearer tokens read from the worker can be replayed directly against the applications and APIs behind the proxy, where they look like legitimate user traffic.
-
-Trust placed in the proxy becomes the attacker’s. Backend services, internal APIs, and admin interfaces are often reachable only from the proxy. Applications that accept identity or client details from headers the proxy sets, such as X-Forwarded-For or user headers added after single sign-on, trust whatever the compromised proxy sends.
-
-Application traffic can be altered in transit. Requests and responses pass through the worker, so the attacker is positioned to change what users receive and what the backend processes, with no change to application code.
-
-One proxy, many applications. A shared reverse proxy or Kubernetes ingress controller often fronts dozens of applications owned by different teams. A worker crash takes all of them offline at once.
-
-For application security teams, the scoping question is not only which hosts run a vulnerable nginx build, but which applications and APIs depend on them, what data those applications handle, and who owns them.
-
-Are You Affected?
-
-A system is in scope only when both conditions are true. For an attack to work, the attacker must also be able to open an HTTP/2 connection to nginx itself.
-
-CONDITION
-
-AFFECTED
-
-NOT AFFECTED
-
-NGINX BUILD
-
-Unpatched NGINX Open Source 1.9.5 through 1.31.8. Unpatched NGINX Plus: 37.0.0 before 37.0.8.1, 37.1.0 before 37.3.0.1, and R33 and later R-series releases
-
-NGINX Open Source 1.30.7 and 1.31.9. Releases before 1.9.5, which predate HTTP/2 support. Builds compiled without the HTTP/2 module. Any vendor build that contains the fix
-
-HTTP/2
-
-Turned on for at least one listener, with http2 on; or with http2 on a listen line
-
-Not turned on for any listener
-
-F5 notes that it did not evaluate versions past End of Technical Support. F5 also lists BIG-IP, BIG-IQ, and F5OS as not vulnerable in its advisory.
-
-The checks below come from the researchers’ write-up. Run them on the nginx host. The first shows whether the build includes HTTP/2. The second shows whether the configuration turns it on.
-
-nginx -V 2>&1 | grep -o — ‘–with-http_v2_module’
-
-sudo nginx -T 2>&1 | sed ‘s/#.*//’ | grep -nE ‘listen[[:space:]].*http2|^[[:space:]]*http2[[:space:]]+on[[:space:]]*;’
-
-Run this one from outside your network. ALPN protocol: h2 means the server accepts HTTP/2 from the internet.
-
-openssl s_client -connect HOST:443 -servername HOST -alpn h2 </dev/null 2>&1 | grep -E ‘ALPN protocol:|No ALPN negotiated’
-
-nginx also ships inside other software. Status as of November 18, 2026:
-
-WHERE NGINX RUNS
-
-STATUS
-
-F5 NGINX INGRESS CONTROLLER
-
-Release 5.8.0 builds on NGINX Open Source 1.31.9. For NGINX Plus images, confirm the build against F5’s advisory
-
-F5 NGINX GATEWAY FABRIC
-
-Release 2.9.0 moves to NGINX Open Source 1.31.9. For NGINX Plus images, confirm the build against F5’s advisory
-
-COMMUNITY INGRESS-NGINXFOR KUBERNETES
-
-Archived in March 2026. The project states it will ship no further security fixes
-
-LINUX DISTRIBUTION PACKAGES
-
-Ubuntu and Debian list their nginx packages as vulnerable, with no fixed package yet
-
-OFFICIAL DOCKER IMAGE
-
-Mainline tags now point to 1.31.9. Running containers stay on the old build until you pull and redeploy
-
-OTHER PRODUCTS THAT BUNDLE NGINX
-
-Potentially affected. Verify the bundled nginx version, vendor backports, and whether the vulnerable feature is enabled
-
-Three cautions when scoping:
-
-Do not rely on nginx -v alone. Distributions often fix a flaw without changing the nginx version number. Compare the full package version with the distribution’s advisory.
-
-Check where the HTTP/2 connection ends. If a CDN or load balancer handles HTTP/2 in front of nginx, an outside test only reaches that device. Test the nginx port directly.
-
-Use internet exposure to order the work, not to close findings. An internal nginx with HTTP/2 on is still reachable by an attacker who is already inside the network.
-
-Exploitation Status
-
-As of November 18, 2026, we have not seen public confirmation of exploitation in the wild.
-
-Working exploit code is public. The team behind NGINX2Root also reports its own exploit working over public IP addresses on AWS, GCP, and Azure, and is holding back the final steps.
-
-The public exploit is hard to use. It sends a very large number of HTTP/2 control messages over one long-lived connection for several minutes, has to reach nginx directly, and depends on a specific memory-copy routine in the standard Linux C library on 64-bit Intel and AMD processors.
-
-These limits slow mass exploitation. In Qualys TRU’s assessment, they do not protect a specific internet-facing server from a capable attacker, and other techniques may follow.
-
-What to Do Now
-
-Updating nginx is the only complete fix. F5 released fixed builds on November 18, 2026.
-
-PRODUCT
-
-AFFECTED
-
-FIXED BUILD
-
-NGINX OPEN SOURCE, MAINLINE
-
-1.31.0 through 1.31.8
-
-1.31.9
-
-NGINX OPEN SOURCE, STABLE
-
-1.30.0 through 1.30.6
-
-1.30.7
-
-NGINX OPEN SOURCE, OLDER BRANCHES
-
-1.9.5 through 1.29.x
-
-None listed. Move to 1.30.7 or 1.31.9, or use a vendor package that contains the fix
-
-NGINX PLUS 37.1 AND LATER
-
-37.1.0 before 37.3.0.1
-
-37.3.0.1
-
-NGINX PLUS 37.0
-
-37.0.0 before 37.0.8.1
-
-37.0.8.1
-
-NGINX PLUS R-SERIES
-
-R34 through R36 in F5’s advisory, R33 and later in the CVE record
-
-None listed. Move to a fixed 37.x build
-
-Linux distributions publish on their own schedules. As of November 18, 2026, Ubuntu and Debian had not shipped fixed packages. Use your vendor’s advisory to identify the fixed package and confirm it addresses CVE-2026-123007.
-
-Restart nginx after you update. A reload applies configuration changes but keeps the old program running, so the flaw stays in memory until a restart.
-
-If you cannot patch today, turn off HTTP/2 on every affected listener. F5 states the flaw affects only configurations that use HTTP/2, and the researchers recommend this as a temporary measure. For the exact steps, see nginx’s documentation for the http2 directive, CERT-EU’s advisory, and section 3.3 of the researchers’ write-up. Clients fall back to HTTP/1.1. Services that need HTTP/2, such as gRPC, will stop working, so test first. This covers CVE-2026-123007 and CVE-2026-123633 only, and it does not replace the patch.
-
-Advice for Risk and Vulnerability Management Teams
-
-Qualys TRU’s advice for the teams running this response:
-
-Do not let the score set the deadline: Under CVSS v3.1 this flaw is 8.1, which many remediation policies file as High. Public exploit code and a server that faces the internet matter more than the number. Handle vulnerable nginx deployments with externally reachable HTTP/2 as an emergency.
-
-Close findings on evidence: A server is done when the fixed build is installed, nginx has been restarted, and the vendor’s advisory confirms the package covers all five CVEs. Report patched, temporarily mitigated, not exposed by configuration, and unknown as separate states, and do not count unknown as safe.
-
-Fix the template as well as the server: Update container images, Helm charts, machine images, and autoscaling templates. Otherwise the next scale-out or failover brings the vulnerable build back.
-
-Map each nginx instance to the applications and APIs behind it. A host inventory shows where a vulnerable build is installed; it does not show which applications, owners, and data depend on it. Use that mapping to set priority and to notify application owners, not to close findings.
-
-Put an end date on every workaround: Turning off HTTP/2 covers two of the five flaws, and the next configuration push can undo it. Record who owns each exception and when it ends.
-
-Decide what to do with nginx that will not get a fix: The community ingress-nginx project is archived, and the older NGINX Plus R-series branches have no fixed build listed, although fixed NGINX Plus 37.x releases exist. These need a migration plan or a signed risk acceptance.
-
-Treat privilege escalation flaws as part of this response: Where the worker runs without root privileges, an attacker would need an additional escalation path to gain root. The newly disclosed SCTP flaw is one such path, and any other local privilege-escalation flaw that can be exploited from the worker’s context could serve the same purpose. Patch known local privilege-escalation flaws on nginx hosts, in the kernel and elsewhere, with the same urgency. A current kernel does not mean the SCTP flaw is fixed, because that flaw has no patch yet.
-
-How Qualys Can Help
-
-Inventory nginx Installations with Qualys CSAM
-
-Qualys CyberSecurity Asset Management (CSAM) lists every asset with nginx installed, along with the version of each installation, so teams can quickly scope NGINX2Root remediation. Because NGINX Open Source 1.9.5 through 1.31.8 is affected, the version tells you which installations are in range. It does not tell you whether HTTP/2 is turned on or whether a Linux distribution has backported the fix, so check those separately. nginx bundled in containers, Kubernetes ingress controllers, and appliances may not appear in a standard inventory, so check those separately too.
-
-Assets With nginx in the Affected Range
-
-Use the following CSAM query to identify potentially affected NGINX Open Source installations on the stable, mainline, and older branches for further assessment. It uses two ranges because 1.31.0 through 1.31.8 are affected even though they are higher than the fixed 1.30.7.
-
-software:(name:”nginx” AND ( (version>=1.9.5 AND version<1.30.7) OR (version>=1.31.0 AND version<1.31.9) ))
-
-Say Hello to Agent Insta: Closing the Detection Gap in Exposure Management at Machine Speed
-
-Detect NGINX2Root at Disclosure with Qualys InstaScan
-
-NGINX2Root will not be patched everywhere at once. On November 18, F5 shipped NGINX Open Source 1.30.7 and 1.31.9, fixed NGINX Plus 37.x builds, and updated releases of NGINX Ingress Controller and NGINX Gateway Fabric, and the official Docker image now carries fixed tags. Older NGINX Plus R-series branches have no fixed build listed, and Ubuntu and Debian still list their stable nginx packages as vulnerable. n, powered by Agent Insta, keeps detection from waiting on any of those schedules. It checks every new vendor advisory against the software inventory Qualys already has for your assets, whether that inventory came from Qualys Cloud Agents, Qualys scanners, or third-party tools you have connected.
-
-For assets in your InstaScan scope, vulnerable nginx installations show up as CVE-2026-123007 findings in Qualys ETM, typically within minutes of the advisory, with no scan to schedule. That gives your team owners and deadlines to work with before the VMDR detection QIDs below are released. Because InstaScan matches on the installed nginx version, it cannot see whether HTTP/2 is turned on or whether a distribution has backported the fix. Use the checks in Are You Affected? to decide which findings to work first, and close them only on the evidence described above.
-
-Where to find InstaScan findings. CVE-2026-123007 findings land in Qualys ETM under Risk Management → Findings → InstaScan, a tab that holds only the last 48 hours or so of InstaScan detections. After that they move to the Vulnerabilities tab. When a Cloud Agent or scanner later detects the same CVE on the same asset, the two detections are merged into one record rather than duplicated. To pull InstaScan findings back up in the Vulnerabilities tab, search for finding.isInstaScan: TRUE, click the InstaScan summary card, or look for the InstaScan badge in the Sources column.
-
-Identify Applications Potentially Impacted by NGINX2Root with Qualys TotalAppSec
-
-CSAM and VMDR show where vulnerable nginx is installed. TotalAppSec answers the question application security teams need answered next: which web applications and APIs are served through it, and who owns them.
-
-Discover the full application attack surface. TotalAppSec continuously discovers web applications and APIs across internet-facing and internal environments, on premises and in the cloud, including unknown, forgotten, shadow, and rogue applications. It builds a unified inventory by integrating with Qualys EASM and CSAM and with API sources such as Postman and MuleSoft.
-
-Detect vulnerable nginx in front of your applications. TotalAppSec includes the following detections for the five NGINX2Root CVEs:
-
-QID
-
-Detection Title
-
-CVE
-
-520442
-
-Nginx Integer Underflow
-
-CVE-2026-123007
-
-520441
-
-Nginx Use After Free
-
-CVE-2026-123633
-
-520443
-
-Nginx Use After Free
-
-CVE-2026-123634
-
-520444
-
-Nginx Use After Free
-
-CVE-2026-121810
-
-520445
-
-Nginx Use After Free
-
-CVE-2026-113425
-
-520446
-
-Nginx Denial of Service
-
-CVE-2026-118899
-
-520447
-
-Nginx NULL Pointer Dereference
-
-CVE-2026-120993
-
-520448
-
-Nginx Integer Underflow
-
-CVE-2026-125283
-
-520449
-
-Nginx Insufficient Validation
-
-CVE-2026-123640
-
-520450
-
-Nginx Client Certificate Bypass
-
-CVE-2026-120967
-
-These QIDs are version-based: they report that the nginx version identified for the target application falls in an affected range. A detection marks an application for investigation"

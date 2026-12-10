@@ -1,5 +1,94 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
 bc9a9847d729,bc9a9847d729,2026-12-09 20:32 UTC,"Policy, Legal & Compliance",,Databreaches.net,Data Security Posture Management,Article,"Kansas attorney general settles data breach lawsuit with Baker University for $50,000",https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/,Tim Carpenter reports: Attorney General Kris Kobach said Wednesday a lawsuit against Baker University for unreasonably delaying notice of a 2024 ransomware attack affecting more...,"Tim Carpenter reports: Attorney General Kris Kobach said Wednesday a lawsuit against Baker University for unreasonably delaying notice of a 2024 ransomware attack affecting more than 34,000 people has been settled for a minimum penalty of $50,000. Kobach said the sanction could grow to $75,000 if a court found the Baldwin City college failed to..."
+4bbcd0531704,4bbcd0531704,2026-12-09 19:30 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Compliance Management; Endpoint Security; Threat Intelligence; Email and Collaboration Security,Article,CMMC Change Control: Block Attacks Without Delay | Huntress,https://www.huntress.com/blog/cmmc-change-control,ESPM Attack Reduction Huntress Managed ESPM Attack Reduction shows which commonly abused Windows functions each user never uses,"Defense contractors want to stop new attacks fast. But NIST SP 800-171, required for CMMC assessments, also requires them to ""track, review, approve or disapprove, and log changes"" (3.4.3). How do you block an attack today without breaking change control? Pre-approve system changes that improve security.
+
+You Already Pre-Approve Security Changes
+
+Your organization already allows dynamic changes that mitigate threats. Blocking traffic from confirmed attacker infrastructure is routine at the network, application, and endpoint layers:
+
+Next-generation firewalls block known malicious IP addresses using vendor-maintained lists, including Palo Alto Networks built-in External Dynamic Lists, the Fortinet FortiGuard IP Reputation Database, Cisco Security Intelligence feeds from Talos, Check Point ThreatCloud and IoC Feeds, Juniper SecIntel, the SonicWall Botnet Filter, WatchGuard Botnet Detection, and Sophos Active Threat Response.
+
+Email services screen senders by IP reputation before a message reaches a user. Microsoft 365 Exchange Online Protection passes every incoming message through connection filtering, ""which checks the sender's reputation,"" and rejects most spam at that point. Gmail treats messages from blocklisted IP addresses as more likely to be spam and tracks the IP reputation of each sending server.
+
+Microsoft Defender for Endpoint blocks malicious IPs and URLs using a threat intelligence set managed by Microsoft.
+
+Your change control board doesn't approve each IP range that's added to your firewall's block list or each sender your mail service rejects. Vendors see more confirmed attacker activity than any single organization, so these changes are delegated to them.
+
+How Huntress Does It
+
+Several Huntress products provide protections or configurations that can be reviewed and approved before they are applied.
+
+Adversary Infrastructure
+
+Adversary Infrastructure is part of Huntress Managed ITDR for Microsoft 365. When the Huntress SOC confirms the hosting, relay, or proxy infrastructure behind a compromise in one tenant, Huntress adds that infrastructure to a blocking Conditional Access policy in every opted-in tenant. Each campaign gets its own named location in Entra ID, labeled ""[HUNTRESS].""
+
+A range qualifies only if it is data center or hosting space, has zero legitimate logins across the Huntress fleet, and has confirmed reports from at least two unrelated partners. A second engineer reviews each nomination, and new campaigns deploy to Huntress canary tenants first. Huntress checks every tenant daily, repairs drift, and updates ranges as attackers rotate.
+
+ESPM Attack Reduction
+
+Huntress Managed ESPM Attack Reduction shows which commonly abused Windows functions each user never uses. It disables those functions only for users who don't use them and keeps them for users who do, so the change can be pre-approved.
+
+ISPM Security Controls
+
+Huntress Managed ISPM tests each Microsoft 365 tenant against a Huntress-maintained identity security framework. Each Security Control checks one setting in Entra ID, Exchange Online, SharePoint and OneDrive, or Teams against a recommended value, and carries an impact rating that explains what changes when the configuration is deployed. Pre-approving low-impact controls closes configuration gaps quickly and reserves change review for configurations that could affect users.
+
+Pre-approving security-focused changes
+
+The Huntress Security Operations Approvals (SOA) document now includes a Pre-Approved Changes section. It allows organizations to pre-approve time-sensitive changes meeting two conditions:
+
+The change further restricts functionality; it never relaxes it.
+
+The change improves security in response to a documented threat.
+
+The section's approval table currently covers the following changes:
+
+Topic
+
+Proposal
+
+Accepted
+
+Conditions
+
+ITDR Adversary Infrastructure
+
+[SERVICE PROVIDER] is approved to deploy and update Conditional Access policies to block Microsoft 365 sign-ins from IP ranges Huntress has confirmed as attacker infrastructure.
+
+Yes
+
+ESPM Attack Reduction
+
+[SERVICE PROVIDER] is approved to enable Huntress Attack Reduction controls that disable unused endpoint features.
+
+Yes
+
+List any exempt users
+
+ISPM Security Controls
+
+[SERVICE PROVIDER] is approved to deploy Low Impact Microsoft 365 security configurations as they become available.
+
+Yes
+
+Medium or High impact configurations are still subject to change control review and approval
+
+How it supports NIST SP 800-171
+
+The Huntress capabilities listed above contribute to these NIST SP 800-171 requirements and assessment objectives:
+
+3.13.1[c]: communications are monitored at the external system boundary. Each sign-in blocked by an Adversary Infrastructure policy produces an incident report and an Entra ID sign-in log entry.
+
+3.13.1[e]: communications are controlled at the external system boundary. The Conditional Access policy denies sign-ins from confirmed attacker ranges.
+
+3.4.3: track, review, approve or disapprove, and log changes to organizational systems. With pre-approvals in place for Huntress security improvements, changes can still be tracked and logged in each dashboard (ITDR, ESPM, ISPM).
+
+3.4.4: analyze the security impact of changes prior to implementation. Huntress analyzes each Adversary Infrastructure policy before it ships: zero legitimate logins across the fleet, reports from two unrelated partners, a second engineer's review, and a canary tenant rollout. Your team can review the impacts of ESPM Attack Reductions and ISPM Security Controls before deploying them as part of a pre-approved change.
+
+3.4.6[a]: essential system capabilities are defined based on the principle of least functionality. Each ESPM attack reduction shows whether any user needs the Windows function.
+
+3.4.6[b]: the system is configured to provide only the defined essential capabilities. Disabling a Windows function for users who don't need it limits the system to essential capabilities.
+
+Learn more about how Huntress helps you achieve and maintain CMMC compliance."
 73234b7e19b4,73234b7e19b4,2026-12-09 14:52 UTC,"Policy, Legal & Compliance",,Databreaches.net,Other/General,Article,One Hold Fixed This Cybersecurity Law. Senate Democrats May Make That Harder.,https://databreaches.net/2026/12/09/one-hold-fixed-this-cybersecurity-law-senate-democrats-may-make-that-harder/,"They get that protection only if they encrypt the material end-to-end, lock down employee access and","Christopher Soghoian writes: Last week, the President quietly signed one of the toughest cybersecurity laws on the books. The Safe Cloud Storage Act shields cloud computing companies that store child sexual abuse evidence for police from lawsuits and prosecution. They get that protection only if they encrypt the material end-to-end, lock down employee access and..."
 4af9ce9b45eb,4af9ce9b45eb,2026-12-08 12:00 UTC,"Policy, Legal & Compliance",,CISA Advisories,Vulnerability Management; Server & Workload Protection; Identity Security Posture Management,Article,CISA Malcolm,https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02,"View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak...","View CSAF
 
@@ -2193,7 +2282,6 @@ To learn more, read Quantum deadlines are here. Meet Orca’s new tools for PQC 
 About the Orca Cloud Security Platform
 
 Orca is the leading independent Cloud, Code, AI, and Runtime security solution. The Orca Platform gives security teams full visibility and risk-based prioritization across their cloud estate, including the cryptography that underpins it, so they can focus on the risks that matter most. Want to see where your quantum risk lives? Schedule a personalized 1:1 demo with one of our experts."
-c49e1e652aad,7dbf4c61b442,2026-12-03 19:31 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Hamilton (NYSE:BAH) Jumps 12% as NSA Urges Swift Move to Post-Quantum Cryptography,https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0c4TXhVbDBFNjBNT1Exd21PY0NIclVTcm9YZWNnSlR4TXdqR0tNU3NuZU52WEN1UllzX3V3eld2OGlLVURDQjZsbm1CUU5XN0REMkhycXM2b2wxRy12RExOSS0wMTd3Z18wT2w5ZjQzaGExYlcwaGVzUk9WQmNqYkVFV3dwSDl4NE9UYUVBNEh6TFZ3d3lGTDN3OUJuX04zZ2haak5WVWlvUXdGa0FpNGhHYm4taWUwdkJlbzVSU0tJM2s?oc=5,,
 4ca6bcb5c5bc,4ca6bcb5c5bc,2026-12-03 19:07 UTC,"Policy, Legal & Compliance",,Wired Security,AI Security,Article,How to Understand the NSA’s and Big Tech’s AI Encryption Warnings,https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/,"Instead, it suggests that the frontier AI firms may have found and privately demonstrated progress toward breaking the same encryption systems that were already understood to be...","Read the warnings from the National Security Agency and tech firms in recent days about the vulnerability of certain encryption systems to AI-accelerated code-breaking, and it’s possible to come away with a sense of impending doom measuring anywhere from a mere Y2K to a panic-inducing Defcon 1. The real threat level, as is often the case in the fog of vague, technical, and contradictory cybersecurity alerts, is somewhere in between.
 
 This much is clear: The looming fear of future quantum computers breaking much of the world’s encryption has been superseded by the risk that AI-accelerated techniques will do so significantly earlier, and everyone responsible for overseeing and implementing those systems—the entire tech world, in other words—will have to reckon with that new reality.
@@ -4018,7 +4106,6 @@ Borja is a Security Assurance Manager for AWS in Iberia. He has a bachelor’s d
 As a result, the NCSC is exploring how it can modernise the way its external services are designed, delivered and developed. We want to create an operating model that enables NCSC services to achieve greater impact, reach more organisations, respond more quickly to changing threats and technology, and make better use of the capabilities that exist across the cyber security industry.
 
 CORNERSTONE is a multi-year project to develop a more scalable relationship between the NCSC and industry, with each focusing on where it can add most value. Our ambition for CORNERSTONE is not simply to outsource services currently run by the NCSC; we want to make our services more impactful, accessible and adaptable. This will allow the NCSC to focus on those areas where it brings unique insight as the national technical authority for cyber security."
-951e74b0f30c,041942e8548e,2026-11-24 06:10 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,Compliance Management,Article,2026 KPMG Global Chief Ethics and Compliance Officer Survey,https://news.google.com/rss/articles/CBMifEFVX3lxTFBsd1hPZk9xNzRNekRPWEkwb3RZazcxdGxwQ2l6S2FzYlczcncyY3JaMV9OQVR4UU1HYXpCaHZrb2tOaU1pM1NyM1hVOWpJYi15SGxIUmJXN0taVDNfT3FfbmpuZGJiTGE4VUNJelpVQ2gzYXZLdXljNFZKbGk?oc=5,,
 5dec43511c3e,5dec43511c3e,2026-11-23 18:27 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,Compliance Management,Article,Stay prepared and compliant with DORA: Resilience is the new standard,https://news.google.com/rss/articles/CBMivAFBVV95cUxOVVhEOXhsN1pqRTlCRWFVNVNzbFkxYkhScDNLQm5mWW5jVFZnWEVOZzVMeWdVRVQxVzhKdkpBaC1jUHVFM2MxWWpObVRCVEVscHBZYkRoelhZVy04UUZ5SzJBdlNLRGN6ZlVyczJ1QWZxTjFPaWZnbXZ1YVY5Tlo4MThVM0lVdUlsYXY4dWFaRHA4LXF3Z3p3czJJaTM4Tnlydl92eU9aUzBFdHJydGZ4SnhVV2ZSMm56aG5DOQ?oc=5,,
 bdb9b0086a77,bdb9b0086a77,2026-11-23 15:00 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Data Security Posture Management; Identity Security Posture Management,Article,Huntress EU Data Hosting: What Phase 1 Means,https://www.huntress.com/blog/eu-data-hosting,"A first step: ingesting product data in the EU We've already kicked off our EU data hosting initiative, and we're halfway through Phase 1, which will continue through the end of...","For some organizations, EU data hosting is a requirement before they can choose a security partner. For others, it may not be required, but is strongly desired. Huntress has gained a significant number of partners and customers in Europe over the last three years, and we're incredibly grateful for their feedback on data hosting and how we can tailor our platform for their unique needs.
 
@@ -5318,5 +5405,4 @@ In the CERT-FR technical notice, the French Cyber Crises Coordination Center (C4
 
 This attribution does not include the cyber-attack on the French Blood Service (EFS) that occurred in early November."
 9d4fbff61bd4,9d4fbff61bd4,2026-11-10 09:00 UTC,"Policy, Legal & Compliance",,OpenAI Blog,N/A,Article,Closing the AI guidance gap in education,https://openai.com/index/closing-ai-guidance-gap-education,,
-424a8a882df4,424a8a882df4,2026-11-10 08:00 UTC,"Policy, Legal & Compliance",Deloitte,Google News: Deloitte,Compliance Management,Article,10 Companies Hiring Risk and Compliance Professionals,https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2drX1RZVDlHMWtUeDA5ZjJtQmhqcHlPRDZzYUZta1JrZC1DdFZGN0hRekQyMDc0N0k3Xzk5VmxNLXYwM1FvUUpPMjYzU2lDZmlscS1hbHNmdmRhcFpWdDBCUmJac1Z4U09LdlRVeHR5M3lsSDdVeGwycFB3U3k5ZG41bw?oc=5,,
-ee1ecf6ec03e,ee1ecf6ec03e,2026-11-10 03:38 UTC,"Policy, Legal & Compliance",Cloudflare,Cloudflare skills (commits/main),Other/General,Article,Point workers-best-practices Vitest guidance at @cloudflare/vitest-pl…,https://github.com/cloudflare/skills/commit/c9a7335f7e82b701108d4bdb17d7fbaab163cbd2,com/workers/testing/vitest-integration/migration-guides/migrate-to-vitest-plugin/index,"**Check**: test setup uses `@cloudflare/vitest-plugin` (it replaced `@cloudflare/vitest-pool-workers`; see [Migrate to Vitest plugin](https://developers.cloudflare.com/workers/testing/vitest-integration/migration-guides/migrate-to-vitest-plugin/index.md)). Tests cover nullable returns (e.g., KV `.get()` returning `null`)."
+424a8a882df4,424a8a882df4,2026-11-10 08:00 UTC,"Policy, Legal & Compliance",PwC,Google News: PwC,Compliance Management,Article,10 Companies Hiring Risk and Compliance Professionals,https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2drX1RZVDlHMWtUeDA5ZjJtQmhqcHlPRDZzYUZta1JrZC1DdFZGN0hRekQyMDc0N0k3Xzk5VmxNLXYwM1FvUUpPMjYzU2lDZmlscS1hbHNmdmRhcFpWdDBCUmJac1Z4U09LdlRVeHR5M3lsSDdVeGwycFB3U3k5ZG41bw?oc=5,,

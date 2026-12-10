@@ -1,21 +1,5 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-9a2a3d205d46,9a2a3d205d46,2026-12-08 16:29 UTC,Business & Industry News,,SecurityWeek,AI Security,Article,Kora Security Emerges From Stealth Mode With $20 Million in Funding,https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/,"Founded in July 2026 by Israel’s Talpiot program and Unit 8200 veterans Gal Sela (CEO), Omer Efroni (CPO), and Dor Attias (CTO), Tel Aviv-based Kora has forward-deployed...","Applied AI cybersecurity startup Kora Security has emerged from stealth mode with $20 million in seed funding to build, deploy, and manage agents for enterprise security teams.
-
-The investment round was led by Team8 and Striker, with additional support from multiple high-profile angel investors.
-
-Founded in July 2026 by Israel’s Talpiot program and Unit 8200 veterans Gal Sela (CEO), Omer Efroni (CPO), and Dor Attias (CTO), Tel Aviv-based Kora has forward-deployed engineers alongside customers’ security teams and builds AI agents for each enterprise’s own stack.
-
-Its engineers identify the most pressing issues each enterprise faces, then build agents that run end-to-end on Kora’s platform. The agents are continuously fine-tuned, their actions logged, and they are moved to better models when they arrive.
-
-Additionally, Kora builds evaluation and reinforcement learning (RL) environments for frontier labs and security vendors, helping with the evaluation and training of AI models.
-
-The company has over 25 employees and has already deployed AI solutions for organizations across the financial services, healthcare, manufacturing, transportation, and technology sectors.
-
-Advertisement. Scroll to continue reading.
-
-“The next breakthrough in cybersecurity won’t come from building more AI agents. It will come from making AI accountable for real security outcomes,” said Sela.
-
-“Security teams need a partner that builds around how they actually work, runs it in their environment and answers for the results. That’s what we built Kora to be – the first applied AI company entirely dedicated to security,” Sela added."
+b9bd8553771e,b9bd8553771e,2026-12-09 12:42 UTC,Business & Industry News,Secureworks,Google News: WWT,N/A,Article,"TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",https://news.google.com/rss/articles/CBMiigJBVV95cUxQX181cDZjcFhTUVVkaGtrOHlHUEhGcVlfLWJ5NlJIc29UN2xlUDBJbHBTdUJkU0ZzcXNGbHdkNzJqZ1l4NmZWVkxjeXlUQXBPQkJiajctZEpGU0toQXZINnpWRUt6bTZER3JjZVpEem1DSXRWeHRwWWxzTGZCUFp6ZHE0eGNlSl96b3FNVk1PUFpBRGhuazFjV2xvUGRjREdIc2k2c201LUZLRWlSVnZUQnVpMlcxQWpraFotbUdQakYxVGlSbzB6WS1MYXhKc3BiUDd3d1lqVkdqYjVmYmFPbGdYNmNDQkVQclI1Y3FNVmduSm1QcUtHM2lRU1Q1NFJURnVjeUhkTzUyZw?oc=5,,
 dc568c3e2eb5,dc568c3e2eb5,2026-12-08 16:06 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,"Accenture fires Americas CEO over undisclosed relationship, names replacement",https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVkxaWs3aWZoVndtdzlmM0d3aTk1SGtMS3ktS1dkUTRUTVFoUUFNZnVZU0xXSnZYU1JpT1RaQmVYZ1paRnpmVlJFTUVBTXNfaE5wV21WLUN2QVdTM25aa2hTV3JGNlFZVzBtWFBCdnd4azVyZlJGQ0IxcnV0WS14T1pTUm56alBkRE5aUWV0cWtMVF9zb3ZNYTVWdnZUa1lBdG11OUlfbnBqVVR3QUJkRktyZ9IBuAFBVV95cUxNNkFqaFRVWkhxdmdRY0tnX3g0VklBYlBxdkVIUC1MS0Q5clBTMHAyb2JEQk9BRVZ4T3YxeHpOSGFBVjY0X0JtMTNDaXhTMEMzRWIzWll5bllZQmZIUFdIRmYzVkxRaDJDel9uajg4YVFhQlZocFRwLWozbGdfMnhaUUlxZmRDVkk4R3dkM1IzWGdyRmktbF9LSVp5WmxLbVo5WF93cnVSUEJ6dVFiS2pWVkFIaHRqeG04?oc=5,,
 e815c15467d5,e815c15467d5,2026-12-08 12:00 UTC,Business & Industry News,,CISA Advisories,Vulnerability Management,Article,Hitachi Energy RTU500 series CMU,https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03,Exploiting this vulnerability may result in sensitive memory disclosure and denial of service,"View CSAF
 
@@ -2192,71 +2176,6 @@ Proofpoint, Inc. is a global leader in human and agent cybersecurity, securing h
 Connect with Proofpoint on LinkedIn
 
 Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S. and/or other countries. All other trademarks contained herein are the property of their respective owners."
-9d7153cd2620,9d7153cd2620,2026-12-03 00:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike Blog,Endpoint Security; AI Security; Code Security,Article,CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security,https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/,"In 2025, CrowdStrike acquired Pangea to strengthen its AI security portfolio, and in November 2026, CrowdStrike announced agreements to acquire Fiddler for AI agent...","CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for both Growth and Innovation among all vendors evaluated.
-
-“Its leadership reflects strong growth performance, the scalability of its unified Falcon architecture, and its ability to rapidly translate emerging customer requirements into new security capabilities,” Frost & Sullivan says of CrowdStrike.
-
-The endpoint is now agentic: humans, applications, and AI agents work side by side, and adversaries move across it faster than security teams can detect them. AI agents and coding assistants now execute scripts, touch files, and open network connections with user privileges, and much of their activity resembles malicious behavior. Supply chain attacks can introduce risk before code executes, whether a developer or an AI coding assistant installs the package.
-
-We believe this recognition reflects CrowdStrike’s sustained investment in AI-native protection, an early commitment to agentic endpoint security, and the power of the Falcon platform.
-
-Leading on Both Axes of the Frost Radar
-
-The Frost Radar benchmarks vendors on two indices. The Growth Index reflects a company’s growth performance and its ability to expand with customers, and the Innovation Index reflects how well it translates research and development into capabilities that address emerging needs. CrowdStrike scored highest on both.
-
-On innovation, Frost & Sullivan recognized CrowdStrike’s investment in capabilities such as CrowdStrike® Charlotte AI™ and CrowdStrike Falcon® Guardian ahead of established customer demand, particularly around AI-driven threats and shadow AI. In 2025, CrowdStrike acquired Pangea to strengthen its AI security portfolio, and in November 2026, CrowdStrike announced agreements to acquire Fiddler for AI agent observability and Dreadnode for automated AI security testing.
-
-As Frost & Sullivan notes, this approach “positions CrowdStrike to accelerate innovation, translate emerging security challenges into practical capabilities, and continuously strengthen endpoint protection through cross-domain intelligence and automation.”
-
-On growth, Frost & Sullivan noted that CrowdStrike’s established endpoint security offering “provides a foundation for its broader growth pipeline.” Customers can extend existing CrowdStrike Falcon® platform deployments into cloud, identity, browser, SaaS, AI, and software supply chain security on the same architecture, without deploying another sensor or console.
-
-Layered AI Detection Built for the Agentic Endpoint
-
-Frost & Sullivan highlighted how CrowdStrike’s foundation in AI-native endpoint detection and response has evolved: “CrowdStrike’s Falcon platform offers multiple detection layers, combining a primary on-sensor ML model with smaller, specialized models capable of operating offline.”
-
-The lightweight Falcon sensor captures granular runtime telemetry that informs AI-powered indicators of attack (IOAs) alongside behavioral detections. This telemetry captures the actions taken on the endpoint, whether by an employee, adversary, or AI agent. Cloud-scale models add analytical capacity and faster updates, and signal composition correlates events and detection outputs to expose complex attacks.
-
-AI agents are a new kind of actor on the endpoint. They run with user privileges, touch many files and data stores, and can behave in non-deterministic ways. Security must understand who or what acted and the intent behind it. Falcon Guardian, CrowdStrike’s AI detection and response (AIDR) solution, runs on the same Falcon sensor to identify agentic processes.
-
-As Frost & Sullivan explains, “Through Falcon Guardian, this context connects an AI agent’s prompt to the processes, file activity, and network connections it produces on the endpoint.” Teams can separate authorized AI behavior from malicious execution, cut false positives, and catch agent-specific patterns, with a record of what an agent did and what it was told to do.
-
-Key Falcon platform endpoint security capabilities include:
-
-Protect every endpoint with one Falcon sensor: The Falcon platform protects Windows, macOS, Linux, iOS, and Android devices and gives teams runtime visibility into what users, software, and AI agents do on each one.
-
-Stop advanced endpoint attacks: AI-powered IOAs and behavioral AI detect and stop ransomware, malware-free attacks, and hands-on-keyboard activity as they unfold.
-
-Secure AI agent activity at runtime: Falcon Guardian discovers approved and unknown AI agents, enforces AI governance policy, and detects prompt injection and malicious skills without another endpoint sensor or console.
-
-Stop software supply chain attacks at download: Real-Time Supply Chain Attack Protection blocks malicious npm and PyPI packages before embedded code can run, whether a person or an AI agent pulls them.
-
-One Unified Platform with Built-in Intelligence
-
-Frost & Sullivan noted that the Falcon platform’s “unified architecture enables endpoint telemetry and behavioral analytics to support capabilities across these adjacent domains, leveraging a shared data layer, detection engine, and response orchestration infrastructure.” A unified event schema and cloud correlation engine enrich every detection with cross-domain context. If an AI agent acts using a human or workload identity, interacts through the browser, and reaches cloud resources, the Falcon platform brings that context together at the endpoint.
-
-Every detection makes the platform smarter. CrowdStrike Falcon® Adversary OverWatch™ threat hunting spans tens of millions of endpoints and incident response findings feed back into models and preventive controls so coverage keeps expanding. Operating within customer-defined bounded autonomy, Charlotte AI triages detections with over 98% accuracy, measured against the decisions of CrowdStrike Falcon® Complete managed detection and response (MDR) experts, eliminating more than 40 hours of manual work per week on average.1 Analysts move from hands-on triage to oversight of automated response, keeping human judgment for policy, governance, and critical decisions.
-
-CrowdStrike makes it easy to adopt this coverage. CrowdStrike Falcon® Flex consolidates modules under a single agreement, Falcon Plus Bundles simplify adoption for mid-market teams, and cloud marketplace availability lets customers apply existing cloud commitments to security.
-
-Securing the Agentic Endpoint Where Modern Work Happens
-
-The endpoint is the enforcement point where people and AI agents now operate side by side, and adversaries are moving faster to exploit it. We believe CrowdStrike’s recognition as a Leader in the 2026 Frost Radar™: Endpoint Security affirms the strength of the Falcon platform: one lightweight Falcon sensor, one console, layered AI detection, and intelligence that compounds with every endpoint protected. As adversaries and AI reshape the threat landscape, CrowdStrike will keep translating what we see on the front lines into customer protection.
-
-Availability and licensing vary by Falcon module. Contact CrowdStrike for details on the capabilities included in your subscription.
-
-Additional Resources
-
-Read the 2026 Frost Radar™: Endpoint Security.
-
-Learn more about CrowdStrike Falcon endpoint security.
-
-Learn how CrowdStrike Falcon Guardian defines the next generation of AI security.
-
-See how CrowdStrike extends endpoint security to stop software supply chain attacks.
-
-Source: Frost & Sullivan, Frost Radar™: Endpoint Security, 2026
-
-1 Calculated by multiplying the average number of alerts triaged by Charlotte AI by a 5-minute triage time per alert as estimated by the Falcon Complete team. Individual results may vary based on factors such as total alert volume."
 d000e2d8ad16,d000e2d8ad16,2026-12-02 17:52 UTC,Business & Industry News,,Wired Security,Other/General,Article,They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway,https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/,"The autopsy found seven gunshot wounds, several of them from behind","On the evening of March 16, 2023, a 15-year-old girl was doing her makeup in her bedroom at her home outside Casa Grande, Arizona, when she heard gunshots outside. She looked out the living room window and saw a man standing over and pointing his gun at another man lying on his stomach outside her house, according to a deposition. She turned and ran to her room. Then, she later testified, she heard more shots.
 
 The man on the ground was 36-year-old Micheal Obregon, a family friend. According to court records, the man with the gun was sheriff’s deputy Brady Gibson, who had stopped Obregon minutes earlier for running a stop sign on an unplated dirt bike. Obregon got off his bike, exchanged words with the deputy, and then ran for it but tripped. Gibson later testified that as he climbed onto Obregon's back to cuff him, Obregon pulled a gun. Gibson scrambled backward and opened fire. The autopsy found seven gunshot wounds, several of them from behind.
@@ -2742,8 +2661,8 @@ Goldman Sachs & Co. LLC and Morgan Stanley acted as lead book-running managers f
 A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.
 
 Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."
-92befa503dd2,161eec81cab5,2026-11-19 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,Versa Named to 2026 Deloitte Technology Fast 500 for Revenue Growth,https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3MyUWZudk5nMnFYQnZ5Y2RtdXpWTTNXWWJpNnc3LVpTcW1vYXlrQW1CVHZfamxGbWJIZDVuR1A2VXp5bm9TcFpFeHA4dXplVFVuWk5ZV2NPbFdIXzBEbmkybVpYeXJsdjZnQmtqVmVlSS1IdjJLYk1jZk9PbUJLaDF3REJyaV9BWHdfaFBBVzhhdjJ2dGZPc2NFcTRic25iZ1NNWWMtSHBkZw?oc=5,,
 826efed73862,826efed73862,2026-11-19 08:00 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,Accenture secures $10M IRS CADE2 Data & Platform Engineering (DPE) Database Support task,https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVk2bUtIXzJrQVNLc3h5MkNuWURrOEZ6S2p4a0VNUnNXUllIemQ1cEQzNHhqR29FTWpTU3VCRy1HVDZJei1zMEFRN1JvSkVYTmxpaUNQelZ4WHh4bDl6cjlGUVV0U1dYWTNwOUtCRktGZmlxV0tzYzBFcW1RVUhxVWs3ZFJpdU41bGlPeS1YREFJY2laanZJUHNkQ1hkTExCTG1QcWpsSnNhSXRx?oc=5,,
+92befa503dd2,161eec81cab5,2026-11-19 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,Versa Named to 2026 Deloitte Technology Fast 500 for Revenue Growth,https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3MyUWZudk5nMnFYQnZ5Y2RtdXpWTTNXWWJpNnc3LVpTcW1vYXlrQW1CVHZfamxGbWJIZDVuR1A2VXp5bm9TcFpFeHA4dXplVFVuWk5ZV2NPbFdIXzBEbmkybVpYeXJsdjZnQmtqVmVlSS1IdjJLYk1jZk9PbUJLaDF3REJyaV9BWHdfaFBBVzhhdjJ2dGZPc2NFcTRic25iZ1NNWWMtSHBkZw?oc=5,,
 161eec81cab5,161eec81cab5,2026-11-18 08:00 UTC,Business & Industry News,Deloitte,Google News: Deloitte,N/A,Article,VulnCheck Ranks No. 105 on Deloitte Technology Fast 500 With 671% Revenue Growth,https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTFhfVl8tNnhvQ1FuSHpVd3JHRUNKa3JiY0Z1LXpSQUpKMHdTckNqYjVaNTdsclctSW1jY19vbTB0b1ZlbFkwZlFDanNyUzBVX3FObEJXcU04OFJUdFBpRWF5TUtPNUkxNW9naDVWV0lXRFVWYnA3M25jaVkwTXZTb3Zsb1JRdUUySEtmbm8xUnBwRjNidHF2OVJSanphNlhwcHZGaFdiT2hDTW9lUW5jc0JxeUxlQW1N?oc=5,,
 eedddd223b55,eedddd223b55,2026-11-18 00:00 UTC,Business & Industry News,Anthropic,Anthropic News,AI Security,Article,Anthropic prices initial public offering,https://www.anthropic.com/news/anthropic-prices-initial-public-offering,The offering is being made only by means of a prospectus,"Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share. The offering consists of 980,000,000 shares of Class A common stock, 956,351,354 of which are being sold by Anthropic and 23,648,646 of which are being sold by certain selling stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders.
 
@@ -3200,12 +3119,3 @@ Read More HERE.
 
 Categories: Threat & Attack Simulation"
 60ab8387c4b3,60ab8387c4b3,2026-11-10 08:00 UTC,Business & Industry News,NCC Group,Google News: NCC Group,N/A,Article,"NCC Group Appoints Guy Ellis as CEO, Andy Beaver as Interim CFO",https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd2VxcFNpa3FvYzhPaUw0QjlzV2pramJFYTE0dWlkZFUyTDhCekRHLW0wTk9SdjhXOVdxR08wenM5MVE3MWtzRzZZRjB1NS04clRITkZBN3FlZGNzWVZib0xCVWtNX1M2b0xIRUpPLUhxMV90TUFRVFprMlhqQ3RrOFUwb1VCbU93MDMzRVlKT1Y0UTFNYUM2NjZKN1pDc1k0ZVVud2x5UUxXYnBCVmRhLXlwM19nVFkzb21ZXzRaRkh0QUpJTHcwYlhFb2E4TDBzMlBfNFVkTQ?oc=5,,
-b2edc4b90f62,b2edc4b90f62,2026-11-10 00:00 UTC,Business & Industry News,Anthropic,Anthropic News,AI Security,Article,Anthropic launches roadshow for proposed initial public offering,https://www.anthropic.com/news/roadshow-launch,"Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock","Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.
-
-The proposed offering consists of 825,000,000 shares of Class A common stock. Of these, 801,351,354 shares are being offered by Anthropic and 23,648,646 shares are being offered by certain existing stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders. Anthropic also expects to grant the underwriters a 30-day option to purchase up to an additional 123,750,000 shares of its Class A common stock.
-
-The initial public offering price is expected to be between $70.00 and $78.00 per share. Anthropic has applied to list its Class A common stock on the Nasdaq Global Select Market under the symbol “ANT.”
-
-The proposed offering will be made only by means of a prospectus. Copies of the preliminary prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014.
-
-A registration statement relating to these securities has been filed with the U.S. Securities and Exchange Commission but has not yet become effective. These securities may not be sold, nor may offers to buy be accepted, prior to the time the registration statement becomes effective. Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction."

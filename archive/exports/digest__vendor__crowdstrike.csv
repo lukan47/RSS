@@ -155,6 +155,55 @@ Contact us to learn how we can help you defend against agentic attacks
 Tune in to the Adversary Universe podcast, where CrowdStrike reveals the threat actors behind the latest cyberattacks
 
 1 The recommendations are technology-agnostic, and the readiness targets are suggested starting points. Organizations should adapt them based on their risk appetite, operational requirements, and technology capabilities."
+8bdc4507871e,747ae08aa600,2026-12-09 00:00 UTC,Vulnerabilities & Patching,CrowdStrike,CrowdStrike Blog,Vulnerability Management; Threat Intelligence,Article,CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally,https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/,"What Attackers Are Doing After Exploitation Following exploitation, threat actors searched for ASP","Threat actors executed the observed exploitation via HTTP requests targeting the default ASP.NET WebAdmin page (default.aspx) that contained path-traversal sequences as well as injected VB.NET code in the URL path.
+
+What Attackers Are Doing After Exploitation
+
+Following exploitation, threat actors searched for ASP.NET machine keys. A threat actor with these keys can often re-access previously compromised environments via ViewState deserialization even after the impacted instance is patched.
+
+In some cases, threat actors also:
+
+Deployed web shells directly and via assembly loads
+
+Executed commands via the IIS worker process (w3wp.exe)
+
+Enumerated accounts and devices and queried cloud metadata
+
+Deployed malware including Cobalt Strike
+
+The pace and patterns of the commands suggest at least some threat actors are using AI assistance for their operations.
+
+Assessment
+
+Three things make this vulnerability attractive to threat actors:
+
+Exploitation requires no authentication without major prerequisites, and anyone who can reach the server can attempt it
+
+Public technical details and a POC that impacts default configurations are available, making exploitation trivial and widespread
+
+Exploitation can lead to machine key harvesting, offering re-access methods even when the vulnerability is patched
+
+Multiple actors have and will almost certainly continue exploiting CVE-2026-142748 in the immediate to medium term. This assessment is made with high confidence, as exploitation activity immediately began following the public POC and has already created widespread impact for the reasons listed above.
+
+Actors will therefore highly likely use stolen machine keys to regain access to IIS servers after organizations have patched CVE-2026-142748. This assessment is made with moderate confidence, as threat actors of many motivations, including targeted intrusion and eCrime, have historically used machine keys to maintain persistent access, and CrowdStrike Intelligence has observed actors harvesting these keys at scale via CVE-2026-142748 exploitation.
+
+Recommendations
+
+These recommendations can be implemented to help protect against the activity described in this report:
+
+Apply Microsoft’s patch for CVE-2026-142748 as soon as possible
+
+If patching is delayed, limit exposure and restrict internet access to the affected servers
+
+Hunt for instances of the w3wp.exe process unexpectedly spawning cmd.exe and for command lines targeting machine keys (machineKey or AutoGenKeys)
+
+Rotate any ASP.NET machine keys if CVE-2026-142748 exploitation occurs or is suspected, if applicable to your environment
+
+1 https[:]//msrc[.]microsoft[.]com/update-guide/vulnerability/CVE-2026-142748
+
+2 https[:]//www[.]slcyber[.]io/research/nemesiis
+
+3 https[:]//www[.]slcyber[.]io/research/nemesiis-writeup"
 2b1fb587602a,2b1fb587602a,2026-12-08 06:52 UTC,General Security News,CrowdStrike,Google News: Trellix,Endpoint Security,Article,Top 10 CrowdStrike Alternatives (Antivirus Software) in 2027,https://news.google.com/rss/articles/CBMidkFVX3lxTE9pZWlYMTJiVHQ0R0xnaF9fYTVpa2dQbk4xcEd3eDB5bFh5S2ZvSUVEMGdHTGNseGhOMVdLQU8zMThtNEhyQmszVmJXNEpRS3NtMk4zMGlXVXBoMUVfcUFNdGNfSHpaNG8yakJZWVZHeEt0Mm9iS2fSAXZBVV95cUxPaWVpWDEyYlR0NEdMZ2hfX2E1aWtnUG5OMXBHd3gweWxYeUtmb0lFRDBnR0xjbHhoTjFXS0FPMzE4bTRIckJrM1ZiVzRKUUtzbTJOMzBpV1VwaDFFX3FBTXRjX0h6WjRvMmpCWVlWR3hLdDJvYktn?oc=5,,
 3293b7383f6d,3293b7383f6d,2026-12-08 00:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike Blog,AI Security,Article,CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense,https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/,"AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted","Attackers are not waiting for defenders to catch up. AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted. Closing the gap requires answering fundamental scientific questions about how autonomous defense systems should work. This requires academic and industry partners to build together.
 
@@ -1418,71 +1467,6 @@ Falcon for IT automates the creation and ongoing maintenance of a CBOM, discover
 The PQC Readiness dashboard identifies assets and services that rely on quantum-vulnerable cryptography, including algorithms such as RSA, ECC, and DSA. Organizations can establish readiness baselines, understand the scope of their exposure, inform migration priorities, and track progress toward PQC adoption.
 
 Falcon for IT also automates technical inventory data collection to support reporting requirements outlined in OMB M-23-02 and National Security Memorandum 10 (NSM-10)."
-9d7153cd2620,9d7153cd2620,2026-12-03 00:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike Blog,Endpoint Security; AI Security; Code Security,Article,CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security,https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/,"In 2025, CrowdStrike acquired Pangea to strengthen its AI security portfolio, and in November 2026, CrowdStrike announced agreements to acquire Fiddler for AI agent...","CrowdStrike has been named a Leader in the 2026 Frost Radar™: Endpoint Security, earning the highest scores for both Growth and Innovation among all vendors evaluated.
-
-“Its leadership reflects strong growth performance, the scalability of its unified Falcon architecture, and its ability to rapidly translate emerging customer requirements into new security capabilities,” Frost & Sullivan says of CrowdStrike.
-
-The endpoint is now agentic: humans, applications, and AI agents work side by side, and adversaries move across it faster than security teams can detect them. AI agents and coding assistants now execute scripts, touch files, and open network connections with user privileges, and much of their activity resembles malicious behavior. Supply chain attacks can introduce risk before code executes, whether a developer or an AI coding assistant installs the package.
-
-We believe this recognition reflects CrowdStrike’s sustained investment in AI-native protection, an early commitment to agentic endpoint security, and the power of the Falcon platform.
-
-Leading on Both Axes of the Frost Radar
-
-The Frost Radar benchmarks vendors on two indices. The Growth Index reflects a company’s growth performance and its ability to expand with customers, and the Innovation Index reflects how well it translates research and development into capabilities that address emerging needs. CrowdStrike scored highest on both.
-
-On innovation, Frost & Sullivan recognized CrowdStrike’s investment in capabilities such as CrowdStrike® Charlotte AI™ and CrowdStrike Falcon® Guardian ahead of established customer demand, particularly around AI-driven threats and shadow AI. In 2025, CrowdStrike acquired Pangea to strengthen its AI security portfolio, and in November 2026, CrowdStrike announced agreements to acquire Fiddler for AI agent observability and Dreadnode for automated AI security testing.
-
-As Frost & Sullivan notes, this approach “positions CrowdStrike to accelerate innovation, translate emerging security challenges into practical capabilities, and continuously strengthen endpoint protection through cross-domain intelligence and automation.”
-
-On growth, Frost & Sullivan noted that CrowdStrike’s established endpoint security offering “provides a foundation for its broader growth pipeline.” Customers can extend existing CrowdStrike Falcon® platform deployments into cloud, identity, browser, SaaS, AI, and software supply chain security on the same architecture, without deploying another sensor or console.
-
-Layered AI Detection Built for the Agentic Endpoint
-
-Frost & Sullivan highlighted how CrowdStrike’s foundation in AI-native endpoint detection and response has evolved: “CrowdStrike’s Falcon platform offers multiple detection layers, combining a primary on-sensor ML model with smaller, specialized models capable of operating offline.”
-
-The lightweight Falcon sensor captures granular runtime telemetry that informs AI-powered indicators of attack (IOAs) alongside behavioral detections. This telemetry captures the actions taken on the endpoint, whether by an employee, adversary, or AI agent. Cloud-scale models add analytical capacity and faster updates, and signal composition correlates events and detection outputs to expose complex attacks.
-
-AI agents are a new kind of actor on the endpoint. They run with user privileges, touch many files and data stores, and can behave in non-deterministic ways. Security must understand who or what acted and the intent behind it. Falcon Guardian, CrowdStrike’s AI detection and response (AIDR) solution, runs on the same Falcon sensor to identify agentic processes.
-
-As Frost & Sullivan explains, “Through Falcon Guardian, this context connects an AI agent’s prompt to the processes, file activity, and network connections it produces on the endpoint.” Teams can separate authorized AI behavior from malicious execution, cut false positives, and catch agent-specific patterns, with a record of what an agent did and what it was told to do.
-
-Key Falcon platform endpoint security capabilities include:
-
-Protect every endpoint with one Falcon sensor: The Falcon platform protects Windows, macOS, Linux, iOS, and Android devices and gives teams runtime visibility into what users, software, and AI agents do on each one.
-
-Stop advanced endpoint attacks: AI-powered IOAs and behavioral AI detect and stop ransomware, malware-free attacks, and hands-on-keyboard activity as they unfold.
-
-Secure AI agent activity at runtime: Falcon Guardian discovers approved and unknown AI agents, enforces AI governance policy, and detects prompt injection and malicious skills without another endpoint sensor or console.
-
-Stop software supply chain attacks at download: Real-Time Supply Chain Attack Protection blocks malicious npm and PyPI packages before embedded code can run, whether a person or an AI agent pulls them.
-
-One Unified Platform with Built-in Intelligence
-
-Frost & Sullivan noted that the Falcon platform’s “unified architecture enables endpoint telemetry and behavioral analytics to support capabilities across these adjacent domains, leveraging a shared data layer, detection engine, and response orchestration infrastructure.” A unified event schema and cloud correlation engine enrich every detection with cross-domain context. If an AI agent acts using a human or workload identity, interacts through the browser, and reaches cloud resources, the Falcon platform brings that context together at the endpoint.
-
-Every detection makes the platform smarter. CrowdStrike Falcon® Adversary OverWatch™ threat hunting spans tens of millions of endpoints and incident response findings feed back into models and preventive controls so coverage keeps expanding. Operating within customer-defined bounded autonomy, Charlotte AI triages detections with over 98% accuracy, measured against the decisions of CrowdStrike Falcon® Complete managed detection and response (MDR) experts, eliminating more than 40 hours of manual work per week on average.1 Analysts move from hands-on triage to oversight of automated response, keeping human judgment for policy, governance, and critical decisions.
-
-CrowdStrike makes it easy to adopt this coverage. CrowdStrike Falcon® Flex consolidates modules under a single agreement, Falcon Plus Bundles simplify adoption for mid-market teams, and cloud marketplace availability lets customers apply existing cloud commitments to security.
-
-Securing the Agentic Endpoint Where Modern Work Happens
-
-The endpoint is the enforcement point where people and AI agents now operate side by side, and adversaries are moving faster to exploit it. We believe CrowdStrike’s recognition as a Leader in the 2026 Frost Radar™: Endpoint Security affirms the strength of the Falcon platform: one lightweight Falcon sensor, one console, layered AI detection, and intelligence that compounds with every endpoint protected. As adversaries and AI reshape the threat landscape, CrowdStrike will keep translating what we see on the front lines into customer protection.
-
-Availability and licensing vary by Falcon module. Contact CrowdStrike for details on the capabilities included in your subscription.
-
-Additional Resources
-
-Read the 2026 Frost Radar™: Endpoint Security.
-
-Learn more about CrowdStrike Falcon endpoint security.
-
-Learn how CrowdStrike Falcon Guardian defines the next generation of AI security.
-
-See how CrowdStrike extends endpoint security to stop software supply chain attacks.
-
-Source: Frost & Sullivan, Frost Radar™: Endpoint Security, 2026
-
-1 Calculated by multiplying the average number of alerts triaged by Charlotte AI by a 5-minute triage time per alert as estimated by the Falcon Complete team. Individual results may vary based on factors such as total alert volume."
 bffc61b6d930,bffc61b6d930,2026-11-26 05:15 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,Can CrowdStrike integrate Zscaler into a truly unified platform?,https://news.google.com/rss/articles/CBMirwFBVV95cUxPZldRenJ3QmFoV2lYX3RSQ0JFbzhMSzZQd1BiU1BpaDFrOHFqSV9BTmRFTDVNVWtJRmRPZkU2RGJEU0w3VXVNNDIzMUQydXpwZmRkcmlRaTMwelFxWUdPSE9VSTVnVmFVWFlXeUV1MElqbjRmSHpxT2RtX0NQVHJ3LUpWOXJrTGpxZ21uTFhNNjNIWV9VaDUzX0dnLUI1WmRaOVF5MklfTDkxTjRZZU9R?oc=5,,
 888c49c85b76,01a166578d5b,2026-11-23 15:15 UTC,General Security News,CrowdStrike,Infosecurity Magazine,AI Security; Network Security; Zero Trust Secure Access,Article,CrowdStrike to Acquire Zscaler in Record $44 Billion Deal,https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/,"The news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike’s Project QuiltWorks, an industry-...","Cybersecurity giant CrowdStrike has announced its intention to acquire cloud-based security firm Zscaler for approximately $43.9bn. If concluded, the transaction will represent the biggest ever acquisition in the cybersecurity market.
 
