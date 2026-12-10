@@ -1,4 +1,221 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+b3c0b763e7df,ef3fd1ed27a9,2026-12-10 12:14 UTC,Vulnerabilities & Patching,Fortinet,Bleeping Computer,Vulnerability Management; Network Security; Identity Security Posture Management; Server & Workload Protection,Article,Fortinet warns of critical FortiManager flaw exploited in attacks,https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/,"The network security company says that the ""vulnerability was found being exploited in the wild on FortiManager,” and provides a set of four attacker IP addresses: 166","Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer.
+
+The flaw is in the authentication mechanism of the administrative interface, which allows an unauthenticated attacker to execute code or commands through specially crafted HTTP or HTTPS requests.
+
+The network security company says that the ""vulnerability was found being exploited in the wild on FortiManager,” and provides a set of four attacker IP addresses:
+
+166.88.100[.]226
+
+13.193.195[.]208
+
+96.126.191[.]254
+
+107.149.105[.]246
+
+The Cybersecurity and Infrastrucure Security Agency (CISA) in the U.S. has added CVE-2026-147577 to its catalog of Known Exploited Vulnerabilities (KEV) earlier today, giving federal agencies until December 13 to address it.
+
+One file from the attacker dropped on compromised FortiManager devices is ‘/tmp/a_auth_keys.bak’. Fortinet did not explain the purpose of the file or its contents, or whether it is created directly or generated as a side effect of the exploitation activity.
+
+However, the company lists it as a clear indicator of compromise and suggests that administrators check for its presence using the command:
+
+diagnose system filesystem list tmp
+
+The CVE-2026-147577 vulnerability, which received a critical severity score of 9.6, impacts FortiManager and FortiAnalyzer versions 7.6.8, 8.0.1, and 8.0.2.
+
+The security issue was discovered internally by Fortinet Product Security team member Theo Leleu.
+
+Fixes are available in versions 8.0.3 or later and 7.6.9 or later. No virtual patch is available at this time.
+
+System administrators are advised to upgrade to the latest releases as soon as possible, as attacks are already underway.
+
+If an upgrade is not possible at this time, Fortinet recommends restricting administrative access to a list of trusted IP addresses using local-in policies, configuring trusted hosts for all administrator accounts, or disabling HTTP/HTTPS administrative access.
+
+BleepingComputer has contacted Fortinet to learn more about the exploitation activity, including when it started, the scale of attacks, and which activity clusters are involved. At the time of publishing, we had not received a response from Fortinet.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+VMware patches vCenter zero-day exploited in attacks since September
+
+InfraTrust report warns of exploited flaws in critical network infrastructure
+
+Hackers exploit Collabora RCE flaw to backdoor Nextcloud servers
+
+Cisco warns of new Secure Email Gateway zero-day exploited in attacks
+
+SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks"
+ea3a5ba91648,ea3a5ba91648,2026-12-10 16:00 UTC,General Security News,Fortinet,Fortinet Blog,Network Security; Endpoint Security; File Security; Vulnerability Management,Article,Keep FortiGate Protection Current with FortiGuard Services,https://feeds.fortinet.com/~/976513001/0/fortinet/blogs~Keep-FortiGate-Protection-Current-with-FortiGuard-Services,"Attackers, however, often exploit these same connections to deliver malware or redirect employees to malicious websites and sign-in pages","Most firewall policies let employees browse the web over HTTPS. Attackers, however, often exploit these same connections to deliver malware or redirect employees to malicious websites and sign-in pages. FortiGuard Security Services keep FortiGate Next-Generation Firewalls (NGFWs) up to date with the latest tools and threat intelligence, helping them detect and block malicious activity hidden in traffic that would otherwise be allowed.
+
+To help customers quickly identify and license the service bundle that provides these core firewall protections, we’ve renamed the FortiGuard Unified Threat Protection (UTP) Bundle the NGFW Service Bundle. It combines intrusion prevention, application control, advanced malware protection, and web and DNS filtering.
+
+How FortiGate Inspects Traffic and Detects Threats
+
+IP addresses and ports help firewalls decide whether to allow a connection. NGFWs can also identify the application being used, inspect traffic, and apply security policies based on what they find. Combining these capabilities with critical services enables policies to detect and block the latest threats within permitted traffic.
+
+Key service examples include:
+
+IPS inspects traffic for signs of exploitation and can block attempts before they reach vulnerable applications or systems.
+
+Application control identifies applications and enables teams to enforce policies for specific applications, even when those applications use common ports.
+
+Advanced malware protection uses antivirus, threat intelligence, and sandbox analysis to detect ransomware and other malicious files, including previously unknown malware.
+
+Deep packet inspection examines traffic beyond basic packet headers to analyze protocols and detect suspicious activity.
+
+Web and DNS filtering help block access to known phishing pages and malicious domains before users submit credentials or download harmful files.
+
+Encrypted traffic inspection allows FortiGate to examine content transmitted over encrypted connections for threats when SSL/TLS deep inspection is configured.
+
+How well such protections detect threats depends in part on how up to date the threat intelligence is. Attackers regularly register new phishing domains, modify malware, and exploit newly disclosed vulnerabilities. FortiGuard Labs continuously analyzes new and emerging threats and uses its findings to update its FortiGuard services, including IPS signatures, malware detections, and website and domain reputation data. FortiGate then applies these updates to detect and block emerging threats using the policies organizations already have in place.
+
+These critical services not only increase protection but also give IT teams critical time to respond. For example, when a new vulnerability is disclosed, an updated IPS signature can help block exploitation attempts while your IT team tests and schedules a patch. This reduces exposure between disclosure and patch deployment.
+
+How the NGFW Service Bundle Protects Against Common Attack Paths
+
+A phishing attempt illustrates how these services work together. DNS filtering can block requests to resolve known malicious domains, while URL filtering can prevent access to a specific phishing page. If an employee downloads a malicious file, advanced malware protection can detect it. And if the malware runs and tries to contact an attacker-controlled server, anti-botnet and command-and-control protection gives the firewall an additional opportunity to disrupt the attack.
+
+The NGFW Service Bundle also provides post-transfer sandboxing, analyzing suspicious files after they’re transferred to help identify previously unknown malware. Antispam, video filtering, and malicious certificate detection help address other risks in email and web traffic. The bundle also includes 24x7 FortiCare Premium support.
+
+Bundling these services lets teams manage multiple protections through their existing firewall policies. For example, they can filter employee traffic with web and DNS controls while using intrusion prevention to help protect the applications employees depend on."
+55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+
+In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
+
+Nvalt delivered a compiled Python shellcode loader that ran a Donut shellcode loader, which in turn loaded PureHVNC into memory. PureHVNC stores its plugins—including a remote desktop plugin and a system and connection management plugin—in the registry. During this process, Nvalt and PureHVNC leave distinct artifacts on the infected host, including registry keys and a log file, that serve as key detection indicators.
+
+Fortinet Protections
+
+The malware described in this report is detected and blocked by FortiGuard Antivirus as:
+
+MSIL/Agent.XHX!tr W64/Agent.4BDF!tr PDF/Phishing.69AD!tr
+
+FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service. The FortiGuard AntiVirus engine is part of each of these solutions. Customers using these products with FortiGuard Antivirus enabled and current signatures receive protection against the malware samples identified in this report.
+
+FortiMail flags the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware.
+
+FortiMail recognizes the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help detect advanced email threats, including phishing attempts.
+
+The FortiGuard CDR (Content Disarm and Reconstruction) service, which runs on both FortiGate and FortiMail, can remove hyperlinks and other active content from PDF attachments.
+
+We also recommend Fortinet’s free cybersecurity training to help users recognize phishing attempts and other common threats.
+
+FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks these attacks by aggregating malicious source IP data from the Fortinet distributed network of threat sensors, CERTs, MITRE, cooperative competitors, and other global sources that collaborate to provide up-to-date threat intelligence about hostile sources.
+
+If you believe this or any other cybersecurity threat has impacted your organization, please contact our Global FortiGuard Incident Response Team.
+
+IOCs
+
+Domain
+
+viewinvoicepdf[.]com mailgoogle[.]app mailgoogle[.]net michaelstudiolab[.]com travelbuildmarketing[.]com xmetaads-viewinvoicepdfcom[.]vercel.app www[.]drivewindows[.]com xmetavn[.]b-cdn[.]net api[.]nvalt-manager[.]com
+
+IP
+
+103[.]183[.]115[.]177
+
+Email
+
+039d3936a82e67488ae8bcf0592a43739964b24f8fbd92c08bf022b879e54327 a3eafc9d781f3e8c9aa200d832a829a31f265f9aad852cfb683d0023d40cfb11 e5d4e314f89c13b58851c303c329a921792d534e480c3b708dd9c438d4f74c8b 2fe824ab076a3ec4a6678f7d08404f6769ccd92dde869bd2df79c486fc8e03ea
+
+PDF
+
+6aa9c8dc48def7d465e47edabc2214da31d466409e0598328c3eb435047b3412 af34cf2c6c810e03d42acbdaad772276bca3c63e1bb73028f70413638aa56279 3f5e9e12b33a38d97ed630720c1b121e7fd1b3f46a7bf83784bb0792bb2885d4 2a4922e6c92700d6e269706010be5008ce6ccf0fefeec11b8d76cbdcb4cb2303 a2f466c64760b8ff7a13f37cb06ae3ad47c707ae86a865440458e9dc67fa9116 f50795b7a7c5c139dfd70353666b57195fdc5a35ebc8ce7accb98df70747b844
+
+EXE
+
+281ac51ba67844adaa1288c0691879c291155ff85e3180c10e54d3334bc28a68
+
+DLL
+
+e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b"
+d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+
+In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
+
+Nvalt delivered a compiled Python shellcode loader that ran a Donut shellcode loader, which in turn loaded PureHVNC into memory. PureHVNC stores its plugins—including a remote desktop plugin and a system and connection management plugin—in the registry. During this process, Nvalt and PureHVNC leave distinct artifacts on the infected host, including registry keys and a log file, that serve as key detection indicators.
+
+Fortinet Protections
+
+The malware described in this report is detected and blocked by FortiGuard Antivirus as:
+
+MSIL/Agent.XHX!tr W64/Agent.4BDF!tr PDF/Phishing.69AD!tr
+
+FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service. The FortiGuard AntiVirus engine is part of each of these solutions. Customers using these products with FortiGuard Antivirus enabled and current signatures receive protection against the malware samples identified in this report.
+
+FortiMail flags the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware.
+
+FortiMail recognizes the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help detect advanced email threats, including phishing attempts.
+
+The FortiGuard CDR (Content Disarm and Reconstruction) service, which runs on both FortiGate and FortiMail, can remove hyperlinks and other active content from PDF attachments.
+
+We also recommend Fortinet’s free cybersecurity training to help users recognize phishing attempts and other common threats.
+
+FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks these attacks by aggregating malicious source IP data from the Fortinet distributed network of threat sensors, CERTs, MITRE, cooperative competitors, and other global sources that collaborate to provide up-to-date threat intelligence about hostile sources.
+
+If you believe this or any other cybersecurity threat has impacted your organization, please contact our Global FortiGuard Incident Response Team.
+
+IOCs
+
+Domain
+
+viewinvoicepdf[.]com mailgoogle[.]app mailgoogle[.]net michaelstudiolab[.]com travelbuildmarketing[.]com xmetaads-viewinvoicepdfcom[.]vercel.app www[.]drivewindows[.]com xmetavn[.]b-cdn[.]net api[.]nvalt-manager[.]com
+
+IP
+
+103[.]183[.]115[.]177
+
+Email
+
+039d3936a82e67488ae8bcf0592a43739964b24f8fbd92c08bf022b879e54327 a3eafc9d781f3e8c9aa200d832a829a31f265f9aad852cfb683d0023d40cfb11 e5d4e314f89c13b58851c303c329a921792d534e480c3b708dd9c438d4f74c8b 2fe824ab076a3ec4a6678f7d08404f6769ccd92dde869bd2df79c486fc8e03ea
+
+PDF
+
+6aa9c8dc48def7d465e47edabc2214da31d466409e0598328c3eb435047b3412 af34cf2c6c810e03d42acbdaad772276bca3c63e1bb73028f70413638aa56279 3f5e9e12b33a38d97ed630720c1b121e7fd1b3f46a7bf83784bb0792bb2885d4 2a4922e6c92700d6e269706010be5008ce6ccf0fefeec11b8d76cbdcb4cb2303 a2f466c64760b8ff7a13f37cb06ae3ad47c707ae86a865440458e9dc67fa9116 f50795b7a7c5c139dfd70353666b57195fdc5a35ebc8ce7accb98df70747b844
+
+EXE
+
+281ac51ba67844adaa1288c0691879c291155ff85e3180c10e54d3334bc28a68
+
+DLL
+
+e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b"
+ef3fd1ed27a9,ef3fd1ed27a9,2026-12-10 11:32 UTC,Vulnerabilities & Patching,Fortinet,SecurityWeek,Vulnerability Management; Identity Security Posture Management,Article,Fortinet Warns of Exploited FortiManager Vulnerability,https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/,"Fortinet on Wednesday announced patches for 17 vulnerabilities across its products, including a critical flaw that has been exploited in attacks","Fortinet on Wednesday announced patches for 17 vulnerabilities across its products, including a critical flaw that has been exploited in attacks.
+
+Tracked as CVE-2026-147577 (CVSS score of 9.6), the exploited security defect is described as an improper authentication issue affecting FortiManager, FortiAnalyzer, FortiManager Cloud, and FortiAnalyzer Cloud before versions 8.0.3 and 7.6.9.
+
+Fortinet addressed the exploited vulnerability in versions 8.0.3 and 7.6.9, with at least some patches available since November 30.
+
+The bug allows unauthenticated attackers to send crafted HTTP or HTTPS requests and achieve remote code execution.
+
+“This vulnerability was found being exploited in the wild on FortiManager,” Fortinet notes in its advisory.
+
+The company has published indicators of compromise (IOCs) associated with the observed attacks. As mitigations, it recommends allowing connections only from administrators’ IPs, or disabling the HTTP/HTTPS interface.
+
+Advertisement. Scroll to continue reading.
+
+FortiManager, FortiAnalyzer, FortiManager Cloud, and FortiAnalyzer Cloud before versions 8.0.2, 7.6.8, 7.4.12, and 7.2.13 were also affected by CVE-2026-149137 (CVSS score of 9.8), a critical path traversal vulnerability that could lead to code execution.
+
+Fortinet also resolved a critical flaw in the FortiWeb GUI (CVE-2026-142383, CVSS score of 9.8) that could lead to authentication bypass and privilege escalation, and another in FortiAuthenticator (CVE-2026-149138, CVSS score of 9.1) that could allow unauthenticated attackers to access user accounts.
+
+Fixes for them were included in FortiWeb versions 8.0.6, 7.6.10, 7.4.14, and 7.2.13, and in FortiAuthenticator versions 8.0.5 and 6.6.12.
+
+On Wednesday, Fortinet also released patches for eight high-severity security defects in FortiMail, FortiVoice, FortiRecorder, FortiNDR, FortiSIEM, FortiOS, FortiManager, FortiAnalyzer, FortiManager Cloud, and FortiAnalyzer Cloud.
+
+Successful exploitation of these issues could allow attackers to cause denial-of-service (DoS) conditions, disclose confidential information, execute arbitrary code, and bypass authentication.
+
+The remaining bugs are medium- and low-severity weaknesses that can lead to DoS, submission of invalid parameters, crashes, user session hijacking, and XSS attacks.
+
+Additionally, Fortinet refreshed its August 2026 advisory on CVE-2026-49975, the HTTP/2 Bomb attack affecting Apache HTTP Server, with an update on its investigation into product impact.
+
+Additional information can be found on Fortinet’s PSIRT advisories page."
 03bc06d82f4a,03bc06d82f4a,2026-12-09 16:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Identity Security Posture Management; AI Security; Server & Workload Protection,Article,Beyond Traditional Attack Tools: Investigating the Network Behavior of AI-Driven Attacks,https://feeds.fortinet.com/~/976385081/0/fortinet/blogs~Beyond-Traditional-Attack-Tools-Investigating-the-Network-Behavior-of-AIDriven-Attacks,"Finding 2: Autonomous troubleshooting and attack strategy adaptation The agent attempted remote execution using Server Message Block (SMB), Remote Procedure Call (RPC), Windows...","Finding 2: Autonomous troubleshooting and attack strategy adaptation
 
 The agent attempted remote execution using Server Message Block (SMB), Remote Procedure Call (RPC), Windows Management Instrumentation (WMI), and scheduled tasks. After each failed attempt, it reviewed the output, ran additional checks, and tried the next option. It eventually gained lateral access and executed commands through WMI.
@@ -465,44 +682,6 @@ There’s a lot of work to do. We’ve known this transition was coming for some
 What Now? How to Start the Transition Process
 
 In my earlier piece on what CISOs need to know about quantum computing, I recommended mapping where you use cryptography, talking to suppliers early, and briefing your board on the risk. To reemphasize, with the world’s largest security agencies sounding the alarm, it’s time to start your transition ASAP with the following steps. If the world’s largest security agencies are sounding the alarm, listen."
-ca76e6f79414,2da76c031fe3,2026-12-03 16:00 UTC,Business & Industry News,Fortinet,Fortinet Blog,Email and Collaboration Security,Article,Fortinet Named a Visionary in the 2026 Gartner® Magic Quadrant™ and Critical Capabilities for Email Security Report,https://feeds.fortinet.com/~/975775319/0/fortinet/blogs~Fortinet-Named-a-Visionary-in-the-Gartner-Magic-Quadrant-and-Critical-Capabilities-for-Email-Security-Report,"As AI makes convincing phishing campaigns easier to launch, organizations should assess how their email defenses work alongside the controls protecting browsers and...","Flexible Deployment for Different Email Environments
-
-Email architectures, regulatory requirements, and operational needs differ across organizations. FortiMail offers several deployment models, including API-based integrated cloud email security, email security gateways deployed as appliances or virtual machines, and cloud-hosted gateways.
-
-Organizations can add API-based protection for Microsoft 365 and Google Workspace without modifying MX records or rerouting inbound mail.
-
-Organizations operating in highly regulated or air-gapped environments, including government agencies and critical infrastructure operators, can keep email security fully on-premises and under their control.
-
-Managed security service providers can leverage multitenant capabilities to deliver email security services at scale.
-
-As AI makes convincing phishing campaigns easier to launch, organizations should assess how their email defenses work alongside the controls protecting browsers and collaboration tools. A compromised mailbox can put any application that trusts the account at risk.
-
-Download the Gartner Magic Quadrant and Critical Capabilities for Email Security 2026 report to explore Gartner assessment of the market and learn more about Fortinet’s evaluation.
-
-Gartner, Magic Quadrant for Email Security Platforms, Max Taggett, Franz Hinner, Deepak Mishra, 23 November 2026.
-
-Gartner and Magic Quadrant are trademarks of Gartner, Inc. and/or its affiliates. Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose."
-af8f6ad49103,2da76c031fe3,2026-12-02 16:00 UTC,Business & Industry News,Fortinet,Fortinet Blog,Other/General,Article,Fortinet Named a Challenger in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems,https://feeds.fortinet.com/~/975426845/0/fortinet/blogs~Fortinet-Named-a-Challenger-in-the-Gartner-Magic-Quadrant-for-Integrated-Security-Operations-Center-Systems,"FortiGuard teams continually update its threat detection analytics, automation playbooks, reports, and other content to help customers keep pace with emerging threats","Powered by FortiGuard Labs
-
-FortiGuard Labs expertise and services are integral to FortiAnalyzer. FortiGuard teams continually update its threat detection analytics, automation playbooks, reports, and other content to help customers keep pace with emerging threats. Ongoing updates to indicators of compromise (IOCs) and other services support threat investigation and hunting. Meanwhile, the FortiGuard Outbreak Detection Service provides timely intelligence on global threat outbreaks, automatically updating FortiAnalyzer with relevant detection analytics and reports.
-
-Integration across the Fortinet AI-Native Security Fabric
-
-The Fortinet AI-Native Security Fabric delivers unified networking, endpoint protection, cloud security, and SecOps into a collaborative, automated ecosystem. FortiAnalyzer serves as the Security Fabric data lake, leveraging shared intelligence and native integrations to enable end-to-end visibility, centralized detection, rapid investigation, and fabric-wide response.
-
-FortiAnalyzer and the FortiSOC platform
-
-FortiAnalyzer is part of the broader Fortinet AI SOC Portfolio, anchored by the FortiSOC platform. ISOC is effectively the entry point or foundational tier of FortiSOC for midsized enterprises and lean security teams seeking turnkey SOC capabilities. As organizations mature and require broader SIEM, SOAR, and advanced SOC functionality, FortiSOC scales to support larger and more sophisticated SecOps.
-
-Explore FortiAnalyzer to learn more or request a demo or contact your Fortinet account team or authorized partner to discuss your SecOps needs.
-
-Gartner, Magic Quadrant for Integrated Security Operations Center Systems (SOC), Angel Berrios, Kevin Schmidt, Eric Ahlm, 24 November 2026.
-
-Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
-
-Gartner and Magic Quadrant are trademarks of Gartner, Inc., and/or its affiliates.
-
-This graphic was published by Gartner, Inc. as part of a larger research document and should be evaluated in the context of the entire document. The Gartner document is available upon request from Fortinet."
 bb99afc1453e,aaf123dbc47b,2026-11-24 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Vulnerability Management; Identity Security Posture Management; Data Security Posture Management,Article,"Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers,"Attackers Can Target the Real Checkout, Too FortiGuard Labs also found underground listings offering access to existing online stores","A Missed Delivery May Lead to a Fake Payment Page
 
 FortiGuard Labs identified lookalike domains impersonating major carriers, including USPS, UPS, FedEx, and DHL. Fake delivery notices can direct shoppers to pages requesting a small redelivery fee or updated shipping information, enabling operators to collect payments or personal data.

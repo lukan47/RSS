@@ -1,4 +1,172 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+7cfa118b01c1,7cfa118b01c1,2026-12-10 14:02 UTC,General Security News,Cloudflare,Cloudflare Blog,File Security,Article,What we learned from scaling Git to 40 million repos in 3 months,https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/,"Artifacts is now Generally Available (GA) to all Cloudflare customers, including those on the free tier","Git is scaling at a rate we have never seen before.
+
+Across the industry, every major provider is taking the same approach to rearchitecting Git for agentic development: taking one massive monorepo and scaling it so thousands of agents, developers, and CI runners can push and pull from it at the same time.
+
+At Cloudflare, we have seen our customers take a different approach to scaling, using Artifacts. Instead of everyone working inside one giant codebase, platforms and agents are spinning up repositories on demand: a new repo for every project, every agent session, and every task.
+
+When you have tens of millions of repositories instead of one big one, you optimize for a completely different set of things: near-instant repo creation, strict isolation between every repo, zero overhead when a repo is idle, and fast programmatic access without spinning up a sandbox.
+
+Over the last 90 days, Cloudflare Artifacts has grown roughly 5x in the last 90 days to more than 40 million repositories, with over 500,000 repositories created a day, serving about 1.5 billion operations per month.
+
+Artifacts is now Generally Available (GA) to all Cloudflare customers, including those on the free tier. Today we’ll share how we got to our current scale, what we learned along the way, and how we rearchitected our infrastructure for the next wave of growth.
+
+What 40M+ repos actually look like
+
+Here are the kinds of workloads we’re seeing on Artifacts:
+
+First, we are seeing high repository creation rates, peaking at up to 750,000 new repositories in a single day. That is mostly driven by platforms where users spin up new projects on demand, and most of these repos are much smaller and shorter lived than traditional codebases, with a median size of about 120 KB.
+
+A large share of those projects don't start from an empty repo, either. Platforms on Artifacts fork repositories more than 60,000 times a day, often taking the exact same starter template and forking it over and over as new users start projects or as agents spin off isolated tasks.
+
+We are also seeing Git get used through two completely different front doors. Inside a sandbox, coding agents still rely on standard git clone and git push, because every model and developer tool already knows Git. Outside the sandbox, though, the application itself rarely wants to boot a container just to inspect a file, render a directory tree, or check a commit. Direct API and Workers binding reads (readFile, readTree, readCommit) have grown over 200x since early September to more than 30 million operations a day at around 42 ms p50, and are now used by more accounts than git pull.
+
+Most developers have one SSH key or personal access token on their laptop that unlocks every repo they have access to and sits there for months. Try doing that with autonomous agents and you are asking for trouble. If a sandbox is compromised, or an agent goes off the rails, you cannot let it wander into another user's project or keep access after the session ends. Every sandbox needs its own short-lived token locked to one repository and nothing else. That is why we built repo-scoped tokens into Artifacts from the start, and today we are minting hundreds of millions of them every month — making auth our second busiest operation behind reads.
+
+Every Artifacts repo is a Durable Object
+
+When we designed Artifacts, we knew we had to build for Cloudflare scale from day one. Spinning up a dedicated container or keeping warm replicas on shared fileservers for every single repository is simply too slow and too expensive when you are heading toward tens of millions, or eventually billions, of repos.
+
+That is why we built Artifacts on Cloudflare Durable Objects, with every repository backed by its own Durable Object.
+
+Durable Objects are lightweight, single-threaded servers with their own private embedded SQLite database, addressable by name from anywhere on Cloudflare's global network. They cost nothing (but storage) when inactive, run close to users instead of sitting in one data center, and scale infinitely. That combination makes them a natural fit for managing millions, and up to billions, of Git repositories.
+
+That also solves the hardest parts of hosting Git at scale right out of the box. Every repository gets its own isolated compute and embedded SQLite database, so a heavy push to one repo never slows down or competes with another. And because each Durable Object handles writes one at a time on a single thread, every push finishes in order before the next one starts. When two agents try to update the same branch at the same time, one succeeds and the other is cleanly rejected, so reads and writes never get out of sync and we do not need a separate lock service.
+
+Data residency works the same way. If you pin a namespace to the EU or U.S., every repository created in that namespace is a Durable Object that lives and processes data in that jurisdiction.
+
+Putting Git in Durable Objects
+
+Every Durable Object comes with SQLite built right in, attached directly to the compute. We use it as our storage layer for Git, which gives us fast local reads (backed by an in-memory cache) and durable writes as soon as they finish. That matters for Git because reading a file means walking a chain of lookups, from a commit to a directory tree to the file itself, and with SQLite sitting in the same process, each lookup is an instant local read instead of a network round trip.
+
+Inside SQLite, we store the raw compressed Git objects right alongside structured SQL tables for commits, directory trees, and commit history. Standard Git clients can still clone and push against the raw objects like any normal Git remote, while direct API calls like readFile and readTree can query those SQL tables directly and return in around 42 ms at p50, without unpacking raw Git blobs on every request.
+
+We also stream large pushes straight into SQLite instead of holding them in-memory. When you run git push, Git bundles all your new commits and files into one compressed stream called a packfile. As pieces of that stream arrive over the network, we parse and verify each object on the fly and save it to SQLite in small batches. Those incoming rows are marked as hidden while the push is still in progress, so no one reading the repository sees incomplete data. Once everything finishes arriving and we verify that nothing is corrupted or missing, we simply mark those rows as visible in batches, without ever copying the file data again.
+
+Rewriting our Git engine from Zig to TypeScript
+
+When we launched Artifacts in April, we wrote our Git engine, gitty, in Zig and compiled it to a WebAssembly binary of about 100 KB. The logic made sense at the time: Durable Objects have a 128 MB memory limit, and we wanted a low-level language with manual memory management to parse packfiles and resolve Git deltas inside that budget. It ran well on Workers and carried Artifacts through its first tens of millions of repositories.
+
+As Artifacts grew, we learned two things. First, what mattered most for staying inside 128 MB was not the language we chose, but designing the entire push and fetch path around true end-to-end streaming. Once a push flows straight into SQLite, the memory a repo needs depends on the size of a single object, not the size of the push or the repository. Second, the faster we moved, the more we wanted all of Artifacts in one language, so the same team and the same tools could work on everything from the API, to the Git protocol, to storage.
+
+So we asked the question we had set aside at launch: could we rewrite gitty in TypeScript, design it around streaming from day one, and still stay inside 128 MB of RAM?
+
+It turns out we could. The new engine, gitty-js, is written in TypeScript and built on the same Workers primitives as the rest of Artifacts. Pushes arrive over standard Web Streams and are decompressed a chunk at a time to find object boundaries, verify hashes, and index commits and trees—while base objects are saved using the exact compressed bytes the client sent, avoiding the cost of re-compressing them.. Clones stream the other way. The list of objects to send is written to SQLite instead of being held in-memory, stored objects are sent byte for byte, and data is only produced as fast as the client can read it. V8's garbage collector reclaims temporary buffers automatically as chunks finish, AsyncLocalStorage tracks each push's temporary staging ID (used to keep its incoming rows hidden until the push completes) across async steps without passing it by hand, and yielding back to the event loop between chunks lets read requests interleave cleanly while a big push is running.
+
+Best of all, gitty-js shares the same core object and ref tables as the Zig engine, with only additive schema changes. We shipped both engines side by side behind a feature flag checked on every Git operation, and rolled gitty-js out across tens of millions of repositories without a data migration. Today, all of Artifacts runs in one language.
+
+What’s new with Artifacts
+
+Local development
+
+You can now develop and test Artifacts locally. Create repos, import Git repositories over HTTPS, issue repo tokens, and clone or push with Git on your machine before deploying to Cloudflare's global network. Local repos are separate from your deployed repos, so you can test changes without affecting production data.
+
+Local repos also emit the same Artifacts events as production across the full lifecycle: when a repo is created, imported, forked, or deleted, when code is pushed, cloned, or fetched, or when a repo token is created or revoked. That lets you test event-driven Workflows, like running a build or review agent on every git push, locally with the exact same trigger events configuration you deploy to production.
+
+Shallow fork
+
+A standard fork copies a repository's entire Git history, branches, and tags. In some cases, you do not want that history. If you are running a platform, you might want to start every new user off from a starter template without giving them the template's entire commit history. Or if you are tracking agent sessions in Artifacts and fork a session to try a different direction, you might want to just start from that point rather than bringing along every earlier commit.
+
+You can now use the new shallow fork API to copy just one commit's tree from a source repository into an empty target repository as a single commit, without any of its history or branches. It keeps the original author, committer, and commit message by default, or you can pass your own message:
+
+curl -X POST ""https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/artifacts/namespaces/$NAMESPACE/repos/my-project/shallow-fork"" \ -H ""Authorization: Bearer $API_TOKEN"" \ -H ""Content-Type: application/json"" \ -d '{ ""source"": { ""namespace"": ""'$NAMESPACE'"", ""name"": ""starter-template"" }, ""commit"": ""9f2c1e7a4b8d3f6e0a1c5b9d2e7f4a8c3b6d1e0f"", ""message"": ""Initial commit from starter-template"" }'
+
+Artifacts, now on the Workers free tier
+
+Artifacts is now Generally Available on the free tier, so you can go ahead and try it out today.
+
+Here's what's included. For more information, check out the Artifacts pricing page.
+
+Workers Free
+
+Workers Paid
+
+Operations
+
+1,000 per day
+
+First 10,000 per month + $0.15 per additional 1,000 operations
+
+Storage
+
+100 MB total (up to 32 MB per repo)
+
+First 1 GB per month + $0.50 per additional GB-mo
+
+Repositories (coming soon)
+
+Up to 1,000 repositories
+
+First 100,000 per month + $0.01 per additional repository
+
+Excited to see what you build! And as always, we’re hiring, so if you’re interested in helping us build and continue to scale Artifacts, apply here."
+18c9a476230c,18c9a476230c,2026-12-10 14:00 UTC,Product & Roadmap,Cloudflare,Cloudflare Blog,Server & Workload Protection; Cloud Risk Management; Code Security; Compliance Management,Article,Introducing Cloud Workload Security: A policy check before cloud changes,https://blog.cloudflare.com/introducing-cloud-workload-security/,"While detection still has an important role in a layered security model, CWS reduces alert and remediation toil by preventing the misconfiguration in the first place","Most cloud security tools detect misconfigurations after deployment. Whether it is a database left public or an overly permissive IAM policy, by the time an alert fires, the risky resource is already live — adding to a backlog of issues for security teams to investigate, and developers to fix retroactively. Beyond the operational drag, this reactive approach leaves a window of exposure, and particularly for teams under strict compliance requirements, that window of exposure is simply not acceptable.
+
+Cloud Workload Security (CWS) takes a different approach by moving the security check directly into the API request path. Today, we are introducing CWS in beta with support for AWS, Google Cloud, and Cloudflare APIs.
+
+Bringing Kivera’s technology to Cloudflare, CWS operates as a proxy deployed locally within your environment, ensuring you maintain full ownership of your data and logs. It evaluates the API calls made by developers, CI/CD pipelines, or workloads against your defined guardrails. If a request breaks policy, it is blocked inline, returning actionable feedback to the caller. Developers get immediate feedback to fix their deployment code before the infrastructure is ever created, stopping misconfigurations at the source. Meanwhile, security teams can forward all event data directly to SIEMs like Splunk for centralized auditing.
+
+Different tools, the same cloud APIs
+
+There are countless ways a developer can deploy to the cloud. They might run a set of CLI commands, apply a Terraform template, write code with a cloud SDK, or deploy through an enterprise CI/CD pipeline. Whatever the tooling choice, each deployment results in many API calls being executed by the cloud provider.
+
+An API call can pass every native authorization check and still create an unsafe resource. An unencrypted database, a publicly accessible function, or missing resource tags are just a few common examples of the thousands of possible misconfigurations. CWS introduces a control point into the API call path to ensure the resource being created or modified complies with policy.
+
+Stop risky deployments before they take effect
+
+Take a cluster in Amazon Redshift, a popular data warehousing service. If a developer accidentally sets the PubliclyAccessible parameter to true, the cloud provider will create the cluster exactly as requested, potentially making the company’s data warehouse publicly reachable. A later security scan may detect the misconfiguration as a breach of policy, but only after the risky resource is already live. CWS moves that decision into the request path instead. It checks the API calls before they reach the cloud provider, blocks the risky create request, and returns feedback so the developer can correct the parameter and redeploy. The misconfigured cluster is never deployed publicly, so there’s no exposed resource to remediate.
+
+The diagram below shows this example with CWS in the workflow. On the first attempt, CWS identifies that the request enables public access — a breach of policy. It blocks the create request and tells the developer why. The developer now updates their deployment code and redeploys. The corrected request passes CWS’s policy evaluation and continues to AWS for execution. The cluster is created without any public exposure, in line with policy.
+
+While detection still has an important role in a layered security model, CWS reduces alert and remediation toil by preventing the misconfiguration in the first place. Developers receive immediate feedback so they can fix the problem in their deployment code. Those fixes carry forward into future deployments, improving security posture beyond the initial blocked request.
+
+Apply policy to the request, not the tool
+
+Permission to change a resource doesn’t necessarily constrain how it can be configured. An AWS identity and access management (IAM) policy can grant a deployment pipeline permission to add security group rules without restricting the ports or source IP ranges those rules allow.
+
+The diagram below shows the same change made through Terraform and Boto3, the AWS SDK for Python. Both attempt to open Secure Shell (SSH) access on port 22 from any IPv4 address (0.0.0.0/0). CWS maps both attempts to the same AWS operation, ec2:AuthorizeSecurityGroupIngress, and evaluates the request parameters against the same policy. It blocks both requests containing the public range. If the private range 10.0.0.0/8 were specified instead, the request would pass the CWS policy check and continue to AWS, where AWS’s own permissions still apply.
+
+The same policy could be extended to block the IPv6 equivalent range (::/0) and protect against later changes through ec2:ModifySecurityGroupRules. With the checks applied at the API request level, developers can use the tools that fit their workflows without security teams having to reimplement the guardrails for each one.
+
+The same approach applies to Cloudflare APIs. For example, a team with EU data residency requirements can configure a CWS policy to block R2 bucket-creation requests that do not specify the EU jurisdiction. CWS checks that setting in requests made through the Cloudflare REST API, before the bucket is created.
+
+Check the destination, not just the endpoint
+
+The same checks extend beyond deployments to the API calls workloads make at run time. An application running on an Amazon EC2 instance might send customer records to an AWS Lambda function for processing. If the application is compromised, an attacker could try to send those records to a function in their own AWS account, using their own credentials. A network rule that allows access to the Lambda API endpoint does not distinguish between trusted and untrusted destination accounts.
+
+With CWS in the request path, a policy checks the destination account against a list of approved corporate accounts. As shown in the diagram below, a request to a function in a corporate account is allowed, while a request to a function in an unapproved account is blocked before the records are sent.
+
+This risk isn’t unique to any particular cloud provider. A core principle of Cloud Workload Security is that allowing access to a cloud service doesn’t mean every account or tenant for that service is a trusted destination.
+
+Define the policy, choose how it applies
+
+Different applications and teams have different risk profiles. You might require sensitive production workloads to remain private while allowing public access for your public website. CWS uses filters to apply the right policies to each, rather than imposing the same restrictions on every request.
+
+Filters can match customizable identities, known as “workloads"" in CWS, built from the caller’s cloud account, credentials, source network, or other request attributes. These identities let you apply controls to particular individuals, teams, or workloads. CWS also uses an operation map (discussed below) to let you target specific cloud services and API operations, so a policy can cover a single action or a broader set of related changes.
+
+When a request matches a policy’s filters, Rego determines whether it’s allowed. Rego is the powerful policy language used by Open Policy Agent, with a wide range of built-in functions. You can combine these functions into reusable rules that express your organization’s security requirements, from checking a single parameter to evaluating complex combinations of request values.
+
+package policy.redshift_public_access default valid := false # CreateCluster must explicitly disable public access. valid if { input.application.operation == ""CreateCluster"" input.http.request.body.PubliclyAccessible == false } # ModifyCluster must not enable public access. valid if { input.application.operation == ""ModifyCluster"" not input.http.request.body.PubliclyAccessible }
+
+The policy above enforces the Redshift guardrail from our earlier example. It only allows requests for Redshift CreateCluster when PubliclyAccessible is explicitly set to false. Any subsequent ModifyCluster requests can update other settings or reapply false, but cannot change it to true. This prevents public access from being enabled both during creation and through later updates all within a single policy.
+
+The same approach applies to Cloudflare APIs. For workloads that must store data in the European Union, CWS can require R2 bucket-creation requests to explicitly select the EU jurisdiction. Requests that omit the jurisdiction or select another value are blocked before the bucket is created. This check is particularly useful at creation time because an R2 bucket’s jurisdiction cannot be changed later.
+
+package policy.cloudflare_r2_jurisdiction default valid := false # Require new R2 buckets to use the EU jurisdiction. valid if { input.http.request.headers[""cf-r2-jurisdiction""] == ""eu"" }
+
+How Cloud Workload Security works
+
+Because CWS runs in your own cloud account, you control where it sits and which traffic passes through it. You may start by routing requests from deployment tools through CWS, extend enforcement to cloud API calls made by workloads, or make it the required path for cloud API traffic leaving your environments. The choice is yours.
+
+When a request reaches the proxy, CWS maps it to a recognizable cloud-provider operation, such as the AWS IAM action redshift:CreateCluster from our earlier example. You can scope policies using familiar actions rather than matching HTTP methods, hosts, and paths yourself. Together with workload scoping, these mappings help CWS select the relevant policies for each request, avoiding unnecessary policy evaluation.
+
+When cloud providers introduce new features and services, they update their SDKs to support the corresponding API changes. Those SDK releases automatically trigger updates to CWS’s operation map, keeping coverage closely in step with provider releases so you can apply guardrails to new capabilities as you adopt them. Mapping updates are distributed independently of the proxy software, so extending coverage does not require redeploying the proxy.
+
+The proxy pulls configuration, policies, and the latest operation mappings from the Cloudflare control plane, then uses those local copies to evaluate requests within your environment. Policy decisions happen on the proxy, directly in the request path.
+
+Get started with Cloud Workload Security
+
+Cloud Workload Security is available in open beta to all Cloudflare customers. Set up a Cloudflare One account, deploy the CWS proxy, and start applying policies."
 4911e7c4dbad,4911e7c4dbad,2026-12-10 10:00 UTC,General Security News,Cloudflare,Cloudflare Blog,Other/General,Article,Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium,https://blog.cloudflare.com/1111-withdrawal-from-belgium/,1 from Belgium is our only viable option for avoiding substantial court-ordered penalties,"On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement. On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium. That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation. Because we know the importance of a functioning Internet, we are alerting the public now so that affected users can change their DNS resolvers and avoid interruption.
 
 We do not take this step lightly, and we are genuinely sad for what it means for the Internet in Belgium and more broadly. In the long term, driving reliable, secure, and privacy-protecting DNS resolvers out of the market harms Internet users while doing nothing to meaningfully prevent online piracy. In the short term, shutting down a public DNS resolver in a country creates a real risk of significant disruptions.
@@ -1969,7 +2137,7 @@ Stay tuned
 Kitesurf is evolving quickly. Stay tuned for updates in the blog and our changelog, and keep an eye on the official landing page for the latest on standards compatibility in Web Platform Tests page and benchmarks.
 
 And come chat with the team on Discord. We’re building a browser for agents, and we’d love your help making it better."
-6e2d51518aa0,6e2d51518aa0,2026-11-13 19:26 UTC,General Security News,Cloudflare,Cloudflare Blog,AI Security; Container Security,Article,Adapting to AI penetration testing orchestrators: The Modern Security Model,https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/,"Just a few weeks ago, ARTEX — an open source agentic penetration testing system that automates offensive security workflows — was the only framework available","Over the last month, the number of Large Language Model (LLM) penetration testing and orchestration frameworks has exploded. Just a few weeks ago, ARTEX — an open source agentic penetration testing system that automates offensive security workflows — was the only framework available. In just the last three days, we have seen over 50 framework families attempt to scan Cloudflare customers globally. The number of Internet Protocol (IP) addresses seen running these frameworks has grown into the thousands and continues to increase daily. The proliferation of these frameworks has significantly changed the status quo in cyber defense: defenders are struggling to keep up with the volumetric nature of these autonomously guided attacks.
+6e2d51518aa0,6e2d51518aa0,2026-11-13 19:26 UTC,General Security News,Cloudflare,Cloudflare Security,AI Security; Container Security,Article,Adapting to AI penetration testing orchestrators: The Modern Security Model,https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/,"Just a few weeks ago, ARTEX — an open source agentic penetration testing system that automates offensive security workflows — was the only framework available","Over the last month, the number of Large Language Model (LLM) penetration testing and orchestration frameworks has exploded. Just a few weeks ago, ARTEX — an open source agentic penetration testing system that automates offensive security workflows — was the only framework available. In just the last three days, we have seen over 50 framework families attempt to scan Cloudflare customers globally. The number of Internet Protocol (IP) addresses seen running these frameworks has grown into the thousands and continues to increase daily. The proliferation of these frameworks has significantly changed the status quo in cyber defense: defenders are struggling to keep up with the volumetric nature of these autonomously guided attacks.
 
 ARTEX was taken down by its creator Autumn-27 on October 8. (“The malicious exploitation of this tool runs entirely counter to its original intent,” they wrote in Chinese.) But in the month since, the ecosystem has exploded with new fragmented versions of it. There are now over 12,000 repositories, with several hundred unique forks containing lineage from the original repository. Additionally, hundreds of other similar agentic orchestration frameworks have been created since October 8. Daily requests of AI penetration testing (pentesting) and exploitation tools has grown by 30x since October 1. These tools have also begun chaining stolen customer credentials in some of the more complex attacks, such as lateral movement chaining throughout an environment.
 
@@ -2158,154 +2326,3 @@ ARTEX and similar LLM-based frameworks pose a significant challenge to legacy cy
 Securing legacy equipment and on-premises devices requires an identity-gated approach that logically makes these devices impossible to reach on the Internet. Beyond identity, slowing or making lateral movement more noisy is the goal of micro-segmentation. This architecture emphasizes a containment-first approach to security, which is essential when users are consistently losing their keys. When combined, the elements of the Modern Security Model are the answer to this vexing problem.
 
 If you are facing an active security incident and need the Cloudforce One team on the ground to help respond to the incident or require threat intelligence support, please contact us immediately. If you need help implementing the Modern Security Model outlined here, please contact our Solutions Engineering team."
-dcd9025e1197,dcd9025e1197,2026-11-13 14:00 UTC,Product & Roadmap,Cloudflare,Cloudflare Blog,Other/General,Article,Introducing Spend Management: Spending limits and alerts for Cloudflare,https://blog.cloudflare.com/spend-management/,"Get started This launch is a first step toward making spend controls a normal part of building on Cloudflare, alongside deploying code and monitoring your applications","Spend controls have been at the top of the list of most requested features from developers building on our developer platform for quite some time now. With more than 10 million developers now building on Cloudflare, this matters more than ever.
-
-Although we’ve had usage notifications and budget alerts available to paid plans for a while, this doesn’t solve the problem completely; informing is not the same as controlling.
-
-You can now set spending thresholds and choose to have Cloudflare pause activity when those limits are reached, thus avoiding unexpected bills from unplanned usage. Today, we're introducing Spend Management in Beta, for any pay-as-you-go (PayGo) customer, starting with Workers and Durable Objects.
-
-Use Spend Management alongside AI Gateway spend limits to manage compute and AI inference costs across your application. AI Gateway already supports per-user and per-model budgets for Workers AI and other AI providers, applied to requests routed through your gateway.
-
-How it works
-
-You can start using Spend Management using the dashboard, cf CLI, or REST API.
-
-In the dashboard, head over to Manage Account > Billing > Spend limits and enable the products for which you want to control spending.
-
-When you enable controls on a product, you can define a spending limit, specify a recipient email for notifications, and set one or more alert thresholds.
-
-If you configure a recipient email, Cloudflare will send notifications when the evaluated spend reaches one of the thresholds or your spending limit. When the limit is reached, a blocking policy is enforced and your product is paused automatically.
-
-If you go to the dashboard, you can see the current billing cycle costs for each supported product in near real time (under 10 minutes), and manage your settings and thresholds from there. The overview panel tells you which products have thresholds and limits configured. In this example, you can see that Workers triggered two alerts before hitting the hard limit.
-
-Note that the billing cycle starts when the paid subscription begins, not when you deploy a Worker or create a spending cap; a subscription starting October 10 generally has a cycle of October 10-November 10 — not a calendar month.
-
-The dashboard also shows an audit log, so you can see who changed a limit and when, or when a cap was reached.
-
-As with most Cloudflare services, Spend Management is also an API that you can use programmatically; the documentation can be found in our Developer Documentation. Here’s an example, but using the API:
-
-curl --fail-with-body --request POST \ ""https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/billing/spend-policies"" \ --header ""Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"" \ --header ""Content-Type: application/json"" \ --data '{ ""name"": ""Workers spending cap"", ""product_id"": ""workers"", ""enabled"": true, ""threshold_cents"": 10000, ""action"": ""usage_block"", ""notification_email"": ""me@example.com"" }'
-
-And, of course, you can use cf, the CLI for the entire Cloudflare API:
-
-cf billing spend-policies list cf billing spend-policies create cf billing spend-policies get cf billing spend-policies update cf billing spend-policies delete cf billing spend-policies audit list cf billing spend-policies activity list cf billing spend-policies create --body '{ ""name"": ""Workers spending cap"", ""product_id"": ""workers"", ""enabled"": true, ""threshold_cents"": 10000, ""action"": ""usage_block"", ""notification_email"": ""me@example.com"" }'
-
-Once a cap is enforced, new invocations of that product are rejected. Note that we only pause customer-code invocations that incur costs — in Workers, for example, Cron Triggers and Queue consumer invocations are paused, but static assets continue to be served.
-
-To resume service, you can:
-
-Raise the limit above the current cycle’s accumulated spend.
-
-Disable or delete the blocking policy.
-
-Wait until the next billing cycle, when the existing block expires.
-
-That’s it. You can start using Spend Management for Workers and Durable Objects today, and other products will follow soon.
-
-Read on to learn how we built the system, and what’s going to happen next.
-
-How we built Spend Management
-
-As easy and straightforward as it seems on the surface, building a system like this at Cloudflare scale was no small feat. From an invocation anywhere on our distributed network to a blocking decision that we need to apply globally, building Spend Management required working with multiple teams, changing code in existing systems, and creating new systems from scratch.
-
-Let’s start by looking at the bird's-eye view of a capped billable event:
-
-Now let's dig deeper.
-
-Collecting and aggregating close to the source
-
-Each invocation produces usage measurements: requests, CPU time, execution duration, or storage operations, depending on the product. But transporting and processing this volume of raw data all the way from the sources down to the rating engine would not scale or be efficient.
-
-So what we do is we collect and aggregate the measurements as close to the source as possible using a two-stage metering pipeline that combines events into usage aggregates, so the engine sees accumulated usage rather than having to process all the events one by one.
-
-Let's look at a diagram.
-
-The first stage reduces raw-event volume close to parsing down to one-minute windows. Each metering parser converts raw events into usage measurements, then combines matching measurements into typically one-minute buckets. Still, several records can describe the same account and time window.
-
-In the second stage, a separate service merges those first-stage partial aggregates using the same grouping rules, but over typically five-minute windows, and further reduces the volume before downstream processing by the Usage Engine. Here we also archive the consolidated aggregates; this gives us a durable dataset for later analytics and reconciliation.
-
-The nice thing about this two-stage pipeline is that it reduces the raw event volume early, so the downstream engines process only the aggregated usage they need to calculate spend and act on it. That’s what makes this practical at Cloudflare’s scale.
-
-Usage Engine: account-partitioned processing
-
-The Usage Engine translates aggregated measurements into usage records, which are standardized records containing the account, usage window, metric, quantity, and relevant dimensions. In other words, it maps product-specific meters into supported usage metrics.
-
-We partition processing by account, so an account’s usage and subscription information meet in the same place. That lets us maintain its accumulated usage and apply included allowances without coordinating across pricing processors on every update.
-
-As you can see, we run different partitions in parallel, giving us a way to spread the work across accounts while keeping each account’s pricing state together. Also note that each partition keeps both a local state for fast access, and also a durable write-ahead logging (WAL) changelog on disk. This buys us:
-
-Less cross-partition coordination: each account’s usage and subscription state stay together.
-
-Consistent pricing: usage updates share the same allowance and accumulated-spend state.
-
-Parallel processing: different partitions calculate spend independently.
-
-Recoverability: durable state lets replacement processors rebuild and resume after failures, if necessary.
-
-Then, finally, the usage metrics are fed into the Rating Engine.
-
-The Rating Engine
-
-The Rating Engine is the most important block of Spend Management; it turns usage into monetary value and it’s what’s able to answer the question: “Given what this account has consumed, its subscription, and its pricing, how much has it spent so far?”
-
-Here’s how it works.
-
-In essence, the Rating Engine brings together three things:
-
-Usage records: quantities such as requests and CPU milliseconds.
-
-Subscription information: the account’s billing period and plan changes.
-
-Pricing rules: rates, included allowances, and billing rounding.
-
-Usage data and subscriptions are independent streams
-
-Usage and subscription updates arrive as independent streams, so we can’t assume they reach the Rating Engine in order. Furthermore, we have to be able to recover from a data processing failure or missing subscription information from, say, a failed webhook.
-
-If usage arrives before the subscription information needed to price it, we retain it as pending and revisit it when that information becomes available. This lets us tolerate temporary delays without treating unpriced usage as free.
-
-Tracking accumulated spend
-
-Finally, we calculate and track accumulated spend. The Rating Engine uses a product catalog database that defines usage metrics, including allowances, rates, and rounding rules, alongside the account’s subscription information. One million CPU milliseconds doesn’t necessarily mean an extra charge: the engine first applies the account’s included CPU allowance, then prices any excess. It prices accumulated usage rather than rounding and charging for each request independently.
-
-Once the accumulated spend is calculated, two steps follow:
-
-Policy evaluation: decide whether one or more warning or blocking thresholds have been reached.
-
-Reporting: we show estimated usage charges in the dashboard via our APIs, and we send out email alerts (via Cloudflare Email Service) if necessary.
-
-Asynchronous cap enforcement
-
-The Rating Engine doesn’t sit in the request path or directly reject requests. Instead, the policy service sends the cap to our runtime configuration service and Quicksilver, our internal key-value store developed to enable fast global replication and low-latency access at planet scale. This propagates it to all our nodes asynchronously.
-
-Once the cap reaches Quicksilver, the runtime picks it up during its periodic refresh and starts rejecting capped invocations or operations.
-
-In other words, enforcement uses local state, so requests never have to wait on the Rating Engine. By reusing our existing runtime account-limit architecture, we keep rating out of the request path while distributing caps across the global network.
-
-What’s next
-
-Any pay-as-you-go customer can start using Spend Management today. While this is a major milestone in our roadmap, it’s also just the start. Let us share some of our plans for the next few weeks and months ahead.
-
-More products
-
-We are starting with caps for Workers and Durable Objects, but you’ll be able to measure and cap many other Cloudflare products and primitives in the near future. We’ve built the system in a way that makes it easy and familiar for our products to onboard, so expect the catalog to grow.
-
-Closer to real time
-
-While near real time under 10 minutes is a great benchmark, we’re not satisfied with it, and being the stubborn engineers we are, we have pretty good ideas on how to reduce that time even further. Expect us to shorten the gap between measurement and enforcement over time, hopefully to under a minute.
-
-Agent and application-based budgets
-
-Right now, we measure spend by products and primitives, but there are other useful dimensions to explore when controlling costs. For example, a developer might want to monitor the costs of a specific application — such as a Worker script that uses other primitives like R2 or Workers AI. How can we measure the aggregated cost of an entire application and pause that application, rather than disabling the underlying primitives across all customer applications?
-
-Another compelling use case for cost controls is AI agents. We’ve all read horror stories about rogue agents entering unconstrained recursive reasoning loops to brute-force a problem — generating thousands of dollars in costs from high-frequency, expensive API calls, not to mention causing denial-of-service (DoS) issues on databases and other services. AI Gateway already lets you give an agent a budget for AI requests routed through it. A task can also consume compute, database, and storage resources. We want to make it possible to budget for that broader resource use across products.
-
-You’ll be able to tag the calls from your agents and our pipeline will carry that metadata from the runtime through to the Rating Engine. That will let us attribute spend and pause an application or an agentic task across products, without interrupting other unrelated applications.
-
-Get started
-
-This launch is a first step toward making spend controls a normal part of building on Cloudflare, alongside deploying code and monitoring your applications.
-
-Check out the billing developer documentation for more information. Start using Spend Management and tell us what works, what’s missing, or where more granular budgets would help.
-
-Join us on Discord or our socials. We’re listening!"

@@ -1,5 +1,839 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+aee358bc378d,aee358bc378d,2026-12-10 15:50 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,Transitioning to post-quantum cryptography: A practical roadmap for organizations,https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZGkzc0lOV1dEZlJCbS1uUkY2NlM4NGRLU0hwYVV1NDJCVzExN2haSks4SmNvU0NlMlNUUUtNcTVtTWpTbVNTMGtlS01nSGVUdU9hUThfejhzUjBndGZ2RTRRTlpCNk5BT1BWSUxYWWNmQmczLUt2OGI4RWNWV1hrLUt6c3RoVVBHUjh4NzFqOERFSDdLS1RZZHpXVVRDeXVqQmlEWFhXY3VXLXJxVE1SaW1pZ3RlaHFjMmJJaTBoWnhDMjRjWEV0cXNUQllWTlh3?oc=5,,
+705b5092db43,705b5092db43,2026-12-10 15:04 UTC,Product & Roadmap,PwC,Google News: PwC,AI Security,Article,NRF Launches Trusted Agentic Commerce Initiative to Promote Responsible Innovation,https://news.google.com/rss/articles/CBMixAFBVV95cUxOSHpHbkpSQzdjSDNMZDBfckRMcDUyOHVEQmdMaExYQzM0YkhiS3U4emx1dGdLTF9QODZpZGVBbEpyN01BamVKcDhubmxKYjVXdlgzQlo1QzNIcjRPMTAxbnhjdjRKQk5YcmdTTEtwY3pXb09kajVhb21MWVBwSE5ZSHd2cHQyU0Y3SkI4SkttR2IxekNpZkc4dlQ4VHZzcjVmY0hlX3RobzlPTkJ6WUZGWmdFbzliQVdzZUlTN2RNdVFSWlph?oc=5,,
+18c9a476230c,18c9a476230c,2026-12-10 14:00 UTC,Product & Roadmap,Cloudflare,Cloudflare Blog,Server & Workload Protection; Cloud Risk Management; Code Security; Compliance Management,Article,Introducing Cloud Workload Security: A policy check before cloud changes,https://blog.cloudflare.com/introducing-cloud-workload-security/,"While detection still has an important role in a layered security model, CWS reduces alert and remediation toil by preventing the misconfiguration in the first place","Most cloud security tools detect misconfigurations after deployment. Whether it is a database left public or an overly permissive IAM policy, by the time an alert fires, the risky resource is already live — adding to a backlog of issues for security teams to investigate, and developers to fix retroactively. Beyond the operational drag, this reactive approach leaves a window of exposure, and particularly for teams under strict compliance requirements, that window of exposure is simply not acceptable.
+
+Cloud Workload Security (CWS) takes a different approach by moving the security check directly into the API request path. Today, we are introducing CWS in beta with support for AWS, Google Cloud, and Cloudflare APIs.
+
+Bringing Kivera’s technology to Cloudflare, CWS operates as a proxy deployed locally within your environment, ensuring you maintain full ownership of your data and logs. It evaluates the API calls made by developers, CI/CD pipelines, or workloads against your defined guardrails. If a request breaks policy, it is blocked inline, returning actionable feedback to the caller. Developers get immediate feedback to fix their deployment code before the infrastructure is ever created, stopping misconfigurations at the source. Meanwhile, security teams can forward all event data directly to SIEMs like Splunk for centralized auditing.
+
+Different tools, the same cloud APIs
+
+There are countless ways a developer can deploy to the cloud. They might run a set of CLI commands, apply a Terraform template, write code with a cloud SDK, or deploy through an enterprise CI/CD pipeline. Whatever the tooling choice, each deployment results in many API calls being executed by the cloud provider.
+
+An API call can pass every native authorization check and still create an unsafe resource. An unencrypted database, a publicly accessible function, or missing resource tags are just a few common examples of the thousands of possible misconfigurations. CWS introduces a control point into the API call path to ensure the resource being created or modified complies with policy.
+
+Stop risky deployments before they take effect
+
+Take a cluster in Amazon Redshift, a popular data warehousing service. If a developer accidentally sets the PubliclyAccessible parameter to true, the cloud provider will create the cluster exactly as requested, potentially making the company’s data warehouse publicly reachable. A later security scan may detect the misconfiguration as a breach of policy, but only after the risky resource is already live. CWS moves that decision into the request path instead. It checks the API calls before they reach the cloud provider, blocks the risky create request, and returns feedback so the developer can correct the parameter and redeploy. The misconfigured cluster is never deployed publicly, so there’s no exposed resource to remediate.
+
+The diagram below shows this example with CWS in the workflow. On the first attempt, CWS identifies that the request enables public access — a breach of policy. It blocks the create request and tells the developer why. The developer now updates their deployment code and redeploys. The corrected request passes CWS’s policy evaluation and continues to AWS for execution. The cluster is created without any public exposure, in line with policy.
+
+While detection still has an important role in a layered security model, CWS reduces alert and remediation toil by preventing the misconfiguration in the first place. Developers receive immediate feedback so they can fix the problem in their deployment code. Those fixes carry forward into future deployments, improving security posture beyond the initial blocked request.
+
+Apply policy to the request, not the tool
+
+Permission to change a resource doesn’t necessarily constrain how it can be configured. An AWS identity and access management (IAM) policy can grant a deployment pipeline permission to add security group rules without restricting the ports or source IP ranges those rules allow.
+
+The diagram below shows the same change made through Terraform and Boto3, the AWS SDK for Python. Both attempt to open Secure Shell (SSH) access on port 22 from any IPv4 address (0.0.0.0/0). CWS maps both attempts to the same AWS operation, ec2:AuthorizeSecurityGroupIngress, and evaluates the request parameters against the same policy. It blocks both requests containing the public range. If the private range 10.0.0.0/8 were specified instead, the request would pass the CWS policy check and continue to AWS, where AWS’s own permissions still apply.
+
+The same policy could be extended to block the IPv6 equivalent range (::/0) and protect against later changes through ec2:ModifySecurityGroupRules. With the checks applied at the API request level, developers can use the tools that fit their workflows without security teams having to reimplement the guardrails for each one.
+
+The same approach applies to Cloudflare APIs. For example, a team with EU data residency requirements can configure a CWS policy to block R2 bucket-creation requests that do not specify the EU jurisdiction. CWS checks that setting in requests made through the Cloudflare REST API, before the bucket is created.
+
+Check the destination, not just the endpoint
+
+The same checks extend beyond deployments to the API calls workloads make at run time. An application running on an Amazon EC2 instance might send customer records to an AWS Lambda function for processing. If the application is compromised, an attacker could try to send those records to a function in their own AWS account, using their own credentials. A network rule that allows access to the Lambda API endpoint does not distinguish between trusted and untrusted destination accounts.
+
+With CWS in the request path, a policy checks the destination account against a list of approved corporate accounts. As shown in the diagram below, a request to a function in a corporate account is allowed, while a request to a function in an unapproved account is blocked before the records are sent.
+
+This risk isn’t unique to any particular cloud provider. A core principle of Cloud Workload Security is that allowing access to a cloud service doesn’t mean every account or tenant for that service is a trusted destination.
+
+Define the policy, choose how it applies
+
+Different applications and teams have different risk profiles. You might require sensitive production workloads to remain private while allowing public access for your public website. CWS uses filters to apply the right policies to each, rather than imposing the same restrictions on every request.
+
+Filters can match customizable identities, known as “workloads"" in CWS, built from the caller’s cloud account, credentials, source network, or other request attributes. These identities let you apply controls to particular individuals, teams, or workloads. CWS also uses an operation map (discussed below) to let you target specific cloud services and API operations, so a policy can cover a single action or a broader set of related changes.
+
+When a request matches a policy’s filters, Rego determines whether it’s allowed. Rego is the powerful policy language used by Open Policy Agent, with a wide range of built-in functions. You can combine these functions into reusable rules that express your organization’s security requirements, from checking a single parameter to evaluating complex combinations of request values.
+
+package policy.redshift_public_access default valid := false # CreateCluster must explicitly disable public access. valid if { input.application.operation == ""CreateCluster"" input.http.request.body.PubliclyAccessible == false } # ModifyCluster must not enable public access. valid if { input.application.operation == ""ModifyCluster"" not input.http.request.body.PubliclyAccessible }
+
+The policy above enforces the Redshift guardrail from our earlier example. It only allows requests for Redshift CreateCluster when PubliclyAccessible is explicitly set to false. Any subsequent ModifyCluster requests can update other settings or reapply false, but cannot change it to true. This prevents public access from being enabled both during creation and through later updates all within a single policy.
+
+The same approach applies to Cloudflare APIs. For workloads that must store data in the European Union, CWS can require R2 bucket-creation requests to explicitly select the EU jurisdiction. Requests that omit the jurisdiction or select another value are blocked before the bucket is created. This check is particularly useful at creation time because an R2 bucket’s jurisdiction cannot be changed later.
+
+package policy.cloudflare_r2_jurisdiction default valid := false # Require new R2 buckets to use the EU jurisdiction. valid if { input.http.request.headers[""cf-r2-jurisdiction""] == ""eu"" }
+
+How Cloud Workload Security works
+
+Because CWS runs in your own cloud account, you control where it sits and which traffic passes through it. You may start by routing requests from deployment tools through CWS, extend enforcement to cloud API calls made by workloads, or make it the required path for cloud API traffic leaving your environments. The choice is yours.
+
+When a request reaches the proxy, CWS maps it to a recognizable cloud-provider operation, such as the AWS IAM action redshift:CreateCluster from our earlier example. You can scope policies using familiar actions rather than matching HTTP methods, hosts, and paths yourself. Together with workload scoping, these mappings help CWS select the relevant policies for each request, avoiding unnecessary policy evaluation.
+
+When cloud providers introduce new features and services, they update their SDKs to support the corresponding API changes. Those SDK releases automatically trigger updates to CWS’s operation map, keeping coverage closely in step with provider releases so you can apply guardrails to new capabilities as you adopt them. Mapping updates are distributed independently of the proxy software, so extending coverage does not require redeploying the proxy.
+
+The proxy pulls configuration, policies, and the latest operation mappings from the Cloudflare control plane, then uses those local copies to evaluate requests within your environment. Policy decisions happen on the proxy, directly in the request path.
+
+Get started with Cloud Workload Security
+
+Cloud Workload Security is available in open beta to all Cloudflare customers. Set up a Cloudflare One account, deploy the CWS proxy, and start applying policies."
+79934f8793a7,79934f8793a7,2026-12-10 13:39 UTC,Product & Roadmap,,Help Net Security,AI Security,Article,ITRS adds conversational incident investigation to Agentic SRE,https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/,"ITRS has expanded its Agentic SRE capabilities with Insights, a conversational investigation capability that lets teams question live telemetry in plain language, and a new MCP...","ITRS has expanded its Agentic SRE capabilities with Insights, a conversational investigation capability that lets teams question live telemetry in plain language, and a new MCP server that brings Agentic SRE into the AI tools they already use. Both are available in beta. The new capabilities build on the Agentic SRE capabilities for Root Cause Analysis and Product Support that ITRS introduced in March 2026.
+
+Like those capabilities, Insights and the MCP server are built on the agentic AI layer of the ITRS observability platform. They reason over the same real-time telemetry data and are designed to the same standards: transparent reasoning operators can follow, controls that keep teams in charge of every decision, including the option to use their own models, and a clear evidence trail that supports audit and compliance.
+
+Insights lets observability and SRE teams work through an incident from first alert to explanation, inside the ITRS platform. They can now use natural language to rapidly collect known predictors of root cause and see the evidence behind each answer, including metric charts, severity timelines, logs, and traces. Follow-up questions keep the context, and findings can be turned into a dashboard with all metrics explained, so conclusions can be checked, shared, and reviewed.
+
+Insights works alongside the Root Cause Analysis and Support capabilities as part of one Agentic SRE experience. Insights shows the evidence, Root Cause Analysis proposes a likely cause with remediation steps, and Support answers product questions. Users simply start with a question, and Agentic SRE routes it to the right capability.
+
+The MCP server takes Agentic SRE beyond the ITRS platform. MCP is fast becoming the standard way AI assistants connect to enterprise systems. With the new MCP server, the AI assistants firms already use, such as Claude and Cursor, gain governed access to their telemetry in the ITRS platform and to Agentic SRE itself.
+
+Observability and SRE teams can check service health, run root cause analysis, or summarize an incident from wherever they work, and get one answer that combines live telemetry with context from applications such as Confluence, ServiceNow, and Slack. Firms stay in control of which tools connect and what data they can reach.
+
+“In mission-critical IT operations, AI must deliver more than answers, it must deliver evidence,” said Ryan Terpstra, CEO of ITRS.
+
+“As agentic AI becomes embedded in enterprise IT operations, transparent reasoning, auditability and interoperability are essential. We designed ITRS Agentic SRE around these principles from the outset. By combining real-time observability data with agentic intelligence and an open ecosystem of AI tools, we’re enabling enterprises to investigate and resolve incidents faster while retaining control.”"
+8d5b5d6c02a1,8d5b5d6c02a1,2026-12-10 13:23 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY announces next-gen AI-powered smart contract review tool | EY - Global,https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Y3YU92MHVxNmEwYnVXcUNQc2FDbVBjN0tsNUlNZVJvTTJXaXdEdzY3SXVlcDNSMjV3cVY2TnFYMVhwRXZHcmNmbFNCR3gxWlhVa0FFekpRM1lFMGNydW1uU0xldGJHQ3E5VXdtODdDYzczUEsxa0Z1cFEzSjlxUHNJUjR5OU1YOVl3UmVpcTN2YWs4MmZic09MYnUzUXJFUWgw?oc=5,,
+a637bd2e2eb1,a637bd2e2eb1,2026-12-10 07:15 UTC,Product & Roadmap,,Bleeping Computer,AI Security,Article,"ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/,"ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features","ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web.
+
+According to OpenAI's status page, the incident affects six ChatGPT components and one Codex component.
+
+You may also experience problems with Dots, Pages, Sites, downloading files, and accessing the Admin Console.
+
+OpenAI initially reported the incident at 5:03 AM ET on December 10, 2026, saying it was investigating errors loading ChatGPT conversations and Dots, alongside setup failures in ChatGPT Work.
+
+The company has since identified the cause and is deploying a fix.
+
+""We have identified the cause of elevated errors affecting ChatGPT on the web and are deploying a fix to mitigate the issue,"" OpenAI explained in an update to its service status page.
+
+OpenAI says it will continue monitoring the impact as the fix rolls out, but it hasn't provided an estimated time for full recovery.
+
+If you're having trouble accessing ChatGPT or Codex Web, the problems appear to be related to this ongoing incident rather than an issue with your account or device.
+
+This is a developing story...
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug
+
+OpenAI says it's doubling Pro usage limits and bringing Work features to Chat
+
+OpenAI doubles ChatGPT Pro usage limits after backlash over planned 50% cut
+
+OpenAI's GPT-6.1 Terra is safer overall, but shows more destructive-action flags in tests
+
+OpenAI launches GPT-6.1 Terra with 3x faster AI agents, 50% lower pricing"
 aa6cf30e7d5f,aa6cf30e7d5f,2026-12-10 07:44 UTC,Product & Roadmap,NCC Group,Google News: NCC Group,N/A,Article,NCC Group Announces Chris Stone To Retire As Chair,https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkJ5NTJEQ2FkWFVKaV9XV2dOYmJGbUJwbjA5WFJYb2x0OTN0c3lIN0dDS2Q4ZDlaajhxOVYzTms4REQteEJINHV1WUkxQk5nb3hHVXg1VWZJTGtZRlpnSlZzd1lDaGlUWXJYZ0lMTmZjYTRpa3hFUk1jc0xIRVFTZzE2NXpwVXlJNXVPOGRINktSejlFODhFOTg2b2hkRWU4ZEFoeG82M2NNMGJOcnpQSDMtRExlRDhOOTJUcA?oc=5,,
+4ac5f63540a0,f653dee337ce,2026-12-10 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"December 10, 2026",https://docs.taegis.secureworks.com/release/notes/#3931-december-10-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
+
+3.9.27 (November 5, 2026)🔗
+
+Features
+
+Cases Closed Status Reason: You can now see the optional Close Reason entered when a case was closed by hovering over the Info icon next to the status in the Cases table and case details.
+
+IDR NHI Details Activity Log: For IDR customers, non-human identity (NHI) details pages now have an Activity Log section that shows authentication and cloud audit events related to the identity.
+
+Threat Intel Explorer Indicators: For users opted into Preview mode, Threat Intelligence Explorer now has an Indicators tab that lists indicators of compromise (IOC) provided by the CTU.
+
+Fixes
+
+Cases Name Filter: Fixed an issue where the Name filter did not return cases with Windows paths in their titles.
+
+Copy Link in Safari: Fixed an issue where Copy Link options throughout XDR did not copy links to the clipboard in Safari.
+
+Docs
+
+Sophos AI Defense: Instructions for signing up for a free trial of the new Sophos AI Defense (AID) feature are now available.
+
+3.9.26 (October 29, 2026)🔗
+
+Features
+
+IDR Integration Health Status and Reason: For IDR customers, each integration now reports a health status. When an integration is not healthy, IDR shows the reasons why and the action you can take to fix it, so you can resolve most issues without contacting Support.
+
+Fixes
+
+Add Evidence to Case: Fixed an issue where incorrect modal placement prevented users from adding evidence to an existing case.
+
+Docs
+
+Business Email Compromise: The documentation has been updated with comprehensive detector information.
+
+3.9.25 (October 22, 2026)🔗
+
+Features
+
+Identity Updates: The following updates have been made to IDR:
+
+Device details pages have been redesigned and now show the device summary in one tab and findings associated with the device in another.
+
+Group details pages have been redesigned and now show a section with tabs for users, groups, NHIs, and devices that are members of the group in the Summary tab.
+
+Entity details pages now show a Fingerprint icon and risk score for entities enriched with identity data from IDR.
+
+MFA Temporary Code: We have removed the option to send a temporary code to your email instead of entering a code from your enrolled authenticator app during the login process.
+
+Live Endpoint Search: Live Endpoint Search in XDR is now generally available.
+
+Fixes
+
+Login Page in Microsoft Edge: Fixed an issue that could prevent the XDR login page from loading in Microsoft Edge.
+
+Endpoint Response Actions: Some endpoint response actions were unavailable on endpoint details pages even when those actions were available for the host elsewhere in XDR. This has been fixed.
+
+Multiple Case Attachments: Fixed an issue where uploading multiple file attachments to a case resulted in an error and duplicate attachments.
+
+Related Process Data: The Related Process Data section in some Sophos Endpoint file modification event details could display an error and fail to load data. This has been fixed.
+
+Cases Table Pinned Columns: Fixed an issue where pinned columns in the Cases table did not persist when the page was refreshed.
+
+Docs
+
+Veeam Backup & Replication: Guidance on integrating Veeam Backup & Replication data into Secureworks® Taegis™ XDR is now available.
+
+3.9.24 (October 15, 2026)🔗
+
+Fixes
+
+Taegis XDR User Admin Summary: We have fixed an issue that stopped users from creating this report.
+
+Docs
+
+Cisco Umbrella Integration Guide: The instructions to integrate Cisco Umbrella via customer-managed S3 bucket have been corrected.
+
+3.9.23 (October 8, 2026)🔗
+
+Features
+
+Full Screen Search Results: You can now click Full Screen above Data Lake Search results to see them in a larger view.
+
+Process Trees Related Events: All users can now view events related to a process node in the Process Tree view.
+
+Live Endpoint Search: Users opted into Preview mode can now use Live Endpoint Search natively in XDR to query their devices with the Sophos Agent.
+
+Fixes
+
+Identity Overview: The dashboard was showing findings for disabled posture checks. This has been fixed.
+
+Docs
+
+Non-Human Identity Details: Documentation of non-human identity details in Taegis™ IDR is now available and includes background information about Microsoft Entra Agent ID objects.
+
+3.9.22 (October 1, 2026)🔗
+
+Features
+
+AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported XDR workflows, is now generally available.
+
+Inventory Information Event Schema: A new Inventory Information event schema reports device inventory data that's either logged or proactively collected.
+
+Process Trees Related Events: Users opted into Preview mode can now view events related to a process node in the Process Tree view.
+
+Fixes
+
+Data Retention: Organization data retention wasn’t appearing on the Subscriptions page as expected. This has been fixed.
+
+3.9.21 (September 24, 2026)🔗
+
+Features
+
+AI Expression Assistant: Users opted in to Preview mode can now use the AI Expression Assistant to create CEL expressions from natural language descriptions in supported XDR workflows.
+
+Fixes
+
+No Data in Case Response Widget: For some tenants, the Case Response widget on the Security Posture Dashboard was not loading data. This has been fixed.
+
+3.9.20 (September 17, 2026)🔗
+
+Features
+
+Identity Overview MFA Coverage Widget: The MFA Coverage widget now excludes on-premises Active Directory identities, which don't support native MFA.
+
+Fixes
+
+IDR Setup: After granting consent in Microsoft Entra during the IDR setup workflow, users were not redirected back to the setup wizard in XDR. This has been fixed.
+
+Docs
+
+Supported CEL Macros: All supported CEL macros are now documented.
+
+Identity Response Actions: Guidance for configuring on-premises automations and response actions is now available.
+
+3.9.19 (September 10, 2026)🔗
+
+Features
+
+Rubrik Integration: You can now configure a Rubrik integration.
+
+Fixes
+
+Custom Widgets: Some users were prevented from creating custom widgets when a query matched multiple event data types. This has been fixed.
+
+Taegis MDR Dashboard: Some mean time analytics on the Taegis MDR Dashboard were missing data for certain months. This has been fixed.
+
+3.9.18 (September 3, 2026)🔗
+
+Features
+
+Identity Manually-Added Domains: For IDR subscribers, credential leak monitoring now supports manual domain management and DNS TXT verification, allowing administrators to add, verify, monitor, and remove domains individually.
+
+Identity Authentication Locations: For IDR subscribers, we've added a search bar and IP address pivot search to the Authentication Locations section of the Identity Details Activity Log tab.
+
+Forensic Information Event Schema: A new Forensic Information event schema returns forensic information that's been pulled, queried, or discovered on a device, including Windows services and startup items.
+
+Fixes
+
+Case Details: Case details now render correctly on mobile devices.
+
+3.9.17 (August 27, 2026)🔗
+
+Fixes
+
+Attach Files to Cases: You can attach multiple files at once to cases again.
+
+IDR Response Actions: Some users experienced a duplicate provider error when configuring Entra ID Response Actions in IDR. This has been fixed.
+
+Docs
+
+Detection Suppression Rules: New documentation explains how detection suppression works.
+
+Cases API Guides: The Investigations v2 API is now deprecated. Use the new Cases GraphQL API instead.
+
+3.9.16 (August 20, 2026)🔗
+
+Features
+
+Taegis™ IDR Identity Overview: The Identity Overview page has been redesigned and enhanced with new widgets that show an organization-level view of identity risk.
+
+Taegis™ IDR Posture Check Preferences: The Posture Check Preferences tab has been redesigned with a table view and additional filters to find specific posture checks.
+
+Fixes
+
+Completed Reports: Fixed an issue where the Completed Reports tab showed only the first 100 reports. You can now view all available completed reports.
+
+Custom Connector Publishing: Fixed an issue where the Custom Connector publishing panel could close before it reported a save failure.
+
+3.9.15 (August 13, 2026)🔗
+
+Features
+
+Process Search Enhancement: You can now use the IN operator to search for specific processes in Lineage and Process Tree views.
+
+Patch State Information Event Schema: A new Patch State Information event schema reports the installation of an OS patch to a device and any associated knowledge base articles.
+
+API Credential Role: You can now specify the user role permissions applied to API credentials you add in Manage API Credentials. Previously the role defaulted to Tenant Analyst.
+
+Fixes
+
+Query Builder Export: The Export All as CSV action in Query Builder event search results was not generating an export. This has been fixed.
+
+3.9.14 (August 6, 2026)🔗
+
+Features
+
+Enhanced Cases Experience: The following enhancements to review, manage, and respond to cases are now generally available:
+
+A new case summary view
+
+New case details header
+
+New Response tab
+
+Both manual and automatic case templates
+
+Identity On-Premise Active Directory: On-Premise Active Directory is now a supported Identity Provider for IDR, in addition to Microsoft Entra. On-Premise AD allows you to deploy the Sophos ITDR sensor to extend identity security monitoring to your on-premise AD environment.
+
+Fixes
+
+Cisco Duo Federal: Sophos XDR now accepts Cisco Duo Federal API hostnames (for example, api-abc12345.duofederal.com) in addition to standard Cisco Duo hostnames.
+
+3.9.13 (July 30, 2026)🔗
+
+Features
+
+Event Lineage Process Trees: The process tree view of an event lineage is now available to all users.
+
+Enhanced Cases Experience: For users opted in to Preview mode, the following enhancements make it faster to review, manage, and respond to cases:
+
+Case Summary View: When you click a case on the Cases page, a slide-out shows a new summary view of the case's key information, including the case header, Case Summary, Key Findings, Timeline, and Comments. This lets you triage and review a case without losing your place.
+
+Case Details Page: Case details pages have been redesigned with a new header of key attributes across the top of the page, and reorganized Case Summary, Key Findings, and Case Details sections on the Overview tab.
+
+Response Tab: A new Response tab on case details pages give you a centralized place to see and perform configured response actions on the entities associated with the case.
+
+Case Templates: Case templates now support both manual and automatic cases and can now be found at Cases > Templates.
+
+Docs
+
+Microsoft Defender XDR Integration Guide: A new section for updating a migrated integration has been added to the guide, along with additional details throughout. The legacy Defender guides have been removed.
+
+Azure Data Collector: Information about the updated ARM template has been added to the configuration notes.
+
+3.9.12 (July 23, 2026)🔗
+
+Features
+
+Process Trees: Users opted into Preview mode can now view a process lineage as a process tree. The process tree is a top-down view of the process lineage for users who want a rapid visualization of the parent process, as well as all its children and siblings.
+
+Copy Advanced Searches: You can now copy an Advanced Search query to your clipboard from the AI Search and the Query Editor by clicking the Copy icon .
+
+Identity Updates: Many updates have been made to IDR and the Identity docs, including:
+
+Identities now include an Identity Risk Score, which indicates the overall level of risk associated with each identity.
+
+The Identity Details Activity Log tab has been redesigned.
+
+New Identity FAQs have been added.
+
+Fixes
+
+Detections table: The Detections table was occasionally timing out during loading. This has been fixed.
+
+Top Risky Users: The Top Risky Users widget wasn’t loading data fully. This has been fixed.
+
+3.9.11 (July 16, 2026)🔗
+
+Features
+
+Playbook Execution Outcome Details: You can now hover over the Outcome in playbook execution tables throughout XDR to see a tooltip with details.
+
+AWS Data Collector: The CloudFormation template used for configuring AWS data collectors has been simplified. For information on migrating to the new template, see Legacy Template Notes.
+
+IDR App Permissions: For IDR customers, application details pages now include tables of application and delegated permissions.
+
+Claroty xDome Integration: Taegis™ XDR for OT customers can now configure a Claroty xDome integration.
+
+Fixes
+
+Taegis XDR Trends Report: Fixed an issue where the Data Usage by Billing Cycle section was missing from Taegis XDR Trends Reports.
+
+Identity Finding Details: Identity finding details now load without error.
+
+Docs
+
+Automation Connector Credentials: Documentation that explains how connector credentials are stored, protected, accessed, and retired is now available.
+
+Integration Event Time and Time Zone Handling: This new document explains how the platform determines an event's time from integration logs, how included or excluded time zones affect that value, and what to do when event timestamps look incorrect.
+
+Power BI for XDR: The Power BI template has been updated with fixes and improvements.
+
+3.9.10 (July 9, 2026)🔗
+
+Fixes
+
+Resolved Detections: The Detections table now has live refresh, so you don't have to manually refresh the page after resolving detections.
+
+3.9.9 (July 2, 2026)🔗
+
+Features
+
+Escalation Policy Robocall Details: Robocall notifications made for case-related notification rules now include the case type, priority, and title to help you decide whether you need to take immediate action.
+
+Nozomi Vantage Integration: Taegis™ XDR for OT customers can now configure a Nozomi Vantage integration.
+
+3.9.8 (June 25, 2026)🔗
+
+Features
+
+Search a Lineage: The event lineage search, which allows searching across the entire lineage tree and supporting data objects, is now generally available.
+
+Fixes
+
+Identity Failed Logins: The Failed Logins card on an identity's Activity Log tab wasn't returning accurate activity. This has been fixed.
+
+3.9.7 (June 18, 2026)🔗
+
+Features
+
+Identity Findings: IDR findings are now available as detections. By default, critical- and high-risk findings will automatically generate cases assigned to your organization. For more details, see Findings and Cases.
+
+Playbook Execution Outcome: A new Outcome column is available to add to playbook execution tables throughout XDR.
+
+Fixes
+
+Data Source Details Alignment: The content within data source details now aligns correctly.
+
+Docs
+
+Azure Data Collector OS Disk Migration: Guidance is now available for migrating an Azure data collector OS disk from Standard HDD to Standard SSD.
+
+Detection Operation Aliases: Documentation for using detection operation aliases in the Detections API is now available.
+
+3.9.6 (June 11, 2026)🔗
+
+Features
+
+Search a Lineage: Users opted into Preview mode can now search an event lineage across the entire lineage tree and supporting data objects.
+
+Identity Updates: For IDR customers, several updates have been made to the Identity area, including:
+
+Top Sign-in Locations: A new section on the Identity Details page called Top Sign-in Locations maps the user’s top sign-in locations, including counts and breakdowns by public and private IP activity.
+
+Findings Filter: A new filter, Last Modified, is now available on the Identity Findings table.
+
+Configured Integrations: In Identity Settings, the former Cloud API Integrations table is now called Configured Integrations.
+
+Docs
+
+New Schemas: Identity Findings and Software Inventory Information events are now referenced in the Schemas table.
+
+GCP Key Rotation: Steps to rotate your Google Cloud Platform JSON keys have been added.
+
+3.9.5.1 (June 8, 2026)🔗
+
+Docs
+
+Taegis IP Address Ranges: The following guides have been updated with the new XDR IP address ranges used to make inbound connections to your network for the integrations, which should be added to your allow lists. If you previously allowed older IP addresses for these integrations, we recommend removing them after 30 days from this date, unless informed otherwise.
+
+Abnormal Inbound Email Security
+
+Microsoft Azure Event Hubs
+
+Mimecast API 2.0
+
+Okta
+
+3.9.5 (June 4, 2026)🔗
+
+Features
+
+Microsoft Defender XDR Integration: The new Microsoft Defender XDR integration that replaces the legacy Microsoft Defender for Endpoint integration is now available. Customers with the legacy integration will be automatically migrated to the new version with no action required.
+
+Saved Query Categories: You can now add a new saved query category when saving a search in Data Lake Search. You can still add new categories on the Saved Queries page.
+
+3.9.4 (May 28, 2026)🔗
+
+Features
+
+BYOTI Detections: Bring Your Own Threat Intelligence (BYOTI) detection titles now omit schema references to improve accuracy for grouped detections, with Netflow-based detections remaining unchanged.
+
+Docs
+
+HTTP Ingest API: Get Started with the HTTP Ingest API is a new document that defines the request and response semantics of the HTTP Ingest endpoint and provides guidance for building reliable senders against it.
+
+3.9.3 (May 21, 2026)🔗
+
+Features
+
+Delinea Secret Server: You can now integrate Delinea Secret Server audit and security events into Secureworks® Taegis™ XDR.
+
+Fixes
+
+HA Data Collector Host Proxy: The Host Proxy was shown twice on HA Data Collector details pages. This has been fixed.
+
+Docs
+
+Microsoft Graph Security API Alerts: The Microsoft Graph Security API v1 (legacy) and Microsoft Graph Security API Alerts v2 integration guides have been updated to account for Microsoft's deprecation of the v1 API. A new Microsoft Graph Security API Alerts v2 Troubleshooting doc is also now available.
+
+Custom Parser Updates: Custom Parser Syntax has been updated with additional details on LENGTH(), VALIDATE_ALL_JSONPATHS_EXIST(), and indexing. Details on GeoSummary support have been added to Auth Schema, Netflow Schema, and Types Schema.
+
+Sub-processors: The Sub-processors used for Sophos products and services can now be found on the Sophos website.
+
+3.9.2 (May 14, 2026)🔗
+
+Docs
+
+Microsoft Integration Guides: Several Microsoft integration guides were updated recently with instructions on creating Azure applications for ingesting logs. These include Microsoft Azure Activity Logs, Microsoft Entra Risk Detection, and Microsoft Graph Security API Alerts v2.
+
+3.9.1 (May 7, 2026)🔗
+
+Features
+
+Agent Trends Report: The agent counts in the Agent Trends Report now include only agents that send telemetry each day. Agents drop from the count when they stop reporting after one day rather than after 30 days, as was previously the case.
+
+3.9.0.1 (May 1, 2026)🔗
+
+Features
+
+Sophos AI Assistant: The Sophos AI assistant, a generative AI tool that helps you investigate security issues using natural-language prompts, is now generally available.
+
+3.9 (April 30, 2026)🔗
+
+Features
+
+Updates to Cases: The following updates to cases are now generally available:
+
+AI Case Summary: A new AI-generated summary provides a natural language overview of the case based on available case data. For details, see Case Summary.
+
+Case Risk Score: The case risk score provides a visual indicator of case severity, helping you quickly prioritize your investigative work. For details, see Case Risk Score.
+
+Bulk Close Cases: Close multiple cases at once to streamline case management. For details, see Close Multiple Cases.
+
+New Chat Experience: The improved Taegis chat experience is now generally available. For more information, see Taegis Chat.
+
+Fixes
+
+Identity Insights: The Insights tab is loading again as expected.
+
+Saved Queries Filters: The Search Activity filter on the Saved Searches table works consistently again.
+
+Edit Custom Role: The timestamp of a custom role’s last modification now displays the correct date and time.
+
+Command-Line Display: Extra-long command-line prompts on a process event details page are now displayed in a scrollable box instead of being truncated.
+
+Docs
+
+NDR Release Notes: Release notes for NDR are now available.
+
+3.8.25 (April 23, 2026)🔗
+
+Features
+
+Sophos AI Assistant: Tenant Admins opted in to Preview mode can now use the Sophos AI assistant, a generative AI tool that helps you investigate security issues using natural-language prompts.
+
+Updates to Cases: The following updates are now available to users opted in to Preview mode:
+
+AI Case Summary: A new AI-generated summary provides a natural language overview of the case based on available case data. For details, see Case Summary.
+
+Case Risk Score: The case risk score provides a visual indicator of case severity, helping you quickly prioritize your investigative work. For details, see Case Risk Score.
+
+Bulk Close Cases: Close multiple cases at once to streamline case management. For details, see Close Multiple Cases.
+
+Fixes
+
+Missing Packet Capture: Events with packet captures were not showing the data in event details. This has been fixed.
+
+Docs
+
+Infoblox Integration Guide: The Infoblox Integration Guide has updated instructions for ingesting Infoblox BloxOne Threat Defense Data Connector logs.
+
+3.8.24 (April 16, 2026)🔗
+
+Features
+
+New Data Lake Search Experience: Data Lake Search, the new powerful interface for querying detections and events across your tenant, is now generally available. For details on improvements and migration, see Migration from Advanced Search to Data Lake Search.
+
+Fixes
+
+Searching Email Events: Pivot searches weren’t returning results for email addresses contained in @raw data. This has been fixed.
+
+Docs
+
+GCP Shared VPC: The GCP Data Collector documentation has been updated with information about deploying a GCP Shared VPC.
+
+3.8.23 (April 9, 2026)🔗
+
+Features
+
+New Data Lake Search Experience: Users opted into Preview mode can now use Data Lake Search, the new powerful interface for querying detections and events across your tenant. The planned migration date from the current Advanced Search experience to Data Lake Search is April 16, 2026. For details on improvements and migration, see Migration from Advanced Search to Data Lake Search.
+
+3.8.22 (April 2, 2026)🔗
+
+Features
+
+IDR Group Details Enhanced: For IDR customers, Group details pages now show other groups and applications associated with the group.
+
+Fixes
+
+Detection Bulk Actions: Detections could not be closed or added to a case in bulk when selecting all detections from the results of a pivot search. This has been fixed.
+
+3.8.21 (March 26, 2026)🔗
+
+Features
+
+Filter IDR Findings by VIP: For IDR customers, a new identity attribute, Is VIP, is now available as a filter on the Directory and Dark Web Intelligence tables.
+
+New Chat Experience: Users opted into Preview mode can now use our new chat experience, which lets you track conversations across multiple issues while retaining the same core chat functionality.
+
+Docs
+
+XDR Advanced Detectors: New documentation is now available for Advanced Detectors, which are purpose-built detectors that identify sophisticated threats and high-risk exposures across your environment using behavioral analysis, statistical modeling, and evidence correlation.
+
+Office 365 and Azure Data Availability: Our Office 365 and Azure Data Availability document has been updated with more extensive information about how XDR polls Microsoft APIs, which timestamp drives collection versus event time in the product, and when a gap between event time and ingest time is expected.
+
+3.8.20 (March 19, 2026)🔗
+
+Fixes
+
+Custom Role Permission: Fixed an issue where a custom role with a Cloud API Integration permission did not allow the user to see the Cloud API page.
+
+Playbook Configuration Activities: Fixed an issue where a connection set could not be removed when configuring a playbook template's activities.
+
+3.8.19 (March 12, 2026)🔗
+
+Features
+
+IDR VIP Monitoring: VIP Monitoring has left Preview mode and is now generally available to all IDR customers.
+
+Docs
+
+Google Cloud Platform (GCP) Data Collector: The instructions to install and configure a Taegis™ XDR Collector for GCP have been updated.
+
+3.8.18 (March 5, 2026)🔗
+
+Fixes
+
+Error Opening Entity from Detection: Fixed an issue where opening an endpoint entity from a detection in a new tab could fail with an error.
+
+IDR Identity Insights: Fixed an issue where the Insights tab in Identity details did not show any detections despite there being detection counts for the user shown on the Identity Risk Posture Overview.
+
+Data Source Details Issues: Fixed misaligned Sensor Type values in the Data Source Details drawer and an issue where the drawer unexpectedly closed after clicking a link in the drawer when opened from Log Collector details.
+
+3.8.17 (February 26, 2026)🔗
+
+Features
+
+Detector Explorer: Detector Explorer has left Preview mode and is now generally available to all users. It also includes expanded filtering to help you review detector coverage and identify coverage gaps.
+
+MITRE ATT&CK Detection Table Filter: The Detections table now includes an expanded MITRE ATT&CK filter that uses the full, up-to-date MITRE ATT&CK Enterprise Matrix, allowing you to filter detections in your tenant by tactic and technique.
+
+New Advanced Search Functions: Advanced Search Query Language now supports tolower and toupper to normalize string field values to lowercase or uppercase when grouping data. This enables case-insensitive aggregations and consistent grouping regardless of the original case of the data. For more information, see Query Editor.
+
+Threat Score Threat Intelligence Factors: Threat Score now factors threat intelligence from VirusTotal and APIVoid into its calculations. For more information, see Threat Score.
+
+Fixes
+
+Endpoint Agents Summary: The table now sorts correctly by creation date when you sort by the Created At column.
+
+3.8.16 (February 19, 2026)🔗
+
+Features
+
+Sophos Linux Sensor: Sophos Linux Sensor is now available for all XDR tenants.
+
+Host Entity Information: Structured Host entities in detections now show the unique Host ID instead of the Sensor ID.
+
+Fixes
+
+Structured Entities: A bug causing Target Entities to be categorized as Source Entities in Identity Authorization events has been fixed.
+
+3.8.15 (February 12, 2026)🔗
+
+Features
+
+IDR Credential Compromise Now Named Dark Web Intelligence: The Credential Compromise page of IDR is now named Dark Web Intelligence.
+
+Threat Lineage: The Lineage view in event details has been enhanced with Key Activities and Related Events sub-tabs.
+
+Fixes
+
+Accessing Sophos Fusion: Fixed an issue where clicking the Sophos Fusion button on the Endpoint Agents Summary page could fail to open Sophos Fusion in some environments.
+
+Docs
+
+IDR Integration Guide: The documentation for integrating IDR now includes details on how to complete setup if initial admin consent fails. For more information, see the IDR Integration Guide.
+
+Taegis MDR Proactive Response and Automation Playbooks: The Proactive Response and Automations Playbooks documentation now includes guidance on playbook action pre-authorization for Proactive Response. When using Playbooks with Proactive Response, you can pre-authorize only one response action per action type. For details, see Proactive Response Actions Overview, and Configured Playbooks.
+
+3.8.14 (February 5, 2026)🔗
+
+Fixes
+
+Advanced Search History: A bug causing Advanced Search History results not to load when using Safari has been fixed.
+
+Timeline of Related Detections & Events: Events weren't loading in the Timeline of Related Detections & Events if the default timeframe was adjusted. This has been fixed.
+
+3.8.13 (January 29, 2026)🔗
+
+Features
+
+Sophos Endpoint Agent for macOS: Sophos Agent for macOS is now available for all XDR tenants, following a period in Early Access. For more information, see the Sophos Agent Introduction.
+
+Threat Intelligence Explorer:
+
+You can now search through all malware, threat reports, and threat groups in the Threat Intelligence Explorer using the search field at the top of the page.
+
+You can now link directly to malware details, threat reports, and threat groups by opening the details in a new tab and copying the URL.
+
+When using the Japanese language UI, threat report titles are now returned in Japanese.
+
+Fixes
+
+Case Filters: Fixed an issue where toggling Show Archived could cause Case table filters such as Priority and Type to stay stuck in a loading state until the page was refreshed.
+
+Cases PDF Exports: Fixed an issue that truncated tables in exported case PDFs when the case’s key findings included a table.
+
+Docs
+
+Carbon Black Response Cloud Integration: Documentation related to Carbon Black Response Cloud integration has been removed as it is no longer supported.
+
+3.8.12 (January 22, 2026)🔗
+
+Features
+
+IDR My Environment Now Named Directory: The My Environment page of IDR is now named Directory.
+
+Fixes
+
+eStreamer Configuration: Modifying an eStreamer configuration now works as expected.
+
+3.8.11 (January 15, 2026)🔗
+
+Docs
+
+Taegis MDR Proactive Response: The Proactive Response documentation has been updated to reflect the current workflow.
+
+Check Point Harmony Email Security Integration Guide: The integration steps of this guide have been updated.
+
+3.8.10 (January 8, 2026)🔗
+
+Features
+
+IDR Regrant Admin Consent: Users can now regrant admin consent for the Identity Application in Entra from the Identity Settings page.
+
+Check Point Harmony Email Security Integration: Users opted into Preview mode can now access the Check Point Harmony Email integration. For more information, see the Check Point Harmony Email Security Integration Guide.
+
+Docs
+
+Zscaler Integration: The Zscaler Integration Guide now includes details for Cloud NSS integration via HTTP Ingest.
+
+3.8.9 (December 18, 2025)🔗
+
+Features
+
+Update Registered Email Address: You can now edit the email address registered to your XDR account in User Profile & Settings. For more information, see User Profile & Settings.
+
+Fixes
+
+Cloud API Integrations: Fixed an issue preventing users with appropriate permissions from editing Cloud API integrations.
+
+Custom Dashboards: Fixed an issue in Custom Dashboards where Detection Volume Trend widgets appeared blank in generated reports. Charts now display correctly and match the dashboard view.
+
+Docs
+
+Microsoft Graph Security API v2 Integration: Documentation for integrating Microsoft Graph Security API v2 is now available. Microsoft Graph Security API v2 supersedes the v1 integration. The v1 integration will be discontinued by April 2026.
+
+3.8.8 (December 11, 2025)🔗
+
+Features
+
+Case Key Findings: A warning message now displays if you try to navigate away from a case while editing the Key Findings, ensuring you’ve saved your work first.
+
+3.8.7.1 (December 5, 2025)🔗
+
+Features
+
+AlienVault OTX Integration Now Legacy: The AlienVault OTX integration is now legacy. New AlienVault OTX integrations can no longer be configured, but existing integrations will continue to function.
+
+Docs
+
+IDR Integration Guide: The integration instructions for initial Taegis™ IDR setup have been updated.
+
+3.8.7 (December 4, 2025)🔗
+
+Features
+
+Microsoft Defender Endpoint Agent Health: Microsoft Defender endpoints that report an Inactive asset status now show their Agent Health as Needs Attention instead of Critical in XDR.
+
+Fixes
+
+Executive Summary Report Data Export: The data export for Executive Summary Reports can now be downloaded as designed.
+
+Taegis™ NDR Change Management Report PDF: Taegis™ NDR Change Management Report PDFs now contain the expected contents.
+
+Taegis XDR Trends Report Translation: The translation of the Taegis XDR Trends Report has been improved.
+
+Case Closed Status: Fixed an issue where the case status had to be selected twice when closing a case.
+
+Long Command Line in Detection: Fixed an issue where the page became unresponsive when viewing a detection with a long command line.
+
+Detection Flow Widget: The Tenant and Tenant ID columns in the expanded view of the Detection Flow widget now populate as expected.
+
+3.8.6 (November 20, 2025)🔗
+
+Features
+
+Sophos Endpoint Agent: Sophos Agent for macOS is now available for all XDR tenants. For more information, see So [truncated for CSV - full text is in the JSON export]"
+22ef043ae36d,22ef043ae36d,2026-12-09 22:18 UTC,Product & Roadmap,Optiv,Google News: Optiv,N/A,Article,Former Optiv cybersecurity consulting business launches AI implementation services,https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHhpZ0hXTWw3Z3BLTlZuT3Nud1lzZTlNSGdtMHBDeTJUMjdRaUVIUjJNWjFXYnRzX2ZDVGRMT0pVNXU1VHN1MXB0VGJQQkJxd1pxa3l3VjNJNVp4UEJVZVBYQUhCVGRya3RoSXNxNC1US2g1cWlTeUFpYzNhMy1LNFNpQXowUWhPTVNJbUZsOGhqa0loRzJIVEFRaXZUb0Frb2M0dkVGNjhOdDVuZFYtWDV2MUdzUmpqSXlzQzlB?oc=5,,
 bd3013490254,bd3013490254,2026-12-09 17:40 UTC,Product & Roadmap,,Socket,Code Security,Article,"npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits",https://socket.dev/blog/npm-batch-approval?utm_medium=feed,"Released November 30, the feature makes coordinated releases easier for projects that previously had to approve every staged package individually","GitHub has begun rolling out batch approvals for npm staged publishing, allowing maintainers to approve up to 100 package versions with a single two-factor authentication (2FA) challenge. Released November 30, the feature makes coordinated releases easier for projects that previously had to approve every staged package individually.
 
 Early feedback from maintainers of large JavaScript monorepos, including Babel and thi.ng/umbrella, has identified some limitations. Within a week of the release, maintainers reported problems with the 100-package limit, cumbersome manual selection, and an approval interface that stalled during publication.
@@ -86,7 +920,6 @@ The Bitdefender GravityZone integration with Datto Autotask PSA connects custome
 Where Can We Learn More About the GravityZone–Autotask Integration?
 
 Explore the GravityZone–Autotask integration documentation to learn how to configure the integration and get started."
-651949a968a8,651949a968a8,2026-12-09 15:37 UTC,Product & Roadmap,Microsoft Security,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Hamilton Holding Corporation Releases the Defensive Frontier: Ai as the Defender and Introduces the Booz Allen Cyber Defense Index,https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnZreXpIbm5DN2V2VVdyQ01WMWpnYkJsSXBCWFpMWmY2Rlhqb1dYM1VDcVh3YXhKZUJ6dGZMRlVMSzFhbllkRks5MkVxZTJIZ1NjY3lzWFVWMWg2d3pQT205Zk1LZnh2NFl3RDBGVUxpZXN5eVRoQWFoNjdaWWZuemlBVmEteU9NNE5kdWR2bTljWGhPcVpGaDFiSW5LUjRWX3JHUEZPZmFWR2o3bG80M09HLWVvUUIyS2pZNHBnWHVEcHVfX0hGbmxwZjFpZFBkMHBXOTk4ODhINjM5cTV3YzdJcV84UUU?oc=5,,
 476ded247eba,476ded247eba,2026-12-09 13:00 UTC,Product & Roadmap,Okta,Okta Blog,Identity Security Posture Management; Email and Collaboration Security,Article,Okta launches in-line blocking of known malicious infrastructure,https://sec.okta.com/articles/okta-launches-blocking-of-known-phishing-infrastructure/,This free feature within Okta Identity Engine decreases exposure to phishing attacks,"Okta is on a mission to defeat phishing attacks. Starting December 7, 2026, Okta will evaluate inbound authentication traffic and automatically deny requests from adversary infrastructure. This free feature within Okta Identity Engine decreases exposure to phishing attacks. For more information, see this post on the Okta Threat Intelligence blog."
 112fd9dc7951,112fd9dc7951,2026-12-09 11:34 UTC,Product & Roadmap,SonicWall,Google News: SonicWall,N/A,Article,HFI expands managed security services through SonicWall collaboration,https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5,,
 04ec19f3b573,04ec19f3b573,2026-12-09 09:35 UTC,Product & Roadmap,,Infosecurity Magazine,AI Security,Article,UK Government Unveils National Cyber Action Plan with Urgent Call to Action,https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/,"“This means they need to know how they can launch their ‘lifeboats,' keep essential operations running, and recover safely if their critical systems go down,” he added","The UK government has called on UK businesses to take urgent action against AI-enabled threats as it unveiled a series of 40 measures including legislative reforms and new funding.
@@ -1061,717 +1894,6 @@ With compensating control awareness, Falcon Exposure Management identifies that 
 
 While the vulnerability still requires remediation, a clearer understanding of the protections in place enables security teams to assess whether immediate patching is necessary or whether remediation can follow the regular maintenance cycle without introducing unacceptable risk."
 3aba5a19eb28,3aba5a19eb28,2026-12-03 21:47 UTC,Product & Roadmap,,Dark Reading,AI Security,Article,AWS Announces New Continuum Capabilities to Boost AI Security,https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent,,
-4ac5f63540a0,f653dee337ce,2026-12-03 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"December 3, 2026",https://docs.taegis.secureworks.com/release/notes/#3930-december-3-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
-
-3.9.27 (November 5, 2026)🔗
-
-Features
-
-Cases Closed Status Reason: You can now see the optional Close Reason entered when a case was closed by hovering over the Info icon next to the status in the Cases table and case details.
-
-IDR NHI Details Activity Log: For IDR customers, non-human identity (NHI) details pages now have an Activity Log section that shows authentication and cloud audit events related to the identity.
-
-Threat Intel Explorer Indicators: For users opted into Preview mode, Threat Intelligence Explorer now has an Indicators tab that lists indicators of compromise (IOC) provided by the CTU.
-
-Fixes
-
-Cases Name Filter: Fixed an issue where the Name filter did not return cases with Windows paths in their titles.
-
-Copy Link in Safari: Fixed an issue where Copy Link options throughout XDR did not copy links to the clipboard in Safari.
-
-Docs
-
-Sophos AI Defense: Instructions for signing up for a free trial of the new Sophos AI Defense (AID) feature are now available.
-
-3.9.26 (October 29, 2026)🔗
-
-Features
-
-IDR Integration Health Status and Reason: For IDR customers, each integration now reports a health status. When an integration is not healthy, IDR shows the reasons why and the action you can take to fix it, so you can resolve most issues without contacting Support.
-
-Fixes
-
-Add Evidence to Case: Fixed an issue where incorrect modal placement prevented users from adding evidence to an existing case.
-
-Docs
-
-Business Email Compromise: The documentation has been updated with comprehensive detector information.
-
-3.9.25 (October 22, 2026)🔗
-
-Features
-
-Identity Updates: The following updates have been made to IDR:
-
-Device details pages have been redesigned and now show the device summary in one tab and findings associated with the device in another.
-
-Group details pages have been redesigned and now show a section with tabs for users, groups, NHIs, and devices that are members of the group in the Summary tab.
-
-Entity details pages now show a Fingerprint icon and risk score for entities enriched with identity data from IDR.
-
-MFA Temporary Code: We have removed the option to send a temporary code to your email instead of entering a code from your enrolled authenticator app during the login process.
-
-Live Endpoint Search: Live Endpoint Search in XDR is now generally available.
-
-Fixes
-
-Login Page in Microsoft Edge: Fixed an issue that could prevent the XDR login page from loading in Microsoft Edge.
-
-Endpoint Response Actions: Some endpoint response actions were unavailable on endpoint details pages even when those actions were available for the host elsewhere in XDR. This has been fixed.
-
-Multiple Case Attachments: Fixed an issue where uploading multiple file attachments to a case resulted in an error and duplicate attachments.
-
-Related Process Data: The Related Process Data section in some Sophos Endpoint file modification event details could display an error and fail to load data. This has been fixed.
-
-Cases Table Pinned Columns: Fixed an issue where pinned columns in the Cases table did not persist when the page was refreshed.
-
-Docs
-
-Veeam Backup & Replication: Guidance on integrating Veeam Backup & Replication data into Secureworks® Taegis™ XDR is now available.
-
-3.9.24 (October 15, 2026)🔗
-
-Fixes
-
-Taegis XDR User Admin Summary: We have fixed an issue that stopped users from creating this report.
-
-Docs
-
-Cisco Umbrella Integration Guide: The instructions to integrate Cisco Umbrella via customer-managed S3 bucket have been corrected.
-
-3.9.23 (October 8, 2026)🔗
-
-Features
-
-Full Screen Search Results: You can now click Full Screen above Data Lake Search results to see them in a larger view.
-
-Process Trees Related Events: All users can now view events related to a process node in the Process Tree view.
-
-Live Endpoint Search: Users opted into Preview mode can now use Live Endpoint Search natively in XDR to query their devices with the Sophos Agent.
-
-Fixes
-
-Identity Overview: The dashboard was showing findings for disabled posture checks. This has been fixed.
-
-Docs
-
-Non-Human Identity Details: Documentation of non-human identity details in Taegis™ IDR is now available and includes background information about Microsoft Entra Agent ID objects.
-
-3.9.22 (October 1, 2026)🔗
-
-Features
-
-AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported XDR workflows, is now generally available.
-
-Inventory Information Event Schema: A new Inventory Information event schema reports device inventory data that's either logged or proactively collected.
-
-Process Trees Related Events: Users opted into Preview mode can now view events related to a process node in the Process Tree view.
-
-Fixes
-
-Data Retention: Organization data retention wasn’t appearing on the Subscriptions page as expected. This has been fixed.
-
-3.9.21 (September 24, 2026)🔗
-
-Features
-
-AI Expression Assistant: Users opted in to Preview mode can now use the AI Expression Assistant to create CEL expressions from natural language descriptions in supported XDR workflows.
-
-Fixes
-
-No Data in Case Response Widget: For some tenants, the Case Response widget on the Security Posture Dashboard was not loading data. This has been fixed.
-
-3.9.20 (September 17, 2026)🔗
-
-Features
-
-Identity Overview MFA Coverage Widget: The MFA Coverage widget now excludes on-premises Active Directory identities, which don't support native MFA.
-
-Fixes
-
-IDR Setup: After granting consent in Microsoft Entra during the IDR setup workflow, users were not redirected back to the setup wizard in XDR. This has been fixed.
-
-Docs
-
-Supported CEL Macros: All supported CEL macros are now documented.
-
-Identity Response Actions: Guidance for configuring on-premises automations and response actions is now available.
-
-3.9.19 (September 10, 2026)🔗
-
-Features
-
-Rubrik Integration: You can now configure a Rubrik integration.
-
-Fixes
-
-Custom Widgets: Some users were prevented from creating custom widgets when a query matched multiple event data types. This has been fixed.
-
-Taegis MDR Dashboard: Some mean time analytics on the Taegis MDR Dashboard were missing data for certain months. This has been fixed.
-
-3.9.18 (September 3, 2026)🔗
-
-Features
-
-Identity Manually-Added Domains: For IDR subscribers, credential leak monitoring now supports manual domain management and DNS TXT verification, allowing administrators to add, verify, monitor, and remove domains individually.
-
-Identity Authentication Locations: For IDR subscribers, we've added a search bar and IP address pivot search to the Authentication Locations section of the Identity Details Activity Log tab.
-
-Forensic Information Event Schema: A new Forensic Information event schema returns forensic information that's been pulled, queried, or discovered on a device, including Windows services and startup items.
-
-Fixes
-
-Case Details: Case details now render correctly on mobile devices.
-
-3.9.17 (August 27, 2026)🔗
-
-Fixes
-
-Attach Files to Cases: You can attach multiple files at once to cases again.
-
-IDR Response Actions: Some users experienced a duplicate provider error when configuring Entra ID Response Actions in IDR. This has been fixed.
-
-Docs
-
-Detection Suppression Rules: New documentation explains how detection suppression works.
-
-Cases API Guides: The Investigations v2 API is now deprecated. Use the new Cases GraphQL API instead.
-
-3.9.16 (August 20, 2026)🔗
-
-Features
-
-Taegis™ IDR Identity Overview: The Identity Overview page has been redesigned and enhanced with new widgets that show an organization-level view of identity risk.
-
-Taegis™ IDR Posture Check Preferences: The Posture Check Preferences tab has been redesigned with a table view and additional filters to find specific posture checks.
-
-Fixes
-
-Completed Reports: Fixed an issue where the Completed Reports tab showed only the first 100 reports. You can now view all available completed reports.
-
-Custom Connector Publishing: Fixed an issue where the Custom Connector publishing panel could close before it reported a save failure.
-
-3.9.15 (August 13, 2026)🔗
-
-Features
-
-Process Search Enhancement: You can now use the IN operator to search for specific processes in Lineage and Process Tree views.
-
-Patch State Information Event Schema: A new Patch State Information event schema reports the installation of an OS patch to a device and any associated knowledge base articles.
-
-API Credential Role: You can now specify the user role permissions applied to API credentials you add in Manage API Credentials. Previously the role defaulted to Tenant Analyst.
-
-Fixes
-
-Query Builder Export: The Export All as CSV action in Query Builder event search results was not generating an export. This has been fixed.
-
-3.9.14 (August 6, 2026)🔗
-
-Features
-
-Enhanced Cases Experience: The following enhancements to review, manage, and respond to cases are now generally available:
-
-A new case summary view
-
-New case details header
-
-New Response tab
-
-Both manual and automatic case templates
-
-Identity On-Premise Active Directory: On-Premise Active Directory is now a supported Identity Provider for IDR, in addition to Microsoft Entra. On-Premise AD allows you to deploy the Sophos ITDR sensor to extend identity security monitoring to your on-premise AD environment.
-
-Fixes
-
-Cisco Duo Federal: Sophos XDR now accepts Cisco Duo Federal API hostnames (for example, api-abc12345.duofederal.com) in addition to standard Cisco Duo hostnames.
-
-3.9.13 (July 30, 2026)🔗
-
-Features
-
-Event Lineage Process Trees: The process tree view of an event lineage is now available to all users.
-
-Enhanced Cases Experience: For users opted in to Preview mode, the following enhancements make it faster to review, manage, and respond to cases:
-
-Case Summary View: When you click a case on the Cases page, a slide-out shows a new summary view of the case's key information, including the case header, Case Summary, Key Findings, Timeline, and Comments. This lets you triage and review a case without losing your place.
-
-Case Details Page: Case details pages have been redesigned with a new header of key attributes across the top of the page, and reorganized Case Summary, Key Findings, and Case Details sections on the Overview tab.
-
-Response Tab: A new Response tab on case details pages give you a centralized place to see and perform configured response actions on the entities associated with the case.
-
-Case Templates: Case templates now support both manual and automatic cases and can now be found at Cases > Templates.
-
-Docs
-
-Microsoft Defender XDR Integration Guide: A new section for updating a migrated integration has been added to the guide, along with additional details throughout. The legacy Defender guides have been removed.
-
-Azure Data Collector: Information about the updated ARM template has been added to the configuration notes.
-
-3.9.12 (July 23, 2026)🔗
-
-Features
-
-Process Trees: Users opted into Preview mode can now view a process lineage as a process tree. The process tree is a top-down view of the process lineage for users who want a rapid visualization of the parent process, as well as all its children and siblings.
-
-Copy Advanced Searches: You can now copy an Advanced Search query to your clipboard from the AI Search and the Query Editor by clicking the Copy icon .
-
-Identity Updates: Many updates have been made to IDR and the Identity docs, including:
-
-Identities now include an Identity Risk Score, which indicates the overall level of risk associated with each identity.
-
-The Identity Details Activity Log tab has been redesigned.
-
-New Identity FAQs have been added.
-
-Fixes
-
-Detections table: The Detections table was occasionally timing out during loading. This has been fixed.
-
-Top Risky Users: The Top Risky Users widget wasn’t loading data fully. This has been fixed.
-
-3.9.11 (July 16, 2026)🔗
-
-Features
-
-Playbook Execution Outcome Details: You can now hover over the Outcome in playbook execution tables throughout XDR to see a tooltip with details.
-
-AWS Data Collector: The CloudFormation template used for configuring AWS data collectors has been simplified. For information on migrating to the new template, see Legacy Template Notes.
-
-IDR App Permissions: For IDR customers, application details pages now include tables of application and delegated permissions.
-
-Claroty xDome Integration: Taegis™ XDR for OT customers can now configure a Claroty xDome integration.
-
-Fixes
-
-Taegis XDR Trends Report: Fixed an issue where the Data Usage by Billing Cycle section was missing from Taegis XDR Trends Reports.
-
-Identity Finding Details: Identity finding details now load without error.
-
-Docs
-
-Automation Connector Credentials: Documentation that explains how connector credentials are stored, protected, accessed, and retired is now available.
-
-Integration Event Time and Time Zone Handling: This new document explains how the platform determines an event's time from integration logs, how included or excluded time zones affect that value, and what to do when event timestamps look incorrect.
-
-Power BI for XDR: The Power BI template has been updated with fixes and improvements.
-
-3.9.10 (July 9, 2026)🔗
-
-Fixes
-
-Resolved Detections: The Detections table now has live refresh, so you don't have to manually refresh the page after resolving detections.
-
-3.9.9 (July 2, 2026)🔗
-
-Features
-
-Escalation Policy Robocall Details: Robocall notifications made for case-related notification rules now include the case type, priority, and title to help you decide whether you need to take immediate action.
-
-Nozomi Vantage Integration: Taegis™ XDR for OT customers can now configure a Nozomi Vantage integration.
-
-3.9.8 (June 25, 2026)🔗
-
-Features
-
-Search a Lineage: The event lineage search, which allows searching across the entire lineage tree and supporting data objects, is now generally available.
-
-Fixes
-
-Identity Failed Logins: The Failed Logins card on an identity's Activity Log tab wasn't returning accurate activity. This has been fixed.
-
-3.9.7 (June 18, 2026)🔗
-
-Features
-
-Identity Findings: IDR findings are now available as detections. By default, critical- and high-risk findings will automatically generate cases assigned to your organization. For more details, see Findings and Cases.
-
-Playbook Execution Outcome: A new Outcome column is available to add to playbook execution tables throughout XDR.
-
-Fixes
-
-Data Source Details Alignment: The content within data source details now aligns correctly.
-
-Docs
-
-Azure Data Collector OS Disk Migration: Guidance is now available for migrating an Azure data collector OS disk from Standard HDD to Standard SSD.
-
-Detection Operation Aliases: Documentation for using detection operation aliases in the Detections API is now available.
-
-3.9.6 (June 11, 2026)🔗
-
-Features
-
-Search a Lineage: Users opted into Preview mode can now search an event lineage across the entire lineage tree and supporting data objects.
-
-Identity Updates: For IDR customers, several updates have been made to the Identity area, including:
-
-Top Sign-in Locations: A new section on the Identity Details page called Top Sign-in Locations maps the user’s top sign-in locations, including counts and breakdowns by public and private IP activity.
-
-Findings Filter: A new filter, Last Modified, is now available on the Identity Findings table.
-
-Configured Integrations: In Identity Settings, the former Cloud API Integrations table is now called Configured Integrations.
-
-Docs
-
-New Schemas: Identity Findings and Software Inventory Information events are now referenced in the Schemas table.
-
-GCP Key Rotation: Steps to rotate your Google Cloud Platform JSON keys have been added.
-
-3.9.5.1 (June 8, 2026)🔗
-
-Docs
-
-Taegis IP Address Ranges: The following guides have been updated with the new XDR IP address ranges used to make inbound connections to your network for the integrations, which should be added to your allow lists. If you previously allowed older IP addresses for these integrations, we recommend removing them after 30 days from this date, unless informed otherwise.
-
-Abnormal Inbound Email Security
-
-Microsoft Azure Event Hubs
-
-Mimecast API 2.0
-
-Okta
-
-3.9.5 (June 4, 2026)🔗
-
-Features
-
-Microsoft Defender XDR Integration: The new Microsoft Defender XDR integration that replaces the legacy Microsoft Defender for Endpoint integration is now available. Customers with the legacy integration will be automatically migrated to the new version with no action required.
-
-Saved Query Categories: You can now add a new saved query category when saving a search in Data Lake Search. You can still add new categories on the Saved Queries page.
-
-3.9.4 (May 28, 2026)🔗
-
-Features
-
-BYOTI Detections: Bring Your Own Threat Intelligence (BYOTI) detection titles now omit schema references to improve accuracy for grouped detections, with Netflow-based detections remaining unchanged.
-
-Docs
-
-HTTP Ingest API: Get Started with the HTTP Ingest API is a new document that defines the request and response semantics of the HTTP Ingest endpoint and provides guidance for building reliable senders against it.
-
-3.9.3 (May 21, 2026)🔗
-
-Features
-
-Delinea Secret Server: You can now integrate Delinea Secret Server audit and security events into Secureworks® Taegis™ XDR.
-
-Fixes
-
-HA Data Collector Host Proxy: The Host Proxy was shown twice on HA Data Collector details pages. This has been fixed.
-
-Docs
-
-Microsoft Graph Security API Alerts: The Microsoft Graph Security API v1 (legacy) and Microsoft Graph Security API Alerts v2 integration guides have been updated to account for Microsoft's deprecation of the v1 API. A new Microsoft Graph Security API Alerts v2 Troubleshooting doc is also now available.
-
-Custom Parser Updates: Custom Parser Syntax has been updated with additional details on LENGTH(), VALIDATE_ALL_JSONPATHS_EXIST(), and indexing. Details on GeoSummary support have been added to Auth Schema, Netflow Schema, and Types Schema.
-
-Sub-processors: The Sub-processors used for Sophos products and services can now be found on the Sophos website.
-
-3.9.2 (May 14, 2026)🔗
-
-Docs
-
-Microsoft Integration Guides: Several Microsoft integration guides were updated recently with instructions on creating Azure applications for ingesting logs. These include Microsoft Azure Activity Logs, Microsoft Entra Risk Detection, and Microsoft Graph Security API Alerts v2.
-
-3.9.1 (May 7, 2026)🔗
-
-Features
-
-Agent Trends Report: The agent counts in the Agent Trends Report now include only agents that send telemetry each day. Agents drop from the count when they stop reporting after one day rather than after 30 days, as was previously the case.
-
-3.9.0.1 (May 1, 2026)🔗
-
-Features
-
-Sophos AI Assistant: The Sophos AI assistant, a generative AI tool that helps you investigate security issues using natural-language prompts, is now generally available.
-
-3.9 (April 30, 2026)🔗
-
-Features
-
-Updates to Cases: The following updates to cases are now generally available:
-
-AI Case Summary: A new AI-generated summary provides a natural language overview of the case based on available case data. For details, see Case Summary.
-
-Case Risk Score: The case risk score provides a visual indicator of case severity, helping you quickly prioritize your investigative work. For details, see Case Risk Score.
-
-Bulk Close Cases: Close multiple cases at once to streamline case management. For details, see Close Multiple Cases.
-
-New Chat Experience: The improved Taegis chat experience is now generally available. For more information, see Taegis Chat.
-
-Fixes
-
-Identity Insights: The Insights tab is loading again as expected.
-
-Saved Queries Filters: The Search Activity filter on the Saved Searches table works consistently again.
-
-Edit Custom Role: The timestamp of a custom role’s last modification now displays the correct date and time.
-
-Command-Line Display: Extra-long command-line prompts on a process event details page are now displayed in a scrollable box instead of being truncated.
-
-Docs
-
-NDR Release Notes: Release notes for NDR are now available.
-
-3.8.25 (April 23, 2026)🔗
-
-Features
-
-Sophos AI Assistant: Tenant Admins opted in to Preview mode can now use the Sophos AI assistant, a generative AI tool that helps you investigate security issues using natural-language prompts.
-
-Updates to Cases: The following updates are now available to users opted in to Preview mode:
-
-AI Case Summary: A new AI-generated summary provides a natural language overview of the case based on available case data. For details, see Case Summary.
-
-Case Risk Score: The case risk score provides a visual indicator of case severity, helping you quickly prioritize your investigative work. For details, see Case Risk Score.
-
-Bulk Close Cases: Close multiple cases at once to streamline case management. For details, see Close Multiple Cases.
-
-Fixes
-
-Missing Packet Capture: Events with packet captures were not showing the data in event details. This has been fixed.
-
-Docs
-
-Infoblox Integration Guide: The Infoblox Integration Guide has updated instructions for ingesting Infoblox BloxOne Threat Defense Data Connector logs.
-
-3.8.24 (April 16, 2026)🔗
-
-Features
-
-New Data Lake Search Experience: Data Lake Search, the new powerful interface for querying detections and events across your tenant, is now generally available. For details on improvements and migration, see Migration from Advanced Search to Data Lake Search.
-
-Fixes
-
-Searching Email Events: Pivot searches weren’t returning results for email addresses contained in @raw data. This has been fixed.
-
-Docs
-
-GCP Shared VPC: The GCP Data Collector documentation has been updated with information about deploying a GCP Shared VPC.
-
-3.8.23 (April 9, 2026)🔗
-
-Features
-
-New Data Lake Search Experience: Users opted into Preview mode can now use Data Lake Search, the new powerful interface for querying detections and events across your tenant. The planned migration date from the current Advanced Search experience to Data Lake Search is April 16, 2026. For details on improvements and migration, see Migration from Advanced Search to Data Lake Search.
-
-3.8.22 (April 2, 2026)🔗
-
-Features
-
-IDR Group Details Enhanced: For IDR customers, Group details pages now show other groups and applications associated with the group.
-
-Fixes
-
-Detection Bulk Actions: Detections could not be closed or added to a case in bulk when selecting all detections from the results of a pivot search. This has been fixed.
-
-3.8.21 (March 26, 2026)🔗
-
-Features
-
-Filter IDR Findings by VIP: For IDR customers, a new identity attribute, Is VIP, is now available as a filter on the Directory and Dark Web Intelligence tables.
-
-New Chat Experience: Users opted into Preview mode can now use our new chat experience, which lets you track conversations across multiple issues while retaining the same core chat functionality.
-
-Docs
-
-XDR Advanced Detectors: New documentation is now available for Advanced Detectors, which are purpose-built detectors that identify sophisticated threats and high-risk exposures across your environment using behavioral analysis, statistical modeling, and evidence correlation.
-
-Office 365 and Azure Data Availability: Our Office 365 and Azure Data Availability document has been updated with more extensive information about how XDR polls Microsoft APIs, which timestamp drives collection versus event time in the product, and when a gap between event time and ingest time is expected.
-
-3.8.20 (March 19, 2026)🔗
-
-Fixes
-
-Custom Role Permission: Fixed an issue where a custom role with a Cloud API Integration permission did not allow the user to see the Cloud API page.
-
-Playbook Configuration Activities: Fixed an issue where a connection set could not be removed when configuring a playbook template's activities.
-
-3.8.19 (March 12, 2026)🔗
-
-Features
-
-IDR VIP Monitoring: VIP Monitoring has left Preview mode and is now generally available to all IDR customers.
-
-Docs
-
-Google Cloud Platform (GCP) Data Collector: The instructions to install and configure a Taegis™ XDR Collector for GCP have been updated.
-
-3.8.18 (March 5, 2026)🔗
-
-Fixes
-
-Error Opening Entity from Detection: Fixed an issue where opening an endpoint entity from a detection in a new tab could fail with an error.
-
-IDR Identity Insights: Fixed an issue where the Insights tab in Identity details did not show any detections despite there being detection counts for the user shown on the Identity Risk Posture Overview.
-
-Data Source Details Issues: Fixed misaligned Sensor Type values in the Data Source Details drawer and an issue where the drawer unexpectedly closed after clicking a link in the drawer when opened from Log Collector details.
-
-3.8.17 (February 26, 2026)🔗
-
-Features
-
-Detector Explorer: Detector Explorer has left Preview mode and is now generally available to all users. It also includes expanded filtering to help you review detector coverage and identify coverage gaps.
-
-MITRE ATT&CK Detection Table Filter: The Detections table now includes an expanded MITRE ATT&CK filter that uses the full, up-to-date MITRE ATT&CK Enterprise Matrix, allowing you to filter detections in your tenant by tactic and technique.
-
-New Advanced Search Functions: Advanced Search Query Language now supports tolower and toupper to normalize string field values to lowercase or uppercase when grouping data. This enables case-insensitive aggregations and consistent grouping regardless of the original case of the data. For more information, see Query Editor.
-
-Threat Score Threat Intelligence Factors: Threat Score now factors threat intelligence from VirusTotal and APIVoid into its calculations. For more information, see Threat Score.
-
-Fixes
-
-Endpoint Agents Summary: The table now sorts correctly by creation date when you sort by the Created At column.
-
-3.8.16 (February 19, 2026)🔗
-
-Features
-
-Sophos Linux Sensor: Sophos Linux Sensor is now available for all XDR tenants.
-
-Host Entity Information: Structured Host entities in detections now show the unique Host ID instead of the Sensor ID.
-
-Fixes
-
-Structured Entities: A bug causing Target Entities to be categorized as Source Entities in Identity Authorization events has been fixed.
-
-3.8.15 (February 12, 2026)🔗
-
-Features
-
-IDR Credential Compromise Now Named Dark Web Intelligence: The Credential Compromise page of IDR is now named Dark Web Intelligence.
-
-Threat Lineage: The Lineage view in event details has been enhanced with Key Activities and Related Events sub-tabs.
-
-Fixes
-
-Accessing Sophos Fusion: Fixed an issue where clicking the Sophos Fusion button on the Endpoint Agents Summary page could fail to open Sophos Fusion in some environments.
-
-Docs
-
-IDR Integration Guide: The documentation for integrating IDR now includes details on how to complete setup if initial admin consent fails. For more information, see the IDR Integration Guide.
-
-Taegis MDR Proactive Response and Automation Playbooks: The Proactive Response and Automations Playbooks documentation now includes guidance on playbook action pre-authorization for Proactive Response. When using Playbooks with Proactive Response, you can pre-authorize only one response action per action type. For details, see Proactive Response Actions Overview, and Configured Playbooks.
-
-3.8.14 (February 5, 2026)🔗
-
-Fixes
-
-Advanced Search History: A bug causing Advanced Search History results not to load when using Safari has been fixed.
-
-Timeline of Related Detections & Events: Events weren't loading in the Timeline of Related Detections & Events if the default timeframe was adjusted. This has been fixed.
-
-3.8.13 (January 29, 2026)🔗
-
-Features
-
-Sophos Endpoint Agent for macOS: Sophos Agent for macOS is now available for all XDR tenants, following a period in Early Access. For more information, see the Sophos Agent Introduction.
-
-Threat Intelligence Explorer:
-
-You can now search through all malware, threat reports, and threat groups in the Threat Intelligence Explorer using the search field at the top of the page.
-
-You can now link directly to malware details, threat reports, and threat groups by opening the details in a new tab and copying the URL.
-
-When using the Japanese language UI, threat report titles are now returned in Japanese.
-
-Fixes
-
-Case Filters: Fixed an issue where toggling Show Archived could cause Case table filters such as Priority and Type to stay stuck in a loading state until the page was refreshed.
-
-Cases PDF Exports: Fixed an issue that truncated tables in exported case PDFs when the case’s key findings included a table.
-
-Docs
-
-Carbon Black Response Cloud Integration: Documentation related to Carbon Black Response Cloud integration has been removed as it is no longer supported.
-
-3.8.12 (January 22, 2026)🔗
-
-Features
-
-IDR My Environment Now Named Directory: The My Environment page of IDR is now named Directory.
-
-Fixes
-
-eStreamer Configuration: Modifying an eStreamer configuration now works as expected.
-
-3.8.11 (January 15, 2026)🔗
-
-Docs
-
-Taegis MDR Proactive Response: The Proactive Response documentation has been updated to reflect the current workflow.
-
-Check Point Harmony Email Security Integration Guide: The integration steps of this guide have been updated.
-
-3.8.10 (January 8, 2026)🔗
-
-Features
-
-IDR Regrant Admin Consent: Users can now regrant admin consent for the Identity Application in Entra from the Identity Settings page.
-
-Check Point Harmony Email Security Integration: Users opted into Preview mode can now access the Check Point Harmony Email integration. For more information, see the Check Point Harmony Email Security Integration Guide.
-
-Docs
-
-Zscaler Integration: The Zscaler Integration Guide now includes details for Cloud NSS integration via HTTP Ingest.
-
-3.8.9 (December 18, 2025)🔗
-
-Features
-
-Update Registered Email Address: You can now edit the email address registered to your XDR account in User Profile & Settings. For more information, see User Profile & Settings.
-
-Fixes
-
-Cloud API Integrations: Fixed an issue preventing users with appropriate permissions from editing Cloud API integrations.
-
-Custom Dashboards: Fixed an issue in Custom Dashboards where Detection Volume Trend widgets appeared blank in generated reports. Charts now display correctly and match the dashboard view.
-
-Docs
-
-Microsoft Graph Security API v2 Integration: Documentation for integrating Microsoft Graph Security API v2 is now available. Microsoft Graph Security API v2 supersedes the v1 integration. The v1 integration will be discontinued by April 2026.
-
-3.8.8 (December 11, 2025)🔗
-
-Features
-
-Case Key Findings: A warning message now displays if you try to navigate away from a case while editing the Key Findings, ensuring you’ve saved your work first.
-
-3.8.7.1 (December 5, 2025)🔗
-
-Features
-
-AlienVault OTX Integration Now Legacy: The AlienVault OTX integration is now legacy. New AlienVault OTX integrations can no longer be configured, but existing integrations will continue to function.
-
-Docs
-
-IDR Integration Guide: The integration instructions for initial Taegis™ IDR setup have been updated.
-
-3.8.7 (December 4, 2025)🔗
-
-Features
-
-Microsoft Defender Endpoint Agent Health: Microsoft Defender endpoints that report an Inactive asset status now show their Agent Health as Needs Attention instead of Critical in XDR.
-
-Fixes
-
-Executive Summary Report Data Export: The data export for Executive Summary Reports can now be downloaded as designed.
-
-Taegis™ NDR Change Management Report PDF: Taegis™ NDR Change Management Report PDFs now contain the expected contents.
-
-Taegis XDR Trends Report Translation: The translation of the Taegis XDR Trends Report has been improved.
-
-Case Closed Status: Fixed an issue where the case status had to be selected twice when closing a case.
-
-Long Command Line in Detection: Fixed an issue where the page became unresponsive when viewing a detection with a long command line.
-
-Detection Flow Widget: The Tenant and Tenant ID columns in the expanded view of the Detection Flow widget now populate as expected.
-
-3.8.6 (November 20, 2025)🔗
-
-Features
-
-Sophos Endpoint Agent: Sophos Agent for macOS is now available for all XDR tenants. For more information, see So [truncated for CSV - full text is in the JSON export]"
 3c0c9b80708f,3c0c9b80708f,2026-12-02 20:26 UTC,Product & Roadmap,Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; Vulnerability Management; AI Security; Endpoint Security,Article,Aurora® Adaptive Threat Protection is Now Generally Available,https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/,"Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability...","Built to meet the moment, with AI-powered intent detection that is designed to disrupt attacks mid-flight and reverse them
 
 Ask a security practitioner how the work feels right now. You won’t hear fear. You’ll hear that they’re overwhelmed. Alerts are arriving faster than anyone can read them, new exploits are being published every day, and patching is getting even harder because the velocity at which vulnerabilities are discovered is accelerating. So too is the rate of innovation in the threat landscape. Simply put, exploits land before the patches ship. On top of all that, the budget to do something about it hasn’t moved.
@@ -3332,59 +3454,6 @@ Does it cover service accounts and other non-human identities?
 
 Yes. Database Identities discovers service accounts, service principals, and sharing recipients alongside human users, and tags non-human identities so you can review them separately."
 7f0c97d6e73a,7f0c97d6e73a,2026-11-20 08:00 UTC,Product & Roadmap,SonicWall,Google News: SonicWall,Network Security,Article,SonicWall urges retirement of generation 6 firewalls due to security risks,https://news.google.com/rss/articles/CBMipwFBVV95cUxPYU1xNXdLYjRRTEdwRjgzbWtpMEhFazFPM0VBckR2Y2NVb21EMWp4VUJjN25BRXFKS3lDWk5hYWt2YXBDQWRKYkt0ZGtySWxEd3psM19BOTZld2c2R1J4LXpUTXFQeUdNZGJWb1B0WHZPcE1JNlF4V0dKR2lyRWdxak9sTGJsc2hlNmNMSl93T0tZaFd4eTlxWEJqM3J2N0JFTHVxN0pFUQ?oc=5,,
-2c9f03cff94f,2c9f03cff94f,2026-11-19 11:15 UTC,Product & Roadmap,Tenable,Tenable Blog,Threat and Exposure Management; Identity Security Posture Management; Vulnerability Management,Article,Identity context is essential for exposure management: Tenable One adds ways to bring in identity security data,https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in,"Attackers often chain identity flaws with other security issues, such as vulnerabilities and misconfigurations, to create attack paths to your most critical systems and data","Tenable One now ingests identity findings from third-party sources, allowing you to assess and prioritize exposures related to stale and overprivileged accounts alongside your other security data, such as vulnerabilities and misconfigurations.
-
-Key takeaways
-
-Managing identity risk should be an essential part of any exposure management program. However, in many organizations, exposure management programs often don’t include their identity-security teams.
-
-Relying on siloed identity-security teams and tools leaves organizations vulnerable to attackers who chain identity flaws with other infrastructure vulnerabilities.
-
-Tenable One now ingests findings from third-party identity security providers, so that you can prioritize such findings alongside all other types of exposures in your attack surface.
-
-If your exposure management program can’t see identity risk, it’s missing a key piece of puzzle. According to SANS Institute’s “2026 State of Identity Threats & Defenses Survey Insights Event” report, 55% of organizations suffered at least one identity-related breach during the 12-month survey period, and among those organizations, 21% suffered more than one breach.
-
-Attackers often chain identity flaws with other security issues, such as vulnerabilities and misconfigurations, to create attack paths to your most critical systems and data. However, in many security programs, identity security is siloed and managed by a separate team with its own tools.
-
-This is a significant problem. Identity risk simply can’t be managed in isolation. It belongs in your exposure management program, so that you can address identity exposures alongside other exposures in your on-premises infrastructure, cloud workloads, IoT devices, operational technology (OT) systems, and AI tools.
-
-Many organizations have already invested in identity security tools they trust, and they shouldn’t have to replace those tools in order to manage identity findings in the Tenable One Exposure Management Platform. The Tenable One Identity Exposure domain in Tenable One is designed to solve this problem by bringing in relevant data from third-party identity tools.
-
-Two new ways to bring identity security data into Tenable One
-
-Tenable One now supports two new methods to ingest third-party identity data: first, a dedicated connector for Semperis Lightning; and second, custom ingestion of identity findings through the Tenable One Open Connector. Alongside Tenable One Identity Exposure, customers now have more choices in how they discover and manage identity risk within their exposure management program.
-
-These two new ways to bring identity security data into Tenable One give your security team one picture of your organization’s cyber risk. Identity misconfigurations, stale accounts, and excessive privilege come into Tenable One as exposures to prioritize alongside your other security issues such as vulnerabilities and cloud misconfigurations, as part of the Tenable One dashboards and reports your team already uses.
-
-Having identity security findings in one place reduces the chance that they’ll get overlooked. Stale and overprivileged accounts pile up quietly, and cleaning them up has usually meant logging in to your identity tool, exporting a list, and reviewing it. Now your team can weigh them against all your other security issues when deciding what to fix next, and focus on the riskiest accounts before an attacker finds them.
-
-Bring Active Directory and Entra ID data from Semperis using the Tenable connector
-
-Our first dedicated identity connector is for Semperis Lightning, which is designed to continuously monitor Active Directory and Microsoft Entra ID for identity misconfigurations, privilege abuse, stale accounts, and authentication weaknesses. The connector brings accounts, groups and roles as assets in Tenable One.
-
-Take a stale service account with a tier 0 privilege, the most privileged tier in Microsoft’s enterprise access model. Semperis flags it as an indicator of exposure (IoE), with a severity rating, a description, and remediation guidance. The connector brings that IoE into Tenable One as a finding on the account itself, with its severity rating and the steps to remediate. Tenable One logs the account’s privileged designation as a tag, so your team can see it at a glance.
-
-The connector also keeps Tenable One and Semperis Lightning automatically in sync. When your team fixes the problem and the IoE passes its next Semperis check, the finding moves to the Fixed queue in Tenable One.
-
-You also control what identity security data gets imported into Tenable One. You can choose to ingest data from Active Directory, Entra ID, or both, and you can filter out findings by picking a minimum severity level.
-
-How to Bring Semperis Identity Data into Tenable One, Identify Crown Jewel Accounts, and Act on Findings. The demo covers connecting Semperis to Tenable One, locating key assets, and moving from findings to remediation. Connecting the data source: In Connectors, add a new connector and filter by the Identity Security category. Configure the Semperis connector to ingest identity security data directly into Tenable One. For other identity providers, the Tenable One Open Connector is designed to bring security data from custom sources into the platform, including another identity security tool, a homegrown system, or a spreadsheet. Analyzing assets: In Assets, filter the view by Semperis to isolate identity security data. The view shows 11.3k assets imported from Semperis, including 44 new assets in the last 7 days. Accounts are the asset type attackers typically target first, so open the Accounts asset type and add a filter for crown jewel accounts. The resulting list of crown jewel account assets is sorted by number of active findings. Investigating findings: Open an account with 14 active findings, including several critical findings. The account page shows full details, including account type and relevant tags. The findings list for the account is ranked by severity. Open an individual finding to see the details needed to understand the issue and decide how to fix it. Remediation: Use Tenable Hexa AI for remediation. With a simple prompt it can create separate JIRA tickets for each critical finding, including all relevant details. Complete the action and send the ticket to move from finding to fix and close the gap.
-
-Ingest identity data from other sources with the Tenable One Open Connector
-
-Tenable One Open Connector brings security data from custom sources into the platform, and now it accepts identity data too, whether it lives in another identity security tool, a homegrown system, or a spreadsheet.
-
-Open Connector also handles the mechanics. Connect to your cloud or storage database of choice and Tenable One picks up new files automatically as they refresh. Prefer to do it by hand? Upload CSV, Excel, or ZIP files directly. You decide how your identity security tools fields map to Tenable One’s, including combining them or keeping them separate. Tenable One then deduplicates and normalizes the data, so an account reported by two sources shows up as one finding.
-
-Also new: More connectors for application security, and asset inventory tools
-
-Identity is the newest category we have added to Tenable One Open Connector, which currently features more than 400 validated integrations. However, it’s not the only area in which we’re adding connectors. We’ve shipped nine new Tenable One Connectors for application security and endpoint tools.
-
-Application security: GitHub Code Scanning, GitHub Dependabot, GitLab, Veracode SAST, Veracode SCA, Invicti, and Checkmarx
-
-Asset inventory: ChromeOS, Asimily
-
-Learn how to set up the Semperis connector and check out all available Tenable One connectors."
 2fd9f7f2c08c,2fd9f7f2c08c,2026-11-19 08:15 UTC,Product & Roadmap,ExtraHop,Google News: WWT,AI Security,Article,Agentic SOC Alliance launches nine CISO-led groups,https://news.google.com/rss/articles/CBMijAFBVV95cUxOTl9HcDBQSGx2eVhjTW55YUlYM0pSQzA0QVZ1MTNDRXBPQWtBY09hSURzR3dKYkc1UklHSW1fMU9wWlJNei1YZ0FkcUJuNURvY1p4aXU2dUpxcjF6eGp4MmNvcXNSZXFxYWhuT2N3bXU0NTA1Sng3Q3lzLU82Y1EzOG9SOUdUbFlIV0s5Yg?oc=5,,
 6b8eded089d3,6b8eded089d3,2026-11-19 08:00 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY US introduces Assurance Forward Deployed Engineers,https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjFCZHZtVGhMRU5PYXFUQ0RwRUJsYk5Lb1ZCVDR3YnhCSzlyTVFpWUg5T2FlbkhJamJOUS1PMHFTRkVUTlByY2U0S3l6RE5hU1RtdE8tUzJ3ay1OWG82MGM4TVZiZlBhRmJHdFVDZ3lnNkFiV2NjZE1JMlE2UEg0WS1UUXU2WUFzaGZSMGwzNXQwWktGbEszeW5COA?oc=5,,
 6cca5c0ed5c4,6cca5c0ed5c4,2026-11-18 08:00 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,"KPMG Launches KPMG Vultron, Providing Clients with Frontier AI Cybersecurity Capabilities and Always-On Cyber Defense",https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM3ZqNW9UdENDdnFHNDFYbS1laTVIaTFUZjRyMUxTSlBQNFlST1lsYVdra2JHMl9XUFNCRVVWMVVnbFlMNENkcnpXNGstMW93aXRQRmRHOG9sa0piSy1aUHZ2aHkyRVVHSmRGLXEtaS1qZ1E?oc=5,,
@@ -3626,157 +3695,6 @@ Ep 111
 
 Dave Bittner is joined by guests ⁠Lauren Zabierek⁠ and ⁠Bob Lord⁠, co-founders of the ⁠Software Safety Institute⁠. Lauren and Bob discuss the launch of the Software Safety Institute, the work behind its creation, and the push for greater accountability among software manufacturers. Join Dave, Lauren and Bob to learn why insecure software creates preventable harm and why the answer requires more than asking users to patch faster. Drawing on automotive safety, their work on CISA’s Secure by Design initiative, market incentives, public education, and regulation, they describe how SSI hopes to make software safety visible and measurable."
 dc03b1dd4ee8,b831185d2433,2026-11-13 15:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Introducing ChatGPT Wallet,https://openai.com/index/introducing-chatgpt-wallet,,
-dcd9025e1197,dcd9025e1197,2026-11-13 14:00 UTC,Product & Roadmap,Cloudflare,Cloudflare Blog,Other/General,Article,Introducing Spend Management: Spending limits and alerts for Cloudflare,https://blog.cloudflare.com/spend-management/,"Get started This launch is a first step toward making spend controls a normal part of building on Cloudflare, alongside deploying code and monitoring your applications","Spend controls have been at the top of the list of most requested features from developers building on our developer platform for quite some time now. With more than 10 million developers now building on Cloudflare, this matters more than ever.
-
-Although we’ve had usage notifications and budget alerts available to paid plans for a while, this doesn’t solve the problem completely; informing is not the same as controlling.
-
-You can now set spending thresholds and choose to have Cloudflare pause activity when those limits are reached, thus avoiding unexpected bills from unplanned usage. Today, we're introducing Spend Management in Beta, for any pay-as-you-go (PayGo) customer, starting with Workers and Durable Objects.
-
-Use Spend Management alongside AI Gateway spend limits to manage compute and AI inference costs across your application. AI Gateway already supports per-user and per-model budgets for Workers AI and other AI providers, applied to requests routed through your gateway.
-
-How it works
-
-You can start using Spend Management using the dashboard, cf CLI, or REST API.
-
-In the dashboard, head over to Manage Account > Billing > Spend limits and enable the products for which you want to control spending.
-
-When you enable controls on a product, you can define a spending limit, specify a recipient email for notifications, and set one or more alert thresholds.
-
-If you configure a recipient email, Cloudflare will send notifications when the evaluated spend reaches one of the thresholds or your spending limit. When the limit is reached, a blocking policy is enforced and your product is paused automatically.
-
-If you go to the dashboard, you can see the current billing cycle costs for each supported product in near real time (under 10 minutes), and manage your settings and thresholds from there. The overview panel tells you which products have thresholds and limits configured. In this example, you can see that Workers triggered two alerts before hitting the hard limit.
-
-Note that the billing cycle starts when the paid subscription begins, not when you deploy a Worker or create a spending cap; a subscription starting October 10 generally has a cycle of October 10-November 10 — not a calendar month.
-
-The dashboard also shows an audit log, so you can see who changed a limit and when, or when a cap was reached.
-
-As with most Cloudflare services, Spend Management is also an API that you can use programmatically; the documentation can be found in our Developer Documentation. Here’s an example, but using the API:
-
-curl --fail-with-body --request POST \ ""https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/billing/spend-policies"" \ --header ""Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"" \ --header ""Content-Type: application/json"" \ --data '{ ""name"": ""Workers spending cap"", ""product_id"": ""workers"", ""enabled"": true, ""threshold_cents"": 10000, ""action"": ""usage_block"", ""notification_email"": ""me@example.com"" }'
-
-And, of course, you can use cf, the CLI for the entire Cloudflare API:
-
-cf billing spend-policies list cf billing spend-policies create cf billing spend-policies get cf billing spend-policies update cf billing spend-policies delete cf billing spend-policies audit list cf billing spend-policies activity list cf billing spend-policies create --body '{ ""name"": ""Workers spending cap"", ""product_id"": ""workers"", ""enabled"": true, ""threshold_cents"": 10000, ""action"": ""usage_block"", ""notification_email"": ""me@example.com"" }'
-
-Once a cap is enforced, new invocations of that product are rejected. Note that we only pause customer-code invocations that incur costs — in Workers, for example, Cron Triggers and Queue consumer invocations are paused, but static assets continue to be served.
-
-To resume service, you can:
-
-Raise the limit above the current cycle’s accumulated spend.
-
-Disable or delete the blocking policy.
-
-Wait until the next billing cycle, when the existing block expires.
-
-That’s it. You can start using Spend Management for Workers and Durable Objects today, and other products will follow soon.
-
-Read on to learn how we built the system, and what’s going to happen next.
-
-How we built Spend Management
-
-As easy and straightforward as it seems on the surface, building a system like this at Cloudflare scale was no small feat. From an invocation anywhere on our distributed network to a blocking decision that we need to apply globally, building Spend Management required working with multiple teams, changing code in existing systems, and creating new systems from scratch.
-
-Let’s start by looking at the bird's-eye view of a capped billable event:
-
-Now let's dig deeper.
-
-Collecting and aggregating close to the source
-
-Each invocation produces usage measurements: requests, CPU time, execution duration, or storage operations, depending on the product. But transporting and processing this volume of raw data all the way from the sources down to the rating engine would not scale or be efficient.
-
-So what we do is we collect and aggregate the measurements as close to the source as possible using a two-stage metering pipeline that combines events into usage aggregates, so the engine sees accumulated usage rather than having to process all the events one by one.
-
-Let's look at a diagram.
-
-The first stage reduces raw-event volume close to parsing down to one-minute windows. Each metering parser converts raw events into usage measurements, then combines matching measurements into typically one-minute buckets. Still, several records can describe the same account and time window.
-
-In the second stage, a separate service merges those first-stage partial aggregates using the same grouping rules, but over typically five-minute windows, and further reduces the volume before downstream processing by the Usage Engine. Here we also archive the consolidated aggregates; this gives us a durable dataset for later analytics and reconciliation.
-
-The nice thing about this two-stage pipeline is that it reduces the raw event volume early, so the downstream engines process only the aggregated usage they need to calculate spend and act on it. That’s what makes this practical at Cloudflare’s scale.
-
-Usage Engine: account-partitioned processing
-
-The Usage Engine translates aggregated measurements into usage records, which are standardized records containing the account, usage window, metric, quantity, and relevant dimensions. In other words, it maps product-specific meters into supported usage metrics.
-
-We partition processing by account, so an account’s usage and subscription information meet in the same place. That lets us maintain its accumulated usage and apply included allowances without coordinating across pricing processors on every update.
-
-As you can see, we run different partitions in parallel, giving us a way to spread the work across accounts while keeping each account’s pricing state together. Also note that each partition keeps both a local state for fast access, and also a durable write-ahead logging (WAL) changelog on disk. This buys us:
-
-Less cross-partition coordination: each account’s usage and subscription state stay together.
-
-Consistent pricing: usage updates share the same allowance and accumulated-spend state.
-
-Parallel processing: different partitions calculate spend independently.
-
-Recoverability: durable state lets replacement processors rebuild and resume after failures, if necessary.
-
-Then, finally, the usage metrics are fed into the Rating Engine.
-
-The Rating Engine
-
-The Rating Engine is the most important block of Spend Management; it turns usage into monetary value and it’s what’s able to answer the question: “Given what this account has consumed, its subscription, and its pricing, how much has it spent so far?”
-
-Here’s how it works.
-
-In essence, the Rating Engine brings together three things:
-
-Usage records: quantities such as requests and CPU milliseconds.
-
-Subscription information: the account’s billing period and plan changes.
-
-Pricing rules: rates, included allowances, and billing rounding.
-
-Usage data and subscriptions are independent streams
-
-Usage and subscription updates arrive as independent streams, so we can’t assume they reach the Rating Engine in order. Furthermore, we have to be able to recover from a data processing failure or missing subscription information from, say, a failed webhook.
-
-If usage arrives before the subscription information needed to price it, we retain it as pending and revisit it when that information becomes available. This lets us tolerate temporary delays without treating unpriced usage as free.
-
-Tracking accumulated spend
-
-Finally, we calculate and track accumulated spend. The Rating Engine uses a product catalog database that defines usage metrics, including allowances, rates, and rounding rules, alongside the account’s subscription information. One million CPU milliseconds doesn’t necessarily mean an extra charge: the engine first applies the account’s included CPU allowance, then prices any excess. It prices accumulated usage rather than rounding and charging for each request independently.
-
-Once the accumulated spend is calculated, two steps follow:
-
-Policy evaluation: decide whether one or more warning or blocking thresholds have been reached.
-
-Reporting: we show estimated usage charges in the dashboard via our APIs, and we send out email alerts (via Cloudflare Email Service) if necessary.
-
-Asynchronous cap enforcement
-
-The Rating Engine doesn’t sit in the request path or directly reject requests. Instead, the policy service sends the cap to our runtime configuration service and Quicksilver, our internal key-value store developed to enable fast global replication and low-latency access at planet scale. This propagates it to all our nodes asynchronously.
-
-Once the cap reaches Quicksilver, the runtime picks it up during its periodic refresh and starts rejecting capped invocations or operations.
-
-In other words, enforcement uses local state, so requests never have to wait on the Rating Engine. By reusing our existing runtime account-limit architecture, we keep rating out of the request path while distributing caps across the global network.
-
-What’s next
-
-Any pay-as-you-go customer can start using Spend Management today. While this is a major milestone in our roadmap, it’s also just the start. Let us share some of our plans for the next few weeks and months ahead.
-
-More products
-
-We are starting with caps for Workers and Durable Objects, but you’ll be able to measure and cap many other Cloudflare products and primitives in the near future. We’ve built the system in a way that makes it easy and familiar for our products to onboard, so expect the catalog to grow.
-
-Closer to real time
-
-While near real time under 10 minutes is a great benchmark, we’re not satisfied with it, and being the stubborn engineers we are, we have pretty good ideas on how to reduce that time even further. Expect us to shorten the gap between measurement and enforcement over time, hopefully to under a minute.
-
-Agent and application-based budgets
-
-Right now, we measure spend by products and primitives, but there are other useful dimensions to explore when controlling costs. For example, a developer might want to monitor the costs of a specific application — such as a Worker script that uses other primitives like R2 or Workers AI. How can we measure the aggregated cost of an entire application and pause that application, rather than disabling the underlying primitives across all customer applications?
-
-Another compelling use case for cost controls is AI agents. We’ve all read horror stories about rogue agents entering unconstrained recursive reasoning loops to brute-force a problem — generating thousands of dollars in costs from high-frequency, expensive API calls, not to mention causing denial-of-service (DoS) issues on databases and other services. AI Gateway already lets you give an agent a budget for AI requests routed through it. A task can also consume compute, database, and storage resources. We want to make it possible to budget for that broader resource use across products.
-
-You’ll be able to tag the calls from your agents and our pipeline will carry that metadata from the runtime through to the Rating Engine. That will let us attribute spend and pause an application or an agentic task across products, without interrupting other unrelated applications.
-
-Get started
-
-This launch is a first step toward making spend controls a normal part of building on Cloudflare, alongside deploying code and monitoring your applications.
-
-Check out the billing developer documentation for more information. Start using Spend Management and tell us what works, what’s missing, or where more granular budgets would help.
-
-Join us on Discord or our socials. We’re listening!"
 a248fe72d462,a248fe72d462,2026-11-12 11:32 UTC,Product & Roadmap,GuidePoint Security,GuidePoint Security Newsroom,AI Security; Data Security Posture Management; Compliance Management; Cloud Risk Management,Article,GuidePoint Security Launches Secure Cloud Platform for Data and AI Services to Enable AI Adoption at Scale,https://www.guidepointsecurity.com/newsroom/guidepoint-security-launches-secure-cloud-platform-for-data-and-ai-services-to-enable-ai-adoption-at-scale/,"(November 12, 2026) — GuidePoint Security, the cybersecurity advisor and services partner organizations rely on to protect what matters most, announced today the launch of new...","New services embed security and governance into cloud infrastructure, data pipelines and AI workloads
 
 RESTON, Va. (November 12, 2026) — GuidePoint Security, the cybersecurity advisor and services partner organizations rely on to protect what matters most, announced today the launch of new Secure Cloud Platform for Data and AI services. Designed to safeguard sensitive data and protect the value of enterprise AI investments, the services bring together data and AI assessments, platform advisory and cloud engineering services to secure the full data-to-AI pipeline, from collection and preparation, through architecture, development and deployment, to secure agentic and generative AI use.Before data reaches an AI model or agent, teams copy, combine and transform it across databases, storage systems, SaaS platforms and processing pipelines. At each stage, organizations need to preserve data integrity, understand its sensitivity and origin and limit access to sensitive data. Through its new Secure Cloud Platform for Data and AI services, GuidePoint’s cloud experts translate those requirements into enforceable controls such as encryption, access policies, content filtering and model access restrictions.“Data teams and AI teams often work on different platforms with competing priorities,” said Kyle Koppe, Practice Lead, Cloud AI and Automation at GuidePoint Security. “We secure the pipeline as one system, so protection and access policies carry forward as information moves between environments and new AI workloads are introduced.”GuidePoint’s Secure Cloud Platform for Data and AI services scale to each organization’s maturity and risk posture and include:

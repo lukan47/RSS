@@ -1,4 +1,101 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+5995c31285d8,5995c31285d8,2026-12-10 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,AI Security,Article,The AI Security Tipping Point | 2027 Predictions: Part 1,https://www.levelblue.com/blogs/levelblue-blog/the-ai-security-tipping-point-2027-predictions-part-1,Attackers are accelerating and the pressure to delegate will grow Threat actors are adopting AI as quickly as defenders,"In 2027, every enterprise will decide how much authority to hand to software. Most will decide by default, one permission at a time. Our experts expect the organizations that decide on purpose to move the fastest.
+
+That view runs through every prediction in this series. AI has moved past pilots and into business operations, customer experiences, software development, and security programs themselves. The decisions organizations make about models, agents, and acceptable risk now shape regulatory exposure, customer trust, and competitive position. Security leaders sit at the center of that shift, and so do the providers they rely on to run security day to day. For organizations that work with a managed security services provider (MSSP), the delegation question has two layers: what the business enables with AI and what it hands to the partner operating security on its behalf.
+
+AI governance becomes a leadership decision
+
+Historically, discussions around emerging technologies often lived within IT departments, but AI is fundamentally different and has officially outgrown the IT department.
+
+LevelBlue CISO Kory Daniels, sees the CISO's role changing with it: ""The most vital skill for any CISO is the power to shepherd a business through AI transformation and digital trust. There are many great security leaders that understand what strong looks like in cybersecurity. What challenges security leaders’ skills is how to navigate the rate of internal and external change heavily influenced by AI adoption. It is part of the CISOs’ mission to contribute to business success, and not be perceived as impeding progress in 2027 and beyond.""
+
+Jo Salisbury, LevelBlue VP of APAC Sales, expects boards to take on the same responsibility directly. By 2027, she predicts boards will routinely oversee the governance of AI agents, including what those agents can do, what data they can access, and who remains accountable when something goes wrong. She frames it as a familiar problem, stating, “This is not really a technology debate. It is a question of delegated authority; the same principle boards already apply to people and to financial approvals. Organizations that frame it that way early will move faster with AI, not slower, because their people will know exactly where the boundaries sit.""
+
+That shift will change what boards ask for. Bindu Sundaresan, LevelBlue VP, Global Solution Architecture and Engineering, expects the board scorecard to change: ""Boards track how much AI they've adopted. In 2027, they'll ask how much of it they can actually explain, audit, and turn off.""
+
+The working question for boards becomes how much authority they are comfortable delegating to AI. Clear boundaries give teams the confidence to deploy faster, and they give security leaders a seat at the table as partners in business success.
+
+Stay ahead of threats and protect your business with LevelBlue.
+
+Explore Services
+
+AI agents become a new kind of insider
+
+Delegation is already happening, with or without a policy. That makes the insider threat of 2027 a different kind of insider.
+
+Scott Swanson, LevelBlue Advisory Practice Leader and Global Advisory Solutions Leader, sees an exposure that requires no attacker. He believes organizations will begin treating AI agents as a new category of privileged identity, saying, ""An agent doesn't need to be compromised to cause damage. Excessive permissions, poor instructions, or inadequate oversight can result in unauthorized actions or data exposure.""
+
+Sundaresan expects boards to start measuring that exposure. Shadow AI rate, the share of AI tools and agents in use that security never approved or inventoried, will be one of the numbers they ask for. Another will be how quickly an agent can be shut off. In her words, ""Mean time to revoke an AI agent's access will become as important as mean time to detect.""
+
+An organization that cannot revoke an agent's access quickly has delegated authority it cannot take back. Those that skip this discipline risk building a powerful new insider threat category without realizing it.
+
+Attackers are accelerating and the pressure to delegate will grow
+
+Threat actors are adopting AI as quickly as defenders. Ziv Mador, SpiderLabs VP of Security Research, says AI systems are already demonstrating an ability to identify vulnerabilities, determine which ones are exploitable, and help generate exploit code. His conclusion: ""the number of cyberattacks and exploits is going to skyrocket.""
+
+Karl Sigler, SpiderLabs Senior Security Research Manager, sees the same trend compressing the timeline from discovery to exploitation:
+
+""Vulnerability discovery and exploit development will continue to speed up. Organizations should identify gaps in their basic security controls, practice their incident response procedures, and identify methods to speed up future patching for their most important systems.""
+
+What once took a skilled attacker days or weeks may soon take hours. Remediation windows are shrinking, and that shrinking is what makes handing more work to machines so tempting on the defensive side. Speed pushes organizations to delegate. Governance determines whether they delegate safely.
+
+Operations will never look the same
+
+The security operations center (SOC) is where that delegation will show up first. Grant Hutchons, LevelBlue Director of Security Solutions Engineering (APAC), says 2027 may be the year agentic AI becomes a core component of the SOC, stating, “The economics make this inevitable. Alert volumes keep climbing, experienced analysts remain scarce across the region, and customers increasingly judge their providers on time to contain rather than tickets closed. The best analysts will spend their time on judgement instead of data gathering.""
+
+The role of AI here goes well beyond summarizing alerts. Agents will gather context, correlate evidence across tools, run initial investigations, and recommend responses. Analysts get time back for the work that requires a person.
+
+This shift could dramatically improve efficiency, but let's be clear: automation alone won't solve the problem. Many organizations envision fully autonomous security operations. Our experts remain skeptical. Organizations still need people capable of understanding business priorities, evaluating risk, making tradeoff decisions, and determining when automated recommendations should be trusted.
+
+As Cian Harrington, LevelBlue Director of Global MSSP & Channel, explains, ""I think 2027 will be the year when AI makes human judgement more important in cybersecurity, not less.""
+
+AI can process information faster than humans, but it cannot fully understand organizational priorities, business consequences, regulatory obligations, or reputational risks. While authority can be delegated to an agent, accountability stays with a person.
+
+Sundaresan expects boards to put a number on that boundary, which she calls the autonomous decision rate: the percentage of critical decisions made by AI with no human in the loop. The figure tells a board how much authority has already left human hands.
+
+From our position as a service provider, we expect four consequences for managed security in 2027:
+
+Tickets closed stops being a metric: When agents handle initial investigation, alert counts and ticket volumes say almost nothing about the protection a customer receives, and they are the easiest numbers for automation to inflate. Hutchons' point about time-to-contain will move intro contracts, with service levels written around how fast an incident is contained and pricing build on endpoints, log volume, or alert counts coming under the same pressure.
+
+The entry –level analyst role shrinks first, and the industry has to rebuild how analysts learn: Tier 1 triage is the work agents take over earliest, and it is also where most senior analysts learned what normal looks like. Harrington's prediction creates a supply problem. Judgement comes from repetition, and agents are taking over the repetition. Providers will have to build the training path on purpose, with junior analysts reviewing and correcting agent investigations in place of working a queue.
+
+Attackers will start writing for the AI analyst: An agent that reads logs, emails, file names, and ticket text to reach a verdict can be fed content built to steer that verdict. Expect intrusions in 2027 that plant misleading context in the data a triage agent reads, with the goal of getting a real alert closed as benign. A provider's agents also hold standing access across many customer environments, which makes them the kind of privileged identity Swanson described earlier.
+
+Watching the customer's AI becomes a managed service: Agent activity, such as tool calls, permission changes, and the data an agent touched, becomes a log sources, and detections for an agent acting out of character sit alongside endpoint and identity monitoring. Mean time to revoke only starts counting once someone notices an agent has gone wrong, so the watching has to be assigned to someone.
+
+The end of AI experimentation
+
+For many organizations, the last several years have been characterized by experimentation. Teams launched pilots. Departments tested new tools. Business leaders searched for high-value use cases. In 2027, that phase is ending.
+
+Scott predicts organizations will begin separating AI enthusiasm from measurable business value, placing greater scrutiny on governance, security, integration costs, and long-term operational outcomes, recommending, “Projects that demonstrate measurable business outcomes will survive. Those built around theoretical productivity gains or innovation for its own sake will struggle to justify continued investment. Productivity doesn’t necessarily translate to improved EBITDA.”
+
+Successful initiatives will be those that deliver tangible business improvements while maintaining strong oversight and risk management. Failed deployments will be consolidated, retired, or restructured. In other words, 2027 may bring the first true AI reckoning.
+
+That reckoning will arrive with new measurements. The 2027 board scorecard for AI looks like this:
+
+Explainability: how much of the organization's AI it can explain, audit, and turn off
+
+Mean time to revoke: how quickly an agent's access can be removed, tracked alongside mean time to detect
+
+Shadow AI rate: the share of AI tools and agents in use that security never approved or inventoried
+
+Human-in-the-loop coverage: the percentage of critical decisions made by AI with no human involve
+
+The same four measures apply to the security provider an organization chooses. A provider should be able to:
+
+Show what its AI did inside a customer’s environment and why
+
+Be able to say how quickly its agents can be cut off from that environment
+
+Keep an inventory of the AI tools it uses on a customer’s behalf
+
+Be clear about which response actions its AI takes alone and which wait for an analyst.
+
+Buyers should be asking for these answers in 2027 and weigh them alongside detection and response results.
+
+In 2027, the most successful organizations won't necessarily be the ones with the most AI tools or the largest AI budgets. They'll be the ones that establish governance early, treat AI agents as privileged identities, choose security partners that can show their work, combine automation with human expertise, and build trust alongside innovation. Cybersecurity's role will expand beyond protection.
+
+Sundaresan summarizes the prediction in one line: ""The machines are arriving by the thousand. Make sure someone still owns the outcome."""
 9a6f3a45b053,9a6f3a45b053,2026-12-07 21:36 UTC,General Security News,LevelBlue,LevelBlue Blog,Other/General,Article,Quantum Computing Is a Threat; the Real Risk Is Inadequate Cryptographic Risk Management,https://www.levelblue.com/blogs/levelblue-blog/quantum-computing-is-a-threat-the-real-risk-is-inadequate-cryptographic-risk-management,"When is a commercially viable quantum computer going to be available, when will a governmental agency or proxy report breakthroughs pull the timeline closer, when will AI defeat...","Those understanding the Post-Quantum Cryptography (PQC) problem first focus on the when. When is a commercially viable quantum computer going to be available, when will a governmental agency or proxy report breakthroughs pull the timeline closer, when will AI defeat cryptographic systems thought to be secure even against quantum-level algorithms? The PQC problem is fraught with uncertainty, especially related to timelines. One thing is for certain, however, the time to act is now.
 
 Quantum computers are a threat, not a risk
@@ -565,84 +662,3 @@ Download a complimentary excerpt of the IDC MarketScape report.
 Source: “IDC MarketScape: Asia/Pacific (Excluding Japan and China) Managed Security Services 2026 Vendor Assessment,” October 2026, doc #AP54132726.
 
 IDC MarketScape vendor analysis model is designed to provide an overview of the competitive fitness of technology and service suppliers in a given market. The research methodology utilizes a rigorous scoring methodology based on both qualitative and quantitative criteria that results in a single graphical illustration of each vendor's position within a given market. The Capabilities score measures vendor product, go-to-market and business execution in the short-term. The Strategy score measures alignment of vendor strategies with customer requirements in a 3-5-year timeframe. Vendor market share is represented by the size of the circles. Vendor year-over-year growth rate relative to the given market is indicated by a plus, neutral or minus next to the vendor name."
-819ffadcaeb5,819ffadcaeb5,2026-11-10 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,Identity Security Posture Management,Article,The MSSP Handoff Problem: Where Detection Ends and Response Gets Complicated,https://www.levelblue.com/blogs/levelblue-blog/the-mssp-handoff-problem-where-detection-ends-and-response-gets-complicated,"Managed Security Services can give security teams greater visibility and access to specialized expertise, but finding a threat is only one part of incident response","Managed Security Services can give security teams greater visibility and access to specialized expertise, but finding a threat is only one part of incident response. Once an alert becomes an incident, the operating model between an internal security team and its managed security service provider (MSSP) becomes critical.
-
-During an active incident, several actions may need to happen quickly: validate the threat, determine its scope, isolate an endpoint, disable an account, block malicious traffic, preserve evidence, engage IT teams, and escalate to business leadership. Each action can cross organizational boundaries and require a different level of authority.
-
-That creates an operational seam. The MSSP may have the evidence and expertise to recommend an action, while the internal team has the business context, system access, and authority to approve or execute it. Organizations that define how that seam works before an incident can move from investigation to response with fewer delays and less ambiguity. Many MSSP relationships define what the provider monitors but not who is allowed to act. That gap rarely surfaces in a service review; it surfaces during an incident, often after hours, when a containment decision is waiting on an approver nobody can reach.
-
-As Forrester notes in their recent report, Best Practices For MDR To-IR Handoffs, ""During an incident, what organizations often miss are the processes they assume are a given and will happen as a matter of course, like handoffs between providers."" The challenge is the transition from threat detection to coordinated action across multiple teams and stakeholders.
-
-Where the MSSP handoff gets complicated and an incident is declared
-
-Consider a compromised employee account. An MSSP might identify suspicious authentication activity, correlate it with other telemetry, investigate the behavior, and determine that the account is likely compromised. The logical containment step may be to disable the account or revoke active sessions.
-
-Taking that action introduces considerations beyond threat detection. The account could belong to an executive, administrator, service owner, or employee supporting a time-sensitive business process. The response may require coordination with identity teams, the user’s manager, IT operations, or other stakeholders.
-
-The same challenge applies to isolating endpoints, blocking network traffic, taking servers offline, or restricting access to critical applications. Technical urgency and business impact have to be considered together.
-
-Here is how that can play out in practice. It is 2:00 a.m. on a Saturday. The MSSP confirms the compromise and recommends revoking the user’s sessions, but the agreed process requires customer approval before acting on executive accounts. The primary contact does not answer. The backup contact changed roles months ago. By the time someone with authority approves the action, the attacker has had hours to register a new MFA device and create mail-forwarding rules. Each team did its job; the gap was in the operating model between them.
-
-This is where the relationship between internal teams and MSSPs needs to be operationally specific. Service scope should translate into a shared understanding of what the provider investigates, what it can act on independently, which actions require customer authorization, and how responsibility changes as an incident becomes more severe.
-
-Accelerate your resilience to cyber threats with LevelBlue MSS.
-
-Learn More
-
-Those expectations should also extend beyond normal business hours. A response model that depends on reaching one specific internal contact can create a bottleneck during nights, weekends, or holidays. Organizations need primary and backup contacts, defined escalation thresholds, and predetermined rules for situations where an authorized decision-maker cannot immediately be reached.
-
-The handoff also changes character at a specific point: when someone declares an incident. Before that point, the MSSP is triaging and escalating alerts. After it, the organization’s incident response plan takes over, an incident commander assumes coordination, often under external counsel, and obligations such as evidence preservation, regulatory notification timelines, and cyber insurance reporting may begin. The escalation framework should name who can make that declaration, what criteria trigger it, and how the MSSP’s role shifts once it is made.
-
-Forrester warns that ""Misaligned handoff protocols between MDR and IR providers lead to conflicting direction, inconsistent situational context, and slowed decision-making during the most time-critical phases of an incident.""
-
-For high-severity scenarios such as ransomware or confirmed data exfiltration, the response often extends well beyond the internal team and the MSSP. Breach counsel may be engaged early, the cyber insurer may require an approved incident response firm , and dedicated forensics teams may take over scoping. In many cases, these stakeholders are brought together only after a major incident occurs, making it critical to define expectations in advance around roles, decision authority, evidence sharing, communications, and reporting requirements.
-
-Define four types of ownership
-
-A practical escalation framework can start by assigning four types of ownership: investigation, containment, communication, and decision-making.
-
-Investigation ownership establishes how far the MSSP should take an investigation before escalating it. Internal teams should know what information will arrive with that escalation, including affected assets and identities, indicators of compromise, investigation steps, severity, supporting evidence, and recommended actions. A consistent evidence package allows the internal team to build on the provider’s work rather than retracing it. Investigation should also account for a common transition during major incidents: the handoff from the MSSP’s security operations center (SOC) team to a digital forensics and incident response (DFIR) team. With many providers, that escalation involves a third party, which can introduce delays while contracts are activated, accounts are provisioned, access to data is established, and new investigators are brought up to speed. Organizations should define in advance how that transition occurs, what information is transferred, and who maintains continuity throughout the investigation. Providers with integrated MSSP and DFIR capabilities can help reduce additional friction during this phase of the response.
-
-Containment ownership defines who has authority to disrupt potentially malicious activity. Organizations should document who can isolate an endpoint, disable an account, block infrastructure, quarantine messages, restrict network access, or take a system offline. Some organizations may authorize their managed security service provider to perform predetermined actions under defined conditions, while others may require internal approval. The important consideration is that both parties understand the boundaries and the process for exceptions. Containment ownership should also account for evidence: reimaging a system or deleting malicious artifacts too quickly can destroy the forensic data needed to understand scope. Ownership should extend beyond initial containment into recovery activities, including heightened monitoring, validation that the threat actor has been removed, and decisions about when systems can safely return to production. Unclear communication between internal teams, the MSSP, and third-party responders during this phase can create new risks, such as restoring access too soon or unnecessarily extending operational disruptions.
-
-Communication ownership connects the security response with the rest of the organization. IT operations may need to rebuild devices. Identity teams may need to revoke credentials. Application owners can provide context about affected systems. Legal, privacy, communications, and executive teams may need to participate as severity increases. The escalation framework should identify who engages these stakeholders, through which channels, and at what point in the response.
-
-Decision ownership becomes increasingly important as potential business impact grows. The team performing technical analysis may recommend containment, while an incident commander or business leader holds authority to approve an action with significant operational consequences. Severity levels should therefore map to specific decision-makers, including alternates when the primary owner is unavailable.
-
-Clearly separating these responsibilities helps an organization use managed cybersecurity services as part of a broader incident response model rather than treating the provider relationship as an isolated security function.
-
-Build escalation paths around scenarios
-
-A useful escalation plan needs more than a contact list. It should map realistic incident scenarios to specific responsibilities, authority, communication channels, and expected response times.
-
-For common scenarios such as compromised credentials, ransomware, cloud account abuse, suspected data exfiltration, or malware on a critical server, teams can document:
-
-Trigger: What evidence or severity initiates escalation?
-
-Investigator: Who validates the activity and determines scope?
-
-Decision-maker: Who has authority to approve containment?
-
-Executor: Who performs the technical action?
-
-Communicator: Who coordinates with IT and other stakeholders?
-
-Fallback: Who assumes responsibility if the primary contact is unavailable?
-
-Time threshold: How long should the process wait for a decision before moving to the next escalation point?
-
-The framework should be documented in incident response plans and playbooks, then be tested through tabletop exercises and operational reviews. Exercises can reveal outdated contact information, unclear approval authority, after-hours communication gaps, or technical actions that cannot be executed as expected. Real incidents can provide another feedback loop. If responders repeatedly lose time identifying an application owner or securing approval for containment, that friction points to a process that needs refinement.
-
-This approach also acknowledges that the handoff is rarely a single moment. Investigation, containment, recovery, and communication may pass between an MSSP, the internal security team, IT, and business stakeholders several times over the course of one incident.
-
-The larger challenge is not simply transferring responsibility from an MSSP to a customer. It is transitioning from a technical finding to the business decisions that follow. An MSSP may identify a compromised account, active ransomware, or suspected data exfiltration, but decisions about containment, recovery, communications, legal obligations, and operational risk ultimately belong to the organization.
-
-Effective managed cybersecurity services depend on those transitions being deliberate. By defining who investigates, who contains, who communicates, and who decides, organizations can connect external security expertise with internal authority and business context.
-
-An incident should put an escalation plan into action, rather than expose where one was missing.
-
-LevelBlue helps organizations define these responsibilities before an incident tests them, through incident response planning and tabletop exercises that pressure-test escalation paths with both internal teams and their security providers.
-
-Source: Jess Burn, Jeff Pollard, Joseph Blankenship, Liam Holloway, and Michael Belden, ""Best Practices for MDR-to-IR Handoffs,"" Forrester Research, March 13, 2026.
-
-Contributions by Kenneth Ng, Director of Operational Intelligence at LevelBlue."

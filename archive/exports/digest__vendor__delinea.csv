@@ -1,4 +1,107 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+590fdb3038a6,590fdb3038a6,2026-12-10 13:00 UTC,General Security News,Delinea,Delinea Blog,AI Security; Identity Security Posture Management,Article,AI Agent Access Podcasts: Why Inherited Permissions Raise Your Risk,https://delinea.com/blog/is-your-access-model-ready-for-ai-agents,An agent given a goal will use whatever access is available to reach it,"What you will learn
+
+How inherited permissions turn over-provisioned accounts into over-provisioned agents, why one-time verification falls short and how to start reducing agent risk.
+
+What happens when the autonomous agent you gave standing access to orders a thousand pizzas?
+
+Swap pizzas for production databases, customer records or payment statements, and it stops being a joke. Every security team is facing some version of that question right now.
+
+Over the first four episodes of Grounds for Access, Delinea's new identity security podcast, I sat down with four people who think about access for a living:
+
+Rohit Agnihotri, VP of Identity and Access Management at Northwestern Mutual
+
+Gerald Auger, PhD, founder of Simply Cyber
+
+Mike Privette, founder of Return on Security and a practicing CISO
+
+Matt Johansen, founder of Vulnerable U and former Head of Software Security at Reddit
+
+Each conversation started in a different place, but all four kept coming back to the same issue.
+
+Access that was reasonable to give a person carries more risk when an agent holds it
+
+Here's what stuck with me, and what I'd do about it.
+
+Are AI agents a new identity security problem?
+
+Not really. AI agents are a new kind of identity, but the risk is an old habit: granting more access than anyone needs and never taking it back. Most of us have been doing it for years.
+
+People ask for access they're missing, but nobody complains about having too much. With people, we mostly got away with it, because employees don't usually go looking for systems they weren't meant to touch.
+
+Agents do. An agent given a goal will use whatever access is available to reach it. Delinea's 2026 Identity Security Report: Fall Edition, The AI Enforcement Gap found that 50% of IT leaders say they fall back on a user's existing permissions as the boundary for an AI agent, which means every over-provisioned account becomes an over-provisioned agent.
+
+An agent doesn't have that moral compass. It's just trying to accomplish its goal.Gerald Auger, Grounds for Access, Episode 2
+
+Gerald also noted that this can happen without anyone deploying an agent. When a vendor adds AI features to software you've had for years, those features often run under the application's existing service account.
+
+Matt Johansen has seen approved access change in other ways, too, like a browser extension that gets sold and turned into spyware.
+
+Attackers count on that same excess access. In Matt's experience leading incident response, attackers who steal an SSO credential log in and ""click every SaaS tile"" to see what they can reach.
+
+The next question is whether the agent using that access is still the one you approved.
+
+Why can't you verify an AI agent's identity once and then trust it?
+
+Because the agent you approved at the start of the session may not behave like the same agent a few minutes later.
+
+When someone or something logs in, we verify it once and trust the session until it expires. That works when behavior is predictable, like a scheduled script that does exactly what it's told every time it runs.
+
+Autonomous agents are built to change. Anyone who has asked an AI tool to tweak one part of an image and gotten an entirely new image back has seen this firsthand. Agents adjust their approach as they work, finding new paths to the goal. Rohit Agnihotri calls this the Identity Uncertainty Principle: As an agent's autonomy increases, the certainty of its identity decreases.
+
+Closing that gap means moving access from login to the moment of action, granting it just in time for each task. Today, many organizations find out what an agent did only by reviewing logs afterward, which Rohit compares to ""an autopsy"" instead of ""a pulse."" In Delinea's research, 55% of IT leaders said it took a day or longer to detect their most recent out-of-scope AI access, and 30% said four days or longer.
+
+Should AI agents inherit their user's permissions?
+
+It's a common default, and it's the riskiest one. An agent that inherits a user's permissions gets everything that user can reach, including years of access they no longer need. Some agents go further and work through a user's browser or desktop, taking on that person's identity entirely, usually without anyone reviewing it.
+
+Approval steps alone don't fix this. A single prompt can lead an agent to take hundreds or thousands of actions, and a person asked to click ""approve"" that often will eventually stop reading the requests.
+
+Anthropic sees this in its own data, which shows that Claude Code users accept 93% of permission prompts.
+
+The better move is to authorize the action, not just the login. Reading from a reporting database might always be allowed while deleting a table is always denied, no matter who launched the agent. The agent can choose the path, but every step gets checked.
+
+Ending access matters as much as granting it. Delinea's survey found that 42% of IT organizations lack an automatic way to revoke AI agent access when a session ends. An agent that keeps its access after a task is done becomes one more source of standing access.
+
+Why aren't AI security policies enough?
+
+Because most of them aren't enforced at the point where an agent or employee actually acts. In Delinea's latest research, 99.7% of IT and security leaders said a formal AI data-access policy exists, but only 51% check AI access against policy in real time, and fewer than one in five can catch a scope violation when it happens.
+
+A lot of these policies are brand new. At the start of 2026, only 57% of IT leaders in an earlier Delinea survey reported having an AI acceptable use policy. Writing the rule was the fast part. When the rules aren't clear and approval takes days, people tend to assume something is allowed. Delinea's fall survey found that nearly half of employees (48%) said they always or regularly use AI tools to access company data without formal approval.
+
+Instructions written for agents have the same weakness. A file telling an agent not to drop tables in production can get lost as its context fills up or a task passes to a sub-agent.
+
+You need technical controls. You need to make it impossible for the agent to do some of these thingsMatt Johansen, Grounds for Access, Episode 4
+
+Human approval is only as good as the person's understanding of what they're approving. Organizations need to decide ahead of time which actions require a human, then give that person enough context to actually decide.
+
+Where should security teams start with AI agent access?
+
+Start where the damage would be worst: agents that can reach production systems or sensitive data. You don't need a perfect inventory of every agent before you act. Put control on the paths to those systems, and the inventory builds itself as agents try to reach them. Each one needs a clear record of what it can reach and a specific person who's accountable for it, not a whole department.
+
+From there, four steps:
+
+Decide which actions always need a human. Anything with serious consequences, like deleting production data or moving money, should always have a human in the loop.
+
+Compare your policy to what's actually happening. Check what agents and employees are really doing against what the policy says. The gaps show you where to focus first.
+
+Reduce standing privilege incrementally. Start with the accounts agents are most likely to inherit. Look at which permissions actually get used. AI tools make that analysis a lot faster than it used to be.
+
+Show progress early. Small, visible wins build the trust and budget for the longer work.
+
+There's a lot more in each episode than fits in one post, from Rohit's case against ""non-human identity"" as a concept, to Matt's breakdown of 2026's biggest breaches. Listen to the full conversations on YouTube, Apple Podcasts or Spotify and subscribe to Grounds for Access so you never miss an episode.
+
+Episode 1: The Identity Uncertainty Principle with Rohit Agnihotri
+
+Episode 2: Standing Access, Runtime Authorization and Agentic AI Security with Gerald Auger
+
+Episode 3: The AI Enforcement Gap with Mike Privette
+
+Episode 4: Attackers Don't Break In, They Log In with Matt Johansen
+
+WHITEPAPER The AI Enforcement Gap
+
+See where the gaps are and how to extend control from the point of access to the moment of action."
 92ab89e5a903,92ab89e5a903,2026-12-09 18:00 UTC,General Security News,Delinea,Delinea Blog,AI Security,Article,Transitioning to quantum-safe encryption,https://delinea.com/blog/quantum-safe-encryption,"When this post was first published in 2024, the quantum threat to cryptography had a clear shape: a large-scale quantum computer running Shor’s algorithm against the factoring...","When this post was first published in 2024, the quantum threat to cryptography had a clear shape: a large-scale quantum computer running Shor’s algorithm against the factoring and discrete-logarithm problems that protect public-key encryption.
 
 In December 2026, the picture changed. The NSA, CISA and the Office of the National Cyber Director stated that frontier AI models can now solve complex, previously unsolved mathematical problems, and that disclosures from AI developers affect the security of some cryptography in use today.
@@ -519,194 +622,3 @@ Go back to that Friday afternoon. The engineer's last day gets moved up, and ins
 Why buy instead of build
 
 That's the argument for buying this instead of building it. Doing it well in-house means standing up identity-tied revocation, cloud discovery and service account lifecycle management as three permanent engineering commitments, maintained forever by people who could be shipping product instead."
-d0b6d80e60b8,d0b6d80e60b8,2026-11-23 13:00 UTC,General Security News,Delinea,Delinea Blog,AI Security; Identity Security Posture Management,Article,Why Your PAM Tenets Fail AI Agents and How to Rewrite Them,https://delinea.com/blog/the-seven-laws-of-privilege-management,"Only one obligation in the framework is genuinely new: clean instruction In the administrator model, the operator's intent was never part of the threat surface","What you will learn
-
-Why agents inherit the full privilege of the accounts users hand them, how the seven PAM laws shift from administrators to credentials, actors and tasks, and why runtime control is the only layer that holds.
-
-Your users are handing their accounts to AI agents, and every agent inherits the full privilege of the account it's given. Privileged access laws the industry has used for 20 years were written for administrators, not AI agents.
-
-Twenty years ago, Kim Cameron, then Microsoft's Chief Identity Architect, published seven laws of identity: user control and consent, minimal disclosure for a constrained use, justifiable parties, directed identity, pluralism of operators and technologies, human integration and a consistent experience across contexts.
-
-These were constraints that any identity system would have to satisfy to survive contact with real people. And they held. Scoped consent, pairwise identifiers and the industry's refusal to build a single universal identifier for everyone all trace back to that list.
-
-But Cameron wrote his laws about people proving who they are
-
-They have almost nothing to say about the AI agents and accounts that can delete your backups.
-
-That's a different problem, and it sits in a different place. Identity management isn't one layer; it's three. What separates them is what they protect, when they enforce and where enforcement occurs.
-
-Layer
-
-Discipline
-
-Enforcement point
-
-Timing
-
-3
-
-Privileged Access Management (PAM)
-
-Privilege elevation and the full execution lifecycle
-
-Runtime, continuously re-evaluated
-
-2
-
-Identity Governance and Administration (IGA)
-
-Access review and compliance validation
-
-Certification cycles and lifecycle events
-
-1
-
-Identity and Access Management (IAM)
-
-Initial access grant: authentication plus coarse authorization
-
-Entry-point decisions
-
-IAM issues the identity. IGA governs its lifecycle. PAM sits on top of both and reuses them at the moment authority is actually exercised. Cameron's laws govern layer one. For layer three, we wrote our own seven, and for 20 years that was enough.
-
-Then everyone started handing their account to an AI agent.
-
-Who were the original seven tenets of PAM written for?
-
-Administrators. That's the whole answer, and it's the reason we had to rewrite them.
-
-The original seven, which we published at RSA Conference in February 2020 as the seven pillars of Identity-Centric PAM (Centrify Debuts Identity-Centric Privileged Access Management), read like this:
-
-Vault and rotate every administrative account.
-
-Give privileged users a unique, non-public identity. You might still have ""dash-a"" domain admin accounts in your Active Directory.
-
-Establish a clean source with no direct internet access.
-
-Record and analyze every session to make sure the admin doesn't do anything malicious and to catch accidents before they become production-down issues.
-
-Authorize all privileged access just-in-time.
-
-Grant just enough privilege to get the job done, without handing full admin to an unqualified person.
-
-Continuously monitor privileged activity at runtime.
-
-Each of these tenets describes an IT staff member performing IT work. That wasn't sloppiness at the time. It was accurate. Privilege lived where the administrators were, so we wrote tenets for the people who held it and shipped products to control it.
-
-How AI agents are changing the seven laws
-
-Everyone is now using AI agents, and most people simply hand over their account credentials so the agent can do the work for them.
-
-A salesperson connects an AI assistant to the company customer relationship management (CRM) system. After a few clicks and a consent screen, the assistant can see every lead, every account and every contract that person could see. It will often run in the browser, connect to the internet, chase every lead and use any available account to ingest documents and data on the user's behalf. This is where the benefits of single sign-on actually hurt.
-
-The salesperson didn't do anything wrong. Nobody bypassed a control. IAM granted login access to an existing account holding the salesperson role, exactly as configured. IGA will validate that user's need to access the CRM at the next quarterly attestation campaign. The salesperson isn't an administrator, the CRM isn't infrastructure, and no security team was asked to approve anything.
-
-So now ask a harder question: Why did we ever tolerate the gap in the first place?
-
-For 20 years, the industry treated the first four tenets as mandatory and the last three (just-in-time authorization, least privilege and continuous monitoring) as a maturity curve you eventually reached. That mostly worked, because something unwritten was holding the line. Consequences. An administrator with vaulted domain admin rights largely didn't abuse them, because that administrator had a manager and their name in the audit log. Deterrence was quietly doing the work that authorization had never finished.
-
-An AI agent has no stake in any of it. It can't be reprimanded, can't be put on a performance plan, and can't be fired in any sense it would recognize. Termination is a routine, expected event in the lifecycle of an ephemeral, short-lived agent, not a punishment. Take the deterrent away, and you're left holding exactly the controls you implemented. For most organizations, that's the first four tenets and a consent screen.
-
-We didn't discover a new class of cyberattack. We deleted the deterrent that had been silently compensating for the three controls we never finished. What we have to remember is that agents aren't the problem. They're what removed our ability to keep ignoring it.
-
-We had defined privilege by who held it rather than by what it could do. A treasury analyst who can change a vendor's bank details holds more destructive capability than a junior system administrator. A sales operations user can export the entire pipeline. A support representative with impersonation rights can read any customer's record. None of them appeared on the privileged user list, because none of them administer servers.
-
-And an AI agent running freely inside any one of those accounts is considerably more dangerous than the human whose account it is. The human exercises a small fraction of what the account permits, during business hours, one action at a time. The agent will exercise all of it continuously at machine speed, and it won't hesitate on a request that a person would have thought twice about.
-
-Privilege is any capability to move money, data or change a control, regardless of who holds it or what it's called.
-
-Is everyone a privileged user?
-
-No. Most of what an employee does all day is not privileged. But a minority of what many employees can do is privileged in exactly the sense that matters. We could afford to overlook that for as long as those users had no practical way to hand their capability to something else. They do now, and the handoff takes two clicks.
-
-When employees can hand their accounts and access rights to an AI agent, you need to revisit how you grant rights and how much power those privileges carry, because an AI agent may be the one using them.
-
-Where does that leave PAM in the identity stack?
-
-In the same place architecturally, covering a far larger population.
-
-When privilege was a job title, PAM was reasonably treated as a specialist tool bolted onto the side of the identity program, procured separately, staffed separately and scoped to a few hundred administrators. Once you understand privilege as a capability, layer three applies to the same population that layers one and two already cover: every AI agent, human and machine. PAM ceases to be an adjacency and becomes the third mandatory layer of identity management.
-
-Notice where the AI agent lands in that picture. It comes through the front door legitimately, holding a credential IAM issued correctly and IGA reviewed and approved. Every layer beneath it says yes accurately. Access alone isn't control. Runtime is the only layer that can provide the required controls.
-
-What has changed in the seven laws?
-
-Mostly the unit of enforcement. The old tenets governed an account and a session. The new laws govern a credential, an actor and a task, none of which require a human being or a login.
-
-Rotation used to mean the vault. Now it also means the OAuth grant a user minted in seconds without review. Clean source used to mean the jump host. Now it also means the agent's instructions came from an authenticated principal rather than from the document it just read. Just-in-time used to scope rights to a window. Now it scopes them to a declared task, because a permanent grant to an agent is standing privilege held by something that never sleeps.
-
-Only one obligation in the framework is genuinely new: clean instruction
-
-In the administrator model, the operator's intent was never part of the threat surface. A human reading a phishing email can distinguish between a message and an order. An agent doesn't, so any channel it reads becomes a channel that can instruct it. Prompt injection isn't a new category of threat here. It's the malware-infected workstation of clean source, relocated into the context window.
-
-Two smaller additions are worth naming. The first is sponsorship: a named human accountable for an agent's existence and scope. Sponsorship is different from attribution, and you can track it much like a human manager would. The second is a decision budget, because bounding scope isn't bounding volume. An agent can narrow its scope perfectly at every hop and still take 10,000 individually in-scope actions that no person approved.
-
-How the laws break down for humans and NHIs
-
-The first four laws still apply to people, but for non-human identities (NHIs), the final three tenets become more important.
-
-Tenets 1 through 4 were sufficient for human administrators because interactive controls, backed by consequence, compensated for what standing privilege left exposed. You can force an authentication prompt. You can shadow a live session. You can request approval or pick up the phone and ask someone what they're doing.
-
-Against an unattended NHI, not one of those exists. The advanced controls are advanced only for people. For anything in your environment that isn't a person, all seven are the minimum.
-
-The new breakdown of the seven laws of privilege management
-
-The first four tenets apply to humans and agents, the remaining three apply to AI agents
-
-Original law
-
-For administrators
-
-For AI agents
-
-Vault and rotate every administrative account
-
-Vault domain admin accounts and rotate their passwords
-
-Vault and rotate every credential an agent can use, including OAuth grants users mint in seconds without review
-
-Give privileged users a unique, non-public identity
-
-A separate ""dash-a"" admin account, not the everyday login
-
-Give each agent its own identity instead of the account of the person who launched it, and verify that identity at the point of use, not only at login
-
-Establish a clean source with no direct internet access
-
-A jump host with no direct internet access
-
-Instructions reach the agent from an authenticated principal, not from the document, web page or email it just read
-
-Record and analyze every session
-
-Session recording to catch misuse and accidents
-
-Record every agent action and analyze it automatically, because recording nobody watches is an archive, not a control
-
-Authorize all privileged access just-in-time
-
-Rights scoped to a time window
-
-Rights scoped to a declared task, because a permanent grant to an agent is standing privilege held by something that never sleeps
-
-Grant just-enough privilege
-
-No full admin for an unqualified person
-
-Only the capabilities the task needs, defined by what a privilege can do (move money, move data, change a control), not by job title
-
-Continuously monitor privileged activity at runtime
-
-Watch admin activity during sessions
-
-Re-evaluate authorization continuously at machine speed, because there's no one to shadow, call or reprimand
-
-Note: Law 6 agent wording is drawn from the draft's definition of privilege (any capability to move money, data or change a control). Note: Laws 5 to 7 are a maturity step for human administrators. For non-human identities, all seven are the minimum.
-
-How to secure AI agents
-
-Start with the first four tenets. Govern credentials, including those your users mint themselves. Verify the identity at the point of use, not at initial login. Broker the work from a clean source and authenticate the instructions. Record everything, and analyze it automatically, because recording that nobody watches is an archive rather than a control.
-
-The remaining three tenets are just as important. Authorize privileged access just-in-time, grant only the privileges needed for a specific task and continuously monitor activity at runtime. For AI agents, that means limiting access to the task at hand, automatically revoking it when the task is complete and detecting actions that exceed the intended scope. These controls build on the first four tenets, providing the continuous enforcement needed when AI agents operate autonomously and at machine speed.
-
-The failure mode I see most often is an organization pursuing just-in-time elevation while local administrator credentials remain shared and unrotated across the estate. Meanwhile, hundreds, or even thousands, of unreviewed OAuth grants quietly retain the standing privileges of their creators. Ephemeral access on top of a permanent key isn't zero standing privilege."

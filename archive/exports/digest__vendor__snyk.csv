@@ -1,4 +1,119 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+80fe50ae7a01,80fe50ae7a01,2026-12-10 04:00 UTC,General Security News,Snyk,Snyk Blog,Network Security; AI Security; Container Security; Code Security,Article,"Contained, and Visible: Bringing Agentic Development Security and Dependency Firewall Into Docker",https://snyk.io/blog/contained-and-visible-bringing-agentic-development-security-and-dependency-firewall-into-docker/,Isolation only solves half that equation,"Agentic software factories are starting to take shape: instead of one developer pairing with one agent, teams now run many coding agents at once, each picking up tasks, writing code, and opening pull requests in parallel. Sandboxes are what let that model scale safely. Docker Sandboxes put each agent in its own microVM, so a rogue command can’t reach the host and every new agent runs without adding risk to the developer’s machine.
+
+Isolation only solves half that equation. It controls where an agent can reach, but it doesn’t show which MCP servers the agent has installed, what skills it pulled in, whether a tool call should have been blocked, or whether the code it just wrote and the package it just installed are safe. Every sandbox raises those questions independently, so the need for visibility grows with each agent you add.
+
+The Snyk Evo ADS kit for Docker Sandboxes connects the two. Evo Agentic Development Security (ADS) runs inside the agent’s own workflow and follows the agent wherever it runs, which makes Docker Sandboxes a natural next step. In July, we began working with Docker’s team to load all three Evo ADS pillars into a sandboxed agent at startup. In September we released the Snyk Evo ADS kit for Docker Sandboxes, covering Agent Supply Chain Security, Agent Behavior Governance, and Agent Output Assurance (Snyk Studio). The kit now also includes Evo Dependency Firewall (Open Preview) to check the packages the agent installs.
+
+“Agents are actors, not workloads, so trust has to come from the system around them. Docker Sandboxes give each agent its own microVM boundary, on a developer’s laptop or in the cloud, and Kits, an open specification Docker is contributing to the CNCF, make its environment and authority reproducible. With Snyk Evo, security teams can also see which MCP servers and skills an agent uses and what it does inside that boundary.”Eli Aleyner, VP of Product Strategy & Alliances, Docker
+
+Why isolation needs visibility
+
+Running agents in a sandbox delivers real protection: the microVM boundary limits the blast radius of a bad agent decision, so a misconfigured tool call can't reach your host filesystem or your credentials. Isolation is a perimeter control, though, and a security team looking at a sandboxed agent environment still needs answers to four questions:
+
+What MCP servers and skills are installed in this sandbox, are any of them risky, and is the agent calling one we haven't approved?
+
+Does the agent need every tool a server exposes, or should it only have read access?
+
+Is the code it just wrote secure?
+
+Is the package it's about to install safe?
+
+Evo Agentic Development Security and Evo Dependency Firewall are built to answer these questions. Together they bring Agent Supply Chain Security, Agent Behavior Governance, Agent Output Assurance, and package policy into the sandbox, so the agent is contained and instrumented from its first command.
+
+What's in the kit
+
+The Snyk Evo ADS kit is a Docker Sandbox mixin built on Sandbox Kits v3, Docker's OCI-based kit format. When a sandbox starts, the kit installs the Evo ADS and Evo Dependency Firewall components you choose, and detects which agent is present (Claude Code, Cursor, or Codex), then installs the right hooks, skills/commands for that agent automatically, so there’s no repository to clone.
+
+Each component covers a different part of the problem:
+
+Agent Supply Chain Security inventories every Skill, MCP server and its tools the agent has access to, flagging risks such as prompt injection, tool poisoning and hardcoded secrets. It runs at startup and every 15 minutes after that.
+
+Agent Behavior Governance enforces your Evo MCP Governance policy inside the agent's execution loop. When the agent calls a tool on an MCP server that isn't on your allowed list or risky, Evo either creates an issue or blocks the call before it runs, depending on your policy.
+
+Agent Output Assurance (Snyk Studio) uses Secure at Inception hooks to scan agent-written code in the background as each file is saved. Before the agent finishes its turn, any new finding sends it back to fix the issue.
+
+Evo Dependency Firewall (Open Preview) routes npm, pip and uv through your tenant's Snyk registry, so every package the agent asks for is checked against your policy before it installs: known malware is blocked and versions still inside a cooldown window are held back in favor of the newest allowed version. If you lock down the public registries once the sandbox is created, the firewall becomes the only route in for packages, and you can keep the Snyk token outside the sandbox as an sbx custom secret.
+
+Limitations
+
+Agent Supply Chain Security and Agent Behavior Governance report to the Evo console under the same sandbox identity, so their findings line up in one place. The other two components report differently: Agent Output Assurance (Snyk Studio) runs locally inside the sandbox and doesn't report to Evo yet, and Evo Dependency Firewall logs install requests under Application Supply Chain for the whole tenant, not yet per sandbox.
+
+In practice
+
+Vetting an MCP server before you approve it
+
+When a developer asks you, as the AI admin, to approve an MCP server you haven't vetted, you can start it in a sandbox with the kit and ask the sandboxed agent to run Agent Supply Chain Security. You get a risk assessment of the server while your own machine stays isolated from it.
+
+Every sandbox in your inventory
+
+The Evo Machines view gives security teams a live inventory of sandboxes and what's running inside them, listing each sandbox as its own machine identified by its Docker sandbox name and ID. In our testing, a single Cursor sandbox reported 7 MCP servers and 69 skills.
+
+A blocked call to an unapproved MCP server
+
+We set Evo's Allowed MCP Servers policy to block, approved one MCP server, and left a second one off the list, and then asked Claude Code to use the unapproved one. Agent Behavior Governance stopped the call the moment the agent invoked the tool, while the approved server kept working. Because enforcement runs through the agent's hooks at tool-call time, it also covers local MCP servers that a network gateway never sees.
+
+Security on the code before it's done
+
+We asked Claude Code to write a small Flask endpoint that looks up a user by ID. As soon as the file landed on disk, Studio's Secure at Inception hook ran a Snyk Code scan in the background and flagged a SQL injection from an unsanitized query parameter, then held the agent until it was fixed. The agent rewrote the query, the hook scanned again, and the agent finished with 0 issues.
+
+Package installs checked against your policy
+
+We started a Claude Code sandbox with firewall added to SNYK_COMPONENTS and locked down the public npm and PyPI registries once it was running. npm and PyPI packages installed through the tenant's Snyk registry, and each request showed up in Evo under Application Supply Chain > Install requests. When our cooldown policy held back undici-types 8.13.1, npm resolved the newest allowed version, 8.12.4. Asked Claude to install straight from pypi.org, Claude declined and routed through the firewall instead, and direct requests to the public registries returned 403 as configured. The Snyk token never entered the sandbox: the agent saw only a placeholder, which the sbx proxy replaced with the real token on requests to api.snyk.io.
+
+Where the kit fits in Agent Baseline
+
+This kit is one of the first production implementations of Agent Baseline, the vendor-neutral framework for securing AI agents that Snyk, Docker, and Keycard published earlier this year. The framework recommends starting with two controls, Constrain (isolated execution) and Discover (a live component inventory), and the kit delivers both. Docker Sandboxes cover Constrain, and Agent Supply Chain Security covers Discover.
+
+The remaining controls (Authorize, Validate, Observe, Respond) map to Keycard and the broader Evo platform, which makes the kit a concrete example of Agent Baseline for a developer running coding agents today.
+
+What's next
+
+We're still building. Here's what's coming:
+
+Enforcement by group: Apply policies per developer population or group, so one enforcement setting doesn't have to fit every team.
+
+Destructive Actions: Agent Behavior Governance blocks unapproved MCP tool calls today. Next, we're validating Evo's Destructive Actions protection in the kit, so an agent can't take an irreversible action on a critical business resource and developers keep their speed.
+
+Get started
+
+The Evo ADS kit is available now on Docker Hub in Experimental Preview. Each component has its own requirements, so you can start with Agent Supply Chain Security on the free tier and add the others as your Evo tenant is set up.
+
+Component
+
+What you need
+
+Agent Supply Chain Security
+
+Free tier with a SNYK_TOKEN
+
+Agent Behavior Governance and Evo console reporting
+
+An Evo tenant with SNYK_ADS_PUSH_KEY
+
+Evo Dependency Firewall
+
+An Evo tenant, its SNYK_TENANT_ID, and your Snyk token passed as SNYK_DF_TOKEN
+
+Want to see what your sandboxed agents are using? Pull the Evo ADS kit from Docker Hub, start a sandbox with Agent Supply Chain Security, and you'll have an inventory of every MCP server and skill your agent can reach within minutes.
+
+Ready to govern agent behavior across your team? Book an Evo demo to set up an Evo tenant and see Agent Behavior Governance and Evo Dependency Firewall running in your own sandboxes.
+
+Want to learn more?
+
+Explore the kit's source on GitHub
+
+Read the Docker Sandboxes documentation
+
+Learn about the Agent Baseline framework
+
+See how Evo Dependency Firewall checks every package install
+
+SEE EVO IN ACTION
+
+Secure AI adoption at scale with Evo
+
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
 65a7ed232382,65a7ed232382,2026-12-09 04:00 UTC,General Security News,Snyk,Snyk Blog,Vulnerability Management; AI Security,Article,Snyk builds a 180-run security benchmark with Cursor,https://snyk.io/blog/180-run-security-benchmark-cursor/,"0, a public benchmark of 108 attacker-reachable vulnerabilities across 20 applications","Snyk used Cursor to build and run VulnBench 2.0, a public benchmark of 108 attacker-reachable vulnerabilities across 20 applications. One researcher led most of the build, moving between six models in a single workspace while agents handled the repetitive work and people made the calls.
 
 VulnBench 2.0 at a glance

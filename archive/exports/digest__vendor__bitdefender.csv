@@ -1,4 +1,125 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ead03e386eed,747ae08aa600,2026-12-10 18:06 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,AI Security; Vulnerability Management; Server & Workload Protection; Network Security,Article,NemesIIS: AI Agents Joined the Edge Exploitation Playbook in Four Hours,https://businessinsights.bitdefender.com/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours,"We first warned about this split in September 2022, when breaches caused by exploited vulnerabilities had roughly doubled in a year and scanners were already handing...","Defenders have earned their fatigue. Every few weeks a flaw arrives with a name, a logo and a countdown, most turn out to be less than advertised, and the industry has learned to roll its eyes at the next one. NemesIIS is the real thing: a critical flaw in Microsoft’s IIS web server software (Bitdefender NemesIIS advisory, December 2026) that needs no login, was being exploited within about a day of Microsoft’s fix, and has already reached thousands of organizations. For once, the internet really is on fire.
+
+NemesIIS followed the now-familiar playbook: a remote code execution flaw in software exposed to the internet, a high severity score, a public proof of concept and mass exploitation. What is new is what arrived with it. This is the first time we are seeing agentic AI toolkits deployed aggressively alongside the traditional automation and the human attackers.
+
+The numbers from the first day: hundreds of victims in 62 countries, and about one in seven showed suspected agentic activity. Conventional automation and agentic activity hit different parts of the world. Conventional attacks concentrated in North America, which accounts for more than a third of global conventional victims. Agentic activity concentrated in Europe, which holds about half of the agentic victims: two in five European victims showed suspected agentic activity, against about one in fifteen in North America. Counting from the first exploitation, hands-on activity began after about three hours, with agentic frameworks present from the start, and the first full ARTEX-style deployment followed after about four and a half.
+
+On one server, a single encoded script sent through the NemesIIS foothold installed an AV killer (a tool that disables security software) and v8agent (a remote access tool), created six persistence entries so the access would survive a reboot, and reported to the attacker’s command-and-control server (C2, the attacker’s remote control point), all within 87 seconds. The playbook is the same, but the gap between the first and second stage has shrunk from weeks to hours.
+
+The Edge Exploitation Playbook
+
+Attackers keep going after software on the edge of a company’s network that answers to the internet: VPN gateways, firewalls, mail servers and web servers. One flaw means thousands of victims, remote code execution lets the attacker run their own commands over the network, and nobody has to be inside first. The Bitdefender ransomware whitepaper, TechZone describes how this pattern feeds ransomware operations.
+
+The playbook has two phases that run at very different speeds. The first is automated exploitation: scanners find every exposed server and fire the exploit at all of them, at massive scale and in a very short time. The second is the transition to hands on keyboard: working out what the foothold allows, disabling security tools, installing a remote access tool, setting up persistence and looking for credentials. This phase is typically much slower, because the human attacker is the limiting factor. We first warned about this split in September 2022, when breaches caused by exploited vulnerabilities had roughly doubled in a year and scanners were already handing opportunistic compromises to human operators to triage (Bitdefender Threat Debrief, September 2022).
+
+Figure 1. The edge exploitation playbook: automated tools find and break into exposed servers at scale, then an attacker works by hand, anywhere from hours to weeks later
+
+The difference leaves a gap. Scanners can plant a web shell (a small program that gives the attacker a remote command line through the website itself) within 24 hours of a flaw’s disclosure, and in our experience the server then often sits quiet until an operator has time for it. Our ransomware whitepaper puts the transition from breach to ransomware or data theft at weeks or even months. That gap is the defenders’ window. A compromised server is a staging environment for larger attacks, and a web shell, or a web server starting programs it has no reason to start, is something a threat hunter can find first.
+
+We have been concerned for some time that agentic AI frameworks could shrink this window dramatically. The steps would stay largely the same, but an agent that plants the foothold can run the hands-on work in the same session, without waiting for an operator to become free. In NemesIIS, the first half of that concern is confirmed: ARTEX followed very shortly after the initial compromise. The second half, an agent moving on across the network, is the next thing to watch.
+
+ARTEX, the Agentic Framework
+
+“Agentic” means a language model plans a sequence of actions, runs them, reads the results and chooses the next step. ARTEX is an open-source agentic offensive framework published on GitHub in mid-2026, with sub-agents for reconnaissance, exploitation, post-exploitation and credential collection. We have been closely monitoring and researching ARTEX and similar frameworks, and we expected one to be attached to an edge exploit. NemesIIS is the first time we can put timestamps on it.
+
+NemesIIS: Four Hours From First Exploit to ARTEX-Style Deployment
+
+NemesIIS (CVE-2026-142748) lets an attacker run commands on an IIS server over the network without logging in. Our advisory puts the first exploitation at 08:44 UTC on 9 December 2026, and we count from there. Network sensors recorded exploit requests with proof-of-exploitation markers from 07:33.
+
+We analysed 655 organizations in 62 countries through 07:38 UTC on 10 December and rated our confidence that an agentic framework drove the activity: High for 96 organizations, Medium for 4 and Low for 555. High means a framework is named, an AI-typical artefact is present, or an agent was seen working the host, for example ARTEX status labels in the scripts or commands arriving at machine pace. Medium means host-specific activity with no framework artefact. Low means conventional automation with nothing AI-specific. We call the first two groups “suspected agentic”, because most High ratings rest on framework markers, which identify the tool.
+
+Date and time (UTC)
+
+Time since first exploitation
+
+What we saw
+
+9 Dec 2026, 08:44
+
+Start
+
+First exploitation
+
+9 Dec 2026, 12:00
+
++3 h 16 min
+
+First hands-on activity, including the earliest sign of a framework: a probe for writable directories (10 organizations)
+
+9 Dec 2026, 13:09
+
++4 h 25 min
+
+First ARTEX-style deployment: an AV-killer kit and a remote access tool called v8agent (66 organizations by the end of our data)
+
+10 Dec 2026, 07:00
+
++22 h 16 min
+
+85 High-confidence organizations seen, 24 of them by the end of 9 December
+
+The first hands-on activity came 3 hours 16 minutes after first exploitation, and the first ARTEX-style deployment after 4 hours 25 minutes.
+
+Figure 2. Hands-on activity on compromised servers began at about 12:00 UTC on 9 December for both agentic and conventional attacks; agentic activity then grew steadily, while the conventional wave added about 220 organizations in nine minutes early on 10 December (cumulative organizations with commands first seen on the host)
+
+Automation and Agents Compared
+
+The NemesIIS data lets us compare two kinds of operator directly: conventional automation and suspected agentic frameworks.
+
+Regular automation (555 organizations). The same scripted commands with no adaptation: fast and rigid. PowerShell mostly fetched a payload and ran it, and that was the whole job.
+
+Agentic (100 organizations). An agent adapts to the server like a person but at machine pace, and in the ARTEX cases it ran the whole chain instead of a single step.
+
+Two other kinds of operator work the same playbook, and we did not measure either in this data. In our experience, a human operator adapts to the server but works in shifts, which is where the pause in the playbook comes from. Four organizations show hands-on-style activity that we cannot classify, and it fits a person as well as a slower agent, so we do not treat it as a human baseline. The fourth type is a hybrid, where a person sets the goals and a model does the mechanical work. We documented the first such case last month in a ransomware attack on a UK school estate (Bitdefender research, November 2026). It is a separate investigation from NemesIIS, and we present it as a working model for defenders to plan around, without claiming it is proven.
+
+Figure 3. Where each kind of attacker sits: conventional automation scales to hundreds of servers but cannot adapt, human operators adapt but work one server at a time, and agentic frameworks sit in between (positions are illustrative; bubble area is proportional to organizations seen in the NemesIIS data, and human operators were not measured)
+
+Mostly Living Off the Land
+
+Across the whole wave, agents and conventional automation alike did most of their work with tools already installed on the compromised servers. That is living off the land, the technique that let human operators blend into normal administration for years, and a language model knows the Windows toolbox as well as any administrator. All 419 organizations that ran commands through the IIS worker process used PowerShell, and about four in five of them (79 percent) used its built-in download commands to fetch the next payload. Conventional automation does that too. What separates the agents is what comes after the download. Only the agentic group created scheduled tasks (15 organizations), added startup entries (15) and unpacked archives (16). The conventional wave did none of these. Automation fetches and runs. The agents installed themselves.
+
+Agent Mistakes: Re-Runs and a Twelve-Hour Session
+
+The agents also made mistakes a good operator avoids. The same ARTEX script, matching down to the last byte, ran 10 times on 6 servers in 6 different organizations, and on 4 of those servers the agent repeated the whole chain on a machine that was already compromised. Another agent concluded that DNS on its target server was broken and worked through nine ways of delivering and launching its payload, ShadowPad, a backdoor several China-nexus groups share. The payload first ran after almost four hours, but each run ended within seconds, and the agent kept re-launching and re-checking it, on and off, for another eight hours. We do not attribute that case to any of these groups. A person would likely have moved on to an easier target long before.
+
+A European Concentration
+
+Geography separates the two groups. Among organizations with a recorded country, the share showing suspected agentic activity was:
+
+Europe: 40 percent
+
+Rest of the world: 9 percent (North America alone: 7 percent)
+
+The highest shares by country were:
+
+Netherlands: 86 percent
+
+Italy: 71 percent
+
+France: 58 percent
+
+United Kingdom: 45 percent
+
+The largest conventional-wave countries sit at the other end: 7 percent in the United States and 4 percent in Brazil.
+
+Put differently, Europe accounts for 20 percent of all organizations with a recorded country but 51 percent of the agentic ones, and agents reached 13 of the 19 European countries in the data. North America accounts for 37 percent of the conventional organizations but only 14 percent of the agentic ones.
+
+The ARTEX-style kit alone reached 66 organizations in about 18 hours, running the same script on each server. A crew working by hand has to choose which footholds are worth an operator’s time, while an agent can work all of them. The data cannot tell us how these 66 were chosen.
+
+Figure 4. NemesIIS: countries where suspected agentic activity was observed, shaded by the share of each country’s organizations that showed it (darker means a higher share)
+
+Defending Internet-Facing IIS Servers at Agent Speed
+
+An 87-second chain is over before most security teams have opened the alert. Detection still works against agents, and their noise makes them easier to spot than a careful human, but an alert waiting in an analyst’s queue is too slow. Analyst capacity grows with headcount while agent activity grows with compute, so prevention comes first and automatic containment second.
+
+Restrict the server to the tools it uses. An IIS server runs a small, stable set of programs, and nothing in these cases needed a tool a web application would normally use. Attack surface reduction that restricts tools based on observed usage takes that toolbox away from whoever is holding it, and it restricts behavior as well as tools: a web server’s PowerShell fetching a file from the internet and running it is routine in attacks and almost never part of legitimate use. That is the approach behind Bitdefender PHASR, and it applies the same way to a person, a script or an agent.
+
+Assume one intrusion means several. Patching closes the door but does not remove anyone already inside. Hunt for persistence, rotate the ASP.NET machine keys and treat the server as compromised until it is proven clean. Then shrink the blast radius, because a compromised server is the staging environment for the next stage: segment internet-facing servers from the internal network, give the web application’s account only the rights it needs, and keep credentials for other systems off the server, so a foothold on one machine cannot become a path to the rest of the network.
+
+Contain automatically, on behavior. A hunt for known ARTEX indicators would have missed this deployment: none of the markers, hosts or tooling described in public reporting on the framework appeared on these servers, and the implant was v8agent. What stayed consistent was the behavior: the IIS worker process starting a command interpreter, near-identical retries and full re-runs on a compromised server. Blocking and isolation should trigger on that behavior, without waiting for an analyst. Bitdefender Advanced Threat Control (ATC) works this way: it scores what a process does and blocks it when the behavior is malicious, without needing a signature. A web server’s worker process starting a command interpreter, or running an encoded command line, is the kind of behavior it evaluates.
+
+We do not sound the alarm on every named flaw before we see it exploited, and we have been just as careful with warnings about AI threats. They have been hyped for years, and until late 2026 we had seen little more than anecdotes. NemesIIS is a call to take both seriously. The flaw is being exploited at scale and deserves the urgency, and for the first time agentic offensive tools fit the playbook: they have the capability, they make economic sense, and they remove the bottleneck that kept the second stage slow. The fatigue is justified, but this is the one to act on."
 a9a0c8a8158f,747ae08aa600,2026-12-09 19:18 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Vulnerability Management; Endpoint Security; Server & Workload Protection,Article,Technical Advisory: NemesIIS Pre-Authentication RCE in IIS and ASP.NET Framework (CVE-2026-142748),https://businessinsights.bitdefender.com/technical-advisory-nemesiis-rce-in-iis-and-aspnet-framework-cve-2026-142748,8 | Active exploitation confirmed | Patch immediately and assess for compromise TL;DR CVE-2026-142748 is a critical remote code execution flaw in ASP,"[CRITICAL] | CVSS 9.8 | Active exploitation confirmed | Patch immediately and assess for compromise
 
 TL;DR
@@ -1559,70 +1680,3 @@ Proxying
 
 TCP proxy forw [truncated for CSV - full text is in the JSON export]"
 f3a152d1a955,f3a152d1a955,2026-11-18 08:00 UTC,General Security News,Bitdefender,OpenAI Blog,File Security,Article,Inside the Codex sandbox,https://openai.com/index/inside-the-codex-sandbox,,
-062fdcba7798,062fdcba7798,2026-11-16 05:15 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Threat and Exposure Management; Attack Path Prediction; Endpoint Security,Article,Introducing GravityZone Exposure Management: Close Attack Paths Before They're Exploited,https://businessinsights.bitdefender.com/how-gravityzone-exposure-management-closes-attacker-pathways,A sysadmin closes the maintenance window with every Critical and High vulnerability patched,"A sysadmin closes the maintenance window with every Critical and High vulnerability patched. One of the remaining mediums sits on a workstation. The workstation's user has administrative rights on a domain controller and signs into it interactively, so their credential material stays in its memory while the session lasts. On the same subnet, a web service still opens to the internet on a port opened during a migration two years ago. None of these findings is worth escalating on its own. Together they are a route to domain compromise, and automated attack tooling now performs the reconnaissance and chaining between steps faster than any ticket queue moves.
-
-Bitdefender GravityZone Exposure Management is a prevention-first product built to remove those attack opportunities before they are used. It unifies visibility across critical exposures, prioritizes them by the attack routes they create, and reduces the attack surface through hardening.
-
-What Does Exposure Management Bring Together?
-
-Exposure Management shifts your strategy toward prevention without replacing what you run today. It works natively with the Bitdefender GravityZone platform and alongside third-party endpoint protection (EPP) and endpoint detection and response (EDR) products.
-
-The product combines five capabilities, each answering a different question:
-
-Endpoint Risk Management: What is weak on your servers and workstations?
-
-User Risk Management (part of Risk Management): Which identities, and which user behaviors, put the environment at risk?
-
-External Attack Surface Management (EASM): What can an attacker see from the internet?
-
-Attack Path: Which weaknesses combine into a route to a critical asset?
-
-Proactive Hardening and Attack Surface Reduction (PHASR): Which risky tools and actions can be blocked without disrupting work?
-
-Fig1. Continuous Exposure Management loop.
-
-Together, these capabilities form one continuous loop in three stages: visibility, prioritization, and reduction. The reduced surface is then scanned again, so the ranking always reflects the current environment.
-
-How Does Exposure Management See Your Environment?
-
-Exposure Management understands your environment by correlating two directions of visibility into a single inventory of findings.
-
-Inside-out: Endpoint Risk Management continuously assesses Windows, macOS, and Linux endpoints for operating system misconfigurations, local and group policy weaknesses, and installed applications mapped to CVE identifiers. Each finding is assigned a risk score and a remediation option: automated mitigation task, manual remediation steps, or application patch. User Risk Management assesses identity-related behaviors such as password reuse and credential exposure.
-
-Outside-in: EASM is agentless and runs from Bitdefender infrastructure. Starting from your domains, email addresses, and IPv4 and IPv6 ranges, it discovers internet-facing assets and artifacts (services, certificates, CIDR ranges, DNS records) and reports publicly exposed services, open ports, CVE-mapped services, name servers vulnerable to zone transfer, and certificates that expire within 30 days.
-
-How Does Exposure Management Decide What to Fix First?
-
-Visibility alone produces longer lists. Scanning produces findings; correlation produces routes. A medium-severity CVE on a privileged user's workstation outranks a critical CVE on an isolated test server. The first ends in domain compromise, the second in a rebuilt test server. Attack Path Analysis turns raw findings into an ordered workflow by asking from which starting points could an attacker reach a valuable asset, and through which steps?
-
-Each answer is a directed graph that ends at a target asset. Nodes include user accounts, workstations, servers, cloud resources such as security groups and load balancers, and derived resources such as an SMB file-sharing service that depends on a specific server. Every edge is labeled with the mechanism that makes the hop possible, and selecting it shows the CVEs and findings behind that step. Four risk factors appear as badges: Public Exposure, Exploitable CVE, High-Severity CVE (a risk score of 70% or higher), and Critical Asset. The target carries a risk score from 0 to 100. The practical result is the choke point: a node that several routes depend on. Fixing a choke point closes every branch below it.
-
-Fig. 2. The demo attack path in the Graph tab, with the Assets panel grouped by attack stage and the details of DEMO-WS4 open.
-
-The Top 5 attack path entry points widget on the ASM Dashboard surfaces these quickly, because the same account appearing at the start of several paths is usually the fix with the widest effect. A Shortest Path control highlights the most direct route while keeping alternate branches visible, so you can confirm whether a fix actually puts the target out of reach.
-
-Fig. 3. The Attack Path view of the ASM dashboard.
-
-How Does Exposure Management Shrink the Attack Surface?
-
-Some attacker routes cannot be closed today: a patch waits for a maintenance window, or the hop relies on something working as designed, such as credentials held in memory or built-in tools like WMIC and PowerShell. Exposure you cannot remove is exposure you constrain. PHASR is the module where Exposure Management moves from reporting to enforcement.
-
-PHASR builds a behavioral profile for each machine-user combination and compares it against more than 1,100 monitored rules covering Living off the Land binaries, tampering tools, remote administration tools, crypto miners, and piracy tools. When a profile never uses a capability attackers rely on, PHASR restricts that action or the entire tool. WMIC can remain available for system queries while remote process execution is blocked, and PowerShell can remain available while obfuscated or encoded actions are blocked.
-
-The hardening is dynamic in both directions. After a learning phase, you approve recommendations in Direct Control or let Autopilot apply them. If a user's behavior changes, PHASR generates new access recommendations.
-
-The same model extends to AI. On Windows, PHASR treats more than 50 local AI tools and each AI agent is treated as a behavioral profile of its own, an identity independent of the user operating the endpoint, with its own permissions and restrictions. The AI agent gains access to the tools required to perform its tasks, while user permissions remain strictly tied to the user's role. For instance, a user whose role never calls for PowerShell keeps that restriction on their own profile, even while the AI assistant running on their workstation is allowed to use it.
-
-Exposure Management in Practice: A Hybrid Exchange Example
-
-Consider a company that moved its mail to Exchange Online but still runs one Exchange 2019 server on-premises to manage hybrid recipients, with Outlook on the web published to the internet. EASM flags the exposed service, and Risk Management flags an exploitable vulnerability on the server. Attack Path Analysis shows why it matters: help desk administrators sign in to that server to manage recipients, so their credentials are cached there, just as they are on a phished user’s workstation where one of them fixed a problem last week.
-
-Two entry points, one from the internet and one from the inbox, lead to the same account, and from that account several routes lead to the servers that run your domain. The fix with the widest effect is that one account, not the machine with the most CVEs. While the Exchange server waits for its migration, PHASR restricts what an attacker could do next: it blocks encoded PowerShell and PowerShell Remoting and WMIC remote execution on workstations that never need them, while your administrators keep the tools they use every day.
-
-Fig. 4. Exposure Management in practice with hybrid Exchange example.
-
-Summary
-
-GravityZone Exposure Management moves risk reduction from periodic reporting to continuous prevention. Risk Management and EASM give you unified inside-out and outside-in visibility across CVEs, misconfigurations, identity risks, and internet-facing assets. Attack Path Analysis correlates those findings into routes that end at critical assets and identifies the choke points where one fix closes several routes. PHASR constrains what cannot be patched, removing unnecessary access to risky tools and actions at the level of individual behaviors, including AI agents.
-
-Bitdefender Exposure Management works with the GravityZone platform alongside third-party EPP and EDR, allowing you to adopt a prevention-first strategy without rebuilding your stack. Learn More About GravityZone Exposure Management"

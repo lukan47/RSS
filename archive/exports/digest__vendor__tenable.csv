@@ -1,4 +1,103 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+615724f462bc,819f0c70e584,2026-12-10 09:00 UTC,General Security News,Tenable,Tenable Blog,Vulnerability Management,Article,"Log4Shell 5 years later: What we learned, and what we’re still getting wrong",https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong,"A Log4Shell attack worked almost anywhere without adjustment, while attacks on the 2026 flaws have to be tailored to each target and usually gave only limited access","Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not.
+
+Key takeaways
+
+Log4Shell was a lesson in what you can’t see. PHP2Shell and HTTP2Shell (aka Brotli2Shell) are the same lesson in a new package.
+
+Faster detection and increased awareness have not sped up the ability to get a fix running everywhere it matters. According to Tenable data on PHP2Shell, HTTP2Shell, and Log4Shell, roughly half of detected assets were still detected 30 days later.
+
+Organizations that closed their exposure quickly had three things in common: continuous asset visibility, clear owners, and compensating controls that bought time.
+
+What I wrote in 2021
+
+In December 2021, I wrote that the hardest question in security that week was, “how do I know if I have this out there?” Log4j was inside code, and inside the software supply chain. But most vendors didn’t provide a software bill of materials (SBOM), leaving security leaders to call suppliers one by one while attackers moved.
+
+I also wrote that once the initial crisis passed, the temptation would be to declare “mission accomplished” and walk away, and that doing so would be a catastrophic mistake. Five years later, I wish I could say you proved me wrong.
+
+How response has changed since Log4Shell
+
+Some things are better. For instance, AI is now speeding up how flaws are found and chained together (although that cuts both ways). In addition, CISA now adds exploited flaws to its Known Exploited Vulnerabilities (KEV) catalog within days: PHP2Shell on Oct. 26 and HTTP2Shell on Oct. 27, each less than a week after patches shipped.
+
+And the share of Log4j downloads that were still vulnerable fell from 65% in 2021 to about 13% in 2025, according to Sonatype.
+
+Tenable’s own response to PHP2Shell was prompt and thorough. We opened incident command at 9:18 a.m. ET, about 90 minutes before vendor patches landed. Within nine hours, we had mapped our global PHP footprint, shielded internet-facing assets, hunted for active threats, and closed the vast majority of our exposure. By the end of day one, Tenable had patched, decommissioned or shielded every internet-facing PHP asset under our control, with no evidence of compromise.
+
+Tenable researchers also determined that the two 2026 flaws are harder to exploit than Log4Shell was. A Log4Shell attack worked almost anywhere without adjustment, while attacks on the 2026 flaws have to be tailored to each target and usually gave only limited access. However, that fact doesn’t change the cleanup problem described below.
+
+What hasn’t changed and why Log4Shell is still showing up
+
+Attackers still arrive first. Amazon Threat Intelligence saw a PHP2Shell exploitation attempt on Oct. 17, four days before the patches. Our own web application firewall logged more than 5,000 malicious probes aimed at PHP paths in the week before disclosure.
+
+Fixes still go unused. Roughly 40 million Log4j downloads in 2025 still contained Log4Shell, even though safe versions had existed for almost four years. Tenable Research data points the same way.
+
+In November 2026, Tenable solutions still detected at least one open Log4Shell finding on nearly 250,000 assets, about one in 770 assets we scan. (“Detected” means a scanner currently reports the flaw on that asset, not that an attacker could break in.)
+
+Detections aren’t trending down. On a typical day, our scanners recorded about 80,000 Log4Shell detections in July 2023 and about 80,000 again in October 2026 (raw counts, not adjusted for how many assets we scan, and one asset can account for several detections). The detected assets sit across roughly 5,600 customer environments, about 17% of the environments that have any active findings, and about 6,800 of them were first detected before 2023.
+
+The last mile is still the slowest. Google committed the fix for the Brotli flaw behind HTTP2Shell on Feb. 27. Node.js disclosed it on Oct. 21, almost eight months later. Brotli is bundled inside Node.js, .NET, Envoy, Istio, Python clients, and PHP for Windows, and every application that carries its own copy needs its own fix.
+
+In fact, PHP had to ship a second set of Windows builds on Oct. 26 for the same Brotli flaw, days after the PHP2Shell patches. Tenable scanners already detect HTTP2Shell on about 2.9 million assets, though part of that count may come from scanner checks being added over time rather than new exposure.
+
+Tenable Research data from December 2026 shows how slowly fixes follow:
+
+One week after an asset was first detected for PHP2Shell or HTTP2Shell, a rough estimate indicated one in six had been fixed.
+
+After 30 days, only about half had been remediated, with an estimated 54% for PHP2Shell and 46% for HTTP2Shell vulnerabilities addressed.
+
+New Log4Shell findings observed since Oct. 21 show a similar pattern, with an estimated 46% fixed after 30 days. Newly detected Log4Shell assets cleared faster in the first week (an estimated 32% by day 7, against 18% for PHP2Shell and 17% for HTTP2Shell), and neither 2026 flaw is clearly faster than the other.
+
+All of these figures count assets that a later scan no longer detected, which is not proof they were upgraded, and most have not yet been confirmed by a second scan, so some may not persist.
+
+Patched is not the same as fixed. Installing an update doesn’t change a process already running. Services need restarting, and containers need rebuilding.
+
+In 2022, Tenable found that up to a third of the machines still vulnerable to Log4Shell had been fixed before and were reinfected. Tenable’s 2026 data shows a similar return. Among about 143,000 assets whose most recent Log4Shell finding was cleared in 2026, at least 14% were detected again within a week and 24% (nearly one in four) within six months.
+
+These are minimums. Tenable scan records keep only each asset’s latest results, and half of these assets have not been scanned since. Many returns come within days, which can mean a scan missed the flaw in the initial scan, and our data cannot distinguish a missed scan from a true negative return.
+
+End-of-life software has no way out. PHP has no official fix for versions 5.4 through 7.3, and only sources backports for 7.4 through 8.1. Those systems need a plan to reduce the risk, not a patch.
+
+Tenable data from November 2026 shows how many assets are in that position. PHP2Shell is detected on about 70,000 assets, and we could identify the PHP version on about half of them. Of those, 84% run a version past the PHP project’s end-of-support date, and that rises to nearly 90% on Jan. 1, 2027, when support for PHP 8.2 ends.
+
+For the other half, we cannot determine the version, so across all detected assets, the true share could be anywhere from 42% to 92%. Some Linux vendors still fix older PHP in their own packages, in ways that scan results cannot see, so “past its support date” does not always mean “gets no fixes.”
+
+How the fastest teams responded differently
+
+Our response taught us three things I would tell any security leader.
+
+Ephemeral assets hide well. Short-lived dev and test environments slip past routine scan schedules. Without continuous visibility, you can’t judge your cyber risk. Research from Tenable’s Decision Science team shows that greater enterprise visibility makes a far greater impact on overall risk reduction than increased patching velocity.
+
+Ownership is a security control. Assets with a clear, assigned owner were remediated in hours. Assets without one took longer to triage and were often the easiest to shut down.
+
+Compensating controls buy time. Strong web application firewall rules, endpoint detection, and network isolation and other controls let us prioritize calmly instead of patching in a panic.
+
+What to do before the next Log4Shell-style vulnerability
+
+Build and maintain an inventory of shared components, including copies bundled inside other software.
+
+Assign an owner to every internet-facing asset.
+
+Fix flaws listed in the CISA catalog and anything reachable from the internet first.
+
+Increase breadth and depth of scanning to improve enterprise visibility and better understand the estate.
+
+After patching, restart or rebuild, then rescan to confirm the fix is actually running.
+
+Force software deployments in the build pipeline with blocking security gates for vulnerable code.
+
+Retire end-of-life software before a crisis forces you to.
+
+It’s easier than ever before to find these assets. Tenable Hexa AI, the agentic engine within Tenable One, can find vulnerable assets and create remediation tickets from a plain-language prompt.
+
+Log4Shell was never going to be the last flaw in a widely used component. In 2027, we'll either be ready for the next one, or we'll be writing a post like this again.
+
+Learn more
+
+Read the PHP2Shell and Brotli2Shell FAQs from Tenable Research
+
+Visit the CyberAgents Exchange and use the Log4Shell Tenable Skill to scan for Log4J in your environment: https://exchange.tenable.com/skills/log4shell-tenable-skill
+
+About the data. Figures come from Tenable Research analysis of scan records from 17 regions. Not every customer shares data with Tenable, so totals may understate the actual numbers. Remediation rates are estimates that allow for assets not yet watched for a full month. The share of scanned assets detected for Log4Shell ranges from 0.003% in one region to 0.43% in another. Our complete records start in 2023, so we cannot say whether today's response is faster or slower than in 2021."
 d96ad5f7b25d,747ae08aa600,2026-12-09 07:04 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Server & Workload Protection,Article,CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework,https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework,A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-142748 as they're released,"NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild.
 
 Key Takeaways
@@ -7958,59 +8057,6 @@ Low
 3.8 / 3.4
 
 CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C"
-2c9f03cff94f,2c9f03cff94f,2026-11-19 11:15 UTC,Product & Roadmap,Tenable,Tenable Blog,Threat and Exposure Management; Identity Security Posture Management; Vulnerability Management,Article,Identity context is essential for exposure management: Tenable One adds ways to bring in identity security data,https://www.tenable.com/blog/identity-context-is-essential-for-exposure-management-tenable-one-adds-ways-to-bring-in,"Attackers often chain identity flaws with other security issues, such as vulnerabilities and misconfigurations, to create attack paths to your most critical systems and data","Tenable One now ingests identity findings from third-party sources, allowing you to assess and prioritize exposures related to stale and overprivileged accounts alongside your other security data, such as vulnerabilities and misconfigurations.
-
-Key takeaways
-
-Managing identity risk should be an essential part of any exposure management program. However, in many organizations, exposure management programs often don’t include their identity-security teams.
-
-Relying on siloed identity-security teams and tools leaves organizations vulnerable to attackers who chain identity flaws with other infrastructure vulnerabilities.
-
-Tenable One now ingests findings from third-party identity security providers, so that you can prioritize such findings alongside all other types of exposures in your attack surface.
-
-If your exposure management program can’t see identity risk, it’s missing a key piece of puzzle. According to SANS Institute’s “2026 State of Identity Threats & Defenses Survey Insights Event” report, 55% of organizations suffered at least one identity-related breach during the 12-month survey period, and among those organizations, 21% suffered more than one breach.
-
-Attackers often chain identity flaws with other security issues, such as vulnerabilities and misconfigurations, to create attack paths to your most critical systems and data. However, in many security programs, identity security is siloed and managed by a separate team with its own tools.
-
-This is a significant problem. Identity risk simply can’t be managed in isolation. It belongs in your exposure management program, so that you can address identity exposures alongside other exposures in your on-premises infrastructure, cloud workloads, IoT devices, operational technology (OT) systems, and AI tools.
-
-Many organizations have already invested in identity security tools they trust, and they shouldn’t have to replace those tools in order to manage identity findings in the Tenable One Exposure Management Platform. The Tenable One Identity Exposure domain in Tenable One is designed to solve this problem by bringing in relevant data from third-party identity tools.
-
-Two new ways to bring identity security data into Tenable One
-
-Tenable One now supports two new methods to ingest third-party identity data: first, a dedicated connector for Semperis Lightning; and second, custom ingestion of identity findings through the Tenable One Open Connector. Alongside Tenable One Identity Exposure, customers now have more choices in how they discover and manage identity risk within their exposure management program.
-
-These two new ways to bring identity security data into Tenable One give your security team one picture of your organization’s cyber risk. Identity misconfigurations, stale accounts, and excessive privilege come into Tenable One as exposures to prioritize alongside your other security issues such as vulnerabilities and cloud misconfigurations, as part of the Tenable One dashboards and reports your team already uses.
-
-Having identity security findings in one place reduces the chance that they’ll get overlooked. Stale and overprivileged accounts pile up quietly, and cleaning them up has usually meant logging in to your identity tool, exporting a list, and reviewing it. Now your team can weigh them against all your other security issues when deciding what to fix next, and focus on the riskiest accounts before an attacker finds them.
-
-Bring Active Directory and Entra ID data from Semperis using the Tenable connector
-
-Our first dedicated identity connector is for Semperis Lightning, which is designed to continuously monitor Active Directory and Microsoft Entra ID for identity misconfigurations, privilege abuse, stale accounts, and authentication weaknesses. The connector brings accounts, groups and roles as assets in Tenable One.
-
-Take a stale service account with a tier 0 privilege, the most privileged tier in Microsoft’s enterprise access model. Semperis flags it as an indicator of exposure (IoE), with a severity rating, a description, and remediation guidance. The connector brings that IoE into Tenable One as a finding on the account itself, with its severity rating and the steps to remediate. Tenable One logs the account’s privileged designation as a tag, so your team can see it at a glance.
-
-The connector also keeps Tenable One and Semperis Lightning automatically in sync. When your team fixes the problem and the IoE passes its next Semperis check, the finding moves to the Fixed queue in Tenable One.
-
-You also control what identity security data gets imported into Tenable One. You can choose to ingest data from Active Directory, Entra ID, or both, and you can filter out findings by picking a minimum severity level.
-
-How to Bring Semperis Identity Data into Tenable One, Identify Crown Jewel Accounts, and Act on Findings. The demo covers connecting Semperis to Tenable One, locating key assets, and moving from findings to remediation. Connecting the data source: In Connectors, add a new connector and filter by the Identity Security category. Configure the Semperis connector to ingest identity security data directly into Tenable One. For other identity providers, the Tenable One Open Connector is designed to bring security data from custom sources into the platform, including another identity security tool, a homegrown system, or a spreadsheet. Analyzing assets: In Assets, filter the view by Semperis to isolate identity security data. The view shows 11.3k assets imported from Semperis, including 44 new assets in the last 7 days. Accounts are the asset type attackers typically target first, so open the Accounts asset type and add a filter for crown jewel accounts. The resulting list of crown jewel account assets is sorted by number of active findings. Investigating findings: Open an account with 14 active findings, including several critical findings. The account page shows full details, including account type and relevant tags. The findings list for the account is ranked by severity. Open an individual finding to see the details needed to understand the issue and decide how to fix it. Remediation: Use Tenable Hexa AI for remediation. With a simple prompt it can create separate JIRA tickets for each critical finding, including all relevant details. Complete the action and send the ticket to move from finding to fix and close the gap.
-
-Ingest identity data from other sources with the Tenable One Open Connector
-
-Tenable One Open Connector brings security data from custom sources into the platform, and now it accepts identity data too, whether it lives in another identity security tool, a homegrown system, or a spreadsheet.
-
-Open Connector also handles the mechanics. Connect to your cloud or storage database of choice and Tenable One picks up new files automatically as they refresh. Prefer to do it by hand? Upload CSV, Excel, or ZIP files directly. You decide how your identity security tools fields map to Tenable One’s, including combining them or keeping them separate. Tenable One then deduplicates and normalizes the data, so an account reported by two sources shows up as one finding.
-
-Also new: More connectors for application security, and asset inventory tools
-
-Identity is the newest category we have added to Tenable One Open Connector, which currently features more than 400 validated integrations. However, it’s not the only area in which we’re adding connectors. We’ve shipped nine new Tenable One Connectors for application security and endpoint tools.
-
-Application security: GitHub Code Scanning, GitHub Dependabot, GitLab, Veracode SAST, Veracode SCA, Invicti, and Checkmarx
-
-Asset inventory: ChromeOS, Asimily
-
-Learn how to set up the Semperis connector and check out all available Tenable One connectors."
 d76cb0a2f49f,3b78ed20d862,2026-11-19 15:26 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,[R1] Security Center Version 6.10.0 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-39,"Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, PostgreSQL, Apache HTTP Server, SQLite, Valkey) were found to contain vulnerabilities, and updated...","[R1] Security Center Version 6.10.0 Fixes Multiple Vulnerabilities Arnie Cabral Thu, 11/19/2026 - 10:26
 
 Tenable Security Center leverages third-party software to help provide underlying functionality. Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, PostgreSQL, Apache HTTP Server, SQLite, Valkey) were found to contain vulnerabilities, and updated versions have been made available by the providers.
@@ -11437,908 +11483,3 @@ Medium
 4.9 / 4.6
 
 CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C"
-eb2a34ee4994,eb2a34ee4994,2026-11-10 14:01 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Microsoft’s November 2026 Patch Tuesday addresses 1093 CVEs (CVE-2026-124194),https://www.tenable.com/blog/microsoft-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194,"<ol data-sanitized-class=""blog-severity-badges""><li data-list-item-id=""e63238f20bb19407a7605a3537e91b6b3"" data-sanitized-class=""blog-severity-badges critical""><span data-sanitized-class=""number"">63</span>Critical</li><li data-list-item-id=""e6947860280ec1e21e0e1ff92ebf6cfc4"" data-sanitized-class=""blo","63Critical
-
-1029Important
-
-1Moderate
-
-0Low
-
-Microsoft addresses 1093 CVEs in the eleventh Patch Tuesday of 2026.
-
-Microsoft patched 1093 CVEs in its November 2026 Patch Tuesday release, with 63 rated critical, 1029 rated as important, and one rated as moderate.
-
-This month’s update includes patches for 287 products and components. The following table lists the products with the most CVEs patched this month. A full list of patched products is available in the appendix.
-
-Rank
-
-Product
-
-CVE Count
-
-1
-
-Microsoft Office Word
-
-65
-
-2
-
-Microsoft Office Excel
-
-64
-
-3
-
-SQL Server
-
-53
-
-4
-
-Windows Advanced Rasterization Platform
-
-37
-
-5
-
-Windows Installer
-
-36
-
-6
-
-Windows Graphics Kernel
-
-35
-
-7
-
-Windows Kernel
-
-28
-
-8
-
-Microsoft Office SharePoint
-
-27
-
-9
-
-Windows DNS
-
-22
-
-10 (Tie)
-
-Microsoft Office Outlook
-
-20
-
-10 (Tie)
-
-Windows Print Spooler Components
-
-20
-
-Elevation of Privilege (EoP) vulnerabilities accounted for 48.9% of the vulnerabilities patched this month, followed by remote code execution (RCE) vulnerabilities at 27.1%.
-
-Moderate
-
-CVE-2026-124194 | Microsoft Outlook spoofing vulnerability
-
-CVE-2026-124194 is a spoofing vulnerability in Microsoft Outlook. It received a CVSSv3 score of 6.5 and is rated moderate. An attacker could exploit this vulnerability by convincing a target to open a crafted Microsoft Office file. Successful exploitation would allow an attacker to obtain the target’s valid NTLMv2 hash, which can then be used to impersonate that user in follow-on attacks.
-
-According to Microsoft, this vulnerability was exploited in the wild as a zero-day. Additionally, the advisory credits this discovery to a security researcher that used Claude, the large language model (LLM) from Anthropic, though no specific version of Claude was noted in the advisory.
-
-Critical
-
-CVE-2026-118146 | Windows Active Directory Domain Services remote code execution vulnerability
-
-CVE-2026-118146 is an RCE vulnerability affecting Windows Active Directory Domain Services. It received a CVSSv3 score of 8.8 and is rated as critical. An authenticated attacker could exploit an incorrect authorization in Active Directory Domain Services to execute code over a network. Successful exploitation would allow an attacker to execute arbitrary code on the affected system. It was assessed as “Exploitation More Likely.”
-
-Important
-
-CVE-2026-120002 | Microsoft SharePoint Server elevation of privilege vulnerability
-
-CVE-2026-120002 is an EoP vulnerability affecting Microsoft SharePoint Server. It received a CVSSv3 score of 9.9 and is rated as important. An authenticated attacker could exploit an incorrect authorization in Microsoft Office SharePoint to elevate privileges over a network. Successful exploitation would allow an attacker to gain elevated privileges. It was assessed as “Exploitation Less Likely.”
-
-Critical
-
-CVE-2026-118207 | Microsoft Exchange Server remote code execution vulnerability
-
-CVE-2026-118207 is an RCE vulnerability affecting Microsoft Exchange Server. It received a CVSSv3 score of 8.8 and is rated as critical. An authenticated attacker could send malformed input to Microsoft Exchange Server, causing code to execute over a network. Successful exploitation would allow an attacker to execute arbitrary code on the affected system. It was assessed as “Exploitation More Likely.”
-
-Critical
-
-CVE-2026-119952 | Windows Schannel remote code execution vulnerability
-
-CVE-2026-119952 is an RCE vulnerability affecting Windows Schannel. It received a CVSSv3 score of 8.1 and is rated as critical. An unauthenticated attacker could exploit an observable timing discrepancy in Windows Schannel to execute code over a network. Successful exploitation would allow an attacker to execute arbitrary code on the affected system. It was assessed as “Exploitation More Likely.”
-
-Additional Notable CVEs
-
-The following CVEs also merit attention based on severity, exploitability, or CVSSv3 score:
-
-CVE
-
-Product
-
-Impact
-
-CVSSv3
-
-Exploitability
-
-Notes
-
-CVE-2026-121663
-
-Visual Studio Code
-
-Security Feature Bypass
-
-8.8
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-121662
-
-Visual Studio Code
-
-Remote Code Execution
-
-8.6
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-113862
-
-Windows Network Address Translation (NAT)
-
-Remote Code Execution
-
-8.1
-
-Exploitation More Likely
-
-Critical
-
-CVE-2026-105501
-
-Windows Installer
-
-Elevation of Privilege
-
-7.8
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-105524
-
-Windows Management Instrumentation
-
-Elevation of Privilege
-
-7.8
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-109473
-
-Windows Kernel
-
-Elevation of Privilege
-
-7.8
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-112811
-
-Windows Print Spooler Components
-
-Elevation of Privilege
-
-7.8
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-116714
-
-Windows AppX Deployment Service
-
-Elevation of Privilege
-
-7.8
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-119818
-
-Windows Text Services Framework
-
-Elevation of Privilege
-
-7.8
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-119853
-
-Remote Access API
-
-Elevation of Privilege
-
-7.8
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-119886
-
-Windows Telephony Service
-
-Elevation of Privilege
-
-7.8
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-119892
-
-Windows Installer
-
-Elevation of Privilege
-
-7.8
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-119903
-
-Windows Installer
-
-Elevation of Privilege
-
-7.8
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-83563
-
-Winlogon
-
-Elevation of Privilege
-
-7.8
-
-Exploitation More Likely
-
-Important
-
-CVE-2026-88230
-
-Windows LUA File Virtualization Filter Driver
-
-Elevation of Privilege
-
-7.8
-
-Exploitation More Likely
-
-Important
-
-Additional CVEs addressed this month are listed in Microsoft’s Security Update Guide.
-
-Tenable Solutions
-
-A list of all the plugins released for Microsoft’s November 2026 Patch Tuesday update can be found here. As always, we recommend patching systems as soon as possible and regularly scanning your environment to identify those systems yet to be patched.
-
-For more specific guidance on best practices for vulnerability assessments, refer to our blog post on How to Perform Efficient Vulnerability Assessments with Tenable.
-
-Product Appendix
-
-.NET
-
-AMD Zen
-
-ASP.NET Core
-
-Active Directory Domain Services
-
-ActiveSyncProvider
-
-Aspire
-
-Azure CLI
-
-Azure Confidential Clean Rooms
-
-Azure CycleCloud
-
-Azure DevOps
-
-Azure DevOps Server
-
-Azure File Sync
-
-Azure Firmware
-
-Azure Front Door (AFD)
-
-Azure Local
-
-Azure Managed Grafana
-
-Azure NFS mount helper (aznfs)
-
-Azure OpenAI
-
-Azure Pipelines
-
-Connected Devices Platform Service (Cdpsvc)
-
-Data Deduplication
-
-Data Sharing Service Client
-
-Desktop Window Manager
-
-Github Copilot
-
-Graphic Fonts
-
-HEIF Image Extensions
-
-HID Parser Library
-
-HID class driver
-
-JDBC Driver for SQL Server
-
-Kernel Transaction Manager
-
-Mailslot File System
-
-Microsoft 365 Agents SDK
-
-Microsoft Account
-
-Microsoft ActiveX Installer Service
-
-Microsoft Authentication Library (MSAL) for Node.js
-
-Microsoft Authentication Library for JavaScript
-
-Microsoft Azure Kubernetes Service
-
-Microsoft Bluetooth Driver
-
-Microsoft Color Management
-
-Microsoft Configuration Manager
-
-Microsoft Defender
-
-Microsoft Dynamics 365 (on-premises)
-
-Microsoft Entra Private Network Connector
-
-Microsoft Exchange Server
-
-Microsoft Graph
-
-Microsoft Graphics Component
-
-Microsoft High Performance Computing (HPC) Pack
-
-Microsoft Input Method Editor (IME)
-
-Microsoft JScript
-
-Microsoft Local Security Authority Server (lsasrv)
-
-Microsoft MCP Gateway
-
-Microsoft Office
-
-Microsoft Office Access
-
-Microsoft Office Excel
-
-Microsoft Office Outlook
-
-Microsoft Office PowerPoint
-
-Microsoft Office SharePoint
-
-Microsoft Office Visio
-
-Microsoft Office Word
-
-Microsoft PowerShell
-
-Microsoft PowerShell Core
-
-Microsoft QUIC
-
-Microsoft Remote Registry Service
-
-Microsoft Streaming Service
-
-Microsoft Teams
-
-Microsoft Teams for Android
-
-Microsoft Trace Data Helper
-
-Microsoft WDAC OLE DB provider for SQL
-
-Microsoft Windows App Store
-
-Microsoft Windows Codecs Library
-
-Microsoft Windows Media Foundation
-
-Microsoft Windows SCSI Class System File
-
-Microsoft Windows Search Component
-
-Microsoft Windows Speech
-
-Microsoft XPS Document Converter
-
-Quality Windows Audio/Video Experience (QWAVE) service
-
-RPC Runtime
-
-Reliable Multicast Transport Driver (RMCAST)
-
-Remote Desktop Client
-
-Remote Desktop Gateway Service
-
-Role: DNS Server
-
-SQL Server
-
-Secondary Logon
-
-Servicing Stack Updates
-
-Software Protection Platform (SPP)
-
-Storport.sys Driver
-
-Virtual Hard Disk (VHD) Miniport Driver
-
-Visual Studio
-
-Visual Studio Code
-
-Visual Studio Code - GitHub Pull Requests and Issues Extension
-
-Windows Active Directory
-
-Windows Active Directory Certificate Services
-
-Windows Admin Center
-
-Windows Advanced Rasterization Platform
-
-Windows Ancillary Function Driver for WinSock
-
-Windows App Readiness Service
-
-Windows AppContainer
-
-Windows AppX Deployment Service
-
-Windows AppX Package Manager
-
-Windows Audio Service
-
-Windows Autopilot
-
-Windows Background Intelligent Transfer Service (BITS)
-
-Windows Backup Engine
-
-Windows Bind Filter Driver
-
-Windows Biometric Service
-
-Windows BitLocker
-
-Windows Bluetooth A2DP driver
-
-Windows Bluetooth Port Driver
-
-Windows Bluetooth Service
-
-Windows Broadcast DVR User Service
-
-Windows Broker Infrastructure Service
-
-Windows Brokering File System
-
-Windows CD-ROM Driver
-
-Windows CNG Key Isolation Service
-
-Windows COM
-
-Windows COM+ Event System Service
-
-Windows Camera Frame Server Monitor
-
-Windows Client for NFS
-
-Windows Clipboard Virtual Channel Extension
-
-Windows Cloud Files Mini Filter Driver
-
-Windows Composite Image File System
-
-Windows Connected User Experiences and Telemetry
-
-Windows Connection Manager Service
-
-Windows Container Isolation FS Filter Driver (unionfs.sys)
-
-Windows Container Manager Service
-
-Windows Cred SSProvider Protocol
-
-Windows Credential Manager
-
-Windows Credential User Interface
-
-Windows DHCP Client
-
-Windows DHCP Server
-
-Windows DIAL Client
-
-Windows DNS
-
-Windows DPAPI (Data Protection Application Programming Interface)
-
-Windows DWM Core Library
-
-Windows Defender Firewall Service
-
-Windows Deployment Services
-
-Windows Device Association Service
-
-Windows Device Inventory
-
-Windows Devices Human Interface
-
-Windows Diagnostic Policy Service
-
-Windows DirectX
-
-Windows Distributed File System (DFS)
-
-Windows Distributed Transaction Coordinator
-
-Windows Encrypting File System (EFS)
-
-Windows Enhanced Storage
-
-Windows Error Reporting
-
-Windows Event Collector Service
-
-Windows Event Logging Service
-
-Windows Event Viewer
-
-Windows FTP Service
-
-Windows Failover Cluster
-
-Windows Fast FAT Driver
-
-Windows Feedback Hub
-
-Windows File Server Resource Management Service
-
-Windows FileCrypt Driver
-
-Windows Filter Manager
-
-Windows Filtering Platform (WFP)
-
-Windows Function Discovery Resource Publication
-
-Windows Function Discovery SSDP Provider
-
-Windows GDI
-
-Windows Graphics Kernel
-
-Windows HTTP.sys
-
-Windows Hyper-V
-
-Windows IKE Extension
-
-Windows IP Translation Configuration Service
-
-Windows Image Acquisition
-
-Windows Imaging Component
-
-Windows Input System
-
-Windows Installer
-
-Windows Internet (wininet.dll)
-
-Windows Internet Connection Sharing (ICS)
-
-Windows Internet Information Services
-
-Windows Inventory Backup
-
-Windows Kerberos
-
-Windows Kernel
-
-Windows Kernel-Mode Drivers
-
-Windows LDAP - Lightweight Directory Access Protocol
-
-Windows LUAFV
-
-Windows Language Experience Service
-
-Windows Layer-2 Bridge Network Driver
-
-Windows Link Layer Topology Discovery Protocol
-
-Windows Link-Layer Discovery Protocol (LLDP)
-
-Windows Local Security Authority Subsystem Service (LSASS)
-
-Windows Local Session Manager (LSM)
-
-Windows MIDI Service Module
-
-Windows Management Instrumentation
-
-Windows Management Services
-
-Windows Maps
-
-Windows Media Player
-
-Windows Message Queuing
-
-Windows Message Queuing Queue Manager
-
-Windows Microsoft Account Sign-in Assistant
-
-Windows Microsoft DirectMusic
-
-Windows Mobile Device Management
-
-Windows Modern Device Management (MDM)
-
-Windows Multiple Provider Router
-
-Windows NTFS
-
-Windows NTLM
-
-Windows NetBIOS
-
-Windows Network Address Translation (NAT)
-
-Windows Network Connected Devices Auto-Setup Service
-
-Windows Network Connection Broker
-
-Windows Network File System
-
-Windows ODBC Driver
-
-Windows OLE
-
-Windows OLE DB
-
-Windows Overlay Filter
-
-Windows PCI Bus Driver
-
-Windows Partition Management Driver
-
-Windows Performance Counters
-
-Windows Performance Monitor
-
-Windows Phone Service
-
-Windows Point-to-Point Protocol over Ethernet (PPPoE)
-
-Windows PowerShell
-
-Windows Print Spooler Components
-
-Windows PrintWorkflowUserSvc
-
-Windows Program Compatibility Assistant Service
-
-Windows Projected File System
-
-Windows Projected File System Filter Driver
-
-Windows Push Notification Core
-
-Windows Push Notifications
-
-Windows RNDIS
-
-Windows Raw Image Extension
-
-Windows Redirected Drive Buffering
-
-Windows Remote Access API
-
-Windows Remote Access Connection Manager
-
-Windows Remote Assistance
-
-Windows Remote Desktop
-
-Windows Remote Desktop Services
-
-Windows Remote Procedure Call
-
-Windows Remote Procedure Call Runtime
-
-Windows Resilient File System (ReFS)
-
-Windows Rich Text Edit Control
-
-Windows SMB
-
-Windows SMB Client
-
-Windows SMB Server
-
-Windows SMB Server Network Transport Driver (srvnet.sys)
-
-Windows SSDP Service
-
-Windows Sandbox
-
-Windows Schannel
-
-Windows Secure Kernel Mode
-
-Windows Secure Socket Tunneling Protocol (SSTP)
-
-Windows Security Account Manager
-
-Windows Security Center
-
-Windows Sensor Data Service
-
-Windows Server for NFS
-
-Windows Setup and Deployment
-
-Windows Shell
-
-Windows Smart Card
-
-Windows State Repository Service
-
-Windows StateRepository API
-
-Windows Storage
-
-Windows Storage Spaces Controller
-
-Windows Storport Miniport Driver
-
-Windows Subsystem for Linux
-
-Windows System Events Broker
-
-Windows TCP/IP
-
-Windows TPM
-
-Windows Task Scheduler
-
-Windows Telephony Service
-
-Windows Text Services Framework
-
-Windows USB Audio Class driver (usbaudio.sys)
-
-Windows USB Driver
-
-Windows USB Hub Driver
-
-Windows USB Scanner Driver
-
-Windows USB Video Driver
-
-Windows USM Communication Manager
-
-Windows Universal Disk Format File System Driver (UDFS)
-
-Windows Update Stack
-
-Windows User Manager Service
-
-Windows VMSwitch
-
-Windows Virtual Filtering Platform (VFP)
-
-Windows Volume Shadow Copy
-
-Windows WLAN Service
-
-Windows Win32K
-
-Windows WinHTTP
-
-Windows Wireless Networking
-
-Windows XWizard Framework
-
-Windows Xbox Live Networking Service
-
-Windows eSCL Scanner
-
-Windows exFAT File System
-
-Windows iSCSI
-
-Windows iSCSI Target Service
-
-Winlogon
-
-Winsock
-
-Xbox
-
-vhdmp.sys
-
-Get more information
-
-Microsoft’s November 2026 Security Updates
-
-Tenable plugins for Microsoft November 2026 Patch Tuesday Security Updates"

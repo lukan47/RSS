@@ -1,4 +1,5 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+8ceb5e0049cb,8ceb5e0049cb,2026-12-10 14:00 UTC,General Security News,Microsoft Security,OpenAI Blog,Other/General,Article,Honoring human rights defenders,https://openai.com/index/honoring-human-rights-defenders,"Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach","Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach. AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable. That AI-assisted work can help defenders document abuses and get reliable information to journalists, lawyers, and public authorities more quickly, while leaving more time for the human work of building trust, expertly assessing the credibility of evidence, talking to more sources, and strategizing for maximum impact."
 da33fb517eb3,da33fb517eb3,2026-12-09 16:13 UTC,Product & Roadmap,Microsoft Security,Bitdefender Business Insights,Other/General,Article,Simplify MSP Operations with the Bitdefender GravityZone Integration for Datto Autotask PSA,https://businessinsights.bitdefender.com/simplify-msp-operations-bitdefender-gravityzone-integration-datto-autotask-psa,"The integration automatically creates Autotask tickets from supported GravityZone security alerts, bringing those notifications into the service desk’s existing workflow","For managed service providers (MSPs), delivering effective cybersecurity involves more than protecting endpoints. It also requires keeping customer information aligned, translating security alerts into actionable tickets, and ensuring that billing reflects service usage. When these activities depend on manual work across separate platforms, they take valuable time away from supporting customers.
 
 The new Bitdefender GravityZone integration with Datto Autotask PSA brings these workflows together. By connecting GravityZone with the PSA platform MSPs use to manage their service operations, the integration simplifies customer mapping, automates billing synchronization, and turns security notifications into service tickets.
@@ -44,7 +45,6 @@ The Bitdefender GravityZone integration with Datto Autotask PSA connects custome
 Where Can We Learn More About the GravityZone–Autotask Integration?
 
 Explore the GravityZone–Autotask integration documentation to learn how to configure the integration and get started."
-651949a968a8,651949a968a8,2026-12-09 15:37 UTC,Product & Roadmap,Microsoft Security,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Hamilton Holding Corporation Releases the Defensive Frontier: Ai as the Defender and Introduces the Booz Allen Cyber Defense Index,https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnZreXpIbm5DN2V2VVdyQ01WMWpnYkJsSXBCWFpMWmY2Rlhqb1dYM1VDcVh3YXhKZUJ6dGZMRlVMSzFhbllkRks5MkVxZTJIZ1NjY3lzWFVWMWg2d3pQT205Zk1LZnh2NFl3RDBGVUxpZXN5eVRoQWFoNjdaWWZuemlBVmEteU9NNE5kdWR2bTljWGhPcVpGaDFiSW5LUjRWX3JHUEZPZmFWR2o3bG80M09HLWVvUUIyS2pZNHBnWHVEcHVfX0hGbmxwZjFpZFBkMHBXOTk4ODhINjM5cTV3YzdJcV84UUU?oc=5,,
 414d1dcfa160,414d1dcfa160,2026-12-09 13:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Check Point Blog,Identity Security Posture Management; Data Security Posture Management; Email and Collaboration Security; Network Security,Article,Caspian Raven: Cyber Espionage Targets Central Asia’s Energy and Defense Sectors,https://blog.checkpoint.com/security/caspian-raven-cyber-espionage-targets-central-asias-energy-and-defense-sectors/,"CPR also assesses that compromised email accounts may have supported follow-on phishing, allowing attackers to distribute malicious documents through legitimate accounts that...","Check Point Research (CPR) has uncovered a cyber espionage campaign targeting energy, defense, government and aviation organizations across Central Asia and the Caucasus. Tracked as Caspian Raven, the suspected Russian state-aligned operation targeted 36 organizations and systems between April and early November 2026, with confirmed network compromises and data theft. The investigation reveals how the attackers combined phishing, stolen credentials and legitimate remote-access tools to collect sensitive communications while concealing their operations.
 
 Key Findings
@@ -645,7 +645,6 @@ Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Mic
 Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog – feature announcement introducing prompt injection protection in Microsoft Defender for Office 365.
 
 The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog."
-1496ba7fdb7c,1496ba7fdb7c,2026-12-08 06:58 UTC,General Security News,Microsoft Security,Google News: Trellix,Endpoint Security,Article,10 Leading Microsoft Defender XDR Alternatives for 2027,https://news.google.com/rss/articles/CBMilAFBVV95cUxPT2JYa3I1VktjUVRjX0MwWVppUVR2ZW55MGZHejdMdnl3U056LVlmbWtpWUZWVFhsRjJmUlcxX3FtSktYYkQ1UnNFM2hhZUE3TGFFd1FnTDdJX1hiNHllVHd4YW01NnE1bldCLS1QRm1LMm94MTF1TUNwZUdkU2VHcGUtNjFoVXhuem5BLUQwVnAtNndW0gGUAUFVX3lxTE9PYlhrcjVWS2NRVGNfQzBZWmlRVHZlbnkwZkd6N0x2eXdTTnotWWZta2lZRlZUWGxGMmZSVzFfcW1KS1hiRDVSc0UzaGFlQTdMYUV3UWdMN0lfWGI0eWVUd3hhbTU2cTVuV0ItLVBGbUsyb3gxMXVNQ3BlR2RTZUdwZS02MWhVeG56bkEtRDBWcC02d1Y?oc=5,,
 8a6f1635038b,8a6f1635038b,2026-12-07 20:30 UTC,Business & Industry News,Microsoft Security,The Register Security,Other/General,Article,"OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073,Securonix is only stumping up half of the $800 million in cash,"Users of Carbonite's backup software and Webroot's antivirus tools are set to trade Canadian corporate ownership for US private equity-backed management after OpenText agreed to flog its small biz and consumer security arm for $800 million. The Waterloo, Ontario-based software giant confirmed on Monday that it had struck a deal with Securonix, a cybersecurity vendor backed by Texas-based private equity outfit Vista Equity Partners, to offload the business, which also includes email security provider Zix. Securonix is only stumping up half of the $800 million in cash. OpenText will receive the other half in the form of a promissory note issued by either Securonix or one of its affiliates. The Canadian biz plans to put most of the proceeds toward paying down its debts. According to OpenText's accompanying 8-K filing, the note carries an annual interest rate of 11.5 percent, compounded quarterly, rising by half a percentage point each year from the third anniversary of the deal closing. With interest, the buyer could owe OpenText around $740 million by the time the note comes due in just over five years. The debt is unsecured, and certain other creditors will be first in line for repayment. OpenText has spent much of the past decade gobbling up software companies. It acquired Carbonite for $1.42 billion in 2019, just months after the backup specialist had itself snapped up Webroot for $618 million. OpenText subsequently bought Zix in a deal valued at $860 million in 2021. The three businesses are now deemed non-core to OpenText, which these days is positioning itself as a provider of data management technology for enterprise AI. CEO Ayman Antoun said the sale reflects the company's ""ongoing commitment to portfolio discipline and strategic focus."" Securonix, whose bread and butter is security information and event management (SIEM) software, is a rather different beast from the sprawling Canadian software conglomerate. Vista led an investment of more than $1 billion in the security vendor in 2022. The acquisition will give Securonix a foothold in the consumer security market as well as a business selling backup and recovery software to smaller organizations. For those customers, particularly businesses that have entrusted Carbonite with the data they need to get back up and running after a ransomware attack or hardware failure, Monday's announcement offers little detail on what the change of ownership will mean in practice. Existing customer contracts, software, services, and employees are all included in the transaction, although OpenText hasn't said whether customers can expect any changes to subscription prices, licensing arrangements, or the products themselves under their new owners. Nor has the company disclosed whether there will be any changes to the infrastructure underpinning Carbonite's cloud backup services or where customers' data is stored. OpenText won't be washing its hands of the business immediately. The SEC filing reveals that the Canadian company has agreed to provide support for certain services for up to 18 months after the deal closes, though it doesn't specify which services. The buy is expected to close before the end of OpenText's 2027 fiscal year in June, assuming it gets the requisite regulatory nods. OpenText also acknowledges in its SEC filing that there's a risk the buyer won't pay up when the promissory note comes due. Having agreed to sell its backup business, the Canadian firm will presumably be hoping it doesn't need a backup plan of its own. ®"
 8760bdb0a8dc,8760bdb0a8dc,2026-12-07 14:00 UTC,General Security News,Microsoft Security,Huntress Blog,Threat Intelligence; AI Security; Endpoint Security,Article,ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress,https://www.huntress.com/blog/detecting-artex-intrusions,"ARTEX was designed to be a pentesting framework, and it works by building a graph of discovered assets and then exploring multiple potential attack paths in parallel","Acknowledgements: Special thanks to Harlan Carvey, Adam Brown, Michael Tigges, Andrew Brandt, Laura Baginska, Alex Aguilar, Josh Allman, Dray Agha, and Peter Moote for their contributions to this investigation and writeup.
 
@@ -2445,49 +2444,6 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
 
 The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog."
-35b89351ebe0,35b89351ebe0,2026-12-02 12:08 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Malwarebytes Labs,AI Security; Network Security,Article,Comet users say their private searches went to Perplexity anyway,https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway,"Malwarebytes Privacy VPN encrypts your connection and never logs what you do, so the next story you read doesn’t have to feel personal",".kadence-column494163_108a13-3d > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column494163_108a13-3d > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column494163_108a13-3d > .kt-inside-inner-col{flex-direction:column;}.kadence-column494163_108a13-3d > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column494163_108a13-3d > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column494163_108a13-3d > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column494163_108a13-3d{position:relative;}@media all and (max-width: 1024px){.kadence-column494163_108a13-3d > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column494163_108a13-3d > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
-
-In this article
-
-Comet sent browsing data with history access off, a lawsuit claims
-
-Full web addresses can reveal sensitive searches
-
-It’s best to use another browser for private browsing and banking
-
-Turning off tracking settings should mean that what happens in the browser stays there. Two users of Comet, the Chromium-based browser from AI company Perplexity, say it didn’t. They’re suing the company, alleging that it continued to send Perplexity their browsing data even after they turned off the setting.
-
-Perplexity ships a bundle of its own extensions into Comet that communicate with the company’s servers. The extensions are supposed to support its AI Assistant, says the lawsuit, filed by California residents Sean Libiran and Megan Martin in San Francisco federal court.
-
-The AI Assistant offers prompts such as “Summarize this page” and lets users ask questions about the site they’re visiting.
-
-The extensions shouldn’t need to send anything to Perplexity until users ask the AI Assistant for help, the suit says. IIt alleges that they begin sending information as soon as the browser opens without the user doing anything at all. That includes full web addresses, which can contain the terms you searched for, along with unique IDs that can link activity to both you and your device.
-
-Perplexity provided a toggle that controlled whether Comet could “access your browser history, navigate the web, and interact with sites,” according to the complaint, which calls it the Browsing History Access Setting.
-
-Turning the setting off didn’t stop Comet from sending full web addresses, even when users never opened the AI Assistant, the compaint says:
-
-“That is worse than offering no privacy control at all. The users the BHAS deceived are the ones who deliberately sought to keep their browsing private.”
-
-One plaintiff used Comet to access their online bank account, search for medical conditions, and visit adult sites, said the suit. The other searched for medical information and legal strategies around child custody. Both had turned off history access and neither had opened the AI Assistant at all during their browsing sessions, according to the complaint. Nevertheless, the browser vacuumed up the addresses of the web sites they visited, along with any search terms in those addresses.
-
-The claims made aren’t new. In October 2025, Shivan Kaul Sahib, VP of privacy and security at rival browser company Brave, inspected Comet’s network traffic to see what it was sending to Perplexity. He said:
-
-“Perplexity Comet leaks your entire browsing history to their servers, and there’s no way to turn it off.”
-
-The proposed class action seeks to represent US Comet users who turned off history access and then browsed without opening the AI Assistant. It alleges violations of the federal Electronic Communications Privacy Act and several California privacy laws. The plaintiffs are seeking $5,000 per alleged violation of the California Invasion of Privacy Act on behalf of the proposed California subclass. Perplexity did not immediately respond to Reuters’ request for comment.
-
-Other companies have faced lawsuits over what they collect after users turn off privacy settings. In September 2025, a court demanded that Google pay $425.7 million for collecting mobile app activity from millions of users who switched off an activity tracking setting. Google is appealing the ruling.
-
-What Comet users can do
-
-If you used Comet in the US after turning off browsing history access and without opening the AI Assistant, you could be covered if the court certifies the class as proposed.
-
-If you use Comet, use a different browser for online banking, medical searches, or anything else you’d prefer to keep private, even if you’ve already turned off history access.
-
-Browse like no one’s watching.
-
-Malwarebytes Privacy VPN encrypts your connection and never logs what you do, so the next story you read doesn’t have to feel personal. Try it free →"
 c3599fe495fa,c3599fe495fa,2026-12-02 04:35 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Qualys Blog,Identity Security Posture Management,Article,Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface,https://blog.qualys.com/qualys-insights/2026/12/01/blueprint-inheritance-abuse-in-entra-agent-id-a-hidden-attack-surface,"” Contributors Viren Chaudhari, Lead Threat Research Engineer, Malware Detection Solutions","Key Takeaways
 
 One consent now covers many agents. Permissions approved on a parent Blueprint automatically flow to every child agent, including those created later, without per-agent consent.
@@ -3066,67 +3022,6 @@ Domain associated with the console IP by Microsoft.
 IP address
 
 Executable-download requests, connectivity tests, and configured relay [truncated for CSV - full text is in the JSON export]"
-25fe188220b7,25fe188220b7,2026-12-01 17:02 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Malwarebytes Labs,AI Security,Article,Meta says its glasses hide faces. Privacy groups say otherwise,https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise,"We’ve covered other privacy questions involving Meta’s glasses: In June, we wrote about unreleased “NameTag” face recognition code found in the Meta AI app",".kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col{flex-direction:column;}.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column493894_5ecbc3-a6{position:relative;}@media all and (max-width: 1024px){.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column493894_5ecbc3-a6 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
-
-In this article
-
-Your face could end up in an image sent to Meta without you realizing the camera was on
-
-Meta says its Ray-Ban glasses hide faces before sending images to answer AI questions. But a Dutch consumer group says its tests found faces were still visible
-
-If you wear the glasses, skip camera-based AI questions when other people are in view
-
-Meta says its Ray-Ban glasses automatically blur faces in images used to answer AI questions. The Consumentenbond, a Dutch consumer organization, says its technical research shows otherwise. The dispute is now before a court in Amsterdam.
-
-Meta has described what happens when a wearer asks the glasses’ AI assistant about something they see, such as a menu, a plant, or a landmark. According to Meta, the camera switches on, and the images are first processed on the device. Pixels recognized as faces are removed, and Meta says this removal is irreversible. Only then are the images sent to Meta’s servers to answer the question.
-
-The Consumentenbond quotes Meta saying the removed pixels are replaced with a plain oval or rectangle, making any faces in the images that reach its servers unrecognizable. According to the Consumentenbond, Meta repeated this in court at the November 26 hearing in Amsterdam.
-
-The Consumentenbond is bringing the case alongside the foundations Offlimits and The Firewall, which have filed their own cases seeking a halt to sales of the glasses in the Netherlands. The Consumentenbond submitted its technical research as evidence. The group says faces in the images it tested were still sharp and clear when they reached Meta’s servers. It says its tests found no sign that the glasses covered faces at all.
-
-The Consumentenbond argues that Meta has provided incorrect information about how the glasses work. It also raises three further points:
-
-Legal basis. Under the EU’s General Data Protection Regulation (GDPR), storing and processing photos of identifiable people requires a valid legal basis, such as consent. The Consumentenbond argues that Meta processes the images differently from how it says it does and wants the company to explain what the glasses do and what happens to the data.
-
-Bystanders are affected too. Meta told wearers the glasses make bystanders’ faces unrecognizable. The research suggests that isn’t the case, at least not in the way Meta describes.
-
-The indicator light. The Consumentenbond also questions why the front privacy LED doesn’t light up when an AI question activates the camera.
-
-The Consumentenbond says wearers may unknowingly help Meta violate privacy on a large scale. It wants Meta to bring the glasses’ privacy protections up to European standards. Until then, it argues, sales of the glasses should be halted in the Netherlands.
-
-What Meta told the court
-
-Reuters reported that Meta’s lawyer asked the court to reject the case, arguing that the proposed restrictions would harm people who use the glasses legitimately.
-
-The claim comes from the Consumentenbond, one of the parties bringing the case. The group hasn’t published its test details in the article, and we found no public response from Meta to the specific technical findings. Until the court rules, the findings are best treated as serious allegations, not established fact. A ruling is expected by December 24.
-
-If the findings hold up, someone in the frame could be identifiable in an image sent to Meta without realizing the camera was on. That would undermine the trust wearers and bystanders place in the glasses’ privacy safeguards.
-
-We’ve covered other privacy questions involving Meta’s glasses:
-
-In June, we wrote about unreleased “NameTag” face recognition code found in the Meta AI app.
-
-In October, we covered Meta’s fix for glasses recording conversations without the wake phrase.
-
-In November, we reported on a researcher who bypassed the glasses’ safeguards to run her own code.
-
-In 2024, we covered the I-XRAY demo that used Ray-Ban Meta glasses to identify people.
-
-How to protect your privacy
-
-The Dutch privacy regulator advises consumers against buying AI glasses with cameras. If you already use a pair, you can limit what you share.
-
-Assume images used to answer AI questions may be sent to Meta and that faces in the frame may be visible.
-
-Ask before pointing the camera at someone, and avoid using the AI camera in private settings.
-
-Keep firmware and the Meta AI app updated.
-
-Review and delete saved voice recordings in the Meta AI app’s settings.
-
-Scammers don’t need to hack you. They just need you to click once.
-
-Malwarebytes Identity Theft Protection catches suspicious activity before it becomes a problem."
 2b7ecd205335,2da76c031fe3,2026-12-01 17:00 UTC,Business & Industry News,Microsoft Security,Microsoft Security Blog,AI Security; Endpoint Security; Threat Intelligence,Article,Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems,https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/,"Integrated for defense On September 23, 2026, we announced the Integrated Security Operations Center (ISOC) in Microsoft Defender, with the goal of making a strong security...","We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. We believe this new report reflects an important shift in the market: security operations can no longer be treated as a collection of separate tools and workflows. To defend at AI speed, security operations and protection must work as one system.
 
 When attackers are using agents to automate execution at unprecedented speed and scale, thereby compressing the time between intrusion and impact, defenders need more than faster versions of traditional, linear security operations center (SOC) workflows. They need an integrated foundation where signals, context, and actions come together so people and AI agents can see, understand, and act across the environment.
@@ -5062,67 +4957,6 @@ Managed ITDR stops identity attacks in Microsoft 365 as they unfold, to deliver 
 Get full‑fidelity Microsoft security, operationalized for lean teams
 
 If your Microsoft tenant and Defender for Endpoint is already connected to Huntress, Huntress is now automatically leveraging the extended set of your Defender ecosystem data. If you're new to Huntress, book a demo and we'll walk you through how we help you maximize the value you receive from your Microsoft licensing."
-3d08854835a6,dada4dec2bd0,2026-11-16 18:14 UTC,Vulnerabilities & Patching,Microsoft Security,Rapid7 Blog,Vulnerability Management; Server & Workload Protection,Article,"Rapid7 Detected Exploitation of CVE-2026-90436 against Atlassian Confluence Data Center, N-able N-central also Exploited",https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited,"Overview On November 6, 2026, the Apache Software Foundation disclosed CVE-2026-90436, a critical unsafe reflection vulnerability (CWE-470) in Axis 1","Overview
-
-On November 6, 2026, the Apache Software Foundation disclosed CVE-2026-90436, a critical unsafe reflection vulnerability (CWE-470) in Axis 1.x that allows for unauthenticated remote code execution (RCE). Apache Axis is a Simple Object Access Protocol (SOAP) implementation used for the creation of Java Web services. CISA has assigned CVE-2026-90436 a CVSS score of 9.8 Critical.
-
-Since the initial November 6 disclosure, it has transpired that some versions of Atlassian Confluence Data Center and N-able N-central use the affected Axis library and are vulnerable to CVE-2026-90436. Both products require a non-default configuration in order to be vulnerable.
-
-CVE-2026-90436 is now being actively exploited in the wild against both known affected products. On November 13, 2026, Rapid7 MDR detected exploitation of CVE-2026-90436 against Atlassian Confluence Data Center in a customer environment. Separately, on November 13, 2026, N-able reported exploitation in the wild against N-central for a vulnerability that strongly correlates to CVE-2026-90436. A proof-of-concept exploit that leverages CVE-2026-90436 and targets N-central was published on November 12, 2026, as part of a series of public zero-day disclosures against N-central.
-
-Rapid7 recommends remediating exposed systems on an emergency basis outside of normal patching cycles.
-
-Mitigation guidance
-
-Prioritize internet-accessible instances with the relevant APIs enabled, and check internal deployments as well. Apply the product-specific actions below, then investigate systems that were exposed for evidence of compromise.
-
-Axis 1.x through 1.4 is affected but has reached end of life (EOL) and Apache does not plan to publish a fixed Axis 1.x release. Apache recommends moving to another SOAP engine (for example, Apache Axis 2) or using an Axis 1.x build with this patch applied. Organizations using products that are affected by this issue should follow the product vendor's specific remediation instructions.
-
-Atlassian Confluence Data Center
-
-Atlassian lists versions 1.x through to 9.x as affected when “Remote API (XML-RPC & SOAP)” is enabled. Version 9.2.28 is the fixed release. The setting has been off by default for new installations since version 3.0. Confluence version 10.x and later removed the feature so are not vulnerable, and Atlassian Cloud is unaffected.
-
-Affected users should upgrade to version 9.2.28 or a current unaffected 10.x release. If patching must wait, an administrator can open “General Configuration” and “Further Configuration”, edit the settings, clear “Remote API (XML-RPC & SOAP)”, and save. The change takes effect without restarting Confluence, but integrations using the API may stop working.
-
-Follow the Confluence advisory for the latest fixes and mitigation instructions.
-
-N-able N-central
-
-On-premises administrators should confirm that “Legacy API” is disabled, even on 2026.4 HF2. N-able states that it is off by default, and provides instructions for disabling Legacy API. Its November 13 guidance says hosted environments received temporary protections directly; customers in both hosting models must still follow the vendor's Agent and Probe upgrade guidance. N-able also temporarily disabled the Intune integration as a precaution. Refer to the N-able security update for these responsibilities.
-
-N-able says 2026.4 HF3 will permanently remove Legacy API access. Its November 16 rollout notice states that hosted upgrades have been completed, and on-premises general availability is being finalized. On-premises administrators should confirm availability and follow the release instructions as the update becomes available.
-
-IOCs
-
-The presence of these IOCs in logs should prompt investigation, but the absence of these addresses does not confirm that an environment was unaffected.
-
-Atlassian Confluence Data Center
-
-The following IP addresses are associated with observed exploitation of CVE-2026-90436 against Atlassian Confluence Data Center:
-
-192.238.253[.]176
-
-5.133.47[.]243
-
-163.182.68[.]109
-
-104.13.106[.]166
-
-N-able N-central
-
-N-able's November 13 incident update lists these IP addresses as IOCs for N-central customers who had not disabled Legacy API.
-
-157.20.241[.]16
-
-139.99.69[.]109
-
-79.76.51[.]56
-
-The vendor's update also lists associated URLs for use in compromise assessment.
-
-Updates
-
-November 16, 2026: Initial publication."
 6e5d2592825a,6e5d2592825a,2026-11-11 17:15 UTC,Vulnerabilities & Patching,Microsoft Security,Infosecurity Magazine,Vulnerability Management,Article,N-able Rushes Out N-central Fixes After 33 Zero-Days Go Public,https://www.infosecurity-magazine.com/news/n-able-n-central-able2shell-0day/,"N-able has released a critical N-central hotfix that temporarily disables the platform's built-in remote control, after researcher Sean Bales published 33 alleged zero-days with...","N-able has released a critical N-central hotfix that temporarily disables the platform's built-in remote control, after researcher Sean Bales published 33 alleged zero-days with proof-of-concept (PoC) code.
 
 N-able detailed N-central 2026.4 Hotfix 2, build 2026.4.1.26, in its November 10 release notes, describing the update as a critical security release for its remote monitoring and management (RMM) platform.

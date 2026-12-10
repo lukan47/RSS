@@ -1,4 +1,60 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+2121db7a2cbd,2121db7a2cbd,2026-12-10 17:04 UTC,"Policy, Legal & Compliance",Anthropic,Malwarebytes Labs,AI Security,Article,Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday,https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday,The announcement came days after Anthropic and its rival OpenAI briefed the US government on weaknesses their unreleased models had found in some of the cryptography that...,".kadence-column496732_2aff5e-54 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column496732_2aff5e-54{position:relative;}@media all and (max-width: 1024px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
+
+In this article
+
+Anthropic has banned using Claude to find new ways to break encryption
+
+Microsoft wants government testing of the most advanced AI models
+
+Watch for fake alerts claiming your bank’s encryption is broken
+
+Two technology giants in the AI industry both tried to avert an AI doomsday scenario this week.
+
+Anthropic changed its rules to stop people using Claude to find new ways to break widely used encryption. Microsoft called for governments to step in with stronger regulations on frontier AI.
+
+Claude gets a new rule
+
+Anthropic updated its usage policy to stop people using Claude to develop new or improved ways to break widely used cryptography. The safeguards cover attempts to break cryptographic algorithms or secure communication protocols, which will soon be classified as “cryptanalysis” queries.
+
+The safeguards, now live on the company’s Claude Opus 5.5, Fable 5.2, and Mythos 5.2 models, aren’t supposed to stop people from adding encryption to apps or finding bugs in cryptography code, said Anthropic. Instead, they’re designed to stop people from developing methods that could break the underlying encryption systems themselves.
+
+Anthropic acknowledged that deciding which mathematics research to block won’t be straightforward. The new controls might also block legitimate queries in areas such as cryptography design and number theory, it said.
+
+The announcement came days after Anthropic and its rival OpenAI briefed the US government on weaknesses their unreleased models had found in some of the cryptography that protects the internet. The New York Times reported that the discoveries focused on one form of elliptic curve cryptography, and didn’t mean that the AI models had cracked encryption entirely. However, the concern is that the findings could make attacks on that particular system easier.
+
+The NSA said the findings, alongside existing concerns about quantum computing, posed a significant threat, but a joint statement with the White House and CISA said the recent AI advances did not present “an immediate and widespread threat to that cryptography.” However, it did encourage organizations to move to post-quantum cryptography, which is designed to withstand attacks from future quantum computers. Anthropic has also explored whether AI could chip away at that kind of encryption too.
+
+So much of what you do online, from signing in to your bank account to spending bitcoin, depends on cryptography. Encryption keeps your connection to your bank private, while digital signatures prove you’re authorized to spend your bitcoin. If someone found a flaw in the math behind a widely used system, they could read private data or forge transactions across services that depend on it.
+
+We saw the psychological effect of this in the wake of the government briefing when bitcoin dropped 22% in five days. Stocks in cryptocurrency-linked companies also fell significantly.
+
+The stakes extend to physical infrastructure, too. Water plants and electrical grids rely on cryptography to secure their communications. Experts have long warned that quantum computing will likely threaten some of today’s cryptography. The recent findings have raised concerns that AI could bring that threat forward.
+
+Microsoft wants a law
+
+The threat to encryption is just one risk presented by modern AI that Microsoft identified in a white paper entitled AI Safety Can’t Wait. The company warned that AI is moving more quickly than our ability to keep the public safe, calling for more controls to redress the balance and avert disaster. Other threats include the use of AI to carry out cyberattacks, AI agents going rogue, and the misuse of AI in sensitive areas such as biological research.
+
+The white paper called for mandatory government testing of the most advanced frontier models before they’re released, along with the legal power to halt or delay a release if a model is deemed too dangerous. In a separate blog post, Microsoft called on Congress to pass bipartisan AI safety legislation in the first half of 2027.
+
+The proposed law would put legal limits on the development and use of the most dangerous AI capabilities, impose government evaluations on advanced frontier models, and require cloud service providers to know which customers are accessing their AI models. Microsoft also called for better ways to respond to AI incidents and closer international cooperation on AI safety.
+
+What does this mean for you?
+
+Your bank accounts, messages, and passwords are likely at no more risk today than they were before the government briefing. But the findings are a wake up call about how quickly AI could help people find weaknesses in the encryption we rely on.
+
+Keep your software up to date. Install updates for your operating system, browser, and other apps so you get the latest security fixes.
+
+Protect your accounts. Use passkeys where available. For accounts that use passwords, choose a strong, unique password and turn on multifactor authentication.
+
+Watch for fake encryption alerts. If a message urges you to buy a “quantum-safe” product or click a link to protect your bank account from AI, skip the link. Open your banking app or call the number on the back of your card. Malwarebytes Scam Guard can help you check messages for signs of a scam.
+
+Something feel off? Check it before you click.
+
+Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
+
+Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android."
+485860d8c9e9,485860d8c9e9,2026-12-10 14:05 UTC,"Policy, Legal & Compliance",,Databreaches.net,Endpoint Security,Article,"German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/,"The operation, announced earlier this week by German police and prosecutors, dismantled the online infrastructure of the group, which investigators believe previously operated...","Daryna Antoniuk reports: Ukrainian cyber police arrested four suspected members of the notorious Chaos ransomware gang as part of an international law enforcement operation targeting the criminal network. The operation, announced earlier this week by German police and prosecutors, dismantled the online infrastructure of the group, which investigators believe previously operated under the names BlackSuit..."
 bc9a9847d729,bc9a9847d729,2026-12-09 20:32 UTC,"Policy, Legal & Compliance",,Databreaches.net,Data Security Posture Management,Article,"Kansas attorney general settles data breach lawsuit with Baker University for $50,000",https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/,Tim Carpenter reports: Attorney General Kris Kobach said Wednesday a lawsuit against Baker University for unreasonably delaying notice of a 2024 ransomware attack affecting more...,"Tim Carpenter reports: Attorney General Kris Kobach said Wednesday a lawsuit against Baker University for unreasonably delaying notice of a 2024 ransomware attack affecting more than 34,000 people has been settled for a minimum penalty of $50,000. Kobach said the sanction could grow to $75,000 if a court found the Baldwin City college failed to..."
 4bbcd0531704,4bbcd0531704,2026-12-09 19:30 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Compliance Management; Endpoint Security; Threat Intelligence; Email and Collaboration Security,Article,CMMC Change Control: Block Attacks Without Delay | Huntress,https://www.huntress.com/blog/cmmc-change-control,ESPM Attack Reduction Huntress Managed ESPM Attack Reduction shows which commonly abused Windows functions each user never uses,"Defense contractors want to stop new attacks fast. But NIST SP 800-171, required for CMMC assessments, also requires them to ""track, review, approve or disapprove, and log changes"" (3.4.3). How do you block an attack today without breaking change control? Pre-approve system changes that improve security.
 
@@ -985,6 +1041,7 @@ No known public exploitation specifically targeting these vulnerabilities has be
 Revision History
 
 Initial Release Date: 2026-12-08"
+5c8c452e1b1a,5c8c452e1b1a,2026-12-08 08:00 UTC,"Policy, Legal & Compliance",Deloitte,Google News: Deloitte,Compliance Management,Article,Cyber Resilience Act - From regulatory overlap to integrated cyber resilience,https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzhCVExvNWphaFlyalVYTDZ3TzE0QzJNb3JmdjV2YXRhRkpFNXc5QXRsTmF3Sy1QVFoxMEE1TDNsU3Ruc24yWi1NS3lSUkhTdGs5Rkdid21xVWo5a1dwYnptV0hPakZtdFpFSElYaGtRWGJkS19JMDA1S0V1Vy05QkhOVzFOdjZhSGFsSE01Slg1UEJrRzFBWEhtSF9qbW91V2lQZ244enYwU0t4TjI2WTRGYm5MbVFkdFE?oc=5,,
 f222972610e7,f222972610e7,2026-12-07 21:35 UTC,"Policy, Legal & Compliance",,Dark Reading,N/A,Article,FBI: Artex Won't Wait for Human-Speed Containment Measures,https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures,,
 9c16be04af79,9c16be04af79,2026-12-07 20:53 UTC,"Policy, Legal & Compliance",,CSO Online,AI Security; Identity Security Posture Management,Article,"FBI: Automate response to AI attacks first, review actions later",https://www.csoonline.com/article/4257593/fbi-automate-response-to-ai-attacks-first-review-actions-later.html,The US Federal Bureau of Investigation (FBI) on Saturday published an advisory encouraging CISOs to automate their response to AI-fueled attacks and to only have humans review...,"The US Federal Bureau of Investigation (FBI) on Saturday published an advisory encouraging CISOs to automate their response to AI-fueled attacks and to only have humans review activities afterwards. Although this concept has been discussed in cybersecurity circles for more than a year, this appears to be the first governmental endorsement of that shift.
 
@@ -5029,377 +5086,3 @@ For links to all of today’s stories, check out our Daily Briefing at the cyber
 We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing world of cybersecurity. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes or send an email to cyberwire@n2k.com
 
 N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original music by and sound design Elliott Peltzman. Our contributing host is Maria Varmazis. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening."
-133db2b1c211,133db2b1c211,2026-11-10 17:45 UTC,"Policy, Legal & Compliance",GuidePoint Security,GuidePoint Security Blog,Compliance Management; Vulnerability Management,Article,CMMC: Understanding the Difference Between a POA&M and an OPA,https://www.guidepointsecurity.com/blog/understanding-poam-and-opa/,"An OPA, by contrast, tracks temporary vulnerabilities discovered during normal operations and carries no fixed deadline or certification consequence","CMMC: Understanding the Difference Between a POA&M and an OPA
-
-November 10, 2026
-
-Jason Spencer
-
-BLOG
-
-5 min.
-
-Understanding the difference between a Plan of Action & Milestones (POA&M) and an Operational Plan of Action (OPA) starts with recognizing that these two documents serve different purposes under 32 CFR Part 170 (the CMMC Program).
-
-TL;DR – LA Plan of Action & Milestones (POA&M) and an Operational Plan of Action (OPA) serve fundamentally different purposes under CMMC and confusing the two is one of the fastest ways to stall your certification.
-
-A POA&M is tied to a C3PAO assessment finding, carries a 180-day closure deadline and directly impacts certification
-
-An OPA tracks temporary vulnerabilities found during normal operations with no fixed timeline or certification consequence
-
-Most compliance failures come from documentation mistakes, not security gaps
-
-The Key Attributes of a POA&M and OPA
-
-A POA&M is a formal remediation plan created in response to a C3PAO assessment finding where a security requirement is marked “Not Met”. It carries a strict 180-day closure deadline and directly impacts CMMC certification. An OPA, by contrast, tracks temporary vulnerabilities discovered during normal operations and carries no fixed deadline or certification consequence.
-
-The following table provides a side-by-side comparison of the key attributes that distinguish these two documents.
-
-Attribute
-
-POA&M (Plan of Action & Milestones)
-
-OPA (Operational Plan of Action)
-
-Purpose
-
-Documents NOT MET security requirements found during a CMMC assessment; tracks remediation to full compliance
-
-Documents ongoing operational security activities, continuous improvement and risk management
-
-Time-Bound
-
-Yes — strict 180-day remediation deadline
-
-No — ongoing with no fixed deadline
-
-Trigger
-
-Created when a practice is scored NOT MET during a C3PAO assessment
-
-Created proactively as part of ongoing security operations
-
-Certification Impact
-
-Allows conditional CMMC Level 2 certification
-
-Cannot cover or paper over a NOT MET requirement
-
-Eligible Practices
-
-Only 1-point practices (up to 22 maximum)
-
-Applies broadly to operational improvements and enhancements
-
-Score Threshold
-
-Must score 80% or higher (88/110 practices MET)
-
-No scoring threshold — exists independently of assessment
-
-Close-Out
-
-Formal close-out assessment by C3PAO within 180 days
-
-Reviewed and updated as part of continuous monitoring; no formal close-out
-
-Failure Consequence
-
-Loses conditional certification if not remediated within 180 days
-
-No direct certification consequence; may become findings in future assessments
-
-Nature
-
-Reactive — addresses deficiencies found during assessment
-
-Proactive — addresses planned improvements and ongoing risk management
-
-What Must a POA&M and an OPA Include to Pass a CMMC Assessment?
-
-Knowing the difference between a POA&M and an OPA is only the first step. Organizations must also understand what each document needs to contain to satisfy assessor expectations and regulatory requirements. A strong POA&M goes beyond acknowledging a gap. It must include defined remediation steps, responsible parties, resource and budget requirements, milestones with specific dates and a firm 180-day closure commitment. A strong OPA must clearly identify the temporary vulnerability, describe the mitigation or correction plan, outline the current risk posture and explain the monitoring approach.
-
-The table below breaks down the required content elements for each document type.
-
-Strong POA&M Must Include
-
-Strong OPA Must Include
-
-Clear explanation of what is missing and why
-
-Defined remediation steps with responsible parties
-
-Resource requirements and budget implications
-
-Milestones with specific completion dates
-
-Evidence of active progress toward closure
-
-180-day closure deadline commitment
-
-Identification of the temporary vulnerability or deficiency
-
-Explanation of how it will be mitigated, corrected or eliminated
-
-Current risk posture description
-
-Monitoring and tracking approach
-
-No fixed deadline required - duration depends on circumstances
-
-8 of the Most Common POA&M and OPA Mistakes Under CMMC
-
-Even organizations with mature security programs frequently stumble when preparing POA&Ms and OPAs for CMMC compliance. These mistakes range from treating routine vulnerabilities as OPA items (when standard vulnerability management processes under RA.L2-3.11.3 and SI.L1-3.14.1 should apply) to submitting vague timelines that assessors will immediately flag. Other common errors include omitting required mitigation details from OPAs, resubmitting pre-CMMC implementation plans as POA&Ms, assuming compliance without completing a gap assessment or collecting actual evidence, making CUI scoping errors, practices not eligible for the POA&M and preparing for the wrong assessment criteria entirely.
-
-The table below outlines eight of the most frequent mistakes and explains why each one matters.
-
-#
-
-Mistake
-
-Why It Matters
-
-1
-
-Treating routine vulnerabilities as OPA items
-
-Not every vulnerability warrants an OPA. Use standard vulnerability management (RA.L2-3.11.3 / SI.L1-3.14.1) instead.
-
-2
-
-Using vague timelines in POA&Ms
-
-Assessors expect specific dates, resources and checkpoints - not general language.
-
-3
-
-Leaving mitigation details out of the OPA
-
-CA.L2-3.12.2 requires documenting how deficiencies will be mitigated, corrected or eliminated.
-
-4
-
-Resubmitting the NIST SP 800-171 implementation POA&M
-
-A pre-CMMC project plan is not a POA&M for assessment findings; these are distinct documents.
-
-5
-
-Assumed compliance without evidence
-
-Organizations often assume compliance without completing a gap assessment or actual evidence collection.
-
-6
-
-CUI scoping errors
-
-Organizations fail to understand FCI and/or CUI contracts and flows in their environment.
-
-7
-
-Preparing for the wrong assessment criteria
-
-Failing to identify FCI for Level 1 or CUI for Level 2 compliance.
-
-8
-
-Practices not eligible for POA&M inclusion
-
-Not POA&M eligible practices and objectives will lead to failure self-assessment and C3PAO assessment.
-
-How Can Organizations Avoid POA&M and OPA Failures During CMMC Certification?
-
-Knowing what belongs in a POA&M versus an OPA is the first step. Building them with the specificity, evidence and structure that will hold up under a C3PAO assessment is the harder one. GuidePoint Security CMMC Readiness Assessment and Advisory Services can help your organizations at every stage of the CMMC journey, from scoping and gap assessments through documentation, remediation and assessment readiness. Organizations that go through the process walk into their assessment with clean documentation, defensible evidence and a clear understanding of where they stand.
-
-FAQs
-
-What happens if a POA&M is not closed within 180 days?
-
-The organization loses its conditional CMMC certification status. The C3PAO must verify closure before final certification is granted. There is no extension process.
-
-When should an organization use an OPA instead of standard vulnerability management?
-
-An OPA applies when a temporary deficiency falls outside routine patching or scanning cycles. Standard vulnerability management under RA.L2-3.11.3 handles known, recurring issues. Use an OPA for gaps that need a documented mitigation plan.
-
-Why do organizations fail POA&M reviews during CMMC assessments?
-
-Most failures stem from documentation gaps, not security gaps. Organizations submit vague timelines, omit mitigation details or reuse pre-CMMC implementation plans. Assessors expect specific dates, responsible parties and evidence of progress.
-
-Do subcontractors need their own POA&M for CMMC?
-
-Yes. Each organization seeking CMMC certification must maintain its own POA&M. Subcontractors cannot rely on a prime contractor’s documentation.
-
-What happens if a vulnerability is found after a CMMC assessment?
-
-Post-assessment vulnerabilities are tracked through an OPA, not a POA&M. The OPA documents the issue and mitigation plan without triggering a new assessment cycle.
-
-Linkedin X-twitter Facebook
-
-Categories:
-
-Blog
-
-Governance, Risk & Compliance
-
-Jason Spencer
-
-Senior Security Consultant, ComplianceGuidePoint Security
-
-Jason Spencer is a Cybersecurity Consultant with more than a decade of experience in security assessments, compliance and risk management. Since beginning his cybersecurity career in 2010, he has specialized in network security, wireless security, vulnerability management and regulatory compliance assessments across commercial, banking and federal environments. Jason has extensive experience conducting NIST 800-171 and CMMC assessments, having led and participated in more than 100 assessments since 2017. He is a Certified CMMC Professional (CCP) and also supports organizations with NIST 800-53, HITRUST, DFARS, HIPAA and PCI compliance initiatives. Additionally, Jason has served as a Qualified Security Assessor (QSA) since 2019 and is trained on PCI DSS 3.2.1 and 4.0.1. His technical expertise includes perimeter, network, wireless and firewall security assessments, database auditing, workstation reviews, social engineering and security operations support within both Network Operations Center (NOC) and Security Operations Center (SOC) environments. Jason holds a Bachelor of Arts degree in Geology with teacher certification and maintains several industry certifications, including CISSP. He has also presented at Converge in Anaheim, California.
-
-Search
-
-Categories
-
-Category
-
-Cybersecurity
-
-News
-
-Incident Response & Threat Intelligence
-
-Blog
-
-Governance, Risk & Compliance
-
-Vulnerability Management & Penetration Testing
-
-Cloud Security
-
-Threat Advisory
-
-GRIT® Blog
-
-Identity & Access Management
-
-X
-
-Recent Posts
-
-CMMC: Understanding the Difference Between a POA&M and an OPA
-
-November 10, 2026
-
-Who Checked the AI Agent’s ID at the Front Door?
-
-November 9, 2026
-
-Introducing the GuidePoint Security Partner Portal
-
-November 6, 2026
-
-Related Resources
-
-View All >
-
-Blog
-
-A 3-Step Path to Achieving CMMC Compliance
-
-May 29, 2026
-
-Read More
-
-SERVICE
-
-Compliance Assessment and Advisory Services
-
-May 14, 2025
-
-Learn More
-
-Datasheet
-
-Compliance Management as a Service"
-0f3c322ed807,0f3c322ed807,2026-11-10 17:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Other/General,Article,CISA Expands Incident Reporting Form While CIRCIA Mandate Waits,https://www.infosecurity-magazine.com/news/cisa-incident-reporting-form-circia/,"More Granular Questions Add ATT&CK Terms The revised form asks whether an incident involved malware, social engineering, hacking techniques or an insider threat","The US Cybersecurity and Infrastructure Security Agency (CISA) has rolled out a revamped cyber incident reporting form that asks more granular questions about incident types and frames observed activity in MITRE ATT&CK terms.
-
-CISA outlined the changes in an announcement published November 9 and the updated web-based questionnaire is available through its Incident Reporting Portal.
-
-The agency said better data quality will help it connect related threat activity into broader trends that would otherwise look like separate incidents. The update draws on community feedback CISA has received over the years.
-
-More Granular Questions Add ATT&CK Terms
-
-The revised form asks whether an incident involved malware, social engineering, hacking techniques or an insider threat. Questions about observed activity now use MITRE ATT&CK, a framework for describing adversary behavior that CISA said is familiar to the cyber community.
-
-The changes are meant to support rapid but thorough threat analysis, according to CISA.
-
-""In the team sport of cybersecurity, one organization's detection is another's protection,"" said Chris Butera, CISA's acting executive assistant director for cybersecurity. ""As the national coordinator for critical infrastructure cybersecurity and resilience, CISA is able to leverage such incident reporting to identify emerging cyber campaigns, warn potential targets, and strengthen the Nation's collective defense.""
-
-For now, only federal civilian agencies are required to report incidents to CISA. The agency encouraged other organizations that experience an incident to report voluntarily, and information they submit can be protected from disclosure under the Protected Critical Infrastructure Information (PCII) Program.
-
-CIRCIA Rule Remains at White House
-
-The update comes as the final rule implementing the Cyber Incident Reporting for Critical Infrastructure Act (CIRCIA) awaits approval. The rule went to the White House for review on October 1 and remains listed as pending.
-
-Read more on CIRCIA: US Critical Infrastructure Braces for Sweeping New Cyber Reporting Rules
-
-Once the rule takes effect, covered critical infrastructure organizations would have to report qualifying cyber incidents within 72 hours of reasonably believing they occurred and ransom payments within 24 hours of making them, according to CISA.
-
-CISA published its proposed CIRCIA rule in April 2024 but missed an October 2025 statutory deadline to finalize it. Many comments on the proposal asked for a narrower scope, less burden and closer alignment with other federal reporting rules, according to CISA's regulatory agenda.
-
-CISA's announcement did not mention CIRCIA or whether the enhanced reporting form would be used under the pending rule."
-b6299f36c58f,b6299f36c58f,2026-11-10 14:30 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Server & Workload Protection; Threat Intelligence,Article,Russia-Linked Turla Hijacks Exchange Servers to Spy on NATO and EU Emails,https://www.infosecurity-magazine.com/news/turla-cereal-exchange-email/,"""On a compromised Exchange server, the most interesting activity is not always the message that arrives in a user's inbox,"" wrote Matias Porolli, the ESET researcher who...","Russia-linked threat group Turla has deployed a new toolset called Cereal on compromised government Microsoft Exchange servers, in one case setting it to pick out emails sent to or from NATO and European Union addresses.
-
-ESET has attributed Cereal with high confidence to Turla, also known as Snake and Uroburos, in research published November 10. The group has been active since at least 2004 and is widely assessed to be part of Russia's Federal Security Service (FSB).
-
-The security company identified two national government victims, one in Kazakhstan and one in Romania. It found no external command-and-control (C2) infrastructure: each compromised Exchange server was co-opted to act as the C2 instead.
-
-Cereal Turned Exchange Into a Collection Point
-
-ESET wrote that the toolset was designed to take commands, run them in memory, map the compromised organization and gather selected messages through a new Exchange email collection module.
-
-Cereal kept its payloads encrypted, received commands as separate .NET assemblies and ran the email collection module inside Exchange's own processes. According to ESET, the toolset paired techniques demanding a deep understanding of Exchange internals with unusual .NET execution methods.
-
-""On a compromised Exchange server, the most interesting activity is not always the message that arrives in a user's inbox,"" wrote Matias Porolli, the ESET researcher who discovered the threat.
-
-ESET's research does not describe how the servers were first compromised, but its white paper and GitHub repository list indicators of compromise.
-
-Government Victims Matched Turla's Regional Focus
-
-Cereal was set to pick out NATO and EU emails at the Romanian victim, found a month after ESET first spotted the toolset in Kazakhstan on November 28, 2025.
-
-ESET wrote that this focus fits long-standing Russian intelligence priorities but may also relate to regional tensions, including Russian drones crashing near or inside Romania since early 2025. For Kazakhstan, it pointed to reported deportations of some Russian exiles since January 2026, suggesting operators may want visibility into Russian dissidents.
-
-Around 70% of the countries Turla has targeted since 2022 have been former Soviet republics or European states once closely aligned with the Soviet Union, based on ESET telemetry.
-
-Read more on Turla: Palo Alto Reveals New Features in Russian APT Turla's Kazuar Backdoor
-
-Cereal was built for long-term, stealthy cyberespionage, ESET concluded. In its assessment, the victims' Exchange servers became collection points, internal execution hubs and cover for Turla's .NET tradecraft, with little left on disk to find."
-fbe270553ef9,9c7d6fd7b52c,2026-11-10 10:35 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Threat Intelligence,Article,"France Blames Iran for Supermarket Fridge Hack, Requests International Arrest Warrants",https://www.infosecurity-magazine.com/news/france-blames-iran-supermarket/,"Laure Beccuau, the Paris Public Prosecutor, said on social media the investigation found links between the October 11 to 12 cyber-attack and the Shahid Kaveh and Shahid...","The recent wave of cyber-attacks targeting refrigeration control systems across 700 supermarkets sites in France was coordinated by Iranian hacking groups, according to French authorities.
-
-Laure Beccuau, the Paris Public Prosecutor, said on social media the investigation found links between the October 11 to 12 cyber-attack and the Shahid Kaveh and Shahid Shoostari groups, two elite offensive cyber units tied to Iran’s Islamic Revolutionary Guard Corps (IRGC).
-
-In a technical attribution notice published on November 9, the French Computer Emergency and Response Team (CERT-FR) said Shahid Kaveh is linked to a range of purported hacktivist groups, including CyberAveng3rs, Soldiers of Solomon, Mr. Soul and Cyber Isnaad Front.
-
-Investigators from the Anti-Criminality Office (OFAC) and the French domestic intelligence service (DGSI) found IP addresses linked to Iran-based endpoints and observed Farsi words in the traces left by the hackers.
-
-Additionally, the techniques, tactics and procedures (TTPs) employed by the attackers were consistent with previous Shahid Kaveh campaigns.
-
-CERT-FR named three leaders of the IRGC and Shahid Kaveh linked to the cyber-attacks.
-
-The Paris prosecutor's office has now opened a judicial investigation into the cyber-attacks and the damage caused.
-
-France Vows to Take Punitive Measures
-
-According to another statement issued by the French government on November 9, Paris intends to take a series of diplomatic and punitive measures in response to the cyber-attacks.
-
-The government announced that it would summon Iran’s Ambassador to France to formally convey its strongest condemnation of the attacks.
-
-It also stated that it would urge its European partners to introduce additional sanctions targeting Iranian individuals and entities allegedly involved in the cyber-attacks against France, as well as other malicious cyber activities.
-
-The French government stressed that it reserves the right to take further measures, both public and undisclosed, should they be deemed necessary and proportionate to respond to the cyber threats.
-
-Frist Nation-State, Sabotage-Focused Cyber-Attack on French Soil
-
-Historically, France has rarely attributed cyber-attacks to a single country, making this move particularly significant.
-
-“This is an unprecedented campaign in terms of its scale and level of aggressiveness, marking the first cyber-offensive campaign carried out purely for sabotage purposes on French national territory,” the French government explained in its statement.
-
-Commenting on the attribution, Gary Barlet, public sector CTO at Illumio, said he is also “impressed” that France is planning to pursue sanctions at a European level.
-
-“It's not yet clear what form those sanctions will take, so that will be interesting to see. But this needs to happen more often. Too often an attack gets publicly called out, there's outrage, and then nothing happens. It sends a message to attackers that the cost of doing this is close to zero,” Barlet added.
-
-In the CERT-FR technical notice, the French Cyber Crises Coordination Center (C4) said this attack added to a series of other incidents that have been attributed to IRGC-linked groups since at least 2020. These include destabilisation campaigns targeting satirical newspaper Charlie Hebdo in 2023 and a French digital display company in 2024, in the context of the Paris 2024 Olympic and Paralympic Games.
-
-This attribution does not include the cyber-attack on the French Blood Service (EFS) that occurred in early November."

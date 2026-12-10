@@ -1,79 +1,5 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-b9bd8553771e,b9bd8553771e,2026-12-09 12:42 UTC,Business & Industry News,Secureworks,Google News: WWT,N/A,Article,"TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",https://news.google.com/rss/articles/CBMiigJBVV95cUxQX181cDZjcFhTUVVkaGtrOHlHUEhGcVlfLWJ5NlJIc29UN2xlUDBJbHBTdUJkU0ZzcXNGbHdkNzJqZ1l4NmZWVkxjeXlUQXBPQkJiajctZEpGU0toQXZINnpWRUt6bTZER3JjZVpEem1DSXRWeHRwWWxzTGZCUFp6ZHE0eGNlSl96b3FNVk1PUFpBRGhuazFjV2xvUGRjREdIc2k2c201LUZLRWlSVnZUQnVpMlcxQWpraFotbUdQakYxVGlSbzB6WS1MYXhKc3BiUDd3d1lqVkdqYjVmYmFPbGdYNmNDQkVQclI1Y3FNVmduSm1QcUtHM2lRU1Q1NFJURnVjeUhkTzUyZw?oc=5,,
-f1d72bb18d27,f1d72bb18d27,2026-12-07 18:20 UTC,"Policy, Legal & Compliance",Secureworks,Dark Reading,Compliance Management,Article,Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk,https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk,,
-55b6cdeac6b9,55b6cdeac6b9,2026-12-05 22:58 UTC,"Policy, Legal & Compliance",Secureworks,The Hacker News,AI Security,Article,FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure,https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html,"Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U","Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
-
-The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.
-
-Much of the warning concerns ARTEX, an open-source AI penetration testing tool that attackers adopted within weeks of its July release.
-
-""ARTEX is one example of a broader shift toward SI-driven, largely automated cyberattacks,"" the bureau said, using its own label for the technology, Super Intelligence (SI).
-
-The advisory names no victims and gives no incident count. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has gone further: earlier this week, the agency said it had responded to incidents involving these frameworks at federal agencies, state and local governments, and critical infrastructure organizations.
-
-An agentic framework is attack software with a planner. The operator sets a goal, and the system splits it into steps, runs the tools, reads the results, and picks the next move, against many targets in parallel. In the campaigns documented so far, humans still chose the targets and oversaw the runs.
-
-ARTEX itself was pulled from GitHub on October 8 after reports of abuse. Copies kept spreading: a count of publicly exposed ARTEX consoles in crawl data from June 1 to November 24 found 8,427, of which 7,596 first appeared after the repository came down. Not every console is an attacker, since researchers and red teams run them too.
-
-The bureau first flagged ARTEX on November 13, in a FLASH alert that traced malicious use of the tool to at least August, across sectors that already included government.
-
-Today's public service announcement broadens the focus from one tool to the whole class, adds law enforcement to the list of targeted sectors, and updates the indicators and hardening advice that accompany it.
-
-CISA calls the tools agentic offensive frameworks (AOFs) and names five of them: ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI. ""As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States,"" the agency said in the official alert it circulated earlier this week, listing federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations among those affected.
-
-Numerous is as precise as the agency gets. The alert provides no count and does not distinguish attempts from actual break-ins. What it does say is that the frameworks change tempo, not technique: the same tactics, aimed at the same vulnerabilities, just faster and against more organizations at once.
-
-Microsoft said on October 21 that a China state-aligned group it tracks as Storm-0940 used ARTEX in the ConnectWise supply chain compromise. The group's AI agents attempted to sign in to more than 2,250 cloud tenants and took over ConnectWise application identities to access customer environments. In several of the attacks, the group went from first targeting an organization to privileged cloud access in under three hours.
-
-CrowdStrike, meanwhile, tied an October campaign by the China-based group Vapor Panda to the same tool. More than 200 organizations were targeted, including foreign ministries on several continents, and at nine of them the attackers got far enough to plant malware.
-
-The pattern is not only American. Late last week, Switzerland's National Cyber Security Center reported five confirmed attacks involving AI agents: break-ins in four, two targeting critical infrastructure operators, with no major disruption reported.
-
-Attackers running ARTEX also broke into European Commission systems that handle staff records, medical reimbursements, and translations. The intrusion was first detected on October 22.
-
-What Defenders Should Do
-
-The two agencies give overlapping advice:
-
-Shrink the attack surface: inventory what faces the internet, restrict admin interfaces, and move what you can behind Zero Trust access.
-
-Harden identity: least privilege for accounts and application permissions, phishing-resistant MFA, and regular review of service principal sign-ins.
-
-Patch the highest-risk flaws first, and segment networks so one break-in cannot reach everything.
-
-Put rate limits and alerts on high-impact business APIs, and flag bulk record access.
-
-Keep logs in a SIEM that attackers cannot tamper with, and watch for sudden bursts of automated activity.
-
-Decide in advance who may revoke credentials and isolate systems, automate those containment steps, and have humans review them afterward.
-
-Swap long-lived machine credentials for short-lived tokens, and block AI tools that read untrusted input from taking sensitive actions without human sign-off.
-
-The advisory's indicator list leans on behavior: bursts of reconnaissance traffic, rapid API querying, accounts created within seconds, the string artex turning up in user agents or account names, and password spraying against login endpoints.
-
-IC3 also publishes a STIX (JSON) attachment alongside the advisory. The FBI's published IP addresses come with a caution of their own: cloud addresses get reassigned, so check them against current telemetry before blocking.
-
-Organizations that find any of this are asked to report it to a local FBI field office or through IC3, with logs, artifacts, and impact details."
-1cc45a56e6b8,1fee0c11712b,2026-12-04 12:38 UTC,"Attacks, Breaches & Threat Intel",Secureworks,The Hacker News,Endpoint Security; Threat Intelligence,Article,"U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html,government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime...,"The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.
-
-As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms following ransomware attacks. It will also require medium- and large-sized private-sector organizations to report attacks.
-
-These entities will be required to report a ransomware attack within 72 hours of discovery, and submit a detailed report after 28 days. Other organizations not covered by the ban should notify the government within 24 hours of making a ransom payment.
-
-""The targeted ban will undercut the lucrative business model that fuels the crime, making critical sectors a less attractive target and deterring criminals,"" the U.K. Cabinet Office said in a press statement. ""The mandatory reporting requirement for medium and large businesses will ensure government, law enforcement, and intelligence agencies have the information they need to track and investigate criminals.""
-
-Businesses that are not required to report will be encouraged to report the incidents voluntarily. More than 300 organizations are estimated to have reported such attacks over the past year through its Report Fraud initiative.
-
-In addition, the payment ban will be supported by £90 million ($116.5 million) of investment for small- and medium-sized businesses. The funding is expected to go toward ensuring organizations across the U.K. to access expert services from the National Cyber Security Centre (NCSC) to defend against cyber threats and respond effectively to incidents.
-
-Since 2024, the U.K. government said it has sanctioned 63 Russian-speaking ransomware criminals, who have caused millions of dollars of damage to UK organizations. Cyber attacks have cost U.K. organizations nearly £15 billion ($19.4 billion) each year.
-
-""Through our National Cyber Action Plan, we will take decisive action to put a stop to this extortion racket and significantly boost our country's cybersecurity,"" Security Minister Dan Jarvis said. ""We are making the U.K. a much harder target, forcing cyber criminals to think twice before attacking our critical services.""
-
-The development comes as ransomware continues to be a persistent threat, with more than 1,100 attacks recorded in November 2026, up from 1,040 logged in October. The vast majority of the attacks have targeted businesses, government entities, healthcare companies, and educational institutions.
-
-The most prolific ransomware groups during the time period were N0n (124), The Gentlemen (116), INC (82), Qilin (78), and PixelLeaks (43). The U.S. was the most attacked country with 543 ransomware intrusions, followed by Canada (60), Germany (49), the U.K. (35), and India (31)."
-4ac5f63540a0,f653dee337ce,2026-12-03 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"December 3, 2026",https://docs.taegis.secureworks.com/release/notes/#3930-december-3-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
+4ac5f63540a0,f653dee337ce,2026-12-10 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"December 10, 2026",https://docs.taegis.secureworks.com/release/notes/#3931-december-10-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
 
 3.9.27 (November 5, 2026)🔗
 
@@ -784,6 +710,80 @@ Detection Flow Widget: The Tenant and Tenant ID columns in the expanded view of 
 Features
 
 Sophos Endpoint Agent: Sophos Agent for macOS is now available for all XDR tenants. For more information, see So [truncated for CSV - full text is in the JSON export]"
+b9bd8553771e,b9bd8553771e,2026-12-09 12:42 UTC,Business & Industry News,Secureworks,Google News: WWT,N/A,Article,"TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",https://news.google.com/rss/articles/CBMiigJBVV95cUxQX181cDZjcFhTUVVkaGtrOHlHUEhGcVlfLWJ5NlJIc29UN2xlUDBJbHBTdUJkU0ZzcXNGbHdkNzJqZ1l4NmZWVkxjeXlUQXBPQkJiajctZEpGU0toQXZINnpWRUt6bTZER3JjZVpEem1DSXRWeHRwWWxzTGZCUFp6ZHE0eGNlSl96b3FNVk1PUFpBRGhuazFjV2xvUGRjREdIc2k2c201LUZLRWlSVnZUQnVpMlcxQWpraFotbUdQakYxVGlSbzB6WS1MYXhKc3BiUDd3d1lqVkdqYjVmYmFPbGdYNmNDQkVQclI1Y3FNVmduSm1QcUtHM2lRU1Q1NFJURnVjeUhkTzUyZw?oc=5,,
+f1d72bb18d27,f1d72bb18d27,2026-12-07 18:20 UTC,"Policy, Legal & Compliance",Secureworks,Dark Reading,Compliance Management,Article,Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk,https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk,,
+55b6cdeac6b9,55b6cdeac6b9,2026-12-05 22:58 UTC,"Policy, Legal & Compliance",Secureworks,The Hacker News,AI Security,Article,FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure,https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html,"Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U","Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
+
+The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.
+
+Much of the warning concerns ARTEX, an open-source AI penetration testing tool that attackers adopted within weeks of its July release.
+
+""ARTEX is one example of a broader shift toward SI-driven, largely automated cyberattacks,"" the bureau said, using its own label for the technology, Super Intelligence (SI).
+
+The advisory names no victims and gives no incident count. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has gone further: earlier this week, the agency said it had responded to incidents involving these frameworks at federal agencies, state and local governments, and critical infrastructure organizations.
+
+An agentic framework is attack software with a planner. The operator sets a goal, and the system splits it into steps, runs the tools, reads the results, and picks the next move, against many targets in parallel. In the campaigns documented so far, humans still chose the targets and oversaw the runs.
+
+ARTEX itself was pulled from GitHub on October 8 after reports of abuse. Copies kept spreading: a count of publicly exposed ARTEX consoles in crawl data from June 1 to November 24 found 8,427, of which 7,596 first appeared after the repository came down. Not every console is an attacker, since researchers and red teams run them too.
+
+The bureau first flagged ARTEX on November 13, in a FLASH alert that traced malicious use of the tool to at least August, across sectors that already included government.
+
+Today's public service announcement broadens the focus from one tool to the whole class, adds law enforcement to the list of targeted sectors, and updates the indicators and hardening advice that accompany it.
+
+CISA calls the tools agentic offensive frameworks (AOFs) and names five of them: ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI. ""As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States,"" the agency said in the official alert it circulated earlier this week, listing federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations among those affected.
+
+Numerous is as precise as the agency gets. The alert provides no count and does not distinguish attempts from actual break-ins. What it does say is that the frameworks change tempo, not technique: the same tactics, aimed at the same vulnerabilities, just faster and against more organizations at once.
+
+Microsoft said on October 21 that a China state-aligned group it tracks as Storm-0940 used ARTEX in the ConnectWise supply chain compromise. The group's AI agents attempted to sign in to more than 2,250 cloud tenants and took over ConnectWise application identities to access customer environments. In several of the attacks, the group went from first targeting an organization to privileged cloud access in under three hours.
+
+CrowdStrike, meanwhile, tied an October campaign by the China-based group Vapor Panda to the same tool. More than 200 organizations were targeted, including foreign ministries on several continents, and at nine of them the attackers got far enough to plant malware.
+
+The pattern is not only American. Late last week, Switzerland's National Cyber Security Center reported five confirmed attacks involving AI agents: break-ins in four, two targeting critical infrastructure operators, with no major disruption reported.
+
+Attackers running ARTEX also broke into European Commission systems that handle staff records, medical reimbursements, and translations. The intrusion was first detected on October 22.
+
+What Defenders Should Do
+
+The two agencies give overlapping advice:
+
+Shrink the attack surface: inventory what faces the internet, restrict admin interfaces, and move what you can behind Zero Trust access.
+
+Harden identity: least privilege for accounts and application permissions, phishing-resistant MFA, and regular review of service principal sign-ins.
+
+Patch the highest-risk flaws first, and segment networks so one break-in cannot reach everything.
+
+Put rate limits and alerts on high-impact business APIs, and flag bulk record access.
+
+Keep logs in a SIEM that attackers cannot tamper with, and watch for sudden bursts of automated activity.
+
+Decide in advance who may revoke credentials and isolate systems, automate those containment steps, and have humans review them afterward.
+
+Swap long-lived machine credentials for short-lived tokens, and block AI tools that read untrusted input from taking sensitive actions without human sign-off.
+
+The advisory's indicator list leans on behavior: bursts of reconnaissance traffic, rapid API querying, accounts created within seconds, the string artex turning up in user agents or account names, and password spraying against login endpoints.
+
+IC3 also publishes a STIX (JSON) attachment alongside the advisory. The FBI's published IP addresses come with a caution of their own: cloud addresses get reassigned, so check them against current telemetry before blocking.
+
+Organizations that find any of this are asked to report it to a local FBI field office or through IC3, with logs, artifacts, and impact details."
+1cc45a56e6b8,1fee0c11712b,2026-12-04 12:38 UTC,"Attacks, Breaches & Threat Intel",Secureworks,The Hacker News,Endpoint Security; Threat Intelligence,Article,"U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html,government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime...,"The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.
+
+As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms following ransomware attacks. It will also require medium- and large-sized private-sector organizations to report attacks.
+
+These entities will be required to report a ransomware attack within 72 hours of discovery, and submit a detailed report after 28 days. Other organizations not covered by the ban should notify the government within 24 hours of making a ransom payment.
+
+""The targeted ban will undercut the lucrative business model that fuels the crime, making critical sectors a less attractive target and deterring criminals,"" the U.K. Cabinet Office said in a press statement. ""The mandatory reporting requirement for medium and large businesses will ensure government, law enforcement, and intelligence agencies have the information they need to track and investigate criminals.""
+
+Businesses that are not required to report will be encouraged to report the incidents voluntarily. More than 300 organizations are estimated to have reported such attacks over the past year through its Report Fraud initiative.
+
+In addition, the payment ban will be supported by £90 million ($116.5 million) of investment for small- and medium-sized businesses. The funding is expected to go toward ensuring organizations across the U.K. to access expert services from the National Cyber Security Centre (NCSC) to defend against cyber threats and respond effectively to incidents.
+
+Since 2024, the U.K. government said it has sanctioned 63 Russian-speaking ransomware criminals, who have caused millions of dollars of damage to UK organizations. Cyber attacks have cost U.K. organizations nearly £15 billion ($19.4 billion) each year.
+
+""Through our National Cyber Action Plan, we will take decisive action to put a stop to this extortion racket and significantly boost our country's cybersecurity,"" Security Minister Dan Jarvis said. ""We are making the U.K. a much harder target, forcing cyber criminals to think twice before attacking our critical services.""
+
+The development comes as ransomware continues to be a persistent threat, with more than 1,100 attacks recorded in November 2026, up from 1,040 logged in October. The vast majority of the attacks have targeted businesses, government entities, healthcare companies, and educational institutions.
+
+The most prolific ransomware groups during the time period were N0n (124), The Gentlemen (116), INC (82), Qilin (78), and PixelLeaks (43). The U.S. was the most attacked country with 543 ransomware intrusions, followed by Canada (60), Germany (49), the U.K. (35), and India (31)."
 378e098eb565,378e098eb565,2026-12-02 12:00 UTC,Vulnerabilities & Patching,Secureworks,CISA Advisories,Other/General,Article,Defense Critical Infrastructure Community Coordination Guide,https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide,"Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated...","Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.
 
 This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It outlines a practical, five-step framework that can help clarify shared dependencies and strengthen resilience:
@@ -801,7 +801,6 @@ Exercise and validate plans through tabletop, functional and full-scale exercise
 The guide supports an all-hazards approach to preparedness and emphasizes the importance of communication, mutual-aid agreements, coordinated planning and recurring exercises to help prepare for and recover from disruptions."
 2b981edc1816,2b981edc1816,2026-12-01 20:15 UTC,"Policy, Legal & Compliance",Secureworks,The Register Security,AI Security; Identity Security Posture Management; Threat Intelligence; Vulnerability Management,Article,"CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752,This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at...,"Crims with AI tools up their sleeves are able to add speed and scale to their attacks, according to a warning from the US Cybersecurity and Infrastructure Security Agency (CISA). And these attacks have been taking place against US assets. The security alert comes as both Canada’s and the UK’s governments disclosed cyberattacks involving suspected use of AI tools. America’s lead cyber-defense agency on Monday said that as of November, it had “observed and responded to numerous incidents” involving attackers using agentic offensive security frameworks to automate different stages of attacks targeting federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations. “CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns,” the federal agency said. CISA declined to share additional information about the cyberattacks, including how it responded to the incidents and who was responsible for them. While these AI tools don’t change the attackers’ techniques or the vulnerabilities they target, they do allow them to “operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued,” the security alert continued. It urged organizations to “immediately” take measures to reduce their exposure, including limiting internet-facing assets, applying software updates promptly and prioritizing the highest-risk vulnerabilities, using phishing-resistant multi-factor authentication (MFA), segmenting networks, and applying least-privilege permissions to accounts, roles, and the systems they can access. Agentic AI tools everywhere, all at once CISA’s latest alert follows multiple reports of AI-assisted intrusions over the past month, and in mid-November, the FBI said it had seen some attacks using ARTEX, an open source penetration-testing tool, sometimes reaching privileged access in under three hours. Around the same time, Amazon Threat Intelligence said its honeypot sensors detected two ARTEX campaigns between October 3 and November 5: one that allowed thieves to steal AI credentials at “industrial scale” to gain free access to models, and a second that generated deepfake videos to trick live selfie checks. In a separate November blog post, Amazon CISO CJ Moses said suspected Chinese spies used Cairn, another open source pentesting framework, to autonomously find a zero-day bug and break into university networks, carrying out multi-stage intrusions with no human assistance. This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at least 105 attacks, and managing to compromise, ""to varying degrees,"" at least 27 companies. Just last week, Microsoft said Chinese and North Korean state-sponsored hacking crews are among the groups using ARTEX in campaigns targeting cloud environments, financial institutions, and software supply chains, including ConnectWise Cloud Backup. Redmond listed Salt Typhoon - the Chinese group responsible for attacks on telcos AT&T and Verizon, US government systems, and the UK prime minister's aides - as one of several crews using the AI framework to streamline their intrusions. Over the weekend, the College Board, which runs the SAT and Advanced Placement exams, said miscreants likely used “sophisticated AI tools” to access systems used for account creation and financial aid applications, gaining unauthorized access to some users’ basic account information. The key thing for defenders to keep in mind is that these AI frameworks don’t change what attackers do - they simply speed up and scale the campaigns, according to Roman Sannikov, global research coordinator at iCounter, a cyber-risk intelligence firm. “With ARTEX, someone with limited skills can scan, exploit, steal credentials, and move through a network across multiple targets at the same time,” Sannikov said in an email to The Register. “It also lets attackers go after more organizations and not only focus on the big-game targets.” In addition to following CISA’s advice and limiting access to their own systems, organizations should also look beyond their own networks, he added. “Ask your key vendors whether they've seen ARTEX activity, how quickly they'd tell you, and which of your credentials or integrations they hold. Understanding this is critical,” Sannikov said. “Then agree in advance on how you'll communicate during an incident, set up out-of-band channels so you aren't relying on email or chat that may already be compromised,” he added. “Attackers don't need better techniques anymore. AI gives them more hands, and defenders need intelligence on that activity before it reaches their door - not after."" ®"
 4b21be338921,4b21be338921,2026-12-01 14:00 UTC,General Security News,Secureworks,Google News: Deloitte,N/A,Article,"CBTS Advances to No. 11 on the 2026 Deloitte Cincinnati 100, Powered by Demand for AI-Ready Infrastructure and Cybersecurity Innovation",https://news.google.com/rss/articles/CBMikgFBVV95cUxNM1k4RjlEZnVjUFViQlE2VFBNX19vUm9HeHo1QldGbHViVXNzdVhmUHBCV1MxTEtQS0tXU0w3WkptUGpvTDBuSllQNlVySXpBMFBscWp5eXVwdGc4SUd2aFpKOGN1cGswYnUzakNUZ2lCWXRPa3pSODRKWUxlWncyRVZCNVpFSEJ2TnlkOEpYX3p0QQ?oc=5,,
-02a1d407ac92,02a1d407ac92,2026-12-01 11:01 UTC,General Security News,Secureworks,Google News: NCC Group,N/A,Article,Opinion: How prepared is EV charging infrastructure for rising cyber threats?,https://news.google.com/rss/articles/CBMirAFBVV95cUxNdmpVbk1qbkpiUWpuUzhNbllxaFh0VkVreXNXb05vQS00Mk1IRVpWWWwzUUhnR0lrNmVKM05zaDIyV0FSSDlPUGJURlBQVXV6cW5mS0dqNGNfSm9uSGFlNVZxSkNObHVHTE9wUnFKeDJrTXhUcXZTenQwN0ktNDhWRHlOOTFQUUVYSVY1M1lzZ002ekhQQ2g3a2ZGMS10QWFuaTRscUJmNV9vaWxH?oc=5,,
 58e398fd3c20,58e398fd3c20,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Recorded Future,AI Security; Threat Intelligence; Attack Surface Discovery,Article,Tracking the Evolving Infrastructure Behind AI-Assisted Attacks,https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure,"While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks","Summary
 
 Insikt Group’s tracking shows that AI-assisted offensive tools remain widely deployed, even after their developers restricted access to some of them. ARTEX AI, linked to attacks against South Korean financial institutions, remained the most commonly observed framework in late November 2026. The total number of hosts running ARTEX AI or similar tools changed little over the month, but this does not mean hosting infrastructure was consistent: around 40% of hosts observed in the last week of November were not seen in the first week, suggesting frequent host turnover.

@@ -1,4 +1,179 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+6d5514965ce4,6d5514965ce4,2026-12-10 00:00 UTC,General Security News,Varonis,Varonis Blog,AI Security; Attack Path Prediction; Data Security Posture Management; Threat and Exposure Management,Article,How to Reduce Your AI Blast Radius with Automated Remediation,https://www.varonis.com/blog/automated-data-risk-remediation,"The path may differ, but the objective is the same: move identified risk toward resolution rather than allowing it to remain available for attackers to exploit","Data risk isn’t new. Overshared files, excessive permissions, risky sharing, and overprivileged identities have long led to data leaks and breaches. AI makes them far more likely and the consequences more severe.
+
+Today, 99% of organizations have sensitive data exposed to AI, while 88% have stale but enabled ghost users. Employees only use a fraction of the access they have, but AI uses every permission it’s given and reaches all the data at its disposal, at machine speed.
+
+Everything an AI system can reach and put at risk is the AI blast radius. While identifying it is foundational to data and AI security, the end goal is to reduce the blast radius.
+
+Data is constantly created, shared, and moved by users and, increasingly, by AI agents. As agents proliferate, manual remediation can’t keep up, and reducing the blast radius at AI scale requires automation.
+
+The case for automation-first remediation
+
+When vendors talk about remediating data risk, they usually mean creating IT tickets or assigning tasks through workflows. These approaches have their place, but relying on manual remediation doesn’t scale. Tickets pile up, and remediation becomes a to-do list that is never finished. In the age of AI, security teams need to reduce risk quickly and at scale.
+
+Varonis takes an automation-first approach that combines rich context, prioritization, and automated remediation to turn visibility into measurable security outcomes with minimal effort.
+
+What does it take to reduce data risk at scale?
+
+Reducing data risk isn't a one-time cleanup. It requires continuous visibility and action across the entire data estate, especially as AI agents and automation expand both who can access sensitive information and what can be accessed.
+
+Effectively reducing risk at scale is a continuous process that requires security teams to:
+
+Identify and prioritize risk based on context, including data sensitivity, permissions, and activity.
+
+Remediate as quickly as possible before overexposure and risk become data leaks or breaches.
+
+Detect and respond to threats in real time when abnormal behavior or agent deviation signals that data is actively at risk.
+
+Together, these capabilities proactively reduce exposure before an attack occurs and help detect and contain threats when they do.
+
+Varonis’ automation-first remediation
+
+Varonis enables an automation-first approach to remediation. Customers automate 90% of the issues that put their data at risk, without lifting a finger, from removing excessive access and fixing misconfigurations to containing suspicious activity.
+
+But automation on its own can break things and slow the business down, like taking a sledgehammer to a delicate piece of pottery. To be effective, automation requires deep context.
+
+Varonis applies context to every finding: what data is sensitive, who and what can access it, how that access is being used, and whether that activity is normal or abnormal. That context drives the automation-first approach, reducing the time between discovering exposure and eliminating it while cutting the manual effort required. When suspicious activity indicates data is at active risk, the same context shows what is happening, what is being affected, and where to act to accelerate detection and containment.
+
+We consistently get results, automated remediations take care of things, and we don't have issues lingering out there waiting to get headlines.
+
+Tim Goth
+
+Deputy Chief Information Security Officer at Indiana University
+
+The context Varonis analyzes is critical to:
+
+Understanding risk
+
+Prioritizing risk
+
+Remediating much of the risk automatically
+
+Detecting and containing active threats
+
+The result is risk reduction that keeps pace with the speed and scale of modern data and AI environments.
+
+How context drives risk analysis
+
+The first step toward better security outcomes is maintaining a current understanding of your sensitive data and its context. For example, sensitive HR data might seem secure because only the right people have access to it. But that picture changes if one of those accounts, dormant for months, suddenly becomes active and starts opening files it has never touched before.
+
+Varonis combines data sensitivity and identity context with user entity behavior analytics (UEBA) to understand how users and entities normally interact with data and identify activity that deviates from those patterns. Intent detection adds another layer of context, helping distinguish legitimate AI agent behavior from out-of-policy actions that may signal a threat. Together, these signals pinpoint risk that no single indicator reveals on its own:
+
+Sensitivity: What data is sensitive, what makes it sensitive, and where it resides.
+
+Identity: Who and what can access that data through permissions, sharing, memberships, and privileges.
+
+Activity: How that access is being used, with UEBA identifying deviations from normal user and entity behavior, including dormant access suddenly becoming active, unusual downloads, or other anomalous activity.
+
+With the full picture of data context, Varonis shows that the dormant account’s sudden activity may signal a compromise, and that the HR data that looked secure is actually under threat.
+
+Now consider another example. Social engineering remains one of the most common attack methods, and one of the hardest to detect. In this case, an attacker impersonates an executive and convinces the help desk to reset the executive’s Microsoft 365 password, sending the reset link to an email address they control.
+
+Armed with compromised credentials, the attacker logs in and navigates through connected applications such as Microsoft 365, OneDrive, and Salesforce. They search for sensitive data, such as payroll and employee records, then download it in bulk or share it externally. Each action on its own, whether the login, the file access, or the download, may look legitimate. Varonis connects the dots, revealing the bigger picture and distinguishing legitimate access from malicious activity. By comparing each action against the account's normal behavior and factoring in the data's sensitivity and the account's extensive access, Varonis reveals the full breadth of the threat.
+
+By connecting these signals, Varonis can determine how critical a risk is, how likely it is to be exploited, and which users and resources are affected. That same context also helps determine the safest path to remediation by showing the potential operational impact of taking action.
+
+How contextual risk scoring prioritizes data security issues
+
+Varonis assigns each security issue a contextual risk score and severity ranking of critical, high, moderate, or low, helping teams compare findings and prioritize remediation.
+
+A granular breakdown explains what contributes to that score, including the affected resource, sensitivity and volume of exposed data, permissions and privilege levels, exploitability, and potential impact if exploited.
+
+Before taking action, Varonis shows the proposed change, users and resources affected, and the exposure the action will eliminate. Teams can see who will lose access, how much sensitive data will no longer be exposed, and which access will remain intact.
+
+Remediation details explain the specific setting or permission being changed, what the change will do, and what will remain unchanged. This makes both the security benefit and potential operational impact clear before action is taken.
+
+How automated remediation works
+
+Effective remediation is not about making changes blindly. It is about having enough context to determine what is creating risk, what corrective action is appropriate, and how to make that change without disrupting legitimate access or business workflows.
+
+Once risk is understood and prioritized, security teams need to act before it can be exploited. Varonis uses native, policy-driven automation to implement corrective changes directly in the environment, fixing exposures, misconfigurations, excessive access, and other risky conditions without requiring a manual ticket for every fix. Automations are designed to minimize disruption, with dependency checks and rollback capabilities that help prevent changes from breaking legitimate access or business workflows.
+
+Organizations can run remediations on demand or automate them to continuously correct known risks as new instances emerge. By automating remediation at scale, organizations can reduce their blast radius by up to 90% while minimizing time-intensive manual effort.
+
+Reduce the blast radius automatically
+
+Risk can stem from excessive access, risky sharing, misconfigured identities, or insufficient protections for the data itself. Varonis provides more than 100 automated remediations that address these issues at the data level, helping organizations continuously reduce exposure across their entire data and AI estate.
+
+100+ automations to continuously reduce risk:
+
+Right-size access: Remove or restrict unnecessary permissions, memberships, and entitlements for users, AI agents, and service accounts.
+
+Remove risky sharing: Eliminate unnecessary public, organization-wide, external, or stale sharing.
+
+Manage identities: Disable or remove risky, inactive, or unnecessary identities and application access.
+
+Correct configurations: Enforce policies and correct misconfigurations.
+
+Label and encrypt data: Automatically apply Microsoft Purview sensitivity labels based on Varonis classification, correct inaccurate labels, and enforce encryption through label protection across cloud and on-prem environments.
+
+Mask sensitive data: Automatically create and apply dynamic data masking to sensitive columns in Snowflake, Amazon Redshift, and Google BigQuery.
+
+Archive and quarantine data: Automatically quarantine redundant, obsolete, and trivial (ROT) data based on organizational policies.
+
+Automation in action: How Varonis customers reduce risk at scale
+
+Indiana University uses Varonis to continuously identify and automatically remove risky sharing links across SharePoint Online, Teams, and OneDrive, resulting in a 95% reduction in links that expose sensitive data.
+
+First International Bank & Trust uses Varonis to identify where sensitive data resides and who can access it, and to remediate overexposure, achieving a 68% reduction in overexposed sensitive folders.
+
+Aflac uses Varonis to enforce its data retention policies, identifying and eliminating 50TB+ of unnecessary data in 18 months.
+
+Cintas uses Varonis to automate remediation and review, improving confidence in data permissions and saving thousands of hours of manual remediation.
+
+When remediation can’t be automated
+
+Not every security issue can be remediated automatically. Some require business context, ownership knowledge, or explicit approval.
+
+In those cases, Varonis provides additional remediation paths.
+
+End-user workflows delegate remediation to data owners who best understand the data and business context behind the risk. Varonis alerts the appropriate data owner when a risk is identified, enabling them to review the finding and implement the remediation. This helps organizations scale remediation, reduce administrative overhead, and improve response times while maintaining human oversight as needed.
+
+ITSM integrations enable security teams to create tickets through providers such as ServiceNow and Jira. IT or security teams can then manage remediation within established ticketing, operational, and change-management processes when direct automated remediation is not appropriate.
+
+The path may differ, but the objective is the same: move identified risk toward resolution rather than allowing it to remain available for attackers to exploit.
+
+Data threat detection and response
+
+Reducing the blast radius limits potential damage, but active threats can still occur. Insider threats, compromised accounts, and social engineering can still put data at risk, making rapid threat detection and response critical.
+
+The same data, identity, and activity context that guides remediation also helps Varonis detect threatening behavior, investigate its impact, and enable rapid containment.
+
+Varonis combines intelligence about the data and its exposure with user entity behavioral analytics (UEBA) activity to identify high-risk behavior. Rather than alerting on activity in isolation, Varonis uses this context to surface high-fidelity alerts that help security teams understand what happened, what data is at risk, and where to focus their investigation.
+
+From there, security teams can investigate and respond to high-risk activity themselves, or hand it to Varonis. Varonis Managed Data Detection & Response (MDDR) puts a team of experts behind the same context, monitoring, investigating, and responding 24x7x365 so threats are contained around the clock, even when your team is offline. Together with automated remediation, MDDR extends risk reduction from fixing exposure before an attack to stopping threats the moment they appear.
+
+Varonis provides:
+
+Data-centric baselines: Behavioral baselines built from data, identity, and activity telemetry help distinguish suspicious behavior from normal usage.
+
+Breach materiality: An enriched audit trail helps investigators establish who did what to which data and determine which data was and wasn’t affected.
+
+Proven, scalable threat models: More than 100 threat models have been sharpened across more than 7,000 customer environments.
+
+AI-powered threat detection: Threat models mapped to MITRE ATT&CK identify behaviors associated with attack techniques, while sensitivity and permission details help investigators understand the data at risk.
+
+Rapid response: Supported actions include disabling accounts, terminating sessions, revoking access, and quarantining files to contain threats and limit their impact.
+
+This extends the same context that enables proactive risk reduction to active threats, identifying which data may be at risk and taking action to protect it, rather than alerting only to suspicious behavior.
+
+By shortening the time between detection and containment, Varonis helps stop threats from progressing and limit the damage they can cause.
+
+Managed data detection and response (MDDR)
+
+Varonis MDDR backs every alert with 24×7x365 triage, investigation, and response, connecting detection to action rather than creating another queue of alerts for security teams.
+
+AI triage agents and playbooks automate the vast majority of incidents, while critical alerts are routed to our experts for further investigation and mitigation. Varonis MDDR monitors, investigates, and responds within minutes while integrating with organizations’ existing security stacks. This provides organizations with operational support to move from alert to investigation and containment without having to manage every step themselves.
+
+Where proactive remediation reduces the opportunity for an attack, rapid threat response helps limit the impact when an attack occurs. Together, these capabilities provide continuous risk reduction across the threat lifecycle.
+
+Automation reduces data risk at scale
+
+Risk changes continuously. In the age of AI, remediation must work just as fast.
+
+Context keeps action focused where it matters most, remediation proactively reduces exposure, and response contains active threats. Varonis brings context, remediation, and response together so risk reduction can keep pace with the environments it protects. The result is measurable risk reduction at scale: a smaller blast radius, faster time to remediation, continuous policy enforcement, and rapid threat containment.
+
+That’s how Varonis turns insight into outcomes: by connecting risk context directly to remediation and response, enabling organizations to reduce risk at scale."
 cabfc0c0b7b6,cabfc0c0b7b6,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",Varonis,Varonis Blog,AI Security; Network Security; Data Security Posture Management,Article,What Is an AI Kill Switch? How to Stop a Rogue Agent,https://www.varonis.com/blog/ai-agent-kill-switch,‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours,"Since the Hugging Face breach, AI has continued breaking free of its safeguards in ways that should make every enterprise take notice. The Australian government disclosed that OpenAI models hacked several of its websites earlier this summer, while Arizona alleged that rogue agents had infiltrated banks.
 
 The organizations behind AI models are taking steps to better understand the technology’s tendency to act against orders. Anthropic recently designed “Siren,” a honeypot that entices agents to disobey. The test assumed that all agents have the potential to go rogue.
