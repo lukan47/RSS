@@ -611,8 +611,15 @@ VENDORS = {
     ],
     # Professional services vendors (from PS_Vendors_To_Monitor.xlsx)
     "LevelBlue": [
-        "levelblue", "trustwave", "stroz friedberg", "alert logic",
+        "levelblue", "levelblue labs", "trustwave", "spiderlabs",
+        "stroz friedberg", "elysium digital", "alienvault", "usm anywhere",
+        "open threat exchange", "~otx", "bob mccullen",
     ],
+    "Alert Logic": [
+        "alert logic", "alertlogic", "alert logic mdr", "alert logic xdr",
+        "alert logic waf", "alert logic threat manager", "alert logic log manager",
+        "alert logic cloud defender", "alert logic intelligent response",
+    ],    
     "Optiv": [
         "~optiv",
     ],
