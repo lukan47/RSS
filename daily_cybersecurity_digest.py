@@ -1656,7 +1656,7 @@ def classify_modules(article: dict) -> list[str]:
 STORY_WINDOW_DAYS = 7      # two articles can only belong to one story if published this close together
 STORY_GAP_DAYS = 4         # a gap longer than this inside a group starts a new story
 TRENDING_DAYS = 7
-TRENDING_POOL = 9          # stories kept for the carousel (shown three at a time)
+TRENDING_POOL = 10          # stories kept for the carousel (shown three at a time)
 TRENDING_MIN_SOURCES = 3
 _STORY_STOP = frozenset(
     "a an the and or for of in on at to is are was were be been have has had with from by as its not but this that over after new says said via how why "
