@@ -1,4 +1,67 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+0a790638b50f,747ae08aa600,2026-12-10 06:58 UTC,Vulnerabilities & Patching,Cato Networks,Cato Networks Blog,Server & Workload Protection; Vulnerability Management; Cloud IPS,Article,Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers,https://www.catonetworks.com/blog/nemesiis-exploitation-attempts-in-the-wild-target-iis-web-servers/,The critical vulnerability (CVSS 9,"Executive summary
+
+Microsoft disclosed and patched NemesIIS on December 8, 2026. The critical vulnerability (CVSS 9.8) lets a remote attacker execute code on an unpatched, vulnerable server with a single HTTP request and no login. The crafted request path can inject code into what classic ASP.NET compiles at runtime, giving the injected code the web application’s privileges. Default IIS installations can be exposed when classic ASP.NET is enabled on an affected .NET Framework version. See Microsoft’s technical guidance.
+
+Public exploit code appeared around disclosure, and exploitation was reported in the wild. Cato CTRL observed requests that tested for code execution, attempted to launch commands, and sought to download additional payloads. We found no evidence of successful exploitation in the Cato customer traffic we reviewed. Cato IPS is blocking matching attempts on inspected traffic where the applicable policy is set to Block.
+
+Business risk
+
+A vulnerable IIS server can give an attacker a foothold into public websites, customer portals or internal business applications. Depending on the application’s privileges, an attacker could disrupt service, alter web content, or access email, documents and back-end data. Exposure varies by product, configuration and patch level. OpenAI’s lab testing found that the Exchange Server configuration it tested allowed unauthenticated execution, while the SharePoint Server configuration required an account with permission to add or edit site content. Check the affected .NET Framework versions and updates for each deployment.
+
+Cato CTRL insights
+
+Request patterns matched public proofs of concept associated with Searchlight, dinosn, um3b0shi and SwiftSecur, alongside custom variants. Observed User-Agent examples included NemesIIS-Killworld-Go/1.0, research.hadrian.io and chariot, as well as NemesIIS variants ending in -poc and -weaponized.
+
+Observed payload behavior
+
+What the request attempted
+
+Execution validation and host identification
+
+Set a response marker, return a nonce, or report the server’s machine name.
+
+Command execution
+
+Pass commands in headers such as X-C or X-Cmd, invoke Windows shell or .NET process APIs, and in some cases return command output.
+
+File and runtime probing
+
+Read files from the ASP.NET worker context or inspect application cache and runtime state.
+
+Second-stage delivery
+
+Use PowerShell downloaders, including encoded commands, to fetch and run additional scripts. Other requests attempted to download suspected backdoors and offensive tools.
+
+Follow-on discovery and file writes
+
+Look for proof files, databases or backups, or write files to the IIS webroot.
+
+Many source IPs, numerous URI variants and repeated payload changes point to automated adaptation of public proofs of concept and exploitation attempts at scale. Some customer accounts received requests from dozens or hundreds of distinct source IPs.
+
+Cato CTRL insights on request geography
+
+Source IPs geolocated to the United States accounted for 30.3% of all reviewed requests, followed by Ireland (10.4%) and Switzerland (3.8%). Attackers can route requests through proxies, VPN endpoints or compromised hosts, which can mask their location. Figure 1 shows the distribution by source country.
+
+Figure 1. Source-country distribution of observed exploitation attempts.
+
+AI and exploitation activity
+
+The coordinated disclosure account describes AI assistance in discovering the flaw, assessing exposure and testing temporary protections. Some flows Cato CTRL reviewed carried a ClaudeBot/1.0-style User-Agent, which could reflect crawler traffic or spoofing.
+
+Additional Public Reporting
+
+CISA added NemesIIS to its Known Exploited Vulnerabilities catalog on December 9 and set December 12 as the remediation deadline for covered U.S. federal agencies. The California Cybersecurity Integration Center said in its December 9 advisory that it had received reports of active exploitation affecting government and education organizations.
+
+The Canadian Centre for Cyber Security published affected-version and remediated-build details. CERT-EU recommends prioritizing internet-facing IIS servers for patching and rotating ASP.NET machine keys and other secrets where exposure cannot be ruled out.
+
+Cato protection
+
+Cato has deployed the NemesIIS signature through its cloud-delivered IPS. It is blocking matching attempts on inspected traffic where IPS policy is set to Block. Apply Microsoft’s update promptly, starting with internet-facing IIS systems, and restart as directed. See the Cato security update. Figure 2 shows where Cato IPS intercepts matching requests in the Cato SASE Cloud.
+
+Figure 2. Cato IPS blocks matching requests at the PoP when policy is set to Block.
+
+The post Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers appeared first on Cato Networks."
 c5ef5d532074,c5ef5d532074,2026-12-08 03:35 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security; Data Security Posture Management; Mobile Security; Network Security,Article,Cato AI Gateway controls and secures AI apps and agents from one place,https://www.catonetworks.com/blog/cato-ai-gateway-controls-and-secures-ai-apps-and-agents-from-one-place/,"Applications can only use the models IT approves, and provider keys stay in the gateway, so apps hold no key an attacker could steal and use","AI used to be a chat app employees opened in a browser tab. Today, teams also build AI into their own apps and agents, from a support assistant that answers customer questions to an agent that reconciles invoices overnight.
 
 In many organizations, each of those apps calls its model provider directly, with its own API key. Costs are spread across provider invoices with no link to a team or a person.

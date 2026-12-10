@@ -1,4 +1,81 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+6c877a365622,6c877a365622,2026-12-10 14:39 UTC,"Policy, Legal & Compliance",,Bleeping Computer,Data Security Posture Management; Threat Intelligence,Article,"ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/,""" While ShinyHunters originally claimed to have exploited a new zero-day vulnerability in Oracle PeopleSoft, the FBI subsequently said the breach stemmed from a third-party...","The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher.
+
+The information comes in a December 9 letter from House Judiciary Committee Ranking Member Jamie Raskin to FBI Director Kash Patel, demanding that he testify before Congress by the end of the year over two cybersecurity breaches at the agency.
+
+In September, ShinyHunters told BleepingComputer that it had breached the FBI's systems through its FBIJobs.gov recruitment portal before moving laterally into FBI-managed AWS GovCloud infrastructure.
+
+The threat actors claimed they stole between 2TB and 3TB of data, including information on current and former FBI employees, job applicants, and other internal records.
+
+Data samples shared with BleepingComputer and other media outlets confirmed that the breach exposed employee information, including home addresses, sensitive job assignments, and information about employees' family members.
+
+Raskin's letter provides new details on the breach's scope and the sensitive government records compromised in the attack.
+
+""In a report to Congress, the FBI stated that the personal information of at least 100,000 people has been compromised and warned that the total number will likely be significantly higher,"" reads Raskin's letter.
+
+""This information includes personnel records of FBI agents and other federal, state, and local law enforcement officers. It also includes the security clearance investigation materials of White House personnel, federal judges, and congressional staff.""
+
+While ShinyHunters originally claimed to have exploited a new zero-day vulnerability in Oracle PeopleSoft, the FBI subsequently said the breach stemmed from a third-party contractor-managed platform that failed to install a security update.
+
+According to Raskin, Oracle released a security update in June, and the Cybersecurity and Infrastructure Security Agency (CISA) ordered federal agencies to patch the vulnerability within three days.
+
+However, while the FBI and its contractor took the vulnerable systems offline, they restored them a month later using a different version of the software that remained vulnerable.
+
+The vulnerability was not patched until after the FBI discovered the breach, according to the letter.
+
+Raskin also said that tens of thousands of affected individuals had yet to be notified of the breach when the FBI briefed Congress weeks after the incident.
+
+Since the breach, the FBI has stepped up efforts to dismantle ShinyHunters, with multiple arrests and detentions linked to suspected members of the extortion group.
+
+In late September, a suspected ShinyHunters member known as ""Rey"" was reportedly detained in Jordan and began cooperating with the FBI and international law enforcement agencies.
+
+In October, Patel announced the arrest of another suspected ShinyHunters co-conspirator, with later reports linking the arrest of Canadian cybersecurity executive Edward Dubrovsky to the investigation.
+
+FBI denies breach cover-up
+
+The letter also mentions a separate cyberattack disclosed in November that targeted the FBI's National Crime Information Center (NCIC).
+
+The NCIC is an FBI-operated database used by law enforcement agencies across the United States to share information about wanted and missing persons, outstanding arrest warrants, stolen vehicles and firearms, protection orders, and other criminal justice records.
+
+The database, which contains more than 18 million records, police officers routinely use during traffic stops, criminal investigations, and background checks.
+
+While the FBI has not publicly disclosed how threat actors breached the system or the extent of the intrusion, Raskin alleges that Patel instructed FBI personnel not to document the investigation in writing.
+
+""The Committee has learned that, instead of ensuring a thorough investigation, you instructed FBI personnel not to put anything in writing about the investigation,"" the letter reads.
+
+""You have similarly limited the FBI’s disclosures to law enforcement entities affected by the hack, including state and local agencies and U.S. Attorneys’ Offices.""
+
+There is currently no indication that the NCIC breach is connected to ShinyHunters or the September attack.
+
+In response to questions from BleepingComputer, the FBI pointed to a statement posted on X denying that it had concealed information about the incident.
+
+""Mr. Raskin may be misinformed but the FBI is statutorily required to inform Congress of incidents like this - and we did so BEFORE the mandated timeline. This FBI did not hide ANYTHING,"" the FBI posted on X.
+
+However, the FBI did not specifically address the allegations that Patel instructed personnel not to document the NCIC breach investigation or limited disclosures to affected law enforcement agencies.
+
+The FBI also did not answer BleepingComputer's questions regarding the current number of individuals impacted by the ShinyHunters breach, the compromise of security clearance investigation materials, or whether all affected individuals have since been notified.
+
+Raskin is demanding that Patel appear before the House Judiciary Committee by the end of the year to explain how the breaches occurred, who was affected, and what measures the FBI is taking to prevent similar incidents.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Nestlé investigates cyberattack claimed by two hacking groups
+
+Woolworths discloses data breach affecting up to 14 million Australians
+
+Binance denies data breach after alleged ShinyHunters claims
+
+Harvard University data breach exposed info of 851,000 accounts
+
+Northflank security breach leads to abuse of customers' AI API keys"
 2121db7a2cbd,2121db7a2cbd,2026-12-10 17:04 UTC,"Policy, Legal & Compliance",Anthropic,Malwarebytes Labs,AI Security,Article,Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday,https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday,The announcement came days after Anthropic and its rival OpenAI briefed the US government on weaknesses their unreleased models had found in some of the cryptography that...,".kadence-column496732_2aff5e-54 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column496732_2aff5e-54{position:relative;}@media all and (max-width: 1024px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -3997,6 +4074,7 @@ daa2b04ada48,daa2b04ada48,2026-12-01 12:00 UTC,"Policy, Legal & Compliance",,NCS
 Late on Monday, Anthropic published four papers referring to discoveries made by frontier AI, related to cryptography, including a theoretical advance in the analysis of one of the mathematical problems underpinning standardised post-quantum cryptography.
 
 While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA. The research presents a theoretical quantum attack, but the resources needed to turn this into a practical cryptographic attack are enormous and far beyond the capabilities of any realistic future computer.Our advice to organisations remains unchanged.They should continue preparing to migrate to post-quantum cryptography in line with our recommended timelines, including a focus on 2031 for migrating high-priority systems and services. It remains vital to mitigate the future threat quantum computers pose to existing public key cryptography.Organisations should ensure their business plans reflect the investment needed for this transition. This includes developing clear visibility of their data, assets and suppliers, work that will deliver wider cyber security benefits as well as helping to manage the quantum threat.Cryptographic agility should also be an important part of this transition. Organisations designing and managing their own systems should ensure they can readily implement cryptographic changes and other security updates as technologies and threats develop."
+416b1ccd82f6,416b1ccd82f6,2026-11-30 08:00 UTC,"Policy, Legal & Compliance",SonicWall,Google News: SonicWall,Data Security Posture Management,Article,Marquis Data Breach Settlement Reached: No Claims Yet,https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDFYcjhwTEV1X2RvQS1GQ2tOWVFuc0JiY1V6Z2xSWm94VGFSZDIzNG55UVN2UWo4dE91aWdxbFlsZzJERTFEMng1d3VrM0NxdFRDNGFQUFBkWVlkeEZwTVZFWWk4UHBIQno5VTZXNlFfd0sySGJFb2VXTGRldjViZjQtUnBjYVZZN2cwS1J6bTdua2ZuT3BhUi1Dd3dDeWIw?oc=5,,
 01037f8fa2d9,01037f8fa2d9,2026-11-26 10:30 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Compliance Management; Data Security Posture Management,Article,Home Office Reprimanded After GDPR Failure at the Border,https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/,"“Our investigation found the Home Office introduced a new system without ensuring staff had a clear, effective process for reporting and correcting inaccurate personal...","A major data integrity failure in a new UK border control system led to people being wrongly detained, the country’s data protection regulator has revealed in a reprimand for the government.
 
 The Information Commissioner’s Office (ICO) reprimanded the Home Office after finding infringements of Articles 5(1)(d) and 25(1) of the UK GDPR and sections 38(1) and 56(1) of Part 3 of the Data Protection Act 2018.
@@ -4971,118 +5049,3 @@ CyAS has been developed in partnership with Cyber Oversight Bodies, including re
 The scheme will initially operate as a Minimum Viable Product (MVP), enabling the NCSC to test demand, refine the methodology and build confidence before moving towards a fuller operating model.
 
 You can find a full list of assured service providers on the schemes ‘Find a Provider’ page."
-d17e4eb1ac99,d17e4eb1ac99,2026-11-10 21:30 UTC,"Policy, Legal & Compliance",,CyberWire Daily,Network Security; Server & Workload Protection; Threat Intelligence; Vulnerability Management,Podcast,The next name on CISA's door.,https://www.thecyberwire.com/podcasts/daily-podcast/2675/notes,"The streamlined questionnaire collects more granular incident data—categorizing intrusions across malware, social engineering, and insider threats—while integrating the MITRE ATT&CK framework to align observations with known adversary techniques. While only civilian federal agencies face mandatory reporting...","Palantir’s CISO gets the nod for CISA. Tehran takes the rap for sabotaging European grocery freezers. Russia’s Turla turns victim Exchange servers into passive spy hubs. Barracuda battles actively chained gateway zero-days. Vanderbilt grapples with a BYOD ransomware outbreak. CISA rushes patches for critical IBM and SignalWire flaws, while revamping its national incident portal. ENISA tracks the EU’s cyber maturity gap. Cryptographers debate whether AI will crack modern encryption. Our guest is Duncan Greatwood, CEO at Xage Security, discussing the cybersecurity problem you can’t patch away. Chinese AI labs set up shop in Silicon Valley's backyard.
-
-Today is Tuesday November 10th 2026. I’m Dave Bittner. And this is your CyberWire Intel Briefing.
-
-Trump nominates Palantir’s CISO to lead CISA.
-
-The White House has tapped private-sector defense experience to take the helm at CISA.
-
-President Trump nominated Michael LoSapio, chief information security officer at Palantir Technologies, to lead the Cybersecurity and Infrastructure Security Agency. The nomination was sent to the Senate on November ninth and awaits confirmation. If approved, LoSapio will succeed acting director Nick Andersen as the agency’s Senate-confirmed leader.
-
-LoSapio brings over twenty years of systems engineering, cloud infrastructure, and cybersecurity experience to the role. At Palantir, he directed defenses against sophisticated nation-state adversaries, following earlier infrastructure roles at SingleStore and high-performance computing engineering at New York University.
-
-The nomination was announced in an official statement from the White House.
-
-CISA upgrades incident reporting portal with MITRE ATT&CK taxonomy.
-
-CISA is revamping how organizations report cyber incidents, leaning on standardized frameworks to turn disparate breach alerts into actionable national intelligence.
-
-The Cybersecurity and Infrastructure Security Agency rolled out an updated reporting form on its Incident Reporting Portal. The streamlined questionnaire collects more granular incident data—categorizing intrusions across malware, social engineering, and insider threats—while integrating the MITRE ATT&CK framework to align observations with known adversary techniques. While only civilian federal agencies face mandatory reporting requirements under FISMA, CISA urges all critical infrastructure operators to voluntarily submit disclosures.
-
-Standardizing intake across public and private sectors enables analysts to spot broader adversary campaigns faster, proving that one enterprise's early detection can secure an entire ecosystem.
-
-Details were announced in an official agency release citing CISA’s Chris Butera.
-
-ENISA charts EU cyber maturity amid AI and infrastructure threats.
-
-The European Union is taking stock of its collective cyber defenses, and while overall maturity is climbing, the regional threat ecosystem refuses to stand still.
-
-According to ENISA’s biennial State of Cybersecurity in the Union report, the bloc averaged 71.5 points out of 100 on its 2026 Cybersecurity Index. Executive Director Juhan Lepassaar credited robust supply chain governance and research initiatives, but cautioned that recent disruptions—including cyber incidents hitting industrial refrigeration systems—spotlight persistent operational gaps. The assessment also identified uneven incident response capabilities among national CSIRTs alongside an expanding global cyber skills shortage.
-
-While legislative frameworks like the NIS2 Directive push baseline compliance, operational realities diverge as frontier artificial intelligence accelerates automated vulnerability discovery and ideologically driven hacktivism dominates incident volume.
-
-ENISA published the report in cooperation with the European Commission and the NIS Cooperation Group under Article 18 of the NIS2 Directive.
-
-Western officials link Iranian cyber unit to European supermarket sabotage.
-
-State-sponsored cyber sabotage has crossed into everyday retail operations across Europe, spoiling tens of millions of dollars in food.
-
-French officials, backed by American investigators, have tied a wave of cyber incidents affecting supermarket freezers and refrigerators across at least six European nations to Shahid Kaveh, an offensive cyber unit linked to Iran’s Islamic Revolutionary Guard Corps. In France alone, actors remotely altered temperatures at over seven hundred supermarkets, forcing units into defrost cycles and triggering fires and equipment failures. The Paris prosecutor is now pursuing international arrest warrants for the group's leadership.
-
-Targeting internet-accessible industrial control systems reveals a deliberate pivot toward low-complexity, high-impact civilian disruption, testing Western infrastructure resilience well beyond conventional military targets.
-
-French Foreign Minister Jean-Noël Barrot announced the attribution during a G-7 gathering in Paris, while U.S. and European agencies continue ongoing investigations.
-
-Cryptographers debate whether AI advances could unravel modern encryption.
-
-While cybersecurity planners have spent years preparing for quantum decryption, a nearer-term challenge may be arriving from artificial intelligence.
-
-Advances in machine learning are accelerating mathematical discoveries, prompting some researchers to question whether algorithmic shortcuts might unravel the foundational math securing modern encryption. Johns Hopkins cryptographer Matthew Green points to recent breakthroughs in theoretical computer science, while Ethereum creator Vitalik Buterin has called for the industry to proactively develop “post-AI cryptography.”
-
-However, other leading voices urge restraint. Coinbase head of cryptography Yehuda Lindell contends that current post-quantum algorithms are resilient, arguing that speculative panic is premature and that artificial intelligence is just as likely to help defend and harden existing cryptographic primitives.
-
-At stake is the core premise of modern digital trust: if computational shortcuts render previously intractable mathematical problems solvable, upgrading legacy protocols before adversaries exploit them becomes a race against time.
-
-Attackers chain Barracuda ESG flaws for root access in targeted attacks.
-
-Barracuda Networks is urging administrators to patch immediately as threat actors actively target two critical vulnerabilities in its Email Security Gateway appliances.
-
-Tracked as CVE-2026-116606 and CVE-2026-111560, the flaws allow attackers with access to an appliance's administrative interface to bypass authorization controls and execute arbitrary commands with root privileges. While patched last week, Barracuda confirmed on Monday that attackers are already exploiting the chained flaws against a limited number of customer environments. Several other Barracuda products, including its Load Balancer and Web Application Firewall, share the command injection vulnerability.
-
-Securing perimeter email gateways remains a priority for enterprise defense, especially given past nation-state campaigns that weaponized edge appliances for persistent espionage.
-
-Turla deploys stealthy ""Cereal"" malware targeting Exchange servers.
-
-Russian state-sponsored operators are turning victim email servers into their own operational infrastructure.
-
-ESET Research has detailed ""Cereal,"" a sophisticated, modular .NET malware toolkit attributed to the Russian threat group Turla. Deployed against national government bodies in Kazakhstan and Romania, the malware eliminates dedicated external command-and-control servers. Instead, a passive backdoor listens for incoming malicious web requests disguised as legitimate Outlook Web Access and ActiveSync traffic. Another module, CerealBox, injects directly into Exchange's transport service, in-memory hijacking existing mail handlers to filter and stage messages involving NATO and European Union addresses.
-
-By operating entirely within legitimate enterprise processes and unmanaged .NET image caches, the campaign evades traditional network defenses while weaponizing mission-critical servers as long-term intelligence collection hubs.
-
-Vanderbilt University investigates a cyberattack claimed by BYOD ransomware.
-
-Vanderbilt University is actively responding to a significant cybersecurity incident affecting campus devices, enterprise systems, and cloud infrastructure.
-
-University officials instructed students, faculty, and staff on Monday to power down institutional hardware, disconnect from campus Wi-Fi, and alert IT to suspicious behavior. While the university has not officially confirmed the specific nature of the intrusion, the relatively new BYOD ransomware gang claimed responsibility on its data leak site. The group claims to have encrypted databases and exfiltrated research files alongside personal records for over one million individuals.
-
-Targeting major academic research hubs underscores how rapidly evolving ransomware operations threaten both critical intellectual property and sensitive community data.
-
-CISA adds actively exploited IBM and SignalWire bugs to KEV catalog.
-
-CISA has added critical vulnerabilities affecting IBM Aspera Faspex and SignalWire FreeSwitch to its Known Exploited Vulnerabilities catalog.
-
-Both flaws carry CVSS scores of 9.8. The Faspex bug permits authorization bypass for full administrative takeover, while the FreeSwitch defect enables arbitrary command execution via crafted SIP messages. Mandated under Binding Operational Directive 26-04, federal civilian agencies must apply vendor patches within three days.
-
-Rapid cataloging of these flaws underscores federal urgency to seal network-accessible enterprise tools before widespread automated exploitation takes hold.
-
-Stick with us after the break where we are joined by Duncan Greatwood, CEO at Xage Security, discussing the cybersecurity problem you can’t patch away. And….
-
-On our Industry Voices segment, I sat down with Duncan Greatwood, CEO at Xage Security, discussing the cybersecurity problem you can’t patch away. Here’s our conversation.
-
-If you enjoyed this conversation be sure to check out the show notes for the full interview.
-
-Chinese AI labs set up shop in Silicon Valley's backyard.
-
-Chinese AI companies are taking their talent search straight to Silicon Valley, hoping to recruit the researchers who helped make American AI labs dominant.
-
-MiniMax, Moonshot, and ByteDance are expanding their U.S. hiring efforts, targeting engineers with experience at companies like OpenAI and Anthropic.
-
-But there's a problem. American AI researchers are expensive, with top talent commanding compensation packages exceeding a million dollars annually. Chinese companies generally have smaller budgets, and researchers often prefer working on cutting-edge American models.
-
-There's also the matter of work-life balance. China's notorious “996” schedule—nine to nine, six days a week—is apparently not a particularly compelling recruiting perk.
-
-ByteDance is reportedly offering substantially higher compensation to compete, but money isn't everything.
-
-Meanwhile, Washington's restrictions on Chinese access to advanced technology could eventually extend to talent recruitment.
-
-For now, Chinese AI companies can open offices in Silicon Valley. Convincing Silicon Valley's engineers to join them is another matter.
-
-And that’s the CyberWire.
-
-For links to all of today’s stories, check out our Daily Briefing at the cyberwire dot com.
-
-We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing world of cybersecurity. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes or send an email to cyberwire@n2k.com
-
-N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original music by and sound design Elliott Peltzman. Our contributing host is Maria Varmazis. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening."

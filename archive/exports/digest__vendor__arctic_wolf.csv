@@ -708,6 +708,82 @@ Because the guidance comes from the security operations partner customers alread
 Legal Disclaimers
 
 This post reflects the author’s views as of the publication date and contains forward-looking statements and opinions about technology trends. Actual outcomes may differ based on attacker behavior, customer environments, and broader market and regulatory developments."
+8e1c70b7d5a3,8e1c70b7d5a3,2026-12-03 19:58 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security,Article,How SwarmView Provides Visibility into the Agentic SOC,https://arcticwolf.com/resources/blog/how-swarmview-provides-visibility-into-the-agentic-soc/,"In the Arctic Wolf® Portal, SwarmView™ shows Aurora® Managed Detection and Response (MDR) customers how the agentic security operations center (SOC) reached each conclusion","In the Arctic Wolf® Portal, SwarmView™ shows Aurora® Managed Detection and Response (MDR) customers how the agentic security operations center (SOC) reached each conclusion. Admins can see which AI agents contributed to an investigation, what each agent concluded, how confident each agent was, and when a human expert stepped in.
+
+Why Admins Need Proof, Not Just Outcomes
+
+AI plays a large role in scaling fast, reliable security operations. Triage, enrichment, and investigation run in seconds, often before an analyst gets involved. That speed helps, but it can create a trust gap. When a finding lands, admins want to understand and validate the findings. What did the system decide? Why did it decide that? Did a person review the result?
+
+Many AI security tools ask for trust without showing their work. Admins then face two poor options. They can accept the outcome on faith, or they can rebuild the investigation by hand across other tools. Neither option produces a timely, definitive answer.
+
+The problem grows with scale. An admin may oversee many automated decisions each week, and reviewing each one from raw telemetry is not practical. Admins need a way to audit the path of each decision quickly, so human attention goes to the cases that need it most.
+
+How SwarmView Shows Each Step of an Investigation
+
+SwarmView gives admins a view into the Swarm of Experts behind every decision. The Swarm Orchestrator coordinates specialized agents, and each agent handles a defined task.
+
+A row of metrics reports investigation volume and the percentage of investigations the agentic SOC resolved. A ticker shows recent activity across the organization so admins can see the latest cases.
+
+Each case in the Recent Investigations pane can be illustrated with step by step detail. The left panel highlights which agents and telemetry contributed to the analysis, any recommendation for human review, the current case status, and the initial AI triage time.
+
+The flowchart shows the path the case took. In this example, the Swarm Orchestrator first checked the customer’s historical cases to confirm that no existing pattern or precedent applied. It then enlisted the Triage Agent to prepare a case for potentially malicious behavior. The Triage Agent worked with the Process Agent to collect logs, and those logs were passed to the Investigation Agent. Using the available telemetry, the Investigation Agent confirmed malicious behavior and engaged an analyst to alert the customer.
+
+For each step, a panel on the right will reveal the duration, a confidence score, a summary, the agent actions, and the entities involved.
+
+Easy To Use for Admins
+
+Admins control how much detail they see. Turning on detail adds context to each box in the flowchart. Grouping consolidates the actions taken by the Swarm Orchestrator and the analyst in the loop, which shortens a long case into fewer steps. Arrows in the right panel advance through the flowchart one step at a time, so admins do not need to click each box to follow the sequence.
+
+The layout stays consistent across cases. The same metrics, panels, and step-level confidence scores appear in every investigation, so admins learn one view and apply it everywhere. The Overview page and the Action Center remain available for any existing workflows. SwarmView adds visibility without replacing the tools admins already use.
+
+SwarmView will reflect a variety of steps and actions based on the organization and investigation. Other examples might include agents recommending response actions, referring cases to human experts, closing cases based on customer context, and identifing false positives. Each of those decisions carries the same record of agents, conclusions, and confidence, so admins can check the reasoning on any case in the queue.
+
+See the Work for Yourself
+
+SwarmView gives Aurora MDR customers a clear record to review before they act on an AI-driven decision. Trust in AI comes from evidence, and SwarmView provides that evidence on every case. Admins can see how AI contributes to each investigation, validate the reasoning, and know when human experts step in."
+8065fa630e40,8065fa630e40,2026-12-03 18:53 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,Compliance Management; Data Security Posture Management,Article,Accessing and Analyzing Security Telemetry with Arctic Wolf’s Data Explorer,https://arcticwolf.com/resources/blog/unlocking-security-insights-with-arctic-wolf-data-explorer/,Some managed detection and response (MDR) providers share findings but leave customers without an easy way to examine the underlying data,"Security operations teams face a large volume of telemetry. Turning that data into answers takes time, and many teams struggle to apply it well. Traditional security information and event management (SIEM) platforms require tuning, maintenance, and ongoing care. Some managed detection and response (MDR) providers share findings but leave customers without an easy way to examine the underlying data.
+
+Technical security leaders need full visibility into the signals behind each detection. They also want to avoid the operational load of running their own log analytics platform. Arctic Wolf® Data Explorer addresses that gap.
+
+Our Aurora® Superintelligence Platform ingests, processes, and analyzes trillions of events per week from agents, sensors, and integrated security tools. We use that enriched data to deliver Aurora MDR, and our Agentic SOC relies on it to validate threats, investigate incidents, and remediate issues. Data Explorer is the self-service search and reporting experience, an add-on to Aurora MDR. It gives customers direct, flexible access to their parsed, analyzed, and raw data in the Arctic Wolf Portal.
+
+Search in Plain Language
+
+Natural Language Query lets you type a question in plain English instead of learning menus or query syntax. You can start with a suggested prompt or write your own. Results include a summary of the findings and a visualization of activity over time. You can add more charts, choose which columns to show, sort by column, and filter results by value.
+
+When a query is useful, save it or move it into the Query Builder. From there, you can change the logic, data range, criteria, groups, and rules. The Aurora Security Assistant icon takes you back to Natural Language Query at any time, and the grid icon opens the Query Builder.
+
+Build Precise Queries
+
+The Query Builder gives you point-and-click access to your telemetry. Filter parsed, analyzed data by fields such as process name, IP address, event type, or source log. Combine conditions with AND and OR operators and nested rule groups. Pattern-based and range-based options help you narrow results with precision. You can also focus your search with the Log Source Selector to find the right data and the fields that matter.
+
+Widgets and tables let you review detailed records and summarize them with counts and averages. You can refine results with advanced filters and add visualizations directly in the portal, export the results or use the search to create custom dashboard widgets.
+
+Investigate with Aurora Query Language
+
+Aurora Query Language (AQL) is a pipe-based query language for customers who prefer to write queries directly. It offers regex templates, organized by category and searchable by keyword as a starting point. You can edit any template to fit your investigation. Documentation links at the top of the page cover Data Explorer fields and AQL syntax, operators, and predicates.
+
+Search Raw Logs and Traffic Flow Data
+
+Data Explorer includes raw log access, which expands visibility beyond alerts and summaries. Searches start with a log source selection along with a date range. From there, templates are available, or you can write your own query.
+
+Raw log access supports forensics, application troubleshooting, compliance reviews, threat validation, and historical analysis. Teams can use it to understand normal behavior, spot anomalies, and evaluate changes over time.
+
+Save, Report, and Alert
+
+Saved queries give teams repeatable investigation patterns. Self-service custom dashboards and reports can combine those widgets for operational, security, and audit needs. Share those views with stakeholders who need answers fast.
+
+Custom alerts keep teams informed about activity or conditions that matter to their environment. Flexible data retention options let you choose how much data you can access based on operational, audit, or compliance requirements.
+
+Troubleshoot Operational Issues
+
+Data Explorer is not limited to threat investigation. Because we parse a wide range of security-related logs, it also supports everyday operational troubleshooting. The Aurora Agentic SOC is already monitoring suspicious login behavior. Data Explorer lets your team validate and expand on that insight. It speeds up operational troubleshooting and reduces back-and-forth between IT and security teams.
+
+Summary
+
+Data Explorer gives your team visibility into security activity without the overhead of running a SIEM platform. It turns enriched data and raw logs into answers for threat investigation, operational troubleshooting, and audit questions. It also gives you a shared investigation surface for working with our security teams, who continue to manage detection and response.
+
+To see Data Explorer in action, watch the demo video:"
 3c0c9b80708f,3c0c9b80708f,2026-12-02 20:26 UTC,Product & Roadmap,Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; Vulnerability Management; AI Security; Endpoint Security,Article,Aurora® Adaptive Threat Protection is Now Generally Available,https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/,"Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability...","Built to meet the moment, with AI-powered intent detection that is designed to disrupt attacks mid-flight and reverse them
 
 Ask a security practitioner how the work feels right now. You won’t hear fear. You’ll hear that they’re overwhelmed. Alerts are arriving faster than anyone can read them, new exploits are being published every day, and patching is getting even harder because the velocity at which vulnerabilities are discovered is accelerating. So too is the rate of innovation in the threat landscape. Simply put, exploits land before the patches ship. On top of all that, the budget to do something about it hasn’t moved.
@@ -1242,6 +1318,45 @@ Arctic Wolf Tech Den
 Arctic Wolf Blog
 
 Legal disclaimer: Attribution reflects Arctic Wolf Labs’ assessment as of the report period and may evolve with new evidence. References to threat actor identity, nexus, and intent are analytical judgments, not statements of legal fact. This alert is provided for informational purposes only and does not constitute a guarantee of detection or prevention. Defensive effectiveness varies by environment, configuration, and available telemetry."
+6d58b33ed68c,6d58b33ed68c,2026-12-02 18:36 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,Mobile Security,Article,Managing Security Operations from Anywhere with the Arctic Wolf Mobile App,https://arcticwolf.com/resources/blog/managing-security-operations-from-anywhere-with-the-arctic-wolf-mobile-app/,It surfaces summaries first and lets admins drill into details only when a detail matters,"Security operations do not stop when an admin leaves the office. An investigation can open during a board meeting, and a critical patch can need approval during a customer visit. Waiting for a laptop to review these items slows the response, and in security, time matters. The Arctic Wolf® Mobile app gives admins mobile access to key views from the Aurora® Superintelligence Platform, so they can stay informed and act from anywhere.
+
+Why Admins Need Security Visibility on the Move
+
+Admins often need time-sensitive answers. They want to know whether an investigation is still open, whether a support request needs a reply, and whether a risk score has changed. Getting those answers takes much longer when an admin must go to the office or log in to a workstation.
+
+Visibility gaps create real risk. If telemetry stops flowing from a source, an admin may not notice until a later review. If a high-priority vulnerability waits for approval, the patch window can close before anyone acts. A mobile view keeps these signals in front of admins when they are away from their desks.
+
+The Arctic Wolf Mobile app is built for these moments. It surfaces summaries first and lets admins drill into details only when a detail matters. Who is it for? It is designed for admins who oversee security operations and need timely access to investigations, tickets, risk exposure, and telemetry health.
+
+How the Mobile App Puts Investigations and Tickets in Reach
+
+The app opens to the activity page. By default, it lists current, open investigations, so admins see what needs attention first. Support tickets and tasks are available from the same area, and admins can switch between them to find the item they need.
+
+Icons in the top right corner let admins filter and sort each list. An admin can narrow a list to a specific status or reorder it to match their workflow. There is also an option to open a new support request. An issue can be logged the moment it appears, rather than after the admin returns to a desktop.
+
+Selecting an incident opens its summary. From that view, admins can reassign the ticket to another team member or close it when the work is complete. Those actions keep ownership clear, even when the team works across different schedules.
+
+Admins also need context to make good decisions. From the incident view, they can open the Aurora Security Assistant. The assistant provides further insight and background on the incident, so admins can decide on next steps without switching tools. The result is a direct path from notification to action, all within one app.
+
+Risk, Monitoring, and Reports on the Go
+
+Customers with Aurora Exposure Management will also have a risk tab that summarizes their exposure. The tab shows high-level risk information and an overview of the top risks. Selecting a risk reveals the detail, including what the risk is, which assets it affects, and the recommended remediation. Admins can review that context before they decide whether a change needs immediate attention.
+
+For customers with the Resolve add-on, patching is also a self-service capability of the app. Admins can apply a patch immediately, or schedule a deployment with customizable options. That flexibility lets them respond to urgent exposures right away and plan routine changes around maintenance windows.
+
+The monitoring view shows the status of Arctic Wolf telemetry sources. Admins can see the health of each category and open the supporting details to find where a source needs attention. Telemetry gaps can hide problems, so this view keeps source health visible between formal reviews.
+
+The reports tab gives mobile access to every delivered PDF report. Admins can download reports and share them with team members. That makes it easier to brief leadership or align a team after a review.
+
+For multi-tenant organizations, the app includes a customer switcher. Tapping the customer name at the top of the screen opens a list of related organizations. Admins can view the parent account and each child account from one place, which keeps oversight consistent across the business.
+
+Get Started and Watch the Demo
+
+The Arctic Wolf Mobile app is available in the Apple App Store and on Google Play. It supports English, French, and Japanese, so teams can work in the language they prefer. Download the app to access investigations, tickets, risk, monitoring, and reports from anywhere.
+
+Seeing the app in action is the fastest way to judge its value. Watch the demo to witness these workflows in action.
+
+This blog may include forward-looking statements. These reflect our current views and are subject to change. They are not guarantees, and actual results may vary."
 ccaf74b5461d,ccaf74b5461d,2026-12-01 15:00 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Data Security Posture Management; Identity Security Posture Management,Article,"Meet the New Arctic Wolf Portal, Built for the AI Era",https://arcticwolf.com/resources/blog/meet-the-new-arctic-wolf-portal-built-for-the-ai-era/,Expanded Identity Threat Detection and Response (ITDR) Integrations Identity remains a primary attack path,"It’s never been harder to be a security practitioner. Organizations are being flooded with what feels like a tsunami of AI headlines and new risks while being asked to support their own organization’s safe use of AI. They must simultaneously protect their organization from AI, while also helping their organization leverage AI.
 
 The new Arctic Wolf® Portal helps them do both. It’s launching today, and it’s built to be fast and trustworthy. Alongside many usability and experience improvements, it introduces two marquee features we think customers will love. One helps you trust the AI working on your behalf. The other shows you the AI your employees already use.
@@ -1456,162 +1571,3 @@ Before Cyber Week begins, retailers should focus on controlling who and what can
 Retailers should remember that the fundamentals have not changed. Visibility, identity security, continuous monitoring, and tested response processes remain the foundation of resilience. What has changed is the speed at which attackers can operate.
 
 Arctic Wolf’s recent incident response data and Agentic Security Operations research suggest adversaries are increasingly using automation and AI to scale familiar attack techniques. As a result, organizations need the ability to detect, investigate, and respond at machine speed while maintaining human oversight of critical decisions. The most likely Black Friday threats remain account takeover, phishing, payment fraud, malware, and business-logic abuse, but AI is making those attacks faster, easier to scale, and harder to distinguish from legitimate activity."
-5898ab80ebe4,5898ab80ebe4,2026-11-25 22:43 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,Identity Security Posture Management; Email and Collaboration Security; Endpoint Security; AI Security,Article,Black Friday Cyber Threats — Part One: Consumers,https://arcticwolf.com/resources/blog/black-friday-cyber-threats-part-one-consumers/,"Fraud, credential theft, malware delivery, and social engineering all benefit when attackers can blend into trusted experiences and exploit moments when people are moving quickly","For millions of consumers globally, Black Friday creates exactly the kind of environment cybercriminals look for when assessing their targets, which is urgency, high transaction volume, and people clicking links, tracking packages, and hunting for deals. Rather than introducing new threats, Black Friday amplifies four risk categories that security teams already contend with year-round:
-
-Fraud and impersonation: Fake retailers, brand-spoofing sites, fraudulent advertisements, delivery messages, and account-support scams remain the most immediate consumer threats.
-
-Credential and session theft: Phishing, account takeover, and information-stealing malware can expose retail accounts, payment information, email, loyalty balances, and authenticated browser sessions.
-
-Malware delivery: ClickFix and fake CAPTCHA techniques can turn shopping, coupon, and delivery lures into endpoint compromise.
-
-Automated and agentic activity: Retailers must distinguish legitimate customers and authorized shopping agents from inventory bots, account-abuse automation, and fraud infrastructure.
-
-AI amplifies this environment in two different ways: 1. AI can improve the quality, localization, and scale of fraudulent content and 2. Shopping agents can shorten the path from product discovery to payment.
-
-Recent incident response data suggest attackers are operating at a level of speed and scale that many organizations have not previously encountered. Arctic Wolf’s Aurora Incident Response team experienced its busiest month on record in October 2026, with cases from organizations not protected by Arctic Wolf rising 78%, as well as network intrusion cases, including ransomware, rising 96% compared with previous months in 2026. Those trends point to a threat environment where adversaries are using automation and AI to make established attack techniques more efficient, more targeted, and easier to deploy at scale.
-
-As transaction volume rises and shoppers make faster decisions, phishing, impersonation, credential theft, and account-takeover activity become more likely to blend into normal behavior. Black Friday therefore serves as a useful case study in how modern cyber threats evolve. Attackers do not always need new techniques. They often achieve greater impact simply by combining trusted brands, social engineering, automation, and AI to exploit predictable moments of consumer urgency.
-
-Threats to Consumers
-
-1. Fake stores, impersonation, and payment fraud
-
-Consumers remain most likely to encounter fraudulent retailers, counterfeit products, deceptive advertisements, phishing messages, and false delivery notifications. The immediate objectives are usually to obtain payment, harvest credentials, collect personal information, or redirect the victim to another scam.
-
-The large increase in overall fraud losses does not establish an equivalent increase in shopping fraud. FBI data shows that investment, business email compromise, and support fraud produced considerably higher losses than non-delivery and credit card fraud in 2025. The key takeaway is that online shopping fraud remains highly relevant during Black Friday, not that it is driving the overall increase in reported fraud losses.
-
-2. ClickFix and fake CAPTCHA malware delivery
-
-Some holiday scams may be looking for far more than payment information. One technique defenders are watching closely is ClickFix, a social engineering tactic that presents what appears to be a legitimate CAPTCHA, browser error, document issue, or verification step. Instead of solving a problem, the victim is instructed to copy, paste, and run a command through PowerShell, Windows Run, Command Prompt, or Terminal, effectively launching the attack themselves. Arctic Wolf has tracked the technique across multiple campaigns, including a ClickFix campaign that used an obfuscated PowerShell loader to facilitate malicious activity, a fake CAPTCHA lure delivering PsyloStealer, and the FileFix delivery method used to distribute Interlock RAT.
-
-The approach is effective because it blends into everyday online activity. During Black Friday and the holiday shopping season, attackers have no shortage of believable scenarios to work with. A fake shopping site might ask visitors to verify they are human before accessing a limited-time sale, claim a browser extension is required to activate a coupon, or display a message saying a package tracking page, invoice, or payment verification process cannot continue until a quick troubleshooting step is completed. Those instructions ultimately direct the victim to run a command that can install malware or provide attackers with access to credentials, sensitive files, or enterprise systems.
-
-While there is no specific reporting showing a surge in ClickFix activity tied directly to Black Friday, the technique has become an increasingly common part of the threat landscape. The success of campaigns such as those documented in Arctic Wolf’s ClickFix, PsyloStealer, and FileFix investigations demonstrates how easily threat actors can disguise malicious requests as routine troubleshooting steps. The volume of holiday shopping, package tracking, promotional emails, and payment-related activity during the season creates even more opportunities to hide those requests inside workflows that users already trust.
-
-3. Account takeover and information theft
-
-Compromised email accounts can enable attackers to reset passwords, intercept order confirmations, redirect deliveries, and identify other linked financial services. Stolen browser cookies and authentication tokens can further extend access by allowing attackers to hijack authenticated sessions and, in some cases, bypass password-based controls.
-
-Black Friday increases the practical value of compromised retail accounts because they may contain:
-
-Stored payment methods
-
-Loyalty points and rewards
-
-Gift-card balances
-
-Order histories
-
-Saved delivery addresses
-
-Active authenticated sessions
-
-4. AI-assisted social engineering
-
-AI-generated text, images, advertisements, and fictitious profiles allow scammers to produce polished, localized campaigns rapidly across brands, countries, products, and delivery providers. Social media provides a high-volume distribution channel for this content: nearly 30% of consumers reporting a fraud loss in 2025 said the scam began on social media, and shopping scams accounted for more than 40% of those reports, per the FTC. The FBI has also documented criminals using generative AI to create fictitious profiles, targeted messages, celebrity endorsements, and counterfeit-product promotions at scale.
-
-Consumers should therefore rely less on writing quality as a trust signal and more on behavioral indicators:
-
-Unexpected urgency
-
-Extreme discounts
-
-Pressure to leave an official platform
-
-Requests for cryptocurrency, gift cards, or bank transfers
-
-Unfamiliar merchant domains
-
-Requests to install software or browser extensions
-
-Instructions to paste commands into system tools
-
-5. Personal shopping agents
-
-Personal AI agents can now browse products and complete portions of the transaction process. According to Stripe, Meta’s Muse can check out at more than one million Link-enabled businesses and can use a single-use virtual card elsewhere. The consumer is required to approve each transaction total, and Muse does not receive the underlying payment details.
-
-Payment controls like these reduce credential exposure. Approving a transaction amount doesn’t by itself confirm the consumer is buying from the intended merchant or getting the intended product. A consumer could approve the expected amount while failing to recognize an impersonation site, counterfeit item, manipulated listing, or fraudulent seller.
-
-Fraud, credential theft, malware delivery, and social engineering all benefit when attackers can blend into trusted experiences and exploit moments when people are moving quickly. The most effective scams rarely depend on sophisticated technical exploits. Instead, they rely on convincing users to trust a familiar brand, click a timely message, approve a transaction, install software, or follow instructions that appear legitimate. AI is making those interactions more polished and easier to scale.
-
-Organizations focused on protecting customers and reducing cyber risk can strengthen their security posture by combining user awareness with continuous monitoring, threat detection, and incident response capabilities that help identify and contain threats before they become significant security events.
-
-As attackers increasingly use automation and AI to accelerate established tactics, security operations must operate with greater speed, visibility, and context. Arctic Wolf helps organizations improve cyber resilience through the Aurora Superintelligence Platform, which combines human expertise with AI-driven security operations, threat intelligence, and incident response to help security teams detect, investigate, and respond to threats faster. With the Aurora Agentic SOC extending security operations through autonomous and human-guided workflows, organizations are better positioned to keep pace with an increasingly fast-moving threat landscape.
-
--Justin Moore, Director of Adversary Operations, Arctic Wolf"
-0380dea2adeb,0380dea2adeb,2026-11-20 19:07 UTC,"Attacks, Breaches & Threat Intel",Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; AI Security; Email and Collaboration Security; Vulnerability Management,Article,Incident Response at Machine Speed: What Black October’s Record Case Volume Reveals About Today’s Threat Landscape,https://arcticwolf.com/resources/blog/incident-response-at-machine-speed-what-black-octobers-record-case-volume-reveals-about-todays-threat-landscape/,"Organizations are also rapidly adopting AI tools, integrations, and services of their own, expanding the attack surface that their adversaries could exploit","The scale and severity of cybersecurity activity in October 2026 was unprecedented. Arctic Wolf Aurora Incident Response handled 78% more non-Arctic Wolf customer cases than the average month, and sophisticated network intrusion incidents, including ransomware, for non-Arctic Wolf customers rose by 96%, accounting for nearly all of the growth. Attackers aren’t just more active. They’re more dangerous.
-
-But given how quickly the threat landscape is changing, October being our busiest month on record for our Aurora Incident Response team isn’t an anomaly, but rather the start of a new normal.
-
-With a growing volume of disclosed vulnerabilities and the speed with which attackers are exploiting them, defenders should not expect conditions to become less demanding anytime soon.
-
-As we saw from the PHP2Shell and Java4Shell disclosures that dominated recent headlines, attackers appear to be using AI to research targets, identify vulnerabilities, create phishing lures, and run campaigns at a scale that wasn’t possible just a few months ago. Organizations are also rapidly adopting AI tools, integrations, and services of their own, expanding the attack surface that their adversaries could exploit. Together, these behaviors are contributing to a higher volume of incidents and creating more opportunities for attackers to gain access.
-
-From AI-Enabled Attackers to AI-Enabled Malware
-
-But it’s not just AI adoption, or using AI to develop threat tactics and techniques, that is creating this frictionless environment for attackers. Malware itself is starting to use AI during attacks. Rather than carrying all of its instructions from the start, some malware now includes a lightweight loader that reaches out to an LLM for guidance while it runs. In Arctic Wolf’s malware samples we analyzed, we observed Large Language Model (LLM) API calls during execution, showing that AI is increasingly becoming part of the attack chain itself, not just a tool attackers use beforehand.
-
-Today, these uses are relatively simple. We’ve seen malware use LLMs to generate file names, customize payloads, and create convincing social engineering messages on demand. But the same approach could evolve to support more advanced capabilities, such as adapting to security controls, tailoring attacks to specific victims, or helping attackers navigate an environment after initial access.
-
-That creates a challenge for defenders. Traditional malware detections focus on what’s stored on disk, which means they can miss logic delivered in real time through an AI service. In order to build resilience against these kinds of AI-embedded malware, defenders need to monitor runtime behavior more closely, including unexpected processes making outbound connections to LLM platforms or AI APIs. This requires organizations to have full visibility into their environment.
-
-AI has already changed the threat landscape by making sophisticated attacks easier to pull off. Techniques that once required deep expertise are now within reach for a much wider range of attackers, and those attackers can operate at a faster pace and larger scale than ever before. October’s incident data reflects that shift.
-
-For our non-Arctic Wolf customers, business email compromise (BEC) incidents remained relatively steady, but more complex attacks surged. Ransomware cases rose by 77%, pre-ransomware cases rose by 55% and network intrusion incidents as a whole rose 96%.
-
-These advances suggest that as more threat actors gain access to advanced capabilities, organizations are facing a growing volume of serious and potentially damaging attacks. Thankfully, we have insight into who these newly resource-enabled attackers are targeting, how they’re tailoring their attack patterns, and which threat groups are the most active.
-
-More Attackers, More Opportunities for Compromised
-
-The attack patterns observed in October reflect the reality that social engineering, external remote access, and exploitation of internet-facing systems were the most common attack vectors in Aurora Incident Response engagements. AI is helping attackers make these techniques more effective. Phishing messages can be personalized in seconds. Reconnaissance that once took days can be completed in minutes. Attackers can scan large portions of the internet for vulnerable systems and quickly focus their efforts on organizations that appear easiest to compromise.
-
-The ransomware groups most frequently observed in October included Akira, Qilin, INC, DragonForce, and Settra.1 Organizations across legal services, manufacturing, real estate, software development, and financial services accounted for the largest share of incident response cases. These industries continue to attract attacker attention because of the sensitive data they manage, the operational disruption they can suffer, and the financial leverage they often present during an attack.
-
-Organizations do not need to slow AI adoption, but they do need to prepare for an environment where attackers can operate at machine speed. Understanding internet-facing assets, maintaining strong identity controls, reducing unnecessary exposure, and regularly testing incident response plans all become more important as the pace of attacks increases.
-
-Cyber resilience depends on knowing how to respond when prevention fails. The organizations that recover fastest are often the ones that prepared before the incident occurred, established clear escalation paths, and practiced how they would respond under pressure.
-
-1 Threat actor attribution reflects Arctic Wolf’s assessment based on October 2026 incident data and may evolve with new evidence. References to threat actor identity are analytical judgments, not statements of legal fact.
-
-This blog reflects my own views as of the publication date and includes forward-looking statements about technology trends. Actual outcomes may differ based on attacker behavior, customer environments, and broader market and regulatory developments."
-6d3bd0c86d01,6d3bd0c86d01,2026-11-20 16:41 UTC,"Attacks, Breaches & Threat Intel",Arctic Wolf,Arctic Wolf Blog,AI Security; Threat Intelligence; Identity Security Posture Management,Article,AI-Driven Attacks Are Here. Five Steps CISOs Should Take Now,https://arcticwolf.com/resources/blog/ai-driven-attacks-are-here-five-steps-cisos-should-take-now/,"This open-source attack framework works with almost any LLM, and threat actors began experimenting with it against organizations within weeks of its release","Earlier this year, Claude Mythos Preview showed the security community what a frontier AI model can do when it’s pointed at software, finding and linking vulnerabilities far faster than defenders had ever seen up to that point. Access to that model stayed tightly controlled, but ARTEX has recently removed that corporate barrier for attackers. This open-source attack framework works with almost any LLM, and threat actors began experimenting with it against organizations within weeks of its release.
-
-Although the developer later removed the project from GitHub, the code was quickly mirrored elsewhere and remains accessible. More importantly, we’re seeing these techniques attempted against customers. Arctic Wolf is tracking the emerging use of self-hosted agentic penetration testing frameworks like ARTEX, including AntiFox, operating from public cloud infrastructure. In several recently observed intrusions, Alibaba Cloud systems hosting AntiFox interfaces were linked to confirmed malicious activity targeting internet-facing web services and associated AWS environments.1 There is no indication the hosting provider was aware of or involved in this activity.
-
-We’re seeing the effects of these enhanced offensive AI capabilities in our own case data. In what some industry leaders are calling ‘Black October’ due to the spike in vulnerability disclosures and threat activity, Arctic Wolf Aurora Incident Response handled 78% more non-Arctic Wolf customer cases than the average month prior, and although Business email compromise (BEC) activity remained relatively flat, more complex attacks surged. Network intrusion attacks, including ransomware, rose by 96%, meaning that attackers aren’t just more active. They’re more dangerous.
-
-CISOs know AI is changing the threat landscape, and our case data reflects that shift. To adapt their security operations to keep pace with this shift, security teams should focus on five areas.
-
-Reset Your Response Timelines
-
-Most incident response plans created pre-AI, or even prior to this year, assume there will be enough time to assess what’s happening, gather the right stakeholders, and make containment decisions before an attacker causes significant damage. Increasingly, that’s not the case, especially in large organizations with long chains of approval. Because AI is helping attackers move faster, organizations need to remove as much friction from their response plan as possible, which means deciding in advance how a security team can take action without waiting for approval.
-
-Map Everything Attackers Can See
-
-AI-driven tools can scan thousands of potential targets at once and quickly identify the easiest path into an environment. That’s why there’s never been a better time for defenders to take full inventory of what systems, applications, and services they use are exposed to the internet. With a full inventory, security teams can prioritize taking action on the exposures that are likely to be targeted first.
-
-Strengthen Identity Controls
-
-Social engineering and external remote access ranked among the most common attack vectors in our October engagements, and AI is making both easier to execute at scale. An attacker can now generate extremely convincing phishing messages, and thus targeted campaigns, in seconds using publicly available information. That makes strong identity controls absolutely critical in today’s security landscape. Organizations should prioritize phishing-resistant multi-factor authentication, regularly review their remote access tools and old or inactive accounts, as well as apply the same level of scrutiny to their service accounts and API keys. Those often carry extensive permissions but receive far less oversight than human users, making them an attractive target for attackers.
-
-Monitor Behavior at Runtime
-
-Some malware now contacts an LLM during execution to retrieve instructions on demand, which means some of the script may not exist until the malware is already running. The problem is that traditional controls can miss these kinds of attacks, and defenders may not be paying close attention to their AI services. These signals can be correlated across endpoints and network activity, but they usually occur outside of normal business hours, so organizations need the ability to investigate and respond continuously with 24×7 detection.
-
-Practice Before You Need It
-
-Teams that have already worked through their response process generally spend less time figuring out roles, decisions, and communications when a real incident occurs. Leaders need to regularly schedule tabletop exercises built around AI-driven scenarios, especially as new offensive capabilities go live, and test how their team handles a fast-moving attack, like a ransomware precursor or a large data theft. Security leaders also need to confirm that they have an incident response partner ready to engage quickly when something happens.
-
-Building Resilience at Machine Speed
-
-The fundamentals of security haven’t changed. Organizations still need strong identity controls, visibility into their environment, tested response plans, and the ability to detect suspicious behavior quickly. What has changed is the speed at which attackers can operate. As AI continues to compress the time between compromise and impact, security teams need to make sure their people, processes, and technology can keep up.
-
-That’s why Arctic Wolf has built the Aurora Superintelligence Platform and the Aurora Agentic SOC. Our approach has always been grounded in helping organizations operationalize the fundamentals of security. That means maintaining visibility across their environment, strengthening identity security, continuously monitoring for signs of compromise, and ensuring skilled responders are ready when an incident occurs.
-
-The addition of AI and agentic capabilities allows us to help customers execute those tasks faster and at greater scale, and our 2026 Agentic Security Operations Report outlines the impact we’ve measured. Over the past year of the Aurora Agentic SOC, investigation volume has increased 21%, while alert volume has been reduced by 19%, and we’ve shortened the time from an alert-generating event to an actionable ticket by 36%.
-
-At the same time, agentic AI now resolves 60% of investigations, allowing human analysts to provide oversight when necessary. As attackers increasingly use AI to identify exposures, move laterally, and accelerate their operations, we’re delivering the technology designed to help defenders rapidly understand their environment, prioritize risk, investigate suspicious activity, and take action before a threat turns into a business disruption.
-
-The future of security operations will be defined by how effectively organizations combine machine-speed analysis with human oversight. Organizations that can pair strong security fundamentals with trusted AI-driven operations will be best positioned to reduce risk, respond faster, and build resilience against the next generation of threats.
-
-1 Attribution reflects Arctic Wolf Labs’ assessment as of the report period and may evolve with new evidence. References to threat actor identity, nexus, and intent are analytical judgments, not statements of legal fact."

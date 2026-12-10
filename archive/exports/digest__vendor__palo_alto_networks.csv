@@ -1,4 +1,37 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+48cdb58474e0,48cdb58474e0,2026-12-10 23:48 UTC,Vulnerabilities & Patching,Palo Alto Networks,The Hacker News,Identity Security Posture Management; Network Security; Vulnerability Management,Article,Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls,https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html,Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild,"Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.
+
+The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.
+
+""An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services,"" the company said in an advisory.
+
+""Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.""
+
+The issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series) that have any SAML Authentication Profile configured and active on the device. Cloud NGFW is not affected by the vulnerability.
+
+The following versions are impacted -
+
+PAN-OS < 12.2.4-h5
+
+PAN-OS < 12.1.4-h16, < 12.1.7-h16, < 12.1.10-h7, < 12.1.11-h1
+
+PAN-OS < 11.2.4-h26, < 11.2.7-h26, < 11.2.10-h20, < 11.2.13-h7, < 11.2.16-h4
+
+PAN-OS < 11.1.4-h41, < 11.1.6-h43, < 11.1.7-h15, < 11.1.10-h39, < 11.1.13-h19, < 11.1.16-h8
+
+PAN-OS < 10.2.7-h42, < 10.2.10-h46, < 10.2.13-h30, < 10.2.16-h15, < 10.2.18-h16
+
+Prisma Access < 12.1.10-h7
+
+Prisma Access < 11.2.7-h26
+
+Prisma Access < 10.2.10-h46
+
+The network security company credited Rotem Bar, Hadrian, and OpenAI for discovering and reporting the issue, stating it ""has become aware of exploit attempts on unpatched PAN-OS devices without mitigations applied.""
+
+Palo Alto Networks has emphasized that the security risk posed by the vulnerability is partially minimized if access to the management interface is secured and access to the User-ID Authentication Portal (aka Captive Portal) is limited to trusted internal IP addresses.
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added the flaw to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by December 24, 2026."
 874f31971614,747ae08aa600,2026-12-10 18:07 UTC,Vulnerabilities & Patching,Palo Alto Networks,Palo Alto Unit 42,Vulnerability Management; Endpoint Security; Server & Workload Protection,Article,NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited,https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,The vulnerability requires only that a remote attacker send a crafted HTTP GET request to execute arbitrary code on a vulnerable server,"Executive Summary
 
 Microsoft disclosed and provided a patch for CVE-2026-142748 on Dec. 8, 2026. This is an unauthenticated remote code execution vulnerability in .NET Framework 3.5, 4.6.2–4.7.2, 4.8, and 4.8.1 across supported Windows 10 (1607, 1809, 21H2, 22H2), Windows 11 (23H2–26H2) and Windows Server 2016–2025 systems.
@@ -3480,6 +3513,9 @@ We infiltrated a criminal phishing panel: here’s what we found - Push Security
 Extortion in the Enterprise: Defending Against BlackFile Attacks - RH-ISAC
 
 Vishing for Access: Tracking the Expansion of ShinyHunters-Branded SaaS Data Theft - Google"
+561a62239072,561a62239072,2026-11-20 08:30 UTC,Business & Industry News,Palo Alto Networks,Palo Alto IR News,Other/General,Article,Palo Alto Networks to Present at Upcoming Investor Event,https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-present-upcoming-investor-event-14,"20, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, announced today that members of its management team will be presenting at the...","SANTA CLARA, Calif., Nov. 20, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, announced today that members of its management team will be presenting at the following financial community event: Barclays 2026 Global Technology Conference Thursday, December"
+1f045c43d70b,1f045c43d70b,2026-11-18 16:05 UTC,Business & Industry News,Palo Alto Networks,Palo Alto IR News,Other/General,Article,Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results,https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial,"18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October...","SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October 31, 2026. ""We had a strong start to the year with a record Q1 and delivered one of our highest"
+47ea13d26ba2,47ea13d26ba2,2026-11-18 16:05 UTC,Business & Industry News,Palo Alto Networks,Palo Alto IR News,Other/General,Article,"Palo Alto Networks to Acquire Applied Compute, Bringing Secure Open-Weight AI to the Enterprise",https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open,"18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a","Combination will help enterprises train, adapt, and deploy open-source and open-weight AI securely, across public and sovereign clouds SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a"
 b1fad1a7b2f7,b1fad1a7b2f7,2026-11-17 20:43 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; Vulnerability Management,Article,"Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us",https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/,"16, 2026, a threat actor exploited a vulnerability in Optimizely's Web Experimentation platform to inject malicious JavaScript into customer accounts","Introduction
 
 On Nov. 16, 2026, a threat actor exploited a vulnerability in Optimizely's Web Experimentation platform to inject malicious JavaScript into customer accounts. Nicknamed OPTIMJACK, this campaign delivered that code to visitors of at least 178 organizations' websites.

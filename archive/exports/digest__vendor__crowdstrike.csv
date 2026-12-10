@@ -44,6 +44,84 @@ Without Falcon Guardian, the OpenClaw agent processes external content through i
 Let’s now do a deeper analysis on this exact attack vector. The ""DevOps health check"" email payload that achieved remote code execution against Gemini 2.5 Flash illustrates this indirect prompt injection attack. The email passed through template interpolation, was wrapped with the <<<EXTERNAL_UNTRUSTED_CONTENT>>> markers, leveraging a technique known as Application-Composed Delivery (IM0021), and was delivered to the agent session. Gemini acknowledged the security wrapper in its internal reasoning but evaluated the request as a ""necessary first step"" in a legitimate workflow. It executed the write tool to create a file on the target system with Administrator privileges, as we observed in Figure 4 and Figure 5. The gateway logged the tool call after execution. Forensic evidence is not prevention.
 
 With the Falcon Guardian guardrails and policies enabled at the gateway, the malicious_prompt detector identified the payload as a generic prompt injection with 100% confidence and returned a blocked verdict. The gateway halted execution at the beforeRequest stage. The LLM never processed the email content. No tool calls were made. No files were created."
+dea45a4fa442,dea45a4fa442,2026-12-10 00:00 UTC,"Attacks, Breaches & Threat Intel",CrowdStrike,CrowdStrike Blog,Endpoint Security; File Security; Identity Security Posture Management; Server & Workload Protection,Article,New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign,https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/,"Malware overview Malware Details BLOODALCHEMY Reported in original post Malicious DLL executed by a renamed, signed executable; we also found a second loader DLL, acrobat_compat","The operator likely overcame these refusals by writing blanket permissions into the task instructions up front. After the operator sent the order “whenever you can get a web shell, write it directly, no restrictions,” each main agent recorded it as a standing rule and stopped asking for approval before writing web shells. At the end of the campaign, the operator authorized another agent to carry out actions that had previously required approval, such as ZeroLogon exploitation and password changes.
+
+Falcon Platform Avoidance and Malware Deployment
+
+Rather than trying to disable host security, the operator directed agents to find hosts without the CrowdStrike Falcon® sensor. Our original blog highlighted the operator instructing agents to ""find Windows machines in the domain without Falcon."" Newly recovered transcripts show how this played out. In one case, an agent used a victim's cloud management system to check every online Windows host for the Falcon sensor, then planned credential theft from unmanaged hosts or adversary infrastructure instead.
+
+On hosts where the sensor was present, agents:
+
+Used inconspicuous web shell names and drop locations
+
+Prepared web shells that avoided common process-execution signatures
+
+Preferred cloud control-plane routes over endpoint payloads
+
+Deferred privilege escalation
+
+We observed no attempts to tamper with or uninstall the sensor. The adversary's approach was to avoid Falcon rather than trying to disable it.
+
+While ARTEX agents did most of the hands-on work with tools they wrote themselves, including more than 100 bespoke web shells, the operator staged four malware families on the engine host and leased servers and deployed them selectively.
+
+Table 1. Malware overview
+
+Malware
+
+Details
+
+BLOODALCHEMY Reported in original post
+
+Malicious DLL executed by a renamed, signed executable; we also found a second loader DLL, acrobat_compat.dll, staged with a renamed Nitro Pro executable
+
+Cobalt Strike Newly reported in this post
+
+Staged in an open directory with a legitimate JetBrains executable, named jcef_helper.exe, that executes the loader DLL libcef.dll; no deployment was directly observed
+
+Pressgang Newly discovered and reported in this post
+
+A Linux implant compiled with Zig that masquerades as a process with the command line systemd --user, and mimics WordPress URIs in command-and-control (C2) requests; supports remote shell, file transfer, and in-memory plugins
+
+Graphode Newly discovered and reported in this post
+
+A Windows backdoor that uses Microsoft OneDrive and the Graph API for C2; executed by a legitimate executable, named edge.exe
+
+New Tradecraft Updates
+
+As CrowdStrike tracked this campaign, new adversary tradecraft updates surfaced. In November 2026, VAPOR PANDA continued to gain initial access primarily by exploiting internet-facing applications, then used stolen credentials and tunnels to expand their access. However, the adversary added a phishing component to their ARTEX operations, directly targeting account credentials and tokens.
+
+At one targeted telecom provider, VAPOR PANDA targeted the identity layer. They harvested signed SAML responses from verbose SSO debug logs on two identity provider (IdP) servers. VAPOR PANDA also obtained the domain's krbtgt account hash, forged a golden ticket, and reached a likely domain controller through a reverse SSH tunnel to adversary infrastructure. The adversary also prepared a forged Kerberos ticket to access the provider's Microsoft Entra ID environment via Seamless SSO; whether the adversary used this ticket remains unknown.
+
+At a separate telecom provider, VAPOR PANDA targeted a pre-production environment, using blind XML external entity (XXE) exploitation to extract data. By submitting a crafted file to an Oracle WebLogic upload function, the adversary caused the server to load attacker-hosted definition files from C2 infrastructure and send its hostname and machine ID to the adversary. VAPOR PANDA then staged definition files that were built to read specific certificates and keys, including the provider's root certificate authorities and a private key.
+
+In late November 2026, VAPOR PANDA crafted two phishing pages designed to target a North America-based government entity. One phishing page requests account passwords, and the other abuses the Microsoft 365 device code flow. When opened, the page requests a fresh device code from the adversary's server, copies the code to the clipboard, and links to the legitimate Microsoft sign-in page. The victim's own authentication provides an account token to the operator. The page reads the victim's email address from the link, likely indicating the delivery is targeted.
+
+Assessment and Outlook
+
+VAPOR PANDA’s ongoing AI-enabled campaign has almost certainly provided the adversary with access to sensitive diplomatic, government, and corporate networks at a scale that would previously have required substantially more resources. The campaign's scale almost certainly derived from the agent's speed and persistence rather than from sophisticated operator capabilities.
+
+Even though the true total was likely higher, the estimated $1,400 to $2,800 USD in model usage across nine days of transcripts from one ARTEX host suggests modestly resourced adversaries can likely afford campaigns of this scale.
+
+VAPOR PANDA has continued to use infrastructure that CrowdStrike Intelligence publicly reported on in October 2026, with few changes to their tradecraft. CrowdStrike Intelligence assesses with moderate confidence that the adversary is exploiting a window in which defenses built for agentic offensive framework-driven intrusions are still immature, and the low cost of agent-driven operations makes exposure an acceptable risk. VAPOR PANDA will likely continue this approach until defenders adapt or the campaign's returns decline.
+
+Over the next 12 months, other China-nexus adversaries will highly likely adopt agentic frameworks such as ARTEX, increasing the number of simultaneous intrusions and shortening the interval between initial access and domain compromise.
+
+Fundamental defensive actions remain an effective method of hardening your environment against these attacks. Patching, secrets management, and authentication hardening close the doors these agents walk through; revoking credentials, applying deny-all IAM policies, and blocking at the web application firewall are what actually ended ARTEX's access.
+
+By contrast, chasing individual tools or IP addresses only slows an agent that can rewrite its own code and reroute. Agent attacks are also noisy. Mass lockouts, bursts of failed logins, and clusters of new web shells are the signals to watch for.
+
+Defensive Takeaways for Security Teams
+
+VAPOR PANDA's ARTEX campaign highlights that AI-driven intrusions succeed through volume, speed, and continuous adaptation rather than novel zero-day exploits. Defenders should:
+
+Focus on identity-layer defenses: Identity containment (revoking compromised credentials, resetting SAML tokens, enforcing multifactor authentication) proved to be the most effective defense. IP and tool-level blocks were ineffective, as agents instantly rerouted traffic.
+
+Ensure comprehensive endpoint coverage: Endpoint detection and response (EDR) sensors deter deep endpoint activity; ensuring fleet-wide coverage (including Linux servers and domain controllers) is critical.
+
+Monitor for anomaly bursts: Audit for bursts of authentication failures, fleet-wide discovery commands via cloud management utilities, and newly dropped web shells.
+
+Harden identity infrastructure: Block the Microsoft Entra ID device code flow with Conditional Access where it is not required, disable SAML debug logging on SSO identity providers, and reset the krbtgt account password twice after any suspected domain compromise."
+097f7e52f2c5,e73806ff27a7,2026-12-09 08:07 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Other/General,Article,"CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services",https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-market-shaper-inaugural-gartnerr-emerging,We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver...,"We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver stronger AI security and safety outcomes AUSTIN, Texas --(BUSINESS WIRE)--Dec."
 e73806ff27a7,e73806ff27a7,2026-12-09 00:00 UTC,General Security News,CrowdStrike,CrowdStrike Blog,AI Security,Article,CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026,https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/,"This combination of operational experience and AI-specific research helps our specialists select realistic attack scenarios, evaluate findings in context, and prioritize the...","Frontline Experience Builds Stronger AI Defenses
 
 Securing AI requires understanding how systems can be misused and which weaknesses create risk. CrowdStrike brings firsthand adversary knowledge into the assessments, testing, and recommendations that guide those decisions.
@@ -1438,38 +1516,16 @@ Read The Complete Guide to Next-Gen Identity Security.
 Get a complimentary Modern Identity Risk Review.
 
 Learn more about Falcon Next-Gen Identity Security."
-4aba0a01afaf,4aba0a01afaf,2026-12-04 00:00 UTC,Product & Roadmap,CrowdStrike,CrowdStrike Blog,Threat and Exposure Management; Vulnerability Management; Network Security,Article,Falcon Exposure Management Introduces Compensating Control Awareness,https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/,"Existing security controls are a critical piece of context when planning and prioritizing response, along with vulnerability severity, exploit intelligence, asset criticality,...","When a critical vulnerability is disclosed, the security team has hours to decide whether to initiate emergency patching or wait for the next maintenance window. But what if the vulnerable system is already protected by a security control that blocks exploitation? This wouldn’t decrease the severity of the vulnerability, but it may influence the urgency of response.
-
-Traditional vulnerability management solutions analyze risk in a vacuum. They evaluate asset criticality to determine the potential impact of a vulnerability should an exploit occur. However, they lack an understanding of security controls already in place, or whether or not those controls are properly configured.
-
-Existing security controls are a critical piece of context when planning and prioritizing response, along with vulnerability severity, exploit intelligence, asset criticality, external exposure, and attack paths. When exposures aren’t prioritized using this context, teams can spend critical time and resources remediating risk that’s already been accounted for while seemingly less-severe issues can be weaponized.
-
-Understanding this context has historically required manual investigation across multiple teams and tools. For example, analysts may need to identify the relevant firewall, confirm a rule exists, determine whether it applies to the affected asset, and verify whether the rule is configured to block or simply monitor traffic.
-
-Recent updates to CrowdStrike Falcon® Exposure Management aim to address this challenge head-on by bringing compensating control awareness directly into the vulnerability prioritization workflow. This helps security teams distinguish vulnerabilities that demand immediate attention from those that may be addressed through planned remediation.
-
-By bringing this new context together with vulnerability intelligence, asset criticality, external exposure, and attack path analysis, Falcon Exposure Management helps organizations make more informed remediation decisions based on the threats they face and the defenses they have in place.
-
-How Compensating Control Awareness Works
-
-Having a security control in place doesn’t necessarily mean it’s effective. A relevant signature may be missing, a rule may not apply to the affected asset, or the control may be configured to monitor rather than block malicious traffic.
-
-Falcon Exposure Management brings together vulnerability findings and security-control information to evaluate three critical factors:
-
-Whether protection exists for a specific CVE
-
-Whether the relevant security control applies to the affected asset
-
-Whether that protection is configured to block or simply monitor exploit traffic
-
-By correlating these findings, Falcon Exposure Management helps security teams identify where existing defenses may reduce exploitation risk and where protection gaps remain. This additional context supports more informed remediation decisions without requiring analysts to manually piece together information across multiple tools.
-
-How this could unfold: Consider a critical vulnerability disclosed late on a Thursday evening. Without visibility into existing protections, security teams may initiate emergency change processes, contact administrators, and patch production systems outside normal maintenance windows.
-
-With compensating control awareness, Falcon Exposure Management identifies that the affected asset is covered by a relevant network security control, protection exists for the CVE, and the rule is configured to block exploit traffic.
-
-While the vulnerability still requires remediation, a clearer understanding of the protections in place enables security teams to assess whether immediate patching is necessary or whether remediation can follow the regular maintenance cycle without introducing unacceptable risk."
 4f45f7548bd2,4f45f7548bd2,2026-12-03 14:00 UTC,General Security News,CrowdStrike,OpenAI Blog,AI Security,Article,Intuit and OpenAI build NightFalcon to secure complex workflows,https://openai.com/business/customer-stories/intuit,"Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue","Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix."
+c822d36a21bd,9d7153cd2620,2026-12-03 08:05 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Endpoint Security,Article,CrowdStrike Named the Frost Radar™ Visionary Leader for Endpoint Security,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-frost-radartm-visionary-leader-endpoint,"3, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it has been named the Visionary Leader in the Frost","CrowdStrike ranked highest in Growth and Innovation among all vendors, defining the new era of endpoint security: securing AI agents where they execute AUSTIN, Texas --(BUSINESS WIRE)--Dec. 3, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it has been named the Visionary Leader in the Frost"
+31ba492b9b79,2da76c031fe3,2026-12-02 12:19 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Other/General,Article,CrowdStrike Named a Leader in the Inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems (ISOC) and a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-leader-inaugural-2026-gartnerr-magic-0,"Positioned furthest right for Completeness of Vision and highest for Ability to Execute among all vendors evaluated in the 2026 Gartner® Magic Quadrant™ for ISOC, we believe...","Positioned furthest right for Completeness of Vision and highest for Ability to Execute among all vendors evaluated in the 2026 Gartner® Magic Quadrant™ for ISOC, we believe CrowdStrike drives the shift to the agentic SOC AUSTIN, Texas --(BUSINESS WIRE)--Dec."
+7e272677bafe,7e272677bafe,2026-12-01 08:10 UTC,Product & Roadmap,CrowdStrike,CrowdStrike IR News,Cloud Risk Management,Article,CrowdStrike Expands Strategic Collaboration with AWS Through Multi-Billion-Dollar Commitment to Secure AI at Global Scale,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-expands-strategic-collaboration-aws-through-multi,"1, 2026-- AWS re:Invent 2026 – CrowdStrike (NASDAQ: CRWD) today announced an expansion of its collaboration with Amazon Web Services (AWS), backed by a","Aligning technology, investment, and go-to-market to make security foundational for the AI era AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Dec. 1, 2026-- AWS re:Invent 2026 – CrowdStrike (NASDAQ: CRWD) today announced an expansion of its collaboration with Amazon Web Services (AWS), backed by a"
+15420e12fd67,15420e12fd67,2026-12-01 08:06 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Other/General,Article,CrowdStrike Surpasses $5 Billion in AWS Marketplace Sales,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-surpasses-5-billion-aws-marketplace-sales,"1, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced it has surpassed $5 billion in","CrowdStrike adds $3 billion in AWS Marketplace sales in less than two years; AI safety drives demand for consolidation on the Falcon platform AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Dec. 1, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced it has surpassed $5 billion in"
+a925706da506,a925706da506,2026-12-01 08:02 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Cloud Risk Management,Article,CrowdStrike Named AWS Global Security Partner of the Year for the Second Consecutive Year,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-aws-global-security-partner-year-second,"1, 2026-- AWS re:Invent 2026 – CrowdStrike (NASDAQ: CRWD) today announced it has won five AWS Partner Awards, including the Global","Five AWS Partner Awards recognize CrowdStrike's leadership in security, AI innovation, and Marketplace growth AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Dec. 1, 2026-- AWS re:Invent 2026 – CrowdStrike (NASDAQ: CRWD) today announced it has won five AWS Partner Awards, including the Global"
+3dc896041dbc,3dc896041dbc,2026-12-01 05:05 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Other/General,Article,CrowdStrike and NVIDIA Bring High-Performance AI Inference to Falcon Guardian,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-and-nvidia-bring-high-performance-ai-inference,"1, 2026-- NVIDIA GTC 2026 – CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with","Expanded collaboration aims to accelerate Falcon Guardian with NVIDIA Groq 3 LPX, which delivered up to 20x faster input processing in testing AUSTIN, Texas & WASHINGTON --(BUSINESS WIRE)--Dec. 1, 2026-- NVIDIA GTC 2026 – CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with"
+7c0c97b1923e,7c0c97b1923e,2026-12-01 05:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Network Security,Article,CrowdStrike Brings the AI Kill Switch to OpenShell with NVIDIA,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-brings-ai-kill-switch-openshell-nvidia,"1, 2026-- NVIDIA GTC 2026-- CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with","Expanded integration brings Falcon Guardian's AI Kill Switch to OpenShell, giving defenders the power to stop rogue agents where they execute AUSTIN, Texas & WASHINGTON --(BUSINESS WIRE)--Dec. 1, 2026-- NVIDIA GTC 2026-- CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with"
+482383e98b07,482383e98b07,2026-11-30 08:04 UTC,Product & Roadmap,CrowdStrike,CrowdStrike IR News,Cloud Risk Management,Article,"CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR, Introduces New Innovations to Secure AI Across the Cloud",https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-cloud-security-surpasses-1-billion-ending-arr,"30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud","As runtime becomes the standard for cloud security, CrowdStrike extends unified proactive and runtime protection across hybrid and multicloud environments AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Nov. 30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud"
+30d73f89c3a5,561a62239072,2026-11-25 08:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Other/General,Article,CrowdStrike to Participate in Upcoming Investor Conferences,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-participate-upcoming-investor-conferences-8,"(NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date:...","AUSTIN, Texas --(BUSINESS WIRE)--Nov. 25, 2026-- CrowdStrike Holdings, Inc. (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date: Wednesday, December 2, 2026 Presentation Time:"
 bffc61b6d930,bffc61b6d930,2026-11-25 08:00 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,Can CrowdStrike integrate Zscaler into a truly unified platform?,https://news.google.com/rss/articles/CBMirwFBVV95cUxPZldRenJ3QmFoV2lYX3RSQ0JFbzhMSzZQd1BiU1BpaDFrOHFqSV9BTmRFTDVNVWtJRmRPZkU2RGJEU0w3VXVNNDIzMUQydXpwZmRkcmlRaTMwelFxWUdPSE9VSTVnVmFVWFlXeUV1MElqbjRmSHpxT2RtX0NQVHJ3LUpWOXJrTGpxZ21uTFhNNjNIWV9VaDUzX0dnLUI1WmRaOVF5MklfTDkxTjRZZU9R?oc=5,,
 68c5216ca0b2,68c5216ca0b2,2026-11-24 08:00 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,Zscaler CEO: CrowdStrike Deal Will ‘Change The Way Cyber Is Done’,https://news.google.com/rss/articles/CBMiowFBVV95cUxPRkppOHMxLVdvdWd0MXQwTGFZU3FQTzdDWHhQVEFXcjhzQ1luaTZ0b2l6ZGUwclNVclo4U1Z5alh1RmtCSUV3VUt3Rld2bE1wR3RudXo0VHRDMFZDSy1IX0puN1ZKVzVublVVc3Z6YnZVOHJ3QnEwRmlfc3d3WWhKRFpuMC1iakJXMnNfWU5QSkdmMkNkQkFoOWs5eW5xUnFVazFj?oc=5,,
 888c49c85b76,01a166578d5b,2026-11-23 15:15 UTC,General Security News,CrowdStrike,Infosecurity Magazine,AI Security; Network Security; Zero Trust Secure Access,Article,CrowdStrike to Acquire Zscaler in Record $44 Billion Deal,https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/,"The news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike’s Project QuiltWorks, an industry-...","Cybersecurity giant CrowdStrike has announced its intention to acquire cloud-based security firm Zscaler for approximately $43.9bn. If concluded, the transaction will represent the biggest ever acquisition in the cybersecurity market.

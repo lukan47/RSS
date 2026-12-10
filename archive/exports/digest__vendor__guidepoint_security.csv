@@ -336,6 +336,19 @@ Read More
 Federal
 
 Post-Quantum Cryptography: Migrate by Risk, Not by Checkbox"
+553f2f8f0b07,553f2f8f0b07,2026-12-04 17:50 UTC,Business & Industry News,GuidePoint Security,GuidePoint Security Newsroom,AI Security,Article,Should you worry about AI cracking the encryption on your bank account? Here’s what to know.,https://www.guidepointsecurity.com/newsroom/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know/,"December 4, 2026 – Published on MarketWatch People should not be alarmed about technology companies’ warning this week that current encryption standards can’t withstand...","December 4, 2026 – Published on MarketWatch
+
+People should not be alarmed about technology companies’ warning this week that current encryption standards can’t withstand advancements in artificial intelligence — but they should focus on taking a few actions that can shore up their personal defenses against external attacks, experts said.
+
+Late Wednesday, major tech companies including OpenAI, Anthropic, Google, Microsoft, Apple, Amazon, Oracle and Cloudflare issued a joint message saying current encryption algorithms need to be upgraded to new standards. These cryptographic systems use mathematical algorithms that scramble data and make it unreadable without the appropriate key. This helps keep sensitive data and other information confidential.
+
+The warnings come as many Americans are feeling rattled by a spate of outages last month that temporarily hampered their ability to check emails, take airplane flights or access their accounts at certain banks. The tech companies’ warning was a call for companies that hold sensitive information to beef up their encryption models so that they don’t end up hurting average people.
+
+Consider the current way encryption algorithms work: Encryption algorithms are deliberately published and are essentially niche locks that are picked by people around the world. The locks that don’t break are the strongest ones, having withstood years of testing and scrutiny, Paul Keener, senior security strategist at GuidePoint Security, told MarketWatch.
+
+But with artificial intelligence now able to work relentlessly discover weaknesses and eventually pick the locks apart, “the game is changing,” Keener said, and encryption algorithms need to evolve.
+
+Read More HERE."
 2574bbfe4424,2574bbfe4424,2026-12-03 17:41 UTC,Business & Industry News,GuidePoint Security,GuidePoint Security Newsroom,AI Security,Article,Tech Giants Back Push To ‘Accelerate’ Post-Quantum Encryption Shift: ‘This Is Coming’,https://www.guidepointsecurity.com/newsroom/tech-giants-back-push-to-accelerate-post-quantum-encryption-shift-this-is-coming/,The statement released Wednesday pushes for the industry to adopt post-quantum cryptography “as soon as possible” in the wake of concerns that AI could be used to discover...,"Tech Giants Back Push To ‘Accelerate’ Post-Quantum Encryption Shift: ‘This Is Coming’
 
 Posted by: GuidePoint Security
@@ -1414,24 +1427,3 @@ Read More
 Blog
 
 What Happens Next: Turn Cloud Security Assessment Findings Into Action"
-320b59ced941,320b59ced941,2026-11-10 18:32 UTC,Business & Industry News,GuidePoint Security,GuidePoint Security Newsroom,Other/General,Article,Why a simple badge reader is complicated for IT,https://www.guidepointsecurity.com/newsroom/why-a-simple-badge-reader-is-complicated-for-it/,"As a penetration tester and principal security consultant on the threat and attack simulation team at consultancy GuidePoint Security, he breaks into them","Why a simple badge reader is complicated for IT
-
-Posted by: GuidePoint Security
-
-< 1 min read
-
-November 10, 2026 – Published on IT Brew
-
-The humble badge reader is only a simple device on the surface. But because it exists at the intersection of HR, cybersecurity, and IT, things can get complicated fast.
-
-The reader’s hardware is probably the simplest part of the equation. When a credential such as a keycard is processed, credential data is transmitted to a door controller that grants or denies access. The reader can also integrate with physical infrastructure like cameras and intrusion alarms.
-
-Nicholas Fryer knows badge readers. As a penetration tester and principal security consultant on the threat and attack simulation team at consultancy GuidePoint Security, he breaks into them.
-
-While he has plenty of security tips to offer team implementing access control—put a unique marker on the back of a badge, for example, since those are harder for a spy to observe and copy—he also recommends management strategies, including an early meeting with IT, the building’s facilities team, cybersecurity, HR, and front-desk staff to agree on responsibilities and how incidents will be handled.
-
-Fryer said IT should be the point people in this endeavor, with facilities and security supporting the process of defining repeatable response procedures for incidents—say, intrusions or a badge reader that has disconnected.
-
-Read More HERE.
-
-Categories: Threat & Attack Simulation"

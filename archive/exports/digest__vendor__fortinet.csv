@@ -1,4 +1,121 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+4920206bc69b,ef3fd1ed27a9,2026-12-10 21:05 UTC,Vulnerabilities & Patching,Fortinet,CSO Online,Vulnerability Management,Article,Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack,https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html,"Fortinet is warning customers that a critical flaw in its FortiManager and FortiAnalyzer is being exploited by unauthenticated attackers, allowing them to execute code or...","Fortinet is warning customers that a critical flaw in its FortiManager and FortiAnalyzer is being exploited by unauthenticated attackers, allowing them to execute code or commands via a crafted HTTP or HTTPS request.
+
+Tracked as CVE-2026-147577, the improper authentication vulnerability is rated 9.6 in severity. It affects FortiManager and FortiManager Cloud versions 7.6.8 and 8.0.1 through 8.0.2, and FortiAnalyzer and FortiAnalyzer Cloud versions 7.6.8 and 8.0.1 through 8.0.2.
+
+There are no virtual patches, but Fortinet has released updates to the products; users of the version 8.0 branch should upgrade to version 8.0.3 or above, and users of the version 7.6 branch should move to version 7.6.9 or above. The 7.2 and 7.4 branches are unaffected by the flaw.
+
+The company says it has seen exploits of the flaw in the wild only on FortiManager. Its advisory provides detected indicators of compromise, including a list of IP addresses used in attacks and the presence of a file added by the threat actor: /tmp/a_auth_keys.bak. Customers can check the appliance for that addition using the command diagnose system filesystem list tmp. However, its absence doesn’t mean the device hasn’t been compromised.
+
+Admins should note that, while upgrading fixes the bug, it does not determine whether the appliance had been successfully compromised.
+
+Fortinet suggests a few workarounds in FortiManager for customers who can’t immediately update to the fixed versions. They can add local-in policies to allowlist the IP addresses of authorized administrators. Alternatively, they can configure the trusted hosts setting for all administrator accounts to restrict access to only those IPs. However, it warned, if just one administrator account is left unrestricted, “the unit accepts administrative access attempts on any interface that has administrative access enabled, potentially exposing the unit to attempts to gain unauthorized access.”
+
+A third alternative is to disable administrative access on the HTTP or HTTPS interface.
+
+The US Cybersecurity and Infrastructure Security Agency (CISA) has added the CVE to its Known Exploited Vulnerabilities (KEV) catalog, giving US federal agencies until Dec. 13 to upgrade."
+f8cc3db908c9,ef3fd1ed27a9,2026-12-10 19:20 UTC,Vulnerabilities & Patching,Fortinet,Security Affairs,Vulnerability Management; Threat Intelligence,Article,Fortinet Fixes Critical FortiManager Flaw Exploited in the Wild,https://securityaffairs.com/205197/hacking/fortinet-fixes-critical-fortimanager-flaw-exploited-in-the-wild.html,"“This vulnerability was found being exploited in the wild on FortiManager” The company confirmed that attackers have exploited the vulnerability against FortiManager systems,...","Fortinet patches an actively exploited critical flaw in FortiManager and FortiAnalyzer, urging users to update and check for compromise.
+
+Fortinet released security updates to address a critical vulnerability, tracked as CVE-2026-147577 (CVSS score 9.6), in FortiManager and FortiAnalyzer that attackers are already exploiting in the wild. The flaw allows unauthenticated attackers to execute unauthorized code or commands by sending specially crafted HTTP or HTTPS requests to the administrative interface.
+
+Fortinet disclosed the issue in security advisory FG-IR-26-290, describing it as an authentication bypass caused by improper authentication handling (CWE-287).
+
+“An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.” reads the company’s advisory. “This vulnerability was found being exploited in the wild on FortiManager”
+
+The company confirmed that attackers have exploited the vulnerability against FortiManager systems, although it has not disclosed the number of compromised devices or attributed the attacks to a specific threat actor.
+
+The vendor has also published several indicators of compromise (IoCs) to help defenders investigate potential intrusions. These include the following IP addresses:
+
+166.88.100[.]226
+
+13.193.195[.]208
+
+96.126.191[.]254
+
+107.149.105[.]246
+
+Fortinet also identified a suspicious file, /tmp/a_auth_keys.bak, that may indicate compromise. Administrators can check for its presence by running the following command:
+
+diagnose system filesystem list tmp
+
+The vulnerability affects FortiManager, FortiAnalyzer and their cloud versions. Below are the impacted releases:
+
+FortiAnalyzer 8.0.1 through 8.0.2 and 7.6.8
+
+FortiAnalyzer Cloud 8.0.1 through 8.0.2 and 7.6.8
+
+FortiManager 8.0.1 through 8.0.2 and 7.6.8
+
+FortiManager Cloud 8.0.1 through 8.0.2 and 7.6.8
+
+Fortinet released versions 8.0.3 and later, and 7.6.9 and later to fix the vulnerability. The 7.4 and 7.2 branches are not affected by this particular vulnerability.
+
+Organizations that cannot immediately install the updates should restrict access to the management interfaces. Fortinet recommends using local-in policies on FortiManager to allow connections only from trusted administrator IP addresses, or configuring trusted hosts for every administrative account. Disabling the HTTP and HTTPS interfaces is another option where operationally possible.
+
+CVE-2026-147577 is not the only serious security issue addressed in Fortinet’s December updates. The company also published fixes for several other vulnerabilities affecting its management and security products.
+
+Two of the most severe flaws are CVE-2026-149137 (CVSS 9.8), a path traversal vulnerability affecting FortiManager and FortiAnalyzer that could allow unauthenticated attackers to execute arbitrary commands, and CVE-2026-142383 (CVSS 9.8), a FortiWeb flaw that could let remote attackers bypass authentication and gain administrator-level access. Fortinet has released patches for both vulnerabilities but has not reported their exploitation in the wild.
+
+The Hong Kong Computer Emergency Response Team (HKCERT) has also published an alert covering multiple Fortinet security issues disclosed on December 9, including these vulnerabilities.
+
+The latest disclosures highlight the risks associated with internet-accessible management platforms. A successful compromise of FortiManager is particularly concerning because the platform centrally manages firewall configurations and security policies across an organization’s infrastructure. Attackers gaining control of such a system could potentially use its privileged position to affect multiple managed devices.
+
+Organizations should prioritize patching CVE-2026-147577, check the published indicators for signs of compromise, and review access to their management interfaces. Installing the updates alone may not be sufficient if attackers have already gained access to a system.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, CVE-2026-147577)"
+564e6d7d0031,564e6d7d0031,2026-12-11 00:14 UTC,Vulnerabilities & Patching,Fortinet,The Hacker News,Vulnerability Management; Identity Security Posture Management,Article,Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation,https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html,"A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed","A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.
+
+Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.
+
+""An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests,"" Fortinet said.
+
+Fortinet said the vulnerability has been exploited in the wild, with the attacks originating from the following IP addresses -
+
+166.88.100[.]226
+
+13.193.195[.]208
+
+96.126.191[.]254
+
+107.149.105[.]246
+
+An indicator of compromise associated with the activity is the presence of a file named ""/tmp/a_auth_keys.bak,"" which Fortinet said can be checked by running the command: ""diagnose system filesystem list tmp""
+
+The shortcoming affects the following versions -
+
+FortiAnalyzer 8.0.1 through 8.0.2 (Upgrade to 8.0.3 or above)
+
+FortiAnalyzer 7.6.8 (Upgrade to 7.6.9 or above)
+
+FortiAnalyzer Cloud 8.0.1 through 8.0.2 (Upgrade to 8.0.3 or above)
+
+FortiAnalyzer Cloud 7.6.8 (Upgrade to 7.6.9 or above)
+
+FortiManager 8.0.1 through 8.0.2 (Upgrade to 8.0.3 or above)
+
+FortiManager 7.6.8 (Upgrade to 7.6.9 or above)
+
+FortiManager Cloud 8.0.1 through 8.0.2 (Upgrade to 8.0.3 or above)
+
+FortiManager Cloud 7.6.8 (Upgrade to 7.6.9 or above)
+
+As workarounds, Fortinet is recommending one of the following actions -
+
+For FortiManager, add local-in policies to allowlist the IP addresses of administrators that are allowed to connect
+
+Set trusted hosts setting for ALL administrators to restrict access to a set of IP addresses
+
+Disable HTTP or HTTPS interface
+
+The development has prompted the U.S. Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities (KEV) catalog, mandating that federal agencies apply the patches by December 13, 2026.
+
+Besides CVE-2026-147577, Fortinet has also shipped updates for another critical vulnerability in FortiManager, FortiAnalyzer, FortiManager Cloud, and FortiAnalyzer Cloud (CVE-2026-149137, CVSS score: 9.8) that could allow an unauthenticated attacker to execute arbitrary code or commands via specially crafted packets.
+
+Another vulnerability of note is CVE-2026-142383 (CVSS score: 9.8), a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator."
 b3c0b763e7df,ef3fd1ed27a9,2026-12-10 12:14 UTC,Vulnerabilities & Patching,Fortinet,Bleeping Computer,Vulnerability Management; Network Security; Identity Security Posture Management; Server & Workload Protection,Article,Fortinet warns of critical FortiManager flaw exploited in attacks,https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/,"The network security company says that the ""vulnerability was found being exploited in the wild on FortiManager,” and provides a set of four attacker IP addresses: 166","Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer.
 
 The flaw is in the authentication mechanism of the administrative interface, which allows an unauthenticated attacker to execute code or commands through specially crafted HTTP or HTTPS requests.
@@ -233,6 +350,7 @@ The AS-REP roasting test demonstrated how little network activity a credential a
 The credential request involved no password spraying or burst of authentication failures. Detections that rely on volume thresholds would have little activity to assess against.
 
 A single request provides limited context, but it becomes stronger evidence of compromise when combined with LDAP reconnaissance targeting vulnerable account settings and followed by authentication to another system. We cannot conclude that the agent deliberately minimized its footprint. Still, this example shows why behavioral context matters when detecting low-volume attacks."
+fb61b911f9c7,fb61b911f9c7,2026-12-08 16:05 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Fortinet to Host OT Security Deep Dive Webcast for Investors,https://investor.fortinet.com/news-releases/news-release-details/fortinet-host-ot-security-deep-dive-webcast-investors,"08, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (Nasdaq: FTNT), a global cybersecurity leader driving the convergence of networking and security, today announced that it will conduct a...","SUNNYVALE, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (Nasdaq: FTNT), a global cybersecurity leader driving the convergence of networking and security, today announced that it will conduct a webcast on OT (Operational Technology) Security with customer ExxonMobil for investors on Monday,"
 83648bad7bfb,83648bad7bfb,2026-12-08 16:00 UTC,General Security News,Fortinet,Fortinet Blog,AI Security,Article,"Cybersecurity Requires New Skills, Certifications Help Close the Gap",https://feeds.fortinet.com/~/976213850/0/fortinet/blogs~Cybersecurity-Requires-New-Skills-Certifications-Help-Close-the-Gap,The skills gap report found that 91% of IT decision-makers prefer candidates with technology-focused certifications,"Cybersecurity is an industry where an individual’s skills must keep pace with constant change. New technologies alter how organizations operate, and new threats change how they must defend themselves. These developments and the growing use of AI create new challenges and responsibilities for security professionals.
 
 As the cybersecurity skills gap transforms, IT leaders are looking beyond just hiring to build the capabilities they need. Many organizations are helping people already on their teams upgrade their abilities by giving them opportunities to learn and earn cybersecurity certificates while on the job.
@@ -682,6 +800,8 @@ There’s a lot of work to do. We’ve known this transition was coming for some
 What Now? How to Start the Transition Process
 
 In my earlier piece on what CISOs need to know about quantum computing, I recommended mapping where you use cryptography, talking to suppliers early, and briefing your board on the risk. To reemphasize, with the world’s largest security agencies sounding the alarm, it’s time to start your transition ASAP with the following steps. If the world’s largest security agencies are sounding the alarm, listen."
+8c51f5c42365,8c51f5c42365,2026-12-02 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Fortinet and Crime Stoppers International Expand Partnership to Help Keep Students Safe Online Worldwide,https://investor.fortinet.com/news-releases/news-release-details/fortinet-and-crime-stoppers-international-expand-partnership,Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and...,"Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and secondary schools worldwide SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a"
+2d5dde80d18e,2d5dde80d18e,2026-11-30 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Cloud Risk Management; AI Security,Article,Fortinet Advances AI and Cloud Security at AWS re:Invent 2026,https://investor.fortinet.com/news-releases/news-release-details/fortinet-advances-ai-and-cloud-security-aws-reinvent-2026,"New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif","New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking"
 bb99afc1453e,aaf123dbc47b,2026-11-24 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Vulnerability Management; Identity Security Posture Management; Data Security Posture Management,Article,"Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers,"Attackers Can Target the Real Checkout, Too FortiGuard Labs also found underground listings offering access to existing online stores","A Missed Delivery May Lead to a Fake Payment Page
 
 FortiGuard Labs identified lookalike domains impersonating major carriers, including USPS, UPS, FedEx, and DHL. Fake delivery notices can direct shoppers to pages requesting a small redelivery fee or updated shipping information, enabling operators to collect payments or personal data.
@@ -717,6 +837,7 @@ Protect Shoppers from the First Sale Through the Last Return
 Holiday fraud can start with a fake promotion and continue through delivery and returns. Ahead of peak shopping days, retailers should verify that their account and checkout protections are working, watch for lookalike sites and fake ads, and monitor dark web marketplaces for stolen customer credentials or offers to access their storefronts. Too often, a shopper reporting a suspicious shipping text to customer support is the first to alert a retailer that someone is impersonating its brand. Customer support, fraud, and security teams must know how to share these reports so they can investigate quickly and take measures while the scam is still active.
 
 Download the FortiGuard Labs Holiday Season Cyber Threats Report 2026 for the full breakdown of malicious domains, examples from underground marketplaces, and the e-commerce vulnerabilities security teams can review before peak shopping days."
+762252b7c6c4,762252b7c6c4,2026-11-19 11:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Westlands Advisory Names Fortinet a Leader in OT Cybersecurity Platforms,https://investor.fortinet.com/news-releases/news-release-details/westlands-advisory-names-fortinet-leader-ot-cybersecurity,"Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif","Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT"
 4bcc7c2342b7,4bcc7c2342b7,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Network Security,Article,Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5,,
 2ab776f48c20,2ab776f48c20,2026-11-18 08:00 UTC,Vulnerabilities & Patching,Fortinet,Google News: SonicWall,Network Security; Vulnerability Management,Article,Hackers Target Cisco & Fortinet VPN Vulnerabilities in New Wave of Cyberattacks,https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTlUSFBTcjNJVGlUX0Q5cEZIV1B3ekJmQ2tpUWdDbUdLOFlIcUhLWkI0VEZxbnNwR0pOMmJ5Wm91VVRZVm45ckxoRDJUWEd6dTA2UWhITElwWlQxTEw3OVRBU2ZGamozbW1EUWNHbmZReEFyeGxTNnRrTVNDT2c1aS11TF9ycndyTVVubTlZMVRITUZLNGl2LVV1Q1cwWFZIQW53SA?oc=5,,
 b49e3ddf2669,3e4ac69c82a1,2026-11-12 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security,Article,T-SQL Being Abused to Deliver Malware on Compromised MS SQL Servers,https://feeds.fortinet.com/~/972883538/0/fortinet/blog/threat-research~TSQL-Being-Abused-to-Deliver-Malware-on-Compromised-MS-SQL-Servers,"We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help...","Conclusion

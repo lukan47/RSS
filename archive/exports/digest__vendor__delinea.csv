@@ -1,4 +1,105 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+f3fbcdfe2de8,f3fbcdfe2de8,2026-12-10 21:56 UTC,General Security News,Delinea,Delinea Blog,AI Security,Article,Quantum Computing: The Impact on AI and Cybersecurity,https://delinea.com/blog/quantum-computing-the-impact-on-ai-and-cybersecurity,Mid-term (2030s) The 2030s are commonly viewed as the decade when quantum computing may achieve a practical impact on cybersecurity for both attackers and defenders,"What you will learn
+
+Who could misuse quantum computing, and when? Learn about the risks of quantum-enhanced AI and how to prepare for emerging cyber threats.
+
+In June 2025, I asked what happens when AI gets access to quantum computing: faster model training, faster vulnerability discovery and more convincing phishing aimed at your identities. The question still stands, and it's more urgent now.
+
+On December 2, 2026, the Office of the National Cyber Director, the NSA and CISA said U.S. AI companies have disclosed discoveries that affect the security of some cryptography in use today. The agencies see no immediate and widespread threat. The models behind those discoveries run on classical computing infrastructure. Quantum computing could speed up that kind of work further, and the scenarios below describe where that could lead for attackers and for defenders.
+
+Two parts of the original have aged. The funding figures and the 'Y2Q"" (Year to Quantum) forecast of about 2028 are 2025 estimates. The dates that matter now are policy dates, and the update lists them.
+
+The lesson is sharper than it was in 2025: assume breach, and don't trust the wire. Make credentials ephemeral, so captured traffic yields nothing usable whenever someone decrypts it.
+
+The original post follows.
+
+The cybersecurity implications of quantum computing are often linked to cryptography, highlighting the urgent need to adopt post-quantum cryptography (PQC).
+
+I addressed this topic in my previous blog, Transitioning to Quantum-Safe Encryption, where I outlined Delinea's approach to incorporating PQC and our plans for transitioning it across our product lines.
+
+However, a more pressing concern is the potential for quantum computing to significantly enhance AI, surpassing the capabilities of today’s classical high-performance computing (HPC) systems. The intersection of quantum computing and AI is leading to developments such as quantum machine learning (QML) and quantum-enhanced AI (QAI), which are poised to transform cyber threats.
+
+If quantum-enhanced AI poses such a risk, what steps can we take against emerging cyber threats?
+
+You might have wondered the same things I did when I began researching quantum-enhanced AI: who can use quantum computing for malicious purposes, and when might this become a serious threat? If quantum-enhanced AI poses such a risk, what steps can we take to prepare and defend against it?
+
+That's what this blog will cover.
+
+Quantum computing and AI combine to create a quantum race
+
+Governments and nation-states are investing heavily in quantum computing and AI to access QML capabilities and gain an advantage in the digital world.
+
+The National Institute of Standards and Technology (NIST) has been researching the effects of quantum computing on cryptography for some time, preparing for ""Q-day"" when a quantum computer could realistically break current encryption algorithms. This would be similar to cracking the ciphertext created by the Enigma machine of the 20th century.
+
+The U.S. Congress passed the National Quantum Initiative (NQI) Act to create the National Quantum Initiative and accelerate U.S. leadership in quantum information science, which now has a budget of approximately $1B for research across many of the larger agencies of the U.S. Federal government.
+
+That pales in comparison to China's reported $15B budget for quantum research.
+
+When will quantum AI transform cybersecurity?
+
+Estimating when quantum-enhanced AI will become practically viable for cyber offense or defense is challenging. Forecasts vary widely, but there is some consensus on the milestones to watch.
+
+Near-term (2020s)
+
+In the remainder of this decade, experts anticipate continued progress but no decisive quantum advantage in cybersecurity yet. Quantum computers today are too error-prone and small-scale to outperform classical machine learning on meaningful security tasks.
+
+Rapid advances are still being made. Institute of Electrical and Electronics Engineers (IEEE) experts warn of a possible ""Y2Q"" moment (or NIST Q-day) within the next five years, when certain encrypted data could be decrypted by quantum means.
+
+This aggressive estimate implies that by about 2028, a quantum computer might break some currently secure encryption, a claim reflecting optimism in error-correction breakthroughs.
+
+Mid-term (2030s)
+
+The 2030s are commonly viewed as the decade when quantum computing may achieve a practical impact on cybersecurity for both attackers and defenders. Multiple forecasts converge on the mid-2030s as a critical window.
+
+The UK's National Cyber Security Centre (NCSC) has set 2035 as a deadline by which organizations must be quantum-ready, implying an expectation that quantum attacks (especially on cryptography) could materialize by then.
+
+Some experts believe advances in quantum error correction could accelerate the timeline, making quantum decryption of certain ciphers possible by around 2035, much sooner than previously thought.
+
+Quantum-enhanced AI (QAI) in cybersecurity
+
+Quantum computing will redefine the way we think about computing by using the unique properties of quantum qubits, such as superposition and entanglement, to solve complex problems faster. The technology may also be combined with classical high-performance compute clusters as co-processors for specific tasks and problems that benefit from these advanced, unique capabilities.
+
+Two fundamental quantum machine learning algorithms enhance AI by enabling faster model training and improving optimization: quantum support vector machines (QSVM) and quantum neural networks (QNN). This also allows AI to sift through massive datasets to identify quicker methods for attacking or defending against cyber threats.
+
+Offensive use cases for quantum-enhanced AI :
+
+Faster training of malicious AI models. Since quantum computing can drastically accelerate machine learning and model training through new QML algorithms, attackers may dramatically enhance the effectiveness of their attacks. They may optimize existing malware attacks, analyze vulnerabilities to discover new ways to access data, and develop improved AI-driven social engineering models.
+
+Advanced deepfake and phishing attacks. Quantum-enhanced AI has the potential to generate ultra-realistic deepfakes or spear phishing emails. OpenAI's studies show that attackers are using GPT-style tools to craft spear phishing content. Quantum can accelerate the creation of realistic voice or video deepfakes for impersonation, which are typically used in business email compromise (BEC) attacks.
+
+Automated vulnerability discovery. Quantum-enhanced AI has the potential to discover vulnerabilities in binary code much faster than current AI tools that are used to help complete or suggest code changes. Cyber criminals using this technology could find zero-day vulnerabilities and weaponize them in a fraction of the time it currently takes.
+
+Defensive use cases for quantum enhanced AI:
+
+Automated vulnerability remediation. Similar to how an attacker would use QAI to find vulnerabilities, those defending their assets can use the same technology to identify and address vulnerabilities before attackers exploit them. Development and quality assurance teams should embrace this technology as soon as possible to eliminate potential vulnerabilities in the code before it is published or pushed to production.
+
+Advanced pattern recognition for threat detection. Organizations should start using AI-enhanced threat detection to pave the way for quantum-enhanced AI. They should ensure they have the ""sensors"" in place to gather the activity and intelligence required for the analysis to find threats.
+
+The path forward: Preparing for quantum-AI security
+
+The cybersecurity community has faced many paradigm shifts, such as from mainframe to client-server, physical to virtual computing and monolithic applications to microservices. What sets quantum-enhanced AI apart is the potential speed of transition and the fundamental advantage it provides to offensive operations. We must use this new computing capability to strengthen our defenses and ensure that the machines don't take over. (Perhaps I've watched too many sci-fi movies?)
+
+Here are some steps you can take today:
+
+1. Invest in PQC services before it becomes an emergency. There is no way to reactively prevent a breach in a ""harvest now, decrypt later"" attack. The NIST already selected and standardized new PQC algorithms between 2022 and 2024, and agencies are moving to implement them.
+
+A joint advisory by CISA, NSA and NIST urges organizations to ""begin preparing now by creating quantum-readiness roadmaps, conducting inventories, applying risk assessments, and engaging vendors."" Delinea Secret Server's Quantum Lock is just the beginning as we invest in PQC research and integration.
+
+2. Support research into defensive applications of quantum-enhanced AI. Begin cultivating knowledge in quantum basics and quantum-safe software development. The goal is to develop familiarity with QAI technologies early, through prototypes and pilots, so you can quickly deploy quantum-enhanced solutions when more powerful hardware becomes available.
+
+3. Implement AI security and risk management. Don’t ignore AI security basics while focusing on quantum. The emergence of QAI doesn't negate existing AI risks like model theft, data poisoning or adversarial examples; in fact, quantum could amplify them. Adopting frameworks such as NIST's AI Risk Management Framework and MITRE's Adversarial ML Threat Taxonomy (ATLAS) is a recommended step.
+
+Check out Delinea's Continuous Identity Discovery to find sanctioned and unsanctioned use of AI across your organization.
+
+Read Gartner research: Start your quantum strategy now. If you haven't already, you should adopt a zero trust mindset for all access management.
+
+The creation of quantum-enhanced AI represents both an imminent threat and an advantage for cybersecurity. Offensively, it could empower threat actors with capabilities that surpass today's defenses, from cracking encryption to enabling adaptive AI-driven attacks.
+
+The same technologies could transform threat detection and prevention if harnessed effectively. The race is on: AI vs. AI at quantum speed, with critical infrastructure and data at stake. The quantum-AI security revolution won't happen overnight, but it’s coming. The organizations that prepare today will be among the ones still standing tomorrow.
+
+Extend privileged access, everywhere, with Delinea Platform
+
+Ensure least privilege best practices and improve your security posture across the enterprise, even as roles, permissions, and IT resources change."
 590fdb3038a6,590fdb3038a6,2026-12-10 13:00 UTC,General Security News,Delinea,Delinea Blog,AI Security; Identity Security Posture Management,Article,AI Agent Access Podcasts: Why Inherited Permissions Raise Your Risk,https://delinea.com/blog/is-your-access-model-ready-for-ai-agents,An agent given a goal will use whatever access is available to reach it,"What you will learn
 
 How inherited permissions turn over-provisioned accounts into over-provisioned agents, why one-time verification falls short and how to start reducing agent risk.
@@ -589,36 +690,3 @@ Cloud IAM got the cloud control plane right, and it should stay in charge there.
 WHITEPAPER The AI Enforcement Gap
 
 See where the gaps are and how to extend control from the point of access to the moment of action."
-a383e0f69cbb,a383e0f69cbb,2026-11-23 20:47 UTC,General Security News,Delinea,Delinea Blog,Container Security; Identity Security Posture Management,Article,Onboarding and offboarding: the decision you didn't know you already made,https://delinea.com/blog/onboarding-and-offboarding-the-decision-you-didnt-know-youd-already-made,"Documents don't revoke access; people do, and only when they remember","What you will learn
-
-Discover how automated identity management transforms onboarding and offboarding, enhancing security and efficiency while eliminating manual checklists.
-
-The checklist nobody trusts
-
-There's a Notion page at most companies called something like *IT Offboarding, Do Not Delete*. It was written by someone who left 18 months ago. Nobody's updated it since, because updating it means admitting nobody trusts it, and nobody has a sprint to rebuild it.This is the page someone opens on a Friday afternoon when an engineer's last day gets moved up without warning. It has 15 systems, SSH keys, database credentials, the Kubernetes cluster, the AWS console and a VPN client from 2022 that half the team forgot still exists. The page tells you where to look.
-
-It doesn't tell you what's missing, and whatever changed since someone wrote it is exactly what's missing. Onboarding is the same checklist run forward because a new hire needs the same 15 things. Someone spends Monday morning clicking through admin panels instead of doing actual work.The real cost compounds instead of resetting with each cycle. Every manual step is a place someone assumes it's handled instead of knowing it is. Multiply that across a growing infrastructure footprint and the security posture is built on optimism.
-
-Make identity the system of record
-
-A runbook is a document. Documents don't revoke access; people do, and only when they remember. Tying access to identity itself, through the existing identity provider (IdP) fixes that. Add someone to the right group in Okta or Entra, and access to servers, databases, and clusters follows automatically, scoped to a role rather than assigned on a per-resource basis.Remove them, and turning off a single identity in the IdP disables everything downstream. It makes sense to treat onboarding and offboarding as an identity event rather than a checklist, because the IdP was always meant to be the system of record. Most companies just never wired it tightly enough to trust it.
-
-Infrastructure doesn’t wait for the checklist
-
-Infrastructure grows on its own now, and none of it shows up on that Notion page, because nobody thinks to write it down. Someone spins up a database for a proof of concept, someone else stands up a cluster to test an idea and moves on and none of it goes through an intake process because there wasn't one. That resource sits unmanaged until somebody happens to notice it.Make it a habit to scan cloud environments for new compute, database and cluster resources and bring them under management with far less manual work than registering each one by hand. This shrinks the gap between a resource existing and a resource being governed to near real time. It covers what you can broker, not a full asset inventory, and it won't surface every IAM role floating around an account.
-
-Service accounts need a lifecycle too
-
-Service accounts have the exact same onboarding and offboarding problem humans do, and almost nobody treats it that way. A CI/CD pipeline gets a token with more access than it needs because scoping it precisely takes an extra hour nobody has, and that token outlives the project. Nobody offboards a service account, because nobody tracked it as an employee-shaped thing to begin with.A service account created for that pipeline gets the same lifecycle discipline as a human does. It's owned and shut off in one action when the job ends. That's real, and it's a gap most access tools skip. Delinea governs the access identity uses. The underlying IAM role or Kubernetes service account still belongs to AWS, GCP, or the cluster's RBAC. A narrower claim than solving machine identity outright, and a more useful one for exactly that reason.
-
-What building it yourself means
-
-Building this in-house means writing and maintaining a separate integration for every system offboarding must reach: one to revoke SSH certificates, another to drop database roles, another to pull someone out of Kubernetes RBAC and another to strip cloud console access. Four integrations minimum, before discovery even enters the picture, plus a service account policy someone actually enforces instead of writing down and forgetting.It becomes a maintenance contract nobody signed, renewing every time a team adopts a new database engine or a cloud provider ships a resource type nobody's seen yet. Buying means someone else stays on the hook for keeping those integrations correct while the infrastructure changes every quarter, so the team doesn't have to.
-
-What offboarding should look like
-
-Go back to that Friday afternoon. The engineer's last day gets moved up, and instead of pulling up a stale Notion page and hoping to remember 15 systems, someone turns off one identity in the IdP. Any service accounts tied to that engineer get caught in the same motion. The database a contractor spun up last month is already inside the fence, found before anyone had to look for it. Nobody's checking a list and hoping. There's no list to check.
-
-Why buy instead of build
-
-That's the argument for buying this instead of building it. Doing it well in-house means standing up identity-tied revocation, cloud discovery and service account lifecycle management as three permanent engineering commitments, maintained forever by people who could be shipping product instead."

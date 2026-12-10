@@ -1,4 +1,36 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+178b6bd51dc2,178b6bd51dc2,2026-12-10 18:42 UTC,General Security News,Secureworks,Cato Networks Blog,Other/General,Article,What Post-Quantum Cryptography Reveals About Cato’s Architecture,https://www.catonetworks.com/blog/what-post-quantum-cryptography-reveals-about-catos-architecture/,"A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased years before the requirement emerged","AI is compressing the time between a technological innovation and the moment enterprises have to respond. Security requirements can change faster than the hardware refresh and patch cycles that govern much of enterprise infrastructure. A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased years before the requirement emerged.
+
+For Cato customers, modernization continues after deployment. As the Cato SASE Cloud evolves, the network they already rely on can gain new protections. The move to post-quantum cryptography (PQC) shows what that means when a security transition moves faster than the infrastructure lifecycle.
+
+The value of Cato’s architecture in the AI era
+
+Infrastructure decisions used to be easier to tie to a hardware lifecycle. Enterprises could assess what they needed, commit capital to equipment, and revisit the decision at the next refresh, often five to seven years later. That planning model becomes harder to rely on as AI accelerates research and changes what attackers may be capable of. A device can still have years of useful life when the way it secures a connection needs to change. That’s why moving network and security capabilities into the cloud matters. It gives enterprises a way to adopt new protections between capital investment cycles.
+
+The value of Cato’s architecture is that enterprises can evolve their infrastructure without having to transform it all over again. The Cato SASE Cloud brings networking and security together across a global cloud that serves branches and remote users. A capability introduced in the cloud can extend through the service customers already use. When a change also requires new software at the branch, Cato can coordinate updates at both ends of the connection so supported sites can adopt it on the infrastructure they already have. Cato’s platform architecture · Cato’s post-quantum readiness update
+
+For an enterprise deciding what infrastructure to depend on for the next several years, that changes the value of the investment. The network can meet the business’s needs today and take on protections that didn’t exist when the enterprise made the decision. With AI making the timing and impact of the next change harder to predict, that ability to evolve is a concrete reason for confidence.
+
+Cryptographic agility for what comes next
+
+When cryptographic standards change again, Cato can coordinate the cloud and branch updates through the same architecture. IT can focus on which connections need the new protection first and verify where it’s in use, without having to plan upgrades site by site.
+
+The NSA’s call to act brings that value into focus
+
+On December 2, the NSA urged operators of U.S. National Security Systems to immediately accelerate their transition to PQC following disclosures from frontier AI companies. A separate joint federal statement assessed that the advances posed no immediate, widespread threat to current cryptography. Enterprises have a reason to start now: attackers can capture encrypted traffic today and hold it for future decryption. IT can identify connections carrying data that must remain confidential for years and check whether both ends can support stronger protection.
+
+PQC shows what customers can do today
+
+Customers can already use hybrid post-quantum key exchange on supported Windows remote access tunnels and a post-quantum preshared key on compatible site-to-site IPsec tunnels. For supported inspected web traffic, IT can see which algorithms each side negotiated and set key exchange requirements for each side independently. Cato began building post-quantum protection into its cloud more than a year ago and is expanding coverage in phases across its global backbone and to more branch and user connections. Cato’s post-quantum readiness update
+
+Enterprises evaluating Cato can start with one connection that carries information the business will still need to protect years from now. Cato can help IT determine what protection is available today and how to verify it. That gives the enterprise a practical way to protect priority traffic and see how a new security capability reaches infrastructure already in service.
+
+Ready for today and what comes next
+
+Enterprises have to make infrastructure decisions before they know what the next change will demand. Choosing Cato gives them a network and security foundation that meets today’s needs and continues to modernize in service. As AI accelerates change, that’s what gives customers confidence in the architecture. They can build on the infrastructure they already depend on when a new requirement arrives.
+
+The post What Post-Quantum Cryptography Reveals About Cato’s Architecture appeared first on Cato Networks."
+4c71efc60249,4c71efc60249,2026-12-10 08:00 UTC,General Security News,Secureworks,OpenAI Blog,Other/General,Article,Reconstructing molecular structures with AI,https://openai.com/index/reconstructing-molecular-structures-with-ai,Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice,"Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work."
 4ac5f63540a0,f653dee337ce,2026-12-10 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"December 10, 2026",https://docs.taegis.secureworks.com/release/notes/#3931-december-10-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
 
 3.9.27 (November 5, 2026)🔗
@@ -765,25 +797,6 @@ The advisory's indicator list leans on behavior: bursts of reconnaissance traffi
 IC3 also publishes a STIX (JSON) attachment alongside the advisory. The FBI's published IP addresses come with a caution of their own: cloud addresses get reassigned, so check them against current telemetry before blocking.
 
 Organizations that find any of this are asked to report it to a local FBI field office or through IC3, with logs, artifacts, and impact details."
-1cc45a56e6b8,1fee0c11712b,2026-12-04 12:38 UTC,"Attacks, Breaches & Threat Intel",Secureworks,The Hacker News,Endpoint Security; Threat Intelligence,Article,"U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html,government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime...,"The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.
-
-As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms following ransomware attacks. It will also require medium- and large-sized private-sector organizations to report attacks.
-
-These entities will be required to report a ransomware attack within 72 hours of discovery, and submit a detailed report after 28 days. Other organizations not covered by the ban should notify the government within 24 hours of making a ransom payment.
-
-""The targeted ban will undercut the lucrative business model that fuels the crime, making critical sectors a less attractive target and deterring criminals,"" the U.K. Cabinet Office said in a press statement. ""The mandatory reporting requirement for medium and large businesses will ensure government, law enforcement, and intelligence agencies have the information they need to track and investigate criminals.""
-
-Businesses that are not required to report will be encouraged to report the incidents voluntarily. More than 300 organizations are estimated to have reported such attacks over the past year through its Report Fraud initiative.
-
-In addition, the payment ban will be supported by £90 million ($116.5 million) of investment for small- and medium-sized businesses. The funding is expected to go toward ensuring organizations across the U.K. to access expert services from the National Cyber Security Centre (NCSC) to defend against cyber threats and respond effectively to incidents.
-
-Since 2024, the U.K. government said it has sanctioned 63 Russian-speaking ransomware criminals, who have caused millions of dollars of damage to UK organizations. Cyber attacks have cost U.K. organizations nearly £15 billion ($19.4 billion) each year.
-
-""Through our National Cyber Action Plan, we will take decisive action to put a stop to this extortion racket and significantly boost our country's cybersecurity,"" Security Minister Dan Jarvis said. ""We are making the U.K. a much harder target, forcing cyber criminals to think twice before attacking our critical services.""
-
-The development comes as ransomware continues to be a persistent threat, with more than 1,100 attacks recorded in November 2026, up from 1,040 logged in October. The vast majority of the attacks have targeted businesses, government entities, healthcare companies, and educational institutions.
-
-The most prolific ransomware groups during the time period were N0n (124), The Gentlemen (116), INC (82), Qilin (78), and PixelLeaks (43). The U.S. was the most attacked country with 543 ransomware intrusions, followed by Canada (60), Germany (49), the U.K. (35), and India (31)."
 378e098eb565,378e098eb565,2026-12-02 12:00 UTC,Vulnerabilities & Patching,Secureworks,CISA Advisories,Other/General,Article,Defense Critical Infrastructure Community Coordination Guide,https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide,"Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated...","Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.
 
 This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It outlines a practical, five-step framework that can help clarify shared dependencies and strengthen resilience:
@@ -889,7 +902,6 @@ Building for the autonomous future
 If we want to successfully integrate Agentic AI, we have to treat wireless infrastructure, including Wi-Fi, cellular, and mesh networks as the vital backbone of autonomous operations.
 
 This requires prioritizing a wireless infrastructure that guarantees the reliability needed for critical human-on-the-loop interventions. By treating the wireless network as the primary indicator of network operational health, we can move from reactive troubleshooting to proactive oversight. When we have the right tools to identify fault domains in real-time, we empower our teams to manage these complex environments with confidence. Ultimately, the success of your AI is more than the intelligence of your agents; it’s the intelligence and reliability of the wireless infrastructure that supports them."
-f2e97951a8d5,f2e97951a8d5,2026-11-25 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Dark Reading,N/A,Article,"Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing,,
 13fb78ab3d83,13fb78ab3d83,2026-11-24 08:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Google News: Deloitte,N/A,Article,Report: Deloitte finds manufacturing expanded in 2026 despite supply chain uncertainties,https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmI0b3QxYjZlMGtXRWRQTGdHR1lLT29FNkE5UHNzRVVWbTMydVhyaDdjSXdXMllLaTI4VG1rRGJqWVpjNm9kalhHdVpzWlVpbHcxTUNlZFY2NnF0aXRnc0pWQ2NWOWFaY2lpNVhvTmxPNWlocEJsVHJZamxWV2N4RGpwS3NoaWJJUjBfTTFuTUFKaEpyaFgwbXQ3eDlBT3pFb0hfel90aVBMOGhOLXgxM1hsdzZOd2Y0bUxGNFN2WmpBREZLbHFZbW5FOWdDalZZcTV5ejdQT2VSbDVZenc?oc=5,,
 d60bd6a8e339,d3c48acb5ca0,2026-11-23 14:00 UTC,General Security News,Secureworks,Huntress Blog,Endpoint Security,Article,"A Buffet of ClickFix: Lures, Infrastructure & Payloads",https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure,"Our first audience poll found that 40% of respondents had not seen ClickFix in the wild, while the remaining 60% had run into it as a user, in a SOC investigation, or both","Amazon, ChatGPT, Google Docs…we've seen them all being impersonated in ClickFix campaigns. Also known as ""paste and run"" or ""fake CAPTCHA,"" ClickFix lures trick users into copy/pasting a command in their terminal under the guise of a technical ""fix"" or software download. Just one malicious command pasted into a Run box can open the door to infostealers, remote access tools, ransomware, or other malicious software.
 
@@ -956,21 +968,6 @@ Archives or executables appearing in user-writable locations
 New scheduled tasks, new Run keys, or unexpected SSH connections
 
 Like what you just read? Join us every month for Tradecraft Tuesday—our live webinar where we expose hacker techniques and talk nerdy with live demos. Snag your spot now!"
-4fa8547f7f9a,4fa8547f7f9a,2026-11-23 12:00 UTC,General Security News,Secureworks,Cisco Newsroom,Other/General,Article,Ramaphosa visits Cisco campus to explore digital infrastructure and cybersecurity opportunities,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/ramaphosa-visits-cisco-campus-to-explore-digital-infrastructure-and-cybersecurity-opportunities.html?source=rss,"South Africa's engagement with the company forms part of broader efforts to strengthen the country's technological capabilities and build an inclusive, competitive digital...","By: Nana Appiah Acquaye
-
-South African President Cyril Ramaphosa has visited the Cisco campus in Silicon Valley, California, as part of efforts to explore opportunities for strengthening the country's digital infrastructure, modernising government services and accelerating digital transformation.
-
-The President was hosted by Chuck Robbins, Chairman and Chief Executive Officer of Cisco, and Francine Katsoudas, Executive Vice President and Chief People, Policy and Purpose Officer.
-
-The engagement formed part of Ramaphosa's working visit to Silicon Valley, where he is meeting global technology leaders to learn from their experiences and explore solutions that could support South Africa's digital development priorities.
-
-Discussions and engagements during the visit are aimed at identifying opportunities to enhance cybersecurity, strengthen digital infrastructure and improve the delivery of government services through technology.
-
-The visit also seeks to identify potential areas for investment, skills development and knowledge exchange to support the growth of South Africa's digital economy.
-
-Cisco is a global technology company specialising in networking, cybersecurity, cloud computing and digital communications.
-
-South Africa's engagement with the company forms part of broader efforts to strengthen the country's technological capabilities and build an inclusive, competitive digital economy through collaboration with global technology companies."
 6c3f18be537b,6c3f18be537b,2026-11-18 11:00 UTC,General Security News,Secureworks,Broadcom/Symantec Blog,Endpoint Security,Article,Behind the Power Outage: Unmasking a New Intrusion Vector in Enterprise Infrastructure Tools,https://www.security.com/threat-intelligence/power-management-software-attack-vector,"Significance In this attack, we have seen how attackers abused the legitimate documented features of a widely used and trusted application, CyberPower’s PowerPanel Business...","Stage 3: Use the channel as a general remote shell
 
 As expected, the attacker did not use their access for triggering actions from power events. Instead, they just used it to run arbitrary commands. Each command below was executed by the PPB service through cmd.exe.

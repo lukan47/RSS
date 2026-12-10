@@ -1,5 +1,135 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+95fd5c304e3b,95fd5c304e3b,2026-12-10 20:37 UTC,General Security News,Microsoft Security,Microsoft Security Blog,Threat Intelligence,Article,From first alert to verified outcome: How to operationalize Microsoft Perception,https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424,"It coordinates the Threat Intelligence, Recon, Detection Authoring, and Posture Prioritization agents to assess relevance, find attack paths, propose detections, and rank fixes","Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in control.
+
+In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool used by cybercriminals. In our recent ARTEX analysis, Perception turned a single threat report into exposure checks, detections, and prioritized fixes.
+
+As attackers accelerate, security teams need to keep pace. But adopting agentic security is about more than turning on new technology. It means finding where agents add the most value, building them into everyday operations, and measuring the impact.
+
+Microsoft Perception changes how that work gets done. Instead of coordinating individual tasks across agents and tools, your team sets the security objective. Specialized agents and ready-to-use playbooks then help discover, understand, and mitigate threats and exposure. Your team keeps control of critical decisions.
+
+Figure 1. Your team sets the objective and approves actions. Specialized agents share context and build on each other’s findings.
+
+Today, we’re introducing the Microsoft Perception Operations Guide, a practical framework to help security teams move from initial adoption to measurable security outcomes. In this blog, we’ll walk through five key steps for putting Perception to work:
+
+Establish operational readiness.
+
+Start with high-value SOC scenarios.
+
+Expand into proactive protection.
+
+Validate adoption in the first week.
+
+Measure impact and scale adoption.
+
+Step 1: Establish operational readiness
+
+Before you run your first playbook, complete the following readiness checks and assign a clear owner to each:
+
+Availability, licensing, and data: Platform administrators confirm the getting-started requirements and agent prerequisites outlined in the Microsoft Perception documentation.
+
+Permissions and access: Administrators configure agent access and ensure analysts have the required permissions to run playbooks and review sessions.
+
+Next, establish clear ownership for reviewing findings, approving actions, executing changes, and verifying outcomes. Align on how your team will measure success as you bring Perception into everyday security operations.
+
+Step 2: Start with high-value SOC scenarios
+
+Start in your SOC with alert triage and attack investigation. Figure 2 shows the playbooks for each starting point and the teams that use them.
+
+Figure 2. Three starting points for Perception. Most teams start with their alerts, then add threat-led and exposure-led work.
+
+Automate alert triage. Let Perception triage alerts across supported workloads and alert types. The Triage alert playbook runs the Triage Agent automatically on your alert queue, or you can run it manually on any supported alert. The agent records its reasoning, closes false positives, and leaves true positives open for investigation. Analysts sample verdicts and teaches the agent where needed. The SOC manager tracks coverage and verdict quality.
+
+Accelerate attack investigation. Use the Investigate attack playbook Investigate attack playbook to investigate incidents across a broader range of scenarios, including those beyond current triage coverage. Decide which incidents it covers and who starts each session. The Attack Investigation Agent reconstructs the full attack story, including Classification, Confidence level, timeline, affected entities, scope, and impact, and recommends next steps. Analysts or incident responders review the evidence and decide how to respond. Approved actions go to owners, who track them through to verified completion.
+
+Step 3: Expand into proactive protection
+
+Once triage and investigation are part of daily SOC work, bring in your threat intelligence, detection, and exposure teams.
+
+Turn threat intelligence into detections. Run Extract threat intelligence on a relevant threat article to assess its relevance and get hunting queries and defensive recommendations. Run Detect emerging threats playbook to get detection proposals tailored to your environment. Detection engineers review and test each proposed rule, check its expected alert volume, and save the rules they approve.
+
+Protect against a specific threat. When a threat needs a broader assessment, run Protect against a threat playbook, as in the ARTEX analysis. It coordinates the Threat Intelligence, Recon, Detection Authoring, and Posture Prioritization agents to assess relevance, find attack paths, propose detections, and rank fixes. Intelligence analysts review the threat assessment, exposure and identity teams validate the findings. Detection engineers review the detections, and service owners carry out approved fixes and verify the result.
+
+Reduce exposure continuously. Beyond specific threats, run Identify attack paths, Assess identity risks, and Plan for posture remediation to find and rank exposure across your environment. These playbooks produce findings and ranked recommendations. They don’t exploit vulnerabilities or change your environment. Exposure teams validate the findings and route accepted priorities to service owners.
+
+Step 4: Validate adoption in the first week
+
+Use the first week to check setup, establish operational routines, and find gaps. These milestones below provide a recommended adoption cadence, with actual timing dependent on your environment.
+
+When
+
+What to do
+
+Day one
+
+Enable supported coverage and verify access. Review Triage alert output, and confirm an Investigate attack session is tied to the intended incident. If automation is on, confirm a qualifying event starts the expected playbook. Record exceptions.
+
+Each shift
+
+Analysts review a sample of agent output, correct dispositions, and route failures and consequential findings to their owners.
+
+During week one
+
+Run a relevant threat article through a threat playbook and review the detection proposals with your detection engineers.
+
+End of week
+
+Review coverage, verdict quality, time to decision, consumption, accepted actions, and exception recovery before you expand.
+
+By the end of the week, supported coverage is running, analysts use reviewed outputs, and follow-up actions have owners and due dates. Consequential actions close only with verification evidence.
+
+Step 5: Measure impact and scale adoption
+
+Suggested measures beyond the number of playbooks run:
+
+Area
+
+What to track
+
+Coverage
+
+Share of supported alerts and incidents processed, and remaining gaps.
+
+Quality
+
+Verdict accuracy, analyst corrections, and exception rates.
+
+Efficiency
+
+Analyst time saved, investigation duration, and time to decision.
+
+Security outcomes
+
+Validated detections, completed response actions, and verified exposure reduction.
+
+Consumption and ROI
+
+Agent consumption, cost per outcome, and operational savings.
+
+Use the Perception cost management guidance to estimate costs, set budgets, configure notifications, and establish an ongoing review routine. To forecast consumption for your alert and incident volume, use the Perception cost estimator Then compare the cost of agent work with the same work done manually. Direct savings are only part of the value. Factor in faster security decisions and the ability to shift analyst capacity toward higher-value investigations and proactive protection.
+
+Use these results to decide where to expand coverage and automation, which playbooks to add, and which teams to bring in. Review outcomes regularly with your SOC, threat intelligence, detection engineering, and exposure teams. Over time, findings from one workflow set the next objective, and protection becomes continuous.
+
+Put Microsoft Perception to work today
+
+The opportunity with agentic security goes beyond accelerating individual tasks. It’s about moving toward a security operation where teams can keep pace with emerging threats, act on findings faster, and dedicate more of their expertise to proactive defense.
+
+Start with the scenarios that deliver the most value today, measure the impact, and build from there. As adoption grows, Microsoft Perception helps connect security work across teams, turning individual findings into coordinated defense while keeping humans in control.
+
+Put Perception to work: Explore the Microsoft Perception Operations Guide for practical guidance on operational readiness, playbook selection, adoption, and measurement.
+
+Discover what’s possible: Learn more about Microsoft Perception.
+
+Stay connected: Follow the Microsoft Perception Community for the latest updates.
+
+The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blog."
 8ceb5e0049cb,8ceb5e0049cb,2026-12-10 14:00 UTC,General Security News,Microsoft Security,OpenAI Blog,Other/General,Article,Honoring human rights defenders,https://openai.com/index/honoring-human-rights-defenders,"Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach","Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach. AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable. That AI-assisted work can help defenders document abuses and get reliable information to journalists, lawyers, and public authorities more quickly, while leaving more time for the human work of building trust, expertly assessing the credibility of evidence, talking to more sources, and strategizing for maximum impact."
+ca210edd3a5e,ca210edd3a5e,2026-12-10 12:00 UTC,General Security News,Microsoft Security,OpenAI Blog,Other/General,Article,Additional privacy information for Australian users,https://openai.com/policies/au-privacy-information,"Whether to take an enforcement action on your account, including where we detect fraud, misuse or breaches of our Terms of Use or Usage Policies; Whether to flag potentially...","Whether to take an enforcement action on your account, including where we detect fraud, misuse or breaches of our Terms of Use or Usage Policies;
+
+Whether to flag potentially harmful activity for review and possible referral to law enforcement or other relevant authorities;
+
+Whether we apply age-appropriate protections; and
+
+Your access to models and features, your usage limits, and any refund entitlements in accordance with your plan."
 da33fb517eb3,da33fb517eb3,2026-12-09 16:13 UTC,Product & Roadmap,Microsoft Security,Bitdefender Business Insights,Other/General,Article,Simplify MSP Operations with the Bitdefender GravityZone Integration for Datto Autotask PSA,https://businessinsights.bitdefender.com/simplify-msp-operations-bitdefender-gravityzone-integration-datto-autotask-psa,"The integration automatically creates Autotask tickets from supported GravityZone security alerts, bringing those notifications into the service desk’s existing workflow","For managed service providers (MSPs), delivering effective cybersecurity involves more than protecting endpoints. It also requires keeping customer information aligned, translating security alerts into actionable tickets, and ensuring that billing reflects service usage. When these activities depend on manual work across separate platforms, they take valuable time away from supporting customers.
 
 The new Bitdefender GravityZone integration with Datto Autotask PSA brings these workflows together. By connecting GravityZone with the PSA platform MSPs use to manage their service operations, the integration simplifies customer mapping, automates billing synchronization, and turns security notifications into service tickets.
@@ -4747,165 +4877,6 @@ In this post, we looked at access packages in Entra's entitlement management and
 Our next post will explore the impact of access package compromises through examples using access package eligibility, ID Governance roles, and group membership tampering.
 
 We're always eager to hear from you. If you have any questions, thoughts, or suggestions, send us a message at securitylabs@datadoghq.com, or open an issue. You can also subscribe to our newsletter or RSS feed."
-70c3c9f681a1,70c3c9f681a1,2026-11-17 18:14 UTC,General Security News,Microsoft Security,Microsoft Security Blog,AI Security; Vulnerability Management,Article,"Security for the agentic era, powered by Microsoft Perception",https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/,"Accelerate threat detection, investigation, and response with new playbooks and four blue team agents, now generally available: Alert Triage Agent, Attack Investigation Agent,...","In this article
-
-A new cyber stack, built to fight AI with AI
-
-Delivering agentic security at Microsoft Ignite
-
-Secure your foundations
-
-Defend with agents
-
-Secure agentic insiders
-
-Changing how security work gets done
-
-Explore what's new
-
-A year ago, finding a serious, exploitable vulnerability was slow and expensive work done by elite security researchers. That’s no longer true. Over the past 12 months, frontier AI models have become remarkably good at discovering and exploiting software vulnerabilities, and similar levels of capability are quickly becoming available in open weights models with limited cyber guardrails. Attacks that once required specialized resources are now within reach of almost anyone.
-
-We saw what that looks like in a single week this fall when PHP disclosed two critical remote code execution (RCE) vulnerabilities, flaws that let an attacker take control of a server with a single request over the internet.1 At the time of disclosure, tens of millions of internet-facing PHP services were running affected versions. Nearly two weeks later, about 29 million services remained vulnerable. Behind those servers are banks, healthcare providers, energy companies, and much of the infrastructure the internet runs on. And that same day brought five other major disclosures across the industry.
-
-Explore coordinated agents and shared intelligence with Microsoft Perception
-
-Turning a flaw like the PHP one into a working attack once took a specialist team months. Within roughly a day of PHP2Shell’s disclosure, security researchers had developed a working, weaponized exploit. By the following week, that research had expanded to cover additional PHP versions and configurations. The time from discovery to exploit is shrinking from months to minutes.
-
-The physics of cybersecurity are changing, and fast.
-
-AI is amplifying risk. Attackers can now find and exploit gaps faster than defenders can close them.
-
-Attacks are becoming fully automated. AI has moved from assisting attackers, to executing their tasks, to planning and running entire campaigns on its own.
-
-Agents are the new insiders. While not inherently malicious, they perform tasks and business workflows at machine speed, around the clock, and have broad access to data, apps, tools, and other agents. Like any insider, they can make mistakes, be manipulated, or be compromised.
-
-What we built for humans does not scale for AI. Frontier Transformation starts with business outcomes and a simple idea: technology was invented to serve humanity, not the other way around. To help organizations bring their ideas to life and innovate safely in the agentic era, we need a new cyber stack, built for agentic security.
-
-A new cyber stack, built to fight AI with AI
-
-The Microsoft cyber stack has three layers:
-
-Signals, sensors, and actuators. This foundational layer is powered by sensors and actuators in Microsoft Defender, Microsoft Entra, Microsoft Intune, Microsoft Purview, Microsoft Sentinel, the network, the operating system, the browser, and our hyperscale cloud. Sensors tell you something is wrong. Actuators let you do something about it: contain a device on the network, revoke an identity’s access, or block an agent at the authorization layer. And because we know we’re not the only security solution provider in your environment, we connect to the wider ecosystem through more than 500 connectors. Together, Microsoft and partner sources produce more than 165 trillion signals a day,2 which, enriched by Microsoft and customer threat intelligence, fuel the context layer.
-
-Context. This layer organizes those signals, together with each customer’s own environment, into agent-ready, real-time understanding of the digital estate that is optimized for precision, recall, and token efficiency.
-
-Agents, harness, and models. On top are specialized security agents that work together as teams through playbooks, directed by a harness, and a multi-model approach that uses the right model for each task, designed to ensure effective and efficient security outcomes, at scale.
-
-Delivering agentic security at Microsoft Ignite
-
-At Microsoft Ignite 2026, we’re delivering innovation across every layer of the stack. It starts with Microsoft Perception, now generally available.
-
-Perception brings the top of the stack together. It orchestrates red, blue, and green team agents through playbooks, working together in a closed loop to deliver security outcomes. Red team agents simulate attacks from an attacker’s perspective before a breach occurs. Blue team agents detect, triage alerts, and investigate attacks, freeing analysts to focus on the critical decisions that matter most. Green team agents fix and remediate.
-
-Perception is built to help security teams move at machine speed, drive outcomes rather than tasks, and automate while staying in control. Your team sets the guardrails and signs off on high-impact actions, and automated triggers launch playbooks when an incident meets the criteria you set. New cost management dashboards and a cost estimator help you track AI usage, forecast spending, and connect costs to measurable security outcomes.
-
-Agents are only as good as what they can see and what they can do. That’s why we are investing as much in the foundation as in the layers above it.
-
-Read the Microsoft Perception Tech Community blog
-
-Integrated Security Operations Center (ISOC) in Microsoft Defender, generally available for core capabilities, is part of that foundation. ISOC brings security information and event management (SIEM) capabilities, user and entity behavior analytics (UEBA), threat intelligence, and threat protection and disruption together so you can start your journey to the agentic security operations center (SOC). Eligible Defender Suite, Microsoft 365 E5, and Microsoft 365 E7 customers receive all Microsoft Sentinel SIEM features, 90-day default data retention for Defender data, more than 500 connectors, reduced ingestion rates, and a built-in data lake. The complete breadth of SIEM capabilities is now in preview.
-
-Learn more about the latest updates in Microsoft Defender and Microsoft Sentinel
-
-Read on to learn how Microsoft Perception, ISOC in Defender, and new capabilities across the stack work together to help customers secure their foundations, secure agentic insiders, and defend with agents.
-
-Secure your foundations
-
-Defending against AI-speed attacks starts with closing the doors attackers walk through first, and the scale of that work is increasing. In 2026, more than 96,000 vulnerabilities3 have been published to the CVE (Common Vulnerabilities and Exposures) Program, more than double 2024’s roughly 40,000 and more than 20 times the level of 2010,4 driven in part by AI-assisted vulnerability discovery tools.
-
-Yet only 26% of vulnerabilities in the Cybersecurity and Infrastructure Security Agency (CISA) Known Exploited Vulnerabilities catalog were remediated in 2025, as remediation typically extends into weeks and months. AI finds those gaps faster than teams can close them. Today we’re announcing new capabilities to help.
-
-Strengthen your security foundation with Perception. In preview in January 2027, new AI Readiness Initiatives in Perception turn Secure Now guidance into actionable plans with shared progress tracking, helping organizations close critical security gaps, and prepare for AI adoption. Initiatives focus on scenarios that help reduce AI-amplified risk such as modernizing authentication and deploying monthly updates.
-
-Prioritize and reduce exposure with Perception agents and playbooks. Focus on the risks that matter most and coordinate remediation using threat intelligence and business context. Two new playbooks bring together green team agents, including the Posture Prioritization Agent, now generally available, and the Risk Reduction Agent, now in public preview. Coverage spans Microsoft, Amazon Web Services (AWS), and Google Cloud.
-
-Vulnerability shielding, available in preview, helps protect vulnerable assets from exploitation by applying targeted, temporary protection to buy defenders time before they can apply a permanent patch. During routine operations the Risk Reduction Agent proactively suggests shielding when patches aren’t immediately available. During an active attack, vulnerability shielding helps reduce exposure to certain vulnerabilities by applying targeted, temporary protections while organizations prepare immediate remediation. In supported scenarios, these protections can include adjustments to network accessibility and permissions to help limit exposure.
-
-Secure data across humans and agents with Microsoft Purview. Enhanced data classification drives precise protection with less manual effort, generally available in January 2027. Also entering preview in January: grounding protection for Copilot based on sensitive information types, which lets customers adopt Copilot without labeling every file first, and expanded data loss prevention (DLP) controls for prompts to Copilot and local agents running on Windows, which help protect sensitive data from leaking while customers use AI. Learn how Microsoft Purview accelerates data protection for the AI era.
-
-Defend with agents
-
-A SOC where people work through a queue of alerts by hand can’t keep up with increasingly autonomous attacks. Perception brings specialized red, blue, and green agents, and playbooks that automate common SecOps workflows, so defenders can get ahead.
-
-Stop threats at machine speed with new Perception playbooks and agents. Accelerate threat detection, investigation, and response with new playbooks and four blue team agents, now generally available: Alert Triage Agent, Attack Investigation Agent, Detection Authoring Agent, and Threat Intelligence Agent. Helping teams move from detection to response faster, with less manual effort.
-
-See it in action: Watch agents triage an incoming alert, investigate the attack end to end, and then improve detection rules that help identify similar threats in the future.
-
-Stay ahead of attackers with new Perception playbooks and agents. Proactively find and validate weaknesses with playbooks that coordinate red team agents, including the Recon Agent, now generally available, and the Web App Pen Test Agent, now in preview, helping security teams identify and address vulnerabilities before attackers can exploit them.
-
-See it in action: think like an attacker with the Protect web app playbook, which runs a pen test against your app, surfaces the weaknesses that matter, and drives the fix through to your code in GitHub.
-
-Use Perception in your flow of work. Teams can now invoke Perception playbooks in Defender, connect through Model Context Protocol (MCP) and APIs to SIEM, security orchestration, automation, and response (SOAR), and IT service management tools, and bring in signals from AWS, Okta, and Salesforce. These integrations are in preview.
-
-We are also expanding the preview of Codename MDASH, our agentic code scanner, which helps customers find and fix vulnerabilities. MDASH can now analyze repositories up to 5 GB, run in regulated clouds, and MDASH code scans can be used by the Web App Pen Test Agent to prioritize and fix vulnerabilities. MDASH adds more of the MAI Cyber family, including MAI Cyber 1.1 Flash and MAI-Cyber-2 in preview,5 improving efficiency while maintaining the quality of security findings. Learn more about MAI-Cyber-2.
-
-Sign up to explore Codename MDASH with optional MAI Cyber 1.1 Flash access
-
-Secure agentic insiders
-
-Agents are the new insiders. They operate continuously, collaborate with other agents, change shape, and pursue goals in ways that can surprise the people who deployed them. To mitigate this risk we must discover agents, onboard them to management, secure and contain them, and do it continuously—even as their behavior and context change. Building on our October 2026 announcement, at Ignite we are introducing new capabilities to help customers secure agentic insiders, around the clock.
-
-Continuously contain agentic insiders with new Perception playbooks and agents. Investigate and remediate AI posture risks and anomalous agent behavior with new playbooks and green team agents. Microsoft Entra ID Governance dynamic permissions grant task-scoped, time-bound access, while Conditional Access dynamic controls adjust protections as risk changes. These capabilities remain in limited preview.
-
-Discover, govern, and secure agents with Microsoft Agent 365 and Microsoft Entra Suite capabilities for agentic insiders. Discovery expands by 35 local agent types, to 60 in total, including Claude Code, OpenAI Codex, and GitHub Copilot, plus third-party cloud agents on AWS and Google Cloud. Discovered agents receive a Microsoft Entra Agent ID and can be governed with Conditional Access. Intune policies contain supported local agents on the device. Additionally, Microsoft Autopilot agents get their own Agent user account and ID, so admins can enable Conditional Access, ID Protection, and access governance to the work an Autopilot does under its own identity. Defender and Microsoft Purview Data Loss Prevention protect runtime and sensitive data access, and Dynamic Agent Risk assesses each agent’s exposure, blast radius, and runtime behavior. Available in preview.
-
-While these capabilities can enable customers to secure and contain agents, they will not give them insight into how the model behind an agent behaves. Without that visibility it is hard for customers to answer three basic questions about consequential AI activity:
-
-What was the AI asked and authorized to do?
-
-What happened between the request and the outcome?
-
-Can we independently verify it?
-
-That’s why Microsoft is announcing the next phase of our commitment to responsible AI: the AI Transparency Initiative. We believe every organization should be able to see what its AI accesses and does, independently verify those actions, and control what it is permitted to do, whatever model or provider it runs on. To that end, we are expanding our participation in the National Institute of Standards and Technology’s (NIST) SI Agent Standards Initiative,6 plus drawing on our own research to develop open, industry-wide standards for AI transparency, security, and governance. We’re shaping this approach with more than 40 organizations including Accenture, Adobe, KPMG, Mastercard, and Volvo Cars. And we will implement this work across Microsoft AI models and products, including Microsoft Foundry and Copilot.
-
-The more agency we give AI, the more transparency we should expect in return.
-
-Sign up to help shape the AI Transparency Initiative
-
-Changing how security work gets done
-
-AI is changing how attacks happen, and how security work gets done. Developers, IT, and security teams now share responsibility for building, managing, and securing AI, so Microsoft Foundry, Microsoft Agent 365, and Perception share the same signals and context. Inside the SOC, analysts need agents to defend at machine speed, which is why we’re building agentic security into the tools they already use.
-
-Technology alone won’t get us there. Securing our own environment through the Secure Future Initiative has taught us a great deal, and our Frontier Security Engineers, services teams, and partners are working side by side with customers to put those lessons to work.
-
-Join us at Microsoft Ignite, online or in person, to learn how Microsoft Perception, ISOC in Defender and new capabilities across the stack can help secure your organization at machine speed. We’d love to see you there.
-
-Explore what’s new
-
-Secure Now.
-
-Microsoft Perception.
-
-ISOC in Microsoft Defender.
-
-Codename MDASH Partnership.
-
-Introducing MAI-Cyber-2.
-
-Secure Agentic Insiders.
-
-Learn how Microsoft Purview accelerates data protection for the AI era.
-
-AI is changing access. See how Microsoft Entra helps you stay ahead.
-
-See how Intune extends endpoint management, supports AI governance on devices, and helps administrators respond to exposure findings.
-
-To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
-
-1PHP: News Archive – 2026.
-
-22026 Microsoft Digital Defense Report—Decoding emergence.
-
-3https://cvetodo.com/2026-cves.
-
-4CVE: Common Vulnerabilities and Exposures.
-
-5Signing up does not guarantee access. Submissions are reviewed, and customers are onboarded based on need and prioritization. Customers should work with their account team to be formally nominated for the preview.
-
-6SI Agent Standards Initiative | NIST.
-
-The post Security for the agentic era, powered by Microsoft Perception appeared first on Microsoft Security Blog."
 7970b101c8a3,7970b101c8a3,2026-11-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Huntress Blog,Email and Collaboration Security; Endpoint Security; Identity Security Posture Management; Threat Intelligence,Article,Huntress Delivers 24/7 Response for Microsoft Defender Incidents Across Endpoints and Microsoft 365,https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365,"Huntress Managed ITDR detections first identified the activity, while Microsoft Entra ID Protection independently flagged the same attacker infrastructure as known threat actor...","Microsoft Defender sees a huge amount of attacker activity, and if you run Microsoft 365 E5 or Defender Suite for Business Premium, you're already paying for that visibility. But when Defender flags a potential attack, someone has to open the incident, understand what happened, and decide how to respond while the attacker is still inside.
 
 That someone can now be the Huntress SOC. Through an expanded integration, Huntress now ingests incidents from across the entire Microsoft Defender ecosystem so our analysts can investigate what Defender finds, determine whether there's an active threat, and respond to the attack. Your team gets 24/7 SOC support for Microsoft security tools, without having to investigate and respond to those incidents on your own.

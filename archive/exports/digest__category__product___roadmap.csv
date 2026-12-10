@@ -1,4 +1,163 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+11d987f7647e,11d987f7647e,2026-12-10 18:30 UTC,Product & Roadmap,,AWS Security Blog,AI Security; Server & Workload Protection,Article,Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment,https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/,"The knowledge base can’t currently be deployed in the ap-southeast-1 or us-west-1 AWS Regions, because the Amazon Bedrock features it uses aren’t available there","Amazon Web Services (AWS) is architected to be a secure global cloud infrastructure on which to build, migrate, and manage applications and workloads. Built to the exacting standards of the most security conscious customers around the world, we continually invest in capabilities that allow customers to achieve and maintain a high level of security when building on AWS. Today, we’re releasing Security Architect Agent for AWS (SA3), an open source Model Context Protocol (MCP) server for your AI assistant that connect your AI coding assistant with AWS Security Reference Architecture (AWS SRA) best practices and tooling. SA3 compares your organization with AWS SRA and produces a design and implementation plan scoped to your organization in a single session, without leaving your integrated development environment (IDE). SA3 is designed to help speed up your security architecture build by embedding best practices into builder workflows through natural language interaction. It transforms your enterprise security requirements into a recommended architecture and structured implementation following AWS best practices. The solution adapts to your current state—starting with your AWS environment and incorporating your organizational and compliance requirements—and guides you through a structured plan toward a targeted secure end state. The result is a reduction in implementation timelines from months to hours and help improve trust in your AWS security posture with every build.
+
+AWS SRA is AWS prescriptive guidance for deploying AWS security services across a multi-account environment: which services to use, which account each one belongs in, and how they work together. Whether your organization has a handful of accounts or thousands, SA3 develops plans based on the accounts you actually have, including opportunities to better align your current organizational unit (OU) structure and the AWS SRA account layout.
+
+If you’ve used SRA Verify or the SRA Verify MCP server, you can already check your organization against AWS SRA controls for pass or fail. SA3 builds on a similar assessment of your AWS environment while providing agent workflow, instructions, tooling and approval gates to your AI agents so they can produce a structured AWS SRA implementation plan aligned with your organization’s current state. You can reason through natural language to understand the logic behind SA3 recommendations, brainstorm alternate design decisions and register those design decisions as extended context for future builds.
+
+From goal to implementation plan
+
+SA3 checks your organization against AWS SRA-based security controls each time you run it and records the findings locally so that later runs can report what changed. In our internal load testing with an organization of approximately 300 accounts, assessment completed in about one minute and provided an actionable, prioritized remediation plan in under 2 minutes. However, results can vary based on environmental factors such as API throttling and number of AWS accounts, among others.
+
+To start, your AI coding assistant agent uses SA3 MCP server tools to read your organization structure in AWS Organizations and the configuration of Amazon GuardDuty, AWS Security Hub CSPM, AWS Config, and AWS CloudTrail. We selected these AWS services to start because they’re foundational to building a security architecture. Going forward, we will add support for other AWS services.
+
+SA3 deployment planning
+
+To deploy SA3, you need uv, git, and an MCP client such as Kiro or Claude Code. The knowledge base can’t currently be deployed in the ap-southeast-1 or us-west-1 AWS Regions, because the Amazon Bedrock features it uses aren’t available there.
+
+You can deploy in two stages. To assess your organization, deploy the two role stacks in steps 1 and 2. These stacks don’t create resources that incur ongoing charges. Add the knowledge base in steps 3 and 4 when you want the implementation plan.
+
+To deploy the agent
+
+Before you start, make sure your Security Tooling account is a delegated administrator for at least one service, such as Amazon GuardDuty or AWS Security Hub, so that it can read your organization. You can use the AWS Command Line Interface (AWS CLI) or AWS Management Console for AWS CloudFormation for steps 1–3.
+
+In your Security Tooling account, deploy template-operator.yaml as the stack SraAgentOperatorRole. It creates the operator role. In pTrustedPrincipalArns, name the AWS Identity and Access Management (IAM) roles or users allowed to run the agent. Note the OperatorRoleArn output.
+
+In your management account, turn on trusted access for AWS CloudFormation StackSets. Then deploy template-org.yaml as the stack SraAgentCustomerRoleOrg, passing the operator role ARN. The stack creates a service-managed StackSet with automatic deployment, which puts the read-only IAM role SraAgentCustomerRole in every current and future member account. In our recommended setup, set pIncludeManagementAccountRole=false, sso that SA3 doesn’t deploy a role that the agent can assume in the management account.
+
+In your Security Tooling account, deploy customer-knowledge-base.yaml as the stack SraAgentKnowledgeBase. Use a Region that offers Amazon Bedrock Knowledge Bases, Amazon Titan Text Embeddings V2, Amazon S3 Vectors, and Amazon Bedrock Guardrails. Then update the SraAgentOperatorRole stack with the knowledge base outputs, so that the operator role can query it.
+
+Populate the knowledge base. From the root of your copy of the release, in a terminal, run the upload script with your own credentials for the Security Tooling account, not the operator role: AWS_PROFILE=<your profile> uv run scripts/upload_corpus.py --stack-name SraAgentKnowledgeBase --region <Region>The script reads the knowledge base stack’s outputs, uploads the corpus in corpus/ to the stack’s Amazon Simple Storage Service (Amazon S3) content bucket, starts an Amazon Bedrock Knowledge Bases ingestion job, and waits for it to complete. It also records when the corpus was loaded, so the agent can tell you how current its guidance is. Run it again each time you install a new release.
+
+Install the MCP server from a release tag with uv tool install, using the command in the README at that tag. Register the installed server in Kiro or Claude Code by its absolute path, which uv tool dir --bin prints. In Kiro, you can instead import the repository as a Kiro power. Then add a profile to ~/.aws/config that assumes the operator role from your own identity (for example, your AWS IAM Identity Center profile) and set AWS_PROFILE to it in the client registration, so that the agent runs on temporary credentials.
+
+See the README for client-specific instructions.
+
+In the recommended setup, pIncludeManagementAccountRole=false, so SA3 doesn’t read your management account. It reports checks that need a role there as not assessed, as you will see below in Figure 1. The README describes the other setup options if you need SA3 to read the management account.
+
+For step-by-step instructions, see the README in the Security Architect Agent for AWS repository on GitHub.
+
+What a session looks like
+
+Consider a Kiro session using SA3 MCP server against a test organization with a management account, a Security Tooling account, and one workload account. We told the Kiro agent that the organization is in scope for PCI DSS, then asked: “Help me centralize logging across my organization.”
+
+The Kiro agent used SA3 MCP tools read the organization and reported the gaps, as shown in Figure 1. Neither existing CloudTrail trail covers the whole organization, neither is encrypted, and there’s no Log Archive account. It also reported that it couldn’t assess the management account, because the recommended setup deploys no IAM role there.
+
+Figure 1: SA3 assessment of current AWS environment with implementation recommendation
+
+Next, Kiro used SA3 MCP tooling to build an agile implementation plan consisting of three epics and their user stories (Figure 2). Completing the epics and user stories helps you build centralized logging aligned with AWS SRA guidance. The first epic is priority zero (P0), because the other work depends on it. The agent groups related findings into one story instead of creating a story per finding: US-3, for example, closes SRA-CLOUDTRAIL-01 and the related CloudTrail checks together. The other two epics can run in parallel.
+
+Figure 2: The implementation plan for centralized logging written as epics and user stories
+
+Each user story includes what you need to remediate: acceptance criteria, a definition of done, and the AWS SRA guidance it’s grounded in. Here’s an excerpt from US-1:
+
+""stories"": [ { ""story_id"": ""US-1"", ""title"": ""Create a dedicated Log Archive account in the Security OU"", ""priority"": ""P0"", ""business_value"": ""Separates custody of log data from the teams that manage logging and detection tooling, and gives incident responders one place to pull logs from."", ""acceptance_criteria"": [ { ""given"": ""the organization's Security OU"", ""when"": ""the Log Archive account is created and moved into it"", ""then"": ""organizations:ListAccountsForParent on the Security OU includes the Log Archive account"" } ], ""success_criteria"": [ ""Log Archive account exists as a member of the Security OU"", ""The account's 12-digit ID is recorded as the organization's log archive account"" ], ""technical_requirements"": [ ""Create a new AWS account via AWS Organizations or Control Tower Account Factory"", ""Move the account into the Security OU under the organization root"", ""Grant the Security Tooling account the cross-account access needed to write logs into this account's buckets"" ], ""control_type"": [ ""preventive"" ], ""definition_of_done"": [ ""SRA-ORGANIZATIONS-09 check passes on next assessment"" ], ""dependencies"": [], ""prescribed_remediation"": [ ""Create a log archive account and place it in the Security organizational unit, creating the Security OU under the organization root first if it does not exist. In AWS Organizations, create the account (or use Control Tower's account factory), move it into the Security OU, deliver the organization's CloudTrail and Config logs to it, and record its 12-digit id as the organization's log archive account so the checks that depend on it can be assessed."" ], ""source"": [ ""SRA-ORGANIZATIONS-09"" ], ""grounded_in"": [ ""s3://***-ooh-sraagent-data-contentcontentbucket9943-up1mmkmegetr/content/strategic/privacy/log-archive-account.md"" ] } ]
+
+After you confirm, you can export the user stories to a CSV file and import them into your project management tool. You can then ask the AI agent to draw the current and recommended architectures, which it will do by calling SA3 MCP tooling. Figure 3 shows the current state, with the service configurations that SA3 found and the gaps identified.
+
+Figure 3: SA3 generated architecture diagram of current OU and account structure
+
+SA3 generates a visual representation of your current AWS environment along with gaps it identified against your target security capability, as shown in Figure 4. This helps in comprehension and collaboration with stakeholders.
+
+Figure 4: SA3 generated architecture diagram showing current security architecture with gaps identified
+
+Figure 5 shows the recommended state following AWS SRA best practices: an organization trail that delivers to a bucket in the Log Archive account, and an AWS Config aggregator in the Security Tooling account.
+
+Figure 5: SA3 generated architecture diagram representing the recommended end state
+
+You can also ask design questions. For example, you can ask whether to encrypt the trail with an AWS managed key or a customer managed key. The AI agent uses MCP tooling and knowledge base to recommend a customer managed key and suggests creating it in the Log Archive account, next to the bucket that it protects, as shown in Figure 6.
+
+Figure 6: The agent’s answer to a key-management question
+
+Figure 5 is the minimal design, with Amazon CloudWatch Logs in the Security Tooling account. When you ask where to store operational logs (Figure 7), the agent separates two uses. The Log Archive account keeps keeps long-term copies, which you can protect with S3 Object Lock, and live querying moves out of Security Tooling into a separate monitoring account. SA3 presents this as a decision for you to make. It also recommends keeping the existing trails until the organization trail is confirmed to be delivering.
+
+Figure 7: The agent’s answer to a question about operational logs
+
+The agent’s compliance mappings come from the knowledge base, so check requirement numbers against the standard itself before you rely on them in an audit.
+
+SA3 is designed so that it doesn’t export artifacts or save a plan until you confirm. Every artifact carries an advisory notice, and what you implement is your decision, in line with the AWS Shared Responsibility Model.
+
+How SA3 works with your environment
+
+SA3 is a local MCP server that your MCP-compatible client—such as Kiro, Claude Code, or Codex—runs on your computer. SA3 provides the agent’s workflows, instructions, tools, and approval gates. The server doesn’t run a model of its own. Your client’s model chooses which tools to call, and the server compares responses from your AWS accounts with AWS SRA-based checks.
+
+AWS SRA guidance comes from a knowledge base that you need to deploy in your Security Tooling (Audit) account following the SA3 README . The knowledge base uses Amazon Bedrock Knowledge Bases with an Amazon S3 Vectors index. It contains AWS SRA prescriptive guidance and code examples. Figure 8 shows the request flow.
+
+Figure 8: How SA3 processes a request from your IDE
+
+The workflow in Figure 8 has the following steps:
+
+You enter a security goal in your MCP client.
+
+The client sends tool calls to the MCP server, which keeps its state in your project directory.
+
+Your local AWS profile assumes an operator role in the Security Tooling account of your organization in AWS Organizations.
+
+The operator role reads your organization structure and assumes a read-only IAM role in each member account.
+
+The server retrieves AWS SRA guidance from the knowledge base. An Amazon Bedrock Guardrails guardrail applies to each retrieval.
+
+Your client’s model writes the design, plan, and diagrams, and the server saves them to the local .sra folder after you confirm.
+
+The server is designed to only make outbound calls to your own AWS accounts. Your MCP client sends prompts and tool results directly to your model provider. SA3 is designed to receive only the tool calls your model makes to it, not your conversation.
+
+Important considerations
+
+Open source and support. SA3 is an open source project released under the LICENSE NAME, for example, Apache License 2.0. It’s provided as is and isn’t covered by AWS Support. To report issues or request features, open an issue in the GitHub repository. Test SA3 in a non-production environment before you use it with production accounts.
+
+AI-generated output. The model in your MCP client produces the designs, implementation plans, diagrams, and recommendations. They can be incomplete or inaccurate. Review each recommendation with your security and architecture teams before you act on it. SA3 marks every artifact it generates with an advisory notice. You’re responsible for the decisions you make and the changes you implement, as described in the AWS Shared Responsibility Model.
+
+Compliance. SA3 doesn’t assess, certify, or attest to compliance with PCI DSS or any other regulatory or industry framework. Using SA3 doesn’t make your environment compliant. The compliance mappings SA3 provides come from its knowledge base and are for reference only. Before you rely on a mapping in an audit, check its requirement numbers against the published standard, and work with your qualified assessor to validate compliance.
+
+Third-party MCP clients and model providers. SA3 works with MCP-compatible clients. Kiro, Claude Code, and Codex are named as examples; naming them doesn’t mean AWS endorses any third-party product. Your MCP client sends prompts and tool results, including information about your organization structure and security service configuration, directly to the model provider you choose. That data is subject to the provider’s terms of service and privacy policy, so review them and your organization’s data handling policies before you use SA3 with AWS account data.
+
+Permissions and access. The SA3 templates deploy a read-only IAM role in each member account and an operator role in your Security Tooling account. Review the IAM policies in the templates before you deploy. Limit pTrustedPrincipalArns to the smallest set of principals that need to run the agent, and follow your organization’s least-privilege practices.
+
+To clean up
+
+To remove the agent, delete SraAgentCustomerRoleOrg in the management account, which also removes the StackSet and the role in each member account. Then delete SraAgentKnowledgeBase, and finally SraAgentOperatorRole, both in the Security Tooling account. The knowledge base stack deliberately keeps its two S3 buckets and three AWS Key Management Service (AWS KMS) keys when deleted, so that deleting the stack doesn’t remove uploaded documents. The README explains how to remove them.
+
+Most of the fixed cost is the three AWS KMS keys; see AWS KMS pricing for current rates. Costs for knowledge base ingestion and retrieval depend on usage; see Amazon Bedrock pricing. Model costs from your MCP client’s provider are separate. See the README for details.
+
+Conclusion
+
+SA3 turns a security goal into an AWS SRA-aligned design and implementation plan scoped to your actual environment. To get started, visit the repository on GitHub to install and configure the agent and then try asking the agent how your AWS environment aligns with AWS SRA. Review the agent’s findings and the implementation plan it generates. To learn more, see the AWS Security Reference Architecture in AWS Prescriptive Guidance. To implement the plan, start from the AWS SRA code examples on GitHub. If your workloads are in scope for PCI DSS, see AWS Security Reference Architecture: A deep dive into PCI DSS compliance.
+
+Open an issue in the GitHub repository or use the Discussions to share your feedback and questions.
+
+If you have feedback about this blog post, contact the lead author at @mukavik in AWS re:Post. You can also start a new thread on AWS Security to get answers from the community.
+
+Avik Mukherjee
+
+Avik is a Senior Security Solutions Architect at AWS, helping large enterprises adopt cloud technology securely. He builds multi-year security strategies and product go-to-market plans that make security an enabler for innovation. A former QSA for PCI DSS and P2PE, Avik is lead author for AWS SRA and a frequent cybersecurity speaker. In his free time, he enjoys traveling and cooking.
+
+Ievgeniia Ieromenko
+
+Ievgeniia is a Software Development Engineer at AWS, where she builds tooling and agentic AI systems designed to strengthen security posture without slowing delivery. Outside of work, she enjoys traveling, volunteering, and outdoor adventures with her very good dog, Pickle.
+
+Justin Kontny
+
+Justin is a Senior Software Engineer, Security, at AWS who blends a passion for software development with deep expertise in cloud security. He focuses on building agentic security solutions using AI-Driven Development Lifecycle (AIDLC) practices, transforming security from a barrier into a business enabler. Outside of work, Justin enjoys spending time with his children and staying active outdoors.
+
+Nidhi Ramakant
+
+Nidhi is a Software Development Manager at AWS with two decades of experience in security and enterprise architecture. She’s obsessed with helping customers secure their environments and building creative solutions that make security decisions easier. She’s equally invested in developing the talent around her. Outside work, she’s either binging shows or vibe coding apps for secure local LLMs so her kids can explore and learn safely.
+
+Pavan Kumar Vooturi
+
+Pavan is a Software Development Engineer at amazon with background in AWS, Amazon Stores and Amazon Security, where he builds Security Architect Agent, billing tools and Agentic solutions. Currently he works on the agent’s assessment tools, its guardrails for untrusted data and human approval, and the release pipeline that publishes it to GitHub. Outside work, he is passionate about Brazilian Jiu-jitsu for 7+ years.
+
+Nathaniel White
+
+Nathan is a Senior Software Development Engineer specializing in event-driven and streaming cloud services. After two Amazon internships, he spent seven years building these services for Alexa, then worked at Amazon AGI before joining AWS Security in 2025. Outside work, he reads, plays video games, and spends time with his wife and one-year-old son.
+
+Eric Rose
+
+Eric is a Principal on the AWS Security Customer Outcomes Engineering Team. He helps global customers design and build security architectures aligned to their security needs. Prior to AWS, Eric helped customers build systems for anti-money laundering and counter terrorist financing.
+
+Kartik Gandhi
+
+Kartik is a Senior Technical Program Manager in AWS Security, leading programs that help AWS customers build securely. He leads the launch of Security Architect Agent for AWS (SA3), helping customers apply AWS Security Reference Architecture (SRA) best practices. He aligns engineering, security, and business teams to deliver solutions. In his free time, he enjoys traveling and tennis."
 aee358bc378d,aee358bc378d,2026-12-10 15:50 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,Transitioning to post-quantum cryptography: A practical roadmap for organizations,https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZGkzc0lOV1dEZlJCbS1uUkY2NlM4NGRLU0hwYVV1NDJCVzExN2haSks4SmNvU0NlMlNUUUtNcTVtTWpTbVNTMGtlS01nSGVUdU9hUThfejhzUjBndGZ2RTRRTlpCNk5BT1BWSUxYWWNmQmczLUt2OGI4RWNWV1hrLUt6c3RoVVBHUjh4NzFqOERFSDdLS1RZZHpXVVRDeXVqQmlEWFhXY3VXLXJxVE1SaW1pZ3RlaHFjMmJJaTBoWnhDMjRjWEV0cXNUQllWTlh3?oc=5,,
 705b5092db43,705b5092db43,2026-12-10 15:04 UTC,Product & Roadmap,PwC,Google News: PwC,AI Security,Article,NRF Launches Trusted Agentic Commerce Initiative to Promote Responsible Innovation,https://news.google.com/rss/articles/CBMixAFBVV95cUxOSHpHbkpSQzdjSDNMZDBfckRMcDUyOHVEQmdMaExYQzM0YkhiS3U4emx1dGdLTF9QODZpZGVBbEpyN01BamVKcDhubmxKYjVXdlgzQlo1QzNIcjRPMTAxbnhjdjRKQk5YcmdTTEtwY3pXb09kajVhb21MWVBwSE5ZSHd2cHQyU0Y3SkI4SkttR2IxekNpZkc4dlQ4VHZzcjVmY0hlX3RobzlPTkJ6WUZGWmdFbzliQVdzZUlTN2RNdVFSWlph?oc=5,,
 18c9a476230c,18c9a476230c,2026-12-10 14:00 UTC,Product & Roadmap,Cloudflare,Cloudflare Blog,Server & Workload Protection; Cloud Risk Management; Code Security; Compliance Management,Article,Introducing Cloud Workload Security: A policy check before cloud changes,https://blog.cloudflare.com/introducing-cloud-workload-security/,"While detection still has an important role in a layered security model, CWS reduces alert and remediation toil by preventing the misconfiguration in the first place","Most cloud security tools detect misconfigurations after deployment. Whether it is a database left public or an overly permissive IAM policy, by the time an alert fires, the risky resource is already live — adding to a backlog of issues for security teams to investigate, and developers to fix retroactively. Beyond the operational drag, this reactive approach leaves a window of exposure, and particularly for teams under strict compliance requirements, that window of exposure is simply not acceptable.
@@ -1862,37 +2021,7 @@ Respond at attack speed with trusted autonomy
 Attackers are already moving at machine speed inside the cloud control plane. Wiz Cloud Remediation, paired with Green Agent and Wiz Workflows, gives security teams the speed to break attack paths just as fast, while keeping permissions, approvals, and execution inside their own cloud.
 
 Wiz Cloud Remediation is generally available today across all major clouds. Check out the documentation (login required) to get started, or request a demo."
-4aba0a01afaf,4aba0a01afaf,2026-12-04 00:00 UTC,Product & Roadmap,CrowdStrike,CrowdStrike Blog,Threat and Exposure Management; Vulnerability Management; Network Security,Article,Falcon Exposure Management Introduces Compensating Control Awareness,https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/,"Existing security controls are a critical piece of context when planning and prioritizing response, along with vulnerability severity, exploit intelligence, asset criticality,...","When a critical vulnerability is disclosed, the security team has hours to decide whether to initiate emergency patching or wait for the next maintenance window. But what if the vulnerable system is already protected by a security control that blocks exploitation? This wouldn’t decrease the severity of the vulnerability, but it may influence the urgency of response.
-
-Traditional vulnerability management solutions analyze risk in a vacuum. They evaluate asset criticality to determine the potential impact of a vulnerability should an exploit occur. However, they lack an understanding of security controls already in place, or whether or not those controls are properly configured.
-
-Existing security controls are a critical piece of context when planning and prioritizing response, along with vulnerability severity, exploit intelligence, asset criticality, external exposure, and attack paths. When exposures aren’t prioritized using this context, teams can spend critical time and resources remediating risk that’s already been accounted for while seemingly less-severe issues can be weaponized.
-
-Understanding this context has historically required manual investigation across multiple teams and tools. For example, analysts may need to identify the relevant firewall, confirm a rule exists, determine whether it applies to the affected asset, and verify whether the rule is configured to block or simply monitor traffic.
-
-Recent updates to CrowdStrike Falcon® Exposure Management aim to address this challenge head-on by bringing compensating control awareness directly into the vulnerability prioritization workflow. This helps security teams distinguish vulnerabilities that demand immediate attention from those that may be addressed through planned remediation.
-
-By bringing this new context together with vulnerability intelligence, asset criticality, external exposure, and attack path analysis, Falcon Exposure Management helps organizations make more informed remediation decisions based on the threats they face and the defenses they have in place.
-
-How Compensating Control Awareness Works
-
-Having a security control in place doesn’t necessarily mean it’s effective. A relevant signature may be missing, a rule may not apply to the affected asset, or the control may be configured to monitor rather than block malicious traffic.
-
-Falcon Exposure Management brings together vulnerability findings and security-control information to evaluate three critical factors:
-
-Whether protection exists for a specific CVE
-
-Whether the relevant security control applies to the affected asset
-
-Whether that protection is configured to block or simply monitor exploit traffic
-
-By correlating these findings, Falcon Exposure Management helps security teams identify where existing defenses may reduce exploitation risk and where protection gaps remain. This additional context supports more informed remediation decisions without requiring analysts to manually piece together information across multiple tools.
-
-How this could unfold: Consider a critical vulnerability disclosed late on a Thursday evening. Without visibility into existing protections, security teams may initiate emergency change processes, contact administrators, and patch production systems outside normal maintenance windows.
-
-With compensating control awareness, Falcon Exposure Management identifies that the affected asset is covered by a relevant network security control, protection exists for the CVE, and the rule is configured to block exploit traffic.
-
-While the vulnerability still requires remediation, a clearer understanding of the protections in place enables security teams to assess whether immediate patching is necessary or whether remediation can follow the regular maintenance cycle without introducing unacceptable risk."
+91307122ca01,91307122ca01,2026-12-04 05:40 UTC,Product & Roadmap,NCC Group,Google News: NCC Group,N/A,Article,3M Expands Collaboration With AWS To Scale Enterprise AI,https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUViNlE4YmdGSDQ2OExqOEhSWVF4Y3NFSmsxUmttVl9oQzV6cGJMQm9fTnc5S1k1Z2pBQzlnTVVGZXREcGJGMFlxMm5HUjhmcXdZbGRGbXI0UzVCdDctVjB3Z1FMNnBjSnVzeUlzdUtjRkp5X0NPV1V1THNhNGdESFZKSHZzYzA?oc=5,,
 3aba5a19eb28,3aba5a19eb28,2026-12-03 21:47 UTC,Product & Roadmap,,Dark Reading,AI Security,Article,AWS Announces New Continuum Capabilities to Boost AI Security,https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent,,
 3c0c9b80708f,3c0c9b80708f,2026-12-02 20:26 UTC,Product & Roadmap,Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; Vulnerability Management; AI Security; Endpoint Security,Article,Aurora® Adaptive Threat Protection is Now Generally Available,https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/,"Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability...","Built to meet the moment, with AI-powered intent detection that is designed to disrupt attacks mid-flight and reverse them
 
@@ -2386,6 +2515,7 @@ If you're already using Socket Firewall Enterprise, check out our configuration 
 
 If you're interested in deploying Socket Firewall across your organization, we'd love to hear from you."
 4577c4a91c06,1d3e58de4b59,2026-12-01 13:27 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,Nebius expands enterprise access to its AI Cloud through global partner ecosystem,https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXc4U3pjTHBCVXozVWljZG9tWnJQSTB6WXB1bFEzaEtDbVpKYll0ME81NW5HdU9McVBLWEhRQXVLQVM1UlViTUVXN0ZRN21Vb2RISE44Q08tMTc0cmx3VHBQRXVoTHpXempNLWFham9kUl9lTE9wc0JFZmZjbURtNWtkaVpUNy16UnZyazFUYVI1S082bjRhd2NWNlRQMm1BeEwwRmJ1Z2FEajdTa0E?oc=5,,
+7e272677bafe,7e272677bafe,2026-12-01 08:10 UTC,Product & Roadmap,CrowdStrike,CrowdStrike IR News,Cloud Risk Management,Article,CrowdStrike Expands Strategic Collaboration with AWS Through Multi-Billion-Dollar Commitment to Secure AI at Global Scale,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-expands-strategic-collaboration-aws-through-multi,"1, 2026-- AWS re:Invent 2026 – CrowdStrike (NASDAQ: CRWD) today announced an expansion of its collaboration with Amazon Web Services (AWS), backed by a","Aligning technology, investment, and go-to-market to make security foundational for the AI era AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Dec. 1, 2026-- AWS re:Invent 2026 – CrowdStrike (NASDAQ: CRWD) today announced an expansion of its collaboration with Amazon Web Services (AWS), backed by a"
 b1454b101e1a,b1454b101e1a,2026-12-01 13:00 UTC,Product & Roadmap,Wiz,Wiz Blog,Vulnerability Management; AI Security; Threat Intelligence; Attack Path Prediction,Article,Wiz Green Agent is now generally available: Remediate risks at AI speed,https://www.wiz.io/blog/wiz-green-agent-generally-available,"Now, autonomous attack software can read that patch, deduce the flaw it fixes, and launch a working exploit without human intervention, as Google Threat Intelligence Group...","A security patch used to buy defenders time. Now, autonomous attack software can read that patch, deduce the flaw it fixes, and launch a working exploit without human intervention, as Google Threat Intelligence Group recently documented in the wild. In cloud intrusions like the Storm-0940 campaign tracked by Wiz Research, AI agents using the ARTEX framework handled the hands-on work and reached privileged cloud access in under three hours.
 
 These attacks chain small exposures, such as a leaked credential, an over-permissive pod token, or an exposed CI secret, into a direct path to critical cloud assets. Remediation has to work in reverse. Breaking those chains of risk requires knowing which link is safest to cut, who owns it, and how to make the change without disrupting production. Manual triage struggles to keep pace with that clock.
@@ -2627,7 +2757,6 @@ Socket's new function-level analysis is automatically available to customers alr
 The analysis supports Rust 1.74 and newer, runs with your project's existing toolchain, and automatically installs the rust-src component if needed. It requires a buildable project but no prior compilation, special compiler plugin, or custom toolchain. Additional Cargo build flags can be passed through SOCKET_REACH_CARGO_BUILD_OPTS.
 
 Get started with Socket's Rust and Cargo reachability documentation."
-b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 0114a7e71149,0114a7e71149,2026-11-30 14:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Launches Security Operations Solution with AWS for the Agentic Era,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss,""" Built in collaboration with AWS to reduce setup work and expand security visibility Splunk SecOps on AWS helps teams use the telemetry they already have through guided setup,...","News Summary:
 
 Democratizing security operations for the Agentic Era: Developed by Cisco leveraging AWS services, Splunk SecOps on AWS delivers machine speed security for organizations of various sizes.
@@ -2685,6 +2814,8 @@ About Cisco
 Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company."
+b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
+482383e98b07,482383e98b07,2026-11-30 08:04 UTC,Product & Roadmap,CrowdStrike,CrowdStrike IR News,Cloud Risk Management,Article,"CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR, Introduces New Innovations to Secure AI Across the Cloud",https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-cloud-security-surpasses-1-billion-ending-arr,"30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud","As runtime becomes the standard for cloud security, CrowdStrike extends unified proactive and runtime protection across hybrid and multicloud environments AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Nov. 30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud"
 702653c4049f,702653c4049f,2026-11-30 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Mobile Security,Article,Claude projects are now in beta on Team and Enterprise plans,https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise,"Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom...","We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code.
 
 Send Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. New work builds on what the project already knows, so decisions you've made carry forward. You see what's finished and what needs you in one place.
@@ -3456,8 +3587,8 @@ Yes. Database Identities discovers service accounts, service principals, and sha
 7f0c97d6e73a,7f0c97d6e73a,2026-11-20 08:00 UTC,Product & Roadmap,SonicWall,Google News: SonicWall,Network Security,Article,SonicWall urges retirement of generation 6 firewalls due to security risks,https://news.google.com/rss/articles/CBMipwFBVV95cUxPYU1xNXdLYjRRTEdwRjgzbWtpMEhFazFPM0VBckR2Y2NVb21EMWp4VUJjN25BRXFKS3lDWk5hYWt2YXBDQWRKYkt0ZGtySWxEd3psM19BOTZld2c2R1J4LXpUTXFQeUdNZGJWb1B0WHZPcE1JNlF4V0dKR2lyRWdxak9sTGJsc2hlNmNMSl93T0tZaFd4eTlxWEJqM3J2N0JFTHVxN0pFUQ?oc=5,,
 2fd9f7f2c08c,2fd9f7f2c08c,2026-11-19 08:15 UTC,Product & Roadmap,ExtraHop,Google News: WWT,AI Security,Article,Agentic SOC Alliance launches nine CISO-led groups,https://news.google.com/rss/articles/CBMijAFBVV95cUxOTl9HcDBQSGx2eVhjTW55YUlYM0pSQzA0QVZ1MTNDRXBPQWtBY09hSURzR3dKYkc1UklHSW1fMU9wWlJNei1YZ0FkcUJuNURvY1p4aXU2dUpxcjF6eGp4MmNvcXNSZXFxYWhuT2N3bXU0NTA1Sng3Q3lzLU82Y1EzOG9SOUdUbFlIV0s5Yg?oc=5,,
 6b8eded089d3,6b8eded089d3,2026-11-19 08:00 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY US introduces Assurance Forward Deployed Engineers,https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjFCZHZtVGhMRU5PYXFUQ0RwRUJsYk5Lb1ZCVDR3YnhCSzlyTVFpWUg5T2FlbkhJamJOUS1PMHFTRkVUTlByY2U0S3l6RE5hU1RtdE8tUzJ3ay1OWG82MGM4TVZiZlBhRmJHdFVDZ3lnNkFiV2NjZE1JMlE2UEg0WS1UUXU2WUFzaGZSMGwzNXQwWktGbEszeW5COA?oc=5,,
-6cca5c0ed5c4,6cca5c0ed5c4,2026-11-18 08:00 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,"KPMG Launches KPMG Vultron, Providing Clients with Frontier AI Cybersecurity Capabilities and Always-On Cyber Defense",https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM3ZqNW9UdENDdnFHNDFYbS1laTVIaTFUZjRyMUxTSlBQNFlST1lsYVdra2JHMl9XUFNCRVVWMVVnbFlMNENkcnpXNGstMW93aXRQRmRHOG9sa0piSy1aUHZ2aHkyRVVHSmRGLXEtaS1qZ1E?oc=5,,
 d89c78b50bc6,d89c78b50bc6,2026-11-18 08:00 UTC,Product & Roadmap,EY,Google News: EY,AI Security,Article,EY announces EY Agentic Cyber Defense Center to help AI-powered enterprises scale secure operations,https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWxtX3Z6Slp5N3YwV0oyWmhqNmRtOGtBVmpCaTJWQldxS3lDQmprNnNNa1FLcUxad3pHRzBsVWp6WlBkLUNNRnFXZUJMSllaSHlfRjQ2MTRObWlScDlXaC1udzlMQWh6U2NFUWRpaHc5RXJmLTlEM1A2NjliS2IyLXFCUjJjYzc3a1dKZnhxdHAzd195amRuWGJSQ0doZmNRNlRBd05vM1h1TXhwRXU5a0JmSmttQ2E4ZldocGRtV1ZqYjliLTRCUVFVWV9zWjhSOHlzdUw1LTI?oc=5,,
+6cca5c0ed5c4,6cca5c0ed5c4,2026-11-18 08:00 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,"KPMG Launches KPMG Vultron, Providing Clients with Frontier AI Cybersecurity Capabilities and Always-On Cyber Defense",https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM3ZqNW9UdENDdnFHNDFYbS1laTVIaTFUZjRyMUxTSlBQNFlST1lsYVdra2JHMl9XUFNCRVVWMVVnbFlMNENkcnpXNGstMW93aXRQRmRHOG9sa0piSy1aUHZ2aHkyRVVHSmRGLXEtaS1qZ1E?oc=5,,
 a1301a239891,a1301a239891,2026-11-18 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,Attack Surface Discovery; Vulnerability Management,Article,Recorded Future Launches New Automation Capabilities for Tech Stack Watch List,https://www.recordedfuture.com/blog/tech-stack-automation,"The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for...","Recorded Future Launches the Tech Stack Watch List Connector
 
 Today, Recorded Future is announcing the Tech Stack Watch List Connector, an automation that helps to keep a customer’s Tech Stack Watch List in sync with the products running in their environment. The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for Microsoft Defender XDR.
@@ -3807,82 +3938,3 @@ How to get started
 On Team or Enterprise plans, install the plugin (opens in new tab) and tell Claude, “Set us up.” Claude asks which systems the team uses, tests the connectors, and reports which skills can’t fully run yet.
 
 To see the plugin at work, register for our technical webinar (opens in new tab) on November 17 at 11:00 a.m. ET. To talk through a company’s manufacturing systems, contact our sales team (opens in new tab)."
-7ddd691320af,7ddd691320af,2026-11-10 20:48 UTC,Product & Roadmap,Proofpoint,Proofpoint Blog,Identity Security Posture Management,Article,18 Outdated Identity And Access Management Assumptions To Retire,https://www.proofpoint.com/us/newsroom/news/18-outdated-identity-and-access-management-assumptions-retire,"Fraudsters are finding ways to take over established, verified accounts and exploit the trust those accounts carry","getty
-
-At its core, identity and access management helps companies control who—or what—can access their systems and data. But as businesses adopt new technologies and authentication methods, keeping that access secure without making everyday work unnecessarily difficult is becoming more complicated.
-
-The challenge isn’t just keeping up with new security technologies; it’s recognizing when familiar practices and long-held beliefs may be creating vulnerabilities. Below, members of Forbes Technology Council discuss outdated identity and access management assumptions tech leaders should reconsider as digital identities and authentication continue to evolve.
-
-1. Verifying Users At Sign-Up Is Enough
-
-Retire the idea that verifying someone once at sign-up is enough. Fraudsters are finding ways to take over established, verified accounts and exploit the trust those accounts carry. A one-time “yes” shouldn’t mean lifetime trust. Verification needs to be continuous, combining device and network signals, behavioral biometrics, and risk-based orchestration to assess risk over time and ensure trust extends beyond the initial onboarding moment. - Kaarel Kotkas, Veriff
-
-2. Strong Authentication Guarantees Identity Security
-
-We need to retire the assumption that strong authentication alone secures identity. As machines and AI agents gain access, organizations must limit privileges, detect unauthorized changes and restore trusted identities and access policies after an attack. Identity resilience keeps businesses running and enables rapid recovery when preventive controls fail. - Robert Bobel, Cayosoft
-
-Forbes Technology Council is an invitation-only community for world-class CIOs, CTOs and technology executives. Do I qualify?
-
-3. More Login Hurdles Mean Better Security
-
-The assumption that more complex authentication always means stronger security is a myth. Every unnecessary login, password reset or access hurdle introduces friction for users, costing organizations productivity while encouraging risky workarounds. Security that employees routinely circumvent isn’t effective security. The goal should be to make secure access the easiest path. - Fran Rosch, Imprivata
-
-4. Only People Have Digital Identities
-
-Retire the assumption that identities are human. Non-human identities, from service accounts to AI agents, now outnumber employees and often hold standing, overprivileged access with no clear owner. Treat every NHI as a governed identity: Assign ownership, enforce least privilege and review access continuously. - Damon Tompkins, Pathlock
-
-5. One Workload Equals One Actor
-
-Giving a service its own identity addressed the assumption that identities are human, but that is no longer enough. An orchestrator, several sub-agents and ordinary application code can now act from inside the same process using the same credentials. The question is not whether the caller is authenticated. It is which of the things inside it decided to make the call. - Aviv Mussinger, Kodem
-
-6. Trust Doesn’t Need To Change With Risk
-
-Static trust is the identity assumption leaders should kill. In e-commerce, a customer browsing from a known device may pass frictionlessly, but a $5,000 refund, new device or delivery address change should trigger stronger verification. Risk-based access adjusts authentication to context and consequence. The payoff is lower fraud without sacrificing conversion. Adaptive identity is now part of enterprise resilience. - Sumit Srivastava
-
-7. Identity Providers Are Always Available
-
-Retire the assumption that the identity provider is always available. If it fails, staff may be locked out of incident response, payroll or customer systems just when they are needed most. Define a separate emergency path for a few critical actions, keep it isolated and monitored, and rehearse its use and shutdown. Resilience means proving both that ordinary access stops and that recovery remains possible. Test emergency access with the primary identity service offline. - Jagadish Gokavarapu, Wissen Infotech
-
-8. Authentication Is Enough To Govern Access
-
-The assumption technology leaders should retire is that authentication establishes durable trust. Identity and access management is becoming as much a governance discipline as a security one. Organizations need clear boundaries around what people, applications and agents are permitted to do, as well as the ability to ensure those boundaries continue to hold as conditions change. - Jay Bavisi, EC-Council
-
-9. AI Agents Should Inherit Users’ Permissions
-
-Retire the assumption that an agent should inherit the permissions of the person it acts for. I can delete every entry on my calendar and pull salary data from our HR system. An agent acting for me should start with zero access, with its own identity and limits, until someone deliberately decides what it may do. That way, when something breaks, we know which agent did it and who is accountable. - Linus Hakansson, Gravitee
-
-10. Identity Management Is Solely An IT Problem
-
-Who can access what is now a business risk decision, the same as financial controls. When a single stolen login can stop operations or expose customer data, it belongs on the leadership agenda. CEOs should know who owns identity in their company, how often access is reviewed, and how quickly it can be shut off when something goes wrong. - Asad Khan, TestMu AI
-
-11. Administrators Need Permanent Privileges
-
-One outdated assumption is that administrators usually need standing privileges. Privileges are not always needed and are not needed for every command. Permanent admin rights or access to service accounts are exactly what attackers hunt for. Just-in-time access, granted for a specific task and expiring automatically, makes a stolen admin account worth far less. If someone holds the keys to the kingdom all the time, 24/7, “just in case,” that convenience is being paid for with risk. - Dan Sorensen, Nexus Security Advisors
-
-12. Phone Or Video Calls Can Verify Identity
-
-As video and voice cloning rise, tech leaders must retire the assumption that they can verify identity over the phone or through a video conference. Instead, we have to start relying increasingly on technical signals that users are the persons they claim to be unless they are standing right in front of us. - Kevin Korte, Univention
-
-13. Knowing Who’s Acting Is Enough To Grant Access
-
-The next access management question isn’t “who”; it’s “why.” An AI agent can be fully entitled to a resource and still be doing something it shouldn’t. Behavior is a signal, but it only shows what already happened. Intent is the purpose behind the action. Instead of asking, “Can this agent access this?” leaders should ask, “What is this agent trying to accomplish, and should that happen?” Access should not be given without understanding intent. - Sumit Dhawan, Proofpoint
-
-14. Occasional Credential Rotation Is Enough
-
-The main assumption to rethink is how we manage credentials. The old-school practice was to generate credentials, which were rotated occasionally or stored in a vault. That approach assumed credentials would be used only occasionally and would remain largely static. Agents require us to rethink how we authenticate and authorize activity: It needs to be on a per-use basis. That means credentials must be generated just in time and/or there must be enforcement scoped on a per-action basis. - Alex Bovee, C1
-
-15. A Trusted Device Proves An Action Is Authorized
-
-Leaders must retire the assumption that device or network verification signals user intent. Possessing a registered device or passing a biometric check does not guarantee a human explicitly authorized the action, especially with the rapid rise of session hijacking and AI-driven prompt injection. Cybersecurity and identity management processes must evolve to continuously verify contextual user intent at the transaction level. - Mark Brown, The Mark of Security Ltd.
-
-16. Disabling An Employee’s Login Ends All Access
-
-Retire the assumption that disabling an employee’s login closes all access they set up. Include service accounts and AI agents in offboarding, reassign ownership, and revoke credentials the employee could retain so you do not leave machine access under a former employee’s control. - Kayode Faturoti, Breet
-
-17. Traditional MFA Methods Prevent Account Takeovers
-
-Assuming traditional multifactor authentication methods like SMS codes or push notifications guarantee safety is a dangerous misconception in modern security. Adversary-in-the-middle and push-fatigue tactics routinely bypass these basic controls to capture session tokens. To truly lower account takeover risk, organizations must eliminate shared secrets entirely and transition to domain-bound, phishing-resistant standards like FIDO2 and passkeys. - Neil Lampton, TIAG
-
-18. One Login Is Enough For An Entire Session
-
-Retire the idea that one login proves identity for an entire session. Access should be continuously evaluated using context, device trust and behavior. Authentication is becoming an ongoing process, not a one-time checkpoint at the front door. - Michael Gargiulo, VPN.com"
