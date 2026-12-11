@@ -1,4 +1,49 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+925814124b7c,925814124b7c,2026-12-11 02:04 UTC,"Policy, Legal & Compliance",,Bleeping Computer,Data Security Posture Management; AI Security; Threat Intelligence,Article,"Hackers reportedly breach US Cyber Command, target Pentagon",https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/,"Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks","Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks.
+
+According to sources familiar with the incident cited by NBC News, the threat actors gained access to two internal USCYBERCOM networks.
+
+While it's unclear whether the Cyber Command breach has caused any damage or disruptions, the Department of Defense has also stopped software development work in response to a separate attack targeting the Pentagon's software supply chain.
+
+""As the department continually develops and executes plans to upgrade our systems, we are currently instituting planned, highly coordinated upgrades to modernize and strengthen different Department of War unclassified information networks,"" a Defense Department spokesperson told the NBC.
+
+""These planned temporary downtimes of some systems have no impact on critical mission capabilities, core operational platforms, and classified communications networks. The department and all of our functions remain mission-capable and fully operational.""
+
+BleepingComputer reached out to USCYBERCOM and the Department of Defense with questions about the incident, but a response was not immediately available.
+
+US federal systems under attack
+
+This USCYBERCOM intrusion is part of a broader wave of cyberattacks targeting US military, intelligence, and law enforcement in recent months.
+
+In late November, threat actors using the ARTEX AI-powered penetration testing framework hacked an OSINT (open-source intelligence) analysis system at the US Central Intelligence Agency (CIA), also affecting the National Geospatial-Intelligence Agency and the Office of the Director of National Intelligence (ODNI).
+
+Hours after the CIA breach was reported, the US Financial Crimes Enforcement Network (FinCEN), the Treasury Department's financial crimes unit, also took some systems offline and said that it was investigating a cybersecurity incident involving unauthorized access.
+
+Hackers have also breached the FBI's National Crime Information Center (NCIC), but it is unclear how they gained access, when the breach occurred, or whether they stole any data from the compromised systems.
+
+One week later, Reuters reported that unknown attackers also hacked the US Air Force's Cloud One cloud computing platform, potentially exposing sensitive personnel, logistics, and tactical data.
+
+Earlier this week, NBC News also reported that a US State Department payment system handling overseas payments for American diplomats had been shut down after a November breach.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Hackers reportedly breached CIA intelligence analysis system
+
+NRG Energy discloses data breach exposing customer information
+
+US Air Force cloud platform reportedly hacked in latest federal breach
+
+Autonomous AI agents tried to hack US, Canadian government websites
+
+Texas, Maryland confirm cyber incidents as unemployment sites go dark"
 6c877a365622,6c877a365622,2026-12-10 14:39 UTC,"Policy, Legal & Compliance",,Bleeping Computer,Data Security Posture Management; Threat Intelligence,Article,"ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/,""" While ShinyHunters originally claimed to have exploited a new zero-day vulnerability in Oracle PeopleSoft, the FBI subsequently said the breach stemmed from a third-party...","The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher.
 
 The information comes in a December 9 letter from House Judiciary Committee Ranking Member Jamie Raskin to FBI Director Kash Patel, demanding that he testify before Congress by the end of the year over two cybersecurity breaches at the agency.
@@ -1920,7 +1965,6 @@ Agentic CBOM toolkit on GitHub
 Point the Agentic CBOM toolkit at one of your container images to see the reachable crypto tree, then run a compromise drill to find which paths need a config change and which need an upgrade.
 
 Try the Agentic CBOM toolkit on GitHub"
-7c010c474556,6bfd921baa47,2026-12-04 02:03 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push,https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGtQSzBJOHR5X3VZTnVGSDFPdGZqMHJmSk9nVklfeUNrZk1USWdPU1Q4WFZ6NmJMRUk0eU9MMUdGQkNDUlBpanJsRjZhcDRMbzBsTEJ3Y2JoRDlyRXYzVXpJTDRRMmZXVWRlQVdvTW11WEhlTl9obTBxa1dBRnMxRUt3UVNKYzJwZEZNUFZOV0FKZkQxOWpnYkhhWHo0VlBCSWZWdE1EelEzRE5pYU11TlRR?oc=5,,
 eb47c1749ab8,eb47c1749ab8,2026-12-04 12:14 UTC,"Policy, Legal & Compliance",,Risky Business News,Other/General,Podcast,Risky Bulletin: NSA urges immediate PQC transition,https://risky.biz/RBNEWS642/,Risky Bulletin: NSA urges immediate PQC transition 0:00 / 7:45 Subscribe Brought to you by Knocknoc Knocknoc removes the attack surface of your assets,"Risky Bulletin Podcast
 
 December 04, 2026
@@ -2342,41 +2386,6 @@ You are cautioned not to place undue reliance on these forward-looking statement
 
 Any forward-looking statements made in this publication are based on our beliefs and assumptions that we believe to be reasonable as of the date hereof. You should not rely upon forward-looking statements as predictions of future events. Except to the extent required by law, we undertake no obligation to update these forward-looking statements to reflect new information or future events."
 398788100ecf,398788100ecf,2026-12-03 21:23 UTC,"Policy, Legal & Compliance",,Dark Reading,N/A,Article,UK to Ban Ransom Payments & Mandate Incident Reporting,https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting,,
-381216e53f27,381216e53f27,2026-12-03 19:51 UTC,"Policy, Legal & Compliance",Orca Security,Orca Security Blog,Data Security Posture Management; AI Security; Cloud Risk Management,Article,NSA and Industry Leaders Say Move to Post-Quantum Cryptography Now,https://orca.security/resources/blog/nsa-and-industry-leaders-say-move-to-post-quantum-cryptography-now/,"Both point to the same first step: inventory every place your organization depends on quantum-vulnerable cryptography, then assess risk and prioritize fixes now","Key takeaways
-
-On December 2, 2026, the NSA advised National Security Systems owners, operators, and vendors to move to post-quantum cryptography (PQC) immediately.
-
-The same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement backing the guidance and calling for migration to NIST’s PQC standards as soon as possible.
-
-Both point to the same first step: inventory every place your organization depends on quantum-vulnerable cryptography, then assess risk and prioritize fixes now.
-
-“Harvest now, decrypt later” means data encrypted today is already at risk. Security teams that wait will face higher costs and harder migrations.
-
-What the NSA’s post-quantum cryptography advisory says
-
-In a December 2 advisory, the NSA told National Security Systems owners, operators, and vendors to start moving to PQC now. The urgency comes from two places. First, new discoveries affect some of the cryptography in use today. Second, quantum computing remains an ongoing threat. Attackers are already collecting encrypted data so they can decrypt it later.
-
-The NSA’s advice is simple: find the systems that rely on quantum-vulnerable cryptography, build a plan to modernize them, and write PQC standards and frameworks into purchasing requirements. Firmware and hardware need extra attention, because their cryptography is often hard or impossible to change after a device ships.
-
-The same day, eight of the largest technology companies published a joint statement supporting the government’s guidance. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle called for organizations to adopt NIST’s PQC standards as soon as possible and committed to helping governments and organizations make the transition across the internet.
-
-What the PQC migration push means for security teams
-
-When the NSA and the companies that run much of the world’s cloud and internet infrastructure say the same thing on the same day, PQC stops being a future problem and becomes an active security program.
-
-Federal deadlines were already in motion, with agency migration plans having been due in October 2026 and high-value federal systems needing to move key establishment to PQC by the end of 2030. This week’s announcements remove any reason to wait, and that pressure will soon reach contractors, regulated industries, and their suppliers.
-
-The hard part is not choosing new algorithms. It is finding every RSA and ECC key, certificate, and crypto library across sprawling multi-cloud environments, then deciding what to fix first. Security teams should start with a complete cryptographic inventory, prioritize the assets that are internet-exposed or can reach sensitive data, and build crypto agility into new systems and procurement so the next algorithm change is easier than this one.
-
-How Orca can help
-
-Orca gives security teams the inventory-first starting point that both the NSA and industry leaders are calling for. Orca’s Cryptography Bill of Materials (CBOM) continuously discovers keys, certificates, SSH keys, and crypto libraries across your cloud, showing algorithms, key lengths, and expiration dates. PQC Impact then categorizes assets as Vulnerable, Weakened, or Resistant, and Orca’s attack path analysis shows which quantum-vulnerable assets are internet-exposed or can reach your most sensitive data. From there, teams can track progress on a dedicated PQC dashboard, map findings to built-in PQC frameworks, and catch harvest-now, decrypt-later activity with PQC runtime detections. Support for CNSA 2.0, the NSA’s recommended target framework, is coming to Orca in the next few weeks, so teams can measure their progress directly against it.
-
-To learn more, read Quantum deadlines are here. Meet Orca’s new tools for PQC readiness and Post-Quantum Cryptography Is Here. Orca Can Help blogs, or download the Post-Quantum Cryptography data sheet.
-
-About the Orca Cloud Security Platform
-
-Orca is the leading independent Cloud, Code, AI, and Runtime security solution. The Orca Platform gives security teams full visibility and risk-based prioritization across their cloud estate, including the cryptography that underpins it, so they can focus on the risks that matter most. Want to see where your quantum risk lives? Schedule a personalized 1:1 demo with one of our experts."
 4ca6bcb5c5bc,4ca6bcb5c5bc,2026-12-03 19:07 UTC,"Policy, Legal & Compliance",,Wired Security,AI Security,Article,How to Understand the NSA’s and Big Tech’s AI Encryption Warnings,https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/,"Instead, it suggests that the frontier AI firms may have found and privately demonstrated progress toward breaking the same encryption systems that were already understood to be...","Read the warnings from the National Security Agency and tech firms in recent days about the vulnerability of certain encryption systems to AI-accelerated code-breaking, and it’s possible to come away with a sense of impending doom measuring anywhere from a mere Y2K to a panic-inducing Defcon 1. The real threat level, as is often the case in the fog of vague, technical, and contradictory cybersecurity alerts, is somewhere in between.
 
 This much is clear: The looming fear of future quantum computers breaking much of the world’s encryption has been superseded by the risk that AI-accelerated techniques will do so significantly earlier, and everyone responsible for overseeing and implementing those systems—the entire tech world, in other words—will have to reckon with that new reality.

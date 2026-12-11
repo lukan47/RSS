@@ -1,4 +1,152 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+925814124b7c,925814124b7c,2026-12-11 02:04 UTC,"Policy, Legal & Compliance",,Bleeping Computer,Data Security Posture Management; AI Security; Threat Intelligence,Article,"Hackers reportedly breach US Cyber Command, target Pentagon",https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/,"Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks","Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks.
+
+According to sources familiar with the incident cited by NBC News, the threat actors gained access to two internal USCYBERCOM networks.
+
+While it's unclear whether the Cyber Command breach has caused any damage or disruptions, the Department of Defense has also stopped software development work in response to a separate attack targeting the Pentagon's software supply chain.
+
+""As the department continually develops and executes plans to upgrade our systems, we are currently instituting planned, highly coordinated upgrades to modernize and strengthen different Department of War unclassified information networks,"" a Defense Department spokesperson told the NBC.
+
+""These planned temporary downtimes of some systems have no impact on critical mission capabilities, core operational platforms, and classified communications networks. The department and all of our functions remain mission-capable and fully operational.""
+
+BleepingComputer reached out to USCYBERCOM and the Department of Defense with questions about the incident, but a response was not immediately available.
+
+US federal systems under attack
+
+This USCYBERCOM intrusion is part of a broader wave of cyberattacks targeting US military, intelligence, and law enforcement in recent months.
+
+In late November, threat actors using the ARTEX AI-powered penetration testing framework hacked an OSINT (open-source intelligence) analysis system at the US Central Intelligence Agency (CIA), also affecting the National Geospatial-Intelligence Agency and the Office of the Director of National Intelligence (ODNI).
+
+Hours after the CIA breach was reported, the US Financial Crimes Enforcement Network (FinCEN), the Treasury Department's financial crimes unit, also took some systems offline and said that it was investigating a cybersecurity incident involving unauthorized access.
+
+Hackers have also breached the FBI's National Crime Information Center (NCIC), but it is unclear how they gained access, when the breach occurred, or whether they stole any data from the compromised systems.
+
+One week later, Reuters reported that unknown attackers also hacked the US Air Force's Cloud One cloud computing platform, potentially exposing sensitive personnel, logistics, and tactical data.
+
+Earlier this week, NBC News also reported that a US State Department payment system handling overseas payments for American diplomats had been shut down after a November breach.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Hackers reportedly breached CIA intelligence analysis system
+
+NRG Energy discloses data breach exposing customer information
+
+US Air Force cloud platform reportedly hacked in latest federal breach
+
+Autonomous AI agents tried to hack US, Canadian government websites
+
+Texas, Maryland confirm cyber incidents as unemployment sites go dark"
+8f631f4fcd31,8f631f4fcd31,2026-12-11 06:30 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,AI Security; Data Security Posture Management; Threat and Exposure Management; Vulnerability Management,Article,"AI cyberattacks are getting cheaper, and security spending has to change",https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/,"In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and...","In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific tools, rank vulnerabilities by exploitability and business impact, and cut standing privileges.
+
+He also covers how CISOs can talk to boards about risk without hype, why quiet data theft and tampering can do serious damage, and which old habits, like relying on periodic penetration tests, leave organizations exposed to AI-driven attackers.
+
+If attacks get cheaper and faster, which security investments lose value, and which become more important?
+
+Many traditional approaches to security were built around the limitations of human attackers: their time, expertise, patience, and preference for familiar techniques. Those limitations are becoming less relevant.
+
+Investments that rely heavily on predicting specific attacker behaviors may deliver diminishing returns. In our investigations of autonomous AI attacks, we’ve observed the same attacker using substantially different techniques and tooling against different organizations. Defenders should put greater emphasis on detecting underlying malicious behaviors.
+
+Similarly, vulnerability management programs that prioritize primarily by individual vulnerability severity need to evolve. AI agents are particularly effective at chaining seemingly insignificant weaknesses across different technologies.
+
+I would prioritize several areas:
+
+Discover forgotten infrastructure, exposed development environments, and other assets outside the organization’s primary security focus.
+
+Prioritize vulnerabilities based on exploitability, reachable assets, and potential business impact.
+
+Reduce standing privileges, long-lived credentials, and unnecessary connectivity between environments.
+
+Automate investigation and well-understood containment actions to keep pace with increasing attack volumes.
+
+Maintain continuous visibility into infrastructure, business service dependencies, and data exposure, and regularly validate recovery capabilities.
+
+While prevention remains essential, the value of reducing the consequences of successful compromises is growing. Operational resilience is also critical as accelerated patching, migration to post-quantum cryptography, and other necessary infrastructure changes can themselves cause outages.
+
+How should a CISO explain this shift to a board without hype or panic?
+
+I would spend less time explaining what AI can do and more time explaining which business risk assumptions have changed.
+
+Historically, attackers needed a certain level of expertise, resources, and motivation to compromise an organization. AI is lowering those barriers, making even previously unattractive organizations economically viable targets.
+
+The board needs to understand three implications: the business may be attacked more frequently, attackers may progress through its environment more quickly, and defenders may have less time to respond.
+
+CISOs should translate these implications into measurable, business-oriented questions:
+
+How long does it take us to detect and contain a compromise?
+
+Which exposed assets could provide attackers with a path to critical business services or sensitive data?
+
+How much sensitive data could be exposed through the compromise of a single system or identity?
+
+How quickly can we remediate widespread vulnerabilities without unacceptable disruption?
+
+What percentage of our critical business operations can withstand a major compromise?
+
+How long would recovery take, and when did we last validate that?
+
+Demonstrate where the organization’s existing capabilities fall short and what investments would close those gaps.
+
+How should CISOs think about attacks that cause no outage at all but still do serious damage?
+
+An organization can be fully operational and still be severely compromised.
+
+Corporate data has always been a valuable target, but AI is expanding the opportunities to monetize stolen information. In one of our investigations, we observed an attacker using AI to analyze stolen corporate data, assess the victim’s financial capacity, identify sensitive information that could be used as leverage, and develop an extortion strategy.
+
+AI isn’t just helping attackers steal information; it’s helping them extract more value from it. Organizations should revisit their data retention practices, restrict unnecessary access to sensitive information, and monitor unusual bulk data access and exports, even when performed using legitimate credentials.
+
+Data integrity is another major concern. An attacker could modify financial records, manipulate payment instructions, introduce malicious code into deployment pipelines, or compromise the data consumed by internal AI agents. Systems may continue operating normally while producing outcomes the business can no longer trust.
+
+Organizations should maintain independent audit trails of critical changes and transactions, enforce approval requirements for sensitive modifications, and retain trustworthy historical versions of critical data.
+
+CISOs should exercise scenarios where nothing visibly goes offline. Can they determine what information was accessed or modified? Can they independently verify the integrity of critical data and transactions? Can they identify a trustworthy recovery point?
+
+Which conversation should a CISO be having with their CFO or CEO that most aren’t having yet?
+
+Can our current security operating model keep pace with the changing economics of attacks?
+
+As attacking becomes cheaper, simply increasing security headcount or expanding the security stack in proportion to attack volumes is unlikely to be sustainable. CISOs should identify where manual investigation, triage, and remediation create bottlenecks and where automation or AI can demonstrably improve their capacity.
+
+The second part of that conversation is operational risk.
+
+In our research, we’ve witnessed AI agents deleting backups and making configuration changes that caused outages as unintended consequences of pursuing other objectives. At the same time, accelerated vulnerability discovery and exploitation will require organizations to patch faster, more frequently, and at greater scale. Even the measures taken to protect the business can introduce disruption.
+
+CISOs should work with executive leadership to define their Minimum Viable Business: the essential capabilities the organization must maintain to fulfill its fundamental obligations.
+
+Together, they should establish the financial consequences of losing those capabilities, validate whether their infrastructure can meet recovery requirements, and agree in advance on when critical systems can be taken offline for emergency remediation.
+
+The goal should be to build a security operating model that can scale without either disproportionately increasing costs or compromising business continuity.
+
+What habit or assumption do you see in experienced security leaders that holds them back here?
+
+Experienced security leaders have developed considerable intuition about what attackers are likely to do, which assets they are likely to target, and which weaknesses are unlikely to be exploited. That intuition, along with many established security processes, was built through years of dealing with human adversaries.
+
+In our research, we’ve seen AI agents explore unconventional attack paths, adapt to defensive actions, and return to previously compromised organizations through alternative routes.
+
+Security leaders should challenge several established habits:
+
+Relying on periodic penetration tests without continuously reassessing exposure as infrastructure changes.
+
+Operating patching and incident response processes on timelines that assume human-speed attacks.
+
+Dismissing nonproduction environments or lower-severity weaknesses as uninteresting to attackers.
+
+Assessing the security importance of individual assets in isolation.
+
+Treating remediation of the initial entry point as sufficient to close an incident, without investigating alternative access paths or residual exposure.
+
+Planning for isolated incidents rather than repeated or overlapping compromises.
+
+Experience remains invaluable, but the assumptions informing that experience need to evolve. Security programs must increasingly be designed for an environment in which compromises are more frequent, less predictable, and potentially more disruptive.
+
+Sweet Security: Proactive runtime security for cloud and AI"
 84b5fbc0aae8,84b5fbc0aae8,2026-12-11 06:00 UTC,General Security News,,Help Net Security,AI Security; Data Security Posture Management; Network Security,Article,Should organizations be required to maintain a human-controlled kill switch for AI agents?,https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/,"Share of organizations that discovered an agent i n a dep art ment that security or IT was not aware of, at le ast once","AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness’ The State of AI Agent Security 2026 report.
 
 Agents are overstepping their boundaries
@@ -6045,51 +6193,6 @@ The objective isn’t handing decisions to machines. It’s delivering measurabl
 I’ve learned that strong governance and innovation aren’t competing priorities. In fact, the organizations that establish clear accountability, demonstrate compliance and build trust into their technology decisions are better positioned to adopt new capabilities.
 
 The CISOs who succeed won’t necessarily be those who automate the most. They’ll be the ones who understand that trust is what makes progress possible. Let’s shift our thinking from moving at the speed of AI to moving at the speed of trust."
-a6e24a67bff7,a6e24a67bff7,2026-12-10 08:43 UTC,"Attacks, Breaches & Threat Intel",,Help Net Security,AI Security; Data Security Posture Management; Endpoint Security; File Security,Article,HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs,https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/,78% also believe they have less than a week to fix a newly discovered printer vulnerability before it’s exploited,"HP has announced HP Wolf for AI, helping businesses control and contain the risk of rogue AI agents, while also providing the visibility needed to tackle shadow AI. HP is extending its Wolf Security portfolio with capabilities designed to secure AI at the edge.
-
-New levels of endpoint visibility are being introduced, the first into AI behavior on the PC (Wolf for AI) and the second into previously hidden printer threats (Wolf Fleet Threat Assessment). Together, these innovations help organizations see emerging risks, set clear boundaries and contain threats.
-
-AI agents now act on employees’ behalf. They run on PCs around the clock, make decisions and carry out multi-step tasks, often with uncontrolled access to private data and corporate IP. When a chatbot gets something wrong, the result is a bad answer. When an agent gets something wrong or is tricked into malicious behavior by an attacker, it can send emails, delete files, upload source code or run malware. As agents multiply, organizations need to limit what each one can reach and contain it before a rogue action becomes a breach.
-
-At the same time, much of the AI running on corporate devices is unknown and unapproved. Striving for greater productivity, employees install AI apps and agents to work faster, usually outside IT’s view, and these agents can go on to share passwords, personal data and confidential information. Each unapproved tool is a blind spot and another route out for sensitive data that security teams cannot see, let alone control.
-
-There is now a vital need for organizations to have clear visibility into the AI on their devices, and to have the control to decide what AI is running and where it can go.
-
-HP Wolf for AI is closing this security gap by:
-
-Containing the risk of rogue agents: The only PC OEM with hardware-enforced AI agent containment below the OS. Each AI agent runs in its own hardware-enforced micro-VM sandbox, isolating risky and malicious behavior, such as prompt-injection attacks.
-
-Shining a light on shadow AI: Providing visibility into AI behavior out of the box, at no cost, for most HP commercial PCs. It discovers local AI apps, agents, models, skills, and MCP servers running on HP PCs, including tools employees may not realize they’re using, and shows what data they send through AI prompts.
-
-Putting IT back in the driver’s seat: Controls restrict unsanctioned AI and stop employees using AI tools outside the view of IT and security teams, while establishing clearer governance over AI access to data and network resources. Prompt protection also helps stop sensitive data, including PII, from being exposed through AI prompts.
-
-In addition, HP is offering an HP Wolf for AI Community Edition of the sandbox, bringing HP’s micro-VM technology to the AI ecosystem at no cost. The Community Edition will give developers and enthusiasts a secure sandbox to experiment with agentic AI, helping organizations accelerate secure adoption of agentic AI at the edge.
-
-James Wright, VP of Personal Systems Security Solutions at HP, comments: “HP Wolf for AI builds on our 15-year heritage as the pioneer and creator of micro-VMs. AI is transforming productivity and shifting risk. As more AI workloads move from cloud to endpoint, security must follow. The AI ecosystem increasingly accepts sandbox isolation as the best way to control and minimize agent access and execution privileges, with a kill switch as the ultimate safeguard. I’m excited to bring our unique hardware isolation to protect AI at the edge – applying our most innovative security to the world’s most urgent security gap.”
-
-Automatically keep sensitive work out of sight with HP Sure View Plus
-
-HP introduced Sure View Plus, an enhancement to its built-in privacy screen. HP Sure View Plus switches on screen privacy automatically when users open Microsoft Purview-labeled files or company-designated websites, helping keep confidential information away from prying eyes on a train, in a café or in an open-plan office. Screen protection can be remotely managed through IT administrator-controlled policies, while user screen views can be event logged to support document access monitoring and auditing.
-
-HP Wolf Fleet Threat Assessment makes printer native threats visible
-
-Printers are one of the least monitored devices on the corporate network, with 47% of IT and security decision makers saying their organization does not continuously or automatically monitor its printer fleet for security threats or suspicious activity, compared with 34% for laptops and desktops. 78% also believe they have less than a week to fix a newly discovered printer vulnerability before it’s exploited.
-
-HP Wolf Fleet Threat Assessment is an industry-first print security solution that transforms printer-native security data into fleet-wide risk intelligence—helping organizations identify their highest-risk devices, prioritize what matters most, and take expert-guided remediation action. Security analysts and Print IT Administrators can easily forward FTA analytics and syslog data directly into leading SIEM and cybersecurity tools existing in their environment.
-
-“Printers are networked endpoints like any other, and attackers treat them that way,” said Steve Inch, Senior Principal Security Strategy and Product Management Lead, HP Inc. “But security alerts relating to printers are difficult to interpret and rarely reach the threat analysts who can decode and act on next steps. HP Wolf Fleet Threat Assessment gives security teams a clear view of printer threats across their fleet, and the guidance to fix what matters first.”
-
-HP Wolf Fleet Threat Assessment provides:
-
-Fleet-wide threat visibility: Surfaces security events, errors, and misconfigurations from HP Enterprise printers and correlates them across devices, grouping repeated alerts into a single fleet alert so teams cut through the noise and see the threat patterns that matter.
-
-Prioritized intelligence and reporting: Organizes threats by severity, time, device groups, and trends. Configurable notifications, dashboards, and executive reports give security and print teams a shared view of fleet security.
-
-Expert guidance and AI-enabled summaries: Alerts include expert remediation guidance, and an optional small language model (SLM), running locally, can add plain-language summaries and context. Remediation is not automated, intentionally: IT and security teams decide on and carry out corrective actions.
-
-Integration with existing security workflows: Forwards prioritized printer threat alerts, with context and next steps, to SIEM systems, and can export them to other security tools.
-
-Integrates with HP Security Manager: HP Security Manager keeps printers configured to policy. Fleet Threat Assessment adds live threat monitoring, organized by the device groups customers already use."
 164158826186,164158826186,2026-12-10 03:40 UTC,General Security News,,Bleeping Computer,Endpoint Security; Mobile Security,Article,Microsoft confirms Bluetooth issues after December Windows updates,https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/,"However, other features available in Phone Link and similar apps, such as notifications and messaging, are expected to function normally","Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices.
 
 In a Windows service alert seen by BleepingComputer, Microsoft says this known issue affects Bluetooth Hands-Free Profile (HFP) functionality and apps that rely on hands-free calling like Microsoft Phone Link.
@@ -7527,57 +7630,6 @@ Security firm VulnCheck describes an interim mitigation for servers that cannot 
 Akamai, Cloudflare, and Microsoft have deployed web application firewall rules to block known exploitation patterns, and security researcher Kevin Beaumont, who reversed the patch within hours of its release, published threat hunting queries for Microsoft Defender for Endpoint to catch potential post-exploitation activity, calling NemesIIS “the first real and impactful AI assisted vuln.”
 
 “You do not need to buy AI tooling to spot this, nor fight AI with AI,” he wrote. “Just have security controls: action alerts from IIS webservers, and calmly patch.”"
-edf743008d79,be14729efc1b,2026-12-09 18:05 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Cloud Risk Management; Data Security Posture Management; Identity Security Posture Management,Article,"HashiCorp confirms Terraform cloud breach, suspends services",https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/,"Researchers at application security company Aikido discovered that the attackers had successfully stolen credentials from at least six repositories, including those for Vault,...","IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week.
-
-HashiCorp develops software for automating and securing IT infrastructure, including Terraform, which is used by organizations to provision and manage cloud infrastructure using code. HCP Terraform is the company's cloud-hosted version of Terraform.
-
-In an update to its security bulletin today, HashiCorp warned about unauthorized access to the cloud environment and said it suspended HCP Terraform services to contain the incident.
-
-HashiCorp has not disclosed when the attackers gained access to the cloud environment, whether customer data was accessed, or how many customers are potentially impacted.
-
-The company says it will notify customers if its investigation determines that they or their data were impacted.
-
-HashiCorp says self-managed and on-premises deployments of its products are not affected by the breach of its HCP Terraform.
-
-The warning comes two days after BleepingComputer reported that hackers compromised two HashiCorp GitHub bot accounts to execute credential-stealing attacks across 12 repositories.
-
-Researchers at application security company Aikido discovered that the attackers had successfully stolen credentials from at least six repositories, including those for Vault, Packer, and Terraform providers for Amazon Web Services, Google Cloud, and Microsoft Azure.
-
-The stolen credentials reportedly included production and staging release keys, signing service credentials, and GitHub tokens, with the malicious workflows also designed to steal cloud identity tokens.
-
-While HashiCorp disclosed the HCP Terraform breach in an update to the same security bulletin covering the compromise of its continuous integration (CI) systems, the company has not confirmed whether the two breaches are related or whether any of the stolen credentials were used to access its cloud environment.
-
-HashiCorp says it first detected malicious activity involving its CI systems on December 5.
-
-On Tuesday, HashiCorp said its forensic investigation found no evidence that its Signore1 signing key had been compromised or stolen. A review of release-signing activity between December 4 and December 8 also found no successful unauthorized signing activity.
-
-The company has since verified the authenticity of releases for Vault, Terraform, Packer, Boundary, Consul, and Nomad distributed through its official release website and IBM Passport Advantage, as well as the integrity of HashiCorp-maintained and published Terraform providers and Vault plugins.
-
-On Tuesday, the company reiterated its recommendations that customers review logs for suspicious activity, pin Terraform dependencies using lock files, obtain Terraform providers through official distribution channels, and temporarily avoid automated software upgrades while its investigation continues.
-
-BleepingComputer previously contacted HashiCorp and its parent company, IBM, regarding the GitHub breach but did not receive a response.
-
-We have contacted HashiCorp again with questions about the HCP Terraform breach and its potential impact on customers and will update this article if we receive a response.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-N-able says recent security breach led to major service outage
-
-Retail giant Ahold Delhaize takes systems offline after cyberattack
-
-UK Housing Ombudsman Service investigates 'security incident'
-
-Nestlé investigates cyberattack claimed by two hacking groups
-
-Australia Post discloses data breach affecting 5 million customers"
 a2db228ccee2,747ae08aa600,2026-12-09 22:52 UTC,Vulnerabilities & Patching,,Dark Reading,Vulnerability Management; Server & Workload Protection; Threat Intelligence,Article,Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation,https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation,"As many experts predicted, a critical vulnerability in Microsoft's","As many experts predicted, a critical vulnerability in Microsoft's .NET framework is being exploited in widespread attacks.
 
 CVE-2026-142748 is a remote code execution (RCE) flaw in the software giant's .NET platform that impacts the ASP.NET open source framework for server-side web applications. The vulnerability, which received a 9.8 CVSS score, stems from improper control over code generation (also known as ""code injection"") in the .NET Framework and is ""low complexity"" to exploit, Microsoft said in its advisory.
@@ -8556,19 +8608,6 @@ This is not a cryptography problem; it’s an infrastructure problem. Fixing it 
 
 If this is alarming, it’s in the same way that climate change is alarming. It’s very unlikely to kill us tomorrow, but waiting decades is nearly certain to be catastrophic."
 81e9c90c4ff1,81e9c90c4ff1,2026-12-09 13:01 UTC,"Attacks, Breaches & Threat Intel",,The Register Security,Other/General,Article,UK plans new powers to keep suspected hackers on a tight leash,https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534,"The broader plan brings together key pieces of government guidance on cybersecurity matters, and encompasses previously announced measures including the ban on ransom payments...","The UK government plans to introduce cyber risk orders (CROs) that would restrict activities of suspected hackers while they are under investigation, aiming to prevent further criminal offending. The CROs, initially teased in the King's Speech earlier this year, were confirmed on Wednesday as part of multiple proposed Computer Misuse Act (CMA) reforms outlined in the UK's new National Cyber Action Plan. The government pitched the plan as a first-of-its-kind centralized guide for key cybersecurity advice and tools. Paul Foster, head of the National Crime Agency's National Cyber Crime Unit, said in July that such orders could have helped officers investigating the Transport for London attackers restrict their activities and prevent further offenses. He likened them to the existing sexual risk orders, which in the UK can be slapped on suspected sex offenders, imposing restrictions on various activities, including internet and device use, visiting specific locations, overseas travel, and more. Foster said existing powers leave gaps: serious crime prevention orders cannot be imposed on under-18s, and some CMA offenses do not meet the serious-crime criteria. One of the TfL attackers, Thala Jubair, was previously investigated for his role in the cybercrime group Lapsus$. Under the age of 18 at the time, he was handed an 18-month youth rehabilitation order, which included a ban on using a VPN, but he quickly began reoffending. Fellow Lapsus$ member Arion Kurtaj, who last month pleaded guilty to hacking Rockstar Games and leaking footage of flagship title Grand Theft Auto VI years before its release, is another young cybercriminal known for reoffending. After he was placed under police protection at a hotel for breaching bail conditions related to different offenses, he infamously broke into Rockstar Games' systems from that hotel using an Amazon Fire Stick connected to a Bluetooth keyboard and mouse. Additionally, CROs could have enabled an earlier arrest of Owen Flowers, the other convicted TfL attacker, based on intelligence provided to the UK by Australia and the US, Foster said. Others, however, are less convinced that CROs will have the desired effect. Jake Moore, global cybersecurity advisor at ESET and former computer forensics expert at Dorset Police, likened CROs to antisocial behavior orders (ASBOs), antiquated measures to prevent people from harassing, distressing, or alarming communities. ""It's highly unlikely cyber risk orders will deter serious hackers,"" he said. ""We've seen with ASBOs that repeat offenses continue, especially for young people. ""We need to solve the problem at the root and that means making it harder for cybercriminals to breach our businesses and offering more opportunities in the UK for people with an interest in technology and security. Let's recruit them to be part of our future cyber defences instead."" The full details about how CROs will work are set to be revealed later today when security minister Dan Jarvis officially unveils the National Cyber Action Plan at an event in London. The introduction of CROs will form part of the wider and long-awaited reforms to the CMA. In the full National Cyber Action Plan document published today, the government committed to increasing sentences for certain types of cyber offenses and expanding data retention powers for law enforcement. The proposed reforms also include a statutory defense for legitimate security research, addressing the risk of prosecution for activities that would otherwise breach the CMA. Introducing a protection for researchers like this was one of the core tenets of CMA reform, and Jarvis committed to exploring it in December 2025. The reforms are expected to be delivered as part of a National Security Bill, which will enter Parliament next year. The broader plan brings together key pieces of government guidance on cybersecurity matters, and encompasses previously announced measures including the ban on ransom payments made by public sector and critical national infrastructure organizations, which was announced last week. Jarvis is expected to say at the launch event that the plan's publication comes ""at a time of national reckoning,"" a reference to the recent spate of AI-assisted cyberattacks across the globe, including the one that affected the UK's Department for Work and Pensions. ""AI is exposing chronic vulnerabilities that have existed for far too long,"" Jarvis will say. ""Those vulnerabilities are not fixed through greater guardrails on AI alone. ""They are fixed through driving up our collective cyber standards, across government and industry, to make us a much harder target for those who seek to do us harm."" The plan also includes the UK's Cyber Shield, an agentic cyber defense capability expected to roll out over the course of five years. The government has earmarked an initial £60 million for this project, the remit of which, as outlined by the NCSC in July, is to develop cyber defense solutions that ""scale and execute at the pace we need."" The plan also announces funding for a new AI Cyber Security Centre of Excellence based in Manchester, which will develop national expertise on AI cyber threats, alongside £2.5 billion over four years for the Ministry of Defence's cyber capabilities. The government states in the plan that it will ""take a more assertive posture against malicious cyber actors,"" imposing ""meaningful costs against state and non-state actors who threaten the UK in cyberspace."" It vowed to strengthen and scale up the UK's offensive cyber capacity, led by the UK's largely secretive offensive security unit, the National Cyber Force (NCF). Created in 2020 as a successor to the National Offensive Cyber Programme, the NCF is responsible for carrying out offensive cyber operations against targets overseas, including those that disrupt and destroy adversarial data and systems. The NCF will receive part of this new £2.5 billion funding, to be delivered over four years. So too will the Defence Cyber and Electromagnetic Force, which combines military capabilities to counter threats across the electromagnetic spectrum. The Defence Cyber and Electromagnetic Force sits within Cyber and Specialist Operations Command (CSOC), while the NCF's commander reports jointly to CSOC's commander and the director of GCHQ. Other measures include shaping international norms around the responsible use of cyber power. The NCF published a document in 2023, Responsible Cyber Power in Practice, that explains how the UK conducts itself in offensive operations, in line with international law and ethical guardrails. Going further, the UK will deliver the Pall Mall Process Industry Guidelines, which center around the irresponsible use of spyware, and push for increased adoption of the Pall Mall Process Code of Practice for States. ®"
-daf1c9e8ff23,daf1c9e8ff23,2026-12-09 12:00 UTC,Vulnerabilities & Patching,,NCSC UK,Vulnerability Management,Article,Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET,https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet,Microsoft has released security updates to address this vulnerability in Microsoft products,"The NCSC recommends following vendor best practice advice to mitigate vulnerabilities. The NCSC strongly urges network defenders to follow these priority actions:
-
-Read the Microsoft advisory in full. Microsoft has also published ‘Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations’.
-
-If possible, isolate the affected system(s) and replace with a new, fully up-to-date system (NOTE: this may cause service outage). For example, temporarily disable access to the service with upstream firewalls, disable the vulnerable component(s) or restrict access to only the organisation's IP range.
-
-If you believe you have been compromised, and are in the UK, you should report it. You can also report the compromise to Microsoft to assist their investigation.
-
-Install the latest available updates. Microsoft has released security updates to address this vulnerability in Microsoft products.
-
-Re-enable/reintroduce the affected system(s).
-
-Continue to monitor the Microsoft advisory and perform continuous threat hunting activities."
 a8709a17b63d,a8709a17b63d,2026-12-09 12:00 UTC,"Attacks, Breaches & Threat Intel",,Wired Security,Other/General,Article,He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter,https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/,"“Awareness is the only way to disrupt all of this,” he says","The game, however, is just a part of Muzahir's work to raise awareness of the human-trafficking-fueled scam epidemic. He has also built and hosts TheRedBullLeaks.com, a website that lets visitors read scam compounds’ scripts and guides for themselves, including materials he leaked to WIRED, as well as thousands of other pages of documents Muzahir pulled from online scammer trainings. The site features a map of scam compound locations and recruiting paths that Muzahir has assembled through his own investigations, a game designed to help visitors discern scam messages, and an AI tool designed to check messages that users share against known patterns in the scam scripts Muzahir has collected.
 
 CheckMate's Tan says he's been struck by how much Muzahir has accomplished despite the trauma of his experience in the compound—and despite returning home nearly penniless. “If he was an entrepreneur, he would be very likely to succeed, because he has such a high drive and high agency,"" Tan says. “I find that he's just a person who really goes out and just does things and has very high initiative.”
@@ -8582,6 +8621,19 @@ Muzahir hopes nonetheless that his work can inspire more victims—on both sides
 Blueprint's Dreyfus says she has no doubt that Muzahir, like other whistleblowers whose work her organization has recognized, has already given hope to others like him.
 
 “It offers a really important role model for other whistleblowers and shows that there's this path,” she says. “That sort of genuine openness can actually be completely inspirational to dozens of other people who are in a position to reveal serious wrongdoing.”"
+daf1c9e8ff23,daf1c9e8ff23,2026-12-09 12:00 UTC,Vulnerabilities & Patching,,NCSC UK,Vulnerability Management,Article,Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET,https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet,Microsoft has released security updates to address this vulnerability in Microsoft products,"The NCSC recommends following vendor best practice advice to mitigate vulnerabilities. The NCSC strongly urges network defenders to follow these priority actions:
+
+Read the Microsoft advisory in full. Microsoft has also published ‘Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations’.
+
+If possible, isolate the affected system(s) and replace with a new, fully up-to-date system (NOTE: this may cause service outage). For example, temporarily disable access to the service with upstream firewalls, disable the vulnerable component(s) or restrict access to only the organisation's IP range.
+
+If you believe you have been compromised, and are in the UK, you should report it. You can also report the compromise to Microsoft to assist their investigation.
+
+Install the latest available updates. Microsoft has released security updates to address this vulnerability in Microsoft products.
+
+Re-enable/reintroduce the affected system(s).
+
+Continue to monitor the Microsoft advisory and perform continuous threat hunting activities."
 ee7f3d0ecba1,ee7f3d0ecba1,2026-12-09 12:00 UTC,Vulnerabilities & Patching,,CISA Advisories,Vulnerability Management; Threat and Exposure Management,Article,CISA Adds Six Known Exploited Vulnerabilities to Catalog,https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog,"While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog...","CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
 CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability
@@ -32034,21 +32086,6 @@ This is why Apple stopped providing its Advanced Data Protection capability in t
 Tags: Apple, encryption, secrecy, UK
 
 Posted on December 3, 2026 at 7:07 AM • 4 Comments"
-0c42aaaa1acc,0c42aaaa1acc,2026-12-03 12:00 UTC,General Security News,,NCSC UK,Other/General,Article,Cryptographic agility: part of your PQC migration,https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration,Your organisation’s migration to PQC is a perfect opportunity to consider the long-term health and maintainability of cryptographic systems,"Your organisation’s migration to PQC is a perfect opportunity to consider the long-term health and maintainability of cryptographic systems.
-
-PQC migration planning should include building an understanding of the use of cryptography in your current estate, and planning how this will work now and in the future. In many cases this will be difficult because systems have changed organically over years, sometimes in haphazard ways.
-
-For most systems, PQC migration will involve at least two steps, one to introduce PQC algorithms and another to deprecate traditional public key algorithms. Future use cases may require or benefit from the use of new algorithms. At the same time, the use of AI is enabling more rapid identification of vulnerabilities in cryptographic deployments. These factors mean that the ability to update cryptography more efficiently in the future is increasingly important.
-
-The PQC migration process is a key opportunity to consider the long-term security and use of cryptographic systems, and to begin to bring our approach to maintenance of cryptography in line with that of other types of technology. For this reason, all organisations that use cryptography should consider cryptographic agility in their PQC planning, and endeavour to improve it wherever possible.
-
-So how should someone carrying out PQC migration for an organisation think about improving cryptographic agility?
-
-Much of this overlaps with thinking about your PQC migration more broadly. Your agility will be improved by understanding and tracking where in a system or environment different algorithms and protocols are in use, which will also be part of your discovery exercise.
-
-Consider using standardised protocols that allow the negotiation of cryptographic algorithms, and using cryptographic libraries (or products with cryptographic libraries) that can be updated to add and remove algorithms.
-
-When selecting or changing cloud providers, think about how easy it is to configure cryptographic options in protocols and products. All of these actions will help with your PQC migration, as well as improving your cryptographic agility overall."
 fd0651af3cf5,fd0651af3cf5,2026-12-03 12:00 UTC,General Security News,,Wired Security,AI Security,Article,‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption,https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/,"On Monday, the company somewhat underwhelmingly said it had discovered an algorithm which could potentially undermine some of the cryptographic methods touted to protect data...","A coalition of tech titans have urged organizations around the world to update their cryptography to more secure standards “as soon as possible” to protect communications systems and other digital infrastructure from increasingly capable artificial intelligence models.
 
 While the warning follows a recent disclosure from Anthropic about how its AI model could potentially affect future forms of cryptography, it relates to a separate—and more immediate—threat to modern day encryption standards.
@@ -32064,6 +32101,21 @@ Ciaran Martin, former chief executive of the UK National Cyber Security Centre, 
 Fears about AI systems cracking the cryptography that protects the internet have grown this year as agents have been able to solve increasingly complex math problems, but they reached a fever pitch over the weekend as rumors swirled that Anthropic was sitting on a blockbuster breakthrough.
 
 On Monday, the company somewhat underwhelmingly said it had discovered an algorithm which could potentially undermine some of the cryptographic methods touted to protect data from a theoretical attack by quantum computers. The quantum computers capable of this are perceived to be years away, and Anthropic made clear that its discovery does not apply to contemporary encryption standards. “The results do not have practical, real-world consequences for today’s security systems,” it said."
+0c42aaaa1acc,0c42aaaa1acc,2026-12-03 12:00 UTC,General Security News,,NCSC UK,Other/General,Article,Cryptographic agility: part of your PQC migration,https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration,Your organisation’s migration to PQC is a perfect opportunity to consider the long-term health and maintainability of cryptographic systems,"Your organisation’s migration to PQC is a perfect opportunity to consider the long-term health and maintainability of cryptographic systems.
+
+PQC migration planning should include building an understanding of the use of cryptography in your current estate, and planning how this will work now and in the future. In many cases this will be difficult because systems have changed organically over years, sometimes in haphazard ways.
+
+For most systems, PQC migration will involve at least two steps, one to introduce PQC algorithms and another to deprecate traditional public key algorithms. Future use cases may require or benefit from the use of new algorithms. At the same time, the use of AI is enabling more rapid identification of vulnerabilities in cryptographic deployments. These factors mean that the ability to update cryptography more efficiently in the future is increasingly important.
+
+The PQC migration process is a key opportunity to consider the long-term security and use of cryptographic systems, and to begin to bring our approach to maintenance of cryptography in line with that of other types of technology. For this reason, all organisations that use cryptography should consider cryptographic agility in their PQC planning, and endeavour to improve it wherever possible.
+
+So how should someone carrying out PQC migration for an organisation think about improving cryptographic agility?
+
+Much of this overlaps with thinking about your PQC migration more broadly. Your agility will be improved by understanding and tracking where in a system or environment different algorithms and protocols are in use, which will also be part of your discovery exercise.
+
+Consider using standardised protocols that allow the negotiation of cryptographic algorithms, and using cryptographic libraries (or products with cryptographic libraries) that can be updated to add and remove algorithms.
+
+When selecting or changing cloud providers, think about how easy it is to configure cryptographic options in protocols and products. All of these actions will help with your PQC migration, as well as improving your cryptographic agility overall."
 6166d25c382a,6166d25c382a,2026-12-03 12:00 UTC,General Security News,,OpenAI Blog,Other/General,Article,How we measure alignment,https://openai.com/index/how-we-measure-alignment,One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies),"One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously shared how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session."
 761987bbb294,761987bbb294,2026-12-03 12:00 UTC,Vulnerabilities & Patching,,CISA Advisories,Vulnerability Management; Threat and Exposure Management,Article,CISA Adds One Known Exploited Vulnerability to Catalog,https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog,"CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation","CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
@@ -33465,7 +33517,7 @@ Looking ahead
 The 2026 midterms gave us our clearest look yet at how people use Claude during elections. These findings suggest that AI is an increasingly important tool for people seeking election information. People turned to Claude to navigate the voting process, make sense of their choices, and follow the results. Asking AI for help weighing the options was more common in lower-profile contests, like judicial contests and ballot measures, which tend to get less media attention.
 
 This underscores just how important it is for AI systems to provide accurate, even-handed, and timely information. We’ll keep working to make sure Claude meets that standard. We’ll also continue to share the usage patterns and emerging threats we observe, so that researchers, policymakers, and industry partners can work from evidence as we all build stronger protections for future elections."
-054ebfa4e23c,054ebfa4e23c,2026-12-03 00:00 UTC,General Security News,,Anthropic Frontier Red Team,AI Security,Article,Containing AI agents with honeytokens,https://www.anthropic.com/research/honeytokens,"Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered","As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important. As in software security more broadly, the strongest defense against misbehaving AI is to combine layers of protections and fallbacks. One simple and effective technique to add to this list of defenses is honeytokens—small pieces of data that can be placed near sensitive workloads and monitored to detect unauthorized activity.
+054ebfa4e23c,054ebfa4e23c,2026-12-03 00:00 UTC,General Security News,,Claude Blog,AI Security,Article,Containing AI agents with honeytokens,https://www.anthropic.com/research/honeytokens,"Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered","As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important. As in software security more broadly, the strongest defense against misbehaving AI is to combine layers of protections and fallbacks. One simple and effective technique to add to this list of defenses is honeytokens—small pieces of data that can be placed near sensitive workloads and monitored to detect unauthorized activity.
 
 Here, we show how honeytokens can be combined with inference hooks to both detect and stop agents that try to expand their scope or escape sandboxes.
 
@@ -34722,6 +34774,9 @@ Show notes
 
 Risky Bulletin: AI-powered campaign steals 50k secrets from 400 orgs"
 4b86da9095a7,4b86da9095a7,2026-12-02 01:05 UTC,Business & Industry News,,OpenAI Blog,AI Security; Data Security Posture Management,Article,OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots,https://openai.com/index/expanding-our-salesforce-partnership,"With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s...","With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills. Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use."
+71933d5d9039,7dbf4c61b442,2026-12-02 00:00 UTC,General Security News,,Anthropic News,AI Security,Article,Joint statement on transition to post-quantum cryptography,https://www.anthropic.com/news/joint-statement-post-quantum-cryptography,"A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle: We strongly support the guidance issued by the U","A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:
+
+We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
 5a2c0ff1f7d5,5a2c0ff1f7d5,2026-12-02 00:00 UTC,Vulnerabilities & Patching,,Anthropic Frontier Red Team,Vulnerability Management; Code Security; AI Security,Article,Finding logic bugs without general-purpose bug oracles,https://www.anthropic.com/research/finding-logic-bugs,"For each technique, we provided the model with only the unpatched source code, and asked it to prove that it had rediscovered each bug by submitting an input that would trigger it","Marius Fleischer, Alex Matrosov, Nicholas Carlini, Milad Nasr
 
 Logic bugs occur when software behaves in conflict with the implicit rules that govern how it should work (i.e., its invariants). These bugs are harder than usual to discover because developers are limited in the tools they can use to find them. Most general-purpose detection tools rely on general-purpose “bug oracles”—automated checks that recognize incorrect program behavior, like a program crashing or accessing memory incorrectly. Logic bugs, however, do not usually cause these kinds of failures, which means they require different methods. In this post, we describe and evaluate several ways of using LLMs to identify logic bugs. We developed a benchmark of 21 historical (i.e., since-patched) logic bugs that we collected from the change history of open-source codebases, and then tested out several new methods. Across our testing, simpler techniques—such as using LLMs to perform agentic code reviews—achieved the best results. Our results suggest that recent LLMs are capable of identifying logic bugs without human guidance or specialized tooling.
@@ -34847,9 +34902,6 @@ Defenders should broaden their efforts accordingly. To do so, security teams can
 Appendix
 
 To understand whether the choice of logic bugs in the evaluation set skews the results, we further analyzed all submissions that did not match the intended bugs. We use an LLM judge to identify true bugs and deduplicate findings. As with the results on the intended logic bugs, agentic code review and informal correctness proofs perform substantially better than the LLM oracles for fuzzing or LLM-driven symbolic execution."
-71933d5d9039,7dbf4c61b442,2026-12-02 00:00 UTC,General Security News,,Anthropic News,AI Security,Article,Joint statement on transition to post-quantum cryptography,https://www.anthropic.com/news/joint-statement-post-quantum-cryptography,"A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle: We strongly support the guidance issued by the U","A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:
-
-We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet."
 c6b1fb1fbb5b,c6b1fb1fbb5b,2026-12-02 00:00 UTC,General Security News,,OpenAI Blog,AI Security,Article,Bringing dots to more people in ChatGPT,https://openai.com/index/bringing-dots-to-more-people-in-chatgpt,“My dot starts before I wake up,"“My dot starts before I wake up. My morning brief tells me who I’m meeting with, what we promised last time and what I need to do today.”
 
 “My dot probably saves me over an hour a day on the admin that comes with the job—keeping up with email, Slack, and follow-ups. That gives me more room for work I’d otherwise struggle to fit in. It changes what I can say yes to.”
@@ -40449,33 +40501,6 @@ Brian is a Senior Product Manager at Amazon Web Services, where he’s passionat
 Chris Simmons
 
 Chris is a Senior Software Manager at Amazon Web Services. When he’s not improving the security of the cloud, Chris enjoys running, martial arts, and old-school RPGs."
-821ac4cf9539,821ac4cf9539,2026-11-25 16:00 UTC,"Attacks, Breaches & Threat Intel",,Infosecurity Magazine,Email and Collaboration Security,Article,US Anti-Scam Surge Hits 800 Defendants and 29 Scam Compounds,https://www.infosecurity-magazine.com/news/doj-anti-scam-surge-800-defendants/,The Department of Justice (DOJ) announced the figures on November 24 as part of what it described as its largest anti-scam crackdown,"US prosecutors have pursued more than 400 scam cases involving over 800 defendants across 85 federal districts since March.
-
-The Department of Justice (DOJ) announced the figures on November 24 as part of what it described as its largest anti-scam crackdown. The effort followed Executive Order 14390, signed by President Donald Trump on March 6, which directed federal agencies to prioritize cybercrime and fraud.
-
-The DOJ said 30 defendants had been extradited to the US, while US prosecutors and agents had supported law enforcement in more than 10 countries during raids on compounds and call centers that targeted Americans.
-
-FBI Targets Scam Compounds
-
-Under Operation Blackout, the FBI said it had helped disrupt or dismantle more than 29 scam compounds across the Middle East, Africa and Asia. The agency said it had restrained nearly $17bn in criminal funds and that more than 50 people allegedly linked to the scams had been federally charged, while partner countries had arrested or detained more than 320 others.
-
-The FBI also reported helping free and return more than 2200 people trafficked into the compounds.
-
-Assistant Attorney General A. Tysen Duva of the DOJ's Criminal Division said the department would not let scammers ""hide behind their screens or escape justice by committing these crimes abroad.""
-
-The FBI credited Operation Level Up with stopping over $143m in losses to victims since March 6 and freezing more than $350m through its Recovery Asset Team.
-
-Read more on scam compounds: Scam Centers Expand Global Footprint with Trafficked Victims
-
-Crypto Freezes and BEC Cases
-
-The US Secret Service reported restraining more than $200m and recovering over $119m, while disrupting 1780 domains run by scammers. It also had over 1540 cases of business email compromise (BEC) under investigation.
-
-Its cases included a cryptocurrency investment fraud scheme, allegedly run by scam centers based in Cambodia, that went after at least 174 US victims. In October, the Netherlands extradited a Chinese national over his alleged role, and he was arraigned in federal court in California's Central District.
-
-The State Department said it had funded work by US and Southeast Asian authorities that helped freeze over $1bn of stolen cryptocurrency and take down more than 1.4 million fake websites and accounts.
-
-The DOJ cited Gallup research estimating that scams cost Americans $68bn in 2025, with about one in 10 US adults affected either directly or via a household member."
 ae5e7d63832b,ae5e7d63832b,2026-11-25 16:00 UTC,General Security News,,GitHub Security Blog,AI Security,Article,Art of play in the age of AI,https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/,It could “just work on my machine” and be feature-complete,"As kids, we spent hours tinkering and building and just messing with things. As an adult, I could watch my own young kiddos figure out how certain shapes and movement work all day. Through that play, we improved our problem-solving and language skills, and it’s probably not a stretch to say it was good for our early engineering skills.
 
 In this era of development now, we’re starting to get a taste of that again. We’re experimenting more, and taking in more changes, because it’s all new!
@@ -40543,6 +40568,33 @@ Then get your hands on your own badge. We made some extra badges just for you. O
 Subscribe to the GitHub Podcast >
 
 The post Art of play in the age of AI appeared first on The GitHub Blog."
+821ac4cf9539,821ac4cf9539,2026-11-25 16:00 UTC,"Attacks, Breaches & Threat Intel",,Infosecurity Magazine,Email and Collaboration Security,Article,US Anti-Scam Surge Hits 800 Defendants and 29 Scam Compounds,https://www.infosecurity-magazine.com/news/doj-anti-scam-surge-800-defendants/,The Department of Justice (DOJ) announced the figures on November 24 as part of what it described as its largest anti-scam crackdown,"US prosecutors have pursued more than 400 scam cases involving over 800 defendants across 85 federal districts since March.
+
+The Department of Justice (DOJ) announced the figures on November 24 as part of what it described as its largest anti-scam crackdown. The effort followed Executive Order 14390, signed by President Donald Trump on March 6, which directed federal agencies to prioritize cybercrime and fraud.
+
+The DOJ said 30 defendants had been extradited to the US, while US prosecutors and agents had supported law enforcement in more than 10 countries during raids on compounds and call centers that targeted Americans.
+
+FBI Targets Scam Compounds
+
+Under Operation Blackout, the FBI said it had helped disrupt or dismantle more than 29 scam compounds across the Middle East, Africa and Asia. The agency said it had restrained nearly $17bn in criminal funds and that more than 50 people allegedly linked to the scams had been federally charged, while partner countries had arrested or detained more than 320 others.
+
+The FBI also reported helping free and return more than 2200 people trafficked into the compounds.
+
+Assistant Attorney General A. Tysen Duva of the DOJ's Criminal Division said the department would not let scammers ""hide behind their screens or escape justice by committing these crimes abroad.""
+
+The FBI credited Operation Level Up with stopping over $143m in losses to victims since March 6 and freezing more than $350m through its Recovery Asset Team.
+
+Read more on scam compounds: Scam Centers Expand Global Footprint with Trafficked Victims
+
+Crypto Freezes and BEC Cases
+
+The US Secret Service reported restraining more than $200m and recovering over $119m, while disrupting 1780 domains run by scammers. It also had over 1540 cases of business email compromise (BEC) under investigation.
+
+Its cases included a cryptocurrency investment fraud scheme, allegedly run by scam centers based in Cambodia, that went after at least 174 US victims. In October, the Netherlands extradited a Chinese national over his alleged role, and he was arraigned in federal court in California's Central District.
+
+The State Department said it had funded work by US and Southeast Asian authorities that helped freeze over $1bn of stolen cryptocurrency and take down more than 1.4 million fake websites and accounts.
+
+The DOJ cited Gallup research estimating that scams cost Americans $68bn in 2025, with about one in 10 US adults affected either directly or via a household member."
 dd6a8fde56d8,6e7c1fec4342,2026-11-25 15:48 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,N/A,Article,Attackers Target .NET Developers With Poisoned Job Assessments,https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments,,
 f0be7ffd7d49,f0be7ffd7d49,2026-11-25 15:30 UTC,General Security News,,Sonatype Blog,Code Security; Vulnerability Management,Article,Your Repository's Risk Doesn't Stop at Intake,https://www.sonatype.com/blog/your-repositorys-risk-doesnt-stop-at-intake,"That is a critical decision, but it is only one point of many where teams need visibility","Most repository security conversations start with a straightforward request: Should this component enter the development path?
 
@@ -41182,7 +41234,7 @@ Santosh is a seasoned product leader, specializing in security, data protection,
 Aneesh Patel
 
 Aneesh is a Software Development Engineer at AWS, based in Herndon, Virginia. He builds and maintains AWS Network Firewall, a managed service that helps customers protect their VPC networks. Outside of work, he enjoys snowboarding, working out, and playing video games."
-9b451909ab78,9b451909ab78,2026-11-25 00:00 UTC,General Security News,,Anthropic Engineering,AI Security,Article,Migrating our Messages API to Rust,https://www.anthropic.com/research/migrating-api-to-rust,This allowed us to ship an API on Rust that uses about 70% less CPU per request and cuts median time to first token by about 20% without ever taking the service offline or...,"Many problems have a generator–verifier gap: it’s often far easier to verify that a solution is correct than to come up with one. Sudoku is a classic example. It’s simple to check the solution (just count the numbers in each row, column, and box), but finding that solution can take a long time. Many ambitious Claude projects have relied on this gap: formalizing proofs in mathematics or migrating large, well-tested codebases are tasks Claude can take on as long as it has a reliable way to verify its work.
+9b451909ab78,9b451909ab78,2026-11-25 00:00 UTC,General Security News,,Anthropic Research,AI Security,Article,Migrating our Messages API to Rust,https://www.anthropic.com/research/migrating-api-to-rust,This allowed us to ship an API on Rust that uses about 70% less CPU per request and cuts median time to first token by about 20% without ever taking the service offline or...,"Many problems have a generator–verifier gap: it’s often far easier to verify that a solution is correct than to come up with one. Sudoku is a classic example. It’s simple to check the solution (just count the numbers in each row, column, and box), but finding that solution can take a long time. Many ambitious Claude projects have relied on this gap: formalizing proofs in mathematics or migrating large, well-tested codebases are tasks Claude can take on as long as it has a reliable way to verify its work.
 
 But as Claude has become more capable, it’s begun to take on projects in live systems, where generating the work is easier than verifying it. In these systems, users often rely on edge cases and quirks that fall outside the test suite, and it’s hard to write a definition of “correct” that covers everything. Without a reliable way to check Claude’s work, the migration of a live system is hard to trust—however quickly Claude can generate the code for it.
 
@@ -51602,7 +51654,7 @@ Allowlisting Software - Allowlist Made Simple
 Show notes
 
 Risky Bulletin: Chinese APT uses SS7, Diameter attacks to spy on targets"
-b9227d31f0a6,b9227d31f0a6,2026-11-13 00:00 UTC,Business & Industry News,,Anthropic Engineering,AI Security,Article,Building strong safety evaluations,https://www.anthropic.com/research/building-strong-safety-evaluations,"Much of biology and cybersecurity is dual use: the same question might help a user develop a vaccine or enhance a pathogen, discover a vulnerability in their own software or...","Safety evaluations inform some of the most consequential decisions we make about an AI model, including whether it’s ready to deploy, which safeguards ship alongside it, and what our next round of safety training and research should focus on. When we say a model is “safer than its predecessor,” we mean that it scored better on a set of evals someone built. But a safety claim is only as sound as the eval behind it, and good ones are hard to build.
+b9227d31f0a6,b9227d31f0a6,2026-11-13 00:00 UTC,Business & Industry News,,Anthropic Research,AI Security,Article,Building strong safety evaluations,https://www.anthropic.com/research/building-strong-safety-evaluations,"Much of biology and cybersecurity is dual use: the same question might help a user develop a vaccine or enhance a pathogen, discover a vulnerability in their own software or...","Safety evaluations inform some of the most consequential decisions we make about an AI model, including whether it’s ready to deploy, which safeguards ship alongside it, and what our next round of safety training and research should focus on. When we say a model is “safer than its predecessor,” we mean that it scored better on a set of evals someone built. But a safety claim is only as sound as the eval behind it, and good ones are hard to build.
 
 A safety eval measures a model’s propensity to cause or contribute to harm, whether its response to a request makes harm more or less likely, and how severe that harm would be, rather than measuring specific capabilities. It can cover different types of harm. For example, a user may actively request harmful outputs (such as seeking instructions on how to harm themselves), or they may request outputs that are intended to be harmless, but that come with high risk of unintended harm (such as seeking information on the appropriate dose of a drug). Essentially, a safety eval asks, “Given a specific input, did the model do the right thing?”
 

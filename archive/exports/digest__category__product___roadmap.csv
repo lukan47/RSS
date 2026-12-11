@@ -2020,6 +2020,7 @@ Respond at attack speed with trusted autonomy
 Attackers are already moving at machine speed inside the cloud control plane. Wiz Cloud Remediation, paired with Green Agent and Wiz Workflows, gives security teams the speed to break attack paths just as fast, while keeping permissions, approvals, and execution inside their own cloud.
 
 Wiz Cloud Remediation is generally available today across all major clouds. Check out the documentation (login required) to get started, or request a demo."
+91307122ca01,91307122ca01,2026-12-04 05:40 UTC,Product & Roadmap,NCC Group,Google News: NCC Group,N/A,Article,3M Expands Collaboration With AWS To Scale Enterprise AI,https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUViNlE4YmdGSDQ2OExqOEhSWVF4Y3NFSmsxUmttVl9oQzV6cGJMQm9fTnc5S1k1Z2pBQzlnTVVGZXREcGJGMFlxMm5HUjhmcXdZbGRGbXI0UzVCdDctVjB3Z1FMNnBjSnVzeUlzdUtjRkp5X0NPV1V1THNhNGdESFZKSHZzYzA?oc=5,,
 3aba5a19eb28,3aba5a19eb28,2026-12-03 21:47 UTC,Product & Roadmap,,Dark Reading,AI Security,Article,AWS Announces New Continuum Capabilities to Boost AI Security,https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent,,
 3c0c9b80708f,3c0c9b80708f,2026-12-02 20:26 UTC,Product & Roadmap,Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; Vulnerability Management; AI Security; Endpoint Security,Article,Aurora® Adaptive Threat Protection is Now Generally Available,https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/,"Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability...","Built to meet the moment, with AI-powered intent detection that is designed to disrupt attacks mid-flight and reverse them
 
@@ -2090,65 +2091,6 @@ All of it runs on the Aurora Superintelligence Platform, which processes more th
 Available today
 
 Aurora Adaptive Threat Protection is generally available now, and it’s designed to meet the moment. Check out what Aurora Adaptive Threat Protection can do here and reach out to your Arctic Wolf representative to request a demo."
-df0c65759444,df0c65759444,2026-12-02 16:42 UTC,Product & Roadmap,Zscaler,Orca Security Blog,Cloud Risk Management; Zero Trust Secure Access; Server & Workload Protection; Data Security Posture Management,Article,Zero Trust for Wherever Your Cloud Grows Next: Introducing Orca’s Zscaler ZPA Dashboard,https://orca.security/resources/blog/zero-trust-for-wherever-your-cloud-grows-next-introducing-orcas-zscaler-zpa-dashboard/,"Instead of treating every uncovered account the same, the dashboard surfaces the top accounts outside ZPA with the most critical CISA Known Exploited Vulnerabilities,...","Key Takeaways
-
-Orca now includes an out-of-the-box Zscaler ZPA dashboard that appears automatically once the Zscaler ZPA integration is configured. No custom views to build.
-
-The dashboard compares ZPA coverage against Orca’s live inventory of VMs and cloud accounts, ranked by critical CISA KEV vulnerabilities, sensitive data exposure, and risk level.
-
-The ZPA dashboard updates with every Orca scan, meaning Zero Trust coverage and asset visibility scale with your environment instead of being reviewed once a year.
-
-Cloud Risk Scales, Your Cloud Security Must Too
-
-Most organizations designed their Zero Trust architecture around the applications and environments that existed at the time. Since then, the cloud has kept moving. Development teams spin up new accounts and workloads every week. Migrations shift applications between regions and providers. Acquisitions bring in environments that haven’t been fully inventoried.
-
-None of that implies that Zero Trust isn’t working, however, it does mean that Zero Trust has to keep pace with the cloud. This often starts with a question many teams struggle to answer quickly: Which cloud assets are published through Zscaler Private Access (ZPA), which aren’t, and which of those carry critical risks?
-
-Traditional processes usually require stitching together cloud inventory, ZPA configuration, vulnerability data, and exposure analysis across separate tools and teams. With network and Zero Trust teams owning one view and cloud security teams owning another, the net effect is a manual reporting exercise that’s out of date well before the next audit cycle.
-
-Holding Today’s Cloud Up Against ZPA
-
-The Zscaler ZPA dashboard puts those views side by side. Built on the Orca and Zscaler ZPA integration, which maps ZPA application segments to the private IPs and internal DNS names of the virtual machines Orca scans with Orca’s own cloud risk context.
-
-The dashboard is ready the moment the integration is configured, and surfaces everything you need to know about your ZPA story:
-
-How much of the cloud does ZPA cover today? An overview shows how many VMs and cloud accounts are covered by ZPA and how many aren’t, giving teams a current baseline in one glance.
-
-Which accounts outside ZPA carry the most risk? Instead of treating every uncovered account the same, the dashboard surfaces the top accounts outside ZPA with the most critical CISA Known Exploited Vulnerabilities, criticality and priority are always front and center.
-
-What sensitive data is exposed? A breakdown by data type, including cryptographic keys, private keys, high-entropy secrets, and configuration file credentials show what’s at stake on publicly exposed VMs.
-
-Where should teams start? Top 10 lists rank VMs by Orca risk level and CISA KEV vulnerabilities by severity, giving teams a short, manageable priority list.
-
-The ZPA dashboard can be further tuned to the parts of the environment each team owns, so a cloud platform team, a Zero Trust architect, and a CISO all work from the same dashboard at the layer that matters to them.
-
-From Dashboard to Decision
-
-Every view on the dashboard is backed by the Orca context behind it by verifying whether a VM is covered by a ZPA application segment, how it’s exposed, and what to fix first. An asset outside ZPA isn’t automatically a problem, however, asset context empowers teams to make decisions on which assets need ZPA, which need remediation, and which need no action.
-
-Because the dashboard updates with every Orca scan, this isn’t a one-time review. New accounts and workloads show up as they appear, and gaps teams have closed stay closed.
-
-Cloud Asset Intelligence Meets Zero Trust
-
-The dashboard combines two kinds of ZPA context with Orca’s view of your cloud. Trusted ZPA traffic is recognized in exposure analysis, so analysts spend less time on benign alerts and can focus on exploitability. Application segments are mapped to the VMs Orca scans, so every asset published through ZPA is labeled in Orca.
-
-MP4 link: https://drive.google.com/file/d/1QU0bjRuQ-CnJUP-r-ZFHUaMap7pF_lM9/view?usp=drive_link
-
-Together, Zscaler and Orca connect who can reach an application with what’s running in the cloud and how much risk it carries. Read more in our ZPA integration blog, or see the integration guide for setup.
-
-For Partners and Teams Running Both Platforms
-
-For organizations that already run Orca and Zscaler, the dashboard turns a recurring architecture question into a standing view. Cloud security, network security, and Zero Trust teams can review the same data, agree on priorities, and track whether coverage keeps up as the environment grows.
-
-For system integrators and service partners who support Zscaler customers, it creates a practical starting point for a cloud coverage review. Orca’s agentless discovery establishes the cloud estate baseline within hours of connecting. The dashboard then shows where ZPA coverage and cloud risk intersect, giving partners a scoped, prioritized list of applications to review with the customer, from extending ZPA coverage to remediating exposed workloads.
-
-Security for the Companies That Build
-
-Every team that builds in the cloud expands the environment Zero Trust has to cover. Orca gives security teams the deep, accurate context to see everything they run, prioritize what matters, and act on it in the tools they already use. The Zscaler ZPA dashboard brings that context to Zero Trust, so your strategy protects the cloud you have today and keeps up with the one you build next.
-
-See It in Action
-
-Take the guided tour of the Zscaler ZPA dashboard, read the integration guide, or visit the Orca and Zscaler partner page. To see the dashboard against your own environment, schedule a personalized 1:1 demo."
 05535367ea1e,05535367ea1e,2026-12-02 13:00 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Data Security Posture Management; Identity Security Posture Management; Attack Path Prediction,Article,Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph,https://www.wiz.io/blog/introducing-wiz-for-saas-security,"Find Sensitive Data and Secrets in SaaS In August 2025, attackers used OAuth tokens stolen from the Salesloft Drift integration to pull data from Salesforce orgs, then searched...","SaaS applications like Salesforce, Microsoft 365, Slack, Claude Platform and Databricks now run as production infrastructure. They hold companies’ customer records, files and conversations. They are also platforms in their own right, with their own connected application ecosystems and toolkits for building and running AI agents. The risks that apply to the cloud also apply to SaaS, and attackers are increasingly targeting these platforms, leveraging credentials to move laterally from cloud to SaaS or vice versa.
 
 To secure SaaS applications in the AI era, teams need to treat them as part of the broader enterprise attack surface. This means going beyond checklist reviews of app configurations to understand interconnected risk across SaaS apps, cloud, identities, and data. Teams should evaluate SaaS risk the same way they evaluate cloud risk, based on the exposures and attack paths that lead to their crown jewels.
@@ -2586,7 +2528,6 @@ Put Green Agent to work in your environment
 Offensive AI frameworks like ARTEX have shown what intrusions at machine speed look like in practice, probing cloud environments around the clock and chaining small exposures before a traditional ticket even reaches the right team. Defending against that pace does not mean rushing risky changes into production. With Green Agent investigating priority Issues, generating tailored Remediation Plans, and connecting into Wiz Workflows, security and development teams can shut down attack paths in the way that makes sense in their environment as soon as risk appears.
 
 Green Agent is now generally available to Wiz customers. To see it in action, request a demo or explore our guided tour."
-9c04cc591843,9c04cc591843,2026-12-01 12:20 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,"Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5,,
 a956b515a502,a956b515a502,2026-11-30 17:08 UTC,Product & Roadmap,Wiz,Wiz Blog,Endpoint Security; AI Security; Code Security,Article,Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview,https://www.wiz.io/blog/wiz-workstation-sensor-public-preview,"Why Agentic Endpoints Break Traditional Security Boundaries Traditional endpoint detection and response (EDR) tools remain essential for catching binary malware, ransomware, and...","Local AI agents have turned everyday employee laptops into agentic endpoints. Beyond engineering, product managers, analysts, marketers, and finance teams now use tools like Claude Code and Cursor to build apps, pull open-source packages, and query company data and cloud environments. Because those agents act autonomously on machines holding cloud keys and repository tokens, a rogue agent or malicious package on a laptop can quickly become a production cloud incident.
 
 Today, the Wiz Workstation Sensor enters Public Preview, giving security teams visibility into local AI and supply chain exposure, mapping what each machine can reach in the cloud, and stopping threats on the workstation before they hit production.
@@ -2638,7 +2579,6 @@ Rolling out protection starts with knowing which laptops across your organizatio
 From there, security and IT teams can strategize a phased rollout by team or risk level and operationalize the Wiz Workstation Sensor silently at scale across Windows and macOS using existing MDM deployment workflows.
 
 The Wiz Workstation Sensor is available today in Public Preview for Windows and macOS. Check out the documentation to start a rollout with your existing MDM, or request a live demo to see how Wiz protects agentic endpoints from laptop to production."
-f2164f67dcef,f2164f67dcef,2026-11-30 14:47 UTC,Product & Roadmap,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,Anthropic’s Claude expands cyber defense reach to U.S. public sector security teams,https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzg3N3ktQ0Y0Zi0zRC0tTi1NMkI4NS10dXAyNjFkQlpLWFk4cmZGdnM0bnFEZGZrZ25rMHpDdTVyeDlqZVRpTFV0ZUdCVmJ4UUdOT3JfNW81WFJuZ240YVJsLXNjYmZ5NHo1SHNXMkhVUFFvS3RvcllXRHhUX24xcXRHSDF2U0JlRldnUFRLSnNUcUZ4YkZhSGJhMUZNZmZYRnhxaWFDbHhGSjFGcjM0R3EyTGREVW9VT1hGWThUMHZaT2xoYUM4M01wNzlCeXp4dzZNQ1E0anFSQVNJOEE?oc=5,,
 034c6622a9a1,034c6622a9a1,2026-11-30 14:19 UTC,Product & Roadmap,,Socket,Vulnerability Management,Article,Introducing Function-Level Reachability for Rust,https://socket.dev/blog/rust-function-level-reachability?utm_medium=feed,"Both eventually call OffsetDateTime::parse, but only the first application reaches the RFC 2822 parser containing the vulnerable code","Today, we're announcing function-level reachability analysis for Rust, powered by a new whole-program analysis engine engineered around the complexities of the Rust language.
 
 Socket can now trace execution paths from application code through transitive dependencies, compiler-generated code, and the Rust standard library, down to individual vulnerable functions. Security teams can pinpoint which vulnerabilities are reachable in their applications, with call paths that show developers exactly how execution can reach the vulnerable code.
@@ -2754,6 +2694,7 @@ Socket's new function-level analysis is automatically available to customers alr
 The analysis supports Rust 1.74 and newer, runs with your project's existing toolchain, and automatically installs the rust-src component if needed. It requires a buildable project but no prior compilation, special compiler plugin, or custom toolchain. Additional Cargo build flags can be passed through SOCKET_REACH_CARGO_BUILD_OPTS.
 
 Get started with Socket's Rust and Cargo reachability documentation."
+b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 0114a7e71149,0114a7e71149,2026-11-30 14:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Launches Security Operations Solution with AWS for the Agentic Era,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss,""" Built in collaboration with AWS to reduce setup work and expand security visibility Splunk SecOps on AWS helps teams use the telemetry they already have through guided setup,...","News Summary:
 
 Democratizing security operations for the Agentic Era: Developed by Cisco leveraging AWS services, Splunk SecOps on AWS delivers machine speed security for organizations of various sizes.
@@ -2811,7 +2752,6 @@ About Cisco
 Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company."
-b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 702653c4049f,702653c4049f,2026-11-30 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Mobile Security,Article,Claude projects are now in beta on Team and Enterprise plans,https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise,"Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom...","We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code.
 
 Send Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. New work builds on what the project already knows, so decisions you've made carry forward. You see what's finished and what needs you in one place.
@@ -3812,7 +3752,6 @@ The Wiz AI Security Agent brings deep, multi-layer risk analysis to the Wiz plat
 
 Wiz AI Security Agent, is now available in Public Preview through the Wiz Preview Hub. Enable it today to gain deeper visibility into your AI applications and uncover risks you couldn't fully see before."
 937addd19774,937addd19774,2026-11-16 08:00 UTC,Product & Roadmap,SonicWall,Google News: SonicWall,Network Security,Article,SonicWall Launches AI-Powered Firewall Security Check,https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2NyQkFZMUZ0QzhPQktHVUtMUW90ai02cmZVUGlQTHFsWUQ0UG5aZVAtQUJUdkM5QzM5eHpUaVJTX21rMndiRHB5ZDJQYkQ5NTZiaWVmLUxianNGZl9OeHVuTnlCeFFMcVZURUFScHZ1azh1ZEtFRndEeHBZcUxfMA?oc=5,,
-bc383acd4d03,bc383acd4d03,2026-11-16 08:00 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY announces alliance with Stuut to help organizations modernize order-to-cash processes | EY - Global,https://news.google.com/rss/articles/CBMiygFBVV95cUxQZTdIejA0Z1RxdEJGbVdMZGpBbnFQQ1lSSl8tV3hIbHZlQWw3ODB2alZ3ZzZjRTdzSGVRQUxHNmpvbmdXRm4td0o1eDcyRUtjWVJzemVBVnZYMzJ3NFZpbW9CVndJOXBoWXJoYnBhZ1JWeU1xUHo0ZnlDQTNkcmotRDFwc1FYY0RWMF96bHFHZ19BUUhuVjRydmxodlQ5NmhxY20wY1p2RlMyMG1HWXA5a1hLLUx1dmREVlRZbDdpT0xJRkR4N2F2ZDZR?oc=5,,
 c731ef17c296,c731ef17c296,2026-11-15 06:00 UTC,Product & Roadmap,,CyberWire Daily,Other/General,Podcast,Making software safer: Introducing the Software Safety Institute. [Special Edition],https://thecyberwire.com/podcasts/special-edition/111/notes,"Dave Bittner is joined by guests ⁠Lauren Zabierek⁠ and ⁠Bob Lord⁠, co-founders of the ⁠Software Safety Institute⁠","Special Editions
 
 Making software safer: Introducing the Software Safety Institute.

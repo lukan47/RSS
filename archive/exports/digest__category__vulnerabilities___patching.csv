@@ -7601,7 +7601,7 @@ Asserted: 2026-12-09
 
 Scope Notes: Meta Platforms WhatsApp Improper Input Validation Vulnerability | Affected: Meta Platforms / WhatsApp | Description: Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. | Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. | Due date: 2026-12-23 | Known ransomware campaign use (KEV): Unknown | Notes (KEV): https://www.whatsapp.com/security/advisories/2026 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
 35b042ba8780,747ae08aa600,2026-12-09 21:52 UTC,Vulnerabilities & Patching,,The Register Security,Vulnerability Management; Endpoint Security; Threat Intelligence; Identity Security Posture Management,Article,Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure,https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704,"Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and","Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and .NET Framework, to compromise more than 1,400 organizations within 36 hours of its disclosure, according to Huntress. Redmond disclosed the code-injection vulnerability, tracked as CVE-2026-142748, during December’s massive Patch Tuesday CVE dump, initially labeling it as “exploitation more likely.” Searchlight Cyber and OpenAI jointly reported the vulnerability to Microsoft on December 2. IIS is Microsoft's web server software for Windows, hosting websites and applications, including ASP.NET apps. The vulnerability allows attackers to execute code on affected servers without authenticating. It’s also “trivial” to exploit, security analysts tell us. “A single web request containing a specially crafted path is all that is required for exploitation,” watchTowr threat-intel analysts said on Wednesday. Because the issue exists in the ASP.NET runtime compilation pipeline - not in a specific application - third-party apps and frameworks that use this pipeline may also be affected. “It’s hard to overstate just how large the attack surface is for a vulnerability like this,” Jake Knott, head of threat intelligence at exposure management firm watchTowr, told The Register. “ASP.NET on the .NET Framework is everywhere and has been for decades, powering everything from bespoke internal web applications and hobby deployments to some of the largest enterprise applications and software out there.” Soon after Microsoft published its Patch Tuesday fix, VulnCheck released a root-cause analysis with a basic proof-of-concept exploit, and Searchlight Cyber published a full technical write-up a day later. Also on Wednesday, both the US Cybersecurity and Infrastructure Security Agency (CISA) and the UK’s National Cyber Security Centre (NCSC) warned that the bug was under attack. The NCSC “strongly urges” defenders to follow Microsoft’s upgrade guidance, and where possible, isolate affected systems and replace them with fully patched versions. Organizations should also restart affected servers after patching and investigate for signs of compromise, as applying the updates alone will not remove attackers who have already gained access. CISA set a Saturday deadline for American federal agencies to update their systems to fixed versions. Within a day of the flaw's disclosure, private security firms began reporting widespread exploitation. As of 2100 UTC, Huntress analysts told The Register that they have observed 1,579 compromised IIS servers across 1,437 organizations. So far, no one has attributed these attacks to a specific criminal group or multiple named groups. Post-exploitation activity includes enumeration commands, cryptominers, privilege escalation tools, credential harvesting - specifically AWS credentials and secrets - webshells, and Cobalt Strike beacons. “The window where attackers were just running whoami and poking around closed fast,” Ben Bernstein, Huntress cybersecurity advisors manager, told The Register. “Our SOC is now seeing active post-exploitation across these incidents, including webshells, XMRig cryptominers, GodPotato for privilege escalation to SYSTEM, and targeted searches for AWS keys and ASP.NET machine keys inside web directories.” GodPotato is a Windows privilege escalation tool that allows attackers with existing service-level account privileges to elevate to SYSTEM control. “In several incidents, actors are also pulling down NukeRAT, an open-source C2 framework, to maintain access,” Bernstein added. “Given how trivial it is to fire off an exploit for NemesIIS, we are likely looking at a mix of automated scanners, AI-assisted tools, and human operators rushing to claim footholds before organizations patch, setting the stage for follow-on attacks like ransomware.” Mandiant CTO Charles Carmakal also weighed in on Wednesday, warning that the Google-owned incident response biz is aware of active exploitation, and urging organizations to apply Microsoft's .NET Framework patches “as soon as possible” and also restart affected servers. “Given the active exploitation, even if you patch your systems today, please examine your IIS systems for evidence of compromise and unexpected files on disk,” Carmakal said on LinkedIn. “Some incidents involve the theft of the ASP.NET machineKey. You may need to rotate the machine keys and any exposed application secrets after patching. Patching alone will not eradicate post-exploitation access or prevent attackers from using stolen machine keys to regain code execution via ViewState.” Microsoft declined to answer The Register’s inquiries, including how many organizations have been compromised. In an emailed statement, a spokesperson urged customers to “promptly install the applicable updates to help keep their systems secure.” We will update this story as we learn more.®"
-ca0f289e424d,ca0f289e424d,2026-12-09 20:27 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Blog,Vulnerability Management; AI Security,Article,Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed,https://blog.cloudflare.com/new-security-audit-skill/,"We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones","Every security team is racing to find and fix vulnerabilities before AI-assisted attackers do. In June, before most teams had a playbook for this, we open-sourced security-audit-skill alongside our post on building a vulnerability research harness. It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version.
+ca0f289e424d,ca0f289e424d,2026-12-09 20:27 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Security,Vulnerability Management; AI Security,Article,Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed,https://blog.cloudflare.com/new-security-audit-skill/,"We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones","Every security team is racing to find and fix vulnerabilities before AI-assisted attackers do. In June, before most teams had a playbook for this, we open-sourced security-audit-skill alongside our post on building a vulnerability research harness. It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version.
 
 Today we’re releasing that new version open source, built from everything we’ve learned about finding bugs in source code. It doesn’t need access to a special cyber model: we built it to run on whatever modern frontier model you already use. It finds bugs that other open source tools miss, and tries to really come to grips with your codebase. A full audit of a typical service costs about $15 to $100 in model spend, so it’s feasible to do it even on large codebases.
 
@@ -8348,85 +8348,6 @@ Taisic Yun, a researcher at Theori, found and reported the bugs using the compan
 The fourth bug was not new ground: Xint says a similar DirectFS issue had already been reported by Mohammed Hanan M T P and Parsa Babadi, and its own report of that bug was treated as a duplicate.
 
 It is not the first host-root escape reported in gVisor this year. A separate flaw, CVE-2026-96812, disclosed on September 25 in a GitHub advisory, allowed an attacker who could deploy a container image to reach root on the host via a device node."
-7225e0165b9f,747ae08aa600,2026-12-09 12:17 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection,Article,IIS2Bleed: Windows HTTP.sys Flaw Chains Memory Leak Into Unauthenticated RCE on IIS Servers,https://orca.security/resources/blog/iis2bleed-windows-http-sys-flaw-chains-memory-leak-into-unauthenticated-rce-on-iis-servers/,"sys and IIS servers across all supported Windows Server and desktop versions, allowing attackers to leak server memory and chain the exposed secrets into unauthenticated remote...","A high-severity vulnerability (CVE-2026-145705, CVSS 7.5 information disclosure / 9.8 full chain) was disclosed affecting Windows HTTP.sys and IIS servers across all supported Windows Server and desktop versions, allowing attackers to leak server memory and chain the exposed secrets into unauthenticated remote code execution. Due to the potential for full infrastructure compromise on internet-facing IIS deployments, immediate patching is required.
-
-CVE-2026-145705 (IIS2Bleed) at a glance
-
-Affected component: Windows HTTP.sys kernel-mode driver, including IIS servers
-
-Severity: CVSS 7.5 (Microsoft, information disclosure); CVSS 9.8 for the full IIS attack chain (researchers)
-
-Authentication required: None
-
-Impact: Kernel memory leak exposing web.config secrets, chained into unauthenticated remote code execution; a single request can also crash the server
-
-Exploitation status: No public exploit and no in-the-wild exploitation at the time of writing; not in CISA KEV
-
-Fix: Install the December 2026 Windows security updates, then rotate the machineKey and web.config credentials
-
-What is CVE-2026-145705?
-
-The issue originates from the kernel-mode HTTP.sys driver, where an out-of-bounds read during multipart byte-range processing over HTTP/2 or HTTP/3 leads to server memory exposure. When a client requests multiple byte ranges of a file, HTTP.sys copies the range count before removing unsatisfiable ranges, then uses the stale (higher) count. This causes an extra response part that reads past the file buffer into adjacent kernel memory.
-
-How do attackers chain IIS2Bleed into remote code execution?
-
-On IIS servers, this memory leak can expose the contents of web.config, including ASP.NET machineKey values and database connection strings, because the IIS file cache places these files adjacent to the leaked buffer. With a leaked machineKey, an attacker can forge ASP.NET ViewState payloads and achieve unauthenticated remote code execution as the IIS application pool account. In researcher testing, the full attack chain completed in approximately 39 requests (about one second). A single crafted request can also crash the server with a kernel bugcheck (0x3B), causing denial of service.
-
-Microsoft rated the information disclosure component as “Important” with a CVSS 3.1 base score of 7.5. Security researchers rate the full IIS attack chain at CVSS 9.8 (Critical). SANS ISC described it as “trivially exploitable” for obtaining secrets like web.config and recommended prioritizing it for patching. No authentication is required to exploit this issue.
-
-Which Windows versions are affected?
-
-The following components are affected:
-
-Windows Server 2025 (including Server Core)
-
-Windows Server 2022 (including Server Core)
-
-Windows Server 2019 / Windows 10 version 1809 (including Server Core)
-
-Windows 10 versions 21H2 and 22H2
-
-Windows 11 versions 24H2, 25H2, 26H1, and 26H2
-
-Which deployments are most at risk?
-
-Any Windows service using HTTP.sys with HTTP/2 or HTTP/3 enabled is vulnerable to the memory leak, not only IIS. The full RCE chain requires HTTP/2 or HTTP/3 (enabled by default for HTTPS on IIS 10), 8.3 short filenames on the volume, and an explicit machineKey in web.config. ASP.NET Core sites are less affected because they lack the machineKey mechanism and do not use the IIS file cache. Windows Server 2016 is not listed in the advisory, though researchers noted the bug existed in every HTTP.sys build they examined.
-
-Why is CVE-2026-145705 high risk?
-
-At the time of writing, no public exploit code exists, and no in-the-wild exploitation has been observed. The CVE is not in CISA’s KEV catalog. However, the researchers stated their exploit will be released at a later date. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
-
-Successful exploitation could allow attackers to extract sensitive configuration data including encryption keys and database credentials, achieve full remote code execution on the web server, and potentially pivot to backend databases and internal infrastructure, leading to service disruption, data exposure, or full infrastructure compromise.
-
-How to patch and mitigate CVE-2026-145705
-
-Users should install the December 2026 security updates immediately:
-
-Windows Server 2025: KB5134635 (hotpatch KB5134633)
-
-Windows Server 2022: KB5133464
-
-Windows Server 2019 / Windows 10 1809: KB5134640
-
-Windows 11 24H2/25H2/26H2: KB5135566 (hotpatch KB5135659)
-
-Windows 11 26H1: KB5135564
-
-Windows 10 21H2/22H2: KB5134642
-
-Post-patch, organizations should rotate the machineKey and any connection-string passwords stored in web.config if the server was exposed before patching. Patching alone does not invalidate keys that may have already leaked. If exploitation is suspected, treat the server as compromised and investigate for web shells and unexpected worker-process child processes.
-
-Interim mitigation if you cannot patch yet
-
-Disabling HTTP/2 and HTTP/3 in HTTP.sys (by setting EnableHttp2Tls, EnableHttp2Cleartext, and EnableHttp3 to 0 under HKLM\SYSTEM\CurrentControlSet\Services\HTTP\Parameters and rebooting) is the only interim mitigation that stops both the memory leak and the crash. Note that this breaks gRPC and other HTTP/2-dependent features.
-
-Related: CVE-2026-142748 in .NET Framework
-
-CVE-2026-142748, a separate critical (CVSS 9.8) code-injection RCE in classic ASP.NET dynamic compilation on .NET Framework, was also fixed in December 2026. This requires separate .NET Framework security updates and is not covered by the Windows/HTTP.sys patches above.
-
-How Orca helps you find and prioritize vulnerable Windows and IIS assets
-
-Orca enables customers to quickly identify assets running vulnerable versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
 d96ad5f7b25d,747ae08aa600,2026-12-09 07:04 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Server & Workload Protection,Article,CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework,https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework,A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-142748 as they're released,"NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild.
 
 Key Takeaways
@@ -24210,312 +24131,6 @@ The mitigation won’t protect users who access OWA using Internet Explorer or E
 Applying the mitigation also has known side effects, including broken OWA calendar printing, inline images not displaying correctly in the OWA reading pane, and published calendars giving error 500.
 
 Microsoft Exchange 2019, 2016, and older versions are already out of support and should be considered permanently vulnerable, while Exchange Online is not affected."
-1b0d1d7cec62,6c6127fba28d,2026-12-07 19:53 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Network Security; Vulnerability Management; Endpoint Security,Article,21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets,https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/,"A critical vulnerability (CVE-2026-139281, CVSS 9","A critical vulnerability (CVE-2026-139281, CVSS 9.1) was disclosed affecting the Linux kernel’s IPv6 connection tracking subsystem, allowing attackers to bypass stateful firewall rules and reach services that should be blocked. Due to the potential for unauthorized access to internal services, immediate patching is recommended.
-
-CVE-2026-139281 at a glance
-
-Affected component: Linux kernel IPv6 connection tracking (Netfilter nf_conntrack_reasm.c)
-
-Severity: Critical, CVSS 9.1
-
-Authentication required: None
-
-Impact: Bypass of stateful iptables or nftables firewall rules to reach blocked services
-
-Affected versions: Kernel 2.6.15 through 7.3.x with IPv6 conntrack enabled, present for 21 years
-
-Exploitation status: No public proof-of-concept and no in-the-wild exploitation reported at the time of writing
-
-Fix: Upgrade to 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, or mainline 7.4-rc1
-
-What is CVE-2026-139281?
-
-The issue originates from the IPv6 fragment reassembly code in Netfilter’s connection tracking module (nf_conntrack_reasm.c), where the find_prev_fhdr() function stores a Next Header byte offset in a u8 variable. When a chain of IPv6 extension headers pushes the offset past 255 bytes, the value wraps to zero.
-
-The vulnerability was introduced in kernel 2.6.15 in January 2006 and has been present for 21 years. It was discovered by security researchers at France’s ANSSI (National Agency for Information Systems Security).
-
-How do attackers exploit the IPv6 firewall bypass?
-
-The wrapped offset causes conntrack to record a different transport-layer tuple than what the kernel actually delivers. For example, conntrack may log a packet as UDP port 53 (DNS) while it is delivered to UDP port 9999, allowing blocked traffic through stateful iptables or nftables rules.
-
-No authentication is required to exploit this issue, and the attack is deterministic with no race condition; the attacker controls the header chain layout and therefore the wrapped offset.
-
-Which Linux kernel versions are affected?
-
-The following components are affected: the Linux kernel’s nf_conntrack_reasm.c module, in all versions from 2.6.15 through 7.3.x where IPv6 conntrack is enabled (nf_defrag_ipv6 module loaded). This module is loaded automatically when IPv6 connection tracking or filtering is configured. Virtually all Linux servers, VMs, and containers using IPv6 with stateful firewall rules are potentially impacted.
-
-Which Linux distributions are affected?
-
-RHEL 8: Fixed via RHSA-2026:107608; RHEL 9, RHEL 10, and OpenShift RHCOS fixes are pending.
-
-Debian: Bookworm (12) and Trixie (13) are vulnerable; Sid and Forky carry the fix (7.3.6-1).
-
-Ubuntu: All supported kernel packages are listed as vulnerable, with fixes pending evaluation.
-
-AlmaLinux: Fixed via ALSA-2026:107608.
-
-Why is CVE-2026-139281 high risk?
-
-At the time of writing, no proof-of-concept exploit has been publicly released, and no in-the-wild exploitation has been reported. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
-
-Successful exploitation could allow attackers to bypass firewall rules to access restricted services, reach internal network endpoints that should be isolated, and potentially pivot through exposed services, leading to data exposure or further infrastructure compromise.
-
-How to patch and mitigate CVE-2026-139281
-
-Users should upgrade to the following patched kernel versions:
-
-5.10.275
-
-5.15.226
-
-6.1.193
-
-6.6.163
-
-6.12.119
-
-6.18.65
-
-7.3.6
-
-Mainline 7.4-rc1
-
-As a workaround, administrators can disable IPv6 on systems that do not require it, or drop IPv6 fragments at the network border to eliminate the attack path.
-
-How Orca helps you find and prioritize vulnerable Linux kernel assets
-
-Orca enables customers to quickly identify assets running vulnerable kernel versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
-c83772bbf05d,747ae08aa600,2026-12-07 19:52 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Server & Workload Protection; Vulnerability Management; Email and Collaboration Security,Article,Microsoft Exchange Server Zero-Day Actively Exploited in the Wild,https://orca.security/resources/blog/microsoft-exchange-server-zero-day-actively-exploited-in-the-wild/,How do attackers exploit the Exchange OWA zero-day,"A critical spoofing vulnerability (CVE-2026-145693, CVSS 9.3) was disclosed affecting Microsoft Exchange Server’s Outlook Web Access (OWA), allowing attackers to execute arbitrary JavaScript in a victim’s authenticated browser session via specially crafted emails. Due to the potential for data exfiltration, business email compromise, and lateral movement, immediate application of available mitigations is required. No permanent patch is available at this time.
-
-CVE-2026-145693 at a glance
-
-Affected product: Microsoft Exchange Server (on-premises) Outlook Web Access (OWA)
-
-Severity: Critical, CVSS 9.3
-
-Authentication required: None
-
-Impact: Arbitrary JavaScript execution in the victim’s authenticated OWA session (cross-site scripting, CWE-79)
-
-Exploitation status: Confirmed by Microsoft as actively exploited in the wild
-
-Not affected: Exchange Online (Microsoft 365)
-
-Fix: No permanent patch yet; apply Microsoft’s Exchange Emergency Mitigation (M2.1.x) or run the EOMT
-
-What is CVE-2026-145693?
-
-The issue originates from improper neutralization of input during web page generation (CWE-79), where insufficient sanitization of email content leads to cross-site scripting in the OWA interface.
-
-How do attackers exploit the Exchange OWA zero-day?
-
-By sending a specially crafted email containing malicious JavaScript, attackers can execute code in the victim’s browser context when the email is opened and interacted with in OWA, potentially gaining full access to the victim’s mailbox, sending emails on their behalf, and hijacking their session. No authentication is required to exploit this issue.
-
-Which Exchange Server versions are affected?
-
-The following components are affected:
-
-Microsoft Exchange Server Subscription Edition (SE): All deployments, regardless of update level
-
-Microsoft Exchange Server 2019: All cumulative updates (unsupported, permanently vulnerable unless enrolled in Period 2 ESU)
-
-Microsoft Exchange Server 2016: All cumulative updates (unsupported, permanently vulnerable unless enrolled in Period 2 ESU)
-
-Exchange Online (Microsoft 365) is not affected by this vulnerability.
-
-Which Exchange deployments are most at risk?
-
-These components are deployed widely across enterprise environments for on-premises email infrastructure. Organizations running any version of on-premises Exchange Server with OWA enabled are at risk, particularly those with internet-facing OWA deployments.
-
-Why is CVE-2026-145693 high risk?
-
-A security update for Exchange Server SE is forthcoming, but Microsoft has not provided a release date. At the time of writing, exploitation is confirmed in the wild, making this vulnerability high risk, especially for internet-facing OWA deployments.
-
-Successful exploitation could allow attackers to read the victim’s entire mailbox, send emails as the victim to conduct business email compromise, and potentially hijack the authenticated session, leading to data exposure, unauthorized access to sensitive communications, and further compromise of the Exchange environment.
-
-How to mitigate CVE-2026-145693
-
-Microsoft has confirmed active exploitation in the wild and has re-applied the mitigation originally deployed for CVE-2026-42897 (a related spoofing flaw disclosed in May 2026). Administrators should take the following steps immediately:
-
-Verify that the Exchange Emergency Mitigation (EM) Service is enabled and functioning. Mitigation ID M2.1.x should be applied automatically on supported versions. Use the Exchange Health Checker script to confirm.
-
-For disconnected or air-gapped environments, run the Exchange On-premises Mitigation Tool (EOMT): .\EOMT.ps1 -CVE ""CVE-2026-42897""
-
-Be aware that the mitigation does not protect sessions in Internet Explorer or Edge in IE mode, and may cause minor functional issues with OWA Print Calendar, inline images in the reading pane, and OWA light mode.
-
-Organizations still running Exchange 2016 or 2019 should plan migration to Exchange Server SE or Exchange Online, as these versions are unsupported and will not receive patches outside of ESU enrollment.
-
-How Orca helps you find and prioritize vulnerable Exchange Server assets
-
-Orca enables customers to quickly identify assets running vulnerable versions of Exchange Server, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
-100c7eb3896d,146bd2d7dcd6,2026-12-07 19:50 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Identity Security Posture Management,Article,Critical PingIDM Vulnerabilities Actively Exploited in the Wild,https://orca.security/resources/blog/critical-pingidm-vulnerabilities-actively-exploited-in-the-wild/,CVE-2026-80325 (CWE-732: Incorrect Permission Assignment for Critical Resource) allows an authenticated attacker with low privileges to execute arbitrary scripts on the IDM...,"Two critical vulnerabilities (CVE-2026-80325, CVSS 9.9 and CVE-2026-80326, CVSS 8.8) were disclosed affecting Ping Identity’s PingIDM (formerly ForgeRock Identity Management), allowing attackers to execute arbitrary scripts and escalate privileges via policy object validation and managed object copying flaws. Due to the confirmed active exploitation and CISA KEV listing, immediate patching is required.
-
-CVE-2026-80325 and CVE-2026-80326 at a glance
-
-Affected product: Ping Identity PingIDM (formerly ForgeRock Identity Management)
-
-Severity: Critical, CVSS 9.9 (CVE-2026-80325) and CVSS 8.8 (CVE-2026-80326)
-
-Authentication required: Low-privileged account only; no administrator access or user interaction needed
-
-Impact: Arbitrary script execution and privilege escalation to full application takeover
-
-Exploitation status: Actively exploited in the wild
-
-CISA KEV: Both CVEs added December 4, 2026, with a federal remediation deadline of December 7, 2026
-
-Fix: Upgrade to PingIDM 8.1.2, 8.0.3, or 7.5.4 and apply the configuration update in PingIDM-SECADV202607
-
-What are CVE-2026-80325 and CVE-2026-80326?
-
-The issues originate from PingIDM’s permission handling mechanisms.
-
-CVE-2026-80325 (CWE-732: Incorrect Permission Assignment for Critical Resource) allows an authenticated attacker with low privileges to execute arbitrary scripts on the IDM server by abusing policy object validation, leading to complete application compromise.
-
-CVE-2026-80326 (CWE-281: Improper Preservation of Permissions) enables a lower-privileged authenticated user to bypass field-level access controls through managed object copying, resulting in privilege escalation and potential takeover of the application.
-
-How do attackers exploit the PingIDM vulnerabilities?
-
-Both vulnerabilities are network-accessible, require only low-level authentication (not administrator access), need no user interaction, and carry total technical impact per CISA’s SSVC assessment. CISA added both CVEs to its Known Exploited Vulnerabilities (KEV) catalog on December 4, 2026, with a federal remediation deadline of December 7, 2026.
-
-Which PingIDM versions are affected?
-
-The following components are affected:
-
-CVE-2026-80325: PingIDM versions 7.3.0 through 7.3.3, 7.4.0 through 7.4.3, 7.5.0 through 7.5.3, 8.0.0 through 8.0.2, and 8.1.0 through 8.1.1.
-
-CVE-2026-80326: PingIDM versions 7.0.0 through 7.0.4, 7.1.0 through 7.1.6, 7.2.0 through 7.2.2, 7.3.0 through 7.3.3, 7.4.0 through 7.4.3, 7.5.0 through 7.5.3, 8.0.0 through 8.0.2, and 8.1.0 through 8.1.1.
-
-Which PingIDM deployments are most at risk?
-
-PingIDM is widely used in enterprise environments for cloud and hybrid identity governance, provisioning, and lifecycle management. Organizations relying on PingIDM for identity management across their infrastructure are at risk.
-
-Why are the PingIDM vulnerabilities high risk?
-
-At the time of writing, no public proof-of-concept exploit has been released, but CISA has confirmed active exploitation in the wild. The severity of these flaws, combined with the low barrier to exploitation, makes them high risk, especially for internet-facing PingIDM deployments.
-
-Successful exploitation could allow attackers to execute arbitrary scripts on the server, escalate privileges from a low-level account to full application control, and potentially access sensitive identity data, leading to service disruption, data exposure, or full infrastructure compromise.
-
-How to patch and mitigate CVE-2026-80325 and CVE-2026-80326
-
-Users should upgrade immediately to PingIDM 8.1.2, 8.0.3, or 7.5.4 and apply the required configuration update described in vendor advisory PingIDM-SECADV202607. Organizations on older branches (7.4 and below) should consult the vendor advisory for specific remediation steps. Additionally, organizations should:
-
-Restrict network access to PingIDM management interfaces.
-
-Audit policy objects and managed objects for unexpected modifications.
-
-Rotate credentials if tampering is suspected.
-
-Perform forensic triage to detect prior compromise.
-
-Federal agencies must remediate by December 7, 2026 under BOD 22-01.
-
-How Orca helps you find and prioritize vulnerable PingIDM assets
-
-Orca enables customers to quickly identify assets running vulnerable versions of PingIDM, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
-4dc2986dc7f0,ec478d019259,2026-12-07 19:46 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; File Security; Identity Security Posture Management,Article,10 Veeam and OpenEMR Vulnerabilities Under Active Exploitation in Multi-Stage Attacks,https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/,"A series of critical vulnerabilities affecting Veeam Service Provider Console and OpenEMR are being actively exploited in the wild, with attackers chaining multiple flaws to...","A series of critical vulnerabilities affecting Veeam Service Provider Console and OpenEMR are being actively exploited in the wild, with attackers chaining multiple flaws to achieve full system compromise within minutes. Due to the severity and confirmed exploitation, immediate patching is required.
-
-Veeam and OpenEMR vulnerabilities at a glance
-
-Affected products: Veeam Service Provider Console (VSPC) and OpenEMR
-
-Severity: Critical, up to CVSS 9.9 (10 CVEs ranging from CVSS 6.5 to 9.9)
-
-Exploitation status: Actively exploited in the wild in parallel campaigns targeting internet-exposed systems
-
-EU KEV: CVE-2026-58072 and CVE-2026-58073 added to the EU Known Exploited Vulnerabilities catalogue on November 23, 2026
-
-Impact: Credential theft, persistent backdoors, and full remote code execution
-
-Fix: Upgrade Veeam VSPC to 9.3.0.35057 or later and OpenEMR to 8.5.0 or later
-
-What is happening with Veeam VSPC and OpenEMR?
-
-Two widely deployed enterprise products are under active attack in parallel campaigns targeting internet-exposed systems.
-
-Veeam Service Provider Console (VSPC)
-
-The Canadian Centre for Cyber Security updated advisory AV26-777 on December 2, 2026, warning that CVE-2026-58072 (arbitrary file write leading to RCE, CVSS 9.0) and CVE-2026-58073 (unauthenticated agent impersonation to steal credentials, CVSS 9.5) are being exploited in the wild. Both vulnerabilities were added to the EU Known Exploited Vulnerabilities catalogue on November 23, 2026. Veeam patched these in version 9.3.0.35057, released August 4, 2026, meaning attackers have had four months since the patch to reverse-engineer and weaponize the vulnerabilities. VSPC is used by managed service providers to administer backup infrastructure for multiple tenants, making a compromise especially impactful.
-
-OpenEMR
-
-Security researchers documented over 1,000 attacks from 12 IP addresses starting November 9, 2026. Eight OpenEMR vulnerabilities are being chained in multi-stage attacks that progress from initial access to full persistence in under four minutes.
-
-How do attackers chain the OpenEMR vulnerabilities?
-
-Credential theft: Attackers read sqlconf.php to steal database credentials, then use SQL injection (CVE-2026-124469, CVSS 9.4) to extract usernames and password hashes from the users_secure table.
-
-Web shell deployment: Using arbitrary file read/write flaws (CVE-2026-124450, CVE-2026-124490, CVE-2026-124446), attackers write PHP web shells disguised as Smarty template cache files.
-
-Multi-architecture implant: Via command injection (CVE-2026-32238, CVSS 9.1), attackers download and deploy a multi-architecture implant supporting amd64, arm64, i386, arm, mips, and mipsle. The implant establishes five layers of persistence (systemd service, crontab, profile.d, bashrc/profile injection, XDG autostart) and installs an SSH backdoor.
-
-Which Veeam and OpenEMR versions are affected?
-
-The following components are affected:
-
-Veeam Service Provider Console versions 9, 9.1, and 9.2 (builds up to 9.2.1.33875). VSPC is used primarily by managed service providers and enterprises managing Veeam backup infrastructure. These systems are commonly deployed in cloud-connected and hybrid environments.
-
-OpenEMR versions prior to 8.5.0. OpenEMR is the most widely deployed open-source electronic health record system, used by healthcare organizations worldwide. Many instances are self-hosted and internet-exposed.
-
-Which CVEs are being exploited?
-
-CVE-2026-58073 – Veeam VSPC, CVSS 9.5: Unauthenticated agent impersonation leading to credential theft.
-
-CVE-2026-58072 – Veeam VSPC, CVSS 9.0: Arbitrary file write leading to remote code execution.
-
-CVE-2026-24849 – OpenEMR, CVSS 9.9: Arbitrary file read.
-
-CVE-2026-124469 – OpenEMR, CVSS 9.4: SQL injection enabling credential extraction.
-
-CVE-2026-124490 – OpenEMR, CVSS 9.4: Arbitrary file read/write.
-
-CVE-2026-124450 – OpenEMR, CVSS 9.3: Arbitrary file read/write enabling web shell deployment.
-
-CVE-2026-32238 – OpenEMR, CVSS 9.1: OS command injection enabling implant deployment.
-
-CVE-2026-124446 – OpenEMR, CVSS 8.7: Arbitrary file read/write.
-
-CVE-2026-124488 – OpenEMR, CVSS 8.6: Encounter form bypass.
-
-CVE-2026-126443 – OpenEMR, CVSS 6.5: Authentication bypass.
-
-Why are these vulnerabilities high risk?
-
-The OpenEMR campaign demonstrates full kill-chain exploitation: initial access, credential theft, persistence, and backdoor access, all within minutes. The speed and automation of these attacks indicate that adversaries are using scripted toolchains, leaving minimal time for defenders to respond manually.
-
-Successful exploitation allows attackers to steal credentials, deploy persistent backdoors, and achieve full remote code execution, leading to service disruption, data exposure, or complete infrastructure compromise.
-
-How to patch and mitigate the Veeam and OpenEMR vulnerabilities
-
-Veeam Service Provider Console
-
-Upgrade immediately to version 9.3.0.35057 or later (KB4893). Audit for unauthorized access to managed agent credentials and review backup infrastructure for signs of compromise.
-
-OpenEMR
-
-Update to version 8.5.0 or later (released October 26, 2026). In addition to patching:
-
-Restrict direct internet exposure of OpenEMR instances.
-
-Audit for web shells in web-accessible directories.
-
-Check for unauthorized SSH keys with the “crawler-fleet” comment in authorized_keys files.
-
-Inspect for persistence mechanisms including systemd-cache.service, /etc/profile.d/sysd-cache.sh, and XDG autostart entries.
-
-Rotate database credentials and reset user passwords, as attackers are known to read sqlconf.php and extract bcrypt hashes.
-
-Indicators of compromise
-
-Primary C2 IP: 179.43.189.122
-
-C2 domains: clarity-ms-analytics.com, wpengine-myloenergy.com, wpengine-parlaclinic.com, and wpengine-gastro.org
-
-How Orca helps you find and prioritize vulnerable Veeam and OpenEMR assets
-
-Orca enables customers to quickly identify assets running vulnerable versions of Veeam Service Provider Console and OpenEMR, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s agentless scanning detects unpatched versions deployed in cloud environments, while file integrity and malware scanning capabilities can identify web shells and unauthorized SSH keys planted by attackers.
-
-Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
 28f94de3be61,928c66a1f8c7,2026-12-07 20:02 UTC,Vulnerabilities & Patching,,The Register Security,Vulnerability Management,Article,Max-severity TeamViewer bug chain gives attackers RCE: patch now,https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077,"We know that it affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, that attackers can exploit it to execute code on vulnerable devices, and that a fix is...","If you're running TeamViewer, the vendor urges you to ""update immediately,"" thanks to a maximum-severity vulnerability chain that could allow unauthenticated attackers to remotely execute code. The vulnerability chain, tracked as CVE-2026-125690, received a perfect 10 out of 10 CVSS critical severity rating. We know that it affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, that attackers can exploit it to execute code on vulnerable devices, and that a fix is available - but we don’t have too many details other than those. The remote-access software provider said it will withhold technical details about the security hole “for now” in an effort to reduce the risk of attack. TeamViewer will publish these details once its users have had an opportunity to install the update. “At the time of publication, there is no indication that the vulnerability chain has been exploited,” the vendor said in its Monday disclosure. “To the best of our knowledge, it was not publicly known or disclosed before this bulletin.” The company also implemented a server-side protection measure: Devices running vulnerable versions will accept connections only from previously established partners until the devices are patched. The measure is no substitute for installing the security update, the vendor warned. “Across the industry, the time between the release of a security update and the first attacks on systems that have not been updated keeps getting shorter,” TeamViewer warned. “Deploying security updates without delay is therefore critical to protecting your organization. We recommend enabling automatic updates so that they reach all your devices as quickly as possible.” Other software vendors, security researchers, and federal agencies have also sounded the alarm about attackers increasingly using AI to reverse engineer security patches and develop exploits, leaving defenders less time to patch, with miscreants in some cases battering vulnerable systems within 24 hours of bug disclosures. Plus, free, agentic attack frameworks like ARTEX also make it easier for criminals to automate entire attacks, rapidly scale exploitations, and carry out intrusions at machine speed. In other words: don’t delay. If you use TeamViewer, heed the software provider’s advice and update now.®"
 9ee78765ea09,9ee78765ea09,2026-12-07 16:17 UTC,Vulnerabilities & Patching,,Socket,Vulnerability Management; Code Security,Article,NuGet Adds Staged Publishing After Years of Patch Tuesday Release Delays,https://socket.dev/blog/nuget-staged-publishing?utm_medium=feed,A package validated weeks earlier could be released after new vulnerability information or malware detections became available,"Microsoft has introduced staged publishing on NuGet.org, allowing maintainers to upload and validate packages before making them publicly available. The feature addresses release coordination problems first raised nearly a decade ago, when publishing hundreds of interdependent packages on Patch Tuesday could leave portions of a release unavailable to users.
 
@@ -26767,188 +26382,6 @@ Disclosure Timeline
 2026-02-25 - Vulnerability reported to vendor
 
 2026-12-03 - Coordinated public release of advisory"
-a4b70ced1374,4cea4af16464,2026-12-02 18:07 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management,Article,Django4Shell (CVE-2026-124827): Critical GeoDjango RasterField Flaw Enables Remote Code Execution,https://orca.security/resources/research/django4shell-cve-2026-124827-critical-geodjango-rasterfield-flaw-enables-remote-code-execution/,"20 Impact: Arbitrary file write, potential remote code execution Authentication required: Staff-level Proof of concept: Publicly available through the researcher’s disclosure...","A critical vulnerability (CVE-2026-124827, CVSS 9.0) was disclosed affecting Django’s GeoDjango module, allowing attackers to write arbitrary files to the server and potentially achieve remote code execution via crafted raster data assigned to RasterField. Due to the potential for full server compromise, immediate patching is strongly recommended.
-
-Django4Shell at a glance
-
-CVE: CVE-2026-124827 (“Django4Shell”)
-
-Severity: Critical, CVSS 9.0
-
-Affected component: GeoDjango contrib module, RasterField (PostGIS backend)
-
-Vulnerable versions: Django main, 6.1.x before 6.1.4, 6.0.x before 6.0.11, 5.2.x before 5.2.20
-
-Fixed versions: Django 6.1.4, 6.0.11, 5.2.20
-
-Impact: Arbitrary file write, potential remote code execution
-
-Authentication required: Staff-level
-
-Proof of concept: Publicly available through the researcher’s disclosure
-
-Released: December 2, 2026 Django security release
-
-What is the Django4Shell vulnerability?
-
-The issue originates from Django’s GeoDjango RasterField component, where insufficient validation of user-controlled raster data leads to arbitrary file writes on the server. By assigning crafted JSON raster input with a user-controlled “name” parameter and a non-default GDAL driver, attackers can write files to any writable path on the system, potentially achieving remote code execution through multiple vectors. Staff-level authentication is required to exploit this issue.
-
-At the time of writing, proof-of-concept details are publicly available through the researcher’s disclosure, and the vulnerability has been dubbed “Django4Shell” due to its severity and similarity to past shell-class vulnerabilities.
-
-Why this is the third fix for the same attack surface
-
-Notably, CVE-2026-124827 is an incomplete fix for CVE-2026-87890 (patched October 2026), which was itself an incomplete fix for CVE-2026-15307 (patched August 2026). The protections from earlier patches do not extend to the RasterField assignment path, making this a persistent and recurring attack surface that the Django team has now addressed more thoroughly.
-
-Which Django versions are affected?
-
-The following components are affected: Django’s GeoDjango contrib module with RasterField (PostGIS backend), across:
-
-Django main
-
-Django 6.1.x before 6.1.4
-
-Django 6.0.x before 6.0.11
-
-Django 5.2.x before 5.2.20
-
-These components are used by any Django application that leverages geographic data capabilities, particularly when RasterField is exposed via the Django admin, ModelForms, or writable model serializers. The flaw is reachable in common configurations because RasterField falls back to the CharField form field, and GDAL with the EHdr driver is near-universal in GeoDjango deployments.
-
-How can attackers exploit CVE-2026-124827?
-
-Exploitation scenarios are severe and varied. The attacker controls the target path, file content, and filename through the crafted JSON raster body, and exploitation does not require database interaction or a call to model.save(). Attackers can:
-
-Drop a sitecustomize.py file into the working directory, which executes at interpreter startup on the next reload or fork
-
-Write .pth files into site-packages
-
-Overwrite application source code
-
-Deploy web shells to static directories
-
-Corrupt configuration files
-
-What is the impact of a successful Django4Shell attack?
-
-Successful exploitation could allow attackers to execute arbitrary code on the server, overwrite critical application files, and potentially pivot to deeper infrastructure compromise, leading to service disruption or data exposure.
-
-The severity and ease of exploitation makes this vulnerability high risk, especially in internet-facing Django deployments.
-
-How to patch and mitigate CVE-2026-124827
-
-Users should upgrade immediately to Django 6.1.4, 6.0.11, or 5.2.20 depending on their release branch. The fix changes RasterField behavior in two ways:
-
-RasterField now defaults editable to False, excluding it from ModelForms unless explicitly included.
-
-Assigning a dict or JSON string with a non-default GDAL driver now raises a GDALException.
-
-Beyond upgrading, organizations should:
-
-Restrict admin access.
-
-Validate all raster input.
-
-Clear caches after upgrading (for the cache poisoning fix).
-
-Monitor for anomalous file writes, web shells, or unexpected .pth or sitecustomize.py files.
-
-Other vulnerabilities fixed in the December 2, 2026 Django security release
-
-The same December 2, 2026 security release also addressed six additional vulnerabilities:
-
-CVE-2026-132092: SQL injection in range/in lookups (High)
-
-CVE-2026-115868: XSS in truncatechars_html (Moderate)
-
-CVE-2026-125673: Cache poisoning via dot segments (Low)
-
-CVE-2026-119642 and CVE-2026-127929: Admin information leaks (Low)
-
-CVE-2026-132809: Heap buffer overflow in OGRGeometry.wkb (Low)
-
-How can Orca help?
-
-Orca enables customers to quickly identify assets running vulnerable Django versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the vulnerabilities that pose real risk rather than relying on CVSS alone. Orca’s platform highlights affected assets directly in the vulnerability view, helping security teams focus on the few risks that actually matter and work the most critical remediation paths first.
-
-Because Orca can scan cloud workloads without installing agents, teams can find every GeoDjango deployment, including ones they didn’t know about, and use Orca to detect threats in real time, such as unexpected file writes on affected hosts."
-9073c0d2a910,91af59d30bf4,2026-12-02 16:52 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection; Identity Security Posture Management,Article,Actively Exploited TYPO3 CMS Vulnerability (CVE-2026-125160) Leaks Server Paths and Enables XSS,https://orca.security/resources/research/actively-exploited-typo3-cms-vulnerability-cve-2026-125160-leaks-server-paths-and-enables-xss/,"As part of Orca’s vulnerability management, the platform highlights affected assets directly in the news item view, helping security teams focus on the most critical remediation...","A medium-severity vulnerability (CVE-2026-125160, CVSS 6.3) was disclosed affecting TYPO3 CMS, allowing attackers to extract internal server storage paths and achieve cross-site scripting (XSS) via crafted file uploads. Due to confirmed active exploitation and CISA’s addition of this CVE to the Known Exploited Vulnerabilities (KEV) catalog, immediate patching is required.
-
-CVE-2026-125160 at a glance
-
-Affected product: TYPO3 CMS Form Framework (FileUpload and ImageUpload form elements)
-
-Severity: Medium, CVSS 6.3
-
-Authentication required: None
-
-Impact: Server storage path disclosure, which can escalate to cross-site scripting (XSS)
-
-Exploitation status: Actively exploited in the wild
-
-CISA KEV: Added November 30, 2026, with a federal remediation deadline of December 14, 2026
-
-Fix: Upgrade to 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS, or 14.3.12 LTS
-
-What is CVE-2026-125160?
-
-The issue originates from TYPO3’s Form Framework, specifically the FileUpload and ImageUpload form elements, where a failed upload triggers an error message containing the full server-side storage path. This path includes the supposedly unguessable per-session upload subfolder and the server’s temporary upload directory.
-
-How do attackers exploit the TYPO3 upload path leak?
-
-By uploading a file with a name that exceeds the filesystem’s length limit, attackers can force the error condition, recover the storage path, and calculate the public URL of files they upload. If the form accepts browser-executable file types such as HTML and the upload folder lacks a restrictive Content-Security-Policy, the attacker can achieve cross-site scripting. No authentication is required to exploit this issue.
-
-Which TYPO3 CMS versions are affected?
-
-The following TYPO3 CMS versions are affected:
-
-TYPO3 10.0.0 through 10.4.62
-
-TYPO3 11.0.0 through 11.5.56
-
-TYPO3 12.0.0 through 12.4.51
-
-TYPO3 13.0.0 through 13.4.39
-
-TYPO3 14.0.0 through 14.3.11
-
-Which TYPO3 deployments are most at risk?
-
-These versions are widely deployed as the content management system for enterprise and organizational websites, including cloud-hosted deployments. Sites running nginx, IIS, or custom Apache configurations that do not enforce TYPO3’s recommended Content-Security-Policy on upload folders are at heightened risk for the XSS escalation path. Apache deployments using the default fileadmin/.htaccess are protected against the XSS component but still leak the storage path.
-
-Why is CVE-2026-125160 high risk despite a medium CVSS score?
-
-At the time of writing, the vulnerability is confirmed to be actively exploited in the wild, and CISA added CVE-2026-125160 to the KEV catalog on November 30, 2026, with a federal remediation deadline of December 14, 2026. Active exploitation combined with the low barrier to entry (no authentication required) makes this vulnerability high risk, especially for internet-facing TYPO3 deployments.
-
-Successful exploitation could allow attackers to map internal server directory structures, access uploaded files that should remain private, and execute cross-site scripting attacks against site visitors, leading to session hijacking, credential theft, or further compromise of the hosting environment.
-
-How to patch and mitigate CVE-2026-125160
-
-Users should upgrade to the following patched versions:
-
-10.4.63 ELTS
-
-11.5.57 ELTS
-
-12.4.52 ELTS
-
-13.4.40 LTS
-
-14.3.12 LTS
-
-No database upgrade is required for these maintenance releases. In addition to patching, administrators should:
-
-Enforce a restrictive Content-Security-Policy on all upload target directories.
-
-Review form configurations to disallow executable file extensions (such as .html) in FileUpload and ImageUpload elements where not strictly needed.
-
-Treat internet-facing vulnerable hosts as potentially probed or compromised.
-
-Review web access logs for signs of exploitation.
-
-How Orca helps you find and prioritize vulnerable TYPO3 assets
-
-Using agentless scanning, Orca enables customers to quickly identify assets running vulnerable TYPO3 CMS versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most rather than relying on CVSS alone. As part of Orca’s vulnerability management, the platform highlights affected assets directly in the news item view, helping security teams focus on the most critical remediation paths first.
-
-For internet-facing hosts that may already have been probed, Orca’s cloud detection and response capabilities can help teams investigate suspicious activity."
 518d22c18bf8,518d22c18bf8,2026-12-02 14:46 UTC,Vulnerabilities & Patching,,Dark Reading,N/A,Article,Artex Flaw Turns Websites Into Platforms for Attacker Commands,https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands,,
 378e098eb565,378e098eb565,2026-12-02 12:00 UTC,Vulnerabilities & Patching,Secureworks,CISA Advisories,Other/General,Article,Defense Critical Infrastructure Community Coordination Guide,https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide,"Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated...","Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.
 
@@ -30229,7 +29662,45 @@ Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based o
 While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.
 
 Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
-39278526abb7,79476c79f593,2026-11-30 08:00 UTC,Vulnerabilities & Patching,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,"Anthropic Puts Claude Mythos 5.2 in AWS GovCloud as Early Users Log 129,000 Verified Flaws",https://news.google.com/rss/articles/CBMidkFVX3lxTE04VnRmS0NqVHdUU3lWdjlsWU45MU50SVJKNnh1dDBWRDFTR25RWE9LeW9haDVJa1dNd3MtRVVKQWMyMDVEb1hvYzZtcXVta3VmWEJQVjNTRTB1MlNwbGdSTVNkY0xIVzZXM3hKMGdYLXB6MENndnc?oc=5,,
+79476c79f593,79476c79f593,2026-11-30 00:00 UTC,Vulnerabilities & Patching,Microsoft Security,Claude Blog,AI Security; Vulnerability Management; Cloud Risk Management,Article,Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud,https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud,"This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)","Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
+
+This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
+
+Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
+
+Finding hidden vulnerabilities beneath the surface
+
+Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
+
+When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
+
+Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
+
+“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
+
+What cyber defenders have found with Mythos models
+
+A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
+
+Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
+
+“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
+
+Increasing validation and remediation capacity
+
+Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
+
+As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
+
+Cyber Verification Program now available in AWS GovCloud (US)
+
+To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
+
+CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
+
+Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
+
+Learn more about Anthropic’s solutions for government or read the AWS announcement."
 31f67140c272,31f67140c272,2026-11-30 00:00 UTC,Vulnerabilities & Patching,,Anthropic Frontier Red Team,Vulnerability Management; Server & Workload Protection,Article,Finding and fixing an 18-year-old vulnerability in server firmware,https://www.anthropic.com/research/server-firmware-vulnerability,"Second, when it finally surfaced, our team and a team at Google discovered it independently at around the same time, which suggests that others with similar tools could have...","Alex Matrosov
 
 In early September, we used an unreleased, internal research model to analyze the networking code in EDK II, an open-source project that underpins most server firmware, and identified a security flaw, CVE-2026-97631. Our team reproduced the vulnerability on reference firmware in a controlled lab environment and confirmed code execution using a test harness. Alongside these findings, Claude developed a patch, which our team verified and shared with EDK II’s maintainers during the disclosure process. They merged a refined version into the EDK II reference code on October 15.
@@ -30287,45 +29758,6 @@ Conclusion
 The vulnerability is now fixed in the EDK II reference code on GitHub, and we have been coordinating with TianoCore and vendors including AMI, Insyde, AMD, Intel, Dell, and Supermicro. The fix still has to move downstream into vendors’ firmware and across product lines. Given the complexity of the UEFI ecosystem and how long similar vulnerabilities have taken to patch in the past, we expect this process to take months.
 
 That time frame is not unique to this flaw. Traditional vulnerability response processes for system firmware are struggling to keep pace with AI-powered vulnerability discovery. New approaches to coordination, testing, mitigation, and security updates are needed to address the growing threat of AI-enabled attacks. Anthropic is investing significantly in proactively hardening foundational system firmware, including through disclosures like this one. As industry-wide discussions about improving firmware security response continue, we will keep working with TianoCore, firmware vendors, and Akrites to help fixes reach machines sooner."
-79476c79f593,79476c79f593,2026-11-30 00:00 UTC,Vulnerabilities & Patching,Microsoft Security,Claude Blog,AI Security; Vulnerability Management; Cloud Risk Management,Article,Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud,https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud,"This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)","Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
-
-This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
-
-Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
-
-Finding hidden vulnerabilities beneath the surface
-
-Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
-
-When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
-
-Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
-
-“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
-
-What cyber defenders have found with Mythos models
-
-A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
-
-Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
-
-“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
-
-Increasing validation and remediation capacity
-
-Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
-
-As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
-
-Cyber Verification Program now available in AWS GovCloud (US)
-
-To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
-
-CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
-
-Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
-
-Learn more about Anthropic’s solutions for government or read the AWS announcement."
 47d17b110a27,47d17b110a27,2026-11-27 12:00 UTC,Vulnerabilities & Patching,,CISA Advisories,Vulnerability Management; Threat and Exposure Management,Article,CISA Adds Three Known Exploited Vulnerabilities to Catalog,https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog,"While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog...","CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
 CVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability
@@ -30376,33 +29808,6 @@ The second wave came on November 1-2 and used the same playbook, although this t
 In both campaigns, affected controllers included older Danfoss models that no longer received security updates (AK-SM800 and AK-SC355) and/or newer models running outdated firmware (AK-SM800A).
 
 Retailers in the UK were largely unaffected as Danfoss is a less popular brand in the country. A major industry effort was launched to ensure that legacy flaws from a manufacturer called RDM were patched to improve cyber resilience in the sector, according to Pen Test Partners."
-07c85991a3f6,a3d815e35bcf,2026-11-25 15:00 UTC,Vulnerabilities & Patching,,Infosecurity Magazine,Network Security; Vulnerability Management,Article,Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks,https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/,"Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October","Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
-
-The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
-
-Palo Alto rated the advisory informational and did not assign a CVSS score.
-
-Exploited Through PHP2Shell
-
-Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
-
-That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
-
-Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
-
-Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
-
-Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
-
-Who Needs to Patch Now
-
-Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
-
-Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
-
-The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
-
-That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service."
 adc82ae9b4ae,adc82ae9b4ae,2026-11-25 15:00 UTC,Vulnerabilities & Patching,LevelBlue,LevelBlue Blog,Vulnerability Management; Threat Intelligence; Attack Path Prediction,Article,Microsoft Perception (formerly Project Perception): When Exploits Move at Machine Speed,https://www.levelblue.com/blogs/levelblue-blog/microsoft-project-perception-when-exploits-move-at-machine-speed,[1] GTIG's later 2026 analysis found that zero-day exploitation had risen only marginally,"What Microsoft Perception Means for Security Teams
 
 The bottom line
@@ -30586,6 +29991,33 @@ References
 11. LevelBlue, ""LevelBlue Services for Microsoft Security"", accessed 5 November 2026.
 
 12. Microsoft Security Blog, ""Security for the agentic era, powered by Microsoft Perception"", 17 November 2026. 13. Microsoft, ""Microsoft Ignite 2026 Book of News"", 17 November 2026."
+07c85991a3f6,a3d815e35bcf,2026-11-25 15:00 UTC,Vulnerabilities & Patching,,Infosecurity Magazine,Network Security; Vulnerability Management,Article,Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks,https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/,"Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October","Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
+
+The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
+
+Palo Alto rated the advisory informational and did not assign a CVSS score.
+
+Exploited Through PHP2Shell
+
+Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
+
+That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
+
+Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
+
+Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
+
+Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
+
+Who Needs to Patch Now
+
+Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
+
+Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
+
+The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
+
+That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service."
 e83b61225166,f3cd79ca4ab0,2026-11-25 12:19 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Identity Security Posture Management; Vulnerability Management; Server & Workload Protection,Article,CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter,https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter,"Overview On November 24, 2026, Broadcom released VMware Security Advisory VMSA-2026-0011 to address several new vulnerabilities, including CVE-2026-123903, a critical...","Overview
 
 On November 24, 2026, Broadcom released VMware Security Advisory VMSA-2026-0011 to address several new vulnerabilities, including CVE-2026-123903, a critical authentication bypass in the VMware Directory Service component of vCenter. Broadcom assigned it a CVSSv3.1 score of 9.8 Critical. An attacker who can reach an affected vCenter’s VMware Directory Service (vmdir) over the network can gain access without authenticating.
@@ -36917,7 +36349,7 @@ Maria Varmazis: Well thank you Benny, and I’ll make sure that all the links to
 Benny Czarny: Maria, thank you so much for your time and for the opportunity to speak to your audience. [ Music ]
 
 Maria Varmazis: And that’s T-Minus Space-Cyber Briefing, brought to you by N2K Cyberwire. If you like what you heard today, you will also enjoy our newsletter, “Signals and Space.” You’ll get research and notes pulled together by our producer, Ethan Cook, and me, along with this week’s top space cyber news stories. Subscribe by visiting the Cyberwire.com/Newsletters. We’d love to know what you think of our podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly-changing cybersecurity landscape. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes, or send an Email to Space@N2K.com. We are proud that N2K Cyberwire is part of the daily routine of the most influential leaders and operators in the public and private sector. From the Fortune 500 to many of the world’s preeminent intelligence and law enforcement agencies. N2K help’s cybersecurity professionals grow, learn and stay informed. As the nexus for discovery and connection, we bring you the people, the technology, and the ideas shaping the future of secure innovation. Learn how at N2k.com. Thank you for listening to T-Minus, I am your host, Maria Varmazis. This show is produced by Ethan Cook, and Liz Stokes. We’re mixed by Eliot Pelsman, and Trey Hester, with original music by Eliot Pelsman. Our Executive Producer is Jennifer Eiben, with content strategy by Ma’ayan Plaut. Peter Kilpe is our Publisher. See you next week."
-772748382235,4b47a6c26a41,2026-11-20 20:24 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Blog,Vulnerability Management; Network Security,Article,How Cloudflare WAF protects against ruby2shell (CVE-2026-132825),https://blog.cloudflare.com/ruby2shell-waf-protection/,Adding defense in depth with WAF attack score Memory corruption is usually only the first step,"On November 19, 2026, the Ruby team disclosed ruby2shell (CVE-2026-132825), a heap buffer overflow in the way Ruby changes the case of strings. Ruby rates the flaw Critical and says it is aware of proofs of concept that achieve remote code execution in some scenarios. Fixes shipped in Ruby 3.3.14, 3.4.13, and 4.0.10.
+772748382235,4b47a6c26a41,2026-11-20 20:24 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Security,Vulnerability Management; Network Security,Article,How Cloudflare WAF protects against ruby2shell (CVE-2026-132825),https://blog.cloudflare.com/ruby2shell-waf-protection/,Adding defense in depth with WAF attack score Memory corruption is usually only the first step,"On November 19, 2026, the Ruby team disclosed ruby2shell (CVE-2026-132825), a heap buffer overflow in the way Ruby changes the case of strings. Ruby rates the flaw Critical and says it is aware of proofs of concept that achieve remote code execution in some scenarios. Fixes shipped in Ruby 3.3.14, 3.4.13, and 4.0.10.
 
 The reach is wide. Veria Labs reports that Ruby on Rails and classic-style Sinatra applications reach the bug in their default configuration, before any authentication. Self-hosted products that bundle Ruby, including GitLab, GitHub Enterprise Server, Mastodon, OpenProject, Discourse and Chatwoot, shipped an affected Ruby in their latest release at the time of disclosure.
 
@@ -37044,7 +36476,7 @@ Update self-hosted products that bundle Ruby, such as GitLab, GitHub Enterprise 
 Inventory your runtimes. The Zero Wire briefing includes a prompt you can give an AI agent to find every affected Ruby runtime in your infrastructure.
 
 Our WAF analysts will keep updating protections as new techniques appear. Follow the WAF changelog for rule updates."
-3843ce810931,a3d815e35bcf,2026-11-20 20:00 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Blog,Network Security; Vulnerability Management; File Security,Article,How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws,https://blog.cloudflare.com/phpaftershell-waf-protection/,"That rule already detected part of the phpAfterShell attack pattern before the vulnerability was disclosed, and on November 19 we updated its detection logic to cover phpAfterShell","On November 19, 2026, the security research company depthfirst disclosed phpAfterShell (CVE-2026-126714), a vulnerability in PHP's default file-based session handler that can lead to remote code execution. Under the Common Vulnerability Scoring System (CVSS) 4.0, it scores 9.2 out of 10 (Critical). The PHP project fixed it the same day in versions 8.2.36, 8.3.37, 8.4.28, 8.5.13, and 8.6.0. These releases fix 16 other security vulnerabilities, six of them also rated critical.
+3843ce810931,a3d815e35bcf,2026-11-20 20:00 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Security,Network Security; Vulnerability Management; File Security,Article,How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws,https://blog.cloudflare.com/phpaftershell-waf-protection/,"That rule already detected part of the phpAfterShell attack pattern before the vulnerability was disclosed, and on November 19 we updated its detection logic to cover phpAfterShell","On November 19, 2026, the security research company depthfirst disclosed phpAfterShell (CVE-2026-126714), a vulnerability in PHP's default file-based session handler that can lead to remote code execution. Under the Common Vulnerability Scoring System (CVSS) 4.0, it scores 9.2 out of 10 (Critical). The PHP project fixed it the same day in versions 8.2.36, 8.3.37, 8.4.28, 8.5.13, and 8.6.0. These releases fix 16 other security vulnerabilities, six of them also rated critical.
 
 Cloudflare’s web application firewall (WAF) blocks known phpAfterShell attack patterns, including for customers on the Free plan. The protection comes from a PHP remote code execution rule we first deployed in October 2026 for the php2shell vulnerabilities. That rule already detected part of the phpAfterShell attack pattern before the vulnerability was disclosed, and on November 19 we updated its detection logic to cover phpAfterShell. The rule is part of both the Cloudflare Free Managed Ruleset and the Cloudflare Managed Ruleset, is enabled by default, and its default action is Block.
 
@@ -37314,7 +36746,7 @@ Tags
 vulnerabilities open source vulnerability Sonatype Research"
 df864fd78840,df864fd78840,2026-11-20 12:37 UTC,Vulnerabilities & Patching,Proofpoint,Proofpoint Blog,Vulnerability Management,Article,"AI Speeds Patching, Raises Outage Risks: Expert",https://www.proofpoint.com/us/newsroom/news/ai-speeds-patching-raises-outage-risks-expert,,
 a1d974387081,a1d974387081,2026-11-20 08:00 UTC,Vulnerabilities & Patching,SonicWall,Google News: SonicWall,Vulnerability Management; Network Security,Article,"SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",https://news.google.com/rss/articles/CBMigAFBVV95cUxQSXNtUm0yZU9ic2pHUkd3UnU5b0NWOFF6VGdRSDBtaVMyUmlKV0g2ZVdtckt3SXpVSjhiSVpTTHZpd0lxZHhHVlhhVm82UzdLZmpPeFM0MktQX3NJbC13VHBGNkc1WVJScFBjMnJiR2M3cVZqSERBZWk1NVU4Yjg1Mg?oc=5,,
-d1432ea077df,a3d815e35bcf,2026-11-20 01:58 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Blog,Server & Workload Protection; Vulnerability Management,Article,"nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",https://blog.cloudflare.com/nginx2root/,"But if your nginx server is reachable only through Cloudflare's proxy, attackers cannot reach the vulnerable code paths for the most serious of these bugs, giving you protection...","On November 18, 2026, F5 and nginx.org disclosed ten vulnerabilities in nginx. Five of them, detailed by the Xint research team and published under the name nginx2root, are memory corruption flaws that an unauthenticated attacker can use to crash an nginx worker or, per Xint's research, run commands on the server. Xint also found a Linux kernel bug that turns that foothold into root on the host, including from inside a Docker container. Other teams found the two HTTP/2 bugs independently: F5 also credits Rapid7, Wiz Research and Ikotas Labs for CVE-2026-123007, and Metnir, Wiz Research, and Palo Alto Networks Unit 42 for CVE-2026-123633.
+d1432ea077df,a3d815e35bcf,2026-11-20 01:58 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Security,Server & Workload Protection; Vulnerability Management,Article,"nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",https://blog.cloudflare.com/nginx2root/,"But if your nginx server is reachable only through Cloudflare's proxy, attackers cannot reach the vulnerable code paths for the most serious of these bugs, giving you protection...","On November 18, 2026, F5 and nginx.org disclosed ten vulnerabilities in nginx. Five of them, detailed by the Xint research team and published under the name nginx2root, are memory corruption flaws that an unauthenticated attacker can use to crash an nginx worker or, per Xint's research, run commands on the server. Xint also found a Linux kernel bug that turns that foothold into root on the host, including from inside a Docker container. Other teams found the two HTTP/2 bugs independently: F5 also credits Rapid7, Wiz Research and Ikotas Labs for CVE-2026-123007, and Metnir, Wiz Research, and Palo Alto Networks Unit 42 for CVE-2026-123633.
 
 nginx is an HTTP web server that also serves as reverse proxy, content cache, load balancer, TCP/UDP proxy server, and mail proxy server. nginx runs a large share of the world's web servers, so this is a patch-now event. But if your nginx server is reachable only through Cloudflare's proxy, attackers cannot reach the vulnerable code paths for the most serious of these bugs, giving you protection while you update your servers.
 
@@ -44047,7 +43479,7 @@ The opportunity is to make this work routine: finding vulnerabilities in the sof
 Stay in touch
 
 Hi there! We are Nir Ohfeld and Tomer Schwartz from the Wiz Research Team (@wiz_io). We are a group of veteran white-hat hackers with a single goal: to make the cloud a safer place for everyone. We focus on finding new attack vectors in cloud software and uncovering isolation issues in the systems organizations depend on. We would love to hear from you on X or at research@wiz.io."
-001767259b98,a3d815e35bcf,2026-11-18 14:52 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Blog,Vulnerability Management; Network Security,Article,How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938),https://blog.cloudflare.com/java4shell-waf-protection/,"Calif reported developing its first working local exploit in about three hours with the help of AI agents, so we expect other attackers to build exploit chains quickly","On November 17, 2026, the security research company Calif disclosed Java4Shell (CVE-2026-114938), a memory-corruption vulnerability in the Base64 decoder of OpenJDK, the most widely used Java runtime. Under the Common Vulnerability Scoring System (CVSS) 4.0, it scores 9.2 out of 10 (Critical). The flaw affects Java. OpenJDK published a security advisory and Oracle released patched builds in its November 2026 Critical Patch Update the same day, at 21:00 UTC.
+001767259b98,a3d815e35bcf,2026-11-18 14:52 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Security,Vulnerability Management; Network Security,Article,How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938),https://blog.cloudflare.com/java4shell-waf-protection/,"Calif reported developing its first working local exploit in about three hours with the help of AI agents, so we expect other attackers to build exploit chains quickly","On November 17, 2026, the security research company Calif disclosed Java4Shell (CVE-2026-114938), a memory-corruption vulnerability in the Base64 decoder of OpenJDK, the most widely used Java runtime. Under the Common Vulnerability Scoring System (CVSS) 4.0, it scores 9.2 out of 10 (Critical). The flaw affects Java. OpenJDK published a security advisory and Oracle released patched builds in its November 2026 Critical Patch Update the same day, at 21:00 UTC.
 
 The vulnerability lets a remote attacker with no credentials send malformed Base64 data to a Java application and overwrite memory next to the decoded output. Calif turned that overwrite into a leak of heap memory, similar to Heartbleed, and into remote code execution. Calif demonstrated pre-authentication remote code execution against Keycloak, Atlassian Jira, Atlassian Confluence, JFrog Artifactory, Jenkins and PingFederate in their default configurations, and post-authentication remote code execution against Apache Kafka, Apache Solr, Elasticsearch, Gerrit, and Spinnaker.
 

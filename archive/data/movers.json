@@ -1,10 +1,10 @@
 [
  {
   "group": "NCC Group",
-  "current": 24,
+  "current": 25,
   "expected": 6.71,
-  "delta": 2.5744680851063833,
-  "z": 4.53,
+  "delta": 2.7234042553191493,
+  "z": 4.79,
   "status": "Spike",
   "by": "vendor",
   "from": "2026-12-05",
@@ -14,10 +14,10 @@
  },
  {
   "group": "Trellix",
-  "current": 15,
+  "current": 16,
   "expected": 7.86,
-  "delta": 0.9090909090909092,
-  "z": 2.05,
+  "delta": 1.0363636363636364,
+  "z": 2.33,
   "status": "Spike",
   "by": "vendor",
   "from": "2026-12-05",
