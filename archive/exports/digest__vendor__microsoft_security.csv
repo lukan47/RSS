@@ -1,4 +1,25 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+dbb63b3b1854,dbb63b3b1854,2026-12-11 09:32 UTC,General Security News,Microsoft Security,Help Net Security,Identity Security Posture Management; Zero Trust Secure Access,Article,Microsoft Entra gives admins a way to block unwanted identity changes,https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/,"The feature covers supported actions involving application registrations, permission grants, directory roles and Conditional Access policies","Microsoft Entra resource policy lets organizations block certain identity configuration changes before they take effect, including the accidental deletion of an active Conditional Access policy. The feature is in preview.
+
+Source: Microsoft
+
+How Entra evaluates configuration changes
+
+Part of Microsoft Entra Tenant Governance, resource policy evaluates matching Microsoft Graph requests against rules assigned in a tenant. An enforced assignment can block requests that violate its rules. A report-only assignment logs the results for review. The feature covers supported actions involving application registrations, permission grants, directory roles and Conditional Access policies.
+
+Source: Microsoft
+
+Organizations can use the feature in a single tenant without enabling related tenant discovery or establishing a governance relationship. It complements Entra’s configuration management feature, which detects when existing settings drift from a baseline.
+
+Testing a built-in policy
+
+“You can start quickly with Microsoft-provided policies in the Microsoft Entra admin center, supplying parameters that fit your organization’s needs and managing assignments directly from the UI,” Dan Kershaw, Principal Product Manager at Microsoft, explained.
+
+In its quickstart guide, the company shows how to test a built-in policy that requires application names to start with an approved department prefix. Administrators assign the rule in report-only mode and use Microsoft Graph Explorer to simulate requests without creating applications. Creating and activating the assignment requires a Microsoft Entra ID Governance service plan.
+
+Writing and evaluating custom policies
+
+Organizations can write custom policies in Rego, the declarative language used by Open Policy Agent, and manage them through Microsoft Graph APIs. Administrators can use report-only mode and review evaluation audit logs to see how a policy handles real requests before enabling enforcement."
 95fd5c304e3b,95fd5c304e3b,2026-12-10 20:37 UTC,General Security News,Microsoft Security,Microsoft Security Blog,Threat Intelligence,Article,From first alert to verified outcome: How to operationalize Microsoft Perception,https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424,"It coordinates the Threat Intelligence, Recon, Detection Authoring, and Posture Prioritization agents to assess relevance, find attack paths, propose detections, and rank fixes","Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in control.
 
 In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool used by cybercriminals. In our recent ARTEX analysis, Perception turned a single threat report into exposure checks, detections, and prioritized fixes.

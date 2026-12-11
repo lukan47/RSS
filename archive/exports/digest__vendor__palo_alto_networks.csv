@@ -1,5 +1,53 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-b6be99d47d90,b6be99d47d90,2026-12-10 17:37 UTC,Vulnerabilities & Patching,Palo Alto Networks,Bleeping Computer,Network Security; Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,New Palo Alto Networks PAN-OS flaw actively targeted in attacks,https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/,Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances,"Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances.
+0d71fbd75d1a,48cdb58474e0,2026-12-11 11:21 UTC,Vulnerabilities & Patching,Palo Alto Networks,CSO Online,Vulnerability Management; Network Security; Identity Security Posture Management,Article,Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls,https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html,"A similar issue was also addressed in late 2024 with CVE-2024-3393, a PAN-OS DNS Security vulnerability that attackers exploited as a zero-day to repeatedly reboot firewalls and...","Palo Alto Networks is warning customers of a high-severity flaw in its PAN-OS software that attackers have already exploited to cause denial-of-service conditions on its firewall services.
+
+Tracked as CVE-2026-0342, the vulnerability carries a CVSS score of 8.3 and stems from improper validation of cryptographic signatures in the software’s Security Assertion Markup Language (SAML) authentication failure.
+
+The flaw allows unauthenticated attackers to send specially crafted SAML responses to vulnerable devices, causing firewalls to send unauthorized requests to internal services. Repeated attempts can force an affected firewall to reboot and enter maintenance mode, potentially disrupting network operations.
+
+The vulnerability affects PA-Series and VM-Series firewalls, as well as virtual and M-Series Panorama appliances, but only when a SAML authentication profile is configured and actively used by a service such as GlobalProtect VPN, the management interface, or the Captive Portal. Cloud NGFW is not affected.
+
+Affected PAN-OS versions include 12.2, 12.1, 11.2, and 10.2. Affected versions of Prisma Access have also been flagged, including 12.1, 11.2, and 10.2.
+
+Palo Alto Networks has released software updates for affected PAN-OS branches, although some fixes are scheduled to arrive on December 16. Customers can also mitigate the issue by switching affected services to alternative authentication methods. Those with a Threat Prevention subscription can enable specific security signatures to help block exploitation, although Captive Portal requires a separate workaround or upgrade, the company said.
+
+This is not the first time Palo Alto Networks has had to deal with vulnerabilities capable of knocking its firewalls offline. In January, the company patched CVE-2026-0227, another high-severity PAN-OS flaw that could force affected firewalls into maintenance mode following repeated DoS attempts.
+
+A similar issue was also addressed in late 2024 with CVE-2024-3393, a PAN-OS DNS Security vulnerability that attackers exploited as a zero-day to repeatedly reboot firewalls and force them into maintenance mode."
+4ea10c4519c1,4ea10c4519c1,2026-12-11 07:45 UTC,Vulnerabilities & Patching,Palo Alto Networks,Security Affairs,Vulnerability Management; Network Security; Threat Intelligence; Identity Security Posture Management,Article,"U.S. CISA adds JetBrains TeamCity, Fortinet, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog",https://securityaffairs.com/205223/uncategorized/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html,"Microsoft released an emergency, out-of-band security update on December 10 after attackers began exploiting the vulnerability","U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds JetBrains TeamCity, Fortinet, Microsoft Windows, and Palo Alto Networks PAN-OS flaws to its Known Exploited Vulnerabilities catalog.
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog:
+
+CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability
+
+CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability
+
+CVE-2026-136858 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability
+
+CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability
+
+The first flaw, tracked as CVE-2026-0342 (CVSS score of 8.3), affects Palo Alto Networks PAN-OS firewalls and Panorama appliances. It is an improper verification of cryptographic signatures vulnerability in the SAML authentication feature. An unauthenticated remote attacker can send specially crafted SAML responses to cause a denial-of-service (DoS) condition, forcing affected firewalls to reboot and enter maintenance mode. The flaw can also allow attackers to make unauthorized requests from the firewall to internal services. Palo Alto Networks has confirmed that attackers are attempting to exploit unpatched devices. The company has not attributed the activity to any specific threat actor. security.paloaltonetworks.com
+
+The second flaw, tracked as CVE-2026-105519 (CVSS score of 8.1), affects Microsoft Windows and Internet Information Services (IIS). It is an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code remotely over a network by bypassing application access restrictions. Microsoft released an emergency, out-of-band security update on December 10 after attackers began exploiting the vulnerability. The attacks could allow threat actors to access sensitive information, disrupt services or take control of vulnerable servers, depending on their configuration. Microsoft has not publicly attributed the attacks to any specific threat actor or group. CVE Brief+1
+
+The third flaw, tracked as CVE-2026-136858 (CVSS score of 9.1), affects JetBrains TeamCity, a continuous integration and continuous delivery (CI/CD) platform. The vulnerability is an authorization bypass during build agent registration that could allow an unauthenticated attacker to take over authorized build agents. Successful exploitation could compromise the integrity and confidentiality of the build process, potentially exposing source code and enabling attackers to interfere with software development workflows. The vulnerability affects TeamCity versions before 2026.3, 2026.2.3 and 2026.1.7. There are currently no publicly confirmed exploitation cases, and no threat actors have been associated with the flaw. CVE Brief+1
+
+The fourth flaw, tracked as CVE-2026-147577 (CVSS score of 9.6), affects Fortinet FortiAnalyzer, FortiManager and their cloud versions. It is an improper authentication vulnerability that allows unauthenticated remote attackers to execute unauthorized code or commands by sending specially crafted HTTP or HTTPS requests. Fortinet confirmed that attackers have exploited the vulnerability in the wild against FortiManager devices. The company has not disclosed further details about the attacks or attributed them to any specific threat actor. Fortinet addressed the issue in versions 8.0.3 and 7.6.9. SecurityWeek+2
+
+None of the four vulnerabilities has been publicly attributed to a named threat actor. Exploitation has been confirmed for Palo Alto PAN-OS, Microsoft IIS and Fortinet products. For JetBrains TeamCity, no exploitation has been publicly confirmed in the sources reviewed.
+
+According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog.
+
+Experts also recommend that private organizations review the Catalog and address the vulnerabilities in their infrastructure.
+
+CISA has ordered U.S. federal civilian agencies to address the vulnerabilities by two different deadlines. Agencies must remediate CVE-2026-136858 (JetBrains TeamCity) and CVE-2026-147577 (Fortinet FortiAnalyzer and FortiManager) by December 13, 2026, while CVE-2026-0342 (Palo Alto PAN-OS) must be fixed by December 24, 2026.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, CISA)"
+b6be99d47d90,48cdb58474e0,2026-12-10 17:37 UTC,Vulnerabilities & Patching,Palo Alto Networks,Bleeping Computer,Network Security; Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,New Palo Alto Networks PAN-OS flaw actively targeted in attacks,https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/,Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances,"Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances.
 
 The vulnerability is tracked as CVE-2026-0342 and stems from improper cryptographic signature verification in the software's Security Assertion Markup Language (SAML) authentication feature.
 
