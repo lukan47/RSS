@@ -1,4 +1,209 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+f24b2b605d6b,747ae08aa600,2026-12-10 21:27 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Threat Intelligence; Endpoint Security; Server & Workload Protection,Article,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,"Background On December 8, Microsoft released fixes for a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) impacting some websites running on the...","Acknowledgements: Special thanks to Mark O'Halloran, Olly Maxwell, Amelia Casley, Dray Agha, Harry Godridge, Jamie Dumas, Sam Proudfoot, Susannah Matt, Ethan Williams, Andrew Schwartz, and the entire Huntress SOC team for their contributions to this investigation and write-up.
+
+Background
+
+On December 8, Microsoft released fixes for a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) impacting some websites running on the Microsoft IIS and .NET Framework.
+
+The flaw stems from a code-injection vulnerability in the ASP.NET dynamic compilation pipeline. Under certain conditions, attackers can exploit the flaw via a specially crafted HTTP request path that can inject attacker-controlled code into source generated during ASP.NET's dynamic compilation, leading to RCE.
+
+Per Microsoft guidance, customers should install the latest .NET Framework security update on servers hosting their ASP.NET applications and restart those servers, or update third-party ASP.NET applications to a version that includes the fix, as applicable.
+
+On December 9, Huntress observed exploitation of NemesIIS against multiple IIS servers, including requests that ran commands on the server. The first request in one of the incidents we analyzed matched the public example payload apart from its marker value.
+
+Other researchers across the industry have also reported exploitation in the wild. This post covers what the flaw is, what the attacks look like in IIS logs and on the endpoint, and what defenders can do to protect their organizations.
+
+Update 12/9 @ 12pm ET
+
+As of December 9 at 16:37 UTC, we have seen over 532 servers in about 465 organizations (under 352 partners) impacted by exploitation activity.
+
+Our SOC is continuing to investigate these incidents. We have seen an array of post-exploitation activity, including enumeration commands, cryptominers, privilege escalation tools, credential harvesting, and webshells.
+
+Across several incidents, we are also seeing threat actors deploy the NukeRAT open source Red Team command-and-control (C2) framework from kaquanhao.oss-cn-hongkong[.]aliyuncs[.]com.
+
+In one incident, we observed a threat actor running commands to download and execute a .bat file which then attempted to install and run the well-known cryptominer XMRig.
+
+In another incident, we observed threat actors using certutil.exe to fetch GodPotato-NET4.exe from GitHub and save it as C:\Windows\Temp\gp.exe. GodPotato is a Windows privilege escalation tool that lets an attacker with existing service-level account privileges to elevate to SYSTEM.
+
+Figure 1a: Threat actors attempting to deploy a privilege escalation tool post-exploitation
+
+We are also seeing explicit targeting of and searching for cloud credentials and secrets (specifically AWS), as seen in the following command seen in one incident:
+
+""cmd.exe"" /c findstr /si /i /m ""connectionString AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY machineKey EncryptionKey DecryptionKey DATABASE_URL"" C:\inetpub\wwwroot\*
+
+Huntress is continuing to investigate the widespread exploitation of CVE-2026-142748 and will update this post with further TTPs, IoCs, and information.
+
+What Is NemesIIS (CVE-2026-142748)?
+
+What do we know about this threat? NemesIIS (CVE-2026-142748) is a code-injection flaw (CWE-94) in classic ASP.NET on the .NET Framework, with a CVSS score of 9.8. Adam Kues of Searchlight Cyber reported it to Microsoft on December 2, and Microsoft shipped the fix on December 8. An unauthenticated attacker can run code with one crafted HTTP request, and the code runs as the account of the application pool. The details are public: VulnCheck published a root-cause analysis with a basic proof of concept on December 8, and Searchlight published its full write-up on December 9. Microsoft rates exploitation ""more likely"".
+
+What does NemesIIS affect? Classic ASP.NET on the .NET Framework on Windows Server 2012 to 2025; ASP.NET Core is not affected. CERT-SE lists .NET Framework 3.5, 4.6.2, 4.7 to 4.7.2 and 4.8 to 4.8.1. Because the flaw is in the platform, any website hosted on a vulnerable server is in scope, not one particular application. Reports name Exchange (Outlook on the web), RD Web Access, WSUS and Citrix portals among the exposed products, and say the code runs as SYSTEM or NETWORK SERVICE depending on how the application pool is set up. Reports also say the exploit needs legacy path handling, which is on for a default web.config and for applications that target a framework older than 4.6.2.
+
+How does it work, at a high level? ASP.NET turns a page into program code the first time someone asks for it, and writes the page's file name into that code as a comment. The file name comes from the request path and is not escaped, so certain Unicode characters can end the comment and add the attacker's own code. Two further details let the request through: a path longer than 259 characters skips the framework's check for suspicious paths, and a compressed .aspx file under WinSxS has no language declaration, so ASP.NET compiles it as VB.NET. The injected code runs in a type initializer, before the framework raises the error the request ends with. Think of it like a visitors' book that prints whatever name you write, including a line that closes the page and opens a new one.
+
+Figure 1: Process tree execution for an incident stemming from CVE-2026-142748 exploitation
+
+What Is the Risk to Your Business?
+
+You can be exposed without hosting a public website. Because this flaw sits in Windows' built-in web server stack, everyday tools like Microsoft Exchange email portals, SharePoint, remote desktop portals, and older internal apps are affected if they can be reached from the internet.
+
+Attackers don't need a password or a phishing click. Anyone on the internet can send a single malicious request to take control of a vulnerable server, then use that access to move deeper into your network.
+
+Early scanning rarely stays harmless. Right now, most of what we see is attackers checking which servers are vulnerable. That is normal and it usually doesn't take long before those same actors (or people they sell access to) come back to steal data or deploy ransomware.
+
+Huntress Observations
+
+The Huntress SOC observed exploitation starting on December 9 and reaching approximately 400 IIS servers across our telemetry. The requests came from several source addresses, some of which hit more than one server, and some servers saw no overlap with others. We do not attribute the activity to a named actor.
+
+Huntress is quickly detecting and shutting down incidents that stem from CVE-2026-142748. We are working with our partners that have vulnerable servers to make sure that they patch.
+
+Different payload shapes
+
+Across the incidents we responded to, the servers received three different shapes of the same exploit:
+
+Shape
+
+What it does
+
+What you see
+
+Marker and direct process start
+
+Seen on one endpoint: starts with the public example payload and its harmless response header, then starts whoami.exe and HOSTNAME.EXE directly
+
+The worker starts the tool with no cmd.exe in between
+
+Two-request loader
+
+A POST runs a command, and a GET reads the output file back into the response; each request path carries a random token
+
+""C:\Windows\System32\cmd.exe"" /c [command] > C:\Windows\TEMP\o_[6 characters].txt 2>&1 under w3wp.exe
+
+One-request check
+
+A single request runs cmd /c echo NEMESIIS-RCE:[token] ... & whoami and writes the output into the HTTP response
+
+A bare cmd /c echo NEMESIIS-RCE:... and whoami.exe under w3wp.exe; the marker is split in the URL but intact in the process command line
+
+The compiler footprint
+
+Compiling the injected page means running the VB compiler. In the process data we hold, the IIS worker started vbc.exe twice for each compile: 182 processes for 91 compile events. Requests that the server rejected, for example with a 404, produced no compile. Response time is not a reliable stand-in for that count: one log splits cleanly into fast rejections and slow compiles, while on other servers compiled requests finished in under a second.
+
+Status codes mislead
+
+One thing we observed across incidents is that HTTP status codes don't reliably tell whether an exploit worked. In one log, 66 of 128 exploit requests returned 500 errors and 47 returned HTTP 200 responses. Of the 21 slow 500s, 20 lacked a declaration the payload needs, which points to compile failures rather than successful runs. The reverse also appears: payloads that compiled but did not start the process they tried to start. A 404 error can also mislead. Three requests with one command payload arrived within a second and differed only in the WinSxS component folder: two returned 404 and the third returned 200. The folder that works depends on the server's build, so a 404 or 400 on a crafted path does not by itself show that a server is patched.
+
+Post-Compromise Activity
+
+The commands we confirmed were discovery or checks: whoami, hostname, ipconfig, tasklist, netstat -ano, net user, route print and a short arithmetic test of the run-and-read-back path. We saw no staging beyond the o_ output files, and no lateral movement, credential access, or data theft in the data we hold. Payload requests arrived over both HTTPS and plain HTTP, so exposure is not limited to port 443.
+
+Proof of Concept
+
+A proof of concept for CVE-2026-142748 is already public. VulnCheck's root-cause analysis includes a basic proof of concept, and Searchlight's write-up describes the exploit in full. The activity we observed followed the structure of the public example.
+
+Mitigation Guidance
+
+1. Patch and restart (in priority order)
+
+Applying Microsoft's December 8, 2026 .NET Framework security update is the primary fix. Start with internet-facing IIS servers first (checking both port 443 and port 80), including Exchange, SharePoint, RD Web Access, Citrix portals, and WSUS, then move to internal servers to block lateral movement.
+
+The reboot matters. Do not trust an RMM or patch tool that reports the update as ""installed"" while a reboot is still pending. Until the server restarts, the vulnerable .NET Framework components remain in memory.
+
+Verify the build. After restarting, confirm the installed .NET Framework version against Microsoft's Security Update Guide. Do not rely on a 404 response to a crafted path as proof that a server is safe.
+
+Check for unused IIS roles. If a server has the IIS role turned on by default and isn't actively hosting an application, stop or disable it (W3SVC) so it's off your plate.
+
+Patch iis2bleed at the same time. A separate http.sys flaw, CVE-2026-145705 (""iis2bleed""), can leak the ASP.NET machine key and is fixed in Microsoft's December cumulative update. This involves a different component and different patch, so make sure you install both. We have not seen it used in this activity.
+
+2. If you can't patch today
+
+If a legacy application or change freeze keeps you from patching immediately, use these short-term steps to reduce your exposure:
+
+Restrict direct internet access. Move exposed admin portals (like RD Web Access or WSUS) behind a VPN or an IP allowlist where possible.
+
+Check your WAF. Akamai, Cloudflare, and Microsoft (Azure WAF custom rules) have rules available to block known exploitation patterns. Treat these as temporary cover, not a replacement for patching.
+
+Disable legacy path handling. Where compatible, disable legacy path handling in web.config or configure the app to target .NET Framework 4.6.2 or later. Test this first, as changing framework targets can break older applications.
+
+3. Other priorities
+
+Limit the blast radius. The injected code inherits the application pool's account, so run pools with the least privilege they need. Avoid changing those mid-incident, as it can break production apps.
+
+Hunt for exploitation. In the IIS log, look for:
+
+A path containing a curly or full-width double quotation mark followed by ,1), together with a Unicode line separator; Corelight's detections and Akamai's rule use the same characters.
+
+A literal question mark inside the logged path, or a query string such as x, and many /.../ segments before a Windows/WinSxS/.../default.aspx path
+
+Several requests within a second with the same payload and different WinSxS component folder names, typically 404 then 200.
+
+GET paths that name an o_[6 characters].txt file, payload requests with no User-Agent, and padding-only paths of 250 to 298 characters.
+
+Do not rely on status code or response time.
+
+On the endpoint, look for:
+
+w3wp.exe starting vbc.exe in pairs.
+
+w3wp.exe starting cmd.exe with output redirected to C:\Windows\TEMP\o_[6 characters].txt, or a bare cmd /c echo NEMESIIS-RCE:... & whoami, with whoami.exe, ipconfig.exe, tasklist.exe, NETSTAT.EXE, net.exe and ROUTE.EXE beneath it.
+
+whoami.exe or HOSTNAME.EXE as a direct child of w3wp.exe.
+
+set /a arithmetic on an 8-digit number minus 1 (e.g. set /a 12345678-1)
+
+4. What to do if you find signs of compromise
+
+Patching closes the vulnerability, but it will not kick out an attacker who already ran commands on the server. If your logs or endpoint tools show signs of exploitation, treat the host as compromised:
+
+Isolate the server before rebooting. Disconnect it from the network first so you stop any follow-on activity without wiping volatile evidence or running processes.
+
+Preserve artifacts. Save copies of your IIS logs and any C:\Windows\TEMP\o_[6 characters].txt files before cleaning them up so you can see what commands were actually run.
+
+Check for persistence. Look for unexpected .aspx or script files (web shells) in your webroot directories, newly created local or domain accounts, unfamiliar scheduled tasks, and recently installed IIS modules.
+
+Rotate credentials and machine keys. Reset passwords for the IIS application pool account and any service accounts used by the hosted app. If you confirm compromise (or if the server was also missing the iis2bleed patch), regenerate your ASP.NET machine keys in IIS Manager or web.config so an attacker cannot reuse stolen keys after you patch.
+
+Patch, rebuild if needed, and verify. If you find anything beyond basic discovery commands, rebuilding the server from a known-good backup is safer than trying to clean it in place. Either way, apply the December 8 .NET Framework update and the December cumulative update before putting the server back online.
+
+Indicators of Compromise (IOCs)
+
+Note: Across these incidents, we also identified a large and constantly changing set of IP addresses. We have left this list out of the IoC table as it would quickly become outdated.
+
+Item
+
+Description
+
+/:"",1)
+
+Start of the request path in every NemesIIS exploit request we analyzed: a colon, a right double quotation mark (U+201D) and ,1). Regex: ^/:"",1\)
+
+Shared+Sub+New … HttpContext.Current.Response
+
+Visual Basic initializer and response object in the injected code, visible in the logged request path (IIS logs spaces as +). Regex: Shared[+\s]Sub[+\s]New.*HttpContext\.Current\.Response
+
+Sub+R(__ctrl) #Const+P=1 #EndIf
+
+Wrapper tail of the exploit payload in the logged request path. Regex: Sub[+\s]R\(__ctrl\)[+\s]#Const[+\s]P=1[+\s]#EndIf
+
+/.../ (7 or 8 times) then Windows/WinSxS/…aspnet_webadmin_b03f5f7f11d50a3a…/default.aspx
+
+Run of dot segments leading to the compressed ASP.NET WebAdmin page under WinSxS. The version suffix of the folder changes with the operating system build, so match the constant parts. Regex: (/\.\.\.){7,8}/Windows/WinSxS/[^/]*aspnet_webadmin_b03f5f7f11d50a3a[^/]*/default\.aspx
+
+""C:\Windows\System32\cmd.exe"" /c [command] > C:\Windows\TEMP\o_[6 characters].txt 2>&1
+
+Command line of the run-and-read-back loader, started by w3wp.exe, which redirects command output into a randomly named file in the Windows temp folder. Not on every endpoint, but seen across many. Regex: ""C:\\Windows\\System32\\cmd\.exe"" /c .+ > C:\\Windows\\TEMP\\o_[a-z0-9]{6}\.txt 2>&1
+
+C:\Windows\TEMP\o_[a-z0-9]{6}.txt
+
+Command output file created by the loader and read back through a web request; the same file name appears in the IIS log read-back path. Not on every endpoint, but seen across many. Regex: C:\\Windows\\TEMP\\o_[a-z0-9]{6}\.txt for the file path, or o_[a-z0-9]{6}\.txt for the IIS log.
+
+set /a {8 digit number}-1
+
+Arithmetic operation to display to the Threat actor command execution (e.g. set /a 12345678-1)
+
+kaquanhao.oss-cn-hongkong[.]aliyuncs[.]com
+
+Download host used to deliver NukeRAT, an open-source Red Team C2 framework, in multiple incidents."
 ebcb5311e8f5,ebcb5311e8f5,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Phishing Simulations; Threat Intelligence; AI Security; Email and Collaboration Security,Article,Deepfake Awareness Training | Managed SAT Episode Generator for Employees,https://www.huntress.com/blog/deepfake-awareness-training-episode-generator,"AI-generated deepfakes have become more accessible to threat actors, giving them a powerful tool to manipulate employees, steal credentials, enable fraud, or deliver malware","For many years, security awareness best practices advised end users to verify any suspicious requests out of band, whether in person, on the phone, or via video call. But when in-person isn't an option, what happens when you can no longer trust that the face or voice on the other end of the line is who they say they are? With AI deepfake threats on the rise, this question has become a reality.
 
 In November, the FBI seized the cloud infrastructure behind FaceStealer, a North Korean operation that stole more than $400 million in cryptocurrency over 18 months. Brett Leatherman, Operations Director of the FBI's Cyber Branch, said the attackers used deceptive social engineering to target people in the crypto and Web3 sectors. The delivery method was a video meeting, with targets joining what appeared to be a Zoom or Teams call featuring deepfake videos of people they thought they knew.
@@ -213,211 +418,6 @@ Conclusion
 With the recent release of GTA VI (coupled with a real leak and subsequent community projects), these types of malicious fakes are even more convincing. At the same time, the volume of repositories and what we assess as AI-generated lure content suggest generative AI may be helping threat actors make these offers easier to produce at scale. We expect this to continue until an official PC release and probably beyond, as mods, trainers, and DLC give threat actors new targets to imitate.
 
 The malware will keep changing. The three cases we highlighted didn’t share any code or infrastructure, and new repos pop up as quickly as the old ones get pulled. What doesn't change is what the attackers want victims to do: grab something from an unofficial source, click through the prompt, ignore the warning. Saying no to that is still the best defense we've got."
-f24b2b605d6b,747ae08aa600,2026-12-10 04:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Threat Intelligence; Endpoint Security; Server & Workload Protection,Article,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,"Background On December 8, Microsoft released fixes for a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) impacting some websites running on the...","Acknowledgements: Special thanks to Mark O'Halloran, Olly Maxwell, Amelia Casley, Dray Agha, Harry Godridge, Jamie Dumas, Sam Proudfoot, Susannah Matt, Ethan Williams, Andrew Schwartz, and the entire Huntress SOC team for their contributions to this investigation and write-up.
-
-Background
-
-On December 8, Microsoft released fixes for a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) impacting some websites running on the Microsoft IIS and .NET Framework.
-
-The flaw stems from a code-injection vulnerability in the ASP.NET dynamic compilation pipeline. Under certain conditions, attackers can exploit the flaw via a specially crafted HTTP request path that can inject attacker-controlled code into source generated during ASP.NET's dynamic compilation, leading to RCE.
-
-Per Microsoft guidance, customers should install the latest .NET Framework security update on servers hosting their ASP.NET applications and restart those servers, or update third-party ASP.NET applications to a version that includes the fix, as applicable.
-
-On December 9, Huntress observed exploitation of NemesIIS against multiple IIS servers, including requests that ran commands on the server. The first request in one of the incidents we analyzed matched the public example payload apart from its marker value.
-
-Other researchers across the industry have also reported exploitation in the wild. This post covers what the flaw is, what the attacks look like in IIS logs and on the endpoint, and what defenders can do to protect their organizations.
-
-Update 12/9 @ 12pm ET
-
-As of December 9 at 16:37 UTC, we have seen over 532 servers in about 465 organizations (under 352 partners) impacted by exploitation activity.
-
-Our SOC is continuing to investigate these incidents. We have seen an array of post-exploitation activity, including enumeration commands, cryptominers, privilege escalation tools, credential harvesting, and webshells.
-
-Across several incidents, we are also seeing threat actors deploy the NukeRAT open source Red Team command-and-control (C2) framework from kaquanhao.oss-cn-hongkong[.]aliyuncs[.]com.
-
-In one incident, we observed a threat actor running commands to download and execute a .bat file which then attempted to install and run the well-known cryptominer XMRig.
-
-In another incident, we observed threat actors using certutil.exe to fetch GodPotato-NET4.exe from GitHub and save it as C:\Windows\Temp\gp.exe. GodPotato is a Windows privilege escalation tool that lets an attacker with existing service-level account privileges to elevate to SYSTEM.
-
-Figure 1a: Threat actors attempting to deploy a privilege escalation tool post-exploitation
-
-We are also seeing explicit targeting of and searching for cloud credentials and secrets (specifically AWS), as seen in the following command seen in one incident:
-
-""cmd.exe"" /c findstr /si /i /m ""connectionString AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY machineKey EncryptionKey DecryptionKey DATABASE_URL"" C:\inetpub\wwwroot\*
-
-Huntress is continuing to investigate the widespread exploitation of CVE-2026-142748 and will update this post with further TTPs, IoCs, and information.
-
-What Is NemesIIS (CVE-2026-142748)?
-
-What do we know about this threat? NemesIIS (CVE-2026-142748) is a code-injection flaw (CWE-94) in classic ASP.NET on the .NET Framework, with a CVSS score of 9.8. Adam Kues of Searchlight Cyber reported it to Microsoft on December 2, and Microsoft shipped the fix on December 8. An unauthenticated attacker can run code with one crafted HTTP request, and the code runs as the account of the application pool. The details are public: VulnCheck published a root-cause analysis with a basic proof of concept on December 8, and Searchlight published its full write-up on December 9. Microsoft rates exploitation ""more likely"".
-
-What does NemesIIS affect? Classic ASP.NET on the .NET Framework on Windows Server 2012 to 2025; ASP.NET Core is not affected. CERT-SE lists .NET Framework 3.5, 4.6.2, 4.7 to 4.7.2 and 4.8 to 4.8.1. Because the flaw is in the platform, any website hosted on a vulnerable server is in scope, not one particular application. Reports name Exchange (Outlook on the web), RD Web Access, WSUS and Citrix portals among the exposed products, and say the code runs as SYSTEM or NETWORK SERVICE depending on how the application pool is set up. Reports also say the exploit needs legacy path handling, which is on for a default web.config and for applications that target a framework older than 4.6.2.
-
-How does it work, at a high level? ASP.NET turns a page into program code the first time someone asks for it, and writes the page's file name into that code as a comment. The file name comes from the request path and is not escaped, so certain Unicode characters can end the comment and add the attacker's own code. Two further details let the request through: a path longer than 259 characters skips the framework's check for suspicious paths, and a compressed .aspx file under WinSxS has no language declaration, so ASP.NET compiles it as VB.NET. The injected code runs in a type initializer, before the framework raises the error the request ends with. Think of it like a visitors' book that prints whatever name you write, including a line that closes the page and opens a new one.
-
-Figure 1: Process tree execution for an incident stemming from CVE-2026-142748 exploitation
-
-What Is the Risk to Your Business?
-
-You can be exposed without hosting a public website. Because this flaw sits in Windows' built-in web server stack, everyday tools like Microsoft Exchange email portals, SharePoint, remote desktop portals, and older internal apps are affected if they can be reached from the internet.
-
-Attackers don't need a password or a phishing click. Anyone on the internet can send a single malicious request to take control of a vulnerable server, then use that access to move deeper into your network.
-
-Early scanning rarely stays harmless. Right now, most of what we see is attackers checking which servers are vulnerable. That is normal and it usually doesn't take long before those same actors (or people they sell access to) come back to steal data or deploy ransomware.
-
-Huntress Observations
-
-The Huntress SOC observed exploitation starting on December 9 and reaching approximately 400 IIS servers across our telemetry. The requests came from several source addresses, some of which hit more than one server, and some servers saw no overlap with others. We do not attribute the activity to a named actor.
-
-Huntress is quickly detecting and shutting down incidents that stem from CVE-2026-142748. We are working with our partners that have vulnerable servers to make sure that they patch.
-
-Different payload shapes
-
-Across the incidents we responded to, the servers received three different shapes of the same exploit:
-
-Shape
-
-What it does
-
-What you see
-
-Marker and direct process start
-
-Seen on one endpoint: starts with the public example payload and its harmless response header, then starts whoami.exe and HOSTNAME.EXE directly
-
-The worker starts the tool with no cmd.exe in between
-
-Two-request loader
-
-A POST runs a command, and a GET reads the output file back into the response; each request path carries a random token
-
-""C:\Windows\System32\cmd.exe"" /c [command] > C:\Windows\TEMP\o_[6 characters].txt 2>&1 under w3wp.exe
-
-One-request check
-
-A single request runs cmd /c echo NEMESIIS-RCE:[token] ... & whoami and writes the output into the HTTP response
-
-A bare cmd /c echo NEMESIIS-RCE:... and whoami.exe under w3wp.exe; the marker is split in the URL but intact in the process command line
-
-The compiler footprint
-
-Compiling the injected page means running the VB compiler. In the process data we hold, the IIS worker started vbc.exe twice for each compile: 182 processes for 91 compile events. Requests that the server rejected, for example with a 404, produced no compile. Response time is not a reliable stand-in for that count: one log splits cleanly into fast rejections and slow compiles, while on other servers compiled requests finished in under a second.
-
-Status codes mislead
-
-One thing we observed across incidents is that HTTP status codes don't reliably tell whether an exploit worked. In one log, 66 of 128 exploit requests returned 500 errors and 47 returned HTTP 200 responses. Of the 21 slow 500s, 20 lacked a declaration the payload needs, which points to compile failures rather than successful runs. The reverse also appears: payloads that compiled but did not start the process they tried to start. A 404 error can also mislead. Three requests with one command payload arrived within a second and differed only in the WinSxS component folder: two returned 404 and the third returned 200. The folder that works depends on the server's build, so a 404 or 400 on a crafted path does not by itself show that a server is patched.
-
-Post-Compromise Activity
-
-The commands we confirmed were discovery or checks: whoami, hostname, ipconfig, tasklist, netstat -ano, net user, route print and a short arithmetic test of the run-and-read-back path. We saw no staging beyond the o_ output files, and no lateral movement, credential access, or data theft in the data we hold. Payload requests arrived over both HTTPS and plain HTTP, so exposure is not limited to port 443.
-
-Proof of Concept
-
-A proof of concept for CVE-2026-142748 is already public. VulnCheck's root-cause analysis includes a basic proof of concept, and Searchlight's write-up describes the exploit in full. The activity we observed followed the structure of the public example.
-
-Mitigation Guidance
-
-1. Patch and restart (in priority order)
-
-Applying Microsoft's December 8, 2026 .NET Framework security update is the primary fix. Start with internet-facing IIS servers first (checking both port 443 and port 80), including Exchange, SharePoint, RD Web Access, Citrix portals, and WSUS, then move to internal servers to block lateral movement.
-
-The reboot matters. Do not trust an RMM or patch tool that reports the update as ""installed"" while a reboot is still pending. Until the server restarts, the vulnerable .NET Framework components remain in memory.
-
-Verify the build. After restarting, confirm the installed .NET Framework version against Microsoft's Security Update Guide. Do not rely on a 404 response to a crafted path as proof that a server is safe.
-
-Check for unused IIS roles. If a server has the IIS role turned on by default and isn't actively hosting an application, stop or disable it (W3SVC) so it's off your plate.
-
-Patch iis2bleed at the same time. A separate http.sys flaw, CVE-2026-145705 (""iis2bleed""), can leak the ASP.NET machine key and is fixed in Microsoft's December cumulative update. This involves a different component and different patch, so make sure you install both. We have not seen it used in this activity.
-
-2. If you can't patch today
-
-If a legacy application or change freeze keeps you from patching immediately, use these short-term steps to reduce your exposure:
-
-Restrict direct internet access. Move exposed admin portals (like RD Web Access or WSUS) behind a VPN or an IP allowlist where possible.
-
-Check your WAF. Akamai, Cloudflare, and Microsoft (Azure WAF custom rules) have rules available to block known exploitation patterns. Treat these as temporary cover, not a replacement for patching.
-
-Disable legacy path handling. Where compatible, disable legacy path handling in web.config or configure the app to target .NET Framework 4.6.2 or later. Test this first, as changing framework targets can break older applications.
-
-3. Other priorities
-
-Limit the blast radius. The injected code inherits the application pool's account, so run pools with the least privilege they need. Avoid changing those mid-incident, as it can break production apps.
-
-Hunt for exploitation. In the IIS log, look for:
-
-A path containing a curly or full-width double quotation mark followed by ,1), together with a Unicode line separator; Corelight's detections and Akamai's rule use the same characters.
-
-A literal question mark inside the logged path, or a query string such as x, and many /.../ segments before a Windows/WinSxS/.../default.aspx path
-
-Several requests within a second with the same payload and different WinSxS component folder names, typically 404 then 200.
-
-GET paths that name an o_[6 characters].txt file, payload requests with no User-Agent, and padding-only paths of 250 to 298 characters.
-
-Do not rely on status code or response time.
-
-On the endpoint, look for:
-
-w3wp.exe starting vbc.exe in pairs.
-
-w3wp.exe starting cmd.exe with output redirected to C:\Windows\TEMP\o_[6 characters].txt, or a bare cmd /c echo NEMESIIS-RCE:... & whoami, with whoami.exe, ipconfig.exe, tasklist.exe, NETSTAT.EXE, net.exe and ROUTE.EXE beneath it.
-
-whoami.exe or HOSTNAME.EXE as a direct child of w3wp.exe.
-
-set /a arithmetic on an 8-digit number minus 1 (e.g. set /a 12345678-1)
-
-4. What to do if you find signs of compromise
-
-Patching closes the vulnerability, but it will not kick out an attacker who already ran commands on the server. If your logs or endpoint tools show signs of exploitation, treat the host as compromised:
-
-Isolate the server before rebooting. Disconnect it from the network first so you stop any follow-on activity without wiping volatile evidence or running processes.
-
-Preserve artifacts. Save copies of your IIS logs and any C:\Windows\TEMP\o_[6 characters].txt files before cleaning them up so you can see what commands were actually run.
-
-Check for persistence. Look for unexpected .aspx or script files (web shells) in your webroot directories, newly created local or domain accounts, unfamiliar scheduled tasks, and recently installed IIS modules.
-
-Rotate credentials and machine keys. Reset passwords for the IIS application pool account and any service accounts used by the hosted app. If you confirm compromise (or if the server was also missing the iis2bleed patch), regenerate your ASP.NET machine keys in IIS Manager or web.config so an attacker cannot reuse stolen keys after you patch.
-
-Patch, rebuild if needed, and verify. If you find anything beyond basic discovery commands, rebuilding the server from a known-good backup is safer than trying to clean it in place. Either way, apply the December 8 .NET Framework update and the December cumulative update before putting the server back online.
-
-Indicators of Compromise (IOCs)
-
-Note: Across these incidents, we also identified a large and constantly changing set of IP addresses. We have left this list out of the IoC table as it would quickly become outdated.
-
-Item
-
-Description
-
-/:"",1)
-
-Start of the request path in every NemesIIS exploit request we analyzed: a colon, a right double quotation mark (U+201D) and ,1). Regex: ^/:"",1\)
-
-Shared+Sub+New … HttpContext.Current.Response
-
-Visual Basic initializer and response object in the injected code, visible in the logged request path (IIS logs spaces as +). Regex: Shared[+\s]Sub[+\s]New.*HttpContext\.Current\.Response
-
-Sub+R(__ctrl) #Const+P=1 #EndIf
-
-Wrapper tail of the exploit payload in the logged request path. Regex: Sub[+\s]R\(__ctrl\)[+\s]#Const[+\s]P=1[+\s]#EndIf
-
-/.../ (7 or 8 times) then Windows/WinSxS/…aspnet_webadmin_b03f5f7f11d50a3a…/default.aspx
-
-Run of dot segments leading to the compressed ASP.NET WebAdmin page under WinSxS. The version suffix of the folder changes with the operating system build, so match the constant parts. Regex: (/\.\.\.){7,8}/Windows/WinSxS/[^/]*aspnet_webadmin_b03f5f7f11d50a3a[^/]*/default\.aspx
-
-""C:\Windows\System32\cmd.exe"" /c [command] > C:\Windows\TEMP\o_[6 characters].txt 2>&1
-
-Command line of the run-and-read-back loader, started by w3wp.exe, which redirects command output into a randomly named file in the Windows temp folder. Not on every endpoint, but seen across many. Regex: ""C:\\Windows\\System32\\cmd\.exe"" /c .+ > C:\\Windows\\TEMP\\o_[a-z0-9]{6}\.txt 2>&1
-
-C:\Windows\TEMP\o_[a-z0-9]{6}.txt
-
-Command output file created by the loader and read back through a web request; the same file name appears in the IIS log read-back path. Not on every endpoint, but seen across many. Regex: C:\\Windows\\TEMP\\o_[a-z0-9]{6}\.txt for the file path, or o_[a-z0-9]{6}\.txt for the IIS log.
-
-set /a {8 digit number}-1
-
-Arithmetic operation to display to the Threat actor command execution (e.g. set /a 12345678-1)
-
-kaquanhao.oss-cn-hongkong[.]aliyuncs[.]com
-
-Download host used to deliver NukeRAT, an open-source Red Team C2 framework, in multiple incidents."
 4bbcd0531704,4bbcd0531704,2026-12-09 19:30 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Compliance Management; Endpoint Security; Threat Intelligence; Email and Collaboration Security,Article,CMMC Change Control: Block Attacks Without Delay | Huntress,https://www.huntress.com/blog/cmmc-change-control,ESPM Attack Reduction Huntress Managed ESPM Attack Reduction shows which commonly abused Windows functions each user never uses,"Defense contractors want to stop new attacks fast. But NIST SP 800-171, required for CMMC assessments, also requires them to ""track, review, approve or disapprove, and log changes"" (3.4.3). How do you block an attack today without breaking change control? Pre-approve system changes that improve security.
 
 You Already Pre-Approve Security Changes

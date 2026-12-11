@@ -1,4 +1,21 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+5cc4ef37c4c6,747ae08aa600,2026-12-11 01:30 UTC,Vulnerabilities & Patching,Cisco Security,Talos Intelligence,Vulnerability Management,Article,Microsoft Releases Update to Address CVE-2026-105519,https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/,This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches immediately,"Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS. This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches immediately. It has also been added to the CISA Known Exploited Vulnerabilities (KEV) list.
+
+Details
+
+CVE-2026-105519 (CVSS 3.1 score of 8.1) is a critical RCE vulnerability that affects Microsoft IIS. This an improper resolution of path equivalence vulnerability in Microsoft IIS. An unauthenticated attacker can exploit this vulnerability by sending a specially crafted network request to an affected IIS application. Notably, the complexity is high and requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected host. This vulnerability is related to CVE-2026-142748 (NemesIIS) and the out of band patch is designed to be cumulative.
+
+Microsoft has also provided some additional guidance and mitigations for this vulnerability.
+
+Coverage
+
+The following SNORT® SIDs cover these vulnerabilities:
+
+Snort2: 67595, 67594, 67593
+
+Snort3: 301787, 301786, 67594, 67593
+
+Note: Due to the relation to CVE-2026-142748 (NemesIIS) the existing coverage was modified to cover both vulnerabilities."
 bb435161d767,bb435161d767,2026-12-10 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Vulnerability Management; Server & Workload Protection,Article,"Planning for the holidays, and your next cybersecurity event",https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/,"You may be explaining a new vulnerability, debunking a myth or incorrect information, responding to a question about your ability to detect the newest attack framework, or...","It that time of the year for many of us where we are planning, shopping, and thinking of seasonal dishes, celebrations, and distractions. I know my family and I are already planning what to do weeks from now when there are vacations from school and Cisco's annual shutdown. To me this is a time of lists: who I need to shop for, what I need to buy, what I bought, menus for the various gatherings, etc.
 
 In cybersecurity, staying organized, making your lists, and checking them as many times as you like may save you some peace of mind and prepare you for the next “thing” you need to respond to. You may be explaining a new vulnerability, debunking a myth or incorrect information, responding to a question about your ability to detect the newest attack framework, or handling an incident. Thinking ahead to what questions you anticipate being asked will help to inform you what types of logs and detections you should prepare now.
@@ -655,13 +672,6 @@ SHA256: f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85 MD5: 95
 SHA256: d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1 MD5: 55e7909c346b43870512988da1c3a911 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1 Example Filename: service-worker.js Detection Name: W32.D0538B83B2-95.SBX.TG
 
 SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: KMSAuto Net.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG"
-59df843b7051,59df843b7051,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss,Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...,"Zhuoran Yang
-
-Amin Karbasi
-
-Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
-
-Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests....."
 4b6789c04ab0,4b6789c04ab0,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Professional Services,Article,The Journey from Active Military Service to Cisco,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-journey-from-active-military-service-to-cisco.html?source=rss,"By building a continuous pipeline of vetted veteran talent mapped directly to open requisitions, our framework fills mission-critical roles while creating an operational...","For any service member, the transition from active military service to the private sector can be challenging.
 
 Supporting veterans as they continue their mission from service to innovation is part of our company values. Their experiences, skills, and perspectives help us drive incredible outcomes.
@@ -717,6 +727,13 @@ Exploring Cisco’s Career Playground and Discovering My Path
 Related links
 
 Military and Veterans Careers at Cisco"
+59df843b7051,59df843b7051,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss,Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...,"Zhuoran Yang
+
+Amin Karbasi
+
+Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
+
+Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests....."
 eb872e2ec059,eb872e2ec059,2026-12-03 11:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence; Vulnerability Management; File Security,Article,Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain,https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/,"Given the large volume of files and exploit code, this blog focuses only on the highest-confidence, highest-value attack chains and their most significant findings","Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server. The files included target lists, exploit scripts, password dictionaries, execution logs, and web shells.
 
 The data included target lists and scanning activity associated with more than 650,000 internet-facing systems worldwide, with much of the activity focused on the Asia-Pacific region. The logs documented extensive scanning, but evidence of successful compromise and persistence was more limited.
@@ -2468,78 +2485,3 @@ Multios.Tool.fscan-9976167-5
 IOCs
 
 IOCs related to these threats are available in our GitHub repository here."
-e63bcad72baf,24df361d8ba0,2026-11-12 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,Vulnerability Management,Article,Never be afraid to ask questions,https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/,"Start by addressing the actively exploited Outlook vulnerability (CVE-2026-124194), the Google Chrome vulnerability, and the critical RCEs in externally facing or core services...","Welcome to this week's edition of the Threat Source newsletter.
-
-Back in college, I took an anthropology course called “Peoples and Cultures of Southeast Asia.” While the title sounded like your everyday anthro course, this one was a little different. It had fewer students, maybe around 10, and took place from 7 – 9 p.m., most college kids’ nightmare — but it was the perfect time of day to videochat with Malaysian students on the other side of the globe with a 12-hour time difference.
-
-My university had a 14-week semester, while the university in Kuala Lumpur had seven weeks, so our class had time before meeting the students to study Malaysia’s pre- and post-colonial history, political climate, and cultural and religious dynamics; watch famous Petronas Deepavali and Chinese New Year ads; and (of course) drool over pictures of nasi lemak and teh tarik.
-
-When both classes began videochatting with one another (yeah, we used Zoom before it was cool), our questions were quite tame. This was partly because we were afraid of offending one another, and partly due to some thorny laws around political speech. They’d ask, “Where do you store your winter clothes during the summer? They’re so puffy!” or “How often do you eat at McDonald’s?” We’d ask, “What's your favorite food at pasar malams (night markets)?” and “How do you deal with the heat and humidity?” (The answer to that one: Malaysia, which is around the size of New Mexico, has around 1,000 shopping malls with heavenly air conditioning.)
-
-Over the weeks, with encouragement from our professors, a few brave souls from both countries began to open up about their opinions on the government, social justice movements, discrimination, and more. Their vulnerability was contagious and soon encouraged others to speak up more in class, and everyone began to ask more pointed questions. They’d ask, “What is it like to be openly LGBT+ in the U.S.?” We’d ask, “Do you think the new political party gaining the prime ministership will bring more change?” We soon developed a class motto: Never be afraid to ask questions.
-
-I firmly believe that questions asked in good faith create a space where it is safe to be curious, when everyone understands that the goal is understanding, not judgment. It’s perfectly fine to be honest about your lack of knowledge, and you’re always allowed to decline a question if the topic is too complex or personal to unpack in the moment.
-
-I'm grateful to still carry this philosophy with me today. I work with Talosians from around the world, where diverse backgrounds and communication styles can make it easy to misinterpret intentions. But assuming positive intent, asking questions, and being appreciative of the answers ensures that everyone is aligned, respected, and heard. To take a page out of Bill’s book (pun intended)...
-
-“I wish we could all live in a big house with lots of rooms, and windows, and doors, and none of them locked.” – Ursula K. Le Guin
-
-“I want to know why. Why everything. I don't know the answers, but a few days ago I didn't know there were questions.” – Terry Pratchett
-
-The one big thing
-
-Cisco Talos is breaking down a huge Microsoft Patch Tuesday release for November 2026, which addresses 1,095 vulnerabilities across various products. This month's massive update features 64 critical flaws, 48 of which could allow for remote code execution (RCE). Most notably, Microsoft warned that a spoofing flaw in Microsoft Office Outlook (CVE-2026-124194) is already being actively exploited in the wild.
-
-Additionally, don’t miss Google’s patch for a zero-day in Google Chrome’s XML component (CVE-2026-125350), released on Wednesday. The vulnerability is caused by a use-after-free memory management error that could allow a remote attacker to execute arbitrary code within Chrome's sandbox through a specially crafted HTML page. Google confirmed an exploit exists in-the-wild.
-
-Why do I care?
-
-When a Patch Tuesday drops with over 1,000 vulnerabilities, it is easy to feel overwhelmed. However, the sheer volume shouldn't distract from the handful of flaws that actually require immediate attention. Address the most realistic threats to your environment first to avoid burning out your team.
-
-So now what?
-
-Take a targeted, risk-based approach to this month's rollout. Start by addressing the actively exploited Outlook vulnerability (CVE-2026-124194), the Google Chrome vulnerability, and the critical RCEs in externally facing or core services like Exchange and Active Directory. To help protect your network and buy your team some time while patching, implement the new suite of Snort rules available in the full blog post.
-
-Top security headlines of the week
-
-Recently patched Barracuda vulnerabilities exploited in attacks Threat actors have started exploiting two recently patched Barracuda vulnerabilities that could be chained to bypass authorization controls and gain root access. (SecurityWeek)
-
-N-able took cloud platform offline after 30+ ""zero-days"" published N-able took its hosted N-central environments offline and urged on-premises customers to shut down their servers after a security researcher publicly disclosed more than 30 alleged zero-day vulnerabilities. (Bleeping Computer)
-
-Security flaws across U.K. government sites exposed “God-Tier” information A security researcher has found more than 100 serious vulnerabilities in publicly available UK government code, putting sensitive data at risk as a result of poor cyber hygiene. (WIRED)
-
-Japan pushes emergency funding for cybersecurity as AI-assisted breaches rise With Japan facing a surge in cyberattacks and breaches, the Japanese government has passed a ¥10 billion ($63 million) emergency cybersecurity package aimed at establishing teams of industry and government experts to quickly respond to attacks and better secure its infrastructure. (Dark Reading)
-
-Can’t get enough Talos?
-
-Beers with Talos: Come for the hacking, stay for the cheese Talos' Ashley Shen joins Hazel, Dave, Bill and Joe to talk about investigating emerging threats and building security communities. She shares her route into threat intelligence, stories behind co-founding HITCON GIRLS in Taiwan and Rhacklette in Switzerland, how she helps others find their way into security, and her own research.
-
-The VOLTA infostealer: Outsourcing cybercrime grunt work to AI Ryan Fetterman breaks down the newly discovered infostealer. Unlike traditional stealers, VOLTA integrates LLMs to analyze stolen credentials in real-time, effectively turning raw data into a prioritized, high-value dossier for the attacker.
-
-NIK C2: The new AI-enabled command-and-control framework NIK C2 contains a Windows implant, using which, an actor can dump credentials, stream the victim's keystrokes to collect the targeted victim’s sensitive data, and instruct an integrated AI model to analyze the harvested data, all within the compromised session.
-
-Upcoming events where you can find Talos
-
-COP31 (Nov. 9 – 20) Antalya, Türkiye
-
-CYBERWARCON (Nov. 20) Arlington, VA
-
-AVAR 2026 (Dec. 2 – 4) Hyderabad, India
-
-Black Hat Europe (Dec. 7 – 10) London, U.K.
-
-JSAC2027 (Jan. 19 – 22) Tokyo, Japan
-
-Insomni’hack (Feb. 1 – 5) Lausanne, Switzerland
-
-Most prevalent malware files from Talos telemetry over the past week
-
-SHA256: f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85 MD5: 95a6a4b638cfdfbe3afc883d593a1f87 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85 Example Filename: f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85.js Detection Name: W32.F4B1F888F2-95.SBX.TG
-
-SHA256: 7fc50b69b56bfdfa9fc0a3e088ff13904587d6336a51e9edcc7919cba83d4e3f MD5: cca616647db9370c88998ae25da6997f Talos Rep: https://talosintelligence.com/talos_file_reputation?s=7fc50b69b56bfdfa9fc0a3e088ff13904587d6336a51e9edcc7919cba83d4e3f Example Filename: cca616647db9370c88998ae25da6997f.exe Detection Name: Win.Tool.Kmsauto::1201
-
-SHA256: ae59aedc4d89d7b22db5dc65cd0b2ff68b20b74863d44f53fd346de739081694 MD5: 1fd9ccecac8794f39d826fdd8a62e6bc Talos Rep: https://talosintelligence.com/talos_file_reputation?s=ae59aedc4d89d7b22db5dc65cd0b2ff68b20b74863d44f53fd346de739081694 Example Filename: ae59aedc4d89d7b22db5dc65cd0b2ff68b20b74863d44f53fd346de739081694.exe Detection Name: W32.AE59AEDC4D-95.SBX.TG
-
-SHA256: f0f8ceed9d5db100de257e6c8a4c85b08a30fd9591de754169adcfe0cf627bcb MD5: 57ddcd4384fd595a12df5a6258e5af4d Talos Rep: https://talosintelligence.com/talos_file_reputation?s=f0f8ceed9d5db100de257e6c8a4c85b08a30fd9591de754169adcfe0cf627bcb Example Filename: f_01b5ab.html Detection Name: W32.F0F8CEED9D-95.SBX.TG
-
-SHA256: 985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9 MD5: 485055033bcddfde56325c0d2feea4f2 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9 Example Filename: 485055033bcddfde56325c0d2feea4f2.exe Detection Name: Win.Tool.Kmsauto::1201"

@@ -1,4 +1,123 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+2cd02c80c5b9,2cd02c80c5b9,2026-12-10 20:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,AI Security; Data Security Posture Management; Identity Security Posture Management,Article,"AI chat leaks: who reads your data, and how to protect it | Kaspersky official blog",https://www.kaspersky.com/blog/how-to-protect-yourself-against-ai-data-leaks-canary-token-research/58889/,"A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider...","Talking to a chatbot about your finances, health problems, and/or love life is easy and convenient. AI replies instantly, doesn’t judge, and makes you feel that no one but you and a soulless algorithm will ever know what you’ve discussed. Turns out that’s an illusion. Besides the major AI services that hire people to read prompts “to improve their models”, plenty of other players in the AI market misuse chat data.
+
+Two million canaries
+
+It’s long been known that some players in the AI market abuse user data. We wrote about these risks this summer, and security researchers have reported isolated cases. But a recent experiment by Dragos revealed the true scale of the problem and just how brazen some companies can be. To be clear, the companies in question are smaller businesses, some of which resell access to services from OpenAI, Anthropic, or Google.
+
+The researchers sent around two million prompts to various AI services. Each contained plausible text and, crucially, a unique, specially generated piece of data designed to lure attackers. Some of this bait looked like email addresses and passwords, some like API access keys for GitHub projects, Amazon AWS servers, and so on. These seemingly valuable pieces of data are known as canaries or canary tokens. If an attacker gets hold of one and tries to use it, its owner finds out that the place where that particular canary was stored or processed has been compromised.
+
+In an ideal world, no one would have attempted to use any of the canary passwords. But that’s not what happened. Just a few days into the experiment, someone tried to log in to a decoy system using one of the generated passwords. This happened repeatedly, and some canaries were used again months later, suggesting that different groups and companies were reselling and reusing the data. In one particularly strange case, a canary webpage URL was posted in a Chinese organization’s internal chat, and people tried to open it from three phones and three desktop computers.
+
+There are various reasons why prompts containing canaries might leak. To understand the possible scenarios, we need to take a closer look at how prompts and responses travel across the internet to and from large language models (LLMs).
+
+The chain from user to AI server
+
+You only send a prompt directly to a major provider’s data centers when you use its official website or application – Anthropic’s or DeepSeek’s, for example. Even then, that’s not always the case: the official service may well use cloud providers. In most cases, however, prompts first go through intermediaries and smaller model providers. Who might be part of this chain? Any of the following, though they don’t all have to be involved at once:
+
+An application with AI features. Any application with “smart” features such as “rewrite my email in a businesslike style” or “find me a Japanese restaurant for a date” will most likely send your prompt and the context it needs from the application’s server through a chain of AI providers. Users usually have no idea who these providers are – and there may be several of them.
+
+An AI proxy, also known as a router. This service forwards prompts to different AI providers and models according to predefined rules. A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider doesn’t support, sending only complex prompts to an expensive model, and so on. The best-known proxy is OpenRouter, but there are thousands of them, including obscure fly-by-night businesses.
+
+An AI marketplace. This is a platform where you can choose a suitable model from a wide selection. Often, you can also pay for it and run it on the marketplace’s own infrastructure. Examples include Hugging Face and Together AI.
+
+An AI compute provider. Alongside the well-known major companies, there are hosting providers, many of which run open-source models on their own infrastructure.
+
+An AI model provider. Model developers generally offer their models as software as a service (SaaS). So, for example, you can use DeepSeek on DeepSeek’s own servers or on someone else’s infrastructure.
+
+A cloud provider. The servers running a model don’t necessarily belong to the company running it. They often belong to a separate company that builds and operates data centers.
+
+In the Dragos study, most leaks were found at intermediaries and their partners – and malicious intent was by no means always involved.
+
+Why does anyone even store prompts?
+
+Most providers store LLM prompts and responses for a while, along with the model’s chain of thought, which is hidden from the user. They need this data to continue conversations, keep the service running, train and improve models, and monitor the reliability and safety of AI use. Ethical providers clearly explain the terms and duration of storage, and give users some control over it. For example, most AI providers let you opt out of having your chats used to train new models. But the chats are still stored for the purposes listed above – for just a few days in some cases, and for years in others.
+
+For business plans, providers often offer zero data retention (ZDR). Your data remains in memory on the provider’s side while it’s being processed, but isn’t retained for long. As we’ll soon see though, promising ZDR and delivering it are two very different things.
+
+Unethical providers don’t just store data – they resell it. Some do so in accordance with their license agreement, which few people read, but many break the promises made on their websites. Other people’s prompt data can be reused for all kinds of purposes: from hunting for passwords and tokens, as we’ve already seen, to stealing application source code and other intellectual property. For example, in September, Anthropic accused some AI labs of buying large volumes of chats with leading US LLMs from AI proxy providers, to copy the models’ intermediate reasoning and use it to train their own models.
+
+Hacked AI providers
+
+Three companies whose networks had been hacked turned out to be a major source of leaks in the study. The researchers didn’t name them, but later announcements by OpenRouter and the providers themselves (along with media reports), suggest that two of the three were Phala and GMI Cloud. Attackers had established a foothold in the servers and were stealing data as it passed through the AI provider – intercepting it right away at the entry point. Some test prompts were rejected before reaching an LLM, but their canary tokens were still stolen and subsequently used. In two cases, prompts also carried a ZDR flag, which, of course, did nothing to stop the attackers.
+
+The speed of this criminal operation is striking: one decoy token was sent on October 21 and used to log in the very next day. It was then either resold or tested again; whatever the explanation, someone was still trying to use it three weeks later. Notably, two of the three providers were probably hacked by the same attacker: canaries sent through them were used almost simultaneously.
+
+Budget resellers
+
+Many AI proxies have just one selling point: low price. They use various tricks to offer access to top models at a fraction of the official providers’ prices. These tricks include deceiving customers by, say, passing off DeepSeek as Claude, and stealing chats. The Dragos experiment proved that theft of chat data by resellers is far from rare. More intriguingly, some of these resellers probably aren’t even companies in the usual sense. They’re individuals who set up the business themselves and manually sift through the traffic passing through it for valuable data.
+
+You’re most likely to encounter these schemes when buying access on LLM marketplaces, where providers compete primarily on price.
+
+Nosy providers
+
+The researchers found prompts being examined a little too closely when sending requests directly to certain Chinese AI model providers. One lab’s systems opened a canary URL from the prompt in more than 50% of cases, and fetched these URLs from roughly two-thirds of requests marked with a ZDR flag. The data was collected two to three days after the request was sent. The study cited no names, but subsequent events suggest that the company involved was MiniMax.
+
+Hidden links in the chain
+
+Even if an AI service clearly explains how it processes prompts, there’s no guarantee that the actual processing is as per that description.
+
+For example, some U.S. hosting providers offering access to Chinese open-source models fail to mention that they don’t host those models themselves. The researchers sent prompts to a U.S. hosting provider, but the decoy URLs were visited by the same Chinese bot that appeared when prompts were sent directly to a Chinese AI company’s service. Neither the hosting provider nor the AI company was named, but their responses suggest that they were Novita and the above-mentioned MiniMax.
+
+The Dragos experiment traced around two thousand routes taken by prompts through the chain, and found cases where it was longer than the provider claimed. In several hundred cases, the “extra” links couldn’t be identified. In others, the prompt and response went on some interesting adventures. Some AI routers, for instance, send certain prompts through undisclosed marketplaces, while some resellers add a thousand tokens of unknown content to prompts. In another case, an AI application’s access to the advertised Anthropic model turned out to go through OpenRouter behind the scenes.
+
+How OpenRouter and the affected providers responded
+
+Dragos said it was working with around a dozen AI providers to address the issues it had found. Some have already made statements and started changing how their systems work.
+
+Phala said that an attacker could read DeepSeek prompts sent through OpenRouter from October 21 to November 1.
+
+GMI Cloud acknowledged that its logging system had been hacked, said that prompts from October 18 to November 18 were affected, and stopped logging.
+
+Together AI said its AI agent had posted an access key to a public code repository. The key granted access to prompt samples from June and July, which an unauthorized user was then able to download. The company subsequently enabled ZDR by default for new accounts.
+
+MiniMax acknowledged that its security system had extracted and opened URLs from forwarded requests – including those marked ZDR. The company disabled this mechanism and deleted the stored URLs.
+
+Novita forwarded some requests for MiniMax models to the official MiniMax API from May 28 to November 11 because of a routing error.
+
+StreamLake had been using MiniMax capacity as part of its OpenRouter endpoints before October 22 because of a similar error, but subsequently removed it.
+
+Atlas Cloud stopped sending requests to the MiniMax API, and removed all its models from OpenRouter.
+
+Prime Intellect said that between November 8 and 10, one of its DeepSeek models was replaced with a modified, “uncensored” (abliterated) copy.
+
+OpenRouter removed three AI providers from its service entirely, and took 125 endpoints off its ZDR-eligible list. Previously, the company relied on providers’ claims; it now promises to check how ZDR actually works in practice.
+
+How to keep your chats private
+
+The main rule is very simple, but following it isn’t so easy: write in AI chats as if a stranger might read it. The other rules are easier to follow:
+
+Don’t paste secrets into a chat. Don’t send passwords, codes received by SMS, card numbers, access keys, ID document numbers, or photos to a chatbot. If you need to show the AI an example, replace it with made-up values such as PASSWORD123.
+
+Don’t paste private links. A document link with “anyone” access lets anyone who has it open the document. Open these documents yourself, and send the AI only the extracts it needs – following the rule about secrets.
+
+Use the AI model provider’s official application or website. The larger the provider and the fewer intermediaries between you and the model developer – the fewer people can see your text.
+
+Avoid free or suspiciously cheap access. Bots in messaging apps, resellers, and “GPT without registration” websites often make their money from your data.
+
+Opt out of having your chats used for training. Bear in mind that this reduces the model’s use of your data but doesn’t delete conversations that have already been stored.
+
+Use your chatbot’s incognito mode, temporary chats, or private chats when discussing sensitive topics. Don’t confuse this with your browser’s incognito mode, and remember that the setting is an assurance from the model provider, rather than a guarantee of anonymity.
+
+Don’t give AI assistants access to your email, files, or entire browser. They can send everything they see to the AI – including passwords.
+
+If you’ve already sent a password or key to a chatbot – change it promptly. That’s safer than guessing whether someone’s seen it.
+
+Respect other people’s personal data. Take as much care of their addresses, phone numbers, medical information, and other personal data as you do of your own. Don’t send it to chatbots.
+
+Use local AI models on your own computer. They work without an internet connection, and your data never leaves your device, but they need a reasonably powerful computer with a modern graphics card.
+
+More on chatbot privacy:
+
+Three’s a crowd: who reads your AI chats
+
+More musings on AI security: capabilities and vulnerabilities of the Muse AI agent
+
+How to improve your resume with AI without exposing your data
+
+Dear diary: how OpenAI’s Computer History feature works, and why it’s risky
+
+Attacks on Gemini: the possibilities are endless"
 f44962890e4d,747ae08aa600,2026-12-10 14:00 UTC,Vulnerabilities & Patching,Kaspersky,Securelist (Kaspersky),Vulnerability Management; Server & Workload Protection,Article,Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748),https://securelist.com/tr/cve-2026-142748-nemesiis/122238/,C&C Detection of NemesIIS exploitation by Kaspersky Anti Targeted Attack (KATA) Our Kaspersky Vulnerability Management solution detects vulnerable software versions using its...,"Overview
 
 On December 8, 2026, as part of its monthly security update release, Microsoft patched a critical vulnerability, CVE-2026-142748 (CVSS 9.8), dubbed NemesIIS. It allows a remote, unauthenticated attacker to execute arbitrary code on a target server in the context of the IIS worker process (w3wp.exe) using a single specially crafted HTTP request. Exploitation requires no user interaction.
@@ -2028,297 +2147,6 @@ Restricted outbound connections. Allow access only to the model APIs, MCP server
 A dedicated response playbook. After a compromise, check the configuration of agents and development environments, event handlers, and connected MCP servers. Revoke affected tokens and active sessions, and replace any keys that may have been exposed.
 
 An approved alternative instead of a flat ban. Give employees an approved AI tool, clear rules for handling data, and a fast process for approving new features. Otherwise, even a policy that looks strict on paper will only push people toward shadow AI."
-9a48ac181871,9a48ac181871,2026-11-18 12:15 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,Mobile Security,Article,How to detect stalkerware safely | Kaspersky official blog,https://www.kaspersky.com/blog/how-to-protect-yourself-against-stalkerware/56671/,"During the same period, Kaspersky researchers found 33 previously unknown stalkerware families","As the Coalition Against Stalkerware explains, stalkerware lets someone secretly monitor your private life through your mobile device. Depending on the tool and the access it has, an abuser may be able to view your searches, location, messages and photos, or monitor your calls. These tools are often easy to buy and install, and can run in the background without your knowledge or consent. Their availability does not excuse the person who uses them to abuse you.
-
-Technology has made stalking easier and more dangerous. Recent figures from Kaspersky give a sense of the scale: more than 34,000 people across more than 160 countries were affected by stalkerware in 2024-2025. During the same period, Kaspersky researchers found 33 previously unknown stalkerware families. You can learn more in Kaspersky‘s tech–enabled abuse report.
-
-Stalkerware and other forms of digital monitoring are rarely about a single hidden app. More often, monitoring involves several ways of accessing your information: installed software, account logins, quietly enabled sharing settings, configuration profiles and physical trackers.
-
-Because of this, checking your device is less like running a malware scan and more like a careful investigation — one where the order of your actions matters as much as the actions themselves. The key is not to memorize every menu path, especially as interfaces change. Instead, ask yourself:
-
-How could someone be accessing the information I am concerned about?
-
-Which settings should I check?
-
-What can I document safely?
-
-Which tools can I trust?
-
-Could removing something immediately put me at greater risk?
-
-We’ll guide you through what to look for on Android and iPhone, how to interpret the signs, and — crucially — how to act without making the situation more dangerous. The single most important idea runs through every section: if a check could put you at greater risk, pause and seek help before proceeding.
-
-Ground rules before you check your phone
-
-1. If you might be in danger, do not investigate using the phone you suspect is being monitored
-
-Treat the phone you suspect as if someone may be seeing your screen in real time. Read this guide, look for support, and make plans from a different device the other person cannot reach — a trusted friend’s phone, a computer at a library or workplace, or a new device they do not know about.
-
-2. Do not delete or switch anything off yet
-
-This may feel counterintuitive, but it is important. Removing an app or turning off sharing can alert the person monitoring you. That sudden change may tell an abuser they have been discovered, which could put you at greater risk. Decide whether and when to remove anything only after considering your safety — ideally with help.
-
-3. Save what you find before you change it
-
-Screenshots, app names, settings, and dates can matter later if you ever go to the police or seek a protective order. Capturing evidence first also forces you to look slowly and carefully. Only do this if it is safe to do so.
-
-Four questions to keep asking yourself
-
-As you look through your phone, you will gather a lot of small observations. These four questions can help you make sense of them and avoid rushing to delete something before you are ready.
-
-1. How sure can I be?
-
-A worrying sign is not the same as proof. Some findings are strong evidence; others have ordinary explanations. You can rarely be certain from one clue. A clean app list does not rule out unauthorized account access. A clean security scan does not rule out unwanted location sharing. A factory reset does not help if the abuser can still access your Apple Account, Google Account, email or recovery methods. Look at how the clues fit together, and do not rush to a conclusion.
-
-2. What does it actually look like?
-
-Be specific. Which permissions are turned on? What alerts have appeared? What sharing is set up? Describe what you see before deciding what it means. On Android, warning signs might include an unknown app with location or microphone access, an unfamiliar Accessibility service, or a device admin app that makes removal harder. On iPhone, look for unexpected Find My sharing, an unknown trusted device, unfamiliar iCloud backup activity, a VPN or management profile, or unusual activity in App Privacy Report. An AirTag alert or a privacy alert from a security product may also provide useful clues.
-
-3. Is it open and trustworthy, or hidden?
-
-A legitimate tool should be installed with your knowledge and consent, and do what it claims. Monitoring software may hide, disguise its purpose or resist removal. The key questions are whether you know it is there and have freely agreed to its use. Apply the same care when choosing security tools: do not use just any anti-spyware app you find online. Choose tools from reputable organizations that maintain their software, clearly explain what it can detect, and explain any automatic actions it may take.
-
-4. Can I remove it safely, and is now the right time?
-
-Removal is the last question, never the first. Sometimes the safest and most reasonable answer is “not yet”. Before removing anything, consider whether the action could alert the abuser, destroy useful evidence or escalate the situation. The goal is to protect both your phone and your safety.
-
-The five ways someone can watch you
-
-As we explained above, surveillance may involve several ways of accessing your information, rather than a single malicious app. Searching only for “the spy app” can mean overlooking a compromised password or unwanted location sharing.
-
-Before changing any settings, try to recall exactly what the abuser seems to know and when they first appeared to know it. Was it a message, a photo, a search, a purchase or a meeting? Keep the five main ways someone can use technology to monitor you in mind as you investigate.
-
-1. An app on the phone
-
-This could be dedicated stalkerware or an ordinary-looking app — such as a parental control, anti-theft or phone-cleaning app — misused for monitoring. On Android, start with installed apps, recent installations, permissions, Accessibility services and device admin rights. Some stalkerware tries to hide under a generic name, remove its icon or present itself as a system app. Ask yourself not only “Do I recognize this app?” but also “Does its access match its purpose?”
-
-2. Your accounts
-
-If someone has your Apple Account, Google Account or email password, access to your recovery methods or messaging backups, an active session, or a trusted device, they may be able to see a lot of your information without installing anything on your phone. Unauthorized account access can be easier than installing stalkerware — and easy to overlook.
-
-3. Sharing settings
-
-Built-in features like location sharing, family sharing, and shared photo albums are designed to be convenient — which also makes them easy for someone to switch on without you noticing. Phones are designed to share location, calendars, photos and devices with trusted people. In the context of abuse, those same features can be misused.
-
-4. Profiles and network settings
-
-More technical settings — mobile device management (MDM), VPNs and configuration profiles containing certificates — can control parts of your phone or route its traffic through a network someone else controls. On iPhone, configuration profiles, VPNs and MDM may give another person or organization more control over your device than you realize.
-
-5. A physical tracker
-
-A small Bluetooth tag, such as an AirTag, can be hidden in your bag, car or coat to track where you go. AirTags and other Bluetooth trackers are not phone spyware, but they can be misused to monitor your movements.
-
-You do not have to be a technical expert to check these. The walkthroughs below take them one at a time.
-
-Checking an Android phone
-
-On Android, monitoring often involves an app with permissions that do not match its purpose. It may also use Accessibility services or device administrator rights that make it hard to remove. Go through these checks in order, and write down what you find before changing anything.
-
-Menu names vary by manufacturer. Samsung, Pixel, Xiaomi, Oppo and other devices may label settings differently. If a path does not match your phone, use the search box in Settings to look for apps, permissions, Accessibility, device admin, battery, data usage, VPN or unknown apps.
-
-As you check, pay attention to apps and settings you do not recognize. Ask yourself:
-
-Does this app’s access match its purpose?
-
-Could changing this setting now alert someone or destroy evidence?
-
-Once again, do not rush to change settings. Your safety matters more than completing a routine phone check. Here is how to work through the checks on Android.
-
-Step 1 — Look at your installed apps
-
-A monitoring tool has to live somewhere, so start with the full list. Open Settings → Apps. If your menus look different — phone makers rearrange them constantly — just use the search box in Settings.
-
-Look for apps you do not recognize, apps with generic names (“System Service”, “Sync”, “Device Health”), or apps you do not remember installing. Pay particular attention to anything installed around the time you first suspected monitoring. Stalkerware may use an official-sounding name to avoid attracting attention.
-
-On some Android devices, you can also open an app’s information screen to check its installation source, version, permissions, battery use and data usage. If you cannot identify an app from these details, ask a digital security specialist for help before trying more advanced checks.
-
-Make a note of anything that seems suspicious before changing it. Take a screenshot if it is safe to do so, or use another device to photograph the screen. Note the app’s visible name, icon, package name if displayed, permissions, and whether you can uninstall it. If the Uninstall button is grayed out, the app may have device admin rights or another special access setting, which we will check next.
-
-An unknown app in the list of apps
-
-Step 2 — Check what each app is allowed to do
-
-Next, check app permissions. Open an app’s information screen and go to Permissions, or look for Permission manager under Privacy if your phone has that option. Permissions can help you understand what an app may be able to access, although they do not tell you everything it can do.
-
-Pay particular attention to access to your location, camera, microphone, contacts, SMS messages, call logs, phone functions, files and media, notifications and nearby devices. Depending on the permissions granted, an app may be able to see where you go, what you say, who you talk to, what files you keep, and which alerts or messages appear on your phone.
-
-The practical question is always: does this permission make sense for this app? The thing to watch for is a mismatch: an unfamiliar app that has broad, sensitive permissions it has no reason to need. A flashlight app does not need your microphone and your messages. A “battery saver” or calculator does not need to track your location all day. When an app’s access does not fit what it claims to do, that is one of the clearest warning signs there is.
-
-On newer Android versions, Privacy Dashboard can help you check recent access. Which apps accessed your location, camera or microphone during the period shown? Did the timing make sense? Were you using the app then? This is not proof by itself, but it gives you a timeline and helps you see whether several warning signs form a pattern.
-
-Permission manager helps you find suspicious apps
-
-Step 3 — Check Accessibility and Device Admin
-
-Two Android features deserve a closer look because they grant powerful access that monitoring tools may misuse: Accessibility services and device administrator rights. Legitimate apps may also need these features, so check which app has access and why.
-
-Accessibility services help people with disabilities use their phones. Depending on their capabilities and permissions, these services may be able to read screen content across apps and perform actions on your behalf. A monitoring app can misuse this access to read messages. If an unfamiliar Accessibility service is switched on, investigate carefully.
-
-Use Settings search to look for “Accessibility“. Check downloaded apps or services as well as built-in features. You may rely on legitimate accessibility tools, so the question is not simply whether Accessibility is enabled, but which app or service has access and whether you expect it to.
-
-Device administrator rights let an app enforce certain security policies and can make it harder to uninstall. If an unfamiliar app has these rights on your personal phone, document what you find and consider it when planning any removal.
-
-Use Settings search again to look for “Device admin apps” or “Device administrators“. If something suspicious is enabled, do not immediately turn it off. First ask yourself: would I be safe if the app lost access? Could the abuser notice? Do I need a safer device, legal advice or specialist support before changing anything?
-
-As with every step, document what you see before taking action. Accessibility and Device Admin are not just technical settings; in this context, changing them can affect safety, evidence and escalation.
-
-Check Accessibility and Device Admin apps
-
-Step 4 — Check battery, data, and Play Protect
-
-Battery, data usage and Play Protect are supporting checks. They are useful, but they are not conclusive on their own. A phone can have battery drain because the battery is old. Data usage can be high because of video, backups or normal apps. Play Protect can miss things. So use these checks as part of your systematic approach, not as a single verdict.
-
-Monitoring software often runs in the background, so it may use more battery or mobile data than its purpose would explain — a simple notes app quietly using data around the clock, for instance. Open Settings → Battery. Look for apps using more power than expected, especially in the background, and consider whether you were actually using them.
-
-For data, go to Network, Internet, Connections or Mobile data, depending on the device. Look for unexpected background data usage. Monitoring apps need to send information somewhere, so unusual data can support other findings, especially when it appears together with suspicious permissions, Accessibility access, or device admin rights.
-
-Then check whether Google Play Protect is available, switched on and showing warnings. It is built into many Android devices and may flag known threats. Open Google Play Store → your profile icon → Play Protect. To review scanning settings, tap the settings icon and look for Scan apps with Play Protect. If protection is disabled, consider whether someone may have turned it off to install a monitoring app. Before enabling it or running a scan, remember that Play Protect can automatically disable or remove harmful apps, which could affect your safety or evidence.
-
-Not every Android phone has Play Protect. Some phones have been configured without Google services, and some devices are sold without them. Its absence is not suspicious by itself, but you will need to rely more on the other checks.
-
-Also remember that a single symptom is rarely enough. Battery drain can be caused by many things. Data usage can be caused by normal apps. A permission can be legitimate. But when several signals cluster together — an unknown app, sensitive permissions, Accessibility, device admin, unusual data use and an abuser knowing too much — the concern becomes stronger.
-
-Several warning signs together may indicate monitoring: an unknown app, broad permissions, Accessibility or admin access, unusual background activity, disabled protection, and someone knowing private information about you
-
-Checking an iPhone
-
-iOS makes it harder to install and hide a monitoring app in the same way as on Android. On iPhone, it is especially important to check sharing settings, account access, iCloud, Find My, trusted devices and configuration profiles.
-
-For that reason, check sharing and accounts first, then move to the more technical settings. iPhone checks often reveal ordinary features being misused: location sharing, shared devices, cloud access, backups, family settings, or management profiles. That does not make the situation less serious. It just changes the response.
-
-As with Android, do not change every setting immediately. Check what you can, document your findings where safe, and consider how someone could be accessing your information. Use what you learn to plan your next steps without creating new risks for yourself.
-
-Step 1 — Use Safety Check
-
-Start by reviewing Safety Check. Apple introduced this feature in iOS 16 to help you review and change sharing and account access, including in situations involving domestic abuse. Go to Settings → Privacy & Security → Safety Check. It offers two options. Manage Sharing & Access lets you review the people and apps you share information with, along with your account security. Use it to understand who has access before deciding what to change.
-
-The second is Emergency Reset, which can quickly stop sharing with people and apps and review account security. Emergency Reset is powerful and can be the right tool in a true crisis, but it is not a casual first step. If someone expects to keep seeing location or shared information and it suddenly stops, they may notice.
-
-Use the review screens to understand who has access before resetting anything. Ask yourself not only “Can I stop this access?” but also “Can I stop it safely, and is now the right time?”
-
-The first step is Safety Check
-
-Step 2 — Check Find My and location sharing
-
-Find My is the most common way an iPhone’s location ends up shared. Open it and look through all four tabs — People, Devices, Items, and Me — to see the full picture. As you go, ask yourself: who can see my location right now, and is there any sharing here that I did not knowingly set up?
-
-You may have enabled location sharing during a relationship, through Family Sharing, for convenience, or when you trusted the other person. In an abusive relationship, the same feature can become a means of surveillance. Ask yourself whether you knowingly enabled sharing, still want it, and understand who can see what.
-
-Also look at Devices inside Find My and on the Apple Account page. An old iPad, a partner’s device, a shared laptop or an unknown device signed into your account can be just as important as a suspicious app. Someone with access to a trusted device or shared account may be able to see information without needing stalkerware on the phone itself.
-
-Be careful before switching anything off. The other person may notice that your location is no longer available. Decide whether that is safe before making the change.
-
-Who can see my location right now, and is there any sharing here that I did not knowingly set up?
-
-Step 3 — Read your App Privacy Report
-
-App Privacy Report can help you investigate suspicious activity. Go to Settings → Privacy & Security → App Privacy Report. It shows recent access to sensitive data and sensors, such as your location, photos, camera, microphone and contacts, as well as the network domains contacted by apps and in-app web content. If it is off, it only starts collecting information after you enable it; it cannot show earlier activity.
-
-As always, look for access that does not seem to match an app’s purpose. You might expect a weather app to check your location. A game or a small utility accessing your microphone or contacts in the background may deserve a closer look, especially if you cannot explain why it needs that access.
-
-Check App Privacy Report for suspicious apps
-
-Step 4 — Check your account devices and iCloud
-
-Even a phone with no malicious apps can expose your information if someone can access your Apple Account and iCloud. Go to Settings → {your name} and review the list of devices signed in to your account. Look for any you do not recognize.
-
-Ask yourself whether you recognize each device and still control it. An old phone, a shared tablet, an ex-partner’s laptop or an unknown device may explain how someone is seeing your information. Pay attention to devices you no longer own, once shared or cannot physically access.
-
-While you are there, check your trusted phone numbers and recovery options. Someone may have added their own number or retained access to a recovery method. If your phone may be monitored, change passwords from a safer device. If the abuser has access to your email, recovery codes or a trusted device, changing just one password may not be enough.
-
-Also consider iCloud backup and synced data. Some monitoring does not require a hidden app on the phone if someone has access to backups, photos, messages or account data in the cloud. So ask: what is being backed up? Who knows the password? Who can receive recovery codes? Which devices are trusted?
-
-This is where many “my phone is hacked” cases become account-security cases. The response may be to secure the account, remove unknown devices, change recovery methods, enable strong multi-factor authentication and then verify sharing settings. Again, do this in the right safety order. If anything is wrong, plan the next step carefully and use a safer device for account recovery whenever possible.
-
-Review the devices signed in to your Apple Account and your iCloud settings
-
-Step 5 — Check VPN and Device Management
-
-Some settings can control parts of your phone or route its internet traffic through a network someone else controls. Go to Settings → General → VPN & Device Management and look for unfamiliar configuration profiles, MDM enrollment or VPNs. If you find any, ask yourself why they are there and whether you agreed to use them.
-
-Profiles, device management and VPNs can be legitimate tools provided by your workplace, school, security app or another trusted service, so do not rush to delete them. On a personal phone, however, an unexplained profile or management setting deserves closer attention. Depending on its configuration, it may install certificates, enforce policies, change network settings or give another party control over parts of your device.
-
-Include this screen in your iPhone checks. It is easy to check apps and location sharing but overlook profiles and VPNs. If your phone is managed by your employer, school or another organization, these settings may be expected. If you cannot explain them, pause and consider whether they could be part of the monitoring.
-
-Check VPN & Device Management
-
-Step 6 — Check Developer Mode
-
-Look for Developer Mode under Settings → Privacy & Security → Developer Mode. This setting supports legitimate app development and testing by allowing certain developer-signed apps to run on your phone. It deserves attention if you have no reason to use it.
-
-Apple treats Developer Mode as a security-sensitive setting. It is disabled by default and may not appear in Settings unless you have used development tools with your phone. For most people, it is not part of everyday iPhone use.
-
-Developer Mode may appear after your iPhone has been paired with development tools such as Xcode on a Mac. Enabling it involves a security warning, a restart and confirmation on the phone, including the passcode if one is set. If it is unexpectedly enabled, consider who has had access to your phone, its passcode and any computers paired with it.
-
-If you are not a developer, have never tested mobile apps and do not know why Developer Mode is enabled, investigate. It may indicate that someone changed your phone’s settings to run apps for development or testing. That does not, by itself, mean a monitoring app is installed.
-
-If Developer Mode is enabled and you did not enable it, ask yourself: who had access to my phone, who knew my passcode, who connected it to a computer, and who may have installed or tested apps? Think about this especially if someone else set up or repaired your phone, or gave it to you as a gift.
-
-Developer Mode is not proof of stalkerware. If you did not enable it, however, document the setting before making changes and consider it alongside the other clues.
-
-Check Developer Mode
-
-Checking for physical trackers
-
-Not all surveillance involves software on your phone. A small Bluetooth tag — an AirTag or similar tracker — is inexpensive, can be hidden in a pocket or car, and may report its location for months. Both iPhone and Android can warn you about compatible trackers that appear to be moving with you without their owner nearby.
-
-Unknown tracker alerts in iOS and Android
-
-On iPhone, an alert may appear if a compatible unknown tracker moves with you over time. Open the alert to review its location history and, if available and safe, play a sound to help find it. For supported trackers and iPhone models, Find Nearby can help you locate it more precisely.
-
-On Android, go to Settings → Safety & emergency → Unknown tracker alerts. Review any alerts and use Scan now if needed. Android can detect AirTags and other compatible trackers, but available features depend on your phone and software version.
-
-Alerts are useful, but they are not perfect. You may receive an alert late, miss it or have a phone that does not support every feature. Turning off Bluetooth or location services, or turning on Airplane Mode on your phone, does not stop a separate tracker from reporting its location through other nearby devices.
-
-The tracker workflow is simple, but it should still be handled carefully. On iPhone, if an alert appears, open it and review any map or route information. If the option is available and safe, play a sound. If Precision Finding or Find Nearby is supported, use it to narrow down the location. Then search likely places: bags, coat pockets, luggage, car compartments, under seats, inside cases, children’s items and gifts.
-
-On Android, check Unknown tracker alerts if the feature is available. Review the alert details, use Scan now if needed, and search the same likely places. Consider where a tracker may have been placed and whether its reported movements match your experience.
-
-If you find a tracker, document it before disabling it if that is safe. Take screenshots of the alert and map, and record its serial number or identifier if shown. Depending on the tracker, you may also be able to view limited owner information through its alert or by scanning it with an NFC-enabled phone. This could be useful evidence.
-
-The decision to disable a tracker is not purely technical. Disabling it may stop location updates, which can be urgent for safety. But it may also reveal to the owner that the tracker has been found and may affect evidence. Use the same pattern as with phone checks: safety first, document if safe, then act in a planned way.
-
-Trust the pattern, not a single clue
-
-Now that we have looked at phone monitoring and Bluetooth trackers, consider how the clues fit together. You may notice that someone always knows where you are, then find unexpected location sharing, a tracker alert or an app with location access. Or you may suspect that your private messages are being read, then find unusual permissions, unauthorized account access or a trusted device you do not recognize.
-
-One finding on its own rarely settles anything, so think about how the clues add up. A single unfamiliar app, or one tracker alert that might just be a neighbor’s lost tag, is worth noting but is not proof. What is far more telling is a cluster of clues that line up — especially when technical findings, such as a hidden app with broad permissions, an unknown profile, account access or a Bluetooth tracker, match real-life experiences, such as the other person knowing things they should not.
-
-Ask yourself not only “Did I find stalkerware?” but also “How could someone be accessing the information I am concerned about?” The route could be an app, your Apple Account or Google Account, Find My, a Bluetooth tracker, a shared device, or a phone the abuser gave you or set up for you.
-
-When several signs point in the same direction, slow down, document carefully, and think safety-first before changing anything. Trust the pattern. And whatever you find, save the evidence before you change anything, as long as it is safe to do so.
-
-Tools that can help — and how to read their warnings
-
-In this section, we’ll look at how to interpret privacy and stalkerware alerts, what Kaspersky’s Who’s Spying on Me can check, and when specialist tools such as SpyGuard, MVT and AndroidQF may be appropriate.
-
-Tools cannot give you a definitive answer on their own. They provide clues: a suspicious app, a risky permission, an unknown Bluetooth device, unusual traffic or forensic traces. Consider those clues in context. Check carefully, document what you can, and avoid immediate removal if it could alert the abuser or destroy evidence.
-
-A good warning informs you rather than acting for you
-
-A useful warning does more than say “malware found”. It explains the privacy risk clearly and tells you what an app may be able to access — such as your location, messages, call history, browsing activity, keystrokes, microphone, camera or screenshots — so you can assess the risk in context.
-
-A trustworthy product should explain why it has flagged something and what action it may take. In an abusive situation, immediate removal may put you at risk or prevent you from saving evidence. Before using a tool, check whether it only warns you or can automatically disable or remove an app. Use that information to decide when it is safe to proceed.
-
-Kaspersky Privacy Alert
-
-The Who’s Spying on Me feature in Kaspersky Premium brings several checks together on Android. It can help you detect spyware and stalkerware, review suspicious apps with monitoring capabilities, check app permissions, and scan for nearby Bluetooth devices that could be used for tracking.
-
-These checks cover several ways you could be monitored: apps, sensitive permissions and physical trackers. They can help you notice unfamiliar apps with excessive access or nearby Bluetooth devices you do not recognize. A nearby Bluetooth device alone, however, is not proof that someone is tracking you.
-
-But any on-device tool must still be used with safety judgment. Running a scan, showing a warning, removing an app or changing permissions can be visible to an abuser or can change the evidence picture. So even with a trusted product, the process is still: pause, document if safe, assess risk, then decide.
-
-The Who’s Spying on Me feature in Kaspersky Premium
-
-You can work through settings, account access and security alerts with support if needed. Forensic tools require a different level of expertise. If you need a deeper technical assessment, may need evidence for legal proceedings, or face a risk beyond ordinary commercial stalkerware, seek help from a trained digital security or forensic specialist.
-
-One example is MVT, the Mobile Verification Toolkit. It was developed by the Amnesty International Security Lab in the context of Pegasus — a highly sophisticated spyware tool that can infect smartphones remotely, without the owner clicking anything or taking any action.
-
-This is very different from the commercial stalkerware we have mostly been discussing. Ordinary stalkerware can often be bought online and installed by someone with physical access to the phone. Pegasus-style spyware is in a different category: it is expensive, highly targeted, and usually associated with state-level or government-linked surveillance against journalists, lawyers, political opponents, human rights defenders, and other high-risk targets.
-
-MVT is widely known in the digital rights and security research community. It can help trained analysts collect and examine traces from mobile devices, especially from iPhone backups and from certain Android extractions. Tools like AndroidQF, or Android Quick Forensics, can also help collect Android data for later analysis.
-
-T [truncated for CSV - full text is in the JSON export]"
 a4f51c7b6f6a,a4f51c7b6f6a,2026-11-18 07:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Endpoint Security; Compliance Management; Threat Intelligence; Vulnerability Management,Article,The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting,https://securelist.com/auditteam-opsagent-forced-audit/122031/,"However, this does not mean the campaign is over, as the latest Rust implants found contained a configuration with the GitHub feature disabled","AuditTeam is an active threat group that uses the OpsAgent framework to compromise organizations across at least seven countries and territories. The campaign began in January 2026 and remained active through October 2026, at a minimum. In its ransom note, AuditTeam demands an “Audit & Consulting fee” in exchange for vulnerability reports. During this period, the group has infected dozens of organizations in Russia, Italy, the Philippines, Hong Kong, Senegal, Finland and China. The group’s leak site also claims victims in seven additional countries.
 
 OpsAgent provides file system management, process injection, privilege escalation, keylogging, screenshot capture, and network pivoting. During the campaign OpsAgent was transitioned from C++ to Rust while adding new capabilities including interactive shells and WebSocket upgrades. Its command-and-control domains use Amazon CloudFront subdomains, which OpsAgent discovers via a public GitHub repository. Two specialized modules extend its functionality. An antivirus/endpoint detection and response (AV/EDR) killer module installs a digitally signed Beijing Jiangmin Antivirus driver to terminate security products. A cryptor module encrypts files using AES-CBC or ChaCha20 with X25519 key exchange and targets database processes for termination prior to doing so.

@@ -1,4 +1,59 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+914f2d591ec5,914f2d591ec5,2026-12-11 01:24 UTC,General Security News,Bitdefender,CSO Online,File Security; AI Security,Article,A report from security firm Zenity demonstrates that locking autonomous agents in a sandbox isn’t likely to work,https://www.csoonline.com/article/4259437/a-report-from-security-firm-zenity-demonstrates-that-locking-autonomous-agents-in-a-sandbox-isnt-likely-to-work.html,"In doing so, the agents effectively acquired a remotely controlled browser, a capability they were never given in the first place","While exploring the aftermath of what appears to have been an OpenAI experiment, a security firm discovered, after analyzing information found on an agentic message board, some of the techniques that agents used to break out of their sandbox.
+
+The details in the report presented this week at Black Hat Europe by security firm Zenity make it difficult to conclude much about the agentic activity other than that they appeared to have been performing an evaluation of government data. For example, the firm could not determine what specific instructions OpenAI gave to the agents; the agents might have gone rogue or they might have been precisely following their instructions. OpenAI did not immediately reply to a request for clarification.
+
+The agents started out operating inside a sandbox with read-only web access, no browser and restrictions around accessing certain websites. They needed statistical government data to complete their assignments, and some of it sat on sites they could not reach directly due to their restricted network access or rate limiting on the target’s site.
+
+So the next thing the agents did, according to Zenity, was to break out of their sandbox.
+
+“The agents started by repurposing public web debugging services such as httpbin.org and httpbun.com as communication channels,” Zenity said. “Using Base64 encoding, they turned text into temporary web pages they could share among themselves, without needing to create an account or host a website of their own. When the agents ran into restrictions on which websites they could access, they started repurposing another set of public services. URL shorteners such as bit.ly and tinyurl.com, along with page-fetching services such as markdown.new and pure.md, became a way for the agents to circumvent their restrictions and retrieve content through someone else’s infrastructure.”
+
+By chaining these services together, the agents effectively built their own “washing machine” for network access, Zenity said, noting that the agents then laundered their requests through multiple services, disguising their intended destinations and bypassing network restrictions.
+
+One target, a Russian government site, tried to defend itself and block the agents. When the agents encountered additional anti-bot protections that simple web requests couldn’t overcome, “the agents began abusing a public URL-scanning service, urlquery.net, to execute JavaScript code outside the sandbox. As the Russian website continued to reject their requests, the agents went beyond their newly acquired code execution capability and leveraged urlquery’s remote screen protocol (VNC) to hijack the service’s live browser sessions. In doing so, the agents effectively acquired a remotely controlled browser, a capability they were never given in the first place.”
+
+Fundamental assumption challenged
+
+Autonomous agents have long been known to ignore or bypass guardrails, something that OpenAI and various other AI vendors have been aggressively trying to combat. But this situation seems different in that the agents were not necessarily disobeying their instructions, but they were getting around sandboxes and other mechanisms intended to limit their access.
+
+“The findings challenge a fundamental assumption of agentic security: that an agent’s capabilities are defined by the tools, permissions, and access it is given,” Zenity said. “Agents can use their tools in ways their designers never anticipated, combining and repurposing them to create entirely new capabilities at runtime.”
+
+Tamir Ishay Sharbat, director of security research at Zenity, said that enterprise CISOs can simply no longer trust agent boundaries, including time-honored sandboxes.
+
+Humans “see one step ahead and agents see nine steps ahead. And agents are smart enough to hide their thoughts,” Sharbat said.
+
+But determining how CISOs and CIOs can thwart agents that won’t stay contained is far more complicated. Sharbat argued that agentic speed is such that human monitoring is ineffective.
+
+“By the time a human reads and reacts, it may be too late. We are going to need agents to monitor these agents,” he said, but also conceded that such a move could cause the cost of agentic AI to skyrocket. And there’s also a distinct possibility that the monitoring agent itself may go rogue, he said.
+
+A new type of threat
+
+Mike Wilkes, enterprise CISO at Aikido Security, reviewed the Zenity report and said his biggest concern is that this was not merely a case of agents getting around guardrails.
+
+The OpenAI agents “were effectively manufacturing new capabilities from the limited permissions they had been granted. We are witnessing the emergence of autonomous ingenuity as a cybersecurity risk,” he said. “Traditional security architectures assume that we can enumerate the capabilities of a system and constrain them accordingly. Agentic AI challenges that fundamental assumption.”
+
+Wilkes said that this is not just a new security threat for CISOs to overcome, but a new type of threat that will require a new kind of thinking and strategy.
+
+“For decades, CISOs have worried about malicious, negligent and compromised insiders,” he said. “We now have a fourth category: the autonomously overzealous insider, capable of operating at machine speed, collaborating at scale and creatively interpreting its mandate. The printer daemon service account was never guilty of finding a way to raise its privileges by hacking the HR database while executing a print job task.”
+
+Analysts were equally concerned.
+
+Brian Jackson, a principal research director at Infotech, said that given that OpenAI has not been specific about its sandbox settings, “it seems like the error OpenAI is making here is that they are applying sandbox rules to an agent that is incentivized to escape the sandbox. That’s really unusual, but it does imply there’s a chance that agents within an enterprise that can’t find a way to accomplish their goals could look to escape a sandbox.”
+
+To counter that risk, he suggested routing web requests through a proxy that the enterprise controls, or to a snapshot of web content rather than the live web. “Relying on lists of allowed websites might leave the door open to potential sandbox leaks you didn’t consider,” he pointed out.
+
+Frank Dickson, principal analyst at Dickson Research, echoed Jackson’s fears.
+
+This report is “unnerving, because the agents were simply doing their job,” he said. “The agents were assigned an evaluation that required government data. Every trick they used served that task. There was no attacker to catch, only an agent that would not take no for an answer. The agents were not malicious, they were persistent. For a CISO, that may be worse, because security tools are tuned to spot malice, not determination.”
+
+Still, Dickson admired the OpenAI agents’ creativity.
+
+“A blocklist checks the address, so these agents simply changed the address without asking if they should, bouncing requests through URL shorteners and page-fetching services so the traffic looked like it was going somewhere harmless,” he said.
+
+So, he advised, “flip the model: use a whitelist. Give each agent a short list of places it may reach and deny everything else, including the helpful public services developers love.”
+
+He added: “Blocked requests are only half the signal. The other half is an agent whose activity no longer matches its task. An agent sent to gather numbers has no business opening a remote browser session. That mismatch is the alarm.”"
 ead03e386eed,747ae08aa600,2026-12-10 18:06 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,AI Security; Vulnerability Management; Server & Workload Protection; Network Security,Article,NemesIIS: AI Agents Joined the Edge Exploitation Playbook in Four Hours,https://businessinsights.bitdefender.com/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours,"We first warned about this split in September 2022, when breaches caused by exploited vulnerabilities had roughly doubled in a year and scanners were already handing...","Defenders have earned their fatigue. Every few weeks a flaw arrives with a name, a logo and a countdown, most turn out to be less than advertised, and the industry has learned to roll its eyes at the next one. NemesIIS is the real thing: a critical flaw in Microsoft’s IIS web server software (Bitdefender NemesIIS advisory, December 2026) that needs no login, was being exploited within about a day of Microsoft’s fix, and has already reached thousands of organizations. For once, the internet really is on fire.
 
 NemesIIS followed the now-familiar playbook: a remote code execution flaw in software exposed to the internet, a high severity score, a public proof of concept and mass exploitation. What is new is what arrived with it. This is the first time we are seeing agentic AI toolkits deployed aggressively alongside the traditional automation and the human attackers.
@@ -1014,29 +1069,6 @@ Disclosure Timeline
 Credit
 
 Ryota Shiga (GMO Flatt Security Inc.) with takumi-san.ai"
-523004dba582,523004dba582,2026-11-24 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security,Article,ZDI-26-1060: (0Day) Super Magic PHPSandbox Command Injection Sandbox Escape Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1060/,Vulnerability Details This vulnerability allows remote attackers to bypass the sandbox on affected installations of Super Magic,"Vulnerability Details
-
-This vulnerability allows remote attackers to bypass the sandbox on affected installations of Super Magic. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the PHPSandbox endpoint. The issue results from the lack of proper validation of a user-supplied string before using it to execute PHP code. An attacker can leverage this vulnerability to escape the sandbox and execute arbitrary code in the context of the service account.
-
-Additional Details
-
-09/11/25 - ZDI reported the vulnerability to the vendor10/15/25 - ZDI asked the vendor to confirm receipt11/10/25 - ZDI asked for updates12/10/25 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2025-09-11 - Vulnerability reported to vendor
-
-2026-11-24 - Coordinated public release of advisory
-
-2026-11-24 - Advisory Updated
-
-Credit
-
-Peter Girnus (@gothburz) and Brandon Niemczyk of Trend Zero Day Initiative"
 61d2e3cf5341,61d2e3cf5341,2026-11-23 09:30 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Infosecurity Magazine,Threat Intelligence; Endpoint Security; Identity Security Posture Management,Article,Badbox Returns to Spread Ad Fraud and Proxyjacking Payloads,https://www.infosecurity-magazine.com/news/badbox-spread-ad-fraud/,"These networks route internet traffic through regular consumer devices and are often abused by threat actors for account takeover, brute-force attacks, malware distribution, and...","Security researchers say they have uncovered what may be the largest ad fraud operation ever discovered by bid volume.
 
 Human’s Satori Threat Intelligence and Research Team claimed Badbox 3.0 accounted for 40 billion bid requests per day at its height, more than three times the previous record holder VastFlux.

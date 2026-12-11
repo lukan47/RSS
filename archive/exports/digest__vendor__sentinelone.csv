@@ -1121,69 +1121,6 @@ About Elastic Security Labs
 Elastic Security Labs is the threat intelligence branch of Elastic Security dedicated to creating positive change in the threat landscape. Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then integrates that research with the built-in detection and response capabilities of Elastic Security.
 
 Follow Elastic Security Labs on X (formerly Twitter) @elasticseclabs, and check out our research."
-c79b418edd84,c79b418edd84,2026-12-07 12:08 UTC,General Security News,SentinelOne,CSO Online,AI Security; Identity Security Posture Management,Article,A new cryptography clock starts ticking as AI labs accelerate post-quantum shift,https://www.csoonline.com/article/4257312/a-new-cryptography-clock-starts-ticking-as-ai-labs-accelerate-post-quantum-shift.html,"In a joint statement, OpenAI and Anthropic said that their researchers found the weaknesses separately while testing unreleased models","Enterprises are now facing two competing clocks for post-quantum cryptography. One is the government timeline, which gives many organizations until around 2030 to complete migration from vulnerable cryptographic systems.
-
-The other emerged this week, as OpenAI, Anthropic, Google, Microsoft, and Cloudflare advanced their own deadlines after warnings that AI systems are beginning to uncover weaknesses in some forms of traditional cryptography. Increasingly, it is the second clock that may matter most.
-
-In a joint statement, OpenAI and Anthropic said that their researchers found the weaknesses separately while testing unreleased models. The statement did not name the algorithms affected.
-
-“The weaknesses are in the underlying mathematics and have always existed,” the companies said, adding that the findings do not affect NIST’s post-quantum standards and are not an immediate threat to the public.
-
-Browser makers, certificate authorities, cloud providers and AI labs have set cryptographic deadlines for 2027 in the five days since the NSA warned that AI companies had found weaknesses in some widely used cryptography, years ahead of most government timelines.
-
-Executive Order 14412, signed in June, gives US federal agencies until December 31, 2030, to move their most sensitive systems to post-quantum encryption, and until December 31, 2031, for authentication.
-
-The 2027 clock
-
-The two labs are moving well ahead of the 2030 deadline. They said they are “aggressively bringing forward the migration of our own systems from several years out to the first half of 2027,” with critical systems finishing earlier.
-
-The first hard deadline for everyone else lands in March. Google said on December 3 that Chrome will stop trusting certificate authority keys that use ECDSA P-256 from March 15, 2027, and show a full-page warning on sites whose certificates chain to them. Microsoft said a day later that Edge and apps built on WebView2 will follow on the same date.
-
-Cloudflare, too, said it will be fully post-quantum by the end of 2027 and will require critical vendors to use post-quantum cryptography by then.
-
-“Earlier this year, we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027,” Cloudflare said in the statement.
-
-Nicholas DiCola, chief AI security and customers officer at Zero Networks, said the larger near-term risk lies in authentication.
-
-“Encryption doesn’t only keep secrets. It’s how systems prove who they are: signatures on software updates, certificates, identity tokens, firmware,” he said. “If that layer weakens, the damage looks like a ‘trusted’ update that isn’t, or a valid-looking identity that isn’t valid.”
-
-Governments split on the clock
-
-Australia’s Signals Directorate said in a blog post that frontier AI systems are “now also showing they can find weaknesses in some traditional asymmetric cryptography.” It told Australian organizations to have a refined post-quantum transition plan by the end of 2026, and asked vendors to deliver post-quantum capability through updates to products already in use.
-
-Germany’s BSI said it sees “no immediate and widespread threat,” but urged high-risk applications to migrate as early as possible and warned that further AI advances could force quantum-based schedules to be shortened substantially. Its national guideline targets the end of 2030 for high-risk systems.
-
-The UK’s NCSC has kept its existing migration milestones of 2028, 2031 and 2035.
-
-India’s CERT-In was more specific. Its critical-severity advisory on Dec. 4 told website operators, hosting providers and certificate authorities to check their certificate chains for ECDSA P-256 keys and move server keys away from P-256, citing Chrome’s announcement among its references.
-
-Which clock to follow
-
-Sakshi Grover, research director for IDC Asia/Pacific cybersecurity services, said the labs’ and Cloudflare’s dates show the pace is possible but do not fit most enterprises, and that the executive order covers only specified federal systems. She advised CISOs to set milestones by exposure and replacement time.
-
-“Use 2029 as a planning benchmark for broad migration, informed by Google’s target, then set earlier dates wherever a specific dependency demands them,” she said.
-
-Many enterprises have yet to begin. More than half of the 297 security leaders in a Gartner survey earlier this year had not started any post-quantum work. Only 14% of respondents to IDC’s October Data Security and Privacy Survey said they were prepared, Grover said.
-
-“Organizations that treat 2030 as the starting point will likely run out of time,” Grover added.
-
-The NSA warning “indicates that AI-powered cryptoanalysis is shrinking the runway CIOs have had to address postquantum cryptography,” Gartner analysts wrote in a Dec. 3 research note. They advised clients to deploy ML-KEM across their estates by 2030 and ML-DSA by 2032.
-
-What remains unknown
-
-No government or company has said which algorithms are affected. Cryptographer Filippo Valsorda argued last week that the NSA’s advisory points to 256-bit curves such as P-256, X25519 and Ed25519. None of the agencies or labs has confirmed that reading.
-
-The labs acknowledged they may not be alone. “AI is advancing quickly, and American labs are not the only research labs,” their statement said.
-
-Joe Chen, CTO of Trellix, said the gap shapes the response.
-
-“The agencies haven’t named the algorithms involved, so organizations must be able to replace any of them fast,” he said. “That starts with engineering teams knowing every place their systems use cryptography, because you can’t replace what you can’t find.”
-
-“Keeping attack methods confidential may reduce immediate misuse, but it also limits defenders’ ability to determine whether their systems are affected,” Grover said.
-
-She urged CISOs to ask suppliers for evidence of their cryptographic inventory, migration progress and ability to update affected products.
-
-“The labs’ screening should inform the risk assessment, not close it,” she said."
 44c1c07fffa6,8e517314db9f,2026-12-07 07:29 UTC,General Security News,SentinelOne,Google News: Trellix,Endpoint Security,Article,Top 10 Best Antivirus Software for Startups in 2027,https://news.google.com/rss/articles/CBMibEFVX3lxTE03SHJUNGEyVE1fTG92Z0R0SmFoMUFpV0ZGZmExOXFiRDFPeFY3LVM0SzNuTEpDa3Y0YWtMR2hqQ250Mk5qYmtiOTFLMDlXcEJQRDRlM3FQdllCYlJLS2xhdjJRNC04T0lURThrQtIBbEFVX3lxTE03SHJUNGEyVE1fTG92Z0R0SmFoMUFpV0ZGZmExOXFiRDFPeFY3LVM0SzNuTEpDa3Y0YWtMR2hqQ250Mk5qYmtiOTFLMDlXcEJQRDRlM3FQdllCYlJLS2xhdjJRNC04T0lURThrQg?oc=5,,
 39f46134f886,39f46134f886,2026-12-04 18:30 UTC,General Security News,SentinelOne,SentinelOne Blog,AI Security; Threat Intelligence; Endpoint Security; Vulnerability Management,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/,Bans Ransomware Payments The FBI has launched the “Countershift” campaign to help organizations counter AI-enabled cyberattacks and to build operational resilience,"The Good | FBI Launches Countershift, Court Jails “The Com” Leader & U.K. Bans Ransomware Payments
 
@@ -4078,4 +4015,3 @@ About LABScon
 This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
 
 Keep up with all the latest on LABScon here."
-d26507a7ff64,d26507a7ff64,2026-11-11 00:00 UTC,General Security News,SentinelOne,OpenAI Blog,N/A,Article,JioStar’s chief architect on AI discovery at 500M-user scale,https://openai.com/index/jiostar-vijay-seshadri,,
