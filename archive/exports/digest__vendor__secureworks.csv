@@ -1,4 +1,149 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+afd003f731ac,afd003f731ac,2026-12-11 09:00 UTC,General Security News,Secureworks,Tenable Blog,AI Security; Compliance Management,Article,"How critical infrastructure organizations can withstand, contain, and recover from AI-based threats",https://www.tenable.com/blog/securing-critical-infrastructure-agentic-ai-otcc-nist-cisa,CISA recently warned of the threat to critical infrastructure from attackers’ use of malicious agentic-AI frameworks at machine speed,"CISA recently warned of the threat to critical infrastructure from attackers’ use of malicious agentic-AI frameworks at machine speed. A key to protect themselves, according to a new OTCC report, is to move beyond prevention and rely on a proactive exposure management strategy to operationalize guidance from CISA, NIST, and other regulators and industry standards bodies.
+
+Key takeaways
+
+Attackers are already using AI to target OT systems. CISA’s Nov. 30 alert on malicious agentic offensive frameworks underscores the urgency of the OTCC’s Nov. 17 report, “The Missing Pillar of AI Security,” showing that machine-speed reconnaissance and exploitation can outpace traditional industrial defenses.
+
+You need to complement your prevention strategy with resilience efforts. Developed with input from Tenable, an OTCC founding member, the report outlines 18 recommendations for policymakers and government leaders across three pillars: strengthening OT baselines, enabling AI-driven OT defense and governance, and enhancing disruption recovery.
+
+Federal agencies have issued guidance that recognizes the new threats OT systems face. OTCC’s pillars align directly with CISA’s 2025–2026 OT zero trust, secure connectivity, and AI-in-OT guidance, as well as NIST’s draft Cyber AI Profile (NIST IR 8596), which maps AI cybersecurity onto NIST’s CSF 2.0 through a “secure, defend, and thwart” framework.
+
+Attack paths now cross IT and OT environments. Compromised IT identities, shadow AI, or misconfigured agents can create direct attack paths to industrial controllers, so operators need unified visibility, segmentation-boundary monitoring, and risk prioritization across their entire converged attack surface.
+
+Operational technology (OT) operators now must defend their systems against AI-boosted cyber attacks. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) recently issued a federal alert, “Defending Against Malicious Use of Agentic Offensive Frameworks,” warning defenders that cyber threat actors are actively leveraging agentic AI frameworks to accelerate reconnaissance, vulnerability discovery, and exploitation, as well as data exfiltration across federal agencies, state and local governments, and critical infrastructure.
+
+Industrial environments with legacy controllers and high-availability processes face serious threats from adversaries that operate at machine speed and can outpace traditional security controls before human teams even triage an alert.
+
+Yet, for all the attention U.S. policymakers have devoted to AI safety, the national strategy has focused overwhelmingly on securing the frontier AI models themselves while overlooking the resilience of the physical systems that power our energy grids, water utilities, manufacturing plants, transportation networks, and other essential services.
+
+On Nov. 17, the Operational Technology Cybersecurity Coalition (OTCC) released a landmark report, “The Missing Pillar of AI Security: Critical Infrastructure Resilience,” calling on the U.S. Congress and the current administration to close this gap. As a founding member of the OTCC, Tenable continues to collaborate with our coalition partners to move beyond prevention and reactive security – our critical infrastructure must withstand, contain, and recover from AI-accelerated cyber attacks.
+
+Tenable and OTCC’s shared commitment to securing critical national infrastructure
+
+Tenable has worked with fellow industry leaders, policymakers, and critical infrastructure operators across sectors for more than 20 years to advocate for open, interoperable, consensus-based standards that reduce regulatory fragmentation and strengthen critical infrastructure resilience worldwide.
+
+No single vendor or siloed point tool can protect OT environments on its own. It requires shared intelligence, comprehensive asset visibility, practical policy frameworks that reflect the realities of industrial environments, and a unified approach to managing cyber risk across converged IT and OT networks. OTCC’s latest report, developed through roundtables with government, industry, and cybersecurity experts, embodies that collaborative mission.
+
+Three pillars for critical infrastructure resilience
+
+“The Missing Pillar of AI Security: Critical Infrastructure Resilience” lays out 18 concrete recommendations for policy makers and the current administration across three core areas:
+
+Strengthening baseline cybersecurity: Establish practical, secure-by-design expectations; strengthen protections for legacy OT systems that can no longer be patched on an IT schedule; close regulatory gaps without adding compliance fragmentation; and expand hands-on support for resource-constrained smaller operators.
+
+Enabling AI cyber defenses in OT environments: Develop a dedicated AI governance framework tailored to OT environments, formal governance and testing standards for AI tools and AI agents, and long-term operator access to AI-enabled defensive capabilities.
+
+Enhancing resilience in times of disruption: Fund the Cyber Response and Recovery Fund, reconstitute the Cyber Safety Review Board (CSRB), and strengthen cross-sector incident coordination so essential services can bounce back rapidly when a compromise occurs.
+
+How OTCC connects CISA and NIST cyber AI guidance to OT security
+
+OTCC’s recommendations build directly on a rapidly maturing wave of federal guidance designed to help operators modernize without creating siloed compliance programs:
+
+CISA’s 2025–2026 OT and AI guidance: Over the past year, CISA and its federal partners have laid down clear technical building blocks via publications, including “Principles for the Secure Integration of Artificial Intelligence in Operational Technology” (December 2025), “Secure Connectivity Principles for Operational Technology” (January 2026), and “Adapting Zero Trust Principles to Operational Technology” (April 2026). Together, they reinforce that to secure their OT systems, critical infrastructure organizations should rely on continuous asset visibility, zones-and-conduits segmentation, and compensating controls, not on disruptive IT-style patching mandates.
+
+The National Institute of Standards and Technology’s (NIST) Cyber AI Profile (NIST IR 8596): Rather than inventing a brand-new compliance regime, NIST’s preliminary draft “Cybersecurity Framework Profile for Artificial Intelligence” layers AI-specific outcomes directly onto the “NIST Cybersecurity Framework (CSF) 2.0” across three focus areas:
+
+Secure, which focuses on securing AI system components.
+
+Defend, which focuses on conducting AI-enabled cyber defense.
+
+Thwart, which focuses on building resilience against AI-enabled cyber attacks.
+
+Because IT, cloud, identity, and OT domains are deeply converged and interconnected, an AI-accelerated attack rarely stays confined to one domain. A compromised IT identity, a misconfigured AI agent, or an exposed remote access pathway can quickly become a direct route to the plant floor. Teams can operationalize OTCC’s strategic pillars alongside CISA’s latest guidance and NIST’s “secure, defend, and thwart” through proactive exposure management across your entire converged attack surface.
+
+How Tenable supports OTCC and NIST IR 8596
+
+This matrix outlines how the Tenable One Exposure Management Platform maps directly to OTCC’s three pillars and NIST IR 8596’s focus areas, to help critical infrastructure operators build measurable resilience:
+
+OTCC report pillar
+
+NIST IR 8596 alignment
+
+Core challenge addressed
+
+Tenable solution and capabilities
+
+Pillar 1
+
+Strengthening baseline cybersecurity to counter AI-enabled threats
+
+Thwart
+
+Building resilience against AI-enabled attacks
+
+Legacy OT devices, shadow IT, and unpatchable industrial controllers create blind spots and viable attack paths into critical operations.
+
+Tenable One delivers unified visibility across OT, internet of things (IoT), and IT assets; exposure prioritization tied to operational criticality; real-time configuration change detection; and continuous monitoring, paired with attack path analysis capabilities to help security teams eliminate critical IT/OT attack paths before AI-powered attackers or agents can exploit them.
+
+Pillar 2
+
+Enabling AI-cyber defenses in OT environments
+
+Secure
+
+Securing AI system components
+
+Organizations face shadow AI, ungoverned AI agents, and toxic combinations where AI, identity, and infrastructure exposures intersect.
+
+Tenable One AI Exposure continuously discovers AI software, workloads, and agents across the enterprise, closes gaps across AI infrastructure and attack paths, and enforces AI governance guardrails to prevent data exposure and misuse without slowing innovation.
+
+Pillar 3
+
+Enhancing resilience in times of disruption
+
+Defend
+
+Conducting AI-enabled cyber defense
+
+Operators need AI-speed triage and recovery, but can’t risk unsupervised AI actions touching sensitive industrial networks.
+
+Tenable One OT Exposure Model Context Protocol (MCP) provides purpose-built, read-only-by-default connectivity with strict user-level permissions, explicit human prompting, and full audit logging, allowing defenders to safely query their global OT/IT security data with generative AI to accelerate investigations and response. Paired with Tenable One and Tenable Hexa AI, teams benefit from coordinated, human-in-the-loop remediation to contain and recover faster.
+
+Building resilience against agentic AI attacks with OTCC policy and exposure management
+
+As OTCC’s report concludes, “the window to build resilience before the next major AI-enabled cyberattack is narrowing, but it has not closed.” CISA’s latest warning on agentic offensive frameworks only underscores how quickly that window is closing.
+
+Securing the essential services our communities rely on demands both smart, harmonized policy from Washington and proactive exposure management from the operators on the front lines. Tenable remains committed to working alongside our fellow OTCC members, government partners, and critical infrastructure defenders to strengthen national cyber resilience.
+
+Please feel free to get in touch with our team to request more information about how Tenable One can accelerate your security program.
+
+Learn more
+
+OTCC report: The Missing Pillar of AI Security: Critical Infrastructure Resilience (November 2026)
+
+OTCC federal OT proposal: Know It. Control It. Contain It.: A Binding Operational Directive for OT Cybersecurity (October 2026)
+
+CISA alert: Defending Against Malicious Use of Agentic Offensive Frameworks (Nov. 30, 2026)
+
+CISA joint guidance: Adapting Zero Trust Principles to Operational Technology (April 2026)
+
+CISA guidance: Secure Connectivity Principles for Operational Technology (OT) (January 2026)
+
+CISA joint guidance: Principles for the Secure Integration of Artificial Intelligence in Operational Technology (December 2025)
+
+NIST community profile: NIST IR 8596: Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile) (preliminary draft)"
+172a4eee5033,172a4eee5033,2026-12-11 12:15 UTC,"Policy, Legal & Compliance",Secureworks,SecurityWeek,Endpoint Security; Threat Intelligence,Article,Authorities Dismantle Chaos Ransomware Infrastructure,https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/,German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation,"German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation.
+
+Likely active since February 2025, Chaos has been operating under the ransomware-as-a-service (RaaS) model, targeting high-profile organizations worldwide. It was also linked to attacks by the Iranian APT MuddyWater.
+
+The group came to light in mid-2025, after the BlackSuit ransomware was disrupted. It was formed by former BlackSuit and/or Royal ransomware members, who were previously part of the Quantum and Conti gangs.
+
+Mainly relying on social engineering for initial access, Chaos has been observed impersonating IT support personnel to persuade victims to provide remote access to their systems.
+
+Chaos affiliates have been employing double-extortion tactics, exfiltrating victims’ data before encrypting it, and threatening to leak the information publicly unless a ransom is paid.
+
+Earlier this week, German authorities announced that Chaos’ infrastructure was dismantled as part of an international law enforcement operation conducted in mid-November.
+
+Advertisement. Scroll to continue reading.
+
+The investigators seized four servers and nine domains, including the group’s leak and extortion sites on the dark web.
+
+Authorities in Ukraine conducted 66 simultaneous searches across multiple regions, arrested four suspected group members (aged 24 to 34), and seized computers, phones, bank cards, and approximately $370,000 and €20,000 in cash. At least three other suspects have been identified.
+
+Ukraine’s Prosecutor General’s Office says the Chaos group has at least 27 members in Ukraine, Kazakhstan, Russia, and other countries, and that more than 60 individuals are associated with the Chaos operations.
+
+German police have linked the ransomware gang to attacks on more than 670 victims worldwide, estimating it has made ransom demands of more than $500 million and has caused over $370 million in damages."
+fad1ea5c7c55,fad1ea5c7c55,2026-12-11 08:36 UTC,General Security News,Secureworks,Google News: Accenture,N/A,Article,Accenture to open Singapore cybersecurity center for critical infrastructure in mid-2027,https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHJnTHVDWXBhdVNTeURLZk9Fdi1rRFRrZE1QZHIzZWV3dzE2eElCXzVpSWJXV2ZvbVhrOTNLQXpjWVRFcUdZblhLb2lfZm5MZWFVMGNSYmNkUUFVV1dUY0FDRWxxMjAxRzVKdTQxZFZUVkNXOGJFVVVhS3NtMEVDMmZSeUMzTERjSVhoOEJrMlV3cE9VZE5sVVVjdTVjNkNSNlhkWEhCT2NoZ0NDTkNWcFpUOVNGblhXWjVpZ3hObGtLdw?oc=5,,
 178b6bd51dc2,178b6bd51dc2,2026-12-10 18:42 UTC,General Security News,Secureworks,Cato Networks Blog,Other/General,Article,What Post-Quantum Cryptography Reveals About Cato’s Architecture,https://www.catonetworks.com/blog/what-post-quantum-cryptography-reveals-about-catos-architecture/,"A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased years before the requirement emerged","AI is compressing the time between a technological innovation and the moment enterprises have to respond. Security requirements can change faster than the hardware refresh and patch cycles that govern much of enterprise infrastructure. A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased years before the requirement emerged.
 
 For Cato customers, modernization continues after deployment. As the Cato SASE Cloud evolves, the network they already rely on can gain new protections. The move to post-quantum cryptography (PQC) shows what that means when a security transition moves faster than the infrastructure lifecycle.
@@ -31,6 +176,55 @@ Enterprises have to make infrastructure decisions before they know what the next
 
 The post What Post-Quantum Cryptography Reveals About Cato’s Architecture appeared first on Cato Networks."
 4c71efc60249,4c71efc60249,2026-12-10 08:00 UTC,General Security News,Secureworks,OpenAI Blog,Other/General,Article,Reconstructing molecular structures with AI,https://openai.com/index/reconstructing-molecular-structures-with-ai,Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice,"Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work."
+2b658be8dad2,2b658be8dad2,2026-12-10 00:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Sophos Blogs,Endpoint Security; Identity Security Posture Management; Email and Collaboration Security; Vulnerability Management,Article,The State of Ransomware in Manufacturing and Production 2026,https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-manufacturing-and-production-2026,"Identity-based attacks rebounded as exploits fell Identity-based vectors, including malicious email, phishing, compromised credentials, and brute force attacks, initiated 77% of...","Identity-based attacks rebounded as exploits fell
+
+Identity-based vectors, including malicious email, phishing, compromised credentials, and brute force attacks, initiated 77% of attacks on manufacturing and production organizations, up from 66% in 2025. That ended two straight years of decline.
+
+Malicious email was the top technical root cause at 27%, followed by compromised credentials (23%). Exploited vulnerabilities fell to 21% from 32% last year, the sector’s lowest rate in four years. This downward trend in exploited vulnerabilities was seen across sectors but Sophos experts expect exploits to climb again.
+
+Exposed applications and systems were the most common environment where these attacks started (34%), followed by user devices (32%).
+
+65% of manufacturing and production victims said their ransomware attack was also their most significant identity attack, close to the 67% cross-sector rate featured in our State of Identity Security 2026 report earlier in the year.
+
+The sector least likely to blame its security tools
+
+Only 25% of manufacturing and production victims said their cybersecurity products and services could not stop the attack. That was the lowest share of any sector, down from 33% in 2025.
+
+Human error was the sector’s most common operational root cause. 39% said their team made a mistake or failed to follow processes properly, which was above the 35% cross-sector rate. Known and unknown security gaps followed closely at 37% each.
+
+Encryption rose as backups lagged
+
+51% of attacks on manufacturing and production succeeded in encrypting data, up from 40% in 2025 but still below the 56% cross-sector rate. Attacks that encrypted data and also stole it rose slightly to 17%. That raises the stakes for manufacturing and production organizations, which often hold valuable intellectual property.
+
+57% restored data from backups, the third-lowest rate of any sector (66% across all sectors). Only 20% of manufacturing and production organizations used more than one method to get their data back, the second-lowest rate of any sector. However, fewer paid to recover data: 43%, down from 51% in 2025.
+
+Manufacturing and production reduced payments down from the initial demand further than any other sector
+
+The median ransom demand for manufacturing and production was $585,000, down from $1.25 million in 2025 and below the $698,000 cross-sector median. The average (mean) demand was $3.38 million, which was above the $3.13 million cross-sector average. That average does not include outlier ransoms of $40 million or more.
+
+The median ransom payment also fell, to $579,250 from $1.03 million last year. 75% of manufacturing and production organizations that paid a ransom paid less than the initial demand, the highest rate of any sector and well above the 51% cross-sector rate. The median payment was 67% of the original demand, the deepest reduction of any sector.
+
+The report reveals the median amount of money manufacturing and production negotiated off their ransoms. Only one other sector had a larger absolute dollar reduction.
+
+Recovery costs stayed low, but stress ran high
+
+The average (mean) cost to recover from an attack, excluding any ransom paid, was $1.25 million, the lowest of any sector. The cross-sector average was $1.7 million.
+
+Recovery was also faster than average at 2.49 weeks, compared with 2.80 weeks across all sectors. But 47% of IT and cybersecurity teams reported more anxiety or stress about future attacks, versus 41% across all sectors.
+
+Early warnings did not stop encryption
+
+Almost all manufacturing and production victims of credential-based attacks had MFA enabled (97%), yet 57% still had data encrypted. Only 36% used passkeys, versus 51% across all sectors.
+
+Firewalls flagged 66% of attacks before the ransomware deployed. Even with that early warning, victims were encrypted 47% of the time.
+
+Controls in manufacturing and production are collecting the right signals, but they’re not connecting deeply enough with other tools to respond together. One of the report’s key recommendations is to adopt a defense system posture where identity, email, endpoint, and network controls respond as one.
+
+Read the report
+
+Manufacturing and production organizations are reducing ransoms at a higher rate than any other sector relative to demands. But more attacks are reaching encryption, and identity remains the main way in. Extending phishing-resistant MFA and connecting existing defenses are the highest-leverage places for manufacturing and production to invest.
+
+Download the free report for the full findings, sector comparisons, and recommendations."
 4ac5f63540a0,f653dee337ce,2026-12-10 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"December 10, 2026",https://docs.taegis.secureworks.com/release/notes/#3931-december-10-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
 
 3.9.27 (November 5, 2026)🔗
@@ -744,59 +938,6 @@ Features
 Sophos Endpoint Agent: Sophos Agent for macOS is now available for all XDR tenants. For more information, see So [truncated for CSV - full text is in the JSON export]"
 b9bd8553771e,b9bd8553771e,2026-12-09 12:42 UTC,Business & Industry News,Secureworks,Google News: WWT,N/A,Article,"TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",https://news.google.com/rss/articles/CBMiigJBVV95cUxQX181cDZjcFhTUVVkaGtrOHlHUEhGcVlfLWJ5NlJIc29UN2xlUDBJbHBTdUJkU0ZzcXNGbHdkNzJqZ1l4NmZWVkxjeXlUQXBPQkJiajctZEpGU0toQXZINnpWRUt6bTZER3JjZVpEem1DSXRWeHRwWWxzTGZCUFp6ZHE0eGNlSl96b3FNVk1PUFpBRGhuazFjV2xvUGRjREdIc2k2c201LUZLRWlSVnZUQnVpMlcxQWpraFotbUdQakYxVGlSbzB6WS1MYXhKc3BiUDd3d1lqVkdqYjVmYmFPbGdYNmNDQkVQclI1Y3FNVmduSm1QcUtHM2lRU1Q1NFJURnVjeUhkTzUyZw?oc=5,,
 f1d72bb18d27,f1d72bb18d27,2026-12-07 18:20 UTC,"Policy, Legal & Compliance",Secureworks,Dark Reading,Compliance Management,Article,Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk,https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk,,
-55b6cdeac6b9,55b6cdeac6b9,2026-12-05 22:58 UTC,"Policy, Legal & Compliance",Secureworks,The Hacker News,AI Security,Article,FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure,https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html,"Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U","Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
-
-The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.
-
-Much of the warning concerns ARTEX, an open-source AI penetration testing tool that attackers adopted within weeks of its July release.
-
-""ARTEX is one example of a broader shift toward SI-driven, largely automated cyberattacks,"" the bureau said, using its own label for the technology, Super Intelligence (SI).
-
-The advisory names no victims and gives no incident count. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has gone further: earlier this week, the agency said it had responded to incidents involving these frameworks at federal agencies, state and local governments, and critical infrastructure organizations.
-
-An agentic framework is attack software with a planner. The operator sets a goal, and the system splits it into steps, runs the tools, reads the results, and picks the next move, against many targets in parallel. In the campaigns documented so far, humans still chose the targets and oversaw the runs.
-
-ARTEX itself was pulled from GitHub on October 8 after reports of abuse. Copies kept spreading: a count of publicly exposed ARTEX consoles in crawl data from June 1 to November 24 found 8,427, of which 7,596 first appeared after the repository came down. Not every console is an attacker, since researchers and red teams run them too.
-
-The bureau first flagged ARTEX on November 13, in a FLASH alert that traced malicious use of the tool to at least August, across sectors that already included government.
-
-Today's public service announcement broadens the focus from one tool to the whole class, adds law enforcement to the list of targeted sectors, and updates the indicators and hardening advice that accompany it.
-
-CISA calls the tools agentic offensive frameworks (AOFs) and names five of them: ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI. ""As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States,"" the agency said in the official alert it circulated earlier this week, listing federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations among those affected.
-
-Numerous is as precise as the agency gets. The alert provides no count and does not distinguish attempts from actual break-ins. What it does say is that the frameworks change tempo, not technique: the same tactics, aimed at the same vulnerabilities, just faster and against more organizations at once.
-
-Microsoft said on October 21 that a China state-aligned group it tracks as Storm-0940 used ARTEX in the ConnectWise supply chain compromise. The group's AI agents attempted to sign in to more than 2,250 cloud tenants and took over ConnectWise application identities to access customer environments. In several of the attacks, the group went from first targeting an organization to privileged cloud access in under three hours.
-
-CrowdStrike, meanwhile, tied an October campaign by the China-based group Vapor Panda to the same tool. More than 200 organizations were targeted, including foreign ministries on several continents, and at nine of them the attackers got far enough to plant malware.
-
-The pattern is not only American. Late last week, Switzerland's National Cyber Security Center reported five confirmed attacks involving AI agents: break-ins in four, two targeting critical infrastructure operators, with no major disruption reported.
-
-Attackers running ARTEX also broke into European Commission systems that handle staff records, medical reimbursements, and translations. The intrusion was first detected on October 22.
-
-What Defenders Should Do
-
-The two agencies give overlapping advice:
-
-Shrink the attack surface: inventory what faces the internet, restrict admin interfaces, and move what you can behind Zero Trust access.
-
-Harden identity: least privilege for accounts and application permissions, phishing-resistant MFA, and regular review of service principal sign-ins.
-
-Patch the highest-risk flaws first, and segment networks so one break-in cannot reach everything.
-
-Put rate limits and alerts on high-impact business APIs, and flag bulk record access.
-
-Keep logs in a SIEM that attackers cannot tamper with, and watch for sudden bursts of automated activity.
-
-Decide in advance who may revoke credentials and isolate systems, automate those containment steps, and have humans review them afterward.
-
-Swap long-lived machine credentials for short-lived tokens, and block AI tools that read untrusted input from taking sensitive actions without human sign-off.
-
-The advisory's indicator list leans on behavior: bursts of reconnaissance traffic, rapid API querying, accounts created within seconds, the string artex turning up in user agents or account names, and password spraying against login endpoints.
-
-IC3 also publishes a STIX (JSON) attachment alongside the advisory. The FBI's published IP addresses come with a caution of their own: cloud addresses get reassigned, so check them against current telemetry before blocking.
-
-Organizations that find any of this are asked to report it to a local FBI field office or through IC3, with logs, artifacts, and impact details."
 378e098eb565,378e098eb565,2026-12-02 12:00 UTC,Vulnerabilities & Patching,Secureworks,CISA Advisories,Other/General,Article,Defense Critical Infrastructure Community Coordination Guide,https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide,"Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated...","Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.
 
 This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It outlines a practical, five-step framework that can help clarify shared dependencies and strengthen resilience:
@@ -812,7 +953,7 @@ Build resilience plans that document roles, escalation processes, fallback proce
 Exercise and validate plans through tabletop, functional and full-scale exercises.
 
 The guide supports an all-hazards approach to preparedness and emphasizes the importance of communication, mutual-aid agreements, coordinated planning and recurring exercises to help prepare for and recover from disruptions."
-2b981edc1816,2b981edc1816,2026-12-01 20:15 UTC,"Policy, Legal & Compliance",Secureworks,The Register Security,AI Security; Identity Security Posture Management; Threat Intelligence; Vulnerability Management,Article,"CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752,This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at...,"Crims with AI tools up their sleeves are able to add speed and scale to their attacks, according to a warning from the US Cybersecurity and Infrastructure Security Agency (CISA). And these attacks have been taking place against US assets. The security alert comes as both Canada’s and the UK’s governments disclosed cyberattacks involving suspected use of AI tools. America’s lead cyber-defense agency on Monday said that as of November, it had “observed and responded to numerous incidents” involving attackers using agentic offensive security frameworks to automate different stages of attacks targeting federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations. “CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns,” the federal agency said. CISA declined to share additional information about the cyberattacks, including how it responded to the incidents and who was responsible for them. While these AI tools don’t change the attackers’ techniques or the vulnerabilities they target, they do allow them to “operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued,” the security alert continued. It urged organizations to “immediately” take measures to reduce their exposure, including limiting internet-facing assets, applying software updates promptly and prioritizing the highest-risk vulnerabilities, using phishing-resistant multi-factor authentication (MFA), segmenting networks, and applying least-privilege permissions to accounts, roles, and the systems they can access. Agentic AI tools everywhere, all at once CISA’s latest alert follows multiple reports of AI-assisted intrusions over the past month, and in mid-November, the FBI said it had seen some attacks using ARTEX, an open source penetration-testing tool, sometimes reaching privileged access in under three hours. Around the same time, Amazon Threat Intelligence said its honeypot sensors detected two ARTEX campaigns between October 3 and November 5: one that allowed thieves to steal AI credentials at “industrial scale” to gain free access to models, and a second that generated deepfake videos to trick live selfie checks. In a separate November blog post, Amazon CISO CJ Moses said suspected Chinese spies used Cairn, another open source pentesting framework, to autonomously find a zero-day bug and break into university networks, carrying out multi-stage intrusions with no human assistance. This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at least 105 attacks, and managing to compromise, ""to varying degrees,"" at least 27 companies. Just last week, Microsoft said Chinese and North Korean state-sponsored hacking crews are among the groups using ARTEX in campaigns targeting cloud environments, financial institutions, and software supply chains, including ConnectWise Cloud Backup. Redmond listed Salt Typhoon - the Chinese group responsible for attacks on telcos AT&T and Verizon, US government systems, and the UK prime minister's aides - as one of several crews using the AI framework to streamline their intrusions. Over the weekend, the College Board, which runs the SAT and Advanced Placement exams, said miscreants likely used “sophisticated AI tools” to access systems used for account creation and financial aid applications, gaining unauthorized access to some users’ basic account information. The key thing for defenders to keep in mind is that these AI frameworks don’t change what attackers do - they simply speed up and scale the campaigns, according to Roman Sannikov, global research coordinator at iCounter, a cyber-risk intelligence firm. “With ARTEX, someone with limited skills can scan, exploit, steal credentials, and move through a network across multiple targets at the same time,” Sannikov said in an email to The Register. “It also lets attackers go after more organizations and not only focus on the big-game targets.” In addition to following CISA’s advice and limiting access to their own systems, organizations should also look beyond their own networks, he added. “Ask your key vendors whether they've seen ARTEX activity, how quickly they'd tell you, and which of your credentials or integrations they hold. Understanding this is critical,” Sannikov said. “Then agree in advance on how you'll communicate during an incident, set up out-of-band channels so you aren't relying on email or chat that may already be compromised,” he added. “Attackers don't need better techniques anymore. AI gives them more hands, and defenders need intelligence on that activity before it reaches their door - not after."" ®"
+d38ec51ad818,4b21be338921,2026-12-01 14:05 UTC,General Security News,Secureworks,Google News: Deloitte,N/A,Article,"CBTS Advances to No. 11 on the 2026 Deloitte Cincinnati 100, Powered by Demand for AI-Ready Infrastructure and Cybersecurity Innovation",https://news.google.com/rss/articles/CBMimwJBVV95cUxQNnl6ZWhpWFBDQzZZNGg3ck9vMmdITmtXNUMySkt6SzFiTFFNY2JLaVhOOUNpQkQ0TGJBc3JFMHFEZkJtLW1tVU5kVnpHYTRLY1l4MUFEQXNpMWVXNXBwUm9ISkxtTmlYMDl2cFVKdnllMFlQYUxVZmVEZEItcTdxX1lzdVNZeE1NQ0xoZlRfbzExQjA0Zi1JSDBpU0FRUFRpeU1wVnk5cW1iYXVvTHhOb2FucGFZeDNsQ2F4cDloVnJUV3FTOWU5dU11X2N5enJ1aE96VkhIeFRmeG5mX01LZHB6cmJTNnpvTnJBM0NDRjluZV9WWEJiR2ZVcjdLSEtLd01nbC1UQzZ6Q2FLWl9FRk94c0VQYUYweVNr?oc=5,,
 58e398fd3c20,58e398fd3c20,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Recorded Future,AI Security; Threat Intelligence; Attack Surface Discovery,Article,Tracking the Evolving Infrastructure Behind AI-Assisted Attacks,https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure,"While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks","Summary
 
 Insikt Group’s tracking shows that AI-assisted offensive tools remain widely deployed, even after their developers restricted access to some of them. ARTEX AI, linked to attacks against South Korean financial institutions, remained the most commonly observed framework in late November 2026. The total number of hosts running ARTEX AI or similar tools changed little over the month, but this does not mean hosting infrastructure was consistent: around 40% of hosts observed in the last week of November were not seen in the first week, suggesting frequent host turnover.
@@ -901,6 +1042,7 @@ Building for the autonomous future
 If we want to successfully integrate Agentic AI, we have to treat wireless infrastructure, including Wi-Fi, cellular, and mesh networks as the vital backbone of autonomous operations.
 
 This requires prioritizing a wireless infrastructure that guarantees the reliability needed for critical human-on-the-loop interventions. By treating the wireless network as the primary indicator of network operational health, we can move from reactive troubleshooting to proactive oversight. When we have the right tools to identify fault domains in real-time, we empower our teams to manage these complex environments with confidence. Ultimately, the success of your AI is more than the intelligence of your agents; it’s the intelligence and reliability of the wireless infrastructure that supports them."
+13fb78ab3d83,13fb78ab3d83,2026-11-24 08:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Google News: Deloitte,N/A,Article,Report: Deloitte finds manufacturing expanded in 2026 despite supply chain uncertainties,https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmI0b3QxYjZlMGtXRWRQTGdHR1lLT29FNkE5UHNzRVVWbTMydVhyaDdjSXdXMllLaTI4VG1rRGJqWVpjNm9kalhHdVpzWlVpbHcxTUNlZFY2NnF0aXRnc0pWQ2NWOWFaY2lpNVhvTmxPNWlocEJsVHJZamxWV2N4RGpwS3NoaWJJUjBfTTFuTUFKaEpyaFgwbXQ3eDlBT3pFb0hfel90aVBMOGhOLXgxM1hsdzZOd2Y0bUxGNFN2WmpBREZLbHFZbW5FOWdDalZZcTV5ejdQT2VSbDVZenc?oc=5,,
 d60bd6a8e339,d3c48acb5ca0,2026-11-23 14:00 UTC,General Security News,Secureworks,Huntress Blog,Endpoint Security,Article,"A Buffet of ClickFix: Lures, Infrastructure & Payloads",https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure,"Our first audience poll found that 40% of respondents had not seen ClickFix in the wild, while the remaining 60% had run into it as a user, in a SOC investigation, or both","Amazon, ChatGPT, Google Docs…we've seen them all being impersonated in ClickFix campaigns. Also known as ""paste and run"" or ""fake CAPTCHA,"" ClickFix lures trick users into copy/pasting a command in their terminal under the guise of a technical ""fix"" or software download. Just one malicious command pasted into a Run box can open the door to infostealers, remote access tools, ransomware, or other malicious software.
 
 On the latest episode of Tradecraft Tuesday, Staff Technical Community Engagement Writer Ben Nahorney, Staff Detection Engineering & Threat Hunting Analyst Tyler Bohlmann, and Security Operations Analyst Sarah Reddish walked through some of the more convincing ClickFix lures Huntress has seen lately, the variety in final payloads, and a peek under the hood of the infrastructure attackers use to host fake verification pages.
@@ -1260,6 +1402,7 @@ Together, these factors turn scanner output into a focused remediation strategy 
 Effective vulnerability management services help organizations prioritize the vulnerabilities that represent the greatest risk and direct remediation resources accordingly. By combining vulnerability data with exploitability, asset criticality, exposure, attacker activity and existing controls, security teams can turn a growing volume of findings into clear, defensible priorities and measurable risk reduction.
 
 LevelBlue Vulnerability Management combines continuous internal and external scanning, expert validation that filters out false positives, and risk prioritization informed by LevelBlue SpiderLabs threat intelligence, along with multiple third-party threat intelligence feeds that help contextualize vulnerabilities within each customer’s unique environment. Leveraging best-of-breed technologies, LevelBlue helps organizations focus remediation efforts on the issues most likely to impact their business, while dashboards track progress and support compliance with standards such as PCI DSS, HIPAA, NIST and ISO. For organizations that need additional support moving from identification to resolution, LevelBlue also offers Patch Management and Remediation as a Service capabilities that accelerate risk reduction across both traditional and non-traditional assets. Organizations working through Wayfinder Frontier AI Services findings can further extend that approach through LevelBlue’s Remediation Sprint and Application Resilience Program, which provides developer-focused remediation and independent validation of fixes."
+02f46da77fe4,02f46da77fe4,2026-11-17 08:00 UTC,General Security News,Secureworks,Google News: Deloitte,N/A,Article,Deloitte awarded $28M Treasury Bureau of Engraving and Printing MAC-Manufacturing Execution System Support task on Alliant 2,https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdlg0aGtPcVVISS10WmNjdzlITFp4SUZhWTV4enRIQjV1Z0dBSTd0Y2hjWmEwQXVsLVBQaEdIX3Nya1JlSWpfV0l6MGJBdnZQaEx0bjZVa2ZhdEFsbzJpNmMxMFVQLUF3T2JJNUN4dmhvVmFrWkQzRmlpcHhyc1BFYndMelFYREFXU044ZjZubWRmdV95YmNQS0gzTGU3Nk9wc2VxR20wUXpxT25iMGp3TXhxbUh3T1ZuT3B3ZWdSUlRaNDQzbWVfUmxSRmJ6X0NQMkI0NGhiQ3ZBaXY5eTg5aXhR?oc=5,,
 d34223f34926,d34223f34926,2026-11-12 00:00 UTC,Product & Roadmap,Secureworks,Claude Blog,AI Security; Email and Collaboration Security,Article,Introducing Claude for Manufacturing,https://claude.com/resources/articles/claude-for-manufacturing,"Today we’re launching Claude for Manufacturing (opens in new tab), a plugin that includes skills for work from pricing a new job to diagnosing a stopped machine","Today we’re launching Claude for Manufacturing (opens in new tab), a plugin that includes skills for work from pricing a new job to diagnosing a stopped machine. An estimator can now have Claude read a customer’s request, compare costs on similar jobs, and draft the quote. The plugin works from a manufacturer’s own records through connectors to Autodesk Fusion, Infor, Microsoft 365, and Oracle NetSuite. Claude for Manufacturing is built so the person responsible can review and approve the work before it reaches a customer or supplier.
 
 Manufacturing teams can spend much of the day gathering information. In a 2025 Manufacturing Leadership Council survey, 79% of manufacturers said they enter data (opens in new tab)manually. With Claude carrying each process to the point of review, an estimator can focus on the price, a quality engineer on the fix, and a technician on what to check first.

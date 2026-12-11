@@ -1,4 +1,5 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+e9907d917f28,e9907d917f28,2026-12-11 22:14 UTC,General Security News,Anthropic,The Register Security,AI Security,Article,Crypto-wizards beg OpenAI and Anthropic for access to latest super-models,https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228,"The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan...","A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropic’s new restrictions on the use of their AI models hinder the researchers’ work and asking the frontier labs to reconsider - at least for the cryptography community. The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan Daemen, and post-quantum cryptography expert Vadim Lyubashevsky. In case you’ve been hiding under a rock for the past few weeks, the letter follows a flurry of official warnings. The NSA urged a faster shift to post-quantum cryptography, while the UK government urged organizations to stick to its existing migration timetable. Those announcements came a few days prior to a joint statement from OpenAI and Anthropic claiming that they’ve both “separately found weaknesses in some of the cryptography that protects the internet.” Both companies’ findings were reported to the US government, and the pair confirmed said findings were behind the announcement from government agencies days prior. “We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines,” OpenAI and Anthropic said. “Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” Anthropic later decided to update its usage policy to prohibit using Claude to develop new or improved ways to break widely used cryptography or to solve the mathematical problems on which its security depends. That’s precisely what has the cryptographers worried. “Looking for vulnerabilities is essential both to designing secure cryptography and to protecting the systems that rely on it,” the signatories wrote in the letter. “The current restrictions hinder that work.” While the public has a legitimate interest in preventing attackers from using frontier models to compromise encryption, the letter argues, there’s also a need to ensure defenders can find weak spots in encryption and the math that enables it before attackers find some other way to do so. “We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse,” the letter demands. Anthropic and OpenAI acknowledge the value of finding weaknesses early. In their joint statement, they call repeated attempts to break cryptographic systems a best practice and cite Turing Award winner Shafi Goldwasser’s warning that slowing legitimate research won’t prevent adversaries from making similar discoveries. The signatories argue that the new restrictions could slow defenders while attackers can still use other models to look for the same weaknesses. Neither OpenAI nor Anthropic responded to questions for this story. ®"
 2121db7a2cbd,2121db7a2cbd,2026-12-10 17:04 UTC,"Policy, Legal & Compliance",Anthropic,Malwarebytes Labs,AI Security,Article,Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday,https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday,The announcement came days after Anthropic and its rival OpenAI briefed the US government on weaknesses their unreleased models had found in some of the cryptography that...,".kadence-column496732_2aff5e-54 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column496732_2aff5e-54{position:relative;}@media all and (max-width: 1024px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -111,47 +112,6 @@ We're continuing to build upon these protections, and will share more about how 
 How people use Claude Duet
 
 We're hearing that customers now run core parts of their work through Claude Duet, such as prioritizing contract negotiations, working through invoices from several locations, or finding gaps in their company's systems. With help carrying that load, they can do their best work."
-a6b9eb2a4b29,a6b9eb2a4b29,2026-12-09 12:41 UTC,General Security News,Anthropic,Security Affairs,AI Security,Article,Anthropic Limits Claude’s Ability to Find New Weaknesses in Encryption,https://securityaffairs.com/205087/hacking/anthropic-limits-claudes-ability-to-find-new-weaknesses-in-encryption.html,"Anthropic restricts Claude from developing new cryptographic attacks, citing growing AI capabilities that could threaten widely used encryption","Anthropic restricts Claude from developing new cryptographic attacks, citing growing AI capabilities that could threaten widely used encryption.
-
-Anthropic just told Claude to stop helping anyone get better at breaking cryptography. The company’s changelog says it has expanded its cyber safeguards and is updating its Usage Policy to address what it calls the accelerating mathematical capabilities of advanced models. The goal is narrow and specific: stop the models from advancing methods to break widely used cryptography deployed in real-world systems.
-
-The policy change takes effect immediately.
-
-“We have expanded our cyber safeguards and are updating our Usage Policy to address the accelerating mathematical capabilities of advanced models. Both changes focus on preventing the advancement of methods to break widely used cryptography deployed in real-world systems.” Anthropic states. “Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.”
-
-This goes beyond cracking a password or breaking into a single system. It also covers research into the mathematics behind encryption, which could lead to weaknesses in algorithms used by millions of people and organizations.
-
-The new safeguards are already in place. The expanded safeguards are now active on Claude Opus 5.5, Fable 5.2, and Mythos 5.2. Anthropic expects them to affect less than 0.006% of sessions on Opus. That’s a very small share of usage. It shows that the restriction is narrowly focused and should have little impact on most users.
-
-The definition of cryptanalysis is quite broad. The safeguards cover attempts to break current encryption standards, attack their post-quantum replacements, and find weaknesses in secure communication protocols. Anthropic says affected requests will soon be grouped under a specific category. Requests affected by these safeguards will soon appear under a ‘cryptanalysis’ category. The restrictions apply to all customers, including members of the Cyber Verification Program.
-
-What counts as cryptanalysis here is fairly broad. The safeguards cover attacks on today’s standard algorithms, attacks on their post-quantum replacements, and work on the design of secure communication protocols. Anthropic says requests affected by this will soon show up under a dedicated category.
-
-“User requests impacted by these safeguards will soon show under a “cryptanalysis” category, and the safeguards apply to all customers, including those in the Cyber Verification Program.” the AI giant states.
-
-That last detail matters if you work in security research. The Cyber Verification Program exists for exactly the kind of professional, credentialed use that usually gets more leeway from Anthropic’s safeguards, and this restriction applies there too, no exceptions. Whatever triggered this, Anthropic treats it as serious enough to override its own carve-out for vetted researchers.
-
-The company is careful to say what this doesn’t touch. It isn’t meant to restrict adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code.
-
-“The changes aren’t intended to restrict adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code.” reads the changelog. “Customers should still be able to fix flaws such as outdated cipher suites or weak random seeds, and update code to follow current best practices.”
-
-If your job is implementing TLS correctly or patching a weak RNG, nothing here should get in your way.
-
-Anthropic admits its safeguards may block legitimate cryptography and mathematics research, including work on new encryption methods. The company acknowledges possible false positives and asks users to report them through /feedback in Claude Code.
-
-“The safeguards may block some non-violative work, including the design of new cryptography and math research that overlaps with it, like number theory and computational complexity theory.” the announcement concludes. “They may also flag permitted work by mistake, and we’ll keep refining our safeguards to reduce these false positives. To report one, use /feedback in Claude Code.”
-
-The timing here isn’t random. Anthropic frames the whole move around what it calls the accelerating mathematical capabilities of advanced models, linking back to an earlier joint statement on cryptography that it published with other labs. Read plainly, that’s an admission that AI models are getting good enough at math to meaningfully speed up the kind of research that weakens cryptographic systems, not just toy problems, but the standards that protect real infrastructure.
-
-Anthropic’s decision highlights a growing concern: advanced AI models may now be capable of helping researchers find new weaknesses in widely used encryption. This is no longer just a future risk. For most developers and security teams, little will change. Claude can still help check TLS settings, identify outdated encryption methods, find weak random number generators, and fix security flaws.
-
-The new restrictions target a much narrower area: requests to develop new ways to break the cryptographic systems that protect data and communications. Anthropic wants to prevent its models from being used to weaken security standards that millions of people and organizations rely on.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, Claude)"
 74b3ddc260f1,74b3ddc260f1,2026-12-09 10:22 UTC,"Attacks, Breaches & Threat Intel",Anthropic,The Hacker News,AI Security,Article,Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography,https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html,"The weakness was first discovered by Anthropic in October 2026, and replicated by OpenAI sometime last month","Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.
 
 ""Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on,"" the AI upstart said.
@@ -684,43 +644,6 @@ Demystifying evals for AI agents
 Acknowledgements
 
 Written by Abby Sticha, with contributions from Giorgio Demarchi, Alex Paris, Garvan Doyle, Joe Sweeny, Alena Fedorenko, and the rest of Anthropic's FDE team."
-3d6833436cbd,3d6833436cbd,2026-12-05 23:42 UTC,General Security News,Anthropic,The Hacker News,AI Security,Article,OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing,https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html,"Both companies are moving their systems to post-quantum cryptography in the first half of 2027, years earlier than planned, with critical systems completing the transition first","Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.
-
-""The weaknesses are in the underlying mathematics and have always existed,"" the companies said. According to the statement, the findings leave NIST's post-quantum standards untouched and pose no immediate threat to the public. Those standards are the quantum-resistant replacements the U.S. government is urging organizations to adopt.
-
-Both companies are moving their systems to post-quantum cryptography in the first half of 2027, years earlier than planned, with critical systems completing the transition first.
-
-They are withholding their methods and exact discovery timelines, restricting access to the findings, and adding safeguards to keep their models from helping build new attacks on widely used cryptography.
-
-Until today, the discoverers had not been officially named. In the joint statement, the companies said the U.S. government was referring to their discoveries when it issued its migration warning on Wednesday.
-
-That warning came from the U.S. National Security Agency, which told the owners, operators and vendors of National Security Systems to immediately speed up their move to post-quantum cryptography.
-
-""Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries"" that affect some cryptographic systems in use, the agency said in its press release, naming no company and no affected algorithm. SI, short for super intelligence, is the government's term for advanced AI.
-
-The agency, together with the Office of the National Cyber Director and CISA, said the same day that the advances ""do not present an immediate and widespread threat"" to that cryptography. The two labs also signed an industry pledge that day alongside Amazon, Apple, Google, Microsoft and other major technology companies, backing a faster move to the NIST standards.
-
-The Financial Times reported this week that the two companies were behind the disclosures. Neither confirmed it until today.
-
-The weaknesses are unrelated to Anthropic's lattice cryptography research, the statement said. Those papers, released on Monday, describe a theoretical quantum attack on the math behind two of the new standards.
-
-The Cryptography Incident Review Group, a panel of independent cryptographers, concluded in its initial assessment that the attack requires far more computing power than is available with known methods, which are already out of practical reach.
-
-Browsers and infrastructure companies moved on Thursday, a day after the warning. Google Chrome will stop trusting certificate authority keys that use the ECDSA P-256 algorithm on March 15, 2027. Sites whose certificate chains include one will need new certificates before the March deadline, or visitors will see a full-page warning.
-
-Mozilla said in its transition plans that it understands there has been a substantial advance in classical cryptanalysis against at least one widely used public-key system, though the discovery has not been shared with it.
-
-Cloudflare moved its full post-quantum target forward from 2029 to 2027 under Project Quantum Leap, and Let's Encrypt's certificate plans aim to offer quantum-resistant certificates starting in early February 2027.
-
-None of those announcements says what the labs actually found. Chrome's does not mention the discoveries at all.
-
-The companies backed the government's call rather than offering their own advice. For National Security Systems, the NSA's Wednesday guidance lists the steps: prioritize the CNSA 2.0 algorithms, inventory quantum-vulnerable cryptography, and check vendors' readiness.
-
-Chrome and Mozilla both recommend that server operators turn on hybrid key agreement with X25519MLKEM768, and any site whose certificate chain includes a P-256 CA key needs a replacement to stay trusted in Chrome after March 15.
-
-The companies did not say which algorithms are affected, whether exploiting the weaknesses needs a quantum computer, or what an attack would cost.
-
-In July, a Claude-derived attack on HAWK, a candidate signature scheme, recovered a signing key from a test parameter, and a second result accelerated key recovery for a reduced-round version of AES. Neither affected production systems, Anthropic said at the time, and HAWK was withdrawn a day later."
 d22e6ead4884,6ff997ed06b7,2026-12-05 09:00 UTC,General Security News,Anthropic,OpenAI Blog,AI Security,Article,Joint statement from OpenAI and Anthropic on recent advances in cryptography,https://openai.com/index/joint-statement-recent-advances-cryptography,"As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week⁠(opens in a new window), slowing legitimate research will not prevent adversaries from making similar...","We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week⁠(opens in a new window), slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography."
 6ff997ed06b7,6ff997ed06b7,2026-12-05 00:00 UTC,General Security News,Anthropic,Anthropic News,AI Security,Article,Joint statement from Anthropic and OpenAI on recent advances in cryptography,https://www.anthropic.com/news/joint-statement-cryptography,"In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet","In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.
 
@@ -1189,7 +1112,6 @@ That means Anthropic’s findings could, if they’re confirmed and prove to be 
 
 “For a lay person, there's nothing they need to immediately worry about,” says Martin Albrecht, a professor in cryptography at King's College London who focuses on post-quantum cryptography."
 f2164f67dcef,f2164f67dcef,2026-11-30 14:47 UTC,Product & Roadmap,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,Anthropic’s Claude expands cyber defense reach to U.S. public sector security teams,https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzg3N3ktQ0Y0Zi0zRC0tTi1NMkI4NS10dXAyNjFkQlpLWFk4cmZGdnM0bnFEZGZrZ25rMHpDdTVyeDlqZVRpTFV0ZUdCVmJ4UUdOT3JfNW81WFJuZ240YVJsLXNjYmZ5NHo1SHNXMkhVUFFvS3RvcllXRHhUX24xcXRHSDF2U0JlRldnUFRLSnNUcUZ4YkZhSGJhMUZNZmZYRnhxaWFDbHhGSjFGcjM0R3EyTGREVW9VT1hGWThUMHZaT2xoYUM4M01wNzlCeXp4dzZNQ1E0anFSQVNJOEE?oc=5,,
-39278526abb7,79476c79f593,2026-11-30 08:00 UTC,Vulnerabilities & Patching,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,"Anthropic Puts Claude Mythos 5.2 in AWS GovCloud as Early Users Log 129,000 Verified Flaws",https://news.google.com/rss/articles/CBMidkFVX3lxTE04VnRmS0NqVHdUU3lWdjlsWU45MU50SVJKNnh1dDBWRDFTR25RWE9LeW9haDVJa1dNd3MtRVVKQWMyMDVEb1hvYzZtcXVta3VmWEJQVjNTRTB1MlNwbGdSTVNkY0xIVzZXM3hKMGdYLXB6MENndnc?oc=5,,
 702653c4049f,702653c4049f,2026-11-30 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Mobile Security,Article,Claude projects are now in beta on Team and Enterprise plans,https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise,"Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom...","We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code.
 
 Send Claude every ask and fix as it comes to you, and it sorts each one into its own thread (opens in new tab) and runs them in parallel. New work builds on what the project already knows, so decisions you've made carry forward. You see what's finished and what needs you in one place.
@@ -2063,34 +1985,3 @@ Claude joins when someone adds it or has auto-join on. Support is currently avai
 During the beta, Claude’s notes and transcripts are free on Team and Enterprise plans. So are its answers in your calls, unless an answer uses one of your connected tools, which counts toward your plan’s usage. The docs, whiteboards, (opens in new tab) and other artifacts Claude makes in a call are free through February 10, 2027.
 
 Setup steps are in the Help Center."
-7b04c906d6a3,7b04c906d6a3,2026-11-11 16:30 UTC,Vulnerabilities & Patching,Anthropic,Infosecurity Magazine,AI Security; Vulnerability Management,Article,"Anthropic's Glasswing Finds Many Vulnerabilities Yet Delivers Few Fixes, Researcher Says",https://www.infosecurity-magazine.com/news/anthropic-glasswing/,"The researcher added that since his last analysis of Glasswing vulnerability findings in September, Anthropic had added 4613 vulnerability findings to its ledger, yet only 15...","The researcher added that since his last analysis of Glasswing vulnerability findings in September, Anthropic had added 4613 vulnerability findings to its ledger, yet only 15 were marked as fixed within the same period. A significant volume of findings added to the ledger between September and November (1668) were marked as duplicates.
-
-This led the researcher to question Anthropic’s latest claimed true positive rate of 94.2%, which, he said, raises “questions about how it accounts for duplicates and withdrawn findings.”
-
-Read more: Anthropic Expands Mythos Access to 150 More Organizations
-
-Anthropic Launched OSS Scanner to Scale Vulnerability Disclosures
-
-One reason that could explain the gap between the vulnerabilities claimed to be found through Glasswing and vulnerabilities publicly fixed is the pace of human vulnerability report triage.
-
-On October 8, Anthropic said it had found more than 29,000 candidate vulnerabilities but had manually reviewed only about 6000, and that it remains ""bottlenecked on our human capacity to validate these findings.""
-
-“We are working on scaling our vulnerability disclosures,” the company added.
-
-Therefore, it launched its own Open Source Security Scanner (OSS Scanner), a self-service new tool inspired by Google's OSS-Fuzz project and that allows maintainers to request a scan and triage the findings themselves.
-
-Anthropic also said it has already sent nearly 5000 unverified vulnerability reports directly to maintainers who asked to receive everything in bulk.
-
-This new shift in Project Glasswing started showing issues in AI-powered vulnerability reports more clearly.
-
-For instance, Daniel Stenberg, maintainer of the Client and URL (cURL) project, said on November 6 he received 45 vulnerability reports from Anthropic through Glasswing.
-
-After analyzing 34 of them using Anthropic OSS Scanner and other tools, Stenberg pointed out that 19 weren't vulnerabilities at all and six have been confirmed as low severity.
-
-“AI is a valuable tool for finding vulnerabilities, and I'm not discounting that. But seven months in, the evidence still doesn't match the launch narrative. The CVEs are a sliver of this year's total, almost none are being exploited, fixes have stalled while duplicates and withdrawals pile up, and the triage burden is shifting onto the open source maintainers Glasswing promised to help. The receipts keep coming in. They still don't reconcile,” Garrity concluded.
-
-Infosecurity contacted Anthropic for comment, but the company had not responded by the time of publication.
-
-Image credits: Stockinq / gguy / Shutterstock.com
-
-Read now: How Industry Coalitions Are Rallying to Secure Open Source Software for the AI Era"

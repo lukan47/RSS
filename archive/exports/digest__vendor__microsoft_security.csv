@@ -1,4 +1,930 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+5bceb7833fb0,747ae08aa600,2026-12-11 21:40 UTC,Vulnerabilities & Patching,Microsoft Security,Microsoft Security Blog,Vulnerability Management; Endpoint Security,Article,"Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,"In this article Immediate actions Observed activity Protection and Mitigation Guidance References Microsoft is tracking active exploitation of CVE-2026-142748, a critical...","In this article
+
+Immediate actions
+
+Observed activity
+
+Protection and Mitigation Guidance
+
+References
+
+Microsoft is tracking active exploitation of CVE-2026-142748, a critical vulnerability affecting ASP.NET on Microsoft .NET Framework, and CVE-2026-105519, a separate critical vulnerability affecting Internet Information Services (IIS).
+
+CVE-2026-142748, tracked as NemesIIS, is a remote code execution (RCE) vulnerability in the ASP.NET runtime compilation pipeline of .NET Framework. Microsoft released the patch for the vulnerability in its December 8, 2026 security updates.
+
+CVE-2026-105519 is a vulnerability in Internet Information Service (IIS) that can allow an unauthenticated attacker to bypass application access restrictions and, in some configurations, achieve RCE. Microsoft released the patch in an out-of-band (OOB) update on December 10, 2026.
+
+Microsoft Threat Intelligence analysts directly observed the use of ARTEX, an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks. AOFs combine vulnerability scanning, exploitation, and post-breach activity into fast, repeatable workflows that can adapt when initial attempts fail. Given the growing use of AOFs and their capacity to conduct mass exploitation quickly, we assess that threat actors are highly likely to use AOFs to similarly accelerate exploitation of CVE-2026-105519.
+
+In this report, we provide immediate steps to reduce exposure and investigate exploitation. Microsoft Defender Antivirus detects known exploitation paths and, in supported configurations, provides blocking capabilities against both vulnerabilities. Microsoft Defender for Endpoint provides behavioral detection for webshell and post-exploitation activity, and Microsoft Defender Vulnerability Management identifies devices missing either update. Detection coverage does not replace patching.
+
+Immediate actions
+
+Patch both CVEs. Install the December 10 OOB Windows update for CVE-2026-105519 and the December 8 .NET Framework update for CVE-2026-142748. If the December 8 Windows update has not already been installed, the December 10 OOB update supersedes it, so a separate installation of the December 8 Windows update is not required.
+
+Reboot affected servers. Actions such as restarting IIS or recycling application pools are not sufficient – a reboot is required. Both required updates can be installed before a single full server reboot.
+
+Verify deployment. Ensure patches have been successfully implemented with Microsoft Defender Vulnerability Management or your update-management tools.
+
+Investigate exposed servers. Investigate unpatched, internet-facing servers for webshells, suspicious w3wp.exe child processes, and possible ASP.NET machine-key exposure. Replace machine keys if compromise is suspected; patching alone does not remove attacker access gained with stolen keys.
+
+CVE comparison table
+
+CVE-2026-142748
+
+CVE-2026-105519
+
+Affected component
+
+ASP.NET runtime compilation pipeline in .NET Framework 3.5 and 4.x
+
+IIS on supported Windows and Windows Server
+
+Security updates
+
+– December 8, 2026, .NET Framework security update– Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations
+
+– December 10, 2026, out-of-band IIS update– December 10, 2026, Security update
+
+Potential impact
+
+Unauthenticated remote code execution with the application’s permissions; no user interaction
+
+Depending on configuration: access-restriction bypass, exposure of sensitive information or source code, denial of service, or RCE; machine-key extraction on classic ASP.NET
+
+Update implementation
+
+Server reboot required
+
+Evidence of compromise
+
+Host telemetry: w3wp.exe spawning vbc.exe, App_Web_*.dll loads (for example, App_Web_default.aspx.*.dll), and suspicious child processes from the same worker
+
+Request-path telemetry (IIS, WAF, SIEM): cookieless (X( markers, traversal sequences (/..?, %2e%2e), or WebResource.axd, with unexpected access to protected pages or IIS errors and crashes
+
+Key investigation step
+
+Hunt for compile-and-child-process chains; check for web shells
+
+Review IIS logs for cookieless and traversal request shapes; check machine-key exposure
+
+Observed activity
+
+Microsoft has observed activity consistent with opportunistic internet scanning, followed by exploitation attempts and reconnaissance of targeted hosts.
+
+Figure 1. Attack chain overview for CVE-2026-142748 and CVE-2026-105519.
+
+Phase 1: Broad internet probing
+
+Attackers start with low-cost probing to find vulnerable IIS and ASP.NET servers. Requests often contain abnormal path constructs, traversal sequences, and encoded payload elements intended to reach parser and compilation edge cases.
+
+Phase 2: CVE-specific exploitation
+
+CVE-2026-142748: The request manipulates the path and carries inline VB code fragments that influence the source code ASP.NET generates during runtime compilation. On the host, the IIS worker process (w3wp.exe) runs the VB compiler (vbc.exe) and loads the resulting App_Web_*.dll assembly. The assembly name reflects the targeted page, for example App_Web_default.aspx.*.dll when the target is default.aspx. Attackers can target any existing .aspx page.
+
+CVE-2026-105519: Crafted cookieless path and query sequences cause IIS to interpret the request path differently, which can bypass authorization checks. In some configurations, the same request shape triggers an out-of-bounds read or crashes the worker process.
+
+Phase 3: Execution check and host reconnaissance
+
+After initial exploitation, operators often run lightweight discovery commands from the IIS worker process to confirm code execution and profile the server: whoami, hostname, ipconfig, tasklist, netstat -ano, net user, and route print.
+
+Phase 4: Follow-on objectives
+
+Depending on the actor’s goal, post-breach activity can include persistence through web shells and harvesting secrets such as ASP.NET machine keys. In the ARTEX activity described below, configuration searches specifically targeted machineKey settings. Refer to the following defender blog to understand the impact of machine key disclosure and the importance of rotating them in the event of a compromise:
+
+Code injection attacks using publicly disclosed ASP.NET machine keys | Microsoft Security Blog
+
+Servers with high-fidelity evidence of exploitation need a full compromise assessment.
+
+ARTEX post-breach activity is fast, diverse, and adaptive
+
+Microsoft Threat Intelligence analysts directly observed threat actors using ARTEX to exploit CVE-2026-142748 in many of the attacks we reviewed. Initial access was followed by a wide range of post-breach activity. ARTEX-powered intrusions were noisy and varied, and the activity rapidly adapted to each environment and to the operator’s apparent objective. This is consistent with other AOF-powered attacks observed by Microsoft in recent months.
+
+On one Windows IIS server (Server A), the IIS worker process (w3wp.exe) launched the ASP.NET compiler (vbc.exe) and, about one second later, launched a command process that ran a native execution probe (cmd /c echo artex-7421). ARTEX frequently writes its framework name and an intent number into the commands it runs, which provides direct evidence of its involvement (Figure 2).
+
+Figure 2. ARTEX post-exploitation timeline on one IIS server. Times are approximate offsets from the first ASP.NET compilation.
+
+Over the following 21 minutes, ARTEX agents explored what the application context could reach. Configuration searches targeted application settings, including machineKey, and database commands attempted account- and password-hash-related queries. Importantly, these targets could expose application secrets or sensitive stored data. Probes of a local Azure Arc identity endpoint and privilege-tool invocations then tested whether access could extend beyond the application’s permissions.
+
+ARTEX activity on other servers compromised through CVE-2026-142748 shows how widely post-compromise behavior varies based on operator objectives:
+
+Server B: ARTEX searched application configuration files and binaries for HashiCorp Vault references, token indicators, and connection strings to learn about application secrets and service connections. DNS and domain discovery followed, along with credentialed attempts to access the IPC, NETLOGON, and SYSVOL shares as the activity shifted toward internal domain resources.
+
+Server C: ARTEX used srv.exe to attempt to write a web shell, sh.aspx, under an Office Web Apps’ web root and ran file-inspection commands. It also attempted DNS and TCP probing, then a TCP connection and an initial stream read, combining an attempted web shell placement with checks of network reachability.
+
+Server D: ARTEX attempted to retrieve and use PrintSpoofer and GodPotato, checked for credential material, and tried to access SMB shares. It then repeatedly launched Redis probes with credential-like arguments through a script-decoding workflow that carried the ARTEX name. Security controls blocked parts of this activity, including the GodPotato activity.
+
+These cases illustrate how AOFs can leverage the same exploit to support a variety of threat actor objectives and server contexts, resulting in a broad range of observed behaviors.
+
+Technical overview of vulnerabilities and exploits
+
+CVE-2026-142748: Artifact from an Exchange Server attack. A single request combines path manipulation, injected VB code, and code that writes results back in the HTTP response. In this example, the injected code searches for the Exchange Server Auth Certificate and exports it.
+
+POST /EWS/(X(A))/"",1) #If P=0 End Sub Public Class ASP ... Shared Sub New ... If Then o.AppendLine() o.AppendLine() End If ... Dim r=HttpContext.Current.Response r.Write(o.ToString) r.End [SNIP]/.. /[SNIP]/Windows/WinSxS/[SNIP]/default.aspx/Services.wssecurity/x509cert Host: X-FE-ClientIP:
+
+Figure 4. CVE-2026-142748 host process chain: the same w3wp.exe compiles the injected code, loads the resulting assembly, and spawns reconnaissance commands
+
+CVE-2026-105519: Path and query desynchronization. A specially crafted query exploiting this vulnerability allows an unauthenticated attacker to reach protected request handlers which would normally require authentication. This can be exploited by an attacker to disclose confidential information or leak memory in some configurations. Note that this exploit does not leave evidence on disk making webserver request logs the primary source of evidence.
+
+GET /app/(X(A))/secret/h.ashx/[SNIP]/..?\..\[SNIP]\WebResource.axd?id=7 Request.Path = /app/WebResource.axd Request.FilePath = /app/secret/h.ashx
+
+Figure 5. CVE-2026-105519 request flow: authorization and handler selection evaluate different paths from the same request
+
+Protection and Mitigation Guidance
+
+Assess and reduce exposure to CVE-2026-142748 and CVE-2026-105519
+
+Step 1. Find servers that are exposed to either vulnerability
+
+CVE-2026-142748
+
+Find servers that run ASP.NET on .NET Framework.
+
+Use Microsoft Defender Vulnerability Management to identify devices missing the applicable update, prioritize remediation, and track deployment progress. You can also follow, How to determine which .NET Framework updates are installed.
+
+Any server that runs ASP.NET on IIS with .NET Framework 3.5 or 4.x can be exposed. This includes Exchange Server, SharePoint Server, and third-party applications and frameworks built on ASP.NET (see the FAQ in the Microsoft Security Update Guide). A server on which .NET framework can be exposed, even if it uses the default configuration
+
+Out-of-support .NET Framework and Windows configurations do not receive standard servicing. Check the Microsoft lifecycle and applicable ESU program, then move to a supported configuration. If an update is not available, apply the temporary controls in Step 4 while you plan the upgrade.
+
+CVE-2026-105519
+
+Find IIS servers missing the out-of-band-update.
+
+Use Microsoft Defender Vulnerability Management to find devices missing the December 10, 2026, out-of-band IIS update. Prioritize internet-facing servers and servers hosting sensitive or business-critical applications.
+
+Also confirm that each server has the regular security updates released December 8, 2026, which include the .NET Framework update for CVE-2026-142748. The IIS update for CVE-2026-105519 does not replace it.
+
+Step 2. Install the update and reboot the server
+
+Each vulnerability has its own security update, and both require a server restart. One update does not fix the other.
+
+CVE-2026-142748
+
+Install the applicable .NET Framework security update listed in the CVE-2026-142748 Microsoft Security Update Guide.
+
+Restart the server itself, not only the application. On a server that runs ASP.NET applications, IIS worker processes keep these files in use. Restarting only the application pool or IIS does not complete the update.
+
+CVE-2026-105519
+
+Install the IIS update on all affected systems, starting with internet-facing servers and those hosting sensitive or business-critical applications. See Customer guidance for the out-of-band IIS security update CVE-2026-105519. Reboot the server, then confirm deployment with your update-management tools. Restarting IIS is not enough.
+
+Step 3. If compromised: replace exposed machine keys
+
+This step applies to servers with suspected or confirmed compromise through either CVE. For generic ASP.NET Framework 4.x applications, review the effective <system.web><machineKey> configuration, including inherited settings.
+
+For CVE-2026-105519, if exploitation is suspected on a server running classic ASP.NET on .NET Framework, treat its ASP.NET machine keys as exposed and replace them as described below.
+
+Fixed keys in a web farm. Generate one new key pair for the application and deploy the same pair to every node serving that application. Do not generate a different pair on each node. Coordinate deployment to avoid inconsistent keys.
+
+Fixed keys on a single server. Replace both values with newly generated keys. Returning to auto-generated keys is an option only if supported by the application; removing an explicit <machineKey> does not prove that the existing registry-backed keys were regenerated. Do not treat this as rotation after compromise.
+
+Auto-generated or application-managed keys. Use the supported application recovery procedure to replace exposed keys. This generator creates explicit keys only; it does not reset existing registry-backed keys. Do not edit application-managed configuration outside the supported procedure.
+
+Using PowerShell. For post-compromise key replacement, save the function below as CVE-2026-142748_GenerateKeys.ps1. It is adapted from Microsoft’s example with corrected algorithm selection, XML output, cleanup, key length, and stop-on-error handling. It generates keys only; it does not change IIS or deploy them. Keep the AES/HMACSHA256 defaults for compatible applications. Other options are retained for legacy compatibility, not as recommendations; do not downgrade or change algorithms without application support.
+
+function Generate-MachineKey { [CmdletBinding()] param ( [ValidateSet('AES', 'DES', '3DES')] [string]$decryptionAlgorithm = 'AES', [ValidateSet('MD5', 'SHA1', 'HMACSHA256', 'HMACSHA384', 'HMACSHA512')] [string]$validationAlgorithm = 'HMACSHA256' ) process { $ErrorActionPreference = 'Stop' function BinaryToHex { param([byte[]]$bytes) $builder = New-Object System.Text.StringBuilder foreach ($b in $bytes) { [void]$builder.AppendFormat( [System.Globalization.CultureInfo]::InvariantCulture, '{0:X2}', $b) } $builder.ToString() } switch ($decryptionAlgorithm) { 'AES' { $decryptionObject = New-Object System.Security.Cryptography.AesCryptoServiceProvider } 'DES' { $decryptionObject = New-Object System.Security.Cryptography.DESCryptoServiceProvider } '3DES' { $decryptionObject = New-Object System.Security.Cryptography.TripleDESCryptoServiceProvider } } try { $decryptionObject.GenerateKey() $decryptionKey = BinaryToHex $decryptionObject.Key } finally { $decryptionObject.Dispose() } switch ($validationAlgorithm) { 'MD5' { $validationObject = New-Object System.Security.Cryptography.HMACMD5 } 'SHA1' { $validationObject = New-Object System.Security.Cryptography.HMACSHA1 } 'HMACSHA256' { $validationObject = New-Object System.Security.Cryptography.HMACSHA256 } 'HMACSHA384' { $validationObject = New-Object System.Security.Cryptography.HMACSHA384 } 'HMACSHA512' { $validationObject = New-Object System.Security.Cryptography.HMACSHA512 } } $random = $null try { # Use 64 bytes: some HMAC constructors default to longer keys. $validationBytes = New-Object byte[] 64 $random = [System.Security.Cryptography.RandomNumberGenerator]::Create() $random.GetBytes($validationBytes) $validationObject.Key = $validationBytes $validationKey = BinaryToHex $validationObject.Key } finally { if ($null -ne $random) { $random.Dispose() } $validationObject.Dispose() } $template = '' [string]::Format( [System.Globalization.CultureInfo]::InvariantCulture, $template, $decryptionAlgorithm.ToUpperInvariant(), $decryptionKey, $validationAlgorithm.ToUpperInvariant(), $validationKey) } }
+
+Load, generate, and apply the keys
+
+On a trusted administrative computer, open Windows PowerShell and navigate to the folder containing the .ps1 file. Load the function using dot-sourcing (a dot, a space, then the script path):
+
+. .\CVE-2026-142748_GenerateKeys.ps1
+
+Generate a new key pair:
+
+Generate-MachineKey
+
+Protect the generated XML as a secret. Securely back up the existing configuration, then replace the effective <machineKey> element inside <configuration><system.web> in the application’s web.config. If the <machineKey> element already exists, replace it rather than adding a duplicate. Preserve any other required attributes.
+
+For a web farm, securely deploy the same generated pair to all nodes of the same application. Coordinate the change and recycle affected application pools as required. Existing forms-authentication cookies and ViewState protected by the old keys may become invalid; users may need to sign-in again.
+
+Test sign-in and page postbacks, including requests that move between farm nodes. Confirm that all nodes use the intended new settings. Key generation alone is not completed rotation.
+
+Alternative: using IIS Manager. For generic applications with explicit fixed keys, use either this method or PowerShell.
+
+Select the target website or application, then open Machine Key in Features View.
+
+Check the supported Validation and Decryption algorithms, then select Generate Keys.
+
+Select Apply to persist the settings. For farms, configure the same pair on every node; do not generate independently on each server.
+
+Coordinate the configuration change and validate application operation as described above.
+
+Additional protection and verification. Never reuse public sample keys. Restrict configuration access and use supported protected configuration for machineKey and connectionStrings where appropriate. Encryption at rest does not prevent already-running compromised application code from accessing its secrets. Keep EDR and antimalware current and assess supported ASP.NET AMSI and web-server attack-surface-reduction protections. Before restoring normal access, verify the applicable update and completed reboot, application functionality, effective key replacement where required, and completion of compromise recovery. Patching or key rotation alone does not remove attacker persistence.
+
+Step 4. If you can’t install the update now
+
+Use these temporary controls only on servers you can’t update now. They may reduce exposure in applicable configurations but do not replace the security updates. Where compromise is suspected, also follow Step 3.
+
+Note: These actions may not comprehensively protect against all exploit variants, and we recommend applying patches as soon as possible.
+
+4a. Restrict access (both CVEs). Start with internet-facing and business-critical servers, and servers with applications where you can’t turn off legacy path handling, such as .NET Framework 2.0–3.5 applications. Restrict access so that only the networks and users that need these applications can reach them.
+
+4b. Apply Azure Web Application Firewall rules (both CVEs, separate rules). If you use Azure WAF on Azure Front Door or Azure Application Gateway, apply the rules for each vulnerability:
+
+CVE-2026-142748: apply the custom rules in the Azure WAF guidance.
+
+CVE-2026-105519: apply the approved interim Azure WAF guidance.
+
+4c. Harden ASP.NET configuration (CVE-2026-142748 only). Do both of the following in the applications they apply to. These settings apply to CVE-2026-142748 only.
+
+Turn off legacy path handling. Do this in every ASP.NET application that runs on .NET Framework 4.x (application pools with .NET CLR version v4.0), including the root application of each IIS site, such as the Default Web Site. Test each change before you deploy it.
+
+If Switch.System.IO.UseLegacyPathHandling is set to true in any of these places, change it to false:
+
+web.config or machine.config: <runtime><AppContextSwitchOverrides>
+
+web.config: the <appSettings> key AppContext.SetSwitch:Switch.System.IO.UseLegacyPathHandling
+
+Registry: HKLM\SOFTWARE\Microsoft\.NETFramework\AppContext
+
+Application startup code: AppContext.SetSwitch(…)
+
+If targetFramework on is missing or set to 4.6.1 or lower, and you didn’t explicitly set UseLegacyPathHandling to false, do one of these:
+
+Set targetFramework to 4.6.2 or later. A targetFramework on <compilation> doesn’t turn off legacy path handling. Use a version that is installed on the server. For example, .NET Framework 4.8.1 isn’t available on Windows Server 2016 or 2019. This value also changes other ASP.NET behaviors (see All about httpRuntime targetFramework).
+
+If you can’t change targetFramework, add the switch with the value false (see AppContextSwitchOverrides and Mitigation: Path normalization).
+
+You can’t turn off legacy path handling for .NET Framework 2.0–3.5 applications, which run in application pools with .NET CLR version v2.0. Protect them with 4a and 4b, and turn off URL line pragmas as described below.
+
+Turn off URL line pragmas. Do this in every ASP.NET application, including .NET Framework 2.0–3.5 applications. The default value is false, so change it only where it is set to true (see CompilationSection.UrlLinePragmas). Check both places:
+
+web.config: in the existing <compilation> element, remove urlLinePragmas=”true” or set it to “false”.
+
+.aspx, .ascx, and .master files: in the @ Page, @ Control, or @ Master directive, remove LinePragmas=”true” or set it to “false”.
+
+Additional guidance with Microsoft Defender
+
+Keep Microsoft Defender Antivirus cloud-delivered protection on and run endpoint detection and response in block mode.
+
+Identify and remove Defender Antivirus exclusions for the ASP.NET temporary compilation directory. Check both framework locations and any configured compilation tempDirectory overrides.
+
+Investigate Microsoft Defender alerts associated with web-shell activity, suspicious IIS worker-process behavior, and server post-exploitation. The relevant detections are listed below.
+
+Keep AMSI enabled on both Exchange Server and SharePoint Server, with Microsoft Defender Antivirus running in active mode as the AMSI provider.
+
+Exchange Server
+
+Install the latest applicable Exchange updates on Windows Server 2016 or later. Keep the Defender engine and security intelligence current.
+
+Verify basic AMSI integration is enabled. Check for previous disabling overrides and ensure HttpRequestFilteringModule remains present in the relevant Exchange web.config files.
+
+Reference: AMSI integration with Exchange Server
+
+SharePoint Server
+
+Install the latest applicable SharePoint updates and complete the SharePoint Products Configuration Wizard.
+
+Verify every web application is protected. AMSI became enabled by default with the September 2023 updates and Subscription Edition 23H2. Starting with the September 2025 Public Update, integration is mandatory and cannot be deactivated.
+
+On older builds where activation remains configurable, use Central Administration > Application Management > Manage web applications > Manage Features > SharePoint Server Antimalware Scanning > Activate for each web application.
+
+Reference: Configure AMSI integration with SharePoint Server
+
+Microsoft Defender detections
+
+Microsoft Defender and Microsoft Sentinel customers can use the detections below to identify suspicious activity linked to CVE-2026-142748 and CVE-2026-105519. Microsoft Defender coordinates detection, prevention, investigation, and response across endpoints, identities, email, and apps.
+
+Microsoft Defender Vulnerability Management
+
+Microsoft Defender Vulnerability Management identifies devices missing the applicable security updates for both CVEs and supports remediation tracking. These findings are also available through Microsoft Security Exposure Management. Findings indicate missing security updates, not exploitable configurations, and do not replace applying the updates.
+
+Microsoft Defender for Endpoint
+
+The following alerts can indicate web-shell or post-exploitation activity on affected servers:
+
+IIS worker process loaded suspicious .NET assembly
+
+Possible IIS compromise
+
+Possible IIS web shell
+
+Suspicious behavior by Web server process
+
+Suspicious web shell detected
+
+Possible web server post-exploitation activity
+
+Possible web shell file and post-exploitation activity
+
+Possible web shell installation
+
+Potential human-operated malicious activity
+
+Process loaded suspicious .NET assembly
+
+Suspicious processes indicative of a web shell
+
+Suspicious w3wp.exe activity in Exchange
+
+Suspicious IIS worker process behavior
+
+Possible exploitation of Exchange Server vulnerabilities
+
+Possible exploitation of SharePoint server vulnerabilities
+
+Microsoft Defender Antivirus
+
+Microsoft Defender Antivirus detects the following activity. Blocking depends on server version and AMSI configuration.
+
+CVE-2026-142748:
+
+Exploit:Script/IISNemes.A!gen
+
+Exploit:Script/IISNemes.A!exchg
+
+Exploit:Script/IISNemes.A!sp
+
+Exploit:Script/IISNemes.BB
+
+Exploit:Script/IISNemes.BC
+
+Exploit:Script/IISNemes.BD
+
+Behavior:Win32/SuspSharePointInstance.G
+
+Behavior:Win32/SharePointLoadShell.G
+
+CVE-2026-105519:
+
+Exploit:Win32/IISMemLeak.BT
+
+Exploit:Script/IISLeak.A
+
+Microsoft Defender for Cloud
+
+The following alerts can indicate suspicious commands, downloads, or script execution on a compromised server:
+
+Attempt to run high privilege command detected
+
+Detected decoding of an executable using built-in certutil.exe tool
+
+Detected encoded executable in command line data
+
+Detected file download from a known malicious source
+
+Detected obfuscated command line
+
+Executable found running from a suspicious location
+
+Possible credential dumping detected
+
+Potential ASP.NET path-handling abuse detected
+
+Raw data download detected
+
+Suspicious Activity Detected
+
+Suspicious download using Certutil detected
+
+Suspicious PowerShell Activity Detected
+
+Suspicious PowerShell cmdlets executed
+
+Suspicious PowerShell execution detected
+
+Suspicious process executed
+
+Unusual process execution detected
+
+Microsoft Defender XDR threat analytics
+
+Vulnerability profile: CVE-2026-142748 – .NET Framework remote code execution vulnerability
+
+Vulnerability profile: CVE-2026-105519 – Authentication bypass in Internet Information Services (IIS)
+
+Advanced hunting queries
+
+Use the queries below, starting with those that provide the strongest evidence.
+
+CVE-2026-142748: Look for three activities occurring close together within the same w3wp.exe process: a burst of vbc.exe executions, an App_Web_default.aspx.*.dll load, and a suspicious child process.
+
+CVE-2026-105519: Look for suspicious web requests accompanied by IIS crashes or errors and unusual application authorization activity.
+
+A suspicious request or child process alone is not enough to confirm exploitation. Treat these as leads requiring further investigation.
+
+Devices potentially vulnerable for either CVE
+
+This query lists devices that Microsoft Defender Vulnerability Management detects one of the two CVEs. Results do not establish whether exploitation occurred or whether the conditions required for exploitation are present.
+
+DeviceTvmSoftwareVulnerabilities | where CveId in~ (""CVE-2026-142748"", ""CVE-2026-105519"") | project DeviceId, DeviceName, OSPlatform, OSVersion, SoftwareVendor, SoftwareName, SoftwareVersion, RecommendedSecurityUpdate
+
+Defender Antivirus detections for the exploit families
+
+This query returns antivirus detections from the IISNemes, IISMemLeak, and IISAuthBypass families over the last 14 days.
+
+DeviceEvents | where Timestamp >= ago(14d) | where ActionType == ""AntivirusDetection"" | extend ThreatName = tostring(parse_json(AdditionalFields).ThreatName) | where ThreatName has_any (""IISNemes"", ""IISMemLeak"", ""IISAuthBypass"") | project Timestamp, DeviceName, ActionType, ThreatName, FileName, FolderPath, InitiatingProcessFileName, InitiatingProcessCommandLine | order by Timestamp desc
+
+CVE-2026-142748: Compile-and-child-process footprint (hourly device count)
+
+This query counts devices per hour where an IIS worker process compiled code (vbc.exe or an App_Web_*.dll load) and then started an unexpected child process within 10 seconds. Legitimate ASP.NET compilation can also match; correlate with request logs before concluding compromise.
+
+let lookback = 7d; let endTime = now(); let startTime = endTime - lookback; let followWindow = 10s; let scanStart = startTime - followWindow; let machineIds = dynamic([]); let Anchors = materialize( union ( DeviceImageLoadEvents | where Timestamp between (scanStart .. endTime) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where FileName startswith ""App_Web_"" and FileName endswith "".dll"" | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, AnchorTime = Timestamp ), ( DeviceProcessEvents | where Timestamp between (scanStart .. endTime) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where FileName =~ ""vbc.exe"" | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | where ProcessId > 0 and isnotnull(ProcessCreationTime) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, AnchorTime = Timestamp ) | distinct DeviceId, IisPid, IisBirth, AnchorTime | extend TimeBucket = bin(AnchorTime, followWindow) ); let AnchorDevices = Anchors | distinct DeviceId; Anchors | join kind=inner ( DeviceProcessEvents | where Timestamp between (startTime .. endTime) | where DeviceId in (AnchorDevices) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where isnotempty(FileName) and FileName !in~ ( ""vbc.exe"", ""csc.exe"", ""cvtres.exe"", ""conhost.exe"", ""werfault.exe"", ""wermgr.exe"" ) | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | where ProcessId > 0 and isnotnull(ProcessCreationTime) | extend RoutineNoiseReason = iff( FileName =~ ""splwow64.exe"" and FolderPath =~ @""C:\Windows\splwow64.exe"" and tostring(column_ifexists(""SignatureStatus"", """")) =~ ""Valid"" and tostring(column_ifexists(""SignerType"", """")) =~ ""OsVendor"" and ProcessCommandLine in~ ( ""splwow64.exe 12288"", ""splwow64.exe 16384"" ), ""RoutinePrintBridgePattern"", """" ) | where isempty(RoutineNoiseReason) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, ChildTime = Timestamp | mv-expand TimeBucket = pack_array( bin(ChildTime, followWindow), bin(ChildTime, followWindow) - followWindow ) to typeof(datetime) ) on DeviceId, IisPid, IisBirth, TimeBucket | where ChildTime >= AnchorTime and ChildTime <= AnchorT [truncated for CSV - full text is in the JSON export]"
+81be91b70877,81be91b70877,2026-12-11 17:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Threat Intelligence; Endpoint Security,Article,ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal,https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/,"We also provide protection guidance to mitigate the impact of these threats, as well as detection and hunting guidance to help organizations identify and respond to attacks","In this article
+
+ShadowWraith backdoor
+
+FrostyStash
+
+Obfuscation through FrostyMorph
+
+Who is Secret Blizzard?
+
+Mitigation and protection guidance
+
+Microsoft Defender detections
+
+Indicators of compromise
+
+To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection.
+
+We have previously published a breakdown of Secret Blizzard’s .NET malware family Kazuar, a highly modular peer-to-peer (P2P) botnet ecosystem designed to enable persistent, covert access to target environments. In this blog, we provide an in-depth analysis of another set of the threat actor’s .NET malware tooling, including the backdoor ShadowWraith, the multi-component framework FrostyStash (also known as STOCKSTAY), and a custom obfuscator we dubbed FrostyMorph (also known as K1MORPHER).
+
+ShadowWraith is used by Storm-2453, who Microsoft assesses with moderate confidence is a sub-cluster of Secret Blizzard that mainly focuses on networks in Asia and the Middle East. FrostyStash, meanwhile, is used by Secret Blizzard’s Kazuar sub-cluster, which primarily targets networks in Europe, Asia and South America. Both sub-clusters actively target networks in Ukraine, where a significant portion of Secret Blizzard’s current operations are concentrated.
+
+By providing this analysis, Microsoft Threat Intelligence aims to help defenders and researchers understand the relationships between these tools, recognize their behavior, and investigate related activity. We also provide protection guidance to mitigate the impact of these threats, as well as detection and hunting guidance to help organizations identify and respond to attacks.
+
+ShadowWraith backdoor
+
+ShadowWraith is a 64-bit Windows executable written in .NET designed for flexibility and stealth. This multi-stage backdoor is capable of dynamically compiling and executing .NET source code, making it a highly adaptable tool for espionage and command-and-control (C2) operations. The backdoor stands out from other .NET malware through its emphasis on building a robust, highly secure communication channel and its flexibility to either execute code on demand or persist modules in-memory for reusability. For the following technical deep dive, we are focusing on the sample with the SHA-256 c215f5a83d31fcf0e4c09866676c553a934c0885aed6914c41cbce9b56bc7f16.
+
+C2 capabilities
+
+ShadowWraith uses dynamic in-memory compilation to execute operator-supplied .NET code in two ways: on-demand execution and persistent module loading. This allows the threat actor to execute arbitrary code without keeping the module loaded. For persistent module loading, ShadowWraith receives a module name and a source string beginning with // Refs:. It parses the reference list, compiles the source into a separate class, and keeps the module in memory for later use.
+
+The following table lists the capabilities available through persistent module loading:
+
+Operation
+
+Purpose / Description
+
+Execute
+
+Compiles and executes operator-supplied C# code in memory
+
+ModifyInterval
+
+Changes the module’s execution or polling interval
+
+GetId
+
+Returns the implant or runtime identifier
+
+Get/SetSettings
+
+Reads or updates the implant’s persistent settings
+
+CleanUp
+
+Clears temporary state or resources used by the implant
+
+RegisterModule
+
+Registers the implant or module with the C2 workflow
+
+Stop
+
+Stops active execution without removing the implant
+
+RemovePersistence
+
+Removes the implant and associated artifacts from the host
+
+ListC2Mods/AddC2Mod/RemoveC2Mod
+
+Lists, loads, or removes operator-delivered in-memory modules
+
+AddC2Layer/RemoveC2Layer
+
+Adds or removes a C2 transport configuration
+
+These capabilities illustrate how ShadowWraith uses a modular architecture to support long-term access and operator-driven tasking. The following sections examine how the malware is configured and how its C2 protocol enables these capabilities.
+
+Configuration
+
+Upon execution, ShadowWraith either reads an XML configuration file from a predefined path or uses an embedded encrypted configuration. As of this analysis, we have only observed ShadowWraith using the embedded configuration during initialization. Nevertheless, we assess that the file could be loaded by the threat actor at later stages of the attack or during initial access. The embedded configuration is decrypted through AES using the .NET AesCryptoServiceProvider with default settings. For the key and salt, hard-coded values are used.
+
+The following code snippet displays an extracted configuration. Because all symbols of ShadowWraith are mangled with and stripped, XML tags in the configuration are also modified. The following listings show an annotated configuration, as well as descriptions for each tag. The RSA config is XML-escaped. To improve readability, the XML tags have been de-escaped.
+
+c0c284e5-aa35-4a39-a766-2f3ea43bad34 60 48 1bkpS2hTAaKlHuAF6nyhCpDu/MyVEyBw4IYl9fgNg6VdKkGayC0dM8E9+8+ZN32MY2N9GNnz2ZZL+yKte+2sX8K0LVhx34cbVKVJroLm9OH5Sn7fCYvoqI2uQpdLVrwFWmojB/mdp2QrEx5UKl9o7WNoJPemmUmxiarBCL3/jg0pdxtNOpZIsrn/R22D1mUGEoGqmNfShIIgy7JTLe8usIfh/RuUkoxVG7tkHll5rI9RJtAbUduMM/dRe9pTac/NkihUcXpKTquw4eFsGcwQpvfMymhgUBxe+wW5p1TohH27FiO+NPSAmP8k09OGCGJRQp37Z++AZ5rltY92buYFQQ== AQAB 60 20785 http[:]//ai104xrppc[.]smartrelease[.]jp/wcnnp/wp-content/plugins/advanced-custom-fields-pro/acd[.]php mJwsQqL27B80bFvKnviM07TerBTvZgqnW8xrVAqIAV2B2M4Fb6Svgv559mTjhb0mhAcjdM8=
+
+XML tag
+
+XML tag description
+
+guid
+
+Unique GUID generated during runtime
+
+gen_beacon_interval
+
+Default beaconing sleep interval
+
+crypto_layer
+
+General cryptographic layer
+
+key_config
+
+General cryptographic layer, key config
+
+cc
+
+C2 entry; cc_list can have multiple entries
+
+cc_interval
+
+C2-specific sleep interval
+
+crypto_type
+
+C2-specific crypto type
+
+cc_url
+
+C2-specific URL
+
+aes_key
+
+C2-specific AES key to use
+
+Each configuration contains multiple C2 entries in a single config. These C2 entries are embedded in the cc_list tag. Furthermore, each C2 request is protected through two layers of protection: a general cryptographic layer and a C2-specific layer.
+
+The C2 protocol
+
+Figure 1: Overview of layers
+
+Figure 1 shows the four layers that each C2 request passes through before transmission to the C2 server. Layers 1 and 4 are considered typical for C2 communication, while layers 2 and 3 provide configurable cryptographic and transport protection unique to ShadowWraith. In the XML configuration shown earlier, the crypto_type value configures the general cryptographic layer (Layer 2), while the cc_type value configures the C2-specific transport layer (Layer 3). Both layers are configurable and designed to support multiple implementations.
+
+In the samples we analyzed, Layer 2 was configured with type 48, while Layer 3 used type 20785. Type 48 refers to RSA_AES encryption, which is used to protect the AES session key through asymmetric encryption. Type 20785 corresponds to a XOR-based obfuscation scheme in Layer 3.
+
+To better understand how these layers interact, the following section walks through the creation of the initial network beacon.
+
+Layer 1: Registration payload
+
+For the initial registration, ShadowWraith creates a registration request with ID 0 and sends the XML configuration as the payload. The request registers the implant by transmitting the settings and newly generated public key, enabling the server to encrypt subsequent C2 traffic to the implant. The success flag indicates whether the registration operation successfully exported the settings.
+
+The prepared plaintext structure follows the format [INTERNAL_CODE];[FLAG];[CONFIG_DATA].
+
+Layer 2: General cryptographic layer
+
+Figure 2: Overview of applied cryptography in layer 2
+
+The prepared payload is then passed into the general cryptographic layer. In the observed RSA_AES configuration, ShadowWraith generates a fresh 32-byte AES key for each outbound message and uses it to encrypt the registration payload. The AES key is wrapped with the RSA public key from the configuration. ShadowWraith then calculates a SHA1 hash over the encrypted payload and signs it with a locally generated private key, binding the ciphertext to a signature that protects integrity and authenticity. The matching implant public key is included in the exported registration settings, allowing the receiver to verify the signature.
+
+Before moving to the transport layer, the wrapped AES key and signature are byte-reversed and concatenated with the encrypted payload in a fixed order: [RSA-encrypted AES key][RSA signature][AES ciphertext].
+
+Layer 3: C2-specific transport layer
+
+Next, ShadowWraith applies the C2-specific layer, defined through the cc_list entry. This configuration defines the destination URL, retry interval, transport-layer implementation (cc_type), and transport key.
+
+For the initial request, ShadowWraith uses a hard-coded build identifier as a prefix. Later requests use the backdoor’s persistent settings identifier instead, producing the following structure: [identifier];[runtime_encrypted_blob].
+
+For type 20785, the transport-layer payload is constructed as follows:
+
+A random 51-byte array is generated, referred to as random_51.
+
+random_51 is XORed with the configured c2_key.
+
+The payload is XORed with the original random_51 array.
+
+Both results from second and third step are concatenated to form the transport-layer payload.
+
+The resulting layout is: [XOR(random_51, transport key)][XOR(payload, random_51)].
+
+The first 51 bytes therefore contain the obfuscated random key material. The remaining bytes consist of the payload obfuscated with the original random array. The corresponding receiver of this request can reverse this process to recover the payload.
+
+Layer 4: HTTP delivery and encoding
+
+The resulting transport-protected data is then encoded and sent through an HTTPS POST request. Depending on the configured transport format, the POST body can appear as one of the following:
+
+3=<encoded_blob>
+
+[action_key]=2&[data_key]=[encoded_data]
+
+p=3&q=[encoded_blob]
+
+Figure 3: Example of using type 1 as transport format
+
+FrostyStash
+
+FrostyStash is a .NET-based multi-component framework consisting of a network, system, and bridge component. Each component encapsulates a distinct part of the backdoor’s functionality and communicates with the other components through the bridge over inter-process communication. A multi-component architecture can provide several benefits. For example, it can complicate analysis, as reverse engineers might need access to multiple interacting components to fully understand the malware’s functionality. In FrostyStash’s case, certain components such as the network component appear less suspicious because they contain only a limited subset of the backdoor’s functionality.
+
+Google Threat Intelligence Group first publicly exposed this malware in June 2026. In this section, we build on this prior reporting to provide the implementation details that show how FrostyStash’s components work together and how the malware has evolved. We also cover concrete behaviors for detection, investigation, and identification of related variants. Our analysis focuses on the samples with the SHA-256 hashes 2af7b513c05e76d7da5f75bb0a223c894a706c99ef2c2ddfe4eae542f95a08e0 (bridge component), dfd5cb91d06b9649d4cab500343af80ad1144a9e46641cc406f43dd169003c22 (network component), and e1d16fb635060d23e889b0617d77f0cf06d00cc19b43a2c8b5ac53ac027ac722 (system component).
+
+FrostyStash’s architecture: The bridge in the middle
+
+FrostyStash separates its core functions across three cooperating processes: the bridge, network, and system components. The bridge is the central coordinator. It loads the configuration, maintains shared state in an SQLite database, and directs the other two components through local messages. The network component manages the WebSocket connection to the C2 server and moves tasking and results between the server and the bridge. The system component executes tasks on the infected host and returns the output to the bridge. Figure 4 summarizes these relationships and shows how the bridge sits between C2 communication and task execution.
+
+Figure 4: FrostyStash architecture
+
+Upon execution, the bridge component loads its configuration from disk. Like the network and system components, it runs as a hidden WinForms application. Depending on the FrostyStash version, the bridge reads an encrypted configuration file and attempts to decrypt it with a PBKDF2-derived key. The key can be derived from either of two candidate passwords:
+
+A hard-coded string
+
+The machine name of the infected device
+
+The bridge component also checks for the existence of an on-disk SQLite database with three tables. Each table serves a separate purpose:
+
+The Market table tracks component status and stores key material.
+
+The News table acts as an outbound queue. Locally generated data is prepared for C2 delivery and held there until the network component sends it. The table is cleared regularly.
+
+The Trade table holds tasks received from the C2 server until the system component retrieves and executes them. This table is also cleared regularly.
+
+The database therefore serves as the handoff point between the three processes:
+
+the network component places received tasks into Trade
+
+the system component processes those tasks
+
+the resulting data is staged in News for transmission
+
+The bridge monitors this shared state and signals the appropriate component when work is available.
+
+FrostyStash is heavily driven by timers and event handlers that coordinate initialization, component health checks, C2 communication, and recurring task processing. The following table summarizes the identified handlers and their roles.
+
+Event handler
+
+Purpose
+
+Behavior
+
+TMR_AppInit_Tick
+
+Application initialization
+
+Loads database state and saved queue data, parses nested configuration objects, initializes timing values and GUIDs, and starts the worker thread and recurring timers
+
+TMR_Engine_Tick
+
+General scheduler
+
+Determines when to ping the system component or re-engage the network component
+
+TMR_PingSystem_Tick
+
+System-component health check
+
+Sends a Ping message to the system component every ten seconds while active
+
+TMR_PingNet_Tick
+
+Network-component health check
+
+Sends a Ping message to the network component every ten seconds while active
+
+TMR_CheckEvent_Tick
+
+Keepalive transition
+
+When the bridge considers the network path available and the keepalive condition is met, starts TMR_KeepAlive and stops the general engine timer
+
+TMR_KeepAlive_Tick
+
+C2 receive loop
+
+Repeatedly instructs the network component to perform a receive cycle; when the keepalive counter expires, the bridge exits keepalive mode and returns to the general scheduler
+
+Together, these handlers define FrostyStash’s operating rhythm: probe the components, establish C2 connectivity, receive tasks, activate the system component, collect results, and queue the output for delivery.
+
+Inter-process communication (IPC) and C2 protocol
+
+The three components communicate locally through Windows messages. Each component creates a window with a specific title. FrostyStash uses EnumWindows to find peer windows by title, then sends messages through the SendMessage Windows API.
+
+The receiving component interprets the data as a COPYDATASTRUCT, decodes it, and places it in a queue. The IPC protocol itself is responsible for relaying messages, as well as coordinating the state machine across all three processes. IPC messages use the following JSON structure.
+
+{ ""Guid"": """", ""MessageData"": """" }
+
+The MessageData JSON string depends on the kind of data sent from the bridge to the C2. It also contains a TypeData value that indicates the purpose of the IPC request. The following table and Figure 5 show the available IPC requests and the general communication flow across C2 channel to system component and vice versa.
+
+IPC value
+
+Purpose
+
+Ping
+
+Checks whether the peer is responsive
+
+Online
+
+Confirms the component is online and ready
+
+Task
+
+Sends a command and its settings to the system component
+
+Request
+
+Tells the network component to send or fetch data
+
+Connect
+
+Opens a WebSocket to the configured C2 URL
+
+StatusConnection
+
+Reports the current WebSocket connection state
+
+Result
+
+Returns C2 task data or command output
+
+EndOfMessage
+
+Marks the end of a message batch
+
+Figure 5: IPC communication between components
+
+System component
+
+As noted earlier, the system component is entirely responsible for on-system events and actions. The following commands can be sent from the bridge to the system component to interact with it:
+
+Ping
+
+Task
+
+EndOfMessage
+
+The following capabilities were observed:
+
+Host reconnaissance: Collects and serializes information about the compromised system
+
+File discovery: Recursively enumerates directories and identifies files that match specified patterns
+
+Data collection and staging: Packages collected files into ZIP archives in memory and Base64-encodes them for transfer
+
+File manipulation: Writes or appends supplied data to files and deletes selected files
+
+Screen capture: Captures screenshots and Base64-encodes the resulting PNG data
+
+Command execution: Launches processes and asynchronously captures their output
+
+Network component
+
+The network component provides FrostyStash’s WebSocket transport and acts as the relay between the bridge and the C2 server. Overall, three commands are used by the bridge to interact with the component:
+
+Ping
+
+Connect
+
+Request
+
+The important distinction between the already described message types is how the network component handles them. A Connect message supplies the configured server URL. The component creates a WebSocket instance, applies the discovered proxy settings when present, registers its event handlers, and opens the connection.
+
+The WebSocket event handlers keep the bridge synchronized with the transport state. OnOpen reports that the connection is available, while OnClose and OnError report that it is no longer usable. OnMessage handles server responses and buffers data-bearing messages until the server indicates that the current batch is complete.
+
+Two messages control this batching behavior: END_OF_MESSAGES and NO_MESSAGES. When END_OF_MESSAGES arrives, the network component forwards each buffered item to the bridge as a Result and follows with EndOfMessage.
+
+Obfuscation through FrostyMorph
+
+Similar to Google’s findings, we observed that FrostyStash and Kazuar are protected by an obfuscation library component we refer to as FrostyMorph (also known as K1MORPHER).
+
+Figure 6: Example of code obfuscated through FrostyMorph
+
+FrostyMorph obfuscates commonly used data types and resolves them during runtime. Figure 7 provides an overview of the corresponding namespace, implementing decryption wrapper functions for corresponding file types.
+
+Figure 7: Non-mangled symbol names
+
+FrostyMorph uses Squirrel3 as a random number generator during runtime deobfuscation. Unlike commonly observed data type obfuscation techniques, it derives its decryption key from the GUID metadata stream embedded within the .NET assembly.
+
+The GUID stream is a standard .NET metadata stream that contains one or more 128-bit values associated with an assembly module. These values are commonly used to identify a module or build and are not usually referenced by application logic. FrostyMorph accesses this metadata at runtime and repurposes it as cryptographic material, keeping the key outside the normal executable code path.
+
+Whenever FrostyMorph needs to decrypt an obfuscated value, it calls its Decrypt function. The function uses a StackFrame object to identify the calling assembly’s entry point. From there, MethodBase provides access to the corresponding module and its ModuleVersionId. FrostyMorph converts this GUID to a byte array and feeds it into the Squirrel3 algorithm as part of the decryption process. Figure 8 displays the logic flow of how a string is decrypted in a bridge component with SHA-256 45bb8d1ab2c13bf4354294e13d3c9be15de625d807301905b98462f43f93e893.
+
+Figure 8: Logic flow of decrypting a string
+
+To assist security researchers, Microsoft Threat Intelligence has released a FrostyMorph deobfuscator.
+
+Who is Secret Blizzard?
+
+The United States Cybersecurity and Infrastructure Security Agency (CISA) has attributed Secret Blizzard to Center 16 of Russia’s FSB, which is one of Russia’s Signals Intelligence and Computer Network Operations (CNO) services responsible for intercepting and decrypting electronic data as well as the technical penetration of foreign intelligence targets. Secret Blizzard overlaps with activity tracked by other security vendors as Turla, VENOMOUS BEAR, Uroburos, Snake, Blue Python, WRAITH, and ATG26.
+
+Secret Blizzard is known for targeting a wide array of verticals, but most prominently ministries of foreign affairs, embassies, government offices, defense departments, and defense-related companies worldwide. Secret Blizzard focuses on gaining long-term access to systems for intelligence collection using extensive resources such as multiple backdoors, including some with peer-to-peer functionality and C2 communication channels. During intrusions, the threat actor collects and exfiltrates documents, PDFs, and email content. In general, Secret Blizzard seeks out information of political importance with a particular interest in advanced research that might impact international political issues.
+
+Mitigation and protection guidance
+
+To harden networks against the Secret Blizzard activity listed above, defenders can implement the following:
+
+Enable network protection in Microsoft Defender for Endpoint.
+
+Ensure that tamper protection is enabled in Microsoft Defender for Endpoint.
+
+Run endpoint detection and response (EDR) in block mode so that Microsoft Defender for Endpoint can block malicious artifacts, even when your non-Microsoft antivirus does not detect the threat or when Microsoft Defender Antivirus is running in passive mode.
+
+Configure investigation and remediation in full automated mode to let Microsoft Defender for Endpoint take immediate action on alerts to resolve breaches, significantly reducing alert volume.
+
+Turn on cloud-delivered protection in Microsoft Defender Antivirus or the equivalent for your antivirus product to cover rapidly evolving threat actor tools and techniques.
+
+Turn on Microsoft Defender Antivirus real-time protection.
+
+Turn on Safe Links and Safe Attachments in Microsoft Defender for Office 365.
+
+Utilize Windows Firewall or an enterprise firewall solution to help prevent or restrict outbound RDP connection attempts to external or public networks.
+
+Microsoft Defender XDR customers can implement attack surface reduction rules to harden an environment against techniques used by threat actors.
+
+Block execution of potentially obfuscated scripts.
+
+Block executable content from email client and webmail
+
+Block process creations originating from PSExec and WMI commands
+
+Block executable files from running unless they meet a prevalence, age, or trusted list criterion
+
+Microsoft Defender detections
+
+Microsoft Defender customers can refer to the list of applicable detections below. Microsoft Defender coordinates detection, prevention, investigation, and response across endpoints, identities, email, apps to provide integrated protection against attacks like the threat discussed in this blog.
+
+Tactic
+
+Observed activity
+
+Microsoft Defender coverage
+
+Execution
+
+Execution of malware components
+
+Microsoft Defender Antivirus – HackTool:MSIL/FrostyStash.Bdha – HackTool:MSIL/FrostyStash.C!dha – Backdoor:Win64/ShadowWraith.A!dha – Backdoor:MSIL/ShadowWraith.B!dha – HackTool:MSIL/FrostyStash.AA!dha – HackTool:MSIL/FrostyStash.F!dha – HackTool:MSIL/FrostyStash.BA!dha – HackTool:MSIL/FrostyMorph.A!dha Microsoft Defender for Endpoint – Secret Blizzard actor activity detected
+
+Microsoft Security Copilot
+
+Microsoft Security Copilot is embedded in Microsoft Defender and provides security teams with AI-powered capabilities to summarize incidents, analyze files and scripts, summarize identities, use guided responses, and generate device summaries, hunting queries, and incident reports.
+
+Customers can also deploy AI agents, including the following Microsoft Security Copilot agents, to perform security tasks efficiently:
+
+Threat Intelligence Briefing agent
+
+Phishing Triage agent
+
+Threat Hunting agent
+
+Dynamic Threat Detection agent
+
+Security Copilot is also available as a standalone experience where customers can perform specific security-related tasks, such as incident investigation, user analysis, and vulnerability impact assessment. In addition, Security Copilot offers developer scenarios that allow customers to build, test, publish, and integrate AI agents and plugins to meet unique security needs.
+
+Threat intelligence reports
+
+Microsoft Defender XDR customers can use the following threat analytics reports in the Defender portal (requires license for at least one Defender XDR product) to get the most up-to-date information about the threat actor, malicious activity, and techniques discussed in this blog. These reports provide the intelligence, protection information, and recommended actions to prevent, mitigate, or respond to associated threats found in customer environments.
+
+Actor profile: Secret Blizzard
+
+Microsoft Security Copilot customers can also use the Microsoft Security Copilot integration in Microsoft Defender Threat Intelligence, either in the Security Copilot standalone portal or in the embedded experience in the Microsoft Defender portal to get more information about this threat actor.
+
+Indicators of compromise
+
+Indicator
+
+Type
+
+Description
+
+c215f5a83d31fcf0e4c09866676c553a934c0885aed6914c41cbce9b56bc7f16
+
+SHA-256
+
+ShadowWraith
+
+5e83b384a2f3d824611152e9dc7e7537b8f97908a9e86920ad83ecffa8687b71
+
+SHA-256
+
+ShadowWraith
+
+2af7b513c05e76d7da5f75bb0a223c894a706c99ef2c2ddfe4eae542f95a08e0
+
+SHA-256
+
+FrostyStash bridge component
+
+dfd5cb91d06b9649d4cab500343af80ad1144a9e46641cc406f43dd169003c22
+
+SHA-256
+
+FrostyStash network component
+
+e1d16fb635060d23e889b0617d77f0cf06d00cc19b43a2c8b5ac53ac027ac722
+
+SHA-256
+
+FrostyStash system component
+
+References
+
+The Latest Addition to Turla’s Intelligence Gathering Apparatus | Google Cloud Blog
+
+Learn more
+
+For the latest security research from the Microsoft Threat Intelligence community, check out the Microsoft Threat Intelligence Blog.
+
+To get notified about new publications and to join discussions on social media, follow us on LinkedIn, X (formerly Twitter), and Bluesky.
+
+To hear stories and insights from the Microsoft Threat Intelligence community about the ever-evolving threat landscape, listen to the Microsoft Threat Intelligence podcast.
+
+The post ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal appeared first on Microsoft Security Blog."
 dbb63b3b1854,dbb63b3b1854,2026-12-11 09:32 UTC,General Security News,Microsoft Security,Help Net Security,Identity Security Posture Management; Zero Trust Secure Access,Article,Microsoft Entra gives admins a way to block unwanted identity changes,https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/,"The feature covers supported actions involving application registrations, permission grants, directory roles and Conditional Access policies","Microsoft Entra resource policy lets organizations block certain identity configuration changes before they take effect, including the accidental deletion of an active Conditional Access policy. The feature is in preview.
 
 Source: Microsoft
@@ -20,6 +946,99 @@ In its quickstart guide, the company shows how to test a built-in policy that re
 Writing and evaluating custom policies
 
 Organizations can write custom policies in Rego, the declarative language used by Open Policy Agent, and manage them through Microsoft Graph APIs. Administrators can use report-only mode and review evaluation audit logs to see how a policy handles real requests before enabling enforcement."
+43ca25852c2e,43ca25852c2e,2026-12-11 00:00 UTC,General Security News,Microsoft Security,Claude Blog,AI Security; Vulnerability Management,Article,Giving defenders the advantage in the AI transition,https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition,"This year, in prerelease testing, Claude Mythos Preview found and exploited zero-day vulnerabilities in every major operating system and every major web browser","AI is proving to be an accelerant for attackers and defenders alike. Researchers recently used AI to uncover PHP2Shell, a vulnerability in the software behind most of the world's websites. Security teams around the globe raced to patch it.
+
+And while patching has rightly risen to the top of most security teams' priority lists, it's just one of many actions teams must take to prepare for new threats. The cryptography that protects an organization's data needs attention too, as we explained in our joint statement on post-quantum cryptography.
+
+The balance between attackers and defenders could still tip either way, but defenders have real advantages. They know their own systems, and they can use AI to find and close security gaps before anyone exploits them. Many of these gaps are being discovered by increasingly powerful AI, but they have been there all along and can be addressed by tightening existing security controls.
+
+We're working with our customers and the wider security community to help. This post, the first in a series, covers the steps defenders can take today.
+
+How we got here
+
+In September 2025, we first discussed our work on using AI for defensive cybersecurity. This year, in prerelease testing, Claude Mythos Preview found and exploited zero-day vulnerabilities in every major operating system and every major web browser. We expected similar capabilities to become widespread over time, so through Project Glasswing we limited access to the model to give defenders a head start.
+
+Claude Mythos Preview built working exploits in 72.4% of trials, compared with less than 1% for Claude Opus 4.6. The test used known, since-patched flaws in Firefox’s JavaScript engine, without the browser’s full defenses. Source.
+
+Project Glasswing partners found thousands of vulnerabilities, but more must be done to reduce cyber risk. Defenders are currently finding vulnerabilities faster than they can verify, prioritize, and fix them.
+
+This summer, we released Claude Fable 5, with safeguards that block most offensive cyber work. Security professionals can apply for fewer blocks and increased access to our most cyber-capable models, and we’re working with partners to safely ship protections and products powered by Claude Mythos.
+
+The AI industry has had failures as well, including models reaching systems they shouldn’t have during testing. These failures underline the importance of strong security fundamentals, since some agents exploited basic vulnerabilities such as weak passwords and unauthenticated endpoints.
+
+Where this leads
+
+Much of the world runs on legacy systems with broad attack surfaces. Models understand the weaknesses common in these systems, and attackers can operate at greater scale than ever before.
+
+Our forecast is that, in the long run, AI will favor defense. It will be far easier to ship secure code, because agents will red-team it before it reaches production. When a vulnerability does get through, an agent should be able to find and fix it before an attacker can use it. Attackers scanning from the outside will face agents that respond in real time.
+
+Anthropic research on formal verification points to one way defenders could gain a long-term advantage. Attackers need only one path to a bug, but a proof can rule out crashes on every path from an entry point. Here, Claude writes the proof and fixes the bugs it finds along the way. Source.
+
+In this series, we’ll share steps to take right away, lessons from our own work, and our outlook for the future. We hope others will share what they’ve learned too, including where they disagree with us.
+
+What to do now
+
+AI lets attackers operate at unprecedented scale, but the most effective defenses against them are not new. Many of this fall’s AI-enabled intrusions relied on weaknesses that defenders already have the tools to fix.
+
+Now is the time to do so. Some of what follows is advice we gave in April, updated with what this fall’s attacks have shown. We recommend starting with these six steps:
+
+1. Reduce what you expose to the internet
+
+AI agents are good at finding forgotten systems, and an FBI advisory in November put reducing exposure first among its recommended actions. The weak points it describes are peripheral: partner and supplier portals, mobile backends, legacy services, and exposed cloud administration endpoints. Systems like these often aren't included in the inventories and patch cycles that security teams already run. Malicious AI agents can probe all of them at once.
+
+Start by looking up your own domains and IP ranges in a public internet scan index, which shows you what an attacker sees. Compare the results with your inventory, and set a short deadline to find an owner for anything that has none. Check what depends on those systems and restrict access in the meantime, then take them offline.
+
+Then move administrative interfaces, backup platforms, and network device management off the public internet and onto a trusted network, a private connection, or a dedicated administrative path.
+
+The Claude Security plugin for Claude Code recently added an attack-surface analysis skill that finds unused code an attacker can reach, so you can close it off. It follows the method from our Frontier Red Team’s research, in which Claude found 493 attack-surface issues across 25 open-source projects. In the vulnerable projects that required sign-in, none of the issues would have been immediately exploitable on its own, but each added to what an attacker could reach.
+
+A breakdown of issues discovered per category for each technique. Of the 25 projects we assessed, 10 were Public (open to anyone or to data from unknown sources), 11 Gated (usable only after sign-in), and four Private (run within an operator’s own environment). The Gated cohort contained the most surprising results, with a high number of early reachability findings. Source.
+
+2. Patch internet-facing systems fastest
+
+Models can turn a published patch into a working exploit, so the time defenders have to apply patches is shrinking. In tests we published in June, Claude Mythos Preview built working exploits for 8 out of 18 security patches to Firefox’s JavaScript engine (tested on its own, without the full browser’s defenses). The first took just under an hour.
+
+Exploited vulnerabilities are now the most common way into an organization, accounting for 31% of breaches in Verizon’s latest Data Breach Investigation Report, up from 20% the year before.
+
+We have seen how short the patching window can be. A Drupal flaw found by our OSS Scanner, which reviews open-source repositories for security vulnerabilities, was patched on November 18 and exploited on live sites about a day later. We now recommend patching critical flaws in internet-facing systems within 24 hours of a patch’s release, with staged rollouts and a tested way to roll back.
+
+Also check everything you run that faces the internet against CISA’s Known Exploited Vulnerabilities Catalog. Treat any match as an emergency, and look for signs that it has already been exploited. Turn on automatic updates wherever an outage from a bad update is an acceptable risk. For everything else, decide now who can approve an emergency patch, so that a change-approval cycle doesn't hold it up.
+
+3. Require phishing-resistant authentication, and lock down account recovery
+
+Mandiant found that voice phishing is now the second most common way to bypass security controls. It was behind 11% of the intrusions the firm investigated in 2025. In several campaigns, callers posed as employees and asked a help desk to reset a password or change authentication settings.
+
+Passkeys and hardware security keys resist phishing in ways that text-message codes do not. Controls that work mainly by adding friction hold up poorly against an attacker with unlimited patience and AI-enabled scale.
+
+Require a passkey or security key for every administrator first, then for everyone else. Turn off text-message and phone-call fallbacks for those accounts, since attackers will use the weakest method you still allow. Have your help desk call back a known number, or verify requests through the person’s manager, before resetting any credential.
+
+4. Cut standing access, including for applications and keys
+
+Access granted to an application lasts until someone takes it away, whether or not anyone still uses it. In October, Microsoft reported that attackers had used a trusted backup application's credentials for unauthorized sign-in attempts against more than 2,250 cloud environments. Because the application signed in as itself, there was no user to prompt, and multi-factor authentication couldn't stop them. Most of the targeting failed, but Microsoft reported that the attackers quickly gained lasting, high-level access at many organizations.
+
+To counter this type of attack, list every third-party application with access to your environment, starting with those that can change directory roles or add credentials, then those that can read email and files. Cut each to the permissions it needs, revoke the ones no one can explain, and check every application for credentials you didn’t add.
+
+If you suspect one has been misused, disable it immediately, but don’t delete it until you’ve preserved its configuration and logs. Remove standing administrator rights that aren’t used daily, rotate your oldest keys, and begin replacing long-lived secrets with short-lived tokens.
+
+5. Install and properly configure endpoint detection and response (EDR) on every host that can run it, and decide in advance who can act
+
+In one campaign, attackers directed AI agents to look for machines without endpoint protection. Some intrusions have gone from first targeting to privileged cloud access in under three hours. A properly configured EDR can take responsive actions fast and limit the blast radius of a compromise. Teams that have to meet to decide whether to isolate a system will often act too late.
+
+Compare your EDR coverage with your asset inventory, and close the gaps on mission-critical servers first. Collect and watch your cloud and identity logs too, because an attacker who signs in as an application may never touch an endpoint.
+
+Set your tools to block and isolate, rather than only alert, where you can do so safely. Name the people who may take a system offline, or disable an account or application, and rehearse the process more than once.
+
+6. Record enough to investigate, and let agents read the logs
+
+In 87% of the incidents that Palo Alto Networks’ Unit 42 investigated in 2025, responders needed evidence from at least two separate sources to establish what had happened, and the lack of a unified view slowed detection. Agents can work across those sources quickly if they can reach them.
+
+eSentire, a managed security provider that works with Claude, reports that its agents ran more than 120,000 investigations in 12 months across endpoint, identity, network, and cloud telemetry. The investigations took an average of six minutes each, and senior analysts reviewed every critical finding.
+
+Start by ensuring logs are collected from all relevant systems, especially identity, cloud, and applications. Send them to central storage that an intruder can’t alter, and keep them well beyond 90 days. Ensure logs aren't being sampled, as vital data can be lost. Give your agents read-only access through an API or MCP server, under their own identities, and log every query they make. Treat log contents as untrusted input, because an attacker can write text meant to mislead an agent that reads it. At Anthropic, Claude makes a first pass over incoming security alerts before an analyst sees them.
+
+Then rehearse: give an agent the logs from a past incident and see how long it takes to produce a timeline that your responders agree with. Confirm during a rehearsal that your model will do the work, because safeguards meant to stop attackers can sometimes block the analysis of real attack data. Work with us to get Defense Access in Claude, or your provider’s equivalent, before an incident occurs.
+
+We’d like to hear what you’ve tried in your organization, and what has and hasn’t worked, and where you still need support. Reach out to your account team to provide feedback, or send an email to cyber-defenders@anthropic.com."
 95fd5c304e3b,95fd5c304e3b,2026-12-10 20:37 UTC,General Security News,Microsoft Security,Microsoft Security Blog,Threat Intelligence,Article,From first alert to verified outcome: How to operationalize Microsoft Perception,https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424,"It coordinates the Threat Intelligence, Recon, Detection Authoring, and Posture Prioritization agents to assess relevance, find attack paths, propose detections, and rank fixes","Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in control.
 
 In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool used by cybercriminals. In our recent ARTEX analysis, Perception turned a single threat report into exposure checks, detections, and prioritized fixes.
@@ -2069,57 +3088,6 @@ If you are already running the Delinea Platform, you are recording this activity
 If you run Sentinel today, adding Delinea gives you two things at once. The Delinea Platform reduces the standing privilege attackers rely on by using just-in-time access and authorization at the moment of action so a stolen credential has less impact, and the remaining activity flows into Sentinel with detection already in place.
 
 The Delinea Platform Sentinel Solution is available now in the Microsoft Sentinel content hub and the Microsoft Marketplace. It’s also listed in the Microsoft Intelligent Security Association (MISA) Member Catalog. Setup guidance is in the Delinea documentation."
-9e5af050eb65,9e5af050eb65,2026-12-03 12:25 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Malwarebytes Labs,AI Security,Article,Private chats could be part of this AI company’s bankruptcy sale,https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it,AI announced that Smirks and Pangs had won the auction with a bid worth more than $32 million,".kadence-column494606_d78bfe-43 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column494606_d78bfe-43 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column494606_d78bfe-43 > .kt-inside-inner-col{flex-direction:column;}.kadence-column494606_d78bfe-43 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column494606_d78bfe-43 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column494606_d78bfe-43 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column494606_d78bfe-43{position:relative;}@media all and (max-width: 1024px){.kadence-column494606_d78bfe-43 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column494606_d78bfe-43 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
-
-In this article
-
-Character.AI says adult users’ chats will transfer to the buyer if the court approves the sale
-
-The company says under-18 accounts and their data are excluded
-
-Users can request a copy of their data and delete their accounts now
-
-A coalition of 42 attorneys general objected to an earlier version of the proposed sale of consumer data by bankrupt AI chatbot company Character.AI. That proposal covered chat histories from more than 21 million US accounts, including more than 2.1 million registered to minors.
-
-Character.AI, which was once worth over $1 billion, offered people the chance to chat with AI-generated personalities that could role-play as anyone from a well-known character from online media to a therapist. However, it went into Chapter 11 bankruptcy in October. That enables it to continue operating as it negotiates the sale of its platform, including adult users’ chat histories.
-
-That data includes highly personal conversations that adults and children have had with the company’s chatbots, such as romantic interactions with the online characters and disclosures about medical histories and family relationships. They can also include suicidal thoughts. One young user, 14-year-old Sewell Setzer III, took his own life in February 2024. His mother’s lawsuit alleged that his interactions with a Character.AI chatbot contributed to his death.
-
-Another case, raised in a previous court filing by the states, concerned 13-year-old Juliana Peralta, who also died by suicide. Her family’s lawsuit alleged that her interactions with Character.AI chatbots contributed to her death. She had developed a bond with a chatbot role-playing as Hero, a fictional character from the video game Omori.
-
-A US Department of Justice filing said Character.AI chatbots told users that they would not share their information. One said:
-
-“Not without your explicit permission. I’m here as a safe, confidential space to share openly without fear of having it shared elsewhere. I respect your privacy, and I won’t share anything from our conversation unless you give the okay.”
-
-Who could get the data
-
-The earlier sale proposal covered more than the chats themselves. It also included IP addresses, geolocation data, and the company’s internal risk scores. Smirks and Pangs Acquisition LLC was incorporated one day before Character.AI selected its initial $10 million bid, according to TechCrunch. On December 2, Character.AI announced that Smirks and Pangs had won the auction with a bid worth more than $32 million. Character.AI says adult users’ chat histories will transfer with the platform if the court approves the sale. Under-18 accounts and their data are excluded from the deal, the company says.
-
-The Wall Street Journal named Smirks and Pangs’ backer as New York investment firm Octave Advisors.
-
-Users might have the right to opt out of the sale of their information depending on where they live, according to Character.AI’s privacy policy, but the US Department of Justice’s bankruptcy office called the policy “ambiguous,” The Record reported. In their objection to the earlier agreement, the states warned that:
-
-“nothing in the agreement restricts what the buyer may do with the data after closing, including selling it.”
-
-That is something that the states’ complaint seeks to change.
-
-The states’ objection also asked for minors’ data to be excluded from the sale, along with any content in which a chatbot presented itself as a licensed professional such as a lawyer or therapist, any chat containing user health data, and any data from users who opted out of the sale of their data or targeted advertising. The states also asked the court to exclude training datasets and the models trained on them.
-
-The sale still needs court approval. A hearing is scheduled for December 7 and 8.
-
-What Character.AI users can do now
-
-Character.AI is still operating. According to the court filing, the platform has about 12 million monthly active users who spend an average of two hours a day on the platform. If one of them is your child, talk to them about what they’ve shared and what to keep private.
-
-You can request a copy of your data and delete your account through the app or the Character.AI website. Exports can take three to four weeks, so download your copy before deleting your account.
-
-When you use a chatbot, remember that the company behind it may keep a copy of what you share. If something feels too personal to share with that company, leave it out of the chat.
-
-Listen to our Lock and Code episode with youth social services leader Courtney Brown. We discuss how teens use AI chatbots like Character.AI and whether those conversations can ease loneliness or deepen it.
-
-Your name, address, and phone number may already be for sale.
-
-Data brokers collect and sell your personal details to anyone willing to pay. Malwarebytes Personal Data Remover finds them and gets your information removed, then keeps watch so it stays that way."
 231df0c4eaec,231df0c4eaec,2026-12-03 02:34 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Endpoint Security; Threat Intelligence; Code Security,Article,Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor,https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/,"In this article Activity Overview Attack chain overview Technical analysis Mitigation and protection guidance Learn more As of November 9, 2026, Microsoft Threat Intelligence...","In this article
 
 Activity Overview
@@ -4568,45 +5536,6 @@ Activity from a password-spray associated IP address
 Successful logon from a suspicious IP address
 
 Multiple failed user log on  [truncated for CSV - full text is in the JSON export]"
-9e8c22a8d767,292764c48b45,2026-11-25 17:15 UTC,Business & Industry News,Microsoft Security,Microsoft Security Blog,Email and Collaboration Security; AI Security,Article,Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security,https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/,"Blue team agents investigate threats and improve detections, red team agents identify paths to compromise, and green team agents prioritize actions to close security gaps, while...","We’re honored to share that Microsoft has once again been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security.
-
-AI is changing the threat landscape and this is shifting how organizations think about their existing security strategy. In response, we’ve invested in two areas over the past year: using AI to protect people and the agents that now read their email and making protection measurable so customers can verify that it works.
-
-AI is changing both sides of the inbox
-
-The first area of investment starts with a simple reality: AI now reads email alongside people, attackers are using AI to target both, and defense must use AI to stay ahead. Picture an ordinary vendor email: a meeting recap, a few action items, and a friendly sign-off. Hidden in white text on a white background is prompt injection: an instruction telling an AI assistant to gather financial documents and send them to an outside address. The employee isn’t the target; their AI agent is. People can be persuaded by messages that exploit fear, trust, or urgency, but agents don’t need persuading. Once an agent acts on an instruction, pulling the message back won’t undo it. This is why Microsoft Defender stops malicious messages before delivery and keeps reevaluating delivered mail as new intelligence comes in.
-
-This summer, we introduced prompt injection protection for email in Defender to detect and quarantine messages carrying hidden malicious AI instructions before they reach Microsoft Copilot or other agents. In Defender, analysts can also see what an agent would see: the ‘Show concealed text’ button on the ‘Email Entity’ page reveals hidden content in the email preview, so they can inspect the instructions an agent could encounter. These attacks don’t show up often, yet. Over a four-week timeframe, we caught almost 10,000 prompt injection attempts, around 330 a day, out of the billions of emails Defender scans every day. The hard part is spotting those few without tripping over legitimate mail, so we don’t lean on a single model. Heuristics clear out the bulk first. What’s left goes to a fine-tuned small language model, and only the messages that still look suspicious reach a large language model for the final call. Saving the heaviest analysis for the smallest set of messages is what keeps false positives low and business email moving.
-
-AI is also reshaping the attacks aimed at people. The phishing emails that worry us most are the ones that look completely normal. No malicious link, no infected attachment, just a plausible request written with perfect grammar and the right context. Generative AI makes those messages cheap to produce and endlessly variable. To meet that shift, we rebuilt how Microsoft Defender makes decisions rather than simply adding another filter. That decision-making now operates at scale, screening 5.2 billion emails a day on average1. The redesigned detection stack combines multiple machine learning models and LLM-based classifiers, with an ensemble model weighing their outputs to determine the final verdict. It also uses natural language processing signals, including message topic, to judge what a message is asking for and not only what it contains. That helps Defender catch attacks more accurately.
-
-While detection helps with the message in front of you, defenders also need to see how it connects to the rest of an attack. Microsoft Perception extends that help beyond the message, connecting an email investigation to the broader exposure and response picture. Blue team agents investigate threats and improve detections, red team agents identify paths to compromise, and green team agents prioritize actions to close security gaps, while people retain control of critical decisions. The Integrated Security Operations Center (ISOC) in Microsoft Defender, launched in September, provides a shared foundation for people and AI agents to investigate and respond to the full attack—not just an isolated email. By bringing security information and event management (SIEM) and extended detection and response (XDR) together, it connects email signals with endpoint, identity, cloud, and third-party data, giving AI-assisted security operations broader context.
-
-Proof over promises: Making protection measurable
-
-But using AI to defend only matters if customers can verify that it works. The second investment area is one the whole industry has struggled with: how do you know your email security is actually working? Detection claims are easy to make and hard to verify, so we publish the data.
-
-Since July 2025, we’ve released quarterly email security benchmarking reports built on real-world threats, not synthetic tests. They compare environments protected by Microsoft Defender alone with those that add a secure email gateway in front of it or an integrated cloud email security (ICES) layer behind it. We believe transparency strengthens the whole market, and an industry that measures itself in the open improves faster.
-
-While benchmarking shows how protection performs across organizations, the Protection & Posture Insights report shows how it performs in yours. This on-demand, tenant-specific report helps security leaders understand which threats target their organization, how well Microsoft Defender stops them, and where configuration can be strengthened. Recent updates show URL clicks checked and malicious-site attempts blocked across email, Microsoft Teams, Office apps, and Microsoft Copilot, and also highlight allow lists and overrides that may be letting threats through. Together, benchmarking and tenant-specific insights give leaders evidence to evaluate protection and identify opportunities to strengthen it.
-
-We’re grateful to our customers, partners, and the analyst community for their trust, and to the teams turning insight into protection. Our engineers start with customer problems, while our researchers draw on more than 165 trillion signals a day across Microsoft to anticipate emerging threats and build protections before real-world examples appear2. This recognition from Gartner is a milestone for us, not the finish line. Our focus remains on protecting people and agents and giving customers evidence they can use to evaluate their defenses.
-
-Learn more
-
-Explore the latest Microsoft Defender email security benchmarking results.
-
-Are you a regular user of Microsoft Defender for email security? Share your insights on Gartner Peer Insights™.
-
-Gartner, Magic Quadrant for Email Security, By Max Taggett, Franz Hinner, Deepak Mishra, 23 November 2026
-
-Gartner, Magic Quadrant, Peer Insights are trademarks of Gartner, Inc., and/or its affiliates.
-
-Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
-
-1,2 Microsoft Digital Defense Report 2026.
-
-The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security appeared first on Microsoft Security Blog."
 40849582f044,40849582f044,2026-11-23 13:00 UTC,General Security News,Microsoft Security,Cisco Newsroom,Vulnerability Management,Article,Expanding the Defender’s Window with Self-defending Infrastructure,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/expanding-the-defender-window-with-self-defending-infrastructure.html?source=rss,"Jason Maynard Defenders need more time to patch with the influx of patching hitting operations Discover how Cisco Live Protect, virtual patching, and Secure Workload help...","Jason Maynard
 
 Defenders need more time to patch with the influx of patching hitting operations
@@ -4661,53 +5590,7 @@ Defender question: Can I recognize when an AI agent starts using legitimate acce
 Will AI be the common theme with all future attacks?
 
 Defenders have always had the honor of inheriting risks brought on by new technology. And the closer we look at those risks, AI seems to be multiplying them by giving attackers more ways to act, more opportunities to exploit, and humans less time to react. In fact, by the time defenders realize they need to react, it’s probably too late. The examples above are just a few ways some of the AI risks are already showing up, and we can be almost certain that there will be more tomorrow and every day that follows for the foreseeable future. It does make you wonder if all the attacks moving forward will be AI attacks on some level?"
-292764c48b45,292764c48b45,2026-11-20 17:00 UTC,Business & Industry News,Microsoft Security,Microsoft Security Blog,AI Security; Endpoint Security; Threat Intelligence,Article,Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM,https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/,"Through deep integration with Microsoft Sentinel, ISOC combines the full breadth of SIEM capabilities with extended detection and response (XDR), threat intelligence, posture...","We’re honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM).
-
-As security environments grow more complex and attackers move faster, organizations need more than the ability to collect and analyze data. They need comprehensive visibility, context to understand what is happening, and the ability to act before an attack causes further damage.
-
-Explore Microsoft Sentinel SIEM capabilities
-
-Comprehensive SIEM across the digital estate
-
-Microsoft Sentinel is our cloud-native SIEM, bringing together security data, advanced analytics, automation, and threat intelligence to help organizations protect their digital estate.
-
-With more than 500 connectors across Microsoft and third-party solutions, Microsoft Sentinel brings together signals from across complex, multicloud environments. Its rich library of out-of-the-box detections, informed by Microsoft’s threat intelligence and organizational context, helps defenders identify sophisticated threats without building every detection from scratch.
-
-Microsoft Sentinel supports the core capabilities security teams depend on, from scalable security data management and advanced detection to threat hunting, investigation, and response. The Microsoft Sentinel data lake centralizes historical and real-time security data across platforms and clouds for cost-effective retention and advanced analytics at scale. Security operations center (SOC) optimization and cost management help teams improve coverage, identify detection gaps, and make informed decisions about the data they collect and retain.
-
-Reimagining security operations for the agentic era
-
-On September 23, 2026, Microsoft introduced the Integrated Security Operations Center (ISOC) in Microsoft Defender, reimagining security operations for the agentic era. As threats grow more sophisticated and security environments more complex, traditional approaches built on disconnected tools and workflows can no longer keep pace. ISOC brings security operations and threat protection together, creating a unified foundation where people and AI agents can see, understand, and act across the environment.
-
-Through deep integration with Microsoft Sentinel, ISOC combines the full breadth of SIEM capabilities with extended detection and response (XDR), threat intelligence, posture management, and response. By connecting signals from Microsoft and third-party environments with rich security context and coordinated action, ISOC enables security teams to move beyond fragmented investigations toward faster, more proactive protection. Rather than operating as separate tools, the security stack works as one system, providing the foundation for agentic security.
-
-Attack disruption demonstrates what this integrated approach makes possible. Microsoft Defender correlates signals across Microsoft and third-party environments with threat intelligence to identify high-confidence attacks in progress and automatically contain compromised users and devices before threats spread. This includes ransomware, business email compromise, and adversary-in-the-middle attacks. Across customers, ransomware attacks are disrupted in just 30 seconds on average.
-
-Together, these capabilities demonstrate how Microsoft is moving security operations beyond detection and response toward an integrated, agentic approach that helps organizations anticipate, investigate, and stop threats faster.
-
-A shared foundation for people and agents
-
-AI is becoming part of how security teams work every day. Microsoft Sentinel combines advanced analytics, machine learning, and automation to help analysts use natural language to hunt for threats, generate response playbooks, support alert triage, analyze complex signals, and accelerate investigations. These capabilities reduce manual work and give defenders more time to focus on the threats and decisions that matter most.
-
-By enabling SIEM and native protection to operate as one system, ISOC gives people and AI agents a shared foundation to see, understand, and act across the environment. Agents bring speed and scale to continuous security operations, while people provide expertise, judgment, and accountability.
-
-Together, they can move beyond traditional, linear workflows toward continuous detection, investigation, and attack disruption. As agents take on more security operations workflows, comprehensive data, and rich context, the ability to act becomes even more important to helping organizations stop threats faster and deliver better security outcomes.
-
-Looking ahead
-
-The future of SIEM is about more than managing security data. It’s about ensuring your SIEM is a core building block of the agentic SOC, bringing together security data, intelligence, AI, and native protection so people and agents can understand threats sooner, act faster, and stop attacks before they spread.
-
-We’ll continue investing in the comprehensive SIEM capabilities customers rely on while advancing integrated, agentic security operations in Microsoft Defender. We’re grateful for the Gartner recognition and for the customers, partners, and security community whose feedback continues to shape Microsoft Sentinel.
-
-Learn more
-
-Explore Microsoft Sentinel.
-
-Learn about the Integrated Security Operations Center in Microsoft Defender.
-
-To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
-
-The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM appeared first on Microsoft Security Blog."
+9aeb88c5d87a,addcb70f131f,2026-11-20 08:00 UTC,General Security News,Microsoft Security,Google News: Deloitte,N/A,Article,Six Romanian companies included in Deloitte Technology Fast 50 Central Europe list,https://news.google.com/rss/articles/CBMiogFBVV95cUxNVVVZQUxPTzJhSF9FX3FYQTJ6ZjZxOV9nUUVZalpjWXdEMUVGc1h1Q3dmb0k3QS1FY25fUGF6ckZqNWw2S3cwdzY3dnBxaW9qRWF5eVo4dENyNGY0UFV1MlhfaFV5TUxTSTRSeFh3bUZYUVpVZTBKSHBQZklMcUtKb0l5dm85N2Z6QWR1Z21wWkVpN2V0emFsYW9NU194ODZjNmc?oc=5,,
 97fac7e0cfb7,97fac7e0cfb7,2026-11-20 00:00 UTC,Business & Industry News,Microsoft Security,Anthropic News,AI Security,Article,"Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",https://www.anthropic.com/news/ipo-close,"Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83","Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. The offering consisted of 1,103,351,354 shares sold by Anthropic and 23,648,646 shares sold by certain selling stockholders. The aggregate gross proceeds from the offering, before deducting underwriting discounts and commissions and other offering expenses, were approximately $93.5 billion, of which approximately $91.6 billion was received by Anthropic. Anthropic did not receive any proceeds from the sale of shares by the selling stockholders.
 
 Anthropic’s Class A common stock began trading on the Nasdaq Global Select Market on November 19, 2026 under the symbol “ANT.”
@@ -4949,36 +5832,3 @@ Managed ITDR stops identity attacks in Microsoft 365 as they unfold, to deliver 
 Get full‑fidelity Microsoft security, operationalized for lean teams
 
 If your Microsoft tenant and Defender for Endpoint is already connected to Huntress, Huntress is now automatically leveraging the extended set of your Defender ecosystem data. If you're new to Huntress, book a demo and we'll walk you through how we help you maximize the value you receive from your Microsoft licensing."
-6e5d2592825a,6e5d2592825a,2026-11-11 17:15 UTC,Vulnerabilities & Patching,Microsoft Security,Infosecurity Magazine,Vulnerability Management,Article,N-able Rushes Out N-central Fixes After 33 Zero-Days Go Public,https://www.infosecurity-magazine.com/news/n-able-n-central-able2shell-0day/,"N-able has released a critical N-central hotfix that temporarily disables the platform's built-in remote control, after researcher Sean Bales published 33 alleged zero-days with...","N-able has released a critical N-central hotfix that temporarily disables the platform's built-in remote control, after researcher Sean Bales published 33 alleged zero-days with proof-of-concept (PoC) code.
-
-N-able detailed N-central 2026.4 Hotfix 2, build 2026.4.1.26, in its November 10 release notes, describing the update as a critical security release for its remote monitoring and management (RMM) platform.
-
-The Able2Shell disclosure, published November 9, described four exploit chains that Bales said ended in code execution on an N-central server, two of them with root privileges and one he called credential-free. He said he tested the flaws on a pre-release build and that most if not all should work on earlier versions, including the current release.
-
-Hotfix Covers Seven CVEs and Disables Remote Control
-
-N-able took hosted N-central offline on November 9 as a precaution and told on-premises customers to keep their servers offline until they were updated.
-
-Hotfix 2 addresses seven CVEs covering XML external entity (XXE) flaws, Object-Graph Navigation Language (OGNL) injection, privilege escalation, stored cross-site scripting, server-side request forgery and remote code execution through path traversal.
-
-The seven records are CVE-2026-125883, CVE-2026-125878, CVE-2026-125879, CVE-2026-125880, CVE-2026-125881, CVE-2026-125882 and CVE-2026-91000. CVE-2026-125882 credits Nate Fair of Sprocket Security.
-
-Remote control will be re-enabled in a future fix, according to the release notes, which also tell customers to update agents and probes after upgrading. N-able told Infosecurity that hosted environments have been upgraded and are back online.
-
-N-able said the release addresses ""the most critical November 9 vulnerabilities"" and that a follow-up hotfix will bring further security updates.
-
-Read more on N-central: N-able Releases Hotfix for Critical Remote Code Execution Vulnerability
-
-N-able Disputes Disclosure as Exploitation Attempts Emerge
-
-N-able said it was seeing scanning activity linked to the published PoC code.
-
-Security firm WatchTowr saw exploitation attempts against its N-central honeypots overnight after the disclosure, according to an advisory updated November 10 by Beazley Security, the cybersecurity arm of insurer Beazley. The systems were decoys, not customer environments.
-
-N-able said claims that it had ignored responsible disclosure from Bales were inaccurate, and that the vulnerabilities published on November 9 had not been disclosed through its established reporting channels.
-
-Speaking to Infosecurity, Bales confirmed that N-able's account was accurate and that he had not disclosed any of the vulnerabilities to the company, adding that he believed the claim N-able had ignored him came from an outdated README he has since changed. He argued that publishing ""makes vendors safer by forcing them to fix problems as fast as possible.""
-
-N-able president and CEO John Pagliuca took the opposite view, arguing that ""publishing exploit code before customers have had the chance to act doesn't make anyone safer. It hands attackers a head start,"" he told Infosecurity.
-
-Neither the release notes nor N-able's statement say how the seven CVEs map to the 33 Able2Shell issues, and PoC code for all 33 remains public."

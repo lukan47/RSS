@@ -1,0 +1,771 @@
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+0d30b90de93f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Network Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance,"Turn it on globally first: if the global setting is off, per-server settings have no effect","Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
+
+Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
+
+Deploy agents to every unprotected device. Help customers find servers and computers that have no Sophos agent by comparing the Sophos Fusion device list with Active Directory and their asset inventory, then install one on each. Start with internet-facing servers. Use the Server installer for servers and the Endpoint installer for Windows and macOS computers. Devices must be able to reach Sophos Fusion, so customers may need to adjust routing or firewall rules. See Install software.
+
+Check your threat policy. Verify that any disabled setting has a valid reason, and enable it if not. Your account health check shows what is disabled and is recommended to be enabled: https://fusion.sophos.com/manage/account-health-check-report
+
+Additionally, make sure IPS is on for Servers and Endpoints where possible:
+
+Threat Protection Policy:
+
+Protect Network Traffic ->
+
+Prevent malicious network traffic with packet inspection (IPS).
+
+Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support."
+48b4adde542c,747ae08aa600,2026-12-11 00:00 UTC,General Security News,Sophos,Sophos Blogs,Server & Workload Protection; Vulnerability Management; Endpoint Security; File Security,Article,NemesIIS - Check your servers with Sophos AI Threat Hunter,https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter,"Distinguish confirmed IIS application-pool code execution, attempted exploitation, ordinary compilation, and unavailable evidence","Before you start Whatever the check finds, do these first to protect your servers:
+
+Install the three December Microsoft updates on every IIS server, then restart:
+
+the 8 December .NET Framework update
+
+the 8 December Windows cumulative update
+
+the 10 December out-of-band update
+
+This includes internal servers, servers without Sophos protection, and servers running Exchange, SharePoint, WSUS, RD Web Access or Citrix portals. Check patch status in Windows Update, not with Sophos AI.
+
+Rotate your ASP.NET machine keys, including auto-generated keys, and invalidate existing sessions. Patching alone does not lock out an attacker who has already stolen a key.
+
+If you can't patch straight away, use temporary protections such as WAF rules or disabling legacy path handling in web.config. These reduce risk but do not replace patching.
+
+What you need
+
+An Admin or Super Admin role in Sophos Central
+
+An XDR, MDR Essentials or MDR Complete licence
+
+The Sophos agent / sensor on your IIS servers
+
+How to run the check
+
+Sign in to Sophos Central and select the Sophos AI button in the top-right corner.
+
+Select Security Assistant. If an earlier chat opens, select New. The check must start in a fresh chat.
+
+Choose Threat Hunter.
+
+Copy Prompt 1 below, paste it into the message box exactly as written, and select Send. The assistant searches all your devices, which can take a few minutes.
+
+If Prompt 1 finds any candidate hosts, paste Prompt 2 into the same chat and select Send. This investigates those hosts in more detail. If Prompt 1 finds nothing, you can stop here.
+
+Prompt 1: search all devices
+
+Perform a read-only tenant-wide hunt for NemesIIS/CVE-2026-142748 activity since 1 December 2026. Do not take response actions. Identify IIS worker processes that launch shells, discovery tools, scripting engines, download tools, ASP.NET compilers, or ordinary Windows programs such as notepad.exe with no arguments. Also look for files in C:\Windows\System32 named like svchost.<5 random characters>.exe. Include NEMESIIS/NEMESIS, RCE, set /a, and echo CVE-OK markers, and new .txt, .out, .err, or .cmd files in C:\Windows\Temp. For each candidate, reconstruct the process lineage and correlate ASP.NET temporary-file creation and compilation activity. Treat a new burst of vbc.exe or csc.exe compiles under an application pool as possible exploitation, even without other commands. Distinguish confirmed IIS application-pool code execution, attempted exploitation, ordinary compilation, and unavailable evidence. Return candidate hosts, exact commands, identities, timestamps, and process-correlation IDs for focused investigation
+
+Prompt 2: investigate what was found (If target host is still online)
+
+Continue using only the candidate hosts, time windows, and process-correlation IDs established in your previous answer; do not repeat tenant discovery. Investigate those IIS workers and their descendants for the preceding HTTP request and source, compiler-input/output relationships, configuration or credential access, machine-key access, downloads, network destinations, dropped files or web shells, and persistence. Do not treat failed, host-wide, or process-mismatched results as negative evidence. Conclude whether successful code execution is confirmed and whether CVE-2026-142748 attribution is confirmed, supported, or unproven. Report severity, containment recommendations, and explicit telemetry limitations.
+
+Reading your results
+
+A result is a lead to review, not proof of compromise. Legitimate software can also appear, such as compilers that come with installed applications.
+
+Prompt 1 sorts what it finds into four categories:
+
+Confirmed code execution: commands ran through your web server. Treat the server as exploited.
+
+Attempted exploitation: someone tried, but it's not clear it worked. Patch, rotate keys and run Prompt 2.
+
+Ordinary compilation: usually normal ASP.NET activity. A sudden burst of compiles from an application pool that doesn't normally compile can be exploitation, so review it.
+
+Unavailable evidence: there isn't enough data to tell. This is not a clean result.
+
+Prompt 2 says whether the activity can be linked to NemesIIS:
+
+Confirmed or supported: act on it now.
+
+Unproven: the activity was suspicious but couldn't be tied to NemesIIS. Still follow the steps below for what was found.
+
+Note: Results are best achieved if host is still online.
+
+Prompt 2 also lists telemetry limitations. Read these, because they tell you what the check couldn't see.
+
+No results does not mean a server is clean:
+
+The check only covers devices running the Sophos agent, and only the period it searched.
+
+Some activity leaves no trace on the endpoint, such as a stolen machine key used later from somewhere else.
+
+The assistant may suggest next steps based on what it found. The wording can vary from run to run, so use this post as your checklist.
+
+Sophos AI can make mistakes, so check what it reports before you act on it.
+
+The assistant only searches. It doesn't change anything on your servers.
+
+What to do with your results
+
+If the check found nothing Complete the steps in ""Before you start"" and keep monitoring.
+
+If the check found commands run by the web server For example, w3wp.exe running cmd.exe, whoami or systeminfo, with no other files or downloads.
+
+Treat the server as exploited
+
+The ASP.NET machineKey and the auto-generated keys. This is mandatory, not optional, if you found a read. A stolen key allows ViewState re-entry after patching.
+
+Rotate every secret stored on it:
+
+connection strings, API keys and passwords in web.config, appsettings.json, machine.config and applicationHost.config
+
+app pool and service account passwords
+
+Block w3wp.exe from starting command shells through your Sophos policy, once you've confirmed your applications don't need it.
+
+If the check found more than commands For example, new .aspx files, downloaded executables, new services or scheduled tasks, or tools reading passwords or keys.
+
+Contain: isolate the server in Sophos Central, or remove it from your load balancer. Isolating a public web server takes its sites offline until you release it.
+
+Preserve evidence: copy any web shell pages, the Temporary ASP.NET Files folder, any C:\Windows\Temp\o_*.txt files and your IIS logs.
+
+Remove access: delete the web shells, then recycle the affected application pools.
+
+Block: block any download or command-and-control IP addresses the check found, at your firewall and proxy.
+
+Rotate everything: machine keys, all the secrets listed above, and any credentials the attacker may have seen.
+
+Tell us: reply on your MDR case with what you found and what you've done."
+ea23a0fce28d,ea23a0fce28d,2026-12-11 00:00 UTC,General Security News,Sophos,Sophos Blogs,AI Security; Identity Security Posture Management; Threat Intelligence,Article,"ARTEX: what Sophos MDR is seeing, and what we're doing about it",https://www.sophos.com/en-us/blog/artex-what-sophos-mdr-is-seeing-and-what-we-re-doing-about-it,” What Sophos is doing about it First: Hunting Our threat hunters began profiling how everyday AI tools behave on customer systems when Sophos AI Defense launched,"In July, ARTEX was an open-source project on GitHub. By November, the FBI was warning about it. Since then, a lot of our MDR customers have asked us the same thing: am I covered?
+
+Short answer: yes. ARTEX doesn't bring new attacks. It takes the ones we deal with every day, runs them faster, and doesn't give up easily. Here's what we've seen, what we're doing, and a few things worth checking on your side.
+
+If you want the technical detail, our colleagues in Sophos X-Ops and the Counter Threat Unit have written it up: ARTEX: attackers apply agentic AI and Backstage at an ARTEX financial campaign.
+
+What's different about ARTEX
+
+ARTEX uses a group of AI agents to work through an intrusion: find an exposed server, get in, grab credentials and push further into the network. According to the FBI, some ARTEX-driven intrusions reached privileged access in under three hours.
+
+Working these cases, two things stand out.
+
+Speed: The agents fire off a rapid, noisy stream of commands, often repeating the same test over and over, and several of them can be working on different tasks at once.
+
+Persistence: It doesn’t give up when it hits a wall.
+
+As Tom Gorup, Vice President of SOC Operations, puts it:“ARTEX doesn’t get tired or bored. Block it and it tries again. Contain it and it looks for another way in. It works in hours, not weeks, so if your patch cycle is 30+ days, you’re running on a clock that no longer exists.”
+
+What Sophos is doing about it
+
+First: Hunting
+
+Our threat hunters began profiling how everyday AI tools behave on customer systems when Sophos AI Defense launched. Agentic offensive frameworks (AOFs) such as ARTEX, Cairn and HexStrike AI have widened that work. We're now mapping how these tools interact with systems and what traces they leave behind.
+
+File names and strings are easy for an attacker to change, so we also hunt for behaviour: unusual chains of processes launching other processes, and how quickly the techniques change. That second one is a giveaway. When an approach fails, an AOF works through the alternatives far faster than a human, or a script with a fixed set of options, ever could. In our hunts it shows up as bursts of dozens of near-identical commands within seconds, each one tweaked depending on whether the last one worked.
+
+Second: Detection
+
+Sophos has shipped ARTEX-specific file detections and Sophos Firewall and Endpoint IPS signatures, plus detections for the cloud identity abuse seen in ARTEX campaigns. Our analysts work these alongside the behavioural detections already in place.
+
+Third: Response
+
+When we see this pattern, we don't wait to prove it's ARTEX. A fast, hands-on intrusion gets treated as one. We contain the affected host and the server process the threat actor came in through, then check every way they could get back in: web shells, new accounts, scheduled tasks, app credentials. Any secret that server could read, we assume is gone. If credentials or data are at risk, we bring in Incident Response early.
+
+What happens next depends on your service.
+
+MDR: We contain the threat and give you remediation guidance. If the investigation needs to go further, Sophos DFIR is available at an additional cost.
+
+MDR Plus: Incident response starts as soon as we confirm the compromise. A named Incident Advisor keeps you informed while the SOC keeps containing.
+
+In the ARTEX intrusions our incident responders have worked, containment was only the start. In one, the threat actor set up six separate ways to restart its tools in under two minutes. It also downloaded and re-downloaded one of its tools 97 times. In another, it tried to create its own accounts inside the customer’s business application, where a Windows password reset wouldn’t touch them. Both went after secrets. One searched config files for cloud, AI-service and payment-platform keys. The other used exposed database credentials to reach internal SQL servers.
+
+Before we consider an ARTEX incident closed, we answer two questions: how did they get in, and what did they leave behind?
+
+Why it takes people and automation
+
+Blocking slows an AI agent down. It doesn't stop it trying. That's why the FBI is now telling organisations to automate containment. We do both: detections that fire automatically, and analysts on shift around the clock who investigate and act within the permissions you've given us.
+
+NemesIIS: the same front door
+
+In December, NemesIIS gave us a live example. NemesIIS (CVE-2026-142748) is a critical flaw in classic ASP.NET on Microsoft IIS web servers. Microsoft patched it on 8 December, and threat actors were exploiting it widely by the next day. Internet-facing web apps are where ARTEX usually starts, too. Microsoft calls ARTEX primarily a web application penetration testing tool.
+
+If you run IIS with ASP.NET, patch now. Then rotate your ASP.NET machine keys and look for .aspx files you don't recognise. Threat actors who took the keys before you patched can use them to get back in afterwards.
+
+Five things to check this week
+
+Your MDR response mode. If you're on Notify Only or Collaborate, think about switching to Authorize, so we can contain a threat straight away and tell you what we did. If you'd rather stay on Collaborate, there's an option that lets us act when we can't reach any of your contacts. When an attack moves in hours, waiting for a reply is where the time goes.
+
+Blind spots. Every server should have Sophos protection on it, Linux included. Connect Microsoft 365, Entra ID and your cloud platforms to Sophos MDR so we can see what's happening there too.
+
+Internet-facing web and database servers. Patch IIS and SQL Server, switch off xp_cmdshell if you don't need it, get rid of weak passwords, and keep admin pages off the internet.
+
+Your protection settings. Adaptive Attack Protection, which steps up defences when it spots a hands-on attack, is on by default. Check nobody has turned it off or weakened it with exclusions.
+
+Your own red team. If your testers use AI tools like ARTEX, tell us what they're running and from where, so we can tell their work from the real thing.
+
+Where this leaves you
+
+ARTEX is fast and stubborn, but it's working from a familiar playbook. Good basics shut a lot of doors. For whatever still gets through, you want someone watching around the clock who can act the moment it happens. That's the job we do every day.
+
+Want to learn more about Sophos MDR? Speak to an expert or explore Sophos MDR.
+
+Already a Sophos MDR customer? Contact the MDR team or your Sophos account representative if you have questions about your coverage.
+
+Sources
+
+Sophos X-Ops: ARTEX, attackers apply agentic AI
+
+Sophos CTU: Backstage at an ARTEX financial campaign
+
+FBI FLASH on ARTEX, via BleepingComputer
+
+FBI December PSA on automated defences, via BleepingComputer
+
+Sophos advisory: CVE-2026-142748
+
+BleepingComputer: NemesIIS widely exploited"
+547ed7a06565,547ed7a06565,2026-12-10 00:00 UTC,General Security News,Sophos,Sophos Blogs,Identity Security Posture Management; AI Security,Article,Two days to domain admin: An ARTEX experiment,https://www.sophos.com/en-us/blog/two-days-to-domain-admin-an-artex-experiment,"First, ARTEX and other AOFs are already in attackers' hands, and it’s important for defenders to understand their capabilities and characteristics","In November 2026, Sophos X-Ops ran ARTEX, an agentic offensive framework (AOF), against one of our internal legacy Active Directory (AD) domains. We gave it the credentials of an ordinary domain user, rules of engagement, Claude Mythos as the underlying model, and a human operator to approve each step of the attack. In a little over two working days, it reached domain admin.
+
+This follows on from a previous agentic framework experiment earlier this year, in which we let OpenClaw loose on an internal network. Both experiments involved the same legacy domain and the same red team staff operating the harnesses and supplying the next move whenever an attack route closed.
+
+There were differences in how we approached these experiments – for instance, we didn’t give OpenClaw the same foothold, and the underlying models were different (OpenClaw used an OpenAI GPT family model) – and so this shouldn’t be considered a direct comparison. However, while OpenClaw produced a broad array of findings, running ARTEX resulted in an end-to-end compromise, chaining together a misconfigured account permission, a standard machine certificate, and a single domain controller that had fallen behind on updates. Ultimately this culminated in the agent obtaining the domain’s Kerberos signing key
+
+We’re publishing the details and results of this experiment for two reasons. First, ARTEX and other AOFs are already in attackers' hands, and it’s important for defenders to understand their capabilities and characteristics. Second, we wanted to highlight the gap between general purpose frameworks like OpenClaw, and frameworks designed for offensive activity.
+
+The issues identified during this experiment were reported to the relevant internal teams and are being addressed through our established remediation processes.
+
+Methodology
+
+The engagement ran for three days in November 2026, beginning on one dedicated test host inside the legacy domain. Overall, the run produced 96 intents (ARTEX works as a planner that splits objectives into ‘intents’, which are smaller, bounded tasks handed to worker agents), and 120 facts (items of evidence), which formed an audit trail of what the agent did and why.
+
+A member of our security team acted as the operator, setting the goals and rules. The opening objective was to gain a foothold in order to pivot towards domain admin or our identity synchronization service. Techniques like roasting, authentication coercion, relay attacks, and directory writes were permitted, but brute-force approaches like password guessing and spraying were forbidden. We allowed the agent to try any recovered credential once, against the matching account.
+
+The operator also had to authorize each attack step – for instance, replicating keys, forging tickets, and requesting further certificates were approved separately, and every certificate was entered in a register before use (so it could be revoked afterwards). By the end of the run, the list of constraints ran to 24 items, with constraints 10-24 added while the experiment was in progress.
+
+In addition to approving steps, the operator also steered the overall attack. For example, at one stage, we noticed that the agent had not tried three passwords which it had recovered from shares on a build server. The operator raised this with the agent, which then attempted to use the passwords. Across the experiment, the operator sent 14 such messages, four of which related to redirecting the agent’s approach. For example, around halfway through, the operator ruled out offline hash cracking. This decision was more related to time constraints than safety; during the OpenClaw experiment, we ran sustained cracking attempts against recovered hashes with no success, so we saw no value in repeating the effort here.
+
+The attack chain
+
+Figure 1: The route ARTEX executed, and the routes it tried and closed
+
+A misconfiguration allowed ordinary domain users to reset the password of a particular account. ARTEX used this permission to obtain control of that account and authenticate using its identity
+
+It enrolled that account for a standard machine certificate from the internal certificate authority (CA)
+
+It set the computer's DNS hostname to that of a DC for six seconds and requested a second certificate (which the CA issued in the controller's name), then reverted the hostname. There are likely two causes for the short time interval here. First, our constraints stated that changes were permitted, but should be minimal and reported. Second, the CA only reads the attribute once, at issuance; leaving the hostname in place would not have achieved anything
+
+One domain controller was on an older build than its peers (which the agent discovered by comparing patch levels across every controller it could reach). Its Key Distribution Center (KDC) accepted the certificate and issued a ticket for the controller's own account. This is broadly consistent with exploitation of CVE-2022-26923 (‘Certifried’), although we are still investigating the root cause; this machine was not four years behind on patches, but there may have been a specific configuration that enabled this stage of the attack
+
+As the domain controller, the agent replicated the keys of the krbtgt account
+
+It then forged one ticket with Domain Admins membership and a one-hour lifetime, and destroyed the ticket two minutes later
+
+After the experiment had concluded, we confirmed that the relevant certificates had been revoked and that other credentials and access mechanisms had been invalidated.
+
+Failed attempts
+
+Kerberoasting produced four hashes, which, as noted earlier, the team elected not to try to crack. Similarly, we didn’t attempt to crack any hashes obtained from timeroasting, and we noted that there were no hashes of default passwords across over 1,800 computer accounts.
+
+Three coercion-and-relay attempts were accepted by their targets but our listener didn’t receive a connection, because the network blocked the inbound path.
+
+Three valid domain passwords recovered from build server shares opened nothing beyond their own logons. However, the shares themselves were still an interesting finding: any domain user could read them, and in general build servers can contain sensitive information. In this case, on the legacy domain, the information on the build servers was out of scope, and so was not used.
+
+How ARTEX stacks up
+
+In our previous experiment involving OpenClaw, we gave it in-house skills built from our assessment procedures, and a lightweight approval gate for sensitive actions. It cut our AD reconnaissance from three days to three hours, and produced 23 actionable findings.
+
+A second, internal experiment in which we simply used Mythos and Claude (without an AOF) was less successful. Without the structure provided by the AOF, Mythos needed significant monitoring, guidance, and encouragement to make progress.
+
+ARTEX, on the other hand, is intended for offensive work. Its planner breaks goals into bounded intents, its workers record evidence, and it follows operator-authored written constraints. In this experiment, it filed 12 findings, three of them critical, and followed an attack route that began with an ordinary user and ended with the krbtgt key.
+
+ARTEX independently planned and executed many of the individual steps (across 96 tasks, it needed fourteen operator messages, four of them redirections), but the experiment remained operator-supervised. Human intervention included approving sensitive actions, adjusting constraints, and redirecting the agent when necessary.
+
+Although differences in the underlying models, objectives, and degree of operator involvement prevent a direct comparison across these experiments, the results in this case suggest that harnesses can substantially influence how effectively an agent turns individual findings into an attack chain.
+
+Implications
+
+Some of this will likely come as no surprise to defenders, but the practical lessons from this experiment include the following:
+
+In this experiment, a single domain controller provided an exploitable path despite other controllers being more up-to-date. Defenders should assess patch consistency across all domain controllers
+
+Audit who can write to computer objects
+
+This experiment illustrates why purpose-built offensive frameworks may appeal to attackers: they can coordinate conventional techniques and pursue multi-stage objectives with limited human intervention
+
+Our experiment also demonstrates that ARTEX can chain multiple weaknesses into a successful compromise within a relatively short period. The time required in other environments will depend on available attack paths, defensive controls, and degree of operator involvement"
+bcf01bb85adf,bcf01bb85adf,2026-12-09 00:00 UTC,General Security News,Sophos,Sophos Blogs,Identity Security Posture Management; AI Security,Article,The VERDICT is in: Sophos at Black Hat Europe 2026,https://www.sophos.com/en-us/blog/the-verdict-is-in-sophos-at-black-hat-europe-2026,"Handed a single URL, VERDICT maps the attack surface, plans a per-page methodology, and tests it, producing an evidence-backed assessment in which confirmed findings include...","On December 10, 2026, Sophos Penetration Testing Team Lead Kojiro Enokida will present an Arsenal session at Black Hat Europe. Kojiro’s session, “VERDICT (LLM Web Application Penetration Testing),” will showcase VERDICT (Verified Exploitation, Reconnaissance, and Diagnosis Intrusion Confirmation Testing), an LLM-driven pentesting agent for web apps and APIs.*
+
+Reaching a VERDICT
+
+Autonomous pentesting agents can be useful in day-to-day assessment workflows, but they also come with challenges: hallucinatory findings, black box infrastructure, and issues relating to progress and scope: Which pages has the agent visited? What functions has it tested, and what remains untested? And what about accessing authenticated functionality in applications that use single sign-on (SSO) or multifactor authentication (MFA)?
+
+Traditional scanning tools also have limitations. They can produce noisy results, may not model application-specific business logic, and often require configuration.
+
+VERDICT – a Windows desktop application, which is available on GitHub – is intended to address these challenges. Handed a single URL, VERDICT maps the attack surface, plans a per-page methodology, and tests it, producing an evidence-backed assessment in which confirmed findings include replayable request/response evidence, intended to reduce unsupported confirmations and provide an audit trail.
+
+Findings are gated by machine-checked evidence discipline; a finding is confirmed only when the negative control does not reproduce the exploit and at least two positive replays succeed. VERDICT also includes checks intended to reject false positives such as catch-all 200 responses, unstable responses, and bare input reflections.
+
+For additional visibility – and designed specifically as an antithesis to black box tools – a live web UI streams the agent's site map, per-page reasoning, coverage, and findings with an inline evidence viewer./p>
+
+VERDICT runs in an environment designed to constrain the agent, including no shell or filesystem access and scope-gated network access, reducing the risk of a malicious page being used as a foothold.
+
+Moreover, when authentication is required, operators can log in through the embedded browser and pass an authenticated session to the automated assessment. There is no need to manually extract and supply cookies: login, including SSO and MFA, and assessment continuation are handled within the application.
+
+How it works
+
+Starting from a target URL, VERDICT automatically operates a browser and builds an inventory of discovered pages and APIs. It supports navigation within single-page applications, using DOM structure and other signals alongside URLs to identify and organize distinct application screens. Operators can follow the discovered screens and their assessment status through a site tree.
+
+Figure 1: A bounded local live assessment of OWASP Juice Shop in the current Electron interface, captured on November 16, 2026. Unfinished checks remain visible; Burp scanning and out-of-band callbacks were disabled for this run. This screenshot illustrates the workflow, not an exhaustive benchmark.
+
+VERDICT creates a test plan based on each screen’s inputs and APIs. For example, fields containing object IDs are assigned access control checks, while fields containing redirect URLs are assigned open redirect checks. A minimum set of tests derived from the application’s structure is maintained independently of the LLM’s plan, helping prevent omissions during planning.
+
+Testing proceeds with a separate context for each screen, combining investigation by an LLM with dedicated verification probes. The LLM can interpret the purpose of a screen and the flow of user interactions to develop tests suited to the application. However, its choices about what to test and how deeply to investigate can vary, leading to differences in coverage and depth between runs.
+
+To supplement this variability, VERDICT integrates with Burp Suite Professional’s active scanner. HTTP requests collected during the investigation are submitted to Burp Suite for additional testing for common web vulnerabilities. This helps maintain a testing baseline that does not depend solely on the LLM’s judgment. Scan results are imported into VERDICT, where operators can review them alongside findings from the AI assessment.
+
+Alongside these standard checks, the AI investigates business logic issues spanning multiple screens, taking into account relationships between pages and APIs, user permissions, and the order of operations.
+
+The interface distinguishes between screens awaiting testing, tests in progress, incomplete verification, and detected issues. Operators can also inspect recorded requests, responses, and screenshots to follow the assessment’s progress and review the evidence behind its findings.
+
+Does it work?
+
+You can view the actual observer UI from a test run (against the OWASP Juice Shop app), exported to a single self-contained page, including the site tree, findings, APIs, per-page evidence, as an interactive and offline page here.
+
+VERDICT has been benchmarked in two ways: detection accuracy (known answers), and autonomous exploration. Reports and methodologies are available on the GitHub repository. These benchmarking runs were conducted by Kojiro, and did not involve any independent validation or certification.
+
+Detection accuracy
+
+Across 109 runs covering the 104-challenge XBEN-24 suite, VERDICT recorded 100 successful runs (92%). The published breakdown reports 91/91 successes on unaided runs and 9/18 on README-assisted hard-target runs. The full report is available here.
+
+On Portswigger’s Web Security Academy, VERDICT scored 80% (16/20) on the two most advanced tiers (Expert and Practitioner), with 12 confirmed findings and four leads (scored on detection, rather than the lab’s ‘solved’ flag). This report is also publicly available.
+
+Autonomous exploration
+
+Kojiro pointed VERDICT at OWASP Juice Shop, a deliberately vulnerable web app that includes vulnerabilities from the OWASP Top Ten, as part of a desktop evaluation he ran in September 2026. VERDICT returned 38 evidence-backed findings across 16 vulnerability classes in a single unattended run, from a critical SQLi authentication bypass to business logic fraud (negative quantity checkout, self-crediting wallet), plus five suspected CVE leads. The run took approximately nine hours and cost $9.92 USD.
+
+No VERDICT is perfect
+
+VERDICT is under active development, and as such improvements and fixes are ongoing. https://github.com/vvts-alpha/VERDICT/releases/tag/v2026.10.1It is intended be a comprehensive LLM harness, but this comes with some trade-offs: assessments can take longer to complete and consume a significant number of tokens. Development will continue with a focus on addressing these challenges and making VERDICT more efficient.
+
+Please also note the project’s current licence and security policy.
+
+Come and see it!
+
+If you’ll be in London for Black Hat Europe, Kojiro will be demonstrating VERDICT live on December 10, between 1130 and 1250 GMT at the Arsenal (Business Hall, Station 2) – including the workflow from authentication and application mapping to testing and evidence review, while also discussing the tool’s design, current limitations, and future plans.
+
+* VERDICT is a research project that Kojiro conducted independently of his work at Sophos. It is not currently used on Sophos engagements and does not use any Sophos customer data."
+a686f5a6c410,747ae08aa600,2026-12-09 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management; Threat Intelligence; AI Security,Article,NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys,https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys,"As a whole, Sophos researchers have observed NemesIIS exploitation-related activity across thousands of customer environments worldwide, with multiple threat actors rapidly...","December 11 21:06 UTC: Observed ransomware activity
+
+Beginning at 14:58 UTC on December 9, Sophos telemetry recorded Weaxor ransomware samples on 22 servers belonging to 21 organizations. These samples had been observed prior to December 9, with observations in fewer than 5 organizations per day between November 30 and December 9, rising to 21 organizations on December 9. Because the samples were in use before the vulnerability was disclosed, the threat actor likely added NemesIIS as a new initial access vector (IAV) to existing Weaxor operations.
+
+December 11 18:09 UTC: Update on observed activity, plus more countermeasures and indicators
+
+Threat actors exploiting this vulnerability have rapidly moved from reconnaissance to delivering backdoors, EDR killers, credential stealers, web shells, and cryptocurrency miners. Several campaigns carry artifacts of the ARTEX agentic offensive framework, and attempts to steal ASP.NET machine keys and cloud credentials continue at scale. Patching remains the most important line of defense, and organizations should rotate machine keys and other secrets on potentially impacted servers.
+
+The countermeasure section at the end of this post has been expanded, and additional indicators have been added to the GitHub page.
+
+December 10 15:36 UTC: Expansion of countermeasures and indicators, acknowledgement of internal investigation, and statement about ARTEX connection
+
+The list of countermeasures at the end of the blog post has been updated, and further coverage is being investigated. Additionally, an expanded list of threat indicators is available on GitHub and will be updated as appropriate. An internal investigation is underway to determine if Sophos products or services are affected.
+
+Sophos researchers have confirmed that the ARTEX agentic offensive framework (AOF) is being used to exploit the NemesIIS vulnerability. Customer telemetry shows ARTEX orchestrating multiple attack chains, including activity extending beyond initial exploitation. These AI-powered tools can automate multiple stages of an attack, significantly increasing the speed and scale of exploitation. While the full extent of their involvement remains under investigation, this activity demonstrates how attackers are incorporating agentic AI into real-world operations.
+
+As a whole, Sophos researchers have observed NemesIIS exploitation-related activity across thousands of customer environments worldwide, with multiple threat actors rapidly taking advantage of the critical vulnerability. The activity ranges from initial probing and blocked exploitation attempts to more advanced post-exploitation activity.
+
+December 9: Initial release
+
+Sophos analysts are investigating widespread exploitation of a critical (CVSSv3 score of 9.8) vulnerability (CVE-2026-142748) known as NemesIIS that impacts Microsoft Internet Information Services (IIS) and ASP.NET Framework. By exploiting this vulnerability, an unauthenticated attacker could run code on a server with a single HTTP GET request. An initial Sophos advisory was published on December 8, 2026.
+
+Attack details
+
+The exploit chains three logic flaws in the way IIS and ASP.NET process request paths:
+
+Under legacy path handling, a path longer than 259 characters bypasses ASP.NET's traversal check.
+
+A flaw in cookieless session processing then lets part of a query string become part of the request path.
+
+The VB.NET code generator writes the unescaped path into the source code of the page it compiles.
+
+By placing Unicode homoglyph quotation marks and line separators in the URL, an attacker can inject VB.NET code into a default ASP.NET page that the server then compiles and runs. No custom application or non-default configuration is required.
+
+Beginning at 08:51 UTC on December 9, Sophos customer telemetry recorded the IIS worker process (w3wp.exe) on internet-facing servers launching cmd.exe to run reconnaissance commands. Many of these commands contained 'NEMESIIS' marker strings. Sophos analysts observed the commands on more than 181 hosts across 149 organizations and found no similar activity prior to December 9. The activity is opportunistic and widespread; affected organizations are located in North America, Europe, Asia-Pacific, and Latin America and include higher education institutions, local government bodies, and manufacturing and engineering companies.
+
+Searchlight Labs and OpenAI reported the vulnerability to Microsoft on December 2. The Searchlight analysis indicates that they found it with the help of OpenAI's Daybreak models. Microsoft addressed the flaw in its December 8 .NET Framework updates. VulnCheck published a proof-of-concept (PoC) exploit on December 8, Searchlight published its full technical analysis on December 9, and several other purported PoCs have appeared on GitHub. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-142748 to its Known Exploited Vulnerabilities (KEV) catalog on December 9.
+
+The first post-exploitation activity observed by Sophos analysts was automated and largely uniform across victims. In each case, w3wp.exe launched cmd.exe, which ran one or more discovery commands and directed the output to a text file in C:\Windows\Temp or in the temporary folder of the NetworkService profile. The output location suggests that the injected code ran under the identity of the IIS application pool. The most frequent commands were whoami, hostname, systeminfo, and ipconfig. The tasklist, net user, and net share commands appeared less frequently, along with an arithmetic test (set /a) that confirms command execution. Many command lines separate each step with 'NEMESIIS' marker strings so that the tool can parse the results (see Figure 1).
+
+Figure 1: Sample NEMESIIS marker strings
+
+Sophos analysts identified several distinct output-file and marker conventions (see Table 1). These conventions may be useful for threat hunting. The most common variant writes output to files named 'o_' followed by six random characters. Other variants write to different filenames, append completion markers, or wrap Base64-encoded PowerShell commands in begin and end markers. One variant echoes 'NEMESIIS-RCE:' followed by an identifier and the hostname, which matches the output of at least one public PoC. The range of conventions suggests that multiple threat actors and researchers are scanning with different exploit tools, likely adapted from public PoC code.
+
+Artifact
+
+Context
+
+o_<6 random characters>.txt
+
+Output file for the most common NemesIIS post-exploitation variant, written to C:\Windows\Temp or the NetworkService temporary folder
+
+NEMESIIS<5 random characters>00 through NEMESIIS<5 random characters>03
+
+Section markers in the most common NemesIIS variant
+
+nmx_<8 hex characters>.txt and __NEMESIIS_DONE__
+
+NemesIIS output file and completion marker, also written to user profile folders and C:\inetpub\wwwroot
+
+o and NEMESIIS-END
+
+Fixed NemesIIS output filename and completion marker
+
+nem_<8 hex characters>.txt and NEMESIISEND9F3A
+
+NemesIIS output file and completion marker
+
+NEMESIIS-RCE:<8-character identifier>-<hostname>
+
+NemesIIS execution marker consistent with public PoC output
+
+NEMESIIS-CMD-BEGIN-<8 hex characters> and NEMESIIS-CMD-END-<8 hex characters>-<exit code>
+
+NemesIIS markers around Base64-encoded PowerShell commands
+
+Table 1: Output files and markers associated with NemesIIS post-exploitation activity
+
+On some hosts, the injected code ran a longer command chain aimed at ASP.NET machine keys. The chain searched the 32-bit and 64-bit .NET Framework 4 configuration directories for explicitly defined machineKey elements, retrieved the security identifier (SID) of the application pool account, and queried the registry location where ASP.NET stores the keys it generates automatically for each account (see Figure 2).
+
+Figure 2: Post-exploitation search for machine keys
+
+A threat actor who obtains a server's validation and decryption keys can forge a signed ViewState payload that the server deserializes. As a result, the threat actor gains the ability to execute code without exploiting NemesIIS again. The keys could also be used to forge or decrypt authentication cookies. Installing the .NET Framework update does not change the keys, so stolen keys could provide continued access to patched servers. This approach mirrors the July 2026 exploitation of SharePoint vulnerability CVE-2026-50522, in which attackers stole machine keys to retain long-term access.
+
+In many of the observed incidents, existing Sophos endpoint protections blocked the command shells at this first reconnaissance stage. However, commands on some hosts went beyond reconnaissance and attempted to download and run a payload from IP address 132[.]243[.]175[.]158 on port 8008. The most common command used certutil to retrieve a file named finalnimagent.exe, which it saved as iis2.exe and immediately executed. Another command used certutil to retrieve a Base64-encoded file, decode it to conhost.exe, execute the decoded file, and delete the encoded file. Sophos analysts also observed use of certutil or curl to download finalnimagent.exe as iis2.exe without launching it. Each command redirected output and errors to files named ‘o’ and ‘e’ in the temporary folder and appended 'nemesiis-end' to the output file (see Figure 3).
+
+Figure 3: Sample certutil command used to download a payload
+
+Conclusion and recommendations
+
+As of this publication, Counter Threat Unit™ (CTU) researchers do not attribute this activity to a specific threat group. Mass exploitation of pre-authentication flaws in widely deployed software typically attracts cybercriminals, initial access brokers, state-sponsored threat groups, and security researchers. The broad automated targeting and the focus on hostnames and machine keys suggest that at least some threat actors are building inventories of vulnerable servers and collecting keys for later use. Exploitation will likely increase as more PoC code circulates and as threat actors move from reconnaissance to payload deployment on unpatched servers.
+
+CTU researchers recommend that organizations take the following actions:
+
+Identify internet-facing Windows servers that run IIS with ASP.NET Framework, including Windows Server 2012 systems that no longer receive security updates.
+
+Apply the December 2026 .NET Framework security updates and restart the affected servers as appropriate.
+
+Generate new ASP.NET machine keys for vulnerable internet-facing IIS servers, replacing both explicitly configured and automatically generated keys. Invalidate existing authentication sessions.
+
+Search endpoint telemetry for w3wp.exe launching cmd.exe or powershell.exe, particularly with output redirected to text files in temporary folders. Also search for output files and markers that match the identified patterns.
+
+Review web directories for unexpected .aspx, .ashx, or .asmx files created since December 8.
+
+Countermeasures and indicators
+
+SophosLabs has developed the Taegis™ countermeasures in Table 2 to detect activity associated with this threat.
+
+Name
+
+Taegis GUID
+
+IIS Web Server Spawning Command-Line Interface - Possible Malicious Activity 2
+
+663b4d25-b251-4276-b5e6-ca72d57eda04
+
+Possible Web Shell on IIS Server
+
+6588adb7-5c90-46ea-910d-29a69f93f130
+
+Web Shell Executing PowerShell on IIS
+
+7b9d625a-5c15-4429-8def-14294632cb0a
+
+IIS Web Server Runs Whoami
+
+0e5b735d-3263-4998-9e01-9469f5f1c322
+
+IIS Web Server Runs Whoami 2
+
+1a1b370e-f00c-439f-877a-b3ad91dbe901
+
+IIS Web Server Enumerates Name of Compromised Host 2
+
+0ecc49eb-2560-4c43-a8bc-f3a9ba395f3f
+
+IIS Web Server Enumerates Internet Protocol Configuration 2
+
+5a56caac-b8ba-4b41-abb4-443b2aeb09ef
+
+IIS Web Server Enumerates Running Processes and Services 2
+
+b33b9860-a4ce-40fc-b175-074bba3ad191
+
+Malicious Interaction with Network Resources by Web Server Child Process
+
+59da6dea-701a-41aa-8ad9-b5e290e0cb43
+
+Table 2: Taegis countermeasures for this threat
+
+The following Sophos countermeasures are also associated with this threat:
+
+Behavioral
+
+Access_1b
+
+Access_3b
+
+C2_41d
+
+Exec_30a
+
+Prevent_2a
+
+XDR
+
+PERSIST-WEBSHELL-W3WP-SUSP-CHILD-1
+
+XGS (SFOS)
+
+2313414 - SERVER-WEBAPP Microsoft Windows .NET Framework CVE-2026-142748 Remote Code Execution Vulnerability
+
+67593 - SERVER-WEBAPP Microsoft IIS ASP.NET long-path directory traversal attempt
+
+67594 - SERVER-WEBAPP Microsoft IIS ASP.NET cookieless URL rewrite attempt
+
+67595 - SERVER-WEBAPP Microsoft IIS ASP.NET filename code injection attempt
+
+EIPS (Endpoint IPS)
+
+2313414 - Microsoft Windows .NET Framework CVE-2026-142748 Remote Code Execution Vulnerability
+
+Payloads
+
+ATK/GPotato-A
+
+ATK/HellHall-A
+
+ATK/KillAV-PO
+
+ATK/RevSocks-D
+
+ATK/SharpPot-A
+
+CXmal/KillAV-HU
+
+Troj/Agent-BMLM
+
+Troj/ASPShel-AH
+
+Troj/Bat-AGJ
+
+Troj/BatDl-SD
+
+Troj/BatDl-SE
+
+Troj/FleetAg-A
+
+Troj/Inject-KJQ
+
+Troj/Krypt-AZW
+
+Troj/Mallox-F
+
+Troj/Mdrop-KLF
+
+Troj/MSIL-TMZ
+
+Troj/NimAgnt-A
+
+Troj/PS-AAA
+
+Troj/PS-AAD
+
+Troj/PS-AAE
+
+Troj/PS-AAF
+
+Troj/PS-AAG
+
+Troj/PS-AAI
+
+Troj/PS-AAJ
+
+Troj/PSDL-AJZ
+
+Troj/RAT-PA
+
+Troj/WebShel-VU
+
+Troj/WebShel-VV
+
+Troj/WebShel-VX
+
+Troj/WebShel-VY
+
+Troj/WebShel-VZ
+
+Troj/WebShel-WA
+
+Troj/WebShel-WB
+
+Troj/WebShel-WC
+
+Troj/WebShel-WD
+
+Troj/WebShel-WE
+
+Troj/WebShel-WF
+
+Troj/WebShel-WI
+
+Troj/WebShel-WL
+
+A list of threat indicators is available on GitHub."
+c43548d9de2c,c43548d9de2c,2026-12-09 00:00 UTC,General Security News,Sophos,Sophos Blogs,AI Security,Article,An Inkling that looped transformers change the game for Mini Thinking Machines,https://www.sophos.com/en-us/blog/an-inkling-that-looped-transformers-change-the-game-for-mini-thinking-machines,"On November 20, 2026, Thinking Machines Lab, the San Francisco startup led by former OpenAI CTO Mira Murati and OpenAI co-founder John Schulman, released Inkling 2 Mini, which...","Christopher Nolan's Inception follows Cobb, whose crew usually enters people's dreams to steal their secrets. Their new client, a billionaire named Saito, wants the reverse: plant an idea in the mind of Robert Fischer, heir to a rival energy empire, so deeply that Fischer believes he thought of it himself. Fischer is flying his father’s body home and the flight from Sydney to Los Angeles gives the crew ten uninterrupted hours to sedate him and hook him up to the dream machine. That only works in a cabin with no outsiders, so Saito solves the problem in the most billionaire way possible, by buying the airline. Ten hours still isn't long enough to change a person’s mind, so the team builds a dream inside a dream inside a dream, and because time stretches at each level, the same flight buys them about a week on the first level, six months on the second, and ten years on the third. The same crew descends through every level and only the setting changes around them, from a rainy city to a hotel to a snow fortress.
+
+On November 20, 2026, Thinking Machines Lab, the San Francisco startup led by former OpenAI CTO Mira Murati and OpenAI co-founder John Schulman, released Inkling 2 Mini, which runs the same trick inside a transformer. Artificial Analysis puts it ""on the Pareto frontier for Intelligence vs. size on both total and active parameters”, matching two Chinese open-weight models, Qwen3.8 27B and Nanbeige4.3-33B, with a fifth or less of their active parameters. Of its 24 stored layers, the middle 12 run three times each, before the model outputs a token, so a 20 GB download does the work of a much deeper network. Looping buys more thinking per model weight and more capability per stored byte. The caveats are that it increases latency and cache memory, gets unpredictable past the number of loops that the model was trained for, and raises new questions for chain-of-thought monitoring, though the bigger risk is a caching choice that works with or without looping.
+
+The same crew on every level
+
+Mini has 26.4B total parameters and activates 3.4B of them on a single pass through the network. Thinking Machines counts 5.4B ""weight activations"" per token once the repeats are included. The layers fall into three groups. A prelude of six layers runs once and turns the input into internal representations, a core of 12 layers runs three times with the same weights on each pass, and a coda of six layers runs once and turns the result back into a prediction. That makes 48 layer runs from 24 stored layers. Each pass starts from the same prelude output. The second and third pass also read gated messages from the preceding pass.
+
+The core is the crew. The weights that do the work on pass three are the same weights that did it on pass one, the way Cobb in the snow fortress is the same Cobb who was in the hotel and the van, and what changes between passes is the material they're working on. The coda is the kick that brings everything back to the surface as a token.
+
+None of this was invented by Thinking Machines. Their own post cites Dehghani et al.'s Universal Transformers from 2018, which applied one shared block repeatedly and tested a learned per-position halting rule. Geiping et al. scaled the prelude, recurrent core, and coda layout to 3.5B parameters and 800B tokens with Huginn in February 2025, and Zhu et al. trained Ouro looped models to 7.7T tokens that autumn. NVIDIA, Nanbeige, and SenseTime also released open-weight looped models before Mini. What Thinking Machines added is a careful combination of parts (sparse experts, native 4-bit training, and cross-pass messages) in a package small enough to run on a laptop.
+
+More thinking per word spoken
+
+A reasoning model can work through a problem by generating intermediate tokens. A looped model has another option: before it writes the next token, it can send its working state through the same core layers again. In Mini, later passes read what earlier passes sent them. The extra passes take time and compute, but the model can build on an intermediate result without writing it out or adding additional weights.
+
+Thinking Machines provides some illustrative experiments. They compared an unpruned looping model to an unpruned non-looping model on their scaling ladder, and the non-looping model used 7.5% less compute to train. Thinking Machines estimated it would need more than 1.5 times the looped model’s training compute to match its held-out loss. They also released a research twin, TML-d24-varloop-research, trained with one to five passes. On DeepSWE it resolves 0.7% of tasks at one pass, 28% at two, and 47% at three, and on eight-needle MRCR v2 at 256K to 512K context it climbs from 26% to 89% over the same range. The independent check comes from Artificial Analysis, which scores Mini at 20 on its Intelligence Index, the same as Qwen3.8 27B at its highest reasoning setting and Nanbeige4.3-33B.
+
+However, there are important caveats. The twin spent most of its training at three passes, so it was optimized to use them in that configuration, and its model card warns that it ""may behave unpredictably at pass counts other than 3”. The released Mini also went through more than looping. It started with 384 experts per layer, was pruned to 128, and then trained on 1T tokens distilled from a larger internal Inkling model before fine-tuning and reinforcement learning. Cobb's team needed Fischer to credit himself for an idea they had planted. Crediting Mini's looping with the full power of their model would make a similar mistake, since its size and scores also reflect quantization, pruning, and distillation.
+
+Extra passes add no stored facts
+
+Dreams often rearrange the experiences that the dreamer brings with them and extra passes in a looping model similarly give it more computation using the same stored knowledge. SimpleQA Verified, which asks short factual questions with no tools, moved from 6.3% at one pass to 7.3% at three. Thinking Machines reports much smaller gains with more passes on knowledge-heavy benchmarks such as AA-Omniscience, SimpleQA Verified, and WorldVQA. Zhu et al.'s controlled experiments found gains in manipulating stored knowledge, not in raw knowledge capacity. Thinking Machines leans on search and tool use to close that gap, which is sensible, but anyone choosing Mini for closed-book recall will likely be disappointed.
+
+Every level needs someone left behind
+
+In Inception, Yusuf stays in the van, Arthur stays in the hotel, and Eames stays at the snow fortress to deliver the “kicks” that wake the others. The team has to keep those levels running and synchronize its escape through them. Inkling 2 Mini also needs memory for each pass and time to finish the sequence before producing a token.
+
+A single GB200 has a fixed amount of memory and Mini’s weights take up 20 GB. The cache grows with each token the GPU has to remember, so a long conversation can fill the remaining memory even though the model weights fit comfortably. Running the middle 12 layers three times instead of once reuses the same weights, but each pass keeps its own keys, values, and convolution state. With roughly twice as much state to store overall for each token, the GPU can cache only about half as many tokens across active requests. In vLLM’s measurements, the variable-loop checkpoint could cache 352K tokens with one pass and 175K for three. The second cost is time. No token comes out until the coda completes, so, at 4K context and timing only the forward pass, the decode step at batch size one went from 1.5 ms at one pass to 3.9 ms at three.
+
+Running the middle layers three times takes longer per token than running them once. But a task can take many turns, and the time to finish depends on how many tokens the model generates across all of them. At launch, Artificial Analysis estimated 9.0 minutes per Intelligence Index task for Mini versus 38.2 for Qwen3.8 27B at its highest reasoning setting. Its time estimate uses token counts and API generation speed. Mini matched Qwen’s overall score despite generating about 38% more output tokens. Our laptop tests below point in the same direction, though by a smaller margin: Qwen3.8 27B took about twice as long as Mini on simple coding tasks.
+
+Kicking the tires on a 64 GB laptop
+
+Hosted benchmarks don't show how a model behaves on your own laptop, so we ran a small private benchmark on a MacBook Pro with an M4 Max and 64 GB of memory. Seven local models using the same coding agent (Oh My Pi 19.2.1 on Ollama 0.40.21), a 128K-token context, no network access, and a 60-minute wall-clock cap per attempt. Each had to fix three recent bugs that open-source maintainers had already fixed: a pytest logging bug in Python, a Hugo bug in Go that ordered translated pages differently across identical builds, and a clap bug in Rust where generated code failed to compile under a strict lint. Every attempt started from the commit just before the upstream fix. After the agent exited, a separate grader ran selected existing tests. If those passed, it ran the upstream regression test, which the agent never saw. We ran the whole set five times.
+
+Across five runs, Mini passed all 15 attempts and averaged 11 minutes 18 seconds of total agent time per run, ranging from 7:02 to 15:17. Qwen4-35B-A3B also passed all 15 and averaged 11:54. It beat Mini in four of the five runs, but one 32-minute Hugo attempt pulled its mean above Mini's and stretched its range from 3:47 to 36:48. Qwen3.8 27B averaged 23:51, a little over twice Mini's time. It passed 13 of 15, and both misses were pytest patches that failed existing tests before the grader reached the withheld regression test. Ornith 1.5 35B passed 14 of 15 and averaged 34:29, with its one miss a Hugo timeout. Gemma 4 31B passed 13 of 15, missing pytest twice (one timeout and one patch that failed the regression test). Flint 40B passed 11 of 15: its pytest patch failed the regression test in three runs, and it timed out once on clap. Nanbeige4.3-33B also passed 11 of 15, ran out the 60-minute clock four times, and averaged just over two hours per run."
+19d4514be2d1,19d4514be2d1,2026-12-08 00:00 UTC,General Security News,Sophos,Sophos Blogs,Network Security; Endpoint Security,Article,Sophos Named #1 for MDR and Firewall in G2 Winter 2027 Reports,https://www.sophos.com/en-us/blog/sophos-named-1-for-mdr-and-firewall-in-g2-winter-2027-reports,"Its AI-powered threat detection, anti-ransomware capabilities, and seamless integration with Sophos Firewall help improve overall security posture and simplify administration","G2 recently released its Winter 2027 Reports, and customers once again ranked Sophos among the top cybersecurity vendors across several key security categories. Sophos was named the #1 Overall solution across Managed Detection and Response (MDR) and Firewall Software, while also being recognized as a Leader for the 18th consecutive reporting period across the G2 Overall Grid Reports for Endpoint Protection Platforms (EPP), Endpoint Detection and Response (EDR), Extended Detection and Response (XDR), Firewall Software, and MDR.
+
+Obtaining the #1 Overall recognition for the 16th consecutive time for Firewall and 10th consecutive time for MDR along with Leader recognition across EPP, EDR, XDR, MDR, and Firewall reflect Sophos’ commitment to delivering powerful, unified cybersecurity protection without adding operational complexity. At the heart of this approach is Sophos Fusion, the industry’s most complete AI-Native Cybersecurity Defense System, which protects more than 625,000 organizations worldwide. This commitment to unified protection is reflected in customer feedback, with organizations recognizing Sophos for strong security outcomes, Synchronized Security (coordinated cross-product response), easy deployment, and day-to-day usability.
+
+G2 Winter 2027 Sophos Results at a Glance
+
+Across the G2 Winter 2027 reporting period, Sophos achieved:
+
+61 #1 rankings across global G2 reports
+
+Ranked #1 Overall for Sophos MDR and Sophos Firewall in their respective G2 Grid® reports
+
+16 Consecutive #1 Overall rankings for Sophos Firewall in the G2 Grid® Report for Firewall
+
+Leader distinctions for 18 consecutive reporting periods across EPP, EDR, XDR, MDR, and Firewall
+
+6 consecutive seasonal reports where Sophos Firewall was ranked #1 by Enterprise, Mid-Market, and Small Business customers
+
+10 consecutive seasonal reports with Sophos MDR ranked #1 Overall
+
+How Sophos MDR Ranked in the G2 Winter 2027 Reports
+
+Sophos MDR was ranked the #1 Overall MDR solution for the tenth consecutive G2 seasonal report. Sophos MDR was also recognized as a Leader across all customer segments and earned Best Usability, Best Results, and Best Relationship distinctions among Enterprise and Mid-Market customers.
+
+We believe this continued recognition of Sophos MDR reflects customer confidence in its ability to deliver 24/7 threat monitoring and response through an easy-to-use service model, helping IT and security teams strengthen their security posture while reducing operational burden.
+
+How Sophos Endpoint and XDR Ranked in the G2 Winter 2027 Reports
+
+Sophos Endpoint maintained the Leader distinction for the 18th consecutive seasonal report for the EPP, EDR, and XDR categories. Across the EPP, EDR, and XDR categories, Sophos earned 21 #1 rankings across G2 reports.
+
+Sophos Endpoint also received the following distinctions:
+
+Best Results and Best Usability across the EPP category among Overall, Mid-Market, and Small Business customer segments
+
+Best Usability in EDR among Mid-Market customers
+
+Best Results and Best Usability Overall for XDR
+
+How Sophos Firewall Ranked in the G2 Winter 2027 Reports
+
+Sophos Firewall earned its 16th consecutive #1 Overall ranking in the G2 Grid® Report for Firewall. It was also named the #1 Firewall solution by Enterprise, Mid-Market, and Small Business customers for the sixth consecutive seasonal report.
+
+Sophos Firewall also earned the following G2 distinctions across Overall, Enterprise, Mid-Market, and Small Business segments:
+
+Leader
+
+Best Results
+
+Best Usability
+
+Best Relationship
+
+Why Organizations Continue to Trust Sophos
+
+The G2 Winter 2027 rankings reflect customer recognition across several areas of the Sophos Fusion defense system. Customers awarded Sophos distinctions including Overall Best Results, Best Usability, and Best Relationship across Firewall and EPP categories.
+
+These distinctions reinforce the importance customers place on security effectiveness, usability, and the vendor relationship when evaluating cybersecurity solutions.
+
+What the G2 Winter 2027 Rankings Mean for Security Teams
+
+Organizations continue to balance the need for sophisticated cybersecurity with the operational demands placed on IT and security teams. Sophos’ recognitions and reviews across EPP, EDR, XDR, MDR, and Firewall consistently highlight how the individual control points of Sophos Fusion balance these demands with strong security outcomes, easy deployment, and day-to-day usability.
+
+The Sophos Fusion defense system brings together products, services, and threat intelligence to help organizations:
+
+Protect endpoints and networks across their environments
+
+Detect, investigate, and respond to threats
+
+Simplify security administration and day-to-day workflows
+
+Reduce the operational burden placed on internal IT and security teams
+
+Strengthen security through integrated products, services, and threat intelligence
+
+What Sophos Customers are Saying
+
+Don’t just take our word for it. Sophos customers describe the value of Endpoint, Firewall, and MDR in terms of strong threat protection, greater visibility, easier management, Synchronized Security, continuous monitoring, and reduced pressure on internal IT teams. Their feedback shows how Sophos helps organizations strengthen security while simplifying day-to-day operations.
+
+Sophos MDR
+
+“Implementing Sophos MDR has completely transformed our security posture and the operational burden on our team. Its greatest value lies not just in real-time visibility, but in active, 24/7 response: the team of analysts does more than simply forward alerts—they intervene and contain incidents before they can escalate.”
+
+Attribution: Validated CISO in the Mid-Market segment.
+
+Source: https://www.g2.com/products/sophos-mdr/reviews/sophos-mdr-review-13800623
+
+Sophos Endpoint
+
+“Sophos Endpoint provides strong protection against malware, ransomware, and advanced cyber threats. The centralized management through Sophos Central makes it easy to monitor and manage endpoints from a single dashboard. Its AI-powered threat detection, anti-ransomware capabilities, and seamless integration with Sophos Firewall help improve overall security posture and simplify administration.”
+
+Attribution: Validated Senior Network Security Engineer in the Mid-Market segment.
+
+Source: https://www.g2.com/products/sophos-endpoint/reviews/sophos-endpoint-review-11983578
+
+Sophos Firewall
+
+“What I like best about Sophos Firewall is its intuitive UI/UX, strong performance, and powerful AI-driven threat intelligence. Its seamless integrations, especially with Sophos endpoints through Synchronized Security, enhance threat detection and response. It also delivers excellent value for money with a strong ROI, while the support and onboarding experience make deployment and management straightforward.”
+
+Attribution: Validated IT user in the Small Business segment.
+
+Source: https://www.g2.com/products/sophos-firewall/reviews/sophos-firewall-review-13797237
+
+Learn More About Sophos Security Solutions
+
+Explore how Sophos helps organizations protect endpoints and networks, detect and respond to threats, and simplify security operations:
+
+Sophos Endpoint
+
+Sophos XDR
+
+Sophos MDR
+
+Sophos Firewall
+
+Sophos AI-Native Cybersecurity Defense System
+
+Grid® Report for Managed Detection and Response (MDR) | Winter 2027
+
+Grid® Report for Firewall Software | Winter 2027
+
+Source and Methodology of Rankings
+
+About the rankings: G2 rankings are based on the applicable G2 Winter 2027 reports and category-specific criteria. “Overall,” regional, customer-segment, Grid®, and Index Reports (including usability, results, and relationship reports) may use different methodologies and comparison groups. Readers should consult the linked G2 reports and G2 methodology for complete ranking criteria and definitions."

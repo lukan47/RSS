@@ -1,4 +1,45 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+767846c63dcd,767846c63dcd,2026-12-11 19:01 UTC,"Attacks, Breaches & Threat Intel",Arctic Wolf,Arctic Wolf Blog,Professional Services; Threat Intelligence; AI Security,Article,A Panel Isn’t a Promise. Why an Incident Response Retainer Matters Now,https://arcticwolf.com/resources/blog/why-an-incident-response-retainer-matters-now/,Monthly threat intelligence updates on emerging attacks and vulnerabilities help your team decide what to fix first,"Incident response demand is surging across the industry. Here’s what that means for your response plan.
+
+Attackers are now operating at machine speed, and the need for incident response (IR) is climbing with them. October was the busiest month on record for our IR team, which handled 78% more cases from organizations not protected by Arctic Wolf® than in an average month. And demand since has continued to outpace even October’s.
+
+The threat story is now a capacity story. In November, one of the world’s largest insurance brokers cautioned clients that access to an insurer’s IR panel doesn’t guarantee a responder will be available when they call. That’s the gap we designed the Aurora® Incident360 Retainer to close.
+
+Demand for responders is outpacing supply
+
+Our numbers aren’t an outlier. Reuters surveyed 16 incident response, tech, and insurance firms about October. Most reported dramatic increases in breaches, with many putting the jump between 30% and 100%. Some firms have had to turn victims away.
+
+This isn’t a short-term spike. Attackers keep getting better at putting artificial intelligence (AI) to work, and the tools are getting cheaper and easier to find. Take agentic penetration testing frameworks, which pair AI models with attack tooling. Since October, Arctic Wolf Labs has tracked threat actors using them in real attacks. The time between attack steps was often measured in seconds. The techniques weren’t new, but the speed was.
+
+Response capacity can’t scale as quickly. Every investigation still requires skilled responders, and those professionals take time to hire and train.
+
+Why panels don’t guarantee response capacity
+
+Many organizations assume that because their cyber insurance policy lists an IR panel, a responder will be ready when they call. Global insurance broker Marsh challenges that assumption in its latest guidance to its clients.
+
+“Panel access is not the same as reserved capacity,” Marsh writes. When demand outpaces supply, IR firms need to choose which incidents to respond to first. Many prioritize clients with a paid retainer, so everyone else may only get help on a “best-efforts basis.” Some response windows “that used to be measured in days are stretching out.”
+
+Panels still matter. They offer experienced providers and preferential terms. But a panel and a retainer do different jobs. One gives you access. The other gives you a commitment.
+
+How the Aurora Incident360 Retainer answers the call
+
+When demand spikes, retainer clients get prioritized access to insurance-approved IR experts. The Aurora Incident360 Retainer puts your response time in writing with a dedicated service level agreement (SLA), so you’re not left waiting on a best-efforts response in the middle of an incident.
+
+Speed is only part of it. The Aurora Incident360 Retainer covers one incident from forensics and containment through remediation, and includes up to 30 hours of restoration.
+
+That model caught the attention of market research firm IDC. Its Market Note on the retainer asks, “Why Didn’t Anyone Think of This Before?” As IDC Research Vice President Craig Robinson puts it, “Cost certainty mixed with an outcome-based model will provide IT, cybersecurity, and C-suite leaders with some reduced anxiety when — not if — their incident response retainer gets utilized in a crisis situation.”
+
+The Aurora Incident360 Retainer also helps you prepare before an incident starts. The Aurora Incident360 Plus Retainer adds:
+
+A Cyber Resilience Assessment maps your security posture against industry frameworks, to help you understand where your defenses stand and where the gaps are.
+
+The IR plan builder and incident-specific runbooks help your team prepare its response, while a tabletop exercise and IR plan review help you rehearse before a real incident occurs.
+
+Monthly threat intelligence updates on emerging attacks and vulnerabilities help your team decide what to fix first.
+
+And because we sit on 30-plus insurance panels around the globe, you don’t have to choose between access and a commitment.
+
+Response capacity across the industry won’t catch up overnight. If your organization is ready to know who answers the call, reach out to us or contact your broker to learn more about the Aurora Incident360 Retainer."
 af0f0fa12bf0,747ae08aa600,2026-12-09 23:29 UTC,Vulnerabilities & Patching,Arctic Wolf,Arctic Wolf Blog,Vulnerability Management; Threat Intelligence,Article,"NemesIIS (CVE-2026-142748), Unauthenticated Remote Code Execution in ASP.NET on .NET Framework, Exploited Within Hours of Disclosure",https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/,Arctic Wolf Detection Coverage Arctic Wolf maintains layered detection coverage for activity associated with NemesIIS exploitation through a combination of first-party...,"Executive Summary
 
 Arctic Wolf has observed successful exploitation of CVE-2026-142748 (NemesIIS), a critical-severity vulnerability impacting the ASP.NET component of the .NET Framework. Following successful exploitation, threat actors have executed commands to enumerate compromised systems, attempted to retrieve ASP.NET machine key configurations, and searched for credentials, API keys, and other sensitive information.
@@ -1482,92 +1523,3 @@ To see how these updates work together in practice, watch the replay of our Nove
 To stay informed of upcoming releases and updates, please subscribe to our newsletter through our online Resource Center. Customers can also stay informed via Arctic Circle, Arctic Wolf’s Customer Community, while partners have access to the Arctic Wolf Partner Portal.
 
 If you have questions about a specific product or service, or want to learn more, request a demo and we’ll walk you through it."
-aaa8518d87f6,5898ab80ebe4,2026-11-25 23:02 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Identity Security Posture Management; Data Security Posture Management; Endpoint Security,Article,Black Friday Cyber Threats — Part Two: Retailers,https://arcticwolf.com/resources/blog/black-friday-cyber-threats-part-two-retailers/,"In Part One of our Black Friday Cyber Threats blog series, we examined how Black Friday creates opportunities for attackers to target consumers through fraud, impersonation,...","In Part One of our Black Friday Cyber Threats blog series, we examined how Black Friday creates opportunities for attackers to target consumers through fraud, impersonation, credential theft, and malware. Retailers experience many of those same threats at scale, while also contending with bot activity, business-logic abuse, operational disruption, and growing questions around AI-driven commerce.
-
-The same conditions that make Cyber Week commercially successful, including intense demand, compressed decision-making, and massive volumes of online activity, also create opportunities for attackers to exploit both technical weaknesses and business processes at scale.
-
-Black Friday therefore amplifies five security challenges that retailers already face throughout the year:
-
-Automated traffic and inventory abuse: Bots drive a substantial share of seasonal online activity, creating risks ranging from credential attacks and promotional abuse to inventory hoarding, scraping, fraudulent transactions, and operational disruption.
-
-Account takeover and authenticated-session abuse: Compromised customer accounts can expose payment methods, loyalty balances, customer information, and post-purchase workflows, while stolen browser sessions may allow attackers to operate from contexts the retailer already trusts.
-
-Business-logic abuse: Automation enables attackers to target coupons, gift cards, loyalty programs, refunds, returns, inventory reservations, and customer-service processes at a scale that is difficult to detect through traditional fraud controls alone.
-
-Availability and operational disruption: Peak shopping periods reduce tolerance for outages, false positives, and manual review, creating opportunities for bot-driven attacks, credential campaigns, and denial-of-service activity to affect business operations during critical revenue periods.
-
-Data theft and extortion: Holiday trading periods concentrate revenue and operational dependence into a short timeframe, increasing the potential impact of ransomware, data theft, and extortion attempts timed to coincide with periods of heightened business pressure.
-
-AI is influencing this environment in two distinct ways:
-
-Generative AI enables attackers to create more convincing phishing campaigns, fraudulent listings, fake reviews, social-engineering content, and other forms of deception at greater speed and scale.
-
-Agentic commerce introduces autonomous software capable of researching products, comparing options, and completing purchases on behalf of consumers, creating new challenges around identity, authorization, trust, and fraud prevention.
-
-Recent incident response data suggest attackers are operating at a level of speed and scale that many organizations have not previously encountered. Arctic Wolf’s Aurora Incident Response team experienced its busiest month on record in October 2026, with cases from organizations not protected by Arctic Wolf rising 78%, as well as network intrusion cases, including ransomware, rising 96% compared with typical monthly volumes. Those trends point to a threat environment where adversaries are increasingly using automation and AI to make established attack techniques more efficient, more targeted, and easier to deploy at scale.
-
-The emergence of shopping agents adds another layer of complexity. Retailers are beginning to encounter situations where software, rather than a human customer, may be browsing products, comparing prices, authenticating to accounts, and completing transactions. Traditional fraud controls often rely on indicators such as browsing behavior, transaction velocity, device characteristics, and network origin to distinguish legitimate shoppers from malicious automation. As agentic commerce expands, those signals become less reliable, forcing retailers to determine not only whether a customer and payment method are legitimate, but also whether the software acting on the customer’s behalf is authorized to do so.
-
-Black Friday therefore serves as a practical example of how cyber threats are evolving. Attackers do not need entirely new techniques to increase risk. They can achieve significant impact by combining automation, AI, credential theft, fraud, and business-process abuse with the predictable operational pressures that accompany major retail events. At the same time, retailers must adapt to a future where a growing share of legitimate commercial activity may also be automated, making trust, attribution, and verification increasingly important components of security and fraud prevention.
-
-How AI, Automation, and Fraud Are Reshaping Retail Cyber Risk
-
-1. Automated traffic and inventory abuse
-
-Retailers have been managing automated traffic for years, long before the current conversation around AI shopping assistants. Against that backdrop, attackers are using AI to test stolen credentials, scrape inventory data, abuse promotions, hoard high-demand products, and facilitate fraud at a scale that would be difficult to achieve manually. For retailers, the operational challenge is understanding who is behind that activity, what they are attempting to accomplish, and whether their actions align with the interests of the business and its customers.
-
-The holiday shopping season increases the complexity. More customers are online, transaction volumes climb, and activity extends well beyond traditional business hours. Based on aggregated telemetry across our customer base, roughly 44% of alerts arrive outside the standard workday, which means a substantial portion of potential threats emerge overnight, on weekends, and during holiday periods when response teams have historically had fewer resources available.
-
-Security teams are increasingly turning to AI to help manage that reality. As the volume of activity grows, organizations need the ability to evaluate alerts, identify suspicious behavior, correlate signals across systems, and begin investigations without waiting for someone to come online. During high-volume periods such as Black Friday and Cyber Monday, that speed becomes particularly valuable because attackers can move from initial access to follow-on activity in a matter of minutes.
-
-Retail organizations appear to recognize that shift. In Arctic Wolf’s 2026 AI & Cybersecurity Trends Report, 95% of retail respondents reported having 24×7 monitoring coverage, the highest level of any industry surveyed. The same respondents identified secure AI adoption and preparing for the pace of AI-driven change as their top priorities over the next year, reflecting a broader understanding that both commerce and cyber threats are becoming faster, more automated, and more difficult to evaluate through human effort alone.
-
-2. Agent identity creates a fraud-control dilemma
-
-Agentic commerce introduces a new identity challenge for retailers because software, rather than a customer, may be navigating the shopping experience and completing transactions on the customer’s behalf.
-
-Many fraud-detection systems were designed around assumptions about human behavior, evaluating factors such as browsing patterns, device identity, network origin, and checkout activity to determine whether a transaction appears legitimate. Authorized shopping agents may not behave like traditional customers. They may move through a site rapidly, skip intermediate steps, or operate through shared cloud infrastructure. At the same time, malicious actors are likely to adapt their own automation to resemble legitimate agents.
-
-As a result, retailers will need new ways to establish trust, verify authorization, and maintain accountability throughout the purchasing process. The challenge extends beyond fraud prevention to questions of attribution, auditability, and dispute resolution when a transaction is later challenged by a customer.
-
-3. Product and content manipulation
-
-AI shopping agents rely on information they find across the internet, including product descriptions, reviews, advertisements, search results, and retailer websites. That means attackers don’t necessarily have to target the shopper directly. In some cases, influencing the information an agent sees may be enough.
-
-A compromised product feed could direct customers to the wrong destination or display inaccurate pricing and inventory information. Fraudulent listings could be designed to appear more attractive to recommendation engines. Reviews and other user-generated content may become vehicles for manipulation, particularly if shopping agents begin relying on them more heavily when making recommendations or purchase decisions.
-
-These aren’t entirely new problems. Retailers have spent years dealing with fake reviews, search manipulation, fraudulent listings, and advertising abuse. The difference is that AI shopping agents may consume and act on that information much faster than a human shopper would, increasing the importance of ensuring that the underlying data is accurate and trustworthy.
-
-4. Account takeover and authenticated-session abuse
-
-Compromised retail accounts have long been valuable to attackers because they often provide access to saved payment methods, loyalty balances, order histories, and customer account settings. The risk increases when attackers gain access to an authenticated browser session or shopping agent session, allowing them to operate from a context the retailer may already recognize as trusted.
-
-Once inside an account, attackers can steal loyalty points and gift cards, redirect shipments, abuse promotions, initiate fraudulent purchases, manipulate refunds, or exploit trusted access to customer and supplier portals. Many of these activities can be difficult to distinguish from legitimate account activity because they occur after a successful login.
-
-ClickFix campaigns add another dimension to this risk. Information-stealing malware is designed to collect browser credentials, session tokens, authentication artifacts, and other sensitive data that help attackers bypass traditional login controls. What begins as a consumer-focused lure can therefore have broader consequences if the compromised device belongs to an employee with access to corporate systems, supplier relationships, or business applications. In those cases, an account-compromise event can become an entry point into a much larger environment.
-
-5. Business-logic abuse at scale
-
-Retailers should expect automated abuse to extend well beyond payment fraud. The same technologies that help shoppers move more quickly through the buying process can also be used to exploit promotions, reserve inventory, test gift card balances, manipulate loyalty accounts, automate refund requests, and target customer service teams with convincing social engineering schemes. As more retail activity becomes digital, attackers gain additional opportunities to operate at a speed and scale that can be difficult to detect through human review alone.
-
-At the same time, AI-powered shopping assistants are beginning to take on a greater role throughout the customer journey, from product discovery and recommendations to transaction support and post-purchase interactions. That shift introduces new challenges around identity, trust, and fraud prevention. Retailers will increasingly need to distinguish between legitimate automated activity acting on behalf of customers and malicious automation designed to abuse systems, manipulate transactions, or gain unauthorized access to accounts and services.
-
-6. Availability and operational risk
-
-Peak shopping periods create a difficult balancing act for retailers. Customers expect fast transactions, immediate access to promotions, and uninterrupted service, leaving little tolerance for outages, delays, or excessive verification steps. Threat actors understand that pressure and may try to exploit it through bot activity, credential attacks, fraud campaigns, and other forms of malicious automation designed to blend into legitimate customer traffic.
-
-Recent Arctic Wolf incident response data suggests attackers are already operating at a level of speed and scale that many organizations are struggling to manage. In October 2026, the Aurora Incident Response team experienced its busiest month on record, with cases from organizations not protected by Arctic Wolf increasing 78% compared with typical monthly volumes. While that increase was not specific to retail organizations or Black Friday activity, it reflects a broader threat environment in which adversaries are using automation and AI to make established attack techniques more efficient, more targeted, and easier to deploy at scale.
-
-7. Data Theft and Extortion Exploit Peak Operating Pressure
-
-Black Friday concentrates transaction volume and revenue into a period when retailers have little tolerance for disruption. Threat actors can exploit that operational pressure by timing ransomware deployment, data theft, or extortion demands for holiday weekends, when response capacity may be reduced and every hour of downtime carries greater commercial impact.
-
-The FBI and CISA have previously observed highly disruptive ransomware attacks occurring on holidays and weekends, when limited network-defense and IT capacity can give attackers additional time to expand access and deploy ransomware. Their guidance does not identify a Black Friday-specific campaign, but the underlying conditions are directly applicable to retailers operating through Thanksgiving weekend.
-
-Modern extortion also does not require encryption. The Canadian Centre for Cyber Security warns that threat actors increasingly use stolen data as the primary source of leverage, threatening disclosure or destruction even when the victim can restore systems from backups. Potential retail exposure includes customer and employee data, payment-related information, supplier records, contracts, pricing data, loyalty accounts, and internal communications.
-
-Before Cyber Week begins, retailers should focus on controlling who and what can transact in their environment. That means distinguishing trusted shopping agents from malicious automation, strengthening authentication for high-risk actions like loyalty redemptions and address changes, and maintaining clear records of customer authorization. As AI-powered commerce grows, proving who approved a purchase may become just as important as processing the payment.
-
-Retailers should remember that the fundamentals have not changed. Visibility, identity security, continuous monitoring, and tested response processes remain the foundation of resilience. What has changed is the speed at which attackers can operate.
-
-Arctic Wolf’s recent incident response data and Agentic Security Operations research suggest adversaries are increasingly using automation and AI to scale familiar attack techniques. As a result, organizations need the ability to detect, investigate, and respond at machine speed while maintaining human oversight of critical decisions. The most likely Black Friday threats remain account takeover, phishing, payment fraud, malware, and business-logic abuse, but AI is making those attacks faster, easier to scale, and harder to distinguish from legitimate activity."

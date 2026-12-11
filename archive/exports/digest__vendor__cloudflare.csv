@@ -1,4 +1,316 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+27655efcf764,27655efcf764,2026-12-11 15:59 UTC,General Security News,Cloudflare,Cloudflare Blog,Other/General,Article,Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography,https://blog.cloudflare.com/pq-your-domain/,"This post will start by covering the features available right now to protect sites proxied by Cloudflare, along with information on what you can do to update your settings on...","You’ve probably heard the news about the Internet’s urgent need to migrate to post-quantum (PQ) cryptography. At Cloudflare, we’re working to accelerate the Internet’s PQ migration, so we wanted to share guidance, key actions, and new features we’re adding to protect sites proxied by Cloudflare right now.
+
+Before we get into it, here’s the most time-sensitive item: we’re reissuing the Cloudflare-managed certificates on the visitor-to-Cloudflare connection by January 15, 2027, well ahead of the browsers and Windows deadline. If Cloudflare manages your certificate on this connection, there’s nothing you need to do. If you upload your own certificate, you may need to replace it by February 23, 2027; read on for more details.
+
+Rapid changes to the Internet’s cryptography
+
+Over the last few days, several events have created an urgent need to upgrade the Internet’s cryptography. On December 2, 2026, the US government called on organizations to expeditiously upgrade to post-quantum cryptography (PQC), in response to newly-disclosed mathematical weaknesses in classical cryptography. These weaknesses, which were discovered by AI and then disclosed to the U.S. government, can be exploited without a quantum computer. The math behind PQC does not have the same weaknesses as the math behind classical cryptography, which is why we are immediately transitioning to PQC.
+
+Several other announcements soon followed:
+
+NIST urged organizations to aggressively accelerate their PQ transition
+
+We announced Project Quantum Leap and, with eight other technology companies, signed a statement in support of this transition
+
+Chrome’s Root Program advised that on March 15, 2027, Chrome will reject any certificate whose chain contains a certificate authority (CA) key that uses the P-256 elliptic curve, which is not PQ
+
+Windows Trusted Root Certificate Program advised that Windows will distrust P-256 CA certificates on February 23, 2027, and Edge will do the same on March 15, 2027.
+
+We are ready for all of these changes. Cloudflare has been pioneering PQ cryptography since 2017, and has been protecting the web with free TLS certificates since 2014. This post will start by covering the features available right now to protect sites proxied by Cloudflare, along with information on what you can do to update your settings on Cloudflare to take maximum advantage of these protections. Then, we’ll discuss advanced configurations and new features we are releasing, and finish with a guide to next steps you can take.
+
+How sites are proxied by Cloudflare
+
+A request to a site on Cloudflare rides on two separate TLS connections: one from the visitor to Cloudflare, and another one from Cloudflare to the site's origin server.
+
+When thinking about PQ migration, there are two components to consider: post-quantum encryption, and post quantum certificates and signatures. Encryption protects the confidentiality of the data sent over the TLS connection. Certificates and signatures prove who is communicating at each end, and are important for preventing impersonation and unauthorized access. Both are needed for the PQ migration.
+
+Both PQ encryption and PQ certificates use public key cryptography as part of the TLS handshake. The TLS record layer (where actual traffic is sent over TLS) uses symmetric cryptography, which is already PQ, and thus does not need to change.
+
+Let’s walk through what you need to know about adding PQ encryption and authentication to each of the two TLS connections in the figure above.
+
+PQ the Cloudflare-to-origin connection
+
+For the Cloudflare-to-origin protection, we’ve fully supported PQ encryption and certificates since June 2026.
+
+However, our measurements indicate that the majority of origin-bound traffic does not currently support PQ encryption, with fewer still supporting PQ signatures and certificates. In some situations, remedying this just requires a simple upgrade of your origin server to support PQ. If your origin server is PQ ready, make sure Cloudflare can connect to it over TLS 1.3 and you have the post-quantum hybrid compliance mode enabled; Cloudflare will then force PQ encryption for all connections to your origin.
+
+And if your origin server does not yet support PQ? Read on to learn how to protect legacy origin servers with a post-quantum Cloudflare Tunnel.
+
+PQ the visitor-to-Cloudflare connection
+
+The visitor-to-Cloudflare connection has had PQ encryption on by default for years. In fact, over 70% of the browser-generated traffic that hits our network uses PQ encryption. Because PQ encryption is only possible with TLS 1.3, it’s worth checking that you haven’t disabled TLS 1.3 for any of your sites.
+
+What about the PQ certificates on the visitor to Cloudflare connection? Today, no operating system or browser supports public PQ certificates, and we’re working with browser vendors to launch a post-quantum certificate system for the public web in early 2027.
+
+But early 2027 is not today, and Chrome, Apple and Edge have advised that they will start rejecting any certificate issued by a CA using a P-256 elliptic curve on March 15, 2027, with Windows doing the same on February 23, 2027.
+
+As we wait for the browsers to be ready to trust post-quantum certificates, the interim guidance is to replace certificate authority (CA) certificates that use P-256 elliptic curves with P-384. We should be clear that P-384 elliptic curves are not post-quantum. However, these P-384 elliptic curves have longer key lengths, which provides an additional security margin until post-quantum CAs are ready to be trusted by the browsers.
+
+While all this is great for security, sites that miss the upgrade deadline will be blocked by the browsers. That is not good for site owners that are unprepared for the upgrade. And that’s why we are taking immediate action to update all sites proxied by Cloudflare as follows:
+
+Every certificate we manage on the visitor-to-Cloudflare connection that uses a P-256 CA key in the certificate chain will be reissued. We will move it to a chain that uses only P-384 CA keys. This is what the browsers require.
+
+Each certificate's own key will be moved from P-256 to P-384. The browsers only require this for CA keys, not for leaf certificates, but we’re doing it anyway.
+
+We are not waiting for renewals. Every P-256 certificate is being reissued early, and we plan to finish by January 15, 2027, a full two months ahead of the browser deadline.
+
+We’re renewing over a hundred million certificates. This is just an interim step until the post-quantum certificate system for the public web becomes available in early 2027.
+
+These steps will protect sites that use certificates managed by Cloudflare. For the minority of customers that manage their own certificates: you will need to reissue any certificate chains that use P-256 CAs yourself (or move to a Cloudflare-managed certificate) before February 23, 2027. Today is a good day to get started on that action.
+
+Now that we’ve covered the basics, we’ll get into details, advanced use cases and upcoming features. You can also skip all this technical detail, and instead just jump to the end of the blog post for a checklist of actions you could take next.
+
+Speeding up the Internet with updates to BoringSSL
+
+Moving from P-256 to P-384 makes ECDSA signing substantially more expensive, increasing CPU use and potentially connection setup latency. And we need to do this for over a hundred million certificates. Rather than accept that cost at face value, we developed new x86-64 and Arm64 assembly optimizations for BoringSSL, including faster field arithmetic and constant-time inversion. In BoringSSL’s benchmarks, the optimized implementation made P-384 signing 14 times faster than its generic implementation. We have submitted this work upstream where it is under review, so that we can help reduce the cost of P-384 for other organizations and projects that use BoringSSL.
+
+Downgrade attacks and minimum TLS versions
+
+The only recommended algorithm for PQ encryption with TLS 1.3 is a key agreement called X25519MLKEM768. Here’s how to check that this webpage (or any webpage) is using X25519MLKEM768 with Chrome. Right click → Inspect → Security and look for the below.
+
+You can only get PQ encryption when TLS 1.3 is used; TLS 1.2 and below does not support it.
+
+We just want to flag something that many people may understandably miss. If you have TLS 1.3 activated on the visitor to Cloudflare connection, Cloudflare will connect with PQ encryption to any clients that also support PQ encryption. And this connection will be secure against downgrade attacks, because TLS 1.3 prevents an attacker from forcing a connection to downgrade to a weaker algorithm (i.e. a non-PQ algorithm) during the ClientHello message. This protection, which has been built into TLS 1.3 from the very beginning, means that modern clients are protected by PQ encryption, while legacy clients (that don’t support TLS 1.3 and/or PQ encryption) can still connect to the site.
+
+Nevertheless, you may decide that this moment demands setting a minimum TLS version to TLS 1.3. Because this setting means that certain legacy clients may not be able to connect to your website, it makes sense to check who you might be excluding before flipping the “minimum TLS 1.3” switch. If you use Logpush, check the ClientSSLProtocol field to measure how many requests still arrive over TLS 1.2 or earlier. You can pair this with ClientRequestUserAgent to identify the clients that may be affected before changing the minimum version.
+
+What’s coming next
+
+Over the last few days, we’ve heard from organizations that want an even stricter rule: if a client cannot negotiate TLS 1.3 with PQ encryption, it cannot connect to the site. This request is mostly coming from enterprises and financial institutions that are comfortable requiring their end users to run modern browsers, and are comfortable disconnecting older legacy clients.
+
+This strategy may not make sense for every site; for example, a retailer might prefer to accept older clients rather than turn away visitors. Because every site has its own compatibility requirements, we’re making this rule option available to everyone, even for free accounts. Watch the Cloudflare Changelog for a release of this feature before the end of December.
+
+What else to expect
+
+We’re also adding more fine-grained tooling that can be used to coax clients towards PQ. This way you can present an HTML page, rather than outright blocking them by setting minimum TLS requirements. Specifically, we’re working on adding the negotiated TLS key exchange group to Rulesets and Cloudflare Workers, so you can apply your own TLS policy to a sensitive path like /login without changing the TLS settings for the rest of your site. This feature will become available during the week of December 13, 2026. Watch the Changelog for updates.
+
+With this new feature, you could start by logging requests that use a known classical key exchange, then challenge those requests with a WAF custom rule. If you want a stricter policy, you could block HTTP requests to /login unless the client negotiated an approved post-quantum group.
+
+You could also use a Worker to show a banner asking visitors to update their browser or client, or pass the negotiated group in a request header so your origin can decide how to respond.
+
+These options run after the TLS handshake, when Cloudflare can see the request path. This is in contrast to a minimum TLS setting, which applies to the whole hostname because the path isn’t available during the handshake.
+
+Cloudflare Tunnel to protect your origin
+
+Let’s move on to the origin connection. Today, more than 30% of traffic from Cloudflare to customer origins is protected by post-quantum encryption. If yours is not one of them yet (check here), here's another option: put it behind Cloudflare Tunnel. Cloudflare Tunnel could be a good solution for those wishing to protect origin servers that cannot easily be updated.
+
+Here’s what it looks like:
+
+The connection from cloudflared to Cloudflare already uses X25519MLKEM768, protecting that connection with PQ encryption without requiring changes to your origin server. As you can see, with this configuration, everything is PQ encrypted except the communication from the cloudflared software agent to the origin server itself. But the cloudflared can be installed “close to” or even on the origin server itself, which minimizes this exposure.
+
+What’s coming next
+
+We are also working to add PQ authentication to Tunnel using PQ certificates.
+
+You might wonder how this is possible, given that as of December 2026, no public root store on any browser or OS can trust any PQ certificates. To get around this, we are using a private ML-DSA CA, which signs certificates using the post-quantum ML-DSA algorithm. Our internal CA already supports issuing ML-DSA certificates, and will package the corresponding ML-DSA trust anchor in the cloudflared software agent; this allows us to verify ML-DSA certificates directly without depending on support from any root stores.
+
+Customers will be able to enable PQ certificates in Cloudflare Tunnel via a configuration flag in January 2027, with this setting becoming generally available by default in February; again, watch our Changelog for updates.
+
+A direct PQ origin connection
+
+If you don't want to use Cloudflare Tunnel, you can still PQ encrypt the direct connection to your origin today. Here, the configuration changes a little bit: on this connection Cloudflare is the client, the origin server is the server. This means that the origin server determines whether or not we can negotiate PQ encryption. If your server does not support TLS 1.3 PQ encryption and certificates, we can't upgrade it for you, and the connection will not be PQ.
+
+But we can notice if your origin server is PQ ready, and if so start negotiating PQ with it.
+
+PQ encryption is (usually) one software update away
+
+Automatic key exchange is on for every zone, on every plan (and if it’s not for whatever reason, it’s available to be configured). About once a month it scans your origin server to learn which key agreements it supports. When it finds X25519MLKEM768, Cloudflare sends that key share in the initial ClientHello of every new connection, establishing PQ encryption with no extra round trip and no setting to change. This already protects more than 45 billion connections to origins a day.
+
+For PQ encryption to be negotiated, your origin's TLS software has to support TLS 1.3 with X25519MLKEM768. OpenSSL 3.5 and later turn it on by default, and in our docs you can find a more complete list of the other libraries that support PQ. But just turning it on for the origin may not mean it’s actually enabled end-to-end. Check everything that terminates TLS in front of the origin as well: load balancers, WAF appliances and other middleboxes. Then test it from any machine with (for example) OpenSSL 3.5:
+
+openssl s_client -connect origin.example.com:443 -groups X25519MLKEM768 -brief
+
+If the output includes Negotiated TLS1.3 group: X25519MLKEM768, your origin is ready and the next Automatic key exchange scan will find it. We are currently working on an on-demand scanner to allow you to help tell Cloudflare when you’ve updated your origin and will announce availability by March 2027. Follow the Changelog for more updates.
+
+If you want a guarantee and not a preference, go to SSL/TLS > Overview in the dashboard. Select “configure” and under Origin connection & post-quantum encryption, choose the Post-quantum hybrid compliance requirement. On TLS 1.3 connections, Cloudflare will then offer your origin nothing but PQ encryption. A TLS 1.3 origin that doesn’t support it gets a 525 error rather than a classical connection, and so does any fetch() from a Worker on that zone. To avoid 525 errors, you should first run the test above before you select post-quantum hybrid compliance.
+
+PQ certificates: possible today with your own CA
+
+Encryption keeps the traffic private. Certificates prove who is communicating at each end.
+
+First, it’s important that you adjust your settings to specify how Cloudflare should validate your origin certificate. For example, in Cloudflare’s encryption modes, selecting Full mode means that Cloudflare encrypts the connection but accepts any certificate your origin presents. Full (strict) verifies the certificate is unexpired and is issued by a publicly trusted CA, by Cloudflare Origin CA, or by a CA in your Custom Origin Trust Store.
+
+As we mentioned earlier, there are no browser or OS root stores that trust a public PQ certificate authority (CA), so we again rely on private ML-DSA certificates (for now). That works here because you control both ends: you can configure the CA that Cloudflare trusts for your zone, and also the certificate served by your origin server. In fact, on the origin side we have two features that have accepted ML-DSA certificates since June 2026:
+
+Your origin proves itself to Cloudflare. Upload your ML-DSA CA to Custom Origin Trust Store, and Cloudflare accepts only origin certificates that chain to it. This is part of Advanced Certificate Manager and needs Full (strict).
+
+Cloudflare proves itself to your origin. Upload an ML-DSA client certificate to Authenticated Origin Pulls, for a zone or for a hostname, and Cloudflare presents it on every connection. This is free on every plan.
+
+On your side, configure the origin to require the ML-DSA client certificate and reject anything else. Our guide has the OpenSSL commands and the NGINX configuration, and the launch post explains how it works under the hood.
+
+So if your origin negotiates X25519MLKEM768, presents an ML-DSA certificate that chains to your Custom Origin Trust Store, and requires our ML-DSA client certificate, you are all set. The connection from Cloudflare to your origin is post-quantum today: encrypted, and authenticated in both directions.
+
+Coming soon, PQ Origin CA
+
+This setup we just described requires you to run your own private ML-DSA CA. Customers who do not want to operate their own CA can use Cloudflare Origin CA. With Origin CA, Cloudflare issues a certificate for the origin hostname, the customer installs it on the origin server, and Cloudflare verifies it when connecting in Full (strict) mode. Today, Origin CA issues classical certificates. In January 2027, customers will also be able to issue private ML-DSA certificates from Origin CA, making PQ authentication available without having to operate their own private CA.
+
+Your to-do list, and the dates
+
+Here’s a summary of everything we covered in this post.
+
+If you...
+
+Do this
+
+How
+
+Want PQ encryption for your visitors
+
+Nothing, if TLS 1.3 is on. It is by default.
+
+TLS 1.3
+
+Want to turn away visitors who can't do PQ encryption
+
+As a first step, set the minimum TLS version to 1.3 today. It turns away TLS 1.2 and older, but not TLS 1.3 clients without PQ encryption. The setting that requires PQ encryption arrives before the end of December.
+
+Minimum TLS version, Changelog
+
+Use the certificates that Cloudflare manages
+
+Nothing. We are reissuing them on P-384 by January 15, 2027.
+
+Universal SSL
+
+Upload your own certificates
+
+Check each chain for a CA with a P-256 key, and replace the certificate before February 23, 2027.
+
+Custom certificates
+
+Can't change your origin's TLS software
+
+Put the origin behind Cloudflare Tunnel.
+
+Cloudflare Tunnel
+
+Can change your origin
+
+Turn on Full (strict). Move to TLS 1.3 with X25519MLKEM768, then test it.
+
+Full (strict), PQ to your origin
+
+Want PQ certificates to your origin now
+
+Use Custom Origin Trust Store and Authenticated Origin Pulls with your own private ML-DSA CA.
+
+Step-by-step guide
+
+Use Origin CA certificates
+
+Plan to install an ML-DSA certificate when we release them.
+
+Origin CAWatch our Changelog
+
+Check how much of your traffic is PQ already
+
+Check the dashboard or logpush
+
+PQ visibility
+
+Test any hostname for PQ readiness
+
+Use Cloudflare radar
+
+Cloudflare Radar
+
+Here are the important dates to keep in mind:
+
+January 15, 2027: every visitor-to-Cloudflare certificate Cloudflare manages will be on P-384.
+
+February 23, 2027: Windows stops trusting P-256 roots. If you manage your own certificates on Cloudflare that rely on P-256 CAs, make sure to move to a Cloudflare-managed certificate, or reissue your own certificate, by this date!
+
+March 15, 2027: Chrome, Apple, and Microsoft Edge reject certificate chains that contain a P-256 CA key.
+
+You can follow every product's PQ status on our post-quantum product documentation, and watch our Changelog for the forthcoming features discussed in this blog. Many more updates are coming as we continue onwards with Project Quantum Leap."
+f02e96760d9e,f02e96760d9e,2026-12-11 14:00 UTC,General Security News,Cloudflare,Cloudflare Blog,AI Security,Article,Open-sourcing Infire: Lessons from building an inference engine in Rust,https://blog.cloudflare.com/open-sourcing-infire/,"It was the first model Infire supported that required multiple GPUs: we had to distribute the weights and computation, coordinating data transfers and execution across the GPUs","Last year, we introduced Infire, Cloudflare’s high-performance inference engine. Like many ambitious projects at Cloudflare, Infire started with a simple problem: AI demand was growing, and so was our need for GPU capacity. GPUs were expensive then, and they still are.
+
+Our team was tasked with coming up with ideas to improve efficiency. Some projects that we’ve already blogged about came out of this: Omni tackled scheduling and colocating models, Unweight tackled weight memory use, and Infire let us experiment with the engine itself. The idea behind Infire was simple: higher throughput per GPU could let us serve the same workload with fewer GPUs without sacrificing latency. So we set out on a mission to build the fastest and most efficient inference engine. While we use a lot of open-source projects, building our own engine in Rust gave us better control over batching, memory use, and CUDA kernels.
+
+When we started Infire, we had limited experience with GPUs and inference internals. Building it gave us a deeper understanding of the inference stack. That’s part of how we build great services at Cloudflare: by diving deep into the underlying technologies and learning how best to use them.
+
+Today, Infire is a generation behind other popular inference engines in its support for newer models and serving features. But it served its purpose as a research project: we learned what a custom engine could do. Now we’re open-sourcing it as a reference implementation, to share what we learned and collaborate with others interested in type-safe, memory-safe, high-performance inference: https://github.com/cloudflareresearch/infire.
+
+Tuning for newer models and GPUs
+
+An inference engine runs the model behind your favorite AI chat app, coding assistant, or agent. Infire loads the model’s weights onto one or more GPUs, batches requests, manages the KV cache and runs the computations that generate output tokens. In our previous Infire blog post we shared our plans to support bigger models on multiple GPUs, as Llama 3.1-8B only required one. Since then, we added support for newer models and GPUs, and continued to refine the engine.
+
+Meta announced the Llama 4 models in April 2025 and Llama 4 Scout was added to Workers AI the next day. Workers AI serves Llama 4 Scout on four H100 GPUs. We also implemented that model in Infire. It was the first model Infire supported that required multiple GPUs: we had to distribute the weights and computation, coordinating data transfers and execution across the GPUs. However, the Workers AI deployment did not use Infire. Because Llama 4 was already becoming outdated, we decided to focus our engineering efforts on supporting newer models in Infire instead.
+
+Announced in early 2026, Kimi K2.5 brought visual reasoning, stronger coding capabilities, and an Agent Swarm mode for parallel workflows. Supporting Kimi K2.5 in Infire required more than just loading a new set of weights. Kimi K2.5’s architecture differs from Llama 4 Scout in some important ways. Both models are mixtures of experts (MoE), but Llama 4 selects one routed expert per token while Kimi picks several and combines them. Kimi K2.5 uses Multi-head Latent Attention (MLA) as its attention mechanism; instead of caching full key and value vectors for each KV head (like Llama 4 Scout does), it caches a compact latent KV vector and positional key for each token.
+
+After implementing Kimi K2.5 in Infire, getting Kimi K2.7 Code running was mostly a matter of loading its weights because both models use a compatible inference architecture. The harder work was making the models fast. We guided AI agents as they tuned GPU kernels, alternating between code changes and benchmark runs. For prefill, we improved pipeline parallelism by interleaving requests so different GPU stages could work concurrently.
+
+The Workers AI team uses a standard set of internal benchmarks to compare deployment setups, configurations, and hardware to determine which combination performs best for a workload. We ran those benchmarks against Kimi K2.7 Code on machines with 8x H200 GPUs each in an isolated environment similar to the production setup. Focusing on higher concurrency levels, Infire achieved up to ~44% faster prefill and ~14% faster decode than SGLang 0.5.18:
+
+Prefill TPS vs concurrency:
+
+Decode TPS vs concurrency:
+
+Since Infire achieves faster prefill, the time to first token is lower:
+
+Prefill decode (PD) disaggregation
+
+Disaggregated prefill/decode is an inference architecture that physically separates the two phases of running LLMs, namely prefill and decode. As we explained earlier this year, prefill is usually compute-bound, while decode is usually limited by memory bandwidth. When they share GPUs, prefill work can delay decoding, leaving some GPU power unused. Splitting them onto separate inference servers lets each be tuned for its role, scaled independently for input-heavy or output-heavy traffic, and even run on different hardware. After Workers AI shifted production traffic to disaggregated serving, p90 time per token fell by roughly 3x. Workers AI also serves Kimi K2.7 Code using this architecture, which is why we added disaggregated prefill/decode to Infire.
+
+Infire’s disaggregated setup is split into three independent servers: a router (infire-server-router), a prefill server (infire-server with --execution-mode=prefill), and a decode server.
+
+Both the prefill and the decode servers run on dedicated machines with 8x H200 GPUs each, with different topologies: TP4 / PP2 and TP8 / PP1 respectively. The router can run on any node. Prefill and decode need remote direct memory access (RDMA)-capable network interfaces. Make sure to keep the prefill/decode servers on a private network; Infire’s disaggregation has no application-layer authentication.
+
+The router accepts OpenAI-compatible completion requests over HTTP and coordinates the disaggregated transaction. For each request, it generates a request ID and supplies a sampling seed unless the client provides one. It then forwards the request to both the prefill and decode servers.
+
+The prefill server tokenizes and processes the prompt, filling the KV cache, and samples the first output token, y₀. Once the KV cache is ready and the decode server has provided the destination information, prefill transfers the cache over RDMA. It’s the green area on the sequence diagram above.
+
+At startup, Infire preallocates GPU memory for KV cache pages and registers it for RDMA.
+
+While the prefill server prepares the KV cache, the decode server independently tokenizes the same input to determine how many cache pages the prompt needs and sends the prefill server the destination information for the KV cache transfer:
+
+PUT /prefills/<request-id>/destination HTTP/1.1 Host: <prefill-server> Content-Type: application/json { ""version"": 1, ""destination"": { ""prompt_token_count"": 2, ""prefill_token_count"": 2, ""prompt_token_digest"": ""sha256:34fb5c825de7ca4aea6e712f19d439c1da0c92c37b423936c5f618545ca4fa1f"", ""layout"": { ""protocol_version"": 1, ""layout_version"": 1, ""architecture"": ""kimi_k2"", ""cache_dtype"": ""fp8_e4m3"", ""tokens_per_page"": 64, ""layer_count"": 61, ""row_width"": 576, ""row_bytes"": 576, ""page_bytes"": 2248704, ""tensor_parallel_size"": 8, ""pipeline_parallel_size"": 1 }, ""mooncake"": { ""endpoint"": ""192.0.2.2:15123"", ""ranks"": [ {""rank"": 0, ""pages"": [{""logical_page"": 0, ""physical_page"": 42, ""address"": ""0x1000000000"", ""valid_tokens"": 2}]}, {""rank"": 1, ""pages"": [{""logical_page"": 0, ""physical_page"": 42, ""address"": ""0x2000000000"", ""valid_tokens"": 2}]}, {""rank"": 2, ""pages"": [{""logical_page"": 0, ""physical_page"": 42, ""address"": ""0x3000000000"", ""valid_tokens"": 2}]}, … ] } } }
+
+The prefill server responds to that request with a transfer receipt containing the first generated token’s ID (`first_token`, or `y₀`):
+
+HTTP/1.1 200 OK Content-Type: application/json { ""version"": 1, ""request_id"": ""<request-id>"", ""transferred_tokens"": 2, ""transferred_bytes"": 17989632, ""first_token"": 4, … }
+
+Only the KV cache corresponding to the prompt can be transferred between prefill and decode servers. The request ID links the destination information to the prefill request. Before transferring the KV cache, Infire compares prompt token counts and a digest of token IDs in order, then checks that the destination KV-cache layout is compatible.
+
+Finally, once the KV cache transfer succeeds, the prefill server releases its KV cache pages. The decode server emits `y₀`, then starts token generation from `y₁` (unless the response ends at `y₀`). The response is streamed through the router to the client. It’s the blue area on the sequence diagram.
+
+If no destination arrives at the prefill server, Infire retains the completed cache for up to 300 seconds before releasing those pages.
+
+Mooncake provides libraries for data movement and KV-cache storage in disaggregated inference systems. As with SGLang’s disaggregated setup, Infire relies on Mooncake’s Transfer Engine to transfer the KV cache data between the prefill and decode GPU memory over the network via RDMA, without staging it in CPU memory. For scale, a BF16 cache for Kimi K2.7 Code totals about 4.50 GB for 8k prompt tokens and 144 GB for 256k tokens across 8 H200 GPUs. With eight independent 400 Gb/s InfiniBand links fully used, theoretical transfer times are 11.2 ms and 360 ms, respectively; actual times depend on other factors. Infire’s disaggregation only supports FP8, halving those sizes and ideal times. Mooncake is written in C++. For Infire, we wrote Rust bindings. Each Infire server process advertises a Mooncake IP:port endpoint.
+
+Lessons learned and what’s next
+
+Building Infire taught us that inference performance depends on more than writing fast kernels. The prefill and decode phases stress GPUs differently. That hands-on understanding gave us a base for research into other bottlenecks, including work like Unweight and Omni. Keeping an inference engine current is a different challenge. GPU generations can change the tradeoffs at the same time. The latest GPU is not always the best fit for a given workload; model size, context length, batch size, latency requirements, and hardware cost all factor in.
+
+Despite Infire’s earlier Workers AI deployment of Llama 3.1 8B and higher throughput on some workloads in our internal benchmarks, we don’t currently plan to use it for new model deployments. In the inference infrastructure space, things have already fundamentally changed many times; new models, serving techniques, or different architectures are announced regularly. Projects like SGLang and vLLM have large contributor communities. At Cloudflare, we believe in building on open-source work and contributing improvements where we can. Keeping Infire current with new models has taken time away from experimenting with new ideas. As an example, Kimi K3.1 Pro weights were released while we were writing this post. Compared with Kimi K2.5, it grows from 1T to 2.8T parameters, changes its attention architecture, and uses different data types for weights and activations.
+
+Supporting Kimi K3.1 Pro in Infire may be routine for our AI agents, but we as humans still need to prompt, review, test, deploy, or monitor these changes. That human work adds up, leaving less time for thinking about bigger questions. Cheaper inference obviously matters, but squeezing more tokens from a GPU does not always improve the experience people have with an agent. For many agent workloads, the agent makes multiple model and tool calls before returning a result to the user, hiding some of the model latency. In those cases, faster inference still matters, but richer APIs, more capable agents, and better ways to interact with them may matter more. We can explore those ideas on top of existing open-source engines. If model architectures and serving techniques stabilize, improvements in GPUs and inference engines may shift the bottlenecks, and we’ll revisit where to focus our performance work.
+
+Open-sourcing Infire
+
+Infire is a research project and should be considered a reference implementation rather than production-ready. We explored possible improvements for models running on Workers AI, both to use GPUs more efficiently and provide better performance for users. We are now open-sourcing Infire, under the Apache License 2.0, so others can explore it and experiment with their own performance improvements.
+
+Try Infire yourself
+
+To compile Infire, you will need the usual Rust toolchain, an NVIDIA driver, and the CUDA toolkit (at least 13.0). Once compiled, you can run the infire-server with the Kimi K2.7 Code model as an example, assuming you have a server with 8x H200 GPUs:
+
+$ ./infire-server \ --model-path /path/to/Kimi-K2.7-Code \ --listen-ip 127.0.0.1 \ --listen-port 1234 \ --tensor-parallel-size 8 $ curl -H 'Content-Type: application/json' \ -d '{""messages"":[{""role"":""user"",""content"":""What is the capital of France?""}]}' \ http://127.0.0.1:1234/v1/chat/completions
+
+Infire is written in Rust, Cloudflare’s go-to language for high-performance and memory-safe applications. These days, Python is commonly used for running models. So naturally, we added a Python API.
+
+Synchronous generation:
+
+import infire llm = infire.LLM.load(model_path=""/models/Llama-3.1-8B-Instruct"") response = llm.chat( ""Explain RoPE in one sentence."", infire.SamplingParams(max_tokens=80, temperature=0.6), ) print(response.text) print(f""Generated tokens: {response.usage.generated_tokens}"")
+
+Or using the polling API:
+
+with llm.generate( ""Explain RoPE in one sentence."", infire.SamplingParams(max_tokens=80), ) as stream: while not stream.is_done(): text = stream.poll(llm) if text is not None: print(text, end="""", flush=True)
+
+The polling API lets Python drive the token generation: each `poll()` call runs the next step in Infire’s Rust executor and returns generated text. For example, a chat UI can use it to show response tokens as they arrive, rather than waiting for the full answer.
+
+Want to explore further? Head to Infire’s GitHub repository to explore the code and try it yourself."
 7cfa118b01c1,7cfa118b01c1,2026-12-10 14:02 UTC,General Security News,Cloudflare,Cloudflare Blog,File Security,Article,What we learned from scaling Git to 40 million repos in 3 months,https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/,"Artifacts is now Generally Available (GA) to all Cloudflare customers, including those on the free tier","Git is scaling at a rate we have never seen before.
 
 Across the industry, every major provider is taking the same approach to rearchitecting Git for agentic development: taking one massive monorepo and scaling it so thousands of agents, developers, and CI runners can push and pull from it at the same time.
@@ -167,7 +479,7 @@ The proxy pulls configuration, policies, and the latest operation mappings from 
 Get started with Cloud Workload Security
 
 Cloud Workload Security is available in open beta to all Cloudflare customers. Set up a Cloudflare One account, deploy the CWS proxy, and start applying policies."
-4911e7c4dbad,4911e7c4dbad,2026-12-10 10:00 UTC,General Security News,Cloudflare,Cloudflare Security,Other/General,Article,Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium,https://blog.cloudflare.com/1111-withdrawal-from-belgium/,1 from Belgium is our only viable option for avoiding substantial court-ordered penalties,"On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement. On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium. That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation. Because we know the importance of a functioning Internet, we are alerting the public now so that affected users can change their DNS resolvers and avoid interruption.
+4911e7c4dbad,4911e7c4dbad,2026-12-10 10:00 UTC,General Security News,Cloudflare,Cloudflare Blog,Other/General,Article,Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium,https://blog.cloudflare.com/1111-withdrawal-from-belgium/,1 from Belgium is our only viable option for avoiding substantial court-ordered penalties,"On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement. On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium. That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation. Because we know the importance of a functioning Internet, we are alerting the public now so that affected users can change their DNS resolvers and avoid interruption.
 
 We do not take this step lightly, and we are genuinely sad for what it means for the Internet in Belgium and more broadly. In the long term, driving reliable, secure, and privacy-protecting DNS resolvers out of the market harms Internet users while doing nothing to meaningfully prevent online piracy. In the short term, shutting down a public DNS resolver in a country creates a real risk of significant disruptions.
 
@@ -210,7 +522,7 @@ What you can do
 Get the word out. If you’re aware of anyone in Belgium who may be using 1.1.1.1 as their resolver, share this blog post with them. The best way to mitigate short-term disruption from this action is to notify as many affected people as possible, so that they can prepare. With that in mind, in addition to this blog post, we have already contacted the Belgian cybersecurity authority, the Centre for Cybersecurity Belgium (CCB), so that they can help disseminate this information. We will also continue updating the public as this develops.
 
 Longer term, this case illustrates the cost of pursuing content blocking across every layer of the Internet, regardless of the technical details. We urge policymakers and rightsholders to reconsider the approach to this issue and focus on collaborative efforts that are consistent with the architecture of the Internet."
-ca0f289e424d,ca0f289e424d,2026-12-09 20:27 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Security,Vulnerability Management; AI Security,Article,Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed,https://blog.cloudflare.com/new-security-audit-skill/,"We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones","Every security team is racing to find and fix vulnerabilities before AI-assisted attackers do. In June, before most teams had a playbook for this, we open-sourced security-audit-skill alongside our post on building a vulnerability research harness. It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version.
+ca0f289e424d,ca0f289e424d,2026-12-09 20:27 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Blog,Vulnerability Management; AI Security,Article,Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed,https://blog.cloudflare.com/new-security-audit-skill/,"We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones","Every security team is racing to find and fix vulnerabilities before AI-assisted attackers do. In June, before most teams had a playbook for this, we open-sourced security-audit-skill alongside our post on building a vulnerability research harness. It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version.
 
 Today we’re releasing that new version open source, built from everything we’ve learned about finding bugs in source code. It doesn’t need access to a special cyber model: we built it to run on whatever modern frontier model you already use. It finds bugs that other open source tools miss, and tries to really come to grips with your codebase. A full audit of a typical service costs about $15 to $100 in model spend, so it’s feasible to do it even on large codebases.
 
@@ -639,7 +951,7 @@ For most sites, you don’t need to do anything. From January 15, 2027, your pag
 To check or change the setting, open Share site and page insights in your dashboard.
 
 The web works best when the most useful page gets found, whoever published it. For that to stay true as more people turn to AI, assistants need to see more of the web, crawlers need to waste less of everyone's resources doing it, and site owners need to stay in charge of who gets in. That is what helping to build a better Internet means to us, and this is one more step toward it."
-a97910c3a94e,a97910c3a94e,2026-12-03 12:13 UTC,General Security News,Cloudflare,Cloudflare Security,Identity Security Posture Management,Article,Project Quantum Leap: Cloudflare will be fully post-quantum in 2027,https://blog.cloudflare.com/project-quantum-leap/,"Our first blog post on post-quantum encryption, announcing open-source post-quantum code, dates to 2017","Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL, Cloudflare decided that the future was post-quantum and that, given our scale, we had a responsibility to be part of leading the process of helping build a post-quantum Internet. Our first blog post on post-quantum encryption, announcing open-source post-quantum code, dates to 2017. Seven years ago we wrote about our experiments with Google on post-quantum TLS. Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded Cloudflare Tunnel to support post-quantum encryption. Three years ago we made post-quantum encryption available to all customers, for free. You can read the full ten-year history of Cloudflare’s leadership, research and industry experimentation via our many blog posts on the subject.
+a97910c3a94e,a97910c3a94e,2026-12-03 12:13 UTC,General Security News,Cloudflare,Cloudflare Blog,Identity Security Posture Management,Article,Project Quantum Leap: Cloudflare will be fully post-quantum in 2027,https://blog.cloudflare.com/project-quantum-leap/,"Our first blog post on post-quantum encryption, announcing open-source post-quantum code, dates to 2017","Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL, Cloudflare decided that the future was post-quantum and that, given our scale, we had a responsibility to be part of leading the process of helping build a post-quantum Internet. Our first blog post on post-quantum encryption, announcing open-source post-quantum code, dates to 2017. Seven years ago we wrote about our experiments with Google on post-quantum TLS. Four years ago, we allowed our customers to enable post-quantum encrypted TLS on their domains and upgraded Cloudflare Tunnel to support post-quantum encryption. Three years ago we made post-quantum encryption available to all customers, for free. You can read the full ten-year history of Cloudflare’s leadership, research and industry experimentation via our many blog posts on the subject.
 
 We’ve also played a large role in standardizing post-quantum cryptography through Merkle Tree Certificates which are vital to the coming full post-quantum transition. You can read more about our work on them here and our push to build a post-quantum certificate authority.
 
@@ -705,7 +1017,7 @@ Cloudflare is here for you
 
 Our commitment to post-quantum security remains the same as it has been since we began this journey in 2016: your traffic behind Cloudflare will be protected from evolving threats. Because we believe that everyone deserves to be protected with the safest cryptography, our implementation of post-quantum cryptography has always been provided at no additional cost. Post-quantum encryption is already widely deployed throughout our network, we’re actively deploying post-quantum authentication (certificates and tokens) across our platform, and we will launch our post-quantum certificate authority early next year."
 75d18ec65458,baa5989525a2,2026-12-02 22:39 UTC,General Security News,Cloudflare,Cloudflare skills (commits/main),Other/General,Article,Merge pull request #253 from cloudflare/codex/viteplus-project-defaults,https://github.com/cloudflare/skills/commit/47dfc2ce969bf62acf8bc231198ade4bb02712e0,Product documentation often shows only Wrangler commands and `wrangler,"Product documentation often shows only Wrangler commands and `wrangler.jsonc` configuration. In a `cf` project, treat those as tasks to translate, not commands to run, and do not add a Wrangler configuration file. Use one CLI per project; the only exceptions are the commands under [Commands `cf` does not support yet](#commands-cf-does-not-support-yet). For Wrangler equivalents, use the [Wrangler to cf reference](https://developers.cloudflare.com/cf/wrangler/reference/index.md) or `cf cli search`. Do not translate Wrangler commands from memory. For the full comparison, refer to [`cf` for Wrangler users](https://developers.cloudflare.com/cf/wrangler/index.md)."
-d23b20ff39fb,d23b20ff39fb,2026-12-02 14:00 UTC,General Security News,Cloudflare,Cloudflare Security,AI Security; Code Security; Vulnerability Management,Article,Varlock is joining Cloudflare,https://blog.cloudflare.com/varlock-joins-cloudflare/,"Using AI introduces whole new classes of exploits, like prompt injection, while also accelerating the pace of traditional vulnerabilities and supply chain attacks","Can you keep a secret? Varlock, the open-source toolkit for managing environment variables and secrets, is joining Cloudflare. But don’t worry, Varlock will remain actively developed, open source (MIT), and vendor-neutral for everyone.
+d23b20ff39fb,d23b20ff39fb,2026-12-02 14:00 UTC,General Security News,Cloudflare,Cloudflare Blog,AI Security; Code Security; Vulnerability Management,Article,Varlock is joining Cloudflare,https://blog.cloudflare.com/varlock-joins-cloudflare/,"Using AI introduces whole new classes of exploits, like prompt injection, while also accelerating the pace of traditional vulnerabilities and supply chain attacks","Can you keep a secret? Varlock, the open-source toolkit for managing environment variables and secrets, is joining Cloudflare. But don’t worry, Varlock will remain actively developed, open source (MIT), and vendor-neutral for everyone.
 
 Secrets management underpins almost every application, yet most projects lack a single source of truth and rely on bespoke logic to load and validate configuration. Coding agents turned this fragile chore into an immediate security risk. Together, we are investing in an open standard for environment configuration and bringing Varlock’s first-principles approach to Cloudflare Secrets Store and the rest of Cloudflare's Developer Platform.
 
@@ -943,7 +1255,7 @@ By moving DNS monitoring to Flamingo, we’ve created a system that can proactiv
 DNS is just the start for extending Flamingo. We currently have modules for testing TCP, UDP, WebSockets, and several more. Having a tool for quickly testing and monitoring services has enabled teams to deploy large changes safely without the need for a human to keep a constant watch.
 
 If this kind of reliability engineering interests you, check out our careers page for open roles."
-772748382235,4b47a6c26a41,2026-11-20 20:24 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Security,Vulnerability Management; Network Security,Article,How Cloudflare WAF protects against ruby2shell (CVE-2026-132825),https://blog.cloudflare.com/ruby2shell-waf-protection/,Adding defense in depth with WAF attack score Memory corruption is usually only the first step,"On November 19, 2026, the Ruby team disclosed ruby2shell (CVE-2026-132825), a heap buffer overflow in the way Ruby changes the case of strings. Ruby rates the flaw Critical and says it is aware of proofs of concept that achieve remote code execution in some scenarios. Fixes shipped in Ruby 3.3.14, 3.4.13, and 4.0.10.
+772748382235,4b47a6c26a41,2026-11-20 20:24 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Blog,Vulnerability Management; Network Security,Article,How Cloudflare WAF protects against ruby2shell (CVE-2026-132825),https://blog.cloudflare.com/ruby2shell-waf-protection/,Adding defense in depth with WAF attack score Memory corruption is usually only the first step,"On November 19, 2026, the Ruby team disclosed ruby2shell (CVE-2026-132825), a heap buffer overflow in the way Ruby changes the case of strings. Ruby rates the flaw Critical and says it is aware of proofs of concept that achieve remote code execution in some scenarios. Fixes shipped in Ruby 3.3.14, 3.4.13, and 4.0.10.
 
 The reach is wide. Veria Labs reports that Ruby on Rails and classic-style Sinatra applications reach the bug in their default configuration, before any authentication. Self-hosted products that bundle Ruby, including GitLab, GitHub Enterprise Server, Mastodon, OpenProject, Discourse and Chatwoot, shipped an affected Ruby in their latest release at the time of disclosure.
 
@@ -1070,7 +1382,7 @@ Update self-hosted products that bundle Ruby, such as GitLab, GitHub Enterprise 
 Inventory your runtimes. The Zero Wire briefing includes a prompt you can give an AI agent to find every affected Ruby runtime in your infrastructure.
 
 Our WAF analysts will keep updating protections as new techniques appear. Follow the WAF changelog for rule updates."
-3843ce810931,a3d815e35bcf,2026-11-20 20:00 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Security,Network Security; Vulnerability Management; File Security,Article,How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws,https://blog.cloudflare.com/phpaftershell-waf-protection/,"That rule already detected part of the phpAfterShell attack pattern before the vulnerability was disclosed, and on November 19 we updated its detection logic to cover phpAfterShell","On November 19, 2026, the security research company depthfirst disclosed phpAfterShell (CVE-2026-126714), a vulnerability in PHP's default file-based session handler that can lead to remote code execution. Under the Common Vulnerability Scoring System (CVSS) 4.0, it scores 9.2 out of 10 (Critical). The PHP project fixed it the same day in versions 8.2.36, 8.3.37, 8.4.28, 8.5.13, and 8.6.0. These releases fix 16 other security vulnerabilities, six of them also rated critical.
+3843ce810931,a3d815e35bcf,2026-11-20 20:00 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Blog,Network Security; Vulnerability Management; File Security,Article,How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws,https://blog.cloudflare.com/phpaftershell-waf-protection/,"That rule already detected part of the phpAfterShell attack pattern before the vulnerability was disclosed, and on November 19 we updated its detection logic to cover phpAfterShell","On November 19, 2026, the security research company depthfirst disclosed phpAfterShell (CVE-2026-126714), a vulnerability in PHP's default file-based session handler that can lead to remote code execution. Under the Common Vulnerability Scoring System (CVSS) 4.0, it scores 9.2 out of 10 (Critical). The PHP project fixed it the same day in versions 8.2.36, 8.3.37, 8.4.28, 8.5.13, and 8.6.0. These releases fix 16 other security vulnerabilities, six of them also rated critical.
 
 Cloudflare’s web application firewall (WAF) blocks known phpAfterShell attack patterns, including for customers on the Free plan. The protection comes from a PHP remote code execution rule we first deployed in October 2026 for the php2shell vulnerabilities. That rule already detected part of the phpAfterShell attack pattern before the vulnerability was disclosed, and on November 19 we updated its detection logic to cover phpAfterShell. The rule is part of both the Cloudflare Free Managed Ruleset and the Cloudflare Managed Ruleset, is enabled by default, and its default action is Block.
 
@@ -1271,7 +1583,7 @@ For a prompt you can give an AI agent to inventory your PHP deployments and chec
 Update every PHP runtime now
 
 phpAfterShell turns an interrupted file write in PHP's default session handler into a path to code execution, and it arrived in the same release as six other critical flaws. With technical details now public, we expect exploit attempts to follow. Cloudflare WAF blocks known phpAfterShell attack patterns for every customer, including the Free plan, and paid plans have new rules for the PHP-FPM and SOAP flaws. The fix is still to upgrade PHP and restart the services that use it."
-d1432ea077df,a3d815e35bcf,2026-11-20 01:58 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Security,Server & Workload Protection; Vulnerability Management,Article,"nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",https://blog.cloudflare.com/nginx2root/,"But if your nginx server is reachable only through Cloudflare's proxy, attackers cannot reach the vulnerable code paths for the most serious of these bugs, giving you protection...","On November 18, 2026, F5 and nginx.org disclosed ten vulnerabilities in nginx. Five of them, detailed by the Xint research team and published under the name nginx2root, are memory corruption flaws that an unauthenticated attacker can use to crash an nginx worker or, per Xint's research, run commands on the server. Xint also found a Linux kernel bug that turns that foothold into root on the host, including from inside a Docker container. Other teams found the two HTTP/2 bugs independently: F5 also credits Rapid7, Wiz Research and Ikotas Labs for CVE-2026-123007, and Metnir, Wiz Research, and Palo Alto Networks Unit 42 for CVE-2026-123633.
+d1432ea077df,a3d815e35bcf,2026-11-20 01:58 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Blog,Server & Workload Protection; Vulnerability Management,Article,"nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",https://blog.cloudflare.com/nginx2root/,"But if your nginx server is reachable only through Cloudflare's proxy, attackers cannot reach the vulnerable code paths for the most serious of these bugs, giving you protection...","On November 18, 2026, F5 and nginx.org disclosed ten vulnerabilities in nginx. Five of them, detailed by the Xint research team and published under the name nginx2root, are memory corruption flaws that an unauthenticated attacker can use to crash an nginx worker or, per Xint's research, run commands on the server. Xint also found a Linux kernel bug that turns that foothold into root on the host, including from inside a Docker container. Other teams found the two HTTP/2 bugs independently: F5 also credits Rapid7, Wiz Research and Ikotas Labs for CVE-2026-123007, and Metnir, Wiz Research, and Palo Alto Networks Unit 42 for CVE-2026-123633.
 
 nginx is an HTTP web server that also serves as reverse proxy, content cache, load balancer, TCP/UDP proxy server, and mail proxy server. nginx runs a large share of the world's web servers, so this is a patch-now event. But if your nginx server is reachable only through Cloudflare's proxy, attackers cannot reach the vulnerable code paths for the most serious of these bugs, giving you protection while you update your servers.
 
@@ -1662,7 +1974,7 @@ Censys: nginx2root simple test
 Wiz: nginx HTTP/2 RCE vulnerabilities
 
 Censys: nginx2root exposure tracker"
-4832b225e089,3cd75d07d512,2026-11-19 14:00 UTC,"Attacks, Breaches & Threat Intel",Cloudflare,Cloudflare Security,Network Security; Vulnerability Management,Article,Internet traffic and attacks during the 2026 U.S. midterm elections,https://blog.cloudflare.com/internet-traffic-2026-us-election/,We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States,"Visitors to government election websites surged 363% on November 3, the date of the 2026 midterm elections in the United States. Across Cloudflare's election protection programs, we also detected a significant shift in the types and timing of cyberattacks throughout 2026.
+4832b225e089,3cd75d07d512,2026-11-19 14:00 UTC,"Attacks, Breaches & Threat Intel",Cloudflare,Cloudflare Blog,Network Security; Vulnerability Management,Article,Internet traffic and attacks during the 2026 U.S. midterm elections,https://blog.cloudflare.com/internet-traffic-2026-us-election/,We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States,"Visitors to government election websites surged 363% on November 3, the date of the 2026 midterm elections in the United States. Across Cloudflare's election protection programs, we also detected a significant shift in the types and timing of cyberattacks throughout 2026.
 
 Unlike what we saw in other recent elections, attackers focused on gaining access to internal systems and data, rather than knocking websites offline. Government election websites faced website vulnerability attempts 180 times more often than denial-of-service (DDoS) attacks, and at roughly ten times the rate of Cloudflare's broader customer base. We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States.
 
@@ -1876,7 +2188,7 @@ Try them out
 Clairic and Clairic-flash are available on Workers AI as @cf/cloudflare/clairic and @cf/cloudflare/clairic-flash. The developer documentation has the full API schemas, which remain unchanged from our preview endpoint. We’re also publishing the open-weight releases for Clairic and Clairic-flash on Hugging Face.
 
 The team behind these models — the Workers AI superintelligence team — is just getting started, and growing fast to push frontier AI research at Cloudflare. Join us early and help shape what the superintelligence team becomes."
-001767259b98,a3d815e35bcf,2026-11-18 14:52 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Security,Vulnerability Management; Network Security,Article,How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938),https://blog.cloudflare.com/java4shell-waf-protection/,"Calif reported developing its first working local exploit in about three hours with the help of AI agents, so we expect other attackers to build exploit chains quickly","On November 17, 2026, the security research company Calif disclosed Java4Shell (CVE-2026-114938), a memory-corruption vulnerability in the Base64 decoder of OpenJDK, the most widely used Java runtime. Under the Common Vulnerability Scoring System (CVSS) 4.0, it scores 9.2 out of 10 (Critical). The flaw affects Java. OpenJDK published a security advisory and Oracle released patched builds in its November 2026 Critical Patch Update the same day, at 21:00 UTC.
+001767259b98,a3d815e35bcf,2026-11-18 14:52 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Blog,Vulnerability Management; Network Security,Article,How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938),https://blog.cloudflare.com/java4shell-waf-protection/,"Calif reported developing its first working local exploit in about three hours with the help of AI agents, so we expect other attackers to build exploit chains quickly","On November 17, 2026, the security research company Calif disclosed Java4Shell (CVE-2026-114938), a memory-corruption vulnerability in the Base64 decoder of OpenJDK, the most widely used Java runtime. Under the Common Vulnerability Scoring System (CVSS) 4.0, it scores 9.2 out of 10 (Critical). The flaw affects Java. OpenJDK published a security advisory and Oracle released patched builds in its November 2026 Critical Patch Update the same day, at 21:00 UTC.
 
 The vulnerability lets a remote attacker with no credentials send malformed Base64 data to a Java application and overwrite memory next to the decoded output. Calif turned that overwrite into a leak of heap memory, similar to Heartbleed, and into remote code execution. Calif demonstrated pre-authentication remote code execution against Keycloak, Atlassian Jira, Atlassian Confluence, JFrog Artifactory, Jenkins and PingFederate in their default configurations, and post-authentication remote code execution against Apache Kafka, Apache Solr, Elasticsearch, Gerrit, and Spinnaker.
 
@@ -2074,69 +2386,6 @@ We believe there are far better ways to work together to fight piracy without co
 In the meantime, we will keep resisting misguided efforts to require blocking by public DNS resolvers. Along with Google and Cisco, we have appealed the Belgian order that would impose penalties on us if we do not start DNS blocking by January 2027. We hope to get a resolution before the end of the year that would avoid another situation like the one Quad9 faces now in France.
 
 We have grave concerns about the disruption that would be caused if additional resolvers are forced to withdraw from markets, and we will continue to advocate against that possible result."
-47724e4bcd0a,47724e4bcd0a,2026-11-13 20:20 UTC,General Security News,Cloudflare,Cloudflare Blog,AI Security,Article,Kitesurf is now open source,https://blog.cloudflare.com/kitesurf-open-source/,Boa runs JavaScript inside WebAssembly (as the last resort only when we can’t run JavaScript in Dynamic Workers),"We introduced Kitesurf, our stateless browser for AI agents that runs entirely on top of Workers, in August and followed up in September with WebMCP support, new APIs, and improved compatibility. On every occasion, we mentioned our commitment to open sourcing it so that developers could run their own browser engine on their own Cloudflare accounts if they want to.
-
-That promise is now real. Kitesurf is open source on GitHub under the Apache 2.0 license. You can read the code, run it locally, change it, and deploy your own instance to Cloudflare Workers.
-
-A browser built for agents
-
-Kitesurf runs entirely on Cloudflare Workers. It parses HTML, applies CSS, executes page JavaScript, and renders screenshots without a browser container. It supports the Chrome DevTools Protocol (CDP), so you can connect clients such as Puppeteer.
-
-Our main goal is to give AI agents a lightweight, efficient browser — one that can load websites, execute JavaScript, and interact with pages while using less CPU and memory than a full browser like Chromium, and scaling on demand across Cloudflare’s global Workers network.
-
-Read more about why and how we built Kitesurf in our initial announcement and how to use it in Browser Run’s developer documentation.
-
-What is inside the repository?
-
-Kitesurf builds on Cloudflare’s Developer Platform and APIs, alongside an ecosystem of open-source Rust packages compiled to WebAssembly:
-
-Blitz provides HTML parsing, the DOM, layout, and painting.
-
-Stylo provides CSS parsing, cascading, and computed styles.
-
-Boa runs JavaScript inside WebAssembly (as the last resort only when we can’t run JavaScript in Dynamic Workers).
-
-Linebender libraries provide text layout and 2D graphics, and Krilla generates PDF output.
-
-These projects made Kitesurf possible. They retain their respective licenses; the repository's NOTICE documents third-party notices.
-
-Kitesurf has three main parts: the Engine manages browser sessions and client connections, PageScript runs the page and its JavaScript, and PageRenderer draws the result.
-
-All packages, the engine, its Rust core, DOM shims, renderer, and Kitesurf CLI live separately in folders under the repository’s packages directory where you can explore how all the pieces fit together.
-
-Run your own Kitesurf
-
-To run Kitesurf locally, follow the repository's build requirements, then clone the repository, install dependencies, and start the engine:
-
-git clone https://github.com/cloudflare/kitesurf.git cd kitesurf pnpm install --frozen-lockfile pnpm run dev
-
-The first build compiles the Rust core and its dependencies, so give it some time. Subsequent builds reuse the build cache. Finally wrangler starts a local development server at http://127.0.0.1:8787. Open that address to try a page in Chrome DevTools, or use it programmatically.
-
-You can use puppeteer with a NodeJS script:
-
-import puppeteer from ""puppeteer-core""; const browser = await puppeteer.connect({ browserWSEndpoint: ""ws://127.0.0.1:8787/devtools/browser"", }); try { const page = await browser.newPage(); await page.goto(""https://example.com/""); await page.screenshot({ path: ""page.png"" }); } finally { await browser.disconnect(); }
-
-Or you can point your AI harness at the local CDP port (agents love CDP) and watch it take full control of Kitesurf.
-
-Deploy to your Cloudflare account
-
-When you’re done changing and testing locally, you can deploy the engine to your own account and use Kitesurf from there instead of the Browser Run managed APIs we provide. Note that a Workers Paid plan is required because Kitesurf uses Dynamic Workers to create isolated Workers for pages.
-
-From the repository root:
-
-pnpm run deploy
-
-Help us make it better
-
-As with all of our open-sourced projects, Kitesurf lives in Github and we welcome forks and contributions. However, note that Kitesurf is under heavy development and we are focusing on making the engine more compatible (check out Web Platform Test evolution), more reliable, and efficient.
-
-Start with the contribution guidelines if you want to contribute. Open an issue with a minimal reproduction or a proposed approach, and get vouched by a maintainer before opening a pull request. Focused fixes with tests, clear evidence, and a well-defined scope are much easier to review than large rewrites or unrelated cleanup, but all contribution does not have to be code: a small page that reproduces a rendering bug, a failing automation workflow, or a clear documentation correction can help us move forward.
-
-Stay tuned
-
-Kitesurf is evolving quickly. Stay tuned for updates in the blog and our changelog, and keep an eye on the official landing page for the latest on standards compatibility in Web Platform Tests page and benchmarks.
-
-And come chat with the team on Discord. We’re building a browser for agents, and we’d love your help making it better."
 6e2d51518aa0,6e2d51518aa0,2026-11-13 19:26 UTC,General Security News,Cloudflare,Cloudflare Security,AI Security; Container Security,Article,Adapting to AI penetration testing orchestrators: The Modern Security Model,https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/,"Just a few weeks ago, ARTEX — an open source agentic penetration testing system that automates offensive security workflows — was the only framework available","Over the last month, the number of Large Language Model (LLM) penetration testing and orchestration frameworks has exploded. Just a few weeks ago, ARTEX — an open source agentic penetration testing system that automates offensive security workflows — was the only framework available. In just the last three days, we have seen over 50 framework families attempt to scan Cloudflare customers globally. The number of Internet Protocol (IP) addresses seen running these frameworks has grown into the thousands and continues to increase daily. The proliferation of these frameworks has significantly changed the status quo in cyber defense: defenders are struggling to keep up with the volumetric nature of these autonomously guided attacks.
 
 ARTEX was taken down by its creator Autumn-27 on October 8. (“The malicious exploitation of this tool runs entirely counter to its original intent,” they wrote in Chinese.) But in the month since, the ecosystem has exploded with new fragmented versions of it. There are now over 12,000 repositories, with several hundred unique forks containing lineage from the original repository. Additionally, hundreds of other similar agentic orchestration frameworks have been created since October 8. Daily requests of AI penetration testing (pentesting) and exploitation tools has grown by 30x since October 1. These tools have also begun chaining stolen customer credentials in some of the more complex attacks, such as lateral movement chaining throughout an environment.

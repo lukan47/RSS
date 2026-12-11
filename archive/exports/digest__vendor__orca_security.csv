@@ -1,4 +1,249 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+9e92940b5d9d,747ae08aa600,2026-12-11 17:15 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Identity Security Posture Management; Endpoint Security; Server & Workload Protection,Article,CVE-2026-105519: Critical Microsoft IIS authentication bypass actively exploited,https://orca.security/resources/blog/cve-2026-105519-critical-microsoft-iis-authentication-bypass-actively-exploited/,"A critical vulnerability (CVE-2026-105519, CVSS 8","A critical vulnerability (CVE-2026-105519, CVSS 8.1) was disclosed affecting Microsoft Internet Information Services (IIS), allowing attackers to bypass application access restrictions via path equivalence manipulation. Due to the potential for unauthorized access, data exposure, and remote code execution on internet-facing servers, immediate patching is required.
+
+CVE-2026-105519 at a glance
+
+CVE: CVE-2026-105519
+
+CVSS score: 8.1
+
+Weakness: Improper resolution of path equivalence (CWE-41)
+
+Affected product: Microsoft IIS on supported Windows Server and Windows client versions
+
+Exploitable configuration: ASP.NET Forms authentication with configuration-based access restrictions on protected endpoints
+
+Authentication required: None
+
+Exploitation status: Confirmed exploited in the wild; listed in CISA’s Known Exploited Vulnerabilities (KEV) catalog
+
+Federal remediation deadline: December 13, 2026
+
+Fix: Microsoft out-of-band updates for each affected Windows version
+
+What is CVE-2026-105519?
+
+The issue originates from improper resolution of path equivalence (CWE-41) in IIS when processing requests to endpoints protected by ASP.NET Forms authentication with configuration-based access restrictions. By sending specially crafted requests that exploit path equivalence, attackers can bypass authentication controls and access restricted application endpoints, potentially achieving remote code execution depending on the application’s configuration. No authentication is required to exploit this issue.
+
+Which IIS versions and configurations are affected?
+
+Microsoft IIS is affected on all supported Windows Server and client versions, including:
+
+Windows Server 2016, 2019, 2022, and 2025
+
+Windows 10 (1607, 1809, 21H2, 22H2)
+
+Windows 11 (24H2, 25H2, 26H1, 26H2)
+
+Specifically, only deployments using ASP.NET Forms authentication with configuration-based access restrictions on protected endpoints are exploitable. Internet scanning data shows approximately 2 million hosts running IIS with roughly 17.8 million IIS-backed web properties. About 72,000 hosts and 520,000 web properties show login behavior consistent with the exploitable configuration.
+
+How is CVE-2026-105519 related to NemesIIS (CVE-2026-142748)?
+
+This vulnerability was discovered during the investigation of CVE-2026-142748 (dubbed “NemesIIS”), a separate CVSS 9.8 pre-authentication remote code execution vulnerability in ASP.NET on .NET Framework that was patched on December 8, 2026. Both flaws are confirmed exploited in the wild and have been added to CISA’s Known Exploited Vulnerabilities (KEV) catalog, with a federal remediation deadline of December 13, 2026.
+
+Is CVE-2026-105519 being exploited in the wild?
+
+Yes. At the time of writing, Microsoft rates exploit maturity as “functional,” and both CISA and Microsoft confirm active exploitation in the wild. The severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
+
+Successful exploitation could allow attackers to bypass authentication on protected endpoints, access sensitive application functionality and data, and potentially achieve full remote code execution, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to patch CVE-2026-105519
+
+Users should install the out-of-band update immediately for each affected Windows version:
+
+Windows Server 2025: KB5143580
+
+Windows Server 2022: KB5143584
+
+Windows Server 2019 and Windows 10 1809: KB5143582
+
+Windows Server 2016 and Windows 10 1607: KB5143581
+
+Windows 10 21H2/22H2: KB5143583
+
+Windows 11 24H2/25H2/26H2: KB5143579
+
+Windows 11 26H1: KB5143578
+
+Hotpatch versions are available for Server 2025 and Windows 11 that do not require a restart. The latest .NET Framework security updates should also be installed to address the related NemesIIS vulnerability.
+
+Remediation priorities after patching
+
+Prioritize internet-facing IIS servers and those hosting sensitive or business-critical applications.
+
+Rotate ASP.NET machine keys. Microsoft warns that threat actors may retain access via stolen machine keys even after patching.
+
+Continue monitoring affected servers for signs of persistent access.
+
+How can Orca help?
+
+With Orca, you can quickly identify assets running vulnerable IIS versions using agentless scanning. From there, you can understand your true cloud exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the newItem view, helping security teams focus on the most critical remediation paths first.
+
+Patching alone does not remove an attacker who has already stolen machine keys. Those keys let them keep forging valid requests after the update. To fully remediate, teams should rotate the ASP.NET machine keys on every affected server after patching. Orca helps by showing exactly which workloads run vulnerable IIS versions, so no server gets missed during rotation. It also detects and responds to cloud threats so you can spot signs of post-compromise activity on those workloads."
+deb1a9af8903,392e37ef1c22,2026-12-11 17:10 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Identity Security Posture Management; Network Security; Vulnerability Management; Server & Workload Protection,Article,Six critical Citrix NetScaler vulnerabilities enable unauthenticated RCE and authentication bypass,https://orca.security/resources/blog/six-critical-citrix-netscaler-vulnerabilities-enable-unauthenticated-rce-and-authentication-bypass/,"Citrix (Cloud Software Group) released two security bulletins (CTX697390 and CTX697402) addressing a total of 14 vulnerabilities, six of which are rated Critical and eight rated...","Six critical vulnerabilities (CVSS v4.0 9.3 to 9.4) were disclosed on December 10, 2026 affecting Citrix NetScaler ADC, Gateway, SVM, Console, and Console Agent, allowing attackers to bypass authentication, execute arbitrary code remotely, and escalate privileges to root. Due to the potential for full infrastructure compromise across internet-facing deployments, immediate patching is required.
+
+Citrix (Cloud Software Group) released two security bulletins (CTX697390 and CTX697402) addressing a total of 14 vulnerabilities, six of which are rated Critical and eight rated High. The company credited AI-assisted code analysis for discovering several of these issues.
+
+Citrix NetScaler vulnerabilities at a glance
+
+Disclosed: December 10, 2026
+
+Security bulletins: CTX697390 and CTX697402
+
+Total vulnerabilities: 14 (6 Critical, 8 High)
+
+Critical CVSS v4.0 range: 9.3 to 9.4
+
+Affected products: NetScaler ADC, Gateway, SVM, Console, and Console Agent
+
+Impact: Authentication bypass, remote code execution, and privilege escalation to root
+
+Exploitation status: No public proof-of-concept, no confirmed in-the-wild exploitation, and not listed in CISA KEV at the time of writing
+
+Workarounds: None published. Patching is the only remediation.
+
+What are the six critical NetScaler CVEs?
+
+The critical vulnerabilities span multiple attack surfaces.
+
+CVE-2026-141110: NetScaler SVM authentication bypass (CVSS 9.4)
+
+CVE-2026-141110 is an authentication bypass in NetScaler SVM that allows an unauthenticated attacker to reach restricted resources via the SVM Management IP. SDX appliance operators must upgrade the SVM separately, as upgrading ADC instances alone does not address this flaw.
+
+CVE-2026-141111 and CVE-2026-141112: Gateway and virtual server memory overflows (CVSS 9.3)
+
+CVE-2026-141111 and CVE-2026-141112 are memory overflow vulnerabilities affecting Gateway, AAA virtual servers, Load Balancing, and Content Switching virtual servers. These can lead to denial of service or potential remote code execution without authentication.
+
+CVE-2026-141113: Out-of-bounds write in feature datapaths (CVSS 9.3)
+
+CVE-2026-141113 is an out-of-bounds write affecting multiple feature datapaths including CGNAT, NAT64, GRE/VXLAN/Geneve tunnels, DHCP, HA, and cluster netprofile configurations.
+
+CVE-2026-141122: NetScaler Console memory overflows (CVSS 9.4)
+
+CVE-2026-141122 consists of memory overflows in NetScaler Console and Console Agent that can result in denial of service or potential RCE. No authentication is required to exploit this issue.
+
+CVE-2026-141123: NetScaler Console privilege escalation to root (CVSS 9.4)
+
+CVE-2026-141123 involves injection flaws in NetScaler Console and Console Agent that allow a low-privileged user to escalate privileges to root.
+
+What about the eight High-severity vulnerabilities?
+
+Eight High-severity vulnerabilities (CVSS 7.7 to 8.8) were patched in the same advisory, covering SSL/TLS processing, routing daemons, HTTP request smuggling, and core packet processing. CISA SSVC analysis marks at least 8 of the 14 CVEs as automatable, meaning exploitation could be weaponized at scale.
+
+Which NetScaler versions are affected?
+
+NetScaler ADC and Gateway 14.1 (before 14.1-73.64) and 13.1 (before 13.1-64.43)
+
+NetScaler ADC FIPS 14.1 (before 14.1-73.64 FIPS) and 13.1-FIPS/NDcPP (before 13.1-37.296)
+
+NetScaler SVM 14.1 (before 14.1-73.64) and 13.1 (before 13.1-64.43)
+
+NetScaler Console and Console Agent (before 14.1-74.36)
+
+These components are widely deployed in enterprise environments as application delivery controllers, VPN gateways, and load balancers, particularly in organizations with hybrid cloud architectures. Devices running version 13.0 or earlier are end-of-life and will not receive patches; those organizations must migrate to 13.1 or 14.1 immediately. Citrix-managed cloud services are not affected, as Citrix updates those directly.
+
+Are the Citrix NetScaler vulnerabilities being exploited?
+
+At the time of writing, no public proof-of-concept code is available, and no in-the-wild exploitation has been confirmed. The vulnerabilities are not yet listed in CISA’s Known Exploited Vulnerabilities catalog. However, security researchers note that multiple flaws appear to be exploitable under default or common configurations. NetScaler devices are historically high-value targets for threat actors, as demonstrated by previous campaigns exploiting Citrix vulnerabilities.
+
+The severity and ease of exploitation make these vulnerabilities high risk, especially in internet-facing deployments. Successful exploitation could allow attackers to bypass authentication to access restricted management resources, execute arbitrary code remotely on critical network infrastructure, and escalate privileges to root on management consoles, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to patch the Citrix NetScaler vulnerabilities
+
+Users should upgrade to the following patched versions immediately:
+
+NetScaler ADC and Gateway: 14.1-73.64 or later, 13.1-64.43 or later
+
+NetScaler ADC FIPS: 14.1-73.64 FIPS or later
+
+NetScaler ADC 13.1-FIPS/NDcPP: 13.1-37.296 or later
+
+NetScaler SVM: 14.1-73.64 or later, 13.1-64.43 or later (must be upgraded separately from ADC instances)
+
+NetScaler Console and Agent: 14.1-74.36 or later
+
+No workarounds are published. Patching is the only remediation.
+
+Which NetScaler systems should you patch first?
+
+Patch internet-facing Gateway and AAA virtual servers first.
+
+Restrict management interface access (SVM, Console) to trusted networks until patched.
+
+Inspect /netscaler/nsstart.sh and /netscaler/nsstartpe.sh for persistence artifacts post-patch.
+
+How can Orca help?
+
+With Orca, you can quickly identify assets running vulnerable NetScaler versions using agentless scanning. From there, you can understand your true cloud exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the newItem view, helping security teams focus on the most critical remediation paths first.
+
+While patches roll out, Orca can also help you find and fix misconfigurations across your cloud, such as management interfaces exposed beyond trusted networks, and supports vulnerability management across hybrid environments."
+d0a5b7042fef,d0a5b7042fef,2026-12-11 17:09 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Server & Workload Protection; Vulnerability Management,Article,CVE-2026-137827: Critical Apache HTTP Server memory corruption flaw enables remote code execution,https://orca.security/resources/blog/cve-2026-137827-critical-apache-http-server-memory-corruption-flaw-enables-remote-code-execution/,"Successful exploitation could allow attackers to execute arbitrary code on the server, crash critical services, and potentially pivot to other systems in the environment,...","A critical vulnerability (CVE-2026-137827) was disclosed affecting Apache HTTP Server versions 2.4.17 through 2.4.71, allowing attackers to achieve remote code execution via specially crafted HTTP/2 requests that trigger heap memory corruption. Due to the potential for full server compromise, immediate patching is required.
+
+CVE-2026-137827 at a glance
+
+CVE: CVE-2026-137827
+
+Severity: Critical
+
+Affected component: mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71
+
+Conditions: HTTP/2 enabled and a configuration that performs reverse DNS lookups of client addresses
+
+Authentication required: None
+
+Exploitation status: No public proof-of-concept and no confirmed in-the-wild exploitation at the time of writing
+
+Related flaw: CVE-2026-130807 (Important), a use-after-free in mod_ssl
+
+Fix: Apache HTTP Server 2.4.72, released December 9, 2026
+
+Workaround: None effective
+
+What is CVE-2026-137827?
+
+The issue originates from mod_http2, where a missing synchronization mechanism during concurrent HTTP/2 request handling leads to heap memory corruption when reverse DNS lookups of client addresses are triggered. By sending concurrent HTTP/2 requests to a server configured with directives such as “Require host” or “HostnameLookups On”, attackers can corrupt heap memory in child processes, potentially gaining remote code execution on the target system. No authentication is required to exploit this issue.
+
+What is CVE-2026-130807 in mod_ssl?
+
+A second vulnerability (CVE-2026-130807), rated Important, was also patched in this release. This use-after-free flaw in mod_ssl is triggered by a TLS protocol error on an HTTP/2 connection while requests are in flight. Exploitation can cause process crashes or enable arbitrary code execution.
+
+Which Apache HTTP Server versions and configurations are affected?
+
+The following components are affected:
+
+mod_http2, versions 2.4.17 through 2.4.71
+
+mod_ssl, same version range
+
+The standalone mod_http2 module on GitHub (all releases). Its repository has been archived with no patched version available.
+
+These components are core modules of the Apache HTTP Server, the most widely deployed web server on the internet, powering a significant portion of internet-facing workloads including cloud-hosted web applications, reverse proxies, API gateways, and containerized services.
+
+The mod_http2 flaw specifically requires HTTP/2 to be enabled and a configuration that performs reverse DNS lookups of client addresses. Notably, the “Require host” directive triggers reverse DNS lookups even when “HostnameLookups” is set to Off.
+
+Is CVE-2026-137827 being exploited?
+
+At the time of writing, no public proof-of-concept exploit code is available, and there is no confirmed in-the-wild exploitation. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
+
+Successful exploitation could allow attackers to execute arbitrary code on the server, crash critical services, and potentially pivot to other systems in the environment, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to patch CVE-2026-137827
+
+The Apache Software Foundation released version 2.4.72 on December 9, 2026, which addresses 14 CVEs in total: 1 critical, 4 important, 4 moderate, and 5 low-severity vulnerabilities. Users should upgrade to Apache HTTP Server 2.4.72 immediately.
+
+Are there workarounds?
+
+No effective workaround exists for CVE-2026-137827.
+
+Disabling HTTP/2 avoids the specific mod_http2 trigger but is not a substitute for patching, as the release addresses multiple other security issues.
+
+If temporarily removing “Require host” directives to reduce exposure, ensure equivalent access control is maintained to avoid opening unintended access paths.
+
+How can Orca help?
+
+With Orca, you can quickly identify assets running vulnerable Apache HTTP Server versions using agentless scanning, across virtual machines and containers alike, so you can secure containerized workloads at scale. From there, you can understand your true cloud exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the newItem view, helping security teams focus on the most critical remediation paths first.
+
+Because no public exploit exists yet, this is a window to get ahead of attackers with vulnerability management that tracks every affected Apache instance until it is upgraded."
 7225e0165b9f,747ae08aa600,2026-12-09 12:17 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection,Article,IIS2Bleed: Windows HTTP.sys Flaw Chains Memory Leak Into Unauthenticated RCE on IIS Servers,https://orca.security/resources/blog/iis2bleed-windows-http-sys-flaw-chains-memory-leak-into-unauthenticated-rce-on-iis-servers/,"sys and IIS servers across all supported Windows Server and desktop versions, allowing attackers to leak server memory and chain the exposed secrets into unauthenticated remote...","A high-severity vulnerability (CVE-2026-145705, CVSS 7.5 information disclosure / 9.8 full chain) was disclosed affecting Windows HTTP.sys and IIS servers across all supported Windows Server and desktop versions, allowing attackers to leak server memory and chain the exposed secrets into unauthenticated remote code execution. Due to the potential for full infrastructure compromise on internet-facing IIS deployments, immediate patching is required.
 
 CVE-2026-145705 (IIS2Bleed) at a glance
@@ -494,185 +739,3 @@ To learn more, read Quantum deadlines are here. Meet Orca’s new tools for PQC 
 About the Orca Cloud Security Platform
 
 Orca is the leading independent Cloud, Code, AI, and Runtime security solution. The Orca Platform gives security teams full visibility and risk-based prioritization across their cloud estate, including the cryptography that underpins it, so they can focus on the risks that matter most. Want to see where your quantum risk lives? Schedule a personalized 1:1 demo with one of our experts."
-a4b70ced1374,4cea4af16464,2026-12-02 18:07 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management,Article,Django4Shell (CVE-2026-124827): Critical GeoDjango RasterField Flaw Enables Remote Code Execution,https://orca.security/resources/research/django4shell-cve-2026-124827-critical-geodjango-rasterfield-flaw-enables-remote-code-execution/,"20 Impact: Arbitrary file write, potential remote code execution Authentication required: Staff-level Proof of concept: Publicly available through the researcher’s disclosure...","A critical vulnerability (CVE-2026-124827, CVSS 9.0) was disclosed affecting Django’s GeoDjango module, allowing attackers to write arbitrary files to the server and potentially achieve remote code execution via crafted raster data assigned to RasterField. Due to the potential for full server compromise, immediate patching is strongly recommended.
-
-Django4Shell at a glance
-
-CVE: CVE-2026-124827 (“Django4Shell”)
-
-Severity: Critical, CVSS 9.0
-
-Affected component: GeoDjango contrib module, RasterField (PostGIS backend)
-
-Vulnerable versions: Django main, 6.1.x before 6.1.4, 6.0.x before 6.0.11, 5.2.x before 5.2.20
-
-Fixed versions: Django 6.1.4, 6.0.11, 5.2.20
-
-Impact: Arbitrary file write, potential remote code execution
-
-Authentication required: Staff-level
-
-Proof of concept: Publicly available through the researcher’s disclosure
-
-Released: December 2, 2026 Django security release
-
-What is the Django4Shell vulnerability?
-
-The issue originates from Django’s GeoDjango RasterField component, where insufficient validation of user-controlled raster data leads to arbitrary file writes on the server. By assigning crafted JSON raster input with a user-controlled “name” parameter and a non-default GDAL driver, attackers can write files to any writable path on the system, potentially achieving remote code execution through multiple vectors. Staff-level authentication is required to exploit this issue.
-
-At the time of writing, proof-of-concept details are publicly available through the researcher’s disclosure, and the vulnerability has been dubbed “Django4Shell” due to its severity and similarity to past shell-class vulnerabilities.
-
-Why this is the third fix for the same attack surface
-
-Notably, CVE-2026-124827 is an incomplete fix for CVE-2026-87890 (patched October 2026), which was itself an incomplete fix for CVE-2026-15307 (patched August 2026). The protections from earlier patches do not extend to the RasterField assignment path, making this a persistent and recurring attack surface that the Django team has now addressed more thoroughly.
-
-Which Django versions are affected?
-
-The following components are affected: Django’s GeoDjango contrib module with RasterField (PostGIS backend), across:
-
-Django main
-
-Django 6.1.x before 6.1.4
-
-Django 6.0.x before 6.0.11
-
-Django 5.2.x before 5.2.20
-
-These components are used by any Django application that leverages geographic data capabilities, particularly when RasterField is exposed via the Django admin, ModelForms, or writable model serializers. The flaw is reachable in common configurations because RasterField falls back to the CharField form field, and GDAL with the EHdr driver is near-universal in GeoDjango deployments.
-
-How can attackers exploit CVE-2026-124827?
-
-Exploitation scenarios are severe and varied. The attacker controls the target path, file content, and filename through the crafted JSON raster body, and exploitation does not require database interaction or a call to model.save(). Attackers can:
-
-Drop a sitecustomize.py file into the working directory, which executes at interpreter startup on the next reload or fork
-
-Write .pth files into site-packages
-
-Overwrite application source code
-
-Deploy web shells to static directories
-
-Corrupt configuration files
-
-What is the impact of a successful Django4Shell attack?
-
-Successful exploitation could allow attackers to execute arbitrary code on the server, overwrite critical application files, and potentially pivot to deeper infrastructure compromise, leading to service disruption or data exposure.
-
-The severity and ease of exploitation makes this vulnerability high risk, especially in internet-facing Django deployments.
-
-How to patch and mitigate CVE-2026-124827
-
-Users should upgrade immediately to Django 6.1.4, 6.0.11, or 5.2.20 depending on their release branch. The fix changes RasterField behavior in two ways:
-
-RasterField now defaults editable to False, excluding it from ModelForms unless explicitly included.
-
-Assigning a dict or JSON string with a non-default GDAL driver now raises a GDALException.
-
-Beyond upgrading, organizations should:
-
-Restrict admin access.
-
-Validate all raster input.
-
-Clear caches after upgrading (for the cache poisoning fix).
-
-Monitor for anomalous file writes, web shells, or unexpected .pth or sitecustomize.py files.
-
-Other vulnerabilities fixed in the December 2, 2026 Django security release
-
-The same December 2, 2026 security release also addressed six additional vulnerabilities:
-
-CVE-2026-132092: SQL injection in range/in lookups (High)
-
-CVE-2026-115868: XSS in truncatechars_html (Moderate)
-
-CVE-2026-125673: Cache poisoning via dot segments (Low)
-
-CVE-2026-119642 and CVE-2026-127929: Admin information leaks (Low)
-
-CVE-2026-132809: Heap buffer overflow in OGRGeometry.wkb (Low)
-
-How can Orca help?
-
-Orca enables customers to quickly identify assets running vulnerable Django versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the vulnerabilities that pose real risk rather than relying on CVSS alone. Orca’s platform highlights affected assets directly in the vulnerability view, helping security teams focus on the few risks that actually matter and work the most critical remediation paths first.
-
-Because Orca can scan cloud workloads without installing agents, teams can find every GeoDjango deployment, including ones they didn’t know about, and use Orca to detect threats in real time, such as unexpected file writes on affected hosts."
-9073c0d2a910,91af59d30bf4,2026-12-02 16:52 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection; Identity Security Posture Management,Article,Actively Exploited TYPO3 CMS Vulnerability (CVE-2026-125160) Leaks Server Paths and Enables XSS,https://orca.security/resources/research/actively-exploited-typo3-cms-vulnerability-cve-2026-125160-leaks-server-paths-and-enables-xss/,"As part of Orca’s vulnerability management, the platform highlights affected assets directly in the news item view, helping security teams focus on the most critical remediation...","A medium-severity vulnerability (CVE-2026-125160, CVSS 6.3) was disclosed affecting TYPO3 CMS, allowing attackers to extract internal server storage paths and achieve cross-site scripting (XSS) via crafted file uploads. Due to confirmed active exploitation and CISA’s addition of this CVE to the Known Exploited Vulnerabilities (KEV) catalog, immediate patching is required.
-
-CVE-2026-125160 at a glance
-
-Affected product: TYPO3 CMS Form Framework (FileUpload and ImageUpload form elements)
-
-Severity: Medium, CVSS 6.3
-
-Authentication required: None
-
-Impact: Server storage path disclosure, which can escalate to cross-site scripting (XSS)
-
-Exploitation status: Actively exploited in the wild
-
-CISA KEV: Added November 30, 2026, with a federal remediation deadline of December 14, 2026
-
-Fix: Upgrade to 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS, or 14.3.12 LTS
-
-What is CVE-2026-125160?
-
-The issue originates from TYPO3’s Form Framework, specifically the FileUpload and ImageUpload form elements, where a failed upload triggers an error message containing the full server-side storage path. This path includes the supposedly unguessable per-session upload subfolder and the server’s temporary upload directory.
-
-How do attackers exploit the TYPO3 upload path leak?
-
-By uploading a file with a name that exceeds the filesystem’s length limit, attackers can force the error condition, recover the storage path, and calculate the public URL of files they upload. If the form accepts browser-executable file types such as HTML and the upload folder lacks a restrictive Content-Security-Policy, the attacker can achieve cross-site scripting. No authentication is required to exploit this issue.
-
-Which TYPO3 CMS versions are affected?
-
-The following TYPO3 CMS versions are affected:
-
-TYPO3 10.0.0 through 10.4.62
-
-TYPO3 11.0.0 through 11.5.56
-
-TYPO3 12.0.0 through 12.4.51
-
-TYPO3 13.0.0 through 13.4.39
-
-TYPO3 14.0.0 through 14.3.11
-
-Which TYPO3 deployments are most at risk?
-
-These versions are widely deployed as the content management system for enterprise and organizational websites, including cloud-hosted deployments. Sites running nginx, IIS, or custom Apache configurations that do not enforce TYPO3’s recommended Content-Security-Policy on upload folders are at heightened risk for the XSS escalation path. Apache deployments using the default fileadmin/.htaccess are protected against the XSS component but still leak the storage path.
-
-Why is CVE-2026-125160 high risk despite a medium CVSS score?
-
-At the time of writing, the vulnerability is confirmed to be actively exploited in the wild, and CISA added CVE-2026-125160 to the KEV catalog on November 30, 2026, with a federal remediation deadline of December 14, 2026. Active exploitation combined with the low barrier to entry (no authentication required) makes this vulnerability high risk, especially for internet-facing TYPO3 deployments.
-
-Successful exploitation could allow attackers to map internal server directory structures, access uploaded files that should remain private, and execute cross-site scripting attacks against site visitors, leading to session hijacking, credential theft, or further compromise of the hosting environment.
-
-How to patch and mitigate CVE-2026-125160
-
-Users should upgrade to the following patched versions:
-
-10.4.63 ELTS
-
-11.5.57 ELTS
-
-12.4.52 ELTS
-
-13.4.40 LTS
-
-14.3.12 LTS
-
-No database upgrade is required for these maintenance releases. In addition to patching, administrators should:
-
-Enforce a restrictive Content-Security-Policy on all upload target directories.
-
-Review form configurations to disallow executable file extensions (such as .html) in FileUpload and ImageUpload elements where not strictly needed.
-
-Treat internet-facing vulnerable hosts as potentially probed or compromised.
-
-Review web access logs for signs of exploitation.
-
-How Orca helps you find and prioritize vulnerable TYPO3 assets
-
-Using agentless scanning, Orca enables customers to quickly identify assets running vulnerable TYPO3 CMS versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most rather than relying on CVSS alone. As part of Orca’s vulnerability management, the platform highlights affected assets directly in the news item view, helping security teams focus on the most critical remediation paths first.
-
-For internet-facing hosts that may already have been probed, Orca’s cloud detection and response capabilities can help teams investigate suspicious activity."

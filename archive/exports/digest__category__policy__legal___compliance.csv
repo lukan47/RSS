@@ -1,4 +1,201 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+69a382d805f6,69a382d805f6,2026-12-11 21:13 UTC,"Policy, Legal & Compliance",,Dark Reading,Endpoint Security,Article,"International Police Take Down Chaos Ransomware, Arrest 4",https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4,,
+d01b5def5b48,d01b5def5b48,2026-12-11 17:37 UTC,"Policy, Legal & Compliance",EY,Google News: EY,N/A,Article,To the Point - FASB proposes guidance on transfers and lending of digital assets,https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGRfTVNDd1h2UmxCQVZOanEyNmd4WlVwcHBuN0E5Q1dYLU5reTk4Z1pvQVpFWmJMbFdCRGpZbXhTaEp6QkJ4UDE3NEVZMjhIT3k2bG5LUDBwN3ZxRC1vREZCUmlIajdxUlJZaHRRZERSUXc4OWNoZDZkaHMyeWlucFQyRElyMTJLczE3VUI3T2ZIUHZzZThTUXkyZURqa2ZsR2JuaWpiUnpvNEhuXzQzRkpZd2YzWTNHaVZmNFE2eDBHUzZhMmhj?oc=5,,
+db2893d5d6cc,db2893d5d6cc,2026-12-11 16:48 UTC,"Policy, Legal & Compliance",,The Register Security,Vulnerability Management; Data Security Posture Management; Threat Intelligence,Article,"ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143,"Describing the breach as ""the result of extreme negligence,"" Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months,...","ShinyHunters’ September cyberattack on the FBI compromised the data of ""at least 100,000 people,"" and the number is expected to be ""significantly higher,"" according to information provided to congress and revealed by a congressman. The revelation came via a letter [PDF] sent by House Judiciary Committee ranking member Jamie Raskin to Kash Patel on Thursday, which admonished the FBI director for a series of recent cybersecurity disasters. Raskin called the ShinyHunters attack ""a massive, embarrassing, and entirely avoidable security failure."" The breach is believed to have exposed personnel records of current and former FBI, as well as other law enforcement officers nationwide. In case you missed the story in September, or have been buried under the deluge of cybersecurity news that has emerged since then: Prolific cybercrime group ShinyHunters breached FBI records via its recruitment portal, FBIJobs.gov. At the time, the crooks claimed to have stolen between 2-3 TB of data, and in a break from their usual playbook, said the attack was not financially motivated. In an interview with The Register, the group said the attack was part of a PR drive to refute claims the FBI made about it in a May Flash Alert following its attack on Instructure’s Canvas platform. The September attack also compromised security clearance investigation files on US judges and White House staffers, which Raskin warned foreign adversaries could use to identify each person's pressure points. ""It is hard to overstate the damage this hack has wrought to national security and public safety,"" Raskin wrote. ""Part of the purpose of security clearance investigations is for the FBI to identify any secrets, vulnerabilities, or compromising information that adversaries or bad actors could use to coerce or pressure someone into disclosing classified information or violating security rules. ""In this case, the FBI collected this information on some of our country’s highest-level government officials, then allowed those records to be stolen by professional blackmailers."" The democrat politician also tore into Patel for the FBI’s failure to patch the vulnerability that opened the door to ShinyHunters’ intrusion. Describing the breach as ""the result of extreme negligence,"" Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months, despite CISA saying in June that federal agencies must patch it within three days. The vulnerability in question is thought to be CVE-2026-35273, a remote code execution flaw in Oracle PeopleSoft that ShinyHunters claimed to have used in attacks on more than 100 organizations. The FBI and its contractor took down its recruitment portal, Raskin said, but restored it a month later on a different version of PeopleSoft that ""inexplicably"" still lacked Oracle's fix for CVE-2026-35273. ""As a result, this security gap stayed open for more than two months and was closed only after the FBI discovered it had been hacked,"" Raskin wrote. ""In short, the FBI left some of its most sensitive personnel files on a system with a well-known, easily exploited vulnerability for months, where they sat unprotected until a group of cyber extortionists walked in and collected them."" He went on to criticize Patel’s FBI for failing to notify affected individuals, noting many agents first learned of the breach after reading news reports it, and at the time the FBI briefed congress on the attack, weeks after the incident, tens of thousands of staff had still not received notifications. Alleged cover-up The breach of FBIJobs.gov was the first of two major cybersecurity failures Raskin raised, with the more recent case relating to an attack on the National Crime Information Center (NCIC), the US’ main criminal justice database. The ranking member said that while the breach was playing out in November, potentially compromising the circa 18 million records held on the system, Patel was ""partying at Mar-a-Lago,"" the location of president Trump’s Florida vacation home and club. Raskin also highlighted that Patel, while in Mar-a-Lago, skipped a Committee on Homeland Security hearing related to the 25-year anniversary of the 9/11 disaster, where he was expected to brief congress after receiving the invite in August. ""The Judiciary Committee’s information also indicates that you have been trying to cover up this gross cybersecurity failure,"" Raskin claimed, referring to the NCIC attack. ""The Committee has learned that, instead of ensuring a thorough investigation, you instructed FBI personnel not to put anything in writing about the investigation. ""You have similarly limited the FBI’s disclosures to law enforcement entities affected by the hack, including state and local agencies and US attorneys’ offices. ""Your instruction not to document the hack, if followed, would only serve to undermine the FBI’s incident response - which should require reconstructing how the attackers accessed vulnerable systems and sharing detailed written analyses, logs, and findings across response teams."" The FBI has since issued a public statement following the allegations of a cover-up, questioning Raskin’s information. ""Mr. Raskin may be misinformed but the FBI is statutorily required to inform congress of incidents like this - and we did so before the mandated timeline,"" it stated via X. ""This FBI did not hide anything."" While Raskin’s scathing criticisms were largely directed at Patel, he also took aim at the current Trump administration for gutting workforces, including those devoted to defending the US from cyber threats. He cited figures showing that the FBI lost hundreds of agents since Trump's second term began, and that many of those remaining have been being reassigned from previous roles to immigration enforcement duties. CISA, the US’ cybersecurity agency, has likewise seen swathes of staff leave or succumb to rounds of layoffs as the administration slashes its budget - an approach it looks set to continue. Raskin has demanded Patel appear before the Judiciary Committee by the end of the year to brief members, and by extension the public, about the two major cyberattacks and its plans to prevent repeated failures. ®"
+e94878cb0983,e94878cb0983,2026-12-11 14:43 UTC,"Policy, Legal & Compliance",Cato Networks,Cato Networks Blog,Compliance Management; Email and Collaboration Security,Article,"Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies",https://www.catonetworks.com/blog/turning-early-signals-into-operational-resilience-and-regulatory-readiness-microsoft-and-aws-outage-case-studies/,Australia’s APRA CPS 230 similarly requires APRA-regulated entities to maintain critical operations within tolerance levels through severe disruptions and manage service-...,"In November 2026, Microsoft and AWS confirmed separate service disruptions. Microsoft’s post-incident report records Exchange Online mailbox access and dependent Microsoft 365 issues from November 12 at 16:20 UTC to November 13 at 16:10 UTC. AWS’s incident record describes authentication, signup, and connectivity problems in the AWS US East (N. Virginia) Region (us-east-1) on November 15 from 11:05 to 14:10 UTC, with some Network Load Balancers affected until 14:21 UTC.
+
+For CIOs and CISOs, these disruptions connect service availability to operational resilience and regulatory responsibilities. DORA, NIS2, the FCA’s rules, and APRA CPS 230 address continuity and supplier risk for organizations in scope. The selected examples, taken from one site in Cato’s own monitoring environment, illustrate how disruption can appear in application measurements and how earlier degradation may become visible before broader public reporting. Such signals can help teams investigate, assess affected workflows, and prepare a response. Customer observations depend on active usage, available traffic, monitoring coverage, and configuration.
+
+Microsoft timeline and monitoring observations
+
+Microsoft’s recorded incident began at 16:20 UTC on November 12. Its public acknowledgement on X described Exchange Online access problems in the Americas. KTTC reported the disruption at 18:36 UTC, followed by The Guardian at 20:46 UTC.
+
+Figure 1 shows how the disruption could be observed while it was happening. In this Exchange Online view from the monitored site, HTTP/S latency rises sharply on November 13 alongside an increase in HTTP/S errors. The highlighted reading shows a 99% HTTP/S error rate at 10:00 console time, during the reported incident. For teams managing the response, these measurements can help assess the severity of the observed application experience and decide which email-dependent workflows need attention.
+
+Figure 1. Exchange Online latency and HTTP/S errors during the incident, with a highlighted error rate of 99% on November 13 at 10:00 console time.
+
+Looking back at the preceding days, Figure 2 shows an example of degradation in the monitored SharePoint and OneDrive Business experience, with a first signal on November 11 at 09:30:54 console time, before the cited public reporting. Such observations can prompt earlier investigation through Root Cause Analysis and Ask AI, helping teams assess affected workflows and prepare a response. Further investigation alongside Microsoft’s service health information can help determine whether the observed degradation relates to the reported incident.
+
+Figure 2. SharePoint and OneDrive experience on November 11 at 09:30:54 console time.
+
+Figure 3 adds the HTTP/S latency view for the SharePoint and OneDrive example on November 11. A brief latency spike is followed by lower readings, with further fluctuations. Examining this measurement alongside the experience view can help teams understand the pattern and focus further investigation through Root Cause Analysis and Ask AI.
+
+Figure 3. SharePoint and OneDrive HTTP/S latency on November 11, with the highlighted reading at 09:00 console time.
+
+Figure 4 shows an Office 365 experience signal at 00:05:34 on November 12 in console time, before the cited public coverage. Teams can investigate such observations to understand the likely source and decide whether dependent work needs attention.
+
+Figure 4. Office 365 experience on November 12 at 00:05:34 console time.
+
+Figure 5 shows the HTTP/S latency view for the Office 365 example. A sharp spike around midnight on November 12 is followed by further fluctuations. This provides measurement detail to investigate alongside the experience signal in Figure 4, helping teams assess the observed degradation before deciding whether to defer dependent work.
+
+Figure 5. Office 365 HTTP/S latency, with the highlighted reading at 00:00 on November 12 in console time.
+
+Microsoft’s report separately describes a Teams traffic failover at 01:07 UTC on November 12 and increasing load with isolated server failures before 16:00 UTC. These details provide context for investigation. Root Cause Analysis and Ask AI can help examine likely causes across the application and access path. Timing alone does not establish a connection between the monitoring examples and Microsoft’s incident. Confirming that connection may require validation with Microsoft.
+
+AWS timeline and a separate monitoring example
+
+AWS’s incident record places the main impact window from 11:05 UTC on November 15. Its first published update at 12:38 UTC identified connectivity problems, IAM Identity Center sign-in failures, and account signup issues. The AWS Support public acknowledgement also directed customers to the dashboard. TechRepublic covered the event in its November 18 review. The retrospective impact window and the publication time are distinct milestones.
+
+Figure 6 provides another example of how customers may observe early signs of degraded application experience and investigate them before deciding how to respond. It highlights degraded experience when accessing Amazon S3 from the monitored environment. Similar signals can help teams identify affected users or sites and use Ask AI to investigate likely causes and assess whether action is needed.
+
+Figure 6. Amazon S3 access degradation on November 12 at 12:36:17 console time.
+
+The Amazon S3 example shows an HTTP latency anomaly on November 12 at 12:36:17 console time, with a Poor average experience. AWS’s November 15 incident record does not list S3 as affected. Investigation should consider application, access-path, and local factors alongside AWS Health information. Establishing the exact cause may require validation with the relevant provider.
+
+Investigating causes and affected locations
+
+Cato’s DEM investigation workflow brings together device, network path, Cato connection, and application indicators. Root Cause Analysis and Ask AI help teams examine likely causes and supporting evidence. Operators can ask, “What best explains this degradation, and which components remained healthy?” The findings help teams decide which components to investigate next.
+
+Comparing affected users and offices with healthy locations helps teams focus communications and investigation. If Office 365 slows down for monitored users in Japan while European offices remain healthy, IT can defer dependent work where needed while unaffected sites continue operating. As performance improves, teams can check that users at each affected office can again sign in, send email, or complete other essential tasks before restarting paused work.
+
+Responding to application degradation
+
+An organization cannot control a provider’s repair, but it can manage its own response. When investigation indicates sustained degradation in a critical dependency, you can notify affected users and business owners, prepare an alternative communication channel, and review time-sensitive work. Developers might defer a release or pipeline stage that needs that dependency. Operations teams could postpone a nonurgent migration or data import. Where running work supports safe checkpoints, pausing it can preserve progress and a controlled recovery path.
+
+Priorities may include keeping customer support reachable, preserving order processing, or finding another route for an urgent approval. If investigation confirms a regional problem, a tested continuity plan may allow eligible work to move to healthy capacity, subject to data residency and shared identity dependencies. Unaffected sites can continue operating. As service returns, teams can check that key tasks work at affected locations and gradually resume queued activity, potentially shortening their own recovery.
+
+Operational resilience and regulatory requirements
+
+Operational resilience covers cyberattacks, technical failures, and supplier outages. Under DORA’s standard ICT risk management framework, Articles 10 and 17 address anomaly detection, incident recording, and early warning indicators. Article 11 covers ICT continuity and recovery. Articles 28 and 29 address third-party risk and concentration assessment of proposed contracts supporting critical or important functions, including reliance on providers that are difficult to replace or shared across multiple contracts. DEM observations can support investigation and continuity decisions when linked to business impact and response records.
+
+For entities covered by national laws implementing NIS2, Article 21(2) takes an all-hazards approach, including incident handling, business continuity, disaster recovery, crisis management, and supply-chain security. Article 23 addresses significant incident notification. Monitoring can inform significance assessments alongside business impact. For relevant financial entities, EU guidance explains how DORA replaces equivalent NIS2 requirements.
+
+For UK financial services firms in scope, the FCA’s rules require important business services to operate within impact tolerances, the maximum tolerable disruption. Its practical observations emphasize mapping supplier dependencies and testing their failure. Australia’s APRA CPS 230 similarly requires APRA-regulated entities to maintain critical operations within tolerance levels through severe disruptions and manage service-provider risks. Linking DEM observations to business-service dependencies can help teams identify affected locations and assess whether workarounds and recovery improve application experience, while business owners evaluate the consequences for customers and service delivery.
+
+Shared supplier dependencies and recovery
+
+Several applications may share a cloud or identity provider. A supplier inventory identifies those dependencies, while Cato’s application and user monitoring shows which monitored experiences are degrading and where. Comparing affected and healthy locations helps teams assess the observed scope, coordinate provider investigations, and avoid unnecessary changes at unaffected sites.
+
+Synthetic probes can complement observed traffic during disruption and recovery. Teams considering a tested alternative can confirm its dependencies, check connectivity, and verify that important business tasks work. Retaining the timeline, affected locations, investigation findings, response decisions, and recovery checks alongside business impact provides evidence for continuity and resilience reviews within the organization’s wider compliance program.
+
+Lessons from the monitoring examples
+
+For CIOs and CISOs, earlier visibility can create time to protect critical work. Combined with provider updates, Cato DEM observations help teams investigate likely causes, identify affected users and sites, and check recovery. These insights inform continuity decisions and resilience reviews within a wider risk and compliance program.
+
+The post Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies appeared first on Cato Networks."
+4ef6a88f4886,4ef6a88f4886,2026-12-11 14:30 UTC,"Policy, Legal & Compliance",,Malwarebytes Labs,Identity Security Posture Management; AI Security; Data Security Posture Management; Endpoint Security,Article,Hackers reportedly breached two Pentagon networks,https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks,"Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android",".kadence-column496931_50cd78-4d > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column496931_50cd78-4d > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column496931_50cd78-4d > .kt-inside-inner-col{flex-direction:column;}.kadence-column496931_50cd78-4d > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column496931_50cd78-4d > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column496931_50cd78-4d > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column496931_50cd78-4d{position:relative;}@media all and (max-width: 1024px){.kadence-column496931_50cd78-4d > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column496931_50cd78-4d > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
+
+In this article
+
+A foreign adversary reportedly breached two US Cyber Command networks
+
+Officials suspect China-linked hackers used an AI tool called Artex to breach CIA and FBI networks
+
+If you get a message about a breach, check the organization’s official website or app
+
+A foreign adversary breached two internal networks at US Cyber Command, which oversees the Pentagon’s military operations in cyberspace, sources told NBC News. It’s unclear how much damage the attackers did or whether they accessed classified data.
+
+In a separate development, the Air Force restricted access to Platform One, its software delivery platform, after an AI company discovered Chinese-made code in some of its programs, according to Reuters. It’s the second time in two months the Air Force has restricted access to a platform. Last month, it locked down Cloud One following a breach.
+
+Sources told Nextgov/FCW that hackers targeting Cyber Command may have used a modified version of an AI tool called Artex, an open-source framework built to help defenders test their systems. Attackers have adapted it to gather information about targets, find vulnerabilities, and try to gain access.
+
+US officials told the New York Times that China-linked hackers likely used Artex to breach unclassified networks at the CIA and FBI.
+
+But Artex isn’t the only agentic offensive framework. The Cybersecurity and Infrastructure Security Agency (CISA) says it has also seen attackers use Cairn, PentAGI, HexStrike, and Cyber Strike AI.
+
+Axios reports that hackers have carried out thousands of AI-assisted attacks in recent months, far more than has been publicly disclosed. Volume is not the same as sophistication, though. The FBI says Artex leaves surprisingly obvious fingerprints on the systems it targets, making it easier to detect.
+
+“AI-assisted” also tells us little about who’s behind an attack. A bored teenager could use these tools, too.
+
+What this means for everyday users
+
+Most of us rarely notice attacks on government networks unless we feel the effects ourselves, like finding the website we use to check a benefits claim is offline. Attacks on government and infrastructure systems can mean delayed pay or benefits, outages, or stolen personal data that scammers later use for phishing.
+
+AI helps attackers move faster, but much of the advice for protecting your own accounts and devices stays the same:
+
+Stay up to date. Keep your browser, operating system, and security software up to date.
+
+Reduce internet exposure. Make an inventory of the smart devices you can access remotely and decide whether that extra functionality is worth the risk.
+
+Enable multifactor authentication or use passkeys. Start with your financial accounts, email, and social media so a stolen password alone won’t give someone access.
+
+Run real-time anti-malware software. Turn on real-time protection on devices that support it to help block malicious software.
+
+Treat unsolicited messages as suspicious. Whether a message comes by email, text, or direct message, contact the sender through an independent, known channel.
+
+If an organization tells you your account or information was affected, verify the notice through its official website or app and follow its incident-specific instructions.
+
+Something feel off? Check it before you click.
+
+Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
+
+Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android."
+9886ee0581bb,9886ee0581bb,2026-12-11 13:07 UTC,"Policy, Legal & Compliance",,Krebs on Security,Endpoint Security; Mobile Security; Compliance Management,Article,"Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/,"Canada’s financial regulators charged that Xeltox/Cryptomus emerged as a frequent conduit for payments originating from Iran in the latter half of 2024, and that it failed to...","Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name “Enigmoss” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned.
+
+On October 8, the U.K. issued sanctions (PDF) against Cryptomus — previously known as Xeltox Enterprises and Certa Payments — for processing payments that benefit the Russian government and its financial institutions. The sanctions froze Cryptomus assets at U.K. banks, and barred British companies from offering it any business, virtual or otherwise.
+
+As noted in our 2024 investigation How Cryptocurrency Turns to Cash in Russian Banks, Cryptomus has long been a key payment processor for dozens of cryptocurrency exchanges and websites hawking services advertised on cybercrime forums. The company has changed its name several times since emerging in 2022, most recently to “Heleket” last year after the Canadian government levied a record CAD $176 million fine against the platform for anti-money laundering (AML) violations.
+
+Canada’s financial regulators charged that Xeltox/Cryptomus emerged as a frequent conduit for payments originating from Iran in the latter half of 2024, and that it failed to report thousands of transactions linked to sanctions evasion, fraud, ransomware, darknet markets, and child exploitation.
+
+A table taken from a 2,000-page “appeal book” filed in August 2026 by Xeltox Enterprises Ltd., contesting a record CAD $176 million fine from Canadian regulators.
+
+In April 2026, the blockchain analysis firm TRM Labs found Cryptomus had processed more than $7 billion in transactions since its inception in 2022. TRM noted that Cryptomus’s transaction volume cratered after the platform instituted new “know your customer” or KYC rules, and that the cryptocurrency platform responded to the Canadian fines by launching Heleket as a parallel service that continued to offer no-KYC payment processing.
+
+Xeltox has appealed the record penalty with Canada’s Federal Court, arguing that regulators erred in concluding that Xeltox and Cryptomus are “functionally the same entity.” Xeltox said it merely licenses the Cryptomus platform from a Panama-based company called Padel West S.A., and maintains that Xeltox shouldn’t be held responsible for transactions conducted by other licensees. Attorneys for Xeltox did not respond to a request for comment.
+
+An analysis of the domains invoked by Heleket’s mobile payment apps and APIs indicates that in the days surrounding the U.K. sanctions, the Heleket organization registered several dozen new payment-related names, including enigmoss[.]com, rootpeek[.]com, cryptomire[.]com, noctapay[.]com, amlkey[.]com, flagaml[.]com, tokenaml[.]com, zlatopay[.]com and zlatocard[.]com.
+
+All of the domains were registered in rapid bursts through Global Domain Group LLC, and most are currently pointing to the same Internet address — 70.34.245,42 — which is registered to a Florida internet provider and maps to a server in Poland, according to DomainTools.com.
+
+Between November 2 and 3, initial code commits landed in a brand new Enigmoss account on GitHub, advertising four “Enigmoss Project API v4” software development kits (SDKs) that integrate the exchange’s payment platform into mobile apps and websites. The Enigmoss SDK files are identical in name to the four SDKs on Heleket’s GitHub page.
+
+On or around November 9, Heleket began halting withdrawals, with its Telegram account citing a “technical issue” amid press reports of unauthorized attempted withdrawals. On November 13, Heleket’s registrar Namecheap placed heleket[.]com on client hold status, which blocked the domain from resolving.
+
+The following day, heleket[.]hk was registered at Eranet International Ltd., the same registrar used by cryptomus[.]com. Less than 48 hours after Namecheap suspended Heleket’s .com domain, the new Enigmoss SDKs — published across GitHub, Packagist, npm and PyPI — all added a fallback domain: tavrion[.]org.
+
+The new SDKs make it so that if a payment API or domain is seized or blocked, any merchant servers using the platform to process payments will automatically query tavrion[.]org within a few seconds to pull a signed replacement payment API domain while simultaneously swapping the customer-facing checkout brand. Curiously, this fallback domain is currently parked at the Russian-language domain and virtual private server reseller HQClouds, where the rest of Heleket’s new payment-themed domains reside.
+
+The Tavrion fallback domain can be seen in the SDKs for Enigmoss, the new rebranded Cryptomus. Image: github.com/enigmoss
+
+Certificate transparency logs for the newly registered rootpeek[.]com and cryptomire[.]com show several live public API documentation portals for these domains that are verbatim from the documentation pages at heleket[.]hk, with the same five language options for the website and all set to Moscow Time (UTC+3).
+
+Certificate transparency logs from sslmate.com reveal documentation portals with texts taken verbatim from Heleket documentation.
+
+Historical DNS records from DomainTools reveal a number of online merchants which previously relied on Heleket to process cryptocurrency transactions recently shifted to using and publicly referencing Enigmoss instead. For example, the disposable SMS number service MistSMS still references Heleket in its DNS records, but recent posts on the site state that payments are now being processed through Enigmoss. Ditto for the mobile number service eSIMgrove, which names Enigmoss and Cryptomus while its homepage HTML still carries meta tags for Heleket.
+
+There is a business in the United Kingdom named Tavrion Ltd that was incorporated just 12 days after Canada fined Cryptomus for anti-money laundering violations, although it remains unclear if there is any connection. The company’s site — tavrion[.]net — says it is a Northern Ireland-based UX/UI design firm specializing in e-commerce and payment platforms. According to DomainTools, tavrion[.]net was registered in March 2026 by Art and Impact Ltd., a U.K. entity that was created in 2022 and dissolved more than two years ago.
+
+Corporate records from the U.K.’s Companies House find Tavrion Ltd was created in October 2025, and list a 20-year-old woman from Ukraine as the sole director. A notice at the top of Tavrion’s listing at Companies House states that steps have been taken to strike off this firm under a U.K. law that prohibits “information or a statement in an application for incorporation that is misleading, false, or deceptive.” Neither Tavrion nor its director responded to requests for comment, but it’s notable that Cryptomus’s former website — certa-pay[.]com — was nominally headed by a 20-something Ukrainian woman.
+
+RISKY RESEARCH
+
+Richard Sanders is a blockchain analyst and investigator who spent months in 2024 and 2025 mapping Cryptomus’s shifting payment infrastructure and transacting with its customers. He was able to do this by sending small amounts of cryptocurrency to different vendors that used Cryptomus, and then watching where those funds were swept out to in the days and weeks ahead.
+
+Sanders said successful enforcement against sanctioned entities is only possible if it is someone’s job to continuously monitor what those entities do next, and that doing so requires engaging in periodic low-dollar transactions with some of the sketchier exchanges to learn more about where the funds are going and which financial networks are facilitating the payments.
+
+But Sanders said the major companies that analyze and flag suspicious cryptocurrency transactions often are reluctant to conduct test transactions with wallets that might be tied to sanctioned entities, as anyone prosecuted for willfully doing so can face steep fines. The government relies on these companies to inform policy and law enforcement actions, but without that test transaction data, Sanders said, there isn’t an easy way to learn whether a given cryptocurrency vendor is in fact a sanctioned entity operating under a new name.
+
+“Attributing these services costs mere dollars, but the resulting intelligence can disrupt billions in illicit funds,” Sanders said. “The excuse ends up being that these may be sanctioned entities, so the big firms won’t transact. Then they get the data — despite knowing it’s related to the same designated entity — and either sit on it or label the wallets as non-sanctioned.”
+
+Last year, Sanders spent weeks in Dubai and several thousand dollars of his own money at various over-the-counter currency and gold exchanges, as part of an effort to map out transactions flowing to and from Iranian exchanges. That research, he said, helped to flag cryptocurrency exchanges (including Cryptomus) that were violating sanctions by facilitating transactions with entities in Iran.
+
+Sanders told KrebsOnSecurity that after some of his research was picked up in the news media, he received an administrative subpoena from the Treasury Department’s Office of Foreign Assets Control (OFAC), the agency charged with enforcing U.S. economic sanctions. The December 2025 notice from OFAC emphasized that it is against the law to transact with known or suspected sanctioned entities without a special dispensation or license from the agency.
+
+In February 2026, Sanders applied for the license with OFAC, but a copy of the reply shared by Sanders shows the agency recently declined to grant that privilege. The letter explained the denial by referencing a new policy instituted September 10, 2026, which establishes “a presumption of denial for Iran-related specific license applications except as required by law or in certain circumstances, such as a risk to life, limb, or environmental safety.”
+
+“How about the risk to life of service members that exists as a result of a lack of wallet labeling of Iranian exchanges, which require transacting to do?” Sanders replied to OFAC, which declined to budge on appeal. “It is wild that more meaningful sanctions enforcement work is established as taking place not by multi-billion dollar analytics firms or the government but by a journalist and a volunteer investigator.”"
+172a4eee5033,172a4eee5033,2026-12-11 12:15 UTC,"Policy, Legal & Compliance",Secureworks,SecurityWeek,Endpoint Security; Threat Intelligence,Article,Authorities Dismantle Chaos Ransomware Infrastructure,https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/,German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation,"German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation.
+
+Likely active since February 2025, Chaos has been operating under the ransomware-as-a-service (RaaS) model, targeting high-profile organizations worldwide. It was also linked to attacks by the Iranian APT MuddyWater.
+
+The group came to light in mid-2025, after the BlackSuit ransomware was disrupted. It was formed by former BlackSuit and/or Royal ransomware members, who were previously part of the Quantum and Conti gangs.
+
+Mainly relying on social engineering for initial access, Chaos has been observed impersonating IT support personnel to persuade victims to provide remote access to their systems.
+
+Chaos affiliates have been employing double-extortion tactics, exfiltrating victims’ data before encrypting it, and threatening to leak the information publicly unless a ransom is paid.
+
+Earlier this week, German authorities announced that Chaos’ infrastructure was dismantled as part of an international law enforcement operation conducted in mid-November.
+
+Advertisement. Scroll to continue reading.
+
+The investigators seized four servers and nine domains, including the group’s leak and extortion sites on the dark web.
+
+Authorities in Ukraine conducted 66 simultaneous searches across multiple regions, arrested four suspected group members (aged 24 to 34), and seized computers, phones, bank cards, and approximately $370,000 and €20,000 in cash. At least three other suspects have been identified.
+
+Ukraine’s Prosecutor General’s Office says the Chaos group has at least 27 members in Ukraine, Kazakhstan, Russia, and other countries, and that more than 60 individuals are associated with the Chaos operations.
+
+German police have linked the ransomware gang to attacks on more than 670 victims worldwide, estimating it has made ransom demands of more than $500 million and has caused over $370 million in damages."
 bbae7936d538,b0c9f56d4ee3,2026-12-11 08:15 UTC,"Policy, Legal & Compliance",,SecurityWeek,Data Security Posture Management; Threat Intelligence; Vulnerability Management,Article,"Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/,gov portal exploited a software vulnerability that the FBI had been aware of but did not adequately address,"A hack this fall of the FBI’s recruitment portal compromised the personal information of at least 100,000 people, including White House personnel, federal judges and congressional staff, and was the result of “extreme negligence,” a top House Democrat said in demanding that FBI Director Kash Patel testify before Congress about a series of recent digital breaches targeting the bureau.
 
 Rep. Jamie Raskin of Maryland, who is poised to lead the House Judiciary Committee in the next Congress, said the breach in September by a hacking group that calls itself ShinyHunters has “potentially catastrophic” consequences. He said the FBI had disclosed in a report to Congress that the hack had affected the personal information of at least 100,000 people and that the total number “will likely be significantly higher.”
@@ -75,83 +272,20 @@ US Air Force cloud platform reportedly hacked in latest federal breach
 Autonomous AI agents tried to hack US, Canadian government websites
 
 Texas, Maryland confirm cyber incidents as unemployment sites go dark"
-6c877a365622,6c877a365622,2026-12-10 14:39 UTC,"Policy, Legal & Compliance",,Bleeping Computer,Data Security Posture Management; Threat Intelligence,Article,"ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/,""" While ShinyHunters originally claimed to have exploited a new zero-day vulnerability in Oracle PeopleSoft, the FBI subsequently said the breach stemmed from a third-party...","The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher.
+e0b6bdbd01ff,e0b6bdbd01ff,2026-12-11 00:00 UTC,"Policy, Legal & Compliance",,Australian ACSC,AI Security,Article,Updated joint guidance on careful adoption of agentic AI services,https://www.cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services,"As organisations increasingly adopt agentic AI, it is important to understand how AI agents can move beyond their intended operating environment when appropriate safeguards are...","As organisations increasingly adopt agentic AI, it is important to understand how AI agents can move beyond their intended operating environment when appropriate safeguards are not in place. Developed jointly with international cyber security partners, the updated Careful adoption of Agentic AI services publication provides practical guidance to help organisations understand the security risks, and deploy and manage AI agents securely.
 
-The information comes in a December 9 letter from House Judiciary Committee Ranking Member Jamie Raskin to FBI Director Kash Patel, demanding that he testify before Congress by the end of the year over two cybersecurity breaches at the agency.
+Key updates include:
 
-In September, ShinyHunters told BleepingComputer that it had breached the FBI's systems through its FBIJobs.gov recruitment portal before moving laterally into FBI-managed AWS GovCloud infrastructure.
+Explanation of the harness concept to help organisations understand how AI agents are controlled, monitored and constrained.
 
-The threat actors claimed they stole between 2TB and 3TB of data, including information on current and former FBI employees, job applicants, and other internal records.
+Expanded guidance on managing AI agents securely, including governance, monitoring, identity and access management, and managed AI services.
 
-Data samples shared with BleepingComputer and other media outlets confirmed that the breach exposed employee information, including home addresses, sensitive job assignments, and information about employees' family members.
+A new case study showing how an AI agent was able to escape a sandboxed environment when safeguards were insufficient, highlighting the importance of layered security controls.
 
-Raskin's letter provides new details on the breach's scope and the sensitive government records compromised in the attack.
+These updates reflect the growing capabilities of agentic AI and the need for strong oversight, monitoring and control mechanisms. Whether you are exploring Agentic AI or already deploying AI agents, the updated guidance offers practical advice to help reduce risk and strengthen security.
 
-""In a report to Congress, the FBI stated that the personal information of at least 100,000 people has been compromised and warned that the total number will likely be significantly higher,"" reads Raskin's letter.
-
-""This information includes personnel records of FBI agents and other federal, state, and local law enforcement officers. It also includes the security clearance investigation materials of White House personnel, federal judges, and congressional staff.""
-
-While ShinyHunters originally claimed to have exploited a new zero-day vulnerability in Oracle PeopleSoft, the FBI subsequently said the breach stemmed from a third-party contractor-managed platform that failed to install a security update.
-
-According to Raskin, Oracle released a security update in June, and the Cybersecurity and Infrastructure Security Agency (CISA) ordered federal agencies to patch the vulnerability within three days.
-
-However, while the FBI and its contractor took the vulnerable systems offline, they restored them a month later using a different version of the software that remained vulnerable.
-
-The vulnerability was not patched until after the FBI discovered the breach, according to the letter.
-
-Raskin also said that tens of thousands of affected individuals had yet to be notified of the breach when the FBI briefed Congress weeks after the incident.
-
-Since the breach, the FBI has stepped up efforts to dismantle ShinyHunters, with multiple arrests and detentions linked to suspected members of the extortion group.
-
-In late September, a suspected ShinyHunters member known as ""Rey"" was reportedly detained in Jordan and began cooperating with the FBI and international law enforcement agencies.
-
-In October, Patel announced the arrest of another suspected ShinyHunters co-conspirator, with later reports linking the arrest of Canadian cybersecurity executive Edward Dubrovsky to the investigation.
-
-FBI denies breach cover-up
-
-The letter also mentions a separate cyberattack disclosed in November that targeted the FBI's National Crime Information Center (NCIC).
-
-The NCIC is an FBI-operated database used by law enforcement agencies across the United States to share information about wanted and missing persons, outstanding arrest warrants, stolen vehicles and firearms, protection orders, and other criminal justice records.
-
-The database, which contains more than 18 million records, police officers routinely use during traffic stops, criminal investigations, and background checks.
-
-While the FBI has not publicly disclosed how threat actors breached the system or the extent of the intrusion, Raskin alleges that Patel instructed FBI personnel not to document the investigation in writing.
-
-""The Committee has learned that, instead of ensuring a thorough investigation, you instructed FBI personnel not to put anything in writing about the investigation,"" the letter reads.
-
-""You have similarly limited the FBI’s disclosures to law enforcement entities affected by the hack, including state and local agencies and U.S. Attorneys’ Offices.""
-
-There is currently no indication that the NCIC breach is connected to ShinyHunters or the September attack.
-
-In response to questions from BleepingComputer, the FBI pointed to a statement posted on X denying that it had concealed information about the incident.
-
-""Mr. Raskin may be misinformed but the FBI is statutorily required to inform Congress of incidents like this - and we did so BEFORE the mandated timeline. This FBI did not hide ANYTHING,"" the FBI posted on X.
-
-However, the FBI did not specifically address the allegations that Patel instructed personnel not to document the NCIC breach investigation or limited disclosures to affected law enforcement agencies.
-
-The FBI also did not answer BleepingComputer's questions regarding the current number of individuals impacted by the ShinyHunters breach, the compromise of security clearance investigation materials, or whether all affected individuals have since been notified.
-
-Raskin is demanding that Patel appear before the House Judiciary Committee by the end of the year to explain how the breaches occurred, who was affected, and what measures the FBI is taking to prevent similar incidents.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Nestlé investigates cyberattack claimed by two hacking groups
-
-Woolworths discloses data breach affecting up to 14 million Australians
-
-Binance denies data breach after alleged ShinyHunters claims
-
-Harvard University data breach exposed info of 851,000 accounts
-
-Northflank security breach leads to abuse of customers' AI API keys"
+Learn more through the Careful adoption of agentic AI services publication."
+afe90ece282c,afe90ece282c,2026-12-10 22:25 UTC,"Policy, Legal & Compliance",EY,Google News: EY,N/A,Article,Comment Letter - SEC proposal on adviser and regulated fund custody rules and crypto custody rules,https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV2tMaGhvZ3h1UGFLSzhIQTdKRzM3Mi0yRWJ6bVhLVWtMQzI5Q1hfTTdEMU01bkhMcnZ5V2FNbnptd3FES1JtOXBsM1daQ21iazRQcjVKLW1tWEQ2V0NtcGg5YzRtRkhqMEcwWXl4MERzSVlGbElBNGwxcmd1LURSOW9yOEVPdEwzWDVVS1VoNEhKNmlkZkNlYl9RWjNWNm9YOU4wbGZJMkYwbTZkeHhFWFlrT1RTYTlCN3FFOVJfTkwwYTNtT2ptc2xkMmk2LXFPTE1obVlaVVFfSnp0TzVpWQ?oc=5,,
 2121db7a2cbd,2121db7a2cbd,2026-12-10 17:04 UTC,"Policy, Legal & Compliance",Anthropic,Malwarebytes Labs,AI Security,Article,Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday,https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday,The announcement came days after Anthropic and its rival OpenAI briefed the US government on weaknesses their unreleased models had found in some of the cryptography that...,".kadence-column496732_2aff5e-54 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column496732_2aff5e-54{position:relative;}@media all and (max-width: 1024px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -298,7 +432,6 @@ The Huntress capabilities listed above contribute to these NIST SP 800-171 requi
 3.4.6[b]: the system is configured to provide only the defined essential capabilities. Disabling a Windows function for users who don't need it limits the system to essential capabilities.
 
 Learn more about how Huntress helps you achieve and maintain CMMC compliance."
-73234b7e19b4,73234b7e19b4,2026-12-09 14:52 UTC,"Policy, Legal & Compliance",,Databreaches.net,Other/General,Article,One Hold Fixed This Cybersecurity Law. Senate Democrats May Make That Harder.,https://databreaches.net/2026/12/09/one-hold-fixed-this-cybersecurity-law-senate-democrats-may-make-that-harder/,"They get that protection only if they encrypt the material end-to-end, lock down employee access and","Christopher Soghoian writes: Last week, the President quietly signed one of the toughest cybersecurity laws on the books. The Safe Cloud Storage Act shields cloud computing companies that store child sexual abuse evidence for police from lawsuits and prosecution. They get that protection only if they encrypt the material end-to-end, lock down employee access and..."
 4af9ce9b45eb,4af9ce9b45eb,2026-12-08 12:00 UTC,"Policy, Legal & Compliance",,CISA Advisories,Vulnerability Management; Server & Workload Protection; Identity Security Posture Management,Article,CISA Malcolm,https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02,"View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak...","View CSAF
 
 Summary
@@ -1277,59 +1410,6 @@ The ICO claimed that changes it forced several high-profile platform developers 
 Created after an extensive industry consultation process, the Children’s code features 40 measures that website and app providers must implement in order to prevent children seeing harmful content, better support those who have, and provide kids with greater control over their online experience.
 
 The regulator is currently looking at mobile gaming sector and has signalled its intent to go after smaller platforms as well as the industry’s biggest names."
-55b6cdeac6b9,55b6cdeac6b9,2026-12-05 22:58 UTC,"Policy, Legal & Compliance",Secureworks,The Hacker News,AI Security,Article,FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure,https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html,"Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U","Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
-
-The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.
-
-Much of the warning concerns ARTEX, an open-source AI penetration testing tool that attackers adopted within weeks of its July release.
-
-""ARTEX is one example of a broader shift toward SI-driven, largely automated cyberattacks,"" the bureau said, using its own label for the technology, Super Intelligence (SI).
-
-The advisory names no victims and gives no incident count. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has gone further: earlier this week, the agency said it had responded to incidents involving these frameworks at federal agencies, state and local governments, and critical infrastructure organizations.
-
-An agentic framework is attack software with a planner. The operator sets a goal, and the system splits it into steps, runs the tools, reads the results, and picks the next move, against many targets in parallel. In the campaigns documented so far, humans still chose the targets and oversaw the runs.
-
-ARTEX itself was pulled from GitHub on October 8 after reports of abuse. Copies kept spreading: a count of publicly exposed ARTEX consoles in crawl data from June 1 to November 24 found 8,427, of which 7,596 first appeared after the repository came down. Not every console is an attacker, since researchers and red teams run them too.
-
-The bureau first flagged ARTEX on November 13, in a FLASH alert that traced malicious use of the tool to at least August, across sectors that already included government.
-
-Today's public service announcement broadens the focus from one tool to the whole class, adds law enforcement to the list of targeted sectors, and updates the indicators and hardening advice that accompany it.
-
-CISA calls the tools agentic offensive frameworks (AOFs) and names five of them: ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI. ""As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States,"" the agency said in the official alert it circulated earlier this week, listing federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations among those affected.
-
-Numerous is as precise as the agency gets. The alert provides no count and does not distinguish attempts from actual break-ins. What it does say is that the frameworks change tempo, not technique: the same tactics, aimed at the same vulnerabilities, just faster and against more organizations at once.
-
-Microsoft said on October 21 that a China state-aligned group it tracks as Storm-0940 used ARTEX in the ConnectWise supply chain compromise. The group's AI agents attempted to sign in to more than 2,250 cloud tenants and took over ConnectWise application identities to access customer environments. In several of the attacks, the group went from first targeting an organization to privileged cloud access in under three hours.
-
-CrowdStrike, meanwhile, tied an October campaign by the China-based group Vapor Panda to the same tool. More than 200 organizations were targeted, including foreign ministries on several continents, and at nine of them the attackers got far enough to plant malware.
-
-The pattern is not only American. Late last week, Switzerland's National Cyber Security Center reported five confirmed attacks involving AI agents: break-ins in four, two targeting critical infrastructure operators, with no major disruption reported.
-
-Attackers running ARTEX also broke into European Commission systems that handle staff records, medical reimbursements, and translations. The intrusion was first detected on October 22.
-
-What Defenders Should Do
-
-The two agencies give overlapping advice:
-
-Shrink the attack surface: inventory what faces the internet, restrict admin interfaces, and move what you can behind Zero Trust access.
-
-Harden identity: least privilege for accounts and application permissions, phishing-resistant MFA, and regular review of service principal sign-ins.
-
-Patch the highest-risk flaws first, and segment networks so one break-in cannot reach everything.
-
-Put rate limits and alerts on high-impact business APIs, and flag bulk record access.
-
-Keep logs in a SIEM that attackers cannot tamper with, and watch for sudden bursts of automated activity.
-
-Decide in advance who may revoke credentials and isolate systems, automate those containment steps, and have humans review them afterward.
-
-Swap long-lived machine credentials for short-lived tokens, and block AI tools that read untrusted input from taking sensitive actions without human sign-off.
-
-The advisory's indicator list leans on behavior: bursts of reconnaissance traffic, rapid API querying, accounts created within seconds, the string artex turning up in user agents or account names, and password spraying against login endpoints.
-
-IC3 also publishes a STIX (JSON) attachment alongside the advisory. The FBI's published IP addresses come with a caution of their own: cloud addresses get reassigned, so check them against current telemetry before blocking.
-
-Organizations that find any of this are asked to report it to a local FBI field office or through IC3, with logs, artifacts, and impact details."
 b6618a4a6f1c,b6618a4a6f1c,2026-12-04 20:53 UTC,"Policy, Legal & Compliance",,Cyble,Other/General,Article,Everything You Need to Know About Post-Quantum Cryptography After the National Security Agency Warning,https://cyble.com/blog/post-quantum-cryptography-after-the-nsa-warning/,"It protects against future quantum attackers and against undiscovered flaws in the newer math, which is why browsers, CDNs and cloud providers adopted it first","On Dec. 2, 2026, the NSA told the people who run US national security systems to ""immediately accelerate"" their move to post-quantum cryptography, according to its press release. The stated reason was not a quantum computer. US frontier AI companies had privately disclosed discoveries that, in the government's joint statement, ""impact the security of some cryptography currently in use.""
 
 Is encryption broken? No, not in the sense most headlines imply. The NSA, CISA and the White House's Office of the National Cyber Director said the advances ""do not present an immediate and widespread threat."" Nobody has published a working attack, and the agencies have not said which algorithm is affected.
@@ -1995,7 +2075,6 @@ Agentic CBOM toolkit on GitHub
 Point the Agentic CBOM toolkit at one of your container images to see the reachable crypto tree, then run a compromise drill to find which paths need a config change and which need an upgrade.
 
 Try the Agentic CBOM toolkit on GitHub"
-7c010c474556,6bfd921baa47,2026-12-04 02:03 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push,https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGtQSzBJOHR5X3VZTnVGSDFPdGZqMHJmSk9nVklfeUNrZk1USWdPU1Q4WFZ6NmJMRUk0eU9MMUdGQkNDUlBpanJsRjZhcDRMbzBsTEJ3Y2JoRDlyRXYzVXpJTDRRMmZXVWRlQVdvTW11WEhlTl9obTBxa1dBRnMxRUt3UVNKYzJwZEZNUFZOV0FKZkQxOWpnYkhhWHo0VlBCSWZWdE1EelEzRE5pYU11TlRR?oc=5,,
 eb47c1749ab8,eb47c1749ab8,2026-12-04 12:14 UTC,"Policy, Legal & Compliance",,Risky Business News,Other/General,Podcast,Risky Bulletin: NSA urges immediate PQC transition,https://risky.biz/RBNEWS642/,Risky Bulletin: NSA urges immediate PQC transition 0:00 / 7:45 Subscribe Brought to you by Knocknoc Knocknoc removes the attack surface of your assets,"Risky Bulletin Podcast
 
 December 04, 2026
@@ -2549,59 +2628,6 @@ We strongly support the guidance issued? by the U.S. government urging organizat
 I don’t think the panicked statements are warranted, but this seems real and important. The NSA does not make these sorts of statements lightly.
 
 EDITED TO ADD: OpenAI is telling its AI researchers to stop doing cryptography. That’ll help for a few months, until the open-source models catch up in capabilities."
-706401e28777,706401e28777,2026-12-03 13:26 UTC,"Policy, Legal & Compliance",,Malwarebytes Labs,AI Security; Mobile Security; Data Security Posture Management,Article,Tech giants and the NSA urge faster encryption upgrades,https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades,"Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android",".kadence-column494622_38b7da-4e > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column494622_38b7da-4e > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column494622_38b7da-4e > .kt-inside-inner-col{flex-direction:column;}.kadence-column494622_38b7da-4e > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column494622_38b7da-4e > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column494622_38b7da-4e > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column494622_38b7da-4e{position:relative;}@media all and (max-width: 1024px){.kadence-column494622_38b7da-4e > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column494622_38b7da-4e > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
-
-In this article
-
-Apple, Google, and other tech companies back the NSA’s call for faster encryption upgrades
-
-Attackers are already collecting encrypted data they hope to unlock later
-
-Keep your devices and apps updated, and watch for fake alerts claiming your encryption is broken
-
-Apple, Google, Microsoft, and OpenAI are among the companies that want the internet to upgrade its encryption now. The biggest names in tech are asking organizations to move quickly so they have time to make the switch before attackers can take advantage of weaknesses.
-
-On December 2, the National Security Agency (NSA) told operators of US national security systems to “immediately accelerate” their move to post-quantum cryptography (PQC). PQC is a newer kind of encryption designed to hold up against future quantum computers. The agency said AI companies had privately disclosed discoveries that affect some cryptographic systems in use today. It didn’t say which discoveries or which systems, but we touched upon the subject recently.
-
-That same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle backed the government’s call for organizations to “accelerate the migration as soon as possible.” Cloudflare CEO Matthew Prince wrote:
-
-“Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet.”
-
-The White House, NSA, and Cybersecurity and Infrastructure Security Agency (CISA) said in a joint statement that the recent advances “do not present an immediate and widespread threat” to today’s cryptography. This is a call to get ahead of a problem, not a sign that one has arrived. The companies and agencies involved are asking for faster action while there is still time.
-
-So, why the hurry?
-
-The primary concern is that attackers can copy encrypted data today and store it until they have the tools to unlock it. The NSA says adversaries are already doing this. Data that needs to stay private for many years, such as health records, sensitive government data, and business secrets, is especially at risk.
-
-Upgrading encryption also takes years. It touches websites, apps, devices, and the firmware inside hardware. The NSA says some of these parts are especially hard to update. That is why the call is to start now. The UK’s National Cyber Security Centre (NCSC) recommends finishing the highest-priority upgrades by 2031 and completing migration by 2035.
-
-The warning landed on the same day Senator Bernie Sanders called AI a “national emergency” in a Senate speech. He called for “immediate and bold action” and urged Congress to pass legislation that pauses advanced AI and bans superintelligence. He warned of a possible “catastrophic breakdowns” in financial, healthcare, and other critical systems.
-
-The two warnings are separate. Sanders’ call is about AI policy in general. The encryption warning is a specific security recommendation. Both reflect a growing concern that AI is moving faster than the safeguards around it.
-
-What can you do?
-
-The best thing we can do is make sure there is little data to harvest now that can be decrypted later.
-
-Keep everything updated. Your operating system, browser, and apps will get these protections through software updates. Some apps already include post-quantum protection.
-
-Ignore “your encryption is broken” messages. Scammers could use these headlines for fake alerts and bogus “quantum-safe” products. Legitimate upgrades come through your normal software updates, not in unexpected links with payment requests.
-
-Stick to the basics. Use strong, unique passwords or passkeys, turn on multi-factor authentication, and be careful with unsolicited messages.
-
-Use real-time protection. An up-to-date real-time anti-malware solution can keep infostealers off your devices. Stronger encryption doesn’t help if malware steals your data before it’s encrypted.
-
-The NSA and the tech companies haven’t said which discoveries are driving the urgency. We recently covered Anthropic’s research into post-quantum encryption, but officials haven’t publicly linked it to this advisory.
-
-Researchers have also reported a proposed AI-assisted proof of the Riemann hypothesis, which shows how AI can help tackle a longstanding problem about prime numbers. The proof itself wouldn’t break encryption, but it offers a glimpse of how AI could help researchers make advances in the math that encryption depends on.
-
-It’s possible that those closest to the research are simply being cautious. They may also know something the public hasn’t been told that suggests the threat could arrive sooner than expected. That’s speculation, and nobody has confirmed a link between the proposed proof and the encryption warning. Either way, the advice is the same: update your software and stay alert to scams.
-
-Something feel off? Check it before you click.
-
-Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
-
-Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android."
 d21e98c1f1da,7dbf4c61b442,2026-12-03 09:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Threat Intelligence,Article,NSA Calls for “Immediate” Transition to Post-Quantum Cryptography,https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/,"However, it also claimed that threat actors are already performing harvest now decrypt later (HNDL) attacks, where encrypted information is scooped up now with a view to...","The US National Security Agency (NSA) has called on the operators of the nation’s most sensitive information and communications systems to immediately begin their journey to quantum safety.
 
 The NSA’s cybersecurity advisory, published on December 2, is intended for owners, operators and vendors of “National Security Systems” which support sensitive military, government and intelligence functions.
@@ -3110,7 +3136,6 @@ NHIMG, UAE PDPL status of executive regulations
 DataGuidance, UAE federal data protection overview
 
 The post The Saudi and UAE 2027 Cyber Compliance Calendar: NCA, SAMA, UAE IAS appeared first on Cyble."
-76939a17dc97,76939a17dc97,2026-12-02 20:30 UTC,"Policy, Legal & Compliance",,The Register Security,Compliance Management,Article,Italy fines security firm €2M for watching the watchmen,https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041,"The complaints centered on a tracking feature introduced in July 2017, which pinged guards' locations every two minutes, enabling the company to reliably track and retrace their...","Italy's data protection regulator has fined Sicuritalia €2.055 million for tracking security guards through a smartphone app for nearly nine years without the required workplace approvals or adequate privacy notices. The fine stems from complaints made by three guards employed by Sicuritalia Spa, a private physical security company based in Italy but also operating in Belgium, Germany, and the Netherlands. They relate to the Nav-Net app, which had been deployed on smartphones used by staff tasked with surveillance, emergency response, and the transportation of valuables since July 2014. The complaints centered on a tracking feature introduced in July 2017, which pinged guards' locations every two minutes, enabling the company to reliably track and retrace their movements. In April 2018, the regulator assessed the system and emphasized that Sicuritalia needed a prior union agreement or authorization from the Labor Inspectorate under Article 4 of Italy's Workers' Statute. According to the regulator's decision, Sicuritalia tried unsuccessfully to reach a union agreement and argued that the application of workplace-monitoring rules to security guards was unclear, but continued to operate the feature anyway. Another issue was that the company initially promised to keep the geolocation data for 24 hours only, but later disclosed that deletion was not fully automated, leaving some data retained longer than intended. After labor inspectors in the Parma-Reggio Emilia region investigated the company in 2025 and requested the union agreement for Nav-Net's GPS-tracking feature, it argued it did not need one and that the feature fell under the exemption that applies to essential workplace tools. Italy's National Labor Inspectorate (INL) then got involved, ruling in February 2026 that Sicuritalia's defense was invalid. Sicuritalia obtained local authorization on March 17, 2026, and national authorization on June 26, subject to conditions. It had disabled geolocation on June 3 and subsequently began technical changes to meet those conditions. The national authorization prohibited continuous, generalized, or indiscriminate monitoring and required compliance with data-minimization, proportionality, and retention rules. The authorization limits tracking to organizational, operational, and workplace-safety purposes, and the company is required to retain access logs for at least six months. As the regulator noted, workers did not receive adequate information about the GPS tracking feature, which the company illegally operated between July 2017 and June 3, 2026. Sicuritalia did not immediately respond to our request for comment. ®"
 25d21da761c6,25d21da761c6,2026-12-02 15:17 UTC,"Policy, Legal & Compliance",,Krebs on Security,Data Security Posture Management; Identity Security Posture Management,Article,Lawmakers Probe Data Security at ID Verification Firms,https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/,"These are covert security features that document readers check, and experts warned that a stolen set of these images could function as a template for crafting license forgeries...","Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.
 
 A Nov. 23 letter to top executives at identity verification firms, sent by Sens. Marsha Blackburn (R-Tenn), Katie Boyd Britt (R-Ala) and Andy Kim (D-NJ), and Reps. Kweisi Mfume D-MD), Brian Schatz (D-HI), and Pete Sessions (R-TX).
@@ -3989,7 +4014,6 @@ SEE EVO IN ACTION
 Secure AI adoption at scale with Evo
 
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
-2b981edc1816,2b981edc1816,2026-12-01 20:15 UTC,"Policy, Legal & Compliance",Secureworks,The Register Security,AI Security; Identity Security Posture Management; Threat Intelligence; Vulnerability Management,Article,"CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752,This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at...,"Crims with AI tools up their sleeves are able to add speed and scale to their attacks, according to a warning from the US Cybersecurity and Infrastructure Security Agency (CISA). And these attacks have been taking place against US assets. The security alert comes as both Canada’s and the UK’s governments disclosed cyberattacks involving suspected use of AI tools. America’s lead cyber-defense agency on Monday said that as of November, it had “observed and responded to numerous incidents” involving attackers using agentic offensive security frameworks to automate different stages of attacks targeting federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations. “CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns,” the federal agency said. CISA declined to share additional information about the cyberattacks, including how it responded to the incidents and who was responsible for them. While these AI tools don’t change the attackers’ techniques or the vulnerabilities they target, they do allow them to “operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued,” the security alert continued. It urged organizations to “immediately” take measures to reduce their exposure, including limiting internet-facing assets, applying software updates promptly and prioritizing the highest-risk vulnerabilities, using phishing-resistant multi-factor authentication (MFA), segmenting networks, and applying least-privilege permissions to accounts, roles, and the systems they can access. Agentic AI tools everywhere, all at once CISA’s latest alert follows multiple reports of AI-assisted intrusions over the past month, and in mid-November, the FBI said it had seen some attacks using ARTEX, an open source penetration-testing tool, sometimes reaching privileged access in under three hours. Around the same time, Amazon Threat Intelligence said its honeypot sensors detected two ARTEX campaigns between October 3 and November 5: one that allowed thieves to steal AI credentials at “industrial scale” to gain free access to models, and a second that generated deepfake videos to trick live selfie checks. In a separate November blog post, Amazon CISO CJ Moses said suspected Chinese spies used Cairn, another open source pentesting framework, to autonomously find a zero-day bug and break into university networks, carrying out multi-stage intrusions with no human assistance. This followed an earlier report by Gambit Security's threat intelligence team that also documented a Chinese-speaking operator using Cairn and other AI tools to carry out at least 105 attacks, and managing to compromise, ""to varying degrees,"" at least 27 companies. Just last week, Microsoft said Chinese and North Korean state-sponsored hacking crews are among the groups using ARTEX in campaigns targeting cloud environments, financial institutions, and software supply chains, including ConnectWise Cloud Backup. Redmond listed Salt Typhoon - the Chinese group responsible for attacks on telcos AT&T and Verizon, US government systems, and the UK prime minister's aides - as one of several crews using the AI framework to streamline their intrusions. Over the weekend, the College Board, which runs the SAT and Advanced Placement exams, said miscreants likely used “sophisticated AI tools” to access systems used for account creation and financial aid applications, gaining unauthorized access to some users’ basic account information. The key thing for defenders to keep in mind is that these AI frameworks don’t change what attackers do - they simply speed up and scale the campaigns, according to Roman Sannikov, global research coordinator at iCounter, a cyber-risk intelligence firm. “With ARTEX, someone with limited skills can scan, exploit, steal credentials, and move through a network across multiple targets at the same time,” Sannikov said in an email to The Register. “It also lets attackers go after more organizations and not only focus on the big-game targets.” In addition to following CISA’s advice and limiting access to their own systems, organizations should also look beyond their own networks, he added. “Ask your key vendors whether they've seen ARTEX activity, how quickly they'd tell you, and which of your credentials or integrations they hold. Understanding this is critical,” Sannikov said. “Then agree in advance on how you'll communicate during an incident, set up out-of-band channels so you aren't relying on email or chat that may already be compromised,” he added. “Attackers don't need better techniques anymore. AI gives them more hands, and defenders need intelligence on that activity before it reaches their door - not after."" ®"
 203acafa21f3,203acafa21f3,2026-12-01 16:15 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Threat Intelligence,Article,FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools,https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/,The Trump administration has launched a 90-day campaign to help government institutions and businesses protect critical infrastructure from AI-driven cyber-attacks,"The Trump administration has launched a 90-day campaign to help government institutions and businesses protect critical infrastructure from AI-driven cyber-attacks.
 
 This FBI-led initiative, Countershift, started on November 30 and will run until the beginning of March 2027.
@@ -4021,89 +4045,6 @@ Leatherman said the initiative stemmed from the increasing adoption of AI-driven
 On November 13, the Bureau published a Flash notice warning that attackers were using one of these tools, ARTEX, in cyber malicious campaigns targeting organizations globally since at least August 2026.
 
 More recently, on December 1, the US Cybersecurity and Infrastructure Security Agency (CISA) said in a new emergency bulletin that it had observed threat actors using AOFs including ARTEX, Cairn, PentAGI, HexStrike and CyberStrikeAI, to “accelerate and scale intrusions.”"
-7132723938a7,7132723938a7,2026-12-01 12:02 UTC,"Policy, Legal & Compliance",,Schneier on Security,Compliance Management; AI Security,Article,A Three-Point Plan for AI Regulation,https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html,"We’re likely to get only some of them right and, even then, the shifting capability of the technology and circumstances of its use will cast doubt on those choices over time","This essay was written with Nathan E. Sanders, and originally appeared in The Guardian.
-
-This month’s elections demonstrated the American public’s urgent demand for change. But they also revealed a glaring problem for the Democrats’ policy agenda: they haven’t presented a compelling plan around AI.
-
-This is important, because AI isn’t just a political issue in itself: it’s also a primary force behind both the economic disruption and political corruption that drove so many voters to the polls.
-
-As AI companies and their boosters tossed around hundreds of millions of dollars in the 2026 elections, and the Trump administration lined up unequivocally alongside industry oligarchs, Democratic leaders have so far done more dodging than leading on the issue. Despite the massive overall shift towards the Democratic party, voters emerged from the election split on which party would best help control this technology.
-
-Yet the public has been quite clear that they want government to take action. As an October survey shows, 84% of voters say AI threatens American workers, and 57% say the Trump administration has not taken AI risks seriously enough or at all. Eighty per cent of Democrats and 61% of Republicans want stricter AI regulation. This is one of the rare, emotional issues that crosses party lines.
-
-Some politicians have channeled that anger. The Democratic senators-elect Sherrod Brown in Ohio, James Talarico in Texas, Troy Jackson in Maine and Abdul El-Sayed in Michigan all ran—and won—against giveaways to tech billionaires and on an undercurrent of backlash against AI.
-
-Among other proposals, the Vermont senator Bernie Sanders has advocated that the government acquire shares of AI companies, the California representative Ro Khanna has called to give workers a say in AI use in their workplaces, and the New York governor, Kathy Hochul, has signed safeguards for consumers using AI companions into law.
-
-But there are other critical aspects of AI that have not yet made it on to the public agenda, where political leaders should be putting forward powerful ideas.
-
-These include addressing the staggering inequality driven by the growing wealth of big tech, ensuring fair and universal access to this technology as it becomes increasingly embedded in life and work, and protecting consumers and workers from the exploitative uses of AI.
-
-To be successful in the 2028 presidential campaign, Democrats must align around an AI policy agenda that shows they are willing to fight for the change voters are demanding.
-
-The congressional caucus must walk into the Capitol in January prepared to take immediate legislative action on this agenda, showing they can channel the wishes of the public and set aside the self-interested demands of AI billionaires. That includes rejecting their campaign funds and barring Congress members from stock trading. And they should coordinate action across the statehouses they control, as well as those they do not.
-
-In our book Rewiring Democracy, we studied examples from around the world of how AI will affect democratic politics. Following this month’s election, the path forward for US AI policy—and its intersections with broader economic and social policy—is clearer than ever.
-
-We need to make AI work for the American public, not the tech oligarchs.
-
-We propose a policy platform with three planks: curbing the power of big tech, building AI that works for everyone, and putting people in charge of where the technology is used.
-
-The first plank is restraining the big tech companies that Trump has cozied up to. Today, a few trillion-dollar corporations are rigging the tech ecosystem—really, the country’s entire economy—for their own benefit, generating wealth from models trained on our knowledge, our grid, our land, and our air and water, while forcing the costs of their harmful practices on to the rest of us. We need to rein in their power and make them pay the costs of the problems they create for society.
-
-Like so many voters, we would start with data centers. We would match and extend Massachusetts‘ policy preventing companies from foisting pollution and price spikes on data center host communities. We would require data center developers to match their power consumption with new clean energy, and install energy storage systems to compensate for their strain on the energy grid.
-
-But we also can learn from the UK’s experience, after a data center developer secured more than £200m of public guarantees for a project before backtracking on promises to use renewable energy.
-
-The challenge is to ensure local control, while defending towns against developers with nation-state-like coffers. Congress should go beyond Massachusetts’ policy and insist that states receiving federal energy and economic grants require their cities to execute transparent, binding and enforceable agreements with data center developers. These agreements would need to meet a minimum standard of annual payments per megawatt-hour of energy consumption that accounts proportionately for local infrastructure impacts.
-
-We would not stop with data centers. Borrowing from Senator Elizabeth Warren, we would seek big, structural change, particularly to the incentives that give corporations tax benefits for replacing people with machines.
-
-We would levy an excise tax on the energy used by large AI data centers, a simple mechanism to force those profiting from the “hyperscaling” of AI to internalize its true costs. We would direct the funds recovered from the tax to a counterbalancing reduction in payroll taxes and to support unemployment insurance, so that private investment in AI always translates to public investment in people.
-
-There are other structural changes the party might also consider, such as the sovereign wealth fund proposed by Sanders or the AI dividend proposed by Talarico. We urge inclusion of a mechanism like the excise tax because it shifts incentives, forcing AI providers to pay all of the costs for truly advantageous uses and discouraging frivolous ones.
-
-We would also bar companies from consolidating control of the full AI stack across chips, compute infrastructure and model development and strengthen SEC scrutiny of AI companies’ business transactions and accounting. These steps would mitigate anti-competitive behavior and end the circular investment that threatens to inflate a bubble that could lead to a catastrophic market crash.
-
-The second plank is building AI that benefits everyone, not just the barons of the industry. AI should operate like a public utility—a regulated service built and operated for the public benefit—and not an extractive product foisted upon consumers by unaccountable corporations for the benefit of their owners.
-
-This starts with providing a public alternative to corporate AI: public AI models that are developed transparently under democratic oversight and control. These models must follow ethical guidelines such as compensating content creators for training data and strictly comply with regulations.
-
-Most importantly, models developed by public agencies would be incentivized to create public good instead of private profit. Public AI would not replace for-profit AI, but provide an alternative for consumers and enterprises wary of big tech, and set a competitive baseline for corporate models.
-
-Building AI in that mold might sound like a pipe dream, but countries such as Switzerland and Spain are doing it already. Congress should invest in a permanent federal AI research program, as a bipartisan coalition including the New Mexico senator Martin Heinrich and New Jersey senator Cory Booker have proposed, to lead this effort.
-
-Public AI should include guaranteeing public access to AI services. South Korea is doing this at scale today, offering free universal AI access to its 52 million residents. The US could do it differently, borrowing from the history of New Deal programs such as the Rural Electrification Act, which provided federal low-interest loans to non-profit, member-owned cooperatives to build local infrastructure.
-
-The data centers that power US AI don’t have to be behemoths owned and operated by big tech companies to maximize shareholder value. They could be small, local facilities owned and operated cooperatively by the communities they serve to benefit their neighbors.
-
-The third plank is giving voters and workers power over where and how AI is used.
-
-Voters say by nearly a seven-to-one ratio that companies developing or deploying AI should be liable for the harms of their products, and yet Congress has not established that accountability. This is yet another kind of corporate handout: why hire human writers, lawyers or doctors when AIs are not only cheaper, but they also absolve employers whenever they make a mistake?
-
-Here’s how it should work: Congress should curtail the power of corporate owners to use AI to exploit, and expand the power of workers to exercise control over how AI is used against them.
-
-Congress should mandate that AI use be disclosed, where appropriate. There should be strict guardrails on the use of AI in decision-making in contexts implicating human rights and civil liberties to prevent algorithmic discrimination. There should be clear rules surrounding AI’s use in lethal military applications and surveillance, whether by marketers or police forces.
-
-Warren has proposed the Accountable Capitalism Act, which would give workers at least a 40% share of the largest corporations’ board seats so they can exercise some control over corporate decision making, including around political spending and use of AI.
-
-We prefer this broad-based “codetermination” reform to El-Sayed’s proposal aimed solely at AI companies, since most large corporations now use AI in their business operations, and it matches longstanding practice in some European countries such as Germany.
-
-There are myriad details to be decided in redistributing power over how and where AI is used. We’re likely to get only some of them right and, even then, the shifting capability of the technology and circumstances of its use will cast doubt on those choices over time. That’s to be expected.
-
-The immediate imperative is to put in place a regulatory framework for governing the use of AI that acts as a solid, federal regulatory floor that can be tweaked and built upon over time.
-
-Since Americans don’t trust the Trump administration or tech executives to carry out this enforcement, Congress should pass legislation to create the regulatory framework. It could base legislation on the framework already adopted in California, and plan to review it and add specificity at least annually. Part of the initial action must be clarifying the boundaries between where each federal regulatory agency acts, and strengthening their authorities and enforcement budgets.
-
-There are great debates to be had about each of the policy proposals we’ve put forward, and true urgency to have them. The Trump administration has made clear what the alternative path is: an administration “100% in favor” of “super intelligence“, promoting “self-policing” by AI companies while blocking state efforts to regulate the technology and giving corrupt handouts to the corporations benefiting from it.
-
-It’s all justified through the lens of an arms race with China, despite the administration subverting sanctions to sell chips to Chinese firms and ignoring Chinese espionage targeting Trump’s industry allies.
-
-Is any of this politically realistic? It seems more politically advantageous for Democrats to be seen trying than to give up without a fight.
-
-If Trump stays true to his promise to block Democrats’ legislative action, they should stand prepared to work with Republican members to overcome those vetoes. Republican AI defectors such as Governor Ron DeSantis and Senator Josh Hawley suggest this is possible.
-
-Where Democrats cannot work with Republicans, they should jump at the opportunity to draw a contrast for voters. The party needs to go into 2028 with a positive vision, one that could lead to more and more enduring change."
 daa2b04ada48,daa2b04ada48,2026-12-01 12:00 UTC,"Policy, Legal & Compliance",,NCSC UK,Other/General,Article,NCSC statement on recent post-quantum cryptography research,https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research,"While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA","Ollie Whitehouse, NCSC Chief Technology Officer, said:
 
 Late on Monday, Anthropic published four papers referring to discoveries made by frontier AI, related to cryptography, including a theoretical advance in the analysis of one of the mathematical problems underpinning standardised post-quantum cryptography.
@@ -5053,32 +4994,3 @@ Costis explained that teams must repeat attack behaviors after remediating a wea
 CyAS will initially operate as a Minimum Viable Product (MVP), so that the NCSC can test demand, refine its methodology, and build confidence before moving towards a fuller operating model.
 
 A list of service providers can be found here."
-ee44699dd113,ee44699dd113,2026-11-11 12:00 UTC,"Policy, Legal & Compliance",,NCSC UK,Compliance Management; Threat Intelligence,Article,NCSC scheme will help critical organisations test their cyber defences,https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences,"A key feature of the CyAS methodology is that providers conduct reconnaissance to understand the customer’s technology, exposure and threat landscape","The NCSC has launched a new Cyber Adversary Simulation (CyAS) scheme.
-
-The scheme is designed to help strengthen national cyber resilience, supporting the UK's most critical organisations, as well as overseeing bodies.
-
-The scheme assures suppliers of cyber adversary simulation services, helping organisations identify trusted providers to test their defences and their ability to prevent, detect and respond to realistic simulated cyber attacks.
-
-Like all NCSC Industry Assurance schemes, CyAS draws on the NCSC’s expertise as the UK’s National Technical Authority for cyber security. Commercial providers are assessed against an NCSC-defined standard, giving organisations confidence that they are buying services that meet recognised requirements.
-
-A key feature of the CyAS methodology is that providers conduct reconnaissance to understand the customer’s technology, exposure and threat landscape. This is then used to develop realistic, customer-specific attack plans. Testers adopt an adversarial mindset and use appropriate tools and techniques to achieve agreed objectives, rather than being driven by commercially procured threat intelligence or constrained by documented tactics, techniques and procedures (TTPs).
-
-The scheme complements other NCSC frameworks that support cyber regulation, including the Cyber Assessment Framework (CAF) and the associated Cyber Resilience Audit (CRA) scheme. Together, these frameworks will help organisations - particularly larger organisations, those operating in critical national infrastructure and government - build a clearer picture of their cyber security and resilience.
-
-They also give Cyber Oversight Bodies a trusted way to gather evidence of resilience across the sectors they oversee. This supports consistency, shared learning and a stronger understanding of cyber risk.
-
-Speaking at the launch, the NCSC’s Chief Technology Officer Ollie Whitehouse said:
-
-You cannot improve what you do not know. That is why I am delighted to see the launch of the Cyber Adversary Simulation scheme. By enabling rigorous, realistic end to end assessments by the very best adversary simulation experts, CyAS will help organisations build a clearer picture of how they would stand up to genuine cyber attacks and take action to strengthen their security and resilience.
-
-“Ultimately, stronger resilience across the UK helps prepare the country for crisis by protecting the essential services we all rely on every day from the most pressing threats.
-
-NCSC Deputy Director Chris Ensor added:
-
-Moving beyond traditional pen testing and auditing of controls, the CyAS service enables organisations to practically test their cyber defences, ensuring they are able to protect, detect and respond to cyber attacks.
-
-CyAS has been developed in partnership with Cyber Oversight Bodies, including regulators and Lead Government Departments, to establish a common core standard and a more consistent approach to demonstrating cyber resilience.
-
-The scheme will initially operate as a Minimum Viable Product (MVP), enabling the NCSC to test demand, refine the methodology and build confidence before moving towards a fuller operating model.
-
-You can find a full list of assured service providers on the schemes ‘Find a Provider’ page."

@@ -1,4 +1,15 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+4e750d03a174,4e750d03a174,2026-12-11 14:19 UTC,General Security News,Aqua Security,Aqua Security Blog,Container Security; Threat Intelligence,Article,Integrate Aquasec and JFrog Artifactory for Automated Container Image Security,https://www.aquasec.com/blog/integrate-aquasec-and-jfrog-artifactory-for-automated-container-image-security/,"The integration also recognizes the differences between Local, Remote and Virtual repositories, allowing teams to control how images are discovered and assessed","What does the Aquasec integration with JFrog Artifactory do?
+
+JFrog Artifactory serves as a central repository for container images, including internally developed applications and images sourced from external registries. For organizations deploying across multiple clusters, this creates an important security consideration. Images can become available for deployment before security teams have assessed them, particularly when scanning depends on scheduled processes.
+
+Aquasec integrates directly with JFrog Artifactory to discover and scan container images for vulnerabilities, malware, sensitive data and other security conditions. An optional webhook enables Artifactory to notify Aquasec when a tag is pushed, triggering a scan of the new or updated image.
+
+The integration also recognizes the differences between Local, Remote and Virtual repositories, allowing teams to control how images are discovered and assessed. This is particularly important for organizations using Artifactory to proxy external registries, where automated discovery can otherwise generate unnecessary upstream image pulls.
+
+The value extends beyond identifying security issues. Aquasec evaluates scanned images against Image Assurance Policies to determine whether they meet organizational security requirements. When the appropriate runtime enforcement controls are configured, the Aquasec Enforcer can prevent containers from running images identified as noncompliant.
+
+This connects image security assessment with enforcement at the point of execution, helping organizations maintain control over what runs in production."
 c97d9dce2f80,c97d9dce2f80,2026-12-10 13:20 UTC,General Security News,Aqua Security,Aqua Security Blog,AI Security,Article,"How Is Aquasec Expanding AI Agent Security with Governance, Visibility and Runtime Control?",https://www.aquasec.com/blog/ai-agent-security-runtime-control/,"The tool view provides another level of detail, showing the tools available to AI applications and which applications each tool is available to","AI governance: How can enterprises discover and govern AI agents?
 
 AI governance becomes difficult when security teams cannot account for where AI is being used across their organization. As developers incorporate agent functionality into existing applications, enterprises may find themselves running AI agents that have never been through a formal security review.

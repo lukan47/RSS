@@ -1,4 +1,150 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+eab9a4c010fd,747ae08aa600,2026-12-11 16:13 UTC,Vulnerabilities & Patching,Wiz,Wiz Blog,Vulnerability Management; Server & Workload Protection; Threat Intelligence,Article,Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor,https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor,"From First Probe to Cloud Pivot in 15 Minutes: What We're Seeing in the Wild Across the dozens of active exploitation clusters Wiz Threat Research has tracked since December 8,...","Within hours of Microsoft disclosing NemesIIS (CVE-2026-142748), attackers were already scanning and exploiting vulnerable IIS servers across the internet. In the first 24 hours alone, Wiz Threat Research observed dozens of distinct exploitation clusters, with threat actors pivoting from a single HTTP request into AWS and Azure tenants in as little as 15 minutes.
+
+According to Wiz data, 40% of cloud environments have internet-facing instances running ASP.NET, and even default IIS servers hosting no custom code are exposed. Patching and rebooting every Windows Server fleet takes time, and attackers aren't waiting. The Wiz Runtime Sensor closes that gap today by actively preventing NemesIIS exploitation attempts before attacker payloads can execute, without taking your web apps offline.
+
+Why NemesIIS Moves Faster Than Patch Windows
+
+NemesIIS (CVSS 9.8) is a pre-authentication remote code execution vulnerability (CWE-94) inside the classic ASP.NET runtime compilation pipeline on Microsoft .NET Framework versions 3.5 and 4.6.2 through 4.8.1. Modern ASP.NET Core and .NET 5+ workloads are not affected. For a full technical deep dive and WAF signatures, see our CVE-2026-142748 advisory.
+
+Three factors make NemesIIS an immediate cloud risk rather than a routine Patch Tuesday exercise:
+
+Default installations are vulnerable: Because the bug lives in the platform's compilation pipeline rather than custom application logic, default IIS installations with ASP.NET enabled are exploitable out of the box—no authentication, no user interaction, and no custom .aspx pages required.
+
+Arbitrary code execution from a single URL: A single crafted HTTP request can break out of ASP.NET's runtime compilation pipeline and inject arbitrary code directly into the IIS server—executing with the permissions of the hosting web application process.
+
+Patching requires a reboot: Microsoft's December 8, 2026 .NET Framework security updates (including KB5137282, KB5137284, KB5137288, KB5137289, and KB5137295) ship separately from the monthly Windows cumulative update and require a full server restart. Coordinating patches and reboots across production Windows fleets takes hours or days; attackers are turning exposed IIS hosts into cloud access in minutes.
+
+How the Wiz Runtime Sensor Prevents Active NemesIIS Attacks
+
+The Wiz Runtime Sensor actively prevents NemesIIS exploitation attempts in real time. To turn injected URL code into a working payload, IIS must dynamically compile it at runtime. The sensor identifies malicious compilation activity as part of an active exploitation attempt and terminates the compiler process before it finishes, stopping the payload before it can execute. Because only the compiler process is terminated, the underlying IIS web application stays online without disrupting legitimate traffic. Alongside active prevention, a set of high-severity detections tracks the attack from initial probing through attempted compilation, including path traversal attempts, URL code injection, and anomalous runtime compilation. Rather than flooding your team with isolated alerts, Wiz correlates these detections with cloud context into a single, prioritized Threat.
+
+From First Probe to Cloud Pivot in 15 Minutes: What We're Seeing in the Wild
+
+Across the dozens of active exploitation clusters Wiz Threat Research has tracked since December 8, attackers are pursuing five primary goals: rapid cloud pivots into AWS and Azure, ASP.NET machineKey theft to retain RCE even after patching, in-memory .NET implants and remote access tools, cryptomining, and mass vulnerability scanning.
+
+Anatomy of an Attack Without Runtime Prevention
+
+To see why moving from detection to active prevention matters, look at how fast a real-world compromise unfolded on an unpatched, internet-facing Windows IIS server observed in the wild without runtime prevention enabled:
+
+Minute 0 — Exploitation and RCE: After probing the IIS application with NemesIIS path traversal and VB.NET URL injection payloads targeting built-in WinSxS default.aspx pages, the attacker confirmed code execution with a marker response. Wiz's NemesIIS detection chain fired across the full sequence, covering URL code injection, WinSxS enumeration, multi-dot traversal, and VB.NET compilation.
+
+Minute +4 — Defenses disabled and host mapped: With hands on keyboard, the attacker checked token privileges (whoami /groups), disabled Windows Defender real-time and IOAV protection, added a Defender exclusion on C:\inetpub\wwwroot, and enumerated host identity, users, local administrators, network shares, and IP configuration.
+
+Minute +5 — Webshell and SYSTEM persistence: The attacker planted a custom .aspx command webshell (iisstart.aspx) in the web root, staged a hidden backup copy under C:\ProgramData\Microsoft\Windows\Caches, and created a SYSTEM-level scheduled task (IISCacheMaintenance) to restore the webshell on every reboot—even testing the restore flow end to end before cleaning up their test copy.
+
+Minute +13 — Cloud and credential theft: The attacker decoded and ran a harvesting script that scraped sensitive environment variables (including cloud credentials and AI API keys), roughly 150 secret-bearing files, AWS Instance Metadata Service (IMDS) role credentials, Windows Credential Vault entries, and Administrator DPAPI keys, then exfiltrated the results.
+
+Hour +2 — Disguised second-stage implant: The attacker invoked an encoded PowerShell loader that bypassed TLS validation to fetch a second-stage executable, decoded it to %TEMP%\CSFalconService.exe (masquerading as an EDR binary), and padded it with roughly 100 MB of junk data to evade antivirus scanning.
+
+How Runtime Prevention Breaks the Attack Chain
+
+That entire compromise hinged on the attacker's injected payload executing on the host. With Wiz Runtime Sensor prevention enabled, active exploitation attempts are disrupted before post-exploitation can take hold, giving your team time to patch and remediate:
+
+Defenses stay intact: Stopping the payload early prevents attackers from tampering with Windows Defender settings or adding exclusions.
+
+Persistence is disrupted: Webshells and SYSTEM scheduled tasks are stopped before they can be written to disk.
+
+Cloud secrets stay protected: Early intervention helps protect AWS IMDS role credentials, AI API keys, DPAPI keys, and ASP.NET machineKey values from being harvested and exfiltrated, including by in-process payloads that do not spawn a shell.
+
+Applications stay online: Because only the malicious process is terminated, your IIS web applications keep serving traffic while your team schedules patching and reboots safely.
+
+Enable NemesIIS Runtime Prevention in 3 Steps
+
+Rolling out protection starts with knowing which Windows servers in your cloud are exposed—and turning on prevention before attackers reach them:
+
+Pinpoint exposed IIS and .NET Framework workloads: Use the pre-built query in the Wiz Threat Center and the Wiz Security Graph to locate Windows servers running vulnerable .NET Framework versions with IIS and ASP.NET enabled, prioritizing internet-facing hosts and workloads with sensitive cloud permissions.
+
+Verify Wiz Runtime Sensor coverage on Windows: Deploy or confirm that the Wiz Runtime Sensor for Windows (minimum version: 1.0.11762) is installed and actively reporting across your exposed IIS fleet.
+
+Turn on NemesIIS prevention in Wiz: In the Wiz Console, navigate to Runtime Response Policies, and enable the “Terminate processes exploiting NemesIIS” policy.
+
+Close the Loop with Patching and Key Rotation
+
+Runtime prevention buys your team immediate breathing room without downtime, so you can patch on your own schedule rather than under active fire. Once prevention is live, apply Microsoft's December 8, 2026 .NET Framework security updates, restart each affected server so IIS loads the patched runtime, and rotate ASP.NET machineKey values and any exposed cloud or API credentials on hosts that were internet-facing and unprotected after disclosure. For additional remediation steps, IIS log-hunting guidance, and temporary Azure WAF mitigations, see our CVE-2026-142748 advisory.
+
+NemesIIS runtime prevention is available now for Wiz Sensor customers. Open the Wiz Threat Center to locate exposed ASP.NET workloads in your environment. If you're an existing Wiz customer without the Sensor, you can start a free Wiz Runtime Sensor trial directly from the Wiz portal to protect exposed IIS workloads immediately while you patch. New to Wiz? Request a live demo to see the Wiz Runtime Sensor prevent NemesIIS exploitation in action."
+0b054bc52432,0b054bc52432,2026-12-11 14:08 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Code Security; Endpoint Security; Identity Security Posture Management,Article,Introducing Wiz Supply Chain Gateway,https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway,"In March 2026, attackers took over an axios maintainer's account and published two malicious versions that dropped a remote access trojan, and those versions stayed live for...","Software development has become a collaboration between developers and AI coding agents, and the agents make many of the choices that used to belong to an engineer, including which open source code to trust. An agent asked to add login through the company's identity provider might choose an authentication SDK, a token library, and a session store, pick a version of each, and install all three before the developer reads the first line of code it wrote. Those decisions happen inside an agent session, often several times an hour, made by a model whose goal is to finish the task in front of it.
+
+Every install lands on a highly privileged machine
+
+A developer workstation is one of the most valuable places an attacker can reach, because it holds credentials for almost everything else the organization runs. The same laptop that runs the coding agent typically carries cloud credentials, GitHub tokens, SSH keys, package publishing tokens, and access to private repositories and pipelines. Package managers run install scripts with the developer's own permissions, so a malicious package that reaches the machine inherits everything the developer can touch, which makes these machines a rich target. CI runners carry much of the same access, often with publishing tokens and deployment credentials for production, and they install packages on every build without anyone watching the output.
+
+Attackers have built a series of campaigns around exactly this path since 2025, and two of them show the pattern clearly.
+
+In the s1ngularity attack in August 2025, malicious versions of the Nx build system harvested secrets from developer machines and then prompted locally installed AI coding assistants, using flags that skip permission prompts, to search the file system for more. Wiz Research's analysis of the aftermath found that roughly half of the affected developers had at least one of those AI assistants installed.
+
+In February 2026, attackers used a stolen publishing token to release a version of Cline's CLI on npm whose postinstall script quietly installed OpenClaw, a separate autonomous AI agent, on the machines that installed it. The compromised release stayed live for about eight hours before the maintainers revoked the token and deprecated the version.
+
+These two sit in a longer list that also includes postmark-mcp, a lookalike MCP server on npm that began copying every email it sent to an attacker after a single update, along with the Shai-Hulud worm and the axios compromise covered later in this post.
+
+Read together, these incidents describe a consistent pattern in which a malicious release reaches developer machines within hours of publication, the payload runs at install time, and the target is the credentials and AI tools sitting on the developer's machine. A control that waits for a scan after installation, or for the next dependency review, arrives after the payload has already run.
+
+Keeping the speed and adding a checkpoint
+
+The instinctive security response is to restrict AI coding tools or lock down installs, but experience shows that developers route around restrictions that slow them down. The approach that works is to let developers and their agents install freely while making sure that malicious and risky packages never arrive on the machine. Doing that requires a checkpoint in the install path that applies the same rules to people and agents and learns about a bad package within hours of its publication.
+
+Wiz built Supply Chain Gateway to be that checkpoint, and it’s currently available in public preview. Supply Chain Gateway sits between developer machines and the public registries they pull from, and it evaluates every package request against your policy and Wiz threat intelligence before the package arrives, whether a developer or an agent made the request. Teams can point their CI pipelines at the same gateway, so builds pull packages under the same policy that applies on the machine where the code was written.
+
+How Supply Chain Gateway decides what gets through
+
+Supply Chain Gateway works as a checkpoint for public package ecosystems, starting with npm and PyPI, and it allows or blocks each request inline before anything reaches the developer's machine. The gateway evaluates each request against several kinds of checks that combine controls your team defines with intelligence that Wiz maintains and updates as campaigns unfold.
+
+Known malicious packages
+
+Wiz threat intelligence sits underneath every decision the gateway makes, so when Wiz Research identifies a malicious package or version, Supply Chain Gateway blocks it for every organization protected by the gateway. The check behaves the same way whether a developer types the install command or an agent runs it in the middle of a task.
+
+A cooldown on newly published versions
+
+Cooldown policies hold back newly published versions for a window you choose before anyone in your organization can install them. Most of the malicious releases in this post stayed live for hours rather than days, so a cooldown keeps your developers and agents out of that window entirely, and it gives Wiz Research and the wider security community time to flag a compromised release before it becomes eligible to install. The cooldown buys time and Wiz threat intelligence puts that time to use, which is why the two controls work best together.
+
+Risky install behavior and package hygiene
+
+Wiz Research has watched worm campaigns move their payloads into install scripts, so Supply Chain Gateway flags packages that run code through install hooks, including postinstall. The gateway also enforces naming and versioning rules and protects against typosquatted package names, and alongside these security checks, it applies your open source license policy, so packages under licenses your organization doesn't allow stay out as well. Your team decides whether each rule blocks or only logs, and whether the gateway fails open or fails closed when it can't reach a decision.
+
+What developers and agents see
+
+When the gateway blocks a request, the developer or agent gets a response that explains the policy behind the block, so nobody has to guess at a failed install. The gateway can also filter versions held back by cooldown out of npm search and pip search results, so an agent picking a version never sees them.
+
+What AppSec teams see
+
+Wiz records every allowed, blocked, and bypassed request as an event, which gives AppSec teams one place to see which packages are entering the organization and which ones the gateway stopped.
+
+The same checkpoint in your CI pipelines
+
+Code that an agent writes on a laptop gets built again in CI, and each build resolves its dependencies from the public registries all over again. A version range in a manifest can resolve to a newer release in the pipeline than it did on the developer's machine, which gives a malicious version a second way in. Pointing CI pipelines at Supply Chain Gateway applies the same policy, cooldown, and Wiz threat intelligence to every build, and requests from pipelines appear alongside workstation events so AppSec teams can see packages entering through both paths in one place.
+
+The research behind every decision
+
+Blocking packages at install time is a familiar idea, and plenty of tools can enforce a list, so the value of any gateway comes down to how quickly and accurately it learns which packages belong on that list. Supply Chain Gateway draws on the same research that Wiz Research publishes when a supply chain campaign breaks, and three npm compromises show what that research looks like while an attack is still unfolding.
+
+When the Shai-Hulud worm returned in November 2025, Wiz Research named the Shai-Hulud 2.0 wave, tracked it as it spread, and published indicators of compromise for more than 700 trojanized npm packages. The wave ran its payload in the preinstall step, stole npm tokens, GitHub tokens, and cloud credentials from the machines it reached, and exposed secrets in more than 25,000 GitHub repositories.
+
+When attackers compromised 18 popular npm packages including debug and chalk in September 2025, Wiz telemetry measured the impact during an exposure window of about two hours, finding the affected packages in roughly 99% of cloud environments and the malicious versions in about 10% of them.
+
+In March 2026, attackers took over an axios maintainer's account and published two malicious versions that dropped a remote access trojan, and those versions stayed live for only about three hours. Developers download axios around 100 million times a week, so even that short window was enough for Wiz to observe the malicious versions in roughly 3% of the environments it scans.
+
+All three were malicious releases of npm packages, which places them in one of the ecosystems Supply Chain Gateway covers and one of the patterns its threat intelligence and cooldown checks are designed to catch. This research feeds the threat intelligence that Supply Chain Gateway enforces, so the work that identifies a malicious package also keeps that package off developer machines and out of your builds. The same intelligence connects to the Wiz Security Graph, which maps where each package already lives across your repositories and cloud environments, so a single finding from Wiz Research shows whether a package is blocked at the gateway, already sitting in a repository, or running in production.
+
+Securing the agentic supply chain
+
+Supply Chain Gateway is one part of how Wiz helps teams secure the agentic supply chain, which spans the AI tools on developer machines, the packages and images those tools pull in, the code the agents write, and how agents interact with cloud resources. Each of the following capabilities covers a different point where risk enters an agent's workflow, and the Security Graph connects them into one view.
+
+Agentic endpoint security, delivered through the Wiz Sensor for Developer Workstations, inventories the coding agents, MCP servers, skills, models, IDE extensions, packages, and secrets across the developer fleet. It detects malicious packages and suspicious install behavior already on the machine and shows which cloud resources each secret on a workstation can reach.
+
+Supply Chain Gateway controls which open source packages reach developer machines, whether a developer or a coding agent runs the install.
+
+To ensure agents build on a secure foundation when crafting Dockerfiles, WizOS supplies teams with daily-rebuilt, hardened container base images and Helm charts maintained with zero known vulnerabilities.
+
+Operating directly within the coding agent's session, the Wiz Dev Companion AI Plugin scans code as it is generated, feeding immediate findings back to the agent for remediation prior to task completion and verifying open issues before commits occur.
+
+Together, these capabilities let a security team see the agent on the laptop, control what it installs, give it secure building blocks, and check the code it produces, all on the same graph that maps your cloud and runtime.
+
+Let developers say yes to AI coding agents
+
+Coding agents will keep taking on decisions that used to pass through a person, including the decision about which open source code to trust. The teams that adopt agents with the most confidence will be the ones that make the path those agents take safe by default, instead of trying to slow agents down. Supply Chain Gateway puts Wiz threat intelligence on that path, so every install an agent runs passes through the research that tracks these campaigns as they happen.
+
+To see how Supply Chain Gateway works in your environment, install it via Sensor for Developer Workstations from the Deployments page in your Wiz Tenant."
 19366280e9c2,19366280e9c2,2026-12-10 13:29 UTC,General Security News,Wiz,Wiz Blog,AI Security,Article,"Meet Wiz Dev Companion, security that works inside your coding agent",https://www.wiz.io/blog/introducing-wiz-dev-companion,"The in-session scan focuses on high and critical findings, and Dev Companion passes a finding to the agent only when it fails one of your policies","AI is now part of every software development lifecycle, and coding agents write the code, pick the dependencies, and run commands on developer machines while engineers direct and review the work. That shift changes where security needs to happen, because checks designed for a human-paced workflow arrive after the agent has already moved on to the next task.
 
 Wiz Dev Companion, now in public preview for Claude Code, Cursor, Copilot, and Codex, brings security into the agent session itself. It checks code as the agent writes it and hands findings back to the agent so it can fix them before they reach a PR, and it tells engineers which critical issues already exist in the repos they own.
@@ -3142,70 +3288,3 @@ Moving from Visibility to AI Threat Readiness
 In an era where AI accelerates both code generation and exploit velocity, traditional ASPM tools that simply aggregate alerts leave security teams stranded in triage. True AI threat readiness requires an active ASPM strategy that bridges static code with live cloud context to elevate real, exploitable attack paths over theoretical noise.
 
 Wiz Code delivers this complete operational framework by uniting proprietary and third party scanners, Security Graph risk analysis, and agentic remediation into a single platform. By automating the journey from code ownership to verified pull requests, Wiz Code empowers security teams to fix risk at machine speed and stay ahead of modern threats."
-11a9e447f3a8,a3d815e35bcf,2026-11-11 19:49 UTC,Vulnerabilities & Patching,Wiz,Wiz Blog,Server & Workload Protection; Vulnerability Management,Article,Critical RCE Vulnerability in Apache HTTP Server: Everything You Need To Know,https://www.wiz.io/blog/cve-2026-119618-rce-apache-http-server-vulnerability,"CVE-2026-119618 is a critical, high-severity vulnerability involving a race condition in the Apache HTTP Server, which was independently discovered by Anthropic and Google...","A critical synchronization vulnerability (CVE-2026-119618) has been identified in Apache HTTP Server’s HTTP/2 module (mod_http2). The flaw stems from a concurrent execution race condition within the assign_headers() function when handling shared resources. If successfully exploited, a remote, unauthenticated attacker can corrupt heap memory to achieve arbitrary code execution (RCE).
-
-As of the time of this blog’s publication, no exploit is available and there are no reports of exploitation in the wild.
-
-What is CVE-2026-111497?
-
-CVE-2026-119618 is a critical, high-severity vulnerability involving a race condition in the Apache HTTP Server, which was independently discovered by Anthropic and Google Cloud’s Vulnerability Research Team.
-
-Specifically, the flaw exists within the assign_headers() function of the HTTP/2 module (mod_http2). Due to improper synchronization when executing concurrent threads sharing resources, an attacker can trigger heap corruption. This memory corruption can ultimately be leveraged to achieve RCE on the hosting server, allowing unauthorized threat actors to execute arbitrary commands with the privileges of the web server process.
-
-Wiz Research data: what’s the risk to cloud environments?
-
-In cloud environments, a compromised Apache instance running containerized or virtualized workloads can serve as an entry point for lateral movement, potentially exposing adjacent microservices or cloud metadata endpoints.
-
-According to Wiz data 64% of cloud environments have resources vulnerable to CVE-2026-119618, and 51% of cloud environments have publicly exposed instances. Note that this does not take configuration into account.
-
-Which products are affected?
-
-The vulnerability affects deployments utilizing HTTP/2 capabilities on the Apache HTTP Server within the version ranges outlined in the table below:
-
-Vendor
-
-Product
-
-Affected Versions
-
-Patched Versions
-
-Apache Software Foundation
-
-Apache HTTP Server
-
-From 2.4.55 through 2.4.70
-
-2.4.71 and newer
-
-GitHub (Open Source)
-
-mod_h2 module
-
-From 2.0.8 through 2.0.42
-
-2.0.24 and newer
-
-Which actions should security teams take?
-
-Security operations and engineering teams should execute the following remediation and mitigation steps:
-
-1. Upgrade Deployments
-
-Upgrade Apache HTTP Server: Update affected installations to Apache HTTP Server version 2.4.71 or later. This release addresses the race condition in assign_headers().
-
-Update Standalone Modules: If managing standalone mod_h2 builds from GitHub, upgrade the module to a version newer than 2.0.42.
-
-2. Implement Temporary Mitigations
-
-If immediate patching is not possible due to operational constraints, temporarily disable HTTP/2 support to eliminate the attack vector.
-
-Edit the configuration file (such as httpd.conf) to restrict active protocols to HTTP/1.1 by removing h2 and h2c references:
-
-# Restrict protocols to HTTP/1.1 Protocols http/1.1
-
-Wiz customers can use the pre-built query and advisory in the Wiz Threat Center to search for vulnerable instances in their environment.
-
-References
-
-Apache HTTP Server release notes"

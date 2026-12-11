@@ -1,4 +1,95 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+3f735d04cb46,3f735d04cb46,2026-12-11 14:00 UTC,General Security News,Huntress,Huntress Blog,AI Security,Article,Shadow AI: How MSPs Lead the AI Security Conversation,https://www.huntress.com/blog/shadow-ai-msp-security-conversation,New AI apps launch so often that any blocklist is outdated the moment you publish it,"My job keeps me on the road, talking with MSPs nearly every other week. Lately, a lot of those conversations have felt like Groundhog Day. Nearly every one of them lands on AI, how to monetize it, and how to use it to crank out content faster.
+
+Meanwhile, something quieter is happening inside your clients' businesses. Employees are pasting contracts, pricing sheets, and customer records into public chatbots, usually without waiting for a policy that most companies haven't written yet. This is called Shadow AI, which means using AI tools without the approval or oversight of the business or its IT provider, and it can put your clients' data and your own reputation at serious risk.
+
+A coworker of mine described AI better than anything I'd heard before: ""it's a fantastic personal assistant who can't keep a secret. He makes you wildly efficient, and he will also tell the whole world your business."" When I used that line with my own family, they understood the problem immediately. You should try it on a client CEO some time.
+
+This blog will help you lead that conversation. Keep reading for real-world Shadow AI examples and practical ways to position your MSP as the guardrail that keeps client data where it belongs.
+
+What Shadow AI looks like in the wild
+
+I moderated a panel with three MSP owners to compare notes on exactly this. Their stories will make your stomach drop a little.
+
+Brian Sprott, President of Windsor Consulting, saw a construction client feed their estimates into a public model to ask how likely they were to win the bid. In a single prompt, they handed over their proprietary pricing.
+
+Rob Gundling, President of Cloud9 Computing Group, saw a client upload an entire paid-subscription code handbook into a chatbot to help make proposal decisions. At renewal, the vendor added a hefty clause about AI uploads.
+
+Cory Ruthardt, President of Simpatico Systems, got a weekend call from a flummoxed CEO after Salesforce sent notices that MCP had been enabled. (MCP, or Model Context Protocol, lets AI tools connect directly to other apps.) The VP of Sales, who owns the platform, had been chatting with Gemini, which promised all the answers they could ever want if they flipped a few switches. They flipped the switches and exposed company data to the internet with essentially no security controls.
+
+Each one of these stories starts with someone trying to use AI to do a good job faster. Even with good intentions, things went sideways quickly. Rob put it best:
+
+""These are freaked-out owners and employees who figure that if they don't master AI, they could lose their jobs. AI in and of itself is in its infancy. So naturally, AI governance is in its infancy.""
+
+Why AI governance starts with visibility
+
+Most AI governance conversations land on the same question: how will anyone know the policy is actually being followed? The security stack you already run was built for a different problem. Here are the gaps I keep hearing about from MSPs.
+
+Public AI tools keep no logs. A policy needs evidence, but public models don't offer event logging, so nobody can review what an employee uploaded. DNS filtering shows where traffic goes, but not what went with it.
+
+The list of AI tools changes every week. New AI apps launch so often that any blocklist is outdated the moment you publish it. Policies built around types of data last longer than policies built around approved apps.
+
+Personal accounts blur who owns the data. One MSP shared that when they checked which accounts were signed in, roughly 40% of staff with a company-paid AI license were using personal accounts instead. Good governance means knowing which login touched the data.
+
+Approved software has AI baked in. When a client's CRM adds an AI feature, other companies may touch that data too. Governance has to cover vendors as well as employees.
+
+Personal devices widen the gap. Mobile apps, home iPads, and BYOD policies leave room for data to walk out the door. Many small businesses can't afford the controls that would help, so clear data rules and training carry much of the load.
+
+None of this means giving up. It just means starting somewhere simpler.
+
+Start with a conversation
+
+There's no single product that solves this, so the best starting point costs nothing: just talk about it.
+
+Your next technical business review is the perfect place. Ask what your client is doing with AI today, what they hope to accomplish, and what tools their people already use. Even clients who don't feel ready for the topic will open up when asked.
+
+From there, four things work no matter the client:
+
+Put an AI acceptable use policy in front of them. A policy is the easiest place to start, and the work looks a lot like security awareness training: where is sharing data OK, and where is it off limits?
+
+Keep the policy general. Guidelines built around the data and how it should be treated age better than lists of approved and denied tools.
+
+Gather evidence that the policy is working. Network traffic, DNS filtering, endpoint controls, and browser-level inspection each show part of the picture, so layer what you can, knowing the tools will keep changing. This matters most for compliance-driven clients, because having a policy isn't the same as proving it works.
+
+Sell a readiness assessment. Several MSPs I talk with price these around $5,000 to $10,000, with a defined deliverable. Follow it with a real program for deploying AI agents securely, because a single Copilot license resold at a monthly margin isn't a program.
+
+And one for your own shop: practice what you preach. Many MSPs are still working on their own internal policies, and that's OK. It's way better to start now than to wait for a perfect one, even if it takes several drafts. Write yours first, live it internally, and then hand it to your clients with the confidence of someone who's already tested it.
+
+Be the guardrail, and skip the ""Department of No""
+
+It's tempting to respond to all of this by locking everything down. I've heard that approach called the ""Department of No,"" and it fails quickly.
+
+In this age of AI, users will reach for whatever makes their job easier. Picture the CEO of a 300-person company who just watched an employee do something remarkable with an AI tool.
+
+Tell that CEO to stop, and you become a roadblock to revenue. They'll go find an MSP, or an ""AI guy,"" who says yes.
+
+A better approach sounds like this: ""I love the idea, I love where your head's at, let's talk about everything that touches..."" From there, you map out the data, the permissions, the architecture, and the ways to make it work safely. That keeps the conversation open and gives you a seat at the table where decisions get made.
+
+That seat gets more valuable every month. Per-seat IT pricing is under real pressure, and AI advisory offers a path to a lasting relationship. I'm hearing more MSPs call this the shift to ""managed intelligence provider.""
+
+Whatever you call it, clients need someone who understands the models, the data, and the risks together. AI vendors pitching a chatbot to a SOC 2 customer rarely mention security at all. You can be the one who does.
+
+Take it beyond the owner's office
+
+Most technical business reviews target the decision maker. With AI, though, the risk lives with every individual employee. Executives want AI for the efficiency, but they don't always see what their frontline staff are doing with it. That gap is where security awareness training, lunch-and-learns, and guidance for every user belong in your plan.
+
+The more AI shows up in your clients' businesses, the more they'll value a real person they trust. Start those conversations now.
+
+Your next step
+
+Pick one client and one upcoming review. Ask three questions:
+
+""What AI tools are your people using today?""
+
+""What do you want it to do for the business?""
+
+""Who decides what data goes into it?""
+
+Bring a draft acceptable use policy for your own company as proof that you're practicing this yourself. Then keep going, because the AI reality check works best as a regular conversation that gets easier every time you have it.
+
+If you want company while you figure it out, find a peer group. I think peer groups are the absolute best thing an MSP can do for their business, and AI is a perfect example of why. Conversations about AI security are still too rare in this industry, and every MSP (and vendor, for that matter) that joins in makes our whole community safer for the businesses we protect.
+
+Not sure where to start on guidance for using AI safely at work? Check out our AI security policy guide."
 f24b2b605d6b,747ae08aa600,2026-12-10 21:27 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Threat Intelligence; Endpoint Security; Server & Workload Protection,Article,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,"Background On December 8, Microsoft released fixes for a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) impacting some websites running on the...","Acknowledgements: Special thanks to Mark O'Halloran, Olly Maxwell, Amelia Casley, Dray Agha, Harry Godridge, Jamie Dumas, Sam Proudfoot, Susannah Matt, Ethan Williams, Andrew Schwartz, and the entire Huntress SOC team for their contributions to this investigation and write-up.
 
 Background
@@ -3211,6 +3302,7 @@ Watch what normally runs in your environment before you enforce anything, then c
 Look at your network from the outside. Find which ports and services are exposed to the internet, and decide which need tighter protection, such as a hardened firewall policy.
 
 Watch the full livestream, ""Inside the Incident: What Happens When Our SOC Calls"", to learn what good SOC support at 2am looks like."
+a4a34ee807a5,a4a34ee807a5,2026-11-18 08:00 UTC,General Security News,Huntress,Google News: Deloitte,N/A,Article,Huntress Named to the 2026 Deloitte Technology Fast 500,https://news.google.com/rss/articles/CBMid0FVX3lxTE9JUWRmN28xWjJMVzNuck5XT3JUVmc1bTVadWc1ZzdfVUFqLUF6bjJNaDN6ZVZ2MDJKUVVna1laN3hHeGRCWFRVMFlBWkNoQ05mV01FUVd6ekJGaG5ZNzllYWJxV1ktTzFIWlBkWHhybmFhcktWY3BN?oc=5,,
 714f06e2952b,714f06e2952b,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Email and Collaboration Security; Identity Security Posture Management,Article,What Business Email Compromise (BEC) Looks Like & How to Catch It,https://www.huntress.com/blog/what-bec-looks-like,"6% of Identity Threat Detection and Response (ITDR) signals so far in 2026, according to the Huntress Tragic Quadrant, our ranking of the top attacker techniques by impact","If you're looking for a history lesson on your company's finances, start in your inbox, where you might find invoices and vendor details, along with the renewal haggling that shows exactly what you pay and to whom.
 
 Cybercriminals can be history buffs too. Digging through old email threads shows them exactly who to impersonate and how money actually moves. In 2025 alone, the FBI logged more than $20.8 billion in cybercrime losses, with roughly $3 billion tied to business email compromise (BEC), second only to investment fraud.

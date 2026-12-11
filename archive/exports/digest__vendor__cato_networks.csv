@@ -1,4 +1,75 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+e94878cb0983,e94878cb0983,2026-12-11 14:43 UTC,"Policy, Legal & Compliance",Cato Networks,Cato Networks Blog,Compliance Management; Email and Collaboration Security,Article,"Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies",https://www.catonetworks.com/blog/turning-early-signals-into-operational-resilience-and-regulatory-readiness-microsoft-and-aws-outage-case-studies/,Australia’s APRA CPS 230 similarly requires APRA-regulated entities to maintain critical operations within tolerance levels through severe disruptions and manage service-...,"In November 2026, Microsoft and AWS confirmed separate service disruptions. Microsoft’s post-incident report records Exchange Online mailbox access and dependent Microsoft 365 issues from November 12 at 16:20 UTC to November 13 at 16:10 UTC. AWS’s incident record describes authentication, signup, and connectivity problems in the AWS US East (N. Virginia) Region (us-east-1) on November 15 from 11:05 to 14:10 UTC, with some Network Load Balancers affected until 14:21 UTC.
+
+For CIOs and CISOs, these disruptions connect service availability to operational resilience and regulatory responsibilities. DORA, NIS2, the FCA’s rules, and APRA CPS 230 address continuity and supplier risk for organizations in scope. The selected examples, taken from one site in Cato’s own monitoring environment, illustrate how disruption can appear in application measurements and how earlier degradation may become visible before broader public reporting. Such signals can help teams investigate, assess affected workflows, and prepare a response. Customer observations depend on active usage, available traffic, monitoring coverage, and configuration.
+
+Microsoft timeline and monitoring observations
+
+Microsoft’s recorded incident began at 16:20 UTC on November 12. Its public acknowledgement on X described Exchange Online access problems in the Americas. KTTC reported the disruption at 18:36 UTC, followed by The Guardian at 20:46 UTC.
+
+Figure 1 shows how the disruption could be observed while it was happening. In this Exchange Online view from the monitored site, HTTP/S latency rises sharply on November 13 alongside an increase in HTTP/S errors. The highlighted reading shows a 99% HTTP/S error rate at 10:00 console time, during the reported incident. For teams managing the response, these measurements can help assess the severity of the observed application experience and decide which email-dependent workflows need attention.
+
+Figure 1. Exchange Online latency and HTTP/S errors during the incident, with a highlighted error rate of 99% on November 13 at 10:00 console time.
+
+Looking back at the preceding days, Figure 2 shows an example of degradation in the monitored SharePoint and OneDrive Business experience, with a first signal on November 11 at 09:30:54 console time, before the cited public reporting. Such observations can prompt earlier investigation through Root Cause Analysis and Ask AI, helping teams assess affected workflows and prepare a response. Further investigation alongside Microsoft’s service health information can help determine whether the observed degradation relates to the reported incident.
+
+Figure 2. SharePoint and OneDrive experience on November 11 at 09:30:54 console time.
+
+Figure 3 adds the HTTP/S latency view for the SharePoint and OneDrive example on November 11. A brief latency spike is followed by lower readings, with further fluctuations. Examining this measurement alongside the experience view can help teams understand the pattern and focus further investigation through Root Cause Analysis and Ask AI.
+
+Figure 3. SharePoint and OneDrive HTTP/S latency on November 11, with the highlighted reading at 09:00 console time.
+
+Figure 4 shows an Office 365 experience signal at 00:05:34 on November 12 in console time, before the cited public coverage. Teams can investigate such observations to understand the likely source and decide whether dependent work needs attention.
+
+Figure 4. Office 365 experience on November 12 at 00:05:34 console time.
+
+Figure 5 shows the HTTP/S latency view for the Office 365 example. A sharp spike around midnight on November 12 is followed by further fluctuations. This provides measurement detail to investigate alongside the experience signal in Figure 4, helping teams assess the observed degradation before deciding whether to defer dependent work.
+
+Figure 5. Office 365 HTTP/S latency, with the highlighted reading at 00:00 on November 12 in console time.
+
+Microsoft’s report separately describes a Teams traffic failover at 01:07 UTC on November 12 and increasing load with isolated server failures before 16:00 UTC. These details provide context for investigation. Root Cause Analysis and Ask AI can help examine likely causes across the application and access path. Timing alone does not establish a connection between the monitoring examples and Microsoft’s incident. Confirming that connection may require validation with Microsoft.
+
+AWS timeline and a separate monitoring example
+
+AWS’s incident record places the main impact window from 11:05 UTC on November 15. Its first published update at 12:38 UTC identified connectivity problems, IAM Identity Center sign-in failures, and account signup issues. The AWS Support public acknowledgement also directed customers to the dashboard. TechRepublic covered the event in its November 18 review. The retrospective impact window and the publication time are distinct milestones.
+
+Figure 6 provides another example of how customers may observe early signs of degraded application experience and investigate them before deciding how to respond. It highlights degraded experience when accessing Amazon S3 from the monitored environment. Similar signals can help teams identify affected users or sites and use Ask AI to investigate likely causes and assess whether action is needed.
+
+Figure 6. Amazon S3 access degradation on November 12 at 12:36:17 console time.
+
+The Amazon S3 example shows an HTTP latency anomaly on November 12 at 12:36:17 console time, with a Poor average experience. AWS’s November 15 incident record does not list S3 as affected. Investigation should consider application, access-path, and local factors alongside AWS Health information. Establishing the exact cause may require validation with the relevant provider.
+
+Investigating causes and affected locations
+
+Cato’s DEM investigation workflow brings together device, network path, Cato connection, and application indicators. Root Cause Analysis and Ask AI help teams examine likely causes and supporting evidence. Operators can ask, “What best explains this degradation, and which components remained healthy?” The findings help teams decide which components to investigate next.
+
+Comparing affected users and offices with healthy locations helps teams focus communications and investigation. If Office 365 slows down for monitored users in Japan while European offices remain healthy, IT can defer dependent work where needed while unaffected sites continue operating. As performance improves, teams can check that users at each affected office can again sign in, send email, or complete other essential tasks before restarting paused work.
+
+Responding to application degradation
+
+An organization cannot control a provider’s repair, but it can manage its own response. When investigation indicates sustained degradation in a critical dependency, you can notify affected users and business owners, prepare an alternative communication channel, and review time-sensitive work. Developers might defer a release or pipeline stage that needs that dependency. Operations teams could postpone a nonurgent migration or data import. Where running work supports safe checkpoints, pausing it can preserve progress and a controlled recovery path.
+
+Priorities may include keeping customer support reachable, preserving order processing, or finding another route for an urgent approval. If investigation confirms a regional problem, a tested continuity plan may allow eligible work to move to healthy capacity, subject to data residency and shared identity dependencies. Unaffected sites can continue operating. As service returns, teams can check that key tasks work at affected locations and gradually resume queued activity, potentially shortening their own recovery.
+
+Operational resilience and regulatory requirements
+
+Operational resilience covers cyberattacks, technical failures, and supplier outages. Under DORA’s standard ICT risk management framework, Articles 10 and 17 address anomaly detection, incident recording, and early warning indicators. Article 11 covers ICT continuity and recovery. Articles 28 and 29 address third-party risk and concentration assessment of proposed contracts supporting critical or important functions, including reliance on providers that are difficult to replace or shared across multiple contracts. DEM observations can support investigation and continuity decisions when linked to business impact and response records.
+
+For entities covered by national laws implementing NIS2, Article 21(2) takes an all-hazards approach, including incident handling, business continuity, disaster recovery, crisis management, and supply-chain security. Article 23 addresses significant incident notification. Monitoring can inform significance assessments alongside business impact. For relevant financial entities, EU guidance explains how DORA replaces equivalent NIS2 requirements.
+
+For UK financial services firms in scope, the FCA’s rules require important business services to operate within impact tolerances, the maximum tolerable disruption. Its practical observations emphasize mapping supplier dependencies and testing their failure. Australia’s APRA CPS 230 similarly requires APRA-regulated entities to maintain critical operations within tolerance levels through severe disruptions and manage service-provider risks. Linking DEM observations to business-service dependencies can help teams identify affected locations and assess whether workarounds and recovery improve application experience, while business owners evaluate the consequences for customers and service delivery.
+
+Shared supplier dependencies and recovery
+
+Several applications may share a cloud or identity provider. A supplier inventory identifies those dependencies, while Cato’s application and user monitoring shows which monitored experiences are degrading and where. Comparing affected and healthy locations helps teams assess the observed scope, coordinate provider investigations, and avoid unnecessary changes at unaffected sites.
+
+Synthetic probes can complement observed traffic during disruption and recovery. Teams considering a tested alternative can confirm its dependencies, check connectivity, and verify that important business tasks work. Retaining the timeline, affected locations, investigation findings, response decisions, and recovery checks alongside business impact provides evidence for continuity and resilience reviews within the organization’s wider compliance program.
+
+Lessons from the monitoring examples
+
+For CIOs and CISOs, earlier visibility can create time to protect critical work. Combined with provider updates, Cato DEM observations help teams investigate likely causes, identify affected users and sites, and check recovery. These insights inform continuity decisions and resilience reviews within a wider risk and compliance program.
+
+The post Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies appeared first on Cato Networks."
 0a790638b50f,747ae08aa600,2026-12-10 06:58 UTC,Vulnerabilities & Patching,Cato Networks,Cato Networks Blog,Server & Workload Protection; Vulnerability Management; Cloud IPS,Article,Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers,https://www.catonetworks.com/blog/nemesiis-exploitation-attempts-in-the-wild-target-iis-web-servers/,The critical vulnerability (CVSS 9,"Executive summary
 
 Microsoft disclosed and patched NemesIIS on December 8, 2026. The critical vulnerability (CVSS 9.8) lets a remote attacker execute code on an unpatched, vulnerable server with a single HTTP request and no login. The crafted request path can inject code into what classic ASP.NET compiles at runtime, giving the injected code the web application’s privileges. Default IIS installations can be exposed when classic ASP.NET is enabled on an affected .NET Framework version. See Microsoft’s technical guidance.
