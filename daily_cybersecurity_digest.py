@@ -2349,8 +2349,8 @@ VENDOR_COLORS = {
     "Kudelski Security":                   "#005baa",
     "Echelon Cyber":                       "#3f8f9a",
     "Macnica":                             "#e60012",
-    "Macnica":                             "#e60012",
     "Anthropic":                           "#d97757",
+    "Alert Logic":                         "#ff8f00",
     NO_VENDOR:                             "#95a5a6",  # grey
 }
 
