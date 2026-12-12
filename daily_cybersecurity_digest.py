@@ -153,6 +153,7 @@ FEEDS = [
     ("Google News: Booz Allen Hamilton",   "https://news.google.com/rss/search?q=%22Booz+Allen%22+%28cyber+OR+cybersecurity%29+when%3A30d&hl=en-US&gl=US&ceid=US:en"),
     ("Google News: Kudelski Security",     "https://news.google.com/rss/search?q=%22Kudelski+Security%22+when%3A30d&hl=en-US&gl=US&ceid=US:en"),
     ("Google News: NCC Group",             "https://news.google.com/rss/search?q=%22NCC+Group%22+%28cybersecurity+OR+research%29+when%3A30d&hl=en-US&gl=US&ceid=US:en"),
+    ("Google News: Alert Logic",           "https://news.google.com/rss/search?q=%22Alert+Logic%22+when:7d&hl=en-US&gl=US&ceid=US:en"),
     # ── Olshansk rss-feeds ─────────────────────────────────────────────────────────
     ("Anthropic Engineering",              "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml"),
     ("Anthropic Frontier Red Team",        "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_red.xml"),
