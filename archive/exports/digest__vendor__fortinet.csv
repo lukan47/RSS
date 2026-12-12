@@ -232,7 +232,7 @@ A phishing attempt illustrates how these services work together. DNS filtering c
 The NGFW Service Bundle also provides post-transfer sandboxing, analyzing suspicious files after they’re transferred to help identify previously unknown malware. Antispam, video filtering, and malicious certificate detection help address other risks in email and web traffic. The bundle also includes 24x7 FortiCare Premium support.
 
 Bundling these services lets teams manage multiple protections through their existing firewall policies. For example, they can filter employee traffic with web and DNS controls while using intrusion prevention to help protect the applications employees depend on."
-d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
 
 In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 
@@ -283,7 +283,7 @@ EXE
 DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b"
-55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
 
 In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 
@@ -841,155 +841,3 @@ Download the FortiGuard Labs Holiday Season Cyber Threats Report 2026 for the fu
 762252b7c6c4,762252b7c6c4,2026-11-19 11:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Westlands Advisory Names Fortinet a Leader in OT Cybersecurity Platforms,https://investor.fortinet.com/news-releases/news-release-details/westlands-advisory-names-fortinet-leader-ot-cybersecurity,"Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif","Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT"
 4bcc7c2342b7,4bcc7c2342b7,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Network Security,Article,Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5,,
 2ab776f48c20,2ab776f48c20,2026-11-18 08:00 UTC,Vulnerabilities & Patching,Fortinet,Google News: SonicWall,Network Security; Vulnerability Management,Article,Hackers Target Cisco & Fortinet VPN Vulnerabilities in New Wave of Cyberattacks,https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTlUSFBTcjNJVGlUX0Q5cEZIV1B3ekJmQ2tpUWdDbUdLOFlIcUhLWkI0VEZxbnNwR0pOMmJ5Wm91VVRZVm45ckxoRDJUWEd6dTA2UWhITElwWlQxTEw3OVRBU2ZGamozbW1EUWNHbmZReEFyeGxTNnRrTVNDT2c1aS11TF9ycndyTVVubTlZMVRITUZLNGl2LVV1Q1cwWFZIQW53SA?oc=5,,
-9feeb9d21c8e,9feeb9d21c8e,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Endpoint Security; Network Security,Article,Hackers Use Stolen FortiGate VPN Credentials to Access Corporate Networks and Deploy Custom Malware,https://news.google.com/rss/articles/CBMicEFVX3lxTFBuR29xMjFLNjU2aUtSU2lUaFUzSmVBZ1MwdERWYVQwZXJnVkdHZVJrVzlrdVE3Ylc1RFdETUlBYjJveFVLOWRXR2REcVdhZ0RQZWVvNUJLRDR4cWIzekk5THZaMFpRTWFVSjlmV19IUkvSAXZBVV95cUxNR1RwNGh6X2ZuYjhvQTlEUnN0LVV1SzFXT1ZwTndDRURDTkwtRF9VTlgwMlhVcTYtQzV0aERWSU90dl9VaHRHRzUtRXFWV1M1RGc3aVdYT0xGY2JlR0kyT0l5ZU4yY2tFd3o3WGZqcXAzVmU0bWVn?oc=5,,
-b49e3ddf2669,3e4ac69c82a1,2026-11-12 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security,Article,T-SQL Being Abused to Deliver Malware on Compromised MS SQL Servers,https://feeds.fortinet.com/~/972883538/0/fortinet/blog/threat-research~TSQL-Being-Abused-to-Deliver-Malware-on-Compromised-MS-SQL-Servers,"We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help...","Conclusion
-
-This analysis examined a campaign that abuses exposed Microsoft SQL Server instances to deliver additional malware. The payload, a UPX-packed Go binary that uses the Naabu scanner, retrieves a target IP range from its C2 server, probes TCP port 1433 to identify reachable servers, and records each successful response in Result.txt.
-
-The downloaded go.vbs starts go.bat, which launches dwm.exe to brute-force MSSQL logins using a predefined list of users and passwords. It then executes the T-SQL commands in 2018.sql on each compromised server. Those commands enable xp_cmdshell and download or extract a loader into C:\Users\Public. The loader, in turn, pulls additional malicious executables from an FTP server.
-
-During my analysis, malware samples were downloaded: “MicrosoftEdgeUpdate.exe” is an XMRig miner that uses the compromised server's CPU to mine Monero; “winlogon.exe” is a Gh0st RAT that provides keylogging, screen capture, file management, a remote shell, and more than 30 control commands for remotely controlling the compromised MS SQL servers.
-
-Fortinet Protections
-
-Fortinet customers are already protected from this campaign with FortiGuard’s IPS, Web Filtering, and AntiVirus services as follows:
-
-The domains and URLs associated with this campaign are rated as Malicious Websites by the FortiGuard Web Filtering service.
-
-FortiGuard Antivirus detects the malicious files described in this report with the following AV signatures:
-
-W64/MSSQLBruteforcer.F62C!tr W64/Agent.DRN!tr W32/Agent.DAV!tr VBS/Agent.PPWT!tr MSIL/Agent.AFL!tr …
-
-FortiGuard IPS signature MS.SQL.Server.Brute.Force.Login detects brute force attacks against Microsoft SQL Server.
-
-FortiGates detect port scan by enabling tcp_port_scan in the DoS policy.
-
-Fortinet FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service, and each solution includes the FortiGuard AntiVirus engine. As a result, customers using these products already have up-to-date protections.
-
-To stay informed of new and emerging threats, sign up to receive future alerts.
-
-We also suggest that our readers complete the free NSE training: NSE 1 – Information Security Awareness, which includes information on Internet threats and is designed to help end users identify and protect themselves against phishing attacks.
-
-The FortiPhish Phishing Simulation Service, together with Fortinet’s Security Awareness and Training Service, uses real-world phishing scenarios to train and test employees against common social engineering tactics. By improving users’ ability to recognize and respond to suspicious content—especially during high-risk periods of distraction or urgency—these services help reduce the risk of successful phishing and malware attacks.
-
-If you believe this or any other cybersecurity threat has impacted your organization, please contact our Global FortiGuard Incident Response Team.
-
-MITRE ATT&CK Techniques
-
-Technique ID
-
-Technique Name
-
-T1046
-
-Network Service Discovery
-
-T1110.001
-
-Brute Force: Password Guessing
-
-T1505.001
-
-Server Software Component: SQL Stored Procedures
-
-T1059.003
-
-Command and Scripting Interpreter: Windows Command Shell
-
-T1059.005
-
-Command and Scripting Interpreter: Visual Basic
-
-T1105
-
-Ingress Tool Transfer
-
-T1071.001
-
-Application Layer Protocol: Web Protocols
-
-T1071.002
-
-Application Layer Protocol: File Transfer Protocols
-
-T1095
-
-Non-Application Layer Protocol
-
-T1053.005
-
-Scheduled Task/Job: Scheduled Task
-
-T1543.003
-
-Create or Modify System Process: Windows Service
-
-T1547.001
-
-Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder
-
-T1036.005
-
-Masquerading: Match Legitimate Name or Location
-
-T1027.002
-
-Obfuscated Files or Information: Software Packing
-
-T1496
-
-Resource Hijacking
-
-T1562.002
-
-Impair Defenses: Disable Windows Event Logging
-
-T1057
-
-Process Discovery
-
-T1082
-
-System Information Discovery
-
-T1012
-
-Query Registry
-
-T1112
-
-Modify Registry
-
-IOCs
-
-Domains:
-
-site.vietnam852[.]com:88 ftp.vietnam852[.]com:88 server.vietnam852[.]com:8000 www.swordaa[.]com:8000 site.hfgjjkrewjk[.]com site.jiancai008[.]com
-
-Relevant URLs:
-
-hxxp://site.vietnam852[.]com:88/2026/2018.sql hxxp://site.vietnam852[.]com:88/2026/dwm.exe hxxp://site.vietnam852[.]com:88/2026/go.bat hxxp://site.vietnam852[.]com:88/2026/go.vbs hxxp://site.vietnam852[.]com:88/2026/out.bat hxxp://site.vietnam852[.]com:88/2026/pass.txt hxxp://site.vietnam852[.]com:88/2026/sqlcmd.exe hxxp://site.vietnam852[.]com:88/2026/user.txt hxxp://site.vietnam852[.]com:88/down.exe hxxp://site.vietnam852[.]com:88/ip.php hxxp://ftp.vietnam852[.]com:88/post.php hxxp://site.jiancai008[.]com:88/test/dllhost.exe hxxp://site.jiancai008[.]com:88/test/winlogon.exe hxxp://site.jiancai008[.]com:88/test/WinRing0x64.sys hxxp://site.jiancai008[.]com:88/test/MicrosoftEdgeUpdate.exe hxxp://ftp.vietnam852[.]com:88/test/WinRing0x64.sys hxxp://ftp.vietnam852[.]com:88/test/MicrosoftEdgeUpdate.exe hxxp://ftp.vietnam852[.]com:88/test/winlogon.exe hxxp://ftp.vietnam852[.]com:88/test/dllhost.exe hxxp://ftp.vietnam852[.]com:88/test/sihost.exe hxxp://site.vietnam852[.]com/tj/xmr.php?data= hxxp://site.hfgjjkrewjk[.]com/tj/xmr.php?data=
-
-Relevant Samples SHA-256:
-
-dllhost.exe 8CE2CD98EF6CEEECE8239936E4AEA042C41807F632CD691D5091705BF6C0076D
-
-2018.sql / malicious T-SQL command F5444E8E9E9E019693AACB363B7441AC0B8ECFE96A77FD94B9C312A017588EB4
-
-go.bat 2A0D2889241885D5EA6FE7DD1B1ADC83653A0C07B8AAA1B0832E5F9C0225B379
-
-go.vbs 79596CF6E267EF5CB658BD97D04E42A41001D36595E370441ADB3C2B5DD5666C
-
-out.bat E9D3FD9093C476B8B5DE19AA00C50758568649DEF6491F54FA3E0ABA4EA31AC9
-
-sqlcmd.exe D6E3FD28F479138B336E2C2088AD2E86B7646A163AA453B1703905A4B359070F
-
-dwm.exe 124774698FD3EDE0800015D19C2BD6C1869D03BBC2E6E8DBE2F69D2978F7F4D0
-
-down.exe / google.exe / payload.exe 125D3A0EFE7699BB20397C13F0F4993AD893952727487B4D190E386A5B14C427 20983573B840447E1AACD6D3F6DD240732B15037D268D6456F0D3C4EC5051CB0
-
-Embedded EXE inside 2018.sql /Malware Downloader 58DB0CA2054ABE2989412D7A1C8ED16718577F893C196825C848FCD56C7E8F05
-
-MicrosoftEdgeUpdate.exe / XMR Miner 2A23E10BFC097E98295CBFF8124BD403C4CB677E709B48CCC53D6ACA216C3061 DA4128AA5D006E05C58F0D240C2D8E5FB02774B6ACF314F1230059C7A3498724
-
-winlogon.exe / Gh0stRAT 3F64B0146B323C5716043360E84384A5A197A897F46088DF93A910470A29E1A0"

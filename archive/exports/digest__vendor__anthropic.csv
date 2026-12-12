@@ -1,4 +1,43 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+5097425fc823,5097425fc823,2026-12-12 18:07 UTC,General Security News,Anthropic,Security Affairs,AI Security,Article,Anthropic warns that AI research automation risks are becoming harder to assess,https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html,"Last month, Amodei announced that Anthropic had postponed the start of training its next advanced model until January to allow more time to strengthen security","Anthropic raises its AI research automation risk rating, warning that faster advances make powerful systems harder to assess and control.
+
+Anthropic raised its assessment of catastrophic risks from automated AI research on Thursday. Its CEO also criticized tech leaders, including Mark Zuckerberg and Jensen Huang, for failing to grasp how complex and unpredictable AI systems are. Reuters reports that both moves reflect growing worry about the pace of AI advances, and about whether developers can assess and contain the risks as powerful systems begin to help build themselves.
+
+The company now rates the risk of using AI models to train their successors as “uncertain.” In August it called that risk “low.” It points to advances in its latest models and to security concerns.
+
+“We can no longer confidently say that the risk is low, although we think ⁠calling it ‘medium’ or ‘high’ would be an overstatement,” Anthropic said in a statement shared by Reuters.
+
+Corporate statements rarely hedge in both directions at once, so it’s worth reading twice.
+
+AI could accelerate its own development, making future systems more powerful at an increasingly rapid pace and harder to assess or control. Anthropic has also raised its assessment of the danger that AI systems could cause serious harm by acting against human intentions. It still considers this risk low, but says it has increased since August.
+
+The company is taking precautions as its models become more capable. Last month, Amodei announced that Anthropic had postponed the start of training its next advanced model until January to allow more time to strengthen security. Research is not yet fully automated, the company says. But its models have already produced improvements independently that were good enough to be deployed in production systems.
+
+Anthropic warns that allowing these capabilities to advance without careful oversight could make AI development accelerate even faster and create new risks. Its latest internal model, called “Model 7”, is significantly more capable than the models assessed in August. This makes it harder to predict what the technology might do and how to contain it. The company also acknowledges that its assessment of the risks posed by AI systems that may act against human intentions is partly based on subjective judgments.
+
+“Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could ​increase a broad range of risks,” Anthropic added.
+
+This week, Anthropic announced it would ban customers from using its models to develop code-breaking techniques that target current and future encryption systems.
+
+Amodei is among Silicon Valley’s most outspoken advocates for AI safety. He has warned repeatedly that increasingly capable systems could pose catastrophic risks, including acting beyond human control. In an excerpt from a CBS “60 Minutes” interview set to air on Sunday, he questioned how well Huang and Zuckerberg understand AI’s complexity.
+
+He doesn’t think they understand the nature of these systems, because there’s no one specific bug to find. The real issue, he said, is a more complex and unpredictable technology.
+
+“I don’t think they understand the nature of these systems, that there’s no one specific bug. The issue is that this is a ​more complex and unpredictable technology,” Amodei said. “I have tried to get across to these people who ​come from the traditional ⁠technology world that this technology is different in kind.”
+
+Nvidia and Meta didn’t respond to Reuters’ request for comment outside regular business hours.
+
+Asked whether President Donald Trump understands AI’s complexity, Amodei pointed to Trump’s remarks that superintelligence might be “a little too super.” That isn’t a yes.
+
+Amodei said traditional technology executives tend to treat AI safety as an engineering problem, while biotechnology and pharmaceutical companies place greater emphasis on safety. He described their ethos as deep concern about safety and about doing things the right way.
+
+“These people ​have an ethos of deep concern about safety and about doing things the ​right way. And we need to develop that ethos in the world of AI,” Amodei concluded.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, AI)"
 e9907d917f28,e9907d917f28,2026-12-11 22:14 UTC,General Security News,Anthropic,The Register Security,AI Security,Article,Crypto-wizards beg OpenAI and Anthropic for access to latest super-models,https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228,"The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan...","A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropic’s new restrictions on the use of their AI models hinder the researchers’ work and asking the frontier labs to reconsider - at least for the cryptography community. The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan Daemen, and post-quantum cryptography expert Vadim Lyubashevsky. In case you’ve been hiding under a rock for the past few weeks, the letter follows a flurry of official warnings. The NSA urged a faster shift to post-quantum cryptography, while the UK government urged organizations to stick to its existing migration timetable. Those announcements came a few days prior to a joint statement from OpenAI and Anthropic claiming that they’ve both “separately found weaknesses in some of the cryptography that protects the internet.” Both companies’ findings were reported to the US government, and the pair confirmed said findings were behind the announcement from government agencies days prior. “We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines,” OpenAI and Anthropic said. “Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” Anthropic later decided to update its usage policy to prohibit using Claude to develop new or improved ways to break widely used cryptography or to solve the mathematical problems on which its security depends. That’s precisely what has the cryptographers worried. “Looking for vulnerabilities is essential both to designing secure cryptography and to protecting the systems that rely on it,” the signatories wrote in the letter. “The current restrictions hinder that work.” While the public has a legitimate interest in preventing attackers from using frontier models to compromise encryption, the letter argues, there’s also a need to ensure defenders can find weak spots in encryption and the math that enables it before attackers find some other way to do so. “We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse,” the letter demands. Anthropic and OpenAI acknowledge the value of finding weaknesses early. In their joint statement, they call repeated attempts to break cryptographic systems a best practice and cite Turing Award winner Shafi Goldwasser’s warning that slowing legitimate research won’t prevent adversaries from making similar discoveries. The signatories argue that the new restrictions could slow defenders while attackers can still use other models to look for the same weaknesses. Neither OpenAI nor Anthropic responded to questions for this story. ®"
 2121db7a2cbd,2121db7a2cbd,2026-12-10 17:04 UTC,"Policy, Legal & Compliance",Anthropic,Malwarebytes Labs,AI Security,Article,Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday,https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday,The announcement came days after Anthropic and its rival OpenAI briefed the US government on weaknesses their unreleased models had found in some of the cryptography that...,".kadence-column496732_2aff5e-54 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column496732_2aff5e-54{position:relative;}@media all and (max-width: 1024px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
@@ -246,6 +285,21 @@ A day later, Microsoft said Edge would follow Chrome's March 15 cut-off, includi
 No browser maker said P-256 was broken, and neither their posts nor the joint statement named the algorithm the AI discoveries affected.
 
 NIST said it would soon publish a revised, tougher timeline for retiring quantum-vulnerable algorithms."
+6bcdb03bb36a,6bcdb03bb36a,2026-12-07 00:00 UTC,Vulnerabilities & Patching,Anthropic,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1197: Octopus Deploy ValidateCredentials Server-Side Request Forgery Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1197/,Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy,"Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the ValidateCredentials method. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this vulnerability to disclose information in the context of the service account.
+
+Additional Details
+
+Octopus has issued an update to correct this vulnerability. More details can be found at: https://advisories.octopus.com/post/2026/sa2026-31/
+
+Disclosure Timeline
+
+2026-11-07 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory"
 6212e03311d3,6212e03311d3,2026-12-07 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,How Anthropic's engineers turn ideas into AI agents,https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents,"These include gaps in data access, a moving acceptance bar, and a first security review the week before go-live","In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments. In this article, we share the process we run with customers to take a single agent from an idea to production. Our goal is to enable enterprises to run this process with their own technical and business teams.
 
 Today, an enterprise team can build a working agent prototype in days. In our experience, getting that prototype into production takes much longer, especially in regulated industries, and most of that time goes to the work around the agent rather than the agent itself. For example, the working team needs:

@@ -144,6 +144,7 @@ Ukraine’s Prosecutor General’s Office says the Chaos group has at least 27 m
 
 German police have linked the ransomware gang to attacks on more than 670 victims worldwide, estimating it has made ransom demands of more than $500 million and has caused over $370 million in damages."
 fad1ea5c7c55,fad1ea5c7c55,2026-12-11 08:36 UTC,General Security News,Secureworks,Google News: Accenture,N/A,Article,Accenture to open Singapore cybersecurity center for critical infrastructure in mid-2027,https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHJnTHVDWXBhdVNTeURLZk9Fdi1rRFRrZE1QZHIzZWV3dzE2eElCXzVpSWJXV2ZvbVhrOTNLQXpjWVRFcUdZblhLb2lfZm5MZWFVMGNSYmNkUUFVV1dUY0FDRWxxMjAxRzVKdTQxZFZUVkNXOGJFVVVhS3NtMEVDMmZSeUMzTERjSVhoOEJrMlV3cE9VZE5sVVVjdTVjNkNSNlhkWEhCT2NoZ0NDTkNWcFpUOVNGblhXWjVpZ3hObGtLdw?oc=5,,
+c2365895ab8b,c2365895ab8b,2026-12-11 08:00 UTC,General Security News,Secureworks,Google News: PwC,N/A,Article,Resilient manufacturing: Seven no-regret investments for uncertainty,https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzc3bmJlWjdSYjRfOUhxSVc0NG05VGpFWjBUaEVTNmFoSzVQQjVqdWZ0RFZNWGUwRHZDQ1hkRERaakstZFFmVXltaEVxWTd3XzI3LVFpVmt5eW1jMHNDTEotV2dXUVlnUDJTNG1wOHNaajlCOTBGUHQwX2VSSkpnMFphMmdTVUlNY3RkNWtKVzhqeHBWbk1ERXhydUUzMEZfamo4UUpRNmxnSWp6R05ESjY3YlE?oc=5,,
 178b6bd51dc2,178b6bd51dc2,2026-12-10 18:42 UTC,General Security News,Secureworks,Cato Networks Blog,Other/General,Article,What Post-Quantum Cryptography Reveals About Cato’s Architecture,https://www.catonetworks.com/blog/what-post-quantum-cryptography-reveals-about-catos-architecture/,"A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased years before the requirement emerged","AI is compressing the time between a technological innovation and the moment enterprises have to respond. Security requirements can change faster than the hardware refresh and patch cycles that govern much of enterprise infrastructure. A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased years before the requirement emerged.
 
 For Cato customers, modernization continues after deployment. As the Cato SASE Cloud evolves, the network they already rely on can gain new protections. The move to post-quantum cryptography (PQC) shows what that means when a security transition moves faster than the infrastructure lifecycle.
@@ -176,55 +177,6 @@ Enterprises have to make infrastructure decisions before they know what the next
 
 The post What Post-Quantum Cryptography Reveals About Cato’s Architecture appeared first on Cato Networks."
 4c71efc60249,4c71efc60249,2026-12-10 08:00 UTC,General Security News,Secureworks,OpenAI Blog,Other/General,Article,Reconstructing molecular structures with AI,https://openai.com/index/reconstructing-molecular-structures-with-ai,Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice,"Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work."
-2b658be8dad2,2b658be8dad2,2026-12-10 00:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Sophos Blogs,Endpoint Security; Identity Security Posture Management; Email and Collaboration Security; Vulnerability Management,Article,The State of Ransomware in Manufacturing and Production 2026,https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-manufacturing-and-production-2026,"Identity-based attacks rebounded as exploits fell Identity-based vectors, including malicious email, phishing, compromised credentials, and brute force attacks, initiated 77% of...","Identity-based attacks rebounded as exploits fell
-
-Identity-based vectors, including malicious email, phishing, compromised credentials, and brute force attacks, initiated 77% of attacks on manufacturing and production organizations, up from 66% in 2025. That ended two straight years of decline.
-
-Malicious email was the top technical root cause at 27%, followed by compromised credentials (23%). Exploited vulnerabilities fell to 21% from 32% last year, the sector’s lowest rate in four years. This downward trend in exploited vulnerabilities was seen across sectors but Sophos experts expect exploits to climb again.
-
-Exposed applications and systems were the most common environment where these attacks started (34%), followed by user devices (32%).
-
-65% of manufacturing and production victims said their ransomware attack was also their most significant identity attack, close to the 67% cross-sector rate featured in our State of Identity Security 2026 report earlier in the year.
-
-The sector least likely to blame its security tools
-
-Only 25% of manufacturing and production victims said their cybersecurity products and services could not stop the attack. That was the lowest share of any sector, down from 33% in 2025.
-
-Human error was the sector’s most common operational root cause. 39% said their team made a mistake or failed to follow processes properly, which was above the 35% cross-sector rate. Known and unknown security gaps followed closely at 37% each.
-
-Encryption rose as backups lagged
-
-51% of attacks on manufacturing and production succeeded in encrypting data, up from 40% in 2025 but still below the 56% cross-sector rate. Attacks that encrypted data and also stole it rose slightly to 17%. That raises the stakes for manufacturing and production organizations, which often hold valuable intellectual property.
-
-57% restored data from backups, the third-lowest rate of any sector (66% across all sectors). Only 20% of manufacturing and production organizations used more than one method to get their data back, the second-lowest rate of any sector. However, fewer paid to recover data: 43%, down from 51% in 2025.
-
-Manufacturing and production reduced payments down from the initial demand further than any other sector
-
-The median ransom demand for manufacturing and production was $585,000, down from $1.25 million in 2025 and below the $698,000 cross-sector median. The average (mean) demand was $3.38 million, which was above the $3.13 million cross-sector average. That average does not include outlier ransoms of $40 million or more.
-
-The median ransom payment also fell, to $579,250 from $1.03 million last year. 75% of manufacturing and production organizations that paid a ransom paid less than the initial demand, the highest rate of any sector and well above the 51% cross-sector rate. The median payment was 67% of the original demand, the deepest reduction of any sector.
-
-The report reveals the median amount of money manufacturing and production negotiated off their ransoms. Only one other sector had a larger absolute dollar reduction.
-
-Recovery costs stayed low, but stress ran high
-
-The average (mean) cost to recover from an attack, excluding any ransom paid, was $1.25 million, the lowest of any sector. The cross-sector average was $1.7 million.
-
-Recovery was also faster than average at 2.49 weeks, compared with 2.80 weeks across all sectors. But 47% of IT and cybersecurity teams reported more anxiety or stress about future attacks, versus 41% across all sectors.
-
-Early warnings did not stop encryption
-
-Almost all manufacturing and production victims of credential-based attacks had MFA enabled (97%), yet 57% still had data encrypted. Only 36% used passkeys, versus 51% across all sectors.
-
-Firewalls flagged 66% of attacks before the ransomware deployed. Even with that early warning, victims were encrypted 47% of the time.
-
-Controls in manufacturing and production are collecting the right signals, but they’re not connecting deeply enough with other tools to respond together. One of the report’s key recommendations is to adopt a defense system posture where identity, email, endpoint, and network controls respond as one.
-
-Read the report
-
-Manufacturing and production organizations are reducing ransoms at a higher rate than any other sector relative to demands. But more attacks are reaching encryption, and identity remains the main way in. Extending phishing-resistant MFA and connecting existing defenses are the highest-leverage places for manufacturing and production to invest.
-
-Download the free report for the full findings, sector comparisons, and recommendations."
 4ac5f63540a0,f653dee337ce,2026-12-10 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"December 10, 2026",https://docs.taegis.secureworks.com/release/notes/#3931-december-10-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
 
 3.9.27 (November 5, 2026)🔗
@@ -936,6 +888,56 @@ Detection Flow Widget: The Tenant and Tenant ID columns in the expanded view of 
 Features
 
 Sophos Endpoint Agent: Sophos Agent for macOS is now available for all XDR tenants. For more information, see So [truncated for CSV - full text is in the JSON export]"
+2b658be8dad2,2b658be8dad2,2026-12-10 00:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Sophos Blogs,Endpoint Security; Identity Security Posture Management; Email and Collaboration Security; Vulnerability Management,Article,The State of Ransomware in Manufacturing and Production 2026,https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-manufacturing-and-production-2026,"Identity-based attacks rebounded as exploits fell Identity-based vectors, including malicious email, phishing, compromised credentials, and brute force attacks, initiated 77% of...","Identity-based attacks rebounded as exploits fell
+
+Identity-based vectors, including malicious email, phishing, compromised credentials, and brute force attacks, initiated 77% of attacks on manufacturing and production organizations, up from 66% in 2025. That ended two straight years of decline.
+
+Malicious email was the top technical root cause at 27%, followed by compromised credentials (23%). Exploited vulnerabilities fell to 21% from 32% last year, the sector’s lowest rate in four years. This downward trend in exploited vulnerabilities was seen across sectors but Sophos experts expect exploits to climb again.
+
+Exposed applications and systems were the most common environment where these attacks started (34%), followed by user devices (32%).
+
+65% of manufacturing and production victims said their ransomware attack was also their most significant identity attack, close to the 67% cross-sector rate featured in our State of Identity Security 2026 report earlier in the year.
+
+The sector least likely to blame its security tools
+
+Only 25% of manufacturing and production victims said their cybersecurity products and services could not stop the attack. That was the lowest share of any sector, down from 33% in 2025.
+
+Human error was the sector’s most common operational root cause. 39% said their team made a mistake or failed to follow processes properly, which was above the 35% cross-sector rate. Known and unknown security gaps followed closely at 37% each.
+
+Encryption rose as backups lagged
+
+51% of attacks on manufacturing and production succeeded in encrypting data, up from 40% in 2025 but still below the 56% cross-sector rate. Attacks that encrypted data and also stole it rose slightly to 17%. That raises the stakes for manufacturing and production organizations, which often hold valuable intellectual property.
+
+57% restored data from backups, the third-lowest rate of any sector (66% across all sectors). Only 20% of manufacturing and production organizations used more than one method to get their data back, the second-lowest rate of any sector. However, fewer paid to recover data: 43%, down from 51% in 2025.
+
+Manufacturing and production reduced payments down from the initial demand further than any other sector
+
+The median ransom demand for manufacturing and production was $585,000, down from $1.25 million in 2025 and below the $698,000 cross-sector median. The average (mean) demand was $3.38 million, which was above the $3.13 million cross-sector average. That average does not include outlier ransoms of $40 million or more.
+
+The median ransom payment also fell, to $579,250 from $1.03 million last year. 75% of manufacturing and production organizations that paid a ransom paid less than the initial demand, the highest rate of any sector and well above the 51% cross-sector rate. The median payment was 67% of the original demand, the deepest reduction of any sector.
+
+The report reveals the median amount of money manufacturing and production negotiated off their ransoms. Only one other sector had a larger absolute dollar reduction.
+
+Recovery costs stayed low, but stress ran high
+
+The average (mean) cost to recover from an attack, excluding any ransom paid, was $1.25 million, the lowest of any sector. The cross-sector average was $1.7 million.
+
+Recovery was also faster than average at 2.49 weeks, compared with 2.80 weeks across all sectors. But 47% of IT and cybersecurity teams reported more anxiety or stress about future attacks, versus 41% across all sectors.
+
+Early warnings did not stop encryption
+
+Almost all manufacturing and production victims of credential-based attacks had MFA enabled (97%), yet 57% still had data encrypted. Only 36% used passkeys, versus 51% across all sectors.
+
+Firewalls flagged 66% of attacks before the ransomware deployed. Even with that early warning, victims were encrypted 47% of the time.
+
+Controls in manufacturing and production are collecting the right signals, but they’re not connecting deeply enough with other tools to respond together. One of the report’s key recommendations is to adopt a defense system posture where identity, email, endpoint, and network controls respond as one.
+
+Read the report
+
+Manufacturing and production organizations are reducing ransoms at a higher rate than any other sector relative to demands. But more attacks are reaching encryption, and identity remains the main way in. Extending phishing-resistant MFA and connecting existing defenses are the highest-leverage places for manufacturing and production to invest.
+
+Download the free report for the full findings, sector comparisons, and recommendations."
+b9bd8553771e,b9bd8553771e,2026-12-09 12:42 UTC,Business & Industry News,Secureworks,Google News: WWT,N/A,Article,"TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",https://news.google.com/rss/articles/CBMiigJBVV95cUxQX181cDZjcFhTUVVkaGtrOHlHUEhGcVlfLWJ5NlJIc29UN2xlUDBJbHBTdUJkU0ZzcXNGbHdkNzJqZ1l4NmZWVkxjeXlUQXBPQkJiajctZEpGU0toQXZINnpWRUt6bTZER3JjZVpEem1DSXRWeHRwWWxzTGZCUFp6ZHE0eGNlSl96b3FNVk1PUFpBRGhuazFjV2xvUGRjREdIc2k2c201LUZLRWlSVnZUQnVpMlcxQWpraFotbUdQakYxVGlSbzB6WS1MYXhKc3BiUDd3d1lqVkdqYjVmYmFPbGdYNmNDQkVQclI1Y3FNVmduSm1QcUtHM2lRU1Q1NFJURnVjeUhkTzUyZw?oc=5,,
 f1d72bb18d27,f1d72bb18d27,2026-12-07 18:20 UTC,"Policy, Legal & Compliance",Secureworks,Dark Reading,Compliance Management,Article,Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk,https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk,,
 378e098eb565,378e098eb565,2026-12-02 12:00 UTC,Vulnerabilities & Patching,Secureworks,CISA Advisories,Other/General,Article,Defense Critical Infrastructure Community Coordination Guide,https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide,"Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated...","Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.
 
