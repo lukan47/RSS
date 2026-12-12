@@ -246,21 +246,6 @@ A day later, Microsoft said Edge would follow Chrome's March 15 cut-off, includi
 No browser maker said P-256 was broken, and neither their posts nor the joint statement named the algorithm the AI discoveries affected.
 
 NIST said it would soon publish a revised, tougher timeline for retiring quantum-vulnerable algorithms."
-6bcdb03bb36a,6bcdb03bb36a,2026-12-07 00:00 UTC,Vulnerabilities & Patching,Anthropic,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1197: Octopus Deploy ValidateCredentials Server-Side Request Forgery Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1197/,Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy,"Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the ValidateCredentials method. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this vulnerability to disclose information in the context of the service account.
-
-Additional Details
-
-Octopus has issued an update to correct this vulnerability. More details can be found at: https://advisories.octopus.com/post/2026/sa2026-31/
-
-Disclosure Timeline
-
-2026-11-07 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory"
 6212e03311d3,6212e03311d3,2026-12-07 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,How Anthropic's engineers turn ideas into AI agents,https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents,"These include gaps in data access, a moving acceptance bar, and a first security review the week before go-live","In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments. In this article, we share the process we run with customers to take a single agent from an idea to production. Our goal is to enable enterprises to run this process with their own technical and business teams.
 
 Today, an enterprise team can build a working agent prototype in days. In our experience, getting that prototype into production takes much longer, especially in regulated industries, and most of that time goes to the work around the agent rather than the agent itself. For example, the working team needs:

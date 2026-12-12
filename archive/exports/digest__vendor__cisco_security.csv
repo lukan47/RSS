@@ -166,8 +166,6 @@ Snort2: 67595, 67594, 67593
 Snort3: 301788, 301787, 301786, 67594, 67593
 
 Splunk customers can refer to Splunk’s ES Content Updates (ESCU) pre-packaged security content for detections against high-profile vulnerabilities. Existing detections from Splunk cover suspicious indicators and post-exploitation scenarios such as arbitrary command execution or processes and web or application servers spawning shells."
-885ce21a3216,885ce21a3216,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco is a 2026 Inc. Best in Business,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss,,
-cc659c38d0a0,cc659c38d0a0,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Liz named an Inc. Business Leader,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss,,
 daeab84eec6d,daeab84eec6d,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Network Security,Article,Stellar talent and a world-class network at the Brooklyn Paramount,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/stellar-talent-and-a-world-class-network-at-the-brooklyn-paramount.html?source=rss,"In the Brooklyn Paramount, that meant rethinking the entire technology foundation","The Brooklyn Paramount was rocking last month, as Sting ran through a rousing mix of Police hits and solo gems. But it takes more than an 18-time Grammy winner and spellbound fans to make a spectacular night of entertainment.
 
 In the Brooklyn Paramount, that meant rethinking the entire technology foundation. And doing it with respect for a 1928 venue so iconic that even Sting expressed awe as he gazed up at the soaring eight-story high-ceiling and dazzling Art Deco décor — from a stage that once welcomed his own heroes, including Ella Fitzgerald, Miles Davis, and Buddy Holly.
@@ -211,6 +209,8 @@ It all comes down to a partnership that continues to expand, encompassing venues
 As Sting and his stellar band tore through hit after hit — including “Message in a Bottle,” “Every Breath You Take,” “An Englishman in New York,” and “Fields of Gold” — it seemed as if the entire crowd was recording videos at once.
 
 Invisible to all, the network made it possible."
+885ce21a3216,885ce21a3216,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco is a 2026 Inc. Best in Business,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss,,
+cc659c38d0a0,cc659c38d0a0,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Liz named an Inc. Business Leader,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss,,
 aa5304368e24,aa5304368e24,2026-12-08 21:47 UTC,Vulnerabilities & Patching,Cisco Security,Talos Intelligence,Vulnerability Management; Server & Workload Protection,Article,Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities,https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/,"Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as...","Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as ""critical.""
 
 Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.
@@ -1599,7 +1599,6 @@ Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or
 About OpenAI
 
 OpenAI is an AI research and deployment company with a mission to ensure that artificial general intelligence benefits all of humanity. We work toward that mission by developing more capable AI systems and making them available through products like ChatGPT and our API. People use these tools to learn, create and solve problems, while businesses and developers use them to build products and improve how they work."
-d3c1d541604a,d3c1d541604a,2026-11-23 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security,Article,"Cisco, OpenAI Launch Project to Safeguard Agentic AI",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-openai-launch-project-to-safeguard-agentic-ai.html?source=rss,,
 b3c1f5b57c95,b3c1f5b57c95,2026-11-23 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,From One Textbook to Eight CCIEs,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/from-one-textbook-to-eight-ccies.html?source=rss,If you had told me back then that I would one day hold eight Cisco Certified Internetwork Expert (CCIE) certifications — spanning every active domain Cisco offers — and lead...,"Growing up in Assam, a beautiful state in the northeastern part of India, I was never what you would call a stellar student. In fact, during my early school days, I often considered myself the opposite.
 
 If you had told me back then that I would one day hold eight Cisco Certified Internetwork Expert (CCIE) certifications — spanning every active domain Cisco offers — and lead data center education at Cisco, I would have found it impossible to believe.
@@ -1657,6 +1656,7 @@ Cisco Data Center Fundamentals
 CCNP and CCIE Data Center Core DCCOR 350-601 Official Cert Guide
 
 CCNP Data Center Certification"
+d3c1d541604a,d3c1d541604a,2026-11-23 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security,Article,"Cisco, OpenAI Launch Project to Safeguard Agentic AI",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-openai-launch-project-to-safeguard-agentic-ai.html?source=rss,,
 111f30e53c68,111f30e53c68,2026-11-19 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,Vulnerability Management; Server & Workload Protection,Article,"The internet needs a nap (and you do, too)",https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/,"A vulnerability is not an outage, and an outage is not automatically an attack","“Not everything that is faced can be changed; but nothing can be changed until it is faced.” — James Baldwin
 
 Welcome to this week’s edition of the Threat Source newsletter. I had planned to write about one thing. The week, apparently, had other plans.

@@ -554,48 +554,6 @@ Finding exposed TeamViewer clients with Risk Management, Live Search and Histori
 Bitdefender managed detection and response (MDR) uses software inventory data to scope its hunting campaigns, so keep inventory current in GravityZone and in customer questionnaires for MDR Plus customers. MDR is also monitoring for unexpected processes launched from TeamViewer.exe, as well as common attacker behaviors that occur post-exploit, regardless of the technique used.
 
 Detection and prevention: We do not claim that any GravityZone layer blocks exploitation of this flaw, because the mechanism is not public and we have not tested against it. What we can say is how the relevant layer works. Advanced Threat Control (ATC), part of Process Protection, judges what a process does, not whether the program is trusted. Remote code execution through TeamViewer typically means TeamViewer would launch another process on the machine. TeamViewer itself is a trusted program and not the malicious one, so a signature scan has nothing to flag; however, ATC evaluates the process it launches and what that process does. In cases like this, where a trusted process could be used for remote code execution, ATC is typically what we monitor most closely, and it gives us early warning signs, even for true zero-days."
-137a99ace5de,137a99ace5de,2026-12-07 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security; Identity Security Posture Management,Article,ZDI-26-1200: InfiniFlow RAGFlow Sandbox Executor Manager Missing Authentication Remote Code Execution Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1200/,Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow,"Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the sandbox executor manager service. The issue results from the lack of authentication prior to allowing access to functionality. An attacker can leverage this vulnerability to execute code in the context of the service account.
-
-Additional Details
-
-RAGFlow has issued an update to correct this vulnerability. More details can be found at: https://github.com/infiniflow/ragflow/pull/18703
-
-Disclosure Timeline
-
-2026-06-26 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Taha Siddiqi (@_atomiz_) of TrendAI Research"
-40d5a9f7bef1,40d5a9f7bef1,2026-12-07 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security; Identity Security Posture Management,Article,ZDI-26-1195: LangGenius Dify Sandbox Service Hard-Coded Credentials Remote Code Execution Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1195/,Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify,"Vulnerability Details
-
-This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the configuration of the sandbox service. The issue results from the use of hard-coded credentials. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of the service account.
-
-Additional Details
-
-LangGenius has issued an update to correct this vulnerability. More details can be found at: https://nvd.nist.gov/vuln/detail/cve-2026-123135
-
-Disclosure Timeline
-
-2026-08-07 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory
-
-2026-12-07 - Advisory Updated
-
-Credit
-
-Taha Siddiqi (@_atomiz_) of TrendAI Research"
 667fe2bb4033,667fe2bb4033,2026-12-03 15:47 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Bitdefender Business Insights,Endpoint Security; Threat Intelligence,Article,When Trusted Tools Become Attacker Tools: What 8.4 Million Security Events Reveal,https://businessinsights.bitdefender.com/how-trusted-tools-abused-by-cyber-threat-actors,"The report explores the scope and scale of the attacker switch from malware to trusted tools, and which behaviors defenders should watch for","New research reveals that cyber threat actors leveraged legitimate IT tools against more than 1-in-7 organizations during a 2026 analysis. This is a key finding in The Use & Abuse of Trusted Tools, a joint report from Cyentia Institute and Bitdefender.
 
 The report explores the scope and scale of the attacker switch from malware to trusted tools, and which behaviors defenders should watch for. What a tool does, in context, often reveals weaponized use of legitimate tools.
@@ -818,71 +776,6 @@ If you're curious about the Bitdefender approach our team developed, you can lea
 
 GravityZone AI Visibility and Control"
 cd5fbe1bbc69,cd5fbe1bbc69,2026-11-25 08:00 UTC,General Security News,Bitdefender,Google News: WWT,N/A,Article,"In a post-Mythos world, technology partners must sell trust, not boxes",https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0xJZGZHVW9oS2lMa2JsWE1HbUNHZld2WUw3UEY2OFBmeXVzMWNXT2FYcXlTVmVSSW81a0ZxbHVBRW53MFFUc2RpaFZPZFdyRzdWRWt5SFptNkljcEhWNzRtaW5BRDB2bE5kUlItdE53c3NWOTlYaVN6WmpZeUlwNzMxakV2THRIbFYxNlBhQ1M5NFFIaXM3V1Z0Tm9VTVdiSFp2UXRnTG4?oc=5,,
-6f9359ef47f1,6f9359ef47f1,2026-11-24 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security,Article,ZDI-26-1120: (Pwn2Own) LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1120/,Vulnerability Details This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio,"Vulnerability Details
-
-This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability.
-
-The specific flaw exists within the plugin sandbox. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute arbitrary code in the context of the service account.
-
-Additional Details
-
-Fixed in LM Studio 0.4.16 https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.16
-
-Disclosure Timeline
-
-2026-06-02 - Vulnerability reported to vendor
-
-2026-11-24 - Coordinated public release of advisory
-
-2026-11-24 - Advisory Updated
-
-Credit
-
-Billy (@st424204), Pan Zhenpeng(@Peterpan980927), Weiming Shi (@bestswngs) of STARLabs SG (@starlabs_sg)"
-0cc3ac8c7491,0cc3ac8c7491,2026-11-24 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1114: (Pwn2Own) ChargePoint Home Flex busybox Unnecessary Privileges Local Privilege Escalation Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1114/,An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability,"Vulnerability Details
-
-This vulnerability allows local attackers to escalate privileges on affected installations of ChargePoint Home Flex EV chargers. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
-
-The specific flaw exists within the busybox binary. The issue results from the setuid flag being set. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
-
-Additional Details
-
-Fixed in Home Flex firmware version: 2024.02.00.259-alpha
-
-Disclosure Timeline
-
-2026-03-19 - Vulnerability reported to vendor
-
-2026-11-24 - Coordinated public release of advisory
-
-2026-11-24 - Advisory Updated
-
-Credit
-
-Sina Kheirkhah (@SinSinology) of Summoning Team (@SummoningTeam)"
-d3b3d813a651,d3b3d813a651,2026-11-24 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1069: (0Day) BusyBox ftpd Directory Traversal Arbitrary File Read and Write Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1069/,Vulnerability Details This vulnerability allows remote attackers to create or delete arbitrary files or disclose sensitive information on affected installations of BusyBox,"Vulnerability Details
-
-This vulnerability allows remote attackers to create or delete arbitrary files or disclose sensitive information on affected installations of BusyBox. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the ftpd service, which listens on TCP port 21 by default. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to create or delete files or disclose information in the context of the service account.
-
-Additional Details
-
-07/31/25 - ZDI reported the vulnerability to the maintainer11/10/25 - ZDI asked for updates12/10/25 - ZDI asked for updates11/09/26 - ZDI notified the vendor of the intention to publish the cases as 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2025-07-31 - Vulnerability reported to vendor
-
-2026-11-24 - Coordinated public release of advisory
-
-2026-11-24 - Advisory Updated
-
-Credit
-
-Ryota Shiga (GMO Flatt Security Inc.) with takumi-san.ai"
 61d2e3cf5341,61d2e3cf5341,2026-11-23 09:30 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Infosecurity Magazine,Threat Intelligence; Endpoint Security; Identity Security Posture Management,Article,Badbox Returns to Spread Ad Fraud and Proxyjacking Payloads,https://www.infosecurity-magazine.com/news/badbox-spread-ad-fraud/,"These networks route internet traffic through regular consumer devices and are often abused by threat actors for account takeover, brute-force attacks, malware distribution, and...","Security researchers say they have uncovered what may be the largest ad fraud operation ever discovered by bid volume.
 
 Human’s Satori Threat Intelligence and Research Team claimed Badbox 3.0 accounted for 40 billion bid requests per day at its height, more than three times the previous record holder VastFlux.

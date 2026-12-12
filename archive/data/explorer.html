@@ -163,6 +163,24 @@
   .mods { font-size: .7rem; color: #7d8299; line-height: 1.4; margin-top: 6px; }
   .ctx { font-size: .78rem; color: #8a8fa3; line-height: 1.45; margin-top: 8px; padding-top: 8px; border-top: 1px solid #242736; }
   #more { display: block; margin: 8px 24px 40px; }
+  #layout-wrap { display: inline-flex; align-items: flex-end; gap: 8px; }
+  #layout-wrap[hidden] { display: none; }
+  main.as-table { max-width: none; }
+  table.al { width: 100%; min-width: 1100px; border-collapse: separate; border-spacing: 0; background: #1a1d27; border-radius: 7px; margin-top: 12px; }
+  .al th { position: sticky; top: 0; z-index: 2; background: #171a26; text-align: left; font-size: .66rem; text-transform: uppercase;
+           letter-spacing: .06em; color: #8a8fa3; font-weight: 700; padding: 9px 12px; border-bottom: 1px solid #2a2d3e; }
+  .al td { padding: 9px 12px; border-bottom: 1px solid #242736; vertical-align: top; font-size: .8rem; }
+  .al tr:hover td { background: #1f2231; }
+  .al th:nth-child(1) { width: 130px; }
+  .al th:nth-child(2) { width: 150px; }
+  .al th:nth-child(4) { width: 200px; }
+  .al th:nth-child(5) { width: 170px; }
+  .al .al-date { color: #8a8fa3; font-size: .72rem; line-height: 1.5; white-space: nowrap; }
+  .al .al-date time { display: block; }
+  .al .al-date .card-details { margin-top: 6px; display: inline-block; }
+  .al .al-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .al .mods { margin: 0; }
+  .al .ctx { margin: 0; padding: 0; border: 0; }
   @media (max-width: 640px) {
     .topbar, .filters, #status { padding-left: 16px; padding-right: 16px; }
     main { padding: 0 16px 24px; }
@@ -226,6 +244,13 @@
     <button type="button" id="view-baseline" aria-pressed="false">Baseline</button>
     <button type="button" id="view-roadmap" aria-pressed="false">Roadmap</button>
   </div>
+  <span id="layout-wrap">
+    <label class="field">Layout</label>
+    <div class="seg" role="group" aria-label="Show articles as cards or as a table">
+      <button type="button" id="layout-cards" aria-pressed="true">Cards</button>
+      <button type="button" id="layout-table" aria-pressed="false">Table</button>
+    </div>
+  </span>
   <span id="roadmap-options" hidden>
     <label class="field">Kind
       <select id="rm-kind">
@@ -591,14 +616,26 @@
 <script>
 (function () {
   'use strict';
-  var COLORS = {"Vulnerabilities & Patching": "#DA291C", "Attacks, Breaches & Threat Intel": "#e67e22", "Business & Industry News": "#3498db", "Policy, Legal & Compliance": "#8e6bd6", "Product & Roadmap": "#1abc9c", "General Security News": "#95a5a6", "TrendAI": "#DA291C", "CrowdStrike": "#e67e22", "Palo Alto Networks": "#00b4d8", "Fortinet": "#c0392b", "SentinelOne": "#8e44ad", "Microsoft Security": "#0078d4", "Mandiant": "#e74c3c", "Sophos": "#2980b9", "ESET": "#00a9e0", "Bitdefender": "#ed1c24", "Check Point": "#27ae60", "Recorded Future": "#16a085", "Cisco Security": "#1ba0d7", "Wiz": "#4fc3f7", "Orca Security": "#0288d1", "Trellix": "#7cb342", "Darktrace": "#37474f", "ExtraHop": "#f4511e", "Vectra AI": "#6a1b9a", "Proofpoint": "#0277bd", "Broadcom / Symantec": "#fdd835", "Kaspersky": "#006d5b", "Cybereason": "#e91e63", "Barracuda": "#e65100", "Falco / Sysdig": "#00acc1", "Okta": "#00297a", "CyberArk": "#cb2d3e", "BeyondTrust": "#f57c00", "Delinea": "#e91e8c", "IBM Security": "#1f70c1", "Elastic Security": "#f04e98", "Rubrik": "#ffb900", "Arctic Wolf": "#1a73e8", "Abnormal Security": "#00c2a8", "Huntress": "#e84545", "Lacework": "#5c2d91", "Aqua Security": "#00adef", "Snyk": "#4c4a73", "Rapid7": "#e67e22", "Tenable": "#9b59b6", "Qualys": "#1abc9c", "Zscaler": "#f1c40f", "Netskope": "#0aa5a8", "Cato Networks": "#5b6ef5", "Dragos": "#ff6f00", "Claroty": "#009688", "WithSecure": "#ff4a3d", "Secureworks": "#b71c1c", "Blackberry / Cylance": "#00a94f", "1Password": "#0572ec", "Akamai Technologies": "#0099cc", "Armis": "#d6336c", "Automox": "#f26522", "Bitwarden": "#175ddc", "Checkmarx": "#54b848", "Cloudflare": "#f6821f", "Cohesity": "#6cc24a", "F5": "#e4002b", "Flashpoint": "#005eb8", "Forescout": "#ef4136", "Juniper Networks": "#84b135", "Mimecast": "#e8590c", "Nozomi Networks": "#00a3e0", "Ping Identity": "#b3282d", "Splunk": "#65a637", "Varonis": "#0d9bd7", "Veracode": "#00b0b9", "LevelBlue": "#0b6fb8", "Optiv": "#e2231a", "GuidePoint Security": "#f58220", "WWT": "#d50032", "SonicWall": "#ff6a13", "Booz Allen Hamilton": "#b52025", "Accenture": "#a100ff", "Deloitte": "#86bc25", "PwC": "#e0301e", "EY": "#ffe600", "KPMG": "#00338d", "McKinsey": "#2251ff", "BCG Platinion": "#197a56", "NCC Group": "#00a1e0", "Kudelski Security": "#005baa", "Echelon Cyber": "#3f8f9a", "Macnica": "#e60012", "Anthropic": "#d97757", "Alert Logic": "#ff8f00", "No Specific Vendor": "#95a5a6"};
+  var COLORS = {"Vulnerabilities & Patching": "#DA291C", "Attacks, Breaches & Threat Intel": "#e67e22", "Business & Industry News": "#3498db", "Policy, Legal & Compliance": "#8e6bd6", "Product & Roadmap": "#1abc9c", "Pricing & Licensing": "#e0a800", "General Security News": "#95a5a6", "TrendAI": "#DA291C", "CrowdStrike": "#e67e22", "Palo Alto Networks": "#00b4d8", "Fortinet": "#c0392b", "SentinelOne": "#8e44ad", "Microsoft Security": "#0078d4", "Mandiant": "#e74c3c", "Sophos": "#2980b9", "ESET": "#00a9e0", "Bitdefender": "#ed1c24", "Check Point": "#27ae60", "Recorded Future": "#16a085", "Cisco Security": "#1ba0d7", "Wiz": "#4fc3f7", "Orca Security": "#0288d1", "Trellix": "#7cb342", "Darktrace": "#37474f", "ExtraHop": "#f4511e", "Vectra AI": "#6a1b9a", "Proofpoint": "#0277bd", "Broadcom / Symantec": "#fdd835", "Kaspersky": "#006d5b", "Cybereason": "#e91e63", "Barracuda": "#e65100", "Falco / Sysdig": "#00acc1", "Okta": "#00297a", "CyberArk": "#cb2d3e", "BeyondTrust": "#f57c00", "Delinea": "#e91e8c", "IBM Security": "#1f70c1", "Elastic Security": "#f04e98", "Rubrik": "#ffb900", "Arctic Wolf": "#1a73e8", "Abnormal Security": "#00c2a8", "Huntress": "#e84545", "Lacework": "#5c2d91", "Aqua Security": "#00adef", "Snyk": "#4c4a73", "Rapid7": "#e67e22", "Tenable": "#9b59b6", "Qualys": "#1abc9c", "Zscaler": "#f1c40f", "Netskope": "#0aa5a8", "Cato Networks": "#5b6ef5", "Dragos": "#ff6f00", "Claroty": "#009688", "WithSecure": "#ff4a3d", "Secureworks": "#b71c1c", "Blackberry / Cylance": "#00a94f", "1Password": "#0572ec", "Akamai Technologies": "#0099cc", "Armis": "#d6336c", "Automox": "#f26522", "Bitwarden": "#175ddc", "Checkmarx": "#54b848", "Cloudflare": "#f6821f", "Cohesity": "#6cc24a", "F5": "#e4002b", "Flashpoint": "#005eb8", "Forescout": "#ef4136", "Juniper Networks": "#84b135", "Mimecast": "#e8590c", "Nozomi Networks": "#00a3e0", "Ping Identity": "#b3282d", "Splunk": "#65a637", "Varonis": "#0d9bd7", "Veracode": "#00b0b9", "LevelBlue": "#0b6fb8", "Optiv": "#e2231a", "GuidePoint Security": "#f58220", "WWT": "#d50032", "SonicWall": "#ff6a13", "Booz Allen Hamilton": "#b52025", "Accenture": "#a100ff", "Deloitte": "#86bc25", "PwC": "#e0301e", "EY": "#ffe600", "KPMG": "#00338d", "McKinsey": "#2251ff", "BCG Platinion": "#197a56", "NCC Group": "#00a1e0", "Kudelski Security": "#005baa", "Echelon Cyber": "#3f8f9a", "Macnica": "#e60012", "Anthropic": "#d97757", "Alert Logic": "#ff8f00", "No Specific Vendor": "#95a5a6"};
   var NO_VENDOR = "No Specific Vendor";
-  var VENDOR_NAMES = ["No Specific Vendor", "1Password", "Abnormal Security", "Accenture", "Akamai Technologies", "Alert Logic", "Anthropic", "Aqua Security", "Arctic Wolf", "Armis", "Automox", "Barracuda", "BCG Platinion", "BeyondTrust", "Bitdefender", "Bitwarden", "Blackberry / Cylance", "Booz Allen Hamilton", "Broadcom / Symantec", "Cato Networks", "Check Point", "Checkmarx", "Cisco Security", "Claroty", "Cloudflare", "Cohesity", "CrowdStrike", "CyberArk", "Cybereason", "Darktrace", "Delinea", "Deloitte", "Dragos", "Echelon Cyber", "Elastic Security", "ESET", "ExtraHop", "EY", "F5", "Falco / Sysdig", "Flashpoint", "Forescout", "Fortinet", "GuidePoint Security", "Huntress", "IBM Security", "Juniper Networks", "Kaspersky", "KPMG", "Kudelski Security", "Lacework", "LevelBlue", "Macnica", "Mandiant", "McKinsey", "Microsoft Security", "Mimecast", "NCC Group", "Netskope", "Nozomi Networks", "Okta", "Optiv", "Orca Security", "Palo Alto Networks", "Ping Identity", "Proofpoint", "PwC", "Qualys", "Rapid7", "Recorded Future", "Rubrik", "Secureworks", "SentinelOne", "Snyk", "SonicWall", "Sophos", "Splunk", "Tenable", "Trellix", "TrendAI", "Varonis", "Vectra AI", "Veracode", "WithSecure", "Wiz", "WWT", "Zscaler"], CATEGORY_NAMES = ["Vulnerabilities & Patching", "Attacks, Breaches & Threat Intel", "Business & Industry News", "Policy, Legal & Compliance", "Product & Roadmap", "General Security News"];
+  var VENDOR_NAMES = ["No Specific Vendor", "1Password", "Abnormal Security", "Accenture", "Akamai Technologies", "Alert Logic", "Anthropic", "Aqua Security", "Arctic Wolf", "Armis", "Automox", "Barracuda", "BCG Platinion", "BeyondTrust", "Bitdefender", "Bitwarden", "Blackberry / Cylance", "Booz Allen Hamilton", "Broadcom / Symantec", "Cato Networks", "Check Point", "Checkmarx", "Cisco Security", "Claroty", "Cloudflare", "Cohesity", "CrowdStrike", "CyberArk", "Cybereason", "Darktrace", "Delinea", "Deloitte", "Dragos", "Echelon Cyber", "Elastic Security", "ESET", "ExtraHop", "EY", "F5", "Falco / Sysdig", "Flashpoint", "Forescout", "Fortinet", "GuidePoint Security", "Huntress", "IBM Security", "Juniper Networks", "Kaspersky", "KPMG", "Kudelski Security", "Lacework", "LevelBlue", "Macnica", "Mandiant", "McKinsey", "Microsoft Security", "Mimecast", "NCC Group", "Netskope", "Nozomi Networks", "Okta", "Optiv", "Orca Security", "Palo Alto Networks", "Ping Identity", "Proofpoint", "PwC", "Qualys", "Rapid7", "Recorded Future", "Rubrik", "Secureworks", "SentinelOne", "Snyk", "SonicWall", "Sophos", "Splunk", "Tenable", "Trellix", "TrendAI", "Varonis", "Vectra AI", "Veracode", "WithSecure", "Wiz", "WWT", "Zscaler"], CATEGORY_NAMES = ["Vulnerabilities & Patching", "Attacks, Breaches & Threat Intel", "Business & Industry News", "Policy, Legal & Compliance", "Product & Roadmap", "Pricing & Licensing", "General Security News"];
   var POD_ICON = '<svg class="pod-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>';
   var PAGE = 100, CSV_CELL_LIMIT = 32000;
   var $ = function (id) { return document.getElementById(id); };
   var all = [], rows = [], shown = 0, lastDay = null, dayCounts = {}, view = 'articles', topics = [], byStory = {};
   var ROADMAP_CAT = 'Product & Roadmap', watchlist = { vendors: [], keywords: [] }, roadmapRows = [];
+
+  // Layout of the Articles view: 'cards' (grouped by day) or 'table' (one row per article). Shared with the dashboard's setting.
+  var layout = 'cards';
+  try { if (localStorage.getItem('ciLayout') === 'table') layout = 'table'; } catch (e) {}
+  function paintLayout() {
+    ['cards', 'table'].forEach(function (m) { $('layout-' + m).setAttribute('aria-pressed', layout === m ? 'true' : 'false'); });
+  }
+  function setLayout(mode) {
+    layout = mode === 'table' ? 'table' : 'cards';
+    try { localStorage.setItem('ciLayout', layout === 'table' ? 'table' : ''); } catch (e) {}
+    paintLayout();
+  }
 
   // Watchlist (watchlist.json at the site root): a vendor, or a keyword in the title ("~word" matches whole words only)
   function watchActive() { return watchlist.vendors.length > 0 || watchlist.keywords.length > 0; }
@@ -635,6 +672,7 @@
   }
 
   function applyFilters() {
+    $('list').classList.toggle('as-table', view === 'articles' && layout === 'table');
     var r = range(), cat = view === 'roadmap' ? '' : $('category').value, vend = $('vendor').value, mod = $('module').value, src = $('source').value, q = $('q').value.trim().toLowerCase();
     var type = $('type').value, watchOnly = $('watch').checked;
     var pass = function (a, usePeriod) {
@@ -1051,6 +1089,7 @@
     var list = $('list'), topicsView = view === 'topics', items = topicsView ? topics : rows, end = Math.min(shown + PAGE, items.length);
     for (; shown < end; shown++) {
       if (topicsView) { list.appendChild(buildTopicItem(items[shown])); continue; }
+      if (layout === 'table') { appendRow(items[shown]); continue; }
       var a = items[shown], day = a.date ? a.date.slice(0, 10) : 'undated';
       if (day !== lastDay) {
         var h = document.createElement('h2'); h.className = 'day'; h.textContent = dayLabel(day);
@@ -1061,6 +1100,44 @@
     }
     $('more').hidden = shown >= items.length;
     $('more').textContent = 'Show more (' + (items.length - shown).toLocaleString() + ' remaining)';
+  }
+
+  // Table layout: the same details as a card, one column each. Rows go into one table, so "Show more" keeps adding to it.
+  function appendRow(a) {
+    var list = $('list'), body = list.querySelector('table.al tbody');
+    if (!body) {
+      var table = document.createElement('table'); table.className = 'al';
+      table.innerHTML = '<thead><tr><th>Date</th><th>Source</th><th>Article</th><th>Category / Vendor</th><th>Modules</th><th>Summary</th></tr></thead><tbody></tbody>';
+      list.appendChild(table); body = table.tBodies[0];
+    }
+    var tr = document.createElement('tr');
+    function cell(cls) { var td = document.createElement('td'); if (cls) td.className = cls; tr.appendChild(td); return td; }
+
+    var dt = cell('al-date');
+    var day = document.createElement('div'); day.textContent = a.date ? a.date.slice(0, 10) : 'Undated'; dt.appendChild(day);
+    if (a.date) { var tm = document.createElement('time'); tm.textContent = a.date.slice(11, 16) + ' UTC'; dt.appendChild(tm); }
+    var why = watchReason(a);
+    if (why) { var star = document.createElement('span'); star.className = 'star'; star.title = 'Watchlist: ' + why; star.textContent = '\u2605'; dt.appendChild(star); }
+    var details = document.createElement('button'); details.type = 'button'; details.className = 'card-details';
+    details.setAttribute('aria-label', 'Details and export'); details.__article = a; dt.appendChild(details);
+
+    var sc = cell('');
+    var src = document.createElement('span'); src.className = 'src';
+    if (a.podcast) { var pb = document.createElement('span'); pb.className = 'pod-badge'; pb.title = 'Podcast'; pb.innerHTML = POD_ICON; src.appendChild(pb); }
+    src.appendChild(document.createTextNode(a.source)); sc.appendChild(src);
+
+    var tc = cell('');
+    var link = document.createElement('a'); link.className = 'title'; link.href = a.link; link.target = '_blank';
+    link.rel = 'noopener noreferrer'; link.textContent = a.title; tc.appendChild(link);
+
+    var cc = cell(''), chips = document.createElement('div'); chips.className = 'al-chips'; addChips(chips, a); cc.appendChild(chips);
+
+    var mc = cell(''), mods = (a.modules || []).filter(function (m) { return m !== 'Other/General' && m !== 'N/A'; });
+    if (mods.length) { var mp = document.createElement('div'); mp.className = 'mods'; mp.textContent = mods.join(' \u00b7 '); mc.appendChild(mp); }
+
+    var xc = cell('');
+    if (a.context) { var p = document.createElement('p'); p.className = 'ctx'; p.textContent = a.context; xc.appendChild(p); }
+    body.appendChild(tr);
   }
 
   function buildItem(a) {
@@ -1244,6 +1321,7 @@
     function setView(next) {
       view = next;
       ['articles', 'topics', 'baseline', 'roadmap'].forEach(function (v) { $('view-' + v).setAttribute('aria-pressed', next === v ? 'true' : 'false'); });
+      $('layout-wrap').hidden = next !== 'articles';
       $('topic-options').hidden = next !== 'topics';
       $('baseline-options').hidden = next !== 'baseline';
       $('roadmap-options').hidden = next !== 'roadmap';
@@ -1275,6 +1353,10 @@
     $('btn-json').addEventListener('click', function () { doExport('json'); });
     $('btn-csv').addEventListener('click', function () { doExport('csv'); });
     $('view-roadmap').addEventListener('click', function () { setView('roadmap'); });
+    ['cards', 'table'].forEach(function (m) {
+      $('layout-' + m).addEventListener('click', function () { if (layout !== m) { setLayout(m); applyFilters(); } });
+    });
+    paintLayout();
     ['rm-kind', 'rm-untracked', 'watch'].forEach(function (id) { $(id).addEventListener('change', applyFilters); });
     $('btn-brief-md').disabled = $('btn-brief-doc').disabled = false;
     $('btn-brief-md').addEventListener('click', function () { exportBriefing('md'); });
@@ -1289,6 +1371,7 @@
       var p = new URLSearchParams(); p.set('view', view);
       Object.keys(FIELDS).forEach(function (k) { var v = $(FIELDS[k]).value; if (v && v !== defaults[k]) p.set(k, v); });
       if ($('watch').checked) p.set('watch', '1');
+      if (layout === 'table') p.set('layout', 'table');
       if ($('rm-untracked').checked) p.set('untracked', '1');
       return p;
     }
@@ -1299,6 +1382,7 @@
         else el.value = v;
       });
       $('watch').checked = p.get('watch') === '1';
+      if (p.has('layout')) setLayout(p.get('layout'));
       $('rm-untracked').checked = p.get('untracked') === '1';
       var custom = $('period').value === 'custom'; $('from-wrap').hidden = $('to-wrap').hidden = !custom;
       var v = p.get('view');
