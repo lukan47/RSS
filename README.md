@@ -85,7 +85,7 @@ Each run also writes `WATCHLIST_FOUND`, `WATCHLIST_COUNT`, `WATCHLIST_TEXT` and 
 ---
 
 <!-- feeds:start -->
-## RSS Feeds (121)
+## RSS Feeds (132)
 
 ### General security news (18)
 
@@ -110,7 +110,7 @@ Each run also writes `WATCHLIST_FOUND`, `WATCHLIST_COUNT`, `WATCHLIST_TEXT` and 
 | 17 | CSO Online | https://www.csoonline.com/feed/ |
 | 18 | Risky Business News | https://risky.biz/feeds/risky-business-news/ |
 
-### Government / advisories (4)
+### Government / advisories (5)
 
 | # | Source | Feed URL |
 |---|---|---|
@@ -118,130 +118,151 @@ Each run also writes `WATCHLIST_FOUND`, `WATCHLIST_COUNT`, `WATCHLIST_TEXT` and 
 | 20 | NCSC UK | https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml |
 | 21 | CIRCL KEV (exploited CVEs) | https://vulnerability.circl.lu/known-exploited-vulnerabilities.rss |
 | 22 | Australian ACSC | https://www.cyber.gov.au/rss.xml |
+| 23 | The DFIR Report | https://thedfirreport.com/feed/ |
 
 ### Threat intelligence (10)
 
 | # | Source | Feed URL |
 |---|---|---|
-| 23 | Talos Intelligence | https://blog.talosintelligence.com/rss/ |
-| 24 | Google Project Zero | https://googleprojectzero.blogspot.com/feeds/posts/default |
-| 25 | Exploit-DB | https://www.exploit-db.com/rss.xml |
-| 26 | Google Threat Intel (Mandiant) | https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/ |
-| 27 | Recorded Future | https://www.recordedfuture.com/feed |
-| 28 | Check Point Research | https://research.checkpoint.com/feed/ |
-| 29 | Cyble | https://cyble.com/blog/feed/ |
-| 30 | VirusTotal Blog | https://blog.virustotal.com/feeds/posts/default |
-| 31 | Zero Day Initiative Blog | https://www.zerodayinitiative.com/blog/?format=rss |
-| 32 | ZDI Published Advisories | https://www.zerodayinitiative.com/rss/published/ |
+| 24 | Talos Intelligence | https://blog.talosintelligence.com/rss/ |
+| 25 | Google Project Zero | https://googleprojectzero.blogspot.com/feeds/posts/default |
+| 26 | Exploit-DB | https://www.exploit-db.com/rss.xml |
+| 27 | Google Threat Intel (Mandiant) | https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/ |
+| 28 | Recorded Future | https://www.recordedfuture.com/feed |
+| 29 | Check Point Research | https://research.checkpoint.com/feed/ |
+| 30 | Cyble | https://cyble.com/blog/feed/ |
+| 31 | VirusTotal Blog | https://blog.virustotal.com/feeds/posts/default |
+| 32 | Zero Day Initiative Blog | https://www.zerodayinitiative.com/blog/?format=rss |
+| 33 | ZDI Published Advisories | https://www.zerodayinitiative.com/rss/published/ |
 
 ### Vendor blogs (65)
 
 | # | Source | Feed URL |
 |---|---|---|
-| 33 | Trend Micro Research | https://feeds.feedburner.com/TrendMicroResearch |
-| 34 | CrowdStrike Blog | https://www.crowdstrike.com/blog/feed/ |
-| 35 | Palo Alto Unit 42 | https://unit42.paloaltonetworks.com/feed/ |
-| 36 | Fortinet Threat Research | https://feeds.fortinet.com/fortinet/blog/threat-research |
-| 37 | Microsoft Security Blog | https://www.microsoft.com/en-us/security/blog/feed/ |
-| 38 | SentinelOne Blog | https://www.sentinelone.com/blog/feed/ |
-| 39 | Rapid7 Blog | https://blog.rapid7.com/rss/ |
-| 40 | Tenable Blog | https://www.tenable.com/blog/feed |
-| 41 | Qualys Blog | https://blog.qualys.com/feed |
-| 42 | Zscaler ThreatLabz | https://www.zscaler.com/blogs/feeds/security-research |
-| 43 | Kaspersky Blog | https://www.kaspersky.com/blog/feed/ |
-| 44 | Securelist (Kaspersky) | https://securelist.com/feed/ |
-| 45 | ESET WeLiveSecurity | https://feeds.feedburner.com/eset/blog |
-| 46 | SentinelLabs | https://www.sentinelone.com/labs/feed/ |
-| 47 | Check Point Blog | https://blog.checkpoint.com/feed/ |
-| 48 | Bitdefender Business Insights | https://businessinsights.bitdefender.com/rss.xml |
-| 49 | Trend Micro SimplySecurity | https://feeds.feedburner.com/TrendMicroSimplySecurity |
-| 50 | CrowdStrike IR News | https://ir.crowdstrike.com/rss/news-releases.xml |
-| 51 | Fortinet IR News | https://investor.fortinet.com/rss/news-releases.xml |
-| 52 | Palo Alto IR News | https://investors.paloaltonetworks.com/rss/news-releases.xml |
-| 53 | Qualys IR News | https://investor.qualys.com/rss/news-releases.xml |
-| 54 | Cybereason Blog | https://www.cybereason.com/blog/rss.xml |
-| 55 | Falco / Sysdig Blog | https://sysdig.com/feed/ |
-| 56 | Wiz Blog | https://www.wiz.io/feed/rss.xml |
-| 57 | Orca Security Blog | https://orca.security/resources/blog/feed/ |
-| 58 | Darktrace Blog | https://www.darktrace.com/blog/rss.xml |
-| 59 | Vectra AI Blog | https://www.vectra.ai/blog/rss.xml |
-| 60 | Proofpoint Blog | https://www.proofpoint.com/us/rss.xml |
-| 61 | Broadcom/Symantec Blog | https://symantec-enterprise-blogs.security.com/blogs/rss/v1/blogs/rss.xml/221 |
-| 62 | The Register Security | https://www.theregister.com/security/headlines.atom |
-| 63 | Databreaches.net | https://www.databreaches.net/feed/ |
-| 64 | This Week in 4n6 | https://thisweekin4n6.com/feed/atom/ |
-| 65 | Okta Blog | https://sec.okta.com/rss.xml |
-| 66 | CyberArk Blog | https://www.cyberark.com/feed/ |
-| 67 | Elastic Security Labs | https://www.elastic.co/security-labs/rss/feed.xml |
-| 68 | Rubrik Blog | https://www.rubrik.com/blog/feed/ |
-| 69 | Arctic Wolf Blog | https://arcticwolf.com/resources/category/blog/feed/ |
-| 70 | Huntress Blog | https://www.huntress.com/blog/rss.xml |
-| 71 | Aqua Security Blog | https://www.aquasec.com/feed/ |
-| 72 | Snyk Blog | https://snyk.io/blog/feed/ |
-| 73 | BeyondTrust Blog | https://www.beyondtrust.com/blog/rss.xml |
-| 74 | Delinea Blog | https://delinea.com/blog/rss.xml |
-| 75 | Trend Micro Newsroom | https://newsroom.trendmicro.com/news-releases?pagetemplate=rss |
-| 76 | Malwarebytes Labs | https://www.malwarebytes.com/blog/feed/index.xml |
-| 77 | AWS Security Blog | https://aws.amazon.com/blogs/security/feed/ |
-| 78 | Cloudflare Security | https://blog.cloudflare.com/tag/security/rss/ |
-| 79 | Datadog Security Labs | https://securitylabs.datadoghq.com/rss/feed.xml |
-| 80 | GitHub Security Blog | https://github.blog/security/feed/ |
-| 81 | Socket | https://socket.dev/api/blog/feed.atom |
-| 82 | JFrog Blog | https://jfrog.com/blog/feed/ |
-| 83 | Sonatype Blog | https://www.sonatype.com/blog/rss.xml |
-| 84 | Varonis Blog | https://www.varonis.com/blog/rss.xml |
-| 85 | Silverfort Blog | https://www.silverfort.com/blog/feed/ |
-| 86 | KnowBe4 Blog | https://blog.knowbe4.com/rss.xml |
-| 87 | Cofense Blog | https://cofense.com/feed/ |
-| 88 | Cato Networks Blog | https://www.catonetworks.com/blog/feed/ |
-| 89 | Sophos Blogs | https://www.sophos.com/en-us/blog/feed?id=blt6f15f4f7deaf4242 |
-| 90 | Fortinet Blog | https://feeds.fortinet.com/fortinet/blogs |
-| 91 | Cisco Newsroom | https://newsroom.cisco.com/c/services/i/servlets/newsroom/rssfeed.json |
-| 92 | Cloudflare Blog | https://blog.cloudflare.com/rss/ |
-| 93 | Tenable Cyber Exposure Alerts | https://www.tenable.com/blog/cyber-exposure-alerts/feed |
-| 94 | Tenable in the News | https://www.tenable.com/media/in-the-news/feed |
-| 95 | Tenable Product Security Advisories | https://www.tenable.com/security/feed |
-| 96 | Trend Micro Media Coverage | https://newsroom.trendmicro.com/media-coverage?pagetemplate=rss |
-| 97 | Microsoft Official Blog | https://blogs.microsoft.com/feed/ |
+| 34 | Trend Micro Research | https://feeds.feedburner.com/TrendMicroResearch |
+| 35 | CrowdStrike Blog | https://www.crowdstrike.com/blog/feed/ |
+| 36 | Palo Alto Unit 42 | https://unit42.paloaltonetworks.com/feed/ |
+| 37 | Fortinet Threat Research | https://feeds.fortinet.com/fortinet/blog/threat-research |
+| 38 | Microsoft Security Blog | https://www.microsoft.com/en-us/security/blog/feed/ |
+| 39 | SentinelOne Blog | https://www.sentinelone.com/blog/feed/ |
+| 40 | Rapid7 Blog | https://blog.rapid7.com/rss/ |
+| 41 | Tenable Blog | https://www.tenable.com/blog/feed |
+| 42 | Qualys Blog | https://blog.qualys.com/feed |
+| 43 | Zscaler ThreatLabz | https://www.zscaler.com/blogs/feeds/security-research |
+| 44 | Kaspersky Blog | https://www.kaspersky.com/blog/feed/ |
+| 45 | Securelist (Kaspersky) | https://securelist.com/feed/ |
+| 46 | ESET WeLiveSecurity | https://feeds.feedburner.com/eset/blog |
+| 47 | SentinelLabs | https://www.sentinelone.com/labs/feed/ |
+| 48 | Check Point Blog | https://blog.checkpoint.com/feed/ |
+| 49 | Bitdefender Business Insights | https://businessinsights.bitdefender.com/rss.xml |
+| 50 | Trend Micro SimplySecurity | https://feeds.feedburner.com/TrendMicroSimplySecurity |
+| 51 | CrowdStrike IR News | https://ir.crowdstrike.com/rss/news-releases.xml |
+| 52 | Fortinet IR News | https://investor.fortinet.com/rss/news-releases.xml |
+| 53 | Palo Alto IR News | https://investors.paloaltonetworks.com/rss/news-releases.xml |
+| 54 | Qualys IR News | https://investor.qualys.com/rss/news-releases.xml |
+| 55 | Cybereason Blog | https://www.cybereason.com/blog/rss.xml |
+| 56 | Falco / Sysdig Blog | https://sysdig.com/feed/ |
+| 57 | Wiz Blog | https://www.wiz.io/feed/rss.xml |
+| 58 | Orca Security Blog | https://orca.security/resources/blog/feed/ |
+| 59 | Darktrace Blog | https://www.darktrace.com/blog/rss.xml |
+| 60 | Vectra AI Blog | https://www.vectra.ai/blog/rss.xml |
+| 61 | Proofpoint Blog | https://www.proofpoint.com/us/rss.xml |
+| 62 | Broadcom/Symantec Blog | https://symantec-enterprise-blogs.security.com/blogs/rss/v1/blogs/rss.xml/221 |
+| 63 | The Register Security | https://www.theregister.com/security/headlines.atom |
+| 64 | Databreaches.net | https://www.databreaches.net/feed/ |
+| 65 | This Week in 4n6 | https://thisweekin4n6.com/feed/atom/ |
+| 66 | Okta Blog | https://sec.okta.com/rss.xml |
+| 67 | CyberArk Blog | https://www.cyberark.com/feed/ |
+| 68 | Elastic Security Labs | https://www.elastic.co/security-labs/rss/feed.xml |
+| 69 | Rubrik Blog | https://www.rubrik.com/blog/feed/ |
+| 70 | Arctic Wolf Blog | https://arcticwolf.com/resources/category/blog/feed/ |
+| 71 | Huntress Blog | https://www.huntress.com/blog/rss.xml |
+| 72 | Aqua Security Blog | https://www.aquasec.com/feed/ |
+| 73 | Snyk Blog | https://snyk.io/blog/feed/ |
+| 74 | BeyondTrust Blog | https://www.beyondtrust.com/blog/rss.xml |
+| 75 | Delinea Blog | https://delinea.com/blog/rss.xml |
+| 76 | Trend Micro Newsroom | https://newsroom.trendmicro.com/news-releases?pagetemplate=rss |
+| 77 | Malwarebytes Labs | https://www.malwarebytes.com/blog/feed/index.xml |
+| 78 | AWS Security Blog | https://aws.amazon.com/blogs/security/feed/ |
+| 79 | Cloudflare Security | https://blog.cloudflare.com/tag/security/rss/ |
+| 80 | Datadog Security Labs | https://securitylabs.datadoghq.com/rss/feed.xml |
+| 81 | GitHub Security Blog | https://github.blog/security/feed/ |
+| 82 | Socket | https://socket.dev/api/blog/feed.atom |
+| 83 | JFrog Blog | https://jfrog.com/blog/feed/ |
+| 84 | Sonatype Blog | https://www.sonatype.com/blog/rss.xml |
+| 85 | Varonis Blog | https://www.varonis.com/blog/rss.xml |
+| 86 | Silverfort Blog | https://www.silverfort.com/blog/feed/ |
+| 87 | KnowBe4 Blog | https://blog.knowbe4.com/rss.xml |
+| 88 | Cofense Blog | https://cofense.com/feed/ |
+| 89 | Cato Networks Blog | https://www.catonetworks.com/blog/feed/ |
+| 90 | Sophos Blogs | https://www.sophos.com/en-us/blog/feed?id=blt6f15f4f7deaf4242 |
+| 91 | Fortinet Blog | https://feeds.fortinet.com/fortinet/blogs |
+| 92 | Cisco Newsroom | https://newsroom.cisco.com/c/services/i/servlets/newsroom/rssfeed.json |
+| 93 | Cloudflare Blog | https://blog.cloudflare.com/rss/ |
+| 94 | Tenable Cyber Exposure Alerts | https://www.tenable.com/blog/cyber-exposure-alerts/feed |
+| 95 | Tenable in the News | https://www.tenable.com/media/in-the-news/feed |
+| 96 | Tenable Product Security Advisories | https://www.tenable.com/security/feed |
+| 97 | Trend Micro Media Coverage | https://newsroom.trendmicro.com/media-coverage?pagetemplate=rss |
+| 98 | Microsoft Official Blog | https://blogs.microsoft.com/feed/ |
 
 ### Professional services vendors (7)
 
 | # | Source | Feed URL |
 |---|---|---|
-| 98 | LevelBlue Blog | https://www.levelblue.com/blogs/levelblue-blog/rss.xml |
-| 99 | GuidePoint Security Blog | https://www.guidepointsecurity.com/blog/feed/ |
-| 100 | GuidePoint Security Newsroom | https://www.guidepointsecurity.com/newsroom/feed/ |
-| 101 | IBM Newsroom | https://newsroom.ibm.com/announcements?pagetemplate=rss |
-| 102 | McKinsey Insights | https://www.mckinsey.com/insights/rss |
-| 103 | Macnica Security Research Blog | https://security.macnica.co.jp/atom.xml |
-| 104 | Secureworks Taegis Release Notes | https://docs.taegis.secureworks.com/rss.xml |
+| 99 | LevelBlue Blog | https://www.levelblue.com/blogs/levelblue-blog/rss.xml |
+| 100 | GuidePoint Security Blog | https://www.guidepointsecurity.com/blog/feed/ |
+| 101 | GuidePoint Security Newsroom | https://www.guidepointsecurity.com/newsroom/feed/ |
+| 102 | IBM Newsroom | https://newsroom.ibm.com/announcements?pagetemplate=rss |
+| 103 | McKinsey Insights | https://www.mckinsey.com/insights/rss |
+| 104 | Macnica Security Research Blog | https://security.macnica.co.jp/atom.xml |
+| 105 | Secureworks Taegis Release Notes | https://docs.taegis.secureworks.com/rss.xml |
 
-### Google News searches (companies without a usable feed of their own (13)
+### Google News searches (companies without a usable feed of their own (14)
 
 | # | Source | Feed URL |
 |---|---|---|
-| 105 | Google News: Optiv | https://news.google.com/rss/search?q=%22Optiv%22+cybersecurity+when%3A30d&hl=en-US&gl=US&ceid=US:en |
-| 106 | Google News: WWT | https://news.google.com/rss/search?q=%28%22World+Wide+Technology%22+OR+WWT%29+%28security+OR+cybersecurity%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
-| 107 | Google News: Trellix | https://news.google.com/rss/search?q=Trellix+when%3A30d&hl=en-US&gl=US&ceid=US:en |
-| 108 | Google News: SonicWall | https://news.google.com/rss/search?q=SonicWall+when%3A30d&hl=en-US&gl=US&ceid=US:en |
-| 109 | Google News: Accenture | https://news.google.com/rss/search?q=Accenture+%28cybersecurity+OR+%22Accenture+Security%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
-| 110 | Google News: Deloitte | https://news.google.com/rss/search?q=Deloitte+%28cybersecurity+OR+%22Deloitte+Cyber%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
-| 111 | Google News: PwC | https://news.google.com/rss/search?q=PwC+%28cybersecurity+OR+%22cyber+security%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
-| 112 | Google News: EY | https://news.google.com/rss/search?q=%28EY+OR+%22Ernst+%26+Young%22%29+%28cybersecurity+OR+%22cyber+security%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
-| 113 | Google News: KPMG | https://news.google.com/rss/search?q=KPMG+%28cybersecurity+OR+%22cyber+security%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
-| 114 | Google News: BCG Platinion | https://news.google.com/rss/search?q=%22BCG+Platinion%22+when%3A30d&hl=en-US&gl=US&ceid=US:en |
-| 115 | Google News: Booz Allen Hamilton | https://news.google.com/rss/search?q=%22Booz+Allen%22+%28cyber+OR+cybersecurity%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
-| 116 | Google News: Kudelski Security | https://news.google.com/rss/search?q=%22Kudelski+Security%22+when%3A30d&hl=en-US&gl=US&ceid=US:en |
-| 117 | Google News: NCC Group | https://news.google.com/rss/search?q=%22NCC+Group%22+%28cybersecurity+OR+research%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 106 | Google News: Optiv | https://news.google.com/rss/search?q=%22Optiv%22+cybersecurity+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 107 | Google News: WWT | https://news.google.com/rss/search?q=%28%22World+Wide+Technology%22+OR+WWT%29+%28security+OR+cybersecurity%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 108 | Google News: Trellix | https://news.google.com/rss/search?q=Trellix+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 109 | Google News: SonicWall | https://news.google.com/rss/search?q=SonicWall+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 110 | Google News: Accenture | https://news.google.com/rss/search?q=Accenture+%28cybersecurity+OR+%22Accenture+Security%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 111 | Google News: Deloitte | https://news.google.com/rss/search?q=Deloitte+%28cybersecurity+OR+%22Deloitte+Cyber%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 112 | Google News: PwC | https://news.google.com/rss/search?q=PwC+%28cybersecurity+OR+%22cyber+security%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 113 | Google News: EY | https://news.google.com/rss/search?q=%28EY+OR+%22Ernst+%26+Young%22%29+%28cybersecurity+OR+%22cyber+security%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 114 | Google News: KPMG | https://news.google.com/rss/search?q=KPMG+%28cybersecurity+OR+%22cyber+security%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 115 | Google News: BCG Platinion | https://news.google.com/rss/search?q=%22BCG+Platinion%22+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 116 | Google News: Booz Allen Hamilton | https://news.google.com/rss/search?q=%22Booz+Allen%22+%28cyber+OR+cybersecurity%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 117 | Google News: Kudelski Security | https://news.google.com/rss/search?q=%22Kudelski+Security%22+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 118 | Google News: NCC Group | https://news.google.com/rss/search?q=%22NCC+Group%22+%28cybersecurity+OR+research%29+when%3A30d&hl=en-US&gl=US&ceid=US:en |
+| 119 | Google News: Alert Logic | https://news.google.com/rss/search?q=%22Alert+Logic%22+when:7d&hl=en-US&gl=US&ceid=US:en |
+
+### Olshansk rss-feeds (8)
+
+| # | Source | Feed URL |
+|---|---|---|
+| 120 | Anthropic Engineering | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml |
+| 121 | Anthropic Frontier Red Team | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_red.xml |
+| 122 | Anthropic News | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml |
+| 123 | Anthropic Research | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml |
+| 124 | Claude Blog | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml |
+| 125 | Cloudflare skills (commits/main) | https://github.com/cloudflare/skills/commits/main.atom |
+| 126 | Ollama Blog | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_ollama.xml |
+| 127 | OpenAI Blog | https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_main.xml |
 
 ### Podcasts (4)
 
 | # | Source | Feed URL |
 |---|---|---|
-| 118 | CyberWire Daily | https://rss.pdrl.fm/85df76/feeds.megaphone.fm/cyberwire-daily-podcast |
-| 119 | Darknet Diaries | https://feeds.megaphone.fm/darknetdiaries |
-| 120 | Talos Takes | https://rss.buzzsprout.com/2018149.rss |
-| 121 | Security Now | https://feeds.twit.tv/sn.xml |
+| 128 | CyberWire Daily | https://rss.pdrl.fm/85df76/feeds.megaphone.fm/cyberwire-daily-podcast |
+| 129 | Darknet Diaries | https://feeds.megaphone.fm/darknetdiaries |
+| 130 | Talos Takes | https://rss.buzzsprout.com/2018149.rss |
+| 131 | Security Now | https://feeds.twit.tv/sn.xml |
+
+### Json links (1)
+
+| # | Source | Feed URL |
+|---|---|---|
+| 132 | Alert Logic Suppoort | https://support.alertlogic.com/api/v2/help_center/en-us/articles.json?sort_by=updated_at&sort_order=desc&per_page=100 |
 <!-- feeds:end -->
 
 ---
@@ -264,54 +285,55 @@ Priority order — the first match wins. Titles that match nothing fall back to 
 | 5 | Attacks, Breaches & Threat Intel | Ransomware, breaches and data leaks, cybercrime, malware analysis, threat actors and campaigns |
 | 6 | General Security News | Catch-all for everything else |
 
-### Tracked Vendors (84)
+### Tracked Vendors (86)
 
 An article from a vendor's own blog or news feed that names no vendor in its title is filed under that vendor (`SOURCE_VENDOR`). Articles that name no tracked vendor show as *No Specific Vendor*.
 
 | # | Vendor | # | Vendor |
 |---|---|---|---|
-| 1 | 1Password | 43 | IBM Security |
-| 2 | Abnormal Security | 44 | Juniper Networks |
-| 3 | Accenture | 45 | Kaspersky |
-| 4 | Akamai Technologies | 46 | KPMG |
-| 5 | Aqua Security | 47 | Kudelski Security |
-| 6 | Arctic Wolf | 48 | Lacework |
-| 7 | Armis | 49 | LevelBlue |
-| 8 | Automox | 50 | Macnica |
-| 9 | Barracuda | 51 | Mandiant |
-| 10 | BCG Platinion | 52 | McKinsey |
-| 11 | BeyondTrust | 53 | Microsoft Security |
-| 12 | Bitdefender | 54 | Mimecast |
-| 13 | Bitwarden | 55 | NCC Group |
-| 14 | Blackberry / Cylance | 56 | Netskope |
-| 15 | Booz Allen Hamilton | 57 | Nozomi Networks |
-| 16 | Broadcom / Symantec | 58 | Okta |
-| 17 | Cato Networks | 59 | Optiv |
-| 18 | Check Point | 60 | Orca Security |
-| 19 | Checkmarx | 61 | Palo Alto Networks |
-| 20 | Cisco Security | 62 | Ping Identity |
-| 21 | Claroty | 63 | Proofpoint |
-| 22 | Cloudflare | 64 | PwC |
-| 23 | Cohesity | 65 | Qualys |
-| 24 | CrowdStrike | 66 | Rapid7 |
-| 25 | CyberArk | 67 | Recorded Future |
-| 26 | Cybereason | 68 | Rubrik |
-| 27 | Darktrace | 69 | Secureworks |
-| 28 | Delinea | 70 | SentinelOne |
-| 29 | Deloitte | 71 | Snyk |
-| 30 | Dragos | 72 | SonicWall |
-| 31 | Echelon Cyber | 73 | Sophos |
-| 32 | Elastic Security | 74 | Splunk |
-| 33 | ESET | 75 | Tenable |
-| 34 | ExtraHop | 76 | Trellix |
-| 35 | EY | 77 | Trend Micro |
-| 36 | F5 | 78 | Varonis |
-| 37 | Falco / Sysdig | 79 | Vectra AI |
-| 38 | Flashpoint | 80 | Veracode |
-| 39 | Forescout | 81 | WithSecure |
-| 40 | Fortinet | 82 | Wiz |
-| 41 | GuidePoint Security | 83 | WWT |
-| 42 | Huntress | 84 | Zscaler |
+| 1 | 1Password | 44 | Huntress |
+| 2 | Abnormal Security | 45 | IBM Security |
+| 3 | Accenture | 46 | Juniper Networks |
+| 4 | Akamai Technologies | 47 | Kaspersky |
+| 5 | Alert Logic | 48 | KPMG |
+| 6 | Anthropic | 49 | Kudelski Security |
+| 7 | Aqua Security | 50 | Lacework |
+| 8 | Arctic Wolf | 51 | LevelBlue |
+| 9 | Armis | 52 | Macnica |
+| 10 | Automox | 53 | Mandiant |
+| 11 | Barracuda | 54 | McKinsey |
+| 12 | BCG Platinion | 55 | Microsoft Security |
+| 13 | BeyondTrust | 56 | Mimecast |
+| 14 | Bitdefender | 57 | NCC Group |
+| 15 | Bitwarden | 58 | Netskope |
+| 16 | Blackberry / Cylance | 59 | Nozomi Networks |
+| 17 | Booz Allen Hamilton | 60 | Okta |
+| 18 | Broadcom / Symantec | 61 | Optiv |
+| 19 | Cato Networks | 62 | Orca Security |
+| 20 | Check Point | 63 | Palo Alto Networks |
+| 21 | Checkmarx | 64 | Ping Identity |
+| 22 | Cisco Security | 65 | Proofpoint |
+| 23 | Claroty | 66 | PwC |
+| 24 | Cloudflare | 67 | Qualys |
+| 25 | Cohesity | 68 | Rapid7 |
+| 26 | CrowdStrike | 69 | Recorded Future |
+| 27 | CyberArk | 70 | Rubrik |
+| 28 | Cybereason | 71 | Secureworks |
+| 29 | Darktrace | 72 | SentinelOne |
+| 30 | Delinea | 73 | Snyk |
+| 31 | Deloitte | 74 | SonicWall |
+| 32 | Dragos | 75 | Sophos |
+| 33 | Echelon Cyber | 76 | Splunk |
+| 34 | Elastic Security | 77 | Tenable |
+| 35 | ESET | 78 | Trellix |
+| 36 | ExtraHop | 79 | TrendAI |
+| 37 | EY | 80 | Varonis |
+| 38 | F5 | 81 | Vectra AI |
+| 39 | Falco / Sysdig | 82 | Veracode |
+| 40 | Flashpoint | 83 | WithSecure |
+| 41 | Forescout | 84 | Wiz |
+| 42 | Fortinet | 85 | WWT |
+| 43 | GuidePoint Security | 86 | Zscaler |
 <!-- categories:end -->
 
 ---
@@ -343,7 +365,7 @@ Every article is tagged with up to 4 of these (strongest first):
 - Mobile Security
 - Network Security
 - Phishing Simulations
-- Professional Services (PS)
+- Professional Services
 - Server & Workload Protection
 - Threat Intelligence
 - Threat and Exposure Management
