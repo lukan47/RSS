@@ -85,7 +85,7 @@ Each run also writes `WATCHLIST_FOUND`, `WATCHLIST_COUNT`, `WATCHLIST_TEXT` and 
 ---
 
 <!-- feeds:start -->
-## RSS Feeds (132)
+## RSS Feeds (131)
 
 ### General security news (18)
 
@@ -257,12 +257,6 @@ Each run also writes `WATCHLIST_FOUND`, `WATCHLIST_COUNT`, `WATCHLIST_TEXT` and 
 | 129 | Darknet Diaries | https://feeds.megaphone.fm/darknetdiaries |
 | 130 | Talos Takes | https://rss.buzzsprout.com/2018149.rss |
 | 131 | Security Now | https://feeds.twit.tv/sn.xml |
-
-### Json links (1)
-
-| # | Source | Feed URL |
-|---|---|---|
-| 132 | Alert Logic Suppoort | https://support.alertlogic.com/api/v2/help_center/en-us/articles.json?sort_by=updated_at&sort_order=desc&per_page=100 |
 <!-- feeds:end -->
 
 ---
