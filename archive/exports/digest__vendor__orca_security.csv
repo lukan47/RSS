@@ -1,0 +1,741 @@
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+9e92940b5d9d,747ae08aa600,2026-12-11 17:15 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Identity Security Posture Management; Endpoint Security; Server & Workload Protection,Article,CVE-2026-105519: Critical Microsoft IIS authentication bypass actively exploited,https://orca.security/resources/blog/cve-2026-105519-critical-microsoft-iis-authentication-bypass-actively-exploited/,"A critical vulnerability (CVE-2026-105519, CVSS 8","A critical vulnerability (CVE-2026-105519, CVSS 8.1) was disclosed affecting Microsoft Internet Information Services (IIS), allowing attackers to bypass application access restrictions via path equivalence manipulation. Due to the potential for unauthorized access, data exposure, and remote code execution on internet-facing servers, immediate patching is required.
+
+CVE-2026-105519 at a glance
+
+CVE: CVE-2026-105519
+
+CVSS score: 8.1
+
+Weakness: Improper resolution of path equivalence (CWE-41)
+
+Affected product: Microsoft IIS on supported Windows Server and Windows client versions
+
+Exploitable configuration: ASP.NET Forms authentication with configuration-based access restrictions on protected endpoints
+
+Authentication required: None
+
+Exploitation status: Confirmed exploited in the wild; listed in CISA’s Known Exploited Vulnerabilities (KEV) catalog
+
+Federal remediation deadline: December 13, 2026
+
+Fix: Microsoft out-of-band updates for each affected Windows version
+
+What is CVE-2026-105519?
+
+The issue originates from improper resolution of path equivalence (CWE-41) in IIS when processing requests to endpoints protected by ASP.NET Forms authentication with configuration-based access restrictions. By sending specially crafted requests that exploit path equivalence, attackers can bypass authentication controls and access restricted application endpoints, potentially achieving remote code execution depending on the application’s configuration. No authentication is required to exploit this issue.
+
+Which IIS versions and configurations are affected?
+
+Microsoft IIS is affected on all supported Windows Server and client versions, including:
+
+Windows Server 2016, 2019, 2022, and 2025
+
+Windows 10 (1607, 1809, 21H2, 22H2)
+
+Windows 11 (24H2, 25H2, 26H1, 26H2)
+
+Specifically, only deployments using ASP.NET Forms authentication with configuration-based access restrictions on protected endpoints are exploitable. Internet scanning data shows approximately 2 million hosts running IIS with roughly 17.8 million IIS-backed web properties. About 72,000 hosts and 520,000 web properties show login behavior consistent with the exploitable configuration.
+
+How is CVE-2026-105519 related to NemesIIS (CVE-2026-142748)?
+
+This vulnerability was discovered during the investigation of CVE-2026-142748 (dubbed “NemesIIS”), a separate CVSS 9.8 pre-authentication remote code execution vulnerability in ASP.NET on .NET Framework that was patched on December 8, 2026. Both flaws are confirmed exploited in the wild and have been added to CISA’s Known Exploited Vulnerabilities (KEV) catalog, with a federal remediation deadline of December 13, 2026.
+
+Is CVE-2026-105519 being exploited in the wild?
+
+Yes. At the time of writing, Microsoft rates exploit maturity as “functional,” and both CISA and Microsoft confirm active exploitation in the wild. The severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
+
+Successful exploitation could allow attackers to bypass authentication on protected endpoints, access sensitive application functionality and data, and potentially achieve full remote code execution, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to patch CVE-2026-105519
+
+Users should install the out-of-band update immediately for each affected Windows version:
+
+Windows Server 2025: KB5143580
+
+Windows Server 2022: KB5143584
+
+Windows Server 2019 and Windows 10 1809: KB5143582
+
+Windows Server 2016 and Windows 10 1607: KB5143581
+
+Windows 10 21H2/22H2: KB5143583
+
+Windows 11 24H2/25H2/26H2: KB5143579
+
+Windows 11 26H1: KB5143578
+
+Hotpatch versions are available for Server 2025 and Windows 11 that do not require a restart. The latest .NET Framework security updates should also be installed to address the related NemesIIS vulnerability.
+
+Remediation priorities after patching
+
+Prioritize internet-facing IIS servers and those hosting sensitive or business-critical applications.
+
+Rotate ASP.NET machine keys. Microsoft warns that threat actors may retain access via stolen machine keys even after patching.
+
+Continue monitoring affected servers for signs of persistent access.
+
+How can Orca help?
+
+With Orca, you can quickly identify assets running vulnerable IIS versions using agentless scanning. From there, you can understand your true cloud exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the newItem view, helping security teams focus on the most critical remediation paths first.
+
+Patching alone does not remove an attacker who has already stolen machine keys. Those keys let them keep forging valid requests after the update. To fully remediate, teams should rotate the ASP.NET machine keys on every affected server after patching. Orca helps by showing exactly which workloads run vulnerable IIS versions, so no server gets missed during rotation. It also detects and responds to cloud threats so you can spot signs of post-compromise activity on those workloads."
+deb1a9af8903,392e37ef1c22,2026-12-11 17:10 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Identity Security Posture Management; Network Security; Vulnerability Management; Server & Workload Protection,Article,Six critical Citrix NetScaler vulnerabilities enable unauthenticated RCE and authentication bypass,https://orca.security/resources/blog/six-critical-citrix-netscaler-vulnerabilities-enable-unauthenticated-rce-and-authentication-bypass/,"Citrix (Cloud Software Group) released two security bulletins (CTX697390 and CTX697402) addressing a total of 14 vulnerabilities, six of which are rated Critical and eight rated...","Six critical vulnerabilities (CVSS v4.0 9.3 to 9.4) were disclosed on December 10, 2026 affecting Citrix NetScaler ADC, Gateway, SVM, Console, and Console Agent, allowing attackers to bypass authentication, execute arbitrary code remotely, and escalate privileges to root. Due to the potential for full infrastructure compromise across internet-facing deployments, immediate patching is required.
+
+Citrix (Cloud Software Group) released two security bulletins (CTX697390 and CTX697402) addressing a total of 14 vulnerabilities, six of which are rated Critical and eight rated High. The company credited AI-assisted code analysis for discovering several of these issues.
+
+Citrix NetScaler vulnerabilities at a glance
+
+Disclosed: December 10, 2026
+
+Security bulletins: CTX697390 and CTX697402
+
+Total vulnerabilities: 14 (6 Critical, 8 High)
+
+Critical CVSS v4.0 range: 9.3 to 9.4
+
+Affected products: NetScaler ADC, Gateway, SVM, Console, and Console Agent
+
+Impact: Authentication bypass, remote code execution, and privilege escalation to root
+
+Exploitation status: No public proof-of-concept, no confirmed in-the-wild exploitation, and not listed in CISA KEV at the time of writing
+
+Workarounds: None published. Patching is the only remediation.
+
+What are the six critical NetScaler CVEs?
+
+The critical vulnerabilities span multiple attack surfaces.
+
+CVE-2026-141110: NetScaler SVM authentication bypass (CVSS 9.4)
+
+CVE-2026-141110 is an authentication bypass in NetScaler SVM that allows an unauthenticated attacker to reach restricted resources via the SVM Management IP. SDX appliance operators must upgrade the SVM separately, as upgrading ADC instances alone does not address this flaw.
+
+CVE-2026-141111 and CVE-2026-141112: Gateway and virtual server memory overflows (CVSS 9.3)
+
+CVE-2026-141111 and CVE-2026-141112 are memory overflow vulnerabilities affecting Gateway, AAA virtual servers, Load Balancing, and Content Switching virtual servers. These can lead to denial of service or potential remote code execution without authentication.
+
+CVE-2026-141113: Out-of-bounds write in feature datapaths (CVSS 9.3)
+
+CVE-2026-141113 is an out-of-bounds write affecting multiple feature datapaths including CGNAT, NAT64, GRE/VXLAN/Geneve tunnels, DHCP, HA, and cluster netprofile configurations.
+
+CVE-2026-141122: NetScaler Console memory overflows (CVSS 9.4)
+
+CVE-2026-141122 consists of memory overflows in NetScaler Console and Console Agent that can result in denial of service or potential RCE. No authentication is required to exploit this issue.
+
+CVE-2026-141123: NetScaler Console privilege escalation to root (CVSS 9.4)
+
+CVE-2026-141123 involves injection flaws in NetScaler Console and Console Agent that allow a low-privileged user to escalate privileges to root.
+
+What about the eight High-severity vulnerabilities?
+
+Eight High-severity vulnerabilities (CVSS 7.7 to 8.8) were patched in the same advisory, covering SSL/TLS processing, routing daemons, HTTP request smuggling, and core packet processing. CISA SSVC analysis marks at least 8 of the 14 CVEs as automatable, meaning exploitation could be weaponized at scale.
+
+Which NetScaler versions are affected?
+
+NetScaler ADC and Gateway 14.1 (before 14.1-73.64) and 13.1 (before 13.1-64.43)
+
+NetScaler ADC FIPS 14.1 (before 14.1-73.64 FIPS) and 13.1-FIPS/NDcPP (before 13.1-37.296)
+
+NetScaler SVM 14.1 (before 14.1-73.64) and 13.1 (before 13.1-64.43)
+
+NetScaler Console and Console Agent (before 14.1-74.36)
+
+These components are widely deployed in enterprise environments as application delivery controllers, VPN gateways, and load balancers, particularly in organizations with hybrid cloud architectures. Devices running version 13.0 or earlier are end-of-life and will not receive patches; those organizations must migrate to 13.1 or 14.1 immediately. Citrix-managed cloud services are not affected, as Citrix updates those directly.
+
+Are the Citrix NetScaler vulnerabilities being exploited?
+
+At the time of writing, no public proof-of-concept code is available, and no in-the-wild exploitation has been confirmed. The vulnerabilities are not yet listed in CISA’s Known Exploited Vulnerabilities catalog. However, security researchers note that multiple flaws appear to be exploitable under default or common configurations. NetScaler devices are historically high-value targets for threat actors, as demonstrated by previous campaigns exploiting Citrix vulnerabilities.
+
+The severity and ease of exploitation make these vulnerabilities high risk, especially in internet-facing deployments. Successful exploitation could allow attackers to bypass authentication to access restricted management resources, execute arbitrary code remotely on critical network infrastructure, and escalate privileges to root on management consoles, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to patch the Citrix NetScaler vulnerabilities
+
+Users should upgrade to the following patched versions immediately:
+
+NetScaler ADC and Gateway: 14.1-73.64 or later, 13.1-64.43 or later
+
+NetScaler ADC FIPS: 14.1-73.64 FIPS or later
+
+NetScaler ADC 13.1-FIPS/NDcPP: 13.1-37.296 or later
+
+NetScaler SVM: 14.1-73.64 or later, 13.1-64.43 or later (must be upgraded separately from ADC instances)
+
+NetScaler Console and Agent: 14.1-74.36 or later
+
+No workarounds are published. Patching is the only remediation.
+
+Which NetScaler systems should you patch first?
+
+Patch internet-facing Gateway and AAA virtual servers first.
+
+Restrict management interface access (SVM, Console) to trusted networks until patched.
+
+Inspect /netscaler/nsstart.sh and /netscaler/nsstartpe.sh for persistence artifacts post-patch.
+
+How can Orca help?
+
+With Orca, you can quickly identify assets running vulnerable NetScaler versions using agentless scanning. From there, you can understand your true cloud exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the newItem view, helping security teams focus on the most critical remediation paths first.
+
+While patches roll out, Orca can also help you find and fix misconfigurations across your cloud, such as management interfaces exposed beyond trusted networks, and supports vulnerability management across hybrid environments."
+d0a5b7042fef,d0a5b7042fef,2026-12-11 17:09 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Server & Workload Protection; Vulnerability Management,Article,CVE-2026-137827: Critical Apache HTTP Server memory corruption flaw enables remote code execution,https://orca.security/resources/blog/cve-2026-137827-critical-apache-http-server-memory-corruption-flaw-enables-remote-code-execution/,"Successful exploitation could allow attackers to execute arbitrary code on the server, crash critical services, and potentially pivot to other systems in the environment,...","A critical vulnerability (CVE-2026-137827) was disclosed affecting Apache HTTP Server versions 2.4.17 through 2.4.71, allowing attackers to achieve remote code execution via specially crafted HTTP/2 requests that trigger heap memory corruption. Due to the potential for full server compromise, immediate patching is required.
+
+CVE-2026-137827 at a glance
+
+CVE: CVE-2026-137827
+
+Severity: Critical
+
+Affected component: mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71
+
+Conditions: HTTP/2 enabled and a configuration that performs reverse DNS lookups of client addresses
+
+Authentication required: None
+
+Exploitation status: No public proof-of-concept and no confirmed in-the-wild exploitation at the time of writing
+
+Related flaw: CVE-2026-130807 (Important), a use-after-free in mod_ssl
+
+Fix: Apache HTTP Server 2.4.72, released December 9, 2026
+
+Workaround: None effective
+
+What is CVE-2026-137827?
+
+The issue originates from mod_http2, where a missing synchronization mechanism during concurrent HTTP/2 request handling leads to heap memory corruption when reverse DNS lookups of client addresses are triggered. By sending concurrent HTTP/2 requests to a server configured with directives such as “Require host” or “HostnameLookups On”, attackers can corrupt heap memory in child processes, potentially gaining remote code execution on the target system. No authentication is required to exploit this issue.
+
+What is CVE-2026-130807 in mod_ssl?
+
+A second vulnerability (CVE-2026-130807), rated Important, was also patched in this release. This use-after-free flaw in mod_ssl is triggered by a TLS protocol error on an HTTP/2 connection while requests are in flight. Exploitation can cause process crashes or enable arbitrary code execution.
+
+Which Apache HTTP Server versions and configurations are affected?
+
+The following components are affected:
+
+mod_http2, versions 2.4.17 through 2.4.71
+
+mod_ssl, same version range
+
+The standalone mod_http2 module on GitHub (all releases). Its repository has been archived with no patched version available.
+
+These components are core modules of the Apache HTTP Server, the most widely deployed web server on the internet, powering a significant portion of internet-facing workloads including cloud-hosted web applications, reverse proxies, API gateways, and containerized services.
+
+The mod_http2 flaw specifically requires HTTP/2 to be enabled and a configuration that performs reverse DNS lookups of client addresses. Notably, the “Require host” directive triggers reverse DNS lookups even when “HostnameLookups” is set to Off.
+
+Is CVE-2026-137827 being exploited?
+
+At the time of writing, no public proof-of-concept exploit code is available, and there is no confirmed in-the-wild exploitation. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
+
+Successful exploitation could allow attackers to execute arbitrary code on the server, crash critical services, and potentially pivot to other systems in the environment, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to patch CVE-2026-137827
+
+The Apache Software Foundation released version 2.4.72 on December 9, 2026, which addresses 14 CVEs in total: 1 critical, 4 important, 4 moderate, and 5 low-severity vulnerabilities. Users should upgrade to Apache HTTP Server 2.4.72 immediately.
+
+Are there workarounds?
+
+No effective workaround exists for CVE-2026-137827.
+
+Disabling HTTP/2 avoids the specific mod_http2 trigger but is not a substitute for patching, as the release addresses multiple other security issues.
+
+If temporarily removing “Require host” directives to reduce exposure, ensure equivalent access control is maintained to avoid opening unintended access paths.
+
+How can Orca help?
+
+With Orca, you can quickly identify assets running vulnerable Apache HTTP Server versions using agentless scanning, across virtual machines and containers alike, so you can secure containerized workloads at scale. From there, you can understand your true cloud exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the risks that matter most based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the newItem view, helping security teams focus on the most critical remediation paths first.
+
+Because no public exploit exists yet, this is a window to get ahead of attackers with vulnerability management that tracks every affected Apache instance until it is upgraded."
+7225e0165b9f,747ae08aa600,2026-12-09 12:17 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection,Article,IIS2Bleed: Windows HTTP.sys Flaw Chains Memory Leak Into Unauthenticated RCE on IIS Servers,https://orca.security/resources/blog/iis2bleed-windows-http-sys-flaw-chains-memory-leak-into-unauthenticated-rce-on-iis-servers/,"sys and IIS servers across all supported Windows Server and desktop versions, allowing attackers to leak server memory and chain the exposed secrets into unauthenticated remote...","A high-severity vulnerability (CVE-2026-145705, CVSS 7.5 information disclosure / 9.8 full chain) was disclosed affecting Windows HTTP.sys and IIS servers across all supported Windows Server and desktop versions, allowing attackers to leak server memory and chain the exposed secrets into unauthenticated remote code execution. Due to the potential for full infrastructure compromise on internet-facing IIS deployments, immediate patching is required.
+
+CVE-2026-145705 (IIS2Bleed) at a glance
+
+Affected component: Windows HTTP.sys kernel-mode driver, including IIS servers
+
+Severity: CVSS 7.5 (Microsoft, information disclosure); CVSS 9.8 for the full IIS attack chain (researchers)
+
+Authentication required: None
+
+Impact: Kernel memory leak exposing web.config secrets, chained into unauthenticated remote code execution; a single request can also crash the server
+
+Exploitation status: No public exploit and no in-the-wild exploitation at the time of writing; not in CISA KEV
+
+Fix: Install the December 2026 Windows security updates, then rotate the machineKey and web.config credentials
+
+What is CVE-2026-145705?
+
+The issue originates from the kernel-mode HTTP.sys driver, where an out-of-bounds read during multipart byte-range processing over HTTP/2 or HTTP/3 leads to server memory exposure. When a client requests multiple byte ranges of a file, HTTP.sys copies the range count before removing unsatisfiable ranges, then uses the stale (higher) count. This causes an extra response part that reads past the file buffer into adjacent kernel memory.
+
+How do attackers chain IIS2Bleed into remote code execution?
+
+On IIS servers, this memory leak can expose the contents of web.config, including ASP.NET machineKey values and database connection strings, because the IIS file cache places these files adjacent to the leaked buffer. With a leaked machineKey, an attacker can forge ASP.NET ViewState payloads and achieve unauthenticated remote code execution as the IIS application pool account. In researcher testing, the full attack chain completed in approximately 39 requests (about one second). A single crafted request can also crash the server with a kernel bugcheck (0x3B), causing denial of service.
+
+Microsoft rated the information disclosure component as “Important” with a CVSS 3.1 base score of 7.5. Security researchers rate the full IIS attack chain at CVSS 9.8 (Critical). SANS ISC described it as “trivially exploitable” for obtaining secrets like web.config and recommended prioritizing it for patching. No authentication is required to exploit this issue.
+
+Which Windows versions are affected?
+
+The following components are affected:
+
+Windows Server 2025 (including Server Core)
+
+Windows Server 2022 (including Server Core)
+
+Windows Server 2019 / Windows 10 version 1809 (including Server Core)
+
+Windows 10 versions 21H2 and 22H2
+
+Windows 11 versions 24H2, 25H2, 26H1, and 26H2
+
+Which deployments are most at risk?
+
+Any Windows service using HTTP.sys with HTTP/2 or HTTP/3 enabled is vulnerable to the memory leak, not only IIS. The full RCE chain requires HTTP/2 or HTTP/3 (enabled by default for HTTPS on IIS 10), 8.3 short filenames on the volume, and an explicit machineKey in web.config. ASP.NET Core sites are less affected because they lack the machineKey mechanism and do not use the IIS file cache. Windows Server 2016 is not listed in the advisory, though researchers noted the bug existed in every HTTP.sys build they examined.
+
+Why is CVE-2026-145705 high risk?
+
+At the time of writing, no public exploit code exists, and no in-the-wild exploitation has been observed. The CVE is not in CISA’s KEV catalog. However, the researchers stated their exploit will be released at a later date. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
+
+Successful exploitation could allow attackers to extract sensitive configuration data including encryption keys and database credentials, achieve full remote code execution on the web server, and potentially pivot to backend databases and internal infrastructure, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to patch and mitigate CVE-2026-145705
+
+Users should install the December 2026 security updates immediately:
+
+Windows Server 2025: KB5134635 (hotpatch KB5134633)
+
+Windows Server 2022: KB5133464
+
+Windows Server 2019 / Windows 10 1809: KB5134640
+
+Windows 11 24H2/25H2/26H2: KB5135566 (hotpatch KB5135659)
+
+Windows 11 26H1: KB5135564
+
+Windows 10 21H2/22H2: KB5134642
+
+Post-patch, organizations should rotate the machineKey and any connection-string passwords stored in web.config if the server was exposed before patching. Patching alone does not invalidate keys that may have already leaked. If exploitation is suspected, treat the server as compromised and investigate for web shells and unexpected worker-process child processes.
+
+Interim mitigation if you cannot patch yet
+
+Disabling HTTP/2 and HTTP/3 in HTTP.sys (by setting EnableHttp2Tls, EnableHttp2Cleartext, and EnableHttp3 to 0 under HKLM\SYSTEM\CurrentControlSet\Services\HTTP\Parameters and rebooting) is the only interim mitigation that stops both the memory leak and the crash. Note that this breaks gRPC and other HTTP/2-dependent features.
+
+Related: CVE-2026-142748 in .NET Framework
+
+CVE-2026-142748, a separate critical (CVSS 9.8) code-injection RCE in classic ASP.NET dynamic compilation on .NET Framework, was also fixed in December 2026. This requires separate .NET Framework security updates and is not covered by the Windows/HTTP.sys patches above.
+
+How Orca helps you find and prioritize vulnerable Windows and IIS assets
+
+Orca enables customers to quickly identify assets running vulnerable versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
+1b0d1d7cec62,6c6127fba28d,2026-12-07 19:53 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Network Security; Vulnerability Management; Endpoint Security,Article,21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets,https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/,"A critical vulnerability (CVE-2026-139281, CVSS 9","A critical vulnerability (CVE-2026-139281, CVSS 9.1) was disclosed affecting the Linux kernel’s IPv6 connection tracking subsystem, allowing attackers to bypass stateful firewall rules and reach services that should be blocked. Due to the potential for unauthorized access to internal services, immediate patching is recommended.
+
+CVE-2026-139281 at a glance
+
+Affected component: Linux kernel IPv6 connection tracking (Netfilter nf_conntrack_reasm.c)
+
+Severity: Critical, CVSS 9.1
+
+Authentication required: None
+
+Impact: Bypass of stateful iptables or nftables firewall rules to reach blocked services
+
+Affected versions: Kernel 2.6.15 through 7.3.x with IPv6 conntrack enabled, present for 21 years
+
+Exploitation status: No public proof-of-concept and no in-the-wild exploitation reported at the time of writing
+
+Fix: Upgrade to 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, or mainline 7.4-rc1
+
+What is CVE-2026-139281?
+
+The issue originates from the IPv6 fragment reassembly code in Netfilter’s connection tracking module (nf_conntrack_reasm.c), where the find_prev_fhdr() function stores a Next Header byte offset in a u8 variable. When a chain of IPv6 extension headers pushes the offset past 255 bytes, the value wraps to zero.
+
+The vulnerability was introduced in kernel 2.6.15 in January 2006 and has been present for 21 years. It was discovered by security researchers at France’s ANSSI (National Agency for Information Systems Security).
+
+How do attackers exploit the IPv6 firewall bypass?
+
+The wrapped offset causes conntrack to record a different transport-layer tuple than what the kernel actually delivers. For example, conntrack may log a packet as UDP port 53 (DNS) while it is delivered to UDP port 9999, allowing blocked traffic through stateful iptables or nftables rules.
+
+No authentication is required to exploit this issue, and the attack is deterministic with no race condition; the attacker controls the header chain layout and therefore the wrapped offset.
+
+Which Linux kernel versions are affected?
+
+The following components are affected: the Linux kernel’s nf_conntrack_reasm.c module, in all versions from 2.6.15 through 7.3.x where IPv6 conntrack is enabled (nf_defrag_ipv6 module loaded). This module is loaded automatically when IPv6 connection tracking or filtering is configured. Virtually all Linux servers, VMs, and containers using IPv6 with stateful firewall rules are potentially impacted.
+
+Which Linux distributions are affected?
+
+RHEL 8: Fixed via RHSA-2026:107608; RHEL 9, RHEL 10, and OpenShift RHCOS fixes are pending.
+
+Debian: Bookworm (12) and Trixie (13) are vulnerable; Sid and Forky carry the fix (7.3.6-1).
+
+Ubuntu: All supported kernel packages are listed as vulnerable, with fixes pending evaluation.
+
+AlmaLinux: Fixed via ALSA-2026:107608.
+
+Why is CVE-2026-139281 high risk?
+
+At the time of writing, no proof-of-concept exploit has been publicly released, and no in-the-wild exploitation has been reported. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
+
+Successful exploitation could allow attackers to bypass firewall rules to access restricted services, reach internal network endpoints that should be isolated, and potentially pivot through exposed services, leading to data exposure or further infrastructure compromise.
+
+How to patch and mitigate CVE-2026-139281
+
+Users should upgrade to the following patched kernel versions:
+
+5.10.275
+
+5.15.226
+
+6.1.193
+
+6.6.163
+
+6.12.119
+
+6.18.65
+
+7.3.6
+
+Mainline 7.4-rc1
+
+As a workaround, administrators can disable IPv6 on systems that do not require it, or drop IPv6 fragments at the network border to eliminate the attack path.
+
+How Orca helps you find and prioritize vulnerable Linux kernel assets
+
+Orca enables customers to quickly identify assets running vulnerable kernel versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
+c83772bbf05d,747ae08aa600,2026-12-07 19:52 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Server & Workload Protection; Vulnerability Management; Email and Collaboration Security,Article,Microsoft Exchange Server Zero-Day Actively Exploited in the Wild,https://orca.security/resources/blog/microsoft-exchange-server-zero-day-actively-exploited-in-the-wild/,How do attackers exploit the Exchange OWA zero-day,"A critical spoofing vulnerability (CVE-2026-145693, CVSS 9.3) was disclosed affecting Microsoft Exchange Server’s Outlook Web Access (OWA), allowing attackers to execute arbitrary JavaScript in a victim’s authenticated browser session via specially crafted emails. Due to the potential for data exfiltration, business email compromise, and lateral movement, immediate application of available mitigations is required. No permanent patch is available at this time.
+
+CVE-2026-145693 at a glance
+
+Affected product: Microsoft Exchange Server (on-premises) Outlook Web Access (OWA)
+
+Severity: Critical, CVSS 9.3
+
+Authentication required: None
+
+Impact: Arbitrary JavaScript execution in the victim’s authenticated OWA session (cross-site scripting, CWE-79)
+
+Exploitation status: Confirmed by Microsoft as actively exploited in the wild
+
+Not affected: Exchange Online (Microsoft 365)
+
+Fix: No permanent patch yet; apply Microsoft’s Exchange Emergency Mitigation (M2.1.x) or run the EOMT
+
+What is CVE-2026-145693?
+
+The issue originates from improper neutralization of input during web page generation (CWE-79), where insufficient sanitization of email content leads to cross-site scripting in the OWA interface.
+
+How do attackers exploit the Exchange OWA zero-day?
+
+By sending a specially crafted email containing malicious JavaScript, attackers can execute code in the victim’s browser context when the email is opened and interacted with in OWA, potentially gaining full access to the victim’s mailbox, sending emails on their behalf, and hijacking their session. No authentication is required to exploit this issue.
+
+Which Exchange Server versions are affected?
+
+The following components are affected:
+
+Microsoft Exchange Server Subscription Edition (SE): All deployments, regardless of update level
+
+Microsoft Exchange Server 2019: All cumulative updates (unsupported, permanently vulnerable unless enrolled in Period 2 ESU)
+
+Microsoft Exchange Server 2016: All cumulative updates (unsupported, permanently vulnerable unless enrolled in Period 2 ESU)
+
+Exchange Online (Microsoft 365) is not affected by this vulnerability.
+
+Which Exchange deployments are most at risk?
+
+These components are deployed widely across enterprise environments for on-premises email infrastructure. Organizations running any version of on-premises Exchange Server with OWA enabled are at risk, particularly those with internet-facing OWA deployments.
+
+Why is CVE-2026-145693 high risk?
+
+A security update for Exchange Server SE is forthcoming, but Microsoft has not provided a release date. At the time of writing, exploitation is confirmed in the wild, making this vulnerability high risk, especially for internet-facing OWA deployments.
+
+Successful exploitation could allow attackers to read the victim’s entire mailbox, send emails as the victim to conduct business email compromise, and potentially hijack the authenticated session, leading to data exposure, unauthorized access to sensitive communications, and further compromise of the Exchange environment.
+
+How to mitigate CVE-2026-145693
+
+Microsoft has confirmed active exploitation in the wild and has re-applied the mitigation originally deployed for CVE-2026-42897 (a related spoofing flaw disclosed in May 2026). Administrators should take the following steps immediately:
+
+Verify that the Exchange Emergency Mitigation (EM) Service is enabled and functioning. Mitigation ID M2.1.x should be applied automatically on supported versions. Use the Exchange Health Checker script to confirm.
+
+For disconnected or air-gapped environments, run the Exchange On-premises Mitigation Tool (EOMT): .\EOMT.ps1 -CVE ""CVE-2026-42897""
+
+Be aware that the mitigation does not protect sessions in Internet Explorer or Edge in IE mode, and may cause minor functional issues with OWA Print Calendar, inline images in the reading pane, and OWA light mode.
+
+Organizations still running Exchange 2016 or 2019 should plan migration to Exchange Server SE or Exchange Online, as these versions are unsupported and will not receive patches outside of ESU enrollment.
+
+How Orca helps you find and prioritize vulnerable Exchange Server assets
+
+Orca enables customers to quickly identify assets running vulnerable versions of Exchange Server, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
+100c7eb3896d,146bd2d7dcd6,2026-12-07 19:50 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Identity Security Posture Management,Article,Critical PingIDM Vulnerabilities Actively Exploited in the Wild,https://orca.security/resources/blog/critical-pingidm-vulnerabilities-actively-exploited-in-the-wild/,CVE-2026-80325 (CWE-732: Incorrect Permission Assignment for Critical Resource) allows an authenticated attacker with low privileges to execute arbitrary scripts on the IDM...,"Two critical vulnerabilities (CVE-2026-80325, CVSS 9.9 and CVE-2026-80326, CVSS 8.8) were disclosed affecting Ping Identity’s PingIDM (formerly ForgeRock Identity Management), allowing attackers to execute arbitrary scripts and escalate privileges via policy object validation and managed object copying flaws. Due to the confirmed active exploitation and CISA KEV listing, immediate patching is required.
+
+CVE-2026-80325 and CVE-2026-80326 at a glance
+
+Affected product: Ping Identity PingIDM (formerly ForgeRock Identity Management)
+
+Severity: Critical, CVSS 9.9 (CVE-2026-80325) and CVSS 8.8 (CVE-2026-80326)
+
+Authentication required: Low-privileged account only; no administrator access or user interaction needed
+
+Impact: Arbitrary script execution and privilege escalation to full application takeover
+
+Exploitation status: Actively exploited in the wild
+
+CISA KEV: Both CVEs added December 4, 2026, with a federal remediation deadline of December 7, 2026
+
+Fix: Upgrade to PingIDM 8.1.2, 8.0.3, or 7.5.4 and apply the configuration update in PingIDM-SECADV202607
+
+What are CVE-2026-80325 and CVE-2026-80326?
+
+The issues originate from PingIDM’s permission handling mechanisms.
+
+CVE-2026-80325 (CWE-732: Incorrect Permission Assignment for Critical Resource) allows an authenticated attacker with low privileges to execute arbitrary scripts on the IDM server by abusing policy object validation, leading to complete application compromise.
+
+CVE-2026-80326 (CWE-281: Improper Preservation of Permissions) enables a lower-privileged authenticated user to bypass field-level access controls through managed object copying, resulting in privilege escalation and potential takeover of the application.
+
+How do attackers exploit the PingIDM vulnerabilities?
+
+Both vulnerabilities are network-accessible, require only low-level authentication (not administrator access), need no user interaction, and carry total technical impact per CISA’s SSVC assessment. CISA added both CVEs to its Known Exploited Vulnerabilities (KEV) catalog on December 4, 2026, with a federal remediation deadline of December 7, 2026.
+
+Which PingIDM versions are affected?
+
+The following components are affected:
+
+CVE-2026-80325: PingIDM versions 7.3.0 through 7.3.3, 7.4.0 through 7.4.3, 7.5.0 through 7.5.3, 8.0.0 through 8.0.2, and 8.1.0 through 8.1.1.
+
+CVE-2026-80326: PingIDM versions 7.0.0 through 7.0.4, 7.1.0 through 7.1.6, 7.2.0 through 7.2.2, 7.3.0 through 7.3.3, 7.4.0 through 7.4.3, 7.5.0 through 7.5.3, 8.0.0 through 8.0.2, and 8.1.0 through 8.1.1.
+
+Which PingIDM deployments are most at risk?
+
+PingIDM is widely used in enterprise environments for cloud and hybrid identity governance, provisioning, and lifecycle management. Organizations relying on PingIDM for identity management across their infrastructure are at risk.
+
+Why are the PingIDM vulnerabilities high risk?
+
+At the time of writing, no public proof-of-concept exploit has been released, but CISA has confirmed active exploitation in the wild. The severity of these flaws, combined with the low barrier to exploitation, makes them high risk, especially for internet-facing PingIDM deployments.
+
+Successful exploitation could allow attackers to execute arbitrary scripts on the server, escalate privileges from a low-level account to full application control, and potentially access sensitive identity data, leading to service disruption, data exposure, or full infrastructure compromise.
+
+How to patch and mitigate CVE-2026-80325 and CVE-2026-80326
+
+Users should upgrade immediately to PingIDM 8.1.2, 8.0.3, or 7.5.4 and apply the required configuration update described in vendor advisory PingIDM-SECADV202607. Organizations on older branches (7.4 and below) should consult the vendor advisory for specific remediation steps. Additionally, organizations should:
+
+Restrict network access to PingIDM management interfaces.
+
+Audit policy objects and managed objects for unexpected modifications.
+
+Rotate credentials if tampering is suspected.
+
+Perform forensic triage to detect prior compromise.
+
+Federal agencies must remediate by December 7, 2026 under BOD 22-01.
+
+How Orca helps you find and prioritize vulnerable PingIDM assets
+
+Orca enables customers to quickly identify assets running vulnerable versions of PingIDM, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
+0b58fac8af9d,be14729efc1b,2026-12-07 19:48 UTC,"Attacks, Breaches & Threat Intel",Orca Security,Orca Security Blog,Code Security; Data Security Posture Management; Identity Security Posture Management; Endpoint Security,Article,"HashiCorp GitHub Breach Reportedly Exposes Production Signing Keys, Threatening Terraform and Vault Supply Chain",https://orca.security/resources/blog/hashicorp-github-breach-reportedly-exposes-production-signing-keys-threatening-terraform-and-vault-supply-chain/,"Orca’s platform highlights affected assets directly, helping security teams focus on the most critical remediation paths first","On December 5, 2026, attackers compromised two HashiCorp bot accounts and used them to push malicious branches into at least 12 repositories within HashiCorp’s GitHub organization. The rogue branches contained malicious GitHub Actions workflows and Go test files designed to exfiltrate CI/CD secrets from automated build and test jobs. Security researchers disclosed the findings on December 7, 2026.
+
+HashiCorp GitHub breach at a glance
+
+What happened: Two compromised HashiCorp bot accounts pushed malicious branches into at least 12 repositories on December 5, 2026
+
+Affected repositories: Vault, Packer, the HashiCorp Developer Portal, and the official Terraform providers for AWS, Google Cloud, and Microsoft Azure (HCP Terraform provider also suspected)
+
+Reportedly exposed: Production and staging release signing keys, Signore credentials, and multiple CI/CD tokens
+
+CVE: None assigned at the time of writing
+
+Status: No evidence so far that stolen credentials were used to publish malicious software; HashiCorp had not publicly commented at the time of writing
+
+Immediate action: Freeze upgrades to affected HashiCorp products and pin exact, known-good versions
+
+What happened in the HashiCorp GitHub breach?
+
+The attackers encoded stolen credential values before printing them to publicly accessible GitHub Actions job logs, bypassing GitHub’s automatic secret masking. According to the researchers, GitHub Actions run logs show credentials leaving the CI/CD environment of repositories for Vault, Packer, the HashiCorp Developer Portal, and the official Terraform providers for AWS, Google Cloud, and Microsoft Azure. The HCP Terraform provider is also suspected to be affected.
+
+Which credentials were exposed?
+
+The stolen credentials reportedly include:
+
+Production and staging release signing keys
+
+Credentials for Signore, HashiCorp’s software-signing service
+
+An Artifactory token for build artifact storage
+
+A Terraform Registry sync token
+
+Multiple GitHub tokens
+
+A Vercel API token tied to the HashiCorp developer portal
+
+Why is the HashiCorp breach a supply-chain risk?
+
+The exposure of production release signing keys represents a critical supply-chain risk. An attacker with valid signing keys could build, sign, and distribute trojanized Terraform providers or HashiCorp binaries that pass cryptographic signature verification. The Vercel API token exposure adds the risk of compromised installation instructions on HashiCorp’s developer website, potentially redirecting users to malicious downloads.
+
+While researchers found no evidence that stolen credentials were used to publish malicious software or tamper with default or release branches, the potential for downstream compromise remains high. GitHub’s security mechanisms blocked some suspicious workflow runs, and the attackers’ attempts to reach HashiCorp’s internal CI Vault instance failed. However, the window of exposure means organizations relying on automated upgrades or floating version tags are particularly at risk. HashiCorp had not publicly commented on the reports at the time of writing.
+
+Indicators of compromise
+
+The following indicators of compromise have been identified:
+
+32.197.127[.]15:8443 – credential exfiltration destination
+
+32.197.127[.]15:18739 – credential exfiltration destination
+
+82.47.0[.]124 – source IP for webhook test
+
+How to protect your environment after the HashiCorp breach
+
+Organizations using affected HashiCorp products should take the following steps:
+
+Freeze upgrades: Suspend all upgrades to affected HashiCorp products, including the AWS, Google Cloud, Azure, and HCP Terraform providers, Vault, Consul, and Packer, until HashiCorp confirms full credential rotation and remediation.
+
+Pin exact versions: Replace floating version constraints and “latest” tags with exact, known-good versions or image digests.
+
+Commit lock files: Ensure .terraform.lock.hcl is committed with checksums recorded before December 5, 2026. Terraform validates downloads against these checksums.
+
+Disable auto-updates: Pause Dependabot, Renovate, and terraform init -upgrade for affected providers.
+
+Cross-verify installations: Check installation commands from HashiCorp’s developer site against an independent, known-good source.
+
+Verify new releases: Before adopting any HashiCorp release published after December 5, 2026, check that it appears in HashiCorp’s normal release channels with a matching tag, changelog, and announcement. A valid signature alone is not enough.
+
+Monitor for official guidance: Watch for a HashiCorp security advisory (HCSEC bulletin) confirming scope, credential rotation status, and whether new releases are safe.
+
+How Orca helps you find and prioritize affected HashiCorp assets
+
+Orca enables customers to quickly identify cloud assets running affected HashiCorp products, including Vault, Consul, Terraform, and Packer installed from OS packages or running in container images, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk.
+
+For this incident, there is no CVE to scan for yet; the primary risk is supply-chain compromise of future releases. Orca customers using Terraform, Vault, Consul, or Packer in their cloud environments should ensure they are running pinned, known-good versions. Orca’s vulnerability scanning will detect known CVEs in deployed HashiCorp products once advisories are issued. Orca’s platform highlights affected assets directly, helping security teams focus on the most critical remediation paths first."
+4dc2986dc7f0,ec478d019259,2026-12-07 19:46 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; File Security; Identity Security Posture Management,Article,10 Veeam and OpenEMR Vulnerabilities Under Active Exploitation in Multi-Stage Attacks,https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/,"A series of critical vulnerabilities affecting Veeam Service Provider Console and OpenEMR are being actively exploited in the wild, with attackers chaining multiple flaws to...","A series of critical vulnerabilities affecting Veeam Service Provider Console and OpenEMR are being actively exploited in the wild, with attackers chaining multiple flaws to achieve full system compromise within minutes. Due to the severity and confirmed exploitation, immediate patching is required.
+
+Veeam and OpenEMR vulnerabilities at a glance
+
+Affected products: Veeam Service Provider Console (VSPC) and OpenEMR
+
+Severity: Critical, up to CVSS 9.9 (10 CVEs ranging from CVSS 6.5 to 9.9)
+
+Exploitation status: Actively exploited in the wild in parallel campaigns targeting internet-exposed systems
+
+EU KEV: CVE-2026-58072 and CVE-2026-58073 added to the EU Known Exploited Vulnerabilities catalogue on November 23, 2026
+
+Impact: Credential theft, persistent backdoors, and full remote code execution
+
+Fix: Upgrade Veeam VSPC to 9.3.0.35057 or later and OpenEMR to 8.5.0 or later
+
+What is happening with Veeam VSPC and OpenEMR?
+
+Two widely deployed enterprise products are under active attack in parallel campaigns targeting internet-exposed systems.
+
+Veeam Service Provider Console (VSPC)
+
+The Canadian Centre for Cyber Security updated advisory AV26-777 on December 2, 2026, warning that CVE-2026-58072 (arbitrary file write leading to RCE, CVSS 9.0) and CVE-2026-58073 (unauthenticated agent impersonation to steal credentials, CVSS 9.5) are being exploited in the wild. Both vulnerabilities were added to the EU Known Exploited Vulnerabilities catalogue on November 23, 2026. Veeam patched these in version 9.3.0.35057, released August 4, 2026, meaning attackers have had four months since the patch to reverse-engineer and weaponize the vulnerabilities. VSPC is used by managed service providers to administer backup infrastructure for multiple tenants, making a compromise especially impactful.
+
+OpenEMR
+
+Security researchers documented over 1,000 attacks from 12 IP addresses starting November 9, 2026. Eight OpenEMR vulnerabilities are being chained in multi-stage attacks that progress from initial access to full persistence in under four minutes.
+
+How do attackers chain the OpenEMR vulnerabilities?
+
+Credential theft: Attackers read sqlconf.php to steal database credentials, then use SQL injection (CVE-2026-124469, CVSS 9.4) to extract usernames and password hashes from the users_secure table.
+
+Web shell deployment: Using arbitrary file read/write flaws (CVE-2026-124450, CVE-2026-124490, CVE-2026-124446), attackers write PHP web shells disguised as Smarty template cache files.
+
+Multi-architecture implant: Via command injection (CVE-2026-32238, CVSS 9.1), attackers download and deploy a multi-architecture implant supporting amd64, arm64, i386, arm, mips, and mipsle. The implant establishes five layers of persistence (systemd service, crontab, profile.d, bashrc/profile injection, XDG autostart) and installs an SSH backdoor.
+
+Which Veeam and OpenEMR versions are affected?
+
+The following components are affected:
+
+Veeam Service Provider Console versions 9, 9.1, and 9.2 (builds up to 9.2.1.33875). VSPC is used primarily by managed service providers and enterprises managing Veeam backup infrastructure. These systems are commonly deployed in cloud-connected and hybrid environments.
+
+OpenEMR versions prior to 8.5.0. OpenEMR is the most widely deployed open-source electronic health record system, used by healthcare organizations worldwide. Many instances are self-hosted and internet-exposed.
+
+Which CVEs are being exploited?
+
+CVE-2026-58073 – Veeam VSPC, CVSS 9.5: Unauthenticated agent impersonation leading to credential theft.
+
+CVE-2026-58072 – Veeam VSPC, CVSS 9.0: Arbitrary file write leading to remote code execution.
+
+CVE-2026-24849 – OpenEMR, CVSS 9.9: Arbitrary file read.
+
+CVE-2026-124469 – OpenEMR, CVSS 9.4: SQL injection enabling credential extraction.
+
+CVE-2026-124490 – OpenEMR, CVSS 9.4: Arbitrary file read/write.
+
+CVE-2026-124450 – OpenEMR, CVSS 9.3: Arbitrary file read/write enabling web shell deployment.
+
+CVE-2026-32238 – OpenEMR, CVSS 9.1: OS command injection enabling implant deployment.
+
+CVE-2026-124446 – OpenEMR, CVSS 8.7: Arbitrary file read/write.
+
+CVE-2026-124488 – OpenEMR, CVSS 8.6: Encounter form bypass.
+
+CVE-2026-126443 – OpenEMR, CVSS 6.5: Authentication bypass.
+
+Why are these vulnerabilities high risk?
+
+The OpenEMR campaign demonstrates full kill-chain exploitation: initial access, credential theft, persistence, and backdoor access, all within minutes. The speed and automation of these attacks indicate that adversaries are using scripted toolchains, leaving minimal time for defenders to respond manually.
+
+Successful exploitation allows attackers to steal credentials, deploy persistent backdoors, and achieve full remote code execution, leading to service disruption, data exposure, or complete infrastructure compromise.
+
+How to patch and mitigate the Veeam and OpenEMR vulnerabilities
+
+Veeam Service Provider Console
+
+Upgrade immediately to version 9.3.0.35057 or later (KB4893). Audit for unauthorized access to managed agent credentials and review backup infrastructure for signs of compromise.
+
+OpenEMR
+
+Update to version 8.5.0 or later (released October 26, 2026). In addition to patching:
+
+Restrict direct internet exposure of OpenEMR instances.
+
+Audit for web shells in web-accessible directories.
+
+Check for unauthorized SSH keys with the “crawler-fleet” comment in authorized_keys files.
+
+Inspect for persistence mechanisms including systemd-cache.service, /etc/profile.d/sysd-cache.sh, and XDG autostart entries.
+
+Rotate database credentials and reset user passwords, as attackers are known to read sqlconf.php and extract bcrypt hashes.
+
+Indicators of compromise
+
+Primary C2 IP: 179.43.189.122
+
+C2 domains: clarity-ms-analytics.com, wpengine-myloenergy.com, wpengine-parlaclinic.com, and wpengine-gastro.org
+
+How Orca helps you find and prioritize vulnerable Veeam and OpenEMR assets
+
+Orca enables customers to quickly identify assets running vulnerable versions of Veeam Service Provider Console and OpenEMR, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s agentless scanning detects unpatched versions deployed in cloud environments, while file integrity and malware scanning capabilities can identify web shells and unauthorized SSH keys planted by attackers.
+
+Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
+381216e53f27,381216e53f27,2026-12-03 19:51 UTC,"Policy, Legal & Compliance",Orca Security,Orca Security Blog,Data Security Posture Management; AI Security; Cloud Risk Management,Article,NSA and Industry Leaders Say Move to Post-Quantum Cryptography Now,https://orca.security/resources/blog/nsa-and-industry-leaders-say-move-to-post-quantum-cryptography-now/,"Both point to the same first step: inventory every place your organization depends on quantum-vulnerable cryptography, then assess risk and prioritize fixes now","Key takeaways
+
+On December 2, 2026, the NSA advised National Security Systems owners, operators, and vendors to move to post-quantum cryptography (PQC) immediately.
+
+The same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement backing the guidance and calling for migration to NIST’s PQC standards as soon as possible.
+
+Both point to the same first step: inventory every place your organization depends on quantum-vulnerable cryptography, then assess risk and prioritize fixes now.
+
+“Harvest now, decrypt later” means data encrypted today is already at risk. Security teams that wait will face higher costs and harder migrations.
+
+What the NSA’s post-quantum cryptography advisory says
+
+In a December 2 advisory, the NSA told National Security Systems owners, operators, and vendors to start moving to PQC now. The urgency comes from two places. First, new discoveries affect some of the cryptography in use today. Second, quantum computing remains an ongoing threat. Attackers are already collecting encrypted data so they can decrypt it later.
+
+The NSA’s advice is simple: find the systems that rely on quantum-vulnerable cryptography, build a plan to modernize them, and write PQC standards and frameworks into purchasing requirements. Firmware and hardware need extra attention, because their cryptography is often hard or impossible to change after a device ships.
+
+The same day, eight of the largest technology companies published a joint statement supporting the government’s guidance. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle called for organizations to adopt NIST’s PQC standards as soon as possible and committed to helping governments and organizations make the transition across the internet.
+
+What the PQC migration push means for security teams
+
+When the NSA and the companies that run much of the world’s cloud and internet infrastructure say the same thing on the same day, PQC stops being a future problem and becomes an active security program.
+
+Federal deadlines were already in motion, with agency migration plans having been due in October 2026 and high-value federal systems needing to move key establishment to PQC by the end of 2030. This week’s announcements remove any reason to wait, and that pressure will soon reach contractors, regulated industries, and their suppliers.
+
+The hard part is not choosing new algorithms. It is finding every RSA and ECC key, certificate, and crypto library across sprawling multi-cloud environments, then deciding what to fix first. Security teams should start with a complete cryptographic inventory, prioritize the assets that are internet-exposed or can reach sensitive data, and build crypto agility into new systems and procurement so the next algorithm change is easier than this one.
+
+How Orca can help
+
+Orca gives security teams the inventory-first starting point that both the NSA and industry leaders are calling for. Orca’s Cryptography Bill of Materials (CBOM) continuously discovers keys, certificates, SSH keys, and crypto libraries across your cloud, showing algorithms, key lengths, and expiration dates. PQC Impact then categorizes assets as Vulnerable, Weakened, or Resistant, and Orca’s attack path analysis shows which quantum-vulnerable assets are internet-exposed or can reach your most sensitive data. From there, teams can track progress on a dedicated PQC dashboard, map findings to built-in PQC frameworks, and catch harvest-now, decrypt-later activity with PQC runtime detections. Support for CNSA 2.0, the NSA’s recommended target framework, is coming to Orca in the next few weeks, so teams can measure their progress directly against it.
+
+To learn more, read Quantum deadlines are here. Meet Orca’s new tools for PQC readiness and Post-Quantum Cryptography Is Here. Orca Can Help blogs, or download the Post-Quantum Cryptography data sheet.
+
+About the Orca Cloud Security Platform
+
+Orca is the leading independent Cloud, Code, AI, and Runtime security solution. The Orca Platform gives security teams full visibility and risk-based prioritization across their cloud estate, including the cryptography that underpins it, so they can focus on the risks that matter most. Want to see where your quantum risk lives? Schedule a personalized 1:1 demo with one of our experts."
