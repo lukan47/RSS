@@ -252,6 +252,24 @@ PRODUCT_VERBS = [
     "adds support", "now supports", "enhances", "unifies", "~expands", "~adds", "~extends", "now protects", "now offers", "now includes",
 ]
 
+# Pricing & licensing: what a vendor charges, how it packages and licenses its products ("Falcon Flex", "Broadcom changes VMware licensing").
+PRICING_KEYWORDS = [
+    "pricing", "price hike", "price hikes", "price increase", "price increases", "price cut", "price cuts", "price drop",
+    "raises prices", "raising prices", "cuts prices", "lowers prices", "price change", "price changes", "list price", "~msrp",
+    "licensing", "relicens", "license fee", "license fees", "license model", "license change", "license changes", "license agreement",
+    "license terms", "licence fee", "licence terms", "enterprise license", "enterprise agreement", "volume discount",
+    "~per user", "~per endpoint", "~per seat", "~per device", "~per agent", "~per workload", "~per node",
+    "usage-based", "consumption-based", "consumption model", "pay-as-you-go", "pay as you go", "flex licensing", "falcon flex",
+    "rate card", "total cost of ownership", "~tco", "free tier", "free plan", "freemium", "pricing tier", "pricing tiers",
+    "subscription pricing", "subscription model", "subscription plan", "subscription plans", "subscription tier", "subscription tiers",
+    "subscription fee", "subscription price", "bundle pricing",
+    "contract renewal", "license renewal", "subscription renewal", "renewal pricing",
+]
+# Generic words: they only count when the title carries nothing from _PRICING_EXCLUSIONS (see below)
+PRICING_WEAK = [
+    "license", "licenses", "licensed", "licence", "licences", "discount", "discounts", "discounted", "free trial", "~credits", "~eula",
+]
+
 CATEGORIES = {
     "Vulnerabilities & Patching": [
         "zero-day", "zero day", "0-day", "0day",
@@ -265,6 +283,9 @@ CATEGORIES = {
         "vulnerab", "flaw", "security update", "security patch", "security advisory", "hotfix",
         "~patch", "~patches", "~patched", "~patching", "~bug", "~bugs", "bug bounty", "pwn2own",
         "bypass", "sandbox escape", "cumulative update", "kb5", "secure boot",
+    ],
+    "Pricing & Licensing": [
+        *PRICING_KEYWORDS, *PRICING_WEAK,
     ],
     "Business & Industry News": [
         *ACQUISITION_KEYWORDS,
@@ -1959,7 +1980,16 @@ _THREAT_WORDS = {
     "leak", "leaked", "stolen", "targeting", "targets", "targeted", "espionage", "extortion",
 }
 # (keywords, words that cancel them): "Mustang Panda Adds Rootkit" is an attack, "Fake Merger & Acquisition Scams" is a scam.
-_KEYWORD_GUARDS = [(set(ACQUISITION_KEYWORDS), _ACQ_EXCLUSIONS), (set(PRODUCT_VERBS), _THREAT_WORDS)]
+# Pricing words are ignored in financing news ("prices $500M notes", "IPO pricing"), in threat news ("stolen license keys", "revoked
+# after a cyberattack") and in everyday uses of "license" (drivers license, license plate).
+_PRICING_EXCLUSIONS = _THREAT_WORDS | {
+    "cyberattack", "cyberattacks", "incident", "incidents", "stole", "steal", "steals", "revoked", "plate", "plates", "drivers", "driver",
+    "driving", "cameras", "gray", "grey", "transfer", "surveillance", "deceive", "poison", "intrusion", "intrusions",
+    "ipo", "offering", "notes", "shares", "stock", "convertible", "senior", "debt", "bond", "bonds", "dividend", "dividends",
+    "earnings", "revenue", "valuation",
+}
+_KEYWORD_GUARDS = [(set(ACQUISITION_KEYWORDS), _ACQ_EXCLUSIONS), (set(PRODUCT_VERBS), _THREAT_WORDS),
+                   (set(PRICING_KEYWORDS) | set(PRICING_WEAK), _PRICING_EXCLUSIONS)]
 
 # An article from a vendor's own blog or news feed that names no vendor in its title is filed under that vendor
 # (vendor posts rarely name themselves in their titles).
@@ -2262,6 +2292,7 @@ CATEGORY_COLORS = {
     "Business & Industry News":            "#3498db",  # blue
     "Policy, Legal & Compliance":          "#8e6bd6",  # violet
     "Product & Roadmap":                   "#1abc9c",  # teal
+    "Pricing & Licensing":                 "#e0a800",  # gold
     FALLBACK_CATEGORY:                     "#95a5a6",  # grey
 }
 
@@ -2369,6 +2400,13 @@ def _build_dropdown() -> str:
       <div class="view-switch" role="group" aria-label="Group rows by">
         <button type="button" id="view-category" aria-pressed="true">Category</button>
         <button type="button" id="view-vendor" aria-pressed="false">Vendor</button>
+      </div>
+    </div>
+    <div class="dropdown-group">
+      <label>Layout:</label>
+      <div class="view-switch" role="group" aria-label="Show articles as cards or as a table">
+        <button type="button" id="layout-cards" aria-pressed="true">Cards</button>
+        <button type="button" id="layout-table" aria-pressed="false">Table</button>
       </div>
     </div>
     <div class="dropdown-group">
@@ -2567,6 +2605,7 @@ def _build_dropdown() -> str:
       head.appendChild(btn);
       const body = document.createElement('div');
       body.className = 'col-body';
+      body.appendChild(tableHead());
       items.forEach(card => body.appendChild(card));
       col.appendChild(head);
       col.appendChild(body);
@@ -2603,6 +2642,40 @@ def _build_dropdown() -> str:
         if (b) b.addEventListener('click', () => { if (viewBy !== m) regroup(m); });
       });
       if (viewBy !== 'category') regroup(viewBy);
+    }
+
+    // Layout: cards (default) or a table with every detail of a card in its own column. The cards themselves do not change,
+    // so filters, search, grouping, the details popup and the Rows by switch all keep working in both layouts.
+    let layout = stored('ciLayout') === 'table' ? 'table' : 'cards';
+
+    function tableHead() {
+      const head = document.createElement('div');
+      head.className = 'table-head';
+      (window.CI_TABLE_COLUMNS || []).forEach(label => {
+        const cell = document.createElement('span');
+        cell.textContent = label;
+        head.appendChild(cell);
+      });
+      return head;
+    }
+
+    function setLayout(mode) {
+      layout = mode;
+      document.querySelector('.grid').classList.toggle('layout-table', mode === 'table');
+      ['cards', 'table'].forEach(m => {
+        const b = document.getElementById('layout-' + m);
+        if (b) b.setAttribute('aria-pressed', m === mode ? 'true' : 'false');
+      });
+      store('ciLayout', mode === 'table' ? 'table' : '');
+      updateRows();
+    }
+
+    function initializeLayout() {
+      ['cards', 'table'].forEach(m => {
+        const b = document.getElementById('layout-' + m);
+        if (b) b.addEventListener('click', () => { if (layout !== m) setLayout(m); });
+      });
+      if (layout === 'table') setLayout('table');
     }
 
     // Watchlist: show only the cards that match watchlist.json
@@ -2693,7 +2766,9 @@ def _build_dropdown() -> str:
         const body = col.querySelector('.col-body');
         const btn = col.querySelector('.col-toggle');
         if (!body || !btn) return;
-        btn.hidden = !col.classList.contains('expanded') && body.scrollWidth <= body.clientWidth + 1;
+        // cards scroll sideways, the table scrolls down
+        const overflows = layout === 'table' ? body.scrollHeight > body.clientHeight + 1 : body.scrollWidth > body.clientWidth + 1;
+        btn.hidden = !col.classList.contains('expanded') && !overflows;
       });
     }
 
@@ -2747,7 +2822,7 @@ def _build_dropdown() -> str:
 
     // Initialize on page load
     document.addEventListener('DOMContentLoaded', () => {
-      [populateFilters, populateModules, initializeCategoryExports, initializeSearch, initializeRowToggles, initializeViewSwitch, restoreFilterPreference, initializeWatch, initializeGrouping].forEach(fn => {
+      [populateFilters, populateModules, initializeCategoryExports, initializeSearch, initializeRowToggles, initializeViewSwitch, initializeLayout, restoreFilterPreference, initializeWatch, initializeGrouping].forEach(fn => {
         try {
           fn();
         } catch (err) {
@@ -2822,7 +2897,7 @@ def build_html(articles: list[dict], label: str, history: list[dict] | None = No
           <button type="button" class="col-toggle" hidden>Show all</button>
         </div>
         <div class="col-body">
-          {"".join(cards)}
+          {TABLE_HEAD_HTML}{"".join(cards)}
         </div>
       </div>""")
 
@@ -2836,6 +2911,7 @@ def build_html(articles: list[dict], label: str, history: list[dict] | None = No
     globals_js = ("window.CI_GROUPS=" + json.dumps({"category": list(CATEGORY_COLORS), "vendor": VENDOR_ORDER})
                   + ";window.CI_COLORS=" + json.dumps({**CATEGORY_COLORS, **VENDOR_COLORS})
                   + ";window.CI_NO_VENDOR=" + json.dumps(NO_VENDOR)
+                  + ";window.CI_TABLE_COLUMNS=" + json.dumps(list(TABLE_COLUMNS))
                   + ";window.CI_STORIES=" + json.dumps({st["id"]: st["members"] for st in (trending or [])}).replace("</", "<\\/") + ";")
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -3611,6 +3687,10 @@ CAROUSEL_JS = r"""
 })();
 """
 
+# Column labels of the table layout (the first-load rows get them from here, rebuilt rows from window.CI_TABLE_COLUMNS)
+TABLE_COLUMNS = ("Date", "Source", "Article", "Category / Vendor", "Modules", "Summary")
+TABLE_HEAD_HTML = '<div class="table-head">' + "".join(f"<span>{c.replace('&', '&amp;')}</span>" for c in TABLE_COLUMNS) + "</div>"
+
 DASH_VIEW_CSS = r"""
   .topbar-links { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
   .card.watched { box-shadow: inset 3px 0 0 #f1c40f; }
@@ -3646,6 +3726,29 @@ DASH_VIEW_CSS = r"""
   .view-switch button:hover { color: #fff; }
   .view-switch button[aria-pressed="true"] { background: #DA291C; color: #fff; font-weight: 600; }
   .view-switch button:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+
+  /* ── Table layout: the same cards as rows, one column per detail ── */
+  .table-head { display: none; }
+  .grid.layout-table { --tcols: 150px 150px minmax(300px, 1.6fr) 210px 190px minmax(240px, 1.4fr); }
+  .grid.layout-table .col-body { display: block; padding: 0; max-height: 460px; overflow: auto; scroll-snap-type: none; }
+  .grid.layout-table .col.expanded .col-body { max-height: none; overflow-x: auto; }
+  .grid.layout-table .table-head, .grid.layout-table .card {
+    display: grid; grid-template-columns: var(--tcols); column-gap: 14px; align-items: start; min-width: 1240px; }
+  .grid.layout-table .table-head {
+    position: sticky; top: 0; z-index: 2; background: #1a1d27; border-bottom: 1px solid #2a2d3e; padding: 7px 16px;
+    font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.06em; color: #7d8299; font-weight: 700; }
+  .grid.layout-table .card { flex: none; max-width: none; border-radius: 0; background: transparent; border-bottom: 1px solid #222638; padding: 9px 16px; }
+  .grid.layout-table .card:hover { background: #1a1d27; }
+  .grid.layout-table .card.hide-search, .grid.layout-table .card.hide-module, .grid.layout-table .card.hide-group,
+  .grid.layout-table .card.hide-category, .grid.layout-table .card.hide-vendor, .grid.layout-table .card.hide-watch { display: none; }
+  .grid.layout-table .card-meta { display: contents; }
+  .grid.layout-table .card-meta .date { grid-column: 1; grid-row: 1; flex-wrap: wrap; gap: 4px; white-space: normal; color: #8a8fa3; }
+  .grid.layout-table .card-meta .source { grid-column: 2; grid-row: 1; white-space: normal; overflow: visible; }
+  .grid.layout-table .card-title { grid-column: 3; grid-row: 1; margin: 0; }
+  .grid.layout-table .card-tags, .grid.layout-table.view-category .card-tags:not(:has(.tag-vendor)) { grid-column: 4; grid-row: 1; display: flex; margin: 0; align-content: flex-start; }
+  .grid.layout-table .card-tags .tag { display: inline-block; }
+  .grid.layout-table .card-modules { grid-column: 5; grid-row: 1; margin: 0; }
+  .grid.layout-table .card-context { grid-column: 6; grid-row: 1; margin: 0; padding: 0; border-top: 0; }
 """
 
 

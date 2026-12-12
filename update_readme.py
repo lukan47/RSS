@@ -11,6 +11,7 @@ SCRIPT = "daily_cybersecurity_digest.py"
 README = "README.md"
 CATEGORY_NOTES = {
     "Vulnerabilities & Patching": "Zero-days, CVEs, PoCs, Patch Tuesday, advisories and patches",
+    "Pricing & Licensing": "Vendor pricing and packaging changes, price increases, licensing terms, and subscription, usage-based and free-tier models",
     "Business & Industry News": "M&A, funding, earnings, executive changes, partnerships, analyst recognition (acquisition keywords have false-positive exclusions)",
     "Policy, Legal & Compliance": "Regulation, law enforcement, lawsuits and fines, privacy laws, standards and government guidance",
     "Product & Roadmap": "Vendor launches, new features, GA / preview / beta, integrations, roadmap and end-of-life announcements",
