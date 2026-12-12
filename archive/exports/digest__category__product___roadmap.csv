@@ -384,7 +384,6 @@ The proxy pulls configuration, policies, and the latest operation mappings from 
 Get started with Cloud Workload Security
 
 Cloud Workload Security is available in open beta to all Cloudflare customers. Set up a Cloudflare One account, deploy the CWS proxy, and start applying policies."
-8d5b5d6c02a1,8d5b5d6c02a1,2026-12-10 13:23 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY announces next-gen AI-powered smart contract review tool | EY - Global,https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Y3YU92MHVxNmEwYnVXcUNQc2FDbVBjN0tsNUlNZVJvTTJXaXdEdzY3SXVlcDNSMjV3cVY2TnFYMVhwRXZHcmNmbFNCR3gxWlhVa0FFekpRM1lFMGNydW1uU0xldGJHQ3E5VXdtODdDYzczUEsxa0Z1cFEzSjlxUHNJUjR5OU1YOVl3UmVpcTN2YWs4MmZic09MYnUzUXJFUWgw?oc=5,,
 aa6cf30e7d5f,aa6cf30e7d5f,2026-12-10 07:44 UTC,Product & Roadmap,NCC Group,Google News: NCC Group,N/A,Article,NCC Group Announces Chris Stone To Retire As Chair,https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkJ5NTJEQ2FkWFVKaV9XV2dOYmJGbUJwbjA5WFJYb2x0OTN0c3lIN0dDS2Q4ZDlaajhxOVYzTms4REQteEJINHV1WUkxQk5nb3hHVXg1VWZJTGtZRlpnSlZzd1lDaGlUWXJYZ0lMTmZjYTRpa3hFUk1jc0xIRVFTZzE2NXpwVXlJNXVPOGRINktSejlFODhFOTg2b2hkRWU4ZEFoeG82M2NNMGJOcnpQSDMtRExlRDhOOTJUcA?oc=5,,
 4ac5f63540a0,f653dee337ce,2026-12-10 00:00 UTC,Product & Roadmap,Secureworks,Secureworks Taegis Release Notes,Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,"December 10, 2026",https://docs.taegis.secureworks.com/release/notes/#3931-december-10-2026,"22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...","Release Notes for XDR🔗
 
@@ -2688,121 +2687,7 @@ From there, security and IT teams can strategize a phased rollout by team or ris
 
 The Wiz Workstation Sensor is available today in Public Preview for Windows and macOS. Check out the documentation to start a rollout with your existing MDM, or request a live demo to see how Wiz protects agentic endpoints from laptop to production."
 f2164f67dcef,f2164f67dcef,2026-11-30 14:47 UTC,Product & Roadmap,Anthropic,Google News: Booz Allen Hamilton,AI Security,Article,Anthropic’s Claude expands cyber defense reach to U.S. public sector security teams,https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzg3N3ktQ0Y0Zi0zRC0tTi1NMkI4NS10dXAyNjFkQlpLWFk4cmZGdnM0bnFEZGZrZ25rMHpDdTVyeDlqZVRpTFV0ZUdCVmJ4UUdOT3JfNW81WFJuZ240YVJsLXNjYmZ5NHo1SHNXMkhVUFFvS3RvcllXRHhUX24xcXRHSDF2U0JlRldnUFRLSnNUcUZ4YkZhSGJhMUZNZmZYRnhxaWFDbHhGSjFGcjM0R3EyTGREVW9VT1hGWThUMHZaT2xoYUM4M01wNzlCeXp4dzZNQ1E0anFSQVNJOEE?oc=5,,
-034c6622a9a1,034c6622a9a1,2026-11-30 14:19 UTC,Product & Roadmap,,Socket,Vulnerability Management,Article,Introducing Function-Level Reachability for Rust,https://socket.dev/blog/rust-function-level-reachability?utm_medium=feed,"Both eventually call OffsetDateTime::parse, but only the first application reaches the RFC 2822 parser containing the vulnerable code","Today, we're announcing function-level reachability analysis for Rust, powered by a new whole-program analysis engine engineered around the complexities of the Rust language.
-
-Socket can now trace execution paths from application code through transitive dependencies, compiler-generated code, and the Rust standard library, down to individual vulnerable functions. Security teams can pinpoint which vulnerabilities are reachable in their applications, with call paths that show developers exactly how execution can reach the vulnerable code.
-
-Socket's analysis is build-aware, accounting for the project's selected Rust toolchain, enabled Cargo features, and target platform. It executes build scripts, expands procedural macros, and follows execution through traits, closures, asynchronous tasks, and even across foreign code boundaries.
-
-In validation against real executions of Rust test suites, Socket identified 99.6% of observed functions and 99.6% of observed function calls. We've also extensively tested the engine across some of the Rust ecosystem's most prominent open source projects, including Cargo, ripgrep, Helix, Nushell, Alacritty, Typst, and Zellij.
-
-The new analysis is already available to Socket customers using full application reachability for Rust, with no configuration changes required.
-
-One Line of Code Can Change Vulnerability Reachability #
-
-Consider CVE-2026-25727, a stack exhaustion vulnerability in the popular time crate that can cause a denial of service when parsing RFC 2822 dates.
-
-To demonstrate the precision of Socket's analysis, we built a small web service using axum that accepts JSON events containing timestamps:
-
-#[derive(Deserialize)] struct Event { name: String, #[serde(with = ""time::serde::rfc2822"")] // twin: time::serde::rfc3339 sent_at: OffsetDateTime, } async fn ingest(Json(event): Json<Event>) -> String { format!(""{} at {}"", event.name, event.sent_at.unix_timestamp()) } #[tokio::main] async fn main() { let app = Router::new().route(""/events"", post(ingest)); let listener = tokio::net::TcpListener::bind(""127.0.0.1:3000"").await.unwrap(); axum::serve(listener, app).await.unwrap(); }
-
-The application never explicitly calls a parsing function in time. The vulnerable parser is reached through code generated by #[derive(Deserialize)], which deserializes the incoming JSON and parses the timestamp.
-
-Socket identifies the vulnerability as reachable and surfaces the call path in the dashboard, tracing execution through generated deserialization code, serde_json, serde_path_to_error, and the Rust standard library into the vulnerable RFC 2822 parser.
-
-Now change the timestamp format to RFC 3339:
-
-#[serde(with = ""time::serde::rfc3339"")]
-
-Socket determines that the vulnerability is not reachable in this version of the application. Both applications:
-
-Depend on the exact same vulnerable crate version.
-
-Invoke the same public parsing API.
-
-Differ by a single line of code.
-
-Have entirely different vulnerability reachability results.
-
-Both eventually call OffsetDateTime::parse, but only the first application reaches the RFC 2822 parser containing the vulnerable code.
-
-Build-Aware Analysis of the Entire Rust Application #
-
-Socket constructs a whole-program call graph spanning application code, every dependency, and the Rust standard library. While many SCA tools limit Rust analysis to dependency graphs or first-party source code, Socket follows execution across crate boundaries and analyzes the code that the project's enabled Cargo features and target platform actually compile.
-
-The shipped application, its tests, and its build scripts are analyzed as separate programs.
-
-Our analysis follows the mechanisms Rust uses to determine which code executes, including:
-
-Trait dispatch: Resolving which implementations can actually be invoked based on the types flowing through the program.
-
-Closures and trait objects: Following callbacks passed into libraries and invoked elsewhere in the dependency graph.
-
-Implicit function calls: Tracking calls introduced by operators, ?, for loops, formatting, and automatic cleanup through Drop.
-
-Asynchronous execution and threads: Connecting call paths across task schedulers, including work handed off through tokio::spawn.
-
-Standard library callbacks: Following execution through standard library implementations that call back into application or dependency code.
-
-Generated Code Is Essential to Rust Reachability Analysis #
-
-Rust's procedural macros can generate entire functions, introducing calls into dependencies that never appear in the original source. Socket runs build scripts and expands procedural macros to capture these execution paths.
-
-To quantify the importance of generated code for reachability analysis, we analyzed popular open source Rust applications twice, with and without build scripts and procedural macro expansion, and compared the dependency functions identified as reachable.
-
-Using a more permissive analysis that tolerated type errors, we obtained comparable results for 43 applications.
-
-Omitting generated code caused the analysis to miss a median of 21% of reachable dependency functions. Nineteen applications lost at least a quarter of their reachable dependency functions, and four had no reachable dependency functions identified at all.
-
-We observed several examples of this across open source Rust projects:
-
-zoxide: The program depends on Cmd::parse(), a function that exists only in code generated by a derive macro.
-
-mini-redis: The #[tokio::main] attribute generates the runtime initialization and entry point needed to execute the asynchronous application.
-
-hyperfine: Its JSON export functionality passes through code generated by #[derive(Serialize)] into serde_json, creating a call path that is invisible without macro expansion.
-
-Engineering a Whole-Program Analyzer for Rust #
-
-One of our primary engineering goals was to deliver precise Rust reachability analysis without requiring customers to change their Rust toolchains.
-
-Many academic Rust static analysis tools, including Rupta and Rudra, build on the compiler's internal APIs, which typically tie the analysis to a specific nightly compiler release. Socket needs to analyze customer projects across a wide range of Rust releases and build configurations.
-
-We initially explored a compiler-based approach before moving to rust-analyzer. Adapting its architecture from interactive editor tooling to whole-program security analysis required substantial engineering work. We built our own lowering of its source-level representation, developed standard library models checked against Rust releases from 1.74 through 1.100, and made more than 30 fixes to type inference, trait solving, and macro handling.
-
-Some of the engineering challenges we addressed include:
-
-Compiler-accurate method resolution: The popular itertools crate and Rust's standard library both provide an intersperse method, but the standard library implementation is experimental and requires nightly Rust. We reimplemented the compiler's method selection rules so the call graph follows the implementation that actually executes.
-
-Version-specific standard library analysis: We adapted rust-analyzer to load the standard library as each supported Rust release builds it, including the code underlying HashMap in releases before Rust 1.82. Standard library implementations such as HashMap can call back into application code, making them essential to constructing complete call paths. We also accounted for differences in macro and formatting implementations across Rust releases.
-
-Per-crate trait resolution: Different crates can see different trait implementations. We changed how rust-analyzer caches trait resolution results, scoping them per crate in accordance with the compiler's behavior so results are independent of analysis order.
-
-Memory modeling for unsafe Rust: The analysis uses a memory model based on MiniRust to track memory flows through raw pointers and unsafe code in dependencies and the standard library.
-
-Execution across foreign code boundaries: Our analysis connects callbacks passed to C code and asynchronous wake-ups driven by operating system event queues such as epoll and kevent, preserving call paths across native libraries and asynchronous runtimes.
-
-Validating Static Analysis Against Real Executions #
-
-We validated our Rust reachability engine by running the test suites of published crates, including regex, clap, serde_json, rayon, and futures, recording every function call and comparing the observed execution paths against our static analysis results.
-
-Socket identified:
-
-99.6% of the 39,591 functions executed during testing.
-
-99.6% of the 79,163 observed calls between functions.
-
-These results measure the analyzer's recall against actual runtime behavior, quantifying its ability to identify functions and call relationships that we know occurred during execution.
-
-We also thoroughly tested the engine across major open source Rust applications built from source, including Cargo, ripgrep, Helix, Nushell, Alacritty, Typst, and Zellij, exercising a broad range of language features, dependency structures, and build configurations.
-
-Function-Level Reachability for Rust Is Available Now #
-
-Socket's new function-level analysis is automatically available to customers already using full application reachability for Rust, with no configuration changes required.
-
-The analysis supports Rust 1.74 and newer, runs with your project's existing toolchain, and automatically installs the rust-src component if needed. It requires a buildable project but no prior compilation, special compiler plugin, or custom toolchain. Additional Cargo build flags can be passed through SOCKET_REACH_CARGO_BUILD_OPTS.
-
-Get started with Socket's Rust and Cargo reachability documentation."
+b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 0114a7e71149,0114a7e71149,2026-11-30 14:00 UTC,Product & Roadmap,Cisco Security,Cisco Newsroom,AI Security,Article,Cisco Launches Security Operations Solution with AWS for the Agentic Era,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss,""" Built in collaboration with AWS to reduce setup work and expand security visibility Splunk SecOps on AWS helps teams use the telemetry they already have through guided setup,...","News Summary:
 
 Democratizing security operations for the Agentic Era: Developed by Cisco leveraging AWS services, Splunk SecOps on AWS delivers machine speed security for organizations of various sizes.
@@ -2860,7 +2745,6 @@ About Cisco
 Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company."
-b9090174b740,b9090174b740,2026-11-30 09:00 UTC,Product & Roadmap,TrendAI,Trend Micro Newsroom,N/A,Article,TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026,https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026,,
 482383e98b07,482383e98b07,2026-11-30 08:04 UTC,Product & Roadmap,CrowdStrike,CrowdStrike IR News,Cloud Risk Management,Article,"CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR, Introduces New Innovations to Secure AI Across the Cloud",https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-cloud-security-surpasses-1-billion-ending-arr,"30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud","As runtime becomes the standard for cloud security, CrowdStrike extends unified proactive and runtime protection across hybrid and multicloud environments AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Nov. 30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud"
 702653c4049f,702653c4049f,2026-11-30 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Mobile Security,Article,Claude projects are now in beta on Team and Enterprise plans,https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise,"Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom...","We're bringing the redesigned projects experience (opens in new tab) to Team and Enterprise plans. Each project gives you one conversation for work that would otherwise take several chats, from research and documents to code.
 
@@ -3481,80 +3365,6 @@ Lawton is a Worldwide Security Specialist Solutions Architect at AWS, based in N
 Akshay Choudhry
 
 Akshay is a Principal Product Manager in the Networking and Security Services Team at Amazon Web Services. He’s focused on making virtual private clouds more intuitive and secure for the millions of customers running their workloads on AWS. In his free time, he enjoys exploring the outdoors, trying out new restaurants, and spending time with friends and family."
-3b03b06299c2,3b03b06299c2,2026-11-23 00:00 UTC,Product & Roadmap,,Claude Blog,AI Security; Data Security Posture Management,Article,Zero data retention with Enterprise Frontier Safeguards is now in beta,https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards,"For example, our September threat intelligence report describes an operation against roughly fifty organizations in which an AI agent divided the work of an attack among many...","Now, we're opening up EFS in public beta. In this post, we explain how EFS works in more detail, how it stays compatible with ZDR, and how businesses can join the beta program.
-
-How EFS provides automated safety monitoring with ZDR
-
-Customers who rely on legacy ZDR are protected by Claude's classifiers: our real-time safeguards that screen individual requests to assess whether they might cause harm. But sophisticated attacks generally occur across multiple queries—and any single request might, in isolation, look harmless.
-
-For example, our September threat intelligence report describes an operation against roughly fifty organizations in which an AI agent divided the work of an attack among many other agents running in parallel. It saved the credentials it had harvested between sessions, so that the attackers could easily resume their campaign. Viewed one request at a time, this attack would have appeared as separate, more benign tasks.
-
-To catch attacks like these, we use a second defensive layer, known as automated safety monitoring. This layer looks for patterns of misuse across many requests. Through EFS, Anthropic can provide automated safety monitoring without storing any customer data. Instead, our automated safety monitoring system analyzes data stored entirely on infrastructure controlled by our customers.
-
-When automated safety monitoring finds a risk, it creates a Safety Case for you to review. These cases can be read from your cloud storage or through an API, and can be integrated with security information and event management systems. They do not include inputs and outputs.
-
-Once it's set up, automated safety monitoring can help your team detect intentional misuse that could lead to serious harm (like offensive cyber operations). It can also help detect agents that take actions beyond a user's intentions, such as—in extreme cases—using a software exploit to access an internal database or external system.
-
-Zero data retention and EFS
-
-With EFS, you bring your own storage for storing inputs and outputs. Neither Anthropic nor your cloud provider keeps a copy of your data once it is delivered to storage you control. This provides you the following guarantees:
-
-Zero data retention. Neither Anthropic nor your cloud provider retains your data. You bring your own storage and store your own data. Inputs and outputs are deleted promptly after they're written to your own storage. You configure your own access policies and audit logging, and encrypt safety data with your own keys.
-
-No operator human review. Neither Anthropic nor your cloud provider personnel access your inputs and outputs. Only automated safety monitoring can access this data.
-
-We never train on your data. Inputs and outputs are used only for automated safety monitoring, never for model or classifier training.
-
-You can use EFS through the Claude Platform, Claude Platform on AWS, Amazon Bedrock, or Claude on Google Cloud. When you use EFS through Amazon Bedrock or Claude on Google Cloud (Google Managed), it's operated by your cloud provider, and the end-to-end data flow stays within that cloud's boundary.
-
-You can use Amazon S3 or Google Cloud Storage in your own account for your storage, depending on where you use Claude. Your cloud provider bills you for that storage as usual, including reads, writes, and key operations (plus any applicable network transfer).
-
-Get started
-
-EFS is available on the Claude Platform, Claude Platform on AWS, Amazon Bedrock, and Claude on Google Cloud. Support for EFS in Microsoft Foundry is coming soon.
-
-Eligible customers will be notified with instructions on how to get started. Read our developer docs to learn how to set it up, and our security whitepaper (opens in new tab) for how the architecture works, or deploy it through consulting partners like Accenture, Deloitte, KPMG, and PwC."
-2311be3a2149,2311be3a2149,2026-11-23 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security,Article,Introducing Claude Ship,https://claude.com/resources/articles/introducing-claude-ship,"For most customers, we recommend enabling this first in observe-only mode to build confidence before configuring branch protection to require Claude Approvals' green light","Anyone who has opened a pull request knows how this goes. They start on the next thing, and then the review comes back. So they stop, dig back into the old code, push a fix, and wait for the review to run again. Then they go find someone to approve it.
-
-There's a good reason it works this way. Most teams want a person to approve every change, and that's easy to keep up with when people write every line. But a lot of developers build with agents now. On the Claude Code team, Claude writes most of our code, and we wanted everything after the PR to move that fast too.
-
-That's why we built Claude Ship, available today in beta. It can review PRs, fix them, and decide what's ready to merge based on policies each team sets. Teams stay in control of where it runs and which changes need a person. The goal: ship code as fast as teams write it.
-
-Eligible Claude Enterprise organizations can claim at least $10,000 in Claude Ship credits to use within 30 days of claiming. Claim by January 15, 2027. Terms apply.
-
-How Claude Ship works: review, fix, and approve
-
-Claude Ship is made up of Code Review, which is already generally available, and two new agents in beta: PR Steward and Claude Approvals. Together, they take a pull request through review, fixes, and an approval decision so teams don't have to manage each step manually.
-
-Code Review performs an in-depth review of pull requests against the codebase through multiple lenses. It collects findings, adversarially verifies them, categorizes them, and posts them to a PR. On the Claude Code team, where Claude's review is one layer of a broader process, merged PRs more than doubled from June to September while the share reverted fell by more than 40%. Code Review gives teams fast reviews, clear findings, and a choice of Quick, Standard, or Deep review levels for each repository.
-
-PR Steward works to keep a PR green, but is designed not to approve or merge pull requests. It jumps in on failing CI checks, merge conflicts, and review feedback from Code Review, other review tools, or team members. After every push, it comments with what it changed and how to undo it. Developers can comment @claude with an instruction to steer the work, or @claude stop to have it step back.
-
-From there, Claude Approvals applies an approval policy that the team writes as a file in the repository. Claude can approve routine changes on its own if the policy allows it, or can require deeper human sign-off for certain scenarios. It works like a smarter CODEOWNERS file. Teams can have Claude Approvals consider a variety of signals in its decision-making process, including Code Review findings or their own classifiers using natural language. For most customers, we recommend enabling this first in observe-only mode to build confidence before configuring branch protection to require Claude Approvals' green light.
-
-Two ways to get started
-
-For developers: /ship it from Claude Code
-
-Developers can try Claude Ship on their own pull requests with the new /ship command in Claude Code. When a change is ready, they run /ship. Claude pushes it, opens the PR, reviews the change, and works on feedback and failing checks to help get it ready to merge. What can merge depends on the developer's permissions and the repository's branch rules.
-
-For admins and engineering leaders: set the rules, one repository at a time
-
-Turning Claude Ship on for an entire repository puts it to work across a team's pull requests automatically, under settings and an approval policy the team controls. Developers don't need to manually invoke the /ship command.
-
-Admins choose where it runs. An admin turns on Code Review and PR Steward for each repository. Claude Approvals starts when a connected repository has a policy file on its default branch, and an admin can turn it off.
-
-Each repository gets the settings it needs. Admins choose the review level (Quick, Standard, or Deep), choose when reviews run, and configure spend limits.
-
-Teams keep the tools they have. Claude Ship works with existing branch protection and required checks.
-
-Teams set the pace. They can start with one repository, choose a review level and when reviews run, set a monthly spend limit, and run their approval policy in observe mode until they trust it.
-
-How the Claude Code team ships
-
-We run Claude Ship on many of our own pull requests. One of the biggest changes is who can act on customer feedback. For example, a product manager on the Claude Code team can now read a piece of feedback, talk through ideas and tradeoffs with Claude Tag, have it open a PR, and move on to the next thing while Claude Ship takes it through review, fixes, and an approval decision.
-
-Recently, a customer was confused because our Analytics API documentation implied an Admin key could pull Pro and Team usage. The PM asked Claude Tag whether a fix was in flight, and it opened one. Code Review found nothing blocking, a docs reviewer signed off, Claude Approvals passed, and the fix merged that same evening."
 3ec76b6d40a3,3ec76b6d40a3,2026-11-23 00:00 UTC,Product & Roadmap,Varonis,Varonis Blog,Data Security Posture Management; Identity Security Posture Management; AI Security,Article,Introducing Database Identities in Varonis Next-Gen DAM,https://www.varonis.com/blog/database-identities-feature,"A newly appointed CISO at a bank once reviewed permissions on his core banking application and found roughly 3,000 database users","Most organizations can tell you who has access to their files. Far fewer can tell you who has access to their databases. The users behind your files and folders live in Active Directory, Entra ID, and Okta, but database users typically don’t. They’re created and stored locally on each database server, outside your SSO and IAM systems. That means they never show up in the access reviews that cover everything else.
 
 That blind spot is usually bigger than anyone expects. A newly appointed CISO at a bank once reviewed permissions on his core banking application and found roughly 3,000 database users. Nothing had been deleted since the system went live. Before he could decide which accounts were still needed, he first had to learn that they existed.
@@ -3630,11 +3440,85 @@ Yes. Varonis maps local database accounts to the corporate users behind them, so
 Does it cover service accounts and other non-human identities?
 
 Yes. Database Identities discovers service accounts, service principals, and sharing recipients alongside human users, and tags non-human identities so you can review them separately."
+3b03b06299c2,3b03b06299c2,2026-11-23 00:00 UTC,Product & Roadmap,,Claude Blog,AI Security; Data Security Posture Management,Article,Zero data retention with Enterprise Frontier Safeguards is now in beta,https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards,"For example, our September threat intelligence report describes an operation against roughly fifty organizations in which an AI agent divided the work of an attack among many...","Now, we're opening up EFS in public beta. In this post, we explain how EFS works in more detail, how it stays compatible with ZDR, and how businesses can join the beta program.
+
+How EFS provides automated safety monitoring with ZDR
+
+Customers who rely on legacy ZDR are protected by Claude's classifiers: our real-time safeguards that screen individual requests to assess whether they might cause harm. But sophisticated attacks generally occur across multiple queries—and any single request might, in isolation, look harmless.
+
+For example, our September threat intelligence report describes an operation against roughly fifty organizations in which an AI agent divided the work of an attack among many other agents running in parallel. It saved the credentials it had harvested between sessions, so that the attackers could easily resume their campaign. Viewed one request at a time, this attack would have appeared as separate, more benign tasks.
+
+To catch attacks like these, we use a second defensive layer, known as automated safety monitoring. This layer looks for patterns of misuse across many requests. Through EFS, Anthropic can provide automated safety monitoring without storing any customer data. Instead, our automated safety monitoring system analyzes data stored entirely on infrastructure controlled by our customers.
+
+When automated safety monitoring finds a risk, it creates a Safety Case for you to review. These cases can be read from your cloud storage or through an API, and can be integrated with security information and event management systems. They do not include inputs and outputs.
+
+Once it's set up, automated safety monitoring can help your team detect intentional misuse that could lead to serious harm (like offensive cyber operations). It can also help detect agents that take actions beyond a user's intentions, such as—in extreme cases—using a software exploit to access an internal database or external system.
+
+Zero data retention and EFS
+
+With EFS, you bring your own storage for storing inputs and outputs. Neither Anthropic nor your cloud provider keeps a copy of your data once it is delivered to storage you control. This provides you the following guarantees:
+
+Zero data retention. Neither Anthropic nor your cloud provider retains your data. You bring your own storage and store your own data. Inputs and outputs are deleted promptly after they're written to your own storage. You configure your own access policies and audit logging, and encrypt safety data with your own keys.
+
+No operator human review. Neither Anthropic nor your cloud provider personnel access your inputs and outputs. Only automated safety monitoring can access this data.
+
+We never train on your data. Inputs and outputs are used only for automated safety monitoring, never for model or classifier training.
+
+You can use EFS through the Claude Platform, Claude Platform on AWS, Amazon Bedrock, or Claude on Google Cloud. When you use EFS through Amazon Bedrock or Claude on Google Cloud (Google Managed), it's operated by your cloud provider, and the end-to-end data flow stays within that cloud's boundary.
+
+You can use Amazon S3 or Google Cloud Storage in your own account for your storage, depending on where you use Claude. Your cloud provider bills you for that storage as usual, including reads, writes, and key operations (plus any applicable network transfer).
+
+Get started
+
+EFS is available on the Claude Platform, Claude Platform on AWS, Amazon Bedrock, and Claude on Google Cloud. Support for EFS in Microsoft Foundry is coming soon.
+
+Eligible customers will be notified with instructions on how to get started. Read our developer docs to learn how to set it up, and our security whitepaper (opens in new tab) for how the architecture works, or deploy it through consulting partners like Accenture, Deloitte, KPMG, and PwC."
+2311be3a2149,2311be3a2149,2026-11-23 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security,Article,Introducing Claude Ship,https://claude.com/resources/articles/introducing-claude-ship,"For most customers, we recommend enabling this first in observe-only mode to build confidence before configuring branch protection to require Claude Approvals' green light","Anyone who has opened a pull request knows how this goes. They start on the next thing, and then the review comes back. So they stop, dig back into the old code, push a fix, and wait for the review to run again. Then they go find someone to approve it.
+
+There's a good reason it works this way. Most teams want a person to approve every change, and that's easy to keep up with when people write every line. But a lot of developers build with agents now. On the Claude Code team, Claude writes most of our code, and we wanted everything after the PR to move that fast too.
+
+That's why we built Claude Ship, available today in beta. It can review PRs, fix them, and decide what's ready to merge based on policies each team sets. Teams stay in control of where it runs and which changes need a person. The goal: ship code as fast as teams write it.
+
+Eligible Claude Enterprise organizations can claim at least $10,000 in Claude Ship credits to use within 30 days of claiming. Claim by January 15, 2027. Terms apply.
+
+How Claude Ship works: review, fix, and approve
+
+Claude Ship is made up of Code Review, which is already generally available, and two new agents in beta: PR Steward and Claude Approvals. Together, they take a pull request through review, fixes, and an approval decision so teams don't have to manage each step manually.
+
+Code Review performs an in-depth review of pull requests against the codebase through multiple lenses. It collects findings, adversarially verifies them, categorizes them, and posts them to a PR. On the Claude Code team, where Claude's review is one layer of a broader process, merged PRs more than doubled from June to September while the share reverted fell by more than 40%. Code Review gives teams fast reviews, clear findings, and a choice of Quick, Standard, or Deep review levels for each repository.
+
+PR Steward works to keep a PR green, but is designed not to approve or merge pull requests. It jumps in on failing CI checks, merge conflicts, and review feedback from Code Review, other review tools, or team members. After every push, it comments with what it changed and how to undo it. Developers can comment @claude with an instruction to steer the work, or @claude stop to have it step back.
+
+From there, Claude Approvals applies an approval policy that the team writes as a file in the repository. Claude can approve routine changes on its own if the policy allows it, or can require deeper human sign-off for certain scenarios. It works like a smarter CODEOWNERS file. Teams can have Claude Approvals consider a variety of signals in its decision-making process, including Code Review findings or their own classifiers using natural language. For most customers, we recommend enabling this first in observe-only mode to build confidence before configuring branch protection to require Claude Approvals' green light.
+
+Two ways to get started
+
+For developers: /ship it from Claude Code
+
+Developers can try Claude Ship on their own pull requests with the new /ship command in Claude Code. When a change is ready, they run /ship. Claude pushes it, opens the PR, reviews the change, and works on feedback and failing checks to help get it ready to merge. What can merge depends on the developer's permissions and the repository's branch rules.
+
+For admins and engineering leaders: set the rules, one repository at a time
+
+Turning Claude Ship on for an entire repository puts it to work across a team's pull requests automatically, under settings and an approval policy the team controls. Developers don't need to manually invoke the /ship command.
+
+Admins choose where it runs. An admin turns on Code Review and PR Steward for each repository. Claude Approvals starts when a connected repository has a policy file on its default branch, and an admin can turn it off.
+
+Each repository gets the settings it needs. Admins choose the review level (Quick, Standard, or Deep), choose when reviews run, and configure spend limits.
+
+Teams keep the tools they have. Claude Ship works with existing branch protection and required checks.
+
+Teams set the pace. They can start with one repository, choose a review level and when reviews run, set a monthly spend limit, and run their approval policy in observe mode until they trust it.
+
+How the Claude Code team ships
+
+We run Claude Ship on many of our own pull requests. One of the biggest changes is who can act on customer feedback. For example, a product manager on the Claude Code team can now read a piece of feedback, talk through ideas and tradeoffs with Claude Tag, have it open a PR, and move on to the next thing while Claude Ship takes it through review, fixes, and an approval decision.
+
+Recently, a customer was confused because our Analytics API documentation implied an Admin key could pull Pro and Team usage. The PM asked Claude Tag whether a fix was in flight, and it opened one. Code Review found nothing blocking, a docs reviewer signed off, Claude Approvals passed, and the fix merged that same evening."
 7f0c97d6e73a,7f0c97d6e73a,2026-11-20 08:00 UTC,Product & Roadmap,SonicWall,Google News: SonicWall,Network Security,Article,SonicWall urges retirement of generation 6 firewalls due to security risks,https://news.google.com/rss/articles/CBMipwFBVV95cUxPYU1xNXdLYjRRTEdwRjgzbWtpMEhFazFPM0VBckR2Y2NVb21EMWp4VUJjN25BRXFKS3lDWk5hYWt2YXBDQWRKYkt0ZGtySWxEd3psM19BOTZld2c2R1J4LXpUTXFQeUdNZGJWb1B0WHZPcE1JNlF4V0dKR2lyRWdxak9sTGJsc2hlNmNMSl93T0tZaFd4eTlxWEJqM3J2N0JFTHVxN0pFUQ?oc=5,,
 2fd9f7f2c08c,2fd9f7f2c08c,2026-11-19 08:15 UTC,Product & Roadmap,ExtraHop,Google News: WWT,AI Security,Article,Agentic SOC Alliance launches nine CISO-led groups,https://news.google.com/rss/articles/CBMijAFBVV95cUxOTl9HcDBQSGx2eVhjTW55YUlYM0pSQzA0QVZ1MTNDRXBPQWtBY09hSURzR3dKYkc1UklHSW1fMU9wWlJNei1YZ0FkcUJuNURvY1p4aXU2dUpxcjF6eGp4MmNvcXNSZXFxYWhuT2N3bXU0NTA1Sng3Q3lzLU82Y1EzOG9SOUdUbFlIV0s5Yg?oc=5,,
 6b8eded089d3,6b8eded089d3,2026-11-19 08:00 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY US introduces Assurance Forward Deployed Engineers,https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjFCZHZtVGhMRU5PYXFUQ0RwRUJsYk5Lb1ZCVDR3YnhCSzlyTVFpWUg5T2FlbkhJamJOUS1PMHFTRkVUTlByY2U0S3l6RE5hU1RtdE8tUzJ3ay1OWG82MGM4TVZiZlBhRmJHdFVDZ3lnNkFiV2NjZE1JMlE2UEg0WS1UUXU2WUFzaGZSMGwzNXQwWktGbEszeW5COA?oc=5,,
-6cca5c0ed5c4,6cca5c0ed5c4,2026-11-18 08:00 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,"KPMG Launches KPMG Vultron, Providing Clients with Frontier AI Cybersecurity Capabilities and Always-On Cyber Defense",https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM3ZqNW9UdENDdnFHNDFYbS1laTVIaTFUZjRyMUxTSlBQNFlST1lsYVdra2JHMl9XUFNCRVVWMVVnbFlMNENkcnpXNGstMW93aXRQRmRHOG9sa0piSy1aUHZ2aHkyRVVHSmRGLXEtaS1qZ1E?oc=5,,
 d89c78b50bc6,d89c78b50bc6,2026-11-18 08:00 UTC,Product & Roadmap,EY,Google News: EY,AI Security,Article,EY announces EY Agentic Cyber Defense Center to help AI-powered enterprises scale secure operations,https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWxtX3Z6Slp5N3YwV0oyWmhqNmRtOGtBVmpCaTJWQldxS3lDQmprNnNNa1FLcUxad3pHRzBsVWp6WlBkLUNNRnFXZUJMSllaSHlfRjQ2MTRObWlScDlXaC1udzlMQWh6U2NFUWRpaHc5RXJmLTlEM1A2NjliS2IyLXFCUjJjYzc3a1dKZnhxdHAzd195amRuWGJSQ0doZmNRNlRBd05vM1h1TXhwRXU5a0JmSmttQ2E4ZldocGRtV1ZqYjliLTRCUVFVWV9zWjhSOHlzdUw1LTI?oc=5,,
+6cca5c0ed5c4,6cca5c0ed5c4,2026-11-18 08:00 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,"KPMG Launches KPMG Vultron, Providing Clients with Frontier AI Cybersecurity Capabilities and Always-On Cyber Defense",https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM3ZqNW9UdENDdnFHNDFYbS1laTVIaTFUZjRyMUxTSlBQNFlST1lsYVdra2JHMl9XUFNCRVVWMVVnbFlMNENkcnpXNGstMW93aXRQRmRHOG9sa0piSy1aUHZ2aHkyRVVHSmRGLXEtaS1qZ1E?oc=5,,
 a1301a239891,a1301a239891,2026-11-18 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,Attack Surface Discovery; Vulnerability Management,Article,Recorded Future Launches New Automation Capabilities for Tech Stack Watch List,https://www.recordedfuture.com/blog/tech-stack-automation,"The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for...","Recorded Future Launches the Tech Stack Watch List Connector
 
 Today, Recorded Future is announcing the Tech Stack Watch List Connector, an automation that helps to keep a customer’s Tech Stack Watch List in sync with the products running in their environment. The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for Microsoft Defender XDR.
@@ -3893,95 +3777,3 @@ Read our blog for more Secure Cloud Platform for Data and AI insights
 
 About GuidePoint SecurityGuidePoint Security helps organizations overcome the most complex cybersecurity challenges, mature their security posture, minimize risk and ensure compliance. As a trusted cybersecurity advisor and partner, GuidePoint keeps people, data, and operations safe. We deliver tailored cybersecurity services and offerings that adapt and scale to safeguard the nation’s leading organizations today, while preparing them to confidently face tomorrow’s cyber challenges. More than 5,600 organizations of all sizes and across every industry, and all U.S. cabinet-level agencies, rely on GuidePoint to strengthen their defenses and reduce risk. Stronger Together. Protecting What’s Next. Learn more at guidepointsecurity.com."
 1e2f279b8213,1e2f279b8213,2026-11-12 08:00 UTC,Product & Roadmap,KPMG,Google News: KPMG,AI Security,Article,KPMG Launches Cybersecurity Services Powered by Anthropic’s Claude Mythos,https://news.google.com/rss/articles/CBMisAFBVV95cUxPa01uNFFYWElsTUUxSW1HSkFJaTJ3S09YcGtHUXB3NHd5NUVTaHpNc2NuQUxlZkVCR3lpS0NvRFJraFNTWlB3SWhYM0ZSbUgzSkVMbnREdzBVWXRaR2dCY25tYk1xdHU4cDJ6bmRQb1lUcG5UZkc3amxOTkVIUGEwcF9uRDlZNldqMXZaa0gydTR4V2lmVWxOWF96bXpQSzBweS13R2xoa3F4eHpacGxHdg?oc=5,,
-cd0f8f08a493,cd0f8f08a493,2026-11-12 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security,Article,Introducing Claude Meetings,https://claude.com/resources/articles/claude-meetings,"It asks the first time, and a yes applies going forward","Claude can now join your video calls as a visible participant, follow the conversation and start on work during the meeting. Claude Meetings is now in beta.
-
-Your team can ask Claude questions during the meeting, out loud or in chat. By default, Claude answers in writing, and it can use your connected tools with your permission.
-
-Claude also works with you live to build docs, whiteboards (opens in new tab), or other artifacts, while teammates on the invite refine them. Claude writes the notes and action items, so no one on the call has to.
-
-Claude Meetings is starting to roll out in beta on Team and Enterprise plans. Support for other video conferencing platforms is coming soon.
-
-What it looks like
-
-Say your team is planning a customer event, and Claude is on the call. You say, “Claude, start a doc for this plan.” Claude writes up what the team has said so far, and teammates on the invite can edit the plan while you keep talking.
-
-When you start discussing the budget, someone asks Claude what last year’s event cost. Claude asks for their approval to look it up, posts it in the meeting chat, and compares it to the current plan. When you start discussing timelines, someone asks Claude to put it on a whiteboard, and the team works on the schedule alongside the doc.
-
-Before the meeting ends, someone asks Claude to share a recap with the team. After the call, any notes, action items, plan, and whiteboard are on the meeting’s page in claude.ai (opens in new tab).
-
-Later, you can go back to meetings you were part of and ask Claude about them, or add Claude to the next one from your calendar in claude.ai.
-
-We’re working with partners like Gong, Attention, Granola, Fireflies.ai, Otter, and Plaud, so you’ll soon be able to send a meeting’s transcript to the tools your team already uses.
-
-Security and privacy
-
-Claude adds a separate page for each meeting in claude.ai (opens in new tab) with the notes, transcript, and anything it built. People from your organization on the invite can see it and edit what Claude made, and it can be shared with others in your organization from the page.
-
-By default, Claude is set to stay out of calls when someone from outside your organization is invited, and to leave if someone from outside joins partway through. An admin can allow Claude on calls with outside guests. On those calls, Claude posts its notice in the call’s chat but doesn’t reply there, and what guests say is included in the notes and transcript.
-
-Claude uses each person’s connected tools with that person’s permission. It asks the first time, and a yes applies going forward. For now, when someone asks out loud, Claude asks each time to confirm who’s speaking. An answer posted in the call’s chat is visible to everyone on the call.
-
-When Claude joins, it appears as a participant and posts a notice in the call’s chat. It saves a transcript, summary, and screen descriptions, not audio.
-
-Before you add Claude or turn on auto-join, make sure everyone on your calls is OK with being transcribed.
-
-Getting started
-
-Claude joins when someone adds it or has auto-join on. Support is currently available for Google Meet, with other platforms coming soon. On Team plans, inviting Claude to your meetings is available by default, and an admin can turn it off. On Enterprise plans, an admin turns it on for all or part of the organization. While it’s in beta, it isn’t available to some organizations, including those with zero data retention (ZDR), HIPAA-ready configuration, or customer-managed encryption keys (CMEK).
-
-During the beta, Claude’s notes and transcripts are free on Team and Enterprise plans. So are its answers in your calls, unless an answer uses one of your connected tools, which counts toward your plan’s usage. The docs, whiteboards, (opens in new tab) and other artifacts Claude makes in a call are free through February 10, 2027.
-
-Setup steps are in the Help Center."
-d34223f34926,d34223f34926,2026-11-12 00:00 UTC,Product & Roadmap,Secureworks,Claude Blog,AI Security; Email and Collaboration Security,Article,Introducing Claude for Manufacturing,https://claude.com/resources/articles/claude-for-manufacturing,"Today we’re launching Claude for Manufacturing (opens in new tab), a plugin that includes skills for work from pricing a new job to diagnosing a stopped machine","Today we’re launching Claude for Manufacturing (opens in new tab), a plugin that includes skills for work from pricing a new job to diagnosing a stopped machine. An estimator can now have Claude read a customer’s request, compare costs on similar jobs, and draft the quote. The plugin works from a manufacturer’s own records through connectors to Autodesk Fusion, Infor, Microsoft 365, and Oracle NetSuite. Claude for Manufacturing is built so the person responsible can review and approve the work before it reaches a customer or supplier.
-
-Manufacturing teams can spend much of the day gathering information. In a 2025 Manufacturing Leadership Council survey, 79% of manufacturers said they enter data (opens in new tab)manually. With Claude carrying each process to the point of review, an estimator can focus on the price, a quality engineer on the fix, and a technician on what to check first.
-
-Skills built for manufacturers
-
-The plugin’s 17 skills cover sales, quality, operations, supply chain, design, and setup. Some handle a single task, while others run several in order, so Claude can carry a job through several steps until a person needs to review it. The skills can run processes that include:
-
-Quoting a new job: An estimator can ask Claude to read a customer’s request, list what’s missing, compare costs on similar jobs, and draft the quote for release.
-
-Investigating a failed inspection: A quality engineer can have Claude document the failure, check past reports for the same problem, rank the likely causes, and draft the corrective action report.
-
-Diagnosing a breakdown: A technician can have Claude read the sensor exports, repair notes, photos, and manual, then rank the likely causes for the technician to check and decide on next steps.
-
-Sourcing from another supplier: A buyer can have Claude prepare the request for quotes, then compare the bids that come back.
-
-Comparing designs with Autodesk Fusion: An engineer can have Claude generate variations from an existing model, score them against the engineer’s targets, and draft a decision memo.
-
-Reporting on production: A plant manager can have Claude compile production data into one report showing output against target, equipment downtime, and what the downtime and missed output cost.
-
-These skills are a starting point. Organizations can build on them to fit their specific operations, and we plan to add new manufacturing skills over time.
-
-Connectors to manufacturing systems
-
-Claude for Manufacturing works with the software at the core of manufacturing operations, and that software stays central to how teams run the business:
-
-Autodesk Fusion: Engineers can compare more design options before choosing one, because Claude generates variations from their existing model.
-
-Infor: Buyers and planners can check purchase orders and stock before they act, because Claude looks them up in Infor.
-
-Microsoft 365: Quality engineers can bring procedures, supplier emails, and exported reports into one job, because Claude finds them in shared folders and inboxes.
-
-Oracle NetSuite: Estimators can price new work against actual orders, inventory, production steps, and job costs, because Claude pulls those records when it drafts a quote.
-
-Manufacturers can also use the plugin with systems that have no connector. They save regular exports from those systems to Microsoft 365, and Claude works from the files to draft a quote or compile a production report.
-
-Making changes in Infor with Claude
-
-Infor, which makes core software for manufacturers, is also releasing its own plugin (opens in new tab). With the Infor connector in Claude for Manufacturing, teams can look up records. With Infor’s plugin, they can also make changes in Infor from Claude.
-
-For example, if a steel shipment slips by two weeks, a buyer can ask Claude which customer orders are affected and how much steel other sites have. Once the buyer approves, Claude can release a purchase order to another supplier and reschedule the affected production in Infor. Claude’s access follows the buyer’s Infor permissions.
-
-Manufacturing teams stay in control
-
-Skills are built to end with a user’s review, so an estimator checks and releases a quote, and a quality engineer verifies a fix for the corrective action report. To support that review, Claude can link figures and claims back to the underlying data and documents.
-
-Claude for Manufacturing doesn’t operate equipment. For that, Anthropic is developing the Model Hardware Standard (opens in new tab), a research preview that gives programmable equipment a standard way to describe its measurements, settings, and safety limits.
-
-How to get started
-
-On Team or Enterprise plans, install the plugin (opens in new tab) and tell Claude, “Set us up.” Claude asks which systems the team uses, tests the connectors, and reports which skills can’t fully run yet.
-
-To see the plugin at work, register for our technical webinar (opens in new tab) on November 17 at 11:00 a.m. ET. To talk through a company’s manufacturing systems, contact our sales team (opens in new tab)."

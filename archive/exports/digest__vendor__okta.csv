@@ -1,4 +1,17 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+f05aa442a6d9,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Microsoft IIS Security Vulnerability (CVE-2026-105519),https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/,"Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS","What happened?
+
+Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
+
+Okta’s response
+
+Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
+
+Action for Okta IWA Web Agent Customers
+
+Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
+
+Last Update: December 11, 2026, at 3:49 PM PST"
 2605938c8e3d,747ae08aa600,2026-12-10 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,"NemesIIS & IIS2Bleed: Microsoft ASP.NET RCE Security Updates (CVE-2026-142748, CVE-2026-145705)",https://sec.okta.com/articles/2026/12/nemesiis-iis2bleed-microsoft-asp.net-rce-security-updates-cve-2026-142748-cve-2026-145705/,"Microsoft and researchers disclosed critical vulnerabilities, referred to as “NemesIIS” (CVE-2026-142748) and “IIS2Bleed” (CVE-2026-145705), in the","What happened?
 
 Microsoft and researchers disclosed critical vulnerabilities, referred to as “NemesIIS” (CVE-2026-142748) and “IIS2Bleed” (CVE-2026-145705), in the .NET Framework’s ASP.NET runtime compilation pipeline and HTTP.sys that allow unauthenticated remote attackers to execute arbitrary code on Microsoft IIS servers. The flaw stems from logic errors in legacy path handling and dynamic code generation. By sending a single HTTP request containing specially crafted URL characters, a threat actor can break out of ASP.NET’s compiler directives and inject malicious code directly into the dynamic page generation process, causing it to be compiled and executed within the IIS worker process.
@@ -242,8 +255,3 @@ c9a3f5cbd4a4,a3d815e35bcf,2026-11-13 00:00 UTC,Vulnerabilities & Patching,Okta,O
 Apache HTTP Server's HTTP/2 Vulnerability (CVE-2026-119618)
 
 We are aware of the Apache HTTP/2 (CVE-2026-119618) security disclosures and are actively investigating across our cloud service environments."
-0306fef106a9,88386f2be82e,2026-11-12 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management,Article,"OpenSSH ""SSHole"" Vulnerability (CVE-2026-123158)",https://sec.okta.com/articles/2026/11/openssh-sshole-vulnerability-cve-2026-123158/,"OpenSSH ""SSHole"" Vulnerability (CVE-2026-123158) | Okta Security OpenSSH ""SSHole"" Vulnerability (CVE-2026-123158) Our security team has reviewed the recent OpenSSH advisory and...","OpenSSH ""SSHole"" Vulnerability (CVE-2026-123158) | Okta Security
-
-OpenSSH ""SSHole"" Vulnerability (CVE-2026-123158)
-
-Our security team has reviewed the recent OpenSSH advisory and confirmed that our platform is not affected. Exploitation relies on specific configurations that are not present in our environment, and administrative access is not exposed to the public internet."

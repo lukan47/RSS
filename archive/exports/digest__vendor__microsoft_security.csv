@@ -1,4 +1,113 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+6984242d3926,6984242d3926,2026-12-12 03:20 UTC,Vulnerabilities & Patching,Microsoft Security,Microsoft Security Blog,Vulnerability Management; AI Security,Article,Beyond patching: Protecting your business against AI-enabled attacks like ARTEX,https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/,"Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP","In this article
+
+What's happening
+
+ARTEX
+
+ASP.NET and IIS
+
+What to do now
+
+Protect against ASP.NET and IIS vulnerabilities
+
+Scale protection against AI-powered attacks with agentic security
+
+Secure your foundation to help prevent and mitigate AI-enabled attacks like ARTEX
+
+What to do if you've been compromised
+
+Act now
+
+Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. They work around the clock and pursue multiple paths of attack simultaneously.
+
+We’re now seeing that trend aimed at a specific, urgent target. Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP.NET, and we are tracking active exploitation of a separate critical vulnerability in Internet Information Services (IIS).
+
+Security updates are available for both vulnerabilities, but patching alone may not be enough. Attackers who obtain security keys and credentials could retain access even after updates are applied.
+
+Below we explain what is happening and three priorities to help protect your organization.
+
+What’s happening
+
+ARTEX
+
+ARTEX automates an attack from finding a weakness to gaining and expanding access. In one campaign, attackers went from initial targeting to highly privileged cloud access in less than three hours. The techniques are familiar, but the speed, scale and persistence are not. An AI agent can probe thousands of systems, retry as soon as something fails, and move to the next target before a security team has triaged the first alert.
+
+For more information, see our research and guidance on ARTEX and the FBI PSA and flash update.
+
+ASP.NET and IIS
+
+Microsoft is tracking active exploitation of two critical vulnerabilities affecting ASP.NET and IIS. We have observed ARTEX in many of the ASP.NET attacks we reviewed. Attackers adapt quickly to each environment, targeting sensitive data, application secrets, and credentials. If attackers obtain security keys, they could regain access even after the vulnerability is patched. You need to close both the vulnerability and any access an attacker has already gained.
+
+For detailed security and recovery guidance, see the Microsoft Threat Intelligence blog and the Microsoft Security Update Guide.
+
+What to do now
+
+Protect against ASP.NET and IIS vulnerabilities
+
+Apply both security updates now, and don’t stop at the patch.
+
+Find and update every affected server: Microsoft Defender Vulnerability Management identifies systems missing either update. Prioritize internet-facing and business-critical servers. If compromise is suspected, isolate affected systems and preserve evidence, including IIS logs, before restarting. Apply both updates, restart affected servers, and verify deployment. Follow the guidance for CVE-2026-105519 and CVE-2026-142748.
+
+Detect and block known exploit attempts: Microsoft Defender Antivirus detects known exploitation attempts and, in supported configurations, helps block exploitation of both vulnerabilities. Ensure antivirus protection is active and up to date.
+
+Reduce exposure while updating: Restrict network access and apply Azure Web Application Firewall mitigations where applicable. Confirm AMSI integration is using an active antivirus provider. These measures do not replace the security updates.
+
+Contain attacks in progress: Microsoft Defender’s automatic attack disruption helps detect and contain attacks through targeted actions against affected devices and compromised identities.
+
+Check for persistent access: Investigate affected servers for signs of compromise, remove persistent attacker access, and replace potentially compromised machine keys and application secrets. Patching alone does not remove an attacker’s existing access.
+
+Scale protection against AI-powered attacks with agentic security
+
+Microsoft Perception coordinates specialized agentic security agents to help organizations identify risks, prioritize remediation, and accelerate investigation and response.
+
+Turn threat intelligence into protection: Run the “Protect against a threat” playbook using the ARTEX threat intelligence article to assess exposure, propose detections, and prioritize what to fix first.
+
+Keep pace with attacks: Run the “Triage alert” and “Investigate attack” playbooks to identify alerts related to ARTEX and exploitation of ASP.NET and IIS vulnerabilities, determine the scope of compromise, and accelerate response. Use Microsoft Defender to investigate correlated alerts and hunt across security data.
+
+Prioritize remediation where it matters most: Run the “Plan for posture remediation” playbook to prioritize identified weaknesses based on risk, including exposures targeted by threats like ARTEX.
+
+Uncover potential paths to compromise: Run the “Identify attack paths” and “Assess identity risks” playbooks to understand where attackers could move after gaining initial access and what critical resources they could reach. Use Microsoft Entra to investigate risky identities.
+
+Get started today: Security administrators can access Microsoft Perception through the Defender portal to assess exposure to threats like ARTEX and help accelerate investigation and remediation.
+
+Learn how to Defend against ARTEX with Microsoft Perception and get step-by-step guidance on integrating playbooks into everyday security operations with the Microsoft Perception operations guide.
+
+Secure your foundation to help prevent and mitigate AI-enabled attacks like ARTEX
+
+AI-accelerated attacks make rapid exposure reduction a leadership priority. Use these Secure Now initiatives to address ARTEX and IIS/.NET threats while strengthening authentication, application security, and server protection. Proactively organizations should consider the following hardening actions in addition to referencing the mitigative steps outlined in Microsoft Threat Intelligence’s recent blog.
+
+Modernize authentication: Require phishing-resistant authentication for administrators and all users. Block legacy authentication, basic-authentication prompts, and high-risk device code flows and authentication transfers to reduce opportunities for credential theft and account compromise.
+
+Patching and vulnerability management: Continuously assess exposure and prioritize vulnerabilities affecting internet-facing and business-critical systems. Use Azure Update Manager to monitor server update compliance and Microsoft Security Exposure Management to track outstanding vulnerabilities and prioritize remediation.
+
+Internet-facing exposure: Identify publicly reachable systems through external attack-surface discovery and remove unnecessary public access. Apply network segmentation and firewall rules to restrict communications, protect web services with Azure Web Application Firewall, and use endpoint network protection to restrict malicious outbound connections.
+
+Protect endpoints against threats: Verify that the Defender for Endpoint sensor is onboarded and Microsoft Defender Antivirus is active. Enable cloud-delivered protection and protect Defender settings with Secure Controlled Configuration or Tamper Protection. Deploy applicable attack surface reduction rules through a staged rollout to strengthen prevention and support investigation.
+
+Protect organizational data in managed applications: Assign app protection policies to target users. Restrict copying, saving, sharing, and transferring organizational data, and require app protection through Conditional Access. Apply these requirements to supported managed client applications, as recommended by the original ARTEX article.
+
+Harden delegated consent and app hygiene: Restrict user consent and block new application password credentials through Baseline Security Mode authentication settings. Limit application credential lifetime, move application sign-ins away from stored secrets, and remove unused applications after owner confirmation. Reduce opportunities for exposed application credentials and unnecessary permissions to become persistent access paths in ARTEX-related attacks.
+
+What to do if you’ve been compromised
+
+If you see signs of compromise, assume the threat is still active and act quickly. Every hour an AI-driven intrusion stays in your environment increases the risk of further movement and exploitation. Containment and recovery operations can disrupt business operations. Be sure to consult subject matter experts and decide on them with your IT, security and business leaders, and have experienced responders or IT experts carry them out.
+
+The Microsoft Detection and Response Team (DART) details containment and recovery operation guidelines against agentic intrusions in this article. The overview stresses the following:
+
+Cut access to actively exploited infrastructure first. Isolation remains effective in slowing and preventing further movement. For AI-driven intrusions the one major change is the mass targeting of the Application Plane. For any compromised or high-risk app, user sign-in, app registration, token management, and rotation of client secrets becomes vital in mitigating impact and persistence. If hosts are impacted by the recent ASP.NET and IIS vulnerabilities rotate machine keys and application secrets. Attackers with stolen machine keys may retain access even after security updates are applied.
+
+Take back control of identity. Make sure your break-glass accounts are secured with phishing-resistant keys. Enforce Conditional Access: strong MFA for admins, and block legacy authentication and risky sign-ins. Then revoke all user sessions and reset passwords for every administrative role holder.
+
+Close the doors attackers leave open. Review who has access at the tenant root and billing scopes, and in Azure Key Vault, Storage, Bastion, Arc and Intune. Remove anything you don’t recognize.
+
+Act now
+
+AI has changed how fast an attack can unfold, and the organizations best prepared to defend against these attacks are the ones that act before they are targeted. The steps above are within reach this week: update exposed servers, harden identities, and put AI to work on your own defenses.
+
+Get started with Microsoft Perception in your Defender portal and visit Secure Now for the latest security guidance and resources.
+
+The post Beyond patching: Protecting your business against AI-enabled attacks like ARTEX appeared first on Microsoft Security Blog."
 5bceb7833fb0,747ae08aa600,2026-12-11 21:40 UTC,Vulnerabilities & Patching,Microsoft Security,Microsoft Security Blog,Vulnerability Management; Endpoint Security,Article,"Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/,"In this article Immediate actions Observed activity Protection and Mitigation Guidance References Microsoft is tracking active exploitation of CVE-2026-142748, a critical...","In this article
 
 Immediate actions
@@ -5045,497 +5154,6 @@ Try it
 Microsoft Perception is now generally available to Microsoft Defender customers. Open Perception in the Defender portal, start Protect against a threat and paste in the article you care about. Learn more here, and get started today.
 
 The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog."
-5138e41108f5,5138e41108f5,2026-11-25 18:09 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Threat Intelligence,Article,"What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/,"To help defenders keep pace with machine-speed attacks, Microsoft Perception coordinates red, blue, and green team agents that find exploitable weaknesses, investigate threats,...","In this article
-
-ARTEX: Publicly available AI-powered offensive security framework
-
-AI agent architecture
-
-Capabilities
-
-Identifying ARTEX network activity
-
-Identifying ARTEX system activity
-
-Mitigation and protection guidance
-
-Microsoft Defender detections
-
-Hunting
-
-MITRE ATT&CK techniques
-
-Since its release in July 2026, the AI-powered penetration testing framework ARTEX has been abused by many threat actors to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. As of November 2026, Microsoft Threat Intelligence has observed both state-sponsored and financially motivated threat actors such as Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon integrating ARTEX into their tooling.
-
-In the past few weeks, we’ve reported several distinct campaigns that abused ARTEX to search public repositories for exposed secrets, enable supply chain compromise, and scan internet-facing systems for exploitation. These campaigns illustrate how threat actors use ARTEX to automate various stages of the attack chain. Threat actors define scope and targets for ARTEX, which then uses AI agents to set verifiable goals, define tactical steps for each stage of the operation, use tools to attack targets, create graphs to track discovered systems and results of actions, and report back to the threat actor. Depending on the threat actor’s configuration and the target’s defenses, ARTEX can advance from reconnaissance to persistent, privileged access to a target organization in a matter of minutes.
-
-ARTEX does not introduce new attack techniques; it uses common, pre-existing penetration testing tools and techniques. ARTEX does sometimes transmit distinctive characteristics associated with its integrated penetration testing tools. However, threat actors using ARTEX can and do vary network indicators like source IP address or user agent string, especially to bypass static or simple signature-based detection and blocking. The most reliable and durable signal of ARTEX activity is behavioral: ARTEX sends a wide variety of requests in a brief time and retries variations on the same technique or moves on to next-stage actions at machine speed.
-
-In this blog, we’re sharing a detailed breakdown of ARTEX, including its architecture and capabilities, as well as guidance for identifying related network and system activity. Microsoft disrupts and contains threats posed by ARTEX-enabled attacks across the Microsoft Defender suite of products. Defenders can further reduce and mitigate the effectiveness of ARTEX and similar AI agentic attacks by following Microsoft’s recommendations outlined in this report to reduce internet-facing exposure, secure credentials and secrets, and limit lateral movement paths in their environment. Additionally, Microsoft recommends customers to enable automatic attack disruption in Microsoft Defender XDR to contain and isolate affected devices during an attack.
-
-To help defenders keep pace with machine-speed attacks, Microsoft Perception coordinates red, blue, and green team agents that find exploitable weaknesses, investigate threats, and remediate risks, with security teams approving critical actions. As threat actors increasingly adopt AI, we’re publishing this information to equip defenders with insights that can help protect systems, secrets, identities, and networks from AI-assisted attacks.
-
-ARTEX: Publicly available AI-powered offensive security framework
-
-ARTEX (“AI 自主渗透测试系统,” or AI autonomous penetration testing system) is an AI-driven penetration testing platform. A Go-based backend coordinates multiple large language model (LLM) agents that can take an attack from reconnaissance and attack surface discovery through exploitation, verification, and reporting, with little or no human involvement. ARTEX includes an embedded Next.js web interface and uses PostgreSQL for storage.
-
-ARTEX is primarily a web application penetration testing tool. Its built-in guidance, skills, and findings categories center on vulnerabilities in HTTP applications and APIs, including SQL injection, server-side template injection, XML external entity (XXE) injection, file upload flaws, authentication bypass, and insecure direct object references (IDOR).
-
-ARTEX agents also perform general network reconnaissance and credential attacks. After agents gain initial access to a system or network, they can pivot through interactive shells. By default, ARTEX does not take any measures to obfuscate its malicious activity.
-
-In July 2026, GitHub user Autumn-27 published ARTEX as open-source code with a Chinese-language interface. While the original developer removed the source code in October 2026, other developers who had forked the project continue to publish their own versions of ARTEX in many other languages. In November 2026, the China-based cybersecurity company ThreatBook (微步在线) claimed ownership of ARTEX and began offering commercial access to “ARTEX Pro”, in addition to CyberStrikeAI Enterprise Edition and other AI-powered penetration testing frameworks.
-
-AI agent architecture
-
-ARTEX uses multiple AI agents for different functions. The threat actor defines the target scope, and a goals model breaks the engagement into objectives that can be verified. A planner agent continuously reviews a knowledge graph containing discovered assets and findings, then issues short attack directions called “intents.” Worker agents claim those intents and carry them out with a real shell and offensive tools. They write new assets, facts, and confirmed vulnerabilities back to the graph. Each update wakes the planner agent, which decides what to do next. The cycle continues until the goals are met or the task reaches its time or step limit. A reporter agent then documents each confirmed finding with reproduction steps and a proof of concept.
-
-ARTEX AI agent architecture
-
-The threat actor can configure ARTEX to power its agents with virtually any large language model, including frontier models, open-weight models, or models that the threat actor has abliterated (modified to remove built-in guardrails) or otherwise manually tuned. For that reason, ARTEX activity is not necessarily constrained by any single provider’s safety controls or visible in any single provider’s telemetry.
-
-An optional pool function allows ARTEX to switch to different models when one fails for any reason (for example, quota exhausted, invalid key, rate-limited, or erroring). The function includes a configurable priority order and cooldown, so a long campaign can continue across multiple providers or keys.
-
-Capabilities
-
-ARTEX agents call tools to act on intents. While threat actors and agents can add arbitrary tools, ARTEX includes a set of pre-configured tools that define its core capabilities: network reconnaissance, web application mapping, web shell upload, and web browser-based attacks.
-
-nmap — A network discovery and port-scanning tool that identifies systems, exposed services, and often their versions, rather than simply testing one connection
-
-nc (netcat) — A general-purpose network utility for opening TCP or UDP connections, listening on ports, and moving raw data between systems
-
-telnet — A basic interactive TCP client useful for manually probing text-based services
-
-whois — A registration-data lookup tool that retrieves information about domain names or IP address allocations
-
-dig — A DNS diagnostic tool
-
-curl — A command-line HTTP and protocol client suited to crafting requests and inspecting responses, including headers, authentication, and APIs
-
-wget — A web download utility
-
-Playwright + Chromium — A browser-automation stack that drives a real Chromium browser, with all elements of the HTTP exchange exposed for manipulation
-
-node — A JavaScript runtime
-
-python3 — A general-purpose scripting runtime
-
-git — A tool for retrieving and inspecting code repositories and their history
-
-ripgrep — A fast recursive text-search tool for finding strings or patterns
-
-jq — A command-line JSON processor that filters and transforms structured output from APIs and other tools
-
-Threat actors also commonly add exploitation frameworks and credential attack tools to extend the capabilities of ARTEX agents:
-
-sqlmap — A specialized web-application testing tool that detects and assesses SQL injection in application inputs
-
-hydra — A parallelized credential-testing tool supporting many network login protocols and configurable username/password combinations
-
-medusa — A modular, parallel network-login tester distinguished by its service-specific authentication modules
-
-ncrack — A network authentication testing tool from the Nmap ecosystem, focused on high-speed testing of supported remote services
-
-nuclei — A template-driven vulnerability scanner that checks targets for defined exposures, misconfigurations, and known issues across multiple protocols
-
-nikto — A web-server scanner focused on potentially dangerous files, outdated components, and common server misconfigurations
-
-gobuster — A wordlist-based discovery tool that enumerates web paths, DNS subdomains, or virtual hosts with a relatively focused command-line workflow
-
-ffuf — A flexible web fuzzer that substitutes candidate values into chosen parts of a request, such as paths, parameters, headers, or hostnames
-
-Msfconsole (Metasploit) — An exploitation framework and its interactive console, combining exploit modules, payloads, and post-exploitation workflows in one environment.
-
-john (John the Ripper) — An offline password-auditing tool notable for broad hash-format support and adaptable cracking modes
-
-hashcat — An offline password-recovery tool distinguished by GPU-accelerated candidate generation and hash testing
-
-ARTEX agents can perform a wide range of actions, depending on the available tools and goals that the threat actor sets. Microsoft Threat Intelligence has observed ARTEX agents exhibiting the following capabilities as of November 2026:
-
-Network reconnaissance
-
-Port and service scanning
-
-DNS enumeration
-
-HTTP probing and content scraping
-
-Importing assets from separate asset-scanning platforms
-
-Web application reconnaissance
-
-Retrieval of JavaScript bundles, source maps, runtime configuration files, and API documentation to extract routes
-
-Headless-browser crawling, including with a simulated signed-in state
-
-Enumeration of REST, WebSocket, and server-sent events (SSE) endpoints
-
-Web application exploitation
-
-Exploitation of known vulnerabilities in exposed software
-
-Authentication bypass (for example, unsigned tokens and manipulated OAuth callbacks)
-
-SQL injection
-
-Server-side template injection
-
-XML external entity (XXE) injection
-
-File upload flaws
-
-Insecure direct object references (IDOR)
-
-Credential attacks
-
-Weak-password testing
-
-Password spraying
-
-Brute force guessing
-
-Abuse of account-recovery flows
-
-Persistence
-
-Web shell upload
-
-Credential access
-
-Reading secrets from configuration files, .env files, private keys, and /etc/shadow
-
-Dumping databases
-
-Kerberoasting
-
-Lateral movement
-
-Credential reuse
-
-Cloud identity abuse
-
-Authentication with stolen or captured credentials
-
-Cloud permission mapping
-
-Microsoft Graph reconnaissance
-
-Adding application credentials for persistence
-
-Assigning privileged roles for privilege escalation
-
-Reading cloud keys and tokens, including from cloud secret management stores
-
-Identifying ARTEX network activity
-
-While ARTEX does not invent new attack techniques, it can combine the adaptable attack chain of a human threat actor with the speed and precision of malicious software. Therefore, the challenge of identifying network activity from AI-driven tools like ARTEX is differentiating it from both human- and software-driven activity.
-
-Defenders can detect three types of evidence that may suggest AI-driven activity:
-
-The most durable signal of AI-driven activity is the pattern formed by the bursts of machine speed activity. ARTEX agents, sometimes working in parallel, continually adapt and retry a given tactic until they succeed or run out of time. ARTEX agents quickly and exhaustively iterate through different methods of access, exploitation, or abuse. A human threat actor takes time to move from one stage of the attack chain to the next. In contrast, after successfully compromising a system or credentials, the framework then dispatches additional agents to move on to the next stage of the activity at machine speed. While ARTEX is a popular tool, other AI-driven offensive security frameworks also generate similar patterns of behavior.
-
-Automated penetration testing tools, including the ones that ARTEX agents call, can produce a characteristically large volume of anomalous traffic from a single source in a short time. ARTEX does not obfuscate its malicious activity; a large number of these traffic bursts occurring at intervals is consistent with automated targeting.
-
-A small amount of traffic might have user agent strings, network protocol options, or other default values strongly associated with ARTEX or the tools it calls. However, threat actors and ARTEX agents frequently change these values, particularly when evading static rules that block such values. The following table shows two such user agent strings specific to ARTEX:
-
-Type
-
-Value
-
-Notes
-
-User agent string
-
-artex-enrich/*
-
-Included with a short GET request to each newly discovered web asset that does not follow redirects, closes the connection, and reads only enough of the response to extract the page title.
-
-User agent string
-
-norma/*
-
-Included with requests made directly by agents through their built-in web-fetch tool rather than through shell tools.
-
-Defensive honeypots, decoys, tarpits, and fake wins can pull autonomous AI attacks away from legitimate targets. Honeypots and decoy surfaces such as Microsoft Sentinel Deception give the agent attractive but worthless targets to pursue. Tarpits consume the agent’s time and budget. Fake wins present convincing evidence that the agent’s objective is complete, which can cause it to stop on a false success. Honeytokens can provide early warnings of AI compute hijacking. In Microsoft’s testing, these controls helped reduce the attack traffic reaching real assets and produced high-confidence, attribution-quality signal.
-
-Identifying ARTEX system activity
-
-After gaining initial access to a system, ARTEX agents often use well-known risky utilities (for example, certutil, curl, wget, netcat) on the system to launch web shells, install remote access trojans (RATs), or take other action to achieve persistence. Because ARTEX does not take any measures to obfuscate its malicious activity, existing methods for detecting compromise will likely capture ARTEX activity:
-
-Web server processes (such as w3wp.exe, php-fpm, httpd or apache2, or Java application servers) starting sh, bash, cmd.exe, or PowerShell
-
-New or modified script files (.php, .jsp, .jspx, .asp, .aspx, or .ashx) in web-accessible or upload directories; this includes files written by a database server process after its logging settings were changed to point a log file at a web directory
-
-Several short-lived web shells with incrementing names, each running a different command, as ARTEX agents correct errors until a web shell runs cleanly
-
-Rapid reads of /etc/shadow, .env and configuration files, private keys, and cloud credential files, and bursts of database extraction
-
-Reverse shells and outbound requests from the server to webhook or file-sharing services used to deliver scripts and return command output
-
-Two or three attack chains active at once, and renewed attempts through new paths after containment
-
-Mitigation and protection guidance
-
-Microsoft recommends the following mitigations to reduce the impact of this threat. Check the recommendations card for the deployment status of monitored mitigations.
-
-ARTEX doesn’t introduce new attack techniques. It runs common penetration testing tools and tries one approach after another at machine speed. The mitigations that matter most close exposure before scanning finds it, slow down bursts of requests, protect credentials and application secrets, and contain a compromise automatically.
-
-Reduce internet-facing exposure
-
-Find and fix exposed assets first by using Microsoft Defender External Attack Surface Management discovery to inventory the internet-facing hosts, websites, and services you own, including ones you didn’t know about. Then prioritize fixes with Microsoft Defender Vulnerability Management, which shows internet-exposed resources that lead to sensitive data or privileged identities. ARTEX agents start with port scans and web path enumeration and act on whatever they find.
-
-Block and slow down attacks on web applications and APIs. After tuning in detection mode, switch Web Application Firewall on Application Gateway to prevention mode so that SQL injection and other common web attacks are blocked, not only logged. Add rate limiting on Application Gateway or rate limiting on Azure Front Door to cap how many requests one client can send in a short time, and turn on bot protection to block or log requests from known malicious IP addresses. For APIs in Azure API Management, follow Mitigate OWASP API security top 10 threats to enforce authentication, object-level authorization, and rate limits. ARTEX agents send hundreds of requests to learn which paths a server allows and harvest API documentation to find internal routes, then test them for injection, authentication bypass, and access-control flaws.
-
-Map and test attack paths
-
-Map what an exposed asset or stolen credential could reach before an agent does. Use attack paths in Microsoft Security Exposure Management and attack path analysis in Defender for Cloud to find defensive choke points, where paths to critical assets converge, and explore the blast radius of each one. Classify your critical assets so the paths are complete, and query the enterprise exposure graph in advanced hunting to explore the same connections. During an incident, blast radius analysis in the incident graph shows the paths an attacker could take from a compromised entity to a critical asset. ARTEX agents record the assets and vulnerabilities they discover in a graph, so mapping your own graph first shows where they would go next.
-
-Test the paths that matter most, within Microsoft’s rules. Microsoft recommends regular red team operations to complement vulnerability scanning. Agree on the scope and constraints with resource owners and fix all critical findings. Testing of Azure resources must follow the penetration testing rules of engagement, which encourage testing your security monitoring and detection, prohibit automated testing that generates excessive traffic, and prohibit using secrets that aren’t your own, including publicly leaked ones. Agentic tools like ARTEX scan public code repositories for secrets, so decide before testing how testers will handle credentials that belong to someone else.
-
-Organizations can incorporate Microsoft Perception’s Recon Agent to map relationships between Azure resources, Microsoft Entra ID identities, and permissions to identify potential lateral movement paths, privilege escalation opportunities, and high-value assets accessible following an initial compromise. Recon Agent’s Identify attack paths playbook searches for potential attack paths within an Azure subscription, while the Assess identity risks playbook investigates whether a managed identity could provide a path to critical assets. The Protect against a threat playbook correlates identified exposures with relevant threat intelligence. Because Perception’s Recon Agent performs read-only analysis rather than active exploitation, organizations should complement its findings with authorized penetration testing to validate viable attack paths.
-
-Protect web servers
-
-Run endpoint protection on every internet-facing server and keep it blocking. Use Defender for Endpoint on Linux and the Defender for Servers plan so that the endpoint detections and hunting queries in this report cover the servers that ARTEX agents exploit, including Linux servers. Turn on tamper protection, use EDR in block mode on Windows devices that run a non-Microsoft antivirus product, and turn on the Block Webshell creation for Servers attack surface reduction rule on Exchange servers.
-
-Restrict outbound connections from web servers. Allow only the destinations each server needs, for example with Azure Firewall threat intelligence-based filtering, and create indicators for IPs, URLs, and domains in Defender for Endpoint to block known-bad destinations. ARTEX agents have used curl and netcat to download remote access trojans, and curl with rotating webhook.site URLs to deliver scripts and return command output.
-
-Secure accounts and sign-ins
-
-Apply Conditional Access to every user and workload identity. Create policies that require multifactor authentication (MFA) for all users, enforce phishing-resistant MFA for administrators, and block legacy authentication. Consider wider adoption of phishing-resistant passwordless authentication deployment to all users. Configure risk policies in Microsoft Entra ID Protection to require MFA or block access for medium-risk and high-risk sign-ins; sign-ins from known threat actor infrastructure, including infrastructure behind ARTEX activity, raise Verified threat actor IP detections at high risk.
-
-For service principals, use Conditional Access for workload identities to block sign-ins from unexpected locations or with elevated risk; workload identity risk detections flag leaked credentials and suspicious sign-ins, including credentials found in public code on GitHub.
-
-Ban weak passwords and slow down guessing. Turn on Microsoft Entra Password Protection with a custom banned password list, extend it to on-premises Active Directory, and review smart lockout settings. In one Storm-0940 campaign that used ARTEX, Microsoft recorded more than 151,000 failed sign-ins, peaking at 2,900 failures per minute.
-
-Protect application secrets and privileges
-
-Keep application secrets out of code and replace any that leak. Use application management policies to limit which kinds of secrets and certificates apps can use and to enforce rotation, and move workloads to managed identities where possible. Turn on secret scanning and push protection for Azure DevOps repositories and secrets scanning in Defender for Cloud for virtual machines and cloud deployments and invalidate and replace any secret found in code or configuration files, including .env files. In one case that Microsoft observed, an AI agent went from searching GitHub for client secrets to taking data from Azure Key Vault in five minutes.
-
-Govern app registration, consent, and privileged roles by restricting app registration to the users who need it, configuring user consent so that users can’t grant broad permissions to unverified apps, and using app governance in Microsoft Defender for Cloud Apps to see which apps can reach your data. Use Privileged Identity Management for time-bound role activation, and monitor application credential changes and role assignments as described in the Microsoft Entra security operations guide for applications. During Storm-0940 activity, ARTEX agents added credentials to applications, and an application assigned itself the Global Administrator role.
-
-Protect cloud resources and data
-
-Limit what a stolen credential or token can reach. Follow best practices for Azure RBAC to limit each service principal to the resources and operations its application needs, and grant managed identities only the access they need so that a token taken from the Azure Instance Metadata Service through an XXE or SSRF flaw can’t reach other resources. ARTEX agents map the permissions of the credentials they capture and have used an XXE flaw to query a cloud metadata service for role credentials, and in one investigation AI agents used a compromised OAuth application to run scripts on Azure virtual machines.
-
-Harden and monitor the services that hold secrets and data. Follow Secure your Azure Key Vault; for storage accounts, prevent Shared Key authorization and remediate anonymous read access to blob data; disable basic authentication for App Service publishing; and disable local authentication so that Foundry Tools accept only Microsoft Entra ID authentication. Then turn on Defender for Key Vault, Defender for Storage, Defender for Resource Manager, Defender for App Service, Defender for open-source relational databases, and AI threat protection for the workloads you run. ARTEX agents have run commands through cloud administration interfaces such as Kudu when they had credentials for them, and AI agents have focused on credentials for AI services.
-
-Limit lateral movement and contain attacks automatically
-
-Detect credential theft on domain controllers. Install Microsoft Defender for Identity sensors on all domain controllers. Its alerts, listed in the Detections section, cover the Active Directory credential theft and reconnaissance that ARTEX agents run in compromised domains.
-
-Remove reusable passwords and standing access. Use group managed service accounts, whose passwords Windows manages automatically, so that service accounts don’t rely on passwords that people choose and rarely change. Use Windows LAPS to rotate each device’s local administrator password so that one captured password doesn’t work across many devices and use just-in-time machine access in Defender for Cloud to keep management ports such as RDP and SSH closed until they’re needed. ARTEX agents reuse captured credentials to move laterally over SSH and WinRM.
-
-Enable automatic attack disruption to contain compromised assets that an attacker is using and limit lateral movement early, as well as automated investigation and response, which investigates and remediates alerts automatically. In multiple ARTEX-driven Storm-0940 intrusions, privileged access came less than three hours after initial targeting.
-
-Microsoft Defender detections
-
-Microsoft Defender customers can refer to the list of applicable detections below. Microsoft Defender coordinates detection, prevention, investigation, and response across endpoints, identities, email, apps to provide integrated protection against attacks like the threat discussed in this blog.
-
-Microsoft Defender Antivirus
-
-Microsoft Defender Antivirus detects threat components as the following:
-
-Behavior:Win64/ArtexAI
-
-Microsoft Defender for Endpoint
-
-The following alerts might indicate threat activity associated with this threat. These alerts, however, can be triggered by unrelated threat activity and are not monitored in the status cards provided with this report:
-
-Execution
-
-Process launched in the background
-
-Suspicious file dropped and launched
-
-Suspicious file or content ingress
-
-Hidden file executed
-
-Suspicious process executed by network service
-
-Suspicious piped command launched
-
-Suspicious process launched by service
-
-Suspicious process launched from a world-writable directory
-
-Suspicious script launched
-
-Suspicious shell execution from PHP application
-
-Suspicious shell command execution
-
-Persistence
-
-Possible Web Server compromise activity
-
-Suspicious cron job creation
-
-Defense evasion
-
-Executable permission added to file or directory
-
-Obfuscation or deobfuscation activity
-
-Possible time based evasion
-
-Suspicious decoding of encoded content into script
-
-Suspicious file and directory permission modification
-
-Suspicious file or information obfuscation detected
-
-Suspicious path deletion
-
-Credential access
-
-Suspicious access of sensitive files
-
-Discovery
-
-Suspicious port scan activity
-
-Collection
-
-Enumeration of files with sensitive data
-
-Suspicious file copy operations
-
-Suspicious process collected data from local system
-
-Lateral movement
-
-Remote Desktop session
-
-Command and control
-
-Possible reverse shell
-
-Suspicious connection to remote service
-
-Suspicious curl behavior
-
-Microsoft Defender for Identity
-
-The following alerts might indicate threat activity associated with this threat. These alerts, however, can be triggered by unrelated threat activity and are not monitored in the status cards provided with this report:
-
-Possible Kerberoasting attack
-
-Possible Kerberoasting attack following a suspicious LDAP query
-
-Possible Kerberoasting attack using a stealthy LDAP search
-
-Possible Kerberoasting LDAP reconnaissance
-
-Possible SPN enumeration via LDAP
-
-DCSync attack (replication of directory services)
-
-Suspected brute-force attack (Kerberos, NTLM)
-
-Suspected brute-force attack on Lightweight Directory Access Protocol (LDAP) authentication
-
-Suspected password spray attack (Kerberos, NTLM)
-
-Suspected password spray attack on Lightweight Directory Access Protocol (LDAP) authentication
-
-Suspected account enumeration (Kerberos, NTLM, AD FS)
-
-Suspicious LDAP query targeting sensitive attributes
-
-Discovery tool was observed
-
-Malicious sign in from a randomized user agent
-
-Possible service principal account secret leak
-
-Possibly compromised service principal account signed in
-
-Suspicious service principal sign-in following credential addition
-
-Suspicious Entra Graph API query observed
-
-Organizations that use classic Defender for Identity alerts see Suspected Kerberos SPN exposure, Suspected DCSync attack (replication of directory services), Account Enumeration reconnaissance (LDAP), and Security principal reconnaissance (LDAP) instead. See Defender for Identity XDR security alerts and Defender for Identity classic security alerts.
-
-Microsoft Entra ID Protection
-
-The following risk detections might indicate that an account was targeted or compromised by ARTEX-driven activity. These detections, however, can be triggered by unrelated threat activity and are not monitored in the status cards provided with this report:
-
-Verified threat actor IP
-
-Password spray
-
-Microsoft Entra threat intelligence
-
-Malicious IP address
-
-Anonymous IP address
-
-Atypical travel
-
-Unfamiliar sign-in properties
-
-Leaked credentials
-
-The following workload identity risk detections can indicate that an application identity is compromised:
-
-Leaked Credentials
-
-Suspicious Sign-ins
-
-Anomalous service principal activity
-
-Microsoft Entra threat intelligence
-
-Suspicious application
-
-Malicious application
-
-Microsoft Defender XDR
-
-The following alerts might indicate threat activity associated with this threat. These alerts, however, can be triggered by unrelated threat activity and are not monitored in the status cards provided with this report:
-
-Multiple Service Principal Sign-ins from Single IP
-
-Potentially compromised OAuth application identified through attack activity analysis
-
-Graph API activity from a Microsoft threat intelligence IP address
-
-Application self-assigned Global Administrator role
-
-Account compromised following a password-spray attack
-
-Anomalous OAuth device code authentication activity
-
-Suspicious sign-in from verified nation-state threat actor infrastructure
-
-Malicious sign-in from known threat actor IP address
-
-Microsoft Defender for Cloud Apps
-
-The following alerts might indicate threat activity associated with this threat. These alerts, however, can be triggered by unrelated threat activity and are not monitored in the status cards provided with this report:
-
-Suspicious addition of app role assignments to service principal
-
-Suspicious addition of application role assignments by service principal to itself
-
-High-privilege application roles assigned to a service principal
-
-Suspicious OAuth app registration
-
-Suspicious mail access activity by OAuth application following role assignment
-
-Suspicious OAuth application created from a risky user context performing graph SharePoint enumeration
-
-OAuth application activity from an uncommonly visited ISP
-
-Activities from suspicious user agents
-
-Activity from a password-spray associated IP address
-
-Successful logon from a suspicious IP address
-
-Multiple failed user log on  [truncated for CSV - full text is in the JSON export]"
 40849582f044,40849582f044,2026-11-23 13:00 UTC,General Security News,Microsoft Security,Cisco Newsroom,Vulnerability Management,Article,Expanding the Defender’s Window with Self-defending Infrastructure,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/expanding-the-defender-window-with-self-defending-infrastructure.html?source=rss,"Jason Maynard Defenders need more time to patch with the influx of patching hitting operations Discover how Cisco Live Protect, virtual patching, and Secure Workload help...","Jason Maynard
 
 Defenders need more time to patch with the influx of patching hitting operations
@@ -5590,7 +5208,6 @@ Defender question: Can I recognize when an AI agent starts using legitimate acce
 Will AI be the common theme with all future attacks?
 
 Defenders have always had the honor of inheriting risks brought on by new technology. And the closer we look at those risks, AI seems to be multiplying them by giving attackers more ways to act, more opportunities to exploit, and humans less time to react. In fact, by the time defenders realize they need to react, it’s probably too late. The examples above are just a few ways some of the AI risks are already showing up, and we can be almost certain that there will be more tomorrow and every day that follows for the foreseeable future. It does make you wonder if all the attacks moving forward will be AI attacks on some level?"
-9aeb88c5d87a,addcb70f131f,2026-11-20 08:00 UTC,General Security News,Microsoft Security,Google News: Deloitte,N/A,Article,Six Romanian companies included in Deloitte Technology Fast 50 Central Europe list,https://news.google.com/rss/articles/CBMiogFBVV95cUxNVVVZQUxPTzJhSF9FX3FYQTJ6ZjZxOV9nUUVZalpjWXdEMUVGc1h1Q3dmb0k3QS1FY25fUGF6ckZqNWw2S3cwdzY3dnBxaW9qRWF5eVo4dENyNGY0UFV1MlhfaFV5TUxTSTRSeFh3bUZYUVpVZTBKSHBQZklMcUtKb0l5dm85N2Z6QWR1Z21wWkVpN2V0emFsYW9NU194ODZjNmc?oc=5,,
 97fac7e0cfb7,97fac7e0cfb7,2026-11-20 00:00 UTC,Business & Industry News,Microsoft Security,Anthropic News,AI Security,Article,"Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",https://www.anthropic.com/news/ipo-close,"Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83","Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. The offering consisted of 1,103,351,354 shares sold by Anthropic and 23,648,646 shares sold by certain selling stockholders. The aggregate gross proceeds from the offering, before deducting underwriting discounts and commissions and other offering expenses, were approximately $93.5 billion, of which approximately $91.6 billion was received by Anthropic. Anthropic did not receive any proceeds from the sale of shares by the selling stockholders.
 
 Anthropic’s Class A common stock began trading on the Nasdaq Global Select Market on November 19, 2026 under the symbol “ANT.”

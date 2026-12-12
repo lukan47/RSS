@@ -685,6 +685,95 @@ Check out the full report, here (opens in new tab), and a report snapshot, here.
 We hope you find this study useful as a reference point for your own evaluations, and test these assumptions against your own numbers via the Claude Code analytics dashboard and its Value tab (opens in new tab), contribution metrics (opens in new tab) (in beta), and, for eligible Claude Enterprise customers, smart reports (opens in new tab).
 
 Get started with Claude Code for Enterprise (opens in new tab) today."
+cd25342d6cb7,cd25342d6cb7,2026-12-02 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security; Server & Workload Protection,Article,Run Claude on premises via AWS AI Factories,https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories,"New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs","Claude via AWS AI Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.* With AWS AI Factories, customers provide the data center space, power, and cooling, and AWS holds the deployment to the same security and operational standards as any AWS Region. Claude is served through Amazon Bedrock inside the AWS AI Factory, with inference running entirely on AI infrastructure in the customer's own data center, so inputs and outputs stay on premises.
+
+Built for regulated and sovereign workloads
+
+Customers across industries want to run the most capable AI models in their own data centers. Some need dedicated compute, while others are working in a highly regulated industry or under strict data sovereignty laws that require keeping data on premises. Chip makers protecting sensitive IP, trading firms running a proprietary strategy, and national agencies that need sovereign infrastructure for cyber defense could all benefit from running Claude on critical workloads. But standing up the required AI infrastructure requires specialized expertise, years of effort, and adds ongoing operational complexity.
+
+Claude via AWS AI Factories removes these barriers, so you can:
+
+Access Claude's latest models: Build agents and applications with Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable models will vary by geography. New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs.
+
+Keep sensitive data on premises: Inference runs entirely on infrastructure in your data center, with prompts and outputs staying in your own environment. Anthropic’s Enterprise Frontier Safeguards (in public beta) will be available.
+
+Let AWS handle the infrastructure: AWS deploys and operates your data center, and you and AWS jointly agree on operator nationality and security clearance. Once live, your AI Factory connects to the AWS services, tools, and data pipelines you already use."
+983199040e0e,983199040e0e,2026-12-02 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security; Data Security Posture Management; Compliance Management,Article,New ways to build with Claude on AWS,https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws,"New: Claude via AWS AI Factories Regulation and sovereignty rules require some organizations to keep their most sensitive data in their own data centers, where Claude hasn't...","This week at re:Invent, we’re announcing two new ways to build with Claude on AWS: Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories.
+
+Claude Managed Agents for Amazon Bedrock (opens in new tab) lets teams build and run agents that can work for hours at a time, with AWS operating the service and processing the data.
+
+Claude via AWS AI Factories (opens in new tab) brings Claude models into a customer’s own data center, on infrastructure that AWS deploys and operates.
+
+New: Claude Managed Agents for Amazon Bedrock
+
+Running an agent for hours usually means building an environment to run it and a way to save its progress. With Claude Managed Agents for Amazon Bedrock, now in public preview, AWS operates the service that handles both. Teams can build with Claude Managed Agents under the AWS governance controls they already use, including IAM to manage agent access and CloudTrail to log activity.
+
+Claude Managed Agents is ideal for long-running complex work that spans many systems. A manufacturer, for example, could build an agent to move a decades-old system to a modern language while its engineers review the changes. A financial services firm could use an agent to test controls ahead of an audit and report what needs fixing. Software companies could build agents into their own products for their customers, like a project management tool where an agent drafts a campaign brief based on a project’s tasks and files, and then returns it for review.
+
+New: Claude via AWS AI Factories
+
+Regulation and sovereignty rules require some organizations to keep their most sensitive data in their own data centers, where Claude hasn't been available until now. With Claude via AWS AI Factories, AWS and Anthropic are bringing Claude models on premises for the first time.
+
+Customers will have access to Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable will vary by geography. With AWS AI Factories, inference runs entirely in the customer’s own data center, so prompts and outputs stay on premises by default.
+
+For example, a bank operating in a country where regulations require account records to remain in its own data centers could work with Claude for critical work, like fraud prevention or anti-money laundering investigations that need to correlate sensitive financial activity across millions of transactions.
+
+Enterprise Frontier Safeguards for AWS customers
+
+As customers decide how to build with Claude on AWS, many in regulated industries like financial services and healthcare need to prevent misuse of AI, without giving up control over where their data is stored or who has access to it. Enterprise Frontier Safeguards (EFS), developed with more than 100 customers and with cloud partners including AWS, provides state-of-the-art detection of sophisticated misuse while remaining compatible with zero data retention (ZDR). With EFS, automated safety monitoring analyzes data stored directly on infrastructure controlled by the customer.
+
+EFS is in public beta for eligible customers and will also be available in AWS AI Factories. On Amazon Bedrock, AWS operates the safeguards. Once the customer connects its own Amazon S3 bucket, prompts and responses stay within the AWS boundary, in storage the customer controls, and findings go to the customer’s own team. Neither Anthropic nor AWS retains the customer’s data. EFS doesn't currently cover Claude Managed Agents sessions.
+
+Other ways to build with Claude and AWS
+
+Many companies choose based on who will work with Claude, whether that’s developers building products or employees doing everyday work. They also consider whether they want AWS or Anthropic to operate the service. Customers can combine options as their needs change.
+
+Claude on Amazon Bedrock: Developers build with Claude models through AWS’s own service. This option suits customers that want AWS as their data processor or inference kept in a supported geography, and it includes select models in AWS GovCloud (US).
+
+Claude Platform on AWS: Developers can access the full Claude Platform, operated by Anthropic. New features and betas typically arrive the same day as on the native Claude Platform.
+
+Claude Enterprise in AWS Marketplace: Companies can give employees Chat, Claude Cowork, and Claude Code in a single seat, with enterprise admin controls.
+
+Claude Desktop on Amazon Bedrock: Employees work in the Claude desktop app, including Chat, Claude Cowork, and Claude Code, with requests running through Amazon Bedrock in the company’s own AWS account.
+
+To get started, contact your AWS or Anthropic account team."
+966107c3a474,966107c3a474,2026-12-02 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Vulnerability Management,Article,Claude Managed Agents for Amazon Bedrock is now available in public preview,https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock,"Manage incidents, patch vulnerabilities, and write detection rules to protect against threats","Claude Managed Agents for Amazon Bedrock is now available in public preview. Bedrock customers can build autonomous agents with the infrastructure and data processing managed by AWS.
+
+This release gives AWS customers another way to build with Claude Managed Agents, alongside Claude Platform on AWS (opens in new tab).
+
+Building agents with Claude on Amazon Bedrock
+
+Claude Managed Agents (opens in new tab) is a suite of composable APIs for building and deploying agents at scale, with the harness, security controls, and infrastructure to get long-running agents into production. The harness is tuned to Claude, so tool calls, context handling, and retries match how the model behaves. Teams on Amazon Bedrock can now build with Claude Managed Agents under the governance and infrastructure they already use.
+
+Bedrock governance
+
+AWS operates Claude Managed Agents for Amazon Bedrock. Your prompts, outputs, agent memory, and session history stay within AWS, and the tools and environment your agents use to run code stay in your own AWS account. Security and compliance teams can govern agents through their usual Bedrock reviews and policies. Encryption at rest, IAM policies, and CloudTrail are included.
+
+AWS infrastructure
+
+Claude Managed Agents for Amazon Bedrock inherits the same AWS primitives your teams build on today, enabling them to add agents to existing workflows:
+
+Agent tools run in AgentCore Runtime sandboxes in your own AWS account, with one container per session.
+
+Agents can use files mounted from your Amazon S3 bucket, and reach MCP tools and internal systems through AgentCore Gateway, which holds credentials and applies the IAM roles you define.
+
+Ways to use Claude Managed Agents for Amazon Bedrock
+
+Claude Managed Agents is ideal for long-running, complex work that spans many systems.
+
+Developers can build agents to:
+
+Rewrite codebases in a new language, refactor logic, or replace outdated APIs to modernize legacy systems.
+
+Manage incidents, patch vulnerabilities, and write detection rules to protect against threats.
+
+Run experiments, analyze the results, and iterate until they reach the target to speed up research.
+
+Gather evidence, test controls, and report what needs to be fixed when running audits.
+
+While Claude Managed Agents for Amazon Bedrock can serve any industry, public sector teams in particular will find it effective at putting agents to work on tasks like preparing benefits cases for staff review, document processing, or IT modernization, all under the AWS security controls they already run.
+
+Early access customers include Above Security, Ripple, Nomura Research Institute, and KnowBe4, and they have been building and testing agents for complex, long-running work, including tasks with approval steps."
 5f29699042c4,5f29699042c4,2026-12-02 00:00 UTC,General Security News,Anthropic,Anthropic Research,AI Security,Article,"Wellbeing and AI use: A study of 2,000 Claude users",https://www.anthropic.com/research/wellbeing-ai-use,Reporting a skill gain was associated only with higher capability,"Is AI good for the people who use it? Similar questions have been asked of technologies like smartphones, video games, and social media—often well after they were already widely integrated into everyday life. We have the opportunity to study AI’s impacts sooner. This study is an early attempt at tackling this big and novel question.
 
 Research on earlier technologies provides one place to start. How and why people use a technology (for example, whether their use feels deliberate or compulsive, or whether they want to use it or feel pressured to) can be more closely tied to wellbeing than the amount of time they spend on it. The relationship between use and wellbeing can also vary by age, gender, and platform.
@@ -824,95 +913,6 @@ Linking these metrics to product features: Correlations can’t tell us what wou
 Learning from people outside Anthropic: In September, we convened a group of outside experts in wellbeing science, product design, faith and wisdom traditions, and health AI governance to discuss wellbeing and how we might measure it, and to evaluate self-determination theory as our starting point. We’re continuing to evaluate this framework for assessing and measuring wellbeing, and extending these conversations.
 
 Opening up the data: We’re piloting a researcher access program to give external researchers privacy-protective access to Claude usage data for their own independent studies so that we can enable more studies on how AI is used, and how it affects people’s lives."
-cd25342d6cb7,cd25342d6cb7,2026-12-02 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security; Server & Workload Protection,Article,Run Claude on premises via AWS AI Factories,https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories,"New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs","Claude via AWS AI Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.* With AWS AI Factories, customers provide the data center space, power, and cooling, and AWS holds the deployment to the same security and operational standards as any AWS Region. Claude is served through Amazon Bedrock inside the AWS AI Factory, with inference running entirely on AI infrastructure in the customer's own data center, so inputs and outputs stay on premises.
-
-Built for regulated and sovereign workloads
-
-Customers across industries want to run the most capable AI models in their own data centers. Some need dedicated compute, while others are working in a highly regulated industry or under strict data sovereignty laws that require keeping data on premises. Chip makers protecting sensitive IP, trading firms running a proprietary strategy, and national agencies that need sovereign infrastructure for cyber defense could all benefit from running Claude on critical workloads. But standing up the required AI infrastructure requires specialized expertise, years of effort, and adds ongoing operational complexity.
-
-Claude via AWS AI Factories removes these barriers, so you can:
-
-Access Claude's latest models: Build agents and applications with Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable models will vary by geography. New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs.
-
-Keep sensitive data on premises: Inference runs entirely on infrastructure in your data center, with prompts and outputs staying in your own environment. Anthropic’s Enterprise Frontier Safeguards (in public beta) will be available.
-
-Let AWS handle the infrastructure: AWS deploys and operates your data center, and you and AWS jointly agree on operator nationality and security clearance. Once live, your AI Factory connects to the AWS services, tools, and data pipelines you already use."
-983199040e0e,983199040e0e,2026-12-02 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security; Data Security Posture Management; Compliance Management,Article,New ways to build with Claude on AWS,https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws,"New: Claude via AWS AI Factories Regulation and sovereignty rules require some organizations to keep their most sensitive data in their own data centers, where Claude hasn't...","This week at re:Invent, we’re announcing two new ways to build with Claude on AWS: Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories.
-
-Claude Managed Agents for Amazon Bedrock (opens in new tab) lets teams build and run agents that can work for hours at a time, with AWS operating the service and processing the data.
-
-Claude via AWS AI Factories (opens in new tab) brings Claude models into a customer’s own data center, on infrastructure that AWS deploys and operates.
-
-New: Claude Managed Agents for Amazon Bedrock
-
-Running an agent for hours usually means building an environment to run it and a way to save its progress. With Claude Managed Agents for Amazon Bedrock, now in public preview, AWS operates the service that handles both. Teams can build with Claude Managed Agents under the AWS governance controls they already use, including IAM to manage agent access and CloudTrail to log activity.
-
-Claude Managed Agents is ideal for long-running complex work that spans many systems. A manufacturer, for example, could build an agent to move a decades-old system to a modern language while its engineers review the changes. A financial services firm could use an agent to test controls ahead of an audit and report what needs fixing. Software companies could build agents into their own products for their customers, like a project management tool where an agent drafts a campaign brief based on a project’s tasks and files, and then returns it for review.
-
-New: Claude via AWS AI Factories
-
-Regulation and sovereignty rules require some organizations to keep their most sensitive data in their own data centers, where Claude hasn't been available until now. With Claude via AWS AI Factories, AWS and Anthropic are bringing Claude models on premises for the first time.
-
-Customers will have access to Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable will vary by geography. With AWS AI Factories, inference runs entirely in the customer’s own data center, so prompts and outputs stay on premises by default.
-
-For example, a bank operating in a country where regulations require account records to remain in its own data centers could work with Claude for critical work, like fraud prevention or anti-money laundering investigations that need to correlate sensitive financial activity across millions of transactions.
-
-Enterprise Frontier Safeguards for AWS customers
-
-As customers decide how to build with Claude on AWS, many in regulated industries like financial services and healthcare need to prevent misuse of AI, without giving up control over where their data is stored or who has access to it. Enterprise Frontier Safeguards (EFS), developed with more than 100 customers and with cloud partners including AWS, provides state-of-the-art detection of sophisticated misuse while remaining compatible with zero data retention (ZDR). With EFS, automated safety monitoring analyzes data stored directly on infrastructure controlled by the customer.
-
-EFS is in public beta for eligible customers and will also be available in AWS AI Factories. On Amazon Bedrock, AWS operates the safeguards. Once the customer connects its own Amazon S3 bucket, prompts and responses stay within the AWS boundary, in storage the customer controls, and findings go to the customer’s own team. Neither Anthropic nor AWS retains the customer’s data. EFS doesn't currently cover Claude Managed Agents sessions.
-
-Other ways to build with Claude and AWS
-
-Many companies choose based on who will work with Claude, whether that’s developers building products or employees doing everyday work. They also consider whether they want AWS or Anthropic to operate the service. Customers can combine options as their needs change.
-
-Claude on Amazon Bedrock: Developers build with Claude models through AWS’s own service. This option suits customers that want AWS as their data processor or inference kept in a supported geography, and it includes select models in AWS GovCloud (US).
-
-Claude Platform on AWS: Developers can access the full Claude Platform, operated by Anthropic. New features and betas typically arrive the same day as on the native Claude Platform.
-
-Claude Enterprise in AWS Marketplace: Companies can give employees Chat, Claude Cowork, and Claude Code in a single seat, with enterprise admin controls.
-
-Claude Desktop on Amazon Bedrock: Employees work in the Claude desktop app, including Chat, Claude Cowork, and Claude Code, with requests running through Amazon Bedrock in the company’s own AWS account.
-
-To get started, contact your AWS or Anthropic account team."
-966107c3a474,966107c3a474,2026-12-02 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Vulnerability Management,Article,Claude Managed Agents for Amazon Bedrock is now available in public preview,https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock,"Manage incidents, patch vulnerabilities, and write detection rules to protect against threats","Claude Managed Agents for Amazon Bedrock is now available in public preview. Bedrock customers can build autonomous agents with the infrastructure and data processing managed by AWS.
-
-This release gives AWS customers another way to build with Claude Managed Agents, alongside Claude Platform on AWS (opens in new tab).
-
-Building agents with Claude on Amazon Bedrock
-
-Claude Managed Agents (opens in new tab) is a suite of composable APIs for building and deploying agents at scale, with the harness, security controls, and infrastructure to get long-running agents into production. The harness is tuned to Claude, so tool calls, context handling, and retries match how the model behaves. Teams on Amazon Bedrock can now build with Claude Managed Agents under the governance and infrastructure they already use.
-
-Bedrock governance
-
-AWS operates Claude Managed Agents for Amazon Bedrock. Your prompts, outputs, agent memory, and session history stay within AWS, and the tools and environment your agents use to run code stay in your own AWS account. Security and compliance teams can govern agents through their usual Bedrock reviews and policies. Encryption at rest, IAM policies, and CloudTrail are included.
-
-AWS infrastructure
-
-Claude Managed Agents for Amazon Bedrock inherits the same AWS primitives your teams build on today, enabling them to add agents to existing workflows:
-
-Agent tools run in AgentCore Runtime sandboxes in your own AWS account, with one container per session.
-
-Agents can use files mounted from your Amazon S3 bucket, and reach MCP tools and internal systems through AgentCore Gateway, which holds credentials and applies the IAM roles you define.
-
-Ways to use Claude Managed Agents for Amazon Bedrock
-
-Claude Managed Agents is ideal for long-running, complex work that spans many systems.
-
-Developers can build agents to:
-
-Rewrite codebases in a new language, refactor logic, or replace outdated APIs to modernize legacy systems.
-
-Manage incidents, patch vulnerabilities, and write detection rules to protect against threats.
-
-Run experiments, analyze the results, and iterate until they reach the target to speed up research.
-
-Gather evidence, test controls, and report what needs to be fixed when running audits.
-
-While Claude Managed Agents for Amazon Bedrock can serve any industry, public sector teams in particular will find it effective at putting agents to work on tasks like preparing benefits cases for staff review, document processing, or IT modernization, all under the AWS security controls they already run.
-
-Early access customers include Above Security, Ripple, Nomura Research Institute, and KnowBe4, and they have been building and testing agents for complex, long-running work, including tasks with approval steps."
 29936c0a9595,29936c0a9595,2026-12-01 16:53 UTC,General Security News,Anthropic,Tenable Blog,AI Security,Article,Anthropic's lattice cryptography papers: Frequently asked questions about what they mean for post-quantum security,https://www.tenable.com/blog/anthropics-lattice-cryptography-papers-what-they-mean-for-post-quantum-security,"The new quantum algorithm is ""galactic"": faster than known attacks only for key sizes far larger than any in use","Anthropic has published four theoretical papers on lattice cryptography, the math behind the new post-quantum standards ML-KEM and ML-DSA. The headline result is real, but it has no practical effect on today's security. Here's what was found, what it doesn't mean, and what to keep doing.
 
 Key takeaways
@@ -1487,6 +1487,78 @@ The approaches also differ on severity. Anthropic will set different disclosure 
 On the same day, Google's Threat Intelligence Group reported finding an exposed server hosting an attacker framework, dubbed exploit_agent, built to research vulnerabilities and weaponize them.
 
 Anthropic said it was now giving maintainers 30 more days on high- and critical-severity bugs that had passed its current 90-day deadline, before publishing them on its disclosure dashboard."
+814869793f97,814869793f97,2026-11-17 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,"Using a ""chaos loop"" to harden the Claude Docs launch: 60 server errors across billions of requests",https://claude.dev/blog/chaos-loop-claude-docs-launch/,"For us, the outcome was a service that could handle launch","MAKING THE SERVICE LEGIBLE TO CLAUDE
+
+My colleague Felix Rieseberg recently wrote a tutorial on being more ambitious with models. His main idea is to raise the ""altitude"" you prompt Claude at: ask for the outcome you want, not the individual task.
+
+So instead of asking Claude to fix individual crashes, you ask it to make your app crash-free. (Our own apps aren't all the way there yet, but this is how we're making real progress.) To work at that altitude, though, you have to set up your code so Claude can pull crash reports on its own and run a harness that reproduces each crash and checks the fix.
+
+For us, the outcome was a service that could handle launch. To get there, we did two things to make the service as legible to Claude as we could:
+
+A diagnostic loop. Claude read the telemetry on every iteration and added whatever it thought was missing.
+
+Legible technology choices. We picked a runtime and dependencies so any number Claude measured traced back to code we wrote.
+
+A diagnostic loop
+
+Every iteration, Claude read the telemetry and added whatever it thought was missing. Writing telemetry by hand is tedious, so in practice most telemetry would go in after something broke. Now Claude just writes it as it goes.
+
+Memory is the best example.
+
+Early in the harness run, one large doc was using about 3 GB on its pod (not a fun number to see). Claude’s first stab at fixing it was to shrink one of our caches so our server would evict docs sooner. The next harness run showed the memory was actually in a separate cache inside one of our dependencies, so Claude dropped the change.
+
+From there Claude kept narrowing it down with finer-grained memory profiling. Eventually it found that every keystroke was copying the doc into several different data structures, adding a few MB each time. Claude switched those structures to copy-on-write, so they now share one reference instead of each holding its own copy.
+
+After about three days of iterating, that doc topped out around 180 MB, and our estimate of what we’d need for launch dropped from more than 500 memory-optimized pods to about 50.
+
+Legible technology choices
+
+We were picky about the service’s runtime and dependencies. We wanted any number Claude measured to trace back to code we wrote.
+
+This is because our models hill climb best with a clean signal. We expected a garbage collector to add noise, because memory and latency shift on the collector’s schedule.
+
+Two choices helped the most.
+
+We wrote the service in Rust. With no garbage collector, all of a doc’s memory sits in structures we defined, so when it grew, Claude could point to the one responsible, change it, and see whether memory came down on the next iteration. We have great Go tooling at Anthropic too, and we didn’t bake off the two languages, so this is our experience with Rust. What I did appreciate, coming from past work in Go, was how little I had to think about memory sticking around after my code was done with it.
+
+We also kept dependencies to a minimum. Every library brings data structures we didn’t write and can’t easily account for. For the few we really needed, we vendored the code so we could read and measure it ourselves.
+
+Rust is hard for people to write, and a few years ago that would have weighed heavily on the choice. Claude writes it and most other languages fine, so that matters a lot less now."
+6f3c39d405e1,6f3c39d405e1,2026-11-17 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,Linked billing on the Claude Platform,https://claude.com/resources/articles/linked-billing-on-claude-platform,"With linked billing, platforms can: Launch faster","Today we're introducing linked billing on the Claude Platform in beta. Third-party platforms, such as coding agents and workflow automation tools, can let their end customers pay for Claude API usage without sharing an API key. End customers keep their existing Anthropic billing and set their own spend limits, and platforms get a simpler, more secure way to offer Claude.
+
+A more secure alternative to sharing API keys
+
+Paying for Claude API usage on a third-party platform usually means sharing an API key, which works like a password: anyone who has the key can make requests billed to the customer, so the platform has to keep it safe.With linked billing, customers link their Claude Platform organization instead, and usage is billed directly to it. No API key changes hands, so platforms have no customer keys to store, encrypt or rotate, and customers’ API keys never leave their organization.
+
+Platforms can see usage for each linked customer. Customers approve each linked platform, set a spend limit, and can unlink at any time.
+
+Platforms can offer Claude to customers without building the billing
+
+Linked billing gives platforms a new way to offer Claude to their customers. Platforms send requests, and Anthropic bills the end customers directly. With linked billing, platforms can:
+
+Launch faster. Anthropic hosts the approval flow and the billing, so there’s no metering or invoicing to build.
+
+Understand usage by customer. Get each linked customer’s request count, token usage and models used in Console, or programmatically with the Usage and Cost Analytics API (beta).
+
+Choose who pays. Decide on each request whether the platform or the end customer pays, so platforms can pass Claude API costs to customers or cover some features themselves by product or instance.
+
+Customers get more visibility and control
+
+Customers can easily link to platforms using Anthropic’s hosted flow. They can then draw down from their existing Anthropic commitment, or pay as they go. With linked billing, customers can also:
+
+Link once for the whole organization. A Console user with an Owner, Admin, or Billing role approves the link, so it works the same for individual developers and large teams.
+
+Set limits for each platform. Customers can set a monthly spend limit for each platform, or a default that applies to each one.
+
+See where API spend goes. Console shows spend for each linked platform.
+
+Unlink at any time. Customers can unlink directly from Console.
+
+Requests run in the platform’s organization, so settings in the customer’s organization, such as IP allowlists, encryption keys, and data retention, don’t apply.Platforms that support linked billing today include Asana, ClickHouse, Factory, Gumloop, Harness, Higgsfield AI, Kilo Code, Linear, Major, Mintlify, Omni, OpenArt, Niteshift, Railway, Ramp, Runlayer, Tessera, Tines, and Warp.
+
+Getting started
+
+Linked billing is available today in beta on the Claude Platform. Third-party platforms can add support by creating an app in Console and following the steps in the docs. Claude Platform customers can link their organization from any supported platform, and find platforms that offer linked billing on Claude Marketplace."
 ee952828ada5,ee952828ada5,2026-11-17 00:00 UTC,General Security News,Anthropic,Anthropic Research,AI Security,Article,Claude solves two open problems in the physics of black holes,https://www.anthropic.com/research/claude-black-hole-physics,"In the first, it completed a calculation that physicists set up more than 20 years ago, but which had never been solved","Claude has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity. In the first, it completed a calculation that physicists set up more than 20 years ago, but which had never been solved. Claude’s result showed that a sudden transition associated with the formation of black holes persists even where spacetime no longer has a definite shape. In the second, Claude found the exact limit of the simplest version of a technique used to test candidate theories of quantum gravity. This post explains both findings, first in plain terms and then in more technical detail. The preprints are available here and here.
 
 Introduction
@@ -1608,78 +1680,6 @@ Conclusion
 These two results show Claude doing two very different kinds of research. The first is a known calculation that physicists had set aside for two decades, because the work was too long and error-prone to complete by hand. The second required a new idea: spotting a pattern others had missed and bringing in a mathematical tool from another area of physics. Both were carried out largely autonomously. Neither result settles the question of quantum gravity, or even comes close to doing so, but each pushes physics forward in a longstanding area of research.
 
 Read the black hole phase transition paper here, and the modular bootstrap paper here."
-814869793f97,814869793f97,2026-11-17 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,"Using a ""chaos loop"" to harden the Claude Docs launch: 60 server errors across billions of requests",https://claude.dev/blog/chaos-loop-claude-docs-launch/,"For us, the outcome was a service that could handle launch","MAKING THE SERVICE LEGIBLE TO CLAUDE
-
-My colleague Felix Rieseberg recently wrote a tutorial on being more ambitious with models. His main idea is to raise the ""altitude"" you prompt Claude at: ask for the outcome you want, not the individual task.
-
-So instead of asking Claude to fix individual crashes, you ask it to make your app crash-free. (Our own apps aren't all the way there yet, but this is how we're making real progress.) To work at that altitude, though, you have to set up your code so Claude can pull crash reports on its own and run a harness that reproduces each crash and checks the fix.
-
-For us, the outcome was a service that could handle launch. To get there, we did two things to make the service as legible to Claude as we could:
-
-A diagnostic loop. Claude read the telemetry on every iteration and added whatever it thought was missing.
-
-Legible technology choices. We picked a runtime and dependencies so any number Claude measured traced back to code we wrote.
-
-A diagnostic loop
-
-Every iteration, Claude read the telemetry and added whatever it thought was missing. Writing telemetry by hand is tedious, so in practice most telemetry would go in after something broke. Now Claude just writes it as it goes.
-
-Memory is the best example.
-
-Early in the harness run, one large doc was using about 3 GB on its pod (not a fun number to see). Claude’s first stab at fixing it was to shrink one of our caches so our server would evict docs sooner. The next harness run showed the memory was actually in a separate cache inside one of our dependencies, so Claude dropped the change.
-
-From there Claude kept narrowing it down with finer-grained memory profiling. Eventually it found that every keystroke was copying the doc into several different data structures, adding a few MB each time. Claude switched those structures to copy-on-write, so they now share one reference instead of each holding its own copy.
-
-After about three days of iterating, that doc topped out around 180 MB, and our estimate of what we’d need for launch dropped from more than 500 memory-optimized pods to about 50.
-
-Legible technology choices
-
-We were picky about the service’s runtime and dependencies. We wanted any number Claude measured to trace back to code we wrote.
-
-This is because our models hill climb best with a clean signal. We expected a garbage collector to add noise, because memory and latency shift on the collector’s schedule.
-
-Two choices helped the most.
-
-We wrote the service in Rust. With no garbage collector, all of a doc’s memory sits in structures we defined, so when it grew, Claude could point to the one responsible, change it, and see whether memory came down on the next iteration. We have great Go tooling at Anthropic too, and we didn’t bake off the two languages, so this is our experience with Rust. What I did appreciate, coming from past work in Go, was how little I had to think about memory sticking around after my code was done with it.
-
-We also kept dependencies to a minimum. Every library brings data structures we didn’t write and can’t easily account for. For the few we really needed, we vendored the code so we could read and measure it ourselves.
-
-Rust is hard for people to write, and a few years ago that would have weighed heavily on the choice. Claude writes it and most other languages fine, so that matters a lot less now."
-6f3c39d405e1,6f3c39d405e1,2026-11-17 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,Linked billing on the Claude Platform,https://claude.com/resources/articles/linked-billing-on-claude-platform,"With linked billing, platforms can: Launch faster","Today we're introducing linked billing on the Claude Platform in beta. Third-party platforms, such as coding agents and workflow automation tools, can let their end customers pay for Claude API usage without sharing an API key. End customers keep their existing Anthropic billing and set their own spend limits, and platforms get a simpler, more secure way to offer Claude.
-
-A more secure alternative to sharing API keys
-
-Paying for Claude API usage on a third-party platform usually means sharing an API key, which works like a password: anyone who has the key can make requests billed to the customer, so the platform has to keep it safe.With linked billing, customers link their Claude Platform organization instead, and usage is billed directly to it. No API key changes hands, so platforms have no customer keys to store, encrypt or rotate, and customers’ API keys never leave their organization.
-
-Platforms can see usage for each linked customer. Customers approve each linked platform, set a spend limit, and can unlink at any time.
-
-Platforms can offer Claude to customers without building the billing
-
-Linked billing gives platforms a new way to offer Claude to their customers. Platforms send requests, and Anthropic bills the end customers directly. With linked billing, platforms can:
-
-Launch faster. Anthropic hosts the approval flow and the billing, so there’s no metering or invoicing to build.
-
-Understand usage by customer. Get each linked customer’s request count, token usage and models used in Console, or programmatically with the Usage and Cost Analytics API (beta).
-
-Choose who pays. Decide on each request whether the platform or the end customer pays, so platforms can pass Claude API costs to customers or cover some features themselves by product or instance.
-
-Customers get more visibility and control
-
-Customers can easily link to platforms using Anthropic’s hosted flow. They can then draw down from their existing Anthropic commitment, or pay as they go. With linked billing, customers can also:
-
-Link once for the whole organization. A Console user with an Owner, Admin, or Billing role approves the link, so it works the same for individual developers and large teams.
-
-Set limits for each platform. Customers can set a monthly spend limit for each platform, or a default that applies to each one.
-
-See where API spend goes. Console shows spend for each linked platform.
-
-Unlink at any time. Customers can unlink directly from Console.
-
-Requests run in the platform’s organization, so settings in the customer’s organization, such as IP allowlists, encryption keys, and data retention, don’t apply.Platforms that support linked billing today include Asana, ClickHouse, Factory, Gumloop, Harness, Higgsfield AI, Kilo Code, Linear, Major, Mintlify, Omni, OpenArt, Niteshift, Railway, Ramp, Runlayer, Tessera, Tines, and Warp.
-
-Getting started
-
-Linked billing is available today in beta on the Claude Platform. Third-party platforms can add support by creating an app in Console and following the steps in the docs. Claude Platform customers can link their organization from any supported platform, and find platforms that offer linked billing on Claude Marketplace."
 1ce089f914a6,1ce089f914a6,2026-11-16 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security; Mobile Security,Article,How the Claude Code team thinks about verification,https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/,Claude reads the diff and checks only the items whose trigger matches–usually 3 to 10–so nobody has to memorize past outages,"HOW THE CLAUDE CODE TEAM THINKS ABOUT VERIFICATION
 
 We have previously written about how code review works at Anthropic, but this article aims to go deeper on how we verify our work.
@@ -1757,231 +1757,3 @@ The second method is replaying three bug finders against a PR that is associated
 Flaky tests get the same treatment. Claude can't skip them, add sleeps or retry until they pass. If it can't find the root cause, it deletes the test and writes down why.
 
 Rules need cleaning up too. Test suites, verification steps and .md files only grow if you let them, so we tidy them up on a routine."
-a2ab3d97c862,a2ab3d97c862,2026-11-12 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,Using Claude Opus 5.5 as your daily driver for knowledge work,https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work,"5 puts the most important information first, uses less jargon, and follows the writing rules you give it, and on longer tasks it says plainly what it did, what it found, and...","Claude Opus 5.5 is now the default model in Claude on Pro, Max, Ultra, and Team plans. We recommend it as your daily driver for knowledge work, meaning the model you leave selected when you work with Claude on research, analysis, and writing or producing memos, reports, spreadsheets, and decks.
-
-If you or your team have been using Sonnet for daily work and saving Opus for heavy analysis or complex projects, it’s worth reconsidering because a more capable model can finish a task by doing less work, which can then offset much of its higher price per token.
-
-Here's how the current models compare:
-
-How our models compare for knowledge work
-
-Model
-
-Use it for
-
-Price per million tokens (input / output)*
-
-Relative speed
-
-Claude Haiku 5.5
-
-Quick lookups and high-volume work where speed matters most
-
-$0.10 / $0.50
-
-Fastest
-
-Claude Sonnet 5.5
-
-Quick, well-scoped tasks, and polished documents, slides, and spreadsheets from a clear brief
-
-$2 / $10
-
-Fast
-
-Claude Opus 5.5
-
-Most knowledge work: research, analysis, and finished docs, decks, and spreadsheets that need judgment
-
-$4 / $20
-
-Moderate
-
-Claude Fable 5.2
-
-The most ambitious, open-ended technical work, in fields like coding, finance, and the sciences
-
-$8 / $40
-
-Moderate
-
-*Prices are for usage billed by the token (model comparison). Haiku 5.5's prices apply to prompts up to 100k tokens, and longer prompts cost $0.50 / $2.50. On Pro, Max, Ultra, and Team plans, higher-priced models use your limits faster. Pro plans and standard seats on Team and seat-based Enterprise plans don’t include Fable 5.2 in their limits outside limited-time launch offers, so it runs on usage credits.
-
-Haiku 5.5 is our fastest and least expensive model, built for quick lookups and high-volume work like writing summaries and sorting data. This is our first Haiku model with effort controls, so you can ask for a more careful pass before switching to a larger model. It’s best suited to short, narrowly scoped tasks. For longer analysis, switch to Opus 5.5.
-
-Sonnet 5.5 is faster and cheaper than Opus 5.5 for well-scoped tasks that have a clear brief. This could be asking Claude to turn finished notes into a polished document, or to build a deck using a slide template. At higher-effort settings, however, cost per task with Sonnet 5.5 gets close to Opus 5.5, so if you find yourself pushing Sonnet to Extra high or Max effort, consider switching to Opus 5.5.
-
-Opus 5.5 is built for complex work that needs careful judgment, like research, financial analysis, and producing finished docs, decks, and spreadsheets. We share details on why we recommend Opus 5.5 for daily knowledge work later.
-
-Fable 5.2 is best for your most demanding reasoning and long-running work, like deep multi-step research or coding that you can hand off to a large team of subagents that run for hours. For most knowledge work, start with Opus 5.5 and move to Fable 5.2 when a project’s scope and complexity calls for it. Fable 5.2 is available on all paid plans, though how it draws on your usage depends on your plan.
-
-Whichever model you're on, if Claude didn’t do as well as you expected, try a higher effort first before moving up a model. If it had the context, clearly tried, and still got it wrong, move up a model.
-
-Opus 5.5 does its best work on documents, research, finance, and charts
-
-Opus 5.5 follows instructions precisely and stays in scope, so the spreadsheets, slides, and documents it produces often need little editing. It's careful with figures and sources, too. In one internal research test, Opus 5.5 wrote reports on a company's quarterly performance using only a saved snapshot of the web, in which the company’s earnings release was hard to locate. An automated grader checked every figure and quote against the pages in that snapshot, under a condition that the report would fail if even a single figure or quote was invented. Across effort settings, 16 of its 18 reports passed.
-
-Its writing is clearer than that of earlier models, too. Opus 5.5 puts the most important information first, uses less jargon, and follows the writing rules you give it, and on longer tasks it says plainly what it did, what it found, and what it needs from you. That also makes its work easier to check, which we count as a safety benefit as well as a practical one.
-
-John Ruelas, a staff software engineer at Ramp, said: “It writes like a good colleague, and follows our writing rules. A design spec came out usable with very minimal edits, and when it rewrote one of our prompts I preferred its version to my own.”
-
-Financial analysis is another strength. Opus 5.5 reads dense filings, financial models, and charts accurately and keeps track of context across a whole project or deal. In another internal test, it analyzed a proposed merger between two fictional HR software companies, building a financial model in Excel and then turning it into an executive presentation on whether the deal made sense at its price. It finished in 63 minutes, compared with 93 for Opus 5 on the same task, at half the cost, with a more thorough model, and an easier-to-read presentation.
-
-Frank Corrao, who leads central equity quant research engineering at investment firm Walleye Capital, said that at higher effort settings, Opus 5.5 “detected that the minute indexing in our own instructions was off by one and corrected for it, noting that this would cost it points with the grader. It was right, and no model we’ve tested had caught and acted on that before.”
-
-Opus 5.5 is our best Opus model for vision. It reads dense documents, charts, screenshots, and diagrams accurately, which makes it reliable for pulling data out of documents. Even at its lowest effort setting, it read values off dense charts more accurately than Opus 5 did at its highest.
-
-Getting more out of Opus 5.5
-
-Each new model is a reason to retest what you hand to Claude and to drop prompting habits built for older models.
-
-Try these tasks first
-
-Ask for a finished file. If you want a spreadsheet or a document, ask for the spreadsheet or document rather than an outline to build from. More often than not, Opus 5.5 can get from your request to the finished file in one pass.
-
-Have it check long documents. Give it a long plan, report, or deck and ask it to find mistakes and inconsistencies. Opus 5.5 catches details that are easy to miss in long documents, such as a chart in a deck that doesn’t match its source data.
-
-Hand it a research question. Ask a question without a set answer and have it pull sources together, work through long documents, and write up what it finds as a memo, report, or deck.
-
-Try visual work. Its vision gains carry over to design, so try it for prototyping an interface, building a website, or illustrating a concept.
-
-Change these prompting habits
-
-Connect Claude to your work files and systems. This is one of the most useful steps for getting output that fits your work, because when Claude can reach your files and systems through connectors, it can go get what a task needs instead of working only from what you paste in. On Team and Enterprise plans, an owner has to turn a connector on before members can use it.
-
-Say what done looks like in your first message. Instead of prompting Claude with instructions one at a time, describe your goal, the finished output, and when you want it to stop and ask. Opus 5.5 carries long, multipart work through to the end better than Opus 5 did.
-
-Delete “think hard” and “think carefully.” Thinking is always on for Opus 5.5, and it decides how much to think based on your request and the effort level. In our testing, removing those lines made replies start sooner, with no clear drop in quality.
-
-Start at Medium effort. Medium is the default for Opus 5.5, and on our coding and knowledge-work evaluations, Opus 5.5 at Medium matched or beat Opus 5 at High. Higher settings think longer and cost more without always producing better work, so move up to High when Medium stalls. To change the setting, click the model name next to the send button and choose Effort.
-
-Attach the chart instead of retyping it. Share the chart, screenshot, or diagram itself rather than copying its numbers into the prompt. Workarounds built for earlier models, like transcribing a chart's values, may no longer be needed.
-
-Name the styles you don't want. For design work, a general instruction like “avoid a generic look” tends to swap one default style for another. Naming specific patterns to avoid, such as a cream background or pill-shaped buttons, works better.
-
-Give it your house style. Paste your brand or writing guidelines into the request, or point Claude to your best existing decks, for example in a Google Drive folder it can reach through a connector, and ask it to match them. Expect a few rounds before it's exactly right.
-
-The effort finding held for early testers, too. Zimu Li, Member of Technical Staff at Factory, said, “Claude Opus 5.5 is the first model we’d default to at medium effort. In our testing it matched Opus 5 on high effort, while using 20 to 25% fewer output tokens.”
-
-Testing Opus 5.5 on a demo project
-
-Here's what all this looks like on one project we worked through in a demo. At a hypothetical retail company, revenue growth had slowed over the past year, leadership had four theories about why, and an analyst had a folder of material: spreadsheets of sales by store, PDFs from the latest leadership off-site, and other files. With Opus 5.5 at Medium effort, the prompt read, roughly:
-
-Growth slowed a lot this year. Leadership has a couple of theories about why; they're in [my manager's] note. Everything I have is in the uploaded folder. Please test each of the four theories against the data and tell me which ones hold up.
-
-The prompt doesn't tell Claude to think hard, and it doesn't say which file to check for which theory. It states the goal and what the final output looks like, and leaves the approach to Claude.
-
-Claude found that the data didn't support any of the four theories, though one couldn't be fully ruled out. It then proposed an explanation that nobody had raised: new stores had opened too close to existing ones and were drawing sales away from them. The pattern was a little unclear with the stores listed by city, and clear once they were filtered by proximity to a new store. Claude backed the finding with a regression of the sales impact against that distance.
-
-Next, Claude turned the analysis into a document that holds charts and interactive elements alongside text, including a slider showing how sales change with the distance between a new store and an existing one. A teammate reviewed the doc at the same time.
-
-The manager then asked Claude to turn the doc into board slides that opened with the answer. For teammates who don't use Claude, docs export to Word, PDF, or Google Docs, and decks export to PowerPoint, PDF, or Google Slides.
-
-To see the whole project, including the Q&A, watch the Opus 5.5 for Work session on demand.
-
-Try Opus 5.5 on your own work
-
-Pick something you'd normally split across several requests, like a research memo, a variance analysis, or a deck built from an existing doc. Give Opus 5.5 the files and a description of the finished result in one message, leave it at Medium effort, and compare the result with what you're used to getting from other models."
-138a45553b7b,138a45553b7b,2026-11-12 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security; File Security; Network Security,Article,Operate Claude Managed Agents inside your security perimeter,https://claude.com/resources/articles/self-hosted-claude-managed-agents,"Run your agent control plane in your own environment We first launched Managed Agents as a hosted service on the Claude Platform, where Anthropic runs the infrastructure for you","Self-hosted Claude Managed Agents is now available in private beta. Developers can build agents that work directly in their company's code and internal systems, and run those agents in their own environment.
-
-Self-hosting is a new way to run Managed Agents, a suite of composable APIs for building and deploying autonomous agents. Managed Agents provides the agent harness, sandboxes, credential handling, and session history to get long-running agents into production.
-
-Run your agent control plane in your own environment
-
-We first launched Managed Agents as a hosted service on the Claude Platform, where Anthropic runs the infrastructure for you. For teams who needed their code to stay in their own environment, we added self-hosted sandboxes.
-
-Since then, agents have become more capable and are taking on more critical work, like fixing broken builds, testing releases, triaging alerts, and working through your bug backlog. They run unattended on your code and need access to your internal systems. For agents with that level of access, some teams want the whole service in their own environment, not just the sandbox. Until now, that meant building the platform themselves.
-
-With self-hosted Managed Agents, every part of the service runs in your own cloud or on-premise, including the harness, sandboxes, credentials, and session history. You operate the Managed Agents server, its database, and the workers where agents run their shell and file tools. Model requests go where you choose, whether that's Anthropic directly, your cloud provider (Amazon Bedrock, Google's Agent Platform, or Microsoft Foundry), or your own gateway. Your developers still build agents with the same core APIs as the hosted Managed Agents service.
-
-Session history is stored in your own database. If your organization has zero data retention (ZDR) in place with Anthropic, it applies to the requests sent to Claude in the same way as any other Messages API call.
-
-Designed for agent security
-
-When an agent runs unattended inside your code and systems, you can't rely on a person checking every step, so the limits have to be built into the system itself. That's why agent security starts with architecture, and why we designed Managed Agents around four principles. These principles apply whether Anthropic hosts everything, you host just the sandbox, or you host the whole service.
-
-The brain and the hands are split
-
-The harness (the brain) calls Claude, and the sandbox (the hands) is where the agent's code runs. They are kept separate by design. The agent's code runs in the sandbox, while the agent loop, session history, and vault secrets stay outside it. Separating them also means an agent doesn't depend on one sandbox surviving its whole run, sandboxes start only when a tool needs them, and session history lives outside the sandbox as an event log.
-
-Credentials stay out of the sandbox
-
-Vaults are designed to keep credentials out of the sandbox. For MCP tools and supported API calls, a proxy outside the sandbox adds the credential to the request. With self-hosted Managed Agents, you can also store credentials in your own secrets manager.
-
-Network access can be limited
-
-You can limit each environment to a list of allowed hosts, and requests to any other host are blocked. For an agent that fixes broken builds, that list might be just your git host and your package registry. When you host the sandbox yourself, you set the same limits in your own firewall.
-
-Every session leaves a full record
-
-Managed Agents keeps a record of every step an agent took, including the tool calls it made and what came back. The record exports over OpenTelemetry, so you can send it to the monitoring tools you already use and review agent activity alongside the rest of your systems.
-
-Get started
-
-Self-hosted Claude Managed Agents is now available in private beta. Contact your Anthropic account team to request access, or read the docs to learn more."
-82791bef3a07,82791bef3a07,2026-11-12 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,J. Crew brings its signature approach to styling to life with Claude,https://claude.com/resources/articles/j-crew-style-advisor-with-claude,"Crew today launched Style Advisor, an AI stylist on JCrew","Online, shopping usually happens one product at a time, so a customer who finds a sweater has to search again for the pants and shoes that go with it. To change that, J.Crew today launched Style Advisor, an AI stylist on JCrew.com (opens in new tab) that helps customers shop by complete outfit. J.Crew’s team built it with Claude Code (opens in new tab) using multiple Claude models, from Fable to Haiku, each matched to the work it does best. It is available now for women’s and men’s styles in the U.S.
-
-For more than 40 years, J.Crew’s own stylists have built complete looks by balancing proportion, color, and layering and by pairing pieces in unexpected ways. Style Advisor brings that expertise online. Customers describe what they need, such as an outfit for a beach wedding or a first job interview, and it answers with complete looks drawn from J.Crew’s own photo shoots. They can keep refining from there, so shopping becomes a visual conversation.
-
-How it's built
-
-J.Crew’s product team used Claude Fable (opens in new tab) 5.1, Anthropic’s model for complex, open-ended work, to plan how Style Advisor should reason like a stylist, then built a working prototype with Claude Opus (opens in new tab) 5.5 in Claude Code. J.Crew’s engineers took that prototype to production. In each conversation, Claude Sonnet (opens in new tab) 5.5 acts as the stylist and decides each step of the response, while Claude Haiku (opens in new tab) 5.5 handles quick, focused tasks so Style Advisor answers quickly. Because every look comes from J.Crew’s stylists, its recommendations stay consistent with J.Crew’s styling point of view.
-
-How customers use Style Advisor
-
-Shop complete outfits. Every recommendation starts from looks J.Crew stylists created for the brand's catalog shoots, and Style Advisor shows them in photos so customers see the full outfit.
-
-Build from a single piece. A customer can start with one item and get suggestions for the pieces that complete the look.
-
-Dress for the occasion. Customers can say where they're going, whether that's a vacation, a holiday party, or a wedding, and get recommendations for it.
-
-Get J.Crew's point of view. Style Advisor applies the same styling principles a J.Crew stylist would use in a store.
-
-What's next
-
-At launch, Style Advisor helps customers find new outfit ideas and shop with more confidence. Over time, J.Crew plans to make it more personal by tailoring suggestions to each customer's preferences and past purchases, and to bring it to more markets and product lines.
-
-“As consumer expectations evolve and AI opens up new possibilities for retail, J.Crew is challenging the traditional model of online shopping, moving beyond individual product searches toward a more connected and inspiration-led experience,” said Libby Wadle, Chief Executive Officer of J.Crew Group. “For a long time, we’ve been thinking about how customers will want to shop in the future, and how we can lead that evolution rather than react to it. We see an opportunity to fundamentally rethink the shopping experience. Through our work with Anthropic, we're bringing decades of J.Crew styling, merchandising and creative expertise together to help shape what’s next for customer behavior.”
-
-“J.Crew has one of the most recognizable points of view in fashion, and its team used Claude to bring that expertise to customers in a new way,” said Paul Smith, Chief Commercial Officer, Anthropic. “They used a frontier model to build the experience and faster, more efficient models to run it, so customers get quick answers that stay true to the brand’s styling.”
-
-Start building with Claude Code (opens in new tab) today."
-cd0f8f08a493,cd0f8f08a493,2026-11-12 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security,Article,Introducing Claude Meetings,https://claude.com/resources/articles/claude-meetings,"It asks the first time, and a yes applies going forward","Claude can now join your video calls as a visible participant, follow the conversation and start on work during the meeting. Claude Meetings is now in beta.
-
-Your team can ask Claude questions during the meeting, out loud or in chat. By default, Claude answers in writing, and it can use your connected tools with your permission.
-
-Claude also works with you live to build docs, whiteboards (opens in new tab), or other artifacts, while teammates on the invite refine them. Claude writes the notes and action items, so no one on the call has to.
-
-Claude Meetings is starting to roll out in beta on Team and Enterprise plans. Support for other video conferencing platforms is coming soon.
-
-What it looks like
-
-Say your team is planning a customer event, and Claude is on the call. You say, “Claude, start a doc for this plan.” Claude writes up what the team has said so far, and teammates on the invite can edit the plan while you keep talking.
-
-When you start discussing the budget, someone asks Claude what last year’s event cost. Claude asks for their approval to look it up, posts it in the meeting chat, and compares it to the current plan. When you start discussing timelines, someone asks Claude to put it on a whiteboard, and the team works on the schedule alongside the doc.
-
-Before the meeting ends, someone asks Claude to share a recap with the team. After the call, any notes, action items, plan, and whiteboard are on the meeting’s page in claude.ai (opens in new tab).
-
-Later, you can go back to meetings you were part of and ask Claude about them, or add Claude to the next one from your calendar in claude.ai.
-
-We’re working with partners like Gong, Attention, Granola, Fireflies.ai, Otter, and Plaud, so you’ll soon be able to send a meeting’s transcript to the tools your team already uses.
-
-Security and privacy
-
-Claude adds a separate page for each meeting in claude.ai (opens in new tab) with the notes, transcript, and anything it built. People from your organization on the invite can see it and edit what Claude made, and it can be shared with others in your organization from the page.
-
-By default, Claude is set to stay out of calls when someone from outside your organization is invited, and to leave if someone from outside joins partway through. An admin can allow Claude on calls with outside guests. On those calls, Claude posts its notice in the call’s chat but doesn’t reply there, and what guests say is included in the notes and transcript.
-
-Claude uses each person’s connected tools with that person’s permission. It asks the first time, and a yes applies going forward. For now, when someone asks out loud, Claude asks each time to confirm who’s speaking. An answer posted in the call’s chat is visible to everyone on the call.
-
-When Claude joins, it appears as a participant and posts a notice in the call’s chat. It saves a transcript, summary, and screen descriptions, not audio.
-
-Before you add Claude or turn on auto-join, make sure everyone on your calls is OK with being transcribed.
-
-Getting started
-
-Claude joins when someone adds it or has auto-join on. Support is currently available for Google Meet, with other platforms coming soon. On Team plans, inviting Claude to your meetings is available by default, and an admin can turn it off. On Enterprise plans, an admin turns it on for all or part of the organization. While it’s in beta, it isn’t available to some organizations, including those with zero data retention (ZDR), HIPAA-ready configuration, or customer-managed encryption keys (CMEK).
-
-During the beta, Claude’s notes and transcripts are free on Team and Enterprise plans. So are its answers in your calls, unless an answer uses one of your connected tools, which counts toward your plan’s usage. The docs, whiteboards, (opens in new tab) and other artifacts Claude makes in a call are free through February 10, 2027.
-
-Setup steps are in the Help Center."
