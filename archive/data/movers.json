@@ -92,10 +92,10 @@
  },
  {
   "group": "Vulnerabilities & Patching",
-  "current": 323,
+  "current": 324,
   "expected": 247.14,
-  "delta": 0.306936416184971,
-  "z": 1.0,
+  "delta": 0.3109826589595374,
+  "z": 1.02,
   "status": "Up",
   "by": "category",
   "from": "2026-12-06",
