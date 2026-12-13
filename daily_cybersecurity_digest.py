@@ -2203,14 +2203,17 @@ def _md_text(value) -> str:
     return " ".join(str(value or "").split()).replace("[", "(").replace("]", ")")
 
 
-def export_digest_md(articles: list[dict], label: str, with_summary: bool = False) -> str:
-    """Compact Markdown: one line per article under its category heading (cheap to paste into an LLM).
+def export_digest_md(articles: list[dict], label: str, with_summary: bool = False, with_text: bool = False) -> str:
+    """Markdown grouped by category.
 
-    - 2026-12-12 · [Title](link) — Source · Vendor
+    Compact (default): one line per article, cheap to paste into an LLM:   - 2026-12-12 · [Title](link) — Source · Vendor
+    with_text=True: a heading per article, then date · source · vendor, the summary and the full article text.
     """
     buckets = {cat: items for cat, items in bucket_articles(articles).items() if items}
     lines = [f"# CI Overwatch digest: {label}",
-             f"{len(articles)} articles, grouped by category. Line format: date · [title](link) — source · vendor", ""]
+             f"{len(articles)} articles, grouped by category. " + (
+                 "Each article: heading with link, date · source · vendor, summary, then the full article text."
+                 if with_text else "Line format: date · [title](link) — source · vendor"), ""]
     for cat, items in buckets.items():
         lines.append(f"## {cat} ({len(items)})")
         for a in items:
@@ -2218,6 +2221,16 @@ def export_digest_md(articles: list[dict], label: str, with_summary: bool = Fals
             vendor = vendor_of(a)
             tail = _md_text(a.get("source", "")) + (f" · {vendor}" if vendor and vendor != NO_VENDOR else "")
             url = str(a.get("link", "")).replace(" ", "%20").replace("(", "%28").replace(")", "%29")
+            if with_text:
+                lines.append(f"### [{_md_text(a.get('title', ''))}]({url})")
+                lines.append(f"{when} · {tail}")
+                if a.get("context"):
+                    lines += ["", "> " + _md_text(a["context"])]
+                body = (a.get("full_text") or "").strip()
+                if body:
+                    lines += ["", body]
+                lines.append("")
+                continue
             lines.append(f"- {when} · [{_md_text(a.get('title', ''))}]({url}) — {tail}")
             if with_summary and a.get("context"):
                 lines.append("  " + _md_text(a["context"]))
@@ -2811,6 +2824,47 @@ def _build_dropdown() -> str:
       refreshToggles();
     }
 
+    // Download a file and show "Preparing…" meanwhile: the exports are several MB, so the browser can sit silent for a few seconds
+    async function downloadFile(url, name, setBusy) {
+      setBusy(true);
+      try {
+        const res = await fetch(url, { cache: 'no-cache' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const blob = await res.blob();
+        const href = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = href;
+        a.download = name;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(href), 4000);
+      } catch (err) {
+        const a = document.createElement('a');   // could not fetch it from here: fall back to a plain download
+        a.href = url;
+        a.download = name;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      } finally {
+        setBusy(false);
+      }
+    }
+
+    function initializeDownloadNotice() {
+      document.querySelectorAll('a.export-json, a.export-csv, a.export-md').forEach(link => {
+        const label = link.textContent;
+        link.addEventListener('click', e => {
+          e.preventDefault();
+          if (link.getAttribute('aria-busy') === 'true') return;
+          downloadFile(link.href, link.getAttribute('download') || '', busy => {
+            link.textContent = busy ? 'Preparing…' : label;
+            link.setAttribute('aria-busy', busy ? 'true' : 'false');
+          });
+        });
+      });
+    }
+
     // Export: one option per category and per vendor, in both formats
     function initializeCategoryExports() {
       const exportSelect = document.getElementById('category-export-select');
@@ -2836,20 +2890,19 @@ def _build_dropdown() -> str:
       exportSelect.addEventListener('change', () => {
         const file = exportSelect.value;
         if (!file) return;
-        const a = document.createElement('a');
         const prefix = location.pathname.indexOf('/archive/') !== -1 ? 'exports/' : 'archive/exports/';
-        a.href = prefix + file;
-        a.download = file;
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
+        const first = exportSelect.options[0];
         exportSelect.value = '';
+        downloadFile(prefix + file, file, busy => {
+          first.textContent = busy ? 'Preparing…' : '⬇ By group';
+          exportSelect.disabled = busy;
+        });
       });
     }
 
     // Initialize on page load
     document.addEventListener('DOMContentLoaded', () => {
-      [populateFilters, populateModules, initializeCategoryExports, initializeSearch, initializeRowToggles, initializeViewSwitch, initializeLayout, restoreFilterPreference, initializeWatch, initializeGrouping].forEach(fn => {
+      [populateFilters, populateModules, initializeCategoryExports, initializeSearch, initializeRowToggles, initializeViewSwitch, initializeLayout, initializeDownloadNotice, restoreFilterPreference, initializeWatch, initializeGrouping].forEach(fn => {
         try {
           fn();
         } catch (err) {
@@ -4275,14 +4328,14 @@ def main() -> None:
 
     # ── Export as Markdown: all articles, then one file per category ──────
     with open(os.path.join(EXPORT_DIR, "digest.md"), "w", encoding="utf-8", newline="\n") as f:
-        f.write(export_digest_md(recent, label))
+        f.write(export_digest_md(recent, label, with_summary=True, with_text=True))
     md_groups = 0
     for cat, items in bucket_articles(recent).items():
         if not items:
             continue
         safe_name = "".join(c if c.isalnum() or c in "-_" else "_" for c in cat).lower()
         with open(os.path.join(EXPORT_DIR, f"digest__category__{safe_name}.md"), "w", encoding="utf-8", newline="\n") as f:
-            f.write(export_digest_md(items, label))
+            f.write(export_digest_md(items, label, with_summary=True, with_text=True))
         md_groups += 1
     print(f"Markdown exports created: digest.md + {md_groups} categories", file=sys.stderr)
 
