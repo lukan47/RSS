@@ -66,10 +66,10 @@
  },
  {
   "group": "Endpoint Security",
-  "current": 154,
+  "current": 155,
   "expected": 111.71,
-  "delta": 0.3785166240409206,
-  "z": 1.44,
+  "delta": 0.387468030690537,
+  "z": 1.48,
   "status": "Up",
   "by": "module",
   "from": "2026-12-07",
