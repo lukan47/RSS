@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-14 01:16 PHT
+# CI Overwatch digest: 2026-12-14 01:36 PHT
 478 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
 ## Vulnerabilities & Patching (478)
@@ -3705,25 +3705,6 @@ WinRAR SFX + NSSM miner (jer1.exe)
 
 DNS lookup observed during Audisrvv NSSM miner installation
 
-### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
-2026-12-11 · Okta Blog · Okta
-
-> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
-
-What happened?
-
-Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
-
-Okta’s response
-
-Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
-
-Action for Okta IWA Web Agent Customers
-
-Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
-
-Last Update: December 11, 2026, at 3:49 PM PST
-
 ### [NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance)
 2026-12-11 · Sophos Blogs · Sophos
 
@@ -3809,12 +3790,24 @@ Prevent malicious network traffic with packet inspection (IPS).
 
 Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.
 
-### [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
-2026-12-11 · OpenAI Blog
+### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
+2026-12-11 · Okta Blog · Okta
 
-> A second agent checks whether the finding is valid, including whether the first agent altered the code to create the crash, and assesses its severity against Mozilla’s threat model
+> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
 
-Each target goes to an agent in its own virtual machine, with access to Firefox’s source code and Mozilla’s fuzzing tools. The agent develops theories about potential vulnerabilities and tests them. A finding must pass a deterministic check, such as producing a test case that crashes Firefox. A second agent checks whether the finding is valid, including whether the first agent altered the code to create the crash, and assesses its severity against Mozilla’s threat model. “Between those two gates, we actually have an extremely low false positive rate,” Grinstead says.
+What happened?
+
+Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
+
+Okta’s response
+
+Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
+
+Action for Okta IWA Web Agent Customers
+
+Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
+
+Last Update: December 11, 2026, at 3:49 PM PST
 
 ### [(Shadowserver) CVE-2019-19781 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2019-19781)
 2026-12-11 · CIRCL KEV (exploited CVEs)
@@ -3894,6 +3887,13 @@ First Seen: 2026-12-09
 Asserted: 2026-12-09
 
 Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: Microsoft / .NET Framework | Description: Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. | Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. | Due date: 2026-12-12 | Known ransomware campaign use (KEV): Unknown | Notes (KEV): https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142748
+
+### [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
+2026-12-11 · OpenAI Blog
+
+> A second agent checks whether the finding is valid, including whether the first agent altered the code to create the crash, and assesses its severity against Mozilla’s threat model
+
+Each target goes to an agent in its own virtual machine, with access to Firefox’s source code and Mozilla’s fuzzing tools. The agent develops theories about potential vulnerabilities and tests them. A finding must pass a deterministic check, such as producing a test case that crashes Firefox. A second agent checks whether the finding is valid, including whether the first agent altered the code to create the crash, and assesses its severity against Mozilla’s threat model. “Between those two gates, we actually have an extremely low false positive rate,” Grinstead says.
 
 ### [Two December Vulnerabilities Put IIS Inventory to the Test](https://www.sonatype.com/blog/two-december-vulnerabilities-put-iis-inventory-to-the-test)
 2026-12-10 · Sonatype Blog
@@ -10401,7 +10401,7 @@ The CyberWire is a production of N2K Networks, your source for strategic workfor
 Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and .NET Framework, to compromise more than 1,400 organizations within 36 hours of its disclosure, according to Huntress. Redmond disclosed the code-injection vulnerability, tracked as CVE-2026-142748, during December’s massive Patch Tuesday CVE dump, initially labeling it as “exploitation more likely.” Searchlight Cyber and OpenAI jointly reported the vulnerability to Microsoft on December 2. IIS is Microsoft's web server software for Windows, hosting websites and applications, including ASP.NET apps. The vulnerability allows attackers to execute code on affected servers without authenticating. It’s also “trivial” to exploit, security analysts tell us. “A single web request containing a specially crafted path is all that is required for exploitation,” watchTowr threat-intel analysts said on Wednesday. Because the issue exists in the ASP.NET runtime compilation pipeline - not in a specific application - third-party apps and frameworks that use this pipeline may also be affected. “It’s hard to overstate just how large the attack surface is for a vulnerability like this,” Jake Knott, head of threat intelligence at exposure management firm watchTowr, told The Register. “ASP.NET on the .NET Framework is everywhere and has been for decades, powering everything from bespoke internal web applications and hobby deployments to some of the largest enterprise applications and software out there.” Soon after Microsoft published its Patch Tuesday fix, VulnCheck released a root-cause analysis with a basic proof-of-concept exploit, and Searchlight Cyber published a full technical write-up a day later. Also on Wednesday, both the US Cybersecurity and Infrastructure Security Agency (CISA) and the UK’s National Cyber Security Centre (NCSC) warned that the bug was under attack. The NCSC “strongly urges” defenders to follow Microsoft’s upgrade guidance, and where possible, isolate affected systems and replace them with fully patched versions. Organizations should also restart affected servers after patching and investigate for signs of compromise, as applying the updates alone will not remove attackers who have already gained access. CISA set a Saturday deadline for American federal agencies to update their systems to fixed versions. Within a day of the flaw's disclosure, private security firms began reporting widespread exploitation. As of 2100 UTC, Huntress analysts told The Register that they have observed 1,579 compromised IIS servers across 1,437 organizations. So far, no one has attributed these attacks to a specific criminal group or multiple named groups. Post-exploitation activity includes enumeration commands, cryptominers, privilege escalation tools, credential harvesting - specifically AWS credentials and secrets - webshells, and Cobalt Strike beacons. “The window where attackers were just running whoami and poking around closed fast,” Ben Bernstein, Huntress cybersecurity advisors manager, told The Register. “Our SOC is now seeing active post-exploitation across these incidents, including webshells, XMRig cryptominers, GodPotato for privilege escalation to SYSTEM, and targeted searches for AWS keys and ASP.NET machine keys inside web directories.” GodPotato is a Windows privilege escalation tool that allows attackers with existing service-level account privileges to elevate to SYSTEM control. “In several incidents, actors are also pulling down NukeRAT, an open-source C2 framework, to maintain access,” Bernstein added. “Given how trivial it is to fire off an exploit for NemesIIS, we are likely looking at a mix of automated scanners, AI-assisted tools, and human operators rushing to claim footholds before organizations patch, setting the stage for follow-on attacks like ransomware.” Mandiant CTO Charles Carmakal also weighed in on Wednesday, warning that the Google-owned incident response biz is aware of active exploitation, and urging organizations to apply Microsoft's .NET Framework patches “as soon as possible” and also restart affected servers. “Given the active exploitation, even if you patch your systems today, please examine your IIS systems for evidence of compromise and unexpected files on disk,” Carmakal said on LinkedIn. “Some incidents involve the theft of the ASP.NET machineKey. You may need to rotate the machine keys and any exposed application secrets after patching. Patching alone will not eradicate post-exploitation access or prevent attackers from using stolen machine keys to regain code execution via ViewState.” Microsoft declined to answer The Register’s inquiries, including how many organizations have been compromised. In an emailed statement, a spokesperson urged customers to “promptly install the applicable updates to help keep their systems secure.” We will update this story as we learn more.®
 
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
-2026-12-09 · Cloudflare Blog · Cloudflare
+2026-12-09 · Cloudflare Security · Cloudflare
 
 > We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones
 
@@ -31273,6 +31273,39 @@ In both campaigns, affected controllers included older Danfoss models that no lo
 
 Retailers in the UK were largely unaffected as Danfoss is a less popular brand in the country. A major industry effort was launched to ensure that legacy flaws from a manufacturer called RDM were patched to improve cyber resilience in the sector, according to Pen Test Partners.
 
+### [Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks](https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/)
+2026-11-25 · Infosecurity Magazine
+
+> Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October
+
+Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
+
+The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
+
+Palo Alto rated the advisory informational and did not assign a CVSS score.
+
+Exploited Through PHP2Shell
+
+Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
+
+That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
+
+Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
+
+Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
+
+Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
+
+Who Needs to Patch Now
+
+Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
+
+Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
+
+The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
+
+That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service.
+
 ### [Microsoft Perception (formerly Project Perception): When Exploits Move at Machine Speed](https://www.levelblue.com/blogs/levelblue-blog/microsoft-project-perception-when-exploits-move-at-machine-speed)
 2026-11-25 · LevelBlue Blog · LevelBlue
 
@@ -31461,39 +31494,6 @@ References
 11. LevelBlue, "LevelBlue Services for Microsoft Security", accessed 5 November 2026.
 
 12. Microsoft Security Blog, "Security for the agentic era, powered by Microsoft Perception", 17 November 2026. 13. Microsoft, "Microsoft Ignite 2026 Book of News", 17 November 2026.
-
-### [Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks](https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/)
-2026-11-25 · Infosecurity Magazine
-
-> Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October
-
-Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
-
-The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
-
-Palo Alto rated the advisory informational and did not assign a CVSS score.
-
-Exploited Through PHP2Shell
-
-Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
-
-That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
-
-Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
-
-Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
-
-Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
-
-Who Needs to Patch Now
-
-Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
-
-Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
-
-The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
-
-That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service.
 
 ### [CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter](https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter)
 2026-11-25 · Rapid7 Blog · Rapid7
@@ -38401,7 +38401,7 @@ Benny Czarny: Maria, thank you so much for your time and for the opportunity to 
 Maria Varmazis: And that’s T-Minus Space-Cyber Briefing, brought to you by N2K Cyberwire. If you like what you heard today, you will also enjoy our newsletter, “Signals and Space.” You’ll get research and notes pulled together by our producer, Ethan Cook, and me, along with this week’s top space cyber news stories. Subscribe by visiting the Cyberwire.com/Newsletters. We’d love to know what you think of our podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly-changing cybersecurity landscape. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes, or send an Email to Space@N2K.com. We are proud that N2K Cyberwire is part of the daily routine of the most influential leaders and operators in the public and private sector. From the Fortune 500 to many of the world’s preeminent intelligence and law enforcement agencies. N2K help’s cybersecurity professionals grow, learn and stay informed. As the nexus for discovery and connection, we bring you the people, the technology, and the ideas shaping the future of secure innovation. Learn how at N2k.com. Thank you for listening to T-Minus, I am your host, Maria Varmazis. This show is produced by Ethan Cook, and Liz Stokes. We’re mixed by Eliot Pelsman, and Trey Hester, with original music by Eliot Pelsman. Our Executive Producer is Jennifer Eiben, with content strategy by Ma’ayan Plaut. Peter Kilpe is our Publisher. See you next week.
 
 ### [How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)](https://blog.cloudflare.com/ruby2shell-waf-protection/)
-2026-11-20 · Cloudflare Blog · Cloudflare
+2026-11-20 · Cloudflare Security · Cloudflare
 
 > Adding defense in depth with WAF attack score Memory corruption is usually only the first step
 
@@ -38534,7 +38534,7 @@ Inventory your runtimes. The Zero Wire briefing includes a prompt you can give a
 Our WAF analysts will keep updating protections as new techniques appear. Follow the WAF changelog for rule updates.
 
 ### [How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws](https://blog.cloudflare.com/phpaftershell-waf-protection/)
-2026-11-20 · Cloudflare Blog · Cloudflare
+2026-11-20 · Cloudflare Security · Cloudflare
 
 > That rule already detected part of the phpAfterShell attack pattern before the vulnerability was disclosed, and on November 19 we updated its detection logic to cover phpAfterShell
 
@@ -38820,7 +38820,7 @@ vulnerabilities open source vulnerability Sonatype Research
 2026-11-20 · Google News: SonicWall · SonicWall
 
 ### [nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them](https://blog.cloudflare.com/nginx2root/)
-2026-11-20 · Cloudflare Blog · Cloudflare
+2026-11-20 · Cloudflare Security · Cloudflare
 
 > But if your nginx server is reachable only through Cloudflare's proxy, attackers cannot reach the vulnerable code paths for the most serious of these bugs, giving you protection...
 
@@ -45743,7 +45743,7 @@ Stay in touch
 Hi there! We are Nir Ohfeld and Tomer Schwartz from the Wiz Research Team (@wiz_io). We are a group of veteran white-hat hackers with a single goal: to make the cloud a safer place for everyone. We focus on finding new attack vectors in cloud software and uncovering isolation issues in the systems organizations depend on. We would love to hear from you on X or at research@wiz.io.
 
 ### [How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)](https://blog.cloudflare.com/java4shell-waf-protection/)
-2026-11-18 · Cloudflare Blog · Cloudflare
+2026-11-18 · Cloudflare Security · Cloudflare
 
 > Calif reported developing its first working local exploit in about three hours with the help of AI agents, so we expect other attackers to build exploit chains quickly
 

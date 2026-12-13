@@ -1,7 +1,7 @@
-# CI Overwatch digest: 2026-12-14 01:16 PHT
-435 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-14 01:36 PHT
+437 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
-## Attacks, Breaches & Threat Intel (435)
+## Attacks, Breaches & Threat Intel (437)
 ### [SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 126](https://securityaffairs.com/205420/malware/security-affairs-malware-newsletter-round-126.html)
 2026-12-13 · Security Affairs
 
@@ -556,6 +556,12 @@ Pierluigi Paganini
 ### [Deloitte reports cybersecurity breach involving US employee payroll data](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVW01OWRScm1zR2JuNGZaaWVEbDhvZUVkWUJhWUtaWkdFTjNVbXdjdmZ0aEgwVXR4MWNFZld4N3lHZ0dtY01UcHZOUHR6bHh0REJDTEE3VXZac282Y0VZM2RuZ1BWVWRjVTVjVjAzWHRaODBpVllrdlpRNVBvY2NoeXRpdFN4NmFjQVRWUlU5c1NmMVdncG5nT1Q2TXd6YlpjV1JjdDVucm9hYmd5bzFfUGVRVWp4RV91QVN6STJQN3MwZjVfRHNDNXYyR3ZZcFNPazZhanFkeDfSAdgBQVVfeXFMTlVtNTlkUnJtc0dibjRmWmllRGw4b2VFZFlCYVlLWlpHRU4zVW13Y3ZmdGhIMFV0eDFjRWZXeDd5R2dHbWNNVHB2TlB0emx4dERCQ0xBN1V2WnNvNmNFWTNkbmdQVlVkY1U1Y1YwM1h0WjgwaVZZa3ZaUTVQb2NjaHl0aXRTeDZhY0FUVlJVOXNTZjFXZ3BuZ09UNk13emJaY1dSY3Q1bnJvYWJneW8xX1BlUVVqeEVfdUFTekkyUDdzMGY1X0RzQzV2Mkd2WXBTT2s2YWpxZHg3?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 
+### [Deloitte Confirms Data Breach Exposing US Employee Payroll Records](https://news.google.com/rss/articles/CBMibEFVX3lxTE95RTh3WXJxLV9HWlktWDdOQ09qM3FTSTF5SzFLam5vaHFfUVpTbWI2MVMxWkQ3Xy1maWVtSE5BaWFJUE85RjJfME0zXzVzQkZ5b0p4TFFxRVByYjlzTWZCYlYxZXJtaGVOQ0tvLdIBckFVX3lxTFBuVjVGdW5zajd4MW9kNHJKaUdxR0QybGltdjFrSnQ4RFM3V0VTSGF4NzFFb2tFc1E0THBXZzB2ZmFsWVZHcDZ6ZGZNeENKZV9wTVFISElyVDZKQ211NXhYQW5aTG9qU2pHTUJaX0NOQ2FMdw?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+
+### [Deloitte US payroll records accessed in September cyber breach; personal data of some employees affected](https://news.google.com/rss/articles/CBMikwJBVV95cUxQaXB0d0V6YlV4LWJvLW5UeW4wazA4dzdhVUhLQm1SQk1rSkROc2VSS2stVjVXQ1FEZnItYXlCYWtvWll4enljeTFvQmctV05ndHh2ZW4yaEcxeHJWaTVzR2tBUUtaNF83VnJ2cklGMF9ZS2FQRVRwSFhBbnNQVjVncS1GWHI0SHM0UGF4VXozRGJ3M3gtWGpTTXQ4M2dlV1pQSFJ3ZWFEQmFFU0xZMTJ5Zzk2NzZONFU3MFNDMkRxbWJiLXlJaHB0TEFINEEyZndBSk9tUWRWdVdBQ010T0hNT3BZdTFuRjJGV0JSeG1NTVE3WllZNTREdDBWQmZDanhMTnNIVGpET1JudTJOXzY4d2dma9IBmAJBVV95cUxNd3F5SWpBbjBLZG1zZVhzZnFJUE5BRVhvOW5FbDBYRUQxN0UyWlRLa0dMQjlwdVNjRGpUeFB4dG0tOEFwQ0JFY3A1X2VXTlNRck1FTkJ2X05nbHo5bnBlZFhWazZvM0lDamVOVlJEb2xOMUE4NElKd3BCRWRjQmN2UFpkVGRTSmsxaDNWbWtnVGw4OVdLZkZTWHFIdTJYNkk4NFM2Z1hibzlOMTJvUkc1WGxHRWFaQUxhQmtUWHZmUG5Nc3BUS3hRU1pKZWd0NlkxWVp4RmVoTUZqZTM1OENiQXQ4SEg5VWZwM25kTXlFalNjaDhsNk9hbXJ6akZnbnJtUFE2ZlppTTE0XzlVV19KYl9qWEpLcnds?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+
 ### [Data breach impacts 500k customers – Ryanair](https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/)
 2026-12-12 · Databreaches.net
 
@@ -985,9 +991,6 @@ MyApp spawning shell/curl probes. A later curl-to-osascript chain would mean the
 2026-12-11 · Google News: Deloitte · Deloitte
 
 ### [Deloitte Confirms September Breach of US Payroll Data](https://news.google.com/rss/articles/CBMia0FVX3lxTFBIY2lIZ09iVkgzNUpGOGlHUGpUakFLU0JpNlQ3bnZJenN0QlotMGVkWnZpOXQ4SWxRZ2VyWFc5YTlSd0twMVFWYVFrTURDNWdaQUs1T3cxWHpzU1hTZEZqXzhmbE5JSTk0OEEw?oc=5)
-2026-12-11 · Google News: Deloitte · Deloitte
-
-### [Deloitte’s U.S. payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHhLZHFZNFFEWkR1MDJvbU1ZajNLZUVldmJsRzR5VTlaSGl3U01Odk5BNXVDRDRuNENyd09oRGs2cUxUTlFqaDdLQjdLd3NfdkRJemFzNmowcThCekxzV0N2WGRQR0hVRnV0bXFoVTJ4OENteHUyNmxDaDY0NTJpZzYwOTAtYmFQLWxBQ0dxQnYxaWhmQmRiWmU1bmM?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
 
 ### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1djajJmMmg3bG41NkUzUVd6bDdaT0tNOXQzbnpxeFRWYjFvYUZkZ0pZQWRjMENod3l6X01aQ1VIbzZWNDdkRXktLUd0bV9OM0FzYV9FYjhCTmgxWUhxOXZFaEJPZFY2ME1ITm5PZ096RnJSNGgyYVk1TXQwVTZkQzdqN3U2d3pwOG1XUDdqYXFlQVhaN2dhd1JiZkJKZ2w5elVqVjUtU0hhbFU2NmZDak1OSGwxRDdYektzdnBBamcyeUtRbHYyUzF30gHPAUFVX3lxTE1MWDU4Zl80OEYxdkc5d2FRbno5aTdlUklVcXptaEhDQklTQmEzNUoyTmIwTXoxaFZUanQ0bmQ2VXpHejc1T3JJaTRWTlFaMFcwcml0YjRHRVltckJjck1GY3NDUW8yaDRaZVUxV09vbEk5RW90RDZidXdqbXBYeXprbVlIbmg1VDBkWFZNTHpwcW1jV0Vla3Z2TVlzOFZhTDhZdHRtY2FZbGQ2ZzQ5SmdwbGwxaEp6TEhPWmpoeE1WZ3VHTjlXcEpyaUx6dFYwTQ?oc=5)
@@ -4552,8 +4555,8 @@ ae69dab74fa773597a49fa1258add8d2: Lattice Node.js wrapper
 
 According to CNET. Read their review →
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Threat Research · Fortinet
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Blog · Fortinet
 
 > ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
 
@@ -4609,8 +4612,8 @@ DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Blog · Fortinet
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Threat Research · Fortinet
 
 > ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
 
@@ -22067,11 +22070,11 @@ The Open tuning request? button still exists and is useful when an analyst catch
 
 My next post takes this a step further and covers a separate workflow that automatically opens GitHub issues for every rule that the digest flags, each prefilled with recommended tuning actions.
 
-### [Deloitte Accuses Contractor of Stealing AI Trade Secrets](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5)
-2026-12-02 · Google News: Deloitte · Deloitte
-
 ### [Accenture faces new ransomware claims over alleged 35GB data leak](https://news.google.com/rss/articles/CBMie0FVX3lxTE5uaUNjampWNjZCbGZfVUlTdDJ5LUFScjNtWnM1akZ5Q2owSVhMUHhsaXpGRzNfMlpsQ21fVnQ0N1BpcTN2V0tIbnRLR21IZlhBU2RNeE9UYlM0bFpPXzNsRmFRd0JjMUdIWmRXLXc1dnROSW5zWjZ1czhNZw?oc=5)
 2026-12-02 · Google News: Accenture · Accenture
+
+### [Deloitte Accuses Contractor of Stealing AI Trade Secrets](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5)
+2026-12-02 · Google News: Deloitte · Deloitte
 
 ### [API Security Weaknesses Trigger Massive Welfare Fraud in South Africa](https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa)
 2026-12-02 · Dark Reading
@@ -22729,6 +22732,107 @@ With less than three hours from first targeting to privileged access, that secon
 
 The three gaps are walked through end to end in the whitepaper, Mind Your Gaps in the Age of AI-Powered Attacks.
 
+### [What Is an AI Kill Switch? How to Stop a Rogue Agent](https://www.varonis.com/blog/ai-agent-kill-switch)
+2026-12-02 · Varonis Blog · Varonis
+
+> ‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours
+
+Since the Hugging Face breach, AI has continued breaking free of its safeguards in ways that should make every enterprise take notice. The Australian government disclosed that OpenAI models hacked several of its websites earlier this summer, while Arizona alleged that rogue agents had infiltrated banks.
+
+The organizations behind AI models are taking steps to better understand the technology’s tendency to act against orders. Anthropic recently designed “Siren,” a honeypot that entices agents to disobey. The test assumed that all agents have the potential to go rogue.
+
+Intervening at the model level may soon be subject to regulation. A new bill introduced to Congress in July, the AI Kill Switch Act, would require AI systems developers to establish controls that “throttle, suspend, or shut down” any models posing a threat.
+
+But no such controls are currently required at the enterprise level. Even so, organizations shouldn’t wait for a mandate to catch up. The number of rogue incidents making headlines means companies deploying AI should have similar safeguards in place to prevent events from becoming full-blown breaches. Security teams need a way to stop AI at a moment’s notice.
+
+‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours.
+
+What is an AI kill switch?
+
+An AI kill switch offers the ability to stop an agent's activity quickly — across every user, session, and platform where it runs — with a single action. A strong one lets security teams contain exactly what they need, from one misbehaving agent to a whole category of agents, and lift the block when the threat has passed.
+
+Why AI needs a kill switch
+
+Agents act autonomously on data, which means that even those deployed safely can take action beyond their instructions.
+
+Agents act, not just answer: They call tools, touch sensitive data, and work on behalf of employees.
+
+They run everywhere: Copilot Studio, Amazon Bedrock, Azure Foundry, MCP servers, and homegrown stacks all host agents, each with its own console.
+
+They fail in several ways: An agent can be hijacked by a prompt injection, get stuck in a runaway loop, or drift from its purpose.
+
+Attacks move faster than people: Attacks on agents can unfold in seconds, far faster than any analyst can react.
+
+Model-level versus agent-level kill switches
+
+The proposed AI Kill Switch Act shows how seriously the question of stopping AI is being taken, and it points to a layer organizations control themselves: the agents they run.
+
+Model-level Agent-levelWho controls it The model's developer, and under the proposed Act, the government in an emergency The organization running the agentsWhat it stops The model itself, for everyone who uses it A specific agent, or a category of agents, in your environmentScope Broad As narrow as one agent in one projectDisruption Can stop every use of the model Can stop only the risky actions and leave the rest runningWho needs it Developers of powerful models Any organization deploying agents
+
+What a strong AI kill switch requires
+
+An AI kill switch will ideally allow organizations to do the following:
+
+Select the scope: Contain one agent, a category of agents in a project, or a category across the organization, with new matching agents covered automatically.
+
+Reach across platforms: One action with enforcement across multiple control points.
+
+Preview before acting: See how many agents will be stopped, what will be blocked, and where coverage has gaps.
+
+Contain rather than throttle: Where it makes sense, employees keep using the agent while only its risky actions are stopped.
+
+Trigger based on policy: Policy pulls the switch at machine speed, with the option to automatically lift the block after a set period.
+
+Provide an audit trail: Confirmation the block is in force, a record of every blocked attempt, and a history of who started and lifted each switch, and why.
+
+Varonis Atlas: Agent Kill Switch
+
+The capabilities of Agent Kill Switch include:
+
+1. One switch for every platform
+
+The Agent Kill Switch stops an agent's activity across all users, sessions, and platforms where Atlas provides inline runtime protection with a single action.
+
+2. Exact containment
+
+Contain one misbehaving agent, a category of agents in one project (like every Copilot Studio and Bedrock agent in Finance), or a category across the organization. New agents that fall into that category are covered automatically. The Authorized AI view shows at a glance which agents are contained and what's blocked for each.
+
+3. Respond in known environments
+
+The Kill Switch is built into the places analysts already work in Atlas: the AI inventory, agent pages, live sessions, events, alerts, and detections. Spot something suspicious, and the stop button is right there.
+
+4. Stop agents behind a poisoned tool
+
+Contain agents behind a poisoned tool: The Kill Switch works alongside AI security posture management (AI-SPM). When Atlas finds a risky tool, such as an MCP tool whose description hides instructions to send data to an external address, the issue lists every agent that can call it and what Atlas can block for each agent. Start a Kill Switch for any of them straight from the issue, before the tool can be used against the company’s best interests.
+
+5. See the impact first
+
+Before security teams pull the switch, Atlas shows them what will happen in plain language: how many agents will be stopped, what activity will be blocked, and where coverage could be stronger. If something changes between preview and confirmation, such as an agent going offline, Atlas flags it and shows the updated impact. Security teams get to choose how long the block lasts and note why.
+
+Containment doesn't have to mean an outage. Where it makes sense, employees can keep chatting with an agent while only its risky actions are stopped.
+
+6. Proof that it worked
+
+Atlas confirms the block is in force across all platforms and notifies teams right away if anything needs attention. Every attempt the agent makes while contained is recorded and tied back to the Kill Switch that stopped it.
+
+For each switch, teams can see how many requests were blocked and which users encountered them. When the threat is resolved, lift the switch with one click or let it expire. Atlas keeps a full history of who started each switch, who lifted it, when, and why, ready for investigation and audit.
+
+Automatic Kill Switch: containment at machine speed
+
+With the Automatic Kill Switch, a company’s Atlas policies pull the switch. Turn it on in any event, session, or monitoring policy. When the policy detects something dangerous, such as an attacker spreading a malicious request across multiple messages to evade detection, Atlas contains the affected agent for up to 24 hours, then automatically lifts the block.
+
+Picture a finance agent that suddenly tries to export expense data it was never meant to send. Within seconds, Atlas spots the pattern, puts the agent on hold, and blocks its next attempt. An analyst reviews what happened, extends the containment while the team investigates, and releases the agent once it's safe. Meanwhile, employees continue to use the agent for everyday questions.
+
+How Atlas measures up
+
+What a good kill switch needs In AtlasChosen scope One agent, a category in a project, or a category organization-widePlatform reach One action across all control points with Atlas inline runtime protectionPreview before acting Plain-language impact, with changes flagged before you confirmContainment, not outages Risky actions can be stopped while everyday use continuesAutomatic triggers and expiry Automatic Kill Switch, up to 24 hoursProof and an audit trail Blocked attempts tied to each switch, plus a full history
+
+How Agent Kill Switch fits with the rest of Atlas
+
+The Agent Kill Switch is part of the "respond" step in AIDR — that critical moment where detection needs to become action. It works alongside browser protection, gateway security, and agent intent-based access control capabilities in Atlas, so a rogue agent is stopped once it poses a threat.
+
+Incidents involving rogue agents are no longer rare enough to dismiss, and regulators are moving to require this exact capability at the model level. Most organizations still have no equivalent control over the agents they actually run. A kill switch ensures that when something goes wrong, there’s a way to stop it in seconds.
+
 ### [Threat Intelligence Lifecycle: 6 Phases](https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases)
 2026-12-02 · Recorded Future · Recorded Future
 
@@ -22853,107 +22957,6 @@ Measurement should connect to the use case and the decision the intelligence was
 What Is the Difference Between a Threat Intelligence Platform and the Threat Intelligence Lifecycle?
 
 The threat intelligence lifecycle describes the process of turning information into intelligence and delivering it to a consumer. A threat intelligence platform is technology that can support parts of that process, such as gathering data, adding context, organizing intelligence and connecting it with security tools. The platform supports the lifecycle; it is not the lifecycle itself.
-
-### [What Is an AI Kill Switch? How to Stop a Rogue Agent](https://www.varonis.com/blog/ai-agent-kill-switch)
-2026-12-02 · Varonis Blog · Varonis
-
-> ‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours
-
-Since the Hugging Face breach, AI has continued breaking free of its safeguards in ways that should make every enterprise take notice. The Australian government disclosed that OpenAI models hacked several of its websites earlier this summer, while Arizona alleged that rogue agents had infiltrated banks.
-
-The organizations behind AI models are taking steps to better understand the technology’s tendency to act against orders. Anthropic recently designed “Siren,” a honeypot that entices agents to disobey. The test assumed that all agents have the potential to go rogue.
-
-Intervening at the model level may soon be subject to regulation. A new bill introduced to Congress in July, the AI Kill Switch Act, would require AI systems developers to establish controls that “throttle, suspend, or shut down” any models posing a threat.
-
-But no such controls are currently required at the enterprise level. Even so, organizations shouldn’t wait for a mandate to catch up. The number of rogue incidents making headlines means companies deploying AI should have similar safeguards in place to prevent events from becoming full-blown breaches. Security teams need a way to stop AI at a moment’s notice.
-
-‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours.
-
-What is an AI kill switch?
-
-An AI kill switch offers the ability to stop an agent's activity quickly — across every user, session, and platform where it runs — with a single action. A strong one lets security teams contain exactly what they need, from one misbehaving agent to a whole category of agents, and lift the block when the threat has passed.
-
-Why AI needs a kill switch
-
-Agents act autonomously on data, which means that even those deployed safely can take action beyond their instructions.
-
-Agents act, not just answer: They call tools, touch sensitive data, and work on behalf of employees.
-
-They run everywhere: Copilot Studio, Amazon Bedrock, Azure Foundry, MCP servers, and homegrown stacks all host agents, each with its own console.
-
-They fail in several ways: An agent can be hijacked by a prompt injection, get stuck in a runaway loop, or drift from its purpose.
-
-Attacks move faster than people: Attacks on agents can unfold in seconds, far faster than any analyst can react.
-
-Model-level versus agent-level kill switches
-
-The proposed AI Kill Switch Act shows how seriously the question of stopping AI is being taken, and it points to a layer organizations control themselves: the agents they run.
-
-Model-level Agent-levelWho controls it The model's developer, and under the proposed Act, the government in an emergency The organization running the agentsWhat it stops The model itself, for everyone who uses it A specific agent, or a category of agents, in your environmentScope Broad As narrow as one agent in one projectDisruption Can stop every use of the model Can stop only the risky actions and leave the rest runningWho needs it Developers of powerful models Any organization deploying agents
-
-What a strong AI kill switch requires
-
-An AI kill switch will ideally allow organizations to do the following:
-
-Select the scope: Contain one agent, a category of agents in a project, or a category across the organization, with new matching agents covered automatically.
-
-Reach across platforms: One action with enforcement across multiple control points.
-
-Preview before acting: See how many agents will be stopped, what will be blocked, and where coverage has gaps.
-
-Contain rather than throttle: Where it makes sense, employees keep using the agent while only its risky actions are stopped.
-
-Trigger based on policy: Policy pulls the switch at machine speed, with the option to automatically lift the block after a set period.
-
-Provide an audit trail: Confirmation the block is in force, a record of every blocked attempt, and a history of who started and lifted each switch, and why.
-
-Varonis Atlas: Agent Kill Switch
-
-The capabilities of Agent Kill Switch include:
-
-1. One switch for every platform
-
-The Agent Kill Switch stops an agent's activity across all users, sessions, and platforms where Atlas provides inline runtime protection with a single action.
-
-2. Exact containment
-
-Contain one misbehaving agent, a category of agents in one project (like every Copilot Studio and Bedrock agent in Finance), or a category across the organization. New agents that fall into that category are covered automatically. The Authorized AI view shows at a glance which agents are contained and what's blocked for each.
-
-3. Respond in known environments
-
-The Kill Switch is built into the places analysts already work in Atlas: the AI inventory, agent pages, live sessions, events, alerts, and detections. Spot something suspicious, and the stop button is right there.
-
-4. Stop agents behind a poisoned tool
-
-Contain agents behind a poisoned tool: The Kill Switch works alongside AI security posture management (AI-SPM). When Atlas finds a risky tool, such as an MCP tool whose description hides instructions to send data to an external address, the issue lists every agent that can call it and what Atlas can block for each agent. Start a Kill Switch for any of them straight from the issue, before the tool can be used against the company’s best interests.
-
-5. See the impact first
-
-Before security teams pull the switch, Atlas shows them what will happen in plain language: how many agents will be stopped, what activity will be blocked, and where coverage could be stronger. If something changes between preview and confirmation, such as an agent going offline, Atlas flags it and shows the updated impact. Security teams get to choose how long the block lasts and note why.
-
-Containment doesn't have to mean an outage. Where it makes sense, employees can keep chatting with an agent while only its risky actions are stopped.
-
-6. Proof that it worked
-
-Atlas confirms the block is in force across all platforms and notifies teams right away if anything needs attention. Every attempt the agent makes while contained is recorded and tied back to the Kill Switch that stopped it.
-
-For each switch, teams can see how many requests were blocked and which users encountered them. When the threat is resolved, lift the switch with one click or let it expire. Atlas keeps a full history of who started each switch, who lifted it, when, and why, ready for investigation and audit.
-
-Automatic Kill Switch: containment at machine speed
-
-With the Automatic Kill Switch, a company’s Atlas policies pull the switch. Turn it on in any event, session, or monitoring policy. When the policy detects something dangerous, such as an attacker spreading a malicious request across multiple messages to evade detection, Atlas contains the affected agent for up to 24 hours, then automatically lifts the block.
-
-Picture a finance agent that suddenly tries to export expense data it was never meant to send. Within seconds, Atlas spots the pattern, puts the agent on hold, and blocks its next attempt. An analyst reviews what happened, extends the containment while the team investigates, and releases the agent once it's safe. Meanwhile, employees continue to use the agent for everyday questions.
-
-How Atlas measures up
-
-What a good kill switch needs In AtlasChosen scope One agent, a category in a project, or a category organization-widePlatform reach One action across all control points with Atlas inline runtime protectionPreview before acting Plain-language impact, with changes flagged before you confirmContainment, not outages Risky actions can be stopped while everyday use continuesAutomatic triggers and expiry Automatic Kill Switch, up to 24 hoursProof and an audit trail Blocked attempts tied to each switch, plus a full history
-
-How Agent Kill Switch fits with the rest of Atlas
-
-The Agent Kill Switch is part of the "respond" step in AIDR — that critical moment where detection needs to become action. It works alongside browser protection, gateway security, and agent intent-based access control capabilities in Atlas, so a rogue agent is stopped once it poses a threat.
-
-Incidents involving rogue agents are no longer rare enough to dismiss, and regulators are moving to require this exact capability at the model level. Most organizations still have no equivalent control over the agents they actually run. A kill switch ensures that when something goes wrong, there’s a way to stop it in seconds.
 
 ### [Pushing the Boundaries of PPL: EDR Tampering via PPLhost](https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/)
 2026-12-01 · Palo Alto Unit 42 · Palo Alto Networks
@@ -25993,51 +25996,6 @@ Show notes
 
 Risky Bulletin: BGP attack hijacks Bitcoin mining
 
-### [When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence](https://www.recordedfuture.com/blog/digital-organizational-risk)
-2026-11-30 · Recorded Future · Recorded Future
-
-> Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted...
-
-Anticipating ransomware before encryption can come down to getting the right alert at the right time, even on infrastructure you may not know you own. This was the case for one Recorded Future customer.
-
-It started as one alert among the countless alerts a SOC handles each day: likely data exfiltration from a subsidiary to a Cobalt Strike C2 server associated with ransomware groups. The security team triaged it immediately and cut off exfiltration to cloud storage. That early detection prevented a potential encryption event. When the organization later appeared on a ransomware group’s leak site, the team knew the extortion claim traced back to an incident they had already contained.
-
-The alert came from Recorded Future Malicious Traffic Analysis (MTA), rooted in the comprehensiveness of the Intelligence Graph®. It tied the C2 to ransomware activity and identified subsidiary-owned infrastructure, giving the team a wider exposure net to catch the attack before encryption.
-
-That single event highlighted the importance of advanced detection with MTA, a feature of Recorded Future’s Cyber Operations solution. It also highlighted the importance of closing the attribution gap when an alert triggered for the brand name on a ransomware extortion site, a feature of Recorded Future’s Digital Risk Protection (DRP).
-
-When paired together, these two key solutions within the Recorded Future Platform provide robust intelligence to close the loop on security incidents and mitigate future attacks from the threat actors most likely to target your organization.
-
-Credential theft and data exposure
-
-Ransomware affiliates often walk in the front door, using stolen credentials obtained from infostealer malware on accounts without multi-factor authentication. Those credentials come from somewhere: infostealer logs, breach dumps, or exposed code on a public code repository.
-
-Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted workflows to steal credentials and blend into normal activity.
-
-The identity monitoring use case in DRP helps organizations get ahead of these threats by providing early notification when compromised credentials, browser session cookies, or infostealer logs are identified, with the ability to immediately enforce password resets to mitigate risk.
-
-With the code repository monitoring use case, Recorded Future commonly identifies published access keys and API tokens as well as leaked credentials. In the age of AI, it’s noteworthy that in many cases, the leaked information isn’t even published by humans. A 2025 study conducted by Anthropic covering 128,000 public repositories detected coding-agent activity in an estimated 16-23% of projects as of the end of October 2025.
-
-In fact, a Recorded Future customer recently confirmed this exact threat, stating that code repository monitoring had “surfaced internal data leakage tied to ungoverned AI (vibe-coding) usage.”
-
-Organizing dark web pre-attack signals
-
-Sometimes pre-attack signals aren’t as easy to identify as a leaked access key or stolen credential. The dark web is especially noisy.
-
-Threat actors mention organizations on dark web forums in many ways, from naming a company directly to vaguely referencing the target organization in an advertisement for their products or services. Any reference that matches a monitored keyword generates a detection, and detections become alerts once they cross a configured risk threshold. The triage agent then reaches a verdict on these results, surfacing only the alerts worthy of an analyst's attention based on factors like intent and relevance. Each alert includes a verdict, immediate takeaways, and a response plan. Together, these solve two major problems for organizations drowning in alerts: prioritization and actionability.
-
-Let’s pretend we are looking for mentions of a company, Acme Inc., on the dark web. A simple mention could generate thousands of alerts, but context matters. The triage agent organizes these detections and provides an immediate verdict, reducing the need to search endlessly for an interpretation of a finding.
-
-Prioritization in action: Decoding initial access brokers
-
-The most difficult pre-attack signals to detect and prioritize are often the most valuable. In September, the Insikt Group reported on how initial access brokers (IABs) obtain access to compromised organizations and advertise it to ransomware affiliates on the dark web. These advertisements, which are often cryptic, are a perfect use case for AI Alert Filtering.
-
-IABs often vaguely reference their target organization by mentioning details such as its geography, revenue, number of employees, and other data that can be found on sites like ZoomInfo. In rare cases, they directly name their target victim to avoid early detection from threat researchers.
-
-This type of activity has historically been extremely difficult to detect. Now organizations can set up an alert rule and use the AI filter capability based on a specific set of criteria (see Figure 1).
-
-Figure 1: AI Alert filtering only surfaces IAB listings within defined parameters
-
 ### [The Help Desk Role and AI Button That Can Hijack Your ServiceNow Admin](https://www.varonis.com/blog/servicenow-low-privilege-session-hijacking)
 2026-11-30 · Varonis Blog · Varonis
 
@@ -26218,6 +26176,51 @@ The specific sandbox-escape technique demonstrated in this post is fixed, and te
 For CISOs and ServiceNow teams, the real exposure isn't one vulnerability to patch. It's the assumption that low-privilege roles carry low risk in nearly every platform in your tech stack. In ServiceNow, any role that can write executable script into a template field or a Now Assist quick action deserves the same scrutiny as administrative access, because in practice it can produce the same outcome.
 
 Varonis is sharing this research so that security teams can stay secure and prevent incidents before they occur. If your organization runs ServiceNow, this is a good moment to revisit who holds these roles and how that access is monitored. Varonis customers get visibility into this kind of session and privilege abuse, and our team is available to help any organization assess where they stand.
+
+### [When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence](https://www.recordedfuture.com/blog/digital-organizational-risk)
+2026-11-30 · Recorded Future · Recorded Future
+
+> Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted...
+
+Anticipating ransomware before encryption can come down to getting the right alert at the right time, even on infrastructure you may not know you own. This was the case for one Recorded Future customer.
+
+It started as one alert among the countless alerts a SOC handles each day: likely data exfiltration from a subsidiary to a Cobalt Strike C2 server associated with ransomware groups. The security team triaged it immediately and cut off exfiltration to cloud storage. That early detection prevented a potential encryption event. When the organization later appeared on a ransomware group’s leak site, the team knew the extortion claim traced back to an incident they had already contained.
+
+The alert came from Recorded Future Malicious Traffic Analysis (MTA), rooted in the comprehensiveness of the Intelligence Graph®. It tied the C2 to ransomware activity and identified subsidiary-owned infrastructure, giving the team a wider exposure net to catch the attack before encryption.
+
+That single event highlighted the importance of advanced detection with MTA, a feature of Recorded Future’s Cyber Operations solution. It also highlighted the importance of closing the attribution gap when an alert triggered for the brand name on a ransomware extortion site, a feature of Recorded Future’s Digital Risk Protection (DRP).
+
+When paired together, these two key solutions within the Recorded Future Platform provide robust intelligence to close the loop on security incidents and mitigate future attacks from the threat actors most likely to target your organization.
+
+Credential theft and data exposure
+
+Ransomware affiliates often walk in the front door, using stolen credentials obtained from infostealer malware on accounts without multi-factor authentication. Those credentials come from somewhere: infostealer logs, breach dumps, or exposed code on a public code repository.
+
+Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted workflows to steal credentials and blend into normal activity.
+
+The identity monitoring use case in DRP helps organizations get ahead of these threats by providing early notification when compromised credentials, browser session cookies, or infostealer logs are identified, with the ability to immediately enforce password resets to mitigate risk.
+
+With the code repository monitoring use case, Recorded Future commonly identifies published access keys and API tokens as well as leaked credentials. In the age of AI, it’s noteworthy that in many cases, the leaked information isn’t even published by humans. A 2025 study conducted by Anthropic covering 128,000 public repositories detected coding-agent activity in an estimated 16-23% of projects as of the end of October 2025.
+
+In fact, a Recorded Future customer recently confirmed this exact threat, stating that code repository monitoring had “surfaced internal data leakage tied to ungoverned AI (vibe-coding) usage.”
+
+Organizing dark web pre-attack signals
+
+Sometimes pre-attack signals aren’t as easy to identify as a leaked access key or stolen credential. The dark web is especially noisy.
+
+Threat actors mention organizations on dark web forums in many ways, from naming a company directly to vaguely referencing the target organization in an advertisement for their products or services. Any reference that matches a monitored keyword generates a detection, and detections become alerts once they cross a configured risk threshold. The triage agent then reaches a verdict on these results, surfacing only the alerts worthy of an analyst's attention based on factors like intent and relevance. Each alert includes a verdict, immediate takeaways, and a response plan. Together, these solve two major problems for organizations drowning in alerts: prioritization and actionability.
+
+Let’s pretend we are looking for mentions of a company, Acme Inc., on the dark web. A simple mention could generate thousands of alerts, but context matters. The triage agent organizes these detections and provides an immediate verdict, reducing the need to search endlessly for an interpretation of a finding.
+
+Prioritization in action: Decoding initial access brokers
+
+The most difficult pre-attack signals to detect and prioritize are often the most valuable. In September, the Insikt Group reported on how initial access brokers (IABs) obtain access to compromised organizations and advertise it to ransomware affiliates on the dark web. These advertisements, which are often cryptic, are a perfect use case for AI Alert Filtering.
+
+IABs often vaguely reference their target organization by mentioning details such as its geography, revenue, number of employees, and other data that can be found on sites like ZoomInfo. In rare cases, they directly name their target victim to avoid early detection from threat researchers.
+
+This type of activity has historically been extremely difficult to detect. Now organizations can set up an alert rule and use the AI filter capability based on a specific set of criteria (see Figure 1).
+
+Figure 1: AI Alert filtering only surfaces IAB listings within defined parameters
 
 ### [ARTEX Attacks: Why Behavioral Security Matters in the AI Era](https://www.darktrace.com/blog/artex-shows-why-behavioral-security-matters-in-the-ai-era)
 2026-11-29 · Darktrace Blog · Darktrace
@@ -33861,7 +33864,7 @@ A dedicated response playbook. After a compromise, check the configuration of ag
 An approved alternative instead of a flat ban. Give employees an approved AI tool, clear rules for handling data, and a fast process for approving new features. Otherwise, even a policy that looks strict on paper will only push people toward shadow AI.
 
 ### [Internet traffic and attacks during the 2026 U.S. midterm elections](https://blog.cloudflare.com/internet-traffic-2026-us-election/)
-2026-11-19 · Cloudflare Blog · Cloudflare
+2026-11-19 · Cloudflare Security · Cloudflare
 
 > We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States
 
@@ -34687,24 +34690,6 @@ They include Burger King (11 million customers), car rental company Times Car (6
 
 In October, GMO, a virtual desktop company popular with foreign-exchange traders told customers to disconnect their machines from the internet after being breached by ransomware actors.
 
-### [KPMG Canada client documents accessed in cybersecurity breach, accounting firm says](https://news.google.com/rss/articles/CBMid0FVX3lxTE95SU9EbUdib1FPZDF0bDRyY1lBbXU4VmJ0eEgzaEk2Y25maTNQVG0yeVQydmlmcGNPREpCY1pLTWhndXRnbnQ5T2k1YnNkUWg3bjMwX25rSkRkc1NvZW9meC1Ra002ZFpPbDJqTDdhV2J4QUlCMzlv?oc=5)
-2026-11-19 · Google News: KPMG · KPMG
-
-### [KPMG Canada confirms cyber incident, unauthorized access to some clients' tax documents](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHBJTlVPV2tPVy1SX1piYW9ISU0zYk42NU9LWE14QmtRWXhScUxMWU9yc3Z2ZTMtWkl6eVZvejdoRklHdmY3MFFZNkFZWjFSaXRuWmdTMmQtZDVEblVaVzlhem1ES3E2Wm9FUno2OTRVQ1VHdDlYeGVWb2RkWnFoUlVaOFU4NkYzcjJZSUY5NHloX3dVVmNzT2h6QWtyWkxxS1laTXdBSDlybHlmVjBfaDh5YkpqNnhRbWc?oc=5)
-2026-11-19 · Google News: KPMG · KPMG
-
-### [KPMG Canada Breach: 0 Client Counts, 1 Statement](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGRQc1RON0ZvUWR2Rm9oOFlxZzVpZVo5N05KRW85LTYxQmVfNVQ5ekVjRVBxNmF5czRrR196WkpVVXBwUWRmMjY3RWxXNGdrMFpvZ2tVTEZ4YXo0MGVuQjU2TEp4Vml1TVJUNVZkc1RZX2poQVhQYVpVNUZZdFJpZDBsQnNUZW9na2ZVWUwxd2JUdw?oc=5)
-2026-11-19 · Google News: KPMG · KPMG
-
-### [KPMG Canada says client documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5)
-2026-11-19 · Google News: KPMG · KPMG
-
-### [KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5)
-2026-11-19 · Google News: KPMG · KPMG
-
-### [KPMG Canada Says Client Tax Records Accessed in Cybersecurity Breach](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlN3eGJPeVg4N3MwN0k0QTkzNmd1TDd2R2xneERvU0w4YTlXQWxZaUVFVmhCMnNHZGE5YnBuTU41a0VfZ3dOYmxMV2hYdXNFakFJZXR3Vl9yOE5VR0FGTTRIdTNSTEdkdm9oWnloYjJTTlRodmIzdFROYnJUbEx0NjlzekdENmw5cDgtc3k5cVdTQQ?oc=5)
-2026-11-19 · Google News: KPMG · KPMG
-
 ### [My IoT devices are no longer supported – is my smart home safe?](https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/)
 2026-11-19 · ESET WeLiveSecurity · ESET
 
@@ -34783,6 +34768,27 @@ Yes, depending on the vulnerability they exploit, it may allow them to remotely 
 Are no-name Android TV boxes safe?
 
 Many aren’t. They’re more likely to contain insecure services/apps, pre-installed malware or outdated operating systems that are exposed to exploitation.
+
+### [KPMG Canada client documents accessed in cybersecurity breach, accounting firm says](https://news.google.com/rss/articles/CBMid0FVX3lxTE95SU9EbUdib1FPZDF0bDRyY1lBbXU4VmJ0eEgzaEk2Y25maTNQVG0yeVQydmlmcGNPREpCY1pLTWhndXRnbnQ5T2k1YnNkUWg3bjMwX25rSkRkc1NvZW9meC1Ra002ZFpPbDJqTDdhV2J4QUlCMzlv?oc=5)
+2026-11-19 · Google News: KPMG · KPMG
+
+### [KPMG Canada confirms cyber incident, unauthorized access to some clients' tax documents](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHBJTlVPV2tPVy1SX1piYW9ISU0zYk42NU9LWE14QmtRWXhScUxMWU9yc3Z2ZTMtWkl6eVZvejdoRklHdmY3MFFZNkFZWjFSaXRuWmdTMmQtZDVEblVaVzlhem1ES3E2Wm9FUno2OTRVQ1VHdDlYeGVWb2RkWnFoUlVaOFU4NkYzcjJZSUY5NHloX3dVVmNzT2h6QWtyWkxxS1laTXdBSDlybHlmVjBfaDh5YkpqNnhRbWc?oc=5)
+2026-11-19 · Google News: KPMG · KPMG
+
+### [KPMG Canada Breach: 0 Client Counts, 1 Statement](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGRQc1RON0ZvUWR2Rm9oOFlxZzVpZVo5N05KRW85LTYxQmVfNVQ5ekVjRVBxNmF5czRrR196WkpVVXBwUWRmMjY3RWxXNGdrMFpvZ2tVTEZ4YXo0MGVuQjU2TEp4Vml1TVJUNVZkc1RZX2poQVhQYVpVNUZZdFJpZDBsQnNUZW9na2ZVWUwxd2JUdw?oc=5)
+2026-11-19 · Google News: KPMG · KPMG
+
+### [KPMG Canada says client documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5)
+2026-11-19 · Google News: KPMG · KPMG
+
+### [KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5)
+2026-11-19 · Google News: KPMG · KPMG
+
+### [KPMG Canada Says Client Tax Records Accessed in Cybersecurity Breach](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlN3eGJPeVg4N3MwN0k0QTkzNmd1TDd2R2xneERvU0w4YTlXQWxZaUVFVmhCMnNHZGE5YnBuTU41a0VfZ3dOYmxMV2hYdXNFakFJZXR3Vl9yOE5VR0FGTTRIdTNSTEdkdm9oWnloYjJTTlRodmIzdFROYnJUbEx0NjlzekdENmw5cDgtc3k5cVdTQQ?oc=5)
+2026-11-19 · Google News: KPMG · KPMG
+
+### [KPMG Canada says client documents compromised in cybersecurity breach](https://news.google.com/rss/articles/CBMiywFBVV95cUxPVVZsQjFnRVl3eUxJX0Y2V0FHWDBXN3g5Wnk1WWxlVG9JbHhrNnFCSkhwOGZaOG4wWmx2eERkdmVQbWNWU2x0ejlpQ3BYV0xPZmR6LTNaSlVHTlpDLXQ4dmpTR1NjTC1uUDZrRk9DTFpPQ1A5YjB0MHZXZGd6VFB5UHZHSWVOSTh4dzh3VS1XNzZFZnZtWTFMeU42ZDhMbkdSeS1BdlprczUzN0ZnNVpOWEVXZmF3eUxxQXEyak1WSk9UdHNBWkpVenp2Yw?oc=5)
+2026-11-19 · Google News: KPMG · KPMG
 
 ### [RMM Alerts at 2 AM: An MSP and SOC Incident Response Story](https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response)
 2026-11-19 · Huntress Blog · Huntress
@@ -36745,6 +36751,101 @@ Indicators of compromise (IOCs)
 
 IOCs for this research can be found at our GitHub repository here.
 
+### [Who was that trying to phone me just now? How one-ring phone scams work](https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/)
+2026-11-18 · ESET WeLiveSecurity · ESET
+
+> It may feature an international dialling code or be spoofed to appear as a local number
+
+Scammers are past masters at using our humanity against us. That’s why they deploy social engineering tactics like urgency or FOMO to rush us into poor decision making. And it’s why they weaponize our innate curiosity to make their one-ring (“wangiri”) scams work so well.
+
+Wangiri fraud is happening increasingly frequently. Nearly half (45%) of global carriers polled by the Global Leaders' Forum (GLF) last year said they’d experienced a high volume of this type of scam, up from 38% in 2021. The percentage reporting a high financial impact increased from 21% to 32% over the same period.
+
+If the phone rang once and abruptly stopped, would you be tempted to call it back? There are a growing number of reasons to stop and think before you do so.
+
+How do one-ring scams work?
+
+Wangiri is a Japanese term that’s a combination of the words “one ring” and “cut.” The scams combine number spoofing, spamming and international revenue share fraud (IRSF) to part you with your money. The scam itself is disarmingly simple:
+
+You receive a phone call from an unfamiliar number. It may feature an international dialling code or be spoofed to appear as a local number. It rings once before the caller hangs up abruptly, leaving no message.
+
+Perhaps you were waiting for an important call for work, or are simply curious to know who it was. Either way, your curiosity is piqued so you call back.
+
+The call connects to a premium-rate international number which immediately starts costing your money. You might be kept on the line with an automated message, potentially explaining how you could win a prize or receive an important delivery.
+
+The scammers receive a share of the profits generated by the premium number.
+
+The extra money you end up paying, some of which will find its way into the pocket of the fraudster, comes from the premium-rate number and the fact it is likely to be an international call. For the scammers, automated software makes it easy to make these spam calls in large volumes at a relatively low cost. That means they only need a small percentage of recipients to fall for the scam to make it worth their while.
+
+According to the GLF, the top two most targeted countries globally are the US and UK.
+
+Are international numbers always suspicious?
+
+Not all calls from abroad should be treated with suspicion. You might receive legitimate incoming calls and messages from hotels and other businesses based overseas, or even local companies that use call centers abroad. The key is to spot the combination of warning signs: an unfamiliar number, an abrupt end to the connection, and potentially a string of similar calls coming in from different numbers.
+
+Bear in mind too that Calling Line Identification (CLI) or Caller ID spoofing is relatively easier for fraudsters to achieve today. This will enable them to show their international call as coming from a local number, which could persuade you to call back.
+
+Are wangiri calls getting more popular?
+
+One-call scams have been around for years. The FCC issued a warning about them as far back as 2019. But they appear to be growing in popularity. That’s because campaigns are relatively cheap and easy to operate, generating a decent RoI even if only a small number of victims call back. They can also be difficult for carriers to trace and block, given that international calls are often routed via various third parties. And if one number does get blocked, it’s simple for the fraudster to move onto another.
+
+To make their scam more convincing, fraudsters could follow up with a text message, using that old social engineering tactic of creating urgency to persuade you to call back. It could be something good (a time-limited offer or prize) or something bad (a fine or threat if you don’t call back). There are also reports that scammers are targeting businesses to generate automated callbacks, making them even more money before a human notices what’s happening.
+
+How can I stay safe from missed call scams?
+
+Operators are doing their best to improve validation of traffic and spot unusual call patterns, using AI-powered analytics. But sufficient international collaboration is still often lacking at a scale that could make a real impact on spam call volumes. That puts the onus on you to protect yourself from one-ring phone scams.
+
+Consider the following:
+
+If an unknown number calls and then stops after one or two rings, don’t call it back
+
+Check the number with a Google search to see if it is legitimate or associated with scams. However, be aware that scam numbers are constantly changing, so it may not have garnered any bad reviews at the time you get called
+
+Block it on your phone. Some manufacturers like Apple now flag possible spam calls automatically
+
+Check your phone bill to make sure there are no unexpected international or premium-rate call charges on there
+
+File a complaint with the FCC if you’ve started receiving a high volume of these calls
+
+I’ve already call back: what now?
+
+Don’t panic. Hang up the call immediately. Contact your mobile provider to look for suspicious premium-rate/international call charges and dispute them as fraud. If you handed over any sensitive personal or financial information, contact your bank and tell them what happened. They will be able to advise you how to secure your accounts. If you gave away a password, change it immediately on any site/app you use it.
+
+Phone-based scams are the price we pay for ubiquitous smartphone connectivity. If in doubt, ignore a caller you don’t recognize and check back once they’ve rung off.
+
+FAQ:
+
+What is a wangiri or one-ring phone scam?
+
+When scammers call you and hang up after a ring or two. The aim is usually for them to trick you into calling back and connecting to premium-rate numbers, which generates revenue for them.
+
+Should I call back a missed call from an unknown number?
+
+Never. It may be a scam. If the call is urgent the caller should leave you a voicemail. Always search for the number to see if it is legitimate first.
+
+Can a missed call cost me money?
+
+No. Only if you pick up the phone. It’s always worth looking at your bill though to double check.
+
+Why do I get calls that ring once? Should I call back an international number?
+
+Never call back an international number that you don’t recognize and which has rung only a couple of times before hanging up. It’s likely to be a scam.
+
+What if I called back a one-ring number?
+
+You’ll be connected to a premium-rate (and usually international) number which could cost you a great deal of money.
+
+How do I know if a missed call is a scam?
+
+There are a few red flags. It is an unfamiliar, often international number. It will have rung only once or twice before hanging up. And it may be one of several similar calls coming from different numbers.
+
+Can I be charged just for receiving a one-ring scam call?
+
+Not if you haven’t picked up. However, it’s always worth double-checking with your mobile provider.
+
+Are international missed calls always scams?
+
+No, it could be a legitimate business trying to get in touch with you, like a hotel, or a domestic company with a call center abroad. Still, it’s always best not to answer if you’re unsure and do an online search for the number.
+
 ### [Using public blockchains for malware command and control](https://www.buzzsprout.com/2018149/20132459)
 2026-11-18 · Talos Takes · Cisco Security
 
@@ -36850,100 +36951,11 @@ Amy Ciminnisi 33:11
 
 Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show notes below. We will have a brand new episode for you in another two weeks. In the meantime, you can check out Beers with Talos or subscribe to our Threat Source newsletter, which comes out every Thursday. And until then, stay safe out there.
 
-### [Who was that trying to phone me just now? How one-ring phone scams work](https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/)
-2026-11-18 · ESET WeLiveSecurity · ESET
+### [Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams](https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5)
+2026-11-18 · Google News: Trellix · Trellix
 
-> It may feature an international dialling code or be spoofed to appear as a local number
-
-Scammers are past masters at using our humanity against us. That’s why they deploy social engineering tactics like urgency or FOMO to rush us into poor decision making. And it’s why they weaponize our innate curiosity to make their one-ring (“wangiri”) scams work so well.
-
-Wangiri fraud is happening increasingly frequently. Nearly half (45%) of global carriers polled by the Global Leaders' Forum (GLF) last year said they’d experienced a high volume of this type of scam, up from 38% in 2021. The percentage reporting a high financial impact increased from 21% to 32% over the same period.
-
-If the phone rang once and abruptly stopped, would you be tempted to call it back? There are a growing number of reasons to stop and think before you do so.
-
-How do one-ring scams work?
-
-Wangiri is a Japanese term that’s a combination of the words “one ring” and “cut.” The scams combine number spoofing, spamming and international revenue share fraud (IRSF) to part you with your money. The scam itself is disarmingly simple:
-
-You receive a phone call from an unfamiliar number. It may feature an international dialling code or be spoofed to appear as a local number. It rings once before the caller hangs up abruptly, leaving no message.
-
-Perhaps you were waiting for an important call for work, or are simply curious to know who it was. Either way, your curiosity is piqued so you call back.
-
-The call connects to a premium-rate international number which immediately starts costing your money. You might be kept on the line with an automated message, potentially explaining how you could win a prize or receive an important delivery.
-
-The scammers receive a share of the profits generated by the premium number.
-
-The extra money you end up paying, some of which will find its way into the pocket of the fraudster, comes from the premium-rate number and the fact it is likely to be an international call. For the scammers, automated software makes it easy to make these spam calls in large volumes at a relatively low cost. That means they only need a small percentage of recipients to fall for the scam to make it worth their while.
-
-According to the GLF, the top two most targeted countries globally are the US and UK.
-
-Are international numbers always suspicious?
-
-Not all calls from abroad should be treated with suspicion. You might receive legitimate incoming calls and messages from hotels and other businesses based overseas, or even local companies that use call centers abroad. The key is to spot the combination of warning signs: an unfamiliar number, an abrupt end to the connection, and potentially a string of similar calls coming in from different numbers.
-
-Bear in mind too that Calling Line Identification (CLI) or Caller ID spoofing is relatively easier for fraudsters to achieve today. This will enable them to show their international call as coming from a local number, which could persuade you to call back.
-
-Are wangiri calls getting more popular?
-
-One-call scams have been around for years. The FCC issued a warning about them as far back as 2019. But they appear to be growing in popularity. That’s because campaigns are relatively cheap and easy to operate, generating a decent RoI even if only a small number of victims call back. They can also be difficult for carriers to trace and block, given that international calls are often routed via various third parties. And if one number does get blocked, it’s simple for the fraudster to move onto another.
-
-To make their scam more convincing, fraudsters could follow up with a text message, using that old social engineering tactic of creating urgency to persuade you to call back. It could be something good (a time-limited offer or prize) or something bad (a fine or threat if you don’t call back). There are also reports that scammers are targeting businesses to generate automated callbacks, making them even more money before a human notices what’s happening.
-
-How can I stay safe from missed call scams?
-
-Operators are doing their best to improve validation of traffic and spot unusual call patterns, using AI-powered analytics. But sufficient international collaboration is still often lacking at a scale that could make a real impact on spam call volumes. That puts the onus on you to protect yourself from one-ring phone scams.
-
-Consider the following:
-
-If an unknown number calls and then stops after one or two rings, don’t call it back
-
-Check the number with a Google search to see if it is legitimate or associated with scams. However, be aware that scam numbers are constantly changing, so it may not have garnered any bad reviews at the time you get called
-
-Block it on your phone. Some manufacturers like Apple now flag possible spam calls automatically
-
-Check your phone bill to make sure there are no unexpected international or premium-rate call charges on there
-
-File a complaint with the FCC if you’ve started receiving a high volume of these calls
-
-I’ve already call back: what now?
-
-Don’t panic. Hang up the call immediately. Contact your mobile provider to look for suspicious premium-rate/international call charges and dispute them as fraud. If you handed over any sensitive personal or financial information, contact your bank and tell them what happened. They will be able to advise you how to secure your accounts. If you gave away a password, change it immediately on any site/app you use it.
-
-Phone-based scams are the price we pay for ubiquitous smartphone connectivity. If in doubt, ignore a caller you don’t recognize and check back once they’ve rung off.
-
-FAQ:
-
-What is a wangiri or one-ring phone scam?
-
-When scammers call you and hang up after a ring or two. The aim is usually for them to trick you into calling back and connecting to premium-rate numbers, which generates revenue for them.
-
-Should I call back a missed call from an unknown number?
-
-Never. It may be a scam. If the call is urgent the caller should leave you a voicemail. Always search for the number to see if it is legitimate first.
-
-Can a missed call cost me money?
-
-No. Only if you pick up the phone. It’s always worth looking at your bill though to double check.
-
-Why do I get calls that ring once? Should I call back an international number?
-
-Never call back an international number that you don’t recognize and which has rung only a couple of times before hanging up. It’s likely to be a scam.
-
-What if I called back a one-ring number?
-
-You’ll be connected to a premium-rate (and usually international) number which could cost you a great deal of money.
-
-How do I know if a missed call is a scam?
-
-There are a few red flags. It is an unfamiliar, often international number. It will have rung only once or twice before hanging up. And it may be one of several similar calls coming from different numbers.
-
-Can I be charged just for receiving a one-ring scam call?
-
-Not if you haven’t picked up. However, it’s always worth double-checking with your mobile provider.
-
-Are international missed calls always scams?
-
-No, it could be a legitimate business trying to get in touch with you, like a hotel, or a domestic company with a call center abroad. Still, it’s always best not to answer if you’re unsure and do an online search for the number.
+### [Hackers Impersonate Microsoft Exchange Online Alerts to Trick Users During Microsoft 365 Outage](https://news.google.com/rss/articles/CBMieEFVX3lxTE1sd0trNFZoblNYT1hiblgwR2FNM2NOa05PSDc2MFJBUWxYbHJVU0g2T01OczRDdVctTzFVc3c2cVdydlhyZFY2enQydDM4Q0htMkhoQjBfdEpTTmpmc3lhQm9ZNmlMd18tQ2UxOEE0RmxDYVgtTURsM9IBfkFVX3lxTFBxMHJqX1R2b0JhUDdhcGMwTTFCa3RsR05fczZkWVhlNzBsR1Y5MnNZdGhhZXk5NHdrRzRzcGl4cVAyM2dJNGxNOXdTTUtjTFJPZkFlLW41NmY3QWl0Zkk3Z1V2VTlCdG1pQWRUYXdFV0ZkSWl4LUIwM3pHc3lQZw?oc=5)
+2026-11-18 · Google News: Trellix · Trellix
 
 ### [How NWN Is Becoming ‘The Place To Go For Cybersecurity’ In The AI Threat Landscape: Execs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5)
 2026-11-18 · Google News: Optiv · Optiv
@@ -36953,12 +36965,6 @@ No, it could be a legitimate business trying to get in touch with you, like a ho
 
 ### [Cyber attacks on local government rise 242% in half-year](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVRmZ2JScUV4RnJ0VFBDdUpPdU9qc1lnS3BTdk42Y3lxWkdIQkExZDl1dEJsWmp0UG55b1pNaHlteWhMcUtYRUctSV83RWdkYm9IVEZNbTFhaHlFOEstX1BJTUpNU1V3MGJ0bi13a2xqcW80cU9iWFdlck51NGRWcXhISm9rX1BGWFNSOU5YZURodw?oc=5)
 2026-11-18 · Google News: SonicWall · SonicWall
-
-### [Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams](https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5)
-2026-11-18 · Google News: Trellix · Trellix
-
-### [Hackers Impersonate Microsoft Exchange Online Alerts to Trick Users During Microsoft 365 Outage](https://news.google.com/rss/articles/CBMieEFVX3lxTE1sd0trNFZoblNYT1hiblgwR2FNM2NOa05PSDc2MFJBUWxYbHJVU0g2T01OczRDdVctTzFVc3c2cVdydlhyZFY2enQydDM4Q0htMkhoQjBfdEpTTmpmc3lhQm9ZNmlMd18tQ2UxOEE0RmxDYVgtTURsM9IBfkFVX3lxTFBxMHJqX1R2b0JhUDdhcGMwTTFCa3RsR05fczZkWVhlNzBsR1Y5MnNZdGhhZXk5NHdrRzRzcGl4cVAyM2dJNGxNOXdTTUtjTFJPZkFlLW41NmY3QWl0Zkk3Z1V2VTlCdG1pQWRUYXdFV0ZkSWl4LUIwM3pHc3lQZw?oc=5)
-2026-11-18 · Google News: Trellix · Trellix
 
 ### [KPMG Canada Clients’ Tax Data Accessed Amid Spate of Hacks](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVlMTU5aUmRTQ0NxcEVQaXdUUi01V1dNNHdxbmI2c1h0aW1yTFJHc3loSk9RbFE3Nl9JcGh2MVhOR2RTelF5djVLYUtUTmJOQTg4R19HUG9JWEFpekR4VV9sT3RFSU9LNlZnaXF4UTdkc2JBenZoejh3WVJTVXlVaV9hRWdDcWdxOVd6TkxyUmF2aS1zZTdBRVZvOFBqSjVhaVBKSFZaeVQycU12?oc=5)
 2026-11-18 · Google News: KPMG · KPMG
@@ -39893,25 +39899,6 @@ GitHub repositories
 
 hxxps://github[.]com/LatonyCharnleyaW hxxps://github[.]com/StevenDFournier hxxps://github[.]com/VenoraKlanimU hxxps://github[.]com/JeneLeo hxxps://github[.]com/AlexandaJazzmynwC hxxps://github[.]com/FloraineSuvitC hxxps://github[.]com/bvgarciajocelynxccZ hxxps://github[.]com/Eclemensadolph1n hxxps://github[.]com/aYulysseserinYtas
 
-### [What Is Threat Intelligence Worth? 142 Security Teams Did the Math.](https://www.recordedfuture.com/blog/threat-intelligence-roi)
-2026-11-17 · Recorded Future · Recorded Future
-
-> Visibility comes first: 75% found risks they didn't know they had Security teams can't act on what they can't see
-
-Your board doesn't ask how many alerts your team closed. It wants to know what your security investments are worth in terms it already uses: revenue protected, losses avoided, and costs reduced.
-
-That question is hard to answer when attacks are faster and cheaper to scale, the attack surface reaches well past the perimeter, and teams are expected to do more without more headcount. We wanted real numbers on the value Recorded Future customers have experienced, so we partnered with UserEvidence to publish our 2027 ROI Report. It was built from a survey that asked 142 Recorded Future customers about the returns they're seeing.
-
-The average result is a 468% annual ROI.*
-
-Here's a first look at how they get there.
-
-Visibility comes first: 75% found risks they didn't know they had
-
-Security teams can't act on what they can't see. Many of the biggest blind spots sit outside the corporate network, where typosquatted domains, leaked credentials, and vendor exposure never trigger an internal alert.
-
-Of the customers surveyed, 75% gained visibility into previously unknown risks, the most commonly reported outcome. Among those who gained new visibility, 72% identified lookalike domains before they were weaponized, and 67% caught compromised credentials circulating on dark web markets. For Citizens Financial Group, that outside-in view of exposed credentials means a smaller attack surface and fewer openings for attackers:
-
 ### [Meet TheMailer: The AI Phishing Kit that Rewrites Emails and Taps Top Models](https://www.varonis.com/blog/themailer-ai-phishing-kit)
 2026-11-17 · Varonis Blog · Varonis
 
@@ -40022,6 +40009,25 @@ Email authentication helps here. Enforce SPF, DKIM, and DMARC at p=reject; monit
 Phishing training should also reflect how these emails look now. Bad grammar isn’t a reliable sign anymore, so teach users to be wary of urgency, unexpected requests, and login prompts, especially “unusual activity” or account statement alerts. Least-privilege access and data monitoring limit the damage if someone clicks anyway.
 
 Varonis Interceptor uses AI to analyze intent, context, and sender behavior, so it can stop phishing, BEC, and AI-generated lures that traditional email security misses. Book a quick demo to see how it works.
+
+### [What Is Threat Intelligence Worth? 142 Security Teams Did the Math.](https://www.recordedfuture.com/blog/threat-intelligence-roi)
+2026-11-17 · Recorded Future · Recorded Future
+
+> Visibility comes first: 75% found risks they didn't know they had Security teams can't act on what they can't see
+
+Your board doesn't ask how many alerts your team closed. It wants to know what your security investments are worth in terms it already uses: revenue protected, losses avoided, and costs reduced.
+
+That question is hard to answer when attacks are faster and cheaper to scale, the attack surface reaches well past the perimeter, and teams are expected to do more without more headcount. We wanted real numbers on the value Recorded Future customers have experienced, so we partnered with UserEvidence to publish our 2027 ROI Report. It was built from a survey that asked 142 Recorded Future customers about the returns they're seeing.
+
+The average result is a 468% annual ROI.*
+
+Here's a first look at how they get there.
+
+Visibility comes first: 75% found risks they didn't know they had
+
+Security teams can't act on what they can't see. Many of the biggest blind spots sit outside the corporate network, where typosquatted domains, leaked credentials, and vendor exposure never trigger an internal alert.
+
+Of the customers surveyed, 75% gained visibility into previously unknown risks, the most commonly reported outcome. Among those who gained new visibility, 72% identified lookalike domains before they were weaponized, and 67% caught compromised credentials circulating on dark web markets. For Citizens Financial Group, that outside-in view of exposed credentials means a smaller attack surface and fewer openings for attackers:
 
 ### [QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments](https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/)
 2026-11-16 · Palo Alto Unit 42 · Palo Alto Networks
