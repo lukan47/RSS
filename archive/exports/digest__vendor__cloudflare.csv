@@ -1,4 +1,55 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+721dead11544,721dead11544,2026-12-13 10:26 UTC,General Security News,Cloudflare,Bleeping Computer,Network Security,Article,Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2,https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/,"The internet giant launched its free public DNS resolver in 2018 to provide fast, secure, privacy-focused DNS resolution","Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites.
+
+The internet giant launched its free public DNS resolver in 2018 to provide fast, secure, privacy-focused DNS resolution. It translates domain names into IP addresses to establish connections between user devices and site-hosting servers.
+
+Typically, DNS-based blocking requires resolvers to stop resolving targeted domains, but users can circumvent these restrictions by switching to resolvers that do not enforce the blocks.
+
+At the request of rights holders DAZN and The 12th Player, the Commercial Court of Brussels ordered Cloudflare to block access to copyright-infringing websites and imposed a penalty of up to €100,000 per day for noncompliance.
+
+Cloudflare has previously challenged and won similar decisions in Germany, France, and Portugal. However, lawsuits filed in courts that may not fully understand the implications of blocking measures or the underlying technology can complicate judicial decision-making.
+
+In this case, the order was initially issued in March 2025, with Cloudflare being notified in April 2025.
+
+“For over a year, we’ve challenged the mandate, presenting expert reports and other evidence to support our position that we should not be required to rearchitect a public DNS resolver like 1.1.1.1 for content blocking,” Cloudflare explains.
+
+“We also tried talking directly to the rights holders to seek suspension of the penalties while this matter is litigated. While we initially kept the penalties at bay, fines are now set to begin accruing in January before our appeal of the order can be heard.”
+
+As Cloudflare explained, pulling its 1.1.1.1 resolver service from Belgium will prevent users in the country from accessing legitimate, non-copyright-infringing websites, potentially including government agencies, hospitals, universities, banks, railway, energy operators, and EU institutions.
+
+The company also warned of IoT devices such as routers, thermostats, and sensors with hardcoded DNS settings that will become inoperable after January 2 unless their vendors push DNS configuration updates in time.
+
+Users outside Belgium could also experience disruptions due to inaccurate IP geolocation.
+
+Cloudflare has notified the Centre for Cybersecurity Belgium (CCB) to help warn affected users.
+
+The same court order also targets Google and Cisco, who operate their own public DNS resolvers, Google Public DNS (8.8.8.8 and 8.8.4.4) and Cisco OpenDNS (208.67.222.222 and 208.67.220.220).
+
+Cloudflare has appealed the order but says withdrawing its DNS resolver is the only viable option to avoid penalties while the legal proceedings continue.
+
+Cloudflare’s exit from Belgium follows a similar move by nonprofit DNS provider Quad9, which withdrew its services from France on November 24, after a court order demanded it block sports-piracy domains.
+
+Like Cloudflare, Quad9 argued that country-specific DNS blocking was technically unfeasible and incompatible with its commitment to user privacy and DNS integrity.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+American Bar Association battles AI-powered cyberattack
+
+easyDNS data breach exposes customer personal info, AWS keys
+
+How Attackers Are Adapting ClickFix Into Longer Attack Chains
+
+Police disrupt 57 illegal streaming services with 7.3 million visits
+
+Police dismantles 9 crime groups in illegal streaming crackdown"
 27655efcf764,27655efcf764,2026-12-11 15:59 UTC,General Security News,Cloudflare,Cloudflare Security,Other/General,Article,Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography,https://blog.cloudflare.com/pq-your-domain/,"This post will start by covering the features available right now to protect sites proxied by Cloudflare, along with information on what you can do to update your settings on...","You’ve probably heard the news about the Internet’s urgent need to migrate to post-quantum (PQ) cryptography. At Cloudflare, we’re working to accelerate the Internet’s PQ migration, so we wanted to share guidance, key actions, and new features we’re adding to protect sites proxied by Cloudflare right now.
 
 Before we get into it, here’s the most time-sensitive item: we’re reissuing the Cloudflare-managed certificates on the visitor-to-Cloudflare connection by January 15, 2027, well ahead of the browsers and Windows deadline. If Cloudflare manages your certificate on this connection, there’s nothing you need to do. If you upload your own certificate, you may need to replace it by February 23, 2027; read on for more details.

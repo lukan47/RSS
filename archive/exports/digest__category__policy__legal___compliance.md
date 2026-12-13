@@ -1,7 +1,7 @@
-# CI Overwatch digest: 2026-12-13 21:22 PHT
-71 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-14 01:08 PHT
+72 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
-## Policy, Legal & Compliance (71)
+## Policy, Legal & Compliance (72)
 ### [Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain](https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/)
 2026-12-12 · Databreaches.net
 
@@ -4677,6 +4677,9 @@ How Huntress is handling the transition
 Huntress has partnered with DEFCERT to chart an upgrade path to 800-171 Revision 3. This includes an updated Shared Responsibility Matrix, Operations Plan, SSP statements, and evidence. Since Revision 2 remains important for existing contracts, any new documentation will map back to Rev 2.
 
 Learn more about how Huntress helps you achieve and maintain CMMC compliance.
+
+### [Trump taps Pentagon CIO to replace Cairncross as top WH cyber official](https://news.google.com/rss/articles/CBMiswFBVV95cUxPY2hIMGRDNkpQdmJycmpFTVF3X2NZa0ljSlJVMW9NXy1hTkRXbTVlcENrenlKSldzRVJrbm52VU13Nkp4MnhoUm02aDdlUmtZU0FUaU9XX2hHMDZCVjVPVVZabURLcUxxQzNDWG5SUDRuVGZZRDJUX1pKbFJYVS1pWHZDNWJQbVNLbVhiZGk5OENLMjdXV0pVbjhndXV6ejBwZk5Kak9JSHlUaG1QeXFOMXBJYw?oc=5)
+2026-11-20 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 
 ### [From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder](https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder)
 2026-11-19 · Elastic Security Labs · Elastic Security

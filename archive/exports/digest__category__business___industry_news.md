@@ -1,7 +1,7 @@
-# CI Overwatch digest: 2026-12-13 21:22 PHT
-64 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-14 01:08 PHT
+63 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
-## Business & Industry News (64)
+## Business & Industry News (63)
 ### [AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds](https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/)
 2026-12-11 · Infosecurity Magazine
 
@@ -63,11 +63,11 @@ Less than half (47%) said they have questioned whether the data behind AI output
 
 Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of every kind are still trying to figure out the best ways to adopt, deploy, govern and secure AI. Cybersecurity professionals sit at a unique spot of knowing both the potential and risk this technology offers.”
 
-### [NCC Group appoints Serena Lang as Chair Designate](https://news.google.com/rss/articles/CBMiygFBVV95cUxNLUlBeGE4S0ZySVVnY0NVYzRDUnozSW8waGF5SzQ2R1h4R0ZEdFlIRlRyYUR2T0o2aVNyMnV4Wnd2NklmRGNEemRqYklES1NFZXpWUEpIV2R3X1lJVTFyQWQwcHlPWWx3NndFaThGdldiZXdpWkFhQWxxTmJ3aUlkR2xBUWUxd3hoaUl0Ni1jSFk1YUZVRi0xRWlGN0JjdV8xbXgtMW5fRmZGNFB6V01DMWRqdkhfclJpMi04U3lOUVZWSmVQTU9kcV9n?oc=5)
-2026-12-11 · Google News: NCC Group · NCC Group
-
 ### [Optiv's Former Consulting Arm Rebrands as Vobis ARC After June Acquisition](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQW56emJMLUZnQ1ZYZ2JuVVI0X0NoUW83UVI2Z1VMVjNVR21Pb0g5OGhkb0VJVWdvS3d4WFZXMTVsX05TRXlRZU9vbE84NFE5aEpTaDdoLWxMdkdna0I4RXJKelJ0N0pRX1R6WHBYMmdaaGJGdVFkQjdYdXEzTTlFLVpPZw?oc=5)
 2026-12-10 · Google News: Optiv · Optiv
+
+### [KPMG’s Global Revenue Increases 4.3% as Audit Business Lags (1)](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUW5PUDVLN0RrVVpYRG1kRnlIWmpRMGJoQVBxSndqNmFEWXBfM1p0b190WjF0LVh5UXVNbW1WSUNvU3lsR2RQb3g1QzltdVJTV2RMT3ZvMzB4S2xoVFhHaWgxaGZzTldCOW5hVFYxSHdGMUU1MWJLQ3cyZTU1SE1BUnVPUkRWWlNsb1hrMWJ0SVhCOXB2cUlBTkJuc2FJMUtCbTNYRVVuLTBiQmtaS2doNkJ3dEhNZw?oc=5)
+2026-12-10 · Google News: PwC · KPMG
 
 ### [Optiv consulting unit rebrands as Vobis ARC following acquisition](https://news.google.com/rss/articles/CBMingFBVV95cUxNbkhrUkFVQUVzakRGaTE0SWdweUtLSlczZEhtTUZYMFZXM3o5aEd2UkhJTk9mX0pQcGNUcndHSkJzbzctWXNxUnVHT1o5cHB1SVVIQUpRMEZIWXQ1eGRWUVZMWndtdk1tYzR6VG9aWWpKekRZbVAxb0h4aHRjZGotR3lsZ0NqYzBtU1VWQjgwcTlMNDBaLUVnODFES25LZw?oc=5)
 2026-12-10 · Google News: Optiv · Optiv
@@ -81,7 +81,7 @@ Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of 
 ### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 
-### [Earnings call transcript: NCC Group posts FY 2026 turnaround as shares sink 18.8%](https://news.google.com/rss/articles/CBMizwFBVV95cUxNM0xuQzY0b0hLTDhvNkNPblNCQTFyRlNTS2ZVV0NEVEc5U3dWM1hiVmZGUEhaWTIzVjZOaVRhQzJBclpjUllsaklkM1JvZHdtQ082RlRWTEluMk1ScTJvLUNrSktKUTNVdjNtc3pJdGNaaXlnWTB4b1hVTzBYNzlJSk9KYjJYLVFMZ0tfRnFYczBGR1NxbnN3UHRtRG90MzByMlVvZzRTWk5BZ2VPaEVrUTNWaVNMZFZWVzYxNWdYS2doM1U3djhvb25WTjdHQTg?oc=5)
+### [Earnings call transcript: NCC Group posts FY 2026 turnaround as shares sink 18.8%](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMllTM0dvV3hGR2h6U0JWektKWGlhRTVhM0FhMVd0RGQ4X01oREczZzdqS0VpbEp0Y1A4YVFwRzBVVFdoejdwWWVBU2RZRmcyX3VqZ09EWDdxQXBFRExoa3E0SllPbF9XUGJxaDk2NEV2MWJoTF85dUxRZnNTZ3hlLWFHMlpKVkxUM3ZqdUFueXpjNUdjRUVVbm9xVFBYcU5QSy13Vy1zWDFYVGsySGIxMWg3NmtwWEcxTDZ6NVA3bU1UdkotOEV6RHVsN0twb1pZREZfcmx3?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 
 ### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (OTCMKTS:NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
@@ -3435,6 +3435,13 @@ This extra layer of protection verifies agent identities against Google’s Agen
 
 Image credits: Julia Perova / Vladimka production / Shutterstock.com
 
+### [CrowdStrike to Participate in Upcoming Investor Conferences](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-participate-upcoming-investor-conferences-8)
+2026-11-25 · CrowdStrike IR News · CrowdStrike
+
+> (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date:...
+
+AUSTIN, Texas --(BUSINESS WIRE)--Nov. 25, 2026-- CrowdStrike Holdings, Inc. (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date: Wednesday, December 2, 2026 Presentation Time:
+
 ### [From vision to reality: agentic AI at Cisco Live Melbourne](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/from-vision-to-reality-agentic-ai-at-cisco-live-melbourne.html?source=rss)
 2026-11-25 · Cisco Newsroom · Cisco Security
 
@@ -3483,13 +3490,6 @@ What excites me most over the next 12 months is that engineers are going to have
 Think about the traditional engineering lifecycle. I started my career as a TAC engineer, so I know this firsthand. We spent hours manually configuring equipment, troubleshooting issues, and working through complex problems. Sometimes we'd make a configuration mistake, and when a customer's network was down, we'd be waiting hours for them to email us the logs so we could even start troubleshooting. Researching complex interoperability across multi-vendor environments, digging through thousands of log lines, and validating compliance architectures could take days or even weeks of manual effort. I've lived that reality, and that's what makes the change we're seeing today so significant.
 
 Over the next 12 months, as Agentic Operations move from sandbox pilots into live production, engineers will spend far less time on that manual effort. Autonomous agents will handle telemetry aggregation, diagnostics, and baseline verification in seconds, freeing engineers to focus on what really matters: solving complex problems, applying engineering judgment and delivering better outcomes for customers.
-
-### [CrowdStrike to Participate in Upcoming Investor Conferences](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-participate-upcoming-investor-conferences-8)
-2026-11-25 · CrowdStrike IR News · CrowdStrike
-
-> (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date:...
-
-AUSTIN, Texas --(BUSINESS WIRE)--Nov. 25, 2026-- CrowdStrike Holdings, Inc. (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date: Wednesday, December 2, 2026 Presentation Time:
 
 ### [Global Private Equity Operating Partner and Value Creation Study](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5)
 2026-11-25 · Google News: EY · Microsoft Security
@@ -3641,9 +3641,6 @@ As with my previous research into VirtualBox’s process hardening on Windows I 
 
 Unfortunately the behavior made me assume that it wouldn’t meet MSRC’s security servicing criteria and so the vulnerability wasn’t initially reported. While the criteria are useful, in cases like this where the expected behavior is unclear it can mean a real issue might not get reported. I’d like to thank the .NET team for getting a fix out so quickly.
 
-### [The promises and challenges of space-based data centers.](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sUzJoUVlzN042WUJwRW5IYmFscGhjeENpUl9sN2NJX1gtdmNQOFlfYUtZaUVFVVlORlVaLWZ3SFVtOGM4Zjhhc21RV3FpeXFLWmYyRmMzVEVINmg5U01JRk55S21HNTRwTTRuVw?oc=5)
-2026-11-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-
 ### [Palo Alto Networks to Present at Upcoming Investor Event](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-present-upcoming-investor-event-14)
 2026-11-20 · Palo Alto IR News · Palo Alto Networks
 
@@ -3674,9 +3671,6 @@ Today’s announcement does not constitute an offer to sell or the solicitation 
 > Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif
 
 Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT
-
-### [PWC Revenue](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHMlNGV0RHUlhGTU1hek9pTU9MS0RYdWhBZUJHcGZ0RDdZbmV1VW4yZ1dEUDVBcVBvZFFxRVMwcGpuZTlaY3FmdDJFd2c?oc=5)
-2026-11-19 · Google News: PwC · PwC
 
 ### [Palo Alto Networks to Acquire Applied Compute, Bringing Secure Open-Weight AI to the Enterprise](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open)
 2026-11-18 · Palo Alto IR News · Palo Alto Networks
@@ -3711,6 +3705,9 @@ The shares are expected to begin trading on the Nasdaq Global Select Market on N
 A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.
 
 Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.
+
+### [What Research Solutions (RSSS) Said on Its Q1 Earnings Call](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcThGLUxhT2k5VEF5dlZ1NmxsenhtWHBPV2VUVjVoaHFQZ2J2YWtwWEd1UC0zRmZ6eFU1ZjBtTUxXOUJYTWxJT1RrRmlVbl9OVk9sVjZEcl80TFhhNGYtODFGNi1DVnFBSVZKVEtBaW9wYkxJZVk4eEhLdThOc2tnbjRjMTlfSjVvN2hLUHdaakZvRlJZOTQxTjBMcENXU0VxaWU1R0pCYThmaDZCd0VsTFUyelZrZHlXcEE?oc=5)
+2026-11-17 · Google News: NCC Group · NCC Group
 
 ### [LVMH’s Media Division announces strategic partnership with OpenAI](https://openai.com/index/lvmh-media-division-partnership)
 2026-11-16 · OpenAI Blog

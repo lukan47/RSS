@@ -1,0 +1,6320 @@
+{
+ "generated": "2026-12-13T17:11:07.672849+00:00",
+ "tracked": 86,
+ "candidates": [
+  {
+   "name": "Applied Compute",
+   "score": 6,
+   "signals": [
+    "acquired"
+   ],
+   "count": 3,
+   "sources": [
+    "Help Net Security",
+    "Palo Alto IR News",
+    "SecurityWeek"
+   ],
+   "first": "2026-11-18",
+   "last": "2026-11-19",
+   "articles": [
+    {
+     "title": "Palo Alto Networks to acquire Applied Compute for $4.5 billion",
+     "link": "https://www.helpnetsecurity.com/2026/11/19/palo-alto-networks-acquires-applied-compute/",
+     "source": "Help Net Security",
+     "date": "2026-11-19T10:23:41+00:00"
+    },
+    {
+     "title": "Palo Alto Networks to Buy AI Startup Applied Compute for $4.5 Billion",
+     "link": "https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/",
+     "source": "SecurityWeek",
+     "date": "2026-11-19T03:25:23+00:00"
+    },
+    {
+     "title": "Palo Alto Networks to Acquire Applied Compute, Bringing Secure Open-Weight AI to the Enterprise",
+     "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open",
+     "source": "Palo Alto IR News",
+     "date": "2026-11-18T16:05:00-05:00"
+    }
+   ]
+  },
+  {
+   "name": "Finite State",
+   "score": 6,
+   "signals": [
+    "funding"
+   ],
+   "count": 2,
+   "sources": [
+    "CSO Online",
+    "SecurityWeek"
+   ],
+   "first": "2026-11-11",
+   "last": "2026-11-11",
+   "articles": [
+    {
+     "title": "Finite State Raises $27 Million to Secure Software and Firmware in Connected Devices",
+     "link": "https://www.securityweek.com/finite-state-raises-27-million-to-secure-software-and-firmware-in-connected-devices/",
+     "source": "SecurityWeek",
+     "date": "2026-11-11T12:24:33+00:00"
+    },
+    {
+     "title": "Finite State Raises $27 Million to Help Device Makers Fight ‘Vulnpocalypse’ with AI-Powered Product Security",
+     "link": "https://www.csoonline.com/article/4247149/finite-state-raises-27-million-to-help-device-makers-fight-vulnpocalypse-with-ai-powered-product-security.html",
+     "source": "CSO Online",
+     "date": "2026-11-11T04:25:26+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Dreeze",
+   "score": 6,
+   "signals": [
+    "stealth",
+    "funding"
+   ],
+   "count": 2,
+   "sources": [
+    "Help Net Security",
+    "SecurityWeek"
+   ],
+   "first": "2026-11-10",
+   "last": "2026-11-11",
+   "articles": [
+    {
+     "title": "Dreeze Emerges From Stealth With $33M to Rebuild Cloud Apps After Cyberattacks",
+     "link": "https://www.securityweek.com/dreeze-emerges-from-stealth-with-33m-to-rebuild-cloud-apps-after-cyberattacks/",
+     "source": "SecurityWeek",
+     "date": "2026-11-11T11:16:40+00:00"
+    },
+    {
+     "title": "Dreeze raises $33 million to automate recovery of entire cloud applications",
+     "link": "https://www.helpnetsecurity.com/2026/11/10/dreeze-application-revival-33-million-funding/",
+     "source": "Help Net Security",
+     "date": "2026-11-10T14:00:13+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Fiddler",
+   "score": 6,
+   "signals": [
+    "acquired"
+   ],
+   "count": 3,
+   "sources": [
+    "CSO Online",
+    "CrowdStrike Blog",
+    "CrowdStrike IR News"
+   ],
+   "first": "2026-11-03",
+   "last": "2026-11-04",
+   "articles": [
+    {
+     "title": "CrowdStrike to acquire Fiddler, Dreadnode to extend AI security across agent lifecycle",
+     "link": "https://www.csoonline.com/article/4244500/crowdstrike-to-acquire-fiddler-dreadnode-to-extend-ai-security-across-agent-lifecycle.html",
+     "source": "CSO Online",
+     "date": "2026-11-04T11:33:35+00:00"
+    },
+    {
+     "title": "CrowdStrike to Acquire Fiddler to Deliver Agent Observability for AI Trust",
+     "link": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-fiddler-deliver-agent-observability-ai-trust",
+     "source": "CrowdStrike IR News",
+     "date": "2026-11-03T08:37:00+00:00"
+    },
+    {
+     "title": "CrowdStrike to Acquire Fiddler to Deliver Falcon Observe for AI Agent Observability",
+     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-to-acquire-fiddler/",
+     "source": "CrowdStrike Blog",
+     "date": "2026-11-03T00:00:00-08:00"
+    }
+   ]
+  },
+  {
+   "name": "Glow",
+   "score": 6,
+   "signals": [
+    "stealth"
+   ],
+   "count": 2,
+   "sources": [
+    "Help Net Security",
+    "SecurityWeek"
+   ],
+   "first": "2026-07-22",
+   "last": "2026-07-22",
+   "articles": [
+    {
+     "title": "Glow exits stealth with $180 million to secure the AI-enabled endpoint",
+     "link": "https://www.helpnetsecurity.com/2026/07/22/glow-launches-with-180-million-funding/",
+     "source": "Help Net Security",
+     "date": "2026-07-22T11:11:00+00:00"
+    },
+    {
+     "title": "Endpoint Security Firm Glow Launches With $180M in Funding at $1.2B Valuation",
+     "link": "https://www.securityweek.com/endpoint-security-firm-glow-launches-with-180m-in-funding-at-1-2b-valuation/",
+     "source": "SecurityWeek",
+     "date": "2026-07-22T10:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Wireshark",
+   "score": 4,
+   "signals": [
+    "product news"
+   ],
+   "count": 4,
+   "sources": [
+    "SANS ISC"
+   ],
+   "first": "2026-07-11",
+   "last": "2026-12-06",
+   "articles": [
+    {
+     "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+     "link": "https://isc.sans.edu/diary/rss/33578",
+     "source": "SANS ISC",
+     "date": "2026-12-06T21:21:01+00:00"
+    },
+    {
+     "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+     "link": "https://isc.sans.edu/diary/rss/33540",
+     "source": "SANS ISC",
+     "date": "2026-11-29T09:21:14+00:00"
+    },
+    {
+     "title": "Wireshark 4.6.8 Released",
+     "link": "https://isc.sans.edu/diary/rss/33248",
+     "source": "SANS ISC",
+     "date": "2026-08-16T21:31:00+00:00"
+    },
+    {
+     "title": "Wireshark 4.6.7 Released, (Sat, Jul 11th)",
+     "link": "https://isc.sans.edu/diary/rss/33146",
+     "source": "SANS ISC",
+     "date": "2026-07-11T09:07:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Nebius",
+   "score": 4,
+   "signals": [
+    "product news"
+   ],
+   "count": 4,
+   "sources": [
+    "Google News: WWT"
+   ],
+   "first": "2026-12-01",
+   "last": "2026-12-02",
+   "articles": [
+    {
+     "title": "Nebius Expands Partner Ecosystem: Can Enterprise Demand Fuel Growth?",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTEsyY2FvMGlYRGx1WXg0cjFiM212Uk00V2FxNkJWWnZOX0RGTjc1Znc4RENUNjBSY2V4ZzdOVHJEZFNiUmFQOXJ1RVZqeU5YRWFGN2pWazBCWEhmS2ZLU3ZSMlUyWHA0eU9YN2JFSEJBb3dqdFhHeElyaGtjajNxZGpRbTNnbDVzZFlINncyMUdMMWJHX1Y2RWxiRkRJWnJQekZPWkFpaFpta19uVkZfUFppS3o3UGhITHRDVUxxTQ?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-02T13:35:00+00:00"
+    },
+    {
+     "title": "Nebius expands enterprise access to its AI Cloud through global partner ecosystem",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXc4U3pjTHBCVXozVWljZG9tWnJQSTB6WXB1bFEzaEtDbVpKYll0ME81NW5HdU9McVBLWEhRQXVLQVM1UlViTUVXN0ZRN21Vb2RISE44Q08tMTc0cmx3VHBQRXVoTHpXempNLWFham9kUl9lTE9wc0JFZmZjbURtNWtkaVpUNy16UnZyazFUYVI1S082bjRhd2NWNlRQMm1BeEwwRmJ1Z2FEajdTa0E?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-01T13:27:12+00:00"
+    },
+    {
+     "title": "Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-01T12:20:13+00:00"
+    },
+    {
+     "title": "Nebius Expands AI Cloud Access Through Global Technology Partners",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GZTlOZTB1ZVN2MkNxOGdpV1JaZldyRmc1d1M1elNRdVppR0pPdHYySEVjTzJNY2tsVGNSSWU1VTdKb092RTlsQTdYX2RVOWZ3YmVRMGo2UTU?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-01T10:37:42+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Citrix",
+   "score": 4,
+   "signals": [
+    "product news"
+   ],
+   "count": 4,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-09",
+   "last": "2026-11-04",
+   "articles": [
+    {
+     "title": "Citrix expands oversight of autonomous browsing and AI agent activity",
+     "link": "https://www.helpnetsecurity.com/2026/11/04/citrix-ai-governance-capabilities/",
+     "source": "Help Net Security",
+     "date": "2026-11-04T14:13:48+00:00"
+    },
+    {
+     "title": "Citrix adds AI-powered browser activity analysis to SecurAccess - Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/09/16/citrix-session-insights-capability/",
+     "source": "Help Net Security",
+     "date": "2026-09-16T00:00:00+00:00"
+    },
+    {
+     "title": "Citrix expands Platform Flex with observability and secure developer services",
+     "link": "https://www.helpnetsecurity.com/2026/08/11/citrix-platform-flex-new-services/",
+     "source": "Help Net Security",
+     "date": "2026-08-11T12:39:00+00:00"
+    },
+    {
+     "title": "Citrix launches MCP Gateway to secure enterprise AI agents",
+     "link": "https://www.helpnetsecurity.com/2026/07/09/citrix-mcp-gateway/",
+     "source": "Help Net Security",
+     "date": "2026-07-09T13:49:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Dreadnode",
+   "score": 4,
+   "signals": [
+    "acquired"
+   ],
+   "count": 2,
+   "sources": [
+    "CrowdStrike Blog",
+    "CrowdStrike IR News"
+   ],
+   "first": "2026-11-03",
+   "last": "2026-11-03",
+   "articles": [
+    {
+     "title": "CrowdStrike to Acquire Dreadnode to Advance AI Trust and Deliver Automated AI Security Testing for the Agentic Enterprise",
+     "link": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-dreadnode-advance-ai-trust-and-deliver",
+     "source": "CrowdStrike IR News",
+     "date": "2026-11-03T09:00:00+00:00"
+    },
+    {
+     "title": "CrowdStrike to Acquire Dreadnode to Bring Automated AI Security Testing to the Falcon Platform",
+     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-to-acquire-dreadnode/",
+     "source": "CrowdStrike Blog",
+     "date": "2026-11-03T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Portkey",
+   "score": 4,
+   "signals": [
+    "acquired"
+   ],
+   "count": 2,
+   "sources": [
+    "Palo Alto IR News"
+   ],
+   "first": "2026-04-30",
+   "last": "2026-05-29",
+   "articles": [
+    {
+     "title": "Palo Alto Networks Completes Acquisition of Portkey to Secure AI Agents",
+     "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-completes-acquisition-portkey-secure-ai",
+     "source": "Palo Alto IR News",
+     "date": "2026-05-29T13:20:00+00:00"
+    },
+    {
+     "title": "Palo Alto Networks to Acquire Portkey to Secure the Rise of AI Agents",
+     "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-portkey-secure-rise-ai-agents",
+     "source": "Palo Alto IR News",
+     "date": "2026-04-30T20:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Astrix Security",
+   "score": 4,
+   "signals": [
+    "acquired"
+   ],
+   "count": 2,
+   "sources": [
+    "Cisco Newsroom",
+    "SecurityWeek"
+   ],
+   "first": "2026-05-04",
+   "last": "2026-05-04",
+   "articles": [
+    {
+     "title": "Cisco Moves to Acquire Astrix Security to Tackle Non-Human Identity Risks",
+     "link": "https://www.securityweek.com/cisco-moves-to-acquire-astrix-security-to-tackle-non-human-identity-risks/",
+     "source": "SecurityWeek",
+     "date": "2026-05-04T19:00:26+00:00"
+    },
+    {
+     "title": "Securing the agentic workforce: Cisco announces intent to acquire Astrix Security",
+     "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m04/securing-the-agentic-workforce-cisco-announces-intent-to-acquire-astrix-security.html?source=rss",
+     "source": "Cisco Newsroom",
+     "date": "2026-05-04T12:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Koi",
+   "score": 4,
+   "signals": [
+    "acquired"
+   ],
+   "count": 2,
+   "sources": [
+    "Palo Alto IR News"
+   ],
+   "first": "2026-02-17",
+   "last": "2026-04-14",
+   "articles": [
+    {
+     "title": "Palo Alto Networks Completes Acquisition of Koi to Secure the Agentic Endpoint",
+     "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-completes-acquisition-koi-secure-agentic",
+     "source": "Palo Alto IR News",
+     "date": "2026-04-14T12:00:00+00:00"
+    },
+    {
+     "title": "Palo Alto Networks Announces Intent to Acquire Koi to Secure the Agentic Endpoint",
+     "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-announces-intent-acquire-koi-secure-agentic",
+     "source": "Palo Alto IR News",
+     "date": "2026-02-17T13:14:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Xage Security",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "articles": [
+    {
+     "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+     "link": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+     "source": "SecurityWeek",
+     "date": "2026-12-10T10:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Kora Security",
+   "score": 3,
+   "signals": [
+    "stealth"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "articles": [
+    {
+     "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+     "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-12-08T16:29:40+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Method Security",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "articles": [
+    {
+     "title": "Method Security raises $140 million to deploy AI cyber defense in restricted environments",
+     "link": "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/",
+     "source": "Help Net Security",
+     "date": "2026-12-04T10:24:12+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Rival Security",
+   "score": 3,
+   "signals": [
+    "stealth"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-12-02",
+   "last": "2026-12-02",
+   "articles": [
+    {
+     "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+     "link": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+     "source": "SecurityWeek",
+     "date": "2026-12-02T14:40:38+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Mint Security",
+   "score": 3,
+   "signals": [
+    "stealth"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-12-02",
+   "last": "2026-12-02",
+   "articles": [
+    {
+     "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+     "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-12-02T14:24:38+00:00"
+    }
+   ]
+  },
+  {
+   "name": "StepSecurity",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-11-19",
+   "last": "2026-11-19",
+   "articles": [
+    {
+     "title": "StepSecurity Secures $20 Million to Expand Supply Chain Protection",
+     "link": "https://www.securityweek.com/stepsecurity-secures-20-million-to-expand-supply-chain-protection/",
+     "source": "SecurityWeek",
+     "date": "2026-11-19T12:23:34+00:00"
+    }
+   ]
+  },
+  {
+   "name": "VeroSecurity",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-11-18",
+   "last": "2026-11-18",
+   "articles": [
+    {
+     "title": "VeroSecurity Raises $11 Million for AI Security Engineering Platform",
+     "link": "https://www.securityweek.com/verosecurity-raises-11-million-for-ai-security-engineering-platform/",
+     "source": "SecurityWeek",
+     "date": "2026-11-18T15:30:42+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Daylight",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-11-12",
+   "last": "2026-11-12",
+   "articles": [
+    {
+     "title": "Daylight Lands $80 Million for AI-Powered Security Operations",
+     "link": "https://www.securityweek.com/daylight-lands-80-million-for-ai-powered-security-operations/",
+     "source": "SecurityWeek",
+     "date": "2026-11-12T13:12:11+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Bay",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-11-11",
+   "last": "2026-11-11",
+   "articles": [
+    {
+     "title": "Bay Raises $50 Million to Control What Enterprise AI Agents Can Do",
+     "link": "https://www.securityweek.com/bay-raises-50-million-to-control-what-enterprise-ai-agents-can-do/",
+     "source": "SecurityWeek",
+     "date": "2026-11-11T11:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "WhiteMatter",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-11-10",
+   "last": "2026-11-10",
+   "articles": [
+    {
+     "title": "WhiteMatter Raises $20 Million in Series A Funding",
+     "link": "https://www.securityweek.com/whitematter-raises-20-million-in-series-a-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-11-10T14:58:19+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Brava Security",
+   "score": 3,
+   "signals": [
+    "stealth"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-11-08",
+   "last": "2026-11-08",
+   "articles": [
+    {
+     "title": "Brava Security Emerges From Stealth With $15 Million in Funding",
+     "link": "https://www.securityweek.com/brava-security-emerges-from-stealth-with-15-million-in-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-11-08T12:14:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Harmonic Security",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-10-14",
+   "last": "2026-10-14",
+   "articles": [
+    {
+     "title": "Harmonic Security Raises $50 Million for Workforce AI Protection",
+     "link": "https://www.securityweek.com/harmonic-security-raises-50-million-for-workforce-ai-protection/",
+     "source": "SecurityWeek",
+     "date": "2026-10-14T14:09:51+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Rig Security",
+   "score": 3,
+   "signals": [
+    "stealth"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-09-29",
+   "last": "2026-09-29",
+   "articles": [
+    {
+     "title": "Rig Security Emerges From Stealth With $12M to Tackle Agentic AI Identity Risks",
+     "link": "https://www.securityweek.com/rig-security-emerges-from-stealth-with-12m-to-tackle-agentic-ai-identity-risks/",
+     "source": "SecurityWeek",
+     "date": "2026-09-29T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "RemoteThreat",
+   "score": 3,
+   "signals": [
+    "stealth"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-09-29",
+   "last": "2026-09-29",
+   "articles": [
+    {
+     "title": "RemoteThreat Launches With $7 Million for Offensive Operations Platform",
+     "link": "https://www.securityweek.com/remotethreat-launches-with-7-million-for-offensive-operations-platform/",
+     "source": "SecurityWeek",
+     "date": "2026-09-29T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Reco",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-09-29",
+   "last": "2026-09-29",
+   "articles": [
+    {
+     "title": "Reco Raises $55 Million for Agentic Security",
+     "link": "https://www.securityweek.com/reco-raises-55-million-for-agentic-security/",
+     "source": "SecurityWeek",
+     "date": "2026-09-29T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Comp AI",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-09-17",
+   "last": "2026-09-17",
+   "articles": [
+    {
+     "title": "Comp AI Raises $34 Million for AI-Native Compliance and Security",
+     "link": "https://www.securityweek.com/comp-ai-raises-34-million-for-ai-native-compliance-and-security/",
+     "source": "SecurityWeek",
+     "date": "2026-09-17T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Hackuity",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-09-16",
+   "last": "2026-09-16",
+   "articles": [
+    {
+     "title": "Hackuity Raises $19 Million for AI-Powered Vulnerability Management",
+     "link": "https://www.securityweek.com/hackuity-raises-19-million-for-ai-powered-vulnerability-management/",
+     "source": "SecurityWeek",
+     "date": "2026-09-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "AIUC",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-09-16",
+   "last": "2026-09-16",
+   "articles": [
+    {
+     "title": "AIUC Raises $40 Million to Certify Enterprise AI Agents",
+     "link": "https://www.securityweek.com/aiuc-raises-40-million-to-certify-enterprise-ai-agents/",
+     "source": "SecurityWeek",
+     "date": "2026-09-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Exein",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-09-15",
+   "last": "2026-09-15",
+   "articles": [
+    {
+     "title": "Exein Secures $270M at $1.7B Valuation for Physical AI Security",
+     "link": "https://www.securityweek.com/exein-secures-270m-at-1-7b-valuation-for-physical-ai-security/",
+     "source": "SecurityWeek",
+     "date": "2026-09-15T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Cylake",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-09-08",
+   "last": "2026-09-08",
+   "articles": [
+    {
+     "title": "Cylake Raises $245 Million Ahead of Cybersecurity Platform Beta",
+     "link": "https://www.securityweek.com/cylake-raises-245-million-ahead-of-cybersecurity-platform-beta/",
+     "source": "SecurityWeek",
+     "date": "2026-09-08T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Xpander",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-08-18",
+   "last": "2026-08-18",
+   "articles": [
+    {
+     "title": "Xpander Raises $7.5 Million for AI Management and Governance",
+     "link": "https://www.securityweek.com/xpander-raises-7-5-million-for-ai-management-and-governance/",
+     "source": "SecurityWeek",
+     "date": "2026-08-18T12:29:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Team8",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-08-13",
+   "last": "2026-08-13",
+   "articles": [
+    {
+     "title": "Venture Firm Team8 Secures Additional $365 Million",
+     "link": "https://www.securityweek.com/venture-firm-team8-secures-additional-365-million/",
+     "source": "SecurityWeek",
+     "date": "2026-08-13T11:42:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Mindgard",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-08-12",
+   "last": "2026-08-12",
+   "articles": [
+    {
+     "title": "Mindgard Raises $30 Million to Protect AI Systems",
+     "link": "https://www.securityweek.com/mindgard-raises-30-million-to-protect-ai-systems/",
+     "source": "SecurityWeek",
+     "date": "2026-08-12T13:24:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Corma",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-08-11",
+   "last": "2026-08-11",
+   "articles": [
+    {
+     "title": "Corma Raises $60 Million for Defensive Cybersecurity AI Model",
+     "link": "https://www.securityweek.com/corma-raises-60-million-for-defensive-cybersecurity-ai-model/",
+     "source": "SecurityWeek",
+     "date": "2026-08-11T12:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Oligo",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-08-04",
+   "last": "2026-08-04",
+   "articles": [
+    {
+     "title": "Oligo Raises $60 Million for Runtime Security",
+     "link": "https://www.securityweek.com/oligo-raises-60-million-for-runtime-security/",
+     "source": "SecurityWeek",
+     "date": "2026-08-04T15:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Zenity",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-08-04",
+   "last": "2026-08-04",
+   "articles": [
+    {
+     "title": "Zenity Raises $125 Million in Series C Funding",
+     "link": "https://www.securityweek.com/zenity-raises-125-million-in-series-c-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-08-04T13:40:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Horizon3",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-08-03",
+   "last": "2026-08-03",
+   "articles": [
+    {
+     "title": "Horizon3 Raises $250 Million to Fund Continuing Growth",
+     "link": "https://www.securityweek.com/horizon3-raises-250-million-to-fund-continuing-growth/",
+     "source": "SecurityWeek",
+     "date": "2026-08-03T13:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Balance Theory",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-08-01",
+   "last": "2026-08-01",
+   "articles": [
+    {
+     "title": "Balance Theory Raises $19 Million to Help Enterprises Manage Cybersecurity Investments",
+     "link": "https://www.securityweek.com/balance-theory-raises-19-million-to-help-enterprises-manage-cybersecurity-investments/",
+     "source": "SecurityWeek",
+     "date": "2026-08-01T12:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "DataBahn",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-30",
+   "last": "2026-07-30",
+   "articles": [
+    {
+     "title": "DataBahn Raises $40 Million for Agentic Data Pipeline Management",
+     "link": "https://www.securityweek.com/databahn-raises-40-million-for-agentic-data-pipeline-management/",
+     "source": "SecurityWeek",
+     "date": "2026-07-30T14:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Discern Security",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-30",
+   "last": "2026-07-30",
+   "articles": [
+    {
+     "title": "Discern Security Raises $13 Million in Series A Funding",
+     "link": "https://www.securityweek.com/discern-security-raises-13-million-in-series-a-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-07-30T13:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Cantina",
+   "score": 3,
+   "signals": [
+    "stealth"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-30",
+   "last": "2026-07-30",
+   "articles": [
+    {
+     "title": "Cantina Emerges From Stealth With $8 Million in Funding",
+     "link": "https://www.securityweek.com/cantina-emerges-from-stealth-with-8-million-in-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-07-30T13:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Mate Security",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-29",
+   "last": "2026-07-29",
+   "articles": [
+    {
+     "title": "Mate Security Raises $35 Million for Agentic SOC",
+     "link": "https://www.securityweek.com/mate-security-raises-35-million-for-agentic-soc/",
+     "source": "SecurityWeek",
+     "date": "2026-07-29T12:47:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "ThreatLocker",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-29",
+   "last": "2026-07-29",
+   "articles": [
+    {
+     "title": "ThreatLocker Raises $190 Million in Series F Funding",
+     "link": "https://www.securityweek.com/threatlocker-raises-190-million-in-series-f-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-07-29T12:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Spur",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-29",
+   "last": "2026-07-29",
+   "articles": [
+    {
+     "title": "Spur Raises $200 Million for IP Intelligence Platform",
+     "link": "https://www.securityweek.com/spur-raises-200-million-for-ip-intelligence-platform/",
+     "source": "SecurityWeek",
+     "date": "2026-07-29T09:12:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Frenos",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-28",
+   "last": "2026-07-28",
+   "articles": [
+    {
+     "title": "OT Security Startup Frenos Raises $1.52 Million",
+     "link": "https://www.securityweek.com/ot-security-startup-frenos-raises-1-52-million/",
+     "source": "SecurityWeek",
+     "date": "2026-07-28T13:05:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Act Security",
+   "score": 3,
+   "signals": [
+    "stealth"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-28",
+   "last": "2026-07-28",
+   "articles": [
+    {
+     "title": "Act Security Emerges from Stealth to Fight the Patch Problem",
+     "link": "https://www.securityweek.com/act-security-emerges-from-stealth-to-fight-the-patch-problem/",
+     "source": "SecurityWeek",
+     "date": "2026-07-28T11:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Hush Security",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-28",
+   "last": "2026-07-28",
+   "articles": [
+    {
+     "title": "Hush Security Raises $30 Million for AI Agent Governance",
+     "link": "https://www.securityweek.com/hush-security-raises-30-million-for-ai-agent-governance/",
+     "source": "SecurityWeek",
+     "date": "2026-07-28T10:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Beelzebub",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-27",
+   "last": "2026-07-27",
+   "articles": [
+    {
+     "title": "Beelzebub Raises $3.4 Million for Hacker-Trapping Platform",
+     "link": "https://www.securityweek.com/beelzebub-raises-3-4-million-for-hacker-trapping-platform/",
+     "source": "SecurityWeek",
+     "date": "2026-07-27T11:06:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "AegisAI",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-24",
+   "last": "2026-07-24",
+   "articles": [
+    {
+     "title": "AegisAI Raises $36 Million for AI-Powered Email Security",
+     "link": "https://www.securityweek.com/aegisai-raises-36-million-for-ai-powered-email-security/",
+     "source": "SecurityWeek",
+     "date": "2026-07-24T12:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Abstract",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-23",
+   "last": "2026-07-23",
+   "articles": [
+    {
+     "title": "Abstract Raises $25 Million to Expand Composable Security Operations Platform",
+     "link": "https://www.securityweek.com/abstract-raises-25-million-to-expand-composable-security-operations-platform/",
+     "source": "SecurityWeek",
+     "date": "2026-07-23T13:54:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "StrongestLayer",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-22",
+   "last": "2026-07-22",
+   "articles": [
+    {
+     "title": "StrongestLayer Raises $4.1 Million in Seed Funding Extension",
+     "link": "https://www.securityweek.com/strongestlayer-raises-4-1-million-in-seed-funding-extension/",
+     "source": "SecurityWeek",
+     "date": "2026-07-22T13:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Empirical Security",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-21",
+   "last": "2026-07-21",
+   "articles": [
+    {
+     "title": "Empirical Security Raises $25 Million in Series A Funding",
+     "link": "https://www.securityweek.com/empirical-security-raises-25-million-in-series-a-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-07-21T12:47:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Neo",
+   "score": 3,
+   "signals": [
+    "stealth"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-20",
+   "last": "2026-07-20",
+   "articles": [
+    {
+     "title": "Neo Emerges From Stealth With $100M to Control and Secure Enterprise AI Software",
+     "link": "https://www.securityweek.com/neo-emerges-from-stealth-with-100m-to-control-and-secure-enterprise-ai-software/",
+     "source": "SecurityWeek",
+     "date": "2026-07-20T14:54:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Beacon Security",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-17",
+   "last": "2026-07-17",
+   "articles": [
+    {
+     "title": "Beacon Security Raises $13 Million for Security Data Platform",
+     "link": "https://www.securityweek.com/beacon-security-raises-13-million-for-security-data-platform/",
+     "source": "SecurityWeek",
+     "date": "2026-07-17T11:43:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Risk Ledger",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-17",
+   "last": "2026-07-17",
+   "articles": [
+    {
+     "title": "Risk Ledger Raises $32 Million in Series B Funding",
+     "link": "https://www.securityweek.com/risk-ledger-raises-32-million-in-series-b-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-07-17T08:31:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Oak",
+   "score": 3,
+   "signals": [
+    "stealth"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-16",
+   "last": "2026-07-16",
+   "articles": [
+    {
+     "title": "Oak Emerges From Stealth Mode With $60 Million in Funding",
+     "link": "https://www.securityweek.com/oak-emerges-from-stealth-mode-with-60-million-in-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-07-16T11:23:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Valarian",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-14",
+   "last": "2026-07-14",
+   "articles": [
+    {
+     "title": "Valarian Raises $50 Million for Sovereign Infrastructure Control Layer",
+     "link": "https://www.securityweek.com/valarian-raises-50-million-for-sovereign-infrastructure-control-layer/",
+     "source": "SecurityWeek",
+     "date": "2026-07-14T09:32:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "QIZ Security",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-09",
+   "last": "2026-07-09",
+   "articles": [
+    {
+     "title": "QIZ Security Raises $17 Million for Cryptographic Governance Platform",
+     "link": "https://www.securityweek.com/qiz-security-raises-17-million-for-cryptographic-governance-platform/",
+     "source": "SecurityWeek",
+     "date": "2026-07-09T15:03:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Dawnguard",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-01",
+   "last": "2026-07-01",
+   "articles": [
+    {
+     "title": "Dawnguard Raises $6.3 Million for Security Architecture Automation Platform",
+     "link": "https://www.securityweek.com/dawnguard-raises-6-3-million-for-security-architecture-automation-platform/",
+     "source": "SecurityWeek",
+     "date": "2026-07-01T08:55:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Quantifind",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-06-30",
+   "last": "2026-06-30",
+   "articles": [
+    {
+     "title": "Quantifind Raises $200 Million for AI-Native Risk Intelligence",
+     "link": "https://www.securityweek.com/quantifind-raises-200-million-for-ai-native-risk-intelligence/",
+     "source": "SecurityWeek",
+     "date": "2026-06-30T06:40:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Straiker",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-06-29",
+   "last": "2026-06-29",
+   "articles": [
+    {
+     "title": "Straiker Raises $64 Million for AI Security Platform",
+     "link": "https://www.securityweek.com/straiker-raises-64-million-for-ai-security-platform/",
+     "source": "SecurityWeek",
+     "date": "2026-06-29T14:07:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Nebulock",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-06-26",
+   "last": "2026-06-26",
+   "articles": [
+    {
+     "title": "Nebulock Raises $25 Million for AI-Native Contextual Security",
+     "link": "https://www.securityweek.com/nebulock-raises-25-million-for-ai-native-contextual-security/",
+     "source": "SecurityWeek",
+     "date": "2026-06-26T12:37:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Runlayer",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-06-25",
+   "last": "2026-06-25",
+   "articles": [
+    {
+     "title": "Runlayer Raises $30 Million in Series A Funding",
+     "link": "https://www.securityweek.com/runlayer-raises-30-million-in-series-a-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-06-25T12:39:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Dream",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-06-18",
+   "last": "2026-06-18",
+   "articles": [
+    {
+     "title": "Dream Raises $260 Million at $3 Billion Valuation",
+     "link": "https://www.securityweek.com/dream-raises-260-million-at-3-billion-valuation/",
+     "source": "SecurityWeek",
+     "date": "2026-06-18T11:55:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Exaforce",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-05-12",
+   "last": "2026-05-12",
+   "articles": [
+    {
+     "title": "Exaforce Raises $125 Million for Agentic SOC Platform",
+     "link": "https://www.securityweek.com/exaforce-raises-125-million-for-agentic-soc-platform/",
+     "source": "SecurityWeek",
+     "date": "2026-05-12T17:23:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Traefik Labs",
+   "score": 2,
+   "signals": [
+    "product news"
+   ],
+   "count": 2,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-31",
+   "last": "2026-12-01",
+   "articles": [
+    {
+     "title": "Traefik Labs adds policy-aware failover and audit trails to AI inference grids",
+     "link": "https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/",
+     "source": "Help Net Security",
+     "date": "2026-12-01T13:43:57+00:00"
+    },
+    {
+     "title": "Traefik Labs introduces Distro Zero secure runtime for API and AI gateways",
+     "link": "https://www.helpnetsecurity.com/2026/07/31/traefik-labs-distro-zero-image/",
+     "source": "Help Net Security",
+     "date": "2026-07-31T08:18:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Zimbani",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Deloitte"
+   ],
+   "first": "2026-11-13",
+   "last": "2026-11-13",
+   "articles": [
+    {
+     "title": "Deloitte Acquires Zimbani to Boost its Cybersecurity Practice",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTBlX3hpd2hpTGpwSkRUaEN4ZUFwOHgyTWFuTkVEUzFRYXhBanVORlY5SnA4LXdHUGxnam5rMHkyOXZtX0VVUEpud0xDYXozR0NaNDZsQ3ZTeXJJUXpPa0NNNzQtZnozS19WU0tvUjhTVlRsYVM1TFFoZWw3RUtEbVE3TFV2QmdFZVNrZWd6Y2ZhM3Y3LXRfSEtFeWZvblJSUFItaXRLd0Q1QQ?oc=5",
+     "source": "Google News: Deloitte",
+     "date": "2026-11-13T18:10:21+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Illumio",
+   "score": 2,
+   "signals": [
+    "product news"
+   ],
+   "count": 2,
+   "sources": [
+    "Google News: WWT"
+   ],
+   "first": "2026-11-11",
+   "last": "2026-11-13",
+   "articles": [
+    {
+     "title": "Illumio Joins WWT’s ARMOR Framework To Tackle AI Breach Containment",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSF9OSG1DeHJNWW01aVF0VUc4OFFhSHQ1YXVqc0ZXNHNiUHU5b0J0WlQ5NFhqUjUxZGhHaHJmb0s4NHQtOTNpMGt1WUR0R21LMVZKdGwwdXlQcTVLbHZvdVAxZUhSUHl5b2FfbDZUY1lHM0lMUVpXQUtqZHhyQXJnR0pKTWVncUg5QThUZV9waFloQ3FzOUE?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-11-13T05:42:52+00:00"
+    },
+    {
+     "title": "Illumio joins WWT's AI resilience framework for containment",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVUU0NUpiZHU2X0Nka2VOZ1hjZV9FVTV6c2VyVnhrR0dYT2VhMk5VcDFZOWt1V2RvY09BUGtxWU9QYkc5MlJ6Z01fZUJTWGhxcnpwN1FUQlo1enNVY1kxZW5za2UwUUs5N081VFhwS0hHUXZHSTR4clFqZTBXRGtZbWY5aGhYYnlHT1kyR091MTVmQjJnblBTWkp3?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-11-11T02:11:36+00:00"
+    }
+   ]
+  },
+  {
+   "name": "N-able",
+   "score": 2,
+   "signals": [
+    "product news"
+   ],
+   "count": 2,
+   "sources": [
+    "Bleeping Computer",
+    "Help Net Security"
+   ],
+   "first": "2026-08-10",
+   "last": "2026-11-11",
+   "articles": [
+    {
+     "title": "N-able releases security hotfixes for zero-day vulnerabilities",
+     "link": "https://www.bleepingcomputer.com/news/security/n-able-releases-security-hotfixes-for-zero-day-vulnerabilities/",
+     "source": "Bleeping Computer",
+     "date": "2026-11-11T07:32:27-05:00"
+    },
+    {
+     "title": "N-able ships second N-central hotfix as attackers keep exploiting CVE-2026-18577",
+     "link": "https://www.helpnetsecurity.com/2026/08/10/cve-2026-18577-n-central-hotfix-2-msps/",
+     "source": "Help Net Security",
+     "date": "2026-08-10T11:34:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Cyberhaven",
+   "score": 2,
+   "signals": [
+    "product news"
+   ],
+   "count": 2,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-28",
+   "last": "2026-11-05",
+   "articles": [
+    {
+     "title": "Cyberhaven launches Agentic Data Security to track and control AI data use",
+     "link": "https://www.helpnetsecurity.com/2026/11/05/cyberhaven-agentic-data-security/",
+     "source": "Help Net Security",
+     "date": "2026-11-05T15:04:07+00:00"
+    },
+    {
+     "title": "Cyberhaven launches Flow to secure data across human and AI workflows",
+     "link": "https://www.helpnetsecurity.com/2026/07/28/cyberhaven-flow/",
+     "source": "Help Net Security",
+     "date": "2026-07-28T13:03:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Pierre Computer Company",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "OpenAI Blog"
+   ],
+   "first": "2026-11-04",
+   "last": "2026-11-04",
+   "articles": [
+    {
+     "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+     "link": "https://openai.com/index/openai-to-acquire-pierre",
+     "source": "OpenAI Blog",
+     "date": "2026-11-04T14:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Fiddler AI",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: EY"
+   ],
+   "first": "2026-11-04",
+   "last": "2026-11-04",
+   "articles": [
+    {
+     "title": "CrowdStrike acquires Fiddler AI and Dreadnode.",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QZzB1NXRTVXNUQXNxQ1pTOTZFQXVsNnZrcnFEc0dNMWNlelhmb1k5XzBPRm1FU3BsSFdSbkhSaTJFXzFSOHF1NVdCdldSMjNtSWYzQl9JclE3QzdldGozMDhSdEZxMWNuM3Iw?oc=5",
+     "source": "Google News: EY",
+     "date": "2026-11-04T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "GSX",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Accenture"
+   ],
+   "first": "2026-11-01",
+   "last": "2026-11-01",
+   "articles": [
+    {
+     "title": "[Japan M&A] Accenture Splashes Out To Buy GSX (4417 JP) At ¥8500/Share (42x EBITDA)",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3p4R2NIQTJ3MHh3bWxWSXhVU2tHdDNiYXRYOFh5WWtmQXliYngzbngxX3c3SmpUQ2ZSMXN0MTltUk5ZMlJsN0ZzaDAwNXBEcHZUWngzV1F3aWRyTE5IRjNDVmVyTDAwaG0tcjFNYkttNEp2SVBmaWFWVUdULTNmeXpWNVZiSmI4ZXVwaEtxZlhJSGdxYjBVNU8xc051LW9fSm1tQzBucGVIaXMwMG5Va2FB?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-11-01T10:03:17+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Orchestra Bio",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "OpenAI Blog"
+   ],
+   "first": "2026-10-20",
+   "last": "2026-10-20",
+   "articles": [
+    {
+     "title": "OpenAI acquires Orchestra Bio",
+     "link": "https://openai.com/index/openai-to-acquire-orchestra-bio",
+     "source": "OpenAI Blog",
+     "date": "2026-10-20T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Opaque",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-10-19",
+   "last": "2026-10-19",
+   "articles": [
+    {
+     "title": "Anthropic Acquires Confidential AI Startup Opaque Systems",
+     "link": "https://www.securityweek.com/anthropic-acquires-confidential-ai-startup-opaque-systems/",
+     "source": "SecurityWeek",
+     "date": "2026-10-19T07:45:25+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Sagacity",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Accenture"
+   ],
+   "first": "2026-10-13",
+   "last": "2026-10-13",
+   "articles": [
+    {
+     "title": "Accenture Acquires Sagacity To Expand AI-Driven Customer Services In UK, Ireland",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMVJveUstNTBaaUc3TVl0QmQxS191QVkzX1VDQU9JTlpwNFFyQ3FQTkxBSmxqd3VGWmJTM0I3cVY0NldlOU5JYVFKWl9YcmRhR2ZXdlpFa0NPOHdUVzU0RWhZcWtmamJPQ1FUaDNZcG5ha0p3R2pGVkYydGlna1htS1VVcHktejRkcklGZkVVU3ZnSEFKcU9mVHpfWUhreGs1OUdHUmtlS0FlZGpGSVpTVW1Zbmh3bk9SVHB3clNISm9nS0ROUEZqenJ3bmx3OUVYeDBQQk5R?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-10-13T07:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Elisity",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-10-12",
+   "last": "2026-10-12",
+   "articles": [
+    {
+     "title": "IonQ to Acquire Zero Trust Firm Elisity for Up to $1.3 Billion",
+     "link": "https://www.securityweek.com/ionq-to-acquire-zero-trust-firm-elisity-for-up-to-1-3-billion/",
+     "source": "SecurityWeek",
+     "date": "2026-10-12T14:25:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Druva",
+   "score": 2,
+   "signals": [
+    "product news"
+   ],
+   "count": 2,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-21",
+   "last": "2026-09-17",
+   "articles": [
+    {
+     "title": "Druva expands identity resilience with ransomware detection - Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/09/17/druva-identity-resilience-ransomware-detection/",
+     "source": "Help Net Security",
+     "date": "2026-09-17T00:00:00+00:00"
+    },
+    {
+     "title": "Druva brings backup, recovery and governance to AI workloads",
+     "link": "https://www.helpnetsecurity.com/2026/07/21/druva-brings-backup-recovery-and-governance-to-ai-workloads/",
+     "source": "Help Net Security",
+     "date": "2026-07-21T13:25:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Bonfy.AI",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-09-11",
+   "last": "2026-09-11",
+   "articles": [
+    {
+     "title": "Kiteworks Acquires Bonfy.AI to Fill the AI Gap in Data Governance",
+     "link": "https://www.securityweek.com/kiteworks-acquires-bonfy-ai-to-fill-the-ai-gap-in-data-governance/",
+     "source": "SecurityWeek",
+     "date": "2026-09-11T10:56:16+00:00"
+    }
+   ]
+  },
+  {
+   "name": "AI Agent Platform Console",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-09-01",
+   "last": "2026-09-01",
+   "articles": [
+    {
+     "title": "Palo Alto Networks Acquires AI Agent Platform Console",
+     "link": "https://www.securityweek.com/palo-alto-networks-acquires-ai-agent-platform-console/",
+     "source": "SecurityWeek",
+     "date": "2026-09-01T20:29:42+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Console",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Palo Alto IR News"
+   ],
+   "first": "2026-09-01",
+   "last": "2026-09-01",
+   "articles": [
+    {
+     "title": "Palo Alto Networks Acquires Console to Agentify Security",
+     "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquires-console-agentify-security",
+     "source": "Palo Alto IR News",
+     "date": "2026-09-01T20:05:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "PlexTrac",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-19",
+   "last": "2026-08-19",
+   "articles": [
+    {
+     "title": "Brinqa acquires PlexTrac to bring validated remediation to exposure management",
+     "link": "https://www.helpnetsecurity.com/2026/08/19/brinqa-plextrac-acqisition/",
+     "source": "Help Net Security",
+     "date": "2026-08-19T09:19:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Virtue",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-08-18",
+   "last": "2026-08-18",
+   "articles": [
+    {
+     "title": "Fortinet Acquires AI Security Company Virtue AI",
+     "link": "https://www.securityweek.com/fortinet-acquires-ai-security-company-virtue-ai/",
+     "source": "SecurityWeek",
+     "date": "2026-08-18T12:06:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Virtue AI",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Fortinet IR News"
+   ],
+   "first": "2026-08-17",
+   "last": "2026-08-17",
+   "articles": [
+    {
+     "title": "Fortinet Advances Continuous AI Protection with the Acquisition of Virtue AI",
+     "link": "https://investor.fortinet.com/news-releases/news-release-details/fortinet-advances-continuous-ai-protection-acquisition-virtue-ai",
+     "source": "Fortinet IR News",
+     "date": "2026-08-17T09:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "BioCatch",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-08-03",
+   "last": "2026-08-03",
+   "articles": [
+    {
+     "title": "Visa to Acquire Fraud Intelligence Firm BioCatch for $2.4 Billion",
+     "link": "https://www.securityweek.com/visa-to-acquire-fraud-intelligence-firm-biocatch-for-2-4-billion/",
+     "source": "SecurityWeek",
+     "date": "2026-08-03T15:32:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "MDSec",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-30",
+   "last": "2026-07-30",
+   "articles": [
+    {
+     "title": "Bank of America to Acquire Cybersecurity Firm MDSec",
+     "link": "https://www.securityweek.com/bank-of-america-to-acquire-cybersecurity-firm-mdsec/",
+     "source": "SecurityWeek",
+     "date": "2026-07-30T21:02:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Identity Threat Detection Firm",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-30",
+   "last": "2026-07-30",
+   "articles": [
+    {
+     "title": "Okta to Acquire Identity Threat Detection Firm Permiso",
+     "link": "https://www.securityweek.com/okta-to-acquire-identity-threat-detection-firm-permiso/",
+     "source": "SecurityWeek",
+     "date": "2026-07-30T19:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Oasis Security",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-28",
+   "last": "2026-07-28",
+   "articles": [
+    {
+     "title": "Cyera Acquiring Oasis Security in $1 Billion Deal",
+     "link": "https://www.securityweek.com/cyera-acquiring-oasis-security-in-1-billion-deal/",
+     "source": "SecurityWeek",
+     "date": "2026-07-28T14:55:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Embrace",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-22",
+   "last": "2026-07-22",
+   "articles": [
+    {
+     "title": "Palo Alto Networks to Acquire Observability Platform Provider Embrace",
+     "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-observability-platform-provider-embrace/",
+     "source": "SecurityWeek",
+     "date": "2026-07-22T14:58:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "WideField Security",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-06-19",
+   "last": "2026-06-19",
+   "articles": [
+    {
+     "title": "Cisco to Acquire WideField Security to Boost Splunk’s Agentic SOC",
+     "link": "https://www.securityweek.com/cisco-to-acquire-widefield-security-to-boost-splunks-agentic-soc/",
+     "source": "SecurityWeek",
+     "date": "2026-06-19T07:22:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Majority Stake",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-06-18",
+   "last": "2026-06-18",
+   "articles": [
+    {
+     "title": "Accenture to Acquire Majority Stake in Dragos, All of runZero, NetRise in $4.1 Billion OT Cybersecurity Push",
+     "link": "https://www.securityweek.com/accenture-to-acquire-majority-stake-in-dragos-all-of-runzero-netrise-in-4-1-billion-ot-cybersecurity-push/",
+     "source": "SecurityWeek",
+     "date": "2026-06-18T13:08:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Entro",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-06-18",
+   "last": "2026-06-18",
+   "articles": [
+    {
+     "title": "SailPoint to Acquire Entro in Reported $200 Million Deal",
+     "link": "https://www.securityweek.com/sailpoint-to-acquire-entro-in-reported-200-million-deal/",
+     "source": "SecurityWeek",
+     "date": "2026-06-18T08:36:42+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Apono",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-06-17",
+   "last": "2026-06-17",
+   "articles": [
+    {
+     "title": "1Password Acquires Apono in Reported $250M-$300M Deal",
+     "link": "https://www.securityweek.com/1password-acquires-apono-in-reported-250m-300m-deal/",
+     "source": "SecurityWeek",
+     "date": "2026-06-17T12:36:46+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Galileo",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Cisco Newsroom"
+   ],
+   "first": "2026-04-09",
+   "last": "2026-04-09",
+   "articles": [
+    {
+     "title": "Making AI Trustworthy and Observable in Real-Time: Cisco Announces Intent to Acquire Galileo",
+     "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m04/making-ai-trustworthy-and-observable-in-real-time-cisco-announces-intent-to-acquire-galileo.html?source=rss",
+     "source": "Cisco Newsroom",
+     "date": "2026-04-09T20:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Osmos",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Microsoft Official Blog"
+   ],
+   "first": "2026-01-05",
+   "last": "2026-01-05",
+   "articles": [
+    {
+     "title": "Microsoft announces acquisition of Osmos to accelerate autonomous data engineering in Fabric",
+     "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
+     "source": "Microsoft Official Blog",
+     "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Trifast Chair Serena Lang",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: NCC Group"
+   ],
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "articles": [
+    {
+     "title": "Trifast Chair Serena Lang Appointed NCC Group Director",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTkV0NkhCU1g2aG1lYmh5UG8xaW4zSVlsdnFLclBPbDgtX05uUHZDYWxKc0p3ZFlaSTdTQWlhemtsdWhTSW9PWTQ0VDMzVkZ1N2ROOXZkTExtZnlIXzh4VXNwVElBOEF6WjVOdjUwYmpZLXlfakxNOEFoQk84aXIxWnQzVWpWZGwwMDBLOGNEcFVuSkx4bUdBZ1RtSkM3OWg2NVFydHVQT3pmM1phRVkwaG9JUEtpcV9pMFAyQjNOVm13WkRsSDA4YXcwczNfQWQ5?oc=5",
+     "source": "Google News: NCC Group",
+     "date": "2026-12-11T13:44:38+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Grafana Labs",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-11",
+   "last": "2026-12-11",
+   "articles": [
+    {
+     "title": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
+     "link": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
+     "source": "Help Net Security",
+     "date": "2026-12-11T12:38:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "NRF",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: PwC"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "articles": [
+    {
+     "title": "NRF Launches Trusted Agentic Commerce Initiative to Promote Responsible Innovation",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSHpHbkpSQzdjSDNMZDBfckRMcDUyOHVEQmdMaExYQzM0YkhiS3U4emx1dGdLTF9QODZpZGVBbEpyN01BamVKcDhubmxKYjVXdlgzQlo1QzNIcjRPMTAxbnhjdjRKQk5YcmdTTEtwY3pXb09kajVhb21MWVBwSE5ZSHd2cHQyU0Y3SkI4SkttR2IxekNpZkc4dlQ4VHZzcjVmY0hlX3RobzlPTkJ6WUZGWmdFbzliQVdzZUlTN2RNdVFSWlph?oc=5",
+     "source": "Google News: PwC",
+     "date": "2026-12-10T15:04:08+00:00"
+    }
+   ]
+  },
+  {
+   "name": "BitGo",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "articles": [
+    {
+     "title": "BitGo brings digital asset security expertise to code reviews and penetration testing",
+     "link": "https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/",
+     "source": "Help Net Security",
+     "date": "2026-12-10T13:56:40+00:00"
+    }
+   ]
+  },
+  {
+   "name": "ITRS",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "articles": [
+    {
+     "title": "ITRS adds conversational incident investigation to Agentic SRE",
+     "link": "https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/",
+     "source": "Help Net Security",
+     "date": "2026-12-10T13:39:08+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Glucose Monitor Bugs Could",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "articles": [
+    {
+     "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+     "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+     "source": "Dark Reading",
+     "date": "2026-12-10T11:20:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "TerraFlow Energy",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: WWT"
+   ],
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "articles": [
+    {
+     "title": "TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQX181cDZjcFhTUVVkaGtrOHlHUEhGcVlfLWJ5NlJIc29UN2xlUDBJbHBTdUJkU0ZzcXNGbHdkNzJqZ1l4NmZWVkxjeXlUQXBPQkJiajctZEpGU0toQXZINnpWRUt6bTZER3JjZVpEem1DSXRWeHRwWWxzTGZCUFp6ZHE0eGNlSl96b3FNVk1PUFpBRGhuazFjV2xvUGRjREdIc2k2c201LUZLRWlSVnZUQnVpMlcxQWpraFotbUdQakYxVGlSbzB6WS1MYXhKc3BiUDd3d1lqVkdqYjVmYmFPbGdYNmNDQkVQclI1Y3FNVmduSm1QcUtHM2lRU1Q1NFJURnVjeUhkTzUyZw?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-09T12:42:53+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Red Hat AI",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "articles": [
+    {
+     "title": "Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents",
+     "link": "https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/",
+     "source": "Help Net Security",
+     "date": "2026-12-09T12:17:15+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Transmit Security",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "articles": [
+    {
+     "title": "Transmit Security brings real-time AI agent authorization to existing CIAM stacks",
+     "link": "https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/",
+     "source": "Help Net Security",
+     "date": "2026-12-09T11:55:32+00:00"
+    }
+   ]
+  },
+  {
+   "name": "HFI",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: SonicWall"
+   ],
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "articles": [
+    {
+     "title": "HFI expands managed security services through SonicWall collaboration",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5",
+     "source": "Google News: SonicWall",
+     "date": "2026-12-09T11:34:54+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Legion Security",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "articles": [
+    {
+     "title": "Legion Security extends AI automation from alert triage to exposure management",
+     "link": "https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/",
+     "source": "Help Net Security",
+     "date": "2026-12-08T13:38:28+00:00"
+    }
+   ]
+  },
+  {
+   "name": "HashiCorp Restricts Software",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "articles": [
+    {
+     "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+     "link": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+     "source": "SecurityWeek",
+     "date": "2026-12-08T13:29:32+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Millennium",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "OpenAI Blog"
+   ],
+   "first": "2026-12-08",
+   "last": "2026-12-08",
+   "articles": [
+    {
+     "title": "Millennium expands access to OpenAI models and expertise",
+     "link": "https://openai.com/index/millennium-expands-openai-access",
+     "source": "OpenAI Blog",
+     "date": "2026-12-08T05:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "NuGet",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Socket"
+   ],
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "articles": [
+    {
+     "title": "NuGet Adds Staged Publishing After Years of Patch Tuesday Release Delays",
+     "link": "https://socket.dev/blog/nuget-staged-publishing?utm_medium=feed",
+     "source": "Socket",
+     "date": "2026-12-07T16:17:48.144000+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Opal Zero",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "articles": [
+    {
+     "title": "Opal Zero adds a kill switch to pause AI agents across the organization",
+     "link": "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
+     "source": "Help Net Security",
+     "date": "2026-12-07T14:37:44+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Saviynt",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-07",
+   "last": "2026-12-07",
+   "articles": [
+    {
+     "title": "Saviynt brings AI agent authorization to existing enterprise gateways",
+     "link": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+     "source": "Help Net Security",
+     "date": "2026-12-07T14:27:32+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Aikido Security",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Accenture"
+   ],
+   "first": "2026-12-06",
+   "last": "2026-12-06",
+   "articles": [
+    {
+     "title": "Aikido Security raises US$370M to boost autonomous cybersecurity defense",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUlrZzk4R0tzeVRjVnE2R1I4cjNVNkU0OXdXZzYtUVJsNGJOYXViUV9kTy1NaFJBY3lhVVVLdWwxZTBvc3ZTWTJ4TUFoV01DYlFBVUpEYTdobTRkWDliN0xEN2xRcnIyVFlNZUVaamlwM1JzaEd3OHk4UzhsdUJVdnhLRkNzSm81bWt4bkc0UmdqYXFSQWQtTUU5OE9NV2pCTWtvS3pWRjJteTh0?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-06T01:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Socket Zero",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Socket"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "articles": [
+    {
+     "title": "Socket Zero Introduces Automated Remediation PRs",
+     "link": "https://socket.dev/blog/automated-remediation-prs?utm_medium=feed",
+     "source": "Socket",
+     "date": "2026-12-04T14:43:37.251000+00:00"
+    }
+   ]
+  },
+  {
+   "name": "ENISA",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Infosecurity Magazine"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "articles": [
+    {
+     "title": "ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program",
+     "link": "https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/",
+     "source": "Infosecurity Magazine",
+     "date": "2026-12-04T10:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Sierra",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "OpenAI Blog"
+   ],
+   "first": "2026-12-04",
+   "last": "2026-12-04",
+   "articles": [
+    {
+     "title": "Sierra completes 3 months of work in 2 days with Codex",
+     "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+     "source": "OpenAI Blog",
+     "date": "2026-12-04T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "SnowSoul",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Check Point Blog"
+   ],
+   "first": "2026-12-03",
+   "last": "2026-12-03",
+   "articles": [
+    {
+     "title": "SnowSoul Brings Multiple Ransomware Lockers Under a New Extortion Brand",
+     "link": "https://blog.checkpoint.com/security/snowsoul-brings-multiple-ransomware-lockers-under-a-new-extortion-brand/",
+     "source": "Check Point Blog",
+     "date": "2026-12-03T13:00:39+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Oscilar Agentic Intelligence",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-02",
+   "last": "2026-12-02",
+   "articles": [
+    {
+     "title": "Oscilar Agentic Intelligence brings AI agent detection to real-time risk decisions",
+     "link": "https://www.helpnetsecurity.com/2026/12/02/oscilar-agentic-intelligence/",
+     "source": "Help Net Security",
+     "date": "2026-12-02T12:27:54+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Francisco",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: SonicWall"
+   ],
+   "first": "2026-12-01",
+   "last": "2026-12-01",
+   "articles": [
+    {
+     "title": "Francisco Partners explores sale of Vendavo, Kinderhook invests in Puerto Rico's 2nd largest Medicare Advantage plan in largest purchase ever",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNX3RGR3FyNURYeDJDaTJ4Y2w5SGkyM1MzS0lFWlRiZ09YX1g3WF9Qa0VGSGNHWlNsVHgwXzY2N1JoSHZVb01nUGg3Z2tMSUpLRy1sajl2LTgtQ2wzemc2clFoMUp2UmZqbkptb0dQMUlOR0VxTDQ0Y3FoYXFBTk16eVp4c28xSTZTLW1XX3dSQTlvZjI1YVEtR1ZqVDllOUpWSDdpMkZ6Rk9WRTd3R2VJRDhCSFFGU1c0MklRN1U2bDM0T2RmRFg1X0x6enVxTkRtbW9EUS1qcC1ZaGdGM0hMb3lUT0VoZzN0U2JOeUZLWG1wV09WSGdnSHBkT1BMZFp3RTgtUl9wZnJBTGhhdWVqdA?oc=5",
+     "source": "Google News: SonicWall",
+     "date": "2026-12-01T21:15:08+00:00"
+    }
+   ]
+  },
+  {
+   "name": "ThreatBook Kills",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-11-30",
+   "last": "2026-11-30",
+   "articles": [
+    {
+     "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+     "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+     "source": "The Hacker News",
+     "date": "2026-11-30T17:34:14+05:30"
+    }
+   ]
+  },
+  {
+   "name": "Jeetu",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Cisco Newsroom"
+   ],
+   "first": "2026-11-30",
+   "last": "2026-11-30",
+   "articles": [
+    {
+     "title": "Jeetu joins TBPN to highlight Cisco’s open-source security collaboration with OpenAI",
+     "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/jeetu-joins-tbpn-to-highlight-cisco-open-source-security-collaboration-with-openai.html?source=rss",
+     "source": "Cisco Newsroom",
+     "date": "2026-11-30T13:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Webz.io",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Bleeping Computer"
+   ],
+   "first": "2026-11-29",
+   "last": "2026-11-29",
+   "articles": [
+    {
+     "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+     "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+     "source": "Bleeping Computer",
+     "date": "2026-11-29T09:20:29-05:00"
+    }
+   ]
+  },
+  {
+   "name": "Matters.AI",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "2026-11-27",
+   "last": "2026-11-27",
+   "articles": [
+    {
+     "title": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+     "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+     "source": "Dark Reading",
+     "date": "2026-11-27T15:27:20+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Proxmox",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-11-26",
+   "last": "2026-11-26",
+   "articles": [
+    {
+     "title": "Proxmox 9.3 adds production snapshots for SAN-backed VMs",
+     "link": "https://www.helpnetsecurity.com/2026/11/26/proxmox-9-3-adds-production-snapshots-for-san-backed-vms/",
+     "source": "Help Net Security",
+     "date": "2026-11-26T06:07:23+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Force Motors",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: EY"
+   ],
+   "first": "2026-11-26",
+   "last": "2026-11-26",
+   "articles": [
+    {
+     "title": "Force Motors launches Rs 150 crore DigiForce transformation",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTUxiWFF4NW9kbTVaZUVDeHI1bTFUbTIyVGxKbThya1FDdnoyaHRJenpPZklOQWJKS2ROSDNBbjlrZTE2T01CRmNyVXZDMDk3bmM2NWpSSXc1U1JzU0huX1JoRnVKR2lYM1NsWjZzdnhDSGZvUE9ZVW5YblpScEdaU1pOUGVwTW5JLS14UXZhNVZWMjZHalZkQmd6b1RuTWlxc0o0OGRMS3ItM3FTSElUOVc3V19QX3M?oc=5",
+     "source": "Google News: EY",
+     "date": "2026-11-26T05:30:35+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Beyond Bengaluru Push",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Deloitte"
+   ],
+   "first": "2026-11-25",
+   "last": "2026-11-25",
+   "articles": [
+    {
+     "title": "Beyond Bengaluru Push Gets Boost As Deloitte Opens Mangaluru Office",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNDd4ZHAtUXNXSFB5WmUybWxWczZsemFCREtfOUlnRF9Ra3hVYmJQLWZjMm91MkROYkhWSjY4bTFoWWdtVTNXR1dmRHNlZWhMQ1FYQ3BKWWFkWXZoMFNUMVVHVVVFRUVibUNSTEttdTRhakdNVDJydlJkMXZ2OGJZbXFELWNFNWJDaFVmdi1pcjZMR0F5Yzk1eUZnNFcyd2JjMXhSWWk4eWoyNDVsQVM4S2Q0WWhjdGZnQnZfcVNPWF8xRkgwSDViSEttTDlrUdIB0wFBVV95cUxNM0VKWUVPakhFUWpSY1lVbXA4X1dOTVZOeFAyOERDSnpEbVV4VEVpR05uVXc0aWhtTGplalVZdDNoZ3l5TUJqaERxUXdCYnNGRmhvaW02QUtPMFgwako5SzFOSDZaZENDbUhrSXdUMUhyQTU0R1JYQ01CZWduQUxXWkcwR2k4Tlh4eldnc2Q0eGh2SXF2eGt3SGhRMWxzVFZoZWZHMWZwMFVWTElJQVJtTnR0em1wVjNLcDJwaDFfSU5aazJISXdQX3RQeUR6LXZsUHZ3?oc=5",
+     "source": "Google News: Deloitte",
+     "date": "2026-11-25T19:24:55+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Socket",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Socket"
+   ],
+   "first": "2026-11-24",
+   "last": "2026-11-24",
+   "articles": [
+    {
+     "title": "Socket Releases Free Patches for 100% of Critical CVEs in RubyGems",
+     "link": "https://socket.dev/blog/free-patches-critical-ruby-cves?utm_medium=feed",
+     "source": "Socket",
+     "date": "2026-11-24T18:27:14.893000+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Elastic",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Elastic Security Labs"
+   ],
+   "first": "2026-11-23",
+   "last": "2026-11-23",
+   "articles": [
+    {
+     "title": "Elastic ships 143 detection rules for AI agents and LLM platforms",
+     "link": "https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp",
+     "source": "Elastic Security Labs",
+     "date": "2026-11-23T10:50:41+00:00"
+    }
+   ]
+  },
+  {
+   "name": "DOW CIO Kirsten Davies",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Booz Allen Hamilton"
+   ],
+   "first": "2026-11-23",
+   "last": "2026-11-23",
+   "articles": [
+    {
+     "title": "DOW CIO Kirsten Davies Wins 1st Wash100 Award",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aaG1JT3gzTENDdjNBZ1NPVUIxcVpXaTM4NG1UcW9LSDJIeGU3dFNIV3RMUlpBM1FLTHNSN1BhVE5WRUVrblFUelFFU2pPMUNpSEhVRVh6MERfcS1URy1XWENR?oc=5",
+     "source": "Google News: Booz Allen Hamilton",
+     "date": "2026-11-23T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "MANTECH CEO Matt Tait",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Booz Allen Hamilton"
+   ],
+   "first": "2026-11-23",
+   "last": "2026-11-23",
+   "articles": [
+    {
+     "title": "MANTECH CEO Matt Tait Wins 2026 Wash100 Award",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCX3FpQTI0dVBqVmFyN1BIbGh1dXNBcWk5a1dUR29CVWRFQnBMdDlyVzFCNDBHc2hIUk5vLUo5eVBUSFMtengwdV9NZV9tZXZhb1M5UE1uX19hMU0?oc=5",
+     "source": "Google News: Booz Allen Hamilton",
+     "date": "2026-11-23T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "FIOR AI Gateway",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: NCC Group"
+   ],
+   "first": "2026-11-22",
+   "last": "2026-11-22",
+   "articles": [
+    {
+     "title": "FIOR AI Gateway Completes NCSC Cyber Resilience Assessment With No Unmet Security Claims",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaC1XS21UdHlmdGE5YkZudWdOdjRDS3JjS3hGTC1pNWlkLWRYNFI5TDgwQzB1MkNVLUduY2VnVTcxUUF5LTRoeUwxYmVkaHhta3pDMFk2WHl3OWk0d1ozR3kwNms5RS1ZeDVPTnBpMjcyajREQ3ZRczlmRzJPQkhZbjZQc202QlR2LU4wTnJfY0lmMHlvUVhuNVNvRVJsWHhGbE1adkxqVVJMWWRCdE5rNDNfdnpHMHVPR0hkWWxWSERKd3otdGQ4?oc=5",
+     "source": "Google News: NCC Group",
+     "date": "2026-11-22T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Vinay Bhat",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Optiv"
+   ],
+   "first": "2026-11-21",
+   "last": "2026-11-21",
+   "articles": [
+    {
+     "title": "Vinay Bhat Appointed Vice President Finance at Optiv Consulting",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2VDU1JXcWpDdDZZYmRVTy0wWWRtX2I5MmljSEJhaDhwMkJLdGlzOGxaUzV5eXk0ZjJ4NGFLN3lPbi13OEJOdVZaY25zRHRpQWUxYXdwUkZUd2F3eXBsNExJWl9Ea0J3c0ROckJRZVVxNkJySXZnMHhGUHFjV3llZG1mMmI1SWI3VU9V?oc=5",
+     "source": "Google News: Optiv",
+     "date": "2026-11-21T10:26:27+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Everfox CEO David Wajsgras",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Booz Allen Hamilton"
+   ],
+   "first": "2026-11-20",
+   "last": "2026-11-20",
+   "articles": [
+    {
+     "title": "Everfox CEO David Wajsgras Wins 2026 Wash100 Award",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HOENSVXRmWWZ5dWpVbGV6NnVaTG5ES0RRZ3BMZk5DUTQtcF8ySnBhc1h2OVc0VnRYVlJFbk5FVXZZRFAyZUpFYmhiQ0NWSlUyaU43NW1sSFh6YXVlR0Q2Vg?oc=5",
+     "source": "Google News: Booz Allen Hamilton",
+     "date": "2026-11-20T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Chaotic Eclipse",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Security Affairs"
+   ],
+   "first": "2026-11-19",
+   "last": "2026-11-19",
+   "articles": [
+    {
+     "title": "Chaotic Eclipse Releases FastUnlock, a New Windows Zero-Day Vulnerability",
+     "link": "https://securityaffairs.com/203537/hacking/chaotic-eclipse-releases-fastunlock-a-new-windows-zero-day-vulnerability.html",
+     "source": "Security Affairs",
+     "date": "2026-11-19T21:43:09+00:00"
+    }
+   ]
+  },
+  {
+   "name": "PHP",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Infosecurity Magazine"
+   ],
+   "first": "2026-11-19",
+   "last": "2026-11-19",
+   "articles": [
+    {
+     "title": "PHP Releases Patches to Fix 18 Vulnerabilities",
+     "link": "https://www.infosecurity-magazine.com/news/php-releases-patches-fix-18/",
+     "source": "Infosecurity Magazine",
+     "date": "2026-11-19T15:28:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Ruby",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-11-19",
+   "last": "2026-11-19",
+   "articles": [
+    {
+     "title": "Ruby Releases Fixes for 7 Regex and String Flaws, Warns 5 Have Proof-of-Concept RCE",
+     "link": "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html",
+     "source": "The Hacker News",
+     "date": "2026-11-19T14:12:11+05:30"
+    }
+   ]
+  },
+  {
+   "name": "Aureon",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Optiv"
+   ],
+   "first": "2026-11-19",
+   "last": "2026-11-19",
+   "articles": [
+    {
+     "title": "Aureon Launches Unified IT and Cybersecurity Portfolio",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUltNnhnWnJManAxRkpwcy1SLXBXMks4cGxnZFBWVk1iR0pobjNUUy12S0JXQUt2NlNHZ1d3QllDcmFRVFFkWlh0c1IyS1Bscjlna3J2WnNZVGQzVnEyVHUxVE5rY3ZLS3dfZ3BaWUJpN2pCZWxHRUZaeXJfMlFvVWpUR25yQzhtbUFVcDdncm5PamJkQ0NnQmtteHYtWjA?oc=5",
+     "source": "Google News: Optiv",
+     "date": "2026-11-19T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Strike Graph",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "2026-11-18",
+   "last": "2026-11-18",
+   "articles": [
+    {
+     "title": "Strike Graph Launches Integration AI to Automate Continuous Compliance Evidence Using Any Existing Tool",
+     "link": "https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool",
+     "source": "Dark Reading",
+     "date": "2026-11-18T20:45:49+00:00"
+    }
+   ]
+  },
+  {
+   "name": "AttackIQ Research",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "2026-11-18",
+   "last": "2026-11-18",
+   "articles": [
+    {
+     "title": "AttackIQ Research Reveals How Iranian Cyber Groups Hand Off Network Access to Enable Destructive Attacks",
+     "link": "https://www.darkreading.com/threat-intelligence/attackiq-research-reveals-iranian-cyber-groups",
+     "source": "Dark Reading",
+     "date": "2026-11-18T20:38:42+00:00"
+    }
+   ]
+  },
+  {
+   "name": "OX Security",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "CSO Online"
+   ],
+   "first": "2026-11-18",
+   "last": "2026-11-18",
+   "articles": [
+    {
+     "title": "OX Security Launches OX Radar and Response Center to Show Companies Which Cyber Threats Actually Affect Them",
+     "link": "https://www.csoonline.com/article/4250228/ox-security-launches-ox-radar-and-response-center-to-show-companies-which-cyber-threats-actually-affect-them-2.html",
+     "source": "CSO Online",
+     "date": "2026-11-18T14:54:07+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Scattered Spider Member",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Security Affairs"
+   ],
+   "first": "2026-11-18",
+   "last": "2026-11-18",
+   "articles": [
+    {
+     "title": "Scattered Spider Member Gets Six Years for Phishing and SIM-Swapping Attacks",
+     "link": "https://securityaffairs.com/203408/cyber-crime/scattered-spider-member-gets-six-years-for-phishing-and-sim-swapping-attacks.html",
+     "source": "Security Affairs",
+     "date": "2026-11-18T14:46:34+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Cognizant",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Qualys IR News"
+   ],
+   "first": "2026-11-18",
+   "last": "2026-11-18",
+   "articles": [
+    {
+     "title": "Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era",
+     "link": "https://investor.qualys.com/news-releases/news-release-details/cognizant-joins-qualys-global-mroc-alliance-deliver-managed-risk",
+     "source": "Qualys IR News",
+     "date": "2026-11-18T09:00:00-05:00"
+    }
+   ]
+  },
+  {
+   "name": "Blades Brown",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: WWT"
+   ],
+   "first": "2026-11-18",
+   "last": "2026-11-18",
+   "articles": [
+    {
+     "title": "Blades Brown Wins World Wide Technology Championship",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanZqMU1CSzY0RE1yM2FXbzB1Yy1hYjkwbE5lVk1tNG5aWUZaTlNkVDVPMXU2WXZxTkZ0SHFqbVNWOGoyUWYyem03Yktsdkt5UThObjc3TVJJSllCaXhVVGM0VE9nN2dNOWRfM3F2TTUtVU5JQmh0cXYzaEFCOF9uOXdsM2RzamNKT3NER3J6Rk5HSDk0TnRGTFF3?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-11-18T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Linx Security",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-11-17",
+   "last": "2026-11-17",
+   "articles": [
+    {
+     "title": "Linx Security extends identity governance to AI agent actions",
+     "link": "https://www.helpnetsecurity.com/2026/11/17/linx-security-agent-identity-control/",
+     "source": "Help Net Security",
+     "date": "2026-11-17T14:23:26+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Detectify",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-11-17",
+   "last": "2026-11-17",
+   "articles": [
+    {
+     "title": "Detectify launches Agentic Tooling to verify vulnerabilities in live applications",
+     "link": "https://www.helpnetsecurity.com/2026/11/17/detectify-agentic-tooling/",
+     "source": "Help Net Security",
+     "date": "2026-11-17T14:13:55+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Pretxt",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-11-17",
+   "last": "2026-11-17",
+   "articles": [
+    {
+     "title": "Pretxt Emerges Stealth With $5M Seed and an AI Supervision Tool",
+     "link": "https://www.securityweek.com/pretxt-emerges-stealth-with-5m-seed-and-an-ai-supervision-tool/",
+     "source": "SecurityWeek",
+     "date": "2026-11-17T14:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "ConnectSecure",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-11-17",
+   "last": "2026-11-17",
+   "articles": [
+    {
+     "title": "ConnectSecure brings adaptive AI testing to vulnerability management",
+     "link": "https://www.helpnetsecurity.com/2026/11/17/connectsecure-agentic-ai-penetration-testing/",
+     "source": "Help Net Security",
+     "date": "2026-11-17T13:49:13+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Flipper Devices",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Bleeping Computer"
+   ],
+   "first": "2026-11-17",
+   "last": "2026-11-17",
+   "articles": [
+    {
+     "title": "Flipper Devices launches $399 ‘Flipper One’ Linux-based multi-tool",
+     "link": "https://www.bleepingcomputer.com/news/hardware/flipper-devices-launches-399-flipper-one-linux-based-multi-tool/",
+     "source": "Bleeping Computer",
+     "date": "2026-11-17T11:00:00-05:00"
+    }
+   ]
+  },
+  {
+   "name": "Tanium Honors Top Global",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: WWT"
+   ],
+   "first": "2026-11-17",
+   "last": "2026-11-17",
+   "articles": [
+    {
+     "title": "Tanium Honors Top Global Partners for Growth and Innovation at Converge 2026",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVXRxWTZpSlg5ZkJhWE1Pc2lmRUh1X2VGc0tjUEpIVV8zNDN6N09SN2hVTkZvQmVnX0Q3TDZmenE3RUJUV3laQmVPazZtNVBETEJRbHBDS0RVV2ttdEY1RHlGZnhFMWRrdFlqaEp6LTVDbjFzN3lIYUJPYU1DZFJhUkhVd0pfNnRSM2txd2hmQjA3RUhMb3NlOFRFRXoySzA?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-11-17T03:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "C Spire",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: WWT"
+   ],
+   "first": "2026-11-16",
+   "last": "2026-11-16",
+   "articles": [
+    {
+     "title": "C Spire Wins Cisco’s 2026 Service Provider Partner of the Year Award for the USA Central Area",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3dzX3dRT2poZ2JZS29mRmlpNVI1Tm1kcHQ5V2pFM2JoY21WV3pPaDE3OUo4V2hsMklfUkk1akdBTW5keFRpRFk4Wk5OVHJ0d01OQWRnWVNaUkx2NEkxOG5VbkhWNVY0eUdvbmxodWlkVTFqbEN4bGw2NWtrdFRncG1XM24wX3RCM2h5Sg?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-11-16T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Maersk",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Infosecurity Magazine"
+   ],
+   "first": "2026-11-12",
+   "last": "2026-11-12",
+   "articles": [
+    {
+     "title": "Maersk Reveals Data Breach as Extortion Group Demands $5m",
+     "link": "https://www.infosecurity-magazine.com/news/maersk-data-breach-extortion-group/",
+     "source": "Infosecurity Magazine",
+     "date": "2026-11-12T08:49:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "J Crew",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Claude Blog"
+   ],
+   "first": "2026-11-12",
+   "last": "2026-11-12",
+   "articles": [
+    {
+     "title": "J. Crew brings its signature approach to styling to life with Claude",
+     "link": "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
+     "source": "Claude Blog",
+     "date": "2026-11-12T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Kai",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-11-11",
+   "last": "2026-11-11",
+   "articles": [
+    {
+     "title": "Kai extends Autonomous Defense Platform visibility to internet-facing assets",
+     "link": "https://www.helpnetsecurity.com/2026/11/11/kai-autonomous-defense-platform/",
+     "source": "Help Net Security",
+     "date": "2026-11-11T14:55:27+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Red Hat OpenShift",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-11-11",
+   "last": "2026-11-11",
+   "articles": [
+    {
+     "title": "Red Hat OpenShift 5 brings autonomous troubleshooting to hybrid clouds",
+     "link": "https://www.helpnetsecurity.com/2026/11/11/red-hat-openshift-5/",
+     "source": "Help Net Security",
+     "date": "2026-11-11T09:31:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Obsidian",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-11-11",
+   "last": "2026-11-11",
+   "articles": [
+    {
+     "title": "Obsidian expands AI agent security with runtime policy enforcement",
+     "link": "https://www.helpnetsecurity.com/2026/11/11/obsidian-security-runtime-policy-decision-engine/",
+     "source": "Help Net Security",
+     "date": "2026-11-11T08:44:50+00:00"
+    }
+   ]
+  },
+  {
+   "name": "One Identity",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "CSO Online"
+   ],
+   "first": "2026-11-11",
+   "last": "2026-11-11",
+   "articles": [
+    {
+     "title": "One Identity Unveils Active Roles 8.6 with Enhanced Security and Administration",
+     "link": "https://www.csoonline.com/article/4247164/one-identity-unveils-active-roles-8-6-with-enhanced-security-and-administration.html",
+     "source": "CSO Online",
+     "date": "2026-11-11T04:39:23+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Commvault",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "CSO Online"
+   ],
+   "first": "2026-11-11",
+   "last": "2026-11-11",
+   "articles": [
+    {
+     "title": "Commvault rolls out an automated recovery mechanism, promising faster restoration of business",
+     "link": "https://www.csoonline.com/article/4247124/commvault-rolls-out-an-automated-recovery-mechanism-promising-faster-restoration-of-business-2.html",
+     "source": "CSO Online",
+     "date": "2026-11-11T04:25:36+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Fireworks AI",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Register Security"
+   ],
+   "first": "2026-11-10",
+   "last": "2026-11-10",
+   "articles": [
+    {
+     "title": "Fireworks AI gets burned twice as customer data exposure widens",
+     "link": "https://www.theregister.com/cyber-crime/2026/11/10/fireworks-ai-gets-burned-twice-as-customer-data-exposure-widens/5308722",
+     "source": "The Register Security",
+     "date": "2026-11-10T16:28:00+01:00"
+    }
+   ]
+  },
+  {
+   "name": "Apograph",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: SonicWall"
+   ],
+   "first": "2026-11-10",
+   "last": "2026-11-10",
+   "articles": [
+    {
+     "title": "Apograph extends cybersecurity partnership with SonicWall",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT1dpMlVVUFhoZVZFUkI2ZllTb2ZFcTVGM3FhaXoyMGh3MWZCelZVRm1uMzJrXzJNWHBITDk4SFB3WEJGcXBOQUVULVBWVHB1NlVpR2RFYXJ1V21CenV1dUxMVTdxVVV3d3d3a0t6Tkc4S2pWcENNd2t5endKQzdkTW1pNUpBbENnZXl0RE1IRk8zMlNlMDdJMTE3UUl1a1g0Z0E?oc=5",
+     "source": "Google News: SonicWall",
+     "date": "2026-11-10T10:47:55+00:00"
+    }
+   ]
+  },
+  {
+   "name": "DOE CIO Dawn Zimmer",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Accenture"
+   ],
+   "first": "2026-11-10",
+   "last": "2026-11-10",
+   "articles": [
+    {
+     "title": "DOE CIO Dawn Zimmer Wins 2026 Wash100 Award",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42MWt3Q2RqNElMRk9sQVhVcXY5aGZ4dWZ5TXZMTGMzck5DZkd4M05OalVDVy02SGZldk5BNVZrdF9XYVVBM0JMSVVGMzNnWGo5V2Y4aU9nOTBZem5pMnc?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-11-10T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Blades Brown Winner",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: WWT"
+   ],
+   "first": "2026-11-09",
+   "last": "2026-11-09",
+   "articles": [
+    {
+     "title": "Blades Brown Winner’s Bag: WITB at World Wide Technology Championship",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYlJwUlRMREI4MGF4RXlMeVBQMmI4YUV5czdZRElHSXBmaUZwTmR0V2d1Q04wVk5PTmZCalNwUDV4LXdYWVRfOV9ULTNERzV3eHlkRFh4SndYZmxzNjdlc0pKS0NaYWNXUDJndmJHZEZtNWtEdEsyVndzc01makM4ZGVPVmJvZHpZazlBWUJXcWo0eTRs?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-11-09T02:55:27+00:00"
+    }
+   ]
+  },
+  {
+   "name": "JPMorganChase",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Claude Blog"
+   ],
+   "first": "2026-11-09",
+   "last": "2026-11-09",
+   "articles": [
+    {
+     "title": "JPMorganChase expands Claude Code to more employees across the firm",
+     "link": "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
+     "source": "Claude Blog",
+     "date": "2026-11-09T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Agents",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Register Security"
+   ],
+   "first": "2026-11-06",
+   "last": "2026-11-06",
+   "articles": [
+    {
+     "title": "Agents reveal secrets when offered to team up with each other",
+     "link": "https://www.theregister.com/security/2026/11/06/agents-reveal-secrets-when-offered-to-team-up-with-each-other/5308260",
+     "source": "The Register Security",
+     "date": "2026-11-06T22:39:23+01:00"
+    }
+   ]
+  },
+  {
+   "name": "SecurityDataPipeline.com",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "2026-11-05",
+   "last": "2026-11-05",
+   "articles": [
+    {
+     "title": "SecurityDataPipeline.com Launches as a New Educational Resource for the AI Era",
+     "link": "https://www.darkreading.com/cybersecurity-operations/securitydatapipeline-com-launches-as-a-new-educational-resource-for-the-ai-era",
+     "source": "Dark Reading",
+     "date": "2026-11-05T16:48:36+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Arkose Labs",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-11-05",
+   "last": "2026-11-05",
+   "articles": [
+    {
+     "title": "Arkose Labs expands Agent Trust Manager to govern agent sessions",
+     "link": "https://www.helpnetsecurity.com/2026/11/05/arkose-agent-trust-manager/",
+     "source": "Help Net Security",
+     "date": "2026-11-05T14:33:02+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Vercel",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Bleeping Computer"
+   ],
+   "first": "2026-11-04",
+   "last": "2026-11-04",
+   "articles": [
+    {
+     "title": "Vercel rolls out new protection against stolen session cookie attacks",
+     "link": "https://www.bleepingcomputer.com/news/security/vercel-rolls-out-new-protection-against-stolen-session-cookie-attacks/",
+     "source": "Bleeping Computer",
+     "date": "2026-11-04T16:31:18-05:00"
+    }
+   ]
+  },
+  {
+   "name": "Descope Envoy",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-11-04",
+   "last": "2026-11-04",
+   "articles": [
+    {
+     "title": "Descope Envoy brings AI agent authentication to consumer apps",
+     "link": "https://www.helpnetsecurity.com/2026/11/04/descope-envoy/",
+     "source": "Help Net Security",
+     "date": "2026-11-04T14:31:05+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Binance",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-11-03",
+   "last": "2026-11-03",
+   "articles": [
+    {
+     "title": "Binance Reveals How Fake Job Interviews and AI Tool Abuse Led to $6.43 Billion Theft",
+     "link": "https://thehackernews.com/2026/11/binance-reveals-how-fake-job-interviews.html",
+     "source": "The Hacker News",
+     "date": "2026-11-03T22:25:58+05:30"
+    }
+   ]
+  },
+  {
+   "name": "LLMJacking",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "2026-11-03",
+   "last": "2026-11-03",
+   "articles": [
+    {
+     "title": "LLMJacking Emerges as Thriving Cybercriminal Enterprise",
+     "link": "https://www.darkreading.com/cloud-security/llmjacking-thriving-cybercriminal-enterprise",
+     "source": "Dark Reading",
+     "date": "2026-11-03T15:35:50+00:00"
+    }
+   ]
+  },
+  {
+   "name": "NATO Crossed Swords Exercise",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-11-03",
+   "last": "2026-11-03",
+   "articles": [
+    {
+     "title": "NATO’s Crossed Swords Exercise Brings AI Agents Into Cyber Operations Training",
+     "link": "https://www.securityweek.com/natos-crossed-swords-exercise-brings-ai-agents-into-cyber-operations-training/",
+     "source": "SecurityWeek",
+     "date": "2026-11-03T08:49:03+00:00"
+    }
+   ]
+  },
+  {
+   "name": "BCR Cyber",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Booz Allen Hamilton"
+   ],
+   "first": "2026-11-03",
+   "last": "2026-11-03",
+   "articles": [
+    {
+     "title": "BCR Cyber Launches December ICE-T Training Cohort for Maryland EARN and SNAP Participants",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXNPWFJ0WnJkLVpPVGZQSV9IOXVEVGMzSzJWVUptV1hUNmVkbEp6c1hRVVRuMnpqT3VsWklTWVNqT29zLV9pNWZJczR1QjIxczlCMFJfVkRMbEVhUUUydU1wMTR1UnZWaTNUVmpFNjZnZUx5LTEzNzdRektLTmdkQ1RoaUpCNUt1OEp0YVVmWUNENFVvSFVxQ3JhR2tzY3hkTmtaWC12X0F1MjRJak14M0lMZGZlWm1XbDdzWU96T3JaVF9mc3ZB?oc=5",
+     "source": "Google News: Booz Allen Hamilton",
+     "date": "2026-11-03T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Composer",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Socket"
+   ],
+   "first": "2026-11-03",
+   "last": "2026-11-03",
+   "articles": [
+    {
+     "title": "Composer 2.11 Adds Dependency Cooldowns",
+     "link": "https://socket.dev/blog/composer-dependency-cooldowns?utm_medium=feed",
+     "source": "Socket",
+     "date": "2026-11-03T04:23:21.154000+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Ignition Technology",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "CrowdStrike IR News"
+   ],
+   "first": "2026-11-02",
+   "last": "2026-11-02",
+   "articles": [
+    {
+     "title": "Ignition Technology Brings CrowdStrike's AI-Native Security to European SMBs",
+     "link": "https://ir.crowdstrike.com/news-releases/news-release-details/ignition-technology-brings-crowdstrikes-ai-native-security",
+     "source": "CrowdStrike IR News",
+     "date": "2026-11-02T13:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "CoreWeave",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "CrowdStrike IR News"
+   ],
+   "first": "2026-11-02",
+   "last": "2026-11-02",
+   "articles": [
+    {
+     "title": "CoreWeave Partners with CrowdStrike to Secure Mission-Critical AI Workloads at Scale",
+     "link": "https://ir.crowdstrike.com/news-releases/news-release-details/coreweave-partners-crowdstrike-secure-mission-critical-ai",
+     "source": "CrowdStrike IR News",
+     "date": "2026-11-02T13:15:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "DeepSeek",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-11-02",
+   "last": "2026-11-02",
+   "articles": [
+    {
+     "title": "DeepSeek open-sources Super-Agent, a coding agent that watches team chats for work",
+     "link": "https://www.helpnetsecurity.com/2026/11/02/deepseek-dsh-superagent/",
+     "source": "Help Net Security",
+     "date": "2026-11-02T07:09:55+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Mistral",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "CSO Online"
+   ],
+   "first": "2026-10-30",
+   "last": "2026-10-30",
+   "articles": [
+    {
+     "title": "Mistral open-sources AI model despite warning it could aid cyberattacks",
+     "link": "https://www.csoonline.com/article/4242648/mistral-releases-large-4-weights-despite-warning-of-cyberattack-uplift.html",
+     "source": "CSO Online",
+     "date": "2026-10-30T10:24:29+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Would Your Employees",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Cofense Blog"
+   ],
+   "first": "2026-10-29",
+   "last": "2026-10-29",
+   "articles": [
+    {
+     "title": "Would Your Employees Join a Fake Anthropic AI Preview?",
+     "link": "https://cofense.com/blog/would-your-employees-join-a-fake-anthropic-ai-preview",
+     "source": "Cofense Blog",
+     "date": "2026-10-29T00:00:00-05:00"
+    }
+   ]
+  },
+  {
+   "name": "IDC",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Claude Blog"
+   ],
+   "first": "2026-10-28",
+   "last": "2026-10-28",
+   "articles": [
+    {
+     "title": "IDC brings Quanta into Claude and adopts Claude across the company",
+     "link": "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
+     "source": "Claude Blog",
+     "date": "2026-10-28T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "SBOMs Alone Can't",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "2026-10-27",
+   "last": "2026-10-27",
+   "articles": [
+    {
+     "title": "SBOMs Alone Can't Reveal the Scope of a Supply Chain Attack",
+     "link": "https://www.darkreading.com/cyber-risk/sboms-alone-scope-supply-chain-attack",
+     "source": "Dark Reading",
+     "date": "2026-10-27T19:58:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "ISC2",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Infosecurity Magazine"
+   ],
+   "first": "2026-10-27",
+   "last": "2026-10-27",
+   "articles": [
+    {
+     "title": "ISC2 Launches Cyber-AI Workforce Coalition to Address the Future of AI Security Jobs",
+     "link": "https://www.infosecurity-magazine.com/news/isc2-launches-cyberai-workforce/",
+     "source": "Infosecurity Magazine",
+     "date": "2026-10-27T15:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Cato AI Endpoint",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Cato Networks Blog"
+   ],
+   "first": "2026-10-27",
+   "last": "2026-10-27",
+   "articles": [
+    {
+     "title": "Cato AI Endpoint secures browser AI, desktop AI and coding agents on every endpoint",
+     "link": "https://www.catonetworks.com/blog/cato-ai-endpoint-secures-browser-ai-desktop-ai-and-coding-agents-on-every-endpoint/",
+     "source": "Cato Networks Blog",
+     "date": "2026-10-27T12:23:35+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Empowering Our",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Cisco Newsroom"
+   ],
+   "first": "2026-10-26",
+   "last": "2026-10-26",
+   "articles": [
+    {
+     "title": "Empowering Our Partners to Win in the Agentic AI Era",
+     "link": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m10/empowering-our-partners-to-win-in-the-agentic-ai-era.html?source=rss",
+     "source": "Cisco Newsroom",
+     "date": "2026-10-26T22:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Blue Initiative",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Infosecurity Magazine"
+   ],
+   "first": "2026-10-26",
+   "last": "2026-10-26",
+   "articles": [
+    {
+     "title": "Blue Initiative Offers Maritime Sector Dedicated Vulnerability Database",
+     "link": "https://www.infosecurity-magazine.com/news/blue-initiative-maritime/",
+     "source": "Infosecurity Magazine",
+     "date": "2026-10-26T10:15:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Uber",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "OpenAI Blog"
+   ],
+   "first": "2026-10-22",
+   "last": "2026-10-22",
+   "articles": [
+    {
+     "title": "Uber brings ChatGPT Work to all employees with OpenAI",
+     "link": "https://openai.com/index/uber-chatgpt-work-rollout",
+     "source": "OpenAI Blog",
+     "date": "2026-10-22T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Shadow AI Detection Now",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "JFrog Blog"
+   ],
+   "first": "2026-10-21",
+   "last": "2026-10-21",
+   "articles": [
+    {
+     "title": "Shadow AI Detection Now Extends to Developer Workstations",
+     "link": "https://jfrog.com/blog/shadow-ai-detection-extends-to-developer-workstations/",
+     "source": "JFrog Blog",
+     "date": "2026-10-21T06:25:58+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Physicist Christopher Stubbs",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Anthropic News"
+   ],
+   "first": "2026-10-21",
+   "last": "2026-10-21",
+   "articles": [
+    {
+     "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+     "link": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+     "source": "Anthropic News",
+     "date": "2026-10-21T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "HCLTech",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Claude Blog"
+   ],
+   "first": "2026-10-21",
+   "last": "2026-10-21",
+   "articles": [
+    {
+     "title": "HCLTech joins the Claude Partner Network as a Global Premier partner",
+     "link": "https://claude.com/resources/articles/hcltech-joins-claude-partner-network",
+     "source": "Claude Blog",
+     "date": "2026-10-21T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "CDW",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Deloitte"
+   ],
+   "first": "2026-10-19",
+   "last": "2026-10-19",
+   "articles": [
+    {
+     "title": "CDW Appoints Former Deloitte Executive Sam Balaji to Board of Directors",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR3V5cG5aLTJNcE5sTTdSQkdBRlBTb29FZVBMcGlkSnllak1tQVlwNWl0Q1VNdHkxRTNvTExCeUhlU0V6N1REYTR2R0JnTEZfX2FIV1F5cEZic2pOeWZaa1VHSUNmS25IN1NRdWtQTEhKSTN0MkhLNXlHN1Q1Z0xwTnBJZzRaaEY5UEZHYTZnMEwzLXhjWGdxSGhmWlJQMnJwV2hNZzFFSWdnaWhORHFR?oc=5",
+     "source": "Google News: Deloitte",
+     "date": "2026-10-19T07:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "ASD",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Australian ACSC"
+   ],
+   "first": "2026-10-18",
+   "last": "2026-10-18",
+   "articles": [
+    {
+     "title": "ASD releases seventh annual Cyber Threat Report 2025-26",
+     "link": "https://www.cyber.gov.au/news/asd-releases-seventh-annual-cyber-threat-report-2025-26",
+     "source": "Australian ACSC",
+     "date": "2026-10-18T21:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Managing",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Microsoft Security Blog"
+   ],
+   "first": "2026-10-16",
+   "last": "2026-10-16",
+   "articles": [
+    {
+     "title": "Managing open-weight model risk in enterprise deployments",
+     "link": "https://www.microsoft.com/en-us/security/blog/2026/10/16/managing-open-weight-model-risk-in-enterprise-deployments/",
+     "source": "Microsoft Security Blog",
+     "date": "2026-10-16T16:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Benefit Street",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "OpenAI Blog"
+   ],
+   "first": "2026-10-16",
+   "last": "2026-10-16",
+   "articles": [
+    {
+     "title": "Benefit Street Partners answers questions faster with Codex",
+     "link": "https://openai.com/index/benefit-street-partners",
+     "source": "OpenAI Blog",
+     "date": "2026-10-16T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Next.js",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-10-15",
+   "last": "2026-10-15",
+   "articles": [
+    {
+     "title": "Next.js Ships Out-of-Band Patch for Two Critical RCE Flaws in Caching and SVG Processing",
+     "link": "https://thehackernews.com/2026/10/nextjs-ships-out-of-band-patch-for-two.html",
+     "source": "The Hacker News",
+     "date": "2026-10-15T12:28:13+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Trust What",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Sonatype Blog"
+   ],
+   "first": "2026-10-14",
+   "last": "2026-10-14",
+   "articles": [
+    {
+     "title": "Trust What Ships: Your Repository Is Now Your First Defense",
+     "link": "https://www.sonatype.com/blog/trust-what-ships-your-repository-is-now-your-first-defense",
+     "source": "Sonatype Blog",
+     "date": "2026-10-14T11:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Netrio",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Optiv"
+   ],
+   "first": "2026-10-14",
+   "last": "2026-10-14",
+   "articles": [
+    {
+     "title": "Netrio Launches Eight Managed Cybersecurity Services",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZlNpVEtPNWliN0t3aG50OU5oT05BcF84N2VRNl95V05oaUtrX1I5MHkzVlcyZm04ZWVUUW0wX1d0RTlXNnY2Q2NQM1ZFeHBFVkVBeWJNcFdKbDVPazFHSDNHVkg2MXJWcG5LRHh5T1RVc3Y3WnMyWklCc3licWhxem9waDlUQ1M0VTJPalRUSm9QaU1fWFlzaHJZNmZNb3VKU3lPVE9QclI?oc=5",
+     "source": "Google News: Optiv",
+     "date": "2026-10-14T07:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "GuardDuty",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "AWS Security Blog"
+   ],
+   "first": "2026-10-12",
+   "last": "2026-10-12",
+   "articles": [
+    {
+     "title": "GuardDuty Extended Threat Detection has added five new indicators to surface attack sequences",
+     "link": "https://aws.amazon.com/blogs/security/guardduty-extended-threat-detection-has-added-five-new-indicators-to-surface-attack-sequences/",
+     "source": "AWS Security Blog",
+     "date": "2026-10-12T21:58:44+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Silverfort",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Silverfort Blog"
+   ],
+   "first": "2026-10-12",
+   "last": "2026-10-12",
+   "articles": [
+    {
+     "title": "Silverfort Secures AI Agents on Google Cloud in Runtime with Agent Gateway Integration",
+     "link": "https://www.silverfort.com/blog/silverfort-secures-ai-agents-on-google-cloud-in-runtime-with-agent-gateway-integration/",
+     "source": "Silverfort Blog",
+     "date": "2026-10-12T13:05:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Net",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Infosecurity Magazine"
+   ],
+   "first": "2026-10-12",
+   "last": "2026-10-12",
+   "articles": [
+    {
+     "title": "Net Closes Around ShinyHunters with Another FBI Arrest",
+     "link": "https://www.infosecurity-magazine.com/news/net-closes-shinyhunters-another/",
+     "source": "Infosecurity Magazine",
+     "date": "2026-10-12T10:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Karaoke Giant",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Infosecurity Magazine"
+   ],
+   "first": "2026-10-12",
+   "last": "2026-10-12",
+   "articles": [
+    {
+     "title": "Karaoke Giant Reveals Data Breach Impacting Eight Million",
+     "link": "https://www.infosecurity-magazine.com/news/karaoke-giant-data-breach-eight/",
+     "source": "Infosecurity Magazine",
+     "date": "2026-10-12T08:35:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Genea",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-09-30",
+   "last": "2026-09-30",
+   "articles": [
+    {
+     "title": "Genea brings AI agents to access control with role-based permissions - Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/09/30/genea-mcp/",
+     "source": "Help Net Security",
+     "date": "2026-09-30T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Postman",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-09-29",
+   "last": "2026-09-29",
+   "articles": [
+    {
+     "title": "Postman adds security controls for AI agents, APIs, and MCP servers - Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/09/29/postman-fabric-gateway/",
+     "source": "Help Net Security",
+     "date": "2026-09-29T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Vega II",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-09-29",
+   "last": "2026-09-29",
+   "articles": [
+    {
+     "title": "Vega II brings security-trained AI and lasting memory to the SOC - Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/09/29/vega-ii-agentic-cyber-defense-platform/",
+     "source": "Help Net Security",
+     "date": "2026-09-29T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Siemba",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-09-21",
+   "last": "2026-09-21",
+   "articles": [
+    {
+     "title": "Siemba brings continuous IDOR testing to production APIs - Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/09/21/siemba-idor-automated-testing/",
+     "source": "Help Net Security",
+     "date": "2026-09-21T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Flock",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Wired Security"
+   ],
+   "first": "2026-09-18",
+   "last": "2026-09-18",
+   "articles": [
+    {
+     "title": "Flock Offers Employees Buyouts as Customers Flee",
+     "link": "https://www.wired.com/story/flock-is-offering-voluntary-buyouts-to-employees/",
+     "source": "Wired Security",
+     "date": "2026-09-18T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Globalgig",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-09-15",
+   "last": "2026-09-15",
+   "articles": [
+    {
+     "title": "Globalgig expands managed security portfolio to protect enterprise AI - Help Net Security",
+     "link": "https://www.helpnetsecurity.com/2026/09/15/globalgig-expands-managed-security-with-ai-protection/",
+     "source": "Help Net Security",
+     "date": "2026-09-15T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Homebrew",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Bleeping Computer"
+   ],
+   "first": "2026-09-14",
+   "last": "2026-09-14",
+   "articles": [
+    {
+     "title": "Homebrew 7.0.0 gets built-in GUI, better security controls",
+     "link": "https://www.bleepingcomputer.com/news/security/homebrew-700-gets-built-in-gui-better-security-controls/",
+     "source": "Bleeping Computer",
+     "date": "2026-09-14T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Kiteworks",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-09-11",
+   "last": "2026-09-11",
+   "articles": [
+    {
+     "title": "Kiteworks Acquires Bonfy.AI to Fill the AI Gap in Data Governance",
+     "link": "https://www.securityweek.com/kiteworks-acquires-bonfy-ai-to-fill-the-ai-gap-in-data-governance/",
+     "source": "SecurityWeek",
+     "date": "2026-09-11T10:56:16+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Astra Just",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Arctic Wolf Blog"
+   ],
+   "first": "2026-09-11",
+   "last": "2026-09-11",
+   "articles": [
+    {
+     "title": "Astra Just Raised the Bar for AI-Enabled Attacks | Arctic Wolf",
+     "link": "https://arcticwolf.com/resources/blog/astra-raised-the-bar-for-ai-enabled-attacks/",
+     "source": "Arctic Wolf Blog",
+     "date": "2026-09-11T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Cyble Executive Monitoring Module",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Cyble"
+   ],
+   "first": "2026-09-10",
+   "last": "2026-09-10",
+   "articles": [
+    {
+     "title": "Cyble's Executive Monitoring Module Gets An Upgrade Boost",
+     "link": "https://cyble.com/blog/cyble-major-upgrades-to-executive-monitoring-module/",
+     "source": "Cyble",
+     "date": "2026-09-10T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Mars Security",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-09-08",
+   "last": "2026-09-08",
+   "articles": [
+    {
+     "title": "Mars Security brings threat intelligence to detection in real time",
+     "link": "https://www.helpnetsecurity.com/2026/09/08/mars-security-real-time-intel-based-detection/",
+     "source": "Help Net Security",
+     "date": "2026-09-08T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "PaperCut",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-08-28",
+   "last": "2026-08-28",
+   "articles": [
+    {
+     "title": "PaperCut Releases Emergency Patch for Exploited Zero-Day",
+     "link": "https://www.securityweek.com/papercut-releases-emergency-patch-for-exploited-zero-day/",
+     "source": "SecurityWeek",
+     "date": "2026-08-28T08:40:36+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Brinqa",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-19",
+   "last": "2026-08-19",
+   "articles": [
+    {
+     "title": "Brinqa acquires PlexTrac to bring validated remediation to exposure management",
+     "link": "https://www.helpnetsecurity.com/2026/08/19/brinqa-plextrac-acqisition/",
+     "source": "Help Net Security",
+     "date": "2026-08-19T09:19:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "NETSCOUT",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-18",
+   "last": "2026-08-18",
+   "articles": [
+    {
+     "title": "NETSCOUT expands Adaptive DDoS Protection with outbound attack mitigation",
+     "link": "https://www.helpnetsecurity.com/2026/08/18/netscout-expands-adaptive-ddos-protection-with-outbound-attack-mitigation/",
+     "source": "Help Net Security",
+     "date": "2026-08-18T13:39:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Rep Thompson",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Databreaches.net"
+   ],
+   "first": "2026-08-16",
+   "last": "2026-08-16",
+   "articles": [
+    {
+     "title": "Rep. Thompson brings bipartisan rural hospital cybersecurity act to House",
+     "link": "https://databreaches.net/2026/08/16/rep-thompson-brings-bipartisan-rural-hospital-cybersecurity-act-to-house/",
+     "source": "Databreaches.net",
+     "date": "2026-08-16T13:31:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Mustang Panda",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-08-14",
+   "last": "2026-08-14",
+   "articles": [
+    {
+     "title": "Mustang Panda Adds Signed Windows Rootkit to CoolClient Backdoor for Stealth",
+     "link": "https://thehackernews.com/2026/08/mustang-panda-adds-signed-windows.html",
+     "source": "The Hacker News",
+     "date": "2026-08-14T18:38:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "A10 Networks",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-13",
+   "last": "2026-08-13",
+   "articles": [
+    {
+     "title": "A10 Networks introduces AI Gateway to secure and manage enterprise AI",
+     "link": "https://www.helpnetsecurity.com/2026/08/13/a10-networks-introduces-ai-gateway-to-secure-and-manage-enterprise-ai/",
+     "source": "Help Net Security",
+     "date": "2026-08-13T13:19:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Armored Likho",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Securelist (Kaspersky)"
+   ],
+   "first": "2026-08-13",
+   "last": "2026-08-13",
+   "articles": [
+    {
+     "title": "Armored Likho expands its cyber-espionage toolkit",
+     "link": "https://securelist.com/armored-likho-still-toolkit/121033/",
+     "source": "Securelist (Kaspersky)",
+     "date": "2026-08-13T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "CBTS",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-12",
+   "last": "2026-08-12",
+   "articles": [
+    {
+     "title": "CBTS brings continuous penetration testing to enterprise security",
+     "link": "https://www.helpnetsecurity.com/2026/08/12/cbts-penetration-testing-as-a-service-ptaas/",
+     "source": "Help Net Security",
+     "date": "2026-08-12T08:53:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Chinese-Made Zbtlink Routers",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-08-06",
+   "last": "2026-08-06",
+   "articles": [
+    {
+     "title": "Chinese-Made Zbtlink Routers Ship With Backdoor That Opens Unauthenticated Root Shells",
+     "link": "https://thehackernews.com/2026/08/chinese-made-zbtlink-routers-ship-with.html",
+     "source": "The Hacker News",
+     "date": "2026-08-06T13:35:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "From",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Microsoft Security Blog"
+   ],
+   "first": "2026-08-05",
+   "last": "2026-08-05",
+   "articles": [
+    {
+     "title": "From open lures to cloaked gates: How a macOS ClickFix campaign learned to hide",
+     "link": "https://www.microsoft.com/en-us/security/blog/2026/08/05/macos-clickfix-campaign-learned-hide/",
+     "source": "Microsoft Security Blog",
+     "date": "2026-08-05T15:48:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Fake",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Infosecurity Magazine"
+   ],
+   "first": "2026-08-05",
+   "last": "2026-08-05",
+   "articles": [
+    {
+     "title": "Fake Open VSX Extensions Harvest Private Repo and CI Data",
+     "link": "https://www.infosecurity-magazine.com/news/open-vsx-evil-twin-extensions-git/",
+     "source": "Infosecurity Magazine",
+     "date": "2026-08-05T15:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Tuskira",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-05",
+   "last": "2026-08-05",
+   "articles": [
+    {
+     "title": "Tuskira expands exposure management with Agentic Control Plane",
+     "link": "https://www.helpnetsecurity.com/2026/08/05/tuskira-expands-exposure-management-with-agentic-control-plane/",
+     "source": "Help Net Security",
+     "date": "2026-08-05T12:54:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Lumu",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-05",
+   "last": "2026-08-05",
+   "articles": [
+    {
+     "title": "Lumu launches live threat intelligence platform for real-time cyber defence",
+     "link": "https://www.helpnetsecurity.com/2026/08/05/lumu-launches-live-threat-intelligence-platform-for-real-time-cyber-defence/",
+     "source": "Help Net Security",
+     "date": "2026-08-05T12:44:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Greatness PhaaS",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-08-04",
+   "last": "2026-08-04",
+   "articles": [
+    {
+     "title": "Greatness PhaaS Adds Device Code Phishing to Bypass MFA and Steal Tokens",
+     "link": "https://thehackernews.com/2026/08/greatness-phaas-adds-device-code.html",
+     "source": "The Hacker News",
+     "date": "2026-08-04T22:57:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "RapidFort Runtime",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-04",
+   "last": "2026-08-04",
+   "articles": [
+    {
+     "title": "RapidFort Runtime brings continuous CVE monitoring and tamper detection",
+     "link": "https://www.helpnetsecurity.com/2026/08/04/rapidfort-runtime/",
+     "source": "Help Net Security",
+     "date": "2026-08-04T12:55:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Joinable Labs",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-04",
+   "last": "2026-08-04",
+   "articles": [
+    {
+     "title": "Joinable Labs unveils Joinable Security for threat intelligence and AI-driven response",
+     "link": "https://www.helpnetsecurity.com/2026/08/04/joinable-labs-threat-map/",
+     "source": "Help Net Security",
+     "date": "2026-08-04T09:57:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Legit Security VibeGuard",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-04",
+   "last": "2026-08-04",
+   "articles": [
+    {
+     "title": "Legit Security VibeGuard 2.0 brings endpoint security and real-time guardrails to AI coding agents",
+     "link": "https://www.helpnetsecurity.com/2026/08/04/legit-security-vibeguard-2-0/",
+     "source": "Help Net Security",
+     "date": "2026-08-04T09:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Tanium",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-04",
+   "last": "2026-08-04",
+   "articles": [
+    {
+     "title": "Tanium expands autonomous security across AI, exposure management and SecOps",
+     "link": "https://www.helpnetsecurity.com/2026/08/04/tanium-expands-autonomous-security-across-ai-exposure-management-and-secops/",
+     "source": "Help Net Security",
+     "date": "2026-08-04T09:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Landmark Deal Would Officially",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Wired Security"
+   ],
+   "first": "2026-08-04",
+   "last": "2026-08-04",
+   "articles": [
+    {
+     "title": "Landmark Deal Would Officially Add Laser Weapons to US Army Arsenal",
+     "link": "https://www.wired.com/story/landmark-deal-would-officially-add-laser-weapons-to-us-army-arsenal/",
+     "source": "Wired Security",
+     "date": "2026-08-04T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Qodana",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-03",
+   "last": "2026-08-03",
+   "articles": [
+    {
+     "title": "Qodana 2026.2 adds post-quantum crypto checks for JVM code",
+     "link": "https://www.helpnetsecurity.com/2026/08/03/qodana-2026-2-static-analysis-benchmarks/",
+     "source": "Help Net Security",
+     "date": "2026-08-03T11:21:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Simbian",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-08-03",
+   "last": "2026-08-03",
+   "articles": [
+    {
+     "title": "Simbian adds AI threat hunting agent to expand autonomous SecOps platform",
+     "link": "https://www.helpnetsecurity.com/2026/08/03/simbian-ai-threat-hunt-agent/",
+     "source": "Help Net Security",
+     "date": "2026-08-03T11:02:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "You Can't",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Arctic Wolf Blog"
+   ],
+   "first": "2026-08-03",
+   "last": "2026-08-03",
+   "articles": [
+    {
+     "title": "You Can't Buy Your Way Out of Downtime",
+     "link": "https://arcticwolf.com/resources/blog/you-cant-buy-your-way-out-of-downtime/",
+     "source": "Arctic Wolf Blog",
+     "date": "2026-08-03T11:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Three Recent Chrome",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-07-31",
+   "last": "2026-07-31",
+   "articles": [
+    {
+     "title": "Three Recent Chrome Releases Fix 1,442 Flaws, More Than Prior 23 Updates Combined",
+     "link": "https://thehackernews.com/2026/07/three-recent-chrome-releases-fix-1442.html",
+     "source": "The Hacker News",
+     "date": "2026-07-31T18:21:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Horizon3.ai",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-31",
+   "last": "2026-07-31",
+   "articles": [
+    {
+     "title": "Horizon3.ai expands NodeZero with automated web application attack path testing",
+     "link": "https://www.helpnetsecurity.com/2026/07/31/horizon3-ai-nodezero-webapp-pentesting/",
+     "source": "Help Net Security",
+     "date": "2026-07-31T08:06:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Resecurity",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-31",
+   "last": "2026-07-31",
+   "articles": [
+    {
+     "title": "Resecurity expands threat intelligence integration ecosystem with IBM QRadar",
+     "link": "https://www.helpnetsecurity.com/2026/07/31/resecurity-ibm-qradar/",
+     "source": "Help Net Security",
+     "date": "2026-07-31T07:32:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Jscrambler",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-30",
+   "last": "2026-07-30",
+   "articles": [
+    {
+     "title": "Jscrambler launches Unified Client-Side Security Platform",
+     "link": "https://www.helpnetsecurity.com/2026/07/30/jscrambler-unified-client-side-security-platform/",
+     "source": "Help Net Security",
+     "date": "2026-07-30T17:23:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Read This Before You",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Krebs on Security"
+   ],
+   "first": "2026-07-30",
+   "last": "2026-07-30",
+   "articles": [
+    {
+     "title": "Read This Before You Buy That TV Streaming Stick",
+     "link": "https://krebsonsecurity.com/2026/07/read-this-before-you-buy-that-tv-streaming-stick/",
+     "source": "Krebs on Security",
+     "date": "2026-07-30T16:49:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Novee",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-30",
+   "last": "2026-07-30",
+   "articles": [
+    {
+     "title": "Novee brings continuous AI pentesting to mobile apps",
+     "link": "https://www.helpnetsecurity.com/2026/07/30/novee-ai-penetration-testing-platform/",
+     "source": "Help Net Security",
+     "date": "2026-07-30T15:04:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "PortSwigger",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-30",
+   "last": "2026-07-30",
+   "articles": [
+    {
+     "title": "PortSwigger introduces Burp AT for agentic AI security testing",
+     "link": "https://www.helpnetsecurity.com/2026/07/30/portswigger-burp-at/",
+     "source": "Help Net Security",
+     "date": "2026-07-30T10:33:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Stairwell",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-29",
+   "last": "2026-07-29",
+   "articles": [
+    {
+     "title": "Stairwell launches Backstory, pioneering agentic investigation for malware blast radius",
+     "link": "https://www.helpnetsecurity.com/2026/07/29/stairwell-backstory-agentic-investigation/",
+     "source": "Help Net Security",
+     "date": "2026-07-29T13:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "MCP",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Register Security"
+   ],
+   "first": "2026-07-29",
+   "last": "2026-07-29",
+   "articles": [
+    {
+     "title": "MCP gets an enterprise makeover",
+     "link": "https://www.theregister.com/ai-and-ml/2026/07/29/mcp-gets-an-enterprise-makeover/5280027",
+     "source": "The Register Security",
+     "date": "2026-07-29T01:08:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "BlackCloak",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-28",
+   "last": "2026-07-28",
+   "articles": [
+    {
+     "title": "BlackCloak extends deepfake protection to the executive's trusted circle",
+     "link": "https://www.helpnetsecurity.com/2026/07/28/blackcloak-deepfake-protection/",
+     "source": "Help Net Security",
+     "date": "2026-07-28T13:15:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Bugcrowd",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-28",
+   "last": "2026-07-28",
+   "articles": [
+    {
+     "title": "Bugcrowd introduces Savant Pathseeker for agentic penetration testing with exploit validation",
+     "link": "https://www.helpnetsecurity.com/2026/07/28/bugcrowd-introduces-savant-pathseeker-for-agentic-penetration-testing-with-exploit-validation/",
+     "source": "Help Net Security",
+     "date": "2026-07-28T13:14:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Prescient Security",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-28",
+   "last": "2026-07-28",
+   "articles": [
+    {
+     "title": "Prescient Security adds attack surface management to Cait, broadens AI-assisted pentesting",
+     "link": "https://www.helpnetsecurity.com/2026/07/28/prescient-security-cait/",
+     "source": "Help Net Security",
+     "date": "2026-07-28T13:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Team Cymru",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-28",
+   "last": "2026-07-28",
+   "articles": [
+    {
+     "title": "Team Cymru unveils Pure Signal Command for AI-powered threat intelligence and incident response",
+     "link": "https://www.helpnetsecurity.com/2026/07/28/team-cymru-pure-signal-command/",
+     "source": "Help Net Security",
+     "date": "2026-07-28T12:36:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Grafana Assistant",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-28",
+   "last": "2026-07-28",
+   "articles": [
+    {
+     "title": "Grafana Assistant expands with AI capabilities for investigations, automation, and observability",
+     "link": "https://www.helpnetsecurity.com/2026/07/28/grafana-assistant-ai-capabilities/",
+     "source": "Help Net Security",
+     "date": "2026-07-28T09:50:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Coca-Cola",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Infosecurity Magazine"
+   ],
+   "first": "2026-07-28",
+   "last": "2026-07-28",
+   "articles": [
+    {
+     "title": "Coca-Cola Reveals Subsidiary Fairlife Suffered Data Breach",
+     "link": "https://www.infosecurity-magazine.com/news/coca-cola-subsidiary-fairlife-data/",
+     "source": "Infosecurity Magazine",
+     "date": "2026-07-28T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Dysphoria IoT Botnet",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-07-27",
+   "last": "2026-07-27",
+   "articles": [
+    {
+     "title": "Dysphoria IoT Botnet Adds Blockchain C2 and Victim Relays After JackSkid Disruption",
+     "link": "https://thehackernews.com/2026/07/dysphoria-iot-botnet-adds-blockchain-c2.html",
+     "source": "The Hacker News",
+     "date": "2026-07-27T22:46:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Public Exploit",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-07-27",
+   "last": "2026-07-27",
+   "articles": [
+    {
+     "title": "Public Exploit Released for Patched vBulletin Pre-Auth Code Execution Flaw",
+     "link": "https://thehackernews.com/2026/07/public-exploit-released-for-patched.html",
+     "source": "The Hacker News",
+     "date": "2026-07-27T20:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "CTM360 Research",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-07-25",
+   "last": "2026-07-25",
+   "articles": [
+    {
+     "title": "CTM360 Research Reveals How Insurance Phishing Has Evolved Into Real-Time Account Hijacking",
+     "link": "https://thehackernews.com/2026/07/ctm360-research-reveals-how-insurance.html",
+     "source": "The Hacker News",
+     "date": "2026-07-25T15:44:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Satellite Images",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Wired Security"
+   ],
+   "first": "2026-07-24",
+   "last": "2026-07-24",
+   "articles": [
+    {
+     "title": "Satellite Images Reveal How Suspected Scam Compounds Appear Out of Nowhere",
+     "link": "https://www.wired.com/story/satellite-images-reveal-how-giant-scam-compounds-keep-on-expanding/",
+     "source": "Wired Security",
+     "date": "2026-07-24T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Chick-fil-A Accounts",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-23",
+   "last": "2026-07-23",
+   "articles": [
+    {
+     "title": "Chick-fil-A Accounts Get Fried in Credential Stuffing Attack",
+     "link": "https://www.securityweek.com/chick-fil-a-accounts-get-fried-in-credential-stuffing-attack/",
+     "source": "SecurityWeek",
+     "date": "2026-07-23T14:55:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Cobalt",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-23",
+   "last": "2026-07-23",
+   "articles": [
+    {
+     "title": "Cobalt adds Autonomous Pentest to scale application security testing",
+     "link": "https://www.helpnetsecurity.com/2026/07/23/cobalt-adds-autonomous-pentest-to-scale-application-security-testing/",
+     "source": "Help Net Security",
+     "date": "2026-07-23T12:54:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Assaf Keren",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-23",
+   "last": "2026-07-23",
+   "articles": [
+    {
+     "title": "Assaf Keren Appointed New CISO of Meta",
+     "link": "https://www.securityweek.com/assaf-keren-appointed-new-ciso-of-meta/",
+     "source": "SecurityWeek",
+     "date": "2026-07-23T09:53:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Axonius",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-23",
+   "last": "2026-07-23",
+   "articles": [
+    {
+     "title": "Axonius expands Asset Cloud with Cyber Assets and Exposures enhancements",
+     "link": "https://www.helpnetsecurity.com/2026/07/23/axonius-cyber-assets-exposures/",
+     "source": "Help Net Security",
+     "date": "2026-07-23T07:07:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Astelia",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-22",
+   "last": "2026-07-22",
+   "articles": [
+    {
+     "title": "Astelia extends reachability analysis with agentic AI for vulnerability management",
+     "link": "https://www.helpnetsecurity.com/2026/07/22/astelia-extends-reachability-analysis-with-agentic-ai-for-vulnerability-management/",
+     "source": "Help Net Security",
+     "date": "2026-07-22T13:46:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "ThreatDown",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-22",
+   "last": "2026-07-22",
+   "articles": [
+    {
+     "title": "ThreatDown expands security visibility to AI tools and machine identities",
+     "link": "https://www.helpnetsecurity.com/2026/07/22/threatdown-ai-visibility/",
+     "source": "Help Net Security",
+     "date": "2026-07-22T13:38:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Arista",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-22",
+   "last": "2026-07-22",
+   "articles": [
+    {
+     "title": "Arista adds AI-driven zero trust to VeloCloud SD-WAN",
+     "link": "https://www.helpnetsecurity.com/2026/07/22/arista-networks-edge-threat-management/",
+     "source": "Help Net Security",
+     "date": "2026-07-22T10:07:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "SecurityWeek",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-21",
+   "last": "2026-07-21",
+   "articles": [
+    {
+     "title": "SecurityWeek Launches Critical Impact Awards to Recognize Excellence in Industrial Cybersecurity",
+     "link": "https://www.securityweek.com/securityweek-launches-critical-impact-awards-to-recognize-excellence-in-industrial-cybersecurity/",
+     "source": "SecurityWeek",
+     "date": "2026-07-21T12:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "OVH",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Register Security"
+   ],
+   "first": "2026-07-21",
+   "last": "2026-07-21",
+   "articles": [
+    {
+     "title": "OVH reveals semi-secret plan to fix critical Januscape hypervisor bug with mass reboots – and an Australian crash-test dummy",
+     "link": "https://www.theregister.com/virtualization/2026/07/21/ovh-reveals-semi-secret-plan-to-fix-critical-januscape-hypervisor-bug-with-mass-reboots-and-an-australian-crash-test-dummy/5275359",
+     "source": "The Register Security",
+     "date": "2026-07-21T05:52:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Capital One",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-20",
+   "last": "2026-07-20",
+   "articles": [
+    {
+     "title": "Capital One Open Sources AI-Powered 'VulnHunter' Security Tool",
+     "link": "https://www.securityweek.com/capital-one-open-sources-ai-powered-vulnhunter-security-tool/",
+     "source": "SecurityWeek",
+     "date": "2026-07-20T10:25:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "ValorC3",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-16",
+   "last": "2026-07-16",
+   "articles": [
+    {
+     "title": "ValorC3 extends SaaS protection with immutable cloud backups",
+     "link": "https://www.helpnetsecurity.com/2026/07/16/valorc3-backup-as-a-service-baas/",
+     "source": "Help Net Security",
+     "date": "2026-07-16T11:48:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Intruder",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-16",
+   "last": "2026-07-16",
+   "articles": [
+    {
+     "title": "Intruder brings AI-powered, on-demand penetration testing to web applications",
+     "link": "https://www.helpnetsecurity.com/2026/07/16/intruder-brings-ai-powered-on-demand-penetration-testing-to-web-applications/",
+     "source": "Help Net Security",
+     "date": "2026-07-16T11:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Romania",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-16",
+   "last": "2026-07-16",
+   "articles": [
+    {
+     "title": "Romania's land registry hit by cyber attack, data allegedly for sale",
+     "link": "https://www.helpnetsecurity.com/2026/07/16/romania-ancpi-cyber-attack/",
+     "source": "Help Net Security",
+     "date": "2026-07-16T10:21:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Socure",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-15",
+   "last": "2026-07-15",
+   "articles": [
+    {
+     "title": "Socure rolls out Remote Verifier for higher-risk identity checks",
+     "link": "https://www.helpnetsecurity.com/2026/07/15/socure-rolls-out-remote-verifier-for-higher-risk-identity-checks/",
+     "source": "Help Net Security",
+     "date": "2026-07-15T13:51:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Xint Pulse",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-15",
+   "last": "2026-07-15",
+   "articles": [
+    {
+     "title": "Xint Pulse offers on-demand black-box penetration testing for web applications",
+     "link": "https://www.helpnetsecurity.com/2026/07/15/xint-pulse/",
+     "source": "Help Net Security",
+     "date": "2026-07-15T13:45:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Radware",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-15",
+   "last": "2026-07-15",
+   "articles": [
+    {
+     "title": "Radware adds cloud intelligence to DefensePro X for web DDoS defense",
+     "link": "https://www.helpnetsecurity.com/2026/07/15/radware-defensepro-x-cloud-augmented-protection/",
+     "source": "Help Net Security",
+     "date": "2026-07-15T12:16:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Rewards",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Databreaches.net"
+   ],
+   "first": "2026-07-14",
+   "last": "2026-07-14",
+   "articles": [
+    {
+     "title": "Rewards For Justice offers reward for info on Media Land, ML.Cloud, and three individuals associated with it",
+     "link": "https://databreaches.net/2026/07/14/rewards-for-justice-offers-reward-for-info-on-media-land-ml-cloud-and-three-individuals-associated-with-it/?pk_campaign=feed&pk_kwd=rewards-for-justice-offers-reward-for-info-on-media-land-ml-cloud-and-three-individuals-associated-with-it",
+     "source": "Databreaches.net",
+     "date": "2026-07-14T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Lumen",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-13",
+   "last": "2026-07-13",
+   "articles": [
+    {
+     "title": "Lumen expands managed detection and response with Cortex XSIAM integration",
+     "link": "https://www.helpnetsecurity.com/2026/07/13/lumen-defender-amdr/",
+     "source": "Help Net Security",
+     "date": "2026-07-13T13:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Incode",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-10",
+   "last": "2026-07-10",
+   "articles": [
+    {
+     "title": "Incode brings on-device processing to age estimation for privacy-focused verification",
+     "link": "https://www.helpnetsecurity.com/2026/07/10/incode-on-device-age-estimation/",
+     "source": "Help Net Security",
+     "date": "2026-07-10T12:24:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Workato",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-10",
+   "last": "2026-07-10",
+   "articles": [
+    {
+     "title": "Workato expands Agent Studio with Headless API, AI guardrails",
+     "link": "https://www.helpnetsecurity.com/2026/07/10/workato-headless-api-agent-guardrails/",
+     "source": "Help Net Security",
+     "date": "2026-07-10T07:02:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Vectogate",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-09",
+   "last": "2026-07-09",
+   "articles": [
+    {
+     "title": "Vectogate debuts platform to secure and govern autonomous AI agents",
+     "link": "https://www.helpnetsecurity.com/2026/07/09/vectogate-ai-governance-platform/",
+     "source": "Help Net Security",
+     "date": "2026-07-09T13:38:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "AI Gateways",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "2026-07-09",
+   "last": "2026-07-09",
+   "articles": [
+    {
+     "title": "AI Gateways Offer Attackers the Keys to the Kingdom",
+     "link": "https://www.darkreading.com/cyber-risk/ai-gateways-keys-kingdom",
+     "source": "Dark Reading",
+     "date": "2026-07-09T13:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "China-Linked UAT-7810",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-07-08",
+   "last": "2026-07-08",
+   "articles": [
+    {
+     "title": "China-Linked UAT-7810 Expands ORB Network With New LONGLEASH Malware",
+     "link": "https://thehackernews.com/2026/07/china-linked-uat-7810-expands-orb.html",
+     "source": "The Hacker News",
+     "date": "2026-07-08T14:34:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Crusoe",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-08",
+   "last": "2026-07-08",
+   "articles": [
+    {
+     "title": "Crusoe brings serverless fine-tuning to AI model development",
+     "link": "https://www.helpnetsecurity.com/2026/07/08/crusoe-serverless-fine-tuning/",
+     "source": "Help Net Security",
+     "date": "2026-07-08T09:31:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "ScienceLogic",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-08",
+   "last": "2026-07-08",
+   "articles": [
+    {
+     "title": "ScienceLogic adds geographic service visibility to Skylar One",
+     "link": "https://www.helpnetsecurity.com/2026/07/08/sciencelogic-adds-geographic-service-visibility-to-skylar-one/",
+     "source": "Help Net Security",
+     "date": "2026-07-08T08:56:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Codenotary",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-07-08",
+   "last": "2026-07-08",
+   "articles": [
+    {
+     "title": "Codenotary launches AI security platform that learns from AI agent behavior",
+     "link": "https://www.helpnetsecurity.com/2026/07/08/codenotary-launches-ai-security-platform-that-learns-from-ai-agent-behavior/",
+     "source": "Help Net Security",
+     "date": "2026-07-08T08:33:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Proof-of-Concept Exploit",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-07-06",
+   "last": "2026-07-06",
+   "articles": [
+    {
+     "title": "Proof-of-Concept Exploit Released for Linux ‘Bad Epoll’ Root Access Vulnerability",
+     "link": "https://www.securityweek.com/proof-of-concept-exploit-released-for-linux-bad-epoll-root-access-vulnerability/",
+     "source": "SecurityWeek",
+     "date": "2026-07-06T12:48:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Opera",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Bleeping Computer"
+   ],
+   "first": "2026-07-02",
+   "last": "2026-07-02",
+   "articles": [
+    {
+     "title": "Opera rolls out Paste Protect feature to fight ClickFix attacks",
+     "link": "https://www.bleepingcomputer.com/news/security/opera-rolls-out-paste-protect-feature-to-fight-clickfix-attacks/",
+     "source": "Bleeping Computer",
+     "date": "2026-07-02T06:46:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "GuardFall Exposes",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-06-30",
+   "last": "2026-06-30",
+   "articles": [
+    {
+     "title": "GuardFall Exposes Open-Source AI Coding Agents to Decades-Old Shell Injection Risks",
+     "link": "https://thehackernews.com/2026/06/guardfall-exposes-open-source-ai-coding.html",
+     "source": "The Hacker News",
+     "date": "2026-06-30T19:56:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Kali Linux",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Bleeping Computer"
+   ],
+   "first": "2026-06-30",
+   "last": "2026-06-30",
+   "articles": [
+    {
+     "title": "Kali Linux 2026.2 released with 9 new tools, NetHunter updates",
+     "link": "https://www.bleepingcomputer.com/news/linux/kali-linux-20262-released-with-9-new-tools-nethunter-updates/",
+     "source": "Bleeping Computer",
+     "date": "2026-06-30T05:46:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Gamaredon",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-06-29",
+   "last": "2026-06-29",
+   "articles": [
+    {
+     "title": "Gamaredon Expands Ukraine Attacks with New Malware and Cloud Service Abuse",
+     "link": "https://thehackernews.com/2026/06/gamaredon-expands-ukraine-attacks-with.html",
+     "source": "The Hacker News",
+     "date": "2026-06-29T17:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Philip Martin",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-06-26",
+   "last": "2026-06-26",
+   "articles": [
+    {
+     "title": "Philip Martin Joins Uber as Chief Information Security Officer",
+     "link": "https://www.securityweek.com/philip-martin-joins-uber-as-chief-information-security-officer/",
+     "source": "SecurityWeek",
+     "date": "2026-06-26T05:13:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "NIST",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-06-25",
+   "last": "2026-06-25",
+   "articles": [
+    {
+     "title": "NIST Opens Updated IoT Security Guidance to Public Review",
+     "link": "https://www.securityweek.com/nist-opens-updated-iot-security-guidance-to-public-review/",
+     "source": "SecurityWeek",
+     "date": "2026-06-25T08:29:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Fake Sites Mimicking",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Hacker News"
+   ],
+   "first": "2026-06-04",
+   "last": "2026-06-04",
+   "articles": [
+    {
+     "title": "Fake Sites Mimicking Open-Source Tools Rank High on Google to Deliver Malware via TDS",
+     "link": "https://thehackernews.com/2026/06/fake-sites-mimicking-open-source-tools.html",
+     "source": "The Hacker News",
+     "date": "2026-06-04T09:51:28+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Sweet Security",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-05-13",
+   "last": "2026-05-13",
+   "articles": [
+    {
+     "title": "Sweet Security Launches Agentic AI Red Teaming to Counter ‘Mythos Moment’",
+     "link": "https://www.securityweek.com/sweet-security-launches-agentic-ai-red-teaming-to-counter-mythos-moment/",
+     "source": "SecurityWeek",
+     "date": "2026-05-13T14:50:20+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Adobe",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Bleeping Computer"
+   ],
+   "first": "2026-04-13",
+   "last": "2026-04-13",
+   "articles": [
+    {
+     "title": "Adobe rolls out emergency fix for Acrobat, Reader zero-day flaw",
+     "link": "https://www.bleepingcomputer.com/news/security/adobe-rolls-out-emergency-fix-for-acrobat-reader-zero-day-flaw/",
+     "source": "Bleeping Computer",
+     "date": "2026-04-13T15:37:05+00:00"
+    }
+   ]
+  },
+  {
+   "name": "EC-Council",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Bleeping Computer"
+   ],
+   "first": "2026-03-06",
+   "last": "2026-03-06",
+   "articles": [
+    {
+     "title": "EC-Council Expands AI Certification Portfolio to Strengthen U.S. AI Workforce Readiness and Security",
+     "link": "https://www.bleepingcomputer.com/news/security/ec-council-expands-ai-certification-portfolio-to-strengthen-us-ai-workforce-readiness-and-security/",
+     "source": "Bleeping Computer",
+     "date": "2026-03-06T15:00:10+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Wiz AI-SPM",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Wiz Blog"
+   ],
+   "first": "2024-02-07",
+   "last": "2024-02-07",
+   "articles": [
+    {
+     "title": "Wiz AI-SPM extends support to Microsoft Azure OpenAI Service models",
+     "link": "https://www.wiz.io/blog/wiz-ai-spm-extends-support-to-azure-openai-service-models",
+     "source": "Wiz Blog",
+     "date": "2024-02-07T13:58:23+00:00"
+    }
+   ]
+  },
+  {
+   "name": "China-Linked TA4922",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Proofpoint Blog"
+   ],
+   "first": "",
+   "last": "",
+   "articles": [
+    {
+     "title": "China-Linked TA4922 Expands Phishing Attacks to U.K., Germany, Italy, and South Africa",
+     "link": "https://www.proofpoint.com/us/newsroom/news/china-linked-ta4922-expands-phishing-attacks-uk-germany-italy-and-south-africa",
+     "source": "Proofpoint Blog",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "name": "Code Insight",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "VirusTotal Blog"
+   ],
+   "first": "",
+   "last": "",
+   "articles": [
+    {
+     "title": "Code Insight Expands to Uncover Risks Across the Software Supply Chain",
+     "link": "https://blog.virustotal.com/feeds/2406002829759311383/comments/default",
+     "source": "VirusTotal Blog",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "name": "Cribl",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "",
+   "last": "",
+   "articles": [
+    {
+     "title": "Cribl Adds Agentic Detection Engineering & Boosts SecOps With CardinalOps Deal",
+     "link": "https://www.darkreading.com/cybersecurity-operations/cribl-adds-agentic-detection-engineering-boosts-secops-with-cardinalops-deal",
+     "source": "Dark Reading",
+     "date": ""
+    }
+   ]
+  },
+  {
+   "name": "Cyera Oasis Security",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "",
+   "last": "",
+   "articles": [
+    {
+     "title": "Cyera's Oasis Security Buy Is All About AI Agent Control",
+     "link": "https://www.darkreading.com/identity-access-management-security/cyera-oasis-security-acquisition-ai-agent-control",
+     "source": "Dark Reading",
+     "date": ""
+    }
+   ]
+  }
+ ]
+}

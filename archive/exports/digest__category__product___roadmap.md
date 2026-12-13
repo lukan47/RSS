@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-13 21:22 PHT
+# CI Overwatch digest: 2026-12-14 01:08 PHT
 73 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
 ## Product & Roadmap (73)
@@ -2902,6 +2902,9 @@ Attackers are already moving at machine speed inside the cloud control plane. Wi
 
 Wiz Cloud Remediation is generally available today across all major clouds. Check out the documentation (login required) to get started, or request a demo.
 
+### [3M Expands Collaboration With AWS To Scale Enterprise AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUViNlE4YmdGSDQ2OExqOEhSWVF4Y3NFSmsxUmttVl9oQzV6cGJMQm9fTnc5S1k1Z2pBQzlnTVVGZXREcGJGMFlxMm5HUjhmcXdZbGRGbXI0UzVCdDctVjB3Z1FMNnBjSnVzeUlzdUtjRkp5X0NPV1V1THNhNGdESFZKSHZzYzA?oc=5)
+2026-12-04 · Google News: NCC Group · NCC Group
+
 ### [AWS Announces New Continuum Capabilities to Boost AI Security](https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent)
 2026-12-03 · Dark Reading
 
@@ -4534,11 +4537,11 @@ AgentSense is available as part of Cato AI Security for Users and Local Agents. 
 
 The post Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Execute appeared first on Cato Networks.
 
-### [SonicWall introduces AI-driven firewall assessment tool](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkFyRlFnR2pnUVc4UXFMOXNyeWZfYlZnaGpVeFR4YTY0YllveHFMM0p5R3NOZHJtS2hSeU9qZ1Z5ejNidTJjRjFwY0tVTVgyQ1RtY3RZbExVWmptaEV2a0xZN1B5c0o5eXhvRXFVeE94UzN1LWhTOWx6ZDUzU1lyV0s3MDVQODhRaG9ka2VvSWM?oc=5)
-2026-11-17 · Google News: SonicWall · SonicWall
-
 ### [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales)
 2026-11-17 · OpenAI Blog
+
+### [SonicWall introduces AI-driven firewall assessment tool](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkFyRlFnR2pnUVc4UXFMOXNyeWZfYlZnaGpVeFR4YTY0YllveHFMM0p5R3NOZHJtS2hSeU9qZ1Z5ejNidTJjRjFwY0tVTVgyQ1RtY3RZbExVWmptaEV2a0xZN1B5c0o5eXhvRXFVeE94UzN1LWhTOWx6ZDUzU1lyV0s3MDVQODhRaG9ka2VvSWM?oc=5)
+2026-11-17 · Google News: SonicWall · SonicWall
 
 ### [Introducing OpenAI for Chile](https://openai.com/index/introducing-openai-for-chile)
 2026-11-17 · OpenAI Blog
@@ -4715,7 +4718,4 @@ November 15, 2026
 Ep 111
 
 Dave Bittner is joined by guests ⁠Lauren Zabierek⁠ and ⁠Bob Lord⁠, co-founders of the ⁠Software Safety Institute⁠. Lauren and Bob discuss the launch of the Software Safety Institute, the work behind its creation, and the push for greater accountability among software manufacturers. Join Dave, Lauren and Bob to learn why insecure software creates preventable harm and why the answer requires more than asking users to patch faster. Drawing on automotive safety, their work on CISA’s Secure by Design initiative, market incentives, public education, and regulation, they describe how SSI hopes to make software safety visible and measurable.
-
-### [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet)
-2026-11-13 · OpenAI Blog
 

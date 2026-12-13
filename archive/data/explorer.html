@@ -206,7 +206,7 @@
 </style>
 </head>
 <body>
-<nav class="sidenav" aria-label="CI Overwatch pages"><a href="../../" title="Today's stories by category or vendor"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h5v5H2zM9 2h5v5H9zM2 9h5v5H2zM9 9h5v5H9z"/></svg><span>Dashboard</span></a><a href="explorer.html" title="Browse every stored article, then export" aria-current="page"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3.5h12M2 8h12M2 12.5h8"/></svg><span>All articles</span></a><a href="sources.html" title="Which feeds work, which are failing or stale"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h3l2-5 3 10 2-5h4"/></svg><span>Source health</span></a></nav>
+<nav class="sidenav" aria-label="CI Overwatch pages"><a href="../../" title="Today's stories by category or vendor"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2h5v5H2zM9 2h5v5H9zM2 9h5v5H2zM9 9h5v5H9z"/></svg><span>Dashboard</span></a><a href="explorer.html" title="Browse every stored article, then export" aria-current="page"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3.5h12M2 8h12M2 12.5h8"/></svg><span>All articles</span></a><a href="sources.html" title="Which feeds work, which are failing or stale"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h3l2-5 3 10 2-5h4"/></svg><span>Source health</span></a><a href="vendors.html" title="Companies in the news that are not tracked yet: funding, stealth, acquisitions"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><span>Vendors to watch</span></a></nav>
 
 <div class="topbar">
   <div>
@@ -244,11 +244,11 @@
   <div class="export">
     <button type="button" class="btn ghost" id="btn-brief-md" disabled title="Last 7 days: top stories, spikes, vulnerabilities, deals, product news, policy, watchlist">&darr; Briefing .md</button>
     <button type="button" class="btn ghost" id="btn-brief-doc" disabled title="Same briefing as a Word document">&darr; Briefing .doc</button>
-    <label class="chk"><input type="checkbox" id="fulltext"> Include full article text (JSON, CSV, MD)</label>
+    <label class="chk"><input type="checkbox" id="fulltext"> Include full article text (JSON, CSV)</label>
     <button type="button" class="btn" id="btn-json" disabled>&darr; JSON</button>
     <button type="button" class="btn" id="btn-csv" disabled>&darr; CSV</button>
     <button type="button" class="btn" id="btn-md" disabled title="One short line per article, grouped by category, ready to paste into an LLM">&darr; MD</button>
-    <label class="chk" title="Adds each article's summary under its line (more text, so more tokens)"><input type="checkbox" id="md-summary"> Summaries in .md</label>
+    <label class="chk" title="Unticked: each article has its heading, summary and full text. Ticked: one short line per article (fewer tokens)"><input type="checkbox" id="md-compact"> Compact .md (no full text)</label>
   </div>
 </form>
 
@@ -1248,7 +1248,7 @@
   function mdText(s) { return String(s || '').split(/\s+/).join(' ').split('[').join('(').split(']').join(')'); }
   function mdUrl(u) { return String(u || '').split(' ').join('%20').split('(').join('%28').split(')').join('%29'); }
   function buildMarkdown(rg, texts) {
-    var withText = !!texts, withSummary = withText || $('md-summary').checked, groups = {}, filters = [];
+    var withText = !!texts, withSummary = withText, groups = {}, filters = [];
     rows.forEach(function (a) { var k = a.category || 'Uncategorised'; (groups[k] = groups[k] || []).push(a); });
     var names = Object.keys(groups).sort(function (x, y) {
       var i = CATEGORY_NAMES.indexOf(x), j = CATEGORY_NAMES.indexOf(y);
@@ -1284,7 +1284,7 @@
     if (fmt === 'md' && (view === 'baseline' || view === 'roadmap')) { setStatus('Markdown export is available in the Articles and Topics views.', true); return; }
     if (view === 'baseline') { exportBaseline(fmt); return; }
     if (view === 'roadmap') { exportRoadmap(fmt); return; }
-    var withText = $('fulltext').checked, texts = {}, failed = [];
+    var withText = fmt === 'md' ? !$('md-compact').checked : $('fulltext').checked, texts = {}, failed = [];
     $('btn-json').disabled = $('btn-md').disabled = $('btn-csv').disabled = true;
     var busyBtn = $('btn-' + fmt), busyLabel = busyBtn.innerHTML;
     busyBtn.textContent = 'Preparing…';
