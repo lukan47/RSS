@@ -2198,6 +2198,33 @@ def export_digest_csv(articles: list[dict], label: str) -> str:
     return output.getvalue()
 
 
+def _md_text(value) -> str:
+    """One line of Markdown-safe text: whitespace collapsed, square brackets swapped for round ones."""
+    return " ".join(str(value or "").split()).replace("[", "(").replace("]", ")")
+
+
+def export_digest_md(articles: list[dict], label: str, with_summary: bool = False) -> str:
+    """Compact Markdown: one line per article under its category heading (cheap to paste into an LLM).
+
+    - 2026-12-12 · [Title](link) — Source · Vendor
+    """
+    buckets = {cat: items for cat, items in bucket_articles(articles).items() if items}
+    lines = [f"# CI Overwatch digest: {label}",
+             f"{len(articles)} articles, grouped by category. Line format: date · [title](link) — source · vendor", ""]
+    for cat, items in buckets.items():
+        lines.append(f"## {cat} ({len(items)})")
+        for a in items:
+            when = a["date"].strftime("%Y-%m-%d") if a.get("date") and hasattr(a["date"], "strftime") else "n/d"
+            vendor = vendor_of(a)
+            tail = _md_text(a.get("source", "")) + (f" · {vendor}" if vendor and vendor != NO_VENDOR else "")
+            url = str(a.get("link", "")).replace(" ", "%20").replace("(", "%28").replace(")", "%29")
+            lines.append(f"- {when} · [{_md_text(a.get('title', ''))}]({url}) — {tail}")
+            if with_summary and a.get("context"):
+                lines.append("  " + _md_text(a["context"]))
+        lines.append("")
+    return "\n".join(lines)
+
+
 def export_by_group(
     articles: list[dict],
     label: str,
@@ -2796,7 +2823,7 @@ def _build_dropdown() -> str:
         sortNames((window.CI_GROUPS && window.CI_GROUPS[kind[0]]) || []).forEach(name => {
           if (!present[name]) return;
           const safe = name.toLowerCase().replace(/[^a-z0-9_-]/g, '_');
-          ['csv', 'json'].forEach(fmt => {
+          (kind[0] === 'category' ? ['csv', 'json', 'md'] : ['csv', 'json']).forEach(fmt => {
             const option = document.createElement('option');
             option.value = 'digest__' + kind[0] + '__' + safe + '.' + fmt;
             option.textContent = name + ' (' + fmt.toUpperCase() + ')';
@@ -3224,6 +3251,7 @@ def build_html(articles: list[dict], label: str, history: list[dict] | None = No
       <button type="button" id="group-toggle" class="export-btn explorer-link" aria-pressed="true" title="Show one card per story in each row, with a +N related badge">Group same topic: on</button>
       <a href="{REPORT_URL}archive/exports/digest.json" download="digest.json" class="export-btn export-json" title="Download all as JSON">⬇ JSON</a>
       <a href="{REPORT_URL}archive/exports/digest.csv" download="digest.csv" class="export-btn export-csv" title="Download all as CSV">⬇ CSV</a>
+      <a href="{REPORT_URL}archive/exports/digest.md" download="digest.md" class="export-btn export-md" title="Download all as Markdown: one short line per article, ready to paste into an LLM">⬇ MD</a>
       <select id="category-export-select" class="export-btn" style="padding: 5px 10px; font-size: 0.75rem; cursor: pointer;">
         <option value="">⬇ By group</option>
       </select>
@@ -4233,7 +4261,7 @@ def main() -> None:
 
     # ── Export by category and by vendor (separate CSV and JSON for each) ──
     for name in os.listdir(EXPORT_DIR):
-        if name.startswith("digest__") and name.endswith((".csv", ".json")):
+        if name.startswith("digest__") and name.endswith((".csv", ".json", ".md")):
             os.remove(os.path.join(EXPORT_DIR, name))  # rebuilt below; drops files of retired groups
     for by in ("category", "vendor"):
         group_exports = export_by_group(recent, label, by)
@@ -4244,6 +4272,19 @@ def main() -> None:
             with open(os.path.join(EXPORT_DIR, f"digest__{by}__{safe_name}.json"), "w", encoding="utf-8") as f:
                 f.write(json_content)
         print(f"{by.capitalize()} exports created: {len(group_exports)}", file=sys.stderr)
+
+    # ── Export as Markdown: all articles, then one file per category ──────
+    with open(os.path.join(EXPORT_DIR, "digest.md"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(export_digest_md(recent, label))
+    md_groups = 0
+    for cat, items in bucket_articles(recent).items():
+        if not items:
+            continue
+        safe_name = "".join(c if c.isalnum() or c in "-_" else "_" for c in cat).lower()
+        with open(os.path.join(EXPORT_DIR, f"digest__category__{safe_name}.md"), "w", encoding="utf-8", newline="\n") as f:
+            f.write(export_digest_md(items, label))
+        md_groups += 1
+    print(f"Markdown exports created: digest.md + {md_groups} categories", file=sys.stderr)
 
 
 def retry_text() -> None:

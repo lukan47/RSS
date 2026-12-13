@@ -179,6 +179,8 @@ __SIDENAV_HTML__
     <label class="chk"><input type="checkbox" id="fulltext"> Include full article text</label>
     <button type="button" class="btn" id="btn-json" disabled>&darr; JSON</button>
     <button type="button" class="btn" id="btn-csv" disabled>&darr; CSV</button>
+    <button type="button" class="btn" id="btn-md" disabled title="One short line per article, grouped by category, ready to paste into an LLM">&darr; MD</button>
+    <label class="chk" title="Adds each article's summary under its line (more text, so more tokens)"><input type="checkbox" id="md-summary"> Summaries in .md</label>
   </div>
 </form>
 
@@ -369,7 +371,7 @@ __MODAL_JS__
     $('summary').textContent = topicsView
       ? topics.length.toLocaleString() + ' topic' + (topics.length === 1 ? '' : 's') + ' from ' + rows.length.toLocaleString() + ' matching articles'
       : rows.length.toLocaleString() + ' of ' + all.length.toLocaleString() + ' articles, newest first';
-    $('btn-json').disabled = $('btn-csv').disabled = rows.length === 0;
+    $('btn-json').disabled = $('btn-md').disabled = $('btn-csv').disabled = rows.length === 0;
     setStatus((topicsView ? topics.length : rows.length) ? '' : (topicsView ? 'No topics match these filters.' : 'No articles match these filters.'));
   }
 
@@ -497,7 +499,7 @@ __MODAL_JS__
   function buildBaseline(list) {
     var res = computeBaseline(list); baselineRows = res.rows; baselineMeta = res.meta;
     var host = $('list'), m = res.meta;
-    $('btn-json').disabled = $('btn-csv').disabled = !res.rows.length;
+    $('btn-json').disabled = $('btn-md').disabled = $('btn-csv').disabled = !res.rows.length;
     if (!res.rows.length || m.usedDays < 7) {
       $('summary').textContent = 'Baseline';
       setStatus(res.rows.length ? 'Not enough history before this window for a baseline. Pick a shorter window.' : 'No articles match these filters.');
@@ -553,7 +555,7 @@ __MODAL_JS__
       .filter(function (x) { return !kindSel || x.kind === kindSel; });
     items.sort(function (x, y) { return y.a.date.localeCompare(x.a.date); });
     roadmapRows = items;
-    $('btn-json').disabled = $('btn-csv').disabled = !items.length;
+    $('btn-json').disabled = $('btn-md').disabled = $('btn-csv').disabled = !items.length;
     var byVendor = {};
     items.forEach(function (x) { (byVendor[x.vendor] = byVendor[x.vendor] || []).push(x); });
     var vendors = Object.keys(byVendor).sort(function (p, q) {
@@ -883,11 +885,38 @@ __MODAL_JS__
     setStatus('Exported ' + recs.length + ' baseline rows as ' + fmt.toUpperCase() + '.');
   }
 
+  // Markdown: one line per article under its category heading; summaries only when asked for
+  function mdText(s) { return String(s || '').split(/\s+/).join(' ').split('[').join('(').split(']').join(')'); }
+  function mdUrl(u) { return String(u || '').split(' ').join('%20').split('(').join('%28').split(')').join('%29'); }
+  function buildMarkdown(rg) {
+    var withSummary = $('md-summary').checked, groups = {}, filters = [];
+    rows.forEach(function (a) { var k = a.category || 'Uncategorised'; (groups[k] = groups[k] || []).push(a); });
+    var names = Object.keys(groups).sort(function (x, y) {
+      var i = CATEGORY_NAMES.indexOf(x), j = CATEGORY_NAMES.indexOf(y);
+      return (i < 0 ? 99 : i) - (j < 0 ? 99 : j);
+    });
+    [['category', $('category').value], ['vendor', $('vendor').value], ['module', $('module').value], ['source', $('source').value], ['search', $('q').value.trim()]]
+      .forEach(function (f) { if (f[1]) filters.push(f[0] + ': ' + f[1]); });
+    var out = ['# CI Overwatch articles',
+      rows.length + ' articles' + (rg.from || rg.to ? ', ' + (rg.from || 'start') + ' to ' + (rg.to || 'now') : '') +
+      (filters.length ? '. Filters: ' + filters.join('; ') : '') + '. Grouped by category, newest first. Line format: date · [title](link) — source · vendor', ''];
+    names.forEach(function (k) {
+      out.push('## ' + k + ' (' + groups[k].length + ')');
+      groups[k].forEach(function (a) {
+        out.push('- ' + (a.date ? a.date.slice(0, 10) : 'n/d') + ' · [' + mdText(a.title) + '](' + mdUrl(a.link) + ') — ' + mdText(a.source) + (a.vendor ? ' · ' + a.vendor : ''));
+        if (withSummary && a.context) out.push('  ' + mdText(a.context));
+      });
+      out.push('');
+    });
+    return out.join('\n');
+  }
+
   async function doExport(fmt) {
+    if (fmt === 'md' && (view === 'baseline' || view === 'roadmap')) { setStatus('Markdown export is available in the Articles and Topics views.', true); return; }
     if (view === 'baseline') { exportBaseline(fmt); return; }
     if (view === 'roadmap') { exportRoadmap(fmt); return; }
     var withText = $('fulltext').checked, texts = {}, failed = [];
-    $('btn-json').disabled = $('btn-csv').disabled = true;
+    $('btn-json').disabled = $('btn-md').disabled = $('btn-csv').disabled = true;
     try {
       if (withText) { var r = await loadTexts(); texts = r.texts; failed = r.failed; }
       var recs = rows.map(function (a) {
@@ -898,7 +927,9 @@ __MODAL_JS__
       var rg = range(), cat = $('category').value, vend = $('vendor').value, mod = $('module').value;
       var base = 'articles_' + (cat || 'all-categories') + (vend ? '_' + vend : '') + (mod ? '_' + mod : '') + '_' + (rg.from || 'start') + '_to_' + (rg.to || 'now');
       base = base.replace(/[^A-Za-z0-9_-]+/g, '_');
-      if (fmt === 'json') {
+      if (fmt === 'md') {
+        download(base + '.md', 'text/markdown;charset=utf-8', buildMarkdown(rg));
+      } else if (fmt === 'json') {
         download(base + '.json', 'application/json', JSON.stringify({
           exported: new Date().toISOString(),
           filters: { period: $('period').value, from: rg.from, to: rg.to, category: cat, vendor: vend, module: mod, source: $('source').value, search: $('q').value },
@@ -923,7 +954,7 @@ __MODAL_JS__
     } catch (e) {
       setStatus('Export failed: ' + e.message, true);
     } finally {
-      $('btn-json').disabled = $('btn-csv').disabled = rows.length === 0;
+      $('btn-json').disabled = $('btn-md').disabled = $('btn-csv').disabled = rows.length === 0;
     }
   }
 
@@ -1006,6 +1037,7 @@ __MODAL_JS__
     $('topic-multi').addEventListener('change', applyFilters);
     $('btn-json').addEventListener('click', function () { doExport('json'); });
     $('btn-csv').addEventListener('click', function () { doExport('csv'); });
+    $('btn-md').addEventListener('click', function () { doExport('md'); });
     $('view-roadmap').addEventListener('click', function () { setView('roadmap'); });
     ['cards', 'table'].forEach(function (m) {
       $('layout-' + m).addEventListener('click', function () { if (layout !== m) { setLayout(m); applyFilters(); } });
