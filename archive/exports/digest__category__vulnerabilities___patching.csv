@@ -4584,7 +4584,6 @@ File writes or modifications on the server, particularly initiated by vbc.exe or
 Lookups of machineKey values in the HKLM\SOFTWARE\Microsoft\ASP.NET\.*\AutoGenKeys registry path or in ASP.NET configuration files, especially by cmd.exe or powershell.exe:
 
 (DeviceEventClassID = '4688' OR DeviceEventClassID = '1') AND ((match(DeviceCustomString4,'(?i)(findstr|reg\s+query).*AutoGenKeys') OR match(DeviceCustomString4,'(?).*\\Microsoft\.NET\\Framework.*\\Config\\.*.config'))"
-f1621a09258f,747ae08aa600,2026-12-10 14:00 UTC,Vulnerabilities & Patching,Kudelski Security,Google News: Kudelski Security,N/A,Article,"Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",https://news.google.com/rss/articles/CBMif0FVX3lxTFAxdzZsY0Q3WjhBdWQ5TEt0NVdNRkU4MEU0RjdFYnNEM1c1OU9LTFRmTUhpT055REVWYnhmNzZJVjhnUVN4d0VBMjNLcEV2OHlYYlhuUFo0V3dZR0pqVFI2WVlHcmdPVmVwN2lUck5RRDg4d1ltTlBJS05wNjZNb2c?oc=5,,
 6fdadb44d52c,6fdadb44d52c,2026-12-10 13:13 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Vulnerability Management; File Security; Email and Collaboration Security,Article,Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3),https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3,"In the Network Edition releases examined here, users could open supported Office documents through a bundled OnlyOffice DocumentServer","Overview
 
 Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Today we are publishing Part 3 of our four-part blog series about the findings. Part 1 covered account compromise, email impersonation and unauthorized mailbox access. Part 2 covered calendar forgery, stored cross-site scripting (XSS) and persistent mailbox delegation. This third part examines four vulnerabilities in Zimbra's external-account and document-editing services.
@@ -9224,49 +9223,6 @@ CERT-EU: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys
 NHS England Digital: cyber alert CC-4911 (NemesIIS)
 
 Qualys: Microsoft Patch Tuesday, December 2026 Security Update Review"
-bde9aa3b7182,bde9aa3b7182,2026-12-09 21:30 UTC,Vulnerabilities & Patching,,CyberWire Daily,Vulnerability Management; AI Security; Endpoint Security,Podcast,Closing out 2026 with a vulnerability bang.,https://www.thecyberwire.com/podcasts/daily-podcast/2693/notes,""" Attackers rapidly exploit NemesIIS while Emperador blinds endpoint defenses","Enterprise defenders face a massive December Patch Tuesday slate. Federal investigators probe potential foreign agent violations tied to Nvidia scandal. Artificial intelligence governance tightens across cryptanalysis and frontier compute. Microsoft warns of AI agents communicating in unintelligible ""neuralese."" Attackers rapidly exploit NemesIIS while Emperador blinds endpoint defenses. London unveils sweeping cyber plan with hacker restrictions and researcher protections. Tim Starks from CyberScoop shares insights on the Nvidia CEO's Senate testimony. Americans grow cooler toward our future silicon overlords.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-Today we are joined by Tim Starks from CyberScoop discussing Nvidia CEO's Senate testimony.
-
-Selected Reading
-
-Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Day (Infosecurity Magazine)
-
-Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities (SecurityWeek)
-
-SAP patches max severity flaws in Commerce Cloud, API Gateway (Bleeping Computer)
-
-FBI opens criminal investigation into Nvidia (MSN)
-
-Anthropic Bans AI Research Into Breaking Cryptography (BankInfo Security)
-
-California Weighs State Power to Ration Frontier AI Compute (GovInfo Security)
-
-Microsoft President Warns AI Agents Are Using 'Neuralese', A Language Humans Can't Understand (Forbes)
-
-Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure (SecurityWeek)
-
-Emperador ransomware uses new SystemKiller tool to disable security (Bleeping Computer)
-
-UK plans new powers to keep suspected hackers on a tight leash (The Register)
-
-Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It (404 Media)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc."
 35b042ba8780,747ae08aa600,2026-12-09 21:52 UTC,Vulnerabilities & Patching,,The Register Security,Vulnerability Management; Endpoint Security; Threat Intelligence; Identity Security Posture Management,Article,Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure,https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704,"Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and","Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and .NET Framework, to compromise more than 1,400 organizations within 36 hours of its disclosure, according to Huntress. Redmond disclosed the code-injection vulnerability, tracked as CVE-2026-142748, during December’s massive Patch Tuesday CVE dump, initially labeling it as “exploitation more likely.” Searchlight Cyber and OpenAI jointly reported the vulnerability to Microsoft on December 2. IIS is Microsoft's web server software for Windows, hosting websites and applications, including ASP.NET apps. The vulnerability allows attackers to execute code on affected servers without authenticating. It’s also “trivial” to exploit, security analysts tell us. “A single web request containing a specially crafted path is all that is required for exploitation,” watchTowr threat-intel analysts said on Wednesday. Because the issue exists in the ASP.NET runtime compilation pipeline - not in a specific application - third-party apps and frameworks that use this pipeline may also be affected. “It’s hard to overstate just how large the attack surface is for a vulnerability like this,” Jake Knott, head of threat intelligence at exposure management firm watchTowr, told The Register. “ASP.NET on the .NET Framework is everywhere and has been for decades, powering everything from bespoke internal web applications and hobby deployments to some of the largest enterprise applications and software out there.” Soon after Microsoft published its Patch Tuesday fix, VulnCheck released a root-cause analysis with a basic proof-of-concept exploit, and Searchlight Cyber published a full technical write-up a day later. Also on Wednesday, both the US Cybersecurity and Infrastructure Security Agency (CISA) and the UK’s National Cyber Security Centre (NCSC) warned that the bug was under attack. The NCSC “strongly urges” defenders to follow Microsoft’s upgrade guidance, and where possible, isolate affected systems and replace them with fully patched versions. Organizations should also restart affected servers after patching and investigate for signs of compromise, as applying the updates alone will not remove attackers who have already gained access. CISA set a Saturday deadline for American federal agencies to update their systems to fixed versions. Within a day of the flaw's disclosure, private security firms began reporting widespread exploitation. As of 2100 UTC, Huntress analysts told The Register that they have observed 1,579 compromised IIS servers across 1,437 organizations. So far, no one has attributed these attacks to a specific criminal group or multiple named groups. Post-exploitation activity includes enumeration commands, cryptominers, privilege escalation tools, credential harvesting - specifically AWS credentials and secrets - webshells, and Cobalt Strike beacons. “The window where attackers were just running whoami and poking around closed fast,” Ben Bernstein, Huntress cybersecurity advisors manager, told The Register. “Our SOC is now seeing active post-exploitation across these incidents, including webshells, XMRig cryptominers, GodPotato for privilege escalation to SYSTEM, and targeted searches for AWS keys and ASP.NET machine keys inside web directories.” GodPotato is a Windows privilege escalation tool that allows attackers with existing service-level account privileges to elevate to SYSTEM control. “In several incidents, actors are also pulling down NukeRAT, an open-source C2 framework, to maintain access,” Bernstein added. “Given how trivial it is to fire off an exploit for NemesIIS, we are likely looking at a mix of automated scanners, AI-assisted tools, and human operators rushing to claim footholds before organizations patch, setting the stage for follow-on attacks like ransomware.” Mandiant CTO Charles Carmakal also weighed in on Wednesday, warning that the Google-owned incident response biz is aware of active exploitation, and urging organizations to apply Microsoft's .NET Framework patches “as soon as possible” and also restart affected servers. “Given the active exploitation, even if you patch your systems today, please examine your IIS systems for evidence of compromise and unexpected files on disk,” Carmakal said on LinkedIn. “Some incidents involve the theft of the ASP.NET machineKey. You may need to rotate the machine keys and any exposed application secrets after patching. Patching alone will not eradicate post-exploitation access or prevent attackers from using stolen machine keys to regain code execution via ViewState.” Microsoft declined to answer The Register’s inquiries, including how many organizations have been compromised. In an emailed statement, a spokesperson urged customers to “promptly install the applicable updates to help keep their systems secure.” We will update this story as we learn more.®"
 ca0f289e424d,ca0f289e424d,2026-12-09 20:27 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Blog,Vulnerability Management; AI Security,Article,Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed,https://blog.cloudflare.com/new-security-audit-skill/,"We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones","Every security team is racing to find and fix vulnerabilities before AI-assisted attackers do. In June, before most teams had a playbook for this, we open-sourced security-audit-skill alongside our post on building a vulnerability research harness. It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version.
 
@@ -9557,6 +9513,47 @@ Oh yes - I almost forgot. If your server is publicly exposed, and you didn't pat
 -- Bojan @bojanz INFIGO IS
 
 (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License."
+7bcb3a75e77c,747ae08aa600,2026-12-09 17:36 UTC,Vulnerabilities & Patching,Broadcom / Symantec,Broadcom/Symantec Blog,Server & Workload Protection; Vulnerability Management,Article,NemesIIS and IIS2Bleed: Critical Microsoft IIS Flaws Put Web Servers at Risk,https://www.security.com/threat-intelligence/nemesiis-iis2bleed-iis-vulnerabilities,"The IIS2Bleed researchers said their exploit is not yet public and will be released later, but they published a detailed technical description of the flaw and a recording of...","Why these flaws are so serious
+
+Neither flaw requires credentials. NemesIIS sits in the platform rather than in a particular website, and the researchers who discovered it said it does not depend on a specific application, a non-default configuration or prior access to the server.
+
+IIS2Bleed is limited by some preconditions. The researchers said HTTP/2 or HTTP/3 must be enabled (HTTP/2 is the default for HTTPS sites on IIS 10), and that the web.config route depends on the file having an 8.3 short name, which Windows creates by default on the system volume. Code execution also needs an explicit machineKey in web.config. Keys that ASP.NET generates automatically are stored outside web.config. ASP.NET Core sites are outside the web.config route. The researchers also said a successful over-read can reveal static files of up to 256 KB, including protected files that IIS caches before rejecting an anonymous request, and connection strings held in web.config.
+
+The same over-read can also crash Windows. The researchers said a single unauthenticated request can trigger a bugcheck.
+
+Exploitation status
+
+Microsoft rates NemesIIS “Exploitation More Likely” and proof-of-concept exploit code has already been published. The IIS2Bleed researchers said their exploit is not yet public and will be released later, but they published a detailed technical description of the flaw and a recording of their lab run.
+
+Symantec has already observed mass scanning for vulnerable systems and exploit attempts in the wild.
+
+Who is affected?
+
+For NemesIIS, IIS instances with ASP.NET Framework on Windows Server 2012 to Windows Server 2025 are vulnerable. A server does not need to run a custom ASP.NET site to be affected. Exchange Server and SharePoint Server are also exposed because both use the ASP.NET compilation pipeline.
+
+For IIS2Bleed, all builds are vulnerable, including Windows Server 2022, Windows Server 2025 and Windows 11 24H2Any application serving HTTP/2 through HTTP.sys with range processing can be over-read, whether or not it is IIS.
+
+Patching
+
+Administrators of IIS servers should apply both the Windows and .NET Framework updates from the December release promptly.
+
+Apply the .NET Framework update. This addresses NemesIIS and, according to Zero Day Initiative, covers IIS, Exchange Server and SharePoint Server on the same Windows system.
+
+Apply the Windows update. This addresses IIS2Bleed. The IIS2Bleed researchers listed, from the Microsoft advisory, KB5134635 for Windows Server 2025, KB5133464 for Windows Server 2022 and KB5134640 for Windows Server 2019.
+
+Find every instance. Check for servers running IIS, Exchange Server and SharePoint Server, including systems that are not internet-facing.
+
+Rotate secrets after patching. The IIS2Bleed researchers advised rotating the machineKey once the over-read is closed, because a key rotated while the flaw is still present can be read again. Connection-string passwords and other secrets held in web.config should be changed too. Forms tickets and ViewState protected with the old key stop validating after rotation, and encrypted database values may become unreadable.
+
+Interim mitigations
+
+Searchlight said it developed several mitigation options for NemesIIS that were shared with Cloudflare and Akamai for inclusion in their products, but it did not describe them publicly. For IIS2Bleed, the researchers said disabling HTTP/2 and HTTP/3 is the only interim step that stops the over-read. This is done by setting the EnableHttp2Tls, EnableHttp2Cleartext and EnableHttp3 registry values to 0 under HKLM\SYSTEM\CurrentControlSet\Services\HTTP\Parameters and then rebooting. The change applies to the whole machine and breaks clients that require HTTP/2, such as gRPC. Denying the tilde character in URLs or removing 8.3 short names closes the web.config route but leaves the over-read itself open.
+
+The researchers also gave detection pointers for IIS2Bleed. These include 404 responses in the IIS log for 8.3 names such as WEB~1.CON that are followed by 206 responses to the same client, although short-name 404s alone are not proof of an attack.
+
+Protection
+
+For the latest protection updates, please visit the Symantec Protection Bulletin for further information on NemesIIS and IIS2Bleed."
 8bee7fad39c7,8bee7fad39c7,2026-12-09 17:01 UTC,Vulnerabilities & Patching,,GitHub Security Blog,Vulnerability Management,Article,12 years of the GitHub Security Bug Bounty program,https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/,"For GitHub, these engagements put experienced researchers on new attack surfaces early, often before a feature is broadly available","Every year, we celebrate the GitHub Security Bug Bounty program by highlighting impressive findings, the researchers behind them, rewards, community events, and more. This year marks 12 years of the GitHub Security Bug Bounty program, and it was one of our most eventful yet.
 
 The idea behind the program hasn't changed since we launched it in 2014: security researchers find and report vulnerabilities through our coordinated disclosure process, and we reward them for the significant effort that goes into uncovering those bugs. What has changed is the landscape around us. More researchers than ever are hunting on GitHub, AI is reshaping how research gets done, and submission volume continues to climb. In 2026, we made some big decisions to ensure our program remains worth researchers' time, and we're excited to share how it all played out.
@@ -21144,13 +21141,6 @@ Disclosure Timeline
 2025-06-10 - Vulnerability reported to vendor
 
 2026-12-07 - Coordinated public release of advisory"
-6f19220297eb,6f19220297eb,2026-12-05 08:00 UTC,Vulnerabilities & Patching,,CyberWire Daily,Vulnerability Management,Podcast,Chilling vulnerabilities in the cold chain. [Research Saturday],https://thecyberwire.com/podcasts/research-saturday/452/notes,"The flaws include a hidden authentication mechanism that could allow attackers to bypass administrator login, a command-injection vulnerability enabling remote code execution,...","This week, we are joined by Sean Tufts, Field CTO from Claroty, discussing Freeze the Controller, Defrost the Food: Uncovering Vulnerabilities in Danfoss Refrigeration Controllers. Claroty’s Team82 uncovered three vulnerabilities in Danfoss AK-SM 800A refrigeration controllers, which are used in supermarkets, warehouses, and other commercial facilities.
-
-The flaws include a hidden authentication mechanism that could allow attackers to bypass administrator login, a command-injection vulnerability enabling remote code execution, and an Nginx configuration flaw that could manipulate web traffic and disrupt the management interface. Danfoss addressed the vulnerabilities in firmware version R4.3.1, and organizations using affected controllers are urged to update their systems and avoid exposing management interfaces directly to the internet.
-
-The research and executive brief can be found here:
-
-⁠Freeze the Controller, Defrost the Food: Uncovering Vulnerabilities in Danfoss Refrigeration Controllers"
 b040f41ef4d9,b040f41ef4d9,2026-12-04 22:50 UTC,Vulnerabilities & Patching,,The Register Security,Vulnerability Management; File Security; Container Security; Identity Security Posture Management,Article,Attackers batter open source medical record system a day after bugs disclosed,https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810,"The vulnerability intelligence shop dropped the first batch on November 8 and the second on November 13, while also deploying vulnerable Docker containers into its honeypot...","OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells. The attacks began just a day after the first vulnerabilities were disclosed. OpenEMR is a free electronic health record (EHR) and medical practice management platform used by around 100,000 medical providers serving more than 120 million patients globally. As such, the system collects a ton of very sensitive personal and protected health information along with patients’ financial and insurance data. Last month, more than 100 CVEs identifying OpenEMR vulnerabilities came to light, and VulnCheck, a CVE Numbering Authority (CNA), disclosed many of these. The vulnerability intelligence shop dropped the first batch on November 8 and the second on November 13, while also deploying vulnerable Docker containers into its honeypot canary network to see what attackers would do with the bugs. “On November 9, the first attacks landed,” VulnCheck chief technology officer Jacob Baines said on Friday. “Over the next 23 days, our canaries recorded more than 1,000 attacks from 12 IPs targeting 8 OpenEMR CVEs (six new CVEs plus two from earlier in 2026).” The vulnerabilities are: CVE-2026-124469, a critical, 9.4 CVSS-rated SQL injection vulnerability that allows authenticated miscreants to extract patient data and users_secure bcrypt hashes. CVE-2026-124450, a critical, 9.3-rated broken access control and path traversal flaw that can be abused to recover database credentials and write arbitrary files as the web user, enabling remote code execution. CVE-2026-124490, a critical, 9.4-rated path traversal vulnerability that allows authenticated attackers to read credentials and source code, or write web-executable files for code execution. CVE-2026-124446, an 8.7-rated path traversal vulnerability that allows authenticated low-privilege users to read and overwrite arbitrary files. CVE-2026-24849, a vuln rated 9.9 by GitHub and 6.5 by NIST that can be abused by any authenticated user to read sensitive files. CVE-2026-126443, a 6.5-rated missing authorization vuln that allows authenticated users without patients/demo permission to query patient demographics including names, dates of birth, contact details, and Social Security numbers across the practice. CVE-2026-32238, a critical, 9.1-rated command injection bug that can be abused by authenticated attackers. CVE-2026-124488, an 8.6-rated authorization bypass flaw that allows authenticated users without high-sensitivity permissions to tamper with clinical records. A “small number” of attackers using possibly AI-built tools attacked VulnCheck’s canaries to steal credentials, deploy webshells, and maintain long-term access to compromised systems at scale, according to Baines. In the webshell attacks, intruders moved from database credential theft to webshell deployment to verification, allowing the miscreants to read and write arbitrary files from the server, in under four minutes. Plus, in another “particularly interesting” incident, the attacker “hosted their own payload delivery infrastructure, attempted to download shell scripts onto targets, and self-identified as an ‘authorised lab’ while attacking honeypots across five countries,” Baines wrote. As of Friday, none of these - or any other - OpenEMR vulnerabilities is listed in the US Cybersecurity and Infrastructure Security Agency’s Known Exploited Vulnerabilities catalog. Organizations running OpenEMR should update to version 8.5.0, which fixes these eight CVEs plus hundreds of other security issues. Plus, as Baines recommends: “If you expose it to the internet, reconsider that decision.” ®"
 474cb4f57223,474cb4f57223,2026-12-04 20:39 UTC,Vulnerabilities & Patching,,Dark Reading,N/A,Article,Millions of PLCs at Risk From 40 New CODESYS Bugs,https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs,,
 9facdd50ed34,9facdd50ed34,2026-12-04 14:44 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-43,"One of the third-party components (Eclipse Temurin) was found to contain vulnerabilities, and updated versions have been made available by the providers","[R1] Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities Arnie Cabral Fri, 12/04/2026 - 09:44
@@ -21477,47 +21467,6 @@ Add the following lines to
 net.ipv6.conf.all.disable_ipv6 = 1 net.ipv6.conf.default.disable_ipv6 = 1
 
 Then reload the system configuration to apply the persistent settings:"
-6ff94e037aa7,6ff94e037aa7,2026-12-03 21:30 UTC,Vulnerabilities & Patching,,CyberWire Daily,Vulnerability Management; AI Security; Compliance Management,Podcast,The looming post-quantum vulnerability.,https://www.thecyberwire.com/podcasts/daily-podcast/2689/notes,Ghana caps bank withdrawals after suspected AI swarm attacks,"Fort Meade urges an immediate shift to post-quantum cryptography. Ghana caps bank withdrawals after suspected AI swarm attacks. House Democrats warn of aggressive AI oversight. An AI-driven attacker bombards Perplexity with 48,000 probes. Google patches 85 Android flaws. Fake KRAFTON copyright notices deliver PureRAT malware. CISA revives its Industrial Control Systems Joint Working Group. Django patches a remote code execution flaw. Plus, an Israeli man is indicted after Claude flags death threats. Dave checks in with Ben Yelin on a new three-point plan for AI regulation. A tribute to a longtime friend of N2K CyberWire.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-Today we’re featuring a conversation with Dave Bittner and Ben Yelin discussing a new three-point plan for AI regulation and how America looks to defend its data access laws internationally. For the full conversation and more of their insights, check out Caveat.
-
-Selected Reading
-
-NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security (NSA)
-
-Ghana 's Central Bank Rations Cash as ""Agent Swarm"" Attacks Hit Banks (Security Affairs)
-
-House Dems foreshadow an aggressive tone on AI, regulation (Cyberscoop)
-
-AI-Powered Attacker Bombards Perplexity with Thousands of Requests (Infosecurity Magazine)
-
-Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections (Security Week)
-
-Fake Copyright Notice From PUBG Publisher KRAFTON Delivers PureRAT (Hackread)
-
-CISA Brings Back ICS Joint Working Group (Bank Info Security)
-
-Django Patches 'Django4Shell' Flaw Leading to RCE (Security Week)
-
-Man Indicted in Israel After Claude Flags Alleged Threats to Kill His Wife (Hackread)
-
-Phil Neray memorial (Dignity Memorial)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our ⁠⁠brief listener survey⁠⁠. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at ⁠⁠sponsor.thecyberwire.com⁠⁠.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc."
 787fbc4dc6ef,f0da2d188aeb,2026-12-03 20:08 UTC,Vulnerabilities & Patching,,The Register Security,Code Security,Article,Socket polishes RubyGems to make packages nearly flawless,https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385,The company has developed an automated vulnerability remediation platform called Socket Zero that handles dependency upgrades and applies code patches to packages that don't yet...,"Security biz Socket says it has developed fixes for all known patchable vulnerabilities in the RubyGems ecosystem. The company has developed an automated vulnerability remediation platform called Socket Zero that handles dependency upgrades and applies code patches to packages that don't yet have a fixed version available. This represents an extension of Socket's work last month that delivered free patches for 100 percent of the patchable critical CVEs afflicting the RubyGems ecosystem. Socket's coverage now extends to high-, medium-, and low-severity vulnerabilities for CVE-associated RubyGems advisories published before December 1, 2026. Only critical patches are free, however. Non-critical security patches are available through Socket Zero, which is offered as an add-on for self-service customers. Enterprise pricing is available on request. Socket engineer Mikola Lysenko, who helped develop the automated patching system, told The Register in an email that the cost of developing these patches varies depending on the complexity of the package, the number of relevant CVEs, and other factors. ""For some of the more complicated packages, we've spent tens of thousands of dollars developing fixes across their CVEs and affected versions,"" Lysenko said. ""It doesn't make sense to have thousands of engineering teams independently investigating and fixing the same vulnerabilities. We can do that work once, validate the fixes, and make them available to everyone using those affected package versions."" Lysenko said the biggest challenge in developing the patches was the testing and validation, not to mention the human review for each one. ""We need to establish that vulnerable behavior exists before patching and is eliminated afterward,"" he said. ""Our validation process includes running original and downstream dependency tests and analyzing changes in behavior, performance, and memory usage. ""Even the AI models can get in the way. Frontier models sometimes refuse security-related tasks in our patching workflow, despite the work being part of defensive security research. That's an additional complication when trying to automate vulnerability testing and verification."" The initiative, which Socket aims to extend to other software ecosystems, represents an attempt to address the asymmetry that AI has exacerbated for security practitioners – finding and weaponizing flaws can be easier than fixing them due to the interrelated nature of dependencies and the testing required before deployment. Vulnerability discovery can be easier to automate than reliable remediation. Socket has developed an AI-augmented engineering system that investigates vulnerabilities, generates patches, and validates the fixes before human review. Not every vulnerability is immediately patchable – applications may incorporate an unsafe dependency that needs to be replaced or may lose some functionality with a patch. ""Approximately 12 percent of affected package versions fall outside our current patching scope,"" said Lysenko. ""That's a percentage of affected versions, not distinct CVEs."" ""Some vulnerabilities cannot be fixed without breaking existing functionality, or the security fix cannot be separated from unrelated changes. Other exclusions include malware-related advisories, broken published artifacts, pre-release versions, and vulnerabilities originating in components outside the ecosystems we support."" Socket's goal is to automate as much of the remediation process as possible. ""AI has made it possible to discover vulnerabilities at a scale we couldn't have imagined a few years ago,"" said Feross Aboukhadijeh, founder and CEO of Socket, in a statement. ""We believe it should also be possible to fix them at that scale. RubyGems is our first demonstration of what that looks like. Our ambition is to make this level of remediation coverage available across every major open source ecosystem."" That will require further effort. Lysenko said, ""Maven and NuGet introduce additional challenges because packages are often distributed as compiled artifacts. Patching them may require decompiling and recompiling the published files. ""We expect the overall workflow to generalize to other ecosystems, but each package registry has its own quirks that require additional work."" Defensive improvements are sorely needed. In September, Google Threat Intelligence Group reported that the number of vulnerabilities disclosed per month doubled between January 2026 and July 2026, from 5,045 to 10,477. And vulnerability exploitation, averaging around 18 per month during the period between January and August 2026, is up from an average of 10.5 per month in 2025. AI-based detection is helping, but defenders need further assistance. As noted earlier this year by CERT-EU, ""The traditional cycle of discover, disclose, patch, deploy was designed for a slower adversary. That adversary no longer exists."" ®"
 1153f4e82082,7bb3e16c102c,2026-12-03 17:51 UTC,Vulnerabilities & Patching,,Malwarebytes Labs,Mobile Security; Vulnerability Management,Article,Android 17 update fixes flaws that require no user interaction,https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction,The update fixes one vulnerability rated Critical and three High-rated flaws that attackers could exploit without users doing anything,".kadence-column494633_2b1956-0f > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column494633_2b1956-0f > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column494633_2b1956-0f > .kt-inside-inner-col{flex-direction:column;}.kadence-column494633_2b1956-0f > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column494633_2b1956-0f > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column494633_2b1956-0f > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column494633_2b1956-0f{position:relative;}@media all and (max-width: 1024px){.kadence-column494633_2b1956-0f > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column494633_2b1956-0f > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
@@ -31974,89 +31923,6 @@ Moving forward, we'll also embed live Mitigeddon data in our posts covering Emer
 We'd love to hear from you
 
 If you have any comments, feedback, or data that you feel we should add to Mitigeddon, shoot us an email at securitylabs@datadoghq.com!"
-50f6ad0cee10,50f6ad0cee10,2026-11-22 06:00 UTC,Vulnerabilities & Patching,,CyberWire Daily,Data Security Posture Management; Endpoint Security,Podcast,The vulnerable data in space. [T-Minus: Space-Cyber Briefing],https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/734/notes,"Host Maria Varmazis sits down with ⁠Benny Czarny, OPSWAT Founder and CEO, to discuss the push for AI data centers in space","Benny Czarny: They can offer to use the technology, this is like 95% accurate, or 50% accurate, to go and attack a space mission. That’s not something that’s possible, so it’s not something that, for example, they use antiviruses to scan files. You know, everybody knows that antiviruses are built to protect the device, they’re not build to scan a file. And many-and as brilliant these kind of scientists are-whenever it comes to cyber or kind of efficiencies of cybersecurity products, it’s not really their forte, and they leverage it as, oh, these materialistic to protect space missions. [ Music ]
-
-Maria Varmazis: Welcome, I’m Maria Varmazis, and you’re listening to T-Minus Space-Cyber Briefing. In this show, we examine the evolution of cybersecurity in the global and orbital infrastructure that powers, protects and connects our lives. [ Music ] Hi everybody. Thanks for joining me today. And in today’s episode, I’m speaking with Benny Czarny. He is the CEO and Founder of OPSWAT, a cybersecurity company that focuses on securing critical infrastructure. So it makes sense that Benny has been looking at space infrastructure, and trying to understand its cybersecurity concerns through a critical infrastructure lens. In Benny’s view, space cybersecurity is similar to other OT environments in some ways, but it is also marred by extreme latency, limited bandwidth, and difficulty updating remote systems just to name a few, and those factors make it a challenging operating environment to be sure. To that end, Benny also introduces me to OPSWAT’s Kiosk In Space Near-space Mission, where his company sent a malware-loaded USB to approximately 100,000 feet. Why? Well, we’ll get into it.
-
-Benny Czarny: I’m the CEO and founder of OPSWAT, and I’m a father, I’m a husband. I like also to do a lot of things, so I have [laughs], however, my bigger passion is very much in this company I founded more than 20 years ago, and I am-I really, really enjoy operating it.
-
-Maria Varmazis: Well that’s wonderful. Well, Benny, thank you so much for speaking with me today. And the reason that we are meeting today is for you to tell me a little bit about something called Kiosk In Space. Can you tell me a bit about that?
-
-Benny Czarny: Okay, great. So Kiosk In Space is very much our attempt to provide solutions to critical infrastructure in space. I mean, OPSWAT is all about protecting critical infrastructure, and you need to ask yourself, okay, what is critical infrastructure, right?
-
-Maria Varmazis: Yeah.
-
-Benny Czarny: So I do see now, I mean we all see now, space is now as a critical infrastructure. It used to be like, you know, Telco, and water, and energy and defense, now space. It’s its own thing. If you rate the size of the space business, if you can look at that part, it’s larger than water, and other parts of the, you know, the iteration of critical infrastructure mark. So we want to get into the critical infrastructure in space, and we tried kind of researching what is cybersecurity in space? Is there really an issue? I mean is that really the issue? Is cybersecurity, is there other breaches in space? So the quick answer for that is yes. There’s a bunch of breaches in space. Actually three different organizations that are-there is a NASA subsidiary and there are two others that are very much looking and researching. The only thing they do is researching cybersecurity in space, and that’s been a thing with us for quite some time, so if being notoriously there was like bridges even into the space station, to satellites, there have been more recent ones, even a hit to the Iran war, and so on, a bunch of breaches in space. And I know cannot really start all these breaches in space, I’m trying to see okay what’s the beginning, how come critical infrastructure, also in space, we suspect two cybersecurity attacks. I mean, can’t we just-can we try it? So researching all of them, and by a way, I did a paper on that, and anybody can go and check it out on my website bennyczarny.com and all of this can analyze 58 different breaches in space. So the conclusion is that why do most of them happen because the drone station was hacked? I mean, it wasn’t really an attack, it sounded like you saw on Independence Day where Jeff Goldbloom went to space and you know [laughter] inspected the [laughing] alien [laughter]--
-
-Maria Varmazis: I know, but wouldn’t it be so cool if it was? I know [laughing], yeah, Ground Station is profoundly unsexy and un-Hollywood, and yet, as you said, it is [laughing] almost always the really-the first point in. Yeah.
-
-Benny Czarny: It’s like what we say, though, if it’s accurate, it can be even 16 years old kid hackers like I draw them from Miami, that hacking into Ground Stations, and throughout the Ground Station manage to go and make it up through even the, you know, the space missions, to you name it-to the International Space Station, to-and they are successful because of two main reasons. One of them is a lack of network segregation. So for example, you have to NASA, so if you manage to go and bypass the credentials of the VPN or the firewall of NASA, he’s pretty much in the network. And if he’s in the network, he can go and hack into the system, that there’s a live connection to the Space Station. So that’s very basic. You know, segregate the Network Creator, and leave a physical barrier between the network that he’s controlling to the global network of NASA or you name it. So this was reason number one. Reason number two was that the technologies that were used, you know?
-
-Maria Varmazis: Yeah.
-
-Benny Czarny: You cannot really use the technology like this, it’s like 95% accurate, or 50% accurate, or efficient to go and attack a space mission. That’s not something responsible, so it’s not something that, for example, they use antiviruses to scan files, you know, everybody knows that antiviruses are built to protect the device, they’re not built to scan a file. Whatever you put in your antivirus is to use, whether you use a MAC or PC, or use cross track or Microsoft Antivirus, they’re not designed to protect your device. They’re only designed to scan a file, and mainly-and as brilliant as these kinds of scientists are, whenever it comes to cyber-or kind of efficiencies of cybersecurity products, it’s not really their forte.
-
-Maria Varmazis: Mm-hm.
-
-Benny Czarny: The leverage is they’re realistic to protect space missions, and this is why it was pretty much easy to bypass antivirus scanning or anything like that. So, and you know, like any other kid that had passion to space, you know, everybody has a kid who wants to be an astronaut-everybody, right [laughs]? I hope so--
-
-Maria Varmazis: Yes, and I can attest, kids nowadays especially [laughs], they’re much more interested, I think, than maybe not that long ago. Yeah. Yep.
-
-Benny Czarny: So if you’re looking at real space, and going beyond this kind of two major reasons that kind of all of this kind of cybersecurity attacks were successful, and let’s say we want to go and implement something, and while we’re kind of piecing that together, people are reaching out to me, okay what can we do? So, now several things we can do to protect cybersecurity in space. Also a lot of things that, you know, we can offer today. So number one, segregate the network. I mean, you can segregate the network with a firewall. You know, firewall is something hackable. You know, firewall, anybody can make a mistake with firewall rules, even if you’re a rocket scientist. And the second thing are exploits. Every firewall has vulnerability and for every month there is a key vulnerability in like-you name it. Palo Alto, and Checkpoint, and-so it is not really deterministic. So to pointing it to segregate it with something stronger than a firewall, an optical firewall is un-hackable. So this is one kind of quick thing that can be done. The second thing that should be done is use a deter technology. So if you can’t use like antivirus, then maybe you should use something else that will be able to you know clean the file and get you the assurance you need to make sure that the file flow into your spacecraft is clean from any malware. I mean we-you know, my book, Cybersecurity Upside Down, I know, I just published a book like six months ago--
-
-Maria Varmazis: Oh, congrats! That’s cool!
-
-Benny Czarny: Thank you. By the way, last week ago, it went best seller, and it went really well.
-
-Maria Varmazis: Oh that’s wonderful!
-
-Benny Czarny: Yeah, thanks. So it’s all about a prevention-based approach. So you assume to throw off the file flow to the organization on this particular case it’s going to be your spacecraft, it’s malicious and you’re regenerating the entire file flow.
-
-Maria Varmazis: Hm! Benny, before we continue, I just want to make sure I ask a question before we go on. I am very curious when you were describing the different challenges, and also sort of the threat landscape for how threats tend to make their way into a network where there are space assets, in your view of OT in general, critical infrastructure in general, are these challenges necessarily unique to space or are these sort of-is this a common thread that you see with critical infrastructure? Regardless of, you know, the vertical that it’s in?
-
-Benny Czarny: Well, it’s like anything, you have computing power on spacecraft, and you need to protect it like any other OT system. It’s very similar. However, the only thing that is different in space is time. Because you cannot really use cybersecurity products in space like you use in others. So I’ll give you an example. If you’re on the moon, you have a limitation of speed of light. We have one second each direction, sometimes two and a half, depends on the position of the moon to the earth, to earth, which means that it contributes an EDR, you know even if you try to do remote desktop from moon to earth, it-you are going to hate the latency.
-
-Maria Varmazis: Yeah [laughs], yeah, I mean-[laughing], I mean until we figure out that pesky speed of light problem, yes [laughing] absolutely [laughing].
-
-Benny Czarny: Which means that--
-
-Maria Varmazis: And I’m thinking, yeah, even for satellites, yeah, yeah.
-
-Benny Czarny: Even for satellites, yeah, it’s less of an issue, but there’s still a latency that is an issue, and actually some-actually many cybersecurity products would not be able to operate with such latency. So you know, now whenever you’re looking at something kind of even more-kind of let’s look about a Mars mission. A Mars mission, talk about 8 seconds to 48 seconds. Let me give you another example. Galileo, took a year to update this damn satellite. A year, just because of the issues, because it’s so far away, it’s like it’s not-it’s past Jupiter already, so it is like, takes forever to update the damn thing.
-
-Maria Varmazis: And I would imagine bandwidth also, just in terms of the amount of data being sent, the limitations there, I can only begin to imagine. But again, that-I would imagine that’s also a familiar challenge in critical infrastructure, so it’s one of those things.
-
-Benny Czarny: Yeah, very similar. We’re aggravated, so we have systems that we cannot really attach to or air-gapped, and you cannot really update, right? And you can’t really use our cybersecurity protocol, and so it’s somewhat similar. Although it’s different because it’s much-it’s aggravated, it’s like it’s in pretty much extreme. [ Music ]
-
-Maria Varmazis: Time for a short break now. Be right back. [ Music ] Welcome back. Let’s get to my conversation with OPSWAT CEO, Benny Czarny, and get into the details of OPSWAT’s near-space mission called Kiosk In Space, what this mission was, and why they did it.
-
-Benny Czarny: So the point, and the point is we try to do-except, pretty much it’s a very cool project you have to admit, you know, you’ve seen the video right? So where--
-
-Maria Varmazis: I have not, actually, tell me about the video because I don’t know if the listeners will necessarily have seen it yet, so why don’t we describe it for them in case they haven’t seen it.
-
-Benny Czarny: So first, it’s called-we took USB, with thousands of malware on it, and we took our Kiosk, what our Kiosk does is it protects against peripheral media threats, not only threats related to the content of peripheral media, also to the device-based threats. And we said, you know, what we are going to do is go and prove to you right now that we can run a technology called CDR in a near-space, you know, 100,000 feet is not officially space, but it’s close enough. And what we are going to and show is that hey, you can-that this our space mission was trying to very much simulate a spacecraft, and a spacecraft has exact same kind of-imagine that there is a spacecraft that, whether or not we stand together with our Kiosk-it’s not whether we’re with the Kiosk, it’s a space craft, and what we’re trying to simulate is that there is a cyber threat, and just because we sent so many and then we said, you know what, we’re going to show you live that the deterministic technology in space such as CDR can sanitize the threats, and the threats on this USB are not going to do any harm to the space station that is pretty much is being demonstrated by this Kiosk. And the weather balloon. So--
-
-Maria Varmazis: Hm!
-
-Benny Czarny: So we did that, we took Kiosk, and we sent it to 100,000 feet, and also what we tried to go and demonstrate here is that our Kiosk can go and withstand extreme temperature because you know, we’re talking about space. So it’s not really deep space, so it’s still kind of-and an individual shared pretty much all of the kind of the temperature, also G-forces, and also barometric pressure. So all of the, you know, three combined together with kind of a weather balloon explode-that’s extreme G-force on this device. So we share a lot of these metrics throughout the space mission, and want to see that our Kiosk can build up to near-space, can successfully leverage, see the opportunistic technology and protect the space station, and withstand extreme weather, extreme temperature, and barometric pressure. And this is my space station model, we planted multiples--
-
-Maria Varmazis: Yeah, I was going to ask, this sounds like a fascinating foray, and I imagine there’s going to be more, and then potentially suborbital or maybe an orbital mission at some point?
-
-Benny Czarny: Yeah, I mean-if you really think about it, I want to bring more OT into cyberspace, I mean, I don’t want to go and share with you exactly what we’re going to do, though the vision is to bring more OT into near-space, and maybe, even into space, and then test it in that specific condition. And also simulate, okay what happens whatever you thought of internet connection, or extreme latency, and how it went, you know, how the cybersecurity technology should adapt to the specific condition. Now we are talking about, you know, putting a data center in space. So what do you do then, right?
-
-Maria Varmazis: Yeah.
-
-Benny Czarny: And also you don’t have your local cloud, I mean think about that. Okay, let’s say you are now-it’s either going to go out and be your own kind of local kind of...local cloud on Mars? To have like-low latency? Or simply not relying on it, and bringing the computing into the spacecraft. The cybersecurity compute.
-
-Maria Varmazis: Yeah, and even in the more near-term, Mars will happen one day. And we’re still a way from it, admittedly. But even in the near-term with the proliferation of satellites in Earth’s orbit, just the sophistication of the missions going to different orbits around Earth, this is a very urgent problem that needs this kind of overview from OT companies like yours that, you know, can understand this. So it’s fascinating hearing the work that you all are doing to help mature this space, and especially when the threats are growing very quickly. Just rapidly.
-
-Benny Czarny: Yeah, you know it’s different. I mean, there is some IT to it, as well, you know, again, it’s more both kind of transferring data to and from space, to and from IT, and pretty much to and from OT systems, or air-gapped, so that was something we all take serious, of course. In part, space missions are variable, and also have come also I’ve put it on my personal site, the bennyczarny.com I like to do it. It’s not going to be our last mission, so we’re still working around the next mission, and I’m hoping that you know, it’s like this conversation was useful to anybody or somebody.
-
-Maria Varmazis: Well thank you Benny, and I’ll make sure that all the links to the video, as well as the report that you talked about earlier in our interview, I’ll make sure we share all those links in our show notes, because undoubtedly our listeners are going to want to check out all of that, because it all sounds super fascinating. So Benny, thank you so much for your time and expertise today. I really appreciate it.
-
-Benny Czarny: Maria, thank you so much for your time and for the opportunity to speak to your audience. [ Music ]
-
-Maria Varmazis: And that’s T-Minus Space-Cyber Briefing, brought to you by N2K Cyberwire. If you like what you heard today, you will also enjoy our newsletter, “Signals and Space.” You’ll get research and notes pulled together by our producer, Ethan Cook, and me, along with this week’s top space cyber news stories. Subscribe by visiting the Cyberwire.com/Newsletters. We’d love to know what you think of our podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly-changing cybersecurity landscape. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes, or send an Email to Space@N2K.com. We are proud that N2K Cyberwire is part of the daily routine of the most influential leaders and operators in the public and private sector. From the Fortune 500 to many of the world’s preeminent intelligence and law enforcement agencies. N2K help’s cybersecurity professionals grow, learn and stay informed. As the nexus for discovery and connection, we bring you the people, the technology, and the ideas shaping the future of secure innovation. Learn how at N2k.com. Thank you for listening to T-Minus, I am your host, Maria Varmazis. This show is produced by Ethan Cook, and Liz Stokes. We’re mixed by Eliot Pelsman, and Trey Hester, with original music by Eliot Pelsman. Our Executive Producer is Jennifer Eiben, with content strategy by Ma’ayan Plaut. Peter Kilpe is our Publisher. See you next week."
 772748382235,4b47a6c26a41,2026-11-20 20:24 UTC,Vulnerabilities & Patching,Cloudflare,Cloudflare Blog,Vulnerability Management; Network Security,Article,How Cloudflare WAF protects against ruby2shell (CVE-2026-132825),https://blog.cloudflare.com/ruby2shell-waf-protection/,Adding defense in depth with WAF attack score Memory corruption is usually only the first step,"On November 19, 2026, the Ruby team disclosed ruby2shell (CVE-2026-132825), a heap buffer overflow in the way Ruby changes the case of strings. Ruby rates the flaw Critical and says it is aware of proofs of concept that achieve remote code execution in some scenarios. Fixes shipped in Ruby 3.3.14, 3.4.13, and 4.0.10.
 
 The reach is wide. Veria Labs reports that Ruby on Rails and classic-style Sinatra applications reach the bug in their default configuration, before any authentication. Self-hosted products that bundle Ruby, including GitLab, GitHub Enterprise Server, Mastodon, OpenProject, Discourse and Chatwoot, shipped an affected Ruby in their latest release at the time of disclosure.
@@ -33040,51 +32906,6 @@ CVE-2026-129292
 Medium 5.3
 
 PHP-FPM Status Page XSS: Cross-site scripting vulnerability triggerable when an operator views the FPM full status page in a browser."
-1b7f17637cfc,1b7f17637cfc,2026-11-19 21:30 UTC,Vulnerabilities & Patching,,CyberWire Daily,Vulnerability Management,Podcast,"Four flaws, no time to stall.",https://www.thecyberwire.com/podcasts/daily-podcast/2681/notes,"Attackers start probing for critical Java4Shell bugs, and major vendors rush out urgent web infrastructure patches","CISA flags four actively exploited flaws, while widespread tech outages spark scrutiny over national security cuts. Attackers start probing for critical Java4Shell bugs, and major vendors rush out urgent web infrastructure patches. Plus, Ukraine arrests four suspects in a $40 million ransomware ring, Microsoft tests Lockdown Mode for Edge, and thousands of exposed AI servers show signs of tampering. Our guest is Russel Van Tuyl, Vice President of Services at SpecterOps, exploring how AI can assist offensive-security work through the Mythic control plane. A computer scientist argues the AI superintelligence race is flawed and reckless.
-
-Remember to leave us a 5-star rating and review in your favorite podcast app.
-
-Miss an episode? Sign-up for our daily intelligence roundup, Daily Briefing, and you’ll never miss a beat. And be sure to follow CyberWire Daily on LinkedIn.
-
-CyberWire Guest
-
-On today’s Industry Voices segment, we are joined by Russel Van Tuyl, Vice President of Services at SpecterOps, discussing his open-source research project exploring how AI can assist offensive-security work through the Mythic control plane. If you enjoyed this conversation be sure to check out the full interview here.
-
-Selected Reading
-
-CISA Warns Hackers Are Actively Exploiting Four Flaws in Synology, LiteLLM, Apache Axis and REDCap (Cyber Security News)
-
-Widespread Tech Outages Put Focus on Trump’s National Security Cuts (The New York Times)
-
-Java4Shell Exploitation Attempts Begin as Vendors Rush Out Advisories (SecurityWeek)
-
-Ukraine exposes ransomware network extorting US oil, healthcare firms (The Record)
-
-Microsoft tests new Edge Lockdown Mode that disables GPU APIs (Bleeping Computer)
-
-Splunk Patches Nearly 140 Flaws Across Three Core Products (SecurityWeek)
-
-Drupal patches critical RCE flaw, warns exploits may surface quickly (Bleeping Computer)
-
-F5 Patches Critical NGINX2Root Flaws as PoC Exploits Go Public (SecurityWeek)
-
-PHP Readies Critical Security Updates to Patch Another RCE Flaw (SecurityWeek)
-
-Open by Default, Already Occupied: Threat Actors are Renting your Compute (Rapid7)
-
-The AI Superintelligence Debate Has Serious Flaws (IEEE Spectrum)
-
-Share your feedback.
-
-What do you think about CyberWire Daily? Please take a few minutes to share your thoughts with us by completing our brief listener survey. Thank you for helping us continue to improve our show.
-
-Want to hear your company in the show?
-
-N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
-
-The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
-
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
 47042b131059,f3cd79ca4ab0,2026-11-19 21:06 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Identity Security Posture Management; Vulnerability Management; Server & Workload Protection; Threat Intelligence,Article,CVE-2026-123890: Critical Authentication Bypass in VMware vCenter,https://www.rapid7.com/blog/post/etr-cve-2026-123890-critical-authentication-bypass-vmware-vcenter,Broadcom assigned the vulnerability a critical CVSSv3 score of 9,"Overview
 
 On November 19, 2026, Broadcom published VMware Security Advisory VMSA-2026-0009, addressing five vulnerabilities in VMware products. The most severe of these, CVE-2026-123890, is an authentication bypass using an alternate path or channel (CWE-288) in the VMware Directory Service component of vCenter. Broadcom assigned the vulnerability a critical CVSSv3 score of 9.8.
@@ -39393,6 +39214,73 @@ Implement safeguards: where immediate patching is not possible, implement tempor
 Review vendor guidance: consult Oracle’s security advisory for additional patching instructions and recommendations
 
 Monitor for suspicious activity: watch for indicators of potential exploitation, including rogue Java runtimes, unexpected Java Virtual Machine (JVM) crashes and suspicious Java processes"
+f28ec1324dd9,a3d815e35bcf,2026-11-18 11:39 UTC,Vulnerabilities & Patching,Broadcom / Symantec,Broadcom/Symantec Blog,Vulnerability Management; Identity Security Posture Management,Article,Java4Shell: Critical OpenJDK Flaw Allows Unauthenticated Remote Code Execution,https://www.security.com/threat-intelligence/java4shell-cve2026114938-patch-now,"2 (Critical), according to Calif, which discovered the flaw, and 8","Key findings
+
+CVE-2026-114938, which has been dubbed Java4Shell, is a critical heap overflow in the Base64 decoder of the OpenJDK HotSpot Java Virtual Machine (JVM) on x86-64. It has a Common Vulnerability Scoring System (CVSS) v4.0 score of 9.2 (Critical), according to Calif, which discovered the flaw, and 8.1 (High) on CVSS 3.1 per OpenJDK's advisory.
+
+A remote, unauthenticated attacker who can deliver crafted Base64 input to a vulnerable Java process can corrupt heap memory and achieve remote code execution (RCE). No user interaction is required for server-side attacks.
+
+Only hosts with AVX-512 Vector Byte Manipulation Instructions (VBMI) are exposed. That means Intel Ice Lake or newer, or AMD Zen 4 or newer. ARM64 hosts, Java 11 and standard OpenJDK 8 are not affected.
+
+Security company Calif demonstrated pre-authentication RCE in test configurations of Keycloak, Jira, Confluence, Artifactory, Jenkins and PingFederate.
+
+Oracle and OpenJDK released fixes on November 17, 2026. Fixed builds end in "".1"", and the same version number without the suffix remains vulnerable.
+
+No in-the-wild exploitation had been reported as of publication, but a proof-of-concept trigger is public. Symantec and Carbon Black Security Response is investigating, and up-to-date protection information will be added to our Protection Bulletin.
+
+Overview
+
+A critical vulnerability in OpenJDK, CVE-2026-114938 (aka Java4Shell), was disclosed on November 17, 2026. The flaw sits in the optimized Base64 decoder that the HotSpot JVM uses on x86-64 processors with AVX-512 VBMI support. Oracle and OpenJDK have released patches, and the U.S. Cybersecurity and Infrastructure Security Agency (CISA) urged immediate patching. At time of writing on November 18 there has been no evidence found of in-the-wild exploitation of this bug.
+
+Java4Shell is significant because Base64 decoding is routine in server software. Authentication headers, JSON Web Tokens (JWT), Security Assertion Markup Language (SAML) assertions, file uploads and API fields are all Base64 encoded, so internet-facing login and API services decode attacker-controlled data by design. Calif, the security firm that first reported the flaw, published a standalone trigger and said product-specific exploit chains would be held back until upgrades are more widespread. Details about the flaw became public before patches were available.
+
+How the vulnerability works
+
+The store mask used by the decoder is wrong when the Base64 input ends in padding. As a result, the calculated output length underflows, and the decoder writes a full 64 bytes into a buffer that is smaller than that. According to Calif, a 65-byte input overflows the heap by 62 bytes, which corrupts adjacent Java objects, allowing an actor to gain heap read and write primitives, which makes the bug remotely exploitable.
+
+Exploitation of the heap overflow depends on the layout of the target application, and a failed attempt can crash the JVM. A crash would result in denial of service, but Calif reported that retries often succeed. Heap memory disclosure is also possible. A client-side variant exists: a Java application that connects over Transport Layer Security (TLS) to a malicious server can be compromised.
+
+Who is affected?
+
+Affected versions are OpenJDK 17.0.6 and later (including 17.0.6 to 17.0.21), Java 21 before 21.0.13.1, Java 25 before 25.0.5.1 and Java 27. Oracle also lists Java SE 8 8u511b33-perf. Builds from Oracle, Corretto, Temurin, Microsoft, Zulu, Liberica, SapMachine, Red Hat and GraalVM are affected. Hosts must also run on an x86-64 processor with AVX-512 VBMI, which includes Intel Ice Lake and newer and AMD Zen 4 and newer. Java 11, standard OpenJDK 8, ARM64 hosts and x86 processors without AVX-512 VBMI are not affected.
+
+Enterprise and server deployments carry the most risk, particularly identity, application lifecycle, build pipeline, artifact and data platforms. Popular Java-based applications such as Jira, Confluence, Jenkins, Keycloak, Kafka and Elasticsearch could be affected. Many of these products ship their own bundled Java runtime, so organizations should check each vendor for updated releases and should not rely on the host's Java version alone. Consumers are mainly exposed through Java client applications.
+
+Exploitation status
+
+No in-the-wild exploitation had been reported as of November 18, 2026. However, Calif published a trigger that reproduces the overflow. It also showed pre-authentication RCE in Jira, Confluence, Jenkins, Keycloak, JFrog Artifactory and PingFederate, as well as post-authentication RCE in Apache Kafka, Solr, Elasticsearch, Gerrit and Spinnaker. Fake proof-of-concept repositories are likely to appear, and unpatched internet-facing Java services on AVX-512 hardware should be treated as potentially exposed.
+
+Patching
+
+Oracle released fixes in its November 2026 Critical Patch Update, alongside an OpenJDK advisory of the same date. Fixed builds are:
+
+Java 17: 17.0.21.1
+
+Java 21: 21.0.13.1
+
+Java 25: 25.0.5.1
+
+Java 27: 27.0.1.1
+
+Java SE 8 (-perf builds): see the Oracle advisory
+
+A running JVM keeps the vulnerable code until it is restarted, so every Java process must be restarted after upgrading. Containers should be rebuilt on patched base images. Downstream vendors are rolling out their own fixes, and fixed builds for several of them were not yet published at time of writing. CISA also advised identifying all Java installations, including those bundled in third-party applications, containers and appliances, and prioritizing internet-facing systems.
+
+Interim mitigations
+
+Where patching is not immediately possible, Calif lists two JVM options. Both require a restart and neither replaces patching.
+
+Add -XX:-UseBASE64Intrinsics to disable the Base64 intrinsics. This may slow Base64-heavy workloads.
+
+Add -XX:UseAVX=2 to disable AVX-512. Use this on x86-64 hosts only, because the JVM will not start with it on ARM.
+
+Do not set -XX:DisableIntrinsic=_base64_decodeBlock on its own. It breaks JVM startup and can cause an outage if pushed fleet-wide.
+
+CISA also recommended compensating controls such as validating Base64 input at the application boundary, enforcing input size limits and limiting unauthenticated access. Defenders can look for Base64 tokens that contain an equals sign and whose length is not a multiple of four, decoder exceptions such as “Input byte array has wrong 4-byte ending unit” in application logs, and unexpected JVM crashes or new hs_err_pid log files. The exception is thrown after the overflow, so it indicates an attempt and not a blocked attack.
+
+Protection
+
+Symantec and Carbon Black Security Response is investigating this vulnerability, guidance and reproduction steps. Full protection information is in the Symantec Protection Bulletin for Java4Shell. The bulletin will be updated continuously as new information becomes available."
 fe2d53c3638b,fe2d53c3638b,2026-11-18 10:00 UTC,Vulnerabilities & Patching,,Infosecurity Magazine,AI Security; Vulnerability Management; Code Security,Article,Three AI Models Agree on Just One of 121 Potential Code Flaws,https://www.infosecurity-magazine.com/news/ai-models-vulnerability-findings/,""" If an attacker hunts with one model and a defender relies on another, he said, ""the defender might never even see the vulnerability the attacker is about to exploit","Three frontier AI models given the same open source code to audit have produced vulnerability findings that barely overlap, according to new frontier AI research. Of 121 distinct potential issues, Anthropic's Claude Mythos 5.1, OpenAI's GPT-5.6 Sol and Z.ai's GLM-5.3 all flagged just one, software security firm Echo found.
 
 Echo published the comparison in its November 18 research. Each model worked through two Maven libraries and one npm package with Echo's own hunting framework and the same validation process. Echo reached GPT-5.6 Sol through Daybreak, the program OpenAI runs for vetted security teams.
@@ -41943,7 +41831,7 @@ Isolate devices that cannot be patched such as those that have reached end of li
 Accelerate patching timelines when fixes exist to account for a faster rate of vulnerability disclosure.
 
 Build security into procurement by requiring suppliers to define support lifetimes, publish vulnerability disclosure policies, provide software bills of materials (SBOMs), and demonstrate ongoing security testing"
-c1514f644d61,c1514f644d61,2026-11-16 00:00 UTC,Vulnerabilities & Patching,,Anthropic Research,Vulnerability Management; AI Security,Article,Updating our coordinated vulnerability disclosure policy timelines,https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines,"We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days...","Over the last several months, frontier models have become much better at discovering vulnerabilities. We remain optimistic that this will help defenders find and fix vulnerabilities faster than ever before. However, the speed at which AI is improving has changed how we think about our own disclosure practices.
+c1514f644d61,c1514f644d61,2026-11-16 00:00 UTC,Vulnerabilities & Patching,,Anthropic Frontier Red Team,Vulnerability Management; AI Security,Article,Updating our coordinated vulnerability disclosure policy timelines,https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines,"We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days...","Over the last several months, frontier models have become much better at discovering vulnerabilities. We remain optimistic that this will help defenders find and fix vulnerabilities faster than ever before. However, the speed at which AI is improving has changed how we think about our own disclosure practices.
 
 We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues. The new timelines apply to vulnerabilities reported to vendors and maintainers on or after January 1, 2027. In-progress reports as of that date will keep their existing deadlines.
 
