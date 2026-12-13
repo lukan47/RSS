@@ -97,59 +97,6 @@ Fortinet suggests a few workarounds in FortiManager for customers who can’t im
 A third alternative is to disable administrative access on the HTTP or HTTPS interface.
 
 The US Cybersecurity and Infrastructure Security Agency (CISA) has added the CVE to its Known Exploited Vulnerabilities (KEV) catalog, giving US federal agencies until Dec. 13 to upgrade."
-f8cc3db908c9,ef3fd1ed27a9,2026-12-10 19:20 UTC,Vulnerabilities & Patching,Fortinet,Security Affairs,Vulnerability Management; Threat Intelligence,Article,Fortinet Fixes Critical FortiManager Flaw Exploited in the Wild,https://securityaffairs.com/205197/hacking/fortinet-fixes-critical-fortimanager-flaw-exploited-in-the-wild.html,"“This vulnerability was found being exploited in the wild on FortiManager” The company confirmed that attackers have exploited the vulnerability against FortiManager systems,...","Fortinet patches an actively exploited critical flaw in FortiManager and FortiAnalyzer, urging users to update and check for compromise.
-
-Fortinet released security updates to address a critical vulnerability, tracked as CVE-2026-147577 (CVSS score 9.6), in FortiManager and FortiAnalyzer that attackers are already exploiting in the wild. The flaw allows unauthenticated attackers to execute unauthorized code or commands by sending specially crafted HTTP or HTTPS requests to the administrative interface.
-
-Fortinet disclosed the issue in security advisory FG-IR-26-290, describing it as an authentication bypass caused by improper authentication handling (CWE-287).
-
-“An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.” reads the company’s advisory. “This vulnerability was found being exploited in the wild on FortiManager”
-
-The company confirmed that attackers have exploited the vulnerability against FortiManager systems, although it has not disclosed the number of compromised devices or attributed the attacks to a specific threat actor.
-
-The vendor has also published several indicators of compromise (IoCs) to help defenders investigate potential intrusions. These include the following IP addresses:
-
-166.88.100[.]226
-
-13.193.195[.]208
-
-96.126.191[.]254
-
-107.149.105[.]246
-
-Fortinet also identified a suspicious file, /tmp/a_auth_keys.bak, that may indicate compromise. Administrators can check for its presence by running the following command:
-
-diagnose system filesystem list tmp
-
-The vulnerability affects FortiManager, FortiAnalyzer and their cloud versions. Below are the impacted releases:
-
-FortiAnalyzer 8.0.1 through 8.0.2 and 7.6.8
-
-FortiAnalyzer Cloud 8.0.1 through 8.0.2 and 7.6.8
-
-FortiManager 8.0.1 through 8.0.2 and 7.6.8
-
-FortiManager Cloud 8.0.1 through 8.0.2 and 7.6.8
-
-Fortinet released versions 8.0.3 and later, and 7.6.9 and later to fix the vulnerability. The 7.4 and 7.2 branches are not affected by this particular vulnerability.
-
-Organizations that cannot immediately install the updates should restrict access to the management interfaces. Fortinet recommends using local-in policies on FortiManager to allow connections only from trusted administrator IP addresses, or configuring trusted hosts for every administrative account. Disabling the HTTP and HTTPS interfaces is another option where operationally possible.
-
-CVE-2026-147577 is not the only serious security issue addressed in Fortinet’s December updates. The company also published fixes for several other vulnerabilities affecting its management and security products.
-
-Two of the most severe flaws are CVE-2026-149137 (CVSS 9.8), a path traversal vulnerability affecting FortiManager and FortiAnalyzer that could allow unauthenticated attackers to execute arbitrary commands, and CVE-2026-142383 (CVSS 9.8), a FortiWeb flaw that could let remote attackers bypass authentication and gain administrator-level access. Fortinet has released patches for both vulnerabilities but has not reported their exploitation in the wild.
-
-The Hong Kong Computer Emergency Response Team (HKCERT) has also published an alert covering multiple Fortinet security issues disclosed on December 9, including these vulnerabilities.
-
-The latest disclosures highlight the risks associated with internet-accessible management platforms. A successful compromise of FortiManager is particularly concerning because the platform centrally manages firewall configurations and security policies across an organization’s infrastructure. Attackers gaining control of such a system could potentially use its privileged position to affect multiple managed devices.
-
-Organizations should prioritize patching CVE-2026-147577, check the published indicators for signs of compromise, and review access to their management interfaces. Installing the updates alone may not be sufficient if attackers have already gained access to a system.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, CVE-2026-147577)"
 564e6d7d0031,564e6d7d0031,2026-12-11 00:14 UTC,Vulnerabilities & Patching,Fortinet,The Hacker News,Vulnerability Management; Identity Security Posture Management,Article,Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation,https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html,"A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed","A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.
 
 Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.
@@ -232,7 +179,7 @@ A phishing attempt illustrates how these services work together. DNS filtering c
 The NGFW Service Bundle also provides post-transfer sandboxing, analyzing suspicious files after they’re transferred to help identify previously unknown malware. Antispam, video filtering, and malicious certificate detection help address other risks in email and web traffic. The bundle also includes 24x7 FortiCare Premium support.
 
 Bundling these services lets teams manage multiple protections through their existing firewall policies. For example, they can filter employee traffic with web and DNS controls while using intrusion prevention to help protect the applications employees depend on."
-55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
 
 In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 
@@ -283,7 +230,7 @@ EXE
 DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b"
-d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
 
 In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 
@@ -841,3 +788,4 @@ Download the FortiGuard Labs Holiday Season Cyber Threats Report 2026 for the fu
 762252b7c6c4,762252b7c6c4,2026-11-19 11:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Westlands Advisory Names Fortinet a Leader in OT Cybersecurity Platforms,https://investor.fortinet.com/news-releases/news-release-details/westlands-advisory-names-fortinet-leader-ot-cybersecurity,"Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif","Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT"
 4bcc7c2342b7,4bcc7c2342b7,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Network Security,Article,Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5,,
 2ab776f48c20,2ab776f48c20,2026-11-18 08:00 UTC,Vulnerabilities & Patching,Fortinet,Google News: SonicWall,Network Security; Vulnerability Management,Article,Hackers Target Cisco & Fortinet VPN Vulnerabilities in New Wave of Cyberattacks,https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTlUSFBTcjNJVGlUX0Q5cEZIV1B3ekJmQ2tpUWdDbUdLOFlIcUhLWkI0VEZxbnNwR0pOMmJ5Wm91VVRZVm45ckxoRDJUWEd6dTA2UWhITElwWlQxTEw3OVRBU2ZGamozbW1EUWNHbmZReEFyeGxTNnRrTVNDT2c1aS11TF9ycndyTVVubTlZMVRITUZLNGl2LVV1Q1cwWFZIQW53SA?oc=5,,
+9feeb9d21c8e,9feeb9d21c8e,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Endpoint Security; Network Security,Article,Hackers Use Stolen FortiGate VPN Credentials to Access Corporate Networks and Deploy Custom Malware,https://news.google.com/rss/articles/CBMicEFVX3lxTFBuR29xMjFLNjU2aUtSU2lUaFUzSmVBZ1MwdERWYVQwZXJnVkdHZVJrVzlrdVE3Ylc1RFdETUlBYjJveFVLOWRXR2REcVdhZ0RQZWVvNUJLRDR4cWIzekk5THZaMFpRTWFVSjlmV19IUkvSAXZBVV95cUxNR1RwNGh6X2ZuYjhvQTlEUnN0LVV1SzFXT1ZwTndDRURDTkwtRF9VTlgwMlhVcTYtQzV0aERWSU90dl9VaHRHRzUtRXFWV1M1RGc3aVdYT0xGY2JlR0kyT0l5ZU4yY2tFd3o3WGZqcXAzVmU0bWVn?oc=5,,
