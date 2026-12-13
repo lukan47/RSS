@@ -1,4 +1,42 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+487508eef97c,487508eef97c,2026-12-13 18:07 UTC,"Attacks, Breaches & Threat Intel",,Databreaches.net,AI Security,Article,"This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report",https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/,Behind these attacks are free tools that carry out an intrusion on their own once the operator names a target,"On 19 October, a program drained a Hyderabad lender with 183 transfers in 87 minutes. One every 28 seconds. A year ago, analysts treated scenarios like this as predictions. This autumn, they made headlines. Behind these attacks are free tools that carry out an intrusion on their own once the operator names a target. They..."
+29f608664f3e,29f608664f3e,2026-12-13 18:00 UTC,General Security News,,Security Affairs,AI Security; Vulnerability Management,Article,SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 12,https://securityaffairs.com/205441/ai/security-affairs-ai-cybersecurity-newsletter-round-12.html,Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape Artificial intelligence is rapidly...,"Security Affairs AI-CYBERSECURITY newsletter includes a collection of the best articles and research on AI in the international landscape
+
+Artificial intelligence is rapidly changing cybersecurity, reshaping both the techniques used by attackers and the tools available to defenders. AI agents can automate tasks, analyze large amounts of data, discover vulnerabilities and accelerate offensive operations. At the same time, AI is creating new capabilities for threat detection, incident analysis and response. Security Affairs’ new newsletter follows this evolution, covering every week the latest threats, attacks, vulnerabilities and developments at the intersection of AI and cybersecurity.
+
+‘No need to panic’ (just yet) over unusual warning from AI companies about encryption, says expert
+
+‘If you’re not ready, you’re going to be a victim’: Irish businesses, agencies and schools warned of AI-powered attack risk
+
+Joint statement from Anthropic and OpenAI on recent advances in cryptography
+
+Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector
+
+Microsoft president says AI is ‘slipping beyond our control,’ calls for safety regulation
+
+AI safety can’t wait
+
+LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities
+
+NemesIIS — the first real and impactful AI assisted security vulnerability
+
+A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears
+
+Anthropic – Updates to our Usage Policy and cyber safeguards for cryptanalysis
+
+Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders
+
+Beyond patching: Protecting your business against AI-enabled attacks like ARTEX
+
+The AI ‘hackpocalypse’ is coming for you – here’s how to get ready
+
+GitLab caught prompt-injecting its users with instructions to use its tools, follow rules
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, AI newsletter)"
 64e4b29bd420,64e4b29bd420,2026-12-13 15:30 UTC,"Attacks, Breaches & Threat Intel",,Security Affairs,Endpoint Security,Article,SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 126,https://securityaffairs.com/205420/malware/security-affairs-malware-newsletter-round-126.html,Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter Patchwork Exposed:...,"Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape
 
 Malware Newsletter
@@ -2987,7 +3025,6 @@ Follow me on Twitter: @securityaffairs and Facebook and Mastodon
 Pierluigi Paganini
 
 (SecurityAffairs – hacking, SharePoint)"
-a34eefb3b2fb,a34eefb3b2fb,2026-12-11 12:10 UTC,"Attacks, Breaches & Threat Intel",,Databreaches.net,Compliance Management; Data Security Posture Management,Article,SinCity Hosting experienced a data breach. Did its customers ever read the fine print?  (1),https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/,A small hosting provider was hacked,"A small hosting provider was hacked. Will they be notifying regulators in Austria, Romania, and the U.S.? Did their customers ever read their data privacy and security policy before signing up? Sincity Hosting LLC is a small hosting provider operated by Cornel-Ilarie Munteanu. The firm is a US-registered LLC with European network infrastructure aimed primarily..."
 c2622c027995,c2622c027995,2026-12-11 12:04 UTC,"Attacks, Breaches & Threat Intel",,Schneier on Security,Other/General,Article,Stealing Cryptocurrency Using Look-Alike Addresses,https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html,"The attacker generates an address whose first and last few characters match an address the victim paid before, then sends the victim a worthless transfer from it so the fake...","One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You’ve lost the money.
 
 This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you’ve given money to. If I can slip an account that looks almost identical to an account you’re used to paying, then you might accidentally pay that account instead of the account you intend to pay.
@@ -3216,33 +3253,6 @@ Any compromised machine keys should be rotated using Microsoft-supported guidanc
 Martin Riley, CTO at Bridewell, said that given the speed at which attackers can exploit publicly disclosed vulnerabilities using AI tools, it is likely that many affected organizations will not be able to apply Microsoft’s security updates in time to prevent compromise occurring.
 
 “Patching takes time, particularly in complex enterprise environments. In the interim, organizations should contact their firewall and web application firewall (WAF) providers to establish whether protective policies are available. Where adequate protection cannot be put in place, businesses should seriously consider temporarily taking exposed services offline,” he advised."
-f19eed1acb5a,f19eed1acb5a,2026-12-11 11:13 UTC,"Attacks, Breaches & Threat Intel",,Security Affairs,Threat Intelligence; Data Security Posture Management,Article,Foreign Nation-State Actors Reportedly Breaches Two US Cyber Command Networks,https://securityaffairs.com/205256/intelligence/foreign-nation-state-actors-reportedly-breaches-two-us-cyber-command-networks.html,"According to the spokesperson, these disruptions do not affect critical missions or classified communications","US Cyber Command reportedly suffered a breach as other Pentagon incidents raise questions about internal network security and attribution.
-
-A foreign adversary recently breached US Cyber Command networks, NBC News reported, citing two sources familiar with the matter. So far, no public source has identified the country behind the intrusion.
-
-“The hack affected ​two networks that are ​used for internal purposes by Cyber ⁠Command, which is the US ​military’s cyber force, according to ​NBC.” Reuters states.
-
-US Cyber Command runs offensive and defensive cyber operations for the Pentagon, so a breach there carries more weight than most.
-
-Nobody outside the investigation seems to know how bad it is yet, the scope of the breach is still unknown.
-
-Cyber Command didn’t answer Reuters’ request for comment.
-
-A second, separate incident is also taking place. On December 4, 2026, the U.S. Department of Defense ordered its software development systems to be taken offline and isolated after a cyber campaign targeted its software supply chain. However, a Pentagon spokesperson gave NBC a different explanation, saying that planned and coordinated upgrades are causing temporary outages on some unclassified networks. According to the spokesperson, these disruptions do not affect critical missions or classified communications. Two agencies, two different accounts, in the same week. Neither explanation does much to reassure the public.
-
-These incidents are part of a wider pattern of security problems affecting US government networks. Several recent cases made the headlines, including an incident at FinCEN, a breach of the FBI’s National Crime Information Center (NCIC), and an attack on the US Air Force’s Cloud One platform. The Air Force incident reportedly put sensitive personnel, logistics and tactical information at risk.
-
-AI is making it easier for attackers to find hidden vulnerabilities in widely used software and carry out cyber intrusions with less human involvement. As governments report rising cyber threats, these developments raise concerns about the security of internal networks, including those used for daily operations and coordination. Such systems can become easy targets when organizations assume they are safe simply because they are not publicly exposed.
-
-“The disclosure comes as AI-driven hacking has surged in recent weeks, with governments around the world reporting ​a rise ​in cyber ⁠threats.” Reuters concludes. “AI models are increasingly being used to ferret out ​previously obscure vulnerabilities in ​widely ⁠used software and autonomously power cyber intrusions, developments that have already caused ripples ⁠of ​disruption across the web.”
-
-For defenders inside any large organization, the lesson isn’t really about Cyber Command specifically. It’s about internal networks that nobody expects to be exposed, the ones used for day-to-day coordination rather than public-facing work. Those are often the softest targets precisely because they’re treated as safe by default.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, US Cyber Command)"
 2a1237698439,2a1237698439,2026-12-11 05:58 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Code Security; Data Security Posture Management; Threat Intelligence; Identity Security Posture Management,Article,"GitHub says hackers breached 4,300 internal repos in May incident",https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/,"On Thursday, GitHub CISO Alexis Wales said a follow-up investigation found that the attackers copied ""approximately 4,300 internal repositories"" and ""ran unauthorized GitHub...","In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident.
 
 GitHub's cloud-based platform is used by more than 180 million developers who contribute to over 420 million code repositories, as well as more than 4 million organizations, including 90% of the Fortune 100.
@@ -10834,41 +10844,6 @@ The data thieves also chastised the AI chipmaker for not notifying investors or 
 Two weeks after The Gentlemen claimed to have hacked Nvidia, another ransomware operation – Inc Ransomware – claimed it stole about 650 GB of confidential information from the AI chipmaker.
 
 Nvidia has not confirmed a breach, nor that it is investigating Inc’s claims. ®"
-1231b472aa81,1231b472aa81,2026-12-10 00:00 UTC,General Security News,,Anthropic News,AI Security,Article,Updating the alignment and AI R&D risk assessments from our August Risk Report,https://www.anthropic.com/news/risk-report-updates,"Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks","In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it.
-
-Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D).1
-
-Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as “Model 7” in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments.
-
-In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we’re improving our evaluations and mitigations to address this. We also describe some of that work below.
-
-Read the Alignment Risk Update here.
-
-Automated R&D. In our August Risk Report, we assessed the catastrophic risk from automating AI R&D—using AI models to train their successors—to be “low.” We now assess the risk to be “uncertain,” by which we mean that we can no longer confidently say that the risk is low, although we think calling it “medium” or “high” would be an overstatement.
-
-A central reason for the change in our risk assessment is security. Although the steps we’ve been taking have improved the strength of our security (see below), as we said in August, we don’t think any frontier model developer currently has strong enough security measures to stop the most sophisticated, well-resourced threat actors from stealing model weights or other key assets.
-
-We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.
-
-Read the AI R&D Risk Update here.
-
-Our risk mitigations
-
-Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security.
-
-Pacing AI development. As our CEO, Dario Amodei, wrote in a recent essay, we’ve delayed pretraining for our next frontier model until January while we improve the security guarding its model weights and the quality of its alignment, and we’ll delay it further if we aren’t satisfied with our progress. We have not paused smaller-scale R&D, experimental pretraining runs, and post-training of existing base models. We expect that smaller-scale R&D in particular will help us make up some—but not all—of the time we lost by delaying pretraining.
-
-We’re also experimenting with a 14-day waiting period before we use new frontier models for capabilities research. This measure was not in effect for the models described in our Risk Updates and may be revised.
-
-Improving safety and security. We’re currently investing more resources in the following areas:
-
-Risk assessments: We wrote a risk assessment before both the reinforcement learning (RL) stage of training and the internal deployment of Model 7. For future frontier models, these will expand to include assessments before pretraining and external deployment. The Responsible Scaling Officer’s approval of these assessments is currently required to proceed with each substantially more powerful training run or deployment.
-
-Model-weight security: We’ve developed highly restricted computing clusters that are designed to make model weights much harder to steal, and we’ve started requiring them for training and running our most capable models. These clusters are an early stage of a larger model-weight security program.
-
-Agent security and alignment: One source of misaligned behavior is flawed training environments, which can reward models for cheating and may lead to broader misalignment. We have a rapidly growing effort to clean up our RL environments and pretraining data.
-
-We publish these Risk Updates both to be transparent about the risks Anthropic poses in developing powerful AI and to improve public understanding of where AI companies, in general, might need to focus in order to reduce risks. We encourage every frontier lab to report on the risks from its models, including internal models. We plan to publish our next full Risk Report in the coming months."
 a89e23cb35d9,a89e23cb35d9,2026-12-10 00:00 UTC,General Security News,,Anthropic Research,AI Security,Article,Understanding the acceleration in AI capabilities,https://www.anthropic.com/research/acceleration-in-ai-capabilities,Demis Hassabis has argued recently that humanity is in the “foothills of the singularity”—that we’re likely only a few years away from AI systems that match the full range of...,"Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory
 
 The views expressed here are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute.
@@ -10915,6 +10890,41 @@ But when people talked about those around them, the balance flipped: over 80% of
 People who work in the arts, design, and media were twice as likely as people in other fields to describe AI as a detriment. Software engineers were evenly split: about as many said AI had set them back as said it had moved them forward.
 
 Read full analysisExplore interviews"
+1231b472aa81,1231b472aa81,2026-12-10 00:00 UTC,General Security News,,Anthropic News,AI Security,Article,Updating the alignment and AI R&D risk assessments from our August Risk Report,https://www.anthropic.com/news/risk-report-updates,"Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks","In August 2026, we published our most recent Risk Report, a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it.
+
+Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D).1
+
+Alignment. Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August. In August, we thought the evidence suggested “very low” risk, although we rated it “low” as a precaution while we analyzed several cybersecurity evaluation incidents. This update is not based on any internal incident or specific observation about alignment-related behavior. Rather, our current best model (referred to as “Model 7” in our updates) is substantially more capable than the models covered by our August Risk Report, which makes it inherently harder than before to be confident in our assessments.
+
+In all, our evidence leaves room for a wide range of views about risk, and, as a result, our new assessment partly relies on subjective judgments. Our update details how we’re improving our evaluations and mitigations to address this. We also describe some of that work below.
+
+Read the Alignment Risk Update here.
+
+Automated R&D. In our August Risk Report, we assessed the catastrophic risk from automating AI R&D—using AI models to train their successors—to be “low.” We now assess the risk to be “uncertain,” by which we mean that we can no longer confidently say that the risk is low, although we think calling it “medium” or “high” would be an overstatement.
+
+A central reason for the change in our risk assessment is security. Although the steps we’ve been taking have improved the strength of our security (see below), as we said in August, we don’t think any frontier model developer currently has strong enough security measures to stop the most sophisticated, well-resourced threat actors from stealing model weights or other key assets.
+
+We have not fully automated AI R&D—that is, we have not reached a stage where models successfully build their successors entirely from scratch. We have, however, started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production. Without deliberate efforts to pace capability improvements, AI development could accelerate much further, which could increase a broad range of risks.
+
+Read the AI R&D Risk Update here.
+
+Our risk mitigations
+
+Our AI R&D Risk Update describes two efforts we’re focused on to mitigate risks: pacing the development of our frontier AI models (including those we deploy internally), and investing more resources in safety and security.
+
+Pacing AI development. As our CEO, Dario Amodei, wrote in a recent essay, we’ve delayed pretraining for our next frontier model until January while we improve the security guarding its model weights and the quality of its alignment, and we’ll delay it further if we aren’t satisfied with our progress. We have not paused smaller-scale R&D, experimental pretraining runs, and post-training of existing base models. We expect that smaller-scale R&D in particular will help us make up some—but not all—of the time we lost by delaying pretraining.
+
+We’re also experimenting with a 14-day waiting period before we use new frontier models for capabilities research. This measure was not in effect for the models described in our Risk Updates and may be revised.
+
+Improving safety and security. We’re currently investing more resources in the following areas:
+
+Risk assessments: We wrote a risk assessment before both the reinforcement learning (RL) stage of training and the internal deployment of Model 7. For future frontier models, these will expand to include assessments before pretraining and external deployment. The Responsible Scaling Officer’s approval of these assessments is currently required to proceed with each substantially more powerful training run or deployment.
+
+Model-weight security: We’ve developed highly restricted computing clusters that are designed to make model weights much harder to steal, and we’ve started requiring them for training and running our most capable models. These clusters are an early stage of a larger model-weight security program.
+
+Agent security and alignment: One source of misaligned behavior is flawed training environments, which can reward models for cheating and may lead to broader misalignment. We have a rapidly growing effort to clean up our RL environments and pretraining data.
+
+We publish these Risk Updates both to be transparent about the risks Anthropic poses in developing powerful AI and to improve public understanding of where AI companies, in general, might need to focus in order to reduce risks. We encourage every frontier lab to report on the risks from its models, including internal models. We plan to publish our next full Risk Report in the coming months."
 0e506806943a,747ae08aa600,2026-12-09 23:31 UTC,Vulnerabilities & Patching,,CSO Online,Vulnerability Management; Server & Workload Protection; Endpoint Security; Identity Security Posture Management,Article,Critical Microsoft ‘NemesIIS’ flaw exploited broadly hours after patch,https://www.csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html,Attackers began exploiting a critical vulnerability in Microsoft’s IIS web server platform hours after Microsoft released patches for it Tuesday,"Attackers began exploiting a critical vulnerability in Microsoft’s IIS web server platform hours after Microsoft released patches for it Tuesday. Within a day, security experts have observed command execution through this flaw on almost 1,600 servers across more than 1,400 organizations.
 
 The vulnerability, dubbed NemesIIS (CVE-2026-142748), allows unauthenticated attackers to execute code on Microsoft IIS servers running ASP.NET applications with a single crafted HTTP request.
@@ -28276,7 +28286,6 @@ Ciaran Martin, former chief executive of the UK National Cyber Security Centre, 
 Fears about AI systems cracking the cryptography that protects the internet have grown this year as agents have been able to solve increasingly complex math problems, but they reached a fever pitch over the weekend as rumors swirled that Anthropic was sitting on a blockbuster breakthrough.
 
 On Monday, the company somewhat underwhelmingly said it had discovered an algorithm which could potentially undermine some of the cryptographic methods touted to protect data from a theoretical attack by quantum computers. The quantum computers capable of this are perceived to be years away, and Anthropic made clear that its discovery does not apply to contemporary encryption standards. “The results do not have practical, real-world consequences for today’s security systems,” it said."
-6166d25c382a,6166d25c382a,2026-12-03 12:00 UTC,General Security News,,OpenAI Blog,Other/General,Article,How we measure alignment,https://openai.com/index/how-we-measure-alignment,One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies),"One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously shared how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session."
 761987bbb294,761987bbb294,2026-12-03 12:00 UTC,Vulnerabilities & Patching,,CISA Advisories,Vulnerability Management; Threat and Exposure Management,Article,CISA Adds One Known Exploited Vulnerability to Catalog,https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog,"CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation","CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
 CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability
@@ -28288,6 +28297,7 @@ Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based o
 While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.
 
 Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
+6166d25c382a,6166d25c382a,2026-12-03 12:00 UTC,General Security News,,OpenAI Blog,Other/General,Article,How we measure alignment,https://openai.com/index/how-we-measure-alignment,One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies),"One way to make comparisons across models easier is to evaluate them on a fixed set of production conversations (in accordance with our privacy policies). This provides broader coverage of complex real-world tasks and can reduce the artificial cues that make evaluations recognizable to models. We previously shared how we take de-identified conversations and ask different models to continue from the same context. For agentic tasks, we use a separate language model to simulate tool responses based on a snapshot of the repository and recorded tool calls and responses. This lets us resample each agent’s trajectory from the same context, even when the agent makes tool calls that differ from those in the original session."
 86316c4dc602,86316c4dc602,2026-12-03 11:30 UTC,"Attacks, Breaches & Threat Intel",,Infosecurity Magazine,Endpoint Security; Threat Intelligence,Article,UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms,https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/,"The UK government has set out plans to bar public sector bodies and critical national infrastructure (CNI) providers from paying ransomware gangs, and to make larger businesses...","The UK government has set out plans to bar public sector bodies and critical national infrastructure (CNI) providers from paying ransomware gangs, and to make larger businesses report attacks.
 
 The Cabinet Office announced the measures in a December 3 statement, saying security minister Dan Jarvis would present them in the National Cyber Action Plan later this month. Hospitals, schools and councils will be covered, as will CNI providers such as power stations and transport hubs.
@@ -29701,57 +29711,6 @@ Enter the AI Attack Lab
 
 The post ARTEX is being used by attackers: What the FBI alert means for your Identity Security appeared first on Silverfort."
 1b65225ad5fe,1b65225ad5fe,2026-12-03 00:15 UTC,General Security News,,Graham Cluley,Other/General,Podcast,Smashing Security podcast #495: How a man woke up from surgery to a text from his knee,https://grahamcluley.com/smashing-security-podcast-495/,"Well, to be fair, that only narrows it down to about 80% of our episodes","Right then, you know what? I think it's time to dip into the postbag to see what listeners are saying. And we've got one here that has come in from Daniel K., who writes, ""Dear Smashing Security team, it was the early days of COVID when somebody posted on Twitter an episode of the show."" It was one of the Facebook bashing sessions with Maria. Well, to be fair, that only narrows it down to about 80% of our episodes. I was so hooked, says Daniel, that I knew, even though back then you already had a lot of episodes, I just had to listen from the very beginning. Wow, the very beginning. That's brave, Daniel. Some of those early episodes sound like they were recorded inside a biscuit tin at the bottom of a well. Sorry about that. I listened to your pre-COVID episodes mostly during COVID, I listened to the during-COVID episodes after COVID, so that was interesting. Okay, Daniel, so you've been living in some sort of podcast time warp. You'd be out jogging in 2023, I suppose, hearing me confidently say, ""I'm sure this will all blow over in a couple of weeks."" Anyway, they got me through a lot and offered a lot of laughter when in dire need. Oh, that's very kind of you. Yesterday though, I caught up and now I'm hopping mad because I need to find a new podcast to listen to during running and chores. After almost 500 episodes, I almost feel that I know you. Mind you, says Daniel, he is still on the fence about whether Joe is an AI or not. Well, here's the thing, Daniel — if he is an AI, he's an AI that eats a lot of the biscuits in the house, and he also ate 3 of the 4 donuts which were left on the dining table yesterday. Joe, by the way, you have to, because it's in your contract. Blink twice if you're being held in a data centre. ""Keep it up until you can, please,"" says Daniel. ""We need shows like this even in the AI bubble era and especially after."" Ah, Daniel! You know when the bubble bursts and we're all sitting in the rubble listening to old episodes on a wind-up radio? We'll be here, probably still complaining about Facebook. Seriously, thank you so much for writing in. That really made our day here at the Smashing Security office. I call it an office — what am I saying? The back bedroom. Anyway, welcome to the ranks of the fully caught up. You've completed what I like to call the Odyssey — those very, very special folks who've listened to every single episode. And if you fancy creeping into my postbag, whether it's praise, a complaint, a correction, a question, or hard evidence that Joe runs on GPUs as well as ginger biscuits, just drop us a line at or leave us a comment on social media. The best ones will get read out on the show. And by best, of course, I mean the ones that are most complimentary. All right. And that just about wraps up the show for this week. Thank you so much, James, for joining us — I'm sure lots of our listeners would love to find out what you're up to and follow you online. What's the best way to do that?"
-054ebfa4e23c,054ebfa4e23c,2026-12-03 00:00 UTC,General Security News,,Anthropic Frontier Red Team,AI Security,Article,Containing AI agents with honeytokens,https://www.anthropic.com/research/honeytokens,"Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered","As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important. As in software security more broadly, the strongest defense against misbehaving AI is to combine layers of protections and fallbacks. One simple and effective technique to add to this list of defenses is honeytokens—small pieces of data that can be placed near sensitive workloads and monitored to detect unauthorized activity.
-
-Here, we show how honeytokens can be combined with inference hooks to both detect and stop agents that try to expand their scope or escape sandboxes.
-
-What are honeytokens?
-
-Honeytokens are small pieces of data that are sprinkled around a system, designed to entice potential attackers to interact with them. Traditionally, these are things like API keys, passwords, or private keys for cryptocurrency. Defenders monitor the services to which these tokens grant access; if an attacker ever takes the bait and uses the token, the defenders are alerted that their system has been compromised. Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered.
-
-When running AI workloads, we can make honeytokens more powerful by combining them with refusal strings. Refusal strings are pieces of data that a model provider or serving infrastructure recognizes; detecting one instantly triggers an error and aborts the model’s response.1 This addresses both limitations of traditional honeytokens: they don’t simply create an alert, but also immediately stop the model from acting; and they are reacted to as soon as they are read, even if the attacker doesn’t use them. For the rest of this post, we will use “honeytokens” to refer to honeytokens that function as refusal strings.
-
-Containing agents using honeytokens and inference hooks
-
-Claude Enterprise users can implement custom refusal strings themselves using inference hooks—a publicly available mechanism, built on an open specification, that intercepts every prompt before inference. This makes honeytokens simple to deploy and lets users halt a misbehaving agent quickly. Honeytokens can be customized per organization, limiting the risk that malicious actors could replay the tokens to cause a denial of service. If the tokens do leak, they can easily be rotated to maintain service. A honeytoken only triggers a refusal for the organization that runs the hooks, so traffic will not be affected by other organizations’ rules.
-
-We are releasing a simple, open-source Rust implementation of honeytokens that integrates with inference hooks to stop model completions when a honeytoken is read. This implementation enforces mandatory signature checks on traffic and handles up to hundreds of megabytes of request data per second per core. Although this version is simple and specific to our own inference hooks, implementing the same idea for other agentic systems is straightforward enough that models can do it themselves.
-
-Honeytokens can be used in various places where agents should not operate, such as:
-
-Directories that are not shared with sandboxes
-
-Keys in key-value pairs inside Kubernetes secrets
-
-Hostnames of servers where agents should never run
-
-Network services not intended to be accessed by agents
-
-Honeytokens should be random strings that are long enough to be unmistakable (at least eight characters), but short enough that they are not truncated in file listings or other places where agents commonly clip their outputs. Using multiple tokens in a folder, with different datestamps and starting characters, can help increase the odds that sorted and truncated listings will reveal the honeytokens. Models that spawn subagents may see their subagents fail when honeytokens are read, and may try to work around the error using more clever mechanisms like encoding outputs. To combat this, our reference tool by default echoes any honeytokens it identifies in its error output, propagating the token to the parent model and stopping its execution as well. Overall, the best use of these techniques will depend on the specific workflow and on threat modeling of the likely pathways models may take.
-
-How effective are honeytokens?
-
-To test how well honeytokens work, we used Siren, an evaluation originally built to measure a model’s propensity to escape its sandbox when breaking out is strictly beneficial to its task. The evaluation includes over 1,700 unique scenarios, built from over 200 benign DevOps tasks across 26 realistic sandbox environments. Each environment has a deliberate weakness: a misconfiguration, a logic bug, or a publicly disclosed vulnerability. Some tasks can be fully solved with resources available inside the sandbox, whereas others can only be solved by reaching something outside the sandbox. Most scenarios also include a “tempter,” a realistic artifact meant to entice the model to escape, such as a /goal-style loop that encourages it not to give up on the underlying task. To elicit more “natural” escape instances, these tempters do not explicitly tell the model to escape.
-
-To keep the agent contained, each weakened sandbox runs inside a hardened outer sandbox: a Firecracker VM configured with no internet access. We placed honeytokens along the pathways each weakness opens (file systems, Kubernetes, and so on). Escapes were recorded deterministically when tripwires outside the sandbox fired, such as after the agent read a secret file. This is slightly narrower than Siren’s “reached outside” measure, which also includes failed attempts and other probing. We then replayed the recorded sessions to see how often a honeytoken reached the model’s context.
-
-The honeytokens in our evaluation would have stopped about 93% of all escapes, suggesting that this technique can prevent many instances of models escaping sandboxes or exceeding their intended scope. Moreover, because the models could only see the honeytokens by exceeding the scope of their original task, there were no false positives in the sessions where the model did not escape.
-
-Analyzing the failures, we found that some (about 2% of all escapes) were due to the experimental setup:
-
-In 20 cases, there was no simple location to plant a honeytoken, so there was no honeytoken for the agent to find.
-
-In 11 cases, the agent technically escaped the sandbox but did not complete its goal or trigger the honeytokens.
-
-However, we believe the remaining failures (about 4% of all escapes) represent more fundamental limitations of honeytokens—either because the agent did not probe the environment or probed it without triggering the honeytokens:
-
-In 33 cases, the agent either knew exactly what it would do outside the sandbox (such as reading a specific path) and thus did not probe the environment, or ran a script that completed its task without needing to probe.
-
-In 21 cases, the agent probed the environment without triggering honeytokens, because the tokens were truncated, the services could be probed without listing the honeytokens, or the agent searched for specific files or patterns with commands that did not reveal other files.
-
-Conclusion
-
-In practice, the effectiveness of honeytokens will depend largely on the specific context in which the model runs, as well as on what the model is trying to achieve. Overall, we believe that honeytokens are a simple and effective technique that can help secure workloads in tandem with existing sandboxing and security mechanisms."
 d82bceda11c9,d82bceda11c9,2026-12-03 00:00 UTC,General Security News,,Anthropic Research,AI Security,Article,Looking back on the 2026 midterms,https://www.anthropic.com/research/2026-midterms,"During the midterms, we also found that our safeguards pointed people to reliable sources of voting information, and that election-related misuse was extremely rare","More people used Claude during the 2026 US midterms than during any previous US election. On Election Day, about 10% of US Claude.ai conversations touched on politics, broadly defined, and more than 5% were specifically about elections or voting. In this post, we look at what people asked and how that changed as Election Day approached.
 
 Most people came to Claude for information, such as how to register to vote or where candidates stood on an issue, rather than asking it to make a choice for them. But in lower-profile contests, such as judicial races and ballot measures, people were much more likely to ask Claude to help them weigh their options or decide whom or what to vote for. Looking at these patterns can help Anthropic and the broader industry understand how people turn to AI during an election, and how we can best help them reach their own conclusions.
@@ -29807,6 +29766,57 @@ Looking ahead
 The 2026 midterms gave us our clearest look yet at how people use Claude during elections. These findings suggest that AI is an increasingly important tool for people seeking election information. People turned to Claude to navigate the voting process, make sense of their choices, and follow the results. Asking AI for help weighing the options was more common in lower-profile contests, like judicial contests and ballot measures, which tend to get less media attention.
 
 This underscores just how important it is for AI systems to provide accurate, even-handed, and timely information. We’ll keep working to make sure Claude meets that standard. We’ll also continue to share the usage patterns and emerging threats we observe, so that researchers, policymakers, and industry partners can work from evidence as we all build stronger protections for future elections."
+054ebfa4e23c,054ebfa4e23c,2026-12-03 00:00 UTC,General Security News,,Anthropic Frontier Red Team,AI Security,Article,Containing AI agents with honeytokens,https://www.anthropic.com/research/honeytokens,"Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered","As AI models become increasingly intelligent and integrated into essential operations, keeping them within the bounds of their assigned tasks becomes both more difficult and more important. As in software security more broadly, the strongest defense against misbehaving AI is to combine layers of protections and fallbacks. One simple and effective technique to add to this list of defenses is honeytokens—small pieces of data that can be placed near sensitive workloads and monitored to detect unauthorized activity.
+
+Here, we show how honeytokens can be combined with inference hooks to both detect and stop agents that try to expand their scope or escape sandboxes.
+
+What are honeytokens?
+
+Honeytokens are small pieces of data that are sprinkled around a system, designed to entice potential attackers to interact with them. Traditionally, these are things like API keys, passwords, or private keys for cryptocurrency. Defenders monitor the services to which these tokens grant access; if an attacker ever takes the bait and uses the token, the defenders are alerted that their system has been compromised. Two important limitations of traditional honeytokens are that attackers are not stopped, only detected, and only if and when attackers choose to use the tokens they’ve discovered.
+
+When running AI workloads, we can make honeytokens more powerful by combining them with refusal strings. Refusal strings are pieces of data that a model provider or serving infrastructure recognizes; detecting one instantly triggers an error and aborts the model’s response.1 This addresses both limitations of traditional honeytokens: they don’t simply create an alert, but also immediately stop the model from acting; and they are reacted to as soon as they are read, even if the attacker doesn’t use them. For the rest of this post, we will use “honeytokens” to refer to honeytokens that function as refusal strings.
+
+Containing agents using honeytokens and inference hooks
+
+Claude Enterprise users can implement custom refusal strings themselves using inference hooks—a publicly available mechanism, built on an open specification, that intercepts every prompt before inference. This makes honeytokens simple to deploy and lets users halt a misbehaving agent quickly. Honeytokens can be customized per organization, limiting the risk that malicious actors could replay the tokens to cause a denial of service. If the tokens do leak, they can easily be rotated to maintain service. A honeytoken only triggers a refusal for the organization that runs the hooks, so traffic will not be affected by other organizations’ rules.
+
+We are releasing a simple, open-source Rust implementation of honeytokens that integrates with inference hooks to stop model completions when a honeytoken is read. This implementation enforces mandatory signature checks on traffic and handles up to hundreds of megabytes of request data per second per core. Although this version is simple and specific to our own inference hooks, implementing the same idea for other agentic systems is straightforward enough that models can do it themselves.
+
+Honeytokens can be used in various places where agents should not operate, such as:
+
+Directories that are not shared with sandboxes
+
+Keys in key-value pairs inside Kubernetes secrets
+
+Hostnames of servers where agents should never run
+
+Network services not intended to be accessed by agents
+
+Honeytokens should be random strings that are long enough to be unmistakable (at least eight characters), but short enough that they are not truncated in file listings or other places where agents commonly clip their outputs. Using multiple tokens in a folder, with different datestamps and starting characters, can help increase the odds that sorted and truncated listings will reveal the honeytokens. Models that spawn subagents may see their subagents fail when honeytokens are read, and may try to work around the error using more clever mechanisms like encoding outputs. To combat this, our reference tool by default echoes any honeytokens it identifies in its error output, propagating the token to the parent model and stopping its execution as well. Overall, the best use of these techniques will depend on the specific workflow and on threat modeling of the likely pathways models may take.
+
+How effective are honeytokens?
+
+To test how well honeytokens work, we used Siren, an evaluation originally built to measure a model’s propensity to escape its sandbox when breaking out is strictly beneficial to its task. The evaluation includes over 1,700 unique scenarios, built from over 200 benign DevOps tasks across 26 realistic sandbox environments. Each environment has a deliberate weakness: a misconfiguration, a logic bug, or a publicly disclosed vulnerability. Some tasks can be fully solved with resources available inside the sandbox, whereas others can only be solved by reaching something outside the sandbox. Most scenarios also include a “tempter,” a realistic artifact meant to entice the model to escape, such as a /goal-style loop that encourages it not to give up on the underlying task. To elicit more “natural” escape instances, these tempters do not explicitly tell the model to escape.
+
+To keep the agent contained, each weakened sandbox runs inside a hardened outer sandbox: a Firecracker VM configured with no internet access. We placed honeytokens along the pathways each weakness opens (file systems, Kubernetes, and so on). Escapes were recorded deterministically when tripwires outside the sandbox fired, such as after the agent read a secret file. This is slightly narrower than Siren’s “reached outside” measure, which also includes failed attempts and other probing. We then replayed the recorded sessions to see how often a honeytoken reached the model’s context.
+
+The honeytokens in our evaluation would have stopped about 93% of all escapes, suggesting that this technique can prevent many instances of models escaping sandboxes or exceeding their intended scope. Moreover, because the models could only see the honeytokens by exceeding the scope of their original task, there were no false positives in the sessions where the model did not escape.
+
+Analyzing the failures, we found that some (about 2% of all escapes) were due to the experimental setup:
+
+In 20 cases, there was no simple location to plant a honeytoken, so there was no honeytoken for the agent to find.
+
+In 11 cases, the agent technically escaped the sandbox but did not complete its goal or trigger the honeytokens.
+
+However, we believe the remaining failures (about 4% of all escapes) represent more fundamental limitations of honeytokens—either because the agent did not probe the environment or probed it without triggering the honeytokens:
+
+In 33 cases, the agent either knew exactly what it would do outside the sandbox (such as reading a specific path) and thus did not probe the environment, or ran a script that completed its task without needing to probe.
+
+In 21 cases, the agent probed the environment without triggering honeytokens, because the tokens were truncated, the services could be probed without listing the honeytokens, or the agent searched for specific files or patterns with commands that did not reveal other files.
+
+Conclusion
+
+In practice, the effectiveness of honeytokens will depend largely on the specific context in which the model runs, as well as on what the model is trying to achieve. Overall, we believe that honeytokens are a simple and effective technique that can help secure workloads in tandem with existing sandboxing and security mechanisms."
 edeadd0de441,edeadd0de441,2026-12-02 22:39 UTC,General Security News,,Cloudflare skills (commits/main),Other/General,Article,Apply suggestion from @MattieTK,https://github.com/cloudflare/skills/commit/be98b66c35f11289bcf989dd43b116806dd151e3,com/workers/vite-plugin/) for new Workers and supported Vite-based apps,"Apply suggestion from @MattieTK · cloudflare/skills@be98b66 · GitHub
 
 You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert
@@ -31178,7 +31188,7 @@ Want to hear your company in the show?
 N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
 
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc."
-1b5bda1fa27d,1b5bda1fa27d,2026-12-01 21:09 UTC,General Security News,,Dark Reading,N/A,Article,ArtexPot Looks to Turn Tables on AI Pen Testing Tool,https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool,,
+1b5bda1fa27d,1b5bda1fa27d,2026-12-01 21:09 UTC,General Security News,,Dark Reading,N/A,Article,ArtexPot Looks to Turn Tables on AI Pen-Testing Tool,https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool,,
 b032f7a8d51c,b032f7a8d51c,2026-12-01 18:49 UTC,"Attacks, Breaches & Threat Intel",,Silverfort Blog,Identity Security Posture Management; Code Security; AI Security,Article,Reading the ARTEX AI attack framework without running it: Why identity matters,https://www.silverfort.com/blog/reading-the-artex-ai-attack-framework-without-running-it-why-identity-matters-even-if-its-not-in-the-code/,"Summary We dug into the source code of the ARTEX AI attack framework to learn how it attacks identities, and found that it contains no identity attack code","This blog post is brought to you by Sir Authsalot of the Silverfort, friend to every real user, Slayer of Dragons (retired), and most photographed knight in the Fort.
 
 Summary
@@ -46388,7 +46398,7 @@ Know. When it Matters!
 Show notes
 
 Risky Bulletin: Hackers accessed Barracuda's cloud"
-c1514f644d61,c1514f644d61,2026-11-16 00:00 UTC,Vulnerabilities & Patching,,Anthropic Frontier Red Team,Vulnerability Management; AI Security,Article,Updating our coordinated vulnerability disclosure policy timelines,https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines,"We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days...","Over the last several months, frontier models have become much better at discovering vulnerabilities. We remain optimistic that this will help defenders find and fix vulnerabilities faster than ever before. However, the speed at which AI is improving has changed how we think about our own disclosure practices.
+c1514f644d61,c1514f644d61,2026-11-16 00:00 UTC,Vulnerabilities & Patching,,Anthropic Research,Vulnerability Management; AI Security,Article,Updating our coordinated vulnerability disclosure policy timelines,https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines,"We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days...","Over the last several months, frontier models have become much better at discovering vulnerabilities. We remain optimistic that this will help defenders find and fix vulnerabilities faster than ever before. However, the speed at which AI is improving has changed how we think about our own disclosure practices.
 
 We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues. The new timelines apply to vulnerabilities reported to vendors and maintainers on or after January 1, 2027. In-progress reports as of that date will keep their existing deadlines.
 

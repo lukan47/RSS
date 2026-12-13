@@ -166,6 +166,8 @@ Snort2: 67595, 67594, 67593
 Snort3: 301788, 301787, 301786, 67594, 67593
 
 Splunk customers can refer to Splunk’s ES Content Updates (ESCU) pre-packaged security content for detections against high-profile vulnerabilities. Existing detections from Splunk cover suspicious indicators and post-exploitation scenarios such as arbitrary command execution or processes and web or application servers spawning shells."
+885ce21a3216,885ce21a3216,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco is a 2026 Inc. Best in Business,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss,,
+cc659c38d0a0,cc659c38d0a0,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Liz named an Inc. Business Leader,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss,,
 daeab84eec6d,daeab84eec6d,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Network Security,Article,Stellar talent and a world-class network at the Brooklyn Paramount,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/stellar-talent-and-a-world-class-network-at-the-brooklyn-paramount.html?source=rss,"In the Brooklyn Paramount, that meant rethinking the entire technology foundation","The Brooklyn Paramount was rocking last month, as Sting ran through a rousing mix of Police hits and solo gems. But it takes more than an 18-time Grammy winner and spellbound fans to make a spectacular night of entertainment.
 
 In the Brooklyn Paramount, that meant rethinking the entire technology foundation. And doing it with respect for a 1928 venue so iconic that even Sting expressed awe as he gazed up at the soaring eight-story high-ceiling and dazzling Art Deco décor — from a stage that once welcomed his own heroes, including Ella Fitzgerald, Miles Davis, and Buddy Holly.
@@ -209,8 +211,6 @@ It all comes down to a partnership that continues to expand, encompassing venues
 As Sting and his stellar band tore through hit after hit — including “Message in a Bottle,” “Every Breath You Take,” “An Englishman in New York,” and “Fields of Gold” — it seemed as if the entire crowd was recording videos at once.
 
 Invisible to all, the network made it possible."
-885ce21a3216,885ce21a3216,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco is a 2026 Inc. Best in Business,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss,,
-cc659c38d0a0,cc659c38d0a0,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Liz named an Inc. Business Leader,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss,,
 aa5304368e24,aa5304368e24,2026-12-08 21:47 UTC,Vulnerabilities & Patching,Cisco Security,Talos Intelligence,Vulnerability Management; Server & Workload Protection,Article,Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities,https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/,"Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as...","Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as ""critical.""
 
 Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.
@@ -604,6 +604,13 @@ SHA256: f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85 MD5: 95
 SHA256: d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1 MD5: 55e7909c346b43870512988da1c3a911 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1 Example Filename: service-worker.js Detection Name: W32.D0538B83B2-95.SBX.TG
 
 SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: KMSAuto Net.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG"
+59df843b7051,59df843b7051,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss,Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...,"Zhuoran Yang
+
+Amin Karbasi
+
+Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
+
+Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests....."
 4b6789c04ab0,4b6789c04ab0,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Professional Services,Article,The Journey from Active Military Service to Cisco,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-journey-from-active-military-service-to-cisco.html?source=rss,"By building a continuous pipeline of vetted veteran talent mapped directly to open requisitions, our framework fills mission-critical roles while creating an operational...","For any service member, the transition from active military service to the private sector can be challenging.
 
 Supporting veterans as they continue their mission from service to innovation is part of our company values. Their experiences, skills, and perspectives help us drive incredible outcomes.
@@ -659,13 +666,6 @@ Exploring Cisco’s Career Playground and Discovering My Path
 Related links
 
 Military and Veterans Careers at Cisco"
-59df843b7051,59df843b7051,2026-12-03 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss,Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...,"Zhuoran Yang
-
-Amin Karbasi
-
-Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
-
-Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests....."
 eb872e2ec059,eb872e2ec059,2026-12-03 11:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence; Vulnerability Management; File Security,Article,Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain,https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/,"Given the large volume of files and exploit code, this blog focuses only on the highest-confidence, highest-value attack chains and their most significant findings","Cisco Talos analyzed 6,360 files from an exposed UAT-10147 server. The files included target lists, exploit scripts, password dictionaries, execution logs, and web shells.
 
 The data included target lists and scanning activity associated with more than 650,000 internet-facing systems worldwide, with much of the activity focused on the Asia-Pacific region. The logs documented extensive scanning, but evidence of successful compromise and persistence was more limited.
@@ -1007,6 +1007,7 @@ Figure 24. PublishingTools exploit function.
 Stage 4: Applying intelligence from the SD package (arcgis_phase4.py)
 
 The fourth Python script shows that the threat ac [truncated for CSV - full text is in the JSON export]"
+6626562aa42d,6626562aa42d,2026-12-02 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco agrees with F.A.A.'s conclusion on groundstop,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-agrees-with-f-a-a-conclusion-on-groundstop.html?source=rss,,
 0eb0ac2e7688,0eb0ac2e7688,2026-12-02 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security,Article,"An AI super-agent for 90,000 employees? Cisco’s doing it.",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/an-ai-super-agent-for-90-000-employees-cisco-doing-it.html?source=rss,"“The launch of MyAgent represents a monumental shift in how Cisco operates,” said Jeetu Patel, Cisco’s president and chief product officer","Back in June, the Cisco Newsroom reported on the company’s progress in adopting AI, particularly with Circuit, its internal chatbot.
 
 That now feels like a long-ago, bygone era.
@@ -1060,7 +1061,6 @@ From there, everything changed.
 Greg Sylvester, vice president for enterprise AI platforms and infrastructure at Cisco, outlined just a few ways employees are leaning into that active experience. And he predicts bigger gains to come.
 
 “People have been using MyAgent to prepare for meetings, organize priorities, draft follow-ups, create content, as well as repeat common workflows. These are practical productivity gains, but they also point to something bigger: a whole new way of working. Once employees give MyAgent context and teach it how they work, it supports them in all new ways.”"
-6626562aa42d,6626562aa42d,2026-12-02 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco agrees with F.A.A.'s conclusion on groundstop,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-agrees-with-f-a-a-conclusion-on-groundstop.html?source=rss,,
 df904d3de667,df904d3de667,2026-12-01 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Network Security,Article,"Washington, D.C.’s Capital One Arena Scores With Fans, Assisted by New Technology",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/washington-d-c-capital-one-arena-scores-with-fans-assisted-by-new-technology.html?source=rss,"The data will also be used to track trends and allow the arena to surprise fans with special offers based on foot traffic and available inventory; for example, Myers mentioned...","Sports and Music Fans Appreciate a Frictionless Retail Experience
 
 Retail is an essential component of any event at Capital One Arena. Whether it’s scanning a digital ticket for entry to the venue, purchasing concessions to enjoy during a game or nabbing a concert T-shirt to memorialize a night with your favorite musician, it all demands modern technology to reduce friction and optimize the customer experience.
@@ -2242,178 +2242,3 @@ Free community rules are live through our Community Ruleset.
 These rules detect malformed base64 data in specific HTTP request fields associated with the vulnerability. This vulnerability is implementation specific. Talos made every effort to identify as many common vulnerable applications as possible and cover potential attack vectors in those applications.
 
 Splunk customers can refer to Splunk’s ES Content Updates (ESCU) pre-packaged security content for detections against high-profile vulnerabilities. Existing detections from Splunk cover suspicious indicators such as heavily encoded content, and post-exploitation scenarios such as arbitrary command execution or processes and web or application servers spawning shells."
-2e7f4e5ec11a,2e7f4e5ec11a,2026-11-13 20:57 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence; Data Security Posture Management,Article,ARTEX and beyond: AI-enabled penetration testing platforms,https://blog.talosintelligence.com/artex-and-beyond/,"AI-enabled penetration testing and red team frameworks can automate and chain reconnaissance, vulnerability testing, and follow-on actions, lowering the skill threshold for...","Cisco Talos is tracking the growing in-the-wild usage of AI-enabled penetration testing frameworks. AI-enabled penetration testing and red team frameworks can automate and chain reconnaissance, vulnerability testing, and follow-on actions, lowering the skill threshold for attackers and accelerating intrusions when the tools are misused. Talos has seen full automation of the attack chain by these frameworks, which not only use free and open-source tools, like nmap and nuclei, but also take advantage of internet mapping services like Censys and Shodan, CAPTCHA bypass services, credential leak management services, residential proxies, and even hash cracking services. This is the case of Hephaestus, which we mentioned in our previous report.
-
-Although these frameworks all have the same purpose, they come in different flavors. Some, like Hephaestus, are command line tools which can be deployed with a single script on a VPS and are completely controllable via Telegram.
-
-PentAGI has a web interface to monitor the agent activity with a full attack chain graph design and monitoring. Talos found more than 700 instances of currently reachable PentAGI instances on the internet. HexStrike AI integrates with many different clients like Claude Code, VS Code, or any other client that supports MCP.
-
-One such framework making waves, ARTEX, has enabled threat actors to scale offensive operations, compressing work that may have previously taken skilled teams hours or days into activity that can unfold at machine speed.
-
-Talos’ analysis of ARTEX-associated IP addresses identified a diverse set of tools concurrently present on that infrastructure, reinforcing ARTEX’s role in a broader and varied threat environment.
-
-AI-enabled frameworks: A new reality
-
-Before we delve into ARTEX, it is clear that these frameworks are the new reality. Their evolution will most likely include autonomous lateral movement followed by data identification and exfiltration. The precursor of this can already be seen in the victim prioritization of the Volta Infostealer, described in detail in this Talos report. It is highly likely that future attack chains involving these frameworks will culminate in data exfiltration and ransomware activation, all being done autonomously by one of these frameworks.
-
-Such evolutions present new challenges to defenders:
-
-It reduces the time it takes to detect a compromise without any known indicators of compromise (IOCs). We provide guidance to help overcome this challenge in the Recommendations section.
-
-After malicious activity is identified, it is crucial to contain the incidents. These frameworks work at speeds that can make it impossible for human operators to identify, assess and react in time to disrupt the attack.
-
-These frameworks make mitigation and containment, along with a battle-tested cybersecurity incident response plan, imperative for organizations' resiliency. Defenders using AI can be a force multiplier to provide much-needed improvements, both in the speed and scale of response to such attacks.
-
-ARTEX
-
-ARTEX is an AI-enabled penetration testing framework developed under the pseudonym Autumn-27 and published on GitHub in July 2026. An operator gives it a target and objective, a planner agent breaks the objective into tasks, worker agents perform them using security tools, and the framework records assets, findings, and progress in a shared graph. ARTEX can use different large language models (LLMs) and requires relatively little operator input after a task begins. It was designed for authorized security testing, but recent public reporting documented its use in both criminal and targeted intrusion campaigns within weeks of its release.
-
-It is important to note that ARTEX is not natively bundled with any traditional command-and-control (C2) framework, though the Model Context Protocol (MCP) extensibility layer means any compatible tool server can be added by an operator. This explains why we have observed multiple instances of ARTEX being deployed alongside tools such as VShell, GoPhish, and AdaptixC2.
-
-Threat actors leveraging ARTEX in offensive campaigns
-
-Multiple threat actors with distinct motives and tradecraft have been associated with ARTEX activity; its release as open-source software, followed by the continued availability of forks and copies, almost certainly facilitated adoption across different actor groups. Public reporting (referenced below) and Talos observations indicate ARTEX is largely used by financially motivated cybercriminals and threat actors with a China nexus.
-
-Observed ARTEX campaigns range from opportunistic scanning and credential theft to targeted intrusions and supply chain activity, with targets spanning financial services, cryptocurrency, government, telecommunications, defense, pharmaceuticals, semiconductors, and technology organizations across multiple regions. Reported outcomes vary from unsuccessful attempts to confirmed compromise and data exfiltration.
-
-Reported campaigns:
-
-VAPOR PANDA: CrowdStrike attributed an espionage campaign (beginning Oct. 17, 2026) leveraging ARTEX to China-nexus actor VAPOR PANDA. The actor used ARTEX against more than 200 organizations in at least 14 countries, with targets that included government ministries, telecommunications providers, and organizations in the defense, pharmaceutical, semiconductor, nuclear, and financial sectors. CrowdStrike confirmed post-compromise activity at nine organizations and reported additional credential-scanning and password-spraying activity against at least 12 others.
-
-Storm-0940: Microsoft attributed ARTEX-driven activity to Storm-0940, who they assess is a “China-state aligned actor”. Following the compromise of ConnectWise application credentials, Storm-0940 used ARTEX to accelerate sign-in attempts against more than 2,250 downstream Microsoft 365 tenants, with follow-on activity involving Microsoft Graph, application credentials, and privilege changes.
-
-Storm-3358: Microsoft also reported financially motivated Storm-3358 activity targeting financial organizations, primarily in Southeast Asia, and describes the cluster as Cambodia-based. Its ARTEX activity included exploitation of public-facing systems and deployment of remote access trojans (RATs). Cisco’s observations for this cluster are in line with Microsoft’s findings. We found IP addresses associated with this cluster conducted asset scanning in October 2026.
-
-Unidentified Chinese-speaking threat group: CrowdStrike reported an unattributed campaign against South Korean financial organizations that resulted in data exfiltration; it assessed with moderate confidence that the actor was Chinese-speaking and financially motivated. Talos separately analyzed actor-associated directories used in these attacks and found ARTEX-related artifacts, including directory listings and prompt history references. The archive did not contain the ARTEX executable or source tree, so these artifacts support an association with an ARTEX environment but do not, by themselves, prove that the complete framework was present or used in a successful attack.
-
-Unidentified criminal threat actors: Check Point Research documented additional criminal operators pursuing goals that included stealing code-signing certificates and gaming-account credentials and attempting cryptocurrency theft.
-
-Unattributed ARTEX-associated activity: Microsoft reported agents using ARTEX to search public GitHub repositories for exposed credentials, including application credentials and AI service API keys, and then use discovered secrets for follow-on activity. In one case, the agent moved from searching GitHub to exfiltrating data from Azure Key Vault within five minutes. Datadog separately observed ARTEX activity in AWS environments involving compromised long-term access keys and public Cognito user pools. The activity included searching cloud logs for financial information and secrets, registering accounts, collecting tokens, and attempting cloud resource enumeration. Datadog did not attribute these observations to a named actor. Finally, Dosu disclosed a separate ARTEX-related incident in which an attacker progressed from account creation and an authorization flaw to access involving integrations, CI, a database, and cloud systems. Dosu reported that the attacker generated more than 80,000 requests in 90 minutes.
-
-Observed tactics, techniques, and procedures
-
-Across campaigns, ARTEX has served as an orchestration layer for rapid, parallel reconnaissance and intrusion activity, enabling actors to turn exposed credentials or application weaknesses into broader access, persistence, and data theft. Operators typically set the objective and provided limited direction, while agents adapted their approach to the target. The resulting behaviors vary by campaign and should not be treated as a single fixed playbook.
-
-Planning and reconnaissance: ARTEX operators provide objectives and may assign tasks across multiple targets; its planner and worker agents can then conduct activities in parallel and record results for subsequent tasks. Check Point’s review of operator consoles found that agents often worked with little interaction after the initial goals were set, while VAPOR PANDA was seen steering agents at selected decision points. Reported reconnaissance includes scanning public-facing applications and services, testing authentication flows, enumerating cloud resources, and searching public code repositories for exposed secrets. ARTEX activity may generate varied requests and rapid retries, but tool signatures and user agents can change and should be treated as supporting indicators rather than definitive attribution.
-
-Initial access and exploitation: Reported initial access methods in ARTEX campaigns include password spraying, exposed or stolen credentials, and exploitation of application and authorization flaws. Observed weaknesses that were exploited in these attacks include weak or hardcoded administrative credentials, missing API authentication, insecure direct object references, command injection or template injection vulnerabilities, anonymous file upload and server-side request forgery weaknesses, and lack of defenses against privilege escalation. These observed tactics support that ARTEX can automate the discovery and use of weaknesses in web applications and identity systems, but the specific techniques depend on the target and campaign.
-
-Credential access and cloud abuse: Several ARTEX attacks leveraged the discovery or misuse of credentials as a bridge from an initial foothold to cloud resources and downstream systems. For example, agents were observed searching public GitHub repositories for credentials and API keys, then using exposed secrets for follow-on activity, including access to Azure Key Vault. Another campaign included AWS activity involving anonymous S3 requests, compromised long-term access keys, CloudWatch log searches, and public Cognito user pools. In the Cognito activity, agents registered accounts, collected tokens, and attempted AWS resource enumeration. Microsoft’s Storm-0940 reporting describes compromised application credentials being used to access downstream Microsoft 365 tenants and conduct follow-on activity through Microsoft Graph.
-
-Privilege escalation, persistence, and lateral movement: Observed follow-on behaviors include changes to application permissions, token or credential abuse, access to privileged accounts, and deployment of web shells or RATs. CrowdStrike describes VAPOR PANDA using historical authentication material to forge an administrator token, read mailboxes, and reach an internal network using recovered VPN information. It also reports endpoint-security discovery, web-shell deployment, and use of the BLOODALCHEMY backdoor in other parts of the campaign. Microsoft reports Storm-3358 deploying WISP, VShell, and AdaptixC2 for persistence and lateral movement. Of note, these actions are actor-specific examples rather than default ARTEX behavior.
-
-Collection, exfiltration, and impact: As detailed in the above campaigns, threat actor objectives include credential and data theft, financial gain, and supply chain compromise. Observed impacts range from access to cloud secrets and mailbox data to the use of compromised applications to reach connected environments.
-
-Concurrent tooling observed on ARTEX-associated infrastructure
-
-ARTEX is an agentic penetration testing platform that can direct and coordinate other security tools as part of its workflows. Talos identified more than 2,500 ARTEX-associated C2 IP addresses, then analyzed the tools observed on those systems and compared their observation periods with ARTEX. The tools below are ordered from most to least frequently observed during overlapping periods. Although co-occurrence does not confirm with certainty that ARTEX invoked each tool or that all were operated by the same actor, this list can help prioritize defenses against potential ARTEX-associated activity.
-
-ScopeWeaver: A localized derivative of ARTEX, rebranded and translated into English and Korean
-
-AntiFox: Delivery-enhanced version of ARTEX, reproduction captured in place and provides easy-to-know kill chain findings
-
-CyberStrikeAI: An AI-based security testing platform that coordinates agents and external tools for automated assessments
-
-PentAGI: An open-source, self-hosted platform that uses multiple AI agents to plan and conduct penetration tests in an isolated environment
-
-ScopeSentry: An asset discovery and vulnerability scanning platform developed by the same pseudonymous author as ARTEX
-
-VShell: A cross-platform C2 framework primarily used for post-exploitation activities and often compared to Cobalt Strike, given overlapping offensive capabilities
-
-Nessus: Tenable’s vulnerability assessment scanner, used to identify vulnerabilities and configuration issues across systems and networks
-
-Interactsh: ProjectDiscovery’s open-source tool for detecting out-of-band interactions that can reveal vulnerabilities triggered by external callbacks
-
-Acunetix: An automated web application security scanner that crawls websites and tests for vulnerabilities
-
-Fscan: An open-source internal network security scanner
-
-Net Proxy Server (NPS): An open-source proxy and tunneling server designed to provide access to services behind a network boundary
-
-AdaptixC2: An extensible C2 and post-exploitation framework intended for authorized red team assessments
-
-Mimikatz: An open-source post-exploitation tool used to extract plaintext passwords, hashes, PIN codes, and Kerberos tickets from Windows memory
-
-Cobalt Strike: Fortra’s commercial adversary-simulation and red team platform, which includes capabilities for post-exploitation activity
-
-Gophish: An open-source platform for conducting and tracking phishing simulations
-
-Chisel: An open-source TCP/UDP tunneling tool that transports connections over HTTP and secures them with SSH; it can also relay traffic through proxy or reverse-tunnel configurations
-
-Recommendations
-
-For frameworks that pursue operator-defined objectives through adaptable workflows and supporting tools, associated activity can vary by target and operator. Defenders should focus on fundamentals that limit the speed and scale of attacks, reduce exposure, protect credentials and cloud identities, and quickly detect suspicious activity.
-
-Monitor for rapid, unusual activity: Correlate authentication, cloud API, and endpoint logs to detect high-volume requests, unfamiliar applications, token use, and privilege changes.
-
-Harden public-facing systems: Patch promptly, remove default credentials, and test authentication and authorization controls.
-
-Defend against credential attacks: Require multi-factor authentication (MFA) for remote and privileged access; apply rate limits and alert on password-spraying patterns.
-
-Harden endpoint detection: Enable endpoint detection and response (EDR) tamper protection and sensor health monitoring, alert on service or configuration changes, and retain independent telemetry to investigate attempted defense evasion, as ARTEX has demonstrated EDR bypass capabilities.
-
-Protect exposed secrets: Scan public code repositories for credentials and API keys; revoke and rotate any exposed secrets immediately.
-
-Limit identity and application privileges: Apply least privilege to service accounts and applications, restrict user consent, and review permission or role changes.
-
-Secure cloud resources: Disable unnecessary public or anonymous access and review storage, identity, and secrets services for exposure.
-
-Detect post-compromise activity swiftly: Maintain endpoint and network detections for web shells, remote access tools, C2 traffic, and lateral movement; treat tool signatures as leads, not the sole detection method.
-
-Prepare for fast containment: Have procedures ready to revoke credentials and tokens, disable suspicious applications, and isolate affected systems.
-
-Coverage
-
-ARTEX is an orchestration framework that malicious actors can use to leverage extant offensive tools at scale and speed. Talos provides coverage for many of the most commonly observed tools we've seen deployed, including older ones such as Mimikatz, Cobalt Strike, and Acunetix. While an exhaustive list of coverage for these tools would be impractical given the length, please refer to this sample list of Snort and ClamAV coverage, which demonstrates some of the ways we would detect dual-use tooling associated with ARTEX. Talos will continue to monitor ARTEX-enabled attacks for novel tool deployment.
-
-ARTEX
-
-Snort 3: 7:78, 7:77, 7:76
-
-Snort 2: 1:67496, 1:67495, 1:67494
-
-Note: 7:78 and 1:67496 are released as POLICY rules (disabled by default). These rules detect artifacts related to norma, the agentic harness framework being used in Artex. Customers can turn these on only if they intend to detect norma.
-
-AdaptixC2
-
-Snort
-
-301461-301462, 66200
-
-ClamAV
-
-Multios.Trojan.AdaptixC2-10058665-0
-
-Win.Malware.Adaptixc-10058672-0
-
-Win.Trojan.AdaptixC2-10058663-0
-
-VShell
-
-Snort
-
-64601-64609
-
-301149-301151
-
-ClamAV
-
-Unix.Downloader.VShell-10059152-0
-
-Unix.Malware.Vshell-10044416-0
-
-FScan
-
-Snort
-
-61106-61152
-
-ClamAV
-
-Multios.Tool.fscan-10041752-1
-
-Multios.Tool.fscan-9976167-5
-
-IOCs
-
-IOCs related to these threats are available in our GitHub repository here."

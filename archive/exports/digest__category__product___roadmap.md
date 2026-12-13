@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-14 01:36 PHT
+# CI Overwatch digest: 2026-12-14 05:18 PHT
 71 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
 ## Product & Roadmap (71)
@@ -348,6 +348,9 @@ Kartik is a Senior Technical Program Manager in AWS Security, leading programs t
 ### [Transitioning to post-quantum cryptography: A practical roadmap for organizations](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZGkzc0lOV1dEZlJCbS1uUkY2NlM4NGRLU0hwYVV1NDJCVzExN2haSks4SmNvU0NlMlNUUUtNcTVtTWpTbVNTMGtlS01nSGVUdU9hUThfejhzUjBndGZ2RTRRTlpCNk5BT1BWSUxYWWNmQmczLUt2OGI4RWNWV1hrLUt6c3RoVVBHUjh4NzFqOERFSDdLS1RZZHpXVVRDeXVqQmlEWFhXY3VXLXJxVE1SaW1pZ3RlaHFjMmJJaTBoWnhDMjRjWEV0cXNUQllWTlh3?oc=5)
 2026-12-10 · Google News: KPMG · KPMG
 
+### [NRF Launches Trusted Agentic Commerce Initiative to Promote Responsible Innovation](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSHpHbkpSQzdjSDNMZDBfckRMcDUyOHVEQmdMaExYQzM0YkhiS3U4emx1dGdLTF9QODZpZGVBbEpyN01BamVKcDhubmxKYjVXdlgzQlo1QzNIcjRPMTAxbnhjdjRKQk5YcmdTTEtwY3pXb09kajVhb21MWVBwSE5ZSHd2cHQyU0Y3SkI4SkttR2IxekNpZkc4dlQ4VHZzcjVmY0hlX3RobzlPTkJ6WUZGWmdFbzliQVdzZUlTN2RNdVFSWlph?oc=5)
+2026-12-10 · Google News: PwC · PwC
+
 ### [Introducing Cloud Workload Security: A policy check before cloud changes](https://blog.cloudflare.com/introducing-cloud-workload-security/)
 2026-12-10 · Cloudflare Blog · Cloudflare
 
@@ -421,7 +424,7 @@ Get started with Cloud Workload Security
 
 Cloud Workload Security is available in open beta to all Cloudflare customers. Set up a Cloudflare One account, deploy the CWS proxy, and start applying policies.
 
-### [EY announces next-gen AI-powered smart contract review tool | EY - Global](https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Y3YU92MHVxNmEwYnVXcUNQc2FDbVBjN0tsNUlNZVJvTTJXaXdEdzY3SXVlcDNSMjV3cVY2TnFYMVhwRXZHcmNmbFNCR3gxWlhVa0FFekpRM1lFMGNydW1uU0xldGJHQ3E5VXdtODdDYzczUEsxa0Z1cFEzSjlxUHNJUjR5OU1YOVl3UmVpcTN2YWs4MmZic09MYnUzUXJFUWgw?oc=5)
+### [EY announces next-gen AI-powered smart contract review tool | EY - Netherlands](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTh6YmVWRmZCR0NQOU41dS1JemNsdmo0Z3Jmd2x2LVVJWkpMQ1IweHprRnNaSXF2MndQaTJzSUdtWERsMk5xM2lWa1cxczNmeVdzeDUyQ1NKeXVoamNZSE43X3RmMmY0eUVDcENWeDFuaWhjWU5md1BlS1pyZ0R4SEpncHRyS1p6VTlYMzgwNTZhV3BnTGRDV3RWZlFZR2Rkc2hN?oc=5)
 2026-12-10 · Google News: EY · EY
 
 ### [NCC Group Announces Chris Stone To Retire As Chair](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkJ5NTJEQ2FkWFVKaV9XV2dOYmJGbUJwbjA5WFJYb2x0OTN0c3lIN0dDS2Q4ZDlaajhxOVYzTms4REQteEJINHV1WUkxQk5nb3hHVXg1VWZJTGtZRlpnSlZzd1lDaGlUWXJYZ0lMTmZjYTRpa3hFUk1jc0xIRVFTZzE2NXpwVXlJNXVPOGRINktSejlFODhFOTg2b2hkRWU4ZEFoeG82M2NNMGJOcnpQSDMtRExlRDhOOTJUcA?oc=5)
@@ -3373,9 +3376,6 @@ If you're already using Socket Firewall Enterprise, check out our configuration 
 
 If you're interested in deploying Socket Firewall across your organization, we'd love to hear from you.
 
-### [Nebius expands enterprise access to its AI Cloud through global partner ecosystem](https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXc4U3pjTHBCVXozVWljZG9tWnJQSTB6WXB1bFEzaEtDbVpKYll0ME81NW5HdU9McVBLWEhRQXVLQVM1UlViTUVXN0ZRN21Vb2RISE44Q08tMTc0cmx3VHBQRXVoTHpXempNLWFham9kUl9lTE9wc0JFZmZjbURtNWtkaVpUNy16UnZyazFUYVI1S082bjRhd2NWNlRQMm1BeEwwRmJ1Z2FEajdTa0E?oc=5)
-2026-12-01 · Google News: WWT · WWT
-
 ### [CrowdStrike Expands Strategic Collaboration with AWS Through Multi-Billion-Dollar Commitment to Secure AI at Global Scale](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-expands-strategic-collaboration-aws-through-multi)
 2026-12-01 · CrowdStrike IR News · CrowdStrike
 
@@ -3519,6 +3519,9 @@ From there, security and IT teams can strategize a phased rollout by team or ris
 
 The Wiz Workstation Sensor is available today in Public Preview for Windows and macOS. Check out the documentation to start a rollout with your existing MDM, or request a live demo to see how Wiz protects agentic endpoints from laptop to production.
 
+### [TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026](https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026)
+2026-11-30 · Trend Micro Newsroom · TrendAI
+
 ### [Cisco Launches Security Operations Solution with AWS for the Agentic Era](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss)
 2026-11-30 · Cisco Newsroom · Cisco Security
 
@@ -3582,9 +3585,6 @@ Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing 
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company.
 
-### [TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026](https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026)
-2026-11-30 · Trend Micro Newsroom · TrendAI
-
 ### [CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR, Introduces New Innovations to Secure AI Across the Cloud](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-cloud-security-surpasses-1-billion-ending-arr)
 2026-11-30 · CrowdStrike IR News · CrowdStrike
 
@@ -3639,9 +3639,6 @@ A project uses plan limits faster than a single chat does. Use is billed by wher
 Getting started
 
 Once an Owner turns projects on (opens in new tab) for your organization, open Projects in the sidebar on the web or in the Claude desktop or mobile app, and select New project. The Projects documentation (opens in new tab) covers setup and limits.
-
-### [UK Cyber Insurance Market Expands as Competition and Systemic Risks Grow](https://news.google.com/rss/articles/CBMihAFBVV95cUxPM3ZhWVhCSzZUUktfTkxobkpFSGdjX0poUHRrbHNUbWcxNWp6MU1oakJjQVdMZ2oxeVlaU3hneWs4OUZ6Mk00c0N0LWtKQWF6NmpHbEpGdy1UeVlpVnV3UzFfdndBdWk2R1p6U3NFeVI2aFJoZllLNFNEbVpnVlc3bjU3azA?oc=5)
-2026-11-28 · Google News: PwC · PwC
 
 ### [KPMG rolls out three new AI cybersecurity offerings](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5)
 2026-11-27 · Google News: KPMG · KPMG
@@ -4540,9 +4537,6 @@ The post Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Exec
 ### [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales)
 2026-11-17 · OpenAI Blog
 
-### [Introducing OpenAI for Chile](https://openai.com/index/introducing-openai-for-chile)
-2026-11-17 · OpenAI Blog
-
 ### [Varonis Expands Microsoft 365 Automations to Reduce Stale Access in SharePoint and OneDrive](https://www.varonis.com/blog/varonis-new-automations-sharepoint-and-onedrive)
 2026-11-17 · Varonis Blog · Varonis
 
@@ -4593,6 +4587,9 @@ This shifts remediation from periodic, manual cleanup to continuous risk reducti
 Automate security outcomes with Varonis
 
 Want to see automation-first remediation in action? Request a demo to learn how Varonis helps organizations continuously reduce risk across Microsoft 365.
+
+### [Introducing OpenAI for Chile](https://openai.com/index/introducing-openai-for-chile)
+2026-11-17 · OpenAI Blog
 
 ### [Introducing the Wiz AI Security Agent](https://www.wiz.io/blog/introducing-wiz-ai-security-agent)
 2026-11-16 · Wiz Blog · Wiz
@@ -4697,6 +4694,9 @@ Wiz AI Security Agent, is now available in Public Preview through the Wiz Previe
 
 ### [SonicWall Launches AI-Powered Firewall Security Check](https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2NyQkFZMUZ0QzhPQktHVUtMUW90ai02cmZVUGlQTHFsWUQ0UG5aZVAtQUJUdkM5QzM5eHpUaVJTX21rMndiRHB5ZDJQYkQ5NTZiaWVmLUxianNGZl9OeHVuTnlCeFFMcVZURUFScHZ1azh1ZEtFRndEeHBZcUxfMA?oc=5)
 2026-11-16 · Google News: SonicWall · SonicWall
+
+### [EY announces alliance with Stuut to help organizations modernize order-to-cash processes | EY - Global](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZTdIejA0Z1RxdEJGbVdMZGpBbnFQQ1lSSl8tV3hIbHZlQWw3ODB2alZ3ZzZjRTdzSGVRQUxHNmpvbmdXRm4td0o1eDcyRUtjWVJzemVBVnZYMzJ3NFZpbW9CVndJOXBoWXJoYnBhZ1JWeU1xUHo0ZnlDQTNkcmotRDFwc1FYY0RWMF96bHFHZ19BUUhuVjRydmxodlQ5NmhxY20wY1p2RlMyMG1HWXA5a1hLLUx1dmREVlRZbDdpT0xJRkR4N2F2ZDZR?oc=5)
+2026-11-16 · Google News: EY · EY
 
 ### [Making software safer: Introducing the Software Safety Institute. (Special Edition)](https://thecyberwire.com/podcasts/special-edition/111/notes)
 2026-11-15 · CyberWire Daily

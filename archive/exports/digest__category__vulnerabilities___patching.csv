@@ -25498,33 +25498,6 @@ The second wave came on November 1-2 and used the same playbook, although this t
 In both campaigns, affected controllers included older Danfoss models that no longer received security updates (AK-SM800 and AK-SC355) and/or newer models running outdated firmware (AK-SM800A).
 
 Retailers in the UK were largely unaffected as Danfoss is a less popular brand in the country. A major industry effort was launched to ensure that legacy flaws from a manufacturer called RDM were patched to improve cyber resilience in the sector, according to Pen Test Partners."
-07c85991a3f6,a3d815e35bcf,2026-11-25 15:00 UTC,Vulnerabilities & Patching,,Infosecurity Magazine,Network Security; Vulnerability Management,Article,Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks,https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/,"Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October","Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
-
-The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
-
-Palo Alto rated the advisory informational and did not assign a CVSS score.
-
-Exploited Through PHP2Shell
-
-Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
-
-That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
-
-Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
-
-Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
-
-Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
-
-Who Needs to Patch Now
-
-Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
-
-Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
-
-The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
-
-That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service."
 adc82ae9b4ae,adc82ae9b4ae,2026-11-25 15:00 UTC,Vulnerabilities & Patching,LevelBlue,LevelBlue Blog,Vulnerability Management; Threat Intelligence; Attack Path Prediction,Article,Microsoft Perception (formerly Project Perception): When Exploits Move at Machine Speed,https://www.levelblue.com/blogs/levelblue-blog/microsoft-project-perception-when-exploits-move-at-machine-speed,[1] GTIG's later 2026 analysis found that zero-day exploitation had risen only marginally,"What Microsoft Perception Means for Security Teams
 
 The bottom line
@@ -25708,6 +25681,33 @@ References
 11. LevelBlue, ""LevelBlue Services for Microsoft Security"", accessed 5 November 2026.
 
 12. Microsoft Security Blog, ""Security for the agentic era, powered by Microsoft Perception"", 17 November 2026. 13. Microsoft, ""Microsoft Ignite 2026 Book of News"", 17 November 2026."
+07c85991a3f6,a3d815e35bcf,2026-11-25 15:00 UTC,Vulnerabilities & Patching,,Infosecurity Magazine,Network Security; Vulnerability Management,Article,Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks,https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/,"Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October","Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
+
+The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
+
+Palo Alto rated the advisory informational and did not assign a CVSS score.
+
+Exploited Through PHP2Shell
+
+Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
+
+That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
+
+Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
+
+Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
+
+Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
+
+Who Needs to Patch Now
+
+Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
+
+Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
+
+The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
+
+That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service."
 e83b61225166,f3cd79ca4ab0,2026-11-25 12:19 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Identity Security Posture Management; Vulnerability Management; Server & Workload Protection,Article,CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter,https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter,"Overview On November 24, 2026, Broadcom released VMware Security Advisory VMSA-2026-0011 to address several new vulnerabilities, including CVE-2026-123903, a critical...","Overview
 
 On November 24, 2026, Broadcom released VMware Security Advisory VMSA-2026-0011 to address several new vulnerabilities, including CVE-2026-123903, a critical authentication bypass in the VMware Directory Service component of vCenter. Broadcom assigned it a CVSSv3.1 score of 9.8 Critical. An attacker who can reach an affected vCenter’s VMware Directory Service (vmdir) over the network can gain access without authenticating.
@@ -41940,7 +41940,7 @@ Isolate devices that cannot be patched such as those that have reached end of li
 Accelerate patching timelines when fixes exist to account for a faster rate of vulnerability disclosure.
 
 Build security into procurement by requiring suppliers to define support lifetimes, publish vulnerability disclosure policies, provide software bills of materials (SBOMs), and demonstrate ongoing security testing"
-c1514f644d61,c1514f644d61,2026-11-16 00:00 UTC,Vulnerabilities & Patching,,Anthropic Frontier Red Team,Vulnerability Management; AI Security,Article,Updating our coordinated vulnerability disclosure policy timelines,https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines,"We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days...","Over the last several months, frontier models have become much better at discovering vulnerabilities. We remain optimistic that this will help defenders find and fix vulnerabilities faster than ever before. However, the speed at which AI is improving has changed how we think about our own disclosure practices.
+c1514f644d61,c1514f644d61,2026-11-16 00:00 UTC,Vulnerabilities & Patching,,Anthropic Research,Vulnerability Management; AI Security,Article,Updating our coordinated vulnerability disclosure policy timelines,https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines,"We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days...","Over the last several months, frontier models have become much better at discovering vulnerabilities. We remain optimistic that this will help defenders find and fix vulnerabilities faster than ever before. However, the speed at which AI is improving has changed how we think about our own disclosure practices.
 
 We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues. The new timelines apply to vulnerabilities reported to vendors and maintainers on or after January 1, 2027. In-progress reports as of that date will keep their existing deadlines.
 

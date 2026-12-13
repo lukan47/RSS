@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-14 01:36 PHT
+# CI Overwatch digest: 2026-12-14 05:18 PHT
 72 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
 ## Policy, Legal & Compliance (72)
