@@ -244,7 +244,7 @@
   <div class="export">
     <button type="button" class="btn ghost" id="btn-brief-md" disabled title="Last 7 days: top stories, spikes, vulnerabilities, deals, product news, policy, watchlist">&darr; Briefing .md</button>
     <button type="button" class="btn ghost" id="btn-brief-doc" disabled title="Same briefing as a Word document">&darr; Briefing .doc</button>
-    <label class="chk"><input type="checkbox" id="fulltext"> Include full article text</label>
+    <label class="chk"><input type="checkbox" id="fulltext"> Include full article text (JSON, CSV, MD)</label>
     <button type="button" class="btn" id="btn-json" disabled>&darr; JSON</button>
     <button type="button" class="btn" id="btn-csv" disabled>&darr; CSV</button>
     <button type="button" class="btn" id="btn-md" disabled title="One short line per article, grouped by category, ready to paste into an LLM">&darr; MD</button>
@@ -1247,8 +1247,8 @@
   // Markdown: one line per article under its category heading; summaries only when asked for
   function mdText(s) { return String(s || '').split(/\s+/).join(' ').split('[').join('(').split(']').join(')'); }
   function mdUrl(u) { return String(u || '').split(' ').join('%20').split('(').join('%28').split(')').join('%29'); }
-  function buildMarkdown(rg) {
-    var withSummary = $('md-summary').checked, groups = {}, filters = [];
+  function buildMarkdown(rg, texts) {
+    var withText = !!texts, withSummary = withText || $('md-summary').checked, groups = {}, filters = [];
     rows.forEach(function (a) { var k = a.category || 'Uncategorised'; (groups[k] = groups[k] || []).push(a); });
     var names = Object.keys(groups).sort(function (x, y) {
       var i = CATEGORY_NAMES.indexOf(x), j = CATEGORY_NAMES.indexOf(y);
@@ -1258,11 +1258,21 @@
       .forEach(function (f) { if (f[1]) filters.push(f[0] + ': ' + f[1]); });
     var out = ['# CI Overwatch articles',
       rows.length + ' articles' + (rg.from || rg.to ? ', ' + (rg.from || 'start') + ' to ' + (rg.to || 'now') : '') +
-      (filters.length ? '. Filters: ' + filters.join('; ') : '') + '. Grouped by category, newest first. Line format: date · [title](link) — source · vendor', ''];
+      (filters.length ? '. Filters: ' + filters.join('; ') : '') + '. Grouped by category, newest first. ' +
+      (withText ? 'Each article: heading with link, date · source · vendor, summary, then the full article text.' : 'Line format: date · [title](link) — source · vendor'), ''];
     names.forEach(function (k) {
       out.push('## ' + k + ' (' + groups[k].length + ')');
       groups[k].forEach(function (a) {
-        out.push('- ' + (a.date ? a.date.slice(0, 10) : 'n/d') + ' · [' + mdText(a.title) + '](' + mdUrl(a.link) + ') — ' + mdText(a.source) + (a.vendor ? ' · ' + a.vendor : ''));
+        var when = a.date ? a.date.slice(0, 10) : 'n/d', tail = mdText(a.source) + (a.vendor ? ' · ' + a.vendor : '');
+        if (withText) {
+          out.push('### [' + mdText(a.title) + '](' + mdUrl(a.link) + ')', when + ' · ' + tail);
+          if (a.context) out.push('', '> ' + mdText(a.context));
+          var body = (texts[a.id] || '').trim();
+          if (body) out.push('', body);
+          out.push('');
+          return;
+        }
+        out.push('- ' + when + ' · [' + mdText(a.title) + '](' + mdUrl(a.link) + ') — ' + tail);
         if (withSummary && a.context) out.push('  ' + mdText(a.context));
       });
       out.push('');
@@ -1276,6 +1286,10 @@
     if (view === 'roadmap') { exportRoadmap(fmt); return; }
     var withText = $('fulltext').checked, texts = {}, failed = [];
     $('btn-json').disabled = $('btn-md').disabled = $('btn-csv').disabled = true;
+    var busyBtn = $('btn-' + fmt), busyLabel = busyBtn.innerHTML;
+    busyBtn.textContent = 'Preparing…';
+    setStatus('Preparing the ' + fmt.toUpperCase() + ' export of ' + rows.length.toLocaleString() + ' articles' + (withText ? ', including full text' : '') + '…');
+    await new Promise(function (r) { setTimeout(r, 50); });   // let the page repaint before the heavy work starts
     try {
       if (withText) { var r = await loadTexts(); texts = r.texts; failed = r.failed; }
       var recs = rows.map(function (a) {
@@ -1287,7 +1301,7 @@
       var base = 'articles_' + (cat || 'all-categories') + (vend ? '_' + vend : '') + (mod ? '_' + mod : '') + '_' + (rg.from || 'start') + '_to_' + (rg.to || 'now');
       base = base.replace(/[^A-Za-z0-9_-]+/g, '_');
       if (fmt === 'md') {
-        download(base + '.md', 'text/markdown;charset=utf-8', buildMarkdown(rg));
+        download(base + '.md', 'text/markdown;charset=utf-8', buildMarkdown(rg, withText ? texts : null));
       } else if (fmt === 'json') {
         download(base + '.json', 'application/json', JSON.stringify({
           exported: new Date().toISOString(),
@@ -1313,6 +1327,7 @@
     } catch (e) {
       setStatus('Export failed: ' + e.message, true);
     } finally {
+      busyBtn.innerHTML = busyLabel;
       $('btn-json').disabled = $('btn-md').disabled = $('btn-csv').disabled = rows.length === 0;
     }
   }
