@@ -3102,6 +3102,7 @@ def build_html(articles: list[dict], label: str, history: list[dict] | None = No
   .card.hide-search, .card.hide-module, .card.hide-group, .card.hide-category, .card.hide-vendor, .card.hide-watch {{ display: none; }}
   .card-meta .source {{ min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }}
   .card-meta .date {{ display: inline-flex; align-items: center; white-space: nowrap; }}
+  {SIDENAV_CSS}
   {MODAL_CSS}
   {DASH_EXTRA_CSS}
   {DASH_VIEW_CSS}
@@ -3204,15 +3205,12 @@ def build_html(articles: list[dict], label: str, history: list[dict] | None = No
 </head>
 <body>
 <script>{globals_js}</script>
+{sidenav_html('dashboard', REPORT_URL, EXPLORER_URL, SOURCES_URL)}
 
 <div class="topbar">
   <div class="topbar-left">
     <h1><span>CI</span> Overwatch</h1>
     <p>{label} &nbsp;·&nbsp; {len(articles)} article(s) in the last {LOOKBACK_HOURS // 24} day(s)</p>
-  </div>
-  <div class="topbar-links">
-    <a class="back" href="{EXPLORER_URL}" title="Browse every stored article by period, category, vendor and module, then export">All articles &rarr;</a>
-    <a class="back" href="{SOURCES_URL}" title="Which feeds work, which are failing or stale">Source health</a>
   </div>
 </div>
 
@@ -3691,6 +3689,42 @@ CAROUSEL_JS = r"""
 TABLE_COLUMNS = ("Date", "Source", "Article", "Category / Vendor", "Modules", "Summary")
 TABLE_HEAD_HTML = '<div class="table-head">' + "".join(f"<span>{c.replace('&', '&amp;')}</span>" for c in TABLE_COLUMNS) + "</div>"
 
+# Left menu shared by the dashboard, the explorer and the source-health page
+SIDENAV_CSS = r"""
+  body { padding-left: 190px; }
+  .sidenav { position: fixed; top: 0; left: 0; bottom: 0; width: 190px; z-index: 100; background: #10111b; border-right: 1px solid #1a1d27;
+             padding: 18px 10px; display: flex; flex-direction: column; gap: 4px; overflow-y: auto; }
+  .sidenav a { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 6px; color: #aab0c4; text-decoration: none;
+               font-size: .84rem; font-weight: 600; }
+  .sidenav a svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .sidenav a:hover, .sidenav a:focus-visible { background: #1a1d27; color: #fff; outline: none; }
+  .sidenav a[aria-current="page"] { background: #1e2030; color: #fff; box-shadow: inset 3px 0 0 #DA291C; }
+  @media (max-width: 820px) {
+    body { padding-left: 0; }
+    .sidenav { position: static; width: auto; flex-direction: row; gap: 6px; padding: 8px 12px; border-right: 0; border-bottom: 1px solid #1a1d27; overflow-x: auto; }
+    .sidenav a { white-space: nowrap; }
+    .sidenav a[aria-current="page"] { box-shadow: inset 0 -3px 0 #DA291C; }
+  }
+"""
+_NAV_ICONS = {
+    "dashboard": '<path d="M2 2h5v5H2zM9 2h5v5H9zM2 9h5v5H2zM9 9h5v5H9z"/>',
+    "articles": '<path d="M2 3.5h12M2 8h12M2 12.5h8"/>',
+    "sources": '<path d="M1 8h3l2-5 3 10 2-5h4"/>',
+}
+
+
+def sidenav_html(current: str, dashboard_url: str, explorer_url: str, sources_url: str) -> str:
+    """The left menu; `current` is 'dashboard', 'articles' or 'sources'."""
+    items = [("dashboard", "Dashboard", dashboard_url, "Today's stories by category or vendor"),
+             ("articles", "All articles", explorer_url, "Browse every stored article, then export"),
+             ("sources", "Source health", sources_url, "Which feeds work, which are failing or stale")]
+    links = "".join(
+        f'<a href="{url}" title="{tip}"' + (' aria-current="page"' if key == current else "") +
+        f'><svg viewBox="0 0 16 16" aria-hidden="true">{_NAV_ICONS[key]}</svg><span>{label}</span></a>'
+        for key, label, url, tip in items)
+    return f'<nav class="sidenav" aria-label="CI Overwatch pages">{links}</nav>'
+
+
 DASH_VIEW_CSS = r"""
   .topbar-links { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
   .card.watched { box-shadow: inset 3px 0 0 #f1c40f; }
@@ -4021,6 +4055,8 @@ def write_sources_page() -> None:
     except OSError as exc:
         print(f"  [WARN] sources template missing: {exc}", file=sys.stderr)
         return
+    page = (page.replace("__SIDENAV_CSS__", SIDENAV_CSS)
+            .replace("__SIDENAV_HTML__", sidenav_html("sources", "../../", "explorer.html", "sources.html")))
     os.makedirs(DATA_DIR, exist_ok=True)
     with open(SOURCES_FILE, "w", encoding="utf-8", newline="\n") as f:
         f.write(page)
@@ -4041,6 +4077,8 @@ def write_explorer() -> None:
             .replace("__MODAL_CSS__", MODAL_CSS)
             .replace("__MODAL_HTML__", MODAL_HTML)
             .replace("__MODAL_JS__", MODAL_JS)
+            .replace("__SIDENAV_CSS__", SIDENAV_CSS)
+            .replace("__SIDENAV_HTML__", sidenav_html("articles", "../../", "explorer.html", "sources.html"))
             .replace("__POD_ICON__", POD_ICON_SVG))
     os.makedirs(DATA_DIR, exist_ok=True)
     with open(EXPLORER_FILE, "w", encoding="utf-8", newline="\n") as f:
