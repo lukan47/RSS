@@ -3791,6 +3791,7 @@ _NAV_ICONS = {
     "dashboard": '<path d="M2 2h5v5H2zM9 2h5v5H9zM2 9h5v5H2zM9 9h5v5H9z"/>',
     "articles": '<path d="M2 3.5h12M2 8h12M2 12.5h8"/>',
     "sources": '<path d="M1 8h3l2-5 3 10 2-5h4"/>',
+    "vendors": '<circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/>',
 }
 
 
@@ -3798,7 +3799,9 @@ def sidenav_html(current: str, dashboard_url: str, explorer_url: str, sources_ur
     """The left menu; `current` is 'dashboard', 'articles' or 'sources'."""
     items = [("dashboard", "Dashboard", dashboard_url, "Today's stories by category or vendor"),
              ("articles", "All articles", explorer_url, "Browse every stored article, then export"),
-             ("sources", "Source health", sources_url, "Which feeds work, which are failing or stale")]
+             ("sources", "Source health", sources_url, "Which feeds work, which are failing or stale"),
+             ("vendors", "Vendors to watch", sources_url.replace("sources.html", "vendors.html"),
+              "Companies in the news that are not tracked yet: funding, stealth, acquisitions")]
     links = "".join(
         f'<a href="{url}" title="{tip}"' + (' aria-current="page"' if key == current else "") +
         f'><svg viewBox="0 0 16 16" aria-hidden="true">{_NAV_ICONS[key]}</svg><span>{label}</span></a>'
@@ -4078,6 +4081,127 @@ def _movers_html(movers: list[dict]) -> str:
             f'<div class="mv-list">{"".join(chips)}</div></section>')
 
 
+# ── Vendors to watch: companies the news names that are not in VENDORS yet ───────────────────────────────────────────
+VENDOR_CANDIDATES_FILE = os.path.join(DATA_DIR, "vendor_candidates.json")
+VENDORS_TEMPLATE = "vendors_template.html"
+VENDORS_FILE = os.path.join(DATA_DIR, "vendors.html")
+
+_CAND_VERBS = (r"launch(?:es|ed)?|announc(?:es|ed)|unveil(?:s|ed)|introduc(?:es|ed)|releas(?:es|ed)|rais(?:es|ed)|secur(?:es|ed)|"
+               r"clos(?:es|ed)|emerg(?:es|ed)|acquir(?:es|ed)|expand(?:s|ed)|appoint(?:s|ed)|debut(?:s|ed)|rolls? out|partner(?:s|ed)|"
+               r"extend(?:s|ed)|complet(?:es|ed)|nab(?:s|bed)|lands?|bags?|snags?|opens?|adds?|unleash(?:es|ed)|ships?|brings?|offers?|"
+               r"gets?|wins?|joins?|reveals?|buys?")
+_CAND_TOKEN = r"(?!(?:" + _CAND_VERBS + r")\b)(?-i:[A-Z][A-Za-z0-9.&'’\-]*)"
+_CAND_ENTITY = _CAND_TOKEN + r"(?:\s+(?:" + _CAND_TOKEN + r"|(?-i:[0-9][A-Za-z0-9.\-]*)|(?-i:of|for|and))){0,3}"
+_CAND_SUBJECT = re.compile(r"^(?P<ent>" + _CAND_ENTITY + r")\s+(?:" + _CAND_VERBS + r")\b", re.I)
+_CAND_FUNDING = re.compile(r"^(?P<ent>" + _CAND_ENTITY + r")\s+(?:rais(?:es|ed)|secur(?:es|ed)|clos(?:es|ed)|lands?|bags?|nabs?|snags?|gets?)\s+(?:additional\s+|another\s+|over\s+|nearly\s+)?\$?\d", re.I)
+_CAND_STEALTH = re.compile(r"^(?P<ent>" + _CAND_ENTITY + r")\s+(?:emerg(?:es|ed) from stealth|exits? stealth|comes? out of stealth|launches (?:with|out of))", re.I)
+_CAND_TARGET = re.compile(r"(?:acquir(?:es|ed|ing)|to acquire|acquisition of|buys|to buy|snaps up|agrees to buy)\s+(?P<ent>" + _CAND_ENTITY + r")", re.I)
+# Words that start a title but are not a company: countries, agencies, generic nouns
+_CAND_STOP = set("""the a an new how why what when where who this that these those our your us uk eu usa china russia chinese russian iran iranian
+north south korea korean japan india canada australia germany france ukraine israel uae europe european british american african asian
+microsoft google amazon aws apple meta cisco ibm oracle intel nvidia cisa fbi nsa ncsc dhs doj europol interpol senate house white biden
+trump congress pentagon sec ftc openai anthropic researchers researcher hackers hacker attackers experts security cyber cybersecurity
+report study patch critical zero-day ransomware data threat top best free is are can will over after before man woman former ceo vendor
+company firm startup industry government federal state attorney call center com group making belarusian tor signal whatsapp telegram
+ubuntu linux windows android ios chrome firefox github gitlab chatgpt claude gemini copilot u.s. u.s feds""".split())
+# A company name never contains these (people, courts, agencies, crime): "Attorney General James", "Ransom Cartel Creator", "Spider Hackers"
+_CAND_NOT_COMPANY = set("""attorney general hackers hacker cartel gang creator police court judge prison years senator minister department agency
+commission bureau regulator nysdfs mastermind arrested sentenced charged fined penalty lawsuit ransomware apt attacks attack breach
+patches patch critical malicious announcing flaws vulnerability vulnerabilities poc server exposed athletics media bitter leaks leak""".split())
+_CAND_LEAD_IN = {"firm", "startup", "company", "vendor", "maker", "provider", "unicorn"}  # "Endpoint Security Firm Glow" -> "Glow"
+
+
+def _known_vendor_names() -> set:
+    names = {v.lower() for v in VENDORS} | {v.lower() for v in SOURCE_VENDOR.values() if v}
+    for kws in VENDORS.values():
+        names.update(k.lstrip("~").lower() for k in kws)
+    return names
+
+
+def find_vendor_candidates(articles: list[dict]) -> list[dict]:
+    """Companies that titles show doing vendor things (launching, raising money, being bought) but that VENDORS does not list.
+
+    Signals: funding (raises $..), stealth (emerges from stealth), acquired (named as the target of a deal), product news
+    (a launch / expansion / partnership headline led by the company). Ranked by signal strength, then by how many articles.
+    """
+    known = _known_vendor_names()
+    found: dict[str, dict] = {}
+    for a in articles:
+        title = " ".join((a.get("title") or "").split())
+        if not title:
+            continue
+        hits: list[tuple[str, str]] = []
+        for rx, signal in ((_CAND_FUNDING, "funding"), (_CAND_STEALTH, "stealth"), (_CAND_SUBJECT, "product news")):
+            m = rx.match(title)
+            if m:
+                hits.append((m.group("ent"), signal))
+        for m in _CAND_TARGET.finditer(title):
+            hits.append((m.group("ent"), "acquired"))
+        if any(sig in ("funding", "stealth") for _, sig in hits):
+            hits = [h for h in hits if h[1] != "product news"]  # a funding headline is not also "product news"
+        for ent, signal in hits:
+            parts = [re.sub(r"['’]s$", "", p).strip(".,;:") for p in ent.split()]
+            for i, p in enumerate(parts):
+                if i and p.lower() in ("for", "and", "to", "with", "in", "at", "on", "as", "by"):
+                    parts = parts[:i]  # "Fiddler AI and Dreadnode" -> "Fiddler AI"
+                    break
+            for i, p in enumerate(parts[:-1]):
+                if p.lower() in _CAND_LEAD_IN:
+                    parts = parts[i + 1:]  # "Endpoint Security Firm Glow" -> "Glow"
+                    break
+            while len(parts) > 1 and re.fullmatch(r"v?[\d.]+", parts[-1]):
+                parts.pop()  # "Red Hat AI 3.6" -> "Red Hat AI"
+            ent = " ".join(parts)
+            if (len(ent) < 3 or parts[0].lower() in _CAND_STOP or ent.lower() in known
+                    or any(p.lower() in _CAND_NOT_COMPANY for p in parts)):
+                continue
+            if vendor_of({"title": ent, "source": "", "link": ""}):
+                continue
+            entry = found.setdefault(ent.lower(), {"name": ent, "signals": {}, "ids": set(), "sources": set(), "articles": []})
+            entry["signals"][signal] = entry["signals"].get(signal, 0) + 1
+            if a.get("id") in entry["ids"]:
+                continue
+            entry["ids"].add(a.get("id"))
+            entry["sources"].add(a.get("source", ""))
+            date = a["date"].isoformat() if hasattr(a.get("date"), "isoformat") else (a.get("date") or "")
+            entry["articles"].append({"title": title, "link": a.get("link", ""), "source": a.get("source", ""), "date": date})
+    weight = {"funding": 3, "stealth": 3, "acquired": 2, "product news": 1}
+    rows = []
+    for entry in found.values():
+        articles_ = sorted(entry["articles"], key=lambda x: x["date"], reverse=True)
+        score = sum(weight[s] * n for s, n in entry["signals"].items())
+        rows.append({"name": entry["name"], "score": score, "signals": sorted(entry["signals"], key=lambda s: -weight[s]),
+                     "count": len(articles_), "sources": sorted(entry["sources"]),
+                     "first": articles_[-1]["date"][:10], "last": articles_[0]["date"][:10], "articles": articles_[:4]})
+    rows.sort(key=lambda r: (r["score"], r["last"]), reverse=True)
+    return rows
+
+
+def write_vendor_candidates(articles: list[dict]) -> None:
+    """Write the companies to watch (archive/data/vendor_candidates.json) for the Vendors to watch page."""
+    rows = find_vendor_candidates(articles)
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(VENDOR_CANDIDATES_FILE, "w", encoding="utf-8") as f:
+        json.dump({"generated": datetime.now(timezone.utc).isoformat(), "tracked": len(VENDORS), "candidates": rows},
+                  f, ensure_ascii=False, indent=1)
+    print(f"  Vendors to watch: {len(rows)} candidate(s) -> {VENDOR_CANDIDATES_FILE}", file=sys.stderr)
+
+
+def write_vendors_page() -> None:
+    """Render vendors_template.html into archive/data/vendors.html (the page reads vendor_candidates.json beside it)."""
+    try:
+        with open(VENDORS_TEMPLATE, encoding="utf-8") as f:
+            template = f.read()
+    except OSError as exc:
+        print(f"  [WARN] vendors template missing: {exc}", file=sys.stderr)
+        return
+    page = (template.replace("__SIDENAV_CSS__", SIDENAV_CSS)
+            .replace("__SIDENAV_HTML__", sidenav_html("vendors", "../../", "explorer.html", "sources.html")))
+    os.makedirs(DATA_DIR, exist_ok=True)
+    with open(VENDORS_FILE, "w", encoding="utf-8", newline="\n") as f:
+        f.write(page)
+
+
 def write_source_health(entries: list[dict]) -> None:
     """archive/data/source_health.json: per-feed fetch result of this run (remembering failures across runs) plus article counts."""
     try:
@@ -4224,6 +4348,8 @@ def main() -> None:
     write_explorer()
     write_sources_page()
     write_source_health(entries)
+    write_vendor_candidates(entries)
+    write_vendors_page()
     movers = build_movers(entries)
     with open(MOVERS_FILE, "w", encoding="utf-8") as f:
         json.dump(movers, f, ensure_ascii=False, indent=1)

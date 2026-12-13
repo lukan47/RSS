@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vendors to Watch — CI Overwatch</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #0d0e17; color: #e0e0e0; }
+  a { color: inherit; }
+  .topbar { background: #13141f; border-bottom: 3px solid #DA291C; padding: 16px 24px;
+            display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+  .topbar h1 { font-size: 1.4rem; color: #fff; font-weight: 700; letter-spacing: .3px; }
+  .topbar h1 span { color: #DA291C; }
+  .topbar p { font-size: .82rem; color: #8a8fa3; margin-top: 3px; max-width: 760px; line-height: 1.45; }
+  .summary { display: flex; flex-wrap: wrap; gap: 10px; padding: 18px 24px 0; }
+  .tile { background: #1a1d27; border: 1px solid #242736; border-radius: 7px; padding: 10px 16px; min-width: 130px; }
+  .tile b { display: block; font-size: 1.5rem; color: #fff; font-variant-numeric: tabular-nums; }
+  .tile span { font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; color: #8a8fa3; }
+  .filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 16px; padding: 16px 24px; }
+  .field { display: flex; flex-direction: column; gap: 4px; font-size: .7rem; color: #8a8fa3; text-transform: uppercase; letter-spacing: .06em; }
+  select, input[type="search"] { background: #1e2030; color: #e0e0e0; border: 1px solid #2a2d3e; border-radius: 4px; padding: 6px 10px;
+                                 font-size: .8rem; font-family: inherit; min-width: 160px; }
+  input[type="search"] { min-width: 220px; }
+  .chk { display: flex; align-items: center; gap: 6px; font-size: .78rem; color: #c9cbd6; cursor: pointer; padding-bottom: 6px; }
+  select:focus-visible, input:focus-visible, button:focus-visible { outline: 2px solid #DA291C; outline-offset: 1px; }
+  #note { padding: 0 24px 10px; font-size: .78rem; color: #8a8fa3; min-height: 24px; }
+  #note.error { color: #ff7b72; }
+  .wrap { padding: 0 24px 40px; overflow-x: auto; }
+  table { width: 100%; min-width: 980px; border-collapse: collapse; background: #1a1d27; border-radius: 7px; overflow: hidden; }
+  th { text-align: left; font-size: .68rem; text-transform: uppercase; letter-spacing: .06em; color: #8a8fa3; font-weight: 600; background: #171a26; padding: 10px 14px; }
+  td { padding: 10px 14px; border-top: 1px solid #242736; font-size: .84rem; vertical-align: top; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  td.name b { font-size: .95rem; color: #fff; }
+  td.name small { display: block; color: #6b7088; font-size: .7rem; margin-top: 2px; }
+  .chip { display: inline-block; border-radius: 3px; padding: 1px 8px; font-size: .68rem; font-weight: 700; color: #fff; background: #3a3e52; margin: 0 4px 4px 0; }
+  .sg-funding { background: #2e7d4f; }
+  .sg-stealth { background: #8e6bd6; }
+  .sg-acquired { background: #c4741a; }
+  .heads { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+  .heads a { color: #d8d8d8; text-decoration: none; font-size: .8rem; line-height: 1.4; }
+  .heads a:hover, .heads a:focus-visible { color: #fff; text-decoration: underline; outline: none; }
+  .heads small { color: #6b7088; margin-left: 6px; }
+  .acts { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+  .btn { background: #1e2030; color: #fff; border: 1px solid #2a2d3e; border-radius: 4px; padding: 5px 10px; font-size: .72rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
+  .btn:hover { border-color: #DA291C; }
+  .btn.quiet { color: #8a8fa3; background: transparent; }
+  tr.ignored td { opacity: .45; }
+  .muted { color: #6b7088; }
+  @media (max-width: 640px) { .topbar, .summary, .filters, #note, .wrap { padding-left: 16px; padding-right: 16px; } }
+__SIDENAV_CSS__
+</style>
+</head>
+<body>
+__SIDENAV_HTML__
+<div class="topbar">
+  <div>
+    <h1><span>CI</span> Overwatch &mdash; Vendors to Watch</h1>
+    <p id="updated">Loading&hellip;</p>
+  </div>
+</div>
+
+<div class="summary" id="summary"></div>
+
+<form class="filters" onsubmit="return false">
+  <label class="field">Show
+    <select id="signal">
+      <option value="money" selected>Funding, stealth or acquired</option>
+      <option value="funding">Funding only</option>
+      <option value="stealth">Out of stealth only</option>
+      <option value="acquired">Acquisition targets only</option>
+      <option value="product">Product news only</option>
+      <option value="all">Everything</option>
+    </select>
+  </label>
+  <label class="field">Last seen
+    <select id="seen">
+      <option value="30">Last 30 days</option>
+      <option value="90">Last 90 days</option>
+      <option value="180">Last 180 days</option>
+      <option value="all" selected>Any time</option>
+    </select>
+  </label>
+  <label class="field">Articles
+    <select id="min">
+      <option value="1" selected>1 or more</option>
+      <option value="2">2 or more</option>
+      <option value="3">3 or more</option>
+    </select>
+  </label>
+  <label class="field">Search <input type="search" id="q" placeholder="Company or headline"></label>
+  <label class="chk"><input type="checkbox" id="showhidden"> Show dismissed</label>
+</form>
+<div id="note" role="status" aria-live="polite"></div>
+
+<div class="wrap">
+  <table>
+    <thead><tr><th>Company</th><th>Signals</th><th class="num">Articles</th><th>Latest headlines</th><th></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var KEY = 'ciVendorIgnore', rows = [], ignored = {};
+  try { (JSON.parse(localStorage.getItem(KEY) || '[]') || []).forEach(function (n) { ignored[n] = 1; }); } catch (e) {}
+  function saveIgnored() { try { localStorage.setItem(KEY, JSON.stringify(Object.keys(ignored))); } catch (e) {} }
+  function isoDay(offset) { var d = new Date(); d.setUTCDate(d.getUTCDate() - offset); return d.toISOString().slice(0, 10); }
+  function setNote(msg, err) { $('note').textContent = msg || ''; $('note').className = err ? 'error' : ''; }
+  function has(r, s) { return r.signals.indexOf(s) !== -1; }
+  function money(r) { return has(r, 'funding') || has(r, 'stealth') || has(r, 'acquired'); }
+
+  function passes(r) {
+    var sig = $('signal').value, seen = $('seen').value, min = parseInt($('min').value, 10), q = $('q').value.trim().toLowerCase();
+    if (!$('showhidden').checked && ignored[r.name.toLowerCase()]) return false;
+    if (sig === 'money' && !money(r)) return false;
+    if (sig === 'funding' && !has(r, 'funding')) return false;
+    if (sig === 'stealth' && !has(r, 'stealth')) return false;
+    if (sig === 'acquired' && !has(r, 'acquired')) return false;
+    if (sig === 'product' && !has(r, 'product news')) return false;
+    if (seen !== 'all' && (!r.last || r.last < isoDay(parseInt(seen, 10)))) return false;
+    if (r.count < min) return false;
+    if (q) {
+      var hay = r.name + ' ' + r.articles.map(function (a) { return a.title; }).join(' ');
+      if (hay.toLowerCase().indexOf(q) === -1) return false;
+    }
+    return true;
+  }
+
+  function cell(tr, cls) { var td = document.createElement('td'); if (cls) td.className = cls; tr.appendChild(td); return td; }
+
+  function render() {
+    var list = rows.filter(passes), body = $('rows'); body.textContent = '';
+    list.forEach(function (r) {
+      var tr = document.createElement('tr');
+      if (ignored[r.name.toLowerCase()]) tr.className = 'ignored';
+      var nm = cell(tr, 'name'), b = document.createElement('b'), sm = document.createElement('small');
+      b.textContent = r.name; sm.textContent = r.first && r.last ? (r.first === r.last ? r.last : r.first + ' to ' + r.last) : '';
+      nm.appendChild(b); nm.appendChild(sm);
+      var sg = cell(tr, '');
+      r.signals.forEach(function (s) {
+        var c = document.createElement('span'); c.className = 'chip sg-' + s.split(' ')[0]; c.textContent = s; sg.appendChild(c);
+      });
+      var n = cell(tr, 'num'); n.textContent = r.count;
+      n.title = r.sources.join(', ');
+      var hd = cell(tr, ''), ul = document.createElement('ul'); ul.className = 'heads';
+      r.articles.slice(0, 3).forEach(function (a) {
+        var li = document.createElement('li'), l = document.createElement('a'), d = document.createElement('small');
+        l.href = a.link; l.target = '_blank'; l.rel = 'noopener noreferrer'; l.textContent = a.title;
+        d.textContent = (a.date ? a.date.slice(0, 10) + ' · ' : '') + a.source;
+        li.appendChild(l); li.appendChild(d); ul.appendChild(li);
+      });
+      hd.appendChild(ul);
+      var ac = cell(tr, ''), wrap = document.createElement('div'); wrap.className = 'acts';
+      var copy = document.createElement('button'); copy.type = 'button'; copy.className = 'btn'; copy.textContent = 'Copy VENDORS entry';
+      copy.addEventListener('click', function () { copyEntry(r); });
+      var hide = document.createElement('button'); hide.type = 'button'; hide.className = 'btn quiet';
+      hide.textContent = ignored[r.name.toLowerCase()] ? 'Restore' : 'Dismiss';
+      hide.addEventListener('click', function () {
+        var k = r.name.toLowerCase(); if (ignored[k]) delete ignored[k]; else ignored[k] = 1;
+        saveIgnored(); render();
+      });
+      wrap.appendChild(copy); wrap.appendChild(hide); ac.appendChild(wrap);
+      body.appendChild(tr);
+    });
+    setNote(list.length ? list.length.toLocaleString() + ' of ' + rows.length.toLocaleString() + ' companies shown.' : 'No companies match these filters.');
+  }
+
+  function copyEntry(r) {
+    var key = r.name.toLowerCase(), line = '    "' + r.name.replace(/"/g, '') + '": ["' + key.replace(/"/g, '') + '"],';
+    var done = function () { setNote('Copied: ' + line.trim() + '  Paste it into VENDORS in daily_cybersecurity_digest.py (and add a colour in VENDOR_COLORS).'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(line).then(done, function () { setNote('Could not copy. Entry: ' + line.trim(), true); });
+    else setNote('Could not copy. Entry: ' + line.trim(), true);
+  }
+
+  function tiles() {
+    var recent = isoDay(30), t = [
+      ['Companies found', rows.length], ['Funding or stealth', rows.filter(function (r) { return has(r, 'funding') || has(r, 'stealth'); }).length],
+      ['Acquisition targets', rows.filter(function (r) { return has(r, 'acquired'); }).length],
+      ['Seen in last 30 days', rows.filter(function (r) { return r.last && r.last >= recent; }).length]];
+    $('summary').textContent = '';
+    t.forEach(function (x) {
+      var d = document.createElement('div'); d.className = 'tile';
+      var b = document.createElement('b'); b.textContent = x[1]; var s = document.createElement('span'); s.textContent = x[0];
+      d.appendChild(b); d.appendChild(s); $('summary').appendChild(d);
+    });
+  }
+
+  ['signal', 'seen', 'min', 'showhidden'].forEach(function (id) { $(id).addEventListener('change', render); });
+  var timer; $('q').addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(render, 150); });
+
+  fetch('vendor_candidates.json', { cache: 'no-cache' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (data) {
+      rows = data.candidates || [];
+      $('updated').textContent = 'Companies the news shows launching products, raising money, leaving stealth or being acquired, that are not among the ' +
+        data.tracked + ' tracked vendors. Found from article headlines, so expect some noise: dismiss what is not a vendor, copy the rest into VENDORS. Updated ' +
+        (data.generated || '').slice(0, 16).replace('T', ' ') + ' UTC.';
+      tiles(); render();
+    })
+    .catch(function (e) {
+      $('updated').textContent = 'Could not load the vendor list';
+      setNote('Could not load vendor_candidates.json (' + e.message + '). Open this page from the published site, not from a file.', true);
+    });
+})();
+</script>
+</body>
+</html>
