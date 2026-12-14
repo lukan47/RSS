@@ -1,7 +1,59 @@
-# CI Overwatch digest: 2026-12-14 05:18 PHT
-433 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-14 12:58 PHT
+436 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
-## Attacks, Breaches & Threat Intel (433)
+## Attacks, Breaches & Threat Intel (436)
+### [What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXpTWFZYdV9WWC1uZWp0LWlaVkpYcUNDazZ5Z0E1cno5M1lOeS11MnJ1YU9INlJVdFZHVFZZbnZSdVJWOU5laFVkWkJWdHROY2Zua3RQaUhxaHppYXROYnhsLXZON3VrSG5tWHJXMmppQS1sNWZHQWpCczNCS0JDSHFzeVNpRUVyMjlNdHVteUo3SW4tRnItZEJWZ2htaEktOVRuNldpYzBJTDRF?oc=5)
+2026-12-14 · Google News: Trellix · Trellix
+
+### [Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks](https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291)
+2026-12-14 · The Register Security
+
+> Australian retail giant Woolworths says cyberattacks have left it reliant on “a combination of system-driven and manual procedures to ensure stock continues to flow into stores
+
+Australian retail giant Woolworths says cyberattacks have left it reliant on “a combination of system-driven and manual procedures to ensure stock continues to flow into stores.” In a Monday stock market filing [PDF], the company makes it clear that it’s suffered two cyberattacks, one on December 4 and another on December 8. The first saw the retailer take down its loyalty program, the second saw it temporarily shutter e-commerce operations. The December 8 incident also caused what Woolworths described as “disruption to distribution centre and store operations” and a subsequent “impact on availability across stores “in Australia and New Zealand.” That’s compliance speak for “we can’t get all products into supermarkets right now.” Which is no small matter given Woolworths has at least 35 percent of the Australian grocery market. “All distribution centres remain open, stock is flowing into stores and we are leveraging our network to adjust source of supply and progressively address availability by product category and state,” the statement reveals. The chain hasn’t offered any details about the incidents and says it is “not yet able to provide a timeline on when all services and systems will be restored but is working as quickly as possible to restore systems and e-commerce operations in a staged, safe and secure way.” Until then, manual processes – reportedly Google Sheets – are helping to keep food flowing in the run-up to Christmas. Search for MH370 resumes The search for missing Malaysian Airlines flight MH370 has resumed. The Boeing 777 disappeared in March 2014, sparking extensive searches of the Indian Ocean that failed to find the plane and its 239 passengers and crew. The government of Malaysia authorized further searches and the nation’s Ministry of Transport last week announced the resumption of the effort to find the plane. Marine robotics outfit Ocean Infinity is again conducting the search, in an area south and west of Australia. A search that ended in January 2026 covered around half of the planned search area without finding the plane. It’s thought that the plane suffered a failure of some sort that left its crew incapacitated and saw the 777 fly until its fuel ran out and then crash into the ocean. Analysis of pings to satellites informed decisions about the search zones in the Indian Ocean. Parts of the plane washed up in Africa and analysis of drift patterns from the suspected crash site reinforced theories of the location where the plane’s journey ended. But searches of the sea floor have never found the plane. Malaysia’s government has vowed to find the 777 and solve the riddle of the flight’s fate. Korean giants back local AI chipmaker Rebellions South Korea’s SK Telecom last week announced it had racked and stacked 40 servers running the Rebell 100 NPU developed by local company rebellions.ai which offers rack-scale systems for inferencing workloads. Deputy Minister for Information and Communication Policy Lee Do-kyu hailed the implementation as an important step toward demonstrating the real-world performance of South Korean AI chips and therefore their suitability for more buyers. South Korean press report that Samsung is now considering a $300 million investment in rebellions.ai. Chinese chipmaker unveils RISC-V datacenter monster China’s Hengyi Era last week announced a RISC-V chip named the Changfeng-1 that it claims boasts SPECint2006 performance to rival recent processors from AMD and Intel. The 128-core chip can run at 3GHz and Hengyi Era suggests it won’t create a bottleneck for applications that see GPUs and CPUs interact, meaning it is ideal to run in AI datacenters. The company has also created a code migration tool to shift apps written for x86 to RISC-V. China is increasingly keen on the permissively licensed RISC-V architecture because it allows local firms to build advanced processors without relying on proprietary tech developed outside the country. Australia fines a social media company peanuts Australia’s eSafety Commissioner has levied its first fine for non-compliance with the nation’s requirement that social media companies not allow people under 16 to hold accounts. The regulator slapped TikTok with a AUD$346,000 fine ($226,000, £175,000) for allegedly failing to respond to requests for info that demonstrate its compliance. Social networks say they’ve removed millions of accounts and eSafety cited data saying 30 percent of Australian teens have reported losing access to at least one social media account. Teens, however, say they’ve often regained access to social media – often due to flimsy age verification tools. Prime Minister Anthony Albanese has framed the ban as akin to laws preventing under-18s from buying or drinking alcohol – somewhat symbolic, but also setting a cultural behavioural baseline that helps parents to steer their children’s behaviour. HPE making more servers in India HPE last week announced it has doubled its server manufacturing efforts in India by “adding two server product lines to its locally manufactured portfolio.” The tech giant outsources the work to an Indian manufacturing partner. More than half of HPE servers deployed in India are already manufactured locally. ® Asia In Brief will return on January 11, 2027.
+
+### [Risky Bulletin: Dutch ISP replaces 11,000 modems after hack](https://risky.biz/RBNEWS646/)
+2026-12-14 · Risky Business News
+
+> Risky Bulletin: Dutch ISP replaces 11,000 modems after hack 0:00 / 12:00 Subscribe Show notes Risky Bulletin: Dutch ISP replaces 11,000 modems after hacker attack
+
+Risky Bulletin Podcast
+
+December 14, 2026
+
+Risky Bulletin: Dutch ISP replaces 11,000 modems after hack
+
+Presented by
+
+Catalin Cimpanu
+
+News Editor
+
+Claire Aird
+
+Newsreader
+
+A Dutch ISP replaces 11,000 modems after a hack, multiple airlines impacted by a breach at third party payment processor APEXX, Czechia takes down a population registry after another hack, and authorities take down the Kazu ransomware.
+
+Your browser does not support the audio element.
+
+Risky Bulletin: Dutch ISP replaces 11,000 modems after hack
+
+0:00 / 12:00
+
+Subscribe
+
+Show notes
+
+Risky Bulletin: Dutch ISP replaces 11,000 modems after hacker attack
+
+### [SinCity Hosting LLC’s “Request for Official Company Documentation”](https://databreaches.net/2026/12/13/sincity-hosting-llcs-request-for-offical-company-documentation/)
+2026-12-13 · Databreaches.net
+
+> This episode of “Chilling Effects” is brought to you by SinCity Hosting LLC’s “Executive Management,” Cornel-Ilarie Munteanu
+
+This episode of “Chilling Effects” is brought to you by SinCity Hosting LLC’s “Executive Management,” Cornel-Ilarie Munteanu. As background: DataBreaches reported on a data security incident the firm experienced, and we requested documentation to support some of its claims. They responded with a “Formal Legal Notice” email with demands and requests, some of which were...
+
 ### [This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report](https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/)
 2026-12-13 · Databreaches.net
 
@@ -191,6 +243,373 @@ Follow me on Twitter: @securityaffairs and Facebook and Mastodon
 Pierluigi Paganini
 
 (SecurityAffairs – hacking, Czech Interior Ministry)
+
+### [NemesIIS leads to multiple strains of ransomware](https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware)
+2026-12-13 · Sophos Blogs · Sophos
+
+> Threat actors exploited at least six of the servers through NemesIIS, the first at 14:33 UTC on December 9 and the last early the next morning
+
+This article is part of an ongoing series from Sophos frontline security operations specialists, sharing the expertise they use to strengthen our industry-leading Managed Detection and Response (MDR) service and defend customers against evolving AI-era threats.
+
+Earlier this week, Sophos X-Ops reported that operators of Weaxor ransomware had added NemesIIS (CVE-2026-142748) to an existing campaign. Since then, Sophos Managed Detection and Response (MDR) has responded to a second ransomware incident that is consistent with NemesIIS exploitation. It uses a different encryptor, a different loader, and different infrastructure.
+
+The two incidents share little beyond the vulnerable IIS server at the start. More than one ransomware operation is already using NemesIIS as a way in, and this post walks through two of them.
+
+Background
+
+NemesIIS is an unauthenticated remote code execution flaw in ASP.NET on .NET Framework hosted by IIS. A single crafted request path makes the IIS worker process (w3wp.exe) compile and run a threat actor's VB.NET code under the application pool identity. Microsoft fixed it in the December 8, 2026 .NET Framework updates. Windows Server 2012 R2 is end-of-life and receives no fix.
+
+On an exploited server, the first visible sign is usually a burst of vbc.exe compiles under w3wp.exe, followed by commands the injected code launches. Exploitation has been opportunistic and global, and CISA added the flaw to its Known Exploited Vulnerabilities catalog on December 9.
+
+The volume has been extraordinary. Between December 8 and December 13, Sophos MDR investigated NemesIIS activity on more than 1,600 IIS servers at more than 1,200 customers. The affected customers are spread across the globe, from the Americas and Europe to Asia-Pacific. Before disclosure, the same IIS exploitation detections raised MDR cases for fewer than 10 customers a day. On December 10, they raised cases for more than 600.
+
+Figure 1. Customers with a new Sophos MDR case from NemesIIS exploitation detections, per day (UTC). December 13 covers part of the day only.
+
+Most activity stops at reconnaissance, cryptomining, or theft of ASP.NET machine keys and other secrets. The two incidents below went further.
+
+Incident 1: Weaxor, 22 hours from exploit to ransomware
+
+Organization A, a software company, ran IIS on 21 devices: 12 servers and nine Windows workstations. Threat actors exploited at least six of the servers through NemesIIS, the first at 14:33 UTC on December 9 and the last early the next morning. Evidence on separate servers pointed to more than one threat actor working at the same time, each with its own infrastructure.
+
+On the server where the ransomware eventually ran, the attack moved through three distinct stages.
+
+Stage 1: exploitation and reconnaissance (December 9). The IIS worker compiled injected code and ran discovery commands, with output tagged NEMESIIS-END.
+
+Stage 2: cryptominer (early December 10). At 02:30 UTC, PowerShell under the IIS worker pulled an install.ps1 loader from 45.39.198[.]18. Within minutes, a miner was running from C:\ProgramData\.k-<IP>_80\, a folder named after the server's own public IP address, restarted every five minutes by a scheduled task named MicrosoftEdgeUpdateTask<4 hex>. SophosLabs analysis showed the task is also set to run as soon as possible after a missed start. It calls a run.cmd launcher that starts the miner only if it isn't already running. The miner is a renamed XMRig build that loads WinRing0x64.sys, a vulnerable signed kernel driver, to tune CPU registers for mining. A second exploited server received the same miner family.
+
+Stage 3: ransomware (midday December 10).
+
+A notepad.exe process with no arguments started under the IIS application pool identity. It hosted an in-memory payload and made several hundred connections to 192.163.172[.]224:36351.
+
+At 12:57 UTC, that process wrote C:\Windows\System32\svchost.<5 random characters>.exe and launched it as NT AUTHORITY\SYSTEM. This was the Weaxor encryptor.
+
+Weaxor renamed files to .rox and encrypted C:\bootmgr to C:\bootmgr.rox, which likely left the server unable to boot.
+
+It dropped rox.txt and RECOVERY INFORMATION.txt ransom notes and contacted 193.143.1[.]163.
+
+It set Image File Execution Options MinimumStackCommitInBytes values for Synology Active Backup, Synology Drive, Baidu Netdisk, and Aliyun Drive. That stops those backup agents from starting.
+
+Figure 2. Sophos Fusion threat graph from the server Weaxor reached. The injected notepad.exe makes 34 network connections, then writes and starts the encryptor, svchost.xxxxx.exe (random characters redacted).
+
+Figure 3. Weaxor ransom note (RECOVERY INFORMATION.txt). The victim key and portal path are redacted.
+
+About 22 hours passed between the first exploit request and the encryptor starting.
+
+How Organization A's servers were configured
+
+When the campaign reached Organization A at 14:33 UTC on December 9, none of its 12 IIS servers had the NemesIIS fix in effect. Three ran Windows Server 2012 R2, an end-of-life OS that gets no NemesIIS fix, and the server Weaxor reached was one of them. Seven had the December update installed but hadn't restarted, so the fix wasn't yet in effect. The other two hadn't installed it. Nine of the 12 could be reached from the internet, and at least six were exploited.
+
+Restarting mattered. On the servers that restarted on the evening of December 9, exploitation stopped after the restart, and later exploit attempts on one of them ran no commands. One of those servers had never been flagged as part of the incident. It was a cloud-hosted web server that compiled the threat actors' injected code 40 times in 17 seconds, about three hours before its patch restart. No command followed, the same compile-only pattern we saw on the server Weaxor reached in the hours before the ransomware.
+
+A restart wasn't always enough. One hosting server restarted twice on the evening of December 10 with the December build of System.Web.dll in place, yet exploit requests kept compiling the threat actors' code into the same folders for several more hours. The compiles stopped only after a further restart early the next morning. That server was also missing one of the December .NET update packages for its OS, so check that every package is installed, along with the restart.
+
+Nine Windows 10 and 11 workstations also ran IIS. None could be reached from the internet, but all but one were unpatched when the campaign began, and at least one was still unpatched four days later.
+
+Why ransomware reached only one server
+
+The telemetry suggests the choice of server was mechanical. A second exploited server received the same no-argument notepad.exe stage under its IIS worker. It tried to reach the same 192.163.172[.]224 address. Sophos blocked that in-memory payload, and nothing further ran. On the server Weaxor reached, the equivalent connections went through, and the encryptor followed. That server ran end-of-life Windows Server 2012 R2. The server where Sophos blocked the stage ran a supported version of Windows Server.
+
+The other four exploited servers stopped earlier in the chain: a miner on one, blocked privilege escalation attempts on another, and exploit compiles with no payload on two. Whoever was operating the stager appears to have pushed it wherever exploitation succeeded. The outcome on each server depended on which stage was stopped.
+
+Figure 4. How far the attack got on each of Organization A's six exploited servers.
+
+The same pattern shows up across Sophos customers. On December 10 alone, Sophos blocked the same technique, an injected notepad.exe under the IIS worker, on at least 157 servers at 149 organizations.
+
+Sophos Counter Threat Unit (CTU) researchers describe Mallox ransomware as a precursor to Weaxor, and other researchers have reported Weaxor as a revised version of Mallox. The encryptor was initially identified with a generic detection. SophosLabs has since added Troj/Mallox-F for this sample, and Sophos also detects the family as Troj/Weaxor-A.
+
+Incident 2: .sorry, ransomware hidden inside MSBuild
+
+Organization B is a retail business. Its incident began at 02:58 UTC on December 11. On the first of its two internet-facing Windows Server 2019 IIS servers, the IIS worker launched an encoded PowerShell command. It tried to download a batch file from 180.71.194[.]241:1999 to C:\ProgramData\d.bat, and Sophos behavioral protection raised an exploit-for-public-facing-application (T1190) event. Both servers were running System.Web.dll builds older than the patched release, and the activity is consistent with NemesIIS exploitation.
+
+180.71.194[.]241 is part of one of the most widespread NemesIIS cryptomining operations: Sophos CTU researchers counted its miner downloader on at least 574 servers, each at a different organization. It serves b.bat scripts that install an XMRig-based miner, rotating across several ports. On most servers, the miner was the last stage. On these two, ransomware followed.
+
+The loader. Neither server showed a dropped ransomware executable. The encryption ran inside the Microsoft-signed MSBuild.exe from the standard .NET Framework directory. SophosLabs analyzed the files we collected:
+
+A hidden scheduled task under \Microsoft\Windows\DeviceHealth\ runs as NT AUTHORITY\SYSTEM. It uses a registration trigger, so it runs the moment it is created. It launches MSBuild against the project file: C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe /nologo /v:q /nr:false /m:1 "C:\ProgramData\DeviceHealth_<10 hex>\project.xml". Running code through a signed developer tool this way is MITRE ATT&CK technique T1127.001, Trusted Developer Utilities Proxy Execution: MSBuild.
+
+The project file uses an MSBuild inline task (CodeTaskFactory) to compile and run embedded C# code. That code writes a marker file containing the current account name to C:\ProgramData\DeviceHealth_marker_<10 hex>.txt, and checks for Administrator or SYSTEM rights.
+
+It then decrypts payload.dat with AES, using a hardcoded key and IV, and loads the result into memory with Assembly.Load(). The ransomware never touches disk in decrypted form.
+
+Afterward it deletes the payload, project and task files, removes the scheduled task, and deletes the folder. That matches what we saw after the December 11 run.
+
+Figure 5. Sophos Fusion threat graph, direct path: the IIS worker process writes project.xml, and MSBuild.exe reads and runs it.
+
+Figure 6. Excerpt of the MSBuild project file. The inline C# task decrypts payload.dat with AES and loads the ransomware in memory. The key and IV are redacted.
+
+The payload. The decrypted assembly is a .NET ransomware DLL named FileEncryptor20.dll. It uses Windows-like names (WindowsUpgrade, Global\WinSingle) to blend in. According to SophosLabs, it:
+
+stops SQL Server and MySQL services so it can open their database files;
+
+finds SQL Server database, log and backup locations on local drives, and encrypts database files and backups first, then documents, images, archives, source code and virtual machine files;
+
+encrypts each file with AES-GCM and protects the key with RSA, then overwrites and deletes the original;
+
+skips critical Windows directories so the server keeps running, and drops README.md ransom notes;
+
+sends the device name, account name and other device details to 198[.]211[.]104[.]54.
+
+Our telemetry matches. The MSBuild process wrote each target to a larger .tmpab copy, renamed the original to .tmpac, and renamed the new copy to .sorry. On the first server, the same process wrote README.md files into the SQL Server data and backup folders, and 198[.]211[.]104[.]54 appears in the CryptoGuard threat graph.
+
+The impact. On the second server, one MSBuild process produced at least 4,363 distinct .sorry file targets in a 30-minute window. That process started before any IIS activity was visible on that server, so how the threat actor reached it remains under investigation. We found no logons or connections between the two servers, so there's no evidence that one infected the other. On the first server, the encryption attempt that evening reached SQL Server error log files. Sophos CryptoGuard intervened on both servers. Sampled error log files on the first server were back under their original names and sizes, and some encrypted files remained on the second.
+
+The return. The next morning, the threat actor came back. New scheduled tasks appeared on both servers under \Microsoft\Windows\DeviceHealth\, a path chosen to blend in with legitimate Windows maintenance tasks. Each new task launched MSBuild against a fresh project file. The loader and task files differed between the two servers, but both folders held a byte-identical payload.dat. Shortly afterward, commands under the IIS worker on one server searched files for password strings.
+
+Organization B was one of many victims. Beginning at 17:23 UTC on December 10, Sophos telemetry recorded the same MSBuild ransomware chain on 27 servers at 25 organizations. SophosLabs and CTU researchers haven't tied the payload to a known ransomware family. Sophos detects it as Troj/Ransom-HMV. Both servers in this incident ran Windows Server 2019, so a newer, supported OS still needs the .NET update.
+
+Two strains, side by side
+
+Weaxor Incident
+
+.sorry (Incident 2)
+
+Entry point
+
+NemesIIS (confirmed)
+
+Consistent with NemesIIS
+
+Earlier stage
+
+install.ps1 miner loader from 45.39.198[.]18
+
+Batch-file cradle from 180.71.194[.]241, infrastructure of a separate miner cluster
+
+How the encryptor ran
+
+Injected notepad.exe → System32\svchost.<5>.exe as SYSTEM
+
+SYSTEM task → signed MSBuild.exe inline task → AES-decrypted payload.dat loaded in memory (FileEncryptor20.dll)
+
+Persistence
+
+None needed after encryption
+
+Self-deleting SYSTEM tasks under \Microsoft\Windows\DeviceHealth\, re-registered the next day
+
+Encrypted-file marker
+
+.rox (and C:\bootmgr.rox)
+
+.tmpab / .tmpac → .sorry
+
+Ransom note
+
+RECOVERY INFORMATION.txt, rox.txt
+
+README.md
+
+Recovery interference
+
+IFEO values that stop backup agents
+
+Stops SQL Server and MySQL; encrypts database files and backups first
+
+Beacon
+
+193[.]143[.]1[.]163, api.ipify.org
+
+Device details to 198[.]211[.]104[.]54
+
+Servers with an encryption attempt
+
+1 of at least 6 exploited
+
+2 of 2
+
+We found no shared infrastructure, files, or tooling between the two ransomware chains. Both followed infrastructure tied to commodity cryptomining clusters, which fits a broader pattern. Access gained through NemesIIS passes quickly from one operator to the next.
+
+Hit the server, skip the network
+
+Neither intrusion looked like a typical big-game ransomware attack. In both, the threat actors attempted encryption only on the IIS servers they had exploited. We saw no attempt to reach a domain controller, push ransomware through Group Policy or remote services, or encrypt the wider network.
+
+Organization A's other servers and endpoints were also monitored by Sophos MDR. We found no lateral movement from the four exploited servers we could review in full. The server Weaxor reached was taken offline for rebuilding before that review, and the sixth exploited server ran no commands at all. In Organization B, .sorry ran on the two IIS servers and nowhere else. A review of seven days of telemetry found no network or Remote Desktop logons from either server to the organization's other MDR-monitored servers. It found no connections between the two servers or to remote-administration ports, and no ransomware process indicators on any other device.
+
+The threat actors still looked around. On one Organization A server they ran domain and privilege-escalation reconnaissance, copied a certificate file, and searched user folders for keys and credentials. On one Organization B server, commands searched files for password strings. They gathered what they would need to go further, then moved on without using it.
+
+The pattern fits threat actors racing to exploit a newly disclosed vulnerability before it is patched. They exploit a server, run the payload on the server they landed on, and move on to the next victim. Exploitation to the encryption attempt took about 22 hours in Incident 1. By December 11, Sophos X-Ops had reported Weaxor samples on 22 servers across 21 organizations, roughly one server per victim. Hitting a single server pays less than encrypting a whole network, but it scales across many victims while the patch window is open.
+
+For defenders, the damage stayed on a few servers, but each of those servers is fully compromised. Assume its credentials, certificates and ASP.NET machine keys are gone, and rotate them everywhere they are used.
+
+What defenders should take from this
+
+Exploit attempts are still arriving. MDR case volume is falling, but Sophos Endpoint IPS blocked NemesIIS exploit attempts on 424 devices on December 11, 555 on December 12, and 479 by early afternoon UTC on December 13. Patch every IIS server, whether or not it has raised an alert.
+
+Treat a "miner-only" NemesIIS hit as a potential ransomware precursor. In both cases, the first downloader pointed to cryptomining infrastructure, and ransomware followed within a day. Any compromise that initially looks low-impact could quickly become high-impact as threat actors move to monetize access to victims. CTU researchers assess with moderate confidence that ransomware deployment through NemesIIS will increase in the coming weeks.
+
+Hunt for the hand-off as well as the exploit:
+
+w3wp.exe (or the app-pool identity) starting notepad.exe with no arguments;
+
+new C:\Windows\System32\svchost.<5 characters>.exe files;
+
+MSBuild.exe loading project files from C:\ProgramData\, especially DeviceHealth_* folders;
+
+scheduled tasks under \Microsoft\Windows\DeviceHealth\ that run MSBuild as SYSTEM;
+
+README.md files appearing across SQL Server data and backup folders.
+
+A blocked detection doesn't mean a clean server. Of the six exploited servers in Incident 1, the one Weaxor reached looked much like the others until the encryptor ran. Run the full investigation on every exploited server, and check every device running IIS, including cloud-hosted servers and workstations. One exploited server in Incident 1 was found only by checking all of them.
+
+Patch, reboot, and rotate. Install every December .NET Framework update Microsoft lists for the OS, and confirm the server rebooted afterward. Then confirm the exploitation stopped: on one server in Incident 1, the threat actors' code kept compiling after a restart until a further restart. Then rotate ASP.NET machine keys, application-pool and service credentials, and secrets in web.config. Move end-of-life Windows Server 2012 R2 servers to a supported OS, since they get no NemesIIS fix. CTU researchers assess with moderate confidence that threat actors will use stolen machine keys and deployed backdoors to get back into servers after they're patched.
+
+Protect backups from the server they protect. Both strains went after recovery. Weaxor disabled common backup agents through IFEO keys. The .sorry payload stops SQL Server and MySQL and encrypts database backups before anything else. Keep backups offline or immutable, and check IFEO for Debugger and MinimumStackCommitInBytes values on backup and sync agents.
+
+Indicators of compromise
+
+Type
+
+Indicator
+
+Context
+
+SHA-256
+
+0c1abd84493b0f6b8599c643fdfa448c3f48b50035f2df16e09f4d1f803e39b7
+
+Weaxor encryptor (System32\svchost.<5>.exe), Troj/Mallox-F, Troj/Weaxor-A (family)
+
+SHA-256
+
+ce86b976ff582588a6f1e87b7f12c250b8952bb1954309a252cb1c1f0dc41d3b
+
+Miner (Incident 1)
+
+SHA-256
+
+651c19579d6448c72974c71e595fd5053e633a4fbd2cf03d8f6eb1814c51cc08
+
+.sorry payload.dat (both servers)
+
+SHA-1
+
+93b2fbc10a13f1ae7f7d2a7fca187e70ccf5724d
+
+.sorry payload FileEncryptor20.dll (decrypted from payload.dat), Troj/Ransom-HMV
+
+SHA-256
+
+5305d8d3ee9aa4b136662a890c3d9b723d5fd35355badb4a32adb7411425cea1942643275489f23eca31386cdc522f5dc50fba562ff2d1a04b374b04ccf0dcea
+
+.sorry MSBuild loader project.xml variants, Troj/XML-DF
+
+IP
+
+45[.]39[.]198[.]18
+
+install.ps1 miner loader (Incident 1)
+
+IP:port
+
+192[.]163[.]172[.]224:36351
+
+Injected-notepad stager C2 (Incident 1)
+
+IP
+
+193[.]143[.]1[.]163
+
+Weaxor encryptor C2 (Incident 1)
+
+IP:port
+
+180[.]71[.]194[.]241:1999
+
+Batch-file downloader (Incident 2)
+
+IP
+
+198[.]211[.]104[.]54
+
+.sorry payload beacon (Incident 2)
+
+Path
+
+C:\Windows\System32\svchost.<5 characters>.exe, C:\bootmgr.rox
+
+Weaxor
+
+Path
+
+C:\ProgramData\DeviceHealth_<10 hex>\{project.xml, payload.dat, task.xml}
+
+.sorry loader
+
+Path
+
+C:\ProgramData\DeviceHealth_marker_<10 hex>.txt
+
+.sorry loader marker file
+
+File
+
+README.md in encrypted folders
+
+.sorry ransom note
+
+Task
+
+\Microsoft\Windows\DeviceHealth\D<10 hex>
+
+.sorry persistence
+
+Task
+
+\MicrosoftEdgeUpdateTask<4 hex>
+
+Miner persistence (Incident 1)
+
+Path
+
+C:\ProgramData\.k-<IP>_80\
+
+Miner folder (Incident 1). The IP in the name is the victim's own public address, not threat actor infrastructure. Don't block it
+
+Additional NemesIIS indicators are available in the Sophos X-Ops NemesIIS IOC list on GitHub.
+
+Sophos protections
+
+For product guidance, see the Sophos NemesIIS vulnerability advisory and the countermeasures in the original X-Ops post.
+
+Sophos detects the files and activity in these incidents with the following:
+
+Detection
+
+Covers
+
+Troj/Weaxor-A
+
+Weaxor ransomware family
+
+Troj/Mallox-F
+
+Weaxor encryptor (Incident 1)
+
+Troj/XML-DE
+
+Miner scheduled task disguised as a Microsoft Edge update task (Incident 1)
+
+Troj/Bat-AGL
+
+Miner launcher run.cmd (Incident 1)
+
+Troj/Miner-AJG
+
+XMRig miner (Incident 1)
+
+Troj/Ransom-HMV
+
+.sorry ransomware payload, FileEncryptor20.dll (Incident 2)
+
+Troj/XML-DF
+
+.sorry MSBuild loader project.xml (Incident 2)
+
+Troj/XML-DG
+
+.sorry DeviceHealth scheduled task task.xml (Incident 2)
+
+CryptoGuard intervened against the .sorry encryption on both Incident 2 servers.
 
 ### [Deloitte Confirms Data Breach Exposing US Employees](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5TTDY3dXA2ZXJZUFdOMFdXSzJZenl2cVBLaHViM1VtMmpnZURoWlhrWWRHb3FmVkc3VF9KaS05N0FWamhkaFRuNG9sNDh3OW8xMlFsWFZzNWxhY1BaZm04UXoyVXRIZE1BczJ4THJsd1BJWkpWbDc2OTNGQ0J5OW1Ec0NaR1ZfY0d4MVhqT0Mwdw?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
@@ -577,7 +996,7 @@ Brian O’Donovan reports: A data ⁠breach at a third-party payment service ‌
 
 Geoff Mulvihill and Marc Levy of the Associated Press report: Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in states across the U.S. over the past week. Moore, a Democrat, is the first governor to take such action. He said it would...
 
-### [Deloitte says U.S. payroll data breached, clients unaffected](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXFlTWd1TEx6Mld4RHZyT0g0b3lMNG00c3RFX3pab05vWG53RWNtR1Q5dWVYcXdwTUFzVFJVX0RDaW9fZkJqVUpJUldVTklESXdvS3d6Z3RTMVM5NHd3SUlHTndYVmdUdkV4cHNGVDlBOE1uNkZYektMNXdLMGhWQ1pJaHpaemIy?oc=5)
+### [Deloitte U.S. payroll data breach: employee records affected](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXFlTWd1TEx6Mld4RHZyT0g0b3lMNG00c3RFX3pab05vWG53RWNtR1Q5dWVYcXdwTUFzVFJVX0RDaW9fZkJqVUpJUldVTklESXdvS3d6Z3RTMVM5NHd3SUlHTndYVmdUdkV4cHNGVDlBOE1uNkZYektMNXdLMGhWQ1pJaHpaemIy?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 
 ### [Texas unemployment portal still down; experts discuss potential AI-assisted attacks](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzdxZW1fcmJwLW5Cdy1GVW1TSkx4ZWRlZTllbUllUWFrdmVtZENfS3Q5TU1fR3cxSkFCZlV2X2Y4NDY3TXF4ekFzYUkwUVBxSnFnR0ZYN2dhZjd2amp3NDNMQi02MW5sSWNaNG5JdnJPeElsTGFxQ2dtR05RRXBuWnZYM19VcVZ0ajFYVDdGVUZzSnVINkNiREY3T3NTT3haN2s3cks3Mm4yUzFsejM3aXhqckNhdw?oc=5)
@@ -2110,13 +2529,6 @@ Scammers always exploit the hype surrounding popular releases, and users should 
 KnowBe4 empowers your workforce to make smarter security decisions every day. Over 70,000 organizations worldwide trust the KnowBe4 Platform to strengthen their security culture and reduce workforce risk.
 
 Netcraft has the story: https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader
-
-### [Government immigration systems around the world exposed millions of people’s passports and travel data](https://databreaches.net/2026/12/11/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/)
-2026-12-11 · Databreaches.net
-
-> Zack Whittaker reports: For the past year, security researcher Eaton Zveare has spent much of his time alerting several countries to major weaknesses at their borders
-
-Zack Whittaker reports: For the past year, security researcher Eaton Zveare has spent much of his time alerting several countries to major weaknesses at their borders. He’s been pointing out security flaws in their internet-facing government immigration portals that have been granting anyone the ability to approve and deny visas for travelers, access vetting systems...
 
 ### [VIP passports exposed by Swiss cheese border security](https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083)
 2026-12-11 · The Register Security
@@ -6290,61 +6702,6 @@ The data thieves also chastised the AI chipmaker for not notifying investors or 
 Two weeks after The Gentlemen claimed to have hacked Nvidia, another ransomware operation – Inc Ransomware – claimed it stole about 650 GB of confidential information from the AI chipmaker.
 
 Nvidia has not confirmed a breach, nor that it is investigating Inc’s claims. ®
-
-### [The State of Ransomware in Manufacturing and Production 2026](https://www.sophos.com/en-us/blog/the-state-of-ransomware-in-manufacturing-and-production-2026)
-2026-12-10 · Sophos Blogs · Secureworks
-
-> Identity-based attacks rebounded as exploits fell Identity-based vectors, including malicious email, phishing, compromised credentials, and brute force attacks, initiated 77% of...
-
-Identity-based attacks rebounded as exploits fell
-
-Identity-based vectors, including malicious email, phishing, compromised credentials, and brute force attacks, initiated 77% of attacks on manufacturing and production organizations, up from 66% in 2025. That ended two straight years of decline.
-
-Malicious email was the top technical root cause at 27%, followed by compromised credentials (23%). Exploited vulnerabilities fell to 21% from 32% last year, the sector’s lowest rate in four years. This downward trend in exploited vulnerabilities was seen across sectors but Sophos experts expect exploits to climb again.
-
-Exposed applications and systems were the most common environment where these attacks started (34%), followed by user devices (32%).
-
-65% of manufacturing and production victims said their ransomware attack was also their most significant identity attack, close to the 67% cross-sector rate featured in our State of Identity Security 2026 report earlier in the year.
-
-The sector least likely to blame its security tools
-
-Only 25% of manufacturing and production victims said their cybersecurity products and services could not stop the attack. That was the lowest share of any sector, down from 33% in 2025.
-
-Human error was the sector’s most common operational root cause. 39% said their team made a mistake or failed to follow processes properly, which was above the 35% cross-sector rate. Known and unknown security gaps followed closely at 37% each.
-
-Encryption rose as backups lagged
-
-51% of attacks on manufacturing and production succeeded in encrypting data, up from 40% in 2025 but still below the 56% cross-sector rate. Attacks that encrypted data and also stole it rose slightly to 17%. That raises the stakes for manufacturing and production organizations, which often hold valuable intellectual property.
-
-57% restored data from backups, the third-lowest rate of any sector (66% across all sectors). Only 20% of manufacturing and production organizations used more than one method to get their data back, the second-lowest rate of any sector. However, fewer paid to recover data: 43%, down from 51% in 2025.
-
-Manufacturing and production reduced payments down from the initial demand further than any other sector
-
-The median ransom demand for manufacturing and production was $585,000, down from $1.25 million in 2025 and below the $698,000 cross-sector median. The average (mean) demand was $3.38 million, which was above the $3.13 million cross-sector average. That average does not include outlier ransoms of $40 million or more.
-
-The median ransom payment also fell, to $579,250 from $1.03 million last year. 75% of manufacturing and production organizations that paid a ransom paid less than the initial demand, the highest rate of any sector and well above the 51% cross-sector rate. The median payment was 67% of the original demand, the deepest reduction of any sector.
-
-The report reveals the median amount of money manufacturing and production negotiated off their ransoms. Only one other sector had a larger absolute dollar reduction.
-
-Recovery costs stayed low, but stress ran high
-
-The average (mean) cost to recover from an attack, excluding any ransom paid, was $1.25 million, the lowest of any sector. The cross-sector average was $1.7 million.
-
-Recovery was also faster than average at 2.49 weeks, compared with 2.80 weeks across all sectors. But 47% of IT and cybersecurity teams reported more anxiety or stress about future attacks, versus 41% across all sectors.
-
-Early warnings did not stop encryption
-
-Almost all manufacturing and production victims of credential-based attacks had MFA enabled (97%), yet 57% still had data encrypted. Only 36% used passkeys, versus 51% across all sectors.
-
-Firewalls flagged 66% of attacks before the ransomware deployed. Even with that early warning, victims were encrypted 47% of the time.
-
-Controls in manufacturing and production are collecting the right signals, but they’re not connecting deeply enough with other tools to respond together. One of the report’s key recommendations is to adopt a defense system posture where identity, email, endpoint, and network controls respond as one.
-
-Read the report
-
-Manufacturing and production organizations are reducing ransoms at a higher rate than any other sector relative to demands. But more attacks are reaching encryption, and identity remains the main way in. Extending phishing-resistant MFA and connecting existing defenses are the highest-leverage places for manufacturing and production to invest.
-
-Download the free report for the full findings, sector comparisons, and recommendations.
 
 ### [Fortra Confirms Cobalt Strike Disruption Was a Cyberattack](https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack)
 2026-12-09 · Dark Reading
@@ -11605,6 +11962,9 @@ Zahid also warned that any shared environments in large conglomerates like LG co
 
 “Defenses should be tested the way attackers would test them, repeatedly, so the gaps get found before a real incident does. The method of attack hasn't been confirmed, and nobody should assume what it was until the company says.”
 
+### [Early Warning Hack Detection With the Arkham API: Binance Exchange Case Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3FLeWhueXhaSkZsRmtnNk9HSnBYOWZ6d1MydjFSNzB0d1dWYWVLY1J6WTgwcVJHZXhKSUVsUy1XY3Q1RzN6VXZwbFBVd3NCbDJidUp4Sm41cDd2dWdjZUduYTNTeEFFeFhFOXluYW1veEdRaTdsbmxZeEFqUnI0V0d4SlM4MlVJSHpFS0ZFanBmbndLXzUwbg?oc=5)
+2026-12-08 · Google News: Alert Logic
+
 ### [Machine learning threat detection in Elastic Security](https://www.elastic.co/security-labs/blog/machine-learning-threat-detection)
 2026-12-08 · Elastic Security Labs · Elastic Security
 
@@ -14547,6 +14907,9 @@ SEE EVO IN ACTION
 Secure AI adoption at scale with Evo
 
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
+
+### [India’s 2027 cybersecurity alert: Why bigger budgets may not be enough to stop AI attacks](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVG5oZGVSRTdteXpwampiMUlQRnFQbm1wU2ZZQ0tMdEIxbXZ4ZzdSMHJHc1V3Z0NscGw5NHhObThvaVgxanRPQU90eEVlTWY5RHIwNUNJX3ZwbXd5Zk96aERJZ1hYSEtFZG5uVFMwV21GeGpQU3A2c2dEaF83bXM0NFdncUEwWHk3emxmT2xCdHlsaHowU1J2Ym01ZFBMaEhad0Z5ZlF4MkdyX0drSE16N0pWOFhVbkgwUGVMVHBjVndITFlHSHEyTGpGMHJjN1pLTHhuRUhCUXVYQQ?oc=5)
+2026-12-07 · Google News: PwC · PwC
 
 ### [Age of Entitlement: Securing Entra's access packages](https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/)
 2026-12-07 · Datadog Security Labs · Microsoft Security
@@ -18738,9 +19101,6 @@ Social media companies earned nearly £3.8bn ($5.2bn) in revenue from malicious 
 ### [Accenture and Foxconn hit by INC and WhiteArmor Ransomware Gangs in separate Cyberattacks](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5)
 2026-12-03 · Google News: Accenture · Accenture
 
-### [Foxconn, Accenture Confirm Breaches: $15M Ask, 35 GB Claim](https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmRheVpZazYtSm1KQkpQNm5pXzlxd3RjYk00ZjBxRy1kOTFDUWpvTnRsdFB6bDMtN3NXalVlOFUxN3VmaHd3V2ZVclpvTWZvTmFIeWp2WGt0aTFuTktMMW1OZW9xSUgzVFpYNmxBT1lqUUZfWENQNjhFU1Yxa0lnbXZKZE95cUNQc28wc2lxekdzcEpSQjh3?oc=5)
-2026-12-03 · Google News: Accenture · Accenture
-
 ### [From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia](https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/)
 2026-12-03 · Securelist (Kaspersky) · Kaspersky
 
@@ -21397,13 +21757,6 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
-### [It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers](https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087)
-2026-12-02 · The Register Security
-
-> Microsoft’s threat hunters observed similar activity across these seven customers, and said the intrusions shared common task-ID naming patterns and similar shell command...
-
-Unknown attackers apparently using AI-powered tools compromised three peer servers at an ISP in just 13 minutes, according to Microsoft. Redmond identified seven other intrusions that it suspects involved AI-powered offensive tools. The victims include a government organization, retailer, telecommunications and payments provider, national rail transport provider, business school, university, and shared hosting provider. Microsoft’s threat hunters observed similar activity across these seven customers, and said the intrusions shared common task-ID naming patterns and similar shell command patterns with the internet service provider (ISP) attack. The incidents “also show application-origin execution, rapid use of recovered credentials, task-specific tooling, and changes in method after failed results,” researchers Sumith Maniath and Jeremiah Jasmin said in a Tuesday blog. However, Microsoft can’t definitely link them to the same attacker, or even a known AI console or framework. The humans responsible for the ISP intrusion used CyberStrikeAI, one of the many agentic pentesting frameworks increasingly being abused in cyberattacks. CyberStrikeAI’s open source version was discontinued and removed from public repositories in late November by its owner, ThreatBook, which cited miscreants using the AI tool to orchestrate intrusions. “Microsoft investigated an intrusion at an internet service provider where rapid, adaptive activity across Linux systems was consistent with AI-assisted orchestration,” Maniath and Jasmin wrote. During the attack, compromised hosts communicated with a web interface at 2[.]26[.]80[.]51, and an associated domain, internet-money[.]xyz, which was a CyberStrikeAI console. The intruders gained access to the ISP via a custom PHP application on a Linux server, and after achieving remote code execution they quickly began scooping up data access materials and querying subscriber records. This took about seven minutes from the first command Microsoft recovered. Within 13 minutes, the attackers had uploaded PHP shells to three peer servers. They subsequently set up an internal relay when direct outbound connections failed. Only a few hours elapsed between the earliest recorded contact with the CyberStrikeAI console and containment, with several activities – including database queries and collection, peer expansion, and relay setup – overlapping rather than occurring sequentially. “While Microsoft assesses that AI capabilities assisted portions of the operation, the evidence does not establish complete autonomy or a continuous end-to-end command-and-control session,” the Redmond duo wrote. The operators have since replaced the CyberStrikeAI console on the same infrastructure with a modified version of ARTEX - an AI pentesting framework that’s even more frequently used to orchestrate attacks - rebranded as “Hounded.” ®
-
 ### [Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP](https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp)
 2026-12-02 · Dark Reading
 
@@ -22034,11 +22387,11 @@ The Open tuning request? button still exists and is useful when an analyst catch
 
 My next post takes this a step further and covers a separate workflow that automatically opens GitHub issues for every rule that the digest flags, each prefilled with recommended tuning actions.
 
-### [Deloitte Accuses Contractor of Stealing AI Trade Secrets](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5)
-2026-12-02 · Google News: Deloitte · Deloitte
-
 ### [Accenture faces new ransomware claims over alleged 35GB data leak](https://news.google.com/rss/articles/CBMie0FVX3lxTE5uaUNjampWNjZCbGZfVUlTdDJ5LUFScjNtWnM1akZ5Q2owSVhMUHhsaXpGRzNfMlpsQ21fVnQ0N1BpcTN2V0tIbnRLR21IZlhBU2RNeE9UYlM0bFpPXzNsRmFRd0JjMUdIWmRXLXc1dnROSW5zWjZ1czhNZw?oc=5)
 2026-12-02 · Google News: Accenture · Accenture
+
+### [Deloitte Accuses Contractor of Stealing AI Trade Secrets](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5)
+2026-12-02 · Google News: Deloitte · Deloitte
 
 ### [API Security Weaknesses Trigger Massive Welfare Fraud in South Africa](https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa)
 2026-12-02 · Dark Reading
@@ -26650,9 +27003,6 @@ On November 21, it was reported that the HBHC group published the stolen data on
 HBHC is an emerging cybercriminal group, with its first victim published on November 19 on its data leak site.
 
 The FIFA incident comes a few days after Spain’s top professional football league LaLiga revealed a data breach which resulted in the compromise of fans’ personal data.
-
-### [Ransomware Attacks Spike 23% in October with Recovery Taking Weeks](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnRfenpseEhzb3lQa19FOThBLXlZclpfcS1qZnp1YjJHeUV6d2tiNFpvZnJnWkFUWFpYQkRUOUkzLWVIWW1KLWpQN2pRWlpPNno2eFRreldrUm9WaVVfZFRMdFhaYjhOdW5CXzRqanBHTk1lSlBRUGw3Q1hMQkRfQ1kyTVBJZw?oc=5)
-2026-11-27 · Google News: NCC Group · NCC Group
 
 ### [Taking the bait out of phishing.](https://thecyberwire.com/podcasts/only-malware-in-the-building/29/notes)
 2026-11-27 · CyberWire Daily
@@ -33473,6 +33823,12 @@ The toolset also included a clipboard hijacker that swapped copied cryptocurrenc
 
 An operational security mistake also left the actor's file server publicly reachable, Talos said, giving researchers a view of its toolset and C2 settings.
 
+### [KPMG Canada Confirms Cyberattack as Hackers Access Confidential Client Tax Documents](https://news.google.com/rss/articles/CBMicEFVX3lxTE1RN2c4MEtwUkxrT2pZSFhQeFd2cHRWSklRRWN1SFJMb1pqX3pLa1VDWVh4Z1luWklEZHdWYkpsYmZxbm9aTTNQTlgtNmR2Y1hZWkNXMTdSc0NVdE50cG0xYTFpOXJoM05POV8tTnJyVTHSAXZBVV95cUxNREFNMWNtdnZXcWZBOF9BbUVacmVsUkxCTkZScUR3NjlXbWNwQlJLOHg1Vi1hWnFBeXpHdVE0NXhLcDVtUk1OY18xbS1ETG42aEdBVkRPYmNRQnBjNVM2QW9qYWpWS2lvOVBkYk5ZY3kyMnFkSE9B?oc=5)
+2026-11-20 · Google News: KPMG · KPMG
+
+### [KPMG Canada Confirms Security Breach as Third Party Accesses Confidential Client Files](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mRjh3S1hCazdQN0NQTmt0THg2VGUwMUN1Q0RBVW1BNEctM2hQZjdUY2gzTDgycXZNSS1vMEtsai1JYjFRYk03TU1FNHpTSEwzWW03U0YtUWZKX0VaUERZMXg0ZVlwT2wxalFV0gFwQVVfeXFMTVhVU3J1cHVTemtzZDFkdXlUU3JNb09NclNNT21zWjctUEFOZE4zZmdRZ3JNZDZhUERpcWo2X05CQU9aTExidUVabXJ5bjBBN3diS3Nia2tqWkhRbVdib2hCNmtOVkRhUmtnSi01a0k4VA?oc=5)
+2026-11-20 · Google News: KPMG · KPMG
+
 ### [AI Joins the Industrial Attack Workflow](https://www.recordedfuture.com/blog/ai-industrial-attack-workflow)
 2026-11-20 · Recorded Future · Recorded Future
 
@@ -35318,31 +35674,6 @@ The tools may keep changing, but the goal for defenders remains the same: detect
 
 The post Same Attacks, New Speed: The Rise of Agentic Offensive Frameworks appeared first on Cato Networks.
 
-### [LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails](https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/)
-2026-11-18 · SentinelLabs · SentinelOne
-
-> For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to...
-
-In his LABScon 26 talk, Mauro Vignati, Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC), argues that guardrails cannot address the deeper problem with frontier AI. Advanced cognitive capabilities are now distributed through the same on-demand, as-a-service model that has shaped industry, and later cybercrime, for seventy years. That model was designed for industrial efficiency, not for technology this powerful.
-
-Vignati traces the model back to Toyota’s post-war just-in-time production system, built on the principle that customers get only what they need and pay only for what they get. The IT needed to coordinate that system helped give rise to application service providers and eventually to software-as-a-service. Cybercriminals later adopted the same logic for crimeware and ransomware, and hacktivists for DDoS campaigns. In each case the people taking part needed no technical skill of their own.
-
-Model-as-a-service differs from its predecessors because the capability is dual-use at the source, supplied by private technology firms largely independent of who the end users are or what they intend. Vignati explains why criminals who tried to build their own AI systems have largely turned to wrapping commercial ones instead, leaving the legitimate economy to carry the cost of training and infrastructure. He then draws on cybernetics’ law of requisite variety, the principle that any system regulating another must match its complexity, to argue that AI governance has no simple fix. In its place he proposes a layered framework for deciding what a model can do, for whom and under what conditions.
-
-His warning is that as long as the industry keeps offering powerful general-purpose models, criminals and activists will continue to parasitise commercial services.
-
-For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to govern it.
-
-About the Author
-
-Mauro Vignati is Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC). His work focuses on the militarisation of digital space and AI, the exploitation of the cognitive domain as a means of confrontation, and the impact of digital technologies in armed conflict on civilians, critical infrastructure and society. He has more than 20 years of experience in cybersecurity and previously spoke at LABScon 2022.
-
-About LABScon
-
-This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
-
-Keep up with all the latest on LABScon here.
-
 ### [Suspected Chinese APT Rebuilds EggStreme Malware After Exposure](https://www.infosecurity-magazine.com/news/eggstreme-malware-rebuilt-after/)
 2026-11-18 · Infosecurity Magazine
 
@@ -35377,6 +35708,31 @@ Despite the rebuild, four behaviors stayed constant: DLL sideloading (getting a 
 Bitdefender's recommendations included restricting built-in Windows tools an environment did not need, detecting DLL sideloading by library name and location, finding unmanaged machines that could still reach workstations and watching for new inbound listeners on workstations.
 
 The company argued that exposure could cost operators more than one campaign, since tooling is often shared. It said that raised a question about handing such operations to autonomous AI tools, where the chance of discovery was high, though its data did not test it.
+
+### [LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails](https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/)
+2026-11-18 · SentinelLabs · SentinelOne
+
+> For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to...
+
+In his LABScon 26 talk, Mauro Vignati, Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC), argues that guardrails cannot address the deeper problem with frontier AI. Advanced cognitive capabilities are now distributed through the same on-demand, as-a-service model that has shaped industry, and later cybercrime, for seventy years. That model was designed for industrial efficiency, not for technology this powerful.
+
+Vignati traces the model back to Toyota’s post-war just-in-time production system, built on the principle that customers get only what they need and pay only for what they get. The IT needed to coordinate that system helped give rise to application service providers and eventually to software-as-a-service. Cybercriminals later adopted the same logic for crimeware and ransomware, and hacktivists for DDoS campaigns. In each case the people taking part needed no technical skill of their own.
+
+Model-as-a-service differs from its predecessors because the capability is dual-use at the source, supplied by private technology firms largely independent of who the end users are or what they intend. Vignati explains why criminals who tried to build their own AI systems have largely turned to wrapping commercial ones instead, leaving the legitimate economy to carry the cost of training and infrastructure. He then draws on cybernetics’ law of requisite variety, the principle that any system regulating another must match its complexity, to argue that AI governance has no simple fix. In its place he proposes a layered framework for deciding what a model can do, for whom and under what conditions.
+
+His warning is that as long as the industry keeps offering powerful general-purpose models, criminals and activists will continue to parasitise commercial services.
+
+For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to govern it.
+
+About the Author
+
+Mauro Vignati is Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC). His work focuses on the militarisation of digital space and AI, the exploitation of the cognitive domain as a means of confrontation, and the impact of digital technologies in armed conflict on civilians, critical infrastructure and society. He has more than 20 years of experience in cybersecurity and previously spoke at LABScon 2022.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here.
 
 ### [EggStreme Malware: Rebuilt Under Scrutiny](https://businessinsights.bitdefender.com/eggstreme-malware-revises-architecture-infrastructure)
 2026-11-18 · Bitdefender Business Insights · Bitdefender
@@ -36712,6 +37068,101 @@ Indicators of compromise (IOCs)
 
 IOCs for this research can be found at our GitHub repository here.
 
+### [Who was that trying to phone me just now? How one-ring phone scams work](https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/)
+2026-11-18 · ESET WeLiveSecurity · ESET
+
+> It may feature an international dialling code or be spoofed to appear as a local number
+
+Scammers are past masters at using our humanity against us. That’s why they deploy social engineering tactics like urgency or FOMO to rush us into poor decision making. And it’s why they weaponize our innate curiosity to make their one-ring (“wangiri”) scams work so well.
+
+Wangiri fraud is happening increasingly frequently. Nearly half (45%) of global carriers polled by the Global Leaders' Forum (GLF) last year said they’d experienced a high volume of this type of scam, up from 38% in 2021. The percentage reporting a high financial impact increased from 21% to 32% over the same period.
+
+If the phone rang once and abruptly stopped, would you be tempted to call it back? There are a growing number of reasons to stop and think before you do so.
+
+How do one-ring scams work?
+
+Wangiri is a Japanese term that’s a combination of the words “one ring” and “cut.” The scams combine number spoofing, spamming and international revenue share fraud (IRSF) to part you with your money. The scam itself is disarmingly simple:
+
+You receive a phone call from an unfamiliar number. It may feature an international dialling code or be spoofed to appear as a local number. It rings once before the caller hangs up abruptly, leaving no message.
+
+Perhaps you were waiting for an important call for work, or are simply curious to know who it was. Either way, your curiosity is piqued so you call back.
+
+The call connects to a premium-rate international number which immediately starts costing your money. You might be kept on the line with an automated message, potentially explaining how you could win a prize or receive an important delivery.
+
+The scammers receive a share of the profits generated by the premium number.
+
+The extra money you end up paying, some of which will find its way into the pocket of the fraudster, comes from the premium-rate number and the fact it is likely to be an international call. For the scammers, automated software makes it easy to make these spam calls in large volumes at a relatively low cost. That means they only need a small percentage of recipients to fall for the scam to make it worth their while.
+
+According to the GLF, the top two most targeted countries globally are the US and UK.
+
+Are international numbers always suspicious?
+
+Not all calls from abroad should be treated with suspicion. You might receive legitimate incoming calls and messages from hotels and other businesses based overseas, or even local companies that use call centers abroad. The key is to spot the combination of warning signs: an unfamiliar number, an abrupt end to the connection, and potentially a string of similar calls coming in from different numbers.
+
+Bear in mind too that Calling Line Identification (CLI) or Caller ID spoofing is relatively easier for fraudsters to achieve today. This will enable them to show their international call as coming from a local number, which could persuade you to call back.
+
+Are wangiri calls getting more popular?
+
+One-call scams have been around for years. The FCC issued a warning about them as far back as 2019. But they appear to be growing in popularity. That’s because campaigns are relatively cheap and easy to operate, generating a decent RoI even if only a small number of victims call back. They can also be difficult for carriers to trace and block, given that international calls are often routed via various third parties. And if one number does get blocked, it’s simple for the fraudster to move onto another.
+
+To make their scam more convincing, fraudsters could follow up with a text message, using that old social engineering tactic of creating urgency to persuade you to call back. It could be something good (a time-limited offer or prize) or something bad (a fine or threat if you don’t call back). There are also reports that scammers are targeting businesses to generate automated callbacks, making them even more money before a human notices what’s happening.
+
+How can I stay safe from missed call scams?
+
+Operators are doing their best to improve validation of traffic and spot unusual call patterns, using AI-powered analytics. But sufficient international collaboration is still often lacking at a scale that could make a real impact on spam call volumes. That puts the onus on you to protect yourself from one-ring phone scams.
+
+Consider the following:
+
+If an unknown number calls and then stops after one or two rings, don’t call it back
+
+Check the number with a Google search to see if it is legitimate or associated with scams. However, be aware that scam numbers are constantly changing, so it may not have garnered any bad reviews at the time you get called
+
+Block it on your phone. Some manufacturers like Apple now flag possible spam calls automatically
+
+Check your phone bill to make sure there are no unexpected international or premium-rate call charges on there
+
+File a complaint with the FCC if you’ve started receiving a high volume of these calls
+
+I’ve already call back: what now?
+
+Don’t panic. Hang up the call immediately. Contact your mobile provider to look for suspicious premium-rate/international call charges and dispute them as fraud. If you handed over any sensitive personal or financial information, contact your bank and tell them what happened. They will be able to advise you how to secure your accounts. If you gave away a password, change it immediately on any site/app you use it.
+
+Phone-based scams are the price we pay for ubiquitous smartphone connectivity. If in doubt, ignore a caller you don’t recognize and check back once they’ve rung off.
+
+FAQ:
+
+What is a wangiri or one-ring phone scam?
+
+When scammers call you and hang up after a ring or two. The aim is usually for them to trick you into calling back and connecting to premium-rate numbers, which generates revenue for them.
+
+Should I call back a missed call from an unknown number?
+
+Never. It may be a scam. If the call is urgent the caller should leave you a voicemail. Always search for the number to see if it is legitimate first.
+
+Can a missed call cost me money?
+
+No. Only if you pick up the phone. It’s always worth looking at your bill though to double check.
+
+Why do I get calls that ring once? Should I call back an international number?
+
+Never call back an international number that you don’t recognize and which has rung only a couple of times before hanging up. It’s likely to be a scam.
+
+What if I called back a one-ring number?
+
+You’ll be connected to a premium-rate (and usually international) number which could cost you a great deal of money.
+
+How do I know if a missed call is a scam?
+
+There are a few red flags. It is an unfamiliar, often international number. It will have rung only once or twice before hanging up. And it may be one of several similar calls coming from different numbers.
+
+Can I be charged just for receiving a one-ring scam call?
+
+Not if you haven’t picked up. However, it’s always worth double-checking with your mobile provider.
+
+Are international missed calls always scams?
+
+No, it could be a legitimate business trying to get in touch with you, like a hotel, or a domestic company with a call center abroad. Still, it’s always best not to answer if you’re unsure and do an online search for the number.
+
 ### [Using public blockchains for malware command and control](https://www.buzzsprout.com/2018149/20132459)
 2026-11-18 · Talos Takes · Cisco Security
 
@@ -36817,104 +37268,6 @@ Amy Ciminnisi 33:11
 
 Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show notes below. We will have a brand new episode for you in another two weeks. In the meantime, you can check out Beers with Talos or subscribe to our Threat Source newsletter, which comes out every Thursday. And until then, stay safe out there.
 
-### [Who was that trying to phone me just now? How one-ring phone scams work](https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/)
-2026-11-18 · ESET WeLiveSecurity · ESET
-
-> It may feature an international dialling code or be spoofed to appear as a local number
-
-Scammers are past masters at using our humanity against us. That’s why they deploy social engineering tactics like urgency or FOMO to rush us into poor decision making. And it’s why they weaponize our innate curiosity to make their one-ring (“wangiri”) scams work so well.
-
-Wangiri fraud is happening increasingly frequently. Nearly half (45%) of global carriers polled by the Global Leaders' Forum (GLF) last year said they’d experienced a high volume of this type of scam, up from 38% in 2021. The percentage reporting a high financial impact increased from 21% to 32% over the same period.
-
-If the phone rang once and abruptly stopped, would you be tempted to call it back? There are a growing number of reasons to stop and think before you do so.
-
-How do one-ring scams work?
-
-Wangiri is a Japanese term that’s a combination of the words “one ring” and “cut.” The scams combine number spoofing, spamming and international revenue share fraud (IRSF) to part you with your money. The scam itself is disarmingly simple:
-
-You receive a phone call from an unfamiliar number. It may feature an international dialling code or be spoofed to appear as a local number. It rings once before the caller hangs up abruptly, leaving no message.
-
-Perhaps you were waiting for an important call for work, or are simply curious to know who it was. Either way, your curiosity is piqued so you call back.
-
-The call connects to a premium-rate international number which immediately starts costing your money. You might be kept on the line with an automated message, potentially explaining how you could win a prize or receive an important delivery.
-
-The scammers receive a share of the profits generated by the premium number.
-
-The extra money you end up paying, some of which will find its way into the pocket of the fraudster, comes from the premium-rate number and the fact it is likely to be an international call. For the scammers, automated software makes it easy to make these spam calls in large volumes at a relatively low cost. That means they only need a small percentage of recipients to fall for the scam to make it worth their while.
-
-According to the GLF, the top two most targeted countries globally are the US and UK.
-
-Are international numbers always suspicious?
-
-Not all calls from abroad should be treated with suspicion. You might receive legitimate incoming calls and messages from hotels and other businesses based overseas, or even local companies that use call centers abroad. The key is to spot the combination of warning signs: an unfamiliar number, an abrupt end to the connection, and potentially a string of similar calls coming in from different numbers.
-
-Bear in mind too that Calling Line Identification (CLI) or Caller ID spoofing is relatively easier for fraudsters to achieve today. This will enable them to show their international call as coming from a local number, which could persuade you to call back.
-
-Are wangiri calls getting more popular?
-
-One-call scams have been around for years. The FCC issued a warning about them as far back as 2019. But they appear to be growing in popularity. That’s because campaigns are relatively cheap and easy to operate, generating a decent RoI even if only a small number of victims call back. They can also be difficult for carriers to trace and block, given that international calls are often routed via various third parties. And if one number does get blocked, it’s simple for the fraudster to move onto another.
-
-To make their scam more convincing, fraudsters could follow up with a text message, using that old social engineering tactic of creating urgency to persuade you to call back. It could be something good (a time-limited offer or prize) or something bad (a fine or threat if you don’t call back). There are also reports that scammers are targeting businesses to generate automated callbacks, making them even more money before a human notices what’s happening.
-
-How can I stay safe from missed call scams?
-
-Operators are doing their best to improve validation of traffic and spot unusual call patterns, using AI-powered analytics. But sufficient international collaboration is still often lacking at a scale that could make a real impact on spam call volumes. That puts the onus on you to protect yourself from one-ring phone scams.
-
-Consider the following:
-
-If an unknown number calls and then stops after one or two rings, don’t call it back
-
-Check the number with a Google search to see if it is legitimate or associated with scams. However, be aware that scam numbers are constantly changing, so it may not have garnered any bad reviews at the time you get called
-
-Block it on your phone. Some manufacturers like Apple now flag possible spam calls automatically
-
-Check your phone bill to make sure there are no unexpected international or premium-rate call charges on there
-
-File a complaint with the FCC if you’ve started receiving a high volume of these calls
-
-I’ve already call back: what now?
-
-Don’t panic. Hang up the call immediately. Contact your mobile provider to look for suspicious premium-rate/international call charges and dispute them as fraud. If you handed over any sensitive personal or financial information, contact your bank and tell them what happened. They will be able to advise you how to secure your accounts. If you gave away a password, change it immediately on any site/app you use it.
-
-Phone-based scams are the price we pay for ubiquitous smartphone connectivity. If in doubt, ignore a caller you don’t recognize and check back once they’ve rung off.
-
-FAQ:
-
-What is a wangiri or one-ring phone scam?
-
-When scammers call you and hang up after a ring or two. The aim is usually for them to trick you into calling back and connecting to premium-rate numbers, which generates revenue for them.
-
-Should I call back a missed call from an unknown number?
-
-Never. It may be a scam. If the call is urgent the caller should leave you a voicemail. Always search for the number to see if it is legitimate first.
-
-Can a missed call cost me money?
-
-No. Only if you pick up the phone. It’s always worth looking at your bill though to double check.
-
-Why do I get calls that ring once? Should I call back an international number?
-
-Never call back an international number that you don’t recognize and which has rung only a couple of times before hanging up. It’s likely to be a scam.
-
-What if I called back a one-ring number?
-
-You’ll be connected to a premium-rate (and usually international) number which could cost you a great deal of money.
-
-How do I know if a missed call is a scam?
-
-There are a few red flags. It is an unfamiliar, often international number. It will have rung only once or twice before hanging up. And it may be one of several similar calls coming from different numbers.
-
-Can I be charged just for receiving a one-ring scam call?
-
-Not if you haven’t picked up. However, it’s always worth double-checking with your mobile provider.
-
-Are international missed calls always scams?
-
-No, it could be a legitimate business trying to get in touch with you, like a hotel, or a domestic company with a call center abroad. Still, it’s always best not to answer if you’re unsure and do an online search for the number.
-
-### [How NWN Is Becoming ‘The Place To Go For Cybersecurity’ In The AI Threat Landscape: Execs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5)
-2026-11-18 · Google News: Optiv · Optiv
-
 ### [Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams](https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5)
 2026-11-18 · Google News: Trellix · Trellix
 
@@ -36926,6 +37279,9 @@ No, it could be a legitimate business trying to get in touch with you, like a ho
 
 ### [Cyber attacks on local government rise 242% in half-year](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVRmZ2JScUV4RnJ0VFBDdUpPdU9qc1lnS3BTdk42Y3lxWkdIQkExZDl1dEJsWmp0UG55b1pNaHlteWhMcUtYRUctSV83RWdkYm9IVEZNbTFhaHlFOEstX1BJTUpNU1V3MGJ0bi13a2xqcW80cU9iWFdlck51NGRWcXhISm9rX1BGWFNSOU5YZURodw?oc=5)
 2026-11-18 · Google News: SonicWall · SonicWall
+
+### [How NWN Is Becoming ‘The Place To Go For Cybersecurity’ In The AI Threat Landscape: Execs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5)
+2026-11-18 · Google News: Optiv · Optiv
 
 ### [KPMG Canada Clients’ Tax Data Accessed Amid Spate of Hacks](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVlMTU5aUmRTQ0NxcEVQaXdUUi01V1dNNHdxbmI2c1h0aW1yTFJHc3loSk9RbFE3Nl9JcGh2MVhOR2RTelF5djVLYUtUTmJOQTg4R19HUG9JWEFpekR4VV9sT3RFSU9LNlZnaXF4UTdkc2JBenZoejh3WVJTVXlVaV9hRWdDcWdxOVd6TkxyUmF2aS1zZTdBRVZvOFBqSjVhaVBKSFZaeVQycU12?oc=5)
 2026-11-18 · Google News: KPMG · KPMG
@@ -41983,149 +42339,6 @@ Risky Bulletin: Hackers accessed Barracuda's cloud
 
 ### [Leader of Qilin, the world's most active ransomware group, unmasked](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUtYWUN3cE5JZVU0WXFuVjNXSmpSbWdjcGxOUzYySEVsMHQ2SVZUWVcwZ1JNYkxnbFNUaV9OQWVjbi01bTliRV9Xd1BTREk4N3g2SUU5V2RfTm1ha2hlN2RjcUx0YldTTTVwYlVpUll5MmpYUWlaUXEtSkU1blpvc2ZkSzdvOXJOYldqeFExd3drWGN1bWxPTmgwb0FWOG93Ull5S1RkQVBOY1VVT2xDXzZnZkFKRkE?oc=5)
 2026-11-14 · Google News: NCC Group · NCC Group
-
-### [Attackers use Crypto Exchange Names to Disguise Unauthorized Sessions on 100+ ScreenConnect Servers](https://www.huntress.com/blog/fake-crypto-exchange-sessions-screenconnect)
-2026-11-14 · Huntress Blog · Huntress
-
-> That could create an opportunity to exploit a client-side vulnerability such as CVE-2026-84869, a critical ScreenConnect vulnerability disclosed September 8
-
-Background
-
-On November 12, 2026, an MSP asked us about a handful of unfamiliar machines in their self-hosted ScreenConnect console. Named after various crypto exchanges, the machines had no apparent company or owner and claimed to be online. Nobody at the MSP had installed them.
-
-The MSP's server itself was clean. We found no evidence of web shells, suspicious child processes, or new accounts. The sessions were real entries in the server's database, though, so we turned the question around: If one server had these guests, how many others did?
-
-We collected the ScreenConnect session database (App_Data\Session.db) from the Huntress-protected ScreenConnect servers we could reach and looked for the same pattern. As of this writing, we've found 2,223 fake sessions on 118 servers across 109 MSP and organization accounts.
-
-These unauthorized sessions have been added over the course of the past 10 days. Across our telemetry, we could see the first session was enrolled November 3, and the latest one was enrolled November 13.
-
-Huntress has investigated various incidents involving ScreenConnect in the last few months: including rogue ScreenConnect installations seen in September and, most recently, activity linked to the SCKit worm on November 11. We haven't found any overlap between the crypto-bait fakes and the published SCKit indicators.
-
-Figure 1: An overview of the unauthorized sessions found
-
-What do these unauthorized sessions look like?
-
-ScreenConnect is remote desktop software that many MSPs host on their own servers. Technicians connect to customer computers using a host client, and each customer computer runs a guest client. In an unattended "Access" session, a guest can stay registered in the server's console even when no technician is connected, appearing in the session list of computers available for access.
-
-Figure 2: Example list of unauthorized sessions in ScreenConnect (image courtesy of Reddit).
-
-Someone is registering unauthorized guest computers on MSPs' servers, where they sit in these session lists. In the console, each one looks like an always-online computer with a crypto-exchange name and a thumbnail of what appears to be a trading desktop.
-
-Figure 3: a collection of thumbnails from unauthorized sessions.
-
-The names all combine an exchange or crypto word with a role word, including KUCOIN-SRV, SRV-BINANCE, BACKUP-PROBIT, WORKSTATION-COINEX and DASH-BITMEX. Overall, we counted over 1,000 distinct fake names across the 2,408 unauthorized guest sessions.
-
-To register, a guest client needs a ScreenConnect server's relay address, which is embedded in that server's guest installer. On the first server we investigated, we found the MSP's Access installer was publicly downloadable. An online file-scanning service retrieved it in mid-October, weeks before the unauthorized sessions appeared. ScreenConnect makes these installers available without authentication by design.
-
-Figure 4: Unauthorized guest sessions created per day.
-
-The majority of these sessions connected from a single IP,74.208.158[.]106, which is IONOS SE-hosted. Another early instance was 197.47.160[.]252, an Egyptian residential IP, which created the first three unauthorized sessions on November 3.
-
-Figure 5: VirusTotal results for 74.208.158[.]106
-
-What happens in an unauthorized session?
-
-In our investigations, we found no evidence of any sort of malicious activity coming from these unauthorized sessions. The file or command events related to them came from the technician's side. In a handful of cases, a technician opened the unauthorized session; most of these connections lasted less than 30 seconds.
-
-In one case, a technician stayed longer and used ScreenConnect's "send text" feature twice to type in the remote session, sending keystrokes to the guest. Because ScreenConnect does not retain sent text, we treated this as a possible credential exposure and contacted the MSP. In another case, a technician queued a delete command to remove the unauthorized sessions. The command was delivered, but it never returned any output.
-
-The unauthorized sessions appeared to be actively maintained. Across 29 servers with complete connection histories, we observed a repeating sequence of events: the operator revisited the servers every 151 seconds, creating or reconnecting fake sessions along the way.
-
-Individual connections typically lasted about 64 minutes, and sessions that reconnected did so about every 55 minutes. That repeated connection activity kept the unauthorized sessions appearing online in the console, where they could pass for real computers.
-
-The attacker's possible goals
-
-Why enroll thousands of guest machines that never do anything? One possibility is that the crypto-themed sessions are bait, waiting for a technician to connect. That could create an opportunity to exploit a client-side vulnerability such as CVE-2026-84869, a critical ScreenConnect vulnerability disclosed September 8.
-
-For this flaw, in both Support and Access sessions, a malicious guest could trigger file-transfer actions that an unpatched technician's workstation would accept and run without asking, including with elevated rights. A file could then run on the technician's workstation—often the MSP's most privileged machine.
-
-This is our leading hypothesis, but it's important to note that we have not observed the guest sessions being used this way. We have not seen a crypto-named system push or run a file. We also can't rule out other goals, such as capturing what a technician types into the session.
-
-Public discussion of this activity has also suggested that the fakes come from Joe Sandbox, a malware-analysis service, detonating ScreenConnect installers, which could be dismissed as harmless noise. However, after further investigation, this doesn't seem likely.
-
-While an installer run in a sandbox sends a key and JPEG screenshots of the analysis VM, these guest sessions send no key, reuse seven screenshot families, and randomize hardware and OS details. This aligns with the characteristics of an emulator. Furthermore, the timeline of the guest session campaign shows intent: they revisited 100-plus servers in the same order daily for 10 days and kept sessions online for a week, which does not match what we would expect from a sandbox. We found no confirmation that any of these addresses belong to Joe Security. Public reports show 74.208.158[.]106 as a contacted host that sits in IONOS hosting space, not sandbox egress.
-
-What Should MSPs Do?
-
-MSPs should upgrade ScreenConnect host clients to 26.6.5 or later, along with affected Access agents. If upgrades must wait, they should check ConnectWise's advisory about removing TransferFiles permission from roles and session groups. Server history can identify client versions.
-
-As another precaution, organizations should bar technicians from joining sessions they cannot tie to a customer. Crypto-exchange names, blank company fields, or a mismatched client version should trigger a pause and investigation.
-
-In Access, teams should look for exchange-and-role names, empty company/site fields, guest version 25.3.4.9288, and crypto-site previews. Before deleting fakes, they should preserve App_Data\Session.db and its WAL file.
-
-Session history or a database copy can show whether a technician joined and whether files, commands, or text moved. Reviews should distinguish technician-side from guest-side activity: a fake alone only shows reachability, not exposure. Guest-side file events during a technician connection may indicate CVE-2026-84869 activity. If an unpatched client has joined, the organization should inspect its workstation's ScreenConnect Temp and Startup folders, plus process history.
-
-To limit enrollment, organizations should restrict installer and web access where supported, keep Access installer links private, rebuild leaked installers, and place unfamiliar sessions in a group technicians don't routinely browse. Blocking known, bad IPs can help, but operators may move.
-
-Furthermore, here are some detection opportunities:
-
-Server database: New guest sessions with ClientType 1 (Windows) and an empty guest public key; guest version 25.3.4.9288.
-
-Server logs / SIEM: Many new Access guests from one external IP across a short window, especially 74.208.158[.]106.
-
-Technician workstations: ScreenConnect.WindowsClient.exe starting cmd.exe, powershell.exe, wscript.exe or msiexec.exe with a file under Documents\*\Temp\. That's the host-side shape of CVE-2026-84869 exploitation.
-
-Indicators of Compromise (IOCs)
-
-Item
-
-Description
-
-74.208.158[.]106
-
-IONOS VPS; source of 97.8% of crypto-named guest connections (Nov 3-13, 2026)
-
-197.47.160[.]252
-
-Created the first three unauthorized sessions on Nov 3, 2026, 21:26 UTC
-
-87.106.111[.]220
-
-Related IONOS host (same JARM and TLS certificates as 74.208.158[.]106); no guest sessions observed from it
-
-SHA256:kt6iiIS3kcQ3NsUSVfk7gJoGMSSUqMdXqsmjb+/cSHg
-
-ECDSA SSH host key fingerprint of 74.208.158[.]106, for pivoting
-
-25.3.4.9288
-
-Guest client version claimed by every guest machine (context indicator, not unique on its own)
-
-Session name <EXCHANGE>-<ROLE> / <ROLE>-<EXCHANGE>
-
-e.g. KUCOIN-SRV, LAPTOP-BINANCE, BACKUP-PROBIT, WORKSTATION-COINEX
-
-Empty guest public key + ClientType 1
-
-Combined server-side fingerprint of the emulator
-
-008839ef2a2d54e9efa47013bb23c773d3a152f351e9dfd3b2f4dd27086121df
-
-WebP preview thumbnail (Binance-style page), most-used bait image
-
-45136a9ab47015c4334b881df9daf824a72347daae0b5730ce3bd7d42b204bf2
-
-WebP preview thumbnail (bait image family 2)
-
-e73020645e7a11a90865d93bd7f3d797585f49ef72b1ac7354392a2da7fbd91f
-
-WebP preview thumbnail (bait image family 3)
-
-c15b008b0296b1bc9e0f979e6f25b780e3e89edabb344c7ee8c284a1a140f0d7
-
-WebP preview thumbnail (bait image family 4)
-
-b55ce5130cd2623017cca29318341f6b4656e3a1dc5ab82ce704e912d0d17535
-
-WebP preview thumbnail (bait image family 5)
-
-bea82efc82672225cf29eb869972670754f15941bc61b9e5801ffd41c5c39e5f
-
-WebP preview thumbnail (bait image family 6)
-
-f6d37291c4948b974caf2e9e7e8ca9c2173d2779d1ec0a391488706bbd1a995c
-
-WebP preview thumbnail (bait image family 7)
 
 ### [Supply chain resilience in a semiconductor-powered world](https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world)
 n/d · McKinsey Insights · McKinsey

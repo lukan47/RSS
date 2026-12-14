@@ -1,7 +1,7 @@
-# CI Overwatch digest: 2026-12-14 05:18 PHT
-71 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-14 12:58 PHT
+72 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
-## Product & Roadmap (71)
+## Product & Roadmap (72)
 ### [Rubrik expands Project Hourglass with Code Guardian for AI security](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXhBYWt5MVBrbEhEMzUyc0dxeVg4WnY5VDdqbmd0TVJUYjR2RmFLTy1zV2J0aExKaHJJVENpU0dhNGpmd3Q3bzgtYnBsMHFUYkt3cl9BSVk5RzdsT2RVZlF3MktUT05wZzhORVAwS1VpcXU2OW5NcXRrSHhnYmdpcXdhX3ZVazJha0JTNG9RdVREUk1mXy1TZTNjWnA3TktHWjl0UnhEZnJvSkZyNGlfYUZYUHpPUQ?oc=5)
 2026-12-12 · Google News: WWT · Rubrik
 
@@ -2905,6 +2905,9 @@ Attackers are already moving at machine speed inside the cloud control plane. Wi
 
 Wiz Cloud Remediation is generally available today across all major clouds. Check out the documentation (login required) to get started, or request a demo.
 
+### [3M Expands Collaboration With AWS To Scale Enterprise AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUViNlE4YmdGSDQ2OExqOEhSWVF4Y3NFSmsxUmttVl9oQzV6cGJMQm9fTnc5S1k1Z2pBQzlnTVVGZXREcGJGMFlxMm5HUjhmcXdZbGRGbXI0UzVCdDctVjB3Z1FMNnBjSnVzeUlzdUtjRkp5X0NPV1V1THNhNGdESFZKSHZzYzA?oc=5)
+2026-12-04 · Google News: NCC Group · NCC Group
+
 ### [AWS Announces New Continuum Capabilities to Boost AI Security](https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent)
 2026-12-03 · Dark Reading
 
@@ -3519,9 +3522,6 @@ From there, security and IT teams can strategize a phased rollout by team or ris
 
 The Wiz Workstation Sensor is available today in Public Preview for Windows and macOS. Check out the documentation to start a rollout with your existing MDM, or request a live demo to see how Wiz protects agentic endpoints from laptop to production.
 
-### [TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026](https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026)
-2026-11-30 · Trend Micro Newsroom · TrendAI
-
 ### [Cisco Launches Security Operations Solution with AWS for the Agentic Era](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss)
 2026-11-30 · Cisco Newsroom · Cisco Security
 
@@ -3584,6 +3584,9 @@ About Cisco
 Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company.
+
+### [TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026](https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026)
+2026-11-30 · Trend Micro Newsroom · TrendAI
 
 ### [CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR, Introduces New Innovations to Secure AI Across the Cloud](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-cloud-security-surpasses-1-billion-ending-arr)
 2026-11-30 · CrowdStrike IR News · CrowdStrike
@@ -4537,6 +4540,9 @@ The post Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Exec
 ### [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales)
 2026-11-17 · OpenAI Blog
 
+### [Introducing OpenAI for Chile](https://openai.com/index/introducing-openai-for-chile)
+2026-11-17 · OpenAI Blog
+
 ### [Varonis Expands Microsoft 365 Automations to Reduce Stale Access in SharePoint and OneDrive](https://www.varonis.com/blog/varonis-new-automations-sharepoint-and-onedrive)
 2026-11-17 · Varonis Blog · Varonis
 
@@ -4587,9 +4593,6 @@ This shifts remediation from periodic, manual cleanup to continuous risk reducti
 Automate security outcomes with Varonis
 
 Want to see automation-first remediation in action? Request a demo to learn how Varonis helps organizations continuously reduce risk across Microsoft 365.
-
-### [Introducing OpenAI for Chile](https://openai.com/index/introducing-openai-for-chile)
-2026-11-17 · OpenAI Blog
 
 ### [Introducing the Wiz AI Security Agent](https://www.wiz.io/blog/introducing-wiz-ai-security-agent)
 2026-11-16 · Wiz Blog · Wiz

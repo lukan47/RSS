@@ -1,7 +1,7 @@
-# CI Overwatch digest: 2026-12-14 05:18 PHT
-66 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-14 12:58 PHT
+61 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
-## Business & Industry News (66)
+## Business & Industry News (61)
 ### [AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds](https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/)
 2026-12-11 · Infosecurity Magazine
 
@@ -62,9 +62,6 @@ While AI is speeding up many security tasks, it is also creating new demands on 
 Less than half (47%) said they have questioned whether the data behind AI outputs is trustworthy or uncompromised, while 44% have run into outputs that are inaccurate, incomplete or in need of too much correction.
 
 Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of every kind are still trying to figure out the best ways to adopt, deploy, govern and secure AI. Cybersecurity professionals sit at a unique spot of knowing both the potential and risk this technology offers.”
-
-### [Optiv's Former Consulting Arm Rebrands as Vobis ARC After June Acquisition](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQW56emJMLUZnQ1ZYZ2JuVVI0X0NoUW83UVI2Z1VMVjNVR21Pb0g5OGhkb0VJVWdvS3d4WFZXMTVsX05TRXlRZU9vbE84NFE5aEpTaDdoLWxMdkdna0I4RXJKelJ0N0pRX1R6WHBYMmdaaGJGdVFkQjdYdXEzTTlFLVpPZw?oc=5)
-2026-12-10 · Google News: Optiv · Optiv
 
 ### [Optiv consulting unit rebrands as Vobis ARC following acquisition](https://news.google.com/rss/articles/CBMingFBVV95cUxNbkhrUkFVQUVzakRGaTE0SWdweUtLSlczZEhtTUZYMFZXM3o5aEd2UkhJTk9mX0pQcGNUcndHSkJzbzctWXNxUnVHT1o5cHB1SVVIQUpRMEZIWXQ1eGRWUVZMWndtdk1tYzR6VG9aWWpKekRZbVAxb0h4aHRjZGotR3lsZ0NqYzBtU1VWQjgwcTlMNDBaLUVnODFES25LZw?oc=5)
 2026-12-10 · Google News: Optiv · Optiv
@@ -3028,9 +3025,6 @@ T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠�
 ### [PwC partners with agentic cybersecurity provider Armadin](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5)
 2026-12-05 · Google News: PwC · PwC
 
-### [PwC appoints Zia Paton as Workforce Transformation leader for South East Asia](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjd1SW54YmNXSTY5NXN5TTNKXzZkaHJpWmxXbGItdkdDMmlzNmRNdGNRRU83V1IxU0dYQ3RKakRROTg5QjJqYnl3MEppY25SLTZxUTZadmVoRmUyemdPSGMxVkRTaks4amFxZmFFa3pDWkVrX1J5aW1Dc3N5UFhZR3gxelNuLVZQa1BRN1VPLWNJQ1BFTUFLLTczSHF4NHJhZHZld3NpU2hpQ1c0aUV1RVBiYUdESVHSAbwBQVVfeXFMUGFSYzZ6MU9kU080cnV4bkE5TEdkcVBGcUpjY3lVNXY0MGplbDhuaGJkbXZlTElkdzhLU00tTFBtWkxkMThrWmJEWHpuU2w4LXU5TG0yazcyM1J0TlVrcVMydzRfWllSVzdoLW1Sek12eThhc3VaVU1ad3VlemItYl80dkQ3OURfbGJRekxyTWE3MkUyalBCNlY5UVVaNnBPWEhpTHVIN2RqX08zUjE0WjJGR2V6anZwekpUUDk?oc=5)
-2026-12-04 · Google News: PwC · Zscaler
-
 ### [Should you worry about AI cracking the encryption on your bank account? Here’s what to know.](https://www.guidepointsecurity.com/newsroom/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know/)
 2026-12-04 · GuidePoint Security Newsroom · GuidePoint Security
 
@@ -3152,9 +3146,6 @@ Proofpoint, Inc. is a global leader in human and agent cybersecurity, securing h
 Connect with Proofpoint on LinkedIn
 
 Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S. and/or other countries. All other trademarks contained herein are the property of their respective owners.
-
-### [Tesla Shareholder Meeting Dec. 3: 3 Directors, No Merger](https://news.google.com/rss/articles/CBMilwFBVV95cUxObzlfRGlQWXFKek1wR2NnX3FDOEdBVUdOMTIzZUgzUlhNS3cyTTh0OGJmTURqay1VWGxkVkNHbTZDMG84ajRxNlBCQmtORkl2MXRsTWlBMUl6Q3ZOX1RvRk9JZVM1TTJGR1V1Zks2Q3BxRVVCWFR4WU03Q3NZcVd1eWhLaFpjOE1sb1pHNEZocGYyb01tT2pV?oc=5)
-2026-12-03 · Google News: PwC · PwC
 
 ### [Shubham Awasthi takes charge as CISO and DPO at Axis Direct](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNTh1cTEtNV9rZmxfMmZaMkY4cXp6S0NjckJtakMxVklFaVRhaFBlNG9CaUtNUVA0QmVzcnVpN05UTl9tcVZTbjQwRURZMDBOaW5ZMHFJb19pNmdnbkhDZThDOGhZOENfZTJ0Ni00WUtMM0hiSUFtWUZzaGhVVGNYQ2RnODd1anc4Mld0aFJKbDQ4SEpZempfQlVQY253X2lnTzRyYQ?oc=5)
 2026-12-03 · Google News: SonicWall · SonicWall
@@ -3438,13 +3429,6 @@ This extra layer of protection verifies agent identities against Google’s Agen
 
 Image credits: Julia Perova / Vladimka production / Shutterstock.com
 
-### [CrowdStrike to Participate in Upcoming Investor Conferences](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-participate-upcoming-investor-conferences-8)
-2026-11-25 · CrowdStrike IR News · CrowdStrike
-
-> (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date:...
-
-AUSTIN, Texas --(BUSINESS WIRE)--Nov. 25, 2026-- CrowdStrike Holdings, Inc. (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date: Wednesday, December 2, 2026 Presentation Time:
-
 ### [From vision to reality: agentic AI at Cisco Live Melbourne](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/from-vision-to-reality-agentic-ai-at-cisco-live-melbourne.html?source=rss)
 2026-11-25 · Cisco Newsroom · Cisco Security
 
@@ -3494,11 +3478,15 @@ Think about the traditional engineering lifecycle. I started my career as a TAC 
 
 Over the next 12 months, as Agentic Operations move from sandbox pilots into live production, engineers will spend far less time on that manual effort. Autonomous agents will handle telemetry aggregation, diagnostics, and baseline verification in seconds, freeing engineers to focus on what really matters: solving complex problems, applying engineering judgment and delivering better outcomes for customers.
 
+### [CrowdStrike to Participate in Upcoming Investor Conferences](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-participate-upcoming-investor-conferences-8)
+2026-11-25 · CrowdStrike IR News · CrowdStrike
+
+> (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date:...
+
+AUSTIN, Texas --(BUSINESS WIRE)--Nov. 25, 2026-- CrowdStrike Holdings, Inc. (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date: Wednesday, December 2, 2026 Presentation Time:
+
 ### [Global Private Equity Operating Partner and Value Creation Study](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5)
 2026-11-25 · Google News: EY · Microsoft Security
-
-### [2026 Cybersecurity M&A Recap: From Wiz to the $43.9B Zscaler Deal](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQW44UmZUX3dSbXllYlhIb0V4b1FJQkxUZkVURE1vTVduWHZRbXR3Z1VqTzFBZkhZblk3U1dmUDhZTnBOWXRJYkZWdmJOcHIyQWVLd3l1MDhvam5jcVU5Unc2YXVIUmNGM2VnMXh3T2hJS0J2X241SmdHWFROSGVraW5KUUhvZ2pqWE1IREJWbnZvQUpNRXQwZ3NHM1Y5dUZxZzUtbnUtWGJjUFNtOVRwUGtSSXRHVFk?oc=5)
-2026-11-24 · Google News: Accenture · Zscaler
 
 ### [States Sue SpaceX Over Grok Deepfakes](https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/)
 2026-11-23 · Wired Security
@@ -3643,9 +3631,6 @@ Conclusions
 As with my previous research into VirtualBox’s process hardening on Windows I was able to reuse the bypass to exploit the built in code integrity features of Windows. In this case the .NET code tried to adhere to policy but the developers just made a mistake.
 
 Unfortunately the behavior made me assume that it wouldn’t meet MSRC’s security servicing criteria and so the vulnerability wasn’t initially reported. While the criteria are useful, in cases like this where the expected behavior is unclear it can mean a real issue might not get reported. I’d like to thank the .NET team for getting a fix out so quickly.
-
-### [The promises and challenges of space-based data centers.](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sUzJoUVlzN042WUJwRW5IYmFscGhjeENpUl9sN2NJX1gtdmNQOFlfYUtZaUVFVVlORlVaLWZ3SFVtOGM4Zjhhc21RV3FpeXFLWmYyRmMzVEVINmg5U01JRk55S21HNTRwTTRuVw?oc=5)
-2026-11-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 
 ### [Palo Alto Networks to Present at Upcoming Investor Event](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-present-upcoming-investor-event-14)
 2026-11-20 · Palo Alto IR News · Palo Alto Networks

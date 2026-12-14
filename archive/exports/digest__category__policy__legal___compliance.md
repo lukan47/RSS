@@ -1,7 +1,7 @@
-# CI Overwatch digest: 2026-12-14 05:18 PHT
-72 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-14 12:58 PHT
+70 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
-## Policy, Legal & Compliance (72)
+## Policy, Legal & Compliance (70)
 ### [Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain](https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/)
 2026-12-12 · Databreaches.net
 
@@ -1385,9 +1385,6 @@ Initial Release Date: 2026-12-08
 
 ### [Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)
 2026-12-07 · Dark Reading · Secureworks
-
-### [From compliance to confidence: Why cyber governance is becoming a growth imperative for CEOs in India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3RtTEwwUTVBaWc2V081SHJneDlQZ08wVFRub09XaFRlQjNIdURIcVFmQ0pzdGVHdThCcjAzT1gtU211M3J0Q0pNczdBbVZTc01NZ3h6blA1aHUzVVprT1NPeDFNYU13ZnBPejUxQlM5UHphRk5ieUVMU2ZVVzJGQ2djVzdvbzNYZ1I5VFBRMlQ0RDFEVDhTck5wNEFPVVlzaFhXblNSTkx6X2xjYlkzQkdkbTNWbEQ0YnVBemNScGdMbS1JMl9vU2w2cW5NWHBfSjBOeGZENXE2Zw?oc=5)
-2026-12-07 · Google News: KPMG · KPMG
 
 ### [Advancing International Cooperation Against AI-Enabled Crime at the INTERPOL General Assembly](https://feeds.fortinet.com/~/976134080/0/fortinet/blogs~Advancing-International-Cooperation-Against-AIEnabled-Crime-at-the-INTERPOL-General-Assembly)
 2026-12-07 · Fortinet Blog · Fortinet
@@ -4677,9 +4674,6 @@ How Huntress is handling the transition
 Huntress has partnered with DEFCERT to chart an upgrade path to 800-171 Revision 3. This includes an updated Shared Responsibility Matrix, Operations Plan, SSP statements, and evidence. Since Revision 2 remains important for existing contracts, any new documentation will map back to Rev 2.
 
 Learn more about how Huntress helps you achieve and maintain CMMC compliance.
-
-### [Trump taps Pentagon CIO to replace Cairncross as top WH cyber official](https://news.google.com/rss/articles/CBMiswFBVV95cUxPY2hIMGRDNkpQdmJycmpFTVF3X2NZa0ljSlJVMW9NXy1hTkRXbTVlcENrenlKSldzRVJrbm52VU13Nkp4MnhoUm02aDdlUmtZU0FUaU9XX2hHMDZCVjVPVVZabURLcUxxQzNDWG5SUDRuVGZZRDJUX1pKbFJYVS1pWHZDNWJQbVNLbVhiZGk5OENLMjdXV0pVbjhndXV6ejBwZk5Kak9JSHlUaG1QeXFOMXBJYw?oc=5)
-2026-11-20 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 
 ### [From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder](https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder)
 2026-11-19 · Elastic Security Labs · Elastic Security
