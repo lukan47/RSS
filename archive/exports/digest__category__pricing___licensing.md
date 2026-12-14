@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-14 12:58 PHT
+# CI Overwatch digest: 2026-12-14 17:57 PHT
 2 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
 ## Pricing & Licensing (2)

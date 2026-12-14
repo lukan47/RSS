@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T05:02:05.128193+00:00",
+ "generated": "2026-12-14T10:01:59.078892+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -381,6 +381,27 @@
      "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-announces-intent-acquire-koi-secure-agentic",
      "source": "Palo Alto IR News",
      "date": "2026-02-17T13:14:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "LiteLLM",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "articles": [
+    {
+     "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
+     "link": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
+     "source": "Help Net Security",
+     "date": "2026-12-14T08:10:25+00:00"
     }
    ]
   },
@@ -2201,6 +2222,27 @@
    ]
   },
   {
+   "name": "ING Bank",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "CSO Online"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "articles": [
+    {
+     "title": "ING Bank offers lessons in tailoring AI to security operations",
+     "link": "https://www.csoonline.com/article/4259993/ing-bank-offers-lessons-in-tailoring-ai-to-security-operations.html",
+     "source": "CSO Online",
+     "date": "2026-12-14T06:15:36+00:00"
+    }
+   ]
+  },
+  {
    "name": "Trifast Chair Serena Lang",
    "score": 1,
    "signals": [
@@ -2323,6 +2365,27 @@
      "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
      "source": "Dark Reading",
      "date": "2026-12-10T11:20:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Pinnacle Financial",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: NCC Group"
+   ],
+   "first": "2026-12-09",
+   "last": "2026-12-09",
+   "articles": [
+    {
+     "title": "Pinnacle Financial Partners Enters Oversold Territory (PNFP)",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNmwyX1gyNldLbFh6clZFZEt3bDVWVHdzVm9iLTJvbURyS1czX0FQbEV4MFI3UmJ3ZktJN2otcV90LW81cEFQQUc2TUY2Q1Z1d094aUpZSTNOOU1NckVmV1c0ZG55WHRjOVdSU1pTRDdjVE56NXkzNVFsRzNxWkFPeHd1cVNyY0h3SE12dlJuel9OVkc3?oc=5",
+     "source": "Google News: NCC Group",
+     "date": "2026-12-09T21:34:00+00:00"
     }
    ]
   },

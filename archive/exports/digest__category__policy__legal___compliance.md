@@ -1,7 +1,42 @@
-# CI Overwatch digest: 2026-12-14 12:58 PHT
-70 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-14 17:57 PHT
+69 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
-## Policy, Legal & Compliance (70)
+## Policy, Legal & Compliance (69)
+### [Digital identity bribery is possible with EU wallet credentials, researchers show](https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/)
+2026-12-14 · Help Net Security
+
+> Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the...
+
+Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the evidence and pays out without either party trusting the other.
+
+The people exposed are wallet holders, along with the services that collect their data. EU member states must make the wallets available to citizens and residents, and several U.S. states already issue mobile driver’s licenses with signed attributes.
+
+The evidence is the product
+
+All four attacks run on evidence the system hands out anyway. A government signs your credential so a website will believe it, and a stranger’s smart contract can check that same signature just as easily. Smart contracts, programs on a blockchain that release funds when a condition is met, and trusted execution environments, sealed processor areas built to keep even the administrator out, replace the middleman who once held the cash. Other researchers showed contracts paying for illicit acts back in 2016, and the authors credit that work.
+
+Four ways to buy an action
+
+In the first, a contract stores a target’s name and birth date and pays the first service that submits a government-signed credential revealing that person’s address. The EU requires wallet credentials to be bound to the holder’s device, which blocks replayed presentations. The contract only needs the issuer’s signature, so the binding check does not stop the payout.
+
+The second targets Austria’s citizens’ initiatives. An initiative with 100,000 signatures must go before the National Council, and under the fee schedule reported in 2024 its organizers received €17,107.50, five times the €3,421.50 they paid in fees. Each online supporter receives a receipt signed by the Interior Ministry, and the contract pays per receipt. At exactly 100,000 signatures, that payout works out to about 14 cents per signature after fees. The researchers’ contract uses about 12.77 million units of gas, Ethereum’s measure of computing work, to check each claim.
+
+In the third, a patient escrows a payment in secure hardware for a doctor who writes a requested e-prescription. The patient then uses TLSNotary, a tool that lets an outsider verify what a website returned, to prove the prescription sits in the national database. If the patient never submits that proof, the patient’s deposit is burned along with the payment, which gives the patient a reason to follow through. The proof itself names the doctor who wrote the prescription.
+
+The fourth invites the paper’s IEEE S&P 2027 reviewers into a working version of the protocol. Accept or reject, they receive the same zero-value NFT.
+
+What to check if you run a wallet service
+
+If your service accepts wallet credentials, look at what you store, because a signed presentation sitting in your logs is the thing a briber would pay for. The authors want issuers to hand out publicly verifiable records, such as signed receipts, only where a service requires them.
+
+Device binding stops copying. It does not stop the phone’s owner from cooperating with a briber.
+
+Unlinkability, which keeps each presentation of a credential from being tied to the others, also hides anyone selling credentials. The authors suggest pairing it with rate limits on how many unlinkable tokens each user gets per period.
+
+For the personal-data case, their fix is deniability. With designated-verifier credentials, only the intended service can check a presentation, and that service could forge one itself, so its proof is worthless to a briber, provided the service has kept the ability to forge. The authors concede that a generic technical fix appears out of reach. They sent the submission version to the EUDI Wallet security team, Austria’s Federal Computing Centre and NCSC-Hungary.
+
+The Austrian Interior Ministry could drop the signature on support receipts, and the authors see no technical need for it. Without it, the initiative contract has no evidence to pay against.
+
 ### [Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain](https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/)
 2026-12-12 · Databreaches.net
 
@@ -246,57 +281,6 @@ Authorities in Ukraine conducted 66 simultaneous searches across multiple region
 Ukraine’s Prosecutor General’s Office says the Chaos group has at least 27 members in Ukraine, Kazakhstan, Russia, and other countries, and that more than 60 individuals are associated with the Chaos operations.
 
 German police have linked the ransomware gang to attacks on more than 670 victims worldwide, estimating it has made ransom demands of more than $500 million and has caused over $370 million in damages.
-
-### [Hackers reportedly breach US Cyber Command, target Pentagon](https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/)
-2026-12-11 · Bleeping Computer
-
-> Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks
-
-Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks.
-
-According to sources familiar with the incident cited by NBC News, the threat actors gained access to two internal USCYBERCOM networks.
-
-While it's unclear whether the Cyber Command breach has caused any damage or disruptions, the Department of Defense has also stopped software development work in response to a separate attack targeting the Pentagon's software supply chain.
-
-"As the department continually develops and executes plans to upgrade our systems, we are currently instituting planned, highly coordinated upgrades to modernize and strengthen different Department of War unclassified information networks," a Defense Department spokesperson told the NBC.
-
-"These planned temporary downtimes of some systems have no impact on critical mission capabilities, core operational platforms, and classified communications networks. The department and all of our functions remain mission-capable and fully operational."
-
-BleepingComputer reached out to USCYBERCOM and the Department of Defense with questions about the incident, but a response was not immediately available.
-
-US federal systems under attack
-
-This USCYBERCOM intrusion is part of a broader wave of cyberattacks targeting US military, intelligence, and law enforcement in recent months.
-
-In late November, threat actors using the ARTEX AI-powered penetration testing framework hacked an OSINT (open-source intelligence) analysis system at the US Central Intelligence Agency (CIA), also affecting the National Geospatial-Intelligence Agency and the Office of the Director of National Intelligence (ODNI).
-
-Hours after the CIA breach was reported, the US Financial Crimes Enforcement Network (FinCEN), the Treasury Department's financial crimes unit, also took some systems offline and said that it was investigating a cybersecurity incident involving unauthorized access.
-
-Hackers have also breached the FBI's National Crime Information Center (NCIC), but it is unclear how they gained access, when the breach occurred, or whether they stole any data from the compromised systems.
-
-One week later, Reuters reported that unknown attackers also hacked the US Air Force's Cloud One cloud computing platform, potentially exposing sensitive personnel, logistics, and tactical data.
-
-Earlier this week, NBC News also reported that a US State Department payment system handling overseas payments for American diplomats had been shut down after a November breach.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Hackers reportedly breached CIA intelligence analysis system
-
-NRG Energy discloses data breach exposing customer information
-
-US Air Force cloud platform reportedly hacked in latest federal breach
-
-Autonomous AI agents tried to hack US, Canadian government websites
-
-Texas, Maryland confirm cyber incidents as unemployment sites go dark
 
 ### [Updated joint guidance on careful adoption of agentic AI services](https://www.cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services)
 2026-12-11 · Australian ACSC
@@ -1385,6 +1369,9 @@ Initial Release Date: 2026-12-08
 
 ### [Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)
 2026-12-07 · Dark Reading · Secureworks
+
+### [From compliance to confidence: Why cyber governance is becoming a growth imperative for CEOs in India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3RtTEwwUTVBaWc2V081SHJneDlQZ08wVFRub09XaFRlQjNIdURIcVFmQ0pzdGVHdThCcjAzT1gtU211M3J0Q0pNczdBbVZTc01NZ3h6blA1aHUzVVprT1NPeDFNYU13ZnBPejUxQlM5UHphRk5ieUVMU2ZVVzJGQ2djVzdvbzNYZ1I5VFBRMlQ0RDFEVDhTck5wNEFPVVlzaFhXblNSTkx6X2xjYlkzQkdkbTNWbEQ0YnVBemNScGdMbS1JMl9vU2w2cW5NWHBfSjBOeGZENXE2Zw?oc=5)
+2026-12-07 · Google News: KPMG · KPMG
 
 ### [Advancing International Cooperation Against AI-Enabled Crime at the INTERPOL General Assembly](https://feeds.fortinet.com/~/976134080/0/fortinet/blogs~Advancing-International-Cooperation-Against-AIEnabled-Crime-at-the-INTERPOL-General-Assembly)
 2026-12-07 · Fortinet Blog · Fortinet
@@ -2969,13 +2956,6 @@ Witness inline, runtime controls end the attack
 Enter the AI Attack Lab
 
 The post ARTEX is being used by attackers: What the FBI alert means for your Identity Security appeared first on Silverfort.
-
-### [NSA pushes post-quantum cryptography, but quantum computers not the cause](https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095)
-2026-12-02 · The Register Security
-
-> According to Anthropic, its unreleased Claude models helped develop a theoretical quantum attack on mathematical problems underpinning a couple of post-quantum cryptography...
-
-For years, we've been hearing that powerful quantum computers could make much of today's public-key cryptography obsolete. Now, the US National Security Agency would like to inform you that, given recent AI advances, efforts to adopt post-quantum cryptography (PQC) need to accelerate "immediately." The NSA made the request in a cybersecurity advisory published on Wednesday. While quantum researchers are still wrestling with persistent error correction challenges, AI developers are making advances in cryptographic research that have given the agency another reason to hurry. “Frontier [A]I companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use,” the NSA said. “This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information.” In other words, yes, quantum computing is still a concern, but advances in AI-assisted cryptanalysis are adding to the urgency. The agency is calling on national security system owners and operators to “prioritize implementation of Commercial National Security Algorithm Suite 2.0 (CNSA 2.0), identify quantum-vulnerable cryptographic dependencies and establish modernization plans.” The advisory comes mere days after Anthropic disclosed cryptographic research that, while posing no immediate practical threat, suggests AI could accelerate advances in cryptanalysis. According to Anthropic, its unreleased Claude models helped develop a theoretical quantum attack on mathematical problems underpinning a couple of post-quantum cryptography standards. “The results do not have practical, real-world consequences for today’s security systems,” Anthropic said of its research. The NSA seems aware of that fact, but it’s not taking chances. In a joint statement published on Wednesday with the Office of the National Cyber Director and CISA, the NSA said that frontier model mathematical capabilities are still a huge concern. “The latest generation of [A]I models—so-called ‘frontier’ models—developed by U.S. companies has demonstrated the capability to solve some of the most complex and previously unsolved problems in the field of mathematics,” the trio said in their joint statement. “These problem-solving capabilities have real implications for the digital security systems … that secure our communications systems and other digital infrastructure.” Quantum computers are not mentioned as a threat anywhere in the joint statement, but accelerating the US transition to PQC is. Quantum computing has been moving along, mind you, with some experts putting the technology solidly into the "not if but when" category, but quantum folks are still trying to correct persistent errors and scale up their systems, much less break widely used public-key cryptography. Meanwhile, AI-assisted cryptanalysis is making progress, and it's happening fast enough for the NSA to try to light a fire under everyone's butts. “Our current assessment, in consultation with these technology companies, is that recent [A]I advances do not present an immediate and widespread threat to … cryptography,” the trio said in the joint statement. Rapid evolution of AI capabilities, the NSA adds, means people have to get moving. “It is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities,” the trio added – with advances in AI, mind you, giving Uncle Sam another reason to prepare for the quantum era. Huntress cybersecurity advisor Bryson Byrd says that it’s a welcome bit of foresight from a federal agency on a problem that’ll be there either way. “The public discussion around Anthropic’s recent post-quantum cryptography research has generated significant concern, but the paper does not mean encryption will break overnight,” Byrd said in a statement to The Register. “It does reinforce why preparation matters, and these government steps are a move in the right direction.” What remains an open ended question, Byrd added, is whether the feds can move fast enough to keep up with the AI frontier. ®
 
 ### [The Saudi and UAE 2027 Cyber Compliance Calendar: NCA, SAMA, UAE IAS](https://cyble.com/blog/saudi-and-uae-cyber-compliance-2027/)
 2026-12-02 · Cyble
@@ -5185,9 +5165,6 @@ In 2022, Rockstar Games was hacked by an alleged member of the infamous Lapsus$ 
 The teen responsible was also linked to a series of extortion attacks on Nvidia, Uber, BT and EE.
 
 In June this year, it was revealed that scammers had registered a number of fake sites falsely claiming to offer early access to GTA 6 in return for crypto payments.
-
-### [Pentagon elevates AI as a ‘fundamental requirement’ for cybersecurity staff training](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc3pJdmFiSi1ib0tuclBfdGNwdjE2TGI2TkZmUFczV1FDLXNMYkV3eS1icE80UjBoVzVPMmNDVVN3SEp6R01iUHBOd2dkWC1HbTNpenA4NjRUNFFGNVJMSl83NnlnTTl4bjF0emM3TG9oSi1PR25GTFptZHI4RHdTbEVQdkQwckFMTGg0?oc=5)
-2026-11-17 · Google News: WWT · WWT
 
 ### [Strengthening NATO and allied cyber defenses with AI](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai)
 2026-11-17 · OpenAI Blog
