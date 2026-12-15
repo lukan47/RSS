@@ -1066,6 +1066,27 @@ def _is_transient(error: str) -> bool:
     return error in ("timeout", "connection") or (error.startswith("HTTP ") and int(error[5:]) in _TRANSIENT_HTTP)
 
 
+_NON_TEXT_TYPES = {"application/pdf", "application/zip", "application/x-zip-compressed", "application/gzip", "application/x-gzip"}
+_TAG_OR_ENTITY_RX = re.compile(r"</?[a-zA-Z!][^>]*>|&(?:#\d+|#x[0-9a-fA-F]+|[a-zA-Z]{2,8});")
+
+
+def _looks_binary(text: str) -> bool:
+    """True for text that is really a file (video, image, archive...) decoded as characters."""
+    head = text[:4000]
+    if not head:
+        return False
+    bad = sum(1 for c in head if (ord(c) < 32 and c not in "\n\r\t") or c == "�")
+    return "\x00" in head or bad / len(head) > 0.02
+
+
+def _clean_context(context: str) -> str:
+    """A stored summary as plain text: tags and entities removed, whitespace collapsed, feed footers dropped."""
+    if not context or not _TAG_OR_ENTITY_RX.search(context):
+        return context
+    text = " ".join(_fragment_to_text(context).split())
+    return re.sub(r"\s*More RSS Feeds:.*$", "", text, flags=re.I).strip()
+
+
 def fetch_page_text(url: str, timeout: int = 15) -> tuple[str, str]:
     """Download an article page. Returns (text, error); error is '' on success.
 
@@ -1082,9 +1103,15 @@ def fetch_page_text(url: str, timeout: int = 15) -> tuple[str, str]:
                 "Accept-Language": "en-US,en;q=0.9",
             })
             with urlopen(req, timeout=timeout) as resp:
+                ctype = resp.headers.get_content_type()
+                if ctype.split("/")[0] in ("video", "audio", "image", "font") or ctype in _NON_TEXT_TYPES:
+                    return "", "not a web page"
                 charset = resp.headers.get_content_charset() or "utf-8"
                 raw = resp.read(3_000_000)
-            text = _html_to_text(raw.decode(charset, errors="replace"))
+            decoded = raw.decode(charset, errors="replace")
+            if _looks_binary(decoded):
+                return "", "not a web page"
+            text = _html_to_text(decoded)
             if len(text) < MIN_FULLTEXT_CHARS:
                 return "", "thin"
             return text[:FULLTEXT_MAX_CHARS], ""
@@ -1254,6 +1281,10 @@ def attach_full_text(articles: list[dict]) -> int:
     Returns the number of texts obtained this run.
     """
     cache = load_fulltext_cache()
+    for entry in cache.values():   # a video or other file that an older run saved as "text": blank it, and do not retry
+        if entry.get("text") and _looks_binary(entry["text"]):
+            entry.update(text="", error="not a web page", attempts=FULLTEXT_MAX_ATTEMPTS)
+            entry.pop("source", None)
     LAST_TEXT_ERRORS.clear()
     pending = [
         a for a in articles
@@ -4527,6 +4558,7 @@ def main() -> None:
     if LAST_TEXT_ERRORS:
         print("  Text download problems this run: " + ", ".join(f"{k} x{v}" for k, v in LAST_TEXT_ERRORS.most_common()), file=sys.stderr)
     for entry in entries:
+        entry["context"] = _clean_context(entry.get("context", ""))
         if not entry.get("context"):
             entry["context"] = extract_context(entry)
         if entry.get("podcast") and entry.get("text_source") == "transcript":
@@ -4701,6 +4733,7 @@ def retry_text() -> None:
 
     obtained = attach_full_text(entries)
     for entry in entries:
+        entry["context"] = _clean_context(entry.get("context", ""))
         if not entry.get("context"):
             entry["context"] = extract_context(entry)
         if entry.get("podcast") and entry.get("text_source") == "transcript":
