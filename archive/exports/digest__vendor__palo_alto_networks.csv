@@ -1,4 +1,92 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+833d7defc3be,833d7defc3be,2026-12-14 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; Data Security Posture Management; Endpoint Security,Article,Booba Project: A New Extortion Group Targeting Healthcare,https://unit42.paloaltonetworks.com/booba-project-extortion/,"Unlike threat actors that avoid critical care targets, Booba Project aggressively exploits resource-constrained clinical IT environments, third-party billing portals and...","Introduction
+
+Unit 42 is tracking an emerging cybercriminal cluster designated CL-CRI-1316. The threat group behind this cluster operates publicly under the aliases Booba Project, Booba Team or Booba. First observed in mid-2026, this financially motivated group specializes in double-extortion ransomware. It has rapidly gained notoriety for an aggressive operational tempo, surging from only a handful of victims in the summer to nearly 100 claimed compromises by December 2026. The group has shown no restraint when targeting critical public infrastructure. In fact, healthcare organizations have been the group’s most common target.
+
+Background
+
+Booba Project was first observed on a Tor data-leak site in late June 2026. However, forensic disclosures from a listed victim indicate that initial network intrusions began as early as May 28, 2026. This early timeline is derived from public regulatory breach notifications filed by affected organizations rather than closed-source telemetry.
+
+While activity was relatively quiet in August and September, the group ramped up significantly in October 2026. As of Dec. 9, 2026, Booba Project had 95 victims actively listed on its data-leak site, while broader threat intelligence trackers (such as SOCRadar) counted 114 cumulative claimed victims by Dec. 9, 2026.
+
+These victim counts reflect public dark-web leak-site tallies aggregated by external researchers. Unit 42 monitors ransomware and extortion trends across these public disclosures and enriches them with proprietary telemetry as investigations warrant.
+
+This group does not appear to be using ransomware-as-a-service (RaaS) operations at this time. Researchers have found no public affiliate recruitment posts, dark web forum presence or Telegram channels tied to the group, suggesting a private, invite-only network. No indicators link them to a nation-state; they appear to operate strictly as a cybercriminal enterprise.
+
+Like many cybercriminal groups, the Booba Project engages in double extortion by exfiltrating sensitive data prior to deploying its encryptor. The group then threatens to publish the stolen files on its Tor leak site if victims do not pay.
+
+The ransom note (booba.txt) uses polite, service-oriented language rather than overt threats, signing off as ""The Booba Team"" and framing themselves as a firm ""specializing in data decryption services."" Figure 1 below demonstrates the top industry targets for the Booba Project group.
+
+Why It Matters
+
+The group primarily targets organizations in the United States (accounting for roughly 70% of geographically identified victims), with additional victims reported (in order of prevalence) in Canada, Switzerland, France, Germany, Mexico, the UK, Russian Federation, Spain and the Netherlands.
+
+Booba Project has demonstrated a willingness to hit critical services and public-sector entities with smaller security budgets:
+
+Healthcare: Roughly 30% of claimed targets are medical groups, hospitals and senior-care providers
+
+Local government and utilities: Over a dozen municipal and county bodies have been targeted. In late November 2026, ThreatDown reported an incident where Booba ransomware spread from a U.S. water treatment plant into a connected local government network, highlighting severe IT/OT (Information Technology / Operational Technology) network segmentation gaps
+
+Education and legal: Several school districts, a public university and law firms have also been listed on their leak site
+
+For healthcare organizations, tracking Booba Project is critical because the sector is the group’s single largest target. Unlike threat actors that avoid critical care targets, Booba Project aggressively exploits resource-constrained clinical IT environments, third-party billing portals and unsegmented networks to halt operations and exfiltrate hundreds of gigabytes of protected health information (PHI). Their double extortion model could trigger mandatory Health Insurance Portability and Accountability Act of 1996 (HIPAA) breach notifications and regulatory scrutiny, even when a ransom is paid.
+
+Technical Profile
+
+Because the group is relatively new, public malware repositories and frameworks like MITRE ATT&CK have limited formal documentation on their custom tooling. However, incident responders have identified the following patterns:
+
+Initial access and lateral movement typically rely on compromised credentials (obtained from infostealer logs), exposed Remote Desktop Protocol (RDP) instances or compromised VPN access. Once inside, operators use RDP and Windows Management Instrumentation (WMI) for lateral movement.
+
+Encrypted files are appended with the [.booba] extension, accompanied by a [booba.txt] ransom note. While primarily observed on Windows environments, a Linux variant has also been reported.
+
+There is currently no free public decryptor available for Booba ransomware. Defense and recovery rely on strict IT/OT network segmentation, revoking exposed session tokens/credentials and restoring from immutable, offline backups.
+
+Real World Attacks
+
+The following anonymized profiles are illustrative case studies synthesized from public regulatory filings, organizational disclosures and threat intelligence reporting.
+
+Multi-Specialty Medical Group
+
+A multi-specialty medical group incident reportedly occurred between September and October 2026. This case illustrates the operational vulnerabilities common to outpatient practices managing scheduling, intake, billing and electronic health records (EHR) without enterprise-grade security budgets.
+
+Incident Timeline:
+
+Day 0: Suspicious network activity detected
+
+Day 18: Forensics confirm unauthorized access to treatment codes, billing and insurance records
+
+Day 48 (~7 weeks): Regulatory breach notices filed and patient notifications initiated
+
+Day 53: Threat actor publicly lists the organization on its leak site (claiming >100 GB stolen)
+
+Even though this medical group contained the intrusion and initiated regulatory disclosures before the public leak post, double extortion meant the threat of data publication, including mandatory breach notifications, remained regardless of system recovery.
+
+Academic Medical/Health Sciences Center
+
+In fall 2026, Booba Project reportedly targeted a U.S. medical school, claiming to have exfiltrated hundreds of gigabytes of data. The organization confirmed that affected systems were restored while clinical patient care across its health system remained completely uninterrupted.
+
+In this case, network segmentation protected the clinical care delivery. By isolating administrative, academic and practice-management environments from core clinical care networks, a localized breach can be contained and prevented from becoming a hospital-wide clinical shutdown.
+
+Conclusion
+
+Booba Project’s rapid rise — and its heavy focus on healthcare and public infrastructure — underscores that smaller budgets and complex, interconnected clinical networks are prime targets for modern double-extortion ransomware operators. Because no free public decryptor exists, reactive recovery is no longer sufficient.
+
+To protect patient care delivery and reduce regulatory exposure, healthcare leadership should prioritize four immediate actions:
+
+Enforce clinical vs. administrative segmentation: Confirm that firewall boundaries strictly isolate clinical care systems and medical devices from administrative, academic and third-party billing networks.
+
+Audit and harden remote access and identity controls: Require phishing-resistant Multi-Factor Authentication (MFA) across all VPNs and vendor portals, eliminate public-facing RDP and actively monitor threat feeds for exposed corporate credentials.
+
+Validate offline, immutable backups: Confirm that backups covering both Windows and Linux infrastructure are isolated from network credentials and have undergone recent test restorations.
+
+Review breach notification playbooks: Align internal compliance, legal, and communications teams on an actionable workflow to issue required regulatory and patient disclosures within statutory deadlines.
+
+By treating segmentation, credential hygiene and breach readiness as continuous operational priorities rather than post-incident tasks, healthcare organizations can protect both patient safety and institutional trust against emerging ransomware threats.
+
+Consider engaging our team of cybersecurity professionals to assist with these proactive steps and others through a Unit 42 Ransomware Readiness Assessment.
+
+Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions."
+25cc7bf7e6d6,25cc7bf7e6d6,2026-12-14 07:53 UTC,General Security News,Palo Alto Networks,Google News: Trellix,Endpoint Security,Article,Top 10 Palo Alto Cortex XDR Alternatives (XDR Platforms) in 2027,https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwS0hwaXhXRGZ4RmcyMEt3Q0JFNFJZalpHd2IwY1kzYllYOU1CZFJoOFJpdjVqS0owZ0hjck9WTUZCOFZ4enZrbWhYQllXRnVmbVhoMEY4R0VBVzV6ZHNuUGNXV3pLYWli0gFoQVVfeXFMUDBLSHBpeFdEZnhGZzIwS3dDQkU0UllqWkd3YjBjWTNiWVg5TUJkUmg4Uml2NWpLSjBnSGNyT1ZNRkI4Vnh6dmttaFhCWVdGdWZtWGgwRjhHRUFXNXpkc25QY1dXekthaWI?oc=5,,
 874f31971614,747ae08aa600,2026-12-11 18:38 UTC,Vulnerabilities & Patching,Palo Alto Networks,Palo Alto Unit 42,Vulnerability Management; Endpoint Security; Server & Workload Protection,Article,"NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/,The vulnerability requires only that a remote attacker send a crafted HTTP GET request to execute arbitrary code on a vulnerable server,"Executive Summary
 
 Microsoft disclosed and provided a patch for CVE-2026-142748 on Dec. 8, 2026. This is an unauthenticated remote code execution vulnerability in .NET Framework 3.5, 4.6.2–4.7.2, 4.8, and 4.8.1 across supported Windows 10 (1607, 1809, 21H2, 22H2), Windows 11 (23H2–26H2) and Windows Server 2016–2025 systems.
@@ -626,63 +714,6 @@ Healthcare security teams can use Cortex XSIAM and Cortex AgentiX to correlate t
 Medical IoT Security and Zero Trust Network Security isolate exposed devices and third-party vendor pathways, while AI Runtime Security inspects inputs and governs agent permissions across diagnostic and billing workflows. Paired with real-time threat intelligence from Unit 42, defenders can shift from chasing alerts to protecting patient safety before care is disrupted.
 
 Unit 42 Threat Intel Services are designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions."
-8e9ebf587bd3,8e9ebf587bd3,2026-12-09 08:27 UTC,General Security News,Palo Alto Networks,CSO Online,Network Security,Article,Palo Alto Networks again bets on ‘platformization’ — this time to tame AI risks,https://www.csoonline.com/article/4258227/palo-alto-networks-again-bets-on-platformization-this-time-to-tame-ai-risks.html,"Enterprise security is impossible without a tight integration between these, a reality underlined by the arrival of AI as both a threat and a layer of defense","If you’re the CEO of a big cybersecurity company, these are exciting times. Encouraged by high stock prices, a handful of big players are suddenly using M&A to get bigger, and quickly. As the deals grow in number, what began as a feature arms race is starting to resemble a once-in-a-generation technological land grab.
-
-At the center of this vortex is Palo Alto Networks, a vendor still best known for its next-generation firewalling and network security. But after a recent acquisition spree topped by the $21.1 billion eventually paid for CyberArk earlier this year, that company is fast disappearing and something more imposing is emerging in its place.
-
-Palo Alto Networks’ stated mission is “platformization,” an awkward nominalization the company has adopted with zeal. As the company’s website defines the term: “Cybersecurity platformization consolidates multiple tools and processes into a unified platform, moving from isolated solutions to a centralized ecosystem that offers comprehensive protection.”
-
-This replays the perennial all-in-one versus best-of-breed debate but ups the ante. Enterprises have long embraced both approaches, using integrated platforms as core consoles supplemented by specialist tools. Everyone understands this is a trade-off between simpler management and software sprawl, but they do it for a reason — dedicated tools offer the latest capabilities that all-in-one platforms often lack.
-
-Palo Alto Networks argues that the dial has moved. Protecting environments fragmented across multiple tools and data siloes is obsolete and dangerous. It’s not the tools themselves that are the problem but the data, policy engines, and sensors that underpin them. Enterprise security is impossible without a tight integration between these, a reality underlined by the arrival of AI as both a threat and a layer of defense.
-
-Russian doll
-
-To make platformization a reality, Palo Alto Networks set out to build a bigger platform. This explains the recent surge in M&A, which in addition to CyberArk has seen the company splash $3.35 billion for Chronosphere, $4.5 billion for Applied Compute (pending), in addition to a long series of smaller acquisitions.
-
-It already had network security (Strata), cloud and SASE (Prisma), and security operations (Cortex), to which this recent wave added AI runtime security and CyberArk’s identity security (Idira). This has created an assembly line of technologies requiring integration, the danger being that what you end up with is less a platform than an impressive collection of capabilities, each with its own history and codebase. Is this really solving tool sprawl or building a chimera of parts?
-
-According to Palo Alto Networks’ EMEA CSO Scott McKinnon, platformization should be seen a logical response to modern cyberattacks. Typically, these breach multiple systems at different points across the enterprise. Detecting this with independent systems is like wrestling an octopus. The only hope is to build one platform that can connect events to create a bigger picture.
-
-“I don’t think anyone set out to have a fragmented toolset. What we help customers to do is to bring together different capabilities into a consistent operational model. That’s what platformization is about,” says McKinnon. No need to stitch tools together; that job is done by Palo Alto Networks.
-
-“To be clear, we’re not suggesting that all customers just have one platform from Palo Alto Networks. What we’re saying is that they don’t need to have on average 83 tools from 29 vendors, which is what we found in one survey. No customer I’ve spoken to wants to continually add security tools,” he says.
-
-Equally, integration is where platformization risks becoming a Russian doll. McKinnon mentions certificate lifecycle management company Venafi, which Palo Alto Networks acquired as part of CyberArk. “Within five weeks, we had built the Venafi capability into the Strata [network security] platform,” he says. This sounds impressive but CyberArk only acquired Venafi in 2024, which means that it has effectively been integrated twice within barely two years — once by CyberArk, and a second time by Palo Alto Networks.
-
-McKinnon believes that AI has brought the argument for platformization into focus by creating demand for new machine capabilities that must be integrated from the outset. That’s why Palo Alto Networks has spent heavily on AI. “We acquired Portkey to be an AI governance and control plane, Koi Security to look after the agentic endpoint problem, and Protect AI to do red teaming,” he says.
-
-AI, in fact, might be where platformization plays its strongest card. In 2024, the company announced Precision AI, a unified AI engine that operates across Strata, Prisma, Cortex, and Idira to automate threat prevention, SOC investigation, and AI governance. “AI is going the way of cybersecurity 15 years ago but doing it in 15 months,” says McKinnon. AI doesn’t solve every integration problem, McKinnon adds, but it does make it easier to connect disparate data repositories to one another without the need to write complex, deterministic code.
-
-Walled garden
-
-With platformization on the march, it could also be argued that what customers would benefit from is not yet more walled gardens that echo what happened to enterprise applications (Microsoft, Oracle, SAP) a generation ago, but platforms that can integrate third-party tools and innovation.
-
-“The platformization pitch sounds great in a slide deck. One vendor, one console. But I’ve watched teams go all-in on a single platform and then discover that the platform’s weakest module is now their entire defense in that domain,” says Timur Rakhmatullin, senior software engineer at Softline Solutions.
-
-No matter how comprehensive, this is where all-in-one platforms will always have gaps. “If you’re in financial services and your regulatory requirements around data loss prevention are very specific, you probably don’t want the bundled data loss prevention module. You want the specialist tool,” says Rakhmatullin. “The answer is to pick a platform for the core — network, endpoint, identity — and plug in best-of-breed for the domains where your risk profile demands it.”
-
-Unfortunately, business incentives push platforms away from this even though companies such as Palo Alto Networks and rival CrowdStrike talk up developer frameworks, third-party marketplaces, and extensibility through APIs. This is where the idea of an all-in-one platform can start looking like a form of dependency.
-
-“Palo Alto is right about the problem. Siloed security tools make defenders’ jobs harder. Where I disagree is the conclusion that the only fix is buying everything from one vendor,” comments Chuck Doerr, co-founder and CIO of secure enterprise browser company Here.
-
-“We work with global banks whose security stacks are built largely on one major vendor’s products. To defend against one specific browser-borne attack, the bank still needs six separate configurations owned by the messaging, network, endpoint, identity, and security operations teams,” Doerr says. “Every product might have the same brand, but they’re still different products stitched together. Consolidating vendors doesn’t remove the seams. Sometimes it just moves them inside one company, where the customer can’t see them.”
-
-Doerr cites the example of the US Army’s Next Generation Command and Control (NGC2) modernization program, which specifically set out to avoid becoming over-dependent on a single vendor. “This is built on a common data foundation with a modular, open approach so suppliers can be swapped out. They’ve made a deliberate choice against lock-in.”
-
-One platform or one invoice?
-
-In Doerr’s view, what matters is to examine the level of integration you’re getting in return for using one platform.
-
-“Does one policy apply across the acquired products, or do you set rules in each one? Does an event in one product show up as context in the others, or does it arrive as a separate alert? When a new attack technique appears, how many teams and consoles does it take to respond? If the answer is still several, you’ve bought separate tools under one contract,” says Doerr. “If the strategy is to close them off so customers have to buy the rest of the suite, that’s not integration. That’s lock-in.”
-
-The sentiment is echoed by Joe Partlow, CTO of AI SecOps company ReliaQuest, who warns against thinking that new AI capabilities are a killer argument in favor of the all-in-one approach.
-
-“Many vendors are now taking advantage of the AI argument to further extend their lock-in, pressuring customers into using their proprietary AI — and presenting them with a token bill that they have no control over at the end of the month,” he says, adding that AI is simply too new and fast-moving to make judgments about whether one company’s platform will be the best choice in this domain.
-
-It could be that while AI is forcing the consolidation of general capabilities into big platforms, this won’t hold true for AI itself. Here, the best-of-breed tools will still have an edge. You can platformize some things, but not everything.
-
-“There has never been one platform to rule them all in security, and there won’t ever be,” says Partlow."
 a0d19c0e9093,a0d19c0e9093,2026-12-07 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,AI Security,Article,Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference,https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/,"Both projects address security problems that are becoming increasingly relevant as enterprises adopt foundation models, AI agents, model-based evaluation and reinforcement learning","Executive Summary
 
 Two original AI security research projects from Palo Alto Networks, Logit-Gap Steering and AdvJudge-Zero, have been accepted to the NeurIPS 2026 main conference track.
@@ -3549,482 +3580,3 @@ The Unit 42 Compromise Assessment can help you proactively search for historical
 Contact Us
 
 If you are experiencing an active breach or think you may have been impacted by a cybersecurity incident, contact Unit 42 to connect with a team member. The Unit 42 incident response team is available 24/7/365. If you have cyber insurance or legal counsel, you can request Unit 42 by name. You can also take preventative steps by requesting a Proactive Assessment and putting our team on speed dial with a Unit 42 Retainer."
-225c72cc513c,225c72cc513c,2026-11-16 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; Data Security Posture Management; Endpoint Security; Network Security,Article,QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments,https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/,"The defining signature of the threat actor behind the activity is the targeting of government entities, combined with the use of advanced custom payloads that are designed for...","Executive Summary
-
-Unit 42 has uncovered a multi-stage cyberespionage campaign that has been targeting Southeast Asian government entities since at least July 2025. We track this activity as TGR-STA-0049 (also tracked as REF7707, Earth Alux, Ink Dragon). The defining signature of the threat actor behind the activity is the targeting of government entities, combined with the use of advanced custom payloads that are designed for high-stealth intelligence collection operations, with an emphasis on evading security detection tools.
-
-The campaign we investigated demonstrates high operational stealth and novel tool sets.
-
-Activity associated with this group previously included deploying Squidoor (AKA FINALDRAFT) – an advanced backdoor used against high-value global targets since 2023.
-
-Recently, activity associated with this group has included expanded tradecraft. Associated activity that we observed included deploying two previously undocumented custom remote access Trojans (RATs): PerfectPioneer RAT (spotted in July 2025) and its modular successor, KUKURAT (deployed in March 2026).
-
-Over a nine-month period, we observed the attackers behind the activity consistently refining their capabilities to meet evolving operational needs. This campaign’s tradecraft features three particularly advanced capabilities:
-
-Covert HTTP/3 (QUIC) C2 communications: An early adoption of HTTP/3 over UDP, providing a highly efficient command and control channel that may bypass traditional TCP-optimized deep packet inspection.
-
-An operational safety switch: PerfectPioneer RAT features a built-in validation engine that actively blocks remote operators from executing noisy or destructive commands that could trigger environment security alerts.
-
-Multi-vector heuristic camouflage: KUKURAT employs a custom spoofing engine that generates synthetic, benign-looking network, registry and file activity. By manipulating the behavioral baseline of the endpoint, it can successfully obscure indicators of compromise within a vast volume of artificial noise.
-
-We provide a comprehensive technical breakdown of these unique malware families, the group’s evolving techniques, tactics and procedures (TTPs) and the highly targeted data exfiltration observed in this campaign.
-
-Cortex AgentiX Agentic Assistant streamlined our investigation.
-
-Palo Alto Networks customers are better protected from the threats described in this article through the following products and services:
-
-Advanced WildFire
-
-Advanced URL Filtering, Advanced DNS Security and Advanced IP Defense
-
-Cortex XDR and XSIAM
-
-Idira Endpoint Privilege Manager (EPM)
-
-Idira Privileged Access Management (PAM)
-
-Idira Secure Infrastructure Access (SIA)
-
-Organizations can access tailored adversary intelligence, direct analyst consultations, and specialized exposure tracking through Unit 42 Threat Intel Services and its Deep and Dark Web Service.
-
-If you think you might have been compromised or have an urgent matter, contact the Unit 42 Incident Response team.
-
-Related Unit 42 Topics
-
-Remote Access Trojan (RAT), Cyberespionage, Command and Control (C2)
-
-Background on TGR-STA-0049
-
-TGR-STA-0049 has been active since at least March 2023. It primarily targets high-value sectors, including government organizations across Southeast Asia, South America and Europe. The targeting of strategic entities for data collection and exfiltration, combined with advanced stealth practices and long-term persistence, are characteristic of cyberespionage operations.
-
-In previous campaigns, this group deployed Squidoor, a backdoor targeting Windows and Linux systems. As the group expanded its operations, it continued to integrate new tools and malware variants into its tool set. In their most recent campaign, dating back to mid-2025, the attackers introduced two previously undocumented, advanced malware families designed for stealth, data collection and exfiltration: PerfectPioneer RAT and KUKURAT. As this campaign progressed into early 2026, the threat actor began transitioning their infrastructure from PerfectPioneer to the new KUKURAT, which has been observed in the wild since March 2026.
-
-We uncovered six distinct variants of PerfectPioneer RAT that the group tracks as:
-
-newhttp3
-
-PerfectRat
-
-Pioneer
-
-RatAAkk-tt
-
-rat_http3_ls
-
-rat_http3_cc
-
-All six variants have evolved iteratively since at least July 2025, exhibiting rapid, adaptive development cycles. Our analysis focuses on newhttp3 as a representative example.
-
-Operational Overview and Infrastructure
-
-We examine the TTPs observed in this recent TGR-STA-0049 campaign, and map the full operational lifecycle, including:
-
-Initial infection vectors
-
-Adopting HTTP/3 as a communication protocol
-
-Credential harvesting and data exfiltration methodologies
-
-We also provide a deep dive into the underlying architecture and specialized capabilities of the PerfectPioneer RAT and KUKURAT malware families, focusing on:
-
-A structural comparison of different PerfectPioneer RAT variants across the development lifecycle.
-
-PerfectPioneer RAT’s unique isDangerousCommand fool-proofing mechanism that prevents the malware operator from executing forensics-heavy or destructive commands.
-
-KUKURAT's extensive modular framework.
-
-KUKURAT’s integration of automated heuristic camouflage engines.
-
-Infection Vectors
-
-The attackers behind this activity leverage a dual-track infection strategy to establish and maintain a foothold inside targeted organizations through a combination of server exploitation and phishing.
-
-Server exploitation is the primary infection vector observed in this campaign — such as the exploitation of vulnerable, unpatched Microsoft Exchange servers and web servers to deploy web shells. We observed a mix of custom and publicly available web shells, including variations of ASPXSpy, Godzilla, Bysunue.aspx and Suo5. This tooling is consistent with the actor's past campaigns.
-
-Figure 1 shows the execution of the PerfectPioneer RAT from a web shell, and how attackers use it to execute initial reconnaissance commands on the infected server.
-
-Our investigation revealed that the threat actor employed phishing tactics as a secondary infection vector, leveraging decoy PDFs and lookalike domains to manipulate users into compromising their hosts. The use of tailored infrastructure and industry-specific decoys demonstrates a highly targeted strategy designed to maximize deception within high-priority sectors.
-
-HTTP/3 Adoption
-
-Both PerfectPioneer RAT and KUKURAT use HTTP/3 as the primary method for communicating with C2 infrastructure. While the adoption of HTTP/3 is rare across the broader malware landscape, its deployment in this campaign reflects an emerging trend among advanced threat actors. The deployment of HTTP/3 provides:
-
-A secure and fast communication channel: HTTP/3 uses the QUIC transport protocol running over UDP.
-
-An effective defense evasion mechanism: Because HTTP/3 uses UDP, enterprise network defenses cannot perform passive TLS interception without breaking the underlying connection. Some corporate firewalls and traditional IDS/IPS engines are not updated to inspect UDP traffic with the same level of scrutiny as standard TCP traffic. When legacy security policies are not optimized exclusively for TCP-based web channels, outbound UDP port 443 communications frequently bypass deep packet inspection entirely – potentially allowing malicious QUIC traffic to flow unhindered.
-
-PerfectPioneer RAT: Deep Dive
-
-Since at least July 2025, the group associated with this activity has deployed PerfectPioneer RAT, a custom Go-based malware family. We examine the RAT's execution methods on infected hosts and explore the architecture and behavior of a representative variant. Our structural comparison of six distinct iterations illustrates the adversary's active development pipeline.
-
-Loaders and Execution
-
-In addition to being dropped to disk as an executable, we observed the execution of PerfectPioneer RAT via three methods across compromised networks: DLL side-loading, decoy installers and phishing. This tactical versatility underscores the threat actor’s operational agility, optimizing target deception and defense evasion across varied environments.
-
-DLL side-loading: The attackers dropped a legitimate, benign executable that they had structurally modified to contain XOR-encrypted shellcode embedded with the PerfectPioneer RAT payload. A malicious loader DLL accompanies this altered binary. Upon execution, the modified legitimate application loads the side-loaded DLL, which reads, decrypts and executes the shellcode from the tampered host executable. The shellcode then deploys the payload in memory.
-
-Decoy installers: The actor used decoy software installers to drop to disk and execute the PerfectPioneer RAT background agent, while running a seemingly normal application setup wizard. In one case, we found that a decoy software installer wrote to disk and executed a GlobalProtect installer. This legitimate Palo Alto Networks secure remote access product was used as a cover, while an executable of PerfectPioneer RAT was written to disk and executed in the background.
-
-Phishing: Unsuspecting targets downloaded several malware samples from domains masquerading as official government websites. To evade detection and deceive victims, these executable files are disguised as PDF files, displaying a PDF icon. When the victim attempts to open the PDF file, they actually click on the malware which launches a decoy PDF document to maintain the illusion of legitimacy while the malware runs in the background.
-
-Figure 2 shows one of the decoy PDF documents used by the threat actor, impersonating a 2025 official document from the Union Election Commission of the Republic of the Union of Myanmar.
-
-The newhttp3 Variant
-
-Our deep dive focuses primarily on a variant that the author labeled newhttp3, as revealed in one of the recovered project paths: D:/proj/http3/newhttp3/agent/. We selected this sample for deeper technical evaluation because it represents the most feature-complete variant.
-
-Commands and Capabilities
-
-The newhttp3 variant contains an expansive array of commands that potentially grant the remote operator total control over the compromised endpoint. These capabilities are natively compiled into the Go binary, unlike the dynamic modules architecture later introduced in KUKURAT.
-
-newhttp3 includes a diverse suite of capabilities for comprehensive data harvesting, host control and resource management, which can be structurally grouped into the following functional categories:
-
-File operations
-
-List, upload, download, delete: Full file system access
-
-Chunked transfers: Large files are transferred in chunks with progress tracking
-
-Temporary files management: Open file handles are tracked and periodically cleaned up
-
-Shell execution
-
-Command execution capabilities
-
-Process management
-
-List/kill/start processes
-
-COM-based process creation: Alternative execution path via COM objects
-
-Code injection using the classic VirtualAllocEx, WriteProcessMemory and CreateRemoteThread techniques
-
-Keylogging
-
-SOCKS5 proxy
-
-Screenshot capture
-
-Window enumeration and manipulation
-
-Resource monitoring
-
-We provide the full list of commands in Appendix A: Analysis of Additional PerfectPioneer RAT Features.
-
-Architecture and Communication
-
-The newhttp3 variant’s communication framework appears to be designed with a focus on both network evasion and operational stability. Rather than relying on a single communication channel, the malware blends stealthy network protocols with automated routines aimed at maintaining steady connectivity and managing host resource overhead.
-
-PerfectPioneer RAT relies on HTTP/3 as its primary C2 communication mechanism, automatically falling back to HTTP/2 in the event of connection failure.
-
-The agent interacts with the C2 infrastructure via four principal endpoints, as detailed in Table 1. The URL endpoints used by PerfectPioneer RAT overlap with those used later by KUKURAT, representing another key artifact connecting the two families to a common development pipeline.
-
-URL Endpoint
-
-Usage
-
-/agent/register
-
-Register a new agent
-
-/agent/heartbeat
-
-Send heartbeat to C2
-
-/agent/tasks
-
-Get tasks from C2
-
-/agent/result
-
-Send task execution result
-
-Table 1. URL endpoints used by PerfectPioneer RAT newhttp3 variant.
-
-Self-Healing Connection Architecture
-
-PerfectPioneer RAT implements three highly specific automated routines. These are designed to maintain stable connections and manage system overhead, to minimize its forensic footprint and maintain a low profile.
-
-Reconnection routine: This routine ensures the connection to the C2 remains active by tracking an internal variable named connected. If the connected variable is toggled to false by either the heartbeat or command polling routines due to a network disruption, the reconnection routine immediately steps in. It cancels the active heartbeat and command polling loops, then forces a clean re-registration workflow with the C2 server in an attempt to forcefully reset the connection state.
-
-Cleanup routine: Designed to limit the malware's forensic footprint on disk and prevent excessive consumption of host memory, this routine achieves its goals via two automated methods:
-
-Cleanup temporary files: Continuously tracks and deletes all temporary files created during operation. This minimizes the creation of persistent artifacts on disk and shortens the window of opportunity for endpoint detection tools or forensic analysts to recover cached operational data from the file system.
-
-Cleanup memory usage: Monitors the active memory footprint of the RAT. If memory usage exceeds 100 MB, it explicitly forces Go’s runtime garbage collection cycle to aggressively purge unallocated memory. Keeping the process memory footprint low reduces the likelihood of triggering suspicion due to high CPU usage.
-
-Resource monitoring routine: This routine tracks client-side CPU and memory utilization on behalf of the operator. It captures a performance snapshot every 30 seconds, which the remote operator can later retrieve via a specific command to monitor host machine overhead.
-
-Comparison of PerfectPioneer RAT Variants
-
-We identified six distinct variants of PerfectPioneer RAT. Comparing these provides a unique window into the group’s active development cycle and illustrates how they adapt their code to meet specific operational constraints.
-
-While the underlying codebase is very similar across variants, we observed differences in communication protocols and functional features. The compilation timestamps across all analyzed samples were either systematically modified or completely omitted, which prevents the reconstruction of a definitive chronological development timeline.
-
-The specific feature combinations vary across the variants. Certain iterations maintain a lightweight footprint and are feature-sparse, whereas other variants have a broader suite of credential harvesting, process manipulation and network tunneling utilities.
-
-The six variants that we recovered are distinguished by their compiled project paths:
-
-D:/proj/RatAAkk-tt/agent/
-
-D:/proj/PerfectRat/agent/
-
-D:/proj/http3/newhttp3/agent/
-
-D:/proj/http3/rat_http3_ls/agent/
-
-D:/proj/http3/Pioneer/
-
-D:/proj/http3/rat_http3_cc/
-
-A detailed feature comparison of each variant is provided in Appendix A: PerfectPioneer RAT Variants Comparison.
-
-The isDangerousCommand Foolproof Mechanism
-
-isDangerousCommand is one of the most notable and unprecedented features uncovered during our analysis. It is implemented in two specific variants that the author named Pioneer and rat_http3_cc.
-
-Before executing any incoming command from the C2, the isDangerousCommand routine cross-references the instruction against a list of hard-coded commands. If it finds a match, the command is blocked entirely. The blocklist includes administrative commands that would be highly destructive or forensics-heavy (noisy) if executed and which security tools could potentially monitor. The inclusion of this operational “safety switch” prevents the operators from making mistakes that could result in the activity being detected.
-
-Our analysis revealed that the hard-coded blocklist includes a mix of both Windows and Linux environment syntax, as Figure 3 shows.
-
-Because Go code can be cross-compiled for Windows and Linux from the same source code, the inclusion of Linux syntax strongly suggests that the threat actor was developing a parallel Linux variant. The full list of blocked commands can be found in Appendix A: Foolproof Mechanism Blocked Commands.
-
-KUKURAT: A Deep Dive into the Latest Modular Backdoor
-
-In March 2026, the threat actor introduced a new custom payload explicitly named KUKURAT into multiple networks that had already been compromised by PerfectPioneer RAT.
-
-Written in C++, we identified two variants of KUKURAT in the wild. While their core functionality is similar, the variants use different underlying network protocols to communicate with the C2: one variant leverages HTTP/2, the other uses HTTP/3.
-
-Unlike PerfectPioneer RAT, KUKURAT is a completely modular malware framework. Almost every post-exploitation capability is implemented as a separate DLL module loaded dynamically at runtime directly from the C2 server. KUKURAT’s code supports at least 12 distinct named modules.
-
-By pulling capabilities directly into memory only when needed, KUKURAT achieves a high level of evasiveness and adaptability. Because the static core binary contains no advanced feature code, it successfully evades standard binary scans, simplifies feature updates and prevents forensic analysts from recovering the underlying payloads.
-
-Registration and Heartbeat
-
-On startup, KUKURAT registers with its C2 infrastructure by connecting to a /register node and posting the following system information from the infected endpoint:
-
-Hostname
-
-Username and integrity level
-
-OS type and architecture
-
-Host IP address
-
-Agent instance ID (randomly generated at runtime)
-
-The C2 responds with initial runtime configuration for the agent.
-
-The JSON values below represent KUKURAT's default hard-coded configuration, featuring a session ID, various operation timeouts and the heuristic camouflage engine status.
-
-{ ""session_id"": ""<session_id>"", ""obfuscation"": { // Heuristic Camouflage ON/OFF ""network"": 0, ""registry"": 0, ""file"": 0 }, ""runtime_config"": { ""heartbeat_timeout_ms"": 300000, // Maximum wait time for heartbeat response ""command_result_timeout_ms"": 300000, // Maximum wait time for command result ""file_transfer_chunk_timeout_ms"": 300000, // Timeout per file transfer chunk ""file_transfer_max_retries"": 5, // Max retries for file transfers ""file_transfer_retry_delay_ms"": 300, // Delay between file transfer retries ""heartbeat_retry_before_rereg"": 1, // Failed heartbeats before full re-registration ""command_worker_threads"": 5, // Number of concurrent command execution threads ""module_exec_timeout_ms"": 600000 // Timeout for module execution calls } }
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-14
-
-15
-
-16
-
-17
-
-18
-
-{
-
-""session_id"": ""<session_id>"",
-
-""obfuscation"": { // Heuristic Camouflage ON/OFF
-
-""network"": 0,
-
-""registry"": 0,
-
-""file"": 0
-
-},
-
-""runtime_config"": {
-
-""heartbeat_timeout_ms"": 300000, // Maximum wait time for heartbeat response
-
-""command_result_timeout_ms"": 300000, // Maximum wait time for command result
-
-""file_transfer_chunk_timeout_ms"": 300000, // Timeout per file transfer chunk
-
-""file_transfer_max_retries"": 5, // Max retries for file transfers
-
-""file_transfer_retry_delay_ms"": 300, // Delay between file transfer retries
-
-""heartbeat_retry_before_rereg"": 1, // Failed heartbeats before full re-registration
-
-""command_worker_threads"": 5, // Number of concurrent command execution threads
-
-""module_exec_timeout_ms"": 600000 // Timeout for module execution calls
-
-}
-
-Periodically, the KUKURAT agent uses a /heartbeat node to communicate with the C2. This heartbeat lets the backend know the agent is alive and pulls any queued commands waiting for execution. The complete heartbeat JSON is available in Appendix B: KUKURAT Heartbeat JSON Structure.
-
-Capabilities and Supported Commands
-
-Due to its highly modular architecture, KUKURAT’s main binary lacks the embedded code required to perform post-exploitation activities. Instead, according to our analysis of the malware's underlying logic and compiled strings, the modules enable features related to data collection and exfiltration, command execution, reconnaissance and lateral movement.
-
-The modules provide the following capabilities:
-
-Screenshots and keylogging
-
-Host and port scanning
-
-Process management – listing processes, killing processes and process injection
-
-File management – uploading, downloading, listing, deleting and executing files
-
-Execution of native shell commands via cmd.exe and PowerShell
-
-Lateral movement via PsExec
-
-Server Message Block (SMB) credential brute-forcing
-
-SOCKS tunneling
-
-Local privilege elevation
-
-Execution of Beacon Object Files (BOF)
-
-Silent mode configuration
-
-KUKURAT’s modular framework facilitates the loading and execution of any arbitrary external module, even if it does not match a pre-existing command handler in the base code. This allows the threat actor to dynamically introduce new capabilities and adapt to shifting operational needs in real time.
-
-See Appendix B: KUKURAT Command Frame Architecture for the full list of KUKURAT commands.
-
-Figure 4 shows a snippet of the KUKURAT code that executes the screenshot module. KUKURAT verifies whether the module is loaded before executing it using the hard-coded parameter capture that is passed to the loaded module. If the loading of the module or the screenshot capture fails, an error message is sent back to the operator.
-
-Deployment of Separate KUKURAT Modules
-
-During our investigation, we observed the attackers using KUKURAT to deploy two additional executables named PsExecService.exe and SecurityGuard.exe. While we could not retrieve SecurityGuard.exe, we successfully recovered PsExecService.exe for analysis.
-
-According to the file's compiled program database (PDB) string, the attackers explicitly classify this binary as an external module of KUKURAT, despite it being compiled as a standalone executable rather than a DLL:
-
-d:\proj\KUKURAT\modules\MyPsExec-master\PsExecService\
-
-This tool is a custom remote execution service that appears may be partially based on the open-source MyPsExec GitHub project. Upon execution, PsExecService.exe registers itself as a local Windows service named PsExec and creates a named pipe called \\.\pipe\PSEXEC. The service natively supports four commands:
-
-Shell execution
-
-File uploading
-
-File downloading
-
-Directory listing
-
-To limit its forensic footprint, the service employs an internal self-destruct timer that automatically uninstalls the service and cleans up its artifacts after five minutes of inactivity.
-
-Spoofing Endpoint Activity: Heuristic Camouflage Engine
-
-KUKURAT introduces a unique heuristic camouflage engine capable of operating across three system axes: network, registry and files. The purpose of this engine is to generate dummy, legitimate-looking activity on the endpoint to camouflage the malware's actual operations. By mimicking normal operational behavior, the threat actor establishes a false baseline, which may significantly affect automated detection and other forensic efforts. The threat actor can toggle each method on or off via the C2 command set_obfuscation:
-
-Network noise generation: KUKURAT generates 10 decoy HTTP requests per operational cycle to randomly selected domains, pulled from a hard-coded list of 15 popular websites using randomly generated URL paths. This camouflages traffic, blending C2 communications into normal web noise.
-
-Registry manipulation mimicking browser activity: KUKURAT mimics legitimate Google Chrome browser behavior by writing random data to the registry path HKCU\Software\Google\Chrome\BrowserCrashRecovery, reading the data back, and then deleting the key. It then opens and enumerates the HKCU\Software\Google\Update\ClientState registry key. The purpose of this sequence is to make the agent's registry operation appear like Chrome crash recovery.
-
-File noise generation: The malware continuously creates temporary files with random names and randomized content inside the system %temp% directory, only to immediately delete them. This technique generates file system noise, masking the agent's file modifications.
-
-While certain elements of this evasion technique have been previously documented across various malware families, KUKURAT distinguishes itself through a highly unique design choice. It can coordinate heuristic camouflage across three separate vectors, while dynamically enabling or disabling each feature at runtime.
-
-The Watchdog Component
-
-In multiple incidents, attackers deployed KUKURAT alongside a separate watchdog executable that ensures the malware remains active.
-
-When KUKURAT’s main binary executes, it creates a dedicated thread to communicate with the companion watchdog component. KUKURAT writes its own active file path to a local named pipe called WINDOW_SEC_WATCHDOG, every three seconds. The companion watchdog process reads this path and pulls a heartbeat message every second. If 15 seconds pass without receiving a heartbeat, the watchdog assumes that KUKURAT has been terminated and automatically relaunches it using the cached file path.
-
-On one occasion, we observed the threat actor deploying this watchdog component into the C:\ProgramData\Cyvera\Ransomware\ directory path. This folder structure was historically associated with Cortex XDR, demonstrating the threat actor’s attempt to lower suspicion by hiding within security-product directory structures.
-
-Comparison of Variants
-
-The investigation identified two distinct variants of KUKURAT, leveraging HTTP/2 and HTTP/3 respectively for C2 communications. Aside from the difference in network transport protocols, the two variants are structurally almost identical except for a few noteworthy code developments that affect the malware's development adaptability and operational survivability:
-
-Command-handling architecture: In the HTTP/2 variant, the threat actor implemented a large, nested If-Else conditional chain inside a single command-handling function. All execution and module-loading logic is embedded directly within those conditions. The HTTP/3 variant demonstrates the transition to an array of function pointers that map to individual commands, creating a standalone function for each execution routine. This design shift enables the malware developers to add or remove capabilities on the fly more efficiently.
-
-Built-in exec bypass command: While KUKURAT is engineered to function as a completely modular malware framework that loads code dynamically, the HTTP/3 variant introduces an explicit, natively coded command called exec. This command enables the attacker to spawn a subprocess directly on the host endpoint via CreateProcessA and pipe the resulting terminal output back to the C2 backend. Because this command does not exist in the HTTP/2 variant, its inclusion suggests that the author sought to provide a built-in survival option: allowing operators to run system commands natively without needing to fetch an external module DLL from the staging server.
-
-Post-Exploitation and Network Propagation
-
-The following section details TTPs used throughout this campaign to move laterally across compromised enterprise networks, gather credentials, transition from Active Directory control to endpoint infection and exfiltrate sensitive data.
-
-Lateral Movement via Domain Log-on Scripts
-
-The threat actor’s most notable method for network propagation involves the manipulation of domain log-on scripts, a stealthy persistence mechanism used to execute code across the environment. In addition, they use well-known tools and remote management protocols such as PsExec, Windows Management Instrumentation (WMI) and Windows Remote Management (WinRM).
-
-After successfully compromising a Domain Controller, the attackers installed malicious log-on scripts. Consequently, whenever a legitimate user authenticated to the domain, the malicious script automatically executed on their local endpoint, triggering the download and execution of the KUKURAT malware.
-
-Figure 5 illustrates the execution of a malicious log-on script that downloads and executes the KUKURAT malware to the infected host, as shown in Cortex XDR.
-
-Figure 5. KUKURAT deployed via a malicious log-on script, as shown in Cortex XDR .
-
-Figure 6 shows that the log-on script persistence technique triggered an alert, due to an uncommon startup process executing with a local or domain user Security Identifier (SID).
-
-Credential Stealing Techniques
-
-Upon gaining initial access, the threat actor employs multiple techniques to harvest credentials including Local Security Authority Subsystem Service (LSASS) memory dumping and Directory Service Replication (DCSync).
-
-The threat actor also actively used a robust suite of credential-dumping tools, dual-use administrative tools and registry manipulation techniques, including:
-
-Mimikatz and ProcDump
-
-SharpDPAPI, to decrypt DPAPI credentials and secrets
-
-Manually dumping the SAM and SYSTEM registry hives to extract local account hashes
-
-LSASS Memory Dumping
-
-The attackers leveraged a living off the land technique to dump the memory of the lsass.exe process. They misused the native comsvcs.dll Windows utility using the following command.
-
-CmD.exe /Q /c for /f ""tokens=1,2 delims= "" %A in ('""tasklist /fi ""Imagename eq lsass.exe"" | find ""lsass""""') do rundll32.exe C:\windows\System32\comsvcs.dll, #+000024 %B \Windows\Temp\MxA.tar full
-
-1
-
-CmD.exe /Q /c for /f ""tokens=1,2 delims= "" %A in ('""tasklist /fi ""Imagename eq lsass.exe"" | find ""lsass""""') do rundll32.exe C:\windows\System32\comsvcs.dll, #+000024 %B \Windows\Temp\MxA.tar full
-
-Instead of calling the MiniDump function by name, the attackers invoked it via its ordinal hidden index number, #+000024. This evasion tactic is designed to bypass security detection mechanisms that look for the explicit MiniDump string.
-
-Directory Service Replication
-
-To further compromise the identity infrastructure, the attackers executed DCSync attacks to extract password hashes directly from the Domain Controller. This allowed them to simulate the behavior of a Domain Controller replicating user credentials, as Figure 7 shows.
-
-Data Exfiltration
-
-After systematically moving through the network and harvesting high-privilege credentials, the threat actor initiated their primary objective: cyberespionage. Leveraging the PerfectPioneer RAT and KUKURAT malware families, the threat actor attempted to exfiltrate vast quantities of documents back to their C2 infrastructure. The targeted data predominantly consists of .pdf, .docx, .xlsx and .png files with filenames that suggest potential sensitive information in their content,with a pronounced focus on international relations and internal political affairs.
-
-Beyond document exfiltration, the attackers also targeted email infrastructure. From their initial foothold on a compromised Exchange server, they executed various PowerShell commands to identify and misuse administrative privileges.
-
-Reconnaissance for impersonation rights: The attackers first checked for accounts assigned the ApplicationImpersonation role. In Microsoft Exchange, this role allows a single account to impersonate any user (or a specific subset of users) in the organization. By leveraging this privilege, an account can access other mailboxes directly without needing to know or supply the explicit passwords of those individual users.
-
-The threat actor executed the following commands to identify whether an account they already controlled possessed these rights.
-
-""C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"" -NoExit -Command ""& { . 'C:\Program Files\Microsoft\Exchange Se [truncated for CSV - full text is in the JSON export]"

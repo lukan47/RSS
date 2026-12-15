@@ -1,4 +1,486 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+2dc8af9b5f08,2dc8af9b5f08,2026-12-15 01:14 UTC,"Policy, Legal & Compliance",,Databreaches.net,Other/General,Article,FTC Rescinds Policy Statement On Breaches Suffered By Health Apps,https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/,"Metnick, Megan Miller, and Michael D","Carolyn V. Metnick, Megan Miller, and Michael D. Sutton or Sheppard, Mullin, Richter & Hampton LLP write: The Federal Trade Commission (“FTC”) recently reiterated that the Health Breach Notification Rule (the “Rule”) governs health information derived from apps and tools such as fitness trackers, virtual health assistants, and mental health and wellness apps.[1] This move..."
+b23a47159a05,b23a47159a05,2026-12-14 18:40 UTC,"Policy, Legal & Compliance",Tenable,Tenable Blog,Threat and Exposure Management; Attack Surface Discovery; Vulnerability Management,Article,"White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help",https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management,"Go deeper with credentialed scanning, use Vulnerability Priority Rating (VPR) to forecast which vulnerabilities are most likely to be exploited, and use CISA’s Known Exploited...","The White House has given federal civilian agencies until Jan. 10 to inventory internet-facing IT and OT systems. Find out how Tenable One can help federal civilian agencies comply with NSPM-19’s deadlines.
+
+Key takeaways
+
+NSPM-19 directs federal civilian agencies to use super intelligence (SI), the federal government’s term for AI, to inventory, assess, and reduce exposure across internet-facing IT and operational technology (OT) systems.
+
+Agencies must name an Action Officer by Dec. 26 and build a dynamically maintained inventory of internet-facing systems by Jan. 10.
+
+The inventory drives all other NSPM-19 requirements, including risk assessments, remediation, removal of unnecessary internet exposure, and the retirement of end-of-life systems.
+
+Tenable One is designed to give agencies the continuous visibility and risk-based prioritization the memo calls for across IT, OT, cloud, and classified or air-gapped environments.
+
+On Dec. 11, 2026, President Trump signed National Security Presidential Memorandum 19 (NSPM-19), “Strengthening American Cybersecurity in the Era of Super Intelligence.” The memorandum builds on Executive Order 14409, which was published in June 2026 and directed the Cybersecurity and Infrastructure Security Agency (CISA) to expand SI-enabled cyber defense and stand up an SI cybersecurity clearinghouse. EO 14409 set the direction, and NSPM-19 adds dates for some of the federal actions behind it, from a 30-day inventory of internet-facing systems to retiring end-of-life systems within 12 months.
+
+The core message is that aging federal systems are increasingly vulnerable, and agencies need to know which ones are exposed to the internet to comprehensively reduce risk. That makes asset visibility the first requirement, and the one on which all subsequent ones depend.
+
+At a high level, NSPM-19 asks federal civilian agencies to do three things: find every internet-facing IT and OT system, assess the risk of each one, and reduce exposure by fixing what they can, removing unnecessary internet exposure, and retiring end-of-life systems.
+
+How Tenable maps to NSPM-19 requirements
+
+NSPM-19 asks agencies to find what assets are exposed, assess the risk, and act on a fixed schedule. That is the type of work the Tenable One Exposure Management Platform has been designed to do: unify visibility across IT, OT, and cloud, then prioritize the most critical exposures. Here is how Tenable capabilities map to the memo’s requirements.
+
+NSPM-19 requirement
+
+Tenable capabilities
+
+Section 2(a)(i), 30 days (Jan. 10, 2027): Inventory internet-facing IT and OT systems, using automated discovery.
+
+Map internet-facing assets, including ones an agency may not know it has, and discover IT, OT, and cloud assets through network-based and agent-based scanning, all in the Tenable One platform.
+
+Section 2(a)(v), 60 days (Feb. 9, 2027): Identify high-impact systems within the inventory.
+
+Add mission context with Asset Criticality Rating (ACR) in Tenable One so agencies can rank assets and focus on high-impact systems.
+
+Sections 2(a)(vi) and 2(a)(vii), 60 days (Feb. 9, 2027): Assess high-impact systems, run deeper scans, and rank findings by risk in context.
+
+Go deeper with credentialed scanning, use Vulnerability Priority Rating (VPR) to forecast which vulnerabilities are most likely to be exploited, and use CISA’s Known Exploited Vulnerabilities (KEV) catalog to inform prioritization, all in Tenable One.
+
+Section 2(a)(ii), 90 days (March 11, 2027): Assess every inventoried system, remediate or document controls, and remove internet exposure that is not operationally necessary.
+
+Use attack surface management and SI-driven attack path analysis in Tenable One to show how an attacker could chain exposures to reach critical systems, so agencies can remove unnecessary internet exposure where it matters most. Rank what to fix first with VPR and ACR, and automate multi-step remediation workflows with Tenable Hexa AI, the agentic engine of Tenable One.
+
+Section 2(a)(viii), 180 days (June 9, 2027): Extend vulnerability analysis to non-high-impact systems.
+
+Extend the analysis beyond high-impact systems with continuous scanning across IT, OT, and cloud in Tenable One.
+
+Section 2(a)(iii), 12 months (Dec. 11, 2027): Remove or replace outdated and end-of-life systems.
+
+Identify unsupported software and operating systems in Tenable One, with exposure and risk context to help agencies sequence replacements.
+
+Sections 2(a)(iv) and 2(a)(ix): Deliver written summaries of coverage, gaps, findings, and corrective actions.
+
+Track scan coverage, remediation status, and assets with active known exploited vulnerabilities in dashboards and reports, including a BOD 26-04 dashboard.
+
+Section 2(b): Protect inventories and assessments as controlled unclassified or classified information.
+
+Run assessments inside classified and air-gapped boundaries, keep assessment data inside the agency’s own environment with on-premises management, and assess cloud environments at higher impact levels, with Tenable One Cloud Exposure available at FedRAMP High and IL5.
+
+Section 3(d), 90 days (March 11, 2027): Plan to replace or secure through a zero trust architecture the systems that patching can’t protect.
+
+Using Tenable One, identify unsupported and unpatchable systems and add risk context, so agencies can decide which to replace and which to contain.
+
+Section 2: Use SI models and SI-enabled tools.
+
+Inventory SI tools and libraries and apply usage policies in Tenable One as agencies adopt SI, and automate remediation workflows with Tenable Hexa AI, the agentic engine of Tenable One.
+
+Together, these capabilities bring discovery, risk assessment, prioritization, and reporting into one exposure management workflow on Tenable One.
+
+Why Tenable for NSPM-19: One exposure view, deployed where agencies need it
+
+Here are three Tenable One capabilities that can help agencies the most in complying with NSPM-19’s IT, OT and SI requirements:
+
+Tenable One brings visibility across IT, OT, and cloud in one exposure management platform, so agencies can inventory and assess these systems, including OT, from one platform. For OT, that includes active and passive discovery and IT-to-OT attack paths.
+
+Using attack surface management and SI-driven attack path analysis, Tenable One shows how an attacker could chain exposures to reach critical systems, so agencies can focus on the most critical exposures.
+
+Tenable Hexa AI, the agentic engine of Tenable One, is an SI-enabled tool that automates multi-step remediation workflows, helping agencies operationalize NSPM-19 and BOD 26-04 at agency-wide scale.
+
+For agencies with high-impact requirements, Tenable One Cloud Exposure and Tenable Enclave Security are authorized at FedRAMP High and IL5, and Tenable Enclave Security supports air-gapped environments.
+
+NSPM-19 requirements and deadlines
+
+From the Dec. 11, 2026, signing date of NSPM-19, federal civilian agencies have 15 days to name an Action Officer and 30 days to inventory internet-facing IT and OT systems. The timeline below groups each requirement by due date, the last of which is on Dec. 11, 2027.
+
+The memo applies to federal civilian agencies and excludes the military departments, and actions concerning national security systems that follow NSPM-12.
+
+Within 15 days (Dec. 26, 2026): Name an Action Officer
+
+Agencies with responsibilities under the memo must designate a senior Action Officer and identify that person to the National Cyber Director (NCD) and National Security Council (NSC) and Homeland Security Council (HSC) staff (Section 6(b)).
+
+Within 30 days (Jan. 10, 2027): Inventory internet-facing systems
+
+Each federal civilian agency must identify and create a dynamically maintained inventory of internet-facing IT and OT systems, using automated discovery where appropriate (Section 2(a)(i)). The memo does not define “dynamically maintained,” but paired with its call for automated discovery, it points to an inventory that stays current as systems change, not a one-time list.
+
+The Assistant to the President for National Security Affairs must lead an interagency process to develop proposals for improving federal cyber incident reporting, reviewing Presidential Policy Directive 41, and updating the incident and vulnerability response playbooks for SI-enabled threats (Section 4).
+
+Within 60 days (Feb. 9, 2027): Identify and assess high-impact systems
+
+Agencies must identify high-impact systems within the inventory, using the definition tied to Federal Information Processing Standards Publication 200 (Section 2(a)(v)). Federal Information Processing Standards Publication 199 defines the impact levels.
+
+Agencies must set the parameters for deeper vulnerability scans and artifact analysis of high-impact systems, then validate and rank findings by the risk they pose in the context of each system (Section 2(a)(vii)).
+
+Within 60 days of creating the high-impact system inventory, agencies must assess the risk of each high-impact system, remediate where operationally feasible, and implement and document controls where it is not (Section 2(a)(vi)).
+
+The NCD reports to the President on voluntary collaboration with leading U.S. SI and cybersecurity companies to strengthen critical infrastructure cybersecurity (Section 3(a)).
+
+CISA, with the NCD and the Department of Energy, must launch an outreach campaign encouraging critical infrastructure owners and operators to use secure SI test environments to validate fixes before deploying them to operational systems (Section 3(b)).
+
+The Homeland Security Advisor must review federal funding programs and, as appropriate, conditions funding on minimum, risk-based cybersecurity practices (Section 3(c)).
+
+Agencies with regulatory authority must establish or update policies that give the organizations they oversee short, defined periods to fix eligible cybersecurity deficiencies, with conditional relief from civil penalties for those that promptly disclose and correct them (Section 5(b)).
+
+Within 90 days (March 11, 2027): Assess risk and reduce exposure
+
+Agencies must complete a comprehensive risk assessment of each system in the inventory. On a risk-prioritized timeline, they must remediate vulnerabilities where feasible, implement and document controls where timely remediation is not feasible, and remove internet exposure that is not operationally necessary (Section 2(a)(ii)).
+
+The Homeland Security Advisor must deliver a prioritized plan for replacing or securing through a zero trust architecture the IT and OT systems that cannot be adequately secured through patching or other practicable mitigations. The plan covers replacement costs, funding options, and legislative principles (Section 3(d)).
+
+Within 180 days (June 9, 2027): Extend analysis to all other systems
+
+Agencies must complete the extended vulnerability analysis of non-high-impact systems under a risk-prioritized plan (Section 2(a)(viii)).
+
+Within 12 months (Dec. 11, 2027): Retire end-of-life systems
+
+By now, agencies must have removed or replaced outdated and end-of-life systems as quickly as practicable, subject to the availability of appropriations (Section 2(a)(iii)).
+
+Immediate and ongoing: Reporting and information sharing
+
+Agencies must deliver written summaries to the NCD and NSC and HSC staff covering inventory coverage and gaps, risk-assessment results, validated vulnerabilities, and completed or planned corrective actions (Sections 2(a)(iv) and 2(a)(ix)).
+
+Inventories and assessments must be handled according to their sensitivity, including as controlled unclassified or classified information where appropriate (Section 2(b)).
+
+The Attorney General and relevant agencies must immediately review policies and use enforcement discretion, where lawful and practicable, to limit regulatory consequences for good-faith voluntary reporting of vulnerabilities and incidents (Section 5(a)).
+
+How NSPM-19, BOD 26-04, and zero trust work together
+
+NSPM-19 and CISA’s Binding Operational Directive (BOD) 26-04, “Prioritizing Security Updates Based on Risk,” work as a pair. BOD 26-04, issued June 10, 2026, replaces BOD 19-02 and BOD 22-01 with a risk-based model that assigns remediation timelines as short as three days for the most dangerous vulnerabilities. NSPM-19 requires that agencies conduct the inventory and risk assessment that make those timelines workable. Agencies also faced a Dec. 7 BOD 26-04 deadline to continuously tag publicly exposed assets, so many already have a head start on the NSPM-19 inventory.
+
+Here is how the three pieces connect:
+
+Public exposure. Of the four variables in BOD 26-04, the one agencies must determine themselves is whether a vulnerable asset is reachable from outside the agency network. NSPM-19’s inventory of internet-facing systems answers that question for every covered system.
+
+Remediation. BOD 26-04 tells agencies how fast to fix a vulnerability. NSPM-19 tells them to remove internet exposure that is not operationally necessary, which can change how urgently a vulnerability must be fixed.
+
+Zero trust. NSPM-19’s Section 3(d) asks for a plan to replace or secure systems that patching cannot protect through a zero trust architecture. Agencies can’t build that plan without knowing which systems fall into that group. They can find out by conducting the risk assessments NSPM-19 mandates in Sections 2(a)(ii) and 2(a)(vi).
+
+This is the resulting sequence: Agencies must see every internet-facing system, assess its risk, fix or contain what they can, and plan to replace or isolate what they can’t. For details on the tiers, the deadlines, and how Tenable maps to each requirement, read our BOD 26-04 compliance playbook blog for federal agencies.
+
+Start your NSPM-19 inventory with internet-facing assets
+
+NSPM-19 reiterates the foundational principle that security starts with asset visibility. Agencies that already run continuous discovery, risk-based prioritization, and validated reporting are more likely to meet the first deadlines with the least disruption, and will likely be best positioned for the zero trust plan and end-of-life retirements that follow. Expect further direction from the NCD, CISA, and OMB after the 15-day and 30-day deadlines pass.
+
+To see how Tenable supports federal civilian agencies, visit our page “Exposure Management for federal government agencies”.
+
+Learn more
+
+Tenable resources:
+
+Exposure Management for federal government agencies
+
+Tenable One Exposure Management Platform
+
+Tenable One Attack Surface Management
+
+Tenable One Vulnerability Management
+
+Tenable One OT Exposure
+
+Start with exposure: a BOD 26-04 compliance playbook for federal agencies
+
+Operationalize CISA BOD 26-04 with Tenable One Exposure Management
+
+Government resources:
+
+NSPM-19, “Strengthening American Cybersecurity in the Era of Super Intelligence” (Dec. 11, 2026)
+
+Executive Order 14409, “Promoting Advanced Artificial Intelligence Innovation and Security” (June 2, 2026)
+
+NSPM-12 (June 12, 2026)
+
+CISA BOD 26-04, “Prioritizing Security Updates Based on Risk”
+
+CISA Known Exploited Vulnerabilities Catalog"
+25d658617064,25d658617064,2026-12-14 21:39 UTC,"Policy, Legal & Compliance",,Security Affairs,Threat Intelligence; Endpoint Security,Article,Akira Ransomware Gang Disrupted: One Arrest and EUR 3 Million Seized,https://securityaffairs.com/205549/cyber-crime/akira-ransomware-gang-disrupted-one-arrest-and-eur-3-million-seized.html,"The gang is linked to thousands of attacks on large corporations, smaller businesses, schools, hospitals and government bodies","Europol-led operation hits Akira ransomware, with 300 servers disrupted, one arrest and over EUR 3 million seized.
+
+On 9 December 2026, police and prosecutors across Europe, North America and Asia hit the Akira ransomware group as part of a law enforcement operation codenamed Operation Dystopia. The gang is linked to thousands of attacks on large corporations, smaller businesses, schools, hospitals and government bodies. Europol says it’s the first broadly coordinated action against Akira.
+
+Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the UK and the US worked on it together, coordinated by Europol and Eurojust. Singapore’s police also appears on the list of authorities involved. Bitdefender, Intel 471, Group-IB and Qintel backed the operational actions.
+
+Romanian authorities arrested a suspect who ran a bulletproof hosting service used by Akira and other cybercrime groups. These services rent servers to criminals and allow them to operate without asking questions. Investigators seized or disrupted more than 300 servers and domains used by Akira. They also made forensic copies of more than 750 servers.
+
+German authorities sent more than 1,650 notifications to victims, while investigators issued over 600 abuse reports. Police also seized more than EUR 3 million in cryptocurrencies and traditional currencies. They collected logs, cryptocurrency wallets and communications linked to Akira as evidence.
+
+The investigation lasted three years and revealed how the group operates. Many ransomware groups work like software companies, allowing affiliates to use their tools in exchange for a share of the profits. Akira follows a different model. It recruits and checks its members, assigns them specific roles and pools its income to pay for infrastructure, recruitment and profits.
+
+“Unlike many ransomware operations that function as ‘software leases’, and where affiliates pay for access to the criminal tool in exchange for sharing their illegal profits, Akira’ operates in a highly structured way. Members are hired, vetted, and assigned specific roles, with revenues pooled to fund infrastructure, recruitment, and profit-sharing.” reads the press release published by Europol. “While semi-closed in nature, Akira’ shares operational traits and members with other groups like Conti’, Karakurt’, and Schoolboys’, all linked to the Russian-speaking hacker group ‘Wizard Spider‘, and has also used other brands like Royal’.”
+
+A few suspects sit at the core and make the strategic decisions, from choosing targets to negotiating ransoms. A group of technicians, including software developers and intrusion specialists, maintains the ransomware and adds advanced evasion techniques. They get in through weaknesses in remote desktop protocols, phishing campaigns or purchased access.
+
+A separate team handles negotiation and extortion. Trained negotiators use psychological pressure and social engineering to push up ransom demands, based on what the victim can pay and what the stolen data seems worth. The group runs an extortion website where it shames victims in public and auctions off stolen data.
+
+“Active since March 2023, the `Akira’ ransomware group has extorted an estimated EUR 355 million globally, with about EUR 224 million in ransom proceeds since September 2025.” states the press release. “Law enforcement has identified over 12 000 businesses worldwide who have fallen victim of this ransomware group.”
+
+Ransom payments are only part of the damage. Companies have lost several billion dollars, while data leaks have also affected customers, employees and business partners. Fewer than 20% of victims report attacks to the police, and many do not say whether they paid a ransom. Europol says Akira has caused serious economic and social harm.
+
+Investigators traced much of Akira’s IT infrastructure and cryptocurrency transactions, and identified several key members. Their analysis showed that the group rented much of its infrastructure through a public-facing service that supported its internal operations. Evidence suggests that the Romanian suspect, who was arrested during the operation, may have set up this service.
+
+The operation targeted active infrastructure across hundreds of servers in 25 countries. Europol coordinated the cross-border work and provided analytical, crypto-tracing and forensic support to law enforcement partners. Cyber threat intelligence moved through the Cyber Intelligence Exchange Programme, a pilot that brings private-sector cybersecurity experts and law enforcement analysts together.
+
+On action day, Europol ran a Virtual Command Post at its headquarters in The Hague. It oversaw enforcement actions, analysed seized servers and handled real-time data transfers. Europol also supported local command posts in key locations, including Germany, and sent four experts to Romania to help national authorities carry out the enforcement measures.
+
+The Joint Cybercrime Action Taskforce (J-CAT) at Europol supported the operation too. It’s a team of cyber liaison officers from different countries who work from the same office at Europol’s headquarters. They help with high-profile cybercrime investigations in various ways.
+
+“Eurojust ensured that prosecutors were able to exchange information in real-time and decide on a common investigative approach.” Europol said. “A joint investigation team (JIT) was set up at Eurojust between 10 countries, one of the largest JITs in the Agency’s history.”
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, Akira ransomware)"
+dd172a63f0bd,dd172a63f0bd,2026-12-14 18:17 UTC,"Policy, Legal & Compliance",Secureworks,Google News: SonicWall,N/A,Article,Operation Dystopia Disrupts Akira Infrastructure; Romanian Suspect Arrested · cyber.hendryadrian.com,https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5UTA0Y0hJSmNqbVV5MGo5NldveWQzaVQ2WmIzWFdpbU5EZlJvdzhZb3dVZHB6WHZQQlhV?oc=5,,
+5fae7500c2db,5fae7500c2db,2026-12-14 17:55 UTC,"Policy, Legal & Compliance",,Wired Security,Other/General,Article,A Child Safety Bill Would Make Using Encryption a Liability for Companies,https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/,"The legislation targets child sexual abuse material (CSAM), which tech companies must by law report to the National Center for Missing & Exploited Children (NCMEC), a nonprofit...","House Republicans will try again on Monday to advance a bill approving $1.14 trillion for national defense, which includes unrelated legislation that would let survivors of child sexual abuse sue tech platforms and app stores over abuse material the companies recklessly host or promote, according to text the House Rules Committee posted last week. Critics say it would also penalize companies for protecting users with strong encryption.
+
+The measure, known as the STOP CSAM Act, would also bar companies from using Section 230, a law that shields websites from liability for what their users post, to get those suits dismissed.
+
+The legislation targets child sexual abuse material (CSAM), which tech companies must by law report to the National Center for Missing & Exploited Children (NCMEC), a nonprofit that passes the reports to police. Victims can sue the people who exploited them, but suits against the companies whose services spread abuse material have run into Section 230, which Congress passed in 1996 so websites could moderate offensive content without being sued over whatever they missed—a risk that gave sites an incentive to avoid moderating altogether.
+
+The STOP CSAM Act would open those companies to lawsuits. It would also require them to put more detail in their reports to NCMEC and would require the largest ones to file yearly accounts of their child safety work with the Justice Department and the Federal Trade Commission.
+
+Under the STOP CSAM Act, survivors suing a company would not have to prove it knew the abuse material was on its service. They could sue over conduct that was “intentional, knowing, or reckless.” Each standard sets a different bar: A company acts intentionally if it means to host or spread the material, knowingly if it is aware it is doing so, and recklessly if it is aware of a serious risk that it is happening and ignores it.
+
+Only the most deliberate conduct—intentionally hosting the material or knowingly promoting it—would also be a crime under the bill. Reckless conduct would not be a crime but could still expose a company to lawsuits. The bill does not define recklessness, so courts would decide how much a company had to know about a risk before ignoring it becomes grounds for a suit.
+
+A survivor who wins could collect either their actual damages or $300,000, plus legal fees, and courts could add punitive damages and order a company to change how it operates. The bill sets no deadline for filing, and survivors could sue over abuse that happened before the law took effect."
+9464897fd29a,88a5e90a8b54,2026-12-14 22:22 UTC,"Policy, Legal & Compliance",,The Hacker News,Endpoint Security; Threat Intelligence,Article,"Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html,"""We have worked closely with law enforcement on Akira since 2023, providing malware analysis, infrastructure mapping, monitoring, and forensics,"" Alexandru Nicola Stoica, senior...","An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds.
+
+The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a bulletproof hosting provider for the gang and other cybercrime groups. An arrest warrant for the suspect was issued by Swiss authorities, followed by the Bucharest Court of Appeal ordering his provisional arrest on December 10, 2026.
+
+Other actions taken include the seizure of over 300 servers and domains, along with €3 million ($3.22 million) in cryptocurrency and fiat currencies. Europol said logs, cryptocurrency wallets, and communications linked to Akira’s operations have also been recovered as evidence.
+
+Participating in the joint action were law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the U.K., and the U.S., along with private-sector partners Bitdefender, Intel 471, Group-IB, and Qintel.
+
+""Unlike many ransomware operations that function as 'software leases', and where affiliates pay for access to the criminal tool in exchange for sharing their illegal profits, 'Akira' operates in a highly structured way,"" Europol said.
+
+""Members are hired, vetted, and assigned specific roles, with revenues pooled to fund infrastructure, recruitment, and profit-sharing.""
+
+Since emerging on the threat scene in March 2023, Akira has been linked to 12,000 businesses that have fallen victim to the ransomware group. Akira is estimated to have extorted €355 million ($381.5million) globally, with about €224 million ($240.7 million) in illicit proceeds since September 2025 alone.
+
+""To generate illicit revenues, the Akira group tries to gain access to computer networks by using stolen login credentials or exploiting vulnerabilities in the networks,"" Eurojust said.
+
+""Once inside an organisation's system, the criminal actors steal and encrypt sensitive files, preventing the organisation from accessing its own data. The criminals then demand ransom payments through emails, phone calls or by pressuring employees.""
+
+Bitdefender's cybercrime unit, the DracoTeam, which provided cybersecurity consulting, resources, and guidance throughout the effort, said the takedown represents a major win for cyber defenders.
+
+""We have worked closely with law enforcement on Akira since 2023, providing malware analysis, infrastructure mapping, monitoring, and forensics,"" Alexandru Nicola Stoica, senior threat researcher at Bitdefender DracoTeam, said in a statement shared with The Hacker News.
+
+""Akira extorted hundreds of millions of dollars from organizations worldwide, including critical infrastructure. This operation shows what public and private sector collaboration can achieve against even the most prolific ransomware groups. The message to threat actors is clear: no operation is beyond the reach of a coordinated, international effort."""
+bcfba74312f4,88a5e90a8b54,2026-12-14 11:36 UTC,"Policy, Legal & Compliance",,Bleeping Computer,Endpoint Security; Threat Intelligence; Data Security Posture Management; Server & Workload Protection,Article,"Akira ransomware disrupted in global takedown of 300 servers, domains",https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/,Cisco later disclosed that a zero-day vulnerability tracked as CVE-2023-20269 in its ASA and FTD software was being exploited in ransomware attacks,"An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.
+
+Dubbed ""Operation Dystopia,"" the coordinated action took place on December 9 and involved law enforcement authorities from 13 countries, with Europol and Eurojust coordinating the operation.
+
+Since launching in March 2023, the ransomware gang has claimed thousands of victims worldwide, with law enforcement identifying over 12,000 victim organizations and estimating that the group has extorted €355 million ($387 million) in ransom payments.
+
+Of that amount, approximately €224 million was paid since September 2025.
+
+Europol announced today that the international operation targeting Akira's infrastructure spanned hundreds of servers across 25 countries.
+
+The law enforcement operation resulted in:
+
+The arrest of one suspect in Romania.
+
+Over 300 servers and domains seized or disrupted.
+
+Over 750 servers imaged by law enforcement.
+
+Over €3 million in cryptocurrency and fiat currency seized.
+
+Over 1,650 victim notifications sent by German authorities.
+
+Over 600 abuse notifications sent.
+
+The recovery of logs, cryptocurrency wallets, and communications associated with the ransomware operation.
+
+The arrested suspect is a 25-year-old Ukrainian national who Europol describes as a bulletproof hosting provider for Akira and other cybercrime groups.
+
+However, Romanian prosecutors revealed that the suspect allegedly joined the ransomware gang in August 2025 and was responsible for building and maintaining its technical infrastructure.
+
+This included configuring and provisioning servers used in ransomware attacks and creating fictitious identities and email addresses to register the servers.
+
+The suspect allegedly received a monthly salary of approximately $15,000 in cryptocurrency for his services.
+
+During searches in Chiajna, Romania, authorities seized cash in multiple currencies, computers, laptops, storage devices, cryptocurrency hardware wallets, and other evidence.
+
+Swiss authorities issued an arrest warrant for the suspect, with the Bucharest Court of Appeal ordering his provisional arrest on December 10.
+
+Europol says the three-year investigation revealed that Akira, believed to be based out of Russia, operates differently from many ransomware-as-a-service (RaaS) operations. Instead of providing encryptors to affiliates in exchange for a share of ransom payments, the ransomware gang operates as a company, recruiting and vetting employees for specific roles.
+
+The ransomware gang is believed to operate as an organization with dedicated divisions responsible for developing ransomware, breaching corporate networks, and negotiating ransom payments with victims.
+
+The operation also pools its criminal proceeds to fund infrastructure, recruit new members, and compensate those involved in attacks.
+
+Europol says Akira shares members with other cybercrime groups, including Conti, Karakurt, and Schoolboys, all linked to the Russian-speaking Wizard Spider hacking group. It has also operated under other brands, such as Royal.
+
+The Conti ransomware operation shut down in 2022 after a massive data breach exposed its inner workings. Leadership and members of the group splintered into smaller units, taking over existing operations or launching new ones, such as Akira.
+
+As part of the operation, law enforcement launched an Operation Dystopia website warning Akira's members and affiliates that authorities continue to monitor the ransomware gang's activities.
+
+""The intercepted data of the criminal group Akira, its employees and affiliates is being tracked. The group's architecture is designed to protect the organization, not its members,"" reads the website.
+
+Law enforcement is also warning victims not to pay ransom demands, stating that Akira does not delete stolen data after receiving payments and may still sell it to other threat actors.
+
+While the operation has disrupted a significant portion of Akira's infrastructure, the ransomware gang continues to operate, and its data-leak extortion site remains online.
+
+As part of Operation Dystopia, authorities also released the satirical video below, mocking Akira's corporate structure and business practices in an apparent effort to undermine trust among its members.
+
+Who is Akira ransomware?
+
+The Akira ransomware operation launched in March 2023 and quickly became one of the largest ransomware gangs targeting organizations worldwide in double-extortion attacks.
+
+In these attacks, the threat actors breach corporate networks, steal sensitive data, and encrypt files, demanding ransom payments in exchange for a decryptor and a promise not to publish the stolen data.
+
+The ransomware gang initially used Windows encryptors before launching a Linux encryptor targeting VMware ESXi servers, allowing the threat actors to encrypt multiple virtual machines in a single attack.
+
+The gang later expanded to target Nutanix virtual machines with its Linux encryptor.
+
+Akira quickly became known for breaching enterprise VPN devices to gain initial access to corporate networks, including attacks targeting Cisco VPNs in 2023.
+
+Cisco later disclosed that a zero-day vulnerability tracked as CVE-2023-20269 in its ASA and FTD software was being exploited in ransomware attacks.
+
+Over the years, Akira has continued to incorporate newly disclosed vulnerabilities into its attacks, including the CVE-2024-37085 VMware ESXi authentication bypass, the CVE-2024-40766 SonicWall SSLVPN vulnerability, and the CVE-2024-40711 Veeam Backup & Replication RCE flaw.
+
+Threat actors were also observed breaching MFA-protected SonicWall VPN accounts to access corporate networks.
+
+In one standout attack, the ransomware gang hacked a webcam to encrypt devices on a corporate network after endpoint detection and response (EDR) software blocked attempts to deploy a Windows encryptor.
+
+Over the past three years, the ransomware gang has been linked to numerous high-profile attacks, including those against BHI Energy, Nissan Oceania, Tietoevry, Stanford University, the Toronto Zoo, and Hitachi Vantara.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+UNM Health ransomware attack disrupts patient care, surgeries
+
+Police seize Chaos ransomware sites, confirm link to BlackSuit
+
+Exposed ransomware server reveals 238 compromised FortiGate firewalls
+
+Emperador ransomware uses new SystemKiller tool to disable security
+
+DoorDash hack allegedly exposed 274 million email addresses"
+7c7ed6431514,7c7ed6431514,2026-12-14 16:02 UTC,"Policy, Legal & Compliance",Microsoft Security,Bitdefender Business Insights,Endpoint Security; Threat Intelligence,Article,Bitdefender Supports Europol Takedown of Akira Ransomware Infrastructure,https://businessinsights.bitdefender.com/bitdefender-supports-europol-takedown-of-akira-ransomware-infrastructure,"Europol announced today the results of a coordinated operation against the Akira ransomware group, and Bitdefender is named among the private partners that supported it","Europol announced today the results of a coordinated operation against the Akira ransomware group, and Bitdefender is named among the private partners that supported it. We have worked with the law enforcement team investigating Akira since 2023, analyzing the group’s malware, mapping its servers and monitoring them over time. On 9 December, the operation led to an arrest in Romania: a hosting provider for Akira and other cybercrime groups, who, according to Europol, likely built Akira’s infrastructure. Akira is a ransomware group that breaks into company networks, encrypts their data, and demands payment; the servers taken down in this operation kept those attacks running.
+
+Europol’s Operation and Bitdefender’s Role
+
+Europol, the European Union’s agency for law enforcement cooperation, published its announcement on 14 December 2026. It describes the 9 December action day as the first broadly coordinated action against Akira, carried out with law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the United Kingdom and the United States, coordinated by Europol and Eurojust. Bitdefender, Intel 471, Group-IB and Qintel are named as the private industry partners that supported the operational actions.
+
+Akira has been on our radar since the group was established. It has been in the top 10 ransomware groups of our monthly Bitdefender Threat Debrief ever since, most recently just a week ago, in our latest issue. Our work with investigators fell into four areas: analyzing the group’s malware, mapping the servers and services it depends on, monitoring those servers over time, and forensic work on the evidence so investigators could check our findings and use them in court.
+
+Why the Servers Behind the Attacks Are Significant
+
+Akira is more organized than many ransomware groups. Europol describes members who are hired, vetted, and given specific roles, with revenue pooled to pay for infrastructure and recruitment. A few suspects at the core make the strategic decisions, from choosing targets to negotiating ransoms. Technicians maintain the ransomware, a separate team handles negotiation and extortion, and a dedicated website publicly names victims. Every one of those roles runs on servers.
+
+That is why arresting a hosting provider matters. A bulletproof hosting provider rents out servers to criminals and ignores complaints and takedown requests, so the services running on them stay online. In effect, it is the landlord for the operation. Europol says Akira’s infrastructure was rented through a public-facing front, that the man arrested likely built it, and that he also hosted other cybercrime groups. Taking him out of the picture affects more than one group.
+
+The operation went after the servers as well as the person. Europol reports that more than 300 servers and domains were seized or disrupted, part of an infrastructure spanning hundreds of servers in 25 countries, and that more than 750 servers were imaged, giving investigators copies of what was on them. Investigators recovered logs, cryptocurrency wallets, and communications linked to Akira as evidence, and seized more than €3 million. Akira can set up new servers, but investigators already have the evidence. Germany also sent more than 1,650 notifications to victims.
+
+The scale of what ran on those servers is large. Europol counts more than 12,000 businesses worldwide as victims and an estimated €355 million extorted since the group became active in March 2023, and notes that fewer than 20% of victims report attacks to the police. Akira’s own leak site, a public website where the group names companies that refused to pay, shows only part of that: it lists the victims the group chose to name, while law enforcement counts the victims it identified across the whole investigation.
+
+Bitdefender Labs counts 1,749 claimed victims listed there since April 2023. Organizations in the United States account for 58.5% of the listings, and at least 247 are in Western, Northern and Southern Europe, a number that is probably higher because many entries give no country.
+
+Manufacturing is the most common sector at 18.2% of claimed victims, with construction second at 10.2%, and both depend on systems that keep production and job sites running, so an attack on them stops work quickly.
+
+Following one group for several years gave us a long record of how its infrastructure was built and how it changed, the kind of record that an incident response team working on a single case rarely gets. The investigation and the arrest were the work of law enforcement, and our part was analysis and evidence that investigators could verify, which matters because evidence used in a criminal case gets examined far more closely than a claim in a product brochure.
+
+What Comes Next
+
+Operations like this one show what ransomware investigations need. Law enforcement has the authority to seize servers and make arrests, and private researchers can follow a group’s malware and infrastructure for years, often with a view that no single agency has. Europol describes a pilot programme, the Cyber Intelligence Exchange Programme, that brings private-sector cybersecurity experts and law enforcement analysts together, and it was used to share threat intelligence in this case. Neither side can do the other’s part, and the Akira results came from both working together.
+
+We will keep sharing what Bitdefender Labs learns with investigators and with the wider security community, and we will keep working with law enforcement on the groups that follow Akira. The full details of the operation are in Europol’s announcement."
+6086d0201667,6086d0201667,2026-12-14 15:43 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Threat Intelligence; Endpoint Security; Server & Workload Protection,Article,Global Law Enforcement Operation Targets Akira Ransomware Gang,https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/,"Commenting on the action, Alexandru Nicola Stoica, senior threat researcher at Bitdefender DracoTeam, revealed that the company has worked closely with law enforcement on Akira...","Notorious ransomware group Akira has been targeted by a global law enforcement operation, resulting in the arrest of a suspected service provider to the group and technical infrastructure being dismantled.
+
+Details of the action were published by Europol on December 14, which it said resulted in the disruption and seizure of over 300 servers used for hosting Akira’s operations and seizure of over €3m ($3.2m) in crypto and fiat currencies.
+
+The arrested individual, based in Romania, is suspected of providing bulletproof hosting services for Akira and other cybercrime groups.
+
+Europol revealed that law enforcement used cryptocurrency tracing to discover that much of Akira’s infrastructure is rented via a public-facing front that helped the group’s backend operations.
+
+“Evidence suggests the same individual, arrested in Romania, likely built this infrastructure. Operational action targeted the active infrastructure spanning over hundreds of servers in 25 countries worldwide,” the agency said.
+
+The operation also enabled 1650 victim notifications to be sent by Germany and over 600 abuse notifications.
+
+Logs, cryptocurrency wallets and communications linked to Akira’s operations were recovered as evidence.
+
+The operation, which took place on December 9, resulted from investigations between law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the UK, and the USA, coordinated by Europol and Eurojust.
+
+The investigation and subsequent operation also leveraged threat intelligence insights from private cybersecurity companies Bitdefender, Intel 471, Group-IB and Qintel.
+
+Commenting on the action, Alexandru Nicola Stoica, senior threat researcher at Bitdefender DracoTeam, revealed that the company has worked closely with law enforcement on Akira since 2023, providing malware analysis, infrastructure mapping, monitoring and forensics.
+
+“This operation shows what public and private sector collaboration can achieve against even the most prolific ransomware groups. The message to threat actors is clear: no operation is beyond the reach of a coordinated, international effort,” he said.
+
+Read now: Trump Authorizes Private Sector Participation in Offensive Cyber Operations
+
+Akira Attacks Result in Huge Financial Damage
+
+Akira was first observed in March 2023 and has been a prolific operator in the ransomware space since that time.
+
+Europol said the ransomware-as-a-service (RaaS) operator has extorted around €355m ($381.4m) globally, gaining around €224m ($240.5m) in ransom proceeds since September 2025.
+
+An international cybersecurity advisory published in November 2025 highlighted how Akira ransomware operators demonstrated a significant evolution in their tactics by encrypting Nutanix AHV virtual machine disk files for the first time in June 2025.
+
+This marked a departure from the group’s previous focus on VMware ESXi and Hyper-V environments.
+
+Halycon research published in April 2026 observed that Akira was able to complete an entire attack lifecycle in under four hours, and in some cases less than one hour without detection. The firm noted that the group’s combination of rapid compromise capabilities, disciplined operational tempo, and investment in reliable decryption infrastructure sets it apart from many ransomware operators.
+
+Europol also highlighted the extreme financial toll imposed on Akira victims beyond ransom payments, with several billion dollars in damages incurred by companies and collateral harm to clients, employees and partners due to data leaks.
+
+It said law enforcement has identified over 12,000 businesses worldwide who have fallen victim to Akira, although the true figure is likely to be much higher.
+
+“Despite fewer than 20% of victims reporting attacks to police, while often omitting ransom details, evidence shows Akira’s operations have inflicted severe economic and societal damage,” the Europol wrote.
+
+Akira is known to operate in a highly structured way. Europol noted that members are hired, vetted and assigned specific roles, with revenues pooled to fund infrastructure, recruitment and profit-sharing.
+
+Akira Continues to Claim New Victims
+
+Despite the law enforcement operation, Akira has continued to list new ransomware victims on its data leak site in recent days.
+
+Threat intelligence platform FalconFeeds reported on X that the actor had posted the Port of Greater Baton Rouge, a US-based maritime transportation organization, on December 10.
+
+The firm also revealed the group had added two other US-based victims to its data leak site on December 12: Fallon County Federal Credit Union and Bob Rogers Travel."
+1a5a49af89cf,1b7878f9144b,2026-12-14 14:27 UTC,"Policy, Legal & Compliance",,SecurityWeek,Endpoint Security; Threat Intelligence; Data Security Posture Management,Article,Suspected Kazu Ransomware Operator Arrested in Morocco,https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/,Authorities have announced the arrest of a Moroccan national suspected of operating the Kazu ransomware group,"Authorities have announced the arrest of a Moroccan national suspected of operating the Kazu ransomware group.
+
+Active since mid-2025, Kazu typically exploits compromised credentials, exposed remote services, and vulnerable web applications for initial access, and relies on SmokeLoader to deploy ransomware, public reports show (PDF).
+
+Kazu has been employing double-extortion tactics, exfiltrating victims’ data before encryption and threatening to publish it unless a ransom is paid. The group’s ransom demands usually range between $60,000 and $500,000.
+
+The group has made at least 42 victims worldwide, targeting entities across multiple sectors, including education, government, and healthcare organizations, and public-sector institutions.
+
+One of Kazu’s high-profile victims is Manage My Health (MMH), the privately operated New Zealand online patient portal. The organization was hacked in December 2025, and approximately 100,000 individuals were affected (PDF).
+
+Kazu claimed the theft of 428,337 files, or approximately 108 GB, and demanded a $60,000 ransom, threatening to leak the stolen data online.
+
+Advertisement. Scroll to continue reading.
+
+While it published data samples to support its claims, the ransomware gang has not leaked additional data after the deadline passed. However, MMH has refrained from publicly commenting on the extortion demand.
+
+The suspected Kazu operator’s arrest follows a New Zealand Police investigation that also involved the National Cyber Security Centre (NCSC), Health New Zealand, MMH, Moroccan authorities, and multiple US agencies (DoJ, Homeland Security Investigations, IRS Criminal Investigation, and Army and Naval criminal investigation units).
+
+In addition to arresting the Moroccan national, the investigators seized Kazu infrastructure, including a domain and servers allegedly used for attacks, which “has dealt a significant blow to the group’s operations and significantly disrupted its ability to continue offending,” New Zealand Police said.
+
+Authorities continue to examine the seized digital evidence to identify other individuals involved in the ransomware operation."
+9d6d7f9e8fb0,9d6d7f9e8fb0,2026-12-14 13:20 UTC,"Policy, Legal & Compliance",Cloudflare,Cloudflare skills (commits/main),Other/General,Article,Merge pull request #315 from cloudflare/docs/cf-1-0-guidance,https://github.com/cloudflare/skills/commit/26a7b484ceb2a820a38febe110d190e8cefc7913,Run `cf migrate` only with the user's approval,"- **Existing project with `wrangler.jsonc`, `wrangler.json`, or `wrangler.toml` (and no `cloudflare.config.ts`):** advise the user to attempt migrating to `cf` 1.0 with `cf migrate` for a better experience — typed `cloudflare.config.ts` with inferred binding types, one CLI for the entire Cloudflare platform, Vite + Rolldown builds (while keeping Wrangler's `esbuild` bundler if the project does not use Vite), and Build Output v1 (`--prebuilt`) for faster CI. Run `cf migrate` only with the user's approval. Until migrated, keep Wrangler for `dev`, `build`, and `deploy` (`cf init .`, `cf dev`, `cf build`, and `cf deploy` stop without modifying files in non-interactive sessions when an unmigrated Wrangler configuration file is present); `cf` resource commands (DNS, zones, storage) work alongside Wrangler."
+1f5a1b3a692a,1f5a1b3a692a,2026-12-14 11:35 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Endpoint Security; Threat Intelligence,Article,International Law Enforcement Dismantles Kazu Ransomware Operation,https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/,"Together, they took down infrastructure and digital evidence linked to the ransomware group, including an internet domain and servers allegedly used to attack critical US...","Law enforcement agencies across multiple countries have taken down the Kazu ransomware group in an effort that saw the arrest of a Moroccan national.
+
+In a statement published on December 12, the New Zealand Police said the individual is suspected to be the operator of a cyber-attack that targeted New Zealand health portal Manage My Health in December 2025.
+
+The attack affected approximately 100,000 current and former patients across the country and led to the alleged theft of sensitive personal and health information.
+
+Investigators alleged the suspect is linked to Kazu, a ransomware group that claimed the Manage My Health attack and is believed to be behind at least between 20 and 42 attacks worldwide over the past 12 months, many of which targeted healthcare organizations.
+
+Kazu demanded a ransom of close to $46,000 for the Manage My Health attack, while demands in its other attacks ranged from approximately $30,600 to $383,400.
+
+International Effort Takes Down Kazu’s Ransomware Infrastructure
+
+Following its domestic investigation, New Zealand Police later expanded the effort into a multi-agency international operation, involving law enforcement agencies in Australia, Morocco and the US.
+
+Together, they took down infrastructure and digital evidence linked to the ransomware group, including an internet domain and servers allegedly used to attack critical US infrastructure.
+
+New Zealand Police claimed that the arrest and the infrastructure takedown “has dealt a significant blow to the group's operations and significantly disrupted its ability to continue offending.”
+
+The alleged offender is now under the supervision of the competent public prosecutor's office in Morocco and investigations are ongoing to identify any additional individuals involved in the offending.
+
+Image credits: Seita / Casimiro PT / Shutterstock.com
+
+Read now: New Zealand Orders Review of Manage My Health Breach Affecting 100,000+ Patients"
 f16e071cb0cc,f16e071cb0cc,2026-12-14 06:30 UTC,"Policy, Legal & Compliance",,Help Net Security,Identity Security Posture Management,Article,"Digital identity bribery is possible with EU wallet credentials, researchers show",https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/,"Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the...","Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the evidence and pays out without either party trusting the other.
 
 The people exposed are wallet holders, along with the services that collect their data. EU member states must make the wallets available to citizens and residents, and several U.S. states already issue mobile driver’s licenses with signed attributes.
@@ -28,8 +510,6 @@ Unlinkability, which keeps each presentation of a credential from being tied to 
 For the personal-data case, their fix is deniability. With designated-verifier credentials, only the intended service can check a presentation, and that service could forge one itself, so its proof is worthless to a briber, provided the service has kept the ability to forge. The authors concede that a generic technical fix appears out of reach. They sent the submission version to the EUDI Wallet security team, Austria’s Federal Computing Centre and NCSC-Hungary.
 
 The Austrian Interior Ministry could drop the signature on support receipts, and the authors see no technical need for it. Without it, the initiative contract has no evidence to pay against."
-74ae7a365ec4,74ae7a365ec4,2026-12-12 15:49 UTC,"Policy, Legal & Compliance",,Databreaches.net,Data Security Posture Management,Article,"Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/,"Jack Altura, Tyler Bridegan, CIPP , CIPM, and Scott Hyman of Womble Bond Dickinson write: This is the fourth article in a series discussing how repeated compromises of personal...","Jack Altura, Tyler Bridegan, CIPP , CIPM, and Scott Hyman of Womble Bond Dickinson write: This is the fourth article in a series discussing how repeated compromises of personal information and dark-web evidence affect standing, traceability, damages, and class certification in data-breach litigation. The prior three articles are available here: Using the Dark Web to..."
-1b7878f9144b,1b7878f9144b,2026-12-12 03:44 UTC,"Policy, Legal & Compliance",,Databreaches.net,Threat Intelligence,Article,“Kazu” arrested in Morocco over ManageMyHealth cyberattack,https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/,iNews reports: A person has been arrested by authorities in Morocco under suspicion of operating the ransomware group responsible for last year’s ManageMyHealth cyber-attack –...,"iNews reports: A person has been arrested by authorities in Morocco under suspicion of operating the ransomware group responsible for last year’s ManageMyHealth cyber-attack – the country’s largest ever health data breach. The attack in December 2025 affected approximately 99,416 current and former patients across the country and involved the alleged theft of sensitive personal..."
 69a382d805f6,69a382d805f6,2026-12-11 21:13 UTC,"Policy, Legal & Compliance",,Dark Reading,Endpoint Security,Article,"International Police Take Down Chaos Ransomware, Arrest 4",https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4,,
 d01b5def5b48,d01b5def5b48,2026-12-11 17:37 UTC,"Policy, Legal & Compliance",EY,Google News: EY,N/A,Article,To the Point - FASB proposes guidance on transfers and lending of digital assets,https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGRfTVNDd1h2UmxCQVZOanEyNmd4WlVwcHBuN0E5Q1dYLU5reTk4Z1pvQVpFWmJMbFdCRGpZbXhTaEp6QkJ4UDE3NEVZMjhIT3k2bG5LUDBwN3ZxRC1vREZCUmlIajdxUlJZaHRRZERSUXc4OWNoZDZkaHMyeWlucFQyRElyMTJLczE3VUI3T2ZIUHZzZThTUXkyZURqa2ZsR2JuaWpiUnpvNEhuXzQzRkpZd2YzWTNHaVZmNFE2eDBHUzZhMmhj?oc=5,,
 db2893d5d6cc,db2893d5d6cc,2026-12-11 16:48 UTC,"Policy, Legal & Compliance",,The Register Security,Vulnerability Management; Data Security Posture Management; Threat Intelligence,Article,"ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143,"Describing the breach as ""the result of extreme negligence,"" Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months,...","ShinyHunters’ September cyberattack on the FBI compromised the data of ""at least 100,000 people,"" and the number is expected to be ""significantly higher,"" according to information provided to congress and revealed by a congressman. The revelation came via a letter [PDF] sent by House Judiciary Committee ranking member Jamie Raskin to Kash Patel on Thursday, which admonished the FBI director for a series of recent cybersecurity disasters. Raskin called the ShinyHunters attack ""a massive, embarrassing, and entirely avoidable security failure."" The breach is believed to have exposed personnel records of current and former FBI, as well as other law enforcement officers nationwide. In case you missed the story in September, or have been buried under the deluge of cybersecurity news that has emerged since then: Prolific cybercrime group ShinyHunters breached FBI records via its recruitment portal, FBIJobs.gov. At the time, the crooks claimed to have stolen between 2-3 TB of data, and in a break from their usual playbook, said the attack was not financially motivated. In an interview with The Register, the group said the attack was part of a PR drive to refute claims the FBI made about it in a May Flash Alert following its attack on Instructure’s Canvas platform. The September attack also compromised security clearance investigation files on US judges and White House staffers, which Raskin warned foreign adversaries could use to identify each person's pressure points. ""It is hard to overstate the damage this hack has wrought to national security and public safety,"" Raskin wrote. ""Part of the purpose of security clearance investigations is for the FBI to identify any secrets, vulnerabilities, or compromising information that adversaries or bad actors could use to coerce or pressure someone into disclosing classified information or violating security rules. ""In this case, the FBI collected this information on some of our country’s highest-level government officials, then allowed those records to be stolen by professional blackmailers."" The democrat politician also tore into Patel for the FBI’s failure to patch the vulnerability that opened the door to ShinyHunters’ intrusion. Describing the breach as ""the result of extreme negligence,"" Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months, despite CISA saying in June that federal agencies must patch it within three days. The vulnerability in question is thought to be CVE-2026-35273, a remote code execution flaw in Oracle PeopleSoft that ShinyHunters claimed to have used in attacks on more than 100 organizations. The FBI and its contractor took down its recruitment portal, Raskin said, but restored it a month later on a different version of PeopleSoft that ""inexplicably"" still lacked Oracle's fix for CVE-2026-35273. ""As a result, this security gap stayed open for more than two months and was closed only after the FBI discovered it had been hacked,"" Raskin wrote. ""In short, the FBI left some of its most sensitive personnel files on a system with a well-known, easily exploited vulnerability for months, where they sat unprotected until a group of cyber extortionists walked in and collected them."" He went on to criticize Patel’s FBI for failing to notify affected individuals, noting many agents first learned of the breach after reading news reports it, and at the time the FBI briefed congress on the attack, weeks after the incident, tens of thousands of staff had still not received notifications. Alleged cover-up The breach of FBIJobs.gov was the first of two major cybersecurity failures Raskin raised, with the more recent case relating to an attack on the National Crime Information Center (NCIC), the US’ main criminal justice database. The ranking member said that while the breach was playing out in November, potentially compromising the circa 18 million records held on the system, Patel was ""partying at Mar-a-Lago,"" the location of president Trump’s Florida vacation home and club. Raskin also highlighted that Patel, while in Mar-a-Lago, skipped a Committee on Homeland Security hearing related to the 25-year anniversary of the 9/11 disaster, where he was expected to brief congress after receiving the invite in August. ""The Judiciary Committee’s information also indicates that you have been trying to cover up this gross cybersecurity failure,"" Raskin claimed, referring to the NCIC attack. ""The Committee has learned that, instead of ensuring a thorough investigation, you instructed FBI personnel not to put anything in writing about the investigation. ""You have similarly limited the FBI’s disclosures to law enforcement entities affected by the hack, including state and local agencies and US attorneys’ offices. ""Your instruction not to document the hack, if followed, would only serve to undermine the FBI’s incident response - which should require reconstructing how the attackers accessed vulnerable systems and sharing detailed written analyses, logs, and findings across response teams."" The FBI has since issued a public statement following the allegations of a cover-up, questioning Raskin’s information. ""Mr. Raskin may be misinformed but the FBI is statutorily required to inform congress of incidents like this - and we did so before the mandated timeline,"" it stated via X. ""This FBI did not hide anything."" While Raskin’s scathing criticisms were largely directed at Patel, he also took aim at the current Trump administration for gutting workforces, including those devoted to defending the US from cyber threats. He cited figures showing that the FBI lost hundreds of agents since Trump's second term began, and that many of those remaining have been being reassigned from previous roles to immigration enforcement duties. CISA, the US’ cybersecurity agency, has likewise seen swathes of staff leave or succumb to rounds of layoffs as the administration slashes its budget - an approach it looks set to continue. Raskin has demanded Patel appear before the Judiciary Committee by the end of the year to brief members, and by extension the public, about the two major cyberattacks and its plans to prevent repeated failures. ®"
@@ -206,27 +686,6 @@ Sanders told KrebsOnSecurity that after some of his research was picked up in th
 In February 2026, Sanders applied for the license with OFAC, but a copy of the reply shared by Sanders shows the agency recently declined to grant that privilege. The letter explained the denial by referencing a new policy instituted September 10, 2026, which establishes “a presumption of denial for Iran-related specific license applications except as required by law or in certain circumstances, such as a risk to life, limb, or environmental safety.”
 
 “How about the risk to life of service members that exists as a result of a lack of wallet labeling of Iranian exchanges, which require transacting to do?” Sanders replied to OFAC, which declined to budge on appeal. “It is wild that more meaningful sanctions enforcement work is established as taking place not by multi-billion dollar analytics firms or the government but by a journalist and a volunteer investigator.”"
-172a4eee5033,172a4eee5033,2026-12-11 12:15 UTC,"Policy, Legal & Compliance",Secureworks,SecurityWeek,Endpoint Security; Threat Intelligence,Article,Authorities Dismantle Chaos Ransomware Infrastructure,https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/,German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation,"German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation.
-
-Likely active since February 2025, Chaos has been operating under the ransomware-as-a-service (RaaS) model, targeting high-profile organizations worldwide. It was also linked to attacks by the Iranian APT MuddyWater.
-
-The group came to light in mid-2025, after the BlackSuit ransomware was disrupted. It was formed by former BlackSuit and/or Royal ransomware members, who were previously part of the Quantum and Conti gangs.
-
-Mainly relying on social engineering for initial access, Chaos has been observed impersonating IT support personnel to persuade victims to provide remote access to their systems.
-
-Chaos affiliates have been employing double-extortion tactics, exfiltrating victims’ data before encrypting it, and threatening to leak the information publicly unless a ransom is paid.
-
-Earlier this week, German authorities announced that Chaos’ infrastructure was dismantled as part of an international law enforcement operation conducted in mid-November.
-
-Advertisement. Scroll to continue reading.
-
-The investigators seized four servers and nine domains, including the group’s leak and extortion sites on the dark web.
-
-Authorities in Ukraine conducted 66 simultaneous searches across multiple regions, arrested four suspected group members (aged 24 to 34), and seized computers, phones, bank cards, and approximately $370,000 and €20,000 in cash. At least three other suspects have been identified.
-
-Ukraine’s Prosecutor General’s Office says the Chaos group has at least 27 members in Ukraine, Kazakhstan, Russia, and other countries, and that more than 60 individuals are associated with the Chaos operations.
-
-German police have linked the ransomware gang to attacks on more than 670 victims worldwide, estimating it has made ransom demands of more than $500 million and has caused over $370 million in damages."
 e0b6bdbd01ff,e0b6bdbd01ff,2026-12-11 00:00 UTC,"Policy, Legal & Compliance",,Australian ACSC,AI Security,Article,Updated joint guidance on careful adoption of agentic AI services,https://www.cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services,"As organisations increasingly adopt agentic AI, it is important to understand how AI agents can move beyond their intended operating environment when appropriate safeguards are...","As organisations increasingly adopt agentic AI, it is important to understand how AI agents can move beyond their intended operating environment when appropriate safeguards are not in place. Developed jointly with international cyber security partners, the updated Careful adoption of Agentic AI services publication provides practical guidance to help organisations understand the security risks, and deploy and manage AI agents securely.
 
 Key updates include:
@@ -240,8 +699,6 @@ A new case study showing how an AI agent was able to escape a sandboxed environm
 These updates reflect the growing capabilities of agentic AI and the need for strong oversight, monitoring and control mechanisms. Whether you are exploring Agentic AI or already deploying AI agents, the updated guidance offers practical advice to help reduce risk and strengthen security.
 
 Learn more through the Careful adoption of agentic AI services publication."
-afe90ece282c,afe90ece282c,2026-12-10 22:25 UTC,"Policy, Legal & Compliance",EY,Google News: EY,N/A,Article,Comment Letter - SEC proposal on adviser and regulated fund custody rules and crypto custody rules,https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV2tMaGhvZ3h1UGFLSzhIQTdKRzM3Mi0yRWJ6bVhLVWtMQzI5Q1hfTTdEMU01bkhMcnZ5V2FNbnptd3FES1JtOXBsM1daQ21iazRQcjVKLW1tWEQ2V0NtcGg5YzRtRkhqMEcwWXl4MERzSVlGbElBNGwxcmd1LURSOW9yOEVPdEwzWDVVS1VoNEhKNmlkZkNlYl9RWjNWNm9YOU4wbGZJMkYwbTZkeHhFWFlrT1RTYTlCN3FFOVJfTkwwYTNtT2ptc2xkMmk2LXFPTE1obVlaVVFfSnp0TzVpWQ?oc=5,,
-972afaf1ebe5,972afaf1ebe5,2026-12-10 19:00 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,Compliance Management,Article,CEOs see cybersecurity and regulation as top challenges,https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS2V0b1ZPSTdtZi1Uei1BS2l4WnoyZ3pmNmVBWlJIUmJXMlRrLVVWZ24zdVBWQXpqZUtmSzQ1eGM1bkxPQl9wNmNuemUxVDV0UUlTQ0lpcWZZdFhncjVOTE1aWWZTMDhOTUVJcm5TbmwyYXJlb2NTTDFHTFUySEloWlpJT2Q5eVlWZ2Q1S3lRWEh0cF9GNTZEa2taVGhoOXpYNDRhay1KYWg4ZG5pWmQwSEg0cC01Z0hNZV9SZ2lBQUTSAc8BQVVfeXFMTkZXcVBOUzYyWHQwVWVKYnFCLUN5WkVMVmx2MUNYM2xMbE54TkxERVFySVR3WnQzSjlnbDUtdzFmN3pLMTI4RFBNcWVxWU1YZzFoUC1QbFRlSm4tT2pHeXp1aFlpenFoWkpWSkh0aUtEdkNseHphRlRia0lTcHFYS3k5TXRoQnNmOFB6VGdKYnZ2LXJVd1dvTVc3NGplbWxVYm5QTXFKOTdLVDFsZjRhUXFPckhLTDhxN05JTEstdHpMMkNLVHc3THJDZU5hS0dv?oc=5,,
 2121db7a2cbd,2121db7a2cbd,2026-12-10 17:04 UTC,"Policy, Legal & Compliance",Anthropic,Malwarebytes Labs,AI Security,Article,Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday,https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday,The announcement came days after Anthropic and its rival OpenAI briefed the US government on weaknesses their unreleased models had found in some of the cryptography that...,".kadence-column496732_2aff5e-54 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column496732_2aff5e-54{position:relative;}@media all and (max-width: 1024px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -2450,41 +2907,6 @@ You are cautioned not to place undue reliance on these forward-looking statement
 
 Any forward-looking statements made in this publication are based on our beliefs and assumptions that we believe to be reasonable as of the date hereof. You should not rely upon forward-looking statements as predictions of future events. Except to the extent required by law, we undertake no obligation to update these forward-looking statements to reflect new information or future events."
 398788100ecf,398788100ecf,2026-12-03 21:23 UTC,"Policy, Legal & Compliance",,Dark Reading,N/A,Article,UK to Ban Ransom Payments & Mandate Incident Reporting,https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting,,
-381216e53f27,381216e53f27,2026-12-03 19:51 UTC,"Policy, Legal & Compliance",Orca Security,Orca Security Blog,Data Security Posture Management; AI Security; Cloud Risk Management,Article,NSA and Industry Leaders Say Move to Post-Quantum Cryptography Now,https://orca.security/resources/blog/nsa-and-industry-leaders-say-move-to-post-quantum-cryptography-now/,"Both point to the same first step: inventory every place your organization depends on quantum-vulnerable cryptography, then assess risk and prioritize fixes now","Key takeaways
-
-On December 2, 2026, the NSA advised National Security Systems owners, operators, and vendors to move to post-quantum cryptography (PQC) immediately.
-
-The same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement backing the guidance and calling for migration to NIST’s PQC standards as soon as possible.
-
-Both point to the same first step: inventory every place your organization depends on quantum-vulnerable cryptography, then assess risk and prioritize fixes now.
-
-“Harvest now, decrypt later” means data encrypted today is already at risk. Security teams that wait will face higher costs and harder migrations.
-
-What the NSA’s post-quantum cryptography advisory says
-
-In a December 2 advisory, the NSA told National Security Systems owners, operators, and vendors to start moving to PQC now. The urgency comes from two places. First, new discoveries affect some of the cryptography in use today. Second, quantum computing remains an ongoing threat. Attackers are already collecting encrypted data so they can decrypt it later.
-
-The NSA’s advice is simple: find the systems that rely on quantum-vulnerable cryptography, build a plan to modernize them, and write PQC standards and frameworks into purchasing requirements. Firmware and hardware need extra attention, because their cryptography is often hard or impossible to change after a device ships.
-
-The same day, eight of the largest technology companies published a joint statement supporting the government’s guidance. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle called for organizations to adopt NIST’s PQC standards as soon as possible and committed to helping governments and organizations make the transition across the internet.
-
-What the PQC migration push means for security teams
-
-When the NSA and the companies that run much of the world’s cloud and internet infrastructure say the same thing on the same day, PQC stops being a future problem and becomes an active security program.
-
-Federal deadlines were already in motion, with agency migration plans having been due in October 2026 and high-value federal systems needing to move key establishment to PQC by the end of 2030. This week’s announcements remove any reason to wait, and that pressure will soon reach contractors, regulated industries, and their suppliers.
-
-The hard part is not choosing new algorithms. It is finding every RSA and ECC key, certificate, and crypto library across sprawling multi-cloud environments, then deciding what to fix first. Security teams should start with a complete cryptographic inventory, prioritize the assets that are internet-exposed or can reach sensitive data, and build crypto agility into new systems and procurement so the next algorithm change is easier than this one.
-
-How Orca can help
-
-Orca gives security teams the inventory-first starting point that both the NSA and industry leaders are calling for. Orca’s Cryptography Bill of Materials (CBOM) continuously discovers keys, certificates, SSH keys, and crypto libraries across your cloud, showing algorithms, key lengths, and expiration dates. PQC Impact then categorizes assets as Vulnerable, Weakened, or Resistant, and Orca’s attack path analysis shows which quantum-vulnerable assets are internet-exposed or can reach your most sensitive data. From there, teams can track progress on a dedicated PQC dashboard, map findings to built-in PQC frameworks, and catch harvest-now, decrypt-later activity with PQC runtime detections. Support for CNSA 2.0, the NSA’s recommended target framework, is coming to Orca in the next few weeks, so teams can measure their progress directly against it.
-
-To learn more, read Quantum deadlines are here. Meet Orca’s new tools for PQC readiness and Post-Quantum Cryptography Is Here. Orca Can Help blogs, or download the Post-Quantum Cryptography data sheet.
-
-About the Orca Cloud Security Platform
-
-Orca is the leading independent Cloud, Code, AI, and Runtime security solution. The Orca Platform gives security teams full visibility and risk-based prioritization across their cloud estate, including the cryptography that underpins it, so they can focus on the risks that matter most. Want to see where your quantum risk lives? Schedule a personalized 1:1 demo with one of our experts."
 4ca6bcb5c5bc,4ca6bcb5c5bc,2026-12-03 19:07 UTC,"Policy, Legal & Compliance",,Wired Security,AI Security,Article,How to Understand the NSA’s and Big Tech’s AI Encryption Warnings,https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/,"Instead, it suggests that the frontier AI firms may have found and privately demonstrated progress toward breaking the same encryption systems that were already understood to be...","Read the warnings from the National Security Agency and tech firms in recent days about the vulnerability of certain encryption systems to AI-accelerated code-breaking, and it’s possible to come away with a sense of impending doom measuring anywhere from a mere Y2K to a panic-inducing Defcon 1. The real threat level, as is often the case in the fog of vague, technical, and contradictory cybersecurity alerts, is somewhere in between.
 
 This much is clear: The looming fear of future quantum computers breaking much of the world’s encryption has been superseded by the risk that AI-accelerated techniques will do so significantly earlier, and everyone responsible for overseeing and implementing those systems—the entire tech world, in other words—will have to reckon with that new reality.
@@ -2498,90 +2920,6 @@ To clear up perhaps the most confusing part of these “post-quantum” warnings
 That means everyone in the tech world who uses these older encryption systems—often called “classical” encryption in contrast to newer, post-quantum systems—needs to make the post-quantum transition far faster. As Cloudflare CEO Matthew Prince noted in a post on X, what we once called post-quantum now might be “more appropriately called post-AI.”
 
 “The best advice right now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms,” Prince wrote in another X post on Thursday. “We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill.” Cloudflare itself has declared that it will accelerate its transition to post-quantum encryption from a goal of 2029 to the end of next year."
-989d704faca3,989d704faca3,2026-12-03 19:00 UTC,"Policy, Legal & Compliance",Fortinet,Fortinet Blog,AI Security; Vulnerability Management,Article,NSA’s Advisory to Transition Immediately to Post-Quantum Cryptography: What You Need to Know,https://feeds.fortinet.com/~/975925493/0/fortinet/blogs~NSAs-Advisory-to-Transition-Immediately-to-PostQuantum-Cryptography-What-You-Need-to-Know,"(Spoiler: Absolutely Not) The week started, somewhat unhelpfully, with the publication of Anthropic research papers that identified novel approaches for attacking the...","When I published my Fortinet 2026 CISO predictions, I expected that more organizations would make the transition to post-quantum cryptography (PQC) a priority. Instead, as I noted in my 2027 CISO predictions, more immediate demands pushed that work to the back burner. More recently, advances in AI and quantum computing have given CISOs more reasons to move it up on their lists of priorities.
-
-In the 2027 look-ahead, I also predicted that Frontier AI would uncover weaknesses in cryptography. Less than a week after I wrote on this topic, Anthropic’s latest research offered an early example of how AI could change what researchers know about the security of some algorithms. Two days after those findings became public, the National Security Agency (NSA) published new guidance recommending immediate actions to push toward PQC.
-
-Some of the reactions have made it sound like the “sky is falling” and that we all have yet another cyber apocalypse to deal with. Let’s look Anthropic’s recent announcements and the NSA document and assess what should be prioritized.
-
-Did the Research Break PQC? (Spoiler: Absolutely Not)
-
-The week started, somewhat unhelpfully, with the publication of Anthropic research papers that identified novel approaches for attacking the foundational mathematics behind two of the leading PQC standards, ML-KEM and ML-DSA.
-
-The lattices behind ML-KEM and ML-DSA are called module lattices. They have some extra algebraic structures baked in, which makes the cryptography run faster. When it comes to security, two settings matter most: the module rank and the ring degree. The ring degree sets how big each structured piece is. The module rank sets how many of those pieces the scheme uses. Turning up the ring degree speeds things up, but it also adds more structure that an attacker might be able to take advantage of. Until now, the best-known attacks suggested it didn't much matter which one you increased. Raising either one made the problem harder by about the same amount.
-
-The research from Anthropic changes that. It describes a quantum algorithm whose cost grows much more slowly than any attack we knew of before as the ring degree goes up. However, even with this new algorithm, the quantum computational resources needed to exploit this are far beyond anything available today or likely in our lifetimes. This is interesting research that has uncovered a previously unknown relationship. However, there is no practical attack possible at this time.
-
-The timing of this finding is problematic because it suggests there may be a risk to migrating to PQC. This may discourage organizations from undertaking the transition process, which is absolutely necessary and must continue. Additionally, the initial hype, followed by news that this was of limited concern, can create a “boy who cried wolf” effect, eroding credibility and creating alarm fatigue.
-
-What the NSA Advisory Means for Enterprises
-
-These unnecessary concerns about PQC and alarm fatigue are important points, especially given that two days later, on December 2, the NSA warned of the risks to classical cryptography, which do require our attention.
-
-The NSA urged owners, operators, and vendors of National Security Systems to transition to PQC immediately. The advisory is directed at National Security Systems, which have specific requirements under the agency’s Commercial National Security Algorithm Suite 2.0. This was followed by similar broader guidance from the Cybersecurity Infrastructure Security Agency (CISA) and the Office of the National Cyber Director (ONCD).
-
-Since the NSA, CISA, ONCD, and the UK’s National Cyber Security Centre (NCSC) all say to sit up and take note, as an industry, we all should take note. But specifically, what should we take away from the NSA advisory?
-
-Already known weaker cryptography (DSA, 256-bit elliptic curves) and DH IKE groups 22-24, appear to be either broken or substantially weakened.
-
-If you are using existing recommended suites from Commercial National Security Algorithm Suite 1.0 or 2.0, the risk is low.
-
-ML-DSA and ML-KEM are still safe, and we need to move to them much more quickly than we had planned.
-
-Do we need to panic? As Ollie Whitehouse, Chief Technology Officer at the NCSC, stated, “Imagine having to touch … every piece of software that communicates over the internet in some guise or other. That will give you a sense of the enormity of what this will undertake,” but also that “70% of UK internet traffic was already protected” and “people should not worry about their bank account security.”
-
-Even if you don’t operate a National Security System, as an enterprise handling any form of sensitive information or systems, it’s worth sitting up and taking note.
-
-Find where you rely on classical public-key cryptography: Start with the algorithms you use for key establishment and digital signatures. Give early attention to systems that protect long-lived sensitive data and to firmware signing and hardware roots of trust that may be difficult to update.
-
-Keep moving toward post-quantum standards: The published research didn’t demonstrate a practical attack against ML-KEM or ML-DSA as standardized today. Keep planning for ML-KEM where you need quantum-resistant key establishment and ML-DSA where you need quantum-resistant signatures, in line with the requirements that apply to your systems.
-
-There’s a lot of work to do. We’ve known this transition was coming for some time, and we can start with a connection we already understand. If you’re a Fortinet customer, one option is to pilot post-quantum key establishment on a site-to-site IPsec VPN. FortiOS added support for PQC in IPsec key exchange in version 7.6.1, which became available in November 2024.
-
-What Now? How to Start the Transition Process
-
-In my earlier piece on what CISOs need to know about quantum computing, I recommended mapping where you use cryptography, talking to suppliers early, and briefing your board on the risk. To reemphasize, with the world’s largest security agencies sounding the alarm, it’s time to start your transition ASAP with the following steps. If the world’s largest security agencies are sounding the alarm, listen."
-bdbb57c3a49b,7dbf4c61b442,2026-12-03 17:10 UTC,"Policy, Legal & Compliance",,Schneier on Security,AI Security,Article,NSA Urging Rapid Transition to Post-Quantum Cryptography,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html,"CISA released a statement that tries to dial back any panic: Our current assessment, in consultation with these technology companies, is that recent SI advances do not present...","The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”:
-
-Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available.
-
-This surprised me. The post-quantum algorithms we have are all relatively new, and therefore far less cryptographically studied. That implies that they are more vulnerable to AI cryptanalysis, and not safer alternatives.
-
-I think the answer is in another NSA release, talking about what to prioritize:
-
-Record which algorithms each system uses for key establishment, signatures, and certificates, particularly checking for algorithms not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography).
-
-This implies a break to elliptic curve systems. Almost certainly not a break that exposes operational systems, but one that significantly weakens the current parameters. (Remember that cryptographers have very different definitions of “broken” than regular people do. We think an algorithm is broken is if it weaker than expected, not if it can expose operational systems.)
-
-Some commentary:
-
-They are explicitly calling out the P-256 elliptic curve (by exclusion), and Ed25519 (which is the only EdDSA in the NIST specifications). This implicates X25519/Curve25519/Ed25519 along with P-256.
-
-They are not calling out RSA.
-
-“DSA” and “deprecated Diffie-Hellman groups” mean finite field DSA and DH, which you already should not be doing and that are essentially gone from the TLS, WebPKI, and SSH ecosystems.
-
-“Pairing-based cryptography” is preponderantly done over curves with ~256-bit prime subgroup order, so it’s another hint we lost 256-bit ECC specifically. (Don’t be confused by BLS12-381’s name, its group order is 255 bits.)
-
-If needing a hybrid key exchange, configure according to IETF RFC 10024 specifications.
-
-The NSA wants you to move to PQC in such a rush that it’s saying explicitly, against all its previous recommendations, that you can use the X25519MLKEM768 hybrid key exchange since it’s the most widely available solution.
-
-Something’s going to drop.
-
-EDITED TO ADD: News articles.
-
-CISA released a statement that tries to dial back any panic:
-
-Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind.
-
-There’s also a short joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:
-
-We strongly support the guidance issued? by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
-
-I don’t think the panicked statements are warranted, but this seems real and important. The NSA does not make these sorts of statements lightly.
-
-EDITED TO ADD: OpenAI is telling its AI researchers to stop doing cryptography. That’ll help for a few months, until the open-source models catch up in capabilities."
 d21e98c1f1da,7dbf4c61b442,2026-12-03 09:00 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,AI Security; Threat Intelligence,Article,NSA Calls for “Immediate” Transition to Post-Quantum Cryptography,https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/,"However, it also claimed that threat actors are already performing harvest now decrypt later (HNDL) attacks, where encrypted information is scooped up now with a view to...","The US National Security Agency (NSA) has called on the operators of the nation’s most sensitive information and communications systems to immediately begin their journey to quantum safety.
 
 The NSA’s cybersecurity advisory, published on December 2, is intended for owners, operators and vendors of “National Security Systems” which support sensitive military, government and intelligence functions.
@@ -2756,339 +3094,6 @@ Witness inline, runtime controls end the attack
 Enter the AI Attack Lab
 
 The post ARTEX is being used by attackers: What the FBI alert means for your Identity Security appeared first on Silverfort."
-7733e44761c7,7733e44761c7,2026-12-02 20:20 UTC,"Policy, Legal & Compliance",,Cyble,Compliance Management; Data Security Posture Management,Article,"The Saudi and UAE 2027 Cyber Compliance Calendar: NCA, SAMA, UAE IAS",https://cyble.com/blog/saudi-and-uae-cyber-compliance-2027/,"Cyble maps external attack surfaces and tracks the threat activity aimed at them, including exposed services, leaked credentials, lookalike domains and vulnerabilities under...","The first hard cyber deadline of 2027 in the Gulf isn't a cybersecurity framework at all. It's March 31, when the Saudi Central Bank (SAMA) expects the banks and other institutions it supervises to finish a quantum computing risk assessment and the action plans that go with it. By then the UAE Central Bank's four-hour incident reporting rule will have been in force for six months, and Saudi Arabia's first cyber controls for ordinary private companies for more than a year.
-
-Most compliance guides describe these rules one at a time, and many still describe versions that have been replaced. That hides the problem a security leader actually has. In 2027 the Saudi and UAE rules move on different clocks. Some dates are fixed in law, others are widely repeated but legally shaky, and a company operating in both countries can answer to five regulators at once.
-
-We are putting Saudi Arabia's National Cybersecurity Authority (NCA), SAMA and the UAE's Information Assurance (IA) Standard on one calendar. It separates the dates you can plan around from the ones still moving, shows which rules apply to which kind of organization, and checks claims circulating online against what regulators have published.
-
-Newer than most guides. Three recent developments are missing from most Gulf compliance guides. The NCA published its final penalty table on Oct. 30, so the penalty schedule is no longer a draft. SDAIA opened a consultation on Oct. 6 to remove the harm threshold from the PDPL's 72-hour breach notice. And the UAE Central Bank's new regulation adds a 72-hour tier for high-severity incidents on top of the four-hour notice.
-
-The calendar
-
-The regimes in brief
-
-Regime
-
-Who it covers
-
-What to know
-
-Saudi Arabia
-
-NCA ECC-2:2024
-
-Government agencies, their affiliates, and private owners, operators and hosts of critical national infrastructure
-
-108 main controls in four domains, replacing the 114 in five under ECC-1:2018. Industrial control systems moved to the OT controls; data localization moved to the National Data Management Office.
-
-NCA NCNICC-1:2025
-
-Private companies that aren't critical national infrastructure
-
-Class A (over 250 employees or SAR 200 million in revenue) takes all 65 main controls. Class B (six to 249 employees) has 26 mandatory.
-
-SAMA Cyber Security Framework
-
-Banks, insurers and reinsurers, financing companies, credit bureaus and financial market infrastructure
-
-Version 1.0 (May 2017) is in force, with maturity level 3 as the minimum. New requirements arrive by circular.
-
-PDPL (SDAIA)
-
-Organizations processing personal data within the law's scope
-
-Fully enforceable since Sept. 14, 2024. 72-hour breach notice where harm is likely. Fines to SAR 5 million per violation, doubled for repeats.
-
-United Arab Emirates
-
-UAE IA Standard v2.1
-
-Federal government entities and critical information infrastructure
-
-Published by the UAE Cyber Security Council in November 2025. Replaced the IA Regulation v1.1 that the telecoms regulator issued in March 2020.
-
-CBUAE C 1/2026
-
-All licensed financial institutions
-
-In force since Sept. 14, 2026. Article 8 covers ICT and cybersecurity. Four-hour and 72-hour notice tiers.
-
-UAE PDPL
-
-Mainland UAE organizations
-
-Federal Decree-Law No. 45 of 2021. The DIFC and ADGM financial free zones have their own data protection laws.
-
-What's fixed: the dates and duties you can plan around
-
-SAMA's quantum deadlines
-
-On Aug. 27, 2026, SAMA issued Circular 482021280, telling the institutions it supervises to prepare for quantum computing risk, starting with their cryptography. Procedures to identify and classify all cryptographic assets are due by Dec. 31, 2026. An enterprise-level quantum risk assessment and its action plans are due by the end of the first quarter of 2027, which makes March 31 the working date. The circular sets no deadline for finishing a move to post-quantum cryptography.
-
-The NCA's penalty table is final
-
-The NCA published its table of violations and penalties on Oct. 30, 2026, after a consultation that ran from June 24 to July 24. The statutory ceiling is SAR 25 million, set in the regulatory enablers issued by Royal Decree M/117. Okaz, the Saudi daily, reported that the Board-approved table sorts entities into four sizes, so minimum and maximum fines differ.
-
-The SAR 25 million figure applies to practicing first-level cybersecurity activity without a license, where a large company faces SAR 5 million to SAR 25 million. Failing to comply with national cybersecurity controls, policies, frameworks and standards, including risk management and managed SOC requirements, carries fines up to SAR 5 million for large entities, SAR 1 million for medium, SAR 100,000 for small and SAR 60,000 for micro. Ignoring NCA alerts, vulnerability notices and incident-response directions sent through the Haseen portal within the set periods is a high-severity violation with the same ceilings. For a large company, a control gap tops out at SAR 5 million, not the SAR 25 million that circulates online.
-
-The UAE Central Bank's rules are live
-
-CBUAE C 1/2026 has applied since Sept. 14, 2026. A licensed institution must notify the Central Bank within four hours of an event that significantly affects critical operations, and within 72 hours of any high-severity incident under its own classification criteria. Material changes to critical operations need 30 calendar days' notice, an external expert's report and the Central Bank's written no-objection. The regulation replaces Circular 163/2018, so any policy that still cites the old rules is out of date. 2027 is the first full year supervisors will test against it.
-
-NCNICC and ECC-2 have no grace period
-
-The NCA hasn't published a compliance deadline for NCNICC-1:2025. Companies are expected to self-assess, keep evidence and be ready for an audit; law firm Al Tamimi notes the NCA can assess compliance at any time without advance notice. Treat 2027 as the year a Saudi company's first NCNICC evidence pack is expected to exist.
-
-ECC-2:2024 frames compliance as continuous and assessed through self-assessment, compliance tool reports and field audits. The NCA announced inspection visits on Sept. 8 to national entities and critical infrastructure operators, checking compliance with security alerts, regulatory requirements and licensing. If your program is still mapped to ECC-1:2018's five domains, it is mapped to a document that no longer applies. ECC-2 also made every cybersecurity position, not only senior ones, a role for full-time, qualified Saudis, added DDoS protection, and named SPF, DKIM and DMARC for email where ECC-1 gave SPF as an example.
-
-The Saudi breach clock is 72 hours, when harm is likely
-
-Under the PDPL's implementing regulations, a controller must notify SDAIA within 72 hours of becoming aware of a breach that may harm personal data or data subjects, or conflict with their rights and interests. SDAIA's committees announced 48 decisions in January 2026, and decisions reported in June included penalties for not notifying within 72 hours.
-
-The UAE IA Standard v2.1 is the current baseline
-
-For federal entities and critical information infrastructure, the Cyber Security Council now owns the standard. Programs built on the 2020 IA Regulation v1.1 need re-mapping. Some guides say the Council collects compliance evidence through a National Information Assurance Platform (NIAP). We couldn't confirm that from a Council source, so check the Council's site before building a process around it.
-
-What's still moving
-
-The UAE PDPL's Jan. 1, 2027 date has weak footing
-
-Law firms and consultancies widely cite Jan. 1, 2027 as the date for full compliance with the federal data law. The footing is thin. The UAE Legislation portal lists the law with no executive regulations, and independent trackers say they haven't been issued. Some guides cite a 2023 Cabinet decision as the regulations; we couldn't tie it to an official instrument. When the regulations do appear, the law gives companies six months to comply. Use Jan. 1, 2027 as a working deadline, and get legal advice on which instrument actually sets it.
-
-SDAIA wants to drop the harm threshold
-
-SDAIA opened a consultation on Oct. 6 on amendments to the PDPL's implementing regulations. It closed on Nov. 5. The draft would require notice to SDAIA within 72 hours of any personal data breach, damage or unauthorized access, whether or not harm is likely. The harm threshold for telling affected individuals would stay. A final text could arrive at any time, so build the playbook around the stricter rule.
-
-Tools, circulars and Council guidance
-
-ECC-2:2024 says the NCA will issue an assessment and compliance tool. Check the NCA portal for the current version before your next self-assessment instead of reusing the ECC-1 workbook. SAMA changes its rules by circular, so assign someone to watch the Rulebook; a 2027 circular could add a deadline. SAMA's framework text provides for new versions, but claims of a 2026 edition don't match anything SAMA has published that we could find. The UAE Cyber Security Council issued IA Standard version 2 in 2025 and 2.1 in November, and further guidance is likely through 2027.
-
-Which rules apply to you
-
-Most confusion in the region comes from one question: which framework covers my organization? The short answer for the common cases:
-
-If you are
-
-Your core cyber rules
-
-Data and incident rules to add
-
-A Saudi government entity or critical infrastructure operator
-
-NCA ECC-2:2024, plus OT, cloud or sector controls where they apply
-
-PDPL; 72-hour breach notice to SDAIA where harm is likely
-
-A Saudi private company that isn't critical infrastructure
-
-NCA NCNICC-1:2025: all 65 controls for large companies, 26 mandatory for SMEs from six employees
-
-PDPL
-
-A Saudi bank, insurer, finance company or other SAMA-supervised institution
-
-SAMA Cyber Security Framework at maturity level 3 or above, plus SAMA circulars such as the quantum circular; NCA controls where you are designated critical infrastructure
-
-PDPL
-
-A UAE federal entity or critical information infrastructure operator
-
-UAE IA Standard v2.1
-
-Emirate-level rules may add more, such as Dubai's Information Security Regulation for Dubai government entities
-
-A UAE onshore bank, insurer, payment provider or other licensed financial institution
-
-CBUAE C 1/2026; payment service providers must also meet the UAE IA Standard as a minimum
-
-Four-hour and 72-hour notices to the Central Bank; UAE PDPL
-
-A firm in the DIFC or ADGM
-
-The DFSA's or FSRA's own rules, not the Central Bank's onshore regime
-
-The free zone's own data protection law
-
-A UAE private company outside critical infrastructure
-
-No mandatory IA Standard, though government and critical infrastructure customers often pass it down by contract
-
-UAE PDPL
-
-The hard case is the company in both countries. Picture a payments fintech licensed in Riyadh and Dubai. It answers to SAMA's framework and quantum deadlines, the NCA's controls, SDAIA's 72-hour breach rule, the Central Bank's four-hour and 72-hour notices, the UAE IA Standard as a baseline and the UAE PDPL. One incident that touches both operations can start a four-hour clock in Dubai and a 72-hour clock in Riyadh, alongside SAMA's own reporting requirements. Decide in advance who classifies an incident in each country and who files each report. There won't be time to work it out on the day.
-
-Reality check: what's verified and what's just repeated
-
-Gulf compliance content has a sourcing problem. Deadlines and penalties get copied from page to page until nobody can say where they came from. Here is how common claims hold up.
-
-Claim
-
-Status
-
-What the record shows
-
-SDAIA has issued dozens of PDPL enforcement decisions
-
-Verified
-
-SDAIA announced 48 decisions in January 2026, published in aggregate without naming entities.
-
-SDAIA penalized organizations for late breach notification
-
-Verified
-
-Decisions reported in June 2026 included failing to notify SDAIA within 72 hours.
-
-The NCA has begun inspection visits
-
-Verified
-
-The NCA announced visits on Sept. 8, 2026, to national entities and critical infrastructure operators.
-
-The NCA penalty schedule is still a draft
-
-Updated
-
-The NCA published the final table on Oct. 30, 2026, after the July consultation.
-
-NCA fines reach SAR 25 million
-
-Updated
-
-True as the statutory ceiling, mainly for unlicensed cybersecurity activity. Control gaps top out at SAR 5 million for large entities.
-
-UAE businesses must meet new Cyber Security Council directives by Dec. 31, 2026, with fines up to AED 3 million
-
-Not traceable
-
-No published Council instrument sets this deadline or penalty. AED 3 million appears in the UAE cybercrime law, not in a Council directive.
-
-UAE large enterprises must comply by Q2 2027, financial firms by Q3 and SMEs by Q2 2028
-
-Not traceable
-
-Appears in some guides with no regulation number behind it.
-
-SAMA published a new 2026 edition of its Cyber Security Framework
-
-Not supported
-
-SAMA's Rulebook lists version 1.0 (May 2017) as in force. New requirements arrive by circular.
-
-The ECC has five domains and 114 controls
-
-Outdated
-
-That describes ECC-1:2018. ECC-2:2024 has four domains and 108 controls.
-
-Two lessons. In Saudi Arabia, enforcement is real on both fronts: SDAIA has penalized data protection failures since 2025, and the NCA now has a published penalty table and has begun inspection visits. And for any Gulf deadline you can't tie to a named instrument, such as a circular number, a decree or a Cabinet decision, assume it isn't a deadline until you can.
-
-A 2027 plan in six moves
-
-Map scope entity by entity, country by country. Use the table above for every legal entity you run in Saudi Arabia and the UAE. A group can have one entity under ECC-2, another under NCNICC and a third under CBUAE.
-
-Start the quantum work now if SAMA supervises you. Cryptographic asset procedures are due Dec. 31, 2026, and the enterprise risk assessment and action plans by March 31, 2027. Finding every certificate, key and algorithm in a bank takes longer than a quarter.
-
-Retire the old versions. Replace references to ECC-1:2018, the UAE IA Regulation v1.1 and CBUAE Circular 163/2018 in policies, control mappings and audit workpapers. Assessors notice when a program is mapped to a document that no longer applies.
-
-Write one incident playbook for both countries. List each clock: four hours and 72 hours to the Central Bank, 72 hours to SDAIA, and SAMA's own requirements. Name who classifies and who files in each country, and keep one incident record that feeds every report.
-
-Build evidence, not just policies. ECC-2 asks for demonstrated compliance, NCNICC expects self-assessment backed by evidence, and the NCA is already visiting entities. Assume an inspector will ask to see a control working.
-
-Track the moving items by instrument number. Keep a short register of the UAE PDPL's executive regulations, SDAIA's amendments to the PDPL regulations, new SAMA circulars, Cyber Security Council guidance and the ECC-2 assessment tool, each linked to the regulator's own text. If a deadline has no instrument behind it, it stays out of the register.
-
-Frequently asked questions
-
-What is NCNICC-1:2025, and who has to comply?
-
-NCNICC-1:2025 is the NCA's set of cybersecurity controls for private companies that aren't critical national infrastructure. The NCA adopted it on Dec. 28, 2025. It has 65 main controls. Class A companies, with more than 250 employees or more than SAR 200 million in revenue, must apply all of them. Class B companies, with six to 249 employees or SAR 3 million to SAR 200 million in revenue, have 26 mandatory controls. No separate compliance deadline has been published.
-
-What changed in NCA ECC-2:2024?
-
-ECC-2:2024 replaced ECC-1:2018. It has four domains and 108 main controls where ECC-1 had five and 114. Industrial control systems moved to the separate OT controls, data localization moved to the National Data Management Office, and new requirements cover DDoS protection and SPF, DKIM and DMARC. Control 1-2-2 now requires all cybersecurity positions, not only senior ones, to be held by full-time, qualified Saudis.
-
-What are SAMA's quantum computing deadlines?
-
-SAMA's Aug. 27, 2026 circular requires supervised institutions to have procedures to identify and classify cryptographic assets by Dec. 31, 2026, and an enterprise-level quantum risk assessment with action plans by the end of the first quarter of 2027. It sets no deadline for migrating to post-quantum cryptography.
-
-Is NESA compliance the same as the UAE IA Standard?
-
-Yes. NESA compliance refers to the UAE Information Assurance Standard, first published by the National Electronic Security Authority. The UAE Cyber Security Council now publishes it, and version 2.1, dated November 2025, is current.
-
-What is CBUAE C 1/2026?
-
-C 1/2026 is the Central Bank of the UAE's Operational Risk Management Regulation. It has applied to all licensed financial institutions since Sept. 14, 2026, replacing Circular 163/2018. Article 8 covers ICT and cybersecurity. Institutions must notify the Central Bank within four hours of an event that significantly affects critical operations and within 72 hours of any high-severity incident.
-
-What are the NCA's penalties for non-compliance?
-
-The NCA's statutory ceiling is SAR 25 million. Its penalty table, published Oct. 30, 2026, ties fines to the violation and the size of the entity. Okaz reported that failing to comply with national cybersecurity controls, policies and frameworks carries fines up to SAR 5 million for large entities, SAR 1 million for medium, SAR 100,000 for small and SAR 60,000 for micro. Other penalties include warnings, license suspension or revocation, and suspension of services.
-
-How fast must I report a breach in Saudi Arabia and the UAE?
-
-Under the Saudi PDPL, notify SDAIA within 72 hours of becoming aware of a breach that may cause harm; a draft amendment would remove the harm condition. UAE-licensed financial institutions must notify the Central Bank within four hours of an event that significantly affects critical operations and within 72 hours of a high-severity incident. The UAE federal PDPL has no breach deadline in force because its executive regulations haven't been published.
-
-When is the UAE PDPL compliance deadline?
-
-Jan. 1, 2027 is the widely cited date for full compliance with Federal Decree-Law No. 45 of 2021. We couldn't match it to an official instrument, and the law's executive regulations haven't been published, so confirm the position with counsel.
-
-Evidence starts with knowing what's exposed
-
-Across the Gulf's 2027 rules, the common thread is proof: demonstrated controls under ECC-2, evidence packs under NCNICC, resilience testing under CBUAE C 1/2026. ECC-2's penetration testing control alone covers every service an organization exposes to the internet, from websites and web and mobile apps to email and remote access. You can't evidence controls on assets you haven't found.
-
-Cyble maps external attack surfaces and tracks the threat activity aimed at them, including exposed services, leaked credentials, lookalike domains and vulnerabilities under active exploitation, so security teams in Saudi Arabia and the UAE can show regulators what they monitor and why.
-
-Talk to Cyble. Ask about GCC compliance readiness and see what your external footprint looks like to an attacker, and to an auditor.
-
-Disclaimer: The data and content written in this blog is based on open web information available. Analysts and researchers are advised to confirm once again from original sources.
-
-Sources
-
-NCA, Essential Cybersecurity Controls (ECC-2:2024)
-
-NCA, penalty table published (Oct. 30, 2026, Arabic)
-
-NCA, consultation on violations classification and penalties (June 24, 2026)
-
-NCA, inspection visits (Sept. 8, 2026)
-
-Okaz, report on the NCA penalty table (Arabic)
-
-Al Tamimi, NCNICC-1:2025
-
-Uniqus, NCNICC-1:2025 control structure
-
-Digital Policy Alert, NCNICC adoption on Dec. 28, 2025
-
-Uniqus, SAMA quantum circular 482021280
-
-PostQuantum, SAMA quantum circular: crypto inventory by Dec. 31
-
-SAMA Rulebook, Cyber Security Framework maturity model
-
-CBUAE Rulebook, Operational Risk Management Regulation, Article 8
-
-Trowers & Hamlins, UAE Central Bank raises the bar on operational risk
-
-Gulf News, UAE overhauls bank risk rules
-
-CBUAE Rulebook, Retail Payment Services and Card Schemes Regulation (IA Standard minimum)
-
-KPMG UAE, UAE IA Standard v2.1
-
-Okaz, SDAIA committee decisions including late breach notification (Arabic)
-
-IAPP, SDAIA steps up PDPL enforcement
-
-Akin, SDAIA proposed amendments to the PDPL regulations (Oct. 6, 2026)
-
-Clyde & Co, SDAIA draft amendments to the PDPL
-
-NHIMG, UAE PDPL status of executive regulations
-
-DataGuidance, UAE federal data protection overview
-
-The post The Saudi and UAE 2027 Cyber Compliance Calendar: NCA, SAMA, UAE IAS appeared first on Cyble."
 25d21da761c6,25d21da761c6,2026-12-02 15:17 UTC,"Policy, Legal & Compliance",,Krebs on Security,Data Security Posture Management; Identity Security Posture Management,Article,Lawmakers Probe Data Security at ID Verification Firms,https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/,"These are covert security features that document readers check, and experts warned that a stolen set of these images could function as a template for crafting license forgeries...","Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.
 
 A Nov. 23 letter to top executives at identity verification firms, sent by Sens. Marsha Blackburn (R-Tenn), Katie Boyd Britt (R-Ala) and Andy Kim (D-NJ), and Reps. Kweisi Mfume D-MD), Brian Schatz (D-HI), and Pete Sessions (R-TX).
@@ -4096,73 +4101,6 @@ Missed the event? Recordings are available
 Interested in seeing recordings from the event? Head over to our event summary page to watch the on-demand recordings, hear from government and industry leaders, and see the new Wiz capabilities designed to help your organization accelerate its VDR & VER readiness.
 
 Disclaimer: This content is provided for informational purposes only, does not constitute legal or regulatory advice or imply endorsement by the U.S. Government, FedRAMP, or any third-party organization, and actual compliance outcomes vary by customer environment under a shared responsibility model. Recordings are available for event registrants and other technical practitioners responsible for FedRAMP CSOs who may have missed the registration deadline."
-a33b3ae40ec1,a33b3ae40ec1,2026-11-24 17:38 UTC,"Policy, Legal & Compliance",,AWS Security Blog,Compliance Management; Cloud Risk Management; Server & Workload Protection,Article,AWS achieves Spain’s national Limited Distribution (Difusión Limitada) and NATO Restricted accreditation in the AWS Europe (Spain) Region,https://aws.amazon.com/blogs/security/aws-achieves-spains-national-limited-distribution-difusion-limitada-and-nato-restricted-accreditation-in-the-aws-europe-spain-region/,"With this milestone, AWS becomes the first cloud provider to be accredited under NATO Restricted level, and the first to be accredited for Difusión Limitada in the AWS Europe...","Spanish version »
-
-Amazon Web Services (AWS) is pleased to announce that AWS has achieved Spain’s national Limited Distribution (“Difusión Limitada”) and NATO Restricted accreditation for the AWS Europe (Spain) Region. The Difusión Limitada and NATO Restricted accreditation was granted by the Spanish Delegated Authority for the Security of Classified Information, the Secretary of State Director of Spain’s Centro Nacional de Inteligencia (CNI). The Centro Criptológico Nacional (CCN) and the Oficina Nacional de Seguridad (ONS) are working bodies of the CNI, which audited AWS against the CCN-STIC-004 policy and the applicable ONS requirements.
-
-With this milestone, AWS becomes the first cloud provider to be accredited under NATO Restricted level, and the first to be accredited for Difusión Limitada in the AWS Europe (Spain) Region. In Spain, this was a double achievement: AWS first met the national Difusión Limitada requirements and then, in addition to this national methodology, achieved the NATO Restricted accreditation by incorporating the requirements of NATO Directive 32. This demonstrates our continued commitment to helping the public sector, defense, and NATO-affiliated customers run sensitive workloads in the cloud while meeting the highest applicable national and international security requirements.
-
-What this covers
-
-The Difusión Limitada and NATO Restricted accreditation by the CNI confirms that the AWS system in the AWS Europe (Spain) Region meets the procedural and security requirements for handling classified information up to the Difusión Limitada and NATO Restricted level.
-
-What is Spain’s classified information framework?
-
-Spain’s framework for protecting national classified information is administered by the ONS and the CCN, under the CNI. In 2026, Spain established the framework that enables handling of Difusión Limitada information in the commercial public cloud, under which this accreditation was granted. The accreditation builds on the AWS ENS High certification and the CCN’s IT Product and Service Catalogue (CPSTIC) qualifications. The scope of the accreditation covers the CPSTIC-qualified services and all AWS services certified under ENS High (see the list of AWS services in scope for ENS High). Only the services within this scope that are qualified or certified under the CCN framework (CPSTIC and ENS High) and run in the AWS Europe (Spain) Region can be used for Difusión Limitada and NATO Restricted workloads.
-
-What is NATO Restricted?
-
-NATO Directive 32 establishes the security requirements for handling NATO Restricted information in public cloud, and is the directive referenced by Spain’s CCN-STIC-004 policy.
-
-Why this matters to customers
-
-Public sector and defense organizations in Spain can use the AWS Europe (Spain) Region for national Difusión Limitada classified workloads and for NATO Restricted workloads. Under the shared responsibility model, customers that want to process classified information in the AWS Europe (Spain) Region engage the CCN and ONS to accredit their own systems, building on the AWS accreditation.
-
-How to get started
-
-National security and defense customers may build on the AWS Trusted Secure Enclave, Sensitive Edition (TSE-SE) to design a cloud architecture for their sensitive workloads. Accreditation documentation is available to eligible customers through AWS Artifact. Customers can also work with their AWS account teams to understand how the Difusión Limitada and NATO Restricted accreditation, and TSE-SE apply to their use cases.
-
-To learn more about AWS compliance in Spain, see the AWS ENS compliance page and the AWS Compliance Programs page.
-
-For more details see AWS NATO Restricted and Difusión Limitada for AWS Europe (Spain) Region web page
-
-Spanish version
-
-AWS obtiene la acreditación Difusión Limitada y NATO Restricted en la Región AWS Europa (España)
-
-Amazon Web Services (AWS) se complace en anunciar que ha obtenido la acreditación nacional de España “Difusión Limitada” y la acreditación NATO Restricted para la Región AWS Europa (España). La acreditación Difusión Limitada y NATO Restricted ha sido concedida por la Autoridad Delegada para la Seguridad de la Información Clasificada de España, la Secretaria de Estado Directora del Centro Nacional de Inteligencia (CNI). El Centro Criptológico Nacional (CCN), y la Oficina Nacional de Seguridad (ONS), son órganos de trabajo del CNI, que auditaron a AWS conforme a la política CCN-STIC-004 y a los requisitos aplicables de la ONS.
-
-Con este hito, AWS se convierte en el primer proveedor cloud acreditado en el nivel NATO Restricted, y en el primero acreditado para Difusión Limitada en la Región AWS Europa (España). En España ha sido un doble logro: AWS cumplió primero los requisitos nacionales de Difusión Limitada y, sobre esta metodología nacional, obtuvo la acreditación NATO Restricted incorporando los requisitos de la Directiva 32 de la OTAN. Esto demuestra nuestro compromiso continuo de ayudar al sector público, a la defensa y a los clientes vinculados a la OTAN a ejecutar cargas de trabajo sensibles en la nube cumpliendo los requisitos de seguridad nacionales e internacionales más exigentes aplicables.
-
-Qué abarca
-
-La acreditación Difusión Limitada y NATO Restricted del CNI confirma que el sistema de AWS en la Región AWS Europa (España) cumple los requisitos procedimentales y de seguridad para tratar información clasificada hasta el nivel Difusión Limitada y NATO Restricted.
-
-¿Cuál es el marco español de información clasificada?
-
-El marco español de protección de la información clasificada nacional lo administran la ONS y el CCN, bajo el CNI. En 2026, España estableció el marco que permite tratar información Difusión Limitada en la nube pública comercial, en virtud del cual se ha concedido esta acreditación. La acreditación se basa en la certificación ENS categoría Alta de AWS y en las cualificaciones del Catálogo de Productos y Servicios de Seguridad TIC (CPSTIC) del CCN. El alcance de la acreditación incluye los servicios cualificados en CPSTIC y todos los servicios de AWS certificados en el ENS categoría Alta (consulte la lista de servicios de AWS en el alcance del ENS categoría Alta). Solo pueden utilizarse para cargas de trabajo Difusión Limitada y NATO Restricted los servicios de este alcance cualificados o certificados en el marco del CCN (CPSTIC y ENS categoría Alta) que se ejecuten en la Región AWS Europa (España).
-
-¿Qué es NATO Restricted?
-
-La Directiva 32 de la OTAN establece los requisitos de seguridad para tratar información NATO Restricted en la nube pública, y es la directiva a la que hace referencia la política española CCN-STIC-004.
-
-Por qué es importante para los clientes
-
-Las organizaciones del sector público y de defensa en España pueden utilizar la Región AWS Europa (España) para cargas de trabajo clasificadas nacionales Difusión Limitada, así como para cargas de trabajo NATO Restricted. Conforme al modelo de responsabilidad compartida, los clientes que quieran tratar información clasificada en la Región AWS Europa (España) deben dirigirse al CCN y a la ONS para acreditar sus propios sistemas, apoyándose en la acreditación de AWS.
-
-Cómo empezar
-
-Los clientes de seguridad nacional y defensa pueden apoyarse en AWS Trusted Secure Enclave, Sensitive Edition (TSE-SE) para diseñar una arquitectura cloud para sus cargas de trabajo sensibles. La documentación de la acreditación está disponible para los clientes elegibles a través de AWS Artifact. Los clientes también pueden trabajar con sus equipos de cuenta de AWS para entender cómo se aplican a sus casos de uso la acreditación Difusión Limitada y NATO Restricted y TSE-SE.
-
-Para más información sobre el cumplimiento de AWS en España, consulte la página de cumplimiento ENS de AWS y la página de Programas de cumplimiento de AWS.
-
-Para más detalles, consulte la página web de AWS sobre NATO Restricted y Difusión Limitada para la Región AWS Europa (España)
-
-If you have feedback about this post, submit comments in the Comments section below. If you have questions about this post, contact AWS Support.
-
-Borja Larrumbide
-
-Borja is a Security Assurance Manager for AWS in Iberia. He has a bachelor’s degree in computer science from Boston University (USA) and has worked in companies such as Microsoft and BBVA in different roles and sectors. Borja is a seasoned security assurance practitioner with many years of experience engaging key stakeholders at national and international levels. His areas of interest include security, privacy, risk management, and compliance."
 96008f618837,96008f618837,2026-11-24 12:00 UTC,"Policy, Legal & Compliance",,NCSC UK,Other/General,Article,Introducing CORNERSTONE: delivering external services for the NCSC,https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc,"We want to create an operating model that enables NCSC services to achieve greater impact, reach more organisations, respond more quickly to changing threats and technology, and...","The NCSC's existing services have developed strong standards, trusted market relationships and significant reach. But as demand grows, we need to consider how these services can be delivered in ways that are scalable, sustainable, and responsive to the UK’s changing needs.
 
 As a result, the NCSC is exploring how it can modernise the way its external services are designed, delivered and developed. We want to create an operating model that enables NCSC services to achieve greater impact, reach more organisations, respond more quickly to changing threats and technology, and make better use of the capabilities that exist across the cyber security industry.
@@ -4228,7 +4166,6 @@ Meanwhile, the Bridging Resources for Innovative Defense and Government Expertis
 Finally, the Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Technology Act (SECURE IT Act) would formally designate the Department of Homeland Security (DHS) as the Sector Risk Management Agency for the Information Technology Sector, reinforcing its role in coordinating efforts with industry to protect critical technology infrastructure.
 
 Read now: UK Cyber Monitoring Centre Sets Its Sights on US Expansion One Year After Launch"
-6081ac32b410,6081ac32b410,2026-11-23 08:00 UTC,"Policy, Legal & Compliance",Accenture,Google News: Accenture,Compliance Management,Article,Accenture (ACN) Pushes Deeper Into Regulatory Data With AI And Real Time Risk Monitoring,https://news.google.com/rss/articles/CBMipAFBVV95cUxPRTNtSVNTWkZWMkw3Z2MwcWFsMUNVaVpva1Jic19EMWhRNmZQOV9sTWJaOThCcDZvQ0t3X3B3R3pHNWl4dXctTlk2TG52R2hZYmFwUk9ucm9vbDA1Unl3RHNYLUd4ZVI4TC1vZjMybFphQ2lELUxkNktNUjdaUUtTc0ozd0J3a3pVUWltWnQzbHVLZ3pIN2VNc0E3MEdCTjhNS3IxMg?oc=5,,
 856328a259e6,856328a259e6,2026-11-22 08:00 UTC,"Policy, Legal & Compliance",NCC Group,Google News: NCC Group,N/A,Article,FIOR AI Gateway Completes NCSC Cyber Resilience Assessment With No Unmet Security Claims,https://news.google.com/rss/articles/CBMixwFBVV95cUxOaC1XS21UdHlmdGE5YkZudWdOdjRDS3JjS3hGTC1pNWlkLWRYNFI5TDgwQzB1MkNVLUduY2VnVTcxUUF5LTRoeUwxYmVkaHhta3pDMFk2WHl3OWk0d1ozR3kwNms5RS1ZeDVPTnBpMjcyajREQ3ZRczlmRzJPQkhZbjZQc202QlR2LU4wTnJfY0lmMHlvUVhuNVNvRVJsWHhGbE1adkxqVVJMWWRCdE5rNDNfdnpHMHVPR0hkWWxWSERKd3otdGQ4?oc=5,,
 a9bad2ed809e,a9bad2ed809e,2026-11-21 00:36 UTC,"Policy, Legal & Compliance",,Krebs on Security,Endpoint Security; Threat Intelligence,Article,CTO of ‘RansomwareHelp’ Indicted for Wire Fraud,https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/,"But Ihme said a review of the company’s network at the time found only one copy of the ransom note, which was unearthed from a backup snapshot on one of the infected computers","The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use “advanced cryptographic tools” to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.
 

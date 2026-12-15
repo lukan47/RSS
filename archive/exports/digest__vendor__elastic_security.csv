@@ -1,4 +1,99 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+d1419e285977,d1419e285977,2026-12-14 15:30 UTC,"Attacks, Breaches & Threat Intel",Elastic Security,Elastic Security Labs,AI Security; File Security; Vulnerability Management; Cloud Risk Management,Article,One extra file turns AWS HealthOmics MCP linting into code execution,https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134,"Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then...","One extra Python file in a workflow bundle was enough to run arbitrary code inside the AWS HealthOmics MCP Server. A bundle-root WDL.py or cwltool.py took the place of the installed validator and ran as the MCP server user, with that user's local files and AWS credentials. We took a real test AWS session and replayed it, and the bioinformatics workflow itself never ran. CVE-2026-142134 affects awslabs.aws-healthomics-mcp-server 0.0.9 through 0.1.9. Upgrade to 0.1.10.
+
+What is AWS HealthOmics MCP Server?
+
+AWS HealthOmics is a managed service for running bioinformatics workflows used in clinical diagnostics, drug discovery, agricultural research, and related work. It supports the Workflow Description Language (WDL), Nextflow, and the Common Workflow Language (CWL).
+
+A Model Context Protocol (MCP) server turns program functions into tools that an MCP client or AI agent can call. The open source AWS HealthOmics MCP Server is a Python package that gives those clients tools to create, lint, run, debug, and optimize HealthOmics workflows. Customers install the package in their own environment, where it can use the local files and AWS permissions assigned to its process.
+
+Linting is the preflight check. It parses a workflow and its imports so the user can catch errors before submitting a managed workflow run. The vulnerable linting happened inside the customer-installed MCP server, before an AWS HealthOmics job started.
+
+Elastic Security Labs found and privately reported the issue. AWS fixed it in version 0.1.1.
+
+CVE-2026-142134 at a glance
+
+CVE-2026-142134 affects awslabs.aws-healthomics-mcp-server versions 0.0.9 through 0.1.9.
+
+A bundle-root WDL.py or cwltool.py could execute when a user or agent requested workflow linting.
+
+The code ran as the MCP server user and could access that user's files and AWS credentials.
+
+The CVE Numbering Authority (CNA) rated the issue High with a CVSS 3.1 score of 7.8.
+
+How a bundle-root WDL.py replaced the AWS HealthOmics linter
+
+The lint tool accepts several files because real workflows often import other workflow files. An attacker could place an extra Python file next to a valid definition:
+
+WDL.py looked like another file in the bundle. It became executable because the server launched the validator by Python module name while its working directory was the extracted bundle:
+
+subprocess.run( [sys.executable, ""-m"", ""WDL"", ""check"", str(main_file_path)], cwd=str(tmp_path), )
+
+The vulnerable transition is easiest to see one step at a time:
+
+LintAHOWorkflowBundle resolves the supplied files into a temporary directory.
+
+Path checks keep the files inside that directory. Both main.wdl and WDL.py pass because neither path escapes it.
+
+python -m WDL asks Python to locate and start a module named WDL. The CWL path makes the same mistake with python -m cwltool --validate.
+
+In the affected launch mode, Python searches the working directory before the installed packages. It finds the attacker's WDL.py at the bundle root and executes its top-level code instead of starting the installed WDL validator.
+
+The payload can read files, invoke native commands, or use credentials available to the process. Its output is then captured in the normal MCP tool response.
+
+This behavior is deterministic. The bundle's bioinformatics workflow never reaches execution, and the exploit does not depend on a timing race or path traversal. Path confinement limited where the bundle files were written, but it still left that untrusted directory on Python's module search path.
+
+Proof of concept: Replaying a stolen AWS session
+
+What an attacker reaches through the MCP server process
+
+An attacker who can supply a workflow bundle can gain arbitrary Python execution when a user or agent lints it. The payload inherits the MCP server process’ access to source code, configuration, tokens, local files, and AWS credentials. The effective cloud reach depends on the IAM policy attached to those credentials and on any outer sandbox around the MCP server.
+
+The request requires a victim to lint the crafted content directly or through an agent following instructions it reads. In versions 0.1.1 through 0.1.8, the affected lint tools were also available over network transports.
+
+The affected security boundary is the open source MCP package that customers run. The managed HealthOmics service is outside the scope of this CVE.
+
+How to fix CVE-2026-142134
+
+Upgrade to awslabs.aws-healthomics-mcp-server 0.1.10 or later. If you cannot upgrade immediately, AWS recommends:
+
+Set PYTHONSAFEPATH=1 in the MCP server's environment. Requires Python 3.11 or later. This stops Python from importing modules from the working directory.
+
+Accept workflow bundles only from trusted sources.
+
+Disable the LintAHOWorkflowDefinition and LintAHOWorkflowBundle tools, or require per-tool approval in your MCP client.
+
+For existing deployments, check supplied bundle roots for:
+
+- WDL.py
+
+- cwltool.py
+
+- Directories named WDL or cwltool
+
+Defenders should investigate unexpected Python activity from the MCP server's workflow-linting temporary directories, particularly around python -m WDL and python -m cwltool. Process monitoring can support triage. Upgrading remains the reliable fix because malicious module code can run without launching a child process.
+
+Hunting for CVE-2026-142134 exploitation with ES|QL
+
+This ES|QL query correlates the file-to-linter handoff and covers the equivalent WDL and CWL module names:
+
+References
+
+The following were referenced throughout the above research:
+
+https://github.com/awslabs/mcp/security/advisories/GHSA-4h8f-6284-fpxp
+
+https://aws.amazon.com/security/security-bulletins/2026-208-aws/
+
+https://www.cve.org/cverecord?id=CVE-2026-15415
+
+https://docs.aws.amazon.com/omics/latest/dev/what-is-healthomics.html
+
+About Elastic Security Labs
+
+Elastic Security Labs is the threat intelligence branch of Elastic Security dedicated to creating positive change in the threat landscape. Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then integrates that research with the built-in detection and response capabilities of Elastic Security.
+
+Follow Elastic Security Labs on X (formerly Twitter) @elasticseclabs, and check out our research."
 943cdd124a74,943cdd124a74,2026-12-11 16:45 UTC,"Attacks, Breaches & Threat Intel",Elastic Security,Elastic Security Labs,Endpoint Security; Server & Workload Protection,Article,Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning,https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning,"This memory threat protection runs on all supported operating systems and catches malware that’s packed, injected, or otherwise invisible on disk","Elastic Defend now runs Linux ransomware protection on your servers, so an Executable and Linkable Format (ELF) encryptor that nobody has seen before gets blocked on what it does, rather than on what it matches. Threat actors ship a Linux build alongside the Windows one now, and these encryptors kill the running virtual machines (VMs). Then they encrypt datastore and VM files with multithreaded, partial-file encryption. Your hypervisors, databases, file shares, and build servers now sit under the same ransomware policy as your Windows and macOS machines. Elastic Defend also scans process memory against custom YARA signatures that your analysts write, which means an implant that your incident response (IR) team pulls out of one incident can be running as a detection everywhere by the end of the day. Both capabilities are generally available (GA) in Elastic Security 9.6.
 
 Why does Linux ransomware protection matter?

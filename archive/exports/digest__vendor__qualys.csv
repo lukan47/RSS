@@ -1,4 +1,314 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+894387b7b66b,894387b7b66b,2026-12-14 22:11 UTC,General Security News,Qualys,Qualys Blog,Vulnerability Management,Article,NSPM-19: What Security Leaders at Federal Agencies Need to Know,https://blog.qualys.com/product-tech/2026/12/14/nspm-19-what-security-leaders-at-federal-agencies-need-to-know,"Tools that find and exploit weaknesses at machine speed are now in attackers’ hands, and they shrink the time defenders have between a flaw appearing and an adversary exploiting it","On December 11, the White House issued National Security Presidential Memorandum 19, “Strengthening American Cybersecurity in the Era of Super Intelligence.” It gives every federal civilian agency a set of dated cybersecurity tasks, and it puts the Office of the National Cyber Director (ONCD), part of the White House, in charge of tracking them.
+
+If you lead security at an agency or a component, most of what the memo asks will look familiar. A few things are new, and those deserve your attention first. This post covers why the memo exists, what it requires, a summary of the parts you are already doing, and what has changed.
+
+The conditions that prompted NSPM-19
+
+AI has permanently changed the threat landscape. Tools that find and exploit weaknesses at machine speed are now in attackers’ hands, and they shrink the time defenders have between a flaw appearing and an adversary exploiting it.
+
+The past two months have shown what that means in practice. A series of intrusions has been disclosed across federal systems, in civilian, defense, and intelligence organizations alike. According to media reports, federal officials suspect AI tools played a part in many of these recent incidents. The details of any one case matter less than the observable pattern: the risk of AI-enabled cyberattacks is real and here now.
+
+A threat that moves this fast calls for direction from the top. Agencies have worked through CISA directives and FISMA requirements for years, but that work runs through separate channels with uneven visibility. NSPM-19 adds a presidential instruction, firm dates, and a White House record of every deliverable. That record runs alongside CISA and FISMA reporting and does not replace them.
+
+NSPM-19 will not solve everything, nor does it make new funding available. Nonetheless, it is an important step. It makes the security of federal systems a White House priority and treats advanced AI, which the memo calls “Super Intelligence” (SI), as a tool for defenders rather than solely a threat.
+
+Understanding NSPM-19 requirements
+
+Sections 2 and 6 of the memorandum set the tasks for each federal civilian agency, to be done with SI tools “as authorized, appropriate, and effective.” In shorthand:
+
+Deadline
+
+Requirement
+
+NSPM-19 Section
+
+December 26, 2026
+
+Name a senior official as the agency’s Action Officer
+
+Sec. 6(b)
+
+January 10, 2027
+
+Build a dynamically maintained inventory of internet-facing IT and OT systems
+
+Sec. 2(a)(i)
+
+February 9, 2027
+
+Identify high-impact systems, and set the parameters for deeper vulnerability scans and artifact analysis on them
+
+Sec. 2(a)(v), (vii)
+
+March 11, 2027
+
+Complete a risk assessment of every inventoried system. Then remediate, document compensating controls, or remove internet exposure that isn’t operationally necessary
+
+Sec. 2(a)(ii)
+
+60 days after the inventory
+
+Assess each high-impact system, then remediate or document compensating controls
+
+Sec. 2(a)(vi)
+
+June 9, 2027
+
+Extend the deeper vulnerability analysis to all other systems
+
+Sec. 2(a)(viii)
+
+December 11, 2027
+
+Remove or replace outdated and end-of-life systems, under a prioritized roadmap and subject to appropriations
+
+Sec. 2(a)(iii)
+
+No date given
+
+Send two written summaries to the National Cyber Director and National Security Council staff covering findings, inventory gaps, validated vulnerabilities, and remediation milestones
+
+Sec. 2(a)(iv), (ix)
+
+Inventories and assessments must be protected as controlled unclassified or classified information where appropriate. The military departments are excepted, and national security systems still follow NSPM-12.
+
+The rest of the memo looks outward. It orders work on critical infrastructure, a review of federal incident response policy, and penalty relief for companies that disclose and fix problems. Those tasks land on the White House, CISA, and regulators.
+
+Familiar territory: what has been mandated before
+
+Seasoned cybersecurity leaders will recognize most of the directives given in NSPM-19: up-to-date asset inventories, thorough vulnerability assessments, risk-based prioritization and remediation, and decommissioning end-of-life hardware and software products. In fact, most of Section 2 restates work that CISA’s Binding Operational Directives (BODs) and FISMA already require. The memo neither mentions those mandates nor rescinds them, so both sets of obligations now run in parallel.
+
+Requirement
+
+NSPM-19 says
+
+Already required by
+
+What that mandate says
+
+Asset inventory
+
+Inventory internet-facing IT and OT systems by January 10, 2027
+
+BOD 23-01
+
+“Perform automated asset discovery every 7 days” across all IP-addressable assets; in force since April 3, 2023
+
+Risk-based remediation
+
+Assess each inventoried system by March 11, 2027, then fix on a risk-prioritized timeline
+
+BOD 26-04
+
+Remediation deadlines set by exposure, known-exploited status, automatability and impact, as short as three days; in effect since December 7, 2026
+
+End-of-life systems
+
+Remove or replace outdated and end-of-life systems by December 11, 2027
+
+BOD 26-02
+
+Decommission end-of-support edge devices by February 5, 2027; replace the rest by August 5, 2027
+
+High-impact systems
+
+Identify high-impact systems, as defined in FIPS 200, by February 9, 2027
+
+FISMA, FIPS 199 and FIPS 200
+
+Every federal system already carries a low, moderate or high impact rating
+
+Two differences stand out:
+
+The inventory NSPM-19 asks for is narrower than BOD 23-01’s. The former covers only internet-facing systems, while the latter applies to all IP-addressable assets, whether internal or external.
+
+The end-of-life requirement in NSPM-19 is broader than that of BOD 26-02. The new memorandum mandates a roadmap for removing or replacing all outdated or end-of-life (EOL) systems. CISA BOD 26-02, on the other hand, requires only that end-of-support edge devices, such as firewalls, routers, and VPN gateways, be decommissioned and replaced.
+
+Either way, an agency that is current on its BODs already holds most of the data the memo asks for.
+
+Covering new ground: what’s new in NSPM-19
+
+Four things in NSPM-19 are new for agency security leaders.
+
+1. The authority, and who you report to. This is a presidential directive, not a CISA BOD. Oversight sits with the National Cyber Director, working with the National Security and Homeland Security Advisors, and your summaries go to ONCD and National Security Council staff. Much of the underlying information is what you already produce for CISA, repackaged as a written account of findings, gaps, and milestones. The shift may signal an appetite for cybersecurity managed more centrally, from the White House rather than from a component of DHS.
+
+2. The Action Officer. Every agency head with responsibilities under the memo must name a senior official to the role by December 26. The memo defines the job only as the channel through which deliverables reach ONCD. It says nothing about the officer’s authority, or about what happens if an agency falls behind. In practice, this is a new responsibility for an existing leader, who becomes the agency’s named point of contact on a White House tracker.
+
+3. The timelines. The memo sets fresh deadlines running from 15 days to 12 months, with ONCD and the Homeland Security Advisor convening regular interagency progress reviews. Most of the data should already be on hand from earlier mandates. The one task without a clear precedent is the “deeper” vulnerability analysis of system artifacts, which the memo leaves each agency to scope. The two written summaries carry no due date yet, so expect ONCD to set one.
+
+4. Grant conditions. Within 60 days, the Homeland Security Advisor must review existing federal funding programs that support preparedness, resilience, cybersecurity and critical infrastructure. Where the law allows, that funding is to be conditioned on minimum, risk-based cybersecurity practices.
+
+It’s important to emphasize one point: NSPM-19 provides no new funding for Federal Civilian Executive Branch (FCEB) agency cyber initiatives. The programs in question are existing grants to states, localities, and infrastructure operators, and the memo as a whole is subject to available appropriations. What it signals is that carrots and sticks are coming, and agencies that run grant programs should expect to be pulled into the review.
+
+How Qualys helps FCEB agencies meet NSPM-19
+
+Most of what NSPM-19 asks for is asset, exposure, and remediation data, kept current and ready to report. Qualys brings that data into one platform, which is FedRAMP High authorized for government use.
+
+Asset inventory
+
+Qualys continuously discovers internet-facing assets, including ones an agency didn’t know it had, and flags risks. A specially-crafted packet maps domains and IP addresses to backend hosts and systems, providing evidence that an asset can actually be reached from the internet and stating through which external gateway it can be reached. The output is a dynamic inventory that stays current.
+
+OT and IoT device management
+
+Qualys Enterprise TruRisk Management ingests data from a variety of sources, including application security tools, cloud security products, OT/IoT security platforms, and more. As a result, customers can maintain a single unified inventory of all assets and exposures across all environments.
+
+Risk-based remediation
+
+Qualys scores every finding by real-world risk and tracks it against the applicable remediation deadline. Automated remediation runs from the same platform, so findings are closed after they have been patched or otherwise mitigated.
+
+End-of-life systems
+
+Qualys tracks end-of-life and end-of-support hardware and software, with up to 12 months of advance notice. That gives agencies the evidence base for a replacement roadmap.
+
+High-impact systems
+
+Asset criticality and mission context let teams mark high-impact systems and filter every view by them.
+
+Reporting
+
+Dashboards and reports show inventory coverage, open findings, and remediation status, the raw material for the written summaries ONCD expects.
+
+Across all of this, Qualys applies AI to confirm which findings are exploitable on live assets and to prioritize and guide remediation. That fits the memo’s call to use AI tools where they are authorized, appropriate, and effective.
+
+Learn more by requesting a demo today.
+
+Sign Up Now
+
+Conclusion
+
+NSPM-19 asks for little that agencies haven’t been asked for before. What changes is who is asking, who is watching, and who in your agency answers for it.
+
+There are three steps worth taking now:
+
+Make sure the head of your agency appoints an Action Officer before December 26. Develop a process for how components will feed the Action Officer the information required by NSPM-19.
+
+Map your existing BOD and FISMA data to the memo’s tasks, and note the gaps.
+
+Watch for ONCD guidance on the format and timing of the two summaries, and on how the memo squares with existing CISA reporting.
+
+The recent run of intrusions shows the stakes. Whether this memo changes outcomes will depend on the follow-through at ONCD and inside each agency."
+022d5208c8d8,022d5208c8d8,2026-12-14 17:57 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Server & Workload Protection; Endpoint Security,Article,Windows 11 Update Boot Loops: Identify Patch Risk Before You Deploy,https://blog.qualys.com/product-tech/2026/12/14/windows-11-update-boot-loops-identify-patch-risk-before-you-deploy,"Executive Summary Microsoft has confirmed that Windows 11 updates released on or after October 28, 2026, can stop some PCs from starting, leaving them in repeated reboots or...","Executive Summary
+
+Microsoft has confirmed that Windows 11 updates released on or after October 28, 2026, can stop some PCs from starting, leaving them in repeated reboots or recovery screens. The cause is an older disc-burning driver that many teams don’t know is still installed. KB5127936 is the latest in a run of updates that fixed one problem and caused another. Below, we explain why it happens and how to tell which patches you can trust before you deploy. Qualys TruRisk Eliminate 2.0 scores the reliability of every patch in its catalog as soon as the vendor releases it, so IT Operations teams can see which patches are likely to cause trouble before they deploy. Patch urgency and patch reliability belong in the same conversation.
+
+The Windows 11 Update That Stops PCs from Starting
+
+The update was intended to improve Windows 11 stability. Instead, some PCs won’t start.
+
+On December 2, 2026, Microsoft confirmed a new known issue: after installing Windows 11 updates released on or after October 28 and restarting, some PCs reboot repeatedly, freeze at the Windows logo, or open Automatic Repair or the recovery screen.
+
+At a glance
+
+Originating update: KB5127936, the October 28 preview update (OS build 26300.9818 for Windows 11 26H2).
+
+Cause: An older driver installed by Adobe Photoshop Elements 9 and older Roxio, Corel, and Sonic disc-burning software.
+
+Affected: Windows 11 26H2, 26H1, 25H2, and 24H2. No Windows Server versions are listed.
+
+The incident disrupted IT operations, with boot loops, repeated restarts, and Automatic Repair failures leaving affected systems unable to start normally. Recovering these devices required individual intervention, increasing IT support workloads.
+
+Microsoft released fixes on December 8, 2026, through security updates KB5135566 and KB5135564, addressing the issue and preventing further occurrences. However, devices already stuck in boot loops may still require manual recovery.
+
+Why an Old Driver Can Stop a Modern PC
+
+The problem sits where old software meets new security. When virtualization-based security (VBS) is turned on, Windows can’t load the old PxHlpa64.sys driver during startup, so the PC never finishes booting. KB5127936 was also part of Microsoft’s push to turn on Memory Integrity, a VBS feature that blocks incompatible drivers, on more Windows 11 25H2 and 26H2 devices.
+
+The driver is easy to miss. It was installed years ago with photo or disc-burning software, and it can still be there on PCs that no longer have a disc drive. Nobody uses it, nobody tracks it, and it only surfaces when a PC stops starting.
+
+Why Teams Have Learned Not to Trust a Patch
+
+Vendors test every update, but no vendor can test every driver and application combination in the field. Issues surface in real environments, and IT teams are the first to find them.
+
+Recent examples:
+
+Patch
+
+Released
+
+What went wrong
+
+KB5126646 (Server 2025)
+
+Oct 13, 2026
+
+Exchange Outlook on the web (OWA) sign-in fails, mail sticks in the Outbox, and mailbox replication breaks.
+
+KB5127936 (Windows 11 preview update)
+
+Oct 28, 2026
+
+Boot loops and Windows logo freezes on PCs with an older disc-burning driver.
+
+KB5131090 (Server 2022)
+
+Nov 10, 2026
+
+Activation and Key Management Service (KMS) commands (slmgr) fail with 0x80041008, blocking Citrix image prep. SQL linked server connections stay open, and Windows Server Update Services (WSUS) hides sync error details.
+
+KB5131085 (Server 2019)
+
+Nov 10, 2026
+
+SQL linked server connections stay open, slowing servers over time. Activation and KMS commands also fail with 0x80041008.
+
+KB5131096 (Windows 10 ESU / LTSC 2021)
+
+Nov 10, 2026
+
+Stricter PowerShell signature checks can fail scripts with invalid UTF-8 encoding. Activation commands fail with 0x80041008.
+
+Each of these updates was needed, and each landed on some teams as an outage. The gap between a patch release and an official acknowledgment is where fleets get hurt. KB5127936 was available for 5 weeks before Microsoft confirmed the issue, and users had been reporting boot loops on forums for more than a week before that.
+
+The real problem isn’t how fast teams can deploy. It’s how sure they are when they do. They hold back because one bad patch can cost more than the vulnerability it fixes. Close that confidence gap, and every patch decision gets faster.
+
+Predict Patch Behavior Before You Deploy
+
+Qualys TruRisk Eliminate, powered by TruConfidence, its Remediation and Orchestration Intelligence engine, assigns a Patch Reliability Score to every patch in its catalog, assessed as soon as the vendor releases it. It gives remediation teams the confidence to decide how to deploy each one. The score combines two sources of evidence:
+
+Public signals. Large language models (LLMs) mine Microsoft discussion forums, community forums, and vendor websites, where IT teams report compatibility issues with drivers and applications. That is where the KB5127936 boot loops first showed up.
+
+Deployment telemetry. More than 3,000 customers have deployed more than 500 million patches through Qualys, showing which patches get rolled back and which vulnerabilities get reopened.
+
+Correlating the two shows whether a patch is actually causing problems. If no issues surface, the patch is marked High Reliability. If the reports are legitimate and the patch is known to cause issues, it is marked Low Reliability.
+
+What AI-Powered Patch Reliability Scoring Flagged
+
+KB5127936 (Windows 11): PCs stuck in boot loops → Low Reliability
+
+KB5126646 (Server 2025): Outlook on the web sign-in failed → Low Reliability
+
+KB5131090 (Server 2022): Activation and KMS commands failed → Low Reliability
+
+Low Reliability. Now What?
+
+A Low Reliability score doesn’t mean you should skip the patch. It means not pushing it everywhere at once. The vulnerabilities it fixes are still open, so the goal is to close them without breaking production.
+
+Hold Low-Reliability Patches Until They’re Ready. Sometimes the right call is to hold it back completely until validation is complete or Microsoft ships a patch. For updates like KB5127936, KB5132061, KB5131096, KB5126646, KB5131080, KB5131077 and KB5131090Patch Blocking Rules in TruRisk: Eliminate keep them out of deployment while validation is underway.
+
+Test it in rings. Send it through ring-based deployment from a lab group to a pilot with representative hardware before it reaches production.
+
+Remove what breaks it. When reports point to a specific driver or application, like PxHlpa64.sys here, uninstall it first, then deploy.
+
+Reduce the risk in the meantime. Where a mitigation exists for the vulnerabilities the patch fixes, apply it with TruRisk Eliminate while the patch is on hold.
+
+Best Practices for Safer Patch Rollouts
+
+Deploy high-reliability patches with confidence. TruConfidence shows a patch’s reliability before it reaches a single device, so these can go out broadly.
+
+Do not deploy low-reliability patches in one go. Hold them, or stage them to a small pilot group on representative hardware first.
+
+Clean out software nobody uses. Old applications and drivers, like the disc-burning software behind this boot loop, add risk to every update.
+
+Avoid the next boot-loop story. Check reliability scores before every deployment wave, and keep BitLocker recovery keys accessible.
+
+Patch Faster, With Fewer Surprises
+
+Every patch closes one risk and can open another. KB5127936 won’t be the last update to break something in the field, and the next one may hit a driver or application no one remembers installing. Waiting for the vendor to confirm the issue leaves fleets exposed either way.
+
+TruRisk Eliminate gives teams the confidence to remediate at machine speed. It shows how reliable each patch is before it goes out, so IT Operations teams can roll out high-reliability patches broadly, stage the rest, and remove the software that makes a patch risky in the first place.
+
+See how TruRisk Eliminate scores every patch before you deploy it. Start a free trial of Qualys TruRisk Eliminate."
 31729d196584,747ae08aa600,2026-12-09 21:49 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Server & Workload Protection,Article,"NemesIIS, iis2bleed, and CVE-2026-105519: A Dual-Patch Remediation Guide for Microsoft IIS",https://blog.qualys.com/vulnerabilities-threat-research/2026/12/09/nemesiis-cve-2026-142748-find-and-fix-exploited-asp-net-servers-now,"Public proof-of-concept code is already available, and the UK National Cyber Security Centre (NCSC) confirmed active exploitation on December 9 and is urging organizations to...","Executive Summary
 
 CVE-2026-142748, nicknamed NemesIIS, is a critical (CVSS 9.8) code injection vulnerability in Microsoft .NET Framework. It can let an unauthenticated attacker run code remotely (remote code execution, or RCE) on servers using the vulnerable ASP.NET functionality. Microsoft fixed it in its December 8, 2026 security updates. Public proof-of-concept code is already available, and the UK National Cyber Security Centre (NCSC) confirmed active exploitation on December 9 and is urging organizations to act immediately. CISA added it to its Known Exploited Vulnerabilities (KEV) catalog on December 9, with a December 12 deadline for US federal agencies. Any internet-facing IIS server running ASP.NET on an affected .NET Framework version should be treated as a priority. Patch and restart now. Where you cannot patch today, restrict access to the service and plan an isolate-and-rebuild if compromise is suspected.
@@ -1782,366 +2092,4 @@ This upgrade to the learning system does not impact your Qualys Platform (vulner
 Who do I contact if I have additional questions?
 
 If you have any remaining questions, please reach out to training@qualys.com."
-18b5959259c8,a3d815e35bcf,2026-11-20 17:29 UTC,General Security News,Qualys,Qualys Blog,Vulnerability Management,Article,A Technical Guide to Mitigate Java4Shell with TruRisk Eliminate,https://blog.qualys.com/qualys-insights/2026/11/20/a-technical-guide-to-mitigate-java4shell-with-trurisk-eliminate,This remote code execution chain has only been mentioned as achieved by the vulnerability researchers,"Executive Summary
-
-Java4Shell (CVE-2026-114938) is a heap out-of-bounds write in HotSpot’s AVX-512 Base64 decoder on x86-64. Calif reported it and showed pre-auth RCE in Keycloak, Jira, Confluence, Artifactory, Jenkins, and PingFederate. Nobody has reported exploitation in the wild as of November 17, 2026. CISA issued an alert that same day, urging everyone to patch now.
-
-Your Java4Shell Response Plan
-
-Patch to Oracle 17.0.21.1, 21.0.13.1, 25.0.5.1, or 27.0.1.1, or to your vendor’s build with JDK-8393212.
-
-If you can’t patch today, start the JVM with -XX:-UseBASE64Intrinsics and restart it.
-
-You’re only exposed on an x86-64 CPU with AVX-512 VBMI. ARM64 isn’t affected.
-
-Tip for Qualys customers: you can apply the step 2 flag with TruRisk Eliminate, targeting only the hosts that need it and rolling it back in one click.
-
-Affected Java Builds and Their Fixed Releases
-
-Oracle shipped the fixed builds on November 17, 2026. October’s builds are still vulnerable.
-
-Product
-
-Range
-
-Vulnerable
-
-Fixed build (Oracle)
-
-Oracle Java SE / OpenJDK
-
-17
-
-17.0.6 to 17.0.21
-
-17.0.21.1
-
-Oracle Java SE / OpenJDK
-
-21
-
-Below 21.0.13.1
-
-21.0.13.1
-
-Oracle Java SE / OpenJDK
-
-25
-
-Below 25.0.5.1
-
-25.0.5.1
-
-Oracle Java SE / OpenJDK
-
-27
-
-Below 27.0.1.1
-
-27.0.1.1
-
-OpenJDK (end of life)
-
-18 to 20, 22 to 24, 26
-
-All
-
-None. Move to a supported line
-
-Oracle Java SE 8 Enterprise Performance Pack
-
-8
-
-8u511-perf
-
-8u513-perf
-
-Oracle GraalVM for JDK
-
-17 / 21
-
-Below the fix
-
-17.0.21.1 / 21.0.13.1
-
-Oracle GraalVM Enterprise Edition
-
-21.3
-
-Below the fix
-
-21.3.20.1
-
-Distro packages built before the fix are vulnerable even when the version looks current. Ubuntu’s 17.0.21.0.3 and Oracle Linux’s 17.0.21 are two examples.
-
-How the Java4Shell Attack Chain Works
-
-This is a typical Java4Shell attack chain:
-
-The attacker needs a Base64 decode value they can control. Vulnerability discoverers were able to reach this pre-authentication condition via authentication in Keycloak, Jira, Confluence, Artifactory, Jenkins and PingFederate, and after login in Kafka, Solr, Elasticsearch, Gerrit and Spinnaker. A Java client that opens a TLS connection to a malicious server is exposed too.
-
-The attacker then sends valid decodes until the server compiler compiles the fast path, then the bad input: 64 valid characters and one =, or 128 and one = on older 17 builds.
-
-The target must pass the gates in the source. The JVM must see avx512_vbmi and avx512bw with UseAVX=3, the intrinsic must be on, and on 17u the input must be longer than 128 characters.
-
-The stub’s tail handling goes wrong. The next section walks through it.
-
-On a fixed build, or with the intrinsic off, nothing happens. Otherwise, 62 or 63 bytes land past the destination array on the Java heap.
-
-Vulnerability researchers mentioned that they groomed the heap (G1 regions, thread-local allocation buffers) to turn that write into code execution. Unsuccessful exploitation will lead to a denial-of-service condition on the endpoint.
-
-This remote code execution chain has only been mentioned as achieved by the vulnerability researchers. Nobody has reported it in the wild yet.
-
-Tracing Java4Shell to Its Root Cause
-
-Based on the jdk17u source at the fix commit, HotSpot generates the stub in generate_base64_decodeBlock (it shows up as implDecode at runtime), and C2 calls it from java.util.Base64$Decoder.decode0 once that method is hot. JDK-8268276 added the AVX-512 decoder in JDK 18 and JDK-8296735 backported it to 17.0.6, so 17.0.5 and older are clean.
-
-The whole vector decoder sits inside if (VM_Version::supports_avx512_vbmi() && VM_Version::supports_avx512bw()). Without both features HotSpot only builds the scalar 4-character loop, which is fine. 17u has no AVX2 decoder; the AVX2 tables in that file are for encoding. MIME input goes straight to the scalar loop. Basic and URL input take the vector path once it’s longer than 128 characters.
-
-The vector code decodes 64 characters a pass, and L_finalBit handles the last 1 to 63. Before the fix, a tail of 1 to 3 characters ending in = gave an output size of 0, and the padding step subtracted 1 from it. The output mask then came from bzhiq with an index of -1. bzhiq only reads the low 8 bits of the index, so -1 became 255, nothing got cleared and the mask stayed all ones. The final masked store wrote a full 64 bytes where it should have written none.
-
-The exact trigger condition on 17u follows from the control flow. The input must be longer than 128 characters and go through the basic or URL decoder, since MIME goes to the scalar loop. Inputs of 256 characters or more run through 256-character passes, then everything runs through 64-character passes, so the tail left at L_finalBit is the length modulo 64. Every character in those passes must be valid Base64; a = or any other bad character inside a pass makes the stub exit early and hand the rest to Java. The tail must be 1 to 3 characters ending in =, and any non-padding character in it must also be valid. Put together, the bad lengths are 64k + 1 to 64k + 3 for k of 2 or more: 129 to 131, 193 to 195, 257 to 259 and so on. Legitimate padded Base64 always has a length that’s a multiple of 4, so none of these inputs is valid anyway. Unpadded values such as JWT segments can have other lengths, but they never end in =. That makes length modulo 64 plus a trailing = a tighter hunting signal than “not a multiple of 4”.
-
-The fix, JDK-8393212, adds four lines at L_finalBit: if fewer than 4 characters remain, jump to L_bruteForce, the scalar path. The commit title is “Base64 optimization improvements”, which tells you nothing.
-
-The fix closes the underflow and causes no other change. The new check runs before the stub computes either the input mask or the output size. With 4 or more characters left, the output size starts at (length / 4) × 3, which is at least 3. Padding takes off at most 2, so the size stays at 1 or more and bzhiq always gets a valid index. A tail made only of = fails the validity check and drops to the scalar loop. Tails of 1 to 3 characters never reach the vector code at all. I checked memory safety only. I didn’t check whether the stub decodes every odd-length tail of 4 to 63 characters correctly, and the fix doesn’t touch that logic.
-
-No CWE is assigned yet. I’d file it as an integer underflow (CWE-191) that causes an out-of-bounds write (CWE-787). Windows x64 gets the same vector code; the function only differs in how it reads its arguments there. I’ve only read the 17u source. Calif’s shorter trigger on newer lines suggests a lower threshold than 128 characters there, but I haven’t confirmed it.
-
-Confirm Exposure From Inside the Java Runtime
-
-A JVM is exposed only when all four of these conditions are true:
-
-It runs on an x86-64 CPU with avx512f, avx512bw, avx512vbmi and bmi2. That covers Intel Ice Lake, Sapphire, Emerald and Granite Rapids, and AMD Zen 4 and newer. Skylake-SP and Cascade Lake have AVX-512 but no VBMI.
-
-It’s OpenJDK 17.0.6 or later, or 18 to 27, below the fixed builds. Oracle’s 8u511 Enterprise Performance Pack counts too, because it ships a 17-based VM.
-
-UseAVX=3 and UseBASE64Intrinsics=true, which are the defaults on those CPUs.
-
-Attacker input reaches the basic or URL decoder in java.util.Base64. Basic auth and JWT parsing do this before login.
-
-A quiet service isn’t safe. The attacker warms up C2 with valid decodes first.
-
-The OS doesn’t change the bug. Windows x64 gets the same generated code as Linux, though only Linux has public testing.
-
-I wouldn’t rely on /proc/cpuinfo. It doesn’t exist outside Linux, and an empty result looks like “not affected”. Ask the JVM what it sees instead, on any OS: java -Xlog:os+cpu -version 2>&1 | grep -oE ‘avx512f|avx512bw|avx512_vbmi|bmi2’ | sort -u java -XX:+PrintFlagsFinal -version 2>/dev/null | grep -E ‘ (UseAVX|UseBASE64Intrinsics) ‘
-
-All four flags, UseAVX = 3 and UseBASE64Intrinsics = true mean that runtime is exposed. Run the check with each java binary on the host, since each runtime reports its own settings.
-
-Turn the intrinsic off with -XX:-UseBASE64Intrinsics and restart the JVM. With that flag HotSpot never generates the stub, which I confirmed in the source and on a live JVM. Oracle hasn’t published it as a workaround.
-
-Control
-
-Impact
-
-Trade-off
-
--XX:-UseBASE64Intrinsics
-
-Low
-
-Base64 decoding falls back to plain Java and runs slower. No one has published a number
-
--XX:UseAVX=2
-
-High
-
-Also stops it, since the VBMI decoder never gets built, but it drops every AVX-512 optimization. ARM64 JVMs won’t start with it
-
-Move to non-VBMI or ARM hosts
-
-High
-
-Migration work, and a reschedule back onto a VBMI node re-exposes you
-
-Skip -XX:DisableIntrinsic=_base64_decodeBlock. Upwind reports it fails unless you also pass -XX:+UnlockDiagnosticVMOptions.
-
-CISA’s alert also suggests validating Base64 at the application boundary, enforcing input-size limits and limiting unauthenticated access. Boundary validation helps if it rejects padded input whose length isn’t a multiple of 4 before the decoder runs. Size limits won’t: the trigger is 65 characters on newer lines, shorter than most Basic-auth and JWT values. Limiting unauthenticated access works, but it means network ACLs or a VPN in front, because the vulnerable decode happens before login.
-
-Mitigate Java4Shell with TruRisk Eliminate
-
-For Qualys customers, the Java4Shell mitigation is available now with TruRisk Eliminate on Linux and Windows hosts, linked to QIDs such as 389494. As additional QIDs are released for different operating systems, we will test them and add support. The Cloud Agent runs it on the hosts you pick. Before it changes anything, it checks that the host has an AVX-512 VBMI CPU and an affected Java runtime, so hosts that can’t hit the bug are left alone. On the hosts that can, it adds -XX:-UseBASE64Intrinsics to JAVA_TOOL_OPTIONS and keeps whatever value was already there.
-
-The setting takes effect when each JVM restarts, so plan restarts with the application owners. Windows services pick it up after a host reboot. After the change, the agent reports every running Java process with its effective setting, worked out in the order HotSpot applies options. A JVM it can’t read shows up as unknown, so you know where to look instead of assuming it’s covered.
-
-Rollback is one click in the console and restores the previous value. The mitigation doesn’t reach containers; set the flag in the image or pod spec for those. Treat it as a bridge to the patched builds, since Oracle hasn’t published the flag as a workaround.
-
-Code execution is not the only outcome. A successful exploit chain can read Java heap memory before it runs any attacker code. That memory can hold private keys, tokens, and personal data. CISA also warns that crafted input can crash the JVM, so availability is at risk too. Java clients are exposed as well. The researchers report a client-side exploit in which a Java program is compromised simply by connecting over TLS to a malicious server.
-
-Frequently Asked Questions (FAQ)
-
-What is Java4Shell (CVE-2026-114938)?Java4Shell is a heap out-of-bounds write in the AVX-512 Base64 decoder of the HotSpot JVM on x86-64. A malformed Base64 value can make the decoder write 62 or 63 bytes past the end of an array on the Java heap. Researchers turned that into pre-authentication remote code execution in Keycloak, Jira, Confluence, Artifactory, Jenkins and PingFederate.
-
-Which Java versions are affected by Java4Shell?OpenJDK 17.0.6 and later, and versions 18 to 27, are affected below the fixed builds. Oracle’s 8u511 Enterprise Performance Pack is also affected because it uses a 17-based VM. Oracle released the fixed builds on November 17, 2026: 17.0.21.1, 21.0.13.1, 25.0.5.1, 27.0.1.1 and 8u513-perf. Vendor builds that include fix JDK-8393212 are also safe. Java 8 standard and Java 11 are not affected.
-
-Is Java4Shell being exploited in the wild?No exploitation in the wild had been reported as of November 17, 2026. Remote code execution has only been demonstrated by researchers. CISA issued an alert the same day urging organizations to patch now.
-
-How do I know if my Java runtime is exposed to Java4Shell?A Java runtime is exposed only when all four conditions are true. It runs on an x86-64 CPU with AVX-512 VBMI. It’s an affected version. UseAVX=3 and UseBASE64Intrinsics are on, which are the defaults on those CPUs. And attacker input reaches the Basic or URL Base64 decoder. Check by asking each Java binary what it sees, not by reading /proc/cpuinfo. ARM64 is not affected.
-
-How can I close the Java4Shell vulnerability if I can’t patch yet?You can mitigate it by starting the JVM with -XX:-UseBASE64Intrinsics and restarting it. With this flag, HotSpot never generates the vulnerable code. Oracle hasn’t published it as an official workaround, so treat it as a bridge until you can patch.
-
-How do I mitigate Java4Shell with TruRisk Eliminate?Apply -XX:-UseBASE64Intrinsics with TruRisk Eliminate through the Qualys Cloud Agent. It automatically targets only Linux and Windows hosts that have an AVX-512 VBMI CPU and an affected Java runtime. It keeps existing JAVA_TOOL_OPTIONS values, reports the effective setting for every running Java process and offers one-click rollback."
-89e3c8fae69b,89e3c8fae69b,2026-11-19 20:54 UTC,"Attacks, Breaches & Threat Intel",Qualys,Qualys Blog,Code Security; Endpoint Security; Attack Surface Discovery,Article,Third-Party JavaScript Is Part of Your Attack Surface: Lessons from a Recent Supply-Chain Attack,https://blog.qualys.com/product-tech/2026/11/19/third-party-javascript-is-part-of-your-attack-surface-lessons-from-a-recent-supply-chain-attack,"Start Trial References Newsweek, Cyber attack hits 178 major websites Qualys, How Web Malware Detection works Qualys, Web Malware Detection Qualys TotalAppSec product page","In a recent incident, visitors to websites run by some of the world’s best-known brands, including news publishers, banks, airlines, and software companies, were served malicious JavaScript. Most of those organizations never deployed bad code. The code came through a script they had deliberately chosen to trust, delivered by a widely used third-party web service.
-
-The attackers did not break into those websites. Instead, they exploited a weakness in the vendor’s platform to gain administrative control of some customer accounts, then modified the JavaScript those customers delivered through the vendor. The vendor’s CDN served the altered code to every visitor of an affected page.
-
-Researchers who analyzed the injected code found it running on many organizations’ websites. It was built to steal payment card details typed into on-page forms, tamper with cryptocurrency transactions, and send readable cookies to attacker-controlled servers.
-
-The lesson extends beyond one vendor: modern websites run code their owners did not write and often do not track.
-
-The hidden risk of third-party JavaScript
-
-Analytics, personalization, advertising, consent management, chat, and A/B testing all depend on external scripts. Each <script src> that points to another host lets that host run code in your visitors’ browsers with the same privileges as your own code. It can read and change the page, watch form input, read cookies not marked HttpOnly, and send data out.
-
-That is why a third-party supply-chain compromise is different from an application compromise. The attack did not require any change to the affected organizations’ source code, servers, or pipelines. The malicious file was served from the vendor’s own CDN, with the vendor’s valid certificate, from a host every affected site already trusted. Code review and server-side monitoring had nothing to catch. One weakness in a shared platform reached many organizations in a single day.
-
-What Content Security Policy can and cannot do
-
-Content Security Policy (CSP) tells the browser which sources may load scripts and receive data. In this incident, the injected code loaded its main payload from an attacker-controlled domain, so a strong CSP could block it.
-
-But much depends on the word strong. Most affected sites had either no CSP or one that still let the payload run. Allowlisting the vendor’s domain made no difference, because the malicious code came through that host. Protection came from a restrictive script-src that did not allow the attacker’s domain. ‘unsafe-eval’ let an inline fallback copy of the payload run, and ‘strict-dynamic’ extended trust to scripts the compromised snippet inserted. A tight connect-src limited exfiltration but could not stop wallet-address swapping inside the page.
-
-Reducing third-party script risk: guidance for every organization
-
-These practices apply to any organization that runs external JavaScript on its website.
-
-Know what runs on your pages. Keep an inventory of every third-party script, the pages that load it, who owns it internally, and why it is needed. Include scripts added through tag managers.
-
-Load less, especially on sensitive pages. Remove scripts that no longer serve a purpose, and keep analytics, marketing, and testing scripts off payment, login, and account pages unless they are essential.
-
-Enforce a strict Content Security Policy. Allow only the script and connection sources each page needs, avoid ‘unsafe-eval’ and ‘unsafe-inline’, use nonces or hashes where you can, and enable violation reporting. Roll out changes in Report-Only mode first.
-
-Keep payment entry out of reach. Hosted payment fields, served in an iframe from your payment provider’s domain, cannot be read by scripts running on your own page.
-
-Protect cookies and sessions. Mark session and authentication cookies HttpOnly so injected scripts cannot read them, and set Secure and SameSite as well.
-
-Pin or self-host what rarely changes. Use Subresource Integrity (SRI) for third-party files that change infrequently, or host them yourself. Scripts that change often, such as tag managers and testing tools, need monitoring instead.
-
-Hold script vendors to a high standard. Ask providers how they secure customer accounts and code changes, and how quickly they notify customers of incidents. On your own accounts with them, enforce MFA or SSO and limit who can publish code.
-
-Watch for changes. Monitor third-party scripts for new code, new network destinations, and unexpected behavior. A trusted script can change without any deployment on your side.
-
-Plan your response. Know how to disable a third-party script quickly, and keep web, CDN, and CSP logs long enough to investigate an incident.
-
-How Qualys TotalAppSec helps identify exposure
-
-1. Assess Content Security Policy: QIDs 150206 and 150207
-
-QID 150206 – Content-Security-Policy Not Implemented flags applications that send no CSP header, which leaves no browser-enforced limit on where scripts can load from.
-
-QID 150207 – Content Security Policy Insecure Configuration flags weak elements: ‘unsafe-inline’, ‘unsafe-eval’, wildcard sources, a missing default-src, and missing or invalid reporting configuration. This incident showed the effect of one of these directly, when ‘unsafe-eval’ let the inline payload run.
-
-A QID 150207 finding does not mean a given policy would have allowed this particular attack. That depends on the full policy, including script-src, trusted sources, and nonces or hashes. Treat these findings as starting points for a policy review. Reporting matters as well. The vendor’s first investigative recommendation was to review CSP violation reports, and sites without reporting had none to review.
-
-2. Discover external JavaScript dependencies: QID 150545
-
-QID 150545 – JavaScript Library Loaded via External Server reports out-of-scope JavaScript libraries found during crawling, including the page, library version, and external URL. It does not judge whether a library is malicious. Its value is visibility: an inventory of external scripts is the basis for deciding which vendors to trust and which hosts a CSP should allow.
-
-3. Find applications that serve known malicious scripts 533507 (new)
-
-We have released QID 533507 – Known Malicious Script Reference Detected. This unauthenticated check sends an HTTP GET request and inspects the response body for a script src referencing known malicious scripts.
-
-Use it to inventory which applications load known malicious scripts and to prioritize the applications handling payments or cryptocurrency for CSP review.
-
-Detecting malicious content with Qualys Web Malware Detection
-
-TotalAppSec shows where you are exposed and how well your controls are configured. Qualys Web Malware Detection asks a different question: is malicious content present? Qualys Web Malware Detection combines heuristic analysis (signature rules for patterns such as encoded JavaScript); behavioral analysis (visiting the site with a vulnerable browser and watching for unexpected file writes or processes); reputation checks of pages, referenced URLs, and remotely loaded resources against public blacklists; and antivirus scanning of downloaded scripts and files. Three detections relate directly to third-party script risk:
-
-QID 207003 – A Match to a Known Virus was Detected: a file written to disk during page rendering is identified as malicious by a virus scanner.
-
-QID 208000 – Content was Loaded from a Remote Malicious Page: a page loads scripts, iframes, or images from a blacklisted domain.
-
-QID 208001 – A Link to a Malicious Page was Found: a page links to a domain on one or more blacklists.
-
-Reputation-based detection depends on a domain being blacklisted at scan time. Attacker infrastructure is often new: Report URI found this campaign’s primary domain was registered the morning the attack began. Continuous scanning, alongside preventive controls such as CSP, is paramount for that reason.
-
-Together, these findings give three different views. A script reference (QIDs 533507, 150545) shows where you depend on someone else. A weak control (QIDs 150206, 150207) shows how much damage a compromised dependency could do. Malicious content (QIDs 207003, 208000, 208001) is evidence that something harmful is present.
-
-At a glance: what each detection tells you
-
-QID
-
-Product
-
-What it establishes
-
-533507 (new)
-
-TotalAppSec
-
-Page references an impacted script
-
-150206
-
-TotalAppSec
-
-No Content-Security-Policy header is present
-
-150207
-
-TotalAppSec
-
-CSP contains weak elements (unsafe-inline, unsafe-eval, wildcards, missing default-src or reporting)
-
-150545
-
-TotalAppSec
-
-An out-of-scope JavaScript library loads from an external server
-
-207003
-
-Web Malware Detection
-
-A file written to disk during page rendering matches a virus signature
-
-208000
-
-Web Malware Detection
-
-Page loads resources from a blacklisted domain
-
-208001
-
-Web Malware Detection
-
-Page links to a blacklisted domain
-
-Recommendations for security teams
-
-Follow the actions in the vendor’s report. Confirm which pages ran the snippet during the exposure window, review CSP violation reports and outbound requests against the published indicators of compromise, and keep your web, CDN, and CSP logs. The vendor and Report URI published different indicators, so check both.
-
-For every organization:
-
-Inventory third-party scripts. Use QIDs 533507 and 150545 to see which applications load external JavaScript, and from where.
-
-Restrict trusted sources. Remove unneeded scripts, especially from payment, login, and personal-data pages.
-
-Implement CSP and assess it continuously. Resolve QID 150206 and 150207 findings, keep script-src and connect-src restrictive, avoid ‘unsafe-eval’, and test changes in Report-Only mode.
-
-Monitor third-party script changes. A trusted script can change without any deployment on your side.
-
-Investigate malicious content. Treat Web Malware Detection findings as triggers for investigation.
-
-Remove unauthorized scripts and remediate. Restore known-good code and rotate secrets stored in readable cookies.
-
-Reassess after remediation. Rescan to confirm that fixes are in place.
-
-Conclusion
-
-The incident here did not require breaching a single customer’s application. It required one weakness in a platform those applications trusted. Securing a web application means having visibility into both the code you write and the external scripts you allow to run in your users’ browsers. Qualys TotalAppSec and Web Malware Detection help you inventory those dependencies, check the controls that limit their impact, and find malicious content.
-
-Start Your TotalAppSec Trial Today!
-
-Start Trial
-
-References
-
-Newsweek, Cyber attack hits 178 major websites
-
-Qualys, How Web Malware Detection works
-
-Qualys, Web Malware Detection
-
-Qualys TotalAppSec product page"
 53570e236ed3,53570e236ed3,2026-11-18 09:00 UTC,Business & Industry News,Qualys,Qualys IR News,Cloud Risk Management,Article,Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era,https://investor.qualys.com/news-releases/news-release-details/cognizant-joins-qualys-global-mroc-alliance-deliver-managed-risk,"(NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an","Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping enterprises detect, prioritize and remediate cyber risk at AI speed FOSTER CITY, Calif., Nov. 18, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an"

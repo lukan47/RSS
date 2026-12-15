@@ -1,4 +1,13 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+4402e26a8b33,be14729efc1b,2026-12-14 00:00 UTC,"Attacks, Breaches & Threat Intel",Okta,Okta Blog,Identity Security Posture Management; Vulnerability Management,Article,HashiCorp CI Compromise (HCSEC-2026-64),https://sec.okta.com/articles/2026/12/hashicorp-ci-compromise-hcsec-2026-64/,"On December 7, 2026, HashiCorp published a security advisory (HCSEC-2026-64) regarding unauthorized activity identified within its continuous integration (CI) systems","What happened?
+
+On December 7, 2026, HashiCorp published a security advisory (HCSEC-2026-64) regarding unauthorized activity identified within its continuous integration (CI) systems. In subsequent updates, HashiCorp confirmed unauthorized access within the hosted HCP Terraform environment (formerly Terraform Cloud) and temporarily suspended HCP Terraform services while conducting security remediation.
+
+Okta’s response
+
+Our Security team has reviewed HashiCorp’s security bulletin (HCSEC-2026-64) and evaluated potential exposure across our infrastructure. We have confirmed that Okta and Auth0 platforms are not impacted.
+
+Okta and Auth0 production platforms and services do not rely on the affected HCP Terraform environment. HashiCorp has independently confirmed this assessment. We will continue to monitor HashiCorp’s ongoing investigation and provide updates if new material information is disclosed."
 f05aa442a6d9,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Microsoft IIS Security Vulnerability (CVE-2026-105519),https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/,"Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS","What happened?
 
 Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.

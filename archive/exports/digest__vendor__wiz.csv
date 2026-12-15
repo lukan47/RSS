@@ -1,4 +1,107 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+0f7da8532ebb,0f7da8532ebb,2026-12-14 18:17 UTC,Vulnerabilities & Patching,Wiz,Wiz Blog,Vulnerability Management; AI Security; Cloud Risk Management; Container Security,Article,"ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days",https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results,Seeing a dozen critical zero-days uncovered and responsibly disclosed over the course of 48 hours shows how quickly AI is changing the way both defenders and attackers analyze...,"Across the security industry, the frenzy around AI safety and its impact on well-audited, internet-critical components is hard to miss. At Black Hat Europe in London, that reality was on display live on stage at ZeroDay.Cloud 2026.
+
+Hosted by Wiz Research in partnership with AWS, Google Cloud, and Microsoft, this year's cloud and AI hacking competition built directly on what we started at last year’s inaugural event. In 2025, ZeroDay.Cloud uncovered a record-breaking number of critical CVEs in foundational software and the competitors’ use of frontier models sparked the idea for what eventually became Project Atlas, Wiz Research's autonomous AI vulnerability research system.
+
+This year, we raised the stakes. We expanded the overall bug bounty prize pool from $4.5 million to $6.5 million and expanded the target list to include open-source components we never would have dreamed of suggesting just a year ago. These are fundamental building blocks organizations rely on every day across cloud and AI infrastructure. Trust boundaries long assumed to be well defended are now under new scrutiny as the capabilities of frontier AI models advance.
+
+Over two days and 24 live hacking sessions, top researchers took aim at ten core targets:
+
+Containerd and Docker, the industry standards for running containers
+
+gVisor, the standard for secure container isolation in cloud environments
+
+Envoy, which manages traffic in cloud-native environments
+
+Fluent Bit, the lightweight standard for log aggregation across clusters
+
+Linux kernel, the underlying technology behind the vast majority of cloud workloads
+
+LiteLLM, the universal gateway for LLMs
+
+NVIDIA Container Toolkit, which enables GPU access for containerized cloud workloads
+
+PostgreSQL, an open-source relational database powering cloud applications
+
+Redis, which provides high-speed caching for cloud apps
+
+The Results
+
+Over two days, researchers demonstrated 12 confirmed zero-days across foundational infrastructure, earning $810,000 in total bounties. The payouts from each day, $380,000 on Day 1 and $410,000 on Day 2, each surpassed last year's $320,000 two-day total.
+
+Two targets stood out for both their technical difficulty and real-world impact.
+
+First was gVisor, an application kernel built to add a hardened isolation layer around untrusted containers in multi-tenant environments. Ikotas Labs and Idan Avishai each demonstrated a confirmed arbitrary-image container escape in gVisor for a $200,000 bounty each. Breaking out of a specialized sandbox shows why even purpose-built isolation boundaries benefit from continuous adversarial testing and layered runtime controls.
+
+Second was PostgreSQL, one of the most popular database servers in the world. Idan Avishai demonstrated a critical pre-authentication remote code execution vulnerability to secure a $100,000 bounty. PostgreSQL is used by thousands of organizations to store their most critical datasets, so protecting this database is necessary to keep core infrastructure and runtime environments secure.
+
+Day 1: $380,000 total awarded across 7 successful exploit attempts
+
+Containerd: Xint (Taisic Yun and Joohyun Park) – $15,000 awarded*
+
+Docker: Alemmi (Alessandro Mizzaro) – $15,000 awarded**
+
+Envoy: Ikotas Labs (Satoki Tsuji, Yuichi Sugiyama, Ryosuke Iwahashi, Gohki Iwazaki, Yudai Fujiwara) – $50,000 awarded
+
+gVisor: Ikotas Labs (Satoki Tsuji, Yuichi Sugiyama, Ryosuke Iwahashi, Gohki Iwazaki, Yudai Fujiwara) – $200,000 awarded
+
+Linux Kernel: Xint (Soomin Shin and Yves Bieri) – $20,000 awarded
+
+NVIDIA Container Toolkit: CompSec@SNU (Jaeyoung Chung and Junyong Park) – $40,000 awarded
+
+NVIDIA Container Toolkit: depthfirst (Qi Qin) – $40,000 awarded
+
+Day 2 - Total: $430,000 total awarded across 7 successful exploit attempts
+
+Containerd: Eye Security (Vaisha Bernard) – $15,000 awarded*
+
+Docker: Ikotas Labs (Satoki Tsuji, Yuichi Sugiyama, Ryosuke Iwahashi, Gohki Iwazaki, Yudai Fujiwara) – $15,000 awarded**
+
+gVisor: Idan Avishai – $200,000 awarded
+
+Linux Kernel: CompSec@SNU (Jaeyoung Chung and Junyong Park) – $20,000 awarded
+
+LiteLLM: Best of the Best (Name TBC) – $40,000 awarded
+
+NVIDIA Container Toolkit: Xint (Daejun Kim) – $40,000 awarded
+
+PostgreSQL: Idan Avishai – $100,000 awarded
+
+At the end of the competition, Idan Avishai was crowned the ZeroDay.Cloud 2026 Champion, taking home $300,000 after successfully exploiting gVisor and PostgreSQL.
+
+ZeroDay.Sprint: How much can hackers uncover in a day?
+
+Alongside the main competition, we hosted ZeroDay.Sprint, a capture the flag (CTF) competition open to Black Hat Europe attendees. In a CTF, participants solve security challenges by exploiting vulnerabilities to retrieve hidden pieces of information known as flags.
+
+This year, we introduced a twist. After three qualifying rounds, participants faced 12 open-ended research challenges spanning 13 real-world open-source technologies. These included databases such as PostgreSQL, MariaDB, Redis and SQLite, alongside widely used components such as FFmpeg, ImageMagick, Ghostscript and libarchive.
+
+We hadn’t planted vulnerabilities in these components. Participants had to discover and exploit real zero-day security flaws in the underlying software, with no guarantee that every challenge was solvable.
+
+Just over 25 hours after the competition opened, researchers had captured flags in 11 of the 12 research challenges.
+
+In less than 30 hours, researchers uncovered 37 distinct vulnerabilities across 12 open-source projects. Our post-event review identified 17 zero-days among those findings.
+
+The speed and breadth of these results offer a glimpse into the changing economics of vulnerability research. As AI makes it increasingly practical to analyze unfamiliar codebases and develop working exploits, even mature, widely scrutinized software is coming under unprecedented pressure.
+
+The Takeaway
+
+The pace of change in vulnerability research since our first ZeroDay.Cloud just a year ago is remarkable. Seeing a dozen critical zero-days uncovered and responsibly disclosed over the course of 48 hours shows how quickly AI is changing the way both defenders and attackers analyze mature codebases and build working exploits.
+
+That shift is why ZeroDay.Cloud exists. By focusing on critical infrastructure and connecting the leading cloud providers with the best researchers in the world, we can get high-impact flaws validated and patched before attackers exploit them, making the world a safer place.
+
+For defenders, this calls for a shift in mindset we call “assume vuln.” Even fully patched software can contain exploitable vulnerabilities that an attacker could discover.
+
+What could an attacker access if one of those components were compromised tomorrow? Which identities, sensitive data and other workloads would be within reach?
+
+Organizations can answer these questions today, reduce unnecessary exposure, enforce least privilege and establish runtime protections before the next vulnerability is even discovered.
+
+We are grateful to the researchers who tested these components live on stage, to the project maintainers moving quickly on fixes, and to our partners at AWS, Google Cloud, and Microsoft for helping strengthen the open-source foundation the industry depends on.
+
+Stay tuned for technical research writeups once the responsible disclosure process is completed, to be published on the ZeroDay.Cloud Blog.
+
+*Eye Security and XINT found the same Containerd exploit and split the bounty.
+
+**Alemmi and Ikotas Labs found the same Docker exploit and split the bounty."
 eab9a4c010fd,747ae08aa600,2026-12-11 16:13 UTC,Vulnerabilities & Patching,Wiz,Wiz Blog,Vulnerability Management; Server & Workload Protection; Threat Intelligence,Article,Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor,https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor,"From First Probe to Cloud Pivot in 15 Minutes: What We're Seeing in the Wild Across the dozens of active exploitation clusters Wiz Threat Research has tracked since December 8,...","Within hours of Microsoft disclosing NemesIIS (CVE-2026-142748), attackers were already scanning and exploiting vulnerable IIS servers across the internet. In the first 24 hours alone, Wiz Threat Research observed dozens of distinct exploitation clusters, with threat actors pivoting from a single HTTP request into AWS and Azure tenants in as little as 15 minutes.
 
 According to Wiz data, 40% of cloud environments have internet-facing instances running ASP.NET, and even default IIS servers hosting no custom code are exposed. Patching and rebooting every Windows Server fleet takes time, and attackers aren't waiting. The Wiz Runtime Sensor closes that gap today by actively preventing NemesIIS exploitation attempts before attacker payloads can execute, without taking your web apps offline.

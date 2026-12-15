@@ -1,4 +1,131 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+9d426b8de241,2c68ade194f5,2026-12-14 19:16 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection,Article,Critical Vite dev server flaw CVE-2026-140097 exploited to deploy Havoc C2 implant,https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/,"How attackers are exploiting the Vite vulnerability Security researchers observed active exploitation on December 10, 2026","A critical vulnerability (CVE-2026-140097, CVSS 9.1) was disclosed affecting the Vite JavaScript build tool’s development server, allowing attackers to read arbitrary files and achieve remote code execution via crafted HTTP requests to network-exposed dev servers. Attackers began exploiting it on December 10, 2026, and it is now in CISA’s Known Exploited Vulnerabilities catalog. Due to the potential for full system compromise, immediate patching is required.
+
+CVE-2026-140097 at a glance
+
+Affected software: Vite dev server (versions 4.0.0 through 8.3.6) and vite-plus before 1.5.1
+
+Severity: CVSS 9.1 (critical)
+
+Impact: arbitrary file read and remote code execution
+
+Authentication required: none, when the dev server is exposed to the network
+
+Exploitation status: exploited in the wild since December 10, 2026; public proof of concept available
+
+CISA KEV: added December 11, 2026, with a December 14 federal deadline
+
+Fixed versions: 6.4.6, 7.3.8, 8.1.7, 8.2.5, 8.3.7, and vite-plus 1.5.1
+
+What is CVE-2026-140097?
+
+The issue originates from Vite’s resolver plugin, where request-derived module identifiers are inserted into generated JavaScript without proper escaping, leading to code injection. By sending specially crafted HTTP requests targeting two virtual module types (__vite-browser-external: and __vite-optional-peer-dep:), attackers can inject malicious code that extends the server filesystem allow list and reaches eval paths via import.meta.glob and new Worker evaluation. No authentication is required to exploit this issue when the dev server is exposed to the network.
+
+How attackers are exploiting the Vite vulnerability
+
+Security researchers observed active exploitation on December 10, 2026. The attack chain observed so far follows these stages:
+
+Initial access: threat actors gain code execution on a vulnerable, network-exposed Vite dev server.
+
+Reconnaissance: they perform system reconnaissance and test outbound connectivity.
+
+Loader delivery: they download and execute a Rust-compiled loader named cellbudget.exe. This binary masquerades as a battery utility and hides encrypted shellcode within embedded battery-chemistry data tables using steganography.
+
+Command and control: the decoded payload launches a customized Havoc Demon implant in memory, which beacons every 30 seconds over HTTPS to a command-and-control domain (verify.windows-upgrade[.]app), disguising its traffic as Kubernetes API calls to /api/v1/pods.
+
+Next stage: the implant prepares process hollowing into dllhost.exe for a third-stage payload.
+
+The staging infrastructure also hosted a kernel-mode driver dropper and obfuscated local privilege escalation binaries.
+
+What can attackers do after exploiting CVE-2026-140097?
+
+Successful exploitation could allow attackers to read sensitive files including environment variables, SSH keys, and cloud credentials, execute arbitrary code as the Vite process user, and potentially achieve full system compromise through C2 implantation and privilege escalation, leading to service disruption, data exposure, or full infrastructure compromise.
+
+At the time of writing, a public proof of concept exists, and CISA has added CVE-2026-140097 to the Known Exploited Vulnerabilities catalog on December 11, 2026, with a December 14 federal deadline. Together, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
+
+Which Vite versions are affected?
+
+The following components are affected:
+
+Vite 4.0.0 through 6.4.5
+
+Vite 7.0.0 through 7.3.7
+
+Vite 8.0.0 through 8.1.6
+
+Vite 8.2.0 through 8.2.4
+
+Vite 8.3.0 through 8.3.6
+
+vite-plus before 1.5.1
+
+These components are used widely across the JavaScript ecosystem.
+
+Who is at risk?
+
+Developers, CI/CD environments, and shared development servers running Vite with network-exposed dev servers (via –host, server.host, or a proxy) are at risk. Vite binds to localhost by default, so only servers deliberately exposed to a network are vulnerable. Production builds are not affected.
+
+How to fix CVE-2026-140097
+
+Users should upgrade Vite immediately to the fixed version for their branch:
+
+Vite 6.x: upgrade to 6.4.6
+
+Vite 7.x: upgrade to 7.3.8
+
+Vite 8.1.x: upgrade to 8.1.7
+
+Vite 8.2.x: upgrade to 8.2.5
+
+Vite 8.3.x: upgrade to 8.3.7
+
+vite-plus: upgrade to 1.5.1
+
+Vite 4 and 5 have no standalone patch and must move to a fixed branch. For Vite 8.1.7+, verify Rolldown is also updated (1.1.7 for 8.1.7, or 1.2.17 for 8.2.5/8.3.7).
+
+Mitigations if you can’t patch immediately
+
+Remove –host from dev server commands.
+
+Bind the dev server to 127.0.0.1/localhost.
+
+Place an authenticating proxy in front of shared instances.
+
+Indicators of compromise for CVE-2026-140097
+
+Organizations should hunt for the following indicators of compromise.
+
+Exploitation attempts in access logs
+
+Requests to __vite-browser-external or __vite-optional-peer-dep with encoded payload characters
+
+/@fs/ requests to paths outside the project root
+
+Post-exploitation indicators
+
+cellbudget.exe downloads
+
+Connections to verify.windows-upgrade[.]app
+
+Outbound traffic to 167.254.242[.]39
+
+dllhost.exe process hollowing
+
+GodPotato binaries
+
+shell.dll
+
+80.exe
+
+Rotate exposed secrets
+
+Rotate secrets on any machine that had an exposed dev server: environment files, tokens, SSH keys, and cloud credentials.
+
+How can Orca help?
+
+Orca enables customers to quickly identify assets running vulnerable Vite versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the vulnerabilities that pose real risk rather than relying on CVSS alone. Orca’s platform highlights affected assets directly in the news view, helping security teams focus on the most critical remediation paths first.
+
+With agentless scanning, coverage extends to the developer and CI/CD workloads where exposed dev servers tend to run. Attack path analysis shows whether a vulnerable Vite instance is reachable from the internet and what it can reach, while cloud detection and response helps teams spot post-exploitation activity such as unexpected outbound C2 traffic. To find vulnerabilities earlier in development, Orca also connects code-level findings to the workloads they run on."
 9e92940b5d9d,747ae08aa600,2026-12-11 17:15 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Identity Security Posture Management; Endpoint Security; Server & Workload Protection,Article,CVE-2026-105519: Critical Microsoft IIS authentication bypass actively exploited,https://orca.security/resources/blog/cve-2026-105519-critical-microsoft-iis-authentication-bypass-actively-exploited/,"A critical vulnerability (CVE-2026-105519, CVSS 8","A critical vulnerability (CVE-2026-105519, CVSS 8.1) was disclosed affecting Microsoft Internet Information Services (IIS), allowing attackers to bypass application access restrictions via path equivalence manipulation. Due to the potential for unauthorized access, data exposure, and remote code execution on internet-facing servers, immediate patching is required.
 
 CVE-2026-105519 at a glance
@@ -704,38 +831,3 @@ How Orca helps you find and prioritize vulnerable Veeam and OpenEMR assets
 Orca enables customers to quickly identify assets running vulnerable versions of Veeam Service Provider Console and OpenEMR, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s agentless scanning detects unpatched versions deployed in cloud environments, while file integrity and malware scanning capabilities can identify web shells and unauthorized SSH keys planted by attackers.
 
 Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first."
-381216e53f27,381216e53f27,2026-12-03 19:51 UTC,"Policy, Legal & Compliance",Orca Security,Orca Security Blog,Data Security Posture Management; AI Security; Cloud Risk Management,Article,NSA and Industry Leaders Say Move to Post-Quantum Cryptography Now,https://orca.security/resources/blog/nsa-and-industry-leaders-say-move-to-post-quantum-cryptography-now/,"Both point to the same first step: inventory every place your organization depends on quantum-vulnerable cryptography, then assess risk and prioritize fixes now","Key takeaways
-
-On December 2, 2026, the NSA advised National Security Systems owners, operators, and vendors to move to post-quantum cryptography (PQC) immediately.
-
-The same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement backing the guidance and calling for migration to NIST’s PQC standards as soon as possible.
-
-Both point to the same first step: inventory every place your organization depends on quantum-vulnerable cryptography, then assess risk and prioritize fixes now.
-
-“Harvest now, decrypt later” means data encrypted today is already at risk. Security teams that wait will face higher costs and harder migrations.
-
-What the NSA’s post-quantum cryptography advisory says
-
-In a December 2 advisory, the NSA told National Security Systems owners, operators, and vendors to start moving to PQC now. The urgency comes from two places. First, new discoveries affect some of the cryptography in use today. Second, quantum computing remains an ongoing threat. Attackers are already collecting encrypted data so they can decrypt it later.
-
-The NSA’s advice is simple: find the systems that rely on quantum-vulnerable cryptography, build a plan to modernize them, and write PQC standards and frameworks into purchasing requirements. Firmware and hardware need extra attention, because their cryptography is often hard or impossible to change after a device ships.
-
-The same day, eight of the largest technology companies published a joint statement supporting the government’s guidance. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle called for organizations to adopt NIST’s PQC standards as soon as possible and committed to helping governments and organizations make the transition across the internet.
-
-What the PQC migration push means for security teams
-
-When the NSA and the companies that run much of the world’s cloud and internet infrastructure say the same thing on the same day, PQC stops being a future problem and becomes an active security program.
-
-Federal deadlines were already in motion, with agency migration plans having been due in October 2026 and high-value federal systems needing to move key establishment to PQC by the end of 2030. This week’s announcements remove any reason to wait, and that pressure will soon reach contractors, regulated industries, and their suppliers.
-
-The hard part is not choosing new algorithms. It is finding every RSA and ECC key, certificate, and crypto library across sprawling multi-cloud environments, then deciding what to fix first. Security teams should start with a complete cryptographic inventory, prioritize the assets that are internet-exposed or can reach sensitive data, and build crypto agility into new systems and procurement so the next algorithm change is easier than this one.
-
-How Orca can help
-
-Orca gives security teams the inventory-first starting point that both the NSA and industry leaders are calling for. Orca’s Cryptography Bill of Materials (CBOM) continuously discovers keys, certificates, SSH keys, and crypto libraries across your cloud, showing algorithms, key lengths, and expiration dates. PQC Impact then categorizes assets as Vulnerable, Weakened, or Resistant, and Orca’s attack path analysis shows which quantum-vulnerable assets are internet-exposed or can reach your most sensitive data. From there, teams can track progress on a dedicated PQC dashboard, map findings to built-in PQC frameworks, and catch harvest-now, decrypt-later activity with PQC runtime detections. Support for CNSA 2.0, the NSA’s recommended target framework, is coming to Orca in the next few weeks, so teams can measure their progress directly against it.
-
-To learn more, read Quantum deadlines are here. Meet Orca’s new tools for PQC readiness and Post-Quantum Cryptography Is Here. Orca Can Help blogs, or download the Post-Quantum Cryptography data sheet.
-
-About the Orca Cloud Security Platform
-
-Orca is the leading independent Cloud, Code, AI, and Runtime security solution. The Orca Platform gives security teams full visibility and risk-based prioritization across their cloud estate, including the cryptography that underpins it, so they can focus on the risks that matter most. Want to see where your quantum risk lives? Schedule a personalized 1:1 demo with one of our experts."

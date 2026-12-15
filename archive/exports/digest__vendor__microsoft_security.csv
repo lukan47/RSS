@@ -1,4 +1,614 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+321545dbdb5f,321545dbdb5f,2026-12-14 21:24 UTC,Product & Roadmap,Microsoft Security,Google News: Kudelski Security,Email and Collaboration Security; Endpoint Security,Article,Bitdefender Launches New Security Bundle for Managed Service Providers Combining Endpoint and Email Protection Plus... - IT Security / Anti-Spam / Cybersecurity - Bitdefender,https://news.google.com/rss/articles/CBMimAJBVV95cUxONXE3RU1TbTFuWnkteHVoY2g1ZERlQktmQ0p4Tm40c2FuSk5rUlhaV1VZMGU3VnR6VU9KbmVjeVlxVVRDR2tKVDdTTFpaOEptbmhtX0ozZGhmeFZtWDRaa2huTkJrdzNVOXBkOVBhQS1iYjViSzlFRGpWQ0RjcTR0TmhSQmx1TTBYWjk2a2lVclNicU5ZeEo5MkVqeEtMcGRka3hhU1hhemNlRjdmckFDcDZnSm13THhPNi05NDhJczVLRG56ODlNUmEwUWQwV2JvRU42eXNXM2diTzU1c2RkTHB1aVlPQV9HVWlRam4tT195ODlkcmxZQnpkYzJPNnNuclRtNWU1UUJkQndqdjJnUlpJUG5SeWZp?oc=5,,
+fd896d4868bc,fd896d4868bc,2026-12-14 18:45 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Code Security; Threat Intelligence; Endpoint Security,Article,Agentic offensive framework used in software supply chain attack affecting hundreds,https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/,"Use of an agentic offensive framework Microsoft’s investigation found that the threat actor used an AOF, potentially ARTEX-derived, to fully or partially automate the attack","In this article
+
+Attack chain overview
+
+Use of an agentic offensive framework
+
+Technical analysis
+
+Mitigation, protection, and response recommendations
+
+Indicators of Compromise (IOCs)
+
+In early December 2026, Microsoft Threat Intelligence investigated a software supply chain attack that delivered credential-stealing malware to endpoints across hundreds of organizations. The campaign, initially reported by Field Effect, involved the updater for SerDia, the official engine-diagnostic software of German industrial engine manufacturer DEUTZ AG. Microsoft’s investigation into the campaign found that threat actors leveraged an agentic offensive framework (AOF), potentially an ARTEX derivative. Using the framework, threat actors breached the hosting service for the company’s update channel and pushed out a rapidly adaptive series of malicious updates to harvest and exfiltrate credentials from affected devices.
+
+We observed the revision and re-delivery of the collection script seven times in under two hours, a pace consistent with agentic tooling. Each re-delivery occurred through the compromised updater, allowing the operator to change and re-run collection logic at scale without a new intrusion step. This campaign marks a notable progression in agentic attacks, with threat actors using an AOF to turn the breach of a single software update channel into large-scale credential theft using iteratively authored and executed scripts.
+
+Microsoft has documented threat actors using agentic frameworks to discover exposed credentials, exploit internet-facing applications, and pursue follow-on access at machine speed. These capabilities compress the time available for defenders to investigate and contain an intrusion, while allowing attackers to pursue multiple targets and rapidly adjust their methods after failures.
+
+Organizations should identify affected endpoints, contain malicious execution, and assess which credentials and sessions may have been exposed. Removing the payload alone does not invalidate stolen authentication material. Subsequent investigations must also separately establish the extent of AI involvement; iterative scripts and naming patterns alone do not prove that an agentic framework directed the operation.
+
+In this blog, we examine the delivery path, reconstruct the attack chain, explain the toolkit’s credential collection and upload logic, and share mitigation guidance, Microsoft Defender detections, advanced hunting queries, and indicators of compromise (IOCs). We also provide guidance on patterns and technical artifacts that could indicate use of an AOF. Microsoft Perception, our multi-agent security system, coordinates specialized security agents through ready-to-use playbooks to help defenders assess and reduce exposure to ARTEX-driven attacks, accelerate investigation and response, and prioritize remediation while keeping humans in control.
+
+Attack chain overview
+
+Starting December 2, 2026 19:00 UTC, we observed the official updater for DEUTZ (C:\Program Files (x86)\Sontheim\DeutzUpdateTool\DeutzUpdateTool.exe) begin to install the first beacons on devices running the software, with widespread distribution starting on December 3, 2026 01:00 UTC. In total, the attack impacted over a thousand devices across hundreds of enterprises. The official installer for the application has been seen originating from hxxxps://serdia.deutz[.]com/fileadmin/contents/serdia/Setup_DeutzUpdateTool_1.0.11.11.exe, but the official deutz[.]com has no indication of being impacted by the attack. The installed DeutzUpdateTool.exe would periodically pull updates from a different domain, hxxps://deutz-diagnose[.]de/Update-Server/Deutz/scripts/GetContentListWildcard.php, which was breached by the attackers to host malicious content and collect the exfiltrated stolen credentials.
+
+Figure 1. DEUTZ supply chain attack. Initial access through a compromised update channel; persistence through Startup folder placement; execution through script hosts and native helper DLLs; credential discovery and key recovery; local staging of collected files; and a configured HTTPS upload to a collector on the vendor’s update infrastructure. Figure 2. Attack execution flow. The updater writes the payloads, Explorer launches the Startup scripts at the next sign-in, and the script hosts spawn native helpers, credential discovery commands, and the PowerShell key-recovery helper.
+
+Use of an agentic offensive framework
+
+Microsoft’s investigation found that the threat actor used an AOF, potentially ARTEX-derived, to fully or partially automate the attack. We note that ARTEX is a formerly open-source framework that has been used by multiple unrelated actors across campaigns, so its use does not by itself link the operation to any one campaign or threat actor. Since its removal from GitHub in October 2026, the framework has persisted through community forks, localized versions, archived copies, and closed sources.
+
+The following observations support this assessment:
+
+Numeric identifier that resembles an Intent ID. AOFs, including ARTEX, split an operation into separate sub-goals, called intents, and give each one an incrementing number. These Intent IDs often appear in the files, accounts, and paths the agent creates. In this campaign, the number 9911 appears in the staging folder (C:\ProgramData\zz9911probe\), the script names (zz9911v10.vbs, zz9911_beacon.vbs), and the collector path (/zz9911b/c.php). The relatively high intent number aligns with previously observed ARTEX attacks.
+
+The Intent ID increments over time. Later in the operation, Microsoft observed passive DNS activity tied to campaign infrastructure that used the same naming pattern, with the number incremented to 9977 (hxxps://deutz-diagnose[.]de/zz9977b/c.php). This fits the pattern of agentic attack framework “intent counters,” which keep climbing as the operator works through new tasks. However, this incrementing has not been directly confirmed by our own data as of the time of writing.
+
+Task intent is written into file and folder names. Microsoft observed the appearance of descriptors such as “probe” and “beacon” in file and folder names, and the work was organized into per-task folders. Descriptive names like these are typical of agentic attacks, where the agent labels artifacts with the job it was asked to perform. This is a common leakage in agentic attacks.
+
+Versioned script payloads. The collection script appeared under multiple numbered file names, from zz9911v8.vbs through zz9911v14.vbs, and the version number is also stamped into the script’s output (for example, t=v10 and done10.txt). Numbered, repeatedly revised payloads are consistent with the generate-test-revise cycles typical of agentic tooling. Microsoft analysis shows the collection script being revised and redelivered seven times in under two hours. Each revision was pushed through the planted updater backdoor and executed again on the victim devices, so the operator could change collection logic and re-run it at scale without any new intrusion step. The pace increased over time: the last three versions arrived within about 9 minutes of one another.
+
+Script
+
+First observed delivery on December 3, 2026 (hh:mm:ss UTC)
+
+Time since previous version
+
+zz9911v8.vbs
+
+01:34:06
+
+—
+
+zz9911v9.vbs
+
+01:47:26
+
+13m 20s
+
+zz9911v10.vbs
+
+02:14:10
+
+26m 44s
+
+zz9911v11.vbs
+
+02:26:25
+
+12m 15s
+
+zz9911v12.vbs
+
+03:00:23
+
+33m 58s
+
+zz9911v13.vbs
+
+03:08:29
+
+8m 06s
+
+zz9911v14.vbs
+
+03:17:23
+
+8m 54s
+
+Naming convention matches other ARTEX attacks. ARTEX has been linked with high confidence to multiple attacks in recent weeks that use the zz##### naming pattern. In other ARTEX-confirmed breaches, operators have used intent-leaking names such as “zz11965_cfg”, “zz11965_perm”, “zz11965_probe”, “zz11694probe”. It is unclear if the “zz” is being added by the human operator or by the modified code in an unidentified fork of ARTEX.
+
+Based on the above task intent naming, rapid revision loop, and zz### attribution in multiple ARTEX-driven attacks, we assess that this supply-chain attack was conducted using an AOF, potentially ARTEX-derived, though we have lower confidence in attributing the activity to a specific framework. Microsoft is sharing these observations so that defenders can recognize the pattern and hunt for related activity.
+
+Technical analysis
+
+Initial access: Payloads written by a trusted updater
+
+On December 2, 2026, DeutzUpdateTool.exe, the updater for SerDia engine-diagnostic software, wrote malicious scripts, a launcher, a shortcut, and DLLs to customer devices.
+
+Its endpoint used as part of the update process is hxxps://deutz-diagnose[.]de/Update-Server/Deutz/scripts/GetContentListWildcard.php. Our research was unable to confirm if this specific update script was compromised, but given the attacker was directly placing malicious control php scripts on this same website and using php hosted on the website as the exfiltration stage of the target, this is the likely compromised update path leveraged to get the updater tool to download and execute their malicious payloads.
+
+Persistence and execution through the Startup folder
+
+The updater placed scripts, zz9911.exe, and zz9911.lnk in the all-users Startup folder, C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup\. At sign-in, Explorer launches the executable and opened the Visual Basic Script (VBScript) files with wscript.exe.
+
+The launcher starts the sibling zz9911.ps1 in hidden, noninteractive PowerShell with ExecutionPolicy Bypass. Scripts v10 and v11 also launched a DLL helper:
+
+“rundll32.exe” “C:\ProgramData\zz9911probe\zzd64.dll”, Run
+
+The updater also placed zz9911gpo.vbs in C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\.
+
+Beaconing, downloaders, and script variants
+
+Early zz9911_beacon.vbs variants send host identifiers to /zz9911b/b.php on deutz-diagnose[.]de or download PowerShell from /zz9911b/p.ps1 and /zz9911b/g.php. The downloaders save successful responses to %TEMP%\zz9911.ps1 and execute.
+
+The main December 3 zz9911_beacon.vbs variant collects files locally and saves reconnaissance output to sys.txt. Rather than downloading PowerShell code, it searches local folders for an existing zz9911.ps1 and copies it into staging. It then launches the script at the location where it was found, not the staged copy.
+
+Seven numbered scripts, zz9911v8.vbs through zz9911v14.vbs, appeared within 1 hour and 43 minutes on December 3, with older versions continuing to arrive alongside newer ones. Their targets ranged from browser and cloud credentials to diagnostic-software and virtual private network (VPN) configuration.
+
+Credential and application-data collection
+
+The scripts gather account and network information, then target these credentials and related files:
+
+Browsers: Saved logins, session cookies, and encryption-key material.
+
+Windows: Credential Manager and Data Protection API (DPAPI) files, service-account credential stores, and registry hives.
+
+SSH: Private keys and configuration.
+
+Cloud and developer tools: Amazon Web Services (AWS) and Git credentials, vault tokens, and Kubernetes, Docker, and node package manager (npm) configuration.
+
+Remote access: PuTTY, WinSCP, FileZilla, mRemoteNG, Virtual Network Computing (VNC), Remote Desktop Protocol (RDP), AnyDesk, and TeamViewer settings.
+
+VPNs: GlobalProtect, AnyConnect, FortiClient, OpenVPN, and Windows Remote Access Service (RAS) configuration.
+
+Email: Thunderbird login and key files, and Outlook settings.
+
+Other potential secrets: PowerShell history and unattended-installation files.
+
+The scripts also target SerDia and Sontheim configuration and license files, including the updater’s global.config.xmc and local.config.xmc.
+
+PowerShell and DLL helpers attempt browser-key recovery through Windows DPAPI. PowerShell runs in the signed-in user’s context and writes results to keys.txt; the DLLs write recovered keys to bk_<USERNAME>.txt for v11 to upload.
+
+Figure 3. Collection targets in the VBScript and PowerShell components, grouped by category. The targets represent capabilities identified in the scripts, not a confirmed inventory of stolen data.
+
+Staging and upload
+
+Collected files and reports are staged under C:\ProgramData\zz9911probe\, usually in host- and user-specific subdirectories. Another environment-variable error in the beacon leaves literal directory names such as zz_$COMPUTERNAME_$USERNAME.
+
+The scripts POST both command output and file contents to hxxps://deutz-diagnose[.]de/zz9911b/c.php. V10-v14 use two request formats:
+
+Text uploads: Command output is split into plain-text chunks. Requests append ?h=<host>_<tag>_p<part>&t=v10, with the text chunk in the body.
+
+File uploads: File contents are Base64-encoded and split into parts. Requests append ?h=<host>_B64_<label>_p<part>&t=f10, with the body F|<label>|<total-base64-character-count>|<chunk>.
+
+Chunk sizes vary by version.
+
+Figure 4. Attack upload routines. The primary script is configured to split reconnaissance text and base64-encoded file contents into fragments of up to 100,000 characters and submit them through HTTPS POST requests.
+
+Mitigation, protection, and response recommendations
+
+Response should address the software distribution path, affected endpoints, and any authentication material that was accessible on those endpoints.
+
+Contain affected devices and the delivery route. Isolate devices with confirmed malicious execution using Microsoft Defender for Endpoint or an equivalent containment control. Block or disable the affected updater until the vendor publishes verified recovery guidance, and suspend it in deployment shares, internal mirrors, and software-distribution workflows. Review devices that received the payloads even if no execution was recorded, because the scripts run at a later sign-in. Preserve the updater, payloads, process timeline, and relevant network records before remediation.
+
+Remove persistence from every launch location. Review the all-users Startup folder, C:\ProgramData\zz9911probe\, and C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\. Validate shortcut targets and Group Policy script registrations. Do not delete legitimate Startup content solely because it shares a directory. Reinstalling or updating the diagnostic software does not remove these components.
+
+Determine exposure before closing the incident. Identify accounts that used each affected device and the browser, remote-access, cloud, and developer secrets that were locally accessible. Review proxy logs for POST requests to the collector path; do not rely on domain contacts or done10.txt as evidence of data loss.
+
+Rotate and revoke from a clean administrative device. Prioritize privileged credentials, browser-stored passwords, cloud access keys, Git credentials, SSH keys, and remote-access secrets. Revoke potentially exposed sessions and refresh tokens.
+
+Restore trust and investigate follow-on use. Rebuild confirmed compromised endpoints or restore them from a verified clean source. Review sign-ins, cloud API activity, source-control access, and remote-access use after the exposure window. Restore the updater only from a validated release.
+
+Microsoft recommends the following settings to reduce the impact of this and similar threats:
+
+Turn on cloud-delivered protection and automatic sample submission in Microsoft Defender Antivirus to rapidly identify new and emerging threats.
+
+Turn on tamper protection to prevent attackers from disabling security services.
+
+Run endpoint detection and response (EDR) in block mode so that Microsoft Defender for Endpoint can block malicious artifacts even when another antivirus product is the primary solution.
+
+Turn on network protection to help prevent connections to malicious domains and URLs.
+
+Enable attack surface reduction rules, including Block JavaScript or VBScript from launching downloaded executable content and Block execution of potentially obfuscated scripts. Test the rules in audit mode against legitimate diagnostic workflows before you enforce them.
+
+Use App Control for Business or AppLocker to restrict script and binary execution from user-writable locations such as C:\ProgramData and Startup folders. App Control script enforcement applies to Windows Script Host and PowerShell, so unsigned VBScript is blocked and PowerShell runs in Constrained Language Mode.
+
+Monitor updater child processes and writes to autorun locations on diagnostic and other specialized-software workstations.
+
+Avoid storing passwords in browsers on shared or specialized workstations and use phishing-resistant multifactor authentication to limit the value of stolen credentials.
+
+Scale protection against AI-powered attacks with agentic security
+
+Perception coordinates specialized security agents to help defenders keep pace with AI-powered attacks. Using ready-to-use playbooks directly in Microsoft Defender, security teams can assess exposure to ARTEX, investigate exploitation, and prioritize actions that reduce risk.
+
+Accelerate investigation and response. Run the Triage alert and Investigate attack playbooks to validate alerts related to ARTEX, uncover the full scope of compromise, and identify recommended response actions. Start an investigation in Perception or directly from the incident page in Microsoft Defender.
+
+Turn threat intelligence into protection. Run the Protect against a threat playbook using the ARTEX Activity Profile to assess exposure in your environment, propose detections, and prioritize what to fix first. Start the playbook in Perception or directly from the threat analytics report in Microsoft Defender. See how it works in Defending against ARTEX with Microsoft Perception.
+
+Prioritize remediation where it matters most. Run the Plan for posture remediation playbook to generate a prioritized remediation plan across clouds, devices, and AI, addressing the highest-risk posture gaps, including exposures targeted by threats like ARTEX.
+
+Uncover potential paths to compromise. Run the Identify attack paths and Assess identity risks playbooks to understand how attackers could move through your Azure environment after gaining initial access and where identity exposure creates lateral movement risk.
+
+For step-by-step guidance on running playbooks and integrating agentic security into everyday security operations, explore Work with playbooks in Perception and the Perception Operations Guide.
+
+Microsoft Defender XDR detections
+
+Microsoft Defender XDR customers can refer to the following list of applicable detections. Microsoft Defender XDR coordinates detection, prevention, investigation, and response across endpoints, identities, email, and apps.
+
+Tactic
+
+Observed activity
+
+Microsoft Defender coverage
+
+Initial access
+
+The updater and later campaign stages delivered VBScript, PowerShell, executable, and native components. Windows Script Host later ran payloads from the all-users Startup folder.
+
+Microsoft Defender Antivirus – Trojan:Script/Wacatac.H!ml– Trojan:Script/Wacatac.C!ml – Trojan:VBS/CredStealer!MTB– Trojan:VBS/CredStealer.SM!MTB– Trojan:PowerShell/CredStealer.SS!MTB– Trojan:Win64/CredStealer.BA!MTB Microsoft Defender for Endpoint– An active ‘Wacatac’ malware was blocked– An active ‘Wacatac’ malware process was detected while executing and terminated – Possible initial access from an emerging threat
+
+Persistence
+
+Scripts and a shortcut were added to the all-users Startup folder, and a script later launched at sign-in.
+
+Microsoft Defender Antivirus – Trojan:VBS/CredStealer!MTB – Trojan:PowerShell/CredStealer.SS!MTB– Trojan:Script/Wacatac.C!ml – Trojan:Script/Wacatac.H!ml Microsoft Defender for Endpoint– An uncommon file was created and added to startup folder (Medium)
+
+Execution
+
+explorer.exe launched a Startup VBScript through wscript.exe, which invoked campaign components and credential-discovery commands.
+
+Microsoft Defender Antivirus – Trojan:VBS/CredStealer!MTB – Trojan:PowerShell/CredStealer.SS!MTB– Trojan:Script/Wacatac.C!ml – Trojan:Script/Wacatac.H!ml Microsoft Defender for Endpoint– Suspected script execution related to SocGholish/FakeUpdates malware
+
+Execution
+
+wscript.exe launched hidden PowerShell with execution-policy bypass to run the staged credential-recovery helper.
+
+Microsoft Defender Antivirus – Trojan:PowerShell/CredStealer.SS!MTBMicrosoft Defender for Endpoint– Suspicious process executed PowerShell command (Medium)
+
+Credential access
+
+The PowerShell helper performed DPAPI operations while the script chain enumerated browser and Windows credential-related data.
+
+Microsoft Defender for Endpoint– Suspicious DPAPI Activity (High)
+
+Command and control
+
+HTTPS POST of text and base64 file fragments
+
+Microsoft Defender for Endpoint – Command and Control behavior was blocked– Network Protection blocked a potential C2 connection
+
+Multiple tactics
+
+Defender XDR correlated process, file, registry, and network evidence across the active intrusion.
+
+Microsoft Defender XDR– Potential human-operated malicious activity (High)– Compromised device (attack disruption) (High)– Compromised account conducting hands-on-keyboard attack (High)
+
+Threat intelligence reports
+
+Microsoft Defender XDR customers can use the following Threat analytics report to get the latest information on the SerDia updater supply chain attack, the credential-stealing malware it delivered, and the agentic offensive framework activity described in this blog. The report provides analyst findings, impacted assets, detection and protection status, and recommended actions to help you investigate and respond to this activity in your environment.
+
+Microsoft Defender XDR Threat analytics
+
+Activity Profile: Agentic offensive framework used in supply chain attack to deliver credential-stealing malware to hundreds of organizations.
+
+Advanced hunting queries
+
+Microsoft Defender XDR customers can run the following queries to find related activity in their environments. Adjust the lookback period to available retention. Results require investigation: the updater is a legitimate application, and Startup scripts exist in many environments.
+
+Attack payloads
+
+Find payload delivery by hash or campaign path. A match indicates a file event, not execution.
+
+let PayloadHashes = dynamic([ ""b09ff6356f3c540ab735e25eeae925b02e5ca8acc0e63ac80ab709d6f886d3fb"", // zzd32.dll ""0e178997831f78d6765ca7b4605e5902e7ffd5a23acae315513f52595eaa1470"", // zzd64.dll ""07b5af87bb962b204ee92a750e8afce32b7763d22f9d69d2121130c5798c8505"", // zz9911_beacon.vbs ""030e9c477dfd2f834e856023af6bd1d7f8485202d1d28fa17ca3ddc3151a9d51"", // zz9911v9.vbs ""b722a866140a2886bf7b4d6e4568d23d73c734146d2501fa38821b587bf5becd"", // zz9911v8.vbs ""2ef8fead7ea21cd22005c4f952f633c6cc54eac2c972420c8cf89190fc675606"", // zz9911v10.vbs ""fe7ec093fbfe3d4e5524e90a65d5cb3fe1b0ea0b74a4b3366a116275ad33eedf"", // zz9911v11.vbs ""7759df9d7d413610bbc214962fa700ebd6dc614b77920d5582da0890488de905"", // zz9911v13.vbs ""9809cdc14163c2de4ed9135aa7846d4a8dcd163ffc8a7289c5e438176069722b"", // zz9911v12.vbs ""c0ce01e3a25603c92bfff3f4f55cd9900a44c8041e3e6679f90709624698d389"", // zz9911v14.vbs ""9585ccea8cdd4782e9a54e549a7b484f5cf9f4e87bf65f9a9e66bf9834481d38"", // zz9911.ps1 ""65faa114fc52ef8ebd0c789f93747e867ec035355cadb6144bbe05c472876715"", // zz9911.exe ""228a45ba3d3deab12a808e55b7d2d0d09963e822c7ff8babcfc01c8b15dd9f47"", // zz9911.lnk ""ada106ec13d0225673257fee6691bf2a0250c154453ea42a31d823bdde07b42b"", // zz9911v9.vbs ""682fc7554ee24aa375bf3acf358f47dfb81149c291b6c10cdd328153297353ea"", // zz9911gpo.vbs ""32bc2918b72ffed2c0f9e21680fbeecac3e309185d0a3e7aeed8b0020e7483b3"", // zz9911.ps1 ""847945ee0357ba428a66f3f6d39caa42ae1d326a657998335fd4488de341febf"", // zz9911gpo.vbs ""83523ecf05d88e5c61ddd9851e70a0a01c81dfd7f4094adc6dbfa53d7ccdb436"", // zz9911_beacon.vbs ""1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478"" // zz9911_beacon.vbs ]); DeviceFileEvents | where Timestamp > ago(30d) | where SHA256 in (PayloadHashes) or FolderPath contains @""\ProgramData\zz9911probe"" or (InitiatingProcessFileName =~ ""DeutzUpdateTool.exe"" and FolderPath contains @""\Start Menu\Programs\Startup"") | project Timestamp, DeviceName, ActionType, FileName, FolderPath, SHA256, InitiatingProcessFileName, InitiatingProcessCommandLine
+
+Startup script execution and native helper handoff
+
+DeviceProcessEvents | where Timestamp > ago(30d) | where (FileName in~ (""wscript.exe"", ""cscript.exe"") and ProcessCommandLine contains @""\Start Menu\Programs\Startup"" and ProcessCommandLine has ""zz9911"") or (FileName =~ ""rundll32.exe"" and ProcessCommandLine has_any (""zzd32.dll"", ""zzd64.dll"")) or (FileName =~ ""powershell.exe"" and InitiatingProcessFileName in~ (""wscript.exe"", ""cscript.exe"") and ProcessCommandLine has ""-WindowStyle Hidden"" and ProcessCommandLine has ""zz9911"") | project Timestamp, DeviceName, FileName, ProcessCommandLine, InitiatingProcessFileName, InitiatingProcessCommandLine
+
+Credential discovery launched from script hosts
+
+Surface credential and remote-access discovery commands whose process lineage leads back to Windows Script Host.
+
+DeviceProcessEvents | where Timestamp > ago(30d) | where InitiatingProcessFileName in~ (""wscript.exe"", ""cscript.exe"") or InitiatingProcessParentFileName in~ (""wscript.exe"", ""cscript.exe"") | where (FileName =~ ""reg.exe"" and ProcessCommandLine has_any (""SimonTatham"", ""PuTTY"", ""WinSCP"")) or (FileName =~ ""cmdkey.exe"" and ProcessCommandLine has ""/list"") or (FileName =~ ""findstr.exe"" and ProcessCommandLine has_any (""Login Data"", ""Cookies"", ""Web Data"")) | summarize Commands = make_set(ProcessCommandLine, 20), FirstSeen = min(Timestamp) by DeviceName, InitiatingProcessFileName
+
+Connections to the collector
+
+The collector domain also serves legitimate software, so prioritize script-host and rundll32 initiators. Full URL paths may not be available in endpoint network telemetry; use proxy logs where possible.
+
+DeviceNetworkEvents | where Timestamp > ago(30d) | where RemoteUrl has ""deutz-diagnose.de"" | extend CollectorPath = RemoteUrl contains ""/zz9911b/c.php"" | extend ScriptInitiated = InitiatingProcessFileName in~ (""wscript.exe"", ""cscript.exe"", ""rundll32.exe"", ""powershell.exe"") | project Timestamp, DeviceName, RemoteUrl, RemoteIP, RemotePort, CollectorPath, ScriptInitiated, InitiatingProcessFileName, InitiatingProcessCommandLine | order by ScriptInitiated desc, Timestamp asc
+
+Read-only local triage
+
+The following PowerShell lists files in the campaign staging and Startup locations and computes their hashes without executing any discovered content. Missing files can reflect cleanup or quarantine and do not prove that a device was unaffected.
+
+$paths = @( ""C:\ProgramData\zz9911probe"", ""C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup"", ""C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup"" ) foreach ($path in $paths) { if (Test-Path -LiteralPath $path) { Get-ChildItem -LiteralPath $path -File -Recurse -Force | Get-FileHash -Algorithm SHA256 } }
+
+MITRE ATT&CK techniques observed
+
+Initial Access
+
+T1195.002 Compromise Software Supply Chain | Malicious payloads delivered through the diagnostic software updater
+
+Execution
+
+T1059.005 Visual Basic | Windows Script Host runs the campaign VBScript files
+
+T1059.001 PowerShell | Beacon launches a hidden PowerShell helper
+
+T1059.003 Windows Command Shell | cmd.exe used for discovery and registry queries
+
+Persistence
+
+T1547.001 Registry Run Keys / Startup Folder | Scripts and a shortcut written to the all-users Startup folder and launched at sign-in
+
+Defense Evasion
+
+T1218.011 System Binary Proxy Execution: Rundll32 | Scripts invoke campaign DLLs through rundll32
+
+Credential Access
+
+T1555.003 Credentials from Password Stores: Credentials from Web Browsers | Browser credential databases collected; DPAPI key recovery attempted
+
+T1555.004 Credentials from Password Stores: Windows Credential Manager | Stored credentials enumerated; credential-store files targeted
+
+T1552.001 Unsecured Credentials: Credentials In Files | AWS, Git, netrc, and remote-access configuration files targeted
+
+T1552.004 Unsecured Credentials: Private Keys | SSH private keys and selected key files targeted
+
+Discovery
+
+T1082 System Information Discovery | whoami, ipconfig, and installed-program enumeration
+
+T1016 System Network Configuration Discovery | whoami, ipconfig, and installed-program enumeration
+
+Collection
+
+T1005 Data from Local System | Files copied and staged locally
+
+Exfiltration
+
+T1048.002 Exfiltration Over Alternative Protocol: Exfiltration Over Asymmetric Encrypted Non-C2 Protocol | Configured HTTPS POST of text and base64-encoded files to a collector
+
+Indicators of Compromise (IOCs)
+
+File indicators
+
+File name
+
+SHA-256
+
+Description
+
+zzd32.dll
+
+b09ff6356f3c540ab735e25eeae925b02e5ca8acc0e63ac80ab709d6f886d3fb
+
+x86 browser-key recovery DLL
+
+zzd64.dll
+
+0e178997831f78d6765ca7b4605e5902e7ffd5a23acae315513f52595eaa1470
+
+x64 browser-key recovery DLL
+
+zz9911_beacon.vbs
+
+07b5af87bb962b204ee92a750e8afce32b7763d22f9d69d2121130c5798c8505
+
+Local collector and existing-PS1 launcher
+
+zz9911v9.vbs
+
+030e9c477dfd2f834e856023af6bd1d7f8485202d1d28fa17ca3ddc3151a9d51
+
+v9 reconnaissance and file uploader
+
+zz9911v8.vbs
+
+b722a866140a2886bf7b4d6e4568d23d73c734146d2501fa38821b587bf5becd
+
+v8 text collector and uploader
+
+zz9911v10.vbs
+
+2ef8fead7ea21cd22005c4f952f633c6cc54eac2c972420c8cf89190fc675606
+
+v10 credential-file collector and uploader
+
+zz9911v11.vbs
+
+fe7ec093fbfe3d4e5524e90a65d5cb3fe1b0ea0b74a4b3366a116275ad33eedf
+
+v11 credential and diagnostic-config collector
+
+zz9911v13.vbs
+
+7759df9d7d413610bbc214962fa700ebd6dc614b77920d5582da0890488de905
+
+v13 browser and DPAPI-file collector
+
+zz9911v12.vbs
+
+9809cdc14163c2de4ed9135aa7846d4a8dcd163ffc8a7289c5e438176069722b
+
+v12 developer/cloud and remote-access collector
+
+zz9911v14.vbs
+
+c0ce01e3a25603c92bfff3f4f55cd9900a44c8041e3e6679f90709624698d389
+
+v14 VPN and network-config collector
+
+zz9911.ps1
+
+9585ccea8cdd4782e9a54e549a7b484f5cf9f4e87bf65f9a9e66bf9834481d38
+
+Local PowerShell DPAPI collector
+
+zz9911.exe
+
+65faa114fc52ef8ebd0c789f93747e867ec035355cadb6144bbe05c472876715
+
+Startup launcher for sibling zz9911.ps1
+
+zz9911.lnk
+
+228a45ba3d3deab12a808e55b7d2d0d09963e822c7ff8babcfc01c8b15dd9f47
+
+Startup shortcut targeting zz9911.exe
+
+zz9911v9.vbs
+
+ada106ec13d0225673257fee6691bf2a0250c154453ea42a31d823bdde07b42b
+
+Earlier v9 VBScript variant
+
+zz9911gpo.vbs
+
+682fc7554ee24aa375bf3acf358f47dfb81149c291b6c10cdd328153297353ea
+
+GPO-path hive and credential-store collector
+
+zz9911.ps1
+
+32bc2918b72ffed2c0f9e21680fbeecac3e309185d0a3e7aeed8b0020e7483b3
+
+Earlier PowerShell payload variant
+
+zz9911gpo.vbs
+
+847945ee0357ba428a66f3f6d39caa42ae1d326a657998335fd4488de341febf
+
+VBScript placed in the Group Policy Startup scripts directory
+
+zz9911_beacon.vbs
+
+83523ecf05d88e5c61ddd9851e70a0a01c81dfd7f4094adc6dbfa53d7ccdb436
+
+Downloader requesting /zz9911b/g.php
+
+zz9911_beacon.vbs
+
+1710288e724fb86719aad4cb9ff17c844151e20bc5acc3c73ad24aa42e530478
+
+Earlier zz9911_beacon.vbs variant
+
+Network indicators
+
+Indicator
+
+Description
+
+hxxps://deutz-diagnose[.]de/zz9911b/c.php
+
+Configured text/file collector; also receives download-error reports.
+
+hxxps://deutz-diagnose[.]de/zz9911b/b.php
+
+Host-identity and downloader-status reporting.
+
+hxxps://deutz-diagnose[.]de/zz9911b/p.ps1
+
+PowerShell download location referenced by an early variant.
+
+hxxps://deutz-diagnose[.]de/zz9911b/g.php
+
+PowerShell download location referenced by another variant.
+
+deutz-diagnose[.]de
+
+Also hosts the legitimate update service; domain-only matches need context.
+
+85.209.49[.]57
+
+Historical serving IP; hosting context, not a standalone malicious indicator.
+
+Host artifacts
+
+Artifact
+
+Description
+
+C:\ProgramData\zz9911probe\
+
+Campaign staging and component directory
+
+C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup\zz9911*
+
+Payloads in the all-users Startup folder (the folder itself is legitimate)
+
+C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\
+
+Observed payload placement; check contents and policy registration
+
+zz_$COMPUTERNAME_ [truncated for CSV - full text is in the JSON export]"
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+
+Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
+
+At Cloudflare, our mission to help build a better Internet is rooted in our commitment to transparency. That’s why a key focus of our updates was simplifying our agreements and Privacy Policy to make them easier to understand. We’ve also made changes to address common questions from our customers related to billing, beta offerings, and the role of AI in providing our services, among others.
+
+What hasn’t changed are our fundamental privacy commitments. We are deeply committed to protecting the privacy of personal data. Our warrant canaries remain steadfast. We maintain a number of certifications demonstrating our compliance with data protection laws like the EU General Data Protection Regulation (GDPR). The privacy commitments we make about the personal data we process on behalf of our customers are captured exclusively in our Data Processing Addendum (DPA), which is incorporated by reference into our ESA and SSA.
+
+A threat landscape moving at machine speed
+
+As we have seen throughout the past year, AI is fundamentally changing cybersecurity. Vulnerability discovery has accelerated, resulting in more vulnerabilities, found faster, and used against targets almost immediately. Daily requests of AI penetration testing and exploitation tools have exploded, growing by more than 6,000% since early September, according to Cloudflare's Threat Intelligence team. When details of the php2shell vulnerabilities in PHP, which runs roughly 70% of websites, were released, attackers tried immediately — but unsuccessfully — to slip past our defenses. And Cloudflare has launched Zero Wire, a public vulnerability intelligence feed, just to help security teams to keep up with the speed and volume of critical vulnerability discovery.
+
+Defending against threats like these requires solutions that move just as quickly and are informed by the broadest possible view of the threat landscape. Customers come to Cloudflare because our network is uniquely positioned to provide this type of protection. They depend on our analysis of more than a trillion requests a day to detect and develop automated mitigations for threats, and on the fact that we will use what we learn from an attack on one customer to protect every customer, sometimes before a vulnerability is even public.
+
+Although this speed and agility has always been Cloudflare’s value proposition, the integration of generative AI systems and machine learning into everyday operations requires a new level of legal and operational clarity. We use the term “Network Data” in our agreements to describe the data we use to ensure we are able to evolve and improve our services based on the threats and malicious attacks we see across our network. Network Data powers our ability to respond to these threats in real time and belongs to Cloudflare. To address customer questions we receive about what data is included in Network Data, we’ve updated our terms and Privacy Policy to provide more transparency. We now state more clearly that Network Data includes technical artifacts like ""JA4 fingerprints"" alongside DNS data and URLs, as well as Threat Intelligence Data. Threat Intelligence Data is the data we collect, discover, or derive from any data on our network in the course of providing the Cloudflare Service that is necessary for us to identify and prevent fraud, security threats, or threat actor activity on our network. This includes the data we use to identify and protect against DDoS and bot attacks, to power our fraud prevention offerings, and to offer products like data loss prevention, Email Security, AI Gateway prompt detection, and more.
+
+These updates don’t indicate a change in the type of information we’ve been collecting or using under our current policies. We’ve simply provided an expanded explanation to address customer questions about that information and its role in our services. By observing and analyzing patterns across our network, we are better positioned to address threats. And crucially, an attack detected against one property can inform protections for other customers before the attack spreads. As automated traffic becomes more varied, distinguishing a human from a bot is not enough: customers may want to welcome an agent acting on someone’s behalf while blocking automation intended to commit fraud or cause disruption. Network Data helps us make those distinctions.
+
+Meanwhile, our definition of “Customer Content” still refers to any data that Customers, their Administrative Users, or their end users transmit, store, or cache through the Services, including but not limited to files, software, scripts, multimedia images, graphics, audio, video, text, prompts, or outputs. Customer Content and Customer Logs, which are the metadata, analytics, and logs we make available to our customers through the Cloudflare dashboard or services like Logpush, comprise Customer Data. Customer Data belongs to our Customers.
+
+Changing services reflect changing times
+
+In addition, since we last modified our terms, the way our customers build and scale on Cloudflare has evolved. Our customers are increasingly spinning up metered, usage-based developer services like Workers, R2, and Workers AI on a flexible, pay-as-you-go basis, adding on to their existing contracts. To keep up with this shift and make it easier for customers to innovate with our newest products, we're updating our terms to reflect how people actually use our platform today. These changes will allow customers to effortlessly adopt and scale new usage-based products on demand without speaking to a Cloudflare representative and without a fixed subscription term.
+
+Other changes to note
+
+You can read the full text of these changes to the ESA here, to the SSA here, and to the Privacy Policy here. Below we list a few additional updates.
+
+Other changes to our ESA include:
+
+Acceptance and ordering. We offer customers a variety of ways to control their subscriptions and enter into terms. Requiring two signatures on an order form doesn’t match what many of our customers want or need, so the terms have been expanded to explicitly include online ordering.
+
+Overages. Our ESA now includes information about how we will charge for overages. Customers want clarity about how much they might be charged for an overage, and where we have rates published, we can now provide that with a link instead of a lengthy addition to an Order Form.
+
+Adapting to global regulations. Our ESA now formally incorporates our new Data Act Addendum to align with emerging international compliance standards, ensuring our global customers remain fully protected across jurisdictions.
+
+Resellers. We have updated several provisions of our ESA to account expressly for customers purchasing through a reseller.
+
+Other changes to our SSA include:
+
+Revised arbitration section. We have updated our arbitration provision to reflect changed jurisprudence.
+
+Clearer terms for Beta and third-party offerings. We have clarified that Beta Services are expressly “AS IS,” and that Cloudflare’s Data Processing Addendum and Information Security Exhibit do not apply to Third-Party Products.
+
+Free trial clarifications. We have added guidance on how often a trial of the same service can be started. Customers who would like to start another trial sooner can contact us.
+
+Consolidated use restrictions. Restrictions on using Cloudflare’s Services now expressly reference our Acceptable Use provisions, bringing our core rules for using Cloudflare together.
+
+Other changes to our Privacy Policy include:
+
+Making regional privacy disclosures easier to find. Privacy regulations in different jurisdictions require specific disclosures. We have organized those disclosures into dedicated sections so readers can more easily find the information relevant to them. And for users in the UK and EU, we’ve provided a new purpose-by-purpose legal-basis table to improve transparency.
+
+Data Processing Addendum addresses processing on customers’ behalf. We now address our privacy commitments for handling Customer Content and Customer Logs on customers’ behalf exclusively in our DPA rather than also describing them in our Privacy Policy. Customers reviewing how we process Customer Data on their behalf should look to the DPA, which is incorporated by reference into both our enterprise and self-serve agreements.
+
+Lower age threshold. We have changed our age threshold from 18 to 16, subject to local legal requirements, in order to enable more students to use our services, including our developer tools.
+
+In addition to these changes, we have also streamlined and updated our Cookie Policy, with no changes to user privacy or the ability we give users to control cookies.
+
+Looking to the future
+
+The agentic era is exciting and full of promise. At the same time, the Internet itself is at risk, and with the level of security threats we’re all facing, the need to protect data is more crucial than ever. The changes we are making today to our terms and Privacy Policy will help us continue to fight the good fight. They will also help us bring our customers — and the Internet as a whole — innovative solutions to protect good human and bot traffic while thwarting bad actors and keeping our customers’ data safe and secure, and continue to empower the next generation of developers.
+
+By continuously refining our policies to address the realities of AI, advanced threat intelligence, and global compliance, we are ensuring that Cloudflare remains the most trusted, secure, and transparent platform on which to build the future of the Internet."
+7c7ed6431514,7c7ed6431514,2026-12-14 16:02 UTC,"Policy, Legal & Compliance",Microsoft Security,Bitdefender Business Insights,Endpoint Security; Threat Intelligence,Article,Bitdefender Supports Europol Takedown of Akira Ransomware Infrastructure,https://businessinsights.bitdefender.com/bitdefender-supports-europol-takedown-of-akira-ransomware-infrastructure,"Europol announced today the results of a coordinated operation against the Akira ransomware group, and Bitdefender is named among the private partners that supported it","Europol announced today the results of a coordinated operation against the Akira ransomware group, and Bitdefender is named among the private partners that supported it. We have worked with the law enforcement team investigating Akira since 2023, analyzing the group’s malware, mapping its servers and monitoring them over time. On 9 December, the operation led to an arrest in Romania: a hosting provider for Akira and other cybercrime groups, who, according to Europol, likely built Akira’s infrastructure. Akira is a ransomware group that breaks into company networks, encrypts their data, and demands payment; the servers taken down in this operation kept those attacks running.
+
+Europol’s Operation and Bitdefender’s Role
+
+Europol, the European Union’s agency for law enforcement cooperation, published its announcement on 14 December 2026. It describes the 9 December action day as the first broadly coordinated action against Akira, carried out with law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the United Kingdom and the United States, coordinated by Europol and Eurojust. Bitdefender, Intel 471, Group-IB and Qintel are named as the private industry partners that supported the operational actions.
+
+Akira has been on our radar since the group was established. It has been in the top 10 ransomware groups of our monthly Bitdefender Threat Debrief ever since, most recently just a week ago, in our latest issue. Our work with investigators fell into four areas: analyzing the group’s malware, mapping the servers and services it depends on, monitoring those servers over time, and forensic work on the evidence so investigators could check our findings and use them in court.
+
+Why the Servers Behind the Attacks Are Significant
+
+Akira is more organized than many ransomware groups. Europol describes members who are hired, vetted, and given specific roles, with revenue pooled to pay for infrastructure and recruitment. A few suspects at the core make the strategic decisions, from choosing targets to negotiating ransoms. Technicians maintain the ransomware, a separate team handles negotiation and extortion, and a dedicated website publicly names victims. Every one of those roles runs on servers.
+
+That is why arresting a hosting provider matters. A bulletproof hosting provider rents out servers to criminals and ignores complaints and takedown requests, so the services running on them stay online. In effect, it is the landlord for the operation. Europol says Akira’s infrastructure was rented through a public-facing front, that the man arrested likely built it, and that he also hosted other cybercrime groups. Taking him out of the picture affects more than one group.
+
+The operation went after the servers as well as the person. Europol reports that more than 300 servers and domains were seized or disrupted, part of an infrastructure spanning hundreds of servers in 25 countries, and that more than 750 servers were imaged, giving investigators copies of what was on them. Investigators recovered logs, cryptocurrency wallets, and communications linked to Akira as evidence, and seized more than €3 million. Akira can set up new servers, but investigators already have the evidence. Germany also sent more than 1,650 notifications to victims.
+
+The scale of what ran on those servers is large. Europol counts more than 12,000 businesses worldwide as victims and an estimated €355 million extorted since the group became active in March 2023, and notes that fewer than 20% of victims report attacks to the police. Akira’s own leak site, a public website where the group names companies that refused to pay, shows only part of that: it lists the victims the group chose to name, while law enforcement counts the victims it identified across the whole investigation.
+
+Bitdefender Labs counts 1,749 claimed victims listed there since April 2023. Organizations in the United States account for 58.5% of the listings, and at least 247 are in Western, Northern and Southern Europe, a number that is probably higher because many entries give no country.
+
+Manufacturing is the most common sector at 18.2% of claimed victims, with construction second at 10.2%, and both depend on systems that keep production and job sites running, so an attack on them stops work quickly.
+
+Following one group for several years gave us a long record of how its infrastructure was built and how it changed, the kind of record that an incident response team working on a single case rarely gets. The investigation and the arrest were the work of law enforcement, and our part was analysis and evidence that investigators could verify, which matters because evidence used in a criminal case gets examined far more closely than a claim in a product brochure.
+
+What Comes Next
+
+Operations like this one show what ransomware investigations need. Law enforcement has the authority to seize servers and make arrests, and private researchers can follow a group’s malware and infrastructure for years, often with a view that no single agency has. Europol describes a pilot programme, the Cyber Intelligence Exchange Programme, that brings private-sector cybersecurity experts and law enforcement analysts together, and it was used to share threat intelligence in this case. Neither side can do the other’s part, and the Akira results came from both working together.
+
+We will keep sharing what Bitdefender Labs learns with investigators and with the wider security community, and we will keep working with law enforcement on the groups that follow Akira. The full details of the operation are in Europol’s announcement."
 278e5e5eb3bc,278e5e5eb3bc,2026-12-12 17:18 UTC,Vulnerabilities & Patching,Microsoft Security,The Hacker News,Vulnerability Management; Mobile Security,Article,Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps,https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html,"The company said it had found about 1 BTC in transactions ""consistent with potential exploitation"" and that the figure could change","A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.
 
 It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their funds, while their recovery phrases are unaffected.
@@ -5149,83 +5759,7 @@ CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already general
 Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
 
 Learn more about Anthropic’s solutions for government or read the AWS announcement."
-d4d26b381923,d4d26b381923,2026-11-29 18:15 UTC,General Security News,Microsoft Security,Microsoft Security Blog,Threat Intelligence,Article,Defending against ARTEX with Microsoft Perception,https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/,"The Threat Intelligence Agent goes first, analyzing the article to identify the threat actors, indicators, vulnerabilities, malware, tactics, and techniques behind the attack","In this article
-
-Protect against a threat playbook
-
-Two articles, one playbook
-
-Try it
-
-In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool. Built for autonomous AI penetration testing, the framework can plan and execute an attack loop with little human intervention: a planner agent chooses the next move, worker agents run tools like nmap, curl and Impacket, and the operation continues at machine speed. That rapid evolution has caught the attention of Microsoft Threat Intelligence. Our October report on Storm-0940 examined the actor’s use of ARTEX, and our in-product Microsoft Defender Threat Intelligence report is tracking its abuse by cybercriminals targeting the financial sector.
-
-Microsoft Perception is a multi-agent system that drives security outcomes, and it puts that intelligence to work. Through playbooks, Perception brings agents together to carry out security workflows. With the Protect against a threat playbook, you can pick the Defender article from the drop-down, and four Perception agents work the threat end to end. Threat Intelligence breaks down the article, then Recon checks whether you’re exposed, Detection Authoring builds the detections, and Posture Prioritization ranks what to fix first. With ARTEX the attacker moves at machine speed, and having a single action that goes from threat intelligence to detections and fixes, and can rerun on every new report, is hugely valuable.
-
-Microsoft threat intelligence is built in with Perception, but it isn’t the only intelligence you can use. As threats like ARTEX evolve, Perception can also act on third-party sources. For this post, we ran the same playbook against two sources: our in-product Microsoft Defender Activity Profile covering ARTEX abuse targeting the financial sector and a Wiz Research article covering ARTEX activity targeting IT and software vendors.
-
-A good threat article tells you what the attacker does. It can’t tell you whether you’re exposed or what to fix first and closing that gap is usually days of analyst work. With only the article as input, we evaluated how far Perception could take the analysis, from understanding the threat to identifying exposure and recommended actions.
-
-Everything ran in Microsoft’s internal simulation environment, built to reflect a typical enterprise setup. Because it is simulated, the findings below do not represent a real production deployment.
-
-Protect against a threat playbook
-
-From Microsoft Perception, we launched the Protect against a threat playbook, which takes one input: a threat article. Pick one from the Microsoft Defender drop-down or paste in a URL. The Threat Intelligence Agent goes first, analyzing the article to identify the threat actors, indicators, vulnerabilities, malware, tactics, and techniques behind the attack. From there, the Recon, Detection Authoring and Posture Prioritization Agents use its report to analyze the security posture and answer three questions: Am I exposed? Can I detect it? And what should I fix first? The result is a set of end-to-end recommendations for protecting your environment against the threat.
-
-Running it on Microsoft Defender threat intelligence
-
-We started with the Defender Activity Profile, ARTEX abuse expands as cybercriminals target financial sector, picked straight from the drop-down.
-
-Figure 1. Launching the Protect against a threat playbook in Perception. The Defender Activity Profile is picked as the only input, and the four agents that will run are listed before the session starts.
-
-The Threat Intelligence Agent identified the actor as Storm-3358, a financially motivated cluster based in Cambodia that has been going after financial-sector organizations, mostly in Southeast Asia, using ARTEX alongside conventional automation. It mapped 11 MITRE ATT&CK techniques. ARTEX scanned internet-facing web apps at machine speed and exploited anonymous file upload and SSRF bugs. Its agents then pulled down web shells and RATs with curl and netcat, and the same automation ran password sprays, API enumeration, database dumps and exfiltration. It pulled out the eight campaign IPs from the article. The report also came with two hunting queries ready to run, one for new files pulled down with curl and one that checks the campaign IPs across 30 days of network logs.
-
-Figure 2. The completed session for the Defender article. All four agents finished, with the Threat Intelligence report open.
-
-ARTEX uses familiar techniques. What it adds is speed, and an agent scanning at machine speed can find an anonymous upload endpoint long before a person working through a list would. That is why the Recon Agent went looking for what ARTEX’s scanners would hit first: public web apps and APIs that could expose the upload and SSRF entry points. It found 183 internet-facing candidate resources in our demo tenant. From configuration data alone it couldn’t confirm whether any had an upload or SSRF flaw, and it said so. But the shortlist was still worth examining. Four Function Apps accept anonymous HTTP calls, including one with a route named upload-screenshot. An API Management service has an uploadFile operation across three APIs that don’t require a subscription. And three storage accounts have public containers named financials and staging. With so many potential starting points, it skipped attack-path modeling.
-
-The Detection Authoring Agent proposed nine detections covering all 11 techniques. It rated three as ready to deploy: a web server spawning shells, executable files being written to web roots, and a password spray followed by a successful sign-in. ARTEX drives commonly used tools, so these detections focus on the resulting behavior rather than ARTEX itself. The other six needed tuning. Because the demo tenant had no baseline for measuring noise, those ratings are estimates. Each proposal also shows which existing detections provide similar coverage, so you can see where they overlap before adding more.
-
-The Posture Prioritization Agent ranked seven risks and called the demo tenant exposed. At the top were four internet-facing API Management operations that Defender flagged for allowing anonymous access. Next came nine web and Function Apps with no platform authentication, nine internet-reachable VMs with high or critical CVEs with known exploits, and 23 storage accounts that allow public or shared-key access.
-
-Figure 3. The Microsoft Defender run at a glance, one column per agent. Results reflect this tenant’s configuration, not the source of the intel.
-
-Running it on third-party research from Wiz
-
-We ran the Protect against a threat playbook again, this time using the Wiz article as input.
-
-Figure 4. Starting the same playbook from the Wiz article. The URL is the only input.
-
-The Threat Intelligence Agent mapped the campaign to MITRE ATT&CK, from source-map and OpenAPI scraping through password spraying, OAuth callback tampering and alg:none JWT forgery, to cross-tenant probing. It also identified five campaign IPs and 20 user agents. Wiz notes that many of those user agents are noisy on their own, so the agent’s hunting guidance focuses instead on behavioral patterns, such as failed sign-ins about a second apart across hundreds of users.
-
-Figure 5. The completed session for the Wiz article. All four agents finished, with the Threat Intelligence report open.
-
-The Recon Agent found seven public workloads with managed identities in our demo tenant. It assumed each one was compromised, then followed its identity to determine what an attacker could reach. One path came out high impact, two medium, four low. The analysis was based entirely on configuration data. Nothing was exploited, a limitation the report explicitly calls out.
-
-The Detection Authoring Agent proposed eight detections covering 12 of the 13 techniques it tracked, from Entra and Okta spray bursts to the source-map-to-API chain. The agent replayed all eight against 14 days of demo-tenant data and found zero hits. In a quiet tenant, that result primarily shows that the queries run without generating obvious noise rather than proving they are ready to deploy, so they still require review before being enabled.
-
-The Posture Prioritization Agent ranked 19 risks and called the demo tenant significantly exposed. At the top were risks that closely matched the attacker’s path: Function Apps reachable from the internet, VMs behind broad network rules, Function Apps missing app authentication and public storage settings.
-
-Figure 6. The Wiz run at a glance, one column per agent. Results reflect this tenant’s configuration, not the source of the intel.
-
-Two articles, one playbook
-
-Two articles on two different ARTEX actors, one from Microsoft and one from Wiz. Each run produced an exposure verdict with evidence, detections to review and a ranked list of fixes, all tied back to the behavior described in the article. The numbers aren’t a scorecard. Each run reflects how the underlying tenant is configured, not where the intelligence came from. Different tenants, different actors, yet both runs put internet-facing Function Apps without app authentication near the top of the fix list.
-
-Keep it current
-
-Campaigns like this change frequently. When Wiz or any other entity publishes new ARTEX behavior, run Protect against a threat on the new article. Do it for every ARTEX report you trust, whether it comes from Microsoft, Wiz or your own team, and plug the holes each one turns up before the attacker finds them.
-
-Try it
-
-Microsoft Perception is now generally available to Microsoft Defender customers. Open Perception in the Defender portal, start Protect against a threat and paste in the article you care about. Learn more here, and get started today.
-
-The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog."
 93665472388a,6b25c3fa1352,2026-11-25 03:13 UTC,Business & Industry News,Microsoft Security,Google News: EY,N/A,Article,Global Private Equity Operating Partner and Value Creation Study,https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5,,
-40849582f044,40849582f044,2026-11-23 13:00 UTC,General Security News,Microsoft Security,Cisco Newsroom,Vulnerability Management,Article,Expanding the Defender’s Window with Self-defending Infrastructure,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/expanding-the-defender-window-with-self-defending-infrastructure.html?source=rss,"Jason Maynard Defenders need more time to patch with the influx of patching hitting operations Discover how Cisco Live Protect, virtual patching, and Secure Workload help...","Jason Maynard
-
-Defenders need more time to patch with the influx of patching hitting operations
-
-Discover how Cisco Live Protect, virtual patching, and Secure Workload help defenders reduce vulnerability exposure while buying time for critical patches."
 fd8b504ab131,fd8b504ab131,2026-11-23 00:00 UTC,General Security News,Microsoft Security,Vectra AI Blog,AI Security; Threat Intelligence,Article,Five AI Risks in Plain Sight. Are Defenders Ready? by Jesse Kimbrel,https://www.vectra.ai/blog/five-ai-risks-in-plain-sight-are-defenders-ready,"” ARTEX was also mentioned in the “AI-powered hacking agent” article above and in Forbes where the article explained how, “Attackers are utilizing ARTEX to automate...","It’s no surprise that frontier AI models in enterprise environments pose cybersecurity risks, and now we can go straight to the source to identify them. We’re now seeing a trend where frontier AI companies are stating risk factors in financial filings. In fact, within the last few weeks Anthropic included a detailed “risk factor” section in its recent S-1 filing, while Apple’s annual 10-K financial filing stated how “artificial intelligence agents and other technologies can take actions autonomously, including interacting with internal or external systems that in some cases they may not be authorized to access, executing or altering code, sending communications, and completing transactions.”
 
 The obvious question to ask may be: why are companies at the forefront of the frontier AI race pointing out risks with their own technology? However, that doesn’t necessarily tell us how those risks will actually be addressed by the people who deal with them each day. Let’s take a look at five risk examples cited in Anthropic’s S-1, see if they’ve already surfaced in incidents or research demonstrations, and the questions defenders can ask about their own environments.

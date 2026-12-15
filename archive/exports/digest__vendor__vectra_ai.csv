@@ -1,4 +1,191 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+5e1570c52a32,747ae08aa600,2026-12-14 00:00 UTC,Vulnerabilities & Patching,Vectra AI,Vectra AI Blog,Vulnerability Management; Server & Workload Protection; AI Security; Endpoint Security,Article,NemesIIS: ARTEX ran full attack chains hours after the first exploit by Lucie Cardiet,https://www.vectra.ai/blog/nemesiis-artex-ran-full-attack-chains-hours-after-the-first-exploit,Bitdefender timed the first ARTEX-style deployment at 4 hours and 25 minutes after the first exploitation,"Microsoft shipped a fix for a web server flaw called NemesIIS on Tuesday, December 8. By Wednesday morning attackers were using it. By Wednesday afternoon, AI agents were doing the follow-up work on the servers that had been hit.
+
+Last month I went through three campaigns where ARTEX was used in real attacks. ARTEX is an open-source framework that runs a penetration test on its own: an operator names a target and a goal, and the agents plan and carry out the steps. This week it showed up again, in the middle of a mass exploitation. Bitdefender timed the first ARTEX-style deployment at 4 hours and 25 minutes after the first exploitation.
+
+I went through the vendor reports published between December 9 and 11 to separate what is confirmed from what is suspected. The short version: the speed is confirmed, the theft of server keys is confirmed, and the patch does not undo either.
+
+One web request runs code on the server
+
+NemesIIS (CVE-2026-142748, severity 9.8 out of 10) lets someone with no account send a single crafted web request to a Windows web server and run their own code on it (unauthenticated remote code execution). It affects ASP.NET applications on .NET Framework running on IIS, Microsoft's web server. ASP.NET Core and .NET 5 and later are not affected.
+
+Adam Kues at Searchlight Cyber found it while reviewing IIS with OpenAI models, and it was reported to Microsoft on December 2, per the same SecurityWeek report. It is a logic bug, not memory corruption, so the exploit is reliable and easy to copy. Kues says a fresh Windows install with IIS and ASP.NET enabled, on the default website settings, was affected.
+
+That makes the exposed population large. Censys estimates about 1.49 million internet-facing hosts run IIS with classic ASP.NET, and more than 540,500 ASP.NET services were still unpatched when The Hacker News reported on December 10.
+
+From patch to agents in about a day
+
+Here is the sequence, in order, with each step tied to the report it comes from. Times are UTC.
+
+Dec 2
+
+Flaw reported to Microsoft
+
+Dec 8
+
+Microsoft ships the .NET Framework fix
+
+Dec 907:33
+
+Network sensors record the first exploit requests
+
+Dec 908:44
+
+First exploitation
+
+Dec 908:51
+
+First automated commands on victim servers
+
+Dec 912:00
+
+First hands-on activity, at 10 organizations
+
+Dec 913:09
+
+First ARTEX-style deployment: a kit to disable antivirus plus a remote access tool
+
+Dec 916:37
+
+532 servers hit across about 465 organizations
+
+Dec 9
+
+CISA adds the flaw to its Known Exploited Vulnerabilities list
+
+Dec 10early
+
+One ARTEX console tries 27 servers at 15 customers in about four hours
+
+Dec 1014:34
+
+3,004 servers hit across about 2,724 organizations
+
+All dates are December 2026. Times are UTC.
+
+The Huntress figures are for its own customer base, so the real total is higher. They went from 532 servers to 3,004 in 22 hours.
+
+One detail from the Bitdefender report shows what machine pace looks like on a single server. One script installed the antivirus killer and the remote access tool, created six ways to get back in (persistence), and reported to the server it takes orders from (C2), all within 87 seconds. Bitdefender does not explicitly label that example as ARTEX though.
+
+Where ARTEX is confirmed, and where it is only suspected
+
+The reports do not all carry the same weight, so I sorted them.
+
+Confirmed by the vendor that saw it:
+
+Sophos says it confirmed ARTEX being used to exploit NemesIIS, with customer telemetry showing it orchestrating multiple attack chains. Sophos adds that the full extent is still under investigation.
+
+eSentire watched a console whose certificate named itself ""artex-panel"" go after 27 servers at 15 customers. At two of them it exploited NemesIIS and dropped the same backdoor kit.
+
+GreyNoise's tracker reports an AI agent framework (ARTEX) that runs on hosts sending exploit attempts.
+
+Reported, with no method given: Binary Defense says it has seen more than 4,000 ARTEX nodes doing mass exploitation. The post does not explain how the nodes were counted, so I would treat it as an estimate.
+
+Suspected:
+
+Cynet describes one cluster as suspected agentic activity. Its scripts print status lines that start with ARTEX-FLEET-*. A label in a script is easy to copy, so it is a lead.
+
+Blackpoint only tentatively links the remote access tool it found to ARTEX.
+
+Bitdefender calls its cases ARTEX-style and says the known ARTEX indicators did not appear in them.
+
+eSentire also saw a session that ran 211 distinct commands in 21 minutes with no ARTEX label at all. Its read is that this is either an agentic framework or a person working with an AI model.
+
+Not all of this are agents. Sophos saw several different markers and file-naming habits in the early automated activity, which points to multiple actors adapting public proof-of-concept code. CrowdStrike calls the exploitation widespread and opportunistic, and says the pace of commands suggests at least some actors are using AI assistance.
+
+That Bitdefender point matches what I wrote in the first ARTEX article: the names and strings change, and the pace is what gives it away.
+
+The patch closes the hole but leaves the stolen keys working
+
+The most common thing attackers did after getting in was look for the server's machine keys. A machine key is the secret an ASP.NET server uses to sign and encrypt the data it hands to browsers. Whoever holds a copy can forge data the server will trust.
+
+The theft is confirmed. Rapid7 retrieved an attacker's output file and found the server account's identifier and the full auto-generated machine key inside it. The command that collects it uses only tools already installed on Windows: it searches the .NET configuration files, queries the registry, and writes the result to a temp folder.
+
+Installing the update does not change those keys. Patching closes the vulnerability but does not invalidate existing machine keys, so an attacker who already took them could forge authentication data or tamper with the page state the server trusts (ViewState), depending on the application. CrowdStrike assesses that actors will very likely use stolen keys to get back into servers after they have been patched.
+
+This touches two of the three detection gaps I keep coming back to. The commands ran inside the web server's own process, with built-in tools, so on the server nothing looks wrong (Gap 1). And if a stolen key is used later, the server checks the forged data, finds a valid signature, and accepts it, so authentication succeeds (Gap 2).
+
+What has not been confirmed yet
+
+The first exploitation was two days ago, and several things are not in the reports yet.
+
+Stolen keys being reused: Sophos describes what the keys would allow but does not report them actually being used that way. The risk is real and the reuse is a forecast.
+
+Moving from the web server to the rest of the network (lateral movement): Bitdefender calls an agent moving on across the network the next thing to watch. Blackpoint and Sophos report none. eSentire stops short of confirming it, but saw the steps that come right before: in a few cases, commands searched the domain's shared folder for stored credentials and listed the domain administrator groups, and one session copied an identity provider's database and read secrets from it.
+
+Ransomware: The Hacker News reports attempts to deploy Mallox ransomware. Huntress reports no ransomware deployment, only one operator checking backup rollback settings, which it calls a common precursor.
+
+How much of this is actually ARTEX: eSentire assesses that real use is ""much greater than can be immediately measured,"" which is another way of saying nobody has a number.
+
+What is confirmed after the first foothold is broad enough. Vendors report web shells, Cobalt Strike, cryptominers, a tool that raises privileges to full system control (GodPotato), a hidden local administrator account, and scripted sweeps for AWS, Azure and Google Cloud credentials through the cloud metadata service.
+
+What a defender watching network, identity and cloud would have seen
+
+The exploit arrives as a web request to a public web server. Where that traffic is readable, it can be caught, because the malicious request carries URL tricks that normal browsing does not. They are the same ones CISA told defenders to look for in their logs: encoded quotation marks, Unicode punctuation variants and line separators.
+
+Vectra AI shipped three things for that request within about two days of the first exploitation: ‍
+
+Vectra Match, the signature-based rule set, got coverage for NemesIIS exploit requests. Match coverage was extended to IIS2Bleed (CVE-2026-145705), a separate memory leak fixed in the same December 8 update. It matters here because the leaked memory can include the same machine keys attackers are collecting through NemesIIS.
+
+A signature-based detection (Suspect Protocol Activity) was added. Connected deployments receive it automatically, and air-gapped ones get it with their next upgrade.
+
+A 5-minute hunt went live for all customers. It is a ready-made search that looks for NemesIIS indicators in HTTP traffic.
+
+All three share one limit: they have to be able to read the request. That means unencrypted HTTP, or HTTPS that is decrypted before it reaches the sensor, and a sensor placed where inbound web traffic passes.
+
+That limit is why the part after the exploit matters more. A web server normally answers requests. In these intrusions it started making its own connections, fetching tools, and asking the cloud for credentials. Here is how that behavior in the vendor reports lines up with Vectra AI detections.
+
+What the reports describe
+
+What would show up
+
+The server downloads a payload with certutil
+
+Possible CertUtil Download Activity (a signature-based detection, which has to be enabled)
+
+A remote access tool or tunnel calls out and takes orders (TDGate, FleetAgent V8, Cobalt Strike)
+
+Hidden HTTPS Tunnel, External Remote Access or Suspicious HTTP, depending on the channel. Cobalt Strike signatures apply when the beacon uses a known profile.
+
+A cryptominer starts
+
+Cryptocurrency Mining
+
+Commands list domain administrator groups and search domain shares for credentials
+
+Suspicious LDAP Query, File Share Enumeration
+
+Cloud credentials taken from the server are used somewhere else
+
+AWS Suspicious Credential Usage, Azure Managed Identity Anomaly
+
+If the intrusion moves on to other systems
+
+Suspicious Remote Execution, and the Privilege Anomaly detections when an account shows up on a host or service it has never used
+
+If ransomware runs against file shares
+
+Ransomware File Activity
+
+Apart from the two signature-based entries, these come from behavior, so they do not depend on the name ARTEX or on a string in a script. That matters here because Bitdefender reported that the known ARTEX indicators did not appear in its cases. The same reasoning is in Vectra AI's write-up on defending against agentic attack frameworks without tool-specific signatures.
+
+Defending at machine speed requires behavioral AI
+
+NemesIIS reinforces a fundamental reality: AI changes the speed of attacks, not the path. Attackers will find ways in. Seeing every step after is how you stop a breach. While exploits, tools and indicators continue to evolve, the behaviors attackers exhibit as they pursue their objectives remain recognizable. Vectra AI’s Attack Signal Intelligence detects and correlates these behaviors across network, identity and cloud without relying on attack-specific signatures. Combined with AI-powered prioritization, agentic investigation and automated response, Vectra AI helps security teams detect, investigate and disrupt attacks at machine speed, before attackers achieve their objectives.
+
+What to do this week
+
+Patch and restart. Apply the December 8 .NET Framework update and reboot, which Microsoft recommends.
+
+Check every internet-facing IIS server for compromise, patched or not. CrowdStrike suggests hunting for the IIS worker process (w3wp.exe) starting a command shell, and for command lines that mention machineKey or AutoGenKeys. Blackpoint adds the NEMESIIS marker strings and files named o_*.txt in the Windows temp folder.
+
+Rotate the machine keys, including the auto-generated ones. Huntress calls regenerating them the best remediation measure for affected organizations, and says to reset the application pool and service account passwords too.
+
+Treat one intrusion as several. Bitdefender saw the same servers hit more than once, and advises treating a server as compromised until proven clean.
+
+Watch what the web server connects to. New outbound connections, internal directory queries and cloud credential requests from a web server are the part of this that stays visible after the patch.
+
+I will update this as the reports firm up, especially on whether the stolen keys get used. The three detection gaps are walked end to end in the Mind Your Gaps in the Age of AI-Powered Attacks whitepaper."
 6aaea976518b,6aaea976518b,2026-12-09 00:00 UTC,"Attacks, Breaches & Threat Intel",Vectra AI,Vectra AI Blog,AI Security,Article,"The Consolidation Paradox: Why the Era of Autonomous AI Attacks Demands More Innovation, Not Less  by Hitesh Sheth",https://www.vectra.ai/blog/cybersecurity-consolidation-autonomous-ai-attacks,"When an attacker operates through a legitimate identity or exploits the trust between applications, agents and services","The cybersecurity industry is once again in the midst of a wave of consolidation. Large vendors are expanding their portfolios, platforms are getting broader, and the narrative around the benefits of consolidation is becoming increasingly pervasive.
 
 We've seen this movie before.

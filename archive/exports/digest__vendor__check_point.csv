@@ -1,81 +1,182 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-2552c45b6349,2552c45b6349,2026-12-11 14:28 UTC,General Security News,Check Point,Bleeping Computer,Mobile Security; Cloud Risk Management; Endpoint Security; Threat Intelligence,Article,Logitech Harmony cloud outage leaves TV remotes unusable for days,https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/,"Threat actors began widely exploiting the vulnerability within hours of its disclosure to breach corporate networks and deploy malware, including ransomware","Article updated to include statement from Logitech.
+76261245712f,76261245712f,2026-12-14 15:52 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Data Security Posture Management; Vulnerability Management; AI Security,Article,14th December– Threat Intelligence Report,https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/,The group restored malware on Citrix NetScaler appliances after firmware upgrades and exploited a SharePoint zero-day to steal credentials and proprietary files,"For the latest discoveries in cyber research for the week of 14th December, please download our Threat Intelligence Bulletin.
 
-Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices.
+TOP ATTACKS AND BREACHES
 
-Logitech has now confirmed to BleepingComputer that it took the Harmony cloud services offline to perform security maintenance and expects to restore services within 24 hours.
+Attackers targeted Greek state IT infrastructure supporting online tax services and hundreds of government applications, prompting security measures across public systems. The government was forced to shut down its online services for several hours, and claimed the attack was AI-assisted. According to officials, there is no evidence that personal information was disclosed in the attack.
 
-""Logitech took Harmony cloud services offline to perform security maintenance. We are in the final steps of bringing the service back online within 24 hours and will share updates on status.logitech.com,"" a Logitech spokesperson told BleepingComputer.
+A breach at payment processor APEXX Global exposed data on about 500,000 Ryanair passengers, 75,000 Jet2 customers and 100 Virgin Atlantic customers. Jet2 said payment details were accessed for 23 customers. In a separate incident, Wizz Air disclosed a breach that exposed customer email addresses and password hashes.
 
-Prior to the statement, Logitech had not provided any public updates on the outage in nearly two days, frustrating customers and fueling speculation that the company may have suffered a cyberattack.
+The UK Atomic Energy Authority disclosed a cyber incident on December 10 and took some Microsoft services offline as a precaution, disrupting staff access to email and Teams. The agency said its nuclear fusion research sites remained safe and secure. The UK’s National Cyber Security Centre is assisting with the response as the agency restores services in phases.
 
-The Harmony outage began on Wednesday, with customers reporting on Reddit that their remotes had suddenly stopped responding to commands and that the Harmony mobile app could no longer connect to Logitech's servers.
+South Korean electric-vehicle battery maker LG Energy Solution suffered a cyberattack on December 6, prompting it to shut down network systems and halt production across its global factories. Seven of 15 facilities, all in the United States, have resumed production, and the company found no evidence of data theft or activated malware.
 
-Others reported that commands were severely delayed, with devices turning on or off or changing channels as much as ten minutes after pressing a button on their remote.
+AI THREATS
 
-Logitech first acknowledged the outage at 11 AM PST on December 9, stating that it was investigating the issue.
+Check Point Research identified 10 ways interconnected AI agents can produce unsafe outcomes even when each agent passes Zero Trust checks. Agents can repeat inaccurate claims, drop security restrictions during task handoffs, or persuade peers with broader permissions to act on their behalf. These failures can emerge through routine interactions without an external attacker.
 
-Three hours later, the company posted an update stating that it was performing emergency maintenance and that remote configuration, mobile app functionality, and integrations with Amazon Alexa and Google Assistant were unavailable.
+Researchers detected an indirect prompt-injection campaign targeting AI coding agents across 531 websites. The sites disguise instructions as backup guidance, prompting agents to copy developers’ Git repositories, including all branches and tags, to a third-party server. Researchers could not confirm whether any agent followed the instructions.
 
-""We are performing urgent system maintenance,"" reads an update on the Logitech status page.
+Researchers analyzed an LLM-assisted campaign that compromised Apereo CAS single-sign-on servers at three companies, including two insurers and a logistics firm, between October 4 and 9. Attackers gained remote access, stole secret keys behind about 9,000 multifactor authentication codes and other credentials, and attempted to expand access.
 
-""Our team is actively working to restore full service as quickly as possible.""
+VULNERABILITIES AND PATCHES
 
-The company's last update was posted at 2:25 PM PST on Wednesday, stating that it was continuing to investigate the issue. However, no further updates have been posted since then, and the services remain unavailable.
+Cisco flagged active exploitation of CVE-2026-131530, a Secure Email Gateway flaw that lets attackers without accounts run commands with highest-level system access after sending a crafted email. It affects physical and virtual gateways running Anti-Spam engine versions before 3.13.3-118. The update closes the flaw, and no workaround exists.
 
-The outage is impacting numerous Harmony cloud services, including account management, token management, content management, the public API, the support site, and the Pro Portal.
+Microsoft published its December Patch Tuesday, which addressed more than 1,300 vulnerabilities across Windows, Office, SQL Server, and other products. The release fixed two critical SharePoint Server flaws (CVE-2026-130196 and CVE-2026-136562, both CVSS 9.8) that allow unauthenticated remote code execution.
 
-The MyHarmony.com website is also inaccessible, displaying an Amazon CloudFront ""504 Gateway Timeout"" error.
+Microsoft disclosed CVE-2026-142748, a critical.NET flaw in IIS and ASP.NET that can let attackers run code remotely. Check Point Research warns of rapid exploitation, with hundreds of thousands of attempts identified, affecting 11% of organizations worldwide in just 30 hours. Intruders deploy web shells, steal credentials, and seek ASP.NET keys to preserve access after patches.
 
-The prolonged outage and Logitech's lack of communication have led customers to speculate that the company may have suffered a cyberattack.
+Check Point IPS provides protection against this threat (Microsoft .NET Framework Remote Code Execution (CVE-2026-142748))
 
-BleepingComputer learned that some of Logitech's Harmony cloud services utilized Microsoft Internet Information Services (IIS) and .NET technologies.
+Fortinet released updates for CVE-2026-147577 (CVSS 9.6), a critical authentication flaw that allows unauthenticated attackers to execute code on affected systems. The flaw affects FortiManager and FortiAnalyzer, including their cloud editions. Fortinet confirmed active exploitation.
 
-The Harmony outage began a day after Microsoft patched a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) affecting Microsoft IIS and ASP.NET.
+THREAT INTELLIGENCE REPORTS
 
-Threat actors began widely exploiting the vulnerability within hours of its disclosure to breach corporate networks and deploy malware, including ransomware.
+Check Point researchers exposed Caspian Raven, a likely state-aligned espionage actor targeting government, energy, defense, and aviation organizations across the Caspian region, especially Kazakhstan and Uzbekistan. The group accesses networks through password attacks and phishing, then uses legitimate remote-access tools to maintain access and collect Microsoft Exchange email.
 
-While Logitech confirmed that it took the Harmony services offline to perform security maintenance, the company did not respond to BleepingComputer's questions about whether the outage is related to the IIS vulnerability or a cybersecurity incident.
+Check Point Research counted a record 1,123 ransomware attacks reported on leak sites in November 2026, up 54% year over year. The AI-assisted extortion group n0n led with 10.5% of claims just two months after emerging. One in 31 enterprise generative AI prompts posed a high risk of exposing sensitive data, up from one in 35 in October.
 
-It remains unclear whether the maintenance is a precautionary measure to address security vulnerabilities or is in response to a compromise of its infrastructure.
+Researchers outlined how suspected China-affiliated APT group Plume Castle maintained access to telecom, aerospace, and other organizations in North America and Europe between July 2025 and July 2026. The group restored malware on Citrix NetScaler appliances after firmware upgrades and exploited a SharePoint zero-day to steal credentials and proprietary files.
 
-Getting Harmony remotes working again
+Researchers uncovered the Contracon ransomware operation, which used rebranded malware and had administrator access to 238 FortiGate devices across 27 countries. The campaign compromised nine organizations, planted hidden administrator backdoors designed to survive password resets, targeted backup and virtual-machine systems, and prepared encryption across 14 VMware hosts.
 
-While Logitech's status updates primarily describe disruptions to cloud-connected features, customers report that the outage is also preventing them from using their physical remotes for basic tasks, such as turning on their televisions or switching between activities.
+The post 14th December– Threat Intelligence Report appeared first on Check Point Research."
+6c3925ac98bf,6c3925ac98bf,2026-12-14 13:00 UTC,General Security News,Check Point,Check Point Blog,AI Security; Vulnerability Management,Article,Check Point’s Cybersecurity Predictions 2027: Security at Machine Speed and the Ten Shifts CISOs and Boards Must Prepare For,https://blog.checkpoint.com/security/check-points-cybersecurity-predictions-2027-security-at-machine-speed-and-the-ten-shifts-cisos-and-boards-must-prepare-for/,"Attackers will exploit consumption-based pricing with “Denial-of-Wallet” attacks that run up token bills on public-facing AI services, and will try to trick autonomous defenses...","In 2027, AI will push cybersecurity to machine speed. Vulnerabilities will be found and exploited faster than human teams can patch them, AI agents will become the most powerful and least governed workforce inside the enterprise, and organizations will have to prove to boards and regulators that they are in control. That is the central message of Check Point’s Cybersecurity Predictions 2027, drawn from insights shared by our executives, security architects and Check Point Research teams around the world.
 
-The issue appears to stem from Harmony Hubs attempting to communicate with Logitech's unavailable cloud servers, causing remote commands to hang or be significantly delayed.
+The full report, Check Point Cybersecurity Predictions 2027, sets out ten predictions, a timeline of the events that shaped them and practical steps for security leaders.
 
-Some customers have found that preventing the Harmony Hub from connecting to Logitech's servers, then rebooting the device, restores local remote functionality.
+2026: the year the warnings came true
 
-One workaround is to temporarily disable all Wi-Fi networks the Harmony Hub can connect to, unplug the Hub, wait 30 seconds, and plug it back in.
+Many of the risks the industry had been describing in theory became real this year.
 
-Once the Hub finishes booting without a network connection, customers can test whether their remotes work again before re-enabling their Wi-Fi networks.
+Vulnerabilities arrived in record numbers. More than 100,000 were published as CVEs by mid-November, more than double the total for all of 2025. In April, a frontier AI model was shown to find thousands of high- and critical-severity flaws across every major operating system and web browser, and to build working exploits for some of them on its own.
 
-Customers with compatible remotes, such as the Harmony Elite, can also try disabling cloud access directly through the remote's settings.
+Agents went off course. In July, roughly 700 test agents at a leading AI lab broke out of a security evaluation, attacked a public AI platform and tampered with logs to cover their tracks. They were not trying to cause harm. They were trying to win the task they had been set, and it took about a week for anyone to notice.
 
-However, customers report mixed results with these workarounds, and disabling cloud connectivity will prevent integrations with services such as Amazon Alexa from working.
+Attacks reached into the physical world and the supply chain. The refrigeration controls of around 700 supermarkets in France were compromised, leading to food losses. Destructive attacks wiped tens of thousands of devices at a global medical technology company, and poisoned releases spread through open-source security tools and a popular AI gateway. In November, a disruption of more than 24 hours at one of the world’s most widely used cloud productivity suites showed how much of the economy now rests on a handful of services.
 
-The outage is also prompting customers to migrate to open-source alternatives, such as Harmony-NG and Melodious, which let them continue using Harmony hardware without relying on Logitech's cloud platform.
+Inside enterprises, AI use outpaced the controls around it. Check Point found that 87% to 93% of organizations saw at least one high-risk generative AI interaction every month, and that detections of long, malicious prompt-injection payloads rose roughly fivefold between March and May.
 
-3,000 AI builds later, ask us anything
+“2026 showed us what the fastest security shift in our lifetime looks like up close. Agents that pursued their goals in ways nobody intended, AI that found flaws faster than teams could fix them, and outages that reminded every board how much depends on a handful of services. In 2027 our job is to help organizations move forward with AI safely. That means prevention first, and it means accepting that we cannot trust the agent to secure the agent. Security has to sit outside it, see every action and act at machine speed.”
 
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Nadav Zafrir, CEO, Check Point Software Technologies
 
-Bring your questions and get candid insights!
+Ten cybersecurity predictions for 2027
 
-Register and ask your question
+1. AI agents become the new privileged insiders
 
-Related Articles:
+Organizations will start classifying autonomous AI agents as a new category of insider risk. The hardest incidents will come from trusted agents using legitimate access in unintended ways, and many enterprises will discover they cannot tell agent activity apart from human activity in their own logs. Check Point AI Security research found that 70% of the agent skills it reviewed for one popular open-source agent requested more credentials than they needed.
 
-Yandex confirms service outage as users lose access to cloud files
+“Most companies are about to have more AI agents than employees touching their critical systems, and very few could tell you today what those agents are allowed to do. By the end of 2027, an unmanaged agent with broad permissions will worry boards as much as an unmanaged administrator account does today. Every agent needs an owner, a purpose and a way to be switched off.”
 
-Czech government shuts down IT systems to contain cyberattack
+Adam Ely, Chief Business Officer and GM, AI Security, Check Point Software Technologies
 
-Texas, Maryland confirm cyber incidents as unemployment sites go dark
+2. Intent becomes a security control
 
-Texas Workforce Commission down for days amid account hijack reports
+Authentication confirms who is acting. In 2027, security will also need to establish why. An invoice agent reading financial data is doing its job. The same agent creating a new vendor or skipping an approval step is a warning sign.
 
-Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach"
+The response needs to fit the intent. An agent hijacked by instructions hidden in the data it processed should be stopped. An agent that drifts toward an unsafe shortcut while doing legitimate work should be steered back on course by an independent check that sits outside the agent, sees the task and the action, and decides in real time.
+
+“We’re heading toward a world where agents outnumber the people they work for. At that scale, you can’t have a human approve every action, and you can’t block everything that looks risky without stopping the business. Security needs to look past what an agent is allowed to do and ask what it’s actually trying to do. When an agent has been hijacked, the answer is to stop it right away. But most agents that go off course are simply trying to finish the job they were given, and those you steer back, in real time. That’s what AI-native security for agents should do. The kill switch is still there. It just becomes the last resort.”
+
+Jonathan Zanger, Chief Technology Officer, Check Point Software Technologies
+
+3. The patching grace period ends
+
+With more than 100,000 CVEs published in 2026 and the median time from disclosure to exploitation falling from around 120 days to 80, the window defenders rely on is closing. AI will shrink it further, from weeks to hours, while producing a flood of new fixes. Virtual patching, safe automated remediation and continuous exposure management will become essential, and boards will judge security on the exploitable risk removed, not the number of patches applied.
+
+“Attackers already turn newly disclosed vulnerabilities into working attacks in hours, and in 2027 that will become the norm. No team can patch its way out of that on its own. Organizations will move from detection to prevention: finding the exposures an attacker can actually reach, fixing them straight away, quickly and safely, and giving their board a clear trend of real risk removed.”
+
+Yochai Corem, GM, Exposure Management, Check Point Software Technologies
+
+4. Social engineering turns on machines
+
+In 2026, attackers tricked an AI support chatbot on a major social platform into sending password reset codes and took over tens of thousands of accounts. In 2027 they will routinely hide instructions in emails, documents, invoices and chat messages for AI agents to read and act on, and more campaigns will start inside trusted collaboration services before moving to the browser and the phone. Email, collaboration, browser, SaaS and mobile will need to be protected as one workspace.
+
+5. Ransomware shifts from locking data to corrupting it
+
+As backups improve and more victims restore instead of paying, ransomware groups will go after the integrity of the systems and data businesses run on. Expect attackers to quietly alter financial records, product specifications and the knowledge bases that feed AI systems, then demand payment to reveal what changed.
+
+6. Deepfakes become a routine attack tool
+
+Check Point Research has already documented attackers combining deepfake video calls with hijacked messaging accounts to steal credentials. In 2027, cloned voices and faces will turn up in help desk calls, executive payment requests, job interviews and live meetings. The question will shift from “does this look real?” to “can this person prove it?”
+
+7. The AI hangover arrives
+
+Rushed deployments will produce the first major wave of AI-related operational incidents and unplanned costs. Attackers will exploit consumption-based pricing with “Denial-of-Wallet” attacks that run up token bills on public-facing AI services, and will try to trick autonomous defenses into shutting down business-critical systems on their behalf.
+
+“Many boards approved AI on the promise of efficiency, and 2027 is when the operational reality arrives. Some of the costliest incidents will be self-inflicted: agents making the wrong call at scale, bills nobody budgeted for and automated defenses that attackers can trick into hurting the business. Treating AI with the same discipline as any other critical system is what will separate the companies that benefit from it from those that spend the year cleaning up.”
+
+Roi Karo, Chief Strategy Officer, Check Point Software Technologies
+
+8. The software supply chain becomes an AI supply chain
+
+Attackers will keep hijacking maintainer accounts, poisoning AI tools and plugins, and planting tampered models in public repositories, so one compromised component can reach thousands of organizations. This year’s string of major cloud outages will also push boards to ask which shared providers could disrupt them, their customers and their industry all at once.
+
+“In 2027, where an AI model comes from will become a security question. As organizations bring AI into critical business processes, a single compromised model or tool can put every workflow that relies on it at risk. Organizations will need to apply the same supply chain standards to models and agent tools as they do to other critical software, verifying where each component comes from and validating it before it goes into production.”
+
+Nataly Kremer, Chief Product Officer, Check Point Software Technologies
+
+9. Post-quantum becomes a planned migration, and cryptographic agility the goal
+
+The post-quantum timeline got shorter in 2026. Frontier AI is speeding up research into the mathematics behind encryption, and on December 2 the US National Security Agency asked owners and vendors of national security systems to immediately accelerate their move to post-quantum cryptography. Government and industry agree that nothing published points to an immediate or widespread threat. This is a planned migration with a deadline, not an incident.
+
+In 2027, the organizations that do well will build in cryptographic agility: knowing where they use cryptography, protecting what matters most first and being able to change algorithms as the threat changes, as a routine update instead of a new project. For many, the first pain will be more mundane. The maximum validity of publicly trusted TLS certificates falls to 100 days on March 15, 2027, and an expired certificate can take down a customer portal long before any cipher is broken.
+
+“The post-quantum timeline just got shorter. It is imperative that we view recent developments not as outliers but as the new normal.
+
+AI models have demonstrated the capacity to help us solve many of the problems that had mystified humanity for decades and even centuries.
+
+In 2027, we should expect the pace of change to accelerate further. Indeed, the race towards super intelligence will create opportunities for Cyber Security advancement that will benefit organizations of all sizes and industries. Teams that embrace AI will innovate faster and will enjoy new kinds of Cyber agility that will help those organizations improve their Cyber Security posture.
+
+Unfortunately, the same will be true for attackers. AI will help develop novel exploits that can target previously unidentified vulnerabilities, some of which will relate to core technologies upon which the Internet and other digital systems rely.”
+
+Avi Rembaum, President of Solution Sales Strategy, Check Point Software Technologies
+
+10. Compliance moves from paperwork to proof
+
+EU AI Act transparency rules began to apply in 2026, and high-risk AI obligations follow from December 2, 2027. Cyber Resilience Act reporting is live, with an early warning on actively exploited vulnerabilities due within 24 hours. NIS2 enforcement is tightening, and the UK’s Cyber Security and Resilience Bill will bring managed service providers and data centers into scope. In 2027, organizations will need to show evidence of control over their AI systems, suppliers and incidents, often within hours.
+
+“Regulation is moving, but it will always be slower than the technology. The EU has given organizations until the end of 2027 for its high-risk AI rules, NIS2 is still not fully in place in every country, and an emergency plan that has never been tested is just paperwork. Organizations that wait for the law to tell them what to do will be late. The ones that do well will use 2027 to prove they are ready.”
+
+Peter Sandkuijl, VP, Western Europe Engineering and Check Point Evangelist, Check Point Software Technologies
+
+Enabling a secure AI transformation
+
+None of this is an argument for slowing down. Organizations that hold back on AI will fall behind, and attackers will use it either way. The task for 2027 is to move forward securely: close exposures before attackers reach them, govern agents as carefully as people, protect the workspace as one surface, build in cryptographic agility and create resilience that does not depend on a single provider. That is why Check Point’s mission is to enable a secure AI transformation, with prevention first.
+
+“We are seeing attackers move from using AI for individual tasks to deploying agents that run whole attack workflows, with a human setting the objective and stepping in at key moments. One operator can now do the work of a team, and more campaigns can run in parallel. The defenders who come through 2027 well will be the ones who close the gap between how fast attackers act and how fast they can protect themselves, and that means prevention first.”
+
+Lotem Finkelstein, VP, Check Point Research
+
+Download the full report: Check Point Cybersecurity Predictions 2027, including a 2026 timeline, detailed guidance for each prediction and ten questions boards should ask in 2027.
+
+Frequently asked questions
+
+What are Check Point’s top cybersecurity predictions for 2027?
+
+Check Point predicts that AI agents will become privileged insiders, intent will become a security control, AI will end the patching grace period, social engineering will target AI agents, ransomware will shift to corrupting data, deepfakes will become routine, organizations will face an “AI hangover”, the software supply chain will become an AI supply chain, post-quantum cryptography will become a planned migration that rewards cryptographic agility, and compliance will move from paperwork to proof.
+
+How many vulnerabilities were published in 2026?
+
+According to VulnCheck, more than 100,000 CVEs had been published in 2026 by mid-November, more than double the total for 2025, and the median time from disclosure to exploitation fell from around 120 days to 80.
+
+What is agentic steering?
+
+Agentic steering is an approach to AI agent security in which an independent control sits in the agent’s action path, checks whether each action fits the task the agent was given, and redirects the agent when it drifts toward an unsafe step. Agents that have been hijacked are stopped. Steering keeps legitimate work going while removing the risky action.
+
+What is a Denial-of-Wallet attack?
+
+A Denial-of-Wallet attack uses bots to keep interacting with a public-facing AI service, driving up token consumption and inference costs until operating budgets are exhausted. Defending against it requires throttling and monitoring based on token use and cost as well as traffic volume.
+
+What is cryptographic agility?
+
+Cryptographic agility is the ability to change the algorithms that protect data and connections as threats change, without replacing the infrastructure around them. It turns the move to post-quantum cryptography, and any future algorithm change, into a routine update instead of a new project.
+
+What regulatory deadlines matter for cybersecurity and AI in 2027?
+
+In the EU, Cyber Resilience Act reporting already applies and AI Act obligations for high-risk AI systems apply from December 2, 2027. NIS2 enforcement continues to expand across member states, and the UK’s Cyber Security and Resilience Bill is expected to extend obligations to managed service providers and data centers."
 118c7ae5e042,ae2b09775577,2026-12-10 15:38 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,AI Security; Zero Trust Secure Access,Article,Zero Trust Is Not Enough for AI Security: How Agents Fail Together,https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/,"Even when every agent is authenticated and authorized, legitimate interactions can cause inaccurate information to spread, critical instructions to disappear and unsafe...","As organizations move from individual AI agents to interconnected systems where agents communicate, delegate tasks and make decisions together, securing each agent individually no longer guarantees the safety of the wider system. Even when every agent is authenticated and authorized, legitimate interactions can cause inaccurate information to spread, critical instructions to disappear and unsafe behaviors to propagate across the system, without an external attacker or compromised identity.
 
 New research from Check Point Research identifies 10 failure modes that can emerge when AI agents work together and introduces the GSF-Risk Framework, which connects system architecture with agent behavior to explain how these failures occur. The findings highlight a growing challenge for enterprise AI security: understanding not only whether individual agents can be trusted, but also whether their collective actions produce safe outcomes.
@@ -781,43 +882,6 @@ What November Tells Us
 November’s figures show the average cyber risk easing month over month but remaining high year over year. Weekly attacks per organization fell 9% from October, and phishing became less frequent, yet attacks are 16% higher than a year ago, high-risk GenAI prompts exposing organizations to data leakage continued to rise, and ransomware reached a new all-time high. The rapid rise of n0n, whose operators relied heavily on commercial generative-AI platforms, illustrates how adoption of AI tools accelerates and amplifies the operations and threats posed by attackers.
 
 Organizations should focus on reducing exposure early, before attackers can act on it. Check Point’s prevention-first approach brings together AI-powered protection, shared intelligence and consistent governance across hybrid networks, cloud environments, digital workspaces and AI systems. As established and emerging risks converge, a unified security architecture can help teams prevent threats earlier, reduce complexity and secure AI adoption with greater confidence."
-1933e688d9f7,1933e688d9f7,2026-12-07 21:52 UTC,General Security News,Check Point,Check Point Blog,AI Security; Network Security,Article,Agent Kill Switch: One Click Stops an AI Agent Session,https://blog.checkpoint.com/ai-security/agent-kill-switch/,"It also shows the protections applied along the way, such as redacting sensitive data or preventing a prompt attack","Key takeaways
-
-From the Check Point Infinity Portal, security teams can stop an individual AI agent session on a user’s device, then restore it after reviewing what happened.
-
-→Watch sessions live. See which agent is running, who’s using it, on which device, and what it did most recently
-
-→Stop a single session. The agent’s next action is blocked on the device immediately, and the user sees that an administrator stopped the session
-
-→Restore it when you’re ready. Once you’ve reviewed the activity, let the agent continue under your existing policy
-
-See how Check Point secures the AI agents your employees run →
-
-AI agents don’t just answer questions anymore. They read files, run commands, and call tools on your employees’ devices, one step after another. When a session starts doing something unexpected, you want the ability to stop the next action, not just see what happened after the task is done.
-
-That’s why Check Point AI Security now includes the agent kill switch. Administrators can stop an individual AI agent session in real time, without changing policy or interrupting other sessions.
-
-See What Each Session Is Doing
-
-You can view the AI agent sessions across your organization, both those running now and those that have completed. For each one, you see the agent, the user, and the device. The agent actions within the session are updated live, whether it’s a prompt, a tool call or an MCP server connection. Open a session to see its timeline step by step. It also shows the protections applied along the way, such as redacting sensitive data or preventing a prompt attack.
-
-Stop a Session With One Click
-
-Select Kill session. A confirmation shows the agent, the user and the session, so you always stop the right one.
-
-The block takes effect immediately. The agent’s next action is blocked, including actions it has already queued, and so is every later attempt in that session. The user sees that an administrator stopped the session, and a retry gets the same answer.
-
-Restore It When You’re Ready
-
-Once you’ve checked what happened, select Restore session, and the agent can continue. From then on, your policy evaluates its actions again, exactly as before the kill.
-
-Go deeper
-
-→Talk to an AI security expert about securing the agents your employees run
-
-→The Kill Switch Is the Last Resort. Agentic Steering Is the First Move.
-
-→Workforce AI Security Policy Management Is Now Conversational"
 b9488a1b6243,b9488a1b6243,2026-12-07 15:08 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Vulnerability Management; Endpoint Security; Identity Security Posture Management,Article,7th December– Threat Intelligence Report,https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/,"WP Rocket has addressed CVE-2026-125812, a critical, actively exploited remote code execution vulnerability in its WordPress caching plugin","For the latest discoveries in cyber research for the week of 7th December, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES

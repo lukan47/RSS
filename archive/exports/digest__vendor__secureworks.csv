@@ -1,4 +1,324 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+dd172a63f0bd,dd172a63f0bd,2026-12-14 18:17 UTC,"Policy, Legal & Compliance",Secureworks,Google News: SonicWall,N/A,Article,Operation Dystopia Disrupts Akira Infrastructure; Romanian Suspect Arrested · cyber.hendryadrian.com,https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5UTA0Y0hJSmNqbVV5MGo5NldveWQzaVQ2WmIzWFdpbU5EZlJvdzhZb3dVZHB6WHZQQlhV?oc=5,,
+32681c6f30a1,32681c6f30a1,2026-12-14 13:45 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Security Affairs,Other/General,Article,UK Accuses Russian FSB Unit of Targeting Energy Infrastructure,https://securityaffairs.com/205512/security/uk-accuses-russian-fsb-unit-of-targeting-energy-infrastructure.html,The UK accuses Russia’s FSB of targeting energy infrastructure and warns that Russian cyber threats against critical services are growing,"The UK accuses Russia’s FSB of targeting energy infrastructure and warns that Russian cyber threats against critical services are growing.
+
+The UK government has confirmed for the first time that Russian spies tried to hack the country’s energy infrastructure. Prime Minister Andy Burnham told reporters on his way to the G20 summit in Miami that the UK would respond strongly. He said he could not share further details for security reasons.
+
+The attack took place in June and was carried out by a unit of Russia’s Federal Security Service (FSB). In response, Burnham imposed new sanctions on Moscow to make clear that such attacks are unacceptable. He said the UK is “almost certain” that Centre 16, an FSB unit accused of targeting energy infrastructure in several Western countries, was behind the attack.
+
+“Russia’s FSB Centre 16 almost certainly behind an offensive cyber-attack targeting Britain’s energy sector in June, the first known of its kind by the Russian state against the UK.” reads the press release published by UK governement.
+
+“The same unit is believed to be responsible for an attack on Poland’s energy grid“
+
+Downing Street announced that it had imposed sanctions on Centre 16. It said the incident was part of a “wider pattern of hostile activity against the UK, Poland and our allies”.
+
+“In June this year, FSB Centre 16 – part of Russia’s domestic intelligence service -almost certainly carried out an offensive cyber-attack against a target in Britain’s energy sector. The impact was limited, and at no point threatened Britain’s energy supply, but the hostile intent was clear. It fits a wider pattern of Russian hostile activity against the UK, Poland and our allies.” continues the press release. “The same FSB unit was behind an offensive cyber operation against Poland’s energy grid in December 2025, formally attributed by the UK and EU in July 2026.”
+
+Burnham described it as the first Russian state-backed attack on UK energy infrastructure.
+
+He promised to announce the UK’s response soon. He will also tell the summit that the UK does not want to escalate tensions with Russia but will firmly defend its interests.
+
+Moscow denies the accusations. The Kremlin called them “completely groundless accusations that have no basis whatsoever”. Kremlin spokesman Dmitry Peskov said that Britain has a long history of blaming the FSB and other Russian intelligence services for such incidents.
+
+“The Kremlin described the claims as “completely groundless accusations that have no basis whatsoever”.” reported The Telegraph.
+
+“Attempting to pin everything on the FSB and other Russian intelligence services is a long-standing tendency on the part of the British.” said the spokesman, Dmitry Peskov.
+
+Centre 16 has been linked to similar attacks before. In July, shortly after the incident, the UK’s National Cyber Security Centre joined intelligence agencies from 12 countries, including the FBI and NSA, to warn that the FSB was targeting poorly secured network devices in the energy sector. The group was also blamed for a cyber attack on Poland’s electricity grid last December. The attack could reportedly have left 500,000 people without power during the winter.
+
+The UK government said Russia has been targeting Western countries that support Ukraine, including NATO members. The June attack did not reduce the UK’s power supply and did not target a nuclear power facility. This is good news.
+
+The announcement comes after a series of cyber attacks in recent weeks against the Department for Work and Pensions, the UK Atomic Energy Authority and major financial companies, including investment platform Hargreaves Lansdown.
+
+Burnham said the UK suffered more cyber attacks last month than in all the previous months since January combined. He also warned that advances in AI are making sensitive systems easier for attackers to target.
+
+“Russian aggression doesn’t stop at Ukraine’s borders. This cyber-attack on our energy sector shows the lengths the Kremlin is willing to go to. We will not tolerate state-backed attacks on our critical infrastructure or on our allies.” Prime Minister Andy Burnham said. “Today I’m making it clear that we can see exactly what Russia is doing, and we are working with our allies here in Miami and beyond to ensure it pays a price.”
+
+The UK security minister warned that the country must prepare for more Russian attacks on critical infrastructure. He highlighted cooperation with private companies, infrastructure operators and international allies.
+
+Russia is not the only threat. An Iranian cyber attack reportedly shut down a UK power generator for four days, while experts warn that advanced AI models could soon bypass security measures designed to protect sensitive customer data.
+
+Banks have also been urged to adopt post-quantum encryption, at an estimated cost of £20 billion. Ministers have advised people to keep cash available in case of cyber attacks on banks and consider holding accounts with different providers.
+
+“The Government is taking action to strengthen the UK’s resilience against hostile state activity through the Home Defence Programme and other measures, improving the protection of Critical National Infrastructure (CNI), enhancing cyber resilience and ensuring the nation is better prepared for the full spectrum of state threats.” concludes the report. “These incidents show that hostile actors are targeting our energy infrastructure, and energy companies must act now to strengthen their cyber security. DESNZ, NCSC, Ofgem and NESO are working with the industry through the Energy Sector Cyber Security Strategy to protect the energy sector against cyber risks. Following this attack, DESNZ, the NCSC and Ofgem briefed energy sector CEOs on the action needed to protect their systems.”
+
+Burnham heads into the G20 ready to confront Vladimir Putin, who will appear by video link at Donald Trump’s invitation. Asked whether he’d walk out in protest, he said the right thing is to stay in the room, call out the illegal invasion of Ukraine and call for an immediate ceasefire. He’d point to Russia’s casualties, which run into the hundreds of thousands, so that the world and the Russian population know.
+
+Germany and France are also expected to stay seated during Putin’s address to “stare him down”, according to European diplomatic sources. Burnham added that he’s looking at how seized Russian assets could be handed to Ukraine to fund the war effort, after demands from several former defence secretaries.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, FSB)"
+009fcfeeba91,428f9afb9b4d,2026-12-14 12:08 UTC,General Security News,Secureworks,Google News: Accenture,N/A,Article,Accenture (ACN) Sets Up Singapore Cybersecurity Center For Critical Infrastructure,https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZTFNejVQUkpFeXVfaUJPdDBuTGJvd1hWZHJrSzM5b09aYzRxYUlVU0lYT201cHJ6cmRUbGtPbUZxRDFjcTNnU2pLUnlzQTRoU0RfMHIxMlFhZlprektCRGlPcWlfa3JFUUhxbkFUTmlwN0huOVlGVW45YWc1eHliakZPRFdBVVhNTXFXdDBfYklXNXdKdWwzWXJyZUZiVWlrQUVkcnI0dlp2TGdLdDdhUFJNOVg4Ym9PZzRBcHBsV1FjT2PSAcgBQVVfeXFMTmJUaTRIUHZDY2Q5RzA0Mi1YNGZsenhwX1VWd2kta2VfVDNaNnR4dFJ4YklydUhJWnhSUEZXTTFUMUlPS2hnb3FScHcxXzF6eW0wTktSck9EZzh2dTc3bVNmN3FaY2lsdkVCdG9iY0FXWG0wcHE1elpEcDZDWmxnQi01V2JadzdaXzdnTkFIcEJKV3BFRE02YUFoM0V6cm9fdHZRU0F6N3RiRHR6d1kzN1k2WkZqSXo3cUU3R1FhQ0gtOTFLVFNIakw?oc=5,,
+8781edf7585b,8781edf7585b,2026-12-14 00:00 UTC,General Security News,Secureworks,Claude Blog,AI Security,Article,Don't let infrastructure slow down your agent build,https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build,"On one engagement, the agent was getting cases wrong, and its summaries only said that some of the data wasn't available","In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments.
+
+An agent is production-ready when it reaches systems through one governed route, records a transcript of every run, and has quality eval results on realistic business data.
+
+In our experience, the agent itself is rarely what slows a project down. The delays come from the infrastructure around it, which usually belongs to several different teams. We learned this the hard way: when we started building agents, we ran into the same coordination problems and didn't know what to ask for either. It's still the pattern we see most often.
+
+When we asked 15 of our forward deployed engineers about their recent deployments, 14 said the infrastructure the agent needed wasn't in place when work began. On one project, data access took about five months; on another, production MCP servers took about two.
+
+You can see this issue reflected in the types of agents that get built as well. Earlier this year we analyzed nearly a million tool calls made by agents on our public API. Almost half were for software engineering. Finance, sales, and customer service were each only a few percent.
+
+We think part of the reason is that software teams already have what an agent needs: code it can read, a place to run, and tests that show whether the work is right. Most teams in an enterprise don't start with these.
+
+Figure 1. Requesting dependencies early accelerates the development life cycle.
+
+The challenge is that often each requirement (expert knowledge, production data, access to internal systems, etc.) depends on another team, which creates organizational delays. This creates cumulative delays, ultimately adding months to the overall time to bring an agent to production.
+
+In this post, we describe the main pieces of infrastructure an enterprise needs and how teams can gather them so they don't discover what's missing on the first eval run.
+
+Sample project
+
+Throughout this post we follow a hypothetical agent helping the accounts payable team at a manufacturer. It investigates invoice exceptions, which are supplier invoices that don't match the purchase order or the goods receipt behind them.
+
+For each exception, it reads all three documents, looks up the supplier's contract terms, decides on a cause (a missing receipt, a freight charge, a duplicate invoice), and proposes a resolution.
+
+Figure 2. A single call can be tested by comparing its output with an expected one. A workflow follows a path set in code, so each step can be tested the same way. An agent acts on systems over many steps, so a test needs tools to call, data behind those tools, and a way to check what changed.
+
+The production-ready stack
+
+A production-ready agent (and your evals) depends on the following pieces of infrastructure.
+
+Backend access and capacity give the agent a way to call your systems through APIs without overloading them.
+
+A test case schema and data intake let experts contribute the first test cases right away. Frozen copies of real data then add realistic inputs and expected outputs in the same schema.
+
+An MCP gateway gives the agent one governed way to reach systems, and decides whether a call goes to a frozen copy or to production.
+
+An agent runtime runs your agent at scale, the same way in evals and in production.
+
+An observability platform keeps every transcript, recorded with the versions that produced it, and lets experts read them and say what went wrong. This can be used during evaluations or in production.
+
+An evaluation harness runs every task through the agent, grades the results, and reports a score. It can also gate each release and score the agent in shadow mode, where it runs alongside the human process without making real decisions.
+
+An agent release CI/CD pipeline runs newly tagged versions of your agent against regression eval sets prior to release, only promoting agents that pass the thresholds you're comfortable with.
+
+Security, governance, and compliance requirements also apply. We don't cover them in depth in this article, because most enterprises settle them when they first adopt Claude, not when they build a particular agent.
+
+Figure 3. The production-ready stack. Closed cases from the frozen copy load into the test case schema beside the ones experts wrote (1). The evaluation harness takes the test cases and an agent config (2) and starts trials in the runtime (3). The agent's tool calls go through the gateway to the frozen copy (4). Transcripts are stored in the observability platform (5), experts review them there (6), and their new test cases and rule fixes go into the next run (7). Backend access and capacity apply to the live systems on the production route.
+
+What each component does and what happens without it
+
+1. Backend access and capacity
+
+Without API access to a system, the agent has no tool to call in a production environment. Exposing that access is the system owner's work, and it can take months depending on the organization.
+
+In our experience, capacity is a frequently overlooked issue. This is because most internal systems are built for humans and haven't been exposed via APIs. The servers are rate limited, so a human clicking is usually fine, but the limit isn't set to support multiple concurrent agent tool calls.
+
+2. A test case schema and data intake
+
+Before any production launch, you need to evaluate the agent. You gain confidence in it by running evals on realistic data, through the same gateway and runtime it will use in production. Evals also give you a set of target outcomes and a bar to build against as you iterate on your agent's specification in a process known as ""hillclimbing.""
+
+We cover many of the best practices and mechanics of agent evals in Demystifying evals for AI agents, so here we will focus on the main dependency, which in this case is expert judgment.
+
+A common challenge here is that experts can rarely put years of career judgment into words on request. In our example, if we ask the accounts payable team to immediately document all of their accounts payable knowledge, they would definitely struggle. What a team like this can do, though, is look at a specific exception, read what the agent concluded, and say ""that's wrong, a small overage from this supplier is always the freight surcharge.""
+
+When AI applications were simpler, test cases were easy to write. Demystifying evals for AI agents says that 20 to 50 simple tasks drawn from real failures is a great start. That still holds.
+
+But as models have improved, production agents have become more complex, and so have their test cases. An expert can't write a strong test case without realistic data to base it on, and that data is often unavailable. A representative sample of the process is hard to assemble, and your operations team has to label cases by hand. That work competes with running the business, so it gets postponed, and the agent you built waits to be evaluated.
+
+When collecting data, you need to agree on a schema with your experts. A schema improvised for the first five test cases often has to be redone later. Then give the team an approved channel to submit test cases in that format. Make sure the tests from historical data and handwritten expert test cases conform to one coherent test set.
+
+This often means discovering the process the business already uses to record its inputs and outputs. For example, in accounts payable, an exception arrives, a person investigates it, and the resolution they choose is saved in the same system. Every closed case is a worked example, so the test set grows from a few handwritten test cases to a representative sample without a redesign.
+
+This can be hard in practice, especially with large data volumes and PII. We recommend starting with only the tables your process reads and writes and agreeing with data owners on how often to copy them and who can see them.
+
+Often, you must work with engineering teams to set up staging or UAT environments that automatically create time-stamped replicas of backend data needed for eval creation. On one FDE engagement, the eval data held customer PII, so we agreed to only work with it inside the customer's network.
+
+The data is then labeled and transformed into eval examples according to the pre-defined schemas, often with input and feedback from subject matter experts. When you run the agent on these examples, hide each case's resolution and anything recorded after it, so the agent can't look up the answer.
+
+Figure 4. Every closed case already holds an input and a human decision. A frozen copy captures both, so ground truth exists before the agent does. Without one, the operations team has to recreate it by hand.
+
+3. An MCP gateway
+
+An agent reaches your systems through MCP servers. Without an MCP gateway, every system is a separate integration with a separate approval. This can slow processes down as agents scale. You also have no single place to control which data the agent can reach, so moving it from historical data in evals to live data in production means reconfiguring each connection separately.
+
+In the worked example, our invoice agent needs to call three MCP servers:
+
+Purchasing: purchase orders and goods receipts
+
+Invoices: invoice lines and payment status
+
+Supplier master: supplier details and contract terms
+
+Connected directly, each one needs its own credential, its own security review, and its own audit log.
+
+A gateway puts one authenticated endpoint in front of all of them. Give the agent one URL and a separate credential for each environment, and let the gateway check identity, authorize each tool, log every call, and pick the route based on that credential. Keep each credential in your company's secrets vault, so the runtime fetches it at start and it is never written into the agent's code or config.
+
+The same gateway can serve every AI tool in the company, such as Claude.ai, so the work benefits far more than this one agent. Having a gateway also gives you a single point that every tool call passes through, so you can record each call and its response there and add them to your logs and transcripts.
+
+Figure 5. The agent makes the same tool call in both environments. The gateway routes calls, but the tools behind it decide how well the agent works. Writing effective tools for agents covers this in detail.
+
+4. An agent runtime
+
+The first version of an agent usually runs on an engineer's laptop. That works for a demo. For the invoice agent, 100 test cases with five trials each is already 500 runs.
+
+Without a shared runtime, a few hundred runs in sequence are too slow, state is hard to maintain between errors, and nobody else can reproduce the result. The score also means less, because the environment you tested is not the one you deploy.
+
+A runtime allows you to pin the harness, package it in a container, and set a network policy with resource limits. In most enterprises, that policy sends the runtime's outbound traffic through the company's egress proxy, which has to allow each host the agent calls. This is where your evaluation and production agent should run. Claude Managed Agents is one option if you don't want to build it yourself.
+
+5. An observability platform
+
+Without an observability platform, you can't explain an eval or production failure, which means you can't fix it either.
+
+Every agent run produces a transcript: each tool call the agent made, what came back, and what it decided next. An observability platform provides a schema for processing agent transcripts across your business. Each transcript can be written to durable and searchable storage, alongside the test case or ID associated with real data and the versions of everything that produced it. When you notice a disagreement in results, you can open the transcript and debug the agent behind it.
+
+It is also where experts review the agent's work. Engineers can't judge whether an exception was resolved correctly, and experts won't read raw JSON.
+
+In many of our FDE engagements, an observability platform has helped us catch problems that would otherwise have been missed, because it lets us drill down into the specific problem the agent is facing as quickly as possible.
+
+On one engagement, the agent was getting cases wrong, and its summaries only said that some of the data wasn't available. The traces showed that the tool fetching that data was failing on every call because an input key needed to be trimmed. We fixed it with one line of code.
+
+Figure 6. A mock of an observability platform. Each run has a score. An expert opens a run, picks a failed test case, reads the transcript and the agent's reasoning down to the step that went wrong, and leaves a verdict and a comment.
+
+Transcripts also make self-improving loops possible, and many of the agents we deploy use one. To accomplish this, a second agent looks for common failure modes across many transcripts and turns the most important ones into evals. It then hillclimbs on those evals by adjusting the first agent or its architecture. Keep some evals out of this loop as a holdout set, so you can tell whether the agent is improving or overfitting. Automating eval design and hillclimbing with Claude shows how to set this up with Claude Code.
+
+Figure 7. A self-improving loop. A second agent reads transcripts from the observability platform, turns common failures into evals, and uses those evals to improve the first agent.
+
+The observability platform also needs approvals of its own. Transcripts contain whatever the agent read, so compliance will want to decide where they are stored, who can open them, and how long they are kept. The review page shows the same records, so it has to be hosted inside your network, with single sign-on and a deployment approval.
+
+6. An evaluation harness
+
+An evaluation harness runs your test cases against the agent and scores the results in a scalable way.
+
+Without it, an eval is an engineer running tasks by hand and pasting answers into a spreadsheet. That fails at scale, and runs stop being comparable because each one was done slightly differently.
+
+The evaluation harness loads each test case and starts a trial on the agent runtime. When the agent finishes, the harness runs the graders and writes the results to the observability platform. During an eval, the agent's changes are saved to a log instead of your real systems, and the graders check that log. You should be able to do all of this with one command.
+
+We recommend building the harness on synthetic data in parallel with work on the rest of the stack. After launch, you can reuse it as a regression test whenever you change the model, the prompt, or a tool.
+
+It's also worth sampling production runs and turning new failures into test cases. This will give you new samples to grow your test set. Equally, the evals need maintenance in order to give a high-quality signal. When the business process changes, we recommend refreshing the frozen copy and the test cases. Experts should also check regularly that the graders still score in the correct way.
+
+What to request in week one
+
+Request
+
+What to ask for
+
+Who usually owns it
+
+What can slow it down
+
+Production data access
+
+Read-only access to workstream input and output data sources
+
+Business unit IT or central platform infrastructure teams
+
+Approvals and sign-offs from requisite teams
+
+Backend access and capacity
+
+API access to each live system the agent will call, its connection and rate limits, and a replica to load test with bursts and retries before the first production run
+
+System owners
+
+Exposing an API, provisioning the replica
+
+Test case schema and data intake
+
+An agreed schema for test inputs and expected answers, and 5 test cases written by experts
+
+Business sponsor, experts, data governance, system owners
+
+Expert availability, data access sign-off
+
+MCP gateway
+
+One endpoint for all systems, with a separate service identity and route for evals and for production
+
+Platform, security
+
+Designing authentication, opening a network path to private systems
+
+Agent runtime
+
+A place to run the agent (usually a sandboxed container), plus the agent harness and the infrastructure that starts and manages runs
+
+Platform, security
+
+Security review of the sandbox and its outbound network access
+
+Observability platform
+
+Approved storage for transcripts, a policy on who can see them and how long they're kept, and a place to host the platform
+
+Compliance, platform
+
+Deciding how sensitive the transcripts are, getting approval to deploy
+
+Evaluation harness
+
+A named engineer with time to build the runner and the first graders
+
+The team building the agent
+
+Lack of dedicated engineering bandwidth
+
+Security and compliance requirements
+
+A written list of the information security, privacy, and audit requirements for the agent and each component, before design starts
+
+Security, compliance, audit
+
+Requirements spread across several teams
+
+A few questions tell you quickly how far from production-ready you are:
+
+Can the agent read realistic data today without touching prod (in an eval environment)? Can it retrieve production data?
+
+If you run the same test case twice, a week apart, will the inputs be identical?
+
+Does switching from eval to production require any change to the agent itself?
+
+Can someone other than the agent's author start a full run of an evaluation?
+
+Is there an approved place to deploy the agent, with its network policy reviewed?
+
+For a failed test case from last week, can you open the transcript and name the agent version that produced it?
+
+Do your experts know how many test cases to write, in what format, and by when?
+
+Do you have the security and compliance requirements in writing?
+
+Do you know how much agent traffic each live system can handle?
+
+It helps to agree on the ownership of these outcomes. We suggest a simple split: the team building the agent owns the evaluation harness and the observability platform. System owners own the MCP servers in front of their systems and the capacity behind them. Security and data governance own access and retention. The business owns the test set and the expert time to review results.
+
+We also recommend asking information security, privacy, and auditing teams for their requirements before you start production-grade building.
+
+When you don't need all of this
+
+It won't always be critical to set up the infrastructure described above. Here are some examples of where you might not ask for everything up front.
+
+You're still deciding whether the use case is worth it. Build the prototype on mock data and show it as quickly as possible. Claude is very good at working backwards from prototypes, so we generally recommend doing this in all instances. Additionally, a live demo that looks real will persuade your teams more than any architecture diagram.
+
+The task is a single model call with no tools. A spreadsheet of inputs and expected outputs and a short script are enough. There is no environment to isolate.
+
+The agent only reads static documents. If the agent is doing something over static data, we recommend using one of our agentic products, like Claude Code.
+
+You're looking for an early win. You can achieve a lot with scheduled tasks in Claude.ai or other simple workflows/agents. You don't need all of this infrastructure if you're looking for quick results and the security and compliance risks are low.
+
+We recommend prioritizing value over building a holistic system that covers all use cases. On one recent engagement, a customer asked us for help with agent platform infrastructure. We agreed with them to pick a few real agent use cases first, and to use those to decide and validate the platform work.
+
+To learn more, we recommend you:
+
+Read Demystifying evals for AI agents for how to design tasks and graders.
+
+Read Automating eval design and hillclimbing with Claude for how to build evals and improve your agent against them.
+
+Read Building agents that reach production systems with MCP for how to connect agents to internal systems.
+
+Read Scaling Managed Agents if you would rather not operate the runtime yourself.
+
+Read How Anthropic's engineers turn ideas into AI agents for how our forward deployed engineers take an agent from idea to production.
+
+Acknowledgements
+
+Written by Alexander Bricken. I'm grateful for contributions from Alex Paris, Mikaela Grace, Tobias Harrison-Noonan, Michael Segner, and Willem Pienaar. This work reflects the collective efforts of our Applied AI and Forward Deployed Engineering teams at Anthropic."
 afd003f731ac,afd003f731ac,2026-12-11 09:00 UTC,General Security News,Secureworks,Tenable Blog,AI Security; Compliance Management,Article,"How critical infrastructure organizations can withstand, contain, and recover from AI-based threats",https://www.tenable.com/blog/securing-critical-infrastructure-agentic-ai-otcc-nist-cisa,CISA recently warned of the threat to critical infrastructure from attackers’ use of malicious agentic-AI frameworks at machine speed,"CISA recently warned of the threat to critical infrastructure from attackers’ use of malicious agentic-AI frameworks at machine speed. A key to protect themselves, according to a new OTCC report, is to move beyond prevention and rely on a proactive exposure management strategy to operationalize guidance from CISA, NIST, and other regulators and industry standards bodies.
 
 Key takeaways
@@ -122,29 +442,7 @@ CISA guidance: Secure Connectivity Principles for Operational Technology (OT) (J
 CISA joint guidance: Principles for the Secure Integration of Artificial Intelligence in Operational Technology (December 2025)
 
 NIST community profile: NIST IR 8596: Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile) (preliminary draft)"
-172a4eee5033,172a4eee5033,2026-12-11 12:15 UTC,"Policy, Legal & Compliance",Secureworks,SecurityWeek,Endpoint Security; Threat Intelligence,Article,Authorities Dismantle Chaos Ransomware Infrastructure,https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/,German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation,"German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation.
-
-Likely active since February 2025, Chaos has been operating under the ransomware-as-a-service (RaaS) model, targeting high-profile organizations worldwide. It was also linked to attacks by the Iranian APT MuddyWater.
-
-The group came to light in mid-2025, after the BlackSuit ransomware was disrupted. It was formed by former BlackSuit and/or Royal ransomware members, who were previously part of the Quantum and Conti gangs.
-
-Mainly relying on social engineering for initial access, Chaos has been observed impersonating IT support personnel to persuade victims to provide remote access to their systems.
-
-Chaos affiliates have been employing double-extortion tactics, exfiltrating victims’ data before encrypting it, and threatening to leak the information publicly unless a ransom is paid.
-
-Earlier this week, German authorities announced that Chaos’ infrastructure was dismantled as part of an international law enforcement operation conducted in mid-November.
-
-Advertisement. Scroll to continue reading.
-
-The investigators seized four servers and nine domains, including the group’s leak and extortion sites on the dark web.
-
-Authorities in Ukraine conducted 66 simultaneous searches across multiple regions, arrested four suspected group members (aged 24 to 34), and seized computers, phones, bank cards, and approximately $370,000 and €20,000 in cash. At least three other suspects have been identified.
-
-Ukraine’s Prosecutor General’s Office says the Chaos group has at least 27 members in Ukraine, Kazakhstan, Russia, and other countries, and that more than 60 individuals are associated with the Chaos operations.
-
-German police have linked the ransomware gang to attacks on more than 670 victims worldwide, estimating it has made ransom demands of more than $500 million and has caused over $370 million in damages."
 fad1ea5c7c55,428f9afb9b4d,2026-12-11 08:36 UTC,General Security News,Secureworks,Google News: Accenture,N/A,Article,Accenture to open Singapore cybersecurity center for critical infrastructure in mid-2027,https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHJnTHVDWXBhdVNTeURLZk9Fdi1rRFRrZE1QZHIzZWV3dzE2eElCXzVpSWJXV2ZvbVhrOTNLQXpjWVRFcUdZblhLb2lfZm5MZWFVMGNSYmNkUUFVV1dUY0FDRWxxMjAxRzVKdTQxZFZUVkNXOGJFVVVhS3NtMEVDMmZSeUMzTERjSVhoOEJrMlV3cE9VZE5sVVVjdTVjNkNSNlhkWEhCT2NoZ0NDTkNWcFpUOVNGblhXWjVpZ3hObGtLdw?oc=5,,
-c2365895ab8b,c2365895ab8b,2026-12-11 08:00 UTC,General Security News,Secureworks,Google News: PwC,N/A,Article,Resilient manufacturing: Seven no-regret investments for uncertainty,https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzc3bmJlWjdSYjRfOUhxSVc0NG05VGpFWjBUaEVTNmFoSzVQQjVqdWZ0RFZNWGUwRHZDQ1hkRERaakstZFFmVXltaEVxWTd3XzI3LVFpVmt5eW1jMHNDTEotV2dXUVlnUDJTNG1wOHNaajlCOTBGUHQwX2VSSkpnMFphMmdTVUlNY3RkNWtKVzhqeHBWbk1ERXhydUUzMEZfamo4UUpRNmxnSWp6R05ESjY3YlE?oc=5,,
 178b6bd51dc2,178b6bd51dc2,2026-12-10 18:42 UTC,General Security News,Secureworks,Cato Networks Blog,Other/General,Article,What Post-Quantum Cryptography Reveals About Cato’s Architecture,https://www.catonetworks.com/blog/what-post-quantum-cryptography-reveals-about-catos-architecture/,"A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased years before the requirement emerged","AI is compressing the time between a technological innovation and the moment enterprises have to respond. Security requirements can change faster than the hardware refresh and patch cycles that govern much of enterprise infrastructure. A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased years before the requirement emerged.
 
 For Cato customers, modernization continues after deployment. As the Cato SASE Cloud evolves, the network they already rely on can gain new protections. The move to post-quantum cryptography (PQC) shows what that means when a security transition moves faster than the infrastructure lifecycle.

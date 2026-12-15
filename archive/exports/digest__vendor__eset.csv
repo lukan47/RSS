@@ -1,4 +1,43 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+05ed372e5a56,05ed372e5a56,2026-12-14 12:20 UTC,"Attacks, Breaches & Threat Intel",ESET,CSO Online,Endpoint Security; Network Security; Threat Intelligence; Server & Workload Protection,Article,"New China-linked spyware can outlast reboots, resets, and firmware updates",https://www.csoonline.com/article/4260369/new-china-linked-spyware-can-outlast-reboots-resets-and-firmware-updates.html,"This allows attackers to execute commands, communicate with compromised systems, and move laterally without relying on a disk-resident malware","Google is warning of a suspected China-linked cyber espionage group that has developed malware capable of operating entirely in Windows memory, surviving routine firmware upgrades on network appliances, and stealing information from compromised organizations in stealth.
+
+Dubbed Plume Castle, the threat group has targeted telecommunications, aerospace, and other organizations across North America and Europe, maintaining access to some networks for months, according to a disclosure by Google’s Threat Intelligence Group (GTIG) and Mandiant.
+
+The researchers described Plume Castle as a “technically disciplined” actor, pointing to its custom-built malware, operational security, and ability to suspend activity when it suspects defenders are closing in. The disclosure also noted the group showing “operational patience,” sometimes going quiet for weeks before returning to resume data collection.
+
+Activities could be traced to two primary intrusion pathways: compromising perimeter Citrix NetScaler appliances to reach internal Windows environments and directly exploiting Microsoft SharePoint servers. Both ultimately allowed the attackers to establish fileless access, move laterally through enterprise networks, and extract sensitive information.
+
+“A successful firmware update normally closes out a maintenance ticket. On a compromised NetScaler appliance, it may leave the attacker’s access intact,” said Ross Filipek, chief information security officer at Corsica Technologies. “Plume Castle’s bootkit could survive routine firmware updates and configuration resets. That changes what it takes to put one of these gateways back into service.”
+
+Google confidently (high) attributed several intrusions between July 2025 and July 2026 to Plume Castle, previously tracked as UNC6851. The activity overlaps with Microsoft’s Storm-2562 tracking designation.
+
+Attacker’s access remains intact despite firmware upgrade
+
+The campaign was seen using Flashhill, a custom bootkit designed to compromise Citrix NetScaler appliances running FreeBSD.
+
+Because a backdoor can be removed during routine maintenance, the malware replaces the appliance’s bootloader. It then modifies the system’s in-memory configuration during startup, allowing it to reinstall malicious components every time the appliance reboots.
+
+The bootkit also deploys Smokehill, a trojanized version of the FreeBSD tar utility. The malware monitors firmware upgrade operations, backs up the compromised bootloader before an upgrade, and restores it after the legitimate bootloader has been installed. This allows Flashhill to survive even routine firmware updates.
+
+Plume Castle also installed Windhill, a malicious Apache module that provides command execution and network proxying while suppressing access logs. Combined with hidden NetScaler routine rules, this allowed attackers to bypass authentication and route traffic directly to internal StoreFront servers.
+
+Consequently, traffic reaching internal Windows systems appeared to originate from the organization’s own trusted NetScaler gateway rather than an external attacker.
+
+Filipek recommended isolating affected appliances, preserving forensic evidence, and rebuilding them from trusted installation media rather than attempting to clean them in place. He also cautioned against blindly restoring configuration backups that may contain attacker-modified settings.
+
+A dedicated framework to operate inside Windows memory
+
+Once inside Windows environments, Plume Castle relied on Coldstart, a modular, memory-only C# .NET post-exploitation framework with nine core assemblies and 30 specialized plugins.
+
+The framework operates inside legitimate Windows processes, including IIS worker processes (w3wp.exe) and Windows Remote Management processes (wsmprovhost.exe). This allows attackers to execute commands, communicate with compromised systems, and move laterally without relying on a disk-resident malware.
+
+The group reportedly stole ASP.NET cryptographic keys from compromised SharePoint and StoreFront servers, allowing it to build authentication-related payloads and reintroduce Coldstart into memory.
+
+Using stolen credentials, the attackers moved across internal servers, including jump hosts, Exchange servers, System Center Configuration Manager Infrastructure, and domain controllers. They also accessed LSASS process memory to harvest credentials and used Active Directory Certificate Services to escalate privileges.
+
+Nick Tausek, lead security automation architect at Swimlane, believes Plume Castle’s ability to stay inside networks for months is as consequential as the malware itself.
+
+“AI can help security operations teams compare weeks of gateway logs with activity on internal servers,” he recommended. A request from the gateway might look routine in isolation. The same gateway suddenly reaching servers it rarely talks to gives an analyst a specific lead to investigate.” Mandiant specifically identified Plume Castle as the actor behind the zero-day exploitation of a Microsoft SharePoint authentication bypass flaw (CVE-2026-56164) in May 2026. The fix for the flaw came later in July."
 66a76f09c4af,66a76f09c4af,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",ESET,ESET WeLiveSecurity,Vulnerability Management; Network Security; Endpoint Security; Identity Security Posture Management,Article,My IoT devices are no longer supported – is my smart home safe?,https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/,That means it could be at risk of attacks that exploit newly found vulnerabilities,"Security updates are vital for any software-based product. That is as true of your home PC as it is the myriad of smart devices you now use in your everyday life: from fitness trackers to smart TVs, phones and lights. If those updates are no longer produced by manufacturers because the product has been officially retired, it could spell trouble. The device usually carries on working, but every vulnerability found from then on stays open for good.
 
 In France, hackers recently targeted unsupported IoT devices which controlled the temperature of supermarket refrigerators. By exploiting bugs that were not patched because the devices had reached end of life (EoL), the hackers increased the temperature inside, spoiling food and causing potentially tens of millions of euros’ worth of damage. Many of the controllers were end-of-life models that no longer received software or security updates, and one retail group expected losses of tens of millions of euros.

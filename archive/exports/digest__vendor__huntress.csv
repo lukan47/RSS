@@ -1,4 +1,569 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+20b97a857936,20b97a857936,2026-12-14 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Identity Security Posture Management; Email and Collaboration Security,Article,Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress,https://www.huntress.com/blog/hostile-harbor-phishing-kit,"As soon as 18 seconds after the first attacker sign-in, the kit registers its own code-only authenticator on the account","Acknowledgments: Special thanks to Tanner Filip, Rich Mozeleski, and Matt Anderson for their contributions to this investigation and writeup.
+
+What is Hostile Harbor?
+
+Hostile Harbor is Huntress' name for a quickly evolving adversary-in-the-middle (AitM) phishing kit that the our ITDR team has tied to more than 2,890 successful logins across 286 identities in 265 of our partner organizations. Hostile Harbor doesn't just steal a session token; it launches a scripted account takeover. Within about 18 seconds of a successful sign-in, the kit opens Microsoft's My Sign-Ins app and quietly enrolls an authenticator the attacker controls.
+
+While Hostile Harbor has infrastructure overlaps with the RedLogin phishing kit, we are tracking it under a different name due significant developments in tradecraft, including the PHP frontend and use of residential proxies to sidestep Conditional Access. Read more in our Attribution section below.
+
+Huntress first captured this kit in September 2026, though its main server shows up in our detections as early as February 2026. Up until mid-November, the campaign ran from IP 159.198.75[.]197 (Namecheap) before pivoting to IPv6 2a02:4780:75:359a::1 (Hostinger). On November 23, our SOC flagged a sharp spike in identity threat reports tied to the new Hostinger IPv6 address. Between November 15 and 23, that one address hosted more than 800 successful logins throughout more than 90 organizations.
+
+Figure 1: Spike in account takeover identity detections the Huntress SOC observed after the threat actor adopted new hosting infrastructure.
+
+Previously hosted on the manlivep[.]org domain, Hostile Harbor's replay page moved to a new domain overnight on December 2: deck-luck[.]com. As of December 11, it sits behind Cloudflare Turnstile with anti-analysis checks that bounce researchers to decoy sites.
+
+In this post, we'll walk through how Hostile Harbor works end to end, the infrastructure behind it, and what defenders can do about it.
+
+Attack chain
+
+While most AiTM kits hand the stolen session to a human operator, Hostile Harbor scripts the takeover itself, so the attacker keeps a working MFA method even after the victim's password is reset or their sessions are revoked. Once a victim approves the MFA prompt, Hostile Harbor registers its own authenticator in as little as 18 seconds after its first sign-in, and the stolen session can be replayed elsewhere just as fast.
+
+Figure 2: Hostile Harbor attack chain
+
+Steps 1 to 4 require victim interaction; steps 5 and 6 involve automated takeover and post-compromise actions.
+
+1. The lure
+
+Most victims appear to arrive by email from a trusted business contact who was already compromised. We infer this from the inbox rules the kit leaves behind, which hide mail from one specific outside domain, likely the sender of the lure. Lure themes include ""Fw: Employee Handbook & Policy Updates,"" e-signature requests, invoices, and ""shared with you"" notices.
+
+Figure 3: Phishing lure hosted on a legitimate SmartSheet page
+
+These lures typically start on trusted sites before redirecting to the kit. We've observed SendGrid links (the most common), Google Apps Script pages showing a fake DocuSign ""payment claim,"" Smartsheet forms, OneDrive links, Oracle Cloud, Moxie forms, Google redirects, and a compromised news site serving a fake ""Verify you are human"" page.
+
+Microsoft sign-in bounce
+
+Some lures never link to the phishing page at all and instead link straight to a legitimate Microsoft sign-in service. Although this is the less common way in, we'll walk through it in detail because it's the hardest lure to spot.
+
+In this variant, the link in the lure points to Microsoft's real sign-in service. The victim's browser goes there first, and Microsoft itself then sends the browser on to the attacker. The victim sees none of this: there is no Microsoft page, no prompt, and no second click. From their side, they clicked a link and a document-themed page began to load.
+
+This can be thought of as a letter posted with a deliberately bad delivery address and the attacker's address written in the ""return to sender"" corner. The post office does exactly what it is supposed to do with undeliverable mail, and the letter arrives at the attacker's door carrying a genuine postmark.
+
+What is a lure app?
+
+Any developer can register an application with Microsoft's identity platform. It takes a few minutes and a free account. Registering does not involve writing any software. It creates a record containing a name, a unique application ID, and a list of redirect URIs: the web addresses Microsoft is allowed to send a user's browser back to after a sign-in attempt. This is the same mechanism behind every legitimate ""Sign in with Microsoft"" button.
+
+Hostile Harbor's operator registers applications purely for that redirect record. These can be thought of as ""lure apps."" Each one is:
+
+Registered in a tenant the operator controls, not in the victim's organization. Nothing is created, installed or changed in the victim's environment.
+
+Marked multitenant, which tells Microsoft to accept sign-in requests for it from users in any organization.
+
+Pointed at an operator-controlled page. One of the redirect URIs we observed was an Amazon S3 bucket page and a path on what appears to be a compromised website. Those pages forward the browser to the phishing kit.
+
+Empty. It has no function and requests no access to the victim's data. The victim is never shown a consent screen and never grants it anything.
+
+Disposable. We tied 11 lure apps to Hostile Harbor incidents, each used for up to about 14 days before a new one took over. Microsoft disabled at least one during our investigation.
+
+How the bounce works
+
+When a ""Sign in with Microsoft"" request fails, Microsoft still sends the browser back to the app's redirect URI, with an error code so the app can handle it. Here, Hostile Harbor is abusing the way that the OAuth 2.0 standard is designed to work:
+
+The lure links to Microsoft's authorize endpoint with the lure app's ID. This is one redacted link Huntress observed in the wild:
+
+hxxps://login.microsoft[.]com///////////////common/oauth2/v2.0/authorize ?state=<victim email, Base64-encoded> &scope=openid+profile+https://graph.microsoft.com/User.Read &prompt=none &client_id=b427f22f-d294-49d8-9103-16cf5b834f9b &ref=<32 hex characters> &uri=<leftover template text>
+
+login.microsoft[.]com is a genuine Microsoft sign-in host (we also saw login.microsoftonline[.]com used). The extra slashes after it don't change where the request goes, but they mean the link no longer matches the usual form of a Microsoft sign-in URL, which is likely the point.
+
+client_id identifies the operator's lure app. The link contains no destination address at all. Microsoft looks up where to send the browser from the app's own registration.
+
+prompt=none tells Microsoft to complete the request silently or fail. It may not display a sign-in page or a consent screen to the user.
+
+scope asks for the most basic permissions an app can request: confirm who the user is and read their profile. Nothing about it looks unusual.
+
+state is meant to be a random value an app uses to match a response to its request. Microsoft passes it back untouched, and the operator uses it to carry the victim's email address.
+
+uri does nothing. It holds a second, heavily encoded sign-in link with a different application ID and an unfilled {RECIPIENT_BASE64_EMAIL} placeholder: the remains of the template from which these links are generated, one per recipient.
+
+Microsoft cannot complete the request silently. The victim has never used or consented to this app, and it is not present in their organization's tenant. In our telemetry, the failure is logged as AADSTS7000229 for users with an active Microsoft session, or AADSTS50058 when no session is found.
+
+Microsoft redirects the browser to the app's redirect URI, adding the error and the unchanged state value. This is the redirect Microsoft returned when we opened a lure link in a sandbox with a dummy address:
+
+hxxps://marutizeolite[.]com/css/jsc/load/folder/div/vpqhfdnf/ ?error=login_required &error_description=AADSTS50058... &state=<unchanged>
+
+The operator's page reads the email address out of state and forwards the browser to the Hostile Harbor landing page with the address attached (?emx=<email>), so the fake sign-in page already knows who it is talking to.
+
+Because this silent request fails, the lure app gets nothing from Microsoft (no sign-in, no token, and none of the permissions it asked for). All the operator gets is a redirect, and that is all they need.
+
+Why attackers use lure apps
+
+The link is a real Microsoft URL. Email security tools, URL reputation services, and link-rewriting products recognize it as a trusted Microsoft sign-in address. So does a careful user who hovers over the link.
+
+The phishing domain is never in the email. It lives in the app's registration inside Microsoft's platform, where a mail filter can't inspect it. The operator can change the destination without changing the lure.
+
+It personalizes the page. Carrying the email address in state lets the kit skip the ""enter your email"" step and tie each visit to a target.
+
+The apps are disposable. As noted above, we linked 11 lure apps to Hostile Harbor incidents. Each stayed in use for up to about 14 days.
+
+This technique is neither a Microsoft vulnerability nor unique to Hostile Harbor. Microsoft documented it in March 2026 as ""OAuth redirection abuse,"" which involved the delivery of additional phishing kits and malware. In one three-day window, 229 identities across our partner base clicked links of this type, and only two of them reached Hostile Harbor's infrastructure.
+
+2. The landing page
+
+The landing page is a Cloudflare-fronted PHP page on a random subdomain of a throwaway domain. It filters visitors depending on their IP address and other identifiers:
+
+Datacenter visitors see an error page. We have seen both a fake Chrome ""HTTP ERROR 404"" page and a real HTTP 500 error. A URL scanner or sandbox on a cloud network will report the link as dead when it is not.
+
+Residential visitors are shown a ""Security Verification"" gate that runs a Cloudflare Turnstile challenge.
+
+Anyone with developer tools or automation is sent through href[.]li to a random decoy (Amazon, Reddit, or Wikipedia) with #devtools-detected in the URL.
+
+Figure 4: Verification gate presented to visitors with a residential IP address.
+
+The gate runs four anti-analysis checks:
+
+A window-size gap
+
+Debugger pause timing
+
+A console trap
+
+Ctrl+U / Ctrl+Shift+I shortcuts.
+
+In the most recent build Huntress analyzed, the operator also scattered 45 hidden characters through the ""Please wait"" text, likely to break text-based detection.
+
+Visitors who pass see a faithful Microsoft ""Sign in"" page that checks the entered address against Microsoft in real time.
+
+Figure 5: Relay page that mirrors Microsoft's legitimate sign-in function to collect credentials and bypass MFA
+
+3. The password stage
+
+When the victim enters their password, the kit requests a residential proxy from its backend near the visitor. It buys these from the proxy vendor Proxy-Seller, which assigns each visitor a home IP address in their own city, held for 10 minutes. The password is relayed to Microsoft through that address, so the sign-in looks local and residential in the victim's logs.
+
+From November 9 to 23, we observed some password stages run through Namecheap datacenter relays instead. Those relays handled both the password and the ""Stay signed in?"" (KMSI) prompt from the victim's flow before passing the session to the kit host.
+
+4. The MFA stage
+
+The MFA prompt is driven from the kit host itself, which polls until the victim approves. The resulting token is issued to the kit host, not the victim's browser. In the logs, this shows as a password sign-in from a residential address followed by MFA from a datacenter address. If the victim doesn't approve within about two to six minutes, the attempt ends in MFA failures (error codes 50074, 500121, 50203).
+
+5. Automated takeover
+
+This is Hostile Harbor's signature move. With the token in hand, the kit host:
+
+Opens the My Sign-Ins app (shown as ""My Signins"" in sign-in logs).
+
+Opens Account Controls V2 three to six seconds later.
+
+About 18 seconds after the first kit sign-in, registers a new authenticator named NO_DEVICE (type 2, SoftwareTokenActivated).
+
+NO_DEVICE is a code-only, time-based one-time password (OATH TOTP) authenticator with no phone behind it. The kit almost certainly stores the secret so it can generate valid MFA codes later. In some cases, we observed additional authenticators named ""iPhone"" or ""iPad"" registered after the initial takeover.
+
+Of a sample of 256 incidents we analyzed in detail, 206 followed this full path, and roughly two-thirds had a new authenticator on the account within two hours.
+
+6. Hand-off and cleanup
+
+After takeover, the stolen session moves to separate infrastructure fast. The quickest follow-on sign-in we saw, from a different datacenter address, hit office.com 18 seconds after the kit's first sign-in. The median was 3.5 minutes. That speed points to an automated hand-off from the kit to a separate machine.
+
+The replay addresses rarely repeat. No single Hyonix or Namecheap address follows every compromise, but every one we traced started with a sign-in from the kit host. We also saw hijacked sessions replayed from Psychz, GSL Networks, Latitude.sh, and Evolus address space.
+
+In the victim environments where the kit successfully stole a token, the most common follow-on path looked like this:
+
+Visiting office.com, mostly from Hyonix virtual desktops, RouterHosting, and HostPapa
+
+Logging into Outlook online
+
+Revisiting the My Profile, My Sign-Ins, or Account Controls V2 apps
+
+Creating inbox rules named ., .., or ... that hide mail from one outside domain or one subject
+
+Less often, we saw SharePoint access, device join through Windows Sign In or the Microsoft Authentication Broker, the mailbox added to a native mail app, and visits to the Microsoft 365 or Exchange admin centers.
+
+Infrastructure
+
+Hostile Harbor runs on a small, fast-rotating set of hosts: one takeover host per period, disposable Cloudflare-fronted landing domains, and residential proxies that leave no fixed IPs to block.
+
+Kit hosts
+
+The takeover host is the most stable piece of the kit. Until mid-November it ran on Namecheap at 159.198.75[.]197, which went quiet after November 14. The same fingerprint then appeared on Hostinger at 2a02:4780:75:359a::1, which we're still seeing as of this writing. Takeover behavior was identical on both hosts.
+
+Figure 6: Timeline of the operator's use of the Namecheap and Hostinger hosting IP addresses
+
+Password relays
+
+From November 9 to 23, a set of Namecheap addresses in AS22612 relayed victims' passwords ahead of the Hostinger kit host. Shared victims tie them together:
+
+203.161.62[.]196
+
+104.207.65[.]209
+
+209.74.64[.]63
+
+199.192.16[.]96
+
+203.161.52[.]116
+
+203.161.44[.]206
+
+Landing pages and relays
+
+On December 2, we observed the following sequence from a live capture from the Hostile Harbor landing page:
+
+Microsoft's sign-in page (lure app 5d441f36) redirected to a likely compromised site, marutizeolite[.]com, which decoded the email and forwarded to gqitipysyn.xavofflence[.]com.
+
+After completing Cloudflare turnstile, the victim reached the landing page with a Socket.IO relay backend hosted on deck-luck[.]com. Passive DNS showed the landing host on 104.207.65[.]209, one of the kit's Namecheap password relays.
+
+The following day, the current lure app 9579c895 bounced through an Amazon S3 page (bucket mujhjeet.mi, us-east-2) to a new landing host, yjmssdxcsi.jacobsncompany[.]com. It uses the same Cloudflare nameserver pair as xavofflence[.]com, so both are likely in the same Cloudflare account.
+
+The page build itself has been stable since at least September 24: a page API at /m/sc/{random} with modes GoToType, validem, loginlivedecide and GetPro, a loader at /b/{random}, Socket.IO 4.8.1, jQuery 4.0.0, Bootstrap 5.3.8, and Base64 values tucked into random HTML attributes.
+
+Residential proxies
+
+The kit's GetPro call returns a Proxy-Seller residential proxy for each visitor. The gateway is res.proxy-seller[.]com (103.152.136[.]28), which never appears in victims' sign-in logs. Session usernames follow the vendor's documented format, {account}_c_{country}_city_{city}_s_{session}_ttl_{time}.
+
+There's no public list of Proxy-Seller exit addresses. IP enrichment labels the exits with upstream pool names (NodeMaven, Shifter, Luminati, SOAX, Oxylabs) rather than Proxy-Seller. That makes IP-based blocking of the password stage close to useless.
+
+Attribution
+
+Huntress is tracking this activity under the name ""Hostile Harbor,"" but it may overlap with RedLogin, a phishing kit reported by Push Security. We assess with moderate-to-high confidence that Hostile Harbor is a new variant or customized version of RedLogin. However, we're tracking it under its own name because this activity is different enough; along with the new PHP front end, the threat actor uses Proxy-Seller residential proxies to sidestep location-based Conditional Access entirely. That may be infrastructure separate from the kit itself, and we consider it a significant finding worth a new name.
+
+Overlap
+
+How Hostile Harbor and RedLogin match
+
+C2 backend: manlivep[.]org
+
+Hostile Harbor's Socket.IO backend through September (an Express app serving /socket.io/). Push names the same domain as RedLogin's C2.
+
+Socket.IO relay
+
+Both send traffic from the phishing page to a central backend over a Socket.IO WebSocket. This alone is common, but it becomes specific when paired with the domain above.
+
+Socket event names
+
+Both use the same events: session:start and page:authMethodId.
+
+/m/sc/{token} page API
+
+Both use the same path with the GoToType and validem modes; RedLogin also has OfficeLogin. Both use a 25-character lowercase token (lowercase since July 2026). We saw it on uvqyzxjggd[.]prestigewaterestate[.]com, which resolved to relay 199[.]192[.]16[.]96.
+
+Landing subdomains
+
+Both use random 10-letter subdomains on throwaway domains.
+
+Page paths
+
+Both use random words joined with digits, such as /sheep10 and /city9_window1_book10_…
+
+Hidden config
+
+Both store a base64 config in random <html> attributes (RedLogin since mid-July 2026).
+
+Email in the URL
+
+Both put the victim's email in the URL, but the parameters only partly match. RedLogin uses ?email= or ?e=, and Hostile Harbor uses ?emx= and ?email=.
+
+Mitigation guidance
+
+The following nuances complicate detection for this phishing kit:
+
+MFA is relayed, not bypassed. The victim completes a real Microsoft sign-in and approves a real MFA prompt. The token is issued to the attacker's server. Push approvals, SMS codes and authenticator codes all pass straight through.
+
+The first link is often a real Microsoft URL. One lure path points at Microsoft's own authorization endpoint and lets Microsoft do the redirect to the phishing page. Other lures start on Google, Smartsheet, SendGrid or OneDrive. ""Check the domain before you click"" does not help with a first hop like that.
+
+The password sign-in is associated with a residential address, often in the victim's own city. The kit buys a home-broadband proxy near each visitor. Impossible-travel alerts, country blocks, and ""unfamiliar location"" checks see nothing unusual at that step.
+
+Persistence is automated and fast. As soon as 18 seconds after the first attacker sign-in, the kit registers its own code-only authenticator on the account. A password reset on its own leaves that authenticator in place.
+
+Because Hostile Harbor relays real sign-ins through residential IPs and registers its own MFA method, the best defenses are phishing-resistant authentication and detections built on behavior, not IP reputation.
+
+Harden authentication
+
+Move to phishing-resistant MFA. FIDO2 security keys, passkeys, and Windows Hello for Business bind the sign-in to the real Microsoft domain, so an AiTM relay can't complete them. Push and code-based MFA can all be relayed.
+
+Protect security info registration. Use a Conditional Access policy on the ""Register security information"" user action to require a compliant device or trusted location, or a Temporary Access Pass, before anyone can add an authenticator.
+
+Restrict OAuth app consent and unfamiliar multitenant apps. The sign-in bounce relies on throwaway multitenant app registrations. Limit user consent and review which external apps can be used in your tenant.
+
+Require compliant or managed devices for access to Microsoft 365 where you can, which blocks token use from attacker-controlled hosts and virtual desktops.
+
+Detect the technique
+
+New authenticator right after a risky sign-in. Alert on a new authenticator, especially one named NO_DEVICE or a software OATH token, registered within a minute or two of a My Sign-Ins sign-in from a datacenter address.
+
+One IP, many takeovers. Alert when one datacenter address completes MFA into My Sign-Ins and Account Controls V2 for several identities in a day.
+
+Lure-app bounces at scale. One unfamiliar app ID causing AADSTS7000229 failures across many users or tenants in a day catches each new lure app within hours, and catches other kits using the same bounce. For a single victim, the click shows up as a failed sign-in (UserLoginFailed, error 7000229) for an application ID the tenant has never seen, from the victim's usual IP address and browser, 1 to 7 minutes before the takeover sign-ins from the kit host.
+
+Silent sign-in links in email. Look in email and click logs for links to a Microsoft sign-in host (login.microsoft.com or login.microsoftonline.com) that contain oauth2/v2.0/authorize and prompt=none, especially with an encoded email address in state. Match on those pieces separately, because the padded slashes will defeat a search for the usual full path. A legitimate application has almost no reason to email someone a silent sign-in link.
+
+Punctuation-named inbox rules. Rules named ., .., or ... that hide or move mail from a single outside domain are a strong post-compromise signal.
+
+Fast session hand-offs. A successful sign-in from a new datacenter or virtual desktop provider (Hyonix, RouterHosting, HostPapa) minutes after a sign-in from a different address is worth investigating.
+
+Hunt beyond the alerts. Sweep for every identity with a successful sign-in from a known kit host or relay.
+
+Respond to a compromise
+
+Resetting the password is not enough. In our hunts, accounts whose sessions were never revoked were still being replayed by the attacker days later. If you detect Hostile Harbor activity:
+
+Revoke all sessions and refresh tokens for the user.
+
+Review the user's authentication methods and remove any you can't account for, especially NO_DEVICE TOTP entries and unexpected iPhone or iPad authenticators.
+
+Reset the password.
+
+Remove suspicious inbox rules and check forwarding settings.
+
+Look for registered devices and mail apps added after the compromise.
+
+Pull the full Microsoft 365 unified audit log, including MailItemsAccessed, to scope mailbox access. Partial log sources can miss mailbox reads.
+
+Check whether the mailbox sent lures to the victim's own contacts, and warn those partners.
+
+Block known infrastructure
+
+Add the indicators below to your blocklists and threat intel feeds. Expect them to age quickly: the landing domain changed overnight during our investigation, and lure apps live for about two weeks. The kit host and the behavioral indicators have been the most durable signals.
+
+Be careful with broad range blocks. In the same data, Cloudflare WARP and several commercial VPN exits showed up next to the kit's infrastructure, but they carry thousands of legitimate users across hundreds of organizations. Block the specific kit addresses, not shared exit networks.
+
+Indicators of Compromise (IOCs)
+
+Indicator
+
+Description
+
+2a02:4780:75:359a::1 (Hostinger)
+
+Kit host (takeover)
+
+159.198.75[.]197 (Namecheap)
+
+Earlier kit host; quiet since Nov 14
+
+203.161.62[.]196, 199.192.16[.]96, 209.74.64[.]63, 203.161.52[.]116, 203.161.44[.]206, 104.207.65[.]209 (Namecheap)
+
+Password-stage relays; quiet since Nov 23
+
+yjmssdxcsi.jacobsncompany[.]com
+
+Landing page
+
+gqitipysyn.xavofflence[.]com
+
+Landing page; retired Dec 3
+
+pvfzfufzek.plandekl[.]pl
+
+Landing page
+
+1cb1532c.doc-expired.pages[.]dev
+
+""Document Expired"" page shown after the landing host
+
+thdferjgfq.zimageeditor[.]com
+
+Landing page
+
+shelngroup[.]com
+
+Lure page
+
+grupocapp[.]com/sharedDir
+
+First-hop lure page; retired Dec 8
+
+deck-luck[.]com
+
+Socket.IO relay backend; active
+
+manlivep[.]org
+
+Earlier relay backend; historical
+
+fenimoraxu[.]com, samoaworshipcentre[.]shop, knjigovodstvo-actormm[.]com, kvmfindr[.]xyz
+
+Earlier landing domains; historical
+
+marutizeolite[.]com/css/jsc/load/folder/div/{random}/
+
+Redirector (likely compromised)
+
+S3 bucket mujhjeet.mi (us-east-2)
+
+Lure app reply page
+
+S3 buckets innerriver.clock.border, tower.content.quietforest
+
+Lure app reply pages; removed
+
+Lure app IDs 9579c895, 5d441f36, 28e2122d, 3b85114c, 71489ddd, 4b121d9e, 801b82e7, db2d8342, 0c017aa1, 3957808d, b427f22f
+
+OAuth bounce apps; 9579c895
+
+Turnstile sitekey 0x4AAAAAAGc1gJnWBL7SJbiQ
+
+Bot gate
+
+Turnstile sitekey 0x4AAAAAAGITpg_VPGvwV4G9
+
+Earlier bot gate; replaced
+
+href[.]li/?{site}#devtools-detected
+
+Decoy redirect for flagged visitors; active
+
+res.proxy-seller[.]com (103.152.136[.]28)
+
+Residential proxy gateway (vendor infrastructure)
+
+128.254.195[.]93 (Hyonix)
+
+Follow-on replay address seen on 7 victims
+
+108.181.18[.]45, 108.181.142[.]30, 108.181.97[.]83, 108.181.12[.]207, 108.181.12[.]82, 108.181.62[.]181 (Psychz); 151.240.91[.]115, 45.133.7[.]5 (GSL Networks); 209.87.167[.]215 (Latitude.sh); 2a12:bec4:19a2:385:: (Evolus); 81.2.176[.]147
+
+Replay exits on hijacked sessions; observed Nov 2026, lower confidence
+
+Authenticator named NO_DEVICE (type 2, SoftwareTokenActivated)
+
+Attacker-registered TOTP method (behavioral)
+
+Inbox rules named ., .., ...
+
+Post-compromise mail hiding (behavioral)
+
+MITRE ATT&CK Mapping
+
+Tactic
+
+Technique
+
+Description
+
+Resource Development
+
+Acquire Infrastructure: Domains (T1583.001)
+
+The threat actor rotated throwaway landing and relay domains, migrating their Cloudflare-fronted PHP replay page from manlivep[.]org to random subdomains on deck-luck[.]com while implementing visitor filtering.
+
+Resource Development
+
+Acquire Infrastructure: Virtual Private Server (T1583.003)
+
+The threat actor leveraged rented virtual desktop and VPS infrastructure to replay stolen sessions and access victim office.com accounts within minutes of compromise.
+
+Resource Development
+
+Acquire Infrastructure: Web Services (T1583.006)
+
+The threat actor registered free lure applications on Microsoft's identity platform using threat actor-controlled tenants to leverage legitimate OAuth redirect URIs, routing browsers through Amazon S3 buckets and compromised paths to disposable Cloudflare-fronted landing domains.
+
+Resource Development
+
+Compromise Infrastructure: Server (T1584.004)
+
+The threat actor abused compromised third-party websites and legitimate cloud services as initial redirectors before forwarding targets to the phishing kit.
+
+Resource Development
+
+Establish Accounts: Email Accounts (T1585.002)
+
+Rather than registering new accounts, the threat actor delivered lures from previously compromised external business contacts and created inbox rules to conceal replies from those specific sender domains.
+
+Resource Development
+
+Stage Capabilities: Link Target (T1608.005)
+
+The threat actor staged multi-hop redirect chains starting on trusted third-party web platforms to mask the final phishing kit destination from initial inspection.
+
+Initial Access
+
+Valid Accounts: Cloud Accounts (T1078.004)
+
+Once a victim approved the MFA prompt, the kit automated account takeover by registering a persistent authenticator while relaying password authentication through local residential proxies to mimic legitimate user sign-ins.
+
+Initial Access
+
+Phishing: Spearphishing Link (T1556.002)
+
+The threat actor sent lure emails disguised as HR updates, invoices, or e-signature requests from compromised contacts, using trusted-site redirectors or direct Microsoft sign-in bounces to steer targets to the phishing infrastructure.
+
+Execution
+
+User Execution: Malicious Link (T1204.001)
+
+Victims clicked embedded links within socially engineered emails that routed their browsers through trusted web services or Microsoft's legitimate authentication portal directly into the threat actor's document-themed phishing flow without requiring a second click.
+
+Persistence
+
+Account Manipulation: Device Registration (T1098.005)
+
+Roughly 18 seconds after initial session capture, the kit registered a code-only OATH TOTP authenticator named NO_DEVICE (and occasionally iPhone or iPad entries) to retain access even after password resets.
+
+Stealth
+
+Execution Guardrails (T1480)
+
+The landing page constrained execution by filtering out datacenter IP ranges with fake 404 pages, validating entered email addresses against Microsoft in real time, and scoping password relays through residential proxies located in the victim's own city.
+
+Stealth
+
+Virtualization/Sandbox Evasion: System Checks (T1497.001)
+
+The kit's Cloudflare-fronted landing page deployed browser-based checks to bounce researchers and automated scanners through href[.]li to benign decoy sites.
+
+Stealth
+
+Hide Artifacts: Email Hiding Rules (T1564.008)
+
+Following account compromise, the threat actor configured mailbox rules named ., .., or ... to automatically conceal inbound emails from specific external domains or subjects, preventing victims from noticing communications tied to the attack.
+
+Stealth
+
+Debugger Evasion (T1622)
+
+The landing page gate actively checked for browser developer tools and debugging activity, redirecting flagged sessions to Amazon, Reddit, or Wikipedia with #devtools-detected appended to the URL.
+
+Stealth
+
+Social Engineering: Impersonation (T1684.001)
+
+The threat actor masqueraded as trusted business contacts and legitimate platforms to deceive targets into authenticating.
+
+Credential Access
+
+Steal Application Access Token (T1528)
+
+During the AiTM authentication flow, the kit host polled the victim's MFA approval prompt directly so that the resulting OAuth session token was issued to the threat actor's infrastructure rather than the victim's browser.
+
+Credential Access
+
+Adversary-in-the-Middle (T1557)
+
+The kit positioned itself between the victim and Microsoft by relaying password submissions through city-matched residential proxies while driving the MFA prompt directly from the kit host to intercept the resulting session token.
+
+Discovery
+
+Cloud Service Dashboard (T1538)
+
+After gaining access, the threat actor used browser-based cloud interfaces to navigate and manage compromised environments.
+
+Lateral Movement
+
+Internal Spearphishing (T1534)
+
+Using compromised business accounts, the threat actor sent lure emails to trusted external contacts while deploying hidden inbox rules to hide inbound messages from the originating sender domains.
+
+Lateral Movement
+
+Use Alternate Authentication Material: Application Access Token (T1550.001)
+
+Immediately upon intercepting the victim's session token, the kit host used it to authenticate to My Sign-Ins and Account Controls V2 to register rogue TOTP authenticators.
+
+Collection
+
+Email Collection: Remote Email Collection (T1114.002)
+
+The threat actor leveraged stolen session tokens from cloud and virtual desktop infrastructure to access victim mailboxes via Outlook on the web and native mail clients.
+
+Collection
+
+Data from Information Repositories: Sharepoint (T1213.002)
+
+Following automated session hand-off to separate virtual desktop infrastructure, the threat actor occasionally accessed victim SharePoint repositories alongside Outlook and cloud admin portals.
+
+Command and Control
+
+Application Layer Pr [truncated for CSV - full text is in the JSON export]"
 f24b2b605d6b,747ae08aa600,2026-12-12 16:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Threat Intelligence; Endpoint Security; Server & Workload Protection,Article,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,"Background On December 8, Microsoft released fixes for a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) impacting some websites running on the...","Acknowledgements: Special thanks to Mark O'Halloran, Olly Maxwell, Amelia Casley, Dray Agha, Harry Godridge, Jamie Dumas, Sam Proudfoot, Susannah Matt, Ethan Williams, Andrew Schwartz, and the entire Huntress SOC team for their contributions to this investigation and write-up.
 
 Background

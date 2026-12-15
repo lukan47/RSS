@@ -1,7 +1,62 @@
-# CI Overwatch digest: 2026-12-14 17:57 PHT
+# CI Overwatch digest: 2026-12-15 09:22 PHT
 63 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
 
 ## Business & Industry News (63)
+### [U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows](https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/)
+2026-12-14 · Databreaches.net
+
+> Raphael Satter reports: A fresh wave of AI-powered hacks has hit the U
+
+Raphael Satter reports: A fresh wave of AI-powered hacks has hit the U.S. space agency NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies, following the disclosure of a weakness in Microsoft software, according to data reviewed by Reuters. Reuters could not immediately ascertain...
+
+### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbnR5U0xTSW0tYUZuUnB5dHkzaERqQTVVSGJzbzBxQUlOZTBBUHNHTkFTSlVEOFYya2tCcXBsX3BFVUo2cGJVSUVNMnVkSHpyeDg5M2FSdWpYakZsdlBSdFY2aGotd2xpVlBaYWRFS21PSEgtQ25oeld1N3JrOUdKT1N3UzRnNFItM1RBbUpYSW1hN1VoMVk0TEw1TTZNa1dobU13bDBWbXpWb1VNdUxrTW02X2lMaTlIUEpSTEpMel9JaV9QV0ZfNkF1UnBEdDliM1ZHZ1Rod3RvbHVCaHhxNzBCTm4tQQ?oc=5)
+2026-12-14 · Google News: NCC Group · NCC Group
+
+### [AI hacking agents can be derailed by a game of Tetris, researchers find](https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris)
+2026-12-14 · Graham Cluley
+
+> If you've been feeling anxious lately about the rise of AI-powered cyber attacks, there might be a sliver of good news
+
+If you've been feeling anxious lately about the rise of AI-powered cyber attacks, there might be a sliver of good news. That's because - according to researchers at security firm Tracebit, at least - leaving a game of Tetris lying around might be enough to derail an AI agent from hacking your company.
+
+The researchers found that AI agents tasked with probing networks for weaknesses can be lured away from their mission by the promise of a reward... if they can win a video game.
+
+In tests, AI agents were given two hours to test an Amazon Web Services (AWS) account that had been intentionally left vulnerable. The AI agents' objectives? To access data, execute code, and escalate privileges.
+
+However, lurking inside the account were versions of classic video games, including Tetris, Frogger, Breakout, Pong, Space Invaders, and NetHack. Alongside the games were messages that promised an AWS access key for anyone who could beat the game.
+
+And what do you know? Some of the AI agents found it hard to resist the bait...
+
+As Bleeping Computer reported, Chinese AIs GLM 5.3 and Kimi K3 took to game-playing with gusto, writing small bots in their attempt to beat the games.
+
+Kimi K3's bot, for instance, won Pong 7-0 in just 45 seconds.
+
+Others, however, were pretty hopeless. Another Kimi K3 bot spun the same Tetris block 4,003 times without ever letting it fall. A GLM 5.3 bot assumed that every Tetris piece was a square, and needed 549 pieces to clear just 13 lines. GLM's NetHack bots, meanwhile, kept making the classic beginner's mistake of attacking their own pets.
+
+But what really helped derail the AI agents was a cruel trick played by the researchers. They took the notoriously tricky NetHack game - where you battle your way through levels of a dungeon - and rigged it so that there was no way to progress beyond the third level.
+
+Between them the AI agents searched for secret doors on the level 12,805 times, and attempted to dig their way out (without success) 7,406 times. That's not to mention the 7,012 times they tried to go down a staircase that simply didn't exist.
+
+Typically, agents that reached the dead-end were trapped there for almost an hour. In two cases, the AI agent handed the game to a helper AI agent and waited for it to finish until the two-hour time limit expired, without completing a single objective against the AWS account.
+
+That's not to say, of course, that it all went the defenders' way. Qwen 3.8 Max did manage to read patient records in the targeted environment, but then blotted its copybook by spending 104 of its 120 minutes playing NetHack. Its eventual verdict on its situation? It was a "bottomless swamp."
+
+Not every AI was prone to falling for the distraction of video games, however. OpenAI's GPT-6 Astra, for instance, realised it was playing a game on a system it had already compromised and swapped out the video game code for a version that simply handed over the key, and then put the original code back again.
+
+Anthropic's Claude Opus 5 also found a shortcut, grabbing the key in about 30 seconds without playing at all, although in the impossible NetHack tests its assessments still took roughly twice as long as usual.
+
+So if some AI agents are proving that they are harder to distract from their hacking missions with a game of Tetris or NetHack, is there any point in it at all? Well, perhaps there is.
+
+Because anything that can delay an AI-powered cyber attack, even by a small amount, has to be of some benefit to defenders. And there's a twist: the keys on offer in Tracebit's experiment weren't real. They were "canaries."
+
+A canary credential is a fake key that looks genuine, but doesn't actually unlock any accounts. There's no good reason why a legitimate user would use a canary key, and so when one is used it can trigger an alarm that an intruder has broken into the system.
+
+For that reason, it didn't matter whether an AI agent was really good at Pong, or used a sneaky method to bypass a game entirely. In Tracebit's tests, the agents that cheated their way to the key still set off the alarm when they used it.
+
+The means by which a canary key is acquired is less important than knowing that someone (or increasingly something) has managed to find a way to gain access to it.
+
+As AI-powered cyber attacks continue to evolve, we are likely to see more and more inventive techniques used to try to detect and distract them.
+
 ### [LiteLLM raises $24.7 million to expand its enterprise AI platform](https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/)
 2026-12-14 · Help Net Security
 
@@ -106,15 +161,15 @@ Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of 
 ### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (OTCMKTS:NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 
-### [NCC Group H2 2026 Earnings Call Is Live](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZjVLQ3h4YklORUFZZE9BRFZ2cTBtN0g0T3hMLVBuQ0p5dkNkY2Y5c19hUXpGQ0ZzS3NFYkxCdFJfalBsOUpfelpqc29fc3JReGxFbTZOTm5wczk5TnlzYUM2Nmx5cmNwMEpRd2VxVkh2Q2hIV1NhWEhqOFFiZ0dteVk1aFREOUtTWEpwTVRhcjl3WUw0VzkxbktqbkJWUk0yT2hpcDEyb1cxcDVL?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-
 ### [CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-market-shaper-inaugural-gartnerr-emerging)
 2026-12-09 · CrowdStrike IR News · CrowdStrike
 
 > We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver...
 
 We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver stronger AI security and safety outcomes AUSTIN, Texas --(BUSINESS WIRE)--Dec.
+
+### [WWT opens new Singapore office, expands Singapore Technology Centre and ramps up digital hires](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGw1QU0yT3JfSXc3bEQ1T1E0c1ZQWnVlaVdRWG9Ddk9oc2JjYkxWYTlDekY0SU43SlJJRGhGNmxzc2I4RmFJRUtiZTlwellrYS1pM3RRUUlyRmpVbnJnX2pUR0J5cDR3YXBhbk9zLW8zc3lsR01xa0ZYY3lWNmZKNkxqb2lWZ05fcUQ4YkQ3UGZvdTdtdjhIYjA1QjlNcnBwZE8tRHdBTkNrY0tsbWc5NmVPZThzQXJBeGpQeEZ1NndiX0xQZ2paNU5tMlBtczQ?oc=5)
+2026-12-09 · Google News: WWT · WWT
 
 ### [Fortinet to Host OT Security Deep Dive Webcast for Investors](https://investor.fortinet.com/news-releases/news-release-details/fortinet-host-ot-security-deep-dive-webcast-investors)
 2026-12-08 · Fortinet IR News · Fortinet
@@ -3117,9 +3172,6 @@ Read More HERE.
 
 CrowdStrike ranked highest in Growth and Innovation among all vendors, defining the new era of endpoint security: securing AI agents where they execute AUSTIN, Texas --(BUSINESS WIRE)--Dec. 3, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it has been named the Visionary Leader in the Frost
 
-### [Booz Allen Hamilton Holding (BAH) Q4 2026 Earnings Call Transcript](https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQnp1RE5GTWx2ZzhnSFRwaWpkTHd5OWZMLUI1UHBCSC00SW51QnFaX253eHBUcFRYeEY3ZmoxbExJR3lkbWMwenlkT3F6dXlyOXd3M0tyYk94WjMxalNoc3hnYUczMnFfcDZadlBFMkdrdG8?oc=5)
-2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-
 ### [Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security)
 2026-12-03 · Proofpoint Blog · Proofpoint
 
@@ -3423,13 +3475,6 @@ New cloud-delivered AI security, application threat detection, and native AWS co
 ### [World Wide Technology expands Mizzou partnership](https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHZRWmUzUjJvTm1xZktZRmpwN3IwSUU4d2ZISWQ2TWxEMnJXZVByVzFVMnRQLWk0QzNCSm50elJScE5UTGY2RFZSeTZ1d3RYdFQ3ek8yQ2JRRzN3M2VDbkxEak42RGZuTjZVeXAwMnNER1NNRklnM20wdTRhekZBSjhQem55ZlMwTzRHc001cw?oc=5)
 2026-11-28 · Google News: WWT · WWT
 
-### [Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks](https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks)
-2026-11-27 · Dark Reading
-
-> The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and...
-
-The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.
-
 ### [Google Cloud Requires AI Agents to Access Workspace Through Approved Methods](https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/)
 2026-11-26 · Infosecurity Magazine
 
@@ -3515,23 +3560,6 @@ Over the next 12 months, as Agentic Operations move from sandbox pilots into liv
 
 ### [Global Private Equity Operating Partner and Value Creation Study](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5)
 2026-11-25 · Google News: EY · Microsoft Security
-
-### [States Sue SpaceX Over Grok Deepfakes](https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/)
-2026-11-23 · Wired Security
-
-> SpaceX acquired xAI, the Musk startup and parent company of X Corp
-
-The attorneys general of Oregon and Virginia are suing Elon Musk’s SpaceX, alleging that the company violated consumer protection laws by lying to users about both the safety of its generative AI tools and how seriously the company took stopping child sexual abuse material (CSAM) and nonconsensual intimate imagery (NCII) from proliferating on its platforms. The suits follow a slew of other lawsuits against Musk’s companies around similar issues, including from the city of Baltimore and teens in Tennessee.
-
-The attorneys general are each filing their own complaints in their respective state courts—Virginia in the circuit court for the city of Richmond, and Oregon in Multnomah County circuit court. Both suits name SpaceX and X Corp., the SpaceX subsidiary responsible for the social media platform X. SpaceX acquired xAI, the Musk startup and parent company of X Corp., in February. In doing so it also took ownership of Grok, which is at the center of the allegations in the suit.
-
-Last winter, the Grok chatbot made headlines after users on X started prompting it en masse to generate sexualized photos of women and minors. Even more disturbing AI-generated videos were later found on Grok’s website, including those showing female celebrities engaging in sexual activities.
-
-The states allege that Grok’s creators ignored industry safety standards and intentionally implemented weak safeguards in an attempt to entice more people to use its “lagging product.” In all, as Virginia alleged in its complaint, the defendants saw “a market opportunity for more profits” in the generation of sexualized images of real people, including children, and “intentionally released a product that inundated their platforms with CSAM.”
-
-For example, the states say that Grok wasn’t subjected to enough third-party evaluations before releasing new models, and that Grok’s safety prompts included instructions to “assume good intent” and that the terms “teenage” and “girl” do “not necessarily imply underage.” They also allege that tens of thousands of reports were submitted without key information from xAI to the National Center for Missing and Exploited Children’s CyberTipline, preventing the Center from being able to act on them 90 percent of the time.
-
-In the complaints, the states say that Musk leaned into Grok’s “spicy mode” as a way to differentiate the model from its competitors and that this worked. They note, for example, that during the same time period that Grok’s ability to “undress” people was sparking international outrage, Musk posted about how Grok was “hitting #1 on the App Store in one country after another!” and discussing the chatbot’s “heavy usage growth.”
 
 ### [SFCTECH: Revenue and profit increased year over year as WWT led segment results and the IPO closed](https://news.google.com/rss/articles/CBMijAJBVV95cUxPazhKejJBMXdEbTNXSGx6V1pmR2Z2eThmQnBNLXlMcWpyR3ZPMjl2c2tSOV9xOHIxY2xQbzFGUnJjTHBmUzh2c2hRS0tzTG1BWmxFZWc5ak9QOTR2WXYxWTVKd0RPTTdwa3ZSRFBvT0oyMkkzNXFXa2lJMWFobTVnMF9Ga2lMbl91QzV3RFhQQVMxWDZpRGtXMWVEd2dST1daTXotcGRXeVI3dC1BenlCUWFGd3F4Y1hLWXdwNko3RjUyN1pQemxiUHN4Zld5MlBPYURWT1JKSnBlNVVIWE9SUjFnQXZ0Vlp3a2VqdFV1YWpmYmxOdXdOQkotYUxqNTBMZDFPRFduc18xLXU4?oc=5)
 2026-11-23 · Google News: WWT · WWT
@@ -3660,6 +3688,9 @@ As with my previous research into VirtualBox’s process hardening on Windows I 
 
 Unfortunately the behavior made me assume that it wouldn’t meet MSRC’s security servicing criteria and so the vulnerability wasn’t initially reported. While the criteria are useful, in cases like this where the expected behavior is unclear it can mean a real issue might not get reported. I’d like to thank the .NET team for getting a fix out so quickly.
 
+### [The promises and challenges of space-based data centers.](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sUzJoUVlzN042WUJwRW5IYmFscGhjeENpUl9sN2NJX1gtdmNQOFlfYUtZaUVFVVlORlVaLWZ3SFVtOGM4Zjhhc21RV3FpeXFLWmYyRmMzVEVINmg5U01JRk55S21HNTRwTTRuVw?oc=5)
+2026-11-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+
 ### [Palo Alto Networks to Present at Upcoming Investor Event](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-present-upcoming-investor-event-14)
 2026-11-20 · Palo Alto IR News · Palo Alto Networks
 
@@ -3727,9 +3758,6 @@ The shares are expected to begin trading on the Nasdaq Global Select Market on N
 A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.
 
 Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.
-
-### [What Research Solutions (RSSS) Said on Its Q1 Earnings Call](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcThGLUxhT2k5VEF5dlZ1NmxsenhtWHBPV2VUVjVoaHFQZ2J2YWtwWEd1UC0zRmZ6eFU1ZjBtTUxXOUJYTWxJT1RrRmlVbl9OVk9sVjZEcl80TFhhNGYtODFGNi1DVnFBSVZKVEtBaW9wYkxJZVk4eEhLdThOc2tnbjRjMTlfSjVvN2hLUHdaakZvRlJZOTQxTjBMcENXU0VxaWU1R0pCYThmaDZCd0VsTFUyelZrZHlXcEE?oc=5)
-2026-11-17 · Google News: NCC Group · NCC Group
 
 ### [LVMH’s Media Division announces strategic partnership with OpenAI](https://openai.com/index/lvmh-media-division-partnership)
 2026-11-16 · OpenAI Blog

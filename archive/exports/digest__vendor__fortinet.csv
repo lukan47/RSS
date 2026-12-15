@@ -1,4 +1,73 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+cda4edf3eaa7,cda4edf3eaa7,2026-12-14 16:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Threat Intelligence; Identity Security Posture Management; File Security; Vulnerability Management,Article,Strengthening Threat-Informed Defense with MITRE ATT&CK and ATLAS,https://feeds.fortinet.com/~/976803398/0/fortinet/blogs~Strengthening-ThreatInformed-Defense-with-MITRE-ATTCK-and-ATLAS,"This behavioral approach helps defenders identify visibility gaps, evaluate detection coverage across the attack lifecycle, and prioritize mitigations based on observed...","Cybercriminals don’t wait for the next patch, and perimeter defenses alone can’t keep pace. As threats move at machine speed, reactive blocking and static controls provide limited protection. To get ahead, security teams must look beyond tracking vulnerabilities and understand adversary behavior. MITRE ATT&CK and MITRE ATLAS offer a shared framework for making that shift.
+
+The Core Mechanics: How MITRE ATT&CK Operates
+
+MITRE ATT&CK is a widely used framework for understanding and categorizing adversary behavior. It complements cyberthreat intelligence (CTI) feeds containing indicators of compromise (IOCs) with a globally accessible knowledge base of adversary tactics and techniques based on real-world observations.
+
+The framework describes adversary behavior through:
+
+Tactics: Represent an adversary’s goal or tactical objective, such as initial access, execution, persistence, or exfiltration
+
+Techniques: Describe how an adversary achieves a tactical objective, such as phishing or valid accounts
+
+Sub-techniques: Provide further detail on specific implementations of a technique, such as spear-phishing attachments or links
+
+Procedures: Document how threat actors implement techniques in practice, including the tools, scripts, and commands they use
+
+By mapping telemetry and security alerts to the ATT&CK matrix, security teams can move beyond identifying a specific malicious file hash to assessing their ability to detect and disrupt adversary behavior across the attack lifecycle, from initial compromise through privilege escalation to exfiltration. This behavioral approach helps defenders identify visibility gaps, evaluate detection coverage across the attack lifecycle, and prioritize mitigations based on observed adversary activity.
+
+Adding Agile Releases to the Biannual Cadence
+
+For years, the cybersecurity community relied on a predictable, twice-yearly cycle for major ATT&CK updates. While structured, this schedule could leave a gap between emerging threat activity and its formal inclusion in the framework.
+
+To help close that gap, MITRE introduced agile releases. The August 2026 v19.2 update was ATT&CK’s first agile release. This narrower model allows targeted updates to Groups, Software, and Campaigns between standard releases when significant threat activity emerges. Released on August 6, 2026, v19.2 added focused threat intelligence ahead of the October v20 release. Agile releases complement the major release cycle, helping defenders incorporate new adversary intelligence sooner.
+
+The October 2026 v20 release
+
+MITRE launched ATT&CK version 20 on October 13, 2026, delivering updates across the Enterprise, Mobile, and Industrial Control Systems (ICS) matrices.
+
+Key additions include:
+
+Anti-Automation Evasion: Coverage of how adversaries evade or complete automation checks, including CAPTCHA challenges
+
+Direct and Indirect Prompt Injection: Techniques that describe how adversaries manipulate AI-enabled applications and agents using malicious instructions
+
+Updated Campaign and Group Coverage: New and updated entries documenting adversary activity, including campaigns targeting U.S. water utilities and an AI-assisted breach of Mexican government infrastructure
+
+These additions expand ATT&CK’s coverage of both conventional intrusions and AI-enabled threats.
+
+Tracking Real-World Adversaries: ShinyHunters and TeamPCP
+
+The practical value of ATT&CK’s agile release cycle is evident in how it captures active threat groups and their tools. Recent additions spotlight credential theft, identity token abuse, and software supply chain compromises.
+
+Prominent groups and software added in the August update include:
+
+ShinyHunters: A cybercriminal collective known for stealing credentials and personally identifiable information for resale or extortion, with activity involving cloud services and enterprise applications
+
+TeamPCP: A financially motivated threat group targeting cloud and developer environments, including continuous integration and continuous delivery (CI/CD) workflows (Its TeamPCP Cloud Stealer payload was used in March 2026 during a cascading software supply chain campaign to harvest credentials from developer, cloud, and container environments.)
+
+Kali365: A Phishing-as-a-Service kit that uses targeted lures and device authorization flows to steal OAuth tokens and session cookies, enabling account takeover.
+
+Mapping threat actor behaviors and software capabilities to ATT&CK gives defenders intelligence they can use to develop and refine detections.
+
+Decoding MITRE ATLAS: A Behavioral Taxonomy for AI Systems
+
+MITRE ATT&CK covers enterprise infrastructure, cloud environments, endpoints, and a growing range of AI-related behaviors. As AI adoption accelerates, specialized coverage is also needed. MITRE ATLAS—short for Adversarial Threat Landscape for Artificial-Intelligence Systems—provides a complementary knowledge base for understanding threats to machine learning models, large language models, and AI agents.
+
+ATLAS organizes adversarial behaviors across the AI lifecycle into tactics and techniques. It maps the progression of threat actors from reconnaissance and resource development to model access, attack staging, and exfiltration. In addition to conventional software vulnerabilities, it addresses how attackers target the ways AI models learn, process inputs, and generate outputs or trigger automated actions.
+
+Threats documented in ATLAS include prompt injection, data poisoning, model extraction, and adversarial inputs. Direct and indirect prompt injection can cause a model to follow malicious instructions or take unauthorized actions. Data poisoning can compromise training data, influencing model behavior. Model extraction can enable an attacker to replicate a model’s functionality, while inversion attacks can expose sensitive information from the model’s training data. These distinctions help defenders understand attack mechanisms and select appropriate safeguards.
+
+Using ATLAS alongside ATT&CK helps organizations connect visibility across conventional IT assets and AI workloads. A single campaign may include behaviors described in both frameworks. For instance, initial access might begin with phishing mapped in ATT&CK, then move on to AI agent manipulation or poisoning data used by a retrieval-augmented generation (RAG) system. Security operations centers can use both taxonomies to guide detection engineering, investigations, and testing across these connected environments.
+
+Putting Threat-Informed Defense into Practice
+
+Operationalizing MITRE ATT&CK and MITRE ATLAS requires more than a one-time assessment. Security teams need a sustained, threat-informed approach that uses real-world adversary intelligence to guide security priorities. Embedding telemetry mapping into daily triage and regularly conducting adversary emulation exercises help teams assess whether their defenses can detect and disrupt relevant threats.
+
+For executive leaders, a shared behavioral vocabulary can also help bridge operational silos. When network, security operations, and AI teams share a common understanding of adversary behavior, they can coordinate investigations and remediation more effectively. Pairing these frameworks with actionable intelligence strengthens protection across traditional infrastructure and emerging AI environments.
+
+To learn more, download Mastering Modern Threats with MITRE ATT&CK, ATLAS, and Fortinet. For additional context, explore the 2026 Fortinet Global Threat Landscape Report and the FortiGuard Labs Cybersecurity Predictions for 2027 report."
 4920206bc69b,ef3fd1ed27a9,2026-12-10 21:05 UTC,Vulnerabilities & Patching,Fortinet,CSO Online,Vulnerability Management,Article,Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack,https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html,"Fortinet is warning customers that a critical flaw in its FortiManager and FortiAnalyzer is being exploited by unauthenticated attackers, allowing them to execute code or...","Fortinet is warning customers that a critical flaw in its FortiManager and FortiAnalyzer is being exploited by unauthenticated attackers, allowing them to execute code or commands via a crafted HTTP or HTTPS request.
 
 Tracked as CVE-2026-147577, the improper authentication vulnerability is rated 9.6 in severity. It affects FortiManager and FortiManager Cloud versions 7.6.8 and 8.0.1 through 8.0.2, and FortiAnalyzer and FortiAnalyzer Cloud versions 7.6.8 and 8.0.1 through 8.0.2.
@@ -96,7 +165,7 @@ A phishing attempt illustrates how these services work together. DNS filtering c
 The NGFW Service Bundle also provides post-transfer sandboxing, analyzing suspicious files after they’re transferred to help identify previously unknown malware. Antispam, video filtering, and malicious certificate detection help address other risks in email and web traffic. The bundle also includes 24x7 FortiCare Premium support.
 
 Bundling these services lets teams manage multiple protections through their existing firewall policies. For example, they can filter employee traffic with web and DNS controls while using intrusion prevention to help protect the applications employees depend on."
-55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
 
 In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 
@@ -147,7 +216,7 @@ EXE
 DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b"
-d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
 
 In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 
@@ -622,49 +691,6 @@ Start with the Level You Need
 Sovereignty comes down to choices about where security operates, who controls it, and how that control is demonstrated. These choices evolve as regulations, business needs, and geopolitical conditions change. Fortinet combines flexible deployment, local data control, and integrated security operations to help organizations meet today’s requirements and adapt over time.
 
 Start by identifying which systems require data residency, local operational control, or complete isolation. You can then work with Fortinet experts to align your security architecture with each environment’s sovereignty requirements."
-989d704faca3,989d704faca3,2026-12-03 19:00 UTC,"Policy, Legal & Compliance",Fortinet,Fortinet Blog,AI Security; Vulnerability Management,Article,NSA’s Advisory to Transition Immediately to Post-Quantum Cryptography: What You Need to Know,https://feeds.fortinet.com/~/975925493/0/fortinet/blogs~NSAs-Advisory-to-Transition-Immediately-to-PostQuantum-Cryptography-What-You-Need-to-Know,"(Spoiler: Absolutely Not) The week started, somewhat unhelpfully, with the publication of Anthropic research papers that identified novel approaches for attacking the...","When I published my Fortinet 2026 CISO predictions, I expected that more organizations would make the transition to post-quantum cryptography (PQC) a priority. Instead, as I noted in my 2027 CISO predictions, more immediate demands pushed that work to the back burner. More recently, advances in AI and quantum computing have given CISOs more reasons to move it up on their lists of priorities.
-
-In the 2027 look-ahead, I also predicted that Frontier AI would uncover weaknesses in cryptography. Less than a week after I wrote on this topic, Anthropic’s latest research offered an early example of how AI could change what researchers know about the security of some algorithms. Two days after those findings became public, the National Security Agency (NSA) published new guidance recommending immediate actions to push toward PQC.
-
-Some of the reactions have made it sound like the “sky is falling” and that we all have yet another cyber apocalypse to deal with. Let’s look Anthropic’s recent announcements and the NSA document and assess what should be prioritized.
-
-Did the Research Break PQC? (Spoiler: Absolutely Not)
-
-The week started, somewhat unhelpfully, with the publication of Anthropic research papers that identified novel approaches for attacking the foundational mathematics behind two of the leading PQC standards, ML-KEM and ML-DSA.
-
-The lattices behind ML-KEM and ML-DSA are called module lattices. They have some extra algebraic structures baked in, which makes the cryptography run faster. When it comes to security, two settings matter most: the module rank and the ring degree. The ring degree sets how big each structured piece is. The module rank sets how many of those pieces the scheme uses. Turning up the ring degree speeds things up, but it also adds more structure that an attacker might be able to take advantage of. Until now, the best-known attacks suggested it didn't much matter which one you increased. Raising either one made the problem harder by about the same amount.
-
-The research from Anthropic changes that. It describes a quantum algorithm whose cost grows much more slowly than any attack we knew of before as the ring degree goes up. However, even with this new algorithm, the quantum computational resources needed to exploit this are far beyond anything available today or likely in our lifetimes. This is interesting research that has uncovered a previously unknown relationship. However, there is no practical attack possible at this time.
-
-The timing of this finding is problematic because it suggests there may be a risk to migrating to PQC. This may discourage organizations from undertaking the transition process, which is absolutely necessary and must continue. Additionally, the initial hype, followed by news that this was of limited concern, can create a “boy who cried wolf” effect, eroding credibility and creating alarm fatigue.
-
-What the NSA Advisory Means for Enterprises
-
-These unnecessary concerns about PQC and alarm fatigue are important points, especially given that two days later, on December 2, the NSA warned of the risks to classical cryptography, which do require our attention.
-
-The NSA urged owners, operators, and vendors of National Security Systems to transition to PQC immediately. The advisory is directed at National Security Systems, which have specific requirements under the agency’s Commercial National Security Algorithm Suite 2.0. This was followed by similar broader guidance from the Cybersecurity Infrastructure Security Agency (CISA) and the Office of the National Cyber Director (ONCD).
-
-Since the NSA, CISA, ONCD, and the UK’s National Cyber Security Centre (NCSC) all say to sit up and take note, as an industry, we all should take note. But specifically, what should we take away from the NSA advisory?
-
-Already known weaker cryptography (DSA, 256-bit elliptic curves) and DH IKE groups 22-24, appear to be either broken or substantially weakened.
-
-If you are using existing recommended suites from Commercial National Security Algorithm Suite 1.0 or 2.0, the risk is low.
-
-ML-DSA and ML-KEM are still safe, and we need to move to them much more quickly than we had planned.
-
-Do we need to panic? As Ollie Whitehouse, Chief Technology Officer at the NCSC, stated, “Imagine having to touch … every piece of software that communicates over the internet in some guise or other. That will give you a sense of the enormity of what this will undertake,” but also that “70% of UK internet traffic was already protected” and “people should not worry about their bank account security.”
-
-Even if you don’t operate a National Security System, as an enterprise handling any form of sensitive information or systems, it’s worth sitting up and taking note.
-
-Find where you rely on classical public-key cryptography: Start with the algorithms you use for key establishment and digital signatures. Give early attention to systems that protect long-lived sensitive data and to firmware signing and hardware roots of trust that may be difficult to update.
-
-Keep moving toward post-quantum standards: The published research didn’t demonstrate a practical attack against ML-KEM or ML-DSA as standardized today. Keep planning for ML-KEM where you need quantum-resistant key establishment and ML-DSA where you need quantum-resistant signatures, in line with the requirements that apply to your systems.
-
-There’s a lot of work to do. We’ve known this transition was coming for some time, and we can start with a connection we already understand. If you’re a Fortinet customer, one option is to pilot post-quantum key establishment on a site-to-site IPsec VPN. FortiOS added support for PQC in IPsec key exchange in version 7.6.1, which became available in November 2024.
-
-What Now? How to Start the Transition Process
-
-In my earlier piece on what CISOs need to know about quantum computing, I recommended mapping where you use cryptography, talking to suppliers early, and briefing your board on the risk. To reemphasize, with the world’s largest security agencies sounding the alarm, it’s time to start your transition ASAP with the following steps. If the world’s largest security agencies are sounding the alarm, listen."
 8c51f5c42365,8c51f5c42365,2026-12-02 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Fortinet and Crime Stoppers International Expand Partnership to Help Keep Students Safe Online Worldwide,https://investor.fortinet.com/news-releases/news-release-details/fortinet-and-crime-stoppers-international-expand-partnership,Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and...,"Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and secondary schools worldwide SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a"
 2d5dde80d18e,2d5dde80d18e,2026-11-30 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Cloud Risk Management; AI Security,Article,Fortinet Advances AI and Cloud Security at AWS re:Invent 2026,https://investor.fortinet.com/news-releases/news-release-details/fortinet-advances-ai-and-cloud-security-aws-reinvent-2026,"New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif","New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking"
 bb99afc1453e,aaf123dbc47b,2026-11-24 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Vulnerability Management; Identity Security Posture Management; Data Security Posture Management,Article,"Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers,"Attackers Can Target the Real Checkout, Too FortiGuard Labs also found underground listings offering access to existing online stores","A Missed Delivery May Lead to a Fake Payment Page

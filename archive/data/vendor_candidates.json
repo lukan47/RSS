@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:01:59.078892+00:00",
+ "generated": "2026-12-15T01:27:19.345868+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -2218,6 +2218,27 @@
      "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
      "source": "Microsoft Official Blog",
      "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "RSA ID Plus Sovereign",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "articles": [
+    {
+     "title": "RSA ID Plus Sovereign brings passwordless authentication to air-gapped networks",
+     "link": "https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/",
+     "source": "Help Net Security",
+     "date": "2026-12-14T14:32:29+00:00"
     }
    ]
   },
