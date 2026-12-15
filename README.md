@@ -12,7 +12,7 @@ A GitHub Actions-powered cybersecurity news aggregator. It fetches articles from
 - Pulls from security news, government advisories, threat intel and vendor blogs (full list below)
 - Dashboard shows the last 30 days, newest first, with one row per **category** or one row per **vendor** (the *Rows by* switch) — rows are only shown when there is news
 - One stored entry per article URL. Articles that cover the same story are all kept and grouped into a story (see *Stories* below); nothing is dropped for being similar
-- **Categories and vendors are separate.** Every article has one category (what it is about: Vulnerabilities & Patching, Attacks / Breaches / Threat Intel, Business & Industry News, Policy / Legal / Compliance, Product & Roadmap) and one vendor (who it is about, if a tracked vendor is named). Both come from keyword rules on the title; see *Categories & Vendors* below
+- **Categories and vendors are separate.** Every article has one category (what it is about: Vulnerabilities & Patching, Pricing & Licensing, Attacks / Breaches / Threat Intel, Business & Industry News, Policy / Legal / Compliance, Product & Roadmap) and one vendor (who it is about, if a tracked vendor is named). Both come from keyword rules on the title; see *Categories & Vendors* below
 - **Trending this week** — a carousel above the rows shows the stories covered by the most distinct sources in the last 7 days, three at a time (arrows, dots, or automatic rotation that pauses on hover). *View coverage* lists every article in the story, and can export the whole story as JSON or CSV (optionally with the saved full text)
 - **Same-topic grouping** — articles about the same event form a *story*. A *Group same topic* button on the dashboard shows one card per story in each row with a *+N related* badge (click it to see the whole story); turning it off shows every article. The all-articles page has a *Topics* view with search, sort (most covered / newest) and an "only topics with 2+ articles" option. Nothing is deleted — grouping only changes what is shown
 - **Historical baseline** — the *Baseline* view on the all-articles page compares the last 7, 14 or 30 days with the daily average of the previous 4, 8 or 12 weeks, per category, vendor or module, and recalculates against the newest article every time the page loads. Each row shows the count, the expected count, the change, a 12-week sparkline and a status (Spike: 50%+ above baseline and 2+ standard deviations; Up: 25%+ and 1+; Down; New; Normal). Feeds that were not yet collected during the baseline period and weeks with no collection are left out, and the page says so. Click a row to see its articles; the export buttons export the table
@@ -25,11 +25,17 @@ A GitHub Actions-powered cybersecurity news aggregator. It fetches articles from
 - **Module tagging** — each article is tagged with one or more security module types by keyword rules (no AI), shown on cards and usable as a filter
 - **Professional Services (PS)** — a module (not a category: an article can be *Business & Industry News* and also about professional services). It is tagged on terms such as *professional services*, *services retainer*, *incident response retainer*, *service units*, *services credits*, *partner delivery program*, *partner-led*, *guided onboarding* and *health check*. The weaker terms (*partner-led*, *guided onboarding*, *quick start*, *health check*) only count when the article names one of the PS watch-list companies (`PS_VENDORS` in the script: LevelBlue, Optiv, GuidePoint Security, WWT, Accenture, Deloitte, PwC, EY, KPMG, McKinsey, BCG Platinion, NCC Group, Kudelski Security, Booz Allen Hamilton, Echelon Cyber, Macnica and the product vendors with partner services programs). Broad corporate feeds (McKinsey Insights, IBM Newsroom) are filtered to security items by `FEED_FILTERS`
 - **Google News searches** — for the Professional Services companies that publish no usable feed (Optiv, WWT, Trellix, SonicWall, Accenture, Deloitte, PwC, EY, KPMG, BCG Platinion, Booz Allen, Kudelski Security, NCC Group) the script reads a Google News search for the company, newest 25 items per search. These are not official feeds: the headline's "- Publisher" suffix is removed, the link is Google's redirect (so no full text is fetched), and they are left out of the *Trending* carousel because they repeat articles other feeds already carry
-- **All-articles page** — every article ever collected, newest first, filterable by period, category, vendor, module, source and text; exports the filtered list as JSON or CSV
+- **All-articles page** — every article ever collected, newest first, filterable by period, category, vendor, module, source, evidence and text; exports the filtered list as JSON, CSV or Markdown
+- **Cards or Table layout** — the dashboard and the all-articles page can show articles as cards (grouped by day) or as a table with one row per article (date, source, article, category, vendor, modules). The choice is remembered in your browser and can be set in a link with `layout=table`
+- **Left menu** — every page has the same menu: Dashboard, All articles, Source health and Vendors to watch, plus the theme switch
+- **Dark and Daylight themes** — the button at the bottom of the left menu switches between the dark theme (default) and a light *Daylight* theme on every page. The choice is remembered in your browser (`ciTheme`) and applied before the page paints, so there is no flash
+- **Vendors to watch** — `archive/data/vendors.html` lists companies that article titles show raising money, coming out of stealth, being acquired or launching products but that are not in the tracked-vendor list yet, ranked by signal strength and number of articles (data in `archive/data/vendor_candidates.json`, rebuilt every run). *Copy VENDORS entry* puts a ready-made `"Name": ["name"],` line on the clipboard to paste into `VENDORS` in the script; nothing is saved by the button
+- **Evidence badges** — small labels under each article that say where the record came from and how much of it was captured (see *Evidence badges* below). They are not a verdict on whether the article is true
 - **Details popup** — a *Details* button on every card opens the article's details with an *Open article* button and a one-article JSON/CSV export. All of an article's tags are shown as chips: its category, its vendor, every module, and *Podcast* / *Transcript available* where they apply
 - **Podcasts** — episodes carry a microphone icon on cards and a *Podcast* tag, can be filtered on the all-articles page (*Type*), and have a `podcast` field in JSON exports and a `Type` column in CSV exports. Where a transcript is published (feed transcript tag, or the show's own transcript page: SANS Stormcast, CyberWire, Security Now, Smashing Security), it is saved as the episode's text and the card's summary snippet and module tags are taken from it
 - **Exports are generated in the browser** when you click a button in the popup or on the all-articles page; nothing is saved per click (the `archive/exports/` files are written on every scheduled run)
-- **Full article text** is saved for export only (never shown on the dashboard) and can be included in any export
+- **Markdown export** — *MD* on the all-articles page downloads the filtered list grouped by category. By default each article has a heading, its date · source · vendor, an evidence line, the summary and the saved full text; tick *Compact .md (no full text)* for one short line per article, which uses far fewer tokens when pasting into an LLM. The scheduled run also writes `archive/exports/digest.md` and one `digest__category__*.md` per category
+- **Full article text** is saved for export only (never shown on the dashboard) and can be included in any export. Only real web pages are saved: video, audio, image, PDF and zip responses and anything that decodes as binary are rejected ("not a web page"), and article summaries are stored as plain text
 - Search box (press `/`), category, vendor and module filters and a history dropdown of previous digests (last 30 runs)
 - Updates automatically three times a day, at about **6 AM, 2 PM and 10 PM PHT**, via GitHub Actions
 - Email notification via Gmail on each update
@@ -68,17 +74,28 @@ Each run also writes `WATCHLIST_FOUND`, `WATCHLIST_COUNT`, `WATCHLIST_TEXT` and 
 |---|---|
 | `index.html` | The current dashboard (last 30 days) |
 | `archive/<date>.html` | A snapshot of each past dashboard |
-| `archive/data/articles.json` | Every article ever collected: ID, story ID, title, link, source, date, category, vendor, modules, summary, `podcast` / `transcript` flags |
+| `archive/data/articles.json` | Every article ever collected: ID, story ID, title, link, source, date, category, vendor, modules, summary, `podcast` / `transcript` flags, and the evidence fields `tx` (text status), `st` (source type) and `ns` (number of sources in the story) |
 | `archive/data/fulltext/YYYY-MM.json` | Saved article text, one file per month, keyed by article ID |
 | `archive/data/explorer.html` | The all-articles page (built from `explorer_template.html`) |
 | `archive/data/sources.html`, `source_health.json` | The source-health page (from `sources_template.html`) and its data |
 | `archive/data/movers.json` | The groups shown in the dashboard's movers strip |
+| `archive/data/vendors.html`, `vendor_candidates.json` | The Vendors to watch page (from `vendors_template.html`) and its data |
 | `watchlist.json` | Vendors and keywords to watch (edited by hand) |
-| `archive/exports/` | `digest.json` / `digest.csv` (last 30 days) and one file pair per category (`digest__category__*`) and per vendor (`digest__vendor__*`) |
+| `archive/exports/` | `digest.json` / `digest.csv` / `digest.md` (last 30 days), one JSON/CSV pair per category (`digest__category__*`) and per vendor (`digest__vendor__*`), and one Markdown file per category |
 
 **Article IDs.** Every article has a stable 12-character ID (the first 12 hex characters of a SHA-256 of its cleaned-up URL: no scheme, `www.`, `#fragment`, `utm_*`/`fbclid`/`gclid` tracking parameters or trailing slash). The same URL always produces the same ID, so nothing has to be stored to keep IDs stable. The ID is the first field in every JSON export and the first column in every CSV export. The Details popup shows it and has a *Copy link* button; opening `archive/data/explorer.html#<id>` jumps straight to that article, and the all-articles search also matches IDs. If a publisher moves an article to a different URL it is treated as a new article.
 
 **Stories.** Every article also carries a `story` ID (the ID of the story's earliest article); it is the second field/column in exports. Two articles join the same story when they were published within 7 days of each other and share a CVE ID, a coined name (e.g. `PHP2Shell`, `FortiBleed`), or enough distinctive title words. Podcasts, weekly roundups and templated advisory feeds (Exploit-DB, CISA, ZDI) only join a story through a shared CVE ID, and a gap of more than 4 days starts a new story. The trending score is 2 per distinct source, +3 if the coverage mentions active exploitation or a zero-day, +2 if the newest article is under 48 hours old (+1 under 96 hours), and a small bonus per article; a story needs at least 3 sources in the last 7 days to qualify. The rules are in `assign_stories` and `trending_stories` in `daily_cybersecurity_digest.py`.
+
+**Evidence badges.** Computed on every run from data the script already has; nothing is looked up online.
+
+| Badge | Meaning | How it is decided |
+|---|---|---|
+| First-party / Press / Aggregator | Who published the record | A feed listed in `FIRST_PARTY_FEEDS` (vendor newsrooms, government advisories, original research) is first-party; every `Google News: …` feed is an aggregator; any other feed is press. Edit the list in the script to reclassify a feed |
+| *N sources* / Single source / Aggregator only | How many different feeds cover the story | Distinct feeds in the article's story, not counting Google News searches. 2 or more shows as *N sources*; *Aggregator only* means the only coverage is a Google News result. *Single source* is shown as a plain label because most stories are covered by one feed |
+| Full text saved / Excerpt only / No text saved | How much of the article was captured | From how the saved text was obtained: a page, browser, feed or transcript copy is full; a feed excerpt or backup import is partial; nothing saved is none |
+
+The *Evidence* filter on the all-articles page (`evidence=` in a link) offers *First-party source*, *2+ sources*, *Single source*, *Needs checking* (single source and not full text) and *Excerpt only or no text*. The same three labels appear in the Details popup, in the JSON (`source_type`, `sources_in_story`, `text_status`), CSV (three columns at the end), Markdown (a suffix such as `first-party · 2 sources · full text` plus a legend line) and weekly briefing exports. A badge says how well an item is documented, not whether it is accurate: a first-party press release can still be marketing, and a story many feeds repeat can still be wrong.
 
 `articles.json` was first built from the archived dashboards, so history starts at the oldest snapshot and has gaps where no snapshot exists. Article text is downloaded from each article page (or taken from the feed when it carries the full article); sites that block automated requests will have no saved text.
 
@@ -373,7 +390,7 @@ Every article is tagged with up to 4 of these (strongest first):
 
 ## Keeping this README accurate
 
-The feed, category and module sections above are generated from the script. After editing `FEEDS`, `CATEGORIES` or `MODULE_TYPES`, run:
+The feed, category and module sections above are generated from the script. After editing `FEEDS`, `CATEGORIES`, `VENDORS` or `MODULE_TYPES`, run:
 
 ```bash
 python update_readme.py
@@ -411,6 +428,8 @@ Set `FULLTEXT_BUDGET_S` (seconds, default 420) to allow longer article-text down
 ### How download failures are counted
 
 Each failed download is recorded with its reason (`archive/data/fulltext/*.json`, field `error`). Hard failures (403, empty page, SSL certificate errors) use up one of an article's 3 attempts. Temporary ones (timeouts, 5xx, rate limits) are retried after a short pause and counted separately, so a slow site does not use up an article's attempts.
+
+A link that turns out to be a video, audio file, image, PDF or zip (or any response that decodes as binary) is recorded as `not a web page` and is not retried. Saved texts that look binary are blanked on the next run, so those articles show *No text saved* instead of garbage.
 
 ### Optional: headless-browser fallback
 
