@@ -1,4 +1,49 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+790ae82ce936,747ae08aa600,2026-12-15 10:03 UTC,Vulnerabilities & Patching,ESET,Security Affairs,Vulnerability Management; Server & Workload Protection,Article,ESET identified a self-spreading worm that exploits the NemesIIS vulnerability,https://securityaffairs.com/205607/hacking/eset-identified-a-self-spreading-worm-that-exploits-the-nemesiis-vulnerability.html,The worm is just one of many threats exploiting the vulnerability,"ESET found a worm that scans the internet for IIS servers and exploits NemesIIS (CVE-2026-142748). Ransomware, miners and AI agents are already using the flaw.
+
+Researchers have disclosed a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw NemesIIS (CVE-2026-142748, CVSS score of 9.8) to break into vulnerable servers. ESET found it. The flaw lets an attacker run code remotely without logging in.
+
+ESET described the worm in a series of posts on X.
+
+“Named NemesIIS Autohunt by its authors, the worm is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers. It supports both attacker-specified targets and automatic victim selection.” reads the first post.
+
+#BREAKING #ESETresearch identified a self-spreading worm that exploits the #NemesIIS vulnerability (CVE-2026-142748). Named NemesIIS Autohunt by its authors, the worm is designed to discover, exploit, and report internet-facing Microsoft IIS / https://t.co/6HgZoweSpJ web servers.… pic.twitter.com/8tC1zlSinZ
+
+— ESET Research (@ESETresearch) December 14, 2026
+
+For automatic targeting, the worm picks countries at random. About 70% of the time it draws from a preferred list of 34 countries, including the US, China, Russia, the UK, France, Germany, the Netherlands, Canada, Australia and Japan. The other 30% of the time it draws from a broader list of 74 countries, such as Vietnam, Thailand, Turkey, Romania, Indonesia, the Philippines, India, Brazil, Mexico and Argentina.
+
+“The worm then downloads the selected country’s IP zone list from the legitimate www.ipdeny[.]com service, randomly selects a /16 block, and exhaustively scans it on ports 80 and 443 using 512 concurrent threads.” Eset states. “It then fingerprints the discovered hosts to identify those running IIS/ASP.NET”
+
+The worm then downloads the selected country's IP zone list from the legitimate www.ipdeny[.]com service, randomly selects a /16 block, and exhaustively scans it on ports 80 and 443 using 512 concurrent threads. It then fingerprints the discovered hosts to identify those running…
+
+— ESET Research (@ESETresearch) December 14, 2026
+
+The worm’s main goal is to download and install additional malware. It retrieves a file called iis.exe from three websites:
+
+i.jiancai008[.]com/sys/iis.exe
+
+i.zhzy999[.]net/sys/iis.exe
+
+x.trustx[.]cc/sys/iis.exe
+
+The worm also uses ftp.jiancai008[.]com and i.jiancai008[.]com as command servers. Infected systems send confirmation messages to x.trustx[.]cc/iispost.php. Security teams can block these domains to help prevent further infections.
+
+“The worm appears to have been written by a Chinese-speaking author, as all progress and status messages are in Simplified Chinese. The payload is a downloader that fetches the next-stage malware.” ESET states.
+
+The worm is just one of many threats exploiting the vulnerability. Previdian has recorded more than 289,100 exploitation attempts, coming from 3,647 attacker IP addresses across 76 countries. Acronis identified at least eight different operations using the same exploit within 48 hours of Microsoft’s security update. Attackers used it to install several types of malware, including Cobalt Strike, tools that steal cloud credentials, and information stealers with remote access capabilities.
+
+Ransomware operators are also exploiting the flaw. Unit 42 documented attacks using NemesIIS to deploy the Mallox ransomware. Attackers created hidden administrator accounts and installed cryptominers.
+
+At least one cluster created a hidden local administrator called “nmsadm” and turned on Remote Desktop Protocol and a WinRM listener. Unit 42 warns that an internet-facing vulnerable host can become an entry point to the rest of the environment. Code runs in the context of the IIS worker process, which can mean data theft, stolen credentials and tokens, lateral movement and privilege escalation, and exposure of partners through servers that hold API keys or integrations.
+
+If you run internet-facing IIS, apply the December 2026 updates and restart the affected systems. Keep your IIS request logs and endpoint security logs, audit your environment for web shells, and rotate credentials wherever you suspect compromise. Patching alone won’t remove a shell that’s already there.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, NemesIIS)",press,36,full
 05ed372e5a56,05ed372e5a56,2026-12-14 12:20 UTC,"Attacks, Breaches & Threat Intel",ESET,CSO Online,Endpoint Security; Network Security; Threat Intelligence; Server & Workload Protection,Article,"New China-linked spyware can outlast reboots, resets, and firmware updates",https://www.csoonline.com/article/4260369/new-china-linked-spyware-can-outlast-reboots-resets-and-firmware-updates.html,"This allows attackers to execute commands, communicate with compromised systems, and move laterally without relying on a disk-resident malware","Google is warning of a suspected China-linked cyber espionage group that has developed malware capable of operating entirely in Windows memory, surviving routine firmware upgrades on network appliances, and stealing information from compromised organizations in stealth.
 
 Dubbed Plume Castle, the threat group has targeted telecommunications, aerospace, and other organizations across North America and Europe, maintaining access to some networks for months, according to a disclosure by Google’s Threat Intelligence Group (GTIG) and Mandiant.

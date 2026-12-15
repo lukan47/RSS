@@ -817,7 +817,6 @@ It also positions you to answer the next time someone in leadership asks whether
 If you're curious about the Bitdefender approach our team developed, you can learn more here:
 
 GravityZone AI Visibility and Control",first-party,1,full
-cd5fbe1bbc69,cd5fbe1bbc69,2026-11-25 08:00 UTC,General Security News,Bitdefender,Google News: WWT,N/A,Article,"In a post-Mythos world, technology partners must sell trust, not boxes",https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0xJZGZHVW9oS2lMa2JsWE1HbUNHZld2WUw3UEY2OFBmeXVzMWNXT2FYcXlTVmVSSW81a0ZxbHVBRW53MFFUc2RpaFZPZFdyRzdWRWt5SFptNkljcEhWNzRtaW5BRDB2bE5kUlItdE53c3NWOTlYaVN6WmpZeUlwNzMxakV2THRIbFYxNlBhQ1M5NFFIaXM3V1Z0Tm9VTVdiSFp2UXRnTG4?oc=5,,,aggregator,0,none
 6f9359ef47f1,6f9359ef47f1,2026-11-24 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security,Article,ZDI-26-1120: (Pwn2Own) LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1120/,Vulnerability Details This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio,"Vulnerability Details
 
 This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability.

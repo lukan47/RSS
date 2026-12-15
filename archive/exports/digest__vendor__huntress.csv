@@ -1,4 +1,322 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+eef5490e28f3,eef5490e28f3,2026-12-14 17:00 UTC,General Security News,Huntress,Huntress Blog,Endpoint Security; Identity Security Posture Management,Article,Mac Endpoint Security: How It Works & Its Limits,https://www.huntress.com/blog/endpoint-security-in-a-macos-world,"That malware is designed to steal the passwords and login credentials your team uses every day, and Apple’s built-in protections only go so far against it","macOS’s endpoint security is how businesses protect their Macs from threats like infostealers and fake installers. Every Mac ships with built-in protections, like Gatekeeper and XProtect, that block a lot of known malware. Security tools built on Apple’s Endpoint Security API can see what’s happening on each Mac, like processes launching or files changing, and stop suspicious activity.
+
+For years, Mac endpoint security sat low on most businesses’ priority lists because attackers focused on Windows. As Macs have become standard work devices, threat actors have shifted their attention to them.
+
+According to one report, trojans and infostealers made up more than half of the Mac malware analyzed in Q3 2026. That malware is designed to steal the passwords and login credentials your team uses every day, and Apple’s built-in protections only go so far against it.
+
+Mac security gets technical fast, especially once you get into Apple's Endpoint Security API. Below, we'll cover how macOS protects itself out of the box, how the ES API lets security tools see what's happening on each Mac, and what most businesses add on top.
+
+What is endpoint security for Mac?
+
+Mac endpoint security refers to the tools and processes businesses use to protect macOS devices from threats like malware and infostealers. A strong setup pairs Apple’s built-in protections with endpoint security tools that monitor activity on each Mac and help your team respond to suspicious activity.
+
+On a Mac, endpoint security means two things: the broader practice of protecting macOS devices, and Apple's Endpoint Security API; the framework security tools use to monitor and respond to activity on the system. This post covers both.
+
+You'll see the term used in two ways. Typically, it means the broader meaning described above. On a Mac, Endpoint Security (capitalized) is also the name of an Apple API that security tools use to see what's happening on the system.
+
+Most modern Mac security tools are built on it, and we’ll walk through how it works further down. Some people call it the Endpoint Security Framework, or ESF, but Apple's documentation simply calls it Endpoint Security, so we'll stick with that, or ES for short (although old habits die hard).
+
+Why Macs need endpoint security now
+
+Many of today’s attacks on macOS are built to look like normal, trustworthy software or advice, which makes them hard to spot.
+
+In a recent AMOS infostealer case the Huntress SOC investigated, a user followed “clean up” steps from what looked like a helpful ChatGPT conversation and unknowingly installed the malware. In another incident, MacSync malware spread through a fake app install guide. Once installed, these threats steal passwords and browser sessions, often tricking a user into entering their Mac login info.
+
+One of the most important things you can do to keep your Macs secure is to keep macOS and your apps up to date. Apple often fixes flaws through security updates, so running an outdated OS leaves you and your users more exposed to exploits.
+
+Still, no update can stop a user from installing malware they think is safe, and most Mac infostealers count on exactly that.
+
+6 security tools built into macOS
+
+Every Mac comes with built-in security tools that make up the first layer of endpoint security on macOS. The table below covers what each one does and where its protection stops.
+
+What it does
+
+Where it stops
+
+1. Gatekeeper + notarization
+
+Checks that apps come from identified developers and are scanned by Apple
+
+Users can still approve malicious apps
+
+2. XProtect + XProtect Remediator
+
+Signature-based malware scanning and cleanup
+
+Mostly relies on known threats
+
+3. System Integrity Protection
+
+Locks down core system files
+
+Doesn’t stop malware in user accounts
+
+4. TCC
+
+Requires user consent before apps access sensitive data
+
+Users can be tricked into granting access
+
+5. FileVault
+
+Full-disk encryption
+
+Only protects a locked or powered-off Mac
+
+6. Background Task Management
+
+Alerts users when new login items or background tasks are added
+
+Alerts are easy to dismiss
+
+How Apple’s Endpoint Security API works
+
+Apple introduced the Endpoint Security (ES) API with macOS Catalina (10.15) in 2019. For most Mac users, it works behind the scenes, letting approved security apps monitor malicious activity and block it when needed. Most macOS antivirus and EDR tools today are built on ES.
+
+Under the hood, ES is a C API that replaced older approaches like kernel extensions, the KAuth KPI, and OpenBSM auditing.
+
+Moving security tools out of the kernel means a buggy or malicious extension has far less power to take down the whole system. Apple also controls access. Developers need a special entitlement that Apple grants on request, and every ES app is code-signed to a specific developer Team ID.
+
+Apple keeps expanding what ES can see. Gatekeeper events arrived in macOS 13 Ventura in 2022, and macOS 15.4 added a TCC event in 2025, so tools can now see changes to an app’s privacy permissions as they happen.
+
+How users approve Endpoint Security tools
+
+ES builds in transparency, so security tools can’t quietly install themselves. Before a tool can start monitoring a Mac, the user has to approve two things:
+
+The system extension. macOS asks the user to allow the app’s system extension, so it’s clear what’s running on the system.
+
+Full Disk Access. Users grant this in System Settings. Without it, the tool can only see part of what’s happening.
+
+Asking every employee to click through these prompts doesn’t scale. IT teams can approve both ahead of time through a managed device management (MDM) tool, so security tools deploy without users needing to do anything.
+
+NOTIFY vs. AUTH events
+
+A security tool uses ES in three basic steps:
+
+Creates an ES client. This is the tool’s connection to the Endpoint Security API.
+
+Subscribes to the events it cares about. These could be processes launching, files opening, or disks being mounted.
+
+Receives and handles those events. The tool ingests each event from ES in the order they occur.
+
+Every event falls into one of two types:
+
+NOTIFY events tell the tool something already happened, like a process starting. The tool can log it, analyze it, or raise an alert, but it can’t stop it.
+
+AUTH events ask the tool for permission first. The tool replies with “allow” or “deny,” which means it can block a suspicious process before it ever runs.
+
+System Extensions also generally persist, so they're immediately executed when the system boots. They don’t need to be manually started or triggered once the machine boots, which can help make your application somewhat of a ‘set it and forget it’ item.
+
+What detection engineers can do with ES data
+
+ES data is also a goldmine for detection engineering. Security teams can write detection rules against ES events in formats like Sigma or NSPredicate, or send the data to a SIEM to analyze alongside the rest of their logs.
+
+There are tools like Apple's ESlogger (see below), ESFPlayground from The Mitten Mac, or Mac Monitor by Brandon Dalton that can print out raw data of Endpoint Security events.
+
+The output is a JSON blob with a pile of information that can be parsed and analyzed. Below, we have an ES_EVENT_TYPE_NOTIFY_EXEC, or exec event, event that occurred when we simply open the Calculator application.
+
+The event::exec::target::executable::path field shows the path of the executable, and event::exec::args shows the arguments it ran with, as an array. Detection rules can check these fields for specific paths or use regex to match very specific cases.
+
+Some of the event types that are most useful for detecting threats include:
+
+Event type
+
+What it captures
+
+ES_EVENT_TYPE_NOTIFY_CREATE
+
+A process creates a file
+
+ES_EVENT_TYPE_NOTIFY_DELETEEXTATTR
+
+A process deletes an extended attribute from a file
+
+ES_EVENT_TYPE_NOTIFY_EXEC
+
+A process executes a program
+
+ES_EVENT_TYPE_NOTIFY_OPEN
+
+A process opens a file
+
+ES_EVENT_TYPE_NOTIFY_MMAP
+
+A process maps a file into memory
+
+ES_EVENT_TYPE_NOTIFY_RENAME
+
+A process renames a file
+
+ES_EVENT_TYPE_NOTIFY_WRITE
+
+A process writes data to a file
+
+Exec events tend to be the most valuable. Shlayer, a long-running Mac trojan, uses OpenSSL to decrypt its payload, so an exec event showing OpenSSL running with decryption arguments is a strong signal worth flagging.
+
+The full list of events is available in es_event_type_t, and each one can be used in whatever way fits your detections.
+
+Where built-in Mac protections fall short
+
+Apple’s built-in tools protect each Mac on its own, but they don’t give your IT team a single view of what’s happening across all of them. XProtect mostly catches malware Apple already knows about, so new variants can spread before it’s updated. macOS also generally trusts the user’s decisions. If someone approves a malicious app or types their password into a fake prompt, it’s treated as a legitimate choice.
+
+Background Task Management flags new startup items but won't evaluate whether they're malicious. And Apple's built-in tools don't give your IT team a central view. Each Mac logs and protects itself independently, with no unified dashboard or cross-device alerting. Closing that gap takes monitoring tools and people ready to act on what they find.
+
+What to look for in a Mac security solution
+
+The right fit depends on how many Macs you manage and how much help your team needs watching alerts. Strong Mac endpoint protection usually comes down to four things:
+
+Feature
+
+What it means
+
+Why it matters
+
+A native macOS agent
+
+Built on Apple’s Endpoint Security API, not older kernel extensions
+
+Runs reliably on current macOS without slowing Macs down
+
+Behavioral and persistence detection
+
+Watches what processes do, like new startup items or unusual commands
+
+Catches threats that don’t match known malware
+
+Works without an MDM
+
+Can be deployed and monitored even without an MDM in place
+
+Keeps lean IT teams from being blocked on tooling they may not have
+
+24/7 SOC or managed response
+
+Security analysts monitor alerts and investigate on your behalf
+
+Useful when your team can't staff coverage after hours or lacks in-house security expertise
+
+Mac endpoint security best practices
+
+Security tools work best on Macs that are already well managed. These habits lower your risk before an attack ever reaches your security team:
+
+Keep macOS and apps updated. Turn on automatic updates or push them through your MDM so no device falls behind on security patches.
+
+Manage every Mac through an MDM. An MDM lets IT enforce security settings and deploy tools to every device from one place.
+
+Turn on FileVault. Encryption keeps data on a lost or stolen Mac unreadable, and your MDM can enforce it and store recovery keys.
+
+Limit software sources to the App Store and notarized apps. Keep Gatekeeper’s default settings in place so unsigned apps can’t open without extra steps.
+
+Train users on fake installers and ClickFix lures. Teach people to download apps only from trusted sources and to be wary of any site or chat that asks them to paste a command into Terminal.
+
+Protect your Mac with Huntress
+
+Apple’s ES API gives security tools a detailed view of what’s happening on a Mac, and strong Mac endpoint security builds on that by enabling people to act when an attack gets through. To get your whole team on the same page, start by clearing up these common macOS security myths.
+
+Huntress Managed EDR for macOS pairs a native Mac agent with a 24/7 SOC that investigates and responds to threats on your behalf. See it in action with a free trial.
+
+FAQ
+
+Does a MacBook have built-in security?
+
+Every Mac ships with tools like Gatekeeper, XProtect, and TCC that check apps and block known malware. They’re a solid first layer, but they don’t watch for suspicious behavior around the clock or respond when something slips through.
+
+Do I need endpoint protection?
+
+If you’re using Macs for work, yes. Apple’s built-in tools are often fine for a personal laptop, but business Macs hold the credentials and data threat actors are after. Endpoint protection like Huntress Managed EDR for macOS gives your team visibility into what’s happening on those Macs and a way to respond fast.
+
+Is XProtect enough to protect a Mac?
+
+XProtect is often enough for personal Macs. Since XProtect is primarily based on known malicious signatures, via its YARA rules, new variants can get past it, which is where behavior-based detection comes in.
+
+What is Apple’s Endpoint Security API?
+
+It’s the API Apple built so security tools can see what’s happening on a Mac, like processes launching or files being created, and block activity that looks off. Apple introduced it in macOS Catalina to move security vendors out of the kernel.
+
+What is the best endpoint security for Mac?
+
+There isn’t one tool that’s best for every organization. Budget, customer base, and management tools can all come into play. Look for a product that works well on the macOS endpoint, can be deployed in numerous ways, and can catch malicious behaviors. If your team can’t watch alerts around the clock, look for a managed EDR backed by a 24/7 SOC.",first-party,1,full
+106156f709d3,106156f709d3,2026-12-14 15:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Network Security; Endpoint Security; Threat Intelligence,Article,Aurora Ransomware: From VPN Access to Encryption,https://www.huntress.com/blog/aurora-ransomware,"During the attack, the threat actor appended the","Acknowledgments: Special thanks to Anton Ovrutsky for his contributions to this investigation and writeup.
+
+Background
+
+Huntress analysts recently came across the Aurora ransomware while investigating a November 27 incident at an organization in the legal sector. During the attack, the threat actor appended the .aurora extension to affected files; we observed the installation of a reverse tunnel and the use of Windows Remote Management (WinRM) and Remote Desktop Protocol (RDP) during the attack.
+
+Aurora ransomware, also known as ""Aur0ra"", is described as a Russian-speaking ransomware-as-a-service (RaaS) operation. Based on public reporting, Aurora ransomware first appeared on the scene in 2018, and was also referred to as ""Animus"" or ""OneKeyLocker"". At the time, reporting indicated that the ransomware was delivered as an email attachment.
+
+In September 2026, the Cloud Security Alliance (CSA) published research regarding an Aurora ransomware affiliate's use of artificial intelligence (AI) to conduct network exploitation operations ahead of successfully deploying the Aurora ransomware across a swath of organizations. Researchers reportedly gained access to the affiliate's AI chat logs, revealing that instructions were issued in Russian, and included explicit instructions intended to ""fly under the radar""; for example, the instructions prohibited DCSync activity and directed the affiliate to avoid account lockouts. Much of the subsequent reporting consisted of repetitive reports of the CSA findings.
+
+In the incident the Huntress SOC investigated, there were no indications of the use of AI. Notably, because Aurora operates in an ""as-a-service"" model, different affiliates behind various incidents may use differing techniques. This is another example of nuances across the RaaS ecosystem and how different attack chains used by different affiliates can lead to the deployment of the same ransomware variants.
+
+Below is a breakdown of the incident, what we observed, and a number of takeaways for defenders.
+
+The Attack
+
+At the end of November, analysts observed the Huntress agent being added to a new customer's endpoints post-compromise. Shortly afterward, analysts began receiving alerts indicating that a successful ransomware deployment had occurred.
+
+Analysis of available data indicated that the threat actor had gained access to the infrastructure three days prior to the Huntress agent being installed. Without the benefit of EDR telemetry during that time, deep visibility into the threat actor's activities was extremely limited. However, all was not lost, as data and logs retrieved from endpoints and edge devices pointed out a couple of important factors relevant to the incident investigation.
+
+For one, analysis of the available data and logs indicated that the threat actor gained access via the VPN, after several failed login attempts to different accounts, originating from IP address 144.172.86[.]184. Once the threat actor was able to access an endpoint, they installed a reverse-tunnel implant named WpnAgentManager.exe, which reached out to IP address 136.0.213[.]165, and persisted via a Scheduled Task. After using the VPN to enter the network, the threat actors later used WinRM to run commands remotely before switching to RDP for interactive desktop access.
+
+The ransomware was deployed to a central ""nexus"" endpoint within the infrastructure, and deployed remotely, against network shares. Given that nine endpoints were reported shortly after the Huntress agent was deployed, this could indicate that the threat actor had compromised domain credentials.
+
+Further, on the impacted endpoints, there were no sudden bursts of RestartManager/1000 event records in the Windows Event Logs. This is something that is often observed during other ransomware deployments, such as Akira, as the file encryptor makes use of the RestartManager to encrypt locked files.
+
+The Encryptor
+
+Fortunately, Huntress analysts were able to retrieve a copy of the file encryptor from the endpoint. Figure 1 illustrates the file encryptor syntax information found in plain text in the executable file.
+
+Figure 1: EXE strings showing syntax information
+
+Note that per Figure 1 above, the original name of the file encryptor is ""encrypter"". From the syntax information, we can see that the base code of the file encryptor is intended for both Windows and Linux operating systems, and that the executable can be run in ESXi mode, as well. We can also see a variety of other options, such as an option to change the desktop wallpaper to a specific image, which may be utilized by different affiliates.
+
+Figure 2 illustrates additional strings that provide insight into embedded commands intended to inhibit recovery.
+
+Figure 2: EXE strings showing possible embedded commands
+
+The file encryptor executable was not run in a sandbox, and as such, the order/sequence of the commands is not known, nor is it known if the commands are launched before file encryption kicks off. The commands and the ransom note appear in plain text in the encryptor, making them potential detection opportunities
+
+The file vmwp.exe is the Virtual Machine Worker Process for Microsoft Hyper-V on Windows systems. Again, it is unknown how or if this native Windows utility is employed by the file encryptor, but it does offer a possible detection opportunity. The utility may be associated with the -nohyperv command line switch seen in the syntax information in Figure 2 above.
+
+Of note is that the file encryptor also contains strings such as id-kp-wisun-fan-device and Wi-SUN Alliance Field Area Network (FAN). Apparently, the string id-kp-wisun-fan-device is an X.509 Extended Key Usage Object Identifier required on Wi-SUN Alliance Field Area Network (FAN) devices. The Wi-SUN Alliance Field Area Network (FAN) is described as ""a standards-based, long-range wireless mesh networking technology for large-scale outdoor IoT, smart utility, and smart city deployments"", managed by the Wi-SUN Alliance. This may indicate that the file encryptor can impact operational technology, as well as information technology systems.
+
+Figure 3 illustrates the contents of the ransom note.
+
+Figure 3: Ransom note
+
+Of interest is that the ransom note is concise, terse, and includes no additional information, nor claims of data theft/exfiltration. Some ransom notes start off with an announcement of attribution, and then go into extensive descriptions and instructions, some even offering additional services, such as explaining how the threat actor got in…for a fee, of course. Some incidents have even included a second ransom note. This one is 3 sentences long, includes an access key, and provides no attribution whatsoever.
+
+Additional tooling brought over by the threat actor included a version of the s5cmd data exfiltration tool (which we have previously seen in incidents) renamed to scvhost.exe. As there was no EDR monitoring in place, it is unknown what commands were run to collect and exfiltrate data, nor what data was actually targeted.
+
+Conclusions
+
+What this incident illustrates is that it's paramount to have solid endpoint configuration and monitoring in place before an incident occurs, in order to detect it as early as possible.
+
+The attackers accessed the environment through a VPN, established a reverse tunnel, used WinRM and RDP to move between systems, and deployed Aurora ransomware against network shares from a central endpoint. Because endpoint monitoring began after the intrusion was underway, the SOC could only reconstruct part of the activity; ransomware defenses should be in place before an intrusion starts.
+
+Organizations should require MFA for VPN access, restrict and monitor remote administration tools like RDP, limit access to file shares, and maintain endpoint monitoring and centralized logs across the environment. Network segmentation and tested, isolated backups can also help organizations better contain an intrusion.
+
+Finally, it's important to understand that not every impacted organization or monitoring company is likely to see the same thing. The nature of the RaaS ecosystem means that, while we may see the same ransomware deployed during the final stages of the attack, the activities leading up to that point may be markedly, even vastly different, because there's a different affiliate or group behind the attack itself. This means that what one team sees and publishes may be entirely different from what someone else sees or experiences, and the above recommendations are intended to inhibit or even obviate a wide range of attacks.
+
+Indicators of Compromise
+
+Item
+
+Description
+
+.aurora
+
+Encrypted file extension
+
+!!!README!!!DO_NOT_DELETE.txt
+
+Ransom note
+
+VPS-95986A6F, WIN-RDODG09PILB
+
+Malicious/threat actor workstation names",first-party,1,full
 20b97a857936,20b97a857936,2026-12-14 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Identity Security Posture Management; Email and Collaboration Security,Article,Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress,https://www.huntress.com/blog/hostile-harbor-phishing-kit,"As soon as 18 seconds after the first attacker sign-in, the kit registers its own code-only authenticator on the account","Acknowledgments: Special thanks to Tanner Filip, Rich Mozeleski, and Matt Anderson for their contributions to this investigation and writeup.
 
 What is Hostile Harbor?

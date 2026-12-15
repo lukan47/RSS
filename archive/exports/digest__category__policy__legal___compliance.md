@@ -1,8 +1,42 @@
-# CI Overwatch digest: 2026-12-15 12:37 PHT
-71 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-15 19:21 PHT
+69 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (71)
+## Policy, Legal & Compliance (69)
+### [Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find](https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/)
+2026-12-15 · Help Net Security
+Evidence: press · single source · full text
+
+> In grey-box mode you give Vigilo only the application’s address and some test accounts, which is roughly what an ordinary user has
+
+Vigilo is CERT-EU’s free open-source tool for testing your apps. You point a team of AI agents at an application you run, they try to break into it, and you get back a report on every problem they managed to prove.
+
+Vigilo works in two modes. In white-box mode you hand over the source code. A team of agents reads it, confirms each bug against a running copy of the application, and writes a fix, with one Git branch per finding. In grey-box mode you give Vigilo only the application’s address and some test accounts, which is roughly what an ordinary user has. A single agent then works through the app the way a careful human tester would. It clicks through workflows in a real browser, compares what each account can reach, and probes cookies, headers and access controls.
+
+What lands on your desk
+
+The agents write the report for the developers who will do the fixing. Every finding shows the exact requests and responses that prove it, then a second, independent test that confirms it. It also explains why it got the severity it did, what to change, and how to check that the change worked. Small stuff stays in its own pile: a missing header goes under hardening, so nobody mistakes it for a hole an attacker can use.
+
+Users get draft rules too, ready to review in ModSecurity (a web application firewall), nginx or Apache. And the report says what it didn’t get to, plus how the run ended: finished, stuck at a login page, or out of budget.
+
+Where the guardrails stop
+
+In grey-box mode the safety checks run in Vigilo’s engine, outside the AI model. They check every request against the scope you set, and they refuse PUT, PATCH and DELETE requests unless you allow them. POST requests still go through, because logins and search forms need them. The agents are told not to change anything, but if your application deletes records through a POST, the engine won’t stop an agent from deleting them. CERT-EU recommends a non-production copy with dedicated test accounts for exactly that reason.
+
+White-box mode is looser. Its agents get a shell inside the worker container, and each scan isn’t yet isolated from the others. CERT-EU suggests running one scan at a time when you don’t trust the code.
+
+CERT-EU tests Vigilo against six small applications it built for the purpose, each with an answer key. One of them is hardened and has nothing to find, which shows whether the agents invent problems. CERT-EU publishes no detection rate, because results differ from run to run and from model to model.
+
+Vigilo runs on Docker Compose and needs a credential for a model backend: Anthropic, Azure Foundry, an OpenAI-compatible Codex endpoint or a LiteLLM gateway. Container, cloud and AI-agent assessments are designed but not built yet.
+
+Vigilo is available for free on GitHub.
+
+Must read:
+
+20 open-source cybersecurity tools to keep your team ready for anything
+
+GitHub Agentic Autofix and the question of who owns a bad AI patch
+
 ### [FTC Rescinds Policy Statement On Breaches Suffered By Health Apps](https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/)
 2026-12-15 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -564,42 +598,6 @@ The alleged offender is now under the supervision of the competent public prosec
 Image credits: Seita / Casimiro PT / Shutterstock.com
 
 Read now: New Zealand Orders Review of Manage My Health Breach Affecting 100,000+ Patients
-
-### [Digital identity bribery is possible with EU wallet credentials, researchers show](https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/)
-2026-12-14 · Help Net Security
-Evidence: press · single source · full text
-
-> Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the...
-
-Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the evidence and pays out without either party trusting the other.
-
-The people exposed are wallet holders, along with the services that collect their data. EU member states must make the wallets available to citizens and residents, and several U.S. states already issue mobile driver’s licenses with signed attributes.
-
-The evidence is the product
-
-All four attacks run on evidence the system hands out anyway. A government signs your credential so a website will believe it, and a stranger’s smart contract can check that same signature just as easily. Smart contracts, programs on a blockchain that release funds when a condition is met, and trusted execution environments, sealed processor areas built to keep even the administrator out, replace the middleman who once held the cash. Other researchers showed contracts paying for illicit acts back in 2016, and the authors credit that work.
-
-Four ways to buy an action
-
-In the first, a contract stores a target’s name and birth date and pays the first service that submits a government-signed credential revealing that person’s address. The EU requires wallet credentials to be bound to the holder’s device, which blocks replayed presentations. The contract only needs the issuer’s signature, so the binding check does not stop the payout.
-
-The second targets Austria’s citizens’ initiatives. An initiative with 100,000 signatures must go before the National Council, and under the fee schedule reported in 2024 its organizers received €17,107.50, five times the €3,421.50 they paid in fees. Each online supporter receives a receipt signed by the Interior Ministry, and the contract pays per receipt. At exactly 100,000 signatures, that payout works out to about 14 cents per signature after fees. The researchers’ contract uses about 12.77 million units of gas, Ethereum’s measure of computing work, to check each claim.
-
-In the third, a patient escrows a payment in secure hardware for a doctor who writes a requested e-prescription. The patient then uses TLSNotary, a tool that lets an outsider verify what a website returned, to prove the prescription sits in the national database. If the patient never submits that proof, the patient’s deposit is burned along with the payment, which gives the patient a reason to follow through. The proof itself names the doctor who wrote the prescription.
-
-The fourth invites the paper’s IEEE S&P 2027 reviewers into a working version of the protocol. Accept or reject, they receive the same zero-value NFT.
-
-What to check if you run a wallet service
-
-If your service accepts wallet credentials, look at what you store, because a signed presentation sitting in your logs is the thing a briber would pay for. The authors want issuers to hand out publicly verifiable records, such as signed receipts, only where a service requires them.
-
-Device binding stops copying. It does not stop the phone’s owner from cooperating with a briber.
-
-Unlinkability, which keeps each presentation of a credential from being tied to the others, also hides anyone selling credentials. The authors suggest pairing it with rate limits on how many unlinkable tokens each user gets per period.
-
-For the personal-data case, their fix is deniability. With designated-verifier credentials, only the intended service can check a presentation, and that service could forge one itself, so its proof is worthless to a briber, provided the service has kept the ability to forge. The authors concede that a generic technical fix appears out of reach. They sent the submission version to the EUDI Wallet security team, Austria’s Federal Computing Centre and NCSC-Hungary.
-
-The Austrian Interior Ministry could drop the signature on support receipts, and the authors see no technical need for it. Without it, the initiative contract has no evidence to pay against.
 
 ### [International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)
 2026-12-11 · Dark Reading
@@ -1898,10 +1896,6 @@ Evidence: press · single source · no text
 ### [Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)
 2026-12-07 · Dark Reading · Secureworks
 Evidence: press · single source · no text
-
-### [From compliance to confidence: Why cyber governance is becoming a growth imperative for CEOs in India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3RtTEwwUTVBaWc2V081SHJneDlQZ08wVFRub09XaFRlQjNIdURIcVFmQ0pzdGVHdThCcjAzT1gtU211M3J0Q0pNczdBbVZTc01NZ3h6blA1aHUzVVprT1NPeDFNYU13ZnBPejUxQlM5UHphRk5ieUVMU2ZVVzJGQ2djVzdvbzNYZ1I5VFBRMlQ0RDFEVDhTck5wNEFPVVlzaFhXblNSTkx6X2xjYlkzQkdkbTNWbEQ0YnVBemNScGdMbS1JMl9vU2w2cW5NWHBfSjBOeGZENXE2Zw?oc=5)
-2026-12-07 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
 
 ### [Advancing International Cooperation Against AI-Enabled Crime at the INTERPOL General Assembly](https://feeds.fortinet.com/~/976134080/0/fortinet/blogs~Advancing-International-Cooperation-Against-AIEnabled-Crime-at-the-INTERPOL-General-Assembly)
 2026-12-07 · Fortinet Blog · Fortinet
@@ -5100,10 +5094,6 @@ Commenting on the incident, Chris Dimitriadis, chief global strategy officer at 
 “Until organizations deploy AI defensively as fast as criminals deploy it aggressively, we will continue on this trajectory,” he said.
 
 “In the short term, the Commission will investigate whether staff data has been compromised and what weakness hackers were able to use ARTEX to exploit. They should be bolstering their cybersecurity and building long-term resilience by investing in recruiting, training, and upskilling privacy professionals who can build defenses that are stronger than the AI tools now freely available to attackers.”
-
-### [The Cyber Resilience Act explained: requirements and timeline](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNXYwZlBNUUpwWlRJRmtaeWl4YTBrVDNCcThieWJJUWFHNkdLamIxOS1DMWdONWplTkt4YkdsT3dtNzEzRlhqZE9nSkFKYVJIQ2ktVUNwX0hpUEo2dDR1MWZ3RHFfSnAyS0FXa0E3MU5vUFNsV0Uxd3lrbWVsTUc3STNqOGlZZmtDcnoyR0E4VWN0enBweTZYQ1NWQU13LXNEOVBjelh2Q0t2N0FxNWszZUhjVEk2cnNIeU9fNF9ZdVZ6ckM5b3A0a2VhbGEtMWVj?oc=5)
-2026-11-19 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
 
 ### [Srsly Risky Biz: Regulatory relief for AI hacks is a good first step](https://risky.biz/SRB191/)
 2026-11-19 · Risky Business News

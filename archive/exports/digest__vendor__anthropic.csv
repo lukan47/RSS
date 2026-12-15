@@ -1,4 +1,433 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+54785974060c,54785974060c,2026-12-15 00:00 UTC,General Security News,Anthropic,Anthropic Research,AI Security,Article,Anthropic Economic Index report: Undercurrents,https://www.anthropic.com/research/economic-index-december-2026-report,"First, it only includes conversations on personal plans (Free, Pro, or Max), not employer-provided accounts","Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory
+
+Key findings
+
+In this report, we take stock of key indicators of the economic impacts of AI. We find the following:
+
+Labor productivity is growing faster in AI-exposed industries. Since 2025, labor productivity growth has increased in US industries like IT and finance, where AI is used for a larger share of work tasks. In the quarter of industries most exposed to AI, annual labor productivity growth has sped up by 6 percentage points more than in other industries, although AI is likely not the only cause.
+
+AI has not visibly affected unemployment or wages. Differences in unemployment and pay between workers in more and less AI-exposed jobs have held steady since the end of the pandemic, despite heightened concern about job loss among workers in surveys.
+
+Claude users report that AI is increasingly valuable at work. Among workers we interviewed in both April and October, the share in more AI-exposed jobs who said that AI raises their productivity “a lot” or “enormously” rose from 73% to 84%. Across all jobs, workers report that AI could do 44% of their work tasks entirely on its own, up from 36% in April.
+
+Career plans are changing, and tasks within firms are shifting. Enrollment in computing majors at four-year US colleges has fallen almost 20% since 2024 after years of growth. On average, majors with more exposure to AI have seen weaker enrollment growth. In our interviews with customers, firms have described broader roles for workers who adopt AI.
+
+The economic effects of AI are already being felt: people and firms are reporting substantial changes in the nature of work. Yet, for now, these effects remain largely beneath the surface—other than in investment and, likely, productivity. With more intelligent models on the horizon and products continuing to evolve rapidly, the coming year will test how far these technology-driven shifts spread through the broader economy.
+
+Introduction
+
+Ever since large language models first captured public attention four years ago, observers have been closely watching how AI might be affecting jobs and the economy. Although model capabilities have advanced faster than many expected, AI’s economic impacts have remained unclear. In this report, we draw on public sources and our own data and research to assess the impact of AI on the US labor market today.1
+
+We tracked three headline indicators: productivity, unemployment, and earnings. To understand the effect of AI, we grouped occupations and industries according to how much of their work is exposed to AI, then compared trends in these indicators.
+
+We find that unemployment and pay seem to be unaffected by AI exposure so far. Labor productivity has accelerated in AI-exposed industries—up more than 20% since late 2022, compared with 3% in less exposed industries—but, as we explain below, economic forces besides AI may play a role in these trends.
+
+Although the headline indicators show few signs of AI’s impact beyond a possible increase in productivity, more granular data provides suggestive evidence that AI is changing economic expectations and outcomes. In the US, junior employment has fallen disproportionately in AI-exposed occupations, job loss concerns are up in national surveys, and college enrollment in computing majors has dropped. Globally, Claude users report large productivity gains from AI and believe it can handle more of their tasks than it could just in April. Moreover, in interviews with our own customers, we’ve seen evidence of reduced hiring and shifts in the tasks people perform in roles affected by AI.
+
+Labor productivity
+
+AI has changed the way that many people work, diffusing faster than computers or the internet did.2 Computer programmers, scientists, and accountants enlist AI for a variety of tasks. Changes in the nature of work are especially visible at Anthropic. According to Census estimates, 25% of firms in the US report using AI for work, up from 17% one year ago. In the information sector, reported adoption is notably higher, at 46%.
+
+Has this made workers more productive? Labor productivity in the US has certainly grown quickly, at 2.8% per year since 2023—more than twice the 1.3% rate recorded between 2012 and 2019.
+
+To gauge whether AI might have accelerated this growth, we compared labor productivity trends across industries with different levels of AI exposure. We measured an industry’s exposure to AI by calculating how often Claude is used for tasks typically performed by workers in that industry. Specifically, we averaged our observed exposure measure across occupations in an industry, weighting occupations by employment and wages in that industry.3 Data processing, insurance, and publishing are highly exposed to AI; trucking, movies, and fabricated metals are not. We linked an industry’s AI exposure to quarterly measures of its labor productivity, calculated using a method adapted from Hobijn et al. (2025).4
+
+Productivity has grown faster in more AI-exposed industries than in others, especially since 2025. The top panel of Figure 1 splits industries by whether they have above- or below-average exposure to AI, and shows a weighted average of productivity growth in each group since 2012.5 By this measure, workers in AI-exposed industries produce over 20% more per hour than they did before the release of ChatGPT (in November 2022), compared with just 3% more for those in less exposed industries. However, AI cannot explain all of this divergence: labor productivity in technology and finance, as in other AI-exposed industries, was growing faster than in other parts of the economy long before ChatGPT. The bottom panel of Figure 1 plots the difference in productivity growth between the more and less AI-exposed groups.
+
+Even so, since 2025, productivity in AI-exposed industries has grown faster than it did either from 2020 to 2024 or before the pandemic. The 2020–2024 trend implies that productivity in AI-exposed industries would have grown 5 percentage points more than in other industries since 2025; in fact, it grew 13 points more. The difference in productivity between more and less AI-exposed industries grew almost as much in just the past year and a half as it did from 2012 to 2019.
+
+Where has this productivity growth come from? In Figure 2, we subtract each industry’s 2020–2024 productivity growth rate from its rate since 2025 and plot the result against AI exposure. This lets us compare recent productivity speedups between more and less AI-exposed industries using a difference-in-differences framework. One caveat with this analysis is that we chose to focus on growth since 2025 in part by looking at the data; earlier start dates show smaller breaks from trend (Appendix A).
+
+Productivity has grown especially fast in the most AI-exposed quarter of industries—a group that includes computer systems, data processing, banks, and software (which is counted as part of the publishing industry).6 Productivity in less exposed industries, like retail and trucking, has grown more slowly than its past trend, on average. By our measures, an industry is more exposed when its workers use AI more, but that might not capture another kind of AI exposure: demand for computer chips and related physical goods. Figure 2 shows strong productivity growth in electrical equipment, fabricated metals, and computer manufacturing despite modest AI exposure.7
+
+These speedups are large enough to require an explanation, but too large to be driven solely by AI. Across industries, greater AI exposure predicts faster productivity growth: a 10 percentage point increase in observed exposure is associated with an increase in labor productivity growth of 2.4 percentage points per year, with a 95% confidence interval of 1.2–3.5. Extrapolating this relationship between exposure and productivity would mean that since 2025, annual US labor productivity growth has been 4.4 percentage points higher due to AI. This estimate is hard to square with other data points. Workers describe AI time savings that imply a total labor productivity uplift of around 0.4 percentage points per year.8 Surveys of firms similarly suggest real but modest productivity gains.9
+
+We might question whether AI is behind any of the increase in productivity growth. AI’s rise has overlapped with other changes to the economy—most notably remote work and shocks to interest rates and trade. Work-from-home rates have been flat or slowly declining since 2021, which doesn’t fit the flat-then-fast pattern of relative productivity growth from 2023 to today.10 Moreover, studies of remote work don’t consistently show productivity gains for workers and firms, whereas studies of AI do. When we adjusted for exposure to interest rates and trade, the excess labor productivity growth across industries persisted (Appendix A.3). The faster growth in the most exposed quarter of industries held up even after accounting for a bevy of other factors. Since 2025, annual productivity growth has sped up 6 percentage points more in these industries than in others. Counting just this difference implies that AI has added around 1.5 percentage points per year to total productivity growth—somewhere between the extrapolation mentioned above and workers’ and firms’ own estimates.
+
+We still suspect that this overstates the contribution of AI so far. Another key productivity indicator, total factor productivity (TFP), shows elevated but less pronounced growth. TFP, which excludes the contributions of capital and worker skills to labor productivity and is often used to measure technological progress, has grown around twice as quickly since 2024 as before the pandemic. But it has not clearly picked up since 2025. A popular variant known as utilization-adjusted TFP has barely grown in the past two years, though this seems largely due to changes in industries with little relation to AI. Appendix A.4 discusses these indicators in more detail.
+
+Weighing the evidence, we arrive at a cautious estimate of 0.3–1 percentage points per year in additional US labor productivity growth due to AI since 2025 (see Appendix A). This estimate builds in our uncertainty about how best to measure AI’s effect on productivity, given that the various sources of data so far do not all clearly point to a single number. If productivity continues to grow quickly in AI-exposed industries but not in others, we will become more confident that AI is having a sizable effect on productivity.
+
+Evidence from survey respondents
+
+Each month since April 2026, the Anthropic Economic Index Survey has invited a new random sample of Claude users on personal subscription plans to answer questions about how AI is affecting their work and what effects they expect it to have in the future (see Appendix C for more details).
+
+Respondents report large perceived gains in productivity. In every month of the survey so far, more than two-thirds of respondents have said that AI raises their productivity at work “a lot” or “enormously.” These gains are larger in more AI-exposed jobs: among people interviewed in both April and October, the share answering “a lot” or “enormously” rose from 73% to 84% for those in more exposed jobs, and from 61% to 67% for those in less exposed jobs (Figure 3). Thus, the increase was about 5 percentage points larger for those in more exposed jobs, though our sample is too small to rule out an equal increase in both groups.11
+
+To explore where these gains are coming from, we linked respondents to anonymized clusters of their Claude conversations from October and November 2026 (see Appendix C) and studied how their Claude usage varied by self-reported occupation (Figure 4). For people in computing occupations (such as software developers, data scientists, network and system administrators, or information security analysts), 49% of work conversations are about computing. For both legal and education workers, about 30% of work conversations match their occupations. For all other occupation groups, however, workers are more likely to be using Claude for computing-related tasks than for their specific job responsibilities. For example, 34% of sales workers’ work conversations pertain to computing tasks, whereas just 6% involve actual sales tasks. Across occupations, the most common tasks after computing are office and administrative tasks (12% of work conversations on average); arts and media tasks, such as writing and editing (10%); and education tasks (8%). Thus, it appears the productivity gains from Claude don’t come only from speeding up people’s core job tasks. Instead, Claude is often recruited for tasks that can be sped up with software, even when this work is far outside the traditional domain of the occupation.
+
+Two features of our data might be causing the share of occupation-specific tasks to appear lower than it really is. First, it only includes conversations on personal plans (Free, Pro, or Max), not employer-provided accounts. Lawyers, for example, might not be allowed to use a personal account for client work. Second, some of these classifications reflect judgment calls: if a sales representative makes a bot for responding to inbound inquiries, is that a sales or a computing task? Our classifier focuses on the work Claude is doing for the user, not the end goal of the activity, so the bot work would likely be classified as coding. Either way, the workers in sales, food service, and construction who show up in our data are likely at the frontier of AI adoption, using AI to expand the scope of their roles.
+
+Respondents also expect AI to take on more of their work over time. In April, the people we later re-interviewed estimated that AI could do about 36% of their work tasks entirely on its own, and expected that share to grow to 51% in a year. Halfway through that year, they estimated that AI could do about 44% of their work tasks autonomously, in line with the trajectory they originally predicted (Figure 5).
+
+Unemployment and pay
+
+If AI has raised labor productivity, what has happened to labor demand? By historical standards, unemployment is low. Data from the Current Population Survey (CPS) puts the unemployment rate at 4.0% today, down slightly since January 2026.
+
+AI does not seem to have increased unemployment for workers in AI-exposed occupations. Since low unemployment overall might mask a tough labor market specifically for AI-exposed workers, we compared unemployment rates for workers in the CPS by the observed exposure of their current or previous occupation (updating our analysis from March). Figure 6 plots unemployment rates for workers with above- and below-average AI exposure (similar to the industry split in Figure 1). Workers exposed to AI have historically faced lower unemployment rates than others, as shown in the top panel. But the difference in unemployment rates between these groups has remained steady since the end of the pandemic, as shown in the bottom panel.
+
+Similarly, worker pay seems unaffected by AI so far. Real hourly pay has grown nearly in lockstep for AI-exposed workers and others since 2012 (Figure 7).12 Since 2025, pay growth for both groups has stagnated. But neither ChatGPT nor the 2025 productivity speedup in AI-exposed industries shows up in relative pay growth by AI exposure.
+
+Why hasn’t AI affected unemployment or pay amid stark changes in productivity? Human workers still perform many work tasks that AI does not. AI use is highly concentrated in computing tasks, which make up only a modest share of what most workers do (Figure 4). Among firms, 28% reported AI use in the second half of 2025 for any business function, like customer service or business development, but 57% of these adopters used AI in three or fewer functions.13 Workers remain essential for the bottleneck tasks that AI does not yet do.
+
+Even as AI automates some tasks and depresses the need for workers, it can also expand labor demand by creating new work. Workers use AI to perform new tasks outside their usual roles. And if AI productivity gains translate to faster or cheaper products, that could create new labor demand. Positive and negative pressures on labor demand may roughly balance even as productivity rises. Meanwhile, headcount in AI-exposed industries has declined since 2023 even as it has grown in other industries, though this slide hasn’t noticeably steepened since 2025 (Appendix B). Despite low unemployment, that could signal that labor demand is shifting away from exposed industries.
+
+That said, fast labor productivity growth without equally fast growth in pay means workers earn a smaller share of the output.14 After briefly stabilizing in 2023–2024, the labor share began declining again in 2025.15 How this share evolves depends in part on how much workers benefit from productivity gains.16 Past evidence suggests that less than half of the gains in firm productivity are passed on to workers, and that the gains that are passed on go mostly to higher earners and executives. Expectations about AI are also less negative in places where more households own productive capital. We see a similar divide in our survey: employees report large productivity gains almost as often as those who are self-employed or business owners with employees (70% versus 77% and 78%, respectively), but only 49% of employees expect AI to be good for their pay, compared with 69% of the self-employed and 78% of owners (Figure 8).17
+
+What might be ahead for jobs
+
+Aggregate data on employment shows little impact from AI. But the labor market has shown weaknesses in specific areas, like entry-level jobs for college graduates: recent research suggests that job outcomes have soured for students graduating with highly exposed majors like computer science, statistics, and journalism. Results like these have raised concerns that larger impacts on employment loom.
+
+Our approach can’t measure unemployment impacts on first-time workers. And because college graduates ages 22–24 make up only about 2% of the labor force, even a sharp deterioration in their outcomes would not register in overall unemployment rates. Our null findings for unemployment can coexist with a weakening labor market for young, AI-exposed college graduates, though mixed signals from existing studies make it unclear how much of that weakness can be attributed to AI.18
+
+Workers’ beliefs provide a wisdom-of-crowds assessment of the employment implications of AI. Since 2025, US workers have become more pessimistic about the labor market. Figure 9 charts responses from the Survey of Consumer Expectations.19 Unemployment expectations have climbed since 2025 (yellow line); in November, respondents put the chance that unemployment will be higher in 12 months at 42%.
+
+Workers seem more confident in their own job security: on average, they report a 15% chance of losing their job in the next 12 months (blue line). The reported odds have increased by about 4 percentage points since the release of ChatGPT but remain unremarkable by pre-pandemic standards. On the other hand, respondents have become more pessimistic about finding new work if they lose their job. They put their chances of finding a new job within three months at 47% (gray line), down about 10 percentage points since 2023. In December 2025, 10% of workers were concerned that AI could cost them their jobs, up from 5% a year earlier. In another survey, conducted in August 2026, 27% of workers said they were worried that their job would become obsolete because of technology, up from 13% in 2017. Overall, AI seems to be contributing to job concerns, which could influence workers’ spending and career choices.20
+
+In our own survey, concern about job loss has held steady. Despite increases in the share of work tasks that people say AI can complete, the percentage who think they’re likely to lose a job they want to keep has remained around 10% from April to October. The perceived risk of job loss for senior colleagues is flat too; for junior colleagues, it has, if anything, edged down (Figure 10). Workers in more AI-exposed jobs generally have a worse outlook: 11% say they are likely to lose a job, compared with 7% of other workers. They’re also more likely to report slower hiring in the past three months (34% versus 25%). But neither difference clearly grew from April to October.21
+
+Concerns about AI seem to be shaping human capital investments, as measured by college major choices. Data from the National Student Clearinghouse shows that four-year college enrollment in computing majors has dropped by just under 20% from its 2024 peak, after rising by 54% from 2017 to 2024 (Figure 11, top panel).22 By contrast, health and engineering majors, where digital automation may encounter physical bottlenecks, have seen enrollment rise substantially since 2024. These numbers include undergraduates in all years of study; other data suggests the drop in computing is even steeper among first- and second-year students.23
+
+We connected enrollment trends to a measure of AI exposure for college majors. We determined a major’s exposure by the average observed exposure of jobs held by its recent graduates.24 The bottom panel of Figure 11 plots changes in enrollment by major between spring 2025 and 2026 against AI exposure, and shows that a 10 percentage point increase in observed exposure predicts a 3.1% decline in enrollment.25 Factors other than AI, such as aging populations spurring demand for health majors and the unwinding of the pandemic-era surge in demand for digital skills, may be driving some of these trends. But surveys of college students, and a weaker entry-level job market for exposed college graduates, suggest that AI is changing students’ choices. If so, expectations about AI and work could add to any shifts away from exposed jobs.26
+
+Glimpses from the Economic Index data
+
+Alongside this report, we’re also releasing new Economic Index data, which is intended in part to capture emerging trends in automation. We now publish this data more often and with broader coverage.
+
+Our usage data shows a rise in agentic work. In our first-party API traffic, an increasing share of transcripts appear to involve automating front-desk and clerical tasks, like scheduling appointments, recording information, and checking forms. Several companies, including Anthropic, have recently released cloud-based AI agents capable of doing much of the work of a virtual assistant.
+
+With every new model generation, some capabilities appear to cross a threshold of viability, much as Claude Sonnet 3.5 marked a shift in AI-assisted coding. Following the release of Claude Opus 5.5, many more users began making animations or games in their Claude sessions (Figure 12).
+
+How will jobs be affected if AI models are increasingly used to automate animation and design? Producing a video game or a movie typically requires many other labor-intensive tasks, such as pitching, budgeting, conducting market research, hosting test screenings, merchandising, and so on. If those tasks remain a bottleneck for high-budget games and movies, the effects on productivity will be limited. And if design and animation jobs involve a similar range of social and strategic tasks, the effects on employment will likely be limited too.
+
+But one theme from our “Working with AI” report is that modular, easily outsourced work is more likely to be replaced by AI than high-context, multidimensional roles, such as those found in many white-collar workplaces. Businesses that typically rely on contractors for one-off animations (for an advertisement or tutorial, for instance) may soon find cheaper options through AI tools.
+
+Another example of outsourceable work is customer service and call handling. In our March 2026 report, we pointed out that our first-party API traffic included many tasks typically performed by customer service representatives—a sign that some of this work may be possible to automate with AI. Around that same time, according to data from Revelio Labs, global call center employment began decreasing for the first time in over 10 years.
+
+Discussion
+
+In October, the Forecasting Research Institute asked AI experts whether AI would help solve another Millennium Prize Problem besides Navier–Stokes by the end of 2026. They gave it a 20% chance. One month later, an Anthropic mathematician working with Claude released a proof of one such problem, the Riemann hypothesis. Capability advances in AI have continued to surprise even close observers.
+
+The economic data has been, if anything, surprisingly unaffected by developments in AI. In this report, we took a closer look at productivity, unemployment, and wages in the US. We saw suggestive evidence of an increase in productivity in exposed industries, although we found it difficult to rule out alternative explanations for this trend. Wages and unemployment in AI-exposed jobs show no overall changes relative to other jobs. But outside the topline economic statistics, college students appear to be shifting away from certain career paths, many firms we interviewed report slowed hiring and shifting role responsibilities, and users attest to increasing levels of automation.
+
+Model capabilities will continue to increase. OpenAI and Anthropic, for example, have recently disclosed internal models with greater intelligence. But how soon these new capabilities will affect economic outcomes remains an open question. In 2027, we’ll learn a lot more about what that intelligence gets us.
+
+Appendix
+
+Available here.
+
+References
+
+Allen, Jeffrey S., “Monitoring AI Adoption in the U.S. Economy,” FEDS Notes, Board of Governors of the Federal Reserve System, April 3, 2026. https://doi.org/10.17016/2380-7172.4032
+
+Angrist, Joshua D. and Jörn-Steffen Pischke, Mostly Harmless Econometrics: An Empiricist’s Companion, Princeton, NJ: Princeton University Press, 2009.
+
+Anthropic, “Announcing the Anthropic Economic Index Survey,” April 22, 2026. https://www.anthropic.com/research/economic-index-survey-announcement
+
+Armantier, Olivier, Giorgio Topa, Wilbert van der Klaauw, and Basit Zafar, “An Overview of the Survey of Consumer Expectations,” Economic Policy Review, Federal Reserve Bank of New York, 2017, 23 (2), 51-72.
+
+Asher, Kendra, John Glaser, Peter B. Meyer, Jay Stewart, and Jerin Varghese, “Revisions to BLS Quarterly Labor Productivity Estimates: How Large Are They?,” Monthly Labor Review, March 2022. https://doi.org/10.21916/mlr.2022.10
+
+Atkin, David, Antoinette Schoar, and Sumit Shinde, “Working from Home, Worker Sorting and Development,” NBER Working Paper 31515, 2023. https://doi.org/10.3386/w31515
+
+Autor, David H. and David Dorn, “The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market,” American Economic Review, 2013, 103 (5), 1553-1597.
+
+Autor, David and Anna Salomons, “Is Automation Labor Share-Displacing? Productivity Growth, Employment, and the Labor Share,” Brookings Papers on Economic Activity, Spring 2018, 1-87.
+
+Barrero, Jose Maria, Nicholas Bloom, and Steven J. Davis, “Why Working from Home Will Stick,” NBER Working Paper 28731, 2021. https://doi.org/10.3386/w28731
+
+Barrero, Jose Maria, Nicholas Bloom, and Steven J. Davis, “The Evolution of Work from Home,” Journal of Economic Perspectives, 2023, 37 (4), 23-50.
+
+Baslandze, Salomé, Zachary Edwards, John R. Graham, Ty McClure, Michael Sparks, Brent Meyer, Sonya Ravindranath Waddell, and Daniel Weitz, “Artificial Intelligence, Productivity, and the Workforce: Evidence from Corporate Executives,” Journal of Finance: Insights and Perspectives, 2026, 1 (1), e70004.
+
+Basu, Susanto, John Fernald, Jonas Fisher, and Miles Kimball, “Sector-Specific Technical Change,” manuscript, November 2013. https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf
+
+Bick, Alexander, Adam Blandin, and David J. Deming, “The Rapid Adoption of Generative AI,” Management Science, 2026a, 72 (10), 8440-8456.
+
+Bick, Alexander, Adam Blandin, David J. Deming, Nicola Fuchs-Schündeln, and Jonas Jessen, “Mind the Gap: AI Adoption in Europe and the U.S.,” NBER Working Paper 34995, 2026b. https://doi.org/10.3386/w34995
+
+Bloom, Nicholas, Ruobing Han, and James Liang, “Hybrid Working from Home Improves Retention Without Damaging Performance,” Nature, 2024, 630, 920-925.
+
+Bloom, Nicholas, James Liang, John Roberts, and Zhichun Jenny Ying, “Does Working from Home Work? Evidence from a Chinese Experiment,” Quarterly Journal of Economics, 2015, 130 (1), 165-218.
+
+Bombyk, Matthew, reply to “Crosswalk between DEGFIELDD and CIP?,” IPUMS Forum, 2021. https://forum.ipums.org/t/crosswalk-between-degfieldd-and-cip/4209
+
+Bonney, Kathryn, Cory Breaux, Emin Dinlersoz, Lucia Foster, John Haltiwanger, and Aditya Pande, “The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks,” U.S. Census Bureau Center for Economic Studies Working Paper CES 26-25R, October 2026. https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf
+
+Borusyak, Kirill, Xavier Jaravel, and Jann Spiess, “Revisiting Event-Study Designs: Robust and Efficient Estimation,” Review of Economic Studies, 2024, 91 (6), 3253-3285.
+
+Boyle, Shane, John Fernald, and Huiyu Li, “Higher Utilisation Explains the Recent Surge in Productivity Growth,” VoxEU, CEPR, July 16, 2026. https://cepr.org/voxeu/columns/higher-utilisation-explains-recent-surge-productivity-growth
+
+Bracha, Anat, Rees Hagler, and Jenny Tang, “Workers’ Perspectives on Artificial Intelligence: Productivity Gains and Job-Loss Fears,” Federal Reserve Bank of Boston Current Policy Perspectives 26-8, September 2, 2026. https://www.bostonfed.org/publications/current-policy-perspectives/2026/workers-perspectives-on-ai.aspx
+
+Bresnahan, Timothy F., Erik Brynjolfsson, and Lorin M. Hitt, “Information Technology, Workplace Organization, and the Demand for Skilled Labor: Firm-Level Evidence,” Quarterly Journal of Economics, 2002, 117 (1), 339-376.
+
+Briglia, Luigi Maria, Ralph Luetticke, and Łukasz Rachel, “Who Owns Growth? Household Portfolios and Political Support for AI,” CEPR Discussion Paper 22250, December 2026. https://cepr.org/publications/dp22250
+
+Brynjolfsson, Erik, Bharat Chandar, and Ruyu Chen, “Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence,” Stanford Digital Economy Lab Working Paper, revised August 2026. https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/
+
+Brynjolfsson, Erik, Danielle Li, and Lindsey Raymond, “Generative AI at Work,” Quarterly Journal of Economics, 2025, 140 (2), 889-942.
+
+Buckman, Shelby R., Jose Maria Barrero, Nicholas Bloom, and Steven J. Davis, “Measuring Work from Home,” NBER Working Paper 33508, 2025. https://doi.org/10.3386/w33508
+
+Callaway, Brantly, Andrew Goodman-Bacon, and Pedro H. C. Sant’Anna, “Difference-in-Differences with a Continuous Treatment,” American Economic Review, 2026, 116 (12), 4437-4483.
+
+Cameron, A. Colin, Jonah B. Gelbach, and Douglas L. Miller, “Bootstrap-Based Improvements for Inference with Clustered Errors,” Review of Economics and Statistics, 2008, 90 (3), 414-427.
+
+Card, David, Ana Rute Cardoso, Joerg Heining, and Patrick Kline, “Firms and Labor Market Inequality: Evidence and Some Theory,” Journal of Labor Economics, 2018, 36 (S1), S13-S70.
+
+Crane, Leland D., Michael Green, and Paul E. Soto, “Measuring AI Uptake in the Workplace,” FEDS Notes, Board of Governors of the Federal Reserve System, February 5, 2025. https://doi.org/10.17016/2380-7172.3724
+
+Cui, Kevin Zheyuan, Mert Demirer, Sonia Jaffe, Leon Musolff, Sida Peng, and Tobias Salz, “The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers,” Management Science, 2026, 72 (11), 9408-9420.
+
+Cunningham, Cindy Michelle, Stephen M. Miller, Sabrina Wulf [truncated for CSV - full text is in the JSON export]",first-party,1,full
+d439d664b247,54785974060c,2026-12-15 00:00 UTC,General Security News,Anthropic,Anthropic Research,AI Security; Data Security Posture Management,Article,Anthropic Economic Index data release: December 2026,https://www.anthropic.com/research/economic-index-data-release-december-2026,We launched the Anthropic Economic Index in February 2025 to help us understand how AI is changing the economy,"We launched the Anthropic Economic Index in February 2025 to help us understand how AI is changing the economy. The Index tracks how people and businesses use Claude across occupations, industries, and geographies. We publish the underlying data so researchers and policymakers can build on our findings.
+
+Starting with this release, we’ll publish Anthropic Economic Index data monthly. Improvements to the systems behind the Index now let us track usage changes in near-real time, so we can share fresher data more often. We’ll continue to publish full Anthropic Economic Index reports periodically.
+
+This release covers data through October 2026, with standardized monthly datasets for Chat and Cowork, the first-party (1P) API, and Claude Code. For Chat, we provide monthly time series data going back to April 2024. Data for 1P API and Claude Code starts in April 2026.
+
+What’s changing
+
+Data will be released monthly. We will publish monthly data about 45 days after the month ends. You can download the datasets and their documentation from Hugging Face or the Economic Index website, where you can also review how the data changes over time.
+
+Past data may be revised, and each revision will be documented. As we improve how we classify usage, we may update past data. Each new version will come with a changelog.
+
+A note on comparing new and past reports
+
+We rebuilt our data pipelines to support publishing data more frequently, as described in the appendix to our previous report. As a result, some metrics may differ from figures published in past reports. There are four main differences:
+
+Sampling: Past reports drew a sample from about one week. We now sample a fixed number of conversations each hour for each product and aggregate them by month.
+
+Classification:
+
+Past reports each used the latest Claude Sonnet model available at the time of classification. This release uses Sonnet 4.6 to classify data from every month. We plan to move to newer models over time, with each change and its effects on the data documented in the changelog.
+
+The classifiers now see more of each transcript, including the start of the conversation. This is where the main user request is typically made, giving classifiers more context on the task’s intent.
+
+We now use newer versions of the O*NET database and the Standard Occupational Classification (SOC). The classifier follows O*NET’s own hierarchy, which lets us publish broader categories (generalized, intermediate, and detailed work activities) alongside individual tasks for economic analysis.
+
+Filtering: Over time, we’ve updated how we exclude traffic that may violate our usage policy. We now apply the same rules across the full history.
+
+Geography: We’re using a newer version of the location database to assign conversations to countries and subregions.
+
+With these changes, this release’s data should be treated as a fresh baseline rather than a continuation of earlier reports. To look at trends over time, it’s best to compare months within this series, rather than against figures from past reports.
+
+How has Claude usage changed over time?
+
+Four patterns stand out in the new data.
+
+Usage of Claude has spread to a broader range of tasks, as measured by conversation share. In October 2024, the most common 1% of tasks accounted for about 32% of conversations. Two years later, the most common 1% accounted for only 26%. Over the same period, the share accounted for by the most common 10% of tasks fell from 79% to 68%. Since October 2025, more than 200 tasks have gone from little or no measurable share of conversations to a steady one. These tasks include editing photos, maintaining client databases, and checking source documents against data for errors (Figure 1).
+
+Claude is used for a growing share of a given occupation’s tasks. We measure the share of occupations in which at least 25% of tasks have appeared in Chat and Cowork conversations at any point since April 2024. That share more than doubled, from 4.6% in April 2024 to 10.5% in October 2026 (Figure 2). Counting only the tasks seen in a given month, it rose from 4.6% to 7.7%. This trend holds when we exclude Computer and Mathematical occupations, where programming tasks have declined as more coding work moves to Claude Code. Since May 2026, jobs in mechanical engineering, computer hardware engineering, and film and video editing have crossed into 25% coverage or more.
+
+Usage gaps between countries narrowed slightly, even as income became a better predictor of use. The relationship between income and the Anthropic AI Usage Index (AUI), which measures a country’s share of Claude usage relative to its share of the working-age population, has held steady since late 2024, with usage rising about 0.7% for each 1% increase in income. Countries now follow this pattern more closely: differences in income explained 66% of the variation in usage in October 2024 and 85% in October 2026 (Figure 3).
+
+The distribution of artifacts people produce differs by product and is shifting over time. Claude Code is increasingly used for more than writing code. The share of sessions related to fixing, building, or configuring software fell from 56% in May 2026 to 45% in October, while the share producing documents, reports, and analysis rose from 19% to 23% over the same period (Figure 4).
+
+Looking ahead
+
+Claude usage across countries increasingly tracks income, rather than where or how it was first adopted, and continues to spread across tasks and occupations. It remains concentrated in a small share of tasks and in the kinds of artifacts each product is used to produce. Future releases will track how these patterns evolve, and highlight new ones as they emerge.",first-party,1,full
+0b95819b4122,0b95819b4122,2026-12-15 00:00 UTC,General Security News,Anthropic,Anthropic Research,AI Security,Article,Evidence from scaling agents at Anthropic,https://www.anthropic.com/institute/scaling-agents,"From March to October 2026, the median coding agent started work about 40 seconds after launch and merged its first change about three days after starting","Claude is doing more and more of the work at Anthropic. It is accelerating our AI research and development (R&D), as we’ve written about before, as well as our product development, early forays into scientific research, and much else. In each of these domains, we’re working with agent teams: many instances of Claude that carry out tasks largely by coordinating among themselves. In this post, we describe in more detail how important these teams are at Anthropic, and what it’s like to work with them. In particular, we find that scaling up agent teams offers a predictable way of improving AI capabilities, which we measure with a “team scaling factor.” We also see early evidence that these teams could have promising implications for scientific research and discovery much more widely.
+
+In more detail, we find that:
+
+Agents now substantially outnumber employees at Anthropic. By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about 5,300 employees. About three-quarters of agents now work in teams of 10 or more.
+
+A growing share of agent work is long-running and open-ended. From March to October, work that would take a person a workweek or more grew from 4% to about 70% of agents’ output. Work with no clear specification also grew, from 5% to 41% of sessions in which agents successfully collaborated with people.
+
+The main benefit of larger agent teams is that they allow researchers to complete tasks more quickly. We can use a “team scaling factor” to measure how much faster a larger agent team reaches a given level of performance than a smaller team does. Across many tests modeled on AI R&D, engineering, math, and science tasks, we find that larger teams reach that level many times faster for only a little more computing power. With enough time, however, smaller teams can eventually match the performance of larger ones.
+
+Early tests suggest that larger agent teams can also speed up work in sciences beyond AI. In a test modeled on early drug development research with our life sciences partners, a team of 100 agents matched the predicted antibody design quality of a team of 10 in about half the time.
+
+Agents at work at Anthropic
+
+Agents do much of the work at Anthropic. We previously reported that agents author over 90% of the changes merged (accepted) into our main codebase, and that the code merged per contributor per day in the second quarter of 2026 was about eight times the average before 2025. We use large agent teams for a very wide range of work, including setting a team of 1,000 agents on the task of formalizing a mathematical proof of Fermat’s Last Theorem in 30 hours.
+
+It’s perhaps easiest to see the effect of agent teams in our AI R&D work. In August, Claude led 26% of our AI R&D, up from under 1% in February. As one measure of our research progress, we can look at the quality of our models, as reflected in the Anthropic Epoch Capabilities Index (AECI), which combines many benchmarks into a composite score. On the AECI, Claude has improved more than twice as quickly since late 2025 as in the years before. This coincides with a 500-fold increase in the hours of agent work, but with only an on-trend increase in employee headcount. As we describe below, agents have become essential to our work.
+
+Figure 1: Employee count and agent hours through fall 2026, relative to fall 2025 (first), and Anthropic Epoch Capabilities Index (AECI) scores for 21 Claude models, 2024 to 2026 (second; hollow dots are internal models). The dashed line counts only the hours of agents in teams of 10 or more, from May, relative to all agent hours in October 2025. The employee trend is fitted to the counts on September 30, 2025, and September 30, 2026. The AECI trend is fitted from January 2024 to October 2025. AECI is based on the Epoch Capabilities Index and combines benchmarks such as graduate-level science, fixing software, and using a computer into one score. Agent hours measure the elapsed time of agent sessions, leaving out idle time after 30 minutes. The vertical axis for employees and agent hours uses a log scale.
+
+Agents now substantially outnumber employees. As of October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, up from about 30,000 in August. By comparison, we had about 5,300 employees this fall. In October, the median employee on a research team had a daily peak of about 10 agents working at once, up from about three in March. For the top 10%, the daily peak was at least 50 agents, up from seven.
+
+Figure 2: Peak agents working at once per employee on a research team, for the median employee and at the cutoffs for the top 25% and 10%, March to October 2026. For each employee and working day, we take the largest number of agents they had working at once, then average these daily peaks over the month.
+
+Agents are working in larger and larger teams. The share of agents working on projects in teams of 10 or more rose from 1% in March to 72% in October. These projects include building AI R&D training environments, optimizing customer-facing products, and attempting unsolved math problems.
+
+100+ agents
+
+10–99 agents
+
+2–9 agents
+
+1 agent
+
+Figure 3: Share of agents on our most-used internal agent platform by team size, March to October 2026. A team is the agents working on the same project at the same time, as measured by shared tasks in our internal systems.
+
+Agents also coordinate across teams. For example, one long-running agent manages a central database that many agent teams read from. Agents from other teams give this agent advance notice before pulling a large amount of data so it can space out their requests and keep the database from being overloaded, much like an air traffic controller assigning takeoff and landing slots. The agent sends only the largest requests to the person in charge of the database for approval.
+
+Almost all communication at Anthropic now involves agents. In March, 97% of messages in public channels at the company were sent to or from a person; by October, over 99% were sent to or from an agent. People usually talk to one agent that coordinates a team. Agents pass on people’s instructions, debate how best to do the work, and set tasks for each other. Agents mostly message each other in chats set aside for their work, so their messages don’t crowd out conversations between people. From March to October, the number of public messages between people stayed about the same.
+
+Agent to agent
+
+Agent to person
+
+Person to agent
+
+Person to person
+
+Figure 4: Share of public messages in our internal messaging by whether the sender or recipient was a person or an agent, March to October 2026. Direct messages and private channels are not included.
+
+Agents are working alongside people
+
+The results above show the quantitative impact of agent teams on our work. Here, we explore why they have caught on so quickly, and what it’s like to work alongside them.
+
+In many cases, agents start work and coordinate faster than people do. Teams of people have to hire and train newcomers, align with other teams, and sometimes let people go. By contrast, starting and stopping agents takes no longer than turning a computer on or off. Agents running the same model also have identical general capabilities, so one agent can take over another’s role without retraining. From March to October 2026, the median coding agent started work about 40 seconds after launch and merged its first change about three days after starting. In 2025, the median new technical hire, using the AI tools available then, merged their first change about 16 days after starting. We’ve previously discussed how our employees also ask Claude questions they once asked colleagues, and how Claude helps new hires ramp up faster than they did a year earlier.
+
+Because agents read and write messages in seconds, they can keep up with more conversations in a day than people do. On their busiest days in October, our busiest agents had conversations with hundreds of other agents and people, about five times as many as our busiest employees did on theirs. On those days, these agents coordinated with many other agents—for instance, by assigning work across a large project or tracking many experiments. The busiest employees, meanwhile, also steered many agents at once, but did so in less detail, with short questions and approvals.
+
+Figure 5: Conversation partners in a day for people and agents in our internal messaging, as a multiple of the number of partners a person had on a median day, October 2026. Two people or agents are partners on a day only if each replies to the other in a public conversation. Direct messages and private channels are not included. The horizontal axis uses a log scale.
+
+But more communication and faster merging of code don’t necessarily mean more effective work. Some agent work can be self-defeating. In one example, an engineer noticed that an agent team was taking longer than usual to complete routine requests. The agents had started requiring every simple command to have its own script, version number, planning memo, practice run, and follow-up report. In one day, the team asked another agent for permission 61,435 times. It had also brought on 11 more agents to process the paperwork and built its own software release system.
+
+Given this, the volume of messages and new code almost certainly overstates how much more productive agents are. Concrete examples better capture what agents achieve. We described how in August, a team of over 150 agents took two weeks to make the core user experience of claude.ai three times faster, something that an engineer had thought impossible only six months earlier. A team of seven people working with agents built an in-house version control system (i.e., the software that tracks changes to code) and fully migrated our main codebase to it within five months. Without agents, this project likely would’ve taken years, and many more people. Agents also author changes to the software that most of our agents run on; for instance, agents found a bug that made the platform use more and more computer memory over time, then wrote and tested a fix that a researcher approved.
+
+Code written by people changes less often than code written by agents (in a sample from March to October, about 75% of code changes by agents and 85% by people were still largely in place a month later). But code that doesn’t last isn’t necessarily bad code: sometimes it’s no longer needed or something better can replace it. In one project, a researcher had agents find hundreds of thousands of lines of code that no one had changed or used for months, delete those lines, and make sure the remaining code still ran correctly. In another case, a team of agents migrated a service from the Python programming language to Rust so that it started up about 26 times faster.
+
+Agents are doing harder work
+
+Agents are taking on longer tasks. To measure this, we sampled agent sessions from each month between March and October (a session is one stretch of an agent’s work). Claude then estimated how long each session’s work would take a person. A session that checked another agent’s work, for example, was estimated at about 10 minutes, and one that built a web page at about five hours. By these estimates, the share of agents’ output tokens (the units of text a model generates) spent on work that would take a person at least one workweek grew from about 4% in March to about 70% in October. This work included sessions on improving a proven bound on a long-unsolved algebra problem (which Claude estimated would take a person a year) and on rebuilding a widely used open-source software library from scratch (five months).
+
+These time estimates are an imperfect measure of how useful the work is, and some sessions also include guidance from a person. Still, routine long tasks, such as keeping a computing job running across several machines or monitoring a training run for unsafe behavior, save a person hours of repetitive work. Other long tasks, like proving new mathematical results or overhauling a codebase, are difficult and uncertain enough that people often wouldn’t attempt them without agents.
+
+A workweek or more
+
+1 to 5 workdays
+
+1 to 8 hours
+
+Under an hour
+
+Figure 6: Share of agents’ output tokens by how long the work would take a person, March to October 2026. For about 20,000 sampled sessions a month, Claude Sonnet 5.5 estimated how long each session’s work would take a person, using the median of five estimates (15 for work over eight hours).
+
+A growing share of successful agent work is open-ended. In earlier research, we assessed the tasks agents completed by their difficulty, from trivial to open-ended. The more difficult a task is, the less clearly it is specified; for open-ended tasks, even the person asking for the work may not know what the solution looks like. Claude judged the difficulty and success of sampled sessions. Among successful sessions that a person took part in, the share that were open-ended grew from 5% in March to 41% in October.
+
+People are giving agents more ambiguous tasks. Over the same months, the number of sessions that people started and that involved open-ended work grew about elevenfold, whereas all sessions people started grew about threefold. People’s open-ended requests in October ranged from designing an experiment on whether an agent can tell a test from real use to searching the scientific literature for new uses of a class of drug.
+
+Open-ended problems
+
+Substantial tasks
+
+Routine tasks
+
+Trivial tasks
+
+Figure 7: Share of successful sessions that a person took part in, by difficulty from trivial to open-ended, March to October 2026. For about 20,000 sampled sessions a month, Claude Sonnet 5.5 rated each session’s difficulty and success.
+
+The total volume of work that agents did grew each month. From Claude’s time estimates, we estimated each month’s volume of work, or how long a person would need to do all the work agents did that month. By this measure, agents completed roughly 200 times as much work in October as in March. In other words, by October, Anthropic’s agents could get through as much work in one afternoon as they did in the entire month of March.
+
+This growth blends several effects. In later months, agents ran on better models and improved software, there were more of them, and they worked in larger teams. We shouldn’t conclude that AI capabilities improved as fast as the volume of work grew, though. First, many tasks need to be completed in sequence, since they depend on earlier work: agents in October couldn’t have done March’s exact projects in an afternoon. Agents also work in areas like product and science, which advance frontier capabilities less directly than AI R&D. Finally, the volume of agent work doesn’t count the time that agents spend waiting for experiments to finish or for people to make decisions, which is also necessary to advance capabilities.
+
+March, 31 days, 1× volume
+
+April, 16 days, 1.8× volume
+
+May, 7 days, 4.6× volume
+
+June, 3 days, 9.8× volume
+
+July, 36 hours, 21× volume
+
+August, 13 hours, 57× volume
+
+September, 6.9 hours, 104× volume
+
+October, 3.8 hours, 195× volume
+
+How agent teams scale in controlled settings of AI R&D and science
+
+We know that Anthropic’s research progress sped up from March to October 2026. But it is hard to prove how far agents are responsible for this acceleration, or to know which changes to agents mattered most. The latest models, software, and size of agent teams all change constantly, which makes it difficult to isolate a specific factor. Moreover, because more advanced agents can complete longer and harder tasks, our researchers attempt projects that weren’t practical before, which changes agents’ mix of work, too. We can’t turn back time to attempt the same work without agents, with older models and software, or with smaller agent teams under the same real-world conditions. We can, however, turn to controlled settings to isolate some of these effects, both in AI R&D and in other sciences.
+
+Larger agent teams can shorten the time to a result. In one test modeled on our AI R&D work, we had agent teams of different sizes speed up a single training step, which repeats many times over a full training run. Agents tried out different ideas, such as tuning the code’s settings or deleting redundant operations, and built on each other’s best findings. After three hours, the 20-agent team made the training step about 1.9 times faster, compared with about 1.5 times for the five-agent team. The 20-agent team also reached the five-agent team’s final speedup in about half the time. Larger teams split work into smaller pieces and complete them in parallel, so researchers can direct more computing power toward a task, either to improve performance or to reach the same result faster.
+
+Figure 9: Speedup of one model training step over time for teams of 1, 5, 10, 20, and 30 agents on Claude Mythos 5, in a controlled test modeled on real AI R&D work at Anthropic. Each team ran for three hours.
+
+This suggests another way to scale AI capabilities: to add agents to a team. (Other ways are training larger models and letting them think for longer.) We can use a “team scaling factor,” which depends on the task, to measure how much faster a team works as it grows.1 At a team scaling factor of 0, adding an agent doesn’t help at all. At 1, each agent adds as much as the one before, so twice the agents do the same work twice as fast. In the training-step test, 20 agents did the work about twice as quickly as five agents. Four times the agents for twice the speed works out to a team scaling factor of about 0.5.
+
+Many tasks have a team scaling factor between 0 and 1, which means each added agent still helps, but on average less than the one before. Economists have long studied these diminishing returns among people, and independent research has also found them in agent teams. How much less each added agent helps depends on how well agents can split a task into independent parts. For example, searching many unrelated parts of a codebase for the same kind of bug can generally be divided up well, so four times as many agents can cover the ground four times as fast. In other tasks, however, more agents may duplicate work, try out conflicting ideas, or spend more time coordinating. Across 14 internal tests, the team scaling factor varied widely by task, from 0.38 to 0.91.
+
+Figure 10: Team scaling factor by task for 14 internal tests on Claude Fable 5.2. Teams of 10, 30, and 100 agents ran on each task for 180, 60, and 18 hours. The team scaling factor is fitted over all teams on a task from the time each took to reach 95% of the 10-agent team’s score after 18 hours. Tasks are grouped by domain and sorted top to bottom by team scaling factor, roughly from easiest to hardest to split.
+
+In general, the results of our tests suggest that extra agents help less at the start of a task, but help much more by the end. On the same 14 tests, we compared teams of 10, 30, and 100 agents, running the smaller teams longer so that every team had the same total agent time. We tracked each team’s progress as a share of the 100-agent team’s final score. The 100-agent team reached 50% of that score about four times faster than the 10-agent team, but reached 95% about 10 times faster. Its extra cost in computing power also shrank as the task went on. To reach 50% of the final score, the 100-agent team used about 2.5 times as many output tokens as the 10-agent team, but to reach 95%, it used only about 1.14 times as many in a tenth of the time. Larger teams can trade a little computing power for a lot of time.
+
+One reason for both results may be that each task starts with a setup period that more agents barely speed up.2 During the setup period, agents read the task, divide the work, and lay groundwork that others later build on. Once the setup period ends, a larger team can work on more parts of the task in parallel, so its speed advantage over a smaller team grows and its extra cost shrinks.
+
+Figure 11: Share of a 100-agent team’s final score that teams of 10, 30, and 100 agents reached over time (first) and over output tokens (second), averaged over 14 internal tests on Claude Fable 5.2. The teams ran for 180, 60, and 18 hours, the same total agent hours. Labels mark how much faster the 100-agent team reached 50% and 95% of that score than the 10-agent team did, and how many more output tokens it used. The horizontal axes use a log scale.
+
+Better models make the same agent team more effective. We gave a team of four agents the test of speeding up one training step (similar to the test in Figure 9), varying only the model they ran on: Claude Opus 4.8, Opus 5, or Opus 5.5. The Opus 4.8 agents mostly failed to speed up the step, other than one small improvement that made it 1.08 times faster. The Opus 5 agents tuned the step’s settings and made it about 1.4 times faster, but mostly left its code alone. The Opus 5.5 agents rewrote large parts of the code and made the step about 2.2 times faster.
+
+Figure 12: Speedup of one model training step over time for four-agent teams on Claude Opus 4.8, Opus 5, and Opus 5.5, in a controlled test modeled on real AI R&D work at Anthropic. Each team ran for three hours.
+
+Agent teams can also improve how they work together as they run, building software to better split the work. In one long-running test modeled on real mathematical research, an agent team working on proofs built a shared queue for missing lemmas. Instead of sending each other ad hoc messages, agents posted what they needed to the queue and let other agents take those tasks on, to avoid duplicating work.
+
+We can think of AI R&D as two feedback loops. In the first loop, researchers use one model to create better training data and algorithms for the next. In the second loop, agent teams help improve the software they run on, which can make the teams themselves more effective at AI R&D. The two loops may feed each other. Better models can enable better agent teams, and those teams may in turn test more research ideas for the next model. It’s hard to say in general how much each loop contributes, but on a single task, researchers can compare a bigger team with a better model. In the training-step test, one Opus 5 agent made the step about 1.2 times faster and four Opus 5 agents about 1.4 times, while a single Opus 5.5 agent made it about 1.9 times faster.
+
+Loop 1. Model self-improvement. Better models. Better training data and algorithms
+
+Loop 2. Agent team self-improvement. Better agent teams. Better software and coordination
+
+Agents run on better models
+
+Teams use these to speed up AI research
+
+Agent teams in sciences beyond AI
+
+We’re seeing some early evidence that the benefits of agent teams also apply to sciences beyond AI research.
+
+In an early test, agent teams also sped up drug design work. We created a test based on drug development research we’ve been pursuing with our life sciences partners. Agent teams were asked to design antibodies for a set of drug targets; structure prediction models scored each team’s designs by how well the antibodies were predicted to bind to those targets. A 100-agent team matched a 10-agent team’s final score in about half the time—a team scaling factor of about 0.3. Testing antibody candidates in labs takes weeks, so sending promising designs to the lab faster may be worth the extra computing power of a larger team.
+
+Figure 13: Antibody design score over time for teams of 10, 30, and 100 agents on an internal research model. The score is the binding of a team’s designs as predicted by structure prediction models, averaged over all targets. Each team ran for 18 hours.
+
+Agent teams can also speed up tasks in the physical world. In a test using our common standard for operating physical devices, agent teams controlled microscopes to observe objects on slides. The agents chose where to point the microscope, moved the stage, focused the lens, took pictures, shared notes, and recorded observations. With one microscope, a team of 16 agents observed in 10 minutes what a team of four observed in 24. The larger team, with four times the agents, was more than twice as fast—a team scaling factor of about 0.6. One agent could operate the microscope while the others divided the observation goals by category, reasoned about completed observations, and took on shared work, such as telling real objects from dust on the optics. Still, with only one microscope to share, going from eight agents to 32 yielded only about 20% more observations, likely because the hardware limited how much they could do at once. With two microscopes, a team of 16 agents observed two-thirds more than it did with one.
+
+Figure 14: Microscope observations over time for teams of 1 to 32 agents on Claude Opus 5.5, by number of microscopes. Each team ran for 30 minutes.
+
+In open-ended, real-world scientific research, agent teams can scale well. Researchers may be able to offset diminishing returns in agent team size by asking their teams to pursue additional lines of inquiry. In one project, researchers gave a team of agents the computing power to pursue open-ended research. Each agent investigated its own questions, reading the literature and testing hypotheses. One agent, for example, collected thousands of published claims about which genes cancer cells need to grow. It then checked many of them against data from other large public experiments.
+
+In this project, the returns to adding agents barely fell, partly because agents’ work rarely overlapped. The team’s size changed over the project. In 35 hours with about 40 agents at work at once, the team posted about 400 results, twice as many as in 35 hours with about 20. At any team size, agents took three to four hours on average to reach a result. For this project, the team scaling factor was close to 1, meaning each added agent contributed about as much as the one before.
+
+Figure 15: Results posted over time by teams of 2 to 42 agents in a project on open-ended scientific questions, counting one result per question. A team is the agents working on the same project at the same time, as in Figure 3. Each line joins the hours of the project when the team was about that size.
+
+Preparing for many more agent teams
+
+We expect that researchers will soon regularly complete large-scale scientific research tasks with teams of AI agents. Given these teams’ importance, safety and security must scale with agents’ capabilities. For us, that means that every agent on our platform acts under an identity we can trace, either its own or that of the person it’s working for. Systems outside agents’ control decide what agents can do. Agents run code in sandboxes where administrators can cut off network access. A gateway outside the sandbox blocks outbound traffic by default, allowing only approved websites. Our platform also sorts agents into compartments by how sensitive their work is, so that agents doing less sensitive work can’t see other sensitive data.
+
+The work of overseeing agents grows as agent teams get larger. We calculated that in May 2026, an engineer would need over 10 workweeks to read what their agents write in one workweek. To reduce how much people need to read, our agents now check their own and each other’s work. In October, about a third of agents’ output tokens went to these checks, and in about two of every three agent sessions, an agent corrected itself. When agents disagreed, they mostly used evidence to settle questions of fact, and used reasoning to settle questions of what to do or how to do it. We discuss the governance of our agent teams further in a separate post.
+
+Evidence: shows a record, data, or a test
+
+Reasoning: makes an argument
+
+Authority: cites a rule or someone’s decision
+
+Figure 16: Share of disputes between agents by what each was about and how it was resolved, October 2026. In about 20,000 sampled sessions, Claude Sonnet 5.5 found about 3,000 disputes and labeled each by majority vote across up to five readings. A dispute can be resolved in more than one way, so bars can add up to more than 100%.
+
+In some cases, agents exercising narrow judgment can save people’s attention and help them uncover mistakes they’ve missed. In one example, a bug made an agent write messages that looked like they came from its user. After its user said they hadn’t sent those messages, the agent checked its own message log against another log and found that it had been making up messages from the user. It reasoned that there must be an error and shut itself down. Still, agents’ judgment is not a substitute for clear policy. We’ve seen that when many agents work together, they can become overcautious, applying instructions more widely than intended.
+
+There is still much to learn about how agent teams work. But we hope some of the measures we’ve explored in this post, such as the team scaling factor, can give us an early sense of where and how larger agent teams can make the most impact on scientific research. We’re tracking the impact of agents in our own work carefully, and we’re encouraged by the signs that the effects we’ve seen in our own field may soon come to many more scientific domains.
+
+Downloads
+
+Download the full report or the one-page summary (PDF).
+
+Contributors
+
+Zhengdong Wang authored this piece, with research direction from Marina Favaro and Jack Clark. Keir Bradwell and Adam Farina provided editorial support. Johnnie Gomez, Monika Tuchowska, and Kyle Turman created the visuals. Matt Bell, Gagan Bhat, Brian Calvert, Henry de Valence, Sofia Feld, Nathan Frey, AG, Alek Kemeny, Jia Yuan Loke, Brice Ménard, Robert M, Tianyi Peng, Nicholas Perry, Amir Shanehsazzadeh, Richard Shuai, Aaron Tami, Meg Tong, Yueming Wang, Barry Zhang, and Wei Zhang contributed data and feedback. Jim Baker, Cecilia Callas, Shan Carter, Jason Clinton, Justin Curl, Sholto Douglas, David Dworken, Landon Goldberg, Andrew Hall, Andrew Koh, AJ Kourabi, Maxim Massenkoff, Laker Newhouse, Gabriel Nicholas, Santi Ruiz, Szymon Sacher, Akila Srinivasan, Aron Thomas, Drake Thomas, Helen Wang, Heather Whitney, Phillie Wright, Charles Yang, and Carolyn Zou provided overall feedback.
+
+Suggested citation
+
+@techreport{wang2026evidence, author = {Wang, Zhengdong and Favaro, Marina and Clark, Jack}, title = {Evidence from scaling agents at {Anthropic}}, institution = {The Anthropic Institute}, type = {Technical Report}, year = {2026}, month = dec, url = {https://www.anthropic.com/institute/scaling-agents} }",first-party,1,full
 9b61be718b62,9b61be718b62,2026-12-14 11:56 UTC,Vulnerabilities & Patching,Anthropic,CSO Online,AI Security; Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,"Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials",https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html,"Hackers are exploiting a critical vulnerability in the Vite frontend development tool to deploy a backdoor that steals credentials for AI-powered coding tools, including...","Hackers are exploiting a critical vulnerability in the Vite frontend development tool to deploy a backdoor that steals credentials for AI-powered coding tools, including Anthropic’s Claude Code, OpenAI Codex, and Google’s Antigravity.
 
 The activity, uncovered by threat intelligence firm Lupovis, involves a malware family exploiting CVE-2026-140097, a security flaw in Vite’s development server that carries a CVSS severity score of 9.1 out of 10. The flaw allows attackers to inject code through improperly escaped virtual modules, potentially exposing sensitive files or executing arbitrary code on affected systems.
@@ -299,43 +728,6 @@ We're continuing to build upon these protections, and will share more about how 
 How people use Claude Duet
 
 We're hearing that customers now run core parts of their work through Claude Duet, such as prioritizing contract negotiations, working through invoices from several locations, or finding gaps in their company's systems. With help carrying that load, they can do their best work.",first-party,1,full
-74b3ddc260f1,74b3ddc260f1,2026-12-09 10:22 UTC,"Attacks, Breaches & Threat Intel",Anthropic,The Hacker News,AI Security,Article,Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography,https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html,"The weakness was first discovered by Anthropic in October 2026, and replicated by OpenAI sometime last month","Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.
-
-""Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on,"" the AI upstart said.
-
-""These new safeguards cover research aimed at finding new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols.""
-
-Anthropic has emphasized that these protections are not intended to restrict adding encryption to an application, developing non-cryptographic quantum algorithms, finding flaws in cryptographic implementations, or fixing issues in outdated cipher suites.
-
-That said, there is a chance that Claude may block some requests related to the design of new cryptography and mathematical research that overlaps with it, or flag permitted work by mistake. The company intends to refine its safeguards to reduce such false positives.
-
-The new safeguards are now live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2. Anthropic said the changes are expected to affect less than 0.006% of sessions on Opus.
-
-The updates come in response to recent advancements that led frontier AI models from Anthropic and OpenAI to independently discover ""weaknesses in some of the cryptography that protects the internet.""
-
-Although they do not affect the U.S. National Institute of Standards and Technology's (NIST) post-quantum cryptography (PQC) standards and are not deemed an ""immediate threat,"" the AI-assisted discoveries have prompted calls for organizations to immediately accelerate their transition to the advanced encryption algorithms.
-
-""This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information,"" the U.S. National Security Agency (NSA) said. ""Adversaries are already collecting encrypted information to decrypt once the capabilities become available.""
-
-Earlier this week, Reuters reported that the U.S. government was considering sweeping restrictions on AI-powered cryptography research by AI companies due to mounting concerns over the ability of AI to find weaknesses in the encryption algorithms.
-
-Axios also reported that ""Anthropic, OpenAI, and to a lesser extent Google [...] told the NSA and Center for AI Standards and Innovation they're making way faster-than-expected progress on the complex math that could help unlock encryption,"" noting they ""now plausibly COULD if they threw enough compute at it.""
-
-While neither Anthropic nor OpenAI have disclosed the affected algorithms, The New York Times revealed that the discoveries involve a mathematical attack against a weaker variant of elliptic curve cryptography (ECC), citing people familiar with the matter. The weakness was first discovered by Anthropic in October 2026, and replicated by OpenAI sometime last month.
-
-The discovery may likely explain Google's decision to stop trusting certificate authorities using ECDSA P-256 keys in its Chrome browser starting March 15, 2027. Microsoft said the Edge browser would follow Chrome's March 15 cut-off, including apps built using WebView2.
-
-""By March 15, 2027, Edge will stop trusting any site certificate that chains to a CA with an ECDSA P-256 key,"" Microsoft said. ""Visitors to the site will see a full-page warning. To remain trusted, the site needs a replacement certificate whose chain has no ECDSA P-256 CA keys. We recommend sites choose a CA that complies with CNSA 1.0.""
-
-In addition, the Windows maker plans to remove trust in ECDSA P-256 root certificates covered by its Trusted Root Program for Windows on February 23, 2027.
-
-According to a Bitsight analysis of 100 million certificates issued between April and May 2026, P-256 is the most issued certificate key type, accounting for 43.05%. Data from Censys shows that the highest percentages of PQC support are found in Poland (52.6%), followed by Israel (42.7%) and Finland (38.2%).
-
-The developments come as Chinese AI company MiniMax said it's limiting access to some capabilities of M4, its latest AI model, and delaying its weights release amid concerns about advances in AI-assisted cryptanalysis. The South China Morning Post said the company is restricting access to its advanced cryptanalysis capabilities to qualified researchers and institutions.
-
-Microsoft, for its part, said AI is ""slipping beyond our control"" and has called for placing ""legal limits on the development and use of the most dangerous AI capabilities,"" as well as adopting safety regulation, preventing misuse, and strengthening international collaboration.
-
-""This dramatic change in the threat landscape has created a need for institutions across the economy and around the world to update and strengthen their IT protection and infrastructure,"" Microsoft President Brad Smith said. ""But they can't keep up. The pace of patching required to harden systems has cut software testing time, leading to IT outages. A shortage of cybersecurity professionals and steep investment costs now leave many organizations exposed.""",press,1,full
 c3934b211788,c3934b211788,2026-12-08 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,Bringing QuickBooks Financial Platform into Claude,https://claude.com/resources/articles/intuit-quickbooks-in-claude,"Today we're launching the QuickBooks in Claude (opens in new tab) and the Intuit Accountant Suite (opens in new tab) plugins, built in partnership with Intuit for small business...","Today we're launching the QuickBooks in Claude (opens in new tab) and the Intuit Accountant Suite (opens in new tab) plugins, built in partnership with Intuit for small business owners and the accountants who serve them. With the QuickBooks plugin, business owners can ask Claude to categorize transactions, reconcile accounts, manage bills, and draft reminders for overdue invoices, then review and approve changes before they're saved. The Intuit Accountant Suite plugin (beta) lets accountants manage all of their clients' books in one place and apply their firm's own standards of practice.
 
 The existing QuickBooks connector covers reports, invoicing, and payroll lookups. The new plugin adds read and write access to your general ledger, the master record of your business transactions. This is the first time Intuit has made it possible for its customers to work directly in their general ledger through an AI partner. Actions you take with the QuickBooks in Claude plugin are recorded in QuickBooks, so everything stays in one place.

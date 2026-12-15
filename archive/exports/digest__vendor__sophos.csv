@@ -524,23 +524,6 @@ Block: block any download or command-and-control IP addresses the check found, a
 Rotate everything: machine keys, all the secrets listed above, and any credentials the attacker may have seen.
 
 Tell us: reply on your MDR case with what you found and what you've done.",first-party,36,full
-0d30b90de93f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Network Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance,"Turn it on globally first: if the global setting is off, per-server settings have no effect","Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
-
-Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
-
-Deploy agents to every unprotected device. Help customers find servers and computers that have no Sophos agent by comparing the Sophos Fusion device list with Active Directory and their asset inventory, then install one on each. Start with internet-facing servers. Use the Server installer for servers and the Endpoint installer for Windows and macOS computers. Devices must be able to reach Sophos Fusion, so customers may need to adjust routing or firewall rules. See Install software.
-
-Check your threat policy. Verify that any disabled setting has a valid reason, and enable it if not. Your account health check shows what is disabled and is recommended to be enabled: https://fusion.sophos.com/manage/account-health-check-report
-
-Additionally, make sure IPS is on for Servers and Endpoints where possible:
-
-Threat Protection Policy:
-
-Protect Network Traffic ->
-
-Prevent malicious network traffic with packet inspection (IPS).
-
-Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.",first-party,36,full
 6adf051e3d8d,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos MDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance,"We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer","Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
 
 We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
@@ -550,11 +533,6 @@ Help us act faster. Set your response mode to Authorize and deploy agents everyw
 Act on every recommendation we send.
 
 If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.",first-party,36,full
-5bf8185f808f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance,Use the Threat Hunt Assistant,"Please refer to the guidance below for Sophos EDR and XDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Use the Threat Hunt Assistant. It is your NemesIIS threat hunting expert, trained on the latest Sophos intelligence and improving continuously.
-
-Learn where to find it, which prompts to use, and next steps if a threat is detected: Threat Hunt Assistant",first-party,36,full
 34dfc0bee2b8,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management; Attack Surface Discovery,Article,NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance,Open the latest external vulnerability and attack surface management reports in Report History,"Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
 
 Scans now detect NemesIIS. Tenable has released plugins to detect the CVE on Windows systems.
@@ -564,21 +542,6 @@ Find exposed servers. Open the latest external vulnerability and attack surface 
 Check scan scope. Confirm that all your organization's domains and external IP addresses are in scope, or exposed servers won't appear in the reports. See Managed Risk setup.
 
 Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.",first-party,36,full
-4b2e37a5d36a,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Network Security; Vulnerability Management; Server & Workload Protection; Cloud IPS,Article,NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance,"Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths","Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Reduce exposure. Remove port forwards and NAT rules for IIS apps that don't need to be public, and put admin portals such as Exchange, SharePoint and RD Web Access behind ZTNA or a VPN with MFA. Servers that can't be patched and rebooted in time, including Server 2012 and 2012 R2, should come off untrusted networks.
-
-Geoblock. Block inbound traffic from countries with no business reason to reach your IIS servers: a Drop rule at the top of the rule list, source and destination zones set to Any, countries as the source. See Block countries using a firewall rule. It reduces noise but is not a silver bullet, so patching is still required.
-
-Check your web server protection (WAF) rules. Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths. Firewall rules aren't evaluated for traffic to a WAF interface, so use a blackhole DNAT rule or the WAF blocked countries setting instead.
-
-Turn on IPS, including on WAF rules. Apply an IPS policy to every rule that allows inbound traffic to IIS servers, set to Drop rather than alert only, with the latest signatures, including signature IDs 2313414, 67593, 67594, 67595 . Check the Sophos advisory and Counter measures for updates. Verify that firewalls have automatic signature pattern updates enabled and are running the latest signature packs containing coverage for CVE-2026-142748
-
-Contain a compromised web server. Block outbound traffic from web servers by default, including raw IP addresses and high ports such as 8000 to 8999, and investigate any traffic to port 8008, a sign of tunnelling out. Keep IIS servers in their own DMZ and block RDP, SMB, RPC and SSH from them to your internal network. In the cloud, also block 169.254.169.254.
-
-Turn on Active Threat Response (ATR) and Synchronized Security. Set ATR to log and drop, where your license includes it (Xstream Protection bundle). With Synchronized Security, the firewall can isolate a server when endpoint sees w3wp.exe launching suspicious processes. With the network protection bundle, you can start an ATR trial from Fusion if you haven't used a free trial in the last 90 days.
-
-Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry.",first-party,36,full
 ea23a0fce28d,ea23a0fce28d,2026-12-11 00:00 UTC,General Security News,Sophos,Sophos Blogs,AI Security; Identity Security Posture Management; Threat Intelligence,Article,"ARTEX: what Sophos MDR is seeing, and what we're doing about it",https://www.sophos.com/en-us/blog/artex-what-sophos-mdr-is-seeing-and-what-we-re-doing-about-it,” What Sophos is doing about it First: Hunting Our threat hunters began profiling how everyday AI tools behave on customer systems when Sophos AI Defense launched,"In July, ARTEX was an open-source project on GitHub. By November, the FBI was warning about it. Since then, a lot of our MDR customers have asked us the same thing: am I covered?
 
 Short answer: yes. ARTEX doesn't bring new attacks. It takes the ones we deal with every day, runs them faster, and doesn't give up easily. Here's what we've seen, what we're doing, and a few things worth checking on your side.
@@ -666,3 +629,40 @@ FBI December PSA on automated defences, via BleepingComputer
 Sophos advisory: CVE-2026-142748
 
 BleepingComputer: NemesIIS widely exploited",first-party,1,full
+5bf8185f808f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance,Use the Threat Hunt Assistant,"Please refer to the guidance below for Sophos EDR and XDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+Use the Threat Hunt Assistant. It is your NemesIIS threat hunting expert, trained on the latest Sophos intelligence and improving continuously.
+
+Learn where to find it, which prompts to use, and next steps if a threat is detected: Threat Hunt Assistant",first-party,36,full
+0d30b90de93f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Network Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance,"Turn it on globally first: if the global setting is off, per-server settings have no effect","Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
+
+Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
+
+Deploy agents to every unprotected device. Help customers find servers and computers that have no Sophos agent by comparing the Sophos Fusion device list with Active Directory and their asset inventory, then install one on each. Start with internet-facing servers. Use the Server installer for servers and the Endpoint installer for Windows and macOS computers. Devices must be able to reach Sophos Fusion, so customers may need to adjust routing or firewall rules. See Install software.
+
+Check your threat policy. Verify that any disabled setting has a valid reason, and enable it if not. Your account health check shows what is disabled and is recommended to be enabled: https://fusion.sophos.com/manage/account-health-check-report
+
+Additionally, make sure IPS is on for Servers and Endpoints where possible:
+
+Threat Protection Policy:
+
+Protect Network Traffic ->
+
+Prevent malicious network traffic with packet inspection (IPS).
+
+Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.",first-party,36,full
+4b2e37a5d36a,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Network Security; Vulnerability Management; Server & Workload Protection; Cloud IPS,Article,NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance,"Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths","Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+Reduce exposure. Remove port forwards and NAT rules for IIS apps that don't need to be public, and put admin portals such as Exchange, SharePoint and RD Web Access behind ZTNA or a VPN with MFA. Servers that can't be patched and rebooted in time, including Server 2012 and 2012 R2, should come off untrusted networks.
+
+Geoblock. Block inbound traffic from countries with no business reason to reach your IIS servers: a Drop rule at the top of the rule list, source and destination zones set to Any, countries as the source. See Block countries using a firewall rule. It reduces noise but is not a silver bullet, so patching is still required.
+
+Check your web server protection (WAF) rules. Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths. Firewall rules aren't evaluated for traffic to a WAF interface, so use a blackhole DNAT rule or the WAF blocked countries setting instead.
+
+Turn on IPS, including on WAF rules. Apply an IPS policy to every rule that allows inbound traffic to IIS servers, set to Drop rather than alert only, with the latest signatures, including signature IDs 2313414, 67593, 67594, 67595 . Check the Sophos advisory and Counter measures for updates. Verify that firewalls have automatic signature pattern updates enabled and are running the latest signature packs containing coverage for CVE-2026-142748
+
+Contain a compromised web server. Block outbound traffic from web servers by default, including raw IP addresses and high ports such as 8000 to 8999, and investigate any traffic to port 8008, a sign of tunnelling out. Keep IIS servers in their own DMZ and block RDP, SMB, RPC and SSH from them to your internal network. In the cloud, also block 169.254.169.254.
+
+Turn on Active Threat Response (ATR) and Synchronized Security. Set ATR to log and drop, where your license includes it (Xstream Protection bundle). With Synchronized Security, the firewall can isolate a server when endpoint sees w3wp.exe launching suspicious processes. With the network protection bundle, you can start an ATR trial from Fusion if you haven't used a free trial in the last 90 days.
+
+Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry.",first-party,36,full

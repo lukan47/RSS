@@ -1,4 +1,76 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+f53b7cbc6061,f53b7cbc6061,2026-12-15 09:17 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Security Affairs,Endpoint Security; Threat Intelligence,Article,New Zealand Police Seize Infrastructure in KAZU Ransomware Investigation,https://securityaffairs.com/205588/cyber-crime/new-zealand-police-seize-infrastructure-in-kazu-ransomware-investigation.html,They believe these actions have significantly disrupted KAZU’s ability to launch further attacks,"New Zealand police arrest a Moroccan national over the KAZU ransomware attack on health provider ManageMyHealth.
+
+Moroccan authorities have arrested a suspect accused of operating the ransomware group behind the 2025 ManageMyHealth cyberattack in New Zealand. The arrest was made under the supervision of the public prosecutor as part of an ongoing investigation.
+
+The arrest follows an investigation by New Zealand Police’s cybercrime unit. The attack affected about 100,000 current and former patients across the country, and the attackers allegedly stole sensitive personal and health information.
+
+“The alleged offender in the investigation was arrested under the supervision of the competent public prosecutor’s office.” reads the press release published by the New Zealand Police. “The operation followed a New Zealand Police cybercrime unit investigation into an attack that affected approximately 100,000 current and former patients across New Zealand, and the alleged theft of sensitive personal and health information.”
+
+The group behind it is called KAZU. In December 2025, it claimed responsibility for the MMH attack and used its dark web leak site to demand a ransom of about $111,000 NZD. It also threatened to publish the stolen health information.
+
+Police worked closely with the National Cyber Security Centre (NCSC), Health New Zealand and MMH to respond to the attack. Their cooperation turned the investigation into a joint international operation, which led to the arrest of a Moroccan national. Investigators also seized servers and digital evidence that could help identify other people involved in the operation.
+
+The MMH attack was not an isolated incident. According to police, the KAZU ransomware group has targeted at least 42 victims worldwide over the past 12 months. Its attacks have affected organisations in several countries, causing major disruption and financial losses.
+
+Police say the arrest and the seizure of infrastructure have dealt a serious blow to the group’s operations. They believe these actions have significantly disrupted KAZU’s ability to launch further attacks. However, the full impact remains to be seen as the investigation continues.
+
+Police worked closely with the National Cyber Security Centre (NCSC), Health New Zealand and MMH to support the response. That collaboration let the investigation grow into a multi-agency international operation, and it ended in the arrest of a Moroccan national. Investigators also seized infrastructure and digital evidence that may help them identify other offenders linked to the operation.
+
+“The KAZU ransomware group is linked to at least 42 victims worldwide over the past 12 months, with ransom demands ranging from approximately $74,000 to $925,000 NZD.” continues the press release “The group targeted organisations across multiple countries, causing significant disruption and financial harm.”
+
+Police say the arrest and the seizures have dealt a significant blow to the group’s operations. They believe it has significantly disrupted KAZU’s ability to keep offending. That’s a measured claim, and it’s worth keeping it that way until the investigation says more.
+
+Detective Inspector Stuart Mills manages the Intercept and Technology Operations Group in the National Criminal Investigations Group. He says the arrest shows cybercriminals can’t assume they’re out of reach.
+
+“This arrest sends a clear message that cybercriminals cannot hide behind keyboards, fake identities or international borders.” Detective Inspector Mills says.
+
+Mills says the arrest is an important step towards holding those responsible to account. He urges victims to contact Police and the NCSC early. He also highlights the value of international cooperation and thanks the partners who helped the investigation.
+
+Those partners include US Homeland Security Investigations, the US Department of Justice, the US Army Criminal Investigation Division, the Naval Criminal Investigative Service and the IRS Criminal Investigation unit. The Royal Moroccan Gendarmerie’s Judicial Analysis and Processing Unit (UTAJ) also took part. That’s a long list of agencies for people who thought a fake identity would be enough.
+
+US Homeland Security Investigations has published its own release on a Denver-led investigation that led to the seizure of a domain used for alleged cybercrimes. New Zealand Police link to it from their statement.
+
+“Investigations are ongoing to identify any additional individuals involved in the offending.” the press release concludes. “As criminal proceedings are now before the courts in Morocco and enquiries continue internationally, Police are unable to comment further on the investigation at this time.”
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, KAZU ransomware)",press,1,full
+fd034df7c341,fd034df7c341,2026-12-15 06:00 UTC,General Security News,Secureworks,The CyberWire,AI Security,Podcast,The infrastructure behind the intelligence,https://thecyberwire.com/podcasts/authorized-intelligence/6/notes,"This week on Authorized Intelligence, Cal Al-Dhubaib speaks with David Linthicum, founder of Linthicum Research and former Chief Cloud Strategy Officer at Deloitte, about the...","This week on Authorized Intelligence, Cal Al-Dhubaib speaks with David Linthicum, founder of Linthicum Research and former Chief Cloud Strategy Officer at Deloitte, about the hidden costs and risks of enterprise AI adoption. They discuss the dangers of overhyped agentic AI, the dependencies organizations may not realize they have, and why security, governance, and resilience need to come before ambitious AI deployments.
+
+What You’ll Learn
+
+Why agentic AI may be getting ahead of itself: Organizations are rushing toward new AI capabilities without fully understanding the use cases, architecture, and risks involved.
+
+How invisible dependencies create enterprise risk: AI applications often rely on layers of cloud services and frontier models, making outages, reliability, and costs harder to anticipate.
+
+Why shadow AI is a growing security concern: Unapproved tools can expose sensitive company data, create governance gaps, and introduce vulnerabilities across everyday business operations.
+
+What it really takes to build resilient AI systems: Security, data governance, and reliable infrastructure need to be included in the cost and planning of AI projects, not treated as afterthoughts.
+
+Key Moments
+
+00:00 What is overhyped and underhyped about AI?
+
+02:30 How are hidden cloud dependencies creating new risks?
+
+05:00 Why has AI resilience become such an urgent concern?
+
+09:45 Where are organizations falling short on AI security and governance?
+
+15:00 How can leaders make the business case for investing in resilience?
+
+20:00 Why does successful AI adoption require organizational change?
+
+About David Linthicum
+
+David Linthicum is the founder of Linthicum Research and former Chief Cloud Strategy Officer at Deloitte. With more than 30 years of experience in enterprise technology, he has authored more than a dozen books, published over 70 LinkedIn Learning courses, and built an audience of more than half a million YouTube subscribers. He is also the host of Cloud Computing Insider and David Linthicum Is Not AI.
+
+Listen & Subscribe
+
+If you enjoyed this episode of Authorized Intelligence, subscribe wherever you listen to podcasts and leave us a rating or review. Have a question or a topic you’d like Cal to explore? Get in touch with us through ⁠authorizedintelligence.fm⁠.",press,1,full
 dd172a63f0bd,dd172a63f0bd,2026-12-14 18:17 UTC,"Policy, Legal & Compliance",Secureworks,Google News: SonicWall,N/A,Article,Operation Dystopia Disrupts Akira Infrastructure; Romanian Suspect Arrested · cyber.hendryadrian.com,https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5UTA0Y0hJSmNqbVV5MGo5NldveWQzaVQ2WmIzWFdpbU5EZlJvdzhZb3dVZHB6WHZQQlhV?oc=5,,,aggregator,0,none
 32681c6f30a1,32681c6f30a1,2026-12-14 13:45 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Security Affairs,Other/General,Article,UK Accuses Russian FSB Unit of Targeting Energy Infrastructure,https://securityaffairs.com/205512/security/uk-accuses-russian-fsb-unit-of-targeting-energy-infrastructure.html,The UK accuses Russia’s FSB of targeting energy infrastructure and warns that Russian cyber threats against critical services are growing,"The UK accuses Russia’s FSB of targeting energy infrastructure and warns that Russian cyber threats against critical services are growing.
 

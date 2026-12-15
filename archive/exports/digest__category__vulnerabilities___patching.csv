@@ -1,4 +1,269 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+cb4647a8c5d1,cb4647a8c5d1,2026-12-15 11:15 UTC,Vulnerabilities & Patching,,Infosecurity Magazine,Vulnerability Management,Article,Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities,https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/,The report recommended that security teams take an inventory of internet-facing components to discover all unpatched legacy flaws as part of their vulnerability management...,"The report recommended that security teams take an inventory of internet-facing components to discover all unpatched legacy flaws as part of their vulnerability management practices.
+
+“Even when a vulnerability feels like old news, it can still be (and likely still is) being actively probed. Against a backdrop of increased CVE volume, organizations must balance prioritizing new vulnerability remediation with addressing their full vulnerability backlog,” the Fastly researchers wrote.
+
+Most (93%) of the legacy vulnerability probes were found to come from the following sources:
+
+A known commercial vulnerability-scanning service
+
+A self-identified scanning tool
+
+An actor who probed ten or more organizations the same day
+
+Exploit Attempts Take Place Within Hours
+
+The Fastly Threat Insights report, published on December 15, highlighted the shrinking patch window for security teams.
+
+The cloud platform provider tracked six web-exploitable vulnerabilities disclosed between late August and late October 2026. Of these, two saw exploit attempts before the vendor disclosed the flaw.
+
+The Adobe Commerce StyleSmuggler (CVE-2026-75650) flaw had exploit attempts about 70 hours prior to Adobe’s public advisory.
+
+Meanwhile, Fastly observed exploit attempts of PHP2Shell (CVE-2026-109618 and CVE-2026-109619), about 9.5 hours before the coordinated advisories.
+
+For the other four vulnerabilities tracked by the researchers, the observed exploit activity arrived between about 10 hours and two days after the vendor advisory. In one case, large-scale activity began within an hour of a technical write-up.
+
+“Our findings indicate that a handful of actors move on very little information: The period before a public PoC seems to belong to a few capable actors, while everyone else takes action after official writeups are released,” Fastly noted.
+
+The researchers warned that attackers’ deployment of AI agents will see the patch window continue to shrink.
+
+In this environment, they said that defenders should treat a patch commit, a downloadable fixed build or a write-up as the real start of their organization’s exposure window. These are often publicized a day or more before the CVE record is released.
+
+“For simple bug classes, you should assume a working exploit exists from that point in time. Teams should consider how their security operations can be updated to embed AI to help combat the speed and velocity of threats,” they added.",press,1,full
+790ae82ce936,747ae08aa600,2026-12-15 10:03 UTC,Vulnerabilities & Patching,ESET,Security Affairs,Vulnerability Management; Server & Workload Protection,Article,ESET identified a self-spreading worm that exploits the NemesIIS vulnerability,https://securityaffairs.com/205607/hacking/eset-identified-a-self-spreading-worm-that-exploits-the-nemesiis-vulnerability.html,The worm is just one of many threats exploiting the vulnerability,"ESET found a worm that scans the internet for IIS servers and exploits NemesIIS (CVE-2026-142748). Ransomware, miners and AI agents are already using the flaw.
+
+Researchers have disclosed a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw NemesIIS (CVE-2026-142748, CVSS score of 9.8) to break into vulnerable servers. ESET found it. The flaw lets an attacker run code remotely without logging in.
+
+ESET described the worm in a series of posts on X.
+
+“Named NemesIIS Autohunt by its authors, the worm is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers. It supports both attacker-specified targets and automatic victim selection.” reads the first post.
+
+#BREAKING #ESETresearch identified a self-spreading worm that exploits the #NemesIIS vulnerability (CVE-2026-142748). Named NemesIIS Autohunt by its authors, the worm is designed to discover, exploit, and report internet-facing Microsoft IIS / https://t.co/6HgZoweSpJ web servers.… pic.twitter.com/8tC1zlSinZ
+
+— ESET Research (@ESETresearch) December 14, 2026
+
+For automatic targeting, the worm picks countries at random. About 70% of the time it draws from a preferred list of 34 countries, including the US, China, Russia, the UK, France, Germany, the Netherlands, Canada, Australia and Japan. The other 30% of the time it draws from a broader list of 74 countries, such as Vietnam, Thailand, Turkey, Romania, Indonesia, the Philippines, India, Brazil, Mexico and Argentina.
+
+“The worm then downloads the selected country’s IP zone list from the legitimate www.ipdeny[.]com service, randomly selects a /16 block, and exhaustively scans it on ports 80 and 443 using 512 concurrent threads.” Eset states. “It then fingerprints the discovered hosts to identify those running IIS/ASP.NET”
+
+The worm then downloads the selected country's IP zone list from the legitimate www.ipdeny[.]com service, randomly selects a /16 block, and exhaustively scans it on ports 80 and 443 using 512 concurrent threads. It then fingerprints the discovered hosts to identify those running…
+
+— ESET Research (@ESETresearch) December 14, 2026
+
+The worm’s main goal is to download and install additional malware. It retrieves a file called iis.exe from three websites:
+
+i.jiancai008[.]com/sys/iis.exe
+
+i.zhzy999[.]net/sys/iis.exe
+
+x.trustx[.]cc/sys/iis.exe
+
+The worm also uses ftp.jiancai008[.]com and i.jiancai008[.]com as command servers. Infected systems send confirmation messages to x.trustx[.]cc/iispost.php. Security teams can block these domains to help prevent further infections.
+
+“The worm appears to have been written by a Chinese-speaking author, as all progress and status messages are in Simplified Chinese. The payload is a downloader that fetches the next-stage malware.” ESET states.
+
+The worm is just one of many threats exploiting the vulnerability. Previdian has recorded more than 289,100 exploitation attempts, coming from 3,647 attacker IP addresses across 76 countries. Acronis identified at least eight different operations using the same exploit within 48 hours of Microsoft’s security update. Attackers used it to install several types of malware, including Cobalt Strike, tools that steal cloud credentials, and information stealers with remote access capabilities.
+
+Ransomware operators are also exploiting the flaw. Unit 42 documented attacks using NemesIIS to deploy the Mallox ransomware. Attackers created hidden administrator accounts and installed cryptominers.
+
+At least one cluster created a hidden local administrator called “nmsadm” and turned on Remote Desktop Protocol and a WinRM listener. Unit 42 warns that an internet-facing vulnerable host can become an entry point to the rest of the environment. Code runs in the context of the IIS worker process, which can mean data theft, stolen credentials and tokens, lateral movement and privilege escalation, and exposure of partners through servers that hold API keys or integrations.
+
+If you run internet-facing IIS, apply the December 2026 updates and restart the affected systems. Keep your IIS request logs and endpoint security logs, audit your environment for web shells, and rotate credentials wherever you suspect compromise. Patching alone won’t remove a shell that’s already there.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, NemesIIS)",press,36,full
+7b865927b051,747ae08aa600,2026-12-15 14:57 UTC,Vulnerabilities & Patching,,The Hacker News,Vulnerability Management; Server & Workload Protection; Identity Security Posture Management,Article,Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers,https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html,""" These attack waves are part of many such intrusions leveraging ARTEX and other agentic frameworks to exploit CVE-2026-142748 and CVE-2026-105519, a separate critical...","Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.
+
+The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution.
+
+""Named NemesIIS Autohunt by its authors, the worm is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers,"" ESET said in a series of X posts.
+
+The malware supports both attacker-specified targets and automatic victim selection. For the latter, it randomly selects countries, with a nearly 70% probability of choosing from a preferred list of 34 countries, including the U.S., China, Russia, the U.K., France, Germany, the Netherlands, Canada, Australia, and Japan, among others.
+
+The has a 30% probability of choosing from a broader list of 74 countries, such as Vietnam, Thailand, Turkey, Romania, Indonesia, Philippines, India, Brazil, Mexico, Argentina, and more.
+
+In the next phase, it downloads the selected country's IP zone list from, ipdeny[.]com, selects a /16 block at random, and then exhaustively scans it on ports 80 and 443 using 512 concurrent threads. The end goal is to fingerprint the discovered hosts to identify those running IIS/ASP.NET and attempt to exploit them using CVE-2026-142748 and deliver next-stage malware.
+
+""The worm appears to have been written by a Chinese-speaking author, as all progress and status messages are in Simplified Chinese,"" ESET said. ""The payload is a downloader that fetches the next-stage malware.""
+
+NemesIIS Comes Under Broad Exploitation
+
+The development comes as the vulnerability has witnessed more than 289,100 exploitation attempts to date from 3,647 unique attacker IP addresses located in 76 countries, according to Previdian. As of December 12, 2026, at 1:33 p.m. UTC, Huntress has seen at least 3,395 servers in about 3,066 organizations under 1,584 partners impacted by the flaw.
+
+Acronis has counted at least eight operations using the same exploit within 48 hours of Microsoft shipping a fix for NemesIIS to distribute a range of malicious payloads.
+
+These attacks aim to deliver Cobalt Strike, a cloud credential harvester, an infostealer with remote-access capabilities, two competing cryptominers, and a downloader designed to remove rival miners before installing its own payload, a DDoS botnet recruiter, and WinWatchdog, a tool used to terminate security programs installed on infected hosts.
+
+As of December 12, 2026, Palo Alto Networks Unit 42 and Sophos have detailed attacks weaponizing NemesIIS to deploy the Mallox and Sorry ransomware families, with the latter delivered by means of an in-memory loader. Some of the attacks have targeted Unit 42's unpatched honeypots to create a hidden administrator account and deploy a cryptominer.
+
+At least one such cluster has been observed creating a hidden local administrator ""nmsadm,"" as well as enabling Remote Desktop Protocol (RDP) and a WinRM listener.
+
+""Because CVE-2026-142748 allows unauthenticated remote code execution on IIS servers running ASP.NET Framework, an internet-facing vulnerable host can become an attacker's entry point to the rest of the environment,"" Unit 42 said. ""Successful exploitation gives an attacker code execution in the context of the IIS worker process, which can lead to a range of impacts.""
+
+This can include data access and/or theft; credential and token theft; lateral movement and privilege escalation; and supply chain and third-party exposure through servers that hold API keys or integrations with partners.
+
+Arctic Wolf Labs, in its own analysis, said it observed 34,794 HTTP events spanning 124 payload families associated with CVE-2026-142748 exploitation attempts, adding it detected ""successful compromises involving system reconnaissance, searches for credentials and application secrets, and additional malware activity.""
+
+New Wave of AI-Assisted Cyber Attacks
+
+Data gathered by SOCRadar shows that exploitation activity commenced within hours of the first public proof-of-concept (PoC) on December 9, targeting nearly 78 U.S. government agencies to deploy persistent web shells on 92 hosts. Code execution has been confirmed at 96 organizations in total.
+
+The entire attack chain follows a repeatable chain -
+
+Pull subdomains from certificate transparency logs and filter them for keywords such as SCCM, WSUS, and MECM, and for defense contractor domains.
+
+Fingerprint IIS and ASP.NET systems and exploit the flaw.
+
+Drop tailored, password-gated web shells into the application root.
+
+The web shells served from the attacker's staging server have been found to read the auto-generated ASP.NET MachineKey, allowing the attackers to run arbitrary code on the server, irrespective of whether NemesIIS has been patched.
+
+It's suspected the intrusion set is consistent with activity driven by an agentic offensive framework (AOF), based on the presence of markers in the working directory that appear to be suggestive of an automated agent rather than manual activity by a human operator.
+
+""The server held no framework name, configuration or API key that would identify the tool,"" SOCRadar said. ""The language of the notes may reflect the language the operator used to instruct the agent; on its own, it is not an attribution.""
+
+ARTEX Comes Under Heavy Abuse
+
+The threat intelligence company has also uncovered an artificial intelligence (AI)-assisted threat actor operating from a server in Singapore to exploit the flaw and plant in-memory loaders on 532 internet-facing IIS servers in 56 countries, followed by moving into the internal networks of 23 organizations and harvesting domain credentials, mailboxes, cloud keys, and databases.
+
+Targeted NemesIIS attempts are said to have commenced on December 9, 2026, the day after Microsoft's patch, with a mass run against 25,405 IIS endpoints recorded a day later.
+
+""The same server ran ARTEX, an open-source AI penetration-testing platform, backed by a DeepSeek model,"" SOCRadar said. ""Its agents ran 43 tasks against identifiable organizations, 20 of them aimed at U.S. federal citizen-facing services, while the intrusions themselves were worked by hand.""
+
+ARTEX has also played a crucial role in a campaign orchestrated by a Chinese-speaking actor targeting U.S. government Microsoft IIS servers vulnerable to NemesIIS, according to Infrawatch, resulting in the deployment of web shells on 81 internet-facing U.S. government websites within a 13-hour window between December 9 and 10, 2026. A total of 144 web shells were deployed across 92 servers.
+
+On invocation, the web shell collects basic host information, and is equipped to list, read, and write files, and extract secret keys used to encrypt user sessions. Confirmed NT AUTHORITY\SYSTEM access has been observed on 31 servers, with the attacker using privilege escalation tools like EfsPotato and PrintSpoofer.
+
+In one case, follow-up activity involved the attacker exfiltrating database secrets from a county land records server.
+
+""The agent carried out at least 928 individual tasks across 13 hours, more than one task a minute,"" Infrawatch said. ""Off-the-shelf exploit tooling was customised by a Large Language Model (LLM) working inside the offensive framework.""
+
+These attack waves are part of many such intrusions leveraging ARTEX and other agentic frameworks to exploit CVE-2026-142748 and CVE-2026-105519, a separate critical vulnerability affecting IIS that has also come under active exploitation.
+
+Threat actors are opportunistically scanning the internet for vulnerable IIS and ASP.NET servers and then weaponizing the flaws to run lightweight discovery commands and confirm code execution, and profile the server. In the attacks that use ARTEX to exploit CVE-2026-142748, configuration searches have been directed against machineKey settings.
+
+""ARTEX-powered intrusions were noisy and varied, and the activity rapidly adapted to each environment and to the operator's apparent objective,"" Microsoft said, describing the activity as fast and diverse.
+
+The use of ARTEX and other AOFs indicates how ""familiar attack techniques can now be orchestrated, adapted and executed at a speed and scale that fundamentally change the defender's operating environment,"" Trellix said.
+
+U.S. government agencies, along with commercial, educational, government, and healthcare-related infrastructure across the world, have also been at the receiving end of attacks abusing the vulnerability to deploy web shells and conduct broader reconnaissance.
+
+One such campaign detected by Israeli cybersecurity company Hudson Rock has compromised 527 hosts across 273 organizations. The break-ins were discovered after the attackers behind the intrusions inadvertently left their servers accessible over the internet.
+
+""The exposed workspace shows an operator trying to turn a web-server vulnerability into maintained access,"" Hudson Rock said. ""Its strongest evidence lies in the combination of access records, returned Windows identities, and operational notes describing persistence.""
+
+Organizations operating internet-facing IIS infrastructure are advised to apply the applicable December 2026 updates, restart affected systems, preserve IIS request and endpoint security logs, audit environments for web shells, and rotate credentials where compromise is suspected.
+
+""Threat actors exploiting this vulnerability have rapidly moved from reconnaissance to delivering backdoors, EDR killers, credential stealers, web shells, and cryptocurrency miners,"" Sophos said last week. ""Several campaigns carry artifacts of the ARTEX agentic offensive framework, and attempts to steal ASP.NET machine keys and cloud credentials continue at scale.""",press,36,full
+f1e71da3c4a9,747ae08aa600,2026-12-15 03:55 UTC,Vulnerabilities & Patching,,Bleeping Computer,Endpoint Security; Vulnerability Management; Server & Workload Protection,Article,Hackers automate NemesIIS exploitation with self-spreading malware,https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/,New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP,"New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.
+
+The observed malware, named NemesIIS Autohunt, can automate victim discovery and appears to prioritize targets in 34 countries, including the United States, China, Russia, the UK, France, and Germany. However, the full target set includes 74 countries.
+
+NemesIIS is a critical (CVSS 9.8) vulnerability in Microsoft's .NET Framework that allows unauthenticated remote code execution on IIS servers running ASP.NET, which Microsoft patched on December 8.
+
+Within hours of disclosure, hackers exploited it to deploy web shells, cryptominers, and ransomware; steal ASP.NET machine keys; and establish persistent access.
+
+According to ESET researchers, NemesIIS Autohunt uses the legitimate Ipdeny service to retrieve country-specific IP address ranges and randomly select a /16 network block to scan on ports 80 and 443 using 512 concurrent threads.
+
+Next, it fingerprints the discovered host and attempts to exploit vulnerable servers to deliver a malware loader.
+
+After retrieving the next-stage malware, it reports the infection to a command-and-control (C2) server, the researchers say in a post today.
+
+However, ESET does not name the next-stage malware payload or describe its capabilities.
+
+BleepingComputer has contacted the company with questions about the final payload, and we will update the story when we get a reply.
+
+Based on the use of Simplified Chinese in progress and status messages, the researchers suspect that the worm's operators are of Chinese origin.
+
+AhnLab security researcher Minseok Cha said that he discovered another variant in South Korea on December 14, which used a slightly different payload URL.
+
+Blackfish Security also reported NemesIIS exploitation to deploy fileless malware, including an implant that installs a cryptocurrency miner, though there’s no established connection to ESET’s Autohunt worm.
+
+NemesIIS is considered one of the most severe vulnerabilities in the past years, due to the low complexity to exploit, broad impact, and potential damage.
+
+Marcus Hutchins, former principal threat researcher at Expleo, explained how serious the vulnerability is, saying that while NemesIIS can be exploited to deploy a shell, the benefit to an attacker is greater than this ""because running arbitrary code inside a trusted process is far less detectable by security products.""
+
+The researcher warned against a false sense of security among those who do not use IIS directly, noting that the web server underpins many applications and services, including Exchange, SharePoint, Remote Desktop Web Client, and Windows Server Update Services.
+
+""It’s extremely rare to see vulnerabilities this critical (in terms of real-world impact, not CVSS score),"" Hutchins said.
+
+Multiple security companies documented NemesIIS attacks at scale that impacted thousands of organizations. Managed detection and response (MDR) company Huntress reported on December 12 that incidents affected at least 3,395 servers across 3,066 organizations.
+
+Infrawatch reported, based on retrieved logs, that a threat actor likely using the ARTEX agentic AI penetration testing framework compromised 81 U.S. government servers in less than 13 hours.
+
+Administrators are advised to install the December 8 .NET Framework security updates as well as the December 10 emergency IIS updates and reboot affected servers.
+
+It is also recommended to examine previously exposed servers for signs of compromise and rotate any ASP.NET machine keys. Patching after compromise does not eliminate existing attacker access.
+
+If immediate application of the security updates isn't possible, administrators should restrict external access and implement web application firewall (WAF) mitigations to temporarily reduce exposure.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks
+
+Critical NemesIIS Microsoft flaw now widely exploited in attacks
+
+New worm-like 'SCKit' malware targets MSPs in ScreenConnect attacks
+
+Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days
+
+Microsoft releases Windows 10 KB5134642 extended security update",press,36,full
+2e1f4c53e241,2e1f4c53e241,2026-12-15 07:30 UTC,Vulnerabilities & Patching,,Help Net Security,Vulnerability Management,Article,Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming,https://www.helpnetsecurity.com/2026/12/15/tom-gallagher-microsoft-scaling-vulnerability-response/,Microsoft awards the bounty to the first person that reports the issue,"In this Help Net Security interview, Tom Gallagher, VP of Engineering at Microsoft Security Response Center (MSRC), talks about scaling vulnerability response as report volumes climb. He explains why a high CVE count doesn’t mean more update packages to install, how Microsoft awards bounties when several researchers find the same flaw, and what small IT teams should do before the next Patch Tuesday. He also covers compensating controls for slow patching, the monthly release cadence, and how MSRC uses AI from triage to release.
+
+Is CVE count still a useful number for customers, or has it become noise? Which metric would you rather a CISO bring to their board?
+
+We issue CVEs for all critical and important issues where customers need to take action. We also issue CVEs for critical issues in the cloud even when there is no customer action to take. Our customers can use this information to prioritize which updates they want to deploy first and understand their risk. However, they should prioritize all updates.
+
+One of the things that I think is important for people to understand is that while the number of CVEs is high, the number of update packages they need to install is the same, because we continue to provide cumulative updates. This means, for example, that last year on the December Patch Tuesday customers needed to install a single update package for Windows that included all the Windows updates for the month. That remains true today.
+
+I understand that people may see the high CVE count in a Patch Tuesday and ask how they should be thinking about it. The reality is that every update we release helps keep our customers safe. It is also the result of our investments and partnerships to find, investigate and fix issues faster.
+
+Three researchers using similar models find the same bug a few hours apart. How do you decide who gets credit and the bounty? Has the duplicate rate changed how you think about rewarding novelty?
+
+There are a number of ways that we acknowledge and reward people that report issues to us. When we publish a CVE, we acknowledge everyone who reported that issue.
+
+Microsoft awards the bounty to the first person that reports the issue. That’s been the way that we’ve awarded bounty historically, and how we do it today.
+
+Bigger releases also give attackers more material to reverse-engineer. For an organization that can’t deploy within 72 hours, what compensating controls would you put in place first, and in what order?
+
+I think some of the security fundamentals and traditional security advice continues to be really important. Things like attack surface reduction and isolation are important investments. I understand there is a cost involved, but given the current landscape, they really are more important than ever and will help you be most prepared to meet future challenges.
+
+The other thing to remember is that Microsoft works not only to have detection and prevention mechanisms in our products, we also share this with our security partners around the world through our Microsoft Active Protections Program (MAPP). This means that our MAPP partners can provide additional protections for their customers as soon as the patches are released. Making sure your real-time security product is up to date is going to help.
+
+Picture a three-person IT team with no dedicated vulnerability management function. Name three concrete changes they should make before the next Patch Tuesday.
+
+Firstly, make sure you are on the latest software version. Staying current is so important. When we patch a security issue we release updates for all supported versions of our software. But, the most current version is going to have additional security features and hardening built into it as well. I strongly recommend they take advantage of that. This will help them to more easily defend and configure their environment. The second one is staying up to date, and for a smaller organizations like this, automatic updates are going to be a really key piece to success.
+
+The third piece is then trying to do things like attack surface reduction. For example, to make sure that things that you don’t need to be exposed to the internet aren’t exposed and unused functionality is disabled.
+
+All of these things will help put you in a better position.
+
+Is a monthly cadence sustainable? What would have to be true for Microsoft to move to more frequent scheduled releases, and how much notice would customers get?
+
+We’re living in a changing environment and we will continue to evaluate what’s best to protect customers. The feedback that we receive is that customers want a predictable release cadence, and that is what Patch Tuesday gives everyone.
+
+That said, there will be circumstances where we do not want to wait for the next patch Tuesday to issue an update for customers. When we see an issue that is being exploited in the wild or we determine that urgent action is needed we will release updates out of this schedule. We know that this sort of action can be disruptive, but when we need to protect customers outside of our normal release schedule, we will.
+
+For our cloud customers, we provide updates automatically constantly, and customers don’t need to take any action. We are doing all of the security work on their behalf all the time.
+
+What’s one belief about vulnerability response you held two years ago that AI has since proven wrong?
+
+If I were to look back a year ago and you told me what was happening today, I don’t think I would have believed some of the things that we’re seeing. The volume is much higher than I would have expected. The capability in AI is much more capable than I envisioned.
+
+The amount of growth and the ability to scale our response operations in the MSRC operations is also substantially stronger than I would have expected a year ago. We’ve been able to harness the power of AI to deal with the incoming reports from triaging to automating the reproduction all the way through the release process. We’re not where we want to be yet, we continue to find opportunities to get better and I think we’ve made a ton of progress over the last year.
+
+Free tool: GitGuardian’s GitHub Security Audit",press,1,full
 d104db04cbd7,747ae08aa600,2026-12-14 22:15 UTC,Vulnerabilities & Patching,,The Register Security,Vulnerability Management; Identity Security Posture Management; AI Security; File Security,Article,"Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528,"Security firms say Chinese-speaking attackers attempted to hit NASA, the US Department of Energy, national laboratories, and national security facilities by using an agentic AI...","Security firms say Chinese-speaking attackers attempted to hit NASA, the US Department of Energy, national laboratories, and national security facilities by using an agentic AI framework to exploit NemesIIS (CVE-2026-142748), a critical Microsoft .NET Framework flaw. The attackers abused the security hole to plant webshells on US government servers just hours after working proof-of-concept attacks became available and a day after Microsoft patched the flaw, according to security firms that found exposed servers containing attack workflows and tooling used in the intrusions. As of Saturday, threat intelligence firm SOCRadar said its logs have recorded 150 webshells on 92 servers across 78 organizations, with SYSTEM-level execution achieved on 38 hosts. “Code also ran on 25 more hosts where no shell could be written, which brings the total to 96 organizations with confirmed code execution,” SOCRadar said. British cybersecurity company Infrawatch, which has also been tracking the attacks, said a Chinese-speaking intruder used ARTEX, an agentic framework that has become massively popular with miscreants looking to carry out autonomous intrusions, to compromise at least 80-internet-facing US government websites in under 13 hours. These reportedly included seven federal agencies, including three with national security responsibilities; three US federal courts; 10 state agencies; and 45 municipal government bodies. Infrawatch declined to identify the affected agencies. According to Israeli cybersecurity company Hudson Rock, which also discovered a server exposing webshell access records and other attack artifacts, the files repeatedly referenced NemesIIS, and covered 91 distinct URL hostnames, 90 of them ending in .gov. An additional exposed file contained 137 recorded endpoint checks, including 57 short responses that show a Windows execution identity. “The clearest view of the apparent victim population comes from the 44 hostnames with a Windows identity in the retained responses,” Hudson Rock wrote on Friday. “Forty-three end in .gov; the remaining hostname belongs to an apparent foreign-ministry namespace.” Local governments accounted for 32 of the 44 hostnames, the report added. By Monday, Hudson Rock also uncovered exploitation attempts that appeared to target Indian government infrastructure, and disclosed those details to government officials, according to Hudson Rock CTO Alon Gal. When asked which US government agencies appeared in the attack server, Gal told The Register on Monday that Hudson Rock’s “recovered records contain particularly strong execution evidence for the Patent Office, National Park Service, and Mississippi Department of Health."" Gal also told us that Hudson Rock also found historical access records associated with the Department of Energy, Oak Ridge National Laboratory, and the Nevada National Security Site, a DOE complex that serves as a high-hazard testing and national security facility. “The extent of the compromise varies between these entities, and we cannot establish how deeply the attackers penetrated their internal networks in every case,” he added. “We've also been in direct contact with its Office of Homeland Security to provide the relevant forensic evidence.” Reuters on Monday reported that NASA and the State of Kentucky were also among the government agencies breached via the NemesIIS attacks. Gal told us that Hudson Rock “cannot independently confirm a NASA compromise from our material alone.” However, the attacker did have a NASA-labeled workspace that contained filenames “consistent with credential dumping and mailbox collection, including an apparent Exchange mailbox database and credential-dump outputs,” he said. “That makes this an indication of a possible compromise, rather than something from which we can reliably establish the extent,” Gal added. “We cannot substantiate how many NASA systems or accounts were affected, what data was actually taken, or how far any access extended."" The US Patent and Trademark office confirmed to The Register that it ""experienced a cyber incident on Thursday, December 11, 2026, involving a deliberate intrusion into USPTO systems in a likely attempt to access sensitive agency data and accounts."" However, it added, these attempts were unsuccessful, and the federal agency's security team responded promptly to contain the intrusion. ""There currently exists no evidence that sensitive application information or data has been compromised or that our operations were otherwise adversely affected,"" a spokesperson told us. ""All patent and trademark filings and operations remain available, and the agency is operating as normal."" The state of Kentucky also confirmed it was targeted. “Team Kentucky’s security operations staff did detect malicious activity to the Commonwealth Energy Management and Control System last week and acted quickly to place the server in isolation, where it remains as a precaution and to ensure no further activity takes place. At this time, there is no indication that the server was negatively impacted other than the initial attempt which protocol stopped immediately.” NASA declined comment, but let us know that external parties should submit vulnerabilities to Agency-DL-VAMP-VDP@mail.nasa.gov. None of the other federal or state entities referenced in this report initially responded to The Register's questions. ARTEX 'firmly established' While Hudson Rock’s original report said it could not independently verify that the attackers used ARTEX or another agentic framework in these intrusions, Gal on Monday told us “At this point, I think the involvement of ARTEX in the wider exploitation wave is firmly established.” Other security firms including Sophos and even Microsoft have said they observed attackers using ARTEX and other agentic frameworks to exploit NemesIIS. “What remains difficult to determine is how much of each individual attack was autonomously conducted by AI versus conventional automation or direct human intervention,” Gal said. “What concerns me most is the combination of an extremely reliable vulnerability, a massive attack surface and agentic frameworks that dramatically accelerate exploitation and post-compromise activity. The fact that we've obtained this level of visibility from just a handful of exposed attacker servers suggests that we may still be seeing only a fraction of the actual compromises.” Neither the FBI nor the US Cybersecurity and Infrastructure Security Agency (CISA) responded to specific questions about the NemesIIS attacks, including how many and which government servers were breached. On Monday, CISA did say that NemesIIS is known to be used in ransomware attacks, following a Palo Alto Networks' Unit 42 report that revealed miscreants exploited the vulnerability to deploy Sorry ransomware. Additionally, a CISA spokesperson told The Register that the cyber-defense agency is “aware of reporting regarding ARTEX activity and the NemesIIS vulnerability (CVE-2026-142748) and works continuously with federal agencies and industry partners to track emerging threats and drive rapid patching across government networks.” ®",press,36,full
 4402bec46dbf,4402bec46dbf,2026-12-14 14:32 UTC,Vulnerabilities & Patching,,Bleeping Computer,Vulnerability Management,Article,Critical Python fastcore flaw unpatched 5 months after disclosure,https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/,A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit...,"A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available.
 
@@ -1549,45 +1814,6 @@ Treat one intrusion as several. Bitdefender saw the same servers hit more than o
 Watch what the web server connects to. New outbound connections, internal directory queries and cloud credential requests from a web server are the part of this that stays visible after the patch.
 
 I will update this as the reports firm up, especially on whether the stolen keys get used. The three detection gaps are walked end to end in the Mind Your Gaps in the Age of AI-Powered Attacks whitepaper.",first-party,36,full
-211bdab35df4,211bdab35df4,2026-12-13 13:27 UTC,Vulnerabilities & Patching,,Security Affairs,Vulnerability Management; Threat Intelligence; Endpoint Security,Article,U.S. CISA adds Vite flaw to its Known Exploited Vulnerabilities catalog,https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html,Palo Alto Networks Unit 42 observed attackers exploiting publicly accessible Vite development servers to deploy a multi-stage malware infection,"U.S. CISA adds Vite vulnerability CVE-2026-140097 to its Known Exploited Vulnerabilities catalog.
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Vite flaw, tracked as CVE-2026-140097 (CVSS score of 9.1), to its Known Exploited Vulnerabilities (KEV) catalog.
-
-CVE-2026-140097 is a critical remote code execution vulnerability affecting Vite, an open-source development framework widely used in JavaScript projects. The vulnerability is caused by improper encoding and escaping of module identifiers in Vite’s development server. It allows unauthenticated remote attackers to execute arbitrary code on systems running an exposed, vulnerable Vite development server. The flaw can also be exploited to read sensitive files from the affected server.
-
-The flaw affects the handling of specially crafted identifiers associated with two virtual modules:
-
-__vite-browser-external
-
-__vite-optional-peer-dep
-
-Vite fails to properly escape request-derived identifiers before embedding them in generated JavaScript. An attacker can exploit this behavior by sending specially crafted HTTP requests containing malicious module references.
-
-The vulnerability can allow an unauthenticated attacker to bypass the development server’s filesystem restrictions, access files outside the permitted directories and ultimately execute arbitrary code within the server process.
-
-It is important to highlight that the vulnerability affects the development server, not applications built with Vite and deployed as ordinary production artifacts. The principal exposure concerns development environments whose Vite servers are accessible over a network, including instances inadvertently exposed to the public Internet.
-
-The vulnerability was disclosed on November 30, 2026.
-
-Palo Alto Networks Unit 42 observed attackers exploiting publicly accessible Vite development servers to deploy a multi-stage malware infection.
-
-“We observed in-the-wild exploitation of CVE-2026-140097 in public-facing vulnerable ViteJS dev servers.” reads the report published by Palo Alto Networks Unit 42. “Attackers target reverse proxies or exposed Vite dev servers (–host / server[.]host).— Exploit GHSA-p4f5-76q4-ffq7 via unauthenticated HTTP GET with unescaped virtual-module injection.”
-
-After exploiting CVE-2026-140097 through unauthenticated HTTP requests, attackers bypassed filesystem restrictions, executed commands and performed system reconnaissance. They then downloaded cellbudget.exe, a Rust-based loader disguised as a battery-management application. The executable concealed encrypted shellcode inside battery chemistry data tables, using steganography. It decrypted the payload and executed it directly in memory, deploying a customized 64-bit Havoc Demon implant. The malware established encrypted HTTPS communications with its command-and-control server, disguising traffic as Kubernetes API requests.
-
-Researchers also identified a further deployment stage involving a malicious DLL, process hollowing and tools for privilege escalation, including modified versions of GodPotato. Additional infrastructure hosted a dropper designed to install a kernel-mode driver. Unit 42 has not attributed the campaign to any known cybercrime group or state-sponsored actor. Its scope, victims and ultimate objectives remain unknown.
-
-According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog.
-
-Experts also recommend that private organizations review the Catalog and address the vulnerabilities in their infrastructure.
-
-CISA orders federal agencies to fix the flaw by December 14, 2026.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, CISA)",press,1,full
 471d9a0cdeb6,471d9a0cdeb6,2026-12-13 05:20 UTC,Vulnerabilities & Patching,,CIRCL KEV (exploited CVEs),Vulnerability Management,Article,[SiberKapan] CVE-2023-1389 - Confirmed Exploitation,https://vulnerability.circl.lu/vuln/CVE-2023-1389,This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of TP-Link Archer AX21 routers,"{ ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/VARIoTentry#"", ""affected_products"": { ""@id"": ""https://www.variotdbs.pl/ref/affected_products"" }, ""configurations"": { ""@id"": ""https://www.variotdbs.pl/ref/configurations"" }, ""credits"": { ""@id"": ""https://www.variotdbs.pl/ref/credits"" }, ""cvss"": { ""@id"": ""https://www.variotdbs.pl/ref/cvss/"" }, ""description"": { ""@id"": ""https://www.variotdbs.pl/ref/description/"" }, ""external_ids"": { ""@id"": ""https://www.variotdbs.pl/ref/external_ids/"" }, ""iot"": { ""@id"": ""https://www.variotdbs.pl/ref/iot/"" }, ""iot_taxonomy"": { ""@id"": ""https://www.variotdbs.pl/ref/iot_taxonomy/"" }, ""patch"": { ""@id"": ""https://www.variotdbs.pl/ref/patch/"" }, ""problemtype_data"": { ""@id"": ""https://www.variotdbs.pl/ref/problemtype_data/"" }, ""references"": { ""@id"": ""https://www.variotdbs.pl/ref/references/"" }, ""sources"": { ""@id"": ""https://www.variotdbs.pl/ref/sources/"" }, ""sources_release_date"": { ""@id"": ""https://www.variotdbs.pl/ref/sources_release_date/"" }, ""sources_update_date"": { ""@id"": ""https://www.variotdbs.pl/ref/sources_update_date/"" }, ""threat_type"": { ""@id"": ""https://www.variotdbs.pl/ref/threat_type/"" }, ""title"": { ""@id"": ""https://www.variotdbs.pl/ref/title/"" }, ""type"": { ""@id"": ""https://www.variotdbs.pl/ref/type/"" } }, ""@id"": ""https://www.variotdbs.pl/vuln/VAR-202303-1268"", ""affected_products"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/affected_products#"", ""data"": { ""@container"": ""@list"" }, ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" }, ""@id"": ""https://www.variotdbs.pl/ref/sources"" } }, ""data"": [ { ""model"": ""archer ax21"", ""scope"": null, ""trust"": 1.5, ""vendor"": ""tp link"", ""version"": null }, { ""model"": ""archer ax21"", ""scope"": ""lt"", ""trust"": 1.0, ""vendor"": ""tp link"", ""version"": ""1.1.4"" }, { ""model"": ""archer ax21"", ""scope"": ""eq"", ""trust"": 0.8, ""vendor"": ""tp link"", ""version"": null }, { ""model"": ""archer ax21"", ""scope"": ""eq"", ""trust"": 0.8, ""vendor"": ""tp link"", ""version"": ""archer ax21 firmware 1.1.4"" }, { ""model"": ""archer ax21 ax1800 build"", ""scope"": ""lt"", ""trust"": 0.6, ""vendor"": ""tp link"", ""version"": ""1.1.420230219"" } ], ""sources"": [ { ""db"": ""ZDI"", ""id"": ""ZDI-23-451"" }, { ""db"": ""CNVD"", ""id"": ""CNVD-2023-17902"" }, { ""db"": ""JVNDB"", ""id"": ""JVNDB-2023-005522"" }, { ""db"": ""NVD"", ""id"": ""CVE-2023-1389"" } ] }, ""configurations"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/configurations#"", ""children"": { ""@container"": ""@list"" }, ""cpe_match"": { ""@container"": ""@list"" }, ""data"": { ""@container"": ""@list"" }, ""nodes"": { ""@container"": ""@list"" } }, ""data"": [ { ""CVE_data_version"": ""4.0"", ""nodes"": [ { ""children"": [ { ""children"": [], ""cpe_match"": [ { ""cpe23Uri"": ""cpe:2.3:o:tp-link:archer_ax21_firmware:*:*:*:*:*:*:*:*"", ""cpe_name"": [], ""versionEndExcluding"": ""1.1.4"", ""vulnerable"": true } ], ""operator"": ""OR"" }, { ""children"": [], ""cpe_match"": [ { ""cpe23Uri"": ""cpe:2.3:h:tp-link:archer_ax21:-:*:*:*:*:*:*:*"", ""cpe_name"": [], ""vulnerable"": false } ], ""operator"": ""OR"" } ], ""cpe_match"": [], ""operator"": ""AND"" } ] } ], ""sources"": [ { ""db"": ""NVD"", ""id"": ""CVE-2023-1389"" } ] }, ""credits"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/credits#"", ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" } } }, ""data"": ""rskvp93, Q5Ca, and hoangnx99 from VcsLab of Viettel Cyber Security and Pham Nguyen Ngoc Bien \u0026 Dang Minh Tri from Qrious Secure"", ""sources"": [ { ""db"": ""ZDI"", ""id"": ""ZDI-23-451"" } ], ""trust"": 0.7 }, ""cve"": ""CVE-2023-1389"", ""cvss"": { ""@context"": { ""cvssV2"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/cvss/cvssV2#"" }, ""@id"": ""https://www.variotdbs.pl/ref/cvss/cvssV2"" }, ""cvssV3"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/cvss/cvssV3#"" }, ""@id"": ""https://www.variotdbs.pl/ref/cvss/cvssV3/"" }, ""severity"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/cvss/severity#"" }, ""@id"": ""https://www.variotdbs.pl/ref/cvss/severity"" }, ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" }, ""@id"": ""https://www.variotdbs.pl/ref/sources"" } }, ""data"": [ { ""cvssV2"": [ { ""accessComplexity"": ""LOW"", ""accessVector"": ""NETWORK"", ""authentication"": ""NONE"", ""author"": ""CNVD"", ""availabilityImpact"": ""COMPLETE"", ""baseScore"": 10.0, ""confidentialityImpact"": ""COMPLETE"", ""exploitabilityScore"": 10.0, ""id"": ""CNVD-2023-17902"", ""impactScore"": 10.0, ""integrityImpact"": ""COMPLETE"", ""severity"": ""HIGH"", ""trust"": 0.6, ""vectorString"": ""AV:N/AC:L/Au:N/C:C/I:C/A:C"", ""version"": ""2.0"" } ], ""cvssV3"": [ { ""attackComplexity"": ""LOW"", ""attackVector"": ""ADJACENT_NETWORK"", ""author"": ""NVD"", ""availabilityImpact"": ""HIGH"", ""baseScore"": 8.8, ""baseSeverity"": ""HIGH"", ""confidentialityImpact"": ""HIGH"", ""exploitabilityScore"": 2.8, ""impactScore"": 5.9, ""integrityImpact"": ""HIGH"", ""privilegesRequired"": ""NONE"", ""scope"": ""UNCHANGED"", ""trust"": 1.0, ""userInteraction"": ""NONE"", ""vectorString"": ""CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"", ""version"": ""3.1"" }, { ""attackComplexity"": ""Low"", ""attackVector"": ""Adjacent Network"", ""author"": ""NVD"", ""availabilityImpact"": ""High"", ""baseScore"": 8.8, ""baseSeverity"": ""High"", ""confidentialityImpact"": ""High"", ""exploitabilityScore"": null, ""id"": ""CVE-2023-1389"", ""impactScore"": null, ""integrityImpact"": ""High"", ""privilegesRequired"": ""None"", ""scope"": ""Unchanged"", ""trust"": 0.8, ""userInteraction"": ""None"", ""vectorString"": ""CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"", ""version"": ""3.0"" }, { ""attackComplexity"": ""LOW"", ""attackVector"": ""ADJACENT"", ""author"": ""ZDI"", ""availabilityImpact"": ""HIGH"", ""baseScore"": 8.8, ""baseSeverity"": ""HIGH"", ""confidentialityImpact"": ""HIGH"", ""exploitabilityScore"": 2.8, ""id"": ""CVE-2023-1389"", ""impactScore"": 5.9, ""integrityImpact"": ""HIGH"", ""privilegesRequired"": ""NONE"", ""scope"": ""UNCHANGED"", ""trust"": 0.7, ""userInteraction"": ""NONE"", ""vectorString"": ""AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"", ""version"": ""3.0"" } ], ""severity"": [ { ""author"": ""NVD"", ""id"": ""CVE-2023-1389"", ""trust"": 1.8, ""value"": ""HIGH"" }, { ""author"": ""ZDI"", ""id"": ""CVE-2023-1389"", ""trust"": 0.7, ""value"": ""HIGH"" }, { ""author"": ""CNVD"", ""id"": ""CNVD-2023-17902"", ""trust"": 0.6, ""value"": ""HIGH"" }, { ""author"": ""CNNVD"", ""id"": ""CNNVD-202303-1280"", ""trust"": 0.6, ""value"": ""HIGH"" } ] } ], ""sources"": [ { ""db"": ""ZDI"", ""id"": ""ZDI-23-451"" }, { ""db"": ""CNVD"", ""id"": ""CNVD-2023-17902"" }, { ""db"": ""JVNDB"", ""id"": ""JVNDB-2023-005522"" }, { ""db"": ""NVD"", ""id"": ""CVE-2023-1389"" }, { ""db"": ""CNNVD"", ""id"": ""CNNVD-202303-1280"" } ] }, ""description"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/description#"", ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" } } }, ""data"": ""TP-Link Archer AX21 (AX1800) firmware versions before 1.1.4 Build 20230219 contained a command injection vulnerability in the country form of the /cgi-bin/luci;stok=/locale endpoint on the web management interface. Specifically, the country parameter of the write operation was not sanitized before being used in a call to popen(), allowing an unauthenticated attacker to inject commands, which would be run as root, with a simple POST request. (DoS) It may be in a state. This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of TP-Link Archer AX21 routers. Authentication is not required to exploit this vulnerability.The specific flaw exists within the merge_country_config function. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute arbitrary code in the context of root. TP-Link Archer AX21 AX1800 is a TP-Link WIFI6 router. \n\r\n\r\nThere is a command injection vulnerability in TP-Link Archer AX21 AX1800. The vulnerability comes from not filtering user input"", ""sources"": [ { ""db"": ""NVD"", ""id"": ""CVE-2023-1389"" }, { ""db"": ""JVNDB"", ""id"": ""JVNDB-2023-005522"" }, { ""db"": ""ZDI"", ""id"": ""ZDI-23-451"" }, { ""db"": ""CNVD"", ""id"": ""CNVD-2023-17902"" }, { ""db"": ""VULMON"", ""id"": ""CVE-2023-1389"" } ], ""trust"": 2.88 }, ""external_ids"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/external_ids#"", ""data"": { ""@container"": ""@list"" }, ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" } } }, ""data"": [ { ""db"": ""NVD"", ""id"": ""CVE-2023-1389"", ""trust"": 4.6 }, { ""db"": ""TENABLE"", ""id"": ""TRA-2023-11"", ""trust"": 2.5 }, { ""db"": ""PACKETSTORM"", ""id"": ""174131"", ""trust"": 1.8 }, { ""db"": ""JVNDB"", ""id"": ""JVNDB-2023-005522"", ""trust"": 0.8 }, { ""db"": ""ZDI_CAN"", ""id"": ""ZDI-CAN-19557"", ""trust"": 0.7 }, { ""db"": ""ZDI"", ""id"": ""ZDI-23-451"", ""trust"": 0.7 }, { ""db"": ""SEEBUG"", ""id"": ""SSVID-99657"", ""trust"": 0.6 }, { ""db"": ""CNVD"", ""id"": ""CNVD-2023-17902"", ""trust"": 0.6 }, { ""db"": ""CNNVD"", ""id"": ""CNNVD-202303-1280"", ""trust"": 0.6 }, { ""db"": ""VULMON"", ""id"": ""CVE-2023-1389"", ""trust"": 0.1 } ], ""sources"": [ { ""db"": ""ZDI"", ""id"": ""ZDI-23-451"" }, { ""db"": ""CNVD"", ""id"": ""CNVD-2023-17902"" }, { ""db"": ""VULMON"", ""id"": ""CVE-2023-1389"" }, { ""db"": ""JVNDB"", ""id"": ""JVNDB-2023-005522"" }, { ""db"": ""NVD"", ""id"": ""CVE-2023-1389"" }, { ""db"": ""CNNVD"", ""id"": ""CNNVD-202303-1280"" } ] }, ""id"": ""VAR-202303-1268"", ""iot"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/iot#"", ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" } } }, ""data"": true, ""sources"": [ { ""db"": ""CNVD"", ""id"": ""CNVD-2023-17902"" } ], ""trust"": 0.06 }, ""iot_taxonomy"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/iot_taxonomy#"", ""data"": { ""@container"": ""@list"" }, ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" } } }, ""data"": [ { ""category"": [ ""Network device"" ], ""sub_category"": null, ""trust"": 0.6 } ], ""sources"": [ { ""db"": ""CNVD"", ""id"": ""CNVD-2023-17902"" } ] }, ""last_update_date"": ""2023-12-18T14:03:24.829000Z"", ""patch"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/patch#"", ""data"": { ""@container"": ""@list"" }, ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" } } }, ""data"": [ { ""title"": ""TP-Link has issued an update to correct this vulnerability.#Firmware"", ""trust"": 0.7, ""url"": ""https://www.tp-link.com/us/support/download/archer-ax21/v3/"" }, { ""title"": ""Patch for TP-Link Archer AX21 AX1800 Command Injection Vulnerability"", ""trust"": 0.6, ""url"": ""https://www.cnvd.org.cn/patchinfo/show/415346"" }, { ""title"": ""TP-LINK Archer AX21 Fixes for command injection vulnerabilities"", ""trust"": 0.6, ""url"": ""http://123.124.177.30/web/xxk/bdxqbyid.tag?id=229752"" } ], ""sources"": [ { ""db"": ""ZDI"", ""id"": ""ZDI-23-451"" }, { ""db"": ""CNVD"", ""id"": ""CNVD-2023-17902"" }, { ""db"": ""CNNVD"", ""id"": ""CNNVD-202303-1280"" } ] }, ""problemtype_data"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/problemtype_data#"", ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" } } }, ""data"": [ { ""problemtype"": ""CWE-77"", ""trust"": 1.0 }, { ""problemtype"": ""Command injection (CWE-77) [NVD evaluation ]"", ""trust"": 0.8 } ], ""sources"": [ { ""db"": ""JVNDB"", ""id"": ""JVNDB-2023-005522"" }, { ""db"": ""NVD"", ""id"": ""CVE-2023-1389"" } ] }, ""references"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/references#"", ""data"": { ""@container"": ""@list"" }, ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" } } }, ""data"": [ { ""trust"": 2.5, ""url"": ""https://www.tenable.com/security/research/tra-2023-11"" }, { ""trust"": 1.8, ""url"": ""http://packetstormsecurity.com/files/174131/tp-link-archer-ax21-command-injection.html"" }, { ""trust"": 0.8, ""url"": ""https://nvd.nist.gov/vuln/detail/cve-2023-1389"" }, { ""trust"": 0.8, ""url"": ""https://www.cisa.gov/known-exploited-vulnerabilities-catalog"" }, { ""trust"": 0.7, ""url"": ""https://www.tp-link.com/us/support/download/archer-ax21/v3/"" }, { ""trust"": 0.6, ""url"": ""https://www.seebug.org/vuldb/ssvid-99657"" }, { ""trust"": 0.6, ""url"": ""https://cxsecurity.com/cveshow/cve-2023-1389/"" }, { ""trust"": 0.1, ""url"": ""https://nvd.nist.gov"" } ], ""sources"": [ { ""db"": ""ZDI"", ""id"": ""ZDI-23-451"" }, { ""db"": ""CNVD"", ""id"": ""CNVD-2023-17902"" }, { ""db"": ""VULMON"", ""id"": ""CVE-2023-1389"" }, { ""db"": ""JVNDB"", ""id"": ""JVNDB-2023-005522"" }, { ""db"": ""NVD"", ""id"": ""CVE-2023-1389"" }, { ""db"": ""CNNVD"", ""id"": ""CNNVD-202303-1280"" } ] }, ""sources"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"", ""data"": { ""@container"": ""@list"" } }, ""data"": [ { ""db"": ""ZDI"", ""id"": ""ZDI-23-451"" }, { ""db"": ""CNVD"", ""id"": ""CNVD-2023-17902"" }, { ""db"": ""VULMON"", ""id"": ""CVE-2023-1389"" }, { ""db"": ""JVNDB"", ""id"": ""JVNDB-2023-005522"" }, { ""db"": ""NVD"", ""id"": ""CVE-2023-1389"" }, { ""db"": ""CNNVD"", ""id"": ""CNNVD-202303-1280"" } ] }, ""sources_release_date"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources_release_date#"", ""data"": { ""@container"": ""@list"" } }, ""data"": [ { ""date"": ""2023-04-24T00:00:00"", ""db"": ""ZDI"", ""id"": ""ZDI-23-451"" }, { ""date"": ""2023-03-17T00:00:00"", ""db"": ""CNVD"", ""id"": ""CNVD-2023-17902"" }, { ""date"": ""2023-03-15T00:00:00"", ""db"": ""VULMON"", ""id"": ""CVE-2023-1389"" }, { ""date"": ""2023-11-08T00:00:00"", ""db"": ""JVNDB"", ""id"": ""JVNDB-2023-005522"" }, { ""date"": ""2023-03-15T23:15:09.403000"", ""db"": ""NVD"", ""id"": ""CVE-2023-1389"" }, { ""date"": ""2023-03-15T00:00:00"", ""db"": ""CNNVD"", ""id"": ""CNNVD-202303-1280"" } ] }, ""sources_update_date"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources_update_date#"", ""data"": { ""@container"": ""@list"" } }, ""data"": [ { ""date"": ""2023-04-24T00:00:00"", ""db"": ""ZDI"", ""id"": ""ZDI-23-451"" }, { ""date"": ""2023-03-17T00:00:00"", ""db"": ""CNVD"", ""id"": ""CNVD-2023-17902"" }, { ""date"": ""2023-03-16T00:00:00"", ""db"": ""VULMON"", ""id"": ""CVE-2023-1389"" }, { ""date"": ""2023-11-08T07:24:00"", ""db"": ""JVNDB"", ""id"": ""JVNDB-2023-005522"" }, { ""date"": ""2023-08-11T15:15:09.760000"", ""db"": ""NVD"", ""id"": ""CVE-2023-1389"" }, { ""date"": ""2023-03-22T00:00:00"", ""db"": ""CNNVD"", ""id"": ""CNNVD-202303-1280"" } ] }, ""threat_type"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/threat_type#"", ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" } } }, ""data"": ""remote or local"", ""sources"": [ { ""db"": ""CNNVD"", ""id"": ""CNNVD-202303-1280"" } ], ""trust"": 0.6 }, ""title"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/title#"", ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" } } }, ""data"": ""TP-LINK\u00a0Technologies\u00a0 of \u00a0archer\u00a0ax21\u00a0 Command injection vulnerability in firmware"", ""sources"": [ { ""db"": ""JVNDB"", ""id"": ""JVNDB-2023-005522"" } ], ""trust"": 0.8 }, ""type"": { ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/type#"", ""sources"": { ""@container"": ""@list"", ""@context"": { ""@vocab"": ""https://www.variotdbs.pl/ref/sources#"" } } }, ""data"": ""command injection"", ""sources"": [ { ""db"": ""CNNVD"", ""id"": ""CNNVD-202303-1280"" } ], ""trust"": 0.6 } }",first-party,1,full
 dc1e33c58daa,dc1e33c58daa,2026-12-13 00:00 UTC,Vulnerabilities & Patching,,CIRCL KEV (exploited CVEs),Vulnerability Management,Article,[Shadowserver] CVE-2023-38646 - Confirmed Exploitation,https://vulnerability.circl.lu/vuln/CVE-2023-38646,"1 allow attackers to execute arbitrary commands on the server, at the server\u0027s privilege level","{ ""containers"": { ""adp"": [ { ""providerMetadata"": { ""dateUpdated"": ""2024-08-02T17:46:56.432Z"", ""orgId"": ""af854a3a-2127-422b-91ae-364da2661108"", ""shortName"": ""CVE"" }, ""references"": [ { ""tags"": [ ""x_transferred"" ], ""url"": ""https://www.metabase.com/blog/security-advisory"" }, { ""tags"": [ ""x_transferred"" ], ""url"": ""https://github.com/metabase/metabase/releases/tag/v0.46.6.1"" }, { ""tags"": [ ""x_transferred"" ], ""url"": ""https://news.ycombinator.com/item?id=36812256"" }, { ""tags"": [ ""x_transferred"" ], ""url"": ""https://github.com/metabase/metabase/issues/32552"" }, { ""tags"": [ ""x_transferred"" ], ""url"": ""http://packetstormsecurity.com/files/174091/Metabase-Remote-Code-Execution.html"" }, { ""tags"": [ ""x_transferred"" ], ""url"": ""http://packetstormsecurity.com/files/177138/Metabase-0.46.6-Remote-Code-Execution.html"" } ], ""title"": ""CVE Program Container"" } ], ""cna"": { ""affected"": [ { ""product"": ""n/a"", ""vendor"": ""n/a"", ""versions"": [ { ""status"": ""affected"", ""version"": ""n/a"" } ] } ], ""descriptions"": [ { ""lang"": ""en"", ""value"": ""Metabase open source before 0.46.6.1 and Metabase Enterprise before 1.46.6.1 allow attackers to execute arbitrary commands on the server, at the server\u0027s privilege level. Authentication is not required for exploitation. The other fixed versions are 0.45.4.1, 1.45.4.1, 0.44.7.1, 1.44.7.1, 0.43.7.2, and 1.43.7.2."" } ], ""problemTypes"": [ { ""descriptions"": [ { ""description"": ""n/a"", ""lang"": ""en"", ""type"": ""text"" } ] } ], ""providerMetadata"": { ""dateUpdated"": ""2024-02-15T16:05:58.126Z"", ""orgId"": ""8254265b-2729-46b6-b9e3-3dfca2d5bfca"", ""shortName"": ""mitre"" }, ""references"": [ { ""url"": ""https://www.metabase.com/blog/security-advisory"" }, { ""url"": ""https://github.com/metabase/metabase/releases/tag/v0.46.6.1"" }, { ""url"": ""https://news.ycombinator.com/item?id=36812256"" }, { ""url"": ""https://github.com/metabase/metabase/issues/32552"" }, { ""url"": ""http://packetstormsecurity.com/files/174091/Metabase-Remote-Code-Execution.html"" }, { ""url"": ""http://packetstormsecurity.com/files/177138/Metabase-0.46.6-Remote-Code-Execution.html"" } ] } }, ""cveMetadata"": { ""assignerOrgId"": ""8254265b-2729-46b6-b9e3-3dfca2d5bfca"", ""assignerShortName"": ""mitre"", ""cveId"": ""CVE-2023-38646"", ""datePublished"": ""2023-07-21T00:00:00.000Z"", ""dateReserved"": ""2023-07-21T00:00:00.000Z"", ""dateUpdated"": ""2024-08-02T17:46:56.432Z"", ""state"": ""PUBLISHED"" }, ""dataType"": ""CVE_RECORD"", ""dataVersion"": ""5.1"", ""vulnerability-lookup:meta"": { ""epss"": { ""cve"": ""CVE-2023-38646"", ""date"": ""2026-12-13"", ""epss"": ""0.99667"", ""percentile"": ""0.99957"" }, ""fkie_nvd"": { ""configurations"": [ { ""nodes"": [ { ""cpeMatch"": [ { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:-:*:*:*"", ""matchCriteriaId"": ""5AE3BE02-E7B9-43CB-8FBA-001F5D8E24ED"", ""versionEndExcluding"": ""0.43.7.2"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:enterprise:*:*:*"", ""matchCriteriaId"": ""6591576F-15AC-493F-96B4-6F3E1E5D1350"", ""versionEndExcluding"": ""1.43.7.2"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:-:*:*:*"", ""matchCriteriaId"": ""90CEC6C0-C2EE-496D-BBE0-DBC83717F211"", ""versionEndExcluding"": ""0.44.7.1"", ""versionStartIncluding"": ""0.44.0"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:-:*:*:*"", ""matchCriteriaId"": ""EC4D0A9A-F084-403A-83BF-F1C56470B845"", ""versionEndExcluding"": ""0.45.4.1"", ""versionStartIncluding"": ""0.45.0"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:-:*:*:*"", ""matchCriteriaId"": ""BEA5EEF8-7F70-4D40-9EB6-8BB5226E281E"", ""versionEndExcluding"": ""0.46.6.1"", ""versionStartIncluding"": ""0.46.0"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:enterprise:*:*:*"", ""matchCriteriaId"": ""825F5E14-49FC-4A8A-87FE-FA039D121F99"", ""versionEndExcluding"": ""1.44.7.1"", ""versionStartIncluding"": ""1.44.0"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:enterprise:*:*:*"", ""matchCriteriaId"": ""C20D76CF-15B4-49C3-8F3A-8417B5C8016B"", ""versionEndExcluding"": ""1.45.4.1"", ""versionStartIncluding"": ""1.45.0"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:enterprise:*:*:*"", ""matchCriteriaId"": ""47767C52-13CC-4164-84DC-54E3BDC1C590"", ""versionEndExcluding"": ""1.46.6.1"", ""versionStartIncluding"": ""1.46.0"", ""vulnerable"": true } ], ""negate"": false, ""operator"": ""OR"" } ] } ], ""descriptions"": [ { ""lang"": ""en"", ""value"": ""Metabase open source before 0.46.6.1 and Metabase Enterprise before 1.46.6.1 allow attackers to execute arbitrary commands on the server, at the server\u0027s privilege level. Authentication is not required for exploitation. The other fixed versions are 0.45.4.1, 1.45.4.1, 0.44.7.1, 1.44.7.1, 0.43.7.2, and 1.43.7.2."" } ], ""id"": ""CVE-2023-38646"", ""lastModified"": ""2024-11-21T08:13:58.837"", ""metrics"": { ""cvssMetricV31"": [ { ""cvssData"": { ""attackComplexity"": ""LOW"", ""attackVector"": ""NETWORK"", ""availabilityImpact"": ""HIGH"", ""baseScore"": 9.8, ""baseSeverity"": ""CRITICAL"", ""confidentialityImpact"": ""HIGH"", ""integrityImpact"": ""HIGH"", ""privilegesRequired"": ""NONE"", ""scope"": ""UNCHANGED"", ""userInteraction"": ""NONE"", ""vectorString"": ""CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"", ""version"": ""3.1"" }, ""exploitabilityScore"": 3.9, ""impactScore"": 5.9, ""source"": ""nvd@nist.gov"", ""type"": ""Primary"" } ] }, ""published"": ""2023-07-21T15:15:10.003"", ""references"": [ { ""source"": ""cve@mitre.org"", ""url"": ""http://packetstormsecurity.com/files/174091/Metabase-Remote-Code-Execution.html"" }, { ""source"": ""cve@mitre.org"", ""url"": ""http://packetstormsecurity.com/files/177138/Metabase-0.46.6-Remote-Code-Execution.html"" }, { ""source"": ""cve@mitre.org"", ""tags"": [ ""Issue Tracking"" ], ""url"": ""https://github.com/metabase/metabase/issues/32552"" }, { ""source"": ""cve@mitre.org"", ""tags"": [ ""Release Notes"" ], ""url"": ""https://github.com/metabase/metabase/releases/tag/v0.46.6.1"" }, { ""source"": ""cve@mitre.org"", ""tags"": [ ""Issue Tracking"" ], ""url"": ""https://news.ycombinator.com/item?id=36812256"" }, { ""source"": ""cve@mitre.org"", ""tags"": [ ""Vendor Advisory"" ], ""url"": ""https://www.metabase.com/blog/security-advisory"" }, { ""source"": ""af854a3a-2127-422b-91ae-364da2661108"", ""url"": ""http://packetstormsecurity.com/files/174091/Metabase-Remote-Code-Execution.html"" }, { ""source"": ""af854a3a-2127-422b-91ae-364da2661108"", ""url"": ""http://packetstormsecurity.com/files/177138/Metabase-0.46.6-Remote-Code-Execution.html"" }, { ""source"": ""af854a3a-2127-422b-91ae-364da2661108"", ""tags"": [ ""Issue Tracking"" ], ""url"": ""https://github.com/metabase/metabase/issues/32552"" }, { ""source"": ""af854a3a-2127-422b-91ae-364da2661108"", ""tags"": [ ""Release Notes"" ], ""url"": ""https://github.com/metabase/metabase/releases/tag/v0.46.6.1"" }, { ""source"": ""af854a3a-2127-422b-91ae-364da2661108"", ""tags"": [ ""Issue Tracking"" ], ""url"": ""https://news.ycombinator.com/item?id=36812256"" }, { ""source"": ""af854a3a-2127-422b-91ae-364da2661108"", ""tags"": [ ""Vendor Advisory"" ], ""url"": ""https://www.metabase.com/blog/security-advisory"" } ], ""sourceIdentifier"": ""cve@mitre.org"", ""vulnStatus"": ""Modified"", ""weaknesses"": [ { ""description"": [ { ""lang"": ""en"", ""value"": ""NVD-CWE-noinfo"" } ], ""source"": ""nvd@nist.gov"", ""type"": ""Primary"" } ] }, ""nvd"": { ""cve"": { ""affected"": [ { ""affectedData"": [ { ""product"": ""n/a"", ""vendor"": ""n/a"", ""versions"": [ { ""status"": ""affected"", ""version"": ""n/a"" } ] } ], ""source"": ""cve@mitre.org"" } ], ""configurations"": [ { ""nodes"": [ { ""cpeMatch"": [ { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:-:*:*:*"", ""matchCriteriaId"": ""5AE3BE02-E7B9-43CB-8FBA-001F5D8E24ED"", ""versionEndExcluding"": ""0.43.7.2"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:enterprise:*:*:*"", ""matchCriteriaId"": ""6591576F-15AC-493F-96B4-6F3E1E5D1350"", ""versionEndExcluding"": ""1.43.7.2"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:-:*:*:*"", ""matchCriteriaId"": ""90CEC6C0-C2EE-496D-BBE0-DBC83717F211"", ""versionEndExcluding"": ""0.44.7.1"", ""versionStartIncluding"": ""0.44.0"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:-:*:*:*"", ""matchCriteriaId"": ""EC4D0A9A-F084-403A-83BF-F1C56470B845"", ""versionEndExcluding"": ""0.45.4.1"", ""versionStartIncluding"": ""0.45.0"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:-:*:*:*"", ""matchCriteriaId"": ""BEA5EEF8-7F70-4D40-9EB6-8BB5226E281E"", ""versionEndExcluding"": ""0.46.6.1"", ""versionStartIncluding"": ""0.46.0"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:enterprise:*:*:*"", ""matchCriteriaId"": ""825F5E14-49FC-4A8A-87FE-FA039D121F99"", ""versionEndExcluding"": ""1.44.7.1"", ""versionStartIncluding"": ""1.44.0"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:enterprise:*:*:*"", ""matchCriteriaId"": ""C20D76CF-15B4-49C3-8F3A-8417B5C8016B"", ""versionEndExcluding"": ""1.45.4.1"", ""versionStartIncluding"": ""1.45.0"", ""vulnerable"": true }, { ""criteria"": ""cpe:2.3:a:metabase:metabase:*:*:*:*:enterprise:*:*:*"", ""matchCriteriaId"": ""47767C52-13CC-4164-84DC-54E3BDC1C590"", ""versionEndExcluding"": ""1.46.6.1"", ""versionStartIncluding"": ""1.46.0"", ""vulnerable"": true } ], ""negate"": false, ""operator"": ""OR"" } ] } ], ""cveTags"": [], ""descriptions"": [ { ""lang"": ""en"", ""value"": ""Metabase open source before 0.46.6.1 and Metabase Enterprise before 1.46.6.1 allow attackers to execute arbitrary commands on the server, at the server\u0027s privilege level. Authentication is not required for exploitation. The other fixed versions are 0.45.4.1, 1.45.4.1, 0.44.7.1, 1.44.7.1, 0.43.7.2, and 1.43.7.2."" } ], ""id"": ""CVE-2023-38646"", ""lastModified"": ""2026-06-17T06:10:52.830"", ""metrics"": { ""cvssMetricV31"": [ { ""cvssData"": { ""attackComplexity"": ""LOW"", ""attackVector"": ""NETWORK"", ""availabilityImpact"": ""HIGH"", ""baseScore"": 9.8, ""baseSeverity"": ""CRITICAL"", ""confidentialityImpact"": ""HIGH"", ""integrityImpact"": ""HIGH"", ""privilegesRequired"": ""NONE"", ""scope"": ""UNCHANGED"", ""userInteraction"": ""NONE"", ""vectorString"": ""CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"", ""version"": ""3.1"" }, ""exploitabilityScore"": 3.9, ""impactScore"": 5.9, ""source"": ""nvd@nist.gov"", ""type"": ""Primary"" } ] }, ""published"": ""2023-07-21T15:15:10.003"", ""references"": [ { ""source"": ""cve@mitre.org"", ""url"": ""http://packetstormsecurity.com/files/174091/Metabase-Remote-Code-Execution.html"" }, { ""source"": ""cve@mitre.org"", ""url"": ""http://packetstormsecurity.com/files/177138/Metabase-0.46.6-Remote-Code-Execution.html"" }, { ""source"": ""cve@mitre.org"", ""tags"": [ ""Issue Tracking"" ], ""url"": ""https://github.com/metabase/metabase/issues/32552"" }, { ""source"": ""cve@mitre.org"", ""tags"": [ ""Release Notes"" ], ""url"": ""https://github.com/metabase/metabase/releases/tag/v0.46.6.1"" }, { ""source"": ""cve@mitre.org"", ""tags"": [ ""Issue Tracking"" ], ""url"": ""https://news.ycombinator.com/item?id=36812256"" }, { ""source"": ""cve@mitre.org"", ""tags"": [ ""Vendor Advisory"" ], ""url"": ""https://www.metabase.com/blog/security-advisory"" }, { ""source"": ""af854a3a-2127-422b-91ae-364da2661108"", ""url"": ""http://packetstormsecurity.com/files/174091/Metabase-Remote-Code-Execution.html"" }, { ""source"": ""af854a3a-2127-422b-91ae-364da2661108"", ""url"": ""http://packetstormsecurity.com/files/177138/Metabase-0.46.6-Remote-Code-Execution.html"" }, { ""source"": ""af854a3a-2127-422b-91ae-364da2661108"", ""tags"": [ ""Issue Tracking"" ], ""url"": ""https://github.com/metabase/metabase/issues/32552"" }, { ""source"": ""af854a3a-2127-422b-91ae-364da2661108"", ""tags"": [ ""Release Notes"" ], ""url"": ""https://github.com/metabase/metabase/releases/tag/v0.46.6.1"" }, { ""source"": ""af854a3a-2127-422b-91ae-364da2661108"", ""tags"": [ ""Issue Tracking"" ], ""url"": ""https://news.ycombinator.com/item?id=36812256"" }, { ""source"": ""af854a3a-2127-422b-91ae-364da2661108"", ""tags"": [ ""Vendor Advisory"" ], ""url"": ""https://www.metabase.com/blog/security-advisory"" } ], ""sourceIdentifier"": ""cve@mitre.org"", ""vulnStatus"": ""Modified"", ""weaknesses"": [ { ""description"": [ { ""lang"": ""en"", ""value"": ""NVD-CWE-noinfo"" } ], ""source"": ""nvd@nist.gov"", ""type"": ""Primary"" } ] } }, ""redhat_vex"": { ""current_release_date"": ""2026-03-27T11:23:13+00:00"", ""cve"": ""CVE-2023-38646"", ""id"": ""CVE-2023-38646"", ""initial_release_date"": ""2023-01-01T00:00:00+00:00"", ""product_status:known_not_affected"": ""1"", ""source"": ""Red Hat CSAF VEX"", ""status"": ""final"", ""title"": ""CVE-2023-38646"", ""url"": ""https://security.access.redhat.com/data/csaf/v2/vex/2023/cve-2023-38646.json"", ""version"": ""3"" } } }",first-party,1,full
 250d50d74c99,747ae08aa600,2026-12-13 00:00 UTC,Vulnerabilities & Patching,,CIRCL KEV (exploited CVEs),Vulnerability Management,Article,[Shadowserver] CVE-2026-142748 - Confirmed Exploitation,https://vulnerability.circl.lu/vuln/CVE-2026-142748,CVE-2026-142748 Catalog: CISA Status: Confirmed Exploited: Yes Status Updated: 2026-12-09 00:00 UTC Evidence Sources: 1 First Seen: 2026-12-09 Asserted: 2026-12-09 Scope Notes:...,"CVE-2026-142748
@@ -4102,6 +4328,29 @@ Tenable: CVE-2026-142748 (NemesIIS) FAQ
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
 
 Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,36,full
+6adf051e3d8d,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos MDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance,"We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer","Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
+
+Help us act faster. Set your response mode to Authorize and deploy agents everywhere you can, so we can see more and contain threats sooner.
+
+Act on every recommendation we send.
+
+If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.",first-party,36,full
+34dfc0bee2b8,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management; Attack Surface Discovery,Article,NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance,Open the latest external vulnerability and attack surface management reports in Report History,"Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+Scans now detect NemesIIS. Tenable has released plugins to detect the CVE on Windows systems.
+
+Find exposed servers. Open the latest external vulnerability and attack surface management reports in Report History. Look for internet-facing IIS hosts, including servers nobody had on the asset list.
+
+Check scan scope. Confirm that all your organization's domains and external IP addresses are in scope, or exposed servers won't appear in the reports. See Managed Risk setup.
+
+Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.",first-party,36,full
+5bf8185f808f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance,Use the Threat Hunt Assistant,"Please refer to the guidance below for Sophos EDR and XDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+Use the Threat Hunt Assistant. It is your NemesIIS threat hunting expert, trained on the latest Sophos intelligence and improving continuously.
+
+Learn where to find it, which prompts to use, and next steps if a threat is detected: Threat Hunt Assistant",first-party,36,full
 0d30b90de93f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Network Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance,"Turn it on globally first: if the global setting is off, per-server settings have no effect","Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
 
 Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
@@ -4119,29 +4368,6 @@ Protect Network Traffic ->
 Prevent malicious network traffic with packet inspection (IPS).
 
 Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.",first-party,36,full
-6adf051e3d8d,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos MDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance,"We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer","Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
-
-Help us act faster. Set your response mode to Authorize and deploy agents everywhere you can, so we can see more and contain threats sooner.
-
-Act on every recommendation we send.
-
-If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.",first-party,36,full
-5bf8185f808f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance,Use the Threat Hunt Assistant,"Please refer to the guidance below for Sophos EDR and XDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Use the Threat Hunt Assistant. It is your NemesIIS threat hunting expert, trained on the latest Sophos intelligence and improving continuously.
-
-Learn where to find it, which prompts to use, and next steps if a threat is detected: Threat Hunt Assistant",first-party,36,full
-34dfc0bee2b8,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management; Attack Surface Discovery,Article,NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance,Open the latest external vulnerability and attack surface management reports in Report History,"Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Scans now detect NemesIIS. Tenable has released plugins to detect the CVE on Windows systems.
-
-Find exposed servers. Open the latest external vulnerability and attack surface management reports in Report History. Look for internet-facing IIS hosts, including servers nobody had on the asset list.
-
-Check scan scope. Confirm that all your organization's domains and external IP addresses are in scope, or exposed servers won't appear in the reports. See Managed Risk setup.
-
-Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.",first-party,36,full
 4b2e37a5d36a,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Network Security; Vulnerability Management; Server & Workload Protection; Cloud IPS,Article,NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance,"Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths","Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
 
 Reduce exposure. Remove port forwards and NAT rules for IIS apps that don't need to be public, and put admin portals such as Exchange, SharePoint and RD Web Access behind ZTNA or a VPN with MFA. Servers that can't be patched and rebooted in time, including Server 2012 and 2012 R2, should come off untrusted networks.
@@ -5543,7 +5769,6 @@ File writes or modifications on the server, particularly initiated by vbc.exe or
 Lookups of machineKey values in the HKLM\SOFTWARE\Microsoft\ASP.NET\.*\AutoGenKeys registry path or in ASP.NET configuration files, especially by cmd.exe or powershell.exe:
 
 (DeviceEventClassID = '4688' OR DeviceEventClassID = '1') AND ((match(DeviceCustomString4,'(?i)(findstr|reg\s+query).*AutoGenKeys') OR match(DeviceCustomString4,'(?).*\\Microsoft\.NET\\Framework.*\\Config\\.*.config'))",first-party,36,full
-f1621a09258f,747ae08aa600,2026-12-10 14:00 UTC,Vulnerabilities & Patching,Kudelski Security,Google News: Kudelski Security,N/A,Article,"Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",https://news.google.com/rss/articles/CBMif0FVX3lxTFAxdzZsY0Q3WjhBdWQ5TEt0NVdNRkU4MEU0RjdFYnNEM1c1OU9LTFRmTUhpT055REVWYnhmNzZJVjhnUVN4d0VBMjNLcEV2OHlYYlhuUFo0V3dZR0pqVFI2WVlHcmdPVmVwN2lUck5RRDg4d1ltTlBJS05wNjZNb2c?oc=5,,,aggregator,36,none
 6fdadb44d52c,6fdadb44d52c,2026-12-10 13:13 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Vulnerability Management; File Security; Email and Collaboration Security,Article,Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3),https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3,"In the Network Edition releases examined here, users could open supported Office documents through a bundled OnlyOffice DocumentServer","Overview
 
 Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Today we are publishing Part 3 of our four-part blog series about the findings. Part 1 covered account compromise, email impersonation and unauthorized mailbox access. Part 2 covered calendar forgery, stored cross-site scripting (XSS) and persistent mailbox delegation. This third part examines four vulnerabilities in Zimbra's external-account and document-editing services.
@@ -9228,47 +9453,6 @@ Action for Okta IWA Web Agent Customers
 Customers who run the Okta IWA Web Agent should apply the latest Microsoft security updates to all Windows servers that host the agent. Since the Okta IWA Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
 
 Last Updated: December 10, 2026, at 1:42 PM PST",first-party,36,full
-0e506806943a,747ae08aa600,2026-12-09 23:31 UTC,Vulnerabilities & Patching,,CSO Online,Vulnerability Management; Server & Workload Protection; Endpoint Security; Identity Security Posture Management,Article,Critical Microsoft ‘NemesIIS’ flaw exploited broadly hours after patch,https://www.csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html,Attackers began exploiting a critical vulnerability in Microsoft’s IIS web server platform hours after Microsoft released patches for it Tuesday,"Attackers began exploiting a critical vulnerability in Microsoft’s IIS web server platform hours after Microsoft released patches for it Tuesday. Within a day, security experts have observed command execution through this flaw on almost 1,600 servers across more than 1,400 organizations.
-
-The vulnerability, dubbed NemesIIS (CVE-2026-142748), allows unauthenticated attackers to execute code on Microsoft IIS servers running ASP.NET applications with a single crafted HTTP request.
-
-Unlike recent remote code execution (RCE) flaws patched in other web servers, including Apache and Nginx, this IIS vulnerability stems from a logic error, not memory corruption, making the exploit much simpler, because attackers don’t need to defeat OS memory defenses and it works against default configurations.
-
-The flaw affects ASP.NET on the .NET Framework across Windows Server 2012 to 2025, but not ASP.NET Core. Because the issue sits in the platform, organizations are exposed even without hosting custom ASP.NET sites. Microsoft Exchange, remote desktop portals, and other products that run on the stack can be exploited.
-
-Adam Kues, a security researcher at Searchlight Cyber, found the vulnerability with assistance from OpenAI’s models under its Daybreak program. The flaw was reported to Microsoft on Dec. 2 and Microsoft shipped a patch six days later as part of its December Patch Tuesday release, which included 1,329 patched CVEs, more in one month than Microsoft’s previous annual record of 1,261 set in 2020.
-
-Security firm Huntress, whose managed detection and response platform observed command execution on 1,579 servers in about 1,437 organizations, said exploitation began Dec. 9. But researchers from watchTowr observed attackers moving from benign probing and testing, to indiscriminate, sprayed exploitation within hours of the flaw’s disclosure.
-
-The payloads ranged from benign mathematical calculations, to confirm code execution, to attempts to download second-stage malware, with the success rate of code execution attempts growing steadily as more reliable proof-of-concept exploits get released, Jake Knott, head of threat intelligence at watchTowr, told CSO.
-
-NemesIIS is the latest example that AI-assisted vulnerability discovery is collapsing the window between patch and exploit with Kues writing in his technical report that reverse engineering was historically “very time-consuming and painful, but is now almost trivial.” He initially planned to hold off on publishing technical details about the flaw to give companies more time to patch, but decided to release them after security firm GreyNoise reported in-the-wild exploitation.
-
-Attackers move past reconnaissance to include precursors to ransomware
-
-In the initial incidents it investigated, Huntress saw attackers first confirm code execution with discovery commands such as whoami, hostname, ipconfig, tasklist, netstat, and net user, with no sign of lateral movement or payload delivery. But in subsequent updates Huntress confirmed an array of post-exploitation activities, including the deployment of webshells, cryptominers, and privilege escalation tools, as well as credential harvesting.
-
-The malicious requests came from multiple IP addresses with no correlation to a specific threat actor. A scripted sweep ran against many servers searching for cloud credentials and application secrets, attempting to retrieve AWS IAM credentials, IMDSv2 tokens, GCP service-cloud tokens, and Azure managed-identity tokens.
-
-Cryptomining activity came from at least two separate operators, and in one incident an attacker who landed a PowerShell reverse shell on a domain controller checked the rollback snapshot settings of an endpoint security product, an action Huntress describes as a common precursor for ransomware deployment.
-
-Patching alone won’t evict attackers
-
-Organizations should apply Microsoft’s December security update to any internet-facing IIS servers first, including those hosting Microsoft Exchange (OWA), RD Web Access, WSUS, and Citrix portals and then restart them. Until the restart ocurrs, the vulnerable .NET Framework components remain in memory.
-
-“If a server has the IIS role turned on by default and isn’t actively hosting an application, stop or disable it (W3SVC) so it’s off your plate,” Huntress said.
-
-Checking of HTTP status codes inside logs does not reliably indicate successful exploitation. According to Huntress, 66 of 128 exploit requests returned 500 errors and 47 returned 200 responses. The 404 errors could also be misleading because the attackers will try multiple WinSxS component folders, which can differ based on the server’s build, so some will return error 404, but this does not indicate that a server is patched.
-
-Servers that show signs of exploitation should be isolated from the network, their IIS logs and temporary output files should be preserved, and they should be scanned for new files, including web shells, new accounts, and unfamiliar scheduled tasks.
-
-Huntress also recommends patching the iis2bleed (CVE-2026-145705) vulnerability at the same time. This is a separate flaw in IIS that can leak the ASP.NET machine key and is also fixed by Microsoft’s December cumulative update. Any servers confirmed to be exploited via NemesIIS should also have their ASP.NET machine keys regenerated.
-
-Security firm VulnCheck describes an interim mitigation for servers that cannot be patched immediately. It involves disabling the legacy path handling that researchers believe the exploit relies on by setting the Switch.System.IO.UseLegacyPathHandling configuration switch to false in web.config. However, this change could break older applications so should be tested first.
-
-Akamai, Cloudflare, and Microsoft have deployed web application firewall rules to block known exploitation patterns, and security researcher Kevin Beaumont, who reversed the patch within hours of its release, published threat hunting queries for Microsoft Defender for Endpoint to catch potential post-exploitation activity, calling NemesIIS “the first real and impactful AI assisted vuln.”
-
-“You do not need to buy AI tooling to spot this, nor fight AI with AI,” he wrote. “Just have security controls: action alerts from IIS webservers, and calmly patch.”",press,36,full
 af0f0fa12bf0,747ae08aa600,2026-12-09 23:29 UTC,Vulnerabilities & Patching,Arctic Wolf,Arctic Wolf Blog,Vulnerability Management; Threat Intelligence,Article,"NemesIIS (CVE-2026-142748), Unauthenticated Remote Code Execution in ASP.NET on .NET Framework, Exploited Within Hours of Disclosure",https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/,Arctic Wolf Detection Coverage Arctic Wolf maintains layered detection coverage for activity associated with NemesIIS exploitation through a combination of first-party...,"Executive Summary
 
 Arctic Wolf has observed successful exploitation of CVE-2026-142748 (NemesIIS), a critical-severity vulnerability impacting the ASP.NET component of the .NET Framework. Following successful exploitation, threat actors have executed commands to enumerate compromised systems, attempted to retrieve ASP.NET machine key configurations, and searched for credentials, API keys, and other sensitive information.
@@ -11805,105 +11989,6 @@ With the latest update, Microsoft has patched nearly 6,500 CVEs in its software 
 Dustin Childs, head of Threat Awareness at the Zero Day Initiative, described raw volume as a vanity metric, stating the vulnerability intelligence program is retiring bug counts in favor of speed to protection and disruption.
 
 ""Because AI [artificial intelligence]-assisted discovery has inflated vulnerability volume across the entire industry, disclosing the most bugs no longer indicates impact,"" Childs said. ""ZDI now measures speed to protection and how effectively it disrupts the markets where vulnerabilities are bought, sold, and exploited.""",press,1,full
-d0898779a154,d0898779a154,2026-12-09 11:52 UTC,Vulnerabilities & Patching,,The Hacker News,Vulnerability Management; Server & Workload Protection; Network Security,Article,"Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html,"Onapsis said three of the notes it contributed came out of a collaboration with XBOW, the company behind an AI-assisted Chrome exploit chain, without saying whether AI found the...","Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit.
-
-The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud and SAP BTP Kyma deployments under particular configurations.
-
-Ivanti and WatchGuard said they have seen no attacks involving their flaws.
-
-The ITSM bug, tracked as CVE-2026-126124, stems from deserialization of untrusted data in the service desk software and allows an attacker with no account on the system to run code remotely.
-
-Cloud-hosted ITSM instances have been fixed since November 8. The on-premises releases 2025.3, 2025.4, 2026.1 and 2026.2 each need a patch called the Nov 2026 Security Patch, which, despite the name, was only released yesterday.
-
-The same patches close three SQL injection flaws in ITSM, each rated 8.8, which need an authenticated account to exploit. The company said in a security update that it has no evidence any of the flaws it disclosed yesterday have been exploited, and that its other products are not affected. Its ITSM advisory lists the patches as the only fix.
-
-A separate upgrade, version 22.9R7, fixes Ivanti Virtual Traffic Manager, which manages application traffic. Versions 22.9R6 and earlier allow a remote attacker to bypass administrator authentication and gain full administrative access to the application (CVE-2026-141275, CVSS 9.8), and a second flaw (CVE-2026-142393) allows an attacker who already holds administrator access to run operating system commands.
-
-Until the upgrade, restricting users to trusted IP addresses and keeping the admin panel on a dedicated internal interface reduces the risk, the vTM advisory says. Attackers exploited a similar vTM bypass in 2024.
-
-SAP's fixes arrived in its December bulletin, a month after November's fixes closed four other maximum-severity flaws. The December list carries 32 new security notes and two GitHub advisories, plus four updates to earlier notes, with eight entries rated critical.
-
-The Commerce Cloud flaw, CVE-2026-120171, affects deployments where the yForms modules are enabled and a configuration issue exposes the component to outside access. An attacker who reaches it needs no login to perform unauthorized operations, including changing content.
-
-The fix is patch release 2211-jdk21.21, and applications must be rebuilt and deployed again for it to take effect, SAP security firm Onapsis said in its technical analysis.
-
-The second 10.0 flaw, CVE-2026-120164, affects the API Gateway of SAP BTP, Kyma Runtime, which decides which requests reach the interfaces of applications running there. When permissive and restrictive APIRule v2 rules overlap, the gateway stops enforcing authorization correctly, allowing unauthenticated users to send requests that read or modify backend data.
-
-Versions 3.12.1 and earlier are affected, and 3.12.2 contains the fix, according to the project's GitHub advisory.
-
-WatchGuard patched 46 CVEs across Fireware OS, the operating system of its Firebox firewalls, and WatchGuard System Manager (WSM), separate software that centrally manages them, according to the Multi-State Information Sharing and Analysis Center. Updating the firewalls does not fix the management software.
-
-In WSM, CVE-2026-142511 (CVSS 9.9) allows a remote attacker with no credentials to read sensitive configuration data and change server settings or credential store entries via an exposed management interface, the company said in its security advisory.
-
-A second WSM flaw, CVE-2026-129093 (9.3), gives an unauthenticated attacker access to stored Log Server encryption keys and CA-signed certificates with their private keys. Both affect WSM from 12.0 up to, but not including, 2026.5, which contains the fix.
-
-On the firewalls themselves, two memory-corruption flaws in the VPN code can be exploited before any authentication. CVE-2026-93887 (9.3), covered in a separate VPN advisory, allows a remote attacker to run code on Fireboxes with Mobile VPN enabled and IKEv2 with EAP-MSCHAPv2 authentication.
-
-CVE-2026-133164 (9.3) is a heap flaw in the iked VPN process that can expose memory and potentially allow code execution, and the advisory states no configuration is required. An earlier VPN flaw in that process was exploited in attacks in 2025.
-
-A third risk, CVE-2026-129183 (9.5), affects Fireboxes that are centrally managed: an unauthenticated attacker on the network path between a Firebox and its Management Server can crash the management connection process and may be able to run code as root.
-
-The fix is Fireware 2026.5 or 12.12.5, but the management flaw advisory lists every version from 12.0 as affected on the older T15 and T35 firewalls and names no fixed release for them. None of these advisories list a workaround.
-
-Product
-
-Affected
-
-Fixed
-
-Ivanti ITSM (cloud)
-
-Before 2026.3.1.3
-
-2026.3.1.3, applied by the vendor on November 8
-
-Ivanti ITSM (on-premises)
-
-2025.3, 2025.4, 2026.1, 2026.2
-
-Nov 2026 Security Patch for each release
-
-Ivanti Virtual Traffic Manager
-
-22.9R6 and earlier
-
-22.9R7
-
-SAP Commerce Cloud (yForms)
-
-COM_CLOUD 2211-JDK21
-
-2211-jdk21.21, then rebuild and redeploy
-
-SAP BTP Kyma API Gateway
-
-3.12.1 and earlier
-
-3.12.2
-
-Fireware OS
-
-2025.1 before 2026.5, and 12.0 before 12.12.5
-
-2026.5 or 12.12.5
-
-Fireware OS (Firebox T15/T35)
-
-12.0 and later
-
-12.5.23 for the VPN flaws, none listed for CVE-2026-129183
-
-WatchGuard System Manager
-
-12.0 before 2026.5
-
-2026.5
-
-Ivanti said advanced large language models built into its security testing helped find some of the flaws in this update, catching issues its conventional testing tools missed, though it did not say which ones, and its advisories credit outside researchers Mohamed Elawadly and Paweł Bednarz with reporting all six flaws.
-
-Several of the firewall advisories credit an internal team called AI Security Research, while the EAP-MSCHAPv2 VPN flaw is credited to outside researcher Laurent Gaffie.
-
-Onapsis said three of the notes it contributed came out of a collaboration with XBOW, the company behind an AI-assisted Chrome exploit chain, without saying whether AI found the flaws themselves.",press,1,full
 8bdc4507871e,747ae08aa600,2026-12-09 00:00 UTC,Vulnerabilities & Patching,CrowdStrike,CrowdStrike Blog,Vulnerability Management; Threat Intelligence,Article,CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally,https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/,"What Attackers Are Doing After Exploitation Following exploitation, threat actors searched for ASP","Threat actors executed the observed exploitation via HTTP requests targeting the default ASP.NET WebAdmin page (default.aspx) that contained path-traversal sequences as well as injected VB.NET code in the URL path.
 
 What Attackers Are Doing After Exploitation
@@ -28974,27 +29059,6 @@ DeepSeek also drifted the most, reporting findings outside its assigned lead on 
 Image credits: Tomas Ragina / Nick Livyi / Shutterstock.com
 
 Read now: How AI Is Transforming China’s Nation-State Hacking Operations",press,1,full
-4c564de4959e,4c564de4959e,2026-11-24 12:00 UTC,Vulnerabilities & Patching,,NCSC UK,AI Security,Article,"Familiar weaknesses, exploited faster: defending against agentic cyber attacks",https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks,We recently blogged about unlocking the potential of agentic cyber defence across a range of areas including enhanced threat detection and automated incident response,"The NCSC believes the adoption of AI-enabled cyber can close the gap between attackers and defenders. We recently blogged about unlocking the potential of agentic cyber defence across a range of areas including enhanced threat detection and automated incident response. However, it will take time for defensive AI-driven programmes to mature, so organisations can’t sit back and wait for agentic defence to protect them. AI-enabled cyber defence is not the sole answer to agentic attacks; the foundations of cyber security and basic cyber hygiene remain the priority.
-
-As we stated in the NCSC’s 2026 ‘The State of the Cyber Nation’ Annual Review, AI does not make established cyber security controls obsolete. In fact building strong foundations has never mattered more. AI is making weaknesses easier to find and faster to exploit; a forgotten key or an unprotected API which might once have gone unnoticed for years can be found in minutes.
-
-Nearly everything the NCSC has seen can be prevented by implementing cyber security best practice, the application of modern cyber security approaches like zero trust, and by the diligent application of technical controls in line with your organisation's technologies and processes. For organisations seeking a structured approach:
-
-zero trust principles can help protect against agentic attacks; explicitly verify identity, ensure least privilege everywhere, and deploy controls as if attackers are already inside your network
-
-the Cyber Assessment Framework helps organisations responsible for essential services or critical functions assess and improve their cyber resilience
-
-the NCSC’s Cyber Essentials sets out the minimum technical controls for organisations, as recommended by the government
-
-Although they may not always be applied in the right place, the controls that mitigate the threat from agentic offensive frameworks will already be familiar to many organisations. Today's frameworks may be replaced by quieter, more capable ones, and tools will change. But the cyber security fundamentals won't.
-
-This is your chance to get ahead of the threat. Consider how your organisation would answer the questions above, and make sure your answers hold up against an attacker that never needs a break and never gets tired of asking.
-
-Kris B, Incident Handler, Incident Management
-
-Ellen T, Lead Data Scientist, Vulnerability Management Team
-
-David Chismon, CTO for Architecture",first-party,1,full
 9f081693029b,9f081693029b,2026-11-24 12:00 UTC,Vulnerabilities & Patching,,Infosecurity Magazine,Vulnerability Management; AI Security,Article,OpenAI and Cisco Release Open-Source Tool to Shield Unpatched Linux Systems,https://www.infosecurity-magazine.com/news/openai-cisco-shirudo-linux-shields/,"OpenAI and Cisco have released Shirudo, an open-source Linux security tool designed to temporarily block exploitation of known vulnerabilities until organizations can install...","OpenAI and Cisco have released Shirudo, an open-source Linux security tool designed to temporarily block exploitation of known vulnerabilities until organizations can install permanent patches.
 
 In a November 23 announcement, OpenAI said that Shirudo could guard live systems without forcing a restart.
@@ -29026,6 +29090,27 @@ Isovalent engineer John Fastabend said at a Linux kernel summit in 2026 that his
 Shirudo's GitHub repository described the project as pre-release, with production use requiring a Linux kernel carrying Shirudo's kernel patches and a TPM 2.0 chip.
 
 OpenAI said it hoped eventually to release shields that had already been tested at the same time flaws were disclosed. It added that the two companies were designing Shirudo so AI agents could investigate flaws, write shields and check that they worked and called automatically generated least-privilege policies a longer-term aim.",press,2,full
+4c564de4959e,4c564de4959e,2026-11-24 12:00 UTC,Vulnerabilities & Patching,,NCSC UK,AI Security,Article,"Familiar weaknesses, exploited faster: defending against agentic cyber attacks",https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks,We recently blogged about unlocking the potential of agentic cyber defence across a range of areas including enhanced threat detection and automated incident response,"The NCSC believes the adoption of AI-enabled cyber can close the gap between attackers and defenders. We recently blogged about unlocking the potential of agentic cyber defence across a range of areas including enhanced threat detection and automated incident response. However, it will take time for defensive AI-driven programmes to mature, so organisations can’t sit back and wait for agentic defence to protect them. AI-enabled cyber defence is not the sole answer to agentic attacks; the foundations of cyber security and basic cyber hygiene remain the priority.
+
+As we stated in the NCSC’s 2026 ‘The State of the Cyber Nation’ Annual Review, AI does not make established cyber security controls obsolete. In fact building strong foundations has never mattered more. AI is making weaknesses easier to find and faster to exploit; a forgotten key or an unprotected API which might once have gone unnoticed for years can be found in minutes.
+
+Nearly everything the NCSC has seen can be prevented by implementing cyber security best practice, the application of modern cyber security approaches like zero trust, and by the diligent application of technical controls in line with your organisation's technologies and processes. For organisations seeking a structured approach:
+
+zero trust principles can help protect against agentic attacks; explicitly verify identity, ensure least privilege everywhere, and deploy controls as if attackers are already inside your network
+
+the Cyber Assessment Framework helps organisations responsible for essential services or critical functions assess and improve their cyber resilience
+
+the NCSC’s Cyber Essentials sets out the minimum technical controls for organisations, as recommended by the government
+
+Although they may not always be applied in the right place, the controls that mitigate the threat from agentic offensive frameworks will already be familiar to many organisations. Today's frameworks may be replaced by quieter, more capable ones, and tools will change. But the cyber security fundamentals won't.
+
+This is your chance to get ahead of the threat. Consider how your organisation would answer the questions above, and make sure your answers hold up against an attacker that never needs a break and never gets tired of asking.
+
+Kris B, Incident Handler, Incident Management
+
+Ellen T, Lead Data Scientist, Vulnerability Management Team
+
+David Chismon, CTO for Architecture",first-party,1,full
 8cbeb77bf820,8cbeb77bf820,2026-11-24 00:00 UTC,Vulnerabilities & Patching,,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1159: X.Org Server PCF Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1159/,An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability,"Vulnerability Details
 
 This vulnerability allows local attackers to disclose sensitive information on affected installations of X.Org Server. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
@@ -32358,7 +32443,6 @@ Update Cisco Expressway to the current version containing the fix for CVE-2026-7
 Implement external attack surface monitoring to identify vulnerable digital assets before they can be exploited
 
 Ensure continuous monitoring and incident response to detect compromise fast, rapidly “localize and investigate,” isolate compromised systems, determine scope, and block lateral movement",press,1,full
-25cc93133809,25cc93133809,2026-11-23 02:59 UTC,Vulnerabilities & Patching,EY,Google News: EY,Vulnerability Management,Article,How AI vulnerability discovery is rapidly reshaping SOC reporting,https://news.google.com/rss/articles/CBMipgFBVV95cUxOWi1MTlNJWmttekJDbWdHU0drTGdDWVF1T3lXVEFKMXhGSFZfVzF2RHd4ZWlZeHZHakYyS1ZjTGRkOHdybWFiLVBEX1BRVTRHcFpwM3NpcURoVjNtajJRQm1GRmRqV2VsQWV5Rnp6MVEtVFRwSmwyRk0wNkxKQjd5US1veUszelpFRTd6MGpmZHlqdzQ5bVNUV2hzblJYSVBGVk1QV2J3?oc=5,,,aggregator,0,none
 7b918cf0a595,7b918cf0a595,2026-11-23 00:00 UTC,Vulnerabilities & Patching,,Datadog Security Labs,Vulnerability Management; Data Security Posture Management,Article,Introducing Mitigeddon: Real-world exploitation and prevalence data for impactful CVEs,https://securitylabs.datadoghq.com/articles/introducing-mitigeddon/,"The median time from disclosure to exploitation was 33 days, down from 60 days in 2025 and 163 days in 2024 (these numbers exclude KEV entries released prior to the...","Over 27 years ago, CVE-1999-0001 was reserved as the first vulnerability in the Common Vulnerabilities and Exposures (CVE) database. Since then, this catalog has grown quickly, especially in recent years with the advent of AI-assisted security research. In this post, we introduce Mitigeddon, a new public website that security practitioners and leaders can use to stay on top of the latest impactful vulnerabilities, and better estimate the risk that specific exposures cause to the industry.
 
 The number of CVEs keeps growing faster than real risk
@@ -40300,73 +40384,6 @@ Aquasec customers should update Java to the fixed version recommended by their d
 Does a missing Java4Shell finding mean an image is unaffected?
 
 No. A missing finding does not confirm that an image is unaffected. Vulnerability content may not yet be available, and detection coverage can vary by Java distribution or package format. Organizations should verify installed Java versions against their distributor’s advisory.",first-party,38,full
-cd72852f1ea4,a3d815e35bcf,2026-11-17 22:37 UTC,Vulnerabilities & Patching,,Sonatype Blog,Vulnerability Management,Article,Critical Insights on OpenJDK RCE Vulnerability CVE-2026-114938,https://www.sonatype.com/blog/critical-openjdk-rce-cve-2026-114938-what-to-know,"A critical OpenJDK vulnerability, tracked as CVE-2026-114938, can allow an attacker to inject and remotely execute arbitrary code without authentication or user interaction","TL;DR
-
-Calif disclosed Java4Shell, tracked as CVE-2026-114938, as an unauthenticated remote code execution vulnerability in OpenJDK.
-
-The flaw is in the Java runtime's Base64 decoding path, not a third-party library. Reachability depends on the runtime build, processor, and whether an application decodes untrusted Base64 data.
-
-Oracle released updated Java builds as part of its November 2026 security update, but its pre-release notice does not map those Java fixes to this CVE by name.
-
-Finding exposure requires checking runtimes on hosts and in container images. Project dependency scans alone will not identify every affected system.
-
-For the current advisory and response guidance, see our Security Event page for the Critical OpenJDK Vulnerability.
-
-A critical OpenJDK vulnerability, tracked as CVE-2026-114938, can allow an attacker to inject and remotely execute arbitrary code without authentication or user interaction. Calif calls the vulnerability Java4Shell.
-
-The disclosure coincided with Oracle's Java security update on November 17, 2026. That timing has raised questions about which Oracle builds address Java4Shell and what organizations should check.
-
-Teams need to identify vulnerable runtimes across their environments, prioritize network-accessible systems, and apply the patched OpenJDK build through the appropriate vendor.
-
-Java4Shell Is a Runtime Vulnerability, Not a Library Flaw
-
-Java4Shell is a memory corruption vulnerability in the Java runtime itself, not in a third-party library or framework. Because the flaw sits in the runtime, project dependency scans will not identify every affected installation.
-
-Base64 decoding is common in applications that receive data over a network. Our research indicates that a Java 17 application could, in principle, be reachable when it decodes Base64 data from an untrusted source on an affected runtime build and processor.
-
-That does not mean every Java application is exposed in the same way. The runtime build and processor matter, as does whether untrusted input can reach the decoder. The vulnerability is described as pre-authentication, because an attacker may be able to supply that input before logging in or interacting with the application.
-
-Third-party analysis has also reported affected Java versions beyond Java 17. Upwind says it reproduced the memory corruption in tests on Java 17, 21, and 25, and identified Java 27 through code analysis. These are research findings, not a vendor's final affected-version list. Organizations should use vendor guidance to confirm the status of each runtime they operate.
-
-Oracle's November Update Does Not Define the CVE’s Full Scope
-
-Oracle released updated Java builds as part of its November 17 security update. Its November security notice lists 11 Java SE security fixes, all described as remotely exploitable without authentication, with a maximum CVSS 3.1 score of 8.1. Oracle also lists builds for Java SE 8, 11, 17, 21, 25, and 27, along with versions of GraalVM and JavaFX.
-
-The notice is a pre-release announcement and does not identify the 11 issues by CVE. It therefore does not establish which update addresses Java4Shell. The Java versions Oracle lists as affected should not be treated as the confirmed affected-version range for this CVE.
-
-Early coverage reports a 9.2 score for Java4Shell under CVSS 4.0. Oracle reports a maximum score of 8.1 under CVSS 3.1 for its Java SE fixes. Those scores use different CVSS versions and refer to different sets of vulnerabilities. They are not competing scores for the same confirmed issue.
-
-Patch Confirmed Systems and Reduce Exposure
-
-Treat systems confirmed to run a vulnerable OpenJDK build as exposed until the patched runtime is installed. Apply the update supplied by the vendor or distribution responsible for that runtime. Build numbers can vary across distributions, so confirm the fixed version with the supplier rather than assuming a particular version string applies everywhere.
-
-Replacing runtime files on a host does not update a JVM process that is already running. Restart affected services after updating. Rebuild container images using a patched base image, and update products that bundle their own Java runtime. Then verify that the deployed service is running the patched build.
-
-If a product bundles the vulnerable runtime and has no direct upgrade path, contact its maintainers for an update. If no update is available, investigate an alternative component or a mitigating control while tracking the issue to resolution.
-
-Calif’s recommendations describe two possible temporary mitigations: disabling the Base64 intrinsic or limiting AVX use to version 2. The AVX setting applies only to x86-64 hosts. OpenJDK on ARM does not recognize it and may fail to start. These controls are not replacements for a patched runtime. Test them for compatibility and performance impact, and follow the relevant vendor's guidance.
-
-What Teams Should Do Now
-
-Organizations should:
-
-Inventory runtimes: Check the Java runtime used by each running service, including runtimes on hosts, in container images, and bundled with products. Record the build, vendor, processor, deployment location, and owner. Package inventories can help, but they do not replace checking the runtime a service actually uses.
-
-Assess reachability: Check for the relevant AVX-512 processor support and whether the Java Base64 intrinsic is enabled. Identify which Java services listen for network connections.
-
-Prioritize exposure: Start with internet-facing and other network-accessible systems, then review the rest of the environment.
-
-Confirm and apply the fix: Check Oracle or the relevant OpenJDK supplier for the patched build that applies to each runtime. Restart affected services and rebuild images as needed.
-
-Reduce interim risk: Restrict or monitor network access to confirmed vulnerable systems while updates are being applied. Test any temporary mitigation and follow vendor guidance.
-
-Connect Vulnerability Intelligence to Runtime Inventory
-
-Java4Shell is a reminder that vulnerability response depends on knowing what runs across the environment, including the runtimes beneath applications.
-
-CVE-2026-114938 requires organizations to look beneath project dependencies and account for the runtime installed across their environments. Finding each vulnerable OpenJDK build, assigning an owner, and verifying the patch are essential steps in reducing exposure.
-
-Check Sonatype Guide and the associated Security Event page, which contain current details and response guidance as organizations identify affected OpenJDK deployments and verify remediation.",first-party,38,full
 8f26fba526eb,a3d815e35bcf,2026-11-17 22:29 UTC,Vulnerabilities & Patching,Wiz,Wiz Blog,Vulnerability Management,Article,CVE-2026-114938 OpenJDK RCE (Java4Shell): Everything You Need to Know,https://www.wiz.io/blog/cve-2026-114938-rce-java4shell-openjdk,"The ""Java4Shell"" vulnerability and exploit were discovered and disclosed by security firm Calif","On November 17, 2026, details emerged exposing a critical remote code execution (RCE) vulnerability in OpenJDK, tracked as CVE-2026-114938 (dubbed ""Java4Shell"") with a CVSSv4.0 score of 9.2. The bug exists in the optimized assembly code handling AVX-512 Base64 decoding, allowing remote unauthenticated attackers to cause heap memory corruption. Triggering this flaw on affected systems can lead to remote code execution.
 
 The ""Java4Shell"" vulnerability and exploit were discovered and disclosed by security firm Calif.

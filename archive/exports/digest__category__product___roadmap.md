@@ -1,12 +1,8 @@
-# CI Overwatch digest: 2026-12-15 12:37 PHT
-76 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-15 19:21 PHT
+74 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Product & Roadmap (76)
-### [Bitdefender Launches New Security Bundle for Managed Service Providers Combining Endpoint and Email Protection Plus... - IT Security / Anti-Spam / Cybersecurity - Bitdefender](https://news.google.com/rss/articles/CBMimAJBVV95cUxONXE3RU1TbTFuWnkteHVoY2g1ZERlQktmQ0p4Tm40c2FuSk5rUlhaV1VZMGU3VnR6VU9KbmVjeVlxVVRDR2tKVDdTTFpaOEptbmhtX0ozZGhmeFZtWDRaa2huTkJrdzNVOXBkOVBhQS1iYjViSzlFRGpWQ0RjcTR0TmhSQmx1TTBYWjk2a2lVclNicU5ZeEo5MkVqeEtMcGRka3hhU1hhemNlRjdmckFDcDZnSm13THhPNi05NDhJczVLRG56ODlNUmEwUWQwV2JvRU42eXNXM2diTzU1c2RkTHB1aVlPQV9HVWlRam4tT195ODlkcmxZQnpkYzJPNnNuclRtNWU1UUJkQndqdjJnUlpJUG5SeWZp?oc=5)
-2026-12-14 · Google News: Kudelski Security · Microsoft Security
-Evidence: aggregator · aggregator only · no text
-
+## Product & Roadmap (74)
 ### [Programmable Flow Protection is now generally available](https://blog.cloudflare.com/programmable-flow-protection-ga/)
 2026-12-14 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
@@ -746,10 +742,6 @@ Eric is a Principal on the AWS Security Customer Outcomes Engineering Team. He h
 Kartik Gandhi
 
 Kartik is a Senior Technical Program Manager in AWS Security, leading programs that help AWS customers build securely. He leads the launch of Security Architect Agent for AWS (SA3), helping customers apply AWS Security Reference Architecture (SRA) best practices. He aligns engineering, security, and business teams to deliver solutions. In his free time, he enjoys traveling and tennis.
-
-### [Transitioning to post-quantum cryptography: A practical roadmap for organizations](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZGkzc0lOV1dEZlJCbS1uUkY2NlM4NGRLU0hwYVV1NDJCVzExN2haSks4SmNvU0NlMlNUUUtNcTVtTWpTbVNTMGtlS01nSGVUdU9hUThfejhzUjBndGZ2RTRRTlpCNk5BT1BWSUxYWWNmQmczLUt2OGI4RWNWV1hrLUt6c3RoVVBHUjh4NzFqOERFSDdLS1RZZHpXVVRDeXVqQmlEWFhXY3VXLXJxVE1SaW1pZ3RlaHFjMmJJaTBoWnhDMjRjWEV0cXNUQllWTlh3?oc=5)
-2026-12-10 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
 
 ### [Introducing Cloud Workload Security: A policy check before cloud changes](https://blog.cloudflare.com/introducing-cloud-workload-security/)
 2026-12-10 · Cloudflare Blog · Cloudflare
@@ -2288,6 +2280,10 @@ Evidence: first-party · single source · full text
 > This free feature within Okta Identity Engine decreases exposure to phishing attacks
 
 Okta is on a mission to defeat phishing attacks. Starting December 7, 2026, Okta will evaluate inbound authentication traffic and automatically deny requests from adversary infrastructure. This free feature within Okta Identity Engine decreases exposure to phishing attacks. For more information, see this post on the Okta Threat Intelligence blog.
+
+### [HFI expands managed security services through SonicWall collaboration | ChannelPro](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5)
+2026-12-09 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
 
 ### [UK Government Unveils National Cyber Action Plan with Urgent Call to Action](https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/)
 2026-12-09 · Infosecurity Magazine
@@ -4771,6 +4767,10 @@ Evidence: aggregator · aggregator only · no text
 2026-11-17 · OpenAI Blog
 Evidence: first-party · single source · no text
 
+### [Introducing OpenAI for Chile](https://openai.com/index/introducing-openai-for-chile)
+2026-11-17 · OpenAI Blog
+Evidence: first-party · single source · no text
+
 ### [Varonis Expands Microsoft 365 Automations to Reduce Stale Access in SharePoint and OneDrive](https://www.varonis.com/blog/varonis-new-automations-sharepoint-and-onedrive)
 2026-11-17 · Varonis Blog · Varonis
 Evidence: first-party · single source · full text
@@ -4822,10 +4822,6 @@ This shifts remediation from periodic, manual cleanup to continuous risk reducti
 Automate security outcomes with Varonis
 
 Want to see automation-first remediation in action? Request a demo to learn how Varonis helps organizations continuously reduce risk across Microsoft 365.
-
-### [Introducing OpenAI for Chile](https://openai.com/index/introducing-openai-for-chile)
-2026-11-17 · OpenAI Blog
-Evidence: first-party · single source · no text
 
 ### [Introducing the Wiz AI Security Agent](https://www.wiz.io/blog/introducing-wiz-ai-security-agent)
 2026-11-16 · Wiz Blog · Wiz
@@ -4936,20 +4932,4 @@ Evidence: aggregator · aggregator only · no text
 ### [EY announces alliance with Stuut to help organizations modernize order-to-cash processes | EY - Global](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZTdIejA0Z1RxdEJGbVdMZGpBbnFQQ1lSSl8tV3hIbHZlQWw3ODB2alZ3ZzZjRTdzSGVRQUxHNmpvbmdXRm4td0o1eDcyRUtjWVJzemVBVnZYMzJ3NFZpbW9CVndJOXBoWXJoYnBhZ1JWeU1xUHo0ZnlDQTNkcmotRDFwc1FYY0RWMF96bHFHZ19BUUhuVjRydmxodlQ5NmhxY20wY1p2RlMyMG1HWXA5a1hLLUx1dmREVlRZbDdpT0xJRkR4N2F2ZDZR?oc=5)
 2026-11-16 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
-
-### [Making software safer: Introducing the Software Safety Institute. (Special Edition)](https://thecyberwire.com/podcasts/special-edition/111/notes)
-2026-11-15 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Dave Bittner is joined by guests ⁠Lauren Zabierek⁠ and ⁠Bob Lord⁠, co-founders of the ⁠Software Safety Institute⁠
-
-Special Editions
-
-Making software safer: Introducing the Software Safety Institute.
-
-November 15, 2026
-
-Ep 111
-
-Dave Bittner is joined by guests ⁠Lauren Zabierek⁠ and ⁠Bob Lord⁠, co-founders of the ⁠Software Safety Institute⁠. Lauren and Bob discuss the launch of the Software Safety Institute, the work behind its creation, and the push for greater accountability among software manufacturers. Join Dave, Lauren and Bob to learn why insecure software creates preventable harm and why the answer requires more than asking users to patch faster. Drawing on automotive safety, their work on CISA’s Secure by Design initiative, market incentives, public education, and regulation, they describe how SSI hopes to make software safety visible and measurable.
 
