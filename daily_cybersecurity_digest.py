@@ -1819,7 +1819,8 @@ def trending_stories(entries: list[dict], now=None, days: int = TRENDING_DAYS, l
             "members": [{"id": m["id"], "story": m.get("story", m["id"]), "source": m["source"], "title": m["title"], "link": m["link"],
                          "date": m.get("date"), "context": (m.get("context") or "")[:300], "category": m.get("category", ""),
                          "vendor": m.get("vendor", ""), "modules": m.get("modules", []), "podcast": bool(m.get("podcast")),
-                         "transcript": m.get("text_source") == "transcript"}
+                         "transcript": m.get("text_source") == "transcript",
+                         "st": source_type(m["source"]), "ns": m.get("nsrc", 1), "tx": text_quality(m.get("text_source", ""))}
                         for m in sorted(members, key=lambda m: m.get("date") or "", reverse=True)],
             "recent_articles": len(recent), "latest": latest.isoformat(), "exploited": exploited, "score": round(score, 1),
         })
@@ -1886,6 +1887,94 @@ def _absorb(master: dict, a: dict) -> None:
             old[field] = a[field]
 
 
+# ---------------------------------------------------------------------------
+# Evidence badges: where a record came from and how complete it is (not whether it is true)
+# ---------------------------------------------------------------------------
+# Feeds published by the organisation the news is about, or by an official body: they are the PRIMARY source for
+# their own announcements and advisories (but not independent). Edit this list freely; any feed not listed counts as
+# "press", and every "Google News: ..." feed counts as an "aggregator".
+FIRST_PARTY_FEEDS = {
+    # Government / advisories / original research
+    "CISA Advisories", "NCSC UK", "CIRCL KEV (exploited CVEs)", "Australian ACSC", "The DFIR Report",
+    # Threat intelligence
+    "Talos Intelligence", "Google Project Zero", "Exploit-DB", "Google Threat Intel (Mandiant)", "Recorded Future",
+    "Check Point Research", "Cyble", "VirusTotal Blog", "Zero Day Initiative Blog", "ZDI Published Advisories",
+    # Vendor blogs and newsrooms
+    "Trend Micro Research", "CrowdStrike Blog", "Palo Alto Unit 42", "Fortinet Threat Research", "Microsoft Security Blog",
+    "SentinelOne Blog", "Rapid7 Blog", "Tenable Blog", "Qualys Blog", "Zscaler ThreatLabz", "Kaspersky Blog",
+    "Securelist (Kaspersky)", "ESET WeLiveSecurity", "SentinelLabs", "Check Point Blog", "Bitdefender Business Insights",
+    "Trend Micro SimplySecurity", "CrowdStrike IR News", "Fortinet IR News", "Palo Alto IR News", "Qualys IR News",
+    "Cybereason Blog", "Falco / Sysdig Blog", "Wiz Blog", "Orca Security Blog", "Darktrace Blog", "Vectra AI Blog",
+    "Proofpoint Blog", "Broadcom/Symantec Blog", "Okta Blog", "CyberArk Blog", "Elastic Security Labs", "Rubrik Blog",
+    "Arctic Wolf Blog", "Huntress Blog", "Aqua Security Blog", "Snyk Blog", "BeyondTrust Blog", "Delinea Blog",
+    "Trend Micro Newsroom", "Malwarebytes Labs", "AWS Security Blog", "Cloudflare Security", "Datadog Security Labs",
+    "GitHub Security Blog", "Socket", "JFrog Blog", "Sonatype Blog", "Varonis Blog", "Silverfort Blog", "KnowBe4 Blog",
+    "Cofense Blog", "Cato Networks Blog", "Sophos Blogs", "Fortinet Blog", "Cisco Newsroom", "Cloudflare Blog",
+    "Tenable Cyber Exposure Alerts", "Tenable Product Security Advisories", "Microsoft Official Blog",
+    # Professional services vendors
+    "LevelBlue Blog", "GuidePoint Security Blog", "GuidePoint Security Newsroom", "IBM Newsroom", "McKinsey Insights",
+    "Macnica Security Research Blog", "Secureworks Taegis Release Notes",
+    # AI vendors
+    "Anthropic Engineering", "Anthropic Frontier Red Team", "Anthropic News", "Anthropic Research", "Claude Blog",
+    "Cloudflare skills (commits/main)", "Ollama Blog", "OpenAI Blog",
+    # Names used by older stored articles (earlier imports), same vendors as above
+    "Cisco", "Cisco Security Blog", "Crowdstrike", "Darktrace", "Fortinet", "Paloaltonetworks", "Trendmicro",
+}
+
+
+def source_type(source: str) -> str:
+    """'first-party', 'aggregator' (a Google News search result) or 'press' (everything else)."""
+    if source.startswith("Google News"):
+        return "aggregator"
+    return "first-party" if source in FIRST_PARTY_FEEDS else "press"
+
+
+def text_quality(kind: str) -> str:
+    """What the full-text collector captured: 'full', 'excerpt' (partial copy) or 'none'."""
+    if kind in ("page", "browser", "feed", "transcript"):
+        return "full"
+    if kind in ("feed-excerpt", "backup"):
+        return "excerpt"
+    return "none"
+
+
+def annotate_evidence(entries: list[dict]) -> None:
+    """Set entry['nsrc']: distinct feeds covering the entry's story (Google News searches repeat other feeds, so they are not counted)."""
+    feeds = collections.defaultdict(set)
+    for e in entries:
+        if not e["source"].startswith("Google News"):
+            feeds[e.get("story", e["id"])].add(e["source"])
+    for e in entries:
+        e["nsrc"] = len(feeds.get(e.get("story", e["id"]), ()))
+
+
+def evidence_fields(a: dict) -> dict:
+    """The three evidence values for JSON exports."""
+    return {"source_type": source_type(a.get("source", "")), "sources_in_story": a.get("nsrc", 1),
+            "text_status": text_quality(a.get("text_source", ""))}
+
+
+def evidence_csv(a: dict) -> list:
+    """The three evidence values for CSV exports, in the order of EVIDENCE_CSV_HEAD."""
+    f = evidence_fields(a)
+    return [f["source_type"], f["sources_in_story"], f["text_status"]]
+
+
+EVIDENCE_CSV_HEAD = ["Source Type", "Sources In Story", "Text Status"]
+EVIDENCE_LEGEND = ("Evidence flags show where each record came from and how complete it is, not whether the claims are true. "
+                   "first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; "
+                   "N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.")
+
+
+def evidence_text(a: dict) -> str:
+    """Short human/LLM-readable form: 'first-party · 2 sources · full text'."""
+    f = evidence_fields(a)
+    n = f["sources_in_story"]
+    sources = f"{n} sources" if n >= 2 else "single source" if n == 1 else "aggregator only"
+    text = {"full": "full text", "excerpt": "excerpt only"}.get(f["text_status"], "no text")
+    return f"{f['source_type']} · {sources} · {text}"
+
+
 def load_master() -> dict:
     """{article_id: article} from articles.json; backfilled from archive/*.html when missing."""
     master: dict = {}
@@ -1933,6 +2022,7 @@ def save_master(master: dict, label: str) -> None:
              "link": a["link"], "date": a.get("date"), "context": a.get("context", ""),
              "modules": a.get("modules", []), "podcast": bool(a.get("podcast")),
              "story": a.get("story", a["id"]), "transcript": a.get("text_source") == "transcript",
+             "tx": text_quality(a.get("text_source", "")), "st": source_type(a["source"]), "ns": a.get("nsrc", 1),
              **({"transcript_url": a["transcript_url"], "transcript_type": a.get("transcript_type", "")} if a.get("transcript_url") else {})}
             for a in items]
     os.makedirs(DATA_DIR, exist_ok=True)
@@ -2150,6 +2240,7 @@ def export_digest_json(
                 "source": a.get("source", ""),
                 "title": a.get("title", ""),
                 "link": a.get("link", ""),
+                **evidence_fields(a),
                 "full_text": a.get("full_text", ""),
             }
             for a in articles
@@ -2173,7 +2264,7 @@ def export_digest_csv(articles: list[dict], label: str) -> str:
     writer = csv_module.writer(output)
 
     # Write header
-    writer.writerow(["ID", "Story", "Date", "Category", "Vendor", "Modules", "Type", "Source", "Title", "Link", "Context", "Full Text"])
+    writer.writerow(["ID", "Story", "Date", "Category", "Vendor", "Modules", "Type", "Source", "Title", "Link", "Context", "Full Text"] + EVIDENCE_CSV_HEAD)
 
     # Write articles
     buckets = bucket_articles(articles)
@@ -2192,7 +2283,8 @@ def export_digest_csv(articles: list[dict], label: str) -> str:
                 article["title"],
                 article["link"],
                 article.get("context", ""),
-                _csv_text(article.get("full_text", ""))
+                _csv_text(article.get("full_text", "")),
+                *evidence_csv(article),
             ])
 
     return output.getvalue()
@@ -2212,8 +2304,8 @@ def export_digest_md(articles: list[dict], label: str, with_summary: bool = Fals
     buckets = {cat: items for cat, items in bucket_articles(articles).items() if items}
     lines = [f"# CI Overwatch digest: {label}",
              f"{len(articles)} articles, grouped by category. " + (
-                 "Each article: heading with link, date · source · vendor, summary, then the full article text."
-                 if with_text else "Line format: date · [title](link) — source · vendor"), ""]
+                 "Each article: heading with link, date · source · vendor, evidence, summary, then the full article text."
+                 if with_text else "Line format: date · [title](link) — source · vendor | evidence"), EVIDENCE_LEGEND, ""]
     for cat, items in buckets.items():
         lines.append(f"## {cat} ({len(items)})")
         for a in items:
@@ -2224,6 +2316,7 @@ def export_digest_md(articles: list[dict], label: str, with_summary: bool = Fals
             if with_text:
                 lines.append(f"### [{_md_text(a.get('title', ''))}]({url})")
                 lines.append(f"{when} · {tail}")
+                lines.append(f"Evidence: {evidence_text(a)}")
                 if a.get("context"):
                     lines += ["", "> " + _md_text(a["context"])]
                 body = (a.get("full_text") or "").strip()
@@ -2231,7 +2324,7 @@ def export_digest_md(articles: list[dict], label: str, with_summary: bool = Fals
                     lines += ["", body]
                 lines.append("")
                 continue
-            lines.append(f"- {when} · [{_md_text(a.get('title', ''))}]({url}) — {tail}")
+            lines.append(f"- {when} · [{_md_text(a.get('title', ''))}]({url}) — {tail} | {evidence_text(a)}")
             if with_summary and a.get("context"):
                 lines.append("  " + _md_text(a["context"]))
         lines.append("")
@@ -2262,7 +2355,7 @@ def export_by_group(
         # 1. Keep full CSV export unchanged
         csv_output = io.StringIO()
         csv_writer = csv_module.writer(csv_output)
-        csv_writer.writerow(["ID", "Story", "Date", "Category", "Vendor", "Source", "Modules", "Type", "Title", "Link", "Context", "Full Text"])
+        csv_writer.writerow(["ID", "Story", "Date", "Category", "Vendor", "Source", "Modules", "Type", "Title", "Link", "Context", "Full Text"] + EVIDENCE_CSV_HEAD)
         for article in items:
             date_str = article["date"].strftime("%Y-%m-%d %H:%M UTC") if article["date"] else ""
             csv_writer.writerow([
@@ -2277,7 +2370,8 @@ def export_by_group(
                 article["title"],
                 article["link"],
                 article.get("context", ""),
-                _csv_text(article.get("full_text", ""))
+                _csv_text(article.get("full_text", "")),
+                *evidence_csv(article),
             ])
         csv_content = csv_output.getvalue()
 
@@ -2292,6 +2386,7 @@ def export_by_group(
                 "title": a["title"],
                 "link": a["link"],
                 "modules": a.get("modules", []),
+                **evidence_fields(a),
                 "full_text": full_text,
             }
             # Avoid repeating the top-level group key on every item
@@ -2958,7 +3053,7 @@ def build_html(articles: list[dict], label: str, history: list[dict] | None = No
             watch_star = f'<span class="watch-star" title="Watchlist: {html.escape(why)}">&#9733;</span>' if why else ""
 
             cards.append(f"""
-            <div class="card{" watched" if why else ""}" data-watch="{"1" if why else "0"}" data-id="{article_id(a["link"])}" data-category="{safe_cat}" data-vendor="{safe_vendor}" data-ts="{stamp}" data-modules="{modules_attr}" data-podcast="{"1" if a.get("podcast") else "0"}" data-transcript="{"1" if a.get("text_source") == "transcript" else "0"}" data-story="{a.get("story") or article_id(a["link"])}">
+            <div class="card{" watched" if why else ""}" data-watch="{"1" if why else "0"}" data-id="{article_id(a["link"])}" data-category="{safe_cat}" data-vendor="{safe_vendor}" data-ts="{stamp}" data-modules="{modules_attr}" data-podcast="{"1" if a.get("podcast") else "0"}" data-transcript="{"1" if a.get("text_source") == "transcript" else "0"}" data-story="{a.get("story") or article_id(a["link"])}" data-st="{source_type(a["source"])}" data-ns="{a.get("nsrc", 1)}" data-tx="{text_quality(a.get("text_source", ""))}">
               <div class="card-meta">
                 <span class="source">{pod_badge}{safe_source}{watch_star}</span>
                 <span class="date">{date_str}<button type="button" class="story-badge" hidden></button><button type="button" class="card-details" aria-label="Details and export"></button></span>
@@ -3397,6 +3492,24 @@ MODAL_CSS = r"""
                   padding: 0 7px; font-size: .68rem; cursor: pointer; font-family: inherit; line-height: 1.6; }
   .card-details::after { content: "Details"; }
   .card-details:hover, .card-details:focus-visible { color: var(--th-strong); border-color: #DA291C; outline: none; }
+
+  /* Evidence badges (article popup + explorer rows) */
+  .am-evidence { margin: 0 0 14px; }
+  .am-evidence[hidden] { display: none; }
+  .ev-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+  .ev-row:empty { display: none; }
+  .am-evidence .ev-row { margin-top: 0; gap: 6px; }
+  .am-ev-note { font-size: .7rem; opacity: .65; margin-top: 5px; line-height: 1.4; }
+  .ev { display: inline-flex; align-items: center; border: 1px solid rgba(128,128,128,.4); border-radius: 3px; padding: 1px 7px;
+        font-size: .68rem; font-weight: 600; line-height: 1.5; white-space: nowrap; opacity: .85; cursor: help; }
+  .ev-good { color: #2e9d5a; background: rgba(46,157,90,.12); border-color: rgba(46,157,90,.45); opacity: 1; }
+  .ev-warn { color: #d99a00; background: rgba(217,154,0,.12); border-color: rgba(217,154,0,.45); opacity: 1; }
+  .ev-bad  { color: #e0584c; background: rgba(224,88,76,.12); border-color: rgba(224,88,76,.45); opacity: 1; }
+  .ev-info { color: #4a90d9; background: rgba(74,144,217,.12); border-color: rgba(74,144,217,.45); opacity: 1; }
+  html[data-theme="light"] .ev-good { color: #1f7a45; }
+  html[data-theme="light"] .ev-warn { color: #8f6200; }
+  html[data-theme="light"] .ev-bad  { color: #b3261e; }
+  html[data-theme="light"] .ev-info { color: #1f5fb4; }
 """
 
 MODAL_HTML = """
@@ -3425,6 +3538,10 @@ MODAL_HTML = """
     </div>
     <div class="am-meta" id="am-meta"></div>
     <div class="am-tags" id="am-tags"></div>
+    <div class="am-evidence" id="am-evidence" hidden>
+      <div class="ev-row" id="am-ev-row"></div>
+      <div class="am-ev-note">Where this record came from and how complete it is. It does not show whether the claims are true: check the original before citing.</div>
+    </div>
     <p class="am-ctx" id="am-ctx"></p>
     <div class="am-actions">
       <a class="am-btn" id="am-open" href="#" target="_blank" rel="noopener noreferrer">Open article &#8599;</a>
@@ -3453,6 +3570,45 @@ MODAL_JS = r"""
 
   function setStatus(msg, isError) { el.status.textContent = msg || ''; el.status.style.color = isError ? 'var(--th-ff7b72-c)' : ''; }
 
+  // Evidence badges: [{ t: label, c: css class, tip: hover text }]. Empty when the record has no evidence fields (older articles.json).
+  function evidenceItems(a) {
+    var out = [];
+    if (a.st === 'first-party') out.push({ t: 'First-party', c: 'ev-info', tip: 'Published by the vendor or organisation it is about, or by an official body. The primary source for its own announcements, but not independent.' });
+    else if (a.st === 'aggregator' && +a.ns !== 0) out.push({ t: 'Aggregator', c: 'ev-warn', tip: 'A Google News search result that repeats another site\'s article. Open the original before relying on it.' });
+    else if (a.st === 'press') out.push({ t: 'Press', c: '', tip: 'An independent news outlet, blog or podcast.' });
+    if (a.ns !== undefined && a.ns !== null && a.ns !== '') {
+      var n = +a.ns;
+      if (n >= 2) out.push({ t: n + ' sources', c: 'ev-good', tip: 'Covered by ' + n + ' different feeds in this collection (Google News searches are not counted).' });
+      else if (n === 1) out.push({ t: 'Single source', c: '', tip: 'Only one feed in this collection covers this story. Look for a second source before citing it.' });
+      else out.push({ t: 'Aggregator only', c: 'ev-bad', tip: 'The only coverage is a Google News search result. Find the original article.' });
+    }
+    if (a.tx === 'full') out.push({ t: 'Full text saved', c: 'ev-good', tip: 'The whole article was captured, so the summary and exports are based on the full text.' });
+    else if (a.tx === 'excerpt') out.push({ t: 'Excerpt only', c: 'ev-warn', tip: 'Only part of the article was captured (a feed excerpt, or the page was blocked). This is a collection gap, not proof the article is thin.' });
+    else if (a.tx === 'none') out.push({ t: 'No text saved', c: 'ev-bad', tip: 'The article page could not be downloaded (blocked, removed or not fetched yet). This is a collection gap, not proof the article is thin.' });
+    return out;
+  }
+  // Evidence values for exports (same three fields in JSON, CSV and Markdown)
+  function evidenceRec(a) { return { source_type: a.st || '', sources_in_story: (a.ns === undefined || a.ns === null) ? '' : a.ns, text_status: a.tx || '' }; }
+  function evidenceText(a, noSources) {
+    if (!a.st && !a.tx) return '';
+    var n = (a.ns === undefined || a.ns === null || a.ns === '') ? null : +a.ns, p = [];
+    if (a.st) p.push(a.st);
+    if (n !== null && !noSources) p.push(n >= 2 ? n + ' sources' : n === 1 ? 'single source' : 'aggregator only');
+    if (a.tx) p.push(a.tx === 'full' ? 'full text' : a.tx === 'excerpt' ? 'excerpt only' : 'no text');
+    return p.join(' · ');
+  }
+  var EV_LEGEND = 'Evidence flags show where each record came from and how complete it is, not whether the claims are true. ' +
+    'first-party = the vendor\'s or an official body\'s own feed; press = independent outlet; aggregator = a Google News search result; ' +
+    'N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.';
+  var EV_HEAD = ['Source Type', 'Sources In Story', 'Text Status'];
+
+  function paintEvidence(row, a) {
+    row.textContent = '';
+    evidenceItems(a).forEach(function (i) {
+      var s = document.createElement('span'); s.className = 'ev' + (i.c ? ' ' + i.c : ''); s.textContent = i.t; s.title = i.tip; row.appendChild(s);
+    });
+  }
+
   function openModal(a, opts) {
     current = a; base = (opts && opts.fullTextBase) || '';
     el.title.textContent = a.title;
@@ -3476,6 +3632,7 @@ MODAL_JS = r"""
     if (a.transcript) addTag('Transcript available', 'transcript');
     (a.modules || []).forEach(function (m) { addTag(m, m === 'Other/General' || m === 'N/A' ? 'muted' : ''); });
     el.tags.hidden = !el.tags.children.length;
+    var evItems = evidenceItems(a); paintEvidence($('am-ev-row'), a); $('am-evidence').hidden = !evItems.length;
     el.ctx.textContent = a.context || 'No summary was extracted for this article.';
     el.ctx.className = 'am-ctx' + (a.context ? '' : ' empty');
     el.open.href = a.link;
@@ -3522,6 +3679,7 @@ MODAL_JS = r"""
     var withText = el.ft.checked, note = '';
     var rec = { id: current.id || '', story: current.story || '', date: current.date, category: current.category || '', vendor: current.vendor || '', modules: current.modules || [], source: current.source,
                 podcast: !!current.podcast, title: current.title, link: current.link, context: current.context || '' };
+    Object.assign(rec, evidenceRec(current));
     el.json.disabled = el.csv.disabled = true;
     try {
       if (withText) {
@@ -3534,13 +3692,14 @@ MODAL_JS = r"""
         download('article_' + slug + '.json', 'application/json',
                  JSON.stringify({ exported: new Date().toISOString(), article: rec }, null, 2));
       } else {
-        var head = ['ID', 'Story', 'Date', 'Category', 'Vendor', 'Modules', 'Type', 'Source', 'Title', 'Link', 'Context'].concat(withText ? ['Full Text'] : []);
+        var head = ['ID', 'Story', 'Date', 'Category', 'Vendor', 'Modules', 'Type', 'Source', 'Title', 'Link', 'Context'].concat(withText ? ['Full Text'] : [], EV_HEAD);
         var cells = [rec.id, rec.story, rec.date ? rec.date.slice(0, 16).replace('T', ' ') + ' UTC' : '', rec.category, rec.vendor, rec.modules.join('; '), rec.podcast ? 'Podcast' : 'Article',
                      rec.source, rec.title, rec.link, rec.context];
         if (withText) {
           var t = rec.full_text;
           cells.push(t.length > CSV_CELL_LIMIT ? t.slice(0, CSV_CELL_LIMIT) + ' [truncated for CSV - use JSON for the full text]' : t);
         }
+        cells.push(rec.source_type, rec.sources_in_story, rec.text_status);
         download('article_' + slug + '.csv', 'text/csv;charset=utf-8',
                  '\ufeff' + head.join(',') + '\r\n' + cells.map(csvCell).join(',') + '\r\n');
       }
@@ -3570,7 +3729,7 @@ MODAL_JS = r"""
     if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   });
-  window.ArticleModal = { open: openModal, close: closeModal, kit: { savedText: savedText, csvCell: csvCell, download: download, csvLimit: CSV_CELL_LIMIT } };
+  window.ArticleModal = { open: openModal, close: closeModal, kit: { savedText: savedText, csvCell: csvCell, download: download, csvLimit: CSV_CELL_LIMIT, evidence: paintEvidence, evidenceRec: evidenceRec, evidenceText: evidenceText, evidenceLegend: EV_LEGEND, evidenceHead: EV_HEAD } };
 })();
 
 (function () {
@@ -3595,6 +3754,7 @@ MODAL_JS = r"""
         var m = list[i];
         var rec = { id: m.id || '', story: m.story || shown.id || '', date: m.date, category: m.category || '', vendor: m.vendor || '', modules: m.modules || [],
                     source: m.source, podcast: !!m.podcast, title: m.title, link: m.link, context: m.context || '' };
+        Object.assign(rec, kit.evidenceRec(m));
         if (withText) {
           setStatus('Loading saved article text ' + (i + 1) + ' of ' + list.length + '…');
           try { rec.full_text = await kit.savedText(m, opts.fullTextBase); } catch (e) { rec.full_text = ''; failed++; }
@@ -3607,7 +3767,7 @@ MODAL_JS = r"""
         kit.download('story_' + slug + '.json', 'application/json',
                      JSON.stringify({ exported: new Date().toISOString(), story: { id: shown.id, title: shown.title }, count: recs.length, articles: recs }, null, 2));
       } else {
-        var head = ['ID', 'Story', 'Date', 'Category', 'Vendor', 'Modules', 'Type', 'Source', 'Title', 'Link', 'Context'].concat(withText ? ['Full Text'] : []);
+        var head = ['ID', 'Story', 'Date', 'Category', 'Vendor', 'Modules', 'Type', 'Source', 'Title', 'Link', 'Context'].concat(withText ? ['Full Text'] : [], kit.evidenceHead);
         var lines = [head.join(',')];
         recs.forEach(function (r) {
           var cells = [r.id, r.story, r.date ? r.date.slice(0, 16).replace('T', ' ') + ' UTC' : '', r.category, r.vendor, r.modules.join('; '), r.podcast ? 'Podcast' : 'Article',
@@ -3616,6 +3776,7 @@ MODAL_JS = r"""
             var t = r.full_text;
             cells.push(t.length > kit.csvLimit ? t.slice(0, kit.csvLimit) + ' [truncated for CSV - use JSON for the full text]' : t);
           }
+          cells.push(r.source_type, r.sources_in_story, r.text_status);
           lines.push(cells.map(kit.csvCell).join(','));
         });
         kit.download('story_' + slug + '.csv', 'text/csv;charset=utf-8', '﻿' + lines.join('\r\n') + '\r\n');
@@ -3717,6 +3878,7 @@ function cardToArticle(card) {
     modules: (card.dataset.modules || '').split('|').filter(Boolean),
     podcast: card.dataset.podcast === '1',
     transcript: card.dataset.transcript === '1',
+    st: card.dataset.st || '', ns: card.dataset.ns === undefined ? undefined : +card.dataset.ns, tx: card.dataset.tx || '',
     context: ctx ? ctx.textContent.trim() : ''
   };
 }
@@ -4373,6 +4535,7 @@ def main() -> None:
         entry["category"] = categorize(entry)
         entry["vendor"] = vendor_of(entry)
     assign_stories(entries)
+    annotate_evidence(entries)
     trending = trending_stories(entries)
     for article in recent:
         stored = master.get(article_id(article["link"])) if article.get("link") else None
@@ -4383,6 +4546,7 @@ def main() -> None:
             article["story"] = stored["story"]
             article["podcast"] = bool(stored.get("podcast"))
             article["text_source"] = stored.get("text_source", "")
+            article["nsrc"] = stored.get("nsrc", 1)
             article["context"] = stored["context"]
             if not article.get("context"):
                 article["context"] = stored.get("context", "")
@@ -4545,6 +4709,7 @@ def retry_text() -> None:
         entry["category"] = categorize(entry)
         entry["vendor"] = vendor_of(entry)
     assign_stories(entries)
+    annotate_evidence(entries)
     save_master(master, datetime.now(PHT).strftime("%Y-%m-%d %H:%M PHT"))
 
     still = [a for a in entries if not a["full_text"]]
