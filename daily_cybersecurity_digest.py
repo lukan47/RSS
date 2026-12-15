@@ -3942,6 +3942,22 @@ document.addEventListener('click', function (e) {
     window.StoryModal.open(storyFromDom(card.dataset.story, card.querySelector('.card-title').textContent.trim()), { fullTextBase: '__FULLTEXT_BASE__' });
   }
 });
+
+// Evidence badges on the dashboard cards. Only the ones worth a glance: the neutral ones (Press, Single source,
+// Full text saved) are left out because most articles carry them. Every badge is in the Details popup.
+var DASH_EVIDENCE_HIDE = { 'Press': 1, 'Single source': 1, 'Full text saved': 1 };
+(function () {
+  var kit = window.ArticleModal && window.ArticleModal.kit;
+  if (!kit || !kit.evidence) return;
+  Array.prototype.forEach.call(document.querySelectorAll('.card'), function (card) {
+    var title = card.querySelector('.card-title');
+    if (!title || card.querySelector(':scope > .ev-row')) return;
+    var row = document.createElement('div'); row.className = 'ev-row';
+    kit.evidence(row, cardToArticle(card));
+    Array.prototype.slice.call(row.children).forEach(function (chip) { if (DASH_EVIDENCE_HIDE[chip.textContent]) row.removeChild(chip); });
+    if (row.children.length) title.parentNode.insertBefore(row, title.nextSibling);
+  });
+})();
 """
 
 CAROUSEL_JS = r"""
@@ -4100,6 +4116,7 @@ DASH_VIEW_CSS = r"""
   .grid.layout-table .card-title { grid-column: 3; grid-row: 1; margin: 0; }
   .grid.layout-table .card-tags, .grid.layout-table.view-category .card-tags:not(:has(.tag-vendor)) { grid-column: 4; grid-row: 1; display: flex; margin: 0; align-content: flex-start; }
   .grid.layout-table .card-tags .tag { display: inline-block; }
+  .grid.layout-table .card > .ev-row { grid-column: 3; grid-row: 2; margin: 4px 0 0; }
   .grid.layout-table .card-modules { grid-column: 5; grid-row: 1; margin: 0; }
   .grid.layout-table .card-context { grid-column: 6; grid-row: 1; margin: 0; padding: 0; border-top: 0; }
 """
