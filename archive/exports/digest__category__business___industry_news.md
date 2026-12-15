@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-15 12:06 PHT
+# CI Overwatch digest: 2026-12-15 12:28 PHT
 65 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -3255,8 +3255,8 @@ Connect with Proofpoint on LinkedIn
 
 Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S. and/or other countries. All other trademarks contained herein are the property of their respective owners.
 
-### [Shubham Awasthi takes charge as CISO and DPO at Axis Direct](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNTh1cTEtNV9rZmxfMmZaMkY4cXp6S0NjckJtakMxVklFaVRhaFBlNG9CaUtNUVA0QmVzcnVpN05UTl9tcVZTbjQwRURZMDBOaW5ZMHFJb19pNmdnbkhDZThDOGhZOENfZTJ0Ni00WUtMM0hiSUFtWUZzaGhVVGNYQ2RnODd1anc4Mld0aFJKbDQ4SEpZempfQlVQY253X2lnTzRyYQ?oc=5)
-2026-12-03 · Google News: SonicWall · SonicWall
+### [Tesla Shareholder Meeting Dec. 3: 3 Directors, No Merger](https://news.google.com/rss/articles/CBMilwFBVV95cUxObzlfRGlQWXFKek1wR2NnX3FDOEdBVUdOMTIzZUgzUlhNS3cyTTh0OGJmTURqay1VWGxkVkNHbTZDMG84ajRxNlBCQmtORkl2MXRsTWlBMUl6Q3ZOX1RvRk9JZVM1TTJGR1V1Zks2Q3BxRVVCWFR4WU03Q3NZcVd1eWhLaFpjOE1sb1pHNEZocGYyb01tT2pV?oc=5)
+2026-12-03 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway](https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/)

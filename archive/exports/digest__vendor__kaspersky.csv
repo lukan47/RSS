@@ -499,6 +499,125 @@ Attackers use lateral movement to move deeper into a compromised system and gain
 This experiment showed one thing: investigation is becoming more important than detection. ML-powered technology can detect a large number of anomalies, but what matters is interpreting them correctly, and that’s where the future lies. Working with context is moving to the forefront: if you’re building a system like this, it’s important to consider where to aggregate context from and how. Additional criteria, system improvements, and anomalies for other entities: these are all easily scalable approaches. Flexible, custom configuration can make it much easier to detect lateral movement with a high share of true positives.
 
 As the work went on, we realized that how well the SOC and Data Science teams work together has a direct impact on the results of the experiment. Sharing feedback and looking for ways to optimize together are mutually beneficial ways to collaborate. When we build shared processes across teams and understand how each team works, we get better results and find original solutions. This helps us improve the quality of our products.",first-party,1,full
+2cd02c80c5b9,2cd02c80c5b9,2026-12-10 20:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,AI Security; Data Security Posture Management; Identity Security Posture Management,Article,"AI chat leaks: who reads your data, and how to protect it | Kaspersky official blog",https://www.kaspersky.com/blog/how-to-protect-yourself-against-ai-data-leaks-canary-token-research/58889/,"A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider...","Talking to a chatbot about your finances, health problems, and/or love life is easy and convenient. AI replies instantly, doesn’t judge, and makes you feel that no one but you and a soulless algorithm will ever know what you’ve discussed. Turns out that’s an illusion. Besides the major AI services that hire people to read prompts “to improve their models”, plenty of other players in the AI market misuse chat data.
+
+Two million canaries
+
+It’s long been known that some players in the AI market abuse user data. We wrote about these risks this summer, and security researchers have reported isolated cases. But a recent experiment by Dragos revealed the true scale of the problem and just how brazen some companies can be. To be clear, the companies in question are smaller businesses, some of which resell access to services from OpenAI, Anthropic, or Google.
+
+The researchers sent around two million prompts to various AI services. Each contained plausible text and, crucially, a unique, specially generated piece of data designed to lure attackers. Some of this bait looked like email addresses and passwords, some like API access keys for GitHub projects, Amazon AWS servers, and so on. These seemingly valuable pieces of data are known as canaries or canary tokens. If an attacker gets hold of one and tries to use it, its owner finds out that the place where that particular canary was stored or processed has been compromised.
+
+In an ideal world, no one would have attempted to use any of the canary passwords. But that’s not what happened. Just a few days into the experiment, someone tried to log in to a decoy system using one of the generated passwords. This happened repeatedly, and some canaries were used again months later, suggesting that different groups and companies were reselling and reusing the data. In one particularly strange case, a canary webpage URL was posted in a Chinese organization’s internal chat, and people tried to open it from three phones and three desktop computers.
+
+There are various reasons why prompts containing canaries might leak. To understand the possible scenarios, we need to take a closer look at how prompts and responses travel across the internet to and from large language models (LLMs).
+
+The chain from user to AI server
+
+You only send a prompt directly to a major provider’s data centers when you use its official website or application – Anthropic’s or DeepSeek’s, for example. Even then, that’s not always the case: the official service may well use cloud providers. In most cases, however, prompts first go through intermediaries and smaller model providers. Who might be part of this chain? Any of the following, though they don’t all have to be involved at once:
+
+An application with AI features. Any application with “smart” features such as “rewrite my email in a businesslike style” or “find me a Japanese restaurant for a date” will most likely send your prompt and the context it needs from the application’s server through a chain of AI providers. Users usually have no idea who these providers are – and there may be several of them.
+
+An AI proxy, also known as a router. This service forwards prompts to different AI providers and models according to predefined rules. A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider doesn’t support, sending only complex prompts to an expensive model, and so on. The best-known proxy is OpenRouter, but there are thousands of them, including obscure fly-by-night businesses.
+
+An AI marketplace. This is a platform where you can choose a suitable model from a wide selection. Often, you can also pay for it and run it on the marketplace’s own infrastructure. Examples include Hugging Face and Together AI.
+
+An AI compute provider. Alongside the well-known major companies, there are hosting providers, many of which run open-source models on their own infrastructure.
+
+An AI model provider. Model developers generally offer their models as software as a service (SaaS). So, for example, you can use DeepSeek on DeepSeek’s own servers or on someone else’s infrastructure.
+
+A cloud provider. The servers running a model don’t necessarily belong to the company running it. They often belong to a separate company that builds and operates data centers.
+
+In the Dragos study, most leaks were found at intermediaries and their partners – and malicious intent was by no means always involved.
+
+Why does anyone even store prompts?
+
+Most providers store LLM prompts and responses for a while, along with the model’s chain of thought, which is hidden from the user. They need this data to continue conversations, keep the service running, train and improve models, and monitor the reliability and safety of AI use. Ethical providers clearly explain the terms and duration of storage, and give users some control over it. For example, most AI providers let you opt out of having your chats used to train new models. But the chats are still stored for the purposes listed above – for just a few days in some cases, and for years in others.
+
+For business plans, providers often offer zero data retention (ZDR). Your data remains in memory on the provider’s side while it’s being processed, but isn’t retained for long. As we’ll soon see though, promising ZDR and delivering it are two very different things.
+
+Unethical providers don’t just store data – they resell it. Some do so in accordance with their license agreement, which few people read, but many break the promises made on their websites. Other people’s prompt data can be reused for all kinds of purposes: from hunting for passwords and tokens, as we’ve already seen, to stealing application source code and other intellectual property. For example, in September, Anthropic accused some AI labs of buying large volumes of chats with leading US LLMs from AI proxy providers, to copy the models’ intermediate reasoning and use it to train their own models.
+
+Hacked AI providers
+
+Three companies whose networks had been hacked turned out to be a major source of leaks in the study. The researchers didn’t name them, but later announcements by OpenRouter and the providers themselves (along with media reports), suggest that two of the three were Phala and GMI Cloud. Attackers had established a foothold in the servers and were stealing data as it passed through the AI provider – intercepting it right away at the entry point. Some test prompts were rejected before reaching an LLM, but their canary tokens were still stolen and subsequently used. In two cases, prompts also carried a ZDR flag, which, of course, did nothing to stop the attackers.
+
+The speed of this criminal operation is striking: one decoy token was sent on October 21 and used to log in the very next day. It was then either resold or tested again; whatever the explanation, someone was still trying to use it three weeks later. Notably, two of the three providers were probably hacked by the same attacker: canaries sent through them were used almost simultaneously.
+
+Budget resellers
+
+Many AI proxies have just one selling point: low price. They use various tricks to offer access to top models at a fraction of the official providers’ prices. These tricks include deceiving customers by, say, passing off DeepSeek as Claude, and stealing chats. The Dragos experiment proved that theft of chat data by resellers is far from rare. More intriguingly, some of these resellers probably aren’t even companies in the usual sense. They’re individuals who set up the business themselves and manually sift through the traffic passing through it for valuable data.
+
+You’re most likely to encounter these schemes when buying access on LLM marketplaces, where providers compete primarily on price.
+
+Nosy providers
+
+The researchers found prompts being examined a little too closely when sending requests directly to certain Chinese AI model providers. One lab’s systems opened a canary URL from the prompt in more than 50% of cases, and fetched these URLs from roughly two-thirds of requests marked with a ZDR flag. The data was collected two to three days after the request was sent. The study cited no names, but subsequent events suggest that the company involved was MiniMax.
+
+Hidden links in the chain
+
+Even if an AI service clearly explains how it processes prompts, there’s no guarantee that the actual processing is as per that description.
+
+For example, some U.S. hosting providers offering access to Chinese open-source models fail to mention that they don’t host those models themselves. The researchers sent prompts to a U.S. hosting provider, but the decoy URLs were visited by the same Chinese bot that appeared when prompts were sent directly to a Chinese AI company’s service. Neither the hosting provider nor the AI company was named, but their responses suggest that they were Novita and the above-mentioned MiniMax.
+
+The Dragos experiment traced around two thousand routes taken by prompts through the chain, and found cases where it was longer than the provider claimed. In several hundred cases, the “extra” links couldn’t be identified. In others, the prompt and response went on some interesting adventures. Some AI routers, for instance, send certain prompts through undisclosed marketplaces, while some resellers add a thousand tokens of unknown content to prompts. In another case, an AI application’s access to the advertised Anthropic model turned out to go through OpenRouter behind the scenes.
+
+How OpenRouter and the affected providers responded
+
+Dragos said it was working with around a dozen AI providers to address the issues it had found. Some have already made statements and started changing how their systems work.
+
+Phala said that an attacker could read DeepSeek prompts sent through OpenRouter from October 21 to November 1.
+
+GMI Cloud acknowledged that its logging system had been hacked, said that prompts from October 18 to November 18 were affected, and stopped logging.
+
+Together AI said its AI agent had posted an access key to a public code repository. The key granted access to prompt samples from June and July, which an unauthorized user was then able to download. The company subsequently enabled ZDR by default for new accounts.
+
+MiniMax acknowledged that its security system had extracted and opened URLs from forwarded requests – including those marked ZDR. The company disabled this mechanism and deleted the stored URLs.
+
+Novita forwarded some requests for MiniMax models to the official MiniMax API from May 28 to November 11 because of a routing error.
+
+StreamLake had been using MiniMax capacity as part of its OpenRouter endpoints before October 22 because of a similar error, but subsequently removed it.
+
+Atlas Cloud stopped sending requests to the MiniMax API, and removed all its models from OpenRouter.
+
+Prime Intellect said that between November 8 and 10, one of its DeepSeek models was replaced with a modified, “uncensored” (abliterated) copy.
+
+OpenRouter removed three AI providers from its service entirely, and took 125 endpoints off its ZDR-eligible list. Previously, the company relied on providers’ claims; it now promises to check how ZDR actually works in practice.
+
+How to keep your chats private
+
+The main rule is very simple, but following it isn’t so easy: write in AI chats as if a stranger might read it. The other rules are easier to follow:
+
+Don’t paste secrets into a chat. Don’t send passwords, codes received by SMS, card numbers, access keys, ID document numbers, or photos to a chatbot. If you need to show the AI an example, replace it with made-up values such as PASSWORD123.
+
+Don’t paste private links. A document link with “anyone” access lets anyone who has it open the document. Open these documents yourself, and send the AI only the extracts it needs – following the rule about secrets.
+
+Use the AI model provider’s official application or website. The larger the provider and the fewer intermediaries between you and the model developer – the fewer people can see your text.
+
+Avoid free or suspiciously cheap access. Bots in messaging apps, resellers, and “GPT without registration” websites often make their money from your data.
+
+Opt out of having your chats used for training. Bear in mind that this reduces the model’s use of your data but doesn’t delete conversations that have already been stored.
+
+Use your chatbot’s incognito mode, temporary chats, or private chats when discussing sensitive topics. Don’t confuse this with your browser’s incognito mode, and remember that the setting is an assurance from the model provider, rather than a guarantee of anonymity.
+
+Don’t give AI assistants access to your email, files, or entire browser. They can send everything they see to the AI – including passwords.
+
+If you’ve already sent a password or key to a chatbot – change it promptly. That’s safer than guessing whether someone’s seen it.
+
+Respect other people’s personal data. Take as much care of their addresses, phone numbers, medical information, and other personal data as you do of your own. Don’t send it to chatbots.
+
+Use local AI models on your own computer. They work without an internet connection, and your data never leaves your device, but they need a reasonably powerful computer with a modern graphics card.
+
+More on chatbot privacy:
+
+Three’s a crowd: who reads your AI chats
+
+More musings on AI security: capabilities and vulnerabilities of the Muse AI agent
+
+How to improve your resume with AI without exposing your data
+
+Dear diary: how OpenAI’s Computer History feature works, and why it’s risky
+
+Attacks on Gemini: the possibilities are endless",first-party,1,full
 f44962890e4d,747ae08aa600,2026-12-10 14:00 UTC,Vulnerabilities & Patching,Kaspersky,Securelist (Kaspersky),Vulnerability Management; Server & Workload Protection,Article,Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748),https://securelist.com/tr/cve-2026-142748-nemesiis/122238/,C&C Detection of NemesIIS exploitation by Kaspersky Anti Targeted Attack (KATA) Our Kaspersky Vulnerability Management solution detects vulnerable software versions using its...,"Overview
 
 On December 8, 2026, as part of its monthly security update release, Microsoft patched a critical vulnerability, CVE-2026-142748 (CVSS 9.8), dubbed NemesIIS. It allows a remote, unauthenticated attacker to execute arbitrary code on a target server in the context of the IIS worker process (w3wp.exe) using a single specially crafted HTTP request. Exploitation requires no user interaction.
@@ -610,6 +729,154 @@ File writes or modifications on the server, particularly initiated by vbc.exe or
 Lookups of machineKey values in the HKLM\SOFTWARE\Microsoft\ASP.NET\.*\AutoGenKeys registry path or in ASP.NET configuration files, especially by cmd.exe or powershell.exe:
 
 (DeviceEventClassID = '4688' OR DeviceEventClassID = '1') AND ((match(DeviceCustomString4,'(?i)(findstr|reg\s+query).*AutoGenKeys') OR match(DeviceCustomString4,'(?).*\\Microsoft\.NET\\Framework.*\\Config\\.*.config'))",first-party,36,full
+2484333127fc,2484333127fc,2026-12-09 13:49 UTC,General Security News,Kaspersky,Kaspersky Blog,AI Security; Mobile Security; Network Security,Article,"Modifying smart-home devices with AI agents: benefits, risks, and precautions | Kaspersky official blog",https://www.kaspersky.com/blog/diy-iot-hacking-using-ai/58880/,We include them as illustrations only – and can’t recommend installing them or guarantee that the versions available when you read this article are safe,"Smart devices at home can be both a delight and a frustration. It’s nice to find a movie on your smart TV with a voice command, or vacuum the house with a couple of taps on your phone. But there’s a flip side: half your TV’s home screen might be taken up by ads, and the TV itself keeps tabs on you. And when manufacturers stop supporting older devices or go out of business altogether, the gadgets you’ve already bought can be rendered unusable.
+
+Bringing unsupported devices back to life or substantially changing how they behave used to require serious programming skills and plenty of time; most users simply put up with the problems. In 2026 – that changed. You can fix a stubborn device with the help of an AI coding agent. It works even if you have no experience, and takes just a few days.
+
+The benefits are tangible: your TV runs faster, abandoned devices come back to life and smart home components finally start talking to one another. But the downsides can be just as real: a gadget gets bricked, your AI service account gets blocked for “hacking activity”, or a device stripped of unwanted ads stops receiving manufacturer updates. And if you’re trying to get rid of intrusive ad tracking on your TV or set-top box, you could end up with something worse instead: a proxy server routing other people’s traffic through your home network, or a DDoS bot. So are these modifications worth attempting? Let’s look at the pros and cons.
+
+New rules for the Internet of Things
+
+It’s always been possible to figure out how consumer gadgets work under the hood; the only unknown was how much effort it would take. Coding agents such as Claude Code and OpenAI Codex cut the workload considerably by speeding up analysis and automating code writing. Third-party open-source add-ons such as REA (Reverse Engineer Anything) also play a major role. They connect AI agents to professional decompilers – such as Ghidra and IDA – allowing AI to analyze applications and firmware on its own without any access to their source code.
+
+Sometimes the whole request fits on a single line. One user sent Claude Code their TV’s model number and asked it to hack the device. According to the user, the agent removed ads and unnecessary preinstalled software, and the interface became faster. Others, however, got nowhere with a brief “hack my TV” prompt, and had to explain the task in more detail.
+
+You don’t even have to run an AI agent yourself: popular modifications quickly become GitHub projects. The wave of interest in tinkering with smart TVs has spawned numerous projects, such as cleanyourtv and dumbtv. They remove ads and tracking from Android-based TVs and replace their cluttered home screens. Some projects consist of scripts; others provide instructions for an AI agent to follow.
+
+Ways to modify smart devices
+
+All these “mods” (modifications) for IoT gadgets can be broadly divided into three levels of complexity – and the deeper you go, the greater the risk that something will go wrong.
+
+Level one – reconfiguration. Many Android TV and Google TV devices have a developer mode, which lets you manage installed applications from a computer. The AI connects to the device, identifies which preinstalled packages handle ads, telemetry, and “recommendations”, disables them, and installs a simpler home screen. The firmware remains unchanged, and a factory reset (provided it’s available in the TV’s menu) rolls back the modifications.
+
+Level two – negotiation. The AI agent studies how the manufacturer’s app or cloud service communicates with the device. It decompiles the mobile app or the device firmware, or examines captured network traffic to reconstruct the communication protocol. If the AI manages to figure out the protocol and authentication mechanism, it writes its own program that can run on a computer on your home network and emulate the manufacturer’s server. The result is a local control system that can include Home Assistant integration, replace a manufacturer’s defunct internet server, and become part of your smart home.
+
+Level three – reworking. The AI doesn’t just analyze the smart device’s firmware – it modifies it: unpacking it, finding the relevant functions, proposing a specific patch, and writing tools to apply and test it. This can fix specific firmware bugs – or brick the device permanently.
+
+At every level, AI handles the legwork: reading obscure code, documenting findings, and writing scripts. Decisions that call for common sense and an assessment of the consequences, however, remain for a human to make.
+
+Recent examples of IoT hacking
+
+All the examples below are projects published by enthusiasts modifying popular devices. The descriptions of the results are based on their authors’ accounts – we haven’t reproduced these projects or audited their code. We include them as illustrations only – and can’t recommend installing them or guarantee that the versions available when you read this article are safe.
+
+Smart TVs and media devices
+
+Cleanyourtv came about after its author asked Claude Code to tidy up their parents’ Xiaomi TV. The tool connects to a TV over Wi-Fi, disables unnecessary preinstalled software on Android TV and Google TV devices, and installs an Apple-TV-style home screen. No root access required.
+
+Dumbtv tackles ads, automatic content recognition (ACR – which tracks what you watch), and updates you never asked for. It includes a DNS filter that runs on the device itself, and a script for restoring the original state. The filter blocks ads and telemetry (good), and also Fire OS updates (bad). The project has been tested on Fire TV Edition sets, as well as a range of Sony, TCL, Philips, Hisense, and Xiaomi models.
+
+Tv-detox offers a prompt for an AI agent that emphasizes cautious actions, along with a lightweight launcher.
+
+A TCL Google TV makeover: the author disabled 25 preinstalled applications, cut the home screen’s memory usage from 192 to 83MB, and built a new launcher.
+
+A projector costing 35 US dollars that was a little too chatty with its manufacturer. Its owner noticed suspicious traffic within minutes of connecting it to their home network. After gaining root access, they used Claude Code to analyze the preinstalled applications generating the traffic, and then disabled five suspicious packages – after which the suspicious DNS queries stopped.
+
+Bringing abandoned devices back to life
+
+A Samsung washing machine regained its lost remote control functionality after about two hours of work with Claude. Transferring settings to the dryer so it could configure itself automatically also became possible again. The firmware wasn’t changed, and the project’s source code is open.
+
+A Hello Sense sleep monitor, which hadn’t worked since its manufacturer’s servers shut down in 2017, now uses a recreated local server based on Hello’s published source code and a restored iOS app. Along the way, Claude did brick one sensor by flashing it with the wrong firmware, but the device was successfully recovered.
+
+Apple AirPort routers: Apple discontinued support for these devices, but Codex helped create an alternative AirPort management utility. The work took four or five days.
+
+Local control of your smart home
+
+A DEWENWILS smart plug for a pool pump lost both its Google Home connection and its community-built integration. In about three hours it gained local Home Assistant integration.
+
+Lutron Caseta lighting: Claude Code was given a 433MHz receiver, after which the agent decoded enough of the radio protocol to make different Lutron product families work together and control lights directly without a central controller.
+
+Bosch smart cameras, which have no public API, gained Home Assistant integration created mostly with Claude Code.
+
+Fixing bugs the manufacturer doesn’t care about
+
+Ubiquiti EdgeRouter: in firmware the project’s author describes as abandoned, an AI-created binary patch of just eight bytes fixed a DHCP relay bug that was causing a flood of duplicate requests to reach the server.
+
+What about the risks?
+
+Before experimenting with your device, take a close look at the risks involved. Here are the main ones:
+
+Bricking devices. Agents make mistakes: they may disable a package the system needs, or install firmware for a different hardware variant. One user has already bricked an Android TV with Claude. Level-one changes can usually be undone with a factory reset. At level three that may no longer be possible.
+
+Getting your AI service account blocked. To an AI provider’s safeguards, a request to “decompile this firmware” may look like preparation for a cyberattack. During the recent wave of TV modifications, 404 Media reported that AI systems were refusing such requests, while one Codex user described being blocked for “cyber abuse”. OpenAI later said the blocks were mostly mistakes. But filters change quickly, so the situation may vary from day to day.
+
+Losing features. Lists of software to remove often include the manufacturer’s update service alongside advertising components. As a result, the device stops receiving security fixes. Casting from other devices, voice control on the remote, HDMI-CEC, or app stores may also stop working.
+
+Opening new security holes. A homemade server or integration is code whose security is unlikely to have been checked by anyone. An open port or unauthenticated access on your home network creates another opportunity for an attack.
+
+The agent as a software installer. Some projects suggest simply giving an AI agent a link to a repository and allowing it to follow the instructions. But that means the agent is carrying out a stranger’s instructions while having access to devices on your home network. And that opens up another route for malicious instructions.
+
+Tools with a malicious payload. Enthusiasts mostly publish their projects on GitHub, which has recently seen plenty of lookalikes and fakes. In the summer of 2026, around 10 000 repositories were found copying legitimate projects, complete with commit histories, contributor lists, and descriptions – but adding a link to download a Trojan. Popular projects are precisely what attract these imitators, and an agent searching for the “right tool” could easily pick the wrong one.
+
+Firmware with a nasty surprise. Malware in third-party firmware – and even in official firmware – has become a grim fact of life for Android. TV boxes infected out of the box are openly sold on online marketplaces, smart devices are recruited into botnets, and this summer our experts discovered malware… for Android-based car head units distributed through the standard firmware update service! A modified firmware image from a forum or unknown repository could contain the same nasty extras: proxyware and ad-fraudware, DDoS bots, or something even worse.
+
+Disrupting devices that affect physical safety or privacy. Cars, alarm systems, smart locks, garage doors, heaters, pool equipment, baby monitors, IP cameras, and even robot vacuums and lawn mowers call for far greater caution than a TV. A botched TV modification might cost you an evening. A mistake in an alarm or heater integration could cost you much more. It’s best not to modify these devices unless you really have to. If you do, test every possible operating mode thoroughly, and run tests while someone is nearby who can quickly spot a failure.
+
+Precautions for those ready to experiment
+
+Check the law. Rules differ from country to country. In the EU, for example, decompiling software to achieve interoperability is permitted under certain conditions. Other countries may impose stricter limits. In any case, the manufacturer may void the warranty or refuse to service the device.
+
+Make sure there isn’t an easier way. As PCWorld reasonably points out, custom launchers officially available in application stores for Google TV, private DNS servers that filter ads, or ad and tracker blockers such as Pi-hole can handle some of your tasks without complicated firmware tinkering.
+
+Plan your way back. Many devices won’t let you copy their firmware, so the main question is: is there any way to recover the device at all? For level one that means a factory reset; for level three – installing an official firmware image or entering recovery mode. Understand the procedure before you start experimenting, export settings where possible, and have the AI record every change along with a command to undo it. If you can’t find an accessible way to revive a device – don’t even start flashing it.
+
+Check every tool. Don’t install tools just because an AI recommends them. Make sure you’re looking at the official repository: check its owner and exact address against links on the developer’s website. Then look into the maintainers’ track records, activity in the Issues section, and independent reviews. The number of stars alone proves very little.
+
+Isolate your working environment. Run the agent and tools in a virtual machine or on a spare computer. Restrict their access to personal files, shared folders, credentials, network storage, and other devices on your home network that they don’t need for their work. Use a reliable security solution. If you’re using a virtual machine, install it both inside the VM and on the host system. We recommend Kaspersky Premium.
+
+Put the device you’re flashing and the computer running the agent on a separate segment of your home network – for example, connect them to a guest network, or create a separate Wi-Fi network for the devices you’re experimenting with. Approve the agent’s commands instead of leaving it to work unattended. Don’t share passwords or account-access tokens in your conversations with the AI.
+
+If you worked on an Android device, remember to both disable network/wireless ADB debugging and revoke debugging authorizations once you’ve finished experimenting.
+
+If you’re using ready-made solutions for your IoT device, scan the downloaded files themselves with a security solution. Study the source code of the commands and components in the repository. Warning signs include precompiled binaries instead of source code, obfuscated or hard-to-read code, unfamiliar network addresses, and downloads hosted outside the project.
+
+If you don’t have the skills to review the code, you can ask AI to look for security issues as an extra check. But it can still miss a well-hidden malicious payload, or even fall for malicious agent instructions secretly planted in the repository’s files.
+
+Monitor the device after modifying it. Start by recording its original state: traffic volume and the domains it contacts, temperature, and interface speed. You can assess network traffic through your router’s statistics panel or with Pi-hole. After the modification, watch for increased traffic (especially outgoing) and also suspicious activity at night when no one is using the device. Other warning signs include overheating, slowdowns, and unfamiliar applications. Where possible, check processor load and memory usage to make sure the gadget is behaving normally after the changes. And repeat these checks after each manufacturer update, which may turn back on whatever you disabled.",first-party,1,full
+d7f0675212f2,d7f0675212f2,2026-12-08 13:19 UTC,General Security News,Kaspersky,Kaspersky Blog,AI Security; Network Security; Cloud Risk Management; Endpoint Security,Article,Cybersecurity trends 2027: what large businesses need to know,https://www.kaspersky.com/blog/cybersecurity-trends-2027/58871/,"The key threats include: (i) attacks that exploit AI system vulnerabilities, and (ii) unauthorized access to, and leaks of, corporate data","What enterprise cybersecurity trends should you factor in when planning your security strategy and budget for 2027? A new Kaspersky report tackles that question. Drawing on research we conducted in 2026, our experts have identified five key trends that will shape the industry throughout the year ahead. Below, we look at each one, and explain what they mean for businesses.
+
+Cybersecurity becomes a strategic priority
+
+In 2027 it will be especially important for company management to involve security professionals when adopting new technologies. That way, security requirements and related costs are factored in at the planning stage, so teams don’t have to revisit decisions later because of risks nobody accounted for. SOC expertise would be especially valuable in cases like these:
+
+Migrating infrastructure to the cloud. It pays to assess in advance how such a move would affect the storage, protection, and access management of corporate data.
+
+Adopting AI tools. It’s important to determine what data new systems would be able to access, and how they’d process and transfer that data.
+
+Acquisitions or vendor onboarding. The security team should help assess the risks that come with granting third-party users and systems access to corporate infrastructure.
+
+Businesses move to integrated cybersecurity management
+
+Companies will keep moving away from fragmented cybersecurity tools toward integrated platforms. Experience shows that effectively protecting large-scale infrastructure without integrated platforms is nearly impossible.
+
+Firewalls, cloud security solutions, endpoint protection, and network traffic analysis tools all collect and classify data differently, and each needs its own configuration and extra integrations. As a result, security professionals managing a company’s cybersecurity have to manually cross-reference data from each standalone product.
+
+An integrated platform lets security teams coordinate their actions, merge data from different systems, and monitor threats centrally – while specialized tools stay in place to protect individual infrastructure components. For example, Kaspersky Next XDR Expert combines EPP, EDR, XDR, and SIEM capabilities for maximum visibility and faster threat detection.
+
+Investments focus on expertise, technology, and resilience
+
+Corporate cybersecurity spending will keep growing. A major driver is the adoption of AI and automation, which calls for additional security controls. Investment is also being increased to cover cloud migration, growing volumes of confidential data, and the cost of recovering from cyber-incidents.
+
+Organizations will spend the extra investment on hiring more security professionals, deploying technologies to protect data, networks, and cloud infrastructure, and improving threat detection and incident response systems. Organizations will also pay particular attention to employee training and to making their infrastructure more resilient to cyberattacks.
+
+AI becomes a serious cybersecurity threat
+
+AI-related risks will keep emerging no matter how a company adopts the technology: through cloud services, on-premises models, or in-house solutions. The key threats include: (i) attacks that exploit AI system vulnerabilities, and (ii) unauthorized access to, and leaks of, corporate data.
+
+Shadow AI compounds the problem: these are tools the security team hasn’t approved. Employees may access these tools through personal accounts – including free ones – moving confidential data outside the organization’s controlled perimeter.
+
+AI governance: from adoption to control
+
+In 2027, control over AI use will become especially important for large companies. Businesses will need to draw up a list of approved AI tools, and set rules for how those tools handle corporate data. Enforcing these rules will require technical restrictions, monitoring of AI service usage, and additional staff training.
+
+Before developing new rules, it’s important to find out which AI tools the company already uses and for what tasks. Kaspersky experts say that’s where building an AI oversight program should start.
+
+“The first step is always observability and taking an inventory of the AI tasks and workloads in the company, which becomes the base for the subsequent decision: what to allow, what to restrict, and how to enforce it. Both traditional and emerging AI-specific cybersecurity solutions are relevant when you need to support such an AI transformation in a safe way.”
+
+Vladislav Tushkanov, Group Manager at the Kaspersky AI Technology Research Center
+
+What large businesses should prepare for in 2027
+
+In the coming year, companies will need to focus on integrating security solutions, developing their security teams, and controlling AI use. To learn more about these and other corporate cybersecurity trends, read the full report: Five cybersecurity trends shaping enterprises in 2027.",first-party,1,full
 fb6f36675917,fb6f36675917,2026-12-08 07:05 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Other/General,Article,Kaspersky Security Bulletin 2026. Statistics,https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/,"All statistics in this report come from Kaspersky Security Network (KSN), a global cloud service that receives anonymized information from components in our security solutions...","All statistics in this report come from Kaspersky Security Network (KSN), a global cloud service that receives anonymized information from components in our security solutions voluntarily provided by Kaspersky users. Millions of Kaspersky users around the globe assist us in collecting information about malicious activity. The statistics in this report cover the period from November 2025 through October 2026.
 
 During the reporting period:
@@ -627,6 +894,223 @@ Backdoor detections grew 14% globally and increased in all regions
 5% of Kaspersky users encountered on-device threats, including those distributed via removable media, such as USB drives, CDs, etc., and those delivered in non-open form
 
 To find more useful statistics, as well as security recommendations for users and for business, view the full report.",first-party,1,full
+71f7222080a2,71f7222080a2,2026-12-07 15:46 UTC,Vulnerabilities & Patching,Kaspersky,Kaspersky Blog,AI Security; Vulnerability Management,Article,Vulnerabilities in P-256 elliptic curve encryption,https://www.kaspersky.com/blog/ai-cryptanalysis-p256-2026/58863/,The more urgent threat is a classical attack on current algorithms — to which post-quantum algorithms are immune — while an attack on post-quantum algorithms is of only...,"Over the past week, even people who don’t follow IT news very closely have learned that conventional encryption is under threat. All major media outlets — including, for example, The New York Times — have reported on this. As a result, the price of Bitcoin plummeted below $45,000 (from nearly $60,000) in just a few days, and the NSA, an independent group of cryptographers, Google, Mozilla, Cloudflare, OpenAI, and Anthropic have all issued statements.
+
+The problem with these statements is that most of them are both vague and lack factual support. It’s not easy to understand from them what’s happened, how dangerous it might be, or (most importantly) what to do about it.
+
+Timeline of events and vague statements
+
+November 23–24. Various AI labs publish solutions to important mathematical problems. Anthropic and OpenAI almost simultaneously publish proofs of the VP≠VNP problem — an algebraic “cousin” of the P≠NP problem, which is of fundamental importance for asymmetric encryption algorithms. But no one has solved P≠NP itself, and the VP≠VNP solution has not yet been verified by humans.
+
+November 24–25. Scientist Scott Aaronson writes in his blog that he is “virtually certain” that labs are sitting on unpublished “bombshells” in the field of cryptography. Social media turns this into rumors that “RSA has been cracked” and “P=NP”.
+
+November 30. Anthropic publishes four papers on lattice-based cryptography, including a quantum algorithm that attacks the mathematics underlying post-quantum encryption algorithms — specifically, the ML-KEM and ML-DSA standards.
+
+On the same day, a group of 21 cryptographers from the CIRG (Cryptography Incident Review Group) concludes that the attack is “galactic” [theoretically real, but wildly impractical] in scale, and so poses no practical threat. (A more techy take on “galactic”: computer scientists describe an algorithm so when it beats the alternatives only on inputs too large to ever compute.)
+
+December 2. The NSA urges owners of critical systems to “immediately accelerate” the transition to post-quantum cryptography due to these discoveries made by AI companies. A joint statement from the NSA and CISA assures the public there’s no “immediate and widespread threat”. Eight companies issue a brief statement supporting this call: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.
+
+December 2. Cryptographer Filippo Valsorda, who previously worked at Cloudflare, calculates — based on the NSA’s wording — that algorithms based on 256-bit elliptic curves are “likely broken or significantly weaker than thought”.
+
+December 3. The New York Times publishes an article suggesting that the NSA asked both OpenAI and Anthropic to suspend their cryptographic research. and leave it to a small team working closely with the agency. Bitcoin loses about 15% in a single day, falling to $50,000.
+
+December 5. In a joint statement, OpenAI and Anthropic acknowledge that their discoveries were the reason behind the NSA’s warning. Meanwhile an anonymous “U.S. official”, told Axios that “the world isn’t coming to an end”. Still, Bitcoin continued to fall — reaching around $43,000.
+
+Further confusion arose because Anthropic contributed to two stories almost simultaneously. The first was a study on a “galactic” quantum attack against a certain class of post-quantum algorithms. The second involved unpublished and more urgent (though apparently not “fire-level”) findings concerning classical, pre-quantum algorithms, made in parallel with OpenAI. In a joint statement on December 5, both companies explicitly stated that these stories are unrelated.
+
+Statements from the NSA, cryptographers, Mozilla, OpenAI, and Anthropic
+
+NSA, December 2. The recommendation for Immediate Actions to Push Toward Post-Quantum requires owners of critical IT systems to “immediately accelerate” the transition to post-quantum algorithms. As part of the inventory process, the recommendation suggests noting all cryptosystems based on elliptic curves — except P-384 and P-521 — as well as EdDSA. However, the agency doesn’t name any vulnerable algorithms, so what’s most interesting are the omissions — the algorithms that are simply not listed.
+
+NSA, CISA, and ONCD, December 2. Joint statement: Discoveries by AI companies “impact the security of some of the cryptography in use today”, but “do not pose an immediate and widespread threat”.
+
+CIRG, November 30. A group of 21 cryptographers evaluated Anthropic’s paper on lattice cryptography: the attack is theoretical, but the transition to post-quantum algorithms must continue. The group also asks AI labs to share their findings with cryptographers.
+
+Mozilla, December 3. Mozilla didn’t provide details, but according to the company, there’s been a “significant breakthrough in classical cryptanalysis of at least one widely used public-key cryptosystem.” The company calls this an “immediate but narrow threat” to high-value targets of interest to states with significant resources.
+
+OpenAI and Anthropic, December 5. Researchers at both companies independently discovered vulnerabilities in cryptosystems while testing their unreleased models. The vulnerabilities lie in the mathematics itself and “have always existed”. NIST’s post-quantum standards are unaffected; there’s no immediate threat. The findings were immediately reported to the government, and the parties coordinated on what to disclose and when. The methods and timelines of the discoveries aren’t being published, access to the results is restricted, and the models have been equipped with additional protective filters to prevent anyone from quickly replicating this research.
+
+The statement from OpenAI and Anthropic suggests that slowing down legitimate research will not prevent malicious actors from replicating the discoveries. This reads like a polite refusal in response to the NSA’s request to suspend the research.
+
+An above-mentioned anonymous U.S. official made an interesting statement in their conversation with Axios: “Bank accounts aren’t being emptied. There’s no need to stockpile food. The world isn’t falling apart”.
+
+Two things are clear from all these statements: one or more important cryptographic algorithms have turned out to be less reliable than previously thought — but not weak enough to be a full-blown disaster.
+
+Everything else is unclear. Officially, no details have been disclosed regarding the vulnerable algorithms, their parameters, the cost of an attack, or whether a quantum computer is required for such an attack. Without this information, it’s impossible to assess the actual risk, and both information security professionals and mathematicians, are dissatisfied. Gizmodo called the statement from OpenAI and Anthropic “vagueposting” — nothing but vague hints.
+
+Is P-256 under attack?
+
+If we judge by actions rather than words, suspicions about 256-bit elliptic curves are gaining traction. Here’s what the relevant companies have already done:
+
+Cloudflare has brought forward its planned full transition to post-quantum algorithms from 2029 to the end of 2027. OpenAI and Anthropic are transitioning their systems by the first half of 2027, with critical systems migrating earlier.
+
+Starting March 15, 2027, Chrome will no longer trust certificate chains where the certificate authority (CA) key is ECDSA P-256. This specifically refers to CA keys, not the website’s certificate itself. Visitors to websites where certificates are signed with a weak CA key will see a full-screen warning. Google also recommends migrating server certificates away from P-256 and using the hybrid X25519MLKEM768 protocol (classical + post-quantum) for key exchange.
+
+Where hybrid key exchange isn’t available, Firefox will prefer P-384 over X25519 and P-256.
+
+Let’s Encrypt advises clients to request ECDSA P-384 or RSA-3072 certificates by default, and may migrate its intermediate RSA certificates to 3072 or 4096 bits.
+
+All this means that the “breakthrough in cryptanalysis” almost certainly concerns elliptic curves, but it has sparked broader concerns. In its list of “weaker” algorithms, Mozilla cites P-256, Curve25519, and RSA-2048. However, attacks on P-384 and RSA-4096, according to the company, “are not considered an immediate threat”. Filippo Valsorda draws attention to the NSA’s list: when conducting an inventory, special attention should be paid to all curves except P-384 and P-521, plus EdDSA. This leads to the conclusion that all 256-bit curves are under suspicion: P-256 and the Curve25519 family (X25519, Ed25519). P-256 was simply the first to come under fire because a significant portion of web certificates rely on it.
+
+The NSA makes no specific mention of RSA, but it does allow the use of RSA-3072 (and even RSA-2048, for compatibility) for the infrastructure’s root keys. However, Mozilla has still classified RSA-2048 as “weaker”, so extending RSA keys to 3072 bits isn’t just paranoia. That said, switching to RSA-3072 and P-384 buys more time rather than solves the problem (more on this below).
+
+Another important detail: both Mozilla and Valsorda consider this a classical attack. In other words, it doesn’t require a quantum computer, but rather conventional computing power — albeit plenty thereof.
+
+What does this have to do with post-quantum encryption?
+
+Calls to accelerate the transition to post-quantum algorithms were already being heard loudly even before this latest development: in 2026, Google, Microsoft, and Cloudflare each brought forward the deadlines for their own migrations to 2029. The “quantum threat” is drawing ever closer, and the end of the decade is increasingly being cited as the time when a cryptographically significant quantum computer will emerge (“Q-day”).
+
+But recent announcements have added to the confusion here as well. On November 30, Anthropic published four papers — including a quantum algorithm that solves certain variants of the Ring-LWE and Module-LWE problems in quasi-polynomial time rather than exponential time. In plain English, this means that mathematical problems in the field of “structured lattices” can be solved faster than previously thought, and this affects NIST post-quantum standards ML-KEM for key exchange and ML-DSA for digital signatures. However, this has no practical significance, and Anthropic itself has also called the algorithm “galactic”:
+
+an attack requires a quantum computer; no “classical” attacks have been found;
+
+according to CIRG’s assessment, known attacks on ML-KEM and ML-DSA are much cheaper;
+
+the other three Anthropic papers, on the contrary, reinforce confidence in “unstructured lattices“, on which, for example, the FrodoKEM algorithm is based.
+
+Anthropic acknowledges that its findings undermine long-term confidence in algorithms based on structured lattices. In general, post-quantum algorithms are much newer than RSA and elliptic curves, and have been tested significantly less. Therefore, CIRG advises choosing the highest available level of resilience, hybrid schemes based on different mathematical foundations, and advices embedding cryptographic agility — the ability to quickly change algorithms — into systems from the very beginning.
+
+This has nothing to do with the weaknesses of elliptic curves — it’s just that Anthropic, having embarked on cryptanalysis, made several discoveries. But vague statements have caused confusion for many: it seems like “something post-quantum has been broken”, yet everyone is being urged to switch to “something post-quantum”. In reality, everything adds up. The more urgent threat is a classical attack on current algorithms — to which post-quantum algorithms are immune — while an attack on post-quantum algorithms is of only theoretical significance.
+
+The best practical option today is using hybrid algorithms like X25519MLKEM768: to break them, one would need to break both the classical and the post-quantum parts.
+
+The actual scale of the threat
+
+Most likely, the P-256 curve has not been completely cracked, but rather the cost of computing the private key from the public key has been significantly reduced. However, since this has not been declared a world crisis, only governments with substantial computational resources can afford such an attack. This is also indicated by Mozilla’s description of a “narrowly targeted threat to high-value targets”. Cryptographers not involved in the research estimate that the cost of such an attack starts at $10 million. No one is going to break keys to steal a few thousand dollars in a bank account. However, long-lived keys that protect large-scale systems — such as certificate authority certificates, smartphone firmware signatures, DNSSEC, and large cryptocurrency wallets — are at risk.
+
+What’s at risk
+
+Algorithms in use
+
+Difficulty of replacement
+
+Web certificates (TLS)
+
+P-256, RSA-2048
+
+Low: certificates are replaced every few months
+
+Key exchange in TLS
+
+X25519, P-256, X25519MLKEM768 hybrid
+
+Low: major browsers already use the hybrid protocol
+
+Key exchange in SSH
+
+X25519MLKEM768 hybrid
+
+Low, if both parties are using an up-to-date version of OpenSSH
+
+Client certificates in SSH
+
+MLDSA44-ED25519, P-256 hybrid
+
+High: keys must be regenerated; many SSH implementations haven’t yet been updated
+
+WireGuard
+
+Curve25519
+
+Medium: the protocol itself in its first version is strictly based on P-256, but many commercial VPN services implement post-quantum key exchange on top of it
+
+Secure Enclave in the iPhone, passkeys
+
+P-256
+
+High: in many cases, new hardware is required rather than a firmware update
+
+DNSSEC
+
+P-256 (among others)
+
+Medium. Changing the zone algorithm with the registrar’s involvement
+
+Signal, iMessage
+
+Hybrid — Curve25519 / P-256 + post-quantum
+
+Messaging is already secure
+
+WhatsApp, RCS
+
+Curve25519
+
+Low, but depends on the specifics of how encryption is implemented on a particular smartphone
+
+Bitcoin, Ethereum
+
+P-256 (secp256k1)
+
+Very high: requires network consensus and fund transfers by account holders
+
+Solana
+
+Ed25519
+
+High, but asset protection is planned by March 31, 2027
+
+Of the 630 million new TLS certificates issued in November 2026, half use P-256 keys, and another 39% use RSA-2048. In other words, 90% are based on keys that Mozilla considers weaker. Chrome’s decision to revoke trust in March will affect 27% of certificates from 64 CAs using P-256 keys, with three-quarters of them issued by a single CA — Google Trust Services. The scale is large, but the replacement process is routine; certificates in this group are mostly reissued automatically. Let’s Encrypt uses P-384 and RSA keys for its CAs, so its clients won’t be affected by Chrome’s ban.
+
+The situation is better when it comes to key exchange. Hybrid post-quantum key exchange protects 52% of Firefox connections and about 73% of browser connections to Cloudflare. Such traffic cannot be decrypted — even if P-256 becomes insecure.
+
+Where the replacement is truly difficult is with hardware keys. The Secure Enclave in the iPhone works only with P-256 keys, and banking apps’ device binding and Apple app certification are built on them. Virtually all passkeys are signed using the ES256 algorithm, which is also P-256. The same applies to smart cards, TPM modules, and a wide range of IoT devices. Storing the key in a secure chip doesn’t help here: an attacker can derive the private key from the public key. It remains unclear what Apple, Google, and other manufacturers will do about this — or when. Both iOS and Android have long since begun implementing support for post-quantum algorithms, but this is a phased process that so far affects only certain parts of iOS 26 and Android 17.
+
+Messaging apps are also at risk. Their encryption is typically based on Curve25519. However, Signal and iMessage have long since supplemented their classic key exchange with post-quantum methods (PQXDH and PQ3), so this hybrid system protects communications from the compromise of a single component. WhatsApp and Rich Communication Services (RCS), however, have not yet received these updates. Meta informed the EFF that security measures for WhatsApp are “in the process of being implemented”, but did not specify a timeline.
+
+Bitcoin and other cryptocurrencies
+
+Bitcoin and Ethereum use the secp256k1 elliptic curve. It was not mentioned in the announcements by the NSA and AI labs, but it’s also 256-bit, so a universal attack on such curves would affect it as well. Solana uses Ed25519 from the Curve25519 family, and the address in this system is the public key itself. In Bitcoin, the public key is not always visible, but “public” addresses hold about 7.2 million BTC, or 36% of all coins.
+
+Decentralization means it’s impossible to quickly replace the signature algorithm across all software and hardware. Even when post-quantum signatures become available, owners will have to transfer their coins to new wallets themselves, and coins with lost keys will remain vulnerable. Bitcoin Core developers promise to formulate the first proposals by the end of January 2027. Ethereum has moved up its target for post-quantum protection from December 2029 to the end of 2027.
+
+Stablecoins like USDT inherit the risks of their underlying blockchains (Tron and Ethereum use secp256k1, Solana uses Ed25519), but the main target for attacks is the issuer’s administrative keys, which allow for issuing and freezing tokens, as well as updating smart contracts. Tether, on the other hand, can freeze stolen tokens and reissue them without network consensus. However, unlike Circle with USDC, the company hasn’t published a post-quantum plan for USDT.
+
+Specific recommendations
+
+For regular users (worth telling company employees)
+
+Don’t panic. But scammers will surely try to capitalize on the news by urging users to “transfer cryptocurrency to a quantum-secure wallet”, “install an encryption update via the link”, and so on. There’s only one piece of advice here: don’t install anything from questionable sources.
+
+Update software immediately. Operating systems, browsers, banking apps, and messaging apps should be updated without delay — but, again, only from official app stores. It’s through these updates that new algorithms will be introduced.
+
+For truly confidential messaging, it’s best to use Signal or iMessage right now.
+
+Don’t give up on access keys and hardware-based two-factor authentication. Cracking the encryption for each physical key would require a separate attack — and that’s expensive. Such a targeted attack on a key is far from the main threat to a typical account; it’s much rarer than phishing and password theft.
+
+For users of digital signatures: if you’ve a choice of algorithm and key length when obtaining a certificate from a bank or other institution, choose the strongest option: RSA-3072, P-384, or a post-quantum hybrid algorithm.
+
+It’s difficult to give cryptocurrency owners advice that balances cybersecurity with avoiding immediate financial losses. Converting Bitcoin or Ether into fiat currency or niche cryptocurrencies means locking in losses at current market levels.
+
+For organizations
+
+It’s time to update and prioritize plans for crypto agility. The situation isn’t yet critical, but once the “fire” starts (if it does), it will be too late to plan.
+
+When setting your timelines, rely on companies that aim to migrate critical systems to “post-quantum” solutions within the next 6–12 months.
+
+Conduct an inventory of cryptographic dependencies. The NSA recommends analyzing: TLS, VPN, SSH, PKI, code signatures, and firmware signatures. Note all instances where 256-bit curves and RSA-2048 are used.
+
+Identify bottlenecks where migration is impossible or requires external assistance. Pay particular attention to legacy hardware, IoT devices, network devices, and storage systems with built-in encryption — and, of course, HSMs. Contact vendors and obtain clarification on the timeline for supporting post-quantum and hybrid algorithms.
+
+Prepare compensatory measures. Remove certain systems from public access — not only from the internet but also from the organization’s internal office network. Move systems to an additional VPN tunnel protected by hybrid post-quantum encryption.
+
+Update supported software to versions that work with hybrid digital signature and key agreement algorithms. Prioritize server software and SSH, then proceed according to the inventory list.
+
+Review certificates. What certificates does the organization have, and which CA signed them? If the CA’s key is P-256, it may be subject to restrictions after March 15, 2027. A 90-day certificate from such a CA, issued after mid-December, won’t survive until the end of its validity period. Certificate lifespans are already shrinking, so now’s the time to automate issuance via ACME, while also switching the CA and key algorithm to P-384 or RSA-3072, if necessary.
+
+Enable the X25519MLKEM768 hybrid key exchange on web servers, load balancers, and VPNs. Where this isn’t possible, Mozilla recommends at least P-384. For SSH, you need to upgrade to OpenSSH 10.6, and switch to ssh-mldsa44-ed25519 hybrid keys.
+
+Evaluate DNSSEC migration. If zones are signed with algorithm 13 (P-256), plan the algorithm change in coordination with your DNS provider and registrar.
+
+For software and protocol developers
+
+Consult with experts in applied cryptography, and ensure crypto agility in your software. Avoid hard-coded algorithms and key sizes, and block algorithms known to be weak or vulnerable.
+
+Allocate resources for applications or devices to operate with post-quantum keys and signatures. An ML-DSA signature is dozens of times longer than an Ed25519 signature.
+
+Use hybrids of classical and post-quantum algorithms and choose security levels with a margin — no lower than ML-KEM-768, and preferably ML-KEM-1024.
+
+Where classical cryptography is still unavoidable, update the default parameters: P-384 instead of P-256, and RSA keys of 3,072 bits or longer.",first-party,1,full
 9a6af961ddfa,9a6af961ddfa,2026-12-03 07:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Endpoint Security; Threat Intelligence,Article,From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia,https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/,"While analyzing the available telemetry, we found that a separate loader was used to launch ShadowRelay in July 2025","Introduction
 
 Our research began with monitoring the activity of EAGERBEE (also known as Donnect, Thumtais, and HDMan), a modular backdoor that several Chinese-speaking groups, including CoughingDown, Worok, and Obstinate Mogwai, use for cyber-espionage. While analyzing telemetry from dozens of infected hosts in Russia and Belarus, we discovered a previously undocumented EAGERBEE plugin that supports more than 50 commands.
@@ -1136,6 +1620,131 @@ C:\ProgramData\SysConfig.dat
 XOR-encrypted persistence parameters
 
 The table above lists the paths used by the PhantomNet backdoor once it is installed on the syste [truncated for CSV - full text is in the JSON export]",first-party,1,full
+e47789a4d9fe,e47789a4d9fe,2026-12-02 12:13 UTC,General Security News,Kaspersky,Kaspersky Blog,Identity Security Posture Management,Article,"Meta Account: what it is, and how to unlink your accounts | Kaspersky official blog",https://www.kaspersky.com/blog/what-is-meta-account/58658/,"It lets users link their accounts so they can manage some of their settings in one place, and it also adds a few new features","Once upon a time in America, there lived a student named Mark who created a social network for Harvard students. A few years later, Facebook, as the network came to be called, had grown quickly and become hugely popular. So popular, in fact, that soon afterward, our hero bought another social network that wasn’t very well known back then: Instagram. Then he snapped up WhatsApp, the world’s most popular messaging app.
+
+Business was booming, and a decade later, the company was valued at a whopping US$1 trillion. Mark could have lived happily ever after… but he got bored. So he decided to create an entire virtual universe, bringing together all the online products of the former Facebook company, with which people could communicate, work, and have fun without leaving the house.
+
+It was called Facebook Horizon, and was conceived in 2019 — before Facebook surpassed its trillion-dollar valuation. However, most people know the project as the Metaverse, with the company changing its name from Facebook to Meta.
+
+The only catch? It turned out that billions of dollars can buy a virtual universe, but no one who actually wants to live in it. So in March 2026, our not-so-poor Mark had to shut it down because so few people were using it, with the explanation that “the company decided to pivot away from the original vision for a full-fledged metaverse”.
+
+Meanwhile, as stated, the company had long since brought all its digital assets together under the Meta brand. So the metaverse may be dead (or suspended), but even folks who’ve never put on a VR headset in their lives still have to deal with what it has left behind. One such leftover is the Meta Account (until recently called Accounts Center), where the company invites users to link their Facebook, Instagram, Threads, and even WhatsApp profiles.
+
+What exactly is this beast, why does it want to connect all our accounts, and is it even a good idea to keep them all in one place? In this post, we’ll look at how a Meta Account works, what linking profiles means for user privacy, and how to set the whole thing up.
+
+What is a Meta Account?
+
+Let’s start with the basics. A Meta Account is a single system for managing your accounts on Meta’s social networks: Facebook, Instagram, Threads, and WhatsApp. It lets users link their accounts so they can manage some of their settings in one place, and it also adds a few new features.
+
+Meta Account officially launched in April 2026 as the direct successor to Accounts Center. At the time of writing, many users still saw it under the old name, Accounts Center, so keep that in mind when you go looking for it in your social media settings.
+
+To users who link their accounts, Meta promises to “use information across those accounts to provide a more personalized experience like personalized ads and suggesting accounts to follow across Meta technologies like Facebook, Instagram and Meta Horizon”. In plain English, linking accounts gives Meta even more data about each user — and further ways to target them with ads.
+
+So what do users get out of linking their accounts? Meta lists several new features, some more appealing than others:
+
+Log in to accounts without separate passwords. In other words, a linked Facebook account is all it takes to log in to Instagram, and vice versa.
+
+Manage some settings in one place. A Meta Account brings together contact info, ad preferences, password and two-factor authentication settings, and other options for linked accounts.
+
+Edit info across several profiles on a single page. It’s only the basics, though: name, username, and profile photo.
+
+Sync profile photos across accounts.
+
+Meta Account allows users to set up automatic profile photo syncing. For some reason, this doesn’t work for Threads, so users will still have to change their profile photos there separately
+
+In a profile, show links to the user’s profiles on other Meta social networks.
+
+Set up automatic posting to several social networks at once. Posts, stories, and Reels can go out automatically to linked Facebook and Instagram profiles at the same time, and they can also be shared to Threads. On top of that, WhatsApp status updates can be shared to Facebook and Instagram stories.
+
+Meta Account also lets users set up automatic crossposting to several platforms
+
+On to more exotic options — for example, users can sync their shopping. Wishlists and recently viewed items can show up on both Facebook and Instagram.
+
+Integrate Facebook Dating (ever heard of it?) with Instagram. Instagram posts can be added to a dating profile, and Instagram followers can be picked as “secret crushes” (yes, that’s really what they call it).
+
+Link accounts to Meta Horizon. This lets users find people they know on Facebook and Instagram in Meta Horizon, show links to their other profiles, and view Horizon Worlds content through Meta cloud albums.
+
+And even if a user decides not to link their accounts, there’s no avoiding Meta Account when it comes to setting up their profiles. It’s just that, in this case, the user gets a separate Meta Account for each of the company’s services. Sounds complicated, and that’s most likely no accident. Meta really wants users to get tired of figuring out all the details, give up, and link their accounts.
+
+The catches: what merging profiles into one Meta Account means for privacy and security
+
+When a user links their Facebook, Instagram, and other profiles through Meta Account, they’re giving the company consent to combine data about their activity across different platforms. For example, this lets Meta consider the user’s Instagram likes and views to pick the ads they see on Facebook, and vice versa. Collecting and matching up data is basically Meta’s core business. It’s how the company makes its money.
+
+The better Meta knows users’ habits, interests, and preferences, the more precisely it can target ads. Advertisers are happy to pay good money for targeting, like showing an ad for plane tickets at the exact moment someone is eagerly scrolling through their friends’ vacation photos from the Maldives.
+
+In its privacy policy, Meta lists the general categories of information it collects. These range from personal data and activity history to details about devices and actions on third-party websites. However, exactly what data the services linked through a Meta Account share with each other remains unclear. Keep in mind that Meta’s services share certain data even when the accounts aren’t linked. So simply opting out of a single Meta Account won’t stop this data sharing completely.
+
+Another side effect of using one Meta Account for different profiles is the automatic syncing of some settings, such as a user’s ad preferences. What’s more, if the user later unlinks the accounts, their old settings won’t magically come back and will have to be changed by hand. So anyone who cares about their privacy should check which settings have been applied to all their profiles after linking the accounts.
+
+There’s also the question of account security. Since early 2026, Meta has been gradually rolling out the option to log in to any account linked through a Meta Account with another connected profile. It’s convenient, but it also adds risk: if an attacker gets into one of the profiles, the others may be in danger too. And users can no longer turn this option off for individual accounts while keeping them in a shared Meta Account — the only way out is to unlink them.
+
+What happens if a user links WhatsApp to other Meta services through a Meta Account?
+
+Linking WhatsApp to a Meta Account is worth discussing separately. Facebook and Instagram are mostly about being public. WhatsApp is different: many people use it mainly for private conversations, so the question of data sharing is especially sensitive here. The good news is that there’s some reasonable privacy. According to WhatsApp’s official policy, when accounts are linked, the messenger doesn’t share the following with other Meta companies:
+
+Сontents of private chats and calls
+
+Contact lists
+
+Details about who the user talks to and when
+
+As a reminder, private messages and calls in WhatsApp are protected by end-to-end encryption no matter what. That means only the people in a conversation/chat can hear/see what’s in it. The company itself can neither listen in on conversations nor read messages.
+
+However, linking accounts under a single Meta Account does share some other data, such as the user’s phone number, profile photo, and details about their device and how they use the messaging app.
+
+The sharing works both ways: WhatsApp can receive information about the user’s activity on Facebook and Instagram. Among other things, Meta uses this information to personalize content and ads. So linking WhatsApp doesn’t expose private chats or contacts. But it does let Meta piece together more information about the user for ad profiling.
+
+How to unlink profiles from a Meta Account
+
+Maybe this post has convinced you to separate your Meta social media accounts. Or maybe you just want to check that you didn’t link them by accident at some point. Either way, here’s how to do it. We’ll walk you through the process with the web versions of Facebook and Instagram as an example. The process is similar for other Meta services, though some steps and menu names may differ from app to app.
+
+To get to your Meta Account through the Facebook web version, click your profile picture in the top right corner of the page. In the menu that opens, select Settings & privacy, then go to Settings, and click Meta Account on the left side of the screen.
+
+To open your Meta Account in Facebook, follow this path: profile picture → Settings & privacy → Settings → Meta Account
+
+Once you’re in your Meta Account, select Manage account in the menu on the left. This section shows all the Facebook, Instagram, and other Meta profiles linked together in this Meta Account. It doesn’t matter whether you opened your Meta Account through Facebook or Instagram: the list of profiles will be the same. If you see only one profile there, it’s not linked to any others.
+
+To check which profiles are linked under one Meta Account, select Manage account in the menu on the left. A list of all linked profiles will appear on the right
+
+If you want to separate your accounts, pick any of the linked profiles in the list and click Manage next to it. Again, it doesn’t matter whether you opened your Meta Account through Facebook or Instagram.
+
+To separate or delete a profile, click Manage next to it
+
+In the menu that appears, select Move out of this Meta Account. Don’t worry: the account and everything in it will stay put — it’ll just get its own Meta Account, where you can manage its settings separately. However, any information that Meta has already combined with data from your other profiles stays with the company. According to Meta’s policy, it’ll stop combining new data within seven days of the accounts being separated.
+
+To remove a profile from your Meta Account, click Move out of this Meta Account
+
+But Meta doesn’t give up that easily, so it’ll ask you once more if you’re really, truly sure you want to separate your accounts. Click Yes, continue.
+
+Meta will ask you to confirm your choice again. Click Yes, continue
+
+Finally, the company will ask you to confirm your choice yet again — this time with the Continue button.
+
+Aren’t you scared yet? Then click Continue one last time
+
+How to protect your personal data
+
+The “Mark Zuckerberg vs your data” story is far from over — in fact, it recently entered a new, even more alarming chapter. But our post on Meta Account is wrapping up. Before we go, here are a few tips to help you stay in control of your data and make your accounts more secure:
+
+Avoid merging your accounts into a single Meta Account if possible. If you don’t need the extra features that link the company’s different services, it’s better to keep your accounts separate and manage the settings for each one on its own.
+
+Check the privacy and security settings for your accounts. Our free Privacy Checker can help with this. It has detailed step-by-step guides on setting up privacy and protection for Facebook, Instagram, and other popular services.
+
+Don’t forget about your Threads privacy and security settings. We’ve put together detailed tips on protecting your account in a separate post: How to make your Threads account more private and secure.
+
+Use a strong, unique password for every account, and store them all in a password manager like Kaspersky Password Manager. This app can also generate one-time codes for two-factor authentication, which adds an extra layer of protection against unauthorized access to your accounts, as well as save and sync passkeys across all your devices.
+
+Further reading on social media and chatbot privacy:
+
+More musings on AI security: capabilities and vulnerabilities of the Muse AI agent
+
+Three’s a crowd: who reads your AI chats
+
+How AI tools are used for doxing
+
+Post-breakup digital hygiene: what to check and shut down
+
+Meta vs. privacy: smart glasses take it a step too far",first-party,1,full
 4ddeebdfa2af,4ddeebdfa2af,2026-12-01 10:00 UTC,Vulnerabilities & Patching,Kaspersky,Securelist (Kaspersky),Vulnerability Management,Article,Exploits and vulnerabilities in Q3 2026,https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/,"Kaspersky promptly released a security fix, noting that exploiting the vulnerability could only partially disrupt the product","It is no exaggeration to say that in Q3 2026 AI tools became a routine way to find and track vulnerabilities. The vulnerability landscape is badly out of balance: software vendors cannot keep up with the volume of security issues being found, mainly due to the widespread use of AI to hunt for them. As a result, attackers can learn about vulnerabilities well before patches are released.
 
 Statistics on registered vulnerabilities
@@ -1355,6 +1964,180 @@ Conclusion and advice
 In Q3, AI tools continued to have a significant impact on vulnerability discovery. With these tools, attackers adapt faster and can work vulnerabilities into their attack chains as soon as they are published. Not all LLM-generated exploits actually work. Still, the total number of identified security issues is many times higher than in previous years, so the workload for system administrators and security professionals is growing. The rapid spread of information about new critical vulnerabilities raises the bar for protecting corporate infrastructure. If a patch cannot be installed promptly, organizations need to understand how a potentially vulnerable AI component could lead to a system compromise. They should then take timely mitigating measures, such as restricting the service’s access to installed applications or blocking its internet access.
 
 Prioritizing security fixes becomes critical: to mitigate risks, organizations should consider the likelihood that vulnerabilities will be exploited and how the software is actually used in their environment. You can use our Kaspersky Vulnerability Management solution for this. It helps prioritize patches and automate installation, and it provides a single vulnerability management cycle across the corporate environment. In addition, endpoint protection remains a key component of organizational security. This includes both preventive measures, such as monitoring the overall state of systems, and reactive measures that enable an effective response to emerging threats. Kaspersky Next is one of the Kaspersky products that handle these tasks.",first-party,1,full
+4acd73631215,4acd73631215,2026-11-27 16:09 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,Email and Collaboration Security; Identity Security Posture Management; Phishing Simulations,Article,Cyberattack playbook: a checklist for employees | Kaspersky official blog,https://www.kaspersky.com/blog/cyberattack-checklist-for-employees/58189/,"This post explains how an employee’s lack of knowledge can make matters worse for their company during a cyberattack, and outlines the steps to take in critical situations","A company can hire the best SOC operators and integrate a wide range of security tools into its infrastructure — and still be easy prey for an attacker. Why? The reason’s simple: employees outside IT and security are often poorly informed about cybersecure behavior.
+
+It’s not that organizations neglect employee training. Most office workers know the drill: be wary of incoming emails, and set complex passwords and change them regularly. The problem is that many employees find themselves at a loss once an incident has already happened. This post explains how an employee’s lack of knowledge can make matters worse for their company during a cyberattack, and outlines the steps to take in critical situations.
+
+How employees unwittingly help attackers
+
+Without realizing it, a non-technical employee can open the door for an attacker to a company’s most critical systems and valuable information. As the adage goes, the road to hell is paved with good intentions.
+
+“Gifting” attackers an MFA code
+
+Cybercriminals routinely exploit various cognitive biases that humans are prone to. One example is the authority bias, which in this case was layered with heavy emotional pressure. It all started when the attacker bought an Uber contractor’s password on the dark web — gaining access to the organization’s internal systems. The account was protected by two-factor authentication, and it could appear that the attack attempt could have ended there — but it didn’t.
+
+The attacker began requesting login confirmation again and again, flooding the victim with push notifications. After bombarding the victim like this for more than an hour, the attacker contacted them via a messaging app posing as a member of the Uber IT team and asking them to confirm the login. The tired contractor did just that.
+
+The fallout was serious. Once inside the network, the attacker gained elevated access privileges for a number of tools and cloud services, including Slack and Google Workspace. In the attacker’s own words (on X), they stole secrets, confidential information, and data from repositories.
+
+Not reporting the problem
+
+Nobody is immune to mistakes, but handling them properly is up to us. Employees who’ve violated cybersecurity policy are often afraid to report the incident to the security team, or they don’t realize they should. That’s what happened in a case we described in detail on our Securelist expert blog. A financial organization was hit by a phishing attack, and although its cybersecurity team responded in time, some employees still got malicious emails. Some of the victims even clicked a link and, apparently, failed to notify the SOC staff.
+
+After gaining control of one victim’s mailbox, the attackers spent several days learning the company’s internal processes before launching a BEC attack. Some time later, they switched to a different, privileged email account. They configured it to send emails as finance staff, and created forwarding rules that hid messages coming from the bank to keep the company in the dark for as long as possible.
+
+The attackers asked the bank to transfer more than US$300 000 from the corporate account, and the bank didn’t question the request. The scheme came to light only after the damage was done: the bank sent a transfer confirmation from an email address that the attackers’ forwarding rules didn’t cover.
+
+Trying to figure it out on their own
+
+We’ll be honest: even we often catch ourselves thinking, “Why bother IT when I can try settling this myself?” This is exactly the kind of problem-solving mindset that the ClickFix technique exploits. Attackers display an error message claiming that an online page or document failed to load, or that there are issues with the camera or microphone. The message offers a fix right away: click a button to copy a special code, open the Run window (Win + R), paste the copied text (Ctrl + V), and hit Enter. After that, malware downloads and installs itself on the victim’s computer. Instead of fixing things, the user infects their own machine.
+
+Cyberattack playbook
+
+When employees realize that something has gone wrong, they often freeze — and that is an entirely natural reaction. In such situations, it’s crucial to pull yourself together, keep a cool head, and follow clear instructions. We’ve prepared a general-purpose checklist that fits most situations and helps employees feel more in control when it matters most.
+
+Notify the security team immediately. If you notice something unusual or think that you may have caused an incident (for example, by clicking a link in a phishing email), notify qualified staff as soon as possible. Any deviation from the norm can signal a cyberattack: a pop-up message, a suspicious file, a login request, or a sudden drop in system performance.
+
+Don’t try to fix the problem yourself. Don’t delete files or run antivirus software. Decline any request for a password or MFA code even if it comes from someone claiming to be an IT employee.
+
+Disconnect your computer from the corporate network. If you have a desktop computer, unplug the network cable. If you’re using a laptop, turn off the Wi-Fi or disconnect the USB modem. This will help contain the infection.
+
+Don’t turn off your computer: doing so may erase key evidence of the attack.
+
+Don’t comment on the incident. Even if you know all the details, don’t spread rumors or share information that the PR and security teams haven’t approved. Rash statements can do more harm to the company than the cyberattack itself.
+
+Don’t stand on the sidelines. Don’t pretend nothing happened even if you only heard about warning signs from a coworker. Explain the correct course of action to them and help notify the specialists as soon as possible. Remember: you’re not an outside observer, and what you do matters as much as what the security team does.
+
+Share a link to this post with your coworkers so that the checklist is always at hand.
+
+Why build a cybersecurity culture
+
+A checklist is a useful tool in a crisis, but mastering cybersecure behavior takes more than just handouts and formal training. Attackers’ tactics and techniques keep evolving, so it’s important to teach employees to assess situations and their own actions independently.
+
+Specialized tools can help with this. One example is the Kaspersky Automated Security Awareness Platform. In addition to evergreen training materials (on phishing, incident response, and protecting personal and confidential data), the platform provides courses on the most relevant topics — such as Artificial Intelligence and Neural Networks, Supply Chain Attacks, and many more. Our experts are among the first in the world to spot new threats, and we immediately translate their knowledge and experience into actionable guidance and training courses for employees on any team. You can watch a video overview and try the platform for free on the Kaspersky ASAP website.",first-party,1,full
+7d00c6bea407,7d00c6bea407,2026-11-26 17:59 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,Email and Collaboration Security,Article,Shopping scams: how to spot them and save money | Kaspersky official blog,https://www.kaspersky.com/blog/black-friday-phishing-and-scam/58045/,Cybercriminals use the stolen data both to steal money and to launch follow-up attacks,"Black Friday is just around the corner — that time of year when a refrigerator that normally sells for $599.99 suddenly becomes a refrigerator that sells for “just $749.99 $599.99!”, online stores start writing in ALL CAPS, and every other website has a countdown timer that somehow knows that in exactly 14 minutes and 37 seconds, your life without a new vacuum cleaner will lose all meaning.
+
+Kaspersky experts have looked at how cybercriminals exploit the Black Friday frenzy to steal users’ money and data. Today, we’re taking a look at this year’s most common scams. You can read the full report on Securelist.
+
+A discount in name only
+
+Let’s start with a classic: fake discounts. In the run-up to Black Friday, crafty sellers raise their prices so they can pass off the regular price as a discounted one. So that refrigerator that’s always cost $599.99 goes on sale on Black Friday for… $599.99. How generous!
+
+Some stores and sellers care so little about their reputation that they simply pass off their regular prices as discounted ones without even raising them beforehand. These “discounts” may come with bold claims like “TODAY ONLY!”, “exclusive offer”, “hurry before it’s gone”, or “only one left in stock”. As you can probably guess, these claims usually have nothing to do with reality — they’re simply designed to trigger shoppers’ FOMO.
+
+These tricks are as old as the hills, but fortunately, checking whether a store is being honest is easy in this case: just enter the product page URL into the Internet Archive and compare prices in the available snapshots from the past few months. If there aren’t any snapshots, try one of the many price history services.
+
+It’s also worth comparing the price of the same product at other stores. This is where AI can come in handy, along with the useful prompts from our post Hacking Black Friday: using LLMs to save on the “sale of the year”.
+
+How to tell scammers from legitimate sellers
+
+If crafty sellers were all we had to worry about, we’d just compare prices and live happily ever after. Unfortunately, Black Friday is that time of year when scams and phishing schemes traditionally surge.
+
+Scam websites are pretty straightforward: the prices are suspiciously low, and shoppers either never receive their orders or end up getting something completely different from what they expected. Phishing sites, on the other hand, impersonate well-known retailers and brands, but their goal is to get their hands not only on your money but also on your sensitive information: your name, address, phone number, payment card details, email address, and much, much more. Cybercriminals use the stolen data both to steal money and to launch follow-up attacks. For example, they might send you a message supposedly from a delivery service (“Your item failed inspection; you’ll need to request a refund”, “Confirm your delivery address”) or even try to impersonate employees of your bank.
+
+Scammers impersonate Spotify and YouTube Premium to steal payment details and account credentials
+
+Some phishing sites go even further, trying to trick users into downloading malware disguised as a retailer’s app, a discount coupon, an “order confirmation” file, or a browser update. A shopping trip gone wrong could leave you not only out of pocket but also with malware on your device.
+
+With AI, cybercriminals can create hundreds or even thousands of these sites, making minor changes to the website address — for example, amazzon instead of amazon. The site’s design, meanwhile, can look virtually identical to the original.
+
+Scammers often copy the fonts and design of legitimate stores. Above is an example of a fake Amazon page
+
+Here’s a checklist to help you vet a store before making a purchase and protect yourself from scams:
+
+Check when the domain was registered. If the online store has only been around for a few months or even days, that’s a major red flag that you might’ve stumbled across a scam.
+
+Take a close look at the prices. Even the most generous discounts have their limits. If you’re being offered goods for next to nothing, someone’s probably trying to scam you.
+
+Look for the store’s registered address — a missing address or an unusual location should raise suspicions.
+
+Read the reviews carefully. Remember, a lack of negative reviews doesn’t guarantee that a store is trustworthy: sellers sometimes artificially inflate their ratings. Still, it’s worth looking — a single negative review might help you make the right decision.
+
+Check the website you’re on. If the online store doesn’t use HTTPS or your browser warns you about a potential threat, don’t buy anything there.
+
+To avoid falling for scammers’ tricks, use Kaspersky Premium. Our security solution detects fake domains and scam websites, blocks access to suspicious sites, and prevents malicious downloads. By the way, Kaspersky Premium also works with email, alerting you to phishing and spam. And from Black Friday until New Year’s, you can get it at up to 45% off* — for real, we promise!
+
+AI scams: how to avoid buying AI-generated products
+
+You might’ve seen one of the many viral videos in which a well-known clothing brand supposedly unveils adorable hoodies with a special pocket for pets. We hate to break it to you, but most of these videos are AI-generated, and the brand has never sold any such hoodies.
+
+Over the past few years, savvy scammers have been making money selling products that don’t exist. These days, it’s easy to generate a convincing video of someone trying on nonexistent clothes or reviewing a made-up product. People who order these AI-generated products usually either receive nothing at all or end up with something completely different from what they expected: entirely different items, poor-quality knockoffs, or even… printed photos and miniature versions of the products they bought. And no, we’re not kidding!
+
+Expectation vs. reality: instead of a Christmas decoration, a Reddit user received an image of it printed on a piece of fabric. Source And here, instead of the promised knitted sweater, the shopper received a cheap polyester T-shirt with a sweater printed on it. For $55, no less! Source
+
+These products are mostly advertised on social media and live shopping (live commerce) platforms. Before you follow a link in the description or copy a product code from the comments, check who posted the video: is it a well-known brand? What information can you find about it online — does it have a registered address or an official website? Where exactly is the product being sold?
+
+Don’t trust every influencer you come across, especially if their bio says something like “UGC creator” (user-generated content creator). These creators make money producing promotional content for brands, and a glowing review doesn’t necessarily mean you’ll receive a genuine, high-quality product.
+
+What’s more, some “influencers” are actually entirely AI-generated, and they look pretty realistic. Many platforms actually require AI-generated content to be labeled, but creators don’t always follow the rules. It’s also worth checking when the supposed influencer’s account was created — scam accounts tend to pop up out of nowhere and don’t last long.
+
+But what if you can’t find anything conclusive about the influencer or store? Then it’s time to take a closer look at the product ad itself. Watch out for these red flags:
+
+the product or background looks unrealistic;
+
+unusual highlights and shadows typical of AI-generated content;
+
+people in the video or photo look unnatural, have the wrong number of fingers, or their jewelry, clothing details, and other small features keep changing;
+
+the product itself looks “perfect”, has an unusual structure, or features a fantastical design you’ve never seen anywhere else;
+
+suspiciously low prices.
+
+You can also try a reverse image search for the product. Take a screenshot and upload it to a search engine — sometimes it turns out that the “exclusive designer sweater” has been circulating online for years in a very different form, or that the seller simply took someone else’s photo and tweaked it a little.
+
+A promo code for 100% off your bank balance
+
+Another less obvious type of scam involves bogus promotions and coupons. And no, we’re not talking about how most promo codes only work on your first order — or don’t work at all.
+
+In the run-up to the holidays and major sales, scammers sell special paid “subscriptions” that supposedly give you access to coupons and promo codes for major retailers. Once you’ve paid, you’re promised regular deliveries of promo codes, coupons, or gift cards by mail — except you either receive nothing or get fake coupons that can’t be redeemed. These services are often offered on well-known online marketplaces.
+
+Sometimes, scammers offering coupons promise an extra discount to anyone who completes their purchase on the scammers’ own website. In one case, a seller was offering drones for around $200 less than usual. The shopper paid by card and even received a tracking number, but the shipment status never updated. The seller then claimed they were waiting for payment confirmation, and before long their phone number was disconnected altogether. The shopper never received the drone.
+
+Finally, you might get an email or message urging you to activate a unique coupon worth an eye-watering amount — today only, of course, and preferably within the next ten minutes. To claim this windfall, all you have to do is follow a link and enter all your sensitive information, including your payment card number. Quite a catch for the criminal!
+
+So, if you want real promo codes on Black Friday, sign up for retailers’ own newsletters, check the offers sections on their official websites, and use well-known deal aggregators. But be wary of “exclusive” promotions from random posts and emails.
+
+A box full of empty promises: mystery box scams
+
+Want to buy a new smartphone for next to nothing? How about a game console?
+
+Another popular lure is “mystery boxes” or “return pallets” supposedly filled with customer returns or surplus warehouse stock. For a small sum, sellers promise a whole box of random goods that could supposedly contain smartphones, laptops, headphones, and other expensive electronics. The catch? The contents are often much less impressive than the ads promise.
+
+Last year, in the run-up to Black Friday, there were discovered more than 2,000 fake online stores offering “Amazon returns”. Scammers registered dozens of similar-looking domains, copied the designs of well-known retailers, and promised expensive electronics for next to nothing — in the end, shoppers never got the goods they’d been promised and simply handed their data over to the cybercriminals.
+
+Some major retailers do have programs for selling returned items, but these offers are usually only available to other businesses, not ordinary consumers.
+
+How to save money on Black Friday without getting scammed
+
+Don’t focus solely on the size of the discount. Compare prices at different stores and make sure you check how much the product cost before the sale.
+
+Make sure you’re on the legitimate website. Check how long the site has been around and whether the retailer provides contact details and legal information.
+
+Go directly to the retailer’s website. If you receive a promotional email or find a promo code for a huge discount on social media, find the brand’s official website through a search engine or open the app you normally use instead of following the link you’ve been sent.
+
+Don’t fall for AI-generated content. If an item only exists in a single viral video, look for it on the brand’s official website or try a reverse image search. If the product looks odd or just too unusual, trust your instincts!
+
+Don’t share unnecessary information. A store doesn’t need your card number or home address to give you a discount. And if you have to pay a suspicious fee up front to claim a “gift”, it’s probably no gift at all.
+
+Use a comprehensive security solution. Even the most attentive shopper might miss an extra letter in a website address or a well-disguised phishing email. Kaspersky Premium detects fake domains and scam websites, warns you about suspicious sites, blocks malicious downloads, and helps identify phishing emails. And right now, thanks to Black Friday and holiday discounts, you’ve got over a month to get it at up to 45% off*!
+
+For more on the red flags to watch out for this Black Friday, read our report on Securelist.
+
+And if you want to make the most of Black Friday, check out our post Hacking Black Friday: using LLMs to save on the “sale of the year”. We’ve put together ready-to-use prompts for ChatGPT, Claude, Gemini, and other AI assistants to help you:
+
+put together a shopping list and stick to your budget;
+
+check whether a store has really lowered its prices or quietly raised them just before the sale;
+
+find cheaper alternatives to a product and compare their specifications;
+
+compare offers from several stores, taking both price and shipping into account;
+
+analyze reviews and identify recurring product issues;
+
+tailor your search to stores in your country.
+
+* Discounts of up to 45% until December 6, 2026, then up to 40% until December 31, 2026.",first-party,1,full
 86018698a648,86018698a648,2026-11-25 09:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Mobile Security; Endpoint Security,Article,How to protect against preinstalled Android malware,https://securelist.com/tr/how-to-protect-against-preinstalled-android-malware/122093/,"The latest Triada versions have two key distinguishing features: the ability to inject malicious functionality into any app on the device, system or user-installed, and a...","Introduction
 
 Preinstalled malware on mobile devices is a major threat to user security and privacy. When we buy a new smartphone or tablet, we expect it to be ready to use and secure right out of the box. In some cases, however, devices ship with malware already on them. Such malware can do almost anything: display ads, collect personal data and credentials, track user activity, and more. Preinstalled malware can also turn the infected device into a tool for fraud, such as stealing credit card numbers or other sensitive information, causing financial loss and reputational damage.
@@ -1432,6 +2215,220 @@ Companies planning a mobile infrastructure should account for the risk of encoun
 Manufacturers need to check devices and firmware code for malware just as customers do. Whether the firmware is written in-house or by a contractor, the result can contain malicious code, as we noted earlier. To detect preinstalled threats, you need a file scanning solution that can respond quickly when it finds malware. Kaspersky Scan Engine is one of the Kaspersky products designed for this task. The engine uses the latest detection technologies to identify a wide range of cyberthreats, including preinstalled ones. It integrates easily into a variety of workflows. For example, it can connect to a software build pipeline or any other system that needs to check files for malicious code.
 
 Triada detection in Kaspersky Scan Engine",first-party,1,full
+518985889a7e,518985889a7e,2026-11-24 16:38 UTC,General Security News,Kaspersky,Kaspersky Blog,AI Security; Data Security Posture Management,Article,Who reads ChatGPT user conversations and views photos in Copilot? | Kaspersky official blog,https://www.kaspersky.com/blog/humans-review-chatgpt-copilot/57611/,But where does OpenAI get these prompts from in the first place,"People routinely share personal data with AI chatbots and ask them intimate questions, covering everything from mental and physical health to finances, red tape, sexual fantasies, and plenty more. Many assume these exchanges remain strictly private between user and model.
+
+Yet recent investigations by journalists show that complete privacy is far from guaranteed when interacting with AI. It turns out that the developers of two popular tools — OpenAI’s ChatGPT and Microsoft’s Copilot — hire human staff to read user prompts and check the AI’s responses.
+
+According to information obtained by the journalists, OpenAI relies on meatbags to judge whether its AI responds accurately to text prompts, while Microsoft uses human contractors to check how faithfully its AI generates or edits images based on user requests. Workers interviewed by the journalists say they sometimes review user prompts that have not been anonymized. In this piece, we examine both cases in detail, and explain how to keep your conversations with AI private.
+
+Who’s reading your ChatGPT conversations, how, and why
+
+In mid-September, 404 Media reported on an OpenAI initiative known as Project Lily, through which the company brings in outside contractors to evaluate and improve the quality of its AI’s responses to user prompts. According to 404 Media, a company named Mercor helps hire these reviewers. Remember the name Mercor, because we’ll come back to it.
+
+The journalists got hold of a trove of Project Lily documents: instructions for employees, Slack conversations, real ChatGPT user prompts, and the scoring system reviewers use to rate the chatbot’s responses. Judging by these materials, a chat review can go through several stages.
+
+Read the prompt. The reviewer selects a task in a dedicated system and is presented with a real user’s ChatGPT prompt. At times, the prompt is accompanied by the chat history and a brief profile of the user compiled from earlier conversations.
+
+Work out the user’s intent. After reading the prompt, the reviewer has to briefly describe what the user was trying to achieve with ChatGPT. Examples include answering a question, breaking down a complex topic, or editing a work message.
+
+Analyze the AI’s responses. Next, the reviewer is shown four ChatGPT responses to the same prompt. They rate how well each response meets the established criteria, flag at least three strong or weak passages, and explain their score.
+
+Rate. Each response is rated on a scale from 1 to 7, where 1 means the output is completely unacceptable and 7 means it can barely be improved upon. The score reflects not just how helpful and accurate the information is, but also tone, clarity, and how relevant it is to the user’s prompt.
+
+Justify the score. Finally, the reviewer writes a brief explanation justifying the score. It can run anywhere from a couple of sentences to a full paragraph.
+
+Importantly, people working on Project Lily can’t see the names or contact details in users’ ChatGPT profiles. But anyone who has ever chatted with AI can guess the catch: the prompts themselves often contain personal information that can reveal who the user is. The simplest example is a user who pastes their resume into an AI so it can proofread and polish it before it goes to a potential employer.
+
+Before routing prompts to human reviewers, OpenAI runs them through a specialized AI model that is, in theory, supposed to strip out any information that can identify somebody. Even so, Project Lily reviewers say they often come across prompts that contain users’ personal data. OpenAI acknowledges that its anonymization model can make mistakes and miss certain personal details — particularly those details that are difficult to detect without broader context.
+
+But where does OpenAI get these prompts from in the first place? For users on ChatGPT’s Free, Plus, and Pro tiers, OpenAI includes a setting that lets the company use their chats to improve its AI models. It’s enabled by default. This means the contents of those conversations can be used, among other things, for human review of ChatGPT’s responses. For Enterprise, Business, and Edu users, this setting is off by default, so their conversations aren’t used to improve AI models unless they give their permission.
+
+If you’re on one of the other plans and you don’t want your conversations used to train and improve models, you need to disable this option yourself. The change applies only to new conversations and it’s not retroactive. At the end of this post, we’ll show you how to at least keep your future chats out of OpenAI’s grabby hands.
+
+Who OpenAI trusts to review ChatGPT users’ prompts
+
+404 Media was informed that a recruiting firm called Crossing Hurdles finds candidates and sends them to Mercor — the AI training company mentioned above. According to one worker, it’s Mercor that directly pays the contractors reviewing ChatGPT’s responses, offering a fairly generous rate of more than US$50 an hour.
+
+In April of this year, another AI heavyweight — Meta — halted its business ties with Mercor after a large-scale data breach. The breach put at risk confidential AI training data that Mercor had prepared for its clients. At the time of publication of this blogpost, the full scope of the breach — and exactly what data ended up in the attackers’ hands — remained unclear. Meanwhile, OpenAI kept working with Mercor despite the Meta incident.
+
+Human reviewers don’t just look at user chats to improve model quality, either. OpenAI may review conversations if its automated systems flag signs of potentially dangerous behavior — such as intent to harm others. These reviews are conducted for safety reasons, and are undertaken regardless of whether you allow your conversations to be used for AI model training. So even if you’ve turned that setting off, there’s no guarantee that a human will never see your conversations.
+
+Who sees your nudes besides Copilot?
+
+A few weeks after the Project Lily story, the same 404 Media reported on a similar practice over at Microsoft. The company has employees rate how accurately Copilot generates or edits images at users’ requests. And this report raises, arguably, even more questions about user privacy.
+
+The employees who rate these images told 404 Media that they often have to deal with sexualized requests from users. For example, some requests ask to enlarge a woman’s breasts in a photo, shorten her skirt, or put a person in a sexualized pose.
+
+And it’s not just AI-generated characters. These requests also involve photos of real people, who may have no idea their images are being uploaded to Copilot for this kind of manipulation. Most users likely don’t realize, either, that the images they generate or edit with AI can also be viewed by strangers.
+
+Based on both the employees accounts and the documents the journalists reviewed, the image-rating process works roughly as follows:
+
+Receive the user’s request. The reviewer gets both the original image uploaded to Copilot and the text instructions telling the AI how to edit it. For example, a user might ask to change how a person in a photo looks, or to add certain details.
+
+Compare the AI’s outputs. Next, the reviewer gets two versions of the image that Copilot generated from the same request. Their job is to compare the results with each other and with the original photo.
+
+Check against the request. The reviewer judges how closely the AI followed the user’s instructions. For example, if the user asked to change only one part of the image, the reviewer has to make sure everything else stayed untouched.
+
+Look for visual flaws. Image quality is rated separately: the reviewer looks for distortions, unnatural details, and other visual artifacts introduced by processing.
+
+Rate. Finally, the reviewer decides which of the two versions better fits the task, considering how accurately it follows the request, how well it keeps the original details, and image quality.
+
+On paper, these steps may sound harmless enough. But reviewers themselves admit their job often boils down to judging whether an AI has made the breasts of the woman in the original image big enough. Furthermore, the images they review are not anonymized; the raw photos reveal people’s faces… as well as more intimate areas of their bodies.
+
+The outlet also stresses that checking images for compliance with laws or platform rules isn’t part of the reviewers’ job. Some of the material they handle includes seriously disturbing requests — such as asking to undress girls who may be minors or to create images of animal sacrifice. Even so, the reviewers’ main task is to rate how accurately the AI carried out the user’s request — not to moderate that kind of content.
+
+How can you protect your privacy when using chatbots?
+
+As we’ve found out, conversations with AI, and the images you upload to chatbots, may be less private than many people expect. But can you do anything about it? ChatGPT users have more of a chance: they can opt out of having their data used to improve the models. With Copilot it’s more complicated.
+
+When journalists asked about this, OpenAI representatives confirmed that the company uses ChatGPT users’ conversations to improve its AI models, and that includes having people review them. OpenAI stressed that before user prompts go to contractors, they’re automatically processed to remove personal data. However, the company admits that this process can’t always catch every scrap of information that could identify a user.
+
+To stop OpenAI from using your data to improve and train its AI models, do the following in the web version:
+
+Open Settings. To do this in the browser or Windows app, click your account in the bottom-left corner; on a Mac, find the matching item in the menu bar.
+
+Click Data controls.
+
+Turn off the toggle next to Improve the model for everyone.
+
+In Settings → Data controls, turn off Improve the model for everyone so OpenAI doesn’t use your new conversations to train its models
+
+Keep in mind that disabling this setting isn’t retroactive: conversations you had with ChatGPT before you switched it off may already have been used to train AI models. There’s no way to undo that, but you can at least stop your future conversations from being used for this purpose.
+
+Now let’s move on to Copilot and Microsoft. When journalists reached out, Microsoft representatives said the company uses user data in line with its terms of service and privacy policy. In particular, this processing may be done to improve its products and enforce Copilot’s usage rules. However, Microsoft didn’t comment in detail on the practice the journalists described in which user images are sent to contractors for review.
+
+As for opting out of having your data used to train AI, the situation here is a murkier. Older versions of Copilot had a dedicated setting that let users stop their conversations from being used to train models. But after an August 2026 update, the toggle disappeared from the interface, and Microsoft’s current documentation no longer has instructions for turning it off.
+
+Microsoft claims that user prompts, Copilot responses, and the contents of uploaded files aren’t used to train foundation AI models. That doesn’t mean the company never uses this data to improve Copilot, though. So the only surefire way to keep Microsoft from showing your images to strangers to make Copilot better seems to be not to upload them at all.
+
+Finally, one general tip. As the investigations we’ve covered in this post show, AI developers have very broad access to the data users share with chatbots. So it’s wise to assume by default that your chats with AI aren’t private, and to avoid including anything you wouldn’t want strangers to see.
+
+What other privacy problems come with using AI, and how can you fix them? Find out in our other posts:
+
+How AI tools are used for doxing
+
+How to improve your resume with AI without exposing your data
+
+Dear diary: how OpenAI’s Computer History feature works, and why it’s risky
+
+Attacks on Gemini: the possibilities are endless
+
+Unplugged: how to disable AI on your computer and smartphone",first-party,1,full
+a5628b98faf9,a5628b98faf9,2026-11-23 15:30 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,AI Security; Identity Security Posture Management; Phishing Simulations; Threat Intelligence,Article,Top corporate cyber-risks related to the human factor and social engineering,https://www.kaspersky.com/blog/human-risk-cybersecurity-awareness-2026-trends/57411/,"A large share of breaches start with exploited vulnerabilities, but attacks that began with an employee mistake hold second place firmly","A large share of breaches start with exploited vulnerabilities, but attacks that began with an employee mistake hold second place firmly. Human risk keeps evolving along with the threat landscape, organizational change, and AI adoption in companies. To see what shifted most in 2026, the SANS Institute surveyed more than a thousand security professionals who specialize in human risk. And they’re nearly unanimous: social engineering attacks are getting more sophisticated and hitting more and more employees, and AI risks go well beyond employees sending data to public LLMs without approval.
+
+Much of the report deals with the security job itself and its difficulties, but we focused on what matters most: what human-risk specialists see compared with what’s actually happening.
+
+The misleading drop in password risk
+
+Just 22% of respondents ranked weak passwords and weak authentication methods as their top risk – putting it in fourth place. Passwords have slid in this ranking for a second year running, creating the false impression that stricter password policies and mandatory multi-factor authentication (MFA) have improved things.
+
+The reality is more complicated, and two factors matter most. First, part of the “password problem” now gets filed under social engineering. The report lumps everything into that category – from traditional phishing emails to deepfakes. But incident response data shows social engineering becoming more dangerous and more interactive. Employees are increasingly getting calls instead of messages supposedly from the help desk. Sometimes it’s the reverse: the attacker calls the corporate help desk and poses as an employee. Either way, the victim is pushed to reset MFA, read out a one-time code, or enroll a new MFA device, and the password is reset too if needed. The attackers end up controlling the account – having extracted both the password and the MFA. Treating this purely as a social-engineering problem is a mistake, and training rank-and-file employees alone won’t fix it.
+
+Key here are extremely strict procedures for resetting both passwords and MFA – built into security policy. The right takeaway isn’t “we can forget about passwords” but “password policies should improve the way passwords are set”. Above all, the help desk needs training, including outsourced support teams. More on this below in the list of tips.
+
+The second factor is the boom in infostealers. This type of malware steals secrets in bulk from infected computers and personal devices, giving attackers passwords of any length, MFA codes, or authentication tokens and cookies that bypass passwords entirely. That changes what employees need to know about passwords, but not how much it matters. Using unique passwords and keeping work passwords and sessions off personal devices as much as possible remain critical.
+
+An ocean of AI risks
+
+Risks linked to using AI at work have grown for the second year in a row – now firmly holding second place right behind social engineering. “Using AI” sounds simple, but the phrase hides a whole array of very different risks. Some are obvious, while some are easy to miss.
+
+Shadow AI. The experts SANS surveyed say shadow AI is much bigger than shadow IT. More employees are involved, and they use a wider variety of unapproved tools at work. Vague messaging about using AI can add to the chaos. In many organizations, management pushes employees to be “AI-first” and to work more efficiently with AI, while the tools offered don’t suit the employees who have to use them, or managers give no specifics at all and just make demands. As a result employees rush to adopt AI tools they’re already familiar with or ones they’ve just found online. And they check with neither the security nor IT teams first.
+
+Careless sharing of personal data or regulated or confidential information. This is the most obvious risk, and it keeps growing. No amount of training can beat the urge to get more done, and employees will still send confidential information to random AI tools. The only way to prevent incidents regarding confidential/personal data is to move to approved AI tools with built-in filters that strip personal data from inputs.
+
+Weaker critical thinking and conflicts with security policies. This one is less obvious but still very dangerous. Many employees take AI output at face value without checking or questioning it. There are no exact statistics, but the rise of the slang term meat proxy suggests the problem is widespread. The habit of relying on AI means that when an employee hits an unclear IT or security situation, they turn to ChatGPT instead of company policy or a colleague who knows. Incidents related to poisoned AI answers show how dangerous this can be.
+
+Vibe coding. Employees with no development background build internal tools, and sometimes external ones, on their own: dashboards, reports, process automation, and so on. They rely on AI and don’t check the output. The result is often a critically vulnerable application with access to important organizational data. SANS surveys show the practice has spread widely, and these freshly minted coders turn up in almost every department.
+
+Departments that need extra attention
+
+When it comes to how involved regular employees are in security, every department has people who support the process and people who resist it. The SANS report treats this mainly as a matter of office politics: it shows which departments are easier or harder to recruit as allies for security programs. But it also has a clear risk-forecasting angle. Departments in which employees are often targeted by phishing and social engineering, but where engagement with security programs is low, need extra attention from the SOC team. The usual holdouts are finance and operations. In finance, 17% of employees oppose security and 2% support it. In operations, it’s 23% against and 5% in favor. HR and external communications also push back quite a bit, with 13% and 12% opposed and 6% and 7% supportive. The report also lists middle and senior management as separate categories. Senior management is more likely to support security initiatives than obstruct them (21% and 17%, respectively). Middle managers, though, don’t want any security in 17% of cases, and support security initiatives in only 4%.
+
+Tech support staff (service desk, IT support, and similar roles) are a key target of modern social engineering attacks. The statistics don’t list them separately, but, overall, only 10% of IT employees are against security processes, while 28% support them.
+
+How to reduce human risk in 2026
+
+We’ve split the tips below into several sections, each aimed at a different group of employees. For many of these tips, training alone isn’t enough. It’s also essential to update a company’s security policies. Set up approved, filtered access to AI, assign clear responsibility for rolling out AI agents, and formalize how to verify someone’s identity when they ask for a password or MFA reset.
+
+To make training stick instead of staying theoretical, add game mechanics, cyber drills, and repetition – adapted to how fast each person learns. Specialized platforms such as aspersky Automated Security Awareness Platform help roll this out across the whole organization.
+
+What to teach all employees
+
+If anyone contacts you by phone, text, or messaging app, and asks you to share or reset your password or MFA code, or confirm an action – end the conversation. Then contact the company help desk through a channel you already know – even if the caller’s number looks familiar.
+
+No one – not even the IT department – will ever ask for your password or MFA code.
+
+Never approve an MFA request if you didn’t start the sign-in process yourself.
+
+Never paste or run technical commands in the Start menu search bar, Run window, or any other command line if a website, CAPTCHA window, or pop-up message tells you to.
+
+Install software only from approved, official sources. Don’t use cracked software or game mods on devices you use for work.
+
+The same goes for browser extensions. Use only well-known extensions that IT and security teams have approved.
+
+Don’t sign in to work accounts or sync your work browser profile on personal devices.
+
+Use a password manager, and a unique password for every account. Never reuse the same password for work and personal accounts.
+
+Use only approved AI tools, and keep in mind which tool is meant for which type of information. A tool may be approved for business correspondence, for example, but banned for processing customer data.
+
+Never enter customer data or confidential or internal information into public AI services.
+
+Check AI output before you use it. You’re the one responsible for the result.
+
+AI recommendations never override security requirements. If the two seem to contradict each other, call the security team or the help desk and ask for advice.
+
+Don’t use apps, scripts, or agents created with AI at work without sign-off from both management and the security staff responsible for AI deployments.
+
+Report suspicious events – such as strange emails and calls – even if you think you handled them well yourself. These reports can help stop an attack on your coworkers.
+
+What to teach specific groups of employees
+
+User support and IT help desks (including outside contractors)
+
+Never reset a password or MFA during an incoming call. Always call the employee back at the number in the company directory.
+
+Verify an employee’s identity on a video call where they show an ID document. Personal details or a manager’s name given over the phone aren’t enough – since attackers often already have this information.
+
+Before any MFA change or administrator account reset, get confirmation from the employee’s manager through a separate channel. If something seems off, require the employee to show up in person.
+
+If a caller claims to be a vendor employee and asks for access, end the call, then contact the vendor’s account manager using the contact details in the contract with the vendor.
+
+Treat urgency, a caller’s senior job title, or contact outside working hours as warning signs of an attack.
+
+Don’t accept work instructions from colleagues through text messages or other channels not meant for work.
+
+Finance teams, executives, and their assistants
+
+Confirm every payment, change of bank details, or access request by calling back on a number you already know. Do this even if the request came by voice or video call.
+
+Attackers can create voice and video deepfakes of your boss or other managers. Agree in advance with your boss on a few ways to check suspicious requests, such as calling back on a different line or using a code word.
+
+Developers and anyone who builds software with AI (vibe coding)
+
+Review AI-generated code as carefully as you would an intern’s work. If you don’t have the skills to do that, ask colleagues who do.
+
+Never put secrets, keys, or credentials in code or in prompts to AI.
+
+Remember: if you create an AI agent, you’re responsible for what it does. Give it only the minimum permissions it needs, and require human approval for any action that can’t be undone.
+
+For more detailed tips on safe vibe coding, see our separate post.
+
+What to change in your security awareness programs
+
+Drop password complexity rules and regular password changes from your training. Instead, teach people to use unique long passwords and to store them in password managers.
+
+Add simulated attacks to your program – such as voice phishing (vishing) and fake CAPTCHA windows. Include attacks aimed at the help desk.
+
+Never shame employees who fail a simulated attack. Help them understand their mistakes and build confidence instead.
+
+Replace one big annual awareness course with short, regular training sessions. Base them on real incidents and on where your company currently stands on AI adoption.
+
+Run role-specific training for the help desk, finance team, executives, and developers.
+
+Let people report an incident with just one click or call, and publicly thank those who do.
+
+Track the reporting rate for suspicious events and also the time to report, rather than the phishing click rate.",first-party,1,full
 5f61fea90be2,5f61fea90be2,2026-11-23 10:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Threat Intelligence; Email and Collaboration Security; Endpoint Security; Identity Security Posture Management,Article,"Black Friday, red flags: too-good-to-be-true deals hiding real threats",https://securelist.com/black-friday-threat-report-2026/122061/,"Despite differing mechanics, both approaches exploit the same vulnerability – reflexive trust in a familiar brand whose identity the scammers have appropriated – and simply...","Intro
 
 Black Friday remains a defining moment of the holiday shopping season and a key period for cybercriminals seeking to exploit the surge in consumer activity. The scale of this demand is reflected in seasonal spending patterns. According to PwC’s post-holiday analysis, holiday spending rose by 6.4% year over year in 2025, with Black Friday once again being the peak sales day generating nearly $20 billion. Consumer behavior points to the same trend: KPMG’s 2026 Consumer Pulse Survey found that Black Friday remains the most important sales event, with 62% of respondents pointing to its importance. Moreover, it is strongly associated with online shopping, with 83% of consumers preferring to buy online or combine online and in-person purchases on this occasion. To find the best offers, 55% of respondents in 2026 planned to research purchases through retailer websites and 46% through brand websites. As shopping activity concentrates online during peak sales periods, threat actors gain broader opportunities to exploit consumer demand, trusted brands, and heavy promotional traffic to steal credentials, payment data, and money.
@@ -1579,6 +2576,77 @@ Kaspersky’s phishing data points to a rise in shopping-related threats: from J
 Black Friday-themed spam also intensified, rising by 50.2% compared with 2025. These campaigns blended into the broader flow of seasonal promotions and redirected users to fraudulent websites. Beyond traditional retail, attackers used lures tied to subscriptions, gaming, and health and wellness, showing how scams are adjusted to current consumer interests. Banking Trojans remained active, although PC banker detections declined year over year, as attackers continued shifting from traditional desktop banking malware toward mobile-first scenarios.
 
 Overall, the findings show that major shopping periods remain associated with a higher concentration of recurring cyberthreats. During seasonal sales events, users should be especially cautious with unsolicited offers, verify websites before entering data, and treat unusually generous discounts or urgent requests with skepticism. To make sure that they don’t end up on a fraudulent website amid the shopping rush, we recommend that users protect their devices with a comprehensive security solution, such as Kaspersky Premium, which uses an advanced AI-powered detection technology that analyzes website characteristics and URLs to identify suspicious patterns. In 2026, Kaspersky Premium was awarded an “Approved” certificate by AV-Comparatives for the second year in a row for its ability to detect fake online stores.",first-party,1,full
+a3e76bef8e41,a3e76bef8e41,2026-11-19 16:13 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,AI Security; Endpoint Security,Article,How to protect a company from attacks through AI agents | Kaspersky official blog,https://www.kaspersky.com/blog/ai-agent-security-with-existing-controls/56928/,"Instead of risking detection by using specific malware, attackers can now just send an agent plain text prompts and make it do what they need, such as find secrets on the...","The risks of using AI at work have been known for a while, but new evidence keeps piling up. With AI agents that employees set up to perform actions on company computers, the situation only continues to worsen: attackers are already targeting them. Instead of risking detection by using specific malware, attackers can now just send an agent plain text prompts and make it do what they need, such as find secrets on the computer, or send information somewhere external. Every useful skill of an AI assistant becomes an opportunity for the attacker.
+
+It’s not enough for security teams to keep track of which AI tools are in use. They also need to watch the tools’ permissions, instruction sources, connected components, and actual actions. But it doesn’t require adding more security products to do it. Familiar tools can handle many of these tasks: application control, web filtering, EDR, file analysis, and up-to-date threat intelligence. A detailed description of the relevant protection mechanisms can be found in Securelist’s guide to safe deployment of AI agents. That article is packed with technical details, but here, we’ll walk through the main risks of corporate AI, and the traditional security measures that help minimize them.
+
+An assistant nobody approved
+
+Shadow AI refers to AI services and apps that employees use without approval from the company’s security and IT departments. The app or service itself is usually legitimate, but the organization doesn’t know what data it processes, where it sends that data, or what actions it can perform.
+
+To prevent the use of such tools, a registry of approved AI apps and online services should be created and maintained. To restrict access to AI services that security policy doesn’t allow, Kaspersky endpoint security, managed through Kaspersky Security Center can be used. The restriction is applied by the Application Control module, which has an AI Tools category. It can be run in a mode that blocks prohibited apps (denylist), or in a stricter mode that allows only explicitly approved ones (allowlist). Access to web-based AI services is managed by a similar tool: Web Control. For approved services, it should be explicitly specified which types of data can be processed in them. The service providers’ contractual commitments on data protection should also be explicitly checked.
+
+Fake installers instead of AI
+
+This threat is only indirectly related to AI, but we’re mentioning it because attackers loved it so much in 2026. A user searches for a link or installation instructions for an AI agent, clicks an ad, and lands on a page that looks almost identical to the developer’s real website. The page tells the user to copy a command into Terminal — and the result is predictable. In March, we described a version of this scam that uses fake Claude Code and OpenClaw installation pages: instead of a useful tool, users got an infostealer.
+
+Several levels of protection against these attacks — known as ClickFix — should be used. Installation packages and instructions for approved tools should be used through the corporate catalog. Web filtering and anti-phishing mechanisms should help block known fake pages, while endpoint protection should detect malicious payloads and suspicious launch chains.
+
+Excessive agent permissions
+
+Desktop apps, such as the official ChatGPT app, are often seen as the same chatbot in a separate window. In reality, they’re full-fledged AI agents that can work with files and run programs within the permissions they’ve been given. In practice, an agent often has all the privileges of the current user. If action confirmation and isolation are also turned off, a mistaken or malicious instruction can have very serious consequences.
+
+In September 2026, researchers described the hijacking of an active AI assistant session at a SaaS provider. First, the AI agent recommended infected software from the PyPI repository, and then installed it on its own. The attackers got hold of GitHub OAuth tokens and used them to spread the Shai-Hulud worm further.
+
+Last year’s s1ngularity attack is an even more striking example. The malicious script searched for installed AI tools and launched them in a mode that skips confirmation prompts. The agents were told to look for SSH keys, .env files, and crypto wallets. There was no need to hack the model to do this.
+
+This makes a local AI agent an extremely powerful weapon in living-off-the-land attacks. To spot an agent being used for the wrong purpose, its launch parameters, access to credential stores, and child processes should be monitored closely.
+
+To counter this threat, Kaspersky NEXT EDR Optimum users have access to special rules that detect dangerous launch modes. A separate group of rules tracks agent access to files with credentials, tokens, and keys. Depending on the situation, the response can include terminating the AI agent process or even isolating the host.
+
+Dangerous MCP servers
+
+The MCP protocol allows to connect extra tools and data sources to AI applications. For example, an MCP server can search for documents, call APIs, or work with files. However, the sandbox and restrictive policies that apply to the AI agent don’t extend to MCP. That makes connecting an MCP server about as risky as installing a new software component.
+
+In February 2026, cybersecurity experts discovered the SANDWORM_MODE campaign. The McpInject module placed a malicious MCP server in a hidden directory, and added it to the configurations of Claude Code, Cursor, Continue, and Windsurf. The tool descriptions contained injected instructions to search for secrets, such as SSH keys and cloud credentials.
+
+To keep MCP risks under control, an organization needs to maintain an allowlist of MCP servers, monitor changes to their configurations, and limit network connections. Local servers should be vetted like any executable software, and remote ones — like external services with access to corporate information.
+
+Kaspersky EDR has special rules to detect suspicious MCP server scripts that are created or modified in hidden and temporary directories. Such a location doesn’t prove a component is malicious, but it’s a good reason to check where it came from and which process installed it.
+
+Malware that calls LLMs directly
+
+Attackers have learned to use LLMs to generate code and scripts on the fly, requesting what they need straight from the infected system. Google’s reports describe two malware families — PROMPTSTEAL and HONESTCUE — that were found in real-world attacks. The former queried a model through the Hugging Face API to get Windows commands; the latter received C# code from Gemini and compiled it in memory.
+
+From a network monitoring perspective, in both cases the connection goes to a legitimate AI service. That’s why it’s not enough to look at the destination address alone: it’s essential to know which process opens the connection and what it does with the response.
+
+A practical measure is to allow access to model APIs only for the applications and workflows that truly need it, and to investigate any unexpected requests together with endpoint events.
+
+In Kaspersky EDR, two rules can help to spot unusual applications connecting to known external language model APIs and detect local model files. Finding them doesn’t mean a device is infected, but it can help uncover an AI tool that nobody accounted for.
+
+Malicious skills
+
+An agent’s capabilities are often increased with ready-made skills: sets of instructions, scripts, and helper files. Installing them effectively adds one more supply chain that the security team has to manage.
+
+In February 2026, researchers found 341 malicious skills in the ClawHub catalog. Many of them suggested users install so-called necessary components, which, if they did, in actual fact saw them run the AMOS infostealer. Later, Unit 42 described additional ways to bypass security checks that the attackers used, such as inflating the package size to exceed scanner limits.
+
+Skills, along with their related scripts, components, and archives, should be checked before they’re handed over to an agent. This can be done with Kaspersky Scan Engine, built directly into the extension onboarding process, and by adding the standard checks of the package source, version, and contents.
+
+How to limit the impact of an attack
+
+Detection and response are essential, but Secure by Design AI implementation should reduce potential damage even before protection kicks in.
+
+Least privilege. Whenever possible, run the agent under a separate account or in an isolated environment. Limit access to project directories and only the services the agent needs. A ban written as a text instruction is no substitute for isolation.
+
+Credentials outside the agent’s reach. Don’t keep long-lived tokens and keys in configuration files the agent can read. Whenever possible, use a secrets vault, short-lived credentials, and an intermediary service that strictly performs the requested operation without revealing the secret to the agent.
+
+Verified dependencies. Download skills, packages, and models through an internal repository or a controlled proxy. Pin approved versions, and compare checksums against a trusted reference.
+
+Restricted outbound connections. Allow access only to the model APIs, MCP servers, and other resources that the agent really needs. Don’t forget about child processes: blocking the agent’s main process won’t help much if the shell it launches still has unrestricted internet access.
+
+A dedicated response playbook. After a compromise, check the configuration of agents and development environments, event handlers, and connected MCP servers. Revoke affected tokens and active sessions, and replace any keys that may have been exposed.
+
+An approved alternative instead of a flat ban. Give employees an approved AI tool, clear rules for handling data, and a fast process for approving new features. Otherwise, even a policy that looks strict on paper will only push people toward shadow AI.",first-party,1,full
 a4f51c7b6f6a,a4f51c7b6f6a,2026-11-18 07:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Endpoint Security; Compliance Management; Threat Intelligence; Vulnerability Management,Article,The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting,https://securelist.com/auditteam-opsagent-forced-audit/122031/,"However, this does not mean the campaign is over, as the latest Rust implants found contained a configuration with the GitHub feature disabled","AuditTeam is an active threat group that uses the OpsAgent framework to compromise organizations across at least seven countries and territories. The campaign began in January 2026 and remained active through October 2026, at a minimum. In its ransom note, AuditTeam demands an “Audit & Consulting fee” in exchange for vulnerability reports. During this period, the group has infected dozens of organizations in Russia, Italy, the Philippines, Hong Kong, Senegal, Finland and China. The group’s leak site also claims victims in seven additional countries.
 
 OpsAgent provides file system management, process injection, privilege escalation, keylogging, screenshot capture, and network pivoting. During the campaign OpsAgent was transitioned from C++ to Rust while adding new capabilities including interactive shells and WebSocket upgrades. Its command-and-control domains use Amazon CloudFront subdomains, which OpsAgent discovers via a public GitHub repository. Two specialized modules extend its functionality. An antivirus/endpoint detection and response (AV/EDR) killer module installs a digitally signed Beijing Jiangmin Antivirus driver to terminate security products. A cryptor module encrypts files using AES-CBC or ChaCha20 with X25519 key exchange and targets database processes for termination prior to doing so.

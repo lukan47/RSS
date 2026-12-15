@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-15 12:06 PHT
-70 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-15 12:28 PHT
+71 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (70)
+## Policy, Legal & Compliance (71)
 ### [FTC Rescinds Policy Statement On Breaches Suffered By Health Apps](https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/)
 2026-12-15 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -4422,6 +4422,10 @@ In the meantime, foundational cybersecurity and hygiene should be the priority.
 That means putting in place the controls recommended by Cyber Essentials, and following zero trust principles such as identify verification, least privilege, and an “assume breach" mentality.
 
 Critical infrastructure providers in particular should consult the NCSC’s Cyber Assessment Framework (CAF) to improve resilience, it added.
+
+### [Accenture (ACN) Gets A Fresh Industry Nod In Cyber Risk And Compliance](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0R0ZHotTVVhOGZESFlhVm1IVThhUXJJYks1TFF3ZmhUc2U2cWlLdzJEVlJWSmRIRUJERGY4M3l2Vm8zNzRfajU4UHBGUFJwVl9vUjg0cGhzUEEzRENiWGVHV3hzNjQ3bmF4SzN1WGdhVlMyNFpvdnF0WGRpeVEwc2J2SFcwcXBxSV8xaUhqVTRwX2dTNzFLdk5PdGJtN1JJSFNtTHFjQ01WMkd6WGlYMU9ZYmJBYlROTTFQU3N6ZEEtM2vSAcgBQVVfeXFMTXdpRm50OWd3OFpLejZURkJIM3c5d3dlazlzQlc3Z2pPR1lpc19oUEREaDFiQm1sUGZMbVJEMjd0UGtKcXVOZlQ3T0ROTHZ4TkUzTm55b1hkWlI0cWNOYUZYXzRQbllRODJrX19HRmljUjZhcElyTEdqRlY3bEZDOFVZNEF2LWg0Tm1zMDNHSDNtcWFjYV9iTzNYeFpXNC1GcFc4Wlp3bS04eF9lV09EZFBwWmc4QVpJNGJheUVIU3lUeTlmT0RKeG0?oc=5)
+2026-11-25 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [“Do Good Security” and Other Lessons from Wiz’s FedRAMP VDR & VER Event](https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways)
 2026-11-24 · Wiz Blog · Wiz
